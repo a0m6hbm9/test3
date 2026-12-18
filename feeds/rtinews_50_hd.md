@@ -1,3 +1,85 @@
+### 拼明年農曆前領到！藍委普發現金先予動支提案逕付二讀
+
+*2026-12-18 16:33｜趙婉淳*
+
+[Rti央廣新聞] 為讓國人有望在明年農曆春節前領到普發現金新台幣1萬元，國民黨團今天(18日)提案，建議行政院可先予...
+
+<div align="center"><img src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/16dbd152-92f6-4bb6-a644-7c7ddbc2ebb2.jpg?w=1200&ssl=1&quality=75" alt="立法院會18日表決通過國民黨立法院黨團提案，建議行政院可先予動支2027年度總預算中攸關普發現金新台幣1萬元的預算，該案逕付二讀。示意圖"></div><p align="center"><em>立法院會18日表決通過國民黨立法院黨團提案，建議行政院可先予動支2027年度總預算中攸關普發現金新台幣1萬元的預算，該案逕付二讀。示意圖</em></p>
+
+為讓國人有望在明年農曆春節前領到普發現金新台幣1萬元，國民黨團今天(18日)提案，建議行政院可先予動支明年度總預算中攸關普發現金的預算。經立法院會表決，在民進黨團未參與投票、民眾黨8席立委表態反對下，國民黨團挾人數優勢通過，該案逕付二讀。
+
+賴清德總統於8月17日宣布明年普發現金新台幣1萬元，國民黨團隨後主張加碼至2萬元，並挾人數優勢通過特別條例，不過，行政院長卓榮泰日前宣布不副署該條例。民進黨團則表示，普發現金1萬元預算已納入明年度總預算案，呼籲立法院應儘速通過明年度總預算案，讓國人能在農曆春節前領到1萬元。
+
+立法院長韓國瑜18日召集朝野黨團協商，國民黨團提案建議立法院作成決議，行政院可先予動支明年度總預算案中攸關普發現金1萬元預算，此外，為加速議案審議，建議該案在院會處理時得逕付二讀。經討論後，朝野同意將該案列入18日院會議程。
+
+國民黨團書記長許宇甄表示，普發現金1萬元預算屬於明年度新興計劃，只要經過立法院同意就可以動支，希望讓經濟紅利能與全民共享。許宇甄：『(原音)剛剛國民黨已經提案了，把普發現金1萬元提到今天的院會來做表決，今天如果表決通過之後，就可以在農曆年前就可以讓大家拿到這個普發1萬元，這個經濟紅利與全民共享。』
+
+民進黨團幹事長莊瑞雄指出，對於國民黨團提案先行動支明年度總預算中攸關普發現金1萬元預算，民進黨團沒有意見，但呼籲立法院儘速通過明年度總預算，勿讓其他預算被丟包。莊瑞雄：『(原音)民進黨的立場，先行動支的部分，在院會處理我們沒有意見，我們也樂於民眾趕快拿到紅包，但是我們的立場未必要投下贊成票，我們不反對，但未必會投下贊成票，因為我們期待的是整本總預算加速地進行。』
+
+民眾黨團幹事長洪毓祥則說，民眾黨團先前提出《預算法》修法，要求中央若有超額稅收，應優先用於加強弱勢照顧、支持勞工安定就業、提升產業競爭力等，之後再普發現金，因此，堅持維持財政紀律及法制化先行。
+
+立法院處理國民黨團提案時，經表決，首輪投票，贊成與反對兩方均無人過半數，因此進入二輪投票，採取多數決，投票結果，民進黨團未參與投票、民眾黨8席立委全數表態反對下，國民黨團挾人數優勢通過。
+
+<div align="center"><img src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/ae10a2e6-123a-471c-bfa8-1de4fd45109f.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/1a76b3a7-71d1-4bf7-ad7e-0b612ee77f6d.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/faf9dbfb-48ad-43a2-8f6f-27921c515814.jpg?w=1200&ssl=1&quality=75"></div>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 總統府羊年福袋「三羊開泰」超飽滿 WHOSMiNG：就是阿嬤餵飽的羊
+
+*2026-12-18 16:31｜劉玉秋*
+
+[Rti央廣新聞] 總統府今天(18日)公布2027年賀年卡、春聯、紅包袋及福袋等新春文宣品，並邀請知名插畫家暨設計師WHOSM...
+
+<div align="center"><img src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b3a652fe-a3b3-400c-a2d4-a46338308af7.jpg?w=1200&ssl=1&quality=75" alt="知名插畫家暨設計師WHOSMiNG（劉名晏）操刀設計今年總統府的新春文宣品。(劉玉秋 攝)"></div><p align="center"><em>知名插畫家暨設計師WHOSMiNG（劉名晏）操刀設計今年總統府的新春文宣品。(劉玉秋 攝)</em></p>
+
+總統府今天(18日)公布2027年賀年卡、春聯、紅包袋及福袋等新春文宣品，並邀請知名插畫家暨設計師WHOSMiNG（劉名晏）操刀賀年卡、紅包袋及福袋設計，以圓潤、飽滿的3隻綿羊，融入傳統吉祥話「三羊開泰」意象，作為羊年主視覺。WHOSMiNG表示，特別將羊畫得圓滾滾，就是希望傳達圓滿的祝福，也讓人聯想到回家過年、被阿嬤餵得飽飽的幸福感，3隻羊一起出現，則象徵全家團圓、齊聚。
+
+為迎接2027年、歲次丁未年的到來，總統府18日上午舉行記者會，公布2027年總統暨副總統賀年卡、春聯、紅包袋及福袋。其中，春聯以「八方吉羊」4字迎春，賀年卡、紅包袋及福袋則由插畫家暨設計師WHOSMiNG設計，從傳統吉祥話「三羊開泰」出發，以圓潤、充滿活力的綿羊為主視覺，將傳統年節祝福融入當代設計。
+
+3隻以簡單線條勾勒的圓滾滾綿羊，分別掛上「春」、「福」、「吉」字樣，在畫面中活潑躍動，呈現羊年新春的喜氣氛圍。WHOSMiNG表示，設計概念就是一個「圓」字，希望透過圓潤的造型傳達圓滿，也讓人聯想到回家過年時，「阿嬤怕你餓」，總是把人餵得飽飽的感覺；3隻羊同框，則代表團圓、齊聚，傳達幸福的意象。
+
+總統府18日公布賀年卡、春聯、紅包袋及福袋。 (圖:總統府)
+
+<div align="center"><img src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/b0e97819-5f77-42da-9fba-a7fe26c19328.jpg?w=1200&ssl=1&quality=75"></div>
+
+WHOSMiNG擅長以樸實、簡單的筆法創作，透過線條勾勒在地特色與生活感。2022年，他為歌手Fann芳怡的專輯《桃樂市Telos》設計唱片包裝，入圍葛萊美獎「最佳唱片包裝設計獎」；也曾多次受文化總會邀請，赴日本參與「TAIWAN PLUS」活動，推廣台灣文化。此外，他長期與台灣虎航合作，透過插畫呈現台灣與日本各城市的不同特色。
+
+談起創作歷程，WHOSMiNG表示，自己相當喜歡旅行，也愛喝咖啡，最初是在外帶咖啡杯上作畫，因而獲得與誠品合作的機會，後續也陸續接到許多咖啡店邀約。他回憶，2024年與香奈兒合作，推出台灣、泰國限定版貼圖，讓他印象深刻。
+
+WHOSMiNG過去也曾設計紅包袋，這次是首度與總統府合作。他表示，到總統府發表的感覺非常新鮮、有趣，儘管不乏面對大陣仗媒體的經驗，卻是第一次進入總統府這麼崇高的殿堂，感到非常榮幸、與有榮焉。
+
+圓滾滾綿羊迎新年！總統府羊年四寶亮相 「八方吉羊」
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 核二再運轉計劃今送核安會 台電：全力配合審查
 
 *2026-12-18 16:18｜謝佳興*
@@ -8,6 +90,10 @@
 
 2026-12-18 16:18(12-18 16:21更新)
 
+<div align="center"><img src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/1861862e-61dd-432c-b902-476947a32135.jpg?w=1200&ssl=1&quality=75" alt="台電18日宣布已將核二廠再運轉計畫正式提送至核安全會審查。資料照。(Rti)"></div>
+
+台電18日宣布已將核二廠再運轉計畫正式提送至核安全會審查。資料照。(Rti)
+
 台電今天(18日)宣布已將核二廠再運轉計畫正式提送至核安全會審查，並強調會依法辦理送審程序，且提送計畫不代表已獲准重啟，核二廠正進行自主安全檢查，將堅守「核安第一」的最高原則，以嚴謹、務實的態度完成各項檢查、評估及必要改善，並全力配合審查。
 
 台電說明，核二廠再運轉計畫是依《核子反應器設施運轉執照申請審核辦法》第16條之1規定提交核安會審查。本次計畫內容包括機組現況與計畫排程、人力配置及訓練、設施再運轉工項及定期維護、運轉期間規範規劃、品質查證及稽查計畫等五大面向。
@@ -16,7 +102,7 @@
 
 台電強調，會秉持核安至上原則推動再運轉計畫，並持續依核安會要求，提報必要審查資料。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fe2e95ca9-5087-444d-9fe3-5045c49531c8.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/e2e95ca9-5087-444d-9fe3-5045c49531c8.jpg?w=1200&ssl=1&quality=75"></div>
 
 央行理監事會明登場 林伯豐：通膨控制得宜 不應升息
 
@@ -38,11 +124,11 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -54,7 +140,7 @@
 
 [Rti央廣新聞] 為讓民眾在農曆春節前領到普發現金新台幣1萬元，立法院朝野黨團今天(18日)協商達成共識，將普發現金...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fae10a2e6-123a-471c-bfa8-1de4fd45109f.jpg&q=75" alt="行政院長卓榮泰18日出席第9屆「政府服務獎」頒獎典禮，表示樂見普發現金1萬元預算先行動支，但仍盼明年度中央政府總預算能如期完成審議。(楊文君攝)"></div><p align="center"><em>行政院長卓榮泰18日出席第9屆「政府服務獎」頒獎典禮，表示樂見普發現金1萬元預算先行動支，但仍盼明年度中央政府總預算能如期完成審議。(楊文君攝)</em></p>
+<div align="center"><img src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ae10a2e6-123a-471c-bfa8-1de4fd45109f.jpg?w=1200&ssl=1&quality=75" alt="行政院長卓榮泰18日出席第9屆「政府服務獎」頒獎典禮，表示樂見普發現金1萬元預算先行動支，但仍盼明年度中央政府總預算能如期完成審議。(楊文君攝)"></div><p align="center"><em>行政院長卓榮泰18日出席第9屆「政府服務獎」頒獎典禮，表示樂見普發現金1萬元預算先行動支，但仍盼明年度中央政府總預算能如期完成審議。(楊文君攝)</em></p>
 
 為讓民眾在農曆春節前領到普發現金新台幣 1 萬元，立法院朝野黨團今天 (18 日 ) 協商達成共識，將普發現金預算先行動支的提案交付院會表決。行政院長卓榮泰下午表示，能讓國人在春節前共享人工智慧 (AI) 紅利當然很好，但若能在法定期限內完成整部總預算審議，才是最理想的情況。
 
@@ -72,117 +158,21 @@
 
 卓榮泰則期許各機關善用 AI 減輕公務人員的工作負擔，提升為民服務效率，同時打破機關本位，讓民眾透過單一窗口就能享有一條龍的服務。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F1a76b3a7-71d1-4bf7-ad7e-0b612ee77f6d.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/16dbd152-92f6-4bb6-a644-7c7ddbc2ebb2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Ffaf9dbfb-48ad-43a2-8f6f-27921c515814.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/1a76b3a7-71d1-4bf7-ad7e-0b612ee77f6d.jpg?w=1200&ssl=1&quality=75"></div>
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 林信吾殺警案二審改判無期 台南高分檢將上訴
-
-*2026-12-18 16:08｜陳怡君*
-
-[Rti央廣新聞] 明德外役監逃犯林信吾2022年8月殺警奪槍，造成2名警員殉職，一審判處死刑，二審改判無期徒刑，台灣高等...
-
-林信吾殺警案二審改判無期 台南高分檢將上訴
-
-2026-12-18 16:08(12-18 16:12更新)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1b1220db-bfbd-498c-95e1-86b5aa8ef463.jpg&q=75" alt="明德外役監逃犯林信吾2022年殺警奪槍，造成2名警員殉職，一審判死刑、二審改判無期徒刑，台南高分檢表示將提起上訴。法院示意圖。(Pexels)"></div>
-
-明德外役監逃犯林信吾2022年殺警奪槍，造成2名警員殉職，一審判死刑、二審改判無期徒刑，台南高分檢表示將提起上訴。法院示意圖。(Pexels)
-
-今天(18日)表示，高度遺憾及難以認同，影響人民對司法的信賴，將在收到判決書後上訴。
-
-明德外役監逃犯林信吾2022年8月殺警奪槍，造成2名警員殉職，一審判處死刑，二審改判無期徒刑，台灣高等檢察署台南檢察分署
-
-指出，台灣高等法院台南分院就林信吾殺害警員凃明誠、曹瑞傑案，撤銷原判死刑而改判無期徒刑，和多數民眾法感背離，正義天秤遭受質疑。
-
-台南高分檢表示，檢方尊重憲法法庭「113年憲判字第8號判決」所定嚴格適用標準，也認同死刑應審慎，但死刑審慎適用，不等於在情節已達最嚴重程度、被告無減輕責任事由時，一概不予適用。
-
-台南高分檢強調，此案涉及兩條人命，被害人更是執行公務維護社會治安的警察，無期徒刑是否足以評價被告罪責，將提起上訴，由最高法院釐清。檢方也對殉職員警家屬承受悲痛深表同情，已請財團法人犯罪被害人保護協會台灣台南分會持續全力提供協助。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F20261218000053.jpg&q=75"></div>
-
-林信吾改判無期 台南高分院：罹患精神障礙非全無更生機會
-
-明德外役監逃犯林信吾2022年8月殺警奪槍，2名警員殉職，一審判死，全案上訴二審，台灣高等法院台南分院以被告罹患精神障礙，並非全無更生改善及再社會化可能性，今天(18日)改判無期徒刑。 台南高分院今天宣判，原判決關於強盜殺人罪之罪刑、沒收及定應執行刑部分，均撤銷。林信吾犯強盜殺人罪，處無期徒刑，褫奪公權終...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F20261218000022.jpg&q=75"></div>
-
-林信吾殺2警改判無期 受害家屬難接受當場昏倒
-
-明德外役監逃犯林信吾2022年殺警奪槍，2名員警殉職，一審判死。台灣高等法院台南分院今天(18日)改判無期徒刑，殉職警員家屬聽判後當場昏倒，痛批這不是寬容，是對犯罪的變相縱容。 林信吾2022年8月殺害警員凃明誠、曹瑞傑，台南地方法院2023年11月判處死刑，全案上訴二審。台南高分院今天改判無期徒刑，到場聽判的凃明...
-
-明晚變天 入冬首波冷氣團南下 最低溫下探10度
-
-賴總統再喊話立院儘速審議總預算 盼普發1萬農曆年前入袋
-
-吳德榮：20日冷空氣南下 台北低溫探14度以下
-
-企業導入AI不能直接裁員 國內已有2起官司勞工勝訴
-
-法輪功創辦人律師證實 美政府搜索神韻舞團紐約總部
-
-為提供您更好的網站服務，本網站使用cookies。 若您繼續瀏覽網頁即表示您同意我們的cookies政策，進一步了解隱私權政策。
+<div align="center"><img src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/faf9dbfb-48ad-43a2-8f6f-27921c515814.jpg?w=1200&ssl=1&quality=75"></div>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### Netflix拿下兩屆世足賽轉播權 在美首度全數付費觀看
-
-*2026-12-18 16:08｜林宥岑*
-
-[Rti央廣新聞] 影音串流平台Netflix於17日證實，已取得2030年及2034年國際足球總會（FIFA）世界盃足球賽的美國轉播...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa2f1808d-e1d8-4c31-bb52-d9d2f9f87066.jpg&q=75" alt="影音串流平台Netflix於17日證實，已取得2030年及2034年國際足球總會（FIFA）世界盃足球賽的美國轉播權。(法新社）"></div><p align="center"><em>影音串流平台Netflix於17日證實，已取得2030年及2034年國際足球總會（FIFA）世界盃足球賽的美國轉播權。(法新社）</em></p>
-
-影音串流平台Netflix於17日證實，已取得2030年及2034年國際足球總會（FIFA）世界盃足球賽的美國轉播權。這將是世界盃足球賽首次在美國採取全數賽事付費觀看的模式，引發美國政界人士對賽事觀看權益的關注。
-
-根據法新社的報導，Netflix表示，這項協議涵蓋未來兩屆世界盃足球賽在美國的英語及西班牙轉播權，每屆104場賽事都將進行即時轉播，所有訂閱方案的用戶均可觀看。此外，Netflix也計畫讓全美數萬家酒吧、餐廳以及其他公共場所免費播放賽事，讓球迷能夠共同觀賞。
-
-不過，這項協議也引發反對聲浪。美國民主黨籍聯邦成員萊恩（Pat Ryan）呼籲FIFA及Netflix，應透過廣告支援的方式，提供球迷免費觀看男子及女子世界盃足球賽的管道。紐約市長曼達尼（ Zohran Mamdani）先前也在X上表示，屬於全民的足球運動，不應受到付費門檻的限制。
-
-Netflix此次是在與美國福斯電視網（FOX）的競標中勝出。根據美國媒體報導，這項轉播權的交易金額介於35億至40億美元。
-
-足球運動在美國的熱度持續攀升。今年福斯電視網的世界盃足球賽收視人數較2022年增加116%，其中西班牙與阿根廷的冠軍賽，更吸引近4000萬名觀眾收看，創下歷史新高。
-
-近年包括Netflix在內的影音串流平台，正積極拓展體育賽事直播業務。Netflex此前，已與美國國家美式足球聯盟（NFL）及世界摔角娛樂（WWE）達成合作協議，此次取得世界盃足球賽轉播權，也反映出串流平台與傳統電視媒體在體育轉播市場的競爭日益激烈。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Ff0e5b999-a5a1-4eaf-95d2-195dc7643783.jpg&q=75"></div>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -222,11 +212,11 @@ Netflix此次是在與美國福斯電視網（FOX）的競標中勝出。根據�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -292,11 +282,11 @@ Netflix此次是在與美國福斯電視網（FOX）的競標中勝出。根據�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -344,11 +334,11 @@ Netflix此次是在與美國福斯電視網（FOX）的競標中勝出。根據�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -378,11 +368,11 @@ Netflix此次是在與美國福斯電視網（FOX）的競標中勝出。根據�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -426,11 +416,11 @@ Netflix此次是在與美國福斯電視網（FOX）的競標中勝出。根據�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -482,11 +472,11 @@ Netflix此次是在與美國福斯電視網（FOX）的競標中勝出。根據�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -524,9 +514,9 @@ Netflix此次是在與美國福斯電視網（FOX）的競標中勝出。根據�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
@@ -560,11 +550,11 @@ Netflix此次是在與美國福斯電視網（FOX）的競標中勝出。根據�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -602,11 +592,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -648,9 +638,9 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
@@ -694,11 +684,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -734,11 +724,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -768,9 +758,9 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
@@ -824,11 +814,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -862,11 +852,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -906,11 +896,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -934,11 +924,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -978,11 +968,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1034,11 +1024,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1078,11 +1068,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1118,9 +1108,9 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
@@ -1182,9 +1172,9 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
@@ -1212,9 +1202,9 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
@@ -1256,11 +1246,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1316,9 +1306,9 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
@@ -1400,11 +1390,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1478,9 +1468,9 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
@@ -1526,11 +1516,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1566,9 +1556,9 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
@@ -1610,11 +1600,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1656,11 +1646,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1688,11 +1678,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1732,9 +1722,9 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
@@ -1802,9 +1792,9 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
@@ -1834,9 +1824,9 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
@@ -1866,11 +1856,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1898,9 +1888,9 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
@@ -1938,11 +1928,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1970,11 +1960,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -2006,11 +1996,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -2050,11 +2040,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -2084,11 +2074,11 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -2140,11 +2130,11 @@ AI融資卡關，產業疑慮未除，費半指數重挫3.07%，拖累台股今�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -2172,11 +2162,11 @@ AI融資卡關，產業疑慮未除，費半指數重挫3.07%，拖累台股今�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -2212,9 +2202,9 @@ AI融資卡關，產業疑慮未除，費半指數重挫3.07%，拖累台股今�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
 
@@ -2278,10 +2268,10 @@ AI融資卡關，產業疑慮未除，費半指數重挫3.07%，拖累台股今�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75" alt="宇宙軒嘩道-島嶼音樂祭事410x260"></div><p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75" alt="《短波時代》410x260"></div><p align="center"><em>《短波時代》410x260</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75" alt="金牌神隊友410x260"></div><p align="center"><em>金牌神隊友410x260</em></p>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台

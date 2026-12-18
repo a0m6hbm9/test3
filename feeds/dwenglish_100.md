@@ -1,3 +1,43 @@
+### Mudslide in Peruvian Andes causes death and destruction
+
+*2026-12-18 08:47*
+
+Search and rescue operations are underway after a mudslide killed at least 19 people. Almost two dozen homes have been destroyed.
+
+標籤：News
+
+
+---
+### US Congress votes overwhelmingly to ban Chinese cars
+
+*2026-12-18 08:31*
+
+The US House of Representatives and Senate have approved a bill to keep Chinese automobiles out of the US market for at least 15 years. It now needs President Donald Trump's assent.
+
+標籤：News
+
+
+---
+### Why UN's search for a new leader has proven to be so difficult
+
+*2026-12-18 08:29*
+
+UN Secretary-General Antonio Guterres's term ends in two weeks. Despite having a year to decide, the Security Council still can't agree on a successor. How did we get here, and what happens next?
+
+標籤：World
+
+
+---
+### India news: West Bengal coal mine blast toll rises to 42
+
+*2026-12-18 08:20*
+
+Three people have been arrested, and the rescue chief says hope of finding survivors is fading. Meanwhile, PM Modi and Ukrainian President Zelenskyy discussed peace efforts. DW has the latest.
+
+標籤：News
+
+
+---
 ### Germany news: States weigh legal grounds for AfD ban
 
 *2026-12-18 08:08*
@@ -155,46 +195,6 @@ International companies use IT staff in Pakistan to keep labor costs low. It hel
 India's dependence on imported energy has become a major foreign policy and economic challenge, as the conflict in the Middle East disrupts oil and gas supplies.
 
 標籤：World
-
-
----
-### Ukraine: Zelenskyy in Brussels as Trump takes 'Russia's side'
-
-*2026-12-17 14:00*
-
-Ukraine's Volodymyr Zelenskyy is in Brussels for talks with EU and NATO partners as support from the US fades and Donald Trump makes clear he is uninterested in helping Kyiv fend off Russian aggression.
-
-標籤：News
-
-
----
-### EU hits TikTok with record fine over addictive design
-
-*2026-12-17 13:38*
-
-The EU has imposed a record €1.91 billion fine on TikTok over its addictive design. Regulators want the video-sharing platform to disable features that encourage compulsive use and disrupt children's sleep.
-
-標籤：News
-
-
----
-### UK PM Andy Burnham vows to abolish the House of Lords
-
-*2026-12-17 13:09*
-
-British Prime Minister Andy Burnham unveiled plans to replace the House of Lords with an elected Senate. He has said he also wants to undo 40 years of damage he blames on deregulation and privatization.
-
-標籤：News
-
-
----
-### France honors Holocaust survivor, amid row over far-right attendees
-
-*2026-12-17 12:04*
-
-A national tribute honoring Holocaust survivor Ginette Kolinka has divided France, with the far-right National Rally (RN) insisting members attend and her family calling RN's presence "an outrage to her memory."
-
-標籤：News
 
 
 ---

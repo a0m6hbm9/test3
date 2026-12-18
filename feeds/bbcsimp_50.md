@@ -256,7 +256,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 ---
 ### 愛潑斯坦案否決被推翻、盧特尼克質詢 特朗普將面臨的嚴峻挑戰
 
-*2026-12-18 03:31｜更新：2026-12-18 03:35*
+*2026-12-18 03:31｜更新：2026-12-18 08:45*
 
 美國國會罕見跨黨派反擊，近乎一致推翻特朗普（川普）否決，強制公開更多愛潑斯坦檔案。商務部長盧特尼克也遭兩黨嚴加質詢，凸顯總統權威受不小挑戰。
 
@@ -274,7 +274,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75" alt="水平分隔線"></div><p align="center"><em>水平分隔線</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptv20z.jpg.webp&q=75" alt="音頻加註文字， BBC北美事務主編史密斯解釋了推翻愛潑斯坦文件否決權的歷史性投票。（英文影片）"></div><p align="center"><em>音頻加註文字， BBC北美事務主編史密斯解釋了推翻愛潑斯坦文件否決權的歷史性投票。（英文影片）</em></p>
+此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
 唐納德·特朗普剛剛體會到，當國會對他採取對抗態度時是什麼感覺。
 
@@ -292,7 +292,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 幾乎在盧特尼克與參議院質詢者交鋒的同時，共和民主兩黨歷史性團結起來，推翻特朗普深夜對一項法案的否決。該法案強制官員公開更多與已故性犯罪者愛潑斯坦相關的政府檔案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0myjxdq.jpg.webp&q=75" alt="音頻加註文字， 美國愛潑斯坦性侵案：今年2月最新文件涉及英國王室前成員安德魯與富商馬斯克"></div><p align="center"><em>音頻加註文字， 美國愛潑斯坦性侵案：今年2月最新文件涉及英國王室前成員安德魯與富商馬斯克</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptws92.jpg.webp&q=75" alt="音頻加註文字， 「沒什麼好隱瞞的」：特朗普在國會推翻對愛潑斯坦法案的否決後首次發表評論（英文影片）"></div><p align="center"><em>音頻加註文字， 「沒什麼好隱瞞的」：特朗普在國會推翻對愛潑斯坦法案的否決後首次發表評論（英文影片）</em></p>
 
 乍看之下，很難從政治角度理解，特朗普為何讓自己陷入如此戲劇性的譴責。這似乎註定會引發對總統動機的質疑，尤其因為他的決定是在最後一刻才做出。
 
@@ -308,7 +308,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 他還說這是浪費政府資源，政治人物應該把注意力轉向更重要的事務，又聲稱愛潑斯坦——其與權貴的關係已廣為人知——是民主黨人，而他自己沒有什麼可隱藏的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptws92.jpg.webp&q=75" alt="音頻加註文字， 「沒什麼好隱瞞的」：特朗普在國會推翻對愛潑斯坦法案的否決後首次發表評論（英文影片）"></div><p align="center"><em>音頻加註文字， 「沒什麼好隱瞞的」：特朗普在國會推翻對愛潑斯坦法案的否決後首次發表評論（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0myjxdq.jpg.webp&q=75" alt="音頻加註文字， 美國愛潑斯坦性侵案：今年2月最新文件涉及英國王室前成員安德魯與富商馬斯克"></div><p align="center"><em>音頻加註文字， 美國愛潑斯坦性侵案：今年2月最新文件涉及英國王室前成員安德魯與富商馬斯克</em></p>
 
 美國總統在 Truth Social 寫道：「這項法案按目前寫法是一場違憲災難，我無法批准它，因為『維護、保護並捍衛美國憲法』是我的莊嚴職責。」
 

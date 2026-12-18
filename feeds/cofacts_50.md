@@ -1,3 +1,11 @@
+### https://vivatok.com/x22/%E5%90%B3%E9%87%91%E8%9F%AC
+
+*2026-12-18 08:20｜Cofacts 真的假的（社群查核資料）*
+
+https://vivatok.com/x22/%E5%90%B3%E9%87%91%E8%9F%AC
+
+
+---
 ### 涉吸金9.3億！「ZONE Wallet」負責人潛逃　11幹部聲押禁見 | TVBS | LINE TODAY
 
 *2026-12-18 08:07｜Cofacts 真的假的（社群查核資料）*
@@ -1379,11 +1387,3 @@ WorkHub
 *2026-12-17 14:37｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/EyPRWgwErGo
-
-
----
-### https://www.facebook.com/share/v/1ESyvrj9bV/
-
-*2026-12-17 14:13｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1ESyvrj9bV/

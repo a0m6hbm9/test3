@@ -1,3 +1,13 @@
+### Quick hits: Another Smudge spectacular as Latham gives him a life
+
+*2026-12-18 08:34*
+
+Steve Smith's glorious catch in the first session is made all the more painful for New Zealand as Tom Latham drops his opposing captain late on day two. Here are the quick hits from the second Test at the Adelaide Oval.
+
+標籤：Cricket、Sport
+
+
+---
 ### Landlord seeks to keep Rundle Mall's David Jones store open
 
 *2026-12-18 08:10*
@@ -10,7 +20,7 @@ Property investor Precision Group says it is hopeful of securing a future for th
 ---
 ### Breaking: Nearly 5,000 people affected by AMP Bank cyber attack
 
-*2026-12-18 07:58｜Nassim Khadem*
+*2026-12-18 07:58｜Nassim Khadem and Yiying Li*
 
 Financial services giant AMP Bank is the latest victim of Australian businesses targeted by cybercriminals, with the data of nearly 5,000 people leaked.
 
@@ -118,7 +128,7 @@ Initial reviews of the Department of Justice's recent data breach have confirmed
 
 
 ---
-### Helen Haines describes her recovery as the toughest battle of her life
+### Helen Haines describes recovery as 'toughest battle of my life'
 
 *2026-12-18 05:52*
 
@@ -235,13 +245,3 @@ The comments were among newly declassified files which also include reactions to
 A District Court judge finds Jack Bowd, 25, was driving a speeding ute that crashed head-on into a van on the Newell Highway south of Dubbo, killing four people.
 
 標籤：Courts、Road Accidents and Incidents、Police
-
-
----
-### Woman accused of antisemitic comment on netball court pleads not guilty
-
-*2026-12-18 04:27｜Jamie McKinnell*
-
-The Sydney woman's defence team argues she was subject to a "public hearing on the court" and questioned the reliability of witness statements.
-
-標籤：Courts

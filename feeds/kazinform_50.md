@@ -172,35 +172,33 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 
 ---
-### 阿拉木图跻身联合国城市数字化服务全球15强
+### 12款哈萨克斯坦游戏项目上线国际平台
 
-*2026-12-18 07:29*
+*2026-12-18 12:34*
 
-中文
+12:34, 18 12月 2026
 
-* 分析
+（哈萨克国际通讯社讯）据哈萨克斯坦人工智能和数字发展部消息，国际创新集群Astana Hub日前公布了GamePreneurs加速器项目的结业成果。共有15支团队在项目中展示了各自的游戏作品，其中12个项目已成功上线App Store、Google Play、Steam及Meta Quest Store等国际平台，面向全球用户开放。
 
-07:29, 18 12月 2026
+旨在支持电子游戏开发者、推动游戏产业发展的GamePreneurs项目于2026年9月启动。项目共收到107份申请，最终遴选出80名参与者组成24支团队，其中来自15支团队的43名开发者顺利进入决赛。在为期三个月的时间里，参与者在导师指导下完成了从概念设计、原型开发到测试、市场调研及成品发布的全流程。
 
-（哈萨克国际通讯社讯）在联合国城市数字化服务最新排名中，阿拉木图在全球194座城市中位列第12位，两年内排名提升15位。哈萨克斯坦科学和高等教育部部长萨亚萨特·努尔别克（Саясат Нұрбек）在其Telegram账号上发布了这一消息。
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/8beee1c8-972d-4716-ab98-651c3e1a7108.webp?w=800&ssl=1&quality=75" alt="Image 1: 12 казахстанских игровых проектов вышли на международные платформы"></div><p align="center"><em>Image 1: 12 казахстанских игровых проектов вышли на международные платформы</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/c4348495-9fe8-4e19-9db1-fe6e7211bbd1.avif?w=800&ssl=1&quality=75" alt="Image 6: Алматы"></div><p align="center"><em>Image 6: Алматы</em></p>
+Фото: Министерство искусственного интеллекта и цифрового развития РК
 
-Фото: акимат Алматы
+Astana Hub首席执行官马格詹·马季耶夫表示：
 
-据努尔别克介绍，2024年，阿拉木图在该榜单中位列第27位，2026年则升至第12位。该市的地方在线服务指数（LOSI）由0.8021升至0.9604（满分为1）。
+> “哈萨克斯坦总理沃勒扎斯·别克帖诺夫曾强调，支持本国游戏开发者、为打造具有竞争力的哈萨克斯坦游戏产业创造条件至关重要。Astana Hub正通过GamePreneurs等新项目持续推进这一方向。我们共收到107份申请，这充分说明社会各界对游戏产业的关注度正在不断提升。项目结业后，已有12个游戏项目上线国际平台并面向全球受众。我们致力于提升本国游戏产业的出口潜力，推动哈萨克斯坦游戏走向世界市场。”
 
-凭借这一成绩，阿拉木图与伦敦、东京、哥本哈根和上海并列第12位。
+在众多作品中，移动端游戏《Pushup RPG》尤为引人注目。玩家可通过智能手机摄像头完成健身动作来操控游戏角色。该游戏在加速器所有参训项目中展现出最佳的用户留存率，并入围2026年AI & Digital Bridge Awards“创意产业最佳项目”提名短名单。
 
-联合国地方在线服务指数旨在评估各城市数字化政务服务的发展水平。评估内容涵盖在线服务的可及性、信息透明度、居民参与城市治理的渠道、数字基础设施以及居民使用电子服务的能力等。2026年评估涉及六大领域的101项指标。
+此外，该项目的12款作品还在2026年AI & Digital Bridge国际科技论坛上进行了展示。其中，《Bush Escape》《Pushup RPG》和《Tower Hero》在路演环节胜出，《PolyCity》荣获特别奖项。
 
-努尔别克指出，数字化转型的首要目标是提高居民生活质量。他还向人工智能与数字发展部、阿拉木图市政府以及为推动城市数字化服务发展作出贡献的专业人员表示祝贺。
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/6ff7ebf4-1a43-4e08-bf6e-0285c50afe1b.webp?w=800&ssl=1&quality=75" alt="Image 2: 12 казахстанских игровых проектов вышли на международные платформы"></div><p align="center"><em>Image 2: 12 казахстанских игровых проектов вышли на международные платформы</em></p>
 
-努尔别克表示，这一成绩表明，哈萨克斯坦在数字化领域开展的系统性工作得到了国际社会的认可。
+在Demo Day决赛活动上，开发者们向Take Top Entertainment、Doomers Publishing和HANUMANGAMES等游戏发行公司代表展示了作品，并就产品的商业潜力及规模化发展前景获得了专业评估。十支决赛团队还获得了与发行商进行一对一洽谈的机会，以探讨后续合作与游戏推广事宜。
 
-木合塔尔 木拉提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+GamePreneurs项目旨在打造专业的电子游戏开发者社区，并为哈萨克斯坦游戏工作室进入国际市场创造有利条件。
 
 
 ---
@@ -306,6 +304,168 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 
 ---
+### 镜头记录G20峰会：托卡耶夫总统迈阿密之行精彩回顾
+
+*2026-12-18 12:17*
+
+12:17, 18 12月 2026
+
+（哈萨克国际通讯社讯）应美国总统唐纳德·特朗普邀请，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫于12月12日至15日赴迈阿密出席二十国集团（G20）峰会。峰会期间，国家元首出席多场重要会议，与多国领导人、国际机构负责人及美国知名企业高管举行会晤，就经贸投资、科技创新、能源开发、交通物流等领域合作展开深入交流。哈通社通过一组图片，带领读者回顾总统此次迈阿密之行的重要时刻。
+
+当地时间12月12日晚，托卡耶夫总统抵达美国迈阿密，开启G20峰会之行。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/504112d1-0f54-4cbd-9be2-ea29e13c4d9a.webp?w=800&ssl=1&quality=75" alt="Image 1: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 1: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+Photo credit: Akorda
+
+12月13日，国家元首密集会见美国多家大型企业负责人，重点讨论投资项目及拓展合作的新方向。
+
+托卡耶夫总统此次美国工作访问的首场会晤，是与美国空气产品公司（Air Products）副总裁瓦茨拉夫·哈兰特举行的会谈。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/25c5f270-f9a1-4431-84a6-cf1436188d8a.webp?w=800&ssl=1&quality=75" alt="Image 2: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 2: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+会谈期间，托卡耶夫指出，哈萨克斯坦高度重视自然资源深加工及高附加值产品生产规模的扩大。这些发展目标与美国担任G20轮值主席国期间确定的促进经济增长、保障能源供应及推动创新等优先方向相契合。
+
+双方重点讨论了在阿特劳地区建设天然气加工及石油化工产业集群联合项目的前景。新的生产基地将利用卡沙甘油田的原料开展生产。
+
+为进一步深化医疗卫生领域合作，托卡耶夫总统会见了通用电气医疗集团（GE HealthCare）总裁菲利普·拉克利夫。双方重点讨论了哈萨克斯坦政府与该公司就推进医疗设备本土化生产联合项目达成的协议落实情况。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/918a87d0-ebb0-4cde-b20c-840e1adfdbb3.webp?w=800&ssl=1&quality=75" alt="Image 3: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 3: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+托卡耶夫表示，哈萨克斯坦不仅希望在国内实现医疗设备组装，还重视技术转让、提高产品本地化比例以及培养自主工程技术能力。
+
+总统指出，哈萨克斯坦有望成为通用电气医疗集团在中亚地区的生产和服务中心，为中亚及周边市场提供产品和服务。
+
+航天领域合作同样是此次访问的重要议题之一。
+
+托卡耶夫总统会见了美国国家航空航天局（NASA）局长贾里德·艾萨克曼，表示哈萨克斯坦高度重视加强与美国在科学、先进技术及太空探索领域的伙伴关系。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/8089e226-ba88-4473-9697-52b9f4f829da.webp?w=800&ssl=1&quality=75" alt="Image 4: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 4: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+国家元首指出，哈萨克斯坦加入旨在为全人类福祉探索月球、火星及其他天体的《阿尔忒弥斯协定》（Artemis Accords），是一项重要且适时作出的决定。
+
+艾萨克曼愉快地回顾了今年夏季为参加搭载美国国家航空航天局宇航员的火箭在拜科努尔航天发射场发射活动而访问哈萨克斯坦的经历，并对两国航天领域合作进一步深化表示信心。
+
+随后，托卡耶夫总统会见了富兰克林邓普顿集团（Franklin Templeton）首席执行官珍妮·约翰逊。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/d48600d9-15d5-4fc5-8403-9ce10aaabd3d.webp?w=800&ssl=1&quality=75" alt="Image 5: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 5: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+国家元首高度评价双方已建立的合作关系，并表示愿进一步扩大合作范围。
+
+托卡耶夫介绍了哈萨克斯坦正在推进的“全民建设”大型基础设施建设计划和“数据中心谷”项目，并邀请该公司参与这些对哈萨克斯坦具有战略意义的项目投资。
+
+农业领域合作也受到重点关注。
+
+托卡耶夫总统与约翰迪尔公司（John Deere）全球农业机械业务部门总裁迪安娜·科瓦尔就进一步深化合作的前景交换了意见。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/d4d8d784-22d6-4e5e-97b8-7adb3179ade3.webp?w=800&ssl=1&quality=75" alt="Image 6: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 6: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+总统表示，哈萨克斯坦将约翰迪尔公司视为提高农业生产效率、发展高附加值产品生产以及推动本土企业融入全球供应链的重要合作伙伴。
+
+国家元首还强调了落实双方战略伙伴关系协议的重要性。根据协议，未来5年内计划在哈萨克斯坦生产至少3000台农业机械设备。
+
+人工智能及数字技术领域合作成为此次访问的另一大亮点。
+
+托卡耶夫总统会见了OpenAI联合创始人兼首席执行官萨姆·奥尔特曼。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/17a41ef4-365e-4e9d-90f4-77ca0eda9a7d.webp?w=800&ssl=1&quality=75" alt="Image 7: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 7: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+国家元首高度重视哈萨克斯坦与OpenAI之间快速发展的合作关系，指出双方仍拥有广阔的合作空间，并邀请OpenAI成为哈萨克斯坦建设现代化数据中心的战略技术合作伙伴。
+
+数字化与人工智能领域的合作谈判随后继续展开。哈萨克斯坦与亚马逊云科技（Amazon Web Services，简称AWS）就发展混合云基础设施达成协议。相关基础设施有望成为政府及商业服务数字化转型的重要支撑。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/c5d76f26-fa61-4d06-9497-56cf3046bdbe.webp?w=800&ssl=1&quality=75" alt="Image 8: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 8: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+Photo credit: TRK LAB
+
+在当天紧凑的工作日程中，美国国务卿马尔科·鲁比奥还为托卡耶夫总统举行了正式午宴。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/b59b23d4-5e73-457e-840b-4859296c33de.webp?w=800&ssl=1&quality=75" alt="Image 9: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 9: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+美国政府多名高级官员出席活动。双方就进一步深化哈美扩大版战略伙伴关系的前景进行了讨论，并指出，两国合作已提升至前所未有的水平。
+
+G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特朗普国家多拉尔度假村（Trump National Doral）举行。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/82691c8d-a32b-49b9-b2ba-0556c81be1cc.webp?w=800&ssl=1&quality=75" alt="Image 10: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 10: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+托卡耶夫总统在发言中首先感谢美国总统邀请其出席此次具有历史意义的峰会，并就美国独立250周年向特朗普总统表示祝贺。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/ee2de6a1-2879-446b-822b-ee6857ab8687.webp?w=800&ssl=1&quality=75" alt="Image 11: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 11: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+国家元首围绕协调经济增长、减少经济监管以及维护各国国家利益等问题阐述了哈萨克斯坦的立场。
+
+此外，托卡耶夫还向与会各方介绍了“全民建设”计划。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/a3c65232-e63f-4c75-a20c-9c123f424376.webp?w=800&ssl=1&quality=75" alt="Image 12: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 12: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+根据该计划，哈萨克斯坦将汇聚公共和私人投资者的力量，在全国各地区推进基础设施建设。
+
+除出席G20峰会相关会议外，托卡耶夫总统还利用此次访问机会开展了密集的双边外交活动。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/5e1832e8-ac44-4554-ac8d-75c9ae786c53.webp?w=800&ssl=1&quality=75" alt="Image 13: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 13: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+在与亚美尼亚总理尼科尔·帕希尼扬举行的会晤中，双方讨论了双边合作前景及地区议程中的热点问题。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/0ee77e69-728b-4894-a4f5-c1fa8bd11502.webp?w=800&ssl=1&quality=75" alt="Image 14: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 14: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+在会见荷兰首相罗布·耶滕时，托卡耶夫指出，哈萨克斯坦将荷兰视为在欧盟的重要合作伙伴之一。双方重点讨论了经贸及投资合作。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/300e3614-3001-48d4-a307-587d4074c53b.webp?w=800&ssl=1&quality=75" alt="Image 15: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 15: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+在与芬兰总统亚历山大·斯图布举行的会谈中，国家元首指出，两国已在多个领域建立合作关系，并特别强调了进一步深化经贸合作的巨大潜力。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/09543ea3-92b6-4e39-8664-3f34d6d101a9.webp?w=800&ssl=1&quality=75" alt="Image 16: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 16: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+在会见波兰总统卡罗尔·纳夫罗茨基时，托卡耶夫表示，哈方愿与波方进一步加强合作，共同推进人工智能、数字化、农业、能源及制药等领域的联合项目。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/0542370e-8529-43ee-835b-2ce0a63d9697.webp?w=800&ssl=1&quality=75" alt="Image 17: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 17: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+此外，峰会期间，托卡耶夫总统还分别与土耳其总统雷杰普·塔伊普·埃尔多安、日本首相高市早苗、德国总理弗里德里希·默茨、阿塞拜疆总统伊利哈姆·阿利耶夫、埃及总统阿卜杜勒-法塔赫·塞西、巴西总统路易斯·伊纳西奥·卢拉·达席尔瓦、肯尼亚总统威廉·鲁托以及欧洲理事会主席安东尼奥·科斯塔进行了简短交流。
+
+此次访问期间，具有重要地缘经济意义的成果之一，是签署关于发展“特朗普国际和平与繁荣之路”（TRIPP）运输项目的宣言。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/092fcff7-e001-4705-a742-769638c2dd0c.webp?w=800&ssl=1&quality=75" alt="Image 18: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 18: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+哈萨克斯坦参与该项目，将有助于进一步巩固其作为欧亚大陆重要交通物流枢纽的地位，并推动跨大陆运输走廊多元化发展。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/8193c79d-ecc0-41fe-b5b6-6d0c866da0b0.webp?w=800&ssl=1&quality=75" alt="Image 19: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 19: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+与此同时，该项目也将为哈萨克斯坦大型企业参与铁路和公路建设，以及提供铁路车辆、钢轨产品和建筑材料等创造新的机遇。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/f09935d6-388c-4f09-ba23-8240dd6ec7fd.webp?w=800&ssl=1&quality=75" alt="Image 20: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 20: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+有关签署UFC赛事举办协议的消息，也是此次访问期间备受关注的成果之一。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/8b7975e6-2496-48fb-8391-0646767c6308.webp?w=800&ssl=1&quality=75" alt="Image 21: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 21: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+此外，托卡耶夫总统向美国总统唐纳德·特朗普授予哈萨克斯坦最高国家荣誉——“金鹰”勋章（Алтын Қыран），成为此次访问中具有重要象征意义的时刻。
+
+在迈阿密期间，托卡耶夫总统还与欧洲机构及多个欧洲国家领导人举行了会谈。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/9abce669-e939-4344-b366-75d9bb2e0dbf.webp?w=800&ssl=1&quality=75" alt="Image 22: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 22: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+在会见欧盟委员会主席乌尔苏拉·冯德莱恩时，双方就进一步扩大经贸、投资及交通物流领域合作交换了意见。
+
+双方强调了落实此前达成的各项协议，以及进一步深化哈萨克斯坦与欧盟伙伴关系的重要性。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/0e86714a-1010-4b1c-8f80-14b2dc55cf7b.webp?w=800&ssl=1&quality=75" alt="Image 23: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 23: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+随后，托卡耶夫总统会见了接任G20轮值主席国领导人职务的英国首相安迪·伯纳姆。
+
+国家元首对英国将人工智能监管确定为担任G20轮值主席国期间的优先方向之一表示支持。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/29c4bc91-b817-41ee-92c6-bbcd9034b6d7.webp?w=800&ssl=1&quality=75" alt="Image 24: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 24: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+托卡耶夫总统在迈阿密的一系列会晤以同法国总统埃马纽埃尔·马克龙举行会谈收官。
+
+两国元首就扩大能源、工业、农业、制药、人工智能及数字化等领域合作的可能性进行了讨论。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/d4c987e6-e034-4a0a-8ef8-7fb2b5363db2.webp?w=800&ssl=1&quality=75" alt="Image 25: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement"></div><p align="center"><em>Image 25: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+短短数日的迈阿密之行，涵盖了政治外交、经贸投资、基础设施建设及科技创新等多个领域。一系列高层会晤与务实谈判，为哈萨克斯坦拓展国际伙伴关系、推动新项目落地以及深化多领域合作开辟了新的空间。
+
+
+---
 ### 哈萨克斯坦矿产开采量位居全球第12位
 
 *2026-12-18 11:06*
@@ -374,7 +534,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -408,7 +568,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -484,7 +644,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -602,7 +762,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -708,7 +868,7 @@ Major赛事是在《反恐精英2》游戏开发商Valve公司官方支持下举
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -738,7 +898,7 @@ Major赛事是在《反恐精英2》游戏开发商Valve公司官方支持下举
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -804,7 +964,7 @@ Major赛事是在《反恐精英2》游戏开发商Valve公司官方支持下举
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1292,11 +1452,13 @@ Major赛事是在《反恐精英2》游戏开发商Valve公司官方支持下举
 ---
 ### 2027年哈萨克斯坦车价走势如何？汽车专家解析购车与车贷门道
 
-*2026-12-15 21:54*
-
-21:54, 15 12月 2026
+*2026-12-15 21:54｜达娜 努尔巴克提*
 
 (哈萨克国际通讯社讯) 2026年前十个月，哈萨克斯坦新车销量达187698辆，同比增长3.3%。其中10月单月销量达21912辆，创下年初以来单月最高纪录。同期，本土汽车制造业势头强劲，1—10月累计组装汽车166590辆，同比大幅增长34.6%。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261215193604im_/https:/img.inform.kz/kazinform-photobank/media/2026-12-15/225daa51-2f88-4758-a88d-93934080678e.avif?w=800&quality=75" alt="2027 жылы көлік бағасы қандай болады — маман кеңесі"></div><p align="center"><em>2027 жылы көлік бағасы қандай болады — маман кеңесі</em></p>
+
+Фото: Kazinform /ЖИ
 
 与此同时，中国汽车品牌在哈萨克斯坦市场的份额持续攀升。数据显示，今年前十个月，长安汽车（Changan）销量同比增长92.6%，比亚迪（BYD）销量增长88.6%。
 
@@ -1304,51 +1466,51 @@ Major赛事是在《反恐精英2》游戏开发商Valve公司官方支持下举
 
 专家指出，影响车价的因素是多方面的。虽然美元汇率会对进口车成本产生直接影响，但决定市场价格的核心指标依然是需求。当买家踊跃时，经销商不会轻易降价；而一旦需求走弱，车价便会随之下行。
 
-> 阿布莱·比森巴耶夫表示：“目前经销商库存普遍较为充足，为了加快去库存，各方纷纷下调价格并推出各类优惠促销。新车降价也会传导至二手车市场——只要4S店新车价格松动，二手车行情同样会跟着回落。因此，当前车价波动的根本原因在于供需关系的变化。”
+阿布莱·比森巴耶夫表示：“目前经销商库存普遍较为充足，为了加快去库存，各方纷纷下调价格并推出各类优惠促销。新车降价也会传导至二手车市场——只要4S店新车价格松动，二手车行情同样会跟着回落。因此，当前车价波动的根本原因在于供需关系的变化。”
 
 他提醒，在当前市场环境下，把汽车当作“保值投资品”并不可取。过去车源紧缺时，车辆或许还能保值甚至涨价；如今市场供给大幅增加，而真正有购买力的买家相对减少——例如市场上每挂牌出售100辆车，可能只有10位实际客户。在此背景下，愿意让利的卖家才能更快成交。
 
-> 他说道：“很多车主不愿以低于当初买入价的价格出手。比如一年前花1000万坚戈买的车，现在不舍得700万坚戈卖掉，宁愿死守价格慢慢等买家。但一旦急需用钱，就只能降价出手。眼下市场上谁的报价更有诚意，谁的车就能卖得快。”
+他说道：“很多车主不愿以低于当初买入价的价格出手。比如一年前花1000万坚戈买的车，现在不舍得700万坚戈卖掉，宁愿死守价格慢慢等买家。但一旦急需用钱，就只能降价出手。眼下市场上谁的报价更有诚意，谁的车就能卖得快。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-15%2F76e3db50-3993-4b60-9dbc-6eeaefc11afc.webp&q=75" alt="Image 1: 2027 жылы көлік бағасы қандай болады — маман кеңесі"></div><p align="center"><em>Image 1: 2027 жылы көлік бағасы қандай болады — маман кеңесі</em></p>
+<div align="center"><img src="http://web.archive.org/web/20261215193604im_/https://img.inform.kz/kazinform-photobank/media/2026-12-15/76e3db50-3993-4b60-9dbc-6eeaefc11afc.webp"></div>
 
 Видеодан алынған скрин
 
 对于计划在明年购车的消费者而言，关注车辆出厂年份同样关键。
 
-> 比森巴耶夫建议：“现阶段购买2026款车型会更划算。因为经销商正对2025款和2026款库存车给出可观折扣，而2027年上市的新款车型未必会有同等力度的优惠，购车者应当充分权衡其中的价差。”
+比森巴耶夫建议：“现阶段购买2026款车型会更划算。因为经销商正对2025款和2026款库存车给出可观折扣，而2027年上市的新款车型未必会有同等力度的优惠，购车者应当充分权衡其中的价差。”
 
 至于从海外自行平行进口车辆，虽然在购车成本上可能具备一定优势，但也需留意质保与后续转手问题。
 
-> 他指出：“如果手头资金充裕，自己从国外购车确实能省下一笔钱，但这类车辆往往没有官方质保。此外，日后若想置换新车，通过‘以旧换新’（Trade-in）渠道也会遇到麻烦——例如部分个人从中国自行引进的车型，本地官方授权经销商并不接收。而在正规4S店购车，一两年后直接回店置换新车则会顺畅得多。”
+他指出：“如果手头资金充裕，自己从国外购车确实能省下一笔钱，但这类车辆往往没有官方质保。此外，日后若想置换新车，通过‘以旧换新’（Trade-in）渠道也会遇到麻烦——例如部分个人从中国自行引进的车型，本地官方授权经销商并不接收。而在正规4S店购车，一两年后直接回店置换新车则会顺畅得多。”
 
 在办理汽车贷款方面，专家强调不能只盯着贷款利率高低做决定。过去推出优惠贴息政策时，车辆本身的指导价往往较高，因此单看利率并不一定划算。
 
-> 这位汽车专家解释道：“以前虽然有过4%至7%的低息车贷，但当时车价本身偏高。现在贷款利率虽然上去了，但经销商给出了实打实的车价优惠。所以买车时必须把裸车价和贷款条件放在一起算总账——有时候哪怕贷款利率高一点，只要车价折扣够大，整体算下来依然划算。”
+这位汽车专家解释道：“以前虽然有过4%至7%的低息车贷，但当时车价本身偏高。现在贷款利率虽然上去了，但经销商给出了实打实的车价优惠。所以买车时必须把裸车价和贷款条件放在一起算总账——有时候哪怕贷款利率高一点，只要车价折扣够大，整体算下来依然划算。”
 
 他认为，消费者还应结合贷款期限和计划用车年限来作选择：如果打算一辆车开上七年，选择低利率的长期贷款较为合适；若计划一两年后就换车，挑选大幅优惠的现车则更为明智。
 
 此外，专家不建议盲目贷款购买高价豪车。因为高价车型一旦驶出4S店，在二手市场上的折旧速度极快；相比之下，价格亲民的大众车型保值率反而更稳健。
 
-> 他表示：“贷款买车没问题，但建议优先考虑价格适中的车型。高档车从店里提车后贬值很快，日后转手可能面临较大亏损；而价格实惠的车型不仅容易转手，残值也相对更坚挺。”
+他表示：“贷款买车没问题，但建议优先考虑价格适中的车型。高档车从店里提车后贬值很快，日后转手可能面临较大亏损；而价格实惠的车型不仅容易转手，残值也相对更坚挺。”
 
 近年来，中国品牌汽车在哈萨克斯坦市场的需求持续走高，但部分消费者对其质量仍存疑虑。比森巴耶夫认为，这主要是受早年固有印象影响，如今中国汽车的制造品质已较过去有了长足进步。
 
-> 他指出：“不能一概而论地认为中国车质量不行。中国品牌既有经济型车，也有中高端车型。拿低价车去苛求豪华品质本就不现实，但在同等价位上它们往往物有所值。以长安（Changan）为例，我认为其品质就相当可靠，不少车主实车行驶了40万至50万公里，并未出现严重故障。”
+他指出：“不能一概而论地认为中国车质量不行。中国品牌既有经济型车，也有中高端车型。拿低价车去苛求豪华品质本就不现实，但在同等价位上它们往往物有所值。以长安（Changan）为例，我认为其品质就相当可靠，不少车主实车行驶了40万至50万公里，并未出现严重故障。”
 
 与此同时，中国车企提供的质保期限也在不断延长。过去日系和韩系品牌多提供三年质保，而如今部分中国品牌已将质保期延长至五年甚至七年，或最高20万公里。
 
-> 谈及配件供应，他表示：“三四年前，中国车型的零配件确实不太好找；但现在路上跑的中国车越来越多，配套配件也随之完善。虽然个别已停产老款车型的配件仍需订货，通常10天到一个月左右也能到货。”
+谈及配件供应，他表示：“三四年前，中国车型的零配件确实不太好找；但现在路上跑的中国车越来越多，配套配件也随之完善。虽然个别已停产老款车型的配件仍需订货，通常10天到一个月左右也能到货。”
 
 对于预算不足以购买新车的群体而言，二手车市场不失为务实之选。尤其是手握现金的买家，往往更有议价空间，有机会以实惠价格淘到车况良好的车辆。
 
 比森巴耶夫坦言，他本人也长期关注并参与二手车市场业务，这类车源价格亲民且流通速度快。
 
-> 他建议道：“如果手里有现钱，买二手车其实很划算，可以直接和车主面对面议价。很多车主很难按官方新车价卖掉旧车，一旦急于套现，往往愿意以低于市场均价的价格转让，这就给了买家捡漏优质车况车辆的机会。”
+他建议道：“如果手里有现钱，买二手车其实很划算，可以直接和车主面对面议价。很多车主很难按官方新车价卖掉旧车，一旦急于套现，往往愿意以低于市场均价的价格转让，这就给了买家捡漏优质车况车辆的机会。”
 
 不过，挑选二手车切忌只看表面成色，务必重点核查车身骨架及漆面状况、车辆证件手续，以及发动机和变速箱工况，必要时可委托专业验车师把关。
 
-> 比森巴耶夫总结道：“现在市场上有不少专业验车机构和评估师，买车前花点费用做一次全面检测很有必要。他们会重点查验车身结构、手续文件以及发动机和变速箱状态，把车辆存在的隐患逐一排查清楚，方便买家据此作出理性决策。”
+比森巴耶夫总结道：“现在市场上有不少专业验车机构和评估师，买车前花点费用做一次全面检测很有必要。他们会重点查验车身结构、手续文件以及发动机和变速箱状态，把车辆存在的隐患逐一排查清楚，方便买家据此作出理性决策。”
 
 
 ---
@@ -1484,6 +1646,40 @@ Photo credit: Soltan Zheksenbekov/Qazinform News Agency
 
 
 ---
+### World Boxing排名：4名哈萨克斯坦选手位居榜首
+
+*2026-12-17 18:13*
+
+中文
+
+* 分析
+
+18:13, 17 12月 2026
+
+（ 哈萨克国际通讯社讯 ）世界拳击组织（World Boxing）17日公布了2026年度世界排名。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-17/a1ba02eb-5038-4a89-9ab6-9033cca634d9.avif?w=800&ssl=1&quality=75" alt="Image 7: World Boxing рейтингінде Қазақстанның 19 боксшысы үздік ондыққа енді"></div><p align="center"><em>Image 7: World Boxing рейтингінде Қазақстанның 19 боксшысы үздік ондыққа енді</em></p>
+
+Фото: ҰОК
+
+最新榜单中，哈萨克斯坦拳击手在四个级别中排名第一。
+
+排名第一的哈萨克斯坦国家队拳击手如下：
+
+* 50公斤级： 桑贾尔·塔什肯拜 * 70公斤级： 托热汗·萨布尔汗 * 90公斤级： 阿依别克·沃热勒巴依 * 70公斤级： 娜塔莉亚·博格丹诺娃
+
+娜兹姆·科载拜（48公斤级）和 阿鲁瓦·巴勒克别科娃（51公斤级）、阿依达·阿布科耶夫（65公斤级），以及玛赫穆德·萨布尔汗（55公斤级）位居第二位。
+
+迪娜·伊斯兰别科娃（80公斤以上级）和努尔别克·乌拉尔拜（85公斤级）则跻身各自级别前三名。
+
+此外，另有8名哈萨克斯坦拳手晋级前十位。
+
+木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75" alt="Image 8: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 8: 木合塔尔 哈力木拉</em></p>
+
+
+---
 ### 2032年布里斯班奥运会计划将竞赛分项由52个缩减至47个
 
 *2026-12-17 13:43*
@@ -1602,6 +1798,32 @@ Photo credit: Soltan Zheksenbekov/Qazinform News Agency
 
 
 ---
+### 托卡耶夫总统就巴林国庆日向巴林国王致贺电
+
+*2026-12-16 12:32*
+
+中文
+
+* 分析
+
+12:32, 16 12月 2026
+
+（哈萨克国际通讯社讯）据总统府新闻局消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫就巴林王国国庆日向巴林国王谢赫哈马德·本·伊萨·阿勒哈利法致贺电。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/5a78fc5c-2155-48b3-8c5e-40915e05da7f.avif?w=800&ssl=1&quality=75" alt="Image 6: Тоқаев Бахрейн Королін Тәуелсіздік күнімен құттықтады"></div><p align="center"><em>Image 6: Тоқаев Бахрейн Королін Тәуелсіздік күнімен құттықтады</em></p>
+
+Фото: Ақорда
+
+托卡耶夫在贺电中指出，这一天象征着国家主权，也是民族团结与可持续发展的坚实根基。同时，他表示相信，建立在深厚友谊和相互理解基础上的哈巴两国关系，将造福两国人民并持续稳步发展。
+
+托卡耶夫祝愿谢赫哈马德·本·伊萨·阿勒哈利法在崇高岗位上取得新的更大成就，祝愿巴林人民幸福安康。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
 ### 欧盟委员会主席：2027年将成为哈萨克斯坦与欧盟伙伴关系年
 
 *2026-12-16 10:21*
@@ -1629,6 +1851,78 @@ Photo credit: Soltan Zheksenbekov/Qazinform News Agency
 此前，托卡耶夫总统在 会见欧盟委员会主席 时，就进一步拓展哈萨克斯坦与欧盟全面伙伴关系深入交换了意见。
 
 达娜 努尔巴克提 编译
+
+
+---
+### 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？
+
+*2026-12-16 09:32*
+
+09:32, 16 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在迈阿密出席二十国集团（G20）峰会第二天期间日程紧凑。托卡耶夫首先出席了关于发展“特朗普国际和平与繁荣之路”（TRIPP）交通项目的联合宣言签署仪式，随后在G20领导人峰会第二阶段会议上发表讲话，并同多位领导人举行双边会晤。
+
+在TRIPP多边宣言签署仪式上，托卡耶夫就阿塞拜疆总统伊利哈姆·阿利耶夫和亚美尼亚总理尼科尔·帕希尼扬的建设性立场表达了看法。
+
+> “我对为实现和平而迈出妥协果敢步伐的朋友们——阿塞拜疆和亚美尼亚领导人怀有崇高敬意。这是我们多年来一直期盼的。哈萨克斯坦一贯支持旨在促成两个友好国家实现和解的任何努力。我们曾多次提供平台，供两国外长开展直接谈判。”托卡耶夫说。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/3087e0b9-8965-4ad1-88e3-a507900af5ab.webp?w=800&ssl=1&quality=75" alt="Image 1: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 1: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+Фото: Ақорда
+
+托卡耶夫表示，哈萨克斯坦准备增加经由“特朗普路线”的货运量，这将为“中间走廊”的发展注入新动力。
+
+> “此外，我们还可以直接参与‘特朗普路线’的开发。我们的大型企业已准备好承担铁路和公路建设工作，同时还能供应机车车辆、铁路所需设备及建筑材料。不仅如此，如有需要，我们愿在阿斯塔纳设立区域协调办公室，统筹参与各方的工作。这一战略平台将有助于促进区域互联互通、吸引投资，并推动中亚与高加索基础设施建设。”
+
+仪式最后，托卡耶夫向美国总统唐纳德·特朗普授予了哈萨克斯坦最高国家奖章——“金鹰”勋章。托卡耶夫谈及这一勋章的寓意时表示，在哈萨克斯坦人民的认知中，雄鹰象征着自由、强大力量与崇高精神。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/8e8c0067-42a4-4582-a093-2abc99e6075e.webp?w=800&ssl=1&quality=75" alt="Image 2: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 2: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+美国总统特朗普特别强调了哈萨克斯坦和乌兹别克斯坦对这条计划于2027年正式开通的交通路线所作的贡献。
+
+> “我很高兴地宣布，哈萨克斯坦和乌兹别克斯坦这两个伟大的国家已承诺投入超过3.5亿美元，用于‘特朗普路线’沿线铁路及其他重大基础设施建设，并确保至少1100万吨的货运量。1100万吨是一个极其庞大的规模。我要感谢托卡耶夫总统和米尔济约耶夫总统作出这些重要承诺。我们将携手确保这一繁荣经济区取得成功，造福各方民众。”特朗普说。
+
+阿塞拜疆总统阿利耶夫在谈及“特朗普路线”框架下的后续合作时表示：
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/60baf33a-ca8e-482c-97ee-b719f2cfb4c6.webp?w=800&ssl=1&quality=75" alt="Image 3: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 3: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+> “我认为，为了不浪费时间，将我们即将签署的项目、这份政治宣言——即特朗普宣言转化为实际行动，应当考虑成立一个常设工作组，即某种咨询委员会。为了确保这一进程在短期内顺利推进，有必要定期召开该咨询委员会的会议，或许每年至少一次，审议与贸易、技术和政治发展相关的所有问题。”
+
+土耳其总统雷杰普·塔伊普·埃尔多安表示完全支持TRIPP倡议。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/27dc0f57-b791-4506-8add-40ceb015aab4.webp?w=800&ssl=1&quality=75" alt="Image 4: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 4: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+> “这是一个契合我们在南高加索问题上立场与愿景的项目。对此我们毫无疑问。核心目标是实现阿塞拜疆与亚美尼亚之间的持久和平，今后我们也将继续支持这一方向上的所有倡议。TRIPP项目意义重大，因为它有助于加强地区国家间的联系，这与我们推动全区域交通物流互联互通的理念高度一致。”埃尔多安说。
+
+阿塞拜疆总统阿利耶夫、亚美尼亚总理帕希尼扬、土耳其总统埃尔多安以及乌兹别克斯坦总统沙夫卡特·米尔济约耶夫出席了TRIPP仪式。
+
+托卡耶夫还在由特朗普主持的G20峰会“丰富的能源资源”专场会议上发言，向与会者阐述了哈萨克斯坦在全球能源安全问题上的立场。
+
+> “欧盟进口石油的约13%以及全球铀产量的约40%来自哈萨克斯坦。仅去年一年，哈萨克斯坦就提供了美国核电工业所需铀的28%。我们与雪佛龙、埃克森美孚、埃尼、壳牌、道达尔能源等石油巨头，以及中国和俄罗斯企业开展的长期合作清楚表明，长期投资与互信能够带来怎样的成果。”托卡耶夫说。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/2a82a174-9e2f-47eb-8e8f-9158078b6f05.webp?w=800&ssl=1&quality=75" alt="Image 5: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 5: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+谈及本国能源部门发展规划，托卡耶夫表示：
+
+> “哈萨克斯坦的目标是在2029年前确保国内储备的可靠性，并全面满足电力需求。为此，我们已启动发电厂和电网现代化改造，推广应用‘清洁煤’技术，扩大太阳能和风能利用规模，并规划建设核电站，同时也在研究小型模块化反应堆的潜力。为防范未来可能出现的核燃料短缺，我们计划建立150吨铀的国家战略储备。”
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/025e1003-07ce-43b1-92a7-49f1df3b297f.webp?w=800&ssl=1&quality=75" alt="Image 6: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 6: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+此外，托卡耶夫建议G20将水安全与能源安全作为整体性议题统筹研究，并表示哈方愿分享中亚地区积累的经验。
+
+中国、英国、日本、巴西、墨西哥、韩国等国领导人也在该场会议上发了言。
+
+托卡耶夫在G20峰会第二天会见了欧盟委员会主席乌尔苏拉·冯德莱恩，强调深化同主要经贸伙伴欧盟的战略伙伴关系。冯德莱恩指出，应稳步落实已达成的协议，为哈萨克斯坦与欧洲国家的伙伴关系充实新内涵。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/c1348808-8f07-4fa7-a410-9e97c637e0c8.webp?w=800&ssl=1&quality=75" alt="Image 7: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ"></div><p align="center"><em>Image 7: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ</em></p>
+
+在与法国总统埃马纽埃尔·马克龙会晤时，托卡耶夫重点谈及在能源、工业、农业、制药、人工智能及数字化领域深化合作的机遇。马克龙高度评价双边关系发展势头，认为进一步巩固合作潜力巨大。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/614671fe-1873-470d-ab91-1ae4779bad1a.webp?w=800&ssl=1&quality=75" alt="Image 8: Президенттер"></div><p align="center"><em>Image 8: Президенттер</em></p>
+
+托卡耶夫还同英国首相安迪·伯纳姆举行会晤，就能源、关键矿产、先进技术和人工智能领域的投资合作前景交换意见。会晤结束时，双方确认愿加强两国战略伙伴关系，并商定在双方方便的时候安排互访。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/b34ab7bf-8249-4ddd-af0b-1bd8ed2e8e7c.webp?w=800&ssl=1&quality=75" alt="Image 9: Энди Бёрнем"></div><p align="center"><em>Image 9: Энди Бёрнем</em></p>
 
 
 ---
@@ -1834,68 +2128,6 @@ Photo credit: Soltan Zheksenbekov/Qazinform News Agency
 
 
 ---
-### 体育摄影师：我很荣幸能见证奥运冠军的历史性时刻
-
-*2026-12-12 15:55*
-
-15:55, 12 12月 2026
-
-（哈萨克国际通讯社讯）哈萨克斯坦体育摄影师萨里·萨毕若夫是国内这一领域的领先者之一。他在亚运会、奥运会等大型国际赛事中，持续记录下我国运动员的历史性夺冠瞬间。在接受《哈通社》记者采访时，这位摄影师讲述了体育摄影的特点、巴黎奥运会叶尔多斯·斯梅托夫的决赛，以及该行业在国内的发展前景。
-
-- 萨里，你是怎么进入这一行的？从小就梦想成为体育摄影师吗？
-
-- 说实话，以前并没有那样的梦想。我刚买第一台相机时，还在纠结是买苹果手机还是买相机。最后选了相机，直到现在也一点不后悔。一开始我拍婚礼和各种活动。有一天朋友们说，“阿斯塔纳”篮球俱乐部比赛缺个摄影师，我就过去拍了。后来俄罗斯 VTB 联赛的人联系我，提出合作。他们的要求非常严格：比赛走势、明星球员、传球瞬间都得抓拍。为此我研究了 NBA 和欧洲摄影师的作品，试着去理解比赛的逻辑。就这样，一个机会为我打开了走进大体育世界的大门。
-
-- 你的第一次国际赛事经验是从哪项比赛开始的？
-
-- 2016 至 2017 年间，阿斯塔纳“可汗之帐”购物中心前举办 18 岁以下青少年三对三篮球赛。我主动给国际篮联（FIBA）写信，提出想去积累经验、一起合作。他们同意了，还说会支付报酬。那是我第一次参加国际赛事。在和外国同行共事的过程中，我摸清了国际联合会对照片的具体要求以及内部规矩。后来我入职国家奥委会（НОК），开始常态化参与全国锦标赛和大型国际比赛。我第一次大型海外出差是 2018 年在印尼雅加达举办的亚运会。当时我们大约 600 名运动员，只有两名摄影师——我和达尼亚尔。从早上六点忙到深夜，我在那里彻底明白了真正的体育摄影师应该是什么样的。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2Fe662162e-171d-49f5-998c-fda9ead8971d.webp&q=75" alt="Image 1: о"></div><p align="center"><em>Image 1: о</em></p>
-
-Фото: Сали Сабировтың жеке архивінен
-
-- 你拍过不少运动项目。对你来说，最难拍和最美的是哪一项？
-
-- 最难的是竞技体操和艺术体操，门道太多了。我第一次拍艺术体操时，甲方说我拍的照片 99% 都不行。因为体操运动员的手脚姿态、跳跃动作的最高点等都有严格的技术标准。后来我研究了德国和美国顶尖摄影师的作品以及比赛录像，才慢慢学会。
-
-我自己最喜欢、也觉得最美的是击剑。击剑决赛充满了强烈的情绪张力。灯光只打在剑道上，周围一片漆黑，运动员穿着一身白衣。动作极快、极凌厉，要把刺击或反击的瞬间定格在画面里很难，但拍出好照片时的那种震撼感非常棒。
-
-- 体育摄影和婚礼、棚拍最大的区别是什么？
-
-- 体育里没有重来的瞬间。哪怕晚了一秒、错过了关键动作，那就没了——它成了历史，没人会给你重演一遍。而且我们不仅和自己比，还和时间赛跑。现在社交媒体这么发达，看台上观众拿手机拍，哪怕画质很差也会立刻发出去。而专业摄影师在运动员夺冠的那一刻、在颁奖和奏国歌的时候，就得抓紧把高质量照片发回编辑部。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F534a4d84-fa5a-417c-8ae4-a61e63ece9c6.webp&q=75" alt="Image 2: п"></div><p align="center"><em>Image 2: п</em></p>
-
-- 国际赛场上，来自世界各地的摄影师既是同行也是竞争者。你和他们相处得怎么样？有没有特别难忘的经历？
-
-- 赛场上肯定有竞争，但专业圈子里更多的是互相尊重和扶持。各国摄影师在自家选手登场时，都会互相让出好位置，轮流工作。
-
-最难忘的一次是在巴黎奥运会。柔道是日本的传统强项，日本来了很多实力极强的专业摄影师。叶勒多斯·斯梅托夫进决赛那天，我坐到自己的位置上，发现看不太清垫子。这时，原本坐在不同位置的三个日本摄影师走过来对我说：“兄弟，你的选手要打决赛了。这是最好的位置，你坐这儿，我们往后挪。”正是靠着这份让座与支持，我拍下了叶勒多斯历史性夺冠最精彩的一组画面。
-
-- 比赛时看到我国运动员拼搏，你会忍不住替他们加油、情绪激动吗？
-
-- 按国际规定，比赛期间严禁记者和摄影师大声加油助威。我们必须保持中立，去记录历史。如果你拍手或者欢呼出声，摄影主管马上就会来警告你。像叶勒多斯·斯梅托夫、米哈伊尔·沙伊多夫这样的运动员赢下来时，心里其实翻江倒海、激动得快要炸开。但一旦情绪失控，就可能漏掉关键镜头。所以只能把所有感情憋在心里，等到了新闻中心，才能长舒一口气，和同行们一起分享喜悦。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F07e79b20-0edd-4fca-bb34-e709b0c13814.webp&q=75" alt="Image 3: в"></div><p align="center"><em>Image 3: в</em></p>
-
-- 跟着运动员跑了这么多大赛，看到他们的幕后训练，你对运动员的看法改变了吗？
-
-- 彻底改变了。刚入行时，我还会像观众一样在旁边评头论足：“怎么不打这拳？”“怎么没赢？”后来我走进训练馆看他们的日常，甚至自己也去试了速滑、自行车、滑雪这些项目，才真切体会到职业运动员是拥有非凡力量的人。他们每天从早上六点练到晚上，流汗流血。像普通年轻人那样参加毕业舞会、和朋友逛街，对他们来说几乎没有。就算出国比赛，他们也不去逛城市，生活轨迹就在酒店和赛场之间。他们把整个人生都献给了体育，我对他们无比敬佩。
-
-- 我国体育摄影的发展水平如何？年轻人对这行感兴趣吗？
-
-- 遗憾的是，我们还没有专门培养体育摄影师的院校。很多人觉得“只要是摄影师，婚礼、影楼、体育都能拍”。其实每个细分领域都有自己的门道。再就是很多年轻人觉得拍婚礼来钱快，就去做婚礼摄影了。而体育摄影是新闻工作的一部分，需要付出巨大的辛苦、速度和耐力。
-
-不过，我现在也在带一个徒弟。是个非常有天赋的小伙子，跟着我一起去过亚运会、青奥会，正在积累经验。总的来说，要想让行业形成良性竞争，就得吸引更多年轻人进来。如果我们本土的专业摄影师多起来，国际体育联合会也会更多地向我们约稿，这也能让我们的国家在世界舞台上更有影响力。
-
-- 感谢你接受采访！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F7ac9d920-ae51-426f-bd8f-4b2ab3449010.webp&q=75" alt="Image 4: р"></div><p align="center"><em>Image 4: р</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F75b7f33d-7b9a-4ae3-8bc8-fccfcb9d0774.webp&q=45" alt="Image 5: а"></div><p align="center"><em>Image 5: а</em></p>
-
-
----
 ### 专访丨阿克尔克·阿斯勒别科娃：译员的专业境界是让交流双方感受不到自己的存在
 
 *2026-12-07 07:57*
@@ -2044,6 +2276,142 @@ Photo credit: Soltan Zheksenbekov/Qazinform News Agency
 
 
 ---
+### 独立35周年丨总检察长阿斯洛夫：法治是衡量国家与社会成熟程度的重要标尺
+
+*2026-12-02 09:57*
+
+阿斯洛夫指出，独立35年来，哈萨克斯坦经历了国家建设、发展和现代化的不同阶段，不断巩固国家主权，确立国家制度基础，建立经济和金融机构，完善法律体系，提升国际地位，并明确了进一步推进现代化建设的发展方向。
+
+根据托卡耶夫总统确定的战略方针，随着2026年3月15日全民公投通过新宪法，哈萨克斯坦迈入了新的历史发展阶段。
+
+新宪法序言确立了“公正的哈萨克斯坦”和“法律与秩序”理念，并将维护国家主权和独立、保障公民权利与自由、确保法律与秩序至上、提高人民福祉以及弘扬爱国主义、勤劳、进步和知识等价值观确立为国家活动的基本原则。
+
+> 这些原则为社会各领域的进一步发展奠定了坚实的法律、制度和价值观基础，也为提高国家治理水平、增强经济潜力、维护社会稳定、保障公民合法权益、营造良好营商环境以及为企业和投资者提供稳定保障明确了方向。贯穿所有这些领域的共同基础，就是法治。
+
+阿斯洛夫强调，托卡耶夫总统始终指出，如果不能确保法律至上和公民安全，任何社会经济发展目标都难以顺利实现。法律面前人人平等，是国家实现长期发展的基本条件。
+
+> 在这一意义上，法治是衡量社会与国家成熟程度的重要标尺，是保障人民生活质量的基础，也是提升国家投资吸引力和国际声誉的重要支撑。法治基础越牢固，国际伙伴和专家对我国及我国履行国际义务能力的信任就越强。
+
+据介绍，今年哈萨克斯坦在全球投资者安全国家排名中跃升17位，在150个国家中位列第53位。此外，哈萨克斯坦在全球和平指数中升至第44位，在全球民众福祉排名中位居第33位。
+
+谈及检察机关的发展历程，阿斯洛夫表示，现代检察体系的建立与哈萨克斯坦实现国家独立、巩固国家制度的历史进程密不可分。
+
+1990年10月25日，哈萨克苏维埃社会主义共和国通过《国家主权宣言》，明确由总检察长负责监督共和国境内法律的严格和统一执行。
+
+1991年12月6日，哈萨克苏维埃社会主义共和国最高苏维埃主席团通过关于成立检察机关的决议，明确其主要任务是从法律层面维护国家主权，确保法制统一，并监督共和国境内法律的严格执行。
+
+这一决定确保了哈萨克斯坦于同年12月16日宣布独立前后法律监督工作的连续性。1992年1月17日，哈萨克斯坦通过首部《关于哈萨克斯坦共和国检察机关的法律》，正式确立检察机关开展工作的基本原则。
+
+此后，随着1993年和1995年宪法的通过，以及2007年、2017年和2022年宪法改革的实施，检察机关的法律地位、职能和监督机制不断得到完善。
+
+其中，2022年宪法改革赋予总检察长直接向宪法法院提出申请的权利，并首次将检察机关活动的法律规范提升至宪法性法律层级。
+
+> 今年新宪法的通过，标志着检察机关发展历程进入新的阶段，也将为进一步提高检察监督职能的有效性注入新的动力。在国家制度建设的各个历史阶段，检察机关始终肩负着确保法律至上、巩固宪法价值观的重要使命。
+
+在谈及检察机关近年来取得的主要成果时，阿斯洛夫指出，保障公民社会权益、保护儿童以及维护社会弱势群体利益，始终是检察机关的重点工作方向之一。
+
+过去7年，在检察机关的推动下，全国累计追缴子女抚养费约300亿坚戈，清偿拖欠工资220亿坚戈，恢复了35.6万名公民的住房权益。
+
+维护国家经济利益同样是检察机关的战略重点。通过检察监督措施，已有超过6000亿坚戈资金返还国家，涉及地下资源和土地非法划拨及使用、总金额超过11万亿坚戈的违法问题得到纠正。仅过去两年，检察机关就阻止了8160亿坚戈国家资金被违法支出。
+
+> 此前，我们已向社会详细介绍了价值1.3万亿坚戈的非法获取资产追回工作。如今，这些通过非法途径获取的资本正在服务于人民福祉。其中相当一部分资金已用于建设450多个社会基础设施项目，包括学校、医院、幼儿园、体育综合体及供水设施等。
+
+在刑事司法领域，自2021年引入相关程序性权利保障机制以来，检察机关已使超过2.2万名公民免遭不当刑事追诉。
+
+阿斯洛夫表示，独立以来，哈萨克斯坦的犯罪结构和犯罪治理体系也发生了深刻变化。
+
+过去7年，全国登记在案的刑事违法行为数量下降近一半。其中，故意杀人案件减少约50%，流氓滋事案件减少75%，抢夺案件减少80%，盗窃案件减少约83%。
+
+通过检察机关与有关国家部门、银行及其他金融机构开展系统性合作，今年网络诈骗案件数量下降了26%。
+
+目前，哈萨克斯坦的犯罪治理工作正进一步向预防性治理转变，重点包括消除犯罪诱因、促进社会融入和就业、营造安全生活环境，以及在“法律与秩序”理念框架下加强公民法治教育。
+
+与此同时，人工智能和数字技术正在成为检察机关提高犯罪预防和执法效率的重要工具。
+
+在“明确成效”（Айқын нәтиже）项目框架下，检察机关与地方政府及物业管理公司合作，不断扩大城乡街道、居民区和住宅楼入口处的智能视频监控网络，并借助人工智能技术识别犯罪高风险区域、优化警方巡逻路线及改善街道照明条件。
+
+目前，阿拉木图已有500多个住宅小区和50多家娱乐场所的视频监控设备接入自动化视频分析系统，可识别破坏住宅门锁、攻击性行为、尾随儿童等可疑行为，并及时向有关部门发出预警。
+
+在相关人工智能系统覆盖的区域，流氓滋事案件减少55%，盗窃案件减少22%，抢夺案件减少63%，入室盗窃案件已基本得到遏制。
+
+此外，检察机关今年依托Alem.ai平台，与本国信息技术企业合作，将先进数字化解决方案引入刑事案件调查工作，成功查明并冻结价值2000万美元的资产，其中包括离岸地区的加密货币资产。
+
+> 人工智能的发展也带来了技术被用于犯罪活动的新风险。这要求我们在执法工作中采用全新的方法，同时培养掌握数字技术、具备分析思维能力，并能够有效应对现代网络安全威胁的新一代专业人才。
+
+目前，总检察院下属执法机关学院正加快建设集科研、教育、执法实践和信息技术于一体的技术平台，并已设立网络犯罪应对与数字技术研究所、网络安全实训平台及前瞻研究中心，着手培养能够在数字环境中开展工作的网络检察官。
+
+在国际合作方面，哈萨克斯坦总检察院积极参与刑事司法合作、非法资产追回和投资者权益保护等领域的国际协作。目前，哈萨克斯坦已与39个国家签署92项双边协议。
+
+今年，哈萨克斯坦批准了《布达佩斯网络犯罪公约》，近期还批准了《欧洲刑事司法互助公约》，后者为哈萨克斯坦与近50个欧洲国家开展刑事司法互助创造了新的条件。
+
+谈及营商环境和投资者权益保护，阿斯洛夫指出，经济繁荣与社会安全密切相关。稳定就业、家庭收入以及职业发展机会的增加，有助于缓解社会矛盾，降低犯罪风险。
+
+根据托卡耶夫总统的指示，自2023年起，检察机关开始对投资项目提供全程法律保障，并逐步完善涉及行政审批和国家机关决策的“绿色通道”及检察审查机制。
+
+2025年，根据总统签署的相关法令，总检察长被赋予投资监察专员职能，总检察院下设投资者权益保护委员会。
+
+目前，检察机关正在为超过3600个投资项目提供法律保障。在检察机关的支持下，已有390个生产项目投入运营，创造了3.9万个就业岗位。
+
+> 我们的目标是确保企业家的合法权益得到保护，增强投资者对其投资安全的信心，并为公民创造体面生活和劳动所需的条件。这正是检察机关为巩固哈萨克斯坦经济安全和社会安全作出的直接贡献。
+
+在回顾独立35年来检察机关的发展历程时，阿斯洛夫强调，尽管国家治理体系、社会环境和执法技术不断发生变化，但检察机关始终坚守职业传承、专业素养、道德准则以及对一切违法行为零容忍的基本原则。
+
+> 检察官这一职业的本质始终没有改变，即客观评价事实，坚定维护法治。我们的任务是在传承优秀职业经验的同时，培养具有前瞻思维、勇于创新、真诚爱国、追求公正，并践行“诚信公民”理念的新一代检察官。
+
+阿斯洛夫最后表示，站在国家独立35周年和检察机关成立35周年的新历史起点上，哈萨克斯坦检察机关将充分发挥长期积累的专业经验和制度潜力，致力于实现宪法确立的崇高目标，落实托卡耶夫总统提出的建设公正、强大、廉洁、进步的哈萨克斯坦的战略方针，始终将人及其生命、权利和自由视为最高价值。
+
+
+---
+### 哈通社12月18日简报：哈萨克斯坦历史上的今天
+
+*2026-12-18 07:00*
+
+07:00, 18 12月 2026
+
+哈通社为各位读者总结12月18日世界各地的节日、事件以及这一天在哈萨克斯坦历史上的重要事件纪录简报。
+
+12月18日，星期五
+
+12月18日是阳历一年中的第352天 （闰年第353天） ，离全年的结束还有13天。
+
+世界各国/地区节日
+
+联合国阿拉伯语日 12月18日是联合国阿拉伯语日。以纪念1973年12月18日联大通过决议将阿拉伯语列为联合国正式工作语言之一。阿拉伯语即阿拉伯民族的语言，主要通行于中东和北非地区，现为25个国家及多个国际和地区组织的官方语言。以阿拉伯语作为母语的人数超过4亿人。联大于1973年12月18日通过第3190号决议，决定将阿拉伯语作为第六种官方语文。这一天也被定为世界阿拉伯语日。
+
+国际移民日 考虑到世界上移民众多且数目日益增加，联合国大会于2000年12月18日宣布12月18日为国际移民日（第 A/RES/55/93 号决议)。 此前，大会曾在1990的这一天通过了《保护所有移民工人及其家庭成员权利国际公约》。
+
+这一天在哈萨克斯坦历史上
+
+1979年 哈萨克斯坦田吉兹油田正式投产。
+
+1992年 哈萨克斯坦通过《塞梅核试验场受灾公民社会保护法》，明确了受灾者身份、领土分类及补偿标准。
+
+2010年 哈萨克斯坦国家空间研究中心加入“前哨亚洲”（Sentinel Asia）国际项目，利用遥感技术应对自然灾害。
+
+2013年 文学门户网上线，收录了2000多册不同语种的国产文学作品。
+
+2014年 土耳其发行量最大的《Zaman日报》为纪念哈萨克斯坦独立23周年发行“哈萨克斯坦”特刊。
+
+2014年 哈萨克斯坦成为独联体轮值主席国。
+
+2015年 著名哈萨克学者乔罕·瓦里汗诺夫传记俄文版在莫斯科出版。
+
+2016年 约旦作家出版阿拉伯语新书《哈萨克斯坦：痛苦与希望的交响曲》，以此纪念哈独立25周年。
+
+2017年 哈萨克斯坦歌手获得乌克兰儿童好声音冠军。
+
+2017年 哈萨克斯坦在华留学生联盟（KSAC）新疆分部大学生在乌鲁木齐市举行哈萨克斯坦独立26周年庆祝活动。
+
+2017 年 在德国汉诺威举行的 "ZAG 青少年杯 "国际体操赛上，哈萨克斯坦国家队获得团体第一名。
+
+2019 年 迪玛希为意大利电影《创造者》演唱主题曲。
+
+2021 年 塞尔维亚发行了哈塞两国建交 25 周年暨哈萨克斯坦独立 30 周年纪念邮票。
+
+2022年 哈萨克斯坦选手丹尼斯·尼基沙在短道速滑世界杯阿拉木图站比赛中夺得一枚铜牌。
+
+
+---
 ### 研究：全球生育率首次跌破人口更替水平
 
 *2026-08-31 08:33*
@@ -2110,7 +2478,7 @@ Photo credit: Soltan Zheksenbekov/Qazinform News Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2176,7 +2544,7 @@ Photo credit: Soltan Zheksenbekov/Qazinform News Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2284,7 +2652,7 @@ Photo credit: Soltan Zheksenbekov/Qazinform News Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2316,7 +2684,7 @@ Photo credit: Soltan Zheksenbekov/Qazinform News Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2344,162 +2712,4 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
-
-
----
-### 美国连续第九晚对伊朗发动打击
-
-*2026-07-20 07:45*
-
-中文
-
-* 分析
-
-07:45, 20 7月 2026
-
-（哈萨克国际通讯社讯）美国军方已开始对伊朗境内目标实施新一轮打击。美国中央司令部7月19日发布了相关消息。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-13/c9e22b4e-470d-4be2-8e9f-08d8f3ea2e6a.webp?w=800&ssl=1&quality=75" alt="Image 7: США и Иран обменялись новыми ударами"></div><p align="center"><em>Image 7: США и Иран обменялись новыми ударами</em></p>
-
-Фото: CENTCOM
-
-美国中央司令部在社交平台X上发表声明称：“美国东部时间今天19时，中央司令部开始对伊朗发动新一轮打击，这已是连续第九个夜晚。”
-
-声明称，美方希望通过此次行动进一步削弱伊朗用于袭击霍尔木兹海峡商船的军事能力。
-
-达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
-
-
----
-### 欧洲高温天气致逾1.2万人死亡
-
-*2026-07-17 09:55*
-
-中文
-
-* 分析
-
-09:55, 17 7月 2026
-
-（哈萨克国际通讯社讯）6月底席卷西欧的极端高温天气已造成超过1.2万人死亡。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-16/c44f5ca9-3c10-441b-9b7e-ed58e34c3a58.webp?w=800&ssl=1&quality=75" alt="Image 6: аптап ыстық"></div><p align="center"><em>Image 6: аптап ыстық</em></p>
-
-Фото: Magnific
-
-据德国之声报道，法新社在分析比利时、德国、西班牙、卢森堡、荷兰、法国和瑞士等7国数据后得出上述结论。
-
-报告显示，在高温达到峰值的6月22日至28日期间，上述7国死亡人数较往年同期平均水平多出约1万人。此外，据英国气象局数据，6月18日至28日期间，英格兰和威尔士还记录到约2200例超额死亡。此次研究未纳入东欧国家。
-
-世界卫生组织欧洲区域办事处主任汉斯·克鲁格表示，此类死亡事件中的大部分原本可以避免。
-
-> “许多国家政府仍将高温视为普通天气现象，而非公共卫生紧急事件。今年夏天已经清楚表明，这种认识可能带来怎样的后果。”他说。
-
-6月22日至28日期间，德国部分地区气温超过41摄氏度。同期，德国约有2.39万人死亡，较两周前增加7100人。
-
-研究显示，高温天气相关死亡者中，大多数为65岁以上老年人。持续高温可能引发中暑，并加重心血管系统和呼吸系统疾病。
-
-专家指出，随着气候变化加剧，极端高温天气可能更加频繁且持续时间更长。提前做好医疗卫生系统准备，并及时向公众发布预警，是减少人员伤亡的重要措施。
-
-木合塔尔 木拉提 编译
-
-
----
-### 伊朗称打击驻科威特和约旦美军基地 中东局势进一步升级
-
-*2026-07-16 11:05*
-
-中文
-
-* 分析
-
-11:05, 16 7月 2026
-
-（哈萨克国际通讯社讯）随着美国与伊朗之间的军事冲突持续升级，紧张局势正向波斯湾地区其他国家蔓延。伊朗方面表示，已向驻扎有美军的科威特和约旦境内军事目标发射导弹和无人机。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-16/8466693a-640b-4e09-971b-f493c7a5f054.webp?w=800&ssl=1&quality=75" alt="Image 6: Иран соққы жасағанын мәлімдеді"></div><p align="center"><em>Image 6: Иран соққы жасағанын мәлімдеді</em></p>
-
-фото: AP
-
-据报道，此次行动是对美国近期对伊朗境内目标实施新一轮空袭的回应。美国中央司令部表示，此次军事行动旨在削弱伊朗威胁霍尔木兹海峡商业航运安全的军事能力。
-
-根据科威特官方消息，该国防空系统成功拦截了4枚导弹和21架无人机。约旦军方则表示，已击落8枚飞向本国境内的伊朗导弹。
-
-截至目前，伊朗有关袭击已对美军基地造成损害的说法，尚未获得独立消息源的完全证实。
-
-分析人士指出，冲突范围的扩大正在加剧外界对霍尔木兹海峡能源运输安全的担忧。霍尔木兹海峡是全球最重要的石油运输通道之一，一旦局势进一步恶化，不仅将影响地区安全形势，也可能对国际原油市场和全球航运体系产生重要影响。
-
-受中东局势升级影响，国际油价已连续第四个交易日上涨。市场普遍担忧，美国与伊朗之间的军事对抗可能导致霍尔木兹海峡的石油运输受到冲击。
-
-截至昨日收盘，布伦特原油（Brent）价格报每桶84.95美元，美国西得克萨斯中质原油（WTI）价格报每桶79.60美元。
-
-木合塔尔 木拉提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
-
-
----
-### 托卡耶夫总统会见约旦国王阿卜杜拉二世
-
-*2026-12-06 22:12*
-
-22:12, 06 12月 2026
-
-（哈萨克国际通讯社讯）据总统府新闻局消息，在以“战争背景下的人道主义”为主题的高级别会议召开前夕，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在安曼会见了约旦哈希姆王国国王阿卜杜拉二世·本·侯赛因。
-
-托卡耶夫总统表示，相信此次会议将成为支持国际人道法、制定确保国际准则得到遵守的有效机制的重要平台。
-
-国家元首指出，这一倡议体现了双方致力于建设稳定、繁荣未来的共同愿望。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-06/089f5019-4621-4af5-917f-805be6ef7fa0.webp?w=800&ssl=1&quality=75" alt="Image 1: Қасым-Жомарт Тоқаев Иордания Королі II Абдалламен кездесті"></div><p align="center"><em>Image 1: Қасым-Жомарт Тоқаев Иордания Королі II Абдалламен кездесті</em></p>
-
-Фото: Ақорда
-
-托卡耶夫总统高度评价约旦在维护地区及更广泛范围内和平与稳定方面发挥的重要作用，以及约旦奉行的稳健、务实的外交政策。
-
-国家元首指出，阿卜杜拉二世国王不久前对哈萨克斯坦进行的正式访问，开启了两国关系发展史上的新篇章，为双方多领域合作注入了新的动力。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-06/aa1cc1ba-5466-47b6-bdac-fda48d813338.webp?w=800&ssl=1&quality=75" alt="Image 2: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане"></div><p align="center"><em>Image 2: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
-
-Фото: Акорда
-
-托卡耶夫总统表示，上月在阿斯塔纳举行的新一轮“亚喀巴进程”会议，为双方协调网络安全领域的共同努力创造了有利条件。
-
-阿卜杜拉二世国王对不久前正式访问哈萨克斯坦期间受到的热情接待，以及双方举行的富有成效的会谈向托卡耶夫总统表示感谢。
-
-约旦国王重申，约方愿稳步落实两国元首达成的各项共识，进一步拓展哈约战略伙伴关系。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-06/99ef2481-c7f5-4d4b-8e19-fc6c57ec9369.webp?w=800&ssl=1&quality=75" alt="Image 3: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане"></div><p align="center"><em>Image 3: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
-
-阿卜杜拉二世高度评价哈萨克斯坦为维护地区及全球和平与安全作出的重要贡献，并对哈方在遵守和加强国际人道法方面秉持的积极立场表示赞赏。
-
-此外，双方还就两国合作的一系列议题交换了意见。
-
-
----
-### 直播：托卡耶夫总统向全国人民发表2026年度国情咨文
-
-*2026-10-28 10:58*
-
-中文
-
-* 分析
-
-10:58, 28 10月 2026
-
-（哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫（Қасым-Жомарт Тоқаев）在库鲁尔泰会议上向全国人民发表国情咨文。国情咨文的主题为《新历史阶段哈萨克斯坦面临的紧迫任务》。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-27/542a732a-1a11-4887-9693-7b0fd99f517b.avif?w=800&ssl=1&quality=75" alt="Image 6: LIVE: Прямая трансляция Послания Президента Касым-Жомарта Токаева народу Казахстана"></div><p align="center"><em>Image 6: LIVE: Прямая трансляция Послания Президента Касым-Жомарта Токаева народу Казахстана</em></p>
-
-Фото: Kazinform
-
-出席会议的包括库鲁尔泰议员、政府成员、哈萨克斯坦人民理事会成员、中央及地方国家机关负责人、社会各界代表和劳动者代表。
-
-这是哈萨克斯坦通过新宪法并据此组建单院制议会以来，总统首次向全国人民发表国情咨文。
-
-此前，托卡耶夫总统于9月11日宣布，将于10月发表年度国情咨文。
-
-木合塔尔 木拉提 编译
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>

@@ -1,3 +1,99 @@
+### 中国最高政治顾问将于下周对柬埔寨进行正式友好访问
+
+*2026-12-18｜Agence Kampuchea Presse - AKP*
+
+中国最高政治顾问将于下周对柬埔寨进行正式友好访问
+
+柬新社 金边，2026年12月18日 -- 中共中央政治局常委、全国政协主席王沪宁阁下将率领高级别代表团，于2026年12月22日至23日对柬埔寨进行正式友好访问。
+
+此次访问应柬埔寨参议院主席、柬埔寨人民党主席洪森亲王（Samdech Akka Moha Sena Padei Techo Hun Sen）的邀请进行。
+
+根据柬埔寨参议院秘书处发布的新闻稿，访问期间，王沪宁阁下将觐见柬埔寨国王诺罗敦·西哈莫尼陛下，并与参议院主席洪森亲王举行双边会谈。此外，他还将礼节性拜会国民议会议长昆索达莉亲王（Samdech Maha Rathsapheathika Thipadei Khuon Sudary），以及柬埔寨王国政府首相洪玛奈亲王（Samdech Moha Borvor Thipadei Hun Manet）。
+
+中国领导人还计划向独立纪念碑及已故国父诺罗敦·西哈努克国王纪念碑敬献花圈，并参观柬埔寨国家博物馆。
+
+此次访问预计将成为柬中关系发展历程中的又一重要里程碑，进一步加强两国立法机构及政治协商机构之间的合作。
+
+此次访问还将有助于深化两国牢不可破的友谊、全面战略伙伴关系及议会合作，同时推动柬埔寨议会外交发展，并促进地区及世界的和平、稳定与可持续发展。
+
+中文编译: 英淑萍（Im Sopheap）
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停止
+
+*2026-12-18｜Agence Kampuchea Presse - AKP*
+
+柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停止
+
+柬新社 金边，2026年12月18日 -- 柬埔寨文化艺术部强烈抗议泰国军方于12月17日在格纳寺（K’nar Temple）单方面开展的活动。该部指出，据报道，泰方组织并安排学生在该地点种植竹树，此举侵犯了柬埔寨的主权和领土完整。
+
+文化艺术部于12月18日发表声明指出，上述活动发生在柬埔寨主权领土范围内的寺庙区域，可能构成企图在当地制造既成事实并巩固占领的行为。该部同时警告，此类干预行为可能对寺庙的实体状况、考古完整性、真实性及文化价值造成损害。
+
+该部强调，凡是在柬埔寨文化遗产地开展的活动，包括植树、景观美化、建筑施工及修复工程，若未经柬埔寨主管当局同意，均属非法行为，必须依据国际法，特别是1954年《海牙公约》，立即无条件停止。
+
+文化艺术部呼吁泰国军方及有关当局立即停止所有未经授权的活动，不得进一步进行任何干预，并充分尊重柬埔寨的国家主权、领土完整及文化遗产。
+
+声明最后补充说，柬埔寨始终致力于通过对话、相互尊重、国际法以及既定的双边机制，以和平方式解决争端。
+
+中文编译: 英淑萍（Im Sopheap）
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 世界最美海湾俱乐部高度赞赏与柬埔寨的合作
+
+*2026-12-18｜Agence Kampuchea Presse - AKP*
+
+世界最美海湾俱乐部高度赞赏与柬埔寨的合作
+
+柬新社 金边，2026 年 12 月 18 日 -- 世界最美海湾俱乐部（World’s Most Beautiful Bays Club）主席布鲁诺·博达尔（Bruno Bodard）高度评价该俱乐部与柬埔寨之间的密切合作，并表示有意在未来进一步拓展双方的联合倡议，包括体育活动及其他各类活动。
+
+他于周五上午在和平大厦礼节性拜会柬埔寨王国政府首相洪玛奈亲王时作出上述表示。此次访问柬埔寨期间，博达尔先生将出席在西哈努克省举行的第12届海洋节。
+
+会谈期间，博达尔先生感谢柬埔寨王国政府给予代表团的热情接待，并表示很高兴能够出席海洋节。他还祝贺柬埔寨成功举办第20届法语国家及地区国际组织峰会，并指出，众多成员国领导人的参与充分体现了柬埔寨是一个和平、安全且组织管理有序的国家。
+
+俱乐部主席高度赞扬柬埔寨与该俱乐部之间的良好合作关系，特别是柬埔寨作为俱乐部成员的积极参与，以及在海洋节组织工作中所作出的贡献。
+
+他还向首相介绍了俱乐部的使命，即通过分享沿海地区管理、环境保护、垃圾及塑料废弃物管理方面的成功经验，以及推动沿海社区与可持续发展相结合的相关倡议，支持社会经济发展和海岸保护工作。
+
+此外，博达尔先生还介绍了俱乐部希望与柬埔寨开展的新合作项目，包括共同举办体育赛事及其他活动。他相信，现有的合作伙伴关系将在未来几年持续拓展，并进一步深化。
+
+对此，洪玛奈亲王欢迎代表团参加海洋节，并对该俱乐部过去给予柬埔寨的合作与支持表示感谢。他同时感谢博达尔先生对柬埔寨成功举办法语国家及地区国际组织峰会所给予的肯定。
+
+首相指出，柬埔寨定期举办海洋节、河流节以及各类体育旅游活动，以促进旅游业发展，并支持地方经济增长。
+
+他还强调，柬埔寨王国政府正致力于发展覆盖全国的互联互通基础设施，将沿海地区、山区和边境地区与内陆地区及主要旅游目的地连接起来。这些基础设施建设预计将有助于吸引更多国内外游客，进一步推动柬埔寨旅游业的发展。
+
+洪玛奈亲王也欢迎俱乐部提出的新合作倡议，并鼓励该俱乐部继续与柬埔寨相关部委及机构保持密切联系与合作，共同探索更多合作机会。
+
+中文编译: 英淑萍 （ Im Sopheap ）
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
 ### 柬埔寨与英国签署航空运输协定
 
 *2026-12-17｜Agence Kampuchea Presse - AKP*
@@ -25,6 +121,12 @@
 柬埔寨国家民航秘书处表示，将继续与相关利益方及国际合作伙伴加强合作，扩大航空领域的国际合作，并根据柬埔寨《开放天空政策》以及《2025—2035年国家航空运输政策》，推动具有商业可行性的航空运输服务发展。
 
 中文编译 : 英淑萍 （ Im Sopheap ）
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -64,6 +166,12 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -90,6 +198,12 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -103,6 +217,12 @@
 柬新社，金边2026年12月16日 柬埔寨高龙岛（Koh Rong）在2026年全球50大最佳海滩排行榜中荣获第九名，使这一柬埔寨海岛旅游胜地跻身全球顶级海滩旅游目的地之列。 根据《2026年全球50大最佳海滩排行榜》（World’s 50 Best Beaches 2026），高龙岛排名紧随墨西哥巴兰德拉海滩（Playa Balandra）之后，并领先于泰国唐纳德鸭湾（Donald Duck Bay）。 该排行榜官方网站介绍，高龙岛海滩位于柬埔寨大陆海岸附近，拥有绵延不绝的细腻白色沙滩，以及清澈、浅水的海域。 游客可乘船前往该岛。岛上大部分海岸线尚未进行大规模开发，因此保留了宁静、悠闲的自然氛围。海滩绵延数公里，柔软的沙滩缓缓延伸至平静的碧绿海水之中。部分区域宽阔开阔，另一些区域则被茂密的热带植被环绕。 该网站指出：“海滩的广阔规模、海水的清澈程度以及较低的开发程度，使高龙岛在该地区众多游客密集的海滩中具有独特优势。” 在2026年全球50大最佳海滩排行榜中，菲律宾恩塔卢拉海滩（Entalula Beach）荣登榜首，希腊菲特里海滩（Fteri Beach）位居第二，澳大利亚沃顿海滩（Wharton Beach）排名第三。 高龙岛位于柬埔寨海岸线以外约25公里处，是柬埔寨第二大岛屿，行政上隶属于西哈努克省米特匹亚区（Mittapheap District）高龙乡（Koh Rong Commune）。
 
 中文编译：英淑萍 (IM SOPHEAP)
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -118,6 +238,12 @@
 
 中文编译：英淑萍 (IM SOPHEAP)
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -131,6 +257,12 @@
 柬新社，金边2026年12月16日 柬埔寨首相洪玛奈亲王周三表示，尽管面临多重危机交织叠加的挑战，柬埔寨经济预计在2026年实现4%的增长，2027年经济增长率预计将达到4.8%，充分展现了柬埔寨经济在复杂严峻环境下的韧性。 洪玛奈亲王在金边出席2026年柬埔寨展望会议（Cambodia Outlook Conference 2026）开幕式时发表上述讲话。本次会议以“迈向中等收入国家的柬埔寨：应对冲击、增强韧性及推动私营部门转型”为主题。 首相表示，一系列接连发生并相互交织的危机，给王国政府带来了日益复杂且前所未有的挑战。 然而，他指出，得益于政府稳健且具有针对性的政策，柬埔寨经济展现出较强的韧性，尽管外部环境困难，仍保持了正增长。 他表示，通货膨胀率虽有所上升，但仍处于可控水平；瑞尔汇率保持稳定，国际储备维持在较高且充足的水平。柬埔寨出口产品继续保持竞争力，外国直接投资（FDI）流入依然活跃，银行及金融体系基本面稳健，流动性充足。 洪玛奈亲王强调，经济韧性不仅意味着能够抵御冲击，还包括吸收冲击影响、迅速适应变化、保持经济持续增长势头，以及在经济环境改善时把握新机遇并实现复苏的能力。 他还指出，多重危机的影响正在导致“K型增长”（K-shaped growth）格局逐渐显现，反映出不同经济领域的复苏进程并不均衡。以出口为导向的产业和制造业继续保持强劲表现，而旅游业、建筑业、房地产行业以及微型、小型和中型企业（MSMEs）仍面临挑战，复苏步伐相对缓慢。 他说，为应对这一局面，王国政府已制定战略重点，将短期危机管理与中长期经济基础建设相结合。 在短期内，政府正采取双管齐下的战略，应对“K型增长”带来的影响：一方面，进一步支持具有较大发展潜力和增长势头的行业；另一方面，努力推动复苏较慢的行业恢复活力，并逐步实现复苏。 首相指出，他本人正在亲自指导旅游业应对当前挑战，支持相关企业发展，并采取措施吸引更多国际游客到访柬埔寨。 2026年柬埔寨展望会议由柬埔寨发展资源研究院（CDRI）主办，并与澳大利亚政府、技能发展基金（SDF）以及邮电部（MPTC）合作举办，活动地点为金边索卡酒店及公寓（Sokha Phnom Penh Hotel & Residence）。 本次会议通过以证据为基础的讨论和建设性的政策对话，旨在提出切实可行的政策建议，加强公共部门与私营部门之间的合作，并为实现柬埔寨长期发展愿景作出贡献，推动建设一个繁荣、具有韧性且包容性强的经济体。
 
 中文编译：英淑萍 (IM SOPHEAP)
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -160,97 +292,11 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
 
----
-### 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
-
-*2026-12-15｜Agence Kampuchea Presse - AKP*
-
-柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
-
-柬新社 金边， 2026 年 12 月 15 日
-
-12月15日上午，柬埔寨文化艺术部部长波恩萨科娜博士阁下（H.E. Dr. Phoeurng Sackona）主持了位于暹粒省的柬埔寨现代艺术博物馆——Sar Museum 正式开馆仪式。
-
-该博物馆位于暹粒市 Sivutha 大道226号，主要展示反映柬埔寨艺术遗产的艺术作品及文化藏品，并彰显为子孙后代保护和传承文化遗产的重要意义。
-
-据博物馆介绍，部分馆藏作品存在裂痕、污渍、褪色、表面受损及岁月磨损等情况。这些痕迹并非单纯的瑕疵，而是构成作品历史的一部分。部分艺术品历经战争、流离失所、气候变化以及数十年缺乏专业维护，依然保存至今。
-
-许多艺术作品是从私人住宅、仓库、市场及分散的私人收藏中重新收集而来，部分作品甚至缺乏相关历史档案和佐证资料。博物馆的保护修复工作重点在于保护作品原有材料，防止其进一步 deteriorate（损坏），同时避免取代艺术家的原作，或在缺乏依据的情况下擅自重建缺失部分。
-
-尽管绘画、雕塑、海报及其他文化藏品可能不像柬埔寨宏伟的建筑遗产那样完好无损，但它们具有重要的历史和研究价值。对这些作品进行保护，不仅使其成为记录历史的重要载体，也进一步凸显了加强档案记录、专业人才培训以及集体协作，共同保护高棉艺术遗产的必要性。
-
-据博物馆创办人兼首席执行官霍查丽雅（Hor Chariya）介绍，“Sar”这一名称代表四个高棉语词汇，分别是：Sarakmunti（博物馆）、Sahaksamai（当代）、Siem Reap（暹粒）以及Silipak（艺术）。
-
-博物馆的标志以棕榈树为主要元素，其设计灵感来源于柬埔寨著名画家、20世纪60年代杰出视觉艺术家及现代绘画先驱涅克丁（Nhek Dim）创作的一幅磅士卑省风景画。
-
-中文编译 : 英淑萍 （ Im Sopheap ）
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-
----
-### 柬埔寨承诺将黑色和灰色经济活动转化为合法经营活动
-
-*2026-12-15｜Agence Kampuchea Presse - AKP*
-
-柬埔寨承诺将黑色和灰色经济活动转化为合法经营活动
-
-柬新社 金边， 2026 年 12 月 15 日
-
-柬埔寨王国政府首相洪玛奈亲王重申，王国政府将坚定不移地继续打击网络诈骗活动，并将所有黑色和灰色经济活动转化为合法经营活动。
-
-周一，在国公省148公里长的48号国家公路通车启用仪式上，洪玛奈首相强调，王国政府绝不会放松打击网络诈骗犯罪的力度。
-
-他表示：“柬埔寨绝不会退出打击网络诈骗犯罪的斗争。即使这些犯罪活动从大型园区转移并分散成规模较小的窝点，我们也将继续全力追查并彻底捣毁，全面清除经济领域中的黑色和灰色活动，将其转变为完全合法的经济活动。”
-
-洪玛奈亲王还呼吁大韩民国重新审视并解除于2025年底因网络诈骗问题而对柬埔寨部分地区实施的安全警告，并指出，这些地区的诈骗活动目前已被成功捣毁。
-
-首相对柬韩联合工作组在打击网络诈骗犯罪方面取得的成功合作表示赞赏。
-
-他还感谢韩国驻柬埔寨大使金昌龙将军阁下（H.E. Gen. Kim Chang Yong）。金昌龙曾担任韩国国家警察厅厅长，并于本月早些时候通过一场现场直播新闻通报会，协助向韩国公众说明柬埔寨安全形势的改善情况，以及柬方在打击和捣毁网络诈骗活动方面所作出的努力。
-
-柬埔寨王国政府持续加强执法力度，并深化与国际合作伙伴的协作，以彻底铲除网络诈骗犯罪网络，恢复公众信心，确保所有经济活动均在法律框架内开展。
-
-根据移民总局的数据，2026年前11个月，柬埔寨已驱逐来自93个国家和地区的近6万名外国公民。其中，来自38个国家和地区的近2万人涉嫌参与网络诈骗活动。
-
-中文编译 : 英淑萍 （ Im Sopheap ）
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-
----
-### 洪玛奈首相重申柬埔寨保护吴哥遗产的坚定承诺
-
-*2026-12-14｜Agence Kampuchea Presse - AKP*
-
-洪玛奈首相重申柬埔寨保护吴哥遗产的坚定承诺
-
-柬新社 金边， 2026 年 12 月 14 日
-
-在柬埔寨纪念吴哥古迹列入联合国教科文组织（UNESCO）《世界遗产名录》34周年之际，柬埔寨王国首相洪玛奈亲王再次重申，王国政府坚定致力于保护和维护吴哥考古公园及柬埔寨文化遗产，为子孙后代留下宝贵的历史财富。
-
-洪玛奈首相于12月14日发表贺词，向全体同胞祝贺吴哥古迹列入联合国教科文组织《世界遗产名录》34周年。1992年12月14日，吴哥古迹在美国圣菲正式被列入该名录。
-
-他表示，吴哥是高棉祖先留下的非凡文化遗产，也是国家民族身份的重要象征。吴哥古迹群主要建于9世纪至13世纪期间，由历代高棉国王主持兴建，尤其是在苏利耶跋摩二世国王（King Suryavarman II）和阇耶跋摩七世国王（King Jayavarman VII）统治时期。其宏伟的寺庙、精美复杂的雕刻以及卓越的水利管理系统，充分展现了高棉文明的辉煌成就。
-
-他指出，吴哥不仅具有重要的文化和历史价值，也象征着国家团结与民族自豪感，有助于提升柬埔寨的国际地位，并通过文化旅游成为推动国家经济增长的重要动力。
-
-洪玛奈首相还特别强调了已故国父诺罗敦·西哈努克亲王的贡献。国父曾通过王室努力呼吁国际社会共同参与吴哥古迹的抢救与保护。同时，他也高度肯定前首相、现任参议院主席洪森亲王的领导贡献。洪森亲王通过其领导及“赢赢政策”，使柬埔寨实现全面和平，为文化遗产保护创造了有利条件。
-
-通过柬埔寨王国政府与国际社会在吴哥国际协调委员会（ICC-Angkor）框架下的密切合作，吴哥古迹于2004年成功从《濒危世界遗产名录》中移除。此后，吴哥持续获得友好国家及国际机构在技术和资金方面的支持，用于古迹修复、保护及可持续发展。
-
-洪玛奈亲王指出，联合国教科文组织及国际合作伙伴已将吴哥视为文化遗产保护与可持续发展的国际典范，充分展示了各国通过合作保护文化遗产的成功实践。
-
-他强调，吴哥体现了团结、共同记忆以及国家和国际社会之间的团结精神，同时也是各国开展无国界合作的杰出范例。这些成就充分反映了柬埔寨历届领导人、各级机构和广大民众，以及国际社会共同努力保护文化遗产、推动可持续旅游业发展的成果。在第七届国民议会任期内，现任王国政府将继续推进相关工作，通过实施兼顾保护与发展的政策，确保古老寺庙得到长期保护，同时改善居住在吴哥地区社区居民的生活水平，并为国内外游客提供高质量、安全的旅游体验。
-
-值此纪念日之际，洪玛奈首相向文化艺术部、吴哥保护与管理局（APSARA National Authority）、吴哥及三波坡雷古国际协调委员会（ICC-Angkor/Sambor Prei Kuk）、国内外专家、公务员、武装部队、地方政府以及社会各界人士表示诚挚感谢，感谢他们为保护、维护和弘扬柬埔寨文化遗产所作出的积极且负责任的贡献。
-
-最后，洪玛奈亲王重申，柬埔寨王国政府将始终坚定不移地保护吴哥古迹及国家所有文化遗产，将其作为世世代代柬埔寨人民共同传承的永恒财富。
-
-中文编译 : 英淑萍 （ Im Sopheap ）
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -276,6 +322,12 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -290,13 +342,19 @@ Single Featured Post
 
 中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+中国最高政治顾问将于下周对柬埔寨进行正式友好访问
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停...
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
+
+世界最美海湾俱乐部高度赞赏与柬埔寨的合作
+
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
-
-柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
-
-柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -324,13 +382,19 @@ Single Featured Post
 
 柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+中国最高政治顾问将于下周对柬埔寨进行正式友好访问
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停...
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
+
+世界最美海湾俱乐部高度赞赏与柬埔寨的合作
+
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
-
-柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
-
-柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -364,13 +428,19 @@ Single Featured Post
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+中国最高政治顾问将于下周对柬埔寨进行正式友好访问
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停...
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
+
+世界最美海湾俱乐部高度赞赏与柬埔寨的合作
+
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
-
-柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
-
-柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -384,13 +454,19 @@ Single Featured Post
 
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+中国最高政治顾问将于下周对柬埔寨进行正式友好访问
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停...
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
+
+世界最美海湾俱乐部高度赞赏与柬埔寨的合作
+
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
-
-柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
-
-柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -418,13 +494,19 @@ Single Featured Post
 
 图片：Hun Yuthkun & Kok Ky
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+中国最高政治顾问将于下周对柬埔寨进行正式友好访问
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停...
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
+
+世界最美海湾俱乐部高度赞赏与柬埔寨的合作
+
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
-
-柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
-
-柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -450,13 +532,19 @@ Single Featured Post
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+中国最高政治顾问将于下周对柬埔寨进行正式友好访问
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停...
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
+
+世界最美海湾俱乐部高度赞赏与柬埔寨的合作
+
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
-
-柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
-
-柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -486,13 +574,19 @@ Single Featured Post
 
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+中国最高政治顾问将于下周对柬埔寨进行正式友好访问
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停...
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
+
+世界最美海湾俱乐部高度赞赏与柬埔寨的合作
+
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
-
-柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
-
-柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -524,12 +618,18 @@ Single Featured Post
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/Fah4zx24Mxp1lPmMS05eGAZiZ8Szxm89XRGzYl1Z.jpg?w=1200&ssl=1&quality=75"></div>
+
+中国最高政治顾问将于下周对柬埔寨进行正式友好访问
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/mf26F8C7NG7XlAxtYR3Ry9S3yIMqZWS9U6PFyrlE.jpg?w=1200&ssl=1&quality=75"></div>
+
+柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停...
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/18/STVvecAG64M4ClahPNCdQSo8yOttT07Hai7kaly1.jpg?w=1200&ssl=1&quality=75"></div>
+
+世界最美海湾俱乐部高度赞赏与柬埔寨的合作
+
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
-
-柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
-
-柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website

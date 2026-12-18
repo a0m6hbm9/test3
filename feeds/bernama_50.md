@@ -2,7 +2,7 @@
 
 *2026-12-18 16:12｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/ff61296755cbf8be02dbd213411915c66b24eab752093?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://web14.bernama.com/storage/photos/ff61296755cbf8be02dbd213411915c66b24eab752093"></div>
 
 （吉隆坡18日马新社讯）首相拿督斯里安华指出，调查发现乌克兰是近期针对马来西亚发动网络攻击的据点所在国家之一，但由于攻击据点不断转移，以至于当局难以追查攻击的真正源头。
 
@@ -36,7 +36,7 @@
 
 *2026-12-18 15:11｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/88d23435de37a1194761090fb50d4a2f6b24dc930b7c9?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://web14.bernama.com/storage/photos/88d23435de37a1194761090fb50d4a2f6b24dc930b7c9"></div>
 
 （吉隆坡18日马新社讯）财政部副部长刘镇东说，政府优先关注数码支付生态系统中的网络安全问题，无意干预数码支付服务供应商的商业决策。
 
@@ -182,7 +182,7 @@ RelatedNews Recommended
 
 MCMC研究MakerLab拨款申请 · 张念群：扩
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/98d0de15bd572d2b9ca83a5080e3e70766e00102e58dd?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://web14.bernama.com/storage/photos/98d0de15bd572d2b9ca83a5080e3e70766e00102e58dd"></div>
 
 （北海18日马新社讯）通讯部副部长张念群说，通讯及多媒体委员会正研究槟城民主行动党峇眼国会议员林冠英的拨款申请，以推动创客实验室（MakerLabs）的建设。
 
@@ -636,46 +636,6 @@ RelatedNews Recommended
 
 
 ---
-### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
-
-*2026-12-18 11:14｜BERNAMA*
-
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026
-
-阿联酋迪拜, Dec 18 (Bernama) -- 全球金融服务品牌 GTCFX 在 Dubai World Trade Centre 举办 Golden Falcon Awards 2026，汇聚了来自阿联酋及全球其他地区的逾千名嘉宾，向塑造了公司这一年的人士、合作关系与里程碑致意。
-
-一部特别制作的 2026 年度成就影片回顾了公司的发展历程。其中一项重要里程碑是获得 UAE Capital Market Authority (CMA) 颁发的 Category 1 牌照。首席执行官 Charbel Raffoul 与总经理 Abdulrahman Ahmed Al Ali 向嘉宾致辞，创始人 Jack Zheng 以线上方式出席。
-
-贵宾包括 UAE Securities and Commodities Authority 前首席执行官 Mariam Al Suwaidi 博士；Cambodia Derivatives Exchange 董事 Wang Yu Lin 与首席执行官 Yu Pei Ju；以及阿联酋当地工商协会的代表。
-
-特邀演讲嘉宾、Circle 首席经济学家兼研究主管 Gordon Liao 博士登台，带来广博的学术与金融专业积淀。他拥有 Harvard University 经济学博士学位，曾任 US Federal Reserve 高级经济学家。
-
-Golden Falcon Awards
-
-GTCFX 共设 34 个奖项类别，表彰各领域的杰出贡献，所颁荣誉包括 Global Market Expansion Award、Enduring Partnership Award 和 Innovation Excellence Award。Mohammad Hewad 荣膺 Strategic Partner of the Year，并获颁一辆 Tesla Model 3。
-
-GTCFX 总经理 Abdulrahman Ahmed Al Ali 表示：“每一个里程碑的背后，都有一段关于奉献、信任与协作的故事。”
-
-当晚活动包括灯光秀、宝莱坞舞蹈、女高音 Ana Kovačević 带来的歌剧《卡门》表演、国际文化演出、幸运抽奖及 DJ 压轴演出。
-
-Golden Falcon Awards 体现了 GTCFX 的承诺：表彰成就，并礼赞塑造其发展历程的各方关系。今夜属于成就，2027 年属于雄心。
-
-GTCFX 成立于 2012 年，是一家全球多资产在线交易经纪商，业务覆盖 100 多个国家和地区，通过 MT4、MT5 及 GTC GO 移动应用提供参与金融市场的渠道。
-
-场外衍生品与外汇交易涉及高风险，可能不适合所有投资者。
-
-电子邮箱： marketing@gtcfx.com
-
-网站： https://www.gtcfx.com/en-intl
-
-SOURCE: GTC Global Trade Capital Co. Limited
-
-DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
-
-標籤：表彰年度成就、news malaysia
-
-
----
 ### AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
 
 *2026-12-17 19:16｜BERNAMA*
@@ -780,33 +740,13 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 ---
 ### 税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
-*2026-12-15 18:17｜BERNAMA*
+*2026-12-15 18:17*
 
-税收局：停用纸本CP55表格·明年7月起M
+|
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
 
-（布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
-
-内陆税收局今日发文告说，这项服务已开放使用，纳税人如今可同时委任最多两名来自同一家或不同事务所的税务代理，以处理不同的税务事务。
-
-税收局指出，配合1967年所得税法令、1976年产业盈利税法令、1967年石油（所得税）法令及1990年纳闽商业活动税法令4项法令的修订，新规定将于2027年1月1日生效，但纳税人及税务代理将获6个月过渡期。
-
-“在过渡期间，仍允许使用纸本CP55表格委任税务代理、授予及撤销其权限，直至2027年7月1日才停用。”
-
-它说，这项服务也允许纳税人使用所委任税务代理的事务所地址，作为正式通讯地址，而所授予的权限及许可也适用于该事务所的员工。
-
-“税务代理也可代表纳税人亲临税收局柜台或办事处处理事务，以及与税收局官员讨论及商谈税务事宜。”
-
-另一方面，税收局指出，此前通过纸本表格委任税务代理，并符合既定条件的纳税人，将自动获得委任税务代理的选项。
-
-该局说，这项安排适用于在截至2026年9月30日的12个月内，曾由税务代理代为提交电子表格的纳税人。
-
-“纳税人可在2027年6月30日前决定是否接受这项安排。若在期限内未采取任何行动，将自动视为拒绝。”
-
-它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
-
-標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
 
 
 ---
@@ -924,31 +864,13 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 ---
 ### 安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项
 
-*2026-12-11 12:54｜BERNAMA*
+*2026-12-11 12:54*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75"></div>
+|
 
-（布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
 
-首相拿督斯里安华说，他与正在我国展开3天官访的塔吉克总统拉赫蒙进行会谈时，讨论上述课题。
-
-安华今日与拉赫蒙召开联合记者会时说：“塔吉克是中亚的重要国家，他身为总统，一直亲自推动与大马的合作，以进一步加强两国在各领域的关系。
-
-“从我与他的私下会谈，到随后的双边会议，我都感受到他的诚意与坦率。他希望两国进一步加强贸易、投资和商业合作，也支持大马与塔吉克联合商业理事会。”
-
-他也建议两国的大学及研究中心加强合作，包括通过学生交换等方式。
-
-安华说，塔吉克希望加强中亚与东盟的互联互通，大马对此予以支持，并将提出建议，以在东盟现有框架内进行审议。
-
-他指出，他下周将与外交部长拿督斯里莫哈末哈山及投资、贸易及工业部长拿督斯里佐哈里阿都干尼，一同向内阁汇报会谈成果，以确保两国议定的各项事宜尽快落实，最好在明年初，最迟不超过年中。
-
-另一方面，大马与塔吉克今日互换3份谅解备忘录及6份照会，旨在进一步加强两国在投资、再生能源及数码转型等重点领域的合作。
-
-安华与拉赫蒙见证交换3份谅解备忘录，分别涉及金融情报交换、海关合作及促进出口。
-
-双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
-
-標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
 
 
 ---
@@ -1040,9 +962,19 @@ RelatedNews Recommended
 ---
 ### 安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽
 
-*2026-12-11 18:07｜BERNAMA*
+*2026-12-11 18:07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+国际
+
+11/12/2026 06:07 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -1074,7 +1006,7 @@ RelatedNews Recommended
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
-標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
+KEYWORDS
 
 
 ---

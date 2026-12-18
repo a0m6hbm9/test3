@@ -204,41 +204,171 @@
 
 
 ---
+### 年轻党员为胡志明市建设与发展建言献策
+
+*2026-12-18 15:30｜秋怀、意玲*
+
+12月18日上午，胡志明市市委举行与2026年入党的学生党员见面会。
+
+出席会议的有胡志明市市委副书记文氏白雪及市委常务处各位委员、党中央宣教部地方事务局副局长范贵仲，以及347名年轻党员。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9030-1468-2633.jpeg?w=1200&ssl=1&quality=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
+
+文氏白雪副书记在会议上致辞。图：越勇
+
+市师范大学的学生陈俊心建议，除了帮助年轻人掌握科技，市政府也应注重营造良好环境，让中小学生及大学生通过俱乐部、对话论坛等平台，自信地表达意见。
+
+来自昆岛特区的市建筑大学学生阮氏艳媚建议，市政府关注科技基础设施建设，发挥基层干部、团员及青年的作用，协助尚未熟练掌握科技的人士；同时加强数码科技在昆岛旅游宣传及环境保护方面的应用。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9031-8521-8263.jpeg?w=1200&ssl=1&quality=75"></div>
+
+年轻党员出席会议。图：越勇
+
+关注青年国际融合能力，土龙木大学的学生陈庆玲建议，共青团及学生会组织将英语实践融入寻根活动、古迹及传统手工艺村参观行程；为国际游客提供免费导览服务，并制作宣传越南文化的视频。
+
+胡志明市国家大学所属市人文与社会科学大学的学生潘富福建议，每名年轻党员以自身能力，登记参与一项社区公益活动；定期通过媒体平台，以创新形式分享活动成果，并听取受益者的意见，以提高活动成效。
+
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9032-2321-1666.jpeg"></div>
+
+文氏白雪副书记向年轻党员寄予信任与期望。图：越勇
+
+文氏白雪副书记在会上致辞时，高度评价年轻党员关心城市及国家发展问题的责任精神，并提出许多切实可行的建议。
+
+市委副书记希望347名年轻党员继续努力奋斗、锻炼自己，争取转为正式党员，不让任何人停留在预备党员阶段。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9033-9814-3174.jpeg?w=1200&ssl=1&quality=75"></div>
+
+文氏白雪同志与范贵仲同志向青年党员赠送礼物。图：越勇
+
+文氏白雪副书记特别强调党员在学习方面发挥先锋模范作用的重要性。年轻党员即使积极参与各项活动、为社区作出贡献，但若未能圆满完成学习任务，仍不具备转为正式党员的条件。
+
+文氏白雪同志责成胡志明市市委组织处继续研究提高学生党员的培养及管理质量，推广有效模式；汇总有关入党年龄的建议；同时制定优秀团员及入党积极分子的衔接机制，确保青年在奋斗成长过程中不会中断。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9034-7528-989.jpeg?w=1200&ssl=1&quality=75"></div>
+
+与会代表合影留念。图：越勇
+
+標籤：胡志明市、青年党员、学生党员、文氏白雪、市委组织处、学生入党、党员培养、党员管理、城市发展、科技应用
+
+
+---
+### 胡志明市扩大民间外交 加强与科技领域联系
+
+*2026-12-18 15:42｜瑞武*
+
+12月18日上午，胡志明市各友好组织联合会（HUFO）举行“友好联谊暨迎接2027年新年”活动，纪念越南各友好组织联合会传统日76周年（1950.11.17—2026.11.17）。
+
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9035-3495-5698.jpeg" alt="与会代表合影留念。图：瑞武"></div><p align="center"><em>与会代表合影留念。图：瑞武</em></p>
+
+越南各友好组织联合会（VUFO）副主席童辉刚介绍了市各友好组织联合会在新发展空间所作出的努力，并建议进一步发挥青年、知识分子、企业、海外越南人及数字转型在民间外交工作中的作用。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9036-7754-9218.jpeg?w=1200&ssl=1&quality=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
+
+市人委会常务副主席阮禄河致辞。
+
+代表胡志明市领导，市人委会常务副主席阮禄河回顾了市各友好组织联合会2026年的工作成果，包括举办近70场大型活动，以及支持136个外国非政府组织。鉴于2027年将迎来APEC年、东盟成立60周年及越南加入联合国50周年等重要活动，阮禄河同志要求该会加快从“参与”向“贡献、共创”转变，进一步加强与科学、技术及创新领域的联系。
+
+瑞士驻胡志明市总领事兼领事团团长维尔纳·巴迪尔 （Werner Bardill）高度评价越南各友好组织联合会及胡志明市各友好组织联合会在文化、教育和人道交流方面发挥的桥梁作用。越南于2026年10月与瑞士、挪威、冰岛及列支敦士登4国签署《越南—欧洲自由贸易联盟自由贸易协定》（VEFTA），体现了合作进一步拓展至创新及研究领域。维尔纳·巴迪尔承诺，领事团将在2027年继续与胡志明市各友好组织联合会携手开展多项活动。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9038-5489-2626.jpeg?w=1200&ssl=1&quality=75"></div>
+
+市人委会常务副主席阮禄河（左）与越南各友好组织联合会副主席童辉刚（右）共同见证市各友好组织联合会与市内各单位交换合作文件。图：瑞武
+
+活动上，市各友好组织联合会还公布了与本市各单位的多项合作计划。
+
+標籤：胡志明市、友好组织、民间外交、友好交流、科技创新、数码转型、国际合作、领事团、越南瑞士、自由贸易
+
+
+---
 ### 同奈市举行Đ战区成立80周年、南方中央局根据地成立65周年纪念
 
 *2026-12-18 14:33｜富银*
 
 12月18日上午，同奈市隆重举行Đ战区成立80周年（1946—2026年）、南方中央局根据地成立65周年（1961—2026年）及同奈市武装力量传统日80周年纪念仪式，并接受党和国家授予的崇高奖励。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2F1-dsc00314-8668-3221-285-5700.jpg&q=75" alt="出席仪式领导代表。 图：富银"></div><p align="center"><em>出席仪式领导代表。 图：富银</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/1-dsc00314-8668-3221-285-5700.jpg" alt="出席仪式领导代表。 图：富银"></div><p align="center"><em>出席仪式领导代表。 图：富银</em></p>
 
 纪念仪式由同奈市市委、市人民议会、市人委会和同奈市越南祖国阵线委员会在Đ战区生态—文化—历史中心（位于治安坊巴豪街区）举办。
 
 出席仪式有原国家主席阮明哲、张晋创，政府原总理阮晋勇，党中央书记处原常务书记黎鸿英，原国家副主席张美华、邓氏玉盛，中央检查委员会副主任阮鸿领，越南人民军副总参谋长黎文向中将，以及第七军区党委书记、政委陈荣玉中将。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2F2-dsc00305-1379-3038-7409-6776.jpeg&q=75" alt="2 dsc00305-1379-3038.jpeg"></div><p align="center"><em>2 dsc00305-1379-3038.jpeg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/2-dsc00305-1379-3038-7409-6776.jpeg?w=1200&ssl=1&quality=75" alt="2 dsc00305-1379-3038.jpeg"></div><p align="center"><em>2 dsc00305-1379-3038.jpeg</em></p>
 
 ﻿ 庆祝纪念仪式的文艺节目。图：富银
 
 此外，还有越南英雄母亲、人民武装力量英雄，以及历届同奈市和南部东区各地方的领导和原领导出席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2F3-dsc00328-7971-2983-5885-5332.jpeg&q=75" alt="3 dsc00328-7971-2983.jpeg"></div><p align="center"><em>3 dsc00328-7971-2983.jpeg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/3-dsc00328-7971-2983-5885-5332.jpeg?w=1200&ssl=1&quality=75" alt="3 dsc00328-7971-2983.jpeg"></div><p align="center"><em>3 dsc00328-7971-2983.jpeg</em></p>
 
 ﻿ 同奈市市委领导向人民武装力量英雄献花致谢。图： 富银
 
 仪式上，代表们共同回顾了Đ战区80年形成、战斗和成长的历程，南方中央局根据地成立65年的历程，以及同奈市武装力量80年的传统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2F4-dsc00340-5433-9570-543-4400.jpg&q=75" alt="4 dsc00340-5433-9570.jpg"></div><p align="center"><em>4 dsc00340-5433-9570.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/4-dsc00340-5433-9570-543-4400.jpg?w=1200&ssl=1&quality=75" alt="4 dsc00340-5433-9570.jpg"></div><p align="center"><em>4 dsc00340-5433-9570.jpg</em></p>
 
 ﻿ 南部东区军事委员会C250直属特工分队荣获"人民武装力量英雄"称号。图：富银
 
 值此，南部东区军事委员会C250直属特工分队荣获“人民武装力量英雄”称号。同奈市军事指挥部荣获一等捍卫祖国勋章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2F5-dsc00344-1007-2837-3999-9023.jpg&q=75" alt="5 dsc00344-1007-2837.jpg"></div><p align="center"><em>5 dsc00344-1007-2837.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/5-dsc00344-1007-2837-3999-9023.jpg?w=1200&ssl=1&quality=75" alt="5 dsc00344-1007-2837.jpg"></div><p align="center"><em>5 dsc00344-1007-2837.jpg</em></p>
 
 ﻿ 同奈市军事指挥部荣获一等捍卫祖国勋章。图：富银
 
 標籤：同奈市、Đ战区、南方中央局根据地、武装力量、纪念仪式、越南英雄母亲、人民武装力量英雄、特工分队、南部东区军事委员会、同奈市军事指挥部
+
+
+---
+### 提升功能康复服务接近能力
+
+*2026-12-18 15:30｜成山*
+
+12月18日，胡志明市功能康复与职业病治疗医院以“连接知识——全面功能康复——提升诊疗水平”为主题举行了2026年年度科学技术会议。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/1-dai-dien-hoi-phuc-hoi-chuc-nang-viet-nam-tang-hoa-chuc-mung-hoi-nghi-262-6525.jpg?w=1200&ssl=1&quality=75" alt="越南功能康复医协会代表送花祝贺会议召开。"></div><p align="center"><em>越南功能康复医协会代表送花祝贺会议召开。</em></p>
+
+斯次会议吸引了逾1000名专家、科学家、医生及医护人员出席。
+
+胡志明市功能康复与职业病治疗医院院长潘明煌副教授、博士、医生在会上致辞时表示，人口老龄化趋势加剧，以及慢性病、脑卒中、创伤、肌肉骨骼系统疾病和神经损伤等病例不断增多，正给保健系统带来严峻挑战。
+
+在此背景下，功能康复医疗已不再仅仅是治疗后的辅助性环节，而是成为全面医疗保健体系中不可或缺的重要组成部分，必须贯穿于患者诊疗与护理的全过程。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/2-pgs-ts-bs-phan-minh-hoang-giam-doc-benh-vien-phuc-hoi-chuc-nang-dieu-tri-benh-nghe-nghiep-phat-bieu-tai-hoi-nghi-4341-584.jpg?w=1200&ssl=1&quality=75" alt="2-PGS-TS-BS Phan Minh Hoàng, Giám đốc Bệnh viện Phục hồi chức năng - Điều trị bệnh nghề nghiệp phát biểu tại hội nghị.jpg"></div><p align="center"><em>2-PGS-TS-BS Phan Minh Hoàng, Giám đốc Bệnh viện Phục hồi chức năng - Điều trị bệnh nghề nghiệp phát biểu tại hội nghị.jpg</em></p>
+
+﻿胡志明市功能康复与职业病治疗医院院长潘明煌副教授、博士、医生在会上发言。
+
+潘明煌副教授、博士、医生指出，迎向建院50周年（1977—2027年）里程碑，该医院已将科学研究、革新创新、发展高精尖专业技术、应用现代科技及推进数字化转型确立为全面提升诊疗质量的核心驱动力。
+
+“一项科研工程只有真正转化为更优质的诊疗方法、更高效的护理流程，并让广大患者从中获得实实在在的福祉时，才算真正发挥出应有的价值。”潘明煌副教授、博士、医生分享道。
+
+会上，越南功能康复医协会副主席阮仲留副教授、博士、医生高度评价了该院在构建跨区域联动功能康复医疗网络方面所发挥的先锋带头作用。截至目前，该院的业务对接与专业辅助活动已逐步覆盖九龙江平原、南部东区、西原、中部沿海地区以及北部部分省市的众多地方医疗机构。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/3-cac-dai-bieu-tham-du-hoi-nghi-5408-4526.jpg?w=1200&ssl=1&quality=75" alt="3-Các đại biểu tham dự hội nghị.jpg"></div><p align="center"><em>3-Các đại biểu tham dự hội nghị.jpg</em></p>
+
+﻿与会代表出席科学技术会议。
+
+在未来期间，医院需继续大力推进人才培养、远程会诊与技术转移工作；进一步加强专科医疗单位与基层医疗卫生单位之间的紧密联动，积极发展社区功能康复服务工作。借此逐步缩小各地方之间在专业技术能力上的差距，为人民群众更加便捷地享受优质康复医疗服务创造有利条件。
+
+標籤：胡志明市、远程会诊、技术转移、功能康复服务工作、越南功能康复医协会、阮仲留、潘明煌、功能康复医疗、胡志明市功能康复与职业病治疗医院
+
+
+---
+### 释慧功和尚荣获国家主席授予二等劳动勋章
+
+*2026-12-17 19:06｜更新：2026-12-17 21:47｜仁建*
+
+12月17日上午，越南佛教教会理事会执委、胡志明市华人佛教僧长、龙华寺住持释慧功和尚荣获国家主席授予二等劳动勋章的殊荣。
+
+释慧功和尚慈悲为怀，常与龙华寺护法会和善信积极护持佛寺、修缮寺院。他一向心系弱势群体，每逢盂蘭及岁暮，都会组织关怀活动，向残疾人士、病患、视障人士及孤寡长者送上慰问与援助；同时为贫困家庭捐建温情屋，每当各地发生天灾人祸，他也总是积极发动寺庙、护法会、各善信及企业单位及时伸出援手。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_17%2Fimg-6033-4720-4655.jpeg&q=75" alt="胡志明市民族与宗教厅厅长林廷胜向释慧功和尚颁发二等劳动勋章。龙华寺供图"></div><p align="center"><em>胡志明市民族与宗教厅厅长林廷胜向释慧功和尚颁发二等劳动勋章。龙华寺供图</em></p>
+
+尤其令人敬佩的是，2020年新冠肺炎疫情肆虐期间，面对严峻的防疫形势，他仍与各界携手投入抗疫工作，积极筹集口罩、医疗器材、防护服、检测试剂及粮食等防疫和生活物资，总值高达38亿元。更难能可贵的是，他不顾个人安危，亲自前往各地派发物资，为受困民众送去及时的关怀与温暖。
+
+多年来，无论是胡志明市还是外省，哪里有需要，哪里就能看到他的慈善身影。他不仅亲自参与救济活动，也积极组织各界力量，让爱心汇聚成一股扶危济困的力量。这份数十年如一日的坚持，既体现了一位出家人的慈悲胸怀，也展现了佛教服务社会、利益众生的精神。
+
+此次释慧功和尚荣获二等劳动勋章，不仅是对他多年弘扬佛法、护持佛教及热心公益事业的充分肯定，也是国家和社会对其慈悲善行的高度赞誉。这份荣誉，实至名归。
+
+標籤：龙华寺、释慧功和尚、越南胡志明市佛教教会理事会、二等劳动勋章、慈悲为怀、伸出援手、热心公益、护法会、仁建、实至名归
 
 
 ---
@@ -284,67 +414,13 @@
 
 
 ---
-### 全国抗战日80周年纪念图片展开幕
-
-*2026-12-18 11:02｜友缘*
-
-12月18日上午，胡志明市各大节日纪念活动组委会在芝陵公园举行了庆祝全国抗战日80周年（1946.12.19—2026.12.19）纪念图片展开幕式。斯次展览围绕三大主题展出195幅图片，生动再现了民族在争取独立、保卫祖国斗争中的豪迈历史篇章，深刻勾勒出新时代民族自力更生、自强不息的意志以及推动国家发展的强烈渴望。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2F1-vna-potal-tp-ho-chi-minh-trien-lam-anh-ky-niem-80-nam-ngay-toan-quoc-khang-chien-stand-911-301.jpg&q=75" alt="市民与游客参观图片展。图：友缘-越通社"></div><p align="center"><em>市民与游客参观图片展。图：友缘-越通社</em></p>
-
-胡志明市人委会副主席阮孟强在展览开幕式上致辞时强调，80年岁月流逝，全国抗战初期的豪迈气概依然是民族捍卫独立、主权、统一与领土完整斗争史上的光辉印记。全国抗战的顽强斗志与宝贵经验在当今建设和保卫祖国的事业中继续得到传承与弘扬。
-
-1946年12月19日晚上8时整，全国抗战的枪声在首都河内打响，拉开了军民秉持“决死为祖国决生”精神英勇奋战60个昼夜的序幕。1946年12月20日上午，胡志明主席的《全国抗战号召》通过越南之声广播电台传遍全国，凝聚了全民族钢铁般的意志与对独立的炽热渴望。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_18%2F3-vna-potal-tp-ho-chi-minh-trien-lam-anh-ky-niem-80-nam-ngay-toan-quoc-khang-chien-stand-9289-211.jpg&q=75" alt="3 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg"></div><p align="center"><em>3 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg</em></p>
-
-胡志明市人委会副主席阮孟强致辞。 图：越通社
-
-胡志明市人委会副主席阮孟强表示，发扬这一光荣精神，历经40年实施革新开放事业，越南从一个饱受战争重创、遭遇包围封锁与禁运的国家，实现了经济强劲崛起，保持政治社会稳定，巩固国防与安全，不断改善人民群众生活水平，并在国际舞台上确立了日益提升的地位与威望。
-
-在芝陵公园展区，以“全国抗战——独立、自由意志与和平渴望的光辉象征”为主题的展览展出100幅图片，生动再现1945年八月革命的沸腾气势、胡志明主席发表《全国抗战号召》的历史时刻，以及我国军民在民族解放、国家统一斗争中取得的辉煌胜利和当今国家发展的突出成就。
-
-在崛起街，市文体厅办公大楼前展区，以“建设胡志明市迈向全球超级大都市”为主题的55幅图片，集中展示了跨区域互联互通基础设施、国际金融中心、科学技术、绿色转型、数字政府建设以及推广“胡志明文化空间”等重点发展方向。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_18%2F2-vna-potal-tp-ho-chi-minh-trien-lam-anh-ky-niem-80-nam-ngay-toan-quoc-khang-chien-stand-8766-6183.jpg&q=75" alt="2 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg"></div><p align="center"><em>2 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg</em></p>
-
-退伍军人观展。 图：越通社
-
-在芝陵公园对面区域，以“胡志明市建设强大、现代化的全民国防”为主题的40幅图片，通过市武装力量开展的民运工作、防灾抗疫、抢险救灾以及关爱社会民生等实际行动，充分彰显了坚实的“民心阵势”。
-
-图片展将持续展出至2026年12月25日。
-
-標籤：芝陵公园、胡志明市各大节日纪念活动组委会、全国抗战80周年、市人委会副主席、阮孟强、决死为祖国决生、胡志明主席、《全国抗战号召》、市文体厅办公大楼、崛起街
-
-
----
-### 释慧功和尚荣获国家主席授予二等劳动勋章
-
-*2026-12-17 19:06｜更新：2026-12-17 21:47｜仁建*
-
-12月17日上午，越南佛教教会理事会执委、胡志明市华人佛教僧长、龙华寺住持释慧功和尚荣获国家主席授予二等劳动勋章的殊荣。
-
-释慧功和尚慈悲为怀，常与龙华寺护法会和善信积极护持佛寺、修缮寺院。他一向心系弱势群体，每逢盂蘭及岁暮，都会组织关怀活动，向残疾人士、病患、视障人士及孤寡长者送上慰问与援助；同时为贫困家庭捐建温情屋，每当各地发生天灾人祸，他也总是积极发动寺庙、护法会、各善信及企业单位及时伸出援手。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_17%2Fimg-6033-4720-4655.jpeg&q=75" alt="胡志明市民族与宗教厅厅长林廷胜向释慧功和尚颁发二等劳动勋章。龙华寺供图"></div><p align="center"><em>胡志明市民族与宗教厅厅长林廷胜向释慧功和尚颁发二等劳动勋章。龙华寺供图</em></p>
-
-尤其令人敬佩的是，2020年新冠肺炎疫情肆虐期间，面对严峻的防疫形势，他仍与各界携手投入抗疫工作，积极筹集口罩、医疗器材、防护服、检测试剂及粮食等防疫和生活物资，总值高达38亿元。更难能可贵的是，他不顾个人安危，亲自前往各地派发物资，为受困民众送去及时的关怀与温暖。
-
-多年来，无论是胡志明市还是外省，哪里有需要，哪里就能看到他的慈善身影。他不仅亲自参与救济活动，也积极组织各界力量，让爱心汇聚成一股扶危济困的力量。这份数十年如一日的坚持，既体现了一位出家人的慈悲胸怀，也展现了佛教服务社会、利益众生的精神。
-
-此次释慧功和尚荣获二等劳动勋章，不仅是对他多年弘扬佛法、护持佛教及热心公益事业的充分肯定，也是国家和社会对其慈悲善行的高度赞誉。这份荣誉，实至名归。
-
-標籤：龙华寺、释慧功和尚、越南胡志明市佛教教会理事会、二等劳动勋章、慈悲为怀、伸出援手、热心公益、护法会、仁建、实至名归
-
-
----
 ### 美股强势突破 油价与金价一律上涨
 
 *2026-12-18 14:55｜幸芝*
 
 美国股市各大指数在12月17日交易时段（越南时间12月18日凌晨）大幅上涨，得益于科技股和人工智能（AI）股反弹。与此同时，由于受中东供应中断担忧影响，国际油价上涨逾4%；美元走软，金价上涨逾1%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2Fwhy-did-gold-drop-gold-price-today-two-week-low-december-17-2026-featured-vi-5901-8458-9051-6787.jpg&q=75" alt="美元走软，金价上涨逾1%。图：vantagemarkets.com"></div><p align="center"><em>美元走软，金价上涨逾1%。图：vantagemarkets.com</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/why-did-gold-drop-gold-price-today-two-week-low-december-17-2026-featured-vi-5901-8458-9051-6787.jpg?w=1200&ssl=1&quality=75" alt="美元走软，金价上涨逾1%。图：vantagemarkets.com"></div><p align="center"><em>美元走软，金价上涨逾1%。图：vantagemarkets.com</em></p>
 
 收盘时，纳斯达克综合指数上涨4.1%，至24420.18点；标普500指数上涨3.2%，至7196.60点；道琼斯指数上涨逾1000点，相当于2.2%，至48973.79点。这是标普500指数自2026年初以来第二次大幅上涨的交易日。
 
@@ -370,7 +446,7 @@
 
 据越通社报道，在大国战略竞争日益激烈、地缘政治冲突长期持续并导致供应链中断、生产成本上升和贸易风险加大的背景下，2026年越南农林水产品出口活动仍创下新纪录。生产标准化、价值链透明化以及主动适应市场的转变，正为该行业奠定基础，使其朝着政府总理指示的2027年出口额780亿至800亿美元目标迈进。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Fpotal-ca-mau-tap-trung-thao-go-diem-nghen-quyet-tam-hoan-thanh-muc-tieu-tang-truong-nong-lam-thuy-san-2036-837.jpg&q=75" alt="夏秋稻收割中的机械化应用。图：越通社发"></div><p align="center"><em>夏秋稻收割中的机械化应用。图：越通社发</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/potal-ca-mau-tap-trung-thao-go-diem-nghen-quyet-tam-hoan-thanh-muc-tieu-tang-truong-nong-lam-thuy-san-2036-837.jpg?w=1200&ssl=1&quality=75" alt="夏秋稻收割中的机械化应用。图：越通社发"></div><p align="center"><em>夏秋稻收割中的机械化应用。图：越通社发</em></p>
 
 据越南农业与环境部统计，2026年农林水产品出口额预计达到750亿美元，超过742亿美元的目标，贸易顺差超过210亿美元。多个行业出口额较高，其中林产品为193亿美元，水产品为124亿美元，蔬果为101亿美元，腰果为51.8亿美元，大米为40亿美元，橡胶为32.6亿美元。
 
@@ -380,7 +456,7 @@
 
 从企业角度看，正秋集团董事会主席兼总经理吴祥薇女士表示，企业已与地方专业机构及合作社协调，开展种植区代码建设工作，同时通过直接买卖合同和商贩网络，在全国建立农民合作网络。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Fpotal-san-luong-nuoi-thuy-san-cua-can-tho-tiep-tuc-duy-tri-da-tang-truong-7930-2127.jpg&q=75" alt="potal-san-luong-nuoi-thuy-san-cua-can-tho-tiep-tuc-duy-tri-da-tang-truong.jpg"></div><p align="center"><em>potal-san-luong-nuoi-thuy-san-cua-can-tho-tiep-tuc-duy-tri-da-tang-truong.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/potal-san-luong-nuoi-thuy-san-cua-can-tho-tiep-tuc-duy-tri-da-tang-truong-7930-2127.jpg?w=1200&ssl=1&quality=75" alt="potal-san-luong-nuoi-thuy-san-cua-can-tho-tiep-tuc-duy-tri-da-tang-truong.jpg"></div><p align="center"><em>potal-san-luong-nuoi-thuy-san-cua-can-tho-tiep-tuc-duy-tri-da-tang-truong.jpg</em></p>
 
 淡水水产品产量为芹苴市水产养殖产量作出重要贡献。图：越通社
 
@@ -404,7 +480,7 @@
 
 据越通社报道， 12月16日，第二军区烈士遗骸收集队在老挝北部乌多姆赛省驻地举行追悼仪式，护送14具在老挝执行崇高国际任务时英勇牺牲的越南志愿军和专家烈士遗骸回国。移交仪式后，车队经西庄国际口岸入境，将烈士遗骸送往奠边省清那乡宗考（Tông Khao）烈士陵园安葬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2Fpotal-dien-bien-to-chuc-truy-dieu-va-an-tang-34-hai-cot-liet-si-tai-nghia-trang-liet-si-tong-khao-9225338-6334-266.jpeg&q=75" alt="烈士遗骸被送往奠边省清那乡宗考（Tông Khao）烈士陵园安葬。"></div><p align="center"><em>烈士遗骸被送往奠边省清那乡宗考（Tông Khao）烈士陵园安葬。</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/potal-dien-bien-to-chuc-truy-dieu-va-an-tang-34-hai-cot-liet-si-tai-nghia-trang-liet-si-tong-khao-9225338-6334-266.jpeg" alt="烈士遗骸被送往奠边省清那乡宗考（Tông Khao）烈士陵园安葬。"></div><p align="center"><em>烈士遗骸被送往奠边省清那乡宗考（Tông Khao）烈士陵园安葬。</em></p>
 
 这是2026年老挝北部地区开展的第二批烈士遗骸迎回活动，此前于5月26日迎回了首批9具遗骸。自500个昼夜行动启动以来，该收集队已搜寻、迁掘并护送33具烈士遗骸回国，其中4具已确认完整身份和籍贯。
 
@@ -424,7 +500,7 @@
 
 一辆在黄晋发街行驶的卡车突然撞塌胡志明市新顺坊新顺1桥的限高拦杆，导致车头严重变形、挡风玻璃碎裂。所幸事故未造成人命伤亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Fanh-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-1-7642-6794-9249-7301.jpg&q=75" alt="新顺1桥的限高拦杆被撞塌。图：建文"></div><p align="center"><em>新顺1桥的限高拦杆被撞塌。图：建文</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/anh-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-1-7642-6794-9249-7301.jpg?w=1200&ssl=1&quality=75" alt="新顺1桥的限高拦杆被撞塌。图：建文"></div><p align="center"><em>新顺1桥的限高拦杆被撞塌。图：建文</em></p>
 
 据此，12月18日上午10时左右，一辆编号88H-004.xx卡车沿新顺坊往浸石坊方向行驶，当走到新顺坊新顺1桥桥脚时，车辆突然失控猛烈撞上限高拦杆。
 
@@ -432,7 +508,7 @@
 
 闻讯后，新顺坊职能力量迅速与交警配合赶抵现场，组织交通分流与疏导，并调派车辆将肇事卡车拖离以排除故障。截至同日上午逾11时，现场已基本清理完毕，交通恢复正常。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2F1-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-2-6729-964-6857-5188.jpg&q=75" alt="1-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-2-6729-964.jpg"></div><p align="center"><em>1-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-2-6729-964.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/1-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-2-6729-964-6857-5188.jpg?w=1200&ssl=1&quality=75" alt="1-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-2-6729-964.jpg"></div><p align="center"><em>1-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-2-6729-964.jpg</em></p>
 
 ﻿事故导致周边区域交通出现拥堵。图：建文
 
@@ -450,7 +526,7 @@
 
 据越通社报道，河内律师协会经济问题咨询专家张光勇律师日前就越南和美国签署关于结束《互惠、公平和平衡贸易协定》（ART）谈判的联合声明后所带来的价值和机遇接受了越通社记者采访。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Fluat-su-truong-quang-dung-4489-6078.jpg&q=75" alt="河内律师协会经济问题咨询专家张光勇律师。（受访者供图）"></div><p align="center"><em>河内律师协会经济问题咨询专家张光勇律师。（受访者供图）</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/luat-su-truong-quang-dung-4489-6078.jpg?w=1200&ssl=1&quality=75" alt="河内律师协会经济问题咨询专家张光勇律师。（受访者供图）"></div><p align="center"><em>河内律师协会经济问题咨询专家张光勇律师。（受访者供图）</em></p>
 
 张光勇律师认为，结束谈判体现了越南在双方利益存在重大分歧的情况下维持对话、寻求共识的能力，也体现了越南的坚持和说服能力。这一成果使双方于2023年9月10日确立的全面战略伙伴关系得到具体落实。
 
@@ -514,69 +590,37 @@ Meta与越南科学技术部、越南中小企业协会（VINASME）的合作包
 
 
 ---
-### 2026年亚洲汉文学学术研讨会探讨文学交流与发展
+### 全国抗战日80周年纪念图片展开幕
 
-*2026-12-18 10:10｜小宇*
+*2026-12-18 11:02｜友缘*
 
-12月18日，胡志明市国家大学所属市人文与社会科学大学东方学系举行“2026年亚洲汉文学学术”研讨会，主题为“交流、互鉴与发展”。该校副校长刘文决副教授、该校东方学系主任潘氏红春副教授及台大黄美娥教授等出席。
+12月18日上午，胡志明市各大节日纪念活动组委会在芝陵公园举行了庆祝全国抗战日80周年（1946.12.19—2026.12.19）纪念图片展开幕式。斯次展览围绕三大主题展出195幅图片，生动再现了民族在争取独立、保卫祖国斗争中的豪迈历史篇章，深刻勾勒出新时代民族自力更生、自强不息的意志以及推动国家发展的强烈渴望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9027-2776-2977.jpeg&q=75" alt="2026年亚洲汉文学学术研讨会与会学者合影留念。"></div><p align="center"><em>2026年亚洲汉文学学术研讨会与会学者合影留念。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/1-vna-potal-tp-ho-chi-minh-trien-lam-anh-ky-niem-80-nam-ngay-toan-quoc-khang-chien-stand-911-301.jpg?w=1200&ssl=1&quality=75" alt="市民与游客参观图片展。图：友缘-越通社"></div><p align="center"><em>市民与游客参观图片展。图：友缘-越通社</em></p>
 
-刘文决副校长致开幕辞时表示，汉字是承载知识与促进文化交流的重要媒介。各民族在吸收和运用汉字的过程中不断创新，形成各具特色的文学传统，共同丰富了亚洲汉字文学遗产。
+胡志明市人委会副主席阮孟强在展览开幕式上致辞时强调，80年岁月流逝，全国抗战初期的豪迈气概依然是民族捍卫独立、主权、统一与领土完整斗争史上的光辉印记。全国抗战的顽强斗志与宝贵经验在当今建设和保卫祖国的事业中继续得到传承与弘扬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9025-4618-1017.jpeg&q=75" alt="Gduc"></div><p align="center"><em>Gduc</em></p>
+1946年12月19日晚上8时整，全国抗战的枪声在首都河内打响，拉开了军民秉持“决死为祖国决生”精神英勇奋战60个昼夜的序幕。1946年12月20日上午，胡志明主席的《全国抗战号召》通过越南之声广播电台传遍全国，凝聚了全民族钢铁般的意志与对独立的炽热渴望。
 
-市人文与社会科学大学副校长刘文决副教授致开幕辞。
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_18/3-vna-potal-tp-ho-chi-minh-trien-lam-anh-ky-niem-80-nam-ngay-toan-quoc-khang-chien-stand-9289-211.jpg?w=1200&ssl=1&quality=75" alt="3 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg"></div><p align="center"><em>3 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg</em></p>
 
-刘文决副校长指出，本次研讨会收到近30篇学术报告，内容涵盖使节行旅文献、燕行录、经学知识传播、东亚文献中的越南形象，以及女性、宗教与东南亚移民社群等课题，体现汉文学研究向历史、文化与社会等跨学科领域拓展。刘文决副校长期望通过研讨交流，进一步阐明亚洲各民族之间的文化交流、融合与创新，并彰显越南汉喃文化遗产的特色及其对区域文化与文学的贡献。
+胡志明市人委会副主席阮孟强致辞。 图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9020-6585-5379.jpeg&q=75"></div>
+胡志明市人委会副主席阮孟强表示，发扬这一光荣精神，历经40年实施革新开放事业，越南从一个饱受战争重创、遭遇包围封锁与禁运的国家，实现了经济强劲崛起，保持政治社会稳定，巩固国防与安全，不断改善人民群众生活水平，并在国际舞台上确立了日益提升的地位与威望。
 
-市人文与社会科学大学东方学系主任潘氏红春副教授致辞。
+在芝陵公园展区，以“全国抗战——独立、自由意志与和平渴望的光辉象征”为主题的展览展出100幅图片，生动再现1945年八月革命的沸腾气势、胡志明主席发表《全国抗战号召》的历史时刻，以及我国军民在民族解放、国家统一斗争中取得的辉煌胜利和当今国家发展的突出成就。
 
-该校东方学系主任潘氏红春副教授表示，阅读汉字文学作品时，熟悉的典故与诗体固然容易引起共鸣，但更值得关注的是作者如何运用这些元素表达心声。她感谢校方支持举办此次研讨会，并欢迎来自各地的学者参与交流。
+在崛起街，市文体厅办公大楼前展区，以“建设胡志明市迈向全球超级大都市”为主题的55幅图片，集中展示了跨区域互联互通基础设施、国际金融中心、科学技术、绿色转型、数字政府建设以及推广“胡志明文化空间”等重点发展方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9021-1789-9279.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_18/2-vna-potal-tp-ho-chi-minh-trien-lam-anh-ky-niem-80-nam-ngay-toan-quoc-khang-chien-stand-8766-6183.jpg?w=1200&ssl=1&quality=75" alt="2 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg"></div><p align="center"><em>2 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg</em></p>
 
-台大黄美娥教授致辞。
+退伍军人观展。 图：越通社
 
-台大黄美娥教授介绍，研讨会由她于2024年倡议发起，首届会议于2025年在日本庆应义塾大学举行，由合山林太郎教授主办。来自不同国家和地区的20多位汉文学学者组成跨国学术社群，每年轮流在不同大学举办。
+在芝陵公园对面区域，以“胡志明市建设强大、现代化的全民国防”为主题的40幅图片，通过市武装力量开展的民运工作、防灾抗疫、抢险救灾以及关爱社会民生等实际行动，充分彰显了坚实的“民心阵势”。
 
-此次研讨会汇聚来自越南、日本、韩国、中国、台湾地区、香港、加拿大和美国等8个国家和地区的学者，旨在分享研究成果、交流文献资料与研究方法，加强越南汉文文学、汉喃文化遗产与亚洲各地文学传统之间的学术交流。
+图片展将持续展出至2026年12月25日。
 
-研讨会设两个会场，专题涵盖东亚文学中的跨国象征与文化想象、越南汉喃诗文与小说、现代东亚文学转型、东西方思想交流、跨境行旅与文学书写，以及东亚经典与思想诠释等课题。
-
-標籤：亚洲汉文、胡志明市、国家大学、人文大学、东方学系、潘氏红春、刘文决、汉文学、汉喃文化、越南汉文
-
-
----
-### 全国抗战日80周年：党和国家领导人瞻仰胡志明主席陵
-
-*2026-12-18 10:13*
-
-据越通社报道，值此全国抗战日80周年（1946.12.19—2026.12.19）纪念之际，12月18日上午，党中央委员会、国家主席、国会、政府代表团前往向胡志明主席陵敬献花圈和入陵瞻仰胡志明主席遗容，并在北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2Fpotal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1-2805-4906.jpeg&q=75" alt="党和国家领导人瞻仰胡志明主席陵。"></div><p align="center"><em>党和国家领导人瞻仰胡志明主席陵。</em></p>
-
-党中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，党中央书记处常务书记陈锦秀以及诸位领导和原领导同志参加活动。
-
-越南领导代表团的花圈飘带上写着“永远铭记胡志明主席的伟大功劳”。
-
-随后，由党中央政治局委员、党中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀率领的越南祖国阵线中央委员会代表团敬献花圈，瞻仰胡志明主席陵。
-
-在胡志明主席英灵前，各位代表表达了无限的感激之情，虔诚缅怀胡志明主席为党和民族革命事业作出的巨大功勋。他将毕生奉献给国家和人民，引领我们党和人民取得了一个又一个辉煌胜利。
-
-80年前的1946年12月19日，面对法国殖民者侵略的野心，胡志明主席发出的《全国抗战号召书》成为江山发出的神圣召唤，强有力地激发了全民族的爱国热情、独立自由意志和团结精神。发动全国抗战的决策彰显了以胡志明主席为首的越南共产党的胆略、智慧与战略眼光；证明了“没有什么比独立和自由更可贵”的真理，成为越南民族坚强不屈意志与和平渴望的光辉象征。
-
-发扬这一精神，在党的领导下，我国人民顽强奋斗，坚决捍卫革命成果，推进国家建设和发展事业。特别是革新开放事业在各领域带来了深刻、全面的变革；越南的潜力、地位和国际威望不断提高，人民生活日益改善。这些成就是全民族大团结力量的生动体现，彰显了对党、胡志明主席和我国人民所选择道路的坚定信念，同时继续凝聚起建设和平、独立、富强、繁荣、文明、幸福的越南的信心、意志和渴望。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2Fpotal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-2-8261-9450.jpeg&q=75" alt="lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-2.jpeg"></div><p align="center"><em>lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-2.jpeg</em></p>
-
-越南领导代表团前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
-
-随后，党中央委员会、国家主席、国会、政府代表团以及越南祖国阵线中央委员会代表团前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。越南领导代表团的花圈飘带上写着“永远铭记各位英雄烈士的伟大功劳”。
-
-標籤：全国抗战日、胡志明主席陵、党和国家领导人、全国抗战、英雄烈士纪念碑、《全国抗战号召书》、独立自由、民族大团结
+標籤：芝陵公园、胡志明市各大节日纪念活动组委会、全国抗战80周年、市人委会副主席、阮孟强、决死为祖国决生、胡志明主席、《全国抗战号召》、市文体厅办公大楼、崛起街
 
 
 ---
@@ -590,7 +634,7 @@ Meta与越南科学技术部、越南中小企业协会（VINASME）的合作包
 
 根据初步调查结果，音乐电影《朋友与同伙》约于2019年初组织制作，旨在宣传个人形象以及《朋友与同伙》、《人生就是这样》两首歌曲。约40人参与剧本创作、拍摄、剪辑和演出等环节。制作过程中，有若干组织和个人提供赞助，片中还植入了广告内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2F1-cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-3157-8730-134-635.jpg&q=75" alt="胡志明市公安厅起诉、逮捕多名涉及影片《朋友与同伙》人员。图：胡志明市公安厅"></div><p align="center"><em>胡志明市公安厅起诉、逮捕多名涉及影片《朋友与同伙》人员。图：胡志明市公安厅</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/1-cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-3157-8730-134-635.jpg" alt="胡志明市公安厅起诉、逮捕多名涉及影片《朋友与同伙》人员。图：胡志明市公安厅"></div><p align="center"><em>胡志明市公安厅起诉、逮捕多名涉及影片《朋友与同伙》人员。图：胡志明市公安厅</em></p>
 
 值得注意的是，该影片时长1小时6分49秒，却包含多达24个展现暴力行为的片段。影片塑造了拥有众多小弟、炫耀声势，并以武力和暴力解决矛盾纠纷的"大哥"形象。
 
@@ -602,7 +646,7 @@ Meta与越南科学技术部、越南中小企业协会（VINASME）的合作包
 
 8名嫌犯分别为：许明达（44岁，常住政兴坊）、郭玉宣（42岁，常住芽皮乡）、陈玉明（49岁，常住浸石坊）、范孝贤（49岁，常住阮居贞坊）、黎光南（45岁，常住富寿和坊）、贾青武（35岁，永隆省）、郑春眼（32岁，西宁省）和潘文勇（36岁，同塔省）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2F2-cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-00-6089-882-6118-1192.jpg&q=75" alt="2 cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-00-6089-882.jpg"></div><p align="center"><em>2 cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-00-6089-882.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/2-cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-00-6089-882-6118-1192.jpg?w=1200&ssl=1&quality=75" alt="2 cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-00-6089-882.jpg"></div><p align="center"><em>2 cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-00-6089-882.jpg</em></p>
 
 ﻿许明达在调查机关。图：胡志明市公安厅
 
@@ -662,7 +706,7 @@ Meta与越南科学技术部、越南中小企业协会（VINASME）的合作包
 
 预报12月18日夜间左右，冷空气将开始影响北部东北面地区，随后扩展至北部其他地区、中部北面、中部中心以及中部南面部分地区。陆地东北风达3级，沿海地区达4至5级，有的地方阵风6级。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2F1797553773631-257261487127308964-6554211000358836160-3f0a3f2dd2920de8c0c8366e8e2b658f-2498-1563.jpg&q=75" alt="自12月19日起，北部转为严寒、寒冷天气。图：越通社"></div><p align="center"><em>自12月19日起，北部转为严寒、寒冷天气。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/1797553773631-257261487127308964-6554211000358836160-3f0a3f2dd2920de8c0c8366e8e2b658f-2498-1563.jpg?w=1200&ssl=1&quality=75" alt="自12月19日起，北部转为严寒、寒冷天气。图：越通社"></div><p align="center"><em>自12月19日起，北部转为严寒、寒冷天气。图：越通社</em></p>
 
 自12月19日起，北部地区将出现严寒、寒冷天气，此次冷空气期间，最低气温普遍为8至11摄氏度，山区局部地区低于6摄氏度。
 
@@ -675,6 +719,28 @@ Meta与越南科学技术部、越南中小企业协会（VINASME）的合作包
 胡志明市多云，白天晴朗，局部出现高温天气，傍晚若干地方有阵雨和雷雨，夜间无雨。东北风2至3级。最低气温25至27摄氏度。最高气温33至35摄氏度，有地方超过35摄氏度。
 
 標籤：冷空气、东北风、气温、北部湾、东海北面区域、黄沙特区、海浪、阵雨、雷雨
+
+
+---
+### 日本企业关注越南胡志明市国际金融中心运行方向
+
+*2026-12-17 15:38｜更新：2026-12-18 15:33｜清蓉、廷余*
+
+12月17日，越南胡志明市国际金融中心（VIFC-HCMC）运营机构与胡志明市日本商会（JCCH）举行会晤，就该中心的发展方向、运行机制及合作机遇进行信息通报与交流。
+
+胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在会上致辞时表示，此次会晤旨在全面介绍相关信息、解答疑问，并认真倾听日本企业界围绕参与越南胡志明市国际金融中心建设运营所提出的意见与建议。
+
+日本驻胡志明市总领事小野松尾（Ono Masuo）表示，日本企业界对越南胡志明市国际金融中心的运营方向以及高素质人力资源培训工作给予高度关注。他期望此次工作会谈能够为双方在金融领域开辟新的合作机遇。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2F2-385-2452-1518-2647.jpg&q=75" alt="胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在工作会议上发言。图：廷余"></div><p align="center"><em>胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在工作会议上发言。图：廷余</em></p>
+
+胡志明市日本商会主席久米邦彦（Kume Kunihide）认为，为实现既定的经济增长目标，除了充分发挥现有金融体系的作用外，越南还需要进一步加强与国际金融市场的互联互通，更高效地吸引和利用境外资金来源。国际金融中心被寄予厚望，将在这一进程中发挥举足轻重的作用。
+
+会上，越南胡志明市国际金融中心运营机构成员理事会主任何友智详细介绍了中心的各项特殊机制与优惠政策，以及重点优先发展领域。他表示，越南胡志明市国际金融中心运营机构承诺将全程陪伴并全力辅助日本企业考察投资机遇，从最初的政策咨询环节直至企业在中心正式成立并实现稳定运营。
+
+目前，已有若干日本大型企业和银行主动与越南胡志明市国际金融中心洽谈，积极考察在中心设立成员法人机构的合作机会。
+
+標籤：越南、胡志明市、越南胡志明市国际金融中心（VIFC-HCMC）、胡志明市日本商会（JCCH）、张明辉武、何友智、久米邦彦（Kume Kunihide、日本驻胡志明市总领事、小野松尾（Ono Masuo）
 
 
 ---
@@ -776,29 +842,69 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 
 ---
-### 胡志明市预计2027年再动工兴建约10万套社会住房
+### 2026年亚洲汉文学学术研讨会探讨文学交流与发展
 
-*2026-12-17 14:11｜更新：2026-12-17 17:20｜吴平*
+*2026-12-18 10:10｜小宇*
 
-12月17日上午，胡志明市人民议会第17号代表工作组在市人民议会2026年终例会结束后，与左关、安东、堤岸、平西、平仙及平富坊选民接触。
+12月18日，胡志明市国家大学所属市人文与社会科学大学东方学系举行“2026年亚洲汉文学学术”研讨会，主题为“交流、互鉴与发展”。该校副校长刘文决副教授、该校东方学系主任潘氏红春副教授及台大黄美娥教授等出席。
 
-第17号代表工作组成员包括：党中央委员、胡志明市委副书记、市人委会主席黎国峰；市越南祖国阵线委员会副主席、共青团市委书记吴明海；堤岸坊党委书记、人民议会主席黄玉女芳红。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9027-2776-2977.jpeg&q=75" alt="2026年亚洲汉文学学术研讨会与会学者合影留念。"></div><p align="center"><em>2026年亚洲汉文学学术研讨会与会学者合影留念。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8983-1169-9445.jpeg&q=75" alt="胡志明市人委会主席黎国峰在选民接触会上发言。图片：吴平"></div><p align="center"><em>胡志明市人委会主席黎国峰在选民接触会上发言。图片：吴平</em></p>
+刘文决副校长致开幕辞时表示，汉字是承载知识与促进文化交流的重要媒介。各民族在吸收和运用汉字的过程中不断创新，形成各具特色的文学传统，共同丰富了亚洲汉字文学遗产。
 
-与选民交流时，市人委会主席黎国峰表示，2027年，胡志明市预计将再动工兴建约10万套社会住房。目前，市政府正加紧做好项目实施的各项准备工作。在增加住房供应源的同时，也将在多个区域合理部署项目，满足各地居民的住房需求。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9025-4618-1017.jpeg&q=75" alt="Gduc"></div><p align="center"><em>Gduc</em></p>
 
-黎国峰主席指出，在住房供应尚未满足需求时，市政府须计算每种对象的优先次序及程度。遴选标准必须具体、公开、透明，让居民充分了解信息并行使自身权利。
+市人文与社会科学大学副校长刘文决副教授致开幕辞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8984-3422-2748.jpeg&q=75" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
+刘文决副校长指出，本次研讨会收到近30篇学术报告，内容涵盖使节行旅文献、燕行录、经学知识传播、东亚文献中的越南形象，以及女性、宗教与东南亚移民社群等课题，体现汉文学研究向历史、文化与社会等跨学科领域拓展。刘文决副校长期望通过研讨交流，进一步阐明亚洲各民族之间的文化交流、融合与创新，并彰显越南汉喃文化遗产的特色及其对区域文化与文学的贡献。
 
-平仙坊选民在接触会上发言。图片：吴平
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9020-6585-5379.jpeg&q=75"></div>
 
-市人委会主席建议建设厅制定社会住房购买及租购对象的遴选标准时，更加关注特殊情况群体。
+市人文与社会科学大学东方学系主任潘氏红春副教授致辞。
 
-市人委会主席黎国峰对居民积极配合杭庞涌整治项目的赔偿及征地拆迁工作予以肯定。黎国峰主席表示，居民关心的是领取赔偿及援助款项后，家庭如何安顿生活。他建议地方政府了解各户的实际情况和住房需求，具体说明相关政策，帮助居民尽早稳定生活。
+该校东方学系主任潘氏红春副教授表示，阅读汉字文学作品时，熟悉的典故与诗体固然容易引起共鸣，但更值得关注的是作者如何运用这些元素表达心声。她感谢校方支持举办此次研讨会，并欢迎来自各地的学者参与交流。
 
-標籤：胡志明市、社会住房、2027年社会住房、10万套社会住房、黎国峰、胡志明市人民委员会、胡志明市人民议会、第17号代表团、选民接触、住房供应
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9021-1789-9279.jpeg&q=75"></div>
+
+台大黄美娥教授致辞。
+
+台大黄美娥教授介绍，研讨会由她于2024年倡议发起，首届会议于2025年在日本庆应义塾大学举行，由合山林太郎教授主办。来自不同国家和地区的20多位汉文学学者组成跨国学术社群，每年轮流在不同大学举办。
+
+此次研讨会汇聚来自越南、日本、韩国、中国、台湾地区、香港、加拿大和美国等8个国家和地区的学者，旨在分享研究成果、交流文献资料与研究方法，加强越南汉文文学、汉喃文化遗产与亚洲各地文学传统之间的学术交流。
+
+研讨会设两个会场，专题涵盖东亚文学中的跨国象征与文化想象、越南汉喃诗文与小说、现代东亚文学转型、东西方思想交流、跨境行旅与文学书写，以及东亚经典与思想诠释等课题。
+
+標籤：亚洲汉文、胡志明市、国家大学、人文大学、东方学系、潘氏红春、刘文决、汉文学、汉喃文化、越南汉文
+
+
+---
+### 全国抗战日80周年：党和国家领导人瞻仰胡志明主席陵
+
+*2026-12-18 10:13*
+
+据越通社报道，值此全国抗战日80周年（1946.12.19—2026.12.19）纪念之际，12月18日上午，党中央委员会、国家主席、国会、政府代表团前往向胡志明主席陵敬献花圈和入陵瞻仰胡志明主席遗容，并在北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2Fpotal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1-2805-4906.jpeg&q=75" alt="党和国家领导人瞻仰胡志明主席陵。"></div><p align="center"><em>党和国家领导人瞻仰胡志明主席陵。</em></p>
+
+党中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，党中央书记处常务书记陈锦秀以及诸位领导和原领导同志参加活动。
+
+越南领导代表团的花圈飘带上写着“永远铭记胡志明主席的伟大功劳”。
+
+随后，由党中央政治局委员、党中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀率领的越南祖国阵线中央委员会代表团敬献花圈，瞻仰胡志明主席陵。
+
+在胡志明主席英灵前，各位代表表达了无限的感激之情，虔诚缅怀胡志明主席为党和民族革命事业作出的巨大功勋。他将毕生奉献给国家和人民，引领我们党和人民取得了一个又一个辉煌胜利。
+
+80年前的1946年12月19日，面对法国殖民者侵略的野心，胡志明主席发出的《全国抗战号召书》成为江山发出的神圣召唤，强有力地激发了全民族的爱国热情、独立自由意志和团结精神。发动全国抗战的决策彰显了以胡志明主席为首的越南共产党的胆略、智慧与战略眼光；证明了“没有什么比独立和自由更可贵”的真理，成为越南民族坚强不屈意志与和平渴望的光辉象征。
+
+发扬这一精神，在党的领导下，我国人民顽强奋斗，坚决捍卫革命成果，推进国家建设和发展事业。特别是革新开放事业在各领域带来了深刻、全面的变革；越南的潜力、地位和国际威望不断提高，人民生活日益改善。这些成就是全民族大团结力量的生动体现，彰显了对党、胡志明主席和我国人民所选择道路的坚定信念，同时继续凝聚起建设和平、独立、富强、繁荣、文明、幸福的越南的信心、意志和渴望。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2Fpotal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-2-8261-9450.jpeg&q=75" alt="lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-2.jpeg"></div><p align="center"><em>lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-2.jpeg</em></p>
+
+越南领导代表团前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
+
+随后，党中央委员会、国家主席、国会、政府代表团以及越南祖国阵线中央委员会代表团前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。越南领导代表团的花圈飘带上写着“永远铭记各位英雄烈士的伟大功劳”。
+
+標籤：全国抗战日、胡志明主席陵、党和国家领导人、全国抗战、英雄烈士纪念碑、《全国抗战号召书》、独立自由、民族大团结
 
 
 ---
@@ -808,7 +914,7 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 清晨时分，位于胡志明市新日乡的浪乐-宝谷（Láng Le - Bàu Cò）历史遗迹区内，荷塘静谧澄澈，倒映着一排排翠绿的椰树。在这片宁静祥和的景色中，纪念碑亭与胜利纪念碑令人追忆起西贡郊区军民在抗法战争时期英勇顽强战斗的峥嵘岁月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Fhocsinh-5613-6529jpeg-4183-9622.jpg&q=75" alt="新日小学少先队团支部在浪乐-宝谷历史遗迹区开展溯源行程活动。图：平安"></div><p align="center"><em>新日小学少先队团支部在浪乐-宝谷历史遗迹区开展溯源行程活动。图：平安</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/hocsinh-5613-6529jpeg-4183-9622.jpg" alt="新日小学少先队团支部在浪乐-宝谷历史遗迹区开展溯源行程活动。图：平安"></div><p align="center"><em>新日小学少先队团支部在浪乐-宝谷历史遗迹区开展溯源行程活动。图：平安</em></p>
 
 伫立在浪乐-宝谷历史遗迹区内记载1948年4月15日反“扫荡”战斗的纪念牌前，我们不禁回想起郊区根据地在抗法战争中所发挥的重要作用。
 
@@ -854,7 +960,7 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 八十年岁月流逝，这座故居依然保留着胡志明主席曾经在此生活和工作的印迹，与民族的历史时刻紧密相连。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2Fgiaoienhocsinh-5699-2023-6885-8584.jpg&q=75" alt="陈富初中学校师生在遗迹区敬香缅怀胡伯伯。图：嘉庆"></div><p align="center"><em>陈富初中学校师生在遗迹区敬香缅怀胡伯伯。图：嘉庆</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/giaoienhocsinh-5699-2023-6885-8584.jpg?w=1200&ssl=1&quality=75" alt="陈富初中学校师生在遗迹区敬香缅怀胡伯伯。图：嘉庆"></div><p align="center"><em>陈富初中学校师生在遗迹区敬香缅怀胡伯伯。图：嘉庆</em></p>
 
 值全国抗战日（12月19日）80周年纪念之际，在“胡志明主席1946年12月居住和工作住房”国家遗迹（河内市河东坊万福村埯桥街36巷6号）举办了多项参观、专题学习和传统教育活动，帮助民众，尤其是年轻一代，进一步了解民族的历史里程碑。
 
@@ -923,28 +1029,6 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 欧盟委员会要求TikTok必须停用“无限下拉刷屏”等成瘾性功能，建立切实有效的休息提醒机制，并采取措施防止未成年人在夜间时段使用该平台。若拒不遵照整改，TikTok还将面临按期加收的持续性罚款。
 
 標籤：欧盟委员会、成瘾性设计、TikTok、短视频平台、老虎机、欧盟、《数字服务法》（DSA）
-
-
----
-### 越南国会主席陈青敏会见印度尼西亚驻越南大使
-
-*2026-12-18 08:23*
-
-据越通社报道，12月17日下午，越南国会主席陈青敏在国会大厦会见了印度尼西亚驻越南特命全权大使亚当·穆拉瓦尔曼·图吉奥（Adam Mulawarman Tugio）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dai-su-indonesia-tai-viet-nam-6986-4059.jpg&q=75" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使。图自越通社"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使。图自越通社</em></p>
-
-国会主席陈青敏欢迎亚当·图吉奥大使赴越履新，并相信凭借丰富的经验和广博的知识，亚当·穆拉瓦尔曼·图吉奥大使将为推动双边关系发展作出积极贡献。
-
-国会主席陈青敏对越南与印尼传统友谊和全面战略伙伴关系持续强劲发展感到高兴。他评价称，经济合作继续是两国关系中的亮点，尤其是2026年前11个月双边贸易额达到182.5亿美元，已超过双方此前设定的2028年前达到180亿美元的目标。2026年，印度尼西亚企业对越投资17.4亿美元，与此同时，越南多家大型集团也已在印尼开展投资。国会主席建议双方继续有效推动国防、安全、科学技术、海洋合作、旅游等其他领域的合作。
-
-关于议会合作，国会主席陈青敏建议双方在2023年8月签署的合作协议基础上，加强各级代表团及专门机构之间的互访交流，分享在立法、监督和决定国家重大问题方面的经验；同时介绍越南国会已于2026年6月成立越南与印尼友好议员小组，建议双方推进议员特别是青年议员之间的交流活动。
-
-亚当·图吉奥大使强调印度尼西亚政府高度重视由胡志明主席与苏加诺（Sukarno）总统奠定基础、经两国历代领导人和人民精心培育的传统友谊和全面战略伙伴关系。亚当·图吉奥大使感谢越南国会及有关部委近年来给予的支持，其中包括配合印尼驻越南大使馆在广宁举办“2026年相约印尼”等重要活动，为拓展两国部委间关系和促进企业对接作出了贡献。
-
-亚当·图吉奥大使高度评价越南航空公司的活力，其中包括越捷航空公司（Vietjet Air）即将开通岘港至雅加达的直飞航线，为便利经贸往来和促进旅游业发展作出贡献。他表示，印度尼西亚愿同越南分享经验，支持越南发展清真产业，以满足印度尼西亚市场需求并参与全球清真经济。
-
-標籤：越南、国会主席、陈青敏、印度尼西亚驻越南特命全权大使、亚当·穆拉瓦尔曼·图吉奥（Adam Mulawarman Tugio）、越南与印尼传统友谊关系、越南与印尼全面战略伙伴关系、胡志明主席、苏加诺（Sukarno）总统、印尼驻越南大使馆
 
 
 ---
@@ -1126,7 +1210,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 12月17日（美国时间），在出席美国参议院银行委员会长达3个多小时的听证会时，美国商务部长霍华德·卢特尼克（Howard Lutnick）承认，先进人工智能（AI）芯片被走私运往中国的情况仍在持续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Flutnick-8420-1819-9876-9497.png&q=75" alt="美国商务部长霍华德·卢特尼克。图：维基共享资源（WIKIMEDIA COMMONS）"></div><p align="center"><em>美国商务部长霍华德·卢特尼克。图：维基共享资源（WIKIMEDIA COMMONS）</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/lutnick-8420-1819-9876-9497.png?w=1200&ssl=1&quality=75" alt="美国商务部长霍华德·卢特尼克。图：维基共享资源（WIKIMEDIA COMMONS）"></div><p align="center"><em>美国商务部长霍华德·卢特尼克。图：维基共享资源（WIKIMEDIA COMMONS）</em></p>
 
 据美国媒体报道，参议员们在质询中重点追究美国商务部在将总部位于新加坡的Megaspeed公司列入贸易限制“实体清单”（Entity List）一事上反应迟缓的责任。该公司被指控非法向中国转运英伟达（Nvidia）芯片。尽管美国商务部早在2024年便已启动对Megaspeed的调查，但直到2026年11月，在涉及英伟达的案件被曝光后，美国商务部才将该公司正式列入上述清单。
 
@@ -1594,27 +1678,13 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 
 ---
-### 尼日利亚拉沙热疫情已致283人死亡
-
-*2026-12-16 10:00*
-
-据新华社报道，尼日利亚疾病预防控制中心12月15日发布的报告显示，截至11月29日，该国今年已累计报告1266例拉沙热确诊病例，其中283人死亡，病死率达22.4%，高于去年同期的18.1%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
-
-越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
-
-標籤：尼日利亚、拉沙热疫情、疾病预防控制中心、确诊病例、病死率、翁多州、包奇州、塔拉巴州、埃多州、贝努埃州
-
-
----
 ### 文化——国家发展动力与软实力
 
 *2026-12-18 07:00*
 
 弘扬遗产价值、推动文化产业发展、拓展创意空间以及加强国际交流，正为越南文化发展注入新的动力。近年来的一系列重大方针与亮眼活动体现了越南努力将文化转化为内生资源，使其为经济增长作出贡献，同时提升国家吸引力和地位的努力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fvanhoa-ok-9829-1396.jpg&q=75" alt="附图。图自越通社"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/vanhoa-ok-9829-1396.jpg?w=1200&ssl=1&quality=75" alt="附图。图自越通社"></div><p align="center"><em>附图。图自越通社</em></p>
 
 政府副总理范氏清茶于12月7日在2026年文化产业和旅游业发展情况总结暨2027年任务部署会议上发言强调，必须实现强有力转变，将这两大领域培育成为各地乃至全国的新增长引擎。2026年，越南在体制机制建设方面取得积极进展，文化产业初步实现将文化资源转化为经济价值，旅游业实现强劲增长，越南作为旅游目的地的竞争力和地位得到提升。然而，当前发展规模仍与巨大潜力不相匹配，产品与品牌竞争力有待增强，价值链联动尚不够紧密，资源投入与基础设施建设仍存在一定局限。
 
@@ -1628,7 +1698,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 2026年是文化艺术活动丰富多彩的一年，举办了多项规模较大、影响广泛、意义突出的活动，反映了文化生活的变化，以及越南弘扬传统价值、推动创新和融入国际社会所作出的努力。回顾一年来的文化艺术活动，12月11日，越南文体与旅游部公布了《2026年文体和旅游十大代表性事件》。这些事件从15项候选事件中产生，评选依据包括新闻媒体代表现场投票和公众网络投票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fvna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem-9606-4058.jpg&q=75" alt="vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg"></div><p align="center"><em>vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem-9606-4058.jpg?w=1200&ssl=1&quality=75" alt="vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg"></div><p align="center"><em>vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg</em></p>
 
 展示灵感源自越南传统美术和纹样的长衫设计作品。图自越通社
 
@@ -1939,6 +2009,20 @@ SGGP Đầu tư Tài chính
 quangcaohoavan09@gmail.com;
 
 標籤：華文西貢解放日報—29/07/2025
+
+
+---
+### 尼日利亚拉沙热疫情已致283人死亡
+
+*2026-12-16 10:00*
+
+据新华社报道，尼日利亚疾病预防控制中心12月15日发布的报告显示，截至11月29日，该国今年已累计报告1266例拉沙热确诊病例，其中283人死亡，病死率达22.4%，高于去年同期的18.1%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+
+越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
+
+標籤：尼日利亚、拉沙热疫情、疾病预防控制中心、确诊病例、病死率、翁多州、包奇州、塔拉巴州、埃多州、贝努埃州
 
 
 ---
@@ -2666,7 +2750,7 @@ quangcaohoavan09@gmail.com;
 
 12月17日上午，由胡志明市委副书记邓明通率领的胡志明市市委、市人民议会、市人委会及市越南祖国阵线委员会领导代表团，走访各模范组织与个人，祝贺2026年圣诞节及2027年元旦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8985-2314-4405.jpeg&q=75" alt="市委副书记邓明通在走访时与阮文连神父交谈。图片：锦雪"></div><p align="center"><em>市委副书记邓明通在走访时与阮文连神父交谈。图片：锦雪</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8985-2314-4405.jpeg?w=1200&ssl=1&quality=75" alt="市委副书记邓明通在走访时与阮文连神父交谈。图片：锦雪"></div><p align="center"><em>市委副书记邓明通在走访时与阮文连神父交谈。图片：锦雪</em></p>
 
 代表团走访市越南天主教团结委员会，并看望越南天主教团结委员会中央委员会副主席兼秘书长、市越南天主教团结委员会主席、第十六届国会代表阮文连仁神父，以及市越南天主教团结委员会名誉主席丁玉礼神父。
 
@@ -2674,7 +2758,7 @@ quangcaohoavan09@gmail.com;
 
 邓明通同志向全市神父、修士及天主教教友致以平安、幸福的圣诞祝福，并希望胡志明市越南天主教团结委员会继续发挥团结作用，鼓励天主教教友积极参与爱国竞赛运动，同心协力建设文明、现代、情义的胡志明市。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8986-1580-1944.jpeg&q=75" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8986-1580-1944.jpeg?w=1200&ssl=1&quality=75" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
 
 代表团走访胡志明市越南天主教团结委员会，祝贺2026年圣诞节及2027年元旦。图片：锦雪
 
@@ -2684,25 +2768,51 @@ quangcaohoavan09@gmail.com;
 
 
 ---
+### 胡志明市预计2027年再动工兴建约10万套社会住房
+
+*2026-12-17 14:11｜更新：2026-12-17 17:20｜吴平*
+
+12月17日上午，胡志明市人民议会第17号代表工作组在市人民议会2026年终例会结束后，与左关、安东、堤岸、平西、平仙及平富坊选民接触。
+
+第17号代表工作组成员包括：党中央委员、胡志明市委副书记、市人委会主席黎国峰；市越南祖国阵线委员会副主席、共青团市委书记吴明海；堤岸坊党委书记、人民议会主席黄玉女芳红。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8983-1169-9445.jpeg?w=1200&ssl=1&quality=75" alt="胡志明市人委会主席黎国峰在选民接触会上发言。图片：吴平"></div><p align="center"><em>胡志明市人委会主席黎国峰在选民接触会上发言。图片：吴平</em></p>
+
+与选民交流时，市人委会主席黎国峰表示，2027年，胡志明市预计将再动工兴建约10万套社会住房。目前，市政府正加紧做好项目实施的各项准备工作。在增加住房供应源的同时，也将在多个区域合理部署项目，满足各地居民的住房需求。
+
+黎国峰主席指出，在住房供应尚未满足需求时，市政府须计算每种对象的优先次序及程度。遴选标准必须具体、公开、透明，让居民充分了解信息并行使自身权利。
+
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8984-3422-2748.jpeg" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
+
+平仙坊选民在接触会上发言。图片：吴平
+
+市人委会主席建议建设厅制定社会住房购买及租购对象的遴选标准时，更加关注特殊情况群体。
+
+市人委会主席黎国峰对居民积极配合杭庞涌整治项目的赔偿及征地拆迁工作予以肯定。黎国峰主席表示，居民关心的是领取赔偿及援助款项后，家庭如何安顿生活。他建议地方政府了解各户的实际情况和住房需求，具体说明相关政策，帮助居民尽早稳定生活。
+
+標籤：胡志明市、社会住房、2027年社会住房、10万套社会住房、黎国峰、胡志明市人民委员会、胡志明市人民议会、第17号代表团、选民接触、住房供应
+
+
+---
 ### 林同省启动大勒花卉节及节日期间治安保卫工作
 
 *2026-12-17 11:00｜更新：2026-12-17 11:06｜段坚*
 
 12月17日上午，林同省公安厅举行2026年第十一届大勒花卉节、2027年元旦、传统新年及春节期间各项活动的治安保卫工作启动仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8970-7804-5986.jpeg&q=75" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8970-7804-5986.jpeg?w=1200&ssl=1&quality=75" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
 
 林同省人委会及公安厅领导在启动仪式上向各单位赠送鲜花。图片：段坚
 
 林同省人委会副主席阮玉福致辞时强调，大勒花卉节是该省重要的文化旅游活动，有助于宣传林同省友善、好客、安全的形象，同时吸引投资，推动服务业和旅游业发展。此外，2027年传统新年及春节期间，出行、娱乐、购物和人群聚集活动增多，对治安保卫工作提出更高要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8971-3749-6487.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8971-3749-6487.jpeg?w=1200&ssl=1&quality=75"></div>
 
 启动仪式结束后，各支力量随即展开巡逻。图片：段坚
 
 林同省人委会副主席要求省公安厅、各厅局及地方政府，全力确保花卉节、各节日及庆典活动安全，主动预防并有效打击犯罪和违法行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8972-7152-4441.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8972-7152-4441.jpeg?w=1200&ssl=1&quality=75"></div>
 
 启动仪式结束后，各支力量随即展开巡逻。图片：段坚
 
@@ -2737,81 +2847,3 @@ quangcaohoavan09@gmail.com;
 蓝山广场街（从二征女王街至崛起街路段）：上午8时至11时（总彩排期间）及晚上6时至前10时（正式活动期间）。
 
 標籤：胡志明市、市中心、交通组织调整、胡志明市公安厅、交警科、2026年胡志明市体育表彰活动、阮惠街、崛起街、蓝山广场、西贡解放日报
-
-
----
-### 未来3天高温持续加剧
-
-*2026-12-17 09:35｜更新：2026-12-17 11:12｜志仁*
-
-南部气象水文台警告，今天及未来两天，高温天气将略有加剧。这被视为本轮高温天气的高峰期，最高气温可达36摄氏度。
-
-12月中旬这轮高温天气将于今天起至未来两天进入高峰期。原因是具有干燥、炎热特征的副热带高压将继续增强，其高压轴正位于南部地区及中部南区上空。这是导致当地高温天气加剧的因素，尤其是南部东区和胡志明市。
-
-南部地区及胡志明市天气持续以少云为主，白天阳光强烈，且持续时间较长。南部东区和胡志明市气温呈上升趋势，最高气温普遍介于33至36摄氏度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8966-9121-541.jpeg&q=75" alt="胡志明市持续高温 最高气温达36至37摄氏度"></div><p align="center"><em>胡志明市持续高温 最高气温达36至37摄氏度</em></p>
-
-上午11时至下午2时阳光最强，空气湿度也降至最低。户外天气闷热干燥，虽然没有降雨，但仍须防范局部雷阵雨。
-
-持续多日的高温天气及偏低的空气湿度，增加了火灾、爆炸和电线短路的风险，民众须提高警惕。
-
-今天上午8时，胡志明市气象温度为28摄氏度，体感温度已达32摄氏度。由于体感温度明显偏高，民众户外工作时应注意保护健康，避免长时间在烈日下工作，以防脱水及中暑引发中风。
-
-除了最高气温异常升至35至36摄氏度外，夜间最低气温也达25至26摄氏度，明显高于去年的17至19摄氏度。因此，胡志明市及南部地区夜间和清晨已不见凉意。12月上半月平均气温较多年同期平均值高出3.7摄氏度。
-
-標籤：胡志明市、南部气象水文台、南部地区、南部东区、中部南区、12月高温天气、高温预警、最高气温36摄氏度、副热带高压、气温变化
-
-
----
-### 胡志明市在州德乡搜寻归集两名烈士遗骸
-
-*2026-12-16 19:27｜泰平—阮南*
-
-在胡志明市州德乡越强村发现的两名烈士遗骸被送往巴地—头顿烈士陵园安葬。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/1797411819106-3873217365245460346-3873217365245460346-184ac0a9ddb408fd98fd4230d7ad5af7-2870-8766-996-7192.jpg%20%281%29?w=1200&ssl=1&quality=75" alt="地方政府与干部、战士怀着崇敬之情缅怀烈士。"></div><p align="center"><em>地方政府与干部、战士怀着崇敬之情缅怀烈士。</em></p>
-
-12月16日，州德乡与胡志明市司令部及胡志明市烈士遗骸搜寻、归集和身份确认指委会配合在越强村搜寻并归集两名烈士遗骸。
-
-此前，当地政府与有关职能部门合作收集信息，排查、核实相关线索，为当地烈士遗骸搜寻和归集工作提供依据。
-
-完成遗骸归集工作后，职能部门将两名烈士的遗骸送往胡志明市巴地坊巴地—头顿烈士陵园安葬。搜寻过程中收集的信息将作为有关部门进一步核实、确认烈士身份的依据。
-
-这是响应“500个昼夜加大烈士遗骸搜寻、归集和身份确认工作力度”行动的活动之一，旨在迎接荣军烈士节80周年（1947年7月27日—2027年7月27日）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fkpuouht%2F2026_12_16%2F1797411818897-3873217365245460346-3873217365245460346-cee9e1578383922121b539a917b6e50d-3416-9920.jpg.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fkpuouht%2F2026_12_16%2F1797411818829-3873217365245460346-3873217365245460346-b0bbcfa512fb5124ee9a612e272c41ae-7457-5214.jpg.webp&q=75" alt="两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。"></div><p align="center"><em>两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。</em></p>
-
-﻿两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。
-
-在胡志明市，烈士遗骸搜寻、归集工作正与采样、ADN鉴定工作同步开展，以确认身份信息尚不完整的烈士。
-
-標籤：胡志明市、州德乡、越强村、烈士遗骸、巴地—头顿、烈士陵园、西贡解放日报
-
-
----
-### 胡志明市向重号荣军赠送价值10亿元存折
-
-*2026-12-16 18:59｜更新：2026-12-16 18:59｜芳鸾*
-
-12月16日，胡志明市内务厅与Vingroup集团旗下的善心基金会配合举行了存折捐赠仪式，向原守德市及原平阳省辖区内的重号荣军致以表铭恩之心。现场共有50名身体伤残率从81%以上的重号荣军亲手获赠每份价值10亿元的存折。
-
-胡志明市内务厅表示，这是旨在纪念越南荣军烈士节80周年（1947.7.27—2027.7.27）并积极响应政府总理发起的“关照革命有功者”竞赛运动而开展的系列铭恩回馈活动之一。
-
-在胡志明市，贯彻落实中央指示精神，本市已完成核查并批准了62位“越南英雄母亲”和507名重号荣军（身体伤残率达从81%以上）的受赠名单，他们将获得Vingroup集团提供的铭恩慰问礼品，其中包括住房修缮建设辅助或赠送存折，每份铭恩慰问礼品价值均为10亿元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fanh-so-noi-vu-tphcm-phoi-hop-quy-thien-tam-tap-doan-vingroup-to-chuc-le-trao-tang-so-tiet-kiem-3381-7608.jpg&q=75" alt="1- Sở Nội vụ TPHCM phối hợp Quỹ Thiện Tâm (Tập đoàn Vingroup) tổ chức lễ trao tặng sổ tiết kiệm.jpg"></div><p align="center"><em>1- Sở Nội vụ TPHCM phối hợp Quỹ Thiện Tâm (Tập đoàn Vingroup) tổ chức lễ trao tặng sổ tiết kiệm.jpg</em></p>
-
-﻿胡志明市内务厅与Vingroup集团善心基金会配合举行存折赠送仪式。图：芳鸾
-
-Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先辈无私奉献的深切感激，特别是对那些为祖国独立与自由献出部分身躯的伤残军人致以崇高敬意，正是他们的牺牲奉献换来了当今世代在和平环境中生活、学习与工作的幸福时光。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F1-thuong-binh-14-6798-7810-4128-5723.jpeg&q=75" alt="2-thuong-binh-14-6798-7810.jpeg"></div><p align="center"><em>2-thuong-binh-14-6798-7810.jpeg</em></p>
-
-﻿Vingroup集团善心基金会代表冯氏美丽向重号荣军赠送价值10亿元的存折。图：芳鸾
-
-在收到这份深情厚谊的礼物时，荣军代表黎廷权激动地表示，有了这笔资金，他便有条件修缮房屋、看病就医，并补贴家庭日常生计开支。
-
-標籤：胡志明市、市内务厅、Vingroup集团、善心基金会、存折簿、重号荣军、越南荣军烈士节80周年、政府总理、“关照革命有功者”竞赛运动、越南英雄母亲

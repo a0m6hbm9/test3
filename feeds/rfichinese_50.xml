@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.rfi.fr/cn/</id>
   <title>法廣 RFI 華語（France Médias Monde）</title>
-  <updated>2026-12-18T08:21:33+00:00</updated>
+  <updated>2026-12-18T08:58:59+00:00</updated>
   <author>
     <name>法廣 RFI 華語（France Médias Monde）</name>
   </author>
@@ -10,6 +10,76 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.rfi.fr.ico</icon>
   <subtitle>法廣 RFI 華語（France Médias Monde） 自動轉載 ─ 授權：版權屬法國國際廣播電台（RFI）及公眾</subtitle>
+  <entry>
+    <id>https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261218-%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E7%A7%B0%E5%B0%86%E5%87%BA%E5%8F%B0%E6%96%B0%E8%A7%84-%E5%AE%9E%E7%8E%B0%E8%8A%AF%E7%89%87%E4%BD%8D%E7%BD%AE%E5%8F%AF%E8%BF%BD%E8%B8%AA%EF%BC%8C%E5%B9%B6%E5%81%9C%E7%94%A8%E6%B5%81%E5%85%A5%E4%B8%AD%E5%9B%BD%E7%9A%84%E8%8A%AF%E7%89%87</id>
+    <title>美商务部长称将出台新规：实现芯片位置可追踪，并停用流入中国的芯片</title>
+    <updated>2026-12-18T08:58:59+00:00</updated>
+    <author>
+      <name>左依</name>
+    </author>
+    <content type="html"><![CDATA[<p>美国商务部长卢特尼克周四（12月17日）在听证会上表示，商务部正在起草一项新规，要求芯片制造商在产品中安装位置追踪软件。如果芯片流入中国，相关企业将被要求“停用”这些产品。
+</p>
+<p>发表时间： 18/12/2026 - 09:58
+</p>
+<p align="center"><img alt="2026年12月17日星期四，商务部长霍华德·卢特尼克（Howard Lutnick）在华盛顿国会大厦出席参议院银行委员会的听证会。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/ca51259e-fa69-11f1-aad9-93f4f5b28d02/w:1024/p:16x9/AP26351615500339.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>2026年12月17日星期四，商务部长霍华德·卢特尼克（Howard Lutnick）在华盛顿国会大厦出席参议院银行委员会的听证会。</em>
+</p>
+<p>2026年12月17日星期四，商务部长霍华德·卢特尼克（Howard Lutnick）在华盛顿国会大厦出席参议院银行委员会的听证会。 AP Photo/Allison Robbert - Allison Robbert
+</p>
+<p>卢特尼克说：“我认为，未来几周内我们将出台一项规定，要求芯片制造商在芯片中安装位置验证软件。”
+</p>
+<p>推动出台这一新规的背景是此前有消息披露，大量英伟达AI芯片被走私至中国，而黄仁勋也已承认，自己曾与涉嫌将芯片非法转运至中国的Megaspeed公司的前高管黄乐有过婚外情。
+</p>
+<p>听证会上，参议员们的质询主要集中在对卢特尼克的批评上，认为其领导的商务部未能采取足够措施，阻止AI芯片被走私至中国。
+</p>
+<p>美国前政府官员克里斯·麦圭尔（Chris McGuire）表示：“商务部绝对应该强制要求对AI芯片进行位置追踪。”麦圭尔是美国国家安全及中美科技竞争领域的专家，长期批评卢特尼克在先进AI芯片出口管制问题上的处理方式。不过，麦圭尔警告称，芯片追踪技术未必完全可靠，也不能取代出口管制措施。后者旨在防止大量芯片被出售给不可信赖的企业。他说：“如果芯片追踪技术无法做到百分之百可靠，我们就不应该把所有希望都寄托在这项技术上。它必须与其他措施配合使用。”
+</p>
+<p>周五，中国外交部在被问及美国拟议中的新规时表示，中方在美国对华芯片出口问题上的立场是一贯的，但没有进一步说明。中国此前多次敦促美国停止将经贸和科技问题政治化，停止滥用出口管制措施。
+</p>
+<p>英伟达最近宣布，将要求部分美国境外客户使用相关技术，以验证芯片的身份和所在位置。与此同时，自去年以来推动的强制芯片追踪立法，最近几周也获得了新的进展。
+</p>
+<p>去年12月，英伟达表示，正在开发一种位置验证技术，可以识别其芯片在哪个国家运行。当时，这项功能被设计为可供客户自行安装的软件选项，利用图形处理器（GPU）所谓的“机密计算”能力实现位置验证。美国国会议员已将这项名为《芯片安全法案》的芯片追踪法案纳入《国防授权法案》。不过，这项规模庞大的年度国防法案目前陷入僵局，何时能够获得通过仍不明确。《芯片安全法案》也可能在未来几天作为独立法案获得通过。
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261218-%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E7%A7%B0%E5%B0%86%E5%87%BA%E5%8F%B0%E6%96%B0%E8%A7%84-%E5%AE%9E%E7%8E%B0%E8%8A%AF%E7%89%87%E4%BD%8D%E7%BD%AE%E5%8F%AF%E8%BF%BD%E8%B8%AA%EF%BC%8C%E5%B9%B6%E5%81%9C%E7%94%A8%E6%B5%81%E5%85%A5%E4%B8%AD%E5%9B%BD%E7%9A%84%E8%8A%AF%E7%89%87"/>
+    <summary>美国商务部长卢特尼克周四（12月17日）在听证会上表示，商务部正在起草一项新规，要求芯片制造商在产品中安装位置追踪软件。如果芯片流入中国，相关企业将被要求“停用”这些产品。</summary>
+    <category term="美国"/>
+    <category term="政治"/>
+    <published>2026-12-18T08:58:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261218-%E5%AF%8C%E5%A3%AB%E5%BA%B7%E5%91%98%E5%B7%A5%E6%B6%89%E5%AB%8C%E7%9B%97%E5%8F%96%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E8%BF%90%E5%BE%80%E4%B8%AD%E5%9B%BD%EF%BC%8C%E5%85%AC%E5%8F%B8%E7%A7%B0%E6%AD%A3%E9%85%8D%E5%90%88%E8%B0%83%E6%9F%A5</id>
+    <title>富士康员工涉嫌盗取英伟达芯片运往中国，公司称正配合调查</title>
+    <updated>2026-12-18T08:39:16+00:00</updated>
+    <author>
+      <name>左依</name>
+    </author>
+    <content type="html"><![CDATA[<p>据法新社报道，台湾科技巨头富士康表示，正配合有关部门展开调查。此前，台湾媒体周四（12月17日）报道称，富士康一家子公司的员工涉嫌盗取美国芯片巨头英伟达的芯片，并将这些芯片秘密运往中国。
+</p>
+<p>发表时间： 18/12/2026 - 09:39
+</p>
+<p align="center"><img alt="资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/78777662-f8b4-11f1-9ebb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T100005Z-777923509-RC2NFGAQZQCD-RTRMADP-3-NVIDIA-CEO-ALICE.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。</em>
+</p>
+<p>资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。 © Dado Ruvic, Reuters
+</p>
+<p>台湾TVBS电视台报道称，富士康旗下台湾子公司Ingrasys（鸿佰科技）有近100枚英伟达芯片遭窃，随后被运往香港及中国大陆其他地区。据该媒体报道，台湾检方正就这起涉嫌盗窃事件，对至少10名主管及员工展开调查。
+</p>
+<p>法新社就此向富士康及检方求证，但双方周五均以调查仍在进行为由，拒绝证实芯片失窃一事。针对电视台的报道，富士康表示，公司“在发现异常情况后，立即向警方报案”，并“全力配合调查”。富士康在周四发布的声明中指出，涉事员工已被解雇。该公司还强调，其“业务运营一切正常，未受到此次事件影响”。
+</p>
+<p>检方向法新社表示，案件仍在调查中，目前无法透露任何细节。
+</p>
+<p>此前，英伟达曾表示，正在审查从台湾出货的受出口管制产品，以确保相关运输符合美国出口管制规定。目前尚不清楚，这起涉嫌芯片盗窃事件是否与英伟达此前宣布的审查行动有关。
+</p>
+<p>不过， 据本台此前的报道 ，美国哥伦比亚广播公司（CBS）查阅的一份外交电报显示，早在六个月前，美国国务院驻台湾官员就已发出警告，指责美国商务部未能有效监管敏感芯片出口。CBS称，美国国务院官员在电报中写道，有证据显示，在此前18个月里，至少价值12亿美元的走私芯片及其他硬件设备，通过“以台湾及其周边地区为基地的网络”流入中国。这一网络涉及数十家公司。美国官员怀疑，另有价值数十亿美元的技术产品也正通过这些渠道被转运至中国。此外，电报详细列举了“多家企业”，指出它们“至少在过去两年里，甚至更长时间内，一直向中国走私人工智能芯片，而且至今仍在继续，毫无顾忌”。
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261218-%E5%AF%8C%E5%A3%AB%E5%BA%B7%E5%91%98%E5%B7%A5%E6%B6%89%E5%AB%8C%E7%9B%97%E5%8F%96%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E8%BF%90%E5%BE%80%E4%B8%AD%E5%9B%BD%EF%BC%8C%E5%85%AC%E5%8F%B8%E7%A7%B0%E6%AD%A3%E9%85%8D%E5%90%88%E8%B0%83%E6%9F%A5"/>
+    <summary>据法新社报道，台湾科技巨头富士康表示，正配合有关部门展开调查。此前，台湾媒体周四（12月17日）报道称，富士康一家子公司的员工涉嫌盗取美国芯片巨头英伟达的芯片，并将这些芯片秘密运往中国。</summary>
+    <category term="台湾"/>
+    <category term="政治"/>
+    <published>2026-12-18T08:39:16+00:00</published>
+  </entry>
   <entry>
     <id>https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261218-%E9%A6%99%E6%B8%AF%E5%BC%95%E5%85%A5%E5%A4%AE%E4%BC%81-%E6%99%BA%E8%BD%A8-%E8%A1%8C%E8%B5%B0%E9%A6%96%E4%B8%AA%E6%99%BA%E6%85%A7%E9%9B%86%E8%BF%90%E7%B3%BB%E7%BB%9F-%E5%9C%B0%E4%BA%A7%E5%95%86%E5%A4%BA%E6%A0%87-%E6%96%99%E4%B8%AD%E6%B8%AF%E4%BC%81%E4%B8%9A%E8%81%94%E6%89%8B%E6%88%90%E8%B6%8B%E5%8A%BF</id>
     <title>香港引入央企「智轨」行走首个智慧集运系统 地产商夺标 料中港企业联手成趋势</title>
@@ -21,7 +91,7 @@
 </p>
 <p>发表时间： 18/12/2026 - 09:21
 </p>
-<p align="center"><img alt="中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb32adaa-fabb-11f1-8afb-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F18-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%25A4%25AE%25E4%25BC%2581%25E4%25B8%25AD%25E8%25BD%25A6%25E7%259A%2584-%25E6%2599%25BA%25E8%25BD%25A8-%25E6%25AF%258B%25E9%25A1%25BB%25E9%2593%25BA%25E8%25AE%25BE%25E8%25B7%25AF%25E8%25BD%25A8-%25E8%2597%2589%25E8%25AF%2586%25E5%2588%25AB%25E8%25B7%25AF%25E9%259D%25A2%25E7%259A%2584%25E8%2599%259A%25E7%25BA%25BF%25E6%25A0%2587%25E8%25AE%25B0%25E6%259D%25A5%25E8%2587%25AA%25E5%258A%25A8%25E8%25A1%258C%25E8%25B5%25B0-%25E5%259B%25BE%25E4%25B8%25BA%25E5%259C%25A8%25E5%259B%259B%25E5%25B7%259D%25E5%25AE%259C%25E5%25AE%25BE%25E5%25B8%2582%25E8%2590%25A5%25E8%25BF%2590%25E7%259A%2584-%25E6%2599%25BA%25E8%25BD%25A8-%25E7%25BD%2591%25E4%25B8%258A%25E7%2589%2587%25E6%25AE%25B5%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"/>
+<p align="center"><img alt="中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/cb32adaa-fabb-11f1-8afb-93f4f5b28d02/w:1024/p:16x9/18-12-%E4%B8%AD%E5%9B%BD%E5%A4%AE%E4%BC%81%E4%B8%AD%E8%BD%A6%E7%9A%84-%E6%99%BA%E8%BD%A8-%E6%AF%8B%E9%A1%BB%E9%93%BA%E8%AE%BE%E8%B7%AF%E8%BD%A8-%E8%97%89%E8%AF%86%E5%88%AB%E8%B7%AF%E9%9D%A2%E7%9A%84%E8%99%9A%E7%BA%BF%E6%A0%87%E8%AE%B0%E6%9D%A5%E8%87%AA%E5%8A%A8%E8%A1%8C%E8%B5%B0-%E5%9B%BE%E4%B8%BA%E5%9C%A8%E5%9B%9B%E5%B7%9D%E5%AE%9C%E5%AE%BE%E5%B8%82%E8%90%A5%E8%BF%90%E7%9A%84-%E6%99%BA%E8%BD%A8-%E7%BD%91%E4%B8%8A%E7%89%87%E6%AE%B5%E6%88%AA%E5%9B%BE.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。</em>
 </p>
@@ -58,7 +128,7 @@
 </p>
 <p>发表时间： 18/12/2026 - 07:26
 </p>
-<p align="center"><img alt="中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fac57c966-faab-11f1-8dde-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F18-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%25AF%25B9%25E4%25B8%2589%25E5%25AE%25B6%25E5%259C%25A8%25E5%258D%258E%25E6%25AC%25A7%25E4%25BC%2581%25E5%25B1%2595%25E5%25BC%2580%25E8%25A1%25A5%25E8%25B4%25B4%25E5%2588%259D%25E6%25AD%25A5%25E8%25B0%2583%25E6%259F%25A5-%25E8%25AF%2584%25E8%25AE%25BA%25E5%2585%25B3%25E6%25B3%25A8%25E4%25B8%25AD%25E6%2596%25B9%25E4%25BB%25A5%25E6%25AD%25A4%25E4%25BD%259C%25E4%25B8%25BA%25E5%25AF%25B9%25E7%25AD%2589%25E5%258F%258D%25E5%2588%25B6%25E4%25B8%258E%25E8%25B0%2588%25E5%2588%25A4%25E7%25AD%25B9%25E7%25A0%2581-%25E6%25AC%25A7%25E7%259B%259F%25E5%25A7%2594%25E5%2591%2598%25E4%25BC%259A%25E8%2584%25B8%25E4%25B9%25A6%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"/>
+<p align="center"><img alt="中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/ac57c966-faab-11f1-8dde-216aed18483f/w:1024/p:16x9/18-12-%E4%B8%AD%E5%9B%BD%E5%AF%B9%E4%B8%89%E5%AE%B6%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E5%B1%95%E5%BC%80%E8%A1%A5%E8%B4%B4%E5%88%9D%E6%AD%A5%E8%B0%83%E6%9F%A5-%E8%AF%84%E8%AE%BA%E5%85%B3%E6%B3%A8%E4%B8%AD%E6%96%B9%E4%BB%A5%E6%AD%A4%E4%BD%9C%E4%B8%BA%E5%AF%B9%E7%AD%89%E5%8F%8D%E5%88%B6%E4%B8%8E%E8%B0%88%E5%88%A4%E7%AD%B9%E7%A0%81-%E6%AC%A7%E7%9B%9F%E5%A7%94%E5%91%98%E4%BC%9A%E8%84%B8%E4%B9%A6%E6%88%AA%E5%9B%BE.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em>
 </p>
@@ -209,7 +279,7 @@
 </p>
 <p>发表时间： 18/12/2026 - 00:42 更改时间： 18/12/2026 - 00:42
 </p>
-<p align="center"><img alt="社交媒体" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa91b7da4-f3e6-11f1-bfbe-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26211606109110.jpg&q=75"/>
+<p align="center"><img alt="社交媒体" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/a91b7da4-f3e6-11f1-bfbe-79671445f994/w:1024/p:16x9/AP26211606109110.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>社交媒体</em>
 </p>
@@ -239,115 +309,31 @@
     <published>2026-12-17T23:42:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E5%8D%A2%E7%89%B9%E5%B0%BC%E5%85%8B%E5%B0%B1%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%9B%91%E7%AE%A1%E9%97%AE%E9%A2%98%E6%8E%A8%E8%B4%A3-%E5%BC%95%E5%8F%91%E5%9B%BD%E4%BC%9A%E4%B8%A4%E5%85%9A%E4%B8%8D%E6%BB%A1</id>
-    <title>卢特尼克就对华芯片出口监管问题推责 引发国会两党不满</title>
-    <updated>2026-12-17T21:26:29+00:00</updated>
+    <id>https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261218-%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%89%AF%E6%80%BB%E7%BB%9F%E6%9D%9C%E7%89%B9%E8%92%82%E9%81%AD%E5%BC%B9%E5%8A%BE%E8%A7%A3%E8%81%8C-%E7%A7%B0%E6%8E%A5%E5%8F%97%E5%8F%82%E8%AE%AE%E9%99%A2%E8%A3%81%E5%86%B3</id>
+    <title>菲律宾副总统杜特蒂遭弹劾解职　称接受参议院裁决</title>
+    <updated>2026-12-18T08:32:06+00:00</updated>
     <author>
-      <name>安娜</name>
+      <name>RFI - 法国国际广播电台</name>
     </author>
-    <content type="html"><![CDATA[<p>美国商务部长卢特尼克周四（12月17日）在国会听证会上，将备受争议的对华芯片出口监管问题归咎于英伟达公司及特朗普政府其他高官，引发两党参议员强烈不满，部分议员甚至要求他辞职。
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"/>
 </p>
-<p>发表时间： 17/12/2026 - 22:26
+<p>菲律宾副总统杜特蒂遭弹劾解职 称接受参议院裁决
 </p>
-<p align="center"><img alt="US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F81e0d34e-fa60-11f1-a001-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T162905Z-1043006911-RC2S9PAYV55L-RTRMADP-3-NVIDIA-CEO-LUTNICK.jpg&q=75"/>
+<p>（法新社纳卯18日电） ）菲律宾副总统萨拉．杜特蒂（Sara Duterte）今天表示，她接受参议院对她的弹劾解职决定，并期待以「一般公民」身分度过圣诞节，但并未完全排除采取法律行动的可能性。
 </p>
-<p align="center"><em>US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington</em>
+<p>将 RFI 添加到 Google 收藏夹中
 </p>
-<p>US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington REUTERS - Kylie Cooper
+<p>以便在搜索结果中优先显示 RFI 的内容。
 </p>
-<p>美国参议院银行委员会主席、共和党参议员斯科特在听证会结束时宣布，委员会计划进一步传唤财政部长贝森特和美国贸易代表格里尔出席听证会。
+<p>弹劾法庭认定，萨拉涉及无法合理说明财产来源的罪名成立，并禁止她担任公职。裁决公布后，萨拉在家乡纳卯市（Davao City）告诉支持者，他们仍应感到自豪。
 </p>
-<p>曾任菲茨杰拉德投资银行负责人的卢特尼克此次接受国会质询，对查明这起丑闻至关重要，因为美国商务部原则上负责落实美国政府制定的出口管制措施，其中包括对英伟达部分先进芯片的出口限制。
+<p>萨拉在出席弥撒活动后说：「我们应该为自己没有向政客屈服而感到欣慰。过程中没有谈判，也没有利益交换争取他们的票。」
 </p>
-<p>包括美国政府内部人士在内的多名观察人士指责卢特尼克行动迟缓，未能及时将新加坡公司Megaspeed列入出口管制黑名单。该公司被指违反美国禁令，将英伟达芯片转运至中国。
-</p>
-<p>在这场持续三个多小时的听证会上，卢特尼克首先辩称，据英伟达首席法务官透露，该公司已于2025年10月暂停向Megaspeed出售芯片，此举实际上等同于美国政府将该公司列入黑名单，而后者直到13个月后才采取这一措施。
-</p>
-<p>这一说法遭到参议院银行委员会多名成员反驳。他们指出，私营企业自行采取的措施不能与政府实施的出口管制相提并论。
-</p>
-<p>卢特尼克随后表示，推迟将Megaspeed列入黑名单的决定，是财政部长贝森特和美国贸易代表格里尔出于与中国进行谈判的考虑而作出的。
-</p>
-<p>委员会多名成员还指责卢特尼克放弃实施拜登政府卸任前于2025年初制定的一套全面管控美国芯片海外销售的措施。民主党参议员范霍伦指出，这项规定“本可以阻止英伟达在未获得许可证的情况下向Megaspeed出售芯片”。卢特尼克则认为，这套规定“不够严肃”。
-</p>
-<p>听证会期间，双方多次发生激烈交锋。面对参议员的尖锐质询，卢特尼克频频以“不属实”或“这不公平”予以反驳，多名参议员则要求他辞职。
-</p>
-<p>共和党参议员约翰·肯尼迪直言：“你正在损害国家利益。”
-</p>
-<p>卢特尼克为商务部在英伟达案中开展的调查工作辩护，强调正是商务部调查部门查出了中国女商人黄乐的身份。卢特尼克表示，预计美国司法当局将很快对黄乐提起刑事诉讼。
-</p>
-<p>值得注意的是，一直以来坚定支持黄仁勋的卢特尼克此次也转变了态度，称黄仁勋与黄乐的关系“令人怀疑”，美国政府“有理由对此展开调查”。
-</p>
-<p>黄仁勋及英伟达目前正受到加利福尼亚州和纽约州检察机关的调查，黄仁勋本人还被多名投资者列为诉讼被告，其在英伟达的领导地位仍面临不确定性。
-</p>
-<p>不过，特朗普仍在为黄仁勋辩护。他周三表示，应该“让他重新专心制造芯片”。
+<p>她提到：「昨天的裁决并不令人意外，因为这些攻击已持续3年…（但）我接受这项裁决。」她并补充，不会要求支持者以她的名义上街抗议。
 </p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E5%8D%A2%E7%89%B9%E5%B0%BC%E5%85%8B%E5%B0%B1%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%9B%91%E7%AE%A1%E9%97%AE%E9%A2%98%E6%8E%A8%E8%B4%A3-%E5%BC%95%E5%8F%91%E5%9B%BD%E4%BC%9A%E4%B8%A4%E5%85%9A%E4%B8%8D%E6%BB%A1"/>
-    <summary>美国商务部长卢特尼克周四（12月17日）在国会听证会上，将备受争议的对华芯片出口监管问题归咎于英伟达公司及特朗普政府其他高官，引发两党参议员强烈不满，部分议员甚至要求他辞职。</summary>
-    <category term="美国"/>
-    <category term="科技"/>
-    <category term="人工智能"/>
-    <category term="司法"/>
-    <category term="美洲"/>
-    <published>2026-12-17T21:26:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E6%8E%A8%E7%BF%BB%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E7%88%B1%E6%B3%BC%E6%96%AF%E5%9D%A6%E6%A1%88%E6%B3%95%E6%A1%88%E7%9A%84%E5%90%A6%E5%86%B3-%E7%89%B9%E6%9C%97%E6%99%AE%E9%81%AD%E9%81%87%E9%87%8D%E5%A4%A7%E6%8C%AB%E8%B4%A5</id>
-    <title>美国国会推翻特朗普对爱泼斯坦案档案公开法案的否决 特朗普遭遇重大挫败</title>
-    <updated>2026-12-17T21:53:44+00:00</updated>
-    <author>
-      <name>安娜</name>
-    </author>
-    <content type="html"><![CDATA[<p>美国国会周四（12月17日）以压倒性多数推翻总统特朗普的否决，使一项要求进一步公开爱泼斯坦案档案的法案正式成为法律。这对特朗普而言是一次沉重的政治打击。在国会表决后，特朗普坚称，他在爱泼斯坦案中“没有什么可隐瞒的”。
-</p>
-<p>发表时间： 17/12/2026 - 22:37 更改时间： 17/12/2026 - 22:53
-</p>
-<p align="center"><img alt="US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1a6ae6a8-fa62-11f1-bbaf-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T173559Z-1841471508-RC2T9PAU606A-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg&q=75"/>
-</p>
-<p align="center"><em>US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC</em>
-</p>
-<p>US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC REUTERS - Anna Rose Layden
-</p>
-<p>特朗普当天在美国商业论坛上通过电话接受采访时表示：“我没有什么可隐瞒的。我要做的是捍卫宪法。”
-</p>
-<p>继众议院以415票赞成、5票反对通过推翻总统否决的决议后，参议院周四也以98票赞成、1票反对的近乎全票结果推翻特朗普的否决，使该法案自动成为法律。
-</p>
-<p>众议院民主党领袖杰弗里斯表示，这次表决给特朗普“上了重要的一课”。
-</p>
-<p>特朗普周三晚在这项法案即将生效之际行使总统否决权，声称法案将“损害爱泼斯坦案受害者的利益”，并认定其“明显违宪”。
-</p>
-<p>这项法案于12月初获得国会近乎一致通过，旨在迫使美国司法部提高透明度，公布更多与性犯罪者爱泼斯坦有关的案件档案。爱泼斯坦2019年在狱中候审期间死亡。
-</p>
-<p>特朗普的否决决定引发国会两党议员的强烈谴责。
-</p>
-<p>经常批评特朗普的共和党众议员马西周四在众议院会议开始时表示：“这是一场正义与邪恶的较量。”他与民主党众议员罗·卡纳共同起草了这项法案。卡纳周三晚愤怒地表示：“总统选择保护恋童癖者，而不是受害者。”
-</p>
-<p>参议院民主党领袖舒默则称，这是“有史以来最可悲的总统否决之一”。共和党参议员汤姆·科顿也表示“坚决”反对特朗普的决定。他强调：“美国民众要求这起丑闻完全透明。”
-</p>
-<p>美国国会推翻总统否决的情况并不多见，周四的表决无疑是特朗普遭遇的一次重大政治挫败。
-</p>
-<p>此次表决也是迄今最明显的迹象，表明特朗普已失去对国会共和党议员的绝对掌控，尤其是在共和党中期选举惨败之后。
-</p>
-<p>特朗普曾与爱泼斯坦关系密切，两人上世纪90年代经常出入纽约和佛罗里达州的上流社会交际圈。但特朗普坚称，他对爱泼斯坦的性犯罪行为毫不知情，并早在爱泼斯坦受到司法调查之前就已与其断绝往来。
-</p>
-<p>特朗普周三再次表示：“我的清白已得到充分证明，我甚至从未成为爱泼斯坦案的调查对象。”
-</p>
-<p>这项法案旨在强化美国国会去年通过的一项法律，该法律要求司法部在公布爱泼斯坦案调查档案时做到完全透明。新法赋予爱泼斯坦案受害者、司法人员及国会议员在司法部阻挠任何相关文件公开时对其提起诉讼的权利。
-</p>
-<p>美国司法部长布兰奇受到爱泼斯坦案受害者的指责，被指缺乏透明度，尤其是多次对大量案件文件的内容作涂黑处理。
-</p>
-<p>自特朗普2025年1月重返白宫以来，围绕爱泼斯坦案档案公开问题的争议一直困扰着他。
-</p>
-<p>爱泼斯坦于2019年7月被捕，并因涉嫌性剥削未成年少女及共谋犯罪受到起诉。同年8月10日，他被发现吊死在狱中，终年66岁。尸检认定其死于自杀，但他的死亡引发了无数阴谋论。
-</p>
-<p>将于明年1月接掌国会控制权的民主党人已承诺，将进一步深入调查爱泼斯坦的犯罪网络，以及特朗普政府处理相关案件档案的方式。
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E6%8E%A8%E7%BF%BB%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E7%88%B1%E6%B3%BC%E6%96%AF%E5%9D%A6%E6%A1%88%E6%B3%95%E6%A1%88%E7%9A%84%E5%90%A6%E5%86%B3-%E7%89%B9%E6%9C%97%E6%99%AE%E9%81%AD%E9%81%87%E9%87%8D%E5%A4%A7%E6%8C%AB%E8%B4%A5"/>
-    <summary>美国国会周四（12月17日）以压倒性多数推翻总统特朗普的否决，使一项要求进一步公开爱泼斯坦案档案的法案正式成为法律。这对特朗普而言是一次沉重的政治打击。在国会表决后，特朗普坚称，他在爱泼斯坦案中“没有什么可隐瞒的”。</summary>
-    <category term="美国"/>
-    <category term="特朗普"/>
-    <category term="司法"/>
-    <category term="美洲"/>
-    <published>2026-12-17T21:37:54+00:00</published>
+    <link href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261218-%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%89%AF%E6%80%BB%E7%BB%9F%E6%9D%9C%E7%89%B9%E8%92%82%E9%81%AD%E5%BC%B9%E5%8A%BE%E8%A7%A3%E8%81%8C-%E7%A7%B0%E6%8E%A5%E5%8F%97%E5%8F%82%E8%AE%AE%E9%99%A2%E8%A3%81%E5%86%B3"/>
+    <summary>（法新社纳卯18日电）    ）菲律宾副总统萨拉．杜特蒂（Sara Duterte）今天表示，她接受参议院对她的弹劾解职决定，并期待以「一般公民」身分度过圣诞节，但并未完全排除采取法律行动的可能性。</summary>
+    <published>2026-12-18T08:32:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.rfi.fr/cn/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/20261218-%E6%B3%95%E5%9B%BD%E5%A4%AE%E8%A1%8C%E4%B8%8B%E4%BF%AE2027%E5%B9%B4%E7%BB%8F%E6%B5%8E%E6%88%90%E9%95%BF%E9%A2%84%E6%B5%8B%E8%87%B30-5</id>
@@ -466,45 +452,115 @@
     <published>2026-12-18T07:04:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261218-%E6%B3%95%E5%9B%BD%E4%BF%AE%E6%B3%95%E5%8F%96%E6%B6%88%E5%A9%9A%E5%A7%BB%E8%A1%8C%E6%88%BF%E4%B9%89%E5%8A%A1-%E6%B0%91%E6%B3%95%E6%98%8E%E8%AE%A2%E9%85%8D%E5%81%B6%E6%97%A0%E6%80%A7%E8%A1%8C%E4%B8%BA%E8%B4%A3%E4%BB%BB</id>
-    <title>法国修法取消婚姻行房义务 民法明订配偶无性行为责任</title>
-    <updated>2026-12-18T07:04:01+00:00</updated>
+    <id>https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E5%8D%A2%E7%89%B9%E5%B0%BC%E5%85%8B%E5%B0%B1%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%9B%91%E7%AE%A1%E9%97%AE%E9%A2%98%E6%8E%A8%E8%B4%A3-%E5%BC%95%E5%8F%91%E5%9B%BD%E4%BC%9A%E4%B8%A4%E5%85%9A%E4%B8%8D%E6%BB%A1</id>
+    <title>卢特尼克就对华芯片出口监管问题推责 引发国会两党不满</title>
+    <updated>2026-12-17T21:26:29+00:00</updated>
     <author>
-      <name>RFI - 法国国际广播电台</name>
+      <name>安娜</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"/>
+    <content type="html"><![CDATA[<p>美国商务部长卢特尼克周四（12月17日）在国会听证会上，将备受争议的对华芯片出口监管问题归咎于英伟达公司及特朗普政府其他高官，引发两党参议员强烈不满，部分议员甚至要求他辞职。
 </p>
-<p>（法新社巴黎17日电）    法国今天通过立法，明确规定婚姻并不代表配偶负有发生性行为的义务。
+<p>发表时间： 17/12/2026 - 22:26
 </p>
-<p>发表时间： 18/12/2026 - 08:04
+<p align="center"><img alt="US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F81e0d34e-fa60-11f1-a001-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T162905Z-1043006911-RC2S9PAYV55L-RTRMADP-3-NVIDIA-CEO-LUTNICK.jpg&q=75"/>
 </p>
-<p>这项行动源于欧洲人权法院（ECHR）2025年对法国作出的谴责裁定，该法院指出，女性若拒绝与丈夫发生性关系，在离婚诉讼中不应被法院认定为「有过失」。
+<p align="center"><em>US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington</em>
 </p>
-<p>法国国会上议院今天通过这项修正民法的法案；此前，下议院已于上周无异议表决通过。
+<p>US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington REUTERS - Kylie Cooper
 </p>
-<p>参议员纳拉西甘（Corinne Narassiguin）在国会表示：「今天，我们婚姻法中最古老的观念之一终于从民法中移除。」
+<p>美国参议院银行委员会主席、共和党参议员斯科特在听证会结束时宣布，委员会计划进一步传唤财政部长贝森特和美国贸易代表格里尔出席听证会。
 </p>
-<p>这项改革将修正民事结婚仪式中会朗读的民法第215条，清楚明订配偶之间没有发生性关系的义务。
+<p>曾任菲茨杰拉德投资银行负责人的卢特尼克此次接受国会质询，对查明这起丑闻至关重要，因为美国商务部原则上负责落实美国政府制定的出口管制措施，其中包括对英伟达部分先进芯片的出口限制。
 </p>
-<p>虽然「夫妻义务」的概念并未明文写入法国法律，但民法规定配偶「承诺建立共同生活」。
+<p>包括美国政府内部人士在内的多名观察人士指责卢特尼克行动迟缓，未能及时将新加坡公司Megaspeed列入出口管制黑名单。该公司被指违反美国禁令，将英伟达芯片转运至中国。
 </p>
-<p>部分法院曾将这项条文解读为对已婚伴侣课予发生性关系的义务。
+<p>在这场持续三个多小时的听证会上，卢特尼克首先辩称，据英伟达首席法务官透露，该公司已于2025年10月暂停向Megaspeed出售芯片，此举实际上等同于美国政府将该公司列入黑名单，而后者直到13个月后才采取这一措施。
 </p>
-<p>因此，过去曾出现以一方拒绝发生性行为为由，裁准过失离婚的情况。
+<p>这一说法遭到参议院银行委员会多名成员反驳。他们指出，私营企业自行采取的措施不能与政府实施的出口管制相提并论。
 </p>
-<p>除了对离婚程序的影响外，这项改革也旨在协助打击婚姻内的性暴力。
+<p>卢特尼克随后表示，推迟将Megaspeed列入黑名单的决定，是财政部长贝森特和美国贸易代表格里尔出于与中国进行谈判的考虑而作出的。
 </p>
-<p>参议员纳拉西甘说：「我们必须让每个人都确信，合意是任何性关系的根本。」
+<p>委员会多名成员还指责卢特尼克放弃实施拜登政府卸任前于2025年初制定的一套全面管控美国芯片海外销售的措施。民主党参议员范霍伦指出，这项规定“本可以阻止英伟达在未获得许可证的情况下向Megaspeed出售芯片”。卢特尼克则认为，这套规定“不够严肃”。
 </p>
-<p>她指出，法国公众意见机构（IFOP）2025年一项民调发现，31%的男性不认为强迫伴侣在违背意愿下发生性行为属于强暴。
+<p>听证会期间，双方多次发生激烈交锋。面对参议员的尖锐质询，卢特尼克频频以“不属实”或“这不公平”予以反驳，多名参议员则要求他辞职。
 </p>
-<p>婚内强暴在法国刑法中已获承认，但今天有多名议员呼吁加大打击力道。
+<p>共和党参议员约翰·肯尼迪直言：“你正在损害国家利益。”
 </p>
-<p>2025年1月，设于史特拉斯堡（Strasbourg）的欧洲人权法院作出有利一名法国女性的裁定；她的丈夫先前以她停止与其发生性关系为由取得离婚判决。
+<p>卢特尼克为商务部在英伟达案中开展的调查工作辩护，强调正是商务部调查部门查出了中国女商人黄乐的身份。卢特尼克表示，预计美国司法当局将很快对黄乐提起刑事诉讼。
+</p>
+<p>值得注意的是，一直以来坚定支持黄仁勋的卢特尼克此次也转变了态度，称黄仁勋与黄乐的关系“令人怀疑”，美国政府“有理由对此展开调查”。
+</p>
+<p>黄仁勋及英伟达目前正受到加利福尼亚州和纽约州检察机关的调查，黄仁勋本人还被多名投资者列为诉讼被告，其在英伟达的领导地位仍面临不确定性。
+</p>
+<p>不过，特朗普仍在为黄仁勋辩护。他周三表示，应该“让他重新专心制造芯片”。
 </p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261218-%E6%B3%95%E5%9B%BD%E4%BF%AE%E6%B3%95%E5%8F%96%E6%B6%88%E5%A9%9A%E5%A7%BB%E8%A1%8C%E6%88%BF%E4%B9%89%E5%8A%A1-%E6%B0%91%E6%B3%95%E6%98%8E%E8%AE%A2%E9%85%8D%E5%81%B6%E6%97%A0%E6%80%A7%E8%A1%8C%E4%B8%BA%E8%B4%A3%E4%BB%BB"/>
-    <summary>（法新社巴黎17日电）    法国今天通过立法，明确规定婚姻并不代表配偶负有发生性行为的义务。</summary>
-    <published>2026-12-18T07:04:01+00:00</published>
+    <link href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E5%8D%A2%E7%89%B9%E5%B0%BC%E5%85%8B%E5%B0%B1%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%9B%91%E7%AE%A1%E9%97%AE%E9%A2%98%E6%8E%A8%E8%B4%A3-%E5%BC%95%E5%8F%91%E5%9B%BD%E4%BC%9A%E4%B8%A4%E5%85%9A%E4%B8%8D%E6%BB%A1"/>
+    <summary>美国商务部长卢特尼克周四（12月17日）在国会听证会上，将备受争议的对华芯片出口监管问题归咎于英伟达公司及特朗普政府其他高官，引发两党参议员强烈不满，部分议员甚至要求他辞职。</summary>
+    <category term="美国"/>
+    <category term="科技"/>
+    <category term="人工智能"/>
+    <category term="司法"/>
+    <category term="美洲"/>
+    <published>2026-12-17T21:26:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E6%8E%A8%E7%BF%BB%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E7%88%B1%E6%B3%BC%E6%96%AF%E5%9D%A6%E6%A1%88%E6%B3%95%E6%A1%88%E7%9A%84%E5%90%A6%E5%86%B3-%E7%89%B9%E6%9C%97%E6%99%AE%E9%81%AD%E9%81%87%E9%87%8D%E5%A4%A7%E6%8C%AB%E8%B4%A5</id>
+    <title>美国国会推翻特朗普对爱泼斯坦案档案公开法案的否决 特朗普遭遇重大挫败</title>
+    <updated>2026-12-17T21:53:44+00:00</updated>
+    <author>
+      <name>安娜</name>
+    </author>
+    <content type="html"><![CDATA[<p>美国国会周四（12月17日）以压倒性多数推翻总统特朗普的否决，使一项要求进一步公开爱泼斯坦案档案的法案正式成为法律。这对特朗普而言是一次沉重的政治打击。在国会表决后，特朗普坚称，他在爱泼斯坦案中“没有什么可隐瞒的”。
+</p>
+<p>发表时间： 17/12/2026 - 22:37 更改时间： 17/12/2026 - 22:53
+</p>
+<p align="center"><img alt="US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1a6ae6a8-fa62-11f1-bbaf-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T173559Z-1841471508-RC2T9PAU606A-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg&q=75"/>
+</p>
+<p align="center"><em>US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC</em>
+</p>
+<p>US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC REUTERS - Anna Rose Layden
+</p>
+<p>特朗普当天在美国商业论坛上通过电话接受采访时表示：“我没有什么可隐瞒的。我要做的是捍卫宪法。”
+</p>
+<p>继众议院以415票赞成、5票反对通过推翻总统否决的决议后，参议院周四也以98票赞成、1票反对的近乎全票结果推翻特朗普的否决，使该法案自动成为法律。
+</p>
+<p>众议院民主党领袖杰弗里斯表示，这次表决给特朗普“上了重要的一课”。
+</p>
+<p>特朗普周三晚在这项法案即将生效之际行使总统否决权，声称法案将“损害爱泼斯坦案受害者的利益”，并认定其“明显违宪”。
+</p>
+<p>这项法案于12月初获得国会近乎一致通过，旨在迫使美国司法部提高透明度，公布更多与性犯罪者爱泼斯坦有关的案件档案。爱泼斯坦2019年在狱中候审期间死亡。
+</p>
+<p>特朗普的否决决定引发国会两党议员的强烈谴责。
+</p>
+<p>经常批评特朗普的共和党众议员马西周四在众议院会议开始时表示：“这是一场正义与邪恶的较量。”他与民主党众议员罗·卡纳共同起草了这项法案。卡纳周三晚愤怒地表示：“总统选择保护恋童癖者，而不是受害者。”
+</p>
+<p>参议院民主党领袖舒默则称，这是“有史以来最可悲的总统否决之一”。共和党参议员汤姆·科顿也表示“坚决”反对特朗普的决定。他强调：“美国民众要求这起丑闻完全透明。”
+</p>
+<p>美国国会推翻总统否决的情况并不多见，周四的表决无疑是特朗普遭遇的一次重大政治挫败。
+</p>
+<p>此次表决也是迄今最明显的迹象，表明特朗普已失去对国会共和党议员的绝对掌控，尤其是在共和党中期选举惨败之后。
+</p>
+<p>特朗普曾与爱泼斯坦关系密切，两人上世纪90年代经常出入纽约和佛罗里达州的上流社会交际圈。但特朗普坚称，他对爱泼斯坦的性犯罪行为毫不知情，并早在爱泼斯坦受到司法调查之前就已与其断绝往来。
+</p>
+<p>特朗普周三再次表示：“我的清白已得到充分证明，我甚至从未成为爱泼斯坦案的调查对象。”
+</p>
+<p>这项法案旨在强化美国国会去年通过的一项法律，该法律要求司法部在公布爱泼斯坦案调查档案时做到完全透明。新法赋予爱泼斯坦案受害者、司法人员及国会议员在司法部阻挠任何相关文件公开时对其提起诉讼的权利。
+</p>
+<p>美国司法部长布兰奇受到爱泼斯坦案受害者的指责，被指缺乏透明度，尤其是多次对大量案件文件的内容作涂黑处理。
+</p>
+<p>自特朗普2025年1月重返白宫以来，围绕爱泼斯坦案档案公开问题的争议一直困扰着他。
+</p>
+<p>爱泼斯坦于2019年7月被捕，并因涉嫌性剥削未成年少女及共谋犯罪受到起诉。同年8月10日，他被发现吊死在狱中，终年66岁。尸检认定其死于自杀，但他的死亡引发了无数阴谋论。
+</p>
+<p>将于明年1月接掌国会控制权的民主党人已承诺，将进一步深入调查爱泼斯坦的犯罪网络，以及特朗普政府处理相关案件档案的方式。
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E6%8E%A8%E7%BF%BB%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E7%88%B1%E6%B3%BC%E6%96%AF%E5%9D%A6%E6%A1%88%E6%B3%95%E6%A1%88%E7%9A%84%E5%90%A6%E5%86%B3-%E7%89%B9%E6%9C%97%E6%99%AE%E9%81%AD%E9%81%87%E9%87%8D%E5%A4%A7%E6%8C%AB%E8%B4%A5"/>
+    <summary>美国国会周四（12月17日）以压倒性多数推翻总统特朗普的否决，使一项要求进一步公开爱泼斯坦案档案的法案正式成为法律。这对特朗普而言是一次沉重的政治打击。在国会表决后，特朗普坚称，他在爱泼斯坦案中“没有什么可隐瞒的”。</summary>
+    <category term="美国"/>
+    <category term="特朗普"/>
+    <category term="司法"/>
+    <category term="美洲"/>
+    <published>2026-12-17T21:37:54+00:00</published>
   </entry>
   <entry>
     <id>https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E7%89%B9%E6%9C%97%E6%99%AE%E7%9C%8B%E5%A5%BD%E4%B8%87%E6%96%AF%E4%B8%8E%E9%B2%81%E6%AF%94%E5%A5%A5%E8%81%94%E6%89%8B%E7%AB%9E%E9%80%892028%E5%B9%B4%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89</id>
@@ -562,7 +618,7 @@
 </p>
 <p>千呼万唤始出来! 胡雪杨导演与作家严歌苓合作的电影『武汉2020—天边』，即将在文革六十周年岁末推出。
 </p>
-<p align="center"><img alt="影片『武汉2000——天边』剧照。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffb2edd06-f428-11f1-8758-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F5cc81833-901b-4e43-b075-f9de45dcc744.jpg&q=75"/>
+<p align="center"><img alt="影片『武汉2000——天边』剧照。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/fb2edd06-f428-11f1-8758-af8654021c81/w:1024/p:16x9/5cc81833-901b-4e43-b075-f9de45dcc744.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>影片『武汉2000——天边』剧照。</em>
 </p>
@@ -574,7 +630,7 @@
 </p>
 <p>胡雪杨用了整整十八年时间拍摄了『童年往事』、『牵牛花』和『上海一九七六』文革三部曲。第一部《童年往事》获1990年奥斯卡大学生电影节最佳故事片，但从未公映，最后一部纪念文革爆发四十周年、文革结束三十周年而作，送审至今20年，到今年2026年，文革爆发五十周年、文革结束六十周年……继续被封杀 !
 </p>
-<p align="center"><img alt="影片『上海1976』女主角之一。图中场景为中学教学楼过道。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F97fb71f4-f428-11f1-b53e-af8654021c81%2Fw%3A1024%2F34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg&q=75"/>
+<p align="center"><img alt="影片『上海1976』女主角之一。图中场景为中学教学楼过道。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/97fb71f4-f428-11f1-b53e-af8654021c81/w:1024/34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>影片『上海1976』女主角之一。图中场景为中学教学楼过道。</em>
 </p>
@@ -586,7 +642,7 @@
 </p>
 <p>而同时推出的重头大戏，就是他与严歌苓合作的四十二集系列电影『武汉2020—天边』，这是一部近六小时，每集8—10分钟的非纪录片、非故事片的全新电影! 先在流媒体上线，最终将剪辑合成一部两小时或上下集的三小时电影。
 </p>
-<p align="center"><img alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F63f86402-f423-11f1-8834-f11af202405b%2Fw%3A1024%2Ffbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg&q=75"/>
+<p align="center"><img alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/63f86402-f423-11f1-8834-f11af202405b/w:1024/fbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em>
 </p>
@@ -604,7 +660,7 @@
 </p>
 <p>电影《交错》有八个故事，漂泊者、自杀者、小偷、恋人、异乡人……，来自不同族裔和不同阶层，命运却在巴黎的某个公共交通的时空间鬼使神差般交错。导演说：这其实是“人在多维时空与神的相遇”。难怪在诸神的故乡、爱神的发源地引起强烈共鸣！
 </p>
-<p align="center"><img alt="胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F701db7e0-f424-11f1-bb82-efe0e62d6892%2Fw%3A1024%2F501943d2-1266-4c0a-a542-e71031dfdc85.jpg&q=75"/>
+<p align="center"><img alt="胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/701db7e0-f424-11f1-bb82-efe0e62d6892/w:1024/501943d2-1266-4c0a-a542-e71031dfdc85.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。</em>
 </p>
@@ -630,7 +686,7 @@
 </p>
 <p>当时他还在想：“既然我回到中国，我不如在中国悄悄地拍，反而拍得更好。但是我是一个多么天真和愚蠢的人，既然不让我在国外拍，怎么会让我在中国拍？”
 </p>
-<p align="center"><img alt="『武汉2020——天边』剧照。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6f1fb9e4-f42c-11f1-8d85-efe0e62d6892%2Fw%3A1024%2Fdf16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg&q=75"/>
+<p align="center"><img alt="『武汉2020——天边』剧照。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/6f1fb9e4-f42c-11f1-8d85-efe0e62d6892/w:1024/df16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>『武汉2020——天边』剧照。</em>
 </p>
@@ -656,7 +712,7 @@
 </p>
 <p>导演本人大疫之年的监控历险与剧本中五个故事穿插交错……被跟踪被隔离被告密被监视，在导演亲述的历险片断和影片魔幻般的悲怆故事中穿梭起伏挣扎沉沦执拗坚守……
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5abc872-f42b-11f1-bb17-f11af202405b%2Fw%3A1024%2Ff6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/b5abc872-f42b-11f1-bb17-f11af202405b/w:1024/f6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>『武汉2020——天边』剧照。 © 胡雪杨提供
 </p>
@@ -672,7 +728,7 @@
 </p>
 <p>胡雪扬、严歌苓的个人命运也因这场始于武汉的新冠疫情发生巨大变异。胡雪杨，一个第六代导演的宣言者，以执导多部大片闻名，也因手笔不凡的『上海1976』遭至冷遇，原准备在海外拍摄『武汉2020—手机日记』，记录这场悲剧，却被骗回去“管理起来”。而常年与国内知名导演合作的著名作家严歌苓，痛心于吹哨人李文亮医生之死，愤笔写下『瞒瞒瞒』：“坏事瞒着瞒着就化了的，大事瞒着瞒着就变小的，再瞒一瞒吧。可这病毒只有三微米，什么样的遮天手掌能捂得住？”……严歌苓自此不能自由进出她的故乡。
 </p>
-<p align="center"><img alt="胡雪杨导演工作照。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F129e4a14-f42c-11f1-a414-af8654021c81%2Fw%3A1024%2Ffa8240a7-2806-4118-a846-8c257b18115d.jpg&q=75"/>
+<p align="center"><img alt="胡雪杨导演工作照。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/129e4a14-f42c-11f1-a414-af8654021c81/w:1024/fa8240a7-2806-4118-a846-8c257b18115d.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>胡雪杨导演工作照。</em>
 </p>
@@ -845,7 +901,7 @@
 </p>
 <p>发表时间： 17/12/2026 - 22:32
 </p>
-<p align="center"><img alt="2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5b0c2a7e-fa61-11f1-96ec-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T154625Z-687684427-RC2Q7PA1B6VM-RTRMADP-3-G20-SUMMIT.jpg&q=75"/>
+<p align="center"><img alt="2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/5b0c2a7e-fa61-11f1-96ec-216aed18483f/w:1024/p:16x9/2026-12-14T154625Z-687684427-RC2Q7PA1B6VM-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。</em>
 </p>
@@ -1079,92 +1135,6 @@
     <category term="司法"/>
     <category term="特别节目"/>
     <published>2026-12-17T14:43:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261217-%E7%BE%8E%E9%A9%BB%E5%8F%B0%E5%AE%98%E5%91%98%E6%9B%BE%E5%9C%A8%E5%A4%96%E4%BA%A4%E7%94%B5%E6%8A%A5%E4%B8%AD%E8%AD%A6%E5%91%8A-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E7%BB%8F%E5%8F%B0%E6%B9%BE%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%B5%B0%E7%A7%81%E8%87%B3%E4%B8%AD%E5%9B%BD</id>
-    <title>美驻台官员曾在外交电报中警告：英伟达芯片经台湾大规模走私至中国</title>
-    <updated>2026-12-17T12:51:19+00:00</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <content type="html"><![CDATA[<p>美国哥伦比亚广播公司（CBS）查阅的一份外交电报显示，早在六个月前，美国国务院驻台湾官员就已发出警告，指责美国商务部未能有效监管敏感芯片出口。电报指出，过去两年，美国对英伟达高度敏感芯片出口的检查变得极为宽松，令走私者愈发肆无忌惮，形成了一个“系统性、工业规模的非法转运网络”。据悉，美国驻外外交官通常通过外交电报，向华盛顿官员通报驻在地的最新情况，并提供分析评估和政策建议。
-</p>
-<p>发表时间： 17/12/2026 - 13:51
-</p>
-<p align="center"><img alt="2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3d1bab5e-ef65-11f1-a851-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T173906Z-1813827766-RC2H0PA2KOTY-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg&q=75"/>
-</p>
-<p align="center"><em>2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。</em>
-</p>
-<p>2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。 © Nathan Howard, Reuters
-</p>
-<p>CBS称，美国国务院官员在电报中写道，有证据显示，在此前18个月里，至少价值12亿美元的走私芯片及其他硬件设备，通过“以台湾及其周边地区为基地的网络”流入中国。这一网络涉及数十家公司。美国官员怀疑，另有价值数十亿美元的技术产品也正通过这些渠道被转运至中国。此外，电报详细列举了“多家企业”，指出它们“至少在过去两年里，甚至更长时间内，一直向中国走私人工智能芯片，而且至今仍在继续，毫无顾忌”。
-</p>
-<p>电报指出：“台湾已成为一个系统性、工业规模的非法转运网络的中心，该网络涉及先进半导体及推动人工智能发展的关键技术。”
-</p>
-<p>一名了解相关会议情况的消息人士告诉CBS，2026年6月的这份电报曾在美国政府高层引发震动。电报发出数月后，黄仁勋便卷入性丑闻，导致英伟达芯片流入中国的问题受到新一轮公众关注。一名消息人士向CBS展示了这份六页电报的部分内容，所有页面均标有“SBU”，意为“敏感但非机密”。
-</p>
-<p>敏感技术出口的监管职责由美国商务部承担，该部门目前由商务部长霍华德·卢特尼克（Howard Lutnick）领导。卢特尼克预计将于周四出席参议院银行委员会听证会，就商务部为保护英伟达高度敏感芯片采取的措施接受质询。这份长达六页的电报，与卢特尼克过去一周反复强调的说法形成鲜明对比。他一直声称，在自己的领导下，美国商务部加强了对敏感人工智能芯片流向中国的打击力度。
-</p>
-<p>四名前商务部官员告诉CBS，商务部内部对这些报告未能得到高层重视感到不满。他们所指的高层包括商务部副部长杰弗里·凯斯勒（Jeffrey Kessler）和部长卢特尼克。
-</p>
-<p>此前，美国国务院有关官员整理了一份名单，列出他们认为应该被纳入美国商务部实体清单的“数十家又数十家”涉嫌走私的企业。不过，据一名知情人士向CBS透露，国务院官员预计商务部可能提出反对，因此在正式提交名单前，将企业数量缩减至仅12家。该消息人士表示：“商务部没有对这12家企业中的任何一家采取行动。”事实上，根据美国联邦政府记录，商务部曾连续超过13个月没有将任何个人或企业列入实体清单，创下2008年以来最长的空白期。直到上个月，在据报受到国会议员和白宫官员施压后，商务部才将Megaspeed列入黑名单，结束了这一长期未采取行动的局面。
-</p>
-<p>当前，美国正进一步限制中国获取AI芯片，但据路透社报道，中国企业正通过合法或非法途径，寻求获得训练和运行人工智能模型所需的算力。据两名知情人士透露，腾讯和阿里巴巴均曾研究利用美国数据中心的可能性。目前，美国数据中心仍可合法地通过远程访问方式，向中国科技企业出租尖端计算资源。不过，利用美国数据中心可能只是短期解决方案，因为美国政策制定者正推动在不久的将来堵住这一漏洞。此外，另外三名知情人士透露，随着美国开始要求向部分东南亚国家出口先进芯片必须获得许可证，企业也开辟了经由欧洲和韩国走私芯片的新路线。
-</p>
-<p>华盛顿政策研究机构技术与治国方略中心（Center for Technology and Statecraft）的一份报告预测，到2026年底，走私芯片将成为中国人工智能算力的最大来源，占比达到38%。报告指出，合法进口芯片提供的算力则将占中国人工智能算力总量的约五分之一。
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261217-%E7%BE%8E%E9%A9%BB%E5%8F%B0%E5%AE%98%E5%91%98%E6%9B%BE%E5%9C%A8%E5%A4%96%E4%BA%A4%E7%94%B5%E6%8A%A5%E4%B8%AD%E8%AD%A6%E5%91%8A-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E7%BB%8F%E5%8F%B0%E6%B9%BE%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%B5%B0%E7%A7%81%E8%87%B3%E4%B8%AD%E5%9B%BD"/>
-    <summary>美国哥伦比亚广播公司（CBS）查阅的一份外交电报显示，早在六个月前，美国国务院驻台湾官员就已发出警告，指责美国商务部未能有效监管敏感芯片出口。电报指出，过去两年，美国对英伟达高度敏感芯片出口的检查变得极为宽松，令走私者愈发肆无忌惮，形成了一个“系统性、工业规模的非法转运网络”。据悉，美国驻外外交官通常通过外交电报，向华盛顿官员通报驻在地的最新情况，并提供分析评估和政策建议。</summary>
-    <category term="芯片"/>
-    <category term="科技与文化"/>
-    <published>2026-12-17T12:51:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F/20261217-%E4%B8%AD%E7%BE%8E%E6%96%97%E8%80%8C%E4%B8%8D%E7%A0%B4%EF%BC%8C%E4%B8%9C%E5%8D%97%E4%BA%9A%E5%88%86%E5%8C%96%E7%AA%81%E5%9B%B4</id>
-    <title>曼谷专栏 - 中美斗而不破，东南亚分化突围</title>
-    <updated>2026-12-17T12:28:17+00:00</updated>
-    <author>
-      <name>曼谷特约记者 江枫</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="Image carrée" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3c695e30-6ffe-11ed-adec-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%259B%25BC%25E8%25B0%25B7%25E4%25B8%2593%25E6%25A0%258F-bankok.jpg&q=75"/>
-</p>
-<p align="center"><em>Image carrée</em>
-</p>
-<p>发表时间： 17/12/2026 - 13:28
-</p>
-<p>随着二十国集团（G20）领导人峰会在美国迈阿密落下帷幕，亚太经贸博弈正逼近2027年1月的最终决断窗口。中美元首通过第四次面对面谈话确立“战略稳定”新定位，美方亦释放延长贸易休战的维稳信号。然而，东南亚国家却在华盛顿针对14个经济体挥舞的“301关税大棒”前出现剧烈分化：越南率先砸下近1400亿美元订单妥协换取降税，印尼、泰国紧随磋商，马来西亚持续观望，唯独新加坡罕见硬刚，反对单边经济胁迫破坏多边主义。
-</p>
-<p align="center"><img alt="G20峰会成员国首脑合影。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcab054dc-f899-11f1-abc5-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T181656Z-1412678499-RC2R7PA0L2M4-RTRMADP-3-G20-SUMMIT.jpg&q=75"/>
-</p>
-<p align="center"><em>G20峰会成员国首脑合影。</em>
-</p>
-<p>G20峰会成员国首脑合影。 © REUTERS - Jonathan Ernst摄影
-</p>
-<p>综合东南亚媒体报道，12月15日晚，美国总统特朗普（Donald Trump）在佛罗里达州多拉尔度假村举行私人晚宴，与出席二十国集团（G20）峰会的中国国家主席习近平会晤。这场原定90分钟、最终持续近三个小时的晚宴会晤，是两位领导人在2026年内的第四次面对面沟通。双方共同确立了“中美建设性战略稳定关系”的新定位，并赋予其“基于尊重、公平、对等”的新内涵。中方媒体称双方同意开展半导体合作，但未透露出口管制是否调整。
-</p>
-<p>受限于中美两国经济体深层次的结构性分歧，此次迈阿密会晤并未诞生一揽子全面贸易协议，但其释放出的“维稳”信号依然超出市场预期。特朗普在会谈中明确表示，愿意延长将于2027年1月10日到期的中美贸易休战协议。该协议源于2025年10月两国元首在韩国的会晤，当时双方同意暂停此前一度突破100%的惩罚性报复关税。尽管峰会结束时白宫尚未就延期发布正式书面公告，但这一口头意愿为新年伊始的双边经贸赢得了宝贵的缓冲期。
-</p>
-<p>在外界高度关注先进计算芯片走私风险及技术出口管制的背景下，中美双方在科技领域展现出务实合作的意愿出乎外界预料。金融研究机构龙洲经讯（Gavekal Dragonomics）学者亚瑟·克罗伯（Arthur R. Kroeber）在分析报告中指出，中美两国领导人都努力“在日益紧张的关系中维持稳定的形象”。尤其特朗普在中期选举后成为“跛脚总统”，不仅受制于立法，且随时面临国会掣肘与调查风险；习近平则须应对中国经济放缓以及明年中共二十一大重要人事更替和政策延续的考题。克罗伯补充表示，在去年北京加强对稀土出口的管制后，特朗普已经认识到与中国升级冲突没有任何好处。
-</p>
-<p>中美元首会晤谈及台湾问题。新华社称特朗普重申美国对台政策不变，并表示“不支持台湾领导人的思想和行为”，目前白宫尚未回应中方声明。有分析认为华盛顿此举在言论上进一步向北京靠拢，有助于增强中方在美对台140亿美元军售等议题上的博弈信心。双方亦谈及涉日问题，但未披露细节。
-</p>
-<p>如果说中美之间在迈阿密演绎的是“斗而不破、休战维稳”的戏码，那么美国对待东南亚及周边贸易伙伴的策略，则更像一场“极限施压与梯度赎买”的贸易谈判。回溯过去不到三周的时间，一条清晰而紧迫的博弈时间线在太平洋两岸迅速铺开。11月25日，美国贸易代表署（USTR）公布针对14个主要贸易伙伴制造业“结构性产能过剩”的“301条款”调查报告及拟议加征关税清单。12月中旬，特朗普政府借迈阿密G20主场外交之机，与多国密集展开双边贸易谈判。而所有谈判桌上的筹码，都指向2027年1月的关键时期—既是中美临时贸易休战协议的到期日，也是美方“301条款”最终裁定与听证会的决断窗口。
-</p>
-<p>分析人士指出，华盛顿的谈判剧本环环相扣：先在2026年11月底祭出高额“301关税”方案作为威慑底牌，再借12月迈阿密G20峰会设立“降税窗口”，迫使贸易顺差国在2027年1月最终裁定落地前，交出市场准入、大额采购订单或产业政策调整等“投名状”。面对美方的差异化税率清单，东南亚经济体迅速分裂为“重妥协的制造型国家”与“重规则的枢纽型国家”两大阵营。
-</p>
-<p>对于高度依赖对美商品出口的东南亚制造业国家而言，保住相对于竞争对手的关税差额，直接关系到跨国供应链的去留。越南率先交出了“千亿大单”。12月14日，越南领导人与特朗普在迈阿密共同见证了越美对等贸易协定联合声明的签署。为了换取美方取消对几乎所有越南出口商品的惩罚性关税，将协议税率锁定在20%区间，河内方面承诺消除美国汽车、农产品、医疗器械及能源产品的非关税壁垒。与此同时，越南企业与美方签署了总额近1400亿美元的商业采购合同，其中包括波音飞机的采购与租赁协议。紧随越南之后，印度尼西亚、泰国正与美方展开密集磋商，力争在12月底或2027年1月前达成双边协议，目标是将对美出口关税锁定在18%左右，以维持与周边国家的出口竞争力。马来西亚选择密切关注2027年1月的美方听证会动态，与东盟邻国保持政策协调；而在南亚方向，美国—印度双边贸易谈判（拟议税率17%）也已取得积极进展并接近尾声。
-</p>
-<p>与制造业国家的务实妥协形成鲜明对比，高度依赖全球自由贸易与转口金融体制的新加坡，选择了罕见的正面硬刚。尽管新加坡在美方301调查清单中仅面临10%的最低一档关税，远低于周边国家，但新加坡总理黄循财在G20峰会期间发表了措辞异常严厉的公开批评。他直指美方的单边关税措施“缺乏正当理由，非友邦所为”，并呼吁国际社会加强AI与贸易的全球治理合作，而非修筑单边壁垒。截至峰会闭幕，新加坡政府未展现出任何以双边妥协换取关税豁免的让步迹象。
-</p>
-<p>随着迈阿密峰会落幕，美国正式结束其2026年G20轮值主席国任期，并将接力棒交予2027年主席国英国。但对于亚太各国政府与跨国企业而言，真正的考验才刚刚开始。更具时代分水岭意义的信号，来自峰会前夕美国政坛的意识形态宣示。12月12日，美国副总统万斯（JD Vance）在公开演说中毫不讳言地宣告：“全球主义的时代已经结束。”这一声明为特朗普政府针对亚太14个经济体挥舞的关税大棒提供了新的诠释，即：多边自由贸易体制须让位于双边实力对等的交易主义。
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F/20261217-%E4%B8%AD%E7%BE%8E%E6%96%97%E8%80%8C%E4%B8%8D%E7%A0%B4%EF%BC%8C%E4%B8%9C%E5%8D%97%E4%BA%9A%E5%88%86%E5%8C%96%E7%AA%81%E5%9B%B4"/>
-    <summary>随着二十国集团（G20）领导人峰会在美国迈阿密落下帷幕，亚太经贸博弈正逼近2027年1月的最终决断窗口。中美元首通过第四次面对面谈话确立“战略稳定”新定位，美方亦释放延长贸易休战的维稳信号。然而，东南亚国家却在华盛顿针对14个经济体挥舞的“301关税大棒”前出现剧烈分化：越南率先砸下近1400亿美元订单妥协换取降税，印尼、泰国紧随磋商，马来西亚持续观望，唯独新加坡罕见硬刚，反对单边经济胁迫破坏多边主义。</summary>
-    <category term="中国"/>
-    <category term="亚洲"/>
-    <category term="国际"/>
-    <category term="曼谷专栏"/>
-    <published>2026-12-17T12:28:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3-06-00-07-00-%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4/20261217-%E6%B3%95%E5%B9%BF2026%E5%B9%B412%E6%9C%8818%E6%97%A5%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B46%E7%82%B9%E8%87%B37%E7%82%B9</id>
@@ -1455,6 +1425,92 @@
     <published>2026-12-17T10:47:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261217-%E7%BE%8E%E9%A9%BB%E5%8F%B0%E5%AE%98%E5%91%98%E6%9B%BE%E5%9C%A8%E5%A4%96%E4%BA%A4%E7%94%B5%E6%8A%A5%E4%B8%AD%E8%AD%A6%E5%91%8A-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E7%BB%8F%E5%8F%B0%E6%B9%BE%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%B5%B0%E7%A7%81%E8%87%B3%E4%B8%AD%E5%9B%BD</id>
+    <title>美驻台官员曾在外交电报中警告：英伟达芯片经台湾大规模走私至中国</title>
+    <updated>2026-12-17T12:51:19+00:00</updated>
+    <author>
+      <name>左依</name>
+    </author>
+    <content type="html"><![CDATA[<p>美国哥伦比亚广播公司（CBS）查阅的一份外交电报显示，早在六个月前，美国国务院驻台湾官员就已发出警告，指责美国商务部未能有效监管敏感芯片出口。电报指出，过去两年，美国对英伟达高度敏感芯片出口的检查变得极为宽松，令走私者愈发肆无忌惮，形成了一个“系统性、工业规模的非法转运网络”。据悉，美国驻外外交官通常通过外交电报，向华盛顿官员通报驻在地的最新情况，并提供分析评估和政策建议。
+</p>
+<p>发表时间： 17/12/2026 - 13:51
+</p>
+<p align="center"><img alt="2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3d1bab5e-ef65-11f1-a851-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T173906Z-1813827766-RC2H0PA2KOTY-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg&q=75"/>
+</p>
+<p align="center"><em>2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。</em>
+</p>
+<p>2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。 © Nathan Howard, Reuters
+</p>
+<p>CBS称，美国国务院官员在电报中写道，有证据显示，在此前18个月里，至少价值12亿美元的走私芯片及其他硬件设备，通过“以台湾及其周边地区为基地的网络”流入中国。这一网络涉及数十家公司。美国官员怀疑，另有价值数十亿美元的技术产品也正通过这些渠道被转运至中国。此外，电报详细列举了“多家企业”，指出它们“至少在过去两年里，甚至更长时间内，一直向中国走私人工智能芯片，而且至今仍在继续，毫无顾忌”。
+</p>
+<p>电报指出：“台湾已成为一个系统性、工业规模的非法转运网络的中心，该网络涉及先进半导体及推动人工智能发展的关键技术。”
+</p>
+<p>一名了解相关会议情况的消息人士告诉CBS，2026年6月的这份电报曾在美国政府高层引发震动。电报发出数月后，黄仁勋便卷入性丑闻，导致英伟达芯片流入中国的问题受到新一轮公众关注。一名消息人士向CBS展示了这份六页电报的部分内容，所有页面均标有“SBU”，意为“敏感但非机密”。
+</p>
+<p>敏感技术出口的监管职责由美国商务部承担，该部门目前由商务部长霍华德·卢特尼克（Howard Lutnick）领导。卢特尼克预计将于周四出席参议院银行委员会听证会，就商务部为保护英伟达高度敏感芯片采取的措施接受质询。这份长达六页的电报，与卢特尼克过去一周反复强调的说法形成鲜明对比。他一直声称，在自己的领导下，美国商务部加强了对敏感人工智能芯片流向中国的打击力度。
+</p>
+<p>四名前商务部官员告诉CBS，商务部内部对这些报告未能得到高层重视感到不满。他们所指的高层包括商务部副部长杰弗里·凯斯勒（Jeffrey Kessler）和部长卢特尼克。
+</p>
+<p>此前，美国国务院有关官员整理了一份名单，列出他们认为应该被纳入美国商务部实体清单的“数十家又数十家”涉嫌走私的企业。不过，据一名知情人士向CBS透露，国务院官员预计商务部可能提出反对，因此在正式提交名单前，将企业数量缩减至仅12家。该消息人士表示：“商务部没有对这12家企业中的任何一家采取行动。”事实上，根据美国联邦政府记录，商务部曾连续超过13个月没有将任何个人或企业列入实体清单，创下2008年以来最长的空白期。直到上个月，在据报受到国会议员和白宫官员施压后，商务部才将Megaspeed列入黑名单，结束了这一长期未采取行动的局面。
+</p>
+<p>当前，美国正进一步限制中国获取AI芯片，但据路透社报道，中国企业正通过合法或非法途径，寻求获得训练和运行人工智能模型所需的算力。据两名知情人士透露，腾讯和阿里巴巴均曾研究利用美国数据中心的可能性。目前，美国数据中心仍可合法地通过远程访问方式，向中国科技企业出租尖端计算资源。不过，利用美国数据中心可能只是短期解决方案，因为美国政策制定者正推动在不久的将来堵住这一漏洞。此外，另外三名知情人士透露，随着美国开始要求向部分东南亚国家出口先进芯片必须获得许可证，企业也开辟了经由欧洲和韩国走私芯片的新路线。
+</p>
+<p>华盛顿政策研究机构技术与治国方略中心（Center for Technology and Statecraft）的一份报告预测，到2026年底，走私芯片将成为中国人工智能算力的最大来源，占比达到38%。报告指出，合法进口芯片提供的算力则将占中国人工智能算力总量的约五分之一。
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261217-%E7%BE%8E%E9%A9%BB%E5%8F%B0%E5%AE%98%E5%91%98%E6%9B%BE%E5%9C%A8%E5%A4%96%E4%BA%A4%E7%94%B5%E6%8A%A5%E4%B8%AD%E8%AD%A6%E5%91%8A-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E7%BB%8F%E5%8F%B0%E6%B9%BE%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%B5%B0%E7%A7%81%E8%87%B3%E4%B8%AD%E5%9B%BD"/>
+    <summary>美国哥伦比亚广播公司（CBS）查阅的一份外交电报显示，早在六个月前，美国国务院驻台湾官员就已发出警告，指责美国商务部未能有效监管敏感芯片出口。电报指出，过去两年，美国对英伟达高度敏感芯片出口的检查变得极为宽松，令走私者愈发肆无忌惮，形成了一个“系统性、工业规模的非法转运网络”。据悉，美国驻外外交官通常通过外交电报，向华盛顿官员通报驻在地的最新情况，并提供分析评估和政策建议。</summary>
+    <category term="芯片"/>
+    <category term="科技与文化"/>
+    <published>2026-12-17T12:51:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F/20261217-%E4%B8%AD%E7%BE%8E%E6%96%97%E8%80%8C%E4%B8%8D%E7%A0%B4%EF%BC%8C%E4%B8%9C%E5%8D%97%E4%BA%9A%E5%88%86%E5%8C%96%E7%AA%81%E5%9B%B4</id>
+    <title>曼谷专栏 - 中美斗而不破，东南亚分化突围</title>
+    <updated>2026-12-17T12:28:17+00:00</updated>
+    <author>
+      <name>曼谷特约记者 江枫</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img alt="Image carrée" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3c695e30-6ffe-11ed-adec-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%259B%25BC%25E8%25B0%25B7%25E4%25B8%2593%25E6%25A0%258F-bankok.jpg&q=75"/>
+</p>
+<p align="center"><em>Image carrée</em>
+</p>
+<p>发表时间： 17/12/2026 - 13:28
+</p>
+<p>随着二十国集团（G20）领导人峰会在美国迈阿密落下帷幕，亚太经贸博弈正逼近2027年1月的最终决断窗口。中美元首通过第四次面对面谈话确立“战略稳定”新定位，美方亦释放延长贸易休战的维稳信号。然而，东南亚国家却在华盛顿针对14个经济体挥舞的“301关税大棒”前出现剧烈分化：越南率先砸下近1400亿美元订单妥协换取降税，印尼、泰国紧随磋商，马来西亚持续观望，唯独新加坡罕见硬刚，反对单边经济胁迫破坏多边主义。
+</p>
+<p align="center"><img alt="G20峰会成员国首脑合影。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcab054dc-f899-11f1-abc5-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T181656Z-1412678499-RC2R7PA0L2M4-RTRMADP-3-G20-SUMMIT.jpg&q=75"/>
+</p>
+<p align="center"><em>G20峰会成员国首脑合影。</em>
+</p>
+<p>G20峰会成员国首脑合影。 © REUTERS - Jonathan Ernst摄影
+</p>
+<p>综合东南亚媒体报道，12月15日晚，美国总统特朗普（Donald Trump）在佛罗里达州多拉尔度假村举行私人晚宴，与出席二十国集团（G20）峰会的中国国家主席习近平会晤。这场原定90分钟、最终持续近三个小时的晚宴会晤，是两位领导人在2026年内的第四次面对面沟通。双方共同确立了“中美建设性战略稳定关系”的新定位，并赋予其“基于尊重、公平、对等”的新内涵。中方媒体称双方同意开展半导体合作，但未透露出口管制是否调整。
+</p>
+<p>受限于中美两国经济体深层次的结构性分歧，此次迈阿密会晤并未诞生一揽子全面贸易协议，但其释放出的“维稳”信号依然超出市场预期。特朗普在会谈中明确表示，愿意延长将于2027年1月10日到期的中美贸易休战协议。该协议源于2025年10月两国元首在韩国的会晤，当时双方同意暂停此前一度突破100%的惩罚性报复关税。尽管峰会结束时白宫尚未就延期发布正式书面公告，但这一口头意愿为新年伊始的双边经贸赢得了宝贵的缓冲期。
+</p>
+<p>在外界高度关注先进计算芯片走私风险及技术出口管制的背景下，中美双方在科技领域展现出务实合作的意愿出乎外界预料。金融研究机构龙洲经讯（Gavekal Dragonomics）学者亚瑟·克罗伯（Arthur R. Kroeber）在分析报告中指出，中美两国领导人都努力“在日益紧张的关系中维持稳定的形象”。尤其特朗普在中期选举后成为“跛脚总统”，不仅受制于立法，且随时面临国会掣肘与调查风险；习近平则须应对中国经济放缓以及明年中共二十一大重要人事更替和政策延续的考题。克罗伯补充表示，在去年北京加强对稀土出口的管制后，特朗普已经认识到与中国升级冲突没有任何好处。
+</p>
+<p>中美元首会晤谈及台湾问题。新华社称特朗普重申美国对台政策不变，并表示“不支持台湾领导人的思想和行为”，目前白宫尚未回应中方声明。有分析认为华盛顿此举在言论上进一步向北京靠拢，有助于增强中方在美对台140亿美元军售等议题上的博弈信心。双方亦谈及涉日问题，但未披露细节。
+</p>
+<p>如果说中美之间在迈阿密演绎的是“斗而不破、休战维稳”的戏码，那么美国对待东南亚及周边贸易伙伴的策略，则更像一场“极限施压与梯度赎买”的贸易谈判。回溯过去不到三周的时间，一条清晰而紧迫的博弈时间线在太平洋两岸迅速铺开。11月25日，美国贸易代表署（USTR）公布针对14个主要贸易伙伴制造业“结构性产能过剩”的“301条款”调查报告及拟议加征关税清单。12月中旬，特朗普政府借迈阿密G20主场外交之机，与多国密集展开双边贸易谈判。而所有谈判桌上的筹码，都指向2027年1月的关键时期—既是中美临时贸易休战协议的到期日，也是美方“301条款”最终裁定与听证会的决断窗口。
+</p>
+<p>分析人士指出，华盛顿的谈判剧本环环相扣：先在2026年11月底祭出高额“301关税”方案作为威慑底牌，再借12月迈阿密G20峰会设立“降税窗口”，迫使贸易顺差国在2027年1月最终裁定落地前，交出市场准入、大额采购订单或产业政策调整等“投名状”。面对美方的差异化税率清单，东南亚经济体迅速分裂为“重妥协的制造型国家”与“重规则的枢纽型国家”两大阵营。
+</p>
+<p>对于高度依赖对美商品出口的东南亚制造业国家而言，保住相对于竞争对手的关税差额，直接关系到跨国供应链的去留。越南率先交出了“千亿大单”。12月14日，越南领导人与特朗普在迈阿密共同见证了越美对等贸易协定联合声明的签署。为了换取美方取消对几乎所有越南出口商品的惩罚性关税，将协议税率锁定在20%区间，河内方面承诺消除美国汽车、农产品、医疗器械及能源产品的非关税壁垒。与此同时，越南企业与美方签署了总额近1400亿美元的商业采购合同，其中包括波音飞机的采购与租赁协议。紧随越南之后，印度尼西亚、泰国正与美方展开密集磋商，力争在12月底或2027年1月前达成双边协议，目标是将对美出口关税锁定在18%左右，以维持与周边国家的出口竞争力。马来西亚选择密切关注2027年1月的美方听证会动态，与东盟邻国保持政策协调；而在南亚方向，美国—印度双边贸易谈判（拟议税率17%）也已取得积极进展并接近尾声。
+</p>
+<p>与制造业国家的务实妥协形成鲜明对比，高度依赖全球自由贸易与转口金融体制的新加坡，选择了罕见的正面硬刚。尽管新加坡在美方301调查清单中仅面临10%的最低一档关税，远低于周边国家，但新加坡总理黄循财在G20峰会期间发表了措辞异常严厉的公开批评。他直指美方的单边关税措施“缺乏正当理由，非友邦所为”，并呼吁国际社会加强AI与贸易的全球治理合作，而非修筑单边壁垒。截至峰会闭幕，新加坡政府未展现出任何以双边妥协换取关税豁免的让步迹象。
+</p>
+<p>随着迈阿密峰会落幕，美国正式结束其2026年G20轮值主席国任期，并将接力棒交予2027年主席国英国。但对于亚太各国政府与跨国企业而言，真正的考验才刚刚开始。更具时代分水岭意义的信号，来自峰会前夕美国政坛的意识形态宣示。12月12日，美国副总统万斯（JD Vance）在公开演说中毫不讳言地宣告：“全球主义的时代已经结束。”这一声明为特朗普政府针对亚太14个经济体挥舞的关税大棒提供了新的诠释，即：多边自由贸易体制须让位于双边实力对等的交易主义。
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F/20261217-%E4%B8%AD%E7%BE%8E%E6%96%97%E8%80%8C%E4%B8%8D%E7%A0%B4%EF%BC%8C%E4%B8%9C%E5%8D%97%E4%BA%9A%E5%88%86%E5%8C%96%E7%AA%81%E5%9B%B4"/>
+    <summary>随着二十国集团（G20）领导人峰会在美国迈阿密落下帷幕，亚太经贸博弈正逼近2027年1月的最终决断窗口。中美元首通过第四次面对面谈话确立“战略稳定”新定位，美方亦释放延长贸易休战的维稳信号。然而，东南亚国家却在华盛顿针对14个经济体挥舞的“301关税大棒”前出现剧烈分化：越南率先砸下近1400亿美元订单妥协换取降税，印尼、泰国紧随磋商，马来西亚持续观望，唯独新加坡罕见硬刚，反对单边经济胁迫破坏多边主义。</summary>
+    <category term="中国"/>
+    <category term="亚洲"/>
+    <category term="国际"/>
+    <category term="曼谷专栏"/>
+    <published>2026-12-17T12:28:17+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261217-%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%A6%E5%86%B3%E5%85%AC%E5%BC%80%E7%88%B1%E6%B3%A2%E6%96%AF%E5%9D%A6%E6%A1%88%E6%96%87%E4%BB%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E5%9B%BD%E4%BC%9A%E5%B0%86%E7%B4%A7%E6%80%A5%E6%8A%95%E7%A5%A8%E6%8E%A8%E7%BF%BB%E6%80%BB%E7%BB%9F%E7%9A%84%E5%90%A6%E5%86%B3</id>
     <title>特朗普否决公开爱波斯坦案文件新法案 国会将紧急投票推翻总统的否决</title>
     <updated>2026-12-17T11:57:52+00:00</updated>
@@ -1560,79 +1616,6 @@
     <category term="中国"/>
     <category term="政治"/>
     <published>2026-12-17T09:54:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E8%B4%A2%E9%95%BF-h200%E6%98%AF%E7%9B%AE%E5%89%8D%E5%AF%B9%E5%8D%8E%E5%87%BA%E5%8F%A3%E8%8A%AF%E7%89%87%E4%B8%8A%E9%99%90%EF%BC%8C%E6%9C%AA%E6%9D%A5%E6%88%96%E9%80%90%E6%AD%A5%E6%94%BE%E5%AE%BD</id>
-    <title>美财长：H200是目前对华出口芯片上限，未来或逐步放宽</title>
-    <updated>2026-12-17T09:42:20+00:00</updated>
-    <author>
-      <name>左依</name>
-    </author>
-    <content type="html"><![CDATA[<p>美国财政部长贝森特周三（12月16日）表示，美国不会向中国出售性能超过英伟达H200的人工智能芯片。不过，他补充说，随着英伟达和超威半导体（AMD）推出新一代处理器，这一出口限制的技术门槛预计也将逐步提高。
-</p>
-<p>发表时间： 17/12/2026 - 10:42
-</p>
-<p align="center"><img alt="Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026." loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe03028ae-f94e-11f1-b74c-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg&q=75"/>
-</p>
-<p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em>
-</p>
-<p>美国财政部长斯科特·贝森特与美国总统唐纳德·特朗普。美国佛罗里达州，2026年12月15日 © Brian Snyder / Reuters
-</p>
-<p>贝森特在迈阿密举行的美国商业论坛上表示，美国总统特朗普“已经多次强调，中国不能获得我们最好的技术，不能得到我们的核心技术”。他指出，特朗普已将H200芯片划为一条“非常明确的红线”，而性能较低的芯片则“远远落后”。
-</p>
-<p>贝森特认为，美国可以通过向中国出售性能较低的芯片，并将所得利润重新投入更先进处理器的研发，从而维持自身的技术领先优势。
-</p>
-<p>自2022年以来，华盛顿一直试图限制中国获取先进半导体，理由是担心这些技术可能增强北京的军事能力。特朗普政府今年1月正式批准向中国出口英伟达H200芯片，但附加了多项条件，包括禁止将其用于军事用途。然而，英伟达此后表示，已停止向中国出口H200芯片，而北京方面也劝阻中国企业购买这款产品。
-</p>
-<p>贝森特还表示，台湾生产了全球97%的高价值芯片，特朗普则致力于将其中30%至50%的产能转移至美国。他补充说，在亚利桑那州建设大型芯片工厂不仅能够创造就业机会，还有助于加强美国的经济安全。台湾方面一直反对华盛顿试图将其相当大一部分半导体制造产能转移至美国的做法。今年2月，台湾首席关税谈判代表曾表示，将台湾40%的芯片产能转移至美国是“不可能的”。
-</p>
-<p>不过，全球最大芯片代工制造商、英伟达主要供应商之一的台积电（TSMC）周四证实，将投资226亿美元，在美国得克萨斯州新建一座工厂，生产先进的2纳米芯片。这笔投资是在台积电此前已承诺向亚利桑那州投资2650亿美元的基础上追加的。
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E8%B4%A2%E9%95%BF-h200%E6%98%AF%E7%9B%AE%E5%89%8D%E5%AF%B9%E5%8D%8E%E5%87%BA%E5%8F%A3%E8%8A%AF%E7%89%87%E4%B8%8A%E9%99%90%EF%BC%8C%E6%9C%AA%E6%9D%A5%E6%88%96%E9%80%90%E6%AD%A5%E6%94%BE%E5%AE%BD"/>
-    <summary>美国财政部长贝森特周三（12月16日）表示，美国不会向中国出售性能超过英伟达H200的人工智能芯片。不过，他补充说，随着英伟达和超威半导体（AMD）推出新一代处理器，这一出口限制的技术门槛预计也将逐步提高。</summary>
-    <category term="中美关系"/>
-    <category term="政治"/>
-    <published>2026-12-17T09:42:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E4%B8%80%E5%90%8D%E8%A2%AB%E6%8E%A7%E8%AE%AD%E7%BB%83%E4%B8%AD%E5%9B%BD%E9%A3%9E%E8%A1%8C%E5%91%98%E7%9A%84%E5%89%8D%E6%B5%B7%E5%86%9B%E9%99%86%E6%88%98%E9%98%9F%E5%91%98%E5%B7%B2%E4%BB%8E%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E8%A2%AB%E5%BC%95%E6%B8%A1%E5%88%B0%E7%BE%8E%E5%9B%BD</id>
-    <title>一名被控训练中国飞行员的前海军陆战队员已从澳大利亚被引渡到美国</title>
-    <updated>2026-12-17T09:14:28+00:00</updated>
-    <author>
-      <name>艾米</name>
-    </author>
-    <content type="html"><![CDATA[<p>前美国海军陆战队飞行员丹尼尔·杜根（Daniel Duggan）已被从澳大利亚引渡回美国。已入籍澳大利亚的杜根被美国指控曾非法训练中国军方飞行员。
-</p>
-<p>发表时间： 17/12/2026 - 10:13 更改时间： 17/12/2026 - 10:14
-</p>
-<p align="center"><img alt="文档照片，丹尼尔 杜根的妻子萨芙琳·达根在悉尼中央法院庭审开始前讲话。丹尼尔 杜根原定当天出庭。2024年5月24日" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3bc4ca40-efc1-11f1-8199-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2FAP25289292892923.jpg&q=75"/>
-</p>
-<p align="center"><em>文档照片，丹尼尔 杜根的妻子萨芙琳·达根在悉尼中央法院庭审开始前讲话。丹尼尔 杜根原定当天出庭。2024年5月24日</em>
-</p>
-<p>文档照片，丹尼尔 杜根的妻子萨芙琳·达根在悉尼中央法院庭审开始前讲话。丹尼尔 杜根原定当天出庭。2024年5月24日 AP - Rick Rycroft
-</p>
-<p>杜根的妻子萨弗琳·杜根（Saffrine Duggan）周四一份声明中说，他现在正在前往美国的途中，将得到一支优秀的律师团队的支持，就像他在澳大利亚时一样。这位57岁的男子于2002年从海军陆战队退役后定居澳大利亚。他获得了澳大利亚公民身份，并在一家名为“塔斯马尼亚顶级飞行员”（Top Gun Tasmania）的休闲飞行公司工作。
-</p>
-<p>杜根于2022年10月应美国政府要求在澳大利亚被捕。此前不久，他刚从中国返回澳大利亚，他于2013年移居中国。
-</p>
-<p>2017年，美国对其提起诉讼，指控杜根是与一家南非公司和一名中国招聘人员有关联的几名前军方飞行员之一，该团伙涉嫌违反美国法律。杜根被捕后，美国公开了一份起诉书。由于 中国商人苏斌 曾于2016年在美国因入侵美国国防承包商的系统而被定罪，因此发送给苏斌的电子邮件引起了调查人员的注意。美国指控他在2009年至2012年间犯下四项罪行，这些罪行与在南非训练中国飞行员有关，其中包括违反美国武器禁运和洗钱。
-</p>
-<p>杜根的律师在12月初提交了针对引渡的最后一刻上诉，并在他从监狱被押送至悉尼机场期间获得了暂缓执行令。但随后他撤回了最终上诉。萨弗琳·杜根表示，她已“在澳大利亚尝试了所有可能的途径，包括将此案提交至联邦法院，以期将丹带回家。但根据澳大利亚引渡法，澳大利亚法院无权审查证据，也无法保护杜根免遭引渡。”
-</p>
-<p>杜根的妻子补充说，她向澳大利亚总检察长提出的重新考虑其决定的上诉也失败了，但她表示“仍然抱有希望”。
-</p>
-<p>澳大利亚政府不对“与引渡相关的正在进行的行动事项”发表评论。
-</p>
-<p>法新社试图联系杜根的律师，但未能联系上。
-</p>
-<p>一名厄瓜多尔裔美国飞行员上周在厄瓜多尔被捕，此前美国提出了引渡请求。美国指控他为苏斌在中国的公司工作，为中国军队提供作战训练。
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E4%B8%80%E5%90%8D%E8%A2%AB%E6%8E%A7%E8%AE%AD%E7%BB%83%E4%B8%AD%E5%9B%BD%E9%A3%9E%E8%A1%8C%E5%91%98%E7%9A%84%E5%89%8D%E6%B5%B7%E5%86%9B%E9%99%86%E6%88%98%E9%98%9F%E5%91%98%E5%B7%B2%E4%BB%8E%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E8%A2%AB%E5%BC%95%E6%B8%A1%E5%88%B0%E7%BE%8E%E5%9B%BD"/>
-    <summary>前美国海军陆战队飞行员丹尼尔·杜根（Daniel Duggan）已被从澳大利亚引渡回美国。已入籍澳大利亚的杜根被美国指控曾非法训练中国军方飞行员。</summary>
-    <category term="美国"/>
-    <category term="澳大利亚"/>
-    <category term="美洲"/>
-    <published>2026-12-17T09:13:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E5%81%A5%E5%BA%B7%E6%97%B6%E9%97%B4/20261217-%E5%88%9A%E6%9E%9C-%E9%87%91-%E9%92%B4%E7%9F%BF%E5%8C%BA%E6%94%BE%E5%B0%84%E6%80%A7%E6%B1%A1%E6%9F%93-%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%E8%BE%90%E5%B0%84%E6%B0%B4%E5%B9%B3%E5%A0%AA%E6%AF%94%E5%88%87%E5%B0%94%E8%AF%BA%E8%B4%9D%E5%88%A9</id>
@@ -1791,6 +1774,79 @@
     <published>2026-12-16T10:31:41+00:00</published>
   </entry>
   <entry>
+    <id>https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E8%B4%A2%E9%95%BF-h200%E6%98%AF%E7%9B%AE%E5%89%8D%E5%AF%B9%E5%8D%8E%E5%87%BA%E5%8F%A3%E8%8A%AF%E7%89%87%E4%B8%8A%E9%99%90%EF%BC%8C%E6%9C%AA%E6%9D%A5%E6%88%96%E9%80%90%E6%AD%A5%E6%94%BE%E5%AE%BD</id>
+    <title>美财长：H200是目前对华出口芯片上限，未来或逐步放宽</title>
+    <updated>2026-12-17T09:42:20+00:00</updated>
+    <author>
+      <name>左依</name>
+    </author>
+    <content type="html"><![CDATA[<p>美国财政部长贝森特周三（12月16日）表示，美国不会向中国出售性能超过英伟达H200的人工智能芯片。不过，他补充说，随着英伟达和超威半导体（AMD）推出新一代处理器，这一出口限制的技术门槛预计也将逐步提高。
+</p>
+<p>发表时间： 17/12/2026 - 10:42
+</p>
+<p align="center"><img alt="Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026." loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe03028ae-f94e-11f1-b74c-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg&q=75"/>
+</p>
+<p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em>
+</p>
+<p>美国财政部长斯科特·贝森特与美国总统唐纳德·特朗普。美国佛罗里达州，2026年12月15日 © Brian Snyder / Reuters
+</p>
+<p>贝森特在迈阿密举行的美国商业论坛上表示，美国总统特朗普“已经多次强调，中国不能获得我们最好的技术，不能得到我们的核心技术”。他指出，特朗普已将H200芯片划为一条“非常明确的红线”，而性能较低的芯片则“远远落后”。
+</p>
+<p>贝森特认为，美国可以通过向中国出售性能较低的芯片，并将所得利润重新投入更先进处理器的研发，从而维持自身的技术领先优势。
+</p>
+<p>自2022年以来，华盛顿一直试图限制中国获取先进半导体，理由是担心这些技术可能增强北京的军事能力。特朗普政府今年1月正式批准向中国出口英伟达H200芯片，但附加了多项条件，包括禁止将其用于军事用途。然而，英伟达此后表示，已停止向中国出口H200芯片，而北京方面也劝阻中国企业购买这款产品。
+</p>
+<p>贝森特还表示，台湾生产了全球97%的高价值芯片，特朗普则致力于将其中30%至50%的产能转移至美国。他补充说，在亚利桑那州建设大型芯片工厂不仅能够创造就业机会，还有助于加强美国的经济安全。台湾方面一直反对华盛顿试图将其相当大一部分半导体制造产能转移至美国的做法。今年2月，台湾首席关税谈判代表曾表示，将台湾40%的芯片产能转移至美国是“不可能的”。
+</p>
+<p>不过，全球最大芯片代工制造商、英伟达主要供应商之一的台积电（TSMC）周四证实，将投资226亿美元，在美国得克萨斯州新建一座工厂，生产先进的2纳米芯片。这笔投资是在台积电此前已承诺向亚利桑那州投资2650亿美元的基础上追加的。
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E8%B4%A2%E9%95%BF-h200%E6%98%AF%E7%9B%AE%E5%89%8D%E5%AF%B9%E5%8D%8E%E5%87%BA%E5%8F%A3%E8%8A%AF%E7%89%87%E4%B8%8A%E9%99%90%EF%BC%8C%E6%9C%AA%E6%9D%A5%E6%88%96%E9%80%90%E6%AD%A5%E6%94%BE%E5%AE%BD"/>
+    <summary>美国财政部长贝森特周三（12月16日）表示，美国不会向中国出售性能超过英伟达H200的人工智能芯片。不过，他补充说，随着英伟达和超威半导体（AMD）推出新一代处理器，这一出口限制的技术门槛预计也将逐步提高。</summary>
+    <category term="中美关系"/>
+    <category term="政治"/>
+    <published>2026-12-17T09:42:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E4%B8%80%E5%90%8D%E8%A2%AB%E6%8E%A7%E8%AE%AD%E7%BB%83%E4%B8%AD%E5%9B%BD%E9%A3%9E%E8%A1%8C%E5%91%98%E7%9A%84%E5%89%8D%E6%B5%B7%E5%86%9B%E9%99%86%E6%88%98%E9%98%9F%E5%91%98%E5%B7%B2%E4%BB%8E%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E8%A2%AB%E5%BC%95%E6%B8%A1%E5%88%B0%E7%BE%8E%E5%9B%BD</id>
+    <title>一名被控训练中国飞行员的前海军陆战队员已从澳大利亚被引渡到美国</title>
+    <updated>2026-12-17T09:14:28+00:00</updated>
+    <author>
+      <name>艾米</name>
+    </author>
+    <content type="html"><![CDATA[<p>前美国海军陆战队飞行员丹尼尔·杜根（Daniel Duggan）已被从澳大利亚引渡回美国。已入籍澳大利亚的杜根被美国指控曾非法训练中国军方飞行员。
+</p>
+<p>发表时间： 17/12/2026 - 10:13 更改时间： 17/12/2026 - 10:14
+</p>
+<p align="center"><img alt="文档照片，丹尼尔 杜根的妻子萨芙琳·达根在悉尼中央法院庭审开始前讲话。丹尼尔 杜根原定当天出庭。2024年5月24日" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3bc4ca40-efc1-11f1-8199-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2FAP25289292892923.jpg&q=75"/>
+</p>
+<p align="center"><em>文档照片，丹尼尔 杜根的妻子萨芙琳·达根在悉尼中央法院庭审开始前讲话。丹尼尔 杜根原定当天出庭。2024年5月24日</em>
+</p>
+<p>文档照片，丹尼尔 杜根的妻子萨芙琳·达根在悉尼中央法院庭审开始前讲话。丹尼尔 杜根原定当天出庭。2024年5月24日 AP - Rick Rycroft
+</p>
+<p>杜根的妻子萨弗琳·杜根（Saffrine Duggan）周四一份声明中说，他现在正在前往美国的途中，将得到一支优秀的律师团队的支持，就像他在澳大利亚时一样。这位57岁的男子于2002年从海军陆战队退役后定居澳大利亚。他获得了澳大利亚公民身份，并在一家名为“塔斯马尼亚顶级飞行员”（Top Gun Tasmania）的休闲飞行公司工作。
+</p>
+<p>杜根于2022年10月应美国政府要求在澳大利亚被捕。此前不久，他刚从中国返回澳大利亚，他于2013年移居中国。
+</p>
+<p>2017年，美国对其提起诉讼，指控杜根是与一家南非公司和一名中国招聘人员有关联的几名前军方飞行员之一，该团伙涉嫌违反美国法律。杜根被捕后，美国公开了一份起诉书。由于 中国商人苏斌 曾于2016年在美国因入侵美国国防承包商的系统而被定罪，因此发送给苏斌的电子邮件引起了调查人员的注意。美国指控他在2009年至2012年间犯下四项罪行，这些罪行与在南非训练中国飞行员有关，其中包括违反美国武器禁运和洗钱。
+</p>
+<p>杜根的律师在12月初提交了针对引渡的最后一刻上诉，并在他从监狱被押送至悉尼机场期间获得了暂缓执行令。但随后他撤回了最终上诉。萨弗琳·杜根表示，她已“在澳大利亚尝试了所有可能的途径，包括将此案提交至联邦法院，以期将丹带回家。但根据澳大利亚引渡法，澳大利亚法院无权审查证据，也无法保护杜根免遭引渡。”
+</p>
+<p>杜根的妻子补充说，她向澳大利亚总检察长提出的重新考虑其决定的上诉也失败了，但她表示“仍然抱有希望”。
+</p>
+<p>澳大利亚政府不对“与引渡相关的正在进行的行动事项”发表评论。
+</p>
+<p>法新社试图联系杜根的律师，但未能联系上。
+</p>
+<p>一名厄瓜多尔裔美国飞行员上周在厄瓜多尔被捕，此前美国提出了引渡请求。美国指控他为苏斌在中国的公司工作，为中国军队提供作战训练。
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E4%B8%80%E5%90%8D%E8%A2%AB%E6%8E%A7%E8%AE%AD%E7%BB%83%E4%B8%AD%E5%9B%BD%E9%A3%9E%E8%A1%8C%E5%91%98%E7%9A%84%E5%89%8D%E6%B5%B7%E5%86%9B%E9%99%86%E6%88%98%E9%98%9F%E5%91%98%E5%B7%B2%E4%BB%8E%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E8%A2%AB%E5%BC%95%E6%B8%A1%E5%88%B0%E7%BE%8E%E5%9B%BD"/>
+    <summary>前美国海军陆战队飞行员丹尼尔·杜根（Daniel Duggan）已被从澳大利亚引渡回美国。已入籍澳大利亚的杜根被美国指控曾非法训练中国军方飞行员。</summary>
+    <category term="美国"/>
+    <category term="澳大利亚"/>
+    <category term="美洲"/>
+    <published>2026-12-17T09:13:44+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E9%A9%AC%E9%87%8C-18%E5%90%8D%E5%9C%A8%E7%9F%BF%E5%8C%BA%E9%81%AD%E7%BB%91%E6%9E%B6%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E8%8E%B7%E5%86%9B%E6%96%B9%E8%A7%A3%E6%95%91</id>
     <title>马里：18名在矿区遭绑架的中国公民获军方解救</title>
     <updated>2026-12-17T09:18:18+00:00</updated>
@@ -1830,7 +1886,7 @@
 </p>
 <p>发表时间： 17/12/2026 - 10:12
 </p>
-<p align="center"><img alt="2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fff919666-d9cc-11f1-8e47-1beafce15fea%2Fw%3A1024%2Fp%3A16x9%2F000-D6CN9XU.jpg&q=75"/>
+<p align="center"><img alt="2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/ff919666-d9cc-11f1-8e47-1beafce15fea/w:1024/p:16x9/000-D6CN9XU.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。</em>
 </p>
@@ -1863,7 +1919,7 @@
 </p>
 <p>发表时间： 17/12/2026 - 10:01
 </p>
-<p align="center"><img alt="2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2b041cdc-c3b7-11f1-bcd6-f50f6d982dc3%2Fw%3A1024%2Fp%3A16x9%2F2026-10-08T140522Z-2001343059-RC2TYNABQEWJ-RTRMADP-3-TAIWAN-POLITICS.jpg&q=75"/>
+<p align="center"><img alt="2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/2b041cdc-c3b7-11f1-bcd6-f50f6d982dc3/w:1024/p:16x9/2026-10-08T140522Z-2001343059-RC2TYNABQEWJ-RTRMADP-3-TAIWAN-POLITICS.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。</em>
 </p>
@@ -1892,7 +1948,7 @@
 </p>
 <p>发表时间： 17/12/2026 - 09:50
 </p>
-<p align="center"><img alt="习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c83c5c0-f9f6-11f1-87db-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F17-12-%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3%25E4%25B8%258E%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE%25E5%25B9%25B4%25E5%2586%2585%25E7%259A%2584%25E7%25AC%25AC%25E5%259B%259B%25E6%25AC%25A1%25E4%25BC%259A%25E6%2599%25A4-%25E6%259C%25AA%25E8%2583%25BD%25E4%25B8%25BA%25E4%25B8%25A4%25E5%259B%25BD%25E7%2583%25AD%25E7%2582%25B9%25E9%2597%25AE%25E9%25A2%2598%25E5%25B8%25A6%25E6%259D%25A5%25E7%25AA%2581%25E7%258E%25BB-%25E8%25B7%25AF%25E9%2580%258F%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75"/>
+<p align="center"><img alt="习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/6c83c5c0-f9f6-11f1-87db-93f4f5b28d02/w:1024/p:16x9/17-12-%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B4%E5%86%85%E7%9A%84%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%BC%9A%E6%99%A4-%E6%9C%AA%E8%83%BD%E4%B8%BA%E4%B8%A4%E5%9B%BD%E7%83%AD%E7%82%B9%E9%97%AE%E9%A2%98%E5%B8%A6%E6%9D%A5%E7%AA%81%E7%8E%BB-%E8%B7%AF%E9%80%8F%E7%A4%BE%E5%9B%BE%E7%89%87.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。</em>
 </p>
@@ -1900,7 +1956,7 @@
 </p>
 <p>美方直至今(17日)天中午仍未就特朗普与习近平今次以晚宴方式进行的年内第四次会晤发表公告，但从双方的媒体报道中，均未见提及将於下月10日到期的贸易休战协议可获延长，人工智能(AI)管制亦未有共识，「习特四会」成果显然不彰。
 </p>
-<p align="center"><img alt="美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcd0d0b90-f9f6-11f1-95ab-dda51d11c6f2%2Fw%3A1024%2F17-12-%25E7%25BE%258E%25E5%259B%25BD%25E6%2580%25BB%25E7%25BB%259F%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE-%25E5%258F%25B3-%25E5%259C%25A8%25E5%25B3%25B0%25E4%25BC%259A%25E6%259C%259F%25E9%2597%25B4%25E4%25B8%258E%25E4%25B8%25AD%25E5%259B%25BD%25E5%259B%25BD%25E5%25AE%25B6%25E4%25B8%25BB%25E5%25B8%25AD%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3-%25E5%25B7%25A6-%25E7%2583%25AD%25E6%2583%2585%25E6%258F%25A1%25E6%2589%258B-%25E4%25BD%2586%25E5%25A4%2596%25E7%2595%258C%25E7%259C%258B%25E6%259D%25A5%25E4%25BC%25BC-%25E6%258B%2597%25E6%2589%258B%25E7%2593%259C-%25E8%25B0%2581%25E8%2583%259C%25E8%25B0%2581%25E8%25B4%259F-%25E8%25A8%2580%25E4%25BA%25BA%25E4%25BA%25BA%25E6%25AE%258A-%25E6%25B3%2595%25E6%2596%25B0%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75"/>
+<p align="center"><img alt="美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/cd0d0b90-f9f6-11f1-95ab-dda51d11c6f2/w:1024/17-12-%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%B3-%E5%9C%A8%E5%B3%B0%E4%BC%9A%E6%9C%9F%E9%97%B4%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3-%E5%B7%A6-%E7%83%AD%E6%83%85%E6%8F%A1%E6%89%8B-%E4%BD%86%E5%A4%96%E7%95%8C%E7%9C%8B%E6%9D%A5%E4%BC%BC-%E6%8B%97%E6%89%8B%E7%93%9C-%E8%B0%81%E8%83%9C%E8%B0%81%E8%B4%9F-%E8%A8%80%E4%BA%BA%E4%BA%BA%E6%AE%8A-%E6%B3%95%E6%96%B0%E7%A4%BE%E5%9B%BE%E7%89%87.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。</em>
 </p>
@@ -1945,7 +2001,7 @@
 </p>
 <p>发表时间： 17/12/2026 - 09:44
 </p>
-<p align="center"><img alt="2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F096ebc88-d908-11f1-b977-bf1914cabd52%2Fw%3A1024%2Fp%3A16x9%2F2026-10-07T065755Z-1267947544-RC24YNAI4CPV-RTRMADP-3-JAPAN-POLITICS.jpg&q=75"/>
+<p align="center"><img alt="2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/096ebc88-d908-11f1-b977-bf1914cabd52/w:1024/p:16x9/2026-10-07T065755Z-1267947544-RC24YNAI4CPV-RTRMADP-3-JAPAN-POLITICS.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。</em>
 </p>
@@ -1980,7 +2036,7 @@
 </p>
 <p>发表时间： 17/12/2026 - 09:38
 </p>
-<p align="center"><img alt="加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff466ac9e-dcf2-11f1-9847-3f371022a770%2Fw%3A1024%2Fp%3A16x9%2F2026-10-22T202508Z-885774082-RC2K8OAXMNB0-RTRMADP-3-CYBERSECURITY-PHP.jpg&q=75"/>
+<p align="center"><img alt="加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/f466ac9e-dcf2-11f1-9847-3f371022a770/w:1024/p:16x9/2026-10-22T202508Z-885774082-RC2K8OAXMNB0-RTRMADP-3-CYBERSECURITY-PHP.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金</em>
 </p>
@@ -2007,103 +2063,6 @@
     <category term="俄罗斯"/>
     <category term="国际"/>
     <published>2026-12-17T08:38:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E5%88%9A%E6%9E%9C-%E9%87%91-%E9%92%B4%E7%9F%BF%E5%8C%BA%E8%BE%90%E5%B0%84%E8%B6%85%E6%A0%87%EF%BC%8C%E6%95%B0%E7%99%BE%E5%90%8D%E5%B1%85%E6%B0%91%E9%95%BF%E6%9C%9F%E6%9A%B4%E9%9C%B2%E4%BA%8E%E9%A3%8E%E9%99%A9%E4%B9%8B%E4%B8%AD%E5%8D%B4%E4%B8%8D%E7%9F%A5%E6%83%85</id>
-    <title>刚果（金）钴矿区辐射超标，数百名居民长期暴露于风险之中却不知情</title>
-    <updated>2026-12-17T09:02:33+00:00</updated>
-    <content type="html"><![CDATA[<p>在刚果民主共和国（刚果金），生活在上加丹加省和卢阿拉巴省钴矿附近的数百名居民正暴露于放射性辐射之中，部分地区的辐射水平远远超过公众允许接触的限值，而当地居民却对其中的危险毫不知情。RFI和调查新闻机构Lighthouse Reports获取了多份由专业辐射防护咨询机构出具的机密文件，证实了这一事实，即数百名居民暴露于超标辐射之中。这些报告由独立咨询机构加丹加矿业专业公司（KMP）编制。该机构未回应记者的询问。 报告此前已提交给相关矿业企业，以及负责刚果民主共和国核安全监管的国家电离辐射防护委员会，但一直未对外公开。
-</p>
-<p>发表时间： 17/12/2026 - 09:13 更改时间： 17/12/2026 - 10:02
-</p>
-<p align="center"><img alt="刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F922cdfae-f961-11f1-b7f6-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FCopy-of-Luishia03.jpg&q=75"/>
-</p>
-<p align="center"><em>刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。</em>
-</p>
-<p>刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。 © Lighthouse Report
-</p>
-<p>在距离卢本巴希西北约90公里的路易沙（Luisha），一些民宅紧邻路易沙矿业公司（COMILU）的矿区。这里开采铜和钴，矿区设施旁是一排排用土砖建造的小房屋。在这些低矮的长方形建筑之间，随处可见巨大的岩石露出地面。住在一堆岩石旁边的西尔万（Sylvain）解释说，这些都是采矿活动留下的废料。这些来自刚果铜矿带的岩石，是全球高度依赖的一种矿产资源——钴——开采过程中产生的废料。然而，岩石中还含有具有放射性的铀。研究人员和矿业经营者早已了解这一现象，但生活在矿区附近的居民却知之甚少。
-</p>
-<p>法国国际广播电台、Lighthouse Reports、《世界报》、新加坡媒体端传媒（Initium Media）以及美国媒体Semafor获取了多份矿业公司委托编制的报告。这些报告是矿业企业依法开展环境影响评估的一部分。报告由独立咨询机构加丹加矿业专业公司（Katanga Mining Professionals，简称KMP）编制，并已提交给相关矿业企业及负责刚果（金）核安全监管的国家电离辐射防护委员会。此前，这些报告一直未对外公开。
-</p>
-<p>钴被广泛用于制造手机、电脑、电子烟和电动汽车。全球很大一部分钴产自刚果（金），仅卢阿拉巴省和上加丹加省就集中了全球近四分之三的钴产量。在某些矿床中，铀与钴伴生。
-</p>
-<p>美国威斯康星大学麦迪逊分校研究员瑞安·曼祖克（Ryan Manzuk）解释说：“在钴的加工过程中，铀不像铁或铝等其他杂质那样被去除。它的化学行为与钴相似，因此浓度也会随之升高。”他补充说，在采矿废料中，铀很容易溶解并进入河流等水体。事实上，矿区居民周围存在铀污染的情况已有研究记录。
-</p>
-<p>2018年，发表在《自然·可持续发展》（Nature Sustainability）期刊上的一项研究发现，在科卢韦齐的卡苏洛（Kasulo）地区，地表灰尘中的铀浓度是对照地区的13倍。当地受污染影响儿童尿液中的铀浓度，也达到对照社区儿童的两倍。研究作者指出，铀暴露对当地居民健康的影响仍缺乏充分研究，因此呼吁开展专门的流行病学调查。
-</p>
-<p>根据国际原子能机构（IAEA）的标准及刚果（金）法律，公众每年允许承受的辐射剂量上限为1毫希沃特。
-</p>
-<p>RFI和Lighthouse Reports分析了KMP的测量数据，并针对原有计算方法低估某些指标的问题进行了修正，最终得出了穆伦布（Mulumbu）、顺古（Shungu）和卢科托拉（Lukotola）三个村庄居民辐射暴露超标的结论。
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E5%88%9A%E6%9E%9C-%E9%87%91-%E9%92%B4%E7%9F%BF%E5%8C%BA%E8%BE%90%E5%B0%84%E8%B6%85%E6%A0%87%EF%BC%8C%E6%95%B0%E7%99%BE%E5%90%8D%E5%B1%85%E6%B0%91%E9%95%BF%E6%9C%9F%E6%9A%B4%E9%9C%B2%E4%BA%8E%E9%A3%8E%E9%99%A9%E4%B9%8B%E4%B8%AD%E5%8D%B4%E4%B8%8D%E7%9F%A5%E6%83%85"/>
-    <summary>在刚果民主共和国（刚果金），生活在上加丹加省和卢阿拉巴省钴矿附近的数百名居民正暴露于放射性辐射之中，部分地区的辐射水平远远超过公众允许接触的限值，而当地居民却对其中的危险毫不知情。RFI和调查新闻机构Lighthouse……</summary>
-    <category term="刚果（金）"/>
-    <category term="政治"/>
-    <published>2026-12-17T08:13:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E5%B9%B4%E5%86%85%E5%9B%9B%E6%AC%A1%E4%B9%A0%E7%89%B9%E4%BC%9A-%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%80%E8%8E%B7%E6%97%A0%E5%87%A0</id>
-    <title>年内四次习特会 特朗普所获无几 ？</title>
-    <updated>2026-12-16T22:43:46+00:00</updated>
-    <author>
-      <name>安德烈</name>
-    </author>
-    <content type="html"><![CDATA[<p>G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国家主席习近平坐在自己身边，显得非常亲密。最后，特朗普单独宴请习近平，用陪同习近平的中国外长王毅的话说：这是峰会期间“唯一一场双边晚宴”，“唯一” !
-</p>
-<p>发表时间： 16/12/2026 - 23:39 更改时间： 16/12/2026 - 23:43
-</p>
-<p align="center"><img alt="2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F95d09ca0-f9a1-11f1-84b9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg&q=75"/>
-</p>
-<p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em>
-</p>
-<p>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。 REUTERS - Jonathan Ernst
-</p>
-<p>今年习特会四次，多年来少见的高潮，你来我往，一次似比一次隆重豪奢，两位极少到机场迎接外国领袖的领导人都为对方完成了亲自接机的“首秀”。
-</p>
-<p>唯一一场双边晚宴结束后，美方尚未发表任何声明，中方很快发出通稿称，特习会达成两点重要协议：1，在芯片领域展开合作；2，美方对台政策不变，不支持台湾地区领导人的想法和举动。
-</p>
-<p>奇怪的是，1月10日到期的“中美贸易休战”是否延期却只字不提，好像特朗普重返白宫推出的最重大举措已经悄然收兵。两人会谈的重点向中方大幅度倾斜：芯片和台湾。
-</p>
-<p>美国对尖端芯片出口管制是最让北京头疼的问题，美国国会正在准备通过更严厉的法案予以限制，所谓美中“在芯片领域合作”究竟意味着什么？在民主党主掌参众两院，且两党在对华强硬立场上趋于一致的背景下，即使特朗普想合作又何以能做得到？
-</p>
-<p>台湾问题毫无疑问是习近平的“核心关切”，但与其说北京是为了影响台湾一年后的总统大选，更像是继续稳住特朗普，让那笔已经拖了近一年的140亿美元对台巨额军售继续往下拖。
-</p>
-<p>如果从去年10月美中釜山峰会达成贸易暂时休战协议来看美中两国的得失，埋伏在关税，人工智能与战略矿产周围的定时炸弹，远远没有得到解除。
-</p>
-<p>路透社采访的分析师认为，整体而言，这种不确定性的代价对美国和全球经济比对中国更为沉重，特朗普虽然与习近平举行了四次会谈，除了大肆赞扬中国领导人，却拿不出什么可以展示的成果。
-</p>
-<p>会议委员会（TheConference Board）亚太地区首席经济学家马克斯·曾莱因（Max Zenglein）表示：“如果这算是一场‘博弈’，那么中国已在所有战线上获胜，”“而在美国本土举行的G20峰会，却是特朗普最新的一次挫败”。
-</p>
-<p>美国关税未能刹住中国出口列车继续狂奔，中方出口盈余在最近11个月飞升至11600亿美元；至于人工智能，尽管美方禁令越来越严厉，中国企业继续不择手段购买美国最尖端的芯片。
-</p>
-<p>一些分析认为，特习会甚至都没有宣布即将于1月10日到期的中美贸易战是否继续休战。这并不意味着重新开战，更可能是得过且过，不断地以短期休战避免大战爆发。
-</p>
-<p>中方公布的特习会两点共识，把芯片与台湾等量齐观，一方面显示北京对尖端芯片的急需，一方面也以暗示的方式向华盛顿打招呼：北京不会在两点上轻易罢休。
-</p>
-<p>特朗普很难做到既取悦于习近平，又满足华盛顿对尖端技术产品实施更严格管控的决心，同时还能确保获得中国稀土资源的供应。
-</p>
-<p>自从特朗普去年5月发动贸易战以来，北京利用其对制造众多电子产品必不可少的稀土的全球性垄断，对华盛顿进行针锋相对的反击。
-</p>
-<p>经济学人智库（EIU）高级分析师李子谦（Chim Lee）认为，中国对全球关键矿产及稀土供应的掌控局面在未来五年至十年预计不会得到实质性变化。
-</p>
-<p>全球众多市场对中国此类产品的依赖已到如此程度，即使特朗普再像2025年那样对华课之以200%的关税，也很难让北京屈服。
-</p>
-<p>战略与国际研究中心（CSIS）的中国经济专家斯科特·肯尼迪认为，特朗普所推崇的“个人外交”，即优先发展领导人之间的关系，已将中美关系重新定义为符合北京方面条件的模式。
-</p>
-<p>结果，特朗普让北京作出的让步有限，却放弃对华施压要求其改变经济模式，同时为了避免触怒习近平，冻结价值140亿美元的对台军售协议，与台湾保持距离，肯尼迪认为“这是一种典型的‘中式’大妥协。”
-</p>
-<p>一些专家预计，所谓“中美建设性战略稳定关系”在2026年或许得以巩固，但这种局面在2027年可能无法维持太久。
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E5%B9%B4%E5%86%85%E5%9B%9B%E6%AC%A1%E4%B9%A0%E7%89%B9%E4%BC%9A-%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%80%E8%8E%B7%E6%97%A0%E5%87%A0"/>
-    <summary>G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国家主席习近平坐在自己身边，显得非常亲密。最后，特朗普单独宴请习近平，用陪同习近平的中国外长王毅的话说：这是峰会期间“唯一一场双边晚宴”，“唯一”……</summary>
-    <category term="中国"/>
-    <category term="美国"/>
-    <category term="习近平"/>
-    <category term="特朗普"/>
-    <category term="贸易保护"/>
-    <category term="G20"/>
-    <published>2026-12-16T22:39:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261214-%E6%AC%A7%E7%9B%9F%E8%B4%B8%E6%98%93%E5%A7%94%E5%91%98%E6%8C%87%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8F%90-%E8%B4%B8%E6%98%93%E4%B8%8D%E5%B9%B3%E8%A1%A1-%E6%98%AF%E9%87%8D%E8%A6%81%E6%94%BF%E6%B2%BB%E4%BF%A1%E5%8F%B7</id>
@@ -2217,6 +2176,69 @@
     <published>2026-12-09T14:34:24+00:00</published>
   </entry>
   <entry>
+    <id>https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E5%B9%B4%E5%86%85%E5%9B%9B%E6%AC%A1%E4%B9%A0%E7%89%B9%E4%BC%9A-%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%80%E8%8E%B7%E6%97%A0%E5%87%A0</id>
+    <title>年内四次习特会 特朗普所获无几 ？</title>
+    <updated>2026-12-16T22:43:46+00:00</updated>
+    <author>
+      <name>安德烈</name>
+    </author>
+    <content type="html"><![CDATA[<p>G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国家主席习近平坐在自己身边，显得非常亲密。最后，特朗普单独宴请习近平，用陪同习近平的中国外长王毅的话说：这是峰会期间“唯一一场双边晚宴”，“唯一” !
+</p>
+<p>发表时间： 16/12/2026 - 23:39 更改时间： 16/12/2026 - 23:43
+</p>
+<p align="center"><img alt="2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F95d09ca0-f9a1-11f1-84b9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg&q=75"/>
+</p>
+<p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em>
+</p>
+<p>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。 REUTERS - Jonathan Ernst
+</p>
+<p>今年习特会四次，多年来少见的高潮，你来我往，一次似比一次隆重豪奢，两位极少到机场迎接外国领袖的领导人都为对方完成了亲自接机的“首秀”。
+</p>
+<p>唯一一场双边晚宴结束后，美方尚未发表任何声明，中方很快发出通稿称，特习会达成两点重要协议：1，在芯片领域展开合作；2，美方对台政策不变，不支持台湾地区领导人的想法和举动。
+</p>
+<p>奇怪的是，1月10日到期的“中美贸易休战”是否延期却只字不提，好像特朗普重返白宫推出的最重大举措已经悄然收兵。两人会谈的重点向中方大幅度倾斜：芯片和台湾。
+</p>
+<p>美国对尖端芯片出口管制是最让北京头疼的问题，美国国会正在准备通过更严厉的法案予以限制，所谓美中“在芯片领域合作”究竟意味着什么？在民主党主掌参众两院，且两党在对华强硬立场上趋于一致的背景下，即使特朗普想合作又何以能做得到？
+</p>
+<p>台湾问题毫无疑问是习近平的“核心关切”，但与其说北京是为了影响台湾一年后的总统大选，更像是继续稳住特朗普，让那笔已经拖了近一年的140亿美元对台巨额军售继续往下拖。
+</p>
+<p>如果从去年10月美中釜山峰会达成贸易暂时休战协议来看美中两国的得失，埋伏在关税，人工智能与战略矿产周围的定时炸弹，远远没有得到解除。
+</p>
+<p>路透社采访的分析师认为，整体而言，这种不确定性的代价对美国和全球经济比对中国更为沉重，特朗普虽然与习近平举行了四次会谈，除了大肆赞扬中国领导人，却拿不出什么可以展示的成果。
+</p>
+<p>会议委员会（TheConference Board）亚太地区首席经济学家马克斯·曾莱因（Max Zenglein）表示：“如果这算是一场‘博弈’，那么中国已在所有战线上获胜，”“而在美国本土举行的G20峰会，却是特朗普最新的一次挫败”。
+</p>
+<p>美国关税未能刹住中国出口列车继续狂奔，中方出口盈余在最近11个月飞升至11600亿美元；至于人工智能，尽管美方禁令越来越严厉，中国企业继续不择手段购买美国最尖端的芯片。
+</p>
+<p>一些分析认为，特习会甚至都没有宣布即将于1月10日到期的中美贸易战是否继续休战。这并不意味着重新开战，更可能是得过且过，不断地以短期休战避免大战爆发。
+</p>
+<p>中方公布的特习会两点共识，把芯片与台湾等量齐观，一方面显示北京对尖端芯片的急需，一方面也以暗示的方式向华盛顿打招呼：北京不会在两点上轻易罢休。
+</p>
+<p>特朗普很难做到既取悦于习近平，又满足华盛顿对尖端技术产品实施更严格管控的决心，同时还能确保获得中国稀土资源的供应。
+</p>
+<p>自从特朗普去年5月发动贸易战以来，北京利用其对制造众多电子产品必不可少的稀土的全球性垄断，对华盛顿进行针锋相对的反击。
+</p>
+<p>经济学人智库（EIU）高级分析师李子谦（Chim Lee）认为，中国对全球关键矿产及稀土供应的掌控局面在未来五年至十年预计不会得到实质性变化。
+</p>
+<p>全球众多市场对中国此类产品的依赖已到如此程度，即使特朗普再像2025年那样对华课之以200%的关税，也很难让北京屈服。
+</p>
+<p>战略与国际研究中心（CSIS）的中国经济专家斯科特·肯尼迪认为，特朗普所推崇的“个人外交”，即优先发展领导人之间的关系，已将中美关系重新定义为符合北京方面条件的模式。
+</p>
+<p>结果，特朗普让北京作出的让步有限，却放弃对华施压要求其改变经济模式，同时为了避免触怒习近平，冻结价值140亿美元的对台军售协议，与台湾保持距离，肯尼迪认为“这是一种典型的‘中式’大妥协。”
+</p>
+<p>一些专家预计，所谓“中美建设性战略稳定关系”在2026年或许得以巩固，但这种局面在2027年可能无法维持太久。
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E5%B9%B4%E5%86%85%E5%9B%9B%E6%AC%A1%E4%B9%A0%E7%89%B9%E4%BC%9A-%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%80%E8%8E%B7%E6%97%A0%E5%87%A0"/>
+    <summary>G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国家主席习近平坐在自己身边，显得非常亲密。最后，特朗普单独宴请习近平，用陪同习近平的中国外长王毅的话说：这是峰会期间“唯一一场双边晚宴”，“唯一”……</summary>
+    <category term="中国"/>
+    <category term="美国"/>
+    <category term="习近平"/>
+    <category term="特朗普"/>
+    <category term="贸易保护"/>
+    <category term="G20"/>
+    <published>2026-12-16T22:39:58+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E4%B8%AD%E5%9B%BD%E5%89%AF%E5%A4%96%E9%95%BF%E5%8D%8E%E6%98%A5%E8%8E%B9%E5%86%8D%E5%87%BA%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E5%8F%91%E8%A8%80%E4%BA%BA</id>
     <title>中国副外长华春莹再出任外交部发言人</title>
     <updated>2026-12-16T21:40:21+00:00</updated>
@@ -2229,7 +2251,7 @@
 </p>
 <p>以便在搜索结果中优先显示 RFI 的内容。
 </p>
-<p align="center"><img alt="Chine" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0af85c4c-f999-11f1-bc29-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F171678525665594.jpg&q=75"/>
+<p align="center"><img alt="Chine" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/0af85c4c-f999-11f1-bc29-c96e65c7c051/w:1024/p:16x9/171678525665594.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>Chine</em>
 </p>
@@ -2259,7 +2281,7 @@
 </p>
 <p>发表时间： 16/12/2026 - 22:38 更改时间： 16/12/2026 - 22:53
 </p>
-<p align="center"><img alt="2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb668706a-f955-11f1-96f3-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26350478578191.jpg&q=75"/>
+<p align="center"><img alt="2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。" loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/b668706a-f955-11f1-96f3-93f4f5b28d02/w:1024/p:16x9/AP26350478578191.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。</em>
 </p>
@@ -2304,7 +2326,7 @@
 </p>
 <p>大家好，美国总统特朗普昨天（12月15日）在迈阿密举行记者会，为他主持的这场有35个国家参加的G20峰会画上句号，成为今天（12月16日）法国主流日报的头版和国际版的焦点，据《费加罗报》表示，在自己的主场上面对欧洲和中国，特朗普比以往任何时候都更加孤立。
 </p>
-<p align="center"><img alt="Le président américain Donald Trump tient une conférence de presse aux côtés du secrétaire d'État américain Marco Rubio, lors du sommet du G20 au Trump National Doral Miami, à Doral, en Floride, aux États-Unis, le 15 décembre 2026." loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99fe590a-f8d6-11f1-a375-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T222506Z-522690024-RC2F8PA9AXJL-RTRMADP-3-G20-SUMMIT.jpg&q=75"/>
+<p align="center"><img alt="Le président américain Donald Trump tient une conférence de presse aux côtés du secrétaire d'État américain Marco Rubio, lors du sommet du G20 au Trump National Doral Miami, à Doral, en Floride, aux États-Unis, le 15 décembre 2026." loading="lazy" src="https://i3.wp.com/s.rfi.fr/media/display/99fe590a-f8d6-11f1-a375-93f4f5b28d02/w:1024/p:16x9/2026-12-15T222506Z-522690024-RC2F8PA9AXJL-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>Le président américain Donald Trump tient une conférence de presse aux côtés du secrétaire d'État américain Marco Rubio, lors du sommet du G20 au Trump National Doral Miami, à Doral, en Floride, aux États-Unis, le 15 décembre 2026.</em>
 </p>
@@ -2353,38 +2375,5 @@
     <category term="中国"/>
     <category term="法国报纸摘要"/>
     <published>2026-12-16T10:55:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E5%A7%86%E5%B7%B4%E4%BD%A9%E8%A8%80%E8%AE%BA%E5%BC%95%E5%8F%91%E4%BA%89%E8%AE%AE%E5%90%8E-%E7%9A%87%E9%A9%AC%E4%BF%B1%E4%B9%90%E9%83%A8%E4%BB%A3%E8%A1%A8%E8%AE%BF%E9%A6%99%E6%B8%AF%E8%BF%9B%E4%B8%80%E6%AD%A5%E5%B9%B3%E6%81%AF%E4%BA%8B%E6%80%81</id>
-    <title>姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态</title>
-    <updated>2026-12-16T09:53:01+00:00</updated>
-    <author>
-      <name>罗拉</name>
-    </author>
-    <content type="html"><![CDATA[<p>在足球明星姆巴佩发表有关毛泽东的言论引发争议近两个月后，皇家马德里俱乐部正继续平息事态并缓和与中国的关系。据西班牙《马卡报》报道12月15日皇马俱乐部代表前往香港与中国政商界领袖会晤。
-</p>
-<p>发表时间： 16/12/2026 - 10:53
-</p>
-<p align="center"><img alt="姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0aa56e00-d22b-11f1-9202-a7bbbeea0b20%2Fw%3A1024%2Fp%3A16x9%2FCHINE-FOOTBALL-MBAPPE-KYLIAN.jpg&q=75"/>
-</p>
-<p align="center"><em>姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态</em>
-</p>
-<p>姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态 AP Photo/
-</p>
-<p>皇马俱乐部已派出代表前往香港，与中国企业代表及政府相关部门官员举行了多场会晤，除商务洽谈外，会谈还重点讨论了姆巴佩言论引发的争议，旨在当面解释并彻底平息今年10月这场“姆巴佩风波”。
-</p>
-<p>此前在为真人秀节目《桥》录制的一段视频中，这位法国前锋姆巴佩就一个将他比作中国前领导人毛泽东的梗图开玩笑，并称毛泽东为“中国独裁者”，这段视频在中国引发了轩然大波，并迅速蔓延到体育界之外，包括东鹏集团、蒙牛等多家中国企业宣布终止与姆巴佩的商业合作关系。
-</p>
-<p>中国市场占皇马海外商品销售收入的10%至15%，而姆巴佩球衣更是其中最受欢迎的款式之一，随后中国中央电视台暂停转播西甲联赛也给西班牙足球带来了经济风险，因为西甲联赛的转播收入原本是分配给各俱乐部。
-</p>
-<p>随后皇马已加强了在亚洲的外交努力，此前在多哈和本次在香港举行会谈。另外皇马俱乐部已于10月28日向中国人民发表道歉声明，表达了“对中国、中国历史、中国文化和中国人民的深切尊重”，姆巴佩和西甲联赛也已发表了道歉声明，随后中方最终对皇马的解释表示了理解，双方沟通氛围明显缓和。
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E5%A7%86%E5%B7%B4%E4%BD%A9%E8%A8%80%E8%AE%BA%E5%BC%95%E5%8F%91%E4%BA%89%E8%AE%AE%E5%90%8E-%E7%9A%87%E9%A9%AC%E4%BF%B1%E4%B9%90%E9%83%A8%E4%BB%A3%E8%A1%A8%E8%AE%BF%E9%A6%99%E6%B8%AF%E8%BF%9B%E4%B8%80%E6%AD%A5%E5%B9%B3%E6%81%AF%E4%BA%8B%E6%80%81"/>
-    <summary>在足球明星姆巴佩发表有关毛泽东的言论引发争议近两个月后，皇家马德里俱乐部正继续平息事态并缓和与中国的关系。据西班牙《马卡报》报道12月15日皇马俱乐部代表前往香港与中国政商界领袖会晤。</summary>
-    <category term="中国"/>
-    <category term="西班牙"/>
-    <category term="体育"/>
-    <category term="法国"/>
-    <published>2026-12-16T09:53:01+00:00</published>
   </entry>
 </feed>

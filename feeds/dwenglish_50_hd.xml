@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-18T08:08:00+00:00</updated>
+  <updated>2026-12-18T08:47:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,50 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655?maca=en-rss-en-all-1573-rdf</id>
+    <title>Mudslide in Peruvian Andes causes death and destruction</title>
+    <updated>2026-12-18T08:47:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Search and rescue operations are underway after a mudslide killed at least 19 people. Almost two dozen homes have been destroyed.
+</p>]]></content>
+    <link href="https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Search and rescue operations are underway after a mudslide killed at least 19 people. Almost two dozen homes have been destroyed.</summary>
+    <category term="News"/>
+    <published>2026-12-18T08:47:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-rdf</id>
+    <title>US Congress votes overwhelmingly to ban Chinese cars</title>
+    <updated>2026-12-18T08:31:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The US House of Representatives and Senate have approved a bill to keep Chinese automobiles out of the US market for at least 15 years. It now needs President Donald Trump's assent.
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The US House of Representatives and Senate have approved a bill to keep Chinese automobiles out of the US market for at least 15 years. It now needs President Donald Trump's assent.</summary>
+    <category term="News"/>
+    <published>2026-12-18T08:31:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-all-1573-rdf</id>
+    <title>Why UN's search for a new leader has proven to be so difficult</title>
+    <updated>2026-12-18T08:29:00+00:00</updated>
+    <content type="html"><![CDATA[<p>UN Secretary-General Antonio Guterres's term ends in two weeks. Despite having a year to decide, the Security Council still can't agree on a successor. How did we get here, and what happens next?
+</p>]]></content>
+    <link href="https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-all-1573-rdf"/>
+    <summary>UN Secretary-General Antonio Guterres's term ends in two weeks. Despite having a year to decide, the Security Council still can't agree on a successor. How did we get here, and what happens next?</summary>
+    <category term="World"/>
+    <published>2026-12-18T08:29:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf</id>
+    <title>India news: West Bengal coal mine blast toll rises to 42</title>
+    <updated>2026-12-18T08:20:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Three people have been arrested, and the rescue chief says hope of finding survivors is fading. Meanwhile, PM Modi and Ukrainian President Zelenskyy discussed peace efforts. DW has the latest.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Three people have been arrested, and the rescue chief says hope of finding survivors is fading. Meanwhile, PM Modi and Ukrainian President Zelenskyy discussed peace efforts. DW has the latest.</summary>
+    <category term="News"/>
+    <published>2026-12-18T08:20:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/germany-news-states-weigh-legal-grounds-for-afd-ban/live-80260581?maca=en-rss-en-all-1573-rdf</id>
     <title>Germany news: States weigh legal grounds for AfD ban</title>
@@ -185,50 +229,6 @@
     <summary>India's dependence on imported energy has become a major foreign policy and economic challenge, as the conflict in the Middle East disrupts oil and gas supplies.</summary>
     <category term="World"/>
     <published>2026-12-17T14:27:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-rdf</id>
-    <title>Ukraine: Zelenskyy in Brussels as Trump takes 'Russia's side'</title>
-    <updated>2026-12-17T14:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukraine's Volodymyr Zelenskyy is in Brussels for talks with EU and NATO partners as support from the US fades and Donald Trump makes clear he is uninterested in helping Kyiv fend off Russian aggression.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Ukraine's Volodymyr Zelenskyy is in Brussels for talks with EU and NATO partners as support from the US fades and Donald Trump makes clear he is uninterested in helping Kyiv fend off Russian aggression.</summary>
-    <category term="News"/>
-    <published>2026-12-17T14:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-rdf</id>
-    <title>EU hits TikTok with record fine over addictive design</title>
-    <updated>2026-12-17T13:38:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The EU has imposed a record €1.91 billion fine on TikTok over its addictive design. Regulators want the video-sharing platform to disable features that encourage compulsive use and disrupt children's sleep.
-</p>]]></content>
-    <link href="https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The EU has imposed a record €1.91 billion fine on TikTok over its addictive design. Regulators want the video-sharing platform to disable features that encourage compulsive use and disrupt children's sleep.</summary>
-    <category term="News"/>
-    <published>2026-12-17T13:38:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-rdf</id>
-    <title>UK PM Andy Burnham vows to abolish the House of Lords</title>
-    <updated>2026-12-17T13:09:00+00:00</updated>
-    <content type="html"><![CDATA[<p>British Prime Minister Andy Burnham unveiled plans to replace the House of Lords with an elected Senate. He has said he also wants to undo 40 years of damage he blames on deregulation and privatization.
-</p>]]></content>
-    <link href="https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-rdf"/>
-    <summary>British Prime Minister Andy Burnham unveiled plans to replace the House of Lords with an elected Senate. He has said he also wants to undo 40 years of damage he blames on deregulation and privatization.</summary>
-    <category term="News"/>
-    <published>2026-12-17T13:09:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/france-honors-holocaust-survivor-amid-row-over-far-right-attendees/a-80250799?maca=en-rss-en-all-1573-rdf</id>
-    <title>France honors Holocaust survivor, amid row over far-right attendees</title>
-    <updated>2026-12-17T12:04:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A national tribute honoring Holocaust survivor Ginette Kolinka has divided France, with the far-right National Rally (RN) insisting members attend and her family calling RN's presence "an outrage to her memory."
-</p>]]></content>
-    <link href="https://www.dw.com/en/france-honors-holocaust-survivor-amid-row-over-far-right-attendees/a-80250799?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A national tribute honoring Holocaust survivor Ginette Kolinka has divided France, with the far-right National Rally (RN) insisting members attend and her family calling RN's presence "an outrage to her memory."</summary>
-    <category term="News"/>
-    <published>2026-12-17T12:04:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-all-1573-rdf</id>

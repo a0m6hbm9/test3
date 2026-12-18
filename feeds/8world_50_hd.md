@@ -1,3 +1,201 @@
+### 马国巫统重申支持团结政府直到国会解散 否认曾讨论退出
+
+*2026-12-18 16:45｜8world*
+
+摘要：马来西亚巫统重申，将继续支持首相安华领导的团结政府，直到国会解散。
+
+巫统强调党内从未讨论退出政府，当前首要任务是确保政府稳定和政策延续。
+
+巫统说明，目前同希望联盟合作执政，不代表国民阵线下届大选必须维持相同联盟。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_164546.png?w=1200&ssl=1&quality=75" alt="马来西亚巫统旗帜。（图：CNA/Fadza Ishak）"></div>
+
+马来西亚巫统旗帜。（图：CNA/Fadza Ishak）
+
+马来西亚巫统重申，将继续支持首相安华领导的团结政府，直到国会解散为止，并强调党内从未讨论过退出政府一事。
+
+《东方日报》报道，巫统宣传主任阿莎丽娜发声明说，巫统的立场没有改变，目前的首要任务是确保政府稳定、政策延续，以及保障人民福祉。
+
+阿莎丽娜指出，副首相兼巫统主席阿末扎希，以及署理主席莫哈末哈山都已明确表态，巫统将继续留在团结政府。
+
+不过，她表示，巫统目前同希望联盟合作执政，并不意味着国民阵线在下届大选中，也必须维持相同的政治联盟。
+
+巫统星期二（15日）召开最高理事会会议后，引发外界揣测巫统可能撤回对安华政府的支持。不过，莫哈末哈山否认会议讨论此事。
+
+近期确实有人企图推翻政府，但因没有获得多数议员支持，最终没有得逞。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
+標籤：UMNO、巫统、团结政府
+
+
+---
+### 全球百大美食榜单 新加坡名列51比去年大幅跃升39位
+
+*2026-12-18 16:37｜8world*
+
+摘要：“美食地图”2026年全球百大美食榜单中，新加坡菜肴跃升39位，排名第51。
+
+新加坡推荐“必吃”美食包括印度煎饼、炒粿条和海南鸡饭，评分为4.06星。
+
+意大利菜以4.65星居榜首；亚洲前十包括第6名日本料理和第10名中国菜肴。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_3.24.23_pm.png?w=1200&ssl=1&quality=75" alt="印度煎饼、炒粿条、海南鸡饭。（图：TasteAtlas）"></div>
+
+印度煎饼、炒粿条、海南鸡饭。（图：TasteAtlas）
+
+国际知名美食网站 “美食地图”（TasteAtlas）发布2026年全球百大美食榜单中，新加坡菜肴在榜单中大幅跃升39个位置排名，位列第51名。
+
+据“美食地图”网站，他们的菜肴排名，是基于数据库中1万8647种食品的70万4804条有效评分。每种菜肴均通过其评分最高且最具代表性的传统菜肴、当地食材及饮品来进行评估。
+
+基础评分的计算方式，是取这些精选项目所获用户评分的平均值。网站上，他们推荐的新加坡 “必吃” 美食包括印度煎饼、炒粿条以及海南鸡饭，获得了4.06颗星。
+
+排在“美食榜单”第一名的是获得4.65颗星的意大利菜。他们的 “必吃” 的美食包括拿坡里披萨（Neapolitan pizza）、佛罗伦萨式牛排（Bistecca alla Fiorentina）以及烤制或煎制的牛肉（Tagliata di manzo）。
+
+有两个亚洲国家的菜肴，排在前十名内，分别是获得第六名的日本料理和第十名的中国菜肴。
+
+多个东南亚国家的菜肴也在榜单里，包括排在新加坡位置前，获得第15名的印度尼西亚菜、第19名的越南菜、第22名的菲律宾菜、第35名的泰国菜、第46名的马来西亚菜。
+
+另外有两个东南亚国家的菜肴，也在这百大榜单内，它们分别排在第77位的柬埔寨菜，以及第91位的文莱菜。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
+標籤：美食榜单、TasteAtlas、印度煎饼、海南鸡饭、炒粿条
+
+
+---
+### 美军在加勒比海对一艘船只发动致命打击 船上三人死亡
+
+*2026-12-18 16:26｜8world*
+
+美军在加勒比海对一艘船只发动致命打击，造成船上三人死亡。《路透社》报道，美国南方司令部（SOUTHCOM）在社交网站X平台发文说，经核实的情报显示，有关船只涉及毒品走私活动，行动击毙三名所谓的“毒品恐怖分子”。美军发布的视频显示，有关船只在海上航行，随后遭到攻击并被摧毁。据早前统计，自美国总统特朗普展开第二个任期以来，美军以打击拉丁美洲贩毒集团为由，多次袭击加勒比海和东太平洋海域的船只，至今已造成超过200人死亡。
+
+摘要：美军在加勒比海打击一艘船只，造成船上3人死亡。
+
+美国南方司令部称，情报显示有关船只涉及毒品走私，死者是所谓“毒品恐怖分子”。
+
+特朗普第二任期以来，美军以打击拉美贩毒集团为由，多次袭击相关海域船只，已致逾200人死亡。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_163020.png?w=1200&ssl=1&quality=75" alt="美军在加勒比海对一艘船只发动致命打击。（图：SOUTHCOM）"></div>
+
+美军在加勒比海对一艘船只发动致命打击。（图：SOUTHCOM）
+
+美军在加勒比海对一艘船只发动致命打击，造成船上三人死亡。
+
+《路透社》报道，美国南方司令部（SOUTHCOM）在社交网站X平台发文说，经核实的情报显示，有关船只涉及毒品走私活动，行动击毙三名所谓的“毒品恐怖分子”。
+
+美军发布的视频显示，有关船只在海上航行，随后遭到攻击并被摧毁。
+
+据早前统计，自美国总统特朗普展开第二个任期以来，美军以打击拉丁美洲贩毒集团为由，多次袭击加勒比海和东太平洋海域的船只，至今已造成超过200人死亡。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
+標籤：美军、加勒比海、美国南方司令部、毒品走私
+
+
+---
+### 未能提交经审计财务报表 六家旅行社被令暂停营业
+
+*2026-12-18 15:51｜8world*
+
+摘要：六家本地旅行社因为没有按规定，提交经审计的财务报表或年度业务资料申报表，被暂停旅行社执照。
+
+旅游局表示，在暂停业务期间，这六家旅行社不得接受任何新的旅游订单，但仍须履行对现有客户的义务。
+
+旅游局强调，严正看待旅行社的违规行为，并将毫不犹豫采取必要行动，以维护我国旅游业的声誉。任何旅行社如果在执照被暂停期间接受新的预订，将面对执法行动。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="新加坡旅游业。（图：iStock）"></div><p align="center"><em>新加坡旅游业。（图：iStock）</em></p>
+
+六家本地旅行社因为没有按规定，提交经审计的财务报表或年度业务资料申报表，被暂停旅行社执照。旅游局表示，在暂停业务期间，这六家旅行社不得接受任何新的旅游订单，但仍须履行对现有客户的义务。 旅游局今天（18日）在网站发声明表示，六家被暂停执照的旅行社是： 1. Broadway Travel & Tours Pte Ltd 2. Desaru Fruit Farm Tour & Travel 3. Dream Holidays DMC Pte. Ltd 4. Global LZ Group Pte. Ltd 5. Super Nice Express Pte. Ltd 6. Travel Buddy Holidays Pte. Ltd 这六家旅行社在执照被暂停期间，不能接受新的旅游预订，但仍须履行对现有客户的义务。旅行社的暂停营业处分，将持续到它们提交所需文件，或最长六个月，以较早者为准。 根据《2017年旅行社条例》，持牌旅行社必须在财政年结束后的六个月内，提交经审计的财务报表和年度业务资料申报表。 旅游局强调，严正看待旅行社的违规行为，并将毫不犹豫采取必要行动，以维护我国旅游业的声誉。任何旅行社如果在执照被暂停期间接受新的预订，将面对执法行动。 公众可通过旅游局的旅游相关用户系统（Travel Related Users’ System，TRUST）网站，查询本地持牌旅行社的名单。
+
+標籤：旅行社、新加坡旅游局
+
+
+---
+### 私企今年平均花红料逾1.8个月 金融及制造业有望获较丰厚花红
+
+*2026-12-18 15:04｜蔡可涵*
+
+摘要：我国经济表现亮眼，人力资源专家预计，今年私人企业员工的平均花红有望超过去年的1.8个月，包括第13个月薪金。
+
+金融和制造业员工有望获得较丰厚的花红，建筑和餐饮业则面对人力成本上涨的压力。
+
+受访上班族对花红的期待各有不同，也有人认为工作与生活之间的平衡比花红更重要
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/03/01/000_339d2pf.jpg?w=1200&ssl=1&quality=75" alt="受访人力资源专家预计，今年私人企业员工的平均花红有望高于去年。（图：法新社）"></div>
+
+受访人力资源专家预计，今年私人企业员工的平均花红有望高于去年。（图：法新社）
+
+我国今年经济表现亮眼，经济增长预计达到约6%，公务员也获得比去年更丰厚的年终花红。受访人力资源专家预计，若把第13个月薪金计算在内，今年私人企业员工的平均花红有望超过去年的1.8个月。
+
+人力资源咨询公司 Impact Best 首席顾问卓展靖接受《8视界新闻网》访问时指出，根据全国工资理事会的指导原则、人力部历年的薪酬数据，以及近期的市场调查，今年整体花红行情呈上升趋势。
+
+他分析，金融和制造业受惠于人工智能科技的发展，员工有望获得较丰厚的花红。相比之下，建筑和餐饮等较依赖人力的行业，即使营业额有所增长，盈利也可能因为人力成本上涨而受到挤压。
+
+不过，整体经济表现亮眼，并不意味着所有企业都能从中受惠，员工最终能获得多少花红，仍取决于个别企业的经营及盈利情况。
+
+公务员今年获得1.55个月的年终花红，高于去年的1.3个月。私人企业员工是否也能期待花红水涨船高？
+
+卓展靖认为，公务员的花红在一定程度上反映整体经济走势，可供私人企业参考，但不宜直接作为衡量私人企业花红的标准。
+
+他说，企业除了参考经济增长数据，也必须根据自身的业绩和盈利情况，决定员工的花红及薪金调整幅度。
+
+尽管今年经济表现良好，雇主也须考虑未来几年的经营前景。地缘政治局势、关税政策以及人工智能的发展等外在因素，都可能影响企业未来的表现，因此雇主仍须未雨绸缪。
+
+卓展靖指出，目前不少企业采用较具弹性的花红机制，综合考量公司业绩和员工个人表现。
+
+“如果公司表现不好，但是你的个人表现好的话，你的花红还是有的，只是会比较少。这是一个比较公平的处理方式。”
+
+他举例，企业可将公司业绩和员工个人表现各设为花红计算比重的50%，并将相关机制纳入雇佣合约，具体比重则可由劳资双方协商决定。
+
+记者走访厦门街一带，发现来自不同行业的上班族对今年的年终花红有不同的期待。
+
+一名从事汽车业的受访者透露，去年获得六至八个月的花红，今年也期待能维持同等水平。
+
+“公司有赚钱就应该回馈一下员工，因为员工也是努力了一整年，才有这样的成绩。”
+
+一名从事航空业的受访者则对花红持较谨慎的态度。他认为，全球经济形势和战争等外在因素影响企业盈利，即使公司有赚钱，考虑到各项营运开支，发放的花红也未必丰厚。
+
+有银行员工透露，公司目前正削减成本，并引进人工智能技术，因此预计今年最多只能获得两个月的花红。
+
+花红多寡是否会影响员工去留？受访上班族表示，薪酬并非唯一考量。除了花红，公司是否善待员工、能否提供职业发展机会，以及员工是否能兼顾工作与生活，都是决定去留的重要因素。
+
+“公司可能给你三个月、六个月花红，但是每天都让你做很多工，要一直加班，你就要看值得不值得。”
+
+卓展靖观察到，花红对员工去留的影响已不如以往，尤其是年轻一代的员工，除了薪酬待遇，也越来越重视员工福利、心理健康和灵活工作安排。
+
+人力资源公司万宝盛华集团（ManpowerGroup）上月底公布的调查也显示，雇主倾向于发放较丰厚的花红。
+
+在503家受访雇主中，四成计划在2026／2027年度发放一个月至一个半月的花红，比上一年度增加六个百分点。计划发放一个月或以下花红的雇主比例，则从55%降至47%。
+
+按行业来看，公用事业及天然资源业有72%的受访雇主计划发放超过一个月的花红，制造业则有65%，两者均高于整体的53%。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
+標籤：年底花红、bonus、year end bonus、分红
+
+
+---
 ### 马国八岁马来男童游成都 当“小翻译”点餐问路还会砍价
 
 *2026-12-18 16:05｜8world*
@@ -12,7 +210,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fcombined_16_9.jpg%3Fitok%3DZfV8IMwS&q=75" alt="马国八岁马来男童游成都，凭借华语能力帮家人点餐、问路及讨价还价。（图：星洲日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/combined_16_9.jpg?w=1200&ssl=1&quality=75" alt="马国八岁马来男童游成都，凭借华语能力帮家人点餐、问路及讨价还价。（图：星洲日报）"></div>
 
 马国八岁马来男童游成都，凭借华语能力帮家人点餐、问路及讨价还价。（图：星洲日报）
 
@@ -36,6 +234,8 @@
 
 帖文引起不少网民关注，纷纷称赞男童不仅能听懂当地人的华语，还能在年纪小小的时候自信地与陌生人交流，令人欣慰。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：马来西亚、马来人、男童、Chengdu、出国旅游
 
 
@@ -54,7 +254,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_153458.png%3Fitok%3D99YAXe8b&q=75" alt="前年在淡滨尼引发连环车祸，造成二死八伤的45岁男司机，继早前被判刑后，涉案轿车如今也被法庭下令充公。（图：亚洲新闻台/Raydza Rahman/Calvin Oh）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_153458.png?w=1200&ssl=1&quality=75" alt="前年在淡滨尼引发连环车祸，造成二死八伤的45岁男司机，继早前被判刑后，涉案轿车如今也被法庭下令充公。（图：亚洲新闻台/Raydza Rahman/Calvin Oh）"></div>
 
 前年在淡滨尼引发连环车祸，造成二死八伤的45岁男司机，继早前被判刑后，涉案轿车如今也被法庭下令充公。（图：亚洲新闻台/Raydza Rahman/Calvin Oh）
 
@@ -76,7 +276,9 @@
 
 被告今年10月5日被判坐牢12年9个月，以及终身吊销驾照。这是近年来本地致命交通事故案件中，被判处的最长监禁刑期之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2Fscreenshot_2026-10-05_144420.png%3Fitok%3DDM56JAIs&q=75" alt="淡滨尼连环车祸致二死 司机判监逾12年终身禁驾"></div><p align="center"><em>淡滨尼连环车祸致二死 司机判监逾12年终身禁驾</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/05/screenshot_2026-10-05_144420.png?w=1200&ssl=1&quality=75" alt="淡滨尼连环车祸致二死 司机判监逾12年终身禁驾"></div><p align="center"><em>淡滨尼连环车祸致二死 司机判监逾12年终身禁驾</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：致命车祸
 
@@ -96,11 +298,13 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fspf_photo_man_arrested_17122026.png%3Fitok%3DOhRXlZ90&q=75" alt="事发现场。(图:新加坡警察部队)"></div><p align="center"><em>事发现场。(图:新加坡警察部队)</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/spf_photo_man_arrested_17122026.png?w=1200&ssl=1&quality=75" alt="事发现场。(图:新加坡警察部队)"></div><p align="center"><em>事发现场。(图:新加坡警察部队)</em></p>
 
-一名26岁本地男子因为涉嫌危险驾驶，从大成一带逃避交通警察的追捕，一直到后港一带，还导致两名交警受伤，今天（18日）被控上法庭，共面对六项控状。 亚洲新闻台CNA报道，被告Sern Kai Lun Bryan面对四项交通相关控状，包括危险驾驶导致他人受伤、在吊销驾照期间开车、在没有有效汽车保险的情况下开车，以及不遵从警员指示停车。 另外，被告也面对两项毒品相关控状，包括涉嫌吸食冰毒，以及持有一包相信是重量不超过7.4克的冰毒。 根据法庭文件，被告涉嫌在后港一带多次闯红灯，并撞上一辆交警摩托车，导致警员受伤。 另外，被告其实早在今年8月11日，就被禁止驾驶任何交通工具，至到2028年8月10日。 《8视界新闻网》早前根据警方文告报道((hyperlink))，三名交警星期三（16日）傍晚7点15分左右，在跟进一起未经授权使用车辆的案件时，发现涉事汽车，并示意司机停车接受检查。 不过被告拒绝就范，还开车致伤警员，随后继续逃跑。最终停下车子后，还倒车导致另外一名警员受伤。两名警员随后送往医院接受治疗。
+一名26岁本地男子因为涉嫌危险驾驶，从大成一带逃避交通警察的追捕，一直到后港一带，还导致两名交警受伤，今天（18日）被控上法庭，共面对六项控状。 亚洲新闻台CNA报道，被告Sern Kai Lun Bryan面对四项交通相关控状，包括危险驾驶导致他人受伤、在吊销驾照期间开车、在没有有效汽车保险的情况下开车，以及不遵从警员指示停车。 另外，被告也面对两项毒品相关控状，包括涉嫌吸食冰毒，以及持有一包相信是重量不超过7.4克的冰毒。 根据法庭文件，被告涉嫌在后港一带多次闯红灯，并撞上一辆交警摩托车，导致警员受伤。 另外，被告其实早在今年8月11日，就被禁止驾驶任何交通工具，至到2028年8月10日。 《8视界新闻网》 早前根据警方文告报道 ，三名交警星期三（16日）傍晚7点15分左右，在跟进一起未经授权使用车辆的案件时，发现涉事汽车，并示意司机停车接受检查。 不过被告拒绝就范，还开车致伤警员，随后继续逃跑。最终停下车子后，还倒车导致另外一名警员受伤。两名警员随后送往医院接受治疗。
 
 被告也曾在今年10月30日被控。他涉嫌在10月27日晚上8点23分开车时，在榜鹅中路撞倒一名手持停车指示牌的33岁建筑工地交通指挥员。 在危险驾驶导致他人受伤的控状下，一旦罪成，可被罚款最高1万元或监禁最多两年，或两者兼施。 至于吊销驾照期间开车的刑罚，则是罚款1万元、监禁最多三年或两者兼施。 另外，不遵从警员指示停车的罪名成立的话，也可面对最多三个月监禁，或罚款1000元或两者兼施。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：危险驾驶、交通警察、后港、大成
 
@@ -137,6 +341,8 @@
 当局也计划利用自主研发的人工智能技术，侦测系统漏洞和加强网络防御能力。有关技术将从明年1月起投入使用，初期将用于保护关键基础设施，最终版本预计在明年7月推出，并计划开放给私人企业使用。
 
 韩国多家企业和公共机构近期接连遭到网络攻击，包括SK电讯、电子商务公司Coupang和多家主要银行。电池制造商LG新能源这个月遭到网络攻击后，也一度暂停全球多家工厂的生产。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：网络安全、cyberattack、网络攻击、黑客、韩国
 
@@ -216,6 +422,8 @@
 
 securities trading accounts
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：投资交易、securities trading accounts、投资理财、泰国
 
 
@@ -239,6 +447,10 @@ securities trading accounts
 针对高温天气影响全国校际运动会的提问，教育部表示已制定具体措施，包括安排学生补充水分和休息。
 
 中学分配结果今天（18日）出炉，不少中学的入学截分点（Cut-off points，简称COP）比去年减少一分，意味着入学门槛有所提高。有几所中学的截分点甚至减少两分。 根据教育部在网站上载的各校收生积分范围，直通车计划课程（Integrated Programme）和第三分配组别（Posting Group 3）入学截分点比去年减少一分的学校包括：安德逊中学、英华自主中学、中正中学（总校）、德明政府中学、南桥中学、莱佛士学院、立化中学、维多利亚学校等。 安德逊中学第三分配组别的截分点从11分降低到10分；英华自主中学的直通车课程从去年的7分降低到今年的6分，第三分配组别则从8分降低到7分。中正中学（总校）从10分降到9分；德明政府中学从8分降到7分；南桥中学从11分降到10分；莱佛士学院直通车课程从6分降到5分；立化中学从9分降至8分；维多利亚学校的直通车和第三分配组别课程的截分点则分别从8分降到7分，以及9分降到8分。 入学截分点比去年减少两分的学校则包括：克信女子中学、俊源中学和思源中学。 克信女子中学第三分配组别的截分点从13分降到11分；俊源中学从21分降到19分；思源中学从22分降到20分。 教育部表示，中一入学截分点反映的是根据中学分配结果，学校录取的最后一名学生的成绩。截分点越低，代表入学门槛越高。 当局说，截分点每年可能相差几分，取决于该届学生的整体成绩和择校倾向等因素，并非所有达到截分点的学生都能被分配到该所学校，因为当多名学生的成绩相同时，部分学生可能在同分竞争的筛选过程中落选。 教育部表示，学生选择学校时，应按顺序排列心仪的学校。当有同样成绩的学生在争取最后一个学额时，当局就会根据其他标准来定夺，包括学生的公民身份和选择学校的优先排序，最后再由电脑进行抽签。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：中学分配结果、教育部
 
@@ -282,6 +494,8 @@ securities trading accounts
 
 公众若接到这类工作邀约，应拒绝接受，并可拨打肃毒局热线1800 325 6666，举报任何涉嫌毒品活动。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：贩毒、毒品、运毒、drugs
 
 
@@ -318,61 +532,9 @@ securities trading accounts
 
 当局提醒驾车人士保持耐心，不要插队。被发现插队的司机将被要求掉头，重新排队。当局也将严厉对付违反交通法规或不遵从关卡人员指示的驾车人士。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：移民与关卡局、关卡、陆路关卡、兀兰关卡、大士关卡、通关人次
-
-
----
-### 英国首相提重塑英国十年计划 提议上议院改为民选
-
-*2026-12-18 14:00｜8world*
-
-英国首相伯纳姆提出重塑英国的十年计划，其中备受关注的，是废除未经选举产生的英国上议院，并改为民选。
-
-在野的保守党党魁巴德诺赫形容，这更像是伯纳姆的圣诞愿望清单，同时破坏宪政。
-
-白金汉宫罕见发声明表示，王室正同政府讨论改革的具体细节和方案。
-
-伯纳姆提出的英国希望十年计划，涵盖加强公共服务、住房，人工智能、英国同欧盟的关系，还有上议院等多个领域。
-
-伯纳姆在长达200页的计划中，主张应该以民选参议院，来取代现有的英国上议院，参议院选举可同下一届大选一并举行。
-
-英国上议院由大约800名成员组成，当中大多数由首相根据政党或独立委员会的建议终身任命。要求全面改革上议院的呼声在数十年来不时出现。
-
-批评者长期认为，上议院架构臃肿而且缺乏民主性。YouGov两年前展开的一项民调显示，有超过五成的受访者支持，成立一个民选的上议院。
-
-上议院议长认为伯纳姆的计划在未来可能导致两个民选议院争夺主导权，增加政治僵局的风险。英国最迟需在2029年举行下一届选举。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fyujianai_ep14_web_thumbnail_clean_-_seh_hoon_lee.jpg%3Fitok%3DrGBj3hKv&q=75" alt="遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？"></div><p align="center"><em>遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797493210-image.jpg%3Fitok%3DxRMjgLDA&q=75" alt="星期二特写 | 海岛岁月：梁文福最新MV出炉 许南盛倾情演绎《海·岛·岁月》"></div><p align="center"><em>星期二特写 | 海岛岁月：梁文福最新MV出炉 许南盛倾情演绎《海·岛·岁月》</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fvlcsnap-2026-12-17-20h59m48s170.png%3Fitok%3DAb75cMBl&q=75" alt="狮城有约 | 8分看视界：粉丝含泪送别日本人气小猴 梁杰财遇害新画面曝光"></div><p align="center"><em>狮城有约 | 8分看视界：粉丝含泪送别日本人气小猴 梁杰财遇害新画面曝光</em></p>
-
-標籤：十年计划、重塑计划、Andy Burnham、英国首相、英国
-
-
----
-### 卢旺达预计明年中 接收欧盟五国首批庇护申请被拒移民
-
-*2026-12-18 14:05｜8world*
-
-发布： 18 Dec 2026 14:54
-
-非洲国家卢旺达预计，将在明年中开始接收来自欧盟五国首批庇护申请遭驳回的移民。不过这项遣返计划引起人权组织反弹，担忧移民的人权可能受到侵犯。
-
-卢旺达内政部长比鲁塔，星期四在记者会上表示，卢旺达同德国、丹麦、奥地利，荷兰和希腊计划在明年1月签署合作备忘录，之后再分别签署双边协议。卢旺达预计明年中开始，以试点方式接收首批移民，但并未确定具体人数。
-
-参与计划的欧洲五国11月时宣布，将把已经用尽所有申请庇护途径，但都被驳回的移民转送到卢旺达。移民可以选择返回原籍国或留在卢旺达。
-
-希腊政府这个月初曾透露，首批行动预计将在明年4月启动。这也是欧盟强制遣返和加强遏止非法移民行动的一部分。
-
-不过计划招来人权组织批评，指卢旺达长期存在打压异见人士，限制政治自由等问题，遭遣返的移民可能遭受不当对待。
-
-遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fyujianai_ep14_web_thumbnail_clean_-_seh_hoon_lee.jpg%3Fitok%3DrGBj3hKv&q=75" alt="遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？"></div>
-
-標籤：移民、immigrants、非法移民、卢旺达难民、卢旺达
 
 
 ---
@@ -390,9 +552,11 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F03%2F28%2Fwhatsapp_image_2023-03-28_at_8.22.01_pm.jpeg%3Fitok%3DcaXD9Iiu&q=75" alt="掌掴示意图。（图：iStock）"></div><p align="center"><em>掌掴示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/03/28/whatsapp_image_2023-03-28_at_8.22.01_pm.jpeg?w=1200&ssl=1&quality=75" alt="掌掴示意图。（图：iStock）"></div><p align="center"><em>掌掴示意图。（图：iStock）</em></p>
 
 13岁少年疑因踢球时与同伴发生碰撞，引起对方不满，结果遭对方父母掌掴和脚踢，导致嘴唇受伤流血。少年的父母事后愤而报警。 警方证实接获报案，调查正在进行中。 这起事件发生在上周四（10日）傍晚6点到7点之间，地点是裕廊西42街第550座组屋附近的球场。 受伤少年的父亲接受《8视界新闻网》访问时说，儿子当天傍晚骑脚踏车来到事发地点，看到一群年纪相仿的男生正在踢足球，于是加入了他们，期间与其中一名男生发生碰撞。 “踢球时难免会有一些身体接触，一名男生开始做出粗鲁的动作，我儿子也以同样的方式回应。” 那名男生随后离开了球场，儿子也前往快餐店买食物。怎料，儿子还没来得及点餐，就接到对方父母的来电，要他返回球场见面。 据少年的父亲叙述，儿子骑脚车回去球场后，坐在脚车上和男生母亲谈话。那名母亲起初心平气和，说着说着却突然猛拉儿子的脚车，导致脚车倒下，还打了儿子一巴掌。 对方父亲随后上前，往儿子的大腿踢了一脚，还一连掌掴他三次，导致他的嘴唇受伤流血。 儿子哭着逃离现场，随后和母亲视频通话。当时就在妻子身旁的父亲看到儿子受伤哭泣，立即乘车赶去找儿子，但已不见对方父母的踪影。 夫妻俩对此感到非常气愤，带儿子看医生后，也前往警局报案。 “身为父母，我们想要了解事发经过，确保事情能够被妥善处理。我们并非要和对方对峙、争吵或还击，只是想要知道真相、谁该负责，还儿子一个公道。”
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：掌掴、碰撞
 
@@ -412,9 +576,11 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F04%2Firas_building.png%3Fitok%3DC8IqTwxj&q=75" alt="国内税务局大楼（图：国内税务局）"></div><p align="center"><em>国内税务局大楼（图：国内税务局）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/04/iras_building.png?w=1200&ssl=1&quality=75" alt="国内税务局大楼（图：国内税务局）"></div><p align="center"><em>国内税务局大楼（图：国内税务局）</em></p>
 
 国内税务局（IRAS）提醒屋主留意2027年房地产税账单，并最迟在明年1月31日缴税，以免因逾期付款而被罚款5%。税务局今天（18日）在Facebook发文提醒屋主准时缴税。根据税务局官网资料，屋主从这个月起将陆续收到房地产税账单。接获手机短信或电邮通知的屋主，可上网查看和核对账单。当局也鼓励屋主通过银行自动转账（GIRO）缴税，以确保准时付款。面对经济困难、无法一次过缴清税款的屋主，可通过myTax Portal申请银行自动转账或较长的分期付款计划。税务局，政府将在2027年，为自住组屋和私宅屋主分别提供15%和10%的一次性房地产税回扣，其中私宅回扣顶限为100元。回扣将自动从应缴税款中扣除。另外，符合条件的65岁及以上退休屋主也可申请长达24个月的分期付款计划。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：房地产税、房地产税回扣、IRAS、国内税务局
 
@@ -516,6 +682,10 @@ securities trading accounts
 
 另外两人因持有漏税烟草产品，接获销案罚款通知。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：新加坡警察部队、SPF、执法行动、enforcement ops、毒品、赌博
 
 
@@ -554,85 +724,11 @@ securities trading accounts
 
 警方表示，33岁的罗厘司机正在协助调查，案件调查仍在进行中。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：严重车祸、武吉知马快速公路、BKE、accident
-
-
----
-### 乌节路平安夜举行街头派对 19条巴士路线将暂时改道
-
-*2026-12-18 12:32｜8world*
-
-摘要：配合乌节路圣诞平安夜街头派对，19条巴士路线将在12月24日傍晚6点起改道，直到当天巴士服务结束。
-
-受影响的巴士将跳过三个巴士站，分别位于乌节路董厦、幸运商业中心前的巴士车站，以及巴德申路乌节地铁站12号出口对面的巴士站。
-
-公众可通过巴士业者网站查询路线调整详情。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2Fwhatsapp_image_2026-10-30_at_1.36.01_pm_3.jpeg%3Fitok%3DJ_M7ERxu&q=75" alt="乌节路。（图：吕思娴）"></div><p align="center"><em>乌节路。（图：吕思娴）</em></p>
-
-配合乌节路举行圣诞平安夜街头派对，部分路段将暂时关闭，19条巴士路线从下星期四（24日）傍晚6点起改道。受影响巴士服务将不会停靠乌节路和巴德申路的三个巴士站，直到当天巴士服务结束。 根据陆路交通管理局公布的巴士改道详情，受影响的19条巴士路线包括7、14、16、36、65、77、106、111、123、124、143、167、174、175、190、502、518、972和972M号巴士。 其中，36、77、124、143、167、174、190、518、972和972M号巴士不会在乌节路董厦（Tang Plaza）前的巴士站停靠。 7、14、16、65、106、111、123、175和502号巴士则不会停靠乌节路幸运商业中心（Lucky Plaza）前的巴士站。 此外，14、16、65和175号巴士也将跳过巴德申路（Paterson Road）乌节地铁站12号出口对面的巴士站。 计划在平安夜前往乌节路欢庆圣诞节的公众，可提前规划行程，留意巴士路线的调整。 公众可浏览相关巴士业者的网站查询详情。
-
-標籤：圣诞节前夕、巴士改道
-
-
----
-### 金管局与加拿大金融机构合作 推动亚太区气候投资
-
-*2026-12-18 12:11｜8world*
-
-摘要：新加坡金融管理局与加拿大国有双边发展机构“加拿大发展金融“（FinDev Canada）签署合作备忘录，建立战略伙伴关系，为亚太地区的气候相关投资筹集资金。
-
-双方今天（18日）发表联合文告说，将探讨在具有共同战略利益的领域展开联合融资，包括通过我国的亚洲转型融资伙伴关系（FAST-P）展开合作。
-
-双方也将推动更多私人资本投入可持续金融项目，其中包括减缓和适应气候变化的项目。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F21%2Fistock-1223053417.jpg%3Fitok%3DyBFI8pkb&q=75" alt="金融管理局。（图：iStock）"></div><p align="center"><em>金融管理局。（图：iStock）</em></p>
-
-新加坡金融管理局与加拿大国有双边发展机构“加拿大发展金融”（FinDev Canada）签署合作备忘录，建立战略伙伴关系，为亚太地区的气候相关投资筹集资金。双方今天（18日）发表联合文告说，将探讨在具有共同战略利益的领域展开联合融资，包括通过我国的亚洲转型融资伙伴关系（FAST-P）展开合作。这项由金管局推出的混合融资计划，旨在支持亚洲减少碳排放，并加强应对气候变化的韧性。双方也将推动更多私人资本投入可持续金融项目，包括减缓和适应气候变化的项目，同时交流设计和落实混合融资计划的知识、经验和最佳实践。这份合作备忘录是加拿大-新加坡经济伙伴关系框架的一部分，旨在进一步深化两国的经济合作，推动加拿大与亚太地区在共同经济利益领域加强合作，包括促进投资和资金流动，同时加强经济安全并推动创新。
-
-標籤：金融管理局
-
-
----
-### 本地六处快速充电中心已启用 另两处月底投入服务
-
-*2026-12-18 11:11｜8world*
-
-摘要：本地设于登加、盛港、红山、金文泰和女皇镇组屋区，以及裕廊西体育中心的快速充电中心已经投入运作。位于大巴窑建屋局中心和马林百列组屋区的另外两个快速充电中心，则预计最迟将在本月底启用。
-
-陆路交通管理局子公司EVe也已将新合约颁发给康福德高能源、Charge+、壳牌新加坡及SP Mobility，将在全岛23个公众可使用的地点增设充电设施。
-
-相关工程将分阶段进行，首个地点预计明年第二季投入运作，进一步扩大本地公共充电网络。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F29%2Fev_charger.png%3Fitok%3D6U-kKSVP&q=75" alt="建屋发展局停车场的电动车充电桩。（图：CNA）"></div>
-
-建屋发展局停车场的电动车充电桩。（图：CNA）
-
-本地五个组屋区和一个体育中心的快速充电中心已经投入运作，另外两个充电中心预计最迟这个月底启用。
-
-陆路交通管理局子公司EV-Electric Charging（EVe）昨天（17日）发文告表示，设于登加、盛港、红山、金文泰和女皇镇组屋区，以及裕廊西体育中心的快速充电中心已完成安装。
-
-另外，位于大巴窑建屋局中心和马林百列组屋区的快速充电中心，预计最迟将在这个月31日投入运作。
-
-EVe也已颁发新合约给康福德高能源、Charge+、壳牌新加坡及SP Mobility，并将在全岛23个公众可使用的地点增设充电设施。当中包括位于宏茂桥和武吉班让信佳弄（Senja Close）的两个快速充电中心。
-
-新增充电设施也将设于预购组屋项目、政府停车场及办公楼停车场。相关工程将分阶段进行，首个地点预计明年第二季投入运作。
-
-EVe首席执行长Stephanie Tan表示，希望通过扩大充电网络，让全岛各地的充电服务更加方便和普及，使电动车成为日常出行更实际的选择。
-
-標籤：快速充电中心、快速充电桩、停车场、电动车
 
 
 ---
@@ -659,6 +755,10 @@ EVe首席执行长Stephanie Tan表示，希望通过扩大充电网络，让全�
 她也透露，正在国际刑事法院接受审讯的父亲、菲律宾前总统杜特尔特，已经得知她被定罪的消息。
 
 莎拉因涉及来源不明的财富，被参议院弹劾法庭裁定有罪，被解除副总统职务，并终身不得担任公职。这也使原本被视为2028年总统热门人选的她失去参选资格。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：弹劾、impeachment、莎拉、Sara Duterte、菲律宾
 
@@ -695,6 +795,10 @@ EVe首席执行长Stephanie Tan表示，希望通过扩大充电网络，让全�
 倪翔也指出，随着马国推行全国统一二维码，消费者可通过不同支付应用程序扫描同一个二维码付款，商家也可自由选择服务商。
 
 刘镇东则表示，当局非常重视网络安全，但这笔开支必须有人承担，一触即通数字公司无法动用用户的资金，因此需要通过收费等方式承担这笔开支。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：TNG、touch and go、一触即通卡、手续费、马来西亚
 
@@ -734,6 +838,10 @@ EVe首席执行长Stephanie Tan表示，希望通过扩大充电网络，让全�
 
 少女的阿姨想借此呼吁家长及年轻人，在选择穿耳洞的店时，需留意环境卫生、器具清洁及安全标准，不要为了方便或价格便宜而忽视感染风险。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：穿耳洞、感染、软骨、泰国
 
 
@@ -763,6 +871,10 @@ EVe首席执行长Stephanie Tan表示，希望通过扩大充电网络，让全�
 安华回应说，开斋节、国庆日和东运会结束后，都是可能举行大选的时机。
 
 他说，他将权衡各种可能影响国内政治氛围的因素再作出决定。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：大选、General Election、马来西亚全国大选、Anwar Ibrahim、安华
 
@@ -797,6 +909,10 @@ EVe首席执行长Stephanie Tan表示，希望通过扩大充电网络，让全�
 报道指出，这支旅游快速反应队于今年 2 月成立，全天候受理游客的投诉和通报，并根据情况及时派员到现场提供协助，协调解决涉及价格、服务质量、公共安全与秩序，以及游客安全等问题。
 
 今年以来，富国已接待近 1000 万人次的游客，其中包括 240 多万人次的国际游客，旅游收入超过 55 万亿越南盾（约 27 亿 4120 万新元）。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：越南、Vietnam、旅游、马来西亚、Malaysia、车资
 
@@ -874,6 +990,10 @@ EVe首席执行长Stephanie Tan表示，希望通过扩大充电网络，让全�
 
 他预计，来届全国大选，各政党可能选择与志同道合的政党合作，也可能各自上阵，待选举结果出炉后，再以各自赢得的国会议席作为谈判筹码，商讨如何组织下一届联合政府。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：安华、戳穿屋顶、Tebuk Atap、推翻
 
 
@@ -926,6 +1046,10 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 有多名网民留言称，涉事男子患有自闭症。《8视界新闻网》已向有关机构查询，以进一步了解情况。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：马来西亚、Malaysia、吉隆坡、Kuala Lumpur、地铁、性骚扰、sexual harassment、惯犯
 
 
@@ -968,35 +1092,65 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 报道也指，这是该市的垃圾填埋场自 2024 年以来第三次重大火灾。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：马来西亚、Malaysia、沙巴、Sabah、垃圾填埋场、Landfill、火患、fire
 
 
 ---
-### 菲律宾参议院投票通过副总统莎拉弹劾案
+### 英国首相提重塑英国十年计划 提议上议院改为民选
 
-*2026-12-17 17:22｜8world*
+*2026-12-18 14:00｜8world*
 
-菲律宾参议院投票通过副总统莎拉·杜特尔特的弹劾案。莎拉被指在担任副总统期间累积来源不明的财富。参议院今天经过多轮表决后，有14名参议员投票认定莎拉有罪，达到裁决的三分之二多数票门槛。这意味，被视为2028年总统热门人选的莎拉将被解除副总统职务，并将被禁止竞选公职。莎拉并未出席今天（17日）的弹劾程序。她否认有任何不当行为，并形容这场弹劾审讯是“政治迫害”。
+英国首相伯纳姆提出重塑英国的十年计划，其中备受关注的，是废除未经选举产生的英国上议院，并改为民选。
 
-摘要：菲律宾参议院17日通过副总统莎拉·杜特尔特弹劾案，14名参议员认定她有罪，达到三分之二门槛。
+在野的保守党党魁巴德诺赫形容，这更像是伯纳姆的圣诞愿望清单，同时破坏宪政。
 
-莎拉被指任内累积来源不明财富，将被解除副总统职务，并被禁止竞选公职。
+白金汉宫罕见发声明表示，王室正同政府讨论改革的具体细节和方案。
 
-莎拉缺席弹劾程序，否认不当行为，称审讯是“政治迫害”。
+伯纳姆提出的英国希望十年计划，涵盖加强公共服务、住房，人工智能、英国同欧盟的关系，还有上议院等多个领域。
 
-本摘要由AI辅助生成，仅供参考
+伯纳姆在长达200页的计划中，主张应该以民选参议院，来取代现有的英国上议院，参议院选举可同下一届大选一并举行。
+
+英国上议院由大约800名成员组成，当中大多数由首相根据政党或独立委员会的建议终身任命。要求全面改革上议院的呼声在数十年来不时出现。
+
+批评者长期认为，上议院架构臃肿而且缺乏民主性。YouGov两年前展开的一项民调显示，有超过五成的受访者支持，成立一个民选的上议院。
+
+上议院议长认为伯纳姆的计划在未来可能导致两个民选议院争夺主导权，增加政治僵局的风险。英国最迟需在2029年举行下一届选举。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fyujianai_ep14_web_thumbnail_clean_-_seh_hoon_lee.jpg%3Fitok%3DrGBj3hKv&q=75" alt="遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？"></div><p align="center"><em>遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797493210-image.jpg%3Fitok%3DxRMjgLDA&q=75" alt="星期二特写 | 海岛岁月：梁文福最新MV出炉 许南盛倾情演绎《海·岛·岁月》"></div><p align="center"><em>星期二特写 | 海岛岁月：梁文福最新MV出炉 许南盛倾情演绎《海·岛·岁月》</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fvlcsnap-2026-12-17-20h59m48s170.png%3Fitok%3DAb75cMBl&q=75" alt="狮城有约 | 8分看视界：粉丝含泪送别日本人气小猴 梁杰财遇害新画面曝光"></div><p align="center"><em>狮城有约 | 8分看视界：粉丝含泪送别日本人气小猴 梁杰财遇害新画面曝光</em></p>
+
+標籤：十年计划、重塑计划、Andy Burnham、英国首相、英国
+
 
 ---
+### 卢旺达预计明年中 接收欧盟五国首批庇护申请被拒移民
 
-菲律宾参议院投票通过副总统莎拉·杜特尔特的弹劾案。
+*2026-12-18 14:05｜8world*
 
-莎拉被指在担任副总统期间累积来源不明的财富。参议院今天经过多轮表决后，有14名参议员投票认定莎拉有罪，达到裁决的三分之二多数票门槛。
+发布： 18 Dec 2026 14:54
 
-这意味，被视为2028年总统热门人选的莎拉将被解除副总统职务，并将被禁止竞选公职。
+非洲国家卢旺达预计，将在明年中开始接收来自欧盟五国首批庇护申请遭驳回的移民。不过这项遣返计划引起人权组织反弹，担忧移民的人权可能受到侵犯。
 
-莎拉并未出席今天（17日）的弹劾程序。她否认有任何不当行为，并形容这场弹劾审讯是“政治迫害”。
+卢旺达内政部长比鲁塔，星期四在记者会上表示，卢旺达同德国、丹麦、奥地利，荷兰和希腊计划在明年1月签署合作备忘录，之后再分别签署双边协议。卢旺达预计明年中开始，以试点方式接收首批移民，但并未确定具体人数。
 
-標籤：弹劾案、菲律宾副总统莎拉、impeachment
+参与计划的欧洲五国11月时宣布，将把已经用尽所有申请庇护途径，但都被驳回的移民转送到卢旺达。移民可以选择返回原籍国或留在卢旺达。
+
+希腊政府这个月初曾透露，首批行动预计将在明年4月启动。这也是欧盟强制遣返和加强遏止非法移民行动的一部分。
+
+不过计划招来人权组织批评，指卢旺达长期存在打压异见人士，限制政治自由等问题，遭遣返的移民可能遭受不当对待。
+
+遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fyujianai_ep14_web_thumbnail_clean_-_seh_hoon_lee.jpg%3Fitok%3DrGBj3hKv&q=75" alt="遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？"></div>
+
+標籤：移民、immigrants、非法移民、卢旺达难民、卢旺达
 
 
 ---
@@ -1014,7 +1168,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_12.55.33_pm.png%3Fitok%3DZ4cljtIy&q=75" alt="梁杰财。（图：《侨报网》）"></div><p align="center"><em>梁杰财。（图：《侨报网》）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_12.55.33_pm.png?w=1200&ssl=1&quality=75" alt="梁杰财。（图：《侨报网》）"></div><p align="center"><em>梁杰财。（图：《侨报网》）</em></p>
 
 在美国地铁上遭暴力攻击致死的华裔厨师梁杰财，将在美国时间星期五（18日）早上举行葬礼，其中早上8点（新加坡时间星期五晚上9点）到11点将开放给民众公祭和吊唁。
 
@@ -1033,6 +1187,10 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 案件引发社会对未成年人涉及暴力罪案应承担多大法律责任的讨论，也引起公众对纽约地铁治安的关注。美国多地及其他地区也有民众举行集会，要求为梁杰财讨回公道。
 
 报道说，三名青少年嫌犯的法庭审理目前正在进行中。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：梁杰财、华裔厨师遇袭、葬礼
 
@@ -1112,6 +1270,10 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 除了疫情期间，这是自2011年以来的最低年度增幅。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：永久居民、permanent resident、移民、澳洲
 
 
@@ -1147,6 +1309,10 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 巴西卫生部表示，当局正同日本一家疫苗制造商展开磋商，增加疫苗供应量，同时也在推进自主研发和生产疫苗的项目。
 
 猴痘主要通过密切接触传播，患者一般会出现类似流感的症状，皮肤也会出现脓疱。在罕见情况下，猴痘可能致命，尤其是对免疫力低下的人士。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：mpox、猴痘、死亡病例、巴西
 
@@ -1190,6 +1356,10 @@ TikTok最迟明年5月须提交整改计划，否则每天可再被罚全球平�
 
 她表示，TikTok只是第一步，接下来也必须处理Instagram、Facebook及Snapchat等美国社交平台的成瘾功能，无论谁担任总统，在欧洲经营业务就必须遵守欧洲的规定。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：TikTok、违反数字内容规则、重罚、欧盟委员会
 
 
@@ -1217,6 +1387,10 @@ Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（P
 扎克伯格在美国时间星期四，在自家的社交媒体Instagram发文宣布喜讯，并上传夫妇俩和宝宝的多张合照。他和妻子一个星期前刚宣布怀上第四胎。
 
 扎克伯格没有透露宝宝的出生日期和时间，只在留言区表示，Leo刚好在佳节前报到。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：Mark Zuckerberg、扎克伯格、Facebook、新生儿、美国
 
@@ -1260,6 +1434,10 @@ Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（P
 
 不过，餐馆环境与气氛的评分相对较低，分别为3.39分，部分食客称赞螃蟹新鲜、价格实惠，也有人认为店内装潢及环境较为简陋。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：Japan、餐馆、熊本县、外国人、价格
 
 
@@ -1295,44 +1473,6 @@ Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（P
 有关方案的细节仍在敲定中，可能有所调整。
 
 標籤：黄仁勋婚外情、NVIDIA、英伟达、人工智能晶片、美国
-
-
----
-### 调查报告出炉 指警力部署和枪械执照审批存不足
-
-*2026-12-18 10:53｜8world*
-
-摘要：澳洲皇家委员会调查悉尼邦迪海滩枪击案，认为无足够依据认定情报疏漏，但警方部署和枪械执照审批有不足。
-
-报告提出74项建议，包括提升警队应对突发袭击能力，并为刑事情报系统开发数据分析和AI工具。
-
-总理阿尔巴尼斯原则上支持所有建议；枪击案造成16死57伤，嫌犯面对谋杀和恐怖主义等78项控状。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-14t065303z_2053932177_rc2h7pa8m23a_rtrmadp_3_australia-crime-bondi.jpg%3Fitok%3DGvz8bs40&q=75" alt="民众在本月14日献上献花哀悼遇难者。（图：路透社）"></div>
-
-民众在本月14日献上献花哀悼遇难者。（图：路透社）
-
-澳大利亚皇家委员会调查去年悉尼邦迪海滩枪击案后指出，没有足够依据认定情报工作出现疏漏，但警方在警力部署和枪械执照审批方面存在不足。
-
-《路透社》报道，皇家委员会今天（18日）公布长达1000页的调查报告，指警方在枪械执照审批和公共活动保安方面存在缺失。
-
-委员会提出74项建议，包括要求澳洲各地警队加强应对突发袭击的能力，并优先拨款，为全国刑事情报系统开发先进的数据分析和人工智能工具。
-
-委员会也建议加强警员应对反犹太主义的培训，并投入足够资源，保护犹太社群的宗教场所、学校、文化设施和公共活动，同时加强社区支援工作。
-
-澳洲总理阿尔巴尼斯表示，政府原则上支持委员会提出的所有建议，并将征询犹太社群的意见，制定更全面的应对措施。
-
-阿尔巴尼斯强调，无论反犹太主义源自极左翼、极右翼还是其他极端主义势力，都必须根除。调查报告清楚显示，当局必须采取更多行动，全国上下也必须共同努力。
-
-去年12月14日发生的枪击案造成16人死亡、57人受伤，引发社会要求加强打击反犹太主义的呼声。
-
-澳洲政府今年1月成立皇家委员会，调查这起枪击案。当局指涉嫌干案的一对父子受到极端组织伊斯兰国的影响。目前仍在押的嫌犯面对谋杀和干犯恐怖主义行为等78项控状。
-
-標籤：邦迪海滩枪击案、gun shooting、枪击、Bondi Beach、澳洲
 
 
 ---
@@ -1374,6 +1514,10 @@ Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（P
 
 这起事件引起不少网民批评男子行为失礼，表示“好丢人”“搭飞机最害怕遇到这种人”。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：香港快运航空、闹事、付费、廉价航空
 
 
@@ -1405,6 +1549,10 @@ Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（P
 鸿海表示，因这起案件已进入司法程序，现阶段不便进一步说明，但目前营运一切正常，并未受此事件影响。
 
 据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币万元（约万新元）。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：台湾、Taiwan、鸿海集团、鸿佰科技、英伟达、晶片、中国、China、香港、Hong Kong
 
@@ -1462,6 +1610,10 @@ Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（P
 
 目前，武汉儿童医院的专科护理团队也通过远程指导，为当地医护人员提供技术支援，持续跟进男婴的康复情况。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：中国、wuhan、早产儿、先天性疾病、手术
 
 
@@ -1498,6 +1650,10 @@ Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（P
 
 香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：个资外泄、personal information、information leaking、网络攻击、香港
 
 
@@ -1523,6 +1679,10 @@ Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（P
 华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
 
 外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：华春莹、新闻发言人、外交部、中国
 
@@ -1604,6 +1764,10 @@ Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（P
 
 她坦言，三姐妹过去过于关注自己的生活和家庭，忽略了母亲的处境。她们不禁反思，如果当年能更坚决地劝母亲转行，并为她提供更稳定的经济支持，这场悲剧是否就有可能避免。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：性工作、卖淫、勒毙、单亲妈妈、中国
 
 
@@ -1641,6 +1805,10 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 检方指，广州华多通过上述方式控制欢聚集团，再通过新加坡的 JOYY 公司辗转投资 6 家公司，最终由注册在英属维京群岛的 TF 公司入主 SHOPLINE 。
 
 检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：台湾、Taiwan、起诉、中国、china investor
 
@@ -1682,6 +1850,10 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：河北、中国、China、Hebei
 
 
@@ -1711,6 +1883,10 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 另外，黄金交易所正研究如何以更低成本、更短时间，将黄金运往中国大陆提炼和提纯，再运回香港出售。
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：黄金、Gold、Hong Kong、香港
 
@@ -1760,6 +1936,10 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
 
@@ -1794,6 +1974,10 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 这名人士坦言，选举结束后，国民党的资金几乎已经耗尽。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：国民党、财务困境、薪水、郑丽文
 
 
@@ -1825,6 +2009,10 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 案件经过52天审讯后，陪审团一致裁定邝球和蔡天凤的前大伯邝港杰，并以七比一的多数票，裁定前夫邝港智罪成。
 
 法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：名媛蔡天凤碎尸案、谋杀罪、Murder、上诉、香港
 
@@ -1858,6 +2046,10 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 日本央行行长植田和男（Kazuo Ueda）预计将召开记者会，说明这次加息的决定。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
+
 標籤：raise interest、加息、日本央行、japan central bank
 
 
@@ -1883,5 +2075,9 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 其中，英伟达的股价飙涨11.7%，这是上个月23日公司首席执行官黄仁勋复职以来的最大涨幅。
 
 道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=1200&ssl=1&quality=75" alt="未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
 
 標籤：华尔街股市、Wall Street stock、stock market、美国

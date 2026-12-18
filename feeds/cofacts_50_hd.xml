@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-18T08:07:20.163000+00:00</updated>
+  <updated>2026-12-18T08:20:41.505000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/3sgjawg9e08u9</id>
+    <title>https://vivatok.com/x22/%E5%90%B3%E9%87%91%E8%9F%AC</title>
+    <updated>2026-12-18T08:20:41.505000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://vivatok.com/x22/%E5%90%B3%E9%87%91%E8%9F%AC
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3sgjawg9e08u9"/>
+    <summary>https://vivatok.com/x22/%E5%90%B3%E9%87%91%E8%9F%AC</summary>
+    <published>2026-12-18T08:20:41.505000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/35hjkxc7szvsw</id>
     <title>涉吸金9.3億！「ZONE Wallet」負責人潛逃　11幹部聲押禁見 | TVBS | LINE TODAY</title>
@@ -1641,18 +1654,5 @@
     <link href="https://cofacts.tw/article/24ndezrmyqjmo"/>
     <summary>https://youtube.com/shorts/EyPRWgwErGo</summary>
     <published>2026-12-17T14:37:32.103000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2cbuxhgqbzrz</id>
-    <title>https://www.facebook.com/share/v/1ESyvrj9bV/</title>
-    <updated>2026-12-17T14:13:56.291000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1ESyvrj9bV/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2cbuxhgqbzrz"/>
-    <summary>https://www.facebook.com/share/v/1ESyvrj9bV/</summary>
-    <published>2026-12-17T14:13:56.291000+00:00</published>
   </entry>
 </feed>

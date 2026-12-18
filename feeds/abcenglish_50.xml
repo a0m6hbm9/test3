@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T08:10:54+00:00</updated>
+  <updated>2026-12-18T08:34:08+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-2/107516586</id>
+    <title>Quick hits: Another Smudge spectacular as Latham gives him a life</title>
+    <updated>2026-12-18T08:34:08+00:00</updated>
+    <content type="html"><![CDATA[<p>Steve Smith's glorious catch in the first session is made all the more painful for New Zealand as Tom Latham drops his opposing captain late on day two. Here are the quick hits from the second Test at the Adelaide Oval.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-2/107516586"/>
+    <summary>Steve Smith's glorious catch in the first session is made all the more painful for New Zealand as Tom Latham drops his opposing captain late on day two. Here are the quick hits from the second Test at the Adelaide Oval.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-18T08:34:08+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/property-group-seeks-buyer-for-david-jones-rundle-mall-store/107518724</id>
     <title>Landlord seeks to keep Rundle Mall's David Jones store open</title>
@@ -26,7 +38,7 @@
     <title>Breaking: Nearly 5,000 people affected by AMP Bank cyber attack</title>
     <updated>2026-12-18T07:58:55+00:00</updated>
     <author>
-      <name>Nassim Khadem</name>
+      <name>Nassim Khadem and Yiying Li</name>
     </author>
     <content type="html"><![CDATA[<p>Financial services giant AMP Bank is the latest victim of Australian businesses targeted by cybercriminals, with the data of nearly 5,000 people leaked.
 </p>]]></content>
@@ -191,7 +203,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/helen-haines-updates-supporters-on-rehabilitation/107518192</id>
-    <title>Helen Haines describes her recovery as the toughest battle of her life</title>
+    <title>Helen Haines describes recovery as 'toughest battle of my life'</title>
     <updated>2026-12-18T05:52:25+00:00</updated>
     <content type="html"><![CDATA[<p>The federal MP says she's determined to remain optimistic as she continues rehabilitation for her injuries after being hit by a car outside her electoral office in October.
 </p>]]></content>
@@ -362,19 +374,5 @@
     <category term="Road Accidents and Incidents"/>
     <category term="Police"/>
     <published>2026-12-18T04:42:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/nsw-alleged-netball-antisemtism-court-jody-scarcella/107516300</id>
-    <title>Woman accused of antisemitic comment on netball court pleads not guilty</title>
-    <updated>2026-12-18T04:27:06+00:00</updated>
-    <author>
-      <name>Jamie McKinnell</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Sydney woman's defence team argues she was subject to a "public hearing on the court" and questioned the reliability of witness statements.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/nsw-alleged-netball-antisemtism-court-jody-scarcella/107516300"/>
-    <summary>The Sydney woman's defence team argues she was subject to a "public hearing on the court" and questioned the reliability of witness statements.</summary>
-    <category term="Courts"/>
-    <published>2026-12-18T04:27:06+00:00</published>
   </entry>
 </feed>
