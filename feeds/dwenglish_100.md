@@ -1,3 +1,13 @@
+### New York: 15-year-old girl bailed in Jacky Liang murder case
+
+*2026-12-18 01:52*
+
+A girl suspected of involvement in the death of Chinese cook Liang Jiecai has been released, pending trial. The teen is not accused of murder but of attempted assault, menacing and not paying for the subway.
+
+標籤：News
+
+
+---
 ### US Commerce chief Howard Lutnick denies criticism over Nvidia scandal
 
 *2026-12-17 23:36*
@@ -985,13 +995,3 @@ US automaker Ford built cars in Cologne for nearly 100 years. By June 2028, that
 Looksmaxxing starts with skin care and the gym. For some young men, it ends with starvation, steroids and hitting their own faces. A researcher explains why they do it — and when it turns dangerous.
 
 標籤：Science
-
-
----
-### A lesson for Netflix: Why ancient statues have small penises
-
-*2026-12-02 12:28*
-
-Netflix has been slapped with a huge fine for a joke about the short penis of Michelangelo's David. If the film producers had lived in ancient times, their judgment of the penis's length would likely have been different.
-
-標籤：Culture

@@ -680,7 +680,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-19-22-3.png&q=75" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div><p align="center"><em>国会主席陈青敏：不让实践等体制 不让体制等国会</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
@@ -946,7 +946,7 @@
 
 国会主席陈青敏：不让实践等体制 不让体制等国会
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
@@ -1022,7 +1022,7 @@
 
 国会主席陈青敏：不让实践等体制 不让体制等国会
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
@@ -1098,7 +1098,7 @@
 
 国会主席陈青敏：不让实践等体制 不让体制等国会
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
@@ -1204,7 +1204,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-22-43-43.png&q=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
@@ -1256,7 +1256,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-22-43-43.png&q=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
@@ -1332,7 +1332,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
@@ -1394,7 +1394,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
@@ -1478,7 +1478,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
@@ -1586,19 +1586,19 @@
 
 由此可见，新阶段九龙江三角洲的发展不仅要继续发挥农业优势，更要加快向生态农业、多元价值农业、精深加工、海洋经济、物流、科技和创新领域转型。其中，区域联动成为将各自优势转化为整体合力的重要条件；各增长极、重点城市、经济走廊以及生产和服务中心则应纳入统一的发展格局。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2Fmm112-10-19-9.jpg&q=75" alt="芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/02/mm112-10-19-9.jpg?w=800&ssl=1&quality=75" alt="芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2Fvna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg&q=75" alt="拔河——连接多元文化的遗产"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/04/vna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg?w=800&ssl=1&quality=75" alt="拔河——连接多元文化的遗产"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/16-8-59-4.jpg?w=800&ssl=1&quality=75" alt="2027 APEC年：越南为塑造区域议程作出贡献"></div><p align="center"><em>2027 APEC年：越南为塑造区域议程作出贡献</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/29/vnanet-thang-lng29-14-44-41.jpg?w=800&ssl=1&quality=75" alt="传统武术——连接越南与世界的新桥梁"></div><p align="center"><em>传统武术——连接越南与世界的新桥梁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F26%2Fwww26-12-41-19.jpg&q=75" alt="烟火气里的无界课堂"></div><p align="center"><em>烟火气里的无界课堂</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/26/www26-12-41-19.jpg?w=800&ssl=1&quality=75" alt="烟火气里的无界课堂"></div><p align="center"><em>烟火气里的无界课堂</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F24%2Ftbt24-15-39-53.jpg&q=75" alt="越南文化日：构筑越南价值"></div><p align="center"><em>越南文化日：构筑越南价值</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/24/tbt24-15-39-53.jpg?w=800&ssl=1&quality=75" alt="越南文化日：构筑越南价值"></div><p align="center"><em>越南文化日：构筑越南价值</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F29%2F1429-15-29-13.jpg&q=75" alt="南部高棉族的史诗舞蹈与神话面具"></div><p align="center"><em>南部高棉族的史诗舞蹈与神话面具</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/29/1429-15-29-13.jpg?w=800&ssl=1&quality=75" alt="南部高棉族的史诗舞蹈与神话面具"></div><p align="center"><em>南部高棉族的史诗舞蹈与神话面具</em></p>
 
 標籤：培育新动能推动九龙江三角洲 可持续发展
 
@@ -1764,7 +1764,7 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/117-22-52-24.png?w=800&ssl=1&quality=75" alt="培育新动能推动九龙江三角洲 可持续发展"></div><p align="center"><em>培育新动能推动九龙江三角洲 可持续发展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2Fmm112-10-19-9.jpg&q=75" alt="芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/02/mm112-10-19-9.jpg?w=800&ssl=1&quality=75" alt="芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2Fvna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg&q=75" alt="拔河——连接多元文化的遗产"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
 
@@ -1868,7 +1868,7 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/117-22-52-24.png?w=800&ssl=1&quality=75" alt="培育新动能推动九龙江三角洲 可持续发展"></div><p align="center"><em>培育新动能推动九龙江三角洲 可持续发展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2Fmm112-10-19-9.jpg&q=75" alt="芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/02/mm112-10-19-9.jpg?w=800&ssl=1&quality=75" alt="芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2Fvna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg&q=75" alt="拔河——连接多元文化的遗产"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
 
@@ -2746,7 +2746,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-22-43-43.png&q=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
@@ -2820,7 +2820,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
@@ -2890,7 +2890,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-18T08:57:00+00:00</updated>
+  <updated>2026-12-18T09:58:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -21,9 +21,11 @@
 </p>
 <p>(澳門電台消息) 持續受東北季風影響，本澳今日 (18日) 間中有雨，天氣清涼，氣溫乎介 15至18℃。氣象局預測冷鋒明日抵達華南沿岸，雨勢將漸轉頻密，氣溫顯著下降，明晚降至最低約 11℃；下週初天氣寒冷，展望下週中期氣溫略為回升。
 </p>
-<p>根據天氣預報，本澳明日起降溫，週日回歸紀念日及下週一最低溫 8℃，下週三回升至 15℃。 (何嘉敏  歐婉姍)
+<p>氣象局已發出降溫提示，預料本澳 48小時內大幅顯著降溫，呼籲市民及時添衣，注意保暖。根據天氣預報，週日回歸紀念日及下週一最低溫 8℃，下週三回升至 15℃。 (何嘉敏  歐婉姍)
 </p>
-<p>音頻: 氣象局氣象高級技術員張展超講述天氣預測
+<p>註:此稿於 09:22增加氣象局提示。
+</p>
+<p>音頻: 氣象局氣象高級技術員張展超講述天氣預測<br/>
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1274127"/>
     <published>2026-12-18T08:06:00+00:00</published>
@@ -49,6 +51,24 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1272657"/>
     <published>2026-12-14T14:36:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1274148</id>
+    <title>普京斥歐洲遏俄政策屬侵略性行動</title>
+    <updated>2026-12-18T09:58:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdf7ca2c86ef24291fee939315eba4d2b.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 俄羅斯總統普京批評歐洲國家藉渲染“俄羅斯威脅論”掩蓋自身發展問題，持續推行遏制俄羅斯的政策，是對俄方的侵略性行動。
+</p>
+<p>普京當地週四 (17日) 出席國防部擴大會議時，駁斥歐洲宣稱俄方或自 2029年起入侵北約國家的說法無稽。他指出，北約系統性在俄邊境附近部署進攻性武器，更在北約官方文件中將俄羅斯明確列為長期威脅，俄方面臨外部威脅，將繼續增強陸軍和海軍的能力。普京指示國防部籌備軍事基礎設施，以便在北約新成員國邊境附近增兵，強調與侵略意圖無關，而是回應北約軍事擴張。
+</p>
+<p>普京並要求武裝部隊加速軍事化轉型、改進防空及導彈防禦系統、加快在決策支持等系統應用人工智能技術。他又稱，首個裝備“薩爾馬特”核導彈系統的軍團已進入戰備值班狀態。 (歐婉姍  何嘉敏)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1274148"/>
+    <published>2026-12-18T09:58:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1274133</id>
@@ -981,21 +1001,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1273929"/>
     <published>2026-12-17T17:46:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1273911</id>
-    <title>內地將有新一輪雨雪冰凍天氣</title>
-    <updated>2026-12-17T17:40:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F645c26b188f906ad35c81e48e0bb3843.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 中央氣象台預報，今日晚間至週六 (17日至19日) 日間，黃河以南地區還將有 1次雨雪冰凍天氣，最強降雪時段為明日(18日)晚間至週六。中央氣象台已發布低溫藍色預警。
-</p>
-<p>中央氣象台首席預報員稱，新一輪過程有幾個顯著特點，分別為影響範圍廣、降雪量較大、伴有複雜的雨雪相態轉換，並且與早前的強雨雪冰凍區高度重疊。由於前期部分地區積雪和凍雨尚未融化，疊加新一輪雨雪，致災風險將進一步增加。受冷空氣和雨雪共同影響，未來 3天西北地區東部、東北地區、黃淮南部及以南部分地區氣溫還將下降 4℃至 8℃，局地降溫 10℃以上。(黃彩嬋  林智文)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1273911"/>
-    <published>2026-12-17T17:40:00+00:00</published>
   </entry>
 </feed>

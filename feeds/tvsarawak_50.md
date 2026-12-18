@@ -142,6 +142,26 @@
 
 
 ---
+### 济兴善社迎创社2周年 三庆大典传递慈善温情
+
+*2026-12-17 10:00｜Jeeridyne*
+
+（古晋17日讯）秉持“悲天悯人，崇德行善”精神，古晋德教会济兴善社将于2027年1月9日举办创社两周年庆典，并举行祭祀祈福、中医赠医施药及福利慈善布施三庆大典，以实际行动传递关爱，造福有需要的民众。
+
+在社长陈瑞兴领导下，济兴善社目前正积极展开各项筹备工作，并广邀社会贤达及热心公益人士参与，共同推动社区慈善事业。
+
+济兴善社宣教兼赠医施药筹委陈中兴今日分别礼貌拜会古晋北市行政委员薛华东及甲必丹拿督刘思乐，并移交庆典嘉宾请柬。
+
+值得一提的是，届时将邀请由台湾许国模医师率领的安康国际中医团队，携手本地医师为有需要民众提供免费中医服务，弘扬医者仁心精神。
+
+此外，有关活动也获得中发药业集团（TH Group）赞助“脱苦宝消炎镇痛风湿膏”（NEOBUN）药贴，并将于活动当天免费派发给有需要民众。
+
+薛华东与刘思乐也对济兴善社创社近两年来积极推广德教文化、关怀弱势群体，以及深入社区和甘榜举办中医义诊活动的善举给予肯定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-4.19.13-PM.jpeg&q=75" alt="济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。"></div><p align="center"><em>济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。</em></p>
+
+
+---
 ### PRU-16: GPS tidak memihak kepada blok politik Semenanjung
 
 *2026-12-17 05:15｜更新：2026-12-17 06:33｜Ahmad Burhanuddin*
@@ -165,26 +185,6 @@ Bagaimanapun, beliau menyifatkan tindakan Parti Tindakan Demokratik (DAP) bertan
 Beliau turut berharap parti-parti berkenaan mengekalkan pendekatan tersebut pada PRU-16 bagi memberi ruang kepada rakyat Sarawak menentukan hala tuju dan masa depan mereka sendiri.
 
 “Jika mereka memilih untuk tidak bertanding menentang kita pada pilihan raya negeri lalu, diharapkan pendekatan sama diteruskan pada PRU akan datang. Biarlah rakyat Sarawak menentukan hala tuju dan masa depan mereka sendiri,” ujarnya. – TVS
-
-
----
-### 济兴善社迎创社2周年 三庆大典传递慈善温情
-
-*2026-12-17 10:00｜Jeeridyne*
-
-（古晋17日讯）秉持“悲天悯人，崇德行善”精神，古晋德教会济兴善社将于2027年1月9日举办创社两周年庆典，并举行祭祀祈福、中医赠医施药及福利慈善布施三庆大典，以实际行动传递关爱，造福有需要的民众。
-
-在社长陈瑞兴领导下，济兴善社目前正积极展开各项筹备工作，并广邀社会贤达及热心公益人士参与，共同推动社区慈善事业。
-
-济兴善社宣教兼赠医施药筹委陈中兴今日分别礼貌拜会古晋北市行政委员薛华东及甲必丹拿督刘思乐，并移交庆典嘉宾请柬。
-
-值得一提的是，届时将邀请由台湾许国模医师率领的安康国际中医团队，携手本地医师为有需要民众提供免费中医服务，弘扬医者仁心精神。
-
-此外，有关活动也获得中发药业集团（TH Group）赞助“脱苦宝消炎镇痛风湿膏”（NEOBUN）药贴，并将于活动当天免费派发给有需要民众。
-
-薛华东与刘思乐也对济兴善社创社近两年来积极推广德教文化、关怀弱势群体，以及深入社区和甘榜举办中医义诊活动的善举给予肯定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-4.19.13-PM.jpeg&q=75" alt="济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。"></div><p align="center"><em>济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。</em></p>
 
 
 ---

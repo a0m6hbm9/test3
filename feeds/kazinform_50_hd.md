@@ -476,6 +476,8 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 木合塔尔 哈力木拉 编译
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+
 
 ---
 ### 琼布拉克领跑全球山地度假胜地排名
@@ -955,6 +957,8 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 美国众议院曾于12月9日一致通过该法案的另一版本。由于参议院对部分条款作出修改，法案仍需提交众议院重新审议，并经美国总统签署后方可正式生效。
 
 木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---

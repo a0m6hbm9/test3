@@ -28,6 +28,118 @@ Ecolife 安忠项目正在加快施工进度。
 
 
 ---
+### “500昼夜行动”第二阶段2027年目标任务
+
+*2026-12-18*
+
+“500昼夜行动”第二阶段2027年目标任务
+
+2026年12月18日 星期五 09:10
+
+(北宁报网）2027年，越南将继续开展烈士遗骸搜寻和归集工作，完成已实施排雷作业区域的烈士遗骸搜寻和归集任务，并加快烈士遗骸样本DNA鉴定进度。
+
+<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/18/ct2.jpg"></div>
+
+昼夜行动第二阶段年目标任务-postid460488.bbg
+
+標籤：“500昼夜行动”第二阶段2027年目标任务
+
+
+---
+### 越南会安入选年底婚礼季热门目的地榜单
+
+*2026-12-18*
+
+(北宁报网）岘港市会安入选安可达（Agoda）为新婚夫妇推荐的亚洲六大浪漫目的地。这座古镇近期也迎来了一家国际度假品牌的入驻，推出面向婚庆旅游的特色产品。
+
+<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/18/dl.jpg"></div>
+
+12月15日，在线旅游平台安可达公布了面向计划于2027年春季度蜜月的新婚夫妇的六大理想目的地榜单。越南共有会安、大叻和富国三个代表入选，与日本京都、印度尼西亚巴厘岛和泰国清迈并列。
+
+安可达表示，古镇的静谧韵味和浓厚的怀旧氛围，使会安对喜爱文化与历史的新婚夫妇具有独特魅力。游客可以欣赏再现昔日商港历史脉络的实景演出《会安记忆》，或在夜幕降临时泛舟淮河、放河灯。除了文化遗产资源外，会安还具备在单一行程中融合多种旅游业态的优势，涵盖海滨度假、探访传统手工艺村落及品尝当地美食等。
+
+同日，万豪国际集团在大门（Cửa Đại）海滩畔正式开业会安万豪度假酒店（Hoi An Marriott Resort & Spa）。这是万豪酒店品牌在会安布局的首家度假村，也是该品牌在越南的第四家酒店。除服务度假游客外，该度假村还瞄准婚庆旅游细分市场，设有面积达762平方米的宴会厅，活动场地总面积超过1000平方米。
+
+万豪国际集团负责越南市场的副总裁桑德·洛伊恩（Sander Looijen）表示，该品牌入驻会安恰逢越南旅游业蓬勃发展。入住该度假村的游客既可享受海滨休憩时光，又可便捷探访古镇及各处历史遗迹。
+
+越南的另外两个入选目的地也各具优势。林同省大叻以凉爽的天气、松林环绕的山丘、追云体验以及亲近自然的度假方式吸引游客。安江省富国从11月至次年4月进入旱季，非常适合海滨度假、乘游艇观赏日落以及享用海边晚餐等活动。（完）
+
+<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/18/kt1.jpg"></div>
+
+<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/18/ct1.jpg"></div>
+
+<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/17/ct2.jpg"></div>
+
+標籤：越南会安入选年底婚礼季热门目的地榜单
+
+
+---
+### 2026年经济与2027年展望：越南汽车市场电动化车型渐成主流
+
+*2026-12-18*
+
+2026年经济与2027年展望：越南汽车市场电动化车型渐成主流
+
+(北宁报网）2026年，越南汽车市场呈现出三大显著变化：汽车销量规模持续扩大，品牌间竞争日趋激烈，产品结构向电动化方向转变。
+
+<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/18/kt.jpg"></div>
+
+汽车专家、Otofun论坛管理员成黎表示，2026年市场主要有三大看点：消费规模持续扩大、品牌间竞争愈发激烈以及产品结构向绿色节能方向转型。值得关注的是，中国汽车品牌的深度参与正对长期在越南占据优势地位的日系、韩系和美系车企形成更大压力。特别是2026年，一家中国汽车品牌在越南投资建设的首座汽车制造厂正式竣工，体现出中国车企在越布局从进口分销向投资生产延伸的趋势。
+
+与此同时，产品结构在动力技术方面日益多元化。除燃油车外，纯电动车、混合动力车以及增程式电动车（REEV）不断增多。比亚迪（BYD）越南公司首席执行官武明力透露，2026年前10个月初步数据显示，越南汽车市场同比增长约23%；新能源汽车占据51%的市场份额，高于传统汽车的49%。其中，纯电动车和混合动力车增长超过70%，插电式混合动力车（PHEV）更是增长超过170%。
+
+业内专家认为，鼓励绿色转型的政策、多元化的产品供应以及价格竞争是支撑购买力的重要因素。众多车企推出的优惠、降价以及最高可达100%的车辆登记费补贴等优惠降低了购车成本，而新设计与新技术也进一步带动了购车和换车需求。
+
+根据越南汽车制造商协会（VAMA）、VinFast以及现代成功最新公布的数据，截至2026年11月底，上述三方累计销量达600286辆。其中，VAMA达337587辆，VinFast达220028辆，现代成功达42671辆。上述数据仅反映这三大企业集团的销售情况，尚未涵盖全市场总量。
+
+汽车专家世达预测，在年末降价促销及购置税补贴政策的推动下，2026年全年越南汽车市场总销量在保守情景下可达约65万辆，在乐观情景下有望接近70万辆。
+
+2027年，成黎预计越南汽车市场销量有望较2026年增长约15%至20%。其中，SUV、城市跨界车（Crossover）以及纯电、混动、增程等电动化车型被认为具有较强的市场吸引力。节能车型凭借较低的运营成本，在营运交通客户群体中也具备拓展潜力。
+
+除购买力外，充电基础设施仍是制约纯电动车和增程式电动车普及的挑战。成黎认为，相关基础设施网络需要进一步协调、完善，才能让消费者安心选择和使用电动化车型。明年另一项值得关注的竞争趋势是售后服务。承诺长期投资、拥有完善保修和保养体系的品牌，将在留住客户方面占据优势。
+
+预计2027年越南汽车市场将继续扩大，并加速向节能车型转型。然而，实际增长空间仍将在很大程度上取决于市场购买力、利率水平、电动车配套基础设施以及各品牌的长期竞争力。（完）
+
+<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/18/ct1.jpg"></div>
+
+<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/17/ct2.jpg"></div>
+
+<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/17/ct1.jpg"></div>
+
+標籤：2026年经济与2027年展望：越南汽车市场电动化车型渐成主流
+
+
+---
+### 越南国会主席陈青敏会见印度尼西亚驻越南大使
+
+*2026-12-18*
+
+(北宁报网）12月17日下午，越南国会主席陈青敏在国会大厦会见了印度尼西亚驻越南特命全权大使亚当·穆拉瓦尔曼·图吉奥（Adam Mulawarman Tugio）。
+
+<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/18/ct1.jpg"></div>
+
+越南国会主席陈青敏会见印度尼西亚驻越南大使亚当·穆拉瓦尔曼·图吉奥。
+
+越南国会主席陈青敏欢迎亚当·图吉奥赴越履新，并相信凭借丰富的经验和广博的知识，亚当·穆拉瓦尔曼·图吉奥大使将为推动双边关系发展作出积极贡献。
+
+国会主席陈青敏对越南与印尼传统友谊和全面战略伙伴关系持续强劲发展感到高兴。他评价称，经济合作继续是两国关系中的亮点，尤其是2026年前11个月双边贸易额达到182.5亿美元，已超过双方此前设定的2028年前达到180亿美元的目标。2026年，印度尼西亚企业对越投资17.4亿美元，与此同时，越南多家大型集团也已在印尼开展投资。国会主席建议双方继续有效推动国防、安全、科学技术、海洋合作、旅游等其他领域的合作。
+
+关于议会合作，国会主席陈青敏建议双方在2023年8月签署的合作协议基础上，加强各级代表团及专门机构之间的互访交流，分享在立法、监督和决定国家重大问题方面的经验；同时介绍越南国会已于2026年6月成立越南与印尼友好议员小组，建议双方推进议员特别是青年议员之间的交流活动。
+
+亚当·图吉奥大使强调印度尼西亚政府高度重视由胡志明主席与苏加诺（Sukarno）总统奠定基础、经两国历代领导人和人民精心培育的传统友谊和全面战略伙伴关系。亚当·图吉奥大使感谢越南国会及有关部委近年来给予的支持，其中包括配合印尼驻越南大使馆在广宁举办“2026年相约印尼”等重要活动，为拓展两国部委间关系和促进企业对接作出了贡献。
+
+亚当·图吉奥大使高度评价越南航空公司的活力，其中包括越捷航空公司（Vietjet Air）即将开通岘港至雅加达的直飞航线，为便利经贸往来和促进旅游业发展作出贡献。他表示，印度尼西亚愿同越南分享经验，支持越南发展清真产业，以满足印度尼西亚市场需求并参与全球清真经济。（完）
+
+<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/17/ct2.jpg"></div>
+
+<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/17/ct1.jpg"></div>
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/vh1.jpg?w=800&ssl=1&quality=75"></div>
+
+標籤：越南国会主席陈青敏会见印度尼西亚驻越南大使
+
+
+---
 ### 黎明兴总理：将体制打造成为国家动力、资源和竞争优势
 
 *2026-12-17*
@@ -65,132 +177,6 @@ Ecolife 安忠项目正在加快施工进度。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh-copy-1.jpg&q=75"></div>
 
 標籤：黎明兴总理：将体制打造成为国家动力、资源和竞争优势
-
-
----
-### 2027年越南APEC年标志与识别系统
-
-*2026-12-17*
-
-2026年12月17日 星期四 15:50
-
-(北宁报网）2027年越南APEC年标志与识别系统紧扣“共建自立自强、创新创意与共同繁荣的新纪元”主题，以越南莲花形象为灵感，是民族文化认同、APEC合作精神与地区发展愿景的和谐结合，传达APEC年主题。该标志设计深刻体现APEC合作精神，即推动亚太地区团结、自强、经济联通与共同繁荣；同时完整反映一个文化底蕴深厚、创新进取、奋发崛起的越南形象。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct-copy-1.jpg&q=75"></div>
-
-年越南年标志与识别系统-postid460439.bbg
-
-標籤：2027年越南APEC年标志与识别系统
-
-
----
-### 发挥侨胞作用，传播国家软实力
-
-*2026-01-07*
-
-(北宁报网）婉转的官贺民歌、飘逸的传统奥黛、每个家庭中延续的越南语，抑或端上国际餐桌的一碗越南河粉等，正不断拉近越南文化与世界友人的距离。在对外融入与民族文化推广中充分发挥侨胞的作用，是当前凝聚合力、提升国家软实力的重要要求之一。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fvh1.jpg&q=75"></div>
-
-值此第五届全球海外越南人会议之际，优秀侨胞代表团前往北宁省都庙上香，欣赏官贺民歌，了解东湖画，并体验当地传统手工艺村。
-
-在寻根之旅中，旅法越侨作家、翻译家Hiệu Constant表达了对北宁官贺民歌的深厚情感。迄今已翻译50多部作品的Hiệu Constant作家，在向两国读者介绍彼此文学方面发挥了重要的桥梁作用。
-
-意大利—越南文化桥梁协会主席、讲师黎氏碧香分享了将官贺民歌引入外国大学生课堂的教学经验，并强调了社区联动在文化推广中的强大力量。
-
-这也是本次关于发挥侨胞“文化大使”作用的专题研讨会的重点议题，共有来自各部委、地方及优秀侨胞代表约200人与会。
-
-伴随着2026年1月7日关于文化发展的第80-NQ/TW号决议，旅居全球130多个国家和地区的650多万越南侨胞被确定为传播民族价值、助力提升国家软实力的重要资源。
-
-近期，海外越南人社群的实践活动在传承越南语、保护民族本色、推广传统文化以及对接国际创意资源等方面，持续取得诸多务实成果。
-
-在英国，黄氏海霞女士于2026年9月在伦敦发起了“奥黛时装周”系列活动，借此为推广丝绸、手工艺品、文化旅游以及吸引创意产业投资开辟了新机遇。
-
-在传媒领域，旅德《越南香色杂志》总编范庆南建议国内媒体与侨界媒体加强协同联动与信息互通，打造面向国际受众的高质量内容。
-
-面向新生代的越南语传承工作形式多样：从蔡金兰教授、博士（GS.TS Thái Kim Lan）在德国通过延续家庭生活习惯、保留顺化方言以及成立德亚文化交流中心等方式所作的努力，到包括2026年斯里兰卡“越南语大使”释法光大德提出的推动宗教场所与国内文化、教育项目对接的倡议。
-
-旅居澳大利亚的越南博士阮世阳采用线上教学模式面向30多个国家的学生教授越南语，借助科技手段跨越地理阻隔；与此同时，旅日越侨黎氏商建议在海外侨社建立考点网络并推行越南语证书互认。
-
-在推动文化与经济融合方面，借2027年11月在富国岛举办APEC领导人会议周之机，欧洲“我爱河粉”（We Love Phở）网络主席、旅波兰越侨梅海林建议打造“越南美食：2027年APEC”项目，结合越南本土渊源推广越南河粉、北中南三地美食及传统鱼露制作工艺。
-
-随着“全球越侨文化产业创新网络”的组建，进一步完善对接机制与政策措施，将有助于最大限度凝聚侨界力量，传播民族文化价值，并在新时代提升国家地位。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fvh.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
-
-標籤：发挥侨胞作用、传播国家软实力
-
-
----
-### 北宁市致力于绿色、可持续发展
-
-*2026-12-17*
-
-（北宁报网）当前北宁市在城市、工业和人口规模方面发展迅速，因此对环保的要求随之越来越高。由此，经济增长与污染控制、生活环境改善并重是一项重要任务，加以面向建设绿色、文明、宜居城市的目标。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh-copy-1.jpg&q=75"></div>
-
-随着工业区、产业集群规模扩大和成市化，本市的废弃物量日益增加。根据农业与环境厅2026年度报告，本市每个月生活垃圾量约为61780吨，其收运处置率达96.4%。一般工业废物、危险废物和医疗废物的收运处置率达100%。正在运营的全部工业区都设有污水集中处理设施；99.63%的生产经营单位达到环境标准。
-
-然而，产业集群的环保基础设施仍存在诸多短板。根据截至2026年11月25日的最新数据，本市共有42个获批投资主张、总面积约12425公顷的工业区。根据工业区基础设施项目的规划，其绿地面积不得低于用地总面积的10%。北宁越南-新加坡工业园，安丰扩建工业区，安丰二号工业区正朝着生态、减排方向进行转型试点。在亭沾工业区和双溪—内黄工业区，基础设施投资方所安排的绿地面积占10.23%，近三年来大约增种2000棵树，绿地面积大约增加3.5公顷。顺成一号工业区的绿地面积占10.16%，计划吸引高科技、清洁工业、利用可再生能源的项目。
-
-农业与环境局副局长武文想表示，环保被确定为增长支柱之一。2026—2030年阶段环保总体方案将目标设置为控制污染，完善环保基础设施，着力解决产业集群、手工艺村和居民区紧迫问题。其所需资金预计超过44.741万亿越盾，其中国家预算约8.971万亿越盾，其余资金从企业和社会化渠道筹集。
-
-《至2050年北宁市城市总体规划：至2075年愿景》也已明确朝着多极、多中心方向发展，同时与绿色廊道体系、绿色环带、河流、湖泊和农业空间相结合。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fvh.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
-
-標籤：北宁市致力于绿色、可持续发展
-
-
----
-### 越南五道美食入选2027年全球百大美食榜单
-
-*2026-12-17*
-
-越南五道美食入选2027年全球百大美食榜单
-
-(北宁报网）越南牛肉河粉、南部牛肉米线、河内烤肉米线等五道特色美食入选Taste Atlas评选的2027年全球百大美食榜单，凭借丰富的食材搭配和独特的风味，再次展现越南饮食文化的魅力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fvh.jpg&q=75"></div>
-
-12月16日，国际美食网站Taste Atlas正式公布2026—2027年度美食奖（Taste Atlas Awards 26/27）评选结果。在2027年全球百大美食榜单中，越南共有五道美食上榜，分别是牛肉河粉、河内烤肉米线、烤肉米粉、南部牛肉干拌粉和烤猪肉法棍。
-
-此次榜单根据Taste Atlas数据库中11315道美食的540494条有效评价评选产生，最终选出平均评分最高的100道美食。
-
-南部牛肉干拌粉以4.5星的评分位列第15名，是此次上榜的越南美食中排名最高的一道。
-
-据Taste Atlas介绍，这道美食以牛肉和米粉为主料，搭配大蒜、香菜、薄荷等新鲜香草以及胡萝卜、黄瓜、生菜和豆芽等蔬菜。制作时，将米粉、蔬菜和香草依次铺入碗中，再放上炒熟的牛肉，撒上烤花生碎和炸葱酥，最后淋上调味汁。牛肉的鲜香、蔬菜的清爽与花生的香脆相互交融，形成层次丰富的口感。
-
-排名第16位的是烤猪肉法棍。这道越南传统法棍的特色做法以烤猪肉为主要馅料：猪肉外层裹上厚厚的盐和香料，烤制后切片，夹入刚出炉的法棍中。再搭配蛋黄酱、酸甜腌制的胡萝卜和白萝卜、黄瓜及香菜等，既有烤肉的浓郁香气，也有蔬菜的爽脆清新。喜欢辛辣口味的食客还可加入辣椒片，增添别样风味。
-
-排名第53位的是越南传统美食牛肉河粉。这道经典汤粉以牛肉和牛骨熬制汤底，通常选用牛骨、牛腱肉和牛尾等食材长时间炖煮，使汤汁鲜香醇厚。食客可根据喜好选择牛胸肉、牛腩、牛百叶、鲜牛肉片、牛筋或牛肉丸等配料。
-
-牛肉河粉的独特风味还离不开多种香料的调和，包括肉桂、八角、草果和芫荽籽。热腾腾的河粉上桌时，通常配以香菜、洋葱片和葱花；豆芽、青柠、鲜辣椒、黑酱和辣椒酱则另行盛放，供食客根据个人口味添加。鲜香的汤底、柔软的河粉与不同部位牛肉的丰富口感相互衬托，构成这道美食经久不衰的魅力。
-
-排名第55位的是河内烤肉米线。这道与河内饮食文化紧密相连的特色美食，以烤猪肉搭配米线和新鲜蔬菜，风味独具。按照Taste Atlas的介绍，一份传统烤肉米线通常包括一碗盛有烤猪肉的鱼露蘸汁、一盘米线，以及紫苏、生菜、香菜和空心菜等新鲜蔬菜。食用时，将米线和蔬菜蘸入汤汁，烤肉的焦香、鱼露的酸甜与香草的清新相互融合，令人回味。
-
-Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河内版本仍备受推崇，具有鲜明的地方特色。
-
-排名第70位的是此次上榜的另一道越南美食——烤肉米粉。这道美食将腌制入味后烤熟的猪肉与米粉、绿叶蔬菜及各类香草搭配在一起。食材通常一同盛入碗中，再淋上由鱼露、青柠汁或黄柠檬汁、清水和白糖调制的蘸汁。烤肉香气浓郁，米粉柔软爽滑，搭配酸甜适口的蘸汁和清新的蔬菜，口感清爽而丰富。
-
-五道入选榜单的越南美食各具特色，既有牛肉河粉汤底的鲜香醇厚，也有河内烤肉米线的炭火浓香；南部牛肉干拌粉以清爽酸甜的滋味令人回味，烤猪肉法棍则凭借酥脆的外皮和丰富的馅料赢得食客青睐。这些美食充分展现了越南各地丰富多样的饮食风格，以及食材搭配与风味调和的独到之处。此次五道越南美食入选全球百大榜单，进一步提升了越南饮食文化的国际知名度和影响力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct.jpg&q=75"></div>
-
-標籤：越南五道美食入选2027年全球百大美食榜单
 
 
 ---
@@ -396,51 +382,13 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 
 ---
-### 越南政府总理黎明兴出席VSAP Lab项目一期工程竣工仪式
-
-*2026-12-15*
-
-(北宁报网）12月15日上午，越南政府总理黎明兴在岘港市出席了半导体集成电路先进封装技术生产实验室项目（VSAP Lab）一期工程竣工剪彩仪式。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct6.jpg&q=75"></div>
-
-越南政府总理黎明兴出席VSAP Lab项目一期工程竣工仪式。
-
-12月15日上午，越南政府总理黎明兴在岘港市出席了半导体集成电路先进封装技术生产实验室项目（VSAP Lab）一期工程竣工剪彩仪式。
-
-该项目由VSAP Lab股份公司投资建设，总投资额达1.8万亿越盾，设计年产能为1000万件产品。项目占地面积2288平方米，总建筑面积超过5700平方米，旨在打造集研发与试生产于一体的先进芯片封装及集成技术基地。
-
-VSAP Lab主要由两大核心区域组成：实验研发区（Lab）专注于研发扇出型晶圆级封装（FOWLP）、2.5D/3D芯片集成技术、硅中介层（Silicon Interposer）及硅桥（Silicon-Bridge）等新型先进封装技术；试产制造区（Fab）则负责在真实晶圆上开展试生产，配备有光刻系统（lithography）、晶圆键合（wafer bonding）以及符合国际标准的精密检测与测量系统等先进设备。
-
-VSAP Lab股份公司代表阮氏碧燕在仪式上致辞时表示，对于那些在海外半导体领域深耕数十载的越籍专家而言，回国投身家乡半导体产业建设是大家的共同夙愿。专家希望将所学到的知识、实践经验及国际合作网络带回越南，为年轻一代工程师创造学习、创新、成长和展现才华的宝贵平台。
-
-阮氏碧燕强调，这正是越南逐步掌握核心技术、向全球半导体价值链中高附加值环节迈进的重要契机。项目一期重点夯实芯片及芯粒（chiplet）封装技术基础，为未来研发更前沿的系统级集成技术创造先决条件。
-
-VSAP Lab股份公司已与国内外合作伙伴签署了首批先进芯片封装订单，涵盖汽车电子、智能穿戴设备及人工智能（AI）芯片等多个前沿领域。
-
-VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封装领域的研发与试生产基础设施空白，为国内企业、专家及工程师团队接触、钻研并逐步掌握前沿技术创造了有利条件。这同时也为深化“产学研”一体化联动奠定了坚实基础，助力越南进一步提升在全球半导体供应链中的地位。
-
-竣工剪彩仪式结束后，越南政府总理黎明兴与各位代表一同参观了实验室各功能区域，并听取了有关先进芯片封装及集成技术的介绍。
-
-此前，黎明兴总理及中央工作代表团前往国家特别遗迹——奠海城敬献花圈、上香，深切缅怀各位先贤、名将阮知方以及为争取和捍卫祖国独立与主权而英勇战斗、壮烈牺牲的义士和英雄烈士们。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fgd.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt2.jpg&q=75"></div>
-
-標籤：越南政府总理黎明兴出席VSAP Lab项目一期工程竣工仪式
-
-
----
 ### 北宁市：开辟新的发展空间和增长动力
 
 *2026-12-17*
 
 （北宁报网）2027年，北宁市提出经济增长10.5%—11%、全市国家财政收入达105万亿越盾以上以及着力推进战略基础设施工程建设等目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/17/kt.jpg"></div>
 
 2026年，北宁省的工业产值将位居全国第二。
 
@@ -470,11 +418,11 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 会议结束后，北宁市人民委员会及各级各部门须立即将各项决议细化为具体行动方案和工作计划，确保责任人明确、任务明确、责任明确、进度明确、结果明确。要集中力量破解发展瓶颈，畅通资源配置渠道，创新经济增长模式，充分发挥科技、创新和数字化转型的作用，推动私营经济、高科技工业和绿色工业发展，坚定实现两位数增长目标。同时，要将经济发展与改善人民生活质量、保障社会民生和促进可持续发展紧密结合起来。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/ct2.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Ftang-qua.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/tang-qua.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fhon-26-nghin-nguon-dien-mat-troi-mai-nha-da-dua-vao-van-hanh.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/hon-26-nghin-nguon-dien-mat-troi-mai-nha-da-dua-vao-van-hanh.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：北宁市：开辟新的发展空间和增长动力
 
@@ -532,11 +480,11 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 今后，工贸行业继续与各机关、单位和地方配合加大宣传力度，动员有计划的企业尽早注册并投资安装屋顶太阳能，定期更新完成进度和装机容量，及时解决实践中的障碍。与此同时，督促各乡、坊和国立医疗机构抓紧办理好手续、安排好资源，按照所赋予的指标推进各工程建设。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fvh1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/vh1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/sk.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：北宁市2600多个屋顶太阳能电源已投入运行
 
@@ -580,7 +528,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/ct.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct.jpg&q=75"></div>
 
@@ -594,7 +542,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 (北宁报网）在国际贸易持续波动的背景下，实现出口市场多样化、有效利用自由贸易协定（FTA）并拓展合作伙伴网络正成为胡志明市乃至全国企业面临的迫切要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/kt.jpg?w=800&ssl=1&quality=75"></div>
 
 各家企业正在胡志明市贸易投资促进中心展厅展示其产品。
 
@@ -622,11 +570,11 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 胡志明市绿色海运贸易运输有限责任公司副总经理阮理长安认为，为在2027—2028年期间保持市场份额，面对各市场日益从价格竞争转向合规要求的趋势，企业需要转变经营思路。企业不能再仅仅在收到订单后才准备相关文件，而应提前主动规范各项流程，开展检测、测量碳排放、使用符合要求的包装，并投资建设第三方物流服务仓储体系。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fdl.jpg&q=70"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/dl.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fgd.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/gd.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fxh.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/xh.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：充分利用自贸协定、拓展出口市场
 
@@ -665,36 +613,6 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt.jpg&q=75"></div>
 
 標籤：严格落实'三不'原则、全力推进服务2027年APEC会议的21个项目建设
-
-
----
-### 第五区域海关分局进出口额首次突破3000亿美元大关
-
-*2026-12-14*
-
-第五区域海关分局进出口额首次突破3000亿美元大关
-
-（北宁报网）第五区域海关分局进出口额首次突破3000亿美元，国家预算收入达201.35亿越盾，彰显了北宁市和太原省的生产与贸易活力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct7.jpg&q=75"></div>
-
-吴新凤同志和阮成明同志受托向成绩突出的个人颁发政府总理奖状。
-
-2026年，第五区域海关分局同步实施了贸易便利化、国家预算收入管理、风险管理、数字化转型、海关监管、后续稽查和队伍建设等各项措施；大力推进行政审批改革和海关业务现代化；加强与企业的对话和直接沟通，及时为企业排忧解难。
-
-得益于此，该单位管理区域内的进出口活动强劲增长。截至12月9日，进出口总额达3007.6亿美元，首次突破3000亿美元大关（继2025年首次突破2000亿美元之后），使该单位管理区域在全国进出口总额中位居第一。
-
-其中，进口额达1460.7亿美元，出口额达1546.9亿美元（同比增长36%）。北宁市进出口规模增长39.38%。国家预算收入达201.35亿越盾，超过法令指标的24%，超过奋斗目标11%，同比增长31%。
-
-值此之际，第五区域海关分局举行了仪式，标记着进出口额突破3000亿美元的纪录；同时表彰了典型进出口企业。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fsk.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fkt.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fqp.jpg&q=75"></div>
-
-標籤：第五区域海关分局进出口额首次突破3000亿美元大关
 
 
 ---
@@ -742,7 +660,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 （北宁报网）北宁市正从传统的农业生产模式向现代化的绿色农业经济转型。这种转型有助于有效开发各地区的优势，为经济、环境和城市空间之间的增长与和谐发展营造空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt.jpg&q=35"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/kt.jpg?w=800&ssl=1&quality=60"></div>
 
 北宁市凤山、朱、陆岸等地的许多柚子种植区都采用越南良好农业规范标准。
 
@@ -758,11 +676,11 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 这种分区规划为合理分配投资资源、避免分散发展和提高土地利用效率提供了依据。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/tt.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：北宁市：重组生产、推进绿色农业
 
@@ -774,7 +692,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 （北宁报网）据有关部门消息，近期，北宁市橙子、柚子、青枣和番石榴等主要水果售价呈现积极上涨趋势，预计较2026年10月底上涨30%至36%。这对果农而言是鼓舞人心的信号，表明当地农产品的市场需求和商业价值正在提升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 北宁的橙子、柚子、青枣、番石榴等多种水果已上架胡志明市各大超市销售。
 
@@ -784,11 +702,11 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 2026年，北宁市农业在生产规模和质量方面均呈现良好增长态势。其中，橙子、柑橘、柚子、青枣和番石榴等主要水果种植总面积超过1.31万公顷，预计总产量超过13.17万吨，较2025年增长近32%。其中，数千公顷果园按照VietGAP标准和有机标准进行生产，有助于提升产品质量、保障食品安全，更好地满足市场需求。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fct-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/ct.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Ffu-nuv-jiang.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/fu-nuv-jiang.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：北宁市主要水果价格上涨30%至36%
 
@@ -802,7 +720,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 (北宁报网）12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/kt.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年越南OCOP产品节吸引逾30万人次，成交额近4000亿越盾。
 
@@ -822,11 +740,11 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 目前，胡志明市拥有1000多种OCOP产品，正逐步构建与创新、数字化转型和绿色经济相结合的OCOP生态体系。今后，该市将继续加强区域联动，推动产品向绿色化、循环化方向发展，并深化OCOP产品与乡村旅游、传统手工业村及地方文化特色的融合，进一步提升产品品牌价值，推动越南地方特色产品走向更广阔的国内外市场。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/dl.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/ct.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F07%2Fcdc-foundation.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/07/cdc-foundation.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
 
@@ -838,7 +756,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 （北宁报网）12月4日晚，由北宁市人民委员会主办的以“北宁水果——越南农产品的精华”为主题的2026年北宁水果节开幕式在朱坊中心广场举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 国会副主席阮氏清和各位代表举行2026年北宁水果节开幕式。
 
@@ -846,7 +764,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 北宁市委常务委员会委员、市人民委员会副主席、水果节组委会主任范文盛致开幕词时表示，在前几届成功举办和广泛影响的基础上，2026年北宁水果节将以开放、体验性强、充满数字时代精神设计。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fle-hoi-trai-cay-bac-ninh-2026-bac-ninh-luc-ngan-chu-cam-buoi2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/le-hoi-trai-cay-bac-ninh-2026-bac-ninh-luc-ngan-chu-cam-buoi2.jpg?w=800&ssl=1&quality=75"></div>
 
 国会副主席阮氏清和各位代表参观北宁水果节上的水果产品展位。
 
@@ -858,7 +776,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 为了提升北宁水果的品质，打造可持续发展的北宁水果品牌，市人民委员会副主席建议农民、合作社和企业继续研究和选择适合各地区土壤条件的高经济价值水果品种；同时，不断提高质量，改进包装，完善包装、保鲜方法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdau-gia2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/dau-gia2.jpg?w=800&ssl=1&quality=75"></div>
 
 北宁市人民委员会副主席范文盛向参加北宁水果节期间两场美丽果树拍卖会的企业家赠送鲜花。
 
@@ -874,13 +792,39 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 按计划，2026年北宁水果节将于2026年12月4日至7日举行，届时将展示、推广、介绍和销售各种水果产品。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/kt.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdl1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/dl1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/ct3.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：2026年北宁水果节绚丽色彩
+
+
+---
+### 北宁市致力于绿色、可持续发展
+
+*2026-12-17*
+
+（北宁报网）当前北宁市在城市、工业和人口规模方面发展迅速，因此对环保的要求随之越来越高。由此，经济增长与污染控制、生活环境改善并重是一项重要任务，加以面向建设绿色、文明、宜居城市的目标。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh-copy-1.jpg&q=75"></div>
+
+随着工业区、产业集群规模扩大和成市化，本市的废弃物量日益增加。根据农业与环境厅2026年度报告，本市每个月生活垃圾量约为61780吨，其收运处置率达96.4%。一般工业废物、危险废物和医疗废物的收运处置率达100%。正在运营的全部工业区都设有污水集中处理设施；99.63%的生产经营单位达到环境标准。
+
+然而，产业集群的环保基础设施仍存在诸多短板。根据截至2026年11月25日的最新数据，本市共有42个获批投资主张、总面积约12425公顷的工业区。根据工业区基础设施项目的规划，其绿地面积不得低于用地总面积的10%。北宁越南-新加坡工业园，安丰扩建工业区，安丰二号工业区正朝着生态、减排方向进行转型试点。在亭沾工业区和双溪—内黄工业区，基础设施投资方所安排的绿地面积占10.23%，近三年来大约增种2000棵树，绿地面积大约增加3.5公顷。顺成一号工业区的绿地面积占10.16%，计划吸引高科技、清洁工业、利用可再生能源的项目。
+
+农业与环境局副局长武文想表示，环保被确定为增长支柱之一。2026—2030年阶段环保总体方案将目标设置为控制污染，完善环保基础设施，着力解决产业集群、手工艺村和居民区紧迫问题。其所需资金预计超过44.741万亿越盾，其中国家预算约8.971万亿越盾，其余资金从企业和社会化渠道筹集。
+
+《至2050年北宁市城市总体规划：至2075年愿景》也已明确朝着多极、多中心方向发展，同时与绿色廊道体系、绿色环带、河流、湖泊和农业空间相结合。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fvh.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
+
+標籤：北宁市致力于绿色、可持续发展
 
 
 ---
@@ -990,13 +934,13 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 越南Sinowin工业责任有限公司是一家投资超过2507亿越盾的企业，专门为多种科技产品提供磁性材料，如：智能手机、笔记本电脑、汽车零部件、线性电机，战略合作伙伴包括三星、富士康、歌尔等。公司目前有招聘需求，尤其是技术人才。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fgd.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/gd.jpg?w=800&ssl=1&quality=75"></div>
 
 北宁市融合航空业人力资源开发的培训与实践
 
 （北宁报网）在越南未来航空技术人力资源开发项目的框架内，Kenan Foundation Asia组织与北宁市教育培训厅前往内排国际航空港进行实地考察。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/ct1.jpg?w=800&ssl=1&quality=75"></div>
 
 G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
@@ -1014,13 +958,97 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 
 ---
+### 越南五道美食入选2027年全球百大美食榜单
+
+*2026-12-17*
+
+越南五道美食入选2027年全球百大美食榜单
+
+(北宁报网）越南牛肉河粉、南部牛肉米线、河内烤肉米线等五道特色美食入选Taste Atlas评选的2027年全球百大美食榜单，凭借丰富的食材搭配和独特的风味，再次展现越南饮食文化的魅力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fvh.jpg&q=75"></div>
+
+12月16日，国际美食网站Taste Atlas正式公布2026—2027年度美食奖（Taste Atlas Awards 26/27）评选结果。在2027年全球百大美食榜单中，越南共有五道美食上榜，分别是牛肉河粉、河内烤肉米线、烤肉米粉、南部牛肉干拌粉和烤猪肉法棍。
+
+此次榜单根据Taste Atlas数据库中11315道美食的540494条有效评价评选产生，最终选出平均评分最高的100道美食。
+
+南部牛肉干拌粉以4.5星的评分位列第15名，是此次上榜的越南美食中排名最高的一道。
+
+据Taste Atlas介绍，这道美食以牛肉和米粉为主料，搭配大蒜、香菜、薄荷等新鲜香草以及胡萝卜、黄瓜、生菜和豆芽等蔬菜。制作时，将米粉、蔬菜和香草依次铺入碗中，再放上炒熟的牛肉，撒上烤花生碎和炸葱酥，最后淋上调味汁。牛肉的鲜香、蔬菜的清爽与花生的香脆相互交融，形成层次丰富的口感。
+
+排名第16位的是烤猪肉法棍。这道越南传统法棍的特色做法以烤猪肉为主要馅料：猪肉外层裹上厚厚的盐和香料，烤制后切片，夹入刚出炉的法棍中。再搭配蛋黄酱、酸甜腌制的胡萝卜和白萝卜、黄瓜及香菜等，既有烤肉的浓郁香气，也有蔬菜的爽脆清新。喜欢辛辣口味的食客还可加入辣椒片，增添别样风味。
+
+排名第53位的是越南传统美食牛肉河粉。这道经典汤粉以牛肉和牛骨熬制汤底，通常选用牛骨、牛腱肉和牛尾等食材长时间炖煮，使汤汁鲜香醇厚。食客可根据喜好选择牛胸肉、牛腩、牛百叶、鲜牛肉片、牛筋或牛肉丸等配料。
+
+牛肉河粉的独特风味还离不开多种香料的调和，包括肉桂、八角、草果和芫荽籽。热腾腾的河粉上桌时，通常配以香菜、洋葱片和葱花；豆芽、青柠、鲜辣椒、黑酱和辣椒酱则另行盛放，供食客根据个人口味添加。鲜香的汤底、柔软的河粉与不同部位牛肉的丰富口感相互衬托，构成这道美食经久不衰的魅力。
+
+排名第55位的是河内烤肉米线。这道与河内饮食文化紧密相连的特色美食，以烤猪肉搭配米线和新鲜蔬菜，风味独具。按照Taste Atlas的介绍，一份传统烤肉米线通常包括一碗盛有烤猪肉的鱼露蘸汁、一盘米线，以及紫苏、生菜、香菜和空心菜等新鲜蔬菜。食用时，将米线和蔬菜蘸入汤汁，烤肉的焦香、鱼露的酸甜与香草的清新相互融合，令人回味。
+
+Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河内版本仍备受推崇，具有鲜明的地方特色。
+
+排名第70位的是此次上榜的另一道越南美食——烤肉米粉。这道美食将腌制入味后烤熟的猪肉与米粉、绿叶蔬菜及各类香草搭配在一起。食材通常一同盛入碗中，再淋上由鱼露、青柠汁或黄柠檬汁、清水和白糖调制的蘸汁。烤肉香气浓郁，米粉柔软爽滑，搭配酸甜适口的蘸汁和清新的蔬菜，口感清爽而丰富。
+
+五道入选榜单的越南美食各具特色，既有牛肉河粉汤底的鲜香醇厚，也有河内烤肉米线的炭火浓香；南部牛肉干拌粉以清爽酸甜的滋味令人回味，烤猪肉法棍则凭借酥脆的外皮和丰富的馅料赢得食客青睐。这些美食充分展现了越南各地丰富多样的饮食风格，以及食材搭配与风味调和的独到之处。此次五道越南美食入选全球百大榜单，进一步提升了越南饮食文化的国际知名度和影响力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct.jpg&q=75"></div>
+
+標籤：越南五道美食入选2027年全球百大美食榜单
+
+
+---
+### 发挥侨胞作用，传播国家软实力
+
+*2026-01-07*
+
+(北宁报网）婉转的官贺民歌、飘逸的传统奥黛、每个家庭中延续的越南语，抑或端上国际餐桌的一碗越南河粉等，正不断拉近越南文化与世界友人的距离。在对外融入与民族文化推广中充分发挥侨胞的作用，是当前凝聚合力、提升国家软实力的重要要求之一。
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/vh1.jpg?w=800&ssl=1&quality=75"></div>
+
+值此第五届全球海外越南人会议之际，优秀侨胞代表团前往北宁省都庙上香，欣赏官贺民歌，了解东湖画，并体验当地传统手工艺村。
+
+在寻根之旅中，旅法越侨作家、翻译家Hiệu Constant表达了对北宁官贺民歌的深厚情感。迄今已翻译50多部作品的Hiệu Constant作家，在向两国读者介绍彼此文学方面发挥了重要的桥梁作用。
+
+意大利—越南文化桥梁协会主席、讲师黎氏碧香分享了将官贺民歌引入外国大学生课堂的教学经验，并强调了社区联动在文化推广中的强大力量。
+
+这也是本次关于发挥侨胞“文化大使”作用的专题研讨会的重点议题，共有来自各部委、地方及优秀侨胞代表约200人与会。
+
+伴随着2026年1月7日关于文化发展的第80-NQ/TW号决议，旅居全球130多个国家和地区的650多万越南侨胞被确定为传播民族价值、助力提升国家软实力的重要资源。
+
+近期，海外越南人社群的实践活动在传承越南语、保护民族本色、推广传统文化以及对接国际创意资源等方面，持续取得诸多务实成果。
+
+在英国，黄氏海霞女士于2026年9月在伦敦发起了“奥黛时装周”系列活动，借此为推广丝绸、手工艺品、文化旅游以及吸引创意产业投资开辟了新机遇。
+
+在传媒领域，旅德《越南香色杂志》总编范庆南建议国内媒体与侨界媒体加强协同联动与信息互通，打造面向国际受众的高质量内容。
+
+面向新生代的越南语传承工作形式多样：从蔡金兰教授、博士（GS.TS Thái Kim Lan）在德国通过延续家庭生活习惯、保留顺化方言以及成立德亚文化交流中心等方式所作的努力，到包括2026年斯里兰卡“越南语大使”释法光大德提出的推动宗教场所与国内文化、教育项目对接的倡议。
+
+旅居澳大利亚的越南博士阮世阳采用线上教学模式面向30多个国家的学生教授越南语，借助科技手段跨越地理阻隔；与此同时，旅日越侨黎氏商建议在海外侨社建立考点网络并推行越南语证书互认。
+
+在推动文化与经济融合方面，借2027年11月在富国岛举办APEC领导人会议周之机，欧洲“我爱河粉”（We Love Phở）网络主席、旅波兰越侨梅海林建议打造“越南美食：2027年APEC”项目，结合越南本土渊源推广越南河粉、北中南三地美食及传统鱼露制作工艺。
+
+随着“全球越侨文化产业创新网络”的组建，进一步完善对接机制与政策措施，将有助于最大限度凝聚侨界力量，传播民族文化价值，并在新时代提升国家地位。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fvh.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
+
+標籤：发挥侨胞作用、传播国家软实力
+
+
+---
 ### 北宁市：为东胡民间画手工艺发展注入动力
 
 *2026-12-16*
 
 （北宁报网）东胡民间画手工业已被联合国教科文组织列入亟需保护的非物质文化遗产名录，这使得遗产保护、修复和传承变得尤为迫切。列入名录一年后，北宁市正多措并举，例如发展工艺村旅游、扶持艺人、教授工艺业、文档化和数字化，以履行联合国教科文组织的承诺和建议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/vh.jpg?w=800&ssl=1&quality=75"></div>
 
 东胡画村艺人阮友道在河内推广和介绍东胡民间画。
 
@@ -1028,7 +1056,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 被联合国教科文组织列入世界遗产名录一年后，东胡民间画的影响力持续渗透到人们的日常生活中。值得注意的是，科技的支持，以及艺人、设计师和年轻一代的创造力，为这种独特的画派开辟了许多新的获取方式。过去，东胡画多以简单的形式悬挂在家中；而如今，其在设计、尺寸和展示形式上都更加丰富多样。。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fvh1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/vh1.jpg?w=800&ssl=1&quality=75"></div>
 
 装裱好、精心设计成收藏品或木版画的画作也成为具有不同审美价值的展示品。尤其值得一提的是，许多年轻人充分开发东胡画的特色形象和主题，创作出融合传统元素与现代设计风格的应用产品，满足了年轻一代的爱好和需求。
 
@@ -1042,11 +1070,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 公共行政与治理学院讲师严春满博士强调年轻一代在遗产保护中的作用，认为遗产保护需要与遗产价值弘扬有机结合，为遗产得以持续传承、创造并适应生活提供便利条件。美术、设计、传媒、文化和旅游专业的学生可以参与研究、制作产品、制作宣传内容，并在现代媒体平台上讲述关于东胡画的新故事。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/ct.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：北宁市：为东胡民间画手工艺发展注入动力
 
@@ -1112,7 +1140,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fsk.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/kt.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：北宁市体育代表团在第十届全运会上迎来金牌大丰收
 
@@ -1176,6 +1204,22 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 
 ---
+### 2027年越南APEC年标志与识别系统
+
+*2026-12-17*
+
+2026年12月17日 星期四 15:50
+
+(北宁报网）2027年越南APEC年标志与识别系统紧扣“共建自立自强、创新创意与共同繁荣的新纪元”主题，以越南莲花形象为灵感，是民族文化认同、APEC合作精神与地区发展愿景的和谐结合，传达APEC年主题。该标志设计深刻体现APEC合作精神，即推动亚太地区团结、自强、经济联通与共同繁荣；同时完整反映一个文化底蕴深厚、创新进取、奋发崛起的越南形象。
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/ct-copy-1.jpg?w=800&ssl=1&quality=60"></div>
+
+年越南年标志与识别系统-postid460439.bbg
+
+標籤：2027年越南APEC年标志与识别系统
+
+
+---
 ### 2026年前11个月越南吸引外资注册总额达 581.1 亿美元
 
 *2026-12-16*
@@ -1186,7 +1230,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 （北宁报网）2026年前11个月越南吸引外资注册总额达 581.1 亿美元，其中实际到位资金预计达268亿美元，同比增长13.6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt3.jpg?w=800&ssl=1&quality=65"></div>
 
 年前个月越南吸引外资注册总额达亿美元-postid460352.bbg
 
@@ -1204,7 +1248,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）应美国总统唐纳德·特朗普邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct7.jpg&q=55"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/ct7.jpg?w=800&ssl=1&quality=40"></div>
 
 苏林总书记国家主席出席年峰会并在美国开展双边工作此访具有重大意义-postid460295.bbg
 
@@ -1222,7 +1266,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过了第21.COM 7.a.4号决定，将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fvh.jpg&q=35"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/vh.jpg?w=800&ssl=1&quality=30"></div>
 
 越南芒巫仪式急需保护的非物质文化遗产-postid460180.bbg
 
@@ -1240,7 +1284,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）2026年前11个月，越南货物进出口总额达11371.7亿美元，同比增长35.2%；其中，出口同比增长31%，进口同比增长39.5%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/kt.jpg?w=800&ssl=1&quality=65"></div>
 
 年前个月货物进出口总额增长-postid460145.bbg
 
@@ -1258,7 +1302,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 （北宁报网）2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/12/kt.jpg?w=800&ssl=1&quality=70"></div>
 
 年前个月越南对外投资资金达亿美元-postid460107.bbg
 
@@ -1278,7 +1322,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 此次公布的19部法律包括：《刑法典》、《数据安全法》、《涉及国家安全的重要工程保护法》、《电子身份识别与认证法》、《刑事侦查机构组织法》、《行政违法处理法》、《〈武器、爆炸物和辅助工具管理使用法〉及〈消防与救援法〉若干条款修改补充法》、《基层民主实施法》、《〈劳动法典〉、〈档案法〉、〈性别平等法〉、〈红十字活动法〉及〈就业法〉若干条款修改补充法》、《〈劳动安全卫生法〉若干条款修改补充法》、《〈社会保险法〉若干条款修改补充法》、《国际协议法》、《律师法》、《财产拍卖法》、《收养法》、《规范性法律文件法》、《房地产经营法》、《住房法》以及《刑事诉讼法典》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/12/ct.jpg?w=800&ssl=1&quality=35"></div>
 
 公布国家主席关于国会通过的部法律的命令-postid460105.bbg
 
@@ -1296,7 +1340,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）应俄罗斯联邦国家杜马主席维亚切斯拉夫·沃洛金邀请，越南国会主席陈青敏偕夫人率领越南高级代表团于12月10日至13日对俄罗斯联邦进行正式访问，并共同主持越南国会与俄罗斯联邦国家杜马合作委员会第五次会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct2.jpg&q=70"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct2.jpg?w=800&ssl=1&quality=45"></div>
 
 以议会间合作之力推动越南俄罗斯全面战略伙伴关系行稳致远-postid460030.bbg
 
@@ -1314,7 +1358,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）2026年前11个月，越南有7类商品出口额超过150亿美元，合计占出口总额的72.03%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fchu-kou-er.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/chu-kou-er.jpg?w=800&ssl=1&quality=70"></div>
 
 年前个月类商品出口额超过亿美元-postid459958.bbg
 
@@ -1322,21 +1366,41 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 
 ---
-### 2027年APEC非正式高官会：2027年越南APEC年的开场活动
+### 越南政府总理黎明兴出席VSAP Lab项目一期工程竣工仪式
 
-*2026-12-09*
+*2026-12-15*
 
-2027年APEC非正式高官会：2027年越南APEC年的开场活动
+(北宁报网）12月15日上午，越南政府总理黎明兴在岘港市出席了半导体集成电路先进封装技术生产实验室项目（VSAP Lab）一期工程竣工剪彩仪式。
 
-2026年12月09日 星期三 08:54
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/ct6.jpg?w=800&ssl=1&quality=75"></div>
 
-(北宁报网）2027年亚太经合组织非正式高官会（ISOM）于2026年12月7日至9日在嘉莱省举行，其间开展了多项对外交往、投资促进和文化旅游推介活动。这是越南主办的2027年APEC年的开场活动。
+越南政府总理黎明兴出席VSAP Lab项目一期工程竣工仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fyue-nan-apec-nian.jpg&q=75"></div>
+12月15日上午，越南政府总理黎明兴在岘港市出席了半导体集成电路先进封装技术生产实验室项目（VSAP Lab）一期工程竣工剪彩仪式。
 
-年非正式高官会年越南年的开场活动-postid459874.bbg
+该项目由VSAP Lab股份公司投资建设，总投资额达1.8万亿越盾，设计年产能为1000万件产品。项目占地面积2288平方米，总建筑面积超过5700平方米，旨在打造集研发与试生产于一体的先进芯片封装及集成技术基地。
 
-標籤：2027年APEC非正式高官会：2027年越南APEC年的开场活动
+VSAP Lab主要由两大核心区域组成：实验研发区（Lab）专注于研发扇出型晶圆级封装（FOWLP）、2.5D/3D芯片集成技术、硅中介层（Silicon Interposer）及硅桥（Silicon-Bridge）等新型先进封装技术；试产制造区（Fab）则负责在真实晶圆上开展试生产，配备有光刻系统（lithography）、晶圆键合（wafer bonding）以及符合国际标准的精密检测与测量系统等先进设备。
+
+VSAP Lab股份公司代表阮氏碧燕在仪式上致辞时表示，对于那些在海外半导体领域深耕数十载的越籍专家而言，回国投身家乡半导体产业建设是大家的共同夙愿。专家希望将所学到的知识、实践经验及国际合作网络带回越南，为年轻一代工程师创造学习、创新、成长和展现才华的宝贵平台。
+
+阮氏碧燕强调，这正是越南逐步掌握核心技术、向全球半导体价值链中高附加值环节迈进的重要契机。项目一期重点夯实芯片及芯粒（chiplet）封装技术基础，为未来研发更前沿的系统级集成技术创造先决条件。
+
+VSAP Lab股份公司已与国内外合作伙伴签署了首批先进芯片封装订单，涵盖汽车电子、智能穿戴设备及人工智能（AI）芯片等多个前沿领域。
+
+VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封装领域的研发与试生产基础设施空白，为国内企业、专家及工程师团队接触、钻研并逐步掌握前沿技术创造了有利条件。这同时也为深化“产学研”一体化联动奠定了坚实基础，助力越南进一步提升在全球半导体供应链中的地位。
+
+竣工剪彩仪式结束后，越南政府总理黎明兴与各位代表一同参观了实验室各功能区域，并听取了有关先进芯片封装及集成技术的介绍。
+
+此前，黎明兴总理及中央工作代表团前往国家特别遗迹——奠海城敬献花圈、上香，深切缅怀各位先贤、名将阮知方以及为争取和捍卫祖国独立与主权而英勇战斗、壮烈牺牲的义士和英雄烈士们。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/gd.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/ct1.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt2.jpg&q=75"></div>
+
+標籤：越南政府总理黎明兴出席VSAP Lab项目一期工程竣工仪式
 
 
 ---
@@ -1348,7 +1412,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越共中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/ct1.jpg?w=800&ssl=1&quality=75"></div>
 
 苏林总书记、国家主席出席在美国迈阿密市举行的G20峰会。
 
@@ -1380,7 +1444,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）为期4天的越南2026年国际防务展13日下午在河内嘉林机场闭幕。本届展会以“和平、友谊、合作、共同发展”为主题，吸引各国众多机构、企业和国际友人参展，广受民众关注，取得圆满成功。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fqp.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/qp.jpg?w=800&ssl=1&quality=75"></div>
 
 由Viettel集团研究、改进并生产的S-125-VT防空导弹系统在展会上展出推介。
 
@@ -1398,11 +1462,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 经过三届举办，越南国际防务展的国际影响力和合作平台作用不断提升，已成为越南与各国开展防务对话、增进互信、拓展合作的重要桥梁，也为推动技术转让、促进国防贸易、拓展研发合作创造了有利条件。展会进一步彰显了越南坚持独立自主、奉行多边化、多样化外交政策的坚定立场，展现了一个热爱和平、积极融入国际社会、勇于承担国际责任的国家形象。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/tt.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/ct.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fvh1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/vh1.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越南2026年国际防务展圆满闭幕 参观人数近70万人次
 
@@ -1416,7 +1480,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）出席2026年G20峰会并在美国开展系列双边活动期间，当地时间12月13日下午，越共中央总书记、国家主席苏林和越南高级代表团在迈阿密市见证了越美伙伴交换多份双边合作文本。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/ct.jpg?w=800&ssl=1&quality=75"></div>
 
 出席2026年G20峰会并在美国开展系列双边活动期间，当地时间12月13日下午，越共中央总书记、国家主席苏林和越南高级代表团在迈阿密市见证了越美伙伴交换多份双边合作文本。
 
@@ -1440,7 +1504,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 此外还有关于航空、能源、工业、高科技、医疗、金融、旅游、创新等领域的合作文件。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fvh1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/vh1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Ftt.jpg&q=75"></div>
 
@@ -1450,33 +1514,33 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 
 ---
-### 越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
+### 第五区域海关分局进出口额首次突破3000亿美元大关
 
-*2026-12-13*
+*2026-12-14*
 
-越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
+第五区域海关分局进出口额首次突破3000亿美元大关
 
-(北宁报网）当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
+（北宁报网）第五区域海关分局进出口额首次突破3000亿美元，国家预算收入达201.35亿越盾，彰显了北宁市和太原省的生产与贸易活力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct7.jpg&q=75"></div>
 
-越南驻美大使阮国勇和越南常驻联合国代表团团长杜雄越大使前来迈阿密国际机场，欢迎越共中央总书记、国家主席苏林。
+吴新凤同志和阮成明同志受托向成绩突出的个人颁发政府总理奖状。
 
-G20是全球经济治理的重要平台，各成员国通过这一机制加强政策协调，共同应对重大经济和金融危机。2026年G20峰会将聚焦经济增长与监管改革，重点涉及数字资产、经济政策、增长导向型改革及全球经济失衡；科技创新，重点关注人工智能（AI）；能源，重点讨论化石燃料的作用和能源安全；贸易，重点推动公平竞争等四大议题。
+2026年，第五区域海关分局同步实施了贸易便利化、国家预算收入管理、风险管理、数字化转型、海关监管、后续稽查和队伍建设等各项措施；大力推进行政审批改革和海关业务现代化；加强与企业的对话和直接沟通，及时为企业排忧解难。
 
-作为2027 APEC年东道主，越南出席此次G20峰会，将借此加强与G20成员国及各合作伙伴的沟通，争取各方支持越南提出的2027 APEC年倡议和优先事项，为办好2027年APEC“越南年”创造有利条件。
+得益于此，该单位管理区域内的进出口活动强劲增长。截至12月9日，进出口总额达3007.6亿美元，首次突破3000亿美元大关（继2025年首次突破2000亿美元之后），使该单位管理区域在全国进出口总额中位居第一。
 
-近年来，越美关系持续向好。两国高层及各级交往日益密切，政治互信不断巩固，经贸投资合作稳步发展。安全与国防合作取得积极进展，特别是在战后遗留问题处理方面取得了多项成果。双方还不断拓展科技合作，在半导体、人工智能、核能和高素质人才培养等领域开展合作。同时，两国在国际和地区论坛上保持协调，就共同关心的地区和国际问题加强沟通与合作。
+其中，进口额达1460.7亿美元，出口额达1546.9亿美元（同比增长36%）。北宁市进出口规模增长39.38%。国家预算收入达201.35亿越盾，超过法令指标的24%，超过奋斗目标11%，同比增长31%。
 
-苏林总书记、国家主席率领越南高级代表团出席G20峰会并在美国开展双边活动，是越南在新发展阶段积极开展对外活动的重要举措。此访有望为两国拓展合作领域、挖掘合作潜力创造新机遇，推动越美关系朝着稳定、长远、务实和可持续的方向发展，也有助于越南更加深入参与国际事务，为应对全球共同挑战作出积极贡献。（完）
+值此之际，第五区域海关分局举行了仪式，标记着进出口额突破3000亿美元的纪录；同时表彰了典型进出口企业。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fsk.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fkt.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fqp.jpg&q=75"></div>
 
-標籤：越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程
+標籤：第五区域海关分局进出口额首次突破3000亿美元大关
 
 
 ---
@@ -1514,9 +1578,9 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fqp.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/tt.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/ct.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越南成为中国台湾企业拓展东南亚制造业的重要目的地
 
@@ -1528,7 +1592,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 （北宁报网）北宁市人民委员会主席、市委副书记范黄山日前主持会见并与赴当地了解投资机会的中国台湾企业代表团举行工作会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fchu-tich-pham-hoang-son-tiep-doanh-nghiep-dai-loan-4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/chu-tich-pham-hoang-son-tiep-doanh-nghiep-dai-loan-4.jpg?w=800&ssl=1&quality=75"></div>
 
 北宁市人民委员会主席、市委副书记范黄山和北宁市人民委员会副主席范文盛等领导出席会议。
 
@@ -1536,7 +1600,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 在会谈开场致辞中，北宁市人民委员会主席范黄山对代表团到访北宁表示欢迎。他介绍了北宁市的基本情况，并指出，北宁是工业发展较为发达的城市，招商引资工作始终位居全国前列。2026年，北宁市
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Flanh-dao-doanh-nghiep-phat-bieu.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/lanh-dao-doanh-nghiep-phat-bieu.jpg?w=800&ssl=1&quality=75"></div>
 
 华新丽华集团总经理焦子谦介绍集团下一步在北宁市开展的投资计划。
 
@@ -1546,7 +1610,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 在会谈中，华新丽华集团总经理焦子谦介绍了企业的整体实力。该集团业务涉及基础材料、特种材料、房地产、半导体、电子元器件及显示屏等多个领域，在全球拥有广泛的生产网络。华新丽华集团在为航空航天、汽车、医疗和能源等行业供应高标准材料方面拥有多年经验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdoanh-nghiep-dai-loan.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/doanh-nghiep-dai-loan.jpg?w=800&ssl=1&quality=75"></div>
 
 允强实业股份有限公司总经理张博凯介绍企业情况，并就推动项目尽早在当地落地实施向北宁市提出了建议。
 
@@ -1562,11 +1626,11 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 值此机会，北宁市人民委员会主席范黄山向两大企业领导人代表赠送“北宁文化遗产盘”纪念品。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/dl.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fgd.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/gd.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：中国台湾两大集团拟在北宁市投资项目
 
@@ -1580,7 +1644,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 （北宁报网）2026年12月，SLP正式启动了位于北宁市安丰II-C工业园区的双层现成厂房（RBF）的SLP园区安丰2C建设项目。该项目标志着SLP在越南北部扩张战略的下一步，同时也为越南最具活力的工业中心之一增添了现代化、灵活且可立即投入运营的生产空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
 位于北宁市的SLP园区安丰2C双层厂房项目举行了奠基仪式。
 
@@ -1590,100 +1654,16 @@ SLP园区安丰2C位于安丰II-C工业园内，地处北宁市蓬勃发展的�
 
 SLP园区安丰2C总建筑面积超过 12.7万平方米，由六栋双层厂房组成，旨在满足现代生产的需求。各单元面积从2300平方米到4100平方米不等，企业可根据不同发展阶段灵活选择规模。双层建筑模式优化了土地利用，便于在同一厂房内安排多个生产流程，从而支持更加集中高效的运营。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 SLP园区安丰2C是按照双层现成厂房模式发展，旨在优化同一地块上的生产空间。
 
 SLP是东南亚工业和物流基础设施开发商，为现代生产业和供应链提供现成厂房（RBF）和现成仓库（RBW）解决方案。SLP园区安丰2C的开发进一步拓展了SLP在北宁市和越南北部地区的专业化工业基础设施网络，巩固其对在越南投资和发展的企业长期并肩同行的承诺。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct4.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt.jpg&q=35"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/kt.jpg?w=800&ssl=1&quality=60"></div>
 
 標籤：SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
-
-
----
-### 越南数字基础设施加快向现代化、一体化发展
-
-*2026-12-11*
-
-越南数字基础设施加快向现代化、一体化发展
-
-(北宁报网）面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt.jpg&q=75"></div>
-
-面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
-
-2026年，越南新一代电信基础设施建设持续取得积极进展。越南科学技术部电信局局长阮成忠表示，截至2026年9月，全国已建成并投入运营5G基站逾6.6万个，服务用户近2800万户，网络覆盖全国93.4%以上的人口和99.3%的在运营工业园区。越南移动互联网网速跻身全球前十，固定宽带网速位居全球第七。全国光纤网络总长度已超过130万公里，实现100%的乡、坊覆盖，并延伸至86%的家庭。
-
-与此同时，越南对Starlink低地球轨道（LEO）卫星互联网服务开展受控试点。该服务已获准试点并正式投入运营。阮成忠表示，Starlink将作为现有数字基础设施的补充，扩大偏远地区、边境地区和海岛的网络覆盖，并为防灾减灾和突发事件应急通信提供支持。
-
-海底光缆是国际数据传输的关键基础设施。随着云计算、人工智能（AI）和数据中心需求增长，新增海缆不仅能够扩大国际通信容量，还可增强网络冗余和备份能力。根据2024年国际海底光缆系统发展战略，越南计划到2030年新增10条海底光缆，将设计总容量提升至至少350 Tbps，并推动建设由越南企业自主掌控的海缆线路。
-
-目前，越南共有6条在役海底光缆，分别为AAG、IA、AAE-1、APG、ADC和SJC2，总容量约80 Tbps。其中，ADC和SJC2于2024—2025年间投入运营。12月1日，科学技术部部长武海军向Stavian高科技基础设施股份公司（Stavian Hightech）颁发海底通信电缆管道铺设许可证，批准该企业与合作伙伴建设MViSTA国际海底光缆系统。这是越南首家获准投资海底光缆基础设施的民营企业，有助于拓宽投资渠道、提升国际通信能力和网络稳定性。
-
-MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底光缆系统。Stavian Hightech负责投资建设越南海域内约815.6公里长的海缆段，连接分支点与位于胡志明市隆田乡安义的海缆登陆站。
-
-未来，越南将继续扩大国际通信连接能力，增强网络冗余和备份保障，提升连接质量，满足数据中心和高性能计算产业的发展需求，吸引大型科技企业投资。
-
-除通信传输网络外，数据中心和算力基础设施正成为越南数字生态系统的重要支柱。目前，越南共有42座面向公众提供服务的数据中心，均由越南企业掌控，设计总容量约373兆瓦（MW）。
-
-越南电信局副局长阮英疆表示，尽管这一规模与地区数字枢纽相比仍有差距，但较此前已有明显增长，目前约为新加坡的50%。
-
-越南目前已建立10座人工智能数据中心，涉及越南邮政电信集团（VNPT）、越南军队工业与电信集团（Viettel）及公安部国家数据中心等机构。此外，Vingroup集团和越南科学技术翰林院也在投资高性能计算基础设施。
-
-大型数据中心持续建设并投入运营，逐步集成先进技术、向绿色化标准迈进，为人工智能、云计算和高附加值数字服务发展提供支撑，有助于越南提升核心技术自主能力，深度融入全球科技价值链。
-
-在越南互联网协会近日举办的2026年越南互联网日（Vietnam Internet Day 2026）上，与会专家指出，越南应加大数据基础设施和安全AI算力基础设施投资，优化能源利用效率，同时完善AI治理机制，加强对跨境AI的监管，保护个人和企业数据。
-
-国内科技企业应发挥主导作用，加快AI核心技术研发与自主掌控，逐步开发越南语大型语言模型和通用AI平台，为民众、企业及国家机关提供服务。同时，应通过普及数字技能和AI基础知识，提升全民数字安全防护能力，构建负责任的人工智能素养。企业与监管机构还需加强协作，保护用户权益，特别是青少年和儿童，使其免受网络诈骗、身份冒充和虚假信息侵害。
-
-随着智能互联网和人工智能加速普及，数字基础设施建设不仅要实现高速、高质量连接，还必须兼顾网络安全、数据保护和用户信任。通过统筹推进通信网络扩容、数据中心建设、算力能力提升和安全保障体系完善，越南将加快构建现代化、一体化、安全可靠的数字基础设施体系，为科技创新、数字经济发展和国家竞争力提升奠定基础。(完)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt.jpg&q=35"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct.jpg&q=75"></div>
-
-標籤：越南数字基础设施加快向现代化、一体化发展
-
-
----
-### 越南果蔬出口提速 力争突破100亿美元
-
-*2026-12-05*
-
-(北宁报网）据越南果蔬协会统计，2026年11月，越南果蔬出口额超过9.13亿美元，环比下降9.96%，但同比增长30.2%。2026年前十一月，果蔬出口总额超过92亿美元，同比增长18.6%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt.jpg&q=75"></div>
-
-越南安江省周富乡ANTESCO公司现代化冷冻芒果出口产品加工生产线。
-
-据越南果蔬协会统计，2026年11月，越南果蔬出口额超过9.13亿美元，环比下降9.96%，但同比增长30.2%。2026年前十一月，果蔬出口总额超过92亿美元，同比增长18.6%。
-
-果蔬进口额达近33亿美元，同比增长32.1%，实现贸易顺差逾59亿美元。在全球农产品市场持续波动、进口国不断提高产品质量、植物检疫、食品安全和溯源要求的背景下，这一成绩值得肯定。
-
-中国继续保持越南果蔬最大出口市场地位，其次为美国、日本、韩国和荷兰等。2026年前十月，越南对中国果蔬出口额超过54亿美元，同比增长20%；对美国出口额超过5.56亿美元，同比增长22%；对日本出口额超过2.94亿美元，同比增长12%。
-
-越南果蔬协会秘书长邓福元认为，得益于中国、亚洲、欧洲和美洲各国消费需求增长，今年最后几个月越南果蔬出口仍具有广阔的前景。
-
-增长动力主要来自热带水果需求的增加，特别是已形成出口供应链的产品。如果12月份继续保持这一增长势头，越南果蔬行业完全有望实现2026年出口额突破100亿美元的目标。
-
-从产品类别来看，榴莲出口规模继续位居全国首位。2026年前九月，榴莲出口额超过34.5亿美元，其中对中国出口约33亿美元。其次为火龙果、香蕉、椰子和芒果等。榴莲仍是出口的重要支柱，其他多种水果出口增长也展现出越南果蔬行业进一步丰富产品结构的潜力。
-
-在取得积极成果的同时，越南果蔬行业仍面临一些挑战，如部分产品对大型出口市场依赖较大、出口价格与投入成本不相匹配，以及原材料供应不稳定等。值得注意的是，许多果蔬产品的出口价格有所下降，或未能与投入成本的上涨幅度相匹配，直接影响企业和种植户的生产经营效益。
-
-越南同交出口食品股份公司（DOVECO）董事长丁高奎认为，2026年越南果蔬出口额有望达95亿至100亿美元。为拓展未来增长空间，须重点破解品种培育、原料产区建设和加工技术方面的瓶颈。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdl1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct.jpg&q=75"></div>
-
-標籤：越南果蔬出口提速 力争突破100亿美元

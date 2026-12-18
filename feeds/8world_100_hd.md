@@ -1,3 +1,243 @@
+### 白沙住家堆满杂物又遇火患 义工团体吁公众伸援手
+
+*2026-12-18 09:11｜8world*
+
+摘要：白沙一个住家大约两周前发生火患，加上屋内囤积大量杂物，导致住家不宜居住。
+
+茂桥中学社动上传的照片显示，屋内部分杂物堆得几乎碰到天花板，厨房的天花板和橱柜也都被熏黑。
+
+组织招募义工在来临星期天（20日）早上9点到下午4点，到巴西立11街第113座组屋协助整理杂物、搬运物品、清理和修复住家。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir%2520ris%2520hdb%2520fire%2520hoarding.jpg%3Fitok%3DK_GDN3OQ&q=75" alt="白沙一个囤积大量杂物的组屋单位，大约两周前发生火患，导致住家不适合居住。（图：Facebook/茂桥中学社动）"></div>
+
+白沙一个囤积大量杂物的组屋单位，大约两周前发生火患，导致住家不适合居住。（图：Facebook/茂桥中学社动）
+
+白沙一个囤积大量杂物的组屋单位，大约两周前发生火患，导致住家不适合居住。本地义工组织呼吁公众伸出援手，在来临星期天（20日）协助清理和修复住家。
+
+茂桥中学社动（AMKSS Social Move）昨天（17日）在Facebook发文表示，他们到访了位于巴西立11街第113座组屋的事发单位。
+
+义工组织说，两周前的火患火势不大，主要波及厨房，但已经导致住家不宜居住。加上屋内囤积大量物品，增加了清理工作的难度。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_6.jpg%3Fitok%3DsCX6VT4R&q=75" alt="住家囤积大量物品。（图：Facebook/茂桥中学社动）"></div><p align="center"><em>住家囤积大量物品。（图：Facebook/茂桥中学社动）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_1.jpg%3Fitok%3DqgPp39nm&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_5.jpg%3Fitok%3DyWb_A7oe&q=75"></div>
+
+组织上传的多张照片显示 ，屋内堆满大大小小的物品，包括纸箱、生活用品和电器等等。部分杂物几乎已经堆到天花板。
+
+而受火患影响的厨房，天花板和橱柜都被熏黑，部分柜门也已脱落或变形。一些物品也有明显的烧焦痕迹。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_black_walls.jpg%3Fitok%3D3EiKxwiM&q=75" alt="住家大约两周前发生火患，天花板和墙壁被熏黑。（图：Facebook/茂桥中学社动）"></div>
+
+住家大约两周前发生火患，天花板和墙壁被熏黑。（图：Facebook/茂桥中学社动）
+
+茂桥中学社动因此呼吁公众加入义工行列，协助整理杂物、搬运物品、清理和修复住家。
+
+有意参与的公众可联络组织，并在这个星期天到巴西立11街第113座的组屋底层集合。活动时间为早上9点到下午4点。
+
+標籤：白沙、巴西立、pasir ris、火患、囤积、义工
+
+
+---
+### 胜科扩大本地能源业务 新发电项目料耗资高达25亿元
+
+*2026-12-18 08:56｜8world*
+
+摘要：胜科工业将通过圣诺哥能源在新加坡北部增建两台燃气发电机组，新增约1000兆瓦发电容量。
+
+项目预计耗资高达25亿新元，估计2030年投入商业运作，仍须获监管批准并满足先决条件。
+
+胜科同美光签署长期购电协议，2028年至2042年供应高达700兆瓦电力，使胜科在本地的长期购电协议容量增至约1700兆瓦。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F08%2Fezgif.com-webp-to-jpg-converter_9.jpg%3Fitok%3De0lkV3cg&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+
+胜科工业（Sembcorp Industries）宣布新的发电投资项目和长期购电协议，进一步扩大在新加坡的能源业务，同时支持我国先进制造业和数码产业的发展。其中，新发电项目投资额预计高达25亿新元。 胜科工业今天（18日）发文告宣布，集团持有50%实际股权的联营公司圣诺哥能源（Senoko Energy）将在新加坡经济发展局的支持下，在我国北部现有的发电站增建两台联合循环燃气轮机组（Combined-Cycle Gas Turbine，简称CCGT）。 两台发电机组预计在2030年投入商业运作，并将增加大约1000兆瓦的发电容量。 新增的发电容量将为高耗能行业，尤其是半导体行业提供可靠的电力供应，进一步巩固我国作为先进制造业枢纽的地位。 项目预计由圣诺哥能源自行筹措资金，无需股东额外注资，但仍须获得相关监管部门批准，并满足其他先决条件。
+
+另外，胜科也同美光科技（Micron Technology）签署新的长期购电协议。 根据协议，胜科将从2028年到2042年，为美光供应高达700兆瓦的电力，以支持美光在新加坡的业务发展。 随着这项新协议的签署，胜科在我国的长期购电协议所涵盖的电力容量将增加至约1700兆瓦。 胜科在文告中表示，这些发展也反映了集团根据客户长期用电需求进行发电投资的策略。 胜科工业天然气与相关服务总裁高接强说：”我们投资新增发电容量，是为了满足明确的客户需求，而长期购电协议也让我们对未来盈利有更清晰的预期。这也让我们协助新加坡继续在数码和先进制造业领域发展，同时为股东带来长期价值。“
+
+標籤：胜科、Sembcorp、Senoko Energy、美光科技
+
+
+---
+### 马国大选日期未定 安华：开斋节后随时可能举行大选
+
+*2026-12-18 09:19｜8world*
+
+摘要：马来西亚首相安华说，尚未决定第16届全国大选何时举行。
+
+开斋节、国庆日或明年东运会结束后，都可能是大选时机。
+
+安华表示，将权衡可能影响国内政治氛围的因素后再决定。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_091025.png%3Fitok%3DuuWmEzPF&q=75" alt="安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）"></div>
+
+安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）
+
+马来西亚首相安华表示，他还未决定何时举行第16届全国大选，开斋节、国庆日或明年东运会结束后，都可能是举行大选的时机。
+
+马国媒体报道，安华昨晚（18日）同国内外媒体总编辑举行年终汇报会时，被问及全国大选会在明年东运会之前还是之后举行。
+
+安华回应说，开斋节、国庆日和东运会结束后，都是可能举行大选的时机。
+
+他说，他将权衡各种可能影响国内政治氛围的因素再作出决定。
+
+標籤：大选、General Election、马来西亚全国大选、Anwar Ibrahim、安华
+
+
+---
+### 加拿大总理警告网络攻击或致城市失联 吁民众做好应急准备
+
+*2026-12-18 08:46｜8world*
+
+摘要：加拿大总理卡尼警告，人工智能发展加剧网络安全威胁，网络攻击可能使城市暂时失联。
+
+加拿大政府发布数码服务中断准备清单，建议民众备现金、打印重要文件和地图，并储备至少72小时物资。
+
+卡尼称网络攻击次数较数月前增至十倍，但强调应急呼吁不代表攻击即将发生。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t164638z_397006420_rc2r9papov7u_rtrmadp_3_canada-singapore.jpg%3Fitok%3DWODY9o83&q=75" alt="卡尼警告，网络攻击可能导致一些城市暂时与外界失联，民众须做好应急准备。（图：路透社）"></div>
+
+卡尼警告，网络攻击可能导致一些城市暂时与外界失联，民众须做好应急准备。（图：路透社）
+
+加拿大总理卡尼警告，人工智能技术的发展加剧网络安全威胁，网络攻击可能导致一些城市暂时与外界失联，民众须做好应急准备。
+
+《美国广播公司》报道，卡尼在渥太华同我国总理黄循财就多项课题展开交流时，解释加拿大政府呼吁国民做好应急准备的原因。
+
+加拿大政府这个星期发布一份应对数码服务中断的准备清单，建议民众准备少量现金，把重要文件和地图打印出来，并储备足够维持至少72小时的应急物资，以防电话或互联网服务中断。
+
+加拿大政府指出，银行、电力、通讯、交通和医疗等服务相互依赖，其中一项服务中断，就可能影响其他服务。随着人工智能技术不断发展，数码服务中断的情况可能更加频繁，波及范围也更广。
+
+卡尼指出，同几个月前相比，网络攻击的次数已增至原来的十倍。不过，他强调，加拿大政府呼吁国民做好应急准备，并不意味着网络攻击即将发生。
+
+卡尼早前在美国出席20国集团峰会时，倡议成立科技稳定理事会，推动各国政府和主要人工智能企业合作制定安全措施，包括进行安全测试和分享系统遭入侵的信息。
+
+不过，峰会宣言只支持各国在维护国家主权的前提下，就新兴科技展开自愿合作，并没有采纳卡尼成立科技稳定理事会的建议。
+
+標籤：网络攻击、cyberattack、黑客、应急准备、加拿大
+
+
+---
+### 美国国务院据传面临安全威胁 紧急关闭部分系统
+
+*2026-12-18 08:31｜8world*
+
+据报道，美国国务院因为面临“潜在的安全事故”，紧急将部分系统下线。根据路透社所掌握的国务院内部通知，国务院的网路事件应对小组正在进行调查。在调查和补救工作进行期间，受影响的系统将停用。美国国务院没有正面回答是否被黑客入侵，但表示，由于使用广泛的微软互联网信息服务（Internet Information Services ）软件被发现有漏洞，国务院正加紧积极修补和落实额外的安全措施，保护内部的信息。国务院发言人皮戈特（Tommy Pigott）接受福克斯新闻节目访问时说，全球各地都有人在设法入侵每个政府和企业的系统，国务院也一直在适应新的威胁。如果美国国务院证实被黑客入侵，这将是国务院两个星期内第二次被报道受网络攻击。本月较早时，美国全国广播公司NBC曾报道，美国大使馆使用的一个美国国务院付款工具被入侵。
+
+摘要：美国国务院因“潜在安全事故”紧急将部分系统下线，网络事件应对小组正调查。
+
+国务院未证实是否遭黑客入侵，仅称正修补微软互联网信息服务软件漏洞，并加强内部信息保护。
+
+若证实遭攻击，将是国务院两周内第二次被报道受网络攻击。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_083351.png%3Fitok%3DJuzNK7mD&q=75" alt="据报道，美国国务院因为面临“潜在的安全事故”，紧急将部分系统下线。（图：路透社）"></div>
+
+据报道，美国国务院因为面临“潜在的安全事故”，紧急将部分系统下线。（图：路透社）
+
+据报道，美国国务院因为面临“潜在的安全事故”，紧急将部分系统下线。
+
+根据路透社所掌握的国务院内部通知，国务院的网路事件应对小组正在进行调查。在调查和补救工作进行期间，受影响的系统将停用。
+
+美国国务院没有正面回答是否被黑客入侵，但表示，由于使用广泛的微软互联网信息服务（Internet Information Services ）软件被发现有漏洞，国务院正加紧积极修补和落实额外的安全措施，保护内部的信息。
+
+国务院发言人皮戈特（Tommy Pigott）接受福克斯新闻节目访问时说，全球各地都有人在设法入侵每个政府和企业的系统，国务院也一直在适应新的威胁。
+
+如果美国国务院证实被黑客入侵，这将是国务院两个星期内第二次被报道受网络攻击。本月较早时，美国全国广播公司NBC曾报道，美国大使馆使用的一个美国国务院付款工具被入侵。
+
+標籤：安全事故、cyberattack、网络攻击、美国
+
+
+---
+### 72年来首次外移人口多于迁入人口 美国人口增长放缓
+
+*2026-12-18 08:12｜8world*
+
+美国72年来首次出现外移人口多于移民的情况，导致全国整体人口增长率放缓。美国人口普查局公布的数据显示，2025年中到今年中，离开美国的人比移民到美国的人多出2万8344个。同期，美国人口只增长了0.15%。相比之下，之前一年的人口增长率为0.52%。数据显示，美国全国17个州和哥伦比亚特区的人口减少。长期以来，移民有助于抵消生育率下降带来的影响，但美国总统特朗普过去两年严厉打击非法移民，导致被驱逐出境的人数增加，也让有意移居美国的人却步。由于美国正面临生育率处于历史低位及人口老化的问题，经济学家担心，这个趋势将导致经济增长放缓、劳动力萎缩，以及退休保障和医疗保健计划面临越来越大的压力。
+
+摘要：美国72年来首次出现外移人口多于移民，整体人口增长放缓。
+
+2025年中到今年中，离美人数比移民多2万8344人；人口仅增长0.15%，低于前一年的0.52%。
+
+17个州和哥伦比亚特区人口减少；经济学家担心劳动力、经济增长和社保医疗压力加剧。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_082249.png%3Fitok%3DvqqX90CG&q=75" alt="美国72年来首次出现外移人口多于移民的情况，导致全国整体人口增长率放缓。（图：美联社）"></div>
+
+美国72年来首次出现外移人口多于移民的情况，导致全国整体人口增长率放缓。（图：美联社）
+
+美国72年来首次出现外移人口多于移民的情况，导致全国整体人口增长率放缓。
+
+美国人口普查局公布的数据显示，2025年中到今年中，离开美国的人比移民到美国的人多出2万8344个。同期，美国人口只增长了0.15%。相比之下，之前一年的人口增长率为0.52%。
+
+数据显示，美国全国17个州和哥伦比亚特区的人口减少。
+
+长期以来，移民有助于抵消生育率下降带来的影响，但美国总统特朗普过去两年严厉打击非法移民，导致被驱逐出境的人数增加，也让有意移居美国的人却步。
+
+由于美国正面临生育率处于历史低位及人口老化的问题，经济学家担心，这个趋势将导致经济增长放缓、劳动力萎缩，以及退休保障和医疗保健计划面临越来越大的压力。
+
+標籤：Population、migrant、移民、人口增长、美国
+
+
+---
+### 特朗普与国会再交锋 公开爱泼斯坦档案法案否决权被推翻
+
+*2026-12-18 07:54｜8world*
+
+摘要：美国国会参众两院推翻总统特朗普否决，要求进一步公开已故富豪爱泼斯坦相关档案的法案即日起生效。
+
+众议院以415对5票、参议院以98对1票压倒性推翻否决，是五年来首次两院都推翻总统否决权。
+
+司法部长布兰奇扬言提出司法挑战，围绕爱泼斯坦档案公开的争议或继续拖延。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t085133z_332171888_rc20wkafe0kx_rtrmadp_3_usa-trump-epstein-law.jpg%3Fitok%3DAjjL_uu2&q=75" alt="2026年4月24日，有民众将爱泼斯坦与特朗普的旧时合影被投射在华盛顿希尔顿酒店外墙上。（图：路透社）"></div>
+
+2026年4月24日，有民众将爱泼斯坦与特朗普的旧时合影被投射在华盛顿希尔顿酒店外墙上。（图：路透社）
+
+美国总统特朗普和美国国会，再次就公开已故富豪爱泼斯坦（Jeffrey Epstein）相关档案的问题正面交锋。
+
+特朗普刚在星期四凌晨之前行使总统否决权，否决要求进一步公开爱泼斯坦相关档案的法案，但有关否决隔天就被参、众两院推翻。
+
+这是美国国会两院五年来首次都同意推翻总统的否决权。这也意味，有关法案将即日起自动生效。
+
+众议院率先以415对5票，推翻特朗普的否决，接着，参议院再以98对1票，以压倒性的姿态推翻了否决。
+
+《法新社》指出，这对特朗普的权威是重大打击，也显示民主党在中期选举后掌握国会控制权，特朗普将无可避免地成为“跛脚鸭总统”。
+
+另一方面，美国国会推翻特朗普的否决后，美国司法部长布兰奇扬言，将对公开爱泼斯坦档案的新法案提出司法挑战，意味围绕爱泼斯坦的争议将进一步拖延下去。
+
+有媒体认为，布兰奇的言论是特朗普政府阻挡有关法案的策略之一。
+
+標籤：爱泼斯坦风波、Jeffrey Epstein、性丑闻、特朗普、Donald Trump
+
+
+---
 ### BTS时隔七年返新掀热潮 李资政也加入ARMY？
 
 *2026-12-18 06:54｜8world*
@@ -74,10 +314,6 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 如果不确定自己是否遇到诈骗，公众可拨打24小时反诈热线1799查询。
 
-黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
-
-女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
-
 標籤：ScamShield、防弹少年团、BTS、ticketmaster、门票
 
 
@@ -122,156 +358,6 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 
 ---
-### 人工智能及科技股走强 美国纳斯达克指数大涨逾4%
-
-*2026-12-18 07:29｜8world*
-
-股市动态：人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨超过4%，闭市报2万4420点，全天涨幅将近972点。其中，英伟达的股价飙涨11.7%，这是上个月23日公司首席执行官黄仁勋复职以来的最大涨幅。道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
-
-摘要：人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨逾4%，收报2万4420点。
-
-英伟达股价飙涨11.7%，为黄仁勋上月23日复职以来最大涨幅。
-
-道琼斯工商指数涨1057点，报近4万8974点；标普500指数涨223点，报近7197点。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t180430z_699339342_rc24uoaxu87u_rtrmadp_3_global-markets.jpg%3Fitok%3DiBDwtj39&q=75" alt="人工智能及科技股走强。（图：路透社）"></div><p align="center"><em>人工智能及科技股走强。（图：路透社）</em></p>
-
-人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨超过4%，闭市报2万4420点，全天涨幅将近972点。
-
-其中，英伟达的股价飙涨11.7%，这是上个月23日公司首席执行官黄仁勋复职以来的最大涨幅。
-
-道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
-
-黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
-
-女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
-
-標籤：华尔街股市、Wall Street stock、stock market、美国
-
-
----
-### 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施
-
-*2026-12-18 07:22｜8world*
-
-摘要：以色列新政府加强打击约旦河西岸犹太定居者暴力行为。
-
-国防部长利伯曼下令拆除部分非法定居点，并恢复无需提控或审讯的行政拘留措施。
-
-新政府虽将相关袭击定性为“犹太恐怖主义”，但未改变扩建定居点政策，前一天批准逾3000个住宅单位。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_072128.png%3Fitok%3DVhF_J8Z6&q=75" alt="今年10月16日，约旦河西岸的以色列定居者站在一处火堆旁和巴勒斯坦人发生冲突。（图：路透社）"></div>
-
-今年10月16日，约旦河西岸的以色列定居者站在一处火堆旁和巴勒斯坦人发生冲突。（图：路透社）
-
-以色列新政府加强打击约旦河西岸犹太定居者的暴力行为。新任国防部长利伯曼（Avigdor Liberman）下令拆除部分非法定居点，并恢复前政府取消的行政拘留措施，允许当局在未经提控或审讯的情况下，拘留涉嫌参与暴力活动的人。
-
-美国有线电视新闻网报道，立场强硬的利伯曼在一场讨论民族主义犯罪问题的安全会议上指出，当局不能只停留在口头谴责，也必须充分认识这类暴力行为造成的危害。
-
-尽管巴勒斯坦人遇袭的事件大幅增加，以色列前总理内坦亚胡和前国防部长卡茨过去却一再淡化犹太定居者的暴力行为。
-
-相比之下，以色列新任总理艾森科特明确将这类袭击定性为“犹太恐怖主义”。
-
-不过，新政府并没有改变扩建犹太定居点的政策。就在前一天，当局才批准在约旦河西岸的犹太定居点兴建超过3000个住宅单位。
-
-黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
-
-女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
-
-標籤：暴力行为、Violence、犹太人、约旦河西岸、以色列
-
-
----
-### 15岁少女嫌犯获准有条件释放 回家候审
-
-*2026-12-18 06:57｜8world*
-
-美国纽约华裔厨师梁杰财遇袭身亡案的15岁少女嫌犯获准有条件释放，回家候审。美国有线电视新闻网报道，少女的新任代表律师在当地时间星期三深夜向法庭申请释放少女，法官星期四批准申请。法官星期一曾驳回类似申请。少女的案件将由家事法庭审理。她面对企图袭击、盗用服务和三级恐吓等较轻的罪名。另外两名分别17岁和13岁的涉案少年则面对谋杀等罪名。控方早前指少女的行为引发一连串事件，最终导致梁杰财遇袭。不过，少女的代表律师否认她参与地铁车厢外发生的任何事件。法庭日前播放的闭路电视画面显示，少女曾两次走近梁杰财，但无法确定两人是否有身体接触。由于录像没有声音，也无法确定两人是否曾交谈。另外两名涉案少年的案件仍在审理中。其中，17岁少年将在成人法庭受审。他星期一否认包括二级谋杀、误杀和企图谋杀在内的13项控状，目前继续还押，案件将在明年2月8日再次过堂。另一名少年案发时年仅12岁，案件由家事法庭审理。如果罪名成立，他可被判在少年拘留所拘留最长18个月。当局可根据他在拘留期间的表现，申请逐年延长拘留期，直到他年满18岁。42岁的梁杰财上个月在纽约地铁站月台遇袭，造成脑出血和颅骨骨折，九天后伤重不治。案件引发社会对未成年人涉及暴力罪案应承担多大法律责任的讨论，也引起公众对纽约地铁治安的关注。美国多地及其他地区也有民众举行集会，要求为梁杰财讨回公道。
-
-摘要：纽约华裔厨师梁杰财遇袭身亡案中，15岁少女嫌犯获准离开拘留中心，回家候审。
-
-少女案由家事法庭审理，面对企图袭击、盗用服务和三级恐吓等较轻罪名；律师否认她参与车厢外事件。
-
-另两名涉案少年仍受审，其中17岁少年面对谋杀等13项控状并继续还押。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3DOwdy-Bvb&q=75" alt="15岁少女嫌犯获准离开拘留中心，回家候审。（图：法新社）"></div>
-
-15岁少女嫌犯获准离开拘留中心，回家候审。（图：法新社）
-
-美国纽约华裔厨师梁杰财遇袭身亡案的15岁少女嫌犯获准有条件释放，回家候审。
-
-美国有线电视新闻网报道，少女的新任代表律师在当地时间星期三深夜向法庭申请释放少女，法官星期四批准申请。法官星期一曾驳回类似申请。
-
-少女的案件将由家事法庭审理。她面对企图袭击、盗用服务和三级恐吓等较轻的罪名。另外两名分别17岁和13岁的涉案少年则面对谋杀等罪名。
-
-控方早前指少女的行为引发一连串事件，最终导致梁杰财遇袭。不过，少女的代表律师否认她参与地铁车厢外发生的任何事件。
-
-法庭日前播放的闭路电视画面显示，少女曾两次走近梁杰财，但无法确定两人是否有身体接触。由于录像没有声音，也无法确定两人是否曾交谈。
-
-其中，17岁少年将在成人法庭受审。他星期一否认包括二级谋杀、误杀和企图谋杀在内的13项控状，目前继续还押，案件将在明年2月8日再次过堂。
-
-另一名少年案发时年仅12岁，案件由家事法庭审理。如果罪名成立，他可被判在少年拘留所拘留最长18个月。当局可根据他在拘留期间的表现，申请逐年延长拘留期，直到他年满18岁。
-
-42岁的梁杰财上个月在纽约地铁站月台遇袭，造成脑出血和颅骨骨折，九天后伤重不治。
-
-案件引发社会对未成年人涉及暴力罪案应承担多大法律责任的讨论，也引起公众对纽约地铁治安的关注。美国多地及其他地区也有民众举行集会，要求为梁杰财讨回公道。
-
-標籤：华裔厨师遇袭、15岁少女、released、获释、美国
-
-
----
-### 美国国会通过法案 禁中国汽车进入美国市场至少15年
-
-*2026-12-18 06:49｜8world*
-
-美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。路透社报道，美国众议院以405票对7票的压倒性多数通过法案，禁止那些主要在中国设计、开发、制造或由中国供应且配备通信软件的车辆，进入美国市场。参议院前一天已一致通过法案。法案将交由总统特朗普签署生效。法案也规定，最迟在2032年将禁令扩大到中国重型货车和巴士。这是美国数十年来汽车业最重大的立法举措。法案授权美国商务部基于国家安全考量，无限期延长禁令。这意味着，中国汽车可能在未来几十年内，都无法进入全球利润最丰厚的美国汽车市场。分析认为，新政策将进一步巩固美国作为全球汽车制造商首选投资目的地的地位。不过，有业界人士担心，过度保护美国汽车业，可能削弱车商的创新动力和竞争力。
-
-摘要：美国国会通过法案，禁止主要在中国设计、开发、制造或供应且配备通信软件的车辆进入美国市场，禁令至少至2042年。
-
-参议院已一致通过，众议院以405票对7票通过；法案将交由总统特朗普签署生效。
-
-禁令最迟2032年扩大至中国重型货车和巴士；美国商务部可基于国家安全考量无限期延长。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_065204.png%3Fitok%3DR5Mx5ZK6&q=75" alt="美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。（图：美联社）"></div>
-
-美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。（图：美联社）
-
-美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。
-
-路透社报道，美国众议院以405票对7票的压倒性多数通过法案，禁止那些主要在中国设计、开发、制造或由中国供应且配备通信软件的车辆，进入美国市场。
-
-参议院前一天已一致通过法案。法案将交由总统特朗普签署生效。
-
-法案也规定，最迟在2032年将禁令扩大到中国重型货车和巴士。
-
-这是美国数十年来汽车业最重大的立法举措。法案授权美国商务部基于国家安全考量，无限期延长禁令。这意味着，中国汽车可能在未来几十年内，都无法进入全球利润最丰厚的美国汽车市场。
-
-分析认为，新政策将进一步巩固美国作为全球汽车制造商首选投资目的地的地位。不过，有业界人士担心，过度保护美国汽车业，可能削弱车商的创新动力和竞争力。
-
-黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
-
-用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月
-
-標籤：中国汽车、chinese car ban、禁令、美国
-
-
----
 ### 滨海湾跨年活动融入亚洲新兴文化 富丽敦酒店呈献灯光投影秀
 
 *2026-12-17 23:59｜8world*
@@ -282,39 +368,7 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 公众也可以上网提交对明年的愿望，获选寄语将在滨海湾一带展示。
 
-黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
-
-女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
-
 標籤：跨年倒数、滨海湾、Marina Bay、countdown
-
-
----
-### 美商务部长称晶片走私难以杜绝 黄乐料很快被起诉
-
-*2026-12-17 23:42｜8world*
-
-摘要：美国商务部长卢特尼克在参议院听证会上称，防止英伟达晶片流入中国的努力难以完全杜绝走私。
-
-他预计黄仁勋过去的中国籍婚外情对象黄乐将很快被起诉；黄乐涉嫌为中国情报部门效力。
-
-卢特尼克此前被指无视有关英伟达与新加坡企业超速国际联系的警告，后者被指把英伟达高端晶片转运到中国。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_234515.png%3Fitok%3DGWA5DiQd&q=75" alt="美国商务部长卢特尼克。（图：路透社）"></div><p align="center"><em>美国商务部长卢特尼克。（图：路透社）</em></p>
-
-美国商务部长卢特尼克在参议院接受质询时强调，走私行为难以杜绝，并预料中国籍婚外情对象黄乐很快会被起诉。
-
-《纽约时报》报道，卢特尼克在美国参议院听证会上，就英伟达（Nvidia）以及商务部为防止晶片流入中国所采取的措施接受参议员质询，态度强硬，直言：“走私确实会发生。”
-
-卢特尼克也表示，他预计英伟达总裁黄仁勋过去的一名中国籍婚外情对象黄乐将“很快、很快”受到起诉。这名女子涉嫌为中国情报部门效力。
-
-，而超速国际被指将英伟达的高端晶片转运到中国。
-
-標籤：卢特尼克、黄仁勋婚外情、黄仁勋、Jensen Huang、Alice Huang、英伟达、NVIDIA、黄乐
 
 
 ---
@@ -519,72 +573,6 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 “公共交通工作人员载送我们上班、上学，以及回家与家人团聚。他们也理应能够平安回家，与自己的家人团聚。”
 
 標籤：新捷运、巴士车长、送院、萧振祥
-
-
----
-### 旅游局：国际竞争日益激烈 要维持旅游业增长更具挑战
-
-*2026-12-17 17:58｜8world*
-
-摘要：新加坡旅游局预计，明年到访的旅客人数和旅游消费将实现温和增长，休闲娱乐活动将是推动旅游业长期增长的关键。
-
-不过当局也说，随着国际活动主办权的竞争加剧，加上旅客喜好日趋多元化，要继续维持旅游业的增长势头，可能变得更具挑战性。
-
-旅游局表示，看重的不只是活动门票收入，还包括旅客在其他体验活动方面的消费。预计休闲娱乐活动将助力我国在2040年前，将年旅游消费额提高到470亿至500亿元。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-新加坡旅游局预计，明年到访的旅客人数和旅游消费将实现温和增长，休闲娱乐活动将是推动旅游业长期增长的关键。 不过当局也说，随着国际活动主办权的竞争加剧，加上旅客喜好日趋多元化，要继续维持旅游业的增长势头，可能变得更具挑战性。 从美国歌坛天后泰勒丝、女神卡卡，到近来的韩国人气男团防弹少年团。在本地举行的这些演唱会，吸引世界各地歌迷到访狮城。 但争办大型活动竞争日益激烈，如何满足旅客多元化需求是一大挑战。 新加坡旅游局休闲旅游活动署长郭特伊说：“我们必须在全年策划丰富多元的活动，让新加坡一整年都充满活力，让旅客不只是为了大型标志性活动而来。在这些活动之外，也有充分的理由到访新加坡。” 旅游局也为明年策划多项大型活动，包括日本流行音乐组合YOASOBI在东南亚的唯一一站演出，以及迈克尔杰克逊音乐剧的区域首演等。 不过旅游局表示，看重的不只是门票收入，还包括旅客在周边商品、餐饮，以及其他体验活动方面的消费。 当局预计，休闲娱乐活动将助力我国在2040年前，将年旅游消费额提高到470亿至500亿元。
-
-標籤：新加坡旅游局、taylor swift、BTS、BTS THE CITY ARIRANG SINGAPORE
-
-
----
-### 削巴士路线助地铁增收？ 萧振祥驳斥公交重利之说
-
-*2026-12-17 18:45｜8world*
-
-摘要：交通部长萧振祥反驳网民指政府为了追求盈利，削减与地铁线路重叠的巴士路线。他表示，新加坡公共交通业者其实都是亏损经营。
-
-有网民在部长领英（LinkedIn）留言，指新加坡政府注重盈利多于乘客的选择，部长亲自回应反驳网民观点，双方展开一来一往的唇枪舌剑。
-
-萧振祥指出，新加坡的公共交通系统是亏损运营的。除了资本开支，政府每年为巴士和地铁分别提供约10亿元的营运津贴。单就巴士而言，车资回收率（farebox ratio）约为50%，也就是说，车资收入只能承担一半的营运成本。这些数据经常公布，也都有公开记录可查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjefferey.jpeg%3Fitok%3DWevVZbE7&q=75" alt="交通部长萧振祥11月到访伦敦和曼彻斯特，考察当地的电动巴士车队。（图：领英/萧振祥）"></div>
-
-交通部长萧振祥11月到访伦敦和曼彻斯特，考察当地的电动巴士车队。（图：领英/萧振祥）
-
-有网民指政府为了追求盈利，刻意削减与地铁线路重叠的巴士路线，交通部长萧振祥对此作出驳斥，解释有关调整是出于资源调配的考量，并表示我国公共交通系统一直处于亏损状态。
-
-萧振祥本周稍早前在职场社交平台领英（LinkedIn）分享到访英国的心得，他这次是与陆路交通管理局官员一同到访伦敦和曼彻斯特，考察当地的电动巴士车队、员工培训，以及人工智能方面的应用。
-
-有网民在他的帖文留言，指政府注重盈利多于乘客的选择。这名网民说，其他城市在地铁沿线，都会保留与地铁线路平行的巴士路线，这不仅能分散客流，也让乘客有更多出行选择。
-
-这名网民说：“就我个人而言，我宁愿搭一个小时有座位可坐的巴士，也不要搭40分钟挤得像沙丁鱼的地铁。新加坡向来把盈利放在首位，而不是乘客的便利和出行选择，所以每当开通新地铁线，当局就会取消与地铁线路重叠的巴士路线。”
-
-对此，部长在留言中直截了当地回应：“这并不正确。”
-
-这名网民随后还分享本地和海外媒体多年前的报道，指我国取消与地铁线路重叠的巴士路线，而伦敦则保留这类巴士路线，作为地铁发生故障时的备用交通安排。
-
-其他网民也加入讨论，有网民表示同意以上看法，并以滨海市区线启用后受到调整的66号巴士路线为例。
-
-萧振祥留言解释说，本地的公共交通系统是亏损营运的。除了资本开支，政府每年为巴士和地铁分别提供约10亿元的营运津贴。单就巴士而言，车资回收率（farebox ratio）约为50%，也就是说，车资收入只能承担一半的营运成本。
-
-“地铁和巴士的载客量不能相提并论。一列六节车厢的地铁列车可载1600人，一辆双层巴士则只能载约110人。换句话说，一列地铁列车的载客量，相当于15辆首尾相接、在道路上行驶的巴士。”
-
-他进一步补充，总会有人像这网民一样更喜欢乘搭巴士，不过，每当新的地铁线路开通，与地铁线路重叠的巴士服务，客流量总会下降，数据也印证了这一点。
-
-“我们必须不断作出调整，确保公共交通网络能够持续营运。其他地区也有巴士服务的需求，但我们在任何一个时期能够调配的巴士和巴士车长数量都是有限的。”
-
-其他网民也纷纷留言提供各种建议，其中一名网民认为，如果与地铁线路重叠的巴士服务客流量有所下降，或许交通部可以考虑将这些巴士服务改为快捷巴士服务，而不是直接取消有关路线。
-
-標籤：交通部长萧振祥、公共交通、亏本经营
 
 
 ---
@@ -1024,553 +1012,173 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 
 ---
-### 印尼外交部证实 至少46名公民加入俄军成为雇佣兵
+### 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施
 
-*2026-12-17 12:36｜8world*
+*2026-12-18 07:22｜8world*
 
-印度尼西亚外交部证实，至少有46名公民加入俄罗斯军队，成为雇佣兵。另外，两名被虚假工作机会诱骗到俄罗斯参军的公民，已获救并被遣返回国。《安塔拉通讯社》报道，印尼外交部公民保护司司长亨妮·哈米达（Heni Hamidah）表示，两名回国的公民是应聘前往俄罗斯工作。他们抵达后才发现，自己实际上被招募入伍。两人成功逃脱，并前往印尼驻莫斯科大使馆寻求庇护。大使馆随后安排他们回国。亨妮也证实，有两名在俄罗斯军队担任雇佣兵的印尼公民已经死亡。她表示，外交部正同有关当局协调，安排将两人的遗体运返印尼。印尼驻俄罗斯和乌克兰的外交机构，目前正收集疑似卷入俄乌战争的印尼公民的资料。亨妮强调，印尼驻外大使馆随时准备协助任何希望离开俄罗斯军队回国的公民。
+摘要：以色列新政府加强打击约旦河西岸犹太定居者暴力行为。
 
-摘要：印尼外交部证实，至少46名印尼公民加入俄罗斯军队成为雇佣兵。
+国防部长利伯曼下令拆除部分非法定居点，并恢复无需提控或审讯的行政拘留措施。
 
-两名被虚假工作机会诱骗到俄罗斯参军的印尼公民已获救并遣返回国。
-
-另有两名印尼雇佣兵死亡；印尼正安排遗体运返，并收集疑似卷入俄乌战争公民资料。
+新政府虽将相关袭击定性为“犹太恐怖主义”，但未改变扩建定居点政策，前一天批准逾3000个住宅单位。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_123613.png%3Fitok%3D9CtFbSQN&q=75" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_072128.png%3Fitok%3DVhF_J8Z6&q=75" alt="今年10月16日，约旦河西岸的以色列定居者站在一处火堆旁和巴勒斯坦人发生冲突。（图：路透社）"></div>
 
-印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）
+今年10月16日，约旦河西岸的以色列定居者站在一处火堆旁和巴勒斯坦人发生冲突。（图：路透社）
 
-印度尼西亚外交部证实，至少有46名公民加入俄罗斯军队，成为雇佣兵。
+以色列新政府加强打击约旦河西岸犹太定居者的暴力行为。新任国防部长利伯曼（Avigdor Liberman）下令拆除部分非法定居点，并恢复前政府取消的行政拘留措施，允许当局在未经提控或审讯的情况下，拘留涉嫌参与暴力活动的人。
 
-另外，两名被虚假工作机会诱骗到俄罗斯参军的公民，已获救并被遣返回国。
+美国有线电视新闻网报道，立场强硬的利伯曼在一场讨论民族主义犯罪问题的安全会议上指出，当局不能只停留在口头谴责，也必须充分认识这类暴力行为造成的危害。
 
-《安塔拉通讯社》报道，印尼外交部公民保护司司长亨妮·哈米达（Heni Hamidah）表示，两名回国的公民是应聘前往俄罗斯工作。他们抵达后才发现，自己实际上被招募入伍。两人成功逃脱，并前往印尼驻莫斯科大使馆寻求庇护。大使馆随后安排他们回国。
+尽管巴勒斯坦人遇袭的事件大幅增加，以色列前总理内坦亚胡和前国防部长卡茨过去却一再淡化犹太定居者的暴力行为。
 
-亨妮也证实，有两名在俄罗斯军队担任雇佣兵的印尼公民已经死亡。她表示，外交部正同有关当局协调，安排将两人的遗体运返印尼。
+相比之下，以色列新任总理艾森科特明确将这类袭击定性为“犹太恐怖主义”。
 
-印尼驻俄罗斯和乌克兰的外交机构，目前正收集疑似卷入俄乌战争的印尼公民的资料。
+不过，新政府并没有改变扩建犹太定居点的政策。就在前一天，当局才批准在约旦河西岸的犹太定居点兴建超过3000个住宅单位。
 
-亨妮强调，印尼驻外大使馆随时准备协助任何希望离开俄罗斯军队回国的公民。
-
-黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
-
-女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
-
-標籤：雇佣兵、Soldier、俄乌战争、印尼
+標籤：暴力行为、Violence、犹太人、约旦河西岸、以色列
 
 
 ---
-### 72年来首次外移人口多于迁入人口 美国人口增长放缓
+### 15岁少女嫌犯获准有条件释放 回家候审
 
-*2026-12-18 08:12*
+*2026-12-18 06:57｜8world*
 
-摘要：[x] 简体 繁体
+美国纽约华裔厨师梁杰财遇袭身亡案的15岁少女嫌犯获准有条件释放，回家候审。美国有线电视新闻网报道，少女的新任代表律师在当地时间星期三深夜向法庭申请释放少女，法官星期四批准申请。法官星期一曾驳回类似申请。少女的案件将由家事法庭审理。她面对企图袭击、盗用服务和三级恐吓等较轻的罪名。另外两名分别17岁和13岁的涉案少年则面对谋杀等罪名。控方早前指少女的行为引发一连串事件，最终导致梁杰财遇袭。不过，少女的代表律师否认她参与地铁车厢外发生的任何事件。法庭日前播放的闭路电视画面显示，少女曾两次走近梁杰财，但无法确定两人是否有身体接触。由于录像没有声音，也无法确定两人是否曾交谈。另外两名涉案少年的案件仍在审理中。其中，17岁少年将在成人法庭受审。他星期一否认包括二级谋杀、误杀和企图谋杀在内的13项控状，目前继续还押，案件将在明年2月8日再次过堂。另一名少年案发时年仅12岁，案件由家事法庭审理。如果罪名成立，他可被判在少年拘留所拘留最长18个月。当局可根据他在拘留期间的表现，申请逐年延长拘留期，直到他年满18岁。42岁的梁杰财上个月在纽约地铁站月台遇袭，造成脑出血和颅骨骨折，九天后伤重不治。案件引发社会对未成年人涉及暴力罪案应承担多大法律责任的讨论，也引起公众对纽约地铁治安的关注。美国多地及其他地区也有民众举行集会，要求为梁杰财讨回公道。
+
+摘要：纽约华裔厨师梁杰财遇袭身亡案中，15岁少女嫌犯获准离开拘留中心，回家候审。
+
+少女案由家事法庭审理，面对企图袭击、盗用服务和三级恐吓等较轻罪名；律师否认她参与车厢外事件。
+
+另两名涉案少年仍受审，其中17岁少年面对谋杀等13项控状并继续还押。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3DOwdy-Bvb&q=75" alt="15岁少女嫌犯获准离开拘留中心，回家候审。（图：法新社）"></div>
 
-8world
+15岁少女嫌犯获准离开拘留中心，回家候审。（图：法新社）
 
-- [x] 简体 繁体
+美国纽约华裔厨师梁杰财遇袭身亡案的15岁少女嫌犯获准有条件释放，回家候审。
 
-- [x]
+美国有线电视新闻网报道，少女的新任代表律师在当地时间星期三深夜向法庭申请释放少女，法官星期四批准申请。法官星期一曾驳回类似申请。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+少女的案件将由家事法庭审理。她面对企图袭击、盗用服务和三级恐吓等较轻的罪名。另外两名分别17岁和13岁的涉案少年则面对谋杀等罪名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+控方早前指少女的行为引发一连串事件，最终导致梁杰财遇袭。不过，少女的代表律师否认她参与地铁车厢外发生的任何事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+法庭日前播放的闭路电视画面显示，少女曾两次走近梁杰财，但无法确定两人是否有身体接触。由于录像没有声音，也无法确定两人是否曾交谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 6: 8world Telegram"></div><p align="center"><em>Image 6: 8world Telegram</em></p>
+其中，17岁少年将在成人法庭受审。他星期一否认包括二级谋杀、误杀和企图谋杀在内的13项控状，目前继续还押，案件将在明年2月8日再次过堂。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 7: 8world Weibo"></div><p align="center"><em>Image 7: 8world Weibo</em></p>
+另一名少年案发时年仅12岁，案件由家事法庭审理。如果罪名成立，他可被判在少年拘留所拘留最长18个月。当局可根据他在拘留期间的表现，申请逐年延长拘留期，直到他年满18岁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 8: 8world Instagram"></div><p align="center"><em>Image 8: 8world Instagram</em></p>
+42岁的梁杰财上个月在纽约地铁站月台遇袭，造成脑出血和颅骨骨折，九天后伤重不治。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 9: 8world Tiktok"></div><p align="center"><em>Image 9: 8world Tiktok</em></p>
+案件引发社会对未成年人涉及暴力罪案应承担多大法律责任的讨论，也引起公众对纽约地铁治安的关注。美国多地及其他地区也有民众举行集会，要求为梁杰财讨回公道。
 
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 22: Weather Icon"></div><p align="center"><em>Image 22: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 23: Weather Icon"></div><p align="center"><em>Image 23: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 24: Search logo"></div><p align="center"><em>Image 24: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 25: 8world News Logo"></div><p align="center"><em>Image 25: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 26: 8world Entlife Logo"></div><p align="center"><em>Image 26: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 27: 8world SoYoung Logo"></div><p align="center"><em>Image 27: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-1:05 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 28: 词典"></div><p align="center"><em>Image 28: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 国际
-
-* 发布: 18 Dec 2026 08:25 * 更新: 20分钟前
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_082249.png%3Fitok%3DvqqX90CG&q=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
-
-美国72年来首次出现外移人口多于移民的情况，导致全国整体人口增长率放缓。（图：美联社）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-1 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-Read More
-
-美国72年来首次出现外移人口多于移民的情况，导致全国整体人口增长率放缓。
-
-美国人口普查局公布的数据显示，2025年中到今年中，离开美国的人比移民到美国的人多出2万8344个。同期，美国人口只增长了0.15%。相比之下，之前一年的人口增长率为0.52%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 33: ads-default-brand-logo"></div><p align="center"><em>Image 33: ads-default-brand-logo</em></p>
-
-数据显示，美国全国17个州和哥伦比亚特区的人口减少。
-
-长期以来，移民有助于抵消生育率下降带来的影响，但美国总统特朗普过去两年严厉打击非法移民，导致被驱逐出境的人数增加，也让有意移居美国的人却步。
-
-由于美国正面临生育率处于历史低位及人口老化的问题，经济学家担心，这个趋势将导致经济增长放缓、劳动力萎缩，以及退休保障和医疗保健计划面临越来越大的压力。
-
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 37: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 37: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 38: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 38: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 39: 20261217_PIE_accident"></div><p align="center"><em>Image 39: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 40: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 40: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-17/12/2026 17:02
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3D1frnOqcn&q=75" alt="Image 41: 15岁少女嫌犯获准有条件释放 回家候审"></div><p align="center"><em>Image 41: 15岁少女嫌犯获准有条件释放 回家候审</em></p>
-
-17/12/2026 16:54
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_065204.png%3Fitok%3DHfgYGmVQ&q=75" alt="Image 42: 美国国会通过法案 禁中国汽车进入美国市场至少15年"></div><p align="center"><em>Image 42: 美国国会通过法案 禁中国汽车进入美国市场至少15年</em></p>
-
-* 新加坡
-
-17/12/2026 06:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3Df0lfollj&q=75" alt="Image 43: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>Image 43: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
-
-16/12/2026 21:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjapan.jpg%3Fitok%3DkjwN5Axr&q=75" alt="Image 44: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评"></div><p align="center"><em>Image 44: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评</em></p>
-
-17/12/2026 09:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fdurian.jpeg%3Fitok%3Dwx7RhZuQ&q=75" alt="Image 45: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿"></div><p align="center"><em>Image 45: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿</em></p>
-
-* 东南亚
-
-17/12/2026 05:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 46: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 46: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
-
-18/12/2026 07:45
-
-18/12/2026 07:02
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-18/12/2026 07:53
-
-17/12/2026 23:58
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 65: Brand logo for 8world"></div><p align="center"><em>Image 65: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 69: Screenshots of 8world app interface"></div><p align="center"><em>Image 69: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556558889&response_time=90&recs=8world-3373506%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373496%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373276%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372671%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373461%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373216%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=519289da-fb0e-41d0-8695-66ef94279bb0&iiqpciddate=1797556558911&tsrnd=572_1797556558911&vrref=&jsver=5.082" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
+標籤：华裔厨师遇袭、15岁少女、released、获释、美国
 
 
 ---
-### 特朗普与国会再交锋 公开爱泼斯坦档案法案否决权被推翻
+### 美国国会通过法案 禁中国汽车进入美国市场至少15年
 
-*2026-12-18 07:54*
+*2026-12-18 06:49｜8world*
 
-摘要：[x] 简体 繁体
+美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。路透社报道，美国众议院以405票对7票的压倒性多数通过法案，禁止那些主要在中国设计、开发、制造或由中国供应且配备通信软件的车辆，进入美国市场。参议院前一天已一致通过法案。法案将交由总统特朗普签署生效。法案也规定，最迟在2032年将禁令扩大到中国重型货车和巴士。这是美国数十年来汽车业最重大的立法举措。法案授权美国商务部基于国家安全考量，无限期延长禁令。这意味着，中国汽车可能在未来几十年内，都无法进入全球利润最丰厚的美国汽车市场。分析认为，新政策将进一步巩固美国作为全球汽车制造商首选投资目的地的地位。不过，有业界人士担心，过度保护美国汽车业，可能削弱车商的创新动力和竞争力。
+
+摘要：美国国会通过法案，禁止主要在中国设计、开发、制造或供应且配备通信软件的车辆进入美国市场，禁令至少至2042年。
+
+参议院已一致通过，众议院以405票对7票通过；法案将交由总统特朗普签署生效。
+
+禁令最迟2032年扩大至中国重型货车和巴士；美国商务部可基于国家安全考量无限期延长。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_065204.png%3Fitok%3DR5Mx5ZK6&q=75" alt="美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。（图：美联社）"></div>
 
-8world
+美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。（图：美联社）
 
-- [x] 简体 繁体
+美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。
 
-- [x]
+路透社报道，美国众议院以405票对7票的压倒性多数通过法案，禁止那些主要在中国设计、开发、制造或由中国供应且配备通信软件的车辆，进入美国市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+参议院前一天已一致通过法案。法案将交由总统特朗普签署生效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+法案也规定，最迟在2032年将禁令扩大到中国重型货车和巴士。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+这是美国数十年来汽车业最重大的立法举措。法案授权美国商务部基于国家安全考量，无限期延长禁令。这意味着，中国汽车可能在未来几十年内，都无法进入全球利润最丰厚的美国汽车市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 7: 8world Telegram"></div><p align="center"><em>Image 7: 8world Telegram</em></p>
+分析认为，新政策将进一步巩固美国作为全球汽车制造商首选投资目的地的地位。不过，有业界人士担心，过度保护美国汽车业，可能削弱车商的创新动力和竞争力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 8: 8world Weibo"></div><p align="center"><em>Image 8: 8world Weibo</em></p>
+標籤：中国汽车、chinese car ban、禁令、美国
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 9: 8world Instagram"></div><p align="center"><em>Image 9: 8world Instagram</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 10: 8world Tiktok"></div><p align="center"><em>Image 10: 8world Tiktok</em></p>
+---
+### 美商务部长称晶片走私难以杜绝 黄乐料很快被起诉
 
-可以玩游戏啦
+*2026-12-17 23:42｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 23: Weather Icon"></div><p align="center"><em>Image 23: Weather Icon</em></p>
+摘要：美国商务部长卢特尼克在参议院听证会上称，防止英伟达晶片流入中国的努力难以完全杜绝走私。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 24: Weather Icon"></div><p align="center"><em>Image 24: Weather Icon</em></p>
+他预计黄仁勋过去的中国籍婚外情对象黄乐将很快被起诉；黄乐涉嫌为中国情报部门效力。
 
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+卢特尼克此前被指无视有关英伟达与新加坡企业超速国际联系的警告，后者被指把英伟达高端晶片转运到中国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 25: Search logo"></div><p align="center"><em>Image 25: Search logo</em></p>
+本摘要由AI辅助生成，仅供参考
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 26: 8world News Logo"></div><p align="center"><em>Image 26: 8world News Logo</em></p>
+---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 27: 8world Entlife Logo"></div><p align="center"><em>Image 27: 8world Entlife Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_234515.png%3Fitok%3DGWA5DiQd&q=75" alt="美国商务部长卢特尼克。（图：路透社）"></div><p align="center"><em>美国商务部长卢特尼克。（图：路透社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 28: 8world SoYoung Logo"></div><p align="center"><em>Image 28: 8world SoYoung Logo</em></p>
+美国商务部长卢特尼克在参议院接受质询时强调，走私行为难以杜绝，并预料中国籍婚外情对象黄乐很快会被起诉。
 
-NOW READING
+《纽约时报》报道，卢特尼克在美国参议院听证会上，就英伟达（Nvidia）以及商务部为防止晶片流入中国所采取的措施接受参议员质询，态度强硬，直言：“走私确实会发生。”
 
-听新闻
+卢特尼克也表示，他预计英伟达总裁黄仁勋过去的一名中国籍婚外情对象黄乐将“很快、很快”受到起诉。这名女子涉嫌为中国情报部门效力。
 
-我要听
+，而超速国际被指将英伟达的高端晶片转运到中国。
 
-正在听
-
-暂停
-
-1:15 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 29: 词典"></div><p align="center"><em>Image 29: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 发布: 18 Dec 2026 08:01 * 更新: 19分钟前
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t085133z_332171888_rc20wkafe0kx_rtrmadp_3_usa-trump-epstein-law.jpg%3Fitok%3DAjjL_uu2&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
-
-2026年4月24日，有民众将爱泼斯坦与特朗普的旧时合影被投射在华盛顿希尔顿酒店外墙上。（图：路透社）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-1 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-Read More
-
-美国总统特朗普和美国国会，再次就公开已故富豪爱泼斯坦（Jeffrey Epstein）相关档案的问题正面交锋。
-
-特朗普刚在星期四凌晨之前行使总统否决权，否决要求进一步公开爱泼斯坦相关档案的法案，但有关否决隔天就被参、众两院推翻。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 34: ads-default-brand-logo"></div><p align="center"><em>Image 34: ads-default-brand-logo</em></p>
-
-这是美国国会两院五年来首次都同意推翻总统的否决权。这也意味，有关法案将即日起自动生效。
-
-众议院率先以415对5票，推翻特朗普的否决，接着，参议院再以98对1票，以压倒性的姿态推翻了否决。
-
-《法新社》指出，这对特朗普的权威是重大打击，也显示民主党在中期选举后掌握国会控制权，特朗普将无可避免地成为“跛脚鸭总统”。
-
-另一方面，美国国会推翻特朗普的否决后，美国司法部长布兰奇扬言，将对公开爱泼斯坦档案的新法案提出司法挑战，意味围绕爱泼斯坦的争议将进一步拖延下去。
-
-有媒体认为，布兰奇的言论是特朗普政府阻挡有关法案的策略之一。
-
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 39: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 39: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 40: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 40: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 41: 20261217_PIE_accident"></div><p align="center"><em>Image 41: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 42: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 42: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-* 国际
-
-17/12/2026 17:02
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3D1frnOqcn&q=75" alt="Image 43: 15岁少女嫌犯获准有条件释放 回家候审"></div><p align="center"><em>Image 43: 15岁少女嫌犯获准有条件释放 回家候审</em></p>
-
-* 新加坡
-
-17/12/2026 06:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3Df0lfollj&q=75" alt="Image 44: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>Image 44: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
-
-17/12/2026 09:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fdurian.jpeg%3Fitok%3Dwx7RhZuQ&q=75" alt="Image 45: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿"></div><p align="center"><em>Image 45: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿</em></p>
-
-* 东南亚
-
-17/12/2026 05:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 46: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 46: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
-
-16/12/2026 21:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjapan.jpg%3Fitok%3DkjwN5Axr&q=75" alt="Image 47: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评"></div><p align="center"><em>Image 47: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评</em></p>
-
-* 中港台
-
-16/12/2026 04:42
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612china.jpg%3Fitok%3D2vmsb6yU&q=75" alt="Image 48: 单亲母亲卖淫逾20年供三女深造 因19新元收费纠纷遭勒毙"></div><p align="center"><em>Image 48: 单亲母亲卖淫逾20年供三女深造 因19新元收费纠纷遭勒毙</em></p>
-
-18/12/2026 07:45
-
-18/12/2026 07:02
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-18/12/2026 07:53
-
-17/12/2026 23:58
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 67: Brand logo for 8world"></div><p align="center"><em>Image 67: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 71: Screenshots of 8world app interface"></div><p align="center"><em>Image 71: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797554142362&response_time=111&recs=8world-3373506%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373276%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373461%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373216%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372671%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372236%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=b428001d-82aa-4a5f-88e1-58404fa8d72b&iiqpciddate=1797554142621&tsrnd=158_1797554142622&vrref=&jsver=5.082" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
+標籤：卢特尼克、黄仁勋婚外情、黄仁勋、Jensen Huang、Alice Huang、英伟达、NVIDIA、黄乐
 
 
 ---
 ### 东京星期天或迎来本季初雪 市区出现明显积雪可能性不大
 
-*2026-12-17 23:46*
+*2026-12-17 23:46｜8world*
 
-摘要：[x] 简体 繁体
+日本东京可能在来临的星期天（20日）迎来今年冬季的首场降雪。《日本时报》（The Japan Times）引述私营气象预报机构Weathernews的报道说，随着雨势增强、气温下降，东京市中心地区的降雨可能在星期天下午转为降雪。据报道，草地和屋顶可能覆上一层薄雪，但目前东京市区出现明显积雪的可能性仍不大。日本气象厅的数据显示，东京上一次录得超过1公分的积雪是在2004年12月。报道也指出，东京都市圈部分地区的降雪可能持续到星期一（21日）清晨，日本东北地区北部的低洼地区和新潟县（Niigata）预计也会出现积雪。低气压系统带来冷空气 路径微变或影响降雪一个伴随锋面的低气压系统预计将在星期六（19日）至星期天（20日）期间，向东北方向移动至本州（Honshu）南岸外海，并将冷空气带入关东（Kanto）地区。关东地区附近海拔约1500米处的气温预计将降至零下3摄氏度以下，达到关东平原可能出现降雪的气温门槛。不过，气象预报员警告，即使低气压系统的移动路径和强度出现轻微变化，也可能大幅影响降雪概率和积雪量。如果系统的移动路径太靠近海岸，就会带来较暖的空气，导致降雨或雨夹雪；如果路径过于偏向外海，则会抑制降水。如果系统沿着有利于降雪的路径移动，仍可能出现大雪。宇都宫率先迎来初雪位于栃木县（Tochigi）的宇都宫市（Utsunomiya）昨天（16日）录得本季首场降雪，成为关东地区首个迎来本季初雪的地点。Weathernews警告，从关东甲信地区（Kanto-Koshin）到日本东北地区的内陆和山区尤其可能因降雪而出现交通受阻的情况，并敦促居民在周末来临之际关注最新天气信息。
+
+摘要：东京市中心20日下午可能迎来今冬首场降雪，但市区明显积雪可能性不大。
+
+东京都市圈部分地区降雪或持续至21日清晨；东北北部低洼地区和新潟县预计有积雪。
+
+低气压路径和强度微变可能大幅影响降雪和积雪量；当局提醒内陆和山区注意交通受阻。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_5.png%3Fitok%3D-JL94xrT&q=75" alt="示意图。（图：共同社）"></div><p align="center"><em>示意图。（图：共同社）</em></p>
 
-8world
+日本东京可能在来临的星期天（ 20 日）迎来今年冬季的首场降雪。
 
-- [x] 简体 繁体
+《日本时报》（ The Japan Times ）引述私营气象预报机构 Weathernews 的报道说，随着雨势增强、气温下降，东京市中心地区的降雨可能在星期天下午转为降雪。
 
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 8: 8world Telegram"></div><p align="center"><em>Image 8: 8world Telegram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 9: 8world Weibo"></div><p align="center"><em>Image 9: 8world Weibo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 10: 8world Instagram"></div><p align="center"><em>Image 10: 8world Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 11: 8world Tiktok"></div><p align="center"><em>Image 11: 8world Tiktok</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 24: Weather Icon"></div><p align="center"><em>Image 24: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 25: Weather Icon"></div><p align="center"><em>Image 25: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 26: Search logo"></div><p align="center"><em>Image 26: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 27: 8world News Logo"></div><p align="center"><em>Image 27: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 28: 8world Entlife Logo"></div><p align="center"><em>Image 28: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 29: 8world SoYoung Logo"></div><p align="center"><em>Image 29: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-2:13 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 30: 词典"></div><p align="center"><em>Image 30: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 国际
-
-* 发布: 17 Dec 2026 23:52 * 更新: 8小时前
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_5.png%3Fitok%3D-JL94xrT&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
-
-示意图。（图：共同社）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-2 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-Read More
-
-日本东京可能在来临的星期天（20 日）迎来今年冬季的首场降雪。
-
-《日本时报》（The Japan Times）引述私营气象预报机构 Weathernews 的报道说，随着雨势增强、气温下降，东京市中心地区的降雨可能在星期天下午转为降雪。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 35: ads-default-brand-logo"></div><p align="center"><em>Image 35: ads-default-brand-logo</em></p>
-
-据报道，草地和屋顶可能复上一层薄雪，但目前东京市区出现明显积雪的可能性仍不大。
+据报道，草地和屋顶可能覆上一层薄雪，但目前东京市区出现明显积雪的可能性仍不大。
 
 日本气象厅的数据显示，东京上一次录得超过 1 公分的积雪是在 2004 年 12 月。
 
-报道也指出，东京都市圈部分地区的降雪可能持续到星期一（21 日）清晨，日本东北地区北部的低洼地区和新潟县（Niigata）预计也会出现积雪。
+报道也指出，东京都市圈部分地区的降雪可能持续到星期一（ 21 日）清晨，日本东北地区北部的低洼地区和新潟县（ Niigata ）预计也会出现积雪。
 
-一个伴随锋面的低气压系统预计将在星期六（19 日）至星期天（20 日）期间，向东北方向移动至本州（Honshu）南岸外海，并将冷空气带入关东（Kanto）地区。
+一个伴随锋面的低气压系统预计将在星期六（ 19 日）至星期天（ 20 日）期间，向东北方向移动至本州（ Honshu ）南岸外海，并将冷空气带入关东（ Kanto ）地区。
 
 关东地区附近海拔约 1500 米处的气温预计将降至零下 3 摄氏度以下，达到关东平原可能出现降雪的气温门槛。
 
@@ -1578,289 +1186,47 @@ Read More
 
 如果系统的移动路径太靠近海岸，就会带来较暖的空气，导致降雨或雨夹雪；如果路径过于偏向外海，则会抑制降水。如果系统沿着有利于降雪的路径移动，仍可能出现大雪。
 
-位于栃木县（Tochigi）的宇都宫市（Utsunomiya）昨天（16 日）录得本季首场降雪，成为关东地区首个迎来本季初雪的地点。
+位于栃木县（ Tochigi ）的宇都宫市（ Utsunomiya ）昨天（ 16 日）录得本季首场降雪，成为关东地区首个迎来本季初雪的地点。
 
-Weathernews 警告，从关东甲信地区（Kanto-Koshin）到日本东北地区的内陆和山区尤其可能因降雪而出现交通受阻的情况，并敦促居民在周末来临之际关注最新天气信息。
+Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地区的内陆和山区尤其可能因降雪而出现交通受阻的情况，并敦促居民在周末来临之际关注最新天气信息。
 
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 41: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 41: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 42: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 42: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 43: 20261217_PIE_accident"></div><p align="center"><em>Image 43: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 44: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 44: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-17/12/2026 17:25
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_072128.png%3Fitok%3DJe0Gg4tv&q=75" alt="Image 45: 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施"></div><p align="center"><em>Image 45: 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施</em></p>
-
-* 新加坡
-
-17/12/2026 06:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3Df0lfollj&q=75" alt="Image 46: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>Image 46: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
-
-* 东南亚
-
-17/12/2026 05:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 47: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 47: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
-
-16/12/2026 21:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjapan.jpg%3Fitok%3DkjwN5Axr&q=75" alt="Image 48: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评"></div><p align="center"><em>Image 48: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评</em></p>
-
-17/12/2026 00:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_143958.png%3Fitok%3Dsr58bOWU&q=75" alt="Image 49: 泛岛快速公路发生连环车祸 36岁轿车司机送院并助查"></div><p align="center"><em>Image 49: 泛岛快速公路发生连环车祸 36岁轿车司机送院并助查</em></p>
-
-16/12/2026 09:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612japan.jpg%3Fitok%3DqpfMtihR&q=75" alt="Image 50: 日本螃蟹料理餐馆贴告示 拒接新加坡等四地食客惹议"></div><p align="center"><em>Image 50: 日本螃蟹料理餐馆贴告示 拒接新加坡等四地食客惹议</em></p>
-
-18/12/2026 07:45
-
-18/12/2026 07:02
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-18/12/2026 07:53
-
-17/12/2026 23:58
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 69: Brand logo for 8world"></div><p align="center"><em>Image 69: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 73: Screenshots of 8world app interface"></div><p align="center"><em>Image 73: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556562154&response_time=109&recs=8world-3373526%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373276%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373216%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372671%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372881%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372456%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=0388312c-d86a-4846-b47a-a93c392e8883&iiqpciddate=1797556561554&tsrnd=818_1797556561554&vrref=&jsver=5.082" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
+標籤：日本、Japan、东京、Tokyo、冬季、winter temperature、降雪、snow
 
 
 ---
 ### 英国研拟建议家长 勿让11岁以下孩童使用智能手机
 
-*2026-12-17 23:38*
+*2026-12-17 23:38｜8world*
 
-摘要：[x] 简体 繁体
+英国政府研拟推出新指引，建议家长不要给11岁以下的孩童使用智慧型手机。路透社报道，英国首相伯纳姆称，智能手机令人上瘾，也是孩童与父母之间发生冲突的来源。当被问及是否考虑禁止小学年龄的孩童使用智能手机时，伯纳姆说：“这更多是一项指导，但我们并不避讳这些问题。”据早前报道，英国将从明年5月起，禁止16岁以下人士使用社交媒体。英国政府此前也表示希望更进一步，劝阻家长不要给较年幼的孩童智能手机。英国政府援引英国通信管理局（Ofcom）今年5月公布的数据显示，儿童智能手机拥有率从10岁孩童的56%急剧上升至11岁孩童的83%，显示国小升国中的阶段，是许多家长感到压力而为孩子购买第一支手机的关键转折点。在英格兰，政府已发布指导，鼓励学校在整个上学日禁止使用手机，这与全球趋势一致。联合国教科文组织今年3月发布的《全球教育监测报告》显示，全球超过一半国家已对校园使用手机实施全国性限制，高于2023年的不到四分之一。
+
+摘要：英国政府研拟新指引，建议家长不要让11岁以下孩童使用智能手机。
+
+首相伯纳姆称，智能手机易成瘾，也可能引发亲子冲突；指引并非禁令。
+
+英国明年5月起将禁16岁以下人士使用社交媒体，英格兰也鼓励学校全天禁用手机。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 7: 8world Telegram"></div><p align="center"><em>Image 7: 8world Telegram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 8: 8world Weibo"></div><p align="center"><em>Image 8: 8world Weibo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 9: 8world Instagram"></div><p align="center"><em>Image 9: 8world Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 10: 8world Tiktok"></div><p align="center"><em>Image 10: 8world Tiktok</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 23: Weather Icon"></div><p align="center"><em>Image 23: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 24: Weather Icon"></div><p align="center"><em>Image 24: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 25: Search logo"></div><p align="center"><em>Image 25: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 26: 8world News Logo"></div><p align="center"><em>Image 26: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 27: 8world Entlife Logo"></div><p align="center"><em>Image 27: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 28: 8world SoYoung Logo"></div><p align="center"><em>Image 28: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-1:24 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 29: 词典"></div><p align="center"><em>Image 29: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 国际
-
-* 发布: 17 Dec 2026 23:42 * 更新: 8小时前
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F2025-10-17_18h04_46.png%3Fitok%3Dz2n5jSYN&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
-
-示意图。（图：iStock）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-1 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-Read More
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F2025-10-17_18h04_46.png%3Fitok%3Dz2n5jSYN&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 英国政府研拟推出新指引，建议家长不要给 11 岁以下的孩童使用智慧型手机。
 
 路透社报道，英国首相伯纳姆称，智能手机令人上瘾，也是孩童与父母之间发生冲突的来源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 34: ads-default-brand-logo"></div><p align="center"><em>Image 34: ads-default-brand-logo</em></p>
-
-当被问及是否考虑禁止小学年龄的孩童使用智能手机时，伯纳姆说：“这更多是一项指导，但我们并不避讳这些问题。”
+当被问及是否考虑禁止小学年龄的孩童使用智能手机时，伯纳姆说： “ 这更多是一项指导，但我们并不避讳这些问题。 ”
 
 据早前报道 ，英国将从明年 5 月起，禁止 16 岁以下人士使用社交媒体。英国政府此前也表示希望更进一步，劝阻家长不要给较年幼的孩童智能手机。
 
-英国政府援引英国通信管理局（Ofcom）今年 5 月公布的数据显示，儿童智能手机拥有率从 10 岁孩童的 56%急剧上升至 11 岁孩童的 83%，显示国小升国中的阶段，是许多家长感到压力而为孩子购买第一支手机的关键转折点。
+英国政府援引英国通信管理局（ Ofcom ）今年 5 月公布的数据显示，儿童智能手机拥有率从 10 岁孩童的 56% 急剧上升至 11 岁孩童的 83% ，显示国小升国中的阶段，是许多家长感到压力而为孩子购买第一支手机的关键转折点。
 
 在英格兰，政府已发布指导，鼓励学校在整个上学日禁止使用手机，这与全球趋势一致。
 
 联合国教科文组织今年 3 月发布的《全球教育监测报告》显示，全球超过一半国家已对校园使用手机实施全国性限制，高于 2023 年的不到四分之一。
 
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 39: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 39: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 40: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 40: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 41: 20261217_PIE_accident"></div><p align="center"><em>Image 41: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 42: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 42: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-* 新加坡
-
-17/12/2026 06:23
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3Df0lfollj&q=75" alt="Image 43: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>Image 43: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
-
-* 中港台
-
-16/12/2026 04:42
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612china.jpg%3Fitok%3D2vmsb6yU&q=75" alt="Image 44: 单亲母亲卖淫逾20年供三女深造 因19新元收费纠纷遭勒毙"></div><p align="center"><em>Image 44: 单亲母亲卖淫逾20年供三女深造 因19新元收费纠纷遭勒毙</em></p>
-
-16/12/2026 09:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612japan.jpg%3Fitok%3DqpfMtihR&q=75" alt="Image 45: 日本螃蟹料理餐馆贴告示 拒接新加坡等四地食客惹议"></div><p align="center"><em>Image 45: 日本螃蟹料理餐馆贴告示 拒接新加坡等四地食客惹议</em></p>
-
-17/12/2026 01:00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fimg_8434_0.jpeg%3Fitok%3DzpjHmoNG&q=75" alt="Image 46: 剑桥N水准会考成绩放榜 近77%普通学术源流考生符合升中五资格"></div><p align="center"><em>Image 46: 剑桥N水准会考成绩放榜 近77%普通学术源流考生符合升中五资格</em></p>
-
-* 东南亚
-
-17/12/2026 05:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 47: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 47: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
-
-16/12/2026 06:53
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612jensen.jpeg%3Fitok%3DYMfAt9lM&q=75" alt="Image 48: 黄仁勋国会闭门听证再爆料 承认与斯洛文尼亚籍女子有染"></div><p align="center"><em>Image 48: 黄仁勋国会闭门听证再爆料 承认与斯洛文尼亚籍女子有染</em></p>
-
-18/12/2026 07:45
-
-18/12/2026 07:02
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-18/12/2026 07:53
-
-17/12/2026 23:58
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 67: Brand logo for 8world"></div><p align="center"><em>Image 67: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 71: Screenshots of 8world app interface"></div><p align="center"><em>Image 71: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556560983&response_time=123&recs=8world-3373276%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372236%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372456%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372941%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373216%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372351%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=7fbc1e3c-4b40-4b69-aa30-3c37d4a2c899&iiqpciddate=1797556560821&tsrnd=236_1797556560821&vrref=&jsver=5.082" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
+標籤：英国、United Kingdom、孩童、children、智慧型手机、smartphone
 
 
 ---
@@ -1915,82 +1281,6 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 工会则表示若政府单方面决定搬迁，他们将发动罢工。
 
 標籤：抗议活动、韩国央行、首尔、世宗市
-
-
----
-### 美国参议院通过法案 禁中国汽车进入市场至少至2042年
-
-*2026-12-17 19:05｜8world*
-
-摘要：美国参议院一致通过法案，拟全面禁止中国汽车进入美国市场，禁令至少持续到2042年。
-
-法案涵盖主要由中国设计、制造或供应且配备通信软件的车辆，并允许商务部以国家安全为由无限期延长禁令。
-
-众议院将表决后交由特朗普签署；中国坚决反对，称将维护中国企业合法权益。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-美国参议院一致通过一项法案，全面禁止中国汽车进入美国市场，禁令至少持续到2042年。中国表示将密切关注事态发展，并敦促美国为双边经贸关系营造良好环境。
-
-这项法案将禁止那些主要在中国设计、开发、制造或由中国供应且配备通信软件的车辆进入美国市场。法案也允许美国商务部以国家安全为由，无限期延长禁令。同时进一步限制中国企业持有美国汽车公司的股份，法案也要求最迟在2032年，针对这项禁令范围扩大到重型卡车和巴士。
-
-美国众议院将在当地时间星期四早上对法案进行最终表决，之后提交给特朗普总统签署后才能生效。
-
-中国外交部表示坚决反对这项法案，并将采取措施维护中国企业的合法权益。
-
-中国外交部发言人郭嘉昆说：“中方敦促美方尊重市场经济规律，停止泛化国家安全概念，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。”
-
-有议员表示法案将保护美国消费者，以及美国汽车行业免受中国汽车竞争。不过专家表示由于中国汽车品牌在美国市场的直接业务规模不大，而在美国销售的中国制造车型也十分有限，新措施短期内不太可能产生重大影响。
-
-標籤：美国参议院、中国汽车、US Senate、美国市场
-
-
----
-### 印度煤矿爆炸死亡升至33人 约60人失踪
-
-*2026-12-17 19:35｜8world*
-
-印度阿桑索尔一座煤矿发生爆炸，约60名矿工被困井下，累计死亡人数增至33人。路透社报道，这座煤矿于星期天（13日）发生爆炸，随着救援人员又寻获15具遗体，累计死亡人数增至33人。专家指出，涉事矿井多个区域的一氧化碳（Carbon monoxide）浓度已超过允许上限的40倍，而救援人员和当地官员则表示，搜寻到任何生还者的机会很低。当地警方也说，救援人员仍面临有毒气体和残骸的威胁，而控制气体的工作已完成约60%。八队井下施救 遗体靠DNA辨认印度联邦政府已紧急增派更多救援人员协助救援工作，一支澳大利亚的救援队也于昨晚（16日）加入行动。涉事煤矿运营者之一的东部煤田有限公司（Eastern Coalfields Ltd）说，目前有八支救援队部署在井下施救。由于罹难者遗体已腐烂，当局正通过脱氧核糖核酸（DNA）检测和血液样本，辨认已寻获的遗体。西孟加拉邦首席部长苏文杜·阿迪卡里（Suvendu Adhikari）昨晚（16日）在记者会上表示，估计约有60人因煤矿爆炸而下落不明。若失踪工人无一幸存，这场灾难可能成为印度自1995年以来最严重的煤矿事故。据报道，当时位于比哈尔邦（Bihar）的贾坎德邦（Jharkhand）一座矿井的地下区域被水淹没，导致64名矿工死亡。家属矿区苦等 工会指通风失灵仍爆破报道也指，被困矿工家属自星期天（13日）起一直在矿区等待，部分亲属则急忙确认亲人是否在已寻获并被送往医院的遗体中。全印度煤矿工人联合会（All India Coal Workers’ Federation）指称，尽管涉事矿井主通风系统已失灵约7小时，且管理层无视工人关于易燃气体的警告，仍进行爆破采煤。涉事煤矿运营者东部煤田有限公司与Innovative Mining Projects暂未对指控置评。
-
-摘要：印度阿桑索尔一座煤矿13日爆炸，约60名矿工被困，死亡人数增至33人。
-
-矿井多处一氧化碳浓度超标40倍，救援人员和地方官员称生还机会很低。
-
-印度增派救援人员，澳大利亚救援队16日晚加入；8支队伍在井下施救，遗体需脱氧核糖核酸辨认。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-印度阿桑索尔一座煤矿发生爆炸，约 60 名矿工被困井下，累计死亡人数增至 33 人。
-
-路透社报道，这座煤矿于星期天（ 13 日）发生爆炸，随着救援人员又寻获 15 具遗体，累计死亡人数增至 33 人。
-
-专家指出，涉事矿井多个区域的一氧化碳（ Carbon monoxide ）浓度已超过允许上限的 40 倍，而救援人员和当地官员则表示，搜寻到任何生还者的机会很低。
-
-当地警方也说，救援人员仍面临有毒气体和残骸的威胁，而控制气体的工作已完成约 60% 。
-
-印度联邦政府已紧急增派更多救援人员协助救援工作，一支澳大利亚的救援队也于昨晚（ 16 日）加入行动。
-
-涉事煤矿运营者之一的东部煤田有限公司（ Eastern Coalfields Ltd ）说，目前有八支救援队部署在井下施救。
-
-由于罹难者遗体已腐烂，当局正通过脱氧核糖核酸（ DNA ）检测和血液样本，辨认已寻获的遗体。
-
-西孟加拉邦首席部长苏文杜 · 阿迪卡里（ Suvendu Adhikari ）昨晚（ 16 日）在记者会上表示，估计约有 60 人因煤矿爆炸而下落不明。
-
-若失踪工人无一幸存，这场灾难可能成为印度自 1995 年以来最严重的煤矿事故。
-
-据报道，当时位于比哈尔邦（ Bihar ）的贾坎德邦（ Jharkhand ）一座矿井的地下区域被水淹没，导致 64 名矿工死亡。
-
-报道也指，被困矿工家属自星期天（ 13 日）起一直在矿区等待，部分亲属则急忙确认亲人是否在已寻获并被送往医院的遗体中。
-
-全印度煤矿工人联合会（ All India Coal Workers’ Federation ）指称，尽管涉事矿井主通风系统已失灵约 7 小时，且管理层无视工人关于易燃气体的警告，仍进行爆破采煤。
-
-涉事煤矿运营者东部煤田有限公司与 Innovative Mining Projects 暂未对指控置评。
-
-標籤：印度、India、煤矿场、coal mine、爆炸、blasts
 
 
 ---
@@ -2488,6 +1778,34 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 
 ---
+### 人工智能及科技股走强 美国纳斯达克指数大涨逾4%
+
+*2026-12-18 07:29｜8world*
+
+股市动态：人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨超过4%，闭市报2万4420点，全天涨幅将近972点。其中，英伟达的股价飙涨11.7%，这是上个月23日公司首席执行官黄仁勋复职以来的最大涨幅。道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
+
+摘要：人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨逾4%，收报2万4420点。
+
+英伟达股价飙涨11.7%，为黄仁勋上月23日复职以来最大涨幅。
+
+道琼斯工商指数涨1057点，报近4万8974点；标普500指数涨223点，报近7197点。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t180430z_699339342_rc24uoaxu87u_rtrmadp_3_global-markets.jpg%3Fitok%3DiBDwtj39&q=75" alt="人工智能及科技股走强。（图：路透社）"></div><p align="center"><em>人工智能及科技股走强。（图：路透社）</em></p>
+
+人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨超过4%，闭市报2万4420点，全天涨幅将近972点。
+
+其中，英伟达的股价飙涨11.7%，这是上个月23日公司首席执行官黄仁勋复职以来的最大涨幅。
+
+道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
+
+標籤：华尔街股市、Wall Street stock、stock market、美国
+
+
+---
 ### 本地三大银行股跌逾2% 星展半年多来首跌破60元
 
 *2026-12-17 18:45｜8world*
@@ -2512,109 +1830,27 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 ---
 ### 油价下跌拖累美国零售销售 消费开支仍具韧性
 
-*2026-12-17 09:36*
+*2026-12-17 09:36｜8world*
 
-摘要：[x] 简体 繁体
+汽油价格下跌，抑制美国的零售销售额，但消费开支依然坚挺。美国商务部公布，上个月的零售销售额按月持平。这主要是因为油价下跌，拖累了加油站的销售额。不过，服装、电子产品和体育用品零售商的销售强劲，预示着年底佳节购物季顺利起步。不包括汽车、汽油、建筑材料和食品服务在内的核心销售额增长加快到0.7%，比市场预期高。不过，联邦储备局的报告显示，同期的制造业产出出乎意料下跌0.2%，产能利用率下降到76.7%。分析认为，制造业一直受到人工智能相关投资支撑，但随着围绕人工智能融资和数据中心建设的不确定性日益增加，制造业的增长势头可能开始减弱。
+
+摘要：美国上月零售销售额按月持平，主要受汽油价格下跌拖累加油站销售。
+
+核心零售销售额增长加快至0.7%，高于市场预期，显示消费开支仍稳健。
+
+同期制造业产出意外下跌0.2%；分析认为AI投资相关不确定性可能削弱制造业动能。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 6: 8world Telegram"></div><p align="center"><em>Image 6: 8world Telegram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 7: 8world Weibo"></div><p align="center"><em>Image 7: 8world Weibo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 8: 8world Instagram"></div><p align="center"><em>Image 8: 8world Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 9: 8world Tiktok"></div><p align="center"><em>Image 9: 8world Tiktok</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 22: Weather Icon"></div><p align="center"><em>Image 22: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 23: Weather Icon"></div><p align="center"><em>Image 23: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-41 * PM2.5 5-13 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 24: Search logo"></div><p align="center"><em>Image 24: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 25: 8world News Logo"></div><p align="center"><em>Image 25: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 26: 8world Entlife Logo"></div><p align="center"><em>Image 26: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 27: 8world SoYoung Logo"></div><p align="center"><em>Image 27: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-0:59 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 28: 词典"></div><p align="center"><em>Image 28: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 财经
-
-* 发布: 17 Dec 2026 09:41 * 更新: 22小时前
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_093859.png%3Fitok%3DhekqokRi&q=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_093859.png%3Fitok%3DhekqokRi&q=75" alt="尽管美国销售额下降，但消费开支依然坚挺。（图：路透社）"></div>
 
 尽管美国销售额下降，但消费开支依然坚挺。（图：路透社）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-1 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-Read More
 
 汽油价格下跌，抑制美国的零售销售额，但消费开支依然坚挺。
 
 美国商务部公布，上个月的零售销售额按月持平。这主要是因为油价下跌，拖累了加油站的销售额。不过，服装、电子产品和体育用品零售商的销售强劲，预示着年底佳节购物季顺利起步。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 33: ads-default-brand-logo"></div><p align="center"><em>Image 33: ads-default-brand-logo</em></p>
 
 不包括汽车、汽油、建筑材料和食品服务在内的核心销售额增长加快到0.7%，比市场预期高。
 
@@ -2622,201 +1858,37 @@ Read More
 
 分析认为，制造业一直受到人工智能相关投资支撑，但随着围绕人工智能融资和数据中心建设的不确定性日益增加，制造业的增长势头可能开始减弱。
 
-每日接收头条新闻内容
+international oil price
 
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 37: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 37: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 38: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 38: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 39: 20261217_PIE_accident"></div><p align="center"><em>Image 39: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 40: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 40: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-* 国际
-
-17/12/2026 17:25
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_072128.png%3Fitok%3DJe0Gg4tv&q=75" alt="Image 41: 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施"></div><p align="center"><em>Image 41: 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施</em></p>
-
-17/12/2026 17:02
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3D1frnOqcn&q=75" alt="Image 42: 15岁少女嫌犯获准有条件释放 回家候审"></div><p align="center"><em>Image 42: 15岁少女嫌犯获准有条件释放 回家候审</em></p>
-
-* 新加坡
-
-17/12/2026 06:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3Df0lfollj&q=75" alt="Image 43: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>Image 43: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
-
-17/12/2026 09:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fdurian.jpeg%3Fitok%3Dwx7RhZuQ&q=75" alt="Image 44: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿"></div><p align="center"><em>Image 44: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿</em></p>
-
-16/12/2026 21:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjapan.jpg%3Fitok%3DkjwN5Axr&q=75" alt="Image 45: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评"></div><p align="center"><em>Image 45: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评</em></p>
-
-* 东南亚
-
-17/12/2026 05:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 46: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 46: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
-
-18/12/2026 07:45
-
-18/12/2026 07:02
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-18/12/2026 07:53
-
-17/12/2026 23:58
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 65: Brand logo for 8world"></div><p align="center"><em>Image 65: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 69: Screenshots of 8world app interface"></div><p align="center"><em>Image 69: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556565449&response_time=115&recs=8world-3373526%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373506%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373276%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373461%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372671%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373216%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=3fa84922-7329-43cd-ab20-9bfb34356fed&iiqpciddate=1797556565342&tsrnd=650_1797556565343&vrref=&jsver=5.082" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
+標籤：油价下跌、international oil price、consumer spending、US .消费开支
 
 
 ---
 ### 美国商业活动增长显著放缓
 
-*2026-12-17 08:06*
+*2026-12-17 08:06｜8world*
 
-摘要：[x] 简体 繁体
+美国的商业活动增长显著放缓。标普全球公布，这个月结合制造和服务业的综合采购经理指数初值按月下滑2.4点，报51.3点，创下九个月来的新低，但仍处于50点以上的扩张区间。新订单分项指数也跌1.2点，报52.8点。通货膨胀压力持续，投入物价指数上升0.9点，报62.1点。根据报道，制造和服务业的增长都放缓。制造业采购经理指数初值跌1.6点，报52.2点。其中，工厂产出分项指数19个月来首次萎缩，报49.2点，滑落了3.9点。服务业采购经理指数初值也跌2.1点，报51.7点。分析认为，这可能拖慢美国这一季的经济增长。
+
+摘要：美国商业活动增长显著放缓，标普全球综合采购经理指数初值跌至51.3，创9个月新低但仍处扩张区间。
+
+制造业和服务业增长双双放缓；工厂产出19个月来首次萎缩。
+
+通胀压力持续，投入物价指数升至62.1；分析认为或拖慢美国本季经济增长。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 7: 8world Telegram"></div><p align="center"><em>Image 7: 8world Telegram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 8: 8world Weibo"></div><p align="center"><em>Image 8: 8world Weibo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 9: 8world Instagram"></div><p align="center"><em>Image 9: 8world Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 10: 8world Tiktok"></div><p align="center"><em>Image 10: 8world Tiktok</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 23: Weather Icon"></div><p align="center"><em>Image 23: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 24: Weather Icon"></div><p align="center"><em>Image 24: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-41 * PM2.5 5-13 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 25: Search logo"></div><p align="center"><em>Image 25: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 26: 8world News Logo"></div><p align="center"><em>Image 26: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 27: 8world Entlife Logo"></div><p align="center"><em>Image 27: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 28: 8world SoYoung Logo"></div><p align="center"><em>Image 28: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-0:55 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 29: 词典"></div><p align="center"><em>Image 29: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 财经
-
-* 发布: 17 Dec 2026 08:07 * 更新: 23小时前
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_080536.png%3Fitok%3DALUHFJNp&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_080536.png%3Fitok%3DALUHFJNp&q=75" alt="美国的商业活动增长显著放缓。（图：路透社）"></div>
 
 美国的商业活动增长显著放缓。（图：路透社）
 
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-1 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-Read More
-
-美国的商业活动增长显著放缓。
-
 标普全球公布，这个月结合制造和服务业的综合采购经理指数初值按月下滑2.4点，报51.3点，创下九个月来的新低，但仍处于50点以上的扩张区间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 34: ads-default-brand-logo"></div><p align="center"><em>Image 34: ads-default-brand-logo</em></p>
 
 新订单分项指数也跌1.2点，报52.8点。
 
 通货膨胀压力持续，投入物价指数上升0.9点，报62.1点。
-
-根据报道，制造和服务业的增长都放缓。
 
 制造业采购经理指数初值跌1.6点，报52.2点。其中，工厂产出分项指数19个月来首次萎缩，报49.2点，滑落了3.9点。
 
@@ -2824,395 +1896,85 @@ Read More
 
 分析认为，这可能拖慢美国这一季的经济增长。
 
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 39: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 39: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 40: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 40: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 41: 20261217_PIE_accident"></div><p align="center"><em>Image 41: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 42: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 42: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-* 国际
-
-17/12/2026 16:54
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_065204.png%3Fitok%3DHfgYGmVQ&q=75" alt="Image 43: 美国国会通过法案 禁中国汽车进入美国市场至少15年"></div><p align="center"><em>Image 43: 美国国会通过法案 禁中国汽车进入美国市场至少15年</em></p>
-
-* 新加坡
-
-15/12/2026 21:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_105603.png%3Fitok%3DCd2kggCK&q=75" alt="Image 44: 今早出境交通拥堵 兀兰关卡通关时间超过两小时"></div><p align="center"><em>Image 44: 今早出境交通拥堵 兀兰关卡通关时间超过两小时</em></p>
-
-16/12/2026 22:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F18%2Fndr2026_housing_1.jpg%3Fitok%3D_HJiFyjY&q=75" alt="Image 45: 11月公寓和组屋租赁量持续下滑 租金双双上涨"></div><p align="center"><em>Image 45: 11月公寓和组屋租赁量持续下滑 租金双双上涨</em></p>
-
-* 中港台
-
-17/12/2026 06:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_3.png%3Fitok%3DuIHIQ6gl&q=75" alt="Image 46: 鸿海旗下鸿佰科技近百片英伟达晶片失窃 疑至少10人涉案"></div><p align="center"><em>Image 46: 鸿海旗下鸿佰科技近百片英伟达晶片失窃 疑至少10人涉案</em></p>
-
-* 东南亚
-
-17/12/2026 09:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_4.png%3Fitok%3D2ejvLc8N&q=75" alt="Image 47: 马国家庭误付近300新元车资 越南旅游快速反应队助追回"></div><p align="center"><em>Image 47: 马国家庭误付近300新元车资 越南旅游快速反应队助追回</em></p>
-
-16/12/2026 03:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjb.jpg%3Fitok%3DeocAV4lU&q=75" alt="Image 48: 调高外国车入境费 狮城驻新山总领事：缩小新马车辆成本差距"></div><p align="center"><em>Image 48: 调高外国车入境费 狮城驻新山总领事：缩小新马车辆成本差距</em></p>
-
-18/12/2026 07:45
-
-18/12/2026 07:02
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-18/12/2026 07:53
-
-17/12/2026 23:58
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 67: Brand logo for 8world"></div><p align="center"><em>Image 67: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 71: Screenshots of 8world app interface"></div><p align="center"><em>Image 71: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556567598&response_time=103&recs=8world-3373496%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3371841%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372691%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373296%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373466%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372161%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=4bcfb2e9-afe2-4f56-844f-ccaa22295a68&iiqpciddate=1797556567489&tsrnd=155_1797556567489&vrref=&jsver=5.082" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
+標籤：美国商业活动、business activity、放缓、美国
 
 
 ---
 ### 半导体类股走强 带动美股三大指数止跌回升
 
-*2026-12-17 07:05*
+*2026-12-17 07:05｜8world*
 
-摘要：[x] 简体 繁体
+股市动态：美国华尔街股市止跌回升。道琼斯工商指数涨203点，报4万7916点；标准与普尔500指数升高81点，报6974点；反映科技股走势的纳斯达克指数上扬342点，报2万3449点。交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
+
+摘要：美国华尔街股市止跌回升，三大指数全面上涨。
+
+道琼斯指数涨203点，标普500指数升81点，纳斯达克指数上扬342点。
+
+交易员指半导体类股走强，以及特朗普称愿对华出口更多晶片，带动科技股上涨。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 7: 8world Telegram"></div><p align="center"><em>Image 7: 8world Telegram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 8: 8world Weibo"></div><p align="center"><em>Image 8: 8world Weibo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 9: 8world Instagram"></div><p align="center"><em>Image 9: 8world Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 10: 8world Tiktok"></div><p align="center"><em>Image 10: 8world Tiktok</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 23: Weather Icon"></div><p align="center"><em>Image 23: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 24: Weather Icon"></div><p align="center"><em>Image 24: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-41 * PM2.5 5-13 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 25: Search logo"></div><p align="center"><em>Image 25: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 26: 8world News Logo"></div><p align="center"><em>Image 26: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 27: 8world Entlife Logo"></div><p align="center"><em>Image 27: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 28: 8world SoYoung Logo"></div><p align="center"><em>Image 28: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-0:37 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 29: 词典"></div><p align="center"><em>Image 29: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 财经
-
-* 发布: 17 Dec 2026 07:07 * 更新: 17小时前
-
-/
-
-<div align="center"><img src="https://www.8world.com/finance/us-stock-market-3372506" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
-
-* en (Main), selected
-
-Fullscreen Cast to Chromecast
-
-Text Color Transparency Background Color Transparency Window Color Transparency
-
-This video is not available in your region.
-
-Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-1 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-Read More
-
-股市动态：
-
-美国华尔街股市止跌回升。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 34: ads-default-brand-logo"></div><p align="center"><em>Image 34: ads-default-brand-logo</em></p>
 
 道琼斯工商指数涨203点，报4万7916点；标准与普尔500指数升高81点，报6974点；反映科技股走势的纳斯达克指数上扬342点，报2万3449点。
 
 交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
 
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 38: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 38: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 39: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 39: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 40: 20261217_PIE_accident"></div><p align="center"><em>Image 40: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 41: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 41: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-* 国际
-
-17/12/2026 17:25
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_072128.png%3Fitok%3DJe0Gg4tv&q=75" alt="Image 42: 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施"></div><p align="center"><em>Image 42: 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施</em></p>
-
-17/12/2026 17:02
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3D1frnOqcn&q=75" alt="Image 43: 15岁少女嫌犯获准有条件释放 回家候审"></div><p align="center"><em>Image 43: 15岁少女嫌犯获准有条件释放 回家候审</em></p>
-
-* 新加坡
-
-17/12/2026 06:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3Df0lfollj&q=75" alt="Image 44: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>Image 44: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
-
-17/12/2026 09:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fdurian.jpeg%3Fitok%3Dwx7RhZuQ&q=75" alt="Image 45: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿"></div><p align="center"><em>Image 45: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿</em></p>
-
-* 东南亚
-
-17/12/2026 05:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 46: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 46: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
-
-17/12/2026 01:00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fimg_8434_0.jpeg%3Fitok%3DzpjHmoNG&q=75" alt="Image 47: 剑桥N水准会考成绩放榜 近77%普通学术源流考生符合升中五资格"></div><p align="center"><em>Image 47: 剑桥N水准会考成绩放榜 近77%普通学术源流考生符合升中五资格</em></p>
-
-18/12/2026 07:45
-
-18/12/2026 07:02
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-18/12/2026 07:53
-
-17/12/2026 23:58
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 66: Brand logo for 8world"></div><p align="center"><em>Image 66: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 70: Screenshots of 8world app interface"></div><p align="center"><em>Image 70: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556565004&response_time=97&recs=8world-3373526%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373506%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373276%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373461%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373216%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372941%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=5969f37c-3be5-4975-9359-10559c642164&iiqpciddate=1797556565006&tsrnd=699_1797556565006&vrref=&jsver=5.082" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+標籤：股票、stock market、科技股、华尔街股市
 
 
 ---
-### 美国收紧先进晶片出口 东南亚数据中心融资放缓
+### 新元兑人民币跌至近四年新低 兑美元也走软
 
-*2026-12-16 12:48*
+*2026-12-16 18:39｜8world*
 
-摘要：[x] 简体 繁体
+摘要：新元兑人民币汇率一度低见约5.136，处于2023年3月以来的低位。
+
+新元兑美元汇率跌至0.768左右，处于去年11月以来的低位。
+
+新元兑令吉汇率有所回升，本月4日升至3.23，创今年新高。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-1200870263.jpg%3Fitok%3DZog5qjyW&q=75" alt="新加坡元和中国人民币。（图：iStock）"></div>
 
-8world
+新加坡元和中国人民币。（图：iStock）
 
-- [x] 简体 繁体
+新元兑人民币汇率跌至近四年来的低位，一度跌至1新元兑5.136人民币。至于兑美元汇率也跌到超过一年的低位，1新元兑大约0.768美元。
 
-- [x]
+根据汇率网站XE的数据，新元兑人民币汇率昨天（15日）一度下跌至5.136人民币，写下自2023年3月底以来的新低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+目前新元兑人民币是徘徊在5.15人民币左右。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+在这同时，新元兑美元同样走弱，今天（16日）跌至1新元兑0.768美元左右，处于去年11月以来的低位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+另一方面，新元兑令吉的汇率，也从12月初的3.235令吉高位回落，目前徘徊在3.20令吉左右。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 4: 8world Telegram"></div><p align="center"><em>Image 4: 8world Telegram</em></p>
+，新元兑令吉本月再次走高，一度创下逾一年来的新高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 5: 8world Weibo"></div><p align="center"><em>Image 5: 8world Weibo</em></p>
+標籤：新币、SGD、人民币、Renminbi、USD、美元、ringgit、马币
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 6: 8world Instagram"></div><p align="center"><em>Image 6: 8world Instagram</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 7: 8world Tiktok"></div><p align="center"><em>Image 7: 8world Tiktok</em></p>
+---
+### 美国收紧先进晶片出口 东南亚数据中心融资放缓
 
-可以玩游戏啦
+*2026-12-16 12:48｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 20: Weather Icon"></div><p align="center"><em>Image 20: Weather Icon</em></p>
+摘要：美国收紧对东南亚先进晶片出口，令银行担忧区域数据中心融资交易放缓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 21: Weather Icon"></div><p align="center"><em>Image 21: Weather Icon</em></p>
+彭博社指星展、大华和华侨银行是东南亚数据中心首选融资银行；CreditSights预计新加坡银行明年贷款增长放缓至单位数。
 
-* 25-34ºC * PSI 31-41 * PM2.5 5-13 Cloudy
+三大银行称相关风险有限，强调融资对象多为传统云、欧美客户或美国大型云服务商。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 22: Search logo"></div><p align="center"><em>Image 22: Search logo</em></p>
+分析师认为系统性风险有限，但银行可能面对交易减少、手续费收入下滑及数据中心闲置损失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 23: 8world News Logo"></div><p align="center"><em>Image 23: 8world News Logo</em></p>
+本摘要由AI辅助生成，仅供参考
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 24: 8world Entlife Logo"></div><p align="center"><em>Image 24: 8world Entlife Logo</em></p>
+---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 25: 8world SoYoung Logo"></div><p align="center"><em>Image 25: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-1:51 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 26: 词典"></div><p align="center"><em>Image 26: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 财经
-
-* 发布: 16 Dec 2026 12:53
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fistock-chips.jpg%3Fitok%3DpwZu900j&q=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
-
-示意图。（图：iStock）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-2 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-Read More
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fistock-chips.jpg%3Fitok%3DpwZu900j&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 据报道，美国收紧对东南亚地区的先进晶片出口，使得从本区域数据中心兴建热潮中获益的银行业者，开始担忧融资交易将放缓。
 
@@ -3230,279 +1992,147 @@ Read More
 
 她指出，系统性风险可能有限，但银行将面临融资交易减少及手续费收入下滑的冲击，而数据中心业务对业绩的巨大贡献，短期内恐怕难以完全由其他业务填补。
 
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 34: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 34: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 35: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 35: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 36: 20261217_PIE_accident"></div><p align="center"><em>Image 36: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 37: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 37: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-* 新加坡
-
-16/12/2026 18:30
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F01%2Fistock-2234001191.jpg%3Fitok%3DJ1TVi1m3&q=75" alt="Image 38: 我国11月份非石油国内出口增长放缓"></div><p align="center"><em>Image 38: 我国11月份非石油国内出口增长放缓</em></p>
-
-* 国际
-
-16/12/2026 01:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fus.jpg%3Fitok%3DxgGEUCqa&q=75" alt="Image 39: 美国警方从被盗卡车寻获逾2亿美元英伟达晶片 两人被捕"></div><p align="center"><em>Image 39: 美国警方从被盗卡车寻获逾2亿美元英伟达晶片 两人被捕</em></p>
-
-16/12/2026 21:43
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsimplygo%2520japan%2520korea.jpg%3Fitok%3DBQOndoRp&q=75" alt="Image 40: 新易通拓展海外支付服务 赴日韩旅游可扫码付款"></div><p align="center"><em>Image 40: 新易通拓展海外支付服务 赴日韩旅游可扫码付款</em></p>
-
-16/12/2026 06:33
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F09%2F12%2Fhigh-court-supreme-court-03-data.jpg%3Fitok%3DlMaoRddf&q=75" alt="Image 41: 监管员工不力累客户失逾22万 30年资深律师遭律师公会除名"></div><p align="center"><em>Image 41: 监管员工不力累客户失逾22万 30年资深律师遭律师公会除名</em></p>
-
-16/12/2026 22:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F18%2Fndr2026_housing_1.jpg%3Fitok%3D_HJiFyjY&q=75" alt="Image 42: 11月公寓和组屋租赁量持续下滑 租金双双上涨"></div><p align="center"><em>Image 42: 11月公寓和组屋租赁量持续下滑 租金双双上涨</em></p>
-
-17/12/2026 04:58
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjefferey.jpeg%3Fitok%3DgphiMdCp&q=75" alt="Image 43: 削巴士路线助地铁增收？ 萧振祥驳斥公交重利之说"></div><p align="center"><em>Image 43: 削巴士路线助地铁增收？ 萧振祥驳斥公交重利之说</em></p>
-
-18/12/2026 07:45
-
-18/12/2026 07:02
-
-* 东南亚
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-18/12/2026 07:53
-
-17/12/2026 23:58
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 62: Brand logo for 8world"></div><p align="center"><em>Image 62: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 66: Screenshots of 8world app interface"></div><p align="center"><em>Image 66: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556565196&response_time=96&recs=8world-3372551%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372101%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372751%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372216%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372691%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373156%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 69"></div><p align="center"><em>Image 69</em></p>
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=541ef035-aa3f-437b-b723-193fa4b871d1&iiqpciddate=1797556565253&tsrnd=558_1797556565253&vrref=&jsver=5.082" alt="Image 70"></div><p align="center"><em>Image 70</em></p>
+標籤：华侨银行、星展银行、大华银行、晶片出口
 
 
 ---
-### 美国最终需求生产物价指数 年比升幅缩至5.7%
+### 英伟达股价报119.18美元 较历史高峰跌逾半
 
-*2026-12-16 06:38*
+*2026-12-16 09:18｜8world*
 
-摘要：[x] 简体 繁体
+摘要：英伟达股价15日收报119.18美元，已较10月初高点累计下跌逾半，市值缩水近2万9000亿美元。
+
+跌势发生在首席执行官黄仁勋卷入婚外情和疑似间谍风波后，他将面对新一轮国会听证会。
+
+《纽约时报》称黄仁勋在闭门听证会承认与更多外籍女子有染；路透社称暂无法证实，分析师认为他续任可能性降低。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F2026-11-30t120005z_1481051699_rc2guoay3swr_rtrmadp_3_nvidia-ceo-compliance.jpg%3Fitok%3DW0ODCY3s&q=75" alt="美国科技公司英伟达。（图：路透社）"></div><p align="center"><em>美国科技公司英伟达。（图：路透社）</em></p>
 
-8world
+自首席执行官黄仁勋卷入婚外情和疑似间谍风波以来，晶片巨头英伟达的股价已从历史高峰，累计下跌超过一半。
 
-- [x] 简体 繁体
+华尔街股市昨天（15日）闭市时，英伟达股价报119.18美元，已不足10月初达到的高峰的一半，市值累计缩水了近2万9000亿美元。
 
-- [x]
+《纽约时报》引述知情人士的消息说，黄仁勋在上一轮的闭门听证会上承认，同更多外籍女子有染，其中包括一名台湾人。不过，《路透社》报道，目前还无法证实这个消息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+有分析师认为，黄仁勋继续担任英伟达首席执行官的可能性正日益降低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+標籤：英伟达、NVIDIA、股价、shares
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 7: 8world Telegram"></div><p align="center"><em>Image 7: 8world Telegram</em></p>
+---
+### 国际原油价格滑落 创四个月新低
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 8: 8world Weibo"></div><p align="center"><em>Image 8: 8world Weibo</em></p>
+*2026-12-16 06:54｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 9: 8world Instagram"></div><p align="center"><em>Image 9: 8world Instagram</em></p>
+国际原油价格滑落近2%，创下四个月来的新低。在欧美隔夜市场，伦敦布伦特原油期货每桶跌1.61美元，报83.17美元；美国西得克萨斯州中质原油期货跌1.44美元，报76.08美元。交易员说，市场对经济增长放缓和能源需求下降的担忧，抵消了中东航运面临的威胁，导致油价下跌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 10: 8world Tiktok"></div><p align="center"><em>Image 10: 8world Tiktok</em></p>
+摘要：国际原油价格滑落近2%，创4个月新低。
 
-可以玩游戏啦
+欧美隔夜市场，布伦特原油期货报每桶83.17美元；美国西得州中质原油期货报76.08美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 23: Weather Icon"></div><p align="center"><em>Image 23: Weather Icon</em></p>
+交易员指，市场对经济放缓和能源需求下降的担忧，抵消中东航运威胁影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 24: Weather Icon"></div><p align="center"><em>Image 24: Weather Icon</em></p>
+本摘要由AI辅助生成，仅供参考
 
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 25: Search logo"></div><p align="center"><em>Image 25: Search logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2Fscreenshot_2026-10-30_111010.png%3Fitok%3Dcv_DcTS-&q=75" alt="欧洲11个国家承诺释放石油储备。（图：美联社）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 26: 8world News Logo"></div><p align="center"><em>Image 26: 8world News Logo</em></p>
+欧洲11个国家承诺释放石油储备。（图：美联社）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 27: 8world Entlife Logo"></div><p align="center"><em>Image 27: 8world Entlife Logo</em></p>
+国际原油价格滑落近2%，创下四个月来的新低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 28: 8world SoYoung Logo"></div><p align="center"><em>Image 28: 8world SoYoung Logo</em></p>
+在欧美隔夜市场，伦敦布伦特原油期货每桶跌1.61美元，报83.17美元；美国西得克萨斯州中质原油期货跌1.44美元，报76.08美元。
 
-NOW READING
+交易员说，市场对经济增长放缓和能源需求下降的担忧，抵消了中东航运面临的威胁，导致油价下跌。
 
-听新闻
+標籤：油价、原油价格、oil prices
 
-我要听
 
-正在听
+---
+### 华尔街三大指数齐跌 道琼斯工商指数挫786点
 
-暂停
+*2026-12-16 06:49｜8world*
 
-0:31 分钟
+股市动态：美国华尔街股市下跌。道琼斯工商指数滑落786点或1.62%，报4万7714点；标准与普尔500指数下滑91点或1.3%，报6893点；反映科技股走势的纳斯达克指数跌202点或0.87%，报2万3106点。交易员说，原油价格下跌，拖累能源股走低。此外，云端服务供应商甲骨文（Oracle）的收入预测超越预期，促使公司股价猛涨将近10%，未能带动受挫科技股的买盘，加上市场对人工智能投资回报的广泛担忧依然存在，使股市面对下行压力。
 
-此音频由AI生成
+摘要：美国华尔街股市下跌，道琼斯指数跌1.62%，标普500指数跌1.3%，纳斯达克指数跌0.87%。
 
-词典
+交易员说，原油价格下跌拖累能源股走低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 29: 词典"></div><p align="center"><em>Image 29: 词典</em></p>
+甲骨文收入预测优于预期、股价猛涨近10%，但未能提振科技股；市场仍担忧AI投资回报。
 
-字号
+本摘要由AI辅助生成，仅供参考
 
-收藏 分享
+---
 
-* 财经
+道琼斯工商指数滑落786点或1.62%，报4万7714点；标准与普尔500指数下滑91点或1.3%，报6893点；反映科技股走势的纳斯达克指数跌202点或0.87%，报2万3106点。
 
-* 发布: 16 Dec 2026 06:45
+交易员说，原油价格下跌，拖累能源股走低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2Fus_ppi.jpg%3Fitok%3D_FisrWG7&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+此外，云端服务供应商甲骨文（Oracle）的收入预测超越预期，促使公司股价猛涨将近10%，未能带动受挫科技股的买盘，加上市场对人工智能投资回报的广泛担忧依然存在，使股市面对下行压力。
 
-美国工厂。（图：路透社）
+標籤：stock market、全球股市、华尔街股市、美国
 
-新功能!
 
-听新闻，按这里!
+---
+### 美国最终需求生产物价指数 年比升幅缩至5.7%
 
-我要听，按这里!
+*2026-12-16 06:38｜8world*
 
-知道了
+美国的生产物价五个月来首次下跌，但潜在通货膨胀压力仍未消除。美国劳工部公布，上个月的最终需求生产物价指数（PPI for final demand）按月微跌0.1%，年比升幅缩小到5.7%。不包括食品、能源和贸易服务在内的核心指数则按月起0.4%、年比升幅也扩大到4.9%。
 
-1 min
+摘要：美国上个月最终需求生产物价指数按月微跌0.1%，为五个月来首次下跌。
 
-词典
+年比升幅缩小至5.7%。
 
-新功能
+核心指数按月升0.4%、年比升4.9%，显示潜在通胀压力仍在。
 
-查看词典，学华文！
+本摘要由AI辅助生成，仅供参考
 
-收藏 收藏
+---
 
-分享
-
-Read More
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2Fus_ppi.jpg%3Fitok%3D_FisrWG7&q=75" alt="美国工厂。（图：路透社）"></div><p align="center"><em>美国工厂。（图：路透社）</em></p>
 
 美国的生产物价五个月来首次下跌，但潜在通货膨胀压力仍未消除。
 
 美国劳工部公布，上个月的最终需求生产物价指数（PPI for final demand）按月微跌0.1%，年比升幅缩小到5.7%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 34: ads-default-brand-logo"></div><p align="center"><em>Image 34: ads-default-brand-logo</em></p>
-
 不包括食品、能源和贸易服务在内的核心指数则按月起0.4%、年比升幅也扩大到4.9%。
 
-每日接收头条新闻内容
+Producer Price Index
 
-一机在手，掌握天下事
+標籤：美国、生产物价、United States、Producer Price Index
 
-天天送上精选好内容！
 
-41s
+---
+### 美股先盛后衰 三大股指跌幅均超过1%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 38: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 38: 261217_woodlands custom widens lane</em></p>
+*2026-12-15 08:18｜8world*
 
-27s
+股市动态：美国华尔街股市先盛后衰，三大股指跌幅都超过1%。道琼斯工商指数下滑494点，报4万8500点；标准与普尔500指数跌82点，报6985点；反映科技股走势的纳斯达克指数滑落279点，报2万3309点。交易员说，晶片和人工智能相关类股上星期遭遇抛售后，仍面临下行压力；市场对人工智能投资热潮的担忧，以及联邦储备局加息的预期，也使市场处于守势，影响了股市的表现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 39: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 39: 261217_man smuggle 4 birds into Singapore</em></p>
+摘要：美国华尔街股市先盛后衰，三大股指跌幅均逾1%。
 
-41s
+道指跌494点，标普500指数跌82点，纳指跌279点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 40: 20261217_PIE_accident"></div><p align="center"><em>Image 40: 20261217_PIE_accident</em></p>
+交易员称，晶片和AI股承压，AI投资热潮疑虑及联储局加息预期拖累市场。
 
-40s
+本摘要由AI辅助生成，仅供参考
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 41: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 41: 20261217_LeeJaeMyungGift_vod1</em></p>
+---
 
-* 新加坡
+美国华尔街股市先盛后衰，三大股指跌幅都超过1%。
 
-17/12/2026 06:23
+道琼斯工商指数下滑494点，报4万8500点；标准与普尔500指数跌82点，报6985点；反映科技股走势的纳斯达克指数滑落279点，报2万3309点。
 
-5
+交易员说，晶片和人工智能相关类股上星期遭遇抛售后，仍面临下行压力；市场对人工智能投资热潮的担忧，以及联邦储备局加息的预期，也使市场处于守势，影响了股市的表现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3Df0lfollj&q=75" alt="Image 42: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>Image 42: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
-
-* 国际
-
-17/12/2026 17:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_072128.png%3Fitok%3DJe0Gg4tv&q=75" alt="Image 43: 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施"></div><p align="center"><em>Image 43: 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施</em></p>
-
-17/12/2026 09:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fdurian.jpeg%3Fitok%3Dwx7RhZuQ&q=75" alt="Image 44: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿"></div><p align="center"><em>Image 44: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿</em></p>
-
-* 东南亚
-
-17/12/2026 05:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 45: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 45: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
-
-16/12/2026 21:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjapan.jpg%3Fitok%3DkjwN5Axr&q=75" alt="Image 46: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评"></div><p align="center"><em>Image 46: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评</em></p>
-
-17/12/2026 00:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2Fistock-538177056.jpg%3Fitok%3D7hHGFtX_&q=75" alt="Image 47: 星展黄金代币掀投资热潮 入场前你须知道什么？"></div><p align="center"><em>Image 47: 星展黄金代币掀投资热潮 入场前你须知道什么？</em></p>
-
-18/12/2026 07:45
-
-18/12/2026 07:02
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-18/12/2026 07:53
-
-17/12/2026 23:58
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 66: Brand logo for 8world"></div><p align="center"><em>Image 66: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 70: Screenshots of 8world app interface"></div><p align="center"><em>Image 70: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556564721&response_time=89&recs=8world-3373276%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373526%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373461%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373216%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372671%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372786%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=f5b3cc00-dfc7-483e-9367-1bbdf153fb25&iiqpciddate=1797556565367&tsrnd=714_1797556565367&vrref=&jsver=5.082" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+標籤：stock market、全球股市、华尔街股市、美国
 
 
 ---
@@ -3540,739 +2170,59 @@ Read More
 ---
 ### 意甲：亚特兰大3比0轻取热那亚
 
-*2026-12-15 08:52*
+*2026-12-15 08:52｜8world*
 
-Edition:
+意大利甲组足球联赛消息：亚特兰大以3比0，轻取热那亚。尤文图斯以1比2，败给蒙扎。
 
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 9: 8world Telegram"></div><p align="center"><em>Image 9: 8world Telegram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 10: 8world Weibo"></div><p align="center"><em>Image 10: 8world Weibo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 11: 8world Instagram"></div><p align="center"><em>Image 11: 8world Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 12: 8world Tiktok"></div><p align="center"><em>Image 12: 8world Tiktok</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 25: Weather Icon"></div><p align="center"><em>Image 25: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 26: Weather Icon"></div><p align="center"><em>Image 26: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-41 * PM2.5 5-13 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 27: Search logo"></div><p align="center"><em>Image 27: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 28: 8world News Logo"></div><p align="center"><em>Image 28: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 29: 8world Entlife Logo"></div><p align="center"><em>Image 29: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 30: 8world SoYoung Logo"></div><p align="center"><em>Image 30: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-0:12 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 31: 词典"></div><p align="center"><em>Image 31: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 体育
-
-* 发布: 15 Dec 2026 08:54
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_085229.png%3Fitok%3DhaaNCdnX&q=75" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_085229.png%3Fitok%3DhaaNCdnX&q=75" alt="亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）"></div>
 
 亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）
 
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-1 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-意大利甲组足球联赛消息：
-
-亚特兰大以3比0，轻取热那亚。
-
-尤文图斯以1比2，败给蒙扎。
-
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 38: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 38: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 39: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 39: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 40: 20261217_PIE_accident"></div><p align="center"><em>Image 40: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 41: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 41: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-* 国际
-
-17/12/2026 17:25
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_072128.png%3Fitok%3DJe0Gg4tv&q=75" alt="Image 42: 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施"></div><p align="center"><em>Image 42: 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施</em></p>
-
-* 新加坡
-
-16/12/2026 03:26
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F09%2Fscreenshot_2025-10-09_at_4.03.28_pm.png%3Fitok%3D9j-syYP9&q=75" alt="Image 43: 涉在警队服役期间集体霸凌室友 三男子被判短期拘留及社区服务"></div><p align="center"><em>Image 43: 涉在警队服役期间集体霸凌室友 三男子被判短期拘留及社区服务</em></p>
-
-16/12/2026 08:58
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fillegal_tree_planting.jpeg%3Fitok%3DJTcfBA3c&q=75" alt="Image 44: 市镇会要求移除组屋公共空间擅自栽种的植物 居民看法不一"></div><p align="center"><em>Image 44: 市镇会要求移除组屋公共空间擅自栽种的植物 居民看法不一</em></p>
-
-* 中港台
-
-16/12/2026 19:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_085733.png%3Fitok%3D7Mof4cGi&q=75" alt="Image 45: 中国外交部副部长华春莹 再出任新闻发言人"></div><p align="center"><em>Image 45: 中国外交部副部长华春莹 再出任新闻发言人</em></p>
-
-16/12/2026 09:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F20%2Fistock-1081354714.jpg%3Fitok%3D94L3zb8v&q=75" alt="Image 46: 商店大意把锁匙留门孔 32岁男涉擅闯店铺被捕"></div><p align="center"><em>Image 46: 商店大意把锁匙留门孔 32岁男涉擅闯店铺被捕</em></p>
-
-15/12/2026 22:30
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftwo%2520teenage%2520cyclists%2520injured.png%3Fitok%3DLynAfMDZ&q=75" alt="Image 47: 少年成群夜骑与摩托车碰撞 两15岁骑士送院"></div><p align="center"><em>Image 47: 少年成群夜骑与摩托车碰撞 两15岁骑士送院</em></p>
-
-18/12/2026 07:45
-
-18/12/2026 07:02
-
-* 东南亚
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-18/12/2026 07:53
-
-17/12/2026 23:58
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 66: Brand logo for 8world"></div><p align="center"><em>Image 66: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 70: Screenshots of 8world app interface"></div><p align="center"><em>Image 70: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556562345&response_time=137&recs=8world-3373526%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372176%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372431%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372566%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372476%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3371891%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=3dc69f92-9a4c-44f9-a944-769ff8bd97e5&iiqpciddate=1797556562230&tsrnd=772_1797556562230&vrref=&jsver=5.082" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+標籤：Atalanta、意大利甲组足球联赛、Italian Serie A
 
 
 ---
 ### 英超：赫尔市2比0击退托特纳姆
 
-*2026-12-15 08:42*
+*2026-12-15 08:42｜8world*
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 9: 8world Telegram"></div><p align="center"><em>Image 9: 8world Telegram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 10: 8world Weibo"></div><p align="center"><em>Image 10: 8world Weibo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 11: 8world Instagram"></div><p align="center"><em>Image 11: 8world Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 12: 8world Tiktok"></div><p align="center"><em>Image 12: 8world Tiktok</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 25: Weather Icon"></div><p align="center"><em>Image 25: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 26: Weather Icon"></div><p align="center"><em>Image 26: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 27: Search logo"></div><p align="center"><em>Image 27: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 28: 8world News Logo"></div><p align="center"><em>Image 28: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 29: 8world Entlife Logo"></div><p align="center"><em>Image 29: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 30: 8world SoYoung Logo"></div><p align="center"><em>Image 30: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-0:09 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 31: 词典"></div><p align="center"><em>Image 31: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 体育
-
-* 发布: 15 Dec 2026 08:44
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F2026-12-14t222333z_1627877139_up1emce1q7853_rtrmadp_3_soccer-england-hul-tot.jpg%3Fitok%3DvkxTDoD8&q=75" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F2026-12-14t222333z_1627877139_up1emce1q7853_rtrmadp_3_soccer-england-hul-tot.jpg%3Fitok%3DvkxTDoD8&q=75" alt="赫尔市以2比0，击败托特纳姆。（图：路透社）"></div>
 
 赫尔市以2比0，击败托特纳姆。（图：路透社）
 
-新功能!
+英格兰超级足球联赛消息：赫尔市以2比0，击败托特纳姆。
 
-听新闻，按这里!
+English Premier League
 
-我要听，按这里!
-
-知道了
-
-1 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-英格兰超级足球联赛消息：
-
-赫尔市以2比0，击败托特纳姆。
-
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 38: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 38: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 39: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 39: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 40: 20261217_PIE_accident"></div><p align="center"><em>Image 40: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 41: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 41: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-* 东南亚
-
-17/12/2026 03:23
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg%3Fitok%3Dg307oTOY&q=75" alt="Image 42: 菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>Image 42: 菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
-
-* 新加坡
-
-16/12/2026 03:26
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F09%2Fscreenshot_2025-10-09_at_4.03.28_pm.png%3Fitok%3D9j-syYP9&q=75" alt="Image 43: 涉在警队服役期间集体霸凌室友 三男子被判短期拘留及社区服务"></div><p align="center"><em>Image 43: 涉在警队服役期间集体霸凌室友 三男子被判短期拘留及社区服务</em></p>
-
-15/12/2026 22:30
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftwo%2520teenage%2520cyclists%2520injured.png%3Fitok%3DLynAfMDZ&q=75" alt="Image 44: 少年成群夜骑与摩托车碰撞 两15岁骑士送院"></div><p align="center"><em>Image 44: 少年成群夜骑与摩托车碰撞 两15岁骑士送院</em></p>
-
-17/12/2026 02:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fimage_-_2026-12-17t151729.398.jpeg%3Fitok%3Dyf9rI3UJ&q=75" alt="Image 45: 【N水准放榜】男生克服学业与运动挑战 女生发挥领导才能回馈社会"></div><p align="center"><em>Image 45: 【N水准放榜】男生克服学业与运动挑战 女生发挥领导才能回馈社会</em></p>
-
-17/12/2026 04:58
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjefferey.jpeg%3Fitok%3DgphiMdCp&q=75" alt="Image 46: 削巴士路线助地铁增收？ 萧振祥驳斥公交重利之说"></div><p align="center"><em>Image 46: 削巴士路线助地铁增收？ 萧振祥驳斥公交重利之说</em></p>
-
-16/12/2026 09:49
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fistock-1253261400.jpg%3Fitok%3DW4kYv9UF&q=75" alt="Image 47: 哪个更环保？专家：棉布袋须用至少50次 才抵得上塑料袋"></div><p align="center"><em>Image 47: 哪个更环保？专家：棉布袋须用至少50次 才抵得上塑料袋</em></p>
-
-17/12/2026 18:04
-
-17/12/2026 23:58
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-17/12/2026 23:54
-
-* 国际
-
-17/12/2026 23:42
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 66: Brand logo for 8world"></div><p align="center"><em>Image 66: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 70: Screenshots of 8world app interface"></div><p align="center"><em>Image 70: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797548361924&response_time=116&recs=8world-3373066%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372176%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3371891%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372971%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373156%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372256%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=e9b29234-b7b4-4a47-973e-09d86dd06a9d&iiqpciddate=1797548362146&tsrnd=394_1797548362146&vrref=&jsver=5.082" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+標籤：英超、英格兰超级足球联赛、English Premier League、Hull City、Tottenham
 
 
 ---
 ### 西甲：马德里竞技队遭巴伦西亚以2比2逼和
 
-*2026-12-14 07:19*
+*2026-12-14 07:19｜8world*
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 9: 8world Telegram"></div><p align="center"><em>Image 9: 8world Telegram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 10: 8world Weibo"></div><p align="center"><em>Image 10: 8world Weibo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 11: 8world Instagram"></div><p align="center"><em>Image 11: 8world Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 12: 8world Tiktok"></div><p align="center"><em>Image 12: 8world Tiktok</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 25: Weather Icon"></div><p align="center"><em>Image 25: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 26: Weather Icon"></div><p align="center"><em>Image 26: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 27: Search logo"></div><p align="center"><em>Image 27: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 28: 8world News Logo"></div><p align="center"><em>Image 28: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 29: 8world Entlife Logo"></div><p align="center"><em>Image 29: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 30: 8world SoYoung Logo"></div><p align="center"><em>Image 30: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-0:22 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 31: 词典"></div><p align="center"><em>Image 31: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 体育
-
-* 发布: 14 Dec 2026 07:20
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-13t135310z_1306915706_up1emcd12kka6_rtrmadp_3_soccer-spain-atm-val.jpg%3Fitok%3D4mYT_7ri&q=75" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-13t135310z_1306915706_up1emcd12kka6_rtrmadp_3_soccer-spain-atm-val.jpg%3Fitok%3D4mYT_7ri&q=75" alt="马德里竞技队遭巴伦西亚以2比2逼和。（图：路透社）"></div>
 
 马德里竞技队遭巴伦西亚以2比2逼和。（图：路透社）
 
-新功能!
+西班牙甲组足球联赛消息：马德里竞技队遭巴伦西亚以2比2逼和。拉科鲁尼亚以1比1，踢和毕尔巴鄂。皇家社会以2比0，击败赫塔费。皇家马德里队以5比0，轻取奥萨苏纳。
 
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-1 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-西班牙甲组足球联赛消息：
-
-马德里竞技队遭巴伦西亚以2比2逼和。
-
-拉科鲁尼亚以1比1，踢和毕尔巴鄂。
-
-皇家社会以2比0，击败赫塔费。
-
-皇家马德里队以5比0，轻取奥萨苏纳。
-
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 38: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 38: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 39: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 39: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 40: 20261217_PIE_accident"></div><p align="center"><em>Image 40: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 41: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 41: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-* 东南亚
-
-17/12/2026 05:29
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 42: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 42: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
-
-* 新加坡
-
-17/12/2026 04:04
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fphoto_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg%3Fitok%3DdVyk9qym&q=75" alt="Image 43: 服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>Image 43: 服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-17/12/2026 00:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_143958.png%3Fitok%3Dsr58bOWU&q=75" alt="Image 44: 泛岛快速公路发生连环车祸 36岁轿车司机送院并助查"></div><p align="center"><em>Image 44: 泛岛快速公路发生连环车祸 36岁轿车司机送院并助查</em></p>
-
-17/12/2026 00:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2Fistock-538177056.jpg%3Fitok%3D7hHGFtX_&q=75" alt="Image 45: 星展黄金代币掀投资热潮 入场前你须知道什么？"></div><p align="center"><em>Image 45: 星展黄金代币掀投资热潮 入场前你须知道什么？</em></p>
-
-* 国际
-
-17/12/2026 04:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_183447.png%3Fitok%3DmYz3tf2W&q=75" alt="Image 46: 特朗普否决公开爱泼斯坦档案法案 引发两党议员强烈不满"></div><p align="center"><em>Image 46: 特朗普否决公开爱泼斯坦档案法案 引发两党议员强烈不满</em></p>
-
-17/12/2026 02:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.41.07_pm.jpeg%3Fitok%3DhMK4sn41&q=75" alt="Image 47: 盼了七年 七旬阿嫲携家人到体育场追BTS"></div><p align="center"><em>Image 47: 盼了七年 七旬阿嫲携家人到体育场追BTS</em></p>
-
-17/12/2026 18:04
-
-17/12/2026 23:58
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-17/12/2026 23:54
-
-17/12/2026 23:42
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 66: Brand logo for 8world"></div><p align="center"><em>Image 66: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 70: Screenshots of 8world app interface"></div><p align="center"><em>Image 70: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797548381420&response_time=92&recs=8world-3373216%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373051%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372881%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372786%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373121%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372951%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=5d358816-4372-4512-be57-7ea5a39fc6ba&iiqpciddate=1797548380412&tsrnd=649_1797548380412&vrref=&jsver=5.082" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+標籤：西班牙甲组足球联赛、La Liga、西班牙马德里竞技队、巴伦西亚、Atlético Madrid、Valencia
 
 
 ---
 ### 意甲： 拉齐奥2比1击败罗马
 
-*2026-12-14 07:12*
+*2026-12-14 07:12｜8world*
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 9: 8world Telegram"></div><p align="center"><em>Image 9: 8world Telegram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 10: 8world Weibo"></div><p align="center"><em>Image 10: 8world Weibo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 11: 8world Instagram"></div><p align="center"><em>Image 11: 8world Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 12: 8world Tiktok"></div><p align="center"><em>Image 12: 8world Tiktok</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 25: Weather Icon"></div><p align="center"><em>Image 25: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 26: Weather Icon"></div><p align="center"><em>Image 26: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 27: Search logo"></div><p align="center"><em>Image 27: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 28: 8world News Logo"></div><p align="center"><em>Image 28: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 29: 8world Entlife Logo"></div><p align="center"><em>Image 29: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 30: 8world SoYoung Logo"></div><p align="center"><em>Image 30: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-0:18 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 31: 词典"></div><p align="center"><em>Image 31: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 体育
-
-* 发布: 14 Dec 2026 07:14 * 更新: 14 Dec 2026 07:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-13t131032z_2014203384_up1emcd10lj7g_rtrmadp_3_soccer-italy-laz-rom.jpg%3Fitok%3DXDhouRgH&q=75" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F2026-12-13t131032z_2014203384_up1emcd10lj7g_rtrmadp_3_soccer-italy-laz-rom.jpg%3Fitok%3DXDhouRgH&q=75" alt="拉齐奥以2比1，击败罗马。（图：路透社）"></div>
 
 拉齐奥以2比1，击败罗马。（图：路透社）
 
-新功能!
+意大利甲组足球联赛消息：拉齐奥以2比1，击败罗马。国际米兰遭都灵以3比3逼和。帕尔马以1比0，击退菲奥伦蒂那。那波利和体育米兰以1比1，打成平手。
 
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-1 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-意大利甲组足球联赛消息：
-
-拉齐奥以2比1，击败罗马。
-
-国际米兰遭都灵以3比3逼和。
-
-帕尔马以1比0，击退菲奥伦蒂那。
-
-那波利和体育米兰以1比1，打成平手。
-
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 38: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 38: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 39: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 39: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 40: 20261217_PIE_accident"></div><p align="center"><em>Image 40: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 41: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 41: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-* 中港台
-
-16/12/2026 19:01
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_085733.png%3Fitok%3D7Mof4cGi&q=75" alt="Image 42: 中国外交部副部长华春莹 再出任新闻发言人"></div><p align="center"><em>Image 42: 中国外交部副部长华春莹 再出任新闻发言人</em></p>
-
-* 东南亚
-
-17/12/2026 05:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 43: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 43: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
-
-* 新加坡
-
-17/12/2026 04:04
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fphoto_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg%3Fitok%3DdVyk9qym&q=75" alt="Image 44: 服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>Image 44: 服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-17/12/2026 00:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_143958.png%3Fitok%3Dsr58bOWU&q=75" alt="Image 45: 泛岛快速公路发生连环车祸 36岁轿车司机送院并助查"></div><p align="center"><em>Image 45: 泛岛快速公路发生连环车祸 36岁轿车司机送院并助查</em></p>
-
-17/12/2026 00:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2Fistock-538177056.jpg%3Fitok%3D7hHGFtX_&q=75" alt="Image 46: 星展黄金代币掀投资热潮 入场前你须知道什么？"></div><p align="center"><em>Image 46: 星展黄金代币掀投资热潮 入场前你须知道什么？</em></p>
-
-17/12/2026 02:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.41.07_pm.jpeg%3Fitok%3DhMK4sn41&q=75" alt="Image 47: 盼了七年 七旬阿嫲携家人到体育场追BTS"></div><p align="center"><em>Image 47: 盼了七年 七旬阿嫲携家人到体育场追BTS</em></p>
-
-17/12/2026 18:04
-
-17/12/2026 23:58
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-17/12/2026 23:54
-
-* 国际
-
-17/12/2026 23:42
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 66: Brand logo for 8world"></div><p align="center"><em>Image 66: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 70: Screenshots of 8world app interface"></div><p align="center"><em>Image 70: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797548339301&response_time=119&recs=8world-3372566%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373216%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373051%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372881%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372786%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372951%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=dda0bb30-da26-49ce-be6b-ada897960bf0&iiqpciddate=1797548336933&tsrnd=631_1797548336933&vrref=&jsver=5.082" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+標籤：意大利甲组足球联赛、拉齐奥、Lazio、罗马、Roma
 
 
 ---
@@ -4300,195 +2250,19 @@ NOW READING
 
 英格兰超级足球联赛消息：阿申纳以4比1，轻取伯恩茅斯。布莱顿以2比1，小胜埃弗顿。桑德兰以2比2，逼和诺丁汉森林。考文垂以0比6，惨败给埃斯顿维拉。曼彻斯特联队在客场，以1比2不敌水晶宫，加大了降级的风险。
 
+English Premier League
+
 標籤：英格兰超级足球联赛、English Premier League、EPL、阿申纳、伯恩茅斯
 
 
 ---
 ### 英超：曼市以3比3踢和切尔西
 
-*2026-12-13 12:49*
+*2026-12-13 12:49｜8world*
 
-Edition:
+英格兰超级足球联赛消息：曼彻斯特市队以3比3，踢和切尔西。利物浦和利兹联队互交白卷。富勒姆以0比2，不敌布伦特福德。伊普斯维奇以0比3，败给纽卡斯尔。
 
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 10: 8world Telegram"></div><p align="center"><em>Image 10: 8world Telegram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 11: 8world Weibo"></div><p align="center"><em>Image 11: 8world Weibo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 12: 8world Instagram"></div><p align="center"><em>Image 12: 8world Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 13: 8world Tiktok"></div><p align="center"><em>Image 13: 8world Tiktok</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 26: Weather Icon"></div><p align="center"><em>Image 26: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 27: Weather Icon"></div><p align="center"><em>Image 27: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 28: Search logo"></div><p align="center"><em>Image 28: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 29: 8world News Logo"></div><p align="center"><em>Image 29: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 30: 8world Entlife Logo"></div><p align="center"><em>Image 30: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 31: 8world SoYoung Logo"></div><p align="center"><em>Image 31: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-0:20 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 32: 词典"></div><p align="center"><em>Image 32: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 体育
-
-* 发布: 13 Dec 2026 12:49
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t200004z_365694144_up1emcc1hdjn1_rtrmadp_3_soccer-england-mci-che.jpg%3Fitok%3DLl5GZ-mb&q=75" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
-
-曼彻斯特市队以3比3，踢和切尔西。（图：路透社）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-1 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-英格兰超级足球联赛消息：
-
-曼彻斯特市队以3比3，踢和切尔西。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 36: ads-default-brand-logo"></div><p align="center"><em>Image 36: ads-default-brand-logo</em></p>
-
-利物浦和利兹联队互交白卷。
-
-富勒姆以0比2，不敌布伦特福德。
-
-伊普斯维奇以0比3，败给纽卡斯尔。
-
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 40: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 40: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 41: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 41: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 42: 20261217_PIE_accident"></div><p align="center"><em>Image 42: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 43: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 43: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-* 新加坡
-
-17/12/2026 09:34
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fdurian.jpeg%3Fitok%3Dwx7RhZuQ&q=75" alt="Image 44: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿"></div><p align="center"><em>Image 44: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿</em></p>
-
-* 东南亚
-
-17/12/2026 03:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg%3Fitok%3Dg307oTOY&q=75" alt="Image 45: 菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>Image 45: 菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
-
-17/12/2026 00:07
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsabah.jpg%3Fitok%3DwsebgCvb&q=75" alt="Image 46: 马国空军涉运毒案另有主脑 大卫乌丁被揭是沙巴大毒枭下属"></div><p align="center"><em>Image 46: 马国空军涉运毒案另有主脑 大卫乌丁被揭是沙巴大毒枭下属</em></p>
-
-17/12/2026 05:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 47: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 47: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
-
-16/12/2026 22:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F18%2Fndr2026_housing_1.jpg%3Fitok%3D_HJiFyjY&q=75" alt="Image 48: 11月公寓和组屋租赁量持续下滑 租金双双上涨"></div><p align="center"><em>Image 48: 11月公寓和组屋租赁量持续下滑 租金双双上涨</em></p>
-
-17/12/2026 02:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fimage_-_2026-12-17t151729.398.jpeg%3Fitok%3Dyf9rI3UJ&q=75" alt="Image 49: 【N水准放榜】男生克服学业与运动挑战 女生发挥领导才能回馈社会"></div><p align="center"><em>Image 49: 【N水准放榜】男生克服学业与运动挑战 女生发挥领导才能回馈社会</em></p>
-
-17/12/2026 18:04
-
-17/12/2026 23:58
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-17/12/2026 23:54
-
-* 国际
-
-17/12/2026 23:42
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 68: Brand logo for 8world"></div><p align="center"><em>Image 68: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 72: Screenshots of 8world app interface"></div><p align="center"><em>Image 72: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797548390596&response_time=107&recs=8world-3373461%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373066%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372891%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373216%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372691%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372971%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=61059ab1-99d1-4b09-bc95-dcccb4fd95d4&iiqpciddate=1797548390109&tsrnd=99_1797548390109&vrref=&jsver=5.082" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+標籤：英格兰超级足球联赛、EPL、English Premier League
 
 
 ---
@@ -4900,123 +2674,23 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 ---
 ### 开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？
 
-*2026-12-17 15:04*
+*2026-12-17 15:04｜vibes by 8world*
 
-Edition:
+摘要：BTS于12月14日晚抵达新加坡，将于17日、19日、20日及22日在国家体育场举行4场“Arirang”世界巡回演唱会。
 
-vibes
+开唱前，BTS成员在狮城行程满档。J-Hope、V和Jungkook被目击到老巴刹吃沙爹，J-Hope和V也现身滨海湾金沙逛街。
 
-- [x] 简体 繁体
+此前，RM、V、Jimin及J-Hope曾光顾桥南路一家韩国餐馆，也有消息指成员到访新加坡国家美术馆，边巡演边体验本地风情。
 
-- [x]
+本摘要由AI辅助生成，仅供参考
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white_0.png%3Fitok%3DD2kAX3BU&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716953766.png%3Fitok%3D35TUEQBR&q=75" alt="Image 5: 8worldentlife Instagram"></div><p align="center"><em>Image 5: 8worldentlife Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716958030.png%3Fitok%3D1mlV5okI&q=75" alt="Image 6: 8worldentlife TikTok"></div><p align="center"><em>Image 6: 8worldentlife TikTok</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716955593.png%3Fitok%3DVtwqlL29&q=75" alt="Image 7: 8worldentlife Telegram"></div><p align="center"><em>Image 7: 8worldentlife Telegram</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 20: Weather Icon"></div><p align="center"><em>Image 20: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 21: Weather Icon"></div><p align="center"><em>Image 21: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 22: Search logo"></div><p align="center"><em>Image 22: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 23: 8world News Logo"></div><p align="center"><em>Image 23: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 24: 8world Entlife Logo"></div><p align="center"><em>Image 24: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 25: 8world SoYoung Logo"></div><p align="center"><em>Image 25: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-1:23 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 26: 词典"></div><p align="center"><em>Image 26: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* E-News
-
-17/12/2026 16:23
-
-17/12/2026 15:47
-
-17/12/2026 17:05
-
-* 发布: 17 Dec 2026 15:23 * 更新: 16小时前
-
-Set vibes by 8world as your preferred source on Google
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fblack_add_icn.svg&q=75" alt="Image 30: Set preferred source on google"></div><p align="center"><em>Image 30: Set preferred source on google</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3D805JfpGM&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
-
-（图：互联网）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-1 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-In Brief 摘要
-
-Tourists before showtime? BTS spotted out and about in Singapore - did you see them?
-
-* BTS arrived in Singapore on the night of Dec 14 and will stage four Arirang world tour concerts at the National Stadium on Dec 17, 19, 20 and 22. * Before the concerts, BTS members have had packed schedules around Singapore. J-Hope, V and Jungkook were spotted eating satay at Lau Pa Sat, while J-Hope and V were also seen shopping at Marina Bay Sands. * Earlier, RM, V, Jimin and J-Hope visited a Korean restaurant on South Bridge Road. There were also reports that members went to National Gallery Singapore, taking in the local flavour while on tour.
-
-* BTS于12月14日晚抵达新加坡，将于17日、19日、20日及22日在国家体育场举行4场“Arirang”世界巡回演唱会。 * 开唱前，BTS成员在狮城行程满档。J-Hope、V和Jungkook被目击到老巴刹吃沙爹，J-Hope和V也现身滨海湾金沙逛街。 * 此前，RM、V、Jimin及J-Hope曾光顾桥南路一家韩国餐馆，也有消息指成员到访新加坡国家美术馆，边巡演边体验本地风情。
-
-Generated by AI
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fai-icon-summary.svg&q=75" alt="Image 33: AI-generated summary icon"></div><p align="center"><em>Image 33: AI-generated summary icon</em></p>
-
-Read More
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3D805JfpGM&q=75"></div>
 
 （综合讯）韩国天团 BTS（防弹少年团）今天（17日）正式在狮城开唱 ，成员趁着演出前的空档四处趴趴走，从品尝美食到逛街、欣赏艺术展，尽情体验本地风情。继早前有成员被拍到光顾韩国餐馆后，J-Hope和V昨天又被粉丝目击在滨海湾金沙逛街，晚上更与Jungkook一同现身老巴刹吃沙爹，让巧遇偶像的粉丝惊喜不已！
 
 从网上流传的视频可见，3人在品尝本地美食之余，似乎也在拍摄视频素材，不知是否会与全球粉丝分享这趟狮城之旅。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-vibes-grey.svg&q=75" alt="Image 34: ads-default-brand-logo"></div><p align="center"><em>Image 34: ads-default-brand-logo</em></p>
 
 BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在国家体育场举行4场“Arirang”世界巡回演唱会。
 
@@ -5024,119 +2698,17 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 从高雄夜市吃到新加坡老巴刹，BTS成员的巡演之旅可谓美食、观光两不误。继沙爹之后，不知还有哪些狮城美食会成功俘虏他们的味蕾？
 
-17/12/2026 13:52
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DbZWrRJVG&q=75" alt="“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DbZWrRJVG&q=75" alt="Image 35: “三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命"></div><p align="center"><em>Image 35: “三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_bts-1.jpg%3Fitok%3DSSuPeVDB&q=75" alt="62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
 
-* JK-zone
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3D4csXVvlf&q=75" alt="BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手"></div><p align="center"><em>BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手</em></p>
 
-13/12/2026 13:29
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_bts-1.jpg%3Fitok%3DSSuPeVDB&q=75" alt="Image 36: 62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球"></div><p align="center"><em>Image 36: 62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
-11/12/2026 11:20
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3D4csXVvlf&q=75" alt="Image 37: BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手"></div><p align="center"><em>Image 37: BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手</em></p>
-
-19/10/2026 09:51
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="Image 38: 全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>Image 38: 全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
-
-10/11/2026 11:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="Image 39: BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>Image 39: BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
-
-24/11/2026 12:14
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="Image 40: BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>Image 40: BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
-
-每周接收最夯娱乐生活内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-1m 32s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797520220-image.jpg%3Fitok%3DwUeAJ-I4&q=75" alt="Image 44: 20261217_ent_bts-review_vod_01"></div><p align="center"><em>Image 44: 20261217_ent_bts-review_vod_01</em></p>
-
-50s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797519315-image.jpg%3Fitok%3DdObNUr93&q=75" alt="Image 45: 20261217_ent_BTS-concert"></div><p align="center"><em>Image 45: 20261217_ent_BTS-concert</em></p>
-
-1m 27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="Image 46: 20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>Image 46: 20261216_why-so-serious-podcast_ep219</em></p>
-
-1m 25s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="Image 47: 20261217_ls_Britishhainan_vod01"></div><p align="center"><em>Image 47: 20261217_ls_Britishhainan_vod01</em></p>
-
-更多内容
-
-伊朗警告美若再发动战争 将引发美欧经济危机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjIyYzkyYzEyNjcwYzI2Mzg2MTA3YmYxNjg3NDNlN2IwYjZjODdjZTBiZDY5MzZkYjBjZWIyZWYyMmI2YjMwYTQiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 48: 伊朗警告美若再发动战争 将引发美欧经济危机"></div><p align="center"><em>Image 48: 伊朗警告美若再发动战争 将引发美欧经济危机</em></p>
-
-涉签证申请中作虚假申报 四名本地男子被控上庭
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjllMjgxZWRkM2ZmYThjZjhhZmNkOGI5MWFjYmQ4YmVlODEwMmYzYmQ0ZDIwNDc0MmE5YjRjNTBhOWI1OWMwZWIiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 49: 涉签证申请中作虚假申报 四名本地男子被控上庭"></div><p align="center"><em>Image 49: 涉签证申请中作虚假申报 四名本地男子被控上庭</em></p>
-
-20岁中国男星荣梓杉被控性侵案 警方证实已逮捕，律师示警最重死刑
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjlmZWMxODMxOTA2Yzg2OWMxYTQ5YWVkZjU4NmQxZTYyZTIxZGVjYTIzYzEwNzIzOGMyZDljYzYzNzVjMDFiNDEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 50: 20岁中国男星荣梓杉被控性侵案 警方证实已逮捕，律师示警最重死刑"></div><p align="center"><em>Image 50: 20岁中国男星荣梓杉被控性侵案 警方证实已逮捕，律师示警最重死刑</em></p>
-
-安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjExNWYzNjM5MmMwNDI1MTA2MDdhZWIyNGJjZDhjYmJhMzVjMmY2MzNlNjZiZGU1YWU5NjM2OThkNjk1NGQ0N2QiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 51: 安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓"></div><p align="center"><em>Image 51: 安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓</em></p>
-
-17/12/2026 10:39
-
-16/12/2026 19:29
-
-15/12/2026 14:56
-
-* 星闻
-
-15/12/2026 21:53
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_lucastse_01.jpg%3Fitok%3DLAmHWmOD&q=75" alt="Image 62: 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！ title="></div><p align="center"><em>Image 62: 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！ title=</em></p>
-
-05/12/2026 07:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_tayyinyin.jpg%3Fitok%3DMGQqTstx&q=75" alt="Image 63: 搞笑艺人、“狮城沈殿霞”郑盈盈痛失父亲 title="></div><p align="center"><em>Image 63: 搞笑艺人、“狮城沈殿霞”郑盈盈痛失父亲 title=</em></p>
-
-* 影视
-
-13/12/2026 20:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261214_ent_gavinteo_sisters_dona_bakehouse.jpg%3Fitok%3DWcAzRmoe&q=75" alt="Image 64: 双胞胎妹妹在新山颇有名气，赵崇喆不担心烂桃花上门 title="></div><p align="center"><em>Image 64: 双胞胎妹妹在新山颇有名气，赵崇喆不担心烂桃花上门 title=</em></p>
-
-08/12/2026 03:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2F20261208_ent_e-news_addy-lee-pays-tribute-to-david-gan.jpeg%3Fitok%3Dlhpzxx9_&q=75" alt="Image 65: 没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬 title="></div><p align="center"><em>Image 65: 没有水火不容，只有惺惺相惜 颜天发发廊退场，李荣达真情致敬 title=</em></p>
-
-09/12/2026 00:10
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75" alt="Image 66: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title="></div><p align="center"><em>Image 66: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=</em></p>
-
-11/12/2026 01:02
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_annie-yi.png%3Fitok%3D817DwDCB&q=75" alt="Image 67: 伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏 title="></div><p align="center"><em>Image 67: 伊能静带庾恩利见公婆，两老“根本当亲孙宠”引赞赏 title=</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 68: Brand logo for 8world"></div><p align="center"><em>Image 68: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fvibes_app.png%3Fitok%3DrxgVNRiG&q=75" alt="Image 72: Screenshots of 8world app interface"></div><p align="center"><em>Image 72: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556570878&response_time=46&recs=8world-3371871%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3361336%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3368761%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363636%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3364991%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3367056%7Cvibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=24b3677e-a13c-44a9-b428-b1bafcfa95fb&iiqpciddate=1797556571403&tsrnd=462_1797556571404&vrref=&jsver=5.082" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 ---
 
@@ -5144,127 +2716,179 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="Image 41: 订阅电邮简报"></div><p align="center"><em>Image 41: 订阅电邮简报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="Image 42: 下载《8视界》应用程序"></div><p align="center"><em>Image 42: 下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="Image 43: 加入Telegram群组"></div><p align="center"><em>Image 43: 加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：BTS、BTS热浪、BTS THE CITY ARIRANG SINGAPORE
 
 
 ---
-### 岛的岁月，故人的情谊　梁文福和许南盛，40年后再续新谣情缘
+### 认爱“美术系欧巴”金忠宰3年情断 郑恩彩证实分手！
 
-*2026-12-18 08:54*
+*2026-12-18 10:00｜vibes by 8world*
 
-Edition:
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_jung-eun-chae-kim-chung-jae-1.jpg%3Fitok%3DYiVB8a78&q=75"></div>
 
-vibes
+（综合讯）韩星郑恩彩与金忠宰的3年恋情，画下句点。韩媒昨天（17日）爆料，两人因工作行程繁忙，感情逐渐疏远，最终决定结束这段关系。郑恩彩所属经纪公司今天（18日）也证实消息，表示双方决定以互相支持的好同事身分继续相处。
 
-- [x] 简体 繁体
+据韩国媒体报道，演艺圈相关人士透露：“两人因为繁忙的行程逐渐疏远，最终选择分手，双方决定成为互相支持的好同事。”消息曝光后，经纪公司向韩媒证实分手一事，为这段3年恋情正式收尾。
 
-- [x]
+郑恩彩与金忠宰自2023年开始低调交往，直到2024年3月恋情被媒体曝光，双方才 正式认爱 。当时女方经纪公司表示，两人怀抱着好感交往，正处于互相了解的阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+公开恋情后，双方虽然鲜少高调放闪，却不时透过社交媒体及受访机会展现对彼此的支持。金忠宰2024年11月特地拍下郑恩彩主演的电视剧《正年》播出画面，并分享到社交媒体；郑恩彩今年3月在戏剧《Honor：她们的法庭》播毕后接受访问时，也曾甜蜜透露男友相当喜欢自己演出的作品，笑说：“他都看得非常开心，甚至比我还常准时收看首播。”如今两人各自走向不同的人生道路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+郑恩彩于2010年透过电影《超能力者》出道，陆续演出《安娜》、《柏青哥》、《正年》等多部作品，其中在《正年》饰演被誉为“女性国剧王子”的“文钰琼”，凭借帅气的中性魅力圈粉无数。今年9月播毕的戏剧《财阀X刑警2》，最高收视率更达11.8%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white_0.png%3Fitok%3DD2kAX3BU&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+至于金忠宰，则是网漫作家兼艺人旗安84的好友，2017年透过综艺节目《我独自生活》打开知名度，凭借俊俏外貌及温柔性格获得大批观众喜爱，更有“美术系欧巴”的昵称，之后与经纪公司Speeker签约，持续活跃于设计及演艺领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716953766.png%3Fitok%3D35TUEQBR&q=75" alt="Image 12: 8worldentlife Instagram"></div><p align="center"><em>Image 12: 8worldentlife Instagram</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F05%2F20260805_ent_flex-x-cop-2_01.jpg%3Fitok%3DThkKwRlU&q=75" alt="“Flex X Cop 2”安普贤、郑恩彩全新搭档升级！豪华装备成最大看点"></div><p align="center"><em>“Flex X Cop 2”安普贤、郑恩彩全新搭档升级！豪华装备成最大看点</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716958030.png%3Fitok%3D1mlV5okI&q=75" alt="Image 13: 8worldentlife TikTok"></div><p align="center"><em>Image 13: 8worldentlife TikTok</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F12%2F04%2F20241204_ent_korea-martial-law-the-trunk-1.jpg%3Fitok%3Dvd5zVLi8&q=75" alt="孔刘、金秀贤、郑恩彩、徐玄振等的行程，因“最短命戒严”而乱了套！"></div><p align="center"><em>孔刘、金秀贤、郑恩彩、徐玄振等的行程，因“最短命戒严”而乱了套！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716955593.png%3Fitok%3DVtwqlL29&q=75" alt="Image 14: 8worldentlife Telegram"></div><p align="center"><em>Image 14: 8worldentlife Telegram</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F21%2F20240321_ent_jung-eun-chae-kim-chung-jae_01.jpg%3Fitok%3DKshOPO4l&q=75" alt="韩国女星郑恩彩认爱艺术家金忠宰！"></div><p align="center"><em>韩国女星郑恩彩认爱艺术家金忠宰！</em></p>
 
-可以玩游戏啦
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F20200418_ENT_The-King-Eternal-Monarch-Jung-Eun-Chae-12.jpg%3Fitok%3DtD2f-xrB&q=75" alt="与李敏镐近距离咬耳朵 “最美女总理” 郑恩彩钻石耳环超抢镜"></div><p align="center"><em>与李敏镐近距离咬耳朵 “最美女总理” 郑恩彩钻石耳环超抢镜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 27: Weather Icon"></div><p align="center"><em>Image 27: Weather Icon</em></p>
+---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 28: Weather Icon"></div><p align="center"><em>Image 28: Weather Icon</em></p>
+---
 
-* 25-34ºC * PSI 31-41 * PM2.5 5-13 Cloudy
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 29: Search logo"></div><p align="center"><em>Image 29: Search logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 30: 8world News Logo"></div><p align="center"><em>Image 30: 8world News Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 31: 8world Entlife Logo"></div><p align="center"><em>Image 31: 8world Entlife Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 32: 8world SoYoung Logo"></div><p align="center"><em>Image 32: 8world SoYoung Logo</em></p>
+標籤：郑恩彩、Jung Eun Chae、金忠宰、Kim Chung Jae
 
-NOW READING
 
-听新闻
+---
+### 五月天阿信3年唱了200场，不喊累还越唱越上瘾 传2027年2月展开个人巡演
 
-我要听
+*2026-12-18 09:46｜vibes by 8world*
 
-正在听
+摘要：阿信12月6日刚结束“ΛSHIN Λ:LIVΞ 阿信．创作现场｜不见不散”，随即传出2027年2月将以同套节目赴中国大陆多城巡演；相信音乐回应，目前没有具体计划。
 
-暂停
+这场个唱在五月天休息期间举行，阿信强调五月天不会解散，也不是单飞；歌单围绕他的创作展开，涵盖写给其他歌手及与五月天成员共同完成的作品。
 
-11:56 分钟
+阿信近3年几乎全年无休，连同五月天、F4合作演出及个人场次，至少已唱到202场；此外，《五月天5525大电影》双部曲定档今年12月31日和2027年3月27日上映。
 
-此音频由AI生成
+本摘要由AI辅助生成，仅供参考
 
-词典
+---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 33: 词典"></div><p align="center"><em>Image 33: 词典</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_mayday-ashin-1.jpg%3Fitok%3D4xNaPORF&q=75"></div>
 
-字号
+（综合讯）演唱会最后，全场唱起生日快乐歌，阿信许愿，4位五月天团员送上的花篮上，有两个牌子写着：“一场够吗”、“每个孤单天亮、你都一个人唱，再唱、再唱、再唱、再唱……”。
 
-收藏 分享
+12月6日才在台北小巨蛋唱完“ΛSHIN Λ:LIVΞ 阿信．创作现场｜不见不散” 个人演唱会 ，外界已经传出，2027年2月他要带着同一套创作现场赴中国大陆巡演，从北京起跑，以可容纳万人左右的体育馆为主，一路唱进上海、成都、广州、深圳、杭州、南京、青岛、武汉、重庆。对此，相信音乐回应：“目前确实没有具体的计划，谢谢大家的关心。”
 
-* E-News
+这场个人演唱会，是阿信在五月天休息期间自己举办的个唱，他在演唱会上也强调，五月天不会解散，这也不是单飞。乐手方面，他邀集来自宇宙人的贝斯手方Q、创作歌手AC阿兰担任吉他手、来自乐团JADE的鼓手AJ，以及键盘手王士榛合作。曲目以阿信本人创作的歌曲为核心，涵盖他为其他人作嫁的作品，像是帮梁静茹谱写的《丝路》、帮S.H.E写的“SHERO”以及跟林俊杰合作的《黑暗骑士》，还有拿下金曲奖年度歌曲的《玫瑰少年》，都让大家如剥洋葱般，透过他对歌曲的诠释，一层一层剥开属于阿信的创作现场。
 
-17/12/2026 16:23
+以往都是跟着4个兄弟一起面对万名歌迷，这次他独自一人跟乐手一起彩排，他也坦言：“有时候当看身边一些很熟悉很习惯的人事物都消失时，才知道他们有多可贵，今天五月天也有兄弟们来，我真的很感谢他们，心情轻松了不少。”
 
-17/12/2026 15:47
+除了演唱为他人作嫁的歌曲，阿信在唱完描写兄弟情的《棠棣赋》后，也特别演唱了跟五月天团员怪兽、石头、冠佑、玛莎共同创作的歌曲，包括《香水》、《最重要的小事》、《我心中尚未坏的地方》、《转眼》，这些作品不只是阿信个人的音乐历程，也承载着五月天一路走来的默契、兄弟情与共同记忆。他许下的生日愿望是：“谢谢全世界知道我的名字的人，把祝福送你们愿你们健康平安，所有最美丽的梦想都因为你，而一个一个的实现，谢谢你们。”
 
-17/12/2026 17:05
+有趣的是，阿信这三年几乎全年无休，五月天“回到那一天”25周年演唱会从2023年开场，一路唱到2026年，一共162场，加上 跟F4合作的演唱会“恒星之城” 38场，这3年他就唱了200场演唱会，加上个人演唱会就是第201场，以及为五月天大电影在大巨蛋开唱也算进去的话，至少已经唱了202场，阿信没喊累还越唱越上瘾。
 
-* Movies & Shows
+另外，由相信音乐呈现、必应创造制作，魏奕旻、张天城｜8ID STUDIO执导，怪兽、石头、玛莎、冠佑、阿信，以及每一个奔赴现场的观众共同主演的全新演唱会电影《五月天5525大电影》，正式宣布双部曲上映日期：第一部《五月天5525大电影：昨日重现》将于今年12月31日跨年上映，第二部《五月天5525大电影：飞向未来》则将于2027年3月27日登上大银幕。
 
-* 发布: 18 Dec 2026 09:15
+三年202场，个人演唱会才刚唱完一场，巡演传闻就已经跑在前面，花篮都在问“一场够吗”，阿信这上瘾的程度，看来一时半刻停不下来。
 
-Set vibes by 8world as your preferred source on Google
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_ashin_concert_01.jpeg%3Fitok%3D2G7JcB24&q=75" alt="阿信首场个人演唱会突发意外，吉他手踩空坠台送医！"></div><p align="center"><em>阿信首场个人演唱会突发意外，吉他手踩空坠台送医！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fblack_add_icn.svg&q=75" alt="Image 38: Set preferred source on google"></div><p align="center"><em>Image 38: Set preferred source on google</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_fforever-1.jpg%3Fitok%3DXVRI0Y43&q=75" alt="言承旭、吴建豪、周渝民相隔1年重返大巨蛋 阿信：跟你们唱《流星雨》此生无憾"></div><p align="center"><em>言承旭、吴建豪、周渝民相隔1年重返大巨蛋 阿信：跟你们唱《流星雨》此生无憾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_01.jpeg%3Fitok%3DvMLkvWsL&q=75" alt="Image 39"></div><p align="center"><em>Image 39</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_ashin.jpg%3Fitok%3D7rjpD0y9&q=75" alt="五月天阿信生日开个唱门票秒杀！粉丝敲碗加场，相信音乐回应了"></div><p align="center"><em>五月天阿信生日开个唱门票秒杀！粉丝敲碗加场，相信音乐回应了</em></p>
 
-（图：梁文福、许南盛提供）
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_ashin_01.png%3Fitok%3D1xSXEYCH&q=75" alt="五月天休团中，主唱阿信发布个人新歌《棠棣赋》"></div><p align="center"><em>五月天休团中，主唱阿信发布个人新歌《棠棣赋》</em></p>
 
-新功能!
+---
 
-听新闻，按这里!
+---
 
-我要听，按这里!
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-知道了
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-12 min
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-词典
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-新功能
+標籤：阿信、五月天阿信、五月天、MAYDAY、ASHIN
 
-查看词典，学华文！
 
-收藏 收藏
+---
+### 王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的
 
-分享
+*2026-12-18 09:29｜vibes by 8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_darren-wang-2.jpg%3Fitok%3DzsbMgUM9&q=75"></div>
+
+（综合讯）网络上突然疯传王大陆遭判死刑，消息离谱到不少网友都吓了一跳。面对这波传闻，王大陆今天（18日）1.19am突然在微博发文，简短写下：“我在北京挺好的”，疑似亲自报平安，也被外界解读为间接回应死刑传闻。一句话，没有解释，没有反驳，就是告诉大家人还好好的。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_darren-wang-1.jpg%3Fitok%3DWlC2kOa4&q=75"></div>
+
+事实上，王大陆目前涉及的司法案件主要有3起。个资案部分，新北地方法院于2026年4月22日 一审判处他有期徒刑6个月 ，得易科罚金18万台币（约7080新元），不过王大陆与检方双方都提出上诉，目前 二审尚未宣判 。 逃兵役案 方面，他涉嫌透过伪造病历逃避兵役，2025年11月18日出庭时当庭认罪并鞠躬道歉，检方则求刑1年，目前案件仍待法院判决。另外，先前引发“杀人未遂”争议的司机纠纷，警方最初确实朝杀人未遂方向移送，但检方隔日便将案由改为伤害罪，王大陆以500万台币（约19.7万新元）交保，并遭限制出境、出海及住居。
+
+此外，王大陆先前曾因案件遭限制出境，如今却人在北京，也引发外界好奇。依照台湾刑事诉讼相关规定，限制出境有法定期间及延长程序，若期限届满且未再延长，或经法院裁准解除，就能离境。因此，网上流传的遭判死刑消息并无上述案件资讯支持，王大陆目前各案仍须依司法程序进行，不能将网络传言当成判决结果。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F06%2F20250306_ent_darren-wang-5.jpg%3Fitok%3DQr-zKrE_&q=75" alt="王大陆涉闪兵案首开庭！隔天陪女友吃喝玩乐，再约柯震东续摊至凌晨"></div><p align="center"><em>王大陆涉闪兵案首开庭！隔天陪女友吃喝玩乐，再约柯震东续摊至凌晨</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F30%2F20260930_ent_darren-wang-1.jpg%3Fitok%3DepQHDzaX&q=75" alt="王大陆个资法案二审 与女友阙沐轩皆否认犯罪"></div><p align="center"><em>王大陆个资法案二审 与女友阙沐轩皆否认犯罪</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F29%2Fwa-ta-lu-sentenced-to-6-months-too-lenient.png%3Fitok%3DfVw9QxFs&q=75" alt="王大陆涉违法查个资遭判6个月 检方认量刑过轻，已提上诉"></div><p align="center"><em>王大陆涉违法查个资遭判6个月 检方认量刑过轻，已提上诉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F22%2F20260422_ent_darren-wang-muxuan.jpg%3Fitok%3DMohFPy0z&q=75" alt="王大陆和女友找黑白两道查个资，各被判监6个月！"></div><p align="center"><em>王大陆和女友找黑白两道查个资，各被判监6个月！</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：王大陆、Darren Wang
+
+
+---
+### 岛的岁月，故人的情谊 梁文福和许南盛再续新谣情缘
+
+*2026-12-18 08:54｜高明*
+
+摘要：新传媒纪录片系列《星期二特写：海岛岁月》促成梁文福与许南盛相隔40年再合作；梁文福词曲、许南盛演唱主题曲《海·岛·岁月》，为节目量身打造。
+
+梁文福从德光岛经历出发，认为离岛不仅是地理空间，也承载历史、生态与守护意义；他借歌曲写出岛国的自强、互助，以及岁月沉淀后的从容。
+
+许南盛结合旅居美国、台湾及走访乌敏岛的经验，感受到离开后更懂珍惜新加坡；他也因纪录片看见海洋研究人员与岛民故事，盼观众放慢脚步认识离岛。
+
+6集《星期二特写：海岛岁月》将于2027年1月5日启播；主题曲《海·岛·岁月》已于12月18日9.50am在CAPITAL 958首播，MV同步上线。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_01.jpeg%3Fitok%3DvMLkvWsL&q=75" alt="（图：梁文福、许南盛提供）"></div><p align="center"><em>（图：梁文福、许南盛提供）</em></p>
 
 有些重逢，需要岁月的铺垫；有些歌，必须走过一段共同的生命历程，才唱得出其中的深意。
 
 新传媒纪录片系列《星期二特写：海岛岁月》促成了新谣人梁文福和许南盛相隔40年的再度携手。由梁文福词曲、许南盛献声的主题曲 《海·岛·岁月》 ，不仅是为纪录片量身打造的作品，更是两位旧友在不同人生阶段的一次深情相遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-vibes-grey.svg&q=75" alt="Image 41: ads-default-brand-logo"></div><p align="center"><em>Image 41: ads-default-brand-logo</em></p>
-
 这次合作，也让两人重新回望：在这个四面环海的岛国长大，岛——究竟在他们生命里留下了什么？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_02.jpeg%3Fitok%3DA933AHmb&q=75" alt="Image 42"></div><p align="center"><em>Image 42</em></p>
-
-（图：《星期二特写：海岛岁月》提供）
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_02.jpeg%3Fitok%3DA933AHmb&q=75" alt="（图：《星期二特写：海岛岁月》提供）"></div><p align="center"><em>（图：《星期二特写：海岛岁月》提供）</em></p>
 
 在此之前，梁文福也曾受邀为《星期二特写》的《星洲头家》系列谱写主题歌《头家》（张泛主唱）。说起来， 他和新传媒的缘分由来已久。从电视剧《青春123》、《生活歌手》、《悲欢岁月》等，到台歌《看电视》，对他而言，为电视写歌，与当年新谣时期纯粹抒发自我的方式截然不同。
 
@@ -5282,9 +2906,7 @@ Set vibes by 8world as your preferred source on Google
 
 因此他懂得，《海岛岁月》呈现的不只是地理上的岛屿，更是一种不同的生活节奏与存在方式。每一座离岛都有自己的历史、生态与角色——有人在岛上生活，有人投身研究、环保与保育，默默维系着海洋的生命力。在梁文福眼中，这些都是珍贵的守护。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_03.jpeg%3Fitok%3DhlaJ2U_I&q=75" alt="Image 45"></div><p align="center"><em>Image 45</em></p>
-
-（图：梁文福提供）
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_03.jpeg%3Fitok%3DhlaJ2U_I&q=75" alt="（图：梁文福提供）"></div><p align="center"><em>（图：梁文福提供）</em></p>
 
 作为在岛国长大的文人，梁文福并不把岛视作与世隔绝的孤地，而是被大海拥抱着的一片土地。主题曲的核心歌词便问道：“如果不经岁月，大海会是什么？如果不经岁月，我们又会是什么？”
 
@@ -5298,7 +2920,7 @@ Set vibes by 8world as your preferred source on Google
 
 假设《海·岛·岁月》需要的是一把女声，他会想到歌声带有文艺气息的 黄譓赪 。谈及当年唱过自己作品的黄譓赪，他怀有一份温柔的惦念。曾是新谣中坚分子的她，如今淡出公众视野、过着自己选择的生活，梁文福既尊重，也觉得黄譓赪与离岛有种微妙的相似——虽在本岛之外，却依然是新加坡的一部分；虽不再站在聚光灯下，却依然是新谣时代的一部分，也是大家珍惜的朋友。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_04.jpeg%3Fitok%3DUi--xkTp&q=75" alt="Image 47"></div><p align="center"><em>Image 47</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_04.jpeg%3Fitok%3DUi--xkTp&q=75"></div>
 
 如果说梁文福眼中的岛，是大海怀抱里的土地，那么许南盛对岛的感受，则多了一份亲身经历过的距离与归属。
 
@@ -5310,9 +2932,7 @@ Set vibes by 8world as your preferred source on Google
 
 这正是他理解的主题曲精神：像一声轻柔的呼唤，邀请忙碌的人们暂时抽离，放慢脚步，重新看清身边的人与风景。离岛与本岛只隔着一片海，时间却仿佛慢了下来，让人在离开喧嚣后，重新发现熟悉的一切有多么珍贵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_05.jpeg%3Fitok%3D5c42r94h&q=75" alt="Image 48"></div><p align="center"><em>Image 48</em></p>
-
-（图：许南盛提供）
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_05.jpeg%3Fitok%3D5c42r94h&q=75" alt="（图：许南盛提供）"></div><p align="center"><em>（图：许南盛提供）</em></p>
 
 除了演唱主题曲，许南盛也接下了这个纪录片系列的旁白任务。
 
@@ -5336,105 +2956,11 @@ Set vibes by 8world as your preferred source on Google
 
 40年，足以让一座城市改头换面，也让一个人走过无数风景；但有些情感，却会在岁月中沉淀下来，成为心底永不褪色的印记。
 
-_ 6集《星期二特写：海岛岁月》将在2027年1月5日启播。主题曲《海·岛·岁月》今天（12月18日）9.50am在CAPITAL 958首播。歌曲MV同日起于新传媒8频道、meWATCH、YouTube播出。 _
+6集《星期二特写：海岛岁月》将在2027年1月5日启播。主题曲《海·岛·岁月》今天（12月18日）9.50am在CAPITAL 958首播。歌曲MV同日起于新传媒8频道、meWATCH、YouTube播出。
 
-* Music
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F28%2F20260328_ent_capital958.jpg%3Fitok%3DTriQnfAw&q=75" alt="新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！"></div><p align="center"><em>新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！</em></p>
 
-28/03/2026 10:55
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F28%2F20260328_ent_capital958.jpg%3Fitok%3DTriQnfAw&q=75" alt="Image 49: 新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！"></div><p align="center"><em>Image 49: 新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！</em></p>
-
-11/12/2026 11:07
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg%3Fitok%3D8qvIxhby&q=75" alt="Image 50: 时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲"></div><p align="center"><em>Image 50: 时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲</em></p>
-
-每周接收最夯娱乐生活内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-1m 32s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797520220-image.jpg%3Fitok%3DwUeAJ-I4&q=75" alt="Image 54: 20261217_ent_bts-review_vod_01"></div><p align="center"><em>Image 54: 20261217_ent_bts-review_vod_01</em></p>
-
-50s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797519315-image.jpg%3Fitok%3DdObNUr93&q=75" alt="Image 55: 20261217_ent_BTS-concert"></div><p align="center"><em>Image 55: 20261217_ent_BTS-concert</em></p>
-
-1m 27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="Image 56: 20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>Image 56: 20261216_why-so-serious-podcast_ep219</em></p>
-
-1m 25s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="Image 57: 20261217_ls_Britishhainan_vod01"></div><p align="center"><em>Image 57: 20261217_ls_Britishhainan_vod01</em></p>
-
-更多内容
-
-伊朗警告美若再发动战争 将引发美欧经济危机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjIyYzkyYzEyNjcwYzI2Mzg2MTA3YmYxNjg3NDNlN2IwYjZjODdjZTBiZDY5MzZkYjBjZWIyZWYyMmI2YjMwYTQiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 58: 伊朗警告美若再发动战争 将引发美欧经济危机"></div><p align="center"><em>Image 58: 伊朗警告美若再发动战争 将引发美欧经济危机</em></p>
-
-涉签证申请中作虚假申报 四名本地男子被控上庭
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjllMjgxZWRkM2ZmYThjZjhhZmNkOGI5MWFjYmQ4YmVlODEwMmYzYmQ0ZDIwNDc0MmE5YjRjNTBhOWI1OWMwZWIiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 59: 涉签证申请中作虚假申报 四名本地男子被控上庭"></div><p align="center"><em>Image 59: 涉签证申请中作虚假申报 四名本地男子被控上庭</em></p>
-
-韩国央行职员摆放白色花圈抗议 反对总部迁离首尔
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjcwY2VlZmYyYzIwYjA0MjAwZDZjMGIyODhhZGViNDljY2ZhYjc2Mjc1NTM4MDU5ZmY5MDdlNTI2ZjExOGIwMzAiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 60: 韩国央行职员摆放白色花圈抗议 反对总部迁离首尔"></div><p align="center"><em>Image 60: 韩国央行职员摆放白色花圈抗议 反对总部迁离首尔</em></p>
-
-中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjU1ZWQxMjZmNTZmZTNjMjExNDhmMDk3N2Y5Zjk1NjM0Y2IyZmI5NGY1MTIyYjVjZWQ5NjU4MTZjZDhjMTBiMTIiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 61: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿"></div><p align="center"><em>Image 61: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿</em></p>
-
-17/12/2026 10:39
-
-16/12/2026 19:29
-
-15/12/2026 14:56
-
-* 星闻
-
-09/12/2026 00:10
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75" alt="Image 72: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title="></div><p align="center"><em>Image 72: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=</em></p>
-
-06/12/2026 19:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_joannepeh_qiyuwu.jpg%3Fitok%3Df3ArHHB4&q=75" alt="Image 73: 戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游 title="></div><p align="center"><em>Image 73: 戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游 title=</em></p>
-
-15/12/2026 21:53
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_lucastse_01.jpg%3Fitok%3DLAmHWmOD&q=75" alt="Image 74: 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！ title="></div><p align="center"><em>Image 74: 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！ title=</em></p>
-
-* 日韩区
-
-16/12/2026 21:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_masaki-ryu_01.jpg%3Fitok%3DoxMedNpL&q=75" alt="Image 75: 日本女星7个月大女儿猝逝！警方展开调查 title="></div><p align="center"><em>Image 75: 日本女星7个月大女儿猝逝！警方展开调查 title=</em></p>
-
-14/12/2026 00:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_brucewillis_demimoore.jpg%3Fitok%3Dikny0xLF&q=75" alt="Image 76: 两任妻子携5名女儿团聚，陪Bruce Willis度过或是“最后的圣诞节” title="></div><p align="center"><em>Image 76: 两任妻子携5名女儿团聚，陪Bruce Willis度过或是“最后的圣诞节” title=</em></p>
-
-10/12/2026 02:53
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_joanne-tseng-calvin-cheng_01.jpg%3Fitok%3DVxHX6xcR&q=75" alt="Image 77: 曾之乔罕谈3年前宫外孕经历！为何与辰亦儒结婚6年仍无意补办婚礼？ title="></div><p align="center"><em>Image 77: 曾之乔罕谈3年前宫外孕经历！为何与辰亦儒结婚6年仍无意补办婚礼？ title=</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 78: Brand logo for 8world"></div><p align="center"><em>Image 78: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fvibes_app.png%3Fitok%3DrxgVNRiG&q=75" alt="Image 82: Screenshots of 8world app interface"></div><p align="center"><em>Image 82: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556588088&response_time=58&recs=8world-3364991%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3371871%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3372666%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3369361%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3366261%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 85"></div><p align="center"><em>Image 85</em></p>
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=49967b72-0ea4-486a-86eb-93ad98060a1c&iiqpciddate=1797556588138&tsrnd=80_1797556588138&vrref=&jsver=5.082" alt="Image 86"></div><p align="center"><em>Image 86</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg%3Fitok%3D8qvIxhby&q=75" alt="时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲"></div><p align="center"><em>时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲</em></p>
 
 ---
 
@@ -5442,11 +2968,13 @@ _ 6集《星期二特写：海岛岁月》将在2027年1月5日启播。主题�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="Image 51: 订阅电邮简报"></div><p align="center"><em>Image 51: 订阅电邮简报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="Image 52: 下载《8视界》应用程序"></div><p align="center"><em>Image 52: 下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="Image 53: 加入Telegram群组"></div><p align="center"><em>Image 53: 加入Telegram群组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：星期二特写、星期二特写：海岛岁月、Liang Wern Fook、梁文福、许南盛、Koh Nam Seng、海·岛·岁月
 
 
 ---
@@ -5482,7 +3010,7 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 剧情讲述Harry Potter一直以为自己只是个平凡的男孩，至少他的姨妈始终这么告诉他。然而，一封来自霍格华兹魔法与巫术学院的神秘入学通知，彻底改变了他的人生，也为他开启一个充满魔法、友情与冒险的全新世界。
 
-不过，霍格华兹看似迷人的魔法世界背后，却隐藏著不为人知的黑暗秘密。面对史上最黑暗的巫师，Harry必须鼓起勇气，证明自己的实力。
+不过，霍格华兹看似迷人的魔法世界背后，却隐藏着不为人知的黑暗秘密。面对史上最黑暗的巫师，Harry必须鼓起勇气，证明自己的实力。
 
 12月25日，星期五，4pm，HBO频道（Singtel Ch 420；Starhub Ch 601）及HBO Max上线首两集。首两集播出后，剧集将于2027年1月4日至2月8日，每周9am在HBO及HBO Max推出新一集。
 
@@ -5512,1325 +3040,33 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 
 ---
-### 新加坡最大AI机器人养生馆Natureland Plus进驻Paragon　高压氧舱、石墨烯胶囊、AI推拿一次体验
+### 终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网
 
-*2026-12-18 08:48*
+*2026-12-18 09:01｜vibes by 8world*
 
-Edition:
+摘要：Meta执行长Mark Zuckerberg与妻子Dr. Priscilla Chan于18日宣布迎来第4个孩子，也是两人的第1个儿子，取名Leo。
 
-vibes
+两人晒出医院与居家照片分享喜讯；7天前才公开孕照，如今顺利添丁，被视为一家人的圣诞前惊喜。
 
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white_0.png%3Fitok%3DD2kAX3BU&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716953766.png%3Fitok%3D35TUEQBR&q=75" alt="Image 5: 8worldentlife Instagram"></div><p align="center"><em>Image 5: 8worldentlife Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716958030.png%3Fitok%3D1mlV5okI&q=75" alt="Image 6: 8worldentlife TikTok"></div><p align="center"><em>Image 6: 8worldentlife TikTok</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716955593.png%3Fitok%3DVtwqlL29&q=75" alt="Image 7: 8worldentlife Telegram"></div><p align="center"><em>Image 7: 8worldentlife Telegram</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 20: Weather Icon"></div><p align="center"><em>Image 20: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 21: Weather Icon"></div><p align="center"><em>Image 21: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-41 * PM2.5 5-13 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 22: Search logo"></div><p align="center"><em>Image 22: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 23: 8world News Logo"></div><p align="center"><em>Image 23: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 24: 8world Entlife Logo"></div><p align="center"><em>Image 24: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 25: 8world SoYoung Logo"></div><p align="center"><em>Image 25: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-3:06 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 26: 词典"></div><p align="center"><em>Image 26: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* E-News
-
-17/12/2026 16:23
-
-17/12/2026 15:47
-
-17/12/2026 17:05
-
-* Beauty & Fashion
-
-* 发布: 18 Dec 2026 08:52 * 更新: 10分钟前
-
-Set vibes by 8world as your preferred source on Google
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fblack_add_icn.svg&q=75" alt="Image 31: Set preferred source on google"></div><p align="center"><em>Image 31: Set preferred source on google</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_1.jpg%3Fitok%3D2-kFcdM-&q=75" alt="Image 32: （图：商家提供）"></div><p align="center"><em>Image 32: （图：商家提供）</em></p>
-
-（图：商家提供）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_2.jpg%3Fitok%3D49crr7Kd&q=75" alt="Image 33: （图：商家提供）"></div><p align="center"><em>Image 33: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_3.jpg%3Fitok%3DW7eaDF3E&q=75" alt="Image 34: （图：商家提供）"></div><p align="center"><em>Image 34: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_4.jpg%3Fitok%3DlvswMj2q&q=75" alt="Image 35: （图：商家提供）"></div><p align="center"><em>Image 35: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_5.jpg%3Fitok%3DlBPL5_g3&q=75" alt="Image 36: （图：商家提供）"></div><p align="center"><em>Image 36: （图：商家提供）</em></p>
-
-+12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_6.jpg%3Fitok%3DjeoKTYN9&q=75" alt="Image 37: （图：商家提供）"></div><p align="center"><em>Image 37: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_7.jpg%3Fitok%3Dos6r8o5K&q=75" alt="Image 38: （图：商家提供）"></div><p align="center"><em>Image 38: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_8.jpg%3Fitok%3Dp8j-nnRn&q=75" alt="Image 39: （图：商家提供）"></div><p align="center"><em>Image 39: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_9.jpg%3Fitok%3DHsQ2rzUT&q=75" alt="Image 40: （图：商家提供）"></div><p align="center"><em>Image 40: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_10.jpg%3Fitok%3Dhb-yZWz1&q=75" alt="Image 41: （图：商家提供）"></div><p align="center"><em>Image 41: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_11.jpg%3Fitok%3DsfwJCbn2&q=75" alt="Image 42: （图：商家提供）"></div><p align="center"><em>Image 42: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_12.jpg%3Fitok%3D2oX1ZI3p&q=75" alt="Image 43: （图：商家提供）"></div><p align="center"><em>Image 43: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_13.jpg%3Fitok%3D9GgmbRSS&q=75" alt="Image 44: （图：商家提供）"></div><p align="center"><em>Image 44: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_14.jpg%3Fitok%3D5MDpYhrM&q=75" alt="Image 45: （图：商家提供）"></div><p align="center"><em>Image 45: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_15.jpg%3Fitok%3Dt58NQjA-&q=75" alt="Image 46: （图：商家提供）"></div><p align="center"><em>Image 46: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_16.jpg%3Fitok%3DNMmZ_4R9&q=75" alt="Image 47: （图：商家提供）"></div><p align="center"><em>Image 47: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_17.jpg%3Fitok%3DP-wECHvi&q=75" alt="Image 48: （图：商家提供）"></div><p align="center"><em>Image 48: （图：商家提供）</em></p>
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-3 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-In Brief 摘要
-
-Singapore's largest AI wellness centre opens at Paragon, with hyperbaric chamber, graphene capsule and AI massage
-
-* Natureland has opened its more than 4,600 sq ft flagship outlet, Natureland Plus, at Paragon. It centres on an AI robotic wellness concept that combines new technology-based treatments with the brand's existing manual massage services. * A key highlight in the outlet is NIA AI robotic therapy, which uses 3D scanning and AI acupoint positioning to provide targeted care. It also works in tandem with therapists in a “Dual Care” treatment to improve relaxation and care efficiency. * Natureland Plus also offers hyperbaric oxygen therapy, red-light heated graphene capsules and bio-energy foot therapy. At the same time, it retains traditional manual treatments such as foot reflexology, tui na, sports therapy and prenatal care.
-
-* Natureland在Paragon开设占地超过4600 ft²的旗舰店Natureland Plus，主打AI机器人养生概念，结合新科技疗程与品牌原有的人手按摩服务。 * 店内焦点是NIA AI机器人理疗，通过3D扫描和AI穴位定位提供针对性护理，并与治疗师同步进行“Dual Care双效护理”，提升放松与护理效率。 * Natureland Plus也推出高压氧治疗、红光热石墨烯胶囊和生物能量足疗等项目；同时保留足底反射疗法、推拿、运动疗法和产前护理等传统人手疗程。
-
-Generated by AI
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fai-icon-summary.svg&q=75" alt="Image 50: AI-generated summary icon"></div><p align="center"><em>Image 50: AI-generated summary icon</em></p>
-
-Read More
-
-做SPA按摩也可以很“未来感”！Natureland在Paragon开设全新旗舰店Natureland Plus，占地超过4600 ft²，标榜为新加坡最大的AI机器人养生目的地，把AI机器人理疗、高压氧舱、红光热石墨烯胶囊等新科技，与品牌一向擅长的人手按摩结合在一起。
-
-Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的理解，转化成一套精选科技与个人化疗程。旗舰店最吸睛的是NIA AI机器人理疗，全名Nature Intelligence Assistant，利用3D扫描建立身体数码模型，再以AI穴位和身体模型定位，引导针对性疗程。机器人有多模块附件，可做射频、拔罐刮痧和指压按摩。NIA学习过中医专家标注的超过30万个穴位，以及20年以上经验推拿师傅分享的200多种手法，用来支撑AI指压推拿的精准度和舒适度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-vibes-grey.svg&q=75" alt="Image 51: ads-default-brand-logo"></div><p align="center"><em>Image 51: ads-default-brand-logo</em></p>
-
-不过Natureland Plus强调，科技不是要取代人手，而是和传统手法并行。招牌的Dual Care双效护理就是机器人与人手同时上阵：NIA负责一个部位，治疗师同时处理颈肩或另一区域，让每一分钟都在放松。NIA Body Relief组合由NIA做腹部或背部、或AI指压推拿，治疗师同步做30分钟颈肩护理，促销价从$60+起；NIA AI Body Sculpting则把机器人精准护理和手持射频结合，同时针对腰、手臂和大腿等部位，从$68+起。
-
-除了机器人，店内还有几项独立科技体验。高压氧治疗（HBOT）让顾客在加压环境中呼吸氧气，增加身体组织的氧气供应，常用于运动恢复和保健；硬壳舱可容纳两人，配独立氧气面罩、舒适座椅和温度控制，50分钟疗程首位$90+、第二位$60+，仅限首次体验。红光热石墨烯胶囊则把六项功能集于一身：石墨烯红外线加热、红光疗法、全身振动、零重力姿势、负离子空气技术和五行音乐，30分钟$45+，还可加$10做15分钟智能眼部护理。生物能量足疗则通过脚底温热帮助放松，Dual Care组合把30分钟足疗和30分钟头肩按摩同时进行，$55+。
-
-当然，传统人手疗程依然是核心，足底反射疗法、身体放松疗法、推拿、运动疗法和产前护理都继续提供，治疗师会根据个人舒适度和紧绷部位调整手法。
-
-地点：Paragon，290 Orchard Road #04-47/48/48A，Singapore 238859
-
-每周接收最夯娱乐生活内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-1m 32s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797520220-image.jpg%3Fitok%3DwUeAJ-I4&q=75" alt="Image 55: 20261217_ent_bts-review_vod_01"></div><p align="center"><em>Image 55: 20261217_ent_bts-review_vod_01</em></p>
-
-50s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797519315-image.jpg%3Fitok%3DdObNUr93&q=75" alt="Image 56: 20261217_ent_BTS-concert"></div><p align="center"><em>Image 56: 20261217_ent_BTS-concert</em></p>
-
-1m 27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="Image 57: 20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>Image 57: 20261216_why-so-serious-podcast_ep219</em></p>
-
-1m 25s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="Image 58: 20261217_ls_Britishhainan_vod01"></div><p align="center"><em>Image 58: 20261217_ls_Britishhainan_vod01</em></p>
-
-更多内容
-
-伊朗警告美若再发动战争 将引发美欧经济危机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjIyYzkyYzEyNjcwYzI2Mzg2MTA3YmYxNjg3NDNlN2IwYjZjODdjZTBiZDY5MzZkYjBjZWIyZWYyMmI2YjMwYTQiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 59: 伊朗警告美若再发动战争 将引发美欧经济危机"></div><p align="center"><em>Image 59: 伊朗警告美若再发动战争 将引发美欧经济危机</em></p>
-
-安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjExNWYzNjM5MmMwNDI1MTA2MDdhZWIyNGJjZDhjYmJhMzVjMmY2MzNlNjZiZGU1YWU5NjM2OThkNjk1NGQ0N2QiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 60: 安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓"></div><p align="center"><em>Image 60: 安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓</em></p>
-
-好心招待两男子却遭杀害 60岁老翁裸毙云顶酒店浴室
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6ImFiZmQxMDgxNWZjZTU5NDUyYmE2OTc2ZDFjYmM0M2MxZDc1YjUzMTlmYjM3YzQwZDAwYTEwOTg0NjAzYWFmYmMiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 61: 好心招待两男子却遭杀害 60岁老翁裸毙云顶酒店浴室"></div><p align="center"><em>Image 61: 好心招待两男子却遭杀害 60岁老翁裸毙云顶酒店浴室</em></p>
-
-新加坡女建筑师西班牙遇害 尸检揭全身37处伤口
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjQ0ODNhOTAwNGU4NjFiNTU5NTlmYTkzODMyMjhkN2YwMTdlM2RlOWRlNmNmMGRiMTI3Yjk0MTg4ODliNzYwMzciLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 62: 新加坡女建筑师西班牙遇害 尸检揭全身37处伤口"></div><p align="center"><em>Image 62: 新加坡女建筑师西班牙遇害 尸检揭全身37处伤口</em></p>
-
-17/12/2026 10:39
-
-16/12/2026 19:29
-
-15/12/2026 14:56
-
-* 星闻
-
-09/12/2026 00:10
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75" alt="Image 73: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title="></div><p align="center"><em>Image 73: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=</em></p>
-
-06/12/2026 19:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_joannepeh_qiyuwu.jpg%3Fitok%3Df3ArHHB4&q=75" alt="Image 74: 戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游 title="></div><p align="center"><em>Image 74: 戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游 title=</em></p>
-
-15/12/2026 21:53
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_lucastse_01.jpg%3Fitok%3DLAmHWmOD&q=75" alt="Image 75: 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！ title="></div><p align="center"><em>Image 75: 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！ title=</em></p>
-
-* 日韩区
-
-16/12/2026 21:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_masaki-ryu_01.jpg%3Fitok%3DoxMedNpL&q=75" alt="Image 76: 日本女星7个月大女儿猝逝！警方展开调查 title="></div><p align="center"><em>Image 76: 日本女星7个月大女儿猝逝！警方展开调查 title=</em></p>
-
-14/12/2026 00:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_brucewillis_demimoore.jpg%3Fitok%3Dikny0xLF&q=75" alt="Image 77: 两任妻子携5名女儿团聚，陪Bruce Willis度过或是“最后的圣诞节” title="></div><p align="center"><em>Image 77: 两任妻子携5名女儿团聚，陪Bruce Willis度过或是“最后的圣诞节” title=</em></p>
-
-10/12/2026 02:53
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_joanne-tseng-calvin-cheng_01.jpg%3Fitok%3DVxHX6xcR&q=75" alt="Image 78: 曾之乔罕谈3年前宫外孕经历！为何与辰亦儒结婚6年仍无意补办婚礼？ title="></div><p align="center"><em>Image 78: 曾之乔罕谈3年前宫外孕经历！为何与辰亦儒结婚6年仍无意补办婚礼？ title=</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 79: Brand logo for 8world"></div><p align="center"><em>Image 79: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fvibes_app.png%3Fitok%3DrxgVNRiG&q=75" alt="Image 83: Screenshots of 8world app interface"></div><p align="center"><em>Image 83: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556577138&response_time=116&recs=8world-3364991%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3371871%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3372666%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3369361%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3366261%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=5b43107d-9be4-453d-bf58-bfb2cf2c3bbe&iiqpciddate=1797556577069&tsrnd=881_1797556577069&vrref=&jsver=5.082" alt="Image 86"></div><p align="center"><em>Image 86</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 87"></div><p align="center"><em>Image 87</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="Image 52: 订阅电邮简报"></div><p align="center"><em>Image 52: 订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="Image 53: 下载《8视界》应用程序"></div><p align="center"><em>Image 53: 下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="Image 54: 加入Telegram群组"></div><p align="center"><em>Image 54: 加入Telegram群组</em></p>
-
-
----
-### 新加坡最大街头文化盛事Wicked Culture 2027　1月15至17日滨海湾登场
-
-*2026-12-18 08:25*
-
-Edition:
-
-vibes
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white_0.png%3Fitok%3DD2kAX3BU&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716953766.png%3Fitok%3D35TUEQBR&q=75" alt="Image 13: 8worldentlife Instagram"></div><p align="center"><em>Image 13: 8worldentlife Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716958030.png%3Fitok%3D1mlV5okI&q=75" alt="Image 14: 8worldentlife TikTok"></div><p align="center"><em>Image 14: 8worldentlife TikTok</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716955593.png%3Fitok%3DVtwqlL29&q=75" alt="Image 15: 8worldentlife Telegram"></div><p align="center"><em>Image 15: 8worldentlife Telegram</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 28: Weather Icon"></div><p align="center"><em>Image 28: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 29: Weather Icon"></div><p align="center"><em>Image 29: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 30: Search logo"></div><p align="center"><em>Image 30: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 31: 8world News Logo"></div><p align="center"><em>Image 31: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 32: 8world Entlife Logo"></div><p align="center"><em>Image 32: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 33: 8world SoYoung Logo"></div><p align="center"><em>Image 33: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-2:18 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 34: 词典"></div><p align="center"><em>Image 34: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* E-News
-
-17/12/2026 16:23
-
-17/12/2026 15:47
-
-17/12/2026 17:05
-
-* Travel
-
-* 发布: 18 Dec 2026 08:37 * 更新: 15分钟前
-
-Set vibes by 8world as your preferred source on Google
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fblack_add_icn.svg&q=75" alt="Image 39: Set preferred source on google"></div><p align="center"><em>Image 39: Set preferred source on google</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_wicked-culture-2027-1.jpg%3Fitok%3DIV0dRszO&q=75" alt="Image 40"></div><p align="center"><em>Image 40</em></p>
-
-（图：主办方提供）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-2 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-In Brief 摘要
-
-Singapore's biggest street culture event Wicked Culture 2027 to be held at Marina Bay from Jan 15 to 17
-
-* Culture Cartel and The Wicked Wallop will jointly present Wicked Culture 2027 from Jan 15 to 17, 2027, at Sands Expo and Convention Centre and Bayfront Event Space. Spanning 34,000sqm, the event will feature more than 200 indoor booths and an outdoor experiential zone of nearly 20,000sqm, and is expected to draw more than 30,000 visitors. * The outdoor line-up will focus on car and motorcycle culture, including Show & Shine, Loud & Proud, the FMX Australia stunt show and an FPV mini racetrack. Brands such as MOONEYES, BMW Motorrad and Triumph Motorcycles will also be featured, and a lucky draw will offer attendees the chance to win a Triumph motorcycle. * The music, dance and art line-up is extensive: Yung Raja will serve as music director and perform alongside ALYPH, Hanumankind and others; members of Brotherhood will host dance activities; and GucciGhost, JURA and Sheng Sheng will present exhibitions and live art creation. More than 300 tattoo artists will also take part in competitions. * The event will also bring together art toys, street fashion and F&B brands. Tickets are priced at S$30 for a one-day pass and S$75 for a three-day pass, with access to both the indoor and outdoor zones, while some workshops require separate tickets.
-
-* Culture Cartel与The Wicked Wallop将于2027年1月15日至17日，在滨海湾金沙会议中心及Bayfront Event Space合办Wicked Culture 2027；活动面积达34000㎡，设逾200个室内摊位和近20000㎡户外体验区，预计吸引超过3万名访客。 * 户外主打汽车与摩托文化，涵盖Show & Shine、Loud & Proud、FMX Australia特技秀、FPV迷你赛车场等，并有MOONEYES、BMW Motorrad、Triumph Motorcycles等品牌亮相，幸运抽奖可赢取Triumph摩托车。 * 音乐、舞蹈与艺术阵容丰富：Yung Raja担任音乐总监，联手ALYPH、Hanumankind等演出；Brotherhood成员主持舞蹈活动；GucciGhost、JURA和Sheng Sheng也将带来展览与现场创作，另有逾300名纹身师参与比赛。 * 现场还集合艺术玩具、街头时尚与餐饮品牌；门票一日票$30、三日票$75，可通行室内外区域，部分工作坊需另购票。
-
-Generated by AI
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fai-icon-summary.svg&q=75" alt="Image 42: AI-generated summary icon"></div><p align="center"><em>Image 42: AI-generated summary icon</em></p>
-
-Read More
-
-街头文化迷注意啦！Culture Cartel和The Wicked Wallop首次联手，将于2027年1月15日至17日，在滨海湾金沙会议中心及Bayfront Event Space举办Wicked Culture 2027，这也是历来规模最大的一届。整个活动横跨34000㎡，室内超过200个摊位，户外近20000㎡的动作体验区，预计吸引超过3万名访客，把音乐、舞蹈、艺术、纹身、时尚、汽车和收藏品全部汇集在一起。
-
-户外由The Wicked Wallop坐镇，超过150辆摩托车和汽车将在Show & Shine争夺奖项，来自澳大利亚、中国、印度尼西亚、马来西亚和泰国的改装车同场较劲，还有摩托车音响比赛Loud & Proud。FMX Australia的骑手每天两场表演空中飞跃和后空翻，小朋友也可以参加push bike比赛。日本横滨的MOONEYES、BMW Motorrad、Triumph Motorcycles和Wearnes Harley-Davidson都会亮相，幸运抽奖还有机会把一辆Triumph摩托车骑回家。想体验速度感的话，东南亚首个FPV迷你赛车场Mini Me Racing让你坐进全尺寸模拟器，用第一视角操控迷你车跑赛道。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-vibes-grey.svg&q=75" alt="Image 43: ads-default-brand-logo"></div><p align="center"><em>Image 43: ads-default-brand-logo</em></p>
-
-音乐和舞蹈方面，本地嘻哈歌手Yung Raja首次担任音乐总监，在Soundstage带来“Yung Raja & Friends”，阵容包括ALYPH、韩国嘻哈圈冒起的Double Down、印度嘻哈红人Hanumankind、KOALA、omarKENOBI、Shazza、SHIGGA SHAY和YHB Sleepsalot，为活动首尾两晚压轴。户外还有10岁韩日混血DJ Unikorn（Mini Aoki），7岁就开始打碟，带来bass house、drum and bass和trap。1月16日晚间澳大利亚音乐团体SYBER接管舞台，从8pm一直玩到1am。舞蹈方面，世界嘻哈舞蹈锦标赛两届金牌得主Brotherhood的Adrian Vendiola和Alo Galedo将主持工作坊和见面会，新加坡首个LED篮球场则有K-pop Random Dance Play、1对1嘻哈和Open Styles对决。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_1_1.jpg%3Fitok%3DrZ_tKGdG&q=75" alt="Image 44: （图：主办方提供）"></div><p align="center"><em>Image 44: （图：主办方提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_2.jpg%3Fitok%3DMw6Pksx3&q=75" alt="Image 45: （图：主办方提供）"></div><p align="center"><em>Image 45: （图：主办方提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_1.jpg%3Fitok%3DCBsrCisQ&q=75" alt="Image 46: （图：主办方提供）"></div><p align="center"><em>Image 46: （图：主办方提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_2_1.jpg%3Fitok%3Dmk56LTOE&q=75" alt="Image 47: （图：主办方提供）"></div><p align="center"><em>Image 47: （图：主办方提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_3.jpg%3Fitok%3D4YbmWDoy&q=75" alt="Image 48: （图：主办方提供）"></div><p align="center"><em>Image 48: （图：主办方提供）</em></p>
-
-+1
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_4.jpg%3Fitok%3DnPuiqYo7&q=75" alt="Image 49: （图：主办方提供）"></div><p align="center"><em>Image 49: （图：主办方提供）</em></p>
-
-艺术与纹身部分，GucciGhost（Trevor Andrew）带来新加坡首展“Can't Kill a Ghost”，用沉浸式LED屏幕和档案作品重现他当年在布鲁克林的创作空间。在京都二年坂练就手艺、画过超过3万张脸的JURA会现场画 caricature，约10分钟就能完成。12岁上海摄影师Sheng Sheng带来首个新加坡展览“The World Through Her Eyes”，她4岁拿起胶片相机，已拍近1000卷底片，社交平台粉丝超过460万，3天都会在现场拍宝丽来。纹身比赛则有超过300名纹身师参与，涵盖写实、水彩等风格。
-
-收藏品和时尚同样精彩。韩国艺术玩具先驱Coolrain带来MONSTERZ CREW等作品，印尼设计师玩具协会IDS集合10位独立艺术家，马来西亚的LAOWANG1102带来Sneakerhead系列，印尼SKILLO把摩托车文化和街头服饰融合成树脂骷髅头盔角色。时尚方面，Skechers首次把run club带进活动，每天100个名额，有DJ带跑、冰饮和按摩；韩国24HOUR PARTY PEOPLE、马来西亚Anything JB和TNTCO、本地ARKIVE、Aston Abode、ICHA、Inglorious Union、MOONANDBEAM、RVNTARCHIVE，以及日本Mizuno Sportstyle、MR. BROTHERS CUT CLUB和SIGNPOST都会参与。Buffalo Trace也携手Pharaoh's Horses推出联名服饰。
-
-吃的喝的也不少，A Bar Called Bar、Taufik Batisah创办的CHIX HOT CHICK'N、DirtyPasta、Handlebar、ODEM精品马格利酒、京都咖啡Kurasu Singapore、Yung Raja的MAHA CO及RÖSTii和The Smok Hous都会在场。
-
-Wicked Culture 2027一日票$30，三日票$75，一张票可通行室内外区域，部分工作坊需另购票。开放时间为1月15日12pm至10pm、16日11am至1am、17日11am至10pm。这个1月，约上朋友去滨海湾感受街头文化的火力吧。
-
-相关标签* Wicked Culture 2027
-
-每周接收最夯娱乐生活内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-1m 32s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797520220-image.jpg%3Fitok%3DwUeAJ-I4&q=75" alt="Image 53: 20261217_ent_bts-review_vod_01"></div><p align="center"><em>Image 53: 20261217_ent_bts-review_vod_01</em></p>
-
-50s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797519315-image.jpg%3Fitok%3DdObNUr93&q=75" alt="Image 54: 20261217_ent_BTS-concert"></div><p align="center"><em>Image 54: 20261217_ent_BTS-concert</em></p>
-
-1m 27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="Image 55: 20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>Image 55: 20261216_why-so-serious-podcast_ep219</em></p>
-
-1m 25s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="Image 56: 20261217_ls_Britishhainan_vod01"></div><p align="center"><em>Image 56: 20261217_ls_Britishhainan_vod01</em></p>
-
-更多内容
-
-伊朗警告美若再发动战争 将引发美欧经济危机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjIyYzkyYzEyNjcwYzI2Mzg2MTA3YmYxNjg3NDNlN2IwYjZjODdjZTBiZDY5MzZkYjBjZWIyZWYyMmI2YjMwYTQiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 57: 伊朗警告美若再发动战争 将引发美欧经济危机"></div><p align="center"><em>Image 57: 伊朗警告美若再发动战争 将引发美欧经济危机</em></p>
-
-涉签证申请中作虚假申报 四名本地男子被控上庭
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjllMjgxZWRkM2ZmYThjZjhhZmNkOGI5MWFjYmQ4YmVlODEwMmYzYmQ0ZDIwNDc0MmE5YjRjNTBhOWI1OWMwZWIiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 58: 涉签证申请中作虚假申报 四名本地男子被控上庭"></div><p align="center"><em>Image 58: 涉签证申请中作虚假申报 四名本地男子被控上庭</em></p>
-
-安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjExNWYzNjM5MmMwNDI1MTA2MDdhZWIyNGJjZDhjYmJhMzVjMmY2MzNlNjZiZGU1YWU5NjM2OThkNjk1NGQ0N2QiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 59: 安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓"></div><p align="center"><em>Image 59: 安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓</em></p>
-
-新加坡女建筑师西班牙遇害 尸检揭全身37处伤口
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjQ0ODNhOTAwNGU4NjFiNTU5NTlmYTkzODMyMjhkN2YwMTdlM2RlOWRlNmNmMGRiMTI3Yjk0MTg4ODliNzYwMzciLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 60: 新加坡女建筑师西班牙遇害 尸检揭全身37处伤口"></div><p align="center"><em>Image 60: 新加坡女建筑师西班牙遇害 尸检揭全身37处伤口</em></p>
-
-17/12/2026 10:39
-
-16/12/2026 19:29
-
-15/12/2026 14:56
-
-* 星闻
-
-09/12/2026 00:10
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75" alt="Image 71: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title="></div><p align="center"><em>Image 71: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=</em></p>
-
-06/12/2026 19:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_joannepeh_qiyuwu.jpg%3Fitok%3Df3ArHHB4&q=75" alt="Image 72: 戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游 title="></div><p align="center"><em>Image 72: 戚玉武迎来50岁生日，白薇秀感恩仍能三代同堂旅游 title=</em></p>
-
-15/12/2026 21:53
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_lucastse_01.jpg%3Fitok%3DLAmHWmOD&q=75" alt="Image 73: 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！ title="></div><p align="center"><em>Image 73: 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！ title=</em></p>
-
-* 日韩区
-
-16/12/2026 21:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_masaki-ryu_01.jpg%3Fitok%3DoxMedNpL&q=75" alt="Image 74: 日本女星7个月大女儿猝逝！警方展开调查 title="></div><p align="center"><em>Image 74: 日本女星7个月大女儿猝逝！警方展开调查 title=</em></p>
-
-14/12/2026 00:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_brucewillis_demimoore.jpg%3Fitok%3Dikny0xLF&q=75" alt="Image 75: 两任妻子携5名女儿团聚，陪Bruce Willis度过或是“最后的圣诞节” title="></div><p align="center"><em>Image 75: 两任妻子携5名女儿团聚，陪Bruce Willis度过或是“最后的圣诞节” title=</em></p>
-
-10/12/2026 02:53
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_joanne-tseng-calvin-cheng_01.jpg%3Fitok%3DVxHX6xcR&q=75" alt="Image 76: 曾之乔罕谈3年前宫外孕经历！为何与辰亦儒结婚6年仍无意补办婚礼？ title="></div><p align="center"><em>Image 76: 曾之乔罕谈3年前宫外孕经历！为何与辰亦儒结婚6年仍无意补办婚礼？ title=</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 77: Brand logo for 8world"></div><p align="center"><em>Image 77: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fvibes_app.png%3Fitok%3DrxgVNRiG&q=75" alt="Image 81: Screenshots of 8world app interface"></div><p align="center"><em>Image 81: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556588054&response_time=214&recs=8world-3364991%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3362406%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3371871%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3372666%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3369361%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3366261%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=8b8f5711-fdf8-4f16-8457-f56d0e465674&iiqpciddate=1797556587857&tsrnd=950_1797556587857&vrref=&jsver=5.082" alt="Image 84"></div><p align="center"><em>Image 84</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 85"></div><p align="center"><em>Image 85</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="Image 50: 订阅电邮简报"></div><p align="center"><em>Image 50: 订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="Image 51: 下载《8视界》应用程序"></div><p align="center"><em>Image 51: 下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="Image 52: 加入Telegram群组"></div><p align="center"><em>Image 52: 加入Telegram群组</em></p>
-
-
----
-### Louis Vuitton香港K11 MUSEA旗舰店开幕　咖啡厅、巧克力店同步登场
-
-*2026-12-18 08:01*
-
-Edition:
-
-vibes
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white_0.png%3Fitok%3DD2kAX3BU&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716953766.png%3Fitok%3D35TUEQBR&q=75" alt="Image 5: 8worldentlife Instagram"></div><p align="center"><em>Image 5: 8worldentlife Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716958030.png%3Fitok%3D1mlV5okI&q=75" alt="Image 6: 8worldentlife TikTok"></div><p align="center"><em>Image 6: 8worldentlife TikTok</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716955593.png%3Fitok%3DVtwqlL29&q=75" alt="Image 7: 8worldentlife Telegram"></div><p align="center"><em>Image 7: 8worldentlife Telegram</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 20: Weather Icon"></div><p align="center"><em>Image 20: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 21: Weather Icon"></div><p align="center"><em>Image 21: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 22: Search logo"></div><p align="center"><em>Image 22: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 23: 8world News Logo"></div><p align="center"><em>Image 23: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 24: 8world Entlife Logo"></div><p align="center"><em>Image 24: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 25: 8world SoYoung Logo"></div><p align="center"><em>Image 25: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-2:03 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 26: 词典"></div><p align="center"><em>Image 26: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* E-News
-
-17/12/2026 16:23
-
-17/12/2026 15:47
-
-17/12/2026 17:05
-
-* Travel
-
-* 发布: 18 Dec 2026 08:06 * 更新: 17分钟前
-
-Set vibes by 8world as your preferred source on Google
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fblack_add_icn.svg&q=75" alt="Image 31: Set preferred source on google"></div><p align="center"><em>Image 31: Set preferred source on google</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-1.jpeg%3Fitok%3D-Oif362J&q=75" alt="Image 32: （图：商家提供）"></div><p align="center"><em>Image 32: （图：商家提供）</em></p>
-
-（图：商家提供）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_1.jpg%3Fitok%3DqYpafRER&q=75" alt="Image 33: （图：商家提供）"></div><p align="center"><em>Image 33: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_2.jpg%3Fitok%3DHk8jxFdA&q=75" alt="Image 34: （图：商家提供）"></div><p align="center"><em>Image 34: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_3.jpg%3Fitok%3DCIJxs90_&q=75" alt="Image 35: （图：商家提供）"></div><p align="center"><em>Image 35: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_4.jpg%3Fitok%3DnC0NrWle&q=75" alt="Image 36: （图：商家提供）"></div><p align="center"><em>Image 36: （图：商家提供）</em></p>
-
-+7
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_5.jpg%3Fitok%3DcwI-43Vj&q=75" alt="Image 37: （图：商家提供）"></div><p align="center"><em>Image 37: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_6.jpg%3Fitok%3DaUr57eot&q=75" alt="Image 38: （图：商家提供）"></div><p align="center"><em>Image 38: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_7.jpg%3Fitok%3DptDMsrmJ&q=75" alt="Image 39: （图：商家提供）"></div><p align="center"><em>Image 39: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_8.jpg%3Fitok%3De8ykS_4K&q=75" alt="Image 40: （图：商家提供）"></div><p align="center"><em>Image 40: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_9.jpg%3Fitok%3DJ_Av9ds7&q=75" alt="Image 41: （图：商家提供）"></div><p align="center"><em>Image 41: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_10.jpg%3Fitok%3Dx7XVjGvo&q=75" alt="Image 42: （图：商家提供）"></div><p align="center"><em>Image 42: （图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_11.jpg%3Fitok%3DvHbH0bHS&q=75" alt="Image 43: （图：商家提供）"></div><p align="center"><em>Image 43: （图：商家提供）</em></p>
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-2 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-In Brief 摘要
-
-Louis Vuitton opens K11 MUSEA flagship in Hong Kong, with cafe and chocolate shop
-
-* Louis Vuitton Visionary Journeys Hong Kong has opened at K11 MUSEA in Tsim Sha Tsui, featuring 11 exhibition rooms tracing the brand's more than 170-year history, alongside a Hong Kong-exclusive capsule collection. * The new Hong Kong flagship store also houses Le Café Louis Vuitton and Le Chocolat Maxime Frédéric at Louis Vuitton, paired with Victoria Harbour views and offering French desserts, perfume-inspired cocktails and festive chocolates. * The project is the latest stop after Bangkok, Seoul and The Louis in Shanghai, and also marks more than 40 years of Louis Vuitton's presence in Hong Kong. The exhibition is open daily from 10am to 10pm, while reservations for the cafe and chocolate shop must be made via the official website or app.
-
-* Louis Vuitton Visionary Journeys Hong Kong进驻尖沙咀K11 MUSEA，设有11个展厅，串联品牌170多年历史，并推出香港限定胶囊系列。 * 全新香港旗舰店同步开设Le Café Louis Vuitton和Le Chocolat Maxime Frédéric at Louis Vuitton，结合维港景观，主打法式甜点、香水灵感鸡尾酒及节庆巧克力。 * 这次项目是继曼谷、首尔和上海The Louis后的新一站，也见证Louis Vuitton在香港发展逾40年；展览每天10am至10pm开放，咖啡厅与巧克力店需经官网或app预约。
-
-Generated by AI
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fai-icon-summary.svg&q=75" alt="Image 45: AI-generated summary icon"></div><p align="center"><em>Image 45: AI-generated summary icon</em></p>
-
-Read More
-
-时尚迷去香港又有新打卡点！Louis Vuitton Visionary Journeys Hong Kong正式进驻尖沙咀K11 MUSEA，除了11个展厅、横跨品牌170多年历史的展览，以及香港限定胶囊系列，还同步带来Le Café Louis Vuitton咖啡厅和Le Chocolat Maxime Frédéric at Louis Vuitton巧克力店，把品牌的时尚、艺术与旅行世界延伸到餐桌。
-
-两间店都坐落于全新香港旗舰店内，室内设计呼应这座亚热带城市的绿意与温暖。巧克力店直接连通咖啡厅的用餐空间，望出去就是维多利亚港的海景，光是用餐环境就已经很值得打卡。咖啡厅的菜单随时段变化，从清爽早餐到午晚餐和下午茶各有安排，下午时段更变身法式茶室，以“A Journey Through Our Signature Delights”为主题，把全球招牌甜点做成迷你entremets，配上热饮，也可以加选香槟。鸡尾酒单则以3款灵感来自Louis Vuitton香水的“Perfume Cocktails”为核心，还有香港奶茶和红豆冰等本地经典。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-vibes-grey.svg&q=75" alt="Image 46: ads-default-brand-logo"></div><p align="center"><em>Image 46: ads-default-brand-logo</em></p>
-
-另一边的巧克力店带来Maxime Frédéric的节庆创作，佳节系列主角是穿上滑雪装的品牌标志Vivienne Ski，还有3款Spinning Blossom巧克力圣诞球和三棵Chocolate Christmas Trees，经典法国国王饼Galette des Rois也在香港首次登场。
-
-Visionary Journeys Hong Kong是继曼谷、首尔和上海The Louis之后的新一站，也标志着Louis Vuitton进驻香港超过40年。品牌1979年在半岛酒店开设首店，2023年Pharrell Williams男装2024早秋系列更在星光大道、维港与K11 MUSEA之间上演。
-
-展览每天10am至10pm开放；咖啡厅与巧克力店都可透过Louis Vuitton官网及app预约，想去的朋友记得先订位。
-
-25/11/2026 09:02
-
-+5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_louis-vuitton-4.jpg%3Fitok%3D2H1Xy4Ti&q=75" alt="Image 47: Louis Vuitton打造圣诞巧克力森林！滑雪版Vivienne、会转的圣诞球太犯规"></div><p align="center"><em>Image 47: Louis Vuitton打造圣诞巧克力森林！滑雪版Vivienne、会转的圣诞球太犯规</em></p>
-
-25/09/2026 15:54
-
-+15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ls_louis-vuitton-1.jpg%3Fitok%3D_z610gTM&q=75" alt="Image 48: Louis Vuitton F1奖杯箱首次公开亮相 9月25日起滨海湾金沙限时展出"></div><p align="center"><em>Image 48: Louis Vuitton F1奖杯箱首次公开亮相 9月25日起滨海湾金沙限时展出</em></p>
-
-* Food
-
-17/09/2026 11:49
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F17%2F20260917_ls_louis-vuitton-3.jpg%3Fitok%3Dc3N2JBGs&q=75" alt="Image 49: 世界最佳甜点师Maxime Frédéric操刀！Louis Vuitton把硬箱做成巧克力了，滨海湾金沙开卖！"></div><p align="center"><em>Image 49: 世界最佳甜点师Maxime Frédéric操刀！Louis Vuitton把硬箱做成巧克力了，滨海湾金沙开卖！</em></p>
-
-* Beauty & Fashion
-
-28/08/2026 07:50
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2F20260828_ent_yayoi-kusama-louis-vuitton-1.jpg%3Fitok%3DRiW8s2sJ&q=75" alt="Image 50: 草间弥生离世，Louis Vuitton董事长亲悼：与她的合作是所有人的莫大荣幸"></div><p align="center"><em>Image 50: 草间弥生离世，Louis Vuitton董事长亲悼：与她的合作是所有人的莫大荣幸</em></p>
-
-每周接收最夯娱乐生活内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-1m 32s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797520220-image.jpg%3Fitok%3DwUeAJ-I4&q=75" alt="Image 54: 20261217_ent_bts-review_vod_01"></div><p align="center"><em>Image 54: 20261217_ent_bts-review_vod_01</em></p>
-
-50s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797519315-image.jpg%3Fitok%3DdObNUr93&q=75" alt="Image 55: 20261217_ent_BTS-concert"></div><p align="center"><em>Image 55: 20261217_ent_BTS-concert</em></p>
-
-1m 27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="Image 56: 20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>Image 56: 20261216_why-so-serious-podcast_ep219</em></p>
-
-1m 25s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="Image 57: 20261217_ls_Britishhainan_vod01"></div><p align="center"><em>Image 57: 20261217_ls_Britishhainan_vod01</em></p>
-
-更多内容
-
-伊朗警告美若再发动战争 将引发美欧经济危机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjIyYzkyYzEyNjcwYzI2Mzg2MTA3YmYxNjg3NDNlN2IwYjZjODdjZTBiZDY5MzZkYjBjZWIyZWYyMmI2YjMwYTQiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 58: 伊朗警告美若再发动战争 将引发美欧经济危机"></div><p align="center"><em>Image 58: 伊朗警告美若再发动战争 将引发美欧经济危机</em></p>
-
-安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjExNWYzNjM5MmMwNDI1MTA2MDdhZWIyNGJjZDhjYmJhMzVjMmY2MzNlNjZiZGU1YWU5NjM2OThkNjk1NGQ0N2QiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 59: 安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓"></div><p align="center"><em>Image 59: 安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓</em></p>
-
-涉经马国走私毒品十人在我国被捕 起获毒品市值逾2722万元
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjRlNGE4ZDc4NGMzZmU3NGI3NDQwZThkMGUzMTczZmI1YmIxZGE0MGJhYmZjMGI0YjNhOWMyYmJiYjVjYmE3NmEiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 60: 涉经马国走私毒品十人在我国被捕 起获毒品市值逾2722万元"></div><p align="center"><em>Image 60: 涉经马国走私毒品十人在我国被捕 起获毒品市值逾2722万元</em></p>
-
-疑心女佣女友被男雇主看上 醋男发性爱视频试探对方被判监
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjBkNGJhNWIwMjczNjkwM2Q1NjQ1MjZiNDFkNjM1OTk1ZDUwY2EzZjIzZmY3ZWEwODg3MzFmMTNkYTQ1OTIxMDQiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 61: 疑心女佣女友被男雇主看上 醋男发性爱视频试探对方被判监"></div><p align="center"><em>Image 61: 疑心女佣女友被男雇主看上 醋男发性爱视频试探对方被判监</em></p>
-
-17/12/2026 10:39
-
-16/12/2026 19:29
-
-15/12/2026 14:56
-
-* 星闻
-
-15/12/2026 21:53
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_lucastse_01.jpg%3Fitok%3DLAmHWmOD&q=75" alt="Image 72: 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！ title="></div><p align="center"><em>Image 72: 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！ title=</em></p>
-
-* 日韩区
-
-16/12/2026 21:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_masaki-ryu_01.jpg%3Fitok%3DoxMedNpL&q=75" alt="Image 73: 日本女星7个月大女儿猝逝！警方展开调查 title="></div><p align="center"><em>Image 73: 日本女星7个月大女儿猝逝！警方展开调查 title=</em></p>
-
-09/12/2026 00:10
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75" alt="Image 74: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title="></div><p align="center"><em>Image 74: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=</em></p>
-
-* 影视
-
-13/12/2026 20:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261214_ent_gavinteo_sisters_dona_bakehouse.jpg%3Fitok%3DWcAzRmoe&q=75" alt="Image 75: 双胞胎妹妹在新山颇有名气，赵崇喆不担心烂桃花上门 title="></div><p align="center"><em>Image 75: 双胞胎妹妹在新山颇有名气，赵崇喆不担心烂桃花上门 title=</em></p>
-
-* 食尚
-
-07/12/2026 08:02
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_food_sambal-sotong-with-dried-shrimp-recipe.jpeg%3Fitok%3DO5Mlh3lA&q=75" alt="Image 76: 食谱：参巴虾米苏东 title="></div><p align="center"><em>Image 76: 食谱：参巴虾米苏东 title=</em></p>
-
-05/12/2026 03:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_kevincheng_01.png%3Fitok%3DkrYsFbHO&q=75" alt="Image 77: 屡遭追问爱子被淋奶油一事，郑嘉颖当场黑脸拒绝回应！ title="></div><p align="center"><em>Image 77: 屡遭追问爱子被淋奶油一事，郑嘉颖当场黑脸拒绝回应！ title=</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 78: Brand logo for 8world"></div><p align="center"><em>Image 78: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fvibes_app.png%3Fitok%3DrxgVNRiG&q=75" alt="Image 82: Screenshots of 8world app interface"></div><p align="center"><em>Image 82: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797554157032&response_time=133&recs=8world-3371871%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3372666%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3364991%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3368761%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363011%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3361171%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 85"></div><p align="center"><em>Image 85</em></p>
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=0d144710-72da-4b90-87e3-dfac371396d5&iiqpciddate=1797554157082&tsrnd=138_1797554157082&vrref=&jsver=5.082" alt="Image 86"></div><p align="center"><em>Image 86</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="Image 51: 订阅电邮简报"></div><p align="center"><em>Image 51: 订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="Image 52: 下载《8视界》应用程序"></div><p align="center"><em>Image 52: 下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="Image 53: 加入Telegram群组"></div><p align="center"><em>Image 53: 加入Telegram群组</em></p>
-
-
----
-### “Avengers: Doomsday”负评狂洗　导演Joe Russo喊话粉丝：看过再评价
-
-*2026-12-18 07:45*
-
-Edition:
-
-vibes
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white_0.png%3Fitok%3DD2kAX3BU&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716953766.png%3Fitok%3D35TUEQBR&q=75" alt="Image 5: 8worldentlife Instagram"></div><p align="center"><em>Image 5: 8worldentlife Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716958030.png%3Fitok%3D1mlV5okI&q=75" alt="Image 6: 8worldentlife TikTok"></div><p align="center"><em>Image 6: 8worldentlife TikTok</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716955593.png%3Fitok%3DVtwqlL29&q=75" alt="Image 7: 8worldentlife Telegram"></div><p align="center"><em>Image 7: 8worldentlife Telegram</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 20: Weather Icon"></div><p align="center"><em>Image 20: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 21: Weather Icon"></div><p align="center"><em>Image 21: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 22: Search logo"></div><p align="center"><em>Image 22: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 23: 8world News Logo"></div><p align="center"><em>Image 23: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 24: 8world Entlife Logo"></div><p align="center"><em>Image 24: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 25: 8world SoYoung Logo"></div><p align="center"><em>Image 25: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-1:30 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 26: 词典"></div><p align="center"><em>Image 26: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* E-News
-
-17/12/2026 16:23
-
-17/12/2026 15:47
-
-17/12/2026 17:05
-
-* 发布: 18 Dec 2026 07:49 * 更新: 15分钟前
-
-Set vibes by 8world as your preferred source on Google
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fblack_add_icn.svg&q=75" alt="Image 30: Set preferred source on google"></div><p align="center"><em>Image 30: Set preferred source on google</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_avengers-doomsday-1.jpg%3Fitok%3DR0gDMEEs&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
-
-（图：互联网）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-2 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-In Brief 摘要
-
-‘Avengers: Doomsday’ hit by a wave of backlash; director Joe Russo tells fans: Watch it before judging
-
-* Responding to the backlash against Avengers: Doomsday at a screening event in London, Joe Russo said the film was never meant to be a “safe bet” and urged audiences to watch it for themselves before passing judgment, so as to avoid spoilers. * Citing the controversy that surrounded Avengers: Infinity War at the time, Joe Russo said the works people truly remember are often the ones that spark discussion, and added that this return is also for the fans. * Joe Russo revealed that Avengers: Secret Wars is expected to begin filming in about three weeks. He said the core question explored in Avengers: Doomsday is how far people are willing to go in sacrificing themselves for those they love.
-
-* Joe Russo在伦敦放映活动回应“Avengers: Doomsday”负评，称作品本来就不是“安全牌”，并呼吁观众先亲自看完再判断，避免剧透。 * Joe Russo以“Avengers: Infinity War”当年争议为例，指真正让人记住的作品往往会引发讨论，这次回归也是拍给粉丝看的。 * Joe Russo透露“Avengers: Secret Wars”预计3周后开拍；“Avengers: Doomsday”核心探讨的是，人愿意为所爱之人牺牲到什么程度。
-
-Generated by AI
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fai-icon-summary.svg&q=75" alt="Image 33: AI-generated summary icon"></div><p align="center"><em>Image 33: AI-generated summary icon</em></p>
-
-Read More
-
-（综合讯）漫威年度巨作“Avengers: Doomsday”上映后评价两极，负评一波一波洗上来，导演Joe Russo在伦敦放映活动上终于开口回应。他没有说负评不成立，只说了一件事：这部电影本来就不是“安全牌”。他喊话粉丝把手机收起来、不要爆雷，你们可以生气、可以争论，但请亲自做出自己的判断，因为这部电影本来就是拍给你们这些粉丝看的。
-
-Joe Russo在活动致词时说，与弟弟两人回归，不是为了拍一部安全牌的电影，观众也不会想看“安全牌”，因为那样的作品不会让人记得好几天、几周甚至好几年。他也提到，2018年“Avengers: Infinity War”上映时，曾有人认为他们“毁了Avengers”；但一年后“Avengers: Endgame”上映，观众仍热烈支持，并迎来故事的戏剧性结局。所以他直喊：“生气吧、争论吧、投入其中”，电影就是为了粉丝而拍。负评先来，判断后到，这种顺序，罗素显然不陌生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-vibes-grey.svg&q=75" alt="Image 34: ads-default-brand-logo"></div><p align="center"><em>Image 34: ads-default-brand-logo</em></p>
-
-Joe Russo也透露“Avengers: Secret Wars”预计3周后开拍，并称“Avengers: Doomsday”探讨的是“你愿意为所爱的人牺牲到什么程度？”这个问题。换句话说，电影要讲的从来不是安全的东西，而是一个难回答的问题。
-
-* Movies & Shows
-
-16/12/2026 13:05
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_therussobrothers.jpg%3Fitok%3Dvsrn210n&q=75" alt="Image 35: “Avengers: Doomsday”重磅登场，导演Russo兄弟公开亲笔信呼吁“别剧透”！"></div><p align="center"><em>Image 35: “Avengers: Doomsday”重磅登场，导演Russo兄弟公开亲笔信呼吁“别剧透”！</em></p>
-
-16/12/2026 10:39
-
-+9
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_avengers-doomsday_16.jpg%3Fitok%3DVFyqXnhY&q=75" alt="Image 36: “Avengers: Doomsday” 毁灭是为了新的开始"></div><p align="center"><em>Image 36: “Avengers: Doomsday” 毁灭是为了新的开始</em></p>
-
-13/12/2026 07:26
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_simu-liu-1.jpg%3Fitok%3DYaz_XbNp&q=75" alt="Image 37: 刘思慕宣传“Avengers: Doomsday”不忘发声 沉痛悼念华裔主厨梁杰财：每个人都该有平安回家的权利"></div><p align="center"><em>Image 37: 刘思慕宣传“Avengers: Doomsday”不忘发声 沉痛悼念华裔主厨梁杰财：每个人都该有平安回家的权利</em></p>
-
-13/11/2026 10:54
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ent_avengers-doomsday_01.jpg%3Fitok%3D3xT5DLIQ&q=75" alt="Image 38: “Avengers: Doomsday”4分钟彩蛋抢先看！“Avengers: Endgame”加码版登陆Disney+"></div><p align="center"><em>Image 38: “Avengers: Doomsday”4分钟彩蛋抢先看！“Avengers: Endgame”加码版登陆Disney+</em></p>
-
-每周接收最夯娱乐生活内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-1m 32s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797520220-image.jpg%3Fitok%3DwUeAJ-I4&q=75" alt="Image 42: 20261217_ent_bts-review_vod_01"></div><p align="center"><em>Image 42: 20261217_ent_bts-review_vod_01</em></p>
-
-50s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797519315-image.jpg%3Fitok%3DdObNUr93&q=75" alt="Image 43: 20261217_ent_BTS-concert"></div><p align="center"><em>Image 43: 20261217_ent_BTS-concert</em></p>
-
-1m 27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="Image 44: 20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>Image 44: 20261216_why-so-serious-podcast_ep219</em></p>
-
-1m 25s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="Image 45: 20261217_ls_Britishhainan_vod01"></div><p align="center"><em>Image 45: 20261217_ls_Britishhainan_vod01</em></p>
-
-更多内容
-
-伊朗警告美若再发动战争 将引发美欧经济危机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjIyYzkyYzEyNjcwYzI2Mzg2MTA3YmYxNjg3NDNlN2IwYjZjODdjZTBiZDY5MzZkYjBjZWIyZWYyMmI2YjMwYTQiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 46: 伊朗警告美若再发动战争 将引发美欧经济危机"></div><p align="center"><em>Image 46: 伊朗警告美若再发动战争 将引发美欧经济危机</em></p>
-
-印度八岁女童惨遭奸杀 两嫌犯落网另一人被警方击毙
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjVhNzhkNzYxNTcxZTdjNmM3MjkwNzQ2NWI0MzE0M2U2ZmJhZDg0ZWU3NjI4ZDZiNTNiOTMyNTNlZThlMzY5NDMiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 47: 印度八岁女童惨遭奸杀 两嫌犯落网另一人被警方击毙"></div><p align="center"><em>Image 47: 印度八岁女童惨遭奸杀 两嫌犯落网另一人被警方击毙</em></p>
-
-安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjExNWYzNjM5MmMwNDI1MTA2MDdhZWIyNGJjZDhjYmJhMzVjMmY2MzNlNjZiZGU1YWU5NjM2OThkNjk1NGQ0N2QiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 48: 安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓"></div><p align="center"><em>Image 48: 安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓</em></p>
-
-新加坡女建筑师西班牙遇害 尸检揭全身37处伤口
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjQ0ODNhOTAwNGU4NjFiNTU5NTlmYTkzODMyMjhkN2YwMTdlM2RlOWRlNmNmMGRiMTI3Yjk0MTg4ODliNzYwMzciLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 49: 新加坡女建筑师西班牙遇害 尸检揭全身37处伤口"></div><p align="center"><em>Image 49: 新加坡女建筑师西班牙遇害 尸检揭全身37处伤口</em></p>
-
-17/12/2026 10:39
-
-16/12/2026 19:29
-
-15/12/2026 14:56
-
-* 星闻
-
-15/12/2026 21:53
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_lucastse_01.jpg%3Fitok%3DLAmHWmOD&q=75" alt="Image 60: 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！ title="></div><p align="center"><em>Image 60: 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！ title=</em></p>
-
-* 日韩区
-
-16/12/2026 21:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_masaki-ryu_01.jpg%3Fitok%3DoxMedNpL&q=75" alt="Image 61: 日本女星7个月大女儿猝逝！警方展开调查 title="></div><p align="center"><em>Image 61: 日本女星7个月大女儿猝逝！警方展开调查 title=</em></p>
-
-09/12/2026 00:10
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75" alt="Image 62: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title="></div><p align="center"><em>Image 62: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=</em></p>
-
-* 影视
-
-13/12/2026 20:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261214_ent_gavinteo_sisters_dona_bakehouse.jpg%3Fitok%3DWcAzRmoe&q=75" alt="Image 63: 双胞胎妹妹在新山颇有名气，赵崇喆不担心烂桃花上门 title="></div><p align="center"><em>Image 63: 双胞胎妹妹在新山颇有名气，赵崇喆不担心烂桃花上门 title=</em></p>
-
-* 食尚
-
-07/12/2026 08:02
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_food_sambal-sotong-with-dried-shrimp-recipe.jpeg%3Fitok%3DO5Mlh3lA&q=75" alt="Image 64: 食谱：参巴虾米苏东 title="></div><p align="center"><em>Image 64: 食谱：参巴虾米苏东 title=</em></p>
-
-05/12/2026 03:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_kevincheng_01.png%3Fitok%3DkrYsFbHO&q=75" alt="Image 65: 屡遭追问爱子被淋奶油一事，郑嘉颖当场黑脸拒绝回应！ title="></div><p align="center"><em>Image 65: 屡遭追问爱子被淋奶油一事，郑嘉颖当场黑脸拒绝回应！ title=</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 66: Brand logo for 8world"></div><p align="center"><em>Image 66: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fvibes_app.png%3Fitok%3DrxgVNRiG&q=75" alt="Image 70: Screenshots of 8world app interface"></div><p align="center"><em>Image 70: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797554158765&response_time=158&recs=8world-3371871%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3372666%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3364991%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3368761%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363011%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3361171%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=fed47944-df5f-4f84-9894-b0e5ac2a2634&iiqpciddate=1797554157694&tsrnd=450_1797554157695&vrref=&jsver=5.082" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="Image 39: 订阅电邮简报"></div><p align="center"><em>Image 39: 订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="Image 40: 下载《8视界》应用程序"></div><p align="center"><em>Image 40: 下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="Image 41: 加入Telegram群组"></div><p align="center"><em>Image 41: 加入Telegram群组</em></p>
-
-
----
-### 曾遭剧组拖欠薪酬、被盗资料追债　TVB男团成员宋懿芳宣告离巢，网猜转行做金融
-
-*2026-12-18 07:30*
-
-Edition:
-
-vibes
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white_0.png%3Fitok%3DD2kAX3BU&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716953766.png%3Fitok%3D35TUEQBR&q=75" alt="Image 5: 8worldentlife Instagram"></div><p align="center"><em>Image 5: 8worldentlife Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716958030.png%3Fitok%3D1mlV5okI&q=75" alt="Image 6: 8worldentlife TikTok"></div><p align="center"><em>Image 6: 8worldentlife TikTok</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F05%2F8world_1716955593.png%3Fitok%3DVtwqlL29&q=75" alt="Image 7: 8worldentlife Telegram"></div><p align="center"><em>Image 7: 8worldentlife Telegram</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 20: Weather Icon"></div><p align="center"><em>Image 20: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 21: Weather Icon"></div><p align="center"><em>Image 21: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 22: Search logo"></div><p align="center"><em>Image 22: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 23: 8world News Logo"></div><p align="center"><em>Image 23: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 24: 8world Entlife Logo"></div><p align="center"><em>Image 24: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 25: 8world SoYoung Logo"></div><p align="center"><em>Image 25: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-2:46 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 26: 词典"></div><p align="center"><em>Image 26: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* E-News
-
-17/12/2026 16:23
-
-17/12/2026 15:47
-
-17/12/2026 17:05
-
-* 发布: 18 Dec 2026 07:32 * 更新: 28分钟前
-
-Set vibes by 8world as your preferred source on Google
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fblack_add_icn.svg&q=75" alt="Image 30: Set preferred source on google"></div><p align="center"><em>Image 30: Set preferred source on google</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ken-sung-1.jpg%3Fitok%3DVVt_Kc-O&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
-
-（图：互联网）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-3 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-In Brief 摘要
-
-After unpaid wages and debt chase over stolen data, TVB's Ken Sung quits; netizens speculate move into finance
-
-* SUPER TIGER member Ken Sung, 31, posted a lengthy message on Instagram announcing the end of his five-year stint at TVB, and thanked the artiste training class, the company and people including Kenneth Ma for their support. * Ken Sung also looked back on a number of memorable “firsts” and quoted a famous saying by Eric Tsang to encourage himself, saying he would stay true to his original aspirations and continue to play every role seriously. * He then shared photos of himself in a suit taken at “BlackRock”, leading to speculation that he may switch to the finance industry, though he has not formally disclosed his next move. * The report also noted that Ken Sung's career in recent years had been marked by setbacks, including unpaid wages from a production team and being falsely listed as a surety for a loan after his identity was misused, before he eventually went to the police to clear things up.
-
-* 31岁的SUPER TIGER成员宋懿芳在IG发长文，宣布结束5年TVB生涯，感谢艺员训练班、公司及马浚伟等人的提携。 * 宋懿芳回顾多个难忘“第一次”，并引用曾志伟名言自勉，表示未来仍会保持初心，认真演好每个角色。 * 宋懿芳随后晒出于“贝莱德”拍摄的西装照，外界因此猜测他或转行金融界，不过本人未正式说明新动向。 * 报道也提到宋懿芳近年发展多波折，曾遇剧组欠薪，以及被冒名列为借贷担保人，最终报警澄清。
-
-Generated by AI
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fai-icon-summary.svg&q=75" alt="Image 33: AI-generated summary icon"></div><p align="center"><em>Image 33: AI-generated summary icon</em></p>
-
-Read More
-
-（综合讯）“3年学徒，2年效力，我从TVB毕业了！”
-
-31岁的TVB限定男团SUPER TIGER成员宋懿芳，近日突然在IG撰写长文，无预警宣布正式离巢。他感恩当年能从数千人之中脱颖而出、获选入读艺员训练班踏足影视界，回顾过去5年的无线生涯，坦言难忘多个“第一次”，包括首次拍摄直播节目抽中奖却赶不及领奖、远赴横店剃光头拍古装剧，以及首次组成男团在台上载歌载舞为慈善出力。他也逐一感谢每位提携及帮助过他的人，特别点名谢谢马浚伟将一无所知的他教导成为新人，并感激公司、各位导演监制及经理人的机会，最后更引用奖门人曾志伟的名言“做戏之前先要学好做人”作结，承诺未来依然会怀抱初心演好每个角色。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-vibes-grey.svg&q=75" alt="Image 34: ads-default-brand-logo"></div><p align="center"><em>Image 34: ads-default-brand-logo</em></p>
-
-不过就在宣布离巢TVB后，宋懿芳随即在IG限时动态上传了一张于知名资产管理公司“贝莱德”拍摄的照片。照片中的他换上一套笔挺黑色西装配搭白恤衫，双手插袋对镜微笑，造型专业感十足。照片一出马上引起网民热议，纷纷猜测他似乎已决定脱离娱乐圈、正式转行投身金融界发展，并涌入留言祝福他前程似锦。一个刚说会继续演好每个角色的人，转头就穿西装站在资产管理公司里，也难怪大家会猜。
-
-宋懿芳入行5年来星途并不平坦，可谓风波不断。他2025年底北上出演中国短剧《妹妹别哭向阳而生》时，与同剧艺人一同惨遭剧组拖欠薪酬，当时他承认因未收到演出费而一度面临资金周转困难，但幸好最终成功追回欠款。
-
-2023年他更在IG晒出多张对话截图，自爆无端收到神秘追数讯息，对方竟指他是“TVB配音组陈欣”的借贷担保人，追债人直呼宋懿芳的名字，并称陈欣留下了他的电话。宋懿芳当时霸气澄清根本不认识陈欣兼已报警处理，更怒轰对方：“不会莫名其妙给你钱，希望你不要再骚扰我……与其叫我不要后悔，不如用多点心机去找回欠你钱的陈欣，叫她还钱还好。”其后他上网翻查资料更惊揭陈欣原来是惯犯，“之前都已经试过一次盗用他人的资料，自己借完钱就玩消失”，并呼吁陈欣尽快现身面对，强调自己从未签署任何担保文件。
-
-13/12/2026 09:26
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_linda-chung-1.jpg%3Fitok%3D9mRHGOcI&q=75" alt="Image 36: 钟嘉欣回应“TVB欠她一个视后” 淡然说：不需要一个奖项来告诉自己什么"></div><p align="center"><em>Image 36: 钟嘉欣回应“TVB欠她一个视后” 淡然说：不需要一个奖项来告诉自己什么</em></p>
-
-24/11/2026 14:51
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ent_celinema.jpg%3Fitok%3DnGP9_DIg&q=75" alt="Image 37: 不主动争取机会几乎零工作！TVB女星马蹄露自嘲：所以我才这么失败"></div><p align="center"><em>Image 37: 不主动争取机会几乎零工作！TVB女星马蹄露自嘲：所以我才这么失败</em></p>
-
-20/11/2026 14:49
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F20%2F20261120_ent_liza-wang.jpg%3Fitok%3DkFhQM-y0&q=75" alt="Image 38: 汪明荃穿“草莓装”走TVB台庆红毯！网赞：只有她能驾驭"></div><p align="center"><em>Image 38: 汪明荃穿“草莓装”走TVB台庆红毯！网赞：只有她能驾驭</em></p>
-
-每周接收最夯娱乐生活内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-1m 32s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797520220-image.jpg%3Fitok%3DwUeAJ-I4&q=75" alt="Image 42: 20261217_ent_bts-review_vod_01"></div><p align="center"><em>Image 42: 20261217_ent_bts-review_vod_01</em></p>
-
-50s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797519315-image.jpg%3Fitok%3DdObNUr93&q=75" alt="Image 43: 20261217_ent_BTS-concert"></div><p align="center"><em>Image 43: 20261217_ent_BTS-concert</em></p>
-
-1m 27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="Image 44: 20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>Image 44: 20261216_why-so-serious-podcast_ep219</em></p>
-
-1m 25s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="Image 45: 20261217_ls_Britishhainan_vod01"></div><p align="center"><em>Image 45: 20261217_ls_Britishhainan_vod01</em></p>
-
-更多内容
-
-伊朗警告美若再发动战争 将引发美欧经济危机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjIyYzkyYzEyNjcwYzI2Mzg2MTA3YmYxNjg3NDNlN2IwYjZjODdjZTBiZDY5MzZkYjBjZWIyZWYyMmI2YjMwYTQiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 46: 伊朗警告美若再发动战争 将引发美欧经济危机"></div><p align="center"><em>Image 46: 伊朗警告美若再发动战争 将引发美欧经济危机</em></p>
-
-泰王太后火葬典礼明天举行 15国代表包括颜金勇赴曼谷哀悼
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6Ijc5OTA2YzdjOTM4NWJmN2YwNDVmYzhiZDhkOTkyNzRmYzk0ZDU5YWJhMTRjZTIyNGZiNGNlM2EwMmZmNzEyYWIiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 47: 泰王太后火葬典礼明天举行 15国代表包括颜金勇赴曼谷哀悼"></div><p align="center"><em>Image 47: 泰王太后火葬典礼明天举行 15国代表包括颜金勇赴曼谷哀悼</em></p>
-
-安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjExNWYzNjM5MmMwNDI1MTA2MDdhZWIyNGJjZDhjYmJhMzVjMmY2MzNlNjZiZGU1YWU5NjM2OThkNjk1NGQ0N2QiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 48: 安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓"></div><p align="center"><em>Image 48: 安华：虽在三州选举失利 有信心公正党全国大选重振旗鼓</em></p>
-
-印度八岁女童惨遭奸杀 两嫌犯落网另一人被警方击毙
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.outbrainimg.com%2Ftransform%2Fv3%2FeyJpdSI6IjVhNzhkNzYxNTcxZTdjNmM3MjkwNzQ2NWI0MzE0M2U2ZmJhZDg0ZWU3NjI4ZDZiNTNiOTMyNTNlZThlMzY5NDMiLCJ3IjozOTAsImgiOjI0MCwiZCI6MS4wLCJjcyI6MCwiZiI6NH0.webp&q=75" alt="Image 49: 印度八岁女童惨遭奸杀 两嫌犯落网另一人被警方击毙"></div><p align="center"><em>Image 49: 印度八岁女童惨遭奸杀 两嫌犯落网另一人被警方击毙</em></p>
-
-17/12/2026 10:39
-
-16/12/2026 19:29
-
-15/12/2026 14:56
-
-* 星闻
-
-15/12/2026 21:53
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_lucastse_01.jpg%3Fitok%3DLAmHWmOD&q=75" alt="Image 60: 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！ title="></div><p align="center"><em>Image 60: 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！ title=</em></p>
-
-* 日韩区
-
-16/12/2026 21:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_masaki-ryu_01.jpg%3Fitok%3DoxMedNpL&q=75" alt="Image 61: 日本女星7个月大女儿猝逝！警方展开调查 title="></div><p align="center"><em>Image 61: 日本女星7个月大女儿猝逝！警方展开调查 title=</em></p>
-
-09/12/2026 00:10
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_china_girl_angel.jpg%3Fitok%3DyvBiDhCy&q=75" alt="Image 62: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title="></div><p align="center"><em>Image 62: 10岁“蓝妮妮”智力只有1岁，母亲停更社媒曝最大忧虑 title=</em></p>
-
-* 影视
-
-13/12/2026 20:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261214_ent_gavinteo_sisters_dona_bakehouse.jpg%3Fitok%3DWcAzRmoe&q=75" alt="Image 63: 双胞胎妹妹在新山颇有名气，赵崇喆不担心烂桃花上门 title="></div><p align="center"><em>Image 63: 双胞胎妹妹在新山颇有名气，赵崇喆不担心烂桃花上门 title=</em></p>
-
-* 食尚
-
-07/12/2026 08:02
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ls_food_sambal-sotong-with-dried-shrimp-recipe.jpeg%3Fitok%3DO5Mlh3lA&q=75" alt="Image 64: 食谱：参巴虾米苏东 title="></div><p align="center"><em>Image 64: 食谱：参巴虾米苏东 title=</em></p>
-
-05/12/2026 03:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_kevincheng_01.png%3Fitok%3DkrYsFbHO&q=75" alt="Image 65: 屡遭追问爱子被淋奶油一事，郑嘉颖当场黑脸拒绝回应！ title="></div><p align="center"><em>Image 65: 屡遭追问爱子被淋奶油一事，郑嘉颖当场黑脸拒绝回应！ title=</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 66: Brand logo for 8world"></div><p align="center"><em>Image 66: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fvibes_app.png%3Fitok%3DrxgVNRiG&q=75" alt="Image 70: Screenshots of 8world app interface"></div><p align="center"><em>Image 70: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797554158862&response_time=123&recs=8world-3371871%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3372666%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3364991%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3368761%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3363011%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201%2C8world-3361171%7Ccs_vibes_article_contextual_ranker_v1_1%7C%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=cbde5485-6e47-4d8d-995f-f708be1bfb49&iiqpciddate=1797554158771&tsrnd=771_1797554158771&vrref=&jsver=5.082" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="Image 39: 订阅电邮简报"></div><p align="center"><em>Image 39: 订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="Image 40: 下载《8视界》应用程序"></div><p align="center"><em>Image 40: 下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="Image 41: 加入Telegram群组"></div><p align="center"><em>Image 41: 加入Telegram群组</em></p>
-
-
----
-### Cindy Crawford爱子Presley Gerber最后画面曝光 外界怒批勒戒中心照护疏失
-
-*2026-12-18 07:17｜vibes by 8world*
-
-摘要：Hulu纪录片“Presley Gerber: Final Hours, Last Words”首度公开Presley Gerber生前最后自拍视频，记录他在加州圣莫尼卡一间戒瘾中途之家内孤立无援的处境。
-
-纪录片指出，Presley Gerber误以为自己入住正规勒戒中心，但Resolutions Living其实只是一般中途之家，现场也未见照护人员提供协助。
-
-前员工爆料，Presley Gerber入院时已明显受药物影响，按规定应立即送医排毒，却仍被收住，最终引发外界对机构照护疏失的质疑。
+Mark Zuckerberg与Dr. Priscilla Chan婚后已育有3个女儿：Maxima、August和Aurelia；两人从哈佛大学相识，2012年结婚。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_presley-gerber-cindy-crawford-1.jpg%3Fitok%3DyqbfHFdA&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_mark-zuckerberg-1.jpg%3Fitok%3DCzlsisc8&q=75" alt="（图：Mark Zuckerberg FB）"></div><p align="center"><em>（图：Mark Zuckerberg FB）</em></p>
 
-（综合讯）一段用手机自拍的最后影像，成了Presley Gerber留给外界最心碎的纪录。传奇超模Cindy Crawford与富商丈夫Rande Gerber的爱子 Presley Gerber ，生前最后几小时的画面近日在串流平台Hulu纪录片“Presley Gerber: Final Hours, Last Words”中首度曝光，揭露他离世前在加州圣莫尼卡一间戒瘾中途之家内的处境。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_mark-zuckerberg-2.jpg%3Fitok%3DETol64yC&q=75"></div>
 
-纪录片公开的这段画面，看了既心碎又愤怒。Presley Gerber当时迫切需要专业医疗协助，他以为自己已经住进能够帮助他戒除毒瘾的专业勒戒中心，但事实上，他所入住的Resolutions Living并非正规勒戒医疗机构，仅是一般戒瘾中途之家。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_mark-zuckerberg-3.jpg%3Fitok%3DGIau5bQg&q=75"></div>
 
-在Presley Gerber亲手拍下的最后视频中，他神情恍惚、明显处于高度药物影响之下，一步步走过中心内的各个房间，然而无论镜头转向哪个角落、哪一间房，现场却空无一人，完全没有任何照护人员在场看管或协助他度过危险期。他逐间走过一个又一个房间试图寻求协助，整栋建筑却不见半名工作人员踪影，最终在孤立无援下悲剧离世，引发外界对该机构照护疏失的强烈质疑。
+（综合讯）家有3个宝贝千金的Meta执行长Mark Zuckerberg，这回终于等来一个儿子。42岁的他与41岁的妻子Dr. Priscilla Chan 今天（18日）一早发文报喜，宣布迎来第4个孩子，也是他们的第1个宝贝儿子，取名Leo。Mark Zuckerberg在贴文简短写下：“Welcome baby Leo！”，并晒出与儿子的甜蜜合照，脸上的喜悦藏都藏不住。
 
-更令外界无法接受的是，纪录片也找来该机构的前员工现身说法，揭露当时令人发指的收容疏失。该名前员工坦言，Presley Gerber抵达Resolutions Living时就已经明显处于吸毒后的亢奋与迷茫状态，按规定机构根本不该收容，而应该第一时间将他转送医院进行专业排毒治疗，但现场人员却依然让他办理入住，随后更任由他独自一人待在房内自生自灭。
+从照片看，Mark Zuckerberg在医院低头温柔凝视怀里熟睡的Leo，嘴角露出超融化的微笑。另一张是他与刚生完的Dr. Priscilla Chan的合照，两人眼里满是幸福，Leo贴在妈妈胸前，一边闭眼皱眉，一边把小手举到脸旁，模样超抢戏。最后一张则是已经回到家的温馨日常，Dr. Priscilla Chan换上舒适的灰色圆领针织毛衣，对着镜头露出温柔微笑，怀里紧紧抱着趴睡在胸口的小Leo。
 
-纪录片深入探讨Presley Gerber生前如何努力与毒瘾搏斗，甚至在自己状况不稳时仍竭尽所能帮助其他同样受困的人；然而当他自己最迫切需要有人拉一把的关键时刻，整个照护体系却彻底辜负了他，让这位星二代在孤独与绝望中走完最后一程。
+就在7天前，Mark Zuckerberg才晒出甜蜜自拍，画面中穿着白T的Dr. Priscilla Chan单手扶着孕肚，笑盈盈地靠在老公身旁，Mark Zuckerberg则挂着含蓄微笑，甜喊：“怀孕的Priscilla最可爱了”。Dr. Priscilla Chan也在IG分享两人牵手漫步花园的照片，直呼：“今年的年终倒数特别令人兴奋！”如今两人顺利迎来Leo，可说是今年最棒的圣诞礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_presley_gerber_01.jpg%3Fitok%3D6HaVOdmH&q=75" alt="超模Cindy Crawford痛失长子近1个月后悲痛发声，女儿晒童年视频悼念亡兄！"></div><p align="center"><em>超模Cindy Crawford痛失长子近1个月后悲痛发声，女儿晒童年视频悼念亡兄！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F21%2F20260921_ent_presleygerber.jpg%3Fitok%3Donhiz6UO&q=75" alt="15岁踏入时尚圈，超模Cindy Crawford 27岁儿子逝世"></div><p align="center"><em>15岁踏入时尚圈，超模Cindy Crawford 27岁儿子逝世</em></p>
+事实上，Mark Zuckerberg与Dr. Priscilla Chan婚后育有3个可爱女儿，分别是10岁大姐Maxima、9岁二姐August，与3岁小妹Aurelia。两人从哈佛大学相识，爱情长跑10年，并于2012年5月在加州帕罗奥图自家后院举办惊喜户外婚礼，牵手走过无数里程碑。
 
 ---
 
@@ -6844,7 +3080,221 @@ Read More
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：Cindy Crawford、Presley Gerber
+標籤：Mark Zuckerberg、Dr. Priscilla Chan
+
+
+---
+### 新加坡最大AI机器人养生馆Natureland Plus进驻Paragon 高压氧舱、石墨烯胶囊、AI推拿一次体验
+
+*2026-12-18 08:48｜吴淑慧*
+
+摘要：Natureland在Paragon开设占地超过4600 ft²的旗舰店Natureland Plus，主打AI机器人养生概念，结合新科技疗程与品牌原有的人手按摩服务。
+
+店内焦点是NIA AI机器人理疗，通过3D扫描和AI穴位定位提供针对性护理，并与治疗师同步进行“Dual Care双效护理”，提升放松与护理效率。
+
+Natureland Plus也推出高压氧治疗、红光热石墨烯胶囊和生物能量足疗等项目；同时保留足底反射疗法、推拿、运动疗法和产前护理等传统人手疗程。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_1.jpg%3Fitok%3D2-kFcdM-&q=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_2.jpg%3Fitok%3D49crr7Kd&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_3.jpg%3Fitok%3DW7eaDF3E&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_4.jpg%3Fitok%3DlvswMj2q&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_5.jpg%3Fitok%3DlBPL5_g3&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_6.jpg%3Fitok%3DjeoKTYN9&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_7.jpg%3Fitok%3Dos6r8o5K&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_8.jpg%3Fitok%3Dp8j-nnRn&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_9.jpg%3Fitok%3DHsQ2rzUT&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_10.jpg%3Fitok%3Dhb-yZWz1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_11.jpg%3Fitok%3DsfwJCbn2&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_12.jpg%3Fitok%3D2oX1ZI3p&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_13.jpg%3Fitok%3D9GgmbRSS&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_14.jpg%3Fitok%3D5MDpYhrM&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_15.jpg%3Fitok%3Dt58NQjA-&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_16.jpg%3Fitok%3DNMmZ_4R9&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_17.jpg%3Fitok%3DP-wECHvi&q=75"></div>
+
+做SPA按摩也可以很“未来感”！Natureland在Paragon开设全新旗舰店Natureland Plus，占地超过4600 ft²，标榜为新加坡最大的AI机器人养生目的地，把AI机器人理疗、高压氧舱、红光热石墨烯胶囊等新科技，与品牌一向擅长的人手按摩结合在一起。
+
+Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的理解，转化成一套精选科技与个人化疗程。旗舰店最吸睛的是NIA AI机器人理疗，全名Nature Intelligence Assistant，利用3D扫描建立身体数码模型，再以AI穴位和身体模型定位，引导针对性疗程。机器人有多模块附件，可做射频、拔罐刮痧和指压按摩。NIA学习过中医专家标注的超过30万个穴位，以及20年以上经验推拿师傅分享的200多种手法，用来支撑AI指压推拿的精准度和舒适度。
+
+不过Natureland Plus强调，科技不是要取代人手，而是和传统手法并行。招牌的Dual Care双效护理就是机器人与人手同时上阵：NIA负责一个部位，治疗师同时处理颈肩或另一区域，让每一分钟都在放松。NIA Body Relief组合由NIA做腹部或背部、或AI指压推拿，治疗师同步做30分钟颈肩护理，促销价从$60+起；NIA AI Body Sculpting则把机器人精准护理和手持射频结合，同时针对腰、手臂和大腿等部位，从$68+起。
+
+除了机器人，店内还有几项独立科技体验。高压氧治疗（HBOT）让顾客在加压环境中呼吸氧气，增加身体组织的氧气供应，常用于运动恢复和保健；硬壳舱可容纳两人，配独立氧气面罩、舒适座椅和温度控制，50分钟疗程首位$90+、第二位$60+，仅限首次体验。红光热石墨烯胶囊则把六项功能集于一身：石墨烯红外线加热、红光疗法、全身振动、零重力姿势、负离子空气技术和五行音乐，30分钟$45+，还可加$10做15分钟智能眼部护理。生物能量足疗则通过脚底温热帮助放松，Dual Care组合把30分钟足疗和30分钟头肩按摩同时进行，$55+。
+
+当然，传统人手疗程依然是核心，足底反射疗法、身体放松疗法、推拿、运动疗法和产前护理都继续提供，治疗师会根据个人舒适度和紧绷部位调整手法。
+
+地点：Paragon，290 Orchard Road #04-47/48/48A，Singapore 238859
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Natureland Plus、Paragon
+
+
+---
+### 新加坡最大街头文化盛事Wicked Culture 2027 1月15至17日滨海湾登场
+
+*2026-12-18 08:25｜吴淑慧*
+
+摘要：Culture Cartel与The Wicked Wallop将于2027年1月15日至17日，在滨海湾金沙会议中心及Bayfront Event Space合办Wicked Culture 2027；活动面积达34000㎡，设逾200个室内摊位和近20000㎡户外体验区，预计吸引超过3万名访客。
+
+户外主打汽车与摩托文化，涵盖Show & Shine、Loud & Proud、FMX Australia特技秀、FPV迷你赛车场等，并有MOONEYES、BMW Motorrad、Triumph Motorcycles等品牌亮相，幸运抽奖可赢取Triumph摩托车。
+
+音乐、舞蹈与艺术阵容丰富：Yung Raja担任音乐总监，联手ALYPH、Hanumankind等演出；Brotherhood成员主持舞蹈活动；GucciGhost、JURA和Sheng Sheng也将带来展览与现场创作，另有逾300名纹身师参与比赛。
+
+现场还集合艺术玩具、街头时尚与餐饮品牌；门票一日票$30、三日票$75，可通行室内外区域，部分工作坊需另购票。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_wicked-culture-2027-1.jpg%3Fitok%3DIV0dRszO&q=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
+
+街头文化迷注意啦！Culture Cartel和The Wicked Wallop首次联手，将于2027年1月15日至17日，在滨海湾金沙会议中心及Bayfront Event Space举办Wicked Culture 2027，这也是历来规模最大的一届。整个活动横跨34000㎡，室内超过200个摊位，户外近20000㎡的动作体验区，预计吸引超过3万名访客，把音乐、舞蹈、艺术、纹身、时尚、汽车和收藏品全部汇集在一起。
+
+户外由The Wicked Wallop坐镇，超过150辆摩托车和汽车将在Show & Shine争夺奖项，来自澳大利亚、中国、印度尼西亚、马来西亚和泰国的改装车同场较劲，还有摩托车音响比赛Loud & Proud。FMX Australia的骑手每天两场表演空中飞跃和后空翻，小朋友也可以参加push bike比赛。日本横滨的MOONEYES、BMW Motorrad、Triumph Motorcycles和Wearnes Harley-Davidson都会亮相，幸运抽奖还有机会把一辆Triumph摩托车骑回家。想体验速度感的话，东南亚首个FPV迷你赛车场Mini Me Racing让你坐进全尺寸模拟器，用第一视角操控迷你车跑赛道。
+
+音乐和舞蹈方面，本地嘻哈歌手Yung Raja首次担任音乐总监，在Soundstage带来“Yung Raja & Friends”，阵容包括ALYPH、韩国嘻哈圈冒起的Double Down、印度嘻哈红人Hanumankind、KOALA、omarKENOBI、Shazza、SHIGGA SHAY和YHB Sleepsalot，为活动首尾两晚压轴。户外还有10岁韩日混血DJ Unikorn（Mini Aoki），7岁就开始打碟，带来bass house、drum and bass和trap。1月16日晚间澳大利亚音乐团体SYBER接管舞台，从8pm一直玩到1am。舞蹈方面，世界嘻哈舞蹈锦标赛两届金牌得主Brotherhood的Adrian Vendiola和Alo Galedo将主持工作坊和见面会，新加坡首个LED篮球场则有K-pop Random Dance Play、1对1嘻哈和Open Styles对决。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_1_1.jpg%3Fitok%3DrZ_tKGdG&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_2.jpg%3Fitok%3DMw6Pksx3&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_1.jpg%3Fitok%3DCBsrCisQ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_2_1.jpg%3Fitok%3Dmk56LTOE&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_3.jpg%3Fitok%3D4YbmWDoy&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_4.jpg%3Fitok%3DnPuiqYo7&q=75"></div>
+
+艺术与纹身部分，GucciGhost（Trevor Andrew）带来新加坡首展“Can't Kill a Ghost”，用沉浸式LED屏幕和档案作品重现他当年在布鲁克林的创作空间。在京都二年坂练就手艺、画过超过3万张脸的JURA会现场画 caricature，约10分钟就能完成。12岁上海摄影师Sheng Sheng带来首个新加坡展览“The World Through Her Eyes”，她4岁拿起胶片相机，已拍近1000卷底片，社交平台粉丝超过460万，3天都会在现场拍宝丽来。纹身比赛则有超过300名纹身师参与，涵盖写实、水彩等风格。
+
+收藏品和时尚同样精彩。韩国艺术玩具先驱Coolrain带来MONSTERZ CREW等作品，印尼设计师玩具协会IDS集合10位独立艺术家，马来西亚的LAOWANG1102带来Sneakerhead系列，印尼SKILLO把摩托车文化和街头服饰融合成树脂骷髅头盔角色。时尚方面，Skechers首次把run club带进活动，每天100个名额，有DJ带跑、冰饮和按摩；韩国24HOUR PARTY PEOPLE、马来西亚Anything JB和TNTCO、本地ARKIVE、Aston Abode、ICHA、Inglorious Union、MOONANDBEAM、RVNTARCHIVE，以及日本Mizuno Sportstyle、MR. BROTHERS CUT CLUB和SIGNPOST都会参与。Buffalo Trace也携手Pharaoh's Horses推出联名服饰。
+
+吃的喝的也不少，A Bar Called Bar、Taufik Batisah创办的CHIX HOT CHICK'N、DirtyPasta、Handlebar、ODEM精品马格利酒、京都咖啡Kurasu Singapore、Yung Raja的MAHA CO及RÖSTii和The Smok Hous都会在场。
+
+Wicked Culture 2027一日票$30，三日票$75，一张票可通行室内外区域，部分工作坊需另购票。开放时间为1月15日12pm至10pm、16日11am至1am、17日11am至10pm。这个1月，约上朋友去滨海湾感受街头文化的火力吧。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Wicked Culture 2027
+
+
+---
+### Louis Vuitton香港K11 MUSEA旗舰店开幕 咖啡厅、巧克力店同步登场
+
+*2026-12-18 08:01｜吴淑慧*
+
+摘要：Louis Vuitton Visionary Journeys Hong Kong进驻尖沙咀K11 MUSEA，设有11个展厅，串联品牌170多年历史，并推出香港限定胶囊系列。
+
+全新香港旗舰店同步开设Le Café Louis Vuitton和Le Chocolat Maxime Frédéric at Louis Vuitton，结合维港景观，主打法式甜点、香水灵感鸡尾酒及节庆巧克力。
+
+这次项目是继曼谷、首尔和上海The Louis后的新一站，也见证Louis Vuitton在香港发展逾40年；展览每天10am至10pm开放，咖啡厅与巧克力店需经官网或app预约。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-1.jpeg%3Fitok%3D-Oif362J&q=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_1.jpg%3Fitok%3DqYpafRER&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_2.jpg%3Fitok%3DHk8jxFdA&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_3.jpg%3Fitok%3DCIJxs90_&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_4.jpg%3Fitok%3DnC0NrWle&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_5.jpg%3Fitok%3DcwI-43Vj&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_6.jpg%3Fitok%3DaUr57eot&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_7.jpg%3Fitok%3DptDMsrmJ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_8.jpg%3Fitok%3De8ykS_4K&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_9.jpg%3Fitok%3DJ_Av9ds7&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_10.jpg%3Fitok%3Dx7XVjGvo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_11.jpg%3Fitok%3DvHbH0bHS&q=75"></div>
+
+时尚迷去香港又有新打卡点！Louis Vuitton Visionary Journeys Hong Kong正式进驻尖沙咀K11 MUSEA，除了11个展厅、横跨品牌170多年历史的展览，以及香港限定胶囊系列，还同步带来Le Café Louis Vuitton咖啡厅和Le Chocolat Maxime Frédéric at Louis Vuitton巧克力店，把品牌的时尚、艺术与旅行世界延伸到餐桌。
+
+两间店都坐落于全新香港旗舰店内，室内设计呼应这座亚热带城市的绿意与温暖。巧克力店直接连通咖啡厅的用餐空间，望出去就是维多利亚港的海景，光是用餐环境就已经很值得打卡。咖啡厅的菜单随时段变化，从清爽早餐到午晚餐和下午茶各有安排，下午时段更变身法式茶室，以“A Journey Through Our Signature Delights”为主题，把全球招牌甜点做成迷你entremets，配上热饮，也可以加选香槟。鸡尾酒单则以3款灵感来自Louis Vuitton香水的“Perfume Cocktails”为核心，还有香港奶茶和红豆冰等本地经典。
+
+另一边的巧克力店带来Maxime Frédéric的节庆创作，佳节系列主角是穿上滑雪装的品牌标志Vivienne Ski，还有3款Spinning Blossom巧克力圣诞球和三棵Chocolate Christmas Trees，经典法国国王饼Galette des Rois也在香港首次登场。
+
+Visionary Journeys Hong Kong是继曼谷、首尔和上海The Louis之后的新一站，也标志着Louis Vuitton进驻香港超过40年。品牌1979年在半岛酒店开设首店，2023年Pharrell Williams男装2024早秋系列更在星光大道、维港与K11 MUSEA之间上演。
+
+展览每天10am至10pm开放；咖啡厅与巧克力店都可透过Louis Vuitton官网及app预约，想去的朋友记得先订位。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_louis-vuitton-4.jpg%3Fitok%3D2H1Xy4Ti&q=75" alt="Louis Vuitton打造圣诞巧克力森林！滑雪版Vivienne、会转的圣诞球太犯规"></div><p align="center"><em>Louis Vuitton打造圣诞巧克力森林！滑雪版Vivienne、会转的圣诞球太犯规</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ls_louis-vuitton-1.jpg%3Fitok%3D_z610gTM&q=75" alt="Louis Vuitton F1奖杯箱首次公开亮相 9月25日起滨海湾金沙限时展出"></div><p align="center"><em>Louis Vuitton F1奖杯箱首次公开亮相 9月25日起滨海湾金沙限时展出</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F17%2F20260917_ls_louis-vuitton-3.jpg%3Fitok%3Dc3N2JBGs&q=75" alt="世界最佳甜点师Maxime Frédéric操刀！Louis Vuitton把硬箱做成巧克力了，滨海湾金沙开卖！"></div><p align="center"><em>世界最佳甜点师Maxime Frédéric操刀！Louis Vuitton把硬箱做成巧克力了，滨海湾金沙开卖！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2F20260828_ent_yayoi-kusama-louis-vuitton-1.jpg%3Fitok%3DRiW8s2sJ&q=75" alt="草间弥生离世，Louis Vuitton董事长亲悼：与她的合作是所有人的莫大荣幸"></div><p align="center"><em>草间弥生离世，Louis Vuitton董事长亲悼：与她的合作是所有人的莫大荣幸</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Louis Vuitton、Hong Kong、香港
 
 
 ---
@@ -7301,6 +3751,104 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：食谱大全、食谱、甜品、糖水
+
+
+---
+### British Hainan落脚中峇鲁重新出发！70岁老板潘得立不言休：人生只有一次
+
+*2026-12-17 14:14｜陈诗雨*
+
+怀旧主题餐厅British Hainan回来了！这家主打英式风味海南西餐与经典海南菜肴的餐厅，今年初因地主的重建计划关闭如切旗舰店，加冷分店也因租约问题于两个月后结业，令不少老顾客深感不舍。如今，British Hainan落脚中峇鲁，以全新的咖啡店概念British Hainan Heritage Kobi Diam重新出发，再次端上熟悉的海南古早味。新店接手原由BreadTalk开设的日日茶室店面，延续怀旧咖啡店风格，室内用餐空间不设冷气，还有设有遮阳棚的户外餐区。老板潘得立（70岁）在新店接待vibes时介绍，咖啡店的海南话法音正是“Kobi Diam”，新店因此得名。新店沿用原本厚厚一本、选择丰富的餐厅菜单，过去的菜肴几乎都能在这里吃到，价格维持不变，但不另收服务费和消费税。虽然转型为咖啡店，这里依然有服务员将菜肴端上桌，潘得立也一如既往地热情招呼上门的顾客，引来顾客对他说：“咖啡店不用这样服务。”在他看来，成功经营餐饮生意离不开3大要素——美食、服务和环境。因此，即便如今经营的是咖啡店，潘得立也不在服务上打折扣，希望继续让顾客有宾至如归的感觉。
+
+摘要：British Hainan在如切和加冷分店结业后，于中峇鲁以British Hainan Heritage Kobi Diam重新出发，改走怀旧咖啡店概念，继续主打海南古早味。
+
+新店保留原有多数菜式和价格，不收服务费和消费税，也延续桌边服务；招牌包括英式炖牛尾、海南炸猪扒和药材羊肉汤。
+
+潘得立强调美食、服务和环境缺一不可，接下来将加入南洋咖啡茶水档与鱼圆面，并考虑增设酒吧柜台。
+
+潘得立也在物色地点再开餐厅，希望让古董收藏重新亮相，重现结合怀旧美食与交流氛围的“活博物馆”。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_british-hainan-kobi-diam-cover.jpg%3Fitok%3DUjYXPkuw&q=75" alt="（摄影：吴芷桦）"></div><p align="center"><em>（摄影：吴芷桦）</em></p>
+
+怀旧主题餐厅British Hainan回来了！
+
+这家主打英式风味海南西餐与经典海南菜肴的餐厅，今年初因地主的重建计划关闭如切旗舰店， 加冷分店也因租约问题于两个月后结业 ，令不少老顾客深感不舍。如今，British Hainan落脚中峇鲁，以全新的咖啡店概念British Hainan Heritage Kobi Diam重新出发，再次端上熟悉的海南古早味。
+
+新店接手原由BreadTalk开设的日日茶室店面，延续怀旧咖啡店风格，室内用餐空间不设冷气，还有设有遮阳棚的户外餐区。老板潘得立（70岁）在新店接待vibes时介绍，咖啡店的海南话法音正是“Kobi Diam”，新店因此得名。
+
+新店沿用原本厚厚一本、选择丰富的餐厅菜单，过去的菜肴几乎都能在这里吃到，价格维持不变，但不另收服务费和消费税。
+
+虽然转型为咖啡店，这里依然有服务员将菜肴端上桌，潘得立也一如既往地热情招呼上门的顾客，引来顾客对他说：“咖啡店不用这样服务。”
+
+在他看来，成功经营餐饮生意离不开3大要素——美食、服务和环境。因此，即便如今经营的是咖啡店，潘得立也不在服务上打折扣，希望继续让顾客有宾至如归的感觉。
+
+潘得立于2013年创立British Hainan，开店灵感源自父亲。父亲早年曾在本地英国家庭担任厨师，后来在雇主推荐下登上英国轮船掌勺。菜单上许多经典海南菜肴及英式海南西餐，承载着潘得立的童年滋味与回忆。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_british-hainan-oxtail-stew.jpg%3Fitok%3DrvfgS836&q=75" alt="（摄影：陈诗雨）"></div><p align="center"><em>（摄影：陈诗雨）</em></p>
+
+说到最让他引以为傲的招牌菜，非英式炖牛尾（$34.90）莫属，也是vibes尝过后大力推荐的一道菜！
+
+这道菜的食谱源自潘得立的父亲，牛尾经过15小时慢炖，肉质软嫩却不失口感，轻轻一拨便能脱骨，非常入味。
+
+潘得立的父亲当年在英国家庭掌厨时，因雇主患有糖尿病，便巧妙以番薯取代白砂糖为酱汁调味，搭配胡萝卜、马铃薯让浓郁的酱汁带有天然蔬菜甜味。搭配切成厚片、烘烤过的手工法棍面包，蘸着醇厚香浓的炖牛尾酱汁享用，让人一口接一口。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_british-hainan-hainanese-pork-cutlet.jpg%3Fitok%3DtNOVEH4L&q=75"></div>
+
+海南炸猪扒（$17.90）也是这里的招牌菜，金黄酥脆的外衣背后，也藏着一段有趣的饮食故事。
+
+当年英国人爱吃Jacob's苏打饼，但铁罐里的方形饼干只要缺了一角，就不会被端上餐桌。海南厨师灵机一动，将这些上不了台面的饼干敲碎，用来取代面包糠制作炸猪扒，成就了别具特色的海南式做法。炸猪扒外层香脆，而酸甜的番茄酱汁恰好平衡炸肉的咸香，也为整道菜解腻。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_british-hainan-herbal-mutton-soup.jpg%3Fitok%3D371RGzmq&q=75"></div>
+
+药材羊肉汤（$34/$54/$74）则是一道传统海南菜肴，采用32种食材熬制，制作工序繁琐，药材汤和羊肉须分开烹煮，最后才合二为一。
+
+潘得立介绍，早年生活艰苦，人们甚至买不起棉被，海南人便会烹煮药材羊肉汤暖身进补。
+
+羊肉汤浓郁醇厚，散发阵阵药材香气，却不带苦涩味，喝起来十分顺口。锅中的腐竹、黑木耳、枸杞等食材充分吸收汤头的精华，羊肉软嫩而不松散，也没有恼人的羊膻味，可见处理得相当用心。
+
+British Hainan坚持多道菜肴从原材料着手、手工自制。比如海南咖喱饭，从晒咖喱叶、研磨香料到自制香料酱（rempah），每一道工序都不马虎。咖喱酱汁香气馥郁，入口先尝到香甜滋味，随后辣劲在口腔蔓延，风味富有层次。
+
+既然转型经营咖啡店，潘得立也希望打造一个完整的海南咖啡店概念。除了自家的海南美食，他还引进合作伙伴开设南洋咖啡茶水档口，售卖咖椰吐司等传统早餐，以及永华手工鱼圆面，预计于本月底开业。
+
+届时，咖啡店的餐饮选择将更加丰富，British Hainan也会适度调整及精简自家菜单。
+
+虽已届退休之龄，潘得立却依然充满创业干劲，丝毫没有放慢脚步的打算。他直言：“道理很简单，人生只有一次。既然有机会来到这个世界，就应该好好把握有限的人生。只要还有精力继续向前，就不要轻言放弃。”
+
+对于新店的未来，他还有不少新点子。接下来，他有意在咖啡店增设酒吧柜台，供应生啤酒，让顾客晚上吹着凉风，一边品尝传统美食，一边小酌，享受更惬意的餐饮体验。
+
+熟悉British Hainan的老顾客一定很好奇：昔日摆满餐厅的古董珍藏，如今都到哪里去了？
+
+潘得立笑说，由于咖啡店空间有限，目前只摆放了一些装饰品，大部分古董珍藏暂时存放在仓库里。
+
+不过，他正在物色合适的地点，计划再开一家餐厅，除了提供更舒适的用餐环境，也希望让这些珍藏重见天日，再现昔日宛如博物馆的餐厅风貌。
+
+对潘得立而言，古董不只是装饰品，更是串联不同世代、促进一家人交流的媒介。
+
+“老一辈能来怀旧、年轻一辈来开眼界，这些古董让一家老少在等菜上桌时有交流的话题，食物上桌继续以古早味促进感情，这就是我乐见再次重现的‘活博物馆’。”
+
+British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160071 电话：9633 8122 营业时间：11 am –2.30 pm、5.30pm – 9.30pm（星期一休息）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F30%2F0260730_ls_food_british-hainan-moving-out-in-october_01.jpeg%3Fitok%3D4s4_PG57&q=75" alt="复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点"></div><p align="center"><em>复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：British Hainan、英式海南菜
 
 
 ---

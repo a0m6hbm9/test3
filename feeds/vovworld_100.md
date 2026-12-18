@@ -476,7 +476,7 @@ Thứ năm, 10/12/2026, 14:38
 
 以“和平·友好·合作共促发展”为主题，2026年越南国际防务展不仅展示军事成就，还为各伙伴对话和对接搭建平台。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_tsct_am_anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 33: 2026年越南国际防务展开幕式。"></div><p align="center"><em>Image 33: 2026年越南国际防务展开幕式。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_tsct_am_anh_1.jpg&q=75" alt="Image 33: 2026年越南国际防务展开幕式。"></div><p align="center"><em>Image 33: 2026年越南国际防务展开幕式。</em></p>
 
 2026年越南国际防务展开幕式。
 
@@ -522,7 +522,7 @@ Thứ năm, 10/12/2026, 18:38
 
 [VOVWORLD] - 越共中央总书记、国家主席苏林同党、国家领导人以及来自44个国家的约80个代表团出席开幕式。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_tin_tieu_diem_anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_tin_tieu_diem_anh_1.jpg&q=75" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
 
 以“和平·友好·合作共促发展”为主题的2026年越南国际防务展12月10日上午在河内嘉林机场开幕。
 
@@ -578,7 +578,7 @@ Thứ năm, 10/12/2026, 18:38
 
 [VOVWORLD] - 越南音乐家协会与河内中国文化中心12月8日晚在河内妪姬剧院联合举办“声入人心•唱响中越情”的2026年中文歌曲大赛越南全国总决赛暨颁奖典礼。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/09.12_fms_7.jpg?w=800&ssl=1&quality=75" alt="Image 31: 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。"></div><p align="center"><em>Image 31: 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F09.12_fms_7.jpg&q=75" alt="Image 31: 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。"></div><p align="center"><em>Image 31: 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。</em></p>
 
 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。
 
@@ -609,6 +609,46 @@ Thứ năm, 10/12/2026, 10:43
 在线收听 VOV5
 
 1. 2025/12/17 2. 各国运动员在下龙湾扬帆竞技 3. 胡志明市预计2027年建设10万套社会保障性住房 4. 陈青敏：制度先行、纪律同行、成果量化 5. 黎明兴：司法部必须在2027年有效实施3个特别重要的提案 6. 越南人口日65周年纪念集会：需要克服三大挑战 7. 陈青敏会见联合国驻越南协调员塔梅西斯 8. 欧盟与印度经过近二十年谈判正式签署自由贸易协定 9. 全国抗战80周年：越南与法国治愈历史创伤 10. 越南呼吁加强人工智能治理，服务人类与可持续发展
+
+
+---
+### 2026年概览：世界仍在努力应对气候变化
+
+*2026-12-08 08:18*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F8.12_tsqt_am_anh_1_0.jpg&q=75" alt="Image 1: 2026年8月，尼泊尔发生山洪灾害，一处居民区被泥石流和瓦砾掩埋，房屋和基础设施损毁"></div><p align="center"><em>Image 1: 2026年8月，尼泊尔发生山洪灾害，一处居民区被泥石流和瓦砾掩埋，房屋和基础设施损毁</em></p>
+
+2026年8月，尼泊尔发生山洪灾害，一处居民区被泥石流和瓦砾掩埋，房屋和基础设施损毁
+
+2026年，世界多地出现创纪录的高温；尼泊尔遭受严重的自然灾害；数十年来最强的超级厄尔尼诺现象将再次出现；而《联合国气候变化框架公约》第31届缔约方大会（COP31）也以令人失望的失败告终。
+
+远远突破任何图表
+
+世界气象组织（WMO） 在11 月 9 日发布的一份报告中表示，2026 年有望成为历史上有记录以来最热的四年之一。具体是，今年1月至9月，全球平均气温比工业化前高1.47摄氏度。欧盟哥白尼气候研究中心（C3S）的另一份报告也几乎肯定地确认，2026年成为继2024年之后第二个与工业化前水平相比气温上升超过1.5摄氏度阈值的一年。
+
+世界气象组织秘书长塞莱斯特·萨乌洛表示，全世界正在目睹的景象，正是科学家们最近经常引用的一句话的最清晰的证据：“突破所有图表”。随这些负面变化而来的，是给各个社区带来的严重后果，例如欧洲热浪造成的死亡人数（超过3万人，超出预期）以及2026年最严重的自然灾害：2026年8月尼泊尔冰川崩塌引发的山体滑坡，预计将造成5000多人死亡和失踪。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/8.12_tsqt_am_anh_2_0.jpg" alt="Image 2: 2026年7月，加沙地带中部努塞拉特，巴勒斯坦人在地中海中消暑，当时正值极端热浪"></div><p align="center"><em>Image 2: 2026年7月，加沙地带中部努塞拉特，巴勒斯坦人在地中海中消暑，当时正值极端热浪</em></p>
+
+2026年7月，加沙地带中部努塞拉特，巴勒斯坦人在地中海中消暑，当时正值极端热浪
+
+塞莱斯特·萨乌洛进一步指出：“我们正在使天气现象变得比以往任何时候都更加激烈。热浪、热带台风和暴雨的强度正在以远远超出历史数据预测的速度增加。人力和经济成本高得令人难以接受。2026年，数百万人遭受难以忍受的高温，仅在欧洲就导致数万人死亡，超过了正常水平。尼泊尔的灾难向下游社区展示了高山地区自然灾害的危险。”
+
+从科学角度来看，2026 年的关键性物理变化将发生在海洋表面和深处，海洋将吸收温室气体滞留的 90% 以上的过剩热量。具体是，6月21日，全球海面温度图打破了此前的所有历史记录。当海洋变得太热时，所有其他天气模式都会受到影响。
+
+伦敦帝国理工学院环境政策中心气候科学教授弗里德里克·奥托表示：“2026 年，北半球经历了异常炎热的夏季，由于人类活动导致的气候变化，热浪的发生次数远远超过了预期。这包括海洋热浪，它会对生态系统以及工业和渔业活动造成严重后果。”
+
+《联合国气候变化框架公约》第31届缔约方大会与厄尔尼诺现象
+
+在气候变化持续令人担忧的背景下，国际社会在2026年却遭遇了另一件令人失望的事情：2026年11月在土耳其安塔利亚举行的《联合国气候变化框架公约》第31届缔约方大会（COP31）的失败。尽管第31届缔约方大会是历史上持续时间最长的大会，但由于各缔约方在逐步淘汰化石燃料和气候金融承诺方面存在严重分歧，最终未能达成共识。第31届缔约方大会（COP31）的失败对世界雄心勃勃的气候行动计划构成重大挫折，并有可能在持不同观点的国家之间造成无法弥合的分裂。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/8.12_tsqt_am_anh_3_0.jpg" alt="Image 3: 2026年8月，希腊雅典西北部波尔图杰尔梅诺附近的基泰隆山，一架消防直升机正在向山火洒水"></div><p align="center"><em>Image 3: 2026年8月，希腊雅典西北部波尔图杰尔梅诺附近的基泰隆山，一架消防直升机正在向山火洒水</em></p>
+
+2026年8月，希腊雅典西北部波尔图杰尔梅诺附近的基泰隆山，一架消防直升机正在向山火洒水
+
+联合国秘书长安东尼奥·古特雷斯警告说： “我们正面临严峻的生存威胁。气候变化正在失控。2025年，我们达到温室气体排放峰值。科学证据表明，今后几年我们无法承受1.5摄氏度的升温幅度。气温将会超过这个限度；我们将看到气温上升超过1.5摄氏度。我们可以想象，洪水、干旱和风暴将会带来多么严重的破坏，因为情况将会比现在糟糕得多。”
+
+尽管气候变化前景相对黯淡，但仍有一些值得关注的亮点，尤其是在绿色能源领域。据国际能源研究机构（Ember）称，去年可再生能源发电量在一个多世纪以来首次超过了煤炭发电量。具体而言，2025年，可再生能源提供了全球近34%的电力，而煤炭占33%。这一数字在2026年肯定会继续增长。此外，尽管《联合国气候变化框架公约》第31届缔约方大会（COP31）未能取得预期成果，但在会议上，约80个国家支持了一项旨在促进电气化的自愿协议，目标是到2035年将电力在全球能源消费中的占比从目前的约21%提高到35%。（完）
 
 
 ---
@@ -652,7 +692,7 @@ Thứ năm, 10/12/2026, 10:43
 
 在近三个月的筹备过程中，各单位、艺术家和官兵们认真开会、排练、调整队形，并确保音响系统在开幕当天准备就绪。来自军事技术学院的潘氏玉儿上士表示：“我很荣幸也很自豪能够成为2026年越南国际防务展艺术演出的礼仪队员。我们竭尽全力，不畏风吹雨打，刻苦训练。能向国际友人展现我国传统文化的魅力和风采，尤其是女兵的风采，我感到非常荣幸。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_8.12_am_20_anh_2_0.jpg&q=75" alt="Image 34: 直升机欢迎飞行"></div><p align="center"><em>Image 34: 直升机欢迎飞行</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_8.12_am_20_anh_2_0.jpg?w=800&ssl=1&quality=75" alt="Image 34: 直升机欢迎飞行"></div><p align="center"><em>Image 34: 直升机欢迎飞行</em></p>
 
 直升机欢迎飞行
 
@@ -732,7 +772,7 @@ Thứ năm, 10/12/2026, 20:50
 
 展览介绍越南48种新器材，并首次为参观者设置国防、军事游戏体验区。摄影：志方。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_psa_qp_anh13.jpg?w=800&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_psa_qp_anh13.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 总面积约12万3800平方米，是三届中最大的一届，2026年越南国际防务展是介绍越南和世界国防工业成就的平台……
 
@@ -984,7 +1024,7 @@ Thứ năm, 10/12/2026, 16:17
 
 [VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12%20tsct%20am%20anh%201.jpg?w=800&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
 
 这是越南自2010年以来第七次受邀出席二十国集团峰会，表明国际社会对越南发展成就、信誉以及日益积极贡献的认可。
 
@@ -1112,7 +1152,7 @@ VOV5、黎辉
 
 越共中央委员会委员、中央宣教部副部长、越南之声广播电台台长杜进士，外交部副部长黎氏秋姮，越南之声广播电台副台长吴明贤，对外部（VOV5）主任傅锦华与对外部获奖作者合影。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq-thong_tin_doi_ngoai_7.png?w=800&ssl=1&quality=1" alt="Image 43"></div><p align="center"><em>Image 43</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-thong_tin_doi_ngoai_7.png&q=75" alt="Image 43"></div><p align="center"><em>Image 43</em></p>
 
 对外部领导和广播类别一等奖及倡议类别鼓励奖获奖作者合影。
 
@@ -1270,7 +1310,7 @@ VOV5、志芳
 
 标签:VOV / VOVWORLD / 谅山 / 感受 / 侬潘斯岭 / 传统 / 服饰 / 精华 / 少数民族
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/van_mieu_3.jpg?w=800&ssl=1&quality=70" alt="Image 32: 文庙—国子监950年：继承越南民族好学传统"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=65" alt="Image 32: 文庙—国子监950年：继承越南民族好学传统"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75" alt="Image 33: 嘉莱省诸登亚火山进入金色花季"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
 
@@ -1300,7 +1340,7 @@ VOV5、丽芝
 
 1070年，李圣宗皇帝下旨建造文庙。六年后的1076年，李仁宗皇帝时期，国子监建成，成为首个正规教育中心，在越南历史中具有特殊地位。图片来源：文庙—国子监遗迹区。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/van_mieu_3.jpg?w=800&ssl=1&quality=70" alt="Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。"></div><p align="center"><em>Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=65" alt="Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。"></div><p align="center"><em>Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。</em></p>
 
 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。
 
@@ -1566,7 +1606,7 @@ VOV5、志芳
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-07/27.07_chtrinh_dacbiet_11.jpg" alt="Image 30: 在渭川云雾中、岩石间寻找战友"></div><p align="center"><em>Image 30: 在渭川云雾中、岩石间寻找战友</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/15.10_psa_09.jpg?w=800&ssl=1&quality=75" alt="Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式"></div><p align="center"><em>Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10_psa_09.jpg&q=75" alt="Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式"></div><p align="center"><em>Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式</em></p>
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-09/28.9-tsct_am-anh_3.jpg" alt="Image 32: 携手共创民族未来"></div><p align="center"><em>Image 32: 携手共创民族未来</em></p>
 
@@ -1748,7 +1788,7 @@ Thứ năm, 12/11/2026, 22:59
 
 [VOVWORLD] - 越共中央总书记、国家主席苏林刚刚圆满结束对日本的正式访问。访问成果标志着两国关系进入新阶段：成为同行伙伴，共同创造，互利共赢，致力于高质量增长、战略自主和自强。此访是落实越共十四大对外路线的重要举措，有助于汇聚国家综合力量，为越南在新发展阶段实现快速、可持续发展奠定基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F12.11-tsct_am-anh_2.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/12.11-tsct_am-anh_2.jpg?w=800&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
 
 在越南和日本均步入新发展阶段、国际和地区形势快速复杂演变的背景下，苏林总书记、国家主席此次对日本的正式访问取得了许多重要成果。
 
@@ -1786,7 +1826,7 @@ Thứ năm, 05/11/2026, 15:01
 
 [VOVWORLD] - 11月5日至7日，越南佛教协会第十次全国代表大会（2026至2031年任期）在胡志明市举行。大会恰逢协会成立45周年，是越南宗教生活中的重要里程碑，也是进一步了解越南尊重和保障宗教信仰自由的一贯政策的契机。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/5.11-tsct_am-anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 32: 释明忍上座"></div><p align="center"><em>Image 32: 释明忍上座</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F5.11-tsct_am-anh_1.jpg&q=75" alt="Image 32: 释明忍上座"></div><p align="center"><em>Image 32: 释明忍上座</em></p>
 
 释明忍上座
 
@@ -1846,7 +1886,7 @@ Thứ năm, 15/10/2026, 16:30
 
 然而，越南拥有超过1700万老年人口，预计到2036年，60岁及以上人口将占总人口的20%以上，这将使越南进入人口老龄化阶段，并对收入、医疗保健和长期护理产生迫切需求。自然灾害、流行病、自动化和劳动力市场波动也带来了新的脆弱性。为了保护民众免受上述风险的影响，国家必须制定正确的政策，并且社会保障体系必须具备预测、应对和及时提供支持的能力。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/15.10-tsct-am-anh2.jpg?w=800&ssl=1&quality=75" alt="Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了"></div><p align="center"><em>Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10-tsct-am-anh2.jpg&q=75" alt="Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了"></div><p align="center"><em>Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了</em></p>
 
 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了
 
@@ -1868,7 +1908,7 @@ Thứ năm, 17/09/2026, 19:15
 
 [VOVWORLD] - 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议，9月17日上午在河内举行。在党领导革命近100年的历程中，许多规律性经验得到总结，成为越南在新发展阶段的宝贵财富。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/17.9-tsct%20am-anh%201.jpg?w=800&ssl=1&quality=75" alt="Image 32: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。"></div><p align="center"><em>Image 32: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F17.9-tsct%2520am-anh%25201.jpg&q=75" alt="Image 32: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。"></div><p align="center"><em>Image 32: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。</em></p>
 
 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。
 
@@ -1936,7 +1976,7 @@ Thứ năm, 22/10/2026, 16:41
 
 更重要的是，规划、土地价格、补偿和安置计划等信息的公开必须与接收和处理公民建议意见的机制相辅相成。当土地相关决策得到清晰解释、贯彻执行并落实问责时，社会共识才能得到加强。国会主席陈青敏强调完善法律草案的重要性，并指出：“土地法必须精心、全面地起草、讨论。鉴于《土地法》关系到整体经济和人民生活，我们必须在本次会议上优先完成并通过《土地法》。”
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/22.10-tsct_am-anh_3.jpg?w=800&ssl=1&quality=75" alt="Image 35: 10月22日的延鸿会场 图自: quochoi.vn"></div><p align="center"><em>Image 35: 10月22日的延鸿会场 图自: quochoi.vn</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F22.10-tsct_am-anh_3.jpg&q=75" alt="Image 35: 10月22日的延鸿会场 图自: quochoi.vn"></div><p align="center"><em>Image 35: 10月22日的延鸿会场 图自: quochoi.vn</em></p>
 
 10月22日的延鸿会场 图自: quochoi.vn
 
@@ -1956,7 +1996,7 @@ Thứ năm, 22/10/2026, 16:41
 
 [VOVWORLD] - 越南共产党第十四届中央委员会第四次全体会议于10月8日在河内闭幕。会议讨论的内容之一，是干部队伍建设以及根本、全面革新干部工作。一切决策，只有由品质、能力、责任感都过硬的干部队伍来执行，才能真正落地见效。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/08.10-tsct-anh1.jpg?w=800&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F08.10-tsct-anh1.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
 
 做好干部工作、重用人才，是党的各项工作一以贯之的方针，而在当前，这一要求比以往任何时候都更加紧迫：要实现宏大的发展目标，就必须有与之相适应的干部队伍；要疏通并用好社会资源，就必须善于发现、使用和重用真正有能力的人。
 
@@ -1998,7 +2038,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/10.09_tsct_am_01_0.jpg?w=800&ssl=1&quality=75" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F10.09_tsct_am_01_0.jpg&q=75" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
 
 在新阶段，问题不在于如何让海外侨胞作出更多贡献，而在于如何让有能力、有意愿贡献的人找到正确的地方、正确的需求，以及足够便利的机制，将其能力转化为国家的价值。中央第23号决议正是一个重要基础，为海外侨胞直接、实质和有效参与国家发展进程提供了机制和便利条件。
 
@@ -2220,7 +2260,7 @@ Thứ năm, 10/09/2026, 14:57
 
 和发兴安工业园区基础设施发展有限公司经理陈建强表示：“我们与兴安省合作发展工业基础设施已有20年，目前已在兴安省建成两个工业园区，并计划开发更多园区。在此过程中，我们始终得到各部门、机构和省政府在项目实施方面给予的支持与合作。”
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/16-22.11-kinh_te-anh_2.jpg?w=800&ssl=1&quality=75" alt="Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目"></div><p align="center"><em>Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F16-22.11-kinh_te-anh_2.jpg&q=75" alt="Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目"></div><p align="center"><em>Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目</em></p>
 
 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目
 
@@ -2774,7 +2814,7 @@ Thứ năm, 26/11/2026, 10:24
 
 在线收听 VOV5
 
-1. 2026年——越南外交蓬勃发展的一年 2. 广宁省在课堂上培养“数字技能” 3. 伊朗仍优先考虑通过外交方式与美国解决冲突 4. 俄罗斯与乌克兰预计年底前再交换各700名战俘 5. 在林同省大叻市弘扬越南土锦文化 6. 越南将作为伙伴国参加2027年活力古吉拉特全球投资峰会 7. 黎氏莲公园共发现1269具烈士遗骸 8. 越南西宁省第11区人民法院通知书 9. 2026/12/16 10. 促进越韩务实合作
+1. 2025/12/17 2. 各国运动员在下龙湾扬帆竞技 3. 胡志明市预计2027年建设10万套社会保障性住房 4. 陈青敏：制度先行、纪律同行、成果量化 5. 黎明兴：司法部必须在2027年有效实施3个特别重要的提案 6. 越南人口日65周年纪念集会：需要克服三大挑战 7. 陈青敏会见联合国驻越南协调员塔梅西斯 8. 欧盟与印度经过近二十年谈判正式签署自由贸易协定 9. 全国抗战80周年：越南与法国治愈历史创伤 10. 越南呼吁加强人工智能治理，服务人类与可持续发展
 
 
 ---

@@ -1,3 +1,33 @@
+### Breaking: Gabrielle Williams named new Victorian Labor leader
+
+*2026-12-18 01:40｜Rachel Eddie*
+
+Until the November election, Gabrielle Williams was Victoria's deputy premier. Now she has the task of rebuilding Victoria's Labor Party.
+
+標籤：State and Territory Elections、ALP
+
+
+---
+### Language schools race to secure VCE registration as parents voice concerns
+
+*2026-12-18 01:39｜Sally Brooks*
+
+Community language schools in Victoria have until today to submit their applications for VCE registration after the accreditation for the schools' peak body was revoked last month.
+
+標籤：Secondary Education、Language Learning、Community Education、Language、State and Territory Government
+
+
+---
+### Canberra drivers 'panicked' as licence suspensions, fines falsely issued
+
+*2026-12-18 01:17｜Lily Nothling*
+
+The ACT government has apologised and blamed its error on system upgrades.
+
+標籤：State and Territory Government
+
+
+---
 ### Woman arrested over mother's death after alleged DV assault in remote NT
 
 *2026-12-18 00:50｜Fia Walsh*
@@ -28,11 +58,11 @@ The new rates hike proposal would mean a farmer currently paying $3,400 a year i
 
 
 ---
-### Breaking: Tasmania's AFL entry one step closer as stadium contract signed
+### Premier hails 'momentous' day as $1.24b Hobart stadium contract signed
 
 *2026-12-18 00:40｜Josh Duggan*
 
-The 23,000-seat roofed stadium at Macquarie Point is expected to be ready by the start of the 2031 AFL season, with the team entering the competition in 2028 at other venues.
+The 23,000-seat roofed stadium at Macquarie Point is expected to be ready by the start of the 2031 AFL season, with the Devils entering the competition in 2028 at other venues.
 
 標籤：Infrastructure、State and Territory Government
 
@@ -48,7 +78,7 @@ Virginia Bell delivers her final report into the Royal Commission on Antisemitis
 
 
 ---
-### Live: Steve Smith takes ridiculous one-handed screamer to get early breakthrough
+### Live: Steve Smith's screamer helps Australia expose NZ's tail-enders
 
 *2026-12-18 00:07｜Chris De Silva and Henry Hanson*
 
@@ -215,33 +245,3 @@ More than 340 witnesses and 20,000 submissions have informed the final report by
 The Australian Workers' Union is calling for improved accommodation standards for Pacific Australia Labour Mobility (PALM) scheme workers, after 26 fruit pickers were removed from their accommodation.
 
 標籤：Agricultural Workers、Horticulture Industry、Human Rights、Fundamental Rights
-
-
----
-### Live: Coles says 'shop early', US markets soar
-
-*2026-12-17 20:20｜Jasper Wells and Yiying Li*
-
-Coles has urged customers to only buy what they need. Meanwhile, NAB customers have reported an outage, but it is not linked to a cyber attack.
-
-標籤：Stock Market、Financial Markets、Currency、Company News、Business, Economics and Finance、Economic Trends and Indicators、Cryptocurrency
-
-
----
-### Mariners captain says women's side 'left for dead' after club sale
-
-*2026-12-17 20:14｜Kate O'Halloran*
-
-Earlier this year new owners bought everything except the women's side and skipper Taren King says the final straw came when the women's gym equipment was relocated to the boys' academy.
-
-標籤：A-League Women、Sport、Soccer、Australia Soccer
-
-
----
-### McIlroy comes close to hitting 150-yard hole-in-one with putter
-
-*2026-12-17 20:08*
-
-Rory McIlroy's golfing talent never ceases to amaze, but the Masters champion has astonished even himself with his latest shot of genius.
-
-標籤：Golf、Sport

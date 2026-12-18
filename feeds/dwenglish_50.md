@@ -1,3 +1,13 @@
+### New York: 15-year-old girl bailed in Jacky Liang murder case
+
+*2026-12-18 01:52*
+
+A girl suspected of involvement in the death of Chinese cook Liang Jiecai has been released, pending trial. The teen is not accused of murder but of attempted assault, menacing and not paying for the subway.
+
+標籤：News
+
+
+---
 ### US Commerce chief Howard Lutnick denies criticism over Nvidia scandal
 
 *2026-12-17 23:36*
@@ -485,13 +495,3 @@ Migrants and refugees have long been targets of the far-right Alternative for Ge
 The number of homeless people continues to rise in Germany’s two biggest cities, Hamburg and Berlin. Migrants from within the EU are disproportionately represented among the people forced to sleep on Germany's streets.
 
 標籤：Germany
-
-
----
-### Catalan separatist Puigdemont lands in Spain as power shifts in Madrid
-
-*2026-12-12 09:13*
-
-Former Catalan leader Carles Puigdemont has returned to Spain after nearly a decade in exile. Hours after landing, he is already seeking to revive Catalonia's independence movement.
-
-標籤：News

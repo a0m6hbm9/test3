@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-17T23:36:00+00:00</updated>
+  <updated>2026-12-18T01:52:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-rdf</id>
+    <title>New York: 15-year-old girl bailed in Jacky Liang murder case</title>
+    <updated>2026-12-18T01:52:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A girl suspected of involvement in the death of Chinese cook Liang Jiecai has been released, pending trial. The teen is not accused of murder but of attempted assault, menacing and not paying for the subway.
+</p>]]></content>
+    <link href="https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A girl suspected of involvement in the death of Chinese cook Liang Jiecai has been released, pending trial. The teen is not accused of murder but of attempted assault, menacing and not paying for the subway.</summary>
+    <category term="News"/>
+    <published>2026-12-18T01:52:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf</id>
     <title>US Commerce chief Howard Lutnick denies criticism over Nvidia scandal</title>
@@ -1098,16 +1109,5 @@
     <summary>Looksmaxxing starts with skin care and the gym. For some young men, it ends with starvation, steroids and hitting their own faces. A researcher explains why they do it — and when it turns dangerous.</summary>
     <category term="Science"/>
     <published>2026-12-02T12:59:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/a-lesson-for-netflix-why-ancient-statues-have-small-penises/a-65151780?maca=en-rss-en-all-1573-rdf</id>
-    <title>A lesson for Netflix: Why ancient statues have small penises</title>
-    <updated>2026-12-02T12:28:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Netflix has been slapped with a huge fine for a joke about the short penis of Michelangelo's David. If the film producers had lived in ancient times, their judgment of the penis's length would likely have been different.
-</p>]]></content>
-    <link href="https://www.dw.com/en/a-lesson-for-netflix-why-ancient-statues-have-small-penises/a-65151780?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Netflix has been slapped with a huge fine for a joke about the short penis of Michelangelo's David. If the film producers had lived in ancient times, their judgment of the penis's length would likely have been different.</summary>
-    <category term="Culture"/>
-    <published>2026-12-02T12:28:00+00:00</published>
   </entry>
 </feed>

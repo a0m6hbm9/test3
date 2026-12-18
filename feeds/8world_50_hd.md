@@ -1,3 +1,243 @@
+### 白沙住家堆满杂物又遇火患 义工团体吁公众伸援手
+
+*2026-12-18 09:11｜8world*
+
+摘要：白沙一个住家大约两周前发生火患，加上屋内囤积大量杂物，导致住家不宜居住。
+
+茂桥中学社动上传的照片显示，屋内部分杂物堆得几乎碰到天花板，厨房的天花板和橱柜也都被熏黑。
+
+组织招募义工在来临星期天（20日）早上9点到下午4点，到巴西立11街第113座组屋协助整理杂物、搬运物品、清理和修复住家。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir%2520ris%2520hdb%2520fire%2520hoarding.jpg%3Fitok%3DK_GDN3OQ&q=75" alt="白沙一个囤积大量杂物的组屋单位，大约两周前发生火患，导致住家不适合居住。（图：Facebook/茂桥中学社动）"></div>
+
+白沙一个囤积大量杂物的组屋单位，大约两周前发生火患，导致住家不适合居住。（图：Facebook/茂桥中学社动）
+
+白沙一个囤积大量杂物的组屋单位，大约两周前发生火患，导致住家不适合居住。本地义工组织呼吁公众伸出援手，在来临星期天（20日）协助清理和修复住家。
+
+茂桥中学社动（AMKSS Social Move）昨天（17日）在Facebook发文表示，他们到访了位于巴西立11街第113座组屋的事发单位。
+
+义工组织说，两周前的火患火势不大，主要波及厨房，但已经导致住家不宜居住。加上屋内囤积大量物品，增加了清理工作的难度。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_6.jpg%3Fitok%3DsCX6VT4R&q=75" alt="住家囤积大量物品。（图：Facebook/茂桥中学社动）"></div><p align="center"><em>住家囤积大量物品。（图：Facebook/茂桥中学社动）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_1.jpg%3Fitok%3DqgPp39nm&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_5.jpg%3Fitok%3DyWb_A7oe&q=75"></div>
+
+组织上传的多张照片显示 ，屋内堆满大大小小的物品，包括纸箱、生活用品和电器等等。部分杂物几乎已经堆到天花板。
+
+而受火患影响的厨房，天花板和橱柜都被熏黑，部分柜门也已脱落或变形。一些物品也有明显的烧焦痕迹。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_black_walls.jpg%3Fitok%3D3EiKxwiM&q=75" alt="住家大约两周前发生火患，天花板和墙壁被熏黑。（图：Facebook/茂桥中学社动）"></div>
+
+住家大约两周前发生火患，天花板和墙壁被熏黑。（图：Facebook/茂桥中学社动）
+
+茂桥中学社动因此呼吁公众加入义工行列，协助整理杂物、搬运物品、清理和修复住家。
+
+有意参与的公众可联络组织，并在这个星期天到巴西立11街第113座的组屋底层集合。活动时间为早上9点到下午4点。
+
+標籤：白沙、巴西立、pasir ris、火患、囤积、义工
+
+
+---
+### 胜科扩大本地能源业务 新发电项目料耗资高达25亿元
+
+*2026-12-18 08:56｜8world*
+
+摘要：胜科工业将通过圣诺哥能源在新加坡北部增建两台燃气发电机组，新增约1000兆瓦发电容量。
+
+项目预计耗资高达25亿新元，估计2030年投入商业运作，仍须获监管批准并满足先决条件。
+
+胜科同美光签署长期购电协议，2028年至2042年供应高达700兆瓦电力，使胜科在本地的长期购电协议容量增至约1700兆瓦。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F08%2Fezgif.com-webp-to-jpg-converter_9.jpg%3Fitok%3De0lkV3cg&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+
+胜科工业（Sembcorp Industries）宣布新的发电投资项目和长期购电协议，进一步扩大在新加坡的能源业务，同时支持我国先进制造业和数码产业的发展。其中，新发电项目投资额预计高达25亿新元。 胜科工业今天（18日）发文告宣布，集团持有50%实际股权的联营公司圣诺哥能源（Senoko Energy）将在新加坡经济发展局的支持下，在我国北部现有的发电站增建两台联合循环燃气轮机组（Combined-Cycle Gas Turbine，简称CCGT）。 两台发电机组预计在2030年投入商业运作，并将增加大约1000兆瓦的发电容量。 新增的发电容量将为高耗能行业，尤其是半导体行业提供可靠的电力供应，进一步巩固我国作为先进制造业枢纽的地位。 项目预计由圣诺哥能源自行筹措资金，无需股东额外注资，但仍须获得相关监管部门批准，并满足其他先决条件。
+
+另外，胜科也同美光科技（Micron Technology）签署新的长期购电协议。 根据协议，胜科将从2028年到2042年，为美光供应高达700兆瓦的电力，以支持美光在新加坡的业务发展。 随着这项新协议的签署，胜科在我国的长期购电协议所涵盖的电力容量将增加至约1700兆瓦。 胜科在文告中表示，这些发展也反映了集团根据客户长期用电需求进行发电投资的策略。 胜科工业天然气与相关服务总裁高接强说：”我们投资新增发电容量，是为了满足明确的客户需求，而长期购电协议也让我们对未来盈利有更清晰的预期。这也让我们协助新加坡继续在数码和先进制造业领域发展，同时为股东带来长期价值。“
+
+標籤：胜科、Sembcorp、Senoko Energy、美光科技
+
+
+---
+### 马国大选日期未定 安华：开斋节后随时可能举行大选
+
+*2026-12-18 09:19｜8world*
+
+摘要：马来西亚首相安华说，尚未决定第16届全国大选何时举行。
+
+开斋节、国庆日或明年东运会结束后，都可能是大选时机。
+
+安华表示，将权衡可能影响国内政治氛围的因素后再决定。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_091025.png%3Fitok%3DuuWmEzPF&q=75" alt="安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）"></div>
+
+安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）
+
+马来西亚首相安华表示，他还未决定何时举行第16届全国大选，开斋节、国庆日或明年东运会结束后，都可能是举行大选的时机。
+
+马国媒体报道，安华昨晚（18日）同国内外媒体总编辑举行年终汇报会时，被问及全国大选会在明年东运会之前还是之后举行。
+
+安华回应说，开斋节、国庆日和东运会结束后，都是可能举行大选的时机。
+
+他说，他将权衡各种可能影响国内政治氛围的因素再作出决定。
+
+標籤：大选、General Election、马来西亚全国大选、Anwar Ibrahim、安华
+
+
+---
+### 加拿大总理警告网络攻击或致城市失联 吁民众做好应急准备
+
+*2026-12-18 08:46｜8world*
+
+摘要：加拿大总理卡尼警告，人工智能发展加剧网络安全威胁，网络攻击可能使城市暂时失联。
+
+加拿大政府发布数码服务中断准备清单，建议民众备现金、打印重要文件和地图，并储备至少72小时物资。
+
+卡尼称网络攻击次数较数月前增至十倍，但强调应急呼吁不代表攻击即将发生。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t164638z_397006420_rc2r9papov7u_rtrmadp_3_canada-singapore.jpg%3Fitok%3DWODY9o83&q=75" alt="卡尼警告，网络攻击可能导致一些城市暂时与外界失联，民众须做好应急准备。（图：路透社）"></div>
+
+卡尼警告，网络攻击可能导致一些城市暂时与外界失联，民众须做好应急准备。（图：路透社）
+
+加拿大总理卡尼警告，人工智能技术的发展加剧网络安全威胁，网络攻击可能导致一些城市暂时与外界失联，民众须做好应急准备。
+
+《美国广播公司》报道，卡尼在渥太华同我国总理黄循财就多项课题展开交流时，解释加拿大政府呼吁国民做好应急准备的原因。
+
+加拿大政府这个星期发布一份应对数码服务中断的准备清单，建议民众准备少量现金，把重要文件和地图打印出来，并储备足够维持至少72小时的应急物资，以防电话或互联网服务中断。
+
+加拿大政府指出，银行、电力、通讯、交通和医疗等服务相互依赖，其中一项服务中断，就可能影响其他服务。随着人工智能技术不断发展，数码服务中断的情况可能更加频繁，波及范围也更广。
+
+卡尼指出，同几个月前相比，网络攻击的次数已增至原来的十倍。不过，他强调，加拿大政府呼吁国民做好应急准备，并不意味着网络攻击即将发生。
+
+卡尼早前在美国出席20国集团峰会时，倡议成立科技稳定理事会，推动各国政府和主要人工智能企业合作制定安全措施，包括进行安全测试和分享系统遭入侵的信息。
+
+不过，峰会宣言只支持各国在维护国家主权的前提下，就新兴科技展开自愿合作，并没有采纳卡尼成立科技稳定理事会的建议。
+
+標籤：网络攻击、cyberattack、黑客、应急准备、加拿大
+
+
+---
+### 美国国务院据传面临安全威胁 紧急关闭部分系统
+
+*2026-12-18 08:31｜8world*
+
+据报道，美国国务院因为面临“潜在的安全事故”，紧急将部分系统下线。根据路透社所掌握的国务院内部通知，国务院的网路事件应对小组正在进行调查。在调查和补救工作进行期间，受影响的系统将停用。美国国务院没有正面回答是否被黑客入侵，但表示，由于使用广泛的微软互联网信息服务（Internet Information Services ）软件被发现有漏洞，国务院正加紧积极修补和落实额外的安全措施，保护内部的信息。国务院发言人皮戈特（Tommy Pigott）接受福克斯新闻节目访问时说，全球各地都有人在设法入侵每个政府和企业的系统，国务院也一直在适应新的威胁。如果美国国务院证实被黑客入侵，这将是国务院两个星期内第二次被报道受网络攻击。本月较早时，美国全国广播公司NBC曾报道，美国大使馆使用的一个美国国务院付款工具被入侵。
+
+摘要：美国国务院因“潜在安全事故”紧急将部分系统下线，网络事件应对小组正调查。
+
+国务院未证实是否遭黑客入侵，仅称正修补微软互联网信息服务软件漏洞，并加强内部信息保护。
+
+若证实遭攻击，将是国务院两周内第二次被报道受网络攻击。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_083351.png%3Fitok%3DJuzNK7mD&q=75" alt="据报道，美国国务院因为面临“潜在的安全事故”，紧急将部分系统下线。（图：路透社）"></div>
+
+据报道，美国国务院因为面临“潜在的安全事故”，紧急将部分系统下线。（图：路透社）
+
+据报道，美国国务院因为面临“潜在的安全事故”，紧急将部分系统下线。
+
+根据路透社所掌握的国务院内部通知，国务院的网路事件应对小组正在进行调查。在调查和补救工作进行期间，受影响的系统将停用。
+
+美国国务院没有正面回答是否被黑客入侵，但表示，由于使用广泛的微软互联网信息服务（Internet Information Services ）软件被发现有漏洞，国务院正加紧积极修补和落实额外的安全措施，保护内部的信息。
+
+国务院发言人皮戈特（Tommy Pigott）接受福克斯新闻节目访问时说，全球各地都有人在设法入侵每个政府和企业的系统，国务院也一直在适应新的威胁。
+
+如果美国国务院证实被黑客入侵，这将是国务院两个星期内第二次被报道受网络攻击。本月较早时，美国全国广播公司NBC曾报道，美国大使馆使用的一个美国国务院付款工具被入侵。
+
+標籤：安全事故、cyberattack、网络攻击、美国
+
+
+---
+### 72年来首次外移人口多于迁入人口 美国人口增长放缓
+
+*2026-12-18 08:12｜8world*
+
+美国72年来首次出现外移人口多于移民的情况，导致全国整体人口增长率放缓。美国人口普查局公布的数据显示，2025年中到今年中，离开美国的人比移民到美国的人多出2万8344个。同期，美国人口只增长了0.15%。相比之下，之前一年的人口增长率为0.52%。数据显示，美国全国17个州和哥伦比亚特区的人口减少。长期以来，移民有助于抵消生育率下降带来的影响，但美国总统特朗普过去两年严厉打击非法移民，导致被驱逐出境的人数增加，也让有意移居美国的人却步。由于美国正面临生育率处于历史低位及人口老化的问题，经济学家担心，这个趋势将导致经济增长放缓、劳动力萎缩，以及退休保障和医疗保健计划面临越来越大的压力。
+
+摘要：美国72年来首次出现外移人口多于移民，整体人口增长放缓。
+
+2025年中到今年中，离美人数比移民多2万8344人；人口仅增长0.15%，低于前一年的0.52%。
+
+17个州和哥伦比亚特区人口减少；经济学家担心劳动力、经济增长和社保医疗压力加剧。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_082249.png%3Fitok%3DvqqX90CG&q=75" alt="美国72年来首次出现外移人口多于移民的情况，导致全国整体人口增长率放缓。（图：美联社）"></div>
+
+美国72年来首次出现外移人口多于移民的情况，导致全国整体人口增长率放缓。（图：美联社）
+
+美国72年来首次出现外移人口多于移民的情况，导致全国整体人口增长率放缓。
+
+美国人口普查局公布的数据显示，2025年中到今年中，离开美国的人比移民到美国的人多出2万8344个。同期，美国人口只增长了0.15%。相比之下，之前一年的人口增长率为0.52%。
+
+数据显示，美国全国17个州和哥伦比亚特区的人口减少。
+
+长期以来，移民有助于抵消生育率下降带来的影响，但美国总统特朗普过去两年严厉打击非法移民，导致被驱逐出境的人数增加，也让有意移居美国的人却步。
+
+由于美国正面临生育率处于历史低位及人口老化的问题，经济学家担心，这个趋势将导致经济增长放缓、劳动力萎缩，以及退休保障和医疗保健计划面临越来越大的压力。
+
+標籤：Population、migrant、移民、人口增长、美国
+
+
+---
+### 特朗普与国会再交锋 公开爱泼斯坦档案法案否决权被推翻
+
+*2026-12-18 07:54｜8world*
+
+摘要：美国国会参众两院推翻总统特朗普否决，要求进一步公开已故富豪爱泼斯坦相关档案的法案即日起生效。
+
+众议院以415对5票、参议院以98对1票压倒性推翻否决，是五年来首次两院都推翻总统否决权。
+
+司法部长布兰奇扬言提出司法挑战，围绕爱泼斯坦档案公开的争议或继续拖延。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t085133z_332171888_rc20wkafe0kx_rtrmadp_3_usa-trump-epstein-law.jpg%3Fitok%3DAjjL_uu2&q=75" alt="2026年4月24日，有民众将爱泼斯坦与特朗普的旧时合影被投射在华盛顿希尔顿酒店外墙上。（图：路透社）"></div>
+
+2026年4月24日，有民众将爱泼斯坦与特朗普的旧时合影被投射在华盛顿希尔顿酒店外墙上。（图：路透社）
+
+美国总统特朗普和美国国会，再次就公开已故富豪爱泼斯坦（Jeffrey Epstein）相关档案的问题正面交锋。
+
+特朗普刚在星期四凌晨之前行使总统否决权，否决要求进一步公开爱泼斯坦相关档案的法案，但有关否决隔天就被参、众两院推翻。
+
+这是美国国会两院五年来首次都同意推翻总统的否决权。这也意味，有关法案将即日起自动生效。
+
+众议院率先以415对5票，推翻特朗普的否决，接着，参议院再以98对1票，以压倒性的姿态推翻了否决。
+
+《法新社》指出，这对特朗普的权威是重大打击，也显示民主党在中期选举后掌握国会控制权，特朗普将无可避免地成为“跛脚鸭总统”。
+
+另一方面，美国国会推翻特朗普的否决后，美国司法部长布兰奇扬言，将对公开爱泼斯坦档案的新法案提出司法挑战，意味围绕爱泼斯坦的争议将进一步拖延下去。
+
+有媒体认为，布兰奇的言论是特朗普政府阻挡有关法案的策略之一。
+
+標籤：爱泼斯坦风波、Jeffrey Epstein、性丑闻、特朗普、Donald Trump
+
+
+---
 ### BTS时隔七年返新掀热潮 李资政也加入ARMY？
 
 *2026-12-18 06:54｜8world*
@@ -74,10 +314,6 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 如果不确定自己是否遇到诈骗，公众可拨打24小时反诈热线1799查询。
 
-黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
-
-女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
-
 標籤：ScamShield、防弹少年团、BTS、ticketmaster、门票
 
 
@@ -122,156 +358,6 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 
 ---
-### 人工智能及科技股走强 美国纳斯达克指数大涨逾4%
-
-*2026-12-18 07:29｜8world*
-
-股市动态：人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨超过4%，闭市报2万4420点，全天涨幅将近972点。其中，英伟达的股价飙涨11.7%，这是上个月23日公司首席执行官黄仁勋复职以来的最大涨幅。道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
-
-摘要：人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨逾4%，收报2万4420点。
-
-英伟达股价飙涨11.7%，为黄仁勋上月23日复职以来最大涨幅。
-
-道琼斯工商指数涨1057点，报近4万8974点；标普500指数涨223点，报近7197点。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t180430z_699339342_rc24uoaxu87u_rtrmadp_3_global-markets.jpg%3Fitok%3DiBDwtj39&q=75" alt="人工智能及科技股走强。（图：路透社）"></div><p align="center"><em>人工智能及科技股走强。（图：路透社）</em></p>
-
-人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨超过4%，闭市报2万4420点，全天涨幅将近972点。
-
-其中，英伟达的股价飙涨11.7%，这是上个月23日公司首席执行官黄仁勋复职以来的最大涨幅。
-
-道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
-
-黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
-
-女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
-
-標籤：华尔街股市、Wall Street stock、stock market、美国
-
-
----
-### 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施
-
-*2026-12-18 07:22｜8world*
-
-摘要：以色列新政府加强打击约旦河西岸犹太定居者暴力行为。
-
-国防部长利伯曼下令拆除部分非法定居点，并恢复无需提控或审讯的行政拘留措施。
-
-新政府虽将相关袭击定性为“犹太恐怖主义”，但未改变扩建定居点政策，前一天批准逾3000个住宅单位。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_072128.png%3Fitok%3DVhF_J8Z6&q=75" alt="今年10月16日，约旦河西岸的以色列定居者站在一处火堆旁和巴勒斯坦人发生冲突。（图：路透社）"></div>
-
-今年10月16日，约旦河西岸的以色列定居者站在一处火堆旁和巴勒斯坦人发生冲突。（图：路透社）
-
-以色列新政府加强打击约旦河西岸犹太定居者的暴力行为。新任国防部长利伯曼（Avigdor Liberman）下令拆除部分非法定居点，并恢复前政府取消的行政拘留措施，允许当局在未经提控或审讯的情况下，拘留涉嫌参与暴力活动的人。
-
-美国有线电视新闻网报道，立场强硬的利伯曼在一场讨论民族主义犯罪问题的安全会议上指出，当局不能只停留在口头谴责，也必须充分认识这类暴力行为造成的危害。
-
-尽管巴勒斯坦人遇袭的事件大幅增加，以色列前总理内坦亚胡和前国防部长卡茨过去却一再淡化犹太定居者的暴力行为。
-
-相比之下，以色列新任总理艾森科特明确将这类袭击定性为“犹太恐怖主义”。
-
-不过，新政府并没有改变扩建犹太定居点的政策。就在前一天，当局才批准在约旦河西岸的犹太定居点兴建超过3000个住宅单位。
-
-黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
-
-女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
-
-標籤：暴力行为、Violence、犹太人、约旦河西岸、以色列
-
-
----
-### 15岁少女嫌犯获准有条件释放 回家候审
-
-*2026-12-18 06:57｜8world*
-
-美国纽约华裔厨师梁杰财遇袭身亡案的15岁少女嫌犯获准有条件释放，回家候审。美国有线电视新闻网报道，少女的新任代表律师在当地时间星期三深夜向法庭申请释放少女，法官星期四批准申请。法官星期一曾驳回类似申请。少女的案件将由家事法庭审理。她面对企图袭击、盗用服务和三级恐吓等较轻的罪名。另外两名分别17岁和13岁的涉案少年则面对谋杀等罪名。控方早前指少女的行为引发一连串事件，最终导致梁杰财遇袭。不过，少女的代表律师否认她参与地铁车厢外发生的任何事件。法庭日前播放的闭路电视画面显示，少女曾两次走近梁杰财，但无法确定两人是否有身体接触。由于录像没有声音，也无法确定两人是否曾交谈。另外两名涉案少年的案件仍在审理中。其中，17岁少年将在成人法庭受审。他星期一否认包括二级谋杀、误杀和企图谋杀在内的13项控状，目前继续还押，案件将在明年2月8日再次过堂。另一名少年案发时年仅12岁，案件由家事法庭审理。如果罪名成立，他可被判在少年拘留所拘留最长18个月。当局可根据他在拘留期间的表现，申请逐年延长拘留期，直到他年满18岁。42岁的梁杰财上个月在纽约地铁站月台遇袭，造成脑出血和颅骨骨折，九天后伤重不治。案件引发社会对未成年人涉及暴力罪案应承担多大法律责任的讨论，也引起公众对纽约地铁治安的关注。美国多地及其他地区也有民众举行集会，要求为梁杰财讨回公道。
-
-摘要：纽约华裔厨师梁杰财遇袭身亡案中，15岁少女嫌犯获准离开拘留中心，回家候审。
-
-少女案由家事法庭审理，面对企图袭击、盗用服务和三级恐吓等较轻罪名；律师否认她参与车厢外事件。
-
-另两名涉案少年仍受审，其中17岁少年面对谋杀等13项控状并继续还押。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3DOwdy-Bvb&q=75" alt="15岁少女嫌犯获准离开拘留中心，回家候审。（图：法新社）"></div>
-
-15岁少女嫌犯获准离开拘留中心，回家候审。（图：法新社）
-
-美国纽约华裔厨师梁杰财遇袭身亡案的15岁少女嫌犯获准有条件释放，回家候审。
-
-美国有线电视新闻网报道，少女的新任代表律师在当地时间星期三深夜向法庭申请释放少女，法官星期四批准申请。法官星期一曾驳回类似申请。
-
-少女的案件将由家事法庭审理。她面对企图袭击、盗用服务和三级恐吓等较轻的罪名。另外两名分别17岁和13岁的涉案少年则面对谋杀等罪名。
-
-控方早前指少女的行为引发一连串事件，最终导致梁杰财遇袭。不过，少女的代表律师否认她参与地铁车厢外发生的任何事件。
-
-法庭日前播放的闭路电视画面显示，少女曾两次走近梁杰财，但无法确定两人是否有身体接触。由于录像没有声音，也无法确定两人是否曾交谈。
-
-其中，17岁少年将在成人法庭受审。他星期一否认包括二级谋杀、误杀和企图谋杀在内的13项控状，目前继续还押，案件将在明年2月8日再次过堂。
-
-另一名少年案发时年仅12岁，案件由家事法庭审理。如果罪名成立，他可被判在少年拘留所拘留最长18个月。当局可根据他在拘留期间的表现，申请逐年延长拘留期，直到他年满18岁。
-
-42岁的梁杰财上个月在纽约地铁站月台遇袭，造成脑出血和颅骨骨折，九天后伤重不治。
-
-案件引发社会对未成年人涉及暴力罪案应承担多大法律责任的讨论，也引起公众对纽约地铁治安的关注。美国多地及其他地区也有民众举行集会，要求为梁杰财讨回公道。
-
-標籤：华裔厨师遇袭、15岁少女、released、获释、美国
-
-
----
-### 美国国会通过法案 禁中国汽车进入美国市场至少15年
-
-*2026-12-18 06:49｜8world*
-
-美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。路透社报道，美国众议院以405票对7票的压倒性多数通过法案，禁止那些主要在中国设计、开发、制造或由中国供应且配备通信软件的车辆，进入美国市场。参议院前一天已一致通过法案。法案将交由总统特朗普签署生效。法案也规定，最迟在2032年将禁令扩大到中国重型货车和巴士。这是美国数十年来汽车业最重大的立法举措。法案授权美国商务部基于国家安全考量，无限期延长禁令。这意味着，中国汽车可能在未来几十年内，都无法进入全球利润最丰厚的美国汽车市场。分析认为，新政策将进一步巩固美国作为全球汽车制造商首选投资目的地的地位。不过，有业界人士担心，过度保护美国汽车业，可能削弱车商的创新动力和竞争力。
-
-摘要：美国国会通过法案，禁止主要在中国设计、开发、制造或供应且配备通信软件的车辆进入美国市场，禁令至少至2042年。
-
-参议院已一致通过，众议院以405票对7票通过；法案将交由总统特朗普签署生效。
-
-禁令最迟2032年扩大至中国重型货车和巴士；美国商务部可基于国家安全考量无限期延长。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_065204.png%3Fitok%3DR5Mx5ZK6&q=75" alt="美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。（图：美联社）"></div>
-
-美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。（图：美联社）
-
-美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。
-
-路透社报道，美国众议院以405票对7票的压倒性多数通过法案，禁止那些主要在中国设计、开发、制造或由中国供应且配备通信软件的车辆，进入美国市场。
-
-参议院前一天已一致通过法案。法案将交由总统特朗普签署生效。
-
-法案也规定，最迟在2032年将禁令扩大到中国重型货车和巴士。
-
-这是美国数十年来汽车业最重大的立法举措。法案授权美国商务部基于国家安全考量，无限期延长禁令。这意味着，中国汽车可能在未来几十年内，都无法进入全球利润最丰厚的美国汽车市场。
-
-分析认为，新政策将进一步巩固美国作为全球汽车制造商首选投资目的地的地位。不过，有业界人士担心，过度保护美国汽车业，可能削弱车商的创新动力和竞争力。
-
-黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
-
-用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月
-
-標籤：中国汽车、chinese car ban、禁令、美国
-
-
----
 ### 滨海湾跨年活动融入亚洲新兴文化 富丽敦酒店呈献灯光投影秀
 
 *2026-12-17 23:59｜8world*
@@ -282,39 +368,7 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 公众也可以上网提交对明年的愿望，获选寄语将在滨海湾一带展示。
 
-黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
-
-女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
-
 標籤：跨年倒数、滨海湾、Marina Bay、countdown
-
-
----
-### 美商务部长称晶片走私难以杜绝 黄乐料很快被起诉
-
-*2026-12-17 23:42｜8world*
-
-摘要：美国商务部长卢特尼克在参议院听证会上称，防止英伟达晶片流入中国的努力难以完全杜绝走私。
-
-他预计黄仁勋过去的中国籍婚外情对象黄乐将很快被起诉；黄乐涉嫌为中国情报部门效力。
-
-卢特尼克此前被指无视有关英伟达与新加坡企业超速国际联系的警告，后者被指把英伟达高端晶片转运到中国。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_234515.png%3Fitok%3DGWA5DiQd&q=75" alt="美国商务部长卢特尼克。（图：路透社）"></div><p align="center"><em>美国商务部长卢特尼克。（图：路透社）</em></p>
-
-美国商务部长卢特尼克在参议院接受质询时强调，走私行为难以杜绝，并预料中国籍婚外情对象黄乐很快会被起诉。
-
-《纽约时报》报道，卢特尼克在美国参议院听证会上，就英伟达（Nvidia）以及商务部为防止晶片流入中国所采取的措施接受参议员质询，态度强硬，直言：“走私确实会发生。”
-
-卢特尼克也表示，他预计英伟达总裁黄仁勋过去的一名中国籍婚外情对象黄乐将“很快、很快”受到起诉。这名女子涉嫌为中国情报部门效力。
-
-，而超速国际被指将英伟达的高端晶片转运到中国。
-
-標籤：卢特尼克、黄仁勋婚外情、黄仁勋、Jensen Huang、Alice Huang、英伟达、NVIDIA、黄乐
 
 
 ---
@@ -519,72 +573,6 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 “公共交通工作人员载送我们上班、上学，以及回家与家人团聚。他们也理应能够平安回家，与自己的家人团聚。”
 
 標籤：新捷运、巴士车长、送院、萧振祥
-
-
----
-### 旅游局：国际竞争日益激烈 要维持旅游业增长更具挑战
-
-*2026-12-17 17:58｜8world*
-
-摘要：新加坡旅游局预计，明年到访的旅客人数和旅游消费将实现温和增长，休闲娱乐活动将是推动旅游业长期增长的关键。
-
-不过当局也说，随着国际活动主办权的竞争加剧，加上旅客喜好日趋多元化，要继续维持旅游业的增长势头，可能变得更具挑战性。
-
-旅游局表示，看重的不只是活动门票收入，还包括旅客在其他体验活动方面的消费。预计休闲娱乐活动将助力我国在2040年前，将年旅游消费额提高到470亿至500亿元。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-新加坡旅游局预计，明年到访的旅客人数和旅游消费将实现温和增长，休闲娱乐活动将是推动旅游业长期增长的关键。 不过当局也说，随着国际活动主办权的竞争加剧，加上旅客喜好日趋多元化，要继续维持旅游业的增长势头，可能变得更具挑战性。 从美国歌坛天后泰勒丝、女神卡卡，到近来的韩国人气男团防弹少年团。在本地举行的这些演唱会，吸引世界各地歌迷到访狮城。 但争办大型活动竞争日益激烈，如何满足旅客多元化需求是一大挑战。 新加坡旅游局休闲旅游活动署长郭特伊说：“我们必须在全年策划丰富多元的活动，让新加坡一整年都充满活力，让旅客不只是为了大型标志性活动而来。在这些活动之外，也有充分的理由到访新加坡。” 旅游局也为明年策划多项大型活动，包括日本流行音乐组合YOASOBI在东南亚的唯一一站演出，以及迈克尔杰克逊音乐剧的区域首演等。 不过旅游局表示，看重的不只是门票收入，还包括旅客在周边商品、餐饮，以及其他体验活动方面的消费。 当局预计，休闲娱乐活动将助力我国在2040年前，将年旅游消费额提高到470亿至500亿元。
-
-標籤：新加坡旅游局、taylor swift、BTS、BTS THE CITY ARIRANG SINGAPORE
-
-
----
-### 削巴士路线助地铁增收？ 萧振祥驳斥公交重利之说
-
-*2026-12-17 18:45｜8world*
-
-摘要：交通部长萧振祥反驳网民指政府为了追求盈利，削减与地铁线路重叠的巴士路线。他表示，新加坡公共交通业者其实都是亏损经营。
-
-有网民在部长领英（LinkedIn）留言，指新加坡政府注重盈利多于乘客的选择，部长亲自回应反驳网民观点，双方展开一来一往的唇枪舌剑。
-
-萧振祥指出，新加坡的公共交通系统是亏损运营的。除了资本开支，政府每年为巴士和地铁分别提供约10亿元的营运津贴。单就巴士而言，车资回收率（farebox ratio）约为50%，也就是说，车资收入只能承担一半的营运成本。这些数据经常公布，也都有公开记录可查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjefferey.jpeg%3Fitok%3DWevVZbE7&q=75" alt="交通部长萧振祥11月到访伦敦和曼彻斯特，考察当地的电动巴士车队。（图：领英/萧振祥）"></div>
-
-交通部长萧振祥11月到访伦敦和曼彻斯特，考察当地的电动巴士车队。（图：领英/萧振祥）
-
-有网民指政府为了追求盈利，刻意削减与地铁线路重叠的巴士路线，交通部长萧振祥对此作出驳斥，解释有关调整是出于资源调配的考量，并表示我国公共交通系统一直处于亏损状态。
-
-萧振祥本周稍早前在职场社交平台领英（LinkedIn）分享到访英国的心得，他这次是与陆路交通管理局官员一同到访伦敦和曼彻斯特，考察当地的电动巴士车队、员工培训，以及人工智能方面的应用。
-
-有网民在他的帖文留言，指政府注重盈利多于乘客的选择。这名网民说，其他城市在地铁沿线，都会保留与地铁线路平行的巴士路线，这不仅能分散客流，也让乘客有更多出行选择。
-
-这名网民说：“就我个人而言，我宁愿搭一个小时有座位可坐的巴士，也不要搭40分钟挤得像沙丁鱼的地铁。新加坡向来把盈利放在首位，而不是乘客的便利和出行选择，所以每当开通新地铁线，当局就会取消与地铁线路重叠的巴士路线。”
-
-对此，部长在留言中直截了当地回应：“这并不正确。”
-
-这名网民随后还分享本地和海外媒体多年前的报道，指我国取消与地铁线路重叠的巴士路线，而伦敦则保留这类巴士路线，作为地铁发生故障时的备用交通安排。
-
-其他网民也加入讨论，有网民表示同意以上看法，并以滨海市区线启用后受到调整的66号巴士路线为例。
-
-萧振祥留言解释说，本地的公共交通系统是亏损营运的。除了资本开支，政府每年为巴士和地铁分别提供约10亿元的营运津贴。单就巴士而言，车资回收率（farebox ratio）约为50%，也就是说，车资收入只能承担一半的营运成本。
-
-“地铁和巴士的载客量不能相提并论。一列六节车厢的地铁列车可载1600人，一辆双层巴士则只能载约110人。换句话说，一列地铁列车的载客量，相当于15辆首尾相接、在道路上行驶的巴士。”
-
-他进一步补充，总会有人像这网民一样更喜欢乘搭巴士，不过，每当新的地铁线路开通，与地铁线路重叠的巴士服务，客流量总会下降，数据也印证了这一点。
-
-“我们必须不断作出调整，确保公共交通网络能够持续营运。其他地区也有巴士服务的需求，但我们在任何一个时期能够调配的巴士和巴士车长数量都是有限的。”
-
-其他网民也纷纷留言提供各种建议，其中一名网民认为，如果与地铁线路重叠的巴士服务客流量有所下降，或许交通部可以考虑将这些巴士服务改为快捷巴士服务，而不是直接取消有关路线。
-
-標籤：交通部长萧振祥、公共交通、亏本经营
 
 
 ---
@@ -1024,553 +1012,173 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 
 ---
-### 印尼外交部证实 至少46名公民加入俄军成为雇佣兵
+### 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施
 
-*2026-12-17 12:36｜8world*
+*2026-12-18 07:22｜8world*
 
-印度尼西亚外交部证实，至少有46名公民加入俄罗斯军队，成为雇佣兵。另外，两名被虚假工作机会诱骗到俄罗斯参军的公民，已获救并被遣返回国。《安塔拉通讯社》报道，印尼外交部公民保护司司长亨妮·哈米达（Heni Hamidah）表示，两名回国的公民是应聘前往俄罗斯工作。他们抵达后才发现，自己实际上被招募入伍。两人成功逃脱，并前往印尼驻莫斯科大使馆寻求庇护。大使馆随后安排他们回国。亨妮也证实，有两名在俄罗斯军队担任雇佣兵的印尼公民已经死亡。她表示，外交部正同有关当局协调，安排将两人的遗体运返印尼。印尼驻俄罗斯和乌克兰的外交机构，目前正收集疑似卷入俄乌战争的印尼公民的资料。亨妮强调，印尼驻外大使馆随时准备协助任何希望离开俄罗斯军队回国的公民。
+摘要：以色列新政府加强打击约旦河西岸犹太定居者暴力行为。
 
-摘要：印尼外交部证实，至少46名印尼公民加入俄罗斯军队成为雇佣兵。
+国防部长利伯曼下令拆除部分非法定居点，并恢复无需提控或审讯的行政拘留措施。
 
-两名被虚假工作机会诱骗到俄罗斯参军的印尼公民已获救并遣返回国。
-
-另有两名印尼雇佣兵死亡；印尼正安排遗体运返，并收集疑似卷入俄乌战争公民资料。
+新政府虽将相关袭击定性为“犹太恐怖主义”，但未改变扩建定居点政策，前一天批准逾3000个住宅单位。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_123613.png%3Fitok%3D9CtFbSQN&q=75" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_072128.png%3Fitok%3DVhF_J8Z6&q=75" alt="今年10月16日，约旦河西岸的以色列定居者站在一处火堆旁和巴勒斯坦人发生冲突。（图：路透社）"></div>
 
-印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）
+今年10月16日，约旦河西岸的以色列定居者站在一处火堆旁和巴勒斯坦人发生冲突。（图：路透社）
 
-印度尼西亚外交部证实，至少有46名公民加入俄罗斯军队，成为雇佣兵。
+以色列新政府加强打击约旦河西岸犹太定居者的暴力行为。新任国防部长利伯曼（Avigdor Liberman）下令拆除部分非法定居点，并恢复前政府取消的行政拘留措施，允许当局在未经提控或审讯的情况下，拘留涉嫌参与暴力活动的人。
 
-另外，两名被虚假工作机会诱骗到俄罗斯参军的公民，已获救并被遣返回国。
+美国有线电视新闻网报道，立场强硬的利伯曼在一场讨论民族主义犯罪问题的安全会议上指出，当局不能只停留在口头谴责，也必须充分认识这类暴力行为造成的危害。
 
-《安塔拉通讯社》报道，印尼外交部公民保护司司长亨妮·哈米达（Heni Hamidah）表示，两名回国的公民是应聘前往俄罗斯工作。他们抵达后才发现，自己实际上被招募入伍。两人成功逃脱，并前往印尼驻莫斯科大使馆寻求庇护。大使馆随后安排他们回国。
+尽管巴勒斯坦人遇袭的事件大幅增加，以色列前总理内坦亚胡和前国防部长卡茨过去却一再淡化犹太定居者的暴力行为。
 
-亨妮也证实，有两名在俄罗斯军队担任雇佣兵的印尼公民已经死亡。她表示，外交部正同有关当局协调，安排将两人的遗体运返印尼。
+相比之下，以色列新任总理艾森科特明确将这类袭击定性为“犹太恐怖主义”。
 
-印尼驻俄罗斯和乌克兰的外交机构，目前正收集疑似卷入俄乌战争的印尼公民的资料。
+不过，新政府并没有改变扩建犹太定居点的政策。就在前一天，当局才批准在约旦河西岸的犹太定居点兴建超过3000个住宅单位。
 
-亨妮强调，印尼驻外大使馆随时准备协助任何希望离开俄罗斯军队回国的公民。
-
-黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
-
-女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
-
-標籤：雇佣兵、Soldier、俄乌战争、印尼
+標籤：暴力行为、Violence、犹太人、约旦河西岸、以色列
 
 
 ---
-### 72年来首次外移人口多于迁入人口 美国人口增长放缓
+### 15岁少女嫌犯获准有条件释放 回家候审
 
-*2026-12-18 08:12*
+*2026-12-18 06:57｜8world*
 
-摘要：[x] 简体 繁体
+美国纽约华裔厨师梁杰财遇袭身亡案的15岁少女嫌犯获准有条件释放，回家候审。美国有线电视新闻网报道，少女的新任代表律师在当地时间星期三深夜向法庭申请释放少女，法官星期四批准申请。法官星期一曾驳回类似申请。少女的案件将由家事法庭审理。她面对企图袭击、盗用服务和三级恐吓等较轻的罪名。另外两名分别17岁和13岁的涉案少年则面对谋杀等罪名。控方早前指少女的行为引发一连串事件，最终导致梁杰财遇袭。不过，少女的代表律师否认她参与地铁车厢外发生的任何事件。法庭日前播放的闭路电视画面显示，少女曾两次走近梁杰财，但无法确定两人是否有身体接触。由于录像没有声音，也无法确定两人是否曾交谈。另外两名涉案少年的案件仍在审理中。其中，17岁少年将在成人法庭受审。他星期一否认包括二级谋杀、误杀和企图谋杀在内的13项控状，目前继续还押，案件将在明年2月8日再次过堂。另一名少年案发时年仅12岁，案件由家事法庭审理。如果罪名成立，他可被判在少年拘留所拘留最长18个月。当局可根据他在拘留期间的表现，申请逐年延长拘留期，直到他年满18岁。42岁的梁杰财上个月在纽约地铁站月台遇袭，造成脑出血和颅骨骨折，九天后伤重不治。案件引发社会对未成年人涉及暴力罪案应承担多大法律责任的讨论，也引起公众对纽约地铁治安的关注。美国多地及其他地区也有民众举行集会，要求为梁杰财讨回公道。
+
+摘要：纽约华裔厨师梁杰财遇袭身亡案中，15岁少女嫌犯获准离开拘留中心，回家候审。
+
+少女案由家事法庭审理，面对企图袭击、盗用服务和三级恐吓等较轻罪名；律师否认她参与车厢外事件。
+
+另两名涉案少年仍受审，其中17岁少年面对谋杀等13项控状并继续还押。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3DOwdy-Bvb&q=75" alt="15岁少女嫌犯获准离开拘留中心，回家候审。（图：法新社）"></div>
 
-8world
+15岁少女嫌犯获准离开拘留中心，回家候审。（图：法新社）
 
-- [x] 简体 繁体
+美国纽约华裔厨师梁杰财遇袭身亡案的15岁少女嫌犯获准有条件释放，回家候审。
 
-- [x]
+美国有线电视新闻网报道，少女的新任代表律师在当地时间星期三深夜向法庭申请释放少女，法官星期四批准申请。法官星期一曾驳回类似申请。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+少女的案件将由家事法庭审理。她面对企图袭击、盗用服务和三级恐吓等较轻的罪名。另外两名分别17岁和13岁的涉案少年则面对谋杀等罪名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+控方早前指少女的行为引发一连串事件，最终导致梁杰财遇袭。不过，少女的代表律师否认她参与地铁车厢外发生的任何事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+法庭日前播放的闭路电视画面显示，少女曾两次走近梁杰财，但无法确定两人是否有身体接触。由于录像没有声音，也无法确定两人是否曾交谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 6: 8world Telegram"></div><p align="center"><em>Image 6: 8world Telegram</em></p>
+其中，17岁少年将在成人法庭受审。他星期一否认包括二级谋杀、误杀和企图谋杀在内的13项控状，目前继续还押，案件将在明年2月8日再次过堂。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 7: 8world Weibo"></div><p align="center"><em>Image 7: 8world Weibo</em></p>
+另一名少年案发时年仅12岁，案件由家事法庭审理。如果罪名成立，他可被判在少年拘留所拘留最长18个月。当局可根据他在拘留期间的表现，申请逐年延长拘留期，直到他年满18岁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 8: 8world Instagram"></div><p align="center"><em>Image 8: 8world Instagram</em></p>
+42岁的梁杰财上个月在纽约地铁站月台遇袭，造成脑出血和颅骨骨折，九天后伤重不治。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 9: 8world Tiktok"></div><p align="center"><em>Image 9: 8world Tiktok</em></p>
+案件引发社会对未成年人涉及暴力罪案应承担多大法律责任的讨论，也引起公众对纽约地铁治安的关注。美国多地及其他地区也有民众举行集会，要求为梁杰财讨回公道。
 
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 22: Weather Icon"></div><p align="center"><em>Image 22: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 23: Weather Icon"></div><p align="center"><em>Image 23: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 24: Search logo"></div><p align="center"><em>Image 24: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 25: 8world News Logo"></div><p align="center"><em>Image 25: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 26: 8world Entlife Logo"></div><p align="center"><em>Image 26: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 27: 8world SoYoung Logo"></div><p align="center"><em>Image 27: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-1:05 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 28: 词典"></div><p align="center"><em>Image 28: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 国际
-
-* 发布: 18 Dec 2026 08:25 * 更新: 20分钟前
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_082249.png%3Fitok%3DvqqX90CG&q=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
-
-美国72年来首次出现外移人口多于移民的情况，导致全国整体人口增长率放缓。（图：美联社）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-1 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-Read More
-
-美国72年来首次出现外移人口多于移民的情况，导致全国整体人口增长率放缓。
-
-美国人口普查局公布的数据显示，2025年中到今年中，离开美国的人比移民到美国的人多出2万8344个。同期，美国人口只增长了0.15%。相比之下，之前一年的人口增长率为0.52%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 33: ads-default-brand-logo"></div><p align="center"><em>Image 33: ads-default-brand-logo</em></p>
-
-数据显示，美国全国17个州和哥伦比亚特区的人口减少。
-
-长期以来，移民有助于抵消生育率下降带来的影响，但美国总统特朗普过去两年严厉打击非法移民，导致被驱逐出境的人数增加，也让有意移居美国的人却步。
-
-由于美国正面临生育率处于历史低位及人口老化的问题，经济学家担心，这个趋势将导致经济增长放缓、劳动力萎缩，以及退休保障和医疗保健计划面临越来越大的压力。
-
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 37: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 37: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 38: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 38: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 39: 20261217_PIE_accident"></div><p align="center"><em>Image 39: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 40: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 40: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-17/12/2026 17:02
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3D1frnOqcn&q=75" alt="Image 41: 15岁少女嫌犯获准有条件释放 回家候审"></div><p align="center"><em>Image 41: 15岁少女嫌犯获准有条件释放 回家候审</em></p>
-
-17/12/2026 16:54
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_065204.png%3Fitok%3DHfgYGmVQ&q=75" alt="Image 42: 美国国会通过法案 禁中国汽车进入美国市场至少15年"></div><p align="center"><em>Image 42: 美国国会通过法案 禁中国汽车进入美国市场至少15年</em></p>
-
-* 新加坡
-
-17/12/2026 06:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3Df0lfollj&q=75" alt="Image 43: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>Image 43: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
-
-16/12/2026 21:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjapan.jpg%3Fitok%3DkjwN5Axr&q=75" alt="Image 44: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评"></div><p align="center"><em>Image 44: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评</em></p>
-
-17/12/2026 09:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fdurian.jpeg%3Fitok%3Dwx7RhZuQ&q=75" alt="Image 45: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿"></div><p align="center"><em>Image 45: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿</em></p>
-
-* 东南亚
-
-17/12/2026 05:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 46: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 46: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
-
-18/12/2026 07:45
-
-18/12/2026 07:02
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-18/12/2026 07:53
-
-17/12/2026 23:58
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 65: Brand logo for 8world"></div><p align="center"><em>Image 65: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 69: Screenshots of 8world app interface"></div><p align="center"><em>Image 69: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556558889&response_time=90&recs=8world-3373506%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373496%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373276%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372671%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373461%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373216%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=519289da-fb0e-41d0-8695-66ef94279bb0&iiqpciddate=1797556558911&tsrnd=572_1797556558911&vrref=&jsver=5.082" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
+標籤：华裔厨师遇袭、15岁少女、released、获释、美国
 
 
 ---
-### 特朗普与国会再交锋 公开爱泼斯坦档案法案否决权被推翻
+### 美国国会通过法案 禁中国汽车进入美国市场至少15年
 
-*2026-12-18 07:54*
+*2026-12-18 06:49｜8world*
 
-摘要：[x] 简体 繁体
+美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。路透社报道，美国众议院以405票对7票的压倒性多数通过法案，禁止那些主要在中国设计、开发、制造或由中国供应且配备通信软件的车辆，进入美国市场。参议院前一天已一致通过法案。法案将交由总统特朗普签署生效。法案也规定，最迟在2032年将禁令扩大到中国重型货车和巴士。这是美国数十年来汽车业最重大的立法举措。法案授权美国商务部基于国家安全考量，无限期延长禁令。这意味着，中国汽车可能在未来几十年内，都无法进入全球利润最丰厚的美国汽车市场。分析认为，新政策将进一步巩固美国作为全球汽车制造商首选投资目的地的地位。不过，有业界人士担心，过度保护美国汽车业，可能削弱车商的创新动力和竞争力。
+
+摘要：美国国会通过法案，禁止主要在中国设计、开发、制造或供应且配备通信软件的车辆进入美国市场，禁令至少至2042年。
+
+参议院已一致通过，众议院以405票对7票通过；法案将交由总统特朗普签署生效。
+
+禁令最迟2032年扩大至中国重型货车和巴士；美国商务部可基于国家安全考量无限期延长。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_065204.png%3Fitok%3DR5Mx5ZK6&q=75" alt="美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。（图：美联社）"></div>
 
-8world
+美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。（图：美联社）
 
-- [x] 简体 繁体
+美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。
 
-- [x]
+路透社报道，美国众议院以405票对7票的压倒性多数通过法案，禁止那些主要在中国设计、开发、制造或由中国供应且配备通信软件的车辆，进入美国市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+参议院前一天已一致通过法案。法案将交由总统特朗普签署生效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+法案也规定，最迟在2032年将禁令扩大到中国重型货车和巴士。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+这是美国数十年来汽车业最重大的立法举措。法案授权美国商务部基于国家安全考量，无限期延长禁令。这意味着，中国汽车可能在未来几十年内，都无法进入全球利润最丰厚的美国汽车市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 7: 8world Telegram"></div><p align="center"><em>Image 7: 8world Telegram</em></p>
+分析认为，新政策将进一步巩固美国作为全球汽车制造商首选投资目的地的地位。不过，有业界人士担心，过度保护美国汽车业，可能削弱车商的创新动力和竞争力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 8: 8world Weibo"></div><p align="center"><em>Image 8: 8world Weibo</em></p>
+標籤：中国汽车、chinese car ban、禁令、美国
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 9: 8world Instagram"></div><p align="center"><em>Image 9: 8world Instagram</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 10: 8world Tiktok"></div><p align="center"><em>Image 10: 8world Tiktok</em></p>
+---
+### 美商务部长称晶片走私难以杜绝 黄乐料很快被起诉
 
-可以玩游戏啦
+*2026-12-17 23:42｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 23: Weather Icon"></div><p align="center"><em>Image 23: Weather Icon</em></p>
+摘要：美国商务部长卢特尼克在参议院听证会上称，防止英伟达晶片流入中国的努力难以完全杜绝走私。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 24: Weather Icon"></div><p align="center"><em>Image 24: Weather Icon</em></p>
+他预计黄仁勋过去的中国籍婚外情对象黄乐将很快被起诉；黄乐涉嫌为中国情报部门效力。
 
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+卢特尼克此前被指无视有关英伟达与新加坡企业超速国际联系的警告，后者被指把英伟达高端晶片转运到中国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 25: Search logo"></div><p align="center"><em>Image 25: Search logo</em></p>
+本摘要由AI辅助生成，仅供参考
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 26: 8world News Logo"></div><p align="center"><em>Image 26: 8world News Logo</em></p>
+---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 27: 8world Entlife Logo"></div><p align="center"><em>Image 27: 8world Entlife Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_234515.png%3Fitok%3DGWA5DiQd&q=75" alt="美国商务部长卢特尼克。（图：路透社）"></div><p align="center"><em>美国商务部长卢特尼克。（图：路透社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 28: 8world SoYoung Logo"></div><p align="center"><em>Image 28: 8world SoYoung Logo</em></p>
+美国商务部长卢特尼克在参议院接受质询时强调，走私行为难以杜绝，并预料中国籍婚外情对象黄乐很快会被起诉。
 
-NOW READING
+《纽约时报》报道，卢特尼克在美国参议院听证会上，就英伟达（Nvidia）以及商务部为防止晶片流入中国所采取的措施接受参议员质询，态度强硬，直言：“走私确实会发生。”
 
-听新闻
+卢特尼克也表示，他预计英伟达总裁黄仁勋过去的一名中国籍婚外情对象黄乐将“很快、很快”受到起诉。这名女子涉嫌为中国情报部门效力。
 
-我要听
+，而超速国际被指将英伟达的高端晶片转运到中国。
 
-正在听
-
-暂停
-
-1:15 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 29: 词典"></div><p align="center"><em>Image 29: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 发布: 18 Dec 2026 08:01 * 更新: 19分钟前
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t085133z_332171888_rc20wkafe0kx_rtrmadp_3_usa-trump-epstein-law.jpg%3Fitok%3DAjjL_uu2&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
-
-2026年4月24日，有民众将爱泼斯坦与特朗普的旧时合影被投射在华盛顿希尔顿酒店外墙上。（图：路透社）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-1 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-Read More
-
-美国总统特朗普和美国国会，再次就公开已故富豪爱泼斯坦（Jeffrey Epstein）相关档案的问题正面交锋。
-
-特朗普刚在星期四凌晨之前行使总统否决权，否决要求进一步公开爱泼斯坦相关档案的法案，但有关否决隔天就被参、众两院推翻。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 34: ads-default-brand-logo"></div><p align="center"><em>Image 34: ads-default-brand-logo</em></p>
-
-这是美国国会两院五年来首次都同意推翻总统的否决权。这也意味，有关法案将即日起自动生效。
-
-众议院率先以415对5票，推翻特朗普的否决，接着，参议院再以98对1票，以压倒性的姿态推翻了否决。
-
-《法新社》指出，这对特朗普的权威是重大打击，也显示民主党在中期选举后掌握国会控制权，特朗普将无可避免地成为“跛脚鸭总统”。
-
-另一方面，美国国会推翻特朗普的否决后，美国司法部长布兰奇扬言，将对公开爱泼斯坦档案的新法案提出司法挑战，意味围绕爱泼斯坦的争议将进一步拖延下去。
-
-有媒体认为，布兰奇的言论是特朗普政府阻挡有关法案的策略之一。
-
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 39: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 39: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 40: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 40: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 41: 20261217_PIE_accident"></div><p align="center"><em>Image 41: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 42: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 42: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-* 国际
-
-17/12/2026 17:02
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3D1frnOqcn&q=75" alt="Image 43: 15岁少女嫌犯获准有条件释放 回家候审"></div><p align="center"><em>Image 43: 15岁少女嫌犯获准有条件释放 回家候审</em></p>
-
-* 新加坡
-
-17/12/2026 06:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3Df0lfollj&q=75" alt="Image 44: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>Image 44: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
-
-17/12/2026 09:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fdurian.jpeg%3Fitok%3Dwx7RhZuQ&q=75" alt="Image 45: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿"></div><p align="center"><em>Image 45: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿</em></p>
-
-* 东南亚
-
-17/12/2026 05:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 46: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 46: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
-
-16/12/2026 21:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjapan.jpg%3Fitok%3DkjwN5Axr&q=75" alt="Image 47: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评"></div><p align="center"><em>Image 47: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评</em></p>
-
-* 中港台
-
-16/12/2026 04:42
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612china.jpg%3Fitok%3D2vmsb6yU&q=75" alt="Image 48: 单亲母亲卖淫逾20年供三女深造 因19新元收费纠纷遭勒毙"></div><p align="center"><em>Image 48: 单亲母亲卖淫逾20年供三女深造 因19新元收费纠纷遭勒毙</em></p>
-
-18/12/2026 07:45
-
-18/12/2026 07:02
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-18/12/2026 07:53
-
-17/12/2026 23:58
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 67: Brand logo for 8world"></div><p align="center"><em>Image 67: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 71: Screenshots of 8world app interface"></div><p align="center"><em>Image 71: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797554142362&response_time=111&recs=8world-3373506%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373276%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373461%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373216%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372671%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372236%7Carticle_8world_web_pv100_12h_nwgt_ranker%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=b428001d-82aa-4a5f-88e1-58404fa8d72b&iiqpciddate=1797554142621&tsrnd=158_1797554142622&vrref=&jsver=5.082" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
+標籤：卢特尼克、黄仁勋婚外情、黄仁勋、Jensen Huang、Alice Huang、英伟达、NVIDIA、黄乐
 
 
 ---
 ### 东京星期天或迎来本季初雪 市区出现明显积雪可能性不大
 
-*2026-12-17 23:46*
+*2026-12-17 23:46｜8world*
 
-摘要：[x] 简体 繁体
+日本东京可能在来临的星期天（20日）迎来今年冬季的首场降雪。《日本时报》（The Japan Times）引述私营气象预报机构Weathernews的报道说，随着雨势增强、气温下降，东京市中心地区的降雨可能在星期天下午转为降雪。据报道，草地和屋顶可能覆上一层薄雪，但目前东京市区出现明显积雪的可能性仍不大。日本气象厅的数据显示，东京上一次录得超过1公分的积雪是在2004年12月。报道也指出，东京都市圈部分地区的降雪可能持续到星期一（21日）清晨，日本东北地区北部的低洼地区和新潟县（Niigata）预计也会出现积雪。低气压系统带来冷空气 路径微变或影响降雪一个伴随锋面的低气压系统预计将在星期六（19日）至星期天（20日）期间，向东北方向移动至本州（Honshu）南岸外海，并将冷空气带入关东（Kanto）地区。关东地区附近海拔约1500米处的气温预计将降至零下3摄氏度以下，达到关东平原可能出现降雪的气温门槛。不过，气象预报员警告，即使低气压系统的移动路径和强度出现轻微变化，也可能大幅影响降雪概率和积雪量。如果系统的移动路径太靠近海岸，就会带来较暖的空气，导致降雨或雨夹雪；如果路径过于偏向外海，则会抑制降水。如果系统沿着有利于降雪的路径移动，仍可能出现大雪。宇都宫率先迎来初雪位于栃木县（Tochigi）的宇都宫市（Utsunomiya）昨天（16日）录得本季首场降雪，成为关东地区首个迎来本季初雪的地点。Weathernews警告，从关东甲信地区（Kanto-Koshin）到日本东北地区的内陆和山区尤其可能因降雪而出现交通受阻的情况，并敦促居民在周末来临之际关注最新天气信息。
+
+摘要：东京市中心20日下午可能迎来今冬首场降雪，但市区明显积雪可能性不大。
+
+东京都市圈部分地区降雪或持续至21日清晨；东北北部低洼地区和新潟县预计有积雪。
+
+低气压路径和强度微变可能大幅影响降雪和积雪量；当局提醒内陆和山区注意交通受阻。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_5.png%3Fitok%3D-JL94xrT&q=75" alt="示意图。（图：共同社）"></div><p align="center"><em>示意图。（图：共同社）</em></p>
 
-8world
+日本东京可能在来临的星期天（ 20 日）迎来今年冬季的首场降雪。
 
-- [x] 简体 繁体
+《日本时报》（ The Japan Times ）引述私营气象预报机构 Weathernews 的报道说，随着雨势增强、气温下降，东京市中心地区的降雨可能在星期天下午转为降雪。
 
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 8: 8world Telegram"></div><p align="center"><em>Image 8: 8world Telegram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 9: 8world Weibo"></div><p align="center"><em>Image 9: 8world Weibo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 10: 8world Instagram"></div><p align="center"><em>Image 10: 8world Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 11: 8world Tiktok"></div><p align="center"><em>Image 11: 8world Tiktok</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 24: Weather Icon"></div><p align="center"><em>Image 24: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 25: Weather Icon"></div><p align="center"><em>Image 25: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 26: Search logo"></div><p align="center"><em>Image 26: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 27: 8world News Logo"></div><p align="center"><em>Image 27: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 28: 8world Entlife Logo"></div><p align="center"><em>Image 28: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 29: 8world SoYoung Logo"></div><p align="center"><em>Image 29: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-2:13 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 30: 词典"></div><p align="center"><em>Image 30: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 国际
-
-* 发布: 17 Dec 2026 23:52 * 更新: 8小时前
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_5.png%3Fitok%3D-JL94xrT&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
-
-示意图。（图：共同社）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-2 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-Read More
-
-日本东京可能在来临的星期天（20 日）迎来今年冬季的首场降雪。
-
-《日本时报》（The Japan Times）引述私营气象预报机构 Weathernews 的报道说，随着雨势增强、气温下降，东京市中心地区的降雨可能在星期天下午转为降雪。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 35: ads-default-brand-logo"></div><p align="center"><em>Image 35: ads-default-brand-logo</em></p>
-
-据报道，草地和屋顶可能复上一层薄雪，但目前东京市区出现明显积雪的可能性仍不大。
+据报道，草地和屋顶可能覆上一层薄雪，但目前东京市区出现明显积雪的可能性仍不大。
 
 日本气象厅的数据显示，东京上一次录得超过 1 公分的积雪是在 2004 年 12 月。
 
-报道也指出，东京都市圈部分地区的降雪可能持续到星期一（21 日）清晨，日本东北地区北部的低洼地区和新潟县（Niigata）预计也会出现积雪。
+报道也指出，东京都市圈部分地区的降雪可能持续到星期一（ 21 日）清晨，日本东北地区北部的低洼地区和新潟县（ Niigata ）预计也会出现积雪。
 
-一个伴随锋面的低气压系统预计将在星期六（19 日）至星期天（20 日）期间，向东北方向移动至本州（Honshu）南岸外海，并将冷空气带入关东（Kanto）地区。
+一个伴随锋面的低气压系统预计将在星期六（ 19 日）至星期天（ 20 日）期间，向东北方向移动至本州（ Honshu ）南岸外海，并将冷空气带入关东（ Kanto ）地区。
 
 关东地区附近海拔约 1500 米处的气温预计将降至零下 3 摄氏度以下，达到关东平原可能出现降雪的气温门槛。
 
@@ -1578,289 +1186,47 @@ Read More
 
 如果系统的移动路径太靠近海岸，就会带来较暖的空气，导致降雨或雨夹雪；如果路径过于偏向外海，则会抑制降水。如果系统沿着有利于降雪的路径移动，仍可能出现大雪。
 
-位于栃木县（Tochigi）的宇都宫市（Utsunomiya）昨天（16 日）录得本季首场降雪，成为关东地区首个迎来本季初雪的地点。
+位于栃木县（ Tochigi ）的宇都宫市（ Utsunomiya ）昨天（ 16 日）录得本季首场降雪，成为关东地区首个迎来本季初雪的地点。
 
-Weathernews 警告，从关东甲信地区（Kanto-Koshin）到日本东北地区的内陆和山区尤其可能因降雪而出现交通受阻的情况，并敦促居民在周末来临之际关注最新天气信息。
+Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地区的内陆和山区尤其可能因降雪而出现交通受阻的情况，并敦促居民在周末来临之际关注最新天气信息。
 
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 41: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 41: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 42: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 42: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 43: 20261217_PIE_accident"></div><p align="center"><em>Image 43: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 44: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 44: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-17/12/2026 17:25
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_072128.png%3Fitok%3DJe0Gg4tv&q=75" alt="Image 45: 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施"></div><p align="center"><em>Image 45: 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施</em></p>
-
-* 新加坡
-
-17/12/2026 06:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3Df0lfollj&q=75" alt="Image 46: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>Image 46: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
-
-* 东南亚
-
-17/12/2026 05:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 47: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 47: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
-
-16/12/2026 21:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjapan.jpg%3Fitok%3DkjwN5Axr&q=75" alt="Image 48: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评"></div><p align="center"><em>Image 48: 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评</em></p>
-
-17/12/2026 00:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_143958.png%3Fitok%3Dsr58bOWU&q=75" alt="Image 49: 泛岛快速公路发生连环车祸 36岁轿车司机送院并助查"></div><p align="center"><em>Image 49: 泛岛快速公路发生连环车祸 36岁轿车司机送院并助查</em></p>
-
-16/12/2026 09:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612japan.jpg%3Fitok%3DqpfMtihR&q=75" alt="Image 50: 日本螃蟹料理餐馆贴告示 拒接新加坡等四地食客惹议"></div><p align="center"><em>Image 50: 日本螃蟹料理餐馆贴告示 拒接新加坡等四地食客惹议</em></p>
-
-18/12/2026 07:45
-
-18/12/2026 07:02
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-18/12/2026 07:53
-
-17/12/2026 23:58
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 69: Brand logo for 8world"></div><p align="center"><em>Image 69: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 73: Screenshots of 8world app interface"></div><p align="center"><em>Image 73: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556562154&response_time=109&recs=8world-3373526%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373276%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373216%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372671%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372881%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372456%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=0388312c-d86a-4846-b47a-a93c392e8883&iiqpciddate=1797556561554&tsrnd=818_1797556561554&vrref=&jsver=5.082" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
+標籤：日本、Japan、东京、Tokyo、冬季、winter temperature、降雪、snow
 
 
 ---
 ### 英国研拟建议家长 勿让11岁以下孩童使用智能手机
 
-*2026-12-17 23:38*
+*2026-12-17 23:38｜8world*
 
-摘要：[x] 简体 繁体
+英国政府研拟推出新指引，建议家长不要给11岁以下的孩童使用智慧型手机。路透社报道，英国首相伯纳姆称，智能手机令人上瘾，也是孩童与父母之间发生冲突的来源。当被问及是否考虑禁止小学年龄的孩童使用智能手机时，伯纳姆说：“这更多是一项指导，但我们并不避讳这些问题。”据早前报道，英国将从明年5月起，禁止16岁以下人士使用社交媒体。英国政府此前也表示希望更进一步，劝阻家长不要给较年幼的孩童智能手机。英国政府援引英国通信管理局（Ofcom）今年5月公布的数据显示，儿童智能手机拥有率从10岁孩童的56%急剧上升至11岁孩童的83%，显示国小升国中的阶段，是许多家长感到压力而为孩子购买第一支手机的关键转折点。在英格兰，政府已发布指导，鼓励学校在整个上学日禁止使用手机，这与全球趋势一致。联合国教科文组织今年3月发布的《全球教育监测报告》显示，全球超过一半国家已对校园使用手机实施全国性限制，高于2023年的不到四分之一。
+
+摘要：英国政府研拟新指引，建议家长不要让11岁以下孩童使用智能手机。
+
+首相伯纳姆称，智能手机易成瘾，也可能引发亲子冲突；指引并非禁令。
+
+英国明年5月起将禁16岁以下人士使用社交媒体，英格兰也鼓励学校全天禁用手机。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 7: 8world Telegram"></div><p align="center"><em>Image 7: 8world Telegram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 8: 8world Weibo"></div><p align="center"><em>Image 8: 8world Weibo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 9: 8world Instagram"></div><p align="center"><em>Image 9: 8world Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 10: 8world Tiktok"></div><p align="center"><em>Image 10: 8world Tiktok</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 23: Weather Icon"></div><p align="center"><em>Image 23: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 24: Weather Icon"></div><p align="center"><em>Image 24: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 25: Search logo"></div><p align="center"><em>Image 25: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 26: 8world News Logo"></div><p align="center"><em>Image 26: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 27: 8world Entlife Logo"></div><p align="center"><em>Image 27: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 28: 8world SoYoung Logo"></div><p align="center"><em>Image 28: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-1:24 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 29: 词典"></div><p align="center"><em>Image 29: 词典</em></p>
-
-字号
-
-收藏 分享
-
-* 国际
-
-* 发布: 17 Dec 2026 23:42 * 更新: 8小时前
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F2025-10-17_18h04_46.png%3Fitok%3Dz2n5jSYN&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
-
-示意图。（图：iStock）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-1 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-收藏 收藏
-
-分享
-
-Read More
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F2025-10-17_18h04_46.png%3Fitok%3Dz2n5jSYN&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 英国政府研拟推出新指引，建议家长不要给 11 岁以下的孩童使用智慧型手机。
 
 路透社报道，英国首相伯纳姆称，智能手机令人上瘾，也是孩童与父母之间发生冲突的来源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 34: ads-default-brand-logo"></div><p align="center"><em>Image 34: ads-default-brand-logo</em></p>
-
-当被问及是否考虑禁止小学年龄的孩童使用智能手机时，伯纳姆说：“这更多是一项指导，但我们并不避讳这些问题。”
+当被问及是否考虑禁止小学年龄的孩童使用智能手机时，伯纳姆说： “ 这更多是一项指导，但我们并不避讳这些问题。 ”
 
 据早前报道 ，英国将从明年 5 月起，禁止 16 岁以下人士使用社交媒体。英国政府此前也表示希望更进一步，劝阻家长不要给较年幼的孩童智能手机。
 
-英国政府援引英国通信管理局（Ofcom）今年 5 月公布的数据显示，儿童智能手机拥有率从 10 岁孩童的 56%急剧上升至 11 岁孩童的 83%，显示国小升国中的阶段，是许多家长感到压力而为孩子购买第一支手机的关键转折点。
+英国政府援引英国通信管理局（ Ofcom ）今年 5 月公布的数据显示，儿童智能手机拥有率从 10 岁孩童的 56% 急剧上升至 11 岁孩童的 83% ，显示国小升国中的阶段，是许多家长感到压力而为孩子购买第一支手机的关键转折点。
 
 在英格兰，政府已发布指导，鼓励学校在整个上学日禁止使用手机，这与全球趋势一致。
 
 联合国教科文组织今年 3 月发布的《全球教育监测报告》显示，全球超过一半国家已对校园使用手机实施全国性限制，高于 2023 年的不到四分之一。
 
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 39: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 39: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 40: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 40: 261217_man smuggle 4 birds into Singapore</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 41: 20261217_PIE_accident"></div><p align="center"><em>Image 41: 20261217_PIE_accident</em></p>
-
-40s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 42: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 42: 20261217_LeeJaeMyungGift_vod1</em></p>
-
-* 新加坡
-
-17/12/2026 06:23
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3Df0lfollj&q=75" alt="Image 43: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>Image 43: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
-
-* 中港台
-
-16/12/2026 04:42
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612china.jpg%3Fitok%3D2vmsb6yU&q=75" alt="Image 44: 单亲母亲卖淫逾20年供三女深造 因19新元收费纠纷遭勒毙"></div><p align="center"><em>Image 44: 单亲母亲卖淫逾20年供三女深造 因19新元收费纠纷遭勒毙</em></p>
-
-16/12/2026 09:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612japan.jpg%3Fitok%3DqpfMtihR&q=75" alt="Image 45: 日本螃蟹料理餐馆贴告示 拒接新加坡等四地食客惹议"></div><p align="center"><em>Image 45: 日本螃蟹料理餐馆贴告示 拒接新加坡等四地食客惹议</em></p>
-
-17/12/2026 01:00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fimg_8434_0.jpeg%3Fitok%3DzpjHmoNG&q=75" alt="Image 46: 剑桥N水准会考成绩放榜 近77%普通学术源流考生符合升中五资格"></div><p align="center"><em>Image 46: 剑桥N水准会考成绩放榜 近77%普通学术源流考生符合升中五资格</em></p>
-
-* 东南亚
-
-17/12/2026 05:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 47: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 47: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
-
-16/12/2026 06:53
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612jensen.jpeg%3Fitok%3DYMfAt9lM&q=75" alt="Image 48: 黄仁勋国会闭门听证再爆料 承认与斯洛文尼亚籍女子有染"></div><p align="center"><em>Image 48: 黄仁勋国会闭门听证再爆料 承认与斯洛文尼亚籍女子有染</em></p>
-
-18/12/2026 07:45
-
-18/12/2026 07:02
-
-17/12/2026 23:14
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-18/12/2026 07:53
-
-17/12/2026 23:58
-
-17/12/2026 22:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 67: Brand logo for 8world"></div><p align="center"><em>Image 67: Brand logo for 8world</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 71: Screenshots of 8world app interface"></div><p align="center"><em>Image 71: Screenshots of 8world app interface</em></p>
-
-✓
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797556560983&response_time=123&recs=8world-3373276%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372236%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372456%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372941%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3373216%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3372351%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=7fbc1e3c-4b40-4b69-aa30-3c37d4a2c899&iiqpciddate=1797556560821&tsrnd=236_1797556560821&vrref=&jsver=5.082" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D77ebf38a-170c-4cb6-a740-46a4aa1256b2-1797554138918%26meid%3D31e5a25f-7fee-4e5a-8180-17c5520e0f62%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dd398fed7-293d-4d3d-bc51-2a4702094bde%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373561%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fworld%252Fdonald-trump-in-jeffrey-epstein-case-3373561%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
+標籤：英国、United Kingdom、孩童、children、智慧型手机、smartphone
 
 
 ---
@@ -1915,82 +1281,6 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 工会则表示若政府单方面决定搬迁，他们将发动罢工。
 
 標籤：抗议活动、韩国央行、首尔、世宗市
-
-
----
-### 美国参议院通过法案 禁中国汽车进入市场至少至2042年
-
-*2026-12-17 19:05｜8world*
-
-摘要：美国参议院一致通过法案，拟全面禁止中国汽车进入美国市场，禁令至少持续到2042年。
-
-法案涵盖主要由中国设计、制造或供应且配备通信软件的车辆，并允许商务部以国家安全为由无限期延长禁令。
-
-众议院将表决后交由特朗普签署；中国坚决反对，称将维护中国企业合法权益。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-美国参议院一致通过一项法案，全面禁止中国汽车进入美国市场，禁令至少持续到2042年。中国表示将密切关注事态发展，并敦促美国为双边经贸关系营造良好环境。
-
-这项法案将禁止那些主要在中国设计、开发、制造或由中国供应且配备通信软件的车辆进入美国市场。法案也允许美国商务部以国家安全为由，无限期延长禁令。同时进一步限制中国企业持有美国汽车公司的股份，法案也要求最迟在2032年，针对这项禁令范围扩大到重型卡车和巴士。
-
-美国众议院将在当地时间星期四早上对法案进行最终表决，之后提交给特朗普总统签署后才能生效。
-
-中国外交部表示坚决反对这项法案，并将采取措施维护中国企业的合法权益。
-
-中国外交部发言人郭嘉昆说：“中方敦促美方尊重市场经济规律，停止泛化国家安全概念，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。”
-
-有议员表示法案将保护美国消费者，以及美国汽车行业免受中国汽车竞争。不过专家表示由于中国汽车品牌在美国市场的直接业务规模不大，而在美国销售的中国制造车型也十分有限，新措施短期内不太可能产生重大影响。
-
-標籤：美国参议院、中国汽车、US Senate、美国市场
-
-
----
-### 印度煤矿爆炸死亡升至33人 约60人失踪
-
-*2026-12-17 19:35｜8world*
-
-印度阿桑索尔一座煤矿发生爆炸，约60名矿工被困井下，累计死亡人数增至33人。路透社报道，这座煤矿于星期天（13日）发生爆炸，随着救援人员又寻获15具遗体，累计死亡人数增至33人。专家指出，涉事矿井多个区域的一氧化碳（Carbon monoxide）浓度已超过允许上限的40倍，而救援人员和当地官员则表示，搜寻到任何生还者的机会很低。当地警方也说，救援人员仍面临有毒气体和残骸的威胁，而控制气体的工作已完成约60%。八队井下施救 遗体靠DNA辨认印度联邦政府已紧急增派更多救援人员协助救援工作，一支澳大利亚的救援队也于昨晚（16日）加入行动。涉事煤矿运营者之一的东部煤田有限公司（Eastern Coalfields Ltd）说，目前有八支救援队部署在井下施救。由于罹难者遗体已腐烂，当局正通过脱氧核糖核酸（DNA）检测和血液样本，辨认已寻获的遗体。西孟加拉邦首席部长苏文杜·阿迪卡里（Suvendu Adhikari）昨晚（16日）在记者会上表示，估计约有60人因煤矿爆炸而下落不明。若失踪工人无一幸存，这场灾难可能成为印度自1995年以来最严重的煤矿事故。据报道，当时位于比哈尔邦（Bihar）的贾坎德邦（Jharkhand）一座矿井的地下区域被水淹没，导致64名矿工死亡。家属矿区苦等 工会指通风失灵仍爆破报道也指，被困矿工家属自星期天（13日）起一直在矿区等待，部分亲属则急忙确认亲人是否在已寻获并被送往医院的遗体中。全印度煤矿工人联合会（All India Coal Workers’ Federation）指称，尽管涉事矿井主通风系统已失灵约7小时，且管理层无视工人关于易燃气体的警告，仍进行爆破采煤。涉事煤矿运营者东部煤田有限公司与Innovative Mining Projects暂未对指控置评。
-
-摘要：印度阿桑索尔一座煤矿13日爆炸，约60名矿工被困，死亡人数增至33人。
-
-矿井多处一氧化碳浓度超标40倍，救援人员和地方官员称生还机会很低。
-
-印度增派救援人员，澳大利亚救援队16日晚加入；8支队伍在井下施救，遗体需脱氧核糖核酸辨认。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-印度阿桑索尔一座煤矿发生爆炸，约 60 名矿工被困井下，累计死亡人数增至 33 人。
-
-路透社报道，这座煤矿于星期天（ 13 日）发生爆炸，随着救援人员又寻获 15 具遗体，累计死亡人数增至 33 人。
-
-专家指出，涉事矿井多个区域的一氧化碳（ Carbon monoxide ）浓度已超过允许上限的 40 倍，而救援人员和当地官员则表示，搜寻到任何生还者的机会很低。
-
-当地警方也说，救援人员仍面临有毒气体和残骸的威胁，而控制气体的工作已完成约 60% 。
-
-印度联邦政府已紧急增派更多救援人员协助救援工作，一支澳大利亚的救援队也于昨晚（ 16 日）加入行动。
-
-涉事煤矿运营者之一的东部煤田有限公司（ Eastern Coalfields Ltd ）说，目前有八支救援队部署在井下施救。
-
-由于罹难者遗体已腐烂，当局正通过脱氧核糖核酸（ DNA ）检测和血液样本，辨认已寻获的遗体。
-
-西孟加拉邦首席部长苏文杜 · 阿迪卡里（ Suvendu Adhikari ）昨晚（ 16 日）在记者会上表示，估计约有 60 人因煤矿爆炸而下落不明。
-
-若失踪工人无一幸存，这场灾难可能成为印度自 1995 年以来最严重的煤矿事故。
-
-据报道，当时位于比哈尔邦（ Bihar ）的贾坎德邦（ Jharkhand ）一座矿井的地下区域被水淹没，导致 64 名矿工死亡。
-
-报道也指，被困矿工家属自星期天（ 13 日）起一直在矿区等待，部分亲属则急忙确认亲人是否在已寻获并被送往医院的遗体中。
-
-全印度煤矿工人联合会（ All India Coal Workers’ Federation ）指称，尽管涉事矿井主通风系统已失灵约 7 小时，且管理层无视工人关于易燃气体的警告，仍进行爆破采煤。
-
-涉事煤矿运营者东部煤田有限公司与 Innovative Mining Projects 暂未对指控置评。
-
-標籤：印度、India、煤矿场、coal mine、爆炸、blasts
 
 
 ---
@@ -2485,6 +1775,34 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 当酮体在血液中大量积聚，导致血液酸性增加，就可能引发酮症酸中毒。
 
 標籤：中国、china、女子、减肥、注射、中毒
+
+
+---
+### 人工智能及科技股走强 美国纳斯达克指数大涨逾4%
+
+*2026-12-18 07:29｜8world*
+
+股市动态：人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨超过4%，闭市报2万4420点，全天涨幅将近972点。其中，英伟达的股价飙涨11.7%，这是上个月23日公司首席执行官黄仁勋复职以来的最大涨幅。道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
+
+摘要：人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨逾4%，收报2万4420点。
+
+英伟达股价飙涨11.7%，为黄仁勋上月23日复职以来最大涨幅。
+
+道琼斯工商指数涨1057点，报近4万8974点；标普500指数涨223点，报近7197点。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t180430z_699339342_rc24uoaxu87u_rtrmadp_3_global-markets.jpg%3Fitok%3DiBDwtj39&q=75" alt="人工智能及科技股走强。（图：路透社）"></div><p align="center"><em>人工智能及科技股走强。（图：路透社）</em></p>
+
+人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨超过4%，闭市报2万4420点，全天涨幅将近972点。
+
+其中，英伟达的股价飙涨11.7%，这是上个月23日公司首席执行官黄仁勋复职以来的最大涨幅。
+
+道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
+
+標籤：华尔街股市、Wall Street stock、stock market、美国
 
 
 ---
