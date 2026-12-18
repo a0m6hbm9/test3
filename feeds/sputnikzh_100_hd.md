@@ -154,13 +154,13 @@ MIA „Rossiya Segodnya“
 
 Permanent Mission of Russia to the EU
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/04/18/1070939910_0:19:1024:595_1920x0_80_0_0_c5913974260274f0b83108805282e1d6.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯常驻欧盟代表处 - 俄罗斯卫星通讯社, 1920, 18.12.2026"></div><p align="center"><em>俄罗斯常驻欧盟代表处 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F18%2F1070939910_0%3A19%3A1024%3A595_1920x0_80_0_0_098ea25e48cba81020aec5620c7cea46.jpg.webp&q=75" alt="俄罗斯常驻欧盟代表处 - 俄罗斯卫星通讯社, 1920, 18.12.2026"></div><p align="center"><em>俄罗斯常驻欧盟代表处 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄罗斯卫星通讯社布鲁塞尔电 卫星通讯社获悉俄罗斯常驻欧盟代表团的一份评论表示，欧盟正严重侵犯第三国的主权，仅因为它们与俄罗斯保持着互利关系，就企图惩罚这些国家。
 
 俄罗斯常驻代表团表示：“尽管采取的单方面强制措施明显缺乏合法性，但它仍竭力赋予这些措施域外效力，旨在“惩罚”那些正与我国发展互利关系的国家。此举严重侵犯了第三国的主权。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/01/0b/1069261389_0:410:3072:1639_1920x0_80_0_0_39657a7730db88af5ef47ce422c86cdd.jpg?w=1200&ssl=1&quality=75" alt="北京 - 俄罗斯卫星通讯社, 1920, 12.06.2026"></div><p align="center"><em>北京 - 俄罗斯卫星通讯社, 1920, 12.06.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F01%2F0b%2F1069261389_0%3A410%3A3072%3A1639_1920x0_80_0_0_56c373ff412e0a1a4d00c654fa40df73.jpg.webp&q=75" alt="北京 - 俄罗斯卫星通讯社, 1920, 12.06.2026"></div><p align="center"><em>北京 - 俄罗斯卫星通讯社, 1920, 12.06.2026</em></p>
 
 欧盟对俄新制裁波及中国实体，中国时政评论家：长臂管辖是虚伪双标
 
@@ -896,22 +896,6 @@ G20迈阿密峰会以“能源充裕”取代“能源转型”作为核心议�
 
 
 ---
-### 中国启用太空安全应急处置控制中心和国家空间目标监视中心
-
-*2026-12-17 12:13｜俄罗斯卫星通讯社*
-
-据央视新闻报道，中国国家太空安全应急处置控制中心和国家空间目标监视中心近日正式挂牌运行。前者主要负责中国航天器太空活动安全监管和太空安全事件协调处置等工作，后者主要负责空间目标监视有关工作。
-
-报道称，这两个中心将秉持在外空领域推动构建人类命运共同体的理念，同各国开展航天交流与合作，提高外空危机管控和综合治理效能，统筹航天器频轨资源规划布局，强化空间态势感知资源融合，为和平探索和利用外层空间贡献中国力量。
-
-中国高度重视外空安全治理工作。此前，中国已同20余个主要国家以及国际空间组织机构建立航天器避碰协调联络渠道，协同外方顺利开展200余次避碰协调工作，为维护航天器在轨安全稳定运行做出贡献。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101728%2F31%2F1017283197_0%3A224%3A1280%3A736_1920x0_80_0_0_3733e32e56e4afbcac9b2fa68c856f3d.jpg&q=75" alt="玉米粒 - 俄罗斯卫星通讯社, 1920, 27.09.2026"></div><p align="center"><em>玉米粒 - 俄罗斯卫星通讯社, 1920, 27.09.2026</em></p>
-
-標籤：中国、航天、太空、安全、监视
-
-
----
 ### 白俄罗斯总统：第三次世界大战必将是最后一场战争
 
 *2026-12-17 18:43｜更新：2026-12-18 00:34｜俄罗斯卫星通讯社*
@@ -926,11 +910,27 @@ G20迈阿密峰会以“能源充裕”取代“能源转型”作为核心议�
 
 全人民大会是人民政权最高代表机构。大会会议于12月17日至18日在明斯克举行，共有1100余名代表参加。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0c/1074627331_0:114:1024:524_1920x0_80_0_0_676581245f9321c8f9235a6e381e805f.jpg.webp?w=1200&ssl=1&quality=75" alt="斯洛伐克籍欧洲议会议员卢博什·布拉哈 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>斯洛伐克籍欧洲议会议员卢博什·布拉哈 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0c%2F1074627331_0%3A114%3A1024%3A524_1920x0_80_0_0_07fda7d20a4e1be8ff967421c66d2a46.jpg&q=75" alt="斯洛伐克籍欧洲议会议员卢博什·布拉哈 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>斯洛伐克籍欧洲议会议员卢博什·布拉哈 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 欧洲议员：派遣西方军队到乌克兰可能会演变成核战争
 
 標籤：白俄罗斯、国际、战争
+
+
+---
+### 中国启用太空安全应急处置控制中心和国家空间目标监视中心
+
+*2026-12-17 12:13｜俄罗斯卫星通讯社*
+
+据央视新闻报道，中国国家太空安全应急处置控制中心和国家空间目标监视中心近日正式挂牌运行。前者主要负责中国航天器太空活动安全监管和太空安全事件协调处置等工作，后者主要负责空间目标监视有关工作。
+
+报道称，这两个中心将秉持在外空领域推动构建人类命运共同体的理念，同各国开展航天交流与合作，提高外空危机管控和综合治理效能，统筹航天器频轨资源规划布局，强化空间态势感知资源融合，为和平探索和利用外层空间贡献中国力量。
+
+中国高度重视外空安全治理工作。此前，中国已同20余个主要国家以及国际空间组织机构建立航天器避碰协调联络渠道，协同外方顺利开展200余次避碰协调工作，为维护航天器在轨安全稳定运行做出贡献。
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101728/31/1017283197_0:224:1280:736_1920x0_80_0_0_3733e32e56e4afbcac9b2fa68c856f3d.jpg?w=1200&ssl=1&quality=75" alt="玉米粒 - 俄罗斯卫星通讯社, 1920, 27.09.2026"></div><p align="center"><em>玉米粒 - 俄罗斯卫星通讯社, 1920, 27.09.2026</em></p>
+
+標籤：中国、航天、太空、安全、监视
 
 
 ---
@@ -1710,7 +1710,7 @@ MIA „Rossiya Segodnya“
 
 别洛乌索夫表示，“此外，乌军的作战潜力大幅下降。乌军折损超44万人，损失武器装备26万余件。与此同时，的动员仅补充了23万人，略高于折损人数的一半。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0c/1074627331_0:114:1024:524_1920x0_80_0_0_07fda7d20a4e1be8ff967421c66d2a46.jpg?w=1200&ssl=1&quality=75" alt="斯洛伐克籍欧洲议会议员卢博什·布拉哈 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>斯洛伐克籍欧洲议会议员卢博什·布拉哈 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0c%2F1074627331_0%3A114%3A1024%3A524_1920x0_80_0_0_07fda7d20a4e1be8ff967421c66d2a46.jpg&q=75" alt="斯洛伐克籍欧洲议会议员卢博什·布拉哈 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>斯洛伐克籍欧洲议会议员卢博什·布拉哈 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 欧洲议员：派遣西方军队到乌克兰可能会演变成核战争
 
@@ -2296,6 +2296,30 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 德国选择党：欧洲在国际政治上已被边缘化
+
+*2026-12-18 09:23｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社柏林12月18日电 德国选择党联邦议院党团副主席马库斯·弗罗恩迈尔表示，深圳亚太经合组织峰会和二十国集团峰会清楚表明，欧洲在国际政治中已退居次要地位。
+
+弗罗恩迈尔在接受瑞士《世界周刊》采访时评论了11月亚太经合组织峰会——其间举行了俄中美领导人会晤——以及二十国集团峰会，俄罗斯总统普京在峰会上通过视频发言。
+
+弗罗恩迈尔说：“或许可以断定，欧洲人实际上已被边缘化。”
+
+他指出，德国方面错过了积极发展与美国和俄罗斯关系的机遇窗口。据他说，现在德国只能眼看着俄罗斯、中国和美国之间的联系不断加强。
+
+弗罗恩迈尔强调称：“一切都围绕这个（三国组成的——编者注）中心集中，而欧洲继续越来越失去自己的意义。”
+
+G20峰会于12月14日至15日在迈阿密举行，是美国2026年担任主席国期间的收官活动。
+
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/1b/1074385572_0:213:3064:1438_1920x0_80_0_0_d96ac5cd246e9b7415957c6a0d53b93e.jpg?w=1200&ssl=1&quality=75" alt="俄代表团团长：西方正将欧洲当前的冲突视为不可避免的情况进行讨论 - 俄罗斯卫星通讯社, 1920, 17.12.2026"></div><p align="center"><em>俄代表团团长：西方正将欧洲当前的冲突视为不可避免的情况进行讨论 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+
+俄代表团团长：西方正将欧洲当前的冲突视为不可避免的情况进行讨论
+
+標籤：德国、欧洲、国际
+
+
+---
 ### 媒体：2026年特朗普实现对华关系的稳定但未能获得战略性让步
 
 *2026-12-18 07:30｜俄罗斯卫星通讯社*
@@ -2314,7 +2338,7 @@ MIA „Rossiya Segodnya“
 
 然而，该报指出，的外交举措使华盛顿和北京之间的关系达到了近年来未见稳定的水平，这为明年持续对话铺平了道路。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/11/1074695414_0:94:2160:958_1920x0_80_0_0_494445ccf2d647245f40e9fa1ea25055.jpg.webp?w=1200&ssl=1&quality=75" alt="美国总统特朗与中国国家主席习近平 - 俄罗斯卫星通讯社, 1920, 17.12.2026"></div><p align="center"><em>美国总统特朗与中国国家主席习近平 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/11/1074695414_0:94:2160:958_1920x0_80_0_0_885037c0ef044acee749c209b0875639.jpg?w=1200&ssl=1&quality=75" alt="美国总统特朗与中国国家主席习近平 - 俄罗斯卫星通讯社, 1920, 17.12.2026"></div><p align="center"><em>美国总统特朗与中国国家主席习近平 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 特朗普表示他在G20峰会后的晚宴上与习近平进行愉快的交谈
 
@@ -2378,7 +2402,7 @@ MIA „Rossiya Segodnya“
 
 尽管仍有个别船只通行，但海峡航运强度仍远低于冲突爆发前水平。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/08/1070131543_0:48:3022:1257_1920x0_80_0_0_1fb57e473558c2ad92679b73ec676320.jpg.webp?w=1200&ssl=1&quality=75" alt="伊朗外长阿巴斯·阿拉格奇 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>伊朗外长阿巴斯·阿拉格奇 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/08/1070131543_0:48:3022:1257_1920x0_80_0_0_17ffab106f1e7e35f47c03168ba93f18.jpg?w=1200&ssl=1&quality=75" alt="伊朗外长阿巴斯·阿拉格奇 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>伊朗外长阿巴斯·阿拉格奇 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 伊朗外长：伊朗愿在最短时间内使霍尔木兹海峡局势正常化
 
@@ -2398,7 +2422,7 @@ MIA „Rossiya Segodnya“
 
 以“乔治·布什”号为首的航母打击群自4月起位于阿拉伯海。据USNI News网站信息，部署期限可能达到一年，打破美国“杰拉尔德·福特”号和“亚伯拉罕·林肯”号航母的纪录。军人家属此前对任务持续时间以及舰员在舰上的逗留条件表示担忧。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102280/15/1022801535_0:387:2887:1541_1920x0_80_0_0_664d92ee6a0316d5cc93add7b85af88b.jpg?w=1200&ssl=1&quality=75" alt="美国航母“布什”号 - 俄罗斯卫星通讯社, 1920, 24.04.2026"></div><p align="center"><em>美国航母“布什”号 - 俄罗斯卫星通讯社, 1920, 24.04.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102280/15/1022801535_0:387:2887:1541_1920x0_80_0_0_b5a3b896d5d7a4b35571b9f0d57e506f.jpg.webp?w=1200&ssl=1&quality=75" alt="美国航母“布什”号 - 俄罗斯卫星通讯社, 1920, 24.04.2026"></div><p align="center"><em>美国航母“布什”号 - 俄罗斯卫星通讯社, 1920, 24.04.2026</em></p>
 
 美国中央司令部：第三艘航母“布什”号抵达中东
 
@@ -2428,7 +2452,7 @@ MIA „Rossiya Segodnya“
 
 Secretary Rubio Attends Working-Level Peace Talks with Israel and Lebanon
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F12%2F1074709785_0%3A330%3A3000%3A2018_1920x0_80_0_0_34997e9770d5d4a0eed79040ece6898d.jpg.webp&q=75" alt="特朗普支持鲁比奥和万斯在下届美国总统选举中联合竞选 - 俄罗斯卫星通讯社, 1920, 18.12.2026"></div><p align="center"><em>特朗普支持鲁比奥和万斯在下届美国总统选举中联合竞选 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/12/1074709785_0:330:3000:2018_1920x0_80_0_0_161b3500aeb7207350a5ff377f5bef04.jpg?w=1200&ssl=1&quality=75" alt="特朗普支持鲁比奥和万斯在下届美国总统选举中联合竞选 - 俄罗斯卫星通讯社, 1920, 18.12.2026"></div><p align="center"><em>特朗普支持鲁比奥和万斯在下届美国总统选举中联合竞选 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄罗斯卫星通讯社纽约12月18日电 美国总统特朗普支持国务卿鲁比奥和副总统万斯在下次美国总统选举中联合竞选。
 
@@ -2436,7 +2460,7 @@ Secretary Rubio Attends Working-Level Peace Talks with Israel and Lebanon
 
 所谓联合竞选，指的是其中一人竞选总统，另一人竞选副总统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F01%2F15%2F1063751027_0%3A258%3A960%3A642_1920x0_80_0_0_75f2f1892765652b9b993e53e8a4a35a.jpg.webp&q=75" alt="特朗普将鲁比奥列为2028年潜在总统候选人 - 俄罗斯卫星通讯社, 1920, 09.11.2026"></div><p align="center"><em>特朗普将鲁比奥列为2028年潜在总统候选人 - 俄罗斯卫星通讯社, 1920, 09.11.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/01/15/1063751027_0:258:960:642_1920x0_80_0_0_f9e33d9ed05bb19714095333ae03533b.jpg?w=1200&ssl=1&quality=75" alt="特朗普将鲁比奥列为2028年潜在总统候选人 - 俄罗斯卫星通讯社, 1920, 09.11.2026"></div><p align="center"><em>特朗普将鲁比奥列为2028年潜在总统候选人 - 俄罗斯卫星通讯社, 1920, 09.11.2026</em></p>
 
 特朗普将鲁比奥列为2028年潜在总统候选人
 
@@ -2468,7 +2492,7 @@ MIA „Rossiya Segodnya“
 
 Fujairah City view north towards Fujairah Port
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/12/1074709066_0:46:1280:767_1920x0_80_0_0_2cdd42bf3e4d1dfaf45a9460356ae111.jpg?w=1200&ssl=1&quality=75" alt="阿联酋富查伊拉 - 俄罗斯卫星通讯社, 1920, 18.12.2026"></div><p align="center"><em>阿联酋富查伊拉 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F12%2F1074709066_0%3A46%3A1280%3A767_1920x0_80_0_0_2cdd42bf3e4d1dfaf45a9460356ae111.jpg&q=75" alt="阿联酋富查伊拉 - 俄罗斯卫星通讯社, 1920, 18.12.2026"></div><p align="center"><em>阿联酋富查伊拉 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科电 英国海上贸易行动办公室表示，阿联酋富查伊拉港锚地的船只遭到袭击。
 
@@ -2476,7 +2500,7 @@ Fujairah City view north towards Fujairah Port
 
 英国海上贸易行动办公室表示，该起事件发生于莫斯科时间12月16日13时左右。此后，该机构将事件定为袭击。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/0d/1070224896_0:819:3072:2048_1920x0_80_0_0_51af274351e693fe0e0aa4d1c8ad9cf4.jpg?w=1200&ssl=1&quality=75" alt="阿联酋国民卫队在海岸附近从一艘被击中的油轮救起22名船员 - 俄罗斯卫星通讯社, 1920, 11.10.2026"></div><p align="center"><em>阿联酋国民卫队在海岸附近从一艘被击中的油轮救起22名船员 - 俄罗斯卫星通讯社, 1920, 11.10.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F0d%2F1070224896_0%3A819%3A3072%3A2048_1920x0_80_0_0_51af274351e693fe0e0aa4d1c8ad9cf4.jpg&q=75" alt="阿联酋国民卫队在海岸附近从一艘被击中的油轮救起22名船员 - 俄罗斯卫星通讯社, 1920, 11.10.2026"></div><p align="center"><em>阿联酋国民卫队在海岸附近从一艘被击中的油轮救起22名船员 - 俄罗斯卫星通讯社, 1920, 11.10.2026</em></p>
 
 阿联酋国民卫队在海岸附近从一艘被击中的油轮救起22名船员
 
@@ -2508,7 +2532,7 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/01/15/1063739592_0:55:1066:655_1920x0_80_0_0_4bdc16eb54abc206bc57fb7df7cc51ec.jpg?w=1200&ssl=1&quality=75" alt="美国国旗 - 俄罗斯卫星通讯社, 1920, 18.12.2026"></div><p align="center"><em>美国国旗 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F01%2F15%2F1063739592_0%3A55%3A1066%3A655_1920x0_80_0_0_4bdc16eb54abc206bc57fb7df7cc51ec.jpg&q=75" alt="美国国旗 - 俄罗斯卫星通讯社, 1920, 18.12.2026"></div><p align="center"><em>美国国旗 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄罗斯卫星通讯社华盛顿电 据现场的直播画面显示，针对美国总统特朗普此前否决的进一步保障公开爱泼斯坦案相关材料的法案，美国参议院中支持推翻特朗普该否决的议员人数已达到法定门槛。
 
@@ -2518,7 +2542,7 @@ MIA „Rossiya Segodnya“
 
 在美国国会参众两院均推翻总统否决后，该无需特朗普签署即可立即生效。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/03/05/1064369394_0:256:1920:1024_1920x0_80_0_0_d9e088c133bd0ba4ec990328d5562224.jpg?w=1200&ssl=1&quality=75" alt="特朗普否决涉爱泼斯坦案文件法案，称存在泄露受害者数据风险 - 俄罗斯卫星通讯社, 1920, 17.12.2026"></div><p align="center"><em>特朗普否决涉爱泼斯坦案文件法案，称存在泄露受害者数据风险 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F05%2F1064369394_0%3A256%3A1920%3A1024_1920x0_80_0_0_d9e088c133bd0ba4ec990328d5562224.jpg&q=75" alt="特朗普否决涉爱泼斯坦案文件法案，称存在泄露受害者数据风险 - 俄罗斯卫星通讯社, 1920, 17.12.2026"></div><p align="center"><em>特朗普否决涉爱泼斯坦案文件法案，称存在泄露受害者数据风险 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 特朗普否决涉爱泼斯坦案文件法案，称存在泄露受害者信息风险
 
@@ -2550,7 +2574,7 @@ MIA „Rossiya Segodnya“
 
 © AP Photo / Mohamed Ben Khalifa
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102812/99/1028129961_0:160:3072:1888_1920x0_80_0_0_15712ab0a49d9ac7f53a27d0634eec22.jpg.webp?w=1200&ssl=1&quality=75" alt="利比亚方面：需要国际保障以防止基辅发动新的袭击 - 俄罗斯卫星通讯社, 1920, 18.12.2026"></div><p align="center"><em>利比亚方面：需要国际保障以防止基辅发动新的袭击 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102812%2F99%2F1028129961_0%3A160%3A3072%3A1888_1920x0_80_0_0_fa07929cc2e3c2fb0c94271f9464eaad.jpg&q=75" alt="利比亚方面：需要国际保障以防止基辅发动新的袭击 - 俄罗斯卫星通讯社, 1920, 18.12.2026"></div><p align="center"><em>利比亚方面：需要国际保障以防止基辅发动新的袭击 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄罗斯卫星通讯社班加西12月17日电 利比亚国家最高委员会国家安全顾问阿卜杜勒卡菲准将对俄新社表示，需要国际保障，以防止基辅在利比亚境内发动新的军事行动。
 
@@ -2560,7 +2584,7 @@ MIA „Rossiya Segodnya“
 
 阿卜杜勒卡菲指出，不应成为乌克兰冲突的一方，其领土也不应被用来向冲突任何一方提供后勤支持。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/10/1074681643_0:309:3038:1524_1920x0_80_0_0_e08846b8613e852fe3e9745fb2085cd6.jpg.webp?w=1200&ssl=1&quality=75" alt="专家：基辅在利比亚的军事行动或引发新危机 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>专家：基辅在利比亚的军事行动或引发新危机 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074681643_0%3A309%3A3038%3A1524_1920x0_80_0_0_7537fceffc6686d8506c041409643893.jpg&q=75" alt="专家：基辅在利比亚的军事行动或引发新危机 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>专家：基辅在利比亚的军事行动或引发新危机 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 专家：基辅在利比亚的军事行动或引发新危机
 

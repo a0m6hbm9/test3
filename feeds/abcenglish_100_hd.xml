@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T00:09:03+00:00</updated>
+  <updated>2026-12-18T00:50:26+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,68 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/nt-woman-arrested-after-mother-dies-following-dv-incident/107515840</id>
+    <title>Woman arrested over mother's death after alleged DV assault in remote NT</title>
+    <updated>2026-12-18T00:50:26+00:00</updated>
+    <author>
+      <name>Fia Walsh</name>
+    </author>
+    <content type="html"><![CDATA[<p>Police arrested the 35-year-old after her mother was found unresponsive in an East Arnhem remote community, following an alleged assault.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/nt-woman-arrested-after-mother-dies-following-dv-incident/107515840"/>
+    <summary>Police arrested the 35-year-old after her mother was found unresponsive in an East Arnhem remote community, following an alleged assault.</summary>
+    <category term="Domestic Violence"/>
+    <category term="Crime"/>
+    <category term="Homicide"/>
+    <published>2026-12-18T00:50:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/house-of-lords-to-be-abolished-in-government-proposal/107515122</id>
+    <title>House of Lords's history is long and at times troubling</title>
+    <updated>2026-12-18T00:47:40+00:00</updated>
+    <author>
+      <name>Georgie Hewson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Buckingham Palace has weighed in on the possibility of the House of Lords being abolished in favour of elected officials in a senate.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/house-of-lords-to-be-abolished-in-government-proposal/107515122"/>
+    <summary>Buckingham Palace has weighed in on the possibility of the House of Lords being abolished in favour of elected officials in a senate.</summary>
+    <category term="Government and Politics"/>
+    <published>2026-12-18T00:47:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/yass-valley-council-bows-to-rate-hike-backlash/107511470</id>
+    <title>NSW local council bows to backlash, abandons 70pc rate hike</title>
+    <updated>2026-12-18T00:41:58+00:00</updated>
+    <author>
+      <name>Georgia Roberts and Caitlin Maloney</name>
+    </author>
+    <content type="html"><![CDATA[<p>The new rates hike proposal would mean a farmer currently paying $3,400 a year in general rates, would eventually pay almost $5,100.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/yass-valley-council-bows-to-rate-hike-backlash/107511470"/>
+    <summary>The new rates hike proposal would mean a farmer currently paying $3,400 a year in general rates, would eventually pay almost $5,100.</summary>
+    <category term="Local Government"/>
+    <category term="Business, Economics and Finance"/>
+    <published>2026-12-18T00:41:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/hobart-macquarie-point-stadium-construction-contract-signed/107513250</id>
+    <title>Breaking: Tasmania's AFL entry one step closer as stadium contract signed</title>
+    <updated>2026-12-18T00:40:22+00:00</updated>
+    <author>
+      <name>Josh Duggan</name>
+    </author>
+    <content type="html"><![CDATA[<p>The 23,000-seat roofed stadium at Macquarie Point is expected to be ready by the start of the 2031 AFL season, with the team entering the competition in 2028 at other venues.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/hobart-macquarie-point-stadium-construction-contract-signed/107513250"/>
+    <summary>The 23,000-seat roofed stadium at Macquarie Point is expected to be ready by the start of the 2031 AFL season, with the team entering the competition in 2028 at other venues.</summary>
+    <category term="Infrastructure"/>
+    <category term="State and Territory Government"/>
+    <published>2026-12-18T00:40:22+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-report/107489684</id>
-    <title>Breaking: 'No basis' extra resources would have prevented Bondi attack, report finds</title>
+    <title>Extra counterterrorism resources would not have prevented Bondi attack, report finds</title>
     <updated>2026-12-18T00:09:03+00:00</updated>
     <author>
       <name>Phoebe Pin</name>
@@ -26,15 +86,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822</id>
-    <title>Live: Aussies hunting quick wickets with Starc expected to bowl</title>
+    <title>Live: Steve Smith takes ridiculous one-handed screamer to get early breakthrough</title>
     <updated>2026-12-18T00:07:37+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Mitch Starc has overcome an injury concern from late on day one and will lead an Australian attack hunting quick wickets against New Zealand. Follow live.
+    <content type="html"><![CDATA[<p>Mitchell Starc recovers from an injury scare to give Australia the perfect start to day two as Steve Smith adds another insane catch to his catalogue. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822"/>
-    <summary>Mitch Starc has overcome an injury concern from late on day one and will lead an Australian attack hunting quick wickets against New Zealand. Follow live.</summary>
+    <summary>Mitchell Starc recovers from an injury scare to give Australia the perfect start to day two as Steve Smith adds another insane catch to his catalogue. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-18T00:07:37+00:00</published>
@@ -264,10 +324,10 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996</id>
-    <title>Live: Royal commission into antisemitism final report makes over 70 recommendations</title>
+    <title>Live: PM marks 'courage' of antisemitism royal commission witnesses as final report is handed down</title>
     <updated>2026-12-17T20:50:53+00:00</updated>
     <author>
-      <name>Joshua Boscaini</name>
+      <name>Joshua Boscaini, Jeremy Story Carter, Courtney Gould, and Miriah Davis</name>
     </author>
     <content type="html"><![CDATA[<p>More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism released today. Follow live.
 </p>]]></content>
@@ -301,7 +361,7 @@
     <title>Live: Coles says 'shop early', US markets soar</title>
     <updated>2026-12-17T20:20:21+00:00</updated>
     <author>
-      <name>Jasper Wells</name>
+      <name>Jasper Wells and Yiying Li</name>
     </author>
     <content type="html"><![CDATA[<p>Coles has urged customers to only buy what they need. Meanwhile, NAB customers have reported an outage, but it is not linked to a cyber attack.
 </p>]]></content>
@@ -344,62 +404,5 @@
     <category term="Golf"/>
     <category term="Sport"/>
     <published>2026-12-17T20:08:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/howard-lutnick-gives-evidence-at-nvidia-hearing-congress/107141342</id>
-    <title>Republicans chastise Trump's commerce secretary over Nvidia scandal</title>
-    <updated>2026-12-17T19:55:36+00:00</updated>
-    <author>
-      <name>Brad Ryan</name>
-    </author>
-    <content type="html"><![CDATA[<p>Senators reject key parts of Howard Lutnick's testimony on AI chip smuggling, with one responding to his evidence by saying: "Anybody with a brain above a single cell organism knows that's not true."
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/howard-lutnick-gives-evidence-at-nvidia-hearing-congress/107141342"/>
-    <summary>Senators reject key parts of Howard Lutnick's testimony on AI chip smuggling, with one responding to his evidence by saying: "Anybody with a brain above a single cell organism knows that's not true."</summary>
-    <category term="World Politics"/>
-    <category term="AI Ethics"/>
-    <published>2026-12-17T19:55:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/hobart-macquarie-point-stadium-signing-analysis/107511742</id>
-    <title>Inking of Hobart stadium contract won't be the last word on the build</title>
-    <updated>2026-12-17T19:53:29+00:00</updated>
-    <author>
-      <name>Josh Duggan</name>
-    </author>
-    <content type="html"><![CDATA[<p>The stadium that will catapult Tasmania's AFL dreams into reality passes a major milestone today, with the signing of the construction contract. But the club that was set to unite the state has divided it like never before.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/hobart-macquarie-point-stadium-signing-analysis/107511742"/>
-    <summary>The stadium that will catapult Tasmania's AFL dreams into reality passes a major milestone today, with the signing of the construction contract. But the club that was set to unite the state has divided it like never before.</summary>
-    <category term="State and Territory Government"/>
-    <category term="State and Territory Parliament"/>
-    <category term="Infrastructure"/>
-    <published>2026-12-17T19:53:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/what-happens-if-you-did-not-get-the-atar-you-need/107500088</id>
-    <title>What happens if you did not get the ATAR score you need?</title>
-    <updated>2026-12-17T19:39:49+00:00</updated>
-    <author>
-      <name>Mae Argent</name>
-    </author>
-    <content type="html"><![CDATA[<p>While for some students ATAR may not be important, for others it is a requirement for their desired degree. Here's what you can do if you did not get the score you need.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/what-happens-if-you-did-not-get-the-atar-you-need/107500088"/>
-    <summary>While for some students ATAR may not be important, for others it is a requirement for their desired degree. Here's what you can do if you did not get the score you need.</summary>
-    <category term="Higher Education"/>
-    <published>2026-12-17T19:39:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/cricket-australia-new-zealand-second-test-adelaide-oval-day-two/107514876</id>
-    <title>Aussies back 'freak of nature' Starc against NZ despite injury scare</title>
-    <updated>2026-12-17T19:38:45+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia will again pin its hopes on Mitchell Starc to crack New Zealand, despite the veteran quick collapsing to the turf on day one in Adelaide.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/cricket-australia-new-zealand-second-test-adelaide-oval-day-two/107514876"/>
-    <summary>Australia will again pin its hopes on Mitchell Starc to crack New Zealand, despite the veteran quick collapsing to the turf on day one in Adelaide.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-17T19:38:45+00:00</published>
   </entry>
 </feed>

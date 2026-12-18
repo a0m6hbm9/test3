@@ -108,7 +108,7 @@
 
 消息人士補充，這是回應共和黨眾議員埃莉斯·斯特凡尼克（Elise Stefanik）的提問。她問黃仁勳曾與來自多少國家的女性發生性關係。BBC已聯繫斯特凡尼克辦公室求證。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F179e%2Flive%2F20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg.webp&q=75" alt="2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話"></div><p align="center"><em>2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9ab2%2Flive%2F35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 據BBC了解，這個問題在現場引起強烈反應，但黃仁勳並未提供太多細節。在場有人推測，他可能不清楚委員會已掌握哪些資訊，因此回答得相當謹慎。
 
@@ -160,8 +160,6 @@
 
 奧克蘭市長韋恩·布朗（Wayne Brown）事發時向提問記者連番爆粗，並發出死亡威脅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F179e%2Flive%2F20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg.webp&q=75" alt="2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話"></div><p align="center"><em>2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話</em></p>
-
 圖像加註文字， 韋恩·布朗自2022年起擔任奧克蘭市長。
 
 新西蘭最大城市的市長表示，他將接受衝突調解培訓。此前，一名記者就他早前的中國之行向他提問，他卻威脅要殺死對方。
@@ -179,6 +177,8 @@
 她寫道，布朗隨即對她連番爆粗。他說：「你叫我白癡？你才是白癡，你這個女人。」
 
 她說，當她告訴布朗，自己想跟他談談中國之行時，布朗邀請她到他的辦公室，並威脅要殺死她。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9ab2%2Flive%2F35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 她寫道：「到了這個時候，我身上已經沾了不少市長的口水。」
 
@@ -540,8 +540,6 @@ Google、TikTok與Snap均未回覆BBC的評論請求。
 
 還有不少人原本未必特別關注這個問題，但如今被要求認真思考時，也開始懷疑，在娛樂和資訊選擇近乎無限的今天，BBC究竟還有多大價值，以及自己所付的錢是否物有所值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F179e%2Flive%2F20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg.webp&q=75" alt="2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話"></div><p align="center"><em>2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話</em></p>
-
 這些反對聲音相當響亮。到目前為止，除了政府官員，許多支持BBC的人士卻未有積極站出來，宣揚BBC的價值和重要性。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptj0fm.jpg.webp&q=75" alt="音頻加註文字， 拉扎爾談BBC資助方案「混亂且倉促的決策過程」。（英文影片）"></div><p align="center"><em>音頻加註文字， 拉扎爾談BBC資助方案「混亂且倉促的決策過程」。（英文影片）</em></p>
@@ -624,7 +622,7 @@ BBC在徵收和追繳現行電視牌照費方面，本來就面對不少問題�
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F179e%2Flive%2F20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg.webp&q=75" alt="2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話"></div><p align="center"><em>2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9ab2%2Flive%2F35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 
@@ -1008,7 +1006,7 @@ Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長�
 
 競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F179e%2Flive%2F20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg.webp&q=75" alt="2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話"></div><p align="center"><em>2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9ab2%2Flive%2F35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
 

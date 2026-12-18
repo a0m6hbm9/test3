@@ -1578,21 +1578,21 @@ Thursday, 17 December 2026
 
 *2026-12-17 11:15*
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797508660_50237_big.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797508660_50237_big.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 白通社明斯克12月17日电 白通社报道。成功的内外政策是白俄罗斯的盾牌，是其和平与安全的保障。白俄罗斯总统亚历山大·卢卡申科在向白俄罗斯共和国人民和议会发表咨文时作出上述表示。
 
 亚历山大·卢卡申科表示：“我坚信，我们所有白俄罗斯人都明白，国家内外政策每一个成功运作的方向都是我们的盾牌，是和平与安全的保障。这面盾牌靠所有人的劳动、良知和责任来加固，从总统到工人和农民。”
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/GOR_0397_rezultat0397_rezultat0397_rezultat0397.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_0397_rezultat0397_rezultat0397_rezultat0397.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 白俄罗斯领导人强调：“听起来有些好战，但今天就是这样的时代。请注意国家安全问题。今天这些问题是一切国家议程上的主要问题。每个国家都有自己的解决之道。例如，西方国家在东部方向举行北约演习：‘军刀打击’、‘强大斧头’、‘迅猛之鹰’，现在又有‘剑-2026’。时而‘砍’，时而‘劈’，时而‘迅猛攻击’。但每次都声称是为了防御某方的侵略。”
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/PIV_1503_rezultat1503_rezultat1503_rezultat1503.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_1503_rezultat1503_rezultat1503_rezultat1503.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 亚历山大·卢卡申科指出，这是白俄罗斯无论如何都不得不面对的现实。就此他指出，国家将加强国家安全体系，发展与盟友和伙伴的关系，将经济提升到新水平。国家元首总结说：“这就是三个战略和战术目标，我们一年前通过的规划（白通社注：2026–2030年社会经济发展规划）实际上都服从于这些目标。这是国家安全的三个盾牌。”
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/870-1-2-3-4-5-6-7-8-9.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F870-1-2-3-4-5-6-7-8-9.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 订阅我们：
 
@@ -1636,33 +1636,33 @@ Thursday, 17 December 2026
 
 亚历山大·沃尔福维奇指出：“这里展示了轻工业和重工业科技进步的所有主要新品，即我们自己制造的东西。这里展示的几乎所有产品都已本地化，是我们的白俄罗斯商品、我们的白俄罗斯零部件和我们的成就。”
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2567_result.jpg?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2567_result.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1122_result.jpg?w=1200&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1122_result.jpg&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2557_result-1-2-3.jpg?w=1200&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2557_result-1-2-3.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2574_result.jpg?w=1200&ssl=1&quality=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2574_result.jpg&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
 
 他强调，展览反映白俄罗斯面向睦邻友好和提高公民生活质量的对外政策。同时，展出的研发成果不仅在国内有需求，在国外伙伴那里也有需求。
 
 安全会议国务秘书说：“我们在这里没有展示坦克、飞机、机枪。虽然这在今天也很重要。首先展示的是人们和平生活、和平生存所需的东西。”
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0586_result.jpg?w=1200&ssl=1&quality=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0586_result.jpg&q=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
 同时，亚历山大·沃尔福维奇指出，没有可靠安全就不可能有和平发展。据他所说，全白俄罗斯人民大会前夕约90%受访公民称这一主题令他们担忧。因此白俄罗斯重视完善武器、军事装备、无线电通信和电子战手段。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9699_result.jpg?w=1200&ssl=1&quality=75" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9699_result.jpg&q=75" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1580_result-1-2-3-4-5-6-7-8.jpg?w=1200&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1580_result-1-2-3-4-5-6-7-8.jpg&q=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2706_result.jpg?w=1200&ssl=1&quality=75" alt="Image 27"></div><p align="center"><em>Image 27</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2706_result.jpg&q=75" alt="Image 27"></div><p align="center"><em>Image 27</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2916_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2916_result-1.jpg&q=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3060_result.jpg?w=1200&ssl=1&quality=75" alt="Image 29"></div><p align="center"><em>Image 29</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3060_result.jpg&q=75" alt="Image 29"></div><p align="center"><em>Image 29</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3167_result.jpg?w=1200&ssl=1&quality=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3167_result.jpg&q=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
 
 同时，国家不以参加军备竞赛或过度增强军事潜力为目标。武装力量装备按国家计划和规划有步骤地进行。
 
@@ -1676,7 +1676,7 @@ Thursday, 17 December 2026
 
 *2026-12-16 18:00*
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797432761_50201_big.jpg?w=1200&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797432761_50201_big.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
 白通社明斯克12月16日电 白通社记者报道，白俄罗斯总统办公厅第一副主任弗拉基米尔·佩尔佐夫向信息部团队介绍新任副部长维克托·普拉纽克。
 
@@ -1684,7 +1684,7 @@ Thursday, 17 December 2026
 
 弗拉基米尔·佩尔佐夫指出：“经验很重要，但主要的是要有干劲、热情和管理进程的意愿。没有时间慢慢进入状态，因此需要积极投入工作。”
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/NPET1309_1_rezultat.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1309_1_rezultat.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 维克托·普拉纽克在新岗位上将主管图书出版和媒体工作。弗拉基米尔·佩尔佐夫指出：“你们的知识现在将推广到全国。在人们转向电子阅读器的时代，保住白俄罗斯作为最热爱阅读国家的地位，这是你们的战略任务。我们应出版具有社会意义、培养爱国主义、推广我们的价值观并让年轻一代感到自豪的文学作品。”
 
@@ -1776,7 +1776,7 @@ Thursday, 17 December 2026
 
 *2026-12-17 09:09*
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797487998_50221_big.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797487998_50221_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社戈梅利区12月17日电 白通社报道。美国特使约翰·科尔感谢白俄罗斯总统亚历山大·卢卡申科在"新古塔"口岸成功组织俄罗斯与乌克兰战俘交换。
 
@@ -1792,21 +1792,21 @@ Thursday, 17 December 2026
 
 *2026-12-16 15:28*
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797424690_50192_big.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797424690_50192_big.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 白通社戈梅利区 12 月 16 日电 白通社报道。在白俄罗斯进行的大规模交换第二天，美国总统特使史蒂夫・威特科夫和贾里德・库什纳在 “新古塔” 口岸检查站与乌克兰和俄罗斯战俘进行了交谈。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN3113_rezultat3113.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN3113_rezultat3113.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 此次交换在白俄罗斯总统亚历山大・卢卡申科的庇护下进行。白方承担了所有必要问题的组织工作。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/ANSN3086_rezultat.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN3086_rezultat.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/ANSN3148_rezultat.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FANSN3148_rezultat.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/ANSN3165_rezultat.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN3165_rezultat.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS5296_rezultat.jpg?w=1200&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS5296_rezultat.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
 此外，白俄罗斯、俄罗斯、乌克兰和美国代表在该口岸检查站举行了四方形会谈
 
@@ -1820,7 +1820,7 @@ Thursday, 17 December 2026
 
 2026 十二月 16, 13:00
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797416426_50180_big.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797416426_50180_big.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
 白通社戈梅利区 12 月 16 日电 白通社报道。在戈梅利机场降落后，乌克兰军人安德烈讲述了自己回家的经历，以及他与白俄罗斯的关系 ,那里留有他不少回忆。
 
@@ -1830,35 +1830,35 @@ Thursday, 17 December 2026
 
 他笑着说："我天生就是个乐观的人。现在我们到了白俄罗斯，我看到 ' 戈梅利机场 ' 的字样。几乎是到家了，我自己就是基辅州人。我甚至都能跑着回去了。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/262891-01_rezultat01.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-01_rezultat01.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/262891-06_rezultat06.jpg?w=1200&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-06_rezultat06.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/262891-10_rezultat10.jpg?w=1200&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-10_rezultat10.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/262891-08_rezultat08.jpg?w=1200&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-08_rezultat08.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/262891-13_rezultat13.jpg?w=1200&ssl=1&quality=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-13_rezultat13.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/262891-14_rezultat14-1.jpg?w=1200&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-14_rezultat14-1.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
 回家后，安德烈最想做的第一件事就是拥抱儿子。他说："其实我就是为了他才应征入伍的。作为父亲，我代替儿子去了，以保住家族的延续。而年轻人应该被保护下来去发展潜能，让人口状况得到改善。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/262891-15_rezultat15.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-15_rezultat15.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/262891-18_rezultat18.jpg?w=1200&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-18_rezultat18.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/262891-19_rezultat19.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-19_rezultat19.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 军人们感谢白俄罗斯给予的支持以及为组织交换所提供的帮助。对他们每个人来说，这都是再次拥抱亲人的机会。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/262891-02_rezultat02.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-02_rezultat02.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/262891-21_rezultat21-1.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-21_rezultat21-1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/262891-20_rezultat20-1.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-20_rezultat20-1.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK1996_rezultat1996.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK1996_rezultat1996.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 此次交换在白俄罗斯总统亚历山大・卢卡申科的庇护下进行。白方承担了必要问题的组织工作。
 
@@ -1872,68 +1872,68 @@ Thursday, 17 December 2026
 
 白通社明斯克12月16日电 白通社记者报道，国民会议共和国院主席娜塔莉亚·科恰诺娃参观“我的白俄罗斯”展览后向记者表示，白俄罗斯成就是国家通过五年发展计划的切实成果。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0489_result.jpg?w=1200&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0489_result.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
 娜塔莉亚·科恰诺娃说：“这个展览给我们留下特别印象。这里展示了一切：我们的传统、国家精神遗产，以及今天国产高技术企业生产的一切、白俄罗斯科学家研发的一切。”
 
 共和国院主席指出，全白俄罗斯人民大会确定的社会经济发展主要方向为白俄罗斯战略发展指明了方向。据她所说，展览上展示的是完成五年计划和实现国家面临任务的切实成果。这位议长指出：“这里非常紧凑，但同时充分展示了我们今天引以为豪的一切。”
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1131_result.jpg?w=1200&ssl=1&quality=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1131_result.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0657_result.jpg?w=1200&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0657_result.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9699_result.jpg?w=1200&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9699_result.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0586_result.jpg?w=1200&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0586_result.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2567_result.jpg?w=1200&ssl=1&quality=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2567_result.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
 所有白俄罗斯研发成果都在投入生产、进入卫生系统。娜塔莉亚·科恰诺娃举例说：“植入物、心脏瓣膜、髋关节、膝关节、药品。最重要的是，这一切都是我们自己的。非常重要的是它质量过硬。”
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1249_result.jpg?w=1200&ssl=1&quality=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1249_result.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9109_result.jpg?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9109_result.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1117_result-1-2.jpg?w=1200&ssl=1&quality=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1117_result-1-2.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1580_result-1-2-3-4-5-6-7-8.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1580_result-1-2-3-4-5-6-7-8.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9070_result-1-2.jpg?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9070_result-1-2.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1599_result.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1599_result.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1122_result.jpg?w=1200&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1122_result.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1800_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1800_result-1.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1822_result.jpg?w=1200&ssl=1&quality=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1822_result.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1926_result.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1926_result.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1994_result.jpg?w=1200&ssl=1&quality=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1994_result.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2557_result-1-2-3.jpg?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2557_result-1-2-3.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2574_result.jpg?w=1200&ssl=1&quality=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2574_result.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2636_result-1-2.jpg?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2636_result-1-2.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2675_result.jpg?w=1200&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2675_result.jpg&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2706_result.jpg?w=1200&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2706_result.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_2916_result-1.jpg?w=1200&ssl=1&quality=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2916_result-1.jpg&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3060_result.jpg?w=1200&ssl=1&quality=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3060_result.jpg&q=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3167_result.jpg?w=1200&ssl=1&quality=75" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3167_result.jpg&q=75" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3213_result.jpg?w=1200&ssl=1&quality=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3213_result.jpg&q=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3357_result.jpg?w=1200&ssl=1&quality=75" alt="Image 27"></div><p align="center"><em>Image 27</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3357_result.jpg&q=75" alt="Image 27"></div><p align="center"><em>Image 27</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3516_result.jpg?w=1200&ssl=1&quality=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3516_result.jpg&q=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9453_result.jpg?w=1200&ssl=1&quality=75" alt="Image 29"></div><p align="center"><em>Image 29</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9453_result.jpg&q=75" alt="Image 29"></div><p align="center"><em>Image 29</em></p>
 
 订阅我们：

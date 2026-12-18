@@ -168,7 +168,7 @@
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -197,8 +197,6 @@
 伊斯兰粮食安全组织于2013年由哈萨克斯坦倡议成立，总部设在阿斯塔纳，现有43个成员国。该组织长期致力于推进农业发展、专业人才培养及粮食援助项目，覆盖阿富汗、加沙地带以及部分非洲成员国。
 
 达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -280,7 +278,7 @@ Photo credit: Kazakh Transport Ministry
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -403,8 +401,6 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 据了解，牛津洞察自2017年起每年发布《政府人工智能准备度指数》。2026年度研究覆盖全球196个国家，旨在评估各国利用人工智能技术增进社会福祉的准备程度。
 
 木合塔尔 木拉提 编译
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -546,6 +542,8 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 木合塔尔 哈力木拉 编译
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+
 
 ---
 ### 哈萨克斯坦文化遗产保护工作确立新目标
@@ -581,8 +579,6 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 根据会议结果，副总统向相关国家机构下达了具体指示。
 
 木合塔尔 哈力木拉 编译
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -671,8 +667,6 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 日本海洋研究开发机构今年2月宣布，深海探测船“地球”号成功从南鸟岛近海水深约5600米的海底采集到含稀土的淤泥。计划通过精炼试验等，到2028年3月包括经济效益在内进行评估。高市今年6月在综合海洋政策总部会议上指示相关阁僚等称：“希望迅速推进产业规模的开发验证。”
 
 木合塔尔 哈力木拉 编译
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -771,6 +765,8 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 此外，另有8名哈萨克斯坦拳手晋级前十位。
 
 木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 8: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 8: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -921,6 +917,8 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 据悉，联合国脱离接触观察员部队成立于1974年，负责监督叙利亚与以色列在戈兰高地履行脱离接触协议，成员包括哈萨克斯坦在内的多国军人。截至发稿时，观察员部队在回复哈通社询问时，尚未明确伤员中是否包含哈萨克斯坦军人。
 
 达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1180,7 +1178,7 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1890,7 +1888,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1916,7 +1914,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2096,7 +2094,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2160,7 +2158,7 @@ Photo credit: Yuz.uz
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2880,7 +2878,7 @@ Photo credit: Yuz.uz
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3154,7 +3152,7 @@ Photo credit: Yuz.uz
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3186,7 +3184,7 @@ Photo credit: Yuz.uz
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3214,7 +3212,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3240,7 +3238,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3376,7 +3374,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3412,7 +3410,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3526,7 +3524,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3630,6 +3628,8 @@ Photo credit: Anadolu Agency
 
 木合塔尔 木拉提 编译
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
 
 ---
 ### 托卡耶夫会见美国总统南亚和中亚事务特使塞尔吉奥·戈尔
@@ -3694,7 +3694,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3912,7 +3912,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -4038,7 +4038,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -4066,4 +4066,4 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>

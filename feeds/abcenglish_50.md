@@ -1,4 +1,44 @@
-### Breaking: 'No basis' extra resources would have prevented Bondi attack, report finds
+### Woman arrested over mother's death after alleged DV assault in remote NT
+
+*2026-12-18 00:50｜Fia Walsh*
+
+Police arrested the 35-year-old after her mother was found unresponsive in an East Arnhem remote community, following an alleged assault.
+
+標籤：Domestic Violence、Crime、Homicide
+
+
+---
+### House of Lords's history is long and at times troubling
+
+*2026-12-18 00:47｜Georgie Hewson*
+
+Buckingham Palace has weighed in on the possibility of the House of Lords being abolished in favour of elected officials in a senate.
+
+標籤：Government and Politics
+
+
+---
+### NSW local council bows to backlash, abandons 70pc rate hike
+
+*2026-12-18 00:41｜Georgia Roberts and Caitlin Maloney*
+
+The new rates hike proposal would mean a farmer currently paying $3,400 a year in general rates, would eventually pay almost $5,100.
+
+標籤：Local Government、Business, Economics and Finance
+
+
+---
+### Breaking: Tasmania's AFL entry one step closer as stadium contract signed
+
+*2026-12-18 00:40｜Josh Duggan*
+
+The 23,000-seat roofed stadium at Macquarie Point is expected to be ready by the start of the 2031 AFL season, with the team entering the competition in 2028 at other venues.
+
+標籤：Infrastructure、State and Territory Government
+
+
+---
+### Extra counterterrorism resources would not have prevented Bondi attack, report finds
 
 *2026-12-18 00:09｜Phoebe Pin*
 
@@ -8,11 +48,11 @@ Virginia Bell delivers her final report into the Royal Commission on Antisemitis
 
 
 ---
-### Live: Aussies hunting quick wickets with Starc expected to bowl
+### Live: Steve Smith takes ridiculous one-handed screamer to get early breakthrough
 
 *2026-12-18 00:07｜Chris De Silva and Henry Hanson*
 
-Mitch Starc has overcome an injury concern from late on day one and will lead an Australian attack hunting quick wickets against New Zealand. Follow live.
+Mitchell Starc recovers from an injury scare to give Australia the perfect start to day two as Steve Smith adds another insane catch to his catalogue. Follow live.
 
 標籤：Cricket、Sport
 
@@ -158,9 +198,9 @@ The Northern Territory government has blocked the Auditor-General's access to it
 
 
 ---
-### Live: Royal commission into antisemitism final report makes over 70 recommendations
+### Live: PM marks 'courage' of antisemitism royal commission witnesses as final report is handed down
 
-*2026-12-17 20:50｜Joshua Boscaini*
+*2026-12-17 20:50｜Joshua Boscaini, Jeremy Story Carter, Courtney Gould, and Miriah Davis*
 
 More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism released today. Follow live.
 
@@ -180,7 +220,7 @@ The Australian Workers' Union is calling for improved accommodation standards fo
 ---
 ### Live: Coles says 'shop early', US markets soar
 
-*2026-12-17 20:20｜Jasper Wells*
+*2026-12-17 20:20｜Jasper Wells and Yiying Li*
 
 Coles has urged customers to only buy what they need. Meanwhile, NAB customers have reported an outage, but it is not linked to a cyber attack.
 
@@ -205,43 +245,3 @@ Earlier this year new owners bought everything except the women's side and skipp
 Rory McIlroy's golfing talent never ceases to amaze, but the Masters champion has astonished even himself with his latest shot of genius.
 
 標籤：Golf、Sport
-
-
----
-### Republicans chastise Trump's commerce secretary over Nvidia scandal
-
-*2026-12-17 19:55｜Brad Ryan*
-
-Senators reject key parts of Howard Lutnick's testimony on AI chip smuggling, with one responding to his evidence by saying: "Anybody with a brain above a single cell organism knows that's not true."
-
-標籤：World Politics、AI Ethics
-
-
----
-### Inking of Hobart stadium contract won't be the last word on the build
-
-*2026-12-17 19:53｜Josh Duggan*
-
-The stadium that will catapult Tasmania's AFL dreams into reality passes a major milestone today, with the signing of the construction contract. But the club that was set to unite the state has divided it like never before.
-
-標籤：State and Territory Government、State and Territory Parliament、Infrastructure
-
-
----
-### What happens if you did not get the ATAR score you need?
-
-*2026-12-17 19:39｜Mae Argent*
-
-While for some students ATAR may not be important, for others it is a requirement for their desired degree. Here's what you can do if you did not get the score you need.
-
-標籤：Higher Education
-
-
----
-### Aussies back 'freak of nature' Starc against NZ despite injury scare
-
-*2026-12-17 19:38*
-
-Australia will again pin its hopes on Mitchell Starc to crack New Zealand, despite the veteran quick collapsing to the turf on day one in Adelaide.
-
-標籤：Cricket、Sport

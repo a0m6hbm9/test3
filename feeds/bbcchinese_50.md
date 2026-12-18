@@ -22,6 +22,8 @@
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F179e%2Flive%2F20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg.webp&q=75" alt="2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話"></div><p align="center"><em>2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話</em></p>
+
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
 值得注意的是，美中貿易休戰安排將於明年1月10日到期。目前雙方亦未宣布延長即將到期的貿易休戰安排。
@@ -427,6 +429,8 @@ Google亦表示，將允許學校使用不具備人工智能功能的搜尋引�
 Google上月宣布調整其面向學校的人工智能工具時表示，禁止使用人工智能的學校將無法再使用其搜尋引擎。
 
 這項宣布引起部分學校、家長及Google員工的強烈反對。洛杉磯聯合學區（Los Angeles Unified School District）是美國最大的學區之一，此前已限制旗下學校使用人工智能。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F179e%2Flive%2F20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg.webp&q=75" alt="2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話"></div><p align="center"><em>2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話</em></p>
 
 在Google內部，約1,000名員工上月聯署請願，敦促公司讓學校能夠使用其搜尋工具，而毋須接受人工智能功能。
 
@@ -1228,6 +1232,8 @@ Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片�
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F179e%2Flive%2F20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg.webp&q=75" alt="2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話"></div><p align="center"><em>2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話</em></p>
+
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
 因此，人工智能的運作可以分為訓練和推論兩部分，而兩者對芯片有不同的要求。
@@ -1519,6 +1525,8 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F179e%2Flive%2F20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg.webp&q=75" alt="2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話"></div><p align="center"><em>2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話</em></p>
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1867,6 +1875,8 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 事件引發公眾強烈反響，檢方已就裁決提出上訴。她希望這能「為我女兒討回公道」。
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F179e%2Flive%2F20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg.webp&q=75" alt="2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話"></div><p align="center"><em>2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話</em></p>
 
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 

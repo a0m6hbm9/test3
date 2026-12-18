@@ -2,7 +2,7 @@
 
 *2026-12-17 22:05｜更新：2026-12-17 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564046.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564046.jpg%3Fver%3Dc752b863&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 美国国会议员今天以压倒性票数推翻总统川普对一项法案的否决，要求公开更多艾普斯坦相关档案；共和党议员加入民主党阵营，联手对政治声势受挫的川普提出强烈谴责。
 
@@ -48,7 +48,7 @@
 
 *2026-12-17 22:05｜更新：2026-12-17 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564060.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564060.jpg%3Fver%3D3de7a4c1&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦17日电） 英国首相柏南（Andy Burnham）今天公布「重塑」英国10年计画，包括废除现行未经选举产生的上议院、将经营不善的自来水公司收归国有，以及全面改革住宅政策。
 
@@ -88,7 +88,7 @@
 
 *2026-12-17 15:35｜更新：2026-12-17 16:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92562254.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92562254.jpg%3Fver%3D2b55a0b0&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 美国商务部长卢特尼克今天到联邦参议院就辉达公司晶片出口议题作证时语气强硬，反驳外界指控他对于国安问题态度软弱的说法，并宣称Megaspeed前高阶主管黄乐很快会被起诉。
 
@@ -114,13 +114,13 @@
 
 瑞士 联邦最高法院近日裁定，将一名五岁儿童送回意大利，涉及父母分居后的跨境子女监护权争议。判决再次引发对跨境家庭纠纷中父母监护权、儿童最大利益及亲子关系保护的关注。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/d1baf84c1bd3e12c133c0bce867adec44c1fb7a9-92546346.jpg?w=800&ssl=1&quality=75" alt="联邦法院下令将一名儿童送回意大利"></div><p align="center"><em>联邦法院下令将一名儿童送回意大利</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fd1baf84c1bd3e12c133c0bce867adec44c1fb7a9-92546346.jpg%3Fver%3Da6ed3a7c&q=75" alt="联邦法院下令将一名儿童送回意大利"></div><p align="center"><em>联邦法院下令将一名儿童送回意大利</em></p>
 
 瑞士联邦最高法院裁定将一名儿童送回意大利。 Keystone-SDA
 
 这对未婚父母此前一直在意大利共同生活，直至双方分开。分居后，母亲获得了孩子的监护权，但此后曾多次未经父亲同意，带着孩子迁居国外。父亲随后在相关国家启动子女返还程序，并得到各国法院的支持。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2018/08/3925a109db3208b10097fd0f0e6aa9dd-arguing-1296392_1280-data.png?w=800&ssl=1&quality=75" alt="silhoutte couple arguint"></div><p align="center"><em>silhoutte couple arguint</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2018%2F08%2F3925a109db3208b10097fd0f0e6aa9dd-arguing-1296392_1280-data.png%3Fver%3D266069ec&q=75" alt="silhoutte couple arguint"></div><p align="center"><em>silhoutte couple arguint</em></p>
 
 此内容发布于 2018年08月29日 虽然瑞士的跨国婚姻数量不断上升，但它们并没有因此对离婚“免疫”。跨国夫妻的失败可能性会不会更大？瑞士资讯swissinfo.ch向读者与专家提出了这个问题。
 
@@ -128,7 +128,7 @@
 
 经过长时间审议，联邦最高法院最终驳回了母亲的上诉，维持下级法院的裁决，同时对判决的执行环节进行了明确和补充，完善了相关执行措施，以确保孩子在返回意大利时不会因为与母亲分离而受到伤害。值得注意的是，孩子已经有两年没有见过父亲。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -142,7 +142,7 @@
 
 *2026-12-17 12:50｜更新：2026-12-17 13:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92560725.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92560725.jpg%3Fver%3D71ab5703&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦17日电） 英国近来能源价格下跌缓解通膨升温疑虑后，英国央行英格兰银行（BOE）今天宣布维持基准利率在4%不变，出乎外界预料。若通膨压力加剧，央行可能在明年2月政策会议决议升息。
 
@@ -164,7 +164,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 印度东部煤矿爆炸增至33死 数十名矿工仍受困地下坑道
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92560709.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92560709.jpg%3Fver%3D206b334d&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社阿散索尔17日电） 印度东部一处煤矿近日发生爆炸，救难人员今天在煤矿地底发现更多遗体后，相关当局官员表示，截至目前的死亡总数已经攀升至33人，还有数十位矿工受困地下。 法新社报导，印度东部西孟加拉邦（West Bengal）奇纳库里（Chinakuri）煤矿13日晚间在开采过程中，甲烷气体累积引发爆炸，造成58名工人受困地底深处。
 
@@ -182,7 +182,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 *2026-12-17 11:20｜更新：2026-12-17 11:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92559901.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92559901.jpg%3Fver%3Dca096f74&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社马尼拉17日电） 菲律宾参议院今天表决通过，判定副总统萨拉．杜特蒂拥有来源不明财富的指控成立，将她免职，并永久禁止她担任公职，对她角逐2028年总统大位的抱负造成致命打击。
 
@@ -206,7 +206,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 巴基斯坦南部汽车坠入运河 一家10人死亡
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92559929.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92559929.jpg%3Fver%3D54fdee39&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伊斯兰马巴德17日电） 巴基斯坦警方今天表示，国内南部发生汽车坠入运河事故，造成来自同一家庭的7名孩童和3位成年人溺毙。
 
@@ -998,7 +998,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 

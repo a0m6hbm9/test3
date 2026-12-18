@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-18T08:27:00+00:00</updated>
+  <updated>2026-12-18T08:57:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -49,6 +49,24 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1272657"/>
     <published>2026-12-14T14:36:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1274133</id>
+    <title>英揆公布10年計劃擬廢除上議院</title>
+    <updated>2026-12-18T08:57:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcb9a2a2bbb9747bd09080681ff68c143.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 英國首相貝安德公布 10年發展計劃，當中提議廢除有 700年歷史、非民選的國會上議院，改設由各地區民選代表組成的參議院，成員根據下屆大選投票產生。白金漢宮表示正與政府商討細節；上議院議長警告，有關做法可能破壞憲政制度，引致兩個民選議院爭奪主導權的僵局。
+</p>
+<p>這份全長 202頁的發展計劃名為“英國希望”，政府提出多項措施，內容涵蓋房屋、公共服務、對歐關係及人工智能等。貝安德稱，計劃目的是提高公共服務效率，擴大各地決策權，減輕民眾負擔。政府將設立 600億英鎊的基金，用於建設新一代環保公屋，並計劃為長途鐵路和公交設定票價上限，以及將英格蘭公交服務重新納入公共部門管理。
+</p>
+<p>反對派保守黨黨魁柏丹娜形容有關計劃是“願望清單”，認為靠希望治國不可行。 (歐婉姍  何嘉敏)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1274133"/>
+    <published>2026-12-18T08:57:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1274130</id>
@@ -979,23 +997,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1273911"/>
     <published>2026-12-17T17:40:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1273920</id>
-    <title>週末冷鋒南下 回歸紀念日料低見8℃</title>
-    <updated>2026-12-17T17:36:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb019fda9ccb8219852f6e7acff301a36.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 氣象局下調氣溫預測，預料本月 (12月) 20日回歸紀念日最低溫 8℃。
-</p>
-<p>氣象局預料一道冷鋒會於週六 (19日)抵達華南沿岸，屆時雨勢將漸轉頻密及氣溫顯著下降，最低 11℃；受隨後的冬季季風影響，下週初本澳天氣寒冷，最低溫約 8℃，風勢頗大及天色好轉。展望下週中期氣溫略為回升，雲量逐漸增多。(李芬艷  葉永貞)
-</p>
-<p>音頻: 氣象局氣象技術員劉豪聯講述天氣預測。
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1273920"/>
-    <published>2026-12-17T17:36:00+00:00</published>
   </entry>
 </feed>

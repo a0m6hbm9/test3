@@ -142,52 +142,6 @@
 
 
 ---
-### Lelaki 20-an ditahan, 39 kad ATM dirampas
-
-*2026-12-17 00:38｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2Flogo_polis_1633594109-e1684308094497-2-768x499.jpg.jpeg&q=75"></div>
-
-MIRI, 17 Dis: Seorang lelaki berusia 20-an ditahan polis kerana disyaki terlibat dalam aktiviti pengeluaran wang hasil penipuan dalam talian dalam satu operasi pemantauan di Jalan Bendahara, di sini, kelmarin.
-
-Ketua Polis Daerah Miri, ACP Mohd Farhan Lee Abdullah berkata, suspek ditahan Bahagian Siasatan Jenayah Komersil, Ibu Pejabat Polis Daerah (IPD) Miri ketika berada di hadapan sebuah premis bank dalam keadaan mencurigakan.
-
-“Hasil pemeriksaan terhadap suspek dan beg sandang yang dibawanya menemukan sebanyak 39 keping kad debit ATM daripada pelbagai institusi perbankan.
-
-“Polis turut merampas dua telefon bimbit dan sebuah beg sandang yang dipercayai mempunyai kaitan dengan aktiviti berkenaan,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, siasatan awal mendapati suspek mengaku berperanan sebagai individu yang mengeluarkan wang tunai daripada mesin ATM bank selepas menerima arahan daripada seorang ketua.
-
-“Suspek turut mengaku menerima bayaran gaji bulanan kira-kira RM1,700 bagi menjalankan tugas tersebut.
-
-“Kes disiasat mengikut Seksyen 420 Kanun Keseksaan,” katanya.
-
-Beliau berkata, siasatan lanjut sedang dijalankan bagi mengenal pasti rangkaian kegiatan berkenaan serta mengesan kemungkinan penglibatan individu lain.-TVS
-
-
----
-### Kuching City kekal rekod tanpa kalah di pentas ASEAN Shopee Cup
-
-*2026-12-17 00:40｜更新：2026-12-17 02:17｜Luqman Muhammad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-17T084011.357.jpg&q=75"></div>
-
-VIETNAM, 17 Dis: Kuching City FC meneruskan rekod tanpa kalah dalam saingan Kumpulan A Kejuaraan Kelab ASEAN Shopee Cup 2026/2027 selepas terikat 1-1 dengan Ho Chi Minh City Police di Stadium Thong Nhat.
-
-Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak menyifatkan kutipan satu mata di tempat lawan sebagai keputusan yang baik, mengambil kira jadual perlawanan padat serta tuntutan fizikal yang perlu dihadapi kedua-dua pasukan.
-
-Menurutnya, beliau tetap berpuas hati dengan komitmen pemain yang memberikan sepenuh usaha sehingga wisel penamat meskipun Kuching City tidak dibarisi beberapa tonggak utama termasuk kapten pasukan dan penjaring terbanyak.
-
-“Dalam pertandingan seperti ini, apabila anda beraksi di tempat lawan dan berjaya memperoleh satu mata, ia sudah menjadi keputusan yang baik.
-
-“Sudah tentu kami perlu memperbaiki prestasi, tetapi saya sangat gembira dengan usaha pemain. Mereka memberikan 100 peratus komitmen sehingga minit-minit terakhir,” katanya pada sidang media selepas perlawanan.
-
-Keputusan itu menyaksikan skuad kendalian Aidil Sharin Sahak terus mengekalkan momentum dalam kempen peringkat kumpulan meskipun berdepan cabaran beraksi di gelanggang lawan.
-
-Beliau turut berharap pasukannya dapat mengekalkan momentum positif itu dalam baki perlawanan Kumpulan A bagi meneruskan cabaran Kuching City di pentas bola sepak ASEAN. -TVS
-
-
----
 ### PRU-16: GPS tidak memihak kepada blok politik Semenanjung
 
 *2026-12-17 05:15｜更新：2026-12-17 06:33｜Ahmad Burhanuddin*

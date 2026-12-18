@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-18T08:27:00+00:00</updated>
+  <updated>2026-12-18T08:57:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -49,6 +49,24 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1272657"/>
     <published>2026-12-14T14:36:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1274133</id>
+    <title>英揆公布10年計劃擬廢除上議院</title>
+    <updated>2026-12-18T08:57:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcb9a2a2bbb9747bd09080681ff68c143.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 英國首相貝安德公布 10年發展計劃，當中提議廢除有 700年歷史、非民選的國會上議院，改設由各地區民選代表組成的參議院，成員根據下屆大選投票產生。白金漢宮表示正與政府商討細節；上議院議長警告，有關做法可能破壞憲政制度，引致兩個民選議院爭奪主導權的僵局。
+</p>
+<p>這份全長 202頁的發展計劃名為“英國希望”，政府提出多項措施，內容涵蓋房屋、公共服務、對歐關係及人工智能等。貝安德稱，計劃目的是提高公共服務效率，擴大各地決策權，減輕民眾負擔。政府將設立 600億英鎊的基金，用於建設新一代環保公屋，並計劃為長途鐵路和公交設定票價上限，以及將英格蘭公交服務重新納入公共部門管理。
+</p>
+<p>反對派保守黨黨魁柏丹娜形容有關計劃是“願望清單”，認為靠希望治國不可行。 (歐婉姍  何嘉敏)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1274133"/>
+    <published>2026-12-18T08:57:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1274130</id>
@@ -1959,27 +1977,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1273734"/>
     <published>2026-12-17T10:44:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1273731</id>
-    <title>A區B1教育用地上蓋工程第2區招標</title>
-    <updated>2026-12-17T16:41:58.576814+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c1271e5319cd12dd58369810186dd51.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F898f963d84ccdef05f2ff878cf9ca1c6.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbd975d65848d1473aadce4c5f8a85f3b.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 東區-2教育用地 B1地段上蓋工程第 2區公開招標，下月 (2027年1月) 25日截標，翌日開標。
-</p>
-<p>項目位於東區-2新城 A區 B1地段，佔地面積30,371平方米，按規劃興建 4間學校及 1間教育活動中心，並設有 1層地庫作為停車場及學童接送區。上蓋工程分 3區，今次招標的第 2區包括其中 1間學校及教育活動中心上蓋工程，工期最長 430個工作天。首區工程亦已於 8月招標，涵蓋其中 1間學校上蓋、整個地段地庫及周邊地段地下通道工程，預計明年第2季動工。
-</p>
-<p>至於分開招標興建的基礎及地庫已竣工，公共建設局網站顯示，工程上月(11月)被臨時接收。 (梁舒婷  李芬艷)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1273731"/>
-    <published>2026-12-17T10:36:00+00:00</published>
   </entry>
 </feed>
