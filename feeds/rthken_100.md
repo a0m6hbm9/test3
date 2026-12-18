@@ -1,3 +1,107 @@
+### 'Au Revoir': France-born pandas head to China
+
+*2026-12-18 08:21*
+
+added by RTHK
+
+'Au Revoir': France-born pandas head to China
+
+2026-12-18 HKT 08:21
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881989_1_20261218082108.jpg&q=75" alt="The departure of the two pandas was planned as part of a French-Chinese cooperation programme for the conservation of the species. Photo: Reuters"></div>
+
+The departure of the two pandas was planned as part of a French-Chinese cooperation programme for the conservation of the species. Photo: Reuters
+
+The last two giant pandas in France departed for China on Thursday, marking the first time there have been none on French soil since 2012, with a new pair not due to arrive until January. Around a dozen devoted fans of the pandas arrived at the ZooParc de Beauval in Saint-Aignan overnight to watch the twins, Yuan Dudu and Huan Lili, who were born there in 2021, loaded into crates marked with the message "have a safe trip". "We're very sad; it really hits us hard, but we had to say goodbye," said 77-year-old fan Michel Julien, who was wearing a bucket hat featuring a panda. The pandas were put onto a specialised truck that left the zoo at 5.40 am local time under police escort. They took off from Paris-Charles de Gaulle Airport aboard an Air China plane shortly after 2 pm heading to the Chengdu Research Base of Giant Panda Breeding in southwestern China. Nearly 180 kilogrammes of bamboo and supplies of water were provided for their journey. The animals are accompanied by French and Chinese keepers. Rodolphe Delord, director of the Beauval zoo, described the moment as "the end of a chapter". He also voiced his "great pride" that the two females were born in France – a milestone that has sparked significant public enthusiasm ever since. "We knew from the moment they were born that they would eventually return" to China, he added. Their departure was planned as part of a French-Chinese cooperation programme for the conservation of the species. Chen Li, minister at the Chinese Embassy in France, said messages and photos posted on social media showed how attached the French public had become to the twins. He described the cooperation on giant panda conservation as "a vivid illustration of the friendship between China and France." The twins, who underwent medical checks with their keepers in preparation for the journey, are the latest offspring of the pair of giant pandas that arrived at Beauval in 2012 and departed in late 2025. Their older brother Yuan Meng, the first panda born in France, in 2017, had already returned to China in 2023. "It's going to feel strange to see the panda enclosure empty," remarked their keeper, Delphine Pouvreau. "But we know it's only temporary." In early December, Beauval announced a new pair would arrive from China in January: a four-year-old male, Ziyu, and a three-year-old female, Xingyun. They are expected to be introduced to the public in early February and will be in France for 10 years. (AFP/Xinhua)
+
+Edited by Cecil Wong
+
+
+---
+### US population growth slows as immigration slumps
+
+*2026-12-18 08:13*
+
+added by RTHK
+
+US population growth slows as immigration slumps
+
+2026-12-18 HKT 08:13
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881968_1_20261218081301.jpg&q=75" alt="The decline in population growth the US comes amid the Trump administration's immigration crackdown. File photo: AFP"></div>
+
+The decline in population growth the US comes amid the Trump administration's immigration crackdown. File photo: AFP
+
+More people departed the United States than came to the country for the first time in decades, while overall population growth has slowed to a crawl, the US Census Bureau said on Thursday. The major shift in immigration figures came after US President Donald Trump's administration launched a sweeping crackdown on migration involving raids, arrests and the deportations of hundreds of thousands of people. The US population still increased by more than 500,000 people – or 0.15 percent – between July 2025 and July 2026, but that rate was down from a 0.52 percent increase the previous year, according to US Census Bureau data. "For the first time in decades, the nation's net international migration turned negative, dropping to a net loss of 28,344 migrants as more people left the country than moved into it," the bureau said in a statement. "Without international migration contributing to growth, natural increase (when births outnumber deaths) stood as the sole driver of US population gain over the past year," it said. Net immigration peaked at 2.7 million people in 2024, the last year of Democrat Joe Biden's presidency, before falling to a net gain of 1.3 million in 2025, the first year of Trump's second term. The White House Rapid Response account made multiple posts on X on Thursday highlighting the decline in immigration, but did not directly attribute the shift to Trump's policies. The Census Bureau also noted that 17 states and the District of Columbia lost population in 2026 – up from just five states the previous year – the highest number since 1945. "Declining international migration contributed to state population losses or slower growth," the bureau said. "Twenty-six states experienced net losses in international migrants in 2026 – something that had not occurred since 2018, when Nevada's net international migration was -679," it added. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Brighton punch ticket to Conference League last 16
+
+*2026-12-18 08:03*
+
+added by RTHK
+
+Brighton punch ticket to Conference League last 16
+
+2026-12-18 HKT 08:03
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881980_1_20261218071001.jpg&q=75" alt="Brighton bypass February's two-legged knockout phase play-offs by finishing in the top eight. Photo: Reuters"></div>
+
+Brighton bypass February's two-legged knockout phase play-offs by finishing in the top eight. Photo: Reuters
+
+Brighton secured automatic qualification for the last 16 of the Uefa Conference League on Thursday after a 1-1 draw away to Panathinaikos. Teenage Greek forward Charalampos Kostoulas finished off a one-two with captain Pascal Gross to give Brighton a first-half lead in Athens. Former Manchester United winger Facundo Pellistri equalised for Panathinaikos just past the hour as Brighton moved directly into the last 16 by finishing in sixth place. Yasin Ayari had a late winner ruled out for Brighton following a VAR review for a push. Fabian Hurzeler's side were one of two unbeaten teams in the league phase along with Monaco, who topped the 36-team table after thrashing Gibraltar's Lincoln Red Imps 6-0. Edan Diop, Folarin Balogun, Matthis Abline, Mathys Detourbet and Jordan Teze all scored in the first half at the Stade Louis II. Stanis Idumbo completed the rout as Monaco cruised through with 16 points from six matches, avoiding the knockout phase play-offs. They will be joined in the last 16 by Freiburg, Atalanta, Lugano, Sint-Truiden, Trabzonspor and Twente. Hearts snatched one of the six qualifying spots still available going into the final matchday, courtesy of a 2-0 win at Cypriot side Pafos. Last season's Scottish runners-up will go into next month's play-off draw ahead of a two-legged tie against either Nordsjaelland or Copenhagen on February 18 and 25. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Everton crush Fleetwood to book League Cup semis spot
+
+*2026-12-18 08:02*
+
+added by RTHK
+
+Everton crush Fleetwood to book League Cup semis spot
+
+2026-12-18 HKT 08:02
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881977_1_20261218064755.jpg&q=75" alt="Thierno Barry's second-half double fired Everton into their first domestic cup semi-final in a decade. Photo: Reuters"></div>
+
+Thierno Barry's second-half double fired Everton into their first domestic cup semi-final in a decade. Photo: Reuters
+
+Everton crushed the dreams of fourth-tier Fleetwood with a 4-0 victory to reach the League Cup semi-finals on Thursday, ensuring there would be no repeat of the club's famous giant-killing act against Arsenal. David Moyes's team join Manchester City, Liverpool and Crystal Palace in the draw for the last four as they seek to end a trophy drought stretching back more than 30 years. Everton captain James Tarkowski dampened the party atmosphere at Fleetwood's Highbury ground in the first half and Thierno Barry's quickfire double put the result beyond doubt on England's northwest coast. Tyrique George added a late fourth. The win is a shot in the arm for an Everton side who started the season strongly but are winless in their past five Premier League games. Fleetwood dared to dream again after their penalty shootout heroics against Arsenal in late October and held their own against their Premier League opponents for long periods of the first half. Everton, who dominated possession, took the lead in the 26th minute when the home team failed to deal with a free-kick from the left. Tyler Dibling's powerful shot was parried by Fleetwood goalkeeper Jay Lynch but Tarkowski pounced on the rebound from close range. Early in the second half Fleetwood had a mountain to climb after French forward Barry rifled the ball high into the net from James Garner's pinpoint low cross. And he then scored a dazzling second, picking up Kiernan Dewsbury-Hall's through ball and turning defender Conor Haughey first one way and then the other before slotting the ball into the far corner. Dewsbury-Hall then rattled the crossbar from distance as Everton threatened to overwhelm their opponents, who are 10th in League Two, but George eventually scored a fourth goal in the 90th minute. Moyes was serving a one-match touchline ban at Highbury after picking up his third yellow card of the season in the defeat to Brighton last weekend. Everton, who are nine-time English champions, have not won major silverware since they beat Manchester United in the FA Cup final in 1995. The first matches of the two-legged semi-finals will take place in the week beginning January 11. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Home release for teen girl in Jacky Liang case
+
+*2026-12-18 07:57*
+
+added by RTHK
+
+Home release for teen girl in Jacky Liang case
+
+2026-12-18 HKT 07:57
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881984_1_20261218075709.jpg&q=75" alt="The 15-year-old girl charged in connection with the fatal attack on Jacky Liang will be allowed to live with her mother in Connecticut while she awaits trial. Photo: Reuters"></div>
+
+The 15-year-old girl charged in connection with the fatal attack on Jacky Liang will be allowed to live with her mother in Connecticut while she awaits trial. Photo: Reuters
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881984_2_20261218075709.jpg&q=75" alt="Protesters gathered outside the court to demand justice for the slain Chinese chef. Photo: Reuters"></div>
+
+Protesters gathered outside the court to demand justice for the slain Chinese chef. Photo: Reuters
+
+A New York court on Thursday ordered the release of a 15-year-old suspect accused of helping to instigate a subway confrontation that led to the fatal beating of a Chinese chef, a killing that prompted increased security on the city's transit system and calls for tougher laws around prosecuting minors. Jacky Liang Jiecai, a 42-year-old immigrant, was attacked at a subway station in Brooklyn by three teenagers, aged 17, 15 and 12 at the time of the November 25 attack. He died of severe head injuries the following week, fuelling public outrage and protests organised by Asian Americans concerned about their safety. The girl has not been charged with participating in the fatal beating, but prosecutors allege she helped instigate the initial confrontation. She faces misdemeanour charges, including attempted assault. The girl, who appeared in family court one day before Liang's funeral, was released on condition that she remain at her home in Connecticut, leaving only when accompanied by her mother or another approved adult. In addition to her mother, the girl will be virtually supervised by non-profit Good Shepherd Services that provides child services in New York. The judge scheduled the next appearance for January 11. Surveillance footage showed the girl with long, ginger-dyed curls, but she appeared at the hearing with her hair cut short. Outside the courthouse, dozens of Asian Americans rallied, demanding prosecution of Liang's attackers. Because of their ages, both the girl and the younger boy are being tried in family court. The boy faces a maximum of 18 months in detention if convicted. Prosecutors have charged the 17-year-old, who will be tried as an adult, with second-degree murder and manslaughter. The girl's mother, Mary Ann Gay, told the judge that her daughter would receive home tutoring starting on Monday and would not attend school for safety reasons. The judge said the girl should not return to Brooklyn. "She won't be coming here. Trust me. No more," Gay replied. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
 ### No serious negotiations with US underway: Iran
 
 *2026-12-18 07:39*
@@ -8,7 +112,7 @@ No serious negotiations with US underway: Iran
 
 2026-12-18 HKT 07:39
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881983_1_20261218073918.jpg?w=800&ssl=1&quality=75" alt="Iranian Foreign Minister Abbas Araghchi said it's up to Washington to end hostilities and return to diplomacy. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881983_1_20261218073918.jpg&q=75" alt="Iranian Foreign Minister Abbas Araghchi said it's up to Washington to end hostilities and return to diplomacy. File photo: Reuters"></div>
 
 Iranian Foreign Minister Abbas Araghchi said it's up to Washington to end hostilities and return to diplomacy. File photo: Reuters
 
@@ -28,7 +132,7 @@ India mine blast death toll rises to 36
 
 2026-12-18 HKT 07:19
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881961_1_20261218021533.jpg?w=800&ssl=1&quality=75" alt="Anxious relatives have been camped outside the Chinakuri Colliery near Asansol, in West Bengal, since Sunday. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881961_1_20261218021533.jpg&q=75" alt="Anxious relatives have been camped outside the Chinakuri Colliery near Asansol, in West Bengal, since Sunday. Photo: Reuters"></div>
 
 Anxious relatives have been camped outside the Chinakuri Colliery near Asansol, in West Bengal, since Sunday. Photo: Reuters
 
@@ -48,7 +152,7 @@ UK PM sets out plan to abolish House of Lords
 
 2026-12-18 HKT 07:15
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881957_2_20261218071544.jpg?w=800&ssl=1&quality=65" alt="UK Prime Minister Andy Burnham is proposing to abolish Parliament's unelected upper chamber and replace it with an elected senate. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881957_2_20261218071544.jpg&q=55" alt="UK Prime Minister Andy Burnham is proposing to abolish Parliament's unelected upper chamber and replace it with an elected senate. File photo: Reuters"></div>
 
 UK Prime Minister Andy Burnham is proposing to abolish Parliament's unelected upper chamber and replace it with an elected senate. File photo: Reuters
 
@@ -68,7 +172,7 @@ US Congress passes Chinese car ban
 
 2026-12-18 HKT 07:04
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881979_1_20261218070459.jpg?w=800&ssl=1&quality=75" alt="The legislation effectively bans the importation of Chinese cars to the US until at least 2042. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881979_1_20261218070459.jpg&q=75" alt="The legislation effectively bans the importation of Chinese cars to the US until at least 2042. File photo: Reuters"></div>
 
 The legislation effectively bans the importation of Chinese cars to the US until at least 2042. File photo: Reuters
 
@@ -88,7 +192,7 @@ US commerce chief shifts blame over Nvidia chip sales
 
 2026-12-18 HKT 06:56
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881959_1_20261218065631.jpg?w=800&ssl=1&quality=75" alt="US Commerce Secretary Howard Lutnick pushed back against senators who accused him of being lax on national security. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881959_1_20261218065631.jpg&q=75" alt="US Commerce Secretary Howard Lutnick pushed back against senators who accused him of being lax on national security. Photo: Reuters"></div>
 
 US Commerce Secretary Howard Lutnick pushed back against senators who accused him of being lax on national security. Photo: Reuters
 
@@ -108,7 +212,7 @@ Nvidia supercharges Wall Street surge
 
 2026-12-18 HKT 06:31
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881969_1_20261218055259.jpg?w=800&ssl=1&quality=75" alt="The tech-rich Nasdaq surged more than four percent on Thursday, with Nvidia shares jumping nearly 12 percent. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881969_1_20261218055259.jpg&q=75" alt="The tech-rich Nasdaq surged more than four percent on Thursday, with Nvidia shares jumping nearly 12 percent. File photo: Reuters"></div>
 
 The tech-rich Nasdaq surged more than four percent on Thursday, with Nvidia shares jumping nearly 12 percent. File photo: Reuters
 
@@ -128,7 +232,7 @@ US Congress defies Trump, overrides Epstein veto
 
 2026-12-18 HKT 04:26
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881964_1_20261218035213.jpg?w=800&ssl=1&quality=75" alt="Both the US House and Senate voted overwhelmingly to override Donald Trump's veto of a bill that will see millions more files on Jeffrey Epstein released. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881964_1_20261218035213.jpg&q=75" alt="Both the US House and Senate voted overwhelmingly to override Donald Trump's veto of a bill that will see millions more files on Jeffrey Epstein released. File photo: Reuters"></div>
 
 Both the US House and Senate voted overwhelmingly to override Donald Trump's veto of a bill that will see millions more files on Jeffrey Epstein released. File photo: Reuters
 
@@ -150,7 +254,7 @@ ECB raises interest rates, more hikes possible
 
 2026-12-17 HKT 22:34
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881949_1_20261217220534.jpg?w=800&ssl=1&quality=75" alt="Christine Lagarde will step down as ECB president in February. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881949_1_20261217220534.jpg&q=75" alt="Christine Lagarde will step down as ECB president in February. Photo: Reuters"></div>
 
 Christine Lagarde will step down as ECB president in February. Photo: Reuters
 
@@ -1873,111 +1977,5 @@ Manchester City lawyer 'confident' in financial appeal
 City deny wrongdoing and argue the commission's ruling contains material errors. File photo: Reuters
 
 Manchester City lawyer David Pannick said Monday he was "confident" at the start of the club's appeal against the verdict that it had committed multiple breaches of Premier League financial rules. The Premier League announced in September that the 10-time English champions had been found guilty of more than 100 charges following years of speculation over City's financial affairs. Pannick said "I'm always confident", as he and other legal representatives of the club and the Premier League arrived at the International Dispute Resolution Centre in London. UAE-owned City were found to have arranged "sham" deals to artificially inflate revenues, and reduce costs, by more than £900 million over a nine-year period, with the aim of circumventing spending rules. The findings are damning for senior City executives, including chairman Khaldoon Al Mubarak and chief executive Ferran Soriano, who the commission believes were fully aware of a "disguised funding scheme" that enabled City to inflate their sponsorship revenue. City, currently second in the Premier League, deny any wrongdoing and the club is understood to believe it will win its appeal, which it lodged on October 1 – two days after the commission's guilty verdict was published. Under Premier League rules, the hearing can last no more than five days and must be heard in one block, with a decision to be communicated to all parties within 30 days of the final day of the hearing. City manager Enzo Maresca told reporters on Monday that dwelling on the club's appeal was a "waste of energy", stressing that the ongoing case had not affected his players despite their recent poor run of results. Maresca's men, who have won just two of their past 12 matches, host third-tier Bradford in the League Cup quarter-finals on Tuesday. City are the holders after beating Arsenal in last season's final. "Until two days ago, I was thinking about Chelsea (a 3-3 draw on Saturday)," said Maresca. "Now I am thinking tomorrow, then Hull City. "It is something that thinking about (the appeal) would be a waste of energy. I don't have any idea. I don't know." Former Chelsea boss Maresca, who replaced Pep Guardiola at the Etihad Stadium, said he did not ask about the financial misconduct charges when he was appointed in June. Asked why, he added: "At that moment, I didn't think it was a problem. After, yes, but not then. "I was not focused on that, I was just focused on how to rebuild a new cycle, a winning cycle. "When you just change the manager and 50 percent of the squad, there is a rebuild. I was focused on how we can rebuild a winning cycle, not about the noise and the problems around the club." The independent commission found shortfalls in sponsorship revenue at City were plugged by Abu Dhabi United Group, which at the time was the club's ultimate holding company, controlled by owner Sheikh Mansour. The commission found, however, there was "no direct evidence" that owner Sheikh Mansour was aware of the scheme. City contend no deals were subsidised by funding from its owners and were instead part-funded by the Abu Dhabi government and that all payments to the club in question were therefore permissible under Premier League rules. A decision is expected early next year. If City lose their appeal, they could face severe punishment, to be determined at a separate hearing by the original commission. A wide variety of sanctions are available under Premier League rules, including expulsion from the English top flight, a huge points deduction that would effectively relegate City, and a fine. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Kinsky howler condemns Spurs to defeat at Hull
-
-*2026-12-15 07:43*
-
-added by RTHK
-
-Kinsky howler condemns Spurs to defeat at Hull
-
-2026-12-15 HKT 07:43
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881537_1_20261215062634.jpg&q=75" alt="An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters"></div>
-
-An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters
-
-Tottenham crashed to a 2-0 defeat at Hull on Monday after an embarrassing blunder by goalkeeper Antonin Kinsky paved the way for their first loss in five matches. Roberto De Zerbi's side were stunned by Kinsky's costly mistake early in the first half at the MKM Stadium. He allowed Matt Crooks's cross-shot to squirm into the net for a woeful own goal. Oli McBurnie's penalty deservedly doubled Hull's lead before the break. That was more than enough to end Tottenham's recent unbeaten run, leaving them languishing in 12th place in the Premier League. Tottenham's failure to build on last weekend's 1-1 draw with leaders Arsenal in the north London derby was typical of their inconsistent season, which features five wins, five draws and five defeats in the top flight. Perhaps it was no surprise that they folded so tamely on their visit to Humberside, where Hull are one of three sides, along with Arsenal and Leeds, yet to lose at home in the Premier League this season. The Tigers, winners of four of their last five matches, have made a superb start to their first season among English football's elite since 2017. Sergej Jakirovic's team sit in sixth place – an unthinkable prospect when they were written off as relegation certainties following last season's Championship play-off final win against Middlesbrough. Tottenham defender Tosin Adarabioyo threatened an early opener when he rose highest to send a header just wide. But Kinsky curtailed Tottenham's bright start with his 10th-minute blunder. He started his own downfall with a woeful clearance that allowed Hull to attack. There still should have been no problem for Kinsky when Crooks cut the ball back towards the near post, but instead of making a routine save, the Czech somehow allowed it to deflect off himself and into the net. It was another nightmare moment for Kinsky, who was infamously substituted after just 17 minutes following a pair of errors that led to goals in Tottenham's Champions League defeat against Atletico Madrid last season. Tottenham had gone 51 games in all competitions, dating back to November 2024, without winning after conceding the first goal – they never looked like ending that futile streak. Kinsky saved Regan Slater's well-struck effort moments later, but he had to pick the ball out of the net again in the 21st minute. Once again Tottenham were guilty of a self-inflicted wound as Mohammed Kudus needlessly handled at a Hull corner, conceding a penalty that McBurnie converted with ease for his fifth goal in four games. Tottenham failed to muster a single shot on target in the first half. Hull suffered a blow early in the second period when McBurnie was forced off following a heavy collision. But although Tottenham had more possession after the interval, they rarely looked like getting back in the match. In a rare moment of menace from the north Londoners, James Maddison picked out Dominic Solanke inside the Hull area for a low drive that brought a good stop from Konstantinos Tzolakis. Tottenham were powerless to prevent Hull seeing out the victory with ease, underlining the contrasting fortunes of the clubs this season. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### French PM survives new no-confidence votes over budget
-
-*2026-12-15 07:41*
-
-French Prime Minister Sébastien Lecornu on Monday survived four no-confidence votes with backing from the far rig...
-
-added by RTHK
-
-French PM survives new no-confidence votes over budget
-
-2026-12-15 HKT 07:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881525_2_20261215074115.jpg&q=75" alt="Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters"></div>
-
-Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters
-
-French Prime Minister Sébastien Lecornu on Monday survived four no-confidence votes with backing from the far right as he seeks to force a 2027 budget through a hung parliament by year-end. Lecornu is under intense pressure to pass his spending plan before the Christmas holidays starting at the end of the week, ahead of a high-stakes presidential election next year to replace centrist President Emmanuel Macron. Since last week, he has resorted to using a constitutional power to force it through parliament without a vote. Lecornu is having to invoke Article 49.3 of the constitution for all its segments, exposing himself to no-confidence motions to topple his government at every turn. He survived two such votes on Friday after making a concession to the far-right National Rally (RN) party of presidential front-runner Marine Le Pen, who has said her party preferred "a bad budget that we can change as soon as we take office" over "no budget at all." Lecornu emerged unscathed from another four votes on Monday, meaning approval for the income sections of the social security budget and state budget bills. The RN had said it would not oppose the government in Monday's four votes – in return for a tax exemption on pensions. Le Pen said on Sunday she wanted to avoid obstructing a spending plan, as "the onset of a financial crisis in France would have absolutely cataclysmic consequences." International investors are increasingly concerned about French public debt, which stands at around 120 percent of GDP – one of the highest levels in the eurozone and far above the European Union limit of 60 percent. The country has in recent months also faced nationwide protests denouncing the surging cost of living and demanding higher spending on education. Lecornu on Monday again used the constitutional tool to muscle through the expenses sections of the social security budget and state budget bills. Left-wing lawmakers are expected to again respond with a barrage of no-confidence motions, which are due to be debated on Wednesday morning but cannot pass without far-right support. Macron called snap legislative elections in 2024 in a bid to stem the advance of the far right. But the move backfired, leading the RN to become the largest single party in the lower chamber and him to lose his parliamentary majority. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### DPRK to revise nuclear buildup plans amid 'threats'
-
-*2026-12-15 07:33*
-
-The Democratic People's Republic of Korea plans to revise its nuclear buildup goals in response to growing military...
-
-added by RTHK
-
-DPRK to revise nuclear buildup plans amid 'threats'
-
-2026-12-15 HKT 07:33
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881544_1_20261215073359.jpg&q=75" alt="Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters"></div>
-
-Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters
-
-The Democratic People's Republic of Korea plans to revise its nuclear buildup goals in response to growing military threats from the US, South Korea and Japan, state media KCNA reported on Tuesday, citing a ruling party official who warned that Japan had made itself a target. Kim Jong Sik, a senior Workers' Party official, said additional measures to strengthen nuclear forces would be proposed at a year-end party meeting, following leader Kim Jong Un's visit to a major nuclear weapons base on Monday. He singled out Japan, saying it had made its territory an "important target" for the DPRK, without elaborating. The warning follows Kim Jong Sik's statement on Saturday condemning Japan's deployment of Type-25 high-speed glide projectiles in Hokkaido, which he said would prompt Pyongyang to designate Japanese military sites as targets for its strategic weapons. The official said on Tuesday that recent US-South Korea nuclear consultations had also accelerated Pyongyang's nuclear activities, warning that its enemies would witness "unimaginable radical change." Some nuclear buildup plans would be revised in response to evolving security threats, he said, describing the country's nuclear expansion as "irreversible and unchangeable." Kim Jong Un's visit coincided with the completion of a year-long nuclear sector inspection, during which he reviewed nuclear combat forces, emergency combat units and nuclear arsenal management systems. The statement cited nuclear scientist Kang Kyong Ho as dismissing assessments by International Atomic Energy Agency chief Rafael Grossi about Pyongyang's nuclear capabilities. Grossi said at a Washington security forum last week that The DPRK's nuclear arsenal was approaching 100 weapons and that it could conduct a seventh nuclear test at any time, citing a restored tunnel at its Punggye-ri test site. "The outside world doesn't know about us," Kang was quoted as saying, citing insufficient information behind foreign assessments. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### Teen in Jacky Liang murder to be tried as adult
-
-*2026-12-15 07:19*
-
-added by RTHK
-
-Teen in Jacky Liang murder to be tried as adult
-
-2026-12-15 HKT 07:19
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881529_1_20261215051003.jpg&q=75" alt="The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters"></div>
-
-The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters
-
-Jamie Clarke reports
-
-The 17-year-old charged with the murder of Chinese immigrant chef "Jacky" Liang Jiecai on a New York City subway pleaded not guilty in a Brooklyn courtroom on Monday, court filings showed, following a killing that prompted national outrage and calls for harsher juvenile justice laws. Naizaya Gaddist will be tried as an adult after being indicted last week on second-degree murder and manslaughter charges, a judge ruled on Monday, rejecting a request by the defence to move his case to family court. If convicted, he faces a possible sentence of life in prison. Justice Craig Walker, who had leeway to move the case to family court, decided to keep it in criminal court after watching a video recording of the attack during the hearing and citing Liang's significant physical injuries. “Mr Liang has lost his life. It does not get any more serious than that,” said the judge. Video footage captured Liang being brutally beaten in a Brooklyn subway station on November 25, the night before the Thanksgiving holiday. He died from his injuries on December 4. Gaddist led the chase after Liang jumped off the train at the station and slammed him onto the concrete platform, according to prosecutors. "Mr Gaddist was not part, he was a primary antagonist in this vicious murder," Senior Assistant District Attorney Robert Schwartz said. Gaddist appeared in court with bushy hair, wearing a white shirt buttoned all the way up. He kept his head down and did not speak. The two other teenagers charged in the attack, aged 13 and 15, are being tried in family court due to their age. The 13-year-old boy, who was 12 at the time of the attack, faces a maximum of 18 months in detention if convicted under New York law, which critics say is too lenient. The 15-year-old girl is not charged with taking part in the fatal beating, but prosecutors contend she helped fuel the initial confrontation on the train. Gaddist's indictment is "an important step toward justice for Mr Liang’s loved ones and community," Brooklyn District Attorney Eric Gonzalez said in a statement, adding that the attack "sent shockwaves across the city and beyond." Later on Monday, a Brooklyn family court judge declined to order the immediate release of the 15-year-old girl but indicated that she could be released if her home state of Connecticut provided appropriate child services for her. Lawyer Robert Marinelli, who represents the girl, insisted at the hearing that she did not beat Liang and asked the judge to release her from custody. "She's locked up for doing nothing," he said in the courtroom. The judge ruled that the identities of the 13-year-old and 15-year-old suspects should not be disclosed by the press. Protesters took to the streets in dozens of US cities over the weekend in solidarity with Liang and his family. Outside the courthouse on Monday, dozens of mostly Asian American protesters chanted "All lives matter" and "Justice for Jacky, justice for all." (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### Western leaders slam Putin over Ukraine at G20
-
-*2026-12-15 07:09*
-
-added by RTHK
-
-Western leaders slam Putin over Ukraine at G20
-
-2026-12-15 HKT 07:09
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881540_1_20261215070910.jpg&q=75" alt="Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP"></div>
-
-Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP
-
-Western leaders pressed Russian President Vladimir Putin to end his war in Ukraine at Donald Trump's sprawling Florida golf club on Monday, highlighting divisions with the US president over the nearly five-year-old conflict after he invited Putin to the Group of 20 summit but excluded Ukraine's leader. British Prime Minister Andy Burnham led the criticism at the start of the two-day gathering, placing responsibility for ending the war squarely on Putin, in contrast to Trump's frequent suggestions that Ukrainian President Volodymyr Zelensky must do more to secure peace. "There is one person who could end the killing now and bring about a permanent ceasefire, and that is President Putin," said Burnham, whose country will take over the G20's rotating presidency from the US in 2027. Others including German Chancellor Friedrich Merz, French President Emmanuel Macron, Italian Prime Minister Giorgia Meloni and Canadian Prime Minister Mark Carney echoed Burnham's call at the summit, where trade and artificial intelligence were also on the agenda. "How many soldiers from Russia do you intend to sacrifice for this senseless war?" Merz asked directly of Russian Foreign Minister Sergei Lavrov, who was attending the summit in Putin's place. Putin, who did not attend in person, delivered remarks via video link, denying that the war was an illegal invasion. The Russian leader told the summit that "it is not about an invasion of Ukraine by Russian troops, but the need to respect the legitimate rights of people to exercise their rights of self-determination." Speaking with reporters after signing a trade deal with Vietnam, Trump said he hoped a Christmas armistice could lead to a permanent ceasefire, while again saying Ukraine had as much responsibility to end the war as Russia. "Well, it takes two to tango.... You have to get President Zelensky also. He has to work on it also," Trump said. Trump has said Zelensky was not invited because his country is not a member of the G20, unlike Russia. But the US invited leaders from more than a dozen countries that are not current G20 members, while excluding South Africa, the largest economy in Africa and a founding member of the grouping. Breaking with tradition, Trump also declined to invite the leaders of the International Monetary Fund and World Bank as he sought to narrow the summit's focus to pro-growth policies and deregulation. During Monday's opening meeting, several leaders also warned of the dangers of artificial intelligence – with most avoiding Trump's preferred term "super intelligence" – and called for stronger guardrails, in contrast to Trump's more laissez-faire approach. Politically weakened after his Republicans lost their congressional majorities in last month's midterm elections, Trump is seeking a diplomatic boost through trade agreements and talks with President Xi Jinping, despite continuing tensions over US tariff policies. Trump is also due to meet Indian Prime Minister Narendra Modi and Turkish President Recep Tayyip Erdogan. Trump signed separate trade deals with Vietnam and India. Trump said the Vietnam deal would eliminate tariffs on almost all US exports to that country, remove other trade barriers and strengthen intellectual property protections. Vietnamese firms also agreed to buy more than US$2.6 billion in US agricultural goods, he said. The trade deal with India aims to more than double the annual bilateral trade between the two countries, seeking to reach US$500 billion by 2030. Trump said on Monday that the US and Türkiye were discussing the sale of more than 100 F-35 fighter jets after Ankara agreed to get rid of its Russian-made S-400 missile defense system, whose purchase in 2019 triggered US sanctions and Türkiye’s removal from the F-35 programme. (Reuters/AFP)
 
 Edited by Cecil Wong

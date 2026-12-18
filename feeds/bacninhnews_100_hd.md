@@ -2000,7 +2000,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fxh.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/ct7.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fsk.jpg&q=75"></div>
 
@@ -2028,7 +2028,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 此外，以“From Tech to Life——将科技融入生活”为主题的全国创新创业人才选拔赛共吸引近200个项目报名参赛。系列投融资对接活动、论坛、会议及专题研讨会重点聚焦科研成果商业化转化、资金筹措、科技型企业培育、创业导师网络拓展以及深化国际合作等议题。众多部委、地方和相关机构也联合举办了围绕创新创业、数字经济、绿色创业及国际对接的专题论坛。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/ct7.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fsk.jpg&q=75"></div>
 

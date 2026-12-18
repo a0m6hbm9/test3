@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T00:00:34+00:00</updated>
+  <updated>2026-12-18T00:09:03+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,35 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-report/107489684</id>
+    <title>Breaking: 'No basis' extra resources would have prevented Bondi attack, report finds</title>
+    <updated>2026-12-18T00:09:03+00:00</updated>
+    <author>
+      <name>Phoebe Pin</name>
+    </author>
+    <content type="html"><![CDATA[<p>Virginia Bell delivers her final report into the Royal Commission on Antisemitism and Social Cohesion.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-report/107489684"/>
+    <summary>Virginia Bell delivers her final report into the Royal Commission on Antisemitism and Social Cohesion.</summary>
+    <category term="Royal Commissions"/>
+    <published>2026-12-18T00:09:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822</id>
+    <title>Live: Aussies hunting quick wickets with Starc expected to bowl</title>
+    <updated>2026-12-18T00:07:37+00:00</updated>
+    <author>
+      <name>Chris De Silva and Henry Hanson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Mitch Starc has overcome an injury concern from late on day one and will lead an Australian attack hunting quick wickets against New Zealand. Follow live.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822"/>
+    <summary>Mitch Starc has overcome an injury concern from late on day one and will lead an Australian attack hunting quick wickets against New Zealand. Follow live.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-18T00:07:37+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/sa-mid-year-budget-review/107514988</id>
     <title>SA budget remains in black but final cost for new hospital still uncertain</title>
@@ -99,10 +128,10 @@
     <author>
       <name>Nakita Jager</name>
     </author>
-    <content type="html"><![CDATA[<p>A 29-year-old man and 33-year-old woman will appear before bail court today.
+    <content type="html"><![CDATA[<p>A 29-year-old man and 33-year-old woman are appearing before bail court today.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-18/man-woman-charged-with-alleged-murder-of-5-year-old-in-grafton/107515026"/>
-    <summary>A 29-year-old man and 33-year-old woman will appear before bail court today.</summary>
+    <summary>A 29-year-old man and 33-year-old woman are appearing before bail court today.</summary>
     <category term="Police"/>
     <category term="Courts"/>
     <published>2026-12-17T22:10:48+00:00</published>
@@ -372,36 +401,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-17T19:38:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/byron-cancer-fraud-victim-scam-fundraiser-gofundme/107498630</id>
-    <title>Scammers use teen's cancer videos for fake fundraiser</title>
-    <updated>2026-12-17T19:36:22+00:00</updated>
-    <author>
-      <name>Elloise Farrow-Smith</name>
-    </author>
-    <content type="html"><![CDATA[<p>Cybercriminals have reused videos from a legitimate fundraising campaign for a teenager with brain cancer to redirect tens of thousands of dollars in donations to a scam page.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/byron-cancer-fraud-victim-scam-fundraiser-gofundme/107498630"/>
-    <summary>Cybercriminals have reused videos from a legitimate fundraising campaign for a teenager with brain cancer to redirect tens of thousands of dollars in donations to a scam page.</summary>
-    <category term="Scams and Fraud"/>
-    <category term="Cancer"/>
-    <category term="Brain Tumour"/>
-    <category term="Young People"/>
-    <published>2026-12-17T19:36:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/st-kilda-three-vehicle-collision/107514854</id>
-    <title>Man dies in St Kilda three-car collision, pedestrian dies in south-west Victoria</title>
-    <updated>2026-12-17T19:33:14+00:00</updated>
-    <author>
-      <name>Alex Sinnott</name>
-    </author>
-    <content type="html"><![CDATA[<p>A man has died in a three-car collision in Melbourne's inner suburbs while a pedestrian has died in a separate incident in south-west Victoria.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/st-kilda-three-vehicle-collision/107514854"/>
-    <summary>A man has died in a three-car collision in Melbourne's inner suburbs while a pedestrian has died in a separate incident in south-west Victoria.</summary>
-    <category term="Accidents and Emergency Incidents"/>
-    <published>2026-12-17T19:33:14+00:00</published>
   </entry>
 </feed>

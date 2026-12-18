@@ -402,7 +402,7 @@
 
 *2026-12-18 07:50｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c95a374f63ec1d15cd782890541c4fe3bf0f29665c1d33010b592bc672bf351?w=1200&ssl=1&quality=75" alt="中国青年失业率连续三个月回落，从今年8月的18.9%降至11月的16.7%，创今年7月以来新低。图为中国年轻人10月28日在江苏省南京市参加一场招聘会。 （法新社）"></div><p align="center"><em>中国青年失业率连续三个月回落，从今年8月的18.9%降至11月的16.7%，创今年7月以来新低。图为中国年轻人10月28日在江苏省南京市参加一场招聘会。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c95a374f63ec1d15cd782890541c4fe3bf0f29665c1d33010b592bc672bf351%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国青年失业率连续三个月回落，从今年8月的18.9%降至11月的16.7%，创今年7月以来新低。图为中国年轻人10月28日在江苏省南京市参加一场招聘会。 （法新社）"></div><p align="center"><em>中国青年失业率连续三个月回落，从今年8月的18.9%降至11月的16.7%，创今年7月以来新低。图为中国年轻人10月28日在江苏省南京市参加一场招聘会。 （法新社）</em></p>
 
 中国青年失业率连续三个月回落，从今年8月的18.9%降至11月的16.7%，创今年7月以来新低。不过，随着中国经济增长动能减弱，加上明年高校毕业生规模预计再创新高，青年就业市场仍面临压力。
 
@@ -414,9 +414,9 @@
 
 中国国家统计局新闻发言人付凌晖星期二（12月15日）在记者会上说，全国城镇就业形势保持稳定，外出务工的农村劳动力和青年失业率均有所下降。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e293cf042ae9e989611698c5c901be3eb76520d315e62053bf9428a2c531ae3?w=1200&ssl=1&quality=75" alt="中国10月青年失业率降至17.2%"></div><p align="center"><em>中国10月青年失业率降至17.2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e293cf042ae9e989611698c5c901be3eb76520d315e62053bf9428a2c531ae3&q=75" alt="中国10月青年失业率降至17.2%"></div><p align="center"><em>中国10月青年失业率降至17.2%</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0f3fe4ad759de4a44bbda6b7808425005311a779495cbc8d8d6a48d677cc49b1?w=1200&ssl=1&quality=75" alt="中共政治局会议定调明年经济“稳中求进” 强调就业优先和换届纪律"></div><p align="center"><em>中共政治局会议定调明年经济“稳中求进” 强调就业优先和换届纪律</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f3fe4ad759de4a44bbda6b7808425005311a779495cbc8d8d6a48d677cc49b1&q=75" alt="中共政治局会议定调明年经济“稳中求进” 强调就业优先和换届纪律"></div><p align="center"><em>中共政治局会议定调明年经济“稳中求进” 强调就业优先和换届纪律</em></p>
 
 中国青年失业率今年7月和8月受毕业季影响连续攀升，8月更创下一年来的新高，随后随着高校毕业生陆续落实工作岗位而逐步回落。
 
@@ -430,7 +430,7 @@
 
 *2026-12-18 07:01｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/786e9ac47138984a891b7a77f11a8f62f3e7ef03f6656cae6d598a00aaff7a6a?w=1200&ssl=1&quality=75" alt="美国众议院星期四（12月17日）以压倒性票数通过禁止中国汽车进入美国市场的法案，并提交总统特朗普签署。图为2025年11月24日，一排哈弗汽车停放在中国河北省保定市的长城汽车工厂内。 （路透社档案照片）"></div><p align="center"><em>美国众议院星期四（12月17日）以压倒性票数通过禁止中国汽车进入美国市场的法案，并提交总统特朗普签署。图为2025年11月24日，一排哈弗汽车停放在中国河北省保定市的长城汽车工厂内。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F786e9ac47138984a891b7a77f11a8f62f3e7ef03f6656cae6d598a00aaff7a6a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国众议院星期四（12月17日）以压倒性票数通过禁止中国汽车进入美国市场的法案，并提交总统特朗普签署。图为2025年11月24日，一排哈弗汽车停放在中国河北省保定市的长城汽车工厂内。 （路透社档案照片）"></div><p align="center"><em>美国众议院星期四（12月17日）以压倒性票数通过禁止中国汽车进入美国市场的法案，并提交总统特朗普签署。图为2025年11月24日，一排哈弗汽车停放在中国河北省保定市的长城汽车工厂内。 （路透社档案照片）</em></p>
 
 继美国参议院通过禁止中国汽车进入美国市场的法案后，美国众议院也以压倒性票数通过这项法案，为法案提交总统特朗普签署扫清最后一道立法障碍。
 
@@ -442,9 +442,9 @@
 
 不过，批评者认为，禁令将使美国消费者无法购买物美价廉的中国电动车，也可能削弱美国车企的创新动力。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c7b20935f4e95a2d717f87aa86b3420e73df50cd84cb930f1a273a1e6437618?w=1200&ssl=1&quality=75" alt="美国参院通过法案 拟全面禁止中国汽车进入15年或更久"></div><p align="center"><em>美国参院通过法案 拟全面禁止中国汽车进入15年或更久</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c7b20935f4e95a2d717f87aa86b3420e73df50cd84cb930f1a273a1e6437618&q=75" alt="美国参院通过法案 拟全面禁止中国汽车进入15年或更久"></div><p align="center"><em>美国参院通过法案 拟全面禁止中国汽车进入15年或更久</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4658d6112761e86eeaab31a251290b3d7dd410103092ddaf7db1e3ddc9617ff9?w=1200&ssl=1&quality=75" alt="中国商务部约谈通用等美车企 抗议美拟对华实施汽车禁令"></div><p align="center"><em>中国商务部约谈通用等美车企 抗议美拟对华实施汽车禁令</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4658d6112761e86eeaab31a251290b3d7dd410103092ddaf7db1e3ddc9617ff9&q=75" alt="中国商务部约谈通用等美车企 抗议美拟对华实施汽车禁令"></div><p align="center"><em>中国商务部约谈通用等美车企 抗议美拟对华实施汽车禁令</em></p>
 
 为促成法案在国会通过，议员放宽了涉及中资持股的豁免门槛，将中资持股比例上限从15%提高至20%。此举有助于避免目前中资持股比例接近20%的德国汽车制造商奔驰受到禁令波及。
 
@@ -470,7 +470,7 @@
 
 两岸的大趋势终究要受制于整体的国际形势，如何把握形势、结合本党特质与现实环境以争取政治空间，才是各政党真正无法回避的终极考验。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe3e08c65962e61130229e09e74e969776976915a80bc42bc67d5fc53dc39c9a?w=1200&ssl=1&quality=75" alt="台湾“九合一”地方选举落幕已超过两个星期，但选举失利的中国国民党作为台湾最大在野党，至今仍深陷内斗旋涡，党主席郑丽文面临的“逼宫”声浪不断。 （取自郑丽文脸书）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe3e08c65962e61130229e09e74e969776976915a80bc42bc67d5fc53dc39c9a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台湾“九合一”地方选举落幕已超过两个星期，但选举失利的中国国民党作为台湾最大在野党，至今仍深陷内斗旋涡，党主席郑丽文面临的“逼宫”声浪不断。 （取自郑丽文脸书）"></div>
 
 台湾“九合一”地方选举落幕已超过两个星期，但选举失利的中国国民党作为台湾最大在野党，至今仍深陷内斗旋涡，党主席郑丽文面临的“逼宫”声浪不断。 （取自郑丽文脸书）
 
@@ -492,7 +492,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-17 23:37｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e416a507da75cd4facf96b15b82416b61a088c6bc4e66e1ef276e3b2d0fa7c9?w=1200&ssl=1&quality=75" alt="继公布大学生“翻墙”被抓的典型案例后，中国官方背景新媒体账号再发文，指一名高校教师“翻墙”接触到非法出版物，将内容翻译后通过中国社媒微博发布涉及极端思想的贴文，最终遭警方刑事拘留和学校开除。 （示意图）"></div><p align="center"><em>继公布大学生“翻墙”被抓的典型案例后，中国官方背景新媒体账号再发文，指一名高校教师“翻墙”接触到非法出版物，将内容翻译后通过中国社媒微博发布涉及极端思想的贴文，最终遭警方刑事拘留和学校开除。 （示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e416a507da75cd4facf96b15b82416b61a088c6bc4e66e1ef276e3b2d0fa7c9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="继公布大学生“翻墙”被抓的典型案例后，中国官方背景新媒体账号再发文，指一名高校教师“翻墙”接触到非法出版物，将内容翻译后通过中国社媒微博发布涉及极端思想的贴文，最终遭警方刑事拘留和学校开除。 （示意图）"></div><p align="center"><em>继公布大学生“翻墙”被抓的典型案例后，中国官方背景新媒体账号再发文，指一名高校教师“翻墙”接触到非法出版物，将内容翻译后通过中国社媒微博发布涉及极端思想的贴文，最终遭警方刑事拘留和学校开除。 （示意图）</em></p>
 
 继公布大学生“翻墙”被抓的典型案例后，中国官方背景新媒体账号再发文，指一名高校教师“翻墙”接触到非法出版物，将内容翻译后通过中国社媒微博发布涉及极端思想的贴文，最终遭警方刑事拘留和学校开除。
 
@@ -504,7 +504,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 文章称，这些内容快速传播，被点击、浏览超过5000次，转发下载量达500次以上，“情节严重”。当地警方随后将他刑事拘留；所在高校依据师德师风要求及相关规定，给予他开除处分。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d93c04737e8aad464ef94988107eed2837b1eb04edf90355c9cd3219f12ba7e?w=1200&ssl=1&quality=75" alt="中国多所高校密集严查“翻墙” 分析：加强意识形态主阵地思想监管"></div><p align="center"><em>中国多所高校密集严查“翻墙” 分析：加强意识形态主阵地思想监管</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d93c04737e8aad464ef94988107eed2837b1eb04edf90355c9cd3219f12ba7e&q=75" alt="中国多所高校密集严查“翻墙” 分析：加强意识形态主阵地思想监管"></div><p align="center"><em>中国多所高校密集严查“翻墙” 分析：加强意识形态主阵地思想监管</em></p>
 
 文章还公布一起“研究生受诱导观念扭曲，将涉密文件发布于境外网站”的案例，指有关部门在工作中发现，一家“反动势力支持的境外网站”上发布多份中国机密级、秘密级文件。经查，一所大学的张姓在职研究生经常“翻墙”浏览境外网站，“不断受到境外敌对势力不良信息侵蚀和偏激舆论误导，导致辨别是非能力逐步下降，渐渐产生消极、对立情绪”。
 
@@ -526,7 +526,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-17 22:46｜刘柳*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e30a96cca7530e9b004d9b8bec3b71986c9ea32e9ebdbf8090e143abde1378c?w=1200&ssl=1&quality=75" alt="中国2027年国家机关和地方新闻发言人数大幅增至400人，较今年增加近三成，创下五年来最大增幅。图为中国国务院新闻办公室星期二（12月15日）在北京举行新闻发布会，国家统计局新闻发言人付凌晖等人回答记者提问。 （中新社）"></div><p align="center"><em>中国2027年国家机关和地方新闻发言人数大幅增至400人，较今年增加近三成，创下五年来最大增幅。图为中国国务院新闻办公室星期二（12月15日）在北京举行新闻发布会，国家统计局新闻发言人付凌晖等人回答记者提问。 （中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e30a96cca7530e9b004d9b8bec3b71986c9ea32e9ebdbf8090e143abde1378c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国2027年国家机关和地方新闻发言人数大幅增至400人，较今年增加近三成，创下五年来最大增幅。图为中国国务院新闻办公室星期二（12月15日）在北京举行新闻发布会，国家统计局新闻发言人付凌晖等人回答记者提问。 （中新社）"></div><p align="center"><em>中国2027年国家机关和地方新闻发言人数大幅增至400人，较今年增加近三成，创下五年来最大增幅。图为中国国务院新闻办公室星期二（12月15日）在北京举行新闻发布会，国家统计局新闻发言人付凌晖等人回答记者提问。 （中新社）</em></p>
 
 中国2027年国家机关和地方新闻发言人数大幅增至400人，较今年增加近三成，创下五年来最大增幅。多个中央部委还增设省部级新闻发言人，多由副部长担任。
 
@@ -538,9 +538,9 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 教育部和商务部发言人分别由一人和三人增至四人。随着外交部副部长华春莹的回归，外交部发言人也达到四人。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/631e872162b34ab45c224bf44d1cae8a842309c12e24792cb8cdf6e5e0c90e05?w=1200&ssl=1&quality=75" alt="中国多地政府公布主政官员个人手机号 党刊忧沦“新形式主义”"></div><p align="center"><em>中国多地政府公布主政官员个人手机号 党刊忧沦“新形式主义”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F631e872162b34ab45c224bf44d1cae8a842309c12e24792cb8cdf6e5e0c90e05&q=75" alt="中国多地政府公布主政官员个人手机号 党刊忧沦“新形式主义”"></div><p align="center"><em>中国多地政府公布主政官员个人手机号 党刊忧沦“新形式主义”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8a987616bdfe30ca731884f6530cd60603396e6af0c881d2e81849dcbbb5141?w=1200&ssl=1&quality=75" alt="中国副外长华春莹再度出任外交部新闻发言人"></div><p align="center"><em>中国副外长华春莹再度出任外交部新闻发言人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8a987616bdfe30ca731884f6530cd60603396e6af0c881d2e81849dcbbb5141&q=75" alt="中国副外长华春莹再度出任外交部新闻发言人"></div><p align="center"><em>中国副外长华春莹再度出任外交部新闻发言人</em></p>
 
 公安部和国防部发言人均从两人增至三人，最高法和最高检发言人今年总计三人，明年翻倍至六人。国台办发言人数则减至四人，今年2月升任国台办副主任的彭庆恩未列入名录。
 
@@ -574,7 +574,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 下午察：厦门翔安机场能成为两岸交流门户吗？
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/69fffac7da9c11d17710eede8ef69243fa5cf9dc3f77a075d1933bf598e001fe?w=1200&ssl=1&quality=75" alt="位于厦门东南部大嶝岛的翔安国际机场计划于明年1月21日零时起投入运营。 （取自厦门翔业集团微信公众号）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F69fffac7da9c11d17710eede8ef69243fa5cf9dc3f77a075d1933bf598e001fe%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="位于厦门东南部大嶝岛的翔安国际机场计划于明年1月21日零时起投入运营。 （取自厦门翔业集团微信公众号）"></div>
 
 位于厦门东南部大嶝岛的翔安国际机场计划于明年1月21日零时起投入运营。 （取自厦门翔业集团微信公众号）
 
@@ -596,7 +596,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-17 22:13｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ca599d4609f47db6a5487231c5bc0e19ff47d44fce2d7f9470155f7c8ad98527?w=1200&ssl=1&quality=75" alt="香港特区政府星期一（12月14日）面向官员及各界人士举行“中共二十届五中全会精神宣讲会”，由两名中央宣讲团成员宣讲，包括中共中央党校分管日常工作的副校长谢春涛。 （视频截图）"></div><p align="center"><em>香港特区政府星期一（12月14日）面向官员及各界人士举行“中共二十届五中全会精神宣讲会”，由两名中央宣讲团成员宣讲，包括中共中央党校分管日常工作的副校长谢春涛。 （视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fca599d4609f47db6a5487231c5bc0e19ff47d44fce2d7f9470155f7c8ad98527%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="香港特区政府星期一（12月14日）面向官员及各界人士举行“中共二十届五中全会精神宣讲会”，由两名中央宣讲团成员宣讲，包括中共中央党校分管日常工作的副校长谢春涛。 （视频截图）"></div><p align="center"><em>香港特区政府星期一（12月14日）面向官员及各界人士举行“中共二十届五中全会精神宣讲会”，由两名中央宣讲团成员宣讲，包括中共中央党校分管日常工作的副校长谢春涛。 （视频截图）</em></p>
 
 香港特区政府本周举办“中共二十届五中全会精神宣讲会”，中共中央党校副校长谢春涛在会上时说，中共总书记习近平提出的“八项规定”对领导干部管得很严，并举例“我在习主席的宴会上，我都没有见到茅台酒”。
 
@@ -608,7 +608,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 谢春涛还分享，他前不久给一个发展中国家的培训团组讲课，带团的议长称十多年前到过中国广州，印象很深的是喝了茅台酒，感觉很好，希望还有机会再尝一尝。 “我这一听，我说麻烦了，他给我出个难题啊。我没有能力请他喝茅台酒，但是我得给他说明白，否则的话人家一定会觉得我对他们不够热情了。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/507136a5c9264fc4066ab4e4ab4ed4651e4f347ca89d6e77fd12d3915cba07f6?w=1200&ssl=1&quality=75" alt="中共中央党校副校长赴港宣讲五中全会精神 分析：对港府换届有启示作用"></div><p align="center"><em>中共中央党校副校长赴港宣讲五中全会精神 分析：对港府换届有启示作用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F507136a5c9264fc4066ab4e4ab4ed4651e4f347ca89d6e77fd12d3915cba07f6&q=75" alt="中共中央党校副校长赴港宣讲五中全会精神 分析：对港府换届有启示作用"></div><p align="center"><em>中共中央党校副校长赴港宣讲五中全会精神 分析：对港府换届有启示作用</em></p>
 
 谢春涛说：“我说十多年前我们党中央颁布了八项规定，其中就有关于公务接待的具体规定。我说这几年，我有机会参加了习近平主席宴请外国元首的宴会。我在习主席的宴会上，我都没有见到茅台酒，所以对不起，这次我没法请你喝茅台酒了。大家哈哈一笑，这事就过去了。我也没请他喝茅台酒，我相信他也不会怪罪我不够热情。他一定深刻了解了八项规定的含义。”
 
@@ -628,7 +628,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-17 20:25｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51bdd1173e4845ecef1a96bbb159fdb26ea1247c76e0c5fc048f5f10c4966e98?w=1200&ssl=1&quality=75" alt="澎湃新闻上星期五（12月11日）发布题为《追踪濒死病猪宰销产业链》的报道，披露哈尔滨猪贩低价收购濒死病猪，通过佩戴未经登记的假耳标等方式，将病猪送入定点屠宰企业宰割，并与正常猪肉混合装箱后流入当地市场，还跨省销往吉林、山东等地。 （澎湃新闻“影子调查队”视频截图）"></div><p align="center"><em>澎湃新闻上星期五（12月11日）发布题为《追踪濒死病猪宰销产业链》的报道，披露哈尔滨猪贩低价收购濒死病猪，通过佩戴未经登记的假耳标等方式，将病猪送入定点屠宰企业宰割，并与正常猪肉混合装箱后流入当地市场，还跨省销往吉林、山东等地。 （澎湃新闻“影子调查队”视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51bdd1173e4845ecef1a96bbb159fdb26ea1247c76e0c5fc048f5f10c4966e98%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="澎湃新闻上星期五（12月11日）发布题为《追踪濒死病猪宰销产业链》的报道，披露哈尔滨猪贩低价收购濒死病猪，通过佩戴未经登记的假耳标等方式，将病猪送入定点屠宰企业宰割，并与正常猪肉混合装箱后流入当地市场，还跨省销往吉林、山东等地。 （澎湃新闻“影子调查队”视频截图）"></div><p align="center"><em>澎湃新闻上星期五（12月11日）发布题为《追踪濒死病猪宰销产业链》的报道，披露哈尔滨猪贩低价收购濒死病猪，通过佩戴未经登记的假耳标等方式，将病猪送入定点屠宰企业宰割，并与正常猪肉混合装箱后流入当地市场，还跨省销往吉林、山东等地。 （澎湃新闻“影子调查队”视频截图）</em></p>
 
 黑龙江省会哈尔滨发生的屠宰销售濒死猪肉丑闻震惊中国，中国国务院食品安全委员会办公室宣布对这起事件查处挂牌督办，责成黑龙江省彻查违法违规行为，并提出“严惩重处，严肃追责问责”的要求。
 
@@ -640,9 +640,9 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 澎湃新闻披露的监控画面显示，大批问题生猪瘦得皮包骨，部分肢体僵硬，有的通体呈异常紫红或深红，表皮则布满红斑或疮痂，有的腹部还鼓起巨大肉瘤。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c4bf0481a77e334a71976bfc5488dce185872e337beb5a417e71b7d2ad12f93?w=1200&ssl=1&quality=75" alt="哈尔滨濒死病猪再引中国食安担忧 报道被删加剧信任危机"></div><p align="center"><em>哈尔滨濒死病猪再引中国食安担忧 报道被删加剧信任危机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c4bf0481a77e334a71976bfc5488dce185872e337beb5a417e71b7d2ad12f93&q=75" alt="哈尔滨濒死病猪再引中国食安担忧 报道被删加剧信任危机"></div><p align="center"><em>哈尔滨濒死病猪再引中国食安担忧 报道被删加剧信任危机</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cef407d9eaff5727764dffc7ea8537304e09f3b3932fbfa67c2798899da15145?w=1200&ssl=1&quality=75" alt="濒死病猪宰销震惊中国引官媒四问 胡锡进：全国关切的恶性事件"></div><p align="center"><em>濒死病猪宰销震惊中国引官媒四问 胡锡进：全国关切的恶性事件</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcef407d9eaff5727764dffc7ea8537304e09f3b3932fbfa67c2798899da15145&q=75" alt="濒死病猪宰销震惊中国引官媒四问 胡锡进：全国关切的恶性事件"></div><p align="center"><em>濒死病猪宰销震惊中国引官媒四问 胡锡进：全国关切的恶性事件</em></p>
 
 事件曝光后引发中国社会广泛关注。哈尔滨官方上星期六（12日）通报，当地已成立联合调查组，连夜开展调查取证，现已控制相关责任人并查封有关现场，案件正在深入调查中，将根据调查结果严肃处理。然而澎湃新闻原报道随后被删，引发舆论质疑当地政府向媒体施压。
 
@@ -660,7 +660,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-17 19:52｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/31ba2b624e2708b81c690cc95b0cce8cd4984655092c3e61d2c66ceb2bd525f2?w=1200&ssl=1&quality=75" alt="被指控非法培训中国军方飞行员的美国海军陆战队前飞行员丹尼尔·杜根，已从澳大利亚被引渡至美国。图为去年10月，人们在堪培拉的澳大利亚联邦法院外声援杜根。当天，杜根正就他被引渡至美国一事提起上诉。 （路透社档案照）"></div><p align="center"><em>被指控非法培训中国军方飞行员的美国海军陆战队前飞行员丹尼尔·杜根，已从澳大利亚被引渡至美国。图为去年10月，人们在堪培拉的澳大利亚联邦法院外声援杜根。当天，杜根正就他被引渡至美国一事提起上诉。 （路透社档案照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F31ba2b624e2708b81c690cc95b0cce8cd4984655092c3e61d2c66ceb2bd525f2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="被指控非法培训中国军方飞行员的美国海军陆战队前飞行员丹尼尔·杜根，已从澳大利亚被引渡至美国。图为去年10月，人们在堪培拉的澳大利亚联邦法院外声援杜根。当天，杜根正就他被引渡至美国一事提起上诉。 （路透社档案照）"></div><p align="center"><em>被指控非法培训中国军方飞行员的美国海军陆战队前飞行员丹尼尔·杜根，已从澳大利亚被引渡至美国。图为去年10月，人们在堪培拉的澳大利亚联邦法院外声援杜根。当天，杜根正就他被引渡至美国一事提起上诉。 （路透社档案照）</em></p>
 
 （悉尼综合讯）被指控 非法培训中国军方飞行员 的美国海军陆战队前飞行员丹尼尔·杜根，已从澳大利亚被引渡回美国，他将面临违反美国军备管制法律等多项指控。
 
@@ -672,7 +672,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 不过，美国对杜根提出的指控，涉及他2009年至2012年间在南非的活动。华盛顿称，杜根在南非期间参与培训了中国飞行员，涉及违反美国武器禁运规定、洗钱等四项罪名。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ad6743ae16f6c299d8b9f18ecdf413dedc917fc9aa557f399122b9047d78319?w=1200&ssl=1&quality=75" alt="涉训练中国军事飞行员 美军前飞行员引渡上诉遭澳法院驳回"></div><p align="center"><em>涉训练中国军事飞行员 美军前飞行员引渡上诉遭澳法院驳回</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ad6743ae16f6c299d8b9f18ecdf413dedc917fc9aa557f399122b9047d78319&q=75" alt="涉训练中国军事飞行员 美军前飞行员引渡上诉遭澳法院驳回"></div><p align="center"><em>涉训练中国军事飞行员 美军前飞行员引渡上诉遭澳法院驳回</em></p>
 
 杜根从北京返回澳洲几周后，新南威尔士州警方应美国政府要求，于2022年10月逮捕了他。
 
@@ -690,7 +690,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-17 18:36｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/21b0f651cd7f44d6294922327b74655a2e8b408d4927e4985d6f0288500ec6c8?w=1200&ssl=1&quality=75" alt="20岁中国男星荣梓杉聚众淫乱的传闻引爆中国网络热搜后，中国北京警方星期四（12月17日）通报，荣梓杉涉强奸被刑事拘留。 （取自荣梓杉微博）"></div><p align="center"><em>20岁中国男星荣梓杉聚众淫乱的传闻引爆中国网络热搜后，中国北京警方星期四（12月17日）通报，荣梓杉涉强奸被刑事拘留。 （取自荣梓杉微博）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21b0f651cd7f44d6294922327b74655a2e8b408d4927e4985d6f0288500ec6c8%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="20岁中国男星荣梓杉聚众淫乱的传闻引爆中国网络热搜后，中国北京警方星期四（12月17日）通报，荣梓杉涉强奸被刑事拘留。 （取自荣梓杉微博）"></div><p align="center"><em>20岁中国男星荣梓杉聚众淫乱的传闻引爆中国网络热搜后，中国北京警方星期四（12月17日）通报，荣梓杉涉强奸被刑事拘留。 （取自荣梓杉微博）</em></p>
 
 ​​​“荣姓影星涉嫌聚众淫乱被刑拘”传闻引爆中国网络后，北京警方证实，20岁男星荣梓杉与一名同龄男子涉嫌强奸案被抓。童星出道的荣梓杉目前是中国中央戏剧学院在读大学生，14岁时凭借中国爆款剧集《隐秘的角落》走红。
 
@@ -702,7 +702,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 荣梓杉九岁就踏入演艺圈，2020年因出演中国爆红悬疑剧集《隐秘的角落》中的男主角朱朝阳而走红，还演过《大军师司马懿之军师联盟》《那年花开月正圆》《如懿传》《看不见影子的少年》多部剧集。除了演员身份外，他目前还是一名在校大学生，就读于中国戏剧影视艺术教育的最高学府中央戏剧学院。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/007e847ef7c8d63021317c7d899f44d709067ceb8693350e4b45c9a54cbaa9c5?w=1200&ssl=1&quality=75" alt="《隐秘角落》19岁男星遭控劈腿打人 女友报警：虚伪凉薄"></div><p align="center"><em>《隐秘角落》19岁男星遭控劈腿打人 女友报警：虚伪凉薄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F007e847ef7c8d63021317c7d899f44d709067ceb8693350e4b45c9a54cbaa9c5&q=75" alt="《隐秘角落》19岁男星遭控劈腿打人 女友报警：虚伪凉薄"></div><p align="center"><em>《隐秘角落》19岁男星遭控劈腿打人 女友报警：虚伪凉薄</em></p>
 
 去年，荣梓杉曾因被曝出轨和打人引发舆论关注。2025年10月16日，23岁的女演员李禹熹发长文指控荣梓杉出轨，并公开了报警记录和诊断证明书。
 
@@ -716,7 +716,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-18 07:51｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef3ee17ed7694b94f52b6a80922de5528a220a31122fffceb05261345f7cf2ee?w=1200&ssl=1&quality=75" alt="示威者12月12日在华盛顿美国国会大厦附近集会，悼念在纽约地铁站遇袭身亡的42岁华裔厨师梁杰财。 （法新社）"></div><p align="center"><em>示威者12月12日在华盛顿美国国会大厦附近集会，悼念在纽约地铁站遇袭身亡的42岁华裔厨师梁杰财。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef3ee17ed7694b94f52b6a80922de5528a220a31122fffceb05261345f7cf2ee%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="示威者12月12日在华盛顿美国国会大厦附近集会，悼念在纽约地铁站遇袭身亡的42岁华裔厨师梁杰财。 （法新社）"></div><p align="center"><em>示威者12月12日在华盛顿美国国会大厦附近集会，悼念在纽约地铁站遇袭身亡的42岁华裔厨师梁杰财。 （法新社）</em></p>
 
 纽约华裔厨师梁杰财遇袭身亡案中的一名15岁涉案少女获准保释，由母亲监管，并须留在家中接受监督。
 
@@ -728,9 +728,9 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 辩方同样以安全顾虑为由，申请让少女免于亲自出席明年1月11日的聆讯。法官表明，将先审阅她的表现及遵守规定的情况，再作决定。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fde7e5ae4ab11ca0396ed7ebf935ac4215e7413165e38603919fff809879ded8?w=1200&ssl=1&quality=75" alt="梁杰财遇袭案引安全忧虑 纽约将在更多地铁站装新闸门"></div><p align="center"><em>梁杰财遇袭案引安全忧虑 纽约将在更多地铁站装新闸门</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffde7e5ae4ab11ca0396ed7ebf935ac4215e7413165e38603919fff809879ded8&q=75" alt="梁杰财遇袭案引安全忧虑 纽约将在更多地铁站装新闸门"></div><p align="center"><em>梁杰财遇袭案引安全忧虑 纽约将在更多地铁站装新闸门</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d8aaf2c47ec5a9feef66d5753419af558fa3dac5b72b580a7167d75c0c9fdb5d?w=1200&ssl=1&quality=75" alt="梁杰财遇袭案：17岁被告不认罪 律师称少年“闹着玩”"></div><p align="center"><em>梁杰财遇袭案：17岁被告不认罪 律师称少年“闹着玩”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd8aaf2c47ec5a9feef66d5753419af558fa3dac5b72b580a7167d75c0c9fdb5d&q=75" alt="梁杰财遇袭案：17岁被告不认罪 律师称少年“闹着玩”"></div><p align="center"><em>梁杰财遇袭案：17岁被告不认罪 律师称少年“闹着玩”</em></p>
 
 这名少女是本案三名被告之一，其中两人以未成年人身份在家庭法庭应讯；另一名17岁被告则在本周被裁定，将以成年人身份接受二级谋杀罪审讯。
 
@@ -746,7 +746,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-18 07:19｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f044f0e71cfd0db94c971643831a9ddb4f6883550011aca96b1687d1c0284c3?w=1200&ssl=1&quality=75" alt="美国商务部长卢特尼克星期四（12月17日）在参议院听证会上接受两党议员质询。 （法新社）"></div><p align="center"><em>美国商务部长卢特尼克星期四（12月17日）在参议院听证会上接受两党议员质询。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f044f0e71cfd0db94c971643831a9ddb4f6883550011aca96b1687d1c0284c3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国商务部长卢特尼克星期四（12月17日）在参议院听证会上接受两党议员质询。 （法新社）"></div><p align="center"><em>美国商务部长卢特尼克星期四（12月17日）在参议院听证会上接受两党议员质询。 （法新社）</em></p>
 
 美国商务部长卢特尼克将中国晶片出口管制出现漏洞的责任指向政府贸易团队，称贸易团队为确保中国继续供应稀土，同意暂停一项出口管制规定。
 
@@ -756,9 +756,9 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 贝森特此前指商务部拖延将涉嫌向中国转运人工智能（AI）晶片的新加坡企业超速国际列入黑名单；卢特尼克反驳称，贝森特的说法有误，并强调有关决定涉及多个部门。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a572d75cde0c95dd7ae21a98fe5b9abf68626394bfcce499cc333bd8f685e561?w=1200&ssl=1&quality=75" alt="高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满"></div><p align="center"><em>高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa572d75cde0c95dd7ae21a98fe5b9abf68626394bfcce499cc333bd8f685e561&q=75" alt="高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满"></div><p align="center"><em>高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/78634a0918a8b232f88d88952a7afa9ddd6b9c9d8b95d964568e5845743a89d9?w=1200&ssl=1&quality=75" alt="习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步"></div><p align="center"><em>习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F78634a0918a8b232f88d88952a7afa9ddd6b9c9d8b95d964568e5845743a89d9&q=75" alt="习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步"></div><p align="center"><em>习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步</em></p>
 
 商务部早在2024年便开始调查超速国际，但直到今年11月23日才将其列入实体清单。卢特尼克辩称，英伟达在2025年已把超速国际列入内部拒售名单，两者效果相同。
 
@@ -776,7 +776,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-18 07:09｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8f6575f4440b3dd5f7df6223cca6a1edc2a580c70078267d8d0ac0a8d22591c?w=1200&ssl=1&quality=75" alt="纽约时代广场2026年4月30日的一块电子广告牌展示特朗普（左）与爱泼斯坦（右）的照片，广告由政治倡议组织“林肯计划”付费投放。 （法新社）"></div><p align="center"><em>纽约时代广场2026年4月30日的一块电子广告牌展示特朗普（左）与爱泼斯坦（右）的照片，广告由政治倡议组织“林肯计划”付费投放。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8f6575f4440b3dd5f7df6223cca6a1edc2a580c70078267d8d0ac0a8d22591c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="纽约时代广场2026年4月30日的一块电子广告牌展示特朗普（左）与爱泼斯坦（右）的照片，广告由政治倡议组织“林肯计划”付费投放。 （法新社）"></div><p align="center"><em>纽约时代广场2026年4月30日的一块电子广告牌展示特朗普（左）与爱泼斯坦（右）的照片，广告由政治倡议组织“林肯计划”付费投放。 （法新社）</em></p>
 
 美国国会以压倒性票数推翻总统特朗普对已故性犯罪者爱泼斯坦档案公开法案的否决，共和党议员大举倒戈，让特朗普遭遇第二任期以来罕见的党内挑战。特朗普回应称，没有什么需要隐瞒，也不意外国会的决定。
 
@@ -786,11 +786,11 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 特朗普星期三深夜否决法案时称，法案会侵犯受害者隐私，并形容案件已是“旧闻”。他星期四向美国商业论坛发表讲话时则称，没有什么需要隐瞒。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a58f6722dfeb5335c0f1341eefd759fb55bbf9616aa2e1169db39e2c9a98b07b?w=1200&ssl=1&quality=75" alt="美国众议院监督委员会2025年12月公布的照片显示，特朗普（左）与爱泼斯坦（中）同一名身份不明的女子交谈。（法新社）"></div><p align="center"><em>美国众议院监督委员会2025年12月公布的照片显示，特朗普（左）与爱泼斯坦（中）同一名身份不明的女子交谈。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa58f6722dfeb5335c0f1341eefd759fb55bbf9616aa2e1169db39e2c9a98b07b&q=75" alt="美国众议院监督委员会2025年12月公布的照片显示，特朗普（左）与爱泼斯坦（中）同一名身份不明的女子交谈。（法新社）"></div><p align="center"><em>美国众议院监督委员会2025年12月公布的照片显示，特朗普（左）与爱泼斯坦（中）同一名身份不明的女子交谈。（法新社）</em></p>
 
 这次表决凸显共和党在档案公开问题上与特朗普的分歧。过去大部分时间，特朗普对党内议员拥有强大影响力，但众院这次仅有五名共和党人投票支持维持总统否决。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/74d8cf4ea6e88a1c880ccf23144877ede961d213bc4b965de6ea489cedccfd5f?w=1200&ssl=1&quality=75" alt="特朗普否决爱泼斯坦案公开法案 美国会拟推翻"></div><p align="center"><em>特朗普否决爱泼斯坦案公开法案 美国会拟推翻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74d8cf4ea6e88a1c880ccf23144877ede961d213bc4b965de6ea489cedccfd5f&q=75" alt="特朗普否决爱泼斯坦案公开法案 美国会拟推翻"></div><p align="center"><em>特朗普否决爱泼斯坦案公开法案 美国会拟推翻</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52b1e36daf5acf8df094121cb501e7931c094a6ea9b4bd027d913705a3d2f0f7&q=75" alt="特朗普称正审阅要求公开更多爱泼斯坦档案的法案"></div><p align="center"><em>特朗普称正审阅要求公开更多爱泼斯坦档案的法案</em></p>
 
@@ -808,7 +808,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-18 00:00｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7b0c275e6599627caf54edd77827c03172adba538a59b54e16f026a550d60c1?w=1200&ssl=1&quality=75" alt="克里姆林宫发言人佩斯科夫星期四（12月17日）说，俄乌在年终节日期间实施的临时停火将涵盖黑海地区，前提是乌克兰不在该地区发动袭击，否则俄军将立即作出回应。9月20日，俄罗斯首都莫斯科一座炼油厂据俄方称遭乌克兰无人机袭击后起火，现场浓烟滚滚。 （路透社）"></div><p align="center"><em>克里姆林宫发言人佩斯科夫星期四（12月17日）说，俄乌在年终节日期间实施的临时停火将涵盖黑海地区，前提是乌克兰不在该地区发动袭击，否则俄军将立即作出回应。9月20日，俄罗斯首都莫斯科一座炼油厂据俄方称遭乌克兰无人机袭击后起火，现场浓烟滚滚。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7b0c275e6599627caf54edd77827c03172adba538a59b54e16f026a550d60c1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="克里姆林宫发言人佩斯科夫星期四（12月17日）说，俄乌在年终节日期间实施的临时停火将涵盖黑海地区，前提是乌克兰不在该地区发动袭击，否则俄军将立即作出回应。9月20日，俄罗斯首都莫斯科一座炼油厂据俄方称遭乌克兰无人机袭击后起火，现场浓烟滚滚。 （路透社）"></div><p align="center"><em>克里姆林宫发言人佩斯科夫星期四（12月17日）说，俄乌在年终节日期间实施的临时停火将涵盖黑海地区，前提是乌克兰不在该地区发动袭击，否则俄军将立即作出回应。9月20日，俄罗斯首都莫斯科一座炼油厂据俄方称遭乌克兰无人机袭击后起火，现场浓烟滚滚。 （路透社）</em></p>
 
 知情人士透露，俄罗斯政府已指示民调机构调查民众对在乌克兰战场使用核武器的态度，以便调整官方在核武问题上的对外表述。
 
@@ -820,7 +820,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 俄乌战事陷入僵局之际，外界越来越关注俄罗斯是否可能动用战术核武器来瓦解乌克兰的抵抗。俄罗斯发出的核威胁也被视为试图分化乌克兰的西方盟友，削弱它们对乌克兰的军事支持。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d7c71339307643e935d53ee84c043ebd6be14a289ec8253b6abecac78b222b4?w=1200&ssl=1&quality=75" alt="禁核武条约75缔约国：拥核国确保人类掌控核武防AI介入"></div><p align="center"><em>禁核武条约75缔约国：拥核国确保人类掌控核武防AI介入</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d7c71339307643e935d53ee84c043ebd6be14a289ec8253b6abecac78b222b4&q=75" alt="禁核武条约75缔约国：拥核国确保人类掌控核武防AI介入"></div><p align="center"><em>禁核武条约75缔约国：拥核国确保人类掌控核武防AI介入</em></p>
 
 俄罗斯独立民调机构列瓦达中心主任沃尔科夫认为，如果当局确实进行这类民调，目的应是评估涉核言论的尺度，而非为核战争做准备。
 
@@ -840,7 +840,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-17 23:26｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f96482ec69a7bc3b093821fdeb92d4b8d1bd23e25f7da47909ea7185dc82f6f?w=1200&ssl=1&quality=75" alt="德国一名儿科医生在近10年间性侵70名儿童，被判处12年监禁及终身禁止行医。 （档案照片）"></div><p align="center"><em>德国一名儿科医生在近10年间性侵70名儿童，被判处12年监禁及终身禁止行医。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f96482ec69a7bc3b093821fdeb92d4b8d1bd23e25f7da47909ea7185dc82f6f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="德国一名儿科医生在近10年间性侵70名儿童，被判处12年监禁及终身禁止行医。 （档案照片）"></div><p align="center"><em>德国一名儿科医生在近10年间性侵70名儿童，被判处12年监禁及终身禁止行医。 （档案照片）</em></p>
 
 德国一名儿科医生在近10年间性侵70名儿童，并拍摄受害者的照片及视频，被判处12年监禁及终身禁止行医。
 
@@ -852,9 +852,9 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 庭审揭露，受害者多数为男童，被告多次以进行医疗检查为幌子实施性侵，并拍摄不雅照片及视频。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b31aa77a85f64ebc1e29d3ef6588ca93ab796082b3f0ca8e61718142b70cb2d?w=1200&ssl=1&quality=75" alt="法国巴黎今年已有逾百名助教因涉性虐儿童被停职"></div><p align="center"><em>法国巴黎今年已有逾百名助教因涉性虐儿童被停职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b31aa77a85f64ebc1e29d3ef6588ca93ab796082b3f0ca8e61718142b70cb2d&q=75" alt="法国巴黎今年已有逾百名助教因涉性虐儿童被停职"></div><p align="center"><em>法国巴黎今年已有逾百名助教因涉性虐儿童被停职</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/63519833cad6a98bcb13757fbe1728f927b74df905005e2249567bba1c13a10b?w=1200&ssl=1&quality=75" alt="餐馆内性侵11岁外甥孙女 七旬舅公判监逾八年"></div><p align="center"><em>餐馆内性侵11岁外甥孙女 七旬舅公判监逾八年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F63519833cad6a98bcb13757fbe1728f927b74df905005e2249567bba1c13a10b&q=75" alt="餐馆内性侵11岁外甥孙女 七旬舅公判监逾八年"></div><p align="center"><em>餐馆内性侵11岁外甥孙女 七旬舅公判监逾八年</em></p>
 
 主审法官米勒指出，被告的行为没有任何医学上的正当理由。他的罪行严重破坏受害儿童对他人的信任，一些受害者甚至“不再相信医生”。
 
@@ -868,7 +868,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-17 23:06｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/162c8a5d990ed95fc7163c193266f1a6fbee973c2d10d3a35072a0f1bc2da6e1?w=1200&ssl=1&quality=75" alt="12月12日，以色列前总理内坦亚胡的支持者响应他“拯救国家”的号召，在特拉维夫举行示威集会，抗议新总理艾森科特领导的政府。 （路透社）"></div><p align="center"><em>12月12日，以色列前总理内坦亚胡的支持者响应他“拯救国家”的号召，在特拉维夫举行示威集会，抗议新总理艾森科特领导的政府。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F162c8a5d990ed95fc7163c193266f1a6fbee973c2d10d3a35072a0f1bc2da6e1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月12日，以色列前总理内坦亚胡的支持者响应他“拯救国家”的号召，在特拉维夫举行示威集会，抗议新总理艾森科特领导的政府。 （路透社）"></div><p align="center"><em>12月12日，以色列前总理内坦亚胡的支持者响应他“拯救国家”的号召，在特拉维夫举行示威集会，抗议新总理艾森科特领导的政府。 （路透社）</em></p>
 
 以色列前总理内坦亚胡的右翼支持者针对阿拉伯裔公民的暴力行为愈演愈烈。内坦亚胡星期四呼吁支持者立即停止暴力行为，但同时号召民众继续举行反政府示威，推翻新总理艾森科特领导的政府。
 
@@ -880,7 +880,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 内坦亚胡此前以艾森科特政府缺乏“犹太人多数支持”为由，质疑新政府的合法性。他星期四（12月17日）发声明谴责暴力行为，称这些行为严重且不可接受，损害了推翻新政府的“正当斗争”。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8c094ee29142a7b234b860857e6925e176addee9a3ee299df95dd6fbb1d76e27?w=1200&ssl=1&quality=75" alt="特拉维夫反新政府示威爆冲突 内坦亚胡：才刚开始"></div><p align="center"><em>特拉维夫反新政府示威爆冲突 内坦亚胡：才刚开始</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c094ee29142a7b234b860857e6925e176addee9a3ee299df95dd6fbb1d76e27&q=75" alt="特拉维夫反新政府示威爆冲突 内坦亚胡：才刚开始"></div><p align="center"><em>特拉维夫反新政府示威爆冲突 内坦亚胡：才刚开始</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea0b50b17f250a76bafb16ab2f71bcb9f85ea2c6c986bdbca04fbda8947d7019&q=75" alt="陈广猛：艾森科特新政府能使中东进入缓和期？"></div><p align="center"><em>陈广猛：艾森科特新政府能使中东进入缓和期？</em></p>
 
@@ -900,7 +900,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-17 23:03｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b838f1132225979aba4d56867d7d729b48d7819a3f9dbd81192a1413c7014f52?w=1200&ssl=1&quality=75" alt="美国商务部长卢特尼克（右一）周四（12月17日）在参议院银行委员会的听证会上，面对两党参议员们的尖锐质询时态度强硬，为自己和商务部的作为辩解。 （彭博社）"></div><p align="center"><em>美国商务部长卢特尼克（右一）周四（12月17日）在参议院银行委员会的听证会上，面对两党参议员们的尖锐质询时态度强硬，为自己和商务部的作为辩解。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb838f1132225979aba4d56867d7d729b48d7819a3f9dbd81192a1413c7014f52%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国商务部长卢特尼克（右一）周四（12月17日）在参议院银行委员会的听证会上，面对两党参议员们的尖锐质询时态度强硬，为自己和商务部的作为辩解。 （彭博社）"></div><p align="center"><em>美国商务部长卢特尼克（右一）周四（12月17日）在参议院银行委员会的听证会上，面对两党参议员们的尖锐质询时态度强硬，为自己和商务部的作为辩解。 （彭博社）</em></p>
 
 （华盛顿综合电）美国商务部长卢特尼克预计，与英伟达首席执行官黄仁勋有婚外情的超速国际（Megaspeed）前高管黄乐很快就会被起诉。
 
@@ -912,9 +912,9 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 65岁的卢特尼克领导的商务部负责监管出口与执行条规。黄仁勋事件引发震荡后，卢特尼克被指不仅对违规行为视而不见，甚至干预和阻挠相关调查。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b231e94dc9059301c6bf2280e067d65b3c68e2bf71243191ea1d596a04a3fad4?w=1200&ssl=1&quality=75" alt="黄仁勋认更多外籍婚外情 美审视国安风险"></div><p align="center"><em>黄仁勋认更多外籍婚外情 美审视国安风险</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb231e94dc9059301c6bf2280e067d65b3c68e2bf71243191ea1d596a04a3fad4&q=75" alt="黄仁勋认更多外籍婚外情 美审视国安风险"></div><p align="center"><em>黄仁勋认更多外籍婚外情 美审视国安风险</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fee90edb9800b53cb29fb1c4c1cc6fd9a1bc99918c13e62262479ca88398af55?w=1200&ssl=1&quality=75" alt="国际特稿：迎回黄仁勋 英伟达是定风波抑或入风眼？"></div><p align="center"><em>国际特稿：迎回黄仁勋 英伟达是定风波抑或入风眼？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffee90edb9800b53cb29fb1c4c1cc6fd9a1bc99918c13e62262479ca88398af55&q=75" alt="国际特稿：迎回黄仁勋 英伟达是定风波抑或入风眼？"></div><p align="center"><em>国际特稿：迎回黄仁勋 英伟达是定风波抑或入风眼？</em></p>
 
 在对中国出售先进人工智能（AI）晶片问题上，美国鹰派主张设置更多障碍，理由是担心北京会利用这些晶片来大幅增强军事力量，并削弱美国在这一关键产业的主导地位。
 
@@ -948,7 +948,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 据当地媒体报道，受灾地区地形崎岖，部分为沼泽地带。当地一处水流通道发生异常，水流裹挟泥土和岩石涌向周边居民区。灾害发生的具体原因仍待进一步分析。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2f6e8e7d76c4533f6a9273dc68647af470fa88f6ff8ea0479a093769522eab4?w=1200&ssl=1&quality=75" alt="秘鲁暴雨引发土崩 至少15人死亡"></div><p align="center"><em>秘鲁暴雨引发土崩 至少15人死亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2f6e8e7d76c4533f6a9273dc68647af470fa88f6ff8ea0479a093769522eab4&q=75" alt="秘鲁暴雨引发土崩 至少15人死亡"></div><p align="center"><em>秘鲁暴雨引发土崩 至少15人死亡</em></p>
 
 陆上自卫官私训身亡隐瞒逾两月 防长小泉遭国会炮轰去留成焦点
 
@@ -960,7 +960,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-17 22:41｜符祝慧*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2fd1d9b878ccb3722f7846bc4d75d67446b60b083b0b72cb2085a71531b2493a?w=1200&ssl=1&quality=75" alt="日本防长小泉进次郎11月18日在日本横须贺的海上自卫队基地视察名取号护卫舰后下船时，自卫队队员向他敬礼。日本陆上自卫队军官私下训练后身亡，事件两个多月后才曝光，反对党国会议员怀疑军方“串供”，对小泉展开问责。 （路透社）"></div><p align="center"><em>日本防长小泉进次郎11月18日在日本横须贺的海上自卫队基地视察名取号护卫舰后下船时，自卫队队员向他敬礼。日本陆上自卫队军官私下训练后身亡，事件两个多月后才曝光，反对党国会议员怀疑军方“串供”，对小泉展开问责。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2fd1d9b878ccb3722f7846bc4d75d67446b60b083b0b72cb2085a71531b2493a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本防长小泉进次郎11月18日在日本横须贺的海上自卫队基地视察名取号护卫舰后下船时，自卫队队员向他敬礼。日本陆上自卫队军官私下训练后身亡，事件两个多月后才曝光，反对党国会议员怀疑军方“串供”，对小泉展开问责。 （路透社）"></div><p align="center"><em>日本防长小泉进次郎11月18日在日本横须贺的海上自卫队基地视察名取号护卫舰后下船时，自卫队队员向他敬礼。日本陆上自卫队军官私下训练后身亡，事件两个多月后才曝光，反对党国会议员怀疑军方“串供”，对小泉展开问责。 （路透社）</em></p>
 
 日本一名陆上自卫队军官今年9月参加“非正规训练”后身亡。国防部长小泉进次郎先后三次接获报告，却迟至两个多月后媒体曝光才坦承知情。反对党议员星期四在国会委员会会议上严厉质询小泉，质疑防卫当局企图掩盖真相。
 
@@ -972,9 +972,9 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 事件于12月初曝光后，小泉直至11日仍未透露详情，随后才披露在“队员死亡次日收到报告”。他星期四进一步承认共三次接报，另两次在9月27日和10月19日，并得知所有参与者都是调查对象，包括死者在内共有六名现役自卫官。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/62521c57c62e008c3cfb86a184c38a7abac5abe5271023f762d8bd6e988eb4db?w=1200&ssl=1&quality=75" alt="日本向小学生分发防卫册子引争议 多地校方拒配合"></div><p align="center"><em>日本向小学生分发防卫册子引争议 多地校方拒配合</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62521c57c62e008c3cfb86a184c38a7abac5abe5271023f762d8bd6e988eb4db&q=75" alt="日本向小学生分发防卫册子引争议 多地校方拒配合"></div><p align="center"><em>日本向小学生分发防卫册子引争议 多地校方拒配合</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d9b3ef2c1f21714a260448f59212db465b63419488edccd9af9b7bb22d656725?w=1200&ssl=1&quality=75" alt="高市赴美前夕军费增至66万亿日元 为访美送大礼"></div><p align="center"><em>高市赴美前夕军费增至66万亿日元 为访美送大礼</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9b3ef2c1f21714a260448f59212db465b63419488edccd9af9b7bb22d656725&q=75" alt="高市赴美前夕军费增至66万亿日元 为访美送大礼"></div><p align="center"><em>高市赴美前夕军费增至66万亿日元 为访美送大礼</em></p>
 
 由于事件延宕两个多月才曝光，反对党质疑军方“串供”，对小泉展开问责。
 
@@ -994,7 +994,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-17 21:46｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/124a8258aa0d6aa17f6ebdbb4b2f6eae9fef1975401b5b856ec74d72aa875074?w=1200&ssl=1&quality=75" alt="欧盟委员会表示，TikTok须在明年5月底前提出整改方案，以解决欧盟关切的问题，包括关闭应用内的无限滚动功能，以及对低龄用户设置使用时长限制。若未能做到这一点，TikTok可能面临进一步罚款。 （美联社）"></div><p align="center"><em>欧盟委员会表示，TikTok须在明年5月底前提出整改方案，以解决欧盟关切的问题，包括关闭应用内的无限滚动功能，以及对低龄用户设置使用时长限制。若未能做到这一点，TikTok可能面临进一步罚款。 （美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F124a8258aa0d6aa17f6ebdbb4b2f6eae9fef1975401b5b856ec74d72aa875074%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="欧盟委员会表示，TikTok须在明年5月底前提出整改方案，以解决欧盟关切的问题，包括关闭应用内的无限滚动功能，以及对低龄用户设置使用时长限制。若未能做到这一点，TikTok可能面临进一步罚款。 （美联社）"></div><p align="center"><em>欧盟委员会表示，TikTok须在明年5月底前提出整改方案，以解决欧盟关切的问题，包括关闭应用内的无限滚动功能，以及对低龄用户设置使用时长限制。若未能做到这一点，TikTok可能面临进一步罚款。 （美联社）</em></p>
 
 （布鲁塞尔综合电）欧洲联盟监管机构星期四（12月17日）向短视频平台TikTok开出创纪录的19亿1000万欧元（约26亿6000万新元）罚单，并勒令其修改有害的成瘾设计。
 
@@ -1006,9 +1006,9 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 根据裁决，TikTok须在2027年5月底前提交整改行动计划，包括停用无限滚动等容易导致用户沉迷的功能、落实有效的屏幕使用时间休息提醒，以及禁止未成年人在深夜使用平台。若逾期未交，TikTok将面临每日最高达全球日均营业额5%的追加罚款。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3?w=1200&ssl=1&quality=75" alt="意大利通过新法 禁13岁以下儿童用社媒"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3&q=75" alt="意大利通过新法 禁13岁以下儿童用社媒"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/635a22ef3b2bd1d076706b03845826933f5c05612a9f31c8b82638d2634afe33?w=1200&ssl=1&quality=75" alt="美资社媒暗藏新危险 欧洲领导人拉响警报"></div><p align="center"><em>美资社媒暗藏新危险 欧洲领导人拉响警报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F635a22ef3b2bd1d076706b03845826933f5c05612a9f31c8b82638d2634afe33&q=75" alt="美资社媒暗藏新危险 欧洲领导人拉响警报"></div><p align="center"><em>美资社媒暗藏新危险 欧洲领导人拉响警报</em></p>
 
 欧盟负责科技事务的执行副主席维尔库宁说：“我们不能让商业利益凌驾于用户的福祉之上，尤其是未成年人及弱势成年群体。”她预计，欧洲用户最迟明年夏季就能看到TikTok平台的相关调整。
 
@@ -2712,7 +2712,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 据介绍，随服务船舶抵达海南对外开放港口的外籍船员，拟24小时内自海南对外开放口岸异地换班离境的，凭联程客票或相关行程证明材料，向边检机关申办临时入境许可即可出境，免予办理停留证件。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f104fe0c3128a294949006104290d50858c6269aba7b80d8c64a5b9b51e182b9?w=1200&ssl=1&quality=75" alt="特稿：海南封关引中外企业进驻 经济腾飞未来10年是关键"></div><p align="center"><em>特稿：海南封关引中外企业进驻 经济腾飞未来10年是关键</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff104fe0c3128a294949006104290d50858c6269aba7b80d8c64a5b9b51e182b9&q=75" alt="特稿：海南封关引中外企业进驻 经济腾飞未来10年是关键"></div><p align="center"><em>特稿：海南封关引中外企业进驻 经济腾飞未来10年是关键</em></p>
 
 公告也提到，外国人到海南博鳌乐城国际医疗旅游先行区，及海南省卫生健康主管部门指定、设有国际医疗部的医疗机构就医体检，在规定的停留期限不能满足就医需要的，可凭相关医疗机构出具的证明材料，办理停留证件或换发私人事务类签证，单次停留不超过180天，停留范围限于海南省行政区域，允许不超过两名陪护人员随同办理。
 
@@ -2730,7 +2730,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 *2026-12-17 16:33｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9002abae048fd4af7d2239832cef6544b2ddea04c06d697ec78f980c3de4a87a?w=1200&ssl=1&quality=75" alt="美国知名网红“甲亢哥”IShowSpeed（红衣者）去年访港时，与已故香港武打明星李小龙的铜像合影。 （美国知名网红“甲亢哥”IShowSpeedYoutube直播视频截屏）"></div><p align="center"><em>美国知名网红“甲亢哥”IShowSpeed（红衣者）去年访港时，与已故香港武打明星李小龙的铜像合影。 （美国知名网红“甲亢哥”IShowSpeedYoutube直播视频截屏）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9002abae048fd4af7d2239832cef6544b2ddea04c06d697ec78f980c3de4a87a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国知名网红“甲亢哥”IShowSpeed（红衣者）去年访港时，与已故香港武打明星李小龙的铜像合影。 （美国知名网红“甲亢哥”IShowSpeedYoutube直播视频截屏）"></div><p align="center"><em>美国知名网红“甲亢哥”IShowSpeed（红衣者）去年访港时，与已故香港武打明星李小龙的铜像合影。 （美国知名网红“甲亢哥”IShowSpeedYoutube直播视频截屏）</em></p>
 
 已在中国大陆完成多站亚洲巡游直播的美国知名网红“甲亢哥”（网名IShowSpeed），据报将在星期五（12月18日）再次访港。香港旅游发展局星期三（12月16日）证实，正协助甲亢哥洽商拍摄场地。
 
@@ -2742,9 +2742,9 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 甲亢哥去年4月4日首次访港，到访铜锣湾时代广场、海洋公园及尖沙咀天星码头等地，吸引大量粉丝追随，所到之处人山人海，甚至出现秩序混乱的现象，他的香港行直播全程至少吸引10多万人观看，之后在YouTube累积观看次数逾1000万。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f9ad1b5dc05e3b1d6dbe9246ae1e671bf2156fda9875c0b42d97ae3c5c3aaa7?w=1200&ssl=1&quality=75" alt="美国顶流网红游香港引起混乱 警方接至少三宗报案"></div><p align="center"><em>美国顶流网红游香港引起混乱 警方接至少三宗报案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f9ad1b5dc05e3b1d6dbe9246ae1e671bf2156fda9875c0b42d97ae3c5c3aaa7&q=75" alt="美国顶流网红游香港引起混乱 警方接至少三宗报案"></div><p align="center"><em>美国顶流网红游香港引起混乱 警方接至少三宗报案</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/45c55dc129a0a7cd98badebce4d8f5ac00db8757246cc53b7ef7546f32ace60f?w=1200&ssl=1&quality=75" alt="【视频】美网红“甲亢哥”再度访华 推自有品牌进军中国电商市场"></div><p align="center"><em>【视频】美网红“甲亢哥”再度访华 推自有品牌进军中国电商市场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45c55dc129a0a7cd98badebce4d8f5ac00db8757246cc53b7ef7546f32ace60f&q=75" alt="【视频】美网红“甲亢哥”再度访华 推自有品牌进军中国电商市场"></div><p align="center"><em>【视频】美网红“甲亢哥”再度访华 推自有品牌进军中国电商市场</em></p>
 
 標籤：美国、网红、香港
 
@@ -2808,9 +2808,9 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 据此，商务部近期对三家欧盟企业在华实体开展外国补贴影响初步调查，并发放了调查问题单。商务部接下来将根据初步调查情况，决定是否发布公告正式启动调查。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303?w=1200&ssl=1&quality=75" alt="中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303&q=75" alt="中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/88e744471ad6ec891f4e3fc75a59344d29061885e2bdbc751315dd975eefa6c7?w=1200&ssl=1&quality=75" alt="欧盟新措施降低对华供应链依赖 学者：中欧发生全面关税战概率低"></div><p align="center"><em>欧盟新措施降低对华供应链依赖 学者：中欧发生全面关税战概率低</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88e744471ad6ec891f4e3fc75a59344d29061885e2bdbc751315dd975eefa6c7&q=75" alt="欧盟新措施降低对华供应链依赖 学者：中欧发生全面关税战概率低"></div><p align="center"><em>欧盟新措施降低对华供应链依赖 学者：中欧发生全面关税战概率低</em></p>
 
 中国商务部今年9月10日曾证实约见数家在华法国企业，要求它们就接受欧盟及成员国补贴的情况作出解释，以评估相关补贴对其在华实体的影响。
 
@@ -2828,7 +2828,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 *2026-12-17 15:48｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d9c7507b735af316425e3172909b59fe3c53d8b32aacfddd0e8351362ef17f79?w=1200&ssl=1&quality=75" alt="台湾艺人吴克群12月8日身着深色西装出席中国大陆文联大会。台湾政府的大陆委员会称，他此举已违法，将由文化部依照程序适当处理。 （吴克群微博）"></div><p align="center"><em>台湾艺人吴克群12月8日身着深色西装出席中国大陆文联大会。台湾政府的大陆委员会称，他此举已违法，将由文化部依照程序适当处理。 （吴克群微博）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9c7507b735af316425e3172909b59fe3c53d8b32aacfddd0e8351362ef17f79%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台湾艺人吴克群12月8日身着深色西装出席中国大陆文联大会。台湾政府的大陆委员会称，他此举已违法，将由文化部依照程序适当处理。 （吴克群微博）"></div><p align="center"><em>台湾艺人吴克群12月8日身着深色西装出席中国大陆文联大会。台湾政府的大陆委员会称，他此举已违法，将由文化部依照程序适当处理。 （吴克群微博）</em></p>
 
 台湾艺人吴克群身着深色西装出席中国大陆文联大会。台湾政府的大陆委员会称，他此举已违法，将由文化部依照程序适当处理。
 
@@ -2840,7 +2840,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 陈威豪称，政府各部门都在做相关资料搜集，也已做跨部会协商讨论，文化部后续会依照行政程序做适当处理。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1beedf04d23511eb261fdfc0d9e93859d9eaffa5e73ad96ecc826965e4ef0ff2?w=1200&ssl=1&quality=75" alt="出席中国文联大会或被罚 吴克群：罚再多都愿意"></div><p align="center"><em>出席中国文联大会或被罚 吴克群：罚再多都愿意</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1beedf04d23511eb261fdfc0d9e93859d9eaffa5e73ad96ecc826965e4ef0ff2&q=75" alt="出席中国文联大会或被罚 吴克群：罚再多都愿意"></div><p align="center"><em>出席中国文联大会或被罚 吴克群：罚再多都愿意</em></p>
 
 台湾文化部长李远星期四（12月16日）在立法院受访时称，“不会责怪吴克群”，因为认为是大陆统战的操作，但若触动两岸人民关系条例红线，会依法处理。
 
@@ -2854,7 +2854,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 *2026-12-17 15:23｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f44bc8fb09ac65c8a1f4fa7cb1afa0f7a0b30e739eaa8d516a9b44ce51198e4?w=1200&ssl=1&quality=75" alt="中国商务部星期四（12月17日）表明，中美两国经贸团队将落实进一步延长贸易休战协议的安排，但未透露具体延期期限。图为中国国家主席习近平（左）与美国总统特朗普12月15日在二十国集团（G20）迈阿密峰会能源议题全体会议期间握手交谈。 （法新社）"></div><p align="center"><em>中国商务部星期四（12月17日）表明，中美两国经贸团队将落实进一步延长贸易休战协议的安排，但未透露具体延期期限。图为中国国家主席习近平（左）与美国总统特朗普12月15日在二十国集团（G20）迈阿密峰会能源议题全体会议期间握手交谈。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f44bc8fb09ac65c8a1f4fa7cb1afa0f7a0b30e739eaa8d516a9b44ce51198e4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国商务部星期四（12月17日）表明，中美两国经贸团队将落实进一步延长贸易休战协议的安排，但未透露具体延期期限。图为中国国家主席习近平（左）与美国总统特朗普12月15日在二十国集团（G20）迈阿密峰会能源议题全体会议期间握手交谈。 （法新社）"></div><p align="center"><em>中国商务部星期四（12月17日）表明，中美两国经贸团队将落实进一步延长贸易休战协议的安排，但未透露具体延期期限。图为中国国家主席习近平（左）与美国总统特朗普12月15日在二十国集团（G20）迈阿密峰会能源议题全体会议期间握手交谈。 （法新社）</em></p>
 
 中美元首在美国迈阿密会晤后，中国商务部表明，两国经贸团队将落实进一步延长贸易休战协议的安排，为双方企业提供稳定预期和良好环境，但未透露具体延期期限。
 
@@ -2866,9 +2866,9 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 根据双方当时达成的联合安排，美国同意取消对中国商品加征的10%芬太尼关税，并继续暂停实施24%的对等关税一年。美国也同意暂停实施出口管制50%穿透性规则，以及针对中国海事、物流和造船业的“301调查”措施，为期一年。中国则相应调整相关反制措施，并暂停实施去年10月9日公布的稀土等相关出口管制措施。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bcde3af2014f688316cbc2b56f63e2eab3b6324f4517fec6307a40e0e40fa5f3?w=1200&ssl=1&quality=75" alt="美贸易代表寻求短期延长中美贸易休战期"></div><p align="center"><em>美贸易代表寻求短期延长中美贸易休战期</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcde3af2014f688316cbc2b56f63e2eab3b6324f4517fec6307a40e0e40fa5f3&q=75" alt="美贸易代表寻求短期延长中美贸易休战期"></div><p align="center"><em>美贸易代表寻求短期延长中美贸易休战期</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/badcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622?w=1200&ssl=1&quality=75" alt="“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div><p align="center"><em>“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbadcd63bf60f3fc64a8d3f33a505f547099fdd679d7c5749e8a4f4149ec34622&q=75" alt="“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战"></div><p align="center"><em>“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战</em></p>
 
 上述部分关税及非关税措施原定暂停实施至今年11月10日。中美经贸团队今年9月20日至23日在美国纽约和华盛顿举行第八轮经贸磋商时，同意将吉隆坡经贸磋商联合安排延长两个月，至明年1月10日。
 
@@ -2882,7 +2882,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 *2026-12-17 15:11｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/92559e117928ecfeb1bf824af8f9e2ea4a2dadc1679e12cf1a4ac39dfcaad644?w=1200&ssl=1&quality=75" alt="据公开资料，“赢麻了”是中国的网络流行语，起源于谐音梗“秦始皇摸电线”，因秦始皇名嬴政谐音“赢”，摸电线被电“麻”，组合形成“赢麻了”，意为“赢得太多到麻木了”。图为中国网民制作的“赢麻了”梗图。 （互联网）"></div><p align="center"><em>据公开资料，“赢麻了”是中国的网络流行语，起源于谐音梗“秦始皇摸电线”，因秦始皇名嬴政谐音“赢”，摸电线被电“麻”，组合形成“赢麻了”，意为“赢得太多到麻木了”。图为中国网民制作的“赢麻了”梗图。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92559e117928ecfeb1bf824af8f9e2ea4a2dadc1679e12cf1a4ac39dfcaad644%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="据公开资料，“赢麻了”是中国的网络流行语，起源于谐音梗“秦始皇摸电线”，因秦始皇名嬴政谐音“赢”，摸电线被电“麻”，组合形成“赢麻了”，意为“赢得太多到麻木了”。图为中国网民制作的“赢麻了”梗图。 （互联网）"></div><p align="center"><em>据公开资料，“赢麻了”是中国的网络流行语，起源于谐音梗“秦始皇摸电线”，因秦始皇名嬴政谐音“赢”，摸电线被电“麻”，组合形成“赢麻了”，意为“赢得太多到麻木了”。图为中国网民制作的“赢麻了”梗图。 （互联网）</em></p>
 
 针对“中国人工智能（AI）被远远甩开”“中国在工业领域已远远超越西方”等截然相反的论调，中共中央机关报《人民日报》发文称，“输定了”与“赢麻了”皆不可取，中国要认清自身优势和问题。
 
@@ -2894,9 +2894,9 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 文章称：“要么‘输定了’，要么‘赢麻了’，两种论调有着同一套简单逻辑：把复杂现实压缩成极端判断，屏蔽了动态变化。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ae01cdec6af23b6e4ff87722209a82250307306cdd42cbe0beb94ce793e450d?w=1200&ssl=1&quality=75" alt="习近平再提“盲人摸象” 向外国使节坦言中国发展不平衡"></div><p align="center"><em>习近平再提“盲人摸象” 向外国使节坦言中国发展不平衡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ae01cdec6af23b6e4ff87722209a82250307306cdd42cbe0beb94ce793e450d&q=75" alt="习近平再提“盲人摸象” 向外国使节坦言中国发展不平衡"></div><p align="center"><em>习近平再提“盲人摸象” 向外国使节坦言中国发展不平衡</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d9e2ecbcdb8bbf849095cf3980b5f7d8807f10c18c3ee4e75bfacf29aa3c725?w=1200&ssl=1&quality=75" alt="沈泽玮：2025年，中国赢麻了?"></div><p align="center"><em>沈泽玮：2025年，中国赢麻了?</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d9e2ecbcdb8bbf849095cf3980b5f7d8807f10c18c3ee4e75bfacf29aa3c725&q=75" alt="沈泽玮：2025年，中国赢麻了?"></div><p align="center"><em>沈泽玮：2025年，中国赢麻了?</em></p>
 
 文章还举例指，这样的二元剧本并不陌生。此前，有“美国算力搞科研、中国算力喂爽剧”的消极看法；也有晶片企业市值暴涨，“中国打赢晶片战”的盲目乐观心态，认为从中可见一段时间以来舆论场上对中国经济发展的两种偏颇态度。
 
@@ -2938,7 +2938,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 
 ---
-### 王毅迈阿密慢跑画面曝光引热议
+### 王毅出席G20 期间抽空在迈阿密慢跑
 
 *2026-12-17 14:38｜联合早报*
 
@@ -2954,9 +2954,9 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 《人民日报》旗下的《健康时报》曾在2018年报道， 王毅在生活中是标准的跑步达人 。在瑞士开会的时候，他曾绕着日内瓦湖慢跑；在杭州，他也在西湖边留下跑步的身影。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffbef526ea20afc2a868e3e8d1116c83398ac6842f4be74008344d217ddf2447?w=1200&ssl=1&quality=75" alt="王毅称习特达成新合作共识 重申中国不追求“大国共治”"></div><p align="center"><em>王毅称习特达成新合作共识 重申中国不追求“大国共治”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffbef526ea20afc2a868e3e8d1116c83398ac6842f4be74008344d217ddf2447&q=75" alt="王毅称习特达成新合作共识 重申中国不追求“大国共治”"></div><p align="center"><em>王毅称习特达成新合作共识 重申中国不追求“大国共治”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/15449ca8a6295c9bf9d1da52a9ab13a66b40a7d2df823e5b6963ed5c80dfb604?w=1200&ssl=1&quality=75" alt="中韩外长漫步南山 赵显：相信给喜欢爬山的王毅留下美好回忆"></div><p align="center"><em>中韩外长漫步南山 赵显：相信给喜欢爬山的王毅留下美好回忆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15449ca8a6295c9bf9d1da52a9ab13a66b40a7d2df823e5b6963ed5c80dfb604&q=75" alt="中韩外长漫步南山 赵显：相信给喜欢爬山的王毅留下美好回忆"></div><p align="center"><em>中韩外长漫步南山 赵显：相信给喜欢爬山的王毅留下美好回忆</em></p>
 
 標籤：王毅、二十国集团（G20）、二十国集团（G20）峰会、美国
 
@@ -3034,7 +3034,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 *2026-12-17 21:33｜姜贵瑛*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/919ff5b81419811cd85908db788cef1cd2d9702bf37d00700a45172bbeea2483?w=1200&ssl=1&quality=75" alt="韩国总统李在明12月14日至15日在美国佛罗里达州出席二十国集团峰会，16日出访秘鲁，18日重回佛州与美国总统特朗普举行会晤。 （路透社）"></div><p align="center"><em>韩国总统李在明12月14日至15日在美国佛罗里达州出席二十国集团峰会，16日出访秘鲁，18日重回佛州与美国总统特朗普举行会晤。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F919ff5b81419811cd85908db788cef1cd2d9702bf37d00700a45172bbeea2483%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="韩国总统李在明12月14日至15日在美国佛罗里达州出席二十国集团峰会，16日出访秘鲁，18日重回佛州与美国总统特朗普举行会晤。 （路透社）"></div><p align="center"><em>韩国总统李在明12月14日至15日在美国佛罗里达州出席二十国集团峰会，16日出访秘鲁，18日重回佛州与美国总统特朗普举行会晤。 （路透社）</em></p>
 
 韩国总统李在明上任一年半后民望急转直下，在执政党主导弹劾大法院（最高法院）院长曹喜大及行政安全部长人事争议引爆的反弹下，最新两项民调显示他的施政支持率双双跌破30%关键门槛。韩国学者警告，李在明任期尚余近三年半，若不及时调整施政方针和领导风格，恐提前陷入“跛脚鸭”困境。
 
@@ -3046,9 +3046,9 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 韩国外语大学政治外交学系教授李在默指出，李在明上任初期致力扩大支持基础，随后转向巩固基本盘，却因过度迎合核心支持者在检察改革、弹劾大法院院长等议题上的诉求，最终连传统支持阵营也出现分裂。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/013abd868acfc51c3fb80bc8fc752b7550d71423b4e374df3ba81f27b3fe246e?w=1200&ssl=1&quality=75" alt="曾贬低新加坡韩俊镐任部长 争议人事任命与司法弹劾令李在明支持率创新低"></div><p align="center"><em>曾贬低新加坡韩俊镐任部长 争议人事任命与司法弹劾令李在明支持率创新低</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F013abd868acfc51c3fb80bc8fc752b7550d71423b4e374df3ba81f27b3fe246e&q=75" alt="曾贬低新加坡韩俊镐任部长 争议人事任命与司法弹劾令李在明支持率创新低"></div><p align="center"><em>曾贬低新加坡韩俊镐任部长 争议人事任命与司法弹劾令李在明支持率创新低</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/17430cdf7bcdb7c077c0dc63a5feb42c976db8243705fcbee0166cf42c162e84?w=1200&ssl=1&quality=75" alt="国际特稿：楼价狂飙边界炸雷 李在明陷内外交困"></div><p align="center"><em>国际特稿：楼价狂飙边界炸雷 李在明陷内外交困</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F17430cdf7bcdb7c077c0dc63a5feb42c976db8243705fcbee0166cf42c162e84&q=75" alt="国际特稿：楼价狂飙边界炸雷 李在明陷内外交困"></div><p align="center"><em>国际特稿：楼价狂飙边界炸雷 李在明陷内外交困</em></p>
 
 民调专家金奉信则警告，一旦支持率跌破25%，可能触发“沉默的螺旋”效应，支持者愈发不愿公开表态，导致支持率长期难以回升。若执政方式不变，跌势恐持续至下届选举。
 
@@ -3070,7 +3070,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 *2026-12-17 21:24｜李秈霓*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/580e9a6c431b19cc4ef89b69d51725e6297b9a41f88206ddeb71a1bda727ab54?w=1200&ssl=1&quality=75" alt="迈阿密二十国集团（G20）领导人峰会期间，美国总统特朗普（右）无时无刻不把中国国家主席习近平（左）安排在身边，两人逗趣互动成了全场焦点。星期一（12月14日）首日会议前拍摄“全家福”大合照，特朗普让习近平紧挨着他右边谈笑风生。星期二峰会结束后，特朗普当晚再为习近平设私人晚宴，三小时饭局中谈及先进AI晶片、黄仁勋、伊朗、台湾问题、中美贸易，但对贸易休战是否延期未透露具体结论。 （法新社）"></div><p align="center"><em>迈阿密二十国集团（G20）领导人峰会期间，美国总统特朗普（右）无时无刻不把中国国家主席习近平（左）安排在身边，两人逗趣互动成了全场焦点。星期一（12月14日）首日会议前拍摄“全家福”大合照，特朗普让习近平紧挨着他右边谈笑风生。星期二峰会结束后，特朗普当晚再为习近平设私人晚宴，三小时饭局中谈及先进AI晶片、黄仁勋、伊朗、台湾问题、中美贸易，但对贸易休战是否延期未透露具体结论。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F580e9a6c431b19cc4ef89b69d51725e6297b9a41f88206ddeb71a1bda727ab54%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="迈阿密二十国集团（G20）领导人峰会期间，美国总统特朗普（右）无时无刻不把中国国家主席习近平（左）安排在身边，两人逗趣互动成了全场焦点。星期一（12月14日）首日会议前拍摄“全家福”大合照，特朗普让习近平紧挨着他右边谈笑风生。星期二峰会结束后，特朗普当晚再为习近平设私人晚宴，三小时饭局中谈及先进AI晶片、黄仁勋、伊朗、台湾问题、中美贸易，但对贸易休战是否延期未透露具体结论。 （法新社）"></div><p align="center"><em>迈阿密二十国集团（G20）领导人峰会期间，美国总统特朗普（右）无时无刻不把中国国家主席习近平（左）安排在身边，两人逗趣互动成了全场焦点。星期一（12月14日）首日会议前拍摄“全家福”大合照，特朗普让习近平紧挨着他右边谈笑风生。星期二峰会结束后，特朗普当晚再为习近平设私人晚宴，三小时饭局中谈及先进AI晶片、黄仁勋、伊朗、台湾问题、中美贸易，但对贸易休战是否延期未透露具体结论。 （法新社）</em></p>
 
 （西棕榈滩综合电）美国总统特朗普说，如果中国国家主席习近平也同意对人工智能（AI）模型设立安全护栏，他愿意一起这么做。至于中美是否朝延长贸易休战协议更进一步，特朗普未作任何说明。
 
@@ -3082,7 +3082,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 特朗普说，他和习近平在三小时的晚宴中主要谈论了先进AI晶片与伊朗问题。针对晶片合作，他表示愿向中国出售“非尖端晶片”。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/df94885d264ec8c90d9939738c5fddb93735cf6682bd1ffe08f6554452a59ed3?w=1200&ssl=1&quality=75" alt="亚马逊微软将签署白宫超级智能协议 承诺加强AI安全监管"></div><p align="center"><em>亚马逊微软将签署白宫超级智能协议 承诺加强AI安全监管</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdf94885d264ec8c90d9939738c5fddb93735cf6682bd1ffe08f6554452a59ed3&q=75" alt="亚马逊微软将签署白宫超级智能协议 承诺加强AI安全监管"></div><p align="center"><em>亚马逊微软将签署白宫超级智能协议 承诺加强AI安全监管</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff43ce9e6cf6281726df50ddfbc3c19f585d385ca1b2537f1cde6fdfb40c915c&q=75" alt="“习特四会”谈晶片合作释放务实信号 台湾与地区安全成焦点"></div><p align="center"><em>“习特四会”谈晶片合作释放务实信号 台湾与地区安全成焦点</em></p>
 
@@ -3116,7 +3116,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 *2026-12-17 21:08｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2bc2950d50dbfeab22782cc071b32e79d758887d44487b513aee543e26d8efae?w=1200&ssl=1&quality=75" alt="英国首相伯纳姆星期四（12月17日）公布旨在重塑英国的十年发展蓝图，承诺加强政府对基本公共服务的管控，包括将经营不善的水务公司收归国有、扩大公共住房投资，以及以人工智能（AI）推动经济和公共服务转型。 （法新社）"></div><p align="center"><em>英国首相伯纳姆星期四（12月17日）公布旨在重塑英国的十年发展蓝图，承诺加强政府对基本公共服务的管控，包括将经营不善的水务公司收归国有、扩大公共住房投资，以及以人工智能（AI）推动经济和公共服务转型。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bc2950d50dbfeab22782cc071b32e79d758887d44487b513aee543e26d8efae%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英国首相伯纳姆星期四（12月17日）公布旨在重塑英国的十年发展蓝图，承诺加强政府对基本公共服务的管控，包括将经营不善的水务公司收归国有、扩大公共住房投资，以及以人工智能（AI）推动经济和公共服务转型。 （法新社）"></div><p align="center"><em>英国首相伯纳姆星期四（12月17日）公布旨在重塑英国的十年发展蓝图，承诺加强政府对基本公共服务的管控，包括将经营不善的水务公司收归国有、扩大公共住房投资，以及以人工智能（AI）推动经济和公共服务转型。 （法新社）</em></p>
 
 英国首相伯纳姆公布旨在重塑英国的十年发展蓝图，承诺加强政府对基本公共服务的管控，包括将经营不善的水务公司收归国有、扩大公共住房投资，以及以人工智能（AI）推动经济和公共服务转型。
 
@@ -3128,9 +3128,9 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 住房方面，政府将进一步扩大地方当局收购不符合居住标准的私人出租房屋的权限，并取消下一轮碳捕集与封存项目，将腾出的200亿英镑（约332亿新元）资金投入社会住房建设，使相关投资总额增至600亿英镑。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/de94acc7d1299ab8b7839673d432cb3a20382337d0f00a0305bcab638096924c?w=1200&ssl=1&quality=75" alt="伯纳姆任工党党魁后首次大会演讲 誓带英国走上新道路"></div><p align="center"><em>伯纳姆任工党党魁后首次大会演讲 誓带英国走上新道路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fde94acc7d1299ab8b7839673d432cb3a20382337d0f00a0305bcab638096924c&q=75" alt="伯纳姆任工党党魁后首次大会演讲 誓带英国走上新道路"></div><p align="center"><em>伯纳姆任工党党魁后首次大会演讲 誓带英国走上新道路</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3f6dddeb7ed6f27e3cab49a0a7d5704c63b558ddb0a3ea00399e0ca699667ae8?w=1200&ssl=1&quality=75" alt="英国政府启动降低生活费计划 削减能源账单"></div><p align="center"><em>英国政府启动降低生活费计划 削减能源账单</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3f6dddeb7ed6f27e3cab49a0a7d5704c63b558ddb0a3ea00399e0ca699667ae8&q=75" alt="英国政府启动降低生活费计划 削减能源账单"></div><p align="center"><em>英国政府启动降低生活费计划 削减能源账单</em></p>
 
 伯纳姆说：“我们确实需要加强对基本公共服务的公共管控，使这些服务更有效运作、价格更为亲民，并对付费使用服务的公众更加负责。”
 
@@ -3150,7 +3150,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 *2026-12-17 20:52｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/359bc520554c0f1f2a82a19134cc586f25b65903b26270c01cfb6eb6cc14d706?w=1200&ssl=1&quality=75" alt="欧洲许多大型机场的旅客排队通关时间经常超过60至90分钟，部分机场甚至超过三小时，等候时间长得“令人无法接受”。 （路透社）"></div><p align="center"><em>欧洲许多大型机场的旅客排队通关时间经常超过60至90分钟，部分机场甚至超过三小时，等候时间长得“令人无法接受”。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F359bc520554c0f1f2a82a19134cc586f25b65903b26270c01cfb6eb6cc14d706%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="欧洲许多大型机场的旅客排队通关时间经常超过60至90分钟，部分机场甚至超过三小时，等候时间长得“令人无法接受”。 （路透社）"></div><p align="center"><em>欧洲许多大型机场的旅客排队通关时间经常超过60至90分钟，部分机场甚至超过三小时，等候时间长得“令人无法接受”。 （路透社）</em></p>
 
 （格但斯克路透电）欧洲航空业者警告，欧盟新的数码出入境系统频出故障，加上边检人手不足，欧洲机场通关延误的情况恐在圣诞假期进一步恶化，引发严重通关延误和导致旅客误机。
 
@@ -3162,9 +3162,9 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 四个组织引述世界旅行与旅游理事会的研究指出，若通关延误情况持续，欧洲可能流失多达4100万人次的国际旅客，旅游收入损失可达454亿美元（约590亿新元）。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d38f29155b7918a4ddadf142a2318c602b67d7efe85e757bddc21917cc85e529?w=1200&ssl=1&quality=75" alt="亚洲火车假期怎么玩？短途长线各有玩法"></div><p align="center"><em>亚洲火车假期怎么玩？短途长线各有玩法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd38f29155b7918a4ddadf142a2318c602b67d7efe85e757bddc21917cc85e529&q=75" alt="亚洲火车假期怎么玩？短途长线各有玩法"></div><p align="center"><em>亚洲火车假期怎么玩？短途长线各有玩法</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/90136339dd6d4399ffd48dfdbb0f29d09105f4b8e41522f3b9e34ab3f7eb634d?w=1200&ssl=1&quality=75" alt="欧盟分阶段启用数码出入境系统 明年4月正式全面运行"></div><p align="center"><em>欧盟分阶段启用数码出入境系统 明年4月正式全面运行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90136339dd6d4399ffd48dfdbb0f29d09105f4b8e41522f3b9e34ab3f7eb634d&q=75" alt="欧盟分阶段启用数码出入境系统 明年4月正式全面运行"></div><p align="center"><em>欧盟分阶段启用数码出入境系统 明年4月正式全面运行</em></p>
 
 它们也警告，若不紧急采取结构性补救措施，明年夏季旅游旺季到来时，欧洲各地机场的运作将受到严重干扰。
 
@@ -3284,7 +3284,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 根据计划，韩国政府可能在2035年前将多达九座燃煤发电机组列为战略备用设施，以保障电力供应。政府也计划重新开发燃煤电厂用地，优先用于可再生能源项目、储能系统、海上风电支撑中心及数据中心。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5521a96af2836d512f502310c7886ef154cf6a2e573039c961b88ce44fa87037?w=1200&ssl=1&quality=75" alt="中国碳排放料现十年来首次下降 有望提前至2028年达峰"></div><p align="center"><em>中国碳排放料现十年来首次下降 有望提前至2028年达峰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5521a96af2836d512f502310c7886ef154cf6a2e573039c961b88ce44fa87037&q=75" alt="中国碳排放料现十年来首次下降 有望提前至2028年达峰"></div><p align="center"><em>中国碳排放料现十年来首次下降 有望提前至2028年达峰</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45831fe85a8ec60f0686c221eeb43e14a731c25e625e3e8add4777a86537ecf3&q=75" alt="COP31协议草案强调实现全球经济电气化"></div><p align="center"><em>COP31协议草案强调实现全球经济电气化</em></p>
 

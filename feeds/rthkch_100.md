@@ -1,3 +1,71 @@
+### 韓股初段變動不大
+
+*2026-12-18 08:17*
+
+added by RTHK
+
+2026-12-18 HKT 08:17
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881987_1_20261218081245.jpg&q=75" alt="首爾綜合指數較早時報5151點，跌2點。（法新社資料圖片）"></div>
+
+首爾綜合指數較早時報5151點，跌2點。（法新社資料圖片）
+
+韓國股市初段變動不大。 首爾綜合指數較早時報5151點，跌2點。 編輯：李意琴
+
+
+---
+### 日股初段升逾490點　重上6萬點
+
+*2026-12-18 08:17*
+
+added by RTHK
+
+2026-12-18 HKT 08:17
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881986_1_20261218081033.jpg&q=75" alt="日經指數較早時報60259點，升494點，升幅0.83%。（日本交易所圖片）"></div>
+
+日經指數較早時報60259點，升494點，升幅0.83%。（日本交易所圖片）
+
+東京股市初段上升。 日經指數重上6萬點，較早時報60259點，升494點，升幅0.83%。 編輯：李意琴
+
+
+---
+### 美光業績勝預期　稱出口管制等抑制需求　股價盤後跌8%
+
+*2026-12-18 08:17*
+
+added by RTHK
+
+美光業績勝預期 稱出口管制等抑制需求 股價盤後跌8%
+
+2026-12-18 HKT 08:17
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881985_1_20261218081451.jpg&q=75" alt="美光業績勝預期，但稱出口管制等抑制需求。（法新社資料圖片）"></div>
+
+美光業績勝預期，但稱出口管制等抑制需求。（法新社資料圖片）
+
+美光科技上季業績高於預期，盈利按年大增8倍至472.1億美元，經調整後每股盈利39.93美元。 期內，收入636.1億美元，按年急升近3.7倍。 公司預測第2季度收入約680億美元，經調整後每股盈利43.5美元，又宣布核准將股票回購計劃的授權額度增加360億美元。 公司表示，出口管制、中國消費需求疲軟以及數據中心監管措施，正抑制對部分內存晶片的需求。 股價在收市後交易時段跌8%。 編輯：李意琴
+
+
+---
+### 任志剛建議制定機制讓大部分股票可用人民幣買賣
+
+*2026-12-18 08:15*
+
+added by RTHK
+
+任志剛建議制定機制讓大部分股票可用人民幣買賣
+
+2026-12-18 HKT 08:15
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881988_1_20261218081812.jpg&q=75" alt="任志剛建議制定機制將大部分股票可用人民幣買賣，相信可以加快人民幣國際化。（廣播道會客室節目截圖）"></div>
+
+任志剛建議制定機制將大部分股票可用人民幣買賣，相信可以加快人民幣國際化。（廣播道會客室節目截圖）
+
+金管局首任總裁任志剛接受本台節目《廣播道會客室》訪問時表示，香港作為國際金融中心，目前排在全球第三，位列紐約、倫敦之後，未來是否可以「做強做大」，視乎國家會否放寬內地投資者的限制。 任志剛表示，目前已經有「南向通」的「互聯互通」安排，但內地投資者經香港「走出去」，仍有很多限制。他提出進一步擴大容量、種類和參與，例如不單只股票和債券交易，亦包括衍生工具、保險等。 他指出，內地投資者經「南向通」買賣股票後不能直接買債券，將來要一體化、整合不同的「互聯互通」渠道，並要閉環管理。他建議在粵港澳大灣區先行先試，只要是大灣區的資金就可在香港使用，相信有助推動本港經濟發展。 任志剛認為，港股市場目前只有20多隻股票可用人民幣買賣，建議制定機制將大部分股票可用人民幣買賣，相信可以加快人民幣國際化。 編輯：譚佩貞
+
+
+---
 ### 《環看天下》：歐洲籌備自主載人航天能力　分析指冀減對美依賴
 
 *2026-12-18 07:25*
@@ -8,7 +76,7 @@ added by RTHK
 
 2026-12-18 HKT 07:25
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881981_1_20261218072952.jpg?w=800&ssl=1&quality=75" alt="歐洲太空總署將展開前期準備，研究如何將太空人送往近地軌道，以及安全返回的系統。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881981_1_20261218072952.jpg&q=75" alt="歐洲太空總署將展開前期準備，研究如何將太空人送往近地軌道，以及安全返回的系統。（法新社資料圖片）"></div>
 
 歐洲太空總署將展開前期準備，研究如何將太空人送往近地軌道，以及安全返回的系統。（法新社資料圖片）
 
@@ -24,7 +92,7 @@ added by RTHK
 
 2026-12-18 HKT 06:54
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881978_1_20261218072215.jpg?w=800&ssl=1&quality=75" alt="泰列基佐治為愛華頓射成4:0完場。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881978_1_20261218072215.jpg&q=75" alt="泰列基佐治為愛華頓射成4:0完場。（路透社）"></div>
 
 泰列基佐治為愛華頓射成4:0完場。（路透社）
 
@@ -40,7 +108,7 @@ added by RTHK
 
 2026-12-18 HKT 06:30
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881972_1_20261218061052.jpg?w=800&ssl=1&quality=75" alt="現貨金較早時報每盎司3700.4美元，升1.15%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881972_1_20261218061052.jpg&q=75" alt="現貨金較早時報每盎司3700.4美元，升1.15%。（法新社資料圖片）"></div>
 
 現貨金較早時報每盎司3700.4美元，升1.15%。（法新社資料圖片）
 
@@ -56,7 +124,7 @@ added by RTHK
 
 2026-12-18 HKT 06:30
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881976_1_20261218062608.jpg?w=800&ssl=1&quality=75" alt="港股美國預託證券個別發展。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881976_1_20261218062608.jpg&q=75" alt="港股美國預託證券個別發展。（法新社資料圖片）"></div>
 
 港股美國預託證券個別發展。（法新社資料圖片）
 
@@ -74,7 +142,7 @@ added by RTHK
 
 2026-12-18 HKT 06:29
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881975_1_20261218062008.jpg?w=800&ssl=1&quality=75" alt="英倫銀行出乎意料維持利率不變，英鎊表現較波動。（新華社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881975_1_20261218062008.jpg&q=75" alt="英倫銀行出乎意料維持利率不變，英鎊表現較波動。（新華社資料圖片）"></div>
 
 英倫銀行出乎意料維持利率不變，英鎊表現較波動。（新華社資料圖片）
 
@@ -90,7 +158,7 @@ added by RTHK
 
 2026-12-18 HKT 06:28
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881971_1_20261218060144.jpg?w=800&ssl=1&quality=75" alt="油價收市升約4%，中東地區再度有油輪被襲擊，引發市場對供應中斷的憂慮。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881971_1_20261218060144.jpg&q=75" alt="油價收市升約4%，中東地區再度有油輪被襲擊，引發市場對供應中斷的憂慮。（法新社資料圖片）"></div>
 
 油價收市升約4%，中東地區再度有油輪被襲擊，引發市場對供應中斷的憂慮。（法新社資料圖片）
 
@@ -108,7 +176,7 @@ added by RTHK
 
 2026-12-18 HKT 06:18
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881974_1_20261218062917.jpg?w=800&ssl=1&quality=75" alt="盧特尼克強調自己在國家安全上絕不退縮。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881974_1_20261218062917.jpg&q=75" alt="盧特尼克強調自己在國家安全上絕不退縮。（路透社）"></div>
 
 盧特尼克強調自己在國家安全上絕不退縮。（路透社）
 
@@ -124,7 +192,7 @@ added by RTHK
 
 2026-12-18 HKT 06:13
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881973_1_20261218063326.jpg?w=800&ssl=1&quality=75" alt="中國駐智利大使館向智利有關部門提出交涉，要求盡快將兇手緝拿歸案。（中國駐智利大使館網頁）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881973_1_20261218063326.jpg&q=75" alt="中國駐智利大使館向智利有關部門提出交涉，要求盡快將兇手緝拿歸案。（中國駐智利大使館網頁）"></div>
 
 中國駐智利大使館向智利有關部門提出交涉，要求盡快將兇手緝拿歸案。（中國駐智利大使館網頁）
 
@@ -142,7 +210,7 @@ added by RTHK
 
 2026-12-18 HKT 06:12
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881970_1_20261218055615.jpg?w=800&ssl=1&quality=75" alt="道指急升1057點，納指升逾4%，Nvidia大升約12%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881970_1_20261218055615.jpg&q=75" alt="道指急升1057點，納指升逾4%，Nvidia大升約12%。（法新社資料圖片）"></div>
 
 道指急升1057點，納指升逾4%，Nvidia大升約12%。（法新社資料圖片）
 
@@ -158,7 +226,7 @@ added by RTHK
 
 2026-12-18 HKT 06:12
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881967_1_20261218053620.jpg?w=800&ssl=1&quality=75" alt="英國富時100指數收報10596點，升99點，升幅0.95%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881967_1_20261218053620.jpg&q=75" alt="英國富時100指數收報10596點，升99點，升幅0.95%。（法新社資料圖片）"></div>
 
 英國富時100指數收報10596點，升99點，升幅0.95%。（法新社資料圖片）
 
@@ -176,7 +244,7 @@ added by RTHK
 
 2026-12-18 HKT 04:11
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881965_1_20261218061508.jpg?w=800&ssl=1&quality=75" alt="在法國巴黎戴高樂機場，大熊貓「歡黎黎」從運輸箱中向外張望。（新華社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881965_1_20261218061508.jpg&q=75" alt="在法國巴黎戴高樂機場，大熊貓「歡黎黎」從運輸箱中向外張望。（新華社）"></div>
 
 在法國巴黎戴高樂機場，大熊貓「歡黎黎」從運輸箱中向外張望。（新華社）
 
@@ -194,7 +262,7 @@ added by RTHK
 
 2026-12-18 HKT 03:20
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881963_1_20261218023854.jpg?w=800&ssl=1&quality=75" alt="貝安德公布名為「英國希望」的十年發展計劃。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881963_1_20261218023854.jpg&q=75" alt="貝安德公布名為「英國希望」的十年發展計劃。（路透社）"></div>
 
 貝安德公布名為「英國希望」的十年發展計劃。（路透社）
 
@@ -1643,65 +1711,3 @@ added by RTHK
 上證指數較早時報3628點，升6點，升幅0.19%。（港台圖片）
 
 滬深股市初段靠穩。 上證指數較早時報3628點，升6點，升幅0.19%。 深證成份指數報10874點，升68點，升幅0.63%。 創業板指數報2381點，升21點，升幅0.92%。 編輯：宋家樑
-
-
----
-### 啟德智慧綠色集體運輸採中國中車系統　政府稱組裝法減對居民影響
-
-*2026-12-17 09:41*
-
-added by RTHK
-
-啟德智慧綠色集體運輸採中國中車系統 政府稱組裝法減對居民影響
-
-2026-12-17 HKT 09:41
-
-啟德智慧綠色集體運輸系統由新鴻基地產及載通國際的子公司綠色智軌集團奪得，項目將採用由中國中車集團有限公司提供的智能軌道快運系統。土木工程拓展署東拓展處處長梁中立表示，中國中車在內地經驗雄厚，總長度運作140公里，累積服務人次達4500萬，當局對有關經驗相當有信心。 就如何加快流程或減少對居民影響，梁中立在本台節目《千禧年代》表示，中標公司技術方案提出很多亮點，包括善用預製組件、組裝合成法，在地盤外預製機電組件，一次過運到現場，像「砌積木」那樣在現場組裝，這樣可加快進度，提高安全，亦相對減少對居民影響。 梁中立表示，早前走訪不同區議會，也收到意見希望智慧綠色集體運輸系統可延伸到其他重要設施，例如啟德醫院，因此已要求承辦商設計時要預留空間延伸系統。但他強調首要任務仍是完成基本線，即由郵輪碼頭至啟德站這3.5公里，務必在2031年落成。 編輯：譚佩貞
-
-
----
-### 歐洲理事會任命德科斯為下任歐央行總裁
-
-*2026-12-17 09:33*
-
-added by RTHK
-
-2026-12-17 HKT 09:33
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881849_1_20261217093349.jpg&q=75" alt="德科斯明年2月8日就任歐洲央行總裁，並於3月18日主持首次政策會議。（法新社資料圖片）"></div>
-
-德科斯明年2月8日就任歐洲央行總裁，並於3月18日主持首次政策會議。（法新社資料圖片）
-
-歐洲理事會任命現任國際清算銀行總經理、西班牙央行前行長德科斯，為歐洲央行下一任總裁。 德科斯將於明年2月8日上任，接替提早離任的現任總裁拉加德，並於3月18日主持首次政策會議。 德科斯任期8年，不得連任。 編輯：宋家樑
-
-
----
-### 恒指低開114點
-
-*2026-12-17 09:26*
-
-added by RTHK
-
-2026-12-17 HKT 09:26
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881851_1_20261217092502.jpg&q=30" alt="恒指競價時段報21842點，跌114點，跌幅0.52%。（港台圖片）"></div>
-
-恒指競價時段報21842點，跌114點，跌幅0.52%。（港台圖片）
-
-港股延續跌勢，恒指競價時段報21842點，跌114點，跌幅0.52%。 科技指數報3547點，跌9點，跌幅0.27%。 編輯：張詩民
-
-
----
-### 人民幣兌美元中間價創近1周低位
-
-*2026-12-17 09:23*
-
-added by RTHK
-
-2026-12-17 HKT 09:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881850_1_20261217091853.jpg&q=75" alt="人民幣中間價報6.7087兌1美元，較上日中間價下跌。（港台圖片）"></div>
-
-人民幣中間價報6.7087兌1美元，較上日中間價下跌。（港台圖片）
-
-人民幣中間價報6.7087兌1美元，較上日中間價下調26點子，創近1星期低位，較市場預期偏強約150點子。 編輯：張詩民

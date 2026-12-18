@@ -4010,7 +4010,7 @@ Pneumonia of undetermined etiology - Russian Federation
 
 該則留言中也有 AI 生成內容的標籤，表示其有使用 AI 工具
 
-<div align="center"><img src="https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_KT79tRXk5YgN1gFdaZJnUd78wUIV72dJcNgjsaA4DuEVdK_ooojxacRSmVJoIttstjvLdlI69d6JrR79XQ_pb2pu6ydyBibME6_u-xOOx7ZAZL7902t2jGSeyF9qyK6l8jqYJQc5INYznzml0MveS3oO1sIJ7jmuoj4Q6wADADRBUjN2jp3lk1FWTxg/s1600/image.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi_KT79tRXk5YgN1gFdaZJnUd78wUIV72dJcNgjsaA4DuEVdK_ooojxacRSmVJoIttstjvLdlI69d6JrR79XQ_pb2pu6ydyBibME6_u-xOOx7ZAZL7902t2jGSeyF9qyK6l8jqYJQc5INYznzml0MveS3oO1sIJ7jmuoj4Q6wADADRBUjN2jp3lk1FWTxg%2Fs1600%2Fimage.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhM7Dtnn9d2xSGIPQxWKEu7zkaZYZhCAl5ZhJnglVRkeCswjykK74IVTOkkHmYu4PdmFRC_ncrj-pQjAI51_SAtVYaUjeS9y3yoCc3ltsjC0U7OW-UalGgW9ISvjg9KlUAuSkxsJtfdIYzEY62n12N2H-Zz97MszKeesK-9dIzh0kqB9O0xihCm1bQz-aY%2Fs1600%2Fimage.png&q=75"></div>
 

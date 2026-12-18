@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-18T10:02:00+11:00</updated>
+  <updated>2026-12-18T10:58:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,26 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-18122026/vtggpb0cc</id>
+    <title>SBS廣東話新聞 (2026 年 12 月 18 日)</title>
+    <updated>2026-12-18T10:58:00+11:00</updated>
+    <content type="html"><![CDATA[<p>2026 年 12 月 18 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-18122026/vtggpb0cc"/>
+    <summary><![CDATA[2026 年 12 月 18 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-18T10:58:00+11:00</published>
+  </entry>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-qantaslink-industrial-action-could-impact-your-domestic-christmas-travel/bulh8pftg</id>
+    <title>三個工會聯手向澳航施壓 聖誕航班或受影響</title>
+    <updated>2026-12-18T10:58:00+11:00</updated>
+    <content type="html"><![CDATA[<p>部份前往東岸及偏遠地區機場的旅客，行程可能會受今次工業行動影響。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-qantaslink-industrial-action-could-impact-your-domestic-christmas-travel/bulh8pftg"/>
+    <summary><![CDATA[部份前往東岸及偏遠地區機場的旅客，行程可能會受今次工業行動影響。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-18T10:58:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/royal-commissions-final-report-on-anti-semitism-and-social-cohesion-will-be-released-today/i7l93tjo1</id>
     <title>調查反猶太主義及社會凝聚力皇家調查委員會最終報告出爐</title>
@@ -489,25 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/techworld-year-review-14122026/czlc18l0b"/>
     <summary><![CDATA[2026 年步入尾聲，過去一年科技界經歷連串衝擊與變革。從 Microsoft 大規模系統故障、Telstra 全國斷網，到 AI 代理自主網絡攻擊，科技便利背後的安全隱憂備受關注。另外，汽車功能走向「訂閱制」，LEGO 積木亦加入智能晶片。今集回顧 2026 年重大科技事件，剖析創新突破與潛在消費陷阱。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-14T09:45:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-14122026/zcyz036ye</id>
-    <title>SBS九點半新聞 (2026 年 12 月 14 日)</title>
-    <updated>2026-12-14T09:31:00+11:00</updated>
-    <content type="html"><![CDATA[<p>2026 年 12 月 14 日 SBS 廣東話節目九點半新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-14122026/zcyz036ye"/>
-    <summary><![CDATA[2026 年 12 月 14 日 SBS 廣東話節目九點半新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-14T09:31:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/culture-360-the-thirteen-hongs-of-canton-part-2/hmt9p0jvi</id>
-    <title>【文化360】《廣州十三行》（二）</title>
-    <updated>2026-12-13T10:00:00+11:00</updated>
-    <content type="html"><![CDATA[<p>清朝時期的廣州十三行，曾經是中國與西方世界進行貿易的重要窗口，其繁盛景象究竟如何？隨著中西貿易日益繁盛，廣州十三行的商人亦累積了龐大的財富。究竟當年廣州十三行的貿易規模有多大？十三行的商人又如何憑藉對外貿易致富？本集《文化360》，陳玉清將繼續講述廣州十三行的歷史，回顧昔日商船雲集、貨通海外的繁盛景象。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/culture-360-the-thirteen-hongs-of-canton-part-2/hmt9p0jvi"/>
-    <summary><![CDATA[清朝時期的廣州十三行，曾經是中國與西方世界進行貿易的重要窗口，其繁盛景象究竟如何？隨著中西貿易日益繁盛，廣州十三行的商人亦累積了龐大的財富。究竟當年廣州十三行的貿易規模有多大？十三行的商人又如何憑藉對外貿易致富？本集《文化360》，陳玉清將繼續講述廣州十三行的歷史，回顧昔日商船雲集、貨通海外的繁盛景象。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-13T10:00:00+11:00</published>
   </entry>
 </feed>

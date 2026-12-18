@@ -314,11 +314,97 @@
 
 
 ---
+### 美國會委員會年度報告　美應回應中共跨國鎮壓
+
+*2026-12-18 08:07｜更新：2026-12-18 08:16｜廖漢原*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F800x600_wmkn_160857827761_0.jpg&q=75" alt="美中關係示意圖。（Shutterstock圖庫）"></div><p align="center"><em>美中關係示意圖。（Shutterstock圖庫）</em></p>
+
+（中央社記者 廖漢原 華盛頓17日專電）「美國國會及行政部門中國問題委員會」今天公布年度報告指出，中共在人權事務上與不遵守承諾的行徑，是美國及其盟友面臨中國挑戰的核心。報告建議美國對中政策應以人權為中心，就跨國鎮壓等做出回應。
+
+「美國國會及行政部門中國問題委員會」（Congressional-Executive Commission on China，CECC）17日公布年度報告，報告以香港獨立書店遭搜索為封面。
+
+報告大綱指出，中共十五五規劃與國家發展規劃法，將中共優先事項置於發展、監督及公眾參與的中心。地方主政者頻繁動用公安及行政系統監控社區，避免出現異議。
+
+報告認為，2026年7月1日生效的民族團結法將各種政策法制化，對維吾爾族、藏族、蒙古族、回族及其他少數民族施壓，旨在讓各族裔放棄獨特的語言、宗教與文化。法案對製造所謂民族分裂的海外個人及團體，擁有司法管轄權。
+
+報告批評，中共當局以註冊登記規定及其他行政措施限制獨立機構，期間發生多起強迫關閉事件，當中包括一家以國際交流為主的重要智庫，及至少2間教會。
+
+委員會主席聯邦參議員蘇利文（Dan Sullivan）表示，在中國，人們因自由表達而坐牢，因信仰被懲罰或違背意願被迫從事勞動。中國在習近平統治之下所發生的事，不光是在中國，還威脅美籍人士在中國的親友，讓在美國發聲的人噤聲。
+
+委員會共同主席聯邦眾議員史密斯（Chris Smith）指出，年度報告持續揭露中國宗教團體受迫害、強迫勞動、人口販運及控制、香港自由遭侵害，維吾爾與西藏地區持續出現暴行等。美國必須繼續擔任全球領袖，追究中共的責任。
+
+報告建議國會及行政部門，將人權置於美國對中政策核心，打擊強迫勞動與非法捕魚，對抗跨國鎮壓，就違背正義的拘禁及離境管制做出外交回應。（編輯：田瑞華）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：跨國鎮壓、習近平、香港、中共、中國、人權
+
+
+---
+### 美股費半飆8%、台積電ADR漲7%　台股吹響續攻號角
+
+*2026-12-18 07:58｜更新：2026-12-18 08:04｜江明晏*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F2000x1333_wmky_32876576832456_202610070031000000.jpg&q=75" alt="媒體關注台股表現。（中央社檔案照片）"></div><p align="center"><em>媒體關注台股表現。（中央社檔案照片）</em></p>
+
+（中央社記者 江明晏 台北18日電）AI概念股賣壓告一段落，美股科技股強勢反彈，輝達股價飆漲近12%，費半指數勁揚逾8%，台積電ADR大漲逾7%，為台股多頭添柴火；投顧看好，台股未來有望進一步收復月線，並挑戰4萬點關卡。
+
+華爾街股市大幅攀升，延續反彈走勢，輝達（Nvidia）股價飆漲近12%，投資人樂觀認為，人工智慧（AI）概念股的賣壓已告一段落。
+
+道瓊工業指數勁揚1057.37點或2.21%，標普500指數大漲222.52點或3.19%；那斯達克綜合指數揚升971.68點或4.14%，費城半導體指數勁揚810.1點或8.65%。
+
+美國最大記憶體晶片製造商美光科技財報出爐，營收年增約366%至636.13億美元，毛利率攀升至87%，雙雙超越市場預期；美光收盤股價漲逾7%，但股價盤後走跌。
+
+谷歌大漲逾5%，Meta、亞馬遜漲逾3%、微軟漲4%，英特爾大漲9%，甲骨文漲6.75%，台積電美國存託憑證（ADR）大漲7.1%。
+
+台股17日漲1400.71點，收在38267.23點，成交值新台幣7366.66億元。三大法人合計買超129.5億元，其中，自營商買超56.94億元，投信買超168.78億元，外資及陸資賣超96.22億元。
+
+央行理監事聯席會議決議升息半碼（0.125個百分點），終止利率連10凍；央行總裁楊金龍表示，此次升息半碼為「預防性升息」，貨幣政策基調偏緊，不過尚難斷定是否步入升息循環，須持續觀察國內通膨情勢，逐季討論。
+
+美國商務部長盧特尼克赴參院作證時數度提到台灣，他在開場時直指輝達晶片是由台積電在台製造，又稱若中國真的攻擊台灣就麻煩大了，藉此強調晶片製造回流美國的重要性；盧特尼克表示，正在制定一項規定，要求晶片公司在其軟體中內建類似GPS的機制，一旦晶片進入中國，就會故障並停止運轉。
+
+投顧分析指出，台股連2日上漲，收復10日線，央行升息符合市場預期，有助減緩資金外流壓力，搭配房市信用管制鬆綁，營建、金融股可望有慶祝行情。市場期待有望進一步收復月線38849點，並進一步挑戰4萬點關卡。（編輯：張均懋）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美光科技、費城半導體指數、人工智慧、台積電、台股、輝達、央行
+
+
+---
 ### 台灣與馬爾他騎士團簽MOU　協助烏克蘭戰爭傷殘者重建
 
-*2026-12-18 07:34｜更新：2026-12-18 07:56｜黃雅詩*
+*2026-12-18 07:34｜更新：2026-12-18 08:01｜黃雅詩*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1350x900_wmkn_0_C20261218000003.jpg?w=1200&ssl=1&quality=75" alt="台灣與馬爾他騎士團17日簽署援助烏克蘭截肢者身心復健的合作備忘錄，由駐教廷大使賀忠義（左）與馬爾他騎士團總理蒙特庫波（右）代表雙方政府簽署。（駐教廷大使館提供）中央社記者黃雅詩羅馬傳真 115年12月18日"></div><p align="center"><em>台灣與馬爾他騎士團17日簽署援助烏克蘭截肢者身心復健的合作備忘錄，由駐教廷大使賀忠義（左）與馬爾他騎士團總理蒙特庫波（右）代表雙方政府簽署。（駐教廷大使館提供）中央社記者黃雅詩羅馬傳真 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1350x900_wmkn_0_C20261218000003.jpg&q=75" alt="台灣與馬爾他騎士團17日簽署援助烏克蘭截肢者身心復健的合作備忘錄，由駐教廷大使賀忠義（左）與馬爾他騎士團總理蒙特庫波（右）代表雙方政府簽署。（駐教廷大使館提供）中央社記者黃雅詩羅馬傳真 115年12月18日"></div><p align="center"><em>台灣與馬爾他騎士團17日簽署援助烏克蘭截肢者身心復健的合作備忘錄，由駐教廷大使賀忠義（左）與馬爾他騎士團總理蒙特庫波（右）代表雙方政府簽署。（駐教廷大使館提供）中央社記者黃雅詩羅馬傳真 115年12月18日</em></p>
 
 （中央社記者 黃雅詩 羅馬17日專電）台灣今天與馬爾他騎士團簽署人道援助烏克蘭的合作備忘錄，透過國合會與馬團國際人道機構攜手，協助因俄烏戰爭導致傷殘者與家屬，促進其身體、心理復健及社會適應。備忘錄由駐教廷大使賀忠義與馬團總理兼外長蒙特庫波簽署。
 
@@ -342,9 +428,11 @@
 
 「烏克蘭截肢者復健及心理社會支持計畫」預計在18個月內，為烏克蘭培訓250名醫護專業人員，協助3000名截肢者及其家庭重建。（編輯：田瑞華）1151218
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1646x900_wmky_0_C20261218000004.jpg?w=1200&ssl=1&quality=75" alt="「烏克蘭截肢者復健及心理社會支持計畫」備忘錄（MOU）簽約儀式17日中午在馬爾他騎士團位於羅馬的總部「馬爾他宮」舉行，由駐教廷大使賀忠義（左）與馬爾他騎士團總理蒙特庫波（右）代表雙方政府簽署。中央社記者黃雅詩羅馬攝 115年12月18日"></div><p align="center"><em>「烏克蘭截肢者復健及心理社會支持計畫」備忘錄（MOU）簽約儀式17日中午在馬爾他騎士團位於羅馬的總部「馬爾他宮」舉行，由駐教廷大使賀忠義（左）與馬爾他騎士團總理蒙特庫波（右）代表雙方政府簽署。中央社記者黃雅詩羅馬攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1646x900_wmky_0_C20261218000004.jpg&q=75" alt="「烏克蘭截肢者復健及心理社會支持計畫」備忘錄（MOU）簽約儀式17日中午在馬爾他騎士團位於羅馬的總部「馬爾他宮」舉行，由駐教廷大使賀忠義（左）與馬爾他騎士團總理蒙特庫波（右）代表雙方政府簽署。中央社記者黃雅詩羅馬攝 115年12月18日"></div><p align="center"><em>「烏克蘭截肢者復健及心理社會支持計畫」備忘錄（MOU）簽約儀式17日中午在馬爾他騎士團位於羅馬的總部「馬爾他宮」舉行，由駐教廷大使賀忠義（左）與馬爾他騎士團總理蒙特庫波（右）代表雙方政府簽署。中央社記者黃雅詩羅馬攝 115年12月18日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1350x900_wmkn_0_C20261218000005.jpg?w=1200&ssl=1&quality=75" alt="台灣與馬爾他騎士團17日簽署援助烏克蘭截肢者身心復健的合作備忘錄，駐教廷大使賀忠義（右）致詞強調，這項合作體現了總統賴清德對於「價值外交」的承諾，以及外長林佳龍推動「榮邦計畫」的願景，並呼應教宗良十四世首道通諭「偉大的人類」。（駐教廷大使館提供）中央社記者黃雅詩羅馬傳真 115年12月18日"></div><p align="center"><em>台灣與馬爾他騎士團17日簽署援助烏克蘭截肢者身心復健的合作備忘錄，駐教廷大使賀忠義（右）致詞強調，這項合作體現了總統賴清德對於「價值外交」的承諾，以及外長林佳龍推動「榮邦計畫」的願景，並呼應教宗良十四世首道通諭「偉大的人類」。（駐教廷大使館提供）中央社記者黃雅詩羅馬傳真 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1350x900_wmkn_0_C20261218000005.jpg&q=75" alt="台灣與馬爾他騎士團17日簽署援助烏克蘭截肢者身心復健的合作備忘錄，駐教廷大使賀忠義（右）致詞強調，這項合作體現了總統賴清德對於「價值外交」的承諾，以及外長林佳龍推動「榮邦計畫」的願景，並呼應教宗良十四世首道通諭「偉大的人類」。（駐教廷大使館提供）中央社記者黃雅詩羅馬傳真 115年12月18日"></div><p align="center"><em>台灣與馬爾他騎士團17日簽署援助烏克蘭截肢者身心復健的合作備忘錄，駐教廷大使賀忠義（右）致詞強調，這項合作體現了總統賴清德對於「價值外交」的承諾，以及外長林佳龍推動「榮邦計畫」的願景，並呼應教宗良十四世首道通諭「偉大的人類」。（駐教廷大使館提供）中央社記者黃雅詩羅馬傳真 115年12月18日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1519x900_wmky_0_C20261218000006.jpg&q=75" alt="台灣與馬爾他騎士團17日簽署援助烏克蘭截肢者身心復健的合作備忘錄，馬爾他騎士團總理蒙特庫波致詞時強調，9個多世紀以來，馬團始終致力服務病患、窮人與弱勢群體，「無論何處需要援助，我們就在那裡」，而與台灣的合作計畫正是這個使命的體現。中央社記者黃雅詩羅馬攝 115年12月18日"></div><p align="center"><em>台灣與馬爾他騎士團17日簽署援助烏克蘭截肢者身心復健的合作備忘錄，馬爾他騎士團總理蒙特庫波致詞時強調，9個多世紀以來，馬團始終致力服務病患、窮人與弱勢群體，「無論何處需要援助，我們就在那裡」，而與台灣的合作計畫正是這個使命的體現。中央社記者黃雅詩羅馬攝 115年12月18日</em></p>
 
 ---
 
@@ -370,7 +458,7 @@
 
 *2026-12-18 07:29｜更新：2026-12-18 07:36*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20250619/2000x1500_wmky_05594168717314_202505050128000000.jpg?w=1200&ssl=1&quality=75" alt="中央銀行17日舉行第4季理監事會，決議升息半碼，終止利率連10凍。圖為央行大樓外觀。（中央社檔案照片）"></div><p align="center"><em>中央銀行17日舉行第4季理監事會，決議升息半碼，終止利率連10凍。圖為央行大樓外觀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250619%2F2000x1500_wmky_05594168717314_202505050128000000.jpg&q=75" alt="中央銀行17日舉行第4季理監事會，決議升息半碼，終止利率連10凍。圖為央行大樓外觀。（中央社檔案照片）"></div><p align="center"><em>中央銀行17日舉行第4季理監事會，決議升息半碼，終止利率連10凍。圖為央行大樓外觀。（中央社檔案照片）</em></p>
 
 中央銀行17日舉行第4季理監事會，決議升息半碼（0.125個百分點），終止利率連10凍，重貼現率升至2.125%，為金融海嘯後、18年來最高水準。 房市管制 也鬆綁，包含刪除自然人第2戶購屋貸款的貸款成數上限規定、調整高價住宅認定標準等。 央行總裁楊金龍 表示，對於購屋者而言，鬆綁房市管制可抵銷部分升息衝擊，後續房市調整策略應是「走走停停」；至於房市會不會再次失控，他認為機率不高。另外， 英國央行 宣布維持基準利率在4%不變； 歐洲央行 則如外界預期宣布升息1碼（25個基點），基準存款利率來到2.75%。（ 看完整報導 ）
 
@@ -380,7 +468,7 @@
 
 財政部次長暨國安基金執行秘書 阮清華 17日表示，現在台股規模、日均成交量、外資持股比例，與20多年前國安基金成立時相比，不可同日而語，相較之下，可動用資金最高新台幣5000億元「捉襟見肘」。國安基金管理委員會表示，提高基金規模確有必要，建議將可運用資金總額提高至 1兆元 ，但仍尊重立法院審議結果，配合辦理相關作業，以提升國安基金執行任務的量能。 台股 17日開高走高，終場收在38267.23點，收復10日線約38141點，上漲1400.71點。 新台幣兌美元 收33.12元，貶值2.2分，改寫逾3週新低，台北及元太外匯市場總成交金額22.285億美元。（ 看完整報導 ）
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/images/ad/ad750x120.jpg?w=1200&ssl=1&quality=75" alt="加入好友"></div><p align="center"><em>加入好友</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fimages%2Fad%2Fad750x120.jpg&q=75" alt="加入好友"></div><p align="center"><em>加入好友</em></p>
 
 今年川習四會結束後，中國官媒新華社16日發布新聞通稿稱美國總統川普向中國國家主席習近平表示美方對台政策不變，並稱川普指出「不支持台灣地區領導人的想法和舉動」。然而，川普接受 路透社訪問 卻說，「老實說，幾乎沒討論台灣」，川普說他與習近平討論AI監管、晶片合作及伊朗問題，並透露美方可能出售「 非頂級AI晶片 」給中國。 美國學者 分析，美中領導人一年內會面4次極為罕見，儘管有助建立兩人間良好關係，但未帶來重大具體成果，並預期2027年美中關係緊張局勢將上升。（ 看完整報導 ）
 
@@ -464,7 +552,7 @@ FBI發言人則表示，巴特爾已向參眾兩院情報委員會的兩黨領�
 
 *2026-12-18 06:56｜更新：2026-12-18 07:38｜徐睿承*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/800x600_wmky_220416203735_0.jpg?w=1200&ssl=1&quality=75" alt="美光科技企業標誌。（中央社檔案照片）"></div><p align="center"><em>美光科技企業標誌。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F800x600_wmky_220416203735_0.jpg&q=75" alt="美光科技企業標誌。（中央社檔案照片）"></div><p align="center"><em>美光科技企業標誌。（中央社檔案照片）</em></p>
 
 （中央社波伊西市17日綜合外電報導）美國最大記憶體晶片製造商美光科技（Micron Technology）今天預測，第2季營收將優於華爾街預期，顯示人工智慧（AI）資料中心使用的記憶體晶片需求強勁。
 
@@ -548,7 +636,7 @@ FBI發言人則表示，巴特爾已向參眾兩院情報委員會的兩黨領�
 ---
 ### Megaspeed列黑名單時程惹議　美商務部長歸咎財長及貿易代表
 
-*2026-12-18 06:04*
+*2026-12-18 06:04｜更新：2026-12-18 08:22*
 
 （中央社華盛頓17日綜合外電報導）新加坡資料中心業者Megaspeed涉晶片採購爭議，美方上月23日將其列入貿易黑名單。美國商務部長盧特尼克今天表示，不應該將未更早把Megaspeed列入黑名單的責任歸咎商務部。
 
@@ -589,118 +677,6 @@ FBI發言人則表示，巴特爾已向參眾兩院情報委員會的兩黨領�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Megaspeed、葛里爾、貝森特、盧特尼克、盧比歐、美國商務部、彭博、習近平、川普
-
-
----
-### 美兩院壓倒性推翻川普否決　艾普斯坦檔案法案過關
-
-*2026-12-18 06:00｜更新：2026-12-18 07:48｜劉文瑜*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x800_wmkn_104328945840_0.jpg?w=1200&ssl=1&quality=75" alt="美國司法部公布的一份文件，內容提及艾普斯坦涉及的相關訴訟。（路透社）"></div><p align="center"><em>美國司法部公布的一份文件，內容提及艾普斯坦涉及的相關訴訟。（路透社）</em></p>
-
-（中央社華盛頓17日綜合外電報導）美國國會議員今天以壓倒性票數推翻總統川普對一項法案的否決，要求公開更多艾普斯坦相關檔案；共和黨議員加入民主黨陣營，聯手對政治聲勢受挫的川普提出強烈譴責。
-
-法新社報導，川普第2個總統任期一直籠罩在已故性犯罪富豪艾普斯坦（Jeffrey Epstein）醜聞陰影下。他在「艾普斯坦檔案透明法案第二版」（Epstein Files Transparency Act II）即將於午夜正式生效前幾分鐘行使否決權，稱這項法案「違憲」。
-
-然而，聯邦眾議院與參議院都投票推翻總統否決權，這是5年來首見，也意味「艾普斯坦法案」如今已自動生效成為法律。
-
-川普先前表示，公開檔案可能危及艾普斯坦性犯罪受害者的隱私，也會使司法部不堪負荷。司法部去年為了公開相關檔案，耗費大量人力檢視數以百萬計相關文件。
-
-不過，眾院以415票贊成、5票反對推翻否決案，參院隨後也以98票贊成、1票反對跟進，雙雙跨過推翻總統否決所需的2/3門檻。
-
-眾院民主黨領袖傑福瑞斯（Hakeem Jeffries）向記者表示：「總統還沒搞清楚狀況，兩黨多數議員今天已經給了他一大教訓。」
-
-民主黨籍聯邦參議員范霍倫（Chris Van Hollen）說，這項表決向川普傳達一個訊息：「你無處可逃，也無處可躲。受害者與美國人民有權知道真相，而我們會讓真相公諸於世。」
-
-川普否認與艾普斯坦的不法行為有關。艾普斯坦2019年被依販運未成年人賣淫罪遭聯邦起訴後，於候審期間在紐約監獄身亡。
-
-美國當局並未指控川普參與艾普斯坦的犯罪行為。
-
-根據眾院數據，自1789年以來，國會僅推翻過112次總統否決權。
-
-目前正在佛羅里達州過耶誕假期的川普今天兩度在自家社群平台「真實社群」（Truth Social）發文，說他會「一次又一次」否決這項法案。但根據美國憲法，川普已無法再這麼做。
-
-川普多次將國會對此案的審查斥為浪費時間，抱怨國會議員與司法部還有更重要的事要處理。
-
-民主黨將於明年1月全面掌控國會，矢言將加強調查艾普斯坦的人脈網絡，以及政府對相關檔案的處理方式。
-
-共和黨籍聯邦眾議員馬西（Thomas Massie）與民主黨籍眾議員肯納（Ro Khanna）共同推動這項艾普斯坦法案。馬西表示，這是一場「善與惡之戰」。
-
-川普昨天表示，這項法案「不會讓資訊更加透明，反而會傷害艾普斯坦案受害者和無辜證人」。
-
-這項立法將進一步強化川普2025年11月在國會壓力下簽署的一項透明法案，該法案要求公開政府持有的艾普斯坦相關紀錄。
-
-儘管已有數百萬份文件對外公開，司法部仍以涉及隱私疑慮和法律特權為由，扣留另外數以百萬計文件。
-
-他透過電話連線參與邁阿密一場商業論壇時表示：「我沒有任何事情需要隱瞞。我要做的是捍衛憲法。」（編譯： 劉文瑜 ）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：傑福瑞斯、美國國會、艾普斯坦、川普、司法部
-
-
----
-### 美商務部長稱黃樂可能很快會被起訴　司法部長反駁
-
-*2026-12-18 05:49｜更新：2026-12-18 07:46*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1024x682_wmkn_865915837619_0.jpg?w=1200&ssl=1&quality=75" alt="美國商務部長盧特尼克（右）17日稱黃仁勳婚外情對象黃樂可能「很快」會被起訴，但這番說法遭司法部長布蘭希（左）反駁。圖為兩人10日共同接受媒體採訪。（美聯社）"></div><p align="center"><em>美國商務部長盧特尼克（右）17日稱黃仁勳婚外情對象黃樂可能「很快」會被起訴，但這番說法遭司法部長布蘭希（左）反駁。圖為兩人10日共同接受媒體採訪。（美聯社）</em></p>
-
-（中央社華盛頓17日綜合外電報導）美國商務部長盧特尼克今天稱新加坡資料中心業者Megaspeed International前高階主管黃樂可能「很快」會被起訴，但這番說法遭司法部長布蘭希反駁。
-
-彭博（Bloomberg News）報導，美國總統川普（Donald Trump）政府兩位高級閣員截然不同的說法，象徵這場在華府不斷發酵的醜聞出現最新轉折。
-
-輝達（Nvidia）執行長黃仁勳與黃樂（Alice Huang）的婚外情曝光後，曾短暫被解除執行長職務，據報美國官員懷疑黃樂為中國情報部門效力。白宮一直極力為黃仁勳辯護。
-
-彭博之前報導稱，美國司法部正在進行一項涉及黃樂的間諜活動調查，聯邦檢察官正在調查與她有關聯的實體，以及她與黃仁勳的關係。
-
-盧特尼克（Howard Lutnick）今天有關黃樂很快會被起訴的說法令人意外，因為是否對黃樂提出刑事指控，主要由司法部決定。
-
-被問及盧特尼克的言論時，司法部長布蘭希（Todd Blanche）對記者表示：「他並不負責這項調查。」
-
-布蘭希補充道，自己並未授權盧特尼克發表這些言論，對黃樂的調查仍在進行中，司法部將在有充分依據的情況下提出指控。
-
-盧特尼克今天在參議院銀行委員會作證時，並未透露有關可能提出刑事指控的任何細節。
-
-但他說，與黃樂相關的人士康偉（Kang Wei）也將遭受刑事起訴。康偉有時被指是黃樂的丈夫。
-
-彭博上月報導稱，黃樂目前身在中國，安全部門官員對此知情。彭博未能聯繫上她，之前聯繫康偉的嘗試也未成功。
-
-布蘭希今天還對記者說，司法部將大力調查晶片走私活動，「未來幾個月，你們肯定會看到更多涉及違反出口管制規定的刑事起訴」。
-
-他補充道，司法部並未對輝達網開一面。（編輯：楊昭彥）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：黃樂、布蘭希、盧特尼克、美國司法部、輝達、黃仁勳、彭博、川普
 
 
 ---
@@ -1064,11 +1040,123 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 
 ---
+### 美兩院壓倒性推翻川普否決　艾普斯坦檔案法案過關
+
+*2026-12-18 06:00｜更新：2026-12-18 07:48｜劉文瑜*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmkn_104328945840_0.jpg&q=75" alt="美國司法部公布的一份文件，內容提及艾普斯坦涉及的相關訴訟。（路透社）"></div><p align="center"><em>美國司法部公布的一份文件，內容提及艾普斯坦涉及的相關訴訟。（路透社）</em></p>
+
+（中央社華盛頓17日綜合外電報導）美國國會議員今天以壓倒性票數推翻總統川普對一項法案的否決，要求公開更多艾普斯坦相關檔案；共和黨議員加入民主黨陣營，聯手對政治聲勢受挫的川普提出強烈譴責。
+
+法新社報導，川普第2個總統任期一直籠罩在已故性犯罪富豪艾普斯坦（Jeffrey Epstein）醜聞陰影下。他在「艾普斯坦檔案透明法案第二版」（Epstein Files Transparency Act II）即將於午夜正式生效前幾分鐘行使否決權，稱這項法案「違憲」。
+
+然而，聯邦眾議院與參議院都投票推翻總統否決權，這是5年來首見，也意味「艾普斯坦法案」如今已自動生效成為法律。
+
+川普先前表示，公開檔案可能危及艾普斯坦性犯罪受害者的隱私，也會使司法部不堪負荷。司法部去年為了公開相關檔案，耗費大量人力檢視數以百萬計相關文件。
+
+不過，眾院以415票贊成、5票反對推翻否決案，參院隨後也以98票贊成、1票反對跟進，雙雙跨過推翻總統否決所需的2/3門檻。
+
+眾院民主黨領袖傑福瑞斯（Hakeem Jeffries）向記者表示：「總統還沒搞清楚狀況，兩黨多數議員今天已經給了他一大教訓。」
+
+民主黨籍聯邦參議員范霍倫（Chris Van Hollen）說，這項表決向川普傳達一個訊息：「你無處可逃，也無處可躲。受害者與美國人民有權知道真相，而我們會讓真相公諸於世。」
+
+川普否認與艾普斯坦的不法行為有關。艾普斯坦2019年被依販運未成年人賣淫罪遭聯邦起訴後，於候審期間在紐約監獄身亡。
+
+美國當局並未指控川普參與艾普斯坦的犯罪行為。
+
+根據眾院數據，自1789年以來，國會僅推翻過112次總統否決權。
+
+目前正在佛羅里達州過耶誕假期的川普今天兩度在自家社群平台「真實社群」（Truth Social）發文，說他會「一次又一次」否決這項法案。但根據美國憲法，川普已無法再這麼做。
+
+川普多次將國會對此案的審查斥為浪費時間，抱怨國會議員與司法部還有更重要的事要處理。
+
+民主黨將於明年1月全面掌控國會，矢言將加強調查艾普斯坦的人脈網絡，以及政府對相關檔案的處理方式。
+
+共和黨籍聯邦眾議員馬西（Thomas Massie）與民主黨籍眾議員肯納（Ro Khanna）共同推動這項艾普斯坦法案。馬西表示，這是一場「善與惡之戰」。
+
+川普昨天表示，這項法案「不會讓資訊更加透明，反而會傷害艾普斯坦案受害者和無辜證人」。
+
+這項立法將進一步強化川普2025年11月在國會壓力下簽署的一項透明法案，該法案要求公開政府持有的艾普斯坦相關紀錄。
+
+儘管已有數百萬份文件對外公開，司法部仍以涉及隱私疑慮和法律特權為由，扣留另外數以百萬計文件。
+
+他透過電話連線參與邁阿密一場商業論壇時表示：「我沒有任何事情需要隱瞞。我要做的是捍衛憲法。」（編譯： 劉文瑜 ）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：傑福瑞斯、美國國會、艾普斯坦、川普、司法部
+
+
+---
+### 美商務部長稱黃樂可能很快被起訴　司法部長反駁
+
+*2026-12-18 05:49｜更新：2026-12-18 08:06*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1024x682_wmkn_865915837619_0.jpg&q=75" alt="美國商務部長盧特尼克（右）17日稱黃仁勳婚外情對象黃樂可能「很快」會被起訴，但這番說法遭司法部長布蘭希（左）反駁。圖為兩人10日共同接受媒體採訪。（美聯社）"></div><p align="center"><em>美國商務部長盧特尼克（右）17日稱黃仁勳婚外情對象黃樂可能「很快」會被起訴，但這番說法遭司法部長布蘭希（左）反駁。圖為兩人10日共同接受媒體採訪。（美聯社）</em></p>
+
+（中央社華盛頓17日綜合外電報導）美國商務部長盧特尼克今天稱新加坡資料中心業者Megaspeed International前高階主管黃樂可能「很快」會被起訴，但這番說法遭司法部長布蘭希反駁。
+
+彭博（Bloomberg News）報導，美國總統川普（Donald Trump）政府兩位高級閣員截然不同的說法，象徵這場在華府不斷發酵的醜聞出現最新轉折。
+
+輝達（Nvidia）執行長黃仁勳與黃樂（Alice Huang）的婚外情曝光後，曾短暫被解除執行長職務，據報美國官員懷疑黃樂為中國情報部門效力。白宮一直極力為黃仁勳辯護。
+
+彭博之前報導稱，美國司法部正在進行一項涉及黃樂的間諜活動調查，聯邦檢察官正在調查與她有關聯的實體，以及她與黃仁勳的關係。
+
+盧特尼克（Howard Lutnick）今天有關黃樂很快會被起訴的說法令人意外，因為是否對黃樂提出刑事指控，主要由司法部決定。
+
+被問及盧特尼克的言論時，司法部長布蘭希（Todd Blanche）對記者表示：「他並不負責這項調查。」
+
+布蘭希補充道，自己並未授權盧特尼克發表這些言論，對黃樂的調查仍在進行中，司法部將在有充分依據的情況下提出指控。
+
+盧特尼克今天在參議院銀行委員會作證時，並未透露有關可能提出刑事指控的任何細節。
+
+但他說，與黃樂相關的人士康偉（Kang Wei）也將遭受刑事起訴。康偉有時被指是黃樂的丈夫。
+
+彭博上月報導稱，黃樂目前身在中國，安全部門官員對此知情。彭博未能聯繫上她，之前聯繫康偉的嘗試也未成功。
+
+布蘭希今天還對記者說，司法部將大力調查晶片走私活動，「未來幾個月，你們肯定會看到更多涉及違反出口管制規定的刑事起訴」。
+
+他補充道，司法部並未對輝達網開一面。（編輯：楊昭彥）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：黃樂、布蘭希、盧特尼克、美國司法部、輝達、黃仁勳、彭博、川普
+
+
+---
 ### 美商務部長：將發布晶片追蹤新規定　防堵走私中國
 
 *2026-12-18 04:52｜更新：2026-12-18 07:10｜侯姿瑩*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/2000x1500_wmky_50766532865425_202612180002000000.jpg?w=1200&ssl=1&quality=75" alt="美國商務部長盧特尼克17日到聯邦參議院針對輝達晶片出口議題作證。中央社記者侯姿瑩華盛頓攝 115年12月18日"></div><p align="center"><em>美國商務部長盧特尼克17日到聯邦參議院針對輝達晶片出口議題作證。中央社記者侯姿瑩華盛頓攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F2000x1500_wmky_50766532865425_202612180002000000.jpg&q=75" alt="美國商務部長盧特尼克17日到聯邦參議院針對輝達晶片出口議題作證。中央社記者侯姿瑩華盛頓攝 115年12月18日"></div><p align="center"><em>美國商務部長盧特尼克17日到聯邦參議院針對輝達晶片出口議題作證。中央社記者侯姿瑩華盛頓攝 115年12月18日</em></p>
 
 （中央社記者 侯姿瑩 華盛頓17日專電）美國商務部長盧特尼克今天到聯邦參議院針對輝達晶片出口議題作證。議員問及該如何堵住晶片走私漏洞，盧特尼克表示，正在制定一項規定，要求晶片公司在其軟體中內建類似GPS的機制，一旦晶片進入中國，就會故障並停止運轉。
 
@@ -1143,60 +1231,6 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Megaspeed、長鑫存儲、深度求索、盧特尼克、人工智慧、美國商務部、輝達、黃仁勳、拜登、川普
-
-
----
-### 英相柏南提重塑國家10年計畫　上議院改革入列
-
-*2026-12-18 03:56｜劉文瑜*
-
-（中央社倫敦17日綜合外電報導）英國首相柏南（Andy Burnham）今天公布「重塑」英國10年計畫，包括廢除現行未經選舉產生的上議院、將經營不善的自來水公司收歸國有，以及全面改革住宅政策。
-
-法新社報導，柏南承諾要為國家「注入新動力」，重現英國2012年主辦奧運時的樂觀氛圍。他表示，這項計畫將確保英國從根本上重新整頓。
-
-自今年7月上任以來，柏南領導的工黨（Labour Party）政府承諾將以一個代表英國各構成國與各地區的「參議院」來取代歷史悠久的國會上議院。
-
-參議院成員將由下一次大選的投票產生，英國下一次大選預計要到2029年才會舉行。
-
-英國上議院目前由800名「貴族」成員組成，其中大多數是由卸任首相任命的終身職。
-
-唐寧街（Downing Street）表示，這項改革將帶來「更公平、更強健的民主制度」，因為現行上議院「未經選舉產生，也無須向選民負責」。
-
-這項改革可能在國會引發曠日持久的爭論，也促使白金漢宮罕見出面表態，關切如何保留上議院現有優勢，包括議員專業經驗與對法案的審查能力。
-
-柏南提出長達200頁的「英國希望」（Hope for Britain）計畫，聲稱相關政策已有完整財源支應，但未提出具體細節。
-
-現年56歲的柏南在上任首日便承諾，將於今年底前提出這項10年計畫，並表示該計畫將有助英國實現40年來最大幅度變革。
-
-英國保守黨（Conservative Party）黨魁巴登諾克（Kemi Badenoch）批評這項計畫，說這「只不過是空想」。
-
-巴登諾克表示，這項計畫根本沒有正視英國面臨的主要問題和其嚴重程度，例如國家安全與日益膨脹的社會福利支出。她說，柏南提出的計畫不僅無法提高國防支出，也無法阻止福利支出拖垮國家。
-
-柏南提出的政策還包括增加社會住宅供給、調降火車票價，以及允許政府接管經營不善的自來水公司。他說，取消一項碳捕捉計畫可釋出200億英鎊，用於住宅政策，此外政府已編列400億英鎊改善住宅部門。
-
-在英國與歐盟（EU）關係方面，這項計畫提出幾種不同選項，包括維持現行模式，在可行範圍內改善雙邊關係、加入歐盟單一市場或關稅同盟，或尋求重新加入歐盟。政府將在下屆大選前公布優先採取的方向。
-
-柏南也宣布打算投入數十億英鎊，建立一套民眾使用時無須自付費用的社會照護制度。
-
-此外，唐寧街表示，英國將建立人工智慧（AI）自主能力，並「成為全球主要晶片製造國之一，生產AI運作所仰賴的晶片。（編譯： 劉文瑜 ）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：柏南、人工智慧、國會上議院、參議院、英國、保守黨、社會住宅、歐盟、工黨
 
 
 ---
@@ -1994,7 +2028,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 美股延續反彈走勢 道瓊漲逾千點、那指收高4.1%
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/2000x1333_wmky_29945984143470_202402230005000000.jpg?w=1200&ssl=1&quality=75" alt="圖為美國紐約證券交易所。（中央社檔案照片）"></div><p align="center"><em>圖為美國紐約證券交易所。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F2000x1333_wmky_29945984143470_202402230005000000.jpg&q=75" alt="圖為美國紐約證券交易所。（中央社檔案照片）"></div><p align="center"><em>圖為美國紐約證券交易所。（中央社檔案照片）</em></p>
 
 （中央社紐約17日綜合外電報導）華爾街股市今天大幅攀升，延續反彈走勢，輝達（Nvidia）股價飆漲近12%，投資人樂觀認為，人工智慧（AI）概念股的賣壓已告一段落。
 
@@ -2280,45 +2314,11 @@ Megaspeed列黑名單時程惹議 美商務部長歸咎財長及貿易代表
 
 
 ---
-### 東協財經／億豐擴大生產基地　一年內投資越南子公司逾3億元
-
-*2026-12-17 16:27*
-
-掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
-
-（中央社台北17日電）窗簾大廠億豐今天公告，一年內累積投資100%持有的越南子公司Norman Vietnam達新台幣3億元以上，目的為擴大集團生產基地。自115年10月14日至12月17日期間，對越南子公司Norman Vietnam累積匯出投資款940萬美元，資金來源為自有資金。
-
-億豐表示，董事會於114年1月15日決議以不超過1億2410萬美元（或等值越南盾）額度內投資設立越南子公司。截至115年12月17日止，執行的累計總投資金額為6644萬6000美元。
-
-億豐主要經營業務為各式窗簾、窗簾零件生產及銷售，全球營運總部位於台中市，生產據點位於中國大陸、柬埔寨及墨西哥、越南等地。
-
-億豐11月營收新台幣25.46億元，年增2.76%，前11月營收290.55億元，年增6.23%。1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：億豐、越南
-
-
----
 ### 台積電、三星電子齊加碼德州　打造美國半導體製造重鎮
 
 *2026-12-17 13:47｜更新：2026-12-17 14:06｜徐睿承*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x2000_wmkn_69994989379615_0.jpg?w=1200&ssl=1&quality=75" alt="台積電選定美國德州布拉左斯郡設廠，地方估計將支撐逾7000個工作機會。（中央社製圖）"></div><p align="center"><em>台積電選定美國德州布拉左斯郡設廠，地方估計將支撐逾7000個工作機會。（中央社製圖）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x2000_wmkn_69994989379615_0.jpg&q=75" alt="台積電選定美國德州布拉左斯郡設廠，地方估計將支撐逾7000個工作機會。（中央社製圖）"></div><p align="center"><em>台積電選定美國德州布拉左斯郡設廠，地方估計將支撐逾7000個工作機會。（中央社製圖）</em></p>
 
 （中央社奧斯汀16日綜合外電報導）德州州長艾波特任期即將屆滿，卸任前積極推動德州成為全球半導體製造重鎮。台積電今天證實，將投資226億美元在德州興建晶圓廠，計劃採用2奈米製程。這項投資加上三星電子擴大布局，將強化德州在美國半導體產業供應鏈的地位。
 
@@ -2860,7 +2860,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 *2026-12-17 19:30｜更新：2026-12-17 20:06｜沈佩瑤*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1347x900_wmkn_0_C20261217000174.jpg?w=1200&ssl=1&quality=75" alt="衛生福利部所屬醫院與雙和醫院組「7星聯盟」戰隊，17日在桃園醫院辦聯合會議，串聯7家醫院啟動跨院合作，提升醫療服務量能與照護韌性。（衛福部附屬醫療及社會福利機構管理會提供）中央社記者沈佩瑤傳真 115年12月17日"></div><p align="center"><em>衛生福利部所屬醫院與雙和醫院組「7星聯盟」戰隊，17日在桃園醫院辦聯合會議，串聯7家醫院啟動跨院合作，提升醫療服務量能與照護韌性。（衛福部附屬醫療及社會福利機構管理會提供）中央社記者沈佩瑤傳真 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1347x900_wmkn_0_C20261217000174.jpg&q=75" alt="衛生福利部所屬醫院與雙和醫院組「7星聯盟」戰隊，17日在桃園醫院辦聯合會議，串聯7家醫院啟動跨院合作，提升醫療服務量能與照護韌性。（衛福部附屬醫療及社會福利機構管理會提供）中央社記者沈佩瑤傳真 115年12月17日"></div><p align="center"><em>衛生福利部所屬醫院與雙和醫院組「7星聯盟」戰隊，17日在桃園醫院辦聯合會議，串聯7家醫院啟動跨院合作，提升醫療服務量能與照護韌性。（衛福部附屬醫療及社會福利機構管理會提供）中央社記者沈佩瑤傳真 115年12月17日</em></p>
 
 （中央社記者 沈佩瑤 台北17日電）為落實「健康台灣深耕計畫」，衛生福利部所屬醫院與雙和醫院組「7星聯盟」戰隊今天在桃園醫院辦聯合會議，串聯7家醫院啟動跨院合作，提升醫療服務量能與照護韌性。
 
@@ -2940,7 +2940,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 *2026-12-17 18:06｜更新：2026-12-17 20:30｜余曉涵*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1200x800_wmky_348258291648_202610150126000000.jpg?w=1200&ssl=1&quality=75" alt="圖為台灣觀光協會榮譽會長葉菊蘭。（中央社檔案照片）"></div><p align="center"><em>圖為台灣觀光協會榮譽會長葉菊蘭。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1200x800_wmky_348258291648_202610150126000000.jpg&q=75" alt="圖為台灣觀光協會榮譽會長葉菊蘭。（中央社檔案照片）"></div><p align="center"><em>圖為台灣觀光協會榮譽會長葉菊蘭。（中央社檔案照片）</em></p>
 
 （中央社記者 余曉涵 台北17日電）台灣觀光協會今年成立70週年，台灣觀光協會榮譽會長葉菊蘭今天表示，2036年全球觀光產業的經濟貢獻預計達17.1兆美元，未來10年新增近8900萬個工作機會。
 

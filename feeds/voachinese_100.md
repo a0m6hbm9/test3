@@ -12,7 +12,7 @@
 
 2026年12月18日 06:57
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b7e79d37-520d-4d9e-9783-2142b7cd05d3_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：这张摄于2023年9月11日的资料照片显示，在位于中国江苏省苏州市太仓港的国际集装箱码头，比亚迪电动汽车正排队等待装船。"></div><p align="center"><em>Image 9: 资料照片：这张摄于2023年9月11日的资料照片显示，在位于中国江苏省苏州市太仓港的国际集装箱码头，比亚迪电动汽车正排队等待装船。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb7e79d37-520d-4d9e-9783-2142b7cd05d3_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：这张摄于2023年9月11日的资料照片显示，在位于中国江苏省苏州市太仓港的国际集装箱码头，比亚迪电动汽车正排队等待装船。"></div><p align="center"><em>Image 9: 资料照片：这张摄于2023年9月11日的资料照片显示，在位于中国江苏省苏州市太仓港的国际集装箱码头，比亚迪电动汽车正排队等待装船。</em></p>
 
 资料照片：这张摄于2023年9月11日的资料照片显示，在位于中国江苏省苏州市太仓港的国际集装箱码头，比亚迪电动汽车正排队等待装船。
 
@@ -68,6 +68,68 @@
 
 
 ---
+### 美国国会投票推翻特朗普对爱泼斯坦文件法案的否决
+
+*2026-12-17 21:12*
+
+下一页
+
+关闭 上一页 下一页
+
+美国国会投票推翻特朗普对爱泼斯坦文件法案的否决
+
+* 美国之音
+
+2026年12月18日 05:12
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7afb91c4-28ac-4b71-b779-c0f964ce85d0_cx0_cy7_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 在国会山，美国参议院以压倒性票数否决了特朗普总统对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权。(2026年12月17日)"></div><p align="center"><em>Image 9: 在国会山，美国参议院以压倒性票数否决了特朗普总统对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权。(2026年12月17日)</em></p>
+
+在国会山，美国参议院以压倒性票数否决了特朗普总统对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权。(2026年12月17日)
+
+美国国会星期四(12月17日)以压倒性多数推翻了唐纳德·特朗普(Donald Trump)总统此前对一项要求公开更多已故性犯罪者杰弗里·爱泼斯坦(Jeffrey Epstein)相关记录法案的否决。此举让法案正式生效，也构成了一次罕见的、跨党派对总统的挑战。
+
+众议院以415票对5票推翻否决的几小时后，由共和党控制的参议院也以98票对1票投票推翻了这个否决。
+
+在众议院，投票反对推翻总统否决的五名议员均为共和党人，另有12名议员未参与投票。在参议院，阿拉巴马州的共和党人汤米·塔伯维尔(Tommy Tuberville)是唯一反对推翻总统否决的参议员。
+
+两院均达到了所需的三分之二多数。
+
+此次投票是特朗普第二任期内国会首次成功推翻总统的否决，也是2021年1月以来的首次。
+
+当时，国会还推翻了特朗普总统对《国防授权法案》这个年度国防开支与政策法案的否决。
+
+特朗普总统星期三晚间否决了《爱泼斯坦档案透明度法案II》，此时距法案即将正式生效仅剩几分钟。他认为，这项立法会侵犯受害者的隐私，并损害行政部门的权力。
+
+白宫发布的一份否决声明中，他将这个措施形容为“显然违宪”。
+
+“我不能允许受害者沦为政治棋子，这违背了他们所享有的宪法权利和法定权利，”他写道，“如果国会向我提交一份符合宪法的法案，规定那些清白的检察官、执法人员以及与爱泼斯坦毫无关联，甚至根本不知道他是谁的人不承担法律责任，并确保他们能够继续保护受害者和证人的敏感信息，我就很乐意签署此法案。”
+
+议员反应
+
+两党议员谴责了否决，并要求提高透明度和问责制。
+
+参议院民主党领袖查克·舒默(Chuck Schumer)称其为“史上最可悲的总统否决之一”。
+
+舒默在X上写道，“爱泼斯坦卑劣罪行中那些勇敢、英勇的幸存者理应获得正义。”舒默在投票前说，“美国人民理应享有透明度。我们将推翻特朗普的否决，让美国人得到他们应得的正义。”
+
+此前，阿肯色州的共和党参议员汤姆·科顿(Tom Cotton)也批评了总统的决定，并敦促众议院“立即推翻总统的否决，以便参议院也能采取同样行动，使法案正式成为法律。”
+
+这项由肯塔基州的共和党众议员托马斯·马西(Thomas Massie)提出的法案，将允许受害者、各州总检察长以及国会议员对司法部不予披露记录的决定提出异议。
+
+司法部坚称已遵守了此前有关信息披露的法律规定，公开了350多万页的记录。
+
+爱泼斯坦是一位与政商界显要人物有往来的富裕金融家；他2019年在狱中等待性贩运罪名审判期间死亡。
+
+罕见的国会推翻
+
+在美国历史上，推翻总统否决权的情况十分罕见；这体现了国会在宪法所设“制衡”体制下对自身权力的一次重大行使。
+
+在特朗普星期三晚间行使否决权之前发布的美国参议院的历史记录显示，自1789年以来，国会推翻总统否决权的比例约为4.3%；在美国历史上总计2599次总统否决中，仅有112次被国会推翻。
+
+在特朗普的首个任期内，国会仅推翻了他行使的10次否决中的一次，即在2021年1月不顾其反对，通过了一项国防授权法案。前总统乔·拜登(Joe Biden)任内行使的13次否决权，则无一被国会成功推翻。
+
+
+---
 ### 美国参议员就英伟达芯片涉嫌走私至中国质询商务部长
 
 *2026-12-17 19:50*
@@ -82,7 +144,7 @@
 
 2026年12月18日 03:50
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/811a3289-6a43-4c8e-aca6-40385a24c052_cx0_cy8_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 美国商务部长霍华德·卢特尼克在华盛顿国会大厦出席参议院银行委员会的听证会。(2026年12月17日)"></div><p align="center"><em>Image 9: 美国商务部长霍华德·卢特尼克在华盛顿国会大厦出席参议院银行委员会的听证会。(2026年12月17日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F811a3289-6a43-4c8e-aca6-40385a24c052_cx0_cy8_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 美国商务部长霍华德·卢特尼克在华盛顿国会大厦出席参议院银行委员会的听证会。(2026年12月17日)"></div><p align="center"><em>Image 9: 美国商务部长霍华德·卢特尼克在华盛顿国会大厦出席参议院银行委员会的听证会。(2026年12月17日)</em></p>
 
 美国商务部长霍华德·卢特尼克在华盛顿国会大厦出席参议院银行委员会的听证会。(2026年12月17日)
 
@@ -150,7 +212,7 @@
 
 2026年12月18日 03:01
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/1c238e36-1f50-41c5-a4d2-2becb3c84c59_cx0_cy4_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 在这张由乌克兰总统新闻局于2026年12月17日拍摄并发布的照片​​中，乌克兰总统弗拉基米尔·泽连斯基(左)在布鲁塞尔会谈前与北约秘书长马克·吕特(右)握手。"></div><p align="center"><em>Image 9: 在这张由乌克兰总统新闻局于2026年12月17日拍摄并发布的照片​​中，乌克兰总统弗拉基米尔·泽连斯基(左)在布鲁塞尔会谈前与北约秘书长马克·吕特(右)握手。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1c238e36-1f50-41c5-a4d2-2becb3c84c59_cx0_cy4_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 在这张由乌克兰总统新闻局于2026年12月17日拍摄并发布的照片​​中，乌克兰总统弗拉基米尔·泽连斯基(左)在布鲁塞尔会谈前与北约秘书长马克·吕特(右)握手。"></div><p align="center"><em>Image 9: 在这张由乌克兰总统新闻局于2026年12月17日拍摄并发布的照片​​中，乌克兰总统弗拉基米尔·泽连斯基(左)在布鲁塞尔会谈前与北约秘书长马克·吕特(右)握手。</em></p>
 
 在这张由乌克兰总统新闻局于2026年12月17日拍摄并发布的照片​​中，乌克兰总统弗拉基米尔·泽连斯基(左)在布鲁塞尔会谈前与北约秘书长马克·吕特(右)握手。
 
@@ -246,7 +308,7 @@
 
 *2026-12-17 12:46｜郑裕文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261217150342im_%2Fhttps%3A%2Fgdb.voanews.com%2Fcda0e5c6-5826-4fad-f309-08df3efe22be_cx2_cy1_cw97_w250_r1_s.jpg&q=75" alt="美国总统唐纳德·特朗普在位于美国佛罗里达州多拉尔的“特朗普迈阿密多拉尔国家高尔夫俱乐部”设宴款待中国国家主席习近平并举行双边会谈。(2026年12月15日)"></div><p align="center"><em>美国总统唐纳德·特朗普在位于美国佛罗里达州多拉尔的“特朗普迈阿密多拉尔国家高尔夫俱乐部”设宴款待中国国家主席习近平并举行双边会谈。(2026年12月15日)</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217150342im_/https:/gdb.voanews.com/cda0e5c6-5826-4fad-f309-08df3efe22be_cx2_cy1_cw97_w250_r1_s.jpg?w=800&quality=75" alt="美国总统唐纳德·特朗普在位于美国佛罗里达州多拉尔的“特朗普迈阿密多拉尔国家高尔夫俱乐部”设宴款待中国国家主席习近平并举行双边会谈。(2026年12月15日)"></div><p align="center"><em>美国总统唐纳德·特朗普在位于美国佛罗里达州多拉尔的“特朗普迈阿密多拉尔国家高尔夫俱乐部”设宴款待中国国家主席习近平并举行双边会谈。(2026年12月15日)</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)接受路透社专访表示，他与中国国家主席习近平谈到了合作制定超级智能(通常称人工智能或AI)安全护栏。他还表示，与习近平并没有就台湾进行太多讨论。美国官员星期三(12月16日)对美国之音(VOA)表示，美国的对台政策和芯片出口政策均未改变。
 
@@ -584,7 +646,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 “2026年3月，阿伦·郑据称企图针对佛罗里达州麦克迪尔空军基地的军人、军属及访客，企图发动爆炸装置袭击，”联邦调查局局长卡什·帕特尔(Kash Patel)在声明中表示。“随后他逃往中国，试图逃避法律制裁。由于联调局联合反恐工作队及其合作伙伴的出色工作，我们将其抓获。目前，郑已正式被带回美国，并将面临法律制裁。”
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217151240im_/https:/gdb.voanews.com/d0d6f37c-3587-4070-ceff-08de3bf6f1ff_w250_r1_s.jpg?w=800&quality=75" alt="合成资料照片：美国国土安全部2026年4月3日的新闻稿提供的与麦克迪尔空军基地爆炸装置案有关的嫌疑人安·玛丽·郑(音译，左)及其父母邹秋琴(音译，右上)和郑家章(音译，右下)的照片。"></div><p align="center"><em>合成资料照片：美国国土安全部2026年4月3日的新闻稿提供的与麦克迪尔空军基地爆炸装置案有关的嫌疑人安·玛丽·郑(音译，左)及其父母邹秋琴(音译，右上)和郑家章(音译，右下)的照片。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217151240im_/https:/gdb.voanews.com/d0d6f37c-3587-4070-ceff-08de3bf6f1ff_w250_r1_s.jpg?w=800&quality=1" alt="合成资料照片：美国国土安全部2026年4月3日的新闻稿提供的与麦克迪尔空军基地爆炸装置案有关的嫌疑人安·玛丽·郑(音译，左)及其父母邹秋琴(音译，右上)和郑家章(音译，右下)的照片。"></div><p align="center"><em>合成资料照片：美国国土安全部2026年4月3日的新闻稿提供的与麦克迪尔空军基地爆炸装置案有关的嫌疑人安·玛丽·郑(音译，左)及其父母邹秋琴(音译，右上)和郑家章(音译，右下)的照片。</em></p>
 
 美国国土安全部今年4月宣布移民当局羁押了郑氏姐弟的母亲邹秋琴(音译，Qiu Qin Zou)和父亲郑家章(音译，Jia Zhang Zheng)。国土安全部称，邹郑二人是来自中国的非法移民，他们的庇护申请被驳回，但近30年来一直非法滞留美国，其间在美国生下郑氏姐弟。
 
@@ -640,7 +702,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-12-16 21:49｜美国之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217151517im_/https:/gdb.voanews.com/81e28a47-d8e0-4797-abaa-17b6769ef908_cx0_cy1_cw0_w250_r1_s.jpg?w=800&quality=75" alt="2026年10月13日，美国商务部长霍华德·卢特尼克在阿拉斯加州瓦西拉市的一次竞选集会上发表讲话。(美联社照片)"></div><p align="center"><em>2026年10月13日，美国商务部长霍华德·卢特尼克在阿拉斯加州瓦西拉市的一次竞选集会上发表讲话。(美联社照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261217151517im_%2Fhttps%3A%2Fgdb.voanews.com%2F81e28a47-d8e0-4797-abaa-17b6769ef908_cx0_cy1_cw0_w250_r1_s.jpg&q=75" alt="2026年10月13日，美国商务部长霍华德·卢特尼克在阿拉斯加州瓦西拉市的一次竞选集会上发表讲话。(美联社照片)"></div><p align="center"><em>2026年10月13日，美国商务部长霍华德·卢特尼克在阿拉斯加州瓦西拉市的一次竞选集会上发表讲话。(美联社照片)</em></p>
 
 星期四(12月17日)，美国商务部长霍华德·卢特尼克(Howard Lutnick)将在参议院银行委员会面临参议员们的质询，议题涉及其领导的商务部在“中国获取英伟达(Nvidia)高端超级智能芯片”一事中所扮演的角色。议员们想知道，卢特尼克领导下的商务部，是否采取足够措施阻止美国芯片巨头英伟达的高端芯片直接或通过第三国流入中国，从而充分保障了美国国家安全。
 
@@ -740,7 +802,7 @@ Megaspeed是英伟达相关丑闻的核心。自2024年起，该公司便因涉�
 
 2026年12月17日 05:41
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/9873a0a4-4e2f-4a14-a354-534ad050ea52_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 2026年12月16日，在韩国首尔火车站，电视屏幕中播放的新闻节目展示了朝鲜导弹发射的资料画面。"></div><p align="center"><em>Image 9: 2026年12月16日，在韩国首尔火车站，电视屏幕中播放的新闻节目展示了朝鲜导弹发射的资料画面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F9873a0a4-4e2f-4a14-a354-534ad050ea52_w1023_r1_s.jpg&q=75" alt="Image 9: 2026年12月16日，在韩国首尔火车站，电视屏幕中播放的新闻节目展示了朝鲜导弹发射的资料画面。"></div><p align="center"><em>Image 9: 2026年12月16日，在韩国首尔火车站，电视屏幕中播放的新闻节目展示了朝鲜导弹发射的资料画面。</em></p>
 
 2026年12月16日，在韩国首尔火车站，电视屏幕中播放的新闻节目展示了朝鲜导弹发射的资料画面。
 
@@ -886,9 +948,21 @@ Megaspeed是英伟达相关丑闻的核心。自2024年起，该公司便因涉�
 ---
 ### 保护记者委员会年度报告：中国2026年关押记者45人，位居全球榜首
 
-*2026-12-16 18:18｜美国之音*
+*2026-12-16 18:18*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217151927im_/https:/gdb.voanews.com/46bfb873-457b-402e-93fb-3dd897768331_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：保护记者委员会首席执行官朱迪·金斯伯格(中)与黎智英之女黎巧儿(右)、黎智英国际法律团队的人权大律师乔纳森·普赖斯(左)一同出席一场记者会。(2025年12月15日)"></div><p align="center"><em>资料照片：保护记者委员会首席执行官朱迪·金斯伯格(中)与黎智英之女黎巧儿(右)、黎智英国际法律团队的人权大律师乔纳森·普赖斯(左)一同出席一场记者会。(2025年12月15日)</em></p>
+下一页
+
+关闭 上一页 下一页
+
+保护记者委员会年度报告：中国2026年关押记者45人，位居全球榜首
+
+* 美国之音
+
+2026年12月17日 02:18
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F46bfb873-457b-402e-93fb-3dd897768331_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：保护记者委员会首席执行官朱迪·金斯伯格(中)与黎智英之女黎巧儿(右)、黎智英国际法律团队的人权大律师乔纳森·普赖斯(左)一同出席一场记者会。(2025年12月15日)"></div><p align="center"><em>Image 9: 资料照片：保护记者委员会首席执行官朱迪·金斯伯格(中)与黎智英之女黎巧儿(右)、黎智英国际法律团队的人权大律师乔纳森·普赖斯(左)一同出席一场记者会。(2025年12月15日)</em></p>
+
+资料照片：保护记者委员会首席执行官朱迪·金斯伯格(中)与黎智英之女黎巧儿(右)、黎智英国际法律团队的人权大律师乔纳森·普赖斯(左)一同出席一场记者会。(2025年12月15日)
 
 总部位于纽约的“保护记者委员会”(CPJ)星期三(12月16日)表示，中国以关押45名记者的纪录再次登上2026年全球关押记者人数最多国家的榜首，这也是中国在过去七年中第4次在该机构的调查中获得这一名次。
 
@@ -927,8 +1001,6 @@ Megaspeed是英伟达相关丑闻的核心。自2024年起，该公司便因涉�
 自1992年起，作为非盈利机构的保护记者委员会每年12月1日都会编制一份报告，统计截至当天凌晨12:01因从事新闻工作而被拘留的所有记者人数。
 
 该组织在最新报告中指出，2026年被拘留的记者人数有所增加，而且已连续六年超过300人。今年的数字高于2025年记录的338人(其中259人目前仍处于被拘留状态)，但仍低于2024年创下的385人的纪录。
-
-標籤：人权、中国、每日要闻
 
 
 ---
@@ -1084,15 +1156,15 @@ UKMTO发布通告称，一艘油轮在沙特阿拉伯的拉斯海夫吉以东96�
 
 2026年12月18日 06:54
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/eae2b774-22ad-4f5c-0ccc-08df5c402d69_w1023_r1.png?w=800&ssl=1&quality=1" alt="Image 7: 中国官媒删掉蒋万安“敏感句” 北京只想要和平假象？"></div><p align="center"><em>Image 7: 中国官媒删掉蒋万安“敏感句” 北京只想要和平假象？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Feae2b774-22ad-4f5c-0ccc-08df5c402d69_w1023_r1.png&q=75" alt="Image 7: 中国官媒删掉蒋万安“敏感句” 北京只想要和平假象？"></div><p align="center"><em>Image 7: 中国官媒删掉蒋万安“敏感句” 北京只想要和平假象？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/416f014b-f503-4c54-0ccb-08df5c402d69_w100_r6.jpg?w=800&ssl=1&quality=75" alt="Image 8: 中国官媒删掉蒋万安“敏感句” 北京只想要和平假象？"></div><p align="center"><em>Image 8: 中国官媒删掉蒋万安“敏感句” 北京只想要和平假象？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F416f014b-f503-4c54-0ccb-08df5c402d69_w100_r6.jpg&q=75" alt="Image 8: 中国官媒删掉蒋万安“敏感句” 北京只想要和平假象？"></div><p align="center"><em>Image 8: 中国官媒删掉蒋万安“敏感句” 北京只想要和平假象？</em></p>
 
 12月16日，台北上海双城论坛在台北登场。台北市长蒋万安致词时说“两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多”，在台湾被批评明明是中国对台威吓，却说成双方各打五十大板。中国官媒虽正面报道双城论坛，却刻意删去“飞机对峙”这段话，只想呈现一个没有任何负面讯息的和平交流平台。
 
 * 2026年12月16日 新华社称特朗普“不支持赖清德的想法和举动”！美国对台政策有变？ * 2026年12月16日 高市早苗与习近平互动 当面表示反对武力改变现状 * 2026年12月15日 亲中派日商被关3年9个月获释 外资还敢派员工去中国？ * 2026年12月11日 杨有林30年贪22亿 习近平反腐没效果？ * 2026年12月9日 立委赴中修法纳管遭挡1447次 台湾国会三党在吵什么？ * 2026年12月9日 上海突换帅！张国清兼任市委书记，习近平二十一大布局浮现？
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5c05d3cb-a252-4852-0e88-08df3efe32e2_w33_r1.png?w=800&ssl=1&quality=75" alt="Image 10: Shiban-1216"></div><p align="center"><em>Image 10: Shiban-1216</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5c05d3cb-a252-4852-0e88-08df3efe32e2_w33_r1.png&q=75" alt="Image 10: Shiban-1216"></div><p align="center"><em>Image 10: Shiban-1216</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F49251be8-a2e4-4a67-9a24-08df3efe2be5_w33_r1.png&q=75" alt="Image 12: Shiban-1215"></div><p align="center"><em>Image 12: Shiban-1215</em></p>
 
@@ -1112,9 +1184,9 @@ UKMTO发布通告称，一艘油轮在沙特阿拉伯的拉斯海夫吉以东96�
 
 2026年12月16日 20:07
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5c05d3cb-a252-4852-0e88-08df3efe32e2_w1023_r1.png?w=800&ssl=1&quality=1" alt="Image 7: 新华社称特朗普“不支持赖清德的想法和举动”！美国对台政策有变？"></div><p align="center"><em>Image 7: 新华社称特朗普“不支持赖清德的想法和举动”！美国对台政策有变？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5c05d3cb-a252-4852-0e88-08df3efe32e2_w1023_r1.png&q=75" alt="Image 7: 新华社称特朗普“不支持赖清德的想法和举动”！美国对台政策有变？"></div><p align="center"><em>Image 7: 新华社称特朗普“不支持赖清德的想法和举动”！美国对台政策有变？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/27a21856-d82f-4445-0e89-08df3efe32e2_w100_r6.jpg?w=800&ssl=1&quality=75" alt="Image 8: 新华社称特朗普“不支持赖清德的想法和举动”！美国对台政策有变？"></div><p align="center"><em>Image 8: 新华社称特朗普“不支持赖清德的想法和举动”！美国对台政策有变？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F27a21856-d82f-4445-0e89-08df3efe32e2_w100_r6.jpg&q=75" alt="Image 8: 新华社称特朗普“不支持赖清德的想法和举动”！美国对台政策有变？"></div><p align="center"><em>Image 8: 新华社称特朗普“不支持赖清德的想法和举动”！美国对台政策有变？</em></p>
 
 特朗普总统在迈阿密宴请习近平。新华社称，特朗普表示美国对台政策不变，并称美方不支持赖清德的“想法和举动”。美方尚未发布相同说法，特朗普原话及所指事项仍不明。后续可从对台军售是否落实、赖清德能否过境美国，以及白宫对台措辞是否调整，观察美方政策走向。 #矢板明夫印太时事三分钟
 
@@ -1122,11 +1194,11 @@ UKMTO发布通告称，一艘油轮在沙特阿拉伯的拉斯海夫吉以东96�
 
 * 2026年12月18日 中国官媒删掉蒋万安“敏感句” 北京只想要和平假象？ * 2026年12月16日 高市早苗与习近平互动 当面表示反对武力改变现状 * 2026年12月15日 亲中派日商被关3年9个月获释 外资还敢派员工去中国？ * 2026年12月11日 杨有林30年贪22亿 习近平反腐没效果？ * 2026年12月9日 立委赴中修法纳管遭挡1447次 台湾国会三党在吵什么？ * 2026年12月9日 上海突换帅！张国清兼任市委书记，习近平二十一大布局浮现？
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/eae2b774-22ad-4f5c-0ccc-08df5c402d69_w33_r1.png?w=800&ssl=1&quality=75" alt="Image 10: Shiban-1217"></div><p align="center"><em>Image 10: Shiban-1217</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Feae2b774-22ad-4f5c-0ccc-08df5c402d69_w33_r1.png&q=75" alt="Image 10: Shiban-1217"></div><p align="center"><em>Image 10: Shiban-1217</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/49251be8-a2e4-4a67-9a24-08df3efe2be5_w33_r1.png?w=800&ssl=1&quality=75" alt="Image 12: Shiban-1215"></div><p align="center"><em>Image 12: Shiban-1215</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F49251be8-a2e4-4a67-9a24-08df3efe2be5_w33_r1.png&q=75" alt="Image 12: Shiban-1215"></div><p align="center"><em>Image 12: Shiban-1215</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e8deef07-4aba-49d3-111f-08df3f223b28_w33_r1.png?w=800&ssl=1&quality=75" alt="Image 14: Shiban-1214"></div><p align="center"><em>Image 14: Shiban-1214</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe8deef07-4aba-49d3-111f-08df3f223b28_w33_r1.png&q=75" alt="Image 14: Shiban-1214"></div><p align="center"><em>Image 14: Shiban-1214</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffd5287a4-f17a-413b-c373-08df3efe370f_w33_r1.png&q=75" alt="Image 16: Shiban-1210"></div><p align="center"><em>Image 16: Shiban-1210</em></p>
 
@@ -1166,7 +1238,7 @@ UKMTO发布通告称，一艘油轮在沙特阿拉伯的拉斯海夫吉以东96�
 
 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216163630im_/https:/gdb.voanews.com/4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w250_r1.jpg?w=800&quality=75" alt="G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261216163630im_%2Fhttps%3A%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w250_r1.jpg&q=75" alt="G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div>
 
 大西洋理事会地缘经济中心副主任阿丽莎·钱加尼（Alisha Chhangani）指出，中国面临“出口强劲、内需疲弱”的双速经济格局，承受通缩、产能过剩及青年失业率的双重压力。面对贸易摩擦，北京正运用稀土出口管制作为谈判筹码。
 
@@ -1332,7 +1404,7 @@ G20峰会落幕 美中能源竞争，谁掌握未来？
 
 2026年12月12日 05:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>Image 9: 台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>Image 8: 台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
 
 台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)
 
@@ -2496,7 +2568,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 2026年12月10日 07:43
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/f171ae6b-af90-4a3d-a0b6-5e3e71cb8974_cx0_cy5_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）"></div><p align="center"><em>Image 8: 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff171ae6b-af90-4a3d-a0b6-5e3e71cb8974_cx0_cy5_cw0_w250_r1_s.jpg&q=75" alt="Image 8: 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）"></div><p align="center"><em>Image 8: 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）</em></p>
 
 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）
 
@@ -2550,13 +2622,13 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 * 2026年12月16日 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间 * 2026年12月16日 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦 * 2026年12月16日 G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目 * 2026年12月16日 G20峰会落幕 美中能源竞争，谁掌握未来？ * 2026年12月16日 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会 * 2026年12月15日 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 17: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div><p align="center"><em>Image 17: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75" alt="Image 17: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div><p align="center"><em>Image 17: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 19: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦"></div><p align="center"><em>Image 19: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 21: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 21: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75" alt="Image 21: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 21: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 23: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 23: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 23: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 23: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 25: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会"></div><p align="center"><em>Image 25: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会</em></p>
 
@@ -3098,9 +3170,21 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 *2026-09-28 18:28*
 
-华盛顿 —
+下一页
 
-美国贸易代表办公室(USTR)表示，二十国集团(G20)贸易部长级会议定于星期二(9月29日)至星期四(10月1日)在美国威斯康辛州的密尔沃基市举行。美国贸易代表贾米森·格里尔(Jamieson Greer)将主持会议，与G20成员经济体代表就全球贸易体系面临的多项问题展开讨论。
+关闭 上一页 下一页
+
+G20贸易部长会议将聚焦强迫劳动与产能过剩等议题
+
+* 斯洋
+
+2026年9月29日 02:28
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd389ee2a-e5a8-4e44-8757-bd93a4de78ca_w1023_r1_s.jpg&q=75" alt="Image 8: 资料照片：美国贸易代表格里尔。(2026年9月2日)"></div><p align="center"><em>Image 8: 资料照片：美国贸易代表格里尔。(2026年9月2日)</em></p>
+
+资料照片：美国贸易代表格里尔。(2026年9月2日)
+
+华盛顿 — 美国贸易代表办公室(USTR)表示，二十国集团(G20)贸易部长级会议定于星期二(9月29日)至星期四(10月1日)在美国威斯康辛州的密尔沃基市举行。美国贸易代表贾米森·格里尔(Jamieson Greer)将主持会议，与G20成员经济体代表就全球贸易体系面临的多项问题展开讨论。
 
 根据美国贸易代表办公室9月25日的声明，部长们将就一系列广泛的议题进行讨论，包括消除全球供应链中的强迫劳动、更新最惠国待遇(MFN)原则、谴责将粮食贸易“武器化“以及应对结构性产能过剩和生产过剩问题等。
 

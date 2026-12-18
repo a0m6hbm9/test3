@@ -1914,7 +1914,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 你家附近都投誰？《報導者》盤點中選會數據，為讀者呈現2026選舉各政黨版圖位移的結果，以及備受矚目的台北、新北和台中各行政區、村里投票意向。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261129165659-5d257f819a0189007b190b0c91c3562b-mobile.png?w=1200&ssl=1&quality=75" alt="18張圖表，帶你看2026九合一大選關鍵結果"></div><p align="center"><em>18張圖表，帶你看2026九合一大選關鍵結果</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-mobile.png&q=75" alt="18張圖表，帶你看2026九合一大選關鍵結果"></div><p align="center"><em>18張圖表，帶你看2026九合一大選關鍵結果</em></p>
 
 2026九合一選舉落幕，選前全國矚目的「洋流」雖讓民進黨士氣高昂，但最後國民黨仍穩住情勢，在22席縣市長中獲得11席、民進黨獲得10席、無黨籍1席。國民黨除了驚險守住雙北市，比上屆大選還增加了澎湖縣；民進黨則從上屆的5席大幅增至10席，新增台中市、彰化縣、新竹縣、雲林縣、嘉義市、宜蘭縣，尤其是台中市由藍轉綠後，六都藍綠各拿3席平分秋色。台中市何欣純擊敗立法院副院長江啟臣，讓現任市長盧秀燕無法順利交棒，也撼動2028總統選舉大局。
 
@@ -2014,27 +2014,27 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 ★延伸閱讀： 〈8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投〉
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg?w=1200&ssl=1&quality=75" alt="小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題"></div><p align="center"><em>小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75" alt="小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題"></div><p align="center"><em>小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題</em></p>
 
 日本學者小笠原欣幸認為，蔣萬安陣營充分認知，拉到多少民眾黨的票將是連任關鍵，從結果來看也驗證民眾黨仍有一定支持度。「但這也是國民黨的矛盾與困境」，未來藍白合的影響力是否維持、在其他縣市是否也加分，是國民黨必須思考的問題。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg?w=1200&ssl=1&quality=75" alt="卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察"></div><p align="center"><em>卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75" alt="卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察"></div><p align="center"><em>卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察</em></p>
 
 本次台北市長選戰中最後階段的「藍白合」，對於市長、市議員席次的影響是什麼？上屆黃珊珊票源分流到哪能辨識嗎？《報導者》訪問長期研究政治社會學與台灣選舉的政治大學創新國際學院助理教授卞中佩，試圖從數據分析。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg?w=1200&ssl=1&quality=75" alt="王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲"></div><p align="center"><em>王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75" alt="王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲"></div><p align="center"><em>王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲</em></p>
 
 成大政治系教授王奕婷觀察，洋流吸引的是傾向進步價值的選民，國民黨在選戰中打毒品、光電議題是訴求保守的選民，而台北市不僅藍營基本盤穩固、又是較高齡化的都市，從結果來看，保守價值勝過進步訴求。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg?w=1200&ssl=1&quality=75" alt="張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳"></div><p align="center"><em>張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75" alt="張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳"></div><p align="center"><em>張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳</em></p>
 
 台大政治系教授張登及分析，民進黨全國整體得票數提升，雙北雖沒有成功翻轉，但「洋流」確實有外溢到其他縣市，綠營小勝；國民黨最後只能算是勉強過關；民眾黨全國議員席次大有斬獲，成功穩住腳步，避免泡沫化。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg?w=1200&ssl=1&quality=75" alt="野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央"></div><p align="center"><em>野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75" alt="野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央"></div><p align="center"><em>野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央</em></p>
 
 一方面「推」的文化已經進入政治，「洋流」為民進黨注入新能量，使年輕人重新把政治參與當成可以投入、分享甚至享受的事情；實際結果卻又反映基本盤的穩固和參政經歷的多元仍是不可忽視的關鍵⋯⋯
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg?w=1200&ssl=1&quality=75" alt="【總論篇】檢視六都市長候選人政見"></div><p align="center"><em>【總論篇】檢視六都市長候選人政見</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75" alt="【總論篇】檢視六都市長候選人政見"></div><p align="center"><em>【總論篇】檢視六都市長候選人政見</em></p>
 
 面對候選人洋洋灑灑的各類政見，究竟要如何全面了解並評比？我們請12位六都市長主要候選人，填寫生養住育、社會安全網、交通安全與綠運輸、都市韌性與產業政策四大面向，再由專業團體檢視與解讀。
 
@@ -2078,7 +2078,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261006155957-dab79c983f8438f3d0789642bcb57e75-mobile.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006155957-dab79c983f8438f3d0789642bcb57e75-mobile.jpg&q=75"></div>
 
 你家的小孩平常怎麼上下學？家長放心讓小孩自己走路上學嗎？近幾年台灣努力改善交通安全，試圖擺脫行人地獄稱號，但國小、國中和高中學生的交通傷亡事故仍逐年上升。政府花上百億元改善通學廊道《報導者》亦推出 數篇報導 ，從數據面和法規面檢討通學區對學童保護的不足之處。
 
@@ -2102,27 +2102,27 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 礙於瀏覽器與行動裝置顯示限制，〈通學路上〉遊戲會自動根據效能顯示約100～1,800萬組降解析度後的高斯點，部分街道與場景細節可能有所缺失。《報導者》盡可能還原現場通學狀況與障礙物，然場景僅捕捉清晨現況，且模型訓練過程中經重建與後製處理，僅作為通學體驗現況參考。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261006204517-0b080f668021e4deef890fd7c7b53b26-w400.png?w=1200&ssl=1&quality=75" alt="你的孩子上學安全嗎？"></div><p align="center"><em>你的孩子上學安全嗎？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006204517-0b080f668021e4deef890fd7c7b53b26-w400.png&q=75" alt="你的孩子上學安全嗎？"></div><p align="center"><em>你的孩子上學安全嗎？</em></p>
 
 《報導者》以民團檢核的基礎安全項目，擴大分析至全台3,396筆國中小學校地周邊行路環境，發現在建議通學區範圍內，近7成道路兩側都沒有人行道，速限在30公里以下學校也僅5成多；即使設有人行道，也常因寬度不足或障礙物阻擋，無法讓學童安全通行。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261006204046-e9645ec4d27844654848aa9cd95bb886-w400.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006204046-e9645ec4d27844654848aa9cd95bb886-w400.png&q=75"></div>
 
 台北市外的學校，校園一周20公尺範圍內竟有超過65％的道路不是沒有人行道、就是人行道未符合寬度規定；行道樹、變電箱、停車格內的汽機車，這些在學童過馬路時容易擋住視線影響視距的障礙物，雙北的中小學附近路口有3成都被障礙物阻擋。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261006155854-635fecb758f113b17e8ac6d6d0a2f513-w400.jpg?w=1200&ssl=1&quality=75" alt="無法安心行走的通學區：交通安全如何跨出圍牆、連結社區和居民？"></div><p align="center"><em>無法安心行走的通學區：交通安全如何跨出圍牆、連結社區和居民？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006155854-635fecb758f113b17e8ac6d6d0a2f513-w400.jpg&q=75" alt="無法安心行走的通學區：交通安全如何跨出圍牆、連結社區和居民？"></div><p align="center"><em>無法安心行走的通學區：交通安全如何跨出圍牆、連結社區和居民？</em></p>
 
 趕工壓力、居民或里長反對、學校人員不懂交通專業怎麼提案⋯⋯要增加人行道、改變道路或號誌規劃，做出真正安全的通學區有多難？日韓都因重大學童車禍開啟通學區的改革，台灣社會要如何不再固步自封？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250523122744-2083726c5ce349b60913f8b5b4fc7a76-w400.jpg?w=1200&ssl=1&quality=75" alt="三峽重大車禍後"></div><p align="center"><em>三峽重大車禍後</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250523122744-2083726c5ce349b60913f8b5b4fc7a76-w400.jpg&q=75" alt="三峽重大車禍後"></div><p align="center"><em>三峽重大車禍後</em></p>
 
 三峽車禍讓社會輿論沸騰，但需要評估回訓的高風險駕駛只有高齡者嗎？還有哪些改革也很重要？台灣的駕照監理制度到底有哪些最關鍵的問題？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230104003957-a0c7c84e556b4fcf16b19839a2177ec2-w400.jpg?w=1200&ssl=1&quality=75" alt="行人地獄"></div><p align="center"><em>行人地獄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104003957-a0c7c84e556b4fcf16b19839a2177ec2-w400.jpg&q=75" alt="行人地獄"></div><p align="center"><em>行人地獄</em></p>
 
 台灣的行人交通安全問題經國際媒體披露，以及如台中母子過馬路死亡等嚴重事故一再發生，從地方到中央，政府不得不正視，許多關注交通安全的民間團體提出，規劃合理明確的行人動線，改造馬路設計才是提升行人安全的關鍵。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg?w=1200&ssl=1&quality=75" alt="馬路醫生"></div><p align="center"><em>馬路醫生</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg&q=75" alt="馬路醫生"></div><p align="center"><em>馬路醫生</em></p>
 
 25歲的劉冠頡、35歲的莊哲維，兩人因「畫馬路」的狂熱而在網路社群認識。他們除了親身推動馬路改造，也正著手於一本「完全道路設計」，希望成為台灣所有道路設計的規範藍圖。
 
@@ -2162,7 +2162,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 *2026-11-08 16:00*
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261107154200-03844bd24061414c02c5b81ef7264fd5-mobile.jpg?w=1200&ssl=1&quality=75" alt="烏克蘭智庫 「塞爾彭斯國際安全中心」（SCIS）2026年10月發布《台灣的黑海戰略藍圖：烏克蘭海軍非對稱作戰的啟示》，報告包含以台灣兩個攻擊無人艇「快奇」與「奮進魔鬼魚號」，跟烏克蘭的「海寶貝」（Sea Baby）與「MAGURA V5」進行比較。圖為2025年10月17日，烏克蘭安全局展示的多用途無人艇「海寶貝」。（攝影／Kyrylo Chubotin／Ukrinform／NurPhoto via Getty Images）"></div><p align="center"><em>烏克蘭智庫 「塞爾彭斯國際安全中心」（SCIS）2026年10月發布《台灣的黑海戰略藍圖：烏克蘭海軍非對稱作戰的啟示》，報告包含以台灣兩個攻擊無人艇「快奇」與「奮進魔鬼魚號」，跟烏克蘭的「海寶貝」（Sea Baby）與「MAGURA V5」進行比較。圖為2025年10月17日，烏克蘭安全局展示的多用途無人艇「海寶貝」。（攝影／Kyrylo Chubotin／Ukrinform／NurPhoto via Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261107154200-03844bd24061414c02c5b81ef7264fd5-mobile.jpg&q=75" alt="烏克蘭智庫 「塞爾彭斯國際安全中心」（SCIS）2026年10月發布《台灣的黑海戰略藍圖：烏克蘭海軍非對稱作戰的啟示》，報告包含以台灣兩個攻擊無人艇「快奇」與「奮進魔鬼魚號」，跟烏克蘭的「海寶貝」（Sea Baby）與「MAGURA V5」進行比較。圖為2025年10月17日，烏克蘭安全局展示的多用途無人艇「海寶貝」。（攝影／Kyrylo Chubotin／Ukrinform／NurPhoto via Getty Images）"></div><p align="center"><em>烏克蘭智庫 「塞爾彭斯國際安全中心」（SCIS）2026年10月發布《台灣的黑海戰略藍圖：烏克蘭海軍非對稱作戰的啟示》，報告包含以台灣兩個攻擊無人艇「快奇」與「奮進魔鬼魚號」，跟烏克蘭的「海寶貝」（Sea Baby）與「MAGURA V5」進行比較。圖為2025年10月17日，烏克蘭安全局展示的多用途無人艇「海寶貝」。（攝影／Kyrylo Chubotin／Ukrinform／NurPhoto via Getty Images）</em></p>
 
 10月19日，烏克蘭的獨立安全智庫 「塞爾彭斯國際安全中心」（Serpens Center for International Security, SCIS），首次發布以台灣為主的報告： 《台灣的黑海戰略藍圖：烏克蘭海軍非對稱作戰的啟示》（The Black Sea Blueprint for Taiwan: Ukraine's Naval Lessons in Asymmetric Warfare） 。這是他們首次將烏克蘭的無人艇經驗，應用在他們不熟悉、條件大相逕庭，但全球關注潛在戰爭風險的台灣海峽。
 
@@ -2190,11 +2190,11 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 2026年6月，他們的分析員也來到台灣，參加由國家智庫「科技、民主與社會研究中心」（DSET）所舉辦的 2026供應鏈韌性戰略國際高峰會 ，了解台灣無人載具產業面上的機會和困境。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261107154855-3b9700cabc1e9273133fd8b4d1156a92-mobile.jpg?w=1200&ssl=1&quality=75" alt="2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的奮進魔鬼魚號。（攝影／黃政嘉）"></div><p align="center"><em>2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的奮進魔鬼魚號。（攝影／黃政嘉）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261107154855-3b9700cabc1e9273133fd8b4d1156a92-mobile.jpg&q=75" alt="2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的奮進魔鬼魚號。（攝影／黃政嘉）"></div><p align="center"><em>2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的奮進魔鬼魚號。（攝影／黃政嘉）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261108121602-9a2c422aa7a1682454046e6bf9955438-mobile.jpg?w=1200&ssl=1&quality=75" alt="2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的海鯊號。（攝影／黃政嘉）"></div><p align="center"><em>2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的海鯊號。（攝影／黃政嘉）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261108121602-9a2c422aa7a1682454046e6bf9955438-mobile.jpg&q=75" alt="2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的海鯊號。（攝影／黃政嘉）"></div><p align="center"><em>2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的海鯊號。（攝影／黃政嘉）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261108115009-775cbf2ce9e9481437aa6fa521837c90-mobile.jpg?w=1200&ssl=1&quality=75" alt="2026年11月4日，於台南市舉辦的MATURE Taiwan DSET 最新報告〈打造台灣無人艇艦隊：台灣無人艇產業發展、國際合作與烏克蘭啟示〉發表會。（攝影／黃政嘉）"></div><p align="center"><em>2026年11月4日，於台南市舉辦的MATURE Taiwan DSET 最新報告〈打造台灣無人艇艦隊：台灣無人艇產業發展、國際合作與烏克蘭啟示〉發表會。（攝影／黃政嘉）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261108115009-775cbf2ce9e9481437aa6fa521837c90-mobile.jpg&q=75" alt="2026年11月4日，於台南市舉辦的MATURE Taiwan DSET 最新報告〈打造台灣無人艇艦隊：台灣無人艇產業發展、國際合作與烏克蘭啟示〉發表會。（攝影／黃政嘉）"></div><p align="center"><em>2026年11月4日，於台南市舉辦的MATURE Taiwan DSET 最新報告〈打造台灣無人艇艦隊：台灣無人艇產業發展、國際合作與烏克蘭啟示〉發表會。（攝影／黃政嘉）</em></p>
 
 《台灣的黑海戰略藍圖》首先分析烏克蘭在黑海成功與失敗的經驗，接著將台海周邊水文海象、解放軍可能的登陸點列出，也針對台灣目前兩個攻擊無人艇的型號 「快奇」（NCSIST Kuai Chi） 與 「奮進魔鬼魚號」（Endeavor Manta） ，跟烏克蘭的 「海寶貝」（Sea Baby） 與 「MAGURA V5」 進行比較。
 
@@ -2212,7 +2212,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 第三，則是敵人的實力。報告提到，俄羅斯基本上沒有發展自己的無人艇。但中國則是世界海軍第二強，解放軍的艦隊，也是特別針對跨海作戰所設計，包括兩棲攻擊艦、船塢登陸船等。此外，解放軍也有可能學習烏克蘭的經驗，使用無人艇作為攻擊。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261108025613-db38419b68b209c59b23331fe61de878-mobile.jpg?w=1200&ssl=1&quality=75" alt="2026年11月2日，台灣海洋科技暨無人載具展在台南安平港實機演示，圖為美國公司STR8 Industries開發的「幽靈尾跡」（Ghostwake）。（攝影／馬雨辰）"></div><p align="center"><em>2026年11月2日，台灣海洋科技暨無人載具展在台南安平港實機演示，圖為美國公司STR8 Industries開發的「幽靈尾跡」（Ghostwake）。（攝影／馬雨辰）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261108025613-db38419b68b209c59b23331fe61de878-mobile.jpg&q=75" alt="2026年11月2日，台灣海洋科技暨無人載具展在台南安平港實機演示，圖為美國公司STR8 Industries開發的「幽靈尾跡」（Ghostwake）。（攝影／馬雨辰）"></div><p align="center"><em>2026年11月2日，台灣海洋科技暨無人載具展在台南安平港實機演示，圖為美國公司STR8 Industries開發的「幽靈尾跡」（Ghostwake）。（攝影／馬雨辰）</em></p>
 
 根據這些差異，報告提出幾大重點。第一是台灣海峽的惡劣氣候，時常被判定是一項劣勢，但多位烏克蘭第一線的無人艇操作員表示，惡劣氣候反而是無人艇的絕佳掩蔽，能幫助避開敵人的攻擊，也提升中國解放軍登陸的挑戰；第二是無人艇的放置與部署，以及在戰爭情況下，台灣作為孤立的島嶼，如何讓生產線具有轉移與調度的韌性。
 
@@ -2242,7 +2242,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 「因此，這項工作現在就可以開始，」布查茨基説。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261108025941-09dc53ba4ecca89451259929754d9528-mobile.jpg?w=1200&ssl=1&quality=75" alt="2025年8月14日，烏克蘭國防部情報總局帖木兒特種部隊的成員前往位於黑海的蛇島執行任務。（攝影／Roman Pilipey／AFP）"></div><p align="center"><em>2025年8月14日，烏克蘭國防部情報總局帖木兒特種部隊的成員前往位於黑海的蛇島執行任務。（攝影／Roman Pilipey／AFP）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261108025941-09dc53ba4ecca89451259929754d9528-mobile.jpg&q=75" alt="2025年8月14日，烏克蘭國防部情報總局帖木兒特種部隊的成員前往位於黑海的蛇島執行任務。（攝影／Roman Pilipey／AFP）"></div><p align="center"><em>2025年8月14日，烏克蘭國防部情報總局帖木兒特種部隊的成員前往位於黑海的蛇島執行任務。（攝影／Roman Pilipey／AFP）</em></p>
 
 台灣的軍事專家也強調，雖然黑海與台海條件迥異，烏克蘭在黑海的實戰經驗，有幾點仍能給台灣非常重要的啟發。
 
@@ -2258,7 +2258,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 蘇紫雲在看完報告之後向《報導者》表示：「他們把黑海無人船使用成功的經驗，投射到台灣海峽，反映出歐洲、特別是烏克蘭，開始認知到中國跟俄羅斯這種極權國家是真正的威脅。即使烏克蘭可能還會擔心中國持續支援俄羅斯，仍然選擇發布這份報告，展現出民主國家之間共同的安全意志。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261108030643-dc2aba0dea86fd78e2145a6674ef76f3-mobile.jpg?w=1200&ssl=1&quality=75" alt="2026年11月2日，副總統蕭美琴於台南市安平港參觀2026台灣海洋科技暨無人載具展。（攝影／馬雨辰）"></div><p align="center"><em>2026年11月2日，副總統蕭美琴於台南市安平港參觀2026台灣海洋科技暨無人載具展。（攝影／馬雨辰）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261108030643-dc2aba0dea86fd78e2145a6674ef76f3-mobile.jpg&q=75" alt="2026年11月2日，副總統蕭美琴於台南市安平港參觀2026台灣海洋科技暨無人載具展。（攝影／馬雨辰）"></div><p align="center"><em>2026年11月2日，副總統蕭美琴於台南市安平港參觀2026台灣海洋科技暨無人載具展。（攝影／馬雨辰）</em></p>
 
 這份報告的重點，也反映出烏克蘭期待與台灣、亞太盟友有更多的合作。但布查茨基同樣理解，台灣與烏克蘭的關係確實很複雜。
 
@@ -2276,27 +2276,27 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 但作為有別於官方的獨立智庫，布查茨基期待可以打破外交困境，做想做的研究。她也希望告訴台灣的讀者：
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260504182737-6d4c4fdb9745d819052ab1b379a4a41e-w400.jpg?w=1200&ssl=1&quality=75" alt="一個烏克蘭軍人的工作清單，和他們在前線建立的「無人機長城」"></div><p align="center"><em>一個烏克蘭軍人的工作清單，和他們在前線建立的「無人機長城」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260504182737-6d4c4fdb9745d819052ab1b379a4a41e-w400.jpg&q=75" alt="一個烏克蘭軍人的工作清單，和他們在前線建立的「無人機長城」"></div><p align="center"><em>一個烏克蘭軍人的工作清單，和他們在前線建立的「無人機長城」</em></p>
 
 在俄軍日夜攻擊的前線城市，我們見證一條24小時運作、橫亙上千公里戰線的「無人機長城」：操作員數量已超過步兵，戰場上的生死節點，正由這些前線部隊自行「客製化」的無人載具接手⋯⋯
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250421171659-f0d49ccb35deb7fb7477ed6246904da6-w400.jpg?w=1200&ssl=1&quality=75" alt="走進烏克蘭無人機生產線（上）：軍民合作救國的產業動員，面對哪些供應鏈困境？"></div><p align="center"><em>走進烏克蘭無人機生產線（上）：軍民合作救國的產業動員，面對哪些供應鏈困境？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250421171659-f0d49ccb35deb7fb7477ed6246904da6-w400.jpg&q=75" alt="走進烏克蘭無人機生產線（上）：軍民合作救國的產業動員，面對哪些供應鏈困境？"></div><p align="center"><em>走進烏克蘭無人機生產線（上）：軍民合作救國的產業動員，面對哪些供應鏈困境？</em></p>
 
 幾乎是從無到有，烏克蘭的無人機如今不只是前線進攻主力，更是歐盟取經、加強合作的原因。群眾募資、三班制、還能客製化，記者走進烏克蘭無人機「家庭工廠」，看見年產450萬背後的全民一心與中國供應鏈隱憂。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250421203905-8868223f5a1c28974293d26b1efc046a-w400.jpg?w=1200&ssl=1&quality=75" alt="走進烏克蘭無人機生產線（下）：不能只靠政府，從公寓到新創聚落的「國防自主」革命"></div><p align="center"><em>走進烏克蘭無人機生產線（下）：不能只靠政府，從公寓到新創聚落的「國防自主」革命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250421203905-8868223f5a1c28974293d26b1efc046a-w400.jpg&q=75" alt="走進烏克蘭無人機生產線（下）：不能只靠政府，從公寓到新創聚落的「國防自主」革命"></div><p align="center"><em>走進烏克蘭無人機生產線（下）：不能只靠政府，從公寓到新創聚落的「國防自主」革命</em></p>
 
 「我認為最大的推動力，不是市場，而是真實的需求與威脅。這場戰爭影響了每一個烏克蘭人的生活。我們要建立這個（無人機國防自主）產業，要建立我們自己的防衛能力，我們不想再依賴他人。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250317105824-766f236885c0259e0e26cbfd5b1f7490-w400.jpg?w=1200&ssl=1&quality=75" alt="專訪烏克蘭國際軍援操盤手：在列強間突圍，烏克蘭絕境求生的第一線觀點"></div><p align="center"><em>專訪烏克蘭國際軍援操盤手：在列強間突圍，烏克蘭絕境求生的第一線觀點</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250317105824-766f236885c0259e0e26cbfd5b1f7490-w400.jpg&q=75" alt="專訪烏克蘭國際軍援操盤手：在列強間突圍，烏克蘭絕境求生的第一線觀點"></div><p align="center"><em>專訪烏克蘭國際軍援操盤手：在列強間突圍，烏克蘭絕境求生的第一線觀點</em></p>
 
 哪個國家能在敵方電子系統的壓力下，於戰場同時測試數以萬計的無人機與其他先進技術？「我相信未來5年內，每個國家都會爭相招攬烏克蘭的軍事專家、工程師、軍工產業的研發經驗與技術人才。這些經驗，我認為對台灣也極具價值。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260413120546-015975661d9cced4c90af23a49acc6b4-w400.jpg?w=1200&ssl=1&quality=75" alt="1.25兆的拔河：全球「再武裝」浪潮下，台灣軍購現況、預算僵局卡在哪？"></div><p align="center"><em>1.25兆的拔河：全球「再武裝」浪潮下，台灣軍購現況、預算僵局卡在哪？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260413120546-015975661d9cced4c90af23a49acc6b4-w400.jpg&q=75" alt="1.25兆的拔河：全球「再武裝」浪潮下，台灣軍購現況、預算僵局卡在哪？"></div><p align="center"><em>1.25兆的拔河：全球「再武裝」浪潮下，台灣軍購現況、預算僵局卡在哪？</em></p>
 
 全球因動盪掀起「再武裝」浪潮，但美國軍工產能衰退，各國軍購都面臨供不應求。台灣身處多重窘境的夾攻下，如何發展以小搏大的不對稱戰力，並尋求有社會共識的生存之道？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20221226101436-cb16dbb7e65acd7a7ceebe4154e873a9-w400.jpg?w=1200&ssl=1&quality=75" alt="百萬架無人機保台的想像背後，「平戰轉換」如何化為現實？"></div><p align="center"><em>百萬架無人機保台的想像背後，「平戰轉換」如何化為現實？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20221226101436-cb16dbb7e65acd7a7ceebe4154e873a9-w400.jpg&q=75" alt="百萬架無人機保台的想像背後，「平戰轉換」如何化為現實？"></div><p align="center"><em>百萬架無人機保台的想像背後，「平戰轉換」如何化為現實？</em></p>
 
 受烏克蘭經驗啟發， 前聯電董事長曹興誠率先提出「百萬無人機保台」計畫，也有民間組織將操作無人機納入民防訓練項目，期待強化台灣國防的韌性。只是，理想化為現實需要突破那些難關？
 
@@ -4190,7 +4190,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 翻開台灣圓環改造年表，從2022年台南歸仁圓環以來，全台共有11個新設置、或舊圓環大幅度更新標誌標線、或從正交改為圓環⋯⋯本文分析這些變革的成效，也作為其他路口改造的參考。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg?w=1200&ssl=1&quality=75" alt="馬路醫生"></div><p align="center"><em>馬路醫生</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg&q=75" alt="馬路醫生"></div><p align="center"><em>馬路醫生</em></p>
 
 25歲的劉冠頡、35歲的莊哲維，兩人因「畫馬路」的狂熱而在網路社群認識。他們除了親身推動馬路改造，也正著手於一本「完全道路設計」，希望成為台灣所有道路設計的規範藍圖。
 

@@ -1,8 +1,94 @@
+### 美两院压倒性推翻川普否决　要求公开更多艾普斯坦档案
+
+*2026-12-17 22:05｜更新：2026-12-17 22:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564046.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿17日电） 美国国会议员今天以压倒性票数推翻总统川普对一项法案的否决，要求公开更多艾普斯坦相关档案；共和党议员加入民主党阵营，联手对政治声势受挫的川普提出强烈谴责。
+
+川普第2个总统任期一直笼罩在已故性犯罪富豪艾普斯坦（Jeffrey Epstein）丑闻阴影下。他在「艾普斯坦档案透明法案第二版」（Epstein Files Transparency Act II）即将于午夜正式生效前几分钟行使否决权，称这项法案「违宪」。
+
+然而，联邦众议院与参议院都投票推翻总统否决权，这是5年来首见，也意味「艾普斯坦法案」如今已自动生效成为法律。
+
+川普先前表示，公开档案可能危及艾普斯坦性犯罪受害者的隐私，也会使司法部不堪负荷。司法部去年为了公开相关档案，耗费大量人力检视数以百万计相关文件。
+
+不过，众院以415票赞成、5票反对推翻否决案，参院随后也以98票赞成、1票反对跟进，双双跨过推翻总统否决所需的2/3门槛。
+
+众院民主党领袖杰福瑞斯（Hakeem Jeffries）向记者表示：「总统还没搞清楚状况，两党多数议员今天已经给了他一大教训。」
+
+民主党籍联邦参议员范霍伦（Chris Van Hollen）说，这项表决向川普传达一个讯息：「你无处可逃，也无处可躲。受害者与美国人民有权知道真相，而我们会让真相公诸于世。」
+
+川普否认与艾普斯坦的不法行为有关。艾普斯坦2019年被依贩运未成年人卖淫罪遭联邦起诉后，于候审期间在纽约监狱身亡。
+
+美国当局并未指控川普参与艾普斯坦的犯罪行为。
+
+根据众院数据，自1789年以来，国会仅推翻过112次总统否决权。
+
+目前正在佛罗里达州过耶诞假期的川普今天两度在自家社群平台「真实社群」（Truth Social）发文，说他会「一次又一次」否决这项法案。但根据美国宪法，川普已无法再这么做。
+
+川普多次将国会对此案的审查斥为浪费时间，抱怨国会议员与司法部还有更重要的事要处理。
+
+民主党将于明年1月全面掌控国会，矢言将加强调查艾普斯坦的人脉网络，以及政府对相关档案的处理方式。
+
+共和党籍联邦众议员马西（Thomas Massie）与民主党籍众议员肯纳（Ro Khanna）共同推动这项艾普斯坦法案。马西表示，这是一场「善与恶之战」。
+
+川普昨天表示，这项法案「不会让资讯更加透明，反而会伤害艾普斯坦案受害者和无辜证人」。
+
+这项立法将进一步强化川普2025年11月在国会压力下签署的一项透明法案，该法案要求公开政府持有的艾普斯坦相关纪录。
+
+尽管已有数百万份文件对外公开，司法部仍以涉及隐私疑虑和法律特权为由，扣留另外数以百万计文件。
+
+他透过电话连线参与迈阿密一场商业论坛时表示：「我没有任何事情需要隐瞒。我要做的是捍卫宪法。」
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 英相提重塑国家10年计画　拟以民选参议院取代传统上议院
+
+*2026-12-17 22:05｜更新：2026-12-17 22:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564060.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社伦敦17日电） 英国首相柏南（Andy Burnham）今天公布「重塑」英国10年计画，包括废除现行未经选举产生的上议院、将经营不善的自来水公司收归国有，以及全面改革住宅政策。
+
+柏南承诺要为国家「注入新动力」，重现英国2012年主办奥运时的乐观氛围。他表示，这项计画将确保英国从根本上重新整顿。
+
+自今年7月上任以来，柏南领导的工党（Labour Party）政府承诺将以一个代表英国各构成国与各地区的「参议院」来取代历史悠久的国会上议院。
+
+参议院成员将由下一次大选的投票产生，英国下一次大选预计要到2029年才会举行。
+
+英国上议院目前由800名「贵族」成员组成，其中大多数是由卸任首相任命的终身职。
+
+唐宁街（Downing Street）表示，这项改革将带来「更公平、更强健的民主制度」，因为现行上议院「未经选举产生，也无须向选民负责」。
+
+这项改革可能在国会引发旷日持久的争论，也促使白金汉宫罕见出面表态，关切如何保留上议院现有优势，包括议员专业经验与对法案的审查能力。
+
+柏南提出长达200页的「英国希望」（Hope for Britain）计画，声称相关政策已有完整财源支应，但未提出具体细节。
+
+现年56岁的柏南在上任首日便承诺，将于今年底前提出这项10年计画，并表示该计画将有助英国实现40年来最大幅度变革。
+
+英国保守党（Conservative Party）党魁巴登诺克（Kemi Badenoch）批评这项计画，说这「只不过是空想」。
+
+巴登诺克表示，这项计画根本没有正视英国面临的主要问题和其严重程度，例如国家安全与日益膨胀的社会福利支出。她说，柏南提出的计画不仅无法提高国防支出，也无法阻止福利支出拖垮国家。
+
+柏南提出的政策还包括增加社会住宅供给、调降火车票价，以及允许政府接管经营不善的自来水公司。他说，取消一项碳捕捉计画可释出200亿英镑，用于住宅政策，此外政府已编列400亿英镑改善住宅部门。
+
+在英国与欧盟（EU）关系方面，这项计画提出几种不同选项，包括维持现行模式，在可行范围内改善双边关系、加入欧盟单一市场或关税同盟，或寻求重新加入欧盟。政府将在下届大选前公布优先采取的方向。
+
+柏南也宣布打算投入数十亿英镑，建立一套民众使用时无须自付费用的社会照护制度。
+
+此外，唐宁街表示，英国将建立人工智慧（AI）自主能力，并「成为全球主要晶片制造国之一，生产AI运作所仰赖的晶片。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 卢特尼克赴参议院作证　称黄乐很快会被起诉
 
 *2026-12-17 15:35｜更新：2026-12-17 16:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92562254.jpg%3Fver%3D2b55a0b0&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92562254.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 美国商务部长卢特尼克今天到联邦参议院就辉达公司晶片出口议题作证时语气强硬，反驳外界指控他对于国安问题态度软弱的说法，并宣称Megaspeed前高阶主管黄乐很快会被起诉。
 
@@ -28,13 +114,13 @@
 
 瑞士 联邦最高法院近日裁定，将一名五岁儿童送回意大利，涉及父母分居后的跨境子女监护权争议。判决再次引发对跨境家庭纠纷中父母监护权、儿童最大利益及亲子关系保护的关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fd1baf84c1bd3e12c133c0bce867adec44c1fb7a9-92546346.jpg%3Fver%3Da6ed3a7c&q=75" alt="联邦法院下令将一名儿童送回意大利"></div><p align="center"><em>联邦法院下令将一名儿童送回意大利</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/d1baf84c1bd3e12c133c0bce867adec44c1fb7a9-92546346.jpg?w=800&ssl=1&quality=75" alt="联邦法院下令将一名儿童送回意大利"></div><p align="center"><em>联邦法院下令将一名儿童送回意大利</em></p>
 
 瑞士联邦最高法院裁定将一名儿童送回意大利。 Keystone-SDA
 
 这对未婚父母此前一直在意大利共同生活，直至双方分开。分居后，母亲获得了孩子的监护权，但此后曾多次未经父亲同意，带着孩子迁居国外。父亲随后在相关国家启动子女返还程序，并得到各国法院的支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2018%2F08%2F3925a109db3208b10097fd0f0e6aa9dd-arguing-1296392_1280-data.png%3Fver%3D266069ec&q=75" alt="silhoutte couple arguint"></div><p align="center"><em>silhoutte couple arguint</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2018/08/3925a109db3208b10097fd0f0e6aa9dd-arguing-1296392_1280-data.png?w=800&ssl=1&quality=75" alt="silhoutte couple arguint"></div><p align="center"><em>silhoutte couple arguint</em></p>
 
 此内容发布于 2018年08月29日 虽然瑞士的跨国婚姻数量不断上升，但它们并没有因此对离婚“免疫”。跨国夫妻的失败可能性会不会更大？瑞士资讯swissinfo.ch向读者与专家提出了这个问题。
 
@@ -42,7 +128,7 @@
 
 经过长时间审议，联邦最高法院最终驳回了母亲的上诉，维持下级法院的裁决，同时对判决的执行环节进行了明确和补充，完善了相关执行措施，以确保孩子在返回意大利时不会因为与母亲分离而受到伤害。值得注意的是，孩子已经有两年没有见过父亲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -56,7 +142,7 @@
 
 *2026-12-17 12:50｜更新：2026-12-17 13:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92560725.jpg%3Fver%3D71ab5703&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92560725.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦17日电） 英国近来能源价格下跌缓解通膨升温疑虑后，英国央行英格兰银行（BOE）今天宣布维持基准利率在4%不变，出乎外界预料。若通膨压力加剧，央行可能在明年2月政策会议决议升息。
 
@@ -78,7 +164,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 印度东部煤矿爆炸增至33死 数十名矿工仍受困地下坑道
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92560709.jpg%3Fver%3D206b334d&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92560709.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社阿散索尔17日电） 印度东部一处煤矿近日发生爆炸，救难人员今天在煤矿地底发现更多遗体后，相关当局官员表示，截至目前的死亡总数已经攀升至33人，还有数十位矿工受困地下。 法新社报导，印度东部西孟加拉邦（West Bengal）奇纳库里（Chinakuri）煤矿13日晚间在开采过程中，甲烷气体累积引发爆炸，造成58名工人受困地底深处。
 
@@ -96,7 +182,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 *2026-12-17 11:20｜更新：2026-12-17 11:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92559901.jpg%3Fver%3Dca096f74&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92559901.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社马尼拉17日电） 菲律宾参议院今天表决通过，判定副总统萨拉．杜特蒂拥有来源不明财富的指控成立，将她免职，并永久禁止她担任公职，对她角逐2028年总统大位的抱负造成致命打击。
 
@@ -120,7 +206,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 巴基斯坦南部汽车坠入运河 一家10人死亡
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92559929.jpg%3Fver%3D54fdee39&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92559929.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伊斯兰马巴德17日电） 巴基斯坦警方今天表示，国内南部发生汽车坠入运河事故，造成来自同一家庭的7名孩童和3位成年人溺毙。
 
@@ -912,7 +998,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -1177,61 +1263,3 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 澳洲总理：AI助长网攻成全球问题　须设监管护栏
-
-*2026-12-15 23:35｜更新：2026-12-16 00:05｜SWI swissinfo.ch*
-
-澳洲总理：AI助长网攻成全球问题 须设监管护栏
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549143.jpg%3Fver%3Dc0fc57b5&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社迈阿密15日电） 澳洲总理艾班尼斯今天表示，人工智慧（AI）助长的网路攻击已成为全球性问题，有必要设立监管护栏。此前，澳洲一家大型超市及其他企业遭到骇客攻击。
-
-艾班尼斯（Anthony Albanese）在20国集团（G20）峰会期间于迈阿密（Miami）接受媒体访问时表示，「澳洲发生的网路攻击事件已在世界各地重演…我们并非唯一遭到攻击的国家」。
-
-他强调，有必要透过「监管措施与护栏」，规范AI的使用。（编译：徐睿承）
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 马克宏：全球不应等到灾难发生才着手监管AI
-
-*2026-12-15 23:35｜更新：2026-12-16 00:06｜SWI swissinfo.ch*
-
-马克宏：全球不应等到灾难发生才着手监管AI
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549158.jpg%3Fver%3D580ec7e3&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社迈阿密15日电） 人工智慧（AI）带来的资安风险引发国际关注，法国总统马克宏（Emmanuel Macron）今天呼吁加强AI监管。
-
-马克宏在20国集团（G20）峰会结束后接受媒体访问时表示：「我们不应等到灾难发生了，才制定真正的监管措施。」
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 辉达股价自10月高点腰斩　市值蒸发近2.9兆美元
-
-*2026-12-15 22:35｜更新：2026-12-15 23:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549081.jpg%3Fver%3Dc3eed7cf&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社纽约15日电） 人工智慧（AI）晶片巨头辉达（NVIDIA）今天股价收盘下挫3.56%，收在119.22美元，较10月6日触及的高点下杀50%，市值蒸发近2.9兆美元（约新台币96兆元）。
-
-值此之际，美国国会将再度举行针对辉达相关丑闻的听证会。 华尔街股市早盘一度反弹，随后气势大减，主要是市场对AI基础设施的发展及利率走向感到不确定，从而压抑投资情绪。
-
-财经频道CNBC报导，辉达昨天股价跌破该公司宣布黄仁勋回任前最后一个交易日、也就是11月20日的收盘价125.53美元。辉达11月23日宣布黄仁勋回任，当天股价暴涨31%。当时距离董事会接受黄仁勋的辞呈不到2周。
-
-金融服务公司StoneX分析师艾克里（Cody Acree）在11日发布的报告中，将辉达目标价从270美元下修至200美元，但维持「买进」评等。
-
-根据伦敦证券交易所集团（LSEG）追踪的分析师评等，52位分析师给予辉达「买进」或「强力买进」评等，10位给予「持有」，另有2位给予「卖出」或「强力卖出」；目标价中位数为230美元。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

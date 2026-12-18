@@ -1,3 +1,23 @@
+### Breaking: 'No basis' extra resources would have prevented Bondi attack, report finds
+
+*2026-12-18 00:09｜Phoebe Pin*
+
+Virginia Bell delivers her final report into the Royal Commission on Antisemitism and Social Cohesion.
+
+標籤：Royal Commissions
+
+
+---
+### Live: Aussies hunting quick wickets with Starc expected to bowl
+
+*2026-12-18 00:07｜Chris De Silva and Henry Hanson*
+
+Mitch Starc has overcome an injury concern from late on day one and will lead an Australian attack hunting quick wickets against New Zealand. Follow live.
+
+標籤：Cricket、Sport
+
+
+---
 ### SA budget remains in black but final cost for new hospital still uncertain
 
 *2026-12-18 00:00｜Leah MacLennan*
@@ -52,7 +72,7 @@ For Townsville carpenter Sam Lendich the shade offers little relief on hot, humi
 
 *2026-12-17 22:10｜Nakita Jager*
 
-A 29-year-old man and 33-year-old woman will appear before bail court today.
+A 29-year-old man and 33-year-old woman are appearing before bail court today.
 
 標籤：Police、Courts
 
@@ -225,23 +245,3 @@ While for some students ATAR may not be important, for others it is a requiremen
 Australia will again pin its hopes on Mitchell Starc to crack New Zealand, despite the veteran quick collapsing to the turf on day one in Adelaide.
 
 標籤：Cricket、Sport
-
-
----
-### Scammers use teen's cancer videos for fake fundraiser
-
-*2026-12-17 19:36｜Elloise Farrow-Smith*
-
-Cybercriminals have reused videos from a legitimate fundraising campaign for a teenager with brain cancer to redirect tens of thousands of dollars in donations to a scam page.
-
-標籤：Scams and Fraud、Cancer、Brain Tumour、Young People
-
-
----
-### Man dies in St Kilda three-car collision, pedestrian dies in south-west Victoria
-
-*2026-12-17 19:33｜Alex Sinnott*
-
-A man has died in a three-car collision in Melbourne's inner suburbs while a pedestrian has died in a separate incident in south-west Victoria.
-
-標籤：Accidents and Emergency Incidents

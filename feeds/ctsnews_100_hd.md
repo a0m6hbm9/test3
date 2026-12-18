@@ -1,3 +1,139 @@
+### 盧特尼克赴參院作證　稱輝達晶片流中.黃樂會被起訴 - 國際
+
+*2026-12-18 08:20｜華視新聞網*
+
+盧特尼克赴參院作證 稱輝達晶片流中.黃樂會被起訴
+
+美國商務部長「盧特尼克」，昨(17)日到聯邦參議院，針對輝達晶片出口議題作證，宣稱Megaspeed前高階主管「黃樂」很快就會被起訴。
+
+「盧特尼克」也多次提到台灣，表示輝達晶片是由台積電在台製造，還說如果中國真的攻擊台灣就麻煩大了。他更首度爆料，「黃仁勳」曾私下傳簡訊說，出口許可規定讓輝達失去高達400億美元、約1.3兆台幣的銷售額。當議員問要如何堵住晶片走私漏洞，「盧特尼克」則指出，正在制定相關規定，將要求晶片公司在軟體中，內建類似GPS的機制，一旦晶片進入中國，就會故障、停止運轉。
+
+美國商務部長盧特尼克說：「據我所知，我預期黃樂及其同夥Kang Wei(黃樂丈夫)，最終將會，而且我認為很快就會，遭到起訴，這些起訴行動展現了工業暨安全局的調查工作，以及司法部的檢察工作，我認為，這一切很快，很快就會發生。」
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+美國家情報總監：中國可能已取得輝達高階晶片
+
+川普：美國只想賣中國較舊款晶片 正洽談全面協議
+
+輝達晶片走私風波 中國取得管道及國產技術進展受關注
+
+美警方追捕遭竊曳引車 尋獲價值66億輝達晶片
+
+美商務部長迎戰國會聽證 連發貼文為晶片管制辯護
+
+美加強管制輝達晶片 專家籲台灣AI供應鏈正視地緣政治風險
+
+美禁令無用？ 華爾街日報：共軍對輝達晶片需求高
+
+美媒：盧比歐憂輝達不利對中政策 向川普示警國安威脅
+
+美商務部長參院作證提台灣 稱中國若攻台就麻煩大了
+
+晶片業者尋求降低對輝達依賴 SK海力士台積電面臨營收集中風險
+
+范斯：未見黃仁勳犯罪證據 輝達晶片對AI領先至關重要
+
+黃仁勳醜聞掀客戶疑慮 恐危及輝達中國數十億美元業務
+
+標籤：美國、中國、晶片、輝達、盧特尼克
+
+
+---
+### 梁傑財遭虐殺案庭訊　15歲女嫌母喊「中國干預」 - 國際
+
+*2026-12-18 08:20｜華視新聞網*
+
+梁傑財遭虐殺案庭訊 15歲女嫌母喊「中國干預」
+
+亞裔廚師「梁傑財」在紐約地鐵遭青少年毆打致死，15歲女嫌的媽媽出席庭訊，記者問她,能把女兒接回來嗎，她說：上帝會保佑，並直指這是中國的干預。
+
+而當天法官裁定，在案件由家庭法院審理期間，准許15歲女嫌獲釋返家，由母親照顧，將在明年1月11日再次出庭。法官裁定15歲女嫌獲釋返家明(2027)年1月11日再出庭。
+
+記者VS.15歲女嫌母親說：「(你覺得今天能把女兒接回來嗎)，上帝會保佑，上帝會保佑，上帝會保佑，這是中國的干預。」
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+英相柏南提重塑國家10年計畫 上議院改革入列
+
+黃仁勳婚外情涉安全風險 美商務部長：應對他進行調查
+
+美商務部長：將發布晶片追蹤新規定 防堵走私中國
+
+美兩院壓倒性推翻川普否決 艾普斯坦檔案法案過關
+
+美商務部長參院作證提台灣 稱中國若攻台就麻煩大了
+
+哈爾濱病豬屠宰流向多省市風波延燒 中國國務院食安辦掛牌督辦
+
+長鑫存儲、DeepSeek未列黑名單 美商務部長歸咎貿易團隊
+
+川普力挺商務部長盧特尼克 肯定參院作證強硬表現
+
+盧特尼克赴參院作證 稱輝達晶片流入中國、黃樂會被起訴
+
+中國移民梁傑財紐約遇害 8藍委聲明譴責暴行
+
+俄企誘騙外國人上戰場 帳號遭美3大AI公司停權
+
+中國青年失業率連3月下降 BBC紀錄片揭求職困境爆紅
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113227.jpg"></div>
+
+台灣與馬爾他騎士團簽MOU 協助烏克蘭戰爭傷殘者重建
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113218.jpg"></div>
+
+標籤：母親、出庭、女嫌、虐殺案、梁傑財
+
+
+---
+### 今北東降雨機率仍高!　各地白天舒適早晚稍涼 - 氣象
+
+*2026-12-18 08:09｜華視新聞網*
+
+今北東降雨機率仍高! 各地白天舒適早晚稍涼
+
+今(18)日環境水氣仍多，北部、東半部地區及恆春半島有局部短暫雨，中南部山區有零星降雨機會，其他地區為多雲到晴；溫度方面，東北季風稍減弱，中部以北、宜花地區氣溫明顯回升，北部及宜花高溫約24至２７度，中南部及臺東可以來到26至30度，感受溫暖舒適，各地早晚仍偏涼，低溫約18至22度。
+
+離島天氣：澎湖多雲時陰，20至23度；金門陰時多雲，16至21度；馬祖陰天，12至15度。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+把握今短暫好天氣！ 明降雨增 週末斷崖式降溫濕冷
+
+入冬「第一波冷氣團」來襲 週日溫度一路降
+
+東北季風減弱 清晨各地仍涼 迎風面零星雨
+
+11縣市颳8級強風！ 明回暖雨緩 週末恐探12度
+
+今各地降雨機率增 基隆北海岸.宜蘭局部大雨
+
+冷空氣升級！挑戰強烈大陸冷氣團 「這2天」全台急凍
+
+東北季風續影響 今迎風面濕涼.沿海強陣風
+
+未來一週天氣變化大！週末「強冷空氣」報到 氣象署曝最冷時段
+
+今白天短暫回溫！晚起變天 明中北部.東部下雨
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113228.jpg"></div>
+
+梁傑財遭虐殺案庭訊 15歲女嫌母喊「中國干預」
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113229.jpg"></div>
+
+盧特尼克赴參院作證 稱輝達晶片流中.黃樂會被起訴
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113227.jpg"></div>
+
+台灣與馬爾他騎士團簽MOU 協助烏克蘭戰爭傷殘者重建
+
+標籤：天氣、氣象、華視生活氣象
+
+
+---
 ### 交保落空！前主播馬德涉共諜案　改裁羈押禁見 - 政治
 
 *2026-12-17 21:45｜華視新聞網*
@@ -16,7 +152,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113081.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112092.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112092.jpg"></div>
 
 標籤：羈押、共諜案、林宸佑、馬德
 
@@ -64,9 +200,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113081.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173112966.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173112966.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F74%2Ff9%2F79%2F86%2F74f97986369aa90790d827e2615dbdbc.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/74/f9/79/86/74f97986369aa90790d827e2615dbdbc.webp"></div>
 
 標籤：質詢、高金枝、共諜、國民法官、鄭銘謙、林宸佑、馬德
 
@@ -78,7 +214,7 @@
 
 台灣首例本土茲卡病毒！台中男確診住院中 主要活動地點曝光
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa7%2F5f%2Ffe%2F26%2Fa75ffe2683d28afe6c54326c02abf38c.webp&q=75" alt="(圖/資料照片)"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/a7/5f/fe/26/a75ffe2683d28afe6c54326c02abf38c.webp" alt="(圖/資料照片)"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 疾病管制署今(17)日公布國內首例本土茲卡病毒感染症確定病例，為台中市本國籍60多歲男性，於12月11日出現全身痠痛、發燒、咳嗽、喉嚨痛等症狀，就醫後經醫院通報登革熱等傳染病採檢送驗，續經疾管署實驗室檢驗確診茲卡病毒感染症。個案目前住院治療中，同住者及密切接觸者均無症狀。
 
@@ -94,11 +230,11 @@
 
 民眾如需前往，應做好防蚊措施，如穿著淺色長袖衣褲、皮膚裸露處塗抹政府機關核可的防蚊藥劑、住在有紗窗、紗門或空調的房舍等。自流行地區返國後，無論是否出現疑似症狀，男性在3個月內及女性在2個月內均應使用保險套，採取安全性行為，或避免性行為，男性之性伴侶若為孕婦，則性行為時應戴保險套或避免性行為至性伴侶分娩。另請落實自主防蚊措施至少3週，暫緩捐血至少1個月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdc%2F6e%2F8f%2F08%2Fdc6e8f0837597ba31592a6665ed4d24e.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/dc/6e/8f/08/dc6e8f0837597ba31592a6665ed4d24e.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F0c%2Fe6%2F8b%2Fc60ce68b3e16838d00a630316e0c4052.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173112933.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173112933.jpg"></div>
 
 標籤：蚊子、台中、防蚊、疾管署、茲卡病毒、咬人狗坑
 
@@ -120,9 +256,9 @@
 
 護童行動聯盟志工王小姐說：「因為他們現在就是一直在用拖延術，然後想要看能不能判輕一點，她現在還有另外虐兩個童，所以我覺得他們真的是很可惡，對，沒有人性。」儘管兩姊妹已因剴剴案入監服刑，但其他孩童遭受的不人道對待，不應該被抹去，該負的責任一個都不能少。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F99%2Fbf%2F48%2F31%2F99bf4831824cb720e8d15ee8616f9a00.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/99/bf/48/31/99bf4831824cb720e8d15ee8616f9a00.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb6%2F02%2Fbc%2F31%2Fb602bc31f3b9f0f0d37a5f79d8e3bdee.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b6/02/bc/31/b602bc31f3b9f0f0d37a5f79d8e3bdee.webp"></div>
 
 標籤：判刑、虐童、剴剴案
 
@@ -204,50 +340,6 @@
 
 
 ---
-### 北東降雨機率高　白天舒適早晚稍涼 - 氣象
-
-*2026-12-17 18:46｜華視新聞網*
-
-明（18）日環境水氣仍多，北部、東半部地區及恆春半島有局部短暫雨，中南部山區有零星降雨機會，其他地區為多雲到晴；溫度方面，東北季風稍減弱，各地氣溫回升，北部及宜花高溫約24至27度，中南部及臺東可以來到26至30度，感受舒適溫暖，各地早晚仍偏涼，低溫約18至22度。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
-
-今白天短暫回溫！晚起變天 明中北部.東部下雨
-
-未來一週天氣變化大！週末「強冷空氣」報到 氣象署曝最冷時段
-
-冷空氣升級！挑戰強烈大陸冷氣團 「這2天」全台急凍
-
-東北季風減弱 清晨各地仍涼 迎風面零星雨
-
-入冬「第一波冷氣團」來襲 週日溫度一路降
-
-把握今短暫好天氣！ 明降雨增 週末斷崖式降溫濕冷
-
-今各地降雨機率增 基隆北海岸.宜蘭局部大雨
-
-11縣市颳8級強風！ 明回暖雨緩 週末恐探12度
-
-東北季風續影響 今迎風面濕涼.沿海強陣風
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113130.jpg&q=75"></div>
-
-國會「億元男」！ 顏寬恒擁69筆土地 任企業董事長
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113131.jpg&q=75"></div>
-
-民眾黨發函北大要任教資料 沈伯洋：如白色恐怖
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb8%2Fa2%2Fb6%2F52%2Fb8a2b652e324e704ec67f56473a162db.webp&q=75"></div>
-
-《女俠俱樂部》陳亞蘭率徒弟踢館《天才》！ 現場走圓場、清唱歌仔戲驚豔眾人
-
-標籤：天氣、氣象、華視生活氣象
-
-
----
 ### 「春仔花」不只妝點新娘　巧手匠轉戰成神明造型師 - 藝文
 
 *2026-12-15 18:00｜華視新聞網*
@@ -268,11 +360,11 @@
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113172.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113172.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113159.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113159.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113144.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113144.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -412,7 +504,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098708.jpg&q=75"></div>
 
@@ -438,31 +530,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113209.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113206.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113206.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
-
-
----
-### 鐵道旁竄火！台鐵急改單向雙線通行　環局要追查 - 生活
-
-*2026-12-17 19:40｜華視新聞網*
-
-鐵道旁竄火！台鐵急改單向雙線通行 環局要追查
-
-雲林斗六一處果園，今(17)日上午發生火警，竄出熊熊火舌和大量濃煙，因為起火點距離鐵軌只有大約50公尺，台鐵緊急進行軌道管制，火車只能走單向一邊的軌道，靠近大火的軌道禁止通行，經過消防人員灌救，約30分鐘才將火勢撲滅，由於起火點相當靠近鐵軌，不僅濃煙阻擋列車駕駛視線範圍，火勢蔓延還可能會燒到電纜，影響整列火車上的乘客安全，環保局已經到場蒐證，要追查是誰涉嫌燃燒雜草，引起火警。
-
-鐵道旁的這處果園燒起來了，植物竄出熊熊火光，還有大片濃煙向上冒，起火地點就在鐵軌旁邊，火車經過這處路段放慢速度，消防局獲報火速出動，因為距離鐵軌只有大約50公尺，消防人員不敢大意，迅速佈水線要去滅火，台鐵緊急進行軌道管制，火車只能走單向一邊的軌道，靠近大火的軌道，禁止通行，民眾說：「很危險啊，但是不曾看過誰燒的。」
-
-事發就在17日將近11點，雲林斗六這處果園，民眾PO文說，斗六石榴這邊又有人在燒東西，大火竄出，火車經過幾乎要被火舌波及，濃煙也不停燻過車體，雲林縣消防局斗六消防分隊長何建樺說：「果樹起火燃燒，燃燒面積約2000平方公尺，因為起火地點緊鄰鐵道，台鐵人員也協助將列車進行管制，顧及我們搶救人員的安全。」
-
-消防人員花了大約30分鐘，將火勢撲滅，因為起火的地方離鐵軌太近，濃煙阻擋列車駕駛視線範圍，火勢蔓延也可能會燒到電纜，影響整列火車上的乘客安全，環保局人員，已經到場拍照蒐證，還要進一步追查燒東西的民眾。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113094.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113142.jpg&q=75"></div>
-
-標籤：雲林、斗六、果園、台鐵、鐵道、失火
 
 
 ---

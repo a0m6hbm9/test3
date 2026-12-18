@@ -1,3 +1,19 @@
+### SBS廣東話新聞 (2026 年 12 月 18 日)
+
+*2026-12-18 10:58*
+
+2026 年 12 月 18 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 三個工會聯手向澳航施壓 聖誕航班或受影響
+
+*2026-12-18 10:58*
+
+部份前往東岸及偏遠地區機場的旅客，行程可能會受今次工業行動影響。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 調查反猶太主義及社會凝聚力皇家調查委員會最終報告出爐
 
 *2026-12-18 10:02*
@@ -779,19 +795,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 *2026-12-07 16:56*
 
 明年 1 月 1 日起，部份福利金將上調，近百萬人受惠。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【重返邦廸海灘】走出悲痛慶祝光明節 譴責仇恨延續凝聚力
-
-*2026-12-07 12:01*
-
-12 月 6 日數以萬計民眾聚集邦迪海灘，參與光明節慶祝活動。距離去年造成多人死亡的恐怖襲擊，至今近一年。政界及社區領袖藉活動呼籲社會團結，並譴責仇恨。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞（2026 年 12 月 7 日）
-
-*2026-12-07 11:00*
-
-2026 年 12 月 7 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
