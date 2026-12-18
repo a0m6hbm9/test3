@@ -370,13 +370,25 @@
 
 
 ---
+### 乌兹别克斯坦与美国：将发展水电领域合作
+
+*2026-12-15 16:08｜Sherzod Isayev*
+
+乌兹别克斯坦在吸引外国投资进入水电领域和扩大国际合作方面正达成新的协议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2F20346279fd5499da90afafdde567d6eb_low.jpg&q=75" alt="乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题"></div>
+
+乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题
+
+
+---
 ### 中国地震造成至少61人死亡
 
 *2026-12-14 14:24｜Sherzod Isayev*
 
 中国西北部发生5.8级地震，造成至少61人死亡。这场自然灾害对甘肃省居民点造成了严重破坏。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F16%2Fba610a0ddf2183746a55c613eadf425a_low.webp&q=75" alt="中国再次发生地震：62人死亡"></div><p align="center"><em>中国再次发生地震：62人死亡</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/16/ba610a0ddf2183746a55c613eadf425a_low.webp?w=1200&ssl=1&quality=75" alt="中国再次发生地震：62人死亡"></div><p align="center"><em>中国再次发生地震：62人死亡</em></p>
 
 
 ---
@@ -389,18 +401,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F19%2F33%2Fegqj8wO8NN7fpOv0jkxN2FQI1bIWQFVr_low.jpg&q=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话"></div>
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话
-
-
----
-### 乌兹别克斯坦与美国：将发展水电领域合作
-
-*2026-12-15 16:08｜Sherzod Isayev*
-
-乌兹别克斯坦在吸引外国投资进入水电领域和扩大国际合作方面正达成新的协议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2F20346279fd5499da90afafdde567d6eb_low.jpg&q=75" alt="乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题"></div>
-
-乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题
 
 
 ---

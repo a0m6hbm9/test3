@@ -484,7 +484,7 @@ Ecolife 安忠项目正在加快施工进度。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/sk.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁市2600多个屋顶太阳能电源已投入运行
 
@@ -624,7 +624,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 (北宁报网）近年来，越南企业持续参加非洲规模最大的食品、饮料及农产品国际展览会——Food Africa，积极推广和展示越南产品。这进一步彰显了越南通过系统、有序的贸易促进活动，深入开拓北非市场的战略部署。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/sk.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南企业在2026年Food Africa展上的展位。
 
@@ -1072,7 +1072,7 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/sk.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct.jpg&q=75"></div>
 
@@ -1140,7 +1140,7 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fsk.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/kt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
 
 標籤：北宁市体育代表团在第十届全运会上迎来金牌大丰收
 

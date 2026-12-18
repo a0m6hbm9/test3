@@ -1,3 +1,89 @@
+### 沙田石門住宅地暫收最少7份標書　嘉華料樓市後續保持平穩
+
+*2026-12-18 11:42*
+
+added by RTHK
+
+沙田石門住宅地暫收最少7份標書 嘉華料樓市後續保持平穩
+
+2026-12-18 HKT 11:42
+
+沙田石門大涌橋路住宅地中午截標。在遞交標書現場所見，暫時收到7份標書，發展商包括華懋、長實、中國海外、嘉華及信置。 嘉華國際發展及租務總監（香港地產）尹紫薇表示，沙田區內供應較少但需求大，近日美國聯儲局進一步加息，但項目發展長達4-5年，集團出價不會只考慮目前市況，預計樓市後續會保持平穩。 項目是今季賣地表內唯一地皮，市場估值分歧，介乎24.1億元至42.8億元，相當於每平方呎樓面地價4500至8000元。 編輯：宋家樑
+
+
+---
+### 港鐵已完成洪水橋站所有地基工程　目標2030年竣工
+
+*2026-12-18 11:37*
+
+added by RTHK
+
+港鐵已完成洪水橋站所有地基工程 目標2030年竣工
+
+2026-12-18 HKT 11:37
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882011_1_20261218115448.jpg?w=1200&ssl=1&quality=75" alt="港鐵在屯馬綫加建洪水橋站，運用「平移建造法」將車站結構嵌入營運中的鐵路高架橋，是全球首次。（梁禎祥攝）"></div>
+
+港鐵在屯馬綫加建洪水橋站，運用「平移建造法」將車站結構嵌入營運中的鐵路高架橋，是全球首次。（梁禎祥攝）
+
+港鐵正在屯馬綫天水圍與兆康站之間，加建洪水橋站，是全球首次運用「平移建造法」將車站結構嵌入營運中的鐵路高架橋。港鐵說，已完成洪水橋站所有地基工程，正組裝車站主體，預計明年第一季將往烏溪沙方向的下行線平移，下半年將往屯門方向的上行線平移，目標於2030年竣工。 港鐵交代工程進展，項目執行主管 (新界南) 殷偉明表示，今次是突破性的「先建站、後平移」方法，在鐵路高架橋30米以外，組裝車站主體結構，是港鐵目前採用最大規模預製件，期間可以一邊行車一邊建站，然後平移接駁屯馬綫。 殷偉明表示，要平移的車站結構長210米、闊15米，重約1萬噸，重量相當於100條藍鯨。港鐵透過裝在地面的大型液壓系統，分階段平移推進車站結構，並要推得穩、推得順。他說，港鐵相當重視品質，每件預製組件均有晶片，透過數碼技術，載有組件的原材料及相關接駁測試，可以追溯，同時亦有二維碼，以識別組裝位置。 編輯：譚佩貞
+
+
+---
+### 食環署人員擅離職守　袁旭健：不排除進行紀律程序最嚴重包括革職
+
+*2026-12-18 11:21*
+
+added by RTHK
+
+食環署人員擅離職守 袁旭健：不排除進行紀律程序最嚴重包括革職
+
+2026-12-18 HKT 11:21
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882010_1_20261218114141.jpg?w=1200&ssl=1&quality=75" alt="袁旭健說，將會優化一系列管理機制，從三方面進行改革，包括提升誠信、紀律及督導水平。（港台圖片）"></div>
+
+袁旭健說，將會優化一系列管理機制，從三方面進行改革，包括提升誠信、紀律及督導水平。（港台圖片）
+
+13名食環署人員涉嫌騙取部門批准參與工會事務而擅離職守事件，食環署署長袁旭健透露，署方配合警方刑事調查，亦正審視相關證據，不排除會根據《公務人員（管理）命令》第10條，下令進行紀律程序，對於嚴重失當行為的個案，最嚴重的懲處包括革職。 袁旭健接受《星島》專訪表示，署方將加強工會活動的審批、核實及監察機制，亦正檢視病假管理、輕便工作安排等制度，包括現有審批程序、跟進機制及主管的督導責任。他強調，完善管理制度並非一概收緊所有安排，而是要確保制度有效、公平，既能照顧同事需要，亦防止被濫用。 袁旭健表示，食環署是一個很大的部門，管理模式已沿用多年，他將會優化一系列的管理機制，從3方面進行改革，包括提升誠信、紀律及督導水平；因應社會需要，檢視組織職能及人手配置；以及改善行動策略及工作模式，小販管理主任職系是現階段檢討的重點。 編輯：譚佩貞
+
+
+---
+### 立法會審議消防修訂條例草案　鄧炳強：相信不會出現誤墮法網
+
+*2026-12-18 11:18*
+
+added by RTHK
+
+立法會審議消防修訂條例草案 鄧炳強：相信不會出現誤墮法網
+
+2026-12-18 HKT 11:18
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882009_1_20261218113346.jpg?w=1200&ssl=1&quality=75" alt="鄧炳強表示，當局會有足夠證據才檢控，相信不會出現誤墮法網等情況。"></div>
+
+鄧炳強表示，當局會有足夠證據才檢控，相信不會出現誤墮法網等情況。
+
+立法會法案委員會審議消防修訂條例草案及定額罰款消防條例草案。 議員方國珊關注，不少大廈的大堂有擺放並非抗火物料的梳化，或臨近節日會放置聖誕樹、年桔等，詢問當局的執法標準。保安局局長鄧炳強回應說，執法準則要視乎是否阻礙走火通道，如果阻礙屬於違法，但相信很多都不會阻礙走火通道。 議員楊永杰說，很多業主關注修例會否推高維修保養費，以及修例提到消防裝置責任人如已盡一切應盡努力，可作為免責辯護，關注如何界定。鄧炳強說涉及的很多工作，物管公司本身已經要做，修例只是變成規例，相信不會增加很多管理費。他又說，當局會有足夠證據才檢控，相信不會出現誤墮法網等情況。 議員陳紹雄表示，有物管公司擔心會被納入法定責任人，例如，如果物管公司要發信通知業主做某些事情，需要發多少次信件才符合要求。鄧炳強說，舉證責任在當局，而法例很難列明物管公司要發多少次通知才符合要求，強調最重要是合理性，又說會審慎檢控，檢控前盡可能先給予警告。 編輯：譚佩貞
+
+
+---
+### 日本央行加息0.25厘　央行料經濟維持溫和增長
+
+*2026-12-18 11:14*
+
+added by RTHK
+
+日本央行加息0.25厘 央行料經濟維持溫和增長
+
+2026-12-18 HKT 11:14
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882008_1_20261218112014.jpg?w=1200&ssl=1&quality=75" alt="日本央行以7比2票數通過加息0.25厘，升至1.5厘，符合市場預期。（法新社資料圖片）"></div>
+
+日本央行以7比2票數通過加息0.25厘，升至1.5厘，符合市場預期。（法新社資料圖片）
+
+日本央行以7比2票數通過加息決定，將基準利率上調0.25厘，升至1.5厘，符合市場預期，再創31年以來新高。 央行預計，日本經濟將維持溫和增長，中東局勢帶來的影響持續，但全球對AI相關需求上升、政府政策等將支撐經濟發展。 議息決定出爐後，日圓匯價靠穩，較早時1美元兌161日圓左右。 編輯：宋家樑
+
+
+---
 ### 沙田石門住宅地暫收最少3份標書
 
 *2026-12-18 10:59*
@@ -172,7 +258,7 @@ added by RTHK
 
 2026-12-18 HKT 09:44
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881994_1_20261218093435.jpg?w=1200&ssl=1&quality=75" alt="上證指數較早時報3626點，升10點，升幅0.28%。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881994_1_20261218093435.jpg&q=75" alt="上證指數較早時報3626點，升10點，升幅0.28%。（港台圖片）"></div>
 
 上證指數較早時報3626點，升10點，升幅0.28%。（港台圖片）
 
@@ -188,7 +274,7 @@ added by RTHK
 
 2026-12-18 HKT 09:26
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881993_1_20261218092423.jpg?w=1200&ssl=1&quality=75" alt="恒指競價時段報22043點，升170點，升幅0.78%。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881993_1_20261218092423.jpg&q=75" alt="恒指競價時段報22043點，升170點，升幅0.78%。（港台圖片）"></div>
 
 恒指競價時段報22043點，升170點，升幅0.78%。（港台圖片）
 
@@ -204,7 +290,7 @@ added by RTHK
 
 2026-12-18 HKT 09:22
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881992_1_20261218091923.jpg?w=1200&ssl=1&quality=75" alt="人民幣中間價報6.706兌1美元，較上日中間價升27點子。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881992_1_20261218091923.jpg&q=75" alt="人民幣中間價報6.706兌1美元，較上日中間價升27點子。（港台圖片）"></div>
 
 人民幣中間價報6.706兌1美元，較上日中間價升27點子。（港台圖片）
 
@@ -220,7 +306,7 @@ added by RTHK
 
 2026-12-18 HKT 09:09
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881991_1_20261218090815.jpg?w=1200&ssl=1&quality=75" alt="台灣加權指數較早時報39142點，升874點，升幅2.29%。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881991_1_20261218090815.jpg&q=75" alt="台灣加權指數較早時報39142點，升874點，升幅2.29%。（港台圖片）"></div>
 
 台灣加權指數較早時報39142點，升874點，升幅2.29%。（港台圖片）
 
@@ -238,7 +324,7 @@ added by RTHK
 
 2026-12-18 HKT 08:43
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881990_1_20261218083422.jpg?w=1200&ssl=1&quality=75" alt="日本11月核心CPI按年升2.6%，創1年新高。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881990_1_20261218083422.jpg&q=75" alt="日本11月核心CPI按年升2.6%，創1年新高。（港台圖片）"></div>
 
 日本11月核心CPI按年升2.6%，創1年新高。（港台圖片）
 
@@ -254,7 +340,7 @@ added by RTHK
 
 2026-12-18 HKT 08:17
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881987_1_20261218081245.jpg?w=1200&ssl=1&quality=75" alt="首爾綜合指數較早時報5151點，跌2點。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881987_1_20261218081245.jpg&q=75" alt="首爾綜合指數較早時報5151點，跌2點。（法新社資料圖片）"></div>
 
 首爾綜合指數較早時報5151點，跌2點。（法新社資料圖片）
 
@@ -270,7 +356,7 @@ added by RTHK
 
 2026-12-18 HKT 08:17
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881986_1_20261218081033.jpg?w=1200&ssl=1&quality=75" alt="日經指數較早時報60259點，升494點，升幅0.83%。（日本交易所圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881986_1_20261218081033.jpg&q=75" alt="日經指數較早時報60259點，升494點，升幅0.83%。（日本交易所圖片）"></div>
 
 日經指數較早時報60259點，升494點，升幅0.83%。（日本交易所圖片）
 
@@ -288,7 +374,7 @@ added by RTHK
 
 2026-12-18 HKT 08:17
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881985_1_20261218081451.jpg?w=1200&ssl=1&quality=75" alt="美光業績勝預期，但稱出口管制等抑制需求。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881985_1_20261218081451.jpg&q=75" alt="美光業績勝預期，但稱出口管制等抑制需求。（法新社資料圖片）"></div>
 
 美光業績勝預期，但稱出口管制等抑制需求。（法新社資料圖片）
 
@@ -320,7 +406,7 @@ added by RTHK
 
 2026-12-18 HKT 07:25
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881981_1_20261218072952.jpg?w=1200&ssl=1&quality=75" alt="歐洲太空總署將展開前期準備，研究如何將太空人送往近地軌道，以及安全返回的系統。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881981_1_20261218072952.jpg&q=75" alt="歐洲太空總署將展開前期準備，研究如何將太空人送往近地軌道，以及安全返回的系統。（法新社資料圖片）"></div>
 
 歐洲太空總署將展開前期準備，研究如何將太空人送往近地軌道，以及安全返回的系統。（法新社資料圖片）
 
@@ -336,7 +422,7 @@ added by RTHK
 
 2026-12-18 HKT 06:54
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881978_1_20261218072215.jpg?w=1200&ssl=1&quality=75" alt="泰列基佐治為愛華頓射成4:0完場。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881978_1_20261218072215.jpg&q=75" alt="泰列基佐治為愛華頓射成4:0完場。（路透社）"></div>
 
 泰列基佐治為愛華頓射成4:0完場。（路透社）
 
@@ -352,7 +438,7 @@ added by RTHK
 
 2026-12-18 HKT 06:30
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881972_1_20261218061052.jpg?w=1200&ssl=1&quality=75" alt="現貨金較早時報每盎司3700.4美元，升1.15%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881972_1_20261218061052.jpg&q=75" alt="現貨金較早時報每盎司3700.4美元，升1.15%。（法新社資料圖片）"></div>
 
 現貨金較早時報每盎司3700.4美元，升1.15%。（法新社資料圖片）
 
@@ -368,7 +454,7 @@ added by RTHK
 
 2026-12-18 HKT 06:30
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881976_1_20261218062608.jpg?w=1200&ssl=1&quality=75" alt="港股美國預託證券個別發展。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881976_1_20261218062608.jpg&q=75" alt="港股美國預託證券個別發展。（法新社資料圖片）"></div>
 
 港股美國預託證券個別發展。（法新社資料圖片）
 
@@ -386,7 +472,7 @@ added by RTHK
 
 2026-12-18 HKT 06:29
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881975_1_20261218062008.jpg?w=1200&ssl=1&quality=75" alt="英倫銀行出乎意料維持利率不變，英鎊表現較波動。（新華社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881975_1_20261218062008.jpg&q=75" alt="英倫銀行出乎意料維持利率不變，英鎊表現較波動。（新華社資料圖片）"></div>
 
 英倫銀行出乎意料維持利率不變，英鎊表現較波動。（新華社資料圖片）
 
@@ -402,7 +488,7 @@ added by RTHK
 
 2026-12-18 HKT 06:28
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881971_1_20261218060144.jpg?w=1200&ssl=1&quality=75" alt="油價收市升約4%，中東地區再度有油輪被襲擊，引發市場對供應中斷的憂慮。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881971_1_20261218060144.jpg&q=75" alt="油價收市升約4%，中東地區再度有油輪被襲擊，引發市場對供應中斷的憂慮。（法新社資料圖片）"></div>
 
 油價收市升約4%，中東地區再度有油輪被襲擊，引發市場對供應中斷的憂慮。（法新社資料圖片）
 
@@ -420,7 +506,7 @@ added by RTHK
 
 2026-12-18 HKT 06:18
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881974_1_20261218062917.jpg?w=1200&ssl=1&quality=75" alt="盧特尼克強調自己在國家安全上絕不退縮。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881974_1_20261218062917.jpg&q=75" alt="盧特尼克強調自己在國家安全上絕不退縮。（路透社）"></div>
 
 盧特尼克強調自己在國家安全上絕不退縮。（路透社）
 
@@ -436,7 +522,7 @@ added by RTHK
 
 2026-12-18 HKT 06:13
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881973_1_20261218063326.jpg?w=1200&ssl=1&quality=75" alt="中國駐智利大使館向智利有關部門提出交涉，要求盡快將兇手緝拿歸案。（中國駐智利大使館網頁）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881973_1_20261218063326.jpg&q=75" alt="中國駐智利大使館向智利有關部門提出交涉，要求盡快將兇手緝拿歸案。（中國駐智利大使館網頁）"></div>
 
 中國駐智利大使館向智利有關部門提出交涉，要求盡快將兇手緝拿歸案。（中國駐智利大使館網頁）
 
@@ -454,7 +540,7 @@ added by RTHK
 
 2026-12-18 HKT 06:12
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881970_1_20261218055615.jpg?w=1200&ssl=1&quality=75" alt="道指急升1057點，納指升逾4%，Nvidia大升約12%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881970_1_20261218055615.jpg&q=75" alt="道指急升1057點，納指升逾4%，Nvidia大升約12%。（法新社資料圖片）"></div>
 
 道指急升1057點，納指升逾4%，Nvidia大升約12%。（法新社資料圖片）
 
@@ -470,7 +556,7 @@ added by RTHK
 
 2026-12-18 HKT 06:12
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881967_1_20261218053620.jpg?w=1200&ssl=1&quality=75" alt="英國富時100指數收報10596點，升99點，升幅0.95%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881967_1_20261218053620.jpg&q=75" alt="英國富時100指數收報10596點，升99點，升幅0.95%。（法新社資料圖片）"></div>
 
 英國富時100指數收報10596點，升99點，升幅0.95%。（法新社資料圖片）
 
@@ -488,7 +574,7 @@ added by RTHK
 
 2026-12-18 HKT 04:11
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881965_1_20261218061508.jpg?w=1200&ssl=1&quality=75" alt="在法國巴黎戴高樂機場，大熊貓「歡黎黎」從運輸箱中向外張望。（新華社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881965_1_20261218061508.jpg&q=75" alt="在法國巴黎戴高樂機場，大熊貓「歡黎黎」從運輸箱中向外張望。（新華社）"></div>
 
 在法國巴黎戴高樂機場，大熊貓「歡黎黎」從運輸箱中向外張望。（新華社）
 
@@ -506,7 +592,7 @@ added by RTHK
 
 2026-12-18 HKT 03:20
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881963_1_20261218023854.jpg?w=1200&ssl=1&quality=75" alt="貝安德公布名為「英國希望」的十年發展計劃。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881963_1_20261218023854.jpg&q=75" alt="貝安德公布名為「英國希望」的十年發展計劃。（路透社）"></div>
 
 貝安德公布名為「英國希望」的十年發展計劃。（路透社）
 
@@ -524,7 +610,7 @@ added by RTHK
 
 2026-12-18 HKT 02:27
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881962_1_20261218023245.jpg?w=1200&ssl=1&quality=75" alt="普京表示，歐洲渲染「俄羅斯威脅」論調，只是為了將自身發展問題歸咎於俄羅斯。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881962_1_20261218023245.jpg&q=75" alt="普京表示，歐洲渲染「俄羅斯威脅」論調，只是為了將自身發展問題歸咎於俄羅斯。（路透社）"></div>
 
 普京表示，歐洲渲染「俄羅斯威脅」論調，只是為了將自身發展問題歸咎於俄羅斯。（路透社）
 
@@ -540,7 +626,7 @@ added by RTHK
 
 2026-12-18 HKT 01:17
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881960_1_20261218023552.jpg?w=1200&ssl=1&quality=75" alt="俄羅斯稱打擊烏克蘭交通設施和海上船隻"></div><p align="center"><em>俄羅斯稱打擊烏克蘭交通設施和海上船隻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881960_1_20261218023552.jpg&q=75" alt="俄羅斯稱打擊烏克蘭交通設施和海上船隻"></div><p align="center"><em>俄羅斯稱打擊烏克蘭交通設施和海上船隻</em></p>
 
 俄羅斯國防部表示，俄軍使用無人機對烏軍使用的交通基礎設施和海上船隻實施打擊。 俄方表示，當地星期四打擊了位於扎波羅熱市第聶伯水電站的一處橋梁，指有關橋梁被烏方用於向頓巴斯地區烏軍部隊運輸武器裝備。俄軍又打擊扎波羅熱地區一處為烏軍工設施提供電力支持的變電站，以及第聶伯羅彼得羅夫斯克州一部用於運輸烏方軍用物資的鐵路機車。 另外，俄軍又在黑海水域打擊一艘載有軍用物資的乾貨船。 編輯︰張萬燕
 
@@ -554,7 +640,7 @@ added by RTHK
 
 2026-12-18 HKT 01:16
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881956_1_20261218003438.jpg?w=1200&ssl=1&quality=75" alt="廣州東站預計明年下半年全面停運改造"></div><p align="center"><em>廣州東站預計明年下半年全面停運改造</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881956_1_20261218003438.jpg&q=75" alt="廣州東站預計明年下半年全面停運改造"></div><p align="center"><em>廣州東站預計明年下半年全面停運改造</em></p>
 
 內地傳媒引述廣州鐵路官方發布的視頻報道，廣州東站預計明年下半年全面停運改造。明年春運期間，廣州東站仍然會正常運營。 報道說，廣州東站改造後將升級為高鐵客站，打通廣州鐵路樞紐東向通道瓶頸，強化樞紐各大客站互聯互通，提升大灣區軌道交通通達效率。 改造期間，廣州東站大部分客運業務將調整至廣州站、廣州白雲站、佛山站辦理，其餘部分客運業務，調整至天河東站、石牌站、以及廣州新塘站辦理。廣州東站關閉前，天河東站與石牌站將進行改造，作為臨時客運站承接需求。 編輯︰張萬燕
 
@@ -568,7 +654,7 @@ added by RTHK
 
 2026-12-18 HKT 00:18
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881955_1_20261218001825.jpg?w=1200&ssl=1&quality=75" alt="秘魯萬卡韋利卡省阿帕里納庫山附近發生山泥傾瀉。（法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881955_1_20261218001825.jpg&q=75" alt="秘魯萬卡韋利卡省阿帕里納庫山附近發生山泥傾瀉。（法新社）"></div>
 
 秘魯萬卡韋利卡省阿帕里納庫山附近發生山泥傾瀉。（法新社）
 
@@ -586,7 +672,7 @@ added by RTHK
 
 2026-12-18 HKT 00:13
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881954_1_20261218001504.jpg?w=1200&ssl=1&quality=75" alt="藍十字保險表示，星期三發現電腦系統遭受網絡攻擊。（藍十字Facebook）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881954_1_20261218001504.jpg&q=75" alt="藍十字保險表示，星期三發現電腦系統遭受網絡攻擊。（藍十字Facebook）"></div>
 
 藍十字保險表示，星期三發現電腦系統遭受網絡攻擊。（藍十字Facebook）
 
@@ -604,7 +690,7 @@ added by RTHK
 
 2026-12-17 HKT 23:16
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881952_1_20261217230746.jpg?w=1200&ssl=1&quality=75" alt="美國上月新屋動工、建築批則、臨時買賣合約表現均遜預期。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881952_1_20261217230746.jpg&q=75" alt="美國上月新屋動工、建築批則、臨時買賣合約表現均遜預期。（港台圖片）"></div>
 
 美國上月新屋動工、建築批則、臨時買賣合約表現均遜預期。（港台圖片）
 
@@ -622,7 +708,7 @@ added by RTHK
 
 2026-12-17 HKT 23:09
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881953_1_20261217230935.jpg?w=1200&ssl=1&quality=75" alt="TikTok發言人表示，強烈反對歐盟執委會的決定，將會向法院上訴。(路透社資料圖片)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881953_1_20261217230935.jpg&q=75" alt="TikTok發言人表示，強烈反對歐盟執委會的決定，將會向法院上訴。(路透社資料圖片)"></div>
 
 TikTok發言人表示，強烈反對歐盟執委會的決定，將會向法院上訴。(路透社資料圖片)
 
@@ -638,7 +724,7 @@ added by RTHK
 
 2026-12-17 HKT 22:51
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881951_1_20261217225101.jpg?w=1200&ssl=1&quality=75" alt="美股初段造好，3大指數升約1%至近3%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881951_1_20261217225101.jpg&q=75" alt="美股初段造好，3大指數升約1%至近3%。（法新社資料圖片）"></div>
 
 美股初段造好，3大指數升約1%至近3%。（法新社資料圖片）
 
@@ -656,7 +742,7 @@ added by RTHK
 
 2026-12-17 HKT 22:48
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881950_1_20261217224822.jpg?w=1200&ssl=1&quality=75" alt="律師團隊說，莎拉可能向最高法院上訴，證明參議院存在嚴重濫用裁量權行為。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881950_1_20261217224822.jpg&q=75" alt="律師團隊說，莎拉可能向最高法院上訴，證明參議院存在嚴重濫用裁量權行為。（路透社資料圖片）"></div>
 
 律師團隊說，莎拉可能向最高法院上訴，證明參議院存在嚴重濫用裁量權行為。（路透社資料圖片）
 
@@ -755,95 +841,3 @@ added by RTHK
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fnews_feature_images%2Fnews_feature_330_20230811123134.jpg&q=75" alt="透視中國經濟"></div><p align="center"><em>透視中國經濟</em></p>
 
 內地首3季經濟按年增長4.6%，第3季按年增長4....
-
-
----
-### 甯漢豪：香港與廣東省可進一步深化工程管理等領域協作
-
-*2026-12-17 20:59*
-
-added by RTHK
-
-甯漢豪：香港與廣東省可進一步深化工程管理等領域協作
-
-2026-12-17 HKT 20:59
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881942_1_20261217205924.jpg&q=75" alt="甯漢豪早上拜訪前海管理局，就香港與前海在建築工程領域多方面合作交流意見。（發展局社交專頁）"></div>
-
-甯漢豪早上拜訪前海管理局，就香港與前海在建築工程領域多方面合作交流意見。（發展局社交專頁）
-
-發展局局長甯漢豪結束廣州及深圳兩天訪問行程，甯漢豪總結行程時表示，隨著北都全速推進及產業園公司相繼成立所帶來的龐大機遇，香港與廣東省可進一步發揮優勢互補，深化在工程管理、科技研發、標準制定及人才交流等領域的協作，共同推動建造業創新發展，提升大灣區建築產業的整體競爭力，助力國家高質量發展。 甯漢豪早上拜訪前海管理局，就香港與前海在建築工程領域多方面合作交流意見，同時盤點各個前海試點項目應用建築師負責制、「新工程合約」及「安全智慧工地」系統（4S）等香港工程管理模式的進度與成果。雙方肯定試點項目，可以把香港與國際接軌的工程管理經驗引入前海，並透過前海的實踐場景，發展為糅合兩地優勢的大灣區標準，繼而服務國家及推出海外。 甯漢豪下午到訪前海創新教育集團前灣學校。該校是前海「深港融合建築師負責制」的首批試點項目。 甯漢豪昨日展開廣州行程，拜訪廣東省住建廳，就兩地建造業最新發展交流意見，又到訪廣東建科院研發中心。 編輯：陳樂謙
-
-
----
-### 英揆提出十年計劃　包括以選舉產生的參議院取代上議院
-
-*2026-12-17 20:50*
-
-added by RTHK
-
-英揆提出十年計劃 包括以選舉產生的參議院取代上議院
-
-2026-12-17 HKT 20:50
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881940_1_20261217205009.jpg&q=75" alt="貝安德提出備受矚目的國家十年計劃。（路透社）"></div>
-
-貝安德提出備受矚目的國家十年計劃。（路透社）
-
-英國首相貝安德提出備受矚目的國家十年計劃，涵蓋多個領域。 人工智能方面，貝安德說，英國正研究如何確保自身能夠掌控支撐國家關鍵運作的AI模型，而非只是依賴源自美國與中國的技術，當局將會優先投資英國的AI硬件產業，力爭成為AI關鍵晶片的主要製造國之一。 至於英歐關係，貝安德說，希望就這項議題與選民及歐洲盟友展開新一輪討論，承諾在下次大選前，提出心目中最理想的路徑，包括維持現狀，抑或重新加入歐盟。 他又主張以一個由民眾投票選出的參議院，取代現時未經選舉產生的上議院，相關選舉將於下次大選時一併舉行。 在野保守黨黨魁栢丹娜批評計劃是空想，強調國家需要的是針對當下務實的方案。 編輯：許敬軒
-
-
----
-### 銀行公會：密切留意利率變化　現時信貸風險可控
-
-*2026-12-17 20:43*
-
-added by RTHK
-
-銀行公會：密切留意利率變化 現時信貸風險可控
-
-2026-12-17 HKT 20:43
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881938_1_20261217204336.jpg&q=75" alt="銀行公會表示，業界會密切留意利率變化，審慎管理資產負債結構，又指現時信貸風險整體可控。（港台圖片）"></div>
-
-銀行公會表示，業界會密切留意利率變化，審慎管理資產負債結構，又指現時信貸風險整體可控。（港台圖片）
-
-銀行公會署理主席陳文表示，近期能源價格稍為回落，但仍處於高位，美國最新通脹數據亦高於目標區間。利率期貨顯示，市場預計聯儲局明年仍有加息空間。 他說，美國調整利率的時機和幅度，取決於通脹走勢、就業市場及地緣局勢。美國利率走勢會直接傳導至香港息口環境，業界會密切留意利率變化，審慎管理資產負債結構，又指現時信貸風險整體可控。 回顧銀行公會過去一年工作，陳文表示，公會曾到北京拜訪中央部委，首次拜訪國務院港澳事務辦公室，並到杭州走訪當地科創企業。公會首次舉辦「哈薩克斯坦論壇」，組織代表團訪問泰國等地，以積極拓展區域合作。 公會亦與金管局聯合成立「北部都會區金融諮詢工作小組」，探索以多元化金融工具，支持北都建設及創科產業發展。 他指，明年是香港回歸祖國30周年，銀行公會將繼續發揮橋樑作用，與金管局及各持份者保持緊密溝通及合作，持續推動金融基建升級及科技應用，支持實體經濟，並加強普及和金融人才培育。 編輯：方嘉莉
-
-
----
-### 觀塘社區客廳開幕　陳國基料全年可服務約4.3萬人次
-
-*2026-12-17 20:41*
-
-added by RTHK
-
-觀塘社區客廳開幕 陳國基料全年可服務約4.3萬人次
-
-2026-12-17 HKT 20:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881937_1_20261217204116.jpg&q=75" alt="陳國基在典禮上致辭。（政府新聞處）"></div><p align="center"><em>陳國基在典禮上致辭。（政府新聞處）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881937_2_20261217204116.jpg&q=75" alt="陳國基（右二）參觀社區客廳設施，並與用戶交流。（政府新聞處）"></div>
-
-陳國基（右二）參觀社區客廳設施，並與用戶交流。（政府新聞處）
-
-觀塘社區客廳開幕，政務司司長陳國基出席開幕典禮致辭時表示，今年開設了11間社區客廳，加上之前所開設，合共有20間，每年共服務大約260萬人次，為居住環境狹窄的「劏房」戶提供額外生活空間以及生活的支援。 陳國基表示，觀塘是本港人口第三多的地區，是全港人口密度最高的地區。觀塘社區客廳實用面積約2500平方呎，預計可服務270個「劏房」戶，全年服務約4萬3000人次。加上鄰近的裕民坊社區客廳，兩間客廳合共可服務690個「劏房」戶，全年服務11萬人次，加強對觀塘區「劏房」戶、街坊的支援力度。 陳國基表示，政府一定會繼續與社會各界攜手合作，物色合適場地，推動更多社區客廳投入服務，為基層家庭提供支援。他說，政府一路推展公共房屋政策，落成很多新的公共房屋、簡約公屋，期望「劏房」戶在「劏房」的時間越短越好，盡快上樓。 編輯：陳樂謙
-
-
----
-### 銀行公會：提醒市民妥善保管個人資料　業界以AI對抗AI
-
-*2026-12-17 20:34*
-
-added by RTHK
-
-銀行公會：提醒市民妥善保管個人資料 業界以AI對抗AI
-
-2026-12-17 HKT 20:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881935_1_20261217203403.jpg&q=75" alt="陳文說，銀行業界會採取「AI對抗AI」策略，加強異常偵測及自動攔截能力。（趙嘉駿攝）"></div>
-
-陳文說，銀行業界會採取「AI對抗AI」策略，加強異常偵測及自動攔截能力。（趙嘉駿攝）
-
-金管局早前表示，渣打因為系統偵測到異常活動，決定實施額外保安措施，一度暫停網上及流動理財服務。 銀行公會署理主席陳文不評論個別事件，但指出網絡安全是全球金融體系共同面對的挑戰，業界一向重視客戶個人資料及資產安全，嚴格遵守相關法例及監管要求，會持續強化防衛韌性，以應對日益複雜的網絡威脅。 針對AI驅動的自動化攻擊，他說，業界會採取「AI對抗AI」策略，加強異常偵測及自動攔截能力，又會落實資料「最小必要」的收集原則，並明確資料保留時限。 陳文表示，銀行業界亦會與監管機構緊密交流最新攻擊手法及相關情報，落實聯防聯控。針對第三方服務、雲端及外判供應商，銀行會制定保安監測、修補及事故通報機制，按業務需要嚴格限制系統存取權限，亦會進行定期演練。 他說，公會及業界會透過多渠道加強客戶及公眾教育，呼籲市民要妥善保管個人資料、提防精準詐騙，亦要定期檢視銀行月結單，開啟並留意銀行的交易提示。他又提到，銀行會做好 KYC（認識你的客戶），處理網上開戶及借貸申請時，會運用科技核實證明文件及相關資料真確性，未能完成認證的客戶需親自到分行辦理。 編輯：方嘉莉

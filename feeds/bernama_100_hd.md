@@ -1,8 +1,42 @@
+### 阿邦佐维持副手阵容 · 3副总理今宣誓就任
+
+*2026-12-18 11:56｜BERNAMA*
+
+阿邦佐维持副手阵容 · 3副总理今宣誓就任
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa?w=1200&ssl=1&quality=75"></div>
+
+（古晋18日马新社讯）拿督阿玛道格拉斯、拿督阿玛阿旺登雅，以及拿督阿玛沈桂贤医生今日宣誓为砂拉越副总理，继续成为砂总理拿督巴丁宜阿邦佐哈里的副手。
+
+宣誓仪式在砂州元首府举行，这3名砂拉越政党联盟的领导，在州元首敦旺朱乃迪博士面前宣誓就任。
+
+3人是自2021年砂州选举后，成为阿邦佐第二届任期的副手阵容。
+
+在本月12日落幕的第13届砂拉越州选举，砂盟赢得82个州议席的77席，比上届多出1席，进一步扩大逾九成的强势执政地位。
+
+砂盟主席阿邦佐翌日宣誓就任砂总理职，开启其领导砂州政府的第三个任期。
+
+砂盟由4个成员党组成，分别是土保党（PBB）、砂人联党（SUPP）、民主进步党（PDP）和砂拉越人民党（PRS）。
+
+道格拉斯与阿旺登雅皆是土保党署理主席，沈桂贤则是人联党主席。
+
+RelatedNews Recommended
+
+推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用
+
+​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
+
+AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
+
+標籤：阿邦佐维持副手阵容 · 3副总理今宣誓就任、news malaysia
+
+
+---
 ### 内长：黄金投资案逮捕未结束 · 以民泰南购地警方续加强监控
 
 *2026-12-17 17:44｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F14d1ef76c3b45aafea1688f8dd8eba916a27ca56dbd48&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/14d1ef76c3b45aafea1688f8dd8eba916a27ca56dbd48?w=1200&ssl=1&quality=75"></div>
 
 （道北17日马新社讯）内政部长拿督斯里赛夫丁说，连锁金店“斯里士曼丹”（Sri Semantan）涉嫌非法黄金投资计划的逮捕行动，仍在持续展开。
 
@@ -34,6 +68,8 @@
 
 AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已被调回警队，在全国警察总长办公室属下服务。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：内长：黄金投资案逮捕未结束 · 以民泰南购地警方续加强监控、news malaysia
 
 
@@ -42,7 +78,7 @@ AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已�
 
 *2026-12-17 15:53｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F657f7a00e39717b763902cb135f677016b2394f07d95a&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/657f7a00e39717b763902cb135f677016b2394f07d95a?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南17日马新社讯）首相拿督斯里安华强调，涉及贪污、贩毒和违禁品走私集团的案件，必须依法采取行动，即便是涉及大人物也不例外。
 
@@ -68,6 +104,8 @@ AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已�
 
 针对默迪卡民调中心最新调查显示，选民对首相表现的满意度，从今年8月的50%上升至11月至12月期间的56%，安华向记者回应说：“努力工作，还要继续努力工作，这才是最重要的。”
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：贪污贩毒走私一律依法查办 · 安华：不因身居高位而例外、news malaysia
 
 
@@ -76,7 +114,7 @@ AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已�
 
 *2026-12-17 14:32｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南17日马新社讯）首相拿督斯里安华说，我国已经为各种纷扰感到疲惫不堪，任何企图策动政变的行动应到此为止，以便政府能在剩下约一年的任期履行人民赋予的委托。
 
@@ -102,63 +140,9 @@ AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已�
 
 他说，尽管首相和部长可能更替，但作为国家支柱的公共服务体系必须受到维护，以提升国家地位。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：质问动机是争权或政策分歧 · 安华：策动政变应到此为止、news malaysia
-
-
----
-### 空军运毒案主嫌今引渡回马助查 · 29人落网警通缉3集团核心人物
-
-*2026-12-17 11:39｜BERNAMA*
-
-空军运毒案主嫌今引渡回马助查 · 29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa2f729d261faba544ba227a9024d63e86b23562bb5d1b&q=75"></div>
-
-（雪邦17日马新社讯）大马皇家警察部队今日将“空军运毒案”主嫌大卫乌丁，从印尼引渡回国协助调查，并已在今早8时15分抵达吉隆坡国际机场。
-
-武吉阿曼缉毒局总监胡仙奥玛说，引渡大卫乌丁回国是大马警方与印尼国家警察（Polri）通过情报合作及协调行动的成果。
-
-“在与Polri商讨时，对方也需要大卫协助调查印尼的毒品走私案，尤其是在加里曼丹地区。
-
-“不过，考虑到大卫对我国调查工作的重要性，双方达成协议，由对方将大卫移交给大马皇家警察部队。”
-
-他今日召开记者会时说，印尼国家警察刑事调查局肃毒局于本月9日在北加里曼丹省打拉根逮捕大卫乌丁，当时距离警方于本月7日公开其身份，以协助调查仅相隔两天。
-
-针对早前在印尼流传，疑似大卫乌丁在印尼落网时遭盘问的对话录音，他说，有关录音将成为警方调查的重点之一。
-
-“是的，我知悉有关视频，但现阶段要对此发表评论还为时过早。不过，我们刚引渡回大卫乌丁，将把有关录音作为盘问调查的重点之一。”
-
-在这段全长约3分57秒的录音，录音中的男子频频喊冤，强调如此大规模的跨区运毒行动不可能由他一人策划完成，自己充其量只是听命行事的跑腿，并声称真正的幕后主使是“政党高层人物”。
-
-另一方面，胡仙奥玛说，警方正追捕3名涉嫌参与上述罪案的人士，其中包括一名绰号为“迈克”的男子，即47岁的洪裕轩（Ang Yue Suien）相信是整个集团的首脑。
-
-他说，另外两名被通缉的人士分别是38岁的哈里依拉旺，又称“阿耶”（Aye）或“阿吉”（Aji），以及34岁的邓顺泉（Thomas Then Soon Chuan）。
-
-他说，警方在逮捕大卫乌丁后展开进一步调查，并获得印尼执法当局分享的情报，成功锁定这3名集团重要成员。
-
-“大卫乌丁是该集团的核心成员之一，而这3人当中，有一人是集团首脑，警方从今年初便开始通缉他。
-
-“另一人也是核心成员，在砂拉越活跃。大卫乌丁则非常活跃于沙巴，另一人即邓顺泉活跃于砂拉越，而47岁的洪裕轩又称迈克，则是他们的集团首脑。”
-
-胡仙说，警方于2023年瓦解沙巴最大贩毒集团“乌必党”（Geng Upik）后，“迈克”据信接管了沙巴的毒品分销活动，此前，乌必党一直活跃于这项活动。
-
-“大家还记得，警方曾于2023年捣破乌必党。乌必党被捕后，该集团便瓦解，而迈克的集团则接管了沙巴的毒品分销活动。我可以说，他成立了一个新集团。
-
-“他原本是乌必党的一员，但乌必被捣破后，他的势力日益壮大……并在沙巴毒品分销活动中掌握更大权力。”
-
-他说，迈克集团也涉及砂拉越6个货柜毒品起获案，以及其位于亚庇太平洋广场的一家金店。
-
-胡仙说，警方相信上述3人已经潜逃，目前正积极追查他们的下落。
-
-胡仙也证实，截至目前，一共有29人因协助调查从大马半岛运毒至沙巴及砂拉越的走私案而被捕，案件涉及使用军事资产。
-
-他说，在这29人当中，8人已在吉隆坡及雪兰莪被控，另有5人于本月15日在砂拉越古晋法庭被控，这5人抵触1952年危险毒品法令第39B条文，以及涉及串谋罪的刑事法典第120B（1）条文。
-
-“此外，两人已获释，分别是一名关税局官员及一名监狱人员；另有7人根据特别防范措施（LLKP）采取行动。其余6人仍被延扣接受调查。”
-
-他说，警方也利用印尼执法当局提供的情报，以鉴定与我国毒品走私活动有关联的贩毒集团网络。
-
-標籤：空军运毒案主嫌今引渡回马助查 · 29人落网警通缉3集团核心人物、news malaysia
 
 
 ---
@@ -186,13 +170,13 @@ AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已�
 
 RelatedNews Recommended
 
+推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用
+
+​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 阿邦佐维持副手阵容 · 3副总理今宣誓就任
-
-AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6981a0ce0c1cf20c2a19df0ad90513006b23b1d986ed5-medium&q=75"></div>
-
-政府资讯传达求浅白 · 法米：明年强化沟通
 
 標籤：砂盟挺团结政府至任期届满 · 阿都卡林：政治稳定利招资、news malaysia
 
@@ -236,6 +220,8 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 他祈愿当地居民平安，并希望任何水灾事故都不会造成财物受损和人命伤亡。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：政府资讯传达求浅白 · 法米：明年强化沟通、news malaysia
 
 
@@ -264,11 +250,13 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 RelatedNews Recommended
 
+推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用
+
+​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 阿邦佐维持副手阵容 · 3副总理今宣誓就任
-
-AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
-
-砂盟挺团结政府至任期届满 · 阿都卡林：政治稳定利招资
 
 標籤：安华：ASB派息创7年新高 · 每单位6仙总额113亿令吉、news malaysia
 
@@ -299,6 +287,8 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 “这是因为人民是根据自身感受来评估，而非根据他们所阅读的内容。”
 
 他说，大会将通过6场论坛及与各州政府秘书举行的全体会议，讨论公务员尤其是前线人员实际面对的困难。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：减少民众重复跑柜台办事 · 三苏促检讨程序定下目标、news malaysia
 
@@ -331,6 +321,8 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 印尼警方日前捣破两个大型毒品贩运集团，涉及的资金交易额高达4兆5200亿印尼盾（约10亿2000万令吉）。
 
 印尼国家警察总长苏尤迪阿里奥将军指出，这两个集团涉嫌与马来西亚的毒品供应商有关联，警方也已确认一名化名“Mr. G”的大马公民，怀疑他向东爪哇的集团供应冰毒。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马印联手追查跨国贩毒网络 · 胡仙：“Mr G”身份有待确认、news malaysia
 
@@ -370,41 +362,9 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 森州政府今日提呈总额7亿令吉的2027年平衡预算案，其中税收收入为2亿3879万令吉、非税收收入为3亿8779万令吉，以及非收入项目所得7342万令吉。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：回顾森州过去纷争与挑战 · 依斯迈呈财案时一度哽咽、news malaysia
-
-
----
-### 阿邦佐维持副手阵容 · 3副总理今宣誓就任
-
-*2026-12-18 11:00｜BERNAMA*
-
-阿邦佐维持副手阵容 · 3副总理今宣誓就任
-
-（古晋18日马新社讯）拿督阿玛道格拉斯、拿督阿玛阿旺登雅，以及拿督阿玛沈桂贤医生今日宣誓为砂拉越副总理，继续成为砂总理拿督巴丁宜阿邦佐哈里的副手。
-
-宣誓仪式在砂州元首府举行，这3名砂拉越政党联盟的领导，在州元首敦旺朱乃迪博士面前宣誓就任。
-
-3人是自2021年砂州选举后，成为阿邦佐第二届任期的副手阵容。
-
-在本月12日落幕的第13届砂拉越州选举，砂盟赢得82个州议席的77席，比上届多出1席，进一步扩大逾九成的强势执政地位。
-
-砂盟主席阿邦佐翌日宣誓就任砂总理职，开启其领导砂州政府的第三个任期。
-
-砂盟由4个成员党组成，分别是土保党（PBB）、砂人联党（SUPP）、民主进步党（PDP）和砂拉越人民党（PRS）。
-
-道格拉斯与阿旺登雅皆是土保党署理主席，沈桂贤则是人联党主席。
-
-RelatedNews Recommended
-
-AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
-
-砂盟挺团结政府至任期届满 · 阿都卡林：政治稳定利招资
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6981a0ce0c1cf20c2a19df0ad90513006b23b1d986ed5-medium&q=75"></div>
-
-政府资讯传达求浅白 · 法米：明年强化沟通
-
-標籤：阿邦佐维持副手阵容 · 3副总理今宣誓就任、news malaysia
 
 
 ---
@@ -412,7 +372,7 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 *2026-12-17 17:45｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/701678e621f2792d3a9e605913eb50536b23af25a84d4?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F701678e621f2792d3a9e605913eb50536b23af25a84d4&q=75"></div>
 
 （布城17日马新社讯）通讯部长拿督斯里法米希望马新社在新领导层的带领下，持续强化提升马新社电视台和马新社电台等各项服务。
 
@@ -444,6 +404,8 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 法米指出，上述方式旨在确保人民更深入了解政府所推行的各项举措。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：冀马新社新领导层强化电台电视台 · 法米要求《国家对话》走出演播厅、news malaysia
 
 
@@ -452,7 +414,7 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 *2026-12-17 13:00｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc488e0c7477c2b9223dfbce619293e295eb67e0923515&q=75"></div>
 
 （布城17日马新社讯）人力资源部同意在明年6月30日前采取审慎执法，以让建筑业者，尤其是工程项目业主和设计人员，有更充裕的时间做好准备，确保符合职业安全与卫生法规。
 
@@ -468,7 +430,47 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 她指出，人资部将通过职安局，持续加强与大马建筑师协会和建筑业利益相关方的合作，确保有关条例的执行达到预期目标，即营造更安全的工作环境。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：建筑业职安条例暂采审慎执法 · 人资部：宽限至明年6月30日、news malaysia
+
+
+---
+### 水灾治理不能全赖NADMA · 阿末扎希促州政府加强协调
+
+*2026-12-17 11:52｜BERNAMA*
+
+水灾治理不能全赖NADMA · 阿末扎希促
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F088527854ca14c940a5399b5d784c8056943a5856e14f&q=75"></div>
+
+（吉隆坡17日马新社讯）副首相拿督斯里阿末扎希提醒各州政府，不应在应对水灾问题上袖手旁观，或将责任全数推卸给国家灾难管理机构（NADMA）。
+
+他说，州政府必须与州层面相关机构协调行动，解决水灾的根源问题，尤其是反复发生水灾的地区。
+
+“例如，某个州属发生闪电水灾，一年内恰巧发生两三次，结果却将过错和矛头指向NADMA。
+
+“但实际上，协调工作必须由州政府与州级机构进行，因此千万别推卸责任。”
+
+他今日在国会上议院会议问答环节，回答仄阿里亚斯上议员的附加提问，即防洪计划下各项工程的成效评估和维护情况，以及政府如何应对防洪工程竣工后仍频频发生水灾的地区。
+
+阿末扎希指出，评估防洪工程时，除了拨款开销，也必须纳入工程维护情况，以及减少水灾反复发生的实际成效。
+
+他说，河流问题、沟渠阻塞、削山和缺乏规划的发展，都是制定长期治水方案时必须考量的因素。
+
+针对拿督梁金福上议员询问为何可预测的东北季候风来袭，水灾却还是造成人命伤亡，阿末扎希说，通过与气象局合作推行的预警系统，当局可在水位上涨前3至4天发出疏散通知。
+
+他说，遵循预警指示有助于降低人命伤亡和重要文件遗失的风险，惟仍有部分居民来不及撤离，或拒绝撤离。
+
+有鉴于此，他呼吁上议员给予配合，走入水灾高风险地区，协助提高居民的防灾醒觉意识，敦促他们遵循预警指示，及早撤离。
+
+阿末扎希回答莫哈末哈斯比上议员有关应对东北季候风的准备工作，以及登嘉楼防洪工程进展的提问时说，目前有4项工程处于实施前阶段，另有3项正在施工，而政府今年也拨款970万令吉展开河流修复工程，以降低该州的水灾风险。
+
+能源及水务转型部早前指出，根据过去3年至少发生3次水灾的记录，全国共鉴定3045个水灾热点，其中吉兰丹最多，达609个，第二和第三的则是彭亨（572个）和登嘉楼（460个）。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：水灾治理不能全赖NADMA · 阿末扎希促州政府加强协调、news malaysia
 
 
 ---
@@ -507,6 +509,8 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -556,6 +560,8 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
@@ -580,13 +586,51 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 RelatedNews Recommended
 
+推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用
+
+​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 阿邦佐维持副手阵容 · 3副总理今宣誓就任
 
-AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
-
-砂盟挺团结政府至任期届满 · 阿都卡林：政治稳定利招资
-
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
+
+
+---
+### 推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用
+
+*2026-12-18 11:59｜BERNAMA*
+
+推槟城港口私人5G试点计划 · 张念群
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=1200&ssl=1&quality=75"></div>
+
+（北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
+
+通讯部副部长张念群指出，该计划的落实不仅将网络可用率从99.5%提升至99.95%，也将数据传输延迟从40毫秒缩短至15毫秒。
+
+她说，网络性能的提升已达到未来支持AI和自主运行技术驱动的智能港口营运所需的最低要求。
+
+“我希望通过槟城港口的这项试点项目，能够看到一个配备5G网络，并为未来应用AI和自主运行技术做好准备的智能港口。”
+
+她今日视察槟城港口后对记者说，这个专属频谱的私人5G网络覆盖约2.5平方公里的范围，涉及5个基站和9台5G无线电设备。
+
+张念群说，推行上述网络也有助于解决互联网覆盖盲区的问题，并降低数据传输延迟，以满足港口营运需求。
+
+她指出，该网络的所有运作均在港口现场进行，所收集的数据也在槟城港口范围储存和处理，无需传输至港口以外的地方。
+
+她说，下一步是确保5G技术在工业领域获得更广泛的应用，充分发挥潜力，以提高生产力和营运效率。
+
+她希望槟城港口成为马来西亚首个采用私人5G网络的港口，但并非最后一个，从而推动这项技术在工业领域的应用。
+
+此外，张念群指出，国家数码公司（DNB）所建设的5G网络，目前在全国拥有7468个基站，人口密集区覆盖率达82.4%；至于由U Mobile开发的第二5G网络，已有8049个基站完成升级，以支持5G服务，人口密集区覆盖率达90.5%。
+
+“在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用、news malaysia
 
 
 ---
@@ -596,7 +640,7 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 安华：年拨10亿仍不足应付债务 · 联
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21edde5231f35db2a111cfd253b88854649baaf0c92ce&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
 
@@ -616,7 +660,77 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
+
+
+---
+### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
+
+*2026-12-18 11:14｜BERNAMA*
+
+​GTCFX 在迪拜举行 Golden Falcon Awards 2026
+
+阿联酋迪拜, Dec 18 (Bernama) -- 全球金融服务品牌 GTCFX 在 Dubai World Trade Centre 举办 Golden Falcon Awards 2026，汇聚了来自阿联酋及全球其他地区的逾千名嘉宾，向塑造了公司这一年的人士、合作关系与里程碑致意。
+
+一部特别制作的 2026 年度成就影片回顾了公司的发展历程。其中一项重要里程碑是获得 UAE Capital Market Authority (CMA) 颁发的 Category 1 牌照。首席执行官 Charbel Raffoul 与总经理 Abdulrahman Ahmed Al Ali 向嘉宾致辞，创始人 Jack Zheng 以线上方式出席。
+
+贵宾包括 UAE Securities and Commodities Authority 前首席执行官 Mariam Al Suwaidi 博士；Cambodia Derivatives Exchange 董事 Wang Yu Lin 与首席执行官 Yu Pei Ju；以及阿联酋当地工商协会的代表。
+
+特邀演讲嘉宾、Circle 首席经济学家兼研究主管 Gordon Liao 博士登台，带来广博的学术与金融专业积淀。他拥有 Harvard University 经济学博士学位，曾任 US Federal Reserve 高级经济学家。
+
+Golden Falcon Awards
+
+GTCFX 共设 34 个奖项类别，表彰各领域的杰出贡献，所颁荣誉包括 Global Market Expansion Award、Enduring Partnership Award 和 Innovation Excellence Award。Mohammad Hewad 荣膺 Strategic Partner of the Year，并获颁一辆 Tesla Model 3。
+
+GTCFX 总经理 Abdulrahman Ahmed Al Ali 表示：“每一个里程碑的背后，都有一段关于奉献、信任与协作的故事。”
+
+当晚活动包括灯光秀、宝莱坞舞蹈、女高音 Ana Kovačević 带来的歌剧《卡门》表演、国际文化演出、幸运抽奖及 DJ 压轴演出。
+
+Golden Falcon Awards 体现了 GTCFX 的承诺：表彰成就，并礼赞塑造其发展历程的各方关系。今夜属于成就，2027 年属于雄心。
+
+GTCFX 成立于 2012 年，是一家全球多资产在线交易经纪商，业务覆盖 100 多个国家和地区，通过 MT4、MT5 及 GTC GO 移动应用提供参与金融市场的渠道。
+
+场外衍生品与外汇交易涉及高风险，可能不适合所有投资者。
+
+电子邮箱： marketing@gtcfx.com
+
+网站： https://www.gtcfx.com/en-intl
+
+SOURCE: GTC Global Trade Capital Co. Limited
+
+DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：表彰年度成就、news malaysia
+
+
+---
+### AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
+
+*2026-12-17 19:16｜BERNAMA*
+
+AWING 深耕越南十年后战略焕新，推出
+
+越南河内, Dec 17 (Bernama) -- 在进入越南市场十年之际，Viet Nam AWING Technologies and Media Joint Stock Company (简称 AWING) 正式发布全新品牌定位：“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），并同步推出由四大商业解决方案与两大技术平台构成的六大解决方案生态体系。这套生态体系旨在增强消费者互动、优化营销活动，同时推动业务增长。
+
+如今，企业越来越希望根据消费者的实际行为触达他们，因此，把数字化数据与真实世界触点打通，已成为一项关键竞争优势。品牌既要触达合适的受众，也要读懂消费者所处的具体情境，并把每一次互动转化为可衡量的业务成果。
+
+面对这一变化，AWING 正在突破位置定向广告的业务范畴，利用真实世界数据和消费者行为洞察拓展业务。AWING 的全新定位“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），体现了公司将数据、技术与线下场所网络相结合，帮助各品牌优化营销活动、提升业务表现的发展方向。
+
+AWING 的生态体系由四大商业解决方案构成：
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
 
 
 ---
@@ -626,7 +740,7 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 MIMOS研发转为市场导向 · 科技创新须
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡17日马新社讯）大马微电子系统有限公司（MIMOS）正进行战略转型，从以科技为中心的研究与开发（R&D）模式，转向以市场为导向的模式，确保其创新成果能解决工业界及公众面对的实际问题。
 
@@ -660,59 +774,11 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 “研究的成功不能单凭专利、原型或已完成项目的数量来衡量。真正的成功在于科技获得实际应用，为人民生活带来正面改变、提升工业竞争力，以及建设国家能力。”
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
-
-
----
-### AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
-
-*2026-12-17 19:16｜BERNAMA*
-
-AWING 深耕越南十年后战略焕新，推出
-
-越南河内, Dec 17 (Bernama) -- 在进入越南市场十年之际，Viet Nam AWING Technologies and Media Joint Stock Company (简称 AWING) 正式发布全新品牌定位：“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），并同步推出由四大商业解决方案与两大技术平台构成的六大解决方案生态体系。这套生态体系旨在增强消费者互动、优化营销活动，同时推动业务增长。
-
-如今，企业越来越希望根据消费者的实际行为触达他们，因此，把数字化数据与真实世界触点打通，已成为一项关键竞争优势。品牌既要触达合适的受众，也要读懂消费者所处的具体情境，并把每一次互动转化为可衡量的业务成果。
-
-面对这一变化，AWING 正在突破位置定向广告的业务范畴，利用真实世界数据和消费者行为洞察拓展业务。AWING 的全新定位“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），体现了公司将数据、技术与线下场所网络相结合，帮助各品牌优化营销活动、提升业务表现的发展方向。
-
-AWING 的生态体系由四大商业解决方案构成：
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6981a0ce0c1cf20c2a19df0ad90513006b23b1d986ed5-medium&q=75"></div>
-
-標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
-
-
----
-### 国际关注度大幅攀升，昭示阿根廷新机遇
-
-*2026-12-17 11:26｜BERNAMA*
-
-伦敦, Dec 17 (Bernama) -- 国际居留与公民身份咨询机构 Henley & Partners 已在布宜诺斯艾利斯开设新办事处；2026 年 1 月至 11 月， 阿根廷 在该机构全球咨询量中位列第三，仅次于 葡萄牙 和 澳大利亚 。新办事处将帮助具有跨境流动能力的投资者和企业家对接当地专业资源、发掘当地机遇，同时协助阿根廷家庭了解已有的国际 居留 与 公民身份 选项。
-
-该机构自有数据显示，10 月有关阿根廷的咨询量较 9 月激增 131%，凸显国际投资者对该国关注度的大幅上升。这一数字反映的是对一项尚未开放的公民身份选项的初步兴趣，而非正式申请、经核实的迁居计划或资金承诺。
-
-Henley 在全球设有 70 多家办事处 ，已为逾 3 万名客户提供服务，并为这些交流带来全球视角。其 政府咨询业务 涵盖 20 多项委托，已在全球协助吸引逾 150 亿美元外国直接投资。就该机构提供咨询的各国居留与公民身份 选项 而言，2026 年 1 月至 11 月，该机构收到来自 115 个以上不同国籍人士的申请，涉及 50 多个项目，其中美国籍申请人的数量最多。
-
-更宏观的背景是，各国政府正加紧争取私人资本背后的企业家和企业。在地缘政治局势紧张、经济前景不明朗的背景下，该机构发现，寻求备选方案的家庭对阿根廷及其邻国乌拉圭、智利和巴拉圭的兴趣日益浓厚；这些家庭希望拥有第二居所，或在形势变化时能够灵活迁居。
-
-根据 UBS Billionaire Ambitions Report 2026 ，全球亿万富豪财富达 19.7 万亿美元，同比增长近 25%，其中逾三分之二由白手起家的亿万富豪持有。与此同时， Cerulli Associates 预计，到 2048 年，美国将有 124 万亿美元财富转移给继承人和慈善机构，预示着私人财富的归属与管理方式将发生深刻的代际变化。
-
-Henley & Partners 管理合伙人兼政府咨询业务主管 Philippe Amarante 认为，这一机遇远不止于任何单一投资途径。“阿根廷的机遇不只是吸引投资，而是吸引投资者——以及可能随之而来的企业、人脉和机遇。真正的竞争在于争取投资者更长期的投入，而这有赖于可预期的规则、可信的机构，以及能让企业家创办并发展壮大企业的环境。”他指出。
-
-阿根廷在农业、能源、关键矿产、科技和创业人才方面具备优势。Henley 的 Global Wealth Mobility Framework 从 12 个维度评估目的地吸引力，也说明了税收与监管的可预期性、资本流动性、可信赖的本地合作伙伴以及对落实执行的信心为何与任何单项投资激励同样重要。
-
-国际先例可供参考。据 葡萄牙移民与边境事务局 (SEF) 统计，2012 年 10 月至 2023 年 9 月，该国投资者居留项目录得 73.2 亿欧元投资。与此同时， 新西兰移民局 (Immigration New Zealand) 报告称，2025 年 4 月至 2026 年 11 月，其 Active Investor Plus Visa 项下承诺投资额达 32.3 亿新西兰元。
-
-Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯艾利斯办事处的设立，是该机构为加强在拉美主要市场布局而作出的深思熟虑的战略决策。他表示：“资本可以迅速跨境流动；信任的建立则需要更长时间。国际客户需要在当地找到可以信赖的人，阿根廷家庭也理应拥有同等机会，获取海外发展机遇。我们相信，未来几年，对第二居所以及在区域内灵活迁居的需求将持续增长。我们来这里不只是开设一个办事处，更是为了打开大门——而且是双向的。”
-
-布宜诺斯艾利斯办事处由 Belén Gutiérrez Eguía 领导，于 12 月 15 日举行一场不对外开放的合作伙伴招待会，庆祝办事处启用，并将与阿根廷银行、法律、税务和商业领域的专业人士密切合作。“国际网络的实力，取决于它在本地建立的关系。阿根廷拥有专业能力、创业活力和机遇；我们的角色是把这些优势与国际关注衔接起来。但牵线搭桥只是起点——真正的价值在于我们携手共创的成果。”
-
-sarah.nicklin@henleyglobal.com
-
-SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
-
-標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia
 
 
 ---
@@ -722,7 +788,7 @@ SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 
 税收局：停用纸本CP55表格·明年7月起M
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/e2748acefd84951674bac42796e7fe045e7c3ef749e1b?w=1200&ssl=1&quality=75"></div>
 
 （布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
 
@@ -744,6 +810,10 @@ SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 
 它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
 
 
@@ -754,7 +824,7 @@ SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 
 KTMB明年放眼110趟专列包车·跨境路线
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡15日马新社讯）马来亚铁道公司（KTMB）放眼明年提供110趟特别列车及包车服务，并计划将跨境路线延伸至泰国素叻他尼（Surat Thani）。
 
@@ -778,6 +848,10 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 谈及定时客运列车与货运列车共用轨道运能，他说，KTMB正重新编排路线，并投资运能管理系统，以在不影响日常运作的情况下，平衡供需。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼、news malaysia
 
 
@@ -786,7 +860,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-14 17:38｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F85db4b63218ebbd80b600131d71ea4576b1f86010ed50&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/85db4b63218ebbd80b600131d71ea4576b1f86010ed50?w=1200&ssl=1&quality=75"></div>
 
 （哥打峇鲁14日马新社讯）经济部长阿克玛纳斯鲁拉说，东海岸铁路（ECRL）项目具备为吉兰丹中小企业家创造更多开拓州外市场机会的潜力，从而减少他们对当地市场的依赖。
 
@@ -816,6 +890,10 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 东铁每周一至周四每天提供12个班次，两个方向各有6趟；周五至周日则增加至每天16个班次，两个方向各有8趟，运营时间从早上6时至午夜12时。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场、news malaysia
 
 
@@ -824,7 +902,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-14 18:50｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc1ff602820694b91db0b6372e1d457e96b1f73db2a7f7&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c1ff602820694b91db0b6372e1d457e96b1f73db2a7f7?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡14日马新社讯）政府放眼通过“由马来西亚制造”（Made by Malaysia）议程推动工业转型，助力更多本地企业拥有自主知识产权（IP）、品牌和研发能力，以提升国家经济的附加值和多元化程度。
 
@@ -856,6 +934,10 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 此外，大马设计理事会（MRM）也肩负协助本地企业，尤其是中小型企业建立自主品牌形象、提升产品品质和竞争力的职责，并推动企业从原始设备制造（OEM）模式，转向自主品牌制造（OBM）模式。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：政府推“由大马制造” 议程·冀本地企业拥自主IP品牌、news malaysia
 
 
@@ -864,7 +946,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-11 12:54｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1?w=1200&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 
@@ -886,6 +968,10 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia
 
 
@@ -894,7 +980,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-11 10:28｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477?w=1200&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华今日在首相署，与塔吉克斯坦总统拉赫蒙举行四眼会谈。
 
@@ -916,41 +1002,11 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作、news malaysia
-
-
----
-### 政府研究开放亚罗士打周边土地 · 安华：外资对居林科技园兴趣浓
-
-*2026-12-10 15:50｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85&q=75"></div>
-
-（亚罗士打10日马新社讯）鉴于慕达农业发展局（MADA）管辖范围的限制，加上有必要保护国家稻田，政府原则上同意研究开放吉打亚罗士打周边更多土地，供住宅及工业发展用途。
-
-首相兼财长拿督斯里安华说，他早前与吉打州政府会面时已提出这项课题，并要求农业及粮食安全部与吉打州政府秘书研究落实方案。
-
-他说，任何土地扩展计划都必须谨慎管理，避免稻田过度流失，因为稻田对国家粮安至关重要。
-
-“不过，对吉打州而言，尤其是亚罗士打周边地区，施加这么严格的限制，以致难以提供住宅或扩大工业发展，也是不公平的。”
-
-他今日在孟达伦官邸礼堂出席“与安华交流”活动，在会上致词时这么说，一共有1200名吉打州及联邦公务员出席。
-
-另一方面，安华说，居林高科技园（KHTP）取得令人鼓舞的进展，并持续吸引外资的兴趣。
-
-他说，他出访多个国家期间，所接触的投资者都对KHTP表现出浓厚兴趣。
-
-安华也感谢吉打州务大臣拿督斯里莫哈末沙努西，在他访问该州期间给予热情款待。
-
-“我要感谢拿督斯里沙努西。他对我很好，甚至还送了我一份礼物，不过我还没看那是什么。
-
-“我是真心感谢他的。我已经是老人家了。当有人热情欢迎我、请我吃饭，并以如此周到的方式款待我时，我更加感激。
-
-“正如我常说的，如果有人对我好一次，我会加倍回报。这就是我的为人。”
-
-出席者包括青年及体育部长道菲佐哈里医生、政府首席秘书丹斯里三苏阿兹里、公共服务局总监拿督阿都哈林等人。
-
-標籤：政府研究开放亚罗士打周边土地 · 安华：外资对居林科技园兴趣浓、news malaysia
 
 
 ---
@@ -970,11 +1026,15 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用
+
+​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 阿邦佐维持副手阵容 · 3副总理今宣誓就任
-
-AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
-
-砂盟挺团结政府至任期届满 · 阿都卡林：政治稳定利招资
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1005,6 +1065,10 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 安华昨日在联合记者会上说，应拉赫蒙邀请，他计划于明年初对塔吉克展开正式回访。
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：拉赫蒙结束访问离马、news malaysia
 
@@ -1046,6 +1110,10 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
 
@@ -1071,6 +1139,10 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 他也呼吁两国善用拉赫蒙丰富的区域领导经验，造福国际社会更广泛范围。
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
@@ -1108,6 +1180,10 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
 
@@ -1136,7 +1212,47 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 沙巴警察总监拿督维克多桑乔斯说，上述7名菲律宾公民被延扣4天至本星期日，警方援引1960年军火法令第8（a）条文，即在没有合法军火执照或准证的情况下，持有、保管、控制、携带或使用军火或弹药罪行，调查此案。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制、news malaysia
+
+
+---
+### 国际关注度大幅攀升，昭示阿根廷新机遇
+
+*2026-12-17 11:26｜BERNAMA*
+
+伦敦, Dec 17 (Bernama) -- 国际居留与公民身份咨询机构 Henley & Partners 已在布宜诺斯艾利斯开设新办事处；2026 年 1 月至 11 月， 阿根廷 在该机构全球咨询量中位列第三，仅次于 葡萄牙 和 澳大利亚 。新办事处将帮助具有跨境流动能力的投资者和企业家对接当地专业资源、发掘当地机遇，同时协助阿根廷家庭了解已有的国际 居留 与 公民身份 选项。
+
+该机构自有数据显示，10 月有关阿根廷的咨询量较 9 月激增 131%，凸显国际投资者对该国关注度的大幅上升。这一数字反映的是对一项尚未开放的公民身份选项的初步兴趣，而非正式申请、经核实的迁居计划或资金承诺。
+
+Henley 在全球设有 70 多家办事处 ，已为逾 3 万名客户提供服务，并为这些交流带来全球视角。其 政府咨询业务 涵盖 20 多项委托，已在全球协助吸引逾 150 亿美元外国直接投资。就该机构提供咨询的各国居留与公民身份 选项 而言，2026 年 1 月至 11 月，该机构收到来自 115 个以上不同国籍人士的申请，涉及 50 多个项目，其中美国籍申请人的数量最多。
+
+更宏观的背景是，各国政府正加紧争取私人资本背后的企业家和企业。在地缘政治局势紧张、经济前景不明朗的背景下，该机构发现，寻求备选方案的家庭对阿根廷及其邻国乌拉圭、智利和巴拉圭的兴趣日益浓厚；这些家庭希望拥有第二居所，或在形势变化时能够灵活迁居。
+
+根据 UBS Billionaire Ambitions Report 2026 ，全球亿万富豪财富达 19.7 万亿美元，同比增长近 25%，其中逾三分之二由白手起家的亿万富豪持有。与此同时， Cerulli Associates 预计，到 2048 年，美国将有 124 万亿美元财富转移给继承人和慈善机构，预示着私人财富的归属与管理方式将发生深刻的代际变化。
+
+Henley & Partners 管理合伙人兼政府咨询业务主管 Philippe Amarante 认为，这一机遇远不止于任何单一投资途径。“阿根廷的机遇不只是吸引投资，而是吸引投资者——以及可能随之而来的企业、人脉和机遇。真正的竞争在于争取投资者更长期的投入，而这有赖于可预期的规则、可信的机构，以及能让企业家创办并发展壮大企业的环境。”他指出。
+
+阿根廷在农业、能源、关键矿产、科技和创业人才方面具备优势。Henley 的 Global Wealth Mobility Framework 从 12 个维度评估目的地吸引力，也说明了税收与监管的可预期性、资本流动性、可信赖的本地合作伙伴以及对落实执行的信心为何与任何单项投资激励同样重要。
+
+国际先例可供参考。据 葡萄牙移民与边境事务局 (SEF) 统计，2012 年 10 月至 2023 年 9 月，该国投资者居留项目录得 73.2 亿欧元投资。与此同时， 新西兰移民局 (Immigration New Zealand) 报告称，2025 年 4 月至 2026 年 11 月，其 Active Investor Plus Visa 项下承诺投资额达 32.3 亿新西兰元。
+
+Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯艾利斯办事处的设立，是该机构为加强在拉美主要市场布局而作出的深思熟虑的战略决策。他表示：“资本可以迅速跨境流动；信任的建立则需要更长时间。国际客户需要在当地找到可以信赖的人，阿根廷家庭也理应拥有同等机会，获取海外发展机遇。我们相信，未来几年，对第二居所以及在区域内灵活迁居的需求将持续增长。我们来这里不只是开设一个办事处，更是为了打开大门——而且是双向的。”
+
+布宜诺斯艾利斯办事处由 Belén Gutiérrez Eguía 领导，于 12 月 15 日举行一场不对外开放的合作伙伴招待会，庆祝办事处启用，并将与阿根廷银行、法律、税务和商业领域的专业人士密切合作。“国际网络的实力，取决于它在本地建立的关系。阿根廷拥有专业能力、创业活力和机遇；我们的角色是把这些优势与国际关注衔接起来。但牵线搭桥只是起点——真正的价值在于我们携手共创的成果。”
+
+sarah.nicklin@henleyglobal.com
+
+SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia
 
 
 ---
@@ -1336,6 +1452,10 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 
 注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
 
 
@@ -1367,6 +1487,10 @@ YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综�
 YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
 
 SOURCE: YYForce Inc.
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：YYForce Inc. (NASDAQ: YFOR) 宣布回购 75、748 股 A 类普通股、news malaysia
 
@@ -1418,6 +1542,10 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia
 
 
@@ -1454,11 +1582,15 @@ SOURCE: Dorsett Kai Tak, Hong Kong --BERNAMA
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用
+
+​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 阿邦佐维持副手阵容 · 3副总理今宣誓就任
-
-AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
-
-砂盟挺团结政府至任期届满 · 阿都卡林：政治稳定利招资
 
 標籤：香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖、news malaysia
 
@@ -1494,11 +1626,15 @@ SOURCE: Space42 PLC --BERNAMA
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用
+
+​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 阿邦佐维持副手阵容 · 3副总理今宣誓就任
-
-AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
-
-砂盟挺团结政府至任期届满 · 阿都卡林：政治稳定利招资
 
 標籤：Space42 与 Viasat 携手成立 Equatys、news malaysia
 
@@ -1520,32 +1656,8 @@ RS Hyper 专为最大限度提高空间受限型仓库环境中的吞吐量而�
 
 RS Hyper 在高并发作业、路径密度、取货效率、运营安全和工业设计等方面实现了多项技术突破：
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：彰显紧凑空间内的高吞吐能力、news malaysia
-
-
----
-### Denodo 荣获 AWS Financial Services Technology Competency 认证
-
-*2026-12-11 16:07｜BERNAMA*
-
-Denodo 荣获 AWS Financial Services Technology Competency 认证
-
-公司 Denodo 宣布，其已获得 Amazon Web Services (AWS) Financial Services Technology Competency 认证。该认证认定 Denodo 为 AWS 合作伙伴，具备经证实的技术专长和客户成功经验，能够为金融服务机构提供支持。 IDC 的 Stewart Bond 表示：“金融服务机构正在加速推进云、数据和 AI 项目，同时还必须满足安全、治理、监管合规和运营韧性方面的严格要求。AWS 可提供支持这一转型所需的基础设施与 AI 服务，而 Denodo 则可帮助各机构连接分散的企业信息，并通过受治理的数据服务提供这些信息。这些能力相辅相成，因为成功的 AI 项目不仅依赖于强大的技术，还依赖于对可信信息的获取，以及支持可靠决策所需的业务背景。” 银行、保险公司、资本市场公司及支付服务提供商正在对技术环境进行现代化改造，同时维持对安全、治理、合规及运营韧性的严格要求。支撑这些举措所需的信息涵盖核心银行与核心保险平台、数字银行渠道、保单与理赔系统、交易与风险应用、数据湖仓、SaaS 服务以及外部信息提供商。在不引入非必要的数据副本或碎片化管控的前提下，如何使这些信息可用于业务决策和 AI，已成为一项关键课题。 Denodo 通过逻辑数据管理方法，帮助金融机构在这些环境中实现信息的访问、集成与治理。Denodo 可与 AWS 服务协同工作，为分析应用和 AI 系统提供可复用、受治理的数据服务及相关业务背景，同时使各机构能够在现有投资基础上继续发展。 “金融机构需要的不仅仅是更多数据或更多的 AI 能力。他们需要的是能够在复杂环境中安全、一致地使用的可信业务信息，”Denodo 执行副总裁 Suresh Chandrasekaran 表示。“获得 AWS Financial Services Technology Competency 认证，体现了我们在这一要求严苛的行业中所具备的技术专长、领域知识和客户成功经验。我们帮助金融机构将分散的信息连接起来，建立分析与 AI 所需的业务背景，支持更明智的决策，同时维护其必需的治理与管控。” Denodo 在 AWS 及其他企业环境（包括本地系统和第三方云平台）中提供受治理的信息访问与语义层。在采用 Amazon Bedrock 的架构中，该层通过设计得当的检索与应用集成，帮助 AI 智能体获取相关的企业信息。对于使用 Amazon SageMaker 构建和运营机器学习工作流的团队，受治理的数据服务可支持其访问选定的企业信息，以用于分析和模型工作流。 这一方法不要求将所有数据源整合到新的存储库中，而是允许机构在适当情况下采用逻辑访问方式，同时结合现有数据平台和必要的物理数据迁移。可复用的访问、共享的业务定义以及一致的策略可以减少重复的集成工作，帮助机构更高效地拓展分析与 AI 用例。 AWS Financial Services Technology Competency 认证旨在认可符合相关技术验证要求，并在金融服务领域取得客户成功的 AWS 合作伙伴。Denodo 与金融机构的合作涵盖银行、保险、资本市场及相关应用场景。 AWS Competency Program 可帮助客户找到具备专业技术能力且已取得客户成功成果的 AWS 合作伙伴。AWS Financial Services Technology Competency 旨在认可能够在金融机构应对不断变化的业务、技术、客户及监管要求时为其提供支持的 AWS 合作伙伴。 Denodo 为 AI 数据层厂商。屡获殊荣的 Denodo 平台为可信赖的智能体和应用提供支持，将企业数据转化为可靠的洞察，助力数据分析与自助式服务。全球各地的组织将 Denodo 与其数据湖仓结合使用，从而在极短时间内提供满足 AI 和业务需求的数据，实现洞察速度最高提升 4 倍、投资回报率达 345%，以及性能提升 10 倍。 pr@denodo.com
-
-该认证彰显了 Denodo 的技术专长及其在金融服务领域的客户成功经验，可帮助金融机构将受治理的企业数据与业务背景引入 AWS 的 AI 与分析项目中
-
-加利福尼亚州帕洛阿尔托, Dec 11 (Bernama) --
-
-关于 AWS Financial Services Technology Competency
-
-SOURCE: Denodo Technologies Inc. (“Denodo”)
-
-RelatedNews Recommended
-
-阿邦佐维持副手阵容 · 3副总理今宣誓就任
-
-AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
-
-砂盟挺团结政府至任期届满 · 阿都卡林：政治稳定利招资
-
-標籤：news malaysia

@@ -50,6 +50,166 @@
 
 
 ---
+### 氹仔運動場臨時停車場料明年改為多用途運動空間
+
+*2026-12-18 11:43｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/078291866c64d990f29566ab33c4b192.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 文化體育局表示，奧林匹克體育中心臨時停車場預計明年 (2027年)將改建為多用途運動空間，計劃設置籃球場、五人足球場、匹克球場等，同時兼顧不同年齡層的需求，打造多元化的運動環境。
+
+議員李靜儀書面質詢有關停車場改建後的交通安排。交通事務局在回覆時稱，相關部門將保持緊密協作，並適時優化場館配套及交通佈局。交通局表示，現時已有多條巴士路線途經運動場，並設有輕軌站，在針對大型體育賽事或活動期間的客流高峰，局方會適時協調加密巴士班次，以及安排特班車疏導人流。而運動場周邊已設有黑橋街公共停車場及松樹尾公共停車場，因應早前松樹尾新建道路開通，原黑橋街的士站已調整為上落客貨區，便利居民出行。 (李芬艷 雷翠雲)
+
+
+---
+### 政府多項活動慶祝澳門特區成立27周年
+
+*2026-12-18 11:42｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/94ed1b3ac802e87083016306e8712728.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8f689b3fe5313e472c8fa2c722b7bdc4.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 特區政府將於 12月 20日回歸紀念日舉辦多項活動，與居民和旅客共同慶祝中華人民共和國澳門特別行政區成立 27周年。
+
+其中升旗儀式將於當天上午 8時在金蓮花廣場舉行，新聞局網站及澳廣視將全程現場直播；上午 9時 30分在中國與葡語國家商貿合作服務平台綜合體舉行慶祝澳門特區成立 27周年招待酒會。
+
+郵電局於當天上午 9時至下午 2時在郵政總局集郵商店設置臨時櫃台，提供加蓋“澳門特別行政區成立二十七周年紀念”紀念郵戳服務，並出售有關紀念封；氹仔龍環葡韻明日(19日)至明年(2027年) 2月 12日將舉辦冬季花卉展，以“花韻共生”為主題，展出約 3萬盆具節慶氛圍的花卉，並有工作坊。
+
+澳門文化中心今明 2天會舉行慶祝澳門回歸祖國 27周年音樂會，分別是《澳門狂想》及《音樂與運動的對話》。 (何霆軒 雷翠雲)
+
+
+---
+### 內地科企稱將藉澳平台拓展產品應用
+
+*2026-12-18 11:30｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4375f0dec7eebd4826c3ba55ece950b3.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3d83f159d6f9bbf250c814348d51fe18.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0be32ee62aacc4e8a7ce8f739552f010.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/621065060b241657f5f91e3acfab30a5.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 有內地科技企業來澳舉辦合作伙伴大會，約 300人出席，同場並舉行澳門科學館智能科技廳具身智能體驗發布儀式。
+
+主辦方智元亞太地區總裁張文偉致辭稱，澳門有成熟的文旅應用場景，加上澳琴聯動優勢，為具身智能的落地發展提供基礎，公司已落戶澳門國際科技產業中心，並已與澳門特區政府簽合作協議，推動產業協同、人才和國際市場等合作，推出適合本地需要的產品方案。
+
+經濟及科技發展局副局長陳祖榮致辭稱，具身智能的特性能對接本澳服務業深厚基礎，也可善用國際化客流和中葡平台優勢，為產業開闢新空間，特區政府會持續完善政策與服務配套，營造開放包容、與國際接軌科創生態。
+
+澳區湖南省政協常委、具身智能企業的董事長黃天松致辭稱，公司將結合本澳業界需求，探索機器人在文旅導覽、酒店服務、長者支援、公共安全等場景應用，配合澳琴產業布局，打造服務方案。 (何霆軒 雷翠雲)
+
+
+---
+### 琴澳一體化邁縱深 創大灣區融合獨特樣本
+
+*2026-12-18 11:29｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6c53c341c07f73851c61b8bb1988d5e6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/94bfc90e6ca2cad665d715797d045437.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7652071fafcf4265410405a2e59e51fd.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/eee16b26e75930b913700b42ecca1df7.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a73192bfb3352f4edb48fc6fa003eb79.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/24140864fc6dbfd66fb8b3978584416d.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 澳門即將迎來回歸27周年，橫琴粵澳深度合作區亦已成立 5年多。深合區行政法務局表示，橫琴正成為澳門居民宜居興業的“桃花源”，琴澳一體化邁向縱深，成為粵港澳大灣區深度融合的獨特樣本，亦在促進澳門經濟適度多元發展、豐富“一國兩制”實踐中探索出新經驗、開創了新模式。
+
+在產業發展方面，深合區本土培育的 2間高科技企業今年 (2026年)先後在香港聯交所主板上市；這 2間企業的共同投資方橫琴引導基金，成立3年累計已投資簽約逾 92億元。至今年 10月，深合區“四新”產業登記企業達 27,964戶，當中澳資企業逾 5,800戶，按年增長 10.7%。深合區今年推出的“澳琴人才卡”創新舉措，首批發卡逾 200張，當中澳門高端優秀人才、澳資企業人才及澳門關聯項目人才佔比逾 3分 1。
+
+另外，橫琴澳門子弟學校將按序上延開辦年級，啟動首批澳門教師執業資格認定試點，推動廣醫一院橫琴醫院新院區於 2027年內開業，延伸社會服務，拓展琴澳聯合專科門診的合作範圍。至 11月底，已有 54名澳門公務人員、129名員額制澳門居民在深合區執委會及其工作機構任職。 (李芬艷 雷翠雲)
+
+
+---
+### 3體育設施增設戶外健身器材
+
+*2026-12-18 11:22｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0f6a80da8c2a96ac07c17bfc8486a746.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0a779dc9703fa44e7b2bb6a2d0e29bd1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3ea6a5b2d558053e6b85b7a74a843004.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 文化體育局轄下的蓮峰體育中心、氹仔東北體育中心和嘉模泳池增設戶外健身器材，涵蓋有氧運動、力量訓練、關節活動等類型，適合不同年齡層市民使用。當局稱，期望透過引入多元運動設備，為市民提供更便利的日常鍛鍊選擇，營造全民健身的社區氛圍。
+
+蓮峰體育中心的相關設施開放時間為早上 6時至晚上 11時，嘉模泳池為早上 7時至晚上 11時，東北體育中心則 24小時開放。 (陳依琳 李芬艷)
+
+
+---
+### 旅法大熊貓姐妹返抵四川
+
+*2026-12-18 11:15｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7dd8d4d49190760a03b6e58565369bf9.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/932c4eb5420d3b6f3229cd7835409737.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 在法國出生的 5歲雌性大熊貓雙胞胎“歡黎黎”和“圓嘟嘟”返抵四川成都，與家人團聚。
+
+一對大熊貓當地週四 (17日) 離開法國中部博瓦勒野生動物園。巴黎戴高樂機場舉行送別儀式，中國駐法使館公使陳力表示，大熊貓合作是中法友好的“自然縮影”，相信下月 (2027年 1月)赴法的新一任熊貓特使“子羽”和“星運”，將為增進兩國人民相知相親注入新活力。園長稱，將舉辦一系列活動介紹中國在大熊貓保護等領域的成果。
+
+中法兩國 2011年底簽署合作協議，開展大熊貓保護與研究項目。“歡黎黎”和“圓嘟嘟”是首對在法國出生成長的大熊貓雙胞胎，哥哥“圓夢”與父母“歡歡”、“圓仔”已先後返回中國。 (何嘉敏 歐婉姍)
+
+
+---
+### 金正恩參謁錦繡山太陽宮紀念金正日逝世
+
+*2026-12-18 11:14｜澳廣視 TDM（澳門廣播電視）*
+
+朝鮮領袖金正恩到錦繡山太陽宮參拜，紀念父親、已故領袖金正日逝世15周年。
+
+朝中社報道，領袖金正恩星期四率領朝鮮黨政軍高層，到錦繡山太陽宮，包括勞動黨中央委員會書記趙甬元、外相崔善姬、勞動黨中央委員會部長金與正等，向金日成和金正日的立像獻上花籃，並鞠躬致意。同日，金正恩還出席在錦繡山太陽宮廣場舉行的中央追悼大會。
+
+
+---
+### 鏡湖馬路環保加Fun站料明年次季動工
+
+*2026-12-18 11:08｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b46109817959c30d659603659c77043c.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c42f9edc3e5ff8b145703c0fb340aef3.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/966e478bc8aa022ee68c376e576d2def.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 鏡湖馬路一幅閒置土地將建 5層高建築物，用作設置環保加 Fun站，預計明年(2027年)第 2季動工。公共建設局共收到 27份標書，工期最長為 420工作天。
+
+項目地段面積約 76平方米，環保加 Fun站將設有 24小時回收區、資源共享區、環保閱覽室及活動室等設施。公共建設局工程師郭志雄表示，鏡湖馬路一帶為人口密集的傳統舊區，使用有關閒置土地用作環保加Fun站，可填補區內回收網絡的空白，為市民提供分類回收等服務；附近亦有多間學校，有助深化環保教育推廣。(陳依琳 李芬艷)
+
+
+---
+### 美國會推翻特朗普否決愛潑斯坦文件法案
+
+*2026-12-18 10:50｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0fad24ed6296f73cc2a6e05c7a8884a7.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 美國國會以壓倒性票數，推翻總統特朗普對強制公開更多與愛潑斯坦案相關文件法案的否決，法案隨即正式生效。
+
+法案要求美國政府公布更多與已故富商愛潑斯坦案有關的文件，並賦予各州總檢察長、受害者及國會議員起訴聯邦政府的權利，以促使司法部遵守國會 2025年通過的公開文件法案。特朗普表示，對國會推翻否決不感到意外；司法部長布蘭奇表示，法律部分條文須在法庭上抗辯，有關訴訟或會令司法部人手被調離其他工作。
+
+法案生效後，3名愛潑斯坦案倖存者提出訴訟，要求在進一步公開文件前加強私隱保障；另有受害者起訴布蘭奇及司法部，要求披露此前未公開的文件。 (歐婉姍 鄭婉英)
+
+
+---
+### 王滬寧將訪問越南及柬埔寨
+
+*2026-12-18 10:45｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1d6c3e5024421a1ee45975a558012402.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 中共中央政治局常委、全國政協主席王滬寧將出訪越南和柬埔寨。
+
+中共中央對外聯絡部發言人表示，王滬寧應越南共產黨、柬埔寨人民黨邀請，將於週日起一連 4天 (20-23日) 率中共代表團正式友好訪問越南、柬埔寨。 (鄭婉英 何嘉敏)
+
+
+---
 ### 普京:歐洲渲染俄威脅論圖掩蓋自身問題
 
 *2026-12-18 10:40｜澳廣視 TDM（澳門廣播電視）*
@@ -68,7 +228,7 @@
 
 *2026-12-18 09:58｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/df7ca2c86ef24291fee939315eba4d2b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdf7ca2c86ef24291fee939315eba4d2b.jpg&q=75"></div>
 
 (澳門電台消息) 俄羅斯總統普京批評歐洲國家藉渲染“俄羅斯威脅論”掩蓋自身發展問題，持續推行遏制俄羅斯的政策，是對俄方的侵略性行動。
 
@@ -140,7 +300,7 @@
 
 *2026-12-18 08:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cb9a2a2bbb9747bd09080681ff68c143.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcb9a2a2bbb9747bd09080681ff68c143.jpg&q=75"></div>
 
 (澳門電台消息) 英國首相貝安德公布 10年發展計劃，當中提議廢除有 700年歷史、非民選的國會上議院，改設由各地區民選代表組成的參議院，成員根據下屆大選投票產生。白金漢宮表示正與政府商討細節；上議院議長警告，有關做法可能破壞憲政制度，引致兩個民選議院爭奪主導權的僵局。
 
@@ -154,9 +314,9 @@
 
 *2026-12-18 08:27｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c14d7c868752e6a2a7c4973df36ca394.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc14d7c868752e6a2a7c4973df36ca394.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/11fdc6c0239aed311f8b3d4854996d31.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F11fdc6c0239aed311f8b3d4854996d31.jpg&q=75"></div>
 
 (澳門電台消息) 大炮台街凌晨有大廈單位起火，由消防開喉救熄，火警懷疑煮食期間爐頭搶火引致，約 30人自行疏散，沒人受傷或不適。
 
@@ -194,7 +354,7 @@
 
 *2026-12-18 07:06｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fb0c6b58625aec43090c2045a622e4c2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffb0c6b58625aec43090c2045a622e4c2.jpg&q=75"></div>
 
 (澳門電台消息) 智利首都聖地亞哥發生致命劫案，一名中國籍商人前往銀行途中，遭匪徒攔車搶劫並槍殺。中方提出交涉，要求盡快緝兇。
 
@@ -336,15 +496,15 @@
 
 *2026-12-17 21:25｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3ff3bddae5a0be0b64e81c95c3a5d4ae.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3ff3bddae5a0be0b64e81c95c3a5d4ae.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d7e2dd9fce5c3693fcfbf1fe6aefaae0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd7e2dd9fce5c3693fcfbf1fe6aefaae0.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f82f5d2091292cfd1066e70798e18d84.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff82f5d2091292cfd1066e70798e18d84.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6199d48013695afdd49f9c5f84064e26.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6199d48013695afdd49f9c5f84064e26.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/44dabd1d1607c6036891f9eaa47cce4b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F44dabd1d1607c6036891f9eaa47cce4b.jpg&q=75"></div>
 
 (澳門電台消息) 工聯青年委員會舉辦座談交流活動，學習貫徹黨的二十屆五中全會精神，近 60名青年參加。
 
@@ -360,7 +520,7 @@
 
 *2026-12-17 21:03｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/673af8ee476ffd462fed19ecf9510d5d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F673af8ee476ffd462fed19ecf9510d5d.jpg&q=75"></div>
 
 (澳門電台消息) 醫務委員會舉行全體會議，由醫委會副主席黎啟盛主持。
 
@@ -374,7 +534,7 @@
 
 *2026-12-17 20:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b9e62030f99ce4d1af9660f247605e44.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9e62030f99ce4d1af9660f247605e44.jpg&q=75"></div>
 
 (澳門電台消息) 湖南張家界法院宣判，利用 AI造謠“張家界大峽谷玻璃橋坍塌”案件，被告人犯編造、故意傳播虛假信息罪，被依法判處有期徒刑 8個月。
 
@@ -386,7 +546,7 @@
 
 *2026-12-17 20:33｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/93d50c43f3dd16c9dbd6f2a011c19901.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F93d50c43f3dd16c9dbd6f2a011c19901.jpg&q=75"></div>
 
 (澳門電台消息) 輕軌東線延長線 ES1站至市民公園站盾構隧道設計連建造工程的監察服務公開招標，明年 (2027年) 1月20日開標，服務期為 1,260個日曆天。
 
@@ -398,7 +558,7 @@
 
 *2026-12-17 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7b447b271997c31d7f83175535e0c254.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7b447b271997c31d7f83175535e0c254.jpg&q=75"></div>
 
 (澳門電台專稿) 全球第一艘風帆助力甲醇雙燃料礦砂船日前在山東交付，將執行中國和巴西航線遠洋礦砂運輸任務。營運的貨運公司稱，這艘運砂船將打造綠色運力差異化優勢，保障鐵礦石運輸通道穩定。請點擊收聽鄭婉英報道。
 
@@ -408,19 +568,19 @@
 
 *2026-12-17 20:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a2f01b0c3113c808ca5215d703ceb9fe.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa2f01b0c3113c808ca5215d703ceb9fe.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9adf06793fb10dd1f3f83841ba9d2753.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9adf06793fb10dd1f3f83841ba9d2753.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a42e7ad444b7180ac1d30c5b065af48c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa42e7ad444b7180ac1d30c5b065af48c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd1151ed3fce7c7bf95f00d8d2e1d8e2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd1151ed3fce7c7bf95f00d8d2e1d8e2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/541f0956a58696e2c07a2b0047a0b0c4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F541f0956a58696e2c07a2b0047a0b0c4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/12d57f8583f7124ebbbe4b04c3e63d61.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F12d57f8583f7124ebbbe4b04c3e63d61.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7defcb0066adcf664abc6a66c7b91fe9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7defcb0066adcf664abc6a66c7b91fe9.jpg&q=75"></div>
 
 (澳門電台消息) 澳珠開展聯合海上巡查執法行動，分別對各自管轄海域的錨泊船舶作安全排查，共出動 13艘船艇及 54人。期間澳門海事及水務局及珠方人員於十六浦對開水域發現並清理長 4,300米的違法佈放蟹籠。
 
@@ -617,129 +777,3 @@
 食店負責人葉先生：“都會較‘疏爽’，都會說有券扣券，‘疏爽’一些的。希望當然繼續，因為接下來新年過了之後，尤其是新年過了之後，那個是淡季來的，所以這個活動想繼續下去，對整個市道都有些幫助。”
 
 政府早前指，今次活動聯動逾1,320間商戶提供疊加優惠；當局早前指，截至本月3日已累計發放逾1,827萬張電子優惠券，核銷優惠金額超過3.22億澳門元。
-
-
----
-### 衛生局籲家長關注子女吸食電子煙情況
-
-*2026-12-17 19:04｜澳廣視 TDM（澳門廣播電視）*
-
-衛生局表示，青少年電子煙使用率呈上升趨勢，呼籲家長提高警覺，及早介入。
-
-本澳已全面禁止製造、分銷、銷售、進口和出口電子煙，並禁止攜帶電子煙出入境澳門，違者可被科處四千元罰款；而明年元旦起，罰款將大幅提高至一萬元；明年7月起，任何人在居所以外地點消費或管有電子煙，可被科處澳門元1,500元罰款。
-
-衛生局表示，根據《澳門青少年煙草使用調查》顯示，青少年電子煙使用率呈上升趨勢。衛生局呼籲家長提高警覺，多加留意子女的日常生活習慣及身心健康狀況，做到及早發現、及早介入。家長若發現子女有吸食電子煙的情況，應保持冷靜，以耐心溝通與勸導代替責備，必要時尋求專業支援，如透過各衛生中心或山頂醫院轉介至戒煙門診。
-
-
----
-### 立法會細則性通過明年財政預算案
-
-*2026-12-17 19:03｜澳廣視 TDM（澳門廣播電視）*
-
-立法會細則性通過《2027年財政年度預算案》法案，將繼續實施一系列惠民措施，包括現金分享計劃等。經濟財政司司長吳惠嫻稱，估算明年博彩毛收入為2,400億元，若實際收入持續疲弱而出現預算收支壓力，會啟動緊縮預算機制，在確保不影響民生福利開支下，要求各部門減少非必要開支。
-
-2027年財政年度預算案預算收入為1,436.4億澳門元，預算開支為1,429.3億元，預算結餘為7.2億元，整份財政預算以年度博彩毛收入2,400億元作為主要計算基礎。經濟財政司司長吳惠嫻表示，若博彩毛收入未如預期而出現預算收支壓力，會啟動緊縮預算機制，在確保民生福利開支不受影響的情況下，要求各部門減少及暫停非必要開支。
-
-經濟財政司司長吳惠嫻：“如果真是出現平衡不到、非常異常的情況時，如果不是法律已經明確規定一定要買的東西，不是原先已經訂立的合同一定要買的東西，我們就先不要買，其實意思是叫公共部門大家麻煩要量入為出。真的有很多東西未必完全可以控制到，譬如博彩毛收入每一個月的情況，但如果萬一有這樣的情況，我們自己內部都有機制去調節，用好每一筆的款項。”
-
-另外，立法會一般性通過修改《行政程序法典》法案。行政法務司司長黃少澤表示，法案建議引入“電子行政原則”，推進行政現代化。
-
-行政法務司司長黃少澤：“明確公共行政當局優先使用電子方式開展行政程序，並推動利害關係人透過電子方式使用公共服務。此外，如具備相關技術條件，且能確保通訊安全性，容許合議機關以視像方式舉行會議。為程式上的行為方式設立原則性的指引，訂明程式上的行為原則上須以最簡單且最能符合而達致目的的方式為之，取消部分已經不合時宜的通知方式，以及增加電子通知方式。”
-
-法案又建議縮短現行制度中已有的期間，並規定尚未明確的期間，以進一步促進程序快捷性。
-
-
----
-### 澳哈互免簽入境逗留期限將延至30日
-
-*2026-12-17 19:03｜澳廣視 TDM（澳門廣播電視）*
-
-本澳與哈薩克互免簽證入境逗留期限將延長至30日。
-
-行政法務司司長黃少澤及哈薩克駐華大使代表雙方簽署有關議定書，日後持特區護照的澳門居民免簽證進入哈薩克，而哈薩克護照持有人亦可免簽證進入本澳，兩者的最長逗留期限均由原來14日延長至30日。修正議定書的確定生效日期將另行公布。
-
-
----
-### 短片創作大賽助澳門原創走向國際舞台
-
-*2026-12-17 19:02｜澳廣視 TDM（澳門廣播電視）*
-
-為推動本澳青年在數字文創的發展，勞工事務局舉辦AIGC短片創作大賽，入圍作品將獲邀參與亞洲AIGC國際電影節。
-
-澳門青年AIGC短片創作大賽舉行頒獎禮，共頒發14個獎項。主辦的勞工事務局表示，透過“培訓+實踐+成果轉化”，協助青年在數字文創開拓更廣闊的發展空間。
-
-勞工事務局局長陳元童：“我們期望透過舉辦今次大賽，讓澳門青年在實戰中掌握AIGC創作工具，將創意轉化為高質量的視聽作品，為日後投身數字文創及相關行業累積經驗。”
-
-本次大賽以挖掘澳門本土特色、講述新時代澳門故事為核心，初賽入圍及決賽創作作品，將直接獲得2027亞洲AIGC國際電影節“澳門星光計劃”的參與機會，推動本澳原創作品走向國際舞台。
-
-
----
-### 中葡藝術年展開幕冀進一步連結中葡文化
-
-*2026-12-17 19:02｜澳廣視 TDM（澳門廣播電視）*
-
-第八屆“相約澳門——中葡文化藝術節”之“中國與葡語國家藝術年展”於龍環葡韻開幕，展期由周五起至明年2月。
-
-今次展覽以“流轉”為主題，邀請來自內地、澳門及海外的三位藝術家參展，展出涵蓋多媒體影像、動態裝置及繪畫等作品，呈現中葡文化在澳門交融所形成的獨特面貌。文化體育局表示，本澳作為中西文化交匯之地，持續發揮中葡薈萃的文化優勢，展覽進一步連結中葡文化，讓中葡情誼在文明互鑒中長久延續。又表示當局將繼續透過舉辦多元藝術文化活動，助力推進中國與葡語國家的文化交流，更好地融入和服務國家發展大局。
-
-
----
-### 抗戰舞台劇劇本交流會舉行
-
-*2026-12-17 19:02｜澳廣視 TDM（澳門廣播電視）*
-
-一個以抗戰為主題的舞台劇劇本創作分享交流會在澳門舉行，講述抗戰期間中國報人堅持辦報的事跡。
-
-原創舞台劇《一張報紙的抗戰》劇本創作分享交流會舉行，中聯辦宣傳文體部副部長白冰等出席。主辦的中國對外文化集團有限公司表示，舞台劇講述抗戰期間《大公報》六次遷館的歷史，希望觀眾銘記當時報人的事蹟。
-
-中國對外文化集團有限公司董事長、總經理郭利群：“《大公報》先後六次遷報館，在重慶，為了躲避日機轟炸，他們把印刷機安在防空洞裡繼續出報。做這部戲，就是想讓更多人了解中國報人在民族危亡關頭的氣節。”
-
-本次交流會亦邀請本澳新聞和戲劇界人士，就劇本人物塑造和情節安排交流意見。
-
-
----
-### eClass事件 一校數十學生資料有風險
-
-*2026-12-17 19:01｜澳廣視 TDM（澳門廣播電視）*
-
-就eClass系統日前遭受惡意攻擊的事件，教育及青年發展局表示，涉及本澳一所規模較小的學校，約數十名學生資料有機會涉及相關風險。
-
-eClass系統日前遭受惡意攻擊的事件，教育及青年發展局已與服務供應商召開會議，了解最新情況，責成服務供應商採取相應措施，將倘有的影響減至最低，確保系統在安全的情況下儘快恢復運作。根據服務供應商回覆，是次事件涉及本澳一所規模較小的學校，約數十名學生資料有機會涉及相關風險。
-
-教青局已發函提醒所有學校，留意系統登入、存取或操作情況，並通知使用eClass系統的學校啟動應變機制，採取預防性下線措施，以及採用其他途徑與家長保持聯繫和處理校務工作。如校方發現異常、懷疑遭到網絡攻擊或需要技術支援，應立即聯繫司警網絡安全事故預警及應急中心。
-
-
----
-### 塔石廣場聖誕市集周五開鑼
-
-*2026-12-17 19:01｜澳廣視 TDM（澳門廣播電視）*
-
-塔石廣場聖誕市集將於周五起一連16日舉行。
-
-本年度聖誕市集由18日至翌年1月2日，下午2時至晚上11時開放，而12月24日、25日及31日將延長開放至晚上12時。市集設有12個聖誕禮品檔及12個小食檔，亦設深受歡迎的旋轉木馬、小火車、迷宮等遊玩設施、聖誕佈置及流動表演，與市民及遊客歡度聖誕，共享冬日歡樂時光。
-
-
----
-### 公監局局長廖志漢宣誓就職
-
-*2026-12-17 19:00｜澳廣視 TDM（澳門廣播電視）*
-
-公共資產監督管理局局長廖志漢宣誓就職。
-
-就職儀式由行政長官岑浩輝監誓，行政長官辦公室主任陳格見證。廖志漢表示，衷心感謝行政長官的信任和支持，未來將一如既往秉持廉潔奉公、務實擔當的精神，帶領公監局團隊齊心協力，落實特區“三五”規劃任務部署，積極切實履行監督公共資本企業和統籌協調公共財政資助的兩項核心職責，促進公共資產的保值增值，確保公帑使用的效益。
-
-
----
-### 修改行政程序法典法案獲立法會一般性通過
-
-*2026-12-17 18:59｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F56e071c6db367876a530ffc55e69eb8f.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd53c978fbc986768bce8858a07458cc7.jpeg&q=75"></div>
-
-(澳門電台消息) 立法會全體會議一般性通過修改《行政程序法典》法案。法案建議引入電子行政原則，明確行政當局優先使用電子方式開展行政程序；容許合議機關以視像方式舉行會議；簡化行政程序，包括取消部分不合時宜的通知方式，增加電子通知方式等。
-
-會上議員關注如何確保線下服務不受影響，以及未來前線人員的培訓和人手配置等。列席的行政法務司司長黃少澤重申，法案新增的電子行政原則並非全面“一刀切”，政府強調優先推動政務電子化，兼顧弱勢群體的需要，保留櫃檯或線下服務；至於電子通知方式僅以市民自願在事先加入電子通知服務時才會使用，即使將來個別程序全流程採用電子化步驟，公共部門在當面接待時，亦會向不熟悉線上操作的市民提供必要協助。
-
-有議員關注修法與澳琴規則銜接的關係，黃少澤回應稱，澳琴規則銜接和機制對接涉及兩地制度，今次法案為澳門法律制度，不能在法典中直接規定涉及內地的相關規則銜接和機制對接，但相信今次修法後，有助推動澳琴規則銜接。(李美琪 黃翠婷)

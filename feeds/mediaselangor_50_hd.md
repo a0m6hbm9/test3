@@ -1,3 +1,145 @@
+### TNG明年如期征0.5%手续费 月交易额低于RM4000商家豁免
+
+*2026-12-18 03:53｜雪兰莪媒体团队*
+
+尽管可能面对商家的抵制行动，TNG Digital坚持从明年1月1日起，向符合条件的商家征收0.5%手续费。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/02/248f1a1a5a60330c19c0973a0c6ca5d9.jpg?w=1200&ssl=1&quality=75" alt="TNG明年如期征0.5%手续费 月交易额低于RM4000商家豁免"></div><p align="center"><em>TNG明年如期征0.5%手续费 月交易额低于RM4000商家豁免</em></p>
+
+（吉隆坡18日讯）尽管面对商家及商业团体可能发起抵制行动， 一触即通数字私人有限公司 （TNG Digital）坚持从明年1月1日起，向符合条件的商家征收0.5%商家折扣率（MDR）手续费，不会展延落实日期，也无意调低收费。
+
+根据《每日新闻》报道，TNG Digital总执行长倪翔指出，公司过去7年来一直免费提供相关服务，即使再延迟一个月、两个月或半年，也不会带来太大改变。
+
+他说，私人企业不可能永远免费提供服务，因此若收费决定及落实时间已无法避免，公司就必须按计划推行。
+
+“我们建议采用0.5%的收费率，以及4000令吉的交易额门槛，目的是让二维码支付业务达到收支平衡，而非追求高额盈利。”
+
+他今日在记者会上这么指出。出席者包括财政部副部长刘镇东。
+
+TNG Digital日前宣布，在今年12月31日结束收费豁免期后，从2027年1月1日起，针对符合MDR收费条件的数码支付交易征收0.5%手续费。
+
+根据公司发给商家的通知，有关费用将从商家收到的付款金额中自动扣除。
+
+MDR是商家接受数码支付时通常须承担的费用，按交易金额的一定百分比计算，并直接从商家收到的款项中扣除。
+
+以0.5%的收费率计算，顾客支付50令吉，商家须承担25仙手续费。
+
+倪翔强调，MDR由商家承担，不得转嫁给顾客，也不能在顾客账单上另行列出数码支付附加费。
+
+他进一步解释，TNG Digital并不会全数收取0.5%手续费，因为部分费用必须支付给国家支付交换系统及其他金融机构。
+
+此外，公司也须承担基础设施建设、网络安全、防范诈骗及日常营运成本。
+
+他说，商家仍可选择转用其他银行或服务供应商，通过互通的DuitNow QR系统接受付款，而部分供应商目前仍提供零MDR收费。
+
+“如果商家认为我们的安全保障、便利性及服务值得承担0.5%手续费，我们欢迎他们继续使用平台。
+
+“但如果商家的营业利润微薄，无法承担这笔费用，市场是自由的，我们也会协助他们顺利转用其他服务。”
+
+他补充，TNG Digital不会向选择转用其他服务供应商的商家收取任何费用，也会协助他们转移至联昌国际银行（CIMB）或其他提供零MDR收费的银行。
+
+倪翔指出，目前每月约有50万名活跃商家使用TNG Digital平台，其中60%商家的每月交易额低于4000令吉，因此不会受到MDR收费影响。
+
+他说，约36%的商家每月通过TNG Merchant QR处理超过4000令吉交易额，将受到新收费措施影响。
+
+他强调，4000令吉门槛只计算通过TNG Merchant QR进行的交易，不包括现金付款、其他二维码交易，或通过个人账户进行的转账。
+
+他也保证，在可预见的未来，公司无意将MDR收费率调高至0.5%以上，因为TNG Digital并不以从二维码支付业务获取高额利润为目标。
+
+“我们的商家群体约80%是中小型企业（SME）。我们希望在确保这项业务达到收支平衡的同时，尽可能保障他们的利益。”
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8b880611625f6c7846e0ecf88363423a.jpg?w=1200&ssl=1&quality=75" alt="TNG明年起征0.5%手续费 林家全促暂缓免加重小商贩负担"></div><p align="center"><em>TNG明年起征0.5%手续费 林家全促暂缓免加重小商贩负担</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/1a1af92bd078fa492b61ad22468a7ef0.jpg?w=1200&ssl=1&quality=75" alt="调查印尼号码发威胁信息 法迪拉：液化天然气设施加强安保"></div><p align="center"><em>调查印尼号码发威胁信息 法迪拉：液化天然气设施加强安保</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/680d849ee36240c41b5c5cb09348ecd5.jpg?w=1200&ssl=1&quality=75" alt="Rapid KL推数码月票方便用户 可通过TNG电子钱包购买及激活"></div><p align="center"><em>Rapid KL推数码月票方便用户 可通过TNG电子钱包购买及激活</em></p>
+
+標籤：TNG eWallet、TNG、一触即通电子钱包
+
+
+---
+### 极强厄尔尼诺来袭 大马明年1月起迎酷热干旱
+
+*2026-12-18 03:47｜雪兰莪媒体团队*
+
+厄尔尼诺处于极强阶段，大马预计最快明年1月迎来更炎热干燥天气，影响料持续至2027年5月。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/89c0d37910f60d6a509100b6463efb30.png?w=1200&ssl=1&quality=75" alt="极强厄尔尼诺来袭 大马明年1月起迎酷热干旱"></div><p align="center"><em>极强厄尔尼诺来袭 大马明年1月起迎酷热干旱</em></p>
+
+（吉隆坡18日讯）受目前处于极强阶段的厄尔尼诺现象影响，马来西亚预计最快于明年1月迎来更炎热、干燥的天气，相关影响料持续至2027年5月。
+
+马来西亚气象局在文告中指出，随着东北季候风接近尾声，降雨量明显减少的情况预计将逐步显现，进而增加极端高温、干旱、林火及烟霾发生的风险。
+
+气象局表示，上述情况可能对农业与粮食安全、水供、能源、公共卫生及教育五大领域造成影响。
+
+其中，高温少雨不仅可能降低农作物及牲畜的生产力，也可能导致水坝水位下降，减少生水供应。
+
+与此同时，冷气机使用量增加将推高电力需求；酷热天气与烟霾也可能威胁公众健康，并影响学校的日常活动。
+
+有鉴于此，气象局呼吁民众节约用水，在天气炎热时减少户外活动，并在发现露天焚烧活动后，立即向有关当局举报。
+
+气象局将持续监测厄尔尼诺现象的最新发展，并适时发布天气资讯与警报。公众可通过该局官方网站及myCuaca手机应用程式，掌握最新天气动态。
+
+联合国警告：厄尔尼诺现象加剧非洲和中美洲粮食危机
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/65b68a9a31052dd1e3330880407a5ebe.jpg?w=1200&ssl=1&quality=75" alt="联合国警告：厄尔尼诺现象加剧非洲和中美洲粮食危机"></div>
+
+超级厄尔尼诺加剧干旱 烟霾风险恐延至明年5月
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/4089b312b494dabf2353557e6bf4833e.jpg?w=1200&ssl=1&quality=75" alt="超级厄尔尼诺加剧干旱 烟霾风险恐延至明年5月"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fd7118c3dd497166977b827abbf087c55.jpg&q=75" alt="咖啡控注意！ 巴西咖啡明年或涨价"></div><p align="center"><em>咖啡控注意！ 巴西咖啡明年或涨价</em></p>
+
+雪消拯局严阵应对厄尔尼诺 加强高风险区部署
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/67acb23eb795040936c17e335cffb744.jpg?w=1200&ssl=1&quality=75" alt="雪消拯局严阵应对厄尔尼诺 加强高风险区部署"></div>
+
+標籤：厄尔尼诺、气象局、东北季候风
+
+
+---
+### 全国98项房屋计划沦烂尾 雪州占41项
+
+*2026-12-18 03:40｜Yasmin Ramlan*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/10/cc306467feed051610dfd2af3175b4ba.jpg?w=1200&ssl=1&quality=75" alt="全国98项房屋计划沦烂尾 雪州占41项"></div><p align="center"><em>全国98项房屋计划沦烂尾 雪州占41项</em></p>
+
+（莎阿南18日讯）雪兰莪州私人房屋发展计划烂尾案件全国最多，截至今年10月31日共有41项，影响数以千计的购屋者。
+
+房屋及地方政府部长倪可敏指出，全国根据1966年房屋发展（管制与执照）法令（第118号法令）记录的烂尾房屋计划共有98项，涉及2万6971个房屋单位及1万4622名购屋者。
+
+吉兰丹以13项烂尾计划位居第二，登嘉楼则有11项。
+
+他说，房屋及地方政府部坚持问责原则，并高度关注直接影响人民利益的烂尾房屋计划。
+
+他昨日以书面方式回答国会上议员伊亚雅各布有关全国公共房屋烂尾计划名单及政府解决措施的提问时指出，配合昌明大马的施政目标，部门致力确保发展商承担全部责任，通过针对性及有效措施解决私人房屋计划烂尾问题。
+
+倪可敏说，一旦房屋计划正式被列为烂尾项目，当局将对相关发展商采取严厉行动，包括将发展商及公司董事列入黑名单、禁止他们申请新的房屋发展执照，以及冻结有关项目的房屋发展户头，防止未经授权的财务交易。
+
+他说，房屋部也会充当协调方，安排发展商、购屋者、金融机构、技术部门及其他利益相关者展开谈判，在现有法律及公共利益框架下寻求解决方案。
+
+此外，房屋部也与地方政府及州政府合作，鉴定具备复建条件的项目，并接洽有意接手烂尾工程的拯救发展商。
+
+部门也会与地方政府及相关机构举行技术会议和实地视察，处理影响工程复建的问题，同时举办论坛，鼓励私人界参与烂尾项目复建工作。
+
+倪可敏指出，政府于2026年1月1日推行的昌明房屋改革计划（Madani Housing Reform），旨在强化房屋生态体系、保障购屋者权益，并以2030年实现零问题房屋计划为目标。
+
+这项改革措施包括推行电子买卖合约（eSPA），简化发展商与购屋者之间的交易程序。
+
+他说，房屋改革也是部门改善房屋领域治理及保障购屋者权益的整体努力之一。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/65691bbac059798be1bf6a804edd4f66.jpg?w=1200&ssl=1&quality=75" alt="房地部解决逾1600搁置房屋项目"></div><p align="center"><em>房地部解决逾1600搁置房屋项目</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/0ab576a59de707ac06ce7a7def60eb68.jpg?w=1200&ssl=1&quality=75" alt="公共工程须兼顾工期成本质量 南达：三项达标才算提前竣工"></div><p align="center"><em>公共工程须兼顾工期成本质量 南达：三项达标才算提前竣工</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2017/11/fbf5ac417f4d78990be7273a65ed05eb.jpg?w=1200&ssl=1&quality=75" alt="房屋发展法拟引入OTP机制 REHDA要求磋商敲定细节"></div><p align="center"><em>房屋发展法拟引入OTP机制 REHDA要求磋商敲定细节</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/006bf55b875cd99bcce1b8ef8ea21d20.jpg?w=1200&ssl=1&quality=75" alt="倪可敏访中联部交流廉政建设 探讨深化马中合作"></div><p align="center"><em>倪可敏访中联部交流廉政建设 探讨深化马中合作</em></p>
+
+標籤：烂尾、倪可敏、发展商
+
+
+---
 ### 阿邦佐维持副手阵容 3副总理今宣誓就任
 
 *2026-12-18 03:23｜马新社*
@@ -20,11 +162,11 @@
 
 砂盟挺团结政府至任期届满 阿都卡林：政治稳定利招资
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/c02da6c01cb1907e27ccab157db6b134.jpg?w=1200&ssl=1&quality=75" alt="砂盟挺团结政府至任期届满 阿都卡林：政治稳定利招资"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fc02da6c01cb1907e27ccab157db6b134.jpg&q=75" alt="砂盟挺团结政府至任期届满 阿都卡林：政治稳定利招资"></div>
 
 陆兆福祝贺阿邦佐哈里续掌砂政 感谢选民支持火箭3人当选
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/27ab3d1405b28a6cb6a3fdc20327a406.jpg?w=1200&ssl=1&quality=75" alt="陆兆福祝贺阿邦佐哈里续掌砂政 感谢选民支持火箭3人当选"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F27ab3d1405b28a6cb6a3fdc20327a406.jpg&q=75" alt="陆兆福祝贺阿邦佐哈里续掌砂政 感谢选民支持火箭3人当选"></div>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8044f9a508a53b7c3cb7eed56a0d5803.jpg?w=1200&ssl=1&quality=75" alt="住宅失火3人脱险 47岁女子葬身火海"></div><p align="center"><em>住宅失火3人脱险 47岁女子葬身火海</em></p>
 
@@ -112,7 +254,7 @@ Rapid KL强调，乘客及道路使用者的安全始终是公司的首要考量
 
 男子驾本田CR-V企图冲撞警员，警开枪制伏并逮捕30余岁男子，另一名同党仍在逃，嫌犯涉巴冷刀抢劫案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75" alt="男子驾休旅车企图冲撞警员 警开枪制伏逮捕"></div><p align="center"><em>男子驾休旅车企图冲撞警员 警开枪制伏逮捕</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=1200&ssl=1&quality=75" alt="男子驾休旅车企图冲撞警员 警开枪制伏逮捕"></div><p align="center"><em>男子驾休旅车企图冲撞警员 警开枪制伏逮捕</em></p>
 
 （莎阿南18日讯）一名男子驾驶本田CR-V休旅车企图冲撞执行任务的警员，警方为阻止对方而开枪，最终将男子制伏逮捕，惟另一名涉案同党仍在逃。
 
@@ -294,9 +436,9 @@ Rapid KL强调，乘客及道路使用者的安全始终是公司的首要考量
 
 “警方目前正调取闭路电视画面、录取目击者口供，并查明嫌犯是否涉及其他罪案。”
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/f749fd79de8cead4fe2b625c1c50197a.webp?w=1200&ssl=1&quality=75" alt="疑从9楼停车场坠下 17岁少女毙命"></div><p align="center"><em>疑从9楼停车场坠下 17岁少女毙命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Ff749fd79de8cead4fe2b625c1c50197a.webp&q=75" alt="疑从9楼停车场坠下 17岁少女毙命"></div><p align="center"><em>疑从9楼停车场坠下 17岁少女毙命</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75" alt="少女涉嫌偷窃电缆 逃逸不果落网"></div><p align="center"><em>少女涉嫌偷窃电缆 逃逸不果落网</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=1200&ssl=1&quality=75" alt="少女涉嫌偷窃电缆 逃逸不果落网"></div><p align="center"><em>少女涉嫌偷窃电缆 逃逸不果落网</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/80b8b07d730e7dd0f47535bd3567b8cf.webp?w=1200&ssl=1&quality=75" alt="布城15岁少女坠楼身亡"></div><p align="center"><em>布城15岁少女坠楼身亡</em></p>
 
@@ -484,9 +626,9 @@ UiTM学生事务副校长莫哈末沙兹里证实，有关活动已获得宿舍�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/96b655e58e0a1943f71d4f21807e0e88.jpg?w=1200&ssl=1&quality=75" alt="【马六甲州选】阿德里：州选非浪费公帑 执政权最终由人民决定"></div><p align="center"><em>【马六甲州选】阿德里：州选非浪费公帑 执政权最终由人民决定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/11/532b6678dd1cac0b66fb15676309b488.jpg?w=1200&ssl=1&quality=75" alt="安华：ASB派息创7年新高 每单位6仙总额113亿令吉"></div><p align="center"><em>安华：ASB派息创7年新高 每单位6仙总额113亿令吉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F11%2F532b6678dd1cac0b66fb15676309b488.jpg&q=75" alt="安华：ASB派息创7年新高 每单位6仙总额113亿令吉"></div><p align="center"><em>安华：ASB派息创7年新高 每单位6仙总额113亿令吉</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/bc3c1bae33558c5a48ac1975da521693.jpg?w=1200&ssl=1&quality=75" alt="贪污贩毒走私一律依法查办 安华：身居高位也不例外"></div><p align="center"><em>贪污贩毒走私一律依法查办 安华：身居高位也不例外</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fbc3c1bae33558c5a48ac1975da521693.jpg&q=75" alt="贪污贩毒走私一律依法查办 安华：身居高位也不例外"></div><p align="center"><em>贪污贩毒走私一律依法查办 安华：身居高位也不例外</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff77935024def7159fc2341f5487dc703.jpg&q=75" alt="安华：年拨10亿仍不足应付债务 联土局完整报告料明年初呈内阁"></div><p align="center"><em>安华：年拨10亿仍不足应付债务 联土局完整报告料明年初呈内阁</em></p>
 
@@ -666,7 +808,7 @@ MBSA全体职员承诺与市长 齐心加强服务传递
 
 *2026-12-17 12:00｜Siti Aishah Zahari*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F31bc92ef41d802693a97e139622b74d5.webp&q=75" alt="无地方政府执照及宗教局认证 雪州至今共12家宰鸡厂遭勒令停业"></div><p align="center"><em>无地方政府执照及宗教局认证 雪州至今共12家宰鸡厂遭勒令停业</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/31bc92ef41d802693a97e139622b74d5.webp?w=1200&ssl=1&quality=75" alt="无地方政府执照及宗教局认证 雪州至今共12家宰鸡厂遭勒令停业"></div><p align="center"><em>无地方政府执照及宗教局认证 雪州至今共12家宰鸡厂遭勒令停业</em></p>
 
 （莎阿南17日讯 ）截至今日，共有12间未持有雪兰莪伊斯兰宗教局（JAIS）认证及执照的宰鸡场所被令立即停止运作。
 
@@ -680,7 +822,7 @@ MBSA全体职员承诺与市长 齐心加强服务传递
 
 他接受《雪兰莪媒体》访问时指出，当局将继续采取充公、关闭场所及拆除等行动，确保雪州人民能够安心购买符合清真标准的生鸡肉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fd23d6279ed1dd31bc83fe1a63e0806b4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/d23d6279ed1dd31bc83fe1a63e0806b4.jpg?w=1200&ssl=1&quality=75"></div>
 
 针对建议规定每家屠宰场必须聘用持有认证资格的屠宰员或官员，法米亚表示，相关新政策仍处于讨论阶段。
 
@@ -696,113 +838,15 @@ MBSA全体职员承诺与市长 齐心加强服务传递
 
 所有涉事场所也根据2007年莎阿南市政厅食品营业执照条例接获罚单，场内物品则遭充公。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1e41b0bfec1f71014171a07d16db93ce.jpg&q=75" alt="4宰鸡场未获JAIS认证 莎阿南市政厅勒令停业"></div><p align="center"><em>4宰鸡场未获JAIS认证 莎阿南市政厅勒令停业</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1e41b0bfec1f71014171a07d16db93ce.jpg?w=1200&ssl=1&quality=75" alt="4宰鸡场未获JAIS认证 莎阿南市政厅勒令停业"></div><p align="center"><em>4宰鸡场未获JAIS认证 莎阿南市政厅勒令停业</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd89f42343861dd5dae4354c902514d27.jpg&q=75" alt="雪州首办最佳清真食品与饮料奖 助业者进军国际市场"></div><p align="center"><em>雪州首办最佳清真食品与饮料奖 助业者进军国际市场</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d89f42343861dd5dae4354c902514d27.jpg?w=1200&ssl=1&quality=75" alt="雪州首办最佳清真食品与饮料奖 助业者进军国际市场"></div><p align="center"><em>雪州首办最佳清真食品与饮料奖 助业者进军国际市场</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F05%2F692babeb54eb8584dd216886b8fc8ff1.jpg&q=75" alt="梳邦机场噪音扰民20年 法米亚建议装声学传感器加强管制"></div><p align="center"><em>梳邦机场噪音扰民20年 法米亚建议装声学传感器加强管制</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/05/692babeb54eb8584dd216886b8fc8ff1.jpg?w=1200&ssl=1&quality=75" alt="梳邦机场噪音扰民20年 法米亚建议装声学传感器加强管制"></div><p align="center"><em>梳邦机场噪音扰民20年 法米亚建议装声学传感器加强管制</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fafd548aa8c0e3f5558ebb4055ee4ad46.jpg&q=75" alt="雪州欢迎民意批评与建议 法米亚：持续检讨改善施政"></div><p align="center"><em>雪州欢迎民意批评与建议 法米亚：持续检讨改善施政</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/afd548aa8c0e3f5558ebb4055ee4ad46.jpg?w=1200&ssl=1&quality=75" alt="雪州欢迎民意批评与建议 法米亚：持续检讨改善施政"></div><p align="center"><em>雪州欢迎民意批评与建议 法米亚：持续检讨改善施政</em></p>
 
 標籤：法米亚、宰鸡场、JAIS
-
-
----
-### 数据中心工地非法接驳水管 造成甘榜居民水压下降
-
-*2026-12-17 11:40｜Nurdini Rosliza*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff3d0b13be0dff1aa78f6f3c012c4e4d6.jpg&q=75" alt="数据中心工地非法接驳水管 造成甘榜居民水压下降"></div><p align="center"><em>数据中心工地非法接驳水管 造成甘榜居民水压下降</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fcd720d90820c26e412afb15c0a7a39af.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8154391918fefbb95e7fd674077fe0b5.jpg&q=75"></div>
-
-（瓜拉冷岳17日讯）瓜拉冷岳甘榜双溪格兰布（Kampung Sungai Kelambu）一处数据中心建筑工地涉嫌非法接驳水管取水，导致附近甘榜居民面对水压下降及供水受影响的问题。
-
-国家水务服务委员会（SPAN）营运部执法组主任艾纳尤斯曼出，当局与雪兰莪水供管理公司（Air Selangor）于今年9月4日展开检查时，发现有人在该公司一条直径200毫米的主要水管上，非法接驳两条水管。
-
-他说，两条非法接驳的水管均采用直径50毫米的高密度聚乙烯（HDPE）管，而且没有安装合法水表。
-
-“检查发现，两条水管都连接至抽水泵系统，以便更快速、大量地抽取水源。”
-
-他今日在甘榜双溪格兰布出席取缔非法接驳水管执法行动后，接受媒体访问时这么指出。
-
-他说，非法取得的水源用于有关建筑工地的日常运作，包括仓库、办公室、拥有20间房间的员工宿舍、厕所及食堂。
-
-不过，抽水泵系统的运作导致水管压力下降，进而影响附近甘榜居民的供水。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fcdd48ceb5c14f423190436b022f0dde9.jpg&q=75"></div>
-
-REMY ARIFIN/MEDIA SELANGOR
-
-艾纳尤斯曼指出，这起事件也导致水务营运商蒙受估计32万令吉的损失，涉及非法使用8万5532立方米的水。
-
-他说，当局援引2006年水务服务工业法令（第655号法令）第123（1）条文调查此案。
-
-一旦罪成，涉案者可被判最高100万令吉罚款，或监禁不超过10年，或两者兼施。
-
-“这类违法行为不仅影响水务营运商的收入，也会导致非收益水（NRW）比例上升，并可能损害供水分配系统的完整性。”
-
-他表示，SPAN严正看待非法接驳水管及盗水活动，未来将继续与水务营运商合作，加强监督及执法，打击相关行为。
-
-公众若掌握涉嫌盗水或未经许可接驳水管活动的情报，可通过WhatsApp 012-288 0000，或电邮至 aduan@span.gov.my 向SPAN举报。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F7503076f520aad2a097e5d410a9e6da6.jpg&q=75" alt="Air Selangor拨700万换水管 解决士拉央峇鲁水压低困扰"></div><p align="center"><em>Air Selangor拨700万换水管 解决士拉央峇鲁水压低困扰</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F05%2F3cfa0a0c5dea89c1ae93f142ab808521.jpg&q=75" alt="避免数据中心与民争水 政府研议替代水源收费"></div><p align="center"><em>避免数据中心与民争水 政府研议替代水源收费</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fcf74aac8914b3001ae18f01ded64b301.png&q=75" alt="AI发展有赖数据中心及算力 哥宾星：政府须及早部署"></div><p align="center"><em>AI发展有赖数据中心及算力 哥宾星：政府须及早部署</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fe515a0b9094629d03ee9948aa506e55f.jpg&q=75" alt="兴业投行：三重利好驱动 大马建筑领域2027年迎发展机遇"></div><p align="center"><em>兴业投行：三重利好驱动 大马建筑领域2027年迎发展机遇</em></p>
-
-標籤：数据中心、水管、SPAN、Air Selangor
-
-
----
-### 雪州拟推新发展条件 发展商须先建蓄水池
-
-*2026-12-17 11:20｜Siti Rohaizah Zainal*
-
-雪州政府计划规定所有发展项目必须设置蓄水池，以加强水资源管理及雨水控制能力，降低水灾风险。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fbbf340f347593612a82d23c794259d97.jpg&q=75" alt="雪州拟推新发展条件 发展商须先建蓄水池"></div><p align="center"><em>雪州拟推新发展条件 发展商须先建蓄水池</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F819b9318deedc1c8737c4acbee17db75.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F05a5970fdf0136a67d68382e3bef3337.jpg&q=75"></div>
-
-（莎阿南17日讯）雪兰莪州政府计划规定所有发展项目必须 设置蓄水池 ，以加强水资源管理及雨水控制能力，降低水灾风险。
-
-雪州基础设施行政议员依兹汉哈欣指出，这项规定将成为地方政府（PBT）审批发展项目时必须遵循的指南。
-
-他说，现有发展项目申请条件包括提交蚀控与泥沙控制计划（ESCP）或设置沉淀池，但未来仅有这些措施已不足够，发展商还必须负责蓄存雨水。
-
-“雪州将成为首个强制要求发展项目先建设蓄水池的州属。这项规定无需提呈国会，只须通过州规划委员会（SPC）批准。”
-
-他说，一旦获批成为指南，地方政府就必须将蓄水池列为发展计划的审批条件，无论私人或非私人发展项目，申请者都必须遵守。
-
-他接受@capricepodcast播客节目访问时指出，这项措施是主动解决发展区水流及泥沙控制问题的方式之一。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F86d6b7d2c69aac41e671551941e4772c.jpg&q=75"></div>
-
-依兹汉也透露，这项措施将延伸至土方采石场，以应对有关活动可能引发的水灾问题。
-
-他说，土方采石场虽然持有准证，但目前缺乏相关管控；当业者挖掘泥土并运往其他地点进行填土工程时，可能加剧泥浆水灾。
-
-另一方面，他指出，闪电水灾管理必须采取系统化方式，避免大量雨水在同一时间涌入河流及沟渠，导致水流溢出。
-
-他以交通流量作比喻，指车辆若在同一时间集中上路，便容易造成交通拥堵；同样地，雨水也必须分阶段排放，避免同时流入沟渠及河流。
-
-“因此，我们需要兴建蓄水池。雪州目前有超过600座蓄水池，发挥蓄存雨水的作用。”
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/ee06678b85cc6199c71240bd132e5de7.jpg?w=1200&ssl=1&quality=75" alt="发展商须在工程初期建蓄水池 依兹汉：否则停工兼撤准证"></div><p align="center"><em>发展商须在工程初期建蓄水池 依兹汉：否则停工兼撤准证</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb30bb19747a291fe6c7dbad049430c1e.jpg&q=75" alt="雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险"></div><p align="center"><em>雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F172e0cf42ea9c742ce7aebab8a242478.jpg&q=75" alt="休闲湖变蓄洪池 莎阿南第7区率先落实"></div><p align="center"><em>休闲湖变蓄洪池 莎阿南第7区率先落实</em></p>
-
-標籤：依兹汉、蓄水池、发展商
 
 
 ---
@@ -826,13 +870,13 @@ REMY ARIFIN/MEDIA SELANGOR
 
 兼任通讯部长的法米说，首相希望砂盟继续加强合作与承诺，直至本届政府任期届满。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2F761a86125b928a1ea21cb3d8531b32c0.jpg&q=75" alt="阿邦佐哈里宣誓就任砂拉越总理"></div><p align="center"><em>阿邦佐哈里宣誓就任砂拉越总理</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/06/761a86125b928a1ea21cb3d8531b32c0.jpg?w=1200&ssl=1&quality=75" alt="阿邦佐哈里宣誓就任砂拉越总理"></div><p align="center"><em>阿邦佐哈里宣誓就任砂拉越总理</em></p>
 
 【砂拉越州选】阿邦佐：赢77席任重道远 砂盟续争取MA63所赋权益
 
 【砂拉越州选】非正式消息：砂盟达三分二多数执政门槛
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5ce8c0502f6a98bee7d57b95144c2329.jpg&q=75" alt="【砂拉越州选】非正式消息：砂盟达三分二多数执政门槛"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5ce8c0502f6a98bee7d57b95144c2329.jpg?w=1200&ssl=1&quality=75" alt="【砂拉越州选】非正式消息：砂盟达三分二多数执政门槛"></div>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c078e8e1a73b77fe32efb0a4b17e27ad.jpg?w=1200&ssl=1&quality=75" alt="阿邦佐维持副手阵容 3副总理今宣誓就任"></div><p align="center"><em>阿邦佐维持副手阵容 3副总理今宣誓就任</em></p>
 
@@ -846,7 +890,7 @@ REMY ARIFIN/MEDIA SELANGOR
 
 法米盼马新社新领导层强化电视台与电台服务，祝贺阿鲁拉祖任总执行长，并建议RTM检讨国家对话节目形式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F05a8a4d3f9b4e976b0bbd2ae45a6ae5b.png&q=75" alt="法米盼马新社新领导层 持续强化电视台与电台服务"></div><p align="center"><em>法米盼马新社新领导层 持续强化电视台与电台服务</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/05a8a4d3f9b4e976b0bbd2ae45a6ae5b.png?w=1200&ssl=1&quality=75" alt="法米盼马新社新领导层 持续强化电视台与电台服务"></div><p align="center"><em>法米盼马新社新领导层 持续强化电视台与电台服务</em></p>
 
 （吉隆坡17日讯）通讯部长拿督斯里法米希望马新社在新领导层的带领下，持续强化提升马新社电视台和马新社电台等各项服务。
 
@@ -878,11 +922,11 @@ REMY ARIFIN/MEDIA SELANGOR
 
 法米指出，上述方式旨在确保人民更深入了解政府所推行的各项举措。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F02c5c3e7c9204f1bfc7cd35c0858ab28.jpg&q=75" alt="阿鲁拉祖接任马新社总执行长 法米冀兼顾永续经营与公信力"></div><p align="center"><em>阿鲁拉祖接任马新社总执行长 法米冀兼顾永续经营与公信力</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/02c5c3e7c9204f1bfc7cd35c0858ab28.jpg?w=1200&ssl=1&quality=75" alt="阿鲁拉祖接任马新社总执行长 法米冀兼顾永续经营与公信力"></div><p align="center"><em>阿鲁拉祖接任马新社总执行长 法米冀兼顾永续经营与公信力</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F5827ac9119c4facc04b41cbeb6eba7da.webp&q=75" alt="携手科技企业应对AI数码时代 阿士瓦：媒体人应具创业能力"></div><p align="center"><em>携手科技企业应对AI数码时代 阿士瓦：媒体人应具创业能力</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/5827ac9119c4facc04b41cbeb6eba7da.webp?w=1200&ssl=1&quality=75" alt="携手科技企业应对AI数码时代 阿士瓦：媒体人应具创业能力"></div><p align="center"><em>携手科技企业应对AI数码时代 阿士瓦：媒体人应具创业能力</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc1be967b9b51671c870be39529af56c0.jpg&q=75" alt="马新社电台台长阿兹兰逝世 享年57岁！"></div><p align="center"><em>马新社电台台长阿兹兰逝世 享年57岁！</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c1be967b9b51671c870be39529af56c0.jpg?w=1200&ssl=1&quality=75" alt="马新社电台台长阿兹兰逝世 享年57岁！"></div><p align="center"><em>马新社电台台长阿兹兰逝世 享年57岁！</em></p>
 
 標籤：法米、马新社、电视台
 
@@ -894,7 +938,7 @@ REMY ARIFIN/MEDIA SELANGOR
 
 内政部长赛夫丁说，斯里曼丹黄金投资案逮捕行动仍在持续，警方已捕21人，调查报告完成后将提呈总检察署。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/763db01871a2b8ed2cdae0670c4d2d25.webp?w=1200&ssl=1&quality=75" alt="赛夫丁：斯里曼丹案调查未完 逮捕行动仍在持续"></div><p align="center"><em>赛夫丁：斯里曼丹案调查未完 逮捕行动仍在持续</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F763db01871a2b8ed2cdae0670c4d2d25.webp&q=75" alt="赛夫丁：斯里曼丹案调查未完 逮捕行动仍在持续"></div><p align="center"><em>赛夫丁：斯里曼丹案调查未完 逮捕行动仍在持续</em></p>
 
 内政部长拿督斯里赛夫丁纳苏申说，连锁金店“斯里曼丹”（Sri Semantan）涉嫌非法黄金投资计划的逮捕行动，仍在持续展开。
 
@@ -926,11 +970,11 @@ REMY ARIFIN/MEDIA SELANGOR
 
 AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已被调回警队，在全国警察总长办公室属下服务。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/831f521cb446fdb37daa8cdae290c029.jpg?w=1200&ssl=1&quality=75" alt="扩查斯里曼丹金店投资骗局 内长：不排除业务涉毒活动"></div><p align="center"><em>扩查斯里曼丹金店投资骗局 内长：不排除业务涉毒活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F831f521cb446fdb37daa8cdae290c029.jpg&q=75" alt="扩查斯里曼丹金店投资骗局 内长：不排除业务涉毒活动"></div><p align="center"><em>扩查斯里曼丹金店投资骗局 内长：不排除业务涉毒活动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/01/fa22c6661b009abb1d30bcd1b564ee93.jpg?w=1200&ssl=1&quality=75" alt="空军基地运毒案：内长指主谋料下周押返大马"></div><p align="center"><em>空军基地运毒案：内长指主谋料下周押返大马</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F01%2Ffa22c6661b009abb1d30bcd1b564ee93.jpg&q=75" alt="空军基地运毒案：内长指主谋料下周押返大马"></div><p align="center"><em>空军基地运毒案：内长指主谋料下周押返大马</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/eabfb442508b35f8a345bfc89ca43b6d.jpg?w=1200&ssl=1&quality=75" alt="避免误将人贩受害者当“人蛇” 7执法机构3000人加强识别力"></div><p align="center"><em>避免误将人贩受害者当“人蛇” 7执法机构3000人加强识别力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2Feabfb442508b35f8a345bfc89ca43b6d.jpg&q=75" alt="避免误将人贩受害者当“人蛇” 7执法机构3000人加强识别力"></div><p align="center"><em>避免误将人贩受害者当“人蛇” 7执法机构3000人加强识别力</em></p>
 
 標籤：赛夫丁、斯里曼丹金店
 
@@ -942,7 +986,7 @@ AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已�
 
 通讯部明年强化政府资讯传达策略，法米要求沟通浅白易懂，让人民切实体会政策带来的实际好处。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/8b0ce7814629ac3b1bfda3e4e995ba3e.png?w=1200&ssl=1&quality=75" alt="法米：政府沟通须浅白易懂 让人民感受实际好处"></div><p align="center"><em>法米：政府沟通须浅白易懂 让人民感受实际好处</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F8b0ce7814629ac3b1bfda3e4e995ba3e.png&q=75" alt="法米：政府沟通须浅白易懂 让人民感受实际好处"></div><p align="center"><em>法米：政府沟通须浅白易懂 让人民感受实际好处</em></p>
 
 （吉隆坡17日讯）通讯部将在明年强化政府资讯传达策略，确保人民更深入了解和切实体会政府各项举措所带来的好处。
 
@@ -976,13 +1020,13 @@ AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已�
 
 他祈愿当地居民平安，并希望任何水灾事故都不会造成财物受损和人命伤亡。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ed242a3deb362606a3dc834d0a7e216a.jpg?w=1200&ssl=1&quality=75" alt="马新同意加强网络安全合作 保护儿童家庭免受威胁诈骗"></div><p align="center"><em>马新同意加强网络安全合作 保护儿童家庭免受威胁诈骗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fed242a3deb362606a3dc834d0a7e216a.jpg&q=75" alt="马新同意加强网络安全合作 保护儿童家庭免受威胁诈骗"></div><p align="center"><em>马新同意加强网络安全合作 保护儿童家庭免受威胁诈骗</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/64eade7de3a246f8cc03476794c217d0.jpg?w=1200&ssl=1&quality=75" alt="加强政府政策沟通宣传工作 法米：政绩须贴近人民生活"></div><p align="center"><em>加强政府政策沟通宣传工作 法米：政绩须贴近人民生活</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F64eade7de3a246f8cc03476794c217d0.jpg&q=75" alt="加强政府政策沟通宣传工作 法米：政绩须贴近人民生活"></div><p align="center"><em>加强政府政策沟通宣传工作 法米：政绩须贴近人民生活</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/4b008890da4d0f6afcda64d08a17d412.png?w=1200&ssl=1&quality=75" alt="国家橙色经济蓝图明年初出炉 拟探讨调整电影戏剧等娱乐税"></div><p align="center"><em>国家橙色经济蓝图明年初出炉 拟探讨调整电影戏剧等娱乐税</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F4b008890da4d0f6afcda64d08a17d412.png&q=75" alt="国家橙色经济蓝图明年初出炉 拟探讨调整电影戏剧等娱乐税"></div><p align="center"><em>国家橙色经济蓝图明年初出炉 拟探讨调整电影戏剧等娱乐税</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/6f2c9a97e4ae8ae5dcdea397d2b1f8f9.webp?w=1200&ssl=1&quality=75" alt="通讯部：讥讽标签未能免责 散播诽谤内容可受法律对付"></div><p align="center"><em>通讯部：讥讽标签未能免责 散播诽谤内容可受法律对付</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F6f2c9a97e4ae8ae5dcdea397d2b1f8f9.webp&q=75" alt="通讯部：讥讽标签未能免责 散播诽谤内容可受法律对付"></div><p align="center"><em>通讯部：讥讽标签未能免责 散播诽谤内容可受法律对付</em></p>
 
 標籤：通讯部、法米、宣传
 
@@ -992,7 +1036,7 @@ AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已�
 
 *2026-12-17 08:54｜马新社*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/11/532b6678dd1cac0b66fb15676309b488.jpg?w=1200&ssl=1&quality=75" alt="安华：ASB派息创7年新高 每单位6仙总额113亿令吉"></div><p align="center"><em>安华：ASB派息创7年新高 每单位6仙总额113亿令吉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F11%2F532b6678dd1cac0b66fb15676309b488.jpg&q=75" alt="安华：ASB派息创7年新高 每单位6仙总额113亿令吉"></div><p align="center"><em>安华：ASB派息创7年新高 每单位6仙总额113亿令吉</em></p>
 
 （吉隆坡17日讯）首相兼财长拿督斯里安华指出，国民信托基金公司（ASNB）旗下土著信托基金（ASB）每单位派息6仙，创下7年来最高派息率纪录，希望有助于增加人民储蓄并巩固财务状况。
 
@@ -1018,7 +1062,7 @@ AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已�
 
 贪污贩毒走私一律依法查办 安华：身居高位也不例外
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/bc3c1bae33558c5a48ac1975da521693.jpg?w=1200&ssl=1&quality=75" alt="贪污贩毒走私一律依法查办 安华：身居高位也不例外"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fbc3c1bae33558c5a48ac1975da521693.jpg&q=75" alt="贪污贩毒走私一律依法查办 安华：身居高位也不例外"></div>
 
 標籤：安华、土著信托基金、派息
 
@@ -1030,7 +1074,7 @@ AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已�
 
 首相安华强调涉贪污、贩毒及走私集团案件须依法行动，大人物也不例外，迄今数百人落网，并指制度漏洞须立即堵塞。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/bc3c1bae33558c5a48ac1975da521693.jpg?w=1200&ssl=1&quality=75" alt="贪污贩毒走私一律依法查办 安华：身居高位也不例外"></div><p align="center"><em>贪污贩毒走私一律依法查办 安华：身居高位也不例外</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fbc3c1bae33558c5a48ac1975da521693.jpg&q=75" alt="贪污贩毒走私一律依法查办 安华：身居高位也不例外"></div><p align="center"><em>贪污贩毒走私一律依法查办 安华：身居高位也不例外</em></p>
 
 （吉隆坡17日讯）首相安华强调，涉及贪污、贩毒及违禁品走私集团的案件，当局必须依法采取行动，即使是涉及大人物也不例外。
 
@@ -1056,9 +1100,9 @@ AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已�
 
 谈及默迪卡民调中心最新调查显示，选民对首相表现的满意度从今年8月的50%升至11月至12月期间的56%，安华向记者回应：“努力工作，还要继续努力工作，这才是最重要的。”
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/94b0594b135c73a7d020b162576b3b84.jpg?w=1200&ssl=1&quality=75" alt="打击政府机构贪污走私舞弊 安华：执法行动不得有偏袒"></div><p align="center"><em>打击政府机构贪污走私舞弊 安华：执法行动不得有偏袒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75" alt="打击政府机构贪污走私舞弊 安华：执法行动不得有偏袒"></div><p align="center"><em>打击政府机构贪污走私舞弊 安华：执法行动不得有偏袒</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/a94d3dfcf0650887e21fb82ee11ff35e.jpg?w=1200&ssl=1&quality=75" alt="非针对皇家空军人员 安华：贪污已根深蒂固"></div><p align="center"><em>非针对皇家空军人员 安华：贪污已根深蒂固</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fa94d3dfcf0650887e21fb82ee11ff35e.jpg&q=75" alt="非针对皇家空军人员 安华：贪污已根深蒂固"></div><p align="center"><em>非针对皇家空军人员 安华：贪污已根深蒂固</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/388759539bc8bf4a9280420ace12e48f.jpg?w=1200&ssl=1&quality=75" alt="企业黑手党报告期限将届 安华指示向内阁汇报进展"></div><p align="center"><em>企业黑手党报告期限将届 安华指示向内阁汇报进展</em></p>
 
@@ -1132,121 +1176,101 @@ AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已�
 
 
 ---
-### 明年起禁售瓶装电子烟烟油 李霖泰促加强执法
+### 数据中心工地非法接驳水管 造成甘榜居民水压下降
 
-*2026-12-17 07:05｜雪兰莪媒体团队*
+*2026-12-17 11:40｜Nurdini Rosliza*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/99438dde3d03e053cbb5f8c79d1916ba.png?w=1200&ssl=1&quality=75" alt="明年起禁售瓶装电子烟烟油 李霖泰促加强执法"></div><p align="center"><em>明年起禁售瓶装电子烟烟油 李霖泰促加强执法</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f3d0b13be0dff1aa78f6f3c012c4e4d6.jpg?w=1200&ssl=1&quality=75" alt="数据中心工地非法接驳水管 造成甘榜居民水压下降"></div><p align="center"><em>数据中心工地非法接驳水管 造成甘榜居民水压下降</em></p>
 
-（吉隆坡17日讯）政府将从2027年1月1日起禁止销售瓶装电子烟烟油，马来西亚安全社区联盟主席丹斯里李霖泰对此表示欢迎，并呼吁政府加强执法，同时制定明确路线图，逐步迈向全面禁止电子烟，以保障公共健康，尤其是年轻一代的健康。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/cd720d90820c26e412afb15c0a7a39af.jpg?w=1200&ssl=1&quality=75"></div>
 
-他指出，单靠宣布销售禁令及调整监管框架并不足够，关键在于确保执法单位能够在实际行动中有效落实相关措施。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8154391918fefbb95e7fd674077fe0b5.jpg?w=1200&ssl=1&quality=75"></div>
 
-他今日发文告强调，将液态及凝胶状尼古丁重新豁免于1952年毒药法令的管制，不应被解读为政府放宽监管，或认可电子烟的使用。
+（瓜拉冷岳17日讯）瓜拉冷岳甘榜双溪格兰布（Kampung Sungai Kelambu）一处数据中心建筑工地涉嫌非法接驳水管取水，导致附近甘榜居民面对水压下降及供水受影响的问题。
 
-“尼古丁仍是一种具有高度成瘾性的物质，尤其对年轻人的潜在危害，绝不能掉以轻心。”
+国家水务服务委员会（SPAN）营运部执法组主任艾纳尤斯曼出，当局与雪兰莪水供管理公司（Air Selangor）于今年9月4日展开检查时，发现有人在该公司一条直径200毫米的主要水管上，非法接驳两条水管。
 
-因此，他促请政府确保2024年公共卫生烟草与吸烟产品管制法令（852法令）获得持续且严格执行，不容任何妥协。
+他说，两条非法接驳的水管均采用直径50毫米的高密度聚乙烯（HDPE）管，而且没有安装合法水表。
 
-他说，执法机构必须加强检查、监督零售商店、打击非法销售及分销活动，并严厉对付向未成年人出售电子烟产品的商家。
+“检查发现，两条水管都连接至抽水泵系统，以便更快速、大量地抽取水源。”
 
-李霖泰指出，当局也应特别关注网络商店、未经注册的电子烟产品，以及疑似掺入合成毒品或其他有害物质的电子烟烟油。
+他今日在甘榜双溪格兰布出席取缔非法接驳水管执法行动后，接受媒体访问时这么指出。
 
-他强调，卫生部、执法机构、地方政府及马来西亚通讯及多媒体委员会之间，必须建立有效的合作机制，以确保相关管制措施取得成效。
+他说，非法取得的水源用于有关建筑工地的日常运作，包括仓库、办公室、拥有20间房间的员工宿舍、厕所及食堂。
 
-此外，他也呼吁政府加强学校、家庭及社区的反电子烟教育，提高公众对尼古丁危害的认识。
+不过，抽水泵系统的运作导致水管压力下降，进而影响附近甘榜居民的供水。
 
-他认为，政府也应为已经对尼古丁成瘾的年轻人提供适当的辅导服务及戒除尼古丁的支持，协助他们摆脱依赖。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/cdd48ceb5c14f423190436b022f0dde9.jpg?w=1200&ssl=1&quality=75"></div>
 
-“我们不能让吸电子烟成为孩子们习以为常的行为。保护年轻人的健康，必须优先于商业利益。”
+REMY ARIFIN/MEDIA SELANGOR
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8988fd70e1acd5e8594172f872d032f1.jpg?w=1200&ssl=1&quality=75" alt="国人电子烟使用率翻倍 NGO促政府严厉执法"></div><p align="center"><em>国人电子烟使用率翻倍 NGO促政府严厉执法</em></p>
+艾纳尤斯曼指出，这起事件也导致水务营运商蒙受估计32万令吉的损失，涉及非法使用8万5532立方米的水。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/05/1f85f954e6659ef7bfaf568f77bbcb9d.webp?w=1200&ssl=1&quality=75" alt="电子烟广告线上随手可及 雪卫生局：电商模式多变执法遇挑战"></div><p align="center"><em>电子烟广告线上随手可及 雪卫生局：电商模式多变执法遇挑战</em></p>
+他说，当局援引2006年水务服务工业法令（第655号法令）第123（1）条文调查此案。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/d58a0d3051af0b4462d0bbfa93474732.png?w=1200&ssl=1&quality=75" alt="李霖泰促政府研究社会养老金 保障乐龄人士经济稳定"></div><p align="center"><em>李霖泰促政府研究社会养老金 保障乐龄人士经济稳定</em></p>
+一旦罪成，涉案者可被判最高100万令吉罚款，或监禁不超过10年，或两者兼施。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/02/9aee61830d08db86f1598654b4fc5b61.jpg?w=1200&ssl=1&quality=75" alt="雇主应以员工安全为先 李霖泰：勿只顾短期利润"></div><p align="center"><em>雇主应以员工安全为先 李霖泰：勿只顾短期利润</em></p>
+“这类违法行为不仅影响水务营运商的收入，也会导致非收益水（NRW）比例上升，并可能损害供水分配系统的完整性。”
 
-標籤：李霖泰、电子烟、852法令
+他表示，SPAN严正看待非法接驳水管及盗水活动，未来将继续与水务营运商合作，加强监督及执法，打击相关行为。
 
+公众若掌握涉嫌盗水或未经许可接驳水管活动的情报，可通过WhatsApp 012-288 0000，或电邮至 aduan@span.gov.my 向SPAN举报。
 
----
-### 安华：年拨10亿仍不足应付债务 联土局完整报告料明年初呈内阁
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/7503076f520aad2a097e5d410a9e6da6.jpg?w=1200&ssl=1&quality=75" alt="Air Selangor拨700万换水管 解决士拉央峇鲁水压低困扰"></div><p align="center"><em>Air Selangor拨700万换水管 解决士拉央峇鲁水压低困扰</em></p>
 
-*2026-12-17 06:48｜马新社*
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/05/3cfa0a0c5dea89c1ae93f142ab808521.jpg?w=1200&ssl=1&quality=75" alt="避免数据中心与民争水 政府研议替代水源收费"></div><p align="center"><em>避免数据中心与民争水 政府研议替代水源收费</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff77935024def7159fc2341f5487dc703.jpg&q=75" alt="安华：年拨10亿仍不足应付债务 联土局完整报告料明年初呈内阁"></div><p align="center"><em>安华：年拨10亿仍不足应付债务 联土局完整报告料明年初呈内阁</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/cf74aac8914b3001ae18f01ded64b301.png?w=1200&ssl=1&quality=75" alt="AI发展有赖数据中心及算力 哥宾星：政府须及早部署"></div><p align="center"><em>AI发展有赖数据中心及算力 哥宾星：政府须及早部署</em></p>
 
-（莎阿南17日讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/e515a0b9094629d03ee9948aa506e55f.jpg?w=1200&ssl=1&quality=75" alt="兴业投行：三重利好驱动 大马建筑领域2027年迎发展机遇"></div><p align="center"><em>兴业投行：三重利好驱动 大马建筑领域2027年迎发展机遇</em></p>
 
-首相拿督斯里安华说，昨日提呈内阁特委会初步报告显示，政府每年拨款近10亿令吉，仍不足以应付联土局的债务。
-
-“我们每年批准近10亿令吉的拨款，但联土局管理层和特工队却告知，10亿令吉还不足够。如果不拨款，联土局就会垮掉。
-
-“这就是我所说的治理、管理和廉正问题。”
-
-安华今日在配合2026年全国公共服务改革大会举行的“安华与公务员交流会”上这么说。
-
-尽管如此，他说，他昨天向内阁提呈特委会初步报告，还不是完整报告，完整报告将在明年初提呈。
-
-“昨天，我在内阁会议上先概述初步框架，完整报告将在之后提呈。”
-
-首相坦言，我国公共服务体系并不完善，因此，自他执政4年以来，政府已检讨多项服务制度，以完善整体架构，包括退休制度，以及调整护士等特定群体的津贴。
-
-不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/388759539bc8bf4a9280420ace12e48f.jpg?w=1200&ssl=1&quality=75" alt="企业黑手党报告期限将届 安华指示向内阁汇报进展"></div><p align="center"><em>企业黑手党报告期限将届 安华指示向内阁汇报进展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F5f2abc7183a2380f8ace58789fdb21b3.jpg&q=75" alt="“生命之河”计划违规定 政府收回59块土地另规划"></div><p align="center"><em>“生命之河”计划违规定 政府收回59块土地另规划</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F5782e3c2e6b7768c637bfd614c3d8314.jpg&q=75" alt="雪州拨25万令吉 助FELDA社区组织发展"></div><p align="center"><em>雪州拨25万令吉 助FELDA社区组织发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F09%2F9b01860aaf1aef6653a1615ae7f4a0bf.webp&q=75" alt="隐瞒授权书转移16片土地 联土前总监不认罪7万保外"></div><p align="center"><em>隐瞒授权书转移16片土地 联土前总监不认罪7万保外</em></p>
-
-標籤：联邦土地发展局、内阁、安华
+標籤：数据中心、水管、SPAN、Air Selangor
 
 
 ---
-### 质疑动机是争权或政策分歧 安华：策动政变应到此为止
+### 雪州拟推新发展条件 发展商须先建蓄水池
 
-*2026-12-17 06:38｜马新社*
+*2026-12-17 11:20｜Siti Rohaizah Zainal*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8c45d432d84ee44c048f7a743b978167.jpg&q=75" alt="质疑动机是争权或政策分歧 安华：策动政变应到此为止"></div><p align="center"><em>质疑动机是争权或政策分歧 安华：策动政变应到此为止</em></p>
+雪州政府计划规定所有发展项目必须设置蓄水池，以加强水资源管理及雨水控制能力，降低水灾风险。
 
-（莎阿南17日讯）首相拿督斯里安华说，我国已经为各种纷扰感到疲惫不堪，任何企图策动政变的行动应到此为止，以便政府能在剩下约一年的任期履行人民赋予的委托。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/bbf340f347593612a82d23c794259d97.jpg?w=1200&ssl=1&quality=75" alt="雪州拟推新发展条件 发展商须先建蓄水池"></div><p align="center"><em>雪州拟推新发展条件 发展商须先建蓄水池</em></p>
 
-他说，涉及上述企图的人士从未说明其行动背后的理由，究竟是因为不认同政府政策，还是政府在落实政府议程方面有不足之处。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/819b9318deedc1c8737c4acbee17db75.png?w=1200&ssl=1&quality=75"></div>
 
-“几天前，国内再次传出有人企图以俗称‘戳穿屋顶’的方式夺权，但正式说法是企图推翻政府。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/05a5970fdf0136a67d68382e3bef3337.jpg?w=1200&ssl=1&quality=75"></div>
 
-“感谢真主，党内大多数人或我国人民都认为，既然我们还有大约一年的委托，就让我们好好履行。
+（莎阿南17日讯）雪兰莪州政府计划规定所有发展项目必须 设置蓄水池 ，以加强水资源管理及雨水控制能力，降低水灾风险。
 
-“我们已经为各种纷扰感到疲惫不堪。这么做究竟为了什么？是因为不认同政策？因为施政议程落实不足？
+雪州基础设施行政议员依兹汉哈欣指出，这项规定将成为地方政府（PBT）审批发展项目时必须遵循的指南。
 
-“还是纯粹为了争夺权力而动用各种手段？究竟为了什么？他们从未作出解释。”
+他说，现有发展项目申请条件包括提交蚀控与泥沙控制计划（ESCP）或设置沉淀池，但未来仅有这些措施已不足够，发展商还必须负责蓄存雨水。
 
-安华今日为2026年全国公共服务改革大会主持开幕，在会上致词时时这么说。
+“雪州将成为首个强制要求发展项目先建设蓄水池的州属。这项规定无需提呈国会，只须通过州规划委员会（SPC）批准。”
 
-出席者包括通讯部长拿督斯里法米、高等教育部长拿督斯里赞比里、种植及原产业部长拿督斯里诺莱妮阿末、政府首席秘书丹斯里三苏阿兹里，以及公共服务局总监拿督阿都哈林。
+他说，一旦获批成为指南，地方政府就必须将蓄水池列为发展计划的审批条件，无论私人或非私人发展项目，申请者都必须遵守。
 
-安华说，他昨日觐见国家元首苏丹依布拉欣陛下长达3小时期间，也向陛下解释此事。
+他接受@capricepodcast播客节目访问时指出，这项措施是主动解决发展区水流及泥沙控制问题的方式之一。
 
-此外，他强调，首相肩负重大责任，必须树立良好榜样，维护价值观和品德，并善待公务员。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/86d6b7d2c69aac41e671551941e4772c.jpg?w=1200&ssl=1&quality=75"></div>
 
-“我和同僚们……我们都尽最大努力，感谢真主，尽管期间出现各种纷扰，但过去4年来，我们仍能平稳、安宁地领导国家。”
+依兹汉也透露，这项措施将延伸至土方采石场，以应对有关活动可能引发的水灾问题。
 
-他说，尽管首相和部长可能更替，但作为国家支柱的公共服务体系必须受到维护，以提升国家地位。
+他说，土方采石场虽然持有准证，但目前缺乏相关管控；当业者挖掘泥土并运往其他地点进行填土工程时，可能加剧泥浆水灾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8245ac112713e91f8104de227da8b843.jpg&q=75" alt="元首谕令陆兆福复职 续推国家交通发展议程"></div><p align="center"><em>元首谕令陆兆福复职 续推国家交通发展议程</em></p>
+另一方面，他指出，闪电水灾管理必须采取系统化方式，避免大量雨水在同一时间涌入河流及沟渠，导致水流溢出。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/388759539bc8bf4a9280420ace12e48f.jpg?w=1200&ssl=1&quality=75" alt="企业黑手党报告期限将届 安华指示向内阁汇报进展"></div><p align="center"><em>企业黑手党报告期限将届 安华指示向内阁汇报进展</em></p>
+他以交通流量作比喻，指车辆若在同一时间集中上路，便容易造成交通拥堵；同样地，雨水也必须分阶段排放，避免同时流入沟渠及河流。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2018/09/0852d270bc1ce3da959876fcee7aee86.jpg?w=1200&ssl=1&quality=75" alt="安华：政府重点提升教育素质 不仓促恢复UPSR与PT3"></div><p align="center"><em>安华：政府重点提升教育素质 不仓促恢复UPSR与PT3</em></p>
+“因此，我们需要兴建蓄水池。雪州目前有超过600座蓄水池，发挥蓄存雨水的作用。”
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f7bc24b243055a58b0d434c7cec21f7.jpg?w=1200&ssl=1&quality=75" alt="安华：希盟认真看待选民讯号 持续检讨改善不足"></div><p align="center"><em>安华：希盟认真看待选民讯号 持续检讨改善不足</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/ee06678b85cc6199c71240bd132e5de7.jpg?w=1200&ssl=1&quality=75" alt="发展商须在工程初期建蓄水池 依兹汉：否则停工兼撤准证"></div><p align="center"><em>发展商须在工程初期建蓄水池 依兹汉：否则停工兼撤准证</em></p>
 
-標籤：安华、推翻政府、国家元首
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b30bb19747a291fe6c7dbad049430c1e.jpg?w=1200&ssl=1&quality=75" alt="雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险"></div><p align="center"><em>雪州拨1300万提升莎阿南两蓄水池 依兹汉：降低武吉拉惹水灾风险</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/172e0cf42ea9c742ce7aebab8a242478.jpg?w=1200&ssl=1&quality=75" alt="休闲湖变蓄洪池 莎阿南第7区率先落实"></div><p align="center"><em>休闲湖变蓄洪池 莎阿南第7区率先落实</em></p>
+
+標籤：依兹汉、蓄水池、发展商
 
 
 ---
@@ -1360,7 +1384,7 @@ AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已�
 
 八打灵再也市政厅通过PA24+倡议，将小型发展项目审批时间从90天缩短至24小时，预料有助减少违建情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2f88e83d9f60379534d3346d595abdff.jpg&q=75" alt="灵市政厅审批90天缩至24小时 莎丽娜：避免业主放弃守法"></div><p align="center"><em>灵市政厅审批90天缩至24小时 莎丽娜：避免业主放弃守法</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2f88e83d9f60379534d3346d595abdff.jpg?w=1200&ssl=1&quality=75" alt="灵市政厅审批90天缩至24小时 莎丽娜：避免业主放弃守法"></div><p align="center"><em>灵市政厅审批90天缩至24小时 莎丽娜：避免业主放弃守法</em></p>
 
 （八打灵再也17日讯）八打灵再也市政厅（MBPJ）通过PA24+倡议，将符合条件的小型发展项目审批时间缩短至24小时，让业主获批后更快动工，预料有助减少违建情况。
 
@@ -1886,7 +1910,7 @@ Suhaila Shahrul Annuar
 
 2025年，他透过此计划获安排在UiTM专科中心接受手术，如今生活恢复正常，重拾健康。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/f749fd79de8cead4fe2b625c1c50197a.webp?w=1200&ssl=1&quality=75" alt="车祸后突呼吸困难倒地 75岁老翁死于心脏病"></div><p align="center"><em>车祸后突呼吸困难倒地 75岁老翁死于心脏病</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Ff749fd79de8cead4fe2b625c1c50197a.webp&q=75" alt="车祸后突呼吸困难倒地 75岁老翁死于心脏病"></div><p align="center"><em>车祸后突呼吸困难倒地 75岁老翁死于心脏病</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2F2d29c5c266fd3b0b71c950f1e0b44723.jpg&q=75" alt="关税局官员运动时猝逝 女演员丽塔鲁戴妮痛失胞兄"></div><p align="center"><em>关税局官员运动时猝逝 女演员丽塔鲁戴妮痛失胞兄</em></p>
 

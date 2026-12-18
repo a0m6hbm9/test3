@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-18T13:13:00+11:00</updated>
+  <updated>2026-12-18T14:14:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolworths-cyberattack-fallout-could-grocery-prices-rise-as-losses-top-180-million/wnt0irxw9</id>
+    <title>【超市網絡危機五日蝕 1.8 億】食品市場加價風險在所難免？</title>
+    <updated>2026-12-18T14:14:00+11:00</updated>
+    <content type="html"><![CDATA[<p>Woolworths 遭網絡攻擊後，五日內錄得近1.8億元的銷售額虧損，有分析指，問題將為超市帶來持續衝擊，澳洲食品市場加價風險是否已在所難免？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolworths-cyberattack-fallout-could-grocery-prices-rise-as-losses-top-180-million/wnt0irxw9"/>
+    <summary><![CDATA[Woolworths 遭網絡攻擊後，五日內錄得近1.8億元的銷售額虧損，有分析指，問題將為超市帶來持續衝擊，澳洲食品市場加價風險是否已在所難免？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-18T14:14:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/major-hazard-light-rule-change-in-queensland/qsu9kubqz</id>
     <title>多州假期實施雙倍扣分 一地改例加強道路安全</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-china-built-new-car-sales-november-2026/8fih1rw1r"/>
     <summary><![CDATA[澳洲今年 11 月每售出 10 輛新車，有 4 輛在中國製造，佔整體新車銷量 41%。最暢銷車款是哪款？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-14T11:02:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/the-csiro-has-identified-mammalian-meat-allergy-mma-hotspots/z1nr736uf</id>
-    <title>研究首揭澳洲蜱蟲肉類過敏症高危區</title>
-    <updated>2026-12-14T10:59:00+11:00</updated>
-    <content type="html"><![CDATA[<p>一項研究首次揭示，澳洲因蜱蟲叮咬而引發肉類過敏症的高危地區。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/the-csiro-has-identified-mammalian-meat-allergy-mma-hotspots/z1nr736uf"/>
-    <summary><![CDATA[一項研究首次揭示，澳洲因蜱蟲叮咬而引發肉類過敏症的高危地區。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-14T10:59:00+11:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T02:48:09+00:00</updated>
+  <updated>2026-12-18T03:56:28+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,48 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/la-anchor-childcare-workers-quit-pay-issues/107501118</id>
+    <title>Workers at troubled WA childcare company quit over pay and conditions</title>
+    <updated>2026-12-18T03:56:28+00:00</updated>
+    <author>
+      <name>Kirsty Lichtenstein and Georgia Loney</name>
+    </author>
+    <content type="html"><![CDATA[<p>Workers at an embattled regional childcare company have resigned en masse in protest over delayed pay and poor conditions.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/la-anchor-childcare-workers-quit-pay-issues/107501118"/>
+    <summary>Workers at an embattled regional childcare company have resigned en masse in protest over delayed pay and poor conditions.</summary>
+    <category term="Child Care"/>
+    <category term="Children"/>
+    <published>2026-12-18T03:56:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/man-accused-of-helping-dezi-freeman-denied-bail-second-time/107517308</id>
+    <title>Man accused of helping Dezi Freeman again denied bail</title>
+    <updated>2026-12-18T03:50:46+00:00</updated>
+    <author>
+      <name>Alexandra Alvaro</name>
+    </author>
+    <content type="html"><![CDATA[<p>Mark Anthony Mahony, 66, who is charged with perverting the course of justice by providing accommodation to the police killer, was refused bail for a second time.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/man-accused-of-helping-dezi-freeman-denied-bail-second-time/107517308"/>
+    <summary>Mark Anthony Mahony, 66, who is charged with perverting the course of justice by providing accommodation to the police killer, was refused bail for a second time.</summary>
+    <category term="Courts"/>
+    <published>2026-12-18T03:50:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/tga-urgent-warning-unapproved-peptides/107516906</id>
+    <title>TGA issues urgent warning over unapproved peptides</title>
+    <updated>2026-12-18T03:38:34+00:00</updated>
+    <author>
+      <name>Caitlyn Gribbin and Rachel Carbonell</name>
+    </author>
+    <content type="html"><![CDATA[<p>An unapproved peptide containing nearly seven times the labelled amount and another containing only blue-coloured dye, has prompted an urgent warning from the medicines regulator.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/tga-urgent-warning-unapproved-peptides/107516906"/>
+    <summary>An unapproved peptide containing nearly seven times the labelled amount and another containing only blue-coloured dye, has prompted an urgent warning from the medicines regulator.</summary>
+    <published>2026-12-18T03:38:34+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/yumbah-aquaculture-dutton-way-abalone-farm-land-sale/107515966</id>
     <title>Site of controversial proposed abalone farm in Victoria to be sold</title>
@@ -45,7 +87,7 @@
     <title>New Victorian MP accused of grooming teenager</title>
     <updated>2026-12-18T02:31:41+00:00</updated>
     <author>
-      <name>Richard Willingham</name>
+      <name>Richard Willingham and Melissa Brown</name>
     </author>
     <content type="html"><![CDATA[<p>Victoria's new government says it will not comment on allegations of grooming made against a newly elected Liberal MP.
 </p>]]></content>
@@ -102,7 +144,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/gabrielle-williams-named-new-victorian-labor-leader/107515548</id>
-    <title>Gabrielle Williams named new Victorian Labor leader</title>
+    <title>Victorian Labor Party announces new leader after disastrous election result</title>
     <updated>2026-12-18T01:40:13+00:00</updated>
     <author>
       <name>Rachel Eddie and Melissa Brown</name>
@@ -223,7 +265,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822</id>
-    <title>Live: Steve Smith's screamer helps Australia expose NZ's tail-enders</title>
+    <title>Live: NZ tailenders frustrate Aussie bowlers after Steve Smith's screamer</title>
     <updated>2026-12-18T00:07:37+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
@@ -348,51 +390,5 @@
     <category term="Environmental Impacts"/>
     <category term="Oil and Gas"/>
     <published>2026-12-17T22:04:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/melton-aged-care-services-stopped-federal-reform/107512776</id>
-    <title>Victorian council's decision to stop aged care services labelled 'cowardly'</title>
-    <updated>2026-12-17T21:43:50+00:00</updated>
-    <author>
-      <name>Margaret Paul</name>
-    </author>
-    <content type="html"><![CDATA[<p>More than 50 Victorian local governments have pulled out of offering aged care services in the past five years.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/melton-aged-care-services-stopped-federal-reform/107512776"/>
-    <summary>More than 50 Victorian local governments have pulled out of offering aged care services in the past five years.</summary>
-    <category term="Aged Care"/>
-    <category term="Local Government"/>
-    <published>2026-12-17T21:43:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/eyre-peninsula-power-outage-report/107507284</id>
-    <title>One month on, local MP wants answers on major power outage</title>
-    <updated>2026-12-17T21:39:34+00:00</updated>
-    <author>
-      <name>Jodie Hamilton</name>
-    </author>
-    <content type="html"><![CDATA[<p>One month on, questions remain about how three new electricity towers failed, leaving 24,000 customers without power.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/eyre-peninsula-power-outage-report/107507284"/>
-    <summary>One month on, questions remain about how three new electricity towers failed, leaving 24,000 customers without power.</summary>
-    <category term="Electricity Production and Distribution"/>
-    <category term="Extreme Weather Events"/>
-    <category term="Agriculture"/>
-    <published>2026-12-17T21:39:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/government-and-traditional-owners-face-off-over-island-name/107507280</id>
-    <title>The battle between a colonial name and an ancient one</title>
-    <updated>2026-12-17T21:21:27+00:00</updated>
-    <author>
-      <name>Nikki Sorbello</name>
-    </author>
-    <content type="html"><![CDATA[<p>Three years ago the traditional owners of the world's largest sand island celebrated the restoration of its ancient name, K'gari. Now they're facing it being relegated to parentheses.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/government-and-traditional-owners-face-off-over-island-name/107507280"/>
-    <summary>Three years ago the traditional owners of the world's largest sand island celebrated the restoration of its ancient name, K'gari. Now they're facing it being relegated to parentheses.</summary>
-    <category term="Indigenous Australians"/>
-    <category term="Government"/>
-    <published>2026-12-17T21:21:27+00:00</published>
   </entry>
 </feed>

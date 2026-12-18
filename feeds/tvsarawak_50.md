@@ -212,7 +212,7 @@ Beliau turut berharap parti-parti berkenaan mengekalkan pendekatan tersebut pada
 
 *2026-12-17 09:42｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-23-2.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-23-2.png&q=75"></div>
 
 （古晋17日讯）砂新内阁料将迎来人事调整，部分部门名称也可能有所更动，完整内阁名单预计最迟于本月28日公布。
 

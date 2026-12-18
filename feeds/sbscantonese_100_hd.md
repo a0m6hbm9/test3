@@ -1,3 +1,11 @@
+### 【超市網絡危機五日蝕 1.8 億】食品市場加價風險在所難免？
+
+*2026-12-18 14:14*
+
+Woolworths 遭網絡攻擊後，五日內錄得近1.8億元的銷售額虧損，有分析指，問題將為超市帶來持續衝擊，澳洲食品市場加價風險是否已在所難免？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 多州假期實施雙倍扣分 一地改例加強道路安全
 
 *2026-12-18 13:13*
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 *2026-12-07 19:29*
 
 早前有華文報紙發出清盤通知，引發結業猜測。當僱員收到公司相關通知時，是否等於失去工作？欠薪、退休金和遣散費又能否追回？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 7 日)
-
-*2026-12-07 18:57*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese

@@ -1,3 +1,11 @@
+### 【超市網絡危機五日蝕 1.8 億】食品市場加價風險在所難免？
+
+*2026-12-18 14:14*
+
+Woolworths 遭網絡攻擊後，五日內錄得近1.8億元的銷售額虧損，有分析指，問題將為超市帶來持續衝擊，澳洲食品市場加價風險是否已在所難免？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 多州假期實施雙倍扣分 一地改例加強道路安全
 
 *2026-12-18 13:13*
@@ -387,11 +395,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-14 11:02*
 
 澳洲今年 11 月每售出 10 輛新車，有 4 輛在中國製造，佔整體新車銷量 41%。最暢銷車款是哪款？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 研究首揭澳洲蜱蟲肉類過敏症高危區
-
-*2026-12-14 10:59*
-
-一項研究首次揭示，澳洲因蜱蟲叮咬而引發肉類過敏症的高危地區。 #sbsaudiopodcast #sbscantonese #cantonese

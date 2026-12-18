@@ -62,7 +62,7 @@
 
 在强调两国佛教渊源时，吉安·布尚先生表示，去年越南人民热情迎请来自印度的佛舍利，是两国共同遗产的生动见证。今年7月，佛陀首次说法之地——鹿野苑（Sarnath）佛教遗址被联合国教科文组织列入《世界遗产名录》，使印度的世界遗产总数增至45处。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBRR2-jwWy0l-yp-ggZ-A8e/ando.jpg.avif" alt="ando.jpg"></div><p align="center"><em>ando.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBRR2-jwWy0l-yp-ggZ-A8e/ando.jpg.avif?w=1200&ssl=1&quality=75" alt="ando.jpg"></div><p align="center"><em>ando.jpg</em></p>
 
 活动现场。（秋兰 摄）
 
@@ -82,7 +82,7 @@
 
 *2026-12-18 09:04｜更新：2026-12-18 09:09｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrjWqp8mz2jxKZ87FlptFYdCTQ07hJm7V9Ht19EoZ7JsQ/base64.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrjWqp8mz2jxKZ87FlptFYdCTQ07hJm7V9Ht19EoZ7JsQ/base64.png.webp"></div>
 
 2026年12月18日星期五 09:04
 
@@ -94,13 +94,29 @@
 
 
 ---
+### 越南外汇和黄金市场的相关信息【图表新闻】
+
+*2026-12-18 09:00｜更新：2026-12-18 10:50｜Nhan Dan Online*
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3bjHigK0JP8dh4kKvmnLjwSvZnlPll0y0-fKHWAX1MTA/ty-gia-4876.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年12月18日星期五 09:00
+
+越南外汇和黄金市场的相关信息【图表新闻】
+
+2026年12月18日上午，越南国家银行所公布的越盾对美元的中心汇率为25725。
+
+標籤：越南外汇、黄金市场、越盾、越南国家银行、美元、中心汇率、'越南外汇、中心汇率'
+
+
+---
 ### 社论：传递越南充满活力、富有创新精神、勇于担当、积极为国际社会作出贡献的声音
 
 *2026-12-18 01:35｜Nhan Dan Online*
 
 越共中央总书记、越南社会主义共和国主席苏林和越南高级代表团圆满结束了应美利坚合众国总统唐纳德·特朗普邀请赴美出席2026年二十国集团（G20）领导人峰会并开展双边活动的访问。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw49spPwXuU29FA-I50kWvcpxqExYLX5SRkqeXc0LvSA7A/261217a01.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw49spPwXuU29FA-I50kWvcpxqExYLX5SRkqeXc0LvSA7A%2F261217a01.png.webp&q=75"></div>
 
 此访在国际友人心中留下了深刻印象，展现了一个不断奋发进取、弘扬合作与团结精神、积极融入国际社会，为全球和平、繁荣与可持续发展作出贡献的越南。通过此次访问取得的成果，越南的外交能力、国际声望和地位进一步提升，为成功举办2027年亚太经合组织（APEC）“越南年”创造了有利条件。
 
@@ -142,45 +158,45 @@
 
 越共中央书记处书记、国家副主席武氏映春出席会议。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5kpO7TDRR6PxT9F2Vf6fH0/02.jpg.avif" alt="02.jpg"></div><p align="center"><em>02.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5kpO7TDRR6PxT9F2Vf6fH0%2F02.jpg.avif&q=75" alt="02.jpg"></div><p align="center"><em>02.jpg</em></p>
 
 国家主席办公厅2026年工作总结暨2027年核心任务部署会议现场。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5srt8-TLMTbAeDPYM-cMI-/03.jpg.avif?w=1200&ssl=1&quality=75" alt="03.jpg"></div><p align="center"><em>03.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5srt8-TLMTbAeDPYM-cMI-%2F03.jpg.avif&q=75" alt="03.jpg"></div><p align="center"><em>03.jpg</em></p>
 
 越共中央委员、国家主席办公厅主任黎庆海在会上发表讲话。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5usMX3bwEXvvBiB3Pa6ytL/04.jpg.avif?w=1200&ssl=1&quality=75" alt="04.jpg"></div><p align="center"><em>04.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5usMX3bwEXvvBiB3Pa6ytL%2F04.jpg.avif&q=75" alt="04.jpg"></div><p align="center"><em>04.jpg</em></p>
 
 国家主席办公厅法律司司长阮越德在会上作报告。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh6x2FQK_DtZ-1ROPZ6611jV/05.jpg.avif?w=1200&ssl=1&quality=75" alt="05.jpg"></div><p align="center"><em>05.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh6x2FQK_DtZ-1ROPZ6611jV%2F05.jpg.avif&q=75" alt="05.jpg"></div><p align="center"><em>05.jpg</em></p>
 
 国家主席办公厅对外司司长阮武河黎在会上作报告。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5hd1LK2UN6OalP0WdfKXe3/06.jpg.avif?w=1200&ssl=1&quality=75" alt="06.jpg"></div><p align="center"><em>06.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5hd1LK2UN6OalP0WdfKXe3%2F06.jpg.avif&q=75" alt="06.jpg"></div><p align="center"><em>06.jpg</em></p>
 
 越共中央总书记、国家主席苏林在会上发表指导性讲话。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5nwqcPFn_BjXMwCowAGzrc/07.jpg.avif?w=1200&ssl=1&quality=75" alt="07.jpg"></div><p align="center"><em>07.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5nwqcPFn_BjXMwCowAGzrc%2F07.jpg.avif&q=75" alt="07.jpg"></div><p align="center"><em>07.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5gRW6XxgZLU7evsopCpqMK/08.jpg.avif?w=1200&ssl=1&quality=75" alt="08.jpg"></div><p align="center"><em>08.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5gRW6XxgZLU7evsopCpqMK%2F08.jpg.avif&q=75" alt="08.jpg"></div><p align="center"><em>08.jpg</em></p>
 
 国家副主席武氏映春向优秀集体和个人授予一级独立勋章和二级、三级劳动勋章。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh4DtA8fUJSR4x6jt0xjMAwL/09.jpg.avif?w=1200&ssl=1&quality=75" alt="09.jpg"></div><p align="center"><em>09.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh4DtA8fUJSR4x6jt0xjMAwL%2F09.jpg.avif&q=75" alt="09.jpg"></div><p align="center"><em>09.jpg</em></p>
 
 国家副主席武氏映春向国家主席办公厅授予政府总理的奖状。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjV1ol5tXFHffP6QafuEkaQB/10.jpg.avif?w=1200&ssl=1&quality=75" alt="10.jpg"></div><p align="center"><em>10.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjV1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75" alt="10.jpg"></div><p align="center"><em>10.jpg</em></p>
 
 国家主席办公厅主任黎庆海向优秀集体和个人授予政府总理的奖状。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVcq6Pv3esbPzkxLvT8dBWs/11.jpg.avif?w=1200&ssl=1&quality=75" alt="11.jpg"></div><p align="center"><em>11.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVcq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75" alt="11.jpg"></div><p align="center"><em>11.jpg</em></p>
 
 国家主席办公厅副主任潘氏金莺在会上发表讲话。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVkpO7TDRR6PxT9F2Vf6fH0/12.jpg.avif?w=1200&ssl=1&quality=75" alt="12.jpg"></div><p align="center"><em>12.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75" alt="12.jpg"></div><p align="center"><em>12.jpg</em></p>
 
 標籤：越共中央总书记、国家主席、苏林、国家主席办公厅、'越共中央总书记、国家主席办公厅'
 
@@ -192,7 +208,7 @@
 
 12月17日下午，越南国会主席陈青敏在国会大厦会见了澳大利亚驻越南特命全权大使吉莉安·伯德（Gillian Bird）。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mNTWvFXxMVWeGOURVUmn9WcHkO3i02eaoDnB-9VyY4dbg/tongbithu.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。"></div><p align="center"><em>越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mNTWvFXxMVWeGOURVUmn9WcHkO3i02eaoDnB-9VyY4dbg%2Ftongbithu.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。"></div><p align="center"><em>越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。</em></p>
 
 越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会【组图】
 
@@ -206,7 +222,7 @@
 
 12月17日下午，越南国会主席陈青敏在国会大厦会见了印度尼西亚驻越南特命全权大使亚当·穆拉瓦尔曼·图吉奥（Adam Mulawarman Tugio）。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2JGotVKNcaitfoYrCs6zUUHkO3i02eaoDnB-9VyY4dbg/01-6516.jpg.webp"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2JGotVKNcaitfoYrCs6zUUHkO3i02eaoDnB-9VyY4dbg/01-6516.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越南国会主席陈青敏欢迎亚当·图吉奥赴越履新，并相信凭借丰富的经验和广博的知识，亚当·穆拉瓦尔曼·图吉奥大使将为推动双边关系发展作出积极贡献。
 
@@ -348,7 +364,7 @@
 
 在全球经济增长放缓的背景下，越南为2027 APEC年提出了主题和三项优先事项，以提升生产率为重点，并获得各成员高度共识。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2SS2-M_QemJmzX3GE_vjUsHkO3i02eaoDnB-9VyY4dbg/01-1694.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2SS2-M_QemJmzX3GE_vjUsHkO3i02eaoDnB-9VyY4dbg%2F01-1694.jpg.webp&q=75"></div>
 
 越共中央总书记、国家主席苏林在美国迈阿密举行的二十国集团（G20）领导人峰会关于“增长和去监管”议题全体会议上发表讲话时明确指出，作为2027 APEC东道主，越南确定首要优先事项是通过结构性改革和改善营商环境、数字化转型与科技创新、人力资源开发以及扶持私营经济来提升生产率。这一信息是在嘉莱省归仁举行的2027年APEC非正式高官会议（ISOM）仅数日后发出的，当时各成员经济体代表就越南提出的主题和三项优先事项进行了讨论并达成高度共识。
 
@@ -374,7 +390,7 @@
 
 越南国会主席陈青敏12月17日下午在国会大厦会见印度尼西亚驻越南特命全权大使亚当·穆拉瓦尔曼·图吉奥（Adam Mulawarman Tugio）。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mMlY1nlW-_oEBdr5w9n6T3XHkO3i02eaoDnB-9VyY4dbg/chuyengia.jpg.avif?w=1200&ssl=1&quality=75" alt="澳大利亚学者卡尔·塞耶。（受访者供图）"></div><p align="center"><em>澳大利亚学者卡尔·塞耶。（受访者供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mMlY1nlW-_oEBdr5w9n6T3XHkO3i02eaoDnB-9VyY4dbg%2Fchuyengia.jpg.avif&q=75" alt="澳大利亚学者卡尔·塞耶。（受访者供图）"></div><p align="center"><em>澳大利亚学者卡尔·塞耶。（受访者供图）</em></p>
 
 越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
 
@@ -388,7 +404,7 @@
 
 12月17日，越南政府总理黎明兴在河内出席司法部门2026年工作总结暨2027年工作部署会议。会议以线上线下相结合方式举行，主会场设在司法部总部，并与全国各省、市人民委员会进行视频连线。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo30xqRI3Kv5NaWhP4ulq0qTR2BdLcVPFP3YrAVu_jdnuM_z4Kgp90KDoWtIeYjAbqLD_iu4ZcAQMcmtQgCq5DbWyC5Y_Kw3Ab4jRNDglYNEQw/179750482231322207519155175002177735291393725310641n-6802.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo30xqRI3Kv5NaWhP4ulq0qTR2BdLcVPFP3YrAVu_jdnuM_z4Kgp90KDoWtIeYjAbqLD_iu4ZcAQMcmtQgCq5DbWyC5Y_Kw3Ab4jRNDglYNEQw%2F179750482231322207519155175002177735291393725310641n-6802.jpg.webp&q=75"></div>
 
 黎明兴总理在会议指导发言时强调，为实现今后快速、可持续发展，越南需要现代、透明、通畅的法律基础，不仅解决瓶颈，还疏通资源，为革新和国家发展开辟道路。
 
@@ -456,7 +472,7 @@
 
 该项目并非仅仅扩建航站楼或增建跑道，而是按照航空运营系统整体协同的方向实施，主要包括：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S3Mbii2FQFdN1X73F1zCDXO_pyPBQmOVoeXN5PZ4TyfZQ%2F111jpg-800x436-4647.jpg.avif&q=75" alt="111jpg-800x436-4647.jpg"></div><p align="center"><em>111jpg-800x436-4647.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrNOCWNNiMxovkgSyolBW5S3Mbii2FQFdN1X73F1zCDXO_pyPBQmOVoeXN5PZ4TyfZQ/111jpg-800x436-4647.jpg.avif?w=1200&ssl=1&quality=75" alt="111jpg-800x436-4647.jpg"></div><p align="center"><em>111jpg-800x436-4647.jpg</em></p>
 
 飞行区：两条跑道、滑行道系统及飞机停机坪。
 
@@ -490,7 +506,7 @@ T2旅客航站楼是塑造富国机场全新形象的标志性建筑。T2航站�
 
 从高空俯瞰，钢结构屋顶以舒展的曲线勾勒出凤凰展翅的形态，仿佛凤凰双翼在海岛上空展开，象征着越南奋发向前、蓬勃发展的姿态。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrGfUHo5BLveottq0wfeUuEygF3Zf3VAoBZ42sI_BkJLGJ_qCQ0WvAxDacU64z4HPug%2Fanh-2jpg-800x450.jpg.avif&q=75" alt="anh-2jpg-800x450.jpg"></div><p align="center"><em>anh-2jpg-800x450.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrGfUHo5BLveottq0wfeUuEygF3Zf3VAoBZ42sI_BkJLGJ_qCQ0WvAxDacU64z4HPug/anh-2jpg-800x450.jpg.avif?w=1200&ssl=1&quality=75" alt="anh-2jpg-800x450.jpg"></div><p align="center"><em>anh-2jpg-800x450.jpg</em></p>
 
 2026年11月，越共中央总书记、国家主席苏林视察富国机场T2航站楼建设进度。
 
@@ -504,7 +520,7 @@ T2旅客航站楼是塑造富国机场全新形象的标志性建筑。T2航站�
 
 景观区：将绿色元素与现代建筑相融合，把自然融入乘客体验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrL5sdMsq49S84GkstaPJqsso4PgUoad_x-qhhyINz8HwnMqkHgi33Tf2AhjTZdd1VSf6gkNFrwMQ2nFOuM-Bz7o%2F202120ffdb4d195bc76576355c7bbb7f.jpg.avif&q=75" alt="202120ffdb4d195bc76576355c7bbb7f.jpg"></div><p align="center"><em>202120ffdb4d195bc76576355c7bbb7f.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrL5sdMsq49S84GkstaPJqsso4PgUoad_x-qhhyINz8HwnMqkHgi33Tf2AhjTZdd1VSf6gkNFrwMQ2nFOuM-Bz7o/202120ffdb4d195bc76576355c7bbb7f.jpg.avif?w=1200&ssl=1&quality=75" alt="202120ffdb4d195bc76576355c7bbb7f.jpg"></div><p align="center"><em>202120ffdb4d195bc76576355c7bbb7f.jpg</em></p>
 
 T2航站楼——珍珠岛上的凤凰双翼。
 
@@ -526,7 +542,7 @@ T2航站楼：结构和基础建设项目已基本完成；机电系统和自动
 
 建成后，贵宾航站楼将有助于满足按照国际标准接待和服务高级代表团的要求，同时展现越南在2027年亚太经合组织峰会上的专业和现代的形象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrGfUHo5BLveottq0wfeUuEzSvC1_s2vMO5fCpHzV0KS3HkO3i02eaoDnB-9VyY4dbg%2Fanh-1jpg-1000x563.jpg.avif&q=75" alt="anh-1jpg-1000x563.jpg"></div><p align="center"><em>anh-1jpg-1000x563.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrGfUHo5BLveottq0wfeUuEzSvC1_s2vMO5fCpHzV0KS3HkO3i02eaoDnB-9VyY4dbg/anh-1jpg-1000x563.jpg.avif?w=1200&ssl=1&quality=75" alt="anh-1jpg-1000x563.jpg"></div><p align="center"><em>anh-1jpg-1000x563.jpg</em></p>
 
 技术系统和运营。
 
@@ -540,7 +556,7 @@ T2航站楼：结构和基础建设项目已基本完成；机电系统和自动
 
 不仅满足举办2027年亚太经合组织会议的要求，富国国际机场还有望成为推动该岛发展成为国际旅游、服务和贸易中心的关键驱动力之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrGfUHo5BLveottq0wfeUuExBo4N3MvkbTT_IOl_xb8LRcQRd9wIVKVuE1Nd5FPwaSw%2Fanh-2-89-5705jpg-1600x900.jpg.avif&q=75" alt="anh-2-89-5705jpg-1600x900.jpg"></div><p align="center"><em>anh-2-89-5705jpg-1600x900.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrGfUHo5BLveottq0wfeUuExBo4N3MvkbTT_IOl_xb8LRcQRd9wIVKVuE1Nd5FPwaSw/anh-2-89-5705jpg-1600x900.jpg.avif?w=1200&ssl=1&quality=75" alt="anh-2-89-5705jpg-1600x900.jpg"></div><p align="center"><em>anh-2-89-5705jpg-1600x900.jpg</em></p>
 
 凭借其现代的航空基础设施、不断提高运营能力和按照国际标准运营，富国国际机场将打开连接富国与世界的大门，成为数百万游客探索这座珍珠岛行程的起点，从游客踏上这座岛屿的第一刻起，就能感受到充满活力、现代化和融入国际社会的越南形象。（完）
 
@@ -554,7 +570,7 @@ T2航站楼：结构和基础建设项目已基本完成；机电系统和自动
 
 12月17日下午，越南外交部副部长阮明姮在外交部总部会见了12月14日至18日对越南进行工作访问的美国俄勒冈州贸易促进代表团。代表团由俄勒冈州众议院经济发展、小企业和贸易委员会主席丹尼尔· 阮（Daniel Nguyễn）众议员率领。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3YP9SOwfmeejFpsdJ7SxR-HkO3i02eaoDnB-9VyY4dbg%2F01-6553.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3YP9SOwfmeejFpsdJ7SxR-HkO3i02eaoDnB-9VyY4dbg/01-6553.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 阮明姮副部长欢迎丹尼尔· 阮众议员再次访问越南，高度评价丹尼尔· 阮以及俄勒冈州各机构和企业对推动越美关系总体发展、促进越南与俄勒冈州合作所给予的关注和作出的积极贡献。
 
@@ -582,7 +598,7 @@ T2航站楼：结构和基础建设项目已基本完成；机电系统和自动
 
 越南驻格鲁吉亚特命全权大使阮成黎12月15日在格鲁吉亚首都第比利斯总统府向格鲁吉亚总统米哈伊尔·卡韦拉什维利（Mikheil Kavelashvili）递交国书正本。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI3givXQzZEKOgDHtFpW_wKS1Hcw5HDo3LBOaB-I1k5A_2b_NSMEwnSEJ97M4hdO6Z5evQLKI4VKpyWwkxhxEnqSINKeH_sHgUmCTIVPxf9fg/dai-su-nguyen-thanh-le-trinh-quoc-thu-len-tong-thong-grudia.jpg.webp"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI3givXQzZEKOgDHtFpW_wKS1Hcw5HDo3LBOaB-I1k5A_2b_NSMEwnSEJ97M4hdO6Z5evQLKI4VKpyWwkxhxEnqSINKeH_sHgUmCTIVPxf9fg/dai-su-nguyen-thanh-le-trinh-quoc-thu-len-tong-thong-grudia.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社驻东欧记者报道，卡韦拉什维利在仪式上发表讲话时，向23个国家的特命全权大使及无任所大使介绍了格鲁吉亚经济社会发展情况以及对外方针政策。他表示，希望各位大使充分发挥桥梁纽带作用，推动格鲁吉亚同各国的友好合作关系，同时为促进各国之间的联系、维护和平、实现繁荣和共同利益作出贡献。
 
@@ -890,7 +906,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 在签约仪式上发表讲话时，河内市委委员、河内市文化体育与旅游局局长范俊龙强调，此次活动是将中央和市级各项方针主张落到实处的具体举措，其中包括关于发展越南文化的第80-NQ/TW号决议，以及关于推动旅游业成为尖端经济产业的第26-NQ/TW号决议。根据河内市2026—2030年旅游发展规划，到2030年，河内力争接待游客4700万至5050万人次，其中包括1300万至1500万人次国际游客。旅游总收入预计达到295万亿至340万亿越南盾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyCtM0igmsTkFLo2JIM3W6HK%2Fhanoi2.jpg.avif&q=75" alt="hanoi2.jpg"></div><p align="center"><em>hanoi2.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyCtM0igmsTkFLo2JIM3W6HK/hanoi2.jpg.avif" alt="hanoi2.jpg"></div><p align="center"><em>hanoi2.jpg</em></p>
 
 河内市委委员、河内市文化体育与旅游局局长范俊龙发表讲话。
 
@@ -900,7 +916,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 基于这一认识，双方致力于将内排机场打造成为“首都文化和旅游大使”。双方正在研究多种实施形式，包括展示旅游目的地和文化遗产形象，展出手工艺品及传统手工艺村产品，推广美食和节庆活动，以及举办艺术表演和体验活动。相关内容将在符合机场规划、运营条件以及安全保障要求的前提下实施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBXYrz8iNRgH1kwiPAE0Cen%2Fhanoi3.jpg.avif&q=75" alt="hanoi3.jpg"></div><p align="center"><em>hanoi3.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBXYrz8iNRgH1kwiPAE0Cen/hanoi3.jpg.avif?w=1200&ssl=1&quality=75" alt="hanoi3.jpg"></div><p align="center"><em>hanoi3.jpg</em></p>
 
 内排国际机场主任郑国俊在仪式上发表讲话。
 
@@ -908,7 +924,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 合作的一项重要支柱是在许可范围内交换航空和旅游市场信息及数据。旅客吞吐量及其结构、航线网络、航班运营频次和出行趋势等，将成为确定重点市场和市场推广优先顺序的依据。在此基础上，双方将与航空公司、旅游企业协调合作，共同制定营销计划，举办新航线、新航班开通欢迎活动，为维持现有航线运营、增加航班频次以及开通具有发展潜力的新航线提供助力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyAsz_5tBgFnt98uJaXXe1sE%2Fhanoi4.jpg.avif&q=75" alt="hanoi4.jpg"></div><p align="center"><em>hanoi4.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyAsz_5tBgFnt98uJaXXe1sE/hanoi4.jpg.avif?w=1200&ssl=1&quality=75" alt="hanoi4.jpg"></div><p align="center"><em>hanoi4.jpg</em></p>
 
 出席活动的各位代表。
 
@@ -918,7 +934,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 郑国俊先生表示，应当以全程衔接的视角看待游客的整个旅程，从选择旅游目的地、预订航班、抵达机场、体验河内，到最终离开，每一个环节都应纳入其中。各机关、单位和企业只有加强协调配合，才能共同提升整体服务质量。他同时强调，内排机场将坚定不移地确保安全、安保和运营质量，因为这是各项合作活动实现可持续发展的基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBVNquTRdeQwnRzQ-cN3e3O%2Fhanoi5.jpg.avif&q=75" alt="hanoi5.jpg"></div><p align="center"><em>hanoi5.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBVNquTRdeQwnRzQ-cN3e3O/hanoi5.jpg.avif?w=1200&ssl=1&quality=75" alt="hanoi5.jpg"></div><p align="center"><em>hanoi5.jpg</em></p>
 
 双方互换合作备忘录。
 
@@ -938,7 +954,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 2026年12月，联合国儿童基金会（UNICEF）迎来成立80周年。80年来，该基金会始终不懈努力，致力于实现为全球儿童创造更加美好生活的目标。迈入第九个十年之际，在冲突升级、气候变化、贫困以及数字时代带来的新风险的冲击下，这些成果正面临逆转的危险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7g4AfnHISf8A7hJPuUOWlcmdg_0p1uFCM6ciNdNjkEgSw%2F1712nhidong.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7g4AfnHISf8A7hJPuUOWlcmdg_0p1uFCM6ciNdNjkEgSw/1712nhidong.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 自1946年12月联合国儿童基金会成立以来，儿童权利保护工作取得了历史性进展。得益于疫苗的普及和基本医疗卫生服务网络的建设，5岁以下儿童死亡率较1990年的降幅达60%。越来越多的儿童得以走进校园，摆脱多维贫困。这些进展充分体现了国际社会为让每个孩子都拥有公平的人生起点所作出的努力。
 
@@ -964,7 +980,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 胡志明市已做好准备，欢迎战略投资者投资半导体、人工智能、清洁能源和国际金融中心四大重点领域的大型项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jIntWOE_cEI7Rd1SlTZtZv8J-EiPuD2kk4_qeYTS7rkw%2F1712hop.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jIntWOE_cEI7Rd1SlTZtZv8J-EiPuD2kk4_qeYTS7rkw/1712hop.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 日前，胡志明市贸易与投资促进中心（ITPC）与胡志明市日本商会（JCCH）联合举行2026年日本企业圆桌会议。
 
@@ -981,40 +997,6 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 此次会议有望创造务实、高效的投资合作机遇，为胡志明市和日本合作伙伴带来长远利益。（完）
 
 標籤：胡志明市、日本企业、人工智能、'胡志明市、人工智能'
-
-
----
-### 大叻跻身圣诞节和元旦假期亚洲最具性价比旅游目的地榜单
-
-*2026-12-17 21:06｜Nhan Dan Online*
-
-凭借每晚平均房价仅为129万越南盾，大叻在圣诞节和元旦假期亚洲最具性价比旅游目的地榜单中位列第四。这座“万花之城”不仅以凉爽宜人的气候、姹紫嫣红的花园吸引游客，还拥有众多承载岁月印记的法国建筑。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSAYIPrS18xoXh5hQXAmoPsTQJp-ihgWb98ZyNUUmGJaA%2Fdalat1.jpg.webp&q=75"></div>
-
-据数字平台Agoda发布的《2027年亚洲旅游趋势报告》（2027 Asia Travel Pulse），价格是游客选择住宿时最优先考虑的重要因素之一，尤其是在旅游旺季，平均有32%的亚洲游客将价格作为选择住宿地点时的首要考量。在越南，这一比例为37%。
-
-在越南年末假期期间，大叻、沙坝与河内再次成为住宿成本最为合理的三个旅游目的地，每晚平均房价分别为129万越南盾、193.4万越南盾和203.7万越南盾。
-
-大叻地处广袤的高原地区，凭借凉爽宜人的气候、风光旖旎的湖泊、姹紫嫣红的花园以及众多承载岁月印记的法国建筑，成为深受游客喜爱的旅游目的地。2026年12月20日至2027年1月3日，大叻花卉节将正式回归。届时，整座城市将绽放绚丽花彩，悠扬的音乐旋律萦绕其间，迎接圣诞节和新年的到来。
-
-来到沙坝，游客可以徒步穿越少数民族村寨，欣赏秀丽的芒花山谷，还可以前往番西邦传奇太阳世界旅游区（Sun World Fansipan Legend）。根据Agoda的数据，该旅游区是2026年上半年越南预订量最高的旅游景点。
-
-今年圣诞季，沙坝还将举办圣诞主题装饰活动、文艺演出以及一系列精彩纷呈的冬季活动。
-
-越南首都河内则为游客带来历史、文化与地方美食相融合的独特体验。游客可以欣赏传统水上木偶戏，参加小团体美食之旅，品尝街头美食，并顺道游览著名的火车街。
-
-每逢圣诞节，河内行马街和大教堂周边地区也会被装点得流光溢彩，与遍布大街小巷的浓厚节日氛围交相辉映。
-
-在亚洲最具性价比旅游目的地排行榜中，印度尼西亚三宝垄(Semarang)位居榜首，每晚平均房价仅为100.6万越南盾，是一座极具吸引力的旅游城市。
-
-漫步于著名的科塔拉马老城区(Kota Lama)，游客很容易被这里充满历史韵味的建筑、中印尼文化交融的独特印记以及丰富多样的地方美食所吸引。特别是随着年末临近，这里的街头巷尾都会披上璀璨的灯光盛装，营造出热闹而温馨的节日氛围，让游客尽情享受圣诞节和新年的欢乐时光。
-
-位居第二的是泰国南部城市合艾，每晚平均房价为113.5万越南盾。这座城市凭借各类市场、地方美食以及便利的地理位置吸引游客，游客可以从这里轻松前往周边海滩和岛屿。每逢12月，圣诞灯饰、街头节庆活动、音乐演出以及精彩的烟花表演，更为这座城市增添了浓厚的节日气息。
-
-每晚仅需118.6万越南盾，游客便可前往印度城市普里，该城市在榜单中位列第三。普里位于孟加拉湾沿岸，拥有绵长的海岸线和众多著名景点，其中最具代表性的是贾甘纳特神庙。冬季气候凉爽宜人，生活节奏悠闲，使普里成为众多游客年末海滨度假的理想选择。（完）
-
-標籤：大叻、圣诞节、旅游目的地、'大叻、旅游目的地'
 
 
 ---
@@ -1152,7 +1134,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日下午，越南国会主席陈青敏在国会大厦会见了即将离任前来辞行拜会的联合国驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mNTWvFXxMVWeGOURVUmn9WcHkO3i02eaoDnB-9VyY4dbg/tongbithu.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。"></div><p align="center"><em>越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mNTWvFXxMVWeGOURVUmn9WcHkO3i02eaoDnB-9VyY4dbg%2Ftongbithu.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。"></div><p align="center"><em>越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。</em></p>
 
 越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会【组图】
 

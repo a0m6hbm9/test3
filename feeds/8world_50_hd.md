@@ -1,3 +1,143 @@
+### 日本螃蟹餐馆再掀争议 外国顾客套餐收费近三倍
+
+*2026-12-18 11:30｜8world*
+
+摘要：日本熊本一家曾拒接中国大陆、台湾、马来西亚和新加坡顾客的螃蟹餐馆，被揭向外国顾客收取近三倍套餐费。
+
+新分店一般蟹肉套餐每人9900日元，含90分钟饮料畅饮；外国顾客须买2万8000日元“特别套餐”，饮料另计。
+
+餐馆在Tabelog评分3.51分，料理和性价比评价较高，但环境与气氛评分较低。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/japan.jpg?w=1200&ssl=1&quality=75" alt="日本熊本县一家螃蟹餐厅被揭向外国顾客收取近一般套餐三倍的费用，再度引发争议。（图：U Travel）"></div>
+
+日本熊本县一家螃蟹餐厅被揭向外国顾客收取近一般套餐三倍的费用，再度引发争议。（图：U Travel）
+
+日本熊本县一家螃蟹餐馆早前因预约及用餐问题，宣布拒绝接待中国大陆、台湾、马来西亚和新加坡顾客 ，如今再被揭发向外国顾客收取近三倍的套餐费用，引发争议。
+
+据旅游网站《U Travel》报道，有网民翻出餐馆今年10月26日发布的旧帖，发现店方早前宣布扩充业务。
+
+报道称，其旗下“大众蟹酒场”于11月8日增设名为“大众铁板蟹酒场”的分店，距离原店仅12步之遥。
+
+根据店方当时的介绍，新分店推出号称“世界第一”的蟹肉套餐，每人收费9900日元（约82新元），包含90分钟饮料畅饮，但仅接受八人或以上的团体预约。
+
+不过，店方在帖文中特别注明，外国顾客须购买每人收费2万8000日元（约232新元）的“特别套餐”，饮料费用另计。
+
+换言之，外国顾客不仅须支付接近一般套餐三倍的费用，还须额外付费购买饮料。
+
+由于餐馆日前才因拒绝接待部分国家和地区的顾客引发争议，有关收费安排再度引起关注。
+
+根据日本美食网站Tabelog的资料，这家餐馆晚餐消费区间为6000至7999日元（约50至70新元），午餐则低于1000日元（约8新元）。
+
+餐馆在网站上获得3.51分（满分5分），食客对料理味道及性价比的评价分别为4.06分和4.23分。
+
+不过，餐馆环境与气氛的评分相对较低，分别为3.39分，部分食客称赞螃蟹新鲜、价格实惠，也有人认为店内装潢及环境较为简陋。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
+標籤：Japan、餐馆、熊本县、外国人、价格
+
+
+---
+### 泰少女花五新元穿耳洞软骨受感染 耳朵恐变形
+
+*2026-12-18 11:30｜8world*
+
+摘要：泰国武里南府14岁少女在水灯节市集花140泰铢穿耳洞后，出现肿胀、疼痛和软骨感染。
+
+医生9日为她切开伤口排脓；17日复诊时告知感染可能导致耳朵畸形。
+
+少女仍疼痛、影响睡眠和日常活动，须每天到医院清洗伤口；家属呼吁注意穿耳洞场所卫生和安全。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_9.44.00_am.png?w=1200&ssl=1&quality=75" alt="少女的耳朵在穿耳洞后的三、四天开始肿胀及疼痛。（图：The Thaiger/《泰叻报》）"></div>
+
+少女的耳朵在穿耳洞后的三、四天开始肿胀及疼痛。（图：The Thaiger/《泰叻报》）
+
+泰国武里南府（Buriram）一名14岁少女，在水灯节市集以140泰铢（约5.35新元）穿耳洞，却出现肿胀、疼痛及软骨感染，面临耳朵畸形风险。
+
+据泰国媒体《The Thaiger》报道，这名14岁少女，是在上个月22日在一个水灯节活动的一个摊位，花费140泰铢在左耳中间穿了个耳洞，费用包括耳钉在内。
+
+据少女32岁的阿姨表示，当时少女要求表姐妹陪她去穿耳洞，但遭到阿姨拒绝后，便独自前往该摊位穿耳洞。
+
+三、四天后，少女的耳朵开始肿胀和疼痛。少女阿姨便带她到武里南市区的一家穿耳洞店取下耳环，当时伤口已经有类似脓液的分泌物。
+
+在家人的陪同下，少女本月7日到一家诊所就诊，发现伤口内有脓液积聚。她过后被送往医院接受治疗，医生于9日为她切开伤口排脓。
+
+少女昨天（17日）复诊时，被医生告知，她的耳朵软骨已经受到感染，情况或导致耳朵畸形。
+
+目前，少女仍感到疼痛，影响了她的日常活动及睡眠。此外，她必须每天到医院清洗伤口。
+
+少女的阿姨想借此呼吁家长及年轻人，在选择穿耳洞的店时，需留意环境卫生、器具清洁及安全标准，不要为了方便或价格便宜而忽视感染风险。
+
+標籤：穿耳洞、感染、软骨、泰国
+
+
+---
+### 赤裸上身或穿透视装是否违法？须视穿着和场合而定
+
+*2026-12-18 10:08｜8world*
+
+摘要：根据《杂项罪行（公共秩序与滋扰）法令》第27A条，任何人不得在公共场所或公众可见的私人场所裸体。律师指出，条款并未对服装款式、长度或材质作出具体限制。
+
+律师指出，穿着有无触法，须考虑裸露部位、所在场所、从事的活动及社会规范，不能单凭个人观感判断。
+
+根据《刑事法典》第377BF条，未经对方同意蓄意裸露私处，意图让对方看见，以寻求性满足或使对方感到羞辱、惊恐或痛苦，可能构成刑事罪行。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/istock-2255269604.jpg?w=1200&ssl=1&quality=75" alt="男人赤裸上身跑步。（示意图：iStock)"></div>
+
+男人赤裸上身跑步。（示意图：iStock)
+
+《8视界新闻网》早前报道 ，一名女子因认为男子赤裸上身、穿着单薄短裤在户外活动有伤风化，向警方报案多达35次，最终被推事批评滥用司法程序。究竟怎样的穿着才算违法？受访律师指出，须视实际情况而定，不能单凭个人观感。 根据《杂项罪行（公共秩序与滋扰）法令》第27A条，任何人不得在公共场所或公众可看见的私人场所裸体。违例者最高可被处以2000元罚款或长达三个月的监禁，或两者并罚。 受访律师告诉新传媒亚洲新闻台CNA，并非只有完全裸体才算违法，如果一个人的穿着方式有伤公共风化或扰乱公共秩序，也可被视为裸体。 律师事务所Gloria James-Civetta & Co主管Gloria James-Civetta指出，条款并未就裙子长度、特定服装款式或材质做出具体限制，也不需要证明有特定旁观者因此感到被冒犯。 对于较为暴露的穿着，是否违法取决于所暴露的部位及穿着的场合。例如，在海滩上穿泳装，即便有人认为这种穿着不够得体，也不会因此触犯法律。 怎样的穿着可能越界？ 律师事务所 Eugene Thuraisingam Asia副总监Sophia Ng指出，穿着是否触及法律界限，在一定程度上取决于普遍的社会规范，或是特定场合与活动所公认的着装准则。 律师Tania Chin指出，运动内衣、紧身裤、露脐上衣或超短裤等越来越常见，单凭穿着这些衣物，并不构成刑事罪行。 即使是被归类为内衣的平角内裤（boxer shorts），遮盖身体的范围也可能与跑步短裤相近，穿着这类衣物出现在公共场所也不一定违法。 不过，透视装则可能另当别论，尤其是当衣物材质透明到足以露出私密部位的情况。 “问题的关键不在于哪种衣物可能越界，而在于它实际上暴露了什么，以及是在什么情况下穿着的。” 裸露部位、所在场所和从事的活动是重要考量 Sophia Ng指出，在日常生活中，如果一名男子赤裸上身走出组屋单位去倒垃圾，这不太可能构成刑事犯罪。 Tania Chin补充说，新加坡气候炎热潮湿，男子在住宅区或休闲场所赤裸上身的情况并不罕见。 Gloria James-Civetta则指出，如果一名男子下身赤裸，或是一名女性上身赤裸进行同样的活动，情况则会截然不同。 她解释说，判断的关键在于当事人的穿着是否符合所进行的活动，以及裸露程度有无达到有伤公共风化的法律门槛。 律师指出，第27A条并没有明确规定，当事人必须具有冒犯他人的意图或性动机。 《刑事法典》第377BF条另有规定，若行为人在未经对方同意的情况下蓄意裸露私处，意图让对方看见，以寻求性满足，或使对方感到羞辱、惊恐或痛苦，则可能构成刑事罪行。
+
+標籤：赤裸、裸露上身、公共场所、shirtless、topless、公共滋扰
+
+
+---
+### 英伟达拟改用租赁模式 防止先进晶片被走私到中国
+
+*2026-12-18 11:08｜8world*
+
+摘要：据报道，英伟达拟不再直接向部分海外云服务商出售人工智能服务器，改为保留所有权并分享租赁收入，以防先进晶片被走私到中国。
+
+新模式将用于运往美国境外的Vera Rubin晶片；英伟达也探讨扩大到美国境内部分项目。
+
+方案或使英伟达从供应商转向人工智能基础设施资产持有者和运营方；细节仍在敲定，英伟达拒评。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/18/screenshot_2026-11-18_113240.png?w=1200&ssl=1&quality=75" alt="美国人工智能晶片巨头英伟达。（图：路透社）"></div>
+
+美国人工智能晶片巨头英伟达。（图：路透社）
+
+据报道，美国晶片巨头英伟达计划调整商业模式，不再直接向部分海外云计算服务供应商出售人工智能服务器，而是保留服务器的所有权，并和业者分享租赁收入，以防止先进晶片被走私到中国。英伟达正就业界采用新模式的事宜和业者展开磋商。
+
+《彭博社》引述消息人士的话说，在新模式下使用公司最新的Vera Rubin 200晶片，双方的收入分配将取决于业者向客户收取的图形处理器（GPU）租赁费用。
+
+根据英伟达提出的方案，每小时租赁收入的首约5美元将归英伟达所有，介于5美元到约8美元之间的收入则归云服务供应商所有。如果每小时收费超过8美元，超出的部分将由双方分摊。
+
+知情人士说，新模式将适用于运往美国境外的Vera Rubin晶片，英伟达也在探讨将有关模式扩大到美国境内部分项目的可能性。此外，英伟达可能保留在服务器闲置时，向云服务供应商回租服务器的权利。
+
+报道说，这项调整也可能重塑全球人工智能产业供应链，使英伟达从单纯的晶片和计算系统供应商，转变为人工智能基础设施的主要资产持有者、融资方和运营商，进一步扩大公司对全球人工智能算力的掌控。
+
+有关方案的细节仍在敲定中，可能有所调整。
+
+標籤：黄仁勋婚外情、NVIDIA、英伟达、人工智能晶片、美国
+
+
+---
 ### 调查报告出炉 指警力部署和枪械执照审批存不足
 
 *2026-12-18 10:53｜8world*
@@ -78,8 +218,6 @@
 
 有意参与的公众可联络组织，并在这个星期天到巴西立11街第113座的组屋底层集合。活动时间为早上9点到下午4点。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
 標籤：白沙、巴西立、pasir ris、火患、囤积、义工
 
 
@@ -133,6 +271,14 @@
 安华回应说，开斋节、国庆日和东运会结束后，都是可能举行大选的时机。
 
 他说，他将权衡各种可能影响国内政治氛围的因素再作出决定。
+
+黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
+
+马国大选日期未定 安华：开斋节后随时可能举行大选
+
+女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
+
+BTS时隔七年返新掀热潮 李资政也加入ARMY？
 
 標籤：大选、General Election、马来西亚全国大选、Anwar Ibrahim、安华
 
@@ -206,6 +352,14 @@
 
 如果美国国务院证实被黑客入侵，这将是国务院两个星期内第二次被报道受网络攻击。本月较早时，美国全国广播公司NBC曾报道，美国大使馆使用的一个美国国务院付款工具被入侵。
 
+黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
+
+马国大选日期未定 安华：开斋节后随时可能举行大选
+
+女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
+
+BTS时隔七年返新掀热潮 李资政也加入ARMY？
+
 標籤：安全事故、cyberattack、网络攻击、美国
 
 
@@ -240,45 +394,15 @@
 
 由于美国正面临生育率处于历史低位及人口老化的问题，经济学家担心，这个趋势将导致经济增长放缓、劳动力萎缩，以及退休保障和医疗保健计划面临越来越大的压力。
 
+黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
+
+马国大选日期未定 安华：开斋节后随时可能举行大选
+
+女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
+
+BTS时隔七年返新掀热潮 李资政也加入ARMY？
+
 標籤：Population、migrant、移民、人口增长、美国
-
-
----
-### 特朗普与国会再交锋 公开爱泼斯坦档案法案否决权被推翻
-
-*2026-12-18 07:54｜8world*
-
-摘要：美国国会参众两院推翻总统特朗普否决，要求进一步公开已故富豪爱泼斯坦相关档案的法案即日起生效。
-
-众议院以415对5票、参议院以98对1票压倒性推翻否决，是五年来首次两院都推翻总统否决权。
-
-司法部长布兰奇扬言提出司法挑战，围绕爱泼斯坦档案公开的争议或继续拖延。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t085133z_332171888_rc20wkafe0kx_rtrmadp_3_usa-trump-epstein-law.jpg%3Fitok%3DAjjL_uu2&q=75" alt="2026年4月24日，有民众将爱泼斯坦与特朗普的旧时合影被投射在华盛顿希尔顿酒店外墙上。（图：路透社）"></div>
-
-2026年4月24日，有民众将爱泼斯坦与特朗普的旧时合影被投射在华盛顿希尔顿酒店外墙上。（图：路透社）
-
-美国总统特朗普和美国国会，再次就公开已故富豪爱泼斯坦（Jeffrey Epstein）相关档案的问题正面交锋。
-
-特朗普刚在星期四凌晨之前行使总统否决权，否决要求进一步公开爱泼斯坦相关档案的法案，但有关否决隔天就被参、众两院推翻。
-
-这是美国国会两院五年来首次都同意推翻总统的否决权。这也意味，有关法案将即日起自动生效。
-
-众议院率先以415对5票，推翻特朗普的否决，接着，参议院再以98对1票，以压倒性的姿态推翻了否决。
-
-《法新社》指出，这对特朗普的权威是重大打击，也显示民主党在中期选举后掌握国会控制权，特朗普将无可避免地成为“跛脚鸭总统”。
-
-另一方面，美国国会推翻特朗普的否决后，美国司法部长布兰奇扬言，将对公开爱泼斯坦档案的新法案提出司法挑战，意味围绕爱泼斯坦的争议将进一步拖延下去。
-
-有媒体认为，布兰奇的言论是特朗普政府阻挡有关法案的策略之一。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
-標籤：爱泼斯坦风波、Jeffrey Epstein、性丑闻、特朗普、Donald Trump
 
 
 ---
@@ -330,6 +454,8 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3DftMPXWV7&q=75" alt="女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：新捷运、新捷运巴士车长、女性巴士车长、公共交通从业员
 
 
@@ -359,6 +485,14 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 当局提醒公众，使用屏幕共享功能时，不要输入密码或验证码，因为对方能看到这些资料。公众也应该为网上账户开启双重或多重身份验证功能。
 
 如果不确定自己是否遇到诈骗，公众可拨打24小时反诈热线1799查询。
+
+黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
+
+马国大选日期未定 安华：开斋节后随时可能举行大选
+
+女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
+
+BTS时隔七年返新掀热潮 李资政也加入ARMY？
 
 標籤：ScamShield、防弹少年团、BTS、ticketmaster、门票
 
@@ -400,8 +534,6 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 在这之前，黄总理也同加拿大总督阿尔伯进行会晤。总理说两人重申了新加坡和加拿大对国际法、多边主义以及以规则为基础的国际秩序的共同承诺。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
 標籤：总理黄循财、加拿大总理卡尼、Mark Carney
 
 
@@ -416,7 +548,15 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 公众也可以上网提交对明年的愿望，获选寄语将在滨海湾一带展示。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
+
+马国大选日期未定 安华：开斋节后随时可能举行大选
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div>
+
+女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
+
+BTS时隔七年返新掀热潮 李资政也加入ARMY？
 
 標籤：跨年倒数、滨海湾、Marina Bay、countdown
 
@@ -436,9 +576,11 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/28/istock-176060450.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F28%2Fistock-176060450.jpg%3Fitok%3DT1UGEf7T&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 警方在全岛展开为期两个星期的反诈骗执法行动，共有239人因涉嫌参与诈骗或充当钱骡，正在协助警方调查。调查显示，他们涉及超过649起诈骗案，受害者据报共损失约330万元。 警方今天（17日）发文告说，网络指挥处和七个警署的警员在12月3日至16日展开联合执法行动。共有151名男子和88名女子协助调查，年龄介于16岁至79岁。他们涉嫌欺骗、洗钱或无照提供支付服务。 有关案件主要包括电子商务诈骗、网络钓鱼诈骗、求职诈骗、冒充政府官员诈骗及投资诈骗。 欺骗罪一旦罪成，可被判坐牢最长十年及罚款；洗钱罪一旦罪成，可被判坐牢最长十年、罚款最高50万元，或两者兼施。 无照经营支付服务业务者一旦罪成，可被判罚款最高12万5000元、坐牢最长三年，或两者兼施。 警方指出，诈骗分子、诈骗团伙成员或招募人员将面对至少六下、最多24下的强制鞭刑。 协助诈骗分子清洗诈骗所得、提供手机SIM卡或Singpass登录资料的钱骡，则可能被判最多12下鞭刑。 警方提醒，任何被发现与这类罪案有关的人士都将被追究责任。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：新加坡警察部队、SPF、钱骡、money mules、诈骗、scam
 
@@ -458,7 +600,7 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2021%2F11%2F08%2Fstatecourt8.jpg%3Fitok%3DQuCKJkrk&q=75" alt="一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）"></div>
 
 一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）
 
@@ -491,6 +633,8 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 法官指出，被告具备科技方面的才能，却选择利用这些才能犯罪。他不仅重犯，罪行也变得更加严重，还导致一项政府服务被永久取消。
 
 法官认为，刑罚必须反映被告罪行的严重程度，并起到阻吓作用，最终判处他坐牢约八年九个月。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：移民关卡局、Immigration & Checkpoints Authority、singpass、洗钱
 
@@ -550,7 +694,7 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/state-court-file_3.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fstate-court-file_3.jpg%3Fitok%3DU7o8LIoa&q=75" alt="四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）"></div>
 
 四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）
 
@@ -584,54 +728,6 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 
 ---
-### 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗
-
-*2026-12-17 20:20｜8world*
-
-摘要：新捷运女巴士车长提醒男乘客支付车资时，遭到对方袭击和辱骂，女车长右眼被男乘客挥拳击中，牙齿也被打缺一角。警方接获报案后到场，把涉事乘客逮捕。
-
-事情发生在星期三（16日）晚上，当时女车长在一名男乘客上车后提醒对方支付车资，结果男乘客非但不配合，情绪还变得非常激动，朝着女车长大声叫骂，然后挥拳打中女车长右眼。
-
-新捷运说，女车长当时没有还手，而是立即联系控制中心寻求协助。女车长被打后眼睛肿了起来，牙齿也被打缺一角，随后被送往医院接受治疗。女车长获得七天病假，目前正在家中修养。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3DD-uSUrvo&q=75" alt="新捷运的女巴士车长被乘客袭击。（图：fb/新捷运）"></div>
-
-新捷运的女巴士车长被乘客袭击。（图：fb/新捷运）
-
-一名巴士女车长提醒男乘客支付车资，没想到却遭对方辱骂和袭击，导致眼睛肿胀、牙齿缺了一角，涉事男子已被警方逮捕。交通部长萧振祥说，绝不容忍任何对公交人员的暴力行为，将对施暴者追究责任。
-
-新捷运 （SBS Transit）今天（17日）在社交媒体发文说明这起事件的来龙去脉，事情发生在昨晚，当时女车长在一名男乘客上车后提醒对方支付车资，结果男乘客非但不配合，情绪还变得非常激动，朝着女车长大声叫骂，然后挥拳打中女车长的右眼。
-
-男乘客打人后仍未消气，在车上用粗言秽语辱骂女车长，然后又再次挥拳攻击她。
-
-新捷运说，女车长当时没有还手，而是立即联系控制中心寻求协助，警员到场后将涉事男乘客逮捕。
-
-女车长被打后眼睛肿了起来，牙齿也被打缺一角，随后被送往医院接受治疗。新捷运说，女车长获七天病假，目前正在家中休养。
-
-遇袭的女车长表示，原本期待结束当天的工作后，回家与家人共度时光，没想到仅仅因为履行自己的职责，竟遭人辱骂和殴打。
-
-“我对这起事件感到非常难过。我们巴士车长也是人，和其他人一样努力工作。我们只希望能够安全地完成工作，每天收工后平安回家，与亲人团聚。任何人都不应该在履行工作职责时遭受暴力对待。”
-
-新捷运表示，公司会在她康复期间给予全力支持，已安排她接受公司内部的心理学家辅导。
-
-“我们呼吁所有乘客以善意和尊重对待前线公共交通工作人员。”
-
-交通部长 萧振祥 也说，得知这名女巴士车长遇袭，感到非常愤慨。
-
-他强调，绝不容忍任何针对公共交通工作人员的辱骂或暴力行为，任何作出这类行为的人都将被追究责任。
-
-“公共交通工作人员载送我们上班、上学，以及回家与家人团聚。他们也理应能够平安回家，与自己的家人团聚。”
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
-標籤：新捷运、巴士车长、送院、萧振祥
-
-
----
 ### 马国家庭误付近300新元车资 越南旅游快速反应队助追回
 
 *2026-12-17 23:31｜8world*
@@ -646,7 +742,7 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_4.png%3Fitok%3D-nTl7_qq&q=75" alt="越南南部一支旅游快速反应队近日协助一个来自马来西亚的家庭，追回误付给当地德士司机的多余车资。（图：Tuoi Tre News）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_4.png?w=1200&ssl=1&quality=75" alt="越南南部一支旅游快速反应队近日协助一个来自马来西亚的家庭，追回误付给当地德士司机的多余车资。（图：Tuoi Tre News）"></div>
 
 越南南部一支旅游快速反应队近日协助一个来自马来西亚的家庭，追回误付给当地德士司机的多余车资。（图：Tuoi Tre News）
 
@@ -662,31 +758,135 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 今年以来，富国已接待近 1000 万人次的游客，其中包括 240 多万人次的国际游客，旅游收入超过 55 万亿越南盾（约 27 亿 4120 万新元）。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
 標籤：越南、Vietnam、旅游、马来西亚、Malaysia、车资
 
 
 ---
 ### 安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演
 
-*2026-12-17 22:58｜朱静盈*
+*2026-12-17 22:58*
 
-摘要：安华称数日前再有人企图以“戳穿屋顶”方式推翻政府，但未获多数支持而失败。
-
-受访学者认为，安华公开此事是安抚支持者，并警告可能撤回支持的政治人物。
-
-分析指，希盟未掌握国会过半，安华政权仍依赖国阵和东马政党支持；大选临近，政治风波料持续。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_230138.png%3Fitok%3DeseM9bk4&q=75" alt="马国首相安华。（图：马新社）"></div><p align="center"><em>马国首相安华。（图：马新社）</em></p>
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 11: 8world Telegram"></div><p align="center"><em>Image 11: 8world Telegram</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 12: 8world Weibo"></div><p align="center"><em>Image 12: 8world Weibo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 13: 8world Instagram"></div><p align="center"><em>Image 13: 8world Instagram</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 14: 8world Tiktok"></div><p align="center"><em>Image 14: 8world Tiktok</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75" alt="Image 15: 8world Youtube"></div><p align="center"><em>Image 15: 8world Youtube</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 27: Weather Icon"></div><p align="center"><em>Image 27: Weather Icon</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 28: Weather Icon"></div><p align="center"><em>Image 28: Weather Icon</em></p>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 29: Search logo"></div><p align="center"><em>Image 29: Search logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 30: 8world News Logo"></div><p align="center"><em>Image 30: 8world News Logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 31: 8world Entlife Logo"></div><p align="center"><em>Image 31: 8world Entlife Logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 32: 8world SoYoung Logo"></div><p align="center"><em>Image 32: 8world SoYoung Logo</em></p>
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+5:18 分钟
+
+此音频由AI生成
+
+词典
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 33: 词典"></div><p align="center"><em>Image 33: 词典</em></p>
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+Advertisement
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 东南亚
+
+* 文: 朱静盈
+
+* 发布: 17 Dec 2026 23:14 * 更新: 10小时前
+
+点选设定，提升 Google搜索功能。知道了
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="Image 35"></div><p align="center"><em>Image 35</em></p>
+
+马国首相安华。（图：马新社）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+Listen to this article
+
+5 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
+Read More
 
 马来西亚首相安华指有人企图推翻政府，但因未获得多数支持而失败。受访学者和时事评论员认为，安华选择公开谈及倒政府风波，除了安抚支持者，也意在向企图倒政府的人士发出警告。不过，随着全国大选临近，类似的政治风波依然还会持续。
 
 安华今天（17日）为马国全国公共服务改革大会主持开幕时表示，几天前再次有人企图通过 “戳穿屋顶” （Tebuk Atap）的方式推翻政府。他质疑，有关人士究竟是不认同政府推行的政策，还是单纯为了争夺政权。
+
+CONTENT CONTINUES AFTER THIS ADVERTISEMENT
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 38: ads-default-brand-logo"></div><p align="center"><em>Image 38: ads-default-brand-logo</em></p>
 
 新加坡国际事务学会高级研究员胡逸山博士接受《8视界新闻网》访问时表示，安华选择公开揭露有人企图推翻政府，是要向有关人士发出警告，希望他们不要继续采取类似行动。
 
@@ -694,7 +894,7 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 胡逸山说：“我想，这种企图成立新政府，或者（要安华下台）促成举行新一届大选的做法，还是会持续下去。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_231313.png%3Fitok%3DiO3TtHdU&q=75" alt="马国首相安华（中）出席全国公共服务改革大会。（图：马新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_231313.png?w=1200&ssl=1&quality=75" alt="Image 39"></div><p align="center"><em>Image 39</em></p>
 
 马国首相安华（中）出席全国公共服务改革大会。（图：马新社）
 
@@ -710,7 +910,9 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 他说，从柔佛、马六甲、森美兰和砂拉越的州选成绩，加上去年的沙巴州选成绩来看，选民对国阵和希盟的支持已出现两极化现象，部分族群和地区倾向希盟，另一部分则倾向国阵与国盟合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F27%2Fistock-1441548558.jpg%3Fitok%3DZfz3X2ie&q=75" alt="马国国阵党旗。（图：iStock）"></div><p align="center"><em>马国国阵党旗。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/27/istock-1441548558.jpg?w=1200&ssl=1&quality=75" alt="Image 41"></div><p align="center"><em>Image 41</em></p>
+
+马国国阵党旗。（图：iStock）
 
 戴子豪分析，安华此次公开揭露有人企图推翻政府，可能是在影射巫统两天前召开的内部会议，而有关会议或许曾讨论撤回对安华支持的事宜。
 
@@ -724,7 +926,7 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 胡逸山则指出，如果东马政党的支持确实是安华政府得以继续运作的原因，这进一步凸显东马在马国政坛的地位日益重要，尤其是在维持政局稳定方面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_231100.png%3Fitok%3D3KlHdsTs&q=75" alt="公正党巴西古当国会议员哈山卡林。（图：公正党官网）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_231100.png?w=1200&ssl=1&quality=75" alt="Image 44"></div><p align="center"><em>Image 44</em></p>
 
 公正党巴西古当国会议员哈山卡林。（图：公正党官网）
 
@@ -740,9 +942,105 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 他预计，来届全国大选，各政党可能选择与志同道合的政党合作，也可能各自上阵，待选举结果出炉后，再以各自赢得的国会议席作为谈判筹码，商讨如何组织下一届联合政府。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+每日接收头条新闻内容
 
-標籤：安华、戳穿屋顶、Tebuk Atap、推翻
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+41s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 48: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 48: 261217_woodlands custom widens lane</em></p>
+
+27s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 49: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 49: 261217_man smuggle 4 birds into Singapore</em></p>
+
+41s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 50: 20261217_PIE_accident"></div><p align="center"><em>Image 50: 20261217_PIE_accident</em></p>
+
+40s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 51: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 51: 20261217_LeeJaeMyungGift_vod1</em></p>
+
+* 国际
+
+16/12/2026 06:53
+
+5
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612jensen.jpeg?w=1200&ssl=1&quality=75" alt="Image 52: 黄仁勋国会闭门听证再爆料 承认与斯洛文尼亚籍女子有染"></div><p align="center"><em>Image 52: 黄仁勋国会闭门听证再爆料 承认与斯洛文尼亚籍女子有染</em></p>
+
+16/12/2026 08:06
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/930415787_1525037166390085_1224294550265225019_n.jpg?w=1200&ssl=1&quality=75" alt="Image 53: 安华暗示团结政府仍获国家元首支持"></div><p align="center"><em>Image 53: 安华暗示团结政府仍获国家元首支持</em></p>
+
+* 新加坡
+
+16/12/2026 09:57
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/20/istock-1081354714.jpg?w=1200&ssl=1&quality=75" alt="Image 54: 商店大意把锁匙留门孔 32岁男涉擅闯店铺被捕"></div><p align="center"><em>Image 54: 商店大意把锁匙留门孔 32岁男涉擅闯店铺被捕</em></p>
+
+17/12/2026 17:59
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/lhl_new_2.jpeg?w=1200&ssl=1&quality=75" alt="Image 55: BTS时隔七年返新掀热潮 李资政也加入ARMY？"></div><p align="center"><em>Image 55: BTS时隔七年返新掀热潮 李资政也加入ARMY？</em></p>
+
+17/12/2026 04:35
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_183447.png?w=1200&ssl=1&quality=75" alt="Image 56: 特朗普否决公开爱泼斯坦档案法案 引发两党议员强烈不满"></div><p align="center"><em>Image 56: 特朗普否决公开爱泼斯坦档案法案 引发两党议员强烈不满</em></p>
+
+17/12/2026 17:02
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3D1frnOqcn&q=75" alt="Image 57: 15岁少女嫌犯获准有条件释放 回家候审"></div><p align="center"><em>Image 57: 15岁少女嫌犯获准有条件释放 回家候审</em></p>
+
+18/12/2026 07:45
+
+18/12/2026 07:02
+
+18/12/2026 09:20
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="Image 71: 马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>Image 71: 马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
+* 新闻深呼吸
+
+16/12/2026 10:45
+
+18/12/2026 07:53
+
+18/12/2026 07:59
+
+17/12/2026 22:38
+
+精选内容速递，时时刻刻掌握最新动态。
+
+- [x] 8world
+
+- [x] vibes by 8world
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 76: Brand logo for 8world"></div><p align="center"><em>Image 76: Brand logo for 8world</em></p>
+
+Download our app and get the latest news updates on-the-go
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75" alt="Image 77: Download 8world on the App Store"></div><p align="center"><em>Image 77: Download 8world on the App Store</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75" alt="Image 78: Download 8world on Google Play"></div><p align="center"><em>Image 78: Download 8world on Google Play</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75" alt="Image 79: Download 8world on Huawei App Gallery"></div><p align="center"><em>Image 79: Download 8world on Huawei App Gallery</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 80: Screenshots of 8world app interface"></div><p align="center"><em>Image 80: Screenshots of 8world app interface</em></p>
+
+Mediacorp News Group © 2026
+
+✓
+
+Thanks for sharing!
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797566276094&response_time=248&recs=8world-3372351%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3372361%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3372476%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373501%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373121%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373506%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201)
+
+<div align="center"><img src="https://i3.wp.com/boost-recommend.mediacorp.sg/pixel.gif?w=1200&ssl=1&quality=75" alt="Image 83"></div><p align="center"><em>Image 83</em></p>
+
+<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=01b5be71-1b64-428a-b2ad-80df6e741911&iiqpciddate=1797566276194&tsrnd=410_1797566276194&vrref=&jsver=5.082" alt="Image 84"></div><p align="center"><em>Image 84</em></p>
 
 
 ---
@@ -793,8 +1091,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 受害者也可通过即时通信应用软件 WhatsApp 将相关资料分享给支援团队，以协助监控工作。
 
 有多名网民留言称，涉事男子患有自闭症。《8视界新闻网》已向有关机构查询，以进一步了解情况。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：马来西亚、Malaysia、吉隆坡、Kuala Lumpur、地铁、性骚扰、sexual harassment、惯犯
 
@@ -868,7 +1164,15 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 莎拉并未出席今天（17日）的弹劾程序。她否认有任何不当行为，并形容这场弹劾审讯是“政治迫害”。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
+
+马国大选日期未定 安华：开斋节后随时可能举行大选
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div>
+
+女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
+
+BTS时隔七年返新掀热潮 李资政也加入ARMY？
 
 標籤：弹劾案、菲律宾副总统莎拉、impeachment
 
@@ -914,8 +1218,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 再纳菲特里提醒公众遵守相关法令，切勿轻视在公共场所乱丢垃圾的行为，尤其是随手丢弃烟蒂。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
 標籤：柔佛、johor、乱丢垃圾、履行、社区服务
 
 
@@ -948,7 +1250,15 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 根据国际特赦组织印尼分会的数据，截至去年，印尼有超过500名死囚。去年有68人被判死刑，今年上半年则至少有14人，大部分涉及毒品罪行。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇
+
+马国大选日期未定 安华：开斋节后随时可能举行大选
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div>
+
+女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责
+
+BTS时隔七年返新掀热潮 李资政也加入ARMY？
 
 標籤：印尼国会、死囚、处决
 
@@ -980,8 +1290,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 预计，马国政府将耗资3860万令吉，或约1200万新元，提供佳节期间的过路费折扣。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
 標籤：马国大道、highway、圣诞节、农历新年、开斋节、折扣
 
 
@@ -1001,8 +1309,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 ---
 
 马来西亚首相安华证实，近日确实有人企图通过所谓“戳穿屋顶”（Tebuk Atap）的方式推翻政府，但有关行动因未获得多数支持而失败。《星洲日报》报道，安华今天（17日）为全国公共服务改革大会主持开幕时指出，政府仍拥有人民赋予的委托，也还有约一年的任期，他不解为何有人企图在这个时候推翻政府。安华说，几天前再次有人企图通过“戳穿屋顶”的方式推翻政府，所幸有关政党内的大多数人都不认同这项行动。他也质疑，有关人士究竟是不认同政府推行的政策，认为政府未能充分落实施政议程，还是单纯为了争夺政权。安华说：“我们已经辛勤工作，历经各种曲折，究竟为何要推翻政府？”他指出，有关人士至今未交代企图推翻政府的原因。他强调，现任政府仍拥有人民赋予的委托，可继续推行施政议程及国家改革工作。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：马来西亚、Malaysia、推翻政府、戳穿屋顶、Tebuk Atap、安华、Anwar
 
@@ -1054,61 +1360,167 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 
 ---
-### 经马国走私毒品案件今年破获61起 十人在新加坡被捕
+### 特朗普与国会再交锋 公开爱泼斯坦档案法案否决权被推翻
 
-*2026-12-17 12:49｜8world*
+*2026-12-18 07:54｜8world*
 
-摘要：马来西亚内政部说，今年海外执法单位侦破61起经马国走私毒品案，其中十人在新加坡被捕。
+摘要：美国国会参众两院推翻总统特朗普否决，要求进一步公开已故富豪爱泼斯坦相关档案的法案即日起生效。
 
-相关案件起获1927.5公斤毒品，市值约8755万令吉；今年共有85名涉案者在海外被捕。
+众议院以415对5票、参议院以98对1票压倒性推翻否决，是五年来首次两院都推翻总统否决权。
 
-马国内政部正检讨出境关卡安检和情报共享，并考虑提升扫描设备、人工智能监控及通行证审查。
+司法部长布兰奇扬言提出司法挑战，围绕爱泼斯坦档案公开的争议或继续拖延。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-马来西亚内政部说，今年海外执法单位共侦破61起经马国走私毒品的案件，其中有十人因涉案在新加坡被捕。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t085133z_332171888_rc20wkafe0kx_rtrmadp_3_usa-trump-epstein-law.jpg%3Fitok%3DAjjL_uu2&q=75" alt="2026年4月24日，有民众将爱泼斯坦与特朗普的旧时合影被投射在华盛顿希尔顿酒店外墙上。（图：路透社）"></div>
 
-《马新社》报道，马国内政部书面答复议员询问时说，在这些案件中起获的毒品多达1927.5公斤，市值高达8755万令吉，或约2722万新元。
+2026年4月24日，有民众将爱泼斯坦与特朗普的旧时合影被投射在华盛顿希尔顿酒店外墙上。（图：路透社）
 
-今年有85人因涉嫌通过马国走私毒品，在海外被捕。其中，在泰国被捕的人数最多，达23人；新加坡排第二，在台湾被捕的人数排第三，有八人。
+美国总统特朗普和美国国会，再次就公开已故富豪爱泼斯坦（Jeffrey Epstein）相关档案的问题正面交锋。
 
-为加强管控出境关口，马国内政部已通过皇家警察部队和边境管制与保护机构，检讨各出境关卡的安全检查程序和情报共享机制。
+特朗普刚在星期四凌晨之前行使总统否决权，否决要求进一步公开爱泼斯坦相关档案的法案，但有关否决隔天就被参、众两院推翻。
 
-检讨结果显示，根据国际民航组织（ICAO）标准进行的行李安检，重点放在侦测武器和爆炸物，而非毒品；针对飞行员的毒品和酒精检测则以随机抽查的方式进行。
+这是美国国会两院五年来首次都同意推翻总统的否决权。这也意味，有关法案将即日起自动生效。
 
-马国内政部指出，目前永久安全通行证持有者的电子安全审查有效期为五年，单日通行证申请者则无须接受电子安全审查。这两项安排有必要重新评估，以加强出入境管控。
+众议院率先以415对5票，推翻特朗普的否决，接着，参议院再以98对1票，以压倒性的姿态推翻了否决。
 
-检讨结果也显示，当局有必要提升扫描设备以侦测毒品和非金属物质，在闭路电视监控系统中运用人工智能分析技术，进行人工检查，以及加强各机构之间的管理协调和情报共享。
+《法新社》指出，这对特朗普的权威是重大打击，也显示民主党在中期选举后掌握国会控制权，特朗普将无可避免地成为“跛脚鸭总统”。
+
+另一方面，美国国会推翻特朗普的否决后，美国司法部长布兰奇扬言，将对公开爱泼斯坦档案的新法案提出司法挑战，意味围绕爱泼斯坦的争议将进一步拖延下去。
+
+有媒体认为，布兰奇的言论是特朗普政府阻挡有关法案的策略之一。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
-標籤：走私毒品、drug trafficking、drugs、马来西亚
+標籤：爱泼斯坦风波、Jeffrey Epstein、性丑闻、特朗普、Donald Trump
 
 
 ---
 ### 以色列加强打击犹太定居者暴力行为 恢复行政拘留措施
 
-*2026-12-18 07:22｜8world*
+*2026-12-18 07:22*
 
-摘要：以色列新政府加强打击约旦河西岸犹太定居者暴力行为。
-
-国防部长利伯曼下令拆除部分非法定居点，并恢复无需提控或审讯的行政拘留措施。
-
-新政府虽将相关袭击定性为“犹太恐怖主义”，但未改变扩建定居点政策，前一天批准逾3000个住宅单位。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_072128.png%3Fitok%3DVhF_J8Z6&q=75" alt="今年10月16日，约旦河西岸的以色列定居者站在一处火堆旁和巴勒斯坦人发生冲突。（图：路透社）"></div>
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 6: 8world Telegram"></div><p align="center"><em>Image 6: 8world Telegram</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 7: 8world Weibo"></div><p align="center"><em>Image 7: 8world Weibo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 8: 8world Instagram"></div><p align="center"><em>Image 8: 8world Instagram</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 9: 8world Tiktok"></div><p align="center"><em>Image 9: 8world Tiktok</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75" alt="Image 10: 8world Youtube"></div><p align="center"><em>Image 10: 8world Youtube</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 22: Weather Icon"></div><p align="center"><em>Image 22: Weather Icon</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 23: Weather Icon"></div><p align="center"><em>Image 23: Weather Icon</em></p>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 24: Search logo"></div><p align="center"><em>Image 24: Search logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 25: 8world News Logo"></div><p align="center"><em>Image 25: 8world News Logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 26: 8world Entlife Logo"></div><p align="center"><em>Image 26: 8world Entlife Logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 27: 8world SoYoung Logo"></div><p align="center"><em>Image 27: 8world SoYoung Logo</em></p>
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+1:08 分钟
+
+此音频由AI生成
+
+词典
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 28: 词典"></div><p align="center"><em>Image 28: 词典</em></p>
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+Advertisement
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 国际
+
+* 发布: 18 Dec 2026 07:25 * 更新: 3小时前
+
+点选设定，提升 Google搜索功能。知道了
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_072128.png?w=1200&ssl=1&quality=75" alt="Image 30"></div><p align="center"><em>Image 30</em></p>
 
 今年10月16日，约旦河西岸的以色列定居者站在一处火堆旁和巴勒斯坦人发生冲突。（图：路透社）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+Listen to this article
+
+1 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
+Read More
 
 以色列新政府加强打击约旦河西岸犹太定居者的暴力行为。新任国防部长利伯曼（Avigdor Liberman）下令拆除部分非法定居点，并恢复前政府取消的行政拘留措施，允许当局在未经提控或审讯的情况下，拘留涉嫌参与暴力活动的人。
 
 美国有线电视新闻网报道，立场强硬的利伯曼在一场讨论民族主义犯罪问题的安全会议上指出，当局不能只停留在口头谴责，也必须充分认识这类暴力行为造成的危害。
+
+CONTENT CONTINUES AFTER THIS ADVERTISEMENT
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 33: ads-default-brand-logo"></div><p align="center"><em>Image 33: ads-default-brand-logo</em></p>
 
 尽管巴勒斯坦人遇袭的事件大幅增加，以色列前总理内坦亚胡和前国防部长卡茨过去却一再淡化犹太定居者的暴力行为。
 
@@ -1116,9 +1528,105 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 不过，新政府并没有改变扩建犹太定居点的政策。就在前一天，当局才批准在约旦河西岸的犹太定居点兴建超过3000个住宅单位。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+每日接收头条新闻内容
 
-標籤：暴力行为、Violence、犹太人、约旦河西岸、以色列
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+41s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 37: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 37: 261217_woodlands custom widens lane</em></p>
+
+27s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 38: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 38: 261217_man smuggle 4 birds into Singapore</em></p>
+
+41s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 39: 20261217_PIE_accident"></div><p align="center"><em>Image 39: 20261217_PIE_accident</em></p>
+
+40s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 40: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 40: 20261217_LeeJaeMyungGift_vod1</em></p>
+
+* 新加坡
+
+17/12/2026 06:23
+
+5
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3Df0lfollj&q=75" alt="Image 41: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>Image 41: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
+
+* 东南亚
+
+17/12/2026 05:29
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 42: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 42: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
+
+17/12/2026 17:53
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/female_bus_captain_assaulted.png?w=1200&ssl=1&quality=75" alt="Image 43: 女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责"></div><p align="center"><em>Image 43: 女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责</em></p>
+
+17/12/2026 00:07
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/sabah.jpg?w=1200&ssl=1&quality=75" alt="Image 44: 马国空军涉运毒案另有主脑 大卫乌丁被揭是沙巴大毒枭下属"></div><p align="center"><em>Image 44: 马国空军涉运毒案另有主脑 大卫乌丁被揭是沙巴大毒枭下属</em></p>
+
+17/12/2026 17:59
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/lhl_new_2.jpeg?w=1200&ssl=1&quality=75" alt="Image 45: BTS时隔七年返新掀热潮 李资政也加入ARMY？"></div><p align="center"><em>Image 45: BTS时隔七年返新掀热潮 李资政也加入ARMY？</em></p>
+
+17/12/2026 02:30
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="Image 46: 四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>Image 46: 四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+18/12/2026 07:45
+
+18/12/2026 07:02
+
+18/12/2026 09:20
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="Image 60: 马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>Image 60: 马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
+* 新闻深呼吸
+
+16/12/2026 10:45
+
+18/12/2026 07:53
+
+18/12/2026 07:59
+
+17/12/2026 22:38
+
+精选内容速递，时时刻刻掌握最新动态。
+
+- [x] 8world
+
+- [x] vibes by 8world
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 65: Brand logo for 8world"></div><p align="center"><em>Image 65: Brand logo for 8world</em></p>
+
+Download our app and get the latest news updates on-the-go
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75" alt="Image 66: Download 8world on the App Store"></div><p align="center"><em>Image 66: Download 8world on the App Store</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75" alt="Image 67: Download 8world on Google Play"></div><p align="center"><em>Image 67: Download 8world on Google Play</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75" alt="Image 68: Download 8world on Huawei App Gallery"></div><p align="center"><em>Image 68: Download 8world on Huawei App Gallery</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 69: Screenshots of 8world app interface"></div><p align="center"><em>Image 69: Screenshots of 8world app interface</em></p>
+
+Mediacorp News Group © 2026
+
+✓
+
+Thanks for sharing!
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797566280221&response_time=189&recs=8world-3373276%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373216%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373556%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3372891%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373501%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373016%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201)
+
+<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=571a07ad-e64d-4355-9dd0-ffb7352b2154&iiqpciddate=1797566279420&tsrnd=917_1797566279420&vrref=&jsver=5.082" alt="Image 72"></div><p align="center"><em>Image 72</em></p>
+
+<div align="center"><img src="https://i3.wp.com/boost-recommend.mediacorp.sg/pixel.gif?w=1200&ssl=1&quality=75" alt="Image 73"></div><p align="center"><em>Image 73</em></p>
 
 
 ---
@@ -1138,7 +1646,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3DOwdy-Bvb&q=75" alt="15岁少女嫌犯获准离开拘留中心，回家候审。（图：法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_070110.png?w=1200&ssl=1&quality=75" alt="15岁少女嫌犯获准离开拘留中心，回家候审。（图：法新社）"></div>
 
 15岁少女嫌犯获准离开拘留中心，回家候审。（图：法新社）
 
@@ -1160,8 +1668,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 案件引发社会对未成年人涉及暴力罪案应承担多大法律责任的讨论，也引起公众对纽约地铁治安的关注。美国多地及其他地区也有民众举行集会，要求为梁杰财讨回公道。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
 標籤：华裔厨师遇袭、15岁少女、released、获释、美国
 
 
@@ -1182,7 +1688,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_065204.png%3Fitok%3DR5Mx5ZK6&q=75" alt="美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。（图：美联社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_065204.png?w=1200&ssl=1&quality=75" alt="美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。（图：美联社）"></div>
 
 美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。（图：美联社）
 
@@ -1198,69 +1704,275 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 分析认为，新政策将进一步巩固美国作为全球汽车制造商首选投资目的地的地位。不过，有业界人士担心，过度保护美国汽车业，可能削弱车商的创新动力和竞争力。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
 標籤：中国汽车、chinese car ban、禁令、美国
 
 
 ---
 ### 美商务部长称晶片走私难以杜绝 黄乐料很快被起诉
 
-*2026-12-17 23:42｜8world*
+*2026-12-17 23:42*
 
-摘要：美国商务部长卢特尼克在参议院听证会上称，防止英伟达晶片流入中国的努力难以完全杜绝走私。
-
-他预计黄仁勋过去的中国籍婚外情对象黄乐将很快被起诉；黄乐涉嫌为中国情报部门效力。
-
-卢特尼克此前被指无视有关英伟达与新加坡企业超速国际联系的警告，后者被指把英伟达高端晶片转运到中国。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美国商务部长卢特尼克。（图：路透社）"></div><p align="center"><em>美国商务部长卢特尼克。（图：路透社）</em></p>
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 5: 8world Telegram"></div><p align="center"><em>Image 5: 8world Telegram</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 6: 8world Weibo"></div><p align="center"><em>Image 6: 8world Weibo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 7: 8world Instagram"></div><p align="center"><em>Image 7: 8world Instagram</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 8: 8world Tiktok"></div><p align="center"><em>Image 8: 8world Tiktok</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75" alt="Image 9: 8world Youtube"></div><p align="center"><em>Image 9: 8world Youtube</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 21: Weather Icon"></div><p align="center"><em>Image 21: Weather Icon</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 22: Weather Icon"></div><p align="center"><em>Image 22: Weather Icon</em></p>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 23: Search logo"></div><p align="center"><em>Image 23: Search logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 24: 8world News Logo"></div><p align="center"><em>Image 24: 8world News Logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 25: 8world Entlife Logo"></div><p align="center"><em>Image 25: 8world Entlife Logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 26: 8world SoYoung Logo"></div><p align="center"><em>Image 26: 8world SoYoung Logo</em></p>
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+0:55 分钟
+
+此音频由AI生成
+
+词典
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 27: 词典"></div><p align="center"><em>Image 27: 词典</em></p>
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+Advertisement
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 发布: 17 Dec 2026 23:58 * 更新: 10小时前
+
+点选设定，提升 Google搜索功能。知道了
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="Image 29"></div><p align="center"><em>Image 29</em></p>
+
+美国商务部长卢特尼克。（图：路透社）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+Listen to this article
+
+1 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
+Read More
 
 美国商务部长卢特尼克在参议院接受质询时强调，走私行为难以杜绝，并预料中国籍婚外情对象黄乐很快会被起诉。
 
 《纽约时报》报道，卢特尼克在美国参议院听证会上，就英伟达（Nvidia）以及商务部为防止晶片流入中国所采取的措施接受参议员质询，态度强硬，直言：“走私确实会发生。”
 
+CONTENT CONTINUES AFTER THIS ADVERTISEMENT
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 32: ads-default-brand-logo"></div><p align="center"><em>Image 32: ads-default-brand-logo</em></p>
+
 卢特尼克也表示，他预计英伟达总裁黄仁勋过去的一名中国籍婚外情对象黄乐将“很快、很快”受到起诉。这名女子涉嫌为中国情报部门效力。
 
-，而超速国际被指将英伟达的高端晶片转运到中国。
+卢特尼克被指无视其他政府官员发出关于英伟达同新加坡企业超速国际之间有联系的警告 ，而超速国际被指将英伟达的高端晶片转运到中国。
 
-標籤：卢特尼克、黄仁勋婚外情、黄仁勋、Jensen Huang、Alice Huang、英伟达、NVIDIA、黄乐
+每日接收头条新闻内容
+
+一机在手，掌握天下事
+
+天天送上精选好内容！
 
 
 ---
 ### 东京星期天或迎来本季初雪 市区出现明显积雪可能性不大
 
-*2026-12-17 23:46｜8world*
+*2026-12-17 23:46*
 
-日本东京可能在来临的星期天（20日）迎来今年冬季的首场降雪。《日本时报》（The Japan Times）引述私营气象预报机构Weathernews的报道说，随着雨势增强、气温下降，东京市中心地区的降雨可能在星期天下午转为降雪。据报道，草地和屋顶可能覆上一层薄雪，但目前东京市区出现明显积雪的可能性仍不大。日本气象厅的数据显示，东京上一次录得超过1公分的积雪是在2004年12月。报道也指出，东京都市圈部分地区的降雪可能持续到星期一（21日）清晨，日本东北地区北部的低洼地区和新潟县（Niigata）预计也会出现积雪。低气压系统带来冷空气 路径微变或影响降雪一个伴随锋面的低气压系统预计将在星期六（19日）至星期天（20日）期间，向东北方向移动至本州（Honshu）南岸外海，并将冷空气带入关东（Kanto）地区。关东地区附近海拔约1500米处的气温预计将降至零下3摄氏度以下，达到关东平原可能出现降雪的气温门槛。不过，气象预报员警告，即使低气压系统的移动路径和强度出现轻微变化，也可能大幅影响降雪概率和积雪量。如果系统的移动路径太靠近海岸，就会带来较暖的空气，导致降雨或雨夹雪；如果路径过于偏向外海，则会抑制降水。如果系统沿着有利于降雪的路径移动，仍可能出现大雪。宇都宫率先迎来初雪位于栃木县（Tochigi）的宇都宫市（Utsunomiya）昨天（16日）录得本季首场降雪，成为关东地区首个迎来本季初雪的地点。Weathernews警告，从关东甲信地区（Kanto-Koshin）到日本东北地区的内陆和山区尤其可能因降雪而出现交通受阻的情况，并敦促居民在周末来临之际关注最新天气信息。
-
-摘要：东京市中心20日下午可能迎来今冬首场降雪，但市区明显积雪可能性不大。
-
-东京都市圈部分地区降雪或持续至21日清晨；东北北部低洼地区和新潟县预计有积雪。
-
-低气压路径和强度微变可能大幅影响降雪和积雪量；当局提醒内陆和山区注意交通受阻。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_5.png?w=1200&ssl=1&quality=75" alt="示意图。（图：共同社）"></div><p align="center"><em>示意图。（图：共同社）</em></p>
+Edition:
 
-日本东京可能在来临的星期天（ 20 日）迎来今年冬季的首场降雪。
+8world
 
-《日本时报》（ The Japan Times ）引述私营气象预报机构 Weathernews 的报道说，随着雨势增强、气温下降，东京市中心地区的降雨可能在星期天下午转为降雪。
+- [x] 简体 繁体
 
-据报道，草地和屋顶可能覆上一层薄雪，但目前东京市区出现明显积雪的可能性仍不大。
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 8: 8world Telegram"></div><p align="center"><em>Image 8: 8world Telegram</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 9: 8world Weibo"></div><p align="center"><em>Image 9: 8world Weibo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 10: 8world Instagram"></div><p align="center"><em>Image 10: 8world Instagram</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 11: 8world Tiktok"></div><p align="center"><em>Image 11: 8world Tiktok</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75" alt="Image 12: 8world Youtube"></div><p align="center"><em>Image 12: 8world Youtube</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 24: Weather Icon"></div><p align="center"><em>Image 24: Weather Icon</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 25: Weather Icon"></div><p align="center"><em>Image 25: Weather Icon</em></p>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 26: Search logo"></div><p align="center"><em>Image 26: Search logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 27: 8world News Logo"></div><p align="center"><em>Image 27: 8world News Logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 28: 8world Entlife Logo"></div><p align="center"><em>Image 28: 8world Entlife Logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 29: 8world SoYoung Logo"></div><p align="center"><em>Image 29: 8world SoYoung Logo</em></p>
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+2:13 分钟
+
+此音频由AI生成
+
+词典
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 30: 词典"></div><p align="center"><em>Image 30: 词典</em></p>
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+Advertisement
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 国际
+
+* 发布: 17 Dec 2026 23:52 * 更新: 10小时前
+
+点选设定，提升 Google搜索功能。知道了
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_5.png%3Fitok%3D-JL94xrT&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+
+示意图。（图：共同社）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+Listen to this article
+
+2 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
+Read More
+
+日本东京可能在来临的星期天（20 日）迎来今年冬季的首场降雪。
+
+《日本时报》（The Japan Times）引述私营气象预报机构 Weathernews 的报道说，随着雨势增强、气温下降，东京市中心地区的降雨可能在星期天下午转为降雪。
+
+CONTENT CONTINUES AFTER THIS ADVERTISEMENT
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 35: ads-default-brand-logo"></div><p align="center"><em>Image 35: ads-default-brand-logo</em></p>
+
+据报道，草地和屋顶可能复上一层薄雪，但目前东京市区出现明显积雪的可能性仍不大。
 
 日本气象厅的数据显示，东京上一次录得超过 1 公分的积雪是在 2004 年 12 月。
 
-报道也指出，东京都市圈部分地区的降雪可能持续到星期一（ 21 日）清晨，日本东北地区北部的低洼地区和新潟县（ Niigata ）预计也会出现积雪。
+报道也指出，东京都市圈部分地区的降雪可能持续到星期一（21 日）清晨，日本东北地区北部的低洼地区和新潟县（Niigata）预计也会出现积雪。
 
-一个伴随锋面的低气压系统预计将在星期六（ 19 日）至星期天（ 20 日）期间，向东北方向移动至本州（ Honshu ）南岸外海，并将冷空气带入关东（ Kanto ）地区。
+一个伴随锋面的低气压系统预计将在星期六（19 日）至星期天（20 日）期间，向东北方向移动至本州（Honshu）南岸外海，并将冷空气带入关东（Kanto）地区。
 
 关东地区附近海拔约 1500 米处的气温预计将降至零下 3 摄氏度以下，达到关东平原可能出现降雪的气温门槛。
 
@@ -1268,51 +1980,345 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 如果系统的移动路径太靠近海岸，就会带来较暖的空气，导致降雨或雨夹雪；如果路径过于偏向外海，则会抑制降水。如果系统沿着有利于降雪的路径移动，仍可能出现大雪。
 
-位于栃木县（ Tochigi ）的宇都宫市（ Utsunomiya ）昨天（ 16 日）录得本季首场降雪，成为关东地区首个迎来本季初雪的地点。
+位于栃木县（Tochigi）的宇都宫市（Utsunomiya）昨天（16 日）录得本季首场降雪，成为关东地区首个迎来本季初雪的地点。
 
-Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地区的内陆和山区尤其可能因降雪而出现交通受阻的情况，并敦促居民在周末来临之际关注最新天气信息。
+Weathernews 警告，从关东甲信地区（Kanto-Koshin）到日本东北地区的内陆和山区尤其可能因降雪而出现交通受阻的情况，并敦促居民在周末来临之际关注最新天气信息。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+每日接收头条新闻内容
 
-標籤：日本、Japan、东京、Tokyo、冬季、winter temperature、降雪、snow
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+41s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 41: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 41: 261217_woodlands custom widens lane</em></p>
+
+27s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 42: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 42: 261217_man smuggle 4 birds into Singapore</em></p>
+
+41s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 43: 20261217_PIE_accident"></div><p align="center"><em>Image 43: 20261217_PIE_accident</em></p>
+
+40s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 44: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 44: 20261217_LeeJaeMyungGift_vod1</em></p>
+
+* 新加坡
+
+17/12/2026 06:23
+
+5
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3Df0lfollj&q=75" alt="Image 45: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>Image 45: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
+
+17/12/2026 17:53
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/female_bus_captain_assaulted.png?w=1200&ssl=1&quality=75" alt="Image 46: 女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责"></div><p align="center"><em>Image 46: 女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责</em></p>
+
+17/12/2026 09:34
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fdurian.jpeg%3Fitok%3Dwx7RhZuQ&q=75" alt="Image 47: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿"></div><p align="center"><em>Image 47: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿</em></p>
+
+* 东南亚
+
+17/12/2026 05:29
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 48: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 48: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
+
+17/12/2026 17:59
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/lhl_new_2.jpeg?w=1200&ssl=1&quality=75" alt="Image 49: BTS时隔七年返新掀热潮 李资政也加入ARMY？"></div><p align="center"><em>Image 49: BTS时隔七年返新掀热潮 李资政也加入ARMY？</em></p>
+
+17/12/2026 02:30
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="Image 50: 四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>Image 50: 四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+18/12/2026 07:45
+
+18/12/2026 07:02
+
+18/12/2026 09:20
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="Image 64: 马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>Image 64: 马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
+* 新闻深呼吸
+
+16/12/2026 10:45
+
+18/12/2026 07:53
+
+18/12/2026 07:59
+
+17/12/2026 22:38
+
+精选内容速递，时时刻刻掌握最新动态。
+
+- [x] 8world
+
+- [x] vibes by 8world
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 69: Brand logo for 8world"></div><p align="center"><em>Image 69: Brand logo for 8world</em></p>
+
+Download our app and get the latest news updates on-the-go
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75" alt="Image 70: Download 8world on the App Store"></div><p align="center"><em>Image 70: Download 8world on the App Store</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75" alt="Image 71: Download 8world on Google Play"></div><p align="center"><em>Image 71: Download 8world on Google Play</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75" alt="Image 72: Download 8world on Huawei App Gallery"></div><p align="center"><em>Image 72: Download 8world on Huawei App Gallery</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 73: Screenshots of 8world app interface"></div><p align="center"><em>Image 73: Screenshots of 8world app interface</em></p>
+
+Mediacorp News Group © 2026
+
+✓
+
+Thanks for sharing!
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797566278129&response_time=206&recs=8world-3373276%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373556%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373461%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373216%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373501%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373016%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201)
+
+<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=2c256acd-2cc9-4bcc-9fdb-4271016c0a66&iiqpciddate=1797566277870&tsrnd=769_1797566277870&vrref=&jsver=5.082" alt="Image 76"></div><p align="center"><em>Image 76</em></p>
+
+<div align="center"><img src="https://i3.wp.com/boost-recommend.mediacorp.sg/pixel.gif?w=1200&ssl=1&quality=75" alt="Image 77"></div><p align="center"><em>Image 77</em></p>
 
 
 ---
 ### 英国研拟建议家长 勿让11岁以下孩童使用智能手机
 
-*2026-12-17 23:38｜8world*
+*2026-12-17 23:38*
 
-英国政府研拟推出新指引，建议家长不要给11岁以下的孩童使用智慧型手机。路透社报道，英国首相伯纳姆称，智能手机令人上瘾，也是孩童与父母之间发生冲突的来源。当被问及是否考虑禁止小学年龄的孩童使用智能手机时，伯纳姆说：“这更多是一项指导，但我们并不避讳这些问题。”据早前报道，英国将从明年5月起，禁止16岁以下人士使用社交媒体。英国政府此前也表示希望更进一步，劝阻家长不要给较年幼的孩童智能手机。英国政府援引英国通信管理局（Ofcom）今年5月公布的数据显示，儿童智能手机拥有率从10岁孩童的56%急剧上升至11岁孩童的83%，显示国小升国中的阶段，是许多家长感到压力而为孩子购买第一支手机的关键转折点。在英格兰，政府已发布指导，鼓励学校在整个上学日禁止使用手机，这与全球趋势一致。联合国教科文组织今年3月发布的《全球教育监测报告》显示，全球超过一半国家已对校园使用手机实施全国性限制，高于2023年的不到四分之一。
-
-摘要：英国政府研拟新指引，建议家长不要让11岁以下孩童使用智能手机。
-
-首相伯纳姆称，智能手机易成瘾，也可能引发亲子冲突；指引并非禁令。
-
-英国明年5月起将禁16岁以下人士使用社交媒体，英格兰也鼓励学校全天禁用手机。
+摘要：[x] 简体 繁体
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+Edition:
+
+8world
+
+- [x] 简体 繁体
+
+- [x]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 7: 8world Telegram"></div><p align="center"><em>Image 7: 8world Telegram</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 8: 8world Weibo"></div><p align="center"><em>Image 8: 8world Weibo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 9: 8world Instagram"></div><p align="center"><em>Image 9: 8world Instagram</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 10: 8world Tiktok"></div><p align="center"><em>Image 10: 8world Tiktok</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75" alt="Image 11: 8world Youtube"></div><p align="center"><em>Image 11: 8world Youtube</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+可以玩游戏啦
+
+<div align="center"><img src="https://soyoung.8world.com/images/weather/weather-Cloudy-blue.svg" alt="Image 23: Weather Icon"></div><p align="center"><em>Image 23: Weather Icon</em></p>
+
+<div align="center"><img src="https://soyoung.8world.com/images/weather/weather-Cloudy-white.svg" alt="Image 24: Weather Icon"></div><p align="center"><em>Image 24: Weather Icon</em></p>
+
+* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 25: Search logo"></div><p align="center"><em>Image 25: Search logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 26: 8world News Logo"></div><p align="center"><em>Image 26: 8world News Logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 27: 8world Entlife Logo"></div><p align="center"><em>Image 27: 8world Entlife Logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 28: 8world SoYoung Logo"></div><p align="center"><em>Image 28: 8world SoYoung Logo</em></p>
+
+NOW READING
+
+听新闻
+
+我要听
+
+正在听
+
+暂停
+
+1:24 分钟
+
+此音频由AI生成
+
+词典
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 29: 词典"></div><p align="center"><em>Image 29: 词典</em></p>
+
+字号
+
+* 极小 * 小 * 中 * 大 * 特大
+
+收藏 分享
+
+Advertisement
+
+UH-OH! 难免有故障。请稍后再试。
+
+* 国际
+
+* 发布: 17 Dec 2026 23:42 * 更新: 10小时前
+
+点选设定，提升 Google搜索功能。知道了
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F2025-10-17_18h04_46.png%3Fitok%3Dz2n5jSYN&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+
+示意图。（图：iStock）
+
+新功能!
+
+听新闻，按这里!
+
+我要听，按这里!
+
+知道了
+
+Listen to this article
+
+1 min
+
+词典
+
+新功能
+
+查看词典，学华文！
+
+点击文内词语，看词语解释、发音及翻译
+
+收藏 收藏
+
+分享
+
+Read More
 
 英国政府研拟推出新指引，建议家长不要给 11 岁以下的孩童使用智慧型手机。
 
 路透社报道，英国首相伯纳姆称，智能手机令人上瘾，也是孩童与父母之间发生冲突的来源。
 
-当被问及是否考虑禁止小学年龄的孩童使用智能手机时，伯纳姆说： “ 这更多是一项指导，但我们并不避讳这些问题。 ”
+CONTENT CONTINUES AFTER THIS ADVERTISEMENT
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 34: ads-default-brand-logo"></div><p align="center"><em>Image 34: ads-default-brand-logo</em></p>
+
+当被问及是否考虑禁止小学年龄的孩童使用智能手机时，伯纳姆说：“这更多是一项指导，但我们并不避讳这些问题。”
 
 据早前报道 ，英国将从明年 5 月起，禁止 16 岁以下人士使用社交媒体。英国政府此前也表示希望更进一步，劝阻家长不要给较年幼的孩童智能手机。
 
-英国政府援引英国通信管理局（ Ofcom ）今年 5 月公布的数据显示，儿童智能手机拥有率从 10 岁孩童的 56% 急剧上升至 11 岁孩童的 83% ，显示国小升国中的阶段，是许多家长感到压力而为孩子购买第一支手机的关键转折点。
+英国政府援引英国通信管理局（Ofcom）今年 5 月公布的数据显示，儿童智能手机拥有率从 10 岁孩童的 56%急剧上升至 11 岁孩童的 83%，显示国小升国中的阶段，是许多家长感到压力而为孩子购买第一支手机的关键转折点。
 
 在英格兰，政府已发布指导，鼓励学校在整个上学日禁止使用手机，这与全球趋势一致。
 
 联合国教科文组织今年 3 月发布的《全球教育监测报告》显示，全球超过一半国家已对校园使用手机实施全国性限制，高于 2023 年的不到四分之一。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+每日接收头条新闻内容
 
-標籤：英国、United Kingdom、孩童、children、智慧型手机、smartphone
+一机在手，掌握天下事
+
+天天送上精选好内容！
+
+41s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 39: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 39: 261217_woodlands custom widens lane</em></p>
+
+27s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 40: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 40: 261217_man smuggle 4 birds into Singapore</em></p>
+
+41s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="Image 41: 20261217_PIE_accident"></div><p align="center"><em>Image 41: 20261217_PIE_accident</em></p>
+
+40s
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="Image 42: 20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>Image 42: 20261217_LeeJaeMyungGift_vod1</em></p>
+
+* 新加坡
+
+17/12/2026 06:23
+
+5
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3Df0lfollj&q=75" alt="Image 43: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>Image 43: 女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
+
+17/12/2026 17:53
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/female_bus_captain_assaulted.png?w=1200&ssl=1&quality=75" alt="Image 44: 女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责"></div><p align="center"><em>Image 44: 女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责</em></p>
+
+* 东南亚
+
+17/12/2026 05:29
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DP6MATRL6&q=75" alt="Image 45: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯"></div><p align="center"><em>Image 45: 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯</em></p>
+
+17/12/2026 01:10
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/Untitled%20Design.jpg?w=1200&ssl=1&quality=75" alt="Image 46: 兀兰路车祸涉及巴士与轿车 38岁男性轿车司机协助调查"></div><p align="center"><em>Image 46: 兀兰路车祸涉及巴士与轿车 38岁男性轿车司机协助调查</em></p>
+
+17/12/2026 09:34
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fdurian.jpeg%3Fitok%3Dwx7RhZuQ&q=75" alt="Image 47: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿"></div><p align="center"><em>Image 47: 中央医院研究榴梿的影响 找糖尿病患者天天吃榴梿</em></p>
+
+17/12/2026 17:59
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/lhl_new_2.jpeg?w=1200&ssl=1&quality=75" alt="Image 48: BTS时隔七年返新掀热潮 李资政也加入ARMY？"></div><p align="center"><em>Image 48: BTS时隔七年返新掀热潮 李资政也加入ARMY？</em></p>
+
+18/12/2026 07:45
+
+18/12/2026 07:02
+
+18/12/2026 09:20
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="Image 62: 马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>Image 62: 马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
+* 新闻深呼吸
+
+16/12/2026 10:45
+
+18/12/2026 07:53
+
+18/12/2026 07:59
+
+17/12/2026 22:38
+
+精选内容速递，时时刻刻掌握最新动态。
+
+- [x] 8world
+
+- [x] vibes by 8world
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 67: Brand logo for 8world"></div><p align="center"><em>Image 67: Brand logo for 8world</em></p>
+
+Download our app and get the latest news updates on-the-go
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75" alt="Image 68: Download 8world on the App Store"></div><p align="center"><em>Image 68: Download 8world on the App Store</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75" alt="Image 69: Download 8world on Google Play"></div><p align="center"><em>Image 69: Download 8world on Google Play</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75" alt="Image 70: Download 8world on Huawei App Gallery"></div><p align="center"><em>Image 70: Download 8world on Huawei App Gallery</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75" alt="Image 71: Screenshots of 8world app interface"></div><p align="center"><em>Image 71: Screenshots of 8world app interface</em></p>
+
+Mediacorp News Group © 2026
+
+✓
+
+Thanks for sharing!
+
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&date=1797566282241&response_time=210&recs=8world-3373276%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373556%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373216%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3372946%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373461%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373501%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201)
+
+<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=141ce383-2d45-4c8a-81a2-ff8c9de789a1&iiqpciddate=1797566282128&tsrnd=346_1797566282128&vrref=&jsver=5.082" alt="Image 74"></div><p align="center"><em>Image 74</em></p>
+
+<div align="center"><img src="https://i3.wp.com/boost-recommend.mediacorp.sg/pixel.gif?w=1200&ssl=1&quality=75" alt="Image 75"></div><p align="center"><em>Image 75</em></p>
 
 
 ---
@@ -1335,8 +2341,6 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 据报道，招聘运动共锁定多达20个国家的男士。而公司大费周章借助人工智能创建假的新闻网站、社媒账号和收据等，所幸记录显示至今只有一人被骗，完成了招聘程序。
 
 人工智能公司OpenAI称这是公司至今见到在技术层面上，最复杂的骗局。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：人工智能、招聘、recruitment
 
@@ -1369,8 +2373,6 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 鸿海表示，因这起案件已进入司法程序，现阶段不便进一步说明，但目前营运一切正常，并未受此事件影响。
 
 据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币万元（约万新元）。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：台湾、Taiwan、鸿海集团、鸿佰科技、英伟达、晶片、中国、China、香港、Hong Kong
 
@@ -1428,8 +2430,6 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 
 目前，武汉儿童医院的专科护理团队也通过远程指导，为当地医护人员提供技术支援，持续跟进男婴的康复情况。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
 標籤：中国、wuhan、早产儿、先天性疾病、手术
 
 
@@ -1466,8 +2466,6 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 
 香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
 標籤：个资外泄、personal information、information leaking、网络攻击、香港
 
 
@@ -1493,8 +2491,6 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
 
 外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：华春莹、新闻发言人、外交部、中国
 
@@ -1576,8 +2572,6 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 
 她坦言，三姐妹过去过于关注自己的生活和家庭，忽略了母亲的处境。她们不禁反思，如果当年能更坚决地劝母亲转行，并为她提供更稳定的经济支持，这场悲剧是否就有可能避免。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
 標籤：性工作、卖淫、勒毙、单亲妈妈、中国
 
 
@@ -1615,8 +2609,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 检方指，广州华多通过上述方式控制欢聚集团，再通过新加坡的 JOYY 公司辗转投资 6 家公司，最终由注册在英属维京群岛的 TF 公司入主 SHOPLINE 。
 
 检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：台湾、Taiwan、起诉、中国、china investor
 
@@ -1690,8 +2682,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
 標籤：黄金、Gold、Hong Kong、香港
 
 
@@ -1740,8 +2730,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
 標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
 
@@ -1776,8 +2764,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 这名人士坦言，选举结束后，国民党的资金几乎已经耗尽。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
 標籤：国民党、财务困境、薪水、郑丽文
 
 
@@ -1809,8 +2795,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 案件经过52天审讯后，陪审团一致裁定邝球和蔡天凤的前大伯邝港杰，并以七比一的多数票，裁定前夫邝港智罪成。
 
 法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：名媛蔡天凤碎尸案、谋杀罪、Murder、上诉、香港
 
@@ -1854,60 +2838,4 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 当酮体在血液中大量积聚，导致血液酸性增加，就可能引发酮症酸中毒。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
 標籤：中国、china、女子、减肥、注射、中毒
-
-
----
-### 人工智能及科技股走强 美国纳斯达克指数大涨逾4%
-
-*2026-12-18 07:29｜8world*
-
-股市动态：人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨超过4%，闭市报2万4420点，全天涨幅将近972点。其中，英伟达的股价飙涨11.7%，这是上个月23日公司首席执行官黄仁勋复职以来的最大涨幅。道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
-
-摘要：人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨逾4%，收报2万4420点。
-
-英伟达股价飙涨11.7%，为黄仁勋上月23日复职以来最大涨幅。
-
-道琼斯工商指数涨1057点，报近4万8974点；标普500指数涨223点，报近7197点。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t180430z_699339342_rc24uoaxu87u_rtrmadp_3_global-markets.jpg%3Fitok%3DiBDwtj39&q=75" alt="人工智能及科技股走强。（图：路透社）"></div><p align="center"><em>人工智能及科技股走强。（图：路透社）</em></p>
-
-人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨超过4%，闭市报2万4420点，全天涨幅将近972点。
-
-其中，英伟达的股价飙涨11.7%，这是上个月23日公司首席执行官黄仁勋复职以来的最大涨幅。
-
-道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
-標籤：华尔街股市、Wall Street stock、stock market、美国
-
-
----
-### 本地三大银行股跌逾2% 星展半年多来首跌破60元
-
-*2026-12-17 18:45｜8world*
-
-摘要：本地三大银行股今天齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。
-
-华侨银行股价下跌2.30%，是三家本地银行中跌幅最大的；大华银行股价则下跌2.21%。
-
-本地股市整体走低，海峡时报指数闭市报4687.85点，下跌66.95点或1.41%。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-502642453.jpg%3Fitok%3Dyv_S-zzS&q=75" alt="本地三大银行。（图：iStock）"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
-
-本地三大银行股今天（17日）齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。本地三大银行股自11月以来均明显回落，今天进一步下跌。星展集团股价早盘一度跌至58.90元，午后跌幅有所收窄，最终收报59.56元，全日下跌1.24元或2.04%。华侨银行股价早盘一度跌至24.14元，午后有所回升，但随后再次走低，最终收报24.18元，下跌0.57元或2.30%，是三家本地银行中跌幅最大的。大华银行股价早盘一度低见33.10元左右，随后小幅回升，闭市报33.25元，下跌0.75元或2.21%。本地股市今天也整体走低，海峡时报指数闭市报4687.85点，下跌66.95点，跌幅达1.41%。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
-標籤：大华银行、UOB、华侨银行、OCBC、星展银行、DBS

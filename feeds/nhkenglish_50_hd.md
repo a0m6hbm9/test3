@@ -36,7 +36,7 @@ Lutnick said his department is preparing new rules to prevent further smuggling,
 
 *2026-12-18 08:44*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93452_E0000288065_L.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93452_E0000288065_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Police in Southern California say they found Nvidia chips, worth more than 200 million dollars, in two stolen tractor-trailers. They arrested two men, including a driver, and are investigating others.
 
@@ -328,6 +328,28 @@ He also said he takes seriously the facts and issues that have come to light. Ar
 
 *2026-12-18 11:53*
 
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+* 11 minutes ago The Bank of Japan has raised its key rate to 1.5 percent. It's the first time since 1989 that the BOJ has implemented three rate hikes in a year.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93467_E0000288368_L.jpg?w=1200&ssl=1&quality=75" alt="Image 10: Japan Cabinet to approve revisions to 3 security documents"></div><p align="center"><em>Image 10: Japan Cabinet to approve revisions to 3 security documents</em></p>
+
+15 min ago
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+
 The Japanese government plans to obtain Cabinet approval for draft revisions to three key national security documents on Friday.
 
 A team of working-level officials from the main ruling Liberal Democratic Party and its coalition partner, the Japan Innovation Party, agreed on drafts of the policy Thursday. It was the team's seventh meeting.
@@ -349,6 +371,38 @@ The documents also urge the country to reinforce its ability to fight and safegu
 The drafts seek 66.3 trillion yen, or roughly 410 billion dollars, over the five years from fiscal 2027 to drastically strengthen defense.
 
 The texts also target an increase in outlays for defense and related national security expenses to around 3 percent of gross domestic product in fiscal 2031.
+
+* #Japan
+
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
 
 ---
@@ -602,6 +656,10 @@ Languages
 
 * 11 minutes ago The Bank of Japan has raised its key rate to 1.5 percent. It's the first time since 1989 that the BOJ has implemented three rate hikes in a year.
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fplayer_space_1280x720.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+22 min ago
+
 * Copy link;) ;) * ;) * ;) * ;)
 
 <div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
@@ -624,6 +682,8 @@ The new system will only apply to vehicles registered on or after October 1, 202
 
 The government and ruling parties plan to include the changes in their tax reform outline for the new fiscal year starting in April.
 
+* #Biz / Tech
+
 Information
 
 * NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
@@ -632,13 +692,13 @@ Apps
 
 *
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 17: NHK WORLD JAPAN"></div><p align="center"><em>Image 17: NHK WORLD JAPAN</em></p>
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
 
 Podcasts
 
 *
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 18: Podcast"></div><p align="center"><em>Image 18: Podcast</em></p>
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
 
 Follow Us
 
@@ -650,7 +710,7 @@ NHK (Japan Broadcasting Corporation) Japan's only public media organization
 
 Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 24: NHK"></div><p align="center"><em>Image 24: NHK</em></p>
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
 
 Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
 
@@ -1290,7 +1350,7 @@ The issue has also galvanized public opinion. In an NHK telephone poll conducted
 
 Japan's security environment is becoming increasingly challenging. But the debate now underway is about more than just security policy. It also raises fundamental questions about the direction Japan should take in the years ahead.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=1200&ssl=1&quality=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fplayer_space_1280x720.png&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
 Broadcast on November 24
 

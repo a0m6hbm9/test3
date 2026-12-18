@@ -1,3 +1,31 @@
+### Workers at troubled WA childcare company quit over pay and conditions
+
+*2026-12-18 03:56｜Kirsty Lichtenstein and Georgia Loney*
+
+Workers at an embattled regional childcare company have resigned en masse in protest over delayed pay and poor conditions.
+
+標籤：Child Care、Children
+
+
+---
+### Man accused of helping Dezi Freeman again denied bail
+
+*2026-12-18 03:50｜Alexandra Alvaro*
+
+Mark Anthony Mahony, 66, who is charged with perverting the course of justice by providing accommodation to the police killer, was refused bail for a second time.
+
+標籤：Courts
+
+
+---
+### TGA issues urgent warning over unapproved peptides
+
+*2026-12-18 03:38｜Caitlyn Gribbin and Rachel Carbonell*
+
+An unapproved peptide containing nearly seven times the labelled amount and another containing only blue-coloured dye, has prompted an urgent warning from the medicines regulator.
+
+
+---
 ### Site of controversial proposed abalone farm in Victoria to be sold
 
 *2026-12-18 02:48｜Laura Mayers*
@@ -20,7 +48,7 @@ The NSW Police unsolved homicide team will investigate the death of a Steven Rau
 ---
 ### New Victorian MP accused of grooming teenager
 
-*2026-12-18 02:31｜Richard Willingham*
+*2026-12-18 02:31｜Richard Willingham and Melissa Brown*
 
 Victoria's new government says it will not comment on allegations of grooming made against a newly elected Liberal MP.
 
@@ -58,7 +86,7 @@ Queensland's Child Death Review Board received reports of 96 deaths of children 
 
 
 ---
-### Gabrielle Williams named new Victorian Labor leader
+### Victorian Labor Party announces new leader after disastrous election result
 
 *2026-12-18 01:40｜Rachel Eddie and Melissa Brown*
 
@@ -138,7 +166,7 @@ Virginia Bell delivers her final report into the Royal Commission on Antisemitis
 
 
 ---
-### Live: Steve Smith's screamer helps Australia expose NZ's tail-enders
+### Live: NZ tailenders frustrate Aussie bowlers after Steve Smith's screamer
 
 *2026-12-18 00:07｜Chris De Silva and Henry Hanson*
 
@@ -215,33 +243,3 @@ A 29-year-old man and a 33-year-old woman have been refused bail in court today 
 Ken Mulvaney has spent four decades researching the ancient rock art of Murujuga. He says a $30 million government study of the damage by heavy industry got it wrong.
 
 標籤：Mining Environmental Issues、Environmental Impacts、Oil and Gas
-
-
----
-### Victorian council's decision to stop aged care services labelled 'cowardly'
-
-*2026-12-17 21:43｜Margaret Paul*
-
-More than 50 Victorian local governments have pulled out of offering aged care services in the past five years.
-
-標籤：Aged Care、Local Government
-
-
----
-### One month on, local MP wants answers on major power outage
-
-*2026-12-17 21:39｜Jodie Hamilton*
-
-One month on, questions remain about how three new electricity towers failed, leaving 24,000 customers without power.
-
-標籤：Electricity Production and Distribution、Extreme Weather Events、Agriculture
-
-
----
-### The battle between a colonial name and an ancient one
-
-*2026-12-17 21:21｜Nikki Sorbello*
-
-Three years ago the traditional owners of the world's largest sand island celebrated the restoration of its ancient name, K'gari. Now they're facing it being relegated to parentheses.
-
-標籤：Indigenous Australians、Government
