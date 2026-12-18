@@ -1,3 +1,105 @@
+### JPMorgan racing for AI quantum of solace by July
+
+*2026-12-18 13:57*
+
+added by RTHK
+
+JPMorgan racing for AI quantum of solace by July
+
+2026-12-18 HKT 13:57
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882028_1_20261218131456.jpg&q=75" alt="Jamie Dimon has told CEOs of other banks that JPMorgan Chase is racing to approach post-quantum encryption by July 1. File photo: Reuters"></div>
+
+Jamie Dimon has told CEOs of other banks that JPMorgan Chase is racing to approach post-quantum encryption by July 1. File photo: Reuters
+
+Jamie Dimon told bank chief executives recently that JPMorgan Chase is pushing hard to be quantum-computing-prepared by the middle of next year as AI amplifies threats to the encryption protecting consumers, according to two people familiar with the matter. Banks are under increased pressure to replace the often decades-old encryption that protects online banking, messaging apps and software updates after urgent warnings from the US National Security Agency and a coalition of American tech companies in December. While quantum computing is still in its infancy, advances in AI models are accelerating its development and raising fears it would speed the breaking of classical encryption methods that traditional computers have so far not been able to unravel. In a private meeting with other bank chiefs, Dimon, JPMorgan's CEO, said the company is racing to approach post-quantum encryption by July 1, the two people said. The meeting happened this month, one of the sources said. One of the sources said the bank does not expect all work to be finished by the deadline, but certain areas will be adopting new encryption by then. Moving to post-quantum encryption is a massive undertaking for banks, according to analysts. Banks are under pressure to ensure their own systems as well as those of vendors that provide or run services are all ready. That requires them to identify where existing cryptography is used, coordinate with technology providers and test any potential changes before implementing new encryption. During the bank CEOs' meeting, Dimon said that JPMorgan is working with its vendors so they can be ready, one of the sources said. This person added that Dimon's comments have galvanised the industry to aim for a similar deadline. In a note published this week, Bank of America Securities analysts wrote that the National Security Agency warning had accelerated the banking industry's transition toward post-quantum cryptography, with banks reassessing timelines that had generally extended toward 2030 or beyond. "For banks, the challenge involves replacing or upgrading the encryption used to protect information stored within their systems and transmitted between banks, customers and third-party providers," the BofA analysts wrote. That's both a software and hardware undertaking, with encryption embedded throughout banking infrastructure, including servers, customer devices and employee laptops, they added. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
+### Inquiry finds police outgunned in Bondi Beach attack
+
+*2026-12-18 13:47*
+
+added by RTHK
+
+Inquiry finds police outgunned in Bondi Beach attack
+
+2026-12-18 HKT 13:47
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882025_1_20261218125838.jpg?w=1200&ssl=1&quality=75" alt="Police officers patrol Bondi Beach with significantly more firepower in the wake of the mass shooting. File photo: Reuters"></div>
+
+Police officers patrol Bondi Beach with significantly more firepower in the wake of the mass shooting. File photo: Reuters
+
+An Australian inquiry into the Bondi Beach mass shooting has found "no reasonable basis" to conclude intelligence agencies or more police could have prevented it, but identified flaws in the process that allowed one of the gunmen to obtain a firearms licence. In a 1,000-page report released on Friday, the Royal Commission found that while deploying only four police officers to the Jewish Hanukkah celebration where the attack occurred was inadequate, additional officers might not have changed the outcome as their pistols were no match for the gunmen's rifles. "I am satisfied that there is no reasonable basis for finding that the Bondi attack might have been prevented but for some intelligence failure," commissioner Virginia Bell said. "Within 29 seconds of the first round being fired 11 people were shot, 10 of them fatally... if more than four officers had been tasked it is by no means clear that the attack would have unfolded differently." The December 14, 2025, attack killed 16 people and injured 57 in Australia's deadliest mass shooting in three decades, shocking a nation known for its strict gun laws and intensifying calls for stronger measures to combat antisemitism. The government established the Royal Commission, Australia's highest-level public inquiry, in January to investigate the shooting. Authorities said the alleged attackers, a father and son, were inspired by the Islamic State militant group. The inquiry, which cost more than A$100 million, received more than 20,000 submissions and heard from nearly 350 witnesses, also found flaws in the process that led to one gunman's firearms licence being issued. It said police had not acted as effectively as they could have in deciding to grant the licence. The commission made 74 recommendations, including calls for all Australian police forces to establish and maintain armed rapid-response units and for priority funding to develop advanced analytics and AI tools for the National Criminal Intelligence System. It recommended adequate resources to protect Jewish places of worship, schools, cultural facilities and public events, while strengthening community reassurance efforts. Changes were also advised across schools, universities, the public sector and healthcare system to address antisemitism, which it said had spiked since the Gaza war. Australian Prime Minister Anthony Albanese said his government supported all the recommendations in principle and would consult the Jewish community on a broader response. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
+### AI fear as Tsinghua postdoc beats encryption puzzle
+
+*2026-12-18 13:01｜Robert Yeap*
+
+A researcher at China's top university says artificial intelligence helped him find a new way to attack encryption...
+
+added by RTHK
+
+AI fear as Tsinghua postdoc beats encryption puzzle
+
+2026-12-18 HKT 13:01
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882022_1_20261218123956.jpg&q=75" alt="GPT‑6.3 Astra, the Tsinghua researcher says, needed just 10 hours to come up with a new algorithm for an encryption algebra puzzle. File photo: Reuters"></div>
+
+GPT‑6.3 Astra, the Tsinghua researcher says, needed just 10 hours to come up with a new algorithm for an encryption algebra puzzle. File photo: Reuters
+
+A researcher at China's top university says artificial intelligence helped him find a new way to attack encryption that underpins everything from online banking to bitcoin. Zhang Kaiyi's findings are theoretical and do not pose an immediate threat – but the computer scientist said he is "genuinely worried" that cutting-edge AI may have the power to wreak online havoc. "What concerns me most is how little it took to obtain my result," said Zhang, a postdoctoral researcher at Tsinghua University in Beijing. "I used only publicly available AI models and consumed the equivalent of roughly nine weekly usage quotas", he said, at a cost in US dollar terms of "probably less than $1,000". The US National Security Agency in early December urged organisations to switch more quickly to encryption designed to withstand increasingly substantial threats from AI and, further down the line, quantum computing. Bitcoin has shed around 30 percent of its value in the past month as fears grow that AI could break encryption protecting online data and communications, including cryptocurrencies. Zhang said he deployed the mathematics skills of 6.3 Astra, the latest model from ChatGPT-maker OpenAI, to target an algebra puzzle behind elliptic curve cryptography, a widely used encryption method. In just 10 hours, Astra had come up with a "completely new algorithm" for the problem, taking him by surprise, Zhang said in a blog post this week detailing his findings. The results "give me good reason to believe that frontier AI companies such as OpenAI and Anthropic have long since found more efficient ways to attack cryptographic schemes in use today" but are keeping them secret, Zhang wrote. Encryption experts raced to dissect Zhang's work, which Eike Kiltz, a computer science professor at Germany's Ruhr University Bochum, described as a "major breakthrough". "Actually breaking cryptography is still a long way off," but Zhang has slashed "the theoretical running time with entirely new mathematical methods", Kiltz said. Companies should take the US government's recent warning very seriously, said Kiltz, who has built on Zhang's work this week with his own new algorithm. "We may have considerably less time than we thought." Alfred Menezes, a distinguished professor emeritus at Canada's University of Waterloo who has authored books on cryptography, said Zhang's work had been verified using computers, but not yet manually. The programming language Lean "can check mathematical proofs with an extremely high degree of accuracy", he said. "It will take longer for humans to verify and understand the paper." Elliptic curve cryptography encryption works because known methods to solve the maths problem behind it "take an extraordinary amount of computing resources and time", said Steve Kerrison, senior lecturer in cybersecurity at the Singapore campus of James Cook University. "Any new method that reduces those resources and time is very interesting to the cryptography and cybersecurity communities, because it means solving elliptic curve cryptography is not as hard as we thought," he said. (AFP)
+
+Edited by Tony Sabine
+
+
+---
+### Action stations as MTR on track for Hung Shui Kiu
+
+*2026-12-18 12:31*
+
+added by RTHK
+
+Action stations as MTR on track for Hung Shui Kiu
+
+2026-12-18 HKT 12:31
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882006_1_20261218115608.jpg&q=75" alt="Workers assemble one of the modules at the site of the future Hung Shui Kiu Station as a Tuen Ma Line train runs through. Photo courtesy of MTR"></div>
+
+Workers assemble one of the modules at the site of the future Hung Shui Kiu Station as a Tuen Ma Line train runs through. Photo courtesy of MTR
+
+The MTR on Friday said it had started assembling the structures for Hung Shui Kiu Station that will form part of the Tuen Ma Line when its construction is completed. The station is the first in the world to be constructed using a "build first, skid later" approach on an operating railway viaduct. The structures – two modules weighing around 10,000 tonnes each – will be guided into place using a hydraulic skidding system next year. Alan Yan, the railway operator's head of project delivery for New Territories South, said foundation work on both sides of the operating viaduct has been completed and that the skidding operation would be carried out in phases. He said work would start on the track heading towards the direction of Wu Kai Sha, known as the down track. It would then shift to the up track, which heads towards Tuen Mun. "The main station structures on the down track have been largely completed. We are now installing electrical and mechanical equipment, as well as platform screen doors," Yan said. "We will first conduct the skidding operation on the down track in the first half of next year, followed by the up track in the second half." The MTR, he said, is carrying out ground engineering works and several skidding tests have been conducted, with the results matching expectations. The MTR expects Hung Shui Kiu Station to open in 2030.
+
+Edited by Tony Sabine
+
+
+---
+### Bank of Japan hikes rates to 31-year high
+
+*2026-12-18 12:16*
+
+added by RTHK
+
+Bank of Japan hikes rates to 31-year high
+
+2026-12-18 HKT 12:16
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882012_1_20261218113936.jpg&q=75" alt="Bank of Japan governor Kazuo Ueda is likely to signal that more rate hikes are to come next year. File photo: Reuters"></div>
+
+Bank of Japan governor Kazuo Ueda is likely to signal that more rate hikes are to come next year. File photo: Reuters
+
+The Bank of Japan raised interest rates to a 31-year high on Friday and stressed its resolve to continue pushing up borrowing costs, as the yen's renewed slide puts it under pressure to keep pace with its US counterpart's hawkish shift. The move aligns the BoJ with other major central banks tightening monetary policy to combat inflationary pressure from the Middle East conflict and robust AI demand. In a widely expected move, the bank raised its short-term policy rate by 25 basis points to 1.5 percent, taking rates to levels unseen since 1995. The decision was made in a 7-2 vote that saw doveish board members Toichiro Asada and Ayano Sato dissenting to the hike. "Underlying inflation has been at a level that is generally consistent with our two percent target, and is expected to remain at around that level as we adjust the degree of monetary accommodation," the bank said in a statement. The BoJ maintained its view that financial conditions remain loose, signalling scope for more hikes next year. Markets are focusing on governor Kazuo Ueda's post-meeting news briefing for clues on the pace and timing of rate hikes in 2027. Ueda is likely to signal that more rate hikes are to come next year with labour shortages, rising energy costs from the Iran war and a weak yen keeping policymakers focused on minimising inflation risks, analysts say. In a sign of mounting price pressures, Japan's annual core consumer inflation hit 2.6 percent in November, well above the BoJ's target and the fastest pace in a year, data showed on Friday. The latest rate increase followed hikes in June and September, a shorter interval than the roughly twice-a-year hikes seen in 2024 and 2025, reinforcing market bets of another hike around March or April next year. Still, the BoJ's policy rate remains well below the Federal Reserve's four percent to 4.25 percent, leaving the yen vulnerable to selling. Dollar gains driven by prospects of further Fed hikes have pushed down the yen well below the 160 level seen as heightening the chance of yen-buying intervention. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
 ### Eisenkot, Zelensky agree to meet 'soon' in phone call
 
 *2026-12-18 11:42*
@@ -8,7 +110,7 @@ Eisenkot, Zelensky agree to meet 'soon' in phone call
 
 2026-12-18 HKT 11:42
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881966_1_20261218044122.jpg?w=1200&ssl=1&quality=75" alt="Gadi Eisenkot also held calls with the leaders of Italy, Greece and Cyprus, amid signs of a diplomatic opening up following Benjamin Netanyahu's divisive tenure. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881966_1_20261218044122.jpg&q=75" alt="Gadi Eisenkot also held calls with the leaders of Italy, Greece and Cyprus, amid signs of a diplomatic opening up following Benjamin Netanyahu's divisive tenure. Photo: Reuters"></div>
 
 Gadi Eisenkot also held calls with the leaders of Italy, Greece and Cyprus, amid signs of a diplomatic opening up following Benjamin Netanyahu's divisive tenure. Photo: Reuters
 
@@ -28,7 +130,7 @@ Netflix wins US$4bn rights to 2030, 2034 World Cups
 
 2026-12-18 HKT 11:19
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881982_1_20261218073523.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881982_1_20261218073523.jpg&q=75"></div>
 
 Fifa President Gianni Infantino hailed Netflix's deal for exclusive rights to the 2030 and 2034 men's World Cups a "landmark agreement". Photo: Reuters
 
@@ -50,7 +152,7 @@ HK rises amid Micron concern for potential Santa rally
 
 2026-12-18 HKT 10:51
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882003_1_20261218103400.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043 in Hong Kong on Friday. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882003_1_20261218103400.jpg&q=75" alt="The Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043 in Hong Kong on Friday. File photo: Reuters"></div>
 
 The Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043 in Hong Kong on Friday. File photo: Reuters
 
@@ -72,7 +174,7 @@ added by RTHK
 
 2026-12-18 HKT 10:23
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882002_1_20261218100845.jpg?w=1200&ssl=1&quality=75" alt="An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882002_1_20261218100845.jpg&q=75" alt="An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters"></div>
 
 An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters
 
@@ -889,107 +991,3 @@ The UN Security Council has until December 31 to avoid a power vacuum as Secreta
 With time running out, the UN Security Council failed for an 11th time on Wednesday to agree on a candidate to succeed António Guterres, who concludes his 10-year stint as secretary-general at the end of the month. The council's 15 members could try again, but its last day of business is Friday before the Christmas and New Year's break. At a farewell press conference just before Wednesday's “straw poll,” Guterres said if there was no agreement, a caretaker probably would be chosen by the Security Council and General Assembly to take the reins on January 1. That is the likely next step, according to a council diplomat who was not authorised to speak publicly and spoke on condition of anonymity. None of the seven candidates still in the race has managed to secure support from all five permanent members of the Security Council – Britain, China, France, Russia and the United States. Each has veto power, and the council is deeply divided. Wednesday's straw poll was delayed from Friday in the hope that leaders from the five countries could reach agreement on the next secretary-general while attending the G20 summit in Florida this week. But the results show that didn’t happen. UN trade chief Rebeca Grynspan, from Costa Rica, remained the top contender with 10 “encourage” votes, but she had two “discourage” votes from the veto-wielding powers, according to council diplomats. United Arab Emirates diplomat Lana Nusseibeh was second, with eight “encourage” votes but just one “discourage” from a permanent member. And UN nuclear chief Rafael Grossi from Argentina was third with eight “encourage” votes and three “discourage” votes from permanent members, the diplomats said, speaking on condition of anonymity because the vote was secret. By tradition, the job of secretary-general rotates by region, and it is Latin America’s turn. Countries in the region have been vocal in pushing for one of their candidates. There is also pressure to pick a woman, who would become the first female leader of the United Nations in its 81-year history. Panama’s UN Ambassador Eloy Alfaro de Alba, whose country is one of 10 elected members of the council, told reporters he didn't see how the stalemate could be resolved with the same slate of candidates. He accused some of the permanent members, which he didn't name, of “concocting” objections to “perfectly capable” candidates. He suggested “that it may be almost an intentional effort to demean and weaken the organisation by its own powers,” which are divided on issues dealing with peace and security, climate change and artificial intelligence. To break the deadlock, there could be a call for new candidates. The new year also will see a change in the composition of the Security Council with the addition of five new elected members – Portugal, Austria, Kyrgyzstan, Zimbabwe and Trinidad and Tobago – which could change the relative levels of support for those vying to be the next secretary-general. Under the UN Charter, the 193-member General Assembly must give final approval to the Security Council’s recommended candidate, but in the past this has been a formality. (AP)
 
 Edited by Cecil Wong
-
-
----
-### Trump 'open to AI safeguards' if China agrees
-
-*2026-12-17 07:12*
-
-added by RTHK
-
-Trump 'open to AI safeguards' if China agrees
-
-2026-12-17 HKT 07:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881835_1_20261217071252.jpg&q=75" alt='Donald Trump said he would be "open" to imposing safeguards on AI if Beijing does the same, and said Washington would "love to" sell less advanced chips to China. File photo: Reuters'></div>
-
-Donald Trump said he would be "open" to imposing safeguards on AI if Beijing does the same, and said Washington would "love to" sell less advanced chips to China. File photo: Reuters
-
-US President Donald Trump told Reuters on Wednesday he was open to imposing safeguards on AI models if President Xi Jinping agreed to do the same, but gave no indication whether the world's two largest economies were any closer to extending a trade truce before its January 10 expiry. Trump and his fellow Republicans in Congress have repeatedly rejected calls for new AI regulations, arguing that restrictions on the technology's development would put American companies at a disadvantage against Chinese rivals. "My feeling is that if he does them, I want to do them, and it's possible that we do them together, which a lot of people like a lot," Trump said about Xi. Trump spoke to Reuters after meeting Xi in Florida late on Tuesday, following the G20 summit. Trump rejected international oversight of AI at the summit, even as China and European leaders pressed for broader cooperation to regulate the rapidly advancing technology. Asked about cooperation on chips, Trump signalled a willingness to allow sales of less advanced US technology to China. "The non-elite chips – we would love to do that," Trump said. Advanced AI chips are central to the technological race between the US and China, with both countries relying on them to develop increasingly powerful AI systems. Washington has sought for years to limit China's access to the chips, partly over concerns they could be used to develop more sophisticated weapons. US Commerce Secretary Howard Lutnick is expected to face questions from senators on Thursday about how the chips still reached China. The Trump administration said last month it would further restrict China's access to advanced AI chips made by companies such as Nvidia. The Xinhua news agency reported that the two countries had agreed to cooperate on chips for mutual benefit. Trump said they also discussed trade but gave no details, leaving unclear whether they had made progress toward extending their trade truce before its January 10 expiry. Trump also said the two men had discussed the case of Nvidia founder Jensen Huang, who has acknowledged he had an affair with Alice Huang, a former executive of Singaporean cloud firm Megaspeed. US officials have accused her of having links to Chinese intelligence, an allegation Beijing denies. Nvidia is the world's leading maker of advanced AI chips and a key supplier for advanced AI developers. Jensen Huang stepped down on November 12, following reports about his affair with Alice Huang, sending the company's shares lower. "They felt it was too bad. President Xi has a lot of respect for Jensen," Trump said. Trump urged the company's board to reinstate him, and Huang returned to his post on November 23. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### 'G20 lays solid foundation for China-US ties'
-
-*2026-12-17 07:02｜Cecil Wong*
-
-added by RTHK
-
-'G20 lays solid foundation for China-US ties'
-
-2026-12-17 HKT 07:02
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881834_1_20261217070220.jpg&q=75" alt="Foreign Minister Wang Yi said the G20 summit had sent a positive signal that Sino-US ties will remain stable, bringing confidence and hope to a turbulent world. Photo: Reuters"></div>
-
-Foreign Minister Wang Yi said the G20 summit had sent a positive signal that Sino-US ties will remain stable, bringing confidence and hope to a turbulent world. Photo: Reuters
-
-Foreign Minister Wang Yi on Wednesday said the G20 Summit in Miami has laid a solid foundation for the development of China-US relations in the coming year, as he briefed reporters on the conclusion of President Xi Jinping’s second visit to the United States this year. A Xinhua News Agency report cited Wang as saying that the leaders’ gathering had sent a positive signal that Sino-US ties would maintain overall stability, and had brought greater confidence and hope to a turbulent world. During his stay in Miami, Xi held his fourth meeting of the year with his US counterpart Donald Trump. This year marked a historic and landmark year in China-US relations, Wang said, noting that the two leaders agreed on a new vision of building a constructive relationship of strategic stability. Trump hosted the only bilateral dinner during the summit for Xi, where the two heads of state had in-depth exchanges of views on issues of common concern and reached new consensus on cooperation, Wang said. Noting that Xi urged China and the United States to remain committed to their constructive relationship of strategic stability, Wang said both sides agreed to maintain economic and trade consultations and expand the list of areas for mutually beneficial cooperation, including in the chip sector. Wang also summed up the series of new initiatives and proposals Xi had put forward in response to the concerns of the international community. On promoting global growth, Xi stressed the need to build a robust and resilient foundation, foster an open and inclusive environment, and expand cooperative and win-win pathways for global growth, Wang said. Xi noted that protectionism cannot protect or nurture new industries or new jobs, and that the development blueprints of different countries can be aligned and compatible with each other, Wang said. Stressing that energy is the lifeblood of economic development, Wang highlighted the four proposals put forward by Xi at the summit on enhancing energy accessibility, safeguarding energy security, advancing energy transition and promoting minerals cooperation. These proposals are of great significance to restoring stability in energy markets and ensuring global energy security, Wang said. Xi noted that China is ready to work with all parties to keep strengthening global energy cooperation and build a clean and beautiful world, Wang added. Over the past decade, innovation has become a major driver of global economic growth, Wang said. However, the rapid development of emerging technologies such as artificial intelligence has also brought challenges, including digital and AI divides and security risks, he said. Xi pointed out that it is a responsibility of all parties to steer innovation in a direction that benefits all humanity, Wang said. (Reporting by Xinhua)
-
-Edited by Cecil Wong
-
-
----
-### Israeli strike kills four UN peacekeepers in Syria
-
-*2026-12-17 06:39*
-
-added by RTHK
-
-Israeli strike kills four UN peacekeepers in Syria
-
-2026-12-17 HKT 06:39
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881816_1_20261217012745.jpg&q=75" alt="Israeli soldiers helped transport people injured in the shelling to Israel for treatment. Photo: AFP"></div>
-
-Israeli soldiers helped transport people injured in the shelling to Israel for treatment. Photo: AFP
-
-Jamie Clarke reports
-
-At least four Nepalese peacekeepers were killed and several were injured when a shell fired by the Israeli military hit a United Nations facility in southern Syria on Wednesday. UN peacekeeping chief Jean-Pierre Lacroix said the peacekeepers were members of the UN Disengagement Observer Force, which is deployed in the buffer zone in the Israeli-occupied Golan Heights. The Israeli military confirmed that an artillery shell fired during a military operation in the security zone in southern Syria had "inadvertently" struck a UN facility, but did not give any details of casualties. "I want to express my profound sorrow and my deep condolences to the families and colleagues of the two Nepalese peacekeepers were killed early this morning when their position in the Golan was struck by fire from the Israeli Defense Forces," UN Secretary-General Antonio Guterres said in a statement. Syria "condemns, in the strongest terms, the targeting by Israeli occupation forces of a position belonging to the UNDOF near Mount Hermon in the south of the country," the Syrian foreign ministry said in a statement. The attack was "a flagrant violation of international law and a blatant assault on the sanctity of United Nations premises and the safety of their personnel," it said. Since the fall of longtime Syrian leader Bashar al-Assad in December 2024, Israel has established a de facto security zone in southern Syria, where its forces regularly conduct patrols, set up checkpoints and carry out searches and raids in villages. Syria has repeatedly called on Israel's military to withdraw to the buffer zone separating Syria from the Israeli-occupied Golan Heights. Israel has cited security concerns to justify its military operations inside Syria. The Israeli military expressed regret over what it said was an unintended strike, while Israeli Prime Minister Gadi Eisenkot ordered an investigation into the incident. It said several of the injured personnel were receiving medical treatment at hospitals in Israel after they were evacuated into Israeli territory following the attack. It said later on Wednesday that an initial inquiry determined that a reserve artillery battery operating under a brigade fired a shell that "deviated from its intended target and struck the UN post". It did not give details on the target. UNDOF was established in 1974 to supervise the disengagement of Israeli and Syrian forces, maintain the ceasefire and monitor the area of separation and the ceasefire line between the two countries. Nepal is the largest contributor among the 13 countries providing troops to the force, with more than 240 uniformed personnel. Israeli Foreign Minister Yair Lapid called his Nepalese counterpart to express his condolences to the families of those killed, a ministry statement said. Israel's ambassador to the United Nations, Danny Danon, also expressed regret over the incident, saying Israel was working with UN officials to assist with medical treatment and evacuation efforts. The European Union said it welcomed Israel’s announcement of an investigation into the death of the UN peacekeepers. "The EU takes note of the acknowledgment by the Israeli government that the shelling of a UN facility was accidental. We welcome that the Israeli government has ordered a full investigation into the incident," spokesman Anouar El Anouni posted online, adding the bloc was "saddened" by the deaths. (Agencies)
-
-Edited by Cecil Wong
-
-
----
-### US stocks rally, powered by tech shares
-
-*2026-12-17 06:30*
-
-added by RTHK
-
-US stocks rally, powered by tech shares
-
-2026-12-17 HKT 06:30
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881828_1_20261217061119.jpg&q=75" alt="Leading AI names rallied on Wall Street, lifting the Nasdaq 1.5 percent. File photo: Reuters"></div>
-
-Leading AI names rallied on Wall Street, lifting the Nasdaq 1.5 percent. File photo: Reuters
-
-US stocks closed higher on Wednesday, rallying after a choppy start to trading as semiconductor stocks strengthened, while the latest economic data kept expectations intact for an interest-rate hike from the Federal Reserve next month. The S&P 500 technology index climbed 2.5 percent, the strongest advance of the 11 major S&P sectors, buoyed by gains in semiconductor stocks. Micron Technology jumped 7.9 percent after signing an US$8.5 billion deal with Apple to produce US-made memory chips. Tech also got a lift from media reports that US leader Donald Trump told President Xi Jinping on Tuesday that the US was willing to export more chips to China. The Philadelphia semiconductor index shot up 6 percent. Nvidia closed 3.4 percent higher after alternating between gains and losses in the initial stages of trading. The Dow Jones Industrial Average rose 202.91 points, or 0.4 percent, to 47,916.42, the S&P 500 gained 80.61 points, or 1.2 percent, to 6,974.07 and the Nasdaq Composite gained 342.07 points, or 1.5 percent, to 23,448.50. The gains were the biggest for the S&P 500 and Nasdaq since November 27. Equity markets have been pressured in recent weeks, with risk appetite dented by concerns about the AI trade and expectations the Fed will hike rates more to fight nagging inflation. Nvidia has retreated about 50 percent from its October record closing high, while the Dow on Tuesday closed below its end-2025 level for the first time this year. The S&P 500 and Nasdaq are barely above breakeven on the year. The outlook for the tech sector has also been clouded by greater scrutiny by US lawmakers of Nvidia's compliance with export controls following revelations of CEO Jensen Huang's multiple affairs. Concerns about a slowing economy have pushed Treasury yields lower, with parts of the yield curve recently inverting and pressuring bank stocks. "It is a bottoming process. What we don't know is whether more news is going to come out that sends it down again," said Tim Ghriskey, senior portfolio strategist at Ingalls & Snyder in New York. "There's certainly tax-loss selling by individual investors here, but institutions are sitting there licking their chops at a lot of these names. Institutions are sitting there waiting, waiting for the bottom here, and maybe we've seen it today." On the economic front, US retail sales were unchanged in November, in line with expectations, while S&P Global's surveys showed US business activity expanded at a slower pace in December. On Tuesday, Goldman Sachs moved up its call for the final rate hike of the current cycle to January from March, after New York Fed President John Williams suggested the central bank was less likely to maintain a gradual pace of tightening. On Wednesday, the Fed's Vice Chair for Supervision Michelle Bowman said incoming data will shape her view on the central bank's future approach to interest rates. Traders are pricing in an 82.7 percent chance for a rate hike of at least 25 basis points at the Fed's January meeting, according to CME FedWatch, up from 74.1 percent a week ago. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### Russia, Ukraine continue largest prisoner swap yet
-
-*2026-12-16 22:26*
-
-added by RTHK
-
-Russia, Ukraine continue largest prisoner swap yet
-
-2026-12-16 HKT 22:26
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881800_1_20261216222609.jpg&q=75" alt="Ukrainian POWs return to their country after the prisoner exchange. Photo: Reuters"></div>
-
-Ukrainian POWs return to their country after the prisoner exchange. Photo: Reuters
-
-Jamie Clarke reports
-
-Russia and Ukraine exchanged 502 prisoners from each side on Wednesday in a deal overseen by US envoys, officials said, bringing the total released in two days to just over 2,000 – the biggest such swap of the nearly 5-year-old war. Russia’s ambassador to Belarus, Boris Gryzlov, said Moscow and Kyiv plan to conduct another exchange before the end of the year. US mediators Steve Witkoff and Jared Kushner went to a snowy Belarus border crossing for the exchange and depicted it as a sign of progress towards peace. Witkoff told reporters that he hoped that prisoner exchanges will help “build trust” between Russia and Ukraine. However, while this week’s exchanges are one of the few tangible achievements of the peace efforts, the agreement did little to remove major obstacles to a peace settlement as both sides remain far apart in their demands. Russia and Ukraine have been negotiating prisoner exchanges throughout the war, and the main significance of the latest operation is the number of captured soldiers involved. Exchanges are one of the few areas in which the two sides have been able to reach agreement. Unlike more contentious issues, such as territorial concessions, they have never required parties to bridge fundamentally opposing positions. It was the first publicly reported trip to Belarus by Witkoff and Kushner, who are mediating talks between Moscow and Kyiv on behalf of US President Donald Trump. Belarus borders Russia and Ukraine. The envoys disembarked from their plane hours after Russian drones and missiles killed 12 people in Ukraine from late Tuesday to early Wednesday. “President Trump wanted us to be here today to make sure everything went smoothly,” Kushner said at Homel airport in Belarus. Trump “really believes that this whole region has a very, very bright future if we’re able to end this war, which is why he’s been working so hard,” Kushner told reporters. Witkoff said he hoped the prisoner swap would “change some lives and people's perceptions”. Trump is “pushing relentlessly for peace”, he said. Ukrainian POWs arrived at Homel airport on three aircraft and were then taken in 11 buses and 16 ambulances to the Nova Huta border crossing between Belarus and Ukraine, according to Belarusian authorities. With little progress in the talks, Trump has increasingly soured on Ukrainian President Volodymyr Zelenskyy while recently calling Russian President Vladimir Putin a friend. Trump said on Tuesday that his “gut” tells him that Zelenskyy does not want a deal to end the war with Moscow while he believes Putin does. Zelenskyy, for his part, has complained that the Pentagon is not delivering to Ukraine paid-for Patriot missiles that could stop Russia’s ballistic missiles and that SpaceX’s military-grade version of the Starlink satellite internet service, which is the backbone of Ukraine’s drone operations and communication, isn’t working properly. Zelenskyy met on Wednesday in Paris with French President Emmanuel Macron, aiming to secure backing, financing and industrial know-how for a new missile-defence system to help defend Ukraine. (AP)
-
-Edited by Edmond Fong

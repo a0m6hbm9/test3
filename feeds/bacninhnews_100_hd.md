@@ -526,7 +526,7 @@ Vinachem领导人还强调，此次合作也是具体落实越共中央政治局
 
 Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员单位——南方橡胶工业股份公司（Casumina）超过10年的贸易合作基础之上。目前，Tireco Inc.是Casumina在美国市场最大的合作伙伴之一。仅2026年，Casumina就向Tireco出口了100多万条子午线轮胎，销售额超过1.2万亿越南盾。越南品牌高端乘用车轮胎Advenza也已进入美国市场。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/sk.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct.jpg&q=75"></div>
 
@@ -542,7 +542,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 (北宁报网）在国际贸易持续波动的背景下，实现出口市场多样化、有效利用自由贸易协定（FTA）并拓展合作伙伴网络正成为胡志明市乃至全国企业面临的迫切要求。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/kt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
 
 各家企业正在胡志明市贸易投资促进中心展厅展示其产品。
 
@@ -1644,7 +1644,7 @@ SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
 
 （北宁报网）2026年12月，SLP正式启动了位于北宁市安丰II-C工业园区的双层现成厂房（RBF）的SLP园区安丰2C建设项目。该项目标志着SLP在越南北部扩张战略的下一步，同时也为越南最具活力的工业中心之一增添了现代化、灵活且可立即投入运营的生产空间。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt-copy-1.jpg&q=75"></div>
 
 位于北宁市的SLP园区安丰2C双层厂房项目举行了奠基仪式。
 
@@ -1762,7 +1762,7 @@ SLP是东南亚工业和物流基础设施开发商，为现代生产业和供�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fxh1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fkt3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/03/kt3.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁：农业生产总值约达67万亿越盾
 
@@ -1774,7 +1774,7 @@ SLP是东南亚工业和物流基础设施开发商，为现代生产业和供�
 
 (北宁报网）越南农业与环境部表示，2026年11月，越南农林水产品出口额预计达71.3亿美元，环比增长4.5%。前11个月，出口总额预计达701亿美元，同比增长9.5%，首次超过2025年全年700.9亿美元的历史纪录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fkt3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/03/kt3.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南农业与环境部表示，2026年11月，越南农林水产品出口额预计达71.3亿美元，环比增长4.5%。前11个月，出口总额预计达701亿美元，同比增长9.5%，首次超过2025年全年700.9亿美元的历史纪录。
 
@@ -1946,7 +1946,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fsk.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/kt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fdl.jpg&q=75"></div>
 
@@ -1978,7 +1978,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 在推进专业技术建设和抗菌药物耐药性控制的同时，越南医疗卫生行业还通过完善电子病历、电子健康手册，以及实现各级医疗机构间检验和医学影像诊断结果的互联互通与互认，大力推进实质性数字化转型，从而减少重复检查、有效节约医疗成本。此外，医疗就诊管理局还将加强检查监督，并与社会保险机构密切配合，疏通医保结算环节的难点堵点，确保医保基金高效、可持续运行，为各级医疗机构的发展创造有利条件。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/kt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fdl.jpg&q=75"></div>
 
@@ -2168,7 +2168,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/doan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt-copy-1.jpg&q=75"></div>
 
 標籤：越南旅游业力争在2027年实现新突破
 

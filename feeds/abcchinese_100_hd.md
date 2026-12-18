@@ -84,7 +84,7 @@ Government and Politics
 
 据报特朗普释放信号，愿向中国出口更多芯片。美中两国元首在迈阿密举行私人晚宴，为一年来的高层会晤画上句号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd3d7a404c3c8d58d5b2551ff3e716847&q=75" alt="Two men in suits stand next to each other looking neutrally at the camera"></div><p align="center"><em>Two men in suits stand next to each other looking neutrally at the camera</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd3d7a404c3c8d58d5b2551ff3e716847&q=75" alt="两名穿西装男子面对镜头"></div><p align="center"><em>两名穿西装男子面对镜头</em></p>
 
 特朗普与习近平在迈阿密的特朗普国家多拉尔高尔夫俱乐部共进晚餐。 ( Reuters: Jonathan Ernst )
 

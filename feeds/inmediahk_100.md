@@ -1,3 +1,83 @@
+### 排練前成員突離世 《秒跳熟女》四缺一合力完成約定
+
+*2026-12-18 03:24｜獨媒報導*
+
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/202612183.png"></div>
+
+（左起）麥詠楠 Buber、岑樂怡（阿妹）及岑君宜 Fannie
+
+在香港，女性一步入30歲便開始焦慮，年齡不能說，即使要提也要說「29+1」，怕成「賣剩蔗」，不少人都急於找對象結婚。再老一點，便開始被貼上中女、剩女等負面標籤。岑樂怡（阿妹）直言，社會對「中女」的刻板印象強烈且負面，只要過了35歲仍未結婚生子，便容易被貼上標籤：「Kam Kam哋、一定怪㗎喇你，有啲問題，肯定性格孤僻定咩呢，遲早老姑婆。」提起中女，不少人更只會聯想起暖水壺和護手霜。正值34、35歲，且未婚未育的阿妹、麥詠楠（Buber）和岑君宜（Fannie）卻不畏人言，在《秒跳熟女》中公開自己年齡的秘密，大談作為「熟女」要面對的人生處境。
+
+《秒跳熟女》演出形式多樣，除戲劇外，還有舞蹈、觀眾互動及獨白等，內容涵蓋多個少女長大成人後要面對的人生課題，如生育、家庭、愛情、友情、夢想、生死及容貌焦慮等。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194536_ab7b8da3cc_b.jpg&q=75" alt="DSCF8069"></div><p align="center"><em>DSCF8069</em></p>
+
+ICU病房外延續與故友約定 合力籌備演出
+
+最初，《秒跳熟女》有四個人。發起人是同樣35歲的唐藝婷（小Mag），當時她找來三人合作，把女子踏入30歲中段要面對的人生課題搬上舞台， 至數月前得知項目獲藝穗節接納時 ，四人本來都很興奮期待，怎料臨近排練，小Mag卻突然離世。阿妹憶述，當時三人坐在深切治療部（ICU）病房外哭過不停，問彼此要繼續做下去嗎？三人很快便有共識要繼續。Fannie說：「如果嗰刻中斷嘅話，我哋四個都唔開心。既然係咁，我哋繼續做，我覺得我哋四個都係開心嘅，即使佢唔係用一個咁嘅形式同我哋一齊。」
+
+三位女生本來只分別與小Mag熟悉，甚至從未試過四人同場聚會，如今三個不算熟絡的女生要合作，夾手夾腳包辦《秒跳熟女》的編劇、導演與演員工作。為了迅速深入了解彼此，她們花了很多時間相處，一起吃飯、喝咖啡、拍貼紙相、逛冒險樂園、超級市場和嬰兒服裝店，又反覆討論大家對生命不同課題的看法。了解大家的長處後互相補位，如阿妹多處理文字與文書工作、Buber負責建構畫面與尋找參考資料、Fannie則在舞台發揮上多給意見，並兼顧音樂、女性話題等內容創作。
+
+取材自身經歷 把生活感悟與熟女煩惱搬上舞台
+
+劇本以三人的生活經歷為藍本創作。其中一幕提及三姊妹為慶祝生日回家相聚，靈感來自阿妹現實中的幾位好友。她們總是一年見一次，一起慶祝生日。久而久之，她發現能與珍惜的人一起吃生日蛋糕和許願，是很重要的事。隨年歲漸長，更發現生日願望不再只為自己，轉而關心身邊人及世界，因為明白到再沒有甚麼比所愛的人可以健康的陪在身邊更重要。
+
+除了生活上的感悟，劇中亦分享不少中女的煩惱，如長期體力不足、「踎低起身又眼前一黑」的身體警號、去美容院又被硬銷等，還表白了內心對過了生育年齡後卵子質素下降，或錯過生兒育女機會的擔憂。演出中的個人獨白環節，三人更剖白自己對愛情、友情及夢想的看法。
+
+阿妹長大後，發現沒有甚麼比所愛的人可以健康的陪在身邊更重要。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194636_a4bd14495c_b.jpg&q=75" alt="DSCF7945"></div><p align="center"><em>DSCF7945</em></p>
+
+長大沒有清單 拒被「中女」定義
+
+劇名《秒跳熟女》意思是由少女一秒跳轉成為熟女的瞬間。但至於是哪一秒才變得成熟，三人認為沒有一條明確界線，而是可能由很多個驚覺「啊，我大個咗」的瞬間累積而成。Fannie是她們當中最擁抱女性身份的人。她把女性描述得像藝術品一樣，又指女人是世界上最美麗的生物，富有層次和質感，不同年齡的女性均有其獨特之美。在她的描述中，30多歲的女性未完全褪去少女特質，同時添上少許大人的成熟，格外珍貴美麗。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194606_babd6db075_b.jpg&q=75" alt="DSCF7956"></div><p align="center"><em>DSCF7956</em></p>
+
+Fannie指出社會對男女存在雙重標準：「男人老係冇嘢，女人老少少、多條紋都畀人放大。」她坦言雖會受社會氛圍影響，但最重要是聽從自己內心：「我仍然都可以在意我自己條紋，但我在意我條紋係因為我自己本人在意啫，我自己想靚，但唔係因為你覺得我需要搞條紋。」
+
+Fannie認為最重要是聽從自己內心：「我在意我條紋係因為我自己本人在意啫，我自己想靚，但唔係因為你覺得我需要搞條紋。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713606440_cd9b279410_b.jpg&q=75" alt="DSCF7797"></div><p align="center"><em>DSCF7797</em></p>
+
+身處其中，三人都不願以中女定義自己，Buber表示自己甚至講不出「我是女人」，更認同自己是一個「大人、成年人」。長大對她來說並不是完成項目清單，而是不知不覺由一個狀態變成另一個狀態。Buber自言童年是「唔係好叻、蠢蠢哋、匿埋喺後邊自己同自己玩」的小孩，在長洲長大，每次出市區去陌生地方總會蕩失路，更曾因此錯過試鏡而「喊足兩個鐘」。
+
+後來她開始不再蕩失路，就算獨遊外地走錯路也不會再哭，甚至懂得享受行錯路的風景時，她就知道自己不再是「細路女」，正慢慢變成大人。現在，她是兒童戲劇導師，工作需要接觸很多不同性格的小朋友，令她想起小時候不被看見、無助的自己。課後，她會花很多時間與家長溝通，希望每個小朋友都能夠被看見、被欣賞。Buber享受現時的工作，希望能成為自己「細個需要嘅嗰個大人」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713395034_ce84b74c14_b.jpg&q=75" alt="DSCF8023"></div><p align="center"><em>DSCF8023</em></p>
+
+Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小朋友都被看見，成為自己「細個需要嘅嗰個大人」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194691_c0bd2fe5d4_b.jpg&q=75" alt="DSCF7839"></div><p align="center"><em>DSCF7839</em></p>
+
+寄語同路人 勇敢為自己作選擇
+
+演出最希望帶出的，是現代女性在社會中應如何自處。去到34、35這個分水嶺，究竟應該盡早順應社會組織家庭，還是繼續追尋夢想？她們坦言沒有答案。這部作品沒有為對錯下定論，只如實攤開自己，讓觀眾看見她們的現況、思考及選擇後，自行解讀。
+
+面對現實對女性的標籤及壓迫，她們表示不是想怎樣反抗，但亦未做到完全無視，唯有承認壓力的存在，再思考自己應如何走下一步。阿妹強調：「唔係對唔對抗嗰樣嘢，而係自處、如何自處得快樂就非常足夠。」她們希望透過這個作品可以陪伴那些正感到迷失的人，並向年紀相若的女性傳遞「You are not alone」的訊息，與觀眾展開一場女生之間的真誠對話。她們認為，雖然仍要獨自面對那些人生處境，但希望透過分享自己的經歷，讓大家當發現身邊其他人都有類似經歷時，便不會感到那麼孤單。Fannie亦寄語同路人：「最緊要係你自己想你自己係點，你係有得揀嘅，我可以唔需要理個世俗社會點樣睇我，而我係可以為咗自己喜歡去選擇我去做乜嘢，咁就已經係最好。」
+
+她們希望透過這個作品可以陪伴那些正感到迷失的人，並向年紀相若的女性傳遞「You are not alone」的訊息。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194551_3a3d82ea00_b.jpg&q=75" alt="DSCF8057"></div><p align="center"><em>DSCF8057</em></p>
+
+小Mag曾在劇目宣傳文案裡寫下「離卦」、「九運」，還按四人的生肖留下「赤馬紅羊金猴，中女必紅」的祝福。對於未來會否真的大紅大紫，三人並無很大執着，只盼隨着當下的節奏，繼續走自己的路。Buber指出，相比過去女性常處於被動位置，隨着社會開放、資訊流通，現代女性除了結婚生子外，還能看到更多可能，不再被困於社會對自己的期望之中，她鼓勵大家勇敢為自己作選擇：「除咗所謂最傳統結婚生仔嗰條路，我可唔可以揀我去working holiday、我去旅居、我去環遊世界，定係我要再讀多個 master，我去唔知邊度做啲咩？」她相信，只要「敢揀、敢做」，未來便充滿可能。
+
+《秒跳熟女》 演員：岑樂怡、麥詠楠、岑君宜 場次：1月8日 8:30pm ；1月9、10日 3:30pm/8:30pm 地點：香港藝穗會賽馬會劇場 票價：$280 購票： https://www.art-mate.net/doc/102524
+
+場地支援：香港演藝人協會 記者：Iris Wong
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713860697_528c7fc292_c.jpg&q=75" alt="20261202_175154_PLhxoJFq12_p"></div><p align="center"><em>20261202_175154_PLhxoJFq12_p</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712212552_3facb087d4_b.jpg&q=75" alt="DSCF7813"></div><p align="center"><em>DSCF7813</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713395089_68066eac37_b.jpg&q=75" alt="DSCF7843"></div><p align="center"><em>DSCF7843</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713322498_7800b03bd3_b.jpg&q=75" alt="DSCF8051"></div><p align="center"><em>DSCF8051</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713394954_c3184d9ab7_b.jpg&q=75" alt="DSCF8066"></div><p align="center"><em>DSCF8066</em></p>
+
+
+---
 ### 霍啟剛接替父親霍震霆 出任港協暨奧委會會長
 
 *2026-12-18 01:17｜獨媒報導*
@@ -14,7 +94,7 @@
 
 另外，霍震霆亦曾出任中國香港足球總會會長達26年，在2023年卸任，現為足總名譽會長。在霍震霆卸任後，原任主席貝鈞奇接任足總會長一職，原任副主席兼霍震霆的二子霍啟山則出任主席。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55713994558_5bb11d9e53_b.jpg?w=800&ssl=1&quality=75" alt="005"></div><p align="center"><em>005</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713994558_5bb11d9e53_b.jpg&q=75" alt="005"></div><p align="center"><em>005</em></p>
 
 王敏超、邱達根等任副會長 黃寶基成義務秘書長
 
@@ -22,7 +102,7 @@
 
 在卸任會長後，霍震霆改任港協暨奧委會永遠名譽會長。港協暨奧委會形容，霍震霆自1998年起擔任港協暨奧委會會長，多年來積極推動香港體育發展及維護中國香港在國際體壇的參賽地位。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55713870956_099383f80e_b.jpg?w=800&ssl=1&quality=75" alt="001"></div><p align="center"><em>001</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713870956_099383f80e_b.jpg&q=75" alt="001"></div><p align="center"><em>001</em></p>
 
 霍啟剛：加強體育界與其他界別跨界合作
 
@@ -30,7 +110,7 @@
 
 在新聞稿中，港協暨奧委會稱根據《組織章程細則》，委員選舉以投票方式進行，所有正式個人會員和正式屬會會員均擁有表決權。港協暨奧委會董事會亦為選舉委員成立選舉委員會，負責監督提名及選舉過程。港協暨奧委會感謝選舉委員會提供專業意見，並感謝所有會員及候選人的積極支持和合作，令是次選舉得以在公平、公正及公開的情況下順利進行。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55714283260_d14ea4d783_b.jpg?w=800&ssl=1&quality=75" alt="006"></div><p align="center"><em>006</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55714283260_d14ea4d783_b.jpg&q=75" alt="006"></div><p align="center"><em>006</em></p>
 
 
 ---
@@ -44,7 +124,7 @@
 
 本身是九巴母公司載通昨日稱，系統全程收費料約6元，亦將於九巴設轉乘優惠。全程行車時間將為10分鐘，每日服務時間為早上6時至凌晨1時。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55713052941_56981692da_b.jpg?w=800&ssl=1&quality=75" alt="6tarsukDktedlV9a9I3mPDtEvue4kWpbwBMVr8ATFa8"></div><p align="center"><em>6tarsukDktedlV9a9I3mPDtEvue4kWpbwBMVr8ATFa8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713052941_56981692da_b.jpg&q=75" alt="6tarsukDktedlV9a9I3mPDtEvue4kWpbwBMVr8ATFa8"></div><p align="center"><em>6tarsukDktedlV9a9I3mPDtEvue4kWpbwBMVr8ATFa8</em></p>
 
 啟德系統採用中國中車提供的膠輪式智能軌道快運系統，毋須鋪設路軌及架設架空電纜。綠色智軌將負責系統的融資、設計、建造、營運及維修。當局同時批出沿線三幅用地的物業發展權，作為項目的財務資助。
 
@@ -110,7 +190,7 @@
 
 獵人書店就稱，雖然將迎來最後營業日，但指不需太傷感：「我哋唔會就咁遠去的⋯⋯會有復刊消息嘅，等到時ready了再同大家講！」
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55712085237_25c159c697_h.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712085237_25c159c697_h.jpg&q=75"></div>
 
 本地的獨立書店今年可謂風雨飄搖。 四間書店先後被指涉出售具煽動意圖刊物等罪 ，負責人及店員被捕，包括一拳書館、獵人書店、留下書舍及田園書屋。其中，留下書舍已經結業，田園書局亦已宣布會在租約期滿後結業。
 
@@ -126,9 +206,9 @@
 
 （獨媒報導）有網民昨日在社交網站圖文並茂，稱「食中午飯，見到個人好面善，但又講唔出口咩名」，圖中人疑為民政及青年事務局局長麥美娟。不過，麥美娟昨晚上澄清，指該兩張圖片均由AI虛構而成，並稱「其實我是不喝凍奶茶的」。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55713136409_d4250594de_b.jpg?w=800&ssl=1&quality=75" alt="螢幕截圖 2026-12-17 上午10.55.28"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.55.28</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713136409_d4250594de_b.jpg&q=75" alt="螢幕截圖 2026-12-17 上午10.55.28"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.55.28</em></p>
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55712939336_da1e30ca9d_b.jpg?w=800&ssl=1&quality=70" alt="螢幕截圖 2026-12-17 上午10.56.47"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.56.47</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712939336_da1e30ca9d_b.jpg&q=75" alt="螢幕截圖 2026-12-17 上午10.56.47"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.56.47</em></p>
 
 麥美娟昨晚以「有圖有真相？」為題發文，稱今日接獲不少朋友訊息「約食飯」，更喚其不要再一個人吃午飯，兼且有圖為證。
 
@@ -148,7 +228,7 @@
 
 陳文宜
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55711474693_ef564bb29c_b.jpg?w=800&ssl=1&quality=75" alt="無標題"></div><p align="center"><em>無標題</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711474693_ef564bb29c_b.jpg&q=75" alt="無標題"></div><p align="center"><em>無標題</em></p>
 
 調查於今年7月至11月進行，包括收回125份有效問卷（57%為受惠方、43%為資助方）、四場聚焦小組及四次深入訪談，共接觸逾170名來自慈善機構、社企、企業、基金會、家族辦公室及影響力投資平台的持份者。
 
@@ -158,7 +238,7 @@
 
 譚穎茜
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55711474688_69d209a2d0_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711474688_69d209a2d0_b.jpg&q=75"></div>
 
 至於如何說服商界投資社福項目亦可帶來回報？譚穎茜坦言，並非所有社福項目均適合採取有關建議，但銀髮經濟、SEN評估、「平安三寶」（「平安紙」、持久授權書及預設醫療指示）及退休資金配置等均具發展潛力，可透過相關項目創造收益，再將利潤用以支援弱勢社群。她認為社福界亦須轉變思維，以更多元化的方式創造收入，並透過市場力量促進資源配對。
 
@@ -459,55 +539,3 @@ Skye
 執法流程方面，團體望「先安置、後清拆」，包括在行動前廣泛發放資訊，執法時設立即時轉介機制及居民熱線。此外設立專責社工隊，或將現時「分間單位區域服務隊」擴展至涵蓋天台屋、工廈、寮屋及無家者範圍，協助他們獲得適切安置。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707273371_7ae1e5be0b_b.jpg&q=75" alt="４"></div><p align="center"><em>４</em></p>
-
-
----
-### 【港超聯】流浪斥資七位數翻新會所 莫文韜：想更加專業
-
-*2026-12-13 12:48｜獨媒報導*
-
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/lead-1200x628-bright.jpg"></div>
-
-（獨媒報導）港超聯球隊標準流浪的會所完成翻新，周日下午舉行記者會，標準流浪主席莫文韜表示，用了七位數字翻新會所，強調職業足球員的體能十分重要，自接手便「想呢個球會更加專業」，作為管理層應提供專業的環境。
-
-標準流浪周日下午舉行記者會，宣布位於九龍灣的會所完成翻新，並委任女子組合 Honey Punch 成為球會大使。莫文韜向記者講述會所的設施，指一眾教練精心挑選健身機器為球員提供專業訓練，並購入軟件分析比賽，另有復康設施，形容今次是對香港足球的長遠投資。
-
-另外，莫文韜希望，會所未來加入更多復康設施，及從飲品入手，讓球員恢復得更快及改善身體質素。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706018695_35a071a3ac_b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705795684_d671a7d113_b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704615877_3849aa6082_b.jpg&q=75"></div>
-
-預告將增兵 嘆欠運要搵風水師
-
-談到流浪今季成績未如理想，季中會否增兵，莫文韜則指「嘗試緊」，現正物色包括外援在內的球員：「（原大埔球員）保連奴又被人撬走咗（轉會和富九龍城），咩都有諗嘅，球圈又唔係好大啫。有機會我哋都會諗，下次又要開吓盲盒啦，如果唔得嘅話。」
-
-莫文韜認為球隊今季有進步空間，亦出現欠運的情況：「一開始賽程，都唔知點解賽程排成咁，全部對晒頭嗰啲，好易被佢打到無信心。」他續提到在之後的四場比賽與同級的球隊交手，卻被對手在補時扳平：「真係唔係好得，除咗搵外援之外，我哋會拜神，同埋搵風水師睇一睇。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706021035_8419734121_b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704618062_a06a35a37c_b.jpg&q=75"></div>
-
-伍樂城：女團做音樂與踢波均需台下十年功
-
-著名作曲人兼監製伍樂城亦有出席記者會，Honey Punch 為其旗下公司 Baron Music 的六人女子組合。他發言時稱今日很有意義，指與標準流浪透過本地音樂界及本地足球，作跨界別合作。他認為女團做音樂與踢波都需要台下十年功、極致的團體精神，及透過熱情感染觀眾。
-
-伍樂城又期望透過今次合作，Honey Punch 能夠成為橋樑，將充滿動感的流行音樂元素，帶入球場，令球場更熱血沸騰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704619062_b4f59aaf34_b.jpg&q=75"></div>
-
-獲委任為青苗發展專員 李輝立：原本是出任賽事監督
-
-流浪名譽顧問李輝立早前獲足總委任為青苗發展專員，《獨媒》向其了解新崗位詳情。李輝立透露，有流浪青年隊球員在外地踢波受傷，並被家長投訴，早前獲足總草根足球經理姚基斯邀請，處理該U10、U12青年隊的事宜。
-
-李輝立稱原本是出任賽事監督一職，惟姚基斯認為其出任流浪總監數十年，在退休後卻改任賽事監督是十分低微：「佢突然間整個『專員』俾我，我被人笑我級數好高，內部可能有啲人覺得唔係咁好。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705801569_2c8745b1b8_b.jpg&q=75"></div>
-
-足總董事局未通過該委任 冀一併協助三梯隊
-
-另外，李輝立表示，早前已觀看兩支青年隊四課賽事，情況已經有改善。李輝立稱，個人認為「足球嘅嘢幫到就盡量幫」，並透露昨日出席足總主席霍啟山婚禮的時候，曾向足總董事胡偉民提出，希望一併協助U14、U16及U18，對方稱支持，惟足總董事局尚未通過該委任，其或要向其他董事成員商討。
-
-談到流浪今季成績未如理想，李輝立表示「已經無點理」，但認為難以接受：「12場輸8場、和3場，贏東方係好彩，搞咁多動作，不如搞好隊波先，啱唔啱？不過新老闆有新思維，做一年睇吓點先囉。」

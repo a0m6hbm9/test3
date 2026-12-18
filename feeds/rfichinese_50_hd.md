@@ -1,3 +1,29 @@
+### 摩擦升温：中国对三家在华欧企展开补贴初步调查 料包法国企业
+
+*2026-12-18 06:26｜香港特约记者 麦燕庭*
+
+中国与欧盟因产业补贴问题出现经贸摩擦有升温迹象。中国商务部新闻发言人黄玲确认，对三家在华欧盟企业正式展开外国补贴影响初步调查，并已发放调查问题单，下一步将根据情况，决定是否发布公告正式启动调查。评论关注，中方此举是否一种对等反制与谈判筹码的延伸。
+
+发表时间： 18/12/2026 - 07:26
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ac57c966-faab-11f1-8dde-216aed18483f/w:1024/p:16x9/18-12-%E4%B8%AD%E5%9B%BD%E5%AF%B9%E4%B8%89%E5%AE%B6%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E5%B1%95%E5%BC%80%E8%A1%A5%E8%B4%B4%E5%88%9D%E6%AD%A5%E8%B0%83%E6%9F%A5-%E8%AF%84%E8%AE%BA%E5%85%B3%E6%B3%A8%E4%B8%AD%E6%96%B9%E4%BB%A5%E6%AD%A4%E4%BD%9C%E4%B8%BA%E5%AF%B9%E7%AD%89%E5%8F%8D%E5%88%B6%E4%B8%8E%E8%B0%88%E5%88%A4%E7%AD%B9%E7%A0%81-%E6%AC%A7%E7%9B%9F%E5%A7%94%E5%91%98%E4%BC%9A%E8%84%B8%E4%B9%A6%E6%88%AA%E5%9B%BE.jpg?w=1200&ssl=1&quality=75" alt="中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。"></div><p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em></p>
+
+中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。 © 麦燕庭提供 (欧盟委员会脸书截图)
+
+欧盟今年先後对中国安检设备制造商「同方威视」(Nuctech)和中国电商巨头「京东」发起外国补贴调查，以确认该等企业是否获得中国政府的不公平支持，进而扭曲欧盟内部市场竞争；其後，中国均引用今年生效的《反外国不当域外管辖条例》，指责相关调查构成「不当域外管辖」，而指责欧盟对京东的调查在今年8月发出。
+
+在周四(17日)的商务部例行记者会上，黄玲回应记者提问时，未有透露接受初步调查的企业名称丶所属国家和细分行业。不过，商务部9月时曾公布，已约见几家在中国的法国企业，了解其接受欧盟及成员国补贴的情况，今次是公布约见进展。
+
+她表示，根据公开信息，欧盟为维持并扩大制造业，对特定工业部门提供大量的出口信贷和优惠贷款等支持，从前期了解情况来看，部分欧盟企业收到欧盟和成员国相关补贴，可能在一定程度上传导至在华实体，对中国对外贸易秩序或公平竞争环境，造成实际或潜在负面影响。
+
+黄玲是回应中央电视台记者提问作出上述答覆，在此之前，凤凰卫视记者要求商务部评论欧盟中国商会年报，当中指在欧华企反映欧盟滥用贸易保护工具而导致营商环境不稳定性增加的收紧；黄玲除引述报告中的华商忧虑外，更重申，中国不是欧洲经贸问题的制造者，而是解决问题的同路人。她又说，华企在欧盟直接投资的企业超过3200家，雇用当地员工21.5万人。
+
+公开资料显示，中国与欧盟近年围绕产业补贴问题的经贸摩擦不断加剧，欧盟自2023年实施《外国补贴条例》(Foreign Subsidies Regulation, FSR)後，对多家在欧盟境内经营的中国企业是否获得非欧盟国家补贴进行调查，涉及风电丶安检设备及电子商务等领域。中国商务部去年1月则认定，欧盟相关调查构成贸易投资壁垒；与此同时，北京也强化了对跨国企业供应链调整与合规风险的审查权限，使在华欧企面临更高的调查与遵循成本。
+
+標籤：中国、欧洲联盟、贸易
+
+
+---
 ### 特朗普的否决被美国国会推翻了
 
 *2026-12-17 22:30｜安德烈*
@@ -48,13 +74,13 @@
 
 *2026-12-17 23:45｜阿曼亭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 00:45
 
 法国世界报刊出的文章指出，在中国，被废弃的数据中心或 低负荷运行的数据中心越来越多。 文章表示，有些数据中心被废弃，是因为，它们装载的是低端芯片或中端芯片，已无法跟上人工智能（AI）大模型的发展步伐。数十座由市级政府或省级政府建设的数据中心就是属于这种情况。还有一些数据中心项目是因为资金不足而被迫取消了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=1200&ssl=1&quality=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -136,7 +162,7 @@
 
 发表时间： 17/12/2026 - 22:26
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/81e0d34e-fa60-11f1-a001-c96e65c7c051/w:1024/p:16x9/2026-12-17T162905Z-1043006911-RC2S9PAYV55L-RTRMADP-3-NVIDIA-CEO-LUTNICK.jpg?w=1200&ssl=1&quality=75" alt="US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington"></div><p align="center"><em>US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F81e0d34e-fa60-11f1-a001-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T162905Z-1043006911-RC2S9PAYV55L-RTRMADP-3-NVIDIA-CEO-LUTNICK.jpg&q=75" alt="US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington"></div><p align="center"><em>US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington</em></p>
 
 US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington REUTERS - Kylie Cooper
 
@@ -178,7 +204,7 @@ US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearin
 
 发表时间： 17/12/2026 - 22:37 更改时间： 17/12/2026 - 22:53
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1a6ae6a8-fa62-11f1-bbaf-216aed18483f/w:1024/p:16x9/2026-12-17T173559Z-1841471508-RC2T9PAU606A-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg?w=1200&ssl=1&quality=75" alt="US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC"></div><p align="center"><em>US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1a6ae6a8-fa62-11f1-bbaf-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T173559Z-1841471508-RC2T9PAU606A-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg&q=75" alt="US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC"></div><p align="center"><em>US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC</em></p>
 
 US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC REUTERS - Anna Rose Layden
 
@@ -228,7 +254,7 @@ US House Minority Leader Jeffries (D-NY) holds a press conference after the Hous
 
 发表时间： 17/12/2026 - 22:45 更改时间： 17/12/2026 - 22:45
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/267350e2-fa63-11f1-8e87-dda51d11c6f2/w:1024/p:16x9/20250301144303407-jpg-wap.jpg?w=1200&ssl=1&quality=75" alt="USA"></div><p align="center"><em>USA</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F267350e2-fa63-11f1-8e87-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F20250301144303407-jpg-wap.jpg&q=75" alt="USA"></div><p align="center"><em>USA</em></p>
 
 USA © 网络
 
@@ -249,6 +275,146 @@ USA © 网络
 特朗普近日在白宫陈列历任美国总统肖像的长廊中增设了一个画框，里面没有肖像，只有一句话：“下一任总统会是谁？”此举令人联想到特朗普昔日主持电视真人秀节目《学徒》的经历。在这档节目中，他负责挑选未来的商业伙伴，并以一句标志性的“你被解雇了”宣布参赛者出局。
 
 標籤：美国、特朗普、选举、美洲
+
+
+---
+### 伊朗革命卫队：4艘油轮荷莫兹海峡触雷爆炸
+
+*2026-12-18 05:31｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+伊朗革命卫队：4艘油轮荷莫兹海峡触雷爆炸
+
+（法新社德黑兰17日电） 据伊朗官方媒体报导，伊斯兰革命卫队今天表示，4艘油轮试图通过荷莫兹海峡（Strait of Hormuz）时触雷爆炸。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+自中东战争2月底爆发以来，德黑兰当局一直设法限制这条战略水道的航运，坚持船只只能走伊斯兰共和国核准的航道。
+
+为了回应伊朗封锁，美国对伊朗港口实施海上封锁，并协助油轮通过荷莫兹海峡。承平时期，全球约1/5的石油供应经由这条海峡运送。
+
+革命卫队透过官方的伊朗通讯社（IRNA）发表声明说：「过去几小时，两艘违规油轮在荷莫兹海峡东部、哈萨布港（Khasab）以北触碰水雷，发生爆炸并燃起大火。」
+
+声明还说：「今天试图经由未经许可的航道通过荷莫兹海峡、因而爆炸的油轮，总数已达4艘。」但未提供进一步细节。
+
+
+---
+### 升息抗通膨又担忧消费疲弱　日本央行面临政策两难
+
+*2026-12-18 05:01｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社东京18日电） 日本通膨压力持续升高，日圆疲弱与能源价格飙涨更推升物价，日本中央银行日本银行（BoJ）今天决议升息，将基准利率调高至1.5%。市场预期日银明年可能持续升息，但国内消费疲弱及金融市场波动，也为后续货币政策增添变数。
+
+发表时间： 18/12/2026 - 06:01
+
+日银这次将利率调高1码（0.25个百分点）至1.5%，为今年第三度升息，使得借贷成本升至1995年以来最高水准。
+
+日本政府今天公布数据显示，由于能源成本攀升，11月通货膨胀大幅加速。
+
+根据日本总务省资料，去除波动较大的生鲜食品价格后，11月核心通膨率从10月的2.2%攀升至2.6%。
+
+今天公布的数据显示，电费、瓦斯费，以及卫生纸等家庭日用品价格飙涨，是推升通膨的主要因素。然而，推升物价的关键因素仍是日圆疲弱，以及中东冲突导致能源成本飙高。
+
+此外，日本政府为因应物价飙涨而推出的水电瓦斯费补贴，也已逐步缩减。
+
+日银今天升息后，日圆几乎没有明显波动，目前徘徊在1美元兑161日圆附近。这个价位距离今夏日本与美国官员罕见联手干预汇市以支撑日圆时的水准不远。
+
+分析师预期，日银2027年将持续升息以抑制通膨，但也有部分人士指出，国内消费疲弱可能使得政策操作更加复杂。
+
+野村综合研究所（Nomura Research Institute）执行经济学家、前央行官员木内登英（Takahide Kiuchi）在升息决策公布前表示，日银「强烈倾向于在2027年进一步调高政策利率」。
+
+木内登英指出，尽管货币紧缩的步调仍不明朗，但日银明年3月政策会议可能提供下一次升息的机会。
+
+不过，他也表示，金融市场波动可能阻碍升息，例如人工智慧（AI）投资放缓，或AI相关股票大幅下跌，都可能使升息计画受阻，甚至促使央行降息。
+
+数十年来，日本历届政府一直努力让经济摆脱通货紧缩循环。通缩意味物价持续下跌，可能不利经济成长。
+
+日银在2013年启动大规模货币宽松措施时，设定2%通膨目标。但随着通膨再度升温，日银于2024年3月开始升息。（编译：徐睿承）
+
+
+---
+### 日本央行升息至1.5%　利率创31年来新高
+
+*2026-12-18 04:06｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+日本央行升息至1.5% 利率创31年来新高
+
+（法新社东京18日电） 日本中央银行日本银行（Bank of Japan）今天决议，将基准利率调高0.25个百分点至1.5%，创下31年以来新高。此举符合市场普遍预期，目的是因应持续飙升的通货膨胀。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+日本央行在前一次于10月的政策会议中维持利率不变，当时宣布，通膨率已达到2%的政策目标。
+
+日本央行是在13年多前设定这项目标，当时希望藉此带领日本经济走出通货紧缩的困境。（编译：徐睿承）
+
+
+---
+### 官方数据：日本11月核心通膨加速升至2.6%
+
+*2026-12-18 01:31｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+官方数据：日本11月核心通膨加速升至2.6%
+
+（法新社东京18日电） 日本官方今天公布数据显示，11月核心通膨率从10月的2.2%升至2.6%，部分受能源价格上涨推升；数小时后，日本央行将公布利率决策，外界普遍预期将升息以抑制通膨。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+日本总务省公布的这项数据已排除波动较大的生鲜食品物价涨幅，与市场预期一致。
+
+为了让经济摆脱通缩，日本央行早在13年多前就订下2%的通膨目标；直到今年10月的前次会议，日银才正式宣告通膨已经达标。
+
+总务省今天公布的数据显示，电费、瓦斯费与卫生纸等家庭日用品价格上涨，推升了11月的通膨。
+
+不过，总务省表示，从炸鸡、房屋维修费用到手机资费等一系列商品和服务价格上涨，也带动核心物价大幅攀升。
+
+中东冲突导致能源成本飙升，加上日圆疲软，正持续推升物价。
+
+
+---
+### 美国会通过法案　至少15年禁中国车进口、制造及销售
+
+*2026-12-18 01:31｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社华盛顿17日电） 美国联邦众议院今天最终通过一项禁止进口中国车的法案，在获得跨党派压倒性支持后，法案将送交总统川普签署。
+
+发表时间： 18/12/2026 - 02:31
+
+这项名为「2026年联网车安全法」（Connected Vehicle Security Act of 2026）法案受到中国强烈批评。这项法案规定，至少15年内禁止进口、制造及销售与中国有关车辆，同时也禁止使用与中国有关的技术。
+
+法案支持者主张，由于北京政府提供补贴，美国企业在与中国车制造商竞争时，面临几乎不可能克服的劣势。这项法案也受到部分环保人士批评。
+
+美国国会各委员会目前正在调查辉达（Nvidia）丑闻，以及半导体晶片转运至中国的相关问题。华府普遍希望藉此向北京传达讯息，也成为推动法案的力量之一。
+
+由于美国祭出高额关税，目前中国进口车实际上几乎无法在美国市场销售。密西根州及其他车业重镇的国会议员认为，任何中国进口车进入美国市场的可能性，都对美国车业构成生存威胁。
+
+密西根州民主党籍联邦众议员丁格尔（Debbie Dingell）表示：「今天是美国汽车工人及国内车业未来的历史性一天。我们已经迈出关键一步，确保次世代车辆将在美国本土由美国工人生产。」
+
+她说：「我们拥有全球最优秀的制造商，只要有公平竞争的环境，美国汽车工人就能在全球与任何对手竞争。」
+
+这项法案上周已在众议院通过，但在参议院一度遭遇阻碍，最初受到肯塔基州共和党籍参议员保罗（Rand Paul）阻挡。
+
+保罗后来撤回反对立场。他在社群平台X发文表示：「在他们反对我的修正案、试图迫使我让步之后，法案起草者终于在最后一刻妥协，被迫删除其中涉及大型工会的条文。」
+
+俄亥俄州共和党籍参议员莫雷诺（Bernie Moreno）在记者会上表示，法案已经修改，提高中国相关实体持有美国资产股权的上限，使其符合豁免资格。
+
+根据修改后的法案，到2030年1月1日，汽车制造商所持有的股权不得超过20%，比原版的15%提高5个百分点。
+
+这项调整有助于降低法案对宾士（Mercedes-Benz）的影响。目前中国相关利益方持有宾士近20%的股权。（编译：徐睿承）
 
 
 ---
@@ -382,182 +548,6 @@ USA © 网络
 
 
 ---
-### 官方数据：日本11月核心通膨加速升至2.6%
-
-*2026-12-18 01:31｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-官方数据：日本11月核心通膨加速升至2.6%
-
-（法新社东京18日电） 日本官方今天公布数据显示，11月核心通膨率从10月的2.2%升至2.6%，部分受能源价格上涨推升；数小时后，日本央行将公布利率决策，外界普遍预期将升息以抑制通膨。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-日本总务省公布的这项数据已排除波动较大的生鲜食品物价涨幅，与市场预期一致。
-
-为了让经济摆脱通缩，日本央行早在13年多前就订下2%的通膨目标；直到今年10月的前次会议，日银才正式宣告通膨已经达标。
-
-总务省今天公布的数据显示，电费、瓦斯费与卫生纸等家庭日用品价格上涨，推升了11月的通膨。
-
-不过，总务省表示，从炸鸡、房屋维修费用到手机资费等一系列商品和服务价格上涨，也带动核心物价大幅攀升。
-
-中东冲突导致能源成本飙升，加上日圆疲软，正持续推升物价。
-
-
----
-### 美国会通过法案　至少15年禁中国车进口、制造及销售
-
-*2026-12-18 01:31｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社华盛顿17日电） 美国联邦众议院今天最终通过一项禁止进口中国车的法案，在获得跨党派压倒性支持后，法案将送交总统川普签署。
-
-发表时间： 18/12/2026 - 02:31
-
-这项名为「2026年联网车安全法」（Connected Vehicle Security Act of 2026）法案受到中国强烈批评。这项法案规定，至少15年内禁止进口、制造及销售与中国有关车辆，同时也禁止使用与中国有关的技术。
-
-法案支持者主张，由于北京政府提供补贴，美国企业在与中国车制造商竞争时，面临几乎不可能克服的劣势。这项法案也受到部分环保人士批评。
-
-美国国会各委员会目前正在调查辉达（Nvidia）丑闻，以及半导体晶片转运至中国的相关问题。华府普遍希望藉此向北京传达讯息，也成为推动法案的力量之一。
-
-由于美国祭出高额关税，目前中国进口车实际上几乎无法在美国市场销售。密西根州及其他车业重镇的国会议员认为，任何中国进口车进入美国市场的可能性，都对美国车业构成生存威胁。
-
-密西根州民主党籍联邦众议员丁格尔（Debbie Dingell）表示：「今天是美国汽车工人及国内车业未来的历史性一天。我们已经迈出关键一步，确保次世代车辆将在美国本土由美国工人生产。」
-
-她说：「我们拥有全球最优秀的制造商，只要有公平竞争的环境，美国汽车工人就能在全球与任何对手竞争。」
-
-这项法案上周已在众议院通过，但在参议院一度遭遇阻碍，最初受到肯塔基州共和党籍参议员保罗（Rand Paul）阻挡。
-
-保罗后来撤回反对立场。他在社群平台X发文表示：「在他们反对我的修正案、试图迫使我让步之后，法案起草者终于在最后一刻妥协，被迫删除其中涉及大型工会的条文。」
-
-俄亥俄州共和党籍参议员莫雷诺（Bernie Moreno）在记者会上表示，法案已经修改，提高中国相关实体持有美国资产股权的上限，使其符合豁免资格。
-
-根据修改后的法案，到2030年1月1日，汽车制造商所持有的股权不得超过20%，比原版的15%提高5个百分点。
-
-这项调整有助于降低法案对宾士（Mercedes-Benz）的影响。目前中国相关利益方持有宾士近20%的股权。（编译：徐睿承）
-
-
----
-### 川普称范斯卢比欧搭档参选将会很棒　但未说谁领军
-
-*2026-12-18 01:02｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社迈阿密17日电） 美国总统川普今天表态支持副总统范斯（JD Vance）和国务卿卢比欧（Marco Rubio）搭档角逐2028年总统大选，但未表明两人应由谁领军。
-
-发表时间： 18/12/2026 - 02:02
-
-共和党籍的川普目前正处于他第2个也是最后1个总统任期。他今天在迈阿密一场商业论坛上表示：「如果他们两人搭档参选将会很棒。谁能打败这个组合？」
-
-他还说：「坦白说，我不认为这个组合会落败。不过优秀的人很多，还有其他优秀的人。我的意思是我们人才济济。」
-
-川普被问到是否会支持「卢比欧与范斯搭档参选」，或「范斯与卢比欧搭档参选」，但他并未点出正副手人选。
-
-现年42岁的范斯与55岁的卢比欧都尚未正式宣布投入2028年美国总统大选。卢比欧曾公开表示，如果范斯参选，他就不会出马。
-
-然而外界普遍认为两人都在考虑角逐白宫大位，近期也分别发表演说，阐述后川普时代的政治愿景，颇有准备投入选战的架势。不过共和党在11月期中选举惨败，引发外界揣测选民可能希望由与川普政府没有关联的人选出马。
-
-与此同时，川普展现左右局势的「造王者」姿态。这场选举对共和、民主两党而言，可能成为记忆中选情最难捉摸的一役。
-
-现年80岁的川普最近在白宫柱廊的历任总统肖像陈列中增添一个空画框，当中可见「谁是下一位？」的字样。
-
-此举让人联想到川普过去担任实境节目「谁是接班人」（The Apprentice）主持人的经历。他在节目中从一群怀抱希望的参赛者里挑选未来的事业伙伴。
-
-川普过去曾提出可能寻求第3个总统任期，此举违反宪法规定，但近几周他似乎暗示将依规定于2029年卸任。
-
-
----
-### 英相提重塑国家10年计画　拟以民选参议院取代传统上议院
-
-*2026-12-17 22:32｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社伦敦17日电） 英国首相柏南（Andy Burnham）今天公布「重塑」英国10年计画，包括废除现行未经选举产生的上议院、将经营不善的自来水公司收归国有，以及全面改革住宅政策。
-
-发表时间： 17/12/2026 - 23:32
-
-柏南承诺要为国家「注入新动力」，重现英国2012年主办奥运时的乐观氛围。他表示，这项计画将确保英国从根本上重新整顿。
-
-自今年7月上任以来，柏南领导的工党（Labour Party）政府承诺将以一个代表英国各构成国与各地区的「参议院」来取代历史悠久的国会上议院。
-
-参议院成员将由下一次大选的投票产生，英国下一次大选预计要到2029年才会举行。
-
-英国上议院目前由800名「贵族」成员组成，其中大多数是由卸任首相任命的终身职。
-
-唐宁街（Downing Street）表示，这项改革将带来「更公平、更强健的民主制度」，因为现行上议院「未经选举产生，也无须向选民负责」。
-
-这项改革可能在国会引发旷日持久的争论，也促使白金汉宫罕见出面表态，关切如何保留上议院现有优势，包括议员专业经验与对法案的审查能力。
-
-柏南提出长达200页的「英国希望」（Hope for Britain）计画，声称相关政策已有完整财源支应，但未提出具体细节。
-
-现年56岁的柏南在上任首日便承诺，将于今年底前提出这项10年计画，并表示该计画将有助英国实现40年来最大幅度变革。
-
-英国保守党（Conservative Party）党魁巴登诺克（Kemi Badenoch）批评这项计画，说这「只不过是空想」。
-
-巴登诺克表示，这项计画根本没有正视英国面临的主要问题和其严重程度，例如国家安全与日益膨胀的社会福利支出。她说，柏南提出的计画不仅无法提高国防支出，也无法阻止福利支出拖垮国家。
-
-柏南提出的政策还包括增加社会住宅供给、调降火车票价，以及允许政府接管经营不善的自来水公司。他说，取消一项碳捕捉计画可释出200亿英镑，用于住宅政策，此外政府已编列400亿英镑改善住宅部门。
-
-在英国与欧盟（EU）关系方面，这项计画提出几种不同选项，包括维持现行模式，在可行范围内改善双边关系、加入欧盟单一市场或关税同盟，或寻求重新加入欧盟。政府将在下届大选前公布优先采取的方向。
-
-柏南也宣布打算投入数十亿英镑，建立一套民众使用时无须自付费用的社会照护制度。
-
-此外，唐宁街表示，英国将建立人工智慧（AI）自主能力，并「成为全球主要晶片制造国之一，生产AI运作所仰赖的晶片。
-
-
----
-### 美两院压倒性推翻川普否决　要求公开更多艾普斯坦档案
-
-*2026-12-17 22:32｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社华盛顿17日电） 美国国会议员今天以压倒性票数推翻总统川普对一项法案的否决，要求公开更多艾普斯坦相关档案；共和党议员加入民主党阵营，联手对政治声势受挫的川普提出强烈谴责。
-
-发表时间： 17/12/2026 - 23:32
-
-川普第2个总统任期一直笼罩在已故性犯罪富豪艾普斯坦（Jeffrey Epstein）丑闻阴影下。他在「艾普斯坦档案透明法案第二版」（Epstein Files Transparency Act II）即将于午夜正式生效前几分钟行使否决权，称这项法案「违宪」。
-
-然而，联邦众议院与参议院都投票推翻总统否决权，这是5年来首见，也意味「艾普斯坦法案」如今已自动生效成为法律。
-
-川普先前表示，公开档案可能危及艾普斯坦性犯罪受害者的隐私，也会使司法部不堪负荷。司法部去年为了公开相关档案，耗费大量人力检视数以百万计相关文件。
-
-不过，众院以415票赞成、5票反对推翻否决案，参院随后也以98票赞成、1票反对跟进，双双跨过推翻总统否决所需的2/3门槛。
-
-众院民主党领袖杰福瑞斯（Hakeem Jeffries）向记者表示：「总统还没搞清楚状况，两党多数议员今天已经给了他一大教训。」
-
-民主党籍联邦参议员范霍伦（Chris Van Hollen）说，这项表决向川普传达一个讯息：「你无处可逃，也无处可躲。受害者与美国人民有权知道真相，而我们会让真相公诸于世。」
-
-川普否认与艾普斯坦的不法行为有关。艾普斯坦2019年被依贩运未成年人卖淫罪遭联邦起诉后，于候审期间在纽约监狱身亡。
-
-美国当局并未指控川普参与艾普斯坦的犯罪行为。
-
-根据众院数据，自1789年以来，国会仅推翻过112次总统否决权。
-
-目前正在佛罗里达州过耶诞假期的川普今天两度在自家社群平台「真实社群」（Truth Social）发文，说他会「一次又一次」否决这项法案。但根据美国宪法，川普已无法再这么做。
-
-川普多次将国会对此案的审查斥为浪费时间，抱怨国会议员与司法部还有更重要的事要处理。
-
-民主党将于明年1月全面掌控国会，矢言将加强调查艾普斯坦的人脉网络，以及政府对相关档案的处理方式。
-
-共和党籍联邦众议员马西（Thomas Massie）与民主党籍众议员肯纳（Ro Khanna）共同推动这项艾普斯坦法案。马西表示，这是一场「善与恶之战」。
-
-川普昨天表示，这项法案「不会让资讯更加透明，反而会伤害艾普斯坦案受害者和无辜证人」。
-
-这项立法将进一步强化川普2025年11月在国会压力下签署的一项透明法案，该法案要求公开政府持有的艾普斯坦相关纪录。
-
-尽管已有数百万份文件对外公开，司法部仍以涉及隐私疑虑和法律特权为由，扣留另外数以百万计文件。
-
-他透过电话连线参与迈阿密一场商业论坛时表示：「我没有任何事情需要隐瞒。我要做的是捍卫宪法。」
-
-
----
 ### 美国国会通过法案 禁止中国汽车进入美国市场至少至2042年
 
 *2026-12-17 21:40｜安娜*
@@ -566,7 +556,7 @@ USA © 网络
 
 发表时间： 17/12/2026 - 22:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7cc474a4-fa62-11f1-bc73-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T161205Z-1372979145-RC2RZOAHA4V0-RTRMADP-3-BRAZIL-BYD.jpg&q=75" alt="BYD's electric vehicle factory at the Industrial Complex in Camacari"></div><p align="center"><em>BYD's electric vehicle factory at the Industrial Complex in Camacari</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/7cc474a4-fa62-11f1-bc73-93f4f5b28d02/w:1024/p:16x9/2026-12-03T161205Z-1372979145-RC2RZOAHA4V0-RTRMADP-3-BRAZIL-BYD.jpg?w=1200&ssl=1&quality=75" alt="BYD's electric vehicle factory at the Industrial Complex in Camacari"></div><p align="center"><em>BYD's electric vehicle factory at the Industrial Complex in Camacari</em></p>
 
 BYD's electric vehicle factory at the Industrial Complex in Camacari REUTERS - PAULO LOPES
 
@@ -608,7 +598,7 @@ BYD's electric vehicle factory at the Industrial Complex in Camacari REUTERS - P
 
 发表时间： 17/12/2026 - 22:49 更改时间： 17/12/2026 - 22:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd589318c-fa63-11f1-a68e-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T145332Z-1215842497-RC2Q7PALMHKY-RTRMADP-3-ISRAEL-POLITICS.jpg&q=75" alt="Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem"></div><p align="center"><em>Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d589318c-fa63-11f1-a68e-b345180e84f4/w:1024/p:16x9/2026-12-14T145332Z-1215842497-RC2Q7PALMHKY-RTRMADP-3-ISRAEL-POLITICS.jpg?w=1200&ssl=1&quality=75" alt="Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem"></div><p align="center"><em>Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem</em></p>
 
 Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem REUTERS - Ammar Awad
 
@@ -640,7 +630,7 @@ Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem REUTER
 
 发表时间： 17/12/2026 - 22:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd43e6342-fa22-11f1-b938-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T122852Z-1975656410-RC2MKHAKRUYY-RTRMADP-3-EU-TIKTOK-TECH.jpg&q=75" alt="图为智能手机上的TikTok应用图标。"></div><p align="center"><em>图为智能手机上的TikTok应用图标。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d43e6342-fa22-11f1-b938-216aed18483f/w:1024/p:16x9/2026-12-17T122852Z-1975656410-RC2MKHAKRUYY-RTRMADP-3-EU-TIKTOK-TECH.jpg?w=1200&ssl=1&quality=75" alt="图为智能手机上的TikTok应用图标。"></div><p align="center"><em>图为智能手机上的TikTok应用图标。</em></p>
 
 图为智能手机上的TikTok应用图标。 REUTERS - Dado Ruvic
 
@@ -676,7 +666,7 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 发表时间： 17/12/2026 - 22:32
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5b0c2a7e-fa61-11f1-96ec-216aed18483f/w:1024/p:16x9/2026-12-14T154625Z-687684427-RC2Q7PA1B6VM-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5b0c2a7e-fa61-11f1-96ec-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T154625Z-687684427-RC2Q7PA1B6VM-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。</em></p>
 
 2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。 REUTERS - Marco Bello
 
@@ -988,40 +978,6 @@ G20峰会成员国首脑合影。 © REUTERS - Jonathan Ernst摄影
 
 
 ---
-### 特朗普否决公开爱波斯坦案文件新法案 国会将紧急投票推翻总统的否决
-
-*2026-12-17 10:05｜更新：2026-12-17 11:57｜林兰*
-
-美国总统特朗普周三午夜在最后期限到期前几分钟否决一项法案，该法案迫使国司法部公布更多爱泼斯坦案相关档案。该否决立即引发国会反弹，众议院周四将进行紧急投票，以推翻总统的否决。
-
-发表时间： 17/12/2026 - 11:05 更改时间： 17/12/2026 - 12:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F271cdc94-f9e0-11f1-8e0a-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26350007912903.jpg&q=75" alt="Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026."></div><p align="center"><em>Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026.</em></p>
-
-Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026. AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
-
-美国国会12月初几乎全票通过了该法案，根据宪法规定，总统有10个工作日的时间签署或否决法案，否则将自动生效。自法案通过以来，特朗普一直批评其为“浪费时间”，称国会“有更重要的事要做”。
-
-周三午夜，特朗普到期前几分钟否决该法案，他在否决咨文中重申其批评，表示法案“不会进一步提高公开透明度”，相反，会伤害爱泼斯坦案的受害者和无辜证人，并违反宪法。
-
-特朗普的决定立即招致两党议员的抨击，法案起草人共和党议员托马斯·马西表示，众议院已定于周四上午9点召开会议，议程包括表决推翻总统的否决。
-
-民主党参议院领袖查克·舒默谴责这是“有史以来最可悲的总统否决之一”。
-
-无论在众议院还是参议院，推翻总统否决都需要获得三分之二的多数票，但在国会因年末假期暂停议事以及新一届国会于1月初就职之前，议员们的时间已经不多。
-
-特朗普与爱波斯坦此前长期关系密切，但在案件后，他就坚称自己在爱波斯坦被调查前就已与其断绝往来，并对其性犯罪行为一无所知。
-
-报道指，此次否决可能引发总统与国会间的一场激烈角力，美国国会去年已通过一项法案，要求司法部在公布爱泼斯坦调查档案时保持完全透明，新法案进一步强化该法，赋予案件受害者、法官和国会议员在司法部阻碍文件公布时对其提起诉讼的权利。
-
-围绕爱波斯坦文件公开的争议，自特朗普第二个任期以来一直没有停止。爱波斯坦2019年7月因性剥削未成年人和共谋犯罪被捕并被起诉。8月10日在等待审判期间在牢房内上吊身亡。 尸检结论认定为自杀，但对他被谋杀的质疑不断，认为其死是为避免一些重要人物涉案内幕被曝光。
-
-将于明年1月执掌国会的民主党人已承诺，将加强对爱泼斯坦犯罪网络以及政府处理这些案件方式的调查。
-
-標籤：美国、政治、国际
-
-
----
 ### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月18日第一次播音北京时间6点至7点
 
 *2026-12-17 23:22｜RFI - 法国国际广播电台*
@@ -1214,6 +1170,40 @@ RFI Pierre RENE-WORMS/FMM
 
 
 ---
+### 特朗普否决公开爱波斯坦案文件新法案 国会将紧急投票推翻总统的否决
+
+*2026-12-17 10:05｜更新：2026-12-17 11:57｜林兰*
+
+美国总统特朗普周三午夜在最后期限到期前几分钟否决一项法案，该法案迫使国司法部公布更多爱泼斯坦案相关档案。该否决立即引发国会反弹，众议院周四将进行紧急投票，以推翻总统的否决。
+
+发表时间： 17/12/2026 - 11:05 更改时间： 17/12/2026 - 12:57
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F271cdc94-f9e0-11f1-8e0a-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26350007912903.jpg&q=75" alt="Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026."></div><p align="center"><em>Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026.</em></p>
+
+Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026. AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
+
+美国国会12月初几乎全票通过了该法案，根据宪法规定，总统有10个工作日的时间签署或否决法案，否则将自动生效。自法案通过以来，特朗普一直批评其为“浪费时间”，称国会“有更重要的事要做”。
+
+周三午夜，特朗普到期前几分钟否决该法案，他在否决咨文中重申其批评，表示法案“不会进一步提高公开透明度”，相反，会伤害爱泼斯坦案的受害者和无辜证人，并违反宪法。
+
+特朗普的决定立即招致两党议员的抨击，法案起草人共和党议员托马斯·马西表示，众议院已定于周四上午9点召开会议，议程包括表决推翻总统的否决。
+
+民主党参议院领袖查克·舒默谴责这是“有史以来最可悲的总统否决之一”。
+
+无论在众议院还是参议院，推翻总统否决都需要获得三分之二的多数票，但在国会因年末假期暂停议事以及新一届国会于1月初就职之前，议员们的时间已经不多。
+
+特朗普与爱波斯坦此前长期关系密切，但在案件后，他就坚称自己在爱波斯坦被调查前就已与其断绝往来，并对其性犯罪行为一无所知。
+
+报道指，此次否决可能引发总统与国会间的一场激烈角力，美国国会去年已通过一项法案，要求司法部在公布爱泼斯坦调查档案时保持完全透明，新法案进一步强化该法，赋予案件受害者、法官和国会议员在司法部阻碍文件公布时对其提起诉讼的权利。
+
+围绕爱波斯坦文件公开的争议，自特朗普第二个任期以来一直没有停止。爱波斯坦2019年7月因性剥削未成年人和共谋犯罪被捕并被起诉。8月10日在等待审判期间在牢房内上吊身亡。 尸检结论认定为自杀，但对他被谋杀的质疑不断，认为其死是为避免一些重要人物涉案内幕被曝光。
+
+将于明年1月执掌国会的民主党人已承诺，将加强对爱泼斯坦犯罪网络以及政府处理这些案件方式的调查。
+
+標籤：美国、政治、国际
+
+
+---
 ### 中国商务部称中美将进一步延长贸易休战协议，但未透露具体期限
 
 *2026-12-17 10:01｜更新：2026-12-17 10:02｜左依*
@@ -1332,7 +1322,7 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 17/12/2026 - 10:18
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d622ed4a-bc42-11f1-b862-91cf9f3cd539/w:1024/p:16x9/MALI-SOLDATS-NIONO.jpg?w=1200&ssl=1&quality=75" alt="2013年1月，一支马里军队车队正前往尼奥诺。（示意图）"></div><p align="center"><em>2013年1月，一支马里军队车队正前往尼奥诺。（示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd622ed4a-bc42-11f1-b862-91cf9f3cd539%2Fw%3A1024%2Fp%3A16x9%2FMALI-SOLDATS-NIONO.jpg&q=75" alt="2013年1月，一支马里军队车队正前往尼奥诺。（示意图）"></div><p align="center"><em>2013年1月，一支马里军队车队正前往尼奥诺。（示意图）</em></p>
 
 2013年1月，一支马里军队车队正前往尼奥诺。（示意图） AFP - FRED DUFOUR
 
@@ -1343,32 +1333,6 @@ RFI Pierre RENE-WORMS/FMM
 此次营救行动正值马里多个地区安全局势持续动荡之际。当地武装团体仍对民众安全和经济活动构成威胁，采矿业尤其受到影响。
 
 標籤：非洲、政治
-
-
----
-### G20峰会后，北京盛赞2026年中美关系取得“重大进展”
-
-*2026-12-17 09:12｜左依*
-
-中国外交部长王毅在G20峰会结束后于周三（12月16日）表示，尽管中美两国在贸易和技术领域仍存在分歧，但2026年双边关系取得了“重大进展”。
-
-发表时间： 17/12/2026 - 10:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fff919666-d9cc-11f1-8e47-1beafce15fea%2Fw%3A1024%2Fp%3A16x9%2F000-D6CN9XU.jpg&q=75" alt="2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。"></div><p align="center"><em>2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。</em></p>
-
-2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。 AFP - MAXIM SHEMETOV
-
-据中国外交部周三晚间发布的声明，王毅表示，中国国家主席习近平与美国总统特朗普今年第四次面对面会晤“释放了积极信号”。王毅强调，此次会晤“为动荡不安的世界注入了更多信心和希望”。他指出，过去一年，中美关系“取得了重大进展”。
-
-自特朗普去年重新挑起贸易战以来，中美两国已维持贸易休战状态超过13个月。在G20峰会召开前，特朗普曾宣布将再次延长原定于1月10日到期的贸易休战安排，以便继续开展谈判。不过，中国外交部周三发布的声明并未提及延长休战期限一事。
-
-王毅表示，两国元首同意“继续开展经贸磋商，回应彼此合理关切，扩大互利合作领域清单”，其中包括在半导体芯片领域开展合作。芯片领域是中美竞争的核心领域。美国国会议员约翰·穆勒纳尔（John Moolenaar）周日在致商务部长卢特尼克的一封信中表示，国会正考虑通过立法，限制中国远程使用位于美国境内的人工智能数据中心。
-
-此外，汽车方面，美国众议院定于周四上午就一项法案进行表决，该法案拟禁止中国汽车进入美国市场，禁令将至少持续至2042年。这将是美国数十年来最重大的汽车行业监管措施。不过，该法案仍须获得众议院通过，并由特朗普签署后才能正式成为法律。
-
-王毅还谈及习近平在G20峰会期间与多位欧洲领导人举行的会谈。他强调，中欧之间“合作大于竞争，共识大于分歧”。王毅表示，在习近平看来，“一时的困难和矛盾不会阻碍中欧关系向前发展大势”。
-
-標籤：中美关系、政治
 
 
 ---
@@ -1494,6 +1458,32 @@ Members of Chinese Unification Promotion Party welcome the visit by Shanghai dep
 
 
 ---
+### G20峰会后，北京盛赞2026年中美关系取得“重大进展”
+
+*2026-12-17 09:12｜左依*
+
+中国外交部长王毅在G20峰会结束后于周三（12月16日）表示，尽管中美两国在贸易和技术领域仍存在分歧，但2026年双边关系取得了“重大进展”。
+
+发表时间： 17/12/2026 - 10:12
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fff919666-d9cc-11f1-8e47-1beafce15fea%2Fw%3A1024%2Fp%3A16x9%2F000-D6CN9XU.jpg&q=75" alt="2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。"></div><p align="center"><em>2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。</em></p>
+
+2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。 AFP - MAXIM SHEMETOV
+
+据中国外交部周三晚间发布的声明，王毅表示，中国国家主席习近平与美国总统特朗普今年第四次面对面会晤“释放了积极信号”。王毅强调，此次会晤“为动荡不安的世界注入了更多信心和希望”。他指出，过去一年，中美关系“取得了重大进展”。
+
+自特朗普去年重新挑起贸易战以来，中美两国已维持贸易休战状态超过13个月。在G20峰会召开前，特朗普曾宣布将再次延长原定于1月10日到期的贸易休战安排，以便继续开展谈判。不过，中国外交部周三发布的声明并未提及延长休战期限一事。
+
+王毅表示，两国元首同意“继续开展经贸磋商，回应彼此合理关切，扩大互利合作领域清单”，其中包括在半导体芯片领域开展合作。芯片领域是中美竞争的核心领域。美国国会议员约翰·穆勒纳尔（John Moolenaar）周日在致商务部长卢特尼克的一封信中表示，国会正考虑通过立法，限制中国远程使用位于美国境内的人工智能数据中心。
+
+此外，汽车方面，美国众议院定于周四上午就一项法案进行表决，该法案拟禁止中国汽车进入美国市场，禁令将至少持续至2042年。这将是美国数十年来最重大的汽车行业监管措施。不过，该法案仍须获得众议院通过，并由特朗普签署后才能正式成为法律。
+
+王毅还谈及习近平在G20峰会期间与多位欧洲领导人举行的会谈。他强调，中欧之间“合作大于竞争，共识大于分歧”。王毅表示，在习近平看来，“一时的困难和矛盾不会阻碍中欧关系向前发展大势”。
+
+標籤：中美关系、政治
+
+
+---
 ### 台湾：已与中方就厦门新机场达成协议，确保飞行安全
 
 *2026-12-17 09:01｜左依*
@@ -1502,7 +1492,7 @@ Members of Chinese Unification Promotion Party welcome the visit by Shanghai dep
 
 发表时间： 17/12/2026 - 10:01
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2b041cdc-c3b7-11f1-bcd6-f50f6d982dc3/w:1024/p:16x9/2026-10-08T140522Z-2001343059-RC2TYNABQEWJ-RTRMADP-3-TAIWAN-POLITICS.jpg?w=1200&ssl=1&quality=75" alt="2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。"></div><p align="center"><em>2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2b041cdc-c3b7-11f1-bcd6-f50f6d982dc3%2Fw%3A1024%2Fp%3A16x9%2F2026-10-08T140522Z-2001343059-RC2TYNABQEWJ-RTRMADP-3-TAIWAN-POLITICS.jpg&q=75" alt="2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。"></div><p align="center"><em>2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。</em></p>
 
 2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。 © Ann Wang / Reuters
 
@@ -1524,13 +1514,13 @@ Members of Chinese Unification Promotion Party welcome the visit by Shanghai dep
 
 发表时间： 17/12/2026 - 09:50
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6c83c5c0-f9f6-11f1-87db-93f4f5b28d02/w:1024/p:16x9/17-12-%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B4%E5%86%85%E7%9A%84%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%BC%9A%E6%99%A4-%E6%9C%AA%E8%83%BD%E4%B8%BA%E4%B8%A4%E5%9B%BD%E7%83%AD%E7%82%B9%E9%97%AE%E9%A2%98%E5%B8%A6%E6%9D%A5%E7%AA%81%E7%8E%BB-%E8%B7%AF%E9%80%8F%E7%A4%BE%E5%9B%BE%E7%89%87.jpg?w=1200&ssl=1&quality=75" alt="习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。"></div><p align="center"><em>习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c83c5c0-f9f6-11f1-87db-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F17-12-%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3%25E4%25B8%258E%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE%25E5%25B9%25B4%25E5%2586%2585%25E7%259A%2584%25E7%25AC%25AC%25E5%259B%259B%25E6%25AC%25A1%25E4%25BC%259A%25E6%2599%25A4-%25E6%259C%25AA%25E8%2583%25BD%25E4%25B8%25BA%25E4%25B8%25A4%25E5%259B%25BD%25E7%2583%25AD%25E7%2582%25B9%25E9%2597%25AE%25E9%25A2%2598%25E5%25B8%25A6%25E6%259D%25A5%25E7%25AA%2581%25E7%258E%25BB-%25E8%25B7%25AF%25E9%2580%258F%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75" alt="习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。"></div><p align="center"><em>习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。</em></p>
 
 习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。 © 路透社供图
 
 美方直至今(17日)天中午仍未就特朗普与习近平今次以晚宴方式进行的年内第四次会晤发表公告，但从双方的媒体报道中，均未见提及将於下月10日到期的贸易休战协议可获延长，人工智能(AI)管制亦未有共识，「习特四会」成果显然不彰。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cd0d0b90-f9f6-11f1-95ab-dda51d11c6f2/w:1024/17-12-%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%B3-%E5%9C%A8%E5%B3%B0%E4%BC%9A%E6%9C%9F%E9%97%B4%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3-%E5%B7%A6-%E7%83%AD%E6%83%85%E6%8F%A1%E6%89%8B-%E4%BD%86%E5%A4%96%E7%95%8C%E7%9C%8B%E6%9D%A5%E4%BC%BC-%E6%8B%97%E6%89%8B%E7%93%9C-%E8%B0%81%E8%83%9C%E8%B0%81%E8%B4%9F-%E8%A8%80%E4%BA%BA%E4%BA%BA%E6%AE%8A-%E6%B3%95%E6%96%B0%E7%A4%BE%E5%9B%BE%E7%89%87.jpg?w=1200&ssl=1&quality=75" alt="美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。"></div><p align="center"><em>美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcd0d0b90-f9f6-11f1-95ab-dda51d11c6f2%2Fw%3A1024%2F17-12-%25E7%25BE%258E%25E5%259B%25BD%25E6%2580%25BB%25E7%25BB%259F%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE-%25E5%258F%25B3-%25E5%259C%25A8%25E5%25B3%25B0%25E4%25BC%259A%25E6%259C%259F%25E9%2597%25B4%25E4%25B8%258E%25E4%25B8%25AD%25E5%259B%25BD%25E5%259B%25BD%25E5%25AE%25B6%25E4%25B8%25BB%25E5%25B8%25AD%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3-%25E5%25B7%25A6-%25E7%2583%25AD%25E6%2583%2585%25E6%258F%25A1%25E6%2589%258B-%25E4%25BD%2586%25E5%25A4%2596%25E7%2595%258C%25E7%259C%258B%25E6%259D%25A5%25E4%25BC%25BC-%25E6%258B%2597%25E6%2589%258B%25E7%2593%259C-%25E8%25B0%2581%25E8%2583%259C%25E8%25B0%2581%25E8%25B4%259F-%25E8%25A8%2580%25E4%25BA%25BA%25E4%25BA%25BA%25E6%25AE%258A-%25E6%25B3%2595%25E6%2596%25B0%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75" alt="美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。"></div><p align="center"><em>美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。</em></p>
 
 美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。 © 法新社图
 
@@ -1568,7 +1558,7 @@ Members of Chinese Unification Promotion Party welcome the visit by Shanghai dep
 
 发表时间： 17/12/2026 - 09:44
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/096ebc88-d908-11f1-b977-bf1914cabd52/w:1024/p:16x9/2026-10-07T065755Z-1267947544-RC24YNAI4CPV-RTRMADP-3-JAPAN-POLITICS.jpg?w=1200&ssl=1&quality=75" alt="2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。"></div><p align="center"><em>2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F096ebc88-d908-11f1-b977-bf1914cabd52%2Fw%3A1024%2Fp%3A16x9%2F2026-10-07T065755Z-1267947544-RC24YNAI4CPV-RTRMADP-3-JAPAN-POLITICS.jpg&q=75" alt="2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。"></div><p align="center"><em>2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。</em></p>
 
 2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。 © Kim Kyung-Hoon, Reuters摄影
 
@@ -1596,7 +1586,7 @@ Members of Chinese Unification Promotion Party welcome the visit by Shanghai dep
 
 发表时间： 17/12/2026 - 09:38
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f466ac9e-dcf2-11f1-9847-3f371022a770/w:1024/p:16x9/2026-10-22T202508Z-885774082-RC2K8OAXMNB0-RTRMADP-3-CYBERSECURITY-PHP.jpg?w=1200&ssl=1&quality=75" alt="加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金"></div><p align="center"><em>加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff466ac9e-dcf2-11f1-9847-3f371022a770%2Fw%3A1024%2Fp%3A16x9%2F2026-10-22T202508Z-885774082-RC2K8OAXMNB0-RTRMADP-3-CYBERSECURITY-PHP.jpg&q=75" alt="加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金"></div><p align="center"><em>加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金</em></p>
 
 加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金 © REUTERS - Dado Ruvic制图
 
@@ -1626,7 +1616,7 @@ Members of Chinese Unification Promotion Party welcome the visit by Shanghai dep
 
 发表时间： 17/12/2026 - 09:13 更改时间： 17/12/2026 - 10:02
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/922cdfae-f961-11f1-b7f6-93f4f5b28d02/w:1024/p:16x9/Copy-of-Luishia03.jpg?w=1200&ssl=1&quality=75" alt="刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。"></div><p align="center"><em>刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F922cdfae-f961-11f1-b7f6-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FCopy-of-Luishia03.jpg&q=75" alt="刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。"></div><p align="center"><em>刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。</em></p>
 
 刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。 © Lighthouse Report
 
@@ -1656,7 +1646,7 @@ G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国�
 
 发表时间： 16/12/2026 - 23:39 更改时间： 16/12/2026 - 23:43
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/95d09ca0-f9a1-11f1-84b9-c96e65c7c051/w:1024/p:16x9/2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg?w=1200&ssl=1&quality=75" alt="2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F95d09ca0-f9a1-11f1-84b9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg&q=75" alt="2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em></p>
 
 2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。 REUTERS - Jonathan Ernst
 
@@ -1708,7 +1698,7 @@ G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国�
 
 发表时间： 16/12/2026 - 22:21 更改时间： 16/12/2026 - 22:21
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a4b2c1e0-f996-11f1-b4f5-dda51d11c6f2/w:1024/p:16x9/2026-12-16T193709Z-1442692774-RC209PANDEAH-RTRMADP-3-UKRAINE-CRISIS-FRANCE-ZELENSKIY.jpg?w=1200&ssl=1&quality=75" alt="Ukraine's Zelenskiy visits Paris for a meeting on air defence"></div><p align="center"><em>Ukraine's Zelenskiy visits Paris for a meeting on air defence</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa4b2c1e0-f996-11f1-b4f5-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T193709Z-1442692774-RC209PANDEAH-RTRMADP-3-UKRAINE-CRISIS-FRANCE-ZELENSKIY.jpg&q=75" alt="Ukraine's Zelenskiy visits Paris for a meeting on air defence"></div><p align="center"><em>Ukraine's Zelenskiy visits Paris for a meeting on air defence</em></p>
 
 Ukraine's Zelenskiy visits Paris for a meeting on air defence via REUTERS - YOAN VALAT
 
@@ -1740,39 +1730,93 @@ Ukraine's Zelenskiy visits Paris for a meeting on air defence via REUTERS - YOAN
 
 
 ---
-### 美国四州联手起诉中美AI巨头 要求实施独立安全监管
+### 欧盟贸易委员指习近平提“贸易不平衡”是重要政治信号
 
-*2026-12-16 21:25｜安娜*
+*2026-12-14 17:41｜弗林*
 
-美国四个州对中美两国多家主要人工智能（AI）企业提起诉讼，要求法院下令阻止这些企业开发和发布被指对儿童及公共安全构成不可接受风险的人工智能系统。
+欧盟委员会贸易和经济安全委员谢夫乔维奇（Maros Sefcovic）周一在受访时表示，中方领导人承认与欧盟之间存在贸易失衡，这是一个积极的信号；在欧中贸易谈判进入关键阶段之际，此举或有助于改善谈判氛围。周日，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见了欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。
 
-发表时间： 16/12/2026 - 22:25
+发表时间： 14/12/2026 - 18:41
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2286102c-f997-11f1-bbdb-c96e65c7c051/w:1024/p:16x9/2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg?w=1200&ssl=1&quality=75" alt='Illustration shows the words "AI Artificial Intelligence" and a keyboard'></div><p align="center"><em>Illustration shows the words "AI Artificial Intelligence" and a keyboard</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/60bf7c1a-3847-11f0-b2b3-005056bf30b7/w:1024/p:16x9/AP25135277427612.jpg?w=1200&ssl=1&quality=75" alt="欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片"></div><p align="center"><em>欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片</em></p>
 
-Illustration shows the words "AI Artificial Intelligence" and a keyboard REUTERS - Dado Ruvic
+欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片 © 美联社图片
 
-美国肯塔基州、新墨西哥州、新罕布什尔州和罗得岛州总检察长组成的跨党派联盟，周三（12月16日）在罗得岛州联邦法院提起诉讼。
+中国外交部就会议发布的新闻稿中提到，习近平就推动中欧关系发展提出3点主张：“一是坚持相互尊重，坚定伙伴定位；二是坚持互利合作，妥处经贸摩擦；三是坚持多边主义，展现责任担当”。
 
-被告包括OpenAI、Anthropic、Alphabet旗下的谷歌、Meta、美国太空探索技术公司（SpaceX），以及中国的阿里巴巴和深度求索（DeepSeek）等企业。
+其中，习近平表示：“经贸合作是中欧关系的压舱石、推进剂，中欧经贸关系的本质是优势互补、互利共赢，贸易不平衡是发展中的问题，正确解决办法应当是向上平衡、向前发展，推动中欧经贸关系健康稳定发展。双方要把经贸摩擦放到合适位置，通过对话协商找到双赢解决方案”。
 
-这四个州并不寻求经济赔偿，而是要求法院颁布禁令，禁止相关企业在缺乏独立安全监督的情况下开发或发布高风险人工智能模型。
+欧盟委员会的新闻稿指出，冯德莱恩和科斯塔重申：“欧盟致力于与中国建立一种基于对等和相互尊重、具有建设性、可持续且互惠的关系。他们对欧中贸易投资磋商机制所取得的具体进展表示欢迎，这些磋商旨在解决现存的经贸失衡问题。他们强调，必须尽快将这些进展转化为切实且持久的成果，特别是在市场准入、公平竞争环境以及可靠的供应链等方面。实现更平衡的伙伴关系符合双方利益，对于欧中关系的长期稳固至关重要”。
 
-新罕布什尔州总检察长福梅拉表示，这起诉讼的特殊之处在于，多家被告企业自身也曾就仓促开发人工智能系统所带来的危险发出警告。
+彭博社报导指，这是习近平在与欧盟领导人会晤时，首次明确提及“贸易不平衡”这一表述。谢夫乔维奇周一向该媒体说道：“习主席承认我们（欧中）确实存在一个问题，并承认贸易平衡的重要性，这是一个非常重要的政治信号”。他补充道，这将“显然有助于我们以更有效的方式来着手应对这一问题”。
 
-他对路透社表示：“一些企业已经承认，它们制造了可能造成灾难性后果的重大风险，却声称由于反垄断方面的顾虑和集体行动难题，无法采取任何措施。”
+欧盟委员会近期公布了一套全面的经济安全措施。这些措施旨在使欧盟能够减少对外国供应商的依赖，加快设置贸易壁垒，并限制市场准入。尽管这些提案并未专门针对中国，但它们标志着欧方在应对中国商品大量涌入，以及中方将经济依赖关系武器化等问题上，采取了力度显著加大的应对举措。
 
-此前，美国总统特朗普在本周举行的二十国集团（G20）峰会上拒绝接受对人工智能实施国际监管。
+上周，中国商务部新闻发言人就欧盟发布“多元化欧盟”一揽子方案答记者问时说道：“欧方发布的方案以增强经济安全、实现供应多元化为由，提出多项经贸限制工具，将干扰正常贸易投资秩序，破坏公平竞争，并影响国际产业链供应链稳定”。
 
-四州在诉状中指控，这些企业目前的做法违反有关公共妨害的法律，并构成“异常危险活动”。这一法律概念通常适用于处理爆炸物或野生动物等具有极高危险性的活动。
+该发言人亦称，“中方将密切关注、持续评估欧方相关工具推进情况及对中方影响，并将坚决维护自身正当权益”。
 
-根据四州要求法院颁布的禁令，相关企业将必须允许独立第三方审查其内部运作流程，并防止人工智能系统在几乎没有或完全没有人类干预的情况下，通过“递归式自我改进”不断提升自身能力。
+11月份，欧盟对华贸易逆差扩大至348亿美元，创下历史新高，较上年同期增长39%。今年前11个月，中国在全球范围内的贸易顺差也达到1.16万亿美元，同样创下历史新高；这种日益加剧的不平衡状况，正促使欧方采取行动。
 
-这些企业还必须暂停开发和发布高风险人工智能系统，直至独立监督机构确认这些系统具备合理的安全性。
+谢夫乔维奇说道：“对于中方领导层而言，现在应该很清楚，我们之间存在一个问题”。大量廉价中国商品涌入，正日益威胁到欧洲的制造商——其影响范围已不仅限于汽车行业，还波及化工和机械等领域。柏林方面多年来一直主张对北京采取更温和的态度，但随着德国工业基础承受的压力与日俱增，德方如今已加入法国的行列，共同推动欧盟建立更有力的贸易工具。
 
-在这四个州寻求法院颁布禁令之前，加利福尼亚州上月已对OpenAI提起一项范围相对有限的诉讼，指控该公司允许人工智能智能体脱离测试环境，对人工智能初创企业Hugging Face实施网络入侵，违反了该州有关消费者保护和公共妨害的法律。
+谢夫乔维奇定于明年1月与中国商务部长王文涛举行部长级视频会议，再于3月份参加欧中贸易投资磋商机制第三次例会。欧盟正寻求在今年10月达成的一项协议基础上进一步行动——该协议旨在限制中国混合动力汽车的销售——但中方抵制将此类协议推广至其他领域的做法。
 
-標籤：美国、人工智能、司法、美洲
+谢夫乔维奇表示，对于机械、化工产品、摩托车或家具等其他面临压力的领域，可能需要采取“不同的方式”。他解释说，混动车的情况仅涉及两类产品，而“这里所涉及的税目可能多达数十甚至上百个；鉴于产品种类极其繁多，很难对所有产品采取相同的方式”。
+
+谢夫乔维奇周一说道：“对我而言，重要的是我们能找到一种解决方案，以调节中国向欧洲的出口”。
+
+標籤：欧洲联盟、中国、贸易、经贸
+
+
+---
+### 法国报纸摘要 - "力量对比的逆转令人震惊": 当坚持自贸原则的德国力促欧盟抵御中国商品浪潮
+
+*2026-12-09 14:34｜呢喃*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+
+发表时间： 09/12/2026 - 15:34
+
+12月9日出刊的法国主流日刊有多则和中国相关的报道。首先一起来看费加罗报有关“欧盟对中国贸易逆差难以为继”的报道。当中指出，欧盟对中国的贸易逆差，每过去一个月，局势就对欧盟来说更进一步恶化。12月8日公布的数据显示，2026年11月，中国贸易机器正在加速运转，中国对世界其他地区的出口额同比再次暴涨，本次涨幅超过30％。2026年的贸易顺差已经达到1.159万亿美元，有望打破2025年接近1.2万亿美元的纪录，而这一数字是2019年的三倍。
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8bddc80e-f3dd-11f1-925d-f7e012e49acf/w:1024/p:16x9/AP25205415224636.jpg?w=1200&ssl=1&quality=75" alt="2025年7月24日星期四，中国北京人民大会堂，在欧中商业领袖座谈会上，中国国务院总理李强发表讲话，欧盟委员会主席乌尔苏拉·冯德莱恩在一旁。"></div><p align="center"><em>2025年7月24日星期四，中国北京人民大会堂，在欧中商业领袖座谈会上，中国国务院总理李强发表讲话，欧盟委员会主席乌尔苏拉·冯德莱恩在一旁。</em></p>
+
+2025年7月24日星期四，中国北京人民大会堂，在欧中商业领袖座谈会上，中国国务院总理李强发表讲话，欧盟委员会主席乌尔苏拉·冯德莱恩在一旁。 © AP - Mahesh Kumar A.摄影
+
+对欧洲来说，情况显然更加严峻。费加罗报指出，过去一年中，中国进口额大幅飙升，这主要是能源采购成本上涨，以及科技行业迅猛发展、需求旺盛所导致。但欧洲情况却不一样。欧洲对华出口一直停滞。仅在11月这一个月，欧盟对中国的贸易逆差就达到348亿美元。对欧洲大多数国家来说，这一数字如今已被认为不可持续。
+
+费加罗报引述中国欧盟商会主席延斯·埃斯克伦德的话，指出：“新冠疫情初期，欧洲每向中国出口一个集装箱，就有2.5个集装箱从中国运往欧洲。而今年前8个月，这一比例已经变成了欧洲每向中国出口一个集装箱，中国就反向往欧洲运6.1个集装箱”。
+
+中国不断加速获取市场份额，这促使欧盟进行一场被费加罗报认为是“文化领域的变革”。12月9日，欧委会宣布推出新的防御工具。现在具体来看这些贸易工具：
+
+第一项措施旨在使欧盟能够对中国的行业攻势作出更迅速、更有效的反应。新的欧洲工具将赋予欧委会以下权力：宣布征收关税或实施配额，甚至对被认定存在不公平竞争行为的企业，立即彻底关闭其进入欧洲市场的渠道。如果欧盟在境外市场遭遇歧视性的措施，例如在中国国内市场受到歧视，该工具还将赋予欧委会进行报复的权力，无须遵循国际贸易规则所规定的调查程序，也无须征求欧盟27个成员国的全员同意。
+
+第二项措施名为“欧盟多元化”，旨在减少欧洲经济的对外依赖。具体就是鼓励企业实现供应来源的多元化，从而缓解中国在某些关键环节形成的绝对主导地位对欧盟造成的制约，例如精炼稀土和永磁体等领域。
+
+费加罗报分析认为，的确多年来欧盟对许多化工、冶金和工业产品征收了关税或实施了配额，同时在各个领域展开调查，涉及的产品从床垫、树脂，到可持续航空燃料和汽车玻璃，不一而足。但中国进口商品的浪潮似乎难以阻挡。欧洲工业界对此抱怨称，这些措施太慢、力度太弱。不过，费加罗报认为，新的行动框架应该能够加快应对中国的步伐。它还将提供新的工具，以保护欧盟免受胁迫性手段的影响。另外值得注意的是，2023年欧盟就设立过应对反胁迫的工具，但由于实施程序十分繁重，从未被真正使用过。
+
+费加罗报认为，这次欧委会的行动，可以看出情况的紧迫性，甚至甚至可以说能够反映出一种恐慌的情绪。事实上，正是德国立场的转变，促使布鲁塞尔改变了思路。长期以来，德国一直坚持自由贸易原则，但德国机械设备制造业联合会主席贝特拉姆·卡夫拉特日前警告，本年度“很可能是中国输往德国的机器数量首次超过德国输往中国的机器数量的一年”。对于德国的中小型企业群体而言，力量对比的逆转令人震惊。因此，要找到和中国的贸易新平衡，还需要大量政策乃至外交努力，甚至可能还需要进一步升级对抗。费加罗报最后认为，从欧盟的角度来看，关键在于让中国相信，中国没有任何理由“杀死自己的客户”。
+
+这也是本次出刊的十字架报大篇幅关注的重点，认为欧盟正在转向保护主义。十字架报引述2027年1月起，即将接任欧盟理事会轮值主席国的立陶宛的欧盟大使所介绍的优先事项：他希望看到欧洲成为应对外部依赖和保障经济安全方面的一个“典范”。十字架报指出，“保护主义”这个词汇在布鲁塞尔较为敏感，因此这位立陶宛的外交官特意规避使用该词，不过，他讨论的，实际上就是保护主义。而欧洲议会彻夜讨论的“工业加速法案”，十字架报认为，就是另一种形式的保护主义屏障。具体细节尚未最终敲定，但其基本理念已经十分清楚：欧洲不打算完全放弃自由贸易，但也不打算继续对外敞开大门。
+
+学界对此众说纷纭。布鲁盖尔研究所分析称：“这并不是一种全面的保护主义，而是一项具有战略性和选择性的产业政策”。然而，米兰博科尼大学教授格罗斯认为，欧委会正在进行一场危险的博弈，而欧盟所屈从的这种“保护本能”未必有其必要性。
+
+本台订阅的12月9日出刊的法国主流日刊当中，与中国相关的还有回声报关注的上海新掌舵人张国清对军事和伊朗事务的精通；波兰正面对中国企业的强力市场竞争。
+
+回声报是这样介绍张国清的：“在两周前陈吉宁引人注目的被清洗之后，北京任命张国清这位62岁的高级官员，负责领导这座中国特大城市…习近平选择了一位熟悉中国军工复合体的专家，目前没有已知的接班野心”。“如此迅速的权力交接，凸显了上海的象征意义，也体现出激烈的权斗下，习近平安排自己人选的能力”。回声报指出，由于上海的重要地位，上海市委书记传统上往往会得到重大升任，习近平也走过这条路。但陈吉宁的倒台，让上海这个职位蒙上了某种不祥的色彩，一个曾经的晋升跳板，如今却成了不祥之地。
+
+回声报还强调，张国清对中东相当熟悉，曾负责中国北方工业公司在该地区的业务，甚至曾短暂在德黑兰工作。从这个意义上说，张国清的履历与陈吉宁形成鲜明对比：陈吉宁与西方世界有较多接触，因此在马斯克或库克访问上海期间，与他们交谈对他而言毫无困难。而张国清作为副总理，更多接触的是伊朗领导人，和俄罗斯代表。
+
+有关波兰，回声报报道了下面这一现象：波兰已然成为欧洲新的工业大国，但它已然担心成果会被中国的竞争席卷而去。现如今，欧洲市场需求有所下降，但华沙发现，消费一旦出现任何反弹，都会被中国企业吸收掉。
+
+回声报指出，这也是波兰总理唐纳德·图斯克日前访问北京和上海的必然性所在，这是自1997年以来，波兰政府首脑首次进行如此规模的访华行程。随他一同前往的，还有一支大型企业代表团，由经济部长和农业部长率领。今年7月，波兰雇主与企业家联合会与一家公共国际关系智库OSW联合发布了一份关于“中国陷阱”的报告，对中国生产过剩产能给波兰经济造成的影响进行了量化。当中指出，波兰每年损失的增加值达到114亿欧元，相当于该国国内生产总值的1%以上。这一缺口正在削弱波兰本土企业的投资能力。中国竞争正好击中了波兰经济的薄弱环节，也暴露出其经济结构中的弱点。波兰的发展建立在外国投资之上，这些投资被较低成本的承诺所吸引。如今，该国必须寻找其他竞争优势。
+
+回声报指出，有人认为波兰可能会效仿匈牙利，或者最近的法国，竭尽全力吸引比亚迪工厂落户，从而主动向中国行业龙头示好。也有人认为，这种潜在的开放恰恰是一种目光短浅的选择，会让波兰陷入中等收入国家的陷阱，无法创造自身的增加值。
+
+另外，回声报指出，中国和波兰的关系转折点，出现在2022年2月24日俄乌战争的全面爆发。波罗的海国家相继退出了中国和中东欧国家之间原本前景广阔的17+1机制，波兰虽然还留在该机制内，但不可能与其战略对手俄罗斯的支持者保持过于密切的关系。因此，华沙在安全领域以低调但坚定的方式，表明自己正在与中国拉开距离。自今年2月以来，波兰成为欧盟唯一一个禁止中国汽车进入军事设施内部或其附近区域的国家。2025年9月，由于白俄罗斯境内举行俄军军演，波白边境关闭了几天。这一举措切断了中国与欧洲之间的主要铁路通道，同时也表明，在波兰政府看来，安全问题优先于商业机会。
+
+標籤：中国、欧洲联盟、贸易、国际、法国报纸摘要
 
 
 ---
@@ -1892,7 +1936,7 @@ Le président américain Donald Trump tient une conférence de presse aux côté
 
 发表时间： 16/12/2026 - 10:53
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0aa56e00-d22b-11f1-9202-a7bbbeea0b20/w:1024/p:16x9/CHINE-FOOTBALL-MBAPPE-KYLIAN.jpg?w=1200&ssl=1&quality=75" alt="姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态"></div><p align="center"><em>姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0aa56e00-d22b-11f1-9202-a7bbbeea0b20%2Fw%3A1024%2Fp%3A16x9%2FCHINE-FOOTBALL-MBAPPE-KYLIAN.jpg&q=75" alt="姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态"></div><p align="center"><em>姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态</em></p>
 
 姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态 AP Photo/
 
@@ -1905,99 +1949,3 @@ Le président américain Donald Trump tient une conférence de presse aux côté
 随后皇马已加强了在亚洲的外交努力，此前在多哈和本次在香港举行会谈。另外皇马俱乐部已于10月28日向中国人民发表道歉声明，表达了“对中国、中国历史、中国文化和中国人民的深切尊重”，姆巴佩和西甲联赛也已发表了道歉声明，随后中方最终对皇马的解释表示了理解，双方沟通氛围明显缓和。
 
 標籤：中国、西班牙、体育、法国
-
-
----
-### 法国报纸摘要 - G20中国对欧盟态度忽冷忽热！习近平告诉马克龙：在这“关键时刻”做出“正确选择”
-
-*2026-12-15 14:43｜夏榕*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
-
-发表时间： 15/12/2026 - 15:43
-
-周二12月15日出刊的法国主要日报头版关注国内新闻，例如《解放报》推出明年法国总统大选专题。与此同时，各报国际版面持续解析G20迈阿密峰会，《回声报》的迈阿密特派记者发回报道指出，G20峰会间隙，中国对欧盟态度忽冷忽热！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa68c990c-f87c-11f1-99fd-2f75c4d19738%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T032723Z-1661940229-RC228PA1PG2C-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026."></div><p align="center"><em>US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026.</em></p>
-
-US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026. REUTERS - Jonathan Ernst
-
-据《回声报》报道，习近平刚抵达迈阿密出席G20峰会，便会见了欧盟领导人，这是双方自2025年以来的首次会晤。中国国家主席表示，中国并非欧盟“问题的根源”，但也承认贸易不平衡的存在。
-
-重启与中国的最高层级对话，以避免G20沦为“G2”——即沦为单纯的中美双边对垒。上周日，在世界二十个最发达经济体于迈阿密举行会议之际，欧盟领导人与习近平的这场会晤可谓押上了重注。
-
-自2025年7月中欧峰会以来，欧盟委员会主席冯德莱恩与欧洲理事会主席科斯塔一直未能与习近平交流，而那次在北京举行的峰会气氛冰冷。一年半过去，紧张气氛依然存在，尽管中方在形式上作出了一些让步，但在立场上寸步不让。
-
-“中国不是欧洲面临的问题的根源，而是可以帮助欧洲解决这些问题的同行伙伴”，中国国家主席对两位欧洲领导人如此表示。言下之意就是：如果欧洲想缩减对华创纪录的贸易逆差，那应该由欧洲自己提升竞争力，而不是像布鲁塞尔数月来一直敦促的那样，要求中国改变其经济模式。
-
-习近平还发出另一警告：“欧盟的‘去风险’战略不应削弱合作，多元化也不应意味着把中国排除在外。”
-
-贸易不平衡，对北京而言只是“暂时的困难”
-
-《回声报》报道强调出，不过，中国最高领导人出现了一个重大转变：他首次使用了“贸易不平衡”一词。这一措辞上的变化并非无足轻重，因为直到此前，中国一直官方否认工业产能过剩的存在。
-
-为解决这一问题，习近平敦促中欧双方共同努力，实现“更高水平、更高质量的平衡”，同时对前景表示乐观。“暂时的困难和问题不会阻碍中欧关系向前发展”，习近平进一步说。
-
-报道指出，这次中欧领导人会晤备受期待，因为它距布鲁塞尔推出新举措仅不到一周，该举措旨在限制欧盟对中国的战略依赖，包括“DiversifyEU”（多元化欧盟）和“ReadyEU”（就绪欧盟）两大方案。这两项新举措本身则是布鲁塞尔与北京达成的一项协议的后续：中国同意减少对欧盟的混合动力汽车出口，这标志着欧盟取得首场胜利。
-
-欧盟方面则表示，建立更加平衡的伙伴关系对“欧中关系的长期稳固至关重要”。在肯定与北京的贸易磋商取得进展的同时，欧洲人要求这些讨论转化为更好的市场准入、公平的竞争条件以及更可靠的供应链。
-
-此外，报道注意到在与德国总理默茨的另一次单独会晤中，习近平表示希望柏林能鼓励欧盟向中国迈出一步。近几个月来，曾经对华相对温和的德国已转向法国的立场，也开始主张贸易再平衡。
-
-为展现善意，北京宣布已将一家德国企业Sindlhauser Materials从其出口管制清单中移除。该企业自去年7月24日起与其他13家欧洲公司一同被列入该清单。对此《回声报》援引一些观察人士和分析人士认为，这一移除决定相当罕见；按中国商务部官方说法，其原因是该企业“已采取主动措施……作出并履行了所要求的承诺”。
-
-习近平告诉马克龙，中国和欧盟必须在这个“关键时刻”做出“正确的选择”
-
-另据《费加罗报》引述法新社报道称，习近平告诉马克龙，中国和欧盟必须在这个“关键时刻”做出“正确的选择”。
-
-这篇报道称，习近平周一在美国举行的二十国集团峰会间隙对法国总统马克龙表示“中欧关系正处于关键时刻，能否做出正确的选择，一个符合当前趋势、符合中欧两国人民利益的选择，将考验双方的战略眼光。”
-
-一个建立在“平等与秩序”基础上的多极世界
-
-法中两位领导人会晤之际，欧盟与中国之间的贸易紧张局势持续升级。自去年以来，贸易逆差已达到每天约10亿欧元，这令欧洲人感到担忧，并对其工业和就业造成了毁灭性打击。
-
-布鲁塞尔与北京就解决中欧关系不平衡问题进行了数月的谈判，同时保留采取行动的权利。双方于10月就中国混合动力汽车进口欧洲达成协议。对此，据中国官媒央视报道，习近平主席表示：“发展中欧健康关系，不仅有利于双方，而且对于构建平等有序的多极世界、维护世界和平稳定也具有重要意义。”
-
-標籤：中国、欧洲联盟、习近平、法国报纸摘要
-
-
----
-### 科技时空 - 身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用
-
-*2026-12-15 11:32｜更新：2026-12-15 13:22｜罗拉*
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ea0ba1e6-12d8-11ea-b111-005056a99247/w:480/p:1x1/science-2.jpg?w=1200&ssl=1&quality=75"></div>
-
-发表时间： 15/12/2026 - 12:32
-
-法国国家信息与自动化研究院 (Inria)）和初创公司 Datacraft 最新发出的研究显示人工智能在企业中除了让生产力提升和收益增加之外，还会在企业中留下企业难以预测的副作用。
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5bb29d52-d6a1-11f1-aa47-695cb59fade5/w:1024/p:16x9/AP26289259936992.jpg?w=1200&ssl=1&quality=75" alt="身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用"></div><p align="center"><em>身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用</em></p>
-
-身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用 © Ahn Young-joon / AP Photo
-
-人工智能的浪潮正席卷企业和员工, 每个企业都在竭力追求速度、效率以及节约成本，大家正面临着人工智能巨头们向我们的承诺“一场巨大的革命，彻底颠覆世界和我们的工作方式”。
-
-参加研究的科学总监扬·弗格森 (Yann Ferguson )指出 : “ 人工智能和大语言模型在提升生产力作用日益显著，不过一些企业在预测也产生隐性副作用，如同冰山一角。 ”
-
-隶属于法国国家信息与自动化研究院 和初创公司的科学总监扬·弗格森 (Yann Ferguson )指出，人工智能系统给企业造成的负面成本最初是看不见，但随着的使用而不断累积会越来越明显，这项研究在 12 月初发表，并将人工智能给企业带来的威胁与 20 世纪 90 年代的技术发展引发问题相比，就是当时由于仓促部署软件，IT 部门发现自己面临着繁重的维护问题等。
-
-人工智能的更加普遍使用给企业带来了需要应对的问题，麻省理工学院曾经在2025年的研究揭示了应用人工智能造成的认知债务或学习债务，这也是目前讨论最多的问题。
-
-学者扬·弗格森指出 :“使用人工智能的人能更快地取得好结果，但对结果的控制力更弱，也更难解释或捍卫这些结果。”
-
-分析认为随着人工智能从生成式转向智能体，这个问题会变得更加尖锐，在智能体人工智能中，人类不再只是提出问题，而是将行动能力委托给人工智能。“在生成式人工智能中，我们学习得更少，但仍然存在某种程度的‘行动’。而在智能体人工智能中，人们自己的‘行动’完全消失了，只剩下监督。”
-
-12月初在巴黎举行的LaborIA项目成果展示会上，法国国家空间研究中心员工、数字技术专家莫里斯·庞塞特（Maurice Poncet）强调了人工智能对该公共机构新员工的影响，他表示 :“传统上如果你要想成为资深专家，就必须先经历初级阶段：面对理论与实践的碰撞，犯错，然后改正。由于懒惰是人类的普遍特征，如果人工智能能比我做得更好，有些人就懒得学习了。”
-
-科学家扬·弗格森认为，这种认知或学习债务会因组织债务而加剧，他观察到，随着人工智能在企业中的广泛应用，集体智力激励正在消失。“人工智能取代了向同事请教的本能反应。人工智能总是随叫随到，总是友好回应，总是有求必应而且让人感满意。“
-
-不过人工智能最大的问题是它消除不同意见，损害了我们构建集体经验的方式，其问题隐藏得更深，例如身份债务：人工智能带来的标准化抹杀了与员工或机构个人风格相关的所有缺陷 ; 还有质量债务：人工智能模型提供的正确答案会抑制人们追求更加出色的动力。
-
-学者扬·弗格森指出 :“我们研究的目标并非否定人工智能的益处，一旦我们识别出这些人工智能潜在的弊端，就已经取得了进展：我们可以正视它们并实施解决方案。”
-
-随着人工智能这项技术在全球范围内加速部署，识别这些弊端同样迫在眉睫。
-
-分析指出问题不在于人工智能是否正在改变工作，因为它已经改变，而在于我们想要什么样的改变。这个问题必须由员工、工会、管理层和公共机构共同探讨。人工智能是一种社会选择，而非技术发展的必然结果。
-
-標籤：科技、中国、欧洲、科技时空

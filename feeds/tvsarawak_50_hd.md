@@ -162,29 +162,33 @@
 
 
 ---
-### PRU-16: GPS tidak memihak kepada blok politik Semenanjung
+### 108 pikap bawa bantuan makanan serta pasukan perubatan ke pedalaman Baram
 
-*2026-12-17 05:15｜更新：2026-12-17 06:33｜Ahmad Burhanuddin*
+*2026-12-17 14:05｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-23-2.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-17T214659.296.png&q=75"></div>
 
-KUCHING, 17 Dis: Gabungan Parti Sarawak (GPS) tidak mahu memihak kepada mana-mana blok politik di Semenanjung Malaysia, sebaliknya akan menilai hala tuju kerjasama politik berdasarkan perkembangan menjelang Pilihan Raya Umum ke-16 (PRU-16).
+BINTULU, 17 Dis: Sebanyak 108 kenderaan pacuan empat roda dari Sarawak, Sabah dan Brunei akan membawa bantuan makanan serta pasukan perubatan ke Long Aton, Ulu Tinjar, Baram, esok.
 
-Ketua Penerangan Parti Pesaka Bumiputera Bersatu (PBB), Dato Sri Abdul Karim Rahman Hamzah berkata, keputusan mengenai kerjasama politik baharu dijangka dibuat selepas keputusan PRU-16 diketahui, namun tidak menolak kemungkinan perkembangan berlaku sebelum atau selepas pembubaran Parlimen.
+Ahli Dewan Undangan Negeri (ADUN) Tanjong Batu, Johnny Pang Leong Ming berkata, misi menerusi Konvoi Amal Tanpa Sempadan Ke-13 itu bertujuan membantu penduduk pedalaman yang berdepan kesukaran mendapatkan bekalan keperluan asas dan perkhidmatan kesihatan.
 
-“Saya berpandangan keputusan itu akan dibuat selepas keputusan PRU-16 diketahui, namun apa sahaja boleh berlaku sebelum atau selepas pembubaran Parlimen. Mungkin ada gabungan, mungkin juga tiada gabungan. Dalam politik, keadaan sentiasa berubah dan kita akan menilainya apabila tiba masanya,” katanya.
+“Matlamat mereka adalah untuk membantu golongan rentan di kawasan pedalaman. Sebab itulah mereka membawa doktor daripada badan kebajikan serta menyediakan banyak bekalan makanan,” katanya ketika ditemui selepas majlis pelepasan konvoi itu di sini, hari ini.
 
-Beliau berkata demikian pada sidang media selepas Majlis Pembudayaan Nilai-Nilai Murni Jabatan Muzium Sarawak di Muzium Budaya Borneo, di sini, hari ini.
+Konvoi yang dijadualkan memulakan perjalanan pada jam 6 pagi esok membawa 300 kilogram beras serta pelbagai barangan keperluan harian untuk diagihkan kepada penduduk.
 
-Menurutnya, GPS tidak mahu terlibat dalam persaingan antara gabungan politik di Semenanjung, termasuk Pakatan Harapan (PH) dan Perikatan Nasional (PN), sebaliknya melihat Sarawak dan Sabah memainkan peranan penting dalam memastikan kestabilan Kerajaan Persekutuan selepas PRU-16.
+Pasukan perubatan Jabatan Kesihatan Negeri Sarawak turut menyertai misi itu bagi menyediakan pemeriksaan dan rawatan kesihatan percuma.
 
-Dalam pada itu, Abdul Karim menghargai semangat setiakawan yang ditunjukkan Parti Keadilan Rakyat (PKR), Barisan Nasional (BN), PN, PAS dan Amanah yang tidak bertanding menentang GPS pada Pilihan Raya Umum Dewan Undangan Negeri (PRU DUN) Sarawak ke-13.
+Pang berkata, penduduk di kawasan berkenaan perlu menempuh perjalanan kira-kira tiga jam menaiki perahu panjang untuk mendapatkan rawatan perubatan.
 
-Bagaimanapun, beliau menyifatkan tindakan Parti Tindakan Demokratik (DAP) bertanding pada pilihan raya negeri itu sebagai tidak mencerminkan semangat setiakawan yang sama.
+Katanya, keadaan jalan yang kurang memuaskan turut menyukarkan usaha membawa bekalan bantuan ke kawasan itu sehingga memerlukan penggunaan kenderaan pacuan empat roda.
 
-Beliau turut berharap parti-parti berkenaan mengekalkan pendekatan tersebut pada PRU-16 bagi memberi ruang kepada rakyat Sarawak menentukan hala tuju dan masa depan mereka sendiri.
+Beliau turut mengingatkan peserta supaya mengutamakan keselamatan dan mematuhi arahan ketua konvoi sepanjang perjalanan yang dijangka mengambil masa beberapa hari.
 
-“Jika mereka memilih untuk tidak bertanding menentang kita pada pilihan raya negeri lalu, diharapkan pendekatan sama diteruskan pada PRU akan datang. Biarlah rakyat Sarawak menentukan hala tuju dan masa depan mereka sendiri,” ujarnya. – TVS
+Misi tahunan itu dilaksanakan dengan kerjasama Hope Place Kuching, Kelab 4×4 Bintulu dan Jabatan Kesihatan Negeri Sarawak.
+
+Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan individu tampil menghulurkan bantuan bagi menjayakan misi seumpama itu.
+
+“Saya berharap lebih banyak NGO tampil membantu. Kumpulan ini terdiri daripada individu yang prihatin dan mempunyai inisiatif yang baik untuk membantu masyarakat,” katanya.
 
 
 ---

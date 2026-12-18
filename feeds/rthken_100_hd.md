@@ -1,3 +1,105 @@
+### JPMorgan racing for AI quantum of solace by July
+
+*2026-12-18 13:57*
+
+added by RTHK
+
+JPMorgan racing for AI quantum of solace by July
+
+2026-12-18 HKT 13:57
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882028_1_20261218131456.jpg&q=75" alt="Jamie Dimon has told CEOs of other banks that JPMorgan Chase is racing to approach post-quantum encryption by July 1. File photo: Reuters"></div>
+
+Jamie Dimon has told CEOs of other banks that JPMorgan Chase is racing to approach post-quantum encryption by July 1. File photo: Reuters
+
+Jamie Dimon told bank chief executives recently that JPMorgan Chase is pushing hard to be quantum-computing-prepared by the middle of next year as AI amplifies threats to the encryption protecting consumers, according to two people familiar with the matter. Banks are under increased pressure to replace the often decades-old encryption that protects online banking, messaging apps and software updates after urgent warnings from the US National Security Agency and a coalition of American tech companies in December. While quantum computing is still in its infancy, advances in AI models are accelerating its development and raising fears it would speed the breaking of classical encryption methods that traditional computers have so far not been able to unravel. In a private meeting with other bank chiefs, Dimon, JPMorgan's CEO, said the company is racing to approach post-quantum encryption by July 1, the two people said. The meeting happened this month, one of the sources said. One of the sources said the bank does not expect all work to be finished by the deadline, but certain areas will be adopting new encryption by then. Moving to post-quantum encryption is a massive undertaking for banks, according to analysts. Banks are under pressure to ensure their own systems as well as those of vendors that provide or run services are all ready. That requires them to identify where existing cryptography is used, coordinate with technology providers and test any potential changes before implementing new encryption. During the bank CEOs' meeting, Dimon said that JPMorgan is working with its vendors so they can be ready, one of the sources said. This person added that Dimon's comments have galvanised the industry to aim for a similar deadline. In a note published this week, Bank of America Securities analysts wrote that the National Security Agency warning had accelerated the banking industry's transition toward post-quantum cryptography, with banks reassessing timelines that had generally extended toward 2030 or beyond. "For banks, the challenge involves replacing or upgrading the encryption used to protect information stored within their systems and transmitted between banks, customers and third-party providers," the BofA analysts wrote. That's both a software and hardware undertaking, with encryption embedded throughout banking infrastructure, including servers, customer devices and employee laptops, they added. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
+### Inquiry finds police outgunned in Bondi Beach attack
+
+*2026-12-18 13:47*
+
+added by RTHK
+
+Inquiry finds police outgunned in Bondi Beach attack
+
+2026-12-18 HKT 13:47
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882025_1_20261218125838.jpg?w=1200&ssl=1&quality=75" alt="Police officers patrol Bondi Beach with significantly more firepower in the wake of the mass shooting. File photo: Reuters"></div>
+
+Police officers patrol Bondi Beach with significantly more firepower in the wake of the mass shooting. File photo: Reuters
+
+An Australian inquiry into the Bondi Beach mass shooting has found "no reasonable basis" to conclude intelligence agencies or more police could have prevented it, but identified flaws in the process that allowed one of the gunmen to obtain a firearms licence. In a 1,000-page report released on Friday, the Royal Commission found that while deploying only four police officers to the Jewish Hanukkah celebration where the attack occurred was inadequate, additional officers might not have changed the outcome as their pistols were no match for the gunmen's rifles. "I am satisfied that there is no reasonable basis for finding that the Bondi attack might have been prevented but for some intelligence failure," commissioner Virginia Bell said. "Within 29 seconds of the first round being fired 11 people were shot, 10 of them fatally... if more than four officers had been tasked it is by no means clear that the attack would have unfolded differently." The December 14, 2025, attack killed 16 people and injured 57 in Australia's deadliest mass shooting in three decades, shocking a nation known for its strict gun laws and intensifying calls for stronger measures to combat antisemitism. The government established the Royal Commission, Australia's highest-level public inquiry, in January to investigate the shooting. Authorities said the alleged attackers, a father and son, were inspired by the Islamic State militant group. The inquiry, which cost more than A$100 million, received more than 20,000 submissions and heard from nearly 350 witnesses, also found flaws in the process that led to one gunman's firearms licence being issued. It said police had not acted as effectively as they could have in deciding to grant the licence. The commission made 74 recommendations, including calls for all Australian police forces to establish and maintain armed rapid-response units and for priority funding to develop advanced analytics and AI tools for the National Criminal Intelligence System. It recommended adequate resources to protect Jewish places of worship, schools, cultural facilities and public events, while strengthening community reassurance efforts. Changes were also advised across schools, universities, the public sector and healthcare system to address antisemitism, which it said had spiked since the Gaza war. Australian Prime Minister Anthony Albanese said his government supported all the recommendations in principle and would consult the Jewish community on a broader response. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
+### AI fear as Tsinghua postdoc beats encryption puzzle
+
+*2026-12-18 13:01｜Robert Yeap*
+
+A researcher at China's top university says artificial intelligence helped him find a new way to attack encryption...
+
+added by RTHK
+
+AI fear as Tsinghua postdoc beats encryption puzzle
+
+2026-12-18 HKT 13:01
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882022_1_20261218123956.jpg&q=75" alt="GPT‑6.3 Astra, the Tsinghua researcher says, needed just 10 hours to come up with a new algorithm for an encryption algebra puzzle. File photo: Reuters"></div>
+
+GPT‑6.3 Astra, the Tsinghua researcher says, needed just 10 hours to come up with a new algorithm for an encryption algebra puzzle. File photo: Reuters
+
+A researcher at China's top university says artificial intelligence helped him find a new way to attack encryption that underpins everything from online banking to bitcoin. Zhang Kaiyi's findings are theoretical and do not pose an immediate threat – but the computer scientist said he is "genuinely worried" that cutting-edge AI may have the power to wreak online havoc. "What concerns me most is how little it took to obtain my result," said Zhang, a postdoctoral researcher at Tsinghua University in Beijing. "I used only publicly available AI models and consumed the equivalent of roughly nine weekly usage quotas", he said, at a cost in US dollar terms of "probably less than $1,000". The US National Security Agency in early December urged organisations to switch more quickly to encryption designed to withstand increasingly substantial threats from AI and, further down the line, quantum computing. Bitcoin has shed around 30 percent of its value in the past month as fears grow that AI could break encryption protecting online data and communications, including cryptocurrencies. Zhang said he deployed the mathematics skills of 6.3 Astra, the latest model from ChatGPT-maker OpenAI, to target an algebra puzzle behind elliptic curve cryptography, a widely used encryption method. In just 10 hours, Astra had come up with a "completely new algorithm" for the problem, taking him by surprise, Zhang said in a blog post this week detailing his findings. The results "give me good reason to believe that frontier AI companies such as OpenAI and Anthropic have long since found more efficient ways to attack cryptographic schemes in use today" but are keeping them secret, Zhang wrote. Encryption experts raced to dissect Zhang's work, which Eike Kiltz, a computer science professor at Germany's Ruhr University Bochum, described as a "major breakthrough". "Actually breaking cryptography is still a long way off," but Zhang has slashed "the theoretical running time with entirely new mathematical methods", Kiltz said. Companies should take the US government's recent warning very seriously, said Kiltz, who has built on Zhang's work this week with his own new algorithm. "We may have considerably less time than we thought." Alfred Menezes, a distinguished professor emeritus at Canada's University of Waterloo who has authored books on cryptography, said Zhang's work had been verified using computers, but not yet manually. The programming language Lean "can check mathematical proofs with an extremely high degree of accuracy", he said. "It will take longer for humans to verify and understand the paper." Elliptic curve cryptography encryption works because known methods to solve the maths problem behind it "take an extraordinary amount of computing resources and time", said Steve Kerrison, senior lecturer in cybersecurity at the Singapore campus of James Cook University. "Any new method that reduces those resources and time is very interesting to the cryptography and cybersecurity communities, because it means solving elliptic curve cryptography is not as hard as we thought," he said. (AFP)
+
+Edited by Tony Sabine
+
+
+---
+### Action stations as MTR on track for Hung Shui Kiu
+
+*2026-12-18 12:31*
+
+added by RTHK
+
+Action stations as MTR on track for Hung Shui Kiu
+
+2026-12-18 HKT 12:31
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882006_1_20261218115608.jpg&q=75" alt="Workers assemble one of the modules at the site of the future Hung Shui Kiu Station as a Tuen Ma Line train runs through. Photo courtesy of MTR"></div>
+
+Workers assemble one of the modules at the site of the future Hung Shui Kiu Station as a Tuen Ma Line train runs through. Photo courtesy of MTR
+
+The MTR on Friday said it had started assembling the structures for Hung Shui Kiu Station that will form part of the Tuen Ma Line when its construction is completed. The station is the first in the world to be constructed using a "build first, skid later" approach on an operating railway viaduct. The structures – two modules weighing around 10,000 tonnes each – will be guided into place using a hydraulic skidding system next year. Alan Yan, the railway operator's head of project delivery for New Territories South, said foundation work on both sides of the operating viaduct has been completed and that the skidding operation would be carried out in phases. He said work would start on the track heading towards the direction of Wu Kai Sha, known as the down track. It would then shift to the up track, which heads towards Tuen Mun. "The main station structures on the down track have been largely completed. We are now installing electrical and mechanical equipment, as well as platform screen doors," Yan said. "We will first conduct the skidding operation on the down track in the first half of next year, followed by the up track in the second half." The MTR, he said, is carrying out ground engineering works and several skidding tests have been conducted, with the results matching expectations. The MTR expects Hung Shui Kiu Station to open in 2030.
+
+Edited by Tony Sabine
+
+
+---
+### Bank of Japan hikes rates to 31-year high
+
+*2026-12-18 12:16*
+
+added by RTHK
+
+Bank of Japan hikes rates to 31-year high
+
+2026-12-18 HKT 12:16
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882012_1_20261218113936.jpg&q=75" alt="Bank of Japan governor Kazuo Ueda is likely to signal that more rate hikes are to come next year. File photo: Reuters"></div>
+
+Bank of Japan governor Kazuo Ueda is likely to signal that more rate hikes are to come next year. File photo: Reuters
+
+The Bank of Japan raised interest rates to a 31-year high on Friday and stressed its resolve to continue pushing up borrowing costs, as the yen's renewed slide puts it under pressure to keep pace with its US counterpart's hawkish shift. The move aligns the BoJ with other major central banks tightening monetary policy to combat inflationary pressure from the Middle East conflict and robust AI demand. In a widely expected move, the bank raised its short-term policy rate by 25 basis points to 1.5 percent, taking rates to levels unseen since 1995. The decision was made in a 7-2 vote that saw doveish board members Toichiro Asada and Ayano Sato dissenting to the hike. "Underlying inflation has been at a level that is generally consistent with our two percent target, and is expected to remain at around that level as we adjust the degree of monetary accommodation," the bank said in a statement. The BoJ maintained its view that financial conditions remain loose, signalling scope for more hikes next year. Markets are focusing on governor Kazuo Ueda's post-meeting news briefing for clues on the pace and timing of rate hikes in 2027. Ueda is likely to signal that more rate hikes are to come next year with labour shortages, rising energy costs from the Iran war and a weak yen keeping policymakers focused on minimising inflation risks, analysts say. In a sign of mounting price pressures, Japan's annual core consumer inflation hit 2.6 percent in November, well above the BoJ's target and the fastest pace in a year, data showed on Friday. The latest rate increase followed hikes in June and September, a shorter interval than the roughly twice-a-year hikes seen in 2024 and 2025, reinforcing market bets of another hike around March or April next year. Still, the BoJ's policy rate remains well below the Federal Reserve's four percent to 4.25 percent, leaving the yen vulnerable to selling. Dollar gains driven by prospects of further Fed hikes have pushed down the yen well below the 160 level seen as heightening the chance of yen-buying intervention. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
 ### Eisenkot, Zelensky agree to meet 'soon' in phone call
 
 *2026-12-18 11:42*
@@ -8,7 +110,7 @@ Eisenkot, Zelensky agree to meet 'soon' in phone call
 
 2026-12-18 HKT 11:42
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881966_1_20261218044122.jpg?w=1200&ssl=1&quality=75" alt="Gadi Eisenkot also held calls with the leaders of Italy, Greece and Cyprus, amid signs of a diplomatic opening up following Benjamin Netanyahu's divisive tenure. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881966_1_20261218044122.jpg&q=75" alt="Gadi Eisenkot also held calls with the leaders of Italy, Greece and Cyprus, amid signs of a diplomatic opening up following Benjamin Netanyahu's divisive tenure. Photo: Reuters"></div>
 
 Gadi Eisenkot also held calls with the leaders of Italy, Greece and Cyprus, amid signs of a diplomatic opening up following Benjamin Netanyahu's divisive tenure. Photo: Reuters
 
@@ -28,7 +130,7 @@ Netflix wins US$4bn rights to 2030, 2034 World Cups
 
 2026-12-18 HKT 11:19
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881982_1_20261218073523.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881982_1_20261218073523.jpg&q=75"></div>
 
 Fifa President Gianni Infantino hailed Netflix's deal for exclusive rights to the 2030 and 2034 men's World Cups a "landmark agreement". Photo: Reuters
 
@@ -50,7 +152,7 @@ HK rises amid Micron concern for potential Santa rally
 
 2026-12-18 HKT 10:51
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882003_1_20261218103400.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043 in Hong Kong on Friday. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882003_1_20261218103400.jpg&q=75" alt="The Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043 in Hong Kong on Friday. File photo: Reuters"></div>
 
 The Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043 in Hong Kong on Friday. File photo: Reuters
 
@@ -72,7 +174,7 @@ added by RTHK
 
 2026-12-18 HKT 10:23
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882002_1_20261218100845.jpg?w=1200&ssl=1&quality=75" alt="An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882002_1_20261218100845.jpg&q=75" alt="An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters"></div>
 
 An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters
 
@@ -1891,101 +1993,5 @@ Local appliances donation system hacked: EPD
 2026-12-15 HKT 12:25
 
 The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application system operated by its recycling facility contractor, with the personal data of about 5,400 applicants and the contact details of around 1,300 social workers or NGO staff potentially affected. The department said the WEEE·PARK contractor reported the incident on Monday. On discovering the breach, the contractor immediately suspended the operation of its systems and disconnected the relevant computer servers from external connections to prevent further intrusion, and reported the matter to the police and the Office of the Privacy Commissioner for Personal Data. The donation application system is primarily used to collect and process donation applications, under which collected old electrical appliances that remain functional are refurbished and donated to people or families in need. The department said the system had been developed and was owned by the contractor at its own cost. It's currently under internal testing and not yet available for use. Preliminary findings suggest the incident involved the personal data of about 5,400 applicants, including names, phone numbers, addresses and partial identity document numbers, as well as the contact details of around 1,300 social workers or staff members of non-governmental organisations who assisted with the applications. The department said it was highly concerned about the incident and promptly required the contractor to conduct a detailed investigation and submit a report within seven days. The contractor was making arrangements to inform the affected persons. The department added it would also consult the Privacy Commissioner for Personal Data in conducting a comprehensive review of the incident with the contractor, aiming to further strengthen protection measures for the contractor's computer system and prevent similar incidents from recurring.
-
-Edited by Tony Sabine
-
-
----
-### Psych help 'key to cutting inmates' reoffending rates'
-
-*2026-12-15 12:22*
-
-added by RTHK
-
-Psych help 'key to cutting inmates' reoffending rates'
-
-2026-12-15 HKT 12:22
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881575_1_20261215114634.jpg&q=75" alt="Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK"></div>
-
-Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK
-
-Psychological services of the Correctional Services Department have played an "instrumental role" in reducing reoffending, Secretary for Security Chris Tang said on Tuesday. His remarks came at the opening ceremony in Tsuen Wan of the department's 50th anniversary conference of psychological services section, the theme of which was "Science of transforming life, 50 years of correctional psychology". Building a safer and more inclusive society is a shared aspiration in the field of correctional services, Tang said, and the establishment of the psychological services section in the department 50 years ago had proven to be "transformative". Over the years, he added, the department had developed a range of specialised treatment programmes to address the diverse needs of people in custody, including counselling and therapy sessions, with the arts, sports and virtual reality technology also being utilised. The psychological services improved institutional adjustment and general mental health, as well as brought down re-offending rates, he pointed out. "The recidivism rates of local rehabilitated persons have dropped significantly from 37 percent for those discharged in 2003 to 22 percent in 2023," Tang said. The conference brings together over 300 correctional experts, scholars and stakeholders from the mainland, Hong Kong, Macao, the Asia-Pacific region, and Belt and Road countries or regions, to explore pioneering research findings on rehabilitation.
-
-Edited by Tony Sabine
-
-
----
-### China's industrial output maintains growth for 2026
-
-*2026-12-15 12:21｜Tony Sabine*
-
-China's industrial output increased by 5.2 percent year-on-year in the first 11 months of 2026, official data showe...
-
-added by RTHK
-
-China's industrial output maintains growth for 2026
-
-2026-12-15 HKT 12:21
-
-China's industrial output increased by 5.2 percent year-on-year in the first 11 months of 2026, official data showed on Tuesday. Industrial output expanded 4.6 percent in November year on year, or 0.31 percent month on month, National Bureau of Statistics (NBS) data showed. The NBS also said the country's total retail sales of goods and services increased by 2.5 percent year-on-year in the first 11 months of 2026. On a monthly basis, retail sales grew 0.5 percent year-on-year in November, missing analysts' forecasts of 0.8 percent. Declines in fixed-asset investments – a key gauge of capital spending on projects including property development, factory construction and state-funded infrastructure – deepened. The NBS report showed an 8.9 percent year-on-year drop in the January-November period, following an 8.1 percent fall in the year to October. Still, the NBS said the economy "remained stable" in November. "However, it should be noted that the international environment remains complex and severe, and the country's economic transformation and development still face significant challenges," it added. The bureau said "it is essential to prioritise the strategy of expanding domestic demand" and called for "proactive and effective macroeconomic policies". Despite headwinds from geopolitical complexities and trade tensions, the country's economy is expected to grow "around 4.6 percent" this year, according to officials, meeting Beijing's target of a range between 4.5 and five percent growth for the whole of 2026. (Xinhua/AFP)
-
-Edited by Edmond Fong
-
-
----
-### John Lee hails record number of non-local firms in HK
-
-*2026-12-15 11:24*
-
-added by RTHK
-
-John Lee hails record number of non-local firms in HK
-
-2026-12-15 HKT 11:24
-
-Chief Executive John Lee on Tuesday announced that the number of companies with parent corporations outside of Hong Kong had reached a record 11,810 this year, up 740, or seven percent, from last year. It marked the third consecutive year of record highs and above the four to five percent annual growth target set in the SAR's first five-year plan. Lee said companies from both advanced and emerging economies increased, with firms from the Middle East up 19 percent, Singapore up more than 14 percent, Australia up nearly 10 percent, Switzerland up nine percent, the United States up six percent and Chinese mainland enterprises up 14 percent. Among the top five sectors, information technology services, plus finance and banking saw the biggest rises, up 23 percent and 13 percent respectively, Lee said. He added this provided strong momentum for Hong Kong's work to consolidate its status as an international financial centre and speed up its development as a global innovation and technology hub. He said the number of Hong Kong start-ups also reached a record of more than 5,654, up 433, or eight percent, year on year. "The government's impressive track record in attracting investment shows global investors are continuing to expand their footprint in Hong Kong, with confidence in the city only growing stronger," he said. He added that Hong Kong, under "One Country, Two Systems," enjoyed the advantages of being closely connected to the mainland while open to the world, and served as a safe haven for global capital. Lee said the government published the SAR's first five-year plan in September this year, aligning proactively with the national 15th Five-Year Plan and setting out a blueprint for the region's economic and social development. Under the plan, he said, the government would encourage small and medium enterprises to upgrade and transform, digitalise and adopt emerging technologies through flexible funding, capability building, training and promotion support, strengthening their capabilities in e-commerce operations and brand development. He added the government was working with the Ministry of Commerce and relevant mainland authorities to promote a comprehensive upgrade of Cepa, deepening co-operation in the services sector so that Hong Kong enterprises and professional services could tap the mainland market with more preferential treatment.
-
-Edited by Tony Sabine
-
-
----
-### HK and regional markets see red in Oracle reading
-
-*2026-12-15 11:01*
-
-Asian shares slipped on Tuesday as Oracle's earnings failed to ease concerns about the sustainability of the AI boo...
-
-added by RTHK
-
-HK and regional markets see red in Oracle reading
-
-2026-12-15 HKT 11:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881568_1_20261215104007.jpg&q=75" alt="The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters"></div>
-
-The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters
-
-Asian shares slipped on Tuesday as Oracle's earnings failed to ease concerns about the sustainability of the AI boom, which knocked Nvidia and Wall Street overnight, while the dollar and US Treasuries gained as investors sought safety. In Hong Kong, the benchmark Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050. The tech index fell 52 points, or 1.44 percent, to 3,580 while the China enterprises index was 77 points, or 1.02 percent, lower at 7,510. On the mainland, the Shanghai Composite Index opened down 17 points, or 0.47 percent, at 3,615. The Shenzhen Component Index slipped 58 points, or 0.54 percent, to 10,690 while the ChiNext Index fell 14 points, or 0.64 percent, at 2,307. In Tokyo, the Nikkei opened 320 points, or 0.54 percent, at 58,363, with losses widening to 597 points at one stage before lunch as the 225 benchmark was weighed down by losses at chip-testing equipment maker Advantest, chip-making tool manufacturer Tokyo Electron and silicon-wafer maker Shin-Etsu Chemical. In Seoul, the Kospi slipped 26 points, or 0.5 percent, to open at 5,105 and plunged soon after that to be 176 points down at one stage before noon, with market heavyweight SK Hynix down nearly three percent. The slip in regional market openings came as AI jitters returned to Wall Street overnight with Nvidia shares falling 3.1 percent to drag the S&P 500 into the red, as worries over export violations grew ahead of US Commerce Secretary Howard Lutnick's senate testimony on Thursday about China's access to top AI chips. Meanwhile, cloud service provider Oracle reported second-quarter revenue that topped estimates, but said its contracted backlog fell after new US rules on remote access to advanced AI chips. "Oracle results beat but AI-trade bearishness may be hard to shake," said Kyle Rodda, senior financial market analyst at Capital.com. "Market participants remain anxious about the AI trade and the risk the boom could be turning into some sort of a bust that drags down the rest of the economy with it." The safe-haven dollar and US Treasuries continued to draw demand as stocks struggled. Investors will focus on producer price data for November, due to be released later on Tuesday, for more signs of whether price pressures are worsening. The greenback pushed to fresh peaks against major peers on Tuesday, with the yen hovering near its four-month trough of 161.915 per dollar. The two-year US Treasury note yield, which typically moves in step with Fed interest rate expectations, was on track for a fifth session of decline at 4.7274 percent. The yield on benchmark US 10-year notes dipped to 4.8552 percent. On the geopolitical front, President Xi Jinping said at the G20 summit in Florida that protectionism hurts jobs and competitiveness while his US counterpart, Donald Trump, extolled his tariff campaign as driving new investment and growth in the United States. (Agencies)
-
-Edited by Tony Sabine
-
-
----
-### Man dies in head-on crash and fire on Tai Po Road
-
-*2026-12-15 09:06*
-
-added by RTHK
-
-Man dies in head-on crash and fire on Tai Po Road
-
-2026-12-15 HKT 09:06
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881551_2_20261215123418.jpg&q=75" alt="The accident left one person dead, with the driver of the car being investigated for dangerous driving."></div>
-
-The accident left one person dead, with the driver of the car being investigated for dangerous driving.
-
-Police are investigating a fatal traffic accident in Cheung Sha Wan in which a man died. Officers received a report at about 10.10pm on Monday that a private car reportedly crossed into the opposite lane on Tai Po Road and collided with a light goods vehicle when approaching Kowloon Reservoir. Both vehicles subsequently caught fire. A 20-year-old male passenger in the private car was trapped inside the car compartment and was certified dead at the scene. The 20-year-old male private car driver sustained a pelvic injury and was sent to Princess Margaret Hospital in a semi-conscious state. The 66-year-old LGV driver sustained no injuries and required no hospital treatment. The private car driver was arrested on suspicion of dangerous driving causing grievous bodily harm and is being detained for further enquiries.
 
 Edited by Tony Sabine

@@ -532,7 +532,7 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 *2023-11-27*
 
-<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2023/11/image-125.png?w=1200&ssl=1&quality=75" alt="MWL gathers int’l news agencies to express solidarity with Palestinians, combat discourses of hatred & violence"></div><p align="center"><em>MWL gathers int’l news agencies to express solidarity with Palestinians, combat discourses of hatred & violence</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2023%2F11%2Fimage-125.png&q=75" alt="MWL gathers int’l news agencies to express solidarity with Palestinians, combat discourses of hatred & violence"></div><p align="center"><em>MWL gathers int’l news agencies to express solidarity with Palestinians, combat discourses of hatred & violence</em></p>
 
 巴通社吉达11月26日电 伊斯兰世界联盟（MWL）召集了由57个国家组成的伊斯兰会议组织通讯社联盟，以及来自亚洲、欧洲和美洲的最重要的国际通讯社，参加了周日在这里开幕的“媒体在煽动仇恨和暴力中的作用”国际论坛。
 

@@ -1,3 +1,89 @@
+### 李在明结束秘鲁访问行程 将再赴美会晤特朗普
+
+*2026-12-18 15:07｜朴慧润*
+
+韩联社利马12月17日电 韩国总统李在明17日结束为期两天的对秘鲁正式访问行程后再次飞赴美国，将同美国总统特朗普举行会谈。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121810080001300_P4.jpg&q=75" alt="当地时间12月17日，在秘鲁卡亚俄第二空军基地，李在明（右）和夫人金惠景在搭乘总统专机空军一号赴美之前，向前来送行的人士致意。 韩联社"></div>
+
+当地时间12月17日，在秘鲁卡亚俄第二空军基地，李在明（右）和夫人金惠景在搭乘总统专机空军一号赴美之前，向前来送行的人士致意。 韩联社
+
+李在明于13日抵达美国佛罗里达州迈阿密，出席二十国集团（G20）领导人峰会。他前一天飞抵秘鲁，同秘鲁总统藤森庆子举行会谈。两国领导人商定，今后在军工、造船、关键矿产、贸易等方面深化合作。会后，两国领导人还共同视察了秘鲁海军造船厂。
+
+李在明当天启程赴美，将于18日下午4时（韩国时间19日上午6时）起在佛罗里达州海湖庄园同特朗普举行会谈。这将是李在明自就任以来第四次与特朗普举行双边会谈。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在2026年APEC第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
+
+资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在2026年APEC第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
+
+
+---
+### 韩政府决定为首个对美投资项目追加汇款76亿美元
+
+*2026-12-18 14:59｜尹洪京*
+
+韩联社世宗12月18日电 韩国政府决定为首个对美战略投资项目——得克萨斯州恩西纳尔燃气联合循环电站建设项目‌追加汇款‌76亿美元，缴款截止日期为美国东部时间本月22日。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F10%2F12%2F21%2FPCM20261012000021990_P4.jpg&q=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
+
+韩国财政经济部和韩美战略投资公社18日召开韩美战略投资运营委员会第九次会议，并审议通过了包括上述内容的投资款拨付议案，以回应美国商务部10月15日提出的出资要求。若第二轮汇款完成，加上9月底首轮汇出的24亿美元，韩国对该项目的累计出资额将达到100亿美元，约占项目总投资额的45%。
+
+运营委员会认为该项目正顺利推进，并已确认韩企参与其中。截至目前，变压器等部分设备已向韩国企业发出采购订单。政府计划通过多种协商渠道，积极支持更多韩国企业参与该项目。政府和公社方面将继续与美方开展定期协商，持续关注投资款拨付情况及项目推进进度。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121705820001300_P4.jpg&q=75" alt="当地时间12月16日，在美国华盛顿，韩国产业通商部长官金正官（右）会见美国商务部长霍华德·卢特尼克。 韩联社/产业通商部供图（图片严禁转载复制）"></div>
+
+当地时间12月16日，在美国华盛顿，韩国产业通商部长官金正官（右）会见美国商务部长霍华德·卢特尼克。 韩联社/产业通商部供图（图片严禁转载复制）
+
+值得关注的是，政府在韩美首脑会谈即将举行之际作出上述决定。在此之前，产业通商部长官金正官15日至17日访美，并同美国商务部长霍华德·卢特尼克会面。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
+
+
+---
+### 韩企圃美多冷冻紫菜包饭在华热销
+
+*2026-12-18 14:49｜张黎莉*
+
+韩联社首尔12月18日电 韩国食品企业圃美多18日表示，自在中国推出冷冻紫菜包饭产品之后，两年来的累计销量超过170万袋，按整条计算超过580万条。
+
+圃美多自2024年9月起在中国山姆开始销售韩式金枪鱼紫菜包饭。该产品最初在韩国生产后出口至中国，但自去年12月起转为本土产销，售价也随之下调。圃美多还对原有的金枪鱼紫菜包饭进行了改版升级，并推出了新品炸猪排紫菜包饭。
+
+据圃美多介绍，在产品改版升级之后至去年底，金枪鱼紫菜包饭的日均销量（按袋装计算）同比约增加134%。炸猪排紫菜包饭则通过京东、天猫和抖音等线上平台，以及物美、比优特等线下超市销售。
+
+圃美多近期在中国市场推出鸡肉拌饭之后，计划扩大除紫菜包饭之外的大米加工食品产品线。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002100881_01_i_P4.jpg&q=75" alt="资料图片：中国山姆会员商店货架上的圃美多紫菜包饭 圃美多供图（图片严禁转载复制）"></div>
+
+资料图片：中国山姆会员商店货架上的圃美多紫菜包饭 圃美多供图（图片严禁转载复制）
+
+zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
+
+
+---
+### 韩去年一般政府债务超7万亿元 占GDP比重创新高
+
+*2026-12-18 14:31｜尹洪京*
+
+韩联社世宗12月18日电 韩国去年一般政府债务（含央地政府债务和非营利公共机构债务）增加约156万亿韩元，总规模突破1400万亿韩元（约合人民币7.0126万亿元），占国内生产总值（GDP）的比重升至53.3%，创历史新高。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2020%2F10%2F15%2F02%2FPCM20201015000102990_P4.jpg&q=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
+
+韩国企划预算处18日发布包括上述内容的《2025会计年度一般政府债务和公共部门债务统计》报告。报告显示，去年一般政府债务为1427万亿韩元，较前一年增加156.2万亿韩元。一般政府债务占GDP比重为53.3%，较前一年上升3.8个百分点，创历史新高。分析认为，一般政府债务增加主要归因于政府两次追加编制补充预算，国库债券发行规模扩大。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2021%2F03%2F04%2FPYH2021030411730005200_P4.jpg&q=75" alt="资料图片：韩国土地住宅公社（LH）总部大楼 韩联社"></div>
+
+资料图片：韩国土地住宅公社（LH）总部大楼 韩联社
+
+同期，公共部门债务（含政府一般政府债务和非金融公共企业债务）为1912.3万亿韩元，较前一年增加173.7万亿韩元，占GDP的71.4%，较前一年上升3.6个百分点，规模与占比均创历史新高。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
+
+
+---
 ### 韩美元首将实现近一年半四度会晤 或主谈安全
 
 *2026-12-18 11:29｜李政芸*
@@ -16,7 +102,7 @@
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
 
 
 ---
@@ -26,7 +112,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月18日电 朝鲜职业女子足球队“我故乡”俱乐部将于下月赴美国参加2027年国际足联女子冠军杯。在朝美重启对话可能性犹存的情况下，美方是否会批准朝鲜女足队入境备受关注。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/06/02/PYH2026060203950004200_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：朝鲜中央电视台6月2日报道称，朝鲜国务委员会委员长金正恩前一天访问劳动党中央干部学校，出席建校80周年纪念活动。图为金正恩（后排居中）在活动上勉励日前在2025—2026赛季亚足联女子冠军联赛上夺冠的“我故乡”女足队球员和教练，并合影留念。 韩联社/朝鲜央视画面（图片仅限韩国国内使用，严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F06%2F02%2FPYH2026060203950004200_P4.jpg&q=75" alt="资料图片：朝鲜中央电视台6月2日报道称，朝鲜国务委员会委员长金正恩前一天访问劳动党中央干部学校，出席建校80周年纪念活动。图为金正恩（后排居中）在活动上勉励日前在2025—2026赛季亚足联女子冠军联赛上夺冠的“我故乡”女足队球员和教练，并合影留念。 韩联社/朝鲜央视画面（图片仅限韩国国内使用，严禁转载复制）"></div>
 
 资料图片：朝鲜中央电视台6月2日报道称，朝鲜国务委员会委员长金正恩前一天访问劳动党中央干部学校，出席建校80周年纪念活动。图为金正恩（后排居中）在活动上勉励日前在2025—2026赛季亚足联女子冠军联赛上夺冠的“我故乡”女足队球员和教练，并合影留念。 韩联社/朝鲜央视画面（图片仅限韩国国内使用，严禁转载复制）
 
@@ -36,13 +122,13 @@ lizhengyun@yna.co.kr
 
 外界普遍认为，鉴于伊朗国足球员今年6月至7月获签参加美加墨世界杯，美方拒绝朝鲜“我故乡”女足队入境的可能性不大。朝鲜女足队上一次访美还是在2003年9月至10月举行的第四届国际足联女足世界杯期间。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/05/24/PYH2026052410260004200_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：朝鲜中央电视台5月24日报道了朝鲜职业女子足球队“我故乡”俱乐部23日在韩国参加2025-2026赛季亚足联女子冠军联赛决赛并夺冠的消息。 韩联社/朝鲜央视截图（图片仅限韩国国内使用，严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F24%2FPYH2026052410260004200_P4.jpg&q=75" alt="资料图片：朝鲜中央电视台5月24日报道了朝鲜职业女子足球队“我故乡”俱乐部23日在韩国参加2025-2026赛季亚足联女子冠军联赛决赛并夺冠的消息。 韩联社/朝鲜央视截图（图片仅限韩国国内使用，严禁转载复制）"></div>
 
 资料图片：朝鲜中央电视台5月24日报道了朝鲜职业女子足球队“我故乡”俱乐部23日在韩国参加2025-2026赛季亚足联女子冠军联赛决赛并夺冠的消息。 韩联社/朝鲜央视截图（图片仅限韩国国内使用，严禁转载复制）
 
 今年5月，“我故乡”女足队曾访韩参加2025—2026赛季亚足联女子冠军联赛，先后击败韩国水原FC女子足球队和日本日视东京绿茵美人队，夺得冠军。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
 
 
 ---
@@ -52,7 +138,7 @@ lizhengyun@yna.co.kr
 
 韩联社利马12月17日电 正在秘鲁进行正式访问的韩国总统李在明17日在秘鲁总统藤森庆子的陪同下访问卡亚俄海军基地，表示将全力支持两国联合建造潜艇。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121802790001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月17日，在卡亚俄海军基地，韩国总统李在明发表讲话。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121802790001300_P4.jpg&q=75" alt="当地时间12月17日，在卡亚俄海军基地，韩国总统李在明发表讲话。 韩联社"></div>
 
 当地时间12月17日，在卡亚俄海军基地，韩国总统李在明发表讲话。 韩联社
 
@@ -60,7 +146,7 @@ lizhengyun@yna.co.kr
 
 藤森庆子表示，韩国是秘鲁的重要合作伙伴，舰艇交付仅是开端，双方今后还将推进潜艇联合建造。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121802760001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月17日，在秘鲁卡亚俄，韩国总统李在明（居中）在秘鲁总统藤森庆子的陪同下参观秘鲁海军基地。卡亚俄海军基地是秘鲁海军的主要基地，地处首都利马以西沿海地带。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121802760001300_P4.jpg&q=75" alt="当地时间12月17日，在秘鲁卡亚俄，韩国总统李在明（居中）在秘鲁总统藤森庆子的陪同下参观秘鲁海军基地。卡亚俄海军基地是秘鲁海军的主要基地，地处首都利马以西沿海地带。 韩联社"></div>
 
 当地时间12月17日，在秘鲁卡亚俄，韩国总统李在明（居中）在秘鲁总统藤森庆子的陪同下参观秘鲁海军基地。卡亚俄海军基地是秘鲁海军的主要基地，地处首都利马以西沿海地带。 韩联社
 
@@ -68,13 +154,13 @@ lizhengyun@yna.co.kr
 
 目前，两家公司正联合建造一艘远洋巡逻舰和一艘护卫舰，计划分别于2028年和2030年交付。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121802410001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月17日，在卡亚俄海军基地，在两国领导人见证下，韩国和秘鲁签署3份防务与造船领域谅解备忘录。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121802410001300_P4.jpg&q=75" alt="当地时间12月17日，在卡亚俄海军基地，在两国领导人见证下，韩国和秘鲁签署3份防务与造船领域谅解备忘录。 韩联社"></div>
 
 当地时间12月17日，在卡亚俄海军基地，在两国领导人见证下，韩国和秘鲁签署3份防务与造船领域谅解备忘录。 韩联社
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
 
 
 ---
@@ -84,13 +170,13 @@ lizhengyun@yna.co.kr
 
 韩联社利马12月17日电 正在秘鲁访问的韩国总统李在明17日同秘鲁总统藤森庆子举行会谈。他在会后发表联合新闻公报时表示，双方商定在过去15年的双边自贸协定（FTA）成果基础上，进一步深化贸易、产业、基础设施、关键矿产等领域的经济合作。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121801290001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子举行会谈。图为两位领导人发表联合新闻公报后合影。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121801290001300_P4.jpg&q=75" alt="当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子举行会谈。图为两位领导人发表联合新闻公报后合影。 韩联社"></div>
 
 当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子举行会谈。图为两位领导人发表联合新闻公报后合影。 韩联社
 
 李在明表示，双方签署了关于促进贸易合作的谅解备忘录（MOU），并将以此为契机重启高级别对话机制，进一步扩大双边贸易和投资。根据谅解备忘录，双方明年上半年举行FTA联合委员会会议，探讨FTA现代化转型。他还表示，韩方请求秘方为韩企积极参与当地主要建设项目予以关注和支持。关键矿产方面，双方将基于2024年签署的合作谅解备忘录，持续发掘后续合作措施，助力韩企顺利开展经营活动。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121801110001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子在会谈后发表联合新闻公报。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121801110001300_P4.jpg&q=75" alt="当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子在会谈后发表联合新闻公报。 韩联社"></div>
 
 当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子在会谈后发表联合新闻公报。 韩联社
 
@@ -98,7 +184,7 @@ lizhengyun@yna.co.kr
 
 李在明还介绍，双方商定基于人工智能（AI）等尖端技术在保护公民安全、民生领域深化合作。韩方根据关于气象气候合作的MOU，与秘方分享气象预测技术和经验。双方还商定加强AI合作、共同应对跨境犯罪，并为加强智慧农业和粮食安全奠定基础。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121800760001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月17日，在秘鲁总统府，李在明（左一）和藤森庆子（右一）举行大范围会谈。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121800760001300_P4.jpg&q=75" alt="当地时间12月17日，在秘鲁总统府，李在明（左一）和藤森庆子（右一）举行大范围会谈。 韩联社"></div>
 
 当地时间12月17日，在秘鲁总统府，李在明（左一）和藤森庆子（右一）举行大范围会谈。 韩联社
 
@@ -106,11 +192,11 @@ lizhengyun@yna.co.kr
 
 另外，两国领导人在会谈结束后共同发表了涵盖会谈主要成果的《韩秘联合声明》。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121800840001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月17日，在秘鲁总统府，李在明（右）和藤森庆子在欢迎仪式上握手致意。 韩联社/联合记者团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121800840001300_P4.jpg&q=75" alt="当地时间12月17日，在秘鲁总统府，李在明（右）和藤森庆子在欢迎仪式上握手致意。 韩联社/联合记者团（图片严禁转载复制）"></div>
 
 当地时间12月17日，在秘鲁总统府，李在明（右）和藤森庆子在欢迎仪式上握手致意。 韩联社/联合记者团（图片严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
 
 
 ---
@@ -120,7 +206,7 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div>
 
 韩秘领导人举行会谈 商定深化经贸与军工合作
 
@@ -132,7 +218,7 @@ KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
 
 KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div>
 
 韩秘领导人举行会谈 商定深化经贸与军工合作
 
@@ -166,7 +252,7 @@ KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
 
 2026年12月11日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div>
 
 韩秘领导人举行会谈 商定深化经贸与军工合作
 
@@ -184,13 +270,13 @@ KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
 
 锦绣山太阳宫是安放金日成和金正日遗体的场所。自金正日于2011年12月17日去世以来，除2022年外，金正恩每年都会在其忌日前后参谒锦绣山太阳宫。在金正日去世后的前三年，以及此后逢五、逢十的周年纪念日，朝鲜均在平壤举行中央追悼大会。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121802620004200_P4.jpg?w=1200&ssl=1&quality=75" alt="据朝中社12月18日报道，朝鲜国务委员长金正恩17日参谒锦绣山太阳宫，纪念已故国防委员会委员长金正日逝世15周年。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121802620004200_P4.jpg&q=75" alt="据朝中社12月18日报道，朝鲜国务委员长金正恩17日参谒锦绣山太阳宫，纪念已故国防委员会委员长金正日逝世15周年。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
 
 据朝中社12月18日报道，朝鲜国务委员长金正恩17日参谒锦绣山太阳宫，纪念已故国防委员会委员长金正日逝世15周年。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
 
 
 ---
@@ -244,7 +330,7 @@ lizhengyun@yna.co.kr
 
 2025年 韩国宪法裁判所（宪法法院）裁定罢免警察厅厅长赵志浩。赵志浩以参与内乱相关违宪行动遭弹劾，成为韩国宪政史上第一位被罢免的警察厅长。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
 
 
 ---
@@ -270,7 +356,7 @@ lizhengyun@yna.co.kr
 
 据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。图为朝鲜居民鞠躬默哀。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
 
 
 ---
@@ -294,7 +380,7 @@ lizhengyun@yna.co.kr
 
 当地时间12月16日，在美国亚利桑那纪念馆，姜信哲（左）和帕帕罗敬礼。 国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
 
 
 ---
@@ -322,7 +408,7 @@ lizhengyun@yna.co.kr
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
 
 
 ---
@@ -348,7 +434,7 @@ zhanglili456@yna.co.kr
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
 
 
 ---
@@ -368,7 +454,7 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 
 资料图片：友利银行（上）和渣打韩国第一银行标志 韩联社
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
 
 
 ---
@@ -388,7 +474,7 @@ lizhengyun@yna.co.kr
 
 韩拟对自华进口PVC悬浮树脂征收最高26%反倾销税
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div>
 
 韩秘领导人举行会谈 商定深化经贸与军工合作
 
@@ -416,47 +502,9 @@ Stray Kids世巡加场 共在31城开46场
 
 Stray Kids釜山游宣传视频播放量破千万
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218003300038_P1.jpg&q=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div>
 
 韩秘领导人举行会谈 商定深化经贸与军工合作
-
-
----
-### 股市收盘:KOSPI▲113.97
-
-*2026-12-17 15:33｜中文新闻组*
-
-KOSPI收盘报5153.66点，较前一交易日上升113.97点。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div>
-
-韩秘领导人举行会谈 商定深化经贸与军工合作
-
-
----
-### 股市收盘:KOSDAQ▲10.94
-
-*2026-12-17 15:33｜中文新闻组*
-
-KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div>
-
-韩秘领导人举行会谈 商定深化经贸与军工合作
-
-
----
-### 15：30外汇汇率:1美元=1344.8韩元
-
-*2026-12-17 15:30｜中文新闻组*
-
-韩元对美元汇率报1344.8，较前一交易日上升5.2韩元。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div>
-
-韩秘领导人举行会谈 商定深化经贸与军工合作
-
-15：30外汇汇率:1美元=1344.8韩元
 
 
 ---
@@ -475,8 +523,6 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121711800001300_P4.jpg&q=75" alt="12月17日，在仁川国际机场，新任外长任雄淳接受记者采访。 韩联社"></div>
 
 12月17日，在仁川国际机场，新任外长任雄淳接受记者采访。 韩联社
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人举行会谈 商定深化经贸与军工合作"></div><p align="center"><em>韩秘领导人举行会谈 商定深化经贸与军工合作</em></p>
 
 
 ---
@@ -550,7 +596,7 @@ lizhengyun@yna.co.kr
 
 韩美安保会议是两国防长讨论战权移交、延伸威慑等国防议题的例行协商机制。两位防长今年10月底在菲律宾商定12月举行双边会谈，并就明年初举行韩美安保会议达成一致。这是该会议自1998年以来时隔28年再次跨年度举行。据分析，双方在此次会谈上着力缩小在战权移交问题上的分歧。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217000100881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217000100881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）
 
@@ -750,28 +796,6 @@ lizhengyun@yna.co.kr
 
 
 ---
-### 韩国空军首次引进C-390大型运输机
-
-*2026-12-15 19:59｜张黎莉*
-
-韩联社首尔12月15日电 韩国空军15日表示，C-390大型运输机首次列装空军。韩军计划以此次引进的1号机为起点，在2027年底前共引进3架C-390。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215003600881_02_i_P4.jpg&q=75" alt="资料图片：C-390大型运输机 韩联社/空军供图（图片严禁转载复制）"></div>
-
-资料图片：C-390大型运输机 韩联社/空军供图（图片严禁转载复制）
-
-空军当天在京畿道的城南基地举行了C-390大型运输机1号机接装仪式。该运输机由巴西航空工业公司制造，最多可搭载26吨货物或80名兵力。货物舱长18.6米，宽3.45米，高2.96米，规模大于既有的C-130系列运输机。该运输机可根据任务要求，灵活调整座椅和货物装载空间布局。飞机是国内首架配备两台涡扇发动机的喷气式运输机，最大巡航速度可达每小时870公里。
-
-空军表示，C-390列装之后，可执行兵力、物资输送和支援海外派兵及救灾抢险等任务，进一步扩大运输战力运用范围。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121518520001300_P4.jpg&q=75" alt="12月15日，在城南基地，C-390大型运输机1号机接装仪式举行。图为空军参谋总长金俊昊发表致辞。 韩联社/空军供图（图片严禁转载复制）"></div>
-
-12月15日，在城南基地，C-390大型运输机1号机接装仪式举行。图为空军参谋总长金俊昊发表致辞。 韩联社/空军供图（图片严禁转载复制）
-
-zhanglili456@yna.co.kr
-
-
----
 ### 详讯：韩11月同比新增就业9.4万人 失业率2%
 
 *2026-12-16 08:40｜边龙珠*
@@ -789,6 +813,32 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F11%2FPYH2026111113540001300_P4.jpg&q=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
+
+
+---
+### 股市收盘:KOSPI▲113.97
+
+*2026-12-17 15:33｜中文新闻组*
+
+KOSPI收盘报5153.66点，较前一交易日上升113.97点。
+
+
+---
+### 股市收盘:KOSDAQ▲10.94
+
+*2026-12-17 15:33｜中文新闻组*
+
+KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
+
+
+---
+### 15：30外汇汇率:1美元=1344.8韩元
+
+*2026-12-17 15:30｜中文新闻组*
+
+韩元对美元汇率报1344.8，较前一交易日上升5.2韩元。
+
+15：30外汇汇率:1美元=1344.8韩元
 
 
 ---
@@ -895,38 +945,6 @@ KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 *2026-12-16 09:01｜中文新闻组*
 
 KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
-
-
----
-### 快讯：韩11月同比新增就业9.4万人
-
-*2026-12-16 08:00｜边龙珠*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F11%2FPYH2026111113540001300_P4.jpg&q=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
-
-资料图片：首尔一所大学的招聘信息公告栏 韩联社
-
-详讯：韩10月同比新增就业13.9万人 失业率2%
-
-详讯：韩9月同比新增就业11.3万人 失业率2%
-
-详讯：韩8月同比新增就业18.4万人 失业率2%
-
-
----
-### 股市收盘:KOSDAQ▲6.35
-
-*2026-12-15 15:33｜中文新闻组*
-
-KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
-
-
----
-### 股市收盘:KOSPI▼121.20
-
-*2026-12-15 15:32｜中文新闻组*
-
-KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
 
 ---

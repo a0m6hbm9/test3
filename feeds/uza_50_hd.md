@@ -388,19 +388,7 @@
 
 中国西北部发生5.8级地震，造成至少61人死亡。这场自然灾害对甘肃省居民点造成了严重破坏。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/16/ba610a0ddf2183746a55c613eadf425a_low.webp?w=1200&ssl=1&quality=75" alt="中国再次发生地震：62人死亡"></div><p align="center"><em>中国再次发生地震：62人死亡</em></p>
-
-
----
-### 共同努力，变革咸海地区的水资源治理
-
-*2026-03-02 14:05｜Sherzod Isayev*
-
-在水资源部举行的签约仪式标志着联合国开发计划署新的里程碑式项目“加强咸海地区水资源治理和应对气候变化的能力”正式启动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F19%2F33%2Fegqj8wO8NN7fpOv0jkxN2FQI1bIWQFVr_low.jpg&q=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话"></div>
-
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F16%2Fba610a0ddf2183746a55c613eadf425a_low.webp&q=75" alt="中国再次发生地震：62人死亡"></div><p align="center"><em>中国再次发生地震：62人死亡</em></p>
 
 
 ---
@@ -561,3 +549,15 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F25%2F09%2F11%2FKSkCGJ7WFgIGlZxCpijC6typbwAwyIky_low.jpg&q=75" alt="联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平"></div>
 
 联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平
+
+
+---
+### 第6轮：贾沃希尔·辛多罗夫执黑战胜现任世界冠军
+
+*2026-11-30 23:55｜Sherzod Isayev*
+
+在瑞士日内瓦举行的世界棋王争霸赛第6轮中，贾沃希尔·辛多罗夫执黑对阵现任世界冠军古克什·多马拉朱，展现了稳健的棋局。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F17%2Fa236e09fe79a6ea1ddc43d7f5b5bcb53_low.jpg&q=75" alt="辛达罗夫击败美国选手，阿卜杜萨托罗夫今天将与德国棋手交锋"></div>
+
+辛达罗夫击败美国选手，阿卜杜萨托罗夫今天将与德国棋手交锋

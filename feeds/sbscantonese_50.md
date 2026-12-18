@@ -1,3 +1,11 @@
+### 【AI 網絡攻擊第二波】零破綻電郵與仿聲騙案將急增？
+
+*2026-12-18 16:10*
+
+本地企業及政府部門持續遭受網絡攻擊導致客戶資料被盜，有人工智能專家擔心，黑客針對小市民個人的網騙與身份盜用的第二波攻勢，將在人工智能加持下變得更具頻密及更危險。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【超市網絡危機五日蝕 1.8 億】食品市場加價風險在所難免？
 
 *2026-12-18 14:14*
@@ -10,7 +18,7 @@ Woolworths 遭網絡攻擊後，五日內錄得近1.8億元的銷售額虧損，
 
 *2026-12-18 13:13*
 
-聖誕新年假期來臨，多地對交通違例實施雙倍扣分。另外，昆州放寬「死火燈」使用規定，以提高道路安全。 #sbsaudiopodcast #sbscantonese #cantonese
+聖誕新年假期來臨，多地對交通違例實施雙倍扣分。另外昆州放寬「死火燈」使用規定，以提高道路安全。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -22,11 +30,11 @@ Woolworths 遭網絡攻擊後，五日內錄得近1.8億元的銷售額虧損，
 
 
 ---
-### 三個工會聯手向澳航施壓 聖誕航班或受影響
+### 三工會聯手向澳航施壓 聖誕航班或受影響
 
 *2026-12-18 10:58*
 
-部份前往東岸及偏遠地區機場的旅客，行程可能會受今次工業行動影響。 #sbsaudiopodcast #sbscantonese #cantonese
+部份前往東岸及偏遠地區機場的旅客，行程可能受今次工業行動影響。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -387,11 +395,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-14 11:15*
 
 2026 年 12 月 14 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【41%中國製造】澳洲11月中國製新車銷量按年倍增
-
-*2026-12-14 11:02*
-
-澳洲今年 11 月每售出 10 輛新車，有 4 輛在中國製造，佔整體新車銷量 41%。最暢銷車款是哪款？ #sbsaudiopodcast #sbscantonese #cantonese

@@ -1,10 +1,86 @@
+### 5类雇主及职位豁免呈报职缺 · 拉马南：兼顾企业营运需求
+
+*2026-12-18 13:17｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fedf47e6bc9a2d697e0e885e09d60cf1167e0cdf1c5c00&q=75"></div>
+
+（吉隆坡18日马新社讯）人力资源部长拿督斯里拉马南宣布，自2027年1月2日起，5个类别获得豁免义务向社险机构呈报职位空缺。
+
+他说，这个5个豁免类别包括雇员少于75人的制造业雇主、雇员少于30人的其他领域雇主、家庭帮佣的职缺或新增职位，以及合约期限不超过3个月的短期合约职位。
+
+他今日发文告说，豁免范围也涵盖马来西亚职业分类标准（MASCO）第5至第9主要职业组别的职缺或新增职位，包括服务与销售人员、农业、林业、畜牧业及渔业熟练员工；技工及相关手工业人员、工厂设备和机器操作员与装配员，以及基础劳务人员。
+
+“所有雇主，包括豁免类别的雇主，在聘用外籍员工填补有关职位前，还必须通过MYFutureJobs平台向社险机构呈报职缺或新增职位。
+
+“这项决定充分考量雇主规模、工作性质和企业营运需求，并认真看待雇主对这项呈报义务所提出的意见和顾虑。”
+
+拉马南指出，呈报职缺的义务旨在扩大国人的就业机会，并协助雇主物色合适的人选，而非加重任何一方的负担。
+
+他说，加强就业配对的努力，不应仅以失业率作为评估依据，而是必须结合就业状况和技能匹配程度加以评估。
+
+因此，上述5类豁免旨在兼顾扩大劳动力市场服务覆盖范围的需求，以及确保雇主的业务营运顺畅。
+
+拉马南说，若雇主有任何疑问，可查阅所属雇主类别和所提供的职位类别，也可联系社险机构，以了解2017年就业保险制度及就业服务法令（800法令）第45F（1）条文下，适用于自身的呈报义务。
+
+“社险机构人员随时准备提供指导与协助。我也强调，第45F（1）条文下的惩罚规定，将仅作为最后手段。
+
+他表明，当局将优先采取指导、教育、劝导和协商的方式解决任何问题，以实现双赢局面。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium&q=75"></div>
+
+標籤：5类雇主及职位豁免呈报职缺 · 拉马南：兼顾企业营运需求、news malaysia
+
+
+---
+### 黄金投资案：查涉案“拿督”勋衔真伪 · 分阶传召更多网红助查
+
+*2026-12-18 12:58｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F793a19b2b7afbaff2995420d7a0a47106b20ece8508f7&q=75"></div>
+
+（吉隆坡18日马新社讯）警方正调查连锁金店“斯里士曼丹”（Sri Semantan）涉嫌非法黄金投资案中，数名被指拥有“拿督”勋衔的涉案人士，并将分阶段传召另外数名网红协助调查。
+
+武吉阿曼警察总长秘书处反洗黑钱罪案调查组（AMLA）主任拿督法兹利山指出，警方正在核查他们的“拿督”勋衔真伪。
+
+“这几人被称为拿督，但‘拿督’勋衔是否属实，我们有必要先展开调查和查证，不排除他们以勋衔为幌子欺骗受害者。”
+
+他今日在吉隆坡敦拉萨路反洗黑钱办公室召开记者会时，这么说。
+
+关于网红被指涉案一事，法兹利山证实，继早前逮捕一名网红后，警方也已锁定另外数人，并将分阶段传召他们助查。
+
+他说，自本月10日以来被捕的27人当中，已有13人获准延扣，其余人士的延扣申请正在处理中，其中该名网红已于今日获准延扣。
+
+法兹利山指出，警方也已鉴定并传召涉案公司的数名领导层和高层管理人员，包括目前身在国外的人士，要求他们现身助查。
+
+“我们至今已收到他们的正面回应，进一步进展将适时公布。”
+
+他透露，警方已冻结涉案人士位于巴生谷以外的3块土地和一栋独立式洋房，总值估计达65万令吉。
+
+他说，若证实嫌犯在海外拥有的资产源自非法活动所得，警方也将毫不犹豫地援引反洗黑钱法令的域外管辖条文，采取冻结资产的行动。
+
+谈及行动最新起获的物品，法兹利山说，警方于本月16日下午2时30分，在首都一个场所展开进一步搜查，发现32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。
+
+“警方也起获168枚银戒指、5条金黄色手链、5枚戒指、2个吊坠和2只相信是黄金制成的金黄色耳环，还有数份该公司相关文件，以协助调查。”
+
+他说，根据武吉阿曼商业罪案调查部提供的资料，截至昨日，警方共接获135宗有关上述投资计划的投报。
+
+法兹利山也驳斥社媒流传警方拒绝受理受害者投报的说法，并强调任何人都有权按照程序规定，到任何一间警局报案。
+
+他也呼吁其他受害者挺身报案，以便警方展开全面调查，并说明此案涉及两项独立调查，即由商业罪案调查部负责调查诈骗罪行，以及由反洗黑钱办公室负责调查洗黑钱罪行，之后再将案件提交律政署。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium&q=75"></div>
+
+標籤：黄金投资案：查涉案“拿督”勋衔真伪 · 分阶传召更多网红助查、news malaysia
+
+
+---
 ### 阿邦佐维持副手阵容 · 3副总理今宣誓就任
 
 *2026-12-18 11:56｜BERNAMA*
 
 阿邦佐维持副手阵容 · 3副总理今宣誓就任
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa&q=75"></div>
 
 （古晋18日马新社讯）拿督阿玛道格拉斯、拿督阿玛阿旺登雅，以及拿督阿玛沈桂贤医生今日宣誓为砂拉越副总理，继续成为砂总理拿督巴丁宜阿邦佐哈里的副手。
 
@@ -22,11 +98,11 @@
 
 RelatedNews Recommended
 
-推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用
+5类雇主及职位豁免呈报职缺 · 拉马南：兼顾企业营运需求
 
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
+黄金投资案：查涉案“拿督”勋衔真伪 · 分阶传召更多网红助查
 
-AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
+MCMC研究MakerLab拨款申请 · 张念群：扩大STEM教育机会
 
 標籤：阿邦佐维持副手阵容 · 3副总理今宣誓就任、news malaysia
 
@@ -36,7 +112,7 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 *2026-12-17 17:44｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/14d1ef76c3b45aafea1688f8dd8eba916a27ca56dbd48?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F14d1ef76c3b45aafea1688f8dd8eba916a27ca56dbd48&q=75"></div>
 
 （道北17日马新社讯）内政部长拿督斯里赛夫丁说，连锁金店“斯里士曼丹”（Sri Semantan）涉嫌非法黄金投资计划的逮捕行动，仍在持续展开。
 
@@ -68,81 +144,41 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已被调回警队，在全国警察总长办公室属下服务。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：内长：黄金投资案逮捕未结束 · 以民泰南购地警方续加强监控、news malaysia
 
 
 ---
-### 贪污贩毒走私一律依法查办 · 安华：不因身居高位而例外
+### MCMC研究MakerLab拨款申请 · 张念群：扩大STEM教育机会
 
-*2026-12-17 15:53｜BERNAMA*
+*2026-12-18 13:20｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/657f7a00e39717b763902cb135f677016b2394f07d95a?w=1200&ssl=1&quality=75"></div>
+MCMC研究MakerLab拨款申请 · 张念群：扩
 
-（莎阿南17日马新社讯）首相拿督斯里安华强调，涉及贪污、贩毒和违禁品走私集团的案件，必须依法采取行动，即便是涉及大人物也不例外。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3cc9adff700962a7a602853b9be939485fd584b17990a&q=75"></div>
 
-他说，迄今已有数百人被捕，当局已援引2012年国安罪行（特别措施）法令（SOSMA）等法律展开调查，调查对象也包括私会党。
+（北海18日马新社讯）通讯部副部长张念群说，通讯及多媒体委员会正研究槟城民主行动党峇眼国会议员林冠英的拨款申请，以推动创客实验室（MakerLabs）的建设。
 
-“我们对涉及贪污的大人物采取行动，包括身居高位、拥有丹斯里和拿督勋衔的人士……有人认为不应该这么做，应该给予同情，因为他们过去也有功劳。
+她今日造访位于峇眼的槟城科学圈（PSC@Bagan）的MakerLab营运中心，并赞扬PSC所推行的倡议，不仅在中心内提供学习设施，也积极在全国各地学校推行科学、技术、工程和数学（STEM）教育外展计划，包括沙巴州。
 
-“谁不曾有过贡献？人人都有过贡献，无论是抢劫、打人、杀人还是贪污者，都曾有过贡献。但国有国法，必须根据个别案件的情况，依法行事。”
+“我相信，联邦政府和州政府与作为非政府组织（NGO）的PSC继续合作，能够让更多学生受惠。”
 
-他今日为2026年全国公共服务改革大会主持开幕，在会上致词时时这么说。
+她对记者说，及早教育有助于培养具备高技能的新一代，以满足工业领域的人才需求，尤其槟城是半导体工业的重要枢纽，上述设施也有助于扩大相关领域的教育机会，尤其是让半城乡地区的学生受惠。
 
-安华指出，导致问题发生的种种漏洞必须立即解决，例如马来西亚皇家空军设施被滥用于运毒案。
+PSC在北海拿督哈芝阿末巴达威礼堂设有威省首个分支中心（PSC@Bagan），作为北海及北马区的STEM与MakerLab运营中心。
 
-“这不是空军的问题，而是一些人的问题，因此我们的制度必须迅速加强管制。
+较早前，她花了约一小时参观该中心提供的各项设施及学习活动，并与PSC管理层举行交流会议。
 
-“隶属财政部的大马皇家关税局，数以千计的关税局官员都尽忠职守，但一个犯罪集团只需7、8个人，就足以突破监管防线、钻制度漏洞，甚至使本区域的主要港口沦为走私活动的温床。”
+出席者包括林冠英，以及槟城港务委员会主席拿督杨顺兴。
 
-首相说，尽管国内各港口的筛查机制已作出调整，但仍有监管漏洞的报告。
+另一方面，林冠英说，他计划在明年于峇眼国会议席范围内的21所中小学设立MakerLab，并在政府支持下，让学生能够实际应用STEM知识。
 
-安华说，公共服务领域出现的背信行为，如大马教育文凭（SPM）考试泄题和空军设施遭利用运毒案，不仅是恶劣行径，对其他尽忠职守的公务员也不公平。
+MakerLab是一种创意学习空间，让学生通过机器人技术、编程及3D打印等活动，实际应用STEM知识。
 
-他促请民众别忘了肯定那些真诚服务、竭尽所能履责的公务员，并给予他们公平的评价，不能让这些背信行为抹杀整个公共服务体系的功绩和付出。
+他说，扩大STEM教育必须符合3A概念，即资源可获得、教育可及、费用可负担，确保学生享有公平的教育机会。
 
-针对默迪卡民调中心最新调查显示，选民对首相表现的满意度，从今年8月的50%上升至11月至12月期间的56%，安华向记者回应说：“努力工作，还要继续努力工作，这才是最重要的。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：贪污贩毒走私一律依法查办 · 安华：不因身居高位而例外、news malaysia
-
-
----
-### 质问动机是争权或政策分歧 · 安华：策动政变应到此为止
-
-*2026-12-17 14:32｜BERNAMA*
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990?w=1200&ssl=1&quality=75"></div>
-
-（莎阿南17日马新社讯）首相拿督斯里安华说，我国已经为各种纷扰感到疲惫不堪，任何企图策动政变的行动应到此为止，以便政府能在剩下约一年的任期履行人民赋予的委托。
-
-他说，涉及上述企图的人士从未说明其行动背后的理由，究竟是因为不认同政府政策，还是政府在落实政府议程方面有不足之处。
-
-“几天前，国内再次传出有人企图以俗称‘戳穿屋顶’的方式夺权，但正式说法是企图推翻政府。
-
-“感谢真主，党内大多数人或我国人民都认为，既然我们还有大约一年的委托，就让我们好好履行。
-
-“我们已经为各种纷扰感到疲惫不堪。这么做究竟为了什么？是因为不认同政策？因为施政议程落实不足？
-
-“还是纯粹为了争夺权力而动用各种手段？究竟为了什么？他们从未作出解释。”
-
-他今日为2026年全国公共服务改革大会主持开幕，在会上致词时时这么说。
-
-出席者包括通讯部长拿督斯里法米、高等教育部长拿督斯里赞比里、种植及原产业部长拿督斯里诺莱妮阿末、政府首席秘书丹斯里三苏阿兹里，以及公共服务局总监拿督阿都哈林。
-
-安华说，他昨日觐见国家元首苏丹依布拉欣陛下长达3小时期间，也向陛下解释此事。
-
-此外，他强调，首相肩负重大责任，必须树立良好榜样，维护价值观和品德，并善待公务员。
-
-“我和同僚们……我们都尽最大努力，感谢真主，尽管期间出现各种纷扰，但过去4年来，我们仍能平稳、安宁地领导国家。”
-
-他说，尽管首相和部长可能更替，但作为国家支柱的公共服务体系必须受到维护，以提升国家地位。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：质问动机是争权或政策分歧 · 安华：策动政变应到此为止、news malaysia
+標籤：MCMC研究MakerLab拨款申请 · 张念群：扩大STEM教育机会、news malaysia
 
 
 ---
@@ -170,13 +206,11 @@ AKPS总监职位目前仍悬空，此前担任该职的拿督斯里苏海利已�
 
 RelatedNews Recommended
 
-推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用
+5类雇主及职位豁免呈报职缺 · 拉马南：兼顾企业营运需求
 
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
+黄金投资案：查涉案“拿督”勋衔真伪 · 分阶传召更多网红助查
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
-阿邦佐维持副手阵容 · 3副总理今宣誓就任
+MCMC研究MakerLab拨款申请 · 张念群：扩大STEM教育机会
 
 標籤：砂盟挺团结政府至任期届满 · 阿都卡林：政治稳定利招资、news malaysia
 
@@ -220,8 +254,6 @@ RelatedNews Recommended
 
 他祈愿当地居民平安，并希望任何水灾事故都不会造成财物受损和人命伤亡。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：政府资讯传达求浅白 · 法米：明年强化沟通、news malaysia
 
 
@@ -250,13 +282,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用
+5类雇主及职位豁免呈报职缺 · 拉马南：兼顾企业营运需求
 
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
+黄金投资案：查涉案“拿督”勋衔真伪 · 分阶传召更多网红助查
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
-阿邦佐维持副手阵容 · 3副总理今宣誓就任
+MCMC研究MakerLab拨款申请 · 张念群：扩大STEM教育机会
 
 標籤：安华：ASB派息创7年新高 · 每单位6仙总额113亿令吉、news malaysia
 
@@ -287,8 +317,6 @@ RelatedNews Recommended
 “这是因为人民是根据自身感受来评估，而非根据他们所阅读的内容。”
 
 他说，大会将通过6场论坛及与各州政府秘书举行的全体会议，讨论公务员尤其是前线人员实际面对的困难。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：减少民众重复跑柜台办事 · 三苏促检讨程序定下目标、news malaysia
 
@@ -322,49 +350,7 @@ RelatedNews Recommended
 
 印尼国家警察总长苏尤迪阿里奥将军指出，这两个集团涉嫌与马来西亚的毒品供应商有关联，警方也已确认一名化名“Mr. G”的大马公民，怀疑他向东爪哇的集团供应冰毒。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：马印联手追查跨国贩毒网络 · 胡仙：“Mr G”身份有待确认、news malaysia
-
-
----
-### 回顾森州过去纷争与挑战 · 依斯迈呈财案时一度哽咽
-
-*2026-12-17 12:22｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F135812421102e95ef41f976d5b5e8dcf6b236365b839a&q=75"></div>
-
-（芙蓉17日马新社讯）森美兰州务大臣拿督斯里依斯迈拉欣今日终于提呈任内首份财案，在谈及州政府过去面对各种挑战和纷争时，忍不住哽咽。
-
-他在提呈森州2027年财案预算案时形容，能走到今天这一步并不容易，因为过去经历了多个考验州领导层耐心与坚韧的事件。
-
-“事实上，走到今天这一刻并不容易。今年发生了各种事件，考验着我们的坚韧、耐心和领导能力。
-
-“森美兰州经历了不确定性和纷争，考验着领导层、制度以及州行政管理的稳定。”
-
-同样感触涌上心头的还包括宁宜州议员拿督莫哈末费沙，他因受到演词触动而拭泪，其他州议员也展现团结，与州务大臣同在。
-
-依斯迈说，尽管面对重重挑战，有一件事始终没有改变，那就是治理州属的责任和对人民的担当必须继续履行。
-
-“州政府行政工作必须持续，发展不能停顿，人民福祉也不能受到忽视。”
-
-大臣强调，领导能力不只是在局势平稳、一切按计划进行时受到评估，领导人的坚定意志，反而是在面对困难时才得以彰显。
-
-他说，每一个获委任的职位不仅是一份荣誉，也伴随着必须以清醒的认知、公平和智慧履行的托付与责任。
-
-“感谢真主，在真主的允许下，我们今天重新全神贯注于更宏大的议程，即州属的未来和人民的福祉。”
-
-在投资方面，森美兰州于2025年录得191亿令吉投资额；截至2026年第三季度，则录得100亿2000万令吉投资额，涉及131项计划，并有望创造3975个就业机会。
-
-他说，州政府将继续加强经济发展，通过增加战略性投资，尤其是电气与电子、制药、食品科技及航空航天等高影响力领域的投资，进一步巩固经济。
-
-依斯迈说，过去经历的各种挑战应成为借鉴，以加强合作，并以稳定、进步和繁荣为目标，推动森美兰州向前发展。
-
-森州政府今日提呈总额7亿令吉的2027年平衡预算案，其中税收收入为2亿3879万令吉、非税收收入为3亿8779万令吉，以及非收入项目所得7342万令吉。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：回顾森州过去纷争与挑战 · 依斯迈呈财案时一度哽咽、news malaysia
 
 
 ---
@@ -404,8 +390,6 @@ RelatedNews Recommended
 
 法米指出，上述方式旨在确保人民更深入了解政府所推行的各项举措。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：冀马新社新领导层强化电台电视台 · 法米要求《国家对话》走出演播厅、news malaysia
 
 
@@ -430,47 +414,45 @@ RelatedNews Recommended
 
 她指出，人资部将通过职安局，持续加强与大马建筑师协会和建筑业利益相关方的合作，确保有关条例的执行达到预期目标，即营造更安全的工作环境。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：建筑业职安条例暂采审慎执法 · 人资部：宽限至明年6月30日、news malaysia
 
 
 ---
-### 水灾治理不能全赖NADMA · 阿末扎希促州政府加强协调
+### 回顾森州过去纷争与挑战 · 依斯迈呈财案时一度哽咽
 
-*2026-12-17 11:52｜BERNAMA*
+*2026-12-17 12:22｜BERNAMA*
 
-水灾治理不能全赖NADMA · 阿末扎希促
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F135812421102e95ef41f976d5b5e8dcf6b236365b839a&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F088527854ca14c940a5399b5d784c8056943a5856e14f&q=75"></div>
+（芙蓉17日马新社讯）森美兰州务大臣拿督斯里依斯迈拉欣今日终于提呈任内首份财案，在谈及州政府过去面对各种挑战和纷争时，忍不住哽咽。
 
-（吉隆坡17日马新社讯）副首相拿督斯里阿末扎希提醒各州政府，不应在应对水灾问题上袖手旁观，或将责任全数推卸给国家灾难管理机构（NADMA）。
+他在提呈森州2027年财案预算案时形容，能走到今天这一步并不容易，因为过去经历了多个考验州领导层耐心与坚韧的事件。
 
-他说，州政府必须与州层面相关机构协调行动，解决水灾的根源问题，尤其是反复发生水灾的地区。
+“事实上，走到今天这一刻并不容易。今年发生了各种事件，考验着我们的坚韧、耐心和领导能力。
 
-“例如，某个州属发生闪电水灾，一年内恰巧发生两三次，结果却将过错和矛头指向NADMA。
+“森美兰州经历了不确定性和纷争，考验着领导层、制度以及州行政管理的稳定。”
 
-“但实际上，协调工作必须由州政府与州级机构进行，因此千万别推卸责任。”
+同样感触涌上心头的还包括宁宜州议员拿督莫哈末费沙，他因受到演词触动而拭泪，其他州议员也展现团结，与州务大臣同在。
 
-他今日在国会上议院会议问答环节，回答仄阿里亚斯上议员的附加提问，即防洪计划下各项工程的成效评估和维护情况，以及政府如何应对防洪工程竣工后仍频频发生水灾的地区。
+依斯迈说，尽管面对重重挑战，有一件事始终没有改变，那就是治理州属的责任和对人民的担当必须继续履行。
 
-阿末扎希指出，评估防洪工程时，除了拨款开销，也必须纳入工程维护情况，以及减少水灾反复发生的实际成效。
+“州政府行政工作必须持续，发展不能停顿，人民福祉也不能受到忽视。”
 
-他说，河流问题、沟渠阻塞、削山和缺乏规划的发展，都是制定长期治水方案时必须考量的因素。
+大臣强调，领导能力不只是在局势平稳、一切按计划进行时受到评估，领导人的坚定意志，反而是在面对困难时才得以彰显。
 
-针对拿督梁金福上议员询问为何可预测的东北季候风来袭，水灾却还是造成人命伤亡，阿末扎希说，通过与气象局合作推行的预警系统，当局可在水位上涨前3至4天发出疏散通知。
+他说，每一个获委任的职位不仅是一份荣誉，也伴随着必须以清醒的认知、公平和智慧履行的托付与责任。
 
-他说，遵循预警指示有助于降低人命伤亡和重要文件遗失的风险，惟仍有部分居民来不及撤离，或拒绝撤离。
+“感谢真主，在真主的允许下，我们今天重新全神贯注于更宏大的议程，即州属的未来和人民的福祉。”
 
-有鉴于此，他呼吁上议员给予配合，走入水灾高风险地区，协助提高居民的防灾醒觉意识，敦促他们遵循预警指示，及早撤离。
+在投资方面，森美兰州于2025年录得191亿令吉投资额；截至2026年第三季度，则录得100亿2000万令吉投资额，涉及131项计划，并有望创造3975个就业机会。
 
-阿末扎希回答莫哈末哈斯比上议员有关应对东北季候风的准备工作，以及登嘉楼防洪工程进展的提问时说，目前有4项工程处于实施前阶段，另有3项正在施工，而政府今年也拨款970万令吉展开河流修复工程，以降低该州的水灾风险。
+他说，州政府将继续加强经济发展，通过增加战略性投资，尤其是电气与电子、制药、食品科技及航空航天等高影响力领域的投资，进一步巩固经济。
 
-能源及水务转型部早前指出，根据过去3年至少发生3次水灾的记录，全国共鉴定3045个水灾热点，其中吉兰丹最多，达609个，第二和第三的则是彭亨（572个）和登嘉楼（460个）。
+依斯迈说，过去经历的各种挑战应成为借鉴，以加强合作，并以稳定、进步和繁荣为目标，推动森美兰州向前发展。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
+森州政府今日提呈总额7亿令吉的2027年平衡预算案，其中税收收入为2亿3879万令吉、非税收收入为3亿8779万令吉，以及非收入项目所得7342万令吉。
 
-標籤：水灾治理不能全赖NADMA · 阿末扎希促州政府加强协调、news malaysia
+標籤：回顾森州过去纷争与挑战 · 依斯迈呈财案时一度哽咽、news malaysia
 
 
 ---
@@ -509,8 +491,6 @@ RelatedNews Recommended
 本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -560,8 +540,6 @@ RelatedNews Recommended
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
@@ -586,13 +564,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用
+5类雇主及职位豁免呈报职缺 · 拉马南：兼顾企业营运需求
 
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
+黄金投资案：查涉案“拿督”勋衔真伪 · 分阶传召更多网红助查
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
-阿邦佐维持副手阵容 · 3副总理今宣誓就任
+MCMC研究MakerLab拨款申请 · 张念群：扩大STEM教育机会
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -604,7 +580,7 @@ RelatedNews Recommended
 
 推槟城港口私人5G试点计划 · 张念群
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
 
 （北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
 
@@ -628,8 +604,6 @@ RelatedNews Recommended
 
 “在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用、news malaysia
 
 
@@ -640,7 +614,7 @@ RelatedNews Recommended
 
 安华：年拨10亿仍不足应付债务 · 联
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21edde5231f35db2a111cfd253b88854649baaf0c92ce&q=75"></div>
 
 （莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
 
@@ -659,10 +633,6 @@ RelatedNews Recommended
 首相坦言，我国公共服务体系并不完善，因此，自他执政4年以来，政府已检讨多项服务制度，以完善整体架构，包括退休制度，以及调整护士等特定群体的津贴。
 
 不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
 
@@ -704,10 +674,6 @@ SOURCE: GTC Global Trade Capital Co. Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：表彰年度成就、news malaysia
 
 
@@ -726,10 +692,6 @@ AWING 深耕越南十年后战略焕新，推出
 
 AWING 的生态体系由四大商业解决方案构成：
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
 
 
@@ -740,7 +702,7 @@ AWING 的生态体系由四大商业解决方案构成：
 
 MIMOS研发转为市场导向 · 科技创新须
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236&q=75"></div>
 
 （吉隆坡17日马新社讯）大马微电子系统有限公司（MIMOS）正进行战略转型，从以科技为中心的研究与开发（R&D）模式，转向以市场为导向的模式，确保其创新成果能解决工业界及公众面对的实际问题。
 
@@ -774,10 +736,6 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 “研究的成功不能单凭专利、原型或已完成项目的数量来衡量。真正的成功在于科技获得实际应用，为人民生活带来正面改变、提升工业竞争力，以及建设国家能力。”
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
 
 
@@ -788,7 +746,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 税收局：停用纸本CP55表格·明年7月起M
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/e2748acefd84951674bac42796e7fe045e7c3ef749e1b?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
 
 （布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
 
@@ -810,10 +768,6 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
 
 
@@ -824,7 +778,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 KTMB明年放眼110趟专列包车·跨境路线
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78&q=75"></div>
 
 （吉隆坡15日马新社讯）马来亚铁道公司（KTMB）放眼明年提供110趟特别列车及包车服务，并计划将跨境路线延伸至泰国素叻他尼（Surat Thani）。
 
@@ -848,10 +802,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 谈及定时客运列车与货运列车共用轨道运能，他说，KTMB正重新编排路线，并投资运能管理系统，以在不影响日常运作的情况下，平衡供需。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼、news malaysia
 
 
@@ -860,7 +810,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-14 17:38｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/85db4b63218ebbd80b600131d71ea4576b1f86010ed50?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F85db4b63218ebbd80b600131d71ea4576b1f86010ed50&q=75"></div>
 
 （哥打峇鲁14日马新社讯）经济部长阿克玛纳斯鲁拉说，东海岸铁路（ECRL）项目具备为吉兰丹中小企业家创造更多开拓州外市场机会的潜力，从而减少他们对当地市场的依赖。
 
@@ -890,10 +840,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 东铁每周一至周四每天提供12个班次，两个方向各有6趟；周五至周日则增加至每天16个班次，两个方向各有8趟，运营时间从早上6时至午夜12时。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场、news malaysia
 
 
@@ -902,7 +848,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-14 18:50｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c1ff602820694b91db0b6372e1d457e96b1f73db2a7f7?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc1ff602820694b91db0b6372e1d457e96b1f73db2a7f7&q=75"></div>
 
 （吉隆坡14日马新社讯）政府放眼通过“由马来西亚制造”（Made by Malaysia）议程推动工业转型，助力更多本地企业拥有自主知识产权（IP）、品牌和研发能力，以提升国家经济的附加值和多元化程度。
 
@@ -934,10 +880,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 此外，大马设计理事会（MRM）也肩负协助本地企业，尤其是中小型企业建立自主品牌形象、提升产品品质和竞争力的职责，并推动企业从原始设备制造（OEM）模式，转向自主品牌制造（OBM）模式。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：政府推“由大马制造” 议程·冀本地企业拥自主IP品牌、news malaysia
 
 
@@ -946,7 +888,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-11 12:54｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75"></div>
 
 （布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 
@@ -968,10 +910,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia
 
 
@@ -980,7 +918,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-11 10:28｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&q=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华今日在首相署，与塔吉克斯坦总统拉赫蒙举行四眼会谈。
 
@@ -1002,10 +940,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作、news malaysia
 
 
@@ -1026,15 +960,11 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+5类雇主及职位豁免呈报职缺 · 拉马南：兼顾企业营运需求
 
-推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用
+黄金投资案：查涉案“拿督”勋衔真伪 · 分阶传召更多网红助查
 
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
-阿邦佐维持副手阵容 · 3副总理今宣誓就任
+MCMC研究MakerLab拨款申请 · 张念群：扩大STEM教育机会
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1065,10 +995,6 @@ RelatedNews Recommended
 安华昨日在联合记者会上说，应拉赫蒙邀请，他计划于明年初对塔吉克展开正式回访。
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：拉赫蒙结束访问离马、news malaysia
 
@@ -1110,10 +1036,6 @@ RelatedNews Recommended
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
 
@@ -1139,10 +1061,6 @@ RelatedNews Recommended
 他也呼吁两国善用拉赫蒙丰富的区域领导经验，造福国际社会更广泛范围。
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
@@ -1180,10 +1098,6 @@ RelatedNews Recommended
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
 
@@ -1211,10 +1125,6 @@ RelatedNews Recommended
 军方同时起获多支枪械和其他装备，包括M16步枪、IWI Galil ACE-N 22步枪、M4榴弹发射器、3支手枪、手枪弹匣、3件防弹背心和一把巴冷刀。
 
 沙巴警察总监拿督维克多桑乔斯说，上述7名菲律宾公民被延扣4天至本星期日，警方援引1960年军火法令第8（a）条文，即在没有合法军火执照或准证的情况下，持有、保管、控制、携带或使用军火或弹药罪行，调查此案。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制、news malaysia
 
@@ -1247,10 +1157,6 @@ Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯
 sarah.nicklin@henleyglobal.com
 
 SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia
 
@@ -1452,10 +1358,6 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 
 注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
 
 
@@ -1487,10 +1389,6 @@ YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综�
 YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
 
 SOURCE: YYForce Inc.
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：YYForce Inc. (NASDAQ: YFOR) 宣布回购 75、748 股 A 类普通股、news malaysia
 
@@ -1542,10 +1440,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia
 
 
@@ -1582,15 +1476,11 @@ SOURCE: Dorsett Kai Tak, Hong Kong --BERNAMA
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+5类雇主及职位豁免呈报职缺 · 拉马南：兼顾企业营运需求
 
-推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用
+黄金投资案：查涉案“拿督”勋衔真伪 · 分阶传召更多网红助查
 
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
-阿邦佐维持副手阵容 · 3副总理今宣誓就任
+MCMC研究MakerLab拨款申请 · 张念群：扩大STEM教育机会
 
 標籤：香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖、news malaysia
 
@@ -1626,15 +1516,11 @@ SOURCE: Space42 PLC --BERNAMA
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
+5类雇主及职位豁免呈报职缺 · 拉马南：兼顾企业营运需求
 
-推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用
+黄金投资案：查涉案“拿督”勋衔真伪 · 分阶传召更多网红助查
 
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
-
-阿邦佐维持副手阵容 · 3副总理今宣誓就任
+MCMC研究MakerLab拨款申请 · 张念群：扩大STEM教育机会
 
 標籤：Space42 与 Viasat 携手成立 Equatys、news malaysia
 
@@ -1655,9 +1541,5 @@ RS Hyper 专为最大限度提高空间受限型仓库环境中的吞吐量而�
 除了出色的吞吐能力，该系统还通过多层防坠保护机制，将最大下降距离限制在仅 50 毫米，从而有助于保障高频作业流程中的运营安全。同时，RS Hyper 采用模块化架构，可简化维护流程、加快部件更换速度，并降低长期运营成本。
 
 RS Hyper 在高并发作业、路径密度、取货效率、运营安全和工业设计等方面实现了多项技术突破：
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/381dea45dfba6e5f9dc383c3d88b9d9a6b24aecd270fa-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：彰显紧凑空间内的高吞吐能力、news malaysia

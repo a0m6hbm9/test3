@@ -4094,7 +4094,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「養生時
 
 《處理身後事，帶您看喪葬津貼及補助有哪些？》
 
-<div align="center"><img src="https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPs7Mi5T-nKFwck0wlQIYoR1ua4KHeCNDryuxjOYTkDcNMrp7QQAvwbuF24oDenkRGW1eBf1KT8G9NY7BvS5XWSs-CcRrb-Z9V7x7hCrk54zMBf2RCQTZd1E3F1B9TGRp16TVWhc3lzJfLZZw-HDk8v7d_nsphwbPnHO8pa4tDyKJyy1OUvOXKaeF37Tg/s1600/image.jpeg?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiPs7Mi5T-nKFwck0wlQIYoR1ua4KHeCNDryuxjOYTkDcNMrp7QQAvwbuF24oDenkRGW1eBf1KT8G9NY7BvS5XWSs-CcRrb-Z9V7x7hCrk54zMBf2RCQTZd1E3F1B9TGRp16TVWhc3lzJfLZZw-HDk8v7d_nsphwbPnHO8pa4tDyKJyy1OUvOXKaeF37Tg%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 第（1）點跟第（4）點都是在談論喪葬津貼，第（2）點跟第（3）點須區分勞保與國保，不能混為一談
 

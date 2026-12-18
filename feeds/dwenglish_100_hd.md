@@ -1,3 +1,23 @@
+### US strike kills three 'narco-terrorists' in Caribbean
+
+*2026-12-18 04:39*
+
+US Southern Command said it carried out a "lethal strike" on a vessel "operating along established narco-trafficking routes." Critics have questioned the legality and effectiveness of such operations.
+
+標籤：News
+
+
+---
+### Bondi attack may not have been preventable, Australia inquiry says
+
+*2026-12-18 04:09*
+
+The antisemitism probe found that there were no intelligence failures before the Hanukkah massacre at Australia's Bondi Beach last year.
+
+標籤：News
+
+
+---
 ### New York: 15-year-old girl bailed in Jacky Liang murder case
 
 *2026-12-18 01:52*
@@ -175,16 +195,6 @@ China is pouring billions into an AI build-out that isn't paying off while braci
 A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Thomas Müller promised the Whitecaps would be back in 2026. But winning the title would do little to ease the pain their fans may soon feel.
 
 標籤：Sports
-
-
----
-### Philippine Senate ousts VP Sara Duterte from office
-
-*2026-12-17 09:14*
-
-Vice President Sara Duterte faced impeachment over alleged accumulation of unexplained wealth. The move makes Duterte ineligible to be the next president of the Philippines.
-
-標籤：News
 
 
 ---
@@ -775,16 +785,6 @@ Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspe
 In the second round of voting, Ulrich Siegmund became Germany's first far-right state premier since the Nazis were defeated in 1945. Follow DW.
 
 標籤：News
-
-
----
-### Who is Ulrich Siegmund, Germany's first AfD premier?
-
-*2026-12-08 11:35*
-
-Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to gain real political power. In Saxony-Anhalt, he will now set out to change the course of the state. Here's how he got there.
-
-標籤：Germany
 
 
 ---

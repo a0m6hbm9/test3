@@ -388,19 +388,7 @@
 
 中国西北部发生5.8级地震，造成至少61人死亡。这场自然灾害对甘肃省居民点造成了严重破坏。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/16/ba610a0ddf2183746a55c613eadf425a_low.webp?w=1200&ssl=1&quality=75" alt="中国再次发生地震：62人死亡"></div><p align="center"><em>中国再次发生地震：62人死亡</em></p>
-
-
----
-### 共同努力，变革咸海地区的水资源治理
-
-*2026-03-02 14:05｜Sherzod Isayev*
-
-在水资源部举行的签约仪式标志着联合国开发计划署新的里程碑式项目“加强咸海地区水资源治理和应对气候变化的能力”正式启动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F19%2F33%2Fegqj8wO8NN7fpOv0jkxN2FQI1bIWQFVr_low.jpg&q=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话"></div>
-
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F16%2Fba610a0ddf2183746a55c613eadf425a_low.webp&q=75" alt="中国再次发生地震：62人死亡"></div><p align="center"><em>中国再次发生地震：62人死亡</em></p>
 
 
 ---
@@ -1139,3 +1127,15 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F06%2F20%2F11%2F40%2FA7UYAqoLRVYGpxD1NGaP9eaC65rpX5l8_low.jpg&q=75" alt="乌兹别克斯坦 - 联合国：将加强利用现代信息技术预防犯罪领域的合作"></div>
 
 乌兹别克斯坦 - 联合国：将加强利用现代信息技术预防犯罪领域的合作
+
+
+---
+### IT园区服务出口额超过1.91亿美元
+
+*2026-05-26 12:25｜Sherzod Isayev*
+
+据国家统计委员会统计，2026年1月至3月，IT园区参与者的服务出口额达1.918亿美元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F21%2F09%2F34%2FVdK6JwbzQnFqym5L2WUpnrlm74FJT0fk_low.jpg&q=75" alt="今年上半年，乌兹别克斯坦信息技术园区参与者的服务出口额达到3.925亿美元"></div>
+
+今年上半年，乌兹别克斯坦信息技术园区参与者的服务出口额达到3.925亿美元
