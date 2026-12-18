@@ -1,3 +1,73 @@
+### Security veterans reject Bondi inquiry's 'no intelligence failure'
+
+*2026-12-18 18:00｜Olivia Caisley*
+
+Former national security and policing leaders have challenged the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict "mystifying".
+
+標籤：Security Intelligence、Terrorism、Police、Royal Commissions、Federal Government
+
+
+---
+### Severe heatwave brewing for southern Australia before Christmas
+
+*2026-12-18 18:00｜Tom Saunders*
+
+Another heatwave is forecast to descend across Australia's southern states in the lead-up to Christmas.
+
+標籤：Weather、Weather Forecasts
+
+
+---
+### Survivors, families hope royal commission findings steer Australia forward
+
+*2026-12-18 18:00*
+
+Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.
+
+標籤：Royal Commissions、Terrorism、Religion、Judaism
+
+
+---
+### Chef Shannon Bennett says fine dining is an 'easy target'
+
+*2026-12-18 18:00｜Velvet Winter*
+
+The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, but the journey hasn't been without its bumps.
+
+標籤：Documentaries、Arts, Culture and Entertainment、Television、Food and Drink
+
+
+---
+### 'Disinterest and ignorance' could be the biggest threats to global stability
+
+*2026-12-18 18:00｜Laura Tingle*
+
+After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.
+
+標籤：Nuclear Weapons、International Organisations
+
+
+---
+### Microsoft warns world is 'not ready' if AI breaks encryption safeguards
+
+*2026-12-18 18:00｜Cam Wilson*
+
+It is too dangerous to wait more than a year to upgrade encryption, Microsoft has warned, fearing advances in artificial intelligence will soon crack the security that protects the world’s data.
+
+標籤：Internet、Cyber Security
+
+
+---
+### Bondi upended Australian politics. A year on, the divisions endure
+
+*2026-12-18 18:00｜Clare Armstrong*
+
+Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?
+
+標籤：Royal Commissions、Government and Politics
+
+
+---
 ### UK PM Burnham denies rift with King Charles over House of Lords overhaul
 
 *2026-12-18 16:21*
@@ -175,73 +245,3 @@ Initial reviews of the Department of Justice's recent data breach have confirmed
 The federal MP says she's determined to remain optimistic as she continues rehabilitation for her injuries after being hit by a car outside her electoral office in October.
 
 標籤：Federal Parliament、Health
-
-
----
-### Questions raised over Qld government's ticking off of DV recommendations
-
-*2026-12-18 05:49｜Laura Lavelle*
-
-The Queensland government says it's delivered nearly all the recommendations of a mammoth review into domestic violence and coercive control but those who wrote it have raised concerns about the LNP's implementation.
-
-標籤：Government and Politics、State and Territory Government、Domestic Violence
-
-
----
-### Is FOGO set for the scrap heap in Perth?
-
-*2026-12-18 05:47｜Gian De Poloni and Keane Bourke*
-
-The future of Perth's FOGO rollout remains uncertain amid rising costs, growing council resistance and mixed signals from policy makers.
-
-標籤：Recycling and Waste Management、Local Government
-
-
----
-### Sam Wood may face years in prison for strangling his wife
-
-*2026-12-18 05:21｜Owen Jacques and Madeline Grace*
-
-Domestic violence advocates say non-fatal strangulation is a "warning sign" for escalating assaults, and that longer prison sentences are needed.
-
-標籤：Courts、Domestic Violence
-
-
----
-### Elizabeth Holmes files motion to be released from prison
-
-*2026-12-18 05:13｜Audrey Courty*
-
-The disgraced founder of the blood-testing start-up Theranos seeks to overturn her fraud conviction, alleging prosecutors concealed millions of files that could have helped her defence.
-
-標籤：Law, Crime and Justice、Science and Technology
-
-
----
-### New childcare centre announced for Port Augusta
-
-*2026-12-18 05:13｜Tahlia Fahey and Tom Mann*
-
-Childcare operator Kool Beanz Childcare will partner with Adelaide Football Club to take over a previously closed Port Augusta centre.
-
-標籤：Child Care
-
-
----
-### V'landys intervenes to end Wests Tigers boardroom stoush
-
-*2026-12-18 05:13*
-
-The NRL will have a direct say in the running of Wests Tigers as Peter V'landys moves to end the constant boardroom battles that have engulfed the club in recent years.
-
-標籤：NRL、Rugby League、Sport
-
-
----
-### A $10 bandage helped save a little boy's life after a snake bite
-
-*2026-12-18 05:13｜Annabel Whitehouse and Emmy Groves*
-
-A mother from Gunning in southern New South Wales is urging every Australian to purchase a snake bandage, after using one to save her four-year-old's life.
-
-標籤：Animal Attacks

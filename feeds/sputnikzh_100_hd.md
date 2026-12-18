@@ -78,7 +78,7 @@
 
 此前，中国外交部发言人郭嘉昆就日本新版“安保三文件”回应说，日本作为《不扩散核武器条约》无核武器缔约国，“不接受、不制造、不拥有、不扩散核武器是日方不容辩驳、不可推卸的国际法义务”，并强调“国际社会将密切关注日方后续行动”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F03%2F1074457789_0%3A141%3A1179%3A613_1920x0_80_0_0_04bd8dd7c91f6cb0c8e5603f7a28da1a.jpg&q=75" alt="25式高速滑翔弹 - 俄罗斯卫星通讯社, 1920, 18.12.2026"></div><p align="center"><em>25式高速滑翔弹 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/03/1074457789_0:141:1179:613_1920x0_80_0_0_04bd8dd7c91f6cb0c8e5603f7a28da1a.jpg?w=1200&ssl=1&quality=75" alt="25式高速滑翔弹 - 俄罗斯卫星通讯社, 1920, 18.12.2026"></div><p align="center"><em>25式高速滑翔弹 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 標籤：国际、中国、中国外交部、日本
 
@@ -200,7 +200,7 @@ MIA „Rossiya Segodnya“
 
 这一表态与朝鲜此前发出的警告相呼应。朝鲜此前曾警告，军事设施可能成为朝鲜战略武器的打击目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F03%2F1074457789_0%3A141%3A1179%3A613_1920x0_80_0_0_04bd8dd7c91f6cb0c8e5603f7a28da1a.jpg&q=75" alt="25式高速滑翔弹 - 俄罗斯卫星通讯社, 1920, 18.12.2026"></div><p align="center"><em>25式高速滑翔弹 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/03/1074457789_0:141:1179:613_1920x0_80_0_0_04bd8dd7c91f6cb0c8e5603f7a28da1a.jpg?w=1200&ssl=1&quality=75" alt="25式高速滑翔弹 - 俄罗斯卫星通讯社, 1920, 18.12.2026"></div><p align="center"><em>25式高速滑翔弹 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 標籤：朝鲜、日本、军事、国际
 

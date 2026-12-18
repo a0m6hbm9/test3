@@ -894,6 +894,28 @@
 
 
 ---
+### 保护濒临野外灭绝的越南仰鼻猴
+
+*2026-12-19 01:00｜Vietnam+ (VietnamPlus)*
+
+越通社宣光——12月17日下午，宣光省农业与环境厅领导在胡志明市举行的2026—2029年“越南灵长类动物——越南的骄傲”灵长类动物保护项目发布仪式上表示，目前野外生存的越南仰鼻猴数量约为144至160只。这是越南特有灵长类动物，被世界自然保护联盟（IUCN）红色名录列为“极危”物种，目前正面临因栖息地丧失及侵害野生动物行为导致的种群数量下降风险。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajHOpw4r5w5GQ5KDwr6-N2JsF_0scNoTUe_LQlxyVLqdIO6wgO5rGe32AWLwL6oVWSPhxwFrX5tcLYLxGmVGaQwGq4yltz37uW_T95AZ9ug7d_WAG2L5dQVx1b4f1N6EzxtUAZHchk2SRhsXHO5c-CF7%2Fvnanet_potal-tp-ho-chi-minh-cong-bo-du-an-bao-ton-5-loai-linh-truong-cuc-ky-nguy-cap-tai-viet-nam-9227473.jpg.avif&q=75" alt="vnanet_potal-tp-ho-chi-minh-cong-bo-du-an-bao-ton-5-loai-linh-truong-cuc-ky-nguy-cap-tai-viet-nam-9227473.jpg"></div><p align="center"><em>vnanet_potal-tp-ho-chi-minh-cong-bo-du-an-bao-ton-5-loai-linh-truong-cuc-ky-nguy-cap-tai-viet-nam-9227473.jpg</em></p>
+
+2026—2029年“越南灵长类动物——越南的骄傲”灵长类动物保护项目发布仪式。图自越通社
+
+宣光省农业与环境厅副厅长阮春雄表示，宣光省是目前全球唯一记录到具备野外生存能力的越南仰鼻猴种群的地区。地跨宣光省明山乡、松坝乡和玉堂乡的同文岩石高原—瑜嘉（Du Già）国家公园内的扣葛（Khau Ca）林区，是目前唯一记录到该物种稳定且持续繁殖种群的栖息地。2025年底的实地调查记录到至少104只个体，估计种群数量约为104至130只，集中分布在约800公顷的核心栖息地内。 阮春雄介绍，宣光省目前拥有超过100万公顷森林及林业用地，其中天然林面积逾62.4万公顷，建有13个保护区，特种用途林总面积约98245.6公顷。近年来，当地联合各相关部门及社区护林队，持续运用SMART工具开展森林巡护工作。得益于此，2025年扣葛地区的违法违规案件数量已降至3起。 越南仰鼻猴是“越南灵长类动物——越南的骄傲”项目选定的5种珍稀灵长类动物之一。其余4种分别为灰腿白臀叶猴、德氏乌叶猴、吉婆叶猴和东部黑冠长臂猿。这5个物种均被世界自然保护联盟（IUCN）红色名录列为“极危”（CR）物种。其中，4种为越南特有物种，而东部黑冠长臂猿仅存于越中边境的一小片林区。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajH3ZeVjgXD4qF6SnaXQqQcaTgF_17ow8RdpDYCDtghfBEGwiINvhQbdg3nROTjIN_0OIpL-DkLORT2trb0WYz4suFYtYUjILm0eqfX8RpsI-5IaenyEddRT1JBGcVMLzIo%2Fvnanet_potal-tuyen-quang-nhung-khoanh-khac-quy-hiem-cua-vooc-mui-hech-o-khau-ca-9218333.jpg.avif&q=75" alt="vnanet_potal-tuyen-quang-nhung-khoanh-khac-quy-hiem-cua-vooc-mui-hech-o-khau-ca-9218333.jpg"></div><p align="center"><em>vnanet_potal-tuyen-quang-nhung-khoanh-khac-quy-hiem-cua-vooc-mui-hech-o-khau-ca-9218333.jpg</em></p>
+
+越南灵长类动物。（越通社发）
+
+该项目由Choice非营利有限公司在越南野生动植物保护基金和野生救援协会（WildAid）的支持下，于2026年至2029年期间实施。各项活动重点围绕提升社区保护意识、开展宣传教育以及动员重点地区民众的积极参与。 在宣光省，当地正积极推进与野生动植物保护国际组织（FFI）、生物多样性与濒危物种保护中心（CBES）及越南野生动物保护中心（SVW）等国内外保护机构的合作，实施栖息地保护计划；调查、监测并制定2026—2035年及展望2050年越南仰鼻猴保护行动计划。各项保护工作需与扶持缓冲区社区可持续生计相结合，并对涉及越南仰鼻猴栖息地的敏感坐标信息予以保密，以降低其遭受盗猎与侵害的风险。（完）
+
+標籤：野外灭绝、越南仰鼻猴、宣光省农业与环境厅、越南灵长类动物、Biến đổi khí hậu、BĐKH
+
+
+---
 ### 林同省启动“零毁林”咖啡供应链项目
 
 *2026-12-17 10:51｜更新：2026-12-17 11:20｜Vietnam+ (VietnamPlus)*
@@ -1559,19 +1581,3 @@
 座谈会上，革命老干部、有功人员和历史见证人代表分享了亲身经历和感悟，并对党和国家举办此次活动表示感谢。 原第二军区副司令兼参谋长、渭川战场参谋长、人民武装力量英雄阮德辉少将表示，全国抗战日不仅是越南民族历史上的光辉里程碑，也是自己青春岁月和军旅生涯中难以磨灭的记忆。 结合在多个战场作战和指挥的经历，阮德辉认为，全国抗战精神至今仍具有重要现实意义，主要体现在三个方面：一是始终坚持党对革命事业和武装力量的绝对、直接、全面领导，以党的路线和胡志明思想为指引；二是提高革命警惕性，主动掌握形势，维护国家政治稳定和和平发展环境；三是加强人民武装力量建设，推动人民军和首都武装力量朝着革命化、正规化、精锐化、现代化方向发展，不断提升战备能力和现代军事科技应用水平。 他指出，维护和平、推动国家发展需要坚定的意志和高度的责任感。年轻一代，特别是军队年轻干部和战士，要铭记前辈功绩，把“决死为祖国决生”的精神转化为锤炼意志、勇于创新、掌握科学技术的实际行动，坚定捍卫党的思想基础，为建设繁荣、文明、幸福的国家贡献力量。(完)
 
 標籤：全国抗战80周年、陈青敏、越南国会主席、全国抗战精神、胡志明主席、越南民族团结、革命有功人员、优抚政策、烈士遗骸搜寻、越南人民军
-
-
----
-### 全国抗战80周年：独立渴望是越南力量的源泉
-
-*2026-12-15 11:28｜更新：2026-12-15 16:20｜Vietnam+ (VietnamPlus)*
-
-越通社巴黎——民族独立渴望以及经济与社会平等愿望，是助力越南民主共和国政府在抗击法国殖民主义战争中凝聚人民力量的重要因素。早在1946年，越南就愿同法国作出让步以寻求和平解决途径，但决不以牺牲民族独立为代价。 值此全国抗战日（1946年12月19日—2026年12月19日）80周年之际，法国阿尔图瓦大学当代史名誉教授洛朗·塞萨里（Laurent Cesari）在接受越通社驻巴黎记者采访时表示，越南1946年的让步之所以未能换来和平解决，根本原因在于双方立场分歧太大。越南坚定捍卫独立，而当时法国当政者压根不愿考虑让殖民地独立。 “自由法国”运动及其继承者法兰西共和国临时政府均主张改革殖民制度，但不接受非殖民化。维持殖民帝国被视为法国巩固大国地位的手段，尤其在法国历经诸多曲折方才获得联合国安理会常任理事国席位的背景下。 这位法国历史学家指出，当时即便法国共产党，也只是在理论上支持殖民地独立。为换取《公务员总章程》获得通过，法共接受了1946年10月27日宪法的第八编，而这一编把法兰西联盟置于宗主国领导之下。 在此背景下，随着胡志明主席与法国政府代表让·圣特尼于1946年3月6日签署《初步协定》，法国仅承认越南民主共和国为一个自由国家，尚未承认越南独立。双方立场的分歧在1946年枫丹白露会议上继续显现，越方希望获得类似英联邦自治国家的地位，而法方则希望继续掌握法兰西联盟内的外交和军事主导权。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVMvi5_8gFvUHMksCshISMhRPcRaAALi5-U7izyok5D1adc0NUnKGwYvjy15qe9Aiyy2AlvCzK4-fm13FVs1dQnsg0FnH97O_TWSSpVR3s_tXadOoHnsZN1vfiwh5Uu9Ciw%2Fvnanet_potal-dang-lanh-dao-toan-dan-khang-chien-kien-quoc-1946-1960-8526658-2.jpg.avif&q=75" alt="vnanet_potal-dang-lanh-dao-toan-dan-khang-chien-kien-quoc-1946-1960-8526658-2.jpg"></div><p align="center"><em>vnanet_potal-dang-lanh-dao-toan-dan-khang-chien-kien-quoc-1946-1960-8526658-2.jpg</em></p>
-
-1946年全国抗战期间，卫国团战士英勇战斗，保卫首都的每一座房屋、每一寸土地。（越通社资料图）
-
-谈及1946年12月19日发动全国抗战的决定，洛朗·塞萨里教授认为，这可被视为一种主动应对法军进攻风险的举动。1947年1月初和1947年4月19日，胡志明主席继续向法方提出停火建议，但由于法国统治机构与军方的干预以及不合理条件，避免长期战争的机会未能成为现实。 在剖析助力越南在抗战中凝聚人民力量的因素时，塞萨里强调，除争取和捍卫民族独立的目标外，越南民主共和国政府还回应了民众对经济与社会平等的愿望。 在评价当前双边关系时，洛朗·塞萨里教授认为，加强同越南的合作符合法国在亚太地区维持影响力的政策。就越方而言，发展同法国的关系也契合其一贯的多元化拓展对外关系、避免依附于任何单一伙伴的对外路线。（完）
-
-標籤：全国抗战80周年、独立渴望、越南力量、越南民主共和国、DLVN

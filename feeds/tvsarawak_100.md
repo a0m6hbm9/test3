@@ -348,7 +348,7 @@ Beliau turut menasihatkan orang ramai supaya menyemak kesahihan tawaran pekerjaa
 
 *2026-12-18 07:20｜更新：2026-12-18 08:15｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-12.34.44-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-12.34.44-PM.jpeg&q=75"></div>
 
 （古晋18日讯）砂拉越三名副总理， 拿督阿玛道格拉斯、拿督阿玛阿旺登雅及拿督阿玛沈桂贤，获重新委任，在新一届砂政府继续担任副总理职务。三人今早，在砂元首敦旺朱乃迪面前宣誓就职，并签署委任状。
 
@@ -363,30 +363,6 @@ Beliau turut menasihatkan orang ramai supaya menyemak kesahihan tawaran pekerjaa
 至于石角区候任议员沈桂贤，是在2021年12月30日 获委任为砂副首长，并于2022年1月4日正式宣誓就职。
 
 他当时的受委，是为了填补已故丹斯里詹玛欣离世后留下的副首长空缺，同时让砂华社及砂人联党重返砂内阁的最高领导层。
-
-
----
-### Abdul Karim cadang Lembaga Pengurusan Penyu Sarawak distruktur semula
-
-*2026-12-17 23:47｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-07.23.41.jpeg?w=800&ssl=1&quality=75"></div>
-
-KUCHING, 18 Dis: Lembaga Pengurusan Penyu Sarawak dicadang distruktur semula berikutan kekangan bidang kuasa untuk mengambil tindakan terhadap individu yang mengambil dan menjual telur penyu.
-
-Menteri Pelancongan, Industri Kreatif dan Seni Persembahan Sarawak, Dato Sri Abdul Karim Rahman Hamzah, berkata lembaga itu ketika ini masih bergantung kepada agensi lain dalam melaksanakan penguatkuasaan undang-undang berkaitan pemuliharaan penyu.
-
-“Satu kelemahan yang saya lihat yang tidak ada pada Lembaga Pengurusan Penyu adalah dari segi penguatkuasaan.
-
-“Sekiranya ada individu yang ditangkap mengambil dan menjual telur penyu, pihak lembaga masih terpaksa merujuk kepada badan yang lain,” katanya ketika berucap pada Majlis Apresiasi Lembaga Pengurusan Penyu di sini, malam tadi.
-
-Abdul Karim berkata, beliau mencadangkan supaya satu bengkel diadakan bagi mengkaji semula fungsi dan bidang kuasa lembaga itu, termasuk kemungkinan meletakkan pengurusan penyu di bawah Sarawak Forestry Corporation (SFC).
-
-Katanya, ordinan dan undang-undang berkaitan juga perlu dikaji semula dengan kerjasama Pejabat Peguam Besar Negeri Sarawak bagi memperkukuh aspek penguatkuasaan.
-
-Bagaimanapun, beliau menegaskan cadangan itu bukan bertujuan mengetepikan peranan lembaga berkenaan, sebaliknya memastikan kepakaran dan pengalaman petugas sedia ada terus dimanfaatkan.
-
-Katanya, kebajikan serta hak petugas termasuk gaji perlu dipelihara sekiranya penstrukturan semula itu dilaksanakan.
 
 
 ---

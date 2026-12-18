@@ -48,7 +48,7 @@ Polly Weitzman featured in a 1971 clip that has gone viral after the answers she
 ---
 ### Glasgow Carnival evacuated after people injured on ride
 
-*2026-12-18 17:39*
+*2026-12-18 17:49*
 
 Police said people had been asked to leave the Scottish Event Campus to allow emergency services access.
 
@@ -72,7 +72,7 @@ Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% 
 ---
 ### Afghan men jailed for train sex attack on girl, 14
 
-*2026-12-18 17:45*
+*2026-12-18 18:04*
 
 Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.
 
@@ -184,7 +184,7 @@ England’s new era is given lift-off by a sensational bowling display that hand
 ---
 ### 007 will return - James Bond game sequel revealed to be in the works
 
-*2026-12-18 14:00*
+*2026-12-18 18:08*
 
 The studio's boss Hakan Abrak said the game will be a continuation of First Light in "many ways".
 
@@ -254,8 +254,8 @@ Ferrari fire Matteo Togninalli from his position as head of track engineering.
 
 
 ---
-### 'Bring on relegation' - why some Man Utd fans want the drop
+### Middlesex & Cornish guilty of conduct breaches against female staff
 
-*2026-12-18 08:13*
+*2026-12-18 17:41*
 
-Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?
+Middlesex and former club chief executive Andrew Cornish are found guilty of ECB conduct breaches towards female staff.

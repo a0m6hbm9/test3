@@ -1272,7 +1272,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 *2026-12-17 14:43｜更新：2026-12-17 15:14｜娜塔莎*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cb393878-6fff-11ed-bdaa-005056bfb2b6/w:480/p:1x1/carre-3000-%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE-programmespecial.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb393878-6fff-11ed-bdaa-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%2589%25B9%25E5%2588%25AB%25E8%258A%2582%25E7%259B%25AE-programmespecial.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 17/12/2026 - 15:43
 
@@ -1960,7 +1960,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 发表时间： 15/12/2026 - 11:30
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f057b4d8-d6d9-11f0-b73f-005056bfb2b6/w:1024/p:16x9/Une-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png?w=800&ssl=1&quality=70" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f057b4d8-d6d9-11f0-b73f-005056bfb2b6/w:1024/p:16x9/Une-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png?w=800&ssl=1&quality=75" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
 
 欧洲议会议员支持“欧洲制造”等相关规定 © REUTERS - POOL
 

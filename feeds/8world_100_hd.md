@@ -12,11 +12,15 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/e0c16490-a11f-4161-be3f-5f27ab87fc12.jpg?w=1200&ssl=1&quality=75" alt="兀兰关卡周五深夜的出境交通依然拥堵。（图：Checkpoint.sg手机应用程序）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fe0c16490-a11f-4161-be3f-5f27ab87fc12.jpg%3Fitok%3DPcdAn9E2&q=75" alt="兀兰关卡周五深夜的出境交通依然拥堵。（图：Checkpoint.sg手机应用程序）"></div>
 
 兀兰关卡周五深夜的出境交通依然拥堵。（图：Checkpoint.sg手机应用程序）
 
 兀兰关卡星期五（18日）出境交通严重拥堵，车龙直到深夜近12点仍未消退。根据手机应用程序Checkpoint.sg，截至晚上11点58分，通过兀兰关卡前往新山，预计通关仍需60至90分钟。在大士关卡方面，出境预计需时50至80分钟，入境也需35至50分钟。移民与关卡局晚上约11点28分在Facebook发文表示，兀兰关卡出境交通繁忙，预计通关将出现延误。《8视界新闻网》早前报道，由于圣诞节和元旦假期适逢年底学校假期，移民与关卡局预计从下个星期四（24日）到明年1月4日，兀兰和大士关卡将持续出现交通拥堵的情况。移民与关卡局建议旅客在出发前先查看交通状况，并关注当局的Facebook专页，以获取最新消息。
+
+圣诞节和元旦假期 兀兰和大士关卡料持续拥堵
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2Fscreenshot-2026-11-05-163724.png%3Fitok%3DezbklNG4&q=75" alt="圣诞节和元旦假期 兀兰和大士关卡料持续拥堵"></div>
 
 標籤：兀兰关卡、大士关卡、通关时间、ica、Checkpoint
 
@@ -62,8 +66,6 @@
 
 不过，摩根大通认为，随着股息收益率提高，风险与回报的关系也变得更具吸引力，这轮抛售带来了投资机会。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：星展银行、DBS、大华银行、UOB、华侨银行、OCBC、市值蒸发
 
 
@@ -82,7 +84,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/whatsapp_image_2026-12-18_at_23.06.55.jpeg?w=1200&ssl=1&quality=75" alt="泰国20岁女学生惨遭虐杀。（图：KhaoSod/Prasit Tangprasert）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fwhatsapp_image_2026-12-18_at_23.06.55.jpeg%3Fitok%3Dw-KmcltL&q=75" alt="泰国20岁女学生惨遭虐杀。（图：KhaoSod/Prasit Tangprasert）"></div>
 
 泰国20岁女学生惨遭虐杀。（图：KhaoSod/Prasit Tangprasert）
 
@@ -106,8 +108,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 一名 52 岁邻居说，案发当晚凌晨约 1 点，曾先后听见两声尖叫，相隔约两三分钟。当时他曾外出查看，但未发现异常便以为自己听错，如今怀疑尖叫声可能与命案有关。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：谋杀、murder、虐杀、勒颈、砸破头、strangled、hit in the head、death、少女、20岁
 
 
@@ -126,7 +126,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1812japan.jpeg?w=1200&ssl=1&quality=75" alt="店主在社媒发文称接到死亡恐吓。（图：Instagram/ @matsuba60）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1812japan.jpeg%3Fitok%3DYnIgoko7&q=75" alt="店主在社媒发文称接到死亡恐吓。（图：Instagram/ @matsuba60）"></div>
 
 店主在社媒发文称接到死亡恐吓。（图：Instagram/ @matsuba60）
 
@@ -154,7 +154,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_223414.png?w=1200&ssl=1&quality=75" alt="武吉知马快速公路（BKE）朝兀兰方向今天(18日）晚上约7点25分发生一起交通事故。（图：Facebook/柔新关卡Both Checkpoint分享站）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_223414.png%3Fitok%3DTzxgYkzX&q=75" alt="武吉知马快速公路（BKE）朝兀兰方向今天(18日）晚上约7点25分发生一起交通事故。（图：Facebook/柔新关卡Both Checkpoint分享站）"></div>
 
 武吉知马快速公路（BKE）朝兀兰方向今天(18日）晚上约7点25分发生一起交通事故。（图：Facebook/柔新关卡Both Checkpoint分享站）
 
@@ -171,8 +171,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 在灰色轿车前方不远处还停着一辆深蓝色轿车。
 
 警方表示，33岁的男轿车司机正在协助调查，调查工作仍在进行中。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：BKE、woodlands、accident、武吉知马快速公路、车祸、送院
 
@@ -192,7 +190,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_9.44.01_pm.png?w=1200&ssl=1&quality=75" alt="两名囚犯锯断牢房铁栏，将床单制作成绳索越狱。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_9.44.01_pm.png%3Fitok%3D_QXY6Gfb&q=75" alt="两名囚犯锯断牢房铁栏，将床单制作成绳索越狱。（图：路透社）"></div>
 
 两名囚犯锯断牢房铁栏，将床单制作成绳索越狱。（图：路透社）
 
@@ -212,8 +210,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 比利时监狱长期面对人满为患的问题，囚犯居住条件也屡被非政府组织批评。接连发生的越狱事件，再度引发外界对当地监狱保安措施的关注。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：比利时、belgium、越狱、jail break、锯断、saw through、栏杆
 
 
@@ -228,7 +224,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/whatsapp_image_2026-12-18_at_11.03.47_pm.jpeg?w=1200&ssl=1&quality=75" alt="移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民与关卡局）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fwhatsapp_image_2026-12-18_at_11.03.47_pm.jpeg%3Fitok%3DL2qfZpAi&q=75" alt="移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民与关卡局）"></div>
 
 移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民与关卡局）
 
@@ -247,8 +243,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 当局也强调，绝不会通过电话或信息，要求公众转账或提供银行户口资料。
 
 公众如果对所接获的信息是否涉及诈骗存有疑问，也可拨打ScamShield求助热线1799。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：移民与关卡局、Immigration & Checkpoints Authority
 
@@ -274,8 +268,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 气象署则预计北部地区接下来还会出现强降雨。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：landslide、土崩、丧命
 
 
@@ -284,15 +276,13 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 *2026-12-18 23:02｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/mers.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。**另两人病情好转乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
 
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。 路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。 当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。
 
 乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。 另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。 当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。 据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。 根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。 中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。 世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。 不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：中东呼吸综合征、MERS、新疆、死亡
 
@@ -320,8 +310,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 自2022年战事爆发以来，俄罗斯每年的军费开支都超出预算，今年的军费开支预计占国内生产总值的8%，比原定预算超出54%。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
 
 
@@ -340,7 +328,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/03/istock-2203060736.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F03%2Fistock-2203060736.jpg%3Fitok%3DUcsD4AqO&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 日本北海道东部岸外发生7.2级地震，目前没有接到人命伤亡或财物损失的报告，当局也没有发出海啸预警。
 
@@ -351,8 +339,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 日本是全球地震活动最频繁的国家之一，每年通常发生数百次地震，约占全球地震总数的18%。
 
 2011年，日本曾发生9级海底大地震，引发严重海啸，造成约1万8500人死亡或失踪，并导致福岛核电站发生严重核事故。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：北海道、地震、earthquake
 
@@ -387,8 +373,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 众圣之家在淡滨尼，义顺和后港疗养院预计明年初完成翻新的病房，也将设有亲失智症的生活空间。
 
 院方同时也会加强慈怀疗护方面的专业能力。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：疗养院、nursing home、失智症、dementia、众圣之家、all saints home、王乙康、Ong Ye Kung
 
@@ -438,6 +422,10 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 警方答复《8视界新闻网》询问时也说，他们在星期三（16日）晚上11点30分左右接获通报，指兴都路（Hindoo Road）一带发生事故。 一名47岁男子在《精神健康法令》下被拘留，并因涉嫌蓄意伤人协助调查。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Ffemale_bus_captain_assaulted.png%3Fitok%3DrcGIVzUK&q=75" alt="女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责"></div><p align="center"><em>女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3DftMPXWV7&q=75" alt="女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
+
 標籤：新捷运、SBS、巴士车长、bus driver
 
 
@@ -485,8 +473,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 也是荷兰-武吉知马集选区议员的外交部兼内政部第二部长沈颖，也针对事件在社交媒体Facebook发文，提醒屋主保持警惕。
 
 她傍晚同义工、警员及人民协会工作人员走访明才园一带，并向屋主讲解破门行窃的风险及防范措施。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：破门行窃、housebreaking、明才园、Binjai Park、新加坡警察部队、singapore police force
 
@@ -545,8 +531,6 @@ Linus则表示，一起打电玩让他和祖父有更多交流的机会，两人
 他补充说，一些孩子通过网络游戏与同龄人社交，限制他们打电玩，可能会让他们产生被同伴排斥的感觉。
 
 不过，专家强调，打电玩并非增进家庭感情的唯一方式，一起运动、看电视或共进晚餐，同样有助于拉近家庭成员之间的距离。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：电玩、gaming、网络安全、online safety
 
@@ -626,8 +610,6 @@ Linus则表示，一起打电玩让他和祖父有更多交流的机会，两人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fib_results_day_pt_1.jpeg%3Fitok%3DR-2dRL9g&q=75" alt="新加坡艺术学院学生熊梓宁。"></div><p align="center"><em>新加坡艺术学院学生熊梓宁。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：international Baccalaureate、国际文凭高中课程、成绩放榜、Singapore Sports School、SOTA
 
 
@@ -650,8 +632,6 @@ Linus则表示，一起打电玩让他和祖父有更多交流的机会，两人
 
 政府一直致力于协助吸食者接受康复辅导。不过，有戒瘾辅导员指出，康复不仅仅意味着戒断，也包括帮助成瘾者重新培养健康的生活习惯，重拾以往的兴趣。 关爱之家瘾症康复与教育中心戒瘾辅导员兼项目主管马玉银表示，辅导员会尝试了解受辅导者过去喜欢的活动，并鼓励他们重新尝试这些因成瘾而逐渐放弃的活动。 “有些人也因此重拾以往的兴趣。比如有些人以前喜欢踢足球，重新尝试后又爱上了这项运动。” 数据显示，今年首三个季度，每季约有2500人因吸食电子烟被查获并受到处罚。在被查获的违规者当中，近四分之一是重犯者。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：依托咪酯、电子烟、kpods、Etomidate、vape
 
 
@@ -671,8 +651,6 @@ Linus则表示，一起打电玩让他和祖父有更多交流的机会，两人
 ---
 
 从能够以假乱真的深度伪造内容，到人工智能生成的虚假评论，网络上的欺骗手段越来越难以识破。 数据显示，自2019年以来，我国因诈骗造成的损失已超过40亿元。单是今年上半年，每十名诈骗受害者中就有八人，在骗子的操纵和诱导下主动交出钱财。 骗子利用我国领导人的真实影像资料，伪造政府视频会议。有受害者因此上当，还被骗走490万元。 受访网络安全专家指出，制作这类虚假内容的成本越来越低，未来可能会更加难辨真伪。 普华永道新加坡的科技风险与网络安全主管合伙人孙云虎说：“目前深度伪造内容完全是人工合成的，只存在于网络世界。但是随着机器人技术的发展，未来冒充他人的手法可能会延伸到现实世界，比如伪造指纹等生物特征。至于网络上的人工合成内容，相关技术也会变得更加先进。” 除了视频以外，网上评论的真假也越来越难辨别。有专家指出,网络威胁不断演变，政府和公众都需要时间作出应对。 负责人工智能治理与政策相关工作的新加坡国立大学人工智能研究院陈西文教授说：“最大的问题是这场科技军备竞赛，并不是在公平的条件下进行。世界各地都有不法分子利用新技术，但政府需要时间才能在监管方面迎头赶上，用户也需要时间通过教育提升认知。” 专家也提醒公众，辨别网络信息的真伪时，要记得寻找信息的原始出处，或通过官方渠道进行核实。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：人工智能
 
@@ -710,8 +688,6 @@ Linus则表示，一起打电玩让他和祖父有更多交流的机会，两人
 
 根据陆交局，我国的目标是到2030年，让公共巴士车队中的半数巴士采用电力驱动，并在2040年全面使用较清洁能源驱动的巴士。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：陆路交通管理局、电动巴士、电子显示屏
 
 
@@ -744,8 +720,6 @@ Linus则表示，一起打电玩让他和祖父有更多交流的机会，两人
 
 singapore police force
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：警方、寻亲、next of kin、appeal、新加坡警察部队、singapore police force
 
 
@@ -766,7 +740,7 @@ singapore police force
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1812philippines.jpg?w=1200&ssl=1&quality=75" alt="2024年11月13日，莎拉与父亲、菲律宾前总统杜特尔特，在马尼拉大都会奎松市的众议院出席四委员会听证会。听证会意在调查前政府发起的禁毒战争。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1812philippines.jpg%3Fitok%3DYHTSp7yU&q=75" alt="2024年11月13日，莎拉与父亲、菲律宾前总统杜特尔特，在马尼拉大都会奎松市的众议院出席四委员会听证会。听证会意在调查前政府发起的禁毒战争。（图：路透社）"></div>
 
 2024年11月13日，莎拉与父亲、菲律宾前总统杜特尔特，在马尼拉大都会奎松市的众议院出席四委员会听证会。听证会意在调查前政府发起的禁毒战争。（图：路透社）
 
@@ -776,8 +750,6 @@ singapore police force
 
 除了国内政治局势，菲律宾的政治变化也受到美国及中国关注，尤其是马尼拉在南中国海问题上的立场。 菲律宾宪法规定，总统只能担任一届即六年任期。报道指出，小马可斯可能希望下一任总统是政治盟友，以避免自己日后遭到政治报复。 杜特尔特执政期间，菲律宾外交政策倾向中国。不过，小马可斯2022年上台后，政府对中国在争议海域的主张采取更强硬立场，同时加强与美国及其盟友的防务关系；美国与菲律宾是共同防御条约伙伴。 这项外交路线也影响菲律宾民众对中国的看法。近年来，菲律宾民众对中国的不信任日益加深，但这种情绪并未削弱杜特尔特家族在部分民众中的支持度。 孔特雷拉斯指出，民调一再显示菲律宾民众不信任中国，但在评估政治候选人时，外交立场未必是他们考虑的主要因素。 他说，菲律宾选民投票时往往更看重政治人物本身，而非政策议题。 贝莱诺则认为，菲律宾在美国与中国之间反复调整外交立场，导致政策缺乏延续性，部分发展计划被搁置，国家发展及外交政策也因此缺乏明确方向。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：杜特尔特、莎拉、Sara Duterte、菲律宾、政局、一文看懂
 
 
@@ -786,15 +758,13 @@ singapore police force
 
 *2026-12-18 19:52｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/01/18/istock-846846240.jpg?w=1200&ssl=1&quality=75" alt="示意图。图：iStock"></div><p align="center"><em>示意图。图：iStock</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F01%2F18%2Fistock-846846240.jpg%3Fitok%3DLFfT0Fu7&q=75" alt="示意图。图：iStock"></div><p align="center"><em>示意图。图：iStock</em></p>
 
 印度尼西亚东部海域发生6.3级地震，包括热门旅游胜地峇厘岛在内的多个岛屿都有震感。
 
 地震没有引发海啸，当局也没有接到人命伤亡或建筑物损毁的报告。
 
 印尼气象、气候和地球物理局表示，地震发生在雅加达时间下午2点06分，也就是新加坡时间下午3点06分，震中位于东努沙登加拉省外海，震源深度为104公里。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：地震、earthquake、峇厘岛
 
@@ -814,13 +784,11 @@ singapore police force
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_5.55.01_pm.png?w=1200&ssl=1&quality=75" alt="马国当局检测到部分网络攻击源于乌克兰。（图：星报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_5.55.01_pm.png%3Fitok%3DiZwiM6aQ&q=75" alt="马国当局检测到部分网络攻击源于乌克兰。（图：星报）"></div>
 
 马国当局检测到部分网络攻击源于乌克兰。（图：星报）
 
 马来西亚首相安华说，马国银行和金融机构、政府机构及私人企业每个月面对数万次网络攻击，这些攻击的来源地包括乌克兰。马国《星报》报道，安华今天（18日）在雪州一座回教徒完成祷告后，透露上述消息。他说，美国、欧洲多国以及新加坡近期也成为网络攻击的目标，但要追查这些攻击的真正来源并不容易。他表示，国家安全理事会早前已召集内政部、武装部队、军方网络安全部门及国家网络安全局等单位开会，商讨加强网络防御。安华透露，银行、金融机构、政府部门及私人企业每个月都面对数以万计的网络攻击，但大部分都被拦截。虽然不能排除数据外泄的可能性，但整体情况仍受到控制。他提醒民众提高警惕，勿轻信冒用国家领袖姓名或照片的诈骗信息，尤其在人工智能及社交媒体技术日益普及的情况下，更应先核实消息真伪。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：网络攻击、cyberattack、乌克兰、欧洲、美国、新加坡、马来西亚
 
@@ -840,15 +808,13 @@ singapore police force
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1812lrt.jpeg?w=1200&ssl=1&quality=75" alt="涉事男子在地铁上不断触摸邻座男子的腿部，还捏他大腿。（图：中国报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1812lrt.jpeg%3Fitok%3DjhC6EurM&q=75" alt="涉事男子在地铁上不断触摸邻座男子的腿部，还捏他大腿。（图：中国报）"></div>
 
 涉事男子在地铁上不断触摸邻座男子的腿部，还捏他大腿。（图：中国报）
 
 马来西亚基建与建筑集团金务大（Gamuda）证实，日前在轻快铁（LRT）列车上 触摸男乘客大腿的男子 ，是公司旗下一名有特殊需要的员工。 金务大集团企业通讯部回复《8视界新闻网》询问时说，公司知悉网上流传的相关视频，并确认视频中的男子是旗下一名有特殊需要的员工。
 
 公司也转达男子家属的回应。家属表示，尽管男子有“神经多样性“（neurodivergence）的问题，但这并不能成为有关行为的理由，并为事件向受影响的乘客及所有因此感到不安的人士致以诚挚歉意。 金务大说，公司得知事件后，已与男子家属保持联系。公司接下来将会密切监督男子，并安排专业评估、辅导及行为支援。 作为雇主，公司非常重视工作场所安全，并会提供内部支援，确保妥善处理此事。 网上日前流传一段视频，马国一名男子在轻快铁列车上不断触摸邻座男乘客的腿部，甚至捏对方的大腿，被触碰的男子随后起身，换到其他座位。 视频曝光后引起热议，有网民指涉事男子疑似曾多次在轻快铁列车上骚扰其他乘客。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：Gamuda、金务大、特需员工、摸大腿、轻快铁、吉隆坡
 
@@ -868,7 +834,7 @@ singapore police force
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_183749.png?w=1200&ssl=1&quality=75" alt="马国关卡通关。（图：马新社）"></div><p align="center"><em>马国关卡通关。（图：马新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_183749.png%3Fitok%3DeqoDIy0C&q=75" alt="马国关卡通关。（图：马新社）"></div><p align="center"><em>马国关卡通关。（图：马新社）</em></p>
 
 明年1月1日起，马来西亚将在四个主要海路关卡推出二维码通关服务，搭乘渡轮和游轮的旅客，可使用MyNIISe手机应用程序生成的二维码通关。
 
@@ -881,8 +847,6 @@ singapore police force
 有意使用这项服务的旅客，可提前下载MyNIISe应用程序，并完成账户注册。
 
 马国早前已在主要航空和陆路关卡推行二维码通关，如今进一步扩大到海路关卡。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：MyNIISe、二维码、通关、QR Code
 
@@ -902,7 +866,7 @@ singapore police force
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_182243.png?w=1200&ssl=1&quality=75" alt="泰国一名女子展示被指遭诱骗到俄罗斯参战的父亲照片。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_182243.png%3Fitok%3DbSZBQ4fS&q=75" alt="泰国一名女子展示被指遭诱骗到俄罗斯参战的父亲照片。（图：路透社）"></div>
 
 泰国一名女子展示被指遭诱骗到俄罗斯参战的父亲照片。（图：路透社）
 
@@ -917,8 +881,6 @@ singapore police force
 与此同时，泰国外交部也已联系乌克兰驻泰国大使馆，重申泰国不希望本国公民卷入俄乌战争。
 
 为防止更多泰国公民被招募参与战争，泰国多个政府部门已采取措施，包括关闭有关招募网站，并将对涉事中介采取法律行动。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：泰国公民、俄罗斯军队、俄乌战争、诱骗
 
@@ -938,7 +900,7 @@ singapore police force
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/14/group_fighting.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F14%2Fgroup_fighting.jpg%3Fitok%3DYDutuSEc&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 一对华族母子在吉隆坡一家夜店与人发生争执，离开时遭20多人围殴，随身总值超过15万5000令吉（约4万6753新元）的现金、金饰及名牌物品被抢。
 
@@ -951,8 +913,6 @@ singapore police force
 事后，母子一家据称持续接到骚扰电话，妇女甚至接获自称是警方D7组人员的来电，要求她撤销报案。
 
 旺沙玛朱警区主任安纳斯助理总监证实，警方已逮捕四名嫌犯，并援引刑事法典第条文（蓄意伤人）及第条文（刑事恐吓）调查，另有涉案者仍在追查中。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：殴打、beaten up、夜店、娱乐场所、围殴、抢走
 
@@ -972,7 +932,7 @@ singapore police force
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_164546.png?w=1200&ssl=1&quality=75" alt="马来西亚巫统旗帜。（图：CNA/Fadza Ishak）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3Dn0wVmRLn&q=75" alt="马来西亚巫统旗帜。（图：CNA/Fadza Ishak）"></div>
 
 马来西亚巫统旗帜。（图：CNA/Fadza Ishak）
 
@@ -987,8 +947,6 @@ singapore police force
 巫统星期二（15日）召开最高理事会会议后，引发外界揣测巫统可能撤回对安华政府的支持。不过，莫哈末哈山否认会议讨论此事。
 
 近期确实有人企图推翻政府，但因没有获得多数议员支持，最终没有得逞。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：UMNO、巫统、团结政府
 
@@ -1031,8 +989,6 @@ singapore police force
 她透露，大儿子从幼儿园开始学习华语，两个女儿也在学习华语。
 
 帖文引起不少网民关注，纷纷称赞男童不仅能听懂当地人的华语，还能在年纪小小的时候自信地与陌生人交流，令人欣慰。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：马来西亚、马来人、男童、Chengdu、出国旅游
 
@@ -1112,8 +1068,6 @@ singapore police force
 
 securities trading accounts
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：投资交易、securities trading accounts、投资理财、泰国
 
 
@@ -1141,8 +1095,6 @@ securities trading accounts
 其中，西班牙支付平台Redsys表示，公司在上个月30日“网络星期一”购物旺季当天遭遇网络攻击，可能导致约50万人的银行卡资料外泄。
 
 Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击已在当天被化解，至今没有发现与事件有关的诈骗个案。不过，公司至今仍未确认实际遭窃取的银行卡资料数量。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：网络攻击、cyberattacks、人工智能代理、政府部门、AI Agent
 
@@ -1175,8 +1127,6 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 福特已接到一起同有关缺陷相关的受伤报告，目前正在制定修复方案。
 
 福特也将另外召回1262辆2018年生产的野马汽车。这些汽车在未推入停车挡时，可能无法发出声音警示，导致司机在未启用停车制动器的情况下离开车辆，增加车辆意外移动的风险。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：福特、Ford Motor Company、野马、Mustang、安全气囊、airbags
 
@@ -1211,8 +1161,6 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 高通上个月公布的第四季度智能手机晶片销售额低于市场预期，主要受到需求疲弱，以及苹果相关业务收入下降影响。
 
 高通股价今年以来累计下跌大约1.78%。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：高通、qualcomm、裁员、job cuts
 
@@ -1258,8 +1206,6 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 英国国家网络安全中心负责人认为，长远而言，人工智能有望提升网络安全防御能力，但未来一段时间仍将面临严峻挑战。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：AI 人工智能、黑客入侵、Internet、网络安全、漏洞
 
 
@@ -1291,8 +1237,6 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 美军发布的视频显示，有关船只在海上航行，随后遭到攻击并被摧毁。
 
 据早前统计，自美国总统特朗普展开第二个任期以来，美军以打击拉丁美洲贩毒集团为由，多次袭击加勒比海和东太平洋海域的船只，至今已造成超过200人死亡。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：美军、加勒比海、美国南方司令部、毒品走私
 
@@ -1330,8 +1274,6 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 韩国多家企业和公共机构近期接连遭到网络攻击，包括SK电讯、电子商务公司Coupang和多家主要银行。电池制造商LG新能源这个月遭到网络攻击后，也一度暂停全球多家工厂的生产。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：网络安全、cyberattack、网络攻击、黑客、韩国
 
 
@@ -1363,8 +1305,6 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 不过贸易增长还未带动海南经济结构出现根本性转变。今年首九个月，海南经济仅增长1.2%。
 
 经济学家指出，房地产投资和消费疲弱，仍是拖累当地经济的主要因素。未来五年海南力争实现经济年均增长超过6%，并在2035年成为中国对外开放的标杆。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：中国海南、免税、free trade、经济转型
 
@@ -1408,8 +1348,6 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 这起事件引起不少网民批评男子行为失礼，表示“好丢人”“搭飞机最害怕遇到这种人”。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：香港快运航空、闹事、付费、廉价航空
 
 
@@ -1441,8 +1379,6 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 鸿海表示，因这起案件已进入司法程序，现阶段不便进一步说明，但目前营运一切正常，并未受此事件影响。
 
 据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币万元（约万新元）。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：台湾、Taiwan、鸿海集团、鸿佰科技、英伟达、晶片、中国、China、香港、Hong Kong
 
@@ -1500,8 +1436,6 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 目前，武汉儿童医院的专科护理团队也通过远程指导，为当地医护人员提供技术支援，持续跟进男婴的康复情况。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：中国、wuhan、早产儿、先天性疾病、手术
 
 
@@ -1538,8 +1472,6 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：个资外泄、personal information、information leaking、网络攻击、香港
 
 
@@ -1565,8 +1497,6 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
 
 外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：华春莹、新闻发言人、外交部、中国
 
@@ -1648,8 +1578,6 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 她坦言，三姐妹过去过于关注自己的生活和家庭，忽略了母亲的处境。她们不禁反思，如果当年能更坚决地劝母亲转行，并为她提供更稳定的经济支持，这场悲剧是否就有可能避免。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：性工作、卖淫、勒毙、单亲妈妈、中国
 
 
@@ -1687,8 +1615,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 检方指，广州华多通过上述方式控制欢聚集团，再通过新加坡的 JOYY 公司辗转投资 6 家公司，最终由注册在英属维京群岛的 TF 公司入主 SHOPLINE 。
 
 检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：台湾、Taiwan、起诉、中国、china investor
 
@@ -1730,8 +1656,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：河北、中国、China、Hebei
 
 
@@ -1761,8 +1685,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 另外，黄金交易所正研究如何以更低成本、更短时间，将黄金运往中国大陆提炼和提纯，再运回香港出售。
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：黄金、Gold、Hong Kong、香港
 
@@ -1812,8 +1734,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
 
@@ -1848,8 +1768,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 丹戎巴葛和达士敦山一带目前汇集餐饮业者、精品酒店、创意工作室和专业服务公司等。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：丹戎巴葛、tanjong pagar、受保留店屋、conservation shophouses、达士敦、duxton
 
 
@@ -1873,8 +1791,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 外资撤出泰国股市，加上旅游业放缓，导致泰铢汇率承压，跌至20个月新低。 中国游客减少、外国资金撤离泰国股市，加上美泰货币政策走向不同，泰铢兑美元汇率持续承压，创下20个月新低。 彭博社报道，泰铢近期跌势加剧，今天（18日）一度下滑0.3%，至1美元兑34.159泰铢，刷新2025年4月以来的20个月最低纪录，在亚洲主要货币中表现垫底。 今年迄今，泰铢累计跌幅已超过7%。 新元兑泰铢今天也走强，从早盘26.14一路探高到26.27泰铢，目前约处于26.26水平。
 
 中国游客因安全题减少赴泰，影响当地旅游收入及外汇流入。此外，外资持续减持泰股，单是本季度就撤走约9亿零940万美元（约11亿8300万新元），加剧泰铢的贬值压力。 新加坡华侨银行外汇策略师黄经隆（Christopher Wong）指出，旅游业复苏步伐不稳定，尤其是近期中国游客人数增速放缓，可能削弱旅游旺季为泰铢带来的支撑。与此同时，外资流出、金价走软及美国和泰铢的利率差距，也不利于泰铢表现。 货币政策方面，美国联邦储备局预计将进一步加息，泰国央行则倾向维持现有利率，令两国利差可能继续扩大。 泰国央行总裁维泰（Vitai Ratanakorn）本月早些时候表示，当局将继续采取宽松货币政策扶持经济，同时希望汇率维持在有利于出口的水平。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：泰铢、Thai Baht、currency、下跌、旅游业、美元
 
@@ -1904,8 +1820,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 日本央行行长植田和男（Kazuo Ueda）预计将召开记者会，说明这次加息的决定。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：raise interest、加息、日本央行、japan central bank
 
 
@@ -1932,8 +1846,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：华尔街股市、Wall Street stock、stock market、美国
 
 
@@ -1955,8 +1867,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-502642453.jpg%3Fitok%3Dyv_S-zzS&q=75" alt="本地三大银行。（图：iStock）"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
 
 本地三大银行股今天（17日）齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。本地三大银行股自11月以来均明显回落，今天进一步下跌。星展集团股价早盘一度跌至58.90元，午后跌幅有所收窄，最终收报59.56元，全日下跌1.24元或2.04%。华侨银行股价早盘一度跌至24.14元，午后有所回升，但随后再次走低，最终收报24.18元，下跌0.57元或2.30%，是三家本地银行中跌幅最大的。大华银行股价早盘一度低见33.10元左右，随后小幅回升，闭市报33.25元，下跌0.75元或2.21%。本地股市今天也整体走低，海峡时报指数闭市报4687.85点，下跌66.95点，跌幅达1.41%。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：大华银行、UOB、华侨银行、OCBC、星展银行、DBS
 
@@ -1994,8 +1904,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 international oil price
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：油价下跌、international oil price、consumer spending、US .消费开支
 
 
@@ -2032,8 +1940,6 @@ international oil price
 
 分析认为，这可能拖慢美国这一季的经济增长。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：美国商业活动、business activity、放缓、美国
 
 
@@ -2057,8 +1963,6 @@ international oil price
 道琼斯工商指数涨203点，报4万7916点；标准与普尔500指数升高81点，报6974点；反映科技股走势的纳斯达克指数上扬342点，报2万3449点。
 
 交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：股票、stock market、科技股、华尔街股市
 
@@ -2093,8 +1997,6 @@ international oil price
 另一方面，新元兑令吉的汇率，也从12月初的3.235令吉高位回落，目前徘徊在3.20令吉左右。
 
 ，新元兑令吉本月再次走高，一度创下逾一年来的新高。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：新币、SGD、人民币、Renminbi、USD、美元、ringgit、马币
 
@@ -2134,8 +2036,6 @@ international oil price
 
 她指出，系统性风险可能有限，但银行将面临融资交易减少及手续费收入下滑的冲击，而数据中心业务对业绩的巨大贡献，短期内恐怕难以完全由其他业务填补。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：华侨银行、星展银行、大华银行、晶片出口
 
 
@@ -2163,8 +2063,6 @@ international oil price
 《纽约时报》引述知情人士的消息说，黄仁勋在上一轮的闭门听证会上承认，同更多外籍女子有染，其中包括一名台湾人。不过，《路透社》报道，目前还无法证实这个消息。
 
 有分析师认为，黄仁勋继续担任英伟达首席执行官的可能性正日益降低。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：英伟达、NVIDIA、股价、shares
 
@@ -2212,8 +2110,6 @@ international oil price
 
 利物浦以4比2，击退伯恩茅斯，晋升四强。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：English League Cup、英格兰足球联赛杯、crystal palace、Sunderland A.F.C.
 
 
@@ -2228,8 +2124,6 @@ international oil price
 
 西班牙甲组足球联赛消息：西班牙人和塞尔塔以1比1，打成平手。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：西班牙甲组足球联赛、Spanish La Liga、Espanyol
 
 
@@ -2239,6 +2133,10 @@ international oil price
 *2026-12-15 08:52｜8world*
 
 意大利甲组足球联赛消息：亚特兰大以3比0，轻取热那亚。尤文图斯以1比2，败给蒙扎。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_085229.png%3Fitok%3DhaaNCdnX&q=75" alt="亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）"></div>
+
+亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）
 
 標籤：Atalanta、意大利甲组足球联赛、Italian Serie A
 
@@ -2256,8 +2154,6 @@ international oil price
 
 English Premier League
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：英超、英格兰超级足球联赛、English Premier League、Hull City、Tottenham
 
 
@@ -2271,8 +2167,6 @@ English Premier League
 马德里竞技队遭巴伦西亚以2比2逼和。（图：路透社）
 
 西班牙甲组足球联赛消息：马德里竞技队遭巴伦西亚以2比2逼和。拉科鲁尼亚以1比1，踢和毕尔巴鄂。皇家社会以2比0，击败赫塔费。皇家马德里队以5比0，轻取奥萨苏纳。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：西班牙甲组足球联赛、La Liga、西班牙马德里竞技队、巴伦西亚、Atlético Madrid、Valencia
 
@@ -2288,8 +2182,6 @@ English Premier League
 
 意大利甲组足球联赛消息：拉齐奥以2比1，击败罗马。国际米兰遭都灵以3比3逼和。帕尔马以1比0，击退菲奥伦蒂那。那波利和体育米兰以1比1，打成平手。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：意大利甲组足球联赛、拉齐奥、Lazio、罗马、Roma
 
 
@@ -2303,8 +2195,6 @@ English Premier League
 拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。（图：路透社）
 
 德国甲组足球联赛消息：拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。美因茨以1比4，惨败给弗赖堡。不来梅以0比3，输给莱沃库森。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：德国甲组足球联赛、拜仁慕尼黑、霍芬海姆、Bayern Munich、Bundesliga、Hoffenheim
 
@@ -2321,8 +2211,6 @@ English Premier League
 英格兰超级足球联赛消息：阿申纳以4比1，轻取伯恩茅斯。布莱顿以2比1，小胜埃弗顿。桑德兰以2比2，逼和诺丁汉森林。考文垂以0比6，惨败给埃斯顿维拉。曼彻斯特联队在客场，以1比2不敌水晶宫，加大了降级的风险。
 
 English Premier League
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：英格兰超级足球联赛、English Premier League、EPL、阿申纳、伯恩茅斯
 
@@ -2374,8 +2262,6 @@ English Premier League
 
 另外，马来西亚羽毛球总会长扎富睿也呼吁外界尊重苏伟译的隐私，避免过多追问细节。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
-
 標籤：Soh Wooi Yik、苏伟译、退役、羽球、马来西亚、Malaysia
 
 
@@ -2399,8 +2285,6 @@ English Premier League
 英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797607302-image.jpg?w=1200&ssl=1&quality=75" alt="20261218-Jacky Liang funeral"></div><p align="center"><em>20261218-Jacky Liang funeral</em></p>
 
 標籤：欧洲杯足球联赛、UEFA Europa League、伯恩茅斯、比尔森胜利
 
@@ -2445,10 +2329,6 @@ English Premier League
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F24%2F20260724_ent_gladysbay_seoul_international_drama_awards.jpg%3Fitok%3D5kNpzCav&q=75" alt="获逾42%票数，马䲰娗夺首尔国际电视节“杰出亚洲之星”"></div><p align="center"><em>获逾42%票数，马䲰娗夺首尔国际电视节“杰出亚洲之星”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F14%2F20260514_ent_gladysbay.jpg%3Fitok%3DRtD5PB0f&q=75" alt="入行将近2年，“最佳潜力星”马䲰娗办首场粉丝见面会"></div><p align="center"><em>入行将近2年，“最佳潜力星”马䲰娗办首场粉丝见面会</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -2508,10 +2388,6 @@ BTS的知名度，早已不限于K-pop圈。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
 ---
 
 ---
@@ -2557,10 +2433,6 @@ BTS的知名度，早已不限于K-pop圈。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F29%2Fwa-ta-lu-sentenced-to-6-months-too-lenient.png%3Fitok%3DfVw9QxFs&q=75" alt="王大陆涉违法查个资遭判6个月 检方认量刑过轻，已提上诉"></div><p align="center"><em>王大陆涉违法查个资遭判6个月 检方认量刑过轻，已提上诉</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F22%2F20260422_ent_darren-wang-muxuan.jpg%3Fitok%3DMohFPy0z&q=75" alt="王大陆和女友找黑白两道查个资，各被判监6个月！"></div><p align="center"><em>王大陆和女友找黑白两道查个资，各被判监6个月！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -2609,10 +2481,6 @@ BTS的知名度，早已不限于K-pop圈。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_rong-zishan-1.jpg%3Fitok%3DPuBle4_w&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F20251017_ent_rong-zishan-5.jpg%3Fitok%3DWfFv9ThS&q=75" alt="《隐秘的角落》荣梓杉遭控劈腿施暴 与前女友现身警局"></div><p align="center"><em>《隐秘的角落》荣梓杉遭控劈腿施暴 与前女友现身警局</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -2692,10 +2560,6 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 地点：Paragon，290 Orchard Road #04-47/48/48A，Singapore 238859
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
 ---
 
 ---
@@ -2762,10 +2626,6 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F28%2F20250728_ls_cable-car-sky-dining-5.jpg%3Fitok%3Dn75KzkSJ&q=75" alt="高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴"></div><p align="center"><em>高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
 ---
 
 ---
@@ -2818,10 +2678,6 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F20251017_ent_rong-zishan-5.jpg%3Fitok%3DWfFv9ThS&q=75" alt="《隐秘的角落》荣梓杉遭控劈腿施暴 与前女友现身警局"></div><p align="center"><em>《隐秘的角落》荣梓杉遭控劈腿施暴 与前女友现身警局</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
 ---
 
 ---
@@ -2870,10 +2726,6 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_na-ran-eric-fok_01.jpg%3Fitok%3DyEfpbOpB&q=75" alt="霍启山、娜然香港大婚！霍启刚盛装到贺"></div><p align="center"><em>霍启山、娜然香港大婚！霍启刚盛装到贺</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
 ---
 
 ---
@@ -2921,10 +2773,6 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F24%2F20261024_ent_alantam_erictseng_jackiechan.jpg%3Fitok%3DsluyWnSk&q=75" alt="香港演艺圈殿堂级巨星世纪聚餐！成龙竟是最年轻男星，谭咏麟喝到满脸通红"></div><p align="center"><em>香港演艺圈殿堂级巨星世纪聚餐！成龙竟是最年轻男星，谭咏麟喝到满脸通红</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F09%2F20260909_ent_harrypotter.jpg%3Fitok%3DCYT4Ofv6&q=75" alt="剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！"></div><p align="center"><em>剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -2980,10 +2828,6 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F08%2F20260408_ls_dyson-new-ambassadors.gif%3Fitok%3DImPQCYSC&q=75" alt="张员瑛＋朴宝剑双星加持！Dyson美发与居家科技绽放韩流魅力"></div><p align="center"><em>张员瑛＋朴宝剑双星加持！Dyson美发与居家科技绽放韩流魅力</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
 ---
 
 ---
@@ -3028,10 +2872,6 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F12%2F19%2F20231219_ent_shinee-jonghyun-minho-1.png%3Fitok%3D2IrL_84Q&q=75" alt="SHINee钟铉逝世6周年 珉豪IG发文悼念"></div><p align="center"><em>SHINee钟铉逝世6周年 珉豪IG发文悼念</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
 ---
 
 ---
@@ -3075,10 +2915,6 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 《健康快乐星期天》以健康、音乐和交流为主题，让大家在轻松愉快的氛围中结识朋友、联络情谊。无论是想活动筋骨、欣赏现场演唱，还是与家人朋友共度温馨时光，都欢迎前来参与。
 
 日期： 12月20日（星期日） 时间： 11am-1pm（10.30am开始健身操） 地点： 新加坡海南会馆（47 Beach Rd, #06 01 Kheng Chiu Building, Singapore 189683） 入场免费
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -3137,10 +2973,6 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 至于外界关心朱海君的“消瘦”问题，张岳鹏也代为宽慰大家，表示这是女艺人为了保持最佳舞台形象与身材而做的努力，让大家不必过于担心。
 
 今晚的醉花林，朱海君不仅将用她极具穿透力的金曲嗓音回报久等的歌迷，也将唱出历经风雨后，那份更加从容与坚定的生命力量。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -3220,10 +3052,6 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F11%2F20240911_ent_e-news_ivy-lee.jpg%3Fitok%3DvWFGxiOS&q=75" alt="阿公过世 马国歌手艾薇悲痛不舍"></div><p align="center"><em>阿公过世 马国歌手艾薇悲痛不舍</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
 ---
 
 ---
@@ -3276,11 +3104,7 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 ---
 
@@ -3336,15 +3160,11 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -3426,11 +3246,7 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 ---
 
@@ -3548,10 +3364,6 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg%3Fitok%3D8qvIxhby&q=75" alt="时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲"></div><p align="center"><em>时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
 ---
 
 ---
@@ -3614,10 +3426,6 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 12月26日，星期六，Disney+上线。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
 ---
 
 ---
@@ -3676,10 +3484,6 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F31%2F20250531_ent_harrypotter.jpg%3Fitok%3Dwergqyoy&q=75" alt="“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
 ---
 
 ---
@@ -3731,10 +3535,6 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_chen-liping-mengfm.jpg%3Fitok%3DjVdNQBms&q=75" alt="华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点"></div><p align="center"><em>华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F02%2F20251202_ent_huayi2026.jpg%3Fitok%3DBAfLqHty&q=75" alt="华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！"></div><p align="center"><em>华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -3810,10 +3610,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 日期： 12月18日（星期五） 时间： 7.30pm 地点： The Theatre at Mediacorp 票价： $208（VIP）、$158、$138、$118、$88 购票： BOOKMYSHOW.SG
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
 ---
 
 ---
@@ -3884,10 +3680,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_music_they-sing-perfectly-like-listenting-to-cd.jpeg%3Fitok%3DjRldQ67n&q=75" alt="单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？"></div><p align="center"><em>单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
 ---
 
 ---
@@ -3927,10 +3719,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg%3Fitok%3DGIrjlJ8B&q=75" alt="食谱：海底椰龙眼雪耳莲子"></div><p align="center"><em>食谱：海底椰龙眼雪耳莲子</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -4030,10 +3818,6 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F30%2F0260730_ls_food_british-hainan-moving-out-in-october_01.jpeg%3Fitok%3D4s4_PG57&q=75" alt="复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点"></div><p align="center"><em>复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
 ---
 
 ---
@@ -4089,10 +3873,6 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F27%2F20260827_ent_mat_yeung_01.jpg%3Fitok%3Dn04pcEgi&q=75" alt="已解封重新营业！杨明马来西亚烧腊店被查封原因是……"></div><p align="center"><em>已解封重新营业！杨明马来西亚烧腊店被查封原因是……</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2F20260829_ent_matyeung.jpg%3Fitok%3Dw0QbbgPE&q=75" alt="新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！"></div><p align="center"><em>新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -4174,10 +3954,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png%3Fitok%3DhEs1G4Jv&q=75" alt="买单时，你会看一眼总额就付钱，还是仔细核对明细？"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
 圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
@@ -4249,10 +4025,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_bodysos_knowing-it-is-unhealthy-yet-chefs-still-use-so-much_01_0.jpg%3Fitok%3D4occDblL&q=75" alt="明知道不健康，厨师为何还要下重手？"></div><p align="center"><em>明知道不健康，厨师为何还要下重手？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_bodysos_how-much-healthier-could-you-be-if-you-gave-up-chilli_01_0.png%3Fitok%3DasZL7SXu&q=75" alt="戒掉辣椒，能还你多少健康？"></div><p align="center"><em>戒掉辣椒，能还你多少健康？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -4327,10 +4099,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F02%2F20260702_sing-like-jay-chou-is-not-an-excuse_01.png%3Fitok%3D6me-a4gp&q=75" alt="“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！"></div><p align="center"><em>“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2F20260522_ls_bodysos_when-my-idols-cannot-sing-anymore_01.jpg%3Fitok%3D7sUWjBfL&q=75" alt="我的偶像“不能唱了”……"></div><p align="center"><em>我的偶像“不能唱了”……</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 

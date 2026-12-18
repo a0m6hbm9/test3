@@ -316,6 +316,40 @@
 
 
 ---
+### 科技大廠AI投資消息激勵　歐股隨全球股市回彈
+
+*2026-12-19 01:32｜徐睿承*
+
+科技大廠AI投資消息激勵 歐股隨全球股市回彈
+
+（中央社倫敦18日綜合外電報導）三星電子（Samsung）、Anthropic、輝達（Nvidia）及蘋果（Apple）等科技大廠紛傳對人工智慧（AI）領域的新投資消息，激勵華爾街在經歷數個交易日震盪後強勁反彈，歐洲股市今天隨全球股市走揚。
+
+倫敦FTSE 100指數上漲88.59點或0.84%，收在10684.84點。
+
+法蘭克福DAX指數上漲289.37點或1.15%，收在25464.88點。
+
+巴黎CAC 40指數上漲79.86點或0.99%，收在8154.31點。（編譯：）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Anthropic、人工智慧、蘋果、輝達、三星電子
+
+
+---
 ### 美光財測未滿足市場期待　早盤重挫逾10%
 
 *2026-12-19｜陳正健*
@@ -506,7 +540,7 @@
 
 *2026-12-18 22:56｜更新：2026-12-18 23:05｜沈佩瑤*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_956937464039_202507140110000000.jpg?w=800&ssl=1&quality=75" alt="圖為衛生福利部食品藥物管理署。（中央社檔案照片）"></div><p align="center"><em>圖為衛生福利部食品藥物管理署。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_956937464039_202507140110000000.jpg&q=75" alt="圖為衛生福利部食品藥物管理署。（中央社檔案照片）"></div><p align="center"><em>圖為衛生福利部食品藥物管理署。（中央社檔案照片）</em></p>
 
 （中央社記者 沈佩瑤 台北18日電）事後避孕藥將試辦「處方、指示」雙軌制，且僅開放「Levonorgestrel 1.5 mg」，藥廠申請後核發具附款限制的指示藥許可證，民眾線上取得QR碼到指定藥局當場服用。
 
@@ -544,45 +578,11 @@
 
 
 ---
-### 楊勇緯本季最終戰　世界柔道大師賽銅牌戰惜敗
-
-*2026-12-18 22:43｜陳容琛*
-
-（中央社記者 陳容琛 台北18日電）在塔吉克首都杜桑貝舉行的世界柔道大師賽，台灣「柔道男神」楊勇緯今天在男子60公斤級銅牌戰惜敗哈薩克好手巴克特詹，無緣登上頒獎台，同時結束今年賽季。
-
-前往塔吉克征戰本季最終戰世界柔道大師賽，楊勇緯首輪獲得輪空，接下來連過兩關挺進8強，然而關鍵戰役不敵世錦賽銀牌得主的哈薩克好手達夫拉特夫（Sherzod Davlatov），未能躋身4強之列，所幸楊勇緯敗部復活戰強勢奪勝，仍保有爭奪銅牌的機會。
-
-楊勇緯在銅牌戰面對另一名哈薩克好手巴克特詹（Aman Bakytzhan），雙方上個月才在薩格勒布大獎賽交鋒，當時楊勇緯歷經超過11分鐘激戰，上演逆轉勝摘金，可惜此役未能延續氣勢，楊勇緯先被對手以袖釣込腰摔到半勝，仍試圖扭轉戰局，甚至終場前30秒取得「有效」，但最後還是以第5名作收。
-
-對於楊勇緯銅牌戰吞敗，指導教練劉文等接受中央社採訪時透露有點可惜，特別是8強戰也有獲勝的機會，只是比賽有時候就是這樣子，過程中只要稍微不注意，將會變成對手進攻的契機。
-
-回顧楊勇緯一整年表現，劉文等認為愛徒已經慢慢把自己調整到比較好的狀態，原本是期待名古屋亞運整個發揮出來，不過楊勇緯給予自己過大壓力，但接下來越來越篤定用什麼策略迎戰，「這幾個選手實力都在伯仲之間，相信勇緯明年調整好，能夠延續這樣好的狀態。」（編輯：管中維）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：名古屋亞運、劉文、楊勇緯、塔吉克
-
-
----
 ### 宜陽軍艦火警上士殉職　賴總統要求查明原因檢討工安
 
 *2026-12-18 20:14｜更新：2026-12-18 20:24｜葉素萍*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1701x900_wmkn_0_C20261218000187.jpg?w=800&ssl=1&quality=75" alt="停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日"></div><p align="center"><em>停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1701x900_wmkn_0_C20261218000187.jpg&q=75" alt="停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日"></div><p align="center"><em>停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日</em></p>
 
 （中央社記者 葉素萍 、吳書緯台北18日電）宜陽軍艦今天維修時發生火警，張姓上士為救火不幸殉職。總統賴清德晚間表達哀痛與不捨，並表示已指示國防部與海軍全力協助家屬治喪與撫卹，並要求查明原因、檢討工安，避免憾事重演。
 
@@ -1038,7 +1038,7 @@
 
 以色列新總理：以軍將續留加薩 哈瑪斯仍未瓦解
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/895x600_wmkn_87846431579_0.jpg?w=800&ssl=1&quality=75" alt="以色列新總理艾森科特18日表示，以軍在「可預見的未來」將繼續留在加薩。（路透社）"></div><p align="center"><em>以色列新總理艾森科特18日表示，以軍在「可預見的未來」將繼續留在加薩。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F895x600_wmkn_87846431579_0.jpg&q=75" alt="以色列新總理艾森科特18日表示，以軍在「可預見的未來」將繼續留在加薩。（路透社）"></div><p align="center"><em>以色列新總理艾森科特18日表示，以軍在「可預見的未來」將繼續留在加薩。（路透社）</em></p>
 
 （中央社耶路撒冷18日綜合外電報導）以色列新總理艾森科特（Gadi Eisenkot）今天表示，以軍在「可預見的未來」將繼續留在加薩，這場歷時3年的大規模戰爭仍未實現瓦解哈瑪斯（Hamas）的目標。
 
@@ -1072,7 +1072,7 @@
 
 *2026-12-18 21:14｜更新：2026-12-18 21:50｜戴雅真*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1047x704_wmkn_494545400301_0.jpg?w=800&ssl=1&quality=75" alt="日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）"></div><p align="center"><em>日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1047x704_wmkn_494545400301_0.jpg&q=75" alt="日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）"></div><p align="center"><em>日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）</em></p>
 
 （中央社記者 戴雅真 東京18日專電）日本北海道東方外海今天晚間發生規模7.2地震，震源深度40公里，北海道別海町觀測到最大震度5強，搖晃範圍遍及北海道、東北及關東部分地區。日本氣象廳指出，日本沿岸可能出現些微海面變動，但無須擔心海嘯造成災害。
 
@@ -1150,7 +1150,7 @@
 
 *2026-12-18 20:49｜更新：2026-12-18 21:13｜戴雅真*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/2000x1333_wmkn_36505657807150_0.jpg?w=800&ssl=1&quality=75" alt="日本國旗。（圖取自Unsplash圖庫）"></div><p align="center"><em>日本國旗。（圖取自Unsplash圖庫）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F2000x1333_wmkn_36505657807150_0.jpg&q=75" alt="日本國旗。（圖取自Unsplash圖庫）"></div><p align="center"><em>日本國旗。（圖取自Unsplash圖庫）</em></p>
 
 （中央社記者 戴雅真 東京18日專電）日本政府今天通過新版「國家安全保障戰略」等安保3文書，除了維持「非核三原則」、仍將中國定位為「前所未有的最大戰略挑戰」，也強調與美國深化包括核武在內的嚇阻合作，並針對中國在台灣周邊軍事活動及實戰能力的提升加強警戒。
 
@@ -1220,7 +1220,7 @@
 
 *2026-12-18 19:53｜更新：2026-12-18 20:06｜李雅雯*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000176.jpg?w=800&ssl=1&quality=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000176.jpg&q=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
 （中央社記者 李雅雯 昆山18日電）滬士電子、昆山瑪冀電子等在中國的台資企業規劃赴港上市。主要原因在於，海外客戶投資A股的難度較高，赴港上市有助於吸引海外資金，配合海外客戶投資需求走。
 
@@ -1244,9 +1244,9 @@
 
 公開資料顯示，目前在中國上市的台資企業計有67家。（編輯：廖文綺）1151218
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000177.jpg?w=800&ssl=1&quality=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000177.jpg&q=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000178.jpg?w=800&ssl=1&quality=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000178.jpg&q=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
 ---
 
@@ -1566,7 +1566,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 20:46｜更新：2026-12-18 21:01｜江明晏*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1350x900_wmkn_0_C20261218000195.jpg?w=800&ssl=1&quality=75" alt="台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日"></div><p align="center"><em>台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1350x900_wmkn_0_C20261218000195.jpg&q=75" alt="台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日"></div><p align="center"><em>台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日</em></p>
 
 （中央社記者 江明晏 台北18日電）台航創立80週年，歷經航運市場起伏，業務逐步拓展至散裝航運、中油代營油輪等，目前擁有23艘散裝船，2026年第2季已有兩艘4萬載重噸級散裝新船交付，另有兩艘6.4萬載重噸級新船，預計於2028年交付。
 
@@ -1606,7 +1606,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 19:27｜更新：2026-12-18 21:01｜江明晏*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1598x900_wmky_0_C20261218000196.jpg?w=800&ssl=1&quality=75" alt="台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日"></div><p align="center"><em>台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1598x900_wmky_0_C20261218000196.jpg&q=75" alt="台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日"></div><p align="center"><em>台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日</em></p>
 
 （中央社記者 江明晏 台北18日電）台灣智慧機器人應用聯盟（TIRAA）今天宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐；針對近期美國收緊晶片出口管制，胡書賓則強調華碩「合規合法」。
 
@@ -1648,7 +1648,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 19:22｜更新：2026-12-18 19:46｜呂晏慈*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x800_wmky_965354133483_202402010054000000.jpg?w=800&ssl=1&quality=75" alt="央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）"></div><p align="center"><em>央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmky_965354133483_202402010054000000.jpg&q=75" alt="央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）"></div><p align="center"><em>央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）</em></p>
 
 （中央社記者 呂晏慈 台北18日電）中央銀行理監事會昨天決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。其中，台灣銀行宣布將自今年12月21日起，足額調升新台幣各天期一般存款及新台幣500萬元以上定期存款及定期儲蓄存款牌告利率。
 
@@ -1754,7 +1754,7 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 *2026-12-18 17:37｜更新：2026-12-18 21:50｜潘姿羽*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x800_wmky_16115514145_202501090195000000.jpg?w=800&ssl=1&quality=75" alt="股匯齊揚。（中央社檔案照片）"></div><p align="center"><em>股匯齊揚。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmky_16115514145_202501090195000000.jpg&q=75" alt="股匯齊揚。（中央社檔案照片）"></div><p align="center"><em>股匯齊揚。（中央社檔案照片）</em></p>
 
 （中央社記者 潘姿羽 台北18日電）國際美元自高檔回落，加上台股延續反彈行情，出口商也積極拋匯，帶動新台幣匯率翻揚，新台幣兌美元今天收盤收33.105元，小升1.5分，台北及元太外匯市場總成交金額放大至27.91億美元。
 
@@ -1870,7 +1870,7 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 ● 越南：越央行美元中心匯率創新高 越南盾貶值壓力升
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261208/800x600_wmkn_505933135552_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F800x600_wmkn_505933135552_0.jpg&q=75"></div>
 
 越南：越央行美元中心匯率創新高 越南盾貶值壓力升
 
@@ -1952,7 +1952,7 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 *2026-12-18 18:59｜更新：2026-12-18 21:24｜曾仁凱*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_749340457382_202611260091000000.jpg?w=800&ssl=1&quality=75" alt="圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）"></div><p align="center"><em>圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_749340457382_202611260091000000.jpg&q=75" alt="圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）"></div><p align="center"><em>圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）</em></p>
 
 （中央社記者 曾仁凱 台北18日電）熱門市值型ETF富邦台50（006208）今天召開受益人會議，正式通過分割案，預計採取「1拆6」分割，以今天收盤價202.55元來看，每張價格由約20.2萬元降到約3.37萬元，可大幅降低投資門檻。
 

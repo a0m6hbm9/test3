@@ -116,7 +116,7 @@ NHK主播說：「緊急地震速報，北海道東部發生強震，請遠離�
 
 CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610093087882.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610093087882.jpg&q=75"></div>
 
 標籤：日本、軍事、防衛
 
@@ -204,11 +204,11 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 雖然這回選舉失利，但阿腰姐並不氣餒，還有意下屆再戰，從沿街叫賣到參選里長，40多年來不變的是對唱歌的熱愛，也讓她的歌聲成為大里街頭的特色之一。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113111130.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111130.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c1/50/61/c0/c15061c09421208eaf2f98964b2beb52.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2F50%2F61%2Fc0%2Fc15061c09421208eaf2f98964b2beb52.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/72/07/bc/e4/7207bce4922ed4695a2d2bea1db1186f.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F72%2F07%2Fbc%2Fe4%2F7207bce4922ed4695a2d2bea1db1186f.webp&q=75"></div>
 
 標籤：台中、唱歌、里長、大里、阿腰姐
 
@@ -232,9 +232,9 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 立委(眾)洪毓祥說：「如果普發1萬可以，為什麼普發2萬就不行，(政院)情勒立法院，綁架總預算，我也很明白國民黨怕被罵，怕流失選票。」普發1萬搶先過關，後續總預算怎麼審，朝野角力正要開始。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611183102653.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102653.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/5b/0d/62/72/5b0d62720999b3f6921b0c70a88ec7eb.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5b%2F0d%2F62%2F72%2F5b0d62720999b3f6921b0c70a88ec7eb.webp&q=1"></div>
 
 標籤：立法院、三讀、總預算、財政部、普發
 
@@ -274,11 +274,11 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 嘉義國際管樂節「踩街嘉年華」12/19登場！ 49支隊伍走上嘉義市街頭
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/57/28/5e/f9/57285ef973f5620eab99ddcd2fb56733.webp" alt="2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)"></div><p align="center"><em>2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F57%2F28%2F5e%2Ff9%2F57285ef973f5620eab99ddcd2fb56733.webp&q=75" alt="2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)"></div><p align="center"><em>2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)</em></p>
 
 「2026嘉義市國際管樂節」於今(18)日熱鬧展開，邀集國內外優秀團隊及音樂家帶來多元演出。而年度重頭戲「踩街嘉年華」將於明(19)日下午2時起正式登場，由49支隊伍吹著管樂、揮舞旗幟、變換隊形，走上嘉義市街頭！其中亮點包括日本八王子高校吹奏樂部將以百人大編制來嘉演出，帶來全日本金獎團隊的演奏與隊形變化。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/81/47/97/2e/8147972ea32b466e337a02dae529936d.webp" alt="(圖/翻攝自 嘉義市政府文化局 臉書)"></div><p align="center"><em>(圖/翻攝自 嘉義市政府文化局 臉書)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F81%2F47%2F97%2F2e%2F8147972ea32b466e337a02dae529936d.webp&q=75" alt="(圖/翻攝自 嘉義市政府文化局 臉書)"></div><p align="center"><em>(圖/翻攝自 嘉義市政府文化局 臉書)</em></p>
 
 「2026嘉義市國際管樂節」將於12月18日至2027年1月1日熱鬧展開，今年以「全嘉一起飛，Let's Play in Chiayi」為主題，邀集來自11國的16組團隊及5位音樂大師參與，帶來吹奏樂、爵士樂及行進樂等多元演出。
 
@@ -288,7 +288,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 另外從20日起一路到明年1月1日，還有54場免費戶外音樂會，分別在文化公園、中正公園演出，由學生樂團、市民樂團與海外團隊輪番演出，從地中海、波蘭爵士到大編制管樂，曲風各有特色！
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109225.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109225.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611013096177.jpg"></div>
 
@@ -398,7 +398,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 鼓山輪渡站新貌！ 陳其邁卸任前巡禮 民眾搶簽名
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113547.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113547.jpg&q=75"></div>
 
 涉詐領助理費 彰化5連霸議員白玉如遭聲押
 

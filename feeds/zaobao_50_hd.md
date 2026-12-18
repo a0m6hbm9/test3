@@ -2,7 +2,7 @@
 
 *2026-12-18 23:54｜陆佳丽*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/433ad3f399fbee5aa2b4d434c6cac993b56d51572906119db2a043a7c7cad4d5?w=1200&ssl=1&quality=75" alt="日本气象厅说，日本北海道东部近海的地震发生于当地时间18日晚上9时55分（新加坡时间晚上8时55分），震中位于北纬43.7度、东经147.0度，震源深度约40公里。 （日本气象厅网页截图）"></div><p align="center"><em>日本气象厅说，日本北海道东部近海的地震发生于当地时间18日晚上9时55分（新加坡时间晚上8时55分），震中位于北纬43.7度、东经147.0度，震源深度约40公里。 （日本气象厅网页截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F433ad3f399fbee5aa2b4d434c6cac993b56d51572906119db2a043a7c7cad4d5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本气象厅说，日本北海道东部近海的地震发生于当地时间18日晚上9时55分（新加坡时间晚上8时55分），震中位于北纬43.7度、东经147.0度，震源深度约40公里。 （日本气象厅网页截图）"></div><p align="center"><em>日本气象厅说，日本北海道东部近海的地震发生于当地时间18日晚上9时55分（新加坡时间晚上8时55分），震中位于北纬43.7度、东经147.0度，震源深度约40公里。 （日本气象厅网页截图）</em></p>
 
 日本北海道东部海域星期五（12月18日）晚上发生7.2级地震，在日本的新加坡人纷纷在社交媒体上报平安，不少人表示感受到震感，新加坡驻东京大使馆提醒在日本的国人密切留意最新预警信息。
 
@@ -14,7 +14,7 @@
 
 日本向来是新加坡人在学校假期的旅游首选地之一，北海道更被许多新加坡人视为冬天滑雪胜地。新加坡驻日本大使馆在官方脸书发文吁请在日本的新加坡人密切留意地震情况。贴文也引述日本气象厅消息说，此次地震级别为7.2级，最大震度五级，目前没有形成海啸威胁。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9cc33df57dbe6010a2329fdd2103cc1e551a3d66430c5edfcd471df81bc5190?w=1200&ssl=1&quality=75" alt="日本北海道发生7.2级地震"></div><p align="center"><em>日本北海道发生7.2级地震</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9cc33df57dbe6010a2329fdd2103cc1e551a3d66430c5edfcd471df81bc5190&q=75" alt="日本北海道发生7.2级地震"></div><p align="center"><em>日本北海道发生7.2级地震</em></p>
 
 新加坡大使馆提醒在日本的新加坡人如需领事协助，可致电大使馆+81 3 3586 9111（非办公时间可拨打+81 90 5258 3252），或电邮至singemb_tyo@mfa.sg联系领事处。
 
@@ -26,7 +26,7 @@
 
 *2026-12-18 23:23｜李国豪*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7799213c87176467312023e1e49a4908c614ef43201211b1be0d42e0ccbb6230?w=1200&ssl=1&quality=75" alt="本地频频传出有巴士车长遭受肢体与言语暴力对待。 （档案照片）"></div><p align="center"><em>本地频频传出有巴士车长遭受肢体与言语暴力对待。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7799213c87176467312023e1e49a4908c614ef43201211b1be0d42e0ccbb6230%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="本地频频传出有巴士车长遭受肢体与言语暴力对待。 （档案照片）"></div><p align="center"><em>本地频频传出有巴士车长遭受肢体与言语暴力对待。 （档案照片）</em></p>
 
 “我们 巴士车长 也是人，和大家一样努力在工作，只希望能平安值班，然后下班回到亲人身边。我们理应受到尊重，任何人都不应该因为履行职责而遭受暴力对待。”
 
@@ -38,7 +38,7 @@
 
 星期三（12月16日），类似事件再次发生。 一名新捷运女巴士车长晚间值勤开巴士时 ，提醒一名男乘客付车资，不料对方非但不配合，还情绪激动对她大声喝骂，并两度挥拳攻击女车长。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f0ff8d4558313d9ea30cc553640fa9714bdb7a292c67b08fc0037450e7d04cd7?w=1200&ssl=1&quality=75" alt="提醒男乘客付车资 女巴士车长遭挥拳打伤"></div><p align="center"><em>提醒男乘客付车资 女巴士车长遭挥拳打伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff0ff8d4558313d9ea30cc553640fa9714bdb7a292c67b08fc0037450e7d04cd7&q=75" alt="提醒男乘客付车资 女巴士车长遭挥拳打伤"></div><p align="center"><em>提醒男乘客付车资 女巴士车长遭挥拳打伤</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F759d4e0996a95e169256e436b7c5c757f984f57597e4fd145f56f0bf0c51cf6c&q=75" alt="巴士车长因未立即开门遭乘客辱骂 工会谴责并提供援助"></div><p align="center"><em>巴士车长因未立即开门遭乘客辱骂 工会谴责并提供援助</em></p>
 
@@ -66,7 +66,7 @@
 
 上述起薪和签约金的调涨，亦是首度由政府出资承担，为的就是吸引更多公民和永久居民加入这个行业，以维持巴士的服务水平。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cba1441b9c5e70eee8953e258e4d658527c81aa6d0a8de64516073c8f8acd209?w=1200&ssl=1&quality=75" alt="公共巴士服务是维持我国社会运转的重要基础服务。（档案照片）"></div><p align="center"><em>公共巴士服务是维持我国社会运转的重要基础服务。（档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcba1441b9c5e70eee8953e258e4d658527c81aa6d0a8de64516073c8f8acd209&q=75" alt="公共巴士服务是维持我国社会运转的重要基础服务。（档案照片）"></div><p align="center"><em>公共巴士服务是维持我国社会运转的重要基础服务。（档案照片）</em></p>
 
 然而，暂且不论实质待遇的改善，是否已能匹配车长的付出，巴士车长在值勤期间所面临的种种乘客不当对待，恐怕依然会令许多潜在求职者却步。
 
@@ -86,7 +86,7 @@
 
 *2026-12-18 22:50｜陈可扬*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/87e3c9d416fd784c41ea18c036e81e203bfae8b861c4d0148a0f2c5243e24ef8?w=1200&ssl=1&quality=75" alt="黄循财总理（左）在对话会上指出，要借助人工智能推动公共服务转型，政府部门须改变自身文化和做事方式。右为加拿大总理卡尼。 （林明顺摄）"></div><p align="center"><em>黄循财总理（左）在对话会上指出，要借助人工智能推动公共服务转型，政府部门须改变自身文化和做事方式。右为加拿大总理卡尼。 （林明顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87e3c9d416fd784c41ea18c036e81e203bfae8b861c4d0148a0f2c5243e24ef8%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄循财总理（左）在对话会上指出，要借助人工智能推动公共服务转型，政府部门须改变自身文化和做事方式。右为加拿大总理卡尼。 （林明顺摄）"></div><p align="center"><em>黄循财总理（左）在对话会上指出，要借助人工智能推动公共服务转型，政府部门须改变自身文化和做事方式。右为加拿大总理卡尼。 （林明顺摄）</em></p>
 
 人工智能虽存在系统失控或被恶意利用的风险，却也为改善民生提供了巨大机遇。 黄循财 总理指出，新加坡和加拿大正加强公共部门合作，互相借鉴运用人工智能推动公共服务转型的经验。
 
@@ -98,9 +98,9 @@
 
 他说，无论是个人还是国家，只有在被逼到极限时，才会发现自己有能力突破现状、克服自身局限。这正是新加坡一直在努力做的事。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/28bb6713136adf0ffd4333f9de1fbab383fcf4dc0563ea4a9a4b963d25a34bc2?w=1200&ssl=1&quality=75" alt="加拿大总理为黄循财总理庆生"></div><p align="center"><em>加拿大总理为黄循财总理庆生</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F28bb6713136adf0ffd4333f9de1fbab383fcf4dc0563ea4a9a4b963d25a34bc2&q=75" alt="加拿大总理为黄循财总理庆生"></div><p align="center"><em>加拿大总理为黄循财总理庆生</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3fc77e061c21a9a47ac582ae3a7029b54674b0af1c32cdc69b0dbc1b6b8f7843?w=1200&ssl=1&quality=75" alt="黄循财总理：当今世界像《权力的游戏》 国际体系面临分崩离析的风险"></div><p align="center"><em>黄循财总理：当今世界像《权力的游戏》 国际体系面临分崩离析的风险</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3fc77e061c21a9a47ac582ae3a7029b54674b0af1c32cdc69b0dbc1b6b8f7843&q=75" alt="黄循财总理：当今世界像《权力的游戏》 国际体系面临分崩离析的风险"></div><p align="center"><em>黄循财总理：当今世界像《权力的游戏》 国际体系面临分崩离析的风险</em></p>
 
 尽管AI可能被不法分子用来作恶，但也能改善民众生活。新加坡因此积极探讨如何利用AI推动公共服务转型。黄总理说，加拿大也在进行类似的工作，两国领导人已就此交换意见，双方正加强公共部门合作，以便互相借鉴经验。
 
@@ -138,7 +138,7 @@
 
 *2026-12-18 22:42｜陈可扬*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8f688260d3158f44f6eb0a5dcb540f0cfd6ff22479f16ab026cbc7841cdbd57a?w=1200&ssl=1&quality=75" alt="黄循财总理指出，新加坡和加拿大的观点相同，即各国须集合起来，聚焦彼此的共同点。 （林明顺摄）"></div><p align="center"><em>黄循财总理指出，新加坡和加拿大的观点相同，即各国须集合起来，聚焦彼此的共同点。 （林明顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8f688260d3158f44f6eb0a5dcb540f0cfd6ff22479f16ab026cbc7841cdbd57a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄循财总理指出，新加坡和加拿大的观点相同，即各国须集合起来，聚焦彼此的共同点。 （林明顺摄）"></div><p align="center"><em>黄循财总理指出，新加坡和加拿大的观点相同，即各国须集合起来，聚焦彼此的共同点。 （林明顺摄）</em></p>
 
 全球领导力真空不断扩大，国际秩序趋于混乱与不可预测，包括加拿大和新加坡在内的中等强国和小国可联合起来，结成联盟，围绕共同利益展开合作。
 
@@ -164,7 +164,7 @@
 
 *2026-12-18 21:58｜陆佳丽*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/969220390eac7221337866a2d6eb7405817692cc5bffed6e4ac7b790d213a4f5?w=1200&ssl=1&quality=75" alt="数码发展及新闻部兼保健卫生部高级政务部长陈杰豪在脸书发文，提醒公众在个人资料外泄后，该如何应对。 （档案照片）"></div><p align="center"><em>数码发展及新闻部兼保健卫生部高级政务部长陈杰豪在脸书发文，提醒公众在个人资料外泄后，该如何应对。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F969220390eac7221337866a2d6eb7405817692cc5bffed6e4ac7b790d213a4f5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="数码发展及新闻部兼保健卫生部高级政务部长陈杰豪在脸书发文，提醒公众在个人资料外泄后，该如何应对。 （档案照片）"></div><p align="center"><em>数码发展及新闻部兼保健卫生部高级政务部长陈杰豪在脸书发文，提醒公众在个人资料外泄后，该如何应对。 （档案照片）</em></p>
 
 近期，在本地和国际上接连发生网络安全事故，数码发展及新闻部兼保健卫生部高级政务部长 陈杰豪 在脸书发文，提醒公众应该留意哪些迹象，并整理出例子，让公众知道资料遭泄露后，该采取什么应对措施。
 
@@ -176,15 +176,15 @@
 
 陈杰豪也在贴文中整理了一些例子，说明哪些个人资料外泄后可能如何遭利用、公众应留意相关迹象。一旦发现资料外泄，公众也应采取措施应对，当中包括查明外泄了哪些信息、加强账户安全、密切留意账户活动，以及在之后的几个月都保持警惕。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc365ea1bc7ee8708f67323d68a0ab1da7c1a5d4570d33ffa8a90212b741802d?w=1200&ssl=1&quality=75" alt="【红蚂蚁】网袭导致个人信息大量外泄 恐使诈骗“更好做”"></div><p align="center"><em>【红蚂蚁】网袭导致个人信息大量外泄 恐使诈骗“更好做”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc365ea1bc7ee8708f67323d68a0ab1da7c1a5d4570d33ffa8a90212b741802d&q=75" alt="【红蚂蚁】网袭导致个人信息大量外泄 恐使诈骗“更好做”"></div><p align="center"><em>【红蚂蚁】网袭导致个人信息大量外泄 恐使诈骗“更好做”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e7d45faad7c5f241d69c4f6b018e929c1a41130264843fbb9c4c427d65f33e5?w=1200&ssl=1&quality=75" alt="政府联手谷歌推新技术 实时侦测安卓设备发警示防诈"></div><p align="center"><em>政府联手谷歌推新技术 实时侦测安卓设备发警示防诈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e7d45faad7c5f241d69c4f6b018e929c1a41130264843fbb9c4c427d65f33e5&q=75" alt="政府联手谷歌推新技术 实时侦测安卓设备发警示防诈"></div><p align="center"><em>政府联手谷歌推新技术 实时侦测安卓设备发警示防诈</em></p>
 
 他也指出，如果受害者已陷入诈骗圈套，则应视不同情况采取补救措施。若公众已向骗子提供银行资料或进行转账，就须第一时间致电银行的防诈热线并报警处理。
 
 他强调，公众必须保持警惕，但企业和公共机构也须负起责任妥善保护公众交托的个人资料。他也呼吁公众与亲友分享这些防诈信息。如果公众不确定对方是否骗子，可在回复信息或付款前，拨打ScamShield反诈热线1799查明真伪。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/be94a714d143763959b044e3c634d27ca50c0bf519cc9ebacbe455e66b5d4217?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe94a714d143763959b044e3c634d27ca50c0bf519cc9ebacbe455e66b5d4217&q=75"></div>
 
 陈杰豪提醒公众，接到涉及个人资料、交易或付款的要求时，应通过官方渠道独立核实，不要直接点击信息中的链接，也切勿拨打对方提供的电话号码。
 
@@ -202,7 +202,7 @@
 
 12月18日是黄循财总理的54岁生日，加拿大总理卡尼在晚宴上提前为即将结束访问的黄总理庆生。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1de4503c42fd5c1facf2b8cff3952d9d717069708fe93dde0ab746371eefbff?w=1200&ssl=1&quality=75" alt="加拿大总理卡尼（背对镜头，右）为黄循财总理（面对镜头，中）准备了生日蛋糕惊喜。黄总理身旁是我国非常驻加拿大最高专员陈振泉（面对镜头，右二）。 （取自黄循财总理X平台）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1de4503c42fd5c1facf2b8cff3952d9d717069708fe93dde0ab746371eefbff%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="加拿大总理卡尼（背对镜头，右）为黄循财总理（面对镜头，中）准备了生日蛋糕惊喜。黄总理身旁是我国非常驻加拿大最高专员陈振泉（面对镜头，右二）。 （取自黄循财总理X平台）"></div>
 
 加拿大总理卡尼（背对镜头，右）为黄循财总理（面对镜头，中）准备了生日蛋糕惊喜。黄总理身旁是我国非常驻加拿大最高专员陈振泉（面对镜头，右二）。 （取自黄循财总理X平台）
 
@@ -212,11 +212,11 @@
 
 卡尼在加拿大当地时间星期三（16日）晚间为黄总理设宴。黄总理贴文附上的照片显示，他面前有一个点亮蜡烛的小蛋糕，他满脸笑容地双手合十，感谢大家献上生日祝福。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d547ec8e5900fb932a811f76736b90cfd4ba495890635dda4a6a2fce1636db9?w=1200&ssl=1&quality=75" alt="黄总理 生日快乐！"></div><p align="center"><em>黄总理 生日快乐！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d547ec8e5900fb932a811f76736b90cfd4ba495890635dda4a6a2fce1636db9&q=75" alt="黄总理 生日快乐！"></div><p align="center"><em>黄总理 生日快乐！</em></p>
 
 新加坡与加拿大签署《经济伙伴关系框架》 锁定六大方向深化合作
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ddc136026186bac1ccdcf3b4d9d0e506a83c2da14b13bcfbc311990579eeeb0a?w=1200&ssl=1&quality=75" alt="新加坡与加拿大签署《经济伙伴关系框架》 锁定六大方向深化合作"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fddc136026186bac1ccdcf3b4d9d0e506a83c2da14b13bcfbc311990579eeeb0a&q=75" alt="新加坡与加拿大签署《经济伙伴关系框架》 锁定六大方向深化合作"></div>
 
 新捷运与导盲犬协会签两年合作 每年拟办六场活动助视障者融入社会
 
@@ -230,7 +230,7 @@
 
 *2026-12-18 21:25｜谢慧平*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5d3559087e0de149eac499c4a9a4dec049be16b4806b8d300769607d21bfe58a?w=1200&ssl=1&quality=75" alt="国家发展部兼交通部高级政务部长孙雪玲（中）见证了新捷运集团总裁沈维明（左）和新加坡导盲犬协会首席执行官吴建樑（右）签署谅解备忘录。 （关俊威摄）"></div><p align="center"><em>国家发展部兼交通部高级政务部长孙雪玲（中）见证了新捷运集团总裁沈维明（左）和新加坡导盲犬协会首席执行官吴建樑（右）签署谅解备忘录。 （关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5d3559087e0de149eac499c4a9a4dec049be16b4806b8d300769607d21bfe58a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="国家发展部兼交通部高级政务部长孙雪玲（中）见证了新捷运集团总裁沈维明（左）和新加坡导盲犬协会首席执行官吴建樑（右）签署谅解备忘录。 （关俊威摄）"></div><p align="center"><em>国家发展部兼交通部高级政务部长孙雪玲（中）见证了新捷运集团总裁沈维明（左）和新加坡导盲犬协会首席执行官吴建樑（右）签署谅解备忘录。 （关俊威摄）</em></p>
 
 未来两年，榜鹅海岸地铁站、淡滨尼地铁站的“康乐村”等公共交通场所将迎来更多活动。 视障者 、他们的看护者和家人，以及公众将可以欣赏现场音乐表演，或有机会参与手工黏土创作等项目，共同打造更具包容的社会环境。
 
@@ -242,9 +242,9 @@
 
 孙雪玲致辞时指出，不同群体面临不同的出行障碍，因此除了无障碍基础设施外，也须提高交通工作者及公众的包容意识，并对两家机构能贡献所长、推动共同目标表示欣慰。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/262f05254594c86cb11f2469507d38cceb5da2e8ea33b8eac146810417345653?w=1200&ssl=1&quality=75" alt="不让视力定义人生价值 冲破视障阴霾 活出生命亮色"></div><p align="center"><em>不让视力定义人生价值 冲破视障阴霾 活出生命亮色</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F262f05254594c86cb11f2469507d38cceb5da2e8ea33b8eac146810417345653&q=75" alt="不让视力定义人生价值 冲破视障阴霾 活出生命亮色"></div><p align="center"><em>不让视力定义人生价值 冲破视障阴霾 活出生命亮色</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/8d3dc88d196d53e98a5256f97001931e5e64bd56de2bb3fecee796b35ed1b80f?w=1200&ssl=1&quality=75" alt="不向命运低头 视障男子勇夺HYROX个人赛冠军"></div><p align="center"><em>不向命运低头 视障男子勇夺HYROX个人赛冠军</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F8d3dc88d196d53e98a5256f97001931e5e64bd56de2bb3fecee796b35ed1b80f&q=75" alt="不向命运低头 视障男子勇夺HYROX个人赛冠军"></div><p align="center"><em>不向命运低头 视障男子勇夺HYROX个人赛冠军</em></p>
 
 她说：“构建包容社会是我们共同的责任，交通运营者、政府机构、社区组织及广大公众都应各尽其责。归根结底，我们这一集体合作能否取得成功，不在于组织了多少活动，而在于建立了多少友谊、增加了多少信心、给予了看护者多少支持，以及为每个人创造了多少机会。”
 
@@ -256,7 +256,7 @@
 
 为此，她下定决心要带着玉儿走遍全岛所有地铁与轻轨站，并花了两年多完成这件事。她说：“要提高公众意识，就必须让他们亲眼看到。我希望视障者带导盲犬出行的场景在日常生活中能变得习以为常。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3c994a6942e3c515d0669bdc27e0d124f01d465656bc0d94a4b05417afbe8393?w=1200&ssl=1&quality=75" alt="现年63岁的林来荫患有视锥细胞营养不良，与导盲犬“玉儿”已相伴约四年。（关俊威摄）"></div><p align="center"><em>现年63岁的林来荫患有视锥细胞营养不良，与导盲犬“玉儿”已相伴约四年。（关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3c994a6942e3c515d0669bdc27e0d124f01d465656bc0d94a4b05417afbe8393&q=75" alt="现年63岁的林来荫患有视锥细胞营养不良，与导盲犬“玉儿”已相伴约四年。（关俊威摄）"></div><p align="center"><em>现年63岁的林来荫患有视锥细胞营养不良，与导盲犬“玉儿”已相伴约四年。（关俊威摄）</em></p>
 
 林来荫也对两家机构合作举办的活动表示期待，并乐意在宣导等活动上分享自己的经历，以加深公众的理解。
 
@@ -268,7 +268,7 @@
 
 *2026-12-18 21:01｜郭跃男*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9eee1aceafa240ad533af5abe91f0abce5bbd8c4392c3e5bfd10c300802a124?w=1200&ssl=1&quality=75" alt="众圣之家40年来从最初仅30个床位的疗养院，发展至如今有四家疗养院及三家乐龄护理中心与活跃乐龄中心的社服机构。图为筹款董事部主席陈志明（左起）、主席杨友仁医生、社会政策统筹部长兼保健卫生部长王乙康、总裁陈志群，创始总裁李宗楷。 （李冠卫摄）"></div><p align="center"><em>众圣之家40年来从最初仅30个床位的疗养院，发展至如今有四家疗养院及三家乐龄护理中心与活跃乐龄中心的社服机构。图为筹款董事部主席陈志明（左起）、主席杨友仁医生、社会政策统筹部长兼保健卫生部长王乙康、总裁陈志群，创始总裁李宗楷。 （李冠卫摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9eee1aceafa240ad533af5abe91f0abce5bbd8c4392c3e5bfd10c300802a124%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="众圣之家40年来从最初仅30个床位的疗养院，发展至如今有四家疗养院及三家乐龄护理中心与活跃乐龄中心的社服机构。图为筹款董事部主席陈志明（左起）、主席杨友仁医生、社会政策统筹部长兼保健卫生部长王乙康、总裁陈志群，创始总裁李宗楷。 （李冠卫摄）"></div><p align="center"><em>众圣之家40年来从最初仅30个床位的疗养院，发展至如今有四家疗养院及三家乐龄护理中心与活跃乐龄中心的社服机构。图为筹款董事部主席陈志明（左起）、主席杨友仁医生、社会政策统筹部长兼保健卫生部长王乙康、总裁陈志群，创始总裁李宗楷。 （李冠卫摄）</em></p>
 
 告别冷冰冰的病床和走廊，未来住在疗养院里，也能像在自家一样推开房门走进客厅，和邻居一起在餐桌前聊天、叠衣服。众圣之家明年将翻新淡滨尼、义顺和后港疗养院舍的部分房间，给日益增多的 失智症 及体弱长者打造真正有归属感的“家”。
 
@@ -278,13 +278,13 @@
 
 在裕廊东的众圣之家率先启动的试点计划中，住户能共同用餐、参与备餐，行动较方便的住户还能自己叠衣服、帮忙清洗餐具。和以往模式不同的是，住户们能对自己的生活更有参与感，还能促进彼此间的人际关系。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e51181aad1e85f53e124cc7b7d7835672637453c7293b34f368c1d675b75634?w=1200&ssl=1&quality=75" alt="裕廊东的众圣之家率先启动的试点计划，让住户们共同用餐、拔豆芽备菜，保持活跃的同时增进感情。（海峡时报）"></div><p align="center"><em>裕廊东的众圣之家率先启动的试点计划，让住户们共同用餐、拔豆芽备菜，保持活跃的同时增进感情。（海峡时报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e51181aad1e85f53e124cc7b7d7835672637453c7293b34f368c1d675b75634&q=75" alt="裕廊东的众圣之家率先启动的试点计划，让住户们共同用餐、拔豆芽备菜，保持活跃的同时增进感情。（海峡时报）"></div><p align="center"><em>裕廊东的众圣之家率先启动的试点计划，让住户们共同用餐、拔豆芽备菜，保持活跃的同时增进感情。（海峡时报）</em></p>
 
 王乙康说：“久而久之，这里将成为一个他们感到更熟悉、更有归属感的居所。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6fb7972d6dcc750672bf9291da8df8bf29874f983438007ac7a74320d0a3ce1f?w=1200&ssl=1&quality=75" alt="把握失智症前黄金期 邱德拔医院设门诊专攻早期诊断与干预"></div><p align="center"><em>把握失智症前黄金期 邱德拔医院设门诊专攻早期诊断与干预</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fb7972d6dcc750672bf9291da8df8bf29874f983438007ac7a74320d0a3ce1f&q=75" alt="把握失智症前黄金期 邱德拔医院设门诊专攻早期诊断与干预"></div><p align="center"><em>把握失智症前黄金期 邱德拔医院设门诊专攻早期诊断与干预</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7658af3cc647d8bc3d1f3bcc0391dc5b0ef61d1b4e13ef39234b0458622dc2d2?w=1200&ssl=1&quality=75" alt="本地首推基层医疗及早介入慈怀疗护 未来四年惠及1200人"></div><p align="center"><em>本地首推基层医疗及早介入慈怀疗护 未来四年惠及1200人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7658af3cc647d8bc3d1f3bcc0391dc5b0ef61d1b4e13ef39234b0458622dc2d2&q=75" alt="本地首推基层医疗及早介入慈怀疗护 未来四年惠及1200人"></div><p align="center"><em>本地首推基层医疗及早介入慈怀疗护 未来四年惠及1200人</em></p>
 
 众圣之家也正将住户与周边的社区联系起来。裕廊东的众圣之家正与裕廊—金文泰—武吉巴督市镇理事会合作，修建直接通往隔壁社区健身角落的衔接门，为住户提供锻炼、结识他人并继续融入社区生活的场所。
 
@@ -308,7 +308,7 @@
 
 *2026-12-18 20:48｜陆佳丽*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a94d38dfe63f6a15467fd7d668e09ecfb4fc0a716cb6e8e35a34c3380267ad5?w=1200&ssl=1&quality=75" alt="万态野生动物世界的犀牛家族增添了新成员，在脸书贴文让公众为它投选名字。 （万态野生动物世界脸书）"></div><p align="center"><em>万态野生动物世界的犀牛家族增添了新成员，在脸书贴文让公众为它投选名字。 （万态野生动物世界脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a94d38dfe63f6a15467fd7d668e09ecfb4fc0a716cb6e8e35a34c3380267ad5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="万态野生动物世界的犀牛家族增添了新成员，在脸书贴文让公众为它投选名字。 （万态野生动物世界脸书）"></div><p align="center"><em>万态野生动物世界的犀牛家族增添了新成员，在脸书贴文让公众为它投选名字。 （万态野生动物世界脸书）</em></p>
 
 万态野生动物世界宣布， 新加坡动物园 非洲展区迎来新成员，它就是由白犀牛妈妈东萨（Donsa）诞下的小犀牛。小犀牛目前还没取名字，园方因此为它征名。
 
@@ -318,13 +318,13 @@
 
 公众可在贴文下方留言投选心仪的名字。万态野生动物世界也呼吁访客前往新加坡动物园的非洲展区探望小犀牛和它的妈妈，并指出小犀牛仍在适应新家、需要充足休息以健康成长，因此访客未必总能见到它，希望公众耐心等候。园方也指出，最终胜出的名字将在稍后公布，投选的截止日期是本月24日。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/782ad39beafc1d88117555b8792bb823a90eafd81792040708fcae8fcf53bee4?w=1200&ssl=1&quality=75" alt="小犀牛（前）紧跟在妈妈东萨（后）身边，学习重要的生存技能。（万态野生动物世界脸书）"></div><p align="center"><em>小犀牛（前）紧跟在妈妈东萨（后）身边，学习重要的生存技能。（万态野生动物世界脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F782ad39beafc1d88117555b8792bb823a90eafd81792040708fcae8fcf53bee4&q=75" alt="小犀牛（前）紧跟在妈妈东萨（后）身边，学习重要的生存技能。（万态野生动物世界脸书）"></div><p align="center"><em>小犀牛（前）紧跟在妈妈东萨（后）身边，学习重要的生存技能。（万态野生动物世界脸书）</em></p>
 
 文中也提到，小犀牛现在紧跟在妈妈身边学习重要的生存技能，对这个小家伙来说，其中就包括在泥里打滚，泥潭成了它最爱的去处。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8c7f8bd87c96cfde816888e7a1e62b74f43e4aea0554afedb6b882521a008c3a?w=1200&ssl=1&quality=75" alt="雨林探险园迎来第一只在东南亚诞生的㺢㹢狓"></div><p align="center"><em>雨林探险园迎来第一只在东南亚诞生的㺢㹢狓</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c7f8bd87c96cfde816888e7a1e62b74f43e4aea0554afedb6b882521a008c3a&q=75" alt="雨林探险园迎来第一只在东南亚诞生的㺢㹢狓"></div><p align="center"><em>雨林探险园迎来第一只在东南亚诞生的㺢㹢狓</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/612696e9fcf0d8348fa74d74e8c8458089d01b116eb3178cd816b797fa98fbe0?w=1200&ssl=1&quality=75" alt="万态每年送5万张免费门票 助有需要家庭畅游野生动物世界"></div><p align="center"><em>万态每年送5万张免费门票 助有需要家庭畅游野生动物世界</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F612696e9fcf0d8348fa74d74e8c8458089d01b116eb3178cd816b797fa98fbe0&q=75" alt="万态每年送5万张免费门票 助有需要家庭畅游野生动物世界"></div><p align="center"><em>万态每年送5万张免费门票 助有需要家庭畅游野生动物世界</em></p>
 
 园方也不忘分享有关犀牛的冷知识，其中，泥巴是犀牛的天然防晒霜，也有驱赶昆虫的作用；而小犀牛每天可增重多达1.5公斤。
 
@@ -336,7 +336,7 @@
 
 *2026-12-18 20:29｜董柏汝*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/559bb9c3274d86f58d69809d612ed88d504c80b23df6aaff27dbb325f950827c?w=1200&ssl=1&quality=75" alt="移民与关卡局12月18日发文告说，年底学校假期第一周（11月20日至26日），超过380万人次经兀兰和大士关卡通关。 （取自脸书）"></div><p align="center"><em>移民与关卡局12月18日发文告说，年底学校假期第一周（11月20日至26日），超过380万人次经兀兰和大士关卡通关。 （取自脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F559bb9c3274d86f58d69809d612ed88d504c80b23df6aaff27dbb325f950827c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="移民与关卡局12月18日发文告说，年底学校假期第一周（11月20日至26日），超过380万人次经兀兰和大士关卡通关。 （取自脸书）"></div><p align="center"><em>移民与关卡局12月18日发文告说，年底学校假期第一周（11月20日至26日），超过380万人次经兀兰和大士关卡通关。 （取自脸书）</em></p>
 
 圣诞节和新年假期将至，加上学校假期，移民局预计从12月24日至1月4日，兀兰和大士两个陆路关卡将持续严重拥堵。当局促请旅客提早规划行程、检查护照和QR码，并且尽量错峰出行。
 
@@ -348,9 +348,9 @@
 
 当局鼓励旅客使用MyICA手机应用生成的QR码通关，以加快通关流程。当局指出，自落实QR码、让电单车骑士使用脸部识别通关等新通关方式以来，出境高峰时段的通关量提高超过35%；和冠病疫情暴发前的2019年相比，每小时通关人数增加7600名。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2bc30c9b80caeb1287214627b4d24cd04d2212226f90e586c1eabe59a7f5a67?w=1200&ssl=1&quality=75" alt="学校假期新马陆路关卡料迎车龙 四贴士帮你策划出行"></div><p align="center"><em>学校假期新马陆路关卡料迎车龙 四贴士帮你策划出行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2bc30c9b80caeb1287214627b4d24cd04d2212226f90e586c1eabe59a7f5a67&q=75" alt="学校假期新马陆路关卡料迎车龙 四贴士帮你策划出行"></div><p align="center"><em>学校假期新马陆路关卡料迎车龙 四贴士帮你策划出行</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a12d21890b2a4a042bfaf0b6f89aabfc62a98387a9e6cf3dfe8489052c58fd9a?w=1200&ssl=1&quality=75" alt="逾200万人次屠妖节通关 年底假期关卡料排长龙"></div><p align="center"><em>逾200万人次屠妖节通关 年底假期关卡料排长龙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa12d21890b2a4a042bfaf0b6f89aabfc62a98387a9e6cf3dfe8489052c58fd9a&q=75" alt="逾200万人次屠妖节通关 年底假期关卡料排长龙"></div><p align="center"><em>逾200万人次屠妖节通关 年底假期关卡料排长龙</em></p>
 
 驾驶者前往和途经陆路关卡时也应配合关卡人员，遵守车道纪律和交通规则；插队会扰乱交通秩序并耽误其他旅客，违例者将被令折返重新排队。
 
@@ -650,7 +650,7 @@
 
 *2026-12-19 00:05｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/84532f5e31454b3d34ed4924d8a360733a647484cd299e62dc46814018f0c718?w=1200&ssl=1&quality=75" alt="加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）"></div><p align="center"><em>加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84532f5e31454b3d34ed4924d8a360733a647484cd299e62dc46814018f0c718%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）"></div><p align="center"><em>加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）</em></p>
 
 加拿大最高法院星期五裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。这项裁决料将限制 加拿大 各地警察的执法权力。
 
@@ -662,9 +662,9 @@
 
 法院指出，有关法规赋予警方缺乏明确规范的自由裁量权，使警员在决定截查对象时，可能受到有意识或无意识的种族偏见影响。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b44f1c74951d64f0c6cc8810c99c6076670b2e4888093fb9f2e31ab492e33da6?w=1200&ssl=1&quality=75" alt="加拿大印度达成贸易协议 逾95%双边贸易将减免关税"></div><p align="center"><em>加拿大印度达成贸易协议 逾95%双边贸易将减免关税</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb44f1c74951d64f0c6cc8810c99c6076670b2e4888093fb9f2e31ab492e33da6&q=75" alt="加拿大印度达成贸易协议 逾95%双边贸易将减免关税"></div><p align="center"><em>加拿大印度达成贸易协议 逾95%双边贸易将减免关税</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/53223c023b031a9014ad3bf018c675dfd11a4b335f65ec244603df5f8d287ca8?w=1200&ssl=1&quality=75" alt="巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普"></div><p align="center"><em>巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F53223c023b031a9014ad3bf018c675dfd11a4b335f65ec244603df5f8d287ca8&q=75" alt="巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普"></div><p align="center"><em>巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普</em></p>
 
 法院也指出，有关法规对道路安全的益处有限且未经证实，却严重伤害黑人群体，并削弱加拿大社会的凝聚力。
 
@@ -684,7 +684,7 @@
 
 *2026-12-18 23:58｜海珂娴*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/672cafc1e8caee97dd47737b47a96a9dfd4f2be6115fa4af9a8b475c39d38bf1?w=1200&ssl=1&quality=75" alt="举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）"></div><p align="center"><em>举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F672cafc1e8caee97dd47737b47a96a9dfd4f2be6115fa4af9a8b475c39d38bf1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）"></div><p align="center"><em>举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）</em></p>
 
 （纽约综合电）在美国纽约地铁站遭围殴身亡的中国厨师梁杰财星期五（12月18日）举行葬礼仪式，前去吊唁的人在殡仪馆外排起了长龙。
 
@@ -696,9 +696,9 @@
 
 梁杰财遇害案 在美中两国 掀起谴责歧视亚裔的政治风暴 ，但他的家属希望葬礼能够平静进行，请求吊唁者保持庄重、肃穆的氛围，避免携带政治横幅或写有特定政治人物姓名的标语牌。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/61067a8f7101d08528657bbac8e89a8119000df884700339df63deecba0a2e84?w=1200&ssl=1&quality=75" alt="姚占新：美国华人的个人成功如何转化为公共力量？"></div><p align="center"><em>姚占新：美国华人的个人成功如何转化为公共力量？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61067a8f7101d08528657bbac8e89a8119000df884700339df63deecba0a2e84&q=75" alt="姚占新：美国华人的个人成功如何转化为公共力量？"></div><p align="center"><em>姚占新：美国华人的个人成功如何转化为公共力量？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/268633f166b53b5f0656354487148459f80f23ef54c397a71bc441fbe9c88964?w=1200&ssl=1&quality=75" alt="纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默"></div><p align="center"><em>纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F268633f166b53b5f0656354487148459f80f23ef54c397a71bc441fbe9c88964&q=75" alt="纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默"></div><p align="center"><em>纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默</em></p>
 
 葬礼主要出席者包括梁杰财的前妻、儿子、母亲、堂亲，以及居住在委内瑞拉的兄姐；美国恩平同乡会的许多老乡也到场吊唁。
 
@@ -716,7 +716,7 @@
 
 *2026-12-18 23:34｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab197643fa09fd5043802913da0e770bb6668d23f87ad2a5d522b56dbbb15a82?w=1200&ssl=1&quality=75" alt="10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）"></div><p align="center"><em>10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab197643fa09fd5043802913da0e770bb6668d23f87ad2a5d522b56dbbb15a82%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）"></div><p align="center"><em>10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）</em></p>
 
 法国 社会动荡导致不少富裕游客取消行程，巴黎高档酒店纷纷在圣诞佳节降价揽客，也使原本面对销售疲软困境的奢侈品业雪上加霜。
 
@@ -728,9 +728,9 @@
 
 法国10月爆发数十年来最严重的城市骚乱 ，相关画面传遍全球，多家酒店自那以来陆续接到取消预订的通知。法国酒店业协会指出，取消行程的游客主要来自美国、巴西及亚洲。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e91872f6446bbb37ac17610dd3eabe5d97f811ebe662140e7bb72c22a499b3aa?w=1200&ssl=1&quality=75" alt="法国考虑提前举行明年总统选举"></div><p align="center"><em>法国考虑提前举行明年总统选举</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe91872f6446bbb37ac17610dd3eabe5d97f811ebe662140e7bb72c22a499b3aa&q=75" alt="法国考虑提前举行明年总统选举"></div><p align="center"><em>法国考虑提前举行明年总统选举</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7db52b3a9c9cf98608e8b438345d7889d65d95b28f0ad11f538c906ffb0fc0bf?w=1200&ssl=1&quality=75" alt="被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会"></div><p align="center"><em>被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7db52b3a9c9cf98608e8b438345d7889d65d95b28f0ad11f538c906ffb0fc0bf&q=75" alt="被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会"></div><p align="center"><em>被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会</em></p>
 
 巴黎一家高端旅游公司的负责人说：“有客户10月17日抵达机场后，从手机上看到当地发生的情况，随即掉头离开。”
 
@@ -744,7 +744,7 @@
 
 *2026-12-18 23:24｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/69604f15bc87b457f04d3f8c5ae432666f3bbd875cc72c11bf67a493fa4eed16?w=1200&ssl=1&quality=75" alt="一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）"></div><p align="center"><em>一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F69604f15bc87b457f04d3f8c5ae432666f3bbd875cc72c11bf67a493fa4eed16%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）"></div><p align="center"><em>一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）</em></p>
 
 一艘载有49名非洲移民的橡皮艇在 意大利 南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙、两人失踪，另有32人生还。
 
@@ -756,7 +756,7 @@
 
 海岸警卫队说，部分移民在橡皮艇触礁后自行上岸，警方于当地时间星期五凌晨零时50分左右发现他们。据幸存者透露，其中一名移民在渡海途中落水。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8197cc74603117216cb258f8badc021fb1b9366359780a5be1ebaa0940c83116?w=1200&ssl=1&quality=75" alt="美科技巨头大举发债 意大利忧AI泡沫波及欧洲"></div><p align="center"><em>美科技巨头大举发债 意大利忧AI泡沫波及欧洲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8197cc74603117216cb258f8badc021fb1b9366359780a5be1ebaa0940c83116&q=75" alt="美科技巨头大举发债 意大利忧AI泡沫波及欧洲"></div><p align="center"><em>美科技巨头大举发债 意大利忧AI泡沫波及欧洲</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3&q=75" alt="意大利通过新法 禁13岁以下儿童用社媒"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
 
@@ -950,13 +950,13 @@
 
 合登集团（Huttons）在报告中指出，店屋交易额自2021年高峰以来总体呈下行趋势。在8M此次交易完成前，今年全年预计有75间店屋成交，少于去年的92间；成交总额预计为6亿7500万元，较去年减少约18%。不过，随着最新43间店屋交易完成，店屋成交量有望回升至接近2023年水平，当年共交易131间店屋。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2db31a81fd2044c13987a1f1ba9f47b959ab28dc350e9ea8fff2255bfa28b8c?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2db31a81fd2044c13987a1f1ba9f47b959ab28dc350e9ea8fff2255bfa28b8c&q=75"></div>
 
 在上述大型组合交易未完成之前，新加坡店屋市场的交投有放缓的趋势。合登集团高级数据分析总监李思德接受《联合早报》访问时说，店屋供应有限，业主卖出后可能难以再买入另一间，因此不轻易出售。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/09f807d04fd68656ac48e50fe55549a8c5b0318699ea3992d31265709a3deb48?w=1200&ssl=1&quality=75" alt="8M房地产逾5亿元收购丹戎巴葛43间店屋 创最大宗受保留店屋交易"></div><p align="center"><em>8M房地产逾5亿元收购丹戎巴葛43间店屋 创最大宗受保留店屋交易</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F09f807d04fd68656ac48e50fe55549a8c5b0318699ea3992d31265709a3deb48&q=75" alt="8M房地产逾5亿元收购丹戎巴葛43间店屋 创最大宗受保留店屋交易"></div><p align="center"><em>8M房地产逾5亿元收购丹戎巴葛43间店屋 创最大宗受保留店屋交易</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8e7bbe58f881e6dccd07ed57f8ea0c0091fcd6162d99a4be1e6e467f663de7a?w=1200&ssl=1&quality=75" alt="星狮地产以1.75亿元完成收购卡佩芝台17栋保留店屋"></div><p align="center"><em>星狮地产以1.75亿元完成收购卡佩芝台17栋保留店屋</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8e7bbe58f881e6dccd07ed57f8ea0c0091fcd6162d99a4be1e6e467f663de7a&q=75" alt="星狮地产以1.75亿元完成收购卡佩芝台17栋保留店屋"></div><p align="center"><em>星狮地产以1.75亿元完成收购卡佩芝台17栋保留店屋</em></p>
 
 他说：“业主出售压力不大，除非买家愿意支付溢价。买卖双方的价格预期往往存在差距，导致交易陷入僵局。”
 
@@ -990,7 +990,7 @@
 
 *2026-12-18 23:07｜刘柳*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe974ee15babec531ea4ca83a0e5c79f7c0231e30384482d54cd0cfc494c1771?w=1200&ssl=1&quality=75" alt="中国科技巨头华为据报计划明年将人工智能晶片出货量提高一倍，增至200多万颗。 （法新社档案照片）"></div><p align="center"><em>中国科技巨头华为据报计划明年将人工智能晶片出货量提高一倍，增至200多万颗。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe974ee15babec531ea4ca83a0e5c79f7c0231e30384482d54cd0cfc494c1771%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国科技巨头华为据报计划明年将人工智能晶片出货量提高一倍，增至200多万颗。 （法新社档案照片）"></div><p align="center"><em>中国科技巨头华为据报计划明年将人工智能晶片出货量提高一倍，增至200多万颗。 （法新社档案照片）</em></p>
 
 中国科技巨头华为据报计划明年将人工智能（AI）晶片出货量提高一倍，增至200多万颗，以在美国竞争对手 英伟达受出口管制影响 之际，争取更多中国市场份额。分析认为，英伟达出口受限对华为是重大利好，但产能也是制约华为的关键瓶颈。
 
@@ -1002,9 +1002,9 @@
 
 路透社引述一名知情人士说，华为向供应商提出200多万颗晶片的目标，是作为生产规划的指导依据，并非对实际出货量的预测。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/be08a0d20401c3379b25e9f9abe7715fb58c165a633a2e402ad30fb98929c585?w=1200&ssl=1&quality=75" alt="消息：华为明年拟出货逾200万颗AI晶片 内存短缺或添变数"></div><p align="center"><em>消息：华为明年拟出货逾200万颗AI晶片 内存短缺或添变数</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe08a0d20401c3379b25e9f9abe7715fb58c165a633a2e402ad30fb98929c585&q=75" alt="消息：华为明年拟出货逾200万颗AI晶片 内存短缺或添变数"></div><p align="center"><em>消息：华为明年拟出货逾200万颗AI晶片 内存短缺或添变数</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b954189119795a5eac665c2fa80b22f363b65ab539ad356017b077ac844d6d4?w=1200&ssl=1&quality=75" alt="深度求索通过英伟达和华为晶片为最先进模型进阶更新"></div><p align="center"><em>深度求索通过英伟达和华为晶片为最先进模型进阶更新</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b954189119795a5eac665c2fa80b22f363b65ab539ad356017b077ac844d6d4&q=75" alt="深度求索通过英伟达和华为晶片为最先进模型进阶更新"></div><p align="center"><em>深度求索通过英伟达和华为晶片为最先进模型进阶更新</em></p>
 
 华为未必能够实现这一目标，因为中国先进晶片制造产能有限，同时还面临高带宽内存（HBM）供应短缺问题。知情人士透露，华为已要求部分客户自行采购HBM。
 
@@ -1034,7 +1034,7 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 *2026-12-18 22:13｜王阳发*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/91c3ac2128b0011fc8640e8c848182c7ff562243377be49ca9192eb3a52c0fc0?w=1200&ssl=1&quality=75" alt="新翔集团星期五（12月18日）闭市后发布消息说，澳门国际机场有限公司已委任它的独资子公司新翔澳门有限公司负责经营在澳门国际机场的货运站，为期10年。 （档案照片）"></div><p align="center"><em>新翔集团星期五（12月18日）闭市后发布消息说，澳门国际机场有限公司已委任它的独资子公司新翔澳门有限公司负责经营在澳门国际机场的货运站，为期10年。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F91c3ac2128b0011fc8640e8c848182c7ff562243377be49ca9192eb3a52c0fc0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="新翔集团星期五（12月18日）闭市后发布消息说，澳门国际机场有限公司已委任它的独资子公司新翔澳门有限公司负责经营在澳门国际机场的货运站，为期10年。 （档案照片）"></div><p align="center"><em>新翔集团星期五（12月18日）闭市后发布消息说，澳门国际机场有限公司已委任它的独资子公司新翔澳门有限公司负责经营在澳门国际机场的货运站，为期10年。 （档案照片）</em></p>
 
 新翔集团 （SATS）获委任为澳门国际 机场 货运站运营商，有助公司强化在大中华粤港澳大湾区网络布局。
 
@@ -1046,9 +1046,9 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 澳门国际机场的货运吞吐量过去五年间增长了一倍以上。横琴货运站的建设预计将进一步提升这一地区的货物处理能力，这个设施投入运营后年货物处理能力可达30万公吨。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8ff0d73b880365726d38415cd8360f6c7726ffc1422a363b1dc80d42e57a461?w=1200&ssl=1&quality=75" alt="新翔集团第二季净利增加2.8%至8110万元"></div><p align="center"><em>新翔集团第二季净利增加2.8%至8110万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8ff0d73b880365726d38415cd8360f6c7726ffc1422a363b1dc80d42e57a461&q=75" alt="新翔集团第二季净利增加2.8%至8110万元"></div><p align="center"><em>新翔集团第二季净利增加2.8%至8110万元</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/96eeb6140b34a572bebdda5e1d0fb4604f85702147b219f34663eaf30c3ed82b?w=1200&ssl=1&quality=75" alt="新翔股价星期二跌2.46% 此前传承包商涉违规调派外籍员工"></div><p align="center"><em>新翔股价星期二跌2.46% 此前传承包商涉违规调派外籍员工</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96eeb6140b34a572bebdda5e1d0fb4604f85702147b219f34663eaf30c3ed82b&q=75" alt="新翔股价星期二跌2.46% 此前传承包商涉违规调派外籍员工"></div><p align="center"><em>新翔股价星期二跌2.46% 此前传承包商涉违规调派外籍员工</em></p>
 
 新翔集团亚太区口岸服务（Gateway Services）首席执行官徐清木透露，对新翔集团而言，澳门是一个新市场。他感谢澳门国际机场的信任。
 
@@ -1064,7 +1064,7 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 *2026-12-18 21:45｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/21fe60a188265700e5cf5a3d3e90b4fa92c41ba88c24aba2efe0aee373aaf359?w=1200&ssl=1&quality=75" alt="路透社报道称，伊朗战争、美国施加全面贸易关税并将美元武器化的制裁，为中国推动人民币国际化带来新契机。 （档案照）"></div><p align="center"><em>路透社报道称，伊朗战争、美国施加全面贸易关税并将美元武器化的制裁，为中国推动人民币国际化带来新契机。 （档案照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21fe60a188265700e5cf5a3d3e90b4fa92c41ba88c24aba2efe0aee373aaf359%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="路透社报道称，伊朗战争、美国施加全面贸易关税并将美元武器化的制裁，为中国推动人民币国际化带来新契机。 （档案照）"></div><p align="center"><em>路透社报道称，伊朗战争、美国施加全面贸易关税并将美元武器化的制裁，为中国推动人民币国际化带来新契机。 （档案照）</em></p>
 
 （北京路透电）伊朗战争、美国实施的全面贸易关税，以及将美元武器化的制裁措施，为中国推动 人民币国际化 带来新契机。中国正采取一系列措施，试图借全球地缘政治动荡挑战美元的全球主导地位。
 
@@ -1076,9 +1076,9 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 一些知情者提到，中国还为国有企业设定新目标，要求它们用人民币开展更多业务。中国的支付网络也在加强海外拓展力度，扩大人民币在全球范围内的接受度。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4e9a94f10119932ee2b92c10e5469a3a8edf0e7479b2ac133aeda91f8c7d41c?w=1200&ssl=1&quality=75" alt="摩根资产管理：人民币国际化深化 长期有望升值至少10%"></div><p align="center"><em>摩根资产管理：人民币国际化深化 长期有望升值至少10%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc4e9a94f10119932ee2b92c10e5469a3a8edf0e7479b2ac133aeda91f8c7d41c&q=75" alt="摩根资产管理：人民币国际化深化 长期有望升值至少10%"></div><p align="center"><em>摩根资产管理：人民币国际化深化 长期有望升值至少10%</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/43e21fd775d528fc141985be4210bae54249eaee0997a201f8ddbb1fc332e1ff?w=1200&ssl=1&quality=75" alt="更多海外机构在华发人民币债券 “熊猫债”发行规模创新高"></div><p align="center"><em>更多海外机构在华发人民币债券 “熊猫债”发行规模创新高</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F43e21fd775d528fc141985be4210bae54249eaee0997a201f8ddbb1fc332e1ff&q=75" alt="更多海外机构在华发人民币债券 “熊猫债”发行规模创新高"></div><p align="center"><em>更多海外机构在华发人民币债券 “熊猫债”发行规模创新高</em></p>
 
 路透社指出，上述会议和措施显示，北京对于建立一套以人民币借贷、支出和投资的框架有了更大的紧迫感，目标是打造一个对美元依赖较低的全球金融体系。
 
@@ -1102,7 +1102,7 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 *2026-12-18 21:38｜王阳发*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c444fabf5f3bffe65ecebe33d98f6886406e514bc6aeaf0b0133d861f46b72f2?w=1200&ssl=1&quality=75" alt="黄循财总理（左）12月15日在二十国集团（G20）领导人峰会举行的第二天，与英国首相伯纳姆（右）会面。两位领导人讨论了如何进一步深化双边伙伴关系，并就区域和国际局势交换意见。 （数码发展及新闻部提供）"></div><p align="center"><em>黄循财总理（左）12月15日在二十国集团（G20）领导人峰会举行的第二天，与英国首相伯纳姆（右）会面。两位领导人讨论了如何进一步深化双边伙伴关系，并就区域和国际局势交换意见。 （数码发展及新闻部提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc444fabf5f3bffe65ecebe33d98f6886406e514bc6aeaf0b0133d861f46b72f2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄循财总理（左）12月15日在二十国集团（G20）领导人峰会举行的第二天，与英国首相伯纳姆（右）会面。两位领导人讨论了如何进一步深化双边伙伴关系，并就区域和国际局势交换意见。 （数码发展及新闻部提供）"></div><p align="center"><em>黄循财总理（左）12月15日在二十国集团（G20）领导人峰会举行的第二天，与英国首相伯纳姆（右）会面。两位领导人讨论了如何进一步深化双边伙伴关系，并就区域和国际局势交换意见。 （数码发展及新闻部提供）</em></p>
 
 新加坡与英国早前召开“贸易与可持续发展委员会”第二次会议，讨论了两国的贸易与环境事务以及劳工课题，双方欢迎在这些方面持续对话，并期待在共同关心领域继续合作。
 
@@ -1114,7 +1114,7 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 在贸易与劳工方面，双方就职场公平、劳工权利和面向未来的工作，互相交流信息。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/834f3e6f3dfa0dc69f913e6c364e9a1c28a03bc185c9fed275c0744cb71307c5?w=1200&ssl=1&quality=75" alt="黄循财：希望新加坡和加拿大 成为推动改变的国家"></div><p align="center"><em>黄循财：希望新加坡和加拿大 成为推动改变的国家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F834f3e6f3dfa0dc69f913e6c364e9a1c28a03bc185c9fed275c0744cb71307c5&q=75" alt="黄循财：希望新加坡和加拿大 成为推动改变的国家"></div><p align="center"><em>黄循财：希望新加坡和加拿大 成为推动改变的国家</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F76c3731744d8dc77dd8580a804fc521564d284ce6fe3e042620bfdcd77b4fa27&q=75" alt="黄循财总理G20会见英德领导人 共同维护以规则为基础的国际贸易体系"></div><p align="center"><em>黄循财总理G20会见英德领导人 共同维护以规则为基础的国际贸易体系</em></p>
 
@@ -1130,7 +1130,7 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 *2026-12-18 21:35｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/15092bcca12139e7f9d4d2b2c6b285a10c4fedeb938864da7e9640712d671add?w=1200&ssl=1&quality=75" alt="香港股票发行及交易业务今年表现亮眼，金融业人士有望获得丰厚奖金，当地的金融高管们正掀起一波豪宅购买热潮。 （路透社档案照片）"></div><p align="center"><em>香港股票发行及交易业务今年表现亮眼，金融业人士有望获得丰厚奖金，当地的金融高管们正掀起一波豪宅购买热潮。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15092bcca12139e7f9d4d2b2c6b285a10c4fedeb938864da7e9640712d671add%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="香港股票发行及交易业务今年表现亮眼，金融业人士有望获得丰厚奖金，当地的金融高管们正掀起一波豪宅购买热潮。 （路透社档案照片）"></div><p align="center"><em>香港股票发行及交易业务今年表现亮眼，金融业人士有望获得丰厚奖金，当地的金融高管们正掀起一波豪宅购买热潮。 （路透社档案照片）</em></p>
 
 （香港彭博电）香港股票发行及交易业务今年表现亮眼，金融业人士有望获得丰厚奖金，当地的金融高管们正掀起一波豪宅购买热潮。
 
@@ -1142,7 +1142,7 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 交易平台微牛创始人王安全以1.08亿港元购入一栋豪宅。此外，中原地产发布声明称，一名投资银行家本月甚至在没有看房的情形下，便斥资4100万港元购入半山一套两房公寓。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/622adb4a4ce2b2c57f6b4af2937b03837b9fa6e75fc6257906158930a0aff43b?w=1200&ssl=1&quality=75" alt="年内港股IPO募资总额已突破4000亿港元"></div><p align="center"><em>年内港股IPO募资总额已突破4000亿港元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F622adb4a4ce2b2c57f6b4af2937b03837b9fa6e75fc6257906158930a0aff43b&q=75" alt="年内港股IPO募资总额已突破4000亿港元"></div><p align="center"><em>年内港股IPO募资总额已突破4000亿港元</em></p>
 
 需求激增已明显推高房价。据仲量联行数据，香港豪宅价格今年迄今上涨了约3.3%，几乎收复2025年下跌4%的失地。
 
@@ -1154,7 +1154,7 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 *2026-12-18 20:43｜萧维旸*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8de426d0769411ac65376de6a71242adb52bbb66209f1611cf36586b1aaf2728?w=1200&ssl=1&quality=75" alt="截至星期五（12月18日），星展集团控股（DBS）和华侨银行（OCBC）近一个月股价已双双挫跌约11%；大华银行（UOB）则已下滑超过7%。受此影响，新加坡海峡时报指数一个月内也下滑了约7%。 （档案照片）"></div><p align="center"><em>截至星期五（12月18日），星展集团控股（DBS）和华侨银行（OCBC）近一个月股价已双双挫跌约11%；大华银行（UOB）则已下滑超过7%。受此影响，新加坡海峡时报指数一个月内也下滑了约7%。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8de426d0769411ac65376de6a71242adb52bbb66209f1611cf36586b1aaf2728%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="截至星期五（12月18日），星展集团控股（DBS）和华侨银行（OCBC）近一个月股价已双双挫跌约11%；大华银行（UOB）则已下滑超过7%。受此影响，新加坡海峡时报指数一个月内也下滑了约7%。 （档案照片）"></div><p align="center"><em>截至星期五（12月18日），星展集团控股（DBS）和华侨银行（OCBC）近一个月股价已双双挫跌约11%；大华银行（UOB）则已下滑超过7%。受此影响，新加坡海峡时报指数一个月内也下滑了约7%。 （档案照片）</em></p>
 
 自美国11月中旬收紧先进 晶片 出口限制以来，新加坡三大 银行股 市值已蒸发约573亿元。这是因为市场担心银行对东南亚 数据中心 发展商发放的贷款可带来的风险。
 
@@ -1168,7 +1168,7 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352&q=75" alt="三大银行股收跌 海指星期四盘中跌至1月以来最低"></div><p align="center"><em>三大银行股收跌 海指星期四盘中跌至1月以来最低</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0580b0e9aea669760400d8cc655b209e2e01fd6b5dfa7f82fb6f95262f83c5f0?w=1200&ssl=1&quality=75" alt="花旗下调展望和目标价 星展股价周四一度跌破59元"></div><p align="center"><em>花旗下调展望和目标价 星展股价周四一度跌破59元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0580b0e9aea669760400d8cc655b209e2e01fd6b5dfa7f82fb6f95262f83c5f0&q=75" alt="花旗下调展望和目标价 星展股价周四一度跌破59元"></div><p align="center"><em>花旗下调展望和目标价 星展股价周四一度跌破59元</em></p>
 
 据彭博社汇编数据，三大银行是向数据中心相关企业提供最多银团贷款的银行，它们也协助安排了一些大规模融资交易，相关企业客户包括字节跳动（ByteDance）、阿里巴巴（Alibaba）、腾讯控股（Tencent Holdings）等。
 
@@ -1186,7 +1186,7 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 *2026-12-18 20:00｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c79dc6984d64ccca8e5399ad2f12b8b20f831c450776d3fa0a184fad14922c2?w=1200&ssl=1&quality=75" alt="根据路透社报道，高通透露公司最初并未计划对Alphawave的员工队伍进行大规模裁减，但目前预计将裁减约5%的Alphawave员工。 （路透社）"></div><p align="center"><em>根据路透社报道，高通透露公司最初并未计划对Alphawave的员工队伍进行大规模裁减，但目前预计将裁减约5%的Alphawave员工。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c79dc6984d64ccca8e5399ad2f12b8b20f831c450776d3fa0a184fad14922c2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="根据路透社报道，高通透露公司最初并未计划对Alphawave的员工队伍进行大规模裁减，但目前预计将裁减约5%的Alphawave员工。 （路透社）"></div><p align="center"><em>根据路透社报道，高通透露公司最初并未计划对Alphawave的员工队伍进行大规模裁减，但目前预计将裁减约5%的Alphawave员工。 （路透社）</em></p>
 
 晶片 公司高通（Qualcomm）星期五（12月18日）证实，公司正在进行全球范围内的 裁员 ，这证实了路透社10月份的一篇报道。
 
@@ -1198,9 +1198,9 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 路透社曾在10月的独家报道中称，高通将在年度员工评估后，在全球范围内进行“以绩效为导向”的裁员。路透社的报道援引了首席执行官克里斯蒂亚诺·阿蒙（Cristiano Amon）发给员工的一份备忘录。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5bb5d03f0aad5fc1dd2bd5a590143fce03c145b8377a30ecfd767e755fc357d5?w=1200&ssl=1&quality=75" alt="Spotify重组业务裁员400人 明年或再裁250人"></div><p align="center"><em>Spotify重组业务裁员400人 明年或再裁250人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5bb5d03f0aad5fc1dd2bd5a590143fce03c145b8377a30ecfd767e755fc357d5&q=75" alt="Spotify重组业务裁员400人 明年或再裁250人"></div><p align="center"><em>Spotify重组业务裁员400人 明年或再裁250人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8c7bf1e2ea5afb0b8625436320199affab9b6f479844be1c50eab39ca4ff046f?w=1200&ssl=1&quality=75" alt="奔驰承诺保留德国工厂加码投资 员工每周无薪工作2.5小时"></div><p align="center"><em>奔驰承诺保留德国工厂加码投资 员工每周无薪工作2.5小时</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c7bf1e2ea5afb0b8625436320199affab9b6f479844be1c50eab39ca4ff046f&q=75" alt="奔驰承诺保留德国工厂加码投资 员工每周无薪工作2.5小时"></div><p align="center"><em>奔驰承诺保留德国工厂加码投资 员工每周无薪工作2.5小时</em></p>
 
 作为全球最大的 智能手机 晶片制造商之一，高通今年受到消费电子产品销售下滑的冲击，因为存储晶片价格的飙升抑制了关键市场的需求。
 
@@ -1220,7 +1220,7 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 泰铢跌至20个月低点 旅游业放缓与外资撤离构成压力
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b3f4231780eb21a38e1eb09fc861c8ae6556d4173237ff4d36c69672f364f855?w=1200&ssl=1&quality=75" alt="泰铢12月18日一度下跌0.3%，至1美元兑34.159泰铢，创2025年4月以来最低水平，在亚洲货币中表现最差。今年以来，泰铢已下跌逾7%，目前1新元可兑换26.27泰铢。 （法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3f4231780eb21a38e1eb09fc861c8ae6556d4173237ff4d36c69672f364f855%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="泰铢12月18日一度下跌0.3%，至1美元兑34.159泰铢，创2025年4月以来最低水平，在亚洲货币中表现最差。今年以来，泰铢已下跌逾7%，目前1新元可兑换26.27泰铢。 （法新社）"></div>
 
 泰铢12月18日一度下跌0.3%，至1美元兑34.159泰铢，创2025年4月以来最低水平，在亚洲货币中表现最差。今年以来，泰铢已下跌逾7%，目前1新元可兑换26.27泰铢。 （法新社）
 
@@ -1236,11 +1236,11 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 泰国批准对金属废料征50%出口税 保障国内原料供应
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/330b271cf23d486e180f2acf02dd79fa76a69e11a98900f0c2f0fef71b4df529?w=1200&ssl=1&quality=75" alt="泰国批准对金属废料征50%出口税 保障国内原料供应"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F330b271cf23d486e180f2acf02dd79fa76a69e11a98900f0c2f0fef71b4df529&q=75" alt="泰国批准对金属废料征50%出口税 保障国内原料供应"></div>
 
 AI算力狂飙遇上地缘与资源瓶颈 东南亚数据中心面临大洗牌
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c37ab6c1673e9ab16c47bc2379914efd8265abc957770b0954a1683b5afd609d?w=1200&ssl=1&quality=75" alt="AI算力狂飙遇上地缘与资源瓶颈 东南亚数据中心面临大洗牌"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc37ab6c1673e9ab16c47bc2379914efd8265abc957770b0954a1683b5afd609d&q=75" alt="AI算力狂飙遇上地缘与资源瓶颈 东南亚数据中心面临大洗牌"></div>
 
 周五美市盘前走低 聚焦晶片制造商美光科技最新业绩
 
@@ -1254,7 +1254,7 @@ AI算力狂飙遇上地缘与资源瓶颈 东南亚数据中心面临大洗牌
 
 *2026-12-18 19:39｜李可爱*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/70aed03445f86ebe92445cff0aeb1ce9897443a17bbefe8520dfe044e78bb23d?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70aed03445f86ebe92445cff0aeb1ce9897443a17bbefe8520dfe044e78bb23d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 美国最大的存储晶片制造商美光科技（Micron Technology）在隔夜盘后发布业绩时，对未来业绩的预测不及市场分析师预期，无法带动科技股与晶片股继续走高，美国华尔街股市主要股指期货也因此在星期五（12月18日）全面走低。
 
@@ -1278,15 +1278,15 @@ AI算力狂飙遇上地缘与资源瓶颈 东南亚数据中心面临大洗牌
 
 盘前活跃股按序：英伟达、闪迪、英特尔、IREN Ltd和Strategy Inc。截稿时，这五只活跃股的股价全部退低。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f592c561cffb1f03f417b894edd5ea971ecf5cf7ef5364f6478a25b9ffdf4fa3?w=1200&ssl=1&quality=75" alt="在财报出炉前，美光科技的股价在本星期已累计上涨约16%。现在投资者要看到的，是美光科技的AI存储业务的强劲程度，能否持续抵消消费电子业务的疲软所带来的拖累。（路透社）"></div><p align="center"><em>在财报出炉前，美光科技的股价在本星期已累计上涨约16%。现在投资者要看到的，是美光科技的AI存储业务的强劲程度，能否持续抵消消费电子业务的疲软所带来的拖累。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff592c561cffb1f03f417b894edd5ea971ecf5cf7ef5364f6478a25b9ffdf4fa3&q=75" alt="在财报出炉前，美光科技的股价在本星期已累计上涨约16%。现在投资者要看到的，是美光科技的AI存储业务的强劲程度，能否持续抵消消费电子业务的疲软所带来的拖累。（路透社）"></div><p align="center"><em>在财报出炉前，美光科技的股价在本星期已累计上涨约16%。现在投资者要看到的，是美光科技的AI存储业务的强劲程度，能否持续抵消消费电子业务的疲软所带来的拖累。（路透社）</em></p>
 
 美光科技（Micron Technology Inc）
 
 美国存储晶片制造商美光科技在隔夜盘后，发布的最新财季营业额是一年前的4.7倍，集团明年的高带宽存储器也已全部售完。但是对于当前财季，高管们却认为，营业额增速将放慢，而且出口管制和消费需求已经出现疲弱。这个消息传开后，美光科技股价在隔夜盘后一度跌了6%至806.80美元。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/012e008a3a7acef29d92173367bab5a951033a1e5a14797b11d76a8df0827b1b?w=1200&ssl=1&quality=75" alt="研究：明年欧洲股市或连续第五年上涨 带来逾10%回报"></div><p align="center"><em>研究：明年欧洲股市或连续第五年上涨 带来逾10%回报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F012e008a3a7acef29d92173367bab5a951033a1e5a14797b11d76a8df0827b1b&q=75" alt="研究：明年欧洲股市或连续第五年上涨 带来逾10%回报"></div><p align="center"><em>研究：明年欧洲股市或连续第五年上涨 带来逾10%回报</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3da388da2a47b984bc3adddfa3728936d22e4cda4cb29ac76a41d22a1ad49c9?w=1200&ssl=1&quality=75" alt="许耀楠：英伟达风暴考验美国制度与对华科技战略"></div><p align="center"><em>许耀楠：英伟达风暴考验美国制度与对华科技战略</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3da388da2a47b984bc3adddfa3728936d22e4cda4cb29ac76a41d22a1ad49c9&q=75" alt="许耀楠：英伟达风暴考验美国制度与对华科技战略"></div><p align="center"><em>许耀楠：英伟达风暴考验美国制度与对华科技战略</em></p>
 
 根据美光科技截至12月3日的2027财年第一财季业绩报告，集团的营业额同比增长约366%至636亿1300万美元，调整后的每股盈利则是从去年同期的4.77美元，大幅度增加至39.93美元。这两个数字都超越了分析师之前预计的618亿3000万美元营业额和38.28美元每股盈利，也超出美光科技之前给出的预测上限。它的调整后毛利率是87%，也比一年前的56.8%高出许多。
 

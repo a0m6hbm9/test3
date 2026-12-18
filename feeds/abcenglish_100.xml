@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T16:21:26+00:00</updated>
+  <updated>2026-12-18T18:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,115 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772</id>
+    <title>Security veterans reject Bondi inquiry's 'no intelligence failure'</title>
+    <updated>2026-12-18T18:00:00+00:00</updated>
+    <author>
+      <name>Olivia Caisley</name>
+    </author>
+    <content type="html"><![CDATA[<p>Former national security and policing leaders have challenged the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict "mystifying".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772"/>
+    <summary>Former national security and policing leaders have challenged the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict "mystifying".</summary>
+    <category term="Security Intelligence"/>
+    <category term="Terrorism"/>
+    <category term="Police"/>
+    <category term="Royal Commissions"/>
+    <category term="Federal Government"/>
+    <published>2026-12-18T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050</id>
+    <title>Severe heatwave brewing for southern Australia before Christmas</title>
+    <updated>2026-12-18T18:00:00+00:00</updated>
+    <author>
+      <name>Tom Saunders</name>
+    </author>
+    <content type="html"><![CDATA[<p>Another heatwave is forecast to descend across Australia's southern states in the lead-up to Christmas.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050"/>
+    <summary>Another heatwave is forecast to descend across Australia's southern states in the lead-up to Christmas.</summary>
+    <category term="Weather"/>
+    <category term="Weather Forecasts"/>
+    <published>2026-12-18T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/antisemitism-royal-commission-survivors-family-react/107519030</id>
+    <title>Survivors, families hope royal commission findings steer Australia forward</title>
+    <updated>2026-12-18T18:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/antisemitism-royal-commission-survivors-family-react/107519030"/>
+    <summary>Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.</summary>
+    <category term="Royal Commissions"/>
+    <category term="Terrorism"/>
+    <category term="Religion"/>
+    <category term="Judaism"/>
+    <published>2026-12-18T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/the-interview-shannon-bennett-pressure-cooker/107515304</id>
+    <title>Chef Shannon Bennett says fine dining is an 'easy target'</title>
+    <updated>2026-12-18T18:00:00+00:00</updated>
+    <author>
+      <name>Velvet Winter</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, but the journey hasn't been without its bumps.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/the-interview-shannon-bennett-pressure-cooker/107515304"/>
+    <summary>The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, but the journey hasn't been without its bumps.</summary>
+    <category term="Documentaries"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Television"/>
+    <category term="Food and Drink"/>
+    <published>2026-12-18T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/trump-policies-impact-united-nations/107515246</id>
+    <title>'Disinterest and ignorance' could be the biggest threats to global stability</title>
+    <updated>2026-12-18T18:00:00+00:00</updated>
+    <author>
+      <name>Laura Tingle</name>
+    </author>
+    <content type="html"><![CDATA[<p>After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/trump-policies-impact-united-nations/107515246"/>
+    <summary>After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.</summary>
+    <category term="Nuclear Weapons"/>
+    <category term="International Organisations"/>
+    <published>2026-12-18T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424</id>
+    <title>Microsoft warns world is 'not ready' if AI breaks encryption safeguards</title>
+    <updated>2026-12-18T18:00:00+00:00</updated>
+    <author>
+      <name>Cam Wilson</name>
+    </author>
+    <content type="html"><![CDATA[<p>It is too dangerous to wait more than a year to upgrade encryption, Microsoft has warned, fearing advances in artificial intelligence will soon crack the security that protects the world’s data.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424"/>
+    <summary>It is too dangerous to wait more than a year to upgrade encryption, Microsoft has warned, fearing advances in artificial intelligence will soon crack the security that protects the world’s data.</summary>
+    <category term="Internet"/>
+    <category term="Cyber Security"/>
+    <published>2026-12-18T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/bondi-and-royal-commission-upended-australian-politics/107518812</id>
+    <title>Bondi upended Australian politics. A year on, the divisions endure</title>
+    <updated>2026-12-18T18:00:00+00:00</updated>
+    <author>
+      <name>Clare Armstrong</name>
+    </author>
+    <content type="html"><![CDATA[<p>Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/bondi-and-royal-commission-upended-australian-politics/107518812"/>
+    <summary>Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?</summary>
+    <category term="Royal Commissions"/>
+    <category term="Government and Politics"/>
+    <published>2026-12-18T18:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/andy-burnham-denies-rift-with-king-charles/107519446</id>
     <title>UK PM Burnham denies rift with King Charles over House of Lords overhaul</title>
@@ -263,107 +372,5 @@
     <category term="Federal Parliament"/>
     <category term="Health"/>
     <published>2026-12-18T05:52:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/qld-womens-safety-and-justice-taskforce-recommendations/107515536</id>
-    <title>Questions raised over Qld government's ticking off of DV recommendations</title>
-    <updated>2026-12-18T05:49:35+00:00</updated>
-    <author>
-      <name>Laura Lavelle</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Queensland government says it's delivered nearly all the recommendations of a mammoth review into domestic violence and coercive control but those who wrote it have raised concerns about the LNP's implementation.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/qld-womens-safety-and-justice-taskforce-recommendations/107515536"/>
-    <summary>The Queensland government says it's delivered nearly all the recommendations of a mammoth review into domestic violence and coercive control but those who wrote it have raised concerns about the LNP's implementation.</summary>
-    <category term="Government and Politics"/>
-    <category term="State and Territory Government"/>
-    <category term="Domestic Violence"/>
-    <published>2026-12-18T05:49:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/perth-mandurah-fogo-bin-rollout-mixed-signals/107517412</id>
-    <title>Is FOGO set for the scrap heap in Perth?</title>
-    <updated>2026-12-18T05:47:50+00:00</updated>
-    <author>
-      <name>Gian De Poloni and Keane Bourke</name>
-    </author>
-    <content type="html"><![CDATA[<p>The future of Perth's FOGO rollout remains uncertain amid rising costs, growing council resistance and mixed signals from policy makers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/perth-mandurah-fogo-bin-rollout-mixed-signals/107517412"/>
-    <summary>The future of Perth's FOGO rollout remains uncertain amid rising costs, growing council resistance and mixed signals from policy makers.</summary>
-    <category term="Recycling and Waste Management"/>
-    <category term="Local Government"/>
-    <published>2026-12-18T05:47:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/sam-wood-could-face-years-jail-strangling-wife/107516604</id>
-    <title>Sam Wood may face years in prison for strangling his wife</title>
-    <updated>2026-12-18T05:21:09+00:00</updated>
-    <author>
-      <name>Owen Jacques and Madeline Grace</name>
-    </author>
-    <content type="html"><![CDATA[<p>Domestic violence advocates say non-fatal strangulation is a "warning sign" for escalating assaults, and that longer prison sentences are needed.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/sam-wood-could-face-years-jail-strangling-wife/107516604"/>
-    <summary>Domestic violence advocates say non-fatal strangulation is a "warning sign" for escalating assaults, and that longer prison sentences are needed.</summary>
-    <category term="Courts"/>
-    <category term="Domestic Violence"/>
-    <published>2026-12-18T05:21:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/elizabeth-holmes-files-motion-to-vacate-fraud-conviction/107517146</id>
-    <title>Elizabeth Holmes files motion to be released from prison</title>
-    <updated>2026-12-18T05:13:21+00:00</updated>
-    <author>
-      <name>Audrey Courty</name>
-    </author>
-    <content type="html"><![CDATA[<p>The disgraced founder of the blood-testing start-up Theranos seeks to overturn her fraud conviction, alleging prosecutors concealed millions of files that could have helped her defence.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/elizabeth-holmes-files-motion-to-vacate-fraud-conviction/107517146"/>
-    <summary>The disgraced founder of the blood-testing start-up Theranos seeks to overturn her fraud conviction, alleging prosecutors concealed millions of files that could have helped her defence.</summary>
-    <category term="Law, Crime and Justice"/>
-    <category term="Science and Technology"/>
-    <published>2026-12-18T05:13:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/kool-beanz-adelaide-crows-operate-port-augusta-childcare/107511484</id>
-    <title>New childcare centre announced for Port Augusta</title>
-    <updated>2026-12-18T05:13:18+00:00</updated>
-    <author>
-      <name>Tahlia Fahey and Tom Mann</name>
-    </author>
-    <content type="html"><![CDATA[<p>Childcare operator Kool Beanz Childcare will partner with Adelaide Football Club to take over a previously closed Port Augusta centre.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/kool-beanz-adelaide-crows-operate-port-augusta-childcare/107511484"/>
-    <summary>Childcare operator Kool Beanz Childcare will partner with Adelaide Football Club to take over a previously closed Port Augusta centre.</summary>
-    <category term="Child Care"/>
-    <published>2026-12-18T05:13:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/pvl-intervenes-to-end-wests-tigers-boardroom-dramas/107518068</id>
-    <title>V'landys intervenes to end Wests Tigers boardroom stoush</title>
-    <updated>2026-12-18T05:13:15+00:00</updated>
-    <content type="html"><![CDATA[<p>The NRL will have a direct say in the running of Wests Tigers as Peter V'landys moves to end the constant boardroom battles that have engulfed the club in recent years.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/pvl-intervenes-to-end-wests-tigers-boardroom-dramas/107518068"/>
-    <summary>The NRL will have a direct say in the running of Wests Tigers as Peter V'landys moves to end the constant boardroom battles that have engulfed the club in recent years.</summary>
-    <category term="NRL"/>
-    <category term="Rugby League"/>
-    <category term="Sport"/>
-    <published>2026-12-18T05:13:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/mums-pleas-for-snake-bandages-after-4yo-bitten/107516880</id>
-    <title>A $10 bandage helped save a little boy's life after a snake bite</title>
-    <updated>2026-12-18T05:13:02+00:00</updated>
-    <author>
-      <name>Annabel Whitehouse and Emmy Groves</name>
-    </author>
-    <content type="html"><![CDATA[<p>A mother from Gunning in southern New South Wales is urging every Australian to purchase a snake bandage, after using one to save her four-year-old's life.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/mums-pleas-for-snake-bandages-after-4yo-bitten/107516880"/>
-    <summary>A mother from Gunning in southern New South Wales is urging every Australian to purchase a snake bandage, after using one to save her four-year-old's life.</summary>
-    <category term="Animal Attacks"/>
-    <published>2026-12-18T05:13:02+00:00</published>
   </entry>
 </feed>

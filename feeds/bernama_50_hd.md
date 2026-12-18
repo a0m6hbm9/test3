@@ -26,10 +26,6 @@
 
 首相也提醒民众，在进行任何可疑的线上交易之前，务必先向有关当局交叉核实相关资讯。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：乌克兰成网络攻击据点之一 · 安华：不排除政府资料外泄、news malaysia
 
 
@@ -38,7 +34,7 @@
 
 *2026-12-18 15:11｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/88d23435de37a1194761090fb50d4a2f6b24dc930b7c9?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F88d23435de37a1194761090fb50d4a2f6b24dc930b7c9&q=75"></div>
 
 （吉隆坡18日马新社讯）财政部副部长刘镇东说，政府优先关注数码支付生态系统中的网络安全问题，无意干预数码支付服务供应商的商业决策。
 
@@ -65,10 +61,6 @@ TNG数码今日重申，将维持原有决定，从2027年1月1日起，对TNG�
 他说，旗下一共约有50万名活跃商家，其中64%（约32万家）因每月通过TNG二维码的收款额在4000令吉或以下，实际不会受到影响；其余36%（约18万家）月收款额超过4000令吉，须缴付0.5%的MDR。
 
 对于每月收款超过4000令吉的商家，他说，若有意改用银行的二维码供应商，TNG 也会与联昌银行（CIMB）合作协助商家了解申请流程。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：刘镇东：网安成本须有人承担 · 政府不干预TNG征MDR决定、news malaysia
 
@@ -102,10 +94,6 @@ TNG数码今日重申，将维持原有决定，从2027年1月1日起，对TNG�
 
 他表明，当局将优先采取指导、教育、劝导和协商的方式解决任何问题，以实现双赢局面。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：5类雇主及职位豁免呈报职缺 · 拉马南：兼顾企业营运需求、news malaysia
 
 
@@ -134,11 +122,7 @@ TNG数码今日重申，将维持原有决定，从2027年1月1日起，对TNG�
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
 通讯部：MySiren料明年中全面接入地方政府
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战
 
@@ -174,9 +158,7 @@ Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedest
 
 MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发送讯息的紧急预警系统。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a0792905adcbcf73246a8c2295ca06c06ae09b684498d-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa0792905adcbcf73246a8c2295ca06c06ae09b684498d-medium&q=75"></div>
 
 標籤：通讯部：MySiren料明年中全面接入地方政府、news malaysia
 
@@ -202,13 +184,11 @@ MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发�
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
 通讯部：MySiren料明年中全面接入地方政府
 
 Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedestal 注册临床试验
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a0792905adcbcf73246a8c2295ca06c06ae09b684498d-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa0792905adcbcf73246a8c2295ca06c06ae09b684498d-medium&q=75"></div>
 
 MyNIISe二维码通关明年起扩至4海路关卡
 
@@ -239,10 +219,6 @@ MyNIISe二维码通关明年起扩至4海路关卡
 内政部指出，随着MyNIISe二维码通关设施成功在我国主要航空和陆路关卡推行，包括吉隆坡国际机场（KLIA）、苏丹依斯干达大厦移民、关税、检疫及安全综合大厦、苏丹阿布峇卡综合大厦，以及砂拉越-汶莱边境关卡，本次扩大设施使用范围，是我国边境管理数码转型举措的延续。
 
 “这项举措体现昌明政府持续致力于通过数码化议程，为旅客提供更多通关选择，提高移民服务系统的效率，以及加强国家边境安全管制。”
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：MyNIISe二维码通关明年起扩至4海路关卡、news malaysia
 
@@ -281,10 +257,6 @@ PLUS说，这比平时每天190万辆次的车流量增加约11%，至于东海�
 “出发前，用户应确保JustGO状态显示为活跃，或根据各自使用的付款方式，确保卡内及电子钱包余额充足。
 
 “做好这些准备有助于避免交易中断，并确保收费站交通更顺畅。若发生交易问题，切勿倒车。请按下收费车道内的对讲机按钮，向工作人员寻求协助。”
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：圣诞元旦假期大道车流料增11% · PLUS吁民众遵循建议出行时间、news malaysia
 
@@ -326,10 +298,6 @@ PLUS说，这比平时每天190万辆次的车流量增加约11%，至于东海�
 
 他也呼吁其他受害者挺身报案，以便警方展开全面调查，并说明此案涉及两项独立调查，即由商业罪案调查部负责调查诈骗罪行，以及由反洗黑钱办公室负责调查洗黑钱罪行，之后再将案件提交律政署。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：黄金投资案：查涉案“拿督”勋衔真伪 · 分阶传召更多网红助查、news malaysia
 
 
@@ -340,7 +308,7 @@ PLUS说，这比平时每天190万辆次的车流量增加约11%，至于东海�
 
 MCMC研究MakerLab拨款申请 · 张念群：扩
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/98d0de15bd572d2b9ca83a5080e3e70766e00102e58dd?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F98d0de15bd572d2b9ca83a5080e3e70766e00102e58dd&q=75"></div>
 
 （北海18日马新社讯）通讯部副部长张念群说，通讯及多媒体委员会正研究槟城民主行动党峇眼国会议员林冠英的拨款申请，以推动创客实验室（MakerLabs）的建设。
 
@@ -361,10 +329,6 @@ PSC在北海拿督哈芝阿末巴达威礼堂设有威省首个分支中心（PS
 MakerLab是一种创意学习空间，让学生通过机器人技术、编程及3D打印等活动，实际应用STEM知识。
 
 他说，扩大STEM教育必须符合3A概念，即资源可获得、教育可及、费用可负担，确保学生享有公平的教育机会。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：MCMC研究MakerLab拨款申请 · 张念群：扩大STEM教育机会、news malaysia
 
@@ -406,10 +370,6 @@ MakerLab是一种创意学习空间，让学生通过机器人技术、编程及
 
 上述两大全国性网络为公众和企业提供5G连接服务，而专属频谱的私人5G网络则为工业领域提供定制化解决方案，根据各行业的营运需求，满足对网络性能、安全性和监管能力的特定要求。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：网络营运商与企业受促加强合作 · MCMC：加快工业领域采用5G、news malaysia
 
 
@@ -438,11 +398,7 @@ MakerLab是一种创意学习空间，让学生通过机器人技术、编程及
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
 通讯部：MySiren料明年中全面接入地方政府
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战
 
@@ -490,10 +446,6 @@ Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedest
 
 他祈愿当地居民平安，并希望任何水灾事故都不会造成财物受损和人命伤亡。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：政府资讯传达求浅白 · 法米：明年强化沟通、news malaysia
 
 
@@ -533,10 +485,6 @@ Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedest
 本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -586,10 +534,6 @@ Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedest
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
@@ -614,11 +558,7 @@ Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedest
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
 通讯部：MySiren料明年中全面接入地方政府
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战
 
@@ -658,10 +598,6 @@ Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedest
 
 “在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用、news malaysia
 
 
@@ -691,10 +627,6 @@ Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedest
 首相坦言，我国公共服务体系并不完善，因此，自他执政4年以来，政府已检讨多项服务制度，以完善整体架构，包括退休制度，以及调整护士等特定群体的津贴。
 
 不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
 
@@ -752,11 +684,7 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 SOURCE: Parabilis Medicines, Inc.
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a0792905adcbcf73246a8c2295ca06c06ae09b684498d-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa0792905adcbcf73246a8c2295ca06c06ae09b684498d-medium&q=75"></div>
 
 標籤：news malaysia
 
@@ -779,10 +707,6 @@ YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
 当拓展至规模更大的商业物业时，FacadeVision AI 预估，传统绳索作业需要 10 个工作日的幕墙或太阳能清洗项目，采用无人机技术有望在 4 至 5 个工作日内完成（含进场调动及雨天等天气缓冲），项目工期预计可缩短 50% 至 60%。
 
 FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia
 
@@ -828,10 +752,6 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 “研究的成功不能单凭专利、原型或已完成项目的数量来衡量。真正的成功在于科技获得实际应用，为人民生活带来正面改变、提升工业竞争力，以及建设国家能力。”
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
 
 
@@ -863,10 +783,6 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 “纳税人可在2027年6月30日前决定是否接受这项安排。若在期限内未采取任何行动，将自动视为拒绝。”
 
 它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
 
@@ -901,10 +817,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 “我们放眼非票务收入占KTMB集团总收入的至少20%。”
 
 谈及定时客运列车与货运列车共用轨道运能，他说，KTMB正重新编排路线，并投资运能管理系统，以在不影响日常运作的情况下，平衡供需。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼、news malaysia
 
@@ -943,10 +855,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 除了停靠鹅唛站、关丹苏丹阿末沙城（KotaSAS）站、瓜拉登嘉楼站及哥打峇鲁站4个主要车站，东铁沿线16个车站也提供中途服务。
 
 东铁每周一至周四每天提供12个班次，两个方向各有6趟；周五至周日则增加至每天16个班次，两个方向各有8趟，运营时间从早上6时至午夜12时。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场、news malaysia
 
@@ -988,10 +896,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 此外，大马设计理事会（MRM）也肩负协助本地企业，尤其是中小型企业建立自主品牌形象、提升产品品质和竞争力的职责，并推动企业从原始设备制造（OEM）模式，转向自主品牌制造（OBM）模式。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：政府推“由大马制造” 议程·冀本地企业拥自主IP品牌、news malaysia
 
 
@@ -1021,10 +925,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 安华与拉赫蒙见证交换3份谅解备忘录，分别涉及金融情报交换、海关合作及促进出口。
 
 双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia
 
@@ -1056,10 +956,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作、news malaysia
 
 
@@ -1080,11 +976,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
 通讯部：MySiren料明年中全面接入地方政府
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战
 
@@ -1119,10 +1011,6 @@ Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedest
 安华昨日在联合记者会上说，应拉赫蒙邀请，他计划于明年初对塔吉克展开正式回访。
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：拉赫蒙结束访问离马、news malaysia
 
@@ -1164,10 +1052,6 @@ Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedest
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
 
@@ -1193,10 +1077,6 @@ Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedest
 他也呼吁两国善用拉赫蒙丰富的区域领导经验，造福国际社会更广泛范围。
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
@@ -1234,10 +1114,6 @@ Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedest
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
 
@@ -1266,10 +1142,6 @@ Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedest
 
 沙巴警察总监拿督维克多桑乔斯说，上述7名菲律宾公民被延扣4天至本星期日，警方援引1960年军火法令第8（a）条文，即在没有合法军火执照或准证的情况下，持有、保管、控制、携带或使用军火或弹药罪行，调查此案。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制、news malaysia
 
 
@@ -1290,11 +1162,7 @@ Multiverse Computing
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
 通讯部：MySiren料明年中全面接入地方政府
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战
 
@@ -1340,10 +1208,6 @@ SOURCE: GTC Global Trade Capital Co. Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：表彰年度成就、news malaysia
 
 
@@ -1361,10 +1225,6 @@ AWING 深耕越南十年后战略焕新，推出
 面对这一变化，AWING 正在突破位置定向广告的业务范畴，利用真实世界数据和消费者行为洞察拓展业务。AWING 的全新定位“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），体现了公司将数据、技术与线下场所网络相结合，帮助各品牌优化营销活动、提升业务表现的发展方向。
 
 AWING 的生态体系由四大商业解决方案构成：
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
 
@@ -1397,10 +1257,6 @@ Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯
 sarah.nicklin@henleyglobal.com
 
 SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia
 
@@ -1602,10 +1458,6 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 
 注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
 
 
@@ -1637,10 +1489,6 @@ YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综�
 YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
 
 SOURCE: YYForce Inc.
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：YYForce Inc. (NASDAQ: YFOR) 宣布回购 75、748 股 A 类普通股、news malaysia
 
@@ -1691,9 +1539,5 @@ NetBox Labs 致力于简化全球最严苛的技术环境中整个基础设施�
 NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable Capital、NGP、Flybridge、Deviation Capital 和 Sorenson Capital 的投资支持，以及 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures、IBM Ventures 和 Cisco Investments 的战略投资。 访问 netboxlabs.com 。
 
 媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia

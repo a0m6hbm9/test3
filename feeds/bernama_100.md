@@ -34,7 +34,7 @@
 
 *2026-12-18 15:11｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/88d23435de37a1194761090fb50d4a2f6b24dc930b7c9?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F88d23435de37a1194761090fb50d4a2f6b24dc930b7c9&q=75"></div>
 
 （吉隆坡18日马新社讯）财政部副部长刘镇东说，政府优先关注数码支付生态系统中的网络安全问题，无意干预数码支付服务供应商的商业决策。
 
@@ -158,7 +158,7 @@ Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedest
 
 MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发送讯息的紧急预警系统。
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a0792905adcbcf73246a8c2295ca06c06ae09b684498d-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa0792905adcbcf73246a8c2295ca06c06ae09b684498d-medium&q=75"></div>
 
 標籤：通讯部：MySiren料明年中全面接入地方政府、news malaysia
 
@@ -170,7 +170,7 @@ MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发�
 
 巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192&q=75"></div>
 
 （吉隆坡18日马新社讯）巫统强调，该党早前召开的最高理事会议，从未讨论任何被指策动政变的“掀屋顶”行动，或撤换国家最高领导层。
 
@@ -188,7 +188,7 @@ RelatedNews Recommended
 
 Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedestal 注册临床试验
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a0792905adcbcf73246a8c2295ca06c06ae09b684498d-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa0792905adcbcf73246a8c2295ca06c06ae09b684498d-medium&q=75"></div>
 
 MyNIISe二维码通关明年起扩至4海路关卡
 
@@ -308,7 +308,7 @@ PLUS说，这比平时每天190万辆次的车流量增加约11%，至于东海�
 
 MCMC研究MakerLab拨款申请 · 张念群：扩
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/98d0de15bd572d2b9ca83a5080e3e70766e00102e58dd?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F98d0de15bd572d2b9ca83a5080e3e70766e00102e58dd&q=75"></div>
 
 （北海18日马新社讯）通讯部副部长张念群说，通讯及多媒体委员会正研究槟城民主行动党峇眼国会议员林冠英的拨款申请，以推动创客实验室（MakerLabs）的建设。
 
@@ -684,7 +684,7 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 SOURCE: Parabilis Medicines, Inc.
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a0792905adcbcf73246a8c2295ca06c06ae09b684498d-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa0792905adcbcf73246a8c2295ca06c06ae09b684498d-medium&q=75"></div>
 
 標籤：news malaysia
 
