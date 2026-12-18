@@ -1,3 +1,25 @@
+### Cuban economy comes under pressure
+
+*2026-12-19 05:36*
+
+Cuba's GDP is set to shrink by 12 percent this year, the government said on Friday amid an escalating US pressure c...
+
+added by RTHK
+
+Cuban economy comes under pressure
+
+2026-12-19 HKT 05:36
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882106_1_20261219053642.jpg&q=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
+
+Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters
+
+Cuba's GDP is set to shrink by 12 percent this year, the government said on Friday amid an escalating US pressure campaign which has brought the economy to the brink of collapse. The United States began ramping up pressure on Cuba in January after overthrowing the president of nearby Venezuela. Washington cut off Cuba's fuel imports from Venezuela, its main supplier, and threatened tariffs on any countries that stepped in to fill the breach, claiming that Cuba posed an "extraordinary threat" to US national security. US President Donald Trump followed up by sanctioning most dealings with the Cuban state as part of his bid to bring down the six-decade-old communist regime. The fall in GDP forecast by Cuba this year exceeds that recorded during the Covid-19 pandemic, when the economy contracted by 10.9 percent. Annual inflation is expected to reach over 34 percent.
+
+Edited by Robert Kemp
+
+
+---
 ### 7.2 magnitude quake hits off northern Japan
 
 *2026-12-18 22:53*
@@ -977,21 +999,3 @@ AI welfare push to comply with privacy laws: Chris Sun
 Chris Sun says officials will continue to consult the social welfare sector to identify right-use AI cases. Photo: RTHK
 
 The government will ensure that all projects carried out under an initiative to drive the greater use of artificial intelligence in social welfare services comply with data-privacy laws, Secretary for Labour and Welfare Chris Sun said on Thursday. The assurance came in line with Chief Executive John Lee's announcement in his Policy Address that the government would allocate HK$300 million to set up an "AI for welfare lab". Proposed applications include speech-to-text transcription and summary generation to help social workers, psychologists and other professionals keep track of service users' case histories. In response to privacy concerns raised in a Legislative Council welfare services panel meeting on Thursday, Sun stressed that organisations would not need to share sensitive information with others. "We can see the technology being used in the business sector and also being tried out in other places," he said. "It removes the need to type everything. Once social workers finish a case, a text version will be automatically generated as they speak. "That's it, and it doesn't involve the transmission of personal data or data used for AI training." Sun said AI would significantly speed up workflows and boost efficiency for social workers and other such professionals. This, he said, includes minimising the burden of heavy documentation on them and ensuring social workers can stay up to date on the latest circumstances of service users who may change addresses frequently. Sun stressed that officials would continue to consult the sector to identify right-use cases.
-
-
----
-### Trump vetoes bill ordering more Epstein file releases
-
-*2026-12-17 14:17*
-
-added by RTHK
-
-Trump vetoes bill ordering more Epstein file releases
-
-2026-12-17 HKT 14:17
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881879_1_20261217135116.jpg&q=75" alt="Republican lawmaker Thomas Massie speaks on the act on Capitol Hill as his congressional colleagues and Epstein survivors look on. File photo: Reuters"></div>
-
-Republican lawmaker Thomas Massie speaks on the act on Capitol Hill as his congressional colleagues and Epstein survivors look on. File photo: Reuters
-
-US President Donald Trump has vetoed a bill that would have forced the release of more files on sex offender Jeffrey Epstein minutes before a midnight deadline in which it would become law. The Epstein Files Transparency Act II would have automatically passed into law early on Thursday if Trump took no action, but the president's veto on Wednesday night now poses a potentially damaging showdown with lawmakers, who overwhelmingly approved the measure by 419 votes to four in the House and unanimously in the Senate. The clerk for the US House of Representatives "read a veto message from the president regarding HR185 – Epstein Files Transparency Act II," the House Daily Press Gallery said in a post on X. Democratic congresswoman Alexandria Ocasio-Cortez accused Trump of seeking to avoid scrutiny because he was named in the investigative materials. "This guy's all over the Epstein files," she said. Ocasio-Cortez said Trump faced a choice between having to "veto it in front of the entire country" or allowing it to become law without his signature. Trump has denied wrongdoing in connection with Epstein, who died in a New York jail in 2019 while awaiting trial on sex trafficking charges. The president has repeatedly dismissed congressional scrutiny of the case as a waste of time, complaining that lawmakers and the Justice Department have more important business. Despite Trump's veto, the bill could still become law if passed by a two-thirds vote of House and Senate, but time was running out before the holiday recess and the arrival of the new Congress in January. The legislation would strengthen a transparency law Trump signed in November 2025 that required the Justice Department to release records related to Epstein and his associates. Although millions of documents have since been made public, the department has withheld millions more, citing privacy concerns and legal privileges. The legislation would allow Epstein survivors, state attorneys general and members of Congress to sue over improperly withheld or redacted records, while tightening restrictions on the department's ability to invoke legal privileges. The Justice Department has warned that the measure could conflict with court orders and risk exposing victims' identities. Republican congressman Thomas Massie, who championed the legislation alongside Democrat Ro Khanna, had predicted that Trump would allow it to become law without signing it. Massie also said that Congress has time to override a veto before lawmakers adjourn. Democrats, who take control of Congress in January, have vowed to intensify investigations into Epstein's network and the administration's handling of the files. (AFP)

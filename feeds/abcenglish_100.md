@@ -1,3 +1,43 @@
+### Hobart students pull invasive starfish from local waterway
+
+*2026-12-18 21:51｜Bec Pridham*
+
+The Taroona High School students have pulled more than 3,000 northern Pacific seastars from the Derwent Estuary, as they learn about environmental issues and invasive species.
+
+標籤：Invasive Species、Fishing and Aquaculture Industry、Marine Biology、Secondary Education、Environment
+
+
+---
+### Bendigo obstetrician suspended amid health regulator investigation
+
+*2026-12-18 21:44｜Nate Woodall*
+
+A long-serving Bendigo obstetrician and gynaecologist has been suspended from practising medicine, prompting a call from a central Victorian hospital for concerned patients to come forward.
+
+標籤：Doctors and Medical Professionals、Women's Health
+
+
+---
+### Charities welcome surge in food donations amid Woolies cyber attack
+
+*2026-12-18 21:34｜Selina Green, Fiona Breen, and Tahlia Fahey*
+
+Fresh food that otherwise would go to waste because it cannot get to Woolworths stores is being diverted to grateful food charities.
+
+標籤：Charities、Local Food Systems、Agricultural Crops
+
+
+---
+### Breaking: Luigi Mangione jailed for more than 35 years for stalking healthcare CEO
+
+*2026-12-18 21:32｜Lauren Day*
+
+Luigi Mangione, the young American who rose to global infamy after he killed a health insurance executive on a New York footpath, is sentenced to more than 35 years' prison for stalking offences.
+
+標籤：Homicide、Courts
+
+
+---
 ### Former billionaire Nathan Tinkler's coal comeback rejected
 
 *2026-12-18 21:15｜Alex Turner-Cohen*
@@ -118,7 +158,7 @@ Australia's football administrators are facing questions over their silence afte
 
 
 ---
-### What happens now the Philippines vice-president has been impeached?
+### Filipino political dynasty on its knees after impeachment trial
 
 *2026-12-18 19:13｜Tim Swanston*
 
@@ -205,43 +245,3 @@ One of the last living technicians of NASA's Apollo 11 mission says he was more 
 Rude and frustrating behaviour that wouldn't normally fly in everyday life can seem rife in airports and on planes. And experts say there is a reason for that.
 
 標籤：Travel and Tourism
-
-
----
-### Fears AI will crack encryption prompts urgent warning from Microsoft
-
-*2026-12-18 18:00｜Cam Wilson*
-
-It is too dangerous to wait more than a year to upgrade encryption, Microsoft warns, fearing advances in artificial intelligence will soon crack the security that protects the world's data.
-
-標籤：Internet、Cyber Security、AI
-
-
----
-### Severe heatwave brewing for southern Australia before Christmas
-
-*2026-12-18 18:00｜Tom Saunders*
-
-Another heatwave is forecast to descend across Australia's southern states in the lead-up to Christmas.
-
-標籤：Weather、Weather Forecasts
-
-
----
-### Chef Shannon Bennett on haters, elitism and $10 coffees
-
-*2026-12-18 18:00｜Velvet Winter*
-
-The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, but the journey hasn't been without its bumps.
-
-標籤：Documentaries、Arts, Culture and Entertainment、Television、Food and Drink
-
-
----
-### A decade-old book is horrifyingly prescient about our global outlook
-
-*2026-12-18 18:00｜Laura Tingle*
-
-After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.
-
-標籤：Nuclear Weapons、International Organisations、World Politics

@@ -1,3 +1,11 @@
+### https://www.facebook.com/share/v/1CpNUFHouk/
+
+*2026-12-18 21:33｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1CpNUFHouk/
+
+
+---
 ### https://vt.tiktok.com/ZSGQ2YLvb/
 
 *2026-12-18 18:18｜Cofacts 真的假的（社群查核資料）*
@@ -1291,11 +1299,3 @@ D123397831
 晚上9:21
 
 Aa
-
-
----
-### https://youtube.com/shorts/Jh3DWVsB_g0?si=VgB_EHJUDxphELQr
-
-*2026-12-18 03:38｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/Jh3DWVsB_g0?si=VgB_EHJUDxphELQr

@@ -1,3 +1,13 @@
+### Luigi Mangione gets 35 years in prison over healthcare CEO killing
+
+*2026-12-18 21:30*
+
+Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US healthcare system.
+
+標籤：News
+
+
+---
 ### Canada Supreme Court rules random traffic stops 'racial profiling'
 
 *2026-12-18 20:39*
@@ -185,16 +195,6 @@ UN Secretary-General Antonio Guterres' term ends in two weeks. Despite having a 
 Three people have been arrested, and the rescue chief says hope of finding survivors is fading. Meanwhile, PM Modi and Ukrainian President Zelenskyy discussed peace efforts. DW has the latest.
 
 標籤：News
-
-
----
-### A reset of diplomatic ties between the EU and the Sahel?
-
-*2026-12-18 06:39*
-
-After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States. But can Europe succeed in its attempt at achieving rapprochement?
-
-標籤：World
 
 
 ---

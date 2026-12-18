@@ -64,7 +64,7 @@ Between a fierce rebuke on a Epstein bill and his commerce secretary being grill
 ---
 ### Ukraine strikes Russian bridge to Crimea, Russia says
 
-*2026-12-18 18:22*
+*2026-12-18 21:45*
 
 Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
 
@@ -246,6 +246,14 @@ BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World 
 
 
 ---
+### Diaz and Upamecano earn Bayern win over Werder Bremen
+
+*2026-12-18 21:46*
+
+Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.
+
+
+---
 ### Why Arsenal spent £850k to make Cushing head coach
 
 *2026-12-18 17:00*
@@ -259,11 +267,3 @@ Arsenal Women appoint Nick Cushing as their new head coach after buying out his 
 *2026-12-18 21:14*
 
 Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.
-
-
----
-### Football regulator opens investigation into Hull City
-
-*2026-12-18 16:40*
-
-The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.

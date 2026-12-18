@@ -194,7 +194,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102653.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5b%2F0d%2F62%2F72%2F5b0d62720999b3f6921b0c70a88ec7eb.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5b%2F0d%2F62%2F72%2F5b0d62720999b3f6921b0c70a88ec7eb.webp&q=75"></div>
 
 標籤：立法院、三讀、總預算、財政部、普發
 
@@ -274,7 +274,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F47%2F84%2Ffd%2Fc0%2F4784fdc0b83e71414e6fcb431eb2d398.webp&q=75" alt="《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F47%2F84%2Ffd%2Fc0%2F4784fdc0b83e71414e6fcb431eb2d398.webp&q=75" alt="《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff5%2Ff6%2F00%2Fa1%2Ff5f600a14c14519dd8b872e2505e1fb4.webp&q=75"></div>
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-18T21:14:45+00:00</updated>
+  <updated>2026-12-18T21:46:09+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -93,12 +93,12 @@
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss]]></id>
     <title>Ukraine strikes Russian bridge to Crimea, Russia says</title>
-    <updated>2026-12-18T18:22:59+00:00</updated>
+    <updated>2026-12-18T21:45:15+00:00</updated>
     <content type="html"><![CDATA[<p>Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.</summary>
-    <published>2026-12-18T18:22:59+00:00</published>
+    <published>2026-12-18T21:45:15+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss]]></id>
@@ -321,6 +321,16 @@
     <published>2026-12-18T20:14:31+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Diaz and Upamecano earn Bayern win over Werder Bremen</title>
+    <updated>2026-12-18T21:46:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.</summary>
+    <published>2026-12-18T21:46:09+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Why Arsenal spent £850k to make Cushing head coach</title>
     <updated>2026-12-18T17:00:07+00:00</updated>
@@ -339,15 +349,5 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.</summary>
     <published>2026-12-18T21:14:45+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Football regulator opens investigation into Hull City</title>
-    <updated>2026-12-18T16:40:25+00:00</updated>
-    <content type="html"><![CDATA[<p>The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.</summary>
-    <published>2026-12-18T16:40:25+00:00</published>
   </entry>
 </feed>

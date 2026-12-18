@@ -1,3 +1,11 @@
+### https://www.facebook.com/share/v/1CpNUFHouk/
+
+*2026-12-18 21:33｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1CpNUFHouk/
+
+
+---
 ### https://vt.tiktok.com/ZSGQ2YLvb/
 
 *2026-12-18 18:18｜Cofacts 真的假的（社群查核資料）*
@@ -1965,11 +1973,3 @@ https://www.cmoney.tw/r/64/laacog
 *2026-12-17 10:47｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/kfPtaaz5WKE?si=8ohllo_iPmk8Zdtc
-
-
----
-### https://shorturl.at/KVsrm
-
-*2026-12-17 09:34｜Cofacts 真的假的（社群查核資料）*
-
-https://shorturl.at/KVsrm

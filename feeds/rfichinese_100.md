@@ -2758,7 +2758,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 15/12/2026 - 20:58 更改时间： 16/12/2026 - 00:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F85f71d62-b5e1-11f1-a6b1-4d220c210a04%2Fw%3A1024%2Fp%3A16x9%2FAP26146481253686.jpg&q=75" alt="新生儿，示意图"></div><p align="center"><em>新生儿，示意图</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/85f71d62-b5e1-11f1-a6b1-4d220c210a04/w:1024/p:16x9/AP26146481253686.jpg?w=800&ssl=1&quality=75" alt="新生儿，示意图"></div><p align="center"><em>新生儿，示意图</em></p>
 
 新生儿，示意图 AP Photo/Evgeniy Maloletka - Evgeniy Maloletka
 
@@ -2788,7 +2788,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 20:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbddb55de-f7f1-11f1-895b-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg&q=75" alt="法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/bddb55de-f7f1-11f1-895b-2dd007c79b74/w:1024/p:16x9/2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg?w=800&ssl=1&quality=75" alt="法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
 
 法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。 © Benoit Tessier, Reuters
 
@@ -2812,7 +2812,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 19:17 更改时间： 14/12/2026 - 19:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57eef73e-f7e8-11f1-9a34-c77440bc5c4d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg&q=75" alt="2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/57eef73e-f7e8-11f1-9a34-c77440bc5c4d/w:1024/p:16x9/2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg?w=800&ssl=1&quality=75" alt="2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
 
 2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。 © Sarah Meyssonnier, Reuters
 
@@ -2830,13 +2830,13 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2026-12-14 14:32｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd05a247e-b451-11ee-94f4-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fmain-paris--autre-angle-v3.png&q=75" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=75" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
 
 发表时间： 14/12/2026 - 15:32
 
 如今在法国做年轻人更难吗？这是一段时间以来，尤其是法国高中大学生抗议潮以来，媒体高度关注的话题，报道分析的一个焦点集中在Z 世代和婴儿潮一代之间代际冲突。退休、工作、住房等引发 Z 世代和婴儿潮一代之间代际冲突的热门话题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F10d7825e-c709-11f1-adf6-e362370cce2e%2Fw%3A1024%2Fp%3A16x9%2F2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg&q=75" alt="2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/10d7825e-c709-11f1-adf6-e362370cce2e/w:1024/p:16x9/2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75" alt="2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
 
 2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。 REUTERS - Abdul Saboor
 
@@ -2878,7 +2878,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 13/12/2026 - 20:13 更改时间： 13/12/2026 - 20:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc84d548e-f6e5-11f1-bb46-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2D96XV-v1-HighRes-France2027PoliticsElection.jpg&q=75" alt="2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。"></div><p align="center"><em>2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c84d548e-f6e5-11f1-bb46-79671445f994/w:1024/p:16x9/AFP-20261213-E2D96XV-v1-HighRes-France2027PoliticsElection.jpg?w=800&ssl=1&quality=75" alt="2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。"></div><p align="center"><em>2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。</em></p>
 
 2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。 © Kenzo Tribouillard / AFP
 
@@ -2906,7 +2906,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 13/12/2026 - 19:13 更改时间： 13/12/2026 - 21:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F09a3591e-f71e-11f1-b8fd-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg&q=75" alt="2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/09a3591e-f71e-11f1-b8fd-79671445f994/w:1024/p:16x9/AFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg?w=800&ssl=1&quality=75" alt="2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
 
 2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。 © Alex Martin, AFP
 
@@ -2930,7 +2930,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 12/12/2026 - 21:46 更改时间： 12/12/2026 - 21:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb7a1c5a-c296-11f1-bbf1-c55799ef8309%2Fw%3A1024%2Fp%3A16x9%2F2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg&q=75" alt="2026年9月9日，位于法国巴黎的法国经济与财政部大楼。"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/db7a1c5a-c296-11f1-bbf1-c55799ef8309/w:1024/p:16x9/2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg?w=800&ssl=1&quality=75" alt="2026年9月9日，位于法国巴黎的法国经济与财政部大楼。"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
 
 2026年9月9日，位于法国巴黎的法国经济与财政部大楼。 © Abdul Saboor, Reuters
 
@@ -2954,7 +2954,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 21:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0bfc35d6-f3c8-11f1-9a89-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261202-HL-AJAUSSAUD-3410110-v1-HighRes-FrancePoliceRiotShieldsProtestCrow.jpg&q=75" alt="2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。"></div><p align="center"><em>2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0bfc35d6-f3c8-11f1-9a89-39135063a4e7/w:1024/p:16x9/AFP-20261202-HL-AJAUSSAUD-3410110-v1-HighRes-FrancePoliceRiotShieldsProtestCrow.jpg?w=800&ssl=1&quality=75" alt="2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。"></div><p align="center"><em>2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。</em></p>
 
 2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。 © Hans Lucas via AFP - ANTOINE JAUSSAUD
 
@@ -2980,7 +2980,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 21:32 更改时间： 11/12/2026 - 21:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75" alt="2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75" alt="2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
 
 2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。 © Thomas Samson, via Reuters
 
@@ -3006,7 +3006,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 17:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb3ceb56-f55d-11f1-97a2-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261211-HL-XBOUZAS-3417786-v1-HighRes-FrancePoliticsGovernment493Plfss2027.jpg&q=75" alt="周五（12月11日），法国总理勒科尔尼在议会发言。"></div><p align="center"><em>周五（12月11日），法国总理勒科尔尼在议会发言。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/db3ceb56-f55d-11f1-97a2-79671445f994/w:1024/p:16x9/AFP-20261211-HL-XBOUZAS-3417786-v1-HighRes-FrancePoliticsGovernment493Plfss2027.jpg?w=800&ssl=1&quality=75" alt="周五（12月11日），法国总理勒科尔尼在议会发言。"></div><p align="center"><em>周五（12月11日），法国总理勒科尔尼在议会发言。</em></p>
 
 周五（12月11日），法国总理勒科尔尼在议会发言。 Hans Lucas via AFP - XOSE BOUZAS
 
@@ -3032,7 +3032,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 17:09 更改时间： 11/12/2026 - 17:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa250feb2-f57c-11f1-8326-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T112730Z-946019487-RC2N5PACBSSJ-RTRMADP-3-CHINA-FRANCE.jpg&q=75" alt="2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）"></div><p align="center"><em>2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a250feb2-f57c-11f1-8326-efe0e62d6892/w:1024/p:16x9/2026-12-11T112730Z-946019487-RC2N5PACBSSJ-RTRMADP-3-CHINA-FRANCE.jpg?w=800&ssl=1&quality=75" alt="2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）"></div><p align="center"><em>2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）</em></p>
 
 2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS） via REUTERS - ADEK BERRY
 
@@ -3080,7 +3080,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 10/12/2026 - 22:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F19070ae0-f4e4-11f1-88fb-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T113055Z-395343254-RC2Z4PATXS6Y-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75" alt="French President Macron attends Ecole de Guerre anniversary in Paris"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/19070ae0-f4e4-11f1-88fb-f7e012e49acf/w:1024/p:16x9/2026-12-10T113055Z-395343254-RC2Z4PATXS6Y-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75" alt="French President Macron attends Ecole de Guerre anniversary in Paris"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 
@@ -3108,7 +3108,7 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 发表时间： 10/12/2026 - 22:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75" alt="French President Macron attends Ecole de Guerre anniversary in Paris"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75" alt="French President Macron attends Ecole de Guerre anniversary in Paris"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 
@@ -3138,7 +3138,7 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 发表时间： 09/12/2026 - 22:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F02a3833c-f417-11f1-8fcd-79671445f994%2Fw%3A1024%2Fp%3A16x9%2Fimages-332.jpg&q=75" alt="France/Ukraine"></div><p align="center"><em>France/Ukraine</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/02a3833c-f417-11f1-8fcd-79671445f994/w:1024/p:16x9/images-332.jpg?w=800&ssl=1&quality=75" alt="France/Ukraine"></div><p align="center"><em>France/Ukraine</em></p>
 
 France/Ukraine © REUTERS - Alice Sacco
 
@@ -3170,7 +3170,7 @@ France/Ukraine © REUTERS - Alice Sacco
 
 发表时间： 09/12/2026 - 00:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0aaf750a-f259-11f1-a00e-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T160223Z-1241755137-RC223PAAZ0TK-RTRMADP-3-FRANCE-PROTEST-PM.jpg&q=75" alt="法国总理勒科尔尼"></div><p align="center"><em>法国总理勒科尔尼</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0aaf750a-f259-11f1-a00e-bb901a9e300d/w:1024/p:16x9/2026-12-07T160223Z-1241755137-RC223PAAZ0TK-RTRMADP-3-FRANCE-PROTEST-PM.jpg?w=800&ssl=1&quality=75" alt="法国总理勒科尔尼"></div><p align="center"><em>法国总理勒科尔尼</em></p>
 
 法国总理勒科尔尼 via REUTERS - JULIEN DE ROSA
 
@@ -3218,7 +3218,7 @@ France/Ukraine © REUTERS - Alice Sacco
 
 发表时间： 08/12/2026 - 22:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F71c4f0c6-f34e-11f1-a7cd-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-08T094540Z-1947556056-RC2L3PATH94A-RTRMADP-3-FRANCE-POLITICS-NUCLEAR.jpg&q=75" alt="French President Macron holds a meeting about nuclear energy plans, in Paris"></div><p align="center"><em>French President Macron holds a meeting about nuclear energy plans, in Paris</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/71c4f0c6-f34e-11f1-a7cd-bb901a9e300d/w:1024/p:16x9/2026-12-08T094540Z-1947556056-RC2L3PATH94A-RTRMADP-3-FRANCE-POLITICS-NUCLEAR.jpg?w=800&ssl=1&quality=75" alt="French President Macron holds a meeting about nuclear energy plans, in Paris"></div><p align="center"><em>French President Macron holds a meeting about nuclear energy plans, in Paris</em></p>
 
 French President Macron holds a meeting about nuclear energy plans, in Paris via REUTERS - Teresa Suarez
 
@@ -3256,7 +3256,7 @@ French President Macron holds a meeting about nuclear energy plans, in Paris via
 
 发表时间： 07/12/2026 - 22:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6172191c-f284-11f1-b838-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2F2f9d585dbe1cc49c2a329b2a325fd91377bb78ff.jpg&q=75" alt="Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026"></div><p align="center"><em>Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6172191c-f284-11f1-b838-39135063a4e7/w:1024/p:16x9/2f9d585dbe1cc49c2a329b2a325fd91377bb78ff.jpg?w=800&ssl=1&quality=75" alt="Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026"></div><p align="center"><em>Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026</em></p>
 
 Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026 © 网络
 
@@ -3300,7 +3300,7 @@ Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicol
 
 法新社报道，法国2027年总统大选竞逐升温，社会民主派候选人格吕克斯曼星期日举行首场大型竞选集会，试图在民调落后的情况下建立声势。他向支持者表示，希望避免法国走向一场由极右翼国民联盟领袖勒庞，与左翼激进派领袖梅朗雄对决的“自杀式第二轮选举”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe461785a-f1b1-11f1-bc24-dbc46eed09f8%2Fw%3A1024%2Fp%3A16x9%2F2026-12-06T184905Z-337013913-RC2C2PANIT6R-RTRMADP-3-FRANCE-POLITICS.jpg&q=75" alt="2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。"></div><p align="center"><em>2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e461785a-f1b1-11f1-bc24-dbc46eed09f8/w:1024/p:16x9/2026-12-06T184905Z-337013913-RC2C2PANIT6R-RTRMADP-3-FRANCE-POLITICS.jpg?w=800&ssl=1&quality=75" alt="2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。"></div><p align="center"><em>2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。</em></p>
 
 2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。 © Sarah Meyssonnier, Reuters
 
@@ -3354,7 +3354,7 @@ Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicol
 
 发表时间： 06/12/2026 - 22:05 更改时间： 06/12/2026 - 22:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76f373b0-f1b9-11f1-b592-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2FMeeting-de-R-Glucksmann-au-Paris-Event-Center-le-6-d%25C3%25A9cembre-2026.jpeg&q=75" alt="Glucksmann lors de son meeting à Paris le 06 décembre 2026"></div><p align="center"><em>Glucksmann lors de son meeting à Paris le 06 décembre 2026</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/76f373b0-f1b9-11f1-b592-39135063a4e7/w:1024/p:16x9/Meeting-de-R-Glucksmann-au-Paris-Event-Center-le-6-d%C3%A9cembre-2026.jpeg?w=800&ssl=1&quality=75" alt="Glucksmann lors de son meeting à Paris le 06 décembre 2026"></div><p align="center"><em>Glucksmann lors de son meeting à Paris le 06 décembre 2026</em></p>
 
 Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa Suarez
 
@@ -3392,7 +3392,7 @@ Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa 
 
 发表时间： 05/12/2026 - 21:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F16b0a8c8-f0c0-11f1-8aa3-3d6b480227b1%2Fw%3A1024%2Fp%3A16x9%2FAP26339463580873.jpg&q=75" alt="Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde."></div><p align="center"><em>Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/16b0a8c8-f0c0-11f1-8aa3-3d6b480227b1/w:1024/p:16x9/AP26339463580873.jpg?w=800&ssl=1&quality=75" alt="Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde."></div><p align="center"><em>Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde.</em></p>
 
 Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde. AP Photo/Andy Wong - Andy Wong
 
@@ -3428,7 +3428,7 @@ Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 4
 
 法国巴黎近郊特拉普市一宗涉及种族动机袭击案的死者家属和支持者，星期五举行游行，悼念26岁黑人男子彭戈・博西奥・万吉(Pengo Bossio Wangi)，并呼吁法国社会正视种族主义问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5491b0d8-efc1-11f1-b54c-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261204-HL-XBOUZAS-3412356-v1-HighRes-FrancePoliticsNationalTributeTerrori.jpg&q=75" alt="2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。"></div><p align="center"><em>2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5491b0d8-efc1-11f1-b54c-39135063a4e7/w:1024/p:16x9/AFP-20261204-HL-XBOUZAS-3412356-v1-HighRes-FrancePoliticsNationalTributeTerrori.jpg?w=800&ssl=1&quality=75" alt="2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。"></div><p align="center"><em>2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。</em></p>
 
 2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。 © Xose Bouzas / Hans Lucas via AFP
 
@@ -3504,7 +3504,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 发表时间： 04/12/2026 - 14:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc9bd81c2-efe2-11f1-994d-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2F2026-12-04T101509Z-468112001-RC2X0PA47RM7-RTRMADP-3-UKRAINE-CRISIS-FRANCE-BRITAIN.jpg&q=75" alt="法国外交部长巴罗指出 : ”由于俄罗斯驻法大使已离任，我们召见俄罗斯临时代办，以表达我们的抗议。”"></div><p align="center"><em>法国外交部长巴罗指出 : ”由于俄罗斯驻法大使已离任，我们召见俄罗斯临时代办，以表达我们的抗议。”</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c9bd81c2-efe2-11f1-994d-7347ce762d59/w:1024/p:16x9/2026-12-04T101509Z-468112001-RC2X0PA47RM7-RTRMADP-3-UKRAINE-CRISIS-FRANCE-BRITAIN.jpg?w=800&ssl=1&quality=75" alt="法国外交部长巴罗指出 : ”由于俄罗斯驻法大使已离任，我们召见俄罗斯临时代办，以表达我们的抗议。”"></div><p align="center"><em>法国外交部长巴罗指出 : ”由于俄罗斯驻法大使已离任，我们召见俄罗斯临时代办，以表达我们的抗议。”</em></p>
 
 法国外交部长巴罗指出 : ”由于俄罗斯驻法大使已离任，我们召见俄罗斯临时代办，以表达我们的抗议。” © Teresa Suarez/Pool via Reuters
 
@@ -3538,7 +3538,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 4日出版的法国《费加罗报》头版头条聚焦中国国安部门在法国境内非法设立警察站，监控在法侨民等非法行为。该报指出，法国情报部门发现了数十个为中国政府服务的秘密警察站，这些警察站主要分布在巴黎大区。法国政府对这些非法行为构成的威胁十分重视，认为它们严重危害国家主权以及法国的根本利益。法国行政法院已经就此针对四名在法华人发出了驱逐令。《费加罗报》还特别介绍了法国情报部门对中国驻法大使馆政治处公使衔参赞冯学伟的调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb4091c92-0ec6-11ea-916d-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_bao_zhi_zhai_yao_wb15399-rfi-cn-20100304_cartouche.jpg&q=75" alt="法国报纸摘要"></div><p align="center"><em>法国报纸摘要</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b4091c92-0ec6-11ea-916d-005056a9aa4d/w:1024/p:16x9/fa_guo_bao_zhi_zhai_yao_wb15399-rfi-cn-20100304_cartouche.jpg?w=800&ssl=1&quality=75" alt="法国报纸摘要"></div><p align="center"><em>法国报纸摘要</em></p>
 
 法国报纸摘要 RFI
 
@@ -3588,7 +3588,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 发表时间： 03/12/2026 - 10:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F16b23ce8-eefd-11f1-b6b0-3d6b480227b1%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T083500Z-1040084329-RC2BMOAWDOZY-RTRMADP-3-DENMARK-FRANCE-1.jpg&q=75" alt="丹麦首相弗雷德里克森近照。"></div><p align="center"><em>丹麦首相弗雷德里克森近照。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/16b23ce8-eefd-11f1-b6b0-3d6b480227b1/w:1024/p:16x9/2026-12-03T083500Z-1040084329-RC2BMOAWDOZY-RTRMADP-3-DENMARK-FRANCE-1.jpg?w=800&ssl=1&quality=75" alt="丹麦首相弗雷德里克森近照。"></div><p align="center"><em>丹麦首相弗雷德里克森近照。</em></p>
 
 丹麦首相弗雷德里克森近照。 © REUTERS - Natalia Campos摄影
 
@@ -3612,7 +3612,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 发表时间： 02/12/2026 - 21:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F197be6ba-ed57-11f1-bdc8-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2F2026-11-26T193509Z-943065891-RC2VVOAMXZRC-RTRMADP-3-EU-SUMMIT.jpg&q=75" alt="Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições francesas"></div><p align="center"><em>Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições francesas</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/197be6ba-ed57-11f1-bdc8-1991d4929b54/w:1024/p:16x9/2026-11-26T193509Z-943065891-RC2VVOAMXZRC-RTRMADP-3-EU-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições francesas"></div><p align="center"><em>Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições francesas</em></p>
 
 Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições francesas REUTERS - Stephanie Lecocq
 
@@ -3642,7 +3642,7 @@ Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições fran
 
 发表时间： 02/12/2026 - 21:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fabc20468-ee8e-11f1-9c7d-abf6b28f8633%2Fw%3A1024%2Fp%3A16x9%2Fsudouest-photo-1-22574748.jpg&q=75" alt="Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record"></div><p align="center"><em>Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/abc20468-ee8e-11f1-9c7d-abf6b28f8633/w:1024/p:16x9/sudouest-photo-1-22574748.jpg?w=800&ssl=1&quality=75" alt="Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record"></div><p align="center"><em>Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record</em></p>
 
 Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record © illustration AFP
 

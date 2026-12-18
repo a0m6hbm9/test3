@@ -1522,7 +1522,7 @@ MIA „Rossiya Segodnya“
 
 G20峰会于12月14日至15日在迈阿密举行，是美国2026年担任二十国集团主席国期间的收官活动。特朗普此前称，人工智能监管问题是峰会主要讨论议题之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102691%2F67%2F1026916701_0%3A389%3A3177%3A1660_1920x0_80_0_0_8efbb2fa5e7ce3ec5ba5ffcac1702d38.jpg.webp&q=75" alt="人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102691/67/1026916701_0:389:3177:1660_1920x0_80_0_0_e0dc30088a6f1656b21a4af972709c02.jpg?w=1200&ssl=1&quality=75" alt="人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 美国总统特朗普表示他将与中国国家主席习近平讨论是否需要引入对人工智能发展的限制问题
 
@@ -1886,7 +1886,7 @@ MIA „Rossiya Segodnya“
 
 中国海关总署12月8日发布的统计数据显示，2026年1月至11月，贸易总额达2717.96亿美元，同比增长33.4%。其中，中国对俄罗斯出口1215.38亿美元，同比增长32.5%；自俄进口1502.58亿美元，同比增长34.2%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F0f%2F1073635685_0%3A156%3A1920%3A924_1920x0_80_0_0_ee88b9eb5891697d8d0915af7b638e38.jpg&q=75" alt="俄国家杜马主席：俄中铁路新线建设协议将助力两国关系的发展 - 俄罗斯卫星通讯社, 1920, 15.10.2026"></div><p align="center"><em>俄国家杜马主席：俄中铁路新线建设协议将助力两国关系的发展 - 俄罗斯卫星通讯社, 1920, 15.10.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0a/0f/1073635685_0:156:1920:924_1920x0_80_0_0_ee88b9eb5891697d8d0915af7b638e38.jpg?w=1200&ssl=1&quality=75" alt="俄国家杜马主席：俄中铁路新线建设协议将助力两国关系的发展 - 俄罗斯卫星通讯社, 1920, 15.10.2026"></div><p align="center"><em>俄国家杜马主席：俄中铁路新线建设协议将助力两国关系的发展 - 俄罗斯卫星通讯社, 1920, 15.10.2026</em></p>
 
 俄国家杜马主席：俄中铁路新线建设协议将助力两国关系的发展
 
@@ -1926,7 +1926,7 @@ MIA „Rossiya Segodnya“
 
 此前有报道称，与以往的实验性热核聚变装置不同，BEST 的设计初衷是演示氘氚等离子体的实际“燃烧”。该装置的组装工作于今年5月启动，其底部是一个重达400 余吨、直径约18 米、高5 米的杜瓦底座，功能相当于一个巨大的高真空保温瓶。它隔离了须在零下269 摄氏度下运行的超导磁体，使其能够承受加热到超过 1 亿摄氏度的等离子体。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F0a%2F17%2F1032365103_0%3A160%3A1201%3A640_1920x0_80_0_0_b22d032033055cd1b44a69c6dbe746c5.jpg&q=75" alt="国际热核聚变反应堆项目副主管：俄罗斯的贡献奠定基础且不可或缺 - 俄罗斯卫星通讯社, 1920, 18.11.2025"></div><p align="center"><em>国际热核聚变反应堆项目副主管：俄罗斯的贡献奠定基础且不可或缺 - 俄罗斯卫星通讯社, 1920, 18.11.2025</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e4/0a/17/1032365103_0:160:1201:640_1920x0_80_0_0_b22d032033055cd1b44a69c6dbe746c5.jpg?w=1200&ssl=1&quality=75" alt="国际热核聚变反应堆项目副主管：俄罗斯的贡献奠定基础且不可或缺 - 俄罗斯卫星通讯社, 1920, 18.11.2025"></div><p align="center"><em>国际热核聚变反应堆项目副主管：俄罗斯的贡献奠定基础且不可或缺 - 俄罗斯卫星通讯社, 1920, 18.11.2025</em></p>
 
 国际热核聚变反应堆项目副主管：俄罗斯的贡献奠定基础且不可或缺
 
@@ -1944,7 +1944,7 @@ MIA „Rossiya Segodnya“
 
 列维金在12月15日举行的新闻发布会上说：“昨天我们迎接了‘秦始皇兵马俑：永恒的守卫’展览的展品。目前所有展品均位于俄国家馆内。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F13%2F1074233652_0%3A171%3A1280%3A683_1920x0_80_0_0_04b45c287d7621c2c15f2fc1c94fcf37.jpg&q=75" alt="兵马俑 - 俄罗斯卫星通讯社, 1920, 19.11.2026"></div><p align="center"><em>兵马俑 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/13/1074233652_0:171:1280:683_1920x0_80_0_0_04b45c287d7621c2c15f2fc1c94fcf37.jpg?w=1200&ssl=1&quality=75" alt="兵马俑 - 俄罗斯卫星通讯社, 1920, 19.11.2026"></div><p align="center"><em>兵马俑 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
 
 俄文化部：俄国家历史博物馆将于2027年举办秦始皇兵马俑特展
 
@@ -1970,7 +1970,7 @@ MIA „Rossiya Segodnya“
 
 雷科申补充说，这一项目的落地表明中俄文化对话已变得多么深入。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F03%2F1c%2F1049092102_0%3A174%3A2731%3A1266_1920x0_80_0_0_fc9b3e4267a7a0b15074b70f593df089.jpg&q=75" alt="60余位中国艺术家的作品将亮相莫斯科展览 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>60余位中国艺术家的作品将亮相莫斯科展览 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/03/1c/1049092102_0:174:2731:1266_1920x0_80_0_0_fc9b3e4267a7a0b15074b70f593df089.jpg?w=1200&ssl=1&quality=75" alt="60余位中国艺术家的作品将亮相莫斯科展览 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>60余位中国艺术家的作品将亮相莫斯科展览 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 60余位中国艺术家的作品将亮相莫斯科展览
 
@@ -1990,7 +1990,7 @@ MIA „Rossiya Segodnya“
 
 沙拉富季诺夫指出，远东和北极地区包括俄罗斯的19个联邦主体，占全国领土的55%，俄中大部分国界线经过远东地区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F03%2F1073066137_0%3A45%3A1024%3A455_1920x0_80_0_0_9fd2d1e70fe60bd59b637f5fe1bd8763.jpg&q=75" alt="丁薛祥 - 俄罗斯卫星通讯社, 1920, 07.09.2026"></div><p align="center"><em>丁薛祥 - 俄罗斯卫星通讯社, 1920, 07.09.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/09/03/1073066137_0:45:1024:455_1920x0_80_0_0_9fd2d1e70fe60bd59b637f5fe1bd8763.jpg?w=1200&ssl=1&quality=75" alt="丁薛祥 - 俄罗斯卫星通讯社, 1920, 07.09.2026"></div><p align="center"><em>丁薛祥 - 俄罗斯卫星通讯社, 1920, 07.09.2026</em></p>
 
 標籤：俄中关系、财经、投资
 
@@ -2010,7 +2010,7 @@ MIA „Rossiya Segodnya“
 
 消息还指出，计划与中国山西光灵世纪文化传媒有限公司围绕系列动画片《冠军》、《酷奇小队》发展对话。这两个项目情节紧凑、幽默和冒险，包含有友谊、互助、团队合作和努力实现标等永恒主题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F03%2F18%2F1033333589_0%3A437%3A3072%3A1666_1920x0_80_0_0_624923db8744040652d92abb464ea468.jpg&q=75" alt="俄联盟动画电影制片厂将与中国中央广播电视总台进行合作 - 俄罗斯卫星通讯社, 1920, 27.02.2025"></div><p align="center"><em>俄联盟动画电影制片厂将与中国中央广播电视总台进行合作 - 俄罗斯卫星通讯社, 1920, 27.02.2025</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/03/18/1033333589_0:437:3072:1666_1920x0_80_0_0_624923db8744040652d92abb464ea468.jpg?w=1200&ssl=1&quality=75" alt="俄联盟动画电影制片厂将与中国中央广播电视总台进行合作 - 俄罗斯卫星通讯社, 1920, 27.02.2025"></div><p align="center"><em>俄联盟动画电影制片厂将与中国中央广播电视总台进行合作 - 俄罗斯卫星通讯社, 1920, 27.02.2025</em></p>
 
 俄联盟动画电影制片厂将与中国中央广播电视总台进行合作
 
@@ -2038,7 +2038,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Anna Ratkoglo
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F05%2F1071097992_0%3A353%3A2939%3A2006_1920x0_80_0_0_2e70dec84e42de7720b3373404def1c7.jpg&q=75" alt="俄旅游运营商协会：今年俄赴华旅游需求增长近50% - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄旅游运营商协会：今年俄赴华旅游需求增长近50% - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/05/1071097992_0:353:2939:2006_1920x0_80_0_0_2e70dec84e42de7720b3373404def1c7.jpg?w=1200&ssl=1&quality=75" alt="俄旅游运营商协会：今年俄赴华旅游需求增长近50% - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄旅游运营商协会：今年俄赴华旅游需求增长近50% - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯旅游运营商协会副主席、Russian Express旅行社社长塔拉斯·科比夏诺夫表示，2026年俄罗斯游客赴华旅游需求增长48%。
 
@@ -2046,7 +2046,7 @@ MIA „Rossiya Segodnya“
 
 他强调，预计2026年全年出境旅游客流增幅将在3%至4%之间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1074007040_0%3A167%3A2048%3A986_1920x0_80_0_0_b4eaea7a99d7e6e00d1b429c96562378.jpg&q=75" alt="上海 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>上海 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/09/1074007040_0:167:2048:986_1920x0_80_0_0_b4eaea7a99d7e6e00d1b429c96562378.jpg?w=1200&ssl=1&quality=75" alt="上海 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>上海 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 俄旅游运营商协会：2027年俄将推出赴华旅游新路线
 
@@ -2074,7 +2074,7 @@ MIA „Rossiya Segodnya“
 
 此前，俄罗斯旅游运营商协会执行董事玛雅∙洛米泽向卫星通讯社表示，2026年上半年，俄罗斯赴华旅游人数同比增长55.6%，达到160万人次。根据俄罗斯旅游运营商协会的预测，2026年，俄罗斯游客赴华旅游出行次数将增长40%—50%，将达到约315万人次。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101838%2F09%2F1018380944_0%3A86%3A3000%3A1286_1920x0_80_0_0_7f6fa91be9e2cb42b97f59fafacb3584.jpg&q=75" alt="俄旅游运营商协会：推出面向俄罗斯游客的香港游新品 - 俄罗斯卫星通讯社, 1920, 23.09.2025"></div><p align="center"><em>俄旅游运营商协会：推出面向俄罗斯游客的香港游新品 - 俄罗斯卫星通讯社, 1920, 23.09.2025</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101838/09/1018380944_0:86:3000:1286_1920x0_80_0_0_7f6fa91be9e2cb42b97f59fafacb3584.jpg?w=1200&ssl=1&quality=75" alt="俄旅游运营商协会：推出面向俄罗斯游客的香港游新品 - 俄罗斯卫星通讯社, 1920, 23.09.2025"></div><p align="center"><em>俄旅游运营商协会：推出面向俄罗斯游客的香港游新品 - 俄罗斯卫星通讯社, 1920, 23.09.2025</em></p>
 
 俄旅游运营商协会：推出面向俄罗斯游客的香港游新品
 
@@ -2094,7 +2094,7 @@ MIA „Rossiya Segodnya“
 
 此外，在组装的全球品牌（德国、日本及其他国家）汽车超过11万辆（占9.1%）。紧随其后的是基于吉利打造的由中国和白俄罗斯合资生产的Belgee汽车，共售出5.55万辆，占市场份额的4.6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F01%2F1066656851_0%3A357%3A3335%3A1691_1920x0_80_0_0_c2ef995a491dfc00c5eb7caaef107b88.jpg&q=75" alt="今年八月中国在俄新乘用车进口总量中占比72.5% - 俄罗斯卫星通讯社, 1920, 08.09.2026"></div><p align="center"><em>今年八月中国在俄新乘用车进口总量中占比72.5% - 俄罗斯卫星通讯社, 1920, 08.09.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/08/01/1066656851_0:357:3335:1691_1920x0_80_0_0_c2ef995a491dfc00c5eb7caaef107b88.jpg?w=1200&ssl=1&quality=75" alt="今年八月中国在俄新乘用车进口总量中占比72.5% - 俄罗斯卫星通讯社, 1920, 08.09.2026"></div><p align="center"><em>今年八月中国在俄新乘用车进口总量中占比72.5% - 俄罗斯卫星通讯社, 1920, 08.09.2026</em></p>
 
 今年八月中国在俄新乘用车进口总量中占比72.5%
 
@@ -2118,7 +2118,7 @@ MIA „Rossiya Segodnya“
 
 萨纳科耶夫总结说：“为此，俄罗斯中国友好协会倡议建立一个名为‘红色友谊’的生态系统。其核心是，在双边互动的各个层面建立建设性、互信的关系。诚信、责任和相互支持是这一新生态系统的基础。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101933%2F15%2F1019331515_0%3A0%3A1000%3A401_1920x0_80_0_0_33047856ed6ddae9adf4391d65b82f39.jpg&q=75" alt="中俄国旗 - 俄罗斯卫星通讯社, 1920, 02.10.2026"></div><p align="center"><em>中俄国旗 - 俄罗斯卫星通讯社, 1920, 02.10.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101933/15/1019331515_0:0:1000:401_1920x0_80_0_0_33047856ed6ddae9adf4391d65b82f39.jpg?w=1200&ssl=1&quality=75" alt="中俄国旗 - 俄罗斯卫星通讯社, 1920, 02.10.2026"></div><p align="center"><em>中俄国旗 - 俄罗斯卫星通讯社, 1920, 02.10.2026</em></p>
 
 俄中建交77周年：莫斯科与北京的友谊历经重重考验，日益牢固
 

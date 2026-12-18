@@ -154,7 +154,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 「2026嘉義市國際管樂節」於今(18)日熱鬧展開，邀集國內外優秀團隊及音樂家帶來多元演出。而年度重頭戲「踩街嘉年華」將於明(19)日下午2時起正式登場，由49支隊伍吹著管樂、揮舞旗幟、變換隊形，走上嘉義市街頭！其中亮點包括日本八王子高校吹奏樂部將以百人大編制來嘉演出，帶來全日本金獎團隊的演奏與隊形變化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F81%2F47%2F97%2F2e%2F8147972ea32b466e337a02dae529936d.webp&q=1" alt="(圖/翻攝自 嘉義市政府文化局 臉書)"></div><p align="center"><em>(圖/翻攝自 嘉義市政府文化局 臉書)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F81%2F47%2F97%2F2e%2F8147972ea32b466e337a02dae529936d.webp&q=75" alt="(圖/翻攝自 嘉義市政府文化局 臉書)"></div><p align="center"><em>(圖/翻攝自 嘉義市政府文化局 臉書)</em></p>
 
 「2026嘉義市國際管樂節」將於12月18日至2027年1月1日熱鬧展開，今年以「全嘉一起飛，Let's Play in Chiayi」為主題，邀集來自11國的16組團隊及5位音樂大師參與，帶來吹奏樂、爵士樂及行進樂等多元演出。
 
@@ -166,7 +166,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109225.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611013096177.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611013096177.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610103088275.jpg&q=75"></div>
 
@@ -192,9 +192,9 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 立委(眾)洪毓祥說：「如果普發1萬可以，為什麼普發2萬就不行，(政院)情勒立法院，綁架總預算，我也很明白國民黨怕被罵，怕流失選票。」普發1萬搶先過關，後續總預算怎麼審，朝野角力正要開始。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102653.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102653.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5b%2F0d%2F62%2F72%2F5b0d62720999b3f6921b0c70a88ec7eb.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5b%2F0d%2F62%2F72%2F5b0d62720999b3f6921b0c70a88ec7eb.webp&q=75"></div>
 
 標籤：立法院、三讀、總預算、財政部、普發
 

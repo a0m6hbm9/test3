@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T21:15:31+00:00</updated>
+  <updated>2026-12-18T21:51:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,70 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/northern-pacific-seastar-tasmanian-waters-invasive/107496178</id>
+    <title>Hobart students pull invasive starfish from local waterway</title>
+    <updated>2026-12-18T21:51:00+00:00</updated>
+    <author>
+      <name>Bec Pridham</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Taroona High School students have pulled more than 3,000 northern Pacific seastars from the Derwent Estuary, as they learn about environmental issues and invasive species.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/northern-pacific-seastar-tasmanian-waters-invasive/107496178"/>
+    <summary>The Taroona High School students have pulled more than 3,000 northern Pacific seastars from the Derwent Estuary, as they learn about environmental issues and invasive species.</summary>
+    <category term="Invasive Species"/>
+    <category term="Fishing and Aquaculture Industry"/>
+    <category term="Marine Biology"/>
+    <category term="Secondary Education"/>
+    <category term="Environment"/>
+    <published>2026-12-18T21:51:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/bendigo-obstetrician-suspended-amid-investigation/107506592</id>
+    <title>Bendigo obstetrician suspended amid health regulator investigation</title>
+    <updated>2026-12-18T21:44:50+00:00</updated>
+    <author>
+      <name>Nate Woodall</name>
+    </author>
+    <content type="html"><![CDATA[<p>A long-serving Bendigo obstetrician and gynaecologist has been suspended from practising medicine, prompting a call from a central Victorian hospital for concerned patients to come forward.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/bendigo-obstetrician-suspended-amid-investigation/107506592"/>
+    <summary>A long-serving Bendigo obstetrician and gynaecologist has been suspended from practising medicine, prompting a call from a central Victorian hospital for concerned patients to come forward.</summary>
+    <category term="Doctors and Medical Professionals"/>
+    <category term="Women's Health"/>
+    <published>2026-12-18T21:44:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/charities-welcome-food-donations-amid-woolworths-cyber-attack/107516758</id>
+    <title>Charities welcome surge in food donations amid Woolies cyber attack</title>
+    <updated>2026-12-18T21:34:51+00:00</updated>
+    <author>
+      <name>Selina Green, Fiona Breen, and Tahlia Fahey</name>
+    </author>
+    <content type="html"><![CDATA[<p>Fresh food that otherwise would go to waste because it cannot get to Woolworths stores is being diverted to grateful food charities.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/charities-welcome-food-donations-amid-woolworths-cyber-attack/107516758"/>
+    <summary>Fresh food that otherwise would go to waste because it cannot get to Woolworths stores is being diverted to grateful food charities.</summary>
+    <category term="Charities"/>
+    <category term="Local Food Systems"/>
+    <category term="Agricultural Crops"/>
+    <published>2026-12-18T21:34:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/luigi-mangione-sentenced-stalking-intent-to-kill-brian-thompson/107509682</id>
+    <title>Breaking: Luigi Mangione jailed for more than 35 years for stalking healthcare CEO</title>
+    <updated>2026-12-18T21:32:48+00:00</updated>
+    <author>
+      <name>Lauren Day</name>
+    </author>
+    <content type="html"><![CDATA[<p>Luigi Mangione, the young American who rose to global infamy after he killed a health insurance executive on a New York footpath, is sentenced to more than 35 years' prison for stalking offences.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/luigi-mangione-sentenced-stalking-intent-to-kill-brian-thompson/107509682"/>
+    <summary>Luigi Mangione, the young American who rose to global infamy after he killed a health insurance executive on a New York footpath, is sentenced to more than 35 years' prison for stalking offences.</summary>
+    <category term="Homicide"/>
+    <category term="Courts"/>
+    <published>2026-12-18T21:32:48+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/dartbrook-mine-liquidated-creditors-reject-tinkler-rescue-bid/107500878</id>
     <title>Former billionaire Nathan Tinkler's coal comeback rejected</title>
@@ -194,7 +258,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/sara-duterte-impeachment-explained/107519054</id>
-    <title>What happens now the Philippines vice-president has been impeached?</title>
+    <title>Filipino political dynasty on its knees after impeachment trial</title>
     <updated>2026-12-18T19:13:57+00:00</updated>
     <author>
       <name>Tim Swanston</name>
@@ -326,69 +390,5 @@
     <summary>Rude and frustrating behaviour that wouldn't normally fly in everyday life can seem rife in airports and on planes. And experts say there is a reason for that.</summary>
     <category term="Travel and Tourism"/>
     <published>2026-12-18T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424</id>
-    <title>Fears AI will crack encryption prompts urgent warning from Microsoft</title>
-    <updated>2026-12-18T18:00:00+00:00</updated>
-    <author>
-      <name>Cam Wilson</name>
-    </author>
-    <content type="html"><![CDATA[<p>It is too dangerous to wait more than a year to upgrade encryption, Microsoft warns, fearing advances in artificial intelligence will soon crack the security that protects the world's data.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424"/>
-    <summary>It is too dangerous to wait more than a year to upgrade encryption, Microsoft warns, fearing advances in artificial intelligence will soon crack the security that protects the world's data.</summary>
-    <category term="Internet"/>
-    <category term="Cyber Security"/>
-    <category term="AI"/>
-    <published>2026-12-18T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050</id>
-    <title>Severe heatwave brewing for southern Australia before Christmas</title>
-    <updated>2026-12-18T18:00:00+00:00</updated>
-    <author>
-      <name>Tom Saunders</name>
-    </author>
-    <content type="html"><![CDATA[<p>Another heatwave is forecast to descend across Australia's southern states in the lead-up to Christmas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050"/>
-    <summary>Another heatwave is forecast to descend across Australia's southern states in the lead-up to Christmas.</summary>
-    <category term="Weather"/>
-    <category term="Weather Forecasts"/>
-    <published>2026-12-18T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/the-interview-shannon-bennett-pressure-cooker/107515304</id>
-    <title>Chef Shannon Bennett on haters, elitism and $10 coffees</title>
-    <updated>2026-12-18T18:00:00+00:00</updated>
-    <author>
-      <name>Velvet Winter</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, but the journey hasn't been without its bumps.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/the-interview-shannon-bennett-pressure-cooker/107515304"/>
-    <summary>The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, but the journey hasn't been without its bumps.</summary>
-    <category term="Documentaries"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Television"/>
-    <category term="Food and Drink"/>
-    <published>2026-12-18T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/trump-policies-impact-united-nations/107515246</id>
-    <title>A decade-old book is horrifyingly prescient about our global outlook</title>
-    <updated>2026-12-18T18:00:00+00:00</updated>
-    <author>
-      <name>Laura Tingle</name>
-    </author>
-    <content type="html"><![CDATA[<p>After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/trump-policies-impact-united-nations/107515246"/>
-    <summary>After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.</summary>
-    <category term="Nuclear Weapons"/>
-    <category term="International Organisations"/>
-    <category term="World Politics"/>
-    <published>2026-12-18T18:00:00+00:00</published>
   </entry>
 </feed>

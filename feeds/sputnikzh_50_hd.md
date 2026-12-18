@@ -1522,7 +1522,7 @@ MIA „Rossiya Segodnya“
 
 G20峰会于12月14日至15日在迈阿密举行，是美国2026年担任二十国集团主席国期间的收官活动。特朗普此前称，人工智能监管问题是峰会主要讨论议题之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102691%2F67%2F1026916701_0%3A389%3A3177%3A1660_1920x0_80_0_0_8efbb2fa5e7ce3ec5ba5ffcac1702d38.jpg.webp&q=75" alt="人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102691/67/1026916701_0:389:3177:1660_1920x0_80_0_0_e0dc30088a6f1656b21a4af972709c02.jpg?w=1200&ssl=1&quality=75" alt="人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 美国总统特朗普表示他将与中国国家主席习近平讨论是否需要引入对人工智能发展的限制问题
 

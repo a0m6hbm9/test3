@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-18T22:53:00+08:00</updated>
+  <updated>2026-12-19T05:36:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,30 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882106-20261219.htm</id>
+    <title>Cuban economy comes under pressure</title>
+    <updated>2026-12-19T05:36:00+08:00</updated>
+    <content type="html"><![CDATA[<p>Cuba's GDP is set to shrink by 12 percent this year, the government said on Friday amid an escalating US pressure c...
+</p>
+<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>Cuban economy comes under pressure
+</p>
+<p>2026-12-19 HKT 05:36
+</p>
+<p align="center"><img alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882106_1_20261219053642.jpg&q=75"/>
+</p>
+<p>Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters
+</p>
+<p>Cuba's GDP is set to shrink by 12 percent this year, the government said on Friday amid an escalating US pressure campaign which has brought the economy to the brink of collapse. The United States began ramping up pressure on Cuba in January after overthrowing the president of nearby Venezuela. Washington cut off Cuba's fuel imports from Venezuela, its main supplier, and threatened tariffs on any countries that stepped in to fill the breach, claiming that Cuba posed an "extraordinary threat" to US national security. US President Donald Trump followed up by sanctioning most dealings with the Cuban state as part of his bid to bring down the six-decade-old communist regime. The fall in GDP forecast by Cuba this year exceeds that recorded during the Covid-19 pandemic, when the economy contracted by 10.9 percent. Annual inflation is expected to reach over 34 percent.
+</p>
+<p>Edited by Robert Kemp
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882106-20261219.htm"/>
+    <summary>Cuba's GDP is set to shrink by 12 percent this year, the government said on Friday amid an escalating US pressure c...</summary>
+    <published>2026-12-19T05:36:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882094-20261218.htm</id>
     <title>7.2 magnitude quake hits off northern Japan</title>
@@ -2224,25 +2248,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1881655-20261215.htm"/>
     <summary><![CDATA[The United States and India signed a trade deal on Monday, with Donald Trump describing it as "one of the biggest&q...]]></summary>
     <published>2026-12-15T21:04:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1881639-20261215.htm</id>
-    <title>Tsz Wan Shan gas leak prompts evacuation</title>
-    <updated>2026-12-17T16:36:07.784997+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>Tsz Wan Shan gas leak prompts evacuation
-</p>
-<p>2026-12-15 HKT 18:46
-</p>
-<p align="center"><img alt="Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881639_1_20261215182446.jpg&q=75"/>
-</p>
-<p>Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK
-</p>
-<p>About 50 people were evacuated from a residential building on Tuesday afternoon after a gas leak occurred at a public housing unit in Tsz Wan Shan. Police said emergency services responded to the incident at a flat in Ching Yuen House, Tsz Ching Estate, at around 4.30pm, after a maintenance worker reportedly mistook a water pipe for a gas pipe in the kitchen and cut it. Preliminary findings from firefighters indicate there was no explosion, only a gas leak that stopped once the valve was shut off. Police said no one was injured and added that they are investigating the cause of the incident.
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1881639-20261215.htm"/>
-    <summary>About 50 people were evacuated from a residential building on Tuesday afternoon after a gas leak occurred at a public ho...</summary>
-    <published>2026-12-15T18:46:00+08:00</published>
   </entry>
 </feed>

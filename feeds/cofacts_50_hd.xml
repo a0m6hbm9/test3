@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-18T18:18:16.362000+00:00</updated>
+  <updated>2026-12-18T21:33:20.915000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/drfto4mt9ych</id>
+    <title>https://www.facebook.com/share/v/1CpNUFHouk/</title>
+    <updated>2026-12-18T21:33:20.915000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1CpNUFHouk/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/drfto4mt9ych"/>
+    <summary>https://www.facebook.com/share/v/1CpNUFHouk/</summary>
+    <published>2026-12-18T21:33:20.915000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1ghey9xtxlvos</id>
     <title>https://vt.tiktok.com/ZSGQ2YLvb/</title>
@@ -1552,18 +1565,5 @@
     <link href="https://cofacts.tw/article/zzk-h6IBEY7yIwhpPMpr"/>
     <summary>11:40 1</summary>
     <published>2026-12-18T03:42:12.543000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1h43qbo4t03a8</id>
-    <title>https://youtube.com/shorts/Jh3DWVsB_g0?si=VgB_EHJUDxphELQr</title>
-    <updated>2026-12-18T03:38:24.282000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtube.com/shorts/Jh3DWVsB_g0?si=VgB_EHJUDxphELQr
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1h43qbo4t03a8"/>
-    <summary>https://youtube.com/shorts/Jh3DWVsB_g0?si=VgB_EHJUDxphELQr</summary>
-    <published>2026-12-18T03:38:24.282000+00:00</published>
   </entry>
 </feed>

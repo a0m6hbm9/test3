@@ -1,3 +1,25 @@
+### Cuban economy comes under pressure
+
+*2026-12-19 05:36*
+
+Cuba's GDP is set to shrink by 12 percent this year, the government said on Friday amid an escalating US pressure c...
+
+added by RTHK
+
+Cuban economy comes under pressure
+
+2026-12-19 HKT 05:36
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882106_1_20261219053642.jpg&q=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
+
+Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters
+
+Cuba's GDP is set to shrink by 12 percent this year, the government said on Friday amid an escalating US pressure campaign which has brought the economy to the brink of collapse. The United States began ramping up pressure on Cuba in January after overthrowing the president of nearby Venezuela. Washington cut off Cuba's fuel imports from Venezuela, its main supplier, and threatened tariffs on any countries that stepped in to fill the breach, claiming that Cuba posed an "extraordinary threat" to US national security. US President Donald Trump followed up by sanctioning most dealings with the Cuban state as part of his bid to bring down the six-decade-old communist regime. The fall in GDP forecast by Cuba this year exceeds that recorded during the Covid-19 pandemic, when the economy contracted by 10.9 percent. Annual inflation is expected to reach over 34 percent.
+
+Edited by Robert Kemp
+
+
+---
 ### 7.2 magnitude quake hits off northern Japan
 
 *2026-12-18 22:53*
@@ -1981,21 +2003,3 @@ US, India sign trade deal on G20 summit sidelines
 The agreement could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Photo: Reuters
 
 The United States and India signed a trade deal on Monday, with Donald Trump describing it as "one of the biggest" pacts ever, although the final tariffs on Indian goods remained unclear. The agreement, signed on the sidelines of the G20 summit in Miami after nearly two years of negotiations, could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Speaking alongside Indian Prime Minister Narendra Modi, Trump said the pact was worth some US$500 billion and included purchases of Boeing aircraft. US Trade Representative Jamieson Greer said New Delhi had agreed to "eliminate or reduce tariffs" on American industrial, food and agricultural products. "In addition, India committed to purchase $500 billion of US energy products, aircraft and aircraft parts, technology products, and coal over the next five years," Greer said. India's commerce ministry said labour-intensive sectors accounting for US$30 billion in exports would benefit from "advantageous tariffs", while Indian automotive parts would receive preferential treatment. New Delhi's purchases of American products by 2030 would also include graphics processing units and other data centre equipment, it added. But India said it had protected sensitive agricultural sectors, including dairy, meat, poultry and cereals. Trade Minister Piyush Goyal said genetically modified foods, a key sticking point in negotiations, had been excluded from the agreement. "We have ensured that all GM food products will remain outside the Indian market [and] will not be given access to the Indian market," he told reporters. Goyal said the agreement would undergo a final legal review before implementation. (AFP)
-
-
----
-### Tsz Wan Shan gas leak prompts evacuation
-
-*2026-12-15 18:46*
-
-added by RTHK
-
-Tsz Wan Shan gas leak prompts evacuation
-
-2026-12-15 HKT 18:46
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881639_1_20261215182446.jpg&q=75" alt="Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK"></div>
-
-Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK
-
-About 50 people were evacuated from a residential building on Tuesday afternoon after a gas leak occurred at a public housing unit in Tsz Wan Shan. Police said emergency services responded to the incident at a flat in Ching Yuen House, Tsz Ching Estate, at around 4.30pm, after a maintenance worker reportedly mistook a water pipe for a gas pipe in the kitchen and cut it. Preliminary findings from firefighters indicate there was no explosion, only a gas leak that stopped once the valve was shut off. Police said no one was injured and added that they are investigating the cause of the incident.
