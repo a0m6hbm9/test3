@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-18T15:35:00+00:00</updated>
+  <updated>2026-12-18T16:29:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/france-drops-conjugal-duty-from-civil-code/a-80263733?maca=en-rss-en-all-1573-rdf</id>
+    <title>France drops 'conjugal duty' from civil code</title>
+    <updated>2026-12-18T16:29:00+00:00</updated>
+    <content type="html"><![CDATA[<p>France's parliament has passed a law to change a rule that some courts have interpreted as requiring married couples to have sex regularly.
+</p>]]></content>
+    <link href="https://www.dw.com/en/france-drops-conjugal-duty-from-civil-code/a-80263733?maca=en-rss-en-all-1573-rdf"/>
+    <summary>France's parliament has passed a law to change a rule that some courts have interpreted as requiring married couples to have sex regularly.</summary>
+    <category term="News"/>
+    <published>2026-12-18T16:29:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-rdf</id>
     <title>At least 15 people drown after boat capsizes off Italy's Lampedusa</title>
@@ -218,17 +229,6 @@
     <summary>A girl suspected of involvement in the death of Chinese cook Liang Jiecai has been released, pending trial. The teen is not accused of murder but of attempted assault, menacing and not paying for the subway.</summary>
     <category term="News"/>
     <published>2026-12-18T01:52:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf</id>
-    <title>US Commerce chief Howard Lutnick denies criticism over Nvidia scandal</title>
-    <updated>2026-12-17T23:36:00+00:00</updated>
-    <content type="html"><![CDATA[<p>In a bad-tempered Senate hearing, Howard Lutnick denied he was "soft" on national security and rejected calls to resign for a failure of oversight of Nvidia chip sales to China.
-</p>]]></content>
-    <link href="https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf"/>
-    <summary>In a bad-tempered Senate hearing, Howard Lutnick denied he was "soft" on national security and rejected calls to resign for a failure of oversight of Nvidia chip sales to China.</summary>
-    <category term="News"/>
-    <published>2026-12-17T23:36:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-rdf</id>

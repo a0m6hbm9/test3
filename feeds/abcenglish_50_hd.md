@@ -1,3 +1,13 @@
+### UK PM Burnham denies rift with King Charles over House of Lords overhaul
+
+*2026-12-18 16:21*
+
+In a rare intervention, Buckingham Palace has raised concerns over Andy Burnham's plan to replace the unelected House of Lords with an elected body before the next election.
+
+標籤：World Politics、Royalty
+
+
+---
 ### Ukraine targets Crimean bridge, one week before Christmas ceasefire
 
 *2026-12-18 11:46*
@@ -235,13 +245,3 @@ The NRL will have a direct say in the running of Wests Tigers as Peter V'landys 
 A mother from Gunning in southern New South Wales is urging every Australian to purchase a snake bandage, after using one to save her four-year-old's life.
 
 標籤：Animal Attacks
-
-
----
-### How (and how often) you should clean your barbecue
-
-*2026-12-18 05:03｜Amy Sheehan*
-
-If it's been a while since you've given your barbecue some love, our experts share their best tips for cleaning it effectively and keeping it clean.
-
-標籤：Home

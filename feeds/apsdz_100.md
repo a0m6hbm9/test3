@@ -2,6 +2,8 @@
 
 *2026-12-17*
 
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/eb1c85aba87c9365b1cc4da257410356.webp?w=800&ssl=1&quality=75"></div>
+
 共和国总统为第34届阿尔及利亚国家产品博览会举行开幕仪式
 
 2026年十二月17日 周四 18:35
@@ -13,6 +15,8 @@
 ### 阿尔及利亚共和国总统参观了第34届阿尔及利亚生产商品博览会的各个展位
 
 *2026-12-18*
+
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/b7bea46a4fed939f631b620f6e377b51.webp?w=800&ssl=1&quality=75"></div>
 
 阿尔及利亚共和国总统参观了第34届阿尔及利亚生产商品博览会的各个展位
 

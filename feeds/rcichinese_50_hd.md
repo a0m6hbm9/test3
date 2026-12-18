@@ -964,6 +964,10 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jimmy-jiming-wu-jacky-jiecai-liang-new-york-funeral.JPG?w=1200&ssl=1&quality=75" alt="梁杰財的表弟胡繼明。"></div><p align="center"><em>梁杰財的表弟胡繼明。</em></p>
+
+喪禮將由銅管樂隊伴奏送行，梁的遺體稍后將安葬在紐約史塔登島區（StatenIsland）。
+
 
 ---
 ### 加拿大大選與中國滲透
@@ -3500,6 +3504,10 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jimmy-jiming-wu-jacky-jiecai-liang-new-york-funeral.JPG?w=1200&ssl=1&quality=75" alt="梁杰財的表弟胡繼明。"></div><p align="center"><em>梁杰財的表弟胡繼明。</em></p>
+
+喪禮將由銅管樂隊伴奏送行，梁的遺體稍后將安葬在紐約史塔登島區（StatenIsland）。
+
 
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
@@ -5961,6 +5969,10 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。 照片：Radio-Canada / CBC / Eurovision
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jimmy-jiming-wu-jacky-jiecai-liang-new-york-funeral.JPG?w=1200&ssl=1&quality=75" alt="梁杰財的表弟胡繼明。"></div><p align="center"><em>梁杰財的表弟胡繼明。</em></p>
+
+喪禮將由銅管樂隊伴奏送行，梁的遺體稍后將安葬在紐約史塔登島區（StatenIsland）。
 
 
 ---

@@ -6,17 +6,17 @@ The PM tells the BBC his proposals would better represent the whole country - bu
 
 
 ---
-### Why has the King got involved in Burnham's Lords plan?
+### Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?
 
-*2026-12-18 13:00*
+*2026-12-18 16:36*
 
-The prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.
+Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
 
 
 ---
 ### Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'
 
-*2026-12-18 16:04*
+*2026-12-18 16:29*
 
 Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.
 
@@ -24,7 +24,7 @@ Concerns had been raised by relatives about the welfare of the 82-year-old Briti
 ---
 ### Trump says he has 'nothing to hide' after Congress overrides Epstein files veto
 
-*2026-12-18 10:44*
+*2026-12-18 16:43*
 
 The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".
 
@@ -67,14 +67,6 @@ Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% 
 *2026-12-18 12:49*
 
 A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
-
-
----
-### Girlfriend will help choose my new eyes, says blind BBC journalist after surgery
-
-*2026-12-18 10:22*
-
-The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.
 
 
 ---
@@ -136,9 +128,17 @@ There are hopes this year's blockbuster productions could mean more jobs in film
 ---
 ### How one AI tool is supercharging hacking
 
-*2026-12-18 11:56*
+*2026-12-18 16:25*
 
 There has been an explosion in hacking in the last two months, hitting services and big brands alike.
+
+
+---
+### Girlfriend will help choose my new eyes, says blind BBC journalist after surgery
+
+*2026-12-18 10:22*
+
+The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.
 
 
 ---
@@ -147,14 +147,6 @@ There has been an explosion in hacking in the last two months, hitting services 
 *2026-12-18 16:09*
 
 The boy, who is 16, had a hatred of women and was obsessed with killers, his trial hears.
-
-
----
-### German states back commission to assess possible ban on far-right AfD
-
-*2026-12-18 15:51*
-
-Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.
 
 
 ---
@@ -174,6 +166,14 @@ Richard Glossip was convicted of murder in 1997 and his battle to prove his inno
 
 
 ---
+### Superb England take charge of first Test in SA
+
+*2026-12-18 15:48*
+
+England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.
+
+
+---
 ### 007 will return - James Bond game sequel revealed to be in the works
 
 *2026-12-18 14:00*
@@ -187,14 +187,6 @@ The studio's boss Hakan Abrak said the game will be a continuation of First Ligh
 *2026-12-18 13:55*
 
 Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.
-
-
----
-### Meta loses legal challenge against Ofcom's Online Safety Act fines
-
-*2026-12-18 15:20*
-
-Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".
 
 
 ---
@@ -222,19 +214,19 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### Superb England take charge of first Test in SA
+### Football regulator opens investigation into Hull City
 
-*2026-12-18 15:48*
+*2026-12-18 16:40*
 
-England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.
+The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.
 
 
 ---
-### Football regulator opens investigation into Hull City
+### Debutant Coates, 20, beats two-time winner Wright
 
-*2026-12-18 16:13*
+*2026-12-18 16:31*
 
-The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.
+Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.
 
 
 ---
@@ -259,14 +251,6 @@ Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him 
 *2026-12-18 10:23*
 
 Ferrari fire Matteo Togninalli from his position as head of track engineering.
-
-
----
-### Arsenal to face PSG in Champions League play-off
-
-*2026-12-18 12:57*
-
-Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.
 
 
 ---

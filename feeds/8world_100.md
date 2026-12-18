@@ -1,14 +1,28 @@
-### 泰国20岁女学生遭勒毙砸头惨死
+### 兀兰关卡周五出境交通严重拥堵 半夜12点仍在塞
 
-*2026-12-18 23:07｜8world*
+*2026-12-18 23:59｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fwhatsapp_image_2026-12-18_at_23.06.55.jpeg%3Fitok%3Dw-KmcltL&q=75" alt="泰国20岁女学生惨遭虐杀。（图：KhaoSod/Prasit Tangprasert）"></div>
+摘要：兀兰关卡星期五（18日）出境交通严重拥堵，车龙直到深夜近12点仍未消退。
 
-泰国20岁女学生惨遭虐杀。（图：KhaoSod/Prasit Tangprasert）
+在大士关卡方面，出境预计需时50至80分钟，入境也需35至50分钟。
 
-泰国呵叻府一名20岁女学生在住处遭人残忍杀害，其头部有多处伤口，颈部也留下疑似被勒的痕迹。
+移民与关卡局预计，从本月24日至明年1月4日，两大陆路关卡的交通将持续拥堵，并提醒旅客在出发前查看交通状况。
 
-標籤：谋杀、murder、虐杀、勒颈、砸破头、strangled、hit in the head、death、少女、20岁
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/e0c16490-a11f-4161-be3f-5f27ab87fc12.jpg?w=800&ssl=1&quality=75" alt="兀兰关卡周五深夜的出境交通依然拥堵。（图：Checkpoint.sg手机应用程序）"></div>
+
+兀兰关卡周五深夜的出境交通依然拥堵。（图：Checkpoint.sg手机应用程序）
+
+兀兰关卡星期五（18日）出境交通严重拥堵，车龙直到深夜近12点仍未消退。根据手机应用程序Checkpoint.sg，截至晚上11点58分，通过兀兰关卡前往新山，预计通关仍需60至90分钟。在大士关卡方面，出境预计需时50至80分钟，入境也需35至50分钟。移民与关卡局晚上约11点28分在Facebook发文表示，兀兰关卡出境交通繁忙，预计通关将出现延误。《8视界新闻网》早前报道，由于圣诞节和元旦假期适逢年底学校假期，移民与关卡局预计从下个星期四（24日）到明年1月4日，兀兰和大士关卡将持续出现交通拥堵的情况。移民与关卡局建议旅客在出发前先查看交通状况，并关注当局的Facebook专页，以获取最新消息。
+
+圣诞节和元旦假期 兀兰和大士关卡料持续拥堵
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/05/screenshot-2026-11-05-163724.png?w=800&ssl=1&quality=75" alt="圣诞节和元旦假期 兀兰和大士关卡料持续拥堵"></div>
+
+標籤：兀兰关卡、大士关卡、通关时间、ica、Checkpoint
 
 
 ---
@@ -56,15 +70,71 @@
 
 
 ---
-### 拒接待外国食客惹议 日本餐馆店主称收死亡恐吓
+### 泰国20岁女学生疑遭勒毙砸头惨死
+
+*2026-12-18 23:07｜8world*
+
+摘要：泰国呵叻府20岁女学院生17日晚被发现陈尸住处，警方朝谋杀案调查。
+
+死者头部多处受伤、颈部有疑似勒痕；警方18日传召3名附近居民问话，并采集相关人士DNA比对。
+
+案发街道无闭路电视，警方正扩大调阅附近道路监控；有邻居称案发凌晨曾听见两声尖叫。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/whatsapp_image_2026-12-18_at_23.06.55.jpeg?w=800&ssl=1&quality=75" alt="泰国20岁女学生惨遭虐杀。（图：KhaoSod/Prasit Tangprasert）"></div>
+
+泰国20岁女学生惨遭虐杀。（图：KhaoSod/Prasit Tangprasert）
+
+泰国呵叻府一名20岁女学院生在住处遭人残忍杀害，其头部有多处被砸伤口，颈部也留下疑似被勒的痕迹。
+
+KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰号“Ice”，就读丹坤托县一所职业学院一年级。
+
+她在昨天（17日）晚上被发现陈尸在住处，警方目前以谋杀案方向调查。
+
+警方今天（18日）传召三名住在案发地点附近的居民到警局问话，法证人员也到住宅及周边搜证，寻找可能与案件有关的物品。
+
+警方已对包括嫌疑人在内的相关人士采集DNA样本，以便与现场证据比对，目前尚未确认凶手身分。
+
+由于案发街道没有安装闭路电视，调查人员正扩大调阅附近道路的监控画面，追查可疑人物和汽车。
+
+死者23岁的表姐透露，她接获邻居通知后赶到现场，看到表妹遗体时悲痛不已。
+
+她形容死者性格温和、待人友善，希望警方尽快逮捕凶手，查明杀人动机。
+
+当地居民也表示，命案发生后，尤其家中有女儿的家庭都感到不安。
+
+一名 52 岁邻居说，案发当晚凌晨约 1 点，曾先后听见两声尖叫，相隔约两三分钟。当时他曾外出查看，但未发现异常便以为自己听错，如今怀疑尖叫声可能与命案有关。
+
+標籤：谋杀、murder、虐杀、勒颈、砸破头、strangled、hit in the head、death、少女、20岁
+
+
+---
+### 拒接待外国食客惹议 日本餐馆店主发帖称收死亡恐吓
 
 *2026-12-18 23:43｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1812japan.jpeg%3Fitok%3DYnIgoko7&q=75" alt="店主在社媒发文称接到死亡恐吓。（图：Instagram/ @matsuba60）"></div>
+摘要：日本熊本市一名螃蟹料理餐馆店主称收到死亡恐吓；他此前因表示拒绝接待部分外国游客引发争议。
+
+店主18日在Instagram公开恐吓留言截图，称自己非常害怕，甚至不敢待在家里。
+
+网民促他报警；但目前无法确认他是否已报警，也无法单凭截图证实威胁者身份和动机。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1812japan.jpeg?w=800&ssl=1&quality=75" alt="店主在社媒发文称接到死亡恐吓。（图：Instagram/ @matsuba60）"></div>
 
 店主在社媒发文称接到死亡恐吓。（图：Instagram/ @matsuba60）
 
 近期因表示拒绝接待部分外国游客而引发争议的日本熊本市螃蟹料理餐馆店主，在社媒发帖称收到死亡恐吓，并表示对方扬言要杀害他。
+
+他在帖中以日文说自己因此感到害怕，并且向警方求助。店主星期五（18日）在Instagram帖文中附上截图，截图中显示一名网民留言写道：“死亡，就是你将收到的圣诞礼物。”另一则留言则恐吓说：“要是让我知道你住在哪里，我就杀了你。”店主发文称，自己非常害怕，甚至不敢待在家里。
+
+相关帖文引起网民关注，有人认为有关威胁已经超出言论争议的底线，劝他立即报警。然而，根据店主公开的帖文及截图，目前无法确认他是否已报警，也无法单凭截图证实威者的身份和动机。
 
 標籤：熊本市、拒绝招待、死亡恐吓、报警、Kumamoto
 
@@ -84,7 +154,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_223414.png%3Fitok%3DTzxgYkzX&q=75" alt="武吉知马快速公路（BKE）朝兀兰方向今天(18日）晚上约7点25分发生一起交通事故。（图：Facebook/柔新关卡Both Checkpoint分享站）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_223414.png?w=800&ssl=1&quality=75" alt="武吉知马快速公路（BKE）朝兀兰方向今天(18日）晚上约7点25分发生一起交通事故。（图：Facebook/柔新关卡Both Checkpoint分享站）"></div>
 
 武吉知马快速公路（BKE）朝兀兰方向今天(18日）晚上约7点25分发生一起交通事故。（图：Facebook/柔新关卡Both Checkpoint分享站）
 
@@ -120,7 +190,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_9.44.01_pm.png%3Fitok%3D_QXY6Gfb&q=75" alt="两名囚犯锯断牢房铁栏，将床单制作成绳索越狱。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_9.44.01_pm.png?w=800&ssl=1&quality=75" alt="两名囚犯锯断牢房铁栏，将床单制作成绳索越狱。（图：路透社）"></div>
 
 两名囚犯锯断牢房铁栏，将床单制作成绳索越狱。（图：路透社）
 
@@ -154,7 +224,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fwhatsapp_image_2026-12-18_at_11.03.47_pm.jpeg%3Fitok%3DL2qfZpAi&q=75" alt="移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民与关卡局）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/whatsapp_image_2026-12-18_at_11.03.47_pm.jpeg?w=800&ssl=1&quality=75" alt="移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民与关卡局）"></div>
 
 移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民与关卡局）
 
@@ -206,7 +276,7 @@
 
 *2026-12-18 23:02｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/mers.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。**另两人病情好转乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
 
@@ -258,7 +328,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F03%2Fistock-2203060736.jpg%3Fitok%3DUcsD4AqO&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/03/istock-2203060736.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 日本北海道东部岸外发生7.2级地震，目前没有接到人命伤亡或财物损失的报告，当局也没有发出海啸预警。
 
@@ -305,38 +375,6 @@
 院方同时也会加强慈怀疗护方面的专业能力。
 
 標籤：疗养院、nursing home、失智症、dementia、众圣之家、all saints home、王乙康、Ong Ye Kung
-
-
----
-### 中国海南自贸港封关运作一周年 免税销售额增长但经济转型仍面临挑战
-
-*2026-12-18 22:33｜陈诗慧*
-
-摘要：海南自由贸易港全岛封关运作一周年，零关税政策扩大带动免税销售和受惠企业增加。
-
-今年首11个月，海南免税销售额同比增近一成，受惠零关税进口政策的企业数增近四成。
-
-贸易和港口增长未根本改变经济结构；首九个月海南经济仅增1.2%，受房地产投资和消费疲弱拖累。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-中国南部的海南自由贸易港迎来全岛封关运作一周年，将全岛建成海关监管特殊区域。今年首11个月，海南免税销售额同比增长近一成，受惠于零关税进口政策的企业数目也增加近四成。不过当地经济增长放缓，经济转型仍面对挑战。
-
-海南种植可可已有数十年历史。如今当地生产的巧克力更远销欧洲。一家比利时巧克力制造商今年开始拓展中国市场，希望将国外成熟的制作工艺同海南可可豆相结合，把产品推向全球。
-
-海南沃尔夫投资有限公司（外资） 总经理吴可说：“海南的可可豆它制作出来的巧克力口味上来说是偏酸的。有丰富的花果香味，像我的合作伙伴也是想把这个成熟的巧克力发酵技术，制作工艺带到海南来结合海南的可可豆走向全球。”
-
-随着海南全岛封关运作，自贸港“零关税”政策商品范围大幅扩大至更多进口商品，企业引进海外设备的成本也降低。作为海南最大的货运枢纽，洋浦港已跻身中国集装箱港口20强，去年集装箱吞吐量激增超过65%，外贸集装箱吞吐量更是增加了一倍以上。
-
-海南港航国际港务有限公司生产操作中心副总经理杜成财说：“主要出口货类有纸浆、石化新石材料、粮油等。下一步我们会持续关注区域贸易的发展，不断织密港口航线网络。”
-
-不过贸易增长还未带动海南经济结构出现根本性转变。今年首九个月，海南经济仅增长1.2%。
-
-经济学家指出，房地产投资和消费疲弱，仍是拖累当地经济的主要因素。未来五年海南力争实现经济年均增长超过6%，并在2035年成为中国对外开放的标杆。
-
-標籤：中国海南、免税、free trade、经济转型
 
 
 ---
@@ -638,7 +676,7 @@ Linus则表示，一起打电玩让他和祖父有更多交流的机会，两人
 
 我国新一批电动巴士将在车尾配备电子显示屏，除了显示巴士路线号码和目的地，明年起也能显示六种提示信息，包括提醒后方车辆巴士正在倒车、车门已打开，甚至能向其他驾驶者表达“感谢让道”，以提升道路安全。
 
-陆路交通管理局星期三（16日）在社交媒体Facebook发贴文，介绍新电动巴士的电子显示屏（electronic display signs,简称EDS）所展示的六种提示信息，协助其他公路使用者更好地预判巴士的行驶动态。
+陆路交通管理局星期三（16日）在社交媒体Facebook发贴文，介绍新电动巴士的电子显示屏（electronic display signs，简称EDS）所展示的六种提示信息，协助其他公路使用者更好地预判巴士的行驶动态。
 
 当巴士倒车时，显示屏将显示“巴士正在倒车”的字样，以提醒后方车辆保持安全距离；当乘客上下车或轮椅坡道正在使用时，显示屏也会分别显示“车门已打开”和“轮椅坡道使用中”。
 
@@ -686,54 +724,6 @@ singapore police force
 
 
 ---
-### Instarem1月底结束消费者业务 Amaze卡服务也将停止
-
-*2026-12-18 17:47｜8world*
-
-摘要：提供国际转账和多元货币电子钱包服务的Instarem宣布，将在明年1月31日结束消费者业务，包括汇款和Amaze卡服务。
-
-公司说，客户的账户余额将在明年1月底前全数退还，公司不会收取任何费用，尚未使用的积分也将折算成现金退还。
-
-公司证实早前的服务中断涉及网络安全事件，但强调客户资金和个人资料未受影响，总裁也就沟通不足向客户致歉。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Finstarem%2520and%2520amaze%2520card.jpg%3Fitok%3DhxEnwJAT&q=75" alt="跨境支付平台Instarem及旗下amaze多币种支付卡。（图：Instagram/Instarem）"></div>
-
-跨境支付平台Instarem及旗下amaze多币种支付卡。（图：Instagram/Instarem）
-
-提供国际转账和多元货币电子钱包服务的Instarem宣布，将在明年1月31日结束消费者业务，包括汇款和Amaze卡服务。
-
-客户的账户余额将在明年1月底前全数退还，公司不会收取任何费用，尚未使用的积分也将折算成现金退还。
-
-Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网发表公开信说，公司早在今年较早时候就已着手评估是否关闭Instarem消费者业务，作为业务战略检讨的一部分。
-
-“这项决定使我们能够将技术、资本和人才集中投入到我们认为能够产生最大长期影响的地方。因此，我们决定继续推进关闭计划。”
-
-公司未来将专注于为全球企业提供支付基础设施服务。Instarem的中小企业客户则将转用Nium的企业服务平台。
-
-另外，Prajit Nanu也透露，公司安全团队在本月2日发现Instarem系统出现异常活动，随后确认与一起网络安全事件有关。
-
-作为预防措施，公司暂停汇款和Amaze卡服务，并解除所有原先绑定的支付卡。
-
-他强调，客户的资金和个人资料并未受到影响，公司至今也未接获客户通报任何因这起事件引发的未经授权交易。
-
-公司将继续深入调查事件的根本原因，评估哪些安全管控措施有待加强，并采取必要的补救措施。调查结果将呈交新加坡金融管理局。他也就公司在沟通方面的不足向客户致歉。
-
-公司已从这个月8日起通过PayNow退还客户Amaze电子钱包内的余额，至今已有近3万名客户收到退款。
-
-公司也已着手为因服务中断而未能完成汇款交易的客户办理退款。
-
-即日起，客户可更新Instarem应用程序，查阅过去12个月的交易记录、电子钱包余额和账单，直至明年1月31日。
-
-有疑问的客户可电邮customerservice@instarem.com。客服渠道将在公司结束Instarem个人客户业务后继续开放，直到公司全面履行对客户的义务为止。
-
-標籤：InstaReM、Amaze、电子钱包、退款、网络安全
-
-
----
 ### 【一文看懂】杜特尔特受审女儿被罢免 菲律宾政局将如何演变？
 
 *2026-12-18 22:06｜8world*
@@ -750,7 +740,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1812philippines.jpg%3Fitok%3DYHTSp7yU&q=75" alt="2024年11月13日，莎拉与父亲、菲律宾前总统杜特尔特，在马尼拉大都会奎松市的众议院出席四委员会听证会。听证会意在调查前政府发起的禁毒战争。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1812philippines.jpg?w=800&ssl=1&quality=75" alt="2024年11月13日，莎拉与父亲、菲律宾前总统杜特尔特，在马尼拉大都会奎松市的众议院出席四委员会听证会。听证会意在调查前政府发起的禁毒战争。（图：路透社）"></div>
 
 2024年11月13日，莎拉与父亲、菲律宾前总统杜特尔特，在马尼拉大都会奎松市的众议院出席四委员会听证会。听证会意在调查前政府发起的禁毒战争。（图：路透社）
 
@@ -768,7 +758,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 *2026-12-18 19:52｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F01%2F18%2Fistock-846846240.jpg%3Fitok%3DLFfT0Fu7&q=75" alt="示意图。图：iStock"></div><p align="center"><em>示意图。图：iStock</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/01/18/istock-846846240.jpg?w=800&ssl=1&quality=75" alt="示意图。图：iStock"></div><p align="center"><em>示意图。图：iStock</em></p>
 
 印度尼西亚东部海域发生6.3级地震，包括热门旅游胜地峇厘岛在内的多个岛屿都有震感。
 
@@ -794,7 +784,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_5.55.01_pm.png%3Fitok%3DiZwiM6aQ&q=75" alt="马国当局检测到部分网络攻击源于乌克兰。（图：星报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_5.55.01_pm.png?w=800&ssl=1&quality=75" alt="马国当局检测到部分网络攻击源于乌克兰。（图：星报）"></div>
 
 马国当局检测到部分网络攻击源于乌克兰。（图：星报）
 
@@ -818,7 +808,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1812lrt.jpeg%3Fitok%3DjhC6EurM&q=75" alt="涉事男子在地铁上不断触摸邻座男子的腿部，还捏他大腿。（图：中国报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1812lrt.jpeg?w=800&ssl=1&quality=75" alt="涉事男子在地铁上不断触摸邻座男子的腿部，还捏他大腿。（图：中国报）"></div>
 
 涉事男子在地铁上不断触摸邻座男子的腿部，还捏他大腿。（图：中国报）
 
@@ -844,7 +834,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_183749.png%3Fitok%3DeqoDIy0C&q=75" alt="马国关卡通关。（图：马新社）"></div><p align="center"><em>马国关卡通关。（图：马新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_183749.png?w=800&ssl=1&quality=75" alt="马国关卡通关。（图：马新社）"></div><p align="center"><em>马国关卡通关。（图：马新社）</em></p>
 
 明年1月1日起，马来西亚将在四个主要海路关卡推出二维码通关服务，搭乘渡轮和游轮的旅客，可使用MyNIISe手机应用程序生成的二维码通关。
 
@@ -876,7 +866,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_182243.png%3Fitok%3DbSZBQ4fS&q=75" alt="泰国一名女子展示被指遭诱骗到俄罗斯参战的父亲照片。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_182243.png?w=800&ssl=1&quality=75" alt="泰国一名女子展示被指遭诱骗到俄罗斯参战的父亲照片。（图：路透社）"></div>
 
 泰国一名女子展示被指遭诱骗到俄罗斯参战的父亲照片。（图：路透社）
 
@@ -910,7 +900,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F14%2Fgroup_fighting.jpg%3Fitok%3DYDutuSEc&q=65" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/14/group_fighting.jpg?w=800&ssl=1&quality=70" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 一对华族母子在吉隆坡一家夜店与人发生争执，离开时遭20多人围殴，随身总值超过15万5000令吉（约4万6753新元）的现金、金饰及名牌物品被抢。
 
@@ -942,7 +932,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3Dn0wVmRLn&q=75" alt="马来西亚巫统旗帜。（图：CNA/Fadza Ishak）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_164546.png?w=800&ssl=1&quality=75" alt="马来西亚巫统旗帜。（图：CNA/Fadza Ishak）"></div>
 
 马来西亚巫统旗帜。（图：CNA/Fadza Ishak）
 
@@ -1285,6 +1275,38 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 韩国多家企业和公共机构近期接连遭到网络攻击，包括SK电讯、电子商务公司Coupang和多家主要银行。电池制造商LG新能源这个月遭到网络攻击后，也一度暂停全球多家工厂的生产。
 
 標籤：网络安全、cyberattack、网络攻击、黑客、韩国
+
+
+---
+### 中国海南自贸港封关运作一周年 免税销售额增长但经济转型仍面临挑战
+
+*2026-12-18 22:33｜陈诗慧*
+
+摘要：海南自由贸易港全岛封关运作一周年，零关税政策扩大带动免税销售和受惠企业增加。
+
+今年首11个月，海南免税销售额同比增近一成，受惠零关税进口政策的企业数增近四成。
+
+贸易和港口增长未根本改变经济结构；首九个月海南经济仅增1.2%，受房地产投资和消费疲弱拖累。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+中国南部的海南自由贸易港迎来全岛封关运作一周年，将全岛建成海关监管特殊区域。今年首11个月，海南免税销售额同比增长近一成，受惠于零关税进口政策的企业数目也增加近四成。不过当地经济增长放缓，经济转型仍面对挑战。
+
+海南种植可可已有数十年历史。如今当地生产的巧克力更远销欧洲。一家比利时巧克力制造商今年开始拓展中国市场，希望将国外成熟的制作工艺同海南可可豆相结合，把产品推向全球。
+
+海南沃尔夫投资有限公司（外资） 总经理吴可说：“海南的可可豆它制作出来的巧克力口味上来说是偏酸的。有丰富的花果香味，像我的合作伙伴也是想把这个成熟的巧克力发酵技术，制作工艺带到海南来结合海南的可可豆走向全球。”
+
+随着海南全岛封关运作，自贸港“零关税”政策商品范围大幅扩大至更多进口商品，企业引进海外设备的成本也降低。作为海南最大的货运枢纽，洋浦港已跻身中国集装箱港口20强，去年集装箱吞吐量激增超过65%，外贸集装箱吞吐量更是增加了一倍以上。
+
+海南港航国际港务有限公司生产操作中心副总经理杜成财说：“主要出口货类有纸浆、石化新石材料、粮油等。下一步我们会持续关注区域贸易的发展，不断织密港口航线网络。”
+
+不过贸易增长还未带动海南经济结构出现根本性转变。今年首九个月，海南经济仅增长1.2%。
+
+经济学家指出，房地产投资和消费疲弱，仍是拖累当地经济的主要因素。未来五年海南力争实现经济年均增长超过6%，并在2035年成为中国对外开放的标杆。
+
+標籤：中国海南、免税、free trade、经济转型
 
 
 ---

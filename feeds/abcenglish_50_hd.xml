@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T11:46:47+00:00</updated>
+  <updated>2026-12-18T16:21:26+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/andy-burnham-denies-rift-with-king-charles/107519446</id>
+    <title>UK PM Burnham denies rift with King Charles over House of Lords overhaul</title>
+    <updated>2026-12-18T16:21:26+00:00</updated>
+    <content type="html"><![CDATA[<p>In a rare intervention, Buckingham Palace has raised concerns over Andy Burnham's plan to replace the unelected House of Lords with an elected body before the next election.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/andy-burnham-denies-rift-with-king-charles/107519446"/>
+    <summary>In a rare intervention, Buckingham Palace has raised concerns over Andy Burnham's plan to replace the unelected House of Lords with an elected body before the next election.</summary>
+    <category term="World Politics"/>
+    <category term="Royalty"/>
+    <published>2026-12-18T16:21:26+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126</id>
     <title>Ukraine targets Crimean bridge, one week before Christmas ceasefire</title>
@@ -353,19 +365,5 @@
     <summary>A mother from Gunning in southern New South Wales is urging every Australian to purchase a snake bandage, after using one to save her four-year-old's life.</summary>
     <category term="Animal Attacks"/>
     <published>2026-12-18T05:13:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/simple-cleaning-tips-for-bbq-before-after-use/107428794</id>
-    <title>How (and how often) you should clean your barbecue</title>
-    <updated>2026-12-18T05:03:07+00:00</updated>
-    <author>
-      <name>Amy Sheehan</name>
-    </author>
-    <content type="html"><![CDATA[<p>If it's been a while since you've given your barbecue some love, our experts share their best tips for cleaning it effectively and keeping it clean.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/simple-cleaning-tips-for-bbq-before-after-use/107428794"/>
-    <summary>If it's been a while since you've given your barbecue some love, our experts share their best tips for cleaning it effectively and keeping it clean.</summary>
-    <category term="Home"/>
-    <published>2026-12-18T05:03:07+00:00</published>
   </entry>
 </feed>

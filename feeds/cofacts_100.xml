@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-18T15:50:19.434000+00:00</updated>
+  <updated>2026-12-18T16:50:49.412000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1sziaiqht8qlj</id>
+    <title>https://youtube.com/shorts/FnpmtNmNCaQ?is=P47nNkACu0I7b8DN</title>
+    <updated>2026-12-18T16:50:49.412000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtube.com/shorts/FnpmtNmNCaQ?is=P47nNkACu0I7b8DN
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1sziaiqht8qlj"/>
+    <summary>https://youtube.com/shorts/FnpmtNmNCaQ?is=P47nNkACu0I7b8DN</summary>
+    <published>2026-12-18T16:50:49.412000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/2k7fcudnqun5u</id>
     <title>【台灣Pay 風險核對提醒】檢測異常IP登錄的訂單，目前待扣款請您確認</title>
@@ -2456,42 +2469,5 @@
     <link href="https://cofacts.tw/article/2csh27uuoh346"/>
     <summary>大家好，此群已經被機器人入侵，導致我那個群主皇冠帳號被封禁了，現在管理不了群組，群組準備大調整</summary>
     <published>2026-12-17T09:34:38.493000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1frr7ji193f3h</id>
-    <title>【UrMart 優馬選品｜您的配送扣款方案通知】</title>
-    <updated>2026-12-17T08:07:31.742000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>【UrMart 優馬選品｜您的配送扣款方案通知】
-</p>
-<p>您好，感謝您的信任與支持！
-</p>
-<p>為保障您的訂購權益，請確認以下配送與扣款方案資訊：
-</p>
-<p>設定日期：2026-12-17
-</p>
-<p>訂購商品：Tryall |水解乳清蛋白(500g/袋)
-</p>
-<p>商品單價：NT$1,200
-</p>
-<p>配送次數：10 次
-</p>
-<p>方案總額：NT$12,000
-</p>
-<p>扣款方式：線上支付／信用卡
-</p>
-<p>配送地址：高雄市三民區建工路26號
-</p>
-<p>本方案將依您上次訂購時授權的支付方式自動扣款，無須重複操作。如需查詢或調整，請透過下方ID聯絡客服，並提供您的【姓名、聯絡電話】查詢訂單。
-</p>
-<p>官方LINE客服：@352nidjf
-</p>
-<p>本通知由系統發送，無須直接回覆。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1frr7ji193f3h"/>
-    <summary>【UrMart 優馬選品｜您的配送扣款方案通知】</summary>
-    <published>2026-12-17T08:07:31.742000+00:00</published>
   </entry>
 </feed>

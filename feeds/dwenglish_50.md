@@ -1,3 +1,13 @@
+### France drops 'conjugal duty' from civil code
+
+*2026-12-18 16:29*
+
+France's parliament has passed a law to change a rule that some courts have interpreted as requiring married couples to have sex regularly.
+
+標籤：News
+
+
+---
 ### At least 15 people drown after boat capsizes off Italy's Lampedusa
 
 *2026-12-18 15:35*
@@ -183,16 +193,6 @@ The antisemitism probe found that there were no intelligence failures before the
 *2026-12-18 01:52*
 
 A girl suspected of involvement in the death of Chinese cook Liang Jiecai has been released, pending trial. The teen is not accused of murder but of attempted assault, menacing and not paying for the subway.
-
-標籤：News
-
-
----
-### US Commerce chief Howard Lutnick denies criticism over Nvidia scandal
-
-*2026-12-17 23:36*
-
-In a bad-tempered Senate hearing, Howard Lutnick denied he was "soft" on national security and rejected calls to resign for a failure of oversight of Nvidia chip sales to China.
 
 標籤：News
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-18T16:13:06+00:00</updated>
+  <updated>2026-12-18T16:43:38+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,34 +21,34 @@
     <published>2026-12-18T16:03:19+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Why has the King got involved in Burnham's Lords plan?</title>
-    <updated>2026-12-18T13:00:09+00:00</updated>
-    <content type="html"><![CDATA[<p>The prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?</title>
+    <updated>2026-12-18T16:36:56+00:00</updated>
+    <content type="html"><![CDATA[<p>Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.</summary>
-    <published>2026-12-18T13:00:09+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.</summary>
+    <published>2026-12-18T16:36:56+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'</title>
-    <updated>2026-12-18T16:04:32+00:00</updated>
+    <updated>2026-12-18T16:29:25+00:00</updated>
     <content type="html"><![CDATA[<p>Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.</summary>
-    <published>2026-12-18T16:04:32+00:00</published>
+    <published>2026-12-18T16:29:25+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Trump says he has 'nothing to hide' after Congress overrides Epstein files veto</title>
-    <updated>2026-12-18T10:44:25+00:00</updated>
+    <updated>2026-12-18T16:43:38+00:00</updated>
     <content type="html"><![CDATA[<p>The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".</summary>
-    <published>2026-12-18T10:44:25+00:00</published>
+    <published>2026-12-18T16:43:38+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss]]></id>
@@ -99,16 +99,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.</summary>
     <published>2026-12-18T12:49:23+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Girlfriend will help choose my new eyes, says blind BBC journalist after surgery</title>
-    <updated>2026-12-18T10:22:03+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.</summary>
-    <published>2026-12-18T10:22:03+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss]]></id>
@@ -183,12 +173,22 @@
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss]]></id>
     <title>How one AI tool is supercharging hacking</title>
-    <updated>2026-12-18T11:56:13+00:00</updated>
+    <updated>2026-12-18T16:25:48+00:00</updated>
     <content type="html"><![CDATA[<p>There has been an explosion in hacking in the last two months, hitting services and big brands alike.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>There has been an explosion in hacking in the last two months, hitting services and big brands alike.</summary>
-    <published>2026-12-18T11:56:13+00:00</published>
+    <published>2026-12-18T16:25:48+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Girlfriend will help choose my new eyes, says blind BBC journalist after surgery</title>
+    <updated>2026-12-18T10:22:03+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.</summary>
+    <published>2026-12-18T10:22:03+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss]]></id>
@@ -199,16 +199,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The boy, who is 16, had a hatred of women and was obsessed with killers, his trial hears.</summary>
     <published>2026-12-18T16:09:11+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>German states back commission to assess possible ban on far-right AfD</title>
-    <updated>2026-12-18T15:51:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.</summary>
-    <published>2026-12-18T15:51:58+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss]]></id>
@@ -231,6 +221,16 @@
     <published>2026-12-18T14:43:54+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Superb England take charge of first Test in SA</title>
+    <updated>2026-12-18T15:48:04+00:00</updated>
+    <content type="html"><![CDATA[<p>England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.</summary>
+    <published>2026-12-18T15:48:04+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss]]></id>
     <title>007 will return - James Bond game sequel revealed to be in the works</title>
     <updated>2026-12-18T14:00:56+00:00</updated>
@@ -249,16 +249,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cx4gnn7re64go?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.</summary>
     <published>2026-12-18T13:55:05+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Meta loses legal challenge against Ofcom's Online Safety Act fines</title>
-    <updated>2026-12-18T15:20:54+00:00</updated>
-    <content type="html"><![CDATA[<p>Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".</summary>
-    <published>2026-12-18T15:20:54+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss]]></id>
@@ -291,24 +281,24 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Superb England take charge of first Test in SA</title>
-    <updated>2026-12-18T15:48:04+00:00</updated>
-    <content type="html"><![CDATA[<p>England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.</summary>
-    <published>2026-12-18T15:48:04+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Football regulator opens investigation into Hull City</title>
-    <updated>2026-12-18T16:13:06+00:00</updated>
+    <updated>2026-12-18T16:40:25+00:00</updated>
     <content type="html"><![CDATA[<p>The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.</summary>
-    <published>2026-12-18T16:13:06+00:00</published>
+    <published>2026-12-18T16:40:25+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Debutant Coates, 20, beats two-time winner Wright</title>
+    <updated>2026-12-18T16:31:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.</summary>
+    <published>2026-12-18T16:31:59+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss]]></id>
@@ -339,16 +329,6 @@
     <link href="https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Ferrari fire Matteo Togninalli from his position as head of track engineering.</summary>
     <published>2026-12-18T10:23:24+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Arsenal to face PSG in Champions League play-off</title>
-    <updated>2026-12-18T12:57:18+00:00</updated>
-    <content type="html"><![CDATA[<p>Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.</summary>
-    <published>2026-12-18T12:57:18+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o?at_medium=RSS&at_campaign=rss]]></id>
