@@ -358,6 +358,42 @@
 
 
 ---
+### 美光財測未滿足市場期待　早盤重挫逾10%
+
+*2026-12-19｜陳正健*
+
+美光財測未滿足市場期待 早盤重挫逾10%
+
+（中央社紐約18日綜合外電報導）美股今天早盤走高，主要指數在經歷幾個交易日的劇烈波動後，可望週線收紅，但美國記憶體晶片大廠美光科技財測未滿足市場期待，股價重挫逾10%。
+
+美國財經媒體CNBC報導，道瓊工業指數上漲215點，漲幅0.4%；標準普爾500指數上揚0.2%，那斯達克指數也上揚0.2%。三大指數連續第3個交易日走高。
+
+美光科技（Micron Technology）股價今天早盤重挫逾10%。該公司預測本季營收雖高於華爾街預期，但超出幅度有限。
+
+其他半導體股也同步走跌，英特爾（Intel）下跌逾4%，輝達（Nvidia）則下跌2%。（編譯：）1151219
+
+美股延續反彈走勢 道瓊漲逾千點、那指收高4.1%
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美光科技、那斯達克指數、英特爾、輝達、道瓊工業指數、美股、早盤
+
+
+---
 ### 北海道規模7.2地震　日本呼籲未來1週警戒
 
 *2026-12-18 23:44｜戴雅真*
@@ -579,44 +615,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：澤倫斯基、電影、川普
-
-
----
-### 田馥甄化身領隊開唱　笑喊星期五的團果然不一樣
-
-*2026-12-18 22:24｜更新：2026-12-18 22:36｜王心妤*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1349x900_wmkn_0_C20261218000207.jpg?w=1200&ssl=1&quality=75" alt="歌手田馥甄（圖）18日在台北小巨蛋舉行「要去什麼地方」第4場演唱會，她自稱是領隊，要用歌聲帶著歌迷去旅遊。（何樂音樂提供）中央社記者王心妤傳真 115年12月18日"></div><p align="center"><em>歌手田馥甄（圖）18日在台北小巨蛋舉行「要去什麼地方」第4場演唱會，她自稱是領隊，要用歌聲帶著歌迷去旅遊。（何樂音樂提供）中央社記者王心妤傳真 115年12月18日</em></p>
-
-（中央社記者 王心妤 台北18日電）歌手田馥甄今晚在台北小巨蛋「要去什麼地方」第4場演唱會，自稱是領隊，用歌聲帶歌迷旅遊，希望歌迷沒拿螢光棒，騰出雙手鼓掌。她笑說，掌聲熱烈，星期五的團果然不一樣。
-
-此次演唱會以旅行團為概念，田馥甄舉著小旗子笑喊：「各位團員集合囉！跟著我的小旗子走。」
-
-她分享，從上張專輯「無人知曉」到新專輯「要去什麼地方」隔了6年，生活發生許多變化，開始爬山、旅行、打球、上瑜伽課，「有不一樣的人事物，把這段時間的心境當成旅途，這段時間就像旅途，想透過一首又一首作品，變成一幀一幀，跟你們分享」。
-
-田馥甄笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」前幾天的歌迷把演唱會當成進香團跟隨，非常有氣質，希望歌迷整晚都能給出熱情的掌聲。
-
-田馥甄換上水洗寬衫，以新造型演唱「魔鬼中的天使」、「你就不要想起我」、「無人知曉」，讓歌迷聽得如癡如醉。演唱會以新歌「果」壓軸，螢幕引用波斯詩人魯米（Rumi）的詩作，「在是非對錯的想法之外，還有一片原野。我會在那裡與你相遇。」活動在靜謐氣氛中劃下句點。（編輯：管中維）1151218
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1349x900_wmkn_0_C20261218000208.jpg?w=1200&ssl=1&quality=75" alt="歌后田馥甄（圖）18日晚間在台北小巨蛋舉辦第4場「要去什麼地方」演唱會，她笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」（何樂音樂提供）中央社記者王心妤傳真 115年12月18日"></div><p align="center"><em>歌后田馥甄（圖）18日晚間在台北小巨蛋舉辦第4場「要去什麼地方」演唱會，她笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」（何樂音樂提供）中央社記者王心妤傳真 115年12月18日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：田馥甄、台北小巨蛋
 
 
 ---
@@ -1262,7 +1260,7 @@
 
 *2026-12-18 19:53｜更新：2026-12-18 20:06｜李雅雯*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000176.jpg?w=1200&ssl=1&quality=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000176.jpg&q=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
 （中央社記者 李雅雯 昆山18日電）滬士電子、昆山瑪冀電子等在中國的台資企業規劃赴港上市。主要原因在於，海外客戶投資A股的難度較高，赴港上市有助於吸引海外資金，配合海外客戶投資需求走。
 
@@ -1286,9 +1284,9 @@
 
 公開資料顯示，目前在中國上市的台資企業計有67家。（編輯：廖文綺）1151218
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000177.jpg?w=1200&ssl=1&quality=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000177.jpg&q=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000178.jpg?w=1200&ssl=1&quality=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000178.jpg&q=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
 ---
 
@@ -1558,7 +1556,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 13:35｜更新：2026-12-18 22:36｜呂佳蓉*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000209.jpg?w=1200&ssl=1&quality=75" alt="中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日"></div><p align="center"><em>中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000209.jpg&q=75" alt="中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日"></div><p align="center"><em>中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日</em></p>
 
 （中央社記者 呂佳蓉 台北18日電）川習四會於美國邁阿密當地時間15日晚間舉行。學者分析指出，這場川習會是一場「風險管控大於實質突破」的高層外交，並且認為2027年美中關係的競爭強度應該還會升高。
 
@@ -2274,43 +2272,11 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 
 ---
-### 新日興擬買回庫藏股5000張　維護公司信用及股東權益
-
-*2026-12-18 17:19｜曾仁凱*
-
-（中央社記者 曾仁凱 台北18日電）軸承大廠新日興今天董事會通過第2次庫藏股計畫，預計從2026年12月18日至2027年2月17日，於每股價格新台幣65元至90元區間內，自集中市場買回庫藏股5000張，希望藉此維護公司信用及股東權益。
-
-受全球科技股回檔影響，新日興股價直直落，本週三盤中股價最低跌落71.1元，創下多年來新低，今天終場股價下跌2.2元，收在80.4元。
-
-新日興今天表示，此次庫藏股計畫預計買回股數僅占公司已發行股數比重2.55%，且買回股份所需金額上限僅占公司流動資產4.15%，董事會已考慮公司財務狀況，買回庫藏股不影響公司資本維持。
-
-此為新日興第2次實施庫藏股，上次買回庫藏股已經是4年多前，於2022年8月8日至10月4日期間，原先預計買回5000張，最後實際買回4737張，執行率約95%。（編輯：楊凱翔）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：新日興
-
-
----
 ### Anthropic提出AI生物學假說　砸1億美元邀科學家驗證
 
 *2026-12-18 14:20｜更新：2026-12-18 14:26｜施施*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmkn_794557997834_0.jpg&q=75" alt="人工智慧新創公司Anthropic。（路透社）"></div><p align="center"><em>人工智慧新創公司Anthropic。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x800_wmkn_794557997834_0.jpg?w=1200&ssl=1&quality=75" alt="人工智慧新創公司Anthropic。（路透社）"></div><p align="center"><em>人工智慧新創公司Anthropic。（路透社）</em></p>
 
 （中央社舊金山17日綜合外電報導）人工智慧（AI）新創公司Anthropic今天公布數百項由旗下AI模型Claude協助提出的生物學假說，並提供最高價值1億美元的研究補助，廣邀科學家協助驗證。
 
@@ -2450,7 +2416,7 @@ Counterpoint Research分析師MS．黃（MS Hwang）指出，「晶棧」在2018
 
 *2026-12-17 13:47｜更新：2026-12-17 14:06｜徐睿承*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x2000_wmkn_69994989379615_0.jpg&q=75" alt="台積電選定美國德州布拉左斯郡設廠，地方估計將支撐逾7000個工作機會。（中央社製圖）"></div><p align="center"><em>台積電選定美國德州布拉左斯郡設廠，地方估計將支撐逾7000個工作機會。（中央社製圖）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x2000_wmkn_69994989379615_0.jpg?w=1200&ssl=1&quality=75" alt="台積電選定美國德州布拉左斯郡設廠，地方估計將支撐逾7000個工作機會。（中央社製圖）"></div><p align="center"><em>台積電選定美國德州布拉左斯郡設廠，地方估計將支撐逾7000個工作機會。（中央社製圖）</em></p>
 
 （中央社奧斯汀16日綜合外電報導）德州州長艾波特任期即將屆滿，卸任前積極推動德州成為全球半導體製造重鎮。台積電今天證實，將投資226億美元在德州興建晶圓廠，計劃採用2奈米製程。這項投資加上三星電子擴大布局，將強化德州在美國半導體產業供應鏈的地位。
 
@@ -2644,7 +2610,7 @@ SpaceX、博通與輝達未立即回覆置評請求。台積電則婉拒置評�
 
 *2026-12-17 08:31｜更新：2026-12-17 12:14｜張曉雯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261201%2F2000x1333_wmkn_27245558114133_0.jpg&q=75" alt="示意圖。（圖取自Unsplash圖庫）"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261201/2000x1333_wmkn_27245558114133_0.jpg?w=1200&ssl=1&quality=75" alt="示意圖。（圖取自Unsplash圖庫）"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
 
 （中央社舊金山16日綜合外電報導）兩名知情人士透露，科技大亨馬斯克旗下的太空探索科技公司（SpaceX）正與博通合作開發一款AI晶片，並計劃委由台積電代工製造，此舉可能降低SpaceX對輝達的依賴。
 
@@ -2762,7 +2728,7 @@ SpaceX本月與私募資產管理集團阿波羅全球管理公司（Apollo Glob
 
 俄羅斯千島群島規模7.2地震 氣象署發布海嘯消息嚴密監視
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1117x691_wmkn_210419717461_0.jpg&q=75" alt="氣象署18日晚間發布海嘯消息。（中央社檔案照片）"></div><p align="center"><em>氣象署18日晚間發布海嘯消息。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1117x691_wmkn_210419717461_0.jpg?w=1200&ssl=1&quality=75" alt="氣象署18日晚間發布海嘯消息。（中央社檔案照片）"></div><p align="center"><em>氣象署18日晚間發布海嘯消息。（中央社檔案照片）</em></p>
 
 （中央社記者台北18日電）交通部中央氣象署今晚9時6分發布海嘯消息，俄羅斯千島群島發生規模7.2地震，太平洋海嘯警報中心研判可能在太平洋地區引發海嘯威脅，氣象署將嚴密監視海嘯的後續影響。
 
@@ -2916,7 +2882,7 @@ SpaceX本月與私募資產管理集團阿波羅全球管理公司（Apollo Glob
 
 *2026-12-18 18:14｜更新：2026-12-18 18:21｜黃巧雯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1350x900_wmkn_0_C20261218000156.jpg&q=75" alt="台灣高鐵董事長史哲（左）18日與JR東海會長金子慎（右）簽署合作備忘錄，宣布將啟動高鐵34組列車汰舊換新計畫，目標2033年開始交車。（台灣高鐵提供）中央社記者黃巧雯傳真 115年12月18日"></div><p align="center"><em>台灣高鐵董事長史哲（左）18日與JR東海會長金子慎（右）簽署合作備忘錄，宣布將啟動高鐵34組列車汰舊換新計畫，目標2033年開始交車。（台灣高鐵提供）中央社記者黃巧雯傳真 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1350x900_wmkn_0_C20261218000156.jpg?w=1200&ssl=1&quality=75" alt="台灣高鐵董事長史哲（左）18日與JR東海會長金子慎（右）簽署合作備忘錄，宣布將啟動高鐵34組列車汰舊換新計畫，目標2033年開始交車。（台灣高鐵提供）中央社記者黃巧雯傳真 115年12月18日"></div><p align="center"><em>台灣高鐵董事長史哲（左）18日與JR東海會長金子慎（右）簽署合作備忘錄，宣布將啟動高鐵34組列車汰舊換新計畫，目標2033年開始交車。（台灣高鐵提供）中央社記者黃巧雯傳真 115年12月18日</em></p>
 
 （中央社記者 黃巧雯 台北18日電）台灣高鐵與JR東海今天簽署合作備忘錄，高鐵宣布，將啟動34組列車汰舊換新計畫，目標2033年開始交車，並以JR東海計畫於2029年投入使用的「S0系」列車，作為優先參考車型。
 
@@ -2936,7 +2902,7 @@ JR東海會長金子慎指出，這次MOU即是雙方針對台灣高鐵希望引
 
 此外，商務車廂也大幅升級，扶手加入智慧型手機架，更符合現代人的使用習慣；座位足部空間加大，乘坐感覺更加舒適；車窗將搭載支援5G的透明玻璃天線，提供更穩定的行動通訊。（編輯：楊蘭軒）1151218
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1600x900_wmkn_0_C20261218003001.jpg&q=75" alt="台灣高鐵與JR東海18日簽署合作備忘錄，並宣布啟動34組列車汰舊換新計畫，以JR東海計畫2029年投入使用的「S0系」列車作為優先參考車型。圖為列車外觀示意圖。（JR東海提供）中央社記者黃巧雯傳真 115年12月18日"></div><p align="center"><em>台灣高鐵與JR東海18日簽署合作備忘錄，並宣布啟動34組列車汰舊換新計畫，以JR東海計畫2029年投入使用的「S0系」列車作為優先參考車型。圖為列車外觀示意圖。（JR東海提供）中央社記者黃巧雯傳真 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1600x900_wmkn_0_C20261218003001.jpg?w=1200&ssl=1&quality=75" alt="台灣高鐵與JR東海18日簽署合作備忘錄，並宣布啟動34組列車汰舊換新計畫，以JR東海計畫2029年投入使用的「S0系」列車作為優先參考車型。圖為列車外觀示意圖。（JR東海提供）中央社記者黃巧雯傳真 115年12月18日"></div><p align="center"><em>台灣高鐵與JR東海18日簽署合作備忘錄，並宣布啟動34組列車汰舊換新計畫，以JR東海計畫2029年投入使用的「S0系」列車作為優先參考車型。圖為列車外觀示意圖。（JR東海提供）中央社記者黃巧雯傳真 115年12月18日</em></p>
 
 ---
 
@@ -4021,3 +3987,41 @@ JR東海會長金子慎指出，這次MOU即是雙方針對台灣高鐵希望引
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：金門話、國家語言發展法、金門、李遠
+
+
+---
+### HBL北市成功首闖8強　教練蔡君豪等了11年喊開心
+
+*2026-12-18 19:47｜更新：2026-12-18 20:16｜陳容琛*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1334x900_wmkn_0_C20261218000183.jpg&q=75" alt="高中籃球聯賽HBL北市成功（圖）18日在12強複賽以81比75擊敗錦和高中，加上東泰高中力退南山高中，憑藉對戰勝分差優勢，完成校史首次挺進8強紀錄。（高中體總提供）中央社記者陳容琛傳真 115年12月18日"></div><p align="center"><em>高中籃球聯賽HBL北市成功（圖）18日在12強複賽以81比75擊敗錦和高中，加上東泰高中力退南山高中，憑藉對戰勝分差優勢，完成校史首次挺進8強紀錄。（高中體總提供）中央社記者陳容琛傳真 115年12月18日</em></p>
+
+（中央社記者 陳容琛 台北18日電）高中籃球聯賽HBL北市成功今天以81比75擊敗錦和高中，並靠著對戰優勢完成校史首次挺進8強紀錄，等這一刻長達11年的教練蔡君豪表示，很開心締造生涯執教里程碑。
+
+從104學年度挑戰HBL甲組賽事，北市成功始終無緣8強席次，不過這次12強複賽在「雙箭頭」王振嘉、高丞閎的帶領下，不僅在昨天關鍵戰役寫下校史首度在HBL賽場打敗傳統強權南山高中，加上東泰高中以全勝之姿鎖定分組龍頭，讓北市成功如願締造首闖8強紀錄。
+
+101學年度開始執教北市成功的蔡君豪，賽後接受中央社採訪時透露，其實這屆先發整體素質、經驗值不如其他學校，不過他們平常很努力練習，靠團隊在場上打拚，尤其是王振嘉、高丞閎在緊要關頭挺身而出，成為打破校史最佳的關鍵，「很開心完成生涯執教1個里程碑」。
+
+場邊關注東泰戰況，蔡君豪笑說一開始相當緊張，畢竟晉級掌握權在別人手上，但他對東泰實力很熟悉，從首節就感覺整體發揮比對手來得穩定，因此心情比較放鬆一點。
+
+蔡君豪提到，其實中間幾屆也有機會拚8強，只是最後都未能如願，但他仍沒有想太多，秉持每天堅持目標信念，要求學生做好本分，而這次擁有不錯籤運，他特別鼓勵球員把握住機會，「他們也展現想要贏球企圖心，利用自己時間情蒐，主動分析、討論，才能締造校史最好成績」。
+
+HBL男生組12強複賽分成A、B兩組，取分組前3名直接挺進8強，其餘學校則必須通過外卡戰考驗，而B組維持不敗的東泰，攜手南山、北市成功晉級，尋求3連霸的松山高中則獲得A組龍頭，攜手彰縣成功搶下8強門票。（編輯：管中維）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：東泰高中、HBL

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-18T16:04:32+00:00</updated>
+  <updated>2026-12-18T16:13:06+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -32,7 +32,7 @@
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Sir Ranulph Fiennes' wife has power of suspended over 'welfare concerns'</title>
+    <title>Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'</title>
     <updated>2026-12-18T16:04:32+00:00</updated>
     <content type="html"><![CDATA[<p>Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.
 </p>]]></content>
@@ -193,12 +193,12 @@
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Boy detained for 15 years for school murder attempt</title>
-    <updated>2026-12-18T15:43:40+00:00</updated>
+    <updated>2026-12-18T16:09:11+00:00</updated>
     <content type="html"><![CDATA[<p>The boy, who is 16, had a hatred of women and was obsessed with killers, his trial hears.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The boy, who is 16, had a hatred of women and was obsessed with killers, his trial hears.</summary>
-    <published>2026-12-18T15:43:40+00:00</published>
+    <published>2026-12-18T16:09:11+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss]]></id>
@@ -301,6 +301,16 @@
     <published>2026-12-18T15:48:04+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Football regulator opens investigation into Hull City</title>
+    <updated>2026-12-18T16:13:06+00:00</updated>
+    <content type="html"><![CDATA[<p>The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.</summary>
+    <published>2026-12-18T16:13:06+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Pochettino happy with Rashford talks over nightclub appearance</title>
     <updated>2026-12-18T11:52:33+00:00</updated>
@@ -349,15 +359,5 @@
     <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Harelquins are without England full-back George Furbank because of a head injury, among this weekend's Prem teams.</summary>
     <published>2026-12-18T14:01:45+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Brazil striker Endrick wants to leave Real Madrid</title>
-    <updated>2026-12-18T08:02:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Striker Endrick, who has started only two game for Real Madrid this season, says: "I hope to leave in January or late December so I can play again."
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Striker Endrick, who has started only two game for Real Madrid this season, says: "I hope to leave in January or late December so I can play again."</summary>
-    <published>2026-12-18T08:02:40+00:00</published>
   </entry>
 </feed>

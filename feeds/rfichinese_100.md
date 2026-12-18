@@ -748,7 +748,7 @@ US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearin
 
 *2026-12-18 15:21｜林兰*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 16:21
 
@@ -2004,7 +2004,7 @@ G20峰会期间，特朗普明显亲俄，让普京通过视频方式在大会�
 
 *2026-12-16 10:55｜夏榕*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 16/12/2026 - 11:55
 
@@ -2080,7 +2080,7 @@ Le président américain Donald Trump tient une conférence de presse aux côté
 
 *2026-12-15 14:43｜夏榕*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 15/12/2026 - 15:43
 
@@ -2264,7 +2264,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 *2026-12-14 12:11｜罗拉*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 13:11
 
@@ -2534,7 +2534,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 *2026-12-12 13:41｜艾娃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 12/12/2026 - 14:41
 
@@ -3594,7 +3594,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 *2026-12-04 12:37｜瑞迪*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 04/12/2026 - 13:37
 
@@ -3756,38 +3756,6 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 
 ---
-### 法国总统选举：不屈法国党与绿党达成协议、准备支持梅朗雄
-
-*2026-12-01 09:44｜更新：2026-12-01 14:43｜艾娃*
-
-为明年的总统大选做准备，法国左翼阵营展开新一轮政治整合，极左的不屈法国党与生态绿党达成合作协议，绿党准备全力支持不屈法国党领导人梅朗雄参选总统。
-
-发表时间： 01/12/2026 - 10:44 更改时间： 01/12/2026 - 15:43
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/338c2460-ed1c-11f1-a2e3-f3f429403790/w:1024/p:16x9/AFP-20261120-D86269T-v1-HighRes-France2027PoliticsElection.jpg?w=800&ssl=1&quality=75" alt="法国生态绿党主席、总统选举候选人Marine Tondelier."></div><p align="center"><em>法国生态绿党主席、总统选举候选人Marine Tondelier.</em></p>
-
-法国生态绿党主席、总统选举候选人Marine Tondelier. AFP - ALEX MARTIN
-
-绿党主席、总统选举候选人玛丽娜·通德利耶周一晚间宣布，双方已经达成一项她称之为“历史性”的协议，将全力支持梅朗雄参加2027年的总统大选。
-
-这份协议仍需绿党成员在12月10日至13日之间投票批准，但这基本上只是走个形式。根据协议，如果梅朗雄当选总统，生态绿党成员将有机会进入政府。
-
-目前，梅朗雄在民调中的支持率约为16%至22%，但所有人都预测他将进入第二轮投票，而通德利耶只有1%至3%的支持率。协议获得批准后，她将宣布退出总统竞选。
-
-在议会选举方面，绿党将在下一届国民议会选举中获得95个选区的提名名额，比2024年左翼新人民阵线联盟中获得的约80个有所增加。
-
-不过，双方在外交政策上仍存在分歧，尤其是乌克兰战争、欧洲一体化和北约问题。
-
-针对外界质疑梅朗雄在俄罗斯问题上的立场，协议明确重申了支持乌克兰边界不可侵犯，并指出俄罗斯的侵略威胁欧洲和平。至于“不屈法国”提出退出北约的主张，双方同意将这一问题交由未来的国民议会讨论。
-
-通德利耶强调，绿党不会在竞选中完全退居幕后，而是将继续开展政治辩论和环保宣传，但行动将与“不屈法国”协调进行。
-
-这一合作在左翼阵营内部引发不同反应。社会民主派政治人物、欧洲议会议员拉斐尔·格鲁克斯曼对双方达成协议表示欢迎，但同时批评绿党作出了政治妥协，认为这反映出部分左翼领导人缺乏原则。
-
-標籤：法国、政治
-
-
----
 ### 不敌病魔 冰桶挑战共同发起人奎恩病逝 – 法国国际广播电台 - RFI
 
 *2020-11-23 07:50｜RFI - 法国国际广播电台*
@@ -3831,3 +3799,27 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 朱利安尼和鲍尔等川普律师在19日记者会大谈选举阴谋论，广受嘲讽。
 
 鲍尔宣称投票系统出现舞弊问题，还说「共产主义国家资金」可能与投票系统遇骇有关，这些资金来自古巴、委内瑞拉，可能还包括中国。
+
+
+---
+### 哥伦比亚一天两起攻击事件 至少13死2伤 – 法国国际广播电台 - RFI
+
+*2020-11-23 07:05｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+哥伦比亚一天两起攻击事件 至少13死2伤
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+（法新社波哥大22日电） 有关当局今天表示，哥伦比亚不同地区发生两起屠杀事件，至少13人丧生。
+
+两场屠杀分别发生在西北部的安迪奥奎亚（Antioquia）和西南部的考卡（Cauca）。
+
+自今年1月以来，哥伦比亚看到数十起屠杀事件，也就是至少3人丧生的攻击事件。这使得2020年成为政府2016年与前游击组织哥伦比亚革命军（FARC）签订和平协议以来，最惨重的一年。
+
+在安迪奥奎亚，有5名咖啡农和另外3人在农场被杀害，疑似与走私毒品有关。
+
+在考卡，同一人先后在撞球厅、酒吧和舞厅杀害5人、伤及2人。

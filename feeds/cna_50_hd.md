@@ -358,6 +358,42 @@
 
 
 ---
+### 美光財測未滿足市場期待　早盤重挫逾10%
+
+*2026-12-19｜陳正健*
+
+美光財測未滿足市場期待 早盤重挫逾10%
+
+（中央社紐約18日綜合外電報導）美股今天早盤走高，主要指數在經歷幾個交易日的劇烈波動後，可望週線收紅，但美國記憶體晶片大廠美光科技財測未滿足市場期待，股價重挫逾10%。
+
+美國財經媒體CNBC報導，道瓊工業指數上漲215點，漲幅0.4%；標準普爾500指數上揚0.2%，那斯達克指數也上揚0.2%。三大指數連續第3個交易日走高。
+
+美光科技（Micron Technology）股價今天早盤重挫逾10%。該公司預測本季營收雖高於華爾街預期，但超出幅度有限。
+
+其他半導體股也同步走跌，英特爾（Intel）下跌逾4%，輝達（Nvidia）則下跌2%。（編譯：）1151219
+
+美股延續反彈走勢 道瓊漲逾千點、那指收高4.1%
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美光科技、那斯達克指數、英特爾、輝達、道瓊工業指數、美股、早盤
+
+
+---
 ### 北海道規模7.2地震　日本呼籲未來1週警戒
 
 *2026-12-18 23:44｜戴雅真*
@@ -579,44 +615,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：澤倫斯基、電影、川普
-
-
----
-### 田馥甄化身領隊開唱　笑喊星期五的團果然不一樣
-
-*2026-12-18 22:24｜更新：2026-12-18 22:36｜王心妤*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1349x900_wmkn_0_C20261218000207.jpg?w=1200&ssl=1&quality=75" alt="歌手田馥甄（圖）18日在台北小巨蛋舉行「要去什麼地方」第4場演唱會，她自稱是領隊，要用歌聲帶著歌迷去旅遊。（何樂音樂提供）中央社記者王心妤傳真 115年12月18日"></div><p align="center"><em>歌手田馥甄（圖）18日在台北小巨蛋舉行「要去什麼地方」第4場演唱會，她自稱是領隊，要用歌聲帶著歌迷去旅遊。（何樂音樂提供）中央社記者王心妤傳真 115年12月18日</em></p>
-
-（中央社記者 王心妤 台北18日電）歌手田馥甄今晚在台北小巨蛋「要去什麼地方」第4場演唱會，自稱是領隊，用歌聲帶歌迷旅遊，希望歌迷沒拿螢光棒，騰出雙手鼓掌。她笑說，掌聲熱烈，星期五的團果然不一樣。
-
-此次演唱會以旅行團為概念，田馥甄舉著小旗子笑喊：「各位團員集合囉！跟著我的小旗子走。」
-
-她分享，從上張專輯「無人知曉」到新專輯「要去什麼地方」隔了6年，生活發生許多變化，開始爬山、旅行、打球、上瑜伽課，「有不一樣的人事物，把這段時間的心境當成旅途，這段時間就像旅途，想透過一首又一首作品，變成一幀一幀，跟你們分享」。
-
-田馥甄笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」前幾天的歌迷把演唱會當成進香團跟隨，非常有氣質，希望歌迷整晚都能給出熱情的掌聲。
-
-田馥甄換上水洗寬衫，以新造型演唱「魔鬼中的天使」、「你就不要想起我」、「無人知曉」，讓歌迷聽得如癡如醉。演唱會以新歌「果」壓軸，螢幕引用波斯詩人魯米（Rumi）的詩作，「在是非對錯的想法之外，還有一片原野。我會在那裡與你相遇。」活動在靜謐氣氛中劃下句點。（編輯：管中維）1151218
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1349x900_wmkn_0_C20261218000208.jpg?w=1200&ssl=1&quality=75" alt="歌后田馥甄（圖）18日晚間在台北小巨蛋舉辦第4場「要去什麼地方」演唱會，她笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」（何樂音樂提供）中央社記者王心妤傳真 115年12月18日"></div><p align="center"><em>歌后田馥甄（圖）18日晚間在台北小巨蛋舉辦第4場「要去什麼地方」演唱會，她笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」（何樂音樂提供）中央社記者王心妤傳真 115年12月18日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：田馥甄、台北小巨蛋
 
 
 ---
@@ -1262,7 +1260,7 @@
 
 *2026-12-18 19:53｜更新：2026-12-18 20:06｜李雅雯*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000176.jpg?w=1200&ssl=1&quality=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000176.jpg&q=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
 （中央社記者 李雅雯 昆山18日電）滬士電子、昆山瑪冀電子等在中國的台資企業規劃赴港上市。主要原因在於，海外客戶投資A股的難度較高，赴港上市有助於吸引海外資金，配合海外客戶投資需求走。
 
@@ -1286,9 +1284,9 @@
 
 公開資料顯示，目前在中國上市的台資企業計有67家。（編輯：廖文綺）1151218
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000177.jpg?w=1200&ssl=1&quality=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000177.jpg&q=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000178.jpg?w=1200&ssl=1&quality=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000178.jpg&q=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
 ---
 
@@ -1558,7 +1556,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 13:35｜更新：2026-12-18 22:36｜呂佳蓉*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000209.jpg?w=1200&ssl=1&quality=75" alt="中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日"></div><p align="center"><em>中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000209.jpg&q=75" alt="中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日"></div><p align="center"><em>中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日</em></p>
 
 （中央社記者 呂佳蓉 台北18日電）川習四會於美國邁阿密當地時間15日晚間舉行。學者分析指出，這場川習會是一場「風險管控大於實質突破」的高層外交，並且認為2027年美中關係的競爭強度應該還會升高。
 

@@ -646,6 +646,40 @@
 
 
 ---
+### 加拿大最高法院裁定 警方随机截查车辆违宪
+
+*2026-12-19 00:05｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/84532f5e31454b3d34ed4924d8a360733a647484cd299e62dc46814018f0c718?w=800&ssl=1&quality=75" alt="加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）"></div><p align="center"><em>加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）</em></p>
+
+加拿大最高法院星期五裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。这项裁决料将限制 加拿大 各地警察的执法权力。
+
+路透社报道，这起诉讼由蒙特利尔黑人居民卢安巴（Joseph-Christopher Luamba）提出。他从2019年起，在18个月内近12次遭魁北克省警方截查，却从未被提控或罚款。
+
+卢安巴认为自己因种族身份受到针对性执法，遂提出违宪诉讼。魁北克省高等法院2022年裁定，警方的做法违反《加拿大权利与自由宪章》。省上诉法院随后维持原判，省政府于是向最高法院提出上诉。
+
+加拿大最高法院九人法官团星期五（12月18日）裁定，魁北克省部分公路交通法规侵犯公民享有平等待遇及不受任意拘留的宪法权利。
+
+法院指出，有关法规赋予警方缺乏明确规范的自由裁量权，使警员在决定截查对象时，可能受到有意识或无意识的种族偏见影响。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b44f1c74951d64f0c6cc8810c99c6076670b2e4888093fb9f2e31ab492e33da6?w=800&ssl=1&quality=75" alt="加拿大印度达成贸易协议 逾95%双边贸易将减免关税"></div><p align="center"><em>加拿大印度达成贸易协议 逾95%双边贸易将减免关税</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/53223c023b031a9014ad3bf018c675dfd11a4b335f65ec244603df5f8d287ca8?w=800&ssl=1&quality=75" alt="巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普"></div><p align="center"><em>巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普</em></p>
+
+法院也指出，有关法规对道路安全的益处有限且未经证实，却严重伤害黑人群体，并削弱加拿大社会的凝聚力。
+
+这项裁决推翻了最高法院1990年的一项判决。当时法院认为，出于道路安全考虑，警方有权在没有具体理由的情况下截查车辆。
+
+不列颠哥伦比亚省、安大略省、萨斯喀彻温省及新斯科舍省等地均有类似法规，如今可能须修法。
+
+一项历时10年、涵盖渥太华逾100万次车辆截查记录的研究显示，非白人司机遭警方截查的概率远高于白人司机。
+
+安大略理工大学犯罪学副教授塞缪尔斯－沃特利认为，最高法院的裁决将对全国警察的执法权力构成挑战，黑人及原住民今后遭遇随机截查时，可据此主张警方侵犯了他们的宪法权利。
+
+標籤：加拿大、警方、最高法院
+
+
+---
 ### “这可能发生在任何人身上” 纽约民众排长龙送别梁杰财
 
 *2026-12-18 23:58｜海珂娴*
@@ -742,7 +776,7 @@
 
 *2026-12-18 22:41｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/36c8f6275ab2d730a7f444b6b79270867f9cbc26882f04dfc58c1160b8e09d98?w=800&ssl=1&quality=75" alt="12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）"></div><p align="center"><em>12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36c8f6275ab2d730a7f444b6b79270867f9cbc26882f04dfc58c1160b8e09d98%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）"></div><p align="center"><em>12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）</em></p>
 
 以色列新任总理 艾森科特 说，经过三年激烈战争，以色列仍未实现瓦解哈马斯的目标，以军将在加沙地带驻扎很长一段时间，在可预见的未来不会撤军。
 
@@ -754,9 +788,9 @@
 
 艾森科特政府主张加强与美国合作，落实美国总统特朗普去年9月提出的加沙和平计划。根据这项计划，以色列将随着哈马斯解除武装而逐步撤军。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e732925b80e4b37d8c6ad3454fa3df6717b0363031e32af45e0bdf5b7e863676?w=800&ssl=1&quality=75" alt="艾森科特上任首日誓言加强以色列军队建设"></div><p align="center"><em>艾森科特上任首日誓言加强以色列军队建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe732925b80e4b37d8c6ad3454fa3df6717b0363031e32af45e0bdf5b7e863676&q=75" alt="艾森科特上任首日誓言加强以色列军队建设"></div><p align="center"><em>艾森科特上任首日誓言加强以色列军队建设</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/62b6ca8a20eee2a0040f6cd8115ac4b290e429c6ac311e4f25ba17b72852f86a?w=800&ssl=1&quality=75" alt="以色列新总理艾森科特下周赴美会晤特朗普"></div><p align="center"><em>以色列新总理艾森科特下周赴美会晤特朗普</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62b6ca8a20eee2a0040f6cd8115ac4b290e429c6ac311e4f25ba17b72852f86a&q=75" alt="以色列新总理艾森科特下周赴美会晤特朗普"></div><p align="center"><em>以色列新总理艾森科特下周赴美会晤特朗普</em></p>
 
 艾森科特强调，他对哈马斯“不抱任何幻想”，并重申在18个月内彻底瓦解哈马斯实力的目标。
 
@@ -770,7 +804,7 @@
 
 *2026-12-18 22:18｜符祝慧*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6785446bb330c667cb6ad0827fbaf70522e567ec896f707a37deabb62e17d59d?w=800&ssl=1&quality=75" alt="日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）"></div><p align="center"><em>日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6785446bb330c667cb6ad0827fbaf70522e567ec896f707a37deabb62e17d59d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）"></div><p align="center"><em>日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）</em></p>
 
 日本 政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件，未来五年军事总支出将提高至66.3万亿日元（约5300亿新元），较2022年的计划增加54%。这是为了推动尖端军事技术研发和更新军备，全面提升防卫能力。文件也提出研究引进核动力潜艇，争取在2027财政年内得出结论。
 
@@ -788,7 +822,7 @@
 
 *2026-12-18 22:03｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5e72ca87c7dbcdd429c961f9e703cb6b780df90c4070a78e664b1aa85ca6a834?w=800&ssl=1&quality=75" alt="欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）"></div><p align="center"><em>欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5e72ca87c7dbcdd429c961f9e703cb6b780df90c4070a78e664b1aa85ca6a834%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）"></div><p align="center"><em>欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）</em></p>
 
 欧盟扩大事务专员科斯强调， 乌克兰 必须在法治改革方面取得进展，才能推进其加入 欧盟 的谈判。
 
@@ -822,7 +856,7 @@
 
 *2026-12-18 21:51｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf?w=800&ssl=1&quality=75" alt="英伟达计划使用的租赁模式，可能给整个晶片行业带来重大冲击，使英伟达成为全球人工智能算力的把控者。它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。 （路透社）"></div><p align="center"><em>英伟达计划使用的租赁模式，可能给整个晶片行业带来重大冲击，使英伟达成为全球人工智能算力的把控者。它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英伟达计划使用的租赁模式，可能给整个晶片行业带来重大冲击，使英伟达成为全球人工智能算力的把控者。它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。 （路透社）"></div><p align="center"><em>英伟达计划使用的租赁模式，可能给整个晶片行业带来重大冲击，使英伟达成为全球人工智能算力的把控者。它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。 （路透社）</em></p>
 
 （旧金山彭博电） 英伟达 向海外云计算服务商提出新的合作模式，它将保留美国境外数据中心服务器的所有权，并与云服务商分享收入。
 
@@ -834,9 +868,9 @@
 
 据知情者，英伟达这一新商业模式主要针对Vera Rubin晶片的境外发货，不过英伟达也在探索将新模式应用于美国境内的部分项目。此外，英伟达保留权利，在某些情况下，当数据中心服务器处于闲置状态时，它可以从云服务商手中回租这些服务器。知情者说，新的商业模式仍在商议当中，后续还可能有调整。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f5fc4c9a951fa07aedda2bb57610d0ef706f06c1fed7fd6b23c125f05f007f0?w=800&ssl=1&quality=75" alt="卢特尼克出席国会听证会 两党议员追问英伟达晶片流入中国"></div><p align="center"><em>卢特尼克出席国会听证会 两党议员追问英伟达晶片流入中国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f5fc4c9a951fa07aedda2bb57610d0ef706f06c1fed7fd6b23c125f05f007f0&q=75" alt="卢特尼克出席国会听证会 两党议员追问英伟达晶片流入中国"></div><p align="center"><em>卢特尼克出席国会听证会 两党议员追问英伟达晶片流入中国</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8030b185316e9bcc2a09ba9c65b1a48dc16b2bd93f5b18abf56ed369c35e82f1&q=75" alt="涉走私英伟达高阶晶片到陆港 鸿海子公司11员工被收押"></div><p align="center"><em>涉走私英伟达高阶晶片到陆港 鸿海子公司11员工被收押</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8030b185316e9bcc2a09ba9c65b1a48dc16b2bd93f5b18abf56ed369c35e82f1&q=75" alt="鸿海子公司涉走私英伟达高阶晶片到陆港 至少11人被收押"></div><p align="center"><em>鸿海子公司涉走私英伟达高阶晶片到陆港 至少11人被收押</em></p>
 
 这些新举措将彻底改变英伟达在AI供应链中的角色，它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。
 
@@ -854,7 +888,7 @@
 
 *2026-12-18 21:32｜姜贵瑛*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/65e4b694195399f001a06dbb0f20b31b4da4d6ee6eb5466482d3dc374ec00990?w=800&ssl=1&quality=75" alt="随着AI技术加快网络攻击速度、扩大攻击范围，韩国政府将改变过去以定期检查和事后处罚为主的监管模式，转向常态化预防和主动防御。 （路透社）"></div><p align="center"><em>随着AI技术加快网络攻击速度、扩大攻击范围，韩国政府将改变过去以定期检查和事后处罚为主的监管模式，转向常态化预防和主动防御。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65e4b694195399f001a06dbb0f20b31b4da4d6ee6eb5466482d3dc374ec00990%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="随着AI技术加快网络攻击速度、扩大攻击范围，韩国政府将改变过去以定期检查和事后处罚为主的监管模式，转向常态化预防和主动防御。 （路透社）"></div><p align="center"><em>随着AI技术加快网络攻击速度、扩大攻击范围，韩国政府将改变过去以定期检查和事后处罚为主的监管模式，转向常态化预防和主动防御。 （路透社）</em></p>
 
 韩国 今年接获的个人信息泄露举报激增至去年全年的三倍多。为遏制日益猖獗的网络犯罪，韩国政府将从明年1月起引入自主研发的网络安全专用 人工智能 （AI） 模型，建立以AI防御AI 网络攻击 的常态化防御体系，同时拟将黑客犯罪的最高刑期提高一倍。 韩国科学技术信息通信部和个人信息保护委员会星期五（12月18日）公布《网络安全与个人信息保护综合对策》。数据显示，今年1月至11月，韩国共接获1508起个人信息泄露举报，是去年全年447起的3.4倍。 随着AI技术加快网络攻击速度、扩大攻击范围，韩国政府将改变过去以定期检查和事后处罚为主的监管模式，转向常态化预防和主动防御。 政府将在明年第一季度前，集中排查公共机构和民营企业的废弃信息资产及尚未修补的安全漏洞，并从明年1月起，在主要机构和企业引入由Naver Cloud、LG AI研究院等共同开发的网络安全专用AI模型。模型预计明年1月推出阶段性版本，7月推出最终版本。
 
@@ -862,9 +896,9 @@
 
 韩国政府也发布《智能眼镜个人信息保护指南》，规定智能眼镜即使没有拍摄或录音，只要利用AI分析周围环境，也须提示摄像头正在运行。政府还建议制造商设置可供周围人士辨识、不易被遮挡或关闭的提示功能。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7eac10ed15e0229462c5d06ff5da8a299871614b46912463a1925c3a13fbe892?w=800&ssl=1&quality=75" alt="韩国个人资料泄露持续蔓延 料超过100万人受影响"></div><p align="center"><em>韩国个人资料泄露持续蔓延 料超过100万人受影响</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7eac10ed15e0229462c5d06ff5da8a299871614b46912463a1925c3a13fbe892&q=75" alt="韩国个人资料泄露持续蔓延 料超过100万人受影响"></div><p align="center"><em>韩国个人资料泄露持续蔓延 料超过100万人受影响</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/619648117d8249bbc98f0639a017d691b7cd957d2706ff2fa01e5e91c2d351b8?w=800&ssl=1&quality=75" alt="韩国银行接连遭黑客攻击 李在明：疑有AI参与"></div><p align="center"><em>韩国银行接连遭黑客攻击 李在明：疑有AI参与</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F619648117d8249bbc98f0639a017d691b7cd957d2706ff2fa01e5e91c2d351b8&q=75" alt="韩国银行接连遭黑客攻击 李在明：疑有AI参与"></div><p align="center"><em>韩国银行接连遭黑客攻击 李在明：疑有AI参与</em></p>
 
 標籤：韩国、黑客、网络攻击、人工智能、AI
 
@@ -874,7 +908,7 @@
 
 *2026-12-18 21:20｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b3ddd4e3d318e3adc68f85443dc929f3bb8267b29e85a8a4ee3a1d1dea36ce8?w=800&ssl=1&quality=75" alt="日本北海道东部近海星期五（12月18日）发生7.2级地震，震源深度为40公里。 （日本气象厅网页截图）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b3ddd4e3d318e3adc68f85443dc929f3bb8267b29e85a8a4ee3a1d1dea36ce8%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本北海道东部近海星期五（12月18日）发生7.2级地震，震源深度为40公里。 （日本气象厅网页截图）"></div>
 
 日本北海道东部近海星期五（12月18日）发生7.2级地震，震源深度为40公里。 （日本气象厅网页截图）
 
@@ -890,45 +924,15 @@
 
 日本气象厅称地震乌龙警报源于防误报功能失灵
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e3299230584df5e0a591f558f9a9063af70b48555c64662e754c37b814633123?w=800&ssl=1&quality=75" alt="日本气象厅称地震乌龙警报源于防误报功能失灵"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3299230584df5e0a591f558f9a9063af70b48555c64662e754c37b814633123&q=75" alt="日本气象厅称地震乌龙警报源于防误报功能失灵"></div>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/608a43ebdeba69f1c474f77778883c8cd102906e84c465484ab59ce6ea4daff8?w=800&ssl=1&quality=75" alt="日本静冈县地震已致20余人受伤"></div><p align="center"><em>日本静冈县地震已致20余人受伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F608a43ebdeba69f1c474f77778883c8cd102906e84c465484ab59ce6ea4daff8&q=75" alt="日本静冈县地震已致20余人受伤"></div><p align="center"><em>日本静冈县地震已致20余人受伤</em></p>
 
 日本位于环太平洋火山地震带西缘，地处四大构造板块交汇处，是全球地震活动最频繁的国家之一，每年发生数百次地震，约占全球地震总数的18%。
 
 韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍
 
 標籤：日本、地震、北海道
-
-
----
-### 西班牙多个政府机构及企业遭网络袭击
-
-*2026-12-18 21:15｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/83a3e6167761270ca865c693df9f52efd49061f4f68f19d2cb91349d10a5db41?w=800&ssl=1&quality=75" alt="西班牙多个政府机构及企业近期接连遭遇网络攻击，包括税务局、机场运营商及电子支付平台。 （路透社）"></div><p align="center"><em>西班牙多个政府机构及企业近期接连遭遇网络攻击，包括税务局、机场运营商及电子支付平台。 （路透社）</em></p>
-
-西班牙 多个政府机构及企业近期接连遭遇 网络攻击 ，包括税务局、机场运营商及电子支付平台，其中约50万人的银行卡资料可能外泄。
-
-法新社报道，目前尚不清楚这些网络攻击是否有关联。
-
-另据西班牙《世界报》星期五（12月18日）报道，西班牙内政部负责安全事务信息与通信系统的部门也遭到网络攻击，黑客利用“恶意人工智能（AI）代理”发动攻击，国家数码行政管理局也一度受到波及。
-
-西班牙税务局说，12月4日至9日期间，系统遭到大量未经授权的查询，黑客可能获取部分用户的身份资料，但未涉及财务数据。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/95e08a2a324882ff0da8cf626bceb813402deca5ebfebaa2da8a31ef532149a8?w=800&ssl=1&quality=75" alt="欧洲商用冷藏设备接连遭网络攻击 英国修复系统漏洞"></div><p align="center"><em>欧洲商用冷藏设备接连遭网络攻击 英国修复系统漏洞</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f6acc45758e3365694651ae7983956da4f0899cd85e426dc3103370803a610c?w=800&ssl=1&quality=75" alt="三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄"></div><p align="center"><em>三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄</em></p>
-
-西班牙国家器官移植组织也证实，本月11日至13日期间遭遇网络攻击，但器官捐献及移植工作未受影响。
-
-西班牙机场运营商Aena则于星期一（14日）发现，有外部人员未经授权侵入系统，导致数据外泄，但机场运作未受影响。
-
-此外，电子支付平台Redsys透露，平台于11月30日“网络星期一”购物促销活动当天遭到网络攻击，约50万人的银行卡资料可能受到影响。
-
-Redsys一名高管在社交媒体发文说，公司已于事发当天成功化解攻击，至今未发现与这起事件有关的欺诈案件。
-
-標籤：西班牙、网络攻击、税务局、电子支付
 
 
 ---

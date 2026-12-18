@@ -8,11 +8,11 @@ The victims were on a boat carrying about 50 people when it left Libya on Wednes
 
 
 ---
-### Berlin Christmas market terror attack ten years on: Lessons learned
+### Berlin Christmas market attack reshaped how Germany tackles terror
 
 *2026-12-18 14:59*
 
-What was the impact of the Islamist attack on Berlin's Breitscheidplatz Christmas market on Dec. 19, 2016, and how has the security situation evolved since then?
+What was the impact of the Islamist attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016, and how has the security situation evolved since then?
 
 標籤：Germany
 

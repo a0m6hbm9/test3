@@ -306,6 +306,90 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 
 ---
+### 欧洲的货币政策如何使大批民众陷入贫困
+
+*2026-12-19 00:26*
+
+按照新自由主义教科书制定的货币政策，欧洲中央银行希望通过进一步加息来抑制通货膨胀。然而，这种做法无助于解决战争和原材料短缺问题，反而会削弱内部市场，使更多民众陷入贫困。
+
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b254b7ae4e9923e760d62f7.png?w=1200&ssl=1&quality=75" alt="欧洲的货币政策如何使大批民众陷入贫困"></div><p align="center"><em>欧洲的货币政策如何使大批民众陷入贫困</em></p>
+
+全球经济体系内部的矛盾正在日益激化。西方“盟友”正以越来越具有战争色彩的方式，争夺对原材料和市场的影响力。这推动物价不断上涨，并加剧了贫困化进程。今年，德国遭遇断电和停气的家庭数量创下历史纪录。
+
+欧洲中央银行一如既往地冷冰冰地按照教科书应对通货膨胀：再次加息。然而，这丝毫无法改变普通民众生活水平不断下降的恶性循环。
+
+欧元区的通货膨胀率仍然居高不下，最近已接近4%。为了抑制物价上涨，欧洲央行计划将所谓的存款机制利率从2.5%提高至2.75%。据财经网站Finanzmarktwelt报道，这是今年第三次加息。
+
+至于这一举措能否显著降低作为物价上涨主要原因的高昂能源成本，恐怕连经济学家自己都不太相信。然而，他们显然只有那本新自由主义教科书，并据此预测：这可能仅仅是进一步收紧利率政策的开始。
+
+预计未来还将出台更多类似的货币政策措施，因为“伊朗战争、持续高企的资金成本以及通货膨胀固化的风险，迫使货币政策制定者采取更加紧缩的路线。”
+
+这正是西方数十年来一直奉行的新自由主义市场神话中的老生常谈：如果反复使用同样的货币政策措施没有效果，那么就必须进一步加大这些措施的力度。
+
+存款机制利率是欧洲央行三项关键政策利率之一。它规定了欧元区商业银行将多余资金隔夜存放在欧洲央行时所能获得的利息。
+
+当这一利率上升时，商业银行将资金以较高风险贷给私人客户的动力就会减弱。其结果是，银行提高企业和私人家庭的贷款成本。
+
+按照教科书上的理论，这样做能够从实体经济循环中抽走资金，从而提高货币价值，抑制物价上涨，并减缓通货膨胀。
+
+德国电视一台《每日新闻》指出，这使欧洲央行陷入了“两难困境”。这一判断确实有道理。欧洲央行可能面临“摧毁经济复苏这一脆弱幼苗”的风险。
+
+然而，该媒体并没有对此作出令人容易理解的解释。
+
+那么，不妨在这里补充说明：欧洲央行无法通过加息解决当前物价上涨最严重的根源，即经济战争——尤其是针对俄罗斯和伊朗的经济战争——所造成的原材料短缺。
+
+欧洲央行也无法凭空消除能源集团追求利润的动机。
+
+事实上，加息主要产生的效果只有一个：抑制投资、削弱国内经济，从而导致越来越多的企业破产、就业岗位流失，以及民众购买力进一步下降。
+
+换句话说，欧洲金融精英的行为仿佛仍然停留在过去。
+
+对于一个资本主要通过工业产品出口而非国内经济活动获取投资回报的经济体而言——这种发展模式多年来在很大程度上导致了本国基础设施的衰败——此类货币政策的作用虽然被高估，但在某些特定条件下，确实具有一定的实际意义。
+
+然而，那个时代已经结束，而且不会再回来。
+
+欧盟精英或许仍然坚信，他们能够以某种方式阻止昔日新兴经济体，尤其是中国的迅速崛起。当然，这是不可能成功的。
+
+不过，也许现代西方经济学家只是几十年来一直没有更新自己的教科书——谁也说不准。
+
+但有一点是确定的：在美国主导下，西方不惜一切代价坚持其帝国主义强权政治。它准备不计代价地维护自己对整个地球及其资源和居民的经济霸权。
+
+西方挑起第三次世界大战的危险正在与日俱增。
+
+对于依靠工资收入维持生计的普通民众而言，这是一场灾难。
+
+众所周知，德国目前正试图建立欧盟最强大的作战军队，并将数千亿欧元投入军备建设。然而，在过去20年里，德国的贫困率已经大幅上升——按照官方数据，从14.7%升至超过16.1%。
+
+失业者、外国人以及单亲家庭等特定群体受到贫困问题的影响，严重程度更是普通人口的数倍。
+
+在通货膨胀迅速加剧的同时，社会权利和劳动权益遭到大幅削减，使这一趋势进一步加速。
+
+因此，断电和停气事件的数量攀升至历史最高水平，也就不足为奇了。
+
+根据德国联邦政府对左翼党议会党团一项书面质询作出的答复，去年，能源集团切断了近25.5万户家庭的电力供应，原因是这些家庭无力支付电费。
+
+与两年前相比，此类事件的数量增加了25%。
+
+尤其令人担忧的是，约有1.8万户家庭因此不得不在没有电力供应的情况下生活超过90天。
+
+能源企业切断客户天然气供应的情况也越来越频繁。去年，此类事件发生了超过3.4万次，与2021年相比增加了约14%。
+
+获得供暖和电力供应属于人类最基本的生活需求。尽管如此，只要客户拖欠两期每月预缴费用，而且欠款金额至少达到100欧元，能源集团就有权下令停止供应。
+
+过去几年，电价和天然气价格的涨幅远远超过整体通货膨胀率。
+
+这也推高了其他商品的成本，尤其是食品价格。与此同时，德国政府却任由铁路、学校以及医疗卫生体系因资金投入不足而逐渐衰败，并在总理弗里德里希·默茨的领导下，继续将社会福利国家仅存的部分砸得粉碎。
+
+当然，欧洲央行的加息措施根本无法解决依靠工资收入生活的民众所面临的日益严重的问题。
+
+而最糟糕的消息是：这本来也不是欧洲央行的目标。
+
+不过，人们完全有理由提出这样一个问题：在当前条件下，欧洲央行究竟打算如何通过这种政策，至少满足资产阶级国家的利益，即为本国资本维持一个能够获取利润的经济环境？
+
+恐怕在其新自由主义的狂热之中，欧洲央行甚至连这一点都无法做到。
+
+
+---
 ### 这把空椅子，是在向所有G20成员发出警告吗？
 
 *2026-12-18 23:46*
@@ -572,7 +656,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 欧盟向乌克兰追加30亿欧元援助，用于支持该国国家机构运转。当地时间12月17日，欧盟委员会主席冯德莱恩在其社媒账号发布了这一消息。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b250ebb41ddc470740d8c82.jpg?w=1200&ssl=1&quality=75" alt="冯德莱恩：欧盟向乌克兰追加30亿欧元新援助"></div><p align="center"><em>冯德莱恩：欧盟向乌克兰追加30亿欧元新援助</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b250ebb41ddc470740d8c82.jpg&q=75" alt="冯德莱恩：欧盟向乌克兰追加30亿欧元新援助"></div><p align="center"><em>冯德莱恩：欧盟向乌克兰追加30亿欧元新援助</em></p>
 
 冯德莱恩在社交平台写道：“亲爱的弗拉基米尔・泽连斯基，我们与你同在。”她表示：“今天我们再划拨30亿欧元，用以保障战时乌克兰国家机器正常运转，同时助力建设能够在和平时期为本国人民服务的各类机构。”
 
@@ -690,7 +774,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 欧洲情报部门建立了一个秘密间谍网络，并试图对俄罗斯开展行动。荷兰《人民报》的调查报道了此事。代号为“乐高乐园”的网络于2024年在英国领导下出现，为基辅政权利益服务。《人民报》消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而“乐高乐园”的活动甚至对参与国政府也竭力隐瞒。与此同时，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似破坏活动归咎于莫斯科。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22acafdc11cd5e2e0ab6c7.png&q=75" alt="“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22acafdc11cd5e2e0ab6c7.png?w=1200&ssl=1&quality=75" alt="“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
 
 北欧国家情报部门，包括荷兰，向乌克兰提供的支持远比此前已知的广泛。这是荷兰《人民报》查明的。
 
@@ -726,7 +810,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 知情消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而官员们“不想谈论此事”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad0818caafdb70089d6c.jpg&q=75" alt="英国议会 Gettyimages.ru"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad0818caafdb70089d6c.jpg?w=1200&ssl=1&quality=75" alt="英国议会 Gettyimages.ru"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
 
 “发生的事情比公众想象的多得多，但任何人都不应公开谈论。”一名前欧洲政客对《人民报》说。
 
@@ -746,7 +830,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 在《人民报》公布信息背景下，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似行动归咎于莫斯科。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad81e464b1fa830113cf.jpg&q=75" alt="俄罗斯驻荷兰大使馆 Gettyimages.ru"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad81e464b1fa830113cf.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯驻荷兰大使馆 Gettyimages.ru"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
 
 “在王国的政治和媒体空间中，反俄歇斯底里的飞轮继续转动。当地官员和情报部门以令人羡慕的执拗，赤裸裸地编造，把进行神话般的‘混合战争’、组织网络攻击和破坏活动归咎于俄罗斯，当然包括在荷兰本土。”外交机构官方声明称。
 
@@ -774,7 +858,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 俄罗斯提议与美国共同设立一支用于乌克兰重建的投资基金。这一提议背后有着战略考量。然而，鉴于俄罗斯资产遭到冻结以及西方实施的制裁，这项提议可能成为一个让莫斯科付出高昂代价的陷阱。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b23eeabaa1183784c0a4e66.png?w=1200&ssl=1&quality=75" alt="莫斯科向华盛顿提出共同重建乌克兰"></div><p align="center"><em>莫斯科向华盛顿提出共同重建乌克兰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b23eeabaa1183784c0a4e66.png&q=75" alt="莫斯科向华盛顿提出共同重建乌克兰"></div><p align="center"><em>莫斯科向华盛顿提出共同重建乌克兰</em></p>
 
 在佛罗里达州举行的二十国集团（G20）峰会期间，俄罗斯直接投资基金负责人、俄罗斯总统特别代表基里尔·德米特里耶夫向华盛顿提出了一项值得关注的建议。俄罗斯和美国可以共同设立一支投资基金，在军事行动结束后，重建乌克兰战争波及的地区，包括该国东部和西部地区。
 
@@ -832,7 +916,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 欧洲正在转入攻势：埃马纽埃尔·马克龙与安迪·伯纳姆在一次电话交谈中谈到要将乌克兰冲突至少拖延至2029年。与此同时，德国正在赋予联邦情报局新的权限。这就引出了两个问题：为什么要做这一切？又为什么偏偏选择现在？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1968c4d31e5623e70f8a14.png&q=75" alt="俄罗斯说对了：惊人丑闻震撼欧洲"></div><p align="center"><em>俄罗斯说对了：惊人丑闻震撼欧洲</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1968c4d31e5623e70f8a14.png?w=1200&ssl=1&quality=75" alt="俄罗斯说对了：惊人丑闻震撼欧洲"></div><p align="center"><em>俄罗斯说对了：惊人丑闻震撼欧洲</em></p>
 
 在埃马纽埃尔·马克龙与安迪·伯纳姆的谈话记录因一起引发轩然大波的泄密事件而公之于众后，俄罗斯外交部长谢尔盖·拉夫罗夫表示，“鉴于法国和英国领导层私下达成的协议，俄罗斯认为与欧洲方面保持接触已经毫无意义”，因为“他们之间的对话实际上等于自我揭露”。与此同时，这位俄罗斯外长推测，柏林或许还保留着“一丝理智”。
 
@@ -870,7 +954,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 12月9日，俄罗斯总统普京主持召开会议，听取了俄罗斯武装力量总参谋长格拉西莫夫关于前线局势的报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1965ccd8961fc5fb03a306.png&q=75" alt="普京主持召开前线局势会议"></div><p align="center"><em>普京主持召开前线局势会议</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1965ccd8961fc5fb03a306.png?w=1200&ssl=1&quality=75" alt="普京主持召开前线局势会议"></div><p align="center"><em>普京主持召开前线局势会议</em></p>
 
 · 完全解放顿涅茨克人民共和国仍是首要任务；
 
@@ -896,7 +980,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 英国在可能与俄罗斯发生对抗的问题上表现得较为谨慎，而对法国外交部长来说，反俄主义似乎成了启动其个人政治计划的工具。与往常一样，他在攻击俄罗斯方面得到了“卡娅·斯帕罗”卡拉斯的支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1821670f4c885974096774.png&q=75" alt="英国退了一步 法国则迈出三步"></div><p align="center"><em>英国退了一步 法国则迈出三步</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1821670f4c885974096774.png?w=1200&ssl=1&quality=75" alt="英国退了一步 法国则迈出三步"></div><p align="center"><em>英国退了一步 法国则迈出三步</em></p>
 
 如果国际上举办一场争夺反俄头号鹰派称号的竞赛，那么根据过去一周的表现，法国外交部长让-诺埃尔·巴罗完全有可能夺冠。他在这条战线上表现出了非同寻常的热情。
 
@@ -944,7 +1028,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 在与德国自由民主党关系密切的弗里德里希·瑙曼基金会的协助下，一家伦敦智库发布了一份有关加里宁格勒的战略报告。该报告质疑这块飞地是否应继续归属俄罗斯，并建议动用情报机构开展秘密颠覆活动。在俄罗斯，这被视为战争准备的一部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1812085bb4717bc709d932.png&q=75" alt="德英研究报告暗示要将加里宁格勒分离出俄罗斯"></div><p align="center"><em>德英研究报告暗示要将加里宁格勒分离出俄罗斯</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1812085bb4717bc709d932.png?w=1200&ssl=1&quality=75" alt="德英研究报告暗示要将加里宁格勒分离出俄罗斯"></div><p align="center"><em>德英研究报告暗示要将加里宁格勒分离出俄罗斯</em></p>
 
 英国智库“波罗的海国际安全中心”（BISC）以《脆弱的堡垒：加里宁格勒2050》（Fragile Fortress: Kaliningrad 2050）为题，发布了一份长达125页、针对俄罗斯波罗的海飞地的战略报告。德国“弗里德里希·瑙曼自由基金会”驻维尔纽斯办事处参与资助了这份报告的出版及相关媒体监测工作。
 
@@ -1000,7 +1084,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 *2026-12-07 18:01*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1683c8a05ebd692f079025.jpg&q=75" alt="梅德韦杰夫：俄罗斯不会宽恕欧洲恐俄分子"></div><p align="center"><em>梅德韦杰夫：俄罗斯不会宽恕欧洲恐俄分子</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1683c8a05ebd692f079025.jpg?w=1200&ssl=1&quality=75" alt="梅德韦杰夫：俄罗斯不会宽恕欧洲恐俄分子"></div><p align="center"><em>梅德韦杰夫：俄罗斯不会宽恕欧洲恐俄分子</em></p>
 
 当地时间12月6日，俄罗斯联邦安全会议副主席、统一俄罗斯党主席梅德韦杰夫在莫斯科举行的该党第24次代表大会上表示，俄罗斯不会宽恕欧洲政客的恐俄言论与行动。
 
@@ -1016,7 +1100,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 *2026-12-07 17:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1675fe06a736c7fa0d32f2.png&q=75" alt="普京：削弱摧毁俄罗斯的企图永远不会得逞"></div><p align="center"><em>普京：削弱摧毁俄罗斯的企图永远不会得逞</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1675fe06a736c7fa0d32f2.png?w=1200&ssl=1&quality=75" alt="普京：削弱摧毁俄罗斯的企图永远不会得逞"></div><p align="center"><em>普京：削弱摧毁俄罗斯的企图永远不会得逞</em></p>
 
 12月6日，俄罗斯总统普京在统一俄罗斯党第二十四次代表大会上表示，“12月1日，统一俄罗斯党庆祝成立25周年。这25年来，发生了许多变化。俄罗斯不仅挺了过来，而且变得更加强大。俄罗斯开始增强自身实力。正因如此，才会有成千上万的制裁，以及针对我们而发动的战争。那些真正的侵略者和战争挑唆者正利用他人之手来发动这场战争。这一切的目的，无非是为了削弱俄罗斯，进而摧毁俄罗斯。这种情况过去没有发生过，将来也不会发生”。与会者对总统的普京总统的讲话报以雷鸣般的掌声。
 
@@ -1030,7 +1114,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 欧洲领导人不断发表咄咄逼人的反俄言论。然而，这种言辞上的升级，会不会与欧洲各国即将举行的选举关系更大，而非源于真正的战争威胁？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b12e28d563e9b14a20c2169.png&q=75" alt="“俄罗斯威胁”：如果他们只是想通过恐吓来保住自己的权位？"></div><p align="center"><em>“俄罗斯威胁”：如果他们只是想通过恐吓来保住自己的权位？</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b12e28d563e9b14a20c2169.png?w=1200&ssl=1&quality=75" alt="“俄罗斯威胁”：如果他们只是想通过恐吓来保住自己的权位？"></div><p align="center"><em>“俄罗斯威胁”：如果他们只是想通过恐吓来保住自己的权位？</em></p>
 
 近来，尤其是在深圳峰会之后，人们很难不注意到，那些被挡在历史大门之外的人，其言辞中的敌意又升级了。欧洲领导人以及更广泛意义上的欧洲全球主义集团正不断发表反俄言论，鼓吹战争。
 
@@ -1088,7 +1172,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 在据称泄露的马克龙与伯纳姆通话录音曝光后，俄方要求欧洲国家领导人澄清其真实意图。克里姆林宫对“欧盟+”小组参与旨在解决乌克兰冲突的和平谈判的价值提出了质疑。这个所谓欧洲小组由法国、德国、英国、波兰、意大利、北约以及欧洲理事会组成，该小组此前已经拒绝赴莫斯科与俄罗斯总统普京会面的邀请。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b12c801986dd9478405f753.png&q=75" alt="克里姆林宫质疑“欧盟 +”在乌克兰和谈中的作用"></div><p align="center"><em>克里姆林宫质疑“欧盟 +”在乌克兰和谈中的作用</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b12c801986dd9478405f753.png?w=1200&ssl=1&quality=75" alt="克里姆林宫质疑“欧盟 +”在乌克兰和谈中的作用"></div><p align="center"><em>克里姆林宫质疑“欧盟 +”在乌克兰和谈中的作用</em></p>
 
 本周三，一份据称外泄的法国总统马克龙与英国首相伯纳姆的通话文字记录流出，记录显示两位领导人都希望乌克兰冲突持续到2029年。在这份备受质疑的记录中，伯纳姆提出，即便不使用核武器，俄罗斯也会被充分削弱。
 
@@ -1120,7 +1204,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 2022年欧盟对俄罗斯实施全面制裁后，拥有德国资本参与的企业面临艰难抉择。一些企业撤离俄罗斯市场，另一些则扩大了在俄业务。还有一些企业继续留在俄罗斯，寄希望于未来局势能够改善。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b11860861729423f90523a4.png&q=75" alt="德国企业在俄罗斯市场的命运"></div><p align="center"><em>德国企业在俄罗斯市场的命运</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b11860861729423f90523a4.png?w=1200&ssl=1&quality=75" alt="德国企业在俄罗斯市场的命运"></div><p align="center"><em>德国企业在俄罗斯市场的命运</em></p>
 
 在有关俄罗斯营商环境的公开讨论中，人们经常会谈到那些尽管面临现有限制、却仍然留在俄罗斯的欧洲企业。每当谈及没有退出俄罗斯市场的企业时，专家通常会援引德俄对外商会（AHK）的报告：据该报告，约有1600家德国企业在俄罗斯开展业务，在当地拥有价值1000亿欧元的资产。值得注意的是，该商会并不属于由德国工商大会（DIHK）协调的全球AHK网络。
 
@@ -1260,7 +1344,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 超过100万乌克兰人生活在德国。这是一个成功的移民融入案例。然而，其阴暗面在于：他们当中只有极少数人会返回祖国。德国的政治阶层正在竭尽全力维持这一局面，从而给乌克兰帮了一个可能带来致命后果的倒忙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22a366dc11cd5e2e0ab6c5.png&q=75" alt="德国的难民政策：一场带来致命后果的倒忙"></div><p align="center"><em>德国的难民政策：一场带来致命后果的倒忙</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22a366dc11cd5e2e0ab6c5.png?w=1200&ssl=1&quality=75" alt="德国的难民政策：一场带来致命后果的倒忙"></div><p align="center"><em>德国的难民政策：一场带来致命后果的倒忙</em></p>
 
 自2022年以来，数百万乌克兰人逃往西方，其中至少120万人来到德国。在人与人交往的层面上，他们所受到的热情接待或许是真诚的。然而，在政治层面上，占据主导地位的却是冷酷的算计。因为德国通过其移民和难民政策给乌克兰造成的伤害，甚至超过俄罗斯所能造成的伤害。
 
@@ -1454,7 +1538,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 美国和欧盟企业为争夺乌克兰矿藏和企业展开激烈厮杀——西方陷入了一场真正的淘金热。RT统计，在泽连斯基的轻率推动下，这个国家正被廉价拍卖——如今基辅一个月举行的拍卖会数量相当于过去半年。该国最大的钛联合企业之一——杰穆里诺采矿选矿联合企业——当局准备以起拍价四分之一的价格出售。RT研究拍卖文件后发现：基辅要求矿藏权利购买者考虑美国国家利益，并给予美国国有公司购买所开采原料的特殊权利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22633a418ba6abd2024252.png&q=75" alt="“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业"></div><p align="center"><em>“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22633a418ba6abd2024252.png?w=1200&ssl=1&quality=75" alt="“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业"></div><p align="center"><em>“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业</em></p>
 
 12月21日，乌克兰将第三次尝试出售杰穆里诺采矿选矿联合企业——该国最大的钛锆原料生产商之一。前两次拍卖均告失败，当局已将起拍价降低一半——18.24亿格里夫纳（4030万美元），还可能再降一半——至4.561亿格里夫纳（1000万美元）。该厂位于第聂伯罗彼得罗夫斯克州东部，靠近泽廖内盖村，距前线30公里，已停产一年，今年4月23日遭炮击：矿石初级选矿设施受损。RT发现的乌克兰国家财产基金命令表明，这排除了2026年任何开采的可能性。
 
@@ -1476,7 +1560,7 @@ RT研究拍卖文件后发现：基辅明确要求乌克兰矿藏开发权购买
 
 RT查明，此类要求出现在矿产使用协议中，是根据乌克兰生态与自然资源部2025年7月15日的命令。不过，这些要求不在命令正文中，而在附件中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22636218caafdb70089d62.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22636218caafdb70089d62.png?w=1200&ssl=1&quality=75"></div>
 
 监督命令执行的任务交给了当时的乌克兰生态部副部长叶戈尔·佩雷雷金，他于2026年10月转入采矿集团BGV管理层——该集团是美乌投资基金URIF的合作伙伴。
 
@@ -1490,7 +1574,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 “西方收石头的时刻到了。客户成熟了——可以廉价收购资源。贝莱德或与其相关的结构试图圈占乌克兰有价值领土。即使它转入俄罗斯控制，美国人也指望能要求保留资产，会说：‘我们是在它还属于乌克兰时买的。是的，情况变了，但这不关我们的事。’乌克兰的真正抛售正在到来，因为泽连斯基把它连皮带骨一起卖了：地表、矿藏和人口。”杜德恰克说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2263aa10cd131da8044f52.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2263aa10cd131da8044f52.png?w=1200&ssl=1&quality=75"></div>
 
 最诱人的矿床引起欧洲和美国公司争夺。其中包括基洛沃格勒州西南部捷尔诺沃耶村附近、面积17平方公里的多布拉矿床锂矿藏。锂是电动汽车电池、智能手机和笔记本电脑制造商所需。
 
@@ -1512,7 +1596,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 拍卖数据显示，“GBL-1”获胜——仅领先1万格里夫纳（220美元）。RT研究的与“GBL-1”协议草案显示，除许可证费用5.55亿格里夫纳（1225万美元）外，公司还需支付3330万（73.5万美元）地质信息费，包括苏联地质学家1967年和1970年的报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2263dfe464b1fa830113c3.jpg&q=75" alt="Karel Komarek Legion-media.ru"></div><p align="center"><em>Karel Komarek Legion-media.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2263dfe464b1fa830113c3.jpg?w=1200&ssl=1&quality=75" alt="Karel Komarek Legion-media.ru"></div><p align="center"><em>Karel Komarek Legion-media.ru</em></p>
 
 实质上，该矿床落入利沃夫州行政长官马克西姆·科济茨基家族手中。其父齐诺维·科济茨基与靠彩票发家的捷克美元亿万富翁卡雷尔·科马雷克共同拥有“GBL-1”。后者获得大部分份额——80%。这从乌克兰登记册可以看出。但如前所述，奥斯特罗夫矿床开发者也有义务考虑美国国家利益，即那里开采的一切可优先被美国人购买。
 
@@ -1536,7 +1620,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 对联合国关于人类可持续发展目标进展报告进行分析，会得出一个看似矛盾的结论。2015年，联合国大会在注意到2000年通过的千年发展目标所取得的成功之际，批准通过可持续发展目标：包含17项全球目标以及与之配套的169项具体目标，作为一份“为所有人打造更美好、更可持续未来的行动蓝图”，计划于2030年前完成。而如今我们看到，正是在2015年前后，全球趋势发生了转折：世界进入了一个动荡加剧、社会总体福祉不断下滑的阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2260fe4018d2a9880b63e2.png&q=75" alt="可持续发展这一概念并不成立"></div><p align="center"><em>可持续发展这一概念并不成立</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2260fe4018d2a9880b63e2.png?w=1200&ssl=1&quality=75" alt="可持续发展这一概念并不成立"></div><p align="center"><em>可持续发展这一概念并不成立</em></p>
 
 在《2026年可持续发展目标报告》中，联合国监测部门对各项成果总结如下：在有历史变化数据的139项可持续发展目标具体目标中，仅有15%按计划推进，另有21%取得了适度进展。接近半数指标（49%）进展微弱（32%）或是完全没有进展（17%）。与2015年的基线相比，15%的具体目标甚至出现了倒退。
 
@@ -1548,7 +1632,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 这种奇特的优先事项排序，同样体现在消除贫困、保障经济增长的相关战略之中。这类战略本旨在改善贫困人口处境、缩小贫富差距。实现这些社会目标的一项重要手段，被认为是增强金融机构服务能力，推动所有人，尤其是贫困人口获得银行、保险以及小额信贷（微型金融）等各类金融服务。相应地，联合国机构在全球范围内追踪每10万名成年人拥有的自动取款机（ATM）数量、拥有金融账户的成年人比例，以及诸如资本充足率、不良贷款率和资产回报率等银行业指标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2144205340e6fe000aa316.jpg&q=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2144205340e6fe000aa316.jpg?w=1200&ssl=1&quality=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
 
 金融化对于消除贫困、缩小不平等的作用，充其量就像使用现代避孕方法对加强全球生殖健康的帮助一样。这并非我们的主观推断，而是《2026年可持续发展目标报告》所公布的全球统计数据推导出的结论。金融资本的地缘经济扩张与盈利水平持续走高，现代避孕方式也在全球不断普及。两项指标都改善了各国和国际上关于实现可持续发展目标的报告数据——这些指标恰恰属于那些“按计划推进”的目标范畴。然而，这些具体目标所从属的社会宏观目标，却并未得到实现。
 
@@ -1560,7 +1644,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 报告原文：“全球主要健康相关目标仍难以实现。”自2015年以来，孕产妇死亡率、新生儿死亡率以及5岁以下儿童死亡率有所下降，但进展速度过慢，无法在2030年前实现相关目标。结核病与疟疾的的趋势依然令人担忧。与此同时，有21亿人因医疗支出而面临经济困境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2147769ced17c0850f5019.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2147769ced17c0850f5019.jpg?w=1200&ssl=1&quality=75"></div>
 
 报告原文：仍有2.73亿人无法获得教育机会；自2015年以来，低收入国家的失学儿童数量增长了29%。随着教育阶段提升，贫困家庭子女被层层淘汰——最贫困20%与最富裕20%人口之间的教育公平指数，小学阶段为0.91，初中降至0.68，高中进一步下滑至0.34。
 
@@ -1570,7 +1654,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 不妨来看一个例子，欧洲、北美、澳大利亚和新西兰在全球自杀率方面位居世界榜首，这又作何解释呢？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2146f7da34828a33034523.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2146f7da34828a33034523.jpg?w=1200&ssl=1&quality=75"></div>
 
 我们一贯认为，欧洲国家、北美国家、澳大利亚和新西兰在生活质量、人类发展指数榜单上名列前茅。但现在它们却在自杀率上领跑全球！这一现象有力印证了我们研究方法的合理性，并与我们对世界各国社会福祉的评估结果相吻合。
 

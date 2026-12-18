@@ -96,64 +96,6 @@
 
 
 ---
-### 冷鋒明抵澳 回歸冬至低見8℃或以下
-
-*2026-12-18 12:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4857c7c6b875e593689e819f1a2b68d3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F75d618b278c833e1cdebfe7cf3fea57a.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3eb0d16a706c8125d38e1f4370bac737.jpg&q=75"></div>
-
-(澳門電台消息) 氣象局已發出 “降溫提示”，預料一道冷鋒將於明日 (19日)日間抵達廣東沿岸，本澳天氣將顯著轉冷，同時受高空擾動影響，將有頻密降雨及明顯北風，“濕凍”感覺較強；隨後受強冷空氣影響，回歸紀念日 (20日)至下週初氣溫下降至 8℃或以下，但天色逐步好轉，日間陽光充沛，天氣較為乾燥。
-
-氣象局並預計，冬至過後氣溫將稍為回升，但聖誕假期受另一股冷空氣影響會再度轉冷，本月 (12月) 下旬有機會持續寒冷。 (陳嘉信 李芬艷)
-
-
----
-### 新城A區東啟圖書館啟用
-
-*2026-12-18 17:53｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7268f9ca97d6dc0416430f3234e62909.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6d4cf819ae884f08918b276046474e59.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F893c2466475d3fca77d966576f9b3e66.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5865b7ad42d8972beae91a36f2f24700.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5565ddc2c3d6ae91aafee68d495241a6.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F59281aa71755e8b3bb6e8d597e5f8352.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F380e17ace60729058e1b4bb828f61b3e.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0c47b0ddf6a7d15a9927234297f464b6.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb348abcd82cfb32f6e05d9da0fcc9a10.jpg&q=75"></div>
-
-(澳門電台消息) 位於新城 A區東啟大廈 2樓的東啟圖書館啟用，社會文化司司長柯嵐主持開幕儀式。
-
-東啟圖書館設有自修區及兒童區，以及書籍自助借還服務等。市民林小姐帶同小朋友到場參觀，認為地方相當大，亦有供小朋友玩樂的地方，設施完善；市民丘女士亦專程到新圖書館體驗，認為整體環境很美，亦有不少書籍供市民閱讀。
-
-文化體育局局長梁惠敏致辭表示，新圖書館投入服務，標誌著澳門公共圖書館網絡進一步覆蓋新城 A區。她指出，現時全澳共有 16間社區圖書館，今年(2026年)逾 267萬人次入館，較去年同期增加約 6%；圖書及影音資料借閱量逾 48萬冊次。文體局將繼續深化“閱讀十分鐘”推廣計劃，擴大澳門閱讀節及全民閱讀活動周的觸及面，並將閱讀資源帶進社區，營造愉快的閱讀環境。當局亦將持續完善各區圖書館的軟硬體設施，深化閱讀推廣工作。(黃偉昌 黃翠婷)
-
-
----
-### 初級法院依法接納國安首案上訴 案件將上呈中級法院
-
-*2026-12-18 17:02｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2894823e727c657828bd9b250f0e5ee7.jpg&q=75"></div>
-
-(澳門電台消息) 初級法院表示，關於嫌犯區錦新被起訴觸犯國安法等犯罪的案件，初級法院刑事法庭已於 11月 6日作出一審有罪裁判。檢察院及嫌犯區錦新分別就相關裁決向初級法院提起上訴。
-
-初級法院案件主理法官已依法作出批示，接納雙方提出的上訴並將卷宗上呈中級法院。
-
-
----
 ### 《澳門講場特派員》2026年12月14日
 
 *2026-12-14 14:36｜澳廣視 TDM（澳門廣播電視）*
@@ -530,15 +472,15 @@
 
 *2026-12-18 19:01｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F282dd4366f4666ca5c801e749c8098b6.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/282dd4366f4666ca5c801e749c8098b6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F43d14bce48b85a561c2df3425df5ef4d.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/43d14bce48b85a561c2df3425df5ef4d.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9fa362cdfd91eda035259713c1ae42f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9fa362cdfd91eda035259713c1ae42f.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8dd4c2760d0360d4847d414634b0a5c3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8dd4c2760d0360d4847d414634b0a5c3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1fc33b09122e649a209547b4916a108f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1fc33b09122e649a209547b4916a108f.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 琴澳建築業技能培訓基地合作框架協議簽約暨聯合掛牌儀式在橫琴舉行，雙方將推進“一體化培訓、一次考核、結果互認”，為兩地建築從業人員跨境就業提供資質支撐。
 
@@ -612,7 +554,7 @@
 
 *2026-12-18 18:53｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2fbbecba0e84c23bb2bb132b944a5efe.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2fbbecba0e84c23bb2bb132b944a5efe.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 2間學校共 16名學生集體感染流感樣疾病，部分患者已就醫，病情較輕，其中 6人甲型流感病毒陽性。
 
@@ -624,7 +566,7 @@
 
 *2026-12-18 18:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe3ade092ae5545d3f154d653f0fc29d8.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e3ade092ae5545d3f154d653f0fc29d8.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 1名本澳男長者接到騙徒來電，被要求為涉嫌傷人的“兒子”支付 40萬元擔保金，並相約當面交收款項。受害人與到場收款的內地男子見面時發生爭執，驚動途人報警。治安警接報後到場並揭發屬詐騙案，交由司警調查。受害人沒有任何金錢損失。
 
@@ -636,13 +578,43 @@
 
 *2026-12-18 18:00｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7cef53252154a00b34056c505c72faa0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7cef53252154a00b34056c505c72faa0.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 外交部駐澳特派員公署發言人表示強烈不滿，以及堅決反對美國發布所謂年度報告，對澳門依法維護國家安全的行動及人權、自由狀況說三道四，粗暴干涉澳門事務和中國內政。
 
 發言人表示，澳門是法治社會，有法必依、違法必究。澳門特區依法採取必要行動維護國家安全，符合國際法和國際通行慣例，天經地義、不容置喙。澳門回歸祖國以來，澳門特色“一國兩制”實踐取得舉世矚目成就，澳門居民享有比歷史上任何時候都更為廣泛的權利和自由，是國際社會公認的事實。
 
 發言人表示，敦促美方有關機構恪守國際法和國際關係基本準則，切實尊重中國主權和澳門法治，立即停止干預澳門事務和中國內政。 (林智文 雷翠雲)
+
+
+---
+### 新城A區東啟圖書館啟用
+
+*2026-12-18 17:53｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7268f9ca97d6dc0416430f3234e62909.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6d4cf819ae884f08918b276046474e59.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F893c2466475d3fca77d966576f9b3e66.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5865b7ad42d8972beae91a36f2f24700.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5565ddc2c3d6ae91aafee68d495241a6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F59281aa71755e8b3bb6e8d597e5f8352.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F380e17ace60729058e1b4bb828f61b3e.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0c47b0ddf6a7d15a9927234297f464b6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb348abcd82cfb32f6e05d9da0fcc9a10.jpg&q=75"></div>
+
+(澳門電台消息) 位於新城 A區東啟大廈 2樓的東啟圖書館啟用，社會文化司司長柯嵐主持開幕儀式。
+
+東啟圖書館設有自修區及兒童區，以及書籍自助借還服務等。市民林小姐帶同小朋友到場參觀，認為地方相當大，亦有供小朋友玩樂的地方，設施完善；市民丘女士亦專程到新圖書館體驗，認為整體環境很美，亦有不少書籍供市民閱讀。
+
+文化體育局局長梁惠敏致辭表示，新圖書館投入服務，標誌著澳門公共圖書館網絡進一步覆蓋新城 A區。她指出，現時全澳共有 16間社區圖書館，今年(2026年)逾 267萬人次入館，較去年同期增加約 6%；圖書及影音資料借閱量逾 48萬冊次。文體局將繼續深化“閱讀十分鐘”推廣計劃，擴大澳門閱讀節及全民閱讀活動周的觸及面，並將閱讀資源帶進社區，營造愉快的閱讀環境。當局亦將持續完善各區圖書館的軟硬體設施，深化閱讀推廣工作。(黃偉昌 黃翠婷)
 
 
 ---
@@ -728,6 +700,18 @@
 
 
 ---
+### 初級法院依法接納國安首案上訴 案件將上呈中級法院
+
+*2026-12-18 17:02｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2894823e727c657828bd9b250f0e5ee7.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 初級法院表示，關於嫌犯區錦新被起訴觸犯國安法等犯罪的案件，初級法院刑事法庭已於 11月 6日作出一審有罪裁判。檢察院及嫌犯區錦新分別就相關裁決向初級法院提起上訴。
+
+初級法院案件主理法官已依法作出批示，接納雙方提出的上訴並將卷宗上呈中級法院。
+
+
+---
 ### 內地科企冀利用本澳促具身智能應用
 
 *2026-12-18 17:00｜澳廣視 TDM（澳門廣播電視）*
@@ -745,3 +729,13 @@
 奧林匹克體育中心臨時停車場改建為多用途運動空間相關工作，預計明年開展。
 
 文化體育局回覆議員李靜儀書面質詢時指，相關運動空間計劃設置籃球場、五人足球場、匹克球場等，同時兼顧不同年齡層的需求，打造多元化的運動環境。又引述交通事務局表示，現時有多條巴士線及輕軌途經該區，並會針對大型活動加密班次，周邊已有黑橋街及松樹尾公共停車場，便利居民出行。
+
+
+---
+### 11月綜合消費物價指數按年升1.49%
+
+*2026-12-18 16:51｜澳廣視 TDM（澳門廣播電視）*
+
+11月綜合消費物價指數按年上升1.49%，按月上升0.11%。
+
+統計暨普查局資料顯示，至今年11月為止的十二個月，綜合消費物價平均指數較一年前同期上升1.17%。食物及非酒精飲品大類的價格指數按年上升1.17%，主要是外出用膳及外賣收費上揚；汽油售價調升，亦帶動運輸大類錄得5.78%的升幅；而煙酒大類則下跌1.22%。

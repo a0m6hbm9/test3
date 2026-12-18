@@ -14,7 +14,7 @@ The prime minister's 10-year plan, announced on Thursday, prompted a rare respon
 
 
 ---
-### Sir Ranulph Fiennes' wife has power of suspended over 'welfare concerns'
+### Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'
 
 *2026-12-18 16:04*
 
@@ -144,7 +144,7 @@ There has been an explosion in hacking in the last two months, hitting services 
 ---
 ### Boy detained for 15 years for school murder attempt
 
-*2026-12-18 15:43*
+*2026-12-18 16:09*
 
 The boy, who is 16, had a hatred of women and was obsessed with killers, his trial hears.
 
@@ -230,6 +230,14 @@ England’s new era is given lift-off by a sensational bowling display that hand
 
 
 ---
+### Football regulator opens investigation into Hull City
+
+*2026-12-18 16:13*
+
+The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.
+
+
+---
 ### Pochettino happy with Rashford talks over nightclub appearance
 
 *2026-12-18 11:52*
@@ -267,11 +275,3 @@ Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women'
 *2026-12-18 14:01*
 
 Harelquins are without England full-back George Furbank because of a head injury, among this weekend's Prem teams.
-
-
----
-### Brazil striker Endrick wants to leave Real Madrid
-
-*2026-12-18 08:02*
-
-Striker Endrick, who has started only two game for Real Madrid this season, says: "I hope to leave in January or late December so I can play again."
