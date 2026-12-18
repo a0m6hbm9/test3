@@ -1,22 +1,60 @@
-### 404 号错误 - 页面未找到 – 法国国际广播电台 - RFI
+### 遇害华裔厨师梁杰财葬礼在纽约举行，七旬母亲尚不知情
 
-*2026-12-18*
+*2026-12-18 15:03｜更新：2026-12-18 15:04｜左依*
 
-实时
+周五（12月18日），悼念者聚集在纽约布鲁克林一家殡仪馆，为遇害的华裔移民厨师梁杰财举行追悼会。梁杰财于12月4日去世，终年42岁。此前，他在一次残暴袭击中头部遭受重创，住院数日后不治身亡。这起事件导致三名青少年被捕，也引发纽约及美国其他地区亚裔群体的强烈关注。
 
-国际
+发表时间： 18/12/2026 - 16:03 更改时间： 18/12/2026 - 16:04
 
-关于法广
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F58d31744-faf3-11f1-9fcc-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26352488071899.jpg&q=75" alt="A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I"></div><p align="center"><em>A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I</em></p>
 
-France Médias Monde 集团其他网站
+2026年12月18日星期五，在纽约布鲁克林区的一家殡仪馆外，有人前来将一个花圈摆放在中餐厨师梁杰财的照片前。（美联社照片/Yuki Iwamura） AP Photo/Yuki Iwamura - Yuki Iwamura
 
-服务
+梁杰财来自中国广东省恩平市。家属在纽约恩平同乡会的协助下安排了葬礼仪式。
 
-应用
+周五上午，梁杰财的家人及其他悼念者陆续抵达布鲁克林万寿殡仪馆。殡仪馆外摆放着一张由鲜花环绕的梁杰财大幅遗照。大批警察在现场维持秩序，媒体记者则聚集在已封闭的街道另一侧。梁杰财家属的律师表示，追悼仪式将包括僧侣诵经祈福、公众发言以及在殡仪馆外举行的悼念活动。随后，家属将举行私人瞻仰遗容仪式，并在史泰登岛安葬逝者。预计纽约市长马姆达尼也将出席追悼仪式。
 
-* 应用
+上午的公众瞻仰和发言活动结束后，梁杰财的家属将举行私人告别仪式，并为棺木封盖。专程从中国赶来的亲属也将参加。据梁杰财家属的律师吴珍妮弗（Jennifer Wu）介绍，梁杰财在中国的亲属和同乡至今仍向他75岁的母亲隐瞒其死讯，因为老人身体虚弱，家人担心这一噩耗可能会让她无法承受。
 
-© 2026 RFI – 版权所有版权所有。法广对非本网站内容不承担责任。通过 ACPM 认证。 ACPM
+这起袭击事件被监控摄像头和现场目击者拍摄下来，并在亚裔社区引发抗议。梁杰财遇害事件可能成为公共安全、移民尊严和族群团结的象征。袭击事件发生后，纽约市增加了国民警卫队和警察在地铁系统中的部署。与此同时，美国联邦政府曾提出向纽约增派执法人员的设想，但纽约州和纽约市官员对此持反对态度。
+
+標籤：美国、社会
+
+
+---
+### 要闻解说 - 俄军费开支超原计划54％，升至GDP8%，普京依旧要求实现对乌军事目标
+
+*2026-12-18 12:48｜呢喃*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+
+发表时间： 18/12/2026 - 13:48
+
+俄罗斯2026年的军事开支进一步攀升。根据俄罗斯国防部长安德烈·别洛乌索夫12月17日在年度高级军事将领会议上公布的数据，路透社做了计算，指出俄罗斯今年军费开支预计达到18.6万亿卢布，约合2080亿欧元，占俄罗斯国内生产总值的8%。这一数字明显高于年初预算，超出原定计划约的54%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F45ef0cba-fade-11f1-880f-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26351564535748.jpg&q=75" alt="2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。"></div><p align="center"><em>2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。</em></p>
+
+2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。 © Gavriil Grigorov/Pool Sputnik Kr - Gavriil Grigorov摄影
+
+别洛乌索夫17日出席了由俄罗斯总统弗拉基米尔·普京参加的年度军事会议。期间，普京和国防部长分别谈及俄罗斯在乌克兰的军事行动、国防预算、核力量建设、防空体系以及新兴军事技术的发展方向。
+
+从整体财政支出情况来看，俄罗斯2026年的军费开支占联邦预算总支出的约38%。相比之下，2025年的军费开支占国内生产总值的7.4%。俄政府预计，2026年国内生产总值将达到232.3万亿卢布，约合2.79万亿美元。
+
+按照这一经济规模计算 ， 今年的俄军军费支出相当于俄罗斯国内生产总值的大约8%。其实自从2022年俄乌战争全面爆发以来，俄罗斯每年的实际军事开支都超过此前制定的预算。持续增加的军费也成为推动俄罗斯财政赤字扩大的重要因素。那么预计2026年俄罗斯财政赤字将达到国内生产总值的大概3%。
+
+虽然军费规模持续处于高位，俄罗斯国防部承诺， 2027年将继续把军费开支控制在与今年相同的水平。
+
+俄军接下来的军事目标和国防支出重点方向：在军事部署方面，俄国防部将维持武装部队人员配备、加强无人机防御，以及为应对北约可能发动的袭击做好准备，列为国防支出的重点方向，尤其是加强在波罗的海沿岸加里宁格勒飞地以及北极地区的军事能力。
+
+普京则表示，实现俄罗斯在乌克兰的军事目标，在近五年的战斗之后仍然是俄军的首要任务。他宣布，当前战略主动权完全掌握在俄罗斯手中，并表示俄军的进攻速度正在加快。不过，路透社指出，俄军在战场上的推进速度实际上较为缓慢。西方普遍将目前1200公里的前线局势描述为一个僵局。
+
+核武器也是普京此次讲话中强调的另一项重点。他将俄罗斯核力量的现代化列为优先事项。俄军今年已经正式列装新型的萨尔马特重型核弹头洲际弹道导弹。
+
+另外，俄国防部指出，2026年乌克兰无人机袭击俄罗斯境内目标的强度增加了五倍，每天的数量从年初的平均约150架上升至目前的600架。这一趋势，逼迫俄军对现有防空体系进行调整，增加机动防空部队的数量，建立统一的无人机防御与监控系统。目前，俄军无人机部队已经从俄军中独立出来，成为单独的军种。目前俄军总人数约为150万人，其中无人机部队15万人。
+
+除此之外，俄军也将整合人工智能、扩大低轨宽带卫星网络“黎明”列为战略重点，预计“黎明”卫星增至数百颗。目前该网络仅有数十颗卫星，而“星链”则拥有一万多颗卫星。
+
+標籤：乌克兰战争、俄罗斯、国际、要闻解说
 
 
 ---
@@ -28,7 +66,7 @@ France Médias Monde 集团其他网站
 
 发表时间： 18/12/2026 - 13:35
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/fc3b48fc-edbf-11f1-9ebc-2196f73d5710/w:1024/p:16x9/2026-12-01T144023Z-682052827-RC22ZOARBBEC-RTRMADP-3-FRANCE-PROTEST.jpg?w=1200&ssl=1&quality=75" alt="12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。"></div><p align="center"><em>12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffc3b48fc-edbf-11f1-9ebc-2196f73d5710%2Fw%3A1024%2Fp%3A16x9%2F2026-12-01T144023Z-682052827-RC22ZOARBBEC-RTRMADP-3-FRANCE-PROTEST.jpg&q=75" alt="12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。"></div><p align="center"><em>12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。</em></p>
 
 12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。 REUTERS - Abdul Saboor
 
@@ -56,7 +94,7 @@ France Médias Monde 集团其他网站
 
 发表时间： 18/12/2026 - 12:43
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6ba6ca9a-f9f5-11f1-a88d-b345180e84f4/w:1024/p:16x9/AP26349852655325.jpg?w=1200&ssl=1&quality=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ba6ca9a-f9f5-11f1-a88d-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26349852655325.jpg&q=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
 
 2026年12月15日星期二，在二十国集团（G20）峰会后举行的晚宴前，美国总统特朗普与中国国家主席习近平会面。（美联社照片/Julia Demaree Nikhinson） AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -88,7 +126,7 @@ France Médias Monde 集团其他网站
 
 发表时间： 18/12/2026 - 12:03
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8416f676-fad2-11f1-b285-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105916Z-1834212462-RC2AAPAJ852O-RTRMADP-3-JAPAN-DEFENCE.jpg?w=1200&ssl=1&quality=75" alt="2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8416f676-fad2-11f1-b285-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T105916Z-1834212462-RC2AAPAJ852O-RTRMADP-3-JAPAN-DEFENCE.jpg&q=75" alt="2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。</em></p>
 
 2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。 via REUTERS - RIE KIKUCHI
 
@@ -152,7 +190,7 @@ France Médias Monde 集团其他网站
 
 发表时间： 18/12/2026 - 11:04
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/24ec5352-f7b3-11f1-a3bc-79671445f994/w:1024/p:16x9/Trump-3.jpg?w=1200&ssl=1&quality=75" alt="特朗普近照。"></div><p align="center"><em>特朗普近照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F24ec5352-f7b3-11f1-a3bc-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FTrump-3.jpg&q=75" alt="特朗普近照。"></div><p align="center"><em>特朗普近照。</em></p>
 
 特朗普近照。 © AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson摄影
 
@@ -178,7 +216,7 @@ France Médias Monde 集团其他网站
 
 发表时间： 18/12/2026 - 11:01
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ce9e0148-fac9-11f1-ae0e-93f4f5b28d02/w:1024/p:16x9/AP26352170261956.jpg?w=1200&ssl=1&quality=75" alt="2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem）"></div><p align="center"><em>2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fce9e0148-fac9-11f1-ae0e-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26352170261956.jpg&q=75" alt="2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem）"></div><p align="center"><em>2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem）</em></p>
 
 2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem） AP Photo/Jeoffrey Maitem - Jeoffrey Maitem
 
@@ -200,31 +238,23 @@ France Médias Monde 集团其他网站
 
 
 ---
-### 台湾再接收3架延迟交付的美国F-16V战斗机
+### 以色列新总理：哈玛斯仍未瓦解 以军将续留加萨
 
-*2026-12-18 09:49｜更新：2026-12-18 10:15*
+*2026-12-18 14:44｜RFI - 法国国际广播电台*
 
-台湾周五（12月18日）从美国接收了另外3架F-16V战斗机。这3架F-16V Block 70型战斗机周五上午降落在台湾台东志航空军基地，另有3架正在运送途中。台湾此前共订购了66架这种先进战斗机，并已于2026年早些时候接收了另外5架。周五交付的战机属于美国长期积压的对台军售订单的一部分。这些尚未完成交付的军售订单总价值接近300亿美元。这批战机的交付已延误多年，引发外界对美国履行对台安全承诺的担忧。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-发表时间： 18/12/2026 - 10:49 更改时间： 18/12/2026 - 11:15
+以色列新总理：哈玛斯仍未瓦解 以军将续留加萨
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/68dbb086-c48b-11f1-bfeb-53993c5f1f18/w:1024/p:16x9/2026-10-10T031527Z-2034194766-RC220OAERS19-RTRMADP-3-TAIWAN-POLITICS.jpg?w=1200&ssl=1&quality=75" alt="2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。"></div><p align="center"><em>2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。</em></p>
+（法新社耶路撒冷18日电） 以色列新总理艾森科特（Gadi Eisenkot）今天表示，以军在「可预见的未来」将继续留在加萨，这场历时3年的大规模战争仍未实现瓦解哈玛斯（Hamas）的目标。
 
-2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。 REUTERS - Ann Wang
+将 RFI 添加到 Google 收藏夹中
 
-根据美国乔治梅森大学（George Mason University）旗下“台湾安全观察”（Taiwan Security Monitor）的数据，F-16V战斗机订单价值约80亿美元，占全部积压军售订单总额的约25%。
+以便在搜索结果中优先显示 RFI 的内容。
 
-台湾最早于2019年订购了这批战斗机。订单交付延迟的部分原因是生产和供应链问题。台湾防务部门此前表示，已有63架战机进入生产线。
+法新社报导，艾森科特视察加萨边境附近时指出：「这项部署将持续非常长的时间；我认为在可预见的未来不会结束，原因很简单：我们在战争第一周订定的战争目标，也就是瓦解伊斯兰圣战组织和哈玛斯的军事及治理力量，至今仍未实现。」
 
-此次交付正值美国国会周三通过一项法案，旨在帮助台湾加快获得所采购的防务装备。这项名为《在恶劣环境下为地区伙伴提供升级保护法案》的法案，现已提交白宫，等待总统签署。
-
-面对来自中国日益增长的军事威胁，台湾主要从美国采购武器。美国也是台湾最重要的非正式盟友。中国几乎每天都会派遣战斗机和公务船只前往台湾周边海域，开展军事演习及其所称的执法巡查。今年6月，中国海警开始在台湾东部外海展开巡航。台湾东部面向广阔的太平洋，此举意味着中国海警的活动范围已从靠近中国大陆的台湾离岛周边，进一步扩展至台湾东部海域。
-
-美国对台军售一直是中美关系紧张的主要根源之一。北京将台湾问题视为核心问题，并在与美国的会谈中多次提出这一议题。周二，中国国家主席习近平与美国总统特朗普举行了今年以来的第四次会晤，期间再次提及台湾问题，称特朗普表示美国“不支持台湾地区领导人的观点和行动”。不过这一言论已在周五得到美国方面澄清，美国称对台政策从未改变。
-
-美国国会今年1月已预先批准另一项价值140亿美元的对台军售计划，但截至目前，特朗普政府尚未推动该计划实施。
-
-標籤：台湾、政治
+艾森科特曾任以色列国防军参谋总长，于本月10日就任以色列总理，取代前总理尼坦雅胡（Benjamin Netanyahu）。
 
 
 ---
@@ -320,25 +350,31 @@ France Médias Monde 集团其他网站
 
 
 ---
-### 菲律宾副总统杜特蒂遭弹劾解职　称接受参议院裁决
+### 台湾再接收3架延迟交付的美国F-16V战斗机
 
-*2026-12-18 08:32｜RFI - 法国国际广播电台*
+*2026-12-18 09:49｜更新：2026-12-18 10:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+台湾周五（12月18日）从美国接收了另外3架F-16V战斗机。这3架F-16V Block 70型战斗机周五上午降落在台湾台东志航空军基地，另有3架正在运送途中。台湾此前共订购了66架这种先进战斗机，并已于2026年早些时候接收了另外5架。周五交付的战机属于美国长期积压的对台军售订单的一部分。这些尚未完成交付的军售订单总价值接近300亿美元。这批战机的交付已延误多年，引发外界对美国履行对台安全承诺的担忧。
 
-菲律宾副总统杜特蒂遭弹劾解职 称接受参议院裁决
+发表时间： 18/12/2026 - 10:49 更改时间： 18/12/2026 - 11:15
 
-（法新社纳卯18日电） ）菲律宾副总统萨拉．杜特蒂（Sara Duterte）今天表示，她接受参议院对她的弹劾解职决定，并期待以「一般公民」身分度过圣诞节，但并未完全排除采取法律行动的可能性。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F68dbb086-c48b-11f1-bfeb-53993c5f1f18%2Fw%3A1024%2Fp%3A16x9%2F2026-10-10T031527Z-2034194766-RC220OAERS19-RTRMADP-3-TAIWAN-POLITICS.jpg&q=75" alt="2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。"></div><p align="center"><em>2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。</em></p>
 
-将 RFI 添加到 Google 收藏夹中
+2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。 REUTERS - Ann Wang
 
-以便在搜索结果中优先显示 RFI 的内容。
+根据美国乔治梅森大学（George Mason University）旗下“台湾安全观察”（Taiwan Security Monitor）的数据，F-16V战斗机订单价值约80亿美元，占全部积压军售订单总额的约25%。
 
-弹劾法庭认定，萨拉涉及无法合理说明财产来源的罪名成立，并禁止她担任公职。裁决公布后，萨拉在家乡纳卯市（Davao City）告诉支持者，他们仍应感到自豪。
+台湾最早于2019年订购了这批战斗机。订单交付延迟的部分原因是生产和供应链问题。台湾防务部门此前表示，已有63架战机进入生产线。
 
-萨拉在出席弥撒活动后说：「我们应该为自己没有向政客屈服而感到欣慰。过程中没有谈判，也没有利益交换争取他们的票。」
+此次交付正值美国国会周三通过一项法案，旨在帮助台湾加快获得所采购的防务装备。这项名为《在恶劣环境下为地区伙伴提供升级保护法案》的法案，现已提交白宫，等待总统签署。
 
-她提到：「昨天的裁决并不令人意外，因为这些攻击已持续3年…（但）我接受这项裁决。」她并补充，不会要求支持者以她的名义上街抗议。
+面对来自中国日益增长的军事威胁，台湾主要从美国采购武器。美国也是台湾最重要的非正式盟友。中国几乎每天都会派遣战斗机和公务船只前往台湾周边海域，开展军事演习及其所称的执法巡查。今年6月，中国海警开始在台湾东部外海展开巡航。台湾东部面向广阔的太平洋，此举意味着中国海警的活动范围已从靠近中国大陆的台湾离岛周边，进一步扩展至台湾东部海域。
+
+美国对台军售一直是中美关系紧张的主要根源之一。北京将台湾问题视为核心问题，并在与美国的会谈中多次提出这一议题。周二，中国国家主席习近平与美国总统特朗普举行了今年以来的第四次会晤，期间再次提及台湾问题，称特朗普表示美国“不支持台湾地区领导人的观点和行动”。不过这一言论已在周五得到美国方面澄清，美国称对台政策从未改变。
+
+美国国会今年1月已预先批准另一项价值140亿美元的对台军售计划，但截至目前，特朗普政府尚未推动该计划实施。
+
+標籤：台湾、政治
 
 
 ---
@@ -700,38 +736,6 @@ US House Minority Leader Jeffries (D-NY) holds a press conference after the Hous
 
 
 ---
-### 特朗普看好万斯与鲁比奥联手竞选2028年美国总统大选
-
-*2026-12-17 21:45｜更新：2026-12-17 21:45｜安娜*
-
-美国总统特朗普周四（12月17日）表示，如果副总统万斯与国务卿鲁比奥搭档参加2028年美国总统大选，那将是“非常棒的事”。
-
-发表时间： 17/12/2026 - 22:45 更改时间： 17/12/2026 - 22:45
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F267350e2-fa63-11f1-8e87-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F20250301144303407-jpg-wap.jpg&q=75" alt="USA"></div><p align="center"><em>USA</em></p>
-
-USA © 网络
-
-特朗普周四在美国商业论坛上通过电话接受采访时表示：“如果他们两人联手参选，那就太好了。谁能击败这个组合？我认为没有人能击败他们。”
-
-不过，特朗普并未明确表示，他希望两人中的哪一位竞选总统，哪一位竞选副总统。
-
-目前，万斯和鲁比奥两人均未宣布参加2028年总统大选、角逐特朗普的接班人之位。根据美国宪法，特朗普不能竞选第三个总统任期。
-
-现年55岁的鲁比奥曾公开表示，如果42岁的万斯决定参选，他就不会参加竞选。
-
-不过，两人近期相继发表演讲，阐述各自对“后特朗普时代”美国及世界的构想，因此被普遍视为2028年总统大选的潜在参选人。
-
-有分析指，共和党在近期中期选举中惨败也释放出一个信号：美国选民或许并不希望一名与特朗普关系密切的人士接掌白宫。
-
-现年80岁的特朗普已摆出主导共和党下一届总统候选人初选的姿态，力图在确定党内总统候选人的过程中发挥决定性作用。
-
-特朗普近日在白宫陈列历任美国总统肖像的长廊中增设了一个画框，里面没有肖像，只有一句话：“下一任总统会是谁？”此举令人联想到特朗普昔日主持电视真人秀节目《学徒》的经历。在这档节目中，他负责挑选未来的商业伙伴，并以一句标志性的“你被解雇了”宣布参赛者出局。
-
-標籤：美国、特朗普、选举、美洲
-
-
----
 ### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月18日第一次播音北京时间6点至7点
 
 *2026-12-17 23:22｜RFI - 法国国际广播电台*
@@ -924,6 +928,38 @@ RFI Pierre RENE-WORMS/FMM
 
 
 ---
+### 特朗普看好万斯与鲁比奥联手竞选2028年美国总统大选
+
+*2026-12-17 21:45｜更新：2026-12-17 21:45｜安娜*
+
+美国总统特朗普周四（12月17日）表示，如果副总统万斯与国务卿鲁比奥搭档参加2028年美国总统大选，那将是“非常棒的事”。
+
+发表时间： 17/12/2026 - 22:45 更改时间： 17/12/2026 - 22:45
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F267350e2-fa63-11f1-8e87-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F20250301144303407-jpg-wap.jpg&q=75" alt="USA"></div><p align="center"><em>USA</em></p>
+
+USA © 网络
+
+特朗普周四在美国商业论坛上通过电话接受采访时表示：“如果他们两人联手参选，那就太好了。谁能击败这个组合？我认为没有人能击败他们。”
+
+不过，特朗普并未明确表示，他希望两人中的哪一位竞选总统，哪一位竞选副总统。
+
+目前，万斯和鲁比奥两人均未宣布参加2028年总统大选、角逐特朗普的接班人之位。根据美国宪法，特朗普不能竞选第三个总统任期。
+
+现年55岁的鲁比奥曾公开表示，如果42岁的万斯决定参选，他就不会参加竞选。
+
+不过，两人近期相继发表演讲，阐述各自对“后特朗普时代”美国及世界的构想，因此被普遍视为2028年总统大选的潜在参选人。
+
+有分析指，共和党在近期中期选举中惨败也释放出一个信号：美国选民或许并不希望一名与特朗普关系密切的人士接掌白宫。
+
+现年80岁的特朗普已摆出主导共和党下一届总统候选人初选的姿态，力图在确定党内总统候选人的过程中发挥决定性作用。
+
+特朗普近日在白宫陈列历任美国总统肖像的长廊中增设了一个画框，里面没有肖像，只有一句话：“下一任总统会是谁？”此举令人联想到特朗普昔日主持电视真人秀节目《学徒》的经历。在这档节目中，他负责挑选未来的商业伙伴，并以一句标志性的“你被解雇了”宣布参赛者出局。
+
+標籤：美国、特朗普、选举、美洲
+
+
+---
 ### 特别节目 - 为了一个承诺 ——电影《武汉2020–天边》诞生记
 
 *2026-12-17 23:25｜安德烈*
@@ -934,7 +970,7 @@ RFI Pierre RENE-WORMS/FMM
 
 千呼万唤始出来! 胡雪杨导演与作家严歌苓合作的电影『武汉2020—天边』，即将在文革六十周年岁末推出。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/fb2edd06-f428-11f1-8758-af8654021c81/w:1024/p:16x9/5cc81833-901b-4e43-b075-f9de45dcc744.jpg?w=1200&ssl=1&quality=75" alt="影片『武汉2000——天边』剧照。"></div><p align="center"><em>影片『武汉2000——天边』剧照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffb2edd06-f428-11f1-8758-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F5cc81833-901b-4e43-b075-f9de45dcc744.jpg&q=75" alt="影片『武汉2000——天边』剧照。"></div><p align="center"><em>影片『武汉2000——天边』剧照。</em></p>
 
 影片『武汉2000——天边』剧照。 © 胡雪杨提供
 
@@ -944,7 +980,7 @@ RFI Pierre RENE-WORMS/FMM
 
 胡雪杨用了整整十八年时间拍摄了『童年往事』、『牵牛花』和『上海一九七六』文革三部曲。第一部《童年往事》获1990年奥斯卡大学生电影节最佳故事片，但从未公映，最后一部纪念文革爆发四十周年、文革结束三十周年而作，送审至今20年，到今年2026年，文革爆发五十周年、文革结束六十周年……继续被封杀 !
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/97fb71f4-f428-11f1-b53e-af8654021c81/w:1024/34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg?w=1200&ssl=1&quality=75" alt="影片『上海1976』女主角之一。图中场景为中学教学楼过道。"></div><p align="center"><em>影片『上海1976』女主角之一。图中场景为中学教学楼过道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F97fb71f4-f428-11f1-b53e-af8654021c81%2Fw%3A1024%2F34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg&q=75" alt="影片『上海1976』女主角之一。图中场景为中学教学楼过道。"></div><p align="center"><em>影片『上海1976』女主角之一。图中场景为中学教学楼过道。</em></p>
 
 影片『上海1976』女主角之一。图中场景为中学教学楼过道。 © 胡雪杨提供
 
@@ -954,7 +990,7 @@ RFI Pierre RENE-WORMS/FMM
 
 而同时推出的重头大戏，就是他与严歌苓合作的四十二集系列电影『武汉2020—天边』，这是一部近六小时，每集8—10分钟的非纪录片、非故事片的全新电影! 先在流媒体上线，最终将剪辑合成一部两小时或上下集的三小时电影。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/63f86402-f423-11f1-8834-f11af202405b/w:1024/fbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg?w=1200&ssl=1&quality=75" alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F63f86402-f423-11f1-8834-f11af202405b%2Fw%3A1024%2Ffbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg&q=75" alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
 
 2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。 © 胡雪杨提供
 
@@ -970,7 +1006,7 @@ RFI Pierre RENE-WORMS/FMM
 
 电影《交错》有八个故事，漂泊者、自杀者、小偷、恋人、异乡人……，来自不同族裔和不同阶层，命运却在巴黎的某个公共交通的时空间鬼使神差般交错。导演说：这其实是“人在多维时空与神的相遇”。难怪在诸神的故乡、爱神的发源地引起强烈共鸣！
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/701db7e0-f424-11f1-bb82-efe0e62d6892/w:1024/501943d2-1266-4c0a-a542-e71031dfdc85.jpg?w=1200&ssl=1&quality=75" alt="胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。"></div><p align="center"><em>胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F701db7e0-f424-11f1-bb82-efe0e62d6892%2Fw%3A1024%2F501943d2-1266-4c0a-a542-e71031dfdc85.jpg&q=75" alt="胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。"></div><p align="center"><em>胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。</em></p>
 
 胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。 © 胡雪杨提供
 
@@ -994,7 +1030,7 @@ RFI Pierre RENE-WORMS/FMM
 
 当时他还在想：“既然我回到中国，我不如在中国悄悄地拍，反而拍得更好。但是我是一个多么天真和愚蠢的人，既然不让我在国外拍，怎么会让我在中国拍？”
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6f1fb9e4-f42c-11f1-8d85-efe0e62d6892/w:1024/df16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg?w=1200&ssl=1&quality=75" alt="『武汉2020——天边』剧照。"></div><p align="center"><em>『武汉2020——天边』剧照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6f1fb9e4-f42c-11f1-8d85-efe0e62d6892%2Fw%3A1024%2Fdf16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg&q=75" alt="『武汉2020——天边』剧照。"></div><p align="center"><em>『武汉2020——天边』剧照。</em></p>
 
 『武汉2020——天边』剧照。 © 胡雪杨提供
 
@@ -1018,7 +1054,7 @@ RFI Pierre RENE-WORMS/FMM
 
 导演本人大疫之年的监控历险与剧本中五个故事穿插交错……被跟踪被隔离被告密被监视，在导演亲述的历险片断和影片魔幻般的悲怆故事中穿梭起伏挣扎沉沦执拗坚守……
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b5abc872-f42b-11f1-bb17-f11af202405b/w:1024/f6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5abc872-f42b-11f1-bb17-f11af202405b%2Fw%3A1024%2Ff6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg&q=75"></div>
 
 『武汉2020——天边』剧照。 © 胡雪杨提供
 
@@ -1034,7 +1070,7 @@ RFI Pierre RENE-WORMS/FMM
 
 胡雪扬、严歌苓的个人命运也因这场始于武汉的新冠疫情发生巨大变异。胡雪杨，一个第六代导演的宣言者，以执导多部大片闻名，也因手笔不凡的『上海1976』遭至冷遇，原准备在海外拍摄『武汉2020—手机日记』，记录这场悲剧，却被骗回去“管理起来”。而常年与国内知名导演合作的著名作家严歌苓，痛心于吹哨人李文亮医生之死，愤笔写下『瞒瞒瞒』：“坏事瞒着瞒着就化了的，大事瞒着瞒着就变小的，再瞒一瞒吧。可这病毒只有三微米，什么样的遮天手掌能捂得住？”……严歌苓自此不能自由进出她的故乡。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/129e4a14-f42c-11f1-a414-af8654021c81/w:1024/fa8240a7-2806-4118-a846-8c257b18115d.jpg?w=1200&ssl=1&quality=75" alt="胡雪杨导演工作照。"></div><p align="center"><em>胡雪杨导演工作照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F129e4a14-f42c-11f1-a414-af8654021c81%2Fw%3A1024%2Ffa8240a7-2806-4118-a846-8c257b18115d.jpg&q=75" alt="胡雪杨导演工作照。"></div><p align="center"><em>胡雪杨导演工作照。</em></p>
 
 胡雪杨导演工作照。 © 胡雪杨提供
 
@@ -1172,7 +1208,7 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 发表时间： 17/12/2026 - 22:32
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5b0c2a7e-fa61-11f1-96ec-216aed18483f/w:1024/p:16x9/2026-12-14T154625Z-687684427-RC2Q7PA1B6VM-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5b0c2a7e-fa61-11f1-96ec-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T154625Z-687684427-RC2Q7PA1B6VM-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。</em></p>
 
 2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。 REUTERS - Marco Bello
 
@@ -1204,29 +1240,47 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 
 ---
-### 美商务部长在国会否认监管不力指控，并称黄乐预计“很快”受到刑事起诉
+### 今日经济 - 2027年展望：法国经济在总统选举前继续下滑
 
-*2026-12-17 15:55｜左依*
+*2026-12-18 14:28｜艾米*
 
-美国商务部长卢特尼克周四在国会就英伟达丑闻接受听证时，否认自己在国家安全问题上存在“监管不力”的情况。卢特尼克态度强硬，并宣布黄乐预计将“很快、很快”受到刑事起诉。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcbf8333e-e753-11f1-a540-1bac47ab2f5d%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25BB%258A%25E6%2597%25A5%25E7%25BB%258F%25E6%25B5%258E-economie.jpg&q=75" alt="今日经济"></div><p align="center"><em>今日经济</em></p>
 
-发表时间： 17/12/2026 - 16:55
+发表时间： 18/12/2026 - 15:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc2eda152-fa31-11f1-86d6-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26344759228710.jpg&q=75" alt="Commerce Secretary Howard Lutnick talks with reporters at the White House, Thursday, Dec. 10, 2026, in Washington. (AP Photo/Jacquelyn Martin)"></div><p align="center"><em>Commerce Secretary Howard Lutnick talks with reporters at the White House, Thursday, Dec. 10, 2026, in Washington. (AP Photo/Jacquelyn Martin)</em></p>
+在2027年总统选举年到来之际，年底不断出炉的一系列数据暗示法国经济前景不容乐观，各种因素或导致未来几个月经济复苏乏力。
 
-2026年12月10日星期四，华盛顿，商务部长霍华德·卢特尼克（Howard Lutnick）在白宫与记者交谈。（美联社照片/Jacquelyn Martin） AP Photo/Jacquelyn Martin - Jacquelyn Martin
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7103c136-151f-11ea-98a3-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F000_Par8177795_0.jpg&q=75" alt="法国国家统计与经济研究所（INSEE）"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
 
-在正式就座前，卢特尼克走向委员会主席台，与共和党和民主党议员逐一握手。在开场发言中，卢特尼克提及2001年9月11日发生的世界贸易中心恐怖袭击事件，以此强调自己对美国国家安全的坚定承诺。这场袭击造成他曾任职的坎托·菲茨杰拉德（Cantor Fitzgerald）公司数百名员工遇难，其中包括他的兄弟。卢特尼克表示：“当有人指责我在国家安全问题上态度软弱时，我不会保持沉默。”随后，他大力宣扬特朗普政府为促进美国芯片制造业发展所采取的措施。卢特尼克还表示，他预计美国司法部将起诉黄乐及其丈夫。
+法国国家统计与经济研究所（INSEE） THOMAS SAMSON/AFP
 
-此外，在参议院银行委员会听证会上，议员们就商务部是否采取足够措施阻止人工智能芯片被非法转运至中国，对卢特尼克展开尖锐质询。卢特尼克予以强硬反驳，但也承认确实发生过部分芯片走私活动。
+法国自今年春季以来陷入连续两个季度负增长“技术性衰退”，根据法国国家统计与经济研究所（INSEE）本周三发布的预测，2026年第四季度经济活动预计增长0.3%。与法国经济和财政部目前的预测一致，2026年全年经济增长率将不超过0.2%，而上年同期为0.9%。
 
-作为特朗普政府负责出口管制的主要官员，卢特尼克批评前总统乔·拜登政府在阻止芯片对华销售方面的表现，同时强调自己任内取得的执法成果。
+法兰西银行周五公布的数据也预测，明年政府财政赤字将达国内生产总值（GDP）5.4%，高于法国政府原本将赤字控制在5%的目标。由于市场忧心法国债务与财政赤字规模偏高，且远超过欧盟设定的限制，已导致法国政府公债殖利率大幅攀升。
 
-参议院银行委员会主席、南卡罗来纳州共和党参议员蒂姆·斯科特（Tim Scott）表示，委员会将要求英伟达董事会成员及总法律顾问出席听证会作证。斯科特质问卢特尼克，为什么商务部拖延数月才将Megaspeed列入禁止获取美国敏感技术的企业黑名单。商务部直到英伟达丑闻曝光并引发广泛关注后，才于近期采取这一措施。卢特尼克回应称，英伟达早在2025年就已将Megaspeed列入公司内部的“禁止销售”名单。他认为，这一措施相当于商务部将该公司列入自己的实体清单。但斯科特指出，英伟达的名单只是企业内部自愿执行的规定，而商务部则有权依据法律强制禁止相关销售活动，两者存在本质区别。
+得益于生产线已满负荷运转的航空航天业强劲增长，法国国家统计与经济研究所本周三发布的2026年第四季度经济增长预测国内生产总值将增长0.3%，法国有望摆脱过去三个季度经历的技术性衰退 。但这个“好消息”立即就被另一个坏消息抵消，因为预计年增长率将达到0.2%，较9月份的预测值大幅下降。9月份的预测值虽然已经偏低，但仍是目前的两倍多。
 
-此前数月，美国商务部一直推迟将部分已被认定对美国国家安全构成风险的中国企业列入黑名单。与此同时，在特朗普的指示下，商务部批准向中国出售英伟达先进的H200芯片，引发民主、共和两党批评。卢特尼克也被指责迟迟未将新加坡企业Megaspeed列入美国商务部的实体清单。直到11月底，这家公司才被列入该清单。
+一旦这种“暂时的改善”结束，经济低迷预计将持续。法国国家统计与经济研究所警告称：“在经历了2026年几乎完全停滞之后，2027年法国经济的形势预计也只会略有好转。”该研究所的预测涵盖了2026年上半年的经济数据。由于2026年第四季度末的经济增长率仅为0.1%，预计明年前两个季度的增长率也将维持在0.1%。
 
-標籤：美国、政治
+与经历了同样的地缘政治冲击的欧洲国家相比，法国表现如何？法国国家统计与经济研究所预计欧元区2026年的经济增长率将达到1.1%。到2027欧元区理论年增长率将为1%，而法国的这一数字仅为0.3%。该研究所直言，“与邻国相比，法国的表现相很差”。该研究所分析指出，“与欧洲邻国不同，法国的公共财政状况不允许政府为面临能源价格上涨的家庭和企业提供大规模支持。” 这就是为什么像西班牙和意大利这样的国家能够实施大规模的燃油补贴，而法国只能提供有针对性的援助。德国在刺激计划的提振下，有望在今年前两个季度实现0.3%的增长。
+
+法国国家统计与经济研究所指出，“法国经济似乎是欧洲唯一一个受夏季热浪和初秋干旱影响如此严重的经济体。”这些不利天气状况影响了农业和能源生产，预计已导致全年经济增长率下降0.2个百分点。严重依赖公共合同的土木工程行业也受到了市政选举周期的影响。由于选举已于去年3月举行，建筑项目尚未开工。
+
+法国经济表现成了欧洲差生的主要原因还与财政赤字相关。政府希望在2026年赤字再次飙升至5.4%之后，到2027年将其降至GDP的5%。但法兰西银行周五公布的数据预测，明年政府财政赤字将达GDP5.4%，高于政府目标。而由于市场忧心法国债务与财政赤字规模偏高，且远超过欧盟设定的限制，已导致法国政府公债殖利率大幅攀升。
+
+年底坏消息接踵而至，法国国家统计与经济研究所（INSEE）周五公布的数据显示，截至9月底，法国公共债务占GDP的比重达到119.6%，总额达3.631万亿欧元，创历史新高，即将逼近具有象征意义的120%关口。法国经济和财政部预测，到2027年底，这一比例将达到GDP的121.7%。
+
+其上升幅度也远超其他国家。尽管随着2027年预算案的通过，十年期国债利率有所下降，但截至周三下午仍高达4.45%。由于家庭和企业的融资环境比其他欧洲国家收紧得多，私人投资正遭受重创。2024年议会解散带来的不确定性、税收政策的不明朗以及与总统选举相关的观望态度，也对经济活动构成压力。
+
+10月份通胀率达到3.4%的峰值后，预计到2027年年中仍将维持在2.5%的高位。法国国家统计与经济研究所预测，作为一项节约成本措施而实施的普遍税收减免计划的冻结，在18个月内导致10万个工作岗位消失。预计到明年6月份失业率将升至8.5%，而2026年夏季的失业率为8.2%。
+
+2026年家庭购买力下降了0.1%，预计2027年将略有回升，但这主要得益于利率上升带来的投资收益。
+
+目前仍存在两个未知数：谁将在2027年胜出，以及经济将如何应对？法国国家统计与经济研究所略带乐观地总结道：“如果信心恢复，法国经济随时可能重燃增长之火。”
+
+各位有意角逐总统大位的候选人各自拿出何种经济振兴计划来说服选民无疑将是2027年大选的重要看点。
+
+標籤：经济、政治、法国、今日经济
 
 
 ---
@@ -1234,13 +1288,13 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 *2026-12-18 11:49｜艾娃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/161493b2-10d4-11ea-9c80-005056a99247/w:480/p:1x1/drapeau-francophonie_0.jpg?w=1200&ssl=1&quality=75" alt="RFI Archive / Drapeau de la francophonie. 法语世界"></div><p align="center"><em>RFI Archive / Drapeau de la francophonie. 法语世界</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F161493b2-10d4-11ea-9c80-005056a99247%2Fw%3A480%2Fp%3A1x1%2Fdrapeau-francophonie_0.jpg&q=75" alt="RFI Archive / Drapeau de la francophonie. 法语世界"></div><p align="center"><em>RFI Archive / Drapeau de la francophonie. 法语世界</em></p>
 
 发表时间： 18/12/2026 - 12:49
 
 热门的电子游戏产业正在成为法语国家加强国际经济合作的新领域。十天前（2026年12月8日），来自法国、加拿大、比利时和瑞士的七个电子游戏行业协会的代表齐聚加拿大蒙特利尔，正式宣布，成立法语电子游戏协会联盟（AJVF）。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/83f8c334-e396-11f1-a581-ff16da94d1fe/w:1024/p:16x9/000-D6ZV23C.jpg?w=1200&ssl=1&quality=75" alt="2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。"></div><p align="center"><em>2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F83f8c334-e396-11f1-a581-ff16da94d1fe%2Fw%3A1024%2Fp%3A16x9%2F000-D6ZV23C.jpg&q=75" alt="2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。"></div><p align="center"><em>2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。</em></p>
 
 2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。 AFP - DIMITAR DILKOFF
 
@@ -1284,13 +1338,13 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 *2026-12-18 11:38｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d1c43e8a-7000-11ed-9256-005056a97e36/w:480/p:1x1/carre-3000-%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F-actualiteamericaine.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1c43e8a-7000-11ed-9256-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25BE%258E%25E5%259B%25BD%25E4%25B8%2593%25E6%25A0%258F-actualiteamericaine.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 12:38
 
 美国总统特朗普（Donald Trump）与中国国家主席习近平在美国迈阿密举行的二十国集团（G20）峰会期间会面，两人虽然展现友好姿态，并就贸易、半导体、人工智能、台湾及区域安全等议题交换意见，但未能达成重大新协议。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6ba6ca9a-f9f5-11f1-a88d-b345180e84f4/w:1024/p:16x9/AP26349852655325.jpg?w=1200&ssl=1&quality=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ba6ca9a-f9f5-11f1-a88d-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26349852655325.jpg&q=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
 
 Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận Bình tại Trump National Doral Miami, Florida, bên lề G20, ngày 15/12/2026. AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -1520,45 +1574,29 @@ G20峰会成员国首脑合影。 © REUTERS - Jonathan Ernst摄影
 
 
 ---
-### 健康时间 - 刚果（金）钴矿区放射性污染：部分地区辐射水平堪比切尔诺贝利
+### 美商务部长在国会否认监管不力指控，并称黄乐预计“很快”受到刑事起诉
 
-*2026-12-17 11:42｜林兰*
+*2026-12-17 15:55｜左依*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4fa8bf9e-6fd7-11ed-bf9e-005056bf30b7%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-sante%25CC%2581-K%25C9%259Bn%25C9%259Bya%2520j%25C9%259Bmukan.jpg&q=75" alt="健康时间"></div><p align="center"><em>健康时间</em></p>
+美国商务部长卢特尼克周四在国会就英伟达丑闻接受听证时，否认自己在国家安全问题上存在“监管不力”的情况。卢特尼克态度强硬，并宣布黄乐预计将“很快、很快”受到刑事起诉。
 
-发表时间： 17/12/2026 - 12:42
+发表时间： 17/12/2026 - 16:55
 
-辐射远超法定限值10至600倍、水平直追切尔诺贝利核灾隔离区某些峰值…..， 根据法国国际广播电台（RFI）与Lighthouse Reports等媒体所做的一项联合调查，在刚果民主共和国（刚果（金））东南、该国重要的铜、钴矿中心，数百名生活在矿区附近的居民长期暴露于放射性环境中，数值达到“不可接受”的范围，而居民对此并不知情。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc2eda152-fa31-11f1-86d6-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26344759228710.jpg&q=75" alt="Commerce Secretary Howard Lutnick talks with reporters at the White House, Thursday, Dec. 10, 2026, in Washington. (AP Photo/Jacquelyn Martin)"></div><p align="center"><em>Commerce Secretary Howard Lutnick talks with reporters at the White House, Thursday, Dec. 10, 2026, in Washington. (AP Photo/Jacquelyn Martin)</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F85adbf94-f968-11f1-8dae-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fmain-EN-2.png&q=75" alt="Uranium deposits lie close to cobalt mining sites in the Democratic Republic of the Congo's Haut-Katanga and Lualaba provinces."></div><p align="center"><em>Uranium deposits lie close to cobalt mining sites in the Democratic Republic of the Congo's Haut-Katanga and Lualaba provinces.</em></p>
+2026年12月10日星期四，华盛顿，商务部长霍华德·卢特尼克（Howard Lutnick）在白宫与记者交谈。（美联社照片/Jacquelyn Martin） AP Photo/Jacquelyn Martin - Jacquelyn Martin
 
-Uranium deposits lie close to cobalt mining sites in the Democratic Republic of the Congo's Haut-Katanga and Lualaba provinces. © Lighthouse Report
+在正式就座前，卢特尼克走向委员会主席台，与共和党和民主党议员逐一握手。在开场发言中，卢特尼克提及2001年9月11日发生的世界贸易中心恐怖袭击事件，以此强调自己对美国国家安全的坚定承诺。这场袭击造成他曾任职的坎托·菲茨杰拉德（Cantor Fitzgerald）公司数百名员工遇难，其中包括他的兄弟。卢特尼克表示：“当有人指责我在国家安全问题上态度软弱时，我不会保持沉默。”随后，他大力宣扬特朗普政府为促进美国芯片制造业发展所采取的措施。卢特尼克还表示，他预计美国司法部将起诉黄乐及其丈夫。
 
-根据调查所获得的多份矿业公司委托独立专业机构Katanga Mining Professionals（KMP）编制的报告，显示这种状况的肇因在于当地钴矿中伴生的天然铀。相关报告已提交矿业公司及刚果负责核安全管理机构，但此前对外并未公开，KMP 也并未回应调查记者的质询。
+此外，在参议院银行委员会听证会上，议员们就商务部是否采取足够措施阻止人工智能芯片被非法转运至中国，对卢特尼克展开尖锐质询。卢特尼克予以强硬反驳，但也承认确实发生过部分芯片走私活动。
 
-钴是制造手机、电脑、电子烟和电动汽车电池的重要原料，而刚果（金）是全球主要钴生产国。仅卢阿拉巴省和上加丹加省两地，就占全球产量的近四分之三。然而，在钴矿石的加工过程中，与其伴生的铀并不会像铁、铝等杂质一样被去除。美国威斯康星大学麦迪逊分校研究人员瑞安·曼祖克解释道，铀与钴的行为相似，因此也会开采加工后随之浓缩，在矿渣中，这些铀很容易溶解，进入河流。
+作为特朗普政府负责出口管制的主要官员，卢特尼克批评前总统乔·拜登政府在阻止芯片对华销售方面的表现，同时强调自己任内取得的执法成果。
 
-在卢阿拉巴省，距离科卢韦齐约百公里的三个村庄穆卢姆布、顺古和卢科托拉，调查根据KMP数据重新计算后发现，居民年辐射暴露量均超过公众每年1毫西弗的限值。其中，顺古达到1.314毫西弗，超过限值近三分之一；最低的穆卢姆布也达到1.051毫西弗。
+参议院银行委员会主席、南卡罗来纳州共和党参议员蒂姆·斯科特（Tim Scott）表示，委员会将要求英伟达董事会成员及总法律顾问出席听证会作证。斯科特质问卢特尼克，为什么商务部拖延数月才将Megaspeed列入禁止获取美国敏感技术的企业黑名单。商务部直到英伟达丑闻曝光并引发广泛关注后，才于近期采取这一措施。卢特尼克回应称，英伟达早在2025年就已将Megaspeed列入公司内部的“禁止销售”名单。他认为，这一措施相当于商务部将该公司列入自己的实体清单。但斯科特指出，英伟达的名单只是企业内部自愿执行的规定，而商务部则有权依据法律强制禁止相关销售活动，两者存在本质区别。
 
-居民不知道土壤中含有铀极其风险，但已经开始感受到环境变化。他们向记者反映，粉尘增多，出现咳嗽、胸痛和皮肤瘙痒，农作物收成逐年减少，水尝起来有酸味。当地妇女表示，TFM矿业公司过去曾经常开展疟疾防治宣传，却从未向她们解释再次开采的矿石可能带来的健康危险。（TFM是位于卢阿拉巴省的世界级铜钴矿公司，中国洛阳钼业和刚果国家矿业公司Gécamines分别持股持股 80%和20%。）
+此前数月，美国商务部一直推迟将部分已被认定对美国国家安全构成风险的中国企业列入黑名单。与此同时，在特朗普的指示下，商务部批准向中国出售英伟达先进的H200芯片，引发民主、共和两党批评。卢特尼克也被指责迟迟未将新加坡企业Megaspeed列入美国商务部的实体清单。直到11月底，这家公司才被列入该清单。
 
-专家指出，放射性暴露增加会提高某些疾病、包括癌症的发生风险。KMP认为，在TFM矿区周边，“唯一合理的放射污染物转移途径是通过河流”，而居民使用这些水源做饭、洗衣、清洁和洗浴。
-
-更令人担忧的情况出现在上加丹加省，这里距离刚果金第二大城市 卢本巴希 约90公里，居民住房紧邻中国铁路集团和刚果国有矿业企业共同持有的COMILU矿区。检测数据显示，部分住宅的年辐射剂量估算值达到10至656毫西弗，相当于公众法定限值的10至600多倍。部分读数与近年来切尔诺贝利禁区记录的高值相当。在调查查阅到的KMP2025年致当地政府的信函中，将这些辐射数值描述为对居民和环境而言“不可接受、极其惊人”。
-
-污染不仅存在于矿区周围，还可能直接进入居民住宅。当地人从矿山废料堆中捡拾白色石块，用来铺地、修路，甚至建造房屋。居民告诉记者，因为这些石头颜色漂亮，便捡来盖房子、铺地面，却不知道其中可能隐藏危险。
-
-美国威斯康星大学核工程教授菲利普指出，这种情况下通常需要进行污染清理，必要时甚至应该考虑居民搬迁。他还提醒，调查测量主要针对室外，而使用矿山废料建造的住宅，室内可能存在更高的暴露水平，包括放射性氡气带来的风险。
-
-当地卫生中心的护士描述，居民经常出现全身瘙痒，粉尘严重时眼睛刺痛，呼吸也变得困难。在卢伊夏，KMP报告提到“各种疾病，包括先天性畸形、白血病、慢性咳嗽、伤口难以愈合等”，这些都可能源于这种暴露，不过，由于缺乏针对性的疾病学研究，目前还无法确定这些症状究竟与铀污染有多大关系，也难以区分铀辐射与钴等其他矿业污染造成的影响。
-
-美国地质学家曼祖克表示，真正令人意外的不是矿石中存在铀，而是长期缺乏对周边居民健康影响的研究，以及对居民风险告知和防护措施的不足。卢伊沙及其周边地区居住着近3万人，目前无法准确评估其中多少人受到影响。
-
-调查还发现，卢本巴希CHEMAF矿区2021年的检测曾记录员工年辐射暴露量高达34至78毫西弗，超过20毫西弗的法定职业暴露限值。而矿区新业主则声称，收购后检测结果均在安全范围内，但记者未能查阅相关新报告，无法独立核实。
-
-面对这些发现，当地居民最关心的还是该如何保护自己。2026年11月10日，刚果（金）议员投票决定成立调查委员会，调查上加丹加省和卢阿拉巴省矿业活动的影响。但对于已经生活在矿山废料和放射性环境中的居民来说，调查结果能否及何时公布、如何治理 污染、保障居民健康。仍没有明确答案。
-
-標籤：刚果（金）、环保、非洲、健康时间
+標籤：美国、政治
 
 
 ---
@@ -1630,7 +1668,7 @@ CBS称，美国国务院官员在电报中写道，有证据显示，在此前18
 
 本台订阅的12月17日出刊的法国主流日刊与中国相关的话题有两则，首先一起来看费加罗报刊出的“中国在古巴有条不紊地推进布局”。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5722be34-e335-11f1-89bd-c5c0357b2a0c/w:1024/p:16x9/2026-11-18T091122Z-390875595-RC29QOAGN0J5-RTRMADP-3-APEC-SUMMIT-TRUMP-ARRIVAL.jpg?w=1200&ssl=1&quality=75" alt="习近平与特朗普近照。"></div><p align="center"><em>习近平与特朗普近照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5722be34-e335-11f1-89bd-c5c0357b2a0c%2Fw%3A1024%2Fp%3A16x9%2F2026-11-18T091122Z-390875595-RC29QOAGN0J5-RTRMADP-3-APEC-SUMMIT-TRUMP-ARRIVAL.jpg&q=75" alt="习近平与特朗普近照。"></div><p align="center"><em>习近平与特朗普近照。</em></p>
 
 习近平与特朗普近照。 © REUTERS - Carlos Barria摄影
 
@@ -1666,7 +1704,7 @@ CBS称，美国国务院官员在电报中写道，有证据显示，在此前18
 
 发表时间： 17/12/2026 - 11:05 更改时间： 17/12/2026 - 12:57
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/271cdc94-f9e0-11f1-8e0a-dda51d11c6f2/w:1024/p:16x9/AP26350007912903.jpg?w=1200&ssl=1&quality=75" alt="Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026."></div><p align="center"><em>Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F271cdc94-f9e0-11f1-8e0a-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26350007912903.jpg&q=75" alt="Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026."></div><p align="center"><em>Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026.</em></p>
 
 Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026. AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -1700,7 +1738,7 @@ Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026. AP Phot
 
 发表时间： 17/12/2026 - 11:01 更改时间： 17/12/2026 - 11:02
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6006388c-f94c-11f1-aae3-dda51d11c6f2/w:1024/p:16x9/AP26349849908085-1.jpg?w=1200&ssl=1&quality=75" alt="2026年12月15日，美国总统特朗普在美国佛罗里达州的多拉尔特朗普国家高尔夫俱乐部（Trump National Doral Miami）接待了中国国家主席习近平；当时正值二十国集团（G20）峰会结束后，一场盛大晚宴即将举行。"></div><p align="center"><em>2026年12月15日，美国总统特朗普在美国佛罗里达州的多拉尔特朗普国家高尔夫俱乐部（Trump National Doral Miami）接待了中国国家主席习近平；当时正值二十国集团（G20）峰会结束后，一场盛大晚宴即将举行。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6006388c-f94c-11f1-aae3-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26349849908085-1.jpg&q=75" alt="2026年12月15日，美国总统特朗普在美国佛罗里达州的多拉尔特朗普国家高尔夫俱乐部（Trump National Doral Miami）接待了中国国家主席习近平；当时正值二十国集团（G20）峰会结束后，一场盛大晚宴即将举行。"></div><p align="center"><em>2026年12月15日，美国总统特朗普在美国佛罗里达州的多拉尔特朗普国家高尔夫俱乐部（Trump National Doral Miami）接待了中国国家主席习近平；当时正值二十国集团（G20）峰会结束后，一场盛大晚宴即将举行。</em></p>
 
 2026年12月15日，美国总统特朗普在美国佛罗里达州的多拉尔特朗普国家高尔夫俱乐部（Trump National Doral Miami）接待了中国国家主席习近平；当时正值二十国集团（G20）峰会结束后，一场盛大晚宴即将举行。 AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -1713,34 +1751,6 @@ Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026. AP Phot
 中国商务部发言人黄玲周四在新闻发布会上表示，两国元首进行了深入交流，并达成重要共识。她补充说，双方官员将继续加强沟通，尊重彼此的核心利益和重大关切。
 
 標籤：中美关系、政治
-
-
----
-### 特朗普：与习近平会晤时很少谈及台湾问题
-
-*2026-12-17 09:54*
-
-美国总统特朗普周三（12月16日）向路透社表示，他与中国国家主席习近平会晤期间很少讨论台湾问题。此前，中国方面在会晤通报中单方面援引特朗普有关台湾问题的表态。
-
-发表时间： 17/12/2026 - 10:54
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e90f3f0a-f8ae-11f1-8081-216aed18483f/w:1024/p:16x9/2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
-
-12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。 © 路透社图片
-
-周二晚间，G20峰会结束后，特朗普与习近平在佛罗里达州共进晚餐。随后，中国外交部发布的会晤通报援引特朗普的话称：“特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动。”
-
-当路透社就此询问特朗普时，他回答说：“实际上，我们很少谈到台湾问题。”
-
-尽管美国与台湾没有正式外交关系，但根据美国法律，华盛顿有义务向台湾提供自卫所需的手段，同时也是台湾最重要的国际支持者。
-
-台湾当局周三对中国在特朗普与习近平会晤通报中提及台湾问题表示强烈不满。台湾陆委会表示，中国正利用国际场合“散布虚假叙事”。该委员会在一份声明中指出：“北京又在故技重施，企图利用美中领导人互动的场合，针对台湾问题发动认知战。”声明还称：“政府与美方保持密切联系，美方已多次重申其对台政策没有改变。中共的蓄意操弄最终将徒劳无功。”
-
-中国外交部周三被问及其通报中援引的特朗普涉台言论时表示，外交部已经发布了相关声明，没有其他信息可以补充。
-
-此外，台湾方面仍在等待特朗普批准一项价值140亿美元的新军售协议。特朗普今年5月曾表示，自己尚未就此作出决定。
-
-標籤：美国、台湾、中国、政治
 
 
 ---
@@ -1785,6 +1795,34 @@ Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026. AP Phot
 至於下月10日到期的质易休战未见有延长的消息，但美国贸易代表格里尔(Jamieson Greer)会前曾表示，中美有望在明年1月10日协议到期前，两度短期延长关税上限协定。能否成事，尚待美国公布。
 
 標籤：中国、美国
+
+
+---
+### 特朗普：与习近平会晤时很少谈及台湾问题
+
+*2026-12-17 09:54*
+
+美国总统特朗普周三（12月16日）向路透社表示，他与中国国家主席习近平会晤期间很少讨论台湾问题。此前，中国方面在会晤通报中单方面援引特朗普有关台湾问题的表态。
+
+发表时间： 17/12/2026 - 10:54
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe90f3f0a-f8ae-11f1-8081-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
+
+12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。 © 路透社图片
+
+周二晚间，G20峰会结束后，特朗普与习近平在佛罗里达州共进晚餐。随后，中国外交部发布的会晤通报援引特朗普的话称：“特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动。”
+
+当路透社就此询问特朗普时，他回答说：“实际上，我们很少谈到台湾问题。”
+
+尽管美国与台湾没有正式外交关系，但根据美国法律，华盛顿有义务向台湾提供自卫所需的手段，同时也是台湾最重要的国际支持者。
+
+台湾当局周三对中国在特朗普与习近平会晤通报中提及台湾问题表示强烈不满。台湾陆委会表示，中国正利用国际场合“散布虚假叙事”。该委员会在一份声明中指出：“北京又在故技重施，企图利用美中领导人互动的场合，针对台湾问题发动认知战。”声明还称：“政府与美方保持密切联系，美方已多次重申其对台政策没有改变。中共的蓄意操弄最终将徒劳无功。”
+
+中国外交部周三被问及其通报中援引的特朗普涉台言论时表示，外交部已经发布了相关声明，没有其他信息可以补充。
+
+此外，台湾方面仍在等待特朗普批准一项价值140亿美元的新军售协议。特朗普今年5月曾表示，自己尚未就此作出决定。
+
+標籤：美国、台湾、中国、政治
 
 
 ---
@@ -3742,6 +3780,10 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 哥伦比亚一天两起攻击事件 至少13死2伤
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社波哥大22日电） 有关当局今天表示，哥伦比亚不同地区发生两起屠杀事件，至少13人丧生。
 
 两场屠杀分别发生在西北部的安迪奥奎亚（Antioquia）和西南部的考卡（Cauca）。
@@ -3769,29 +3811,3 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 黄之锋、周庭和林朗彦遭控涉嫌于去年6月21日「反送中」运动期间鼓动支持者包围香港警察总部，分别被控煽惑他人明知而参与未经批准的集结、组织未经批准的集结及明知而参与未经批准的集结罪。案件今早在西九龙裁判法院再度审讯。
 
 综合法庭的消息，黄之锋在庭上承认前两项罪名，否认明知而参与未经批准集结罪，结果获控方撤诉；林朗彦和周庭承认所有控罪。
-
-
----
-### 磋商期限逼近 WTO努力催生渔业补贴禁令 – 法国国际广播电台 - RFI
-
-*2020-11-23 06:35｜RFI - 法国国际广播电台*
-
-发表时间： 23/11/2020 - 07:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75" alt="磋商期限逼近 WTO努力催生渔业补贴禁令"></div><p align="center"><em>磋商期限逼近 WTO努力催生渔业补贴禁令</em></p>
-
-（法新社日内瓦22日电） 随着敲定协议的期限日渐接近，本身已问题丛生的世界贸易组织（WTO），现又得面临能否完成数十亿美元渔业补贴禁令的关键时刻。
-
-各方歧见仍在，特别是禁止渔业补贴会对开发中国家带来何种影响，成员国间仍意见不一；与此同时，过度捕捞仍继续危害着数以百万计人们赖以为生的海洋资源。
-
-相关协商2001年在杜哈（Doha）展开，联合国2015 提出永续发展目标（UN Sustainable Development Goals）后，增添协商须加紧脚步完成的必要。
-
-当时订出2020年底做为一个不具约束力的期限，要求根除渔业补贴以免助长非法、未报准和不受监督的捕捞，也盼能禁止恐助长滥捕量与能力的特定形式补贴，但允诺会对开发中和低开发国家提供特殊待遇。
-
-WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月时已开始着手一份保密性的工作文件，但据知悉协商的消息人士透露，相关工作仍受新型冠状病毒疫情与部分国家所累而延宕，包括印度、斯里兰卡、印尼和纳米比亚等，使得禁止渔业补贴协议能否赶在期限前敲定，仍在未定之天。
-
-加拿大英属哥伦比亚大学（University of British Columbia）学者苏迈拉（Ussif Rashid Sumaila）在一份外交圈时常引用的研究中指出，2018年全球渔业补贴达到354亿美元，其中220亿用于扩充渔船船队规模。
-
-联合国农粮组织（FAO）表示，2017年有1/3的商业渔获量是透过竭泽而渔的等级取得。
-
-2018年的全球渔获量则来史上新高的9640万吨，较过去3年的平均增加5.4%，增加主要在渔获量最高7国的海洋渔获。中国、印尼，秘鲁、印度、俄罗斯、美国、越南这7国的海洋渔获已占将近全球渔获的一半。

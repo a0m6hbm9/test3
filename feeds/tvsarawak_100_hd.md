@@ -132,66 +132,6 @@
 
 
 ---
-### 108 pikap bawa bantuan makanan serta pasukan perubatan ke pedalaman Baram
-
-*2026-12-17 14:05｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-17T214659.296.png&q=75"></div>
-
-BINTULU, 17 Dis: Sebanyak 108 kenderaan pacuan empat roda dari Sarawak, Sabah dan Brunei akan membawa bantuan makanan serta pasukan perubatan ke Long Aton, Ulu Tinjar, Baram, esok.
-
-Ahli Dewan Undangan Negeri (ADUN) Tanjong Batu, Johnny Pang Leong Ming berkata, misi menerusi Konvoi Amal Tanpa Sempadan Ke-13 itu bertujuan membantu penduduk pedalaman yang berdepan kesukaran mendapatkan bekalan keperluan asas dan perkhidmatan kesihatan.
-
-“Matlamat mereka adalah untuk membantu golongan rentan di kawasan pedalaman. Sebab itulah mereka membawa doktor daripada badan kebajikan serta menyediakan banyak bekalan makanan,” katanya ketika ditemui selepas majlis pelepasan konvoi itu di sini, hari ini.
-
-Konvoi yang dijadualkan memulakan perjalanan pada jam 6 pagi esok membawa 300 kilogram beras serta pelbagai barangan keperluan harian untuk diagihkan kepada penduduk.
-
-Pasukan perubatan Jabatan Kesihatan Negeri Sarawak turut menyertai misi itu bagi menyediakan pemeriksaan dan rawatan kesihatan percuma.
-
-Pang berkata, penduduk di kawasan berkenaan perlu menempuh perjalanan kira-kira tiga jam menaiki perahu panjang untuk mendapatkan rawatan perubatan.
-
-Katanya, keadaan jalan yang kurang memuaskan turut menyukarkan usaha membawa bekalan bantuan ke kawasan itu sehingga memerlukan penggunaan kenderaan pacuan empat roda.
-
-Beliau turut mengingatkan peserta supaya mengutamakan keselamatan dan mematuhi arahan ketua konvoi sepanjang perjalanan yang dijangka mengambil masa beberapa hari.
-
-Misi tahunan itu dilaksanakan dengan kerjasama Hope Place Kuching, Kelab 4×4 Bintulu dan Jabatan Kesihatan Negeri Sarawak.
-
-Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan individu tampil menghulurkan bantuan bagi menjayakan misi seumpama itu.
-
-“Saya berharap lebih banyak NGO tampil membantu. Kumpulan ini terdiri daripada individu yang prihatin dan mempunyai inisiatif yang baik untuk membantu masyarakat,” katanya.
-
-
----
-### Pemantauan risiko banjir kilat di SPS Kuala Lama dipertingkat
-
-*2026-12-17 14:18｜Mahathir Haroun*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-17T221613.225.png?w=1200&ssl=1&quality=75"></div>
-
-MUKAH, 17 Dis: Ahli Dewan Undangan Negeri (ADUN) Tellian, Royston Valentine turun padang meninjau keadaan kawasan penempatan penduduk di Skim Penempatan Semula (SPS) Kuala Lama susulan hujan berterusan sejak malam tadi.
-
-Pemantauan yang dilakukan pada pagi Khamis itu bertujuan menilai keadaan semasa kawasan berkenaan khususnya dalam menghadapi risiko banjir kilat sepanjang Monsun Timur Laut.
-
-Royston berkata, SPS Kuala Lama merupakan antara kawasan penempatan yang berkedudukan rendah di Mukah dan berisiko tinggi dilanda banjir kilat terutama ketika hujan lebat berterusan serta fenomena air pasang besar (king tide).
-
-“Keadaan ini memerlukan pemantauan berterusan kerana hujan lebat yang berlaku serentak dengan fenomena air pasang besar boleh meningkatkan risiko banjir kilat di kawasan berkenaan,” katanya.
-
-Beliau berkata, sebagai langkah mitigasi, projek di bawah peruntukan Program Transformasi Luar Bandar (RTP) DUN Tellian bagi 2026 yang melibatkan pembinaan crossover serta penggantian pembetung (culvert) di laluan masuk ke rumah penduduk telah siap dilaksanakan.
-
-Menurutnya, kerja penambahbaikan infrastruktur itu dilaksanakan secara berperingkat termasuk kerja berkaitan bagi meningkatkan kecekapan sistem saliran dan melancarkan aliran air.
-
-“Usaha ini diharap dapat mengurangkan risiko banjir kilat, meminimumkan kesan bencana serta meningkatkan tahap keselamatan dan kesejahteraan penduduk setempat,” ujarnya.
-
-Dalam pada itu, beliau mengingatkan penduduk supaya sentiasa berwaspada dan memantau paras air di kawasan kediaman masing-masing, selain mengikuti perkembangan cuaca serta amaran yang dikeluarkan pihak berkuasa.
-
-Penduduk juga dinasihatkan supaya tidak meredah kawasan yang ditenggelami air, memberi perhatian terhadap keselamatan kanak-kanak, warga emas dan golongan rentan serta segera berpindah ke tempat selamat sekiranya keadaan semakin membimbangkan.
-
-Royston berkata, usaha meningkatkan infrastruktur dan melaksanakan langkah mitigasi banjir akan terus diberi perhatian secara berperingkat, bukan sahaja di SPS Kuala Lama, malah di kampung-kampung lain yang turut berdepan masalah sama.
-
-“Keselamatan penduduk sentiasa menjadi keutamaan kita. Justeru, langkah pencegahan dan penambahbaikan infrastruktur perlu diteruskan bagi mengurangkan risiko bencana, lebih-lebih lagi ketika berdepan keadaan cuaca ekstrem yang tidak menentu,” jelasnya.-TVS
-
-
----
 ### Jumlah perwakilan Sabah, Sarawak di Parlimen akan ditambah - PM
 
 *2026-12-17 23:17｜更新：2026-12-17 23:17｜Bernama*
@@ -232,7 +172,7 @@ Beliau berkata hak untuk menerima 40 peratus hasil negeri itu perlu dibincangkan
 
 *2026-12-17 23:10｜更新：2026-12-17 23:51｜Bernama*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-18T070951.093.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T070951.093.jpg&q=75"></div>
 
 PUTRAJAYA, 18 Dis: Isu dasar berkaitan pengagihan gas di Sarawak telah selesai manakala rundingan Petroliam Nasional Bhd (Petronas) dan Petroleum Sarawak Bhd (Petros) mengenai perkara komersial masih dijalankan, kata Perdana Menteri Datuk Seri Anwar Ibrahim.
 
@@ -262,7 +202,7 @@ Perdana Menteri berkata Kerajaan Persekutuan mengiktiraf peranan dan keupayaan S
 
 *2026-12-17 23:47｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-07.23.41.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-07.23.41.jpeg&q=75"></div>
 
 KUCHING, 18 Dis: Lembaga Pengurusan Penyu Sarawak dicadang distruktur semula berikutan kekangan bidang kuasa untuk mengambil tindakan terhadap individu yang mengambil dan menjual telur penyu.
 
@@ -279,6 +219,58 @@ Katanya, ordinan dan undang-undang berkaitan juga perlu dikaji semula dengan ker
 Bagaimanapun, beliau menegaskan cadangan itu bukan bertujuan mengetepikan peranan lembaga berkenaan, sebaliknya memastikan kepakaran dan pengalaman petugas sedia ada terus dimanfaatkan.
 
 Katanya, kebajikan serta hak petugas termasuk gaji perlu dipelihara sekiranya penstrukturan semula itu dilaksanakan.
+
+
+---
+### Lelaki maut selepas tercampak dari pikap di Jalan Gedong
+
+*2026-12-18 03:27｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T103748.373.jpg&q=75"></div>
+
+SERIAN, 18 Dis: Seorang lelaki berusia 38 tahun maut selepas tercampak keluar dari pikap dalam kemalangan kendiri di Jalan Gedong dekat sini, hari ini.
+
+Mangsa, Mohamad Yusof Ahwan, ditemukan tidak sedarkan diri di dalam parit berhampiran lokasi kejadian selepas dipercayai tercampak keluar dari kenderaan terbabit.
+
+Menurut Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.17 pagi.
+
+“Pasukan dari Balai Bomba dan Penyelamat (BBP) Serian tiba di lokasi pada jam 7.38 pagi dengan sembilan anggota.
+
+“Mangsa dikeluarkan dari parit menggunakan pengusung sebelum diserahkan kepada petugas Kementerian Kesihatan Malaysia (KKM) untuk pemeriksaan lanjut,” kata kenyataan itu.
+
+Bagaimanapun, mangsa disahkan meninggal dunia oleh pihak KKM sebelum mayat diserahkan kepada pihak polis untuk tindakan selanjutnya.
+
+Operasi turut mendapat bantuan lima anggota polis dan dua petugas KKM.
+
+
+---
+### Tiga wanita Bangladesh diselamatkan selepas dikurung, dipaksa melacur
+
+*2026-12-17 23:40｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-07.33.50.jpeg&q=75"></div>
+
+JOHOR BAHRU, 18 Dis: Tiga wanita warga Bangladesh yang ditawarkan pekerjaan sebagai pembantu rumah di Malaysia diselamatkan selepas dipercayai menjadi mangsa sindiket pemerdagangan orang yang memaksa mereka menjalankan kegiatan pelacuran.
+
+Mangsa berusia antara 19 hingga 32 tahun itu diselamatkan dalam operasi Jabatan Siasatan Jenayah (JSJ) Kontinjen Johor yang turut membawa kepada penahanan empat lelaki warga Bangladesh berusia antara 28 hingga 38 tahun.
+
+Ketua Polis Johor, Datuk Ab Rahaman Arsad berkata, siasatan mendapati sindiket berkenaan memperdaya mangsa dengan tawaran pekerjaan sebagai pembantu rumah, selain menguruskan dokumen perjalanan dan tiket penerbangan mereka ke Malaysia.
+
+“Bagaimanapun, sebaik tiba di negara ini, kesemua mangsa dibawa ke sebuah rumah di kawasan ladang ternakan sebelum dikurung dan dipaksa melacur,” katanya dalam kenyataan semalam.
+
+Beliau berkata, polis turut merampas 34 keping kondom, lapan telefon bimbit pelbagai jenama, tujuh pasport dan wang tunai RM1,440.
+
+Ab Rahaman berkata, kertas siasatan telah dilengkapkan dan dirujuk kepada Pejabat Timbalan Pendakwa Raya Negeri Johor sebelum arahan pertuduhan dikeluarkan.
+
+Menurutnya, keempat-empat suspek akan didakwa mengikut Seksyen 12 Akta Antipemerdagangan Orang dan Antipenyeludupan Migran 2007 (ATIPSOM).
+
+“Dua daripada suspek turut berdepan pertuduhan tambahan mengikut Seksyen 15(1)(c) Akta Imigresen 1959/63, manakala seorang lagi menghadapi pertuduhan tambahan mengikut Seksyen 6(1)(c) akta yang sama.
+
+“Kesemua suspek dihadapkan ke Mahkamah Sesyen Pengerang hari ini bagi menghadapi pertuduhan berkenaan,” katanya.
+
+Dalam pada itu, Ab Rahaman berkata, polis akan terus mempergiat usaha membanteras kegiatan pemerdagangan orang dan mengambil tindakan terhadap semua pihak yang terbabit, termasuk mereka yang bersubahat atau membantu kegiatan berkenaan.
+
+Beliau turut menasihatkan orang ramai supaya menyemak kesahihan tawaran pekerjaan, khususnya di luar negara, bagi mengelakkan diri daripada menjadi mangsa eksploitasi.- TVS
 
 
 ---
@@ -460,7 +452,7 @@ Katanya, kebajikan serta hak petugas termasuk gaji perlu dipelihara sekiranya pe
 
 *2026-12-18 07:01｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-18T070951.093.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T070951.093.jpg&q=75"></div>
 
 （布城18日讯）首相拿督斯里安华表示，砂天然气分配的政策问题已获解决，而国油公司（PETRONAS）与砂石油公司（PETROS）仍在就商业事宜进行谈判。
 
@@ -526,7 +518,7 @@ Katanya, kebajikan serta hak petugas termasuk gaji perlu dipelihara sekiranya pe
 
 *2026-12-17 11:18｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/TB_Polis-Thailand-Rampas-Syabu_SINAR-HARIAN.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FTB_Polis-Thailand-Rampas-Syabu_SINAR-HARIAN.webp&q=75"></div>
 
 （曼谷17日讯）泰国警方在曼谷展开扫毒行动，逮捕3名马来西亚籍男子，并起获重达148公斤冰毒及其他涉案资产，总值估计达1900万泰铢（约230万令吉）。
 

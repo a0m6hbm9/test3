@@ -1,3 +1,19 @@
+### https://www.facebook.com/share/r/19tjo1TePk/
+
+*2026-12-18 14:11｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/19tjo1TePk/
+
+
+---
+### https://vt.tiktok.com/ZSGCwWNpJ/
+
+*2026-12-18 14:00｜Cofacts 真的假的（社群查核資料）*
+
+https://vt.tiktok.com/ZSGCwWNpJ/
+
+
+---
 ### 所有審核通過後
 
 *2026-12-18 13:26｜Cofacts 真的假的（社群查核資料）*
@@ -1373,75 +1389,3 @@ https://line.rkjkkj1.cn/play/?course_id=19&ref=111111
 *2026-12-18 00:16｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1ATHsNssJQ/?mibextid=wwXIfr
-
-
----
-### https://youtu.be/6iOHgqxPRqA?si=jYhJkA64jYX8OVLu
-
-*2026-12-18 00:03｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/6iOHgqxPRqA?si=jYhJkA64jYX8OVLu
-
-
----
-### 大量開發準客戶名單
-
-*2026-12-17 23:49｜Cofacts 真的假的（社群查核資料）*
-
-大量開發準客戶名單
-
-<99+ 6-小騎...(436) Q
-
-31
-
-+
-
-AI陌生開發實戰課
-
-業績與團隊快速翻倍
-
-(A)
-
-GAB
-
-精準找客戶AI自動獲客業績翻倍
-
-立即免費報名!心
-
-【AI 陌生開發實戰課】業績與團
-
-隊快速倍增
-
-揭秘一套 24小時自動運作的陌生開
-
-發系統:每天自動獲取 50+ 高意願…
-
-【解鎖AI超能力實戰講
-
-座】
-
-揭秘如何用 AI 搭建「自
-
-動化過濾」的精準獲客系
-
-統!
-
-即使您沒有人脈、是新
-
-手,沒有名單或網絡營銷
-
-經驗,也能快速學會相關
-
-技巧,輕鬆上手!
-
-搶先報名!免費課程
-
-https://
-
-360originai.com/
-
-unlock-ai
-
-Aa
-
-凌晨4:07

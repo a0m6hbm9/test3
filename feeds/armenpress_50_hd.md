@@ -1,8 +1,30 @@
+### Mehr媒体集团首席执行官祝贺亚美尼亚国家通讯社成立108周年
+
+*2026-12-18 17:08*
+
+Mehr媒体集团首席执行官祝贺亚美尼亚国家通讯社成立108周年
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FpHZbPPmgQZlRH04FWZD3Cyg2zvjzSszFysm3ZgzZ.webp&q=75" alt="Mehr媒体集团首席执行官祝贺亚美尼亚国家通讯社成立108周年"></div>
+
+Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚通讯社成立108周年之际，向亚美尼亚国家通讯社社长安妮.纳扎里扬发去贺信。
+
+“在《阿尔门新闻媒体》通讯社成立108周年之际，我谨向您和整个亚美尼亚通讯社团队致以最热烈的祝贺，庆祝这一重要里程碑。
+
+多年来，“阿尔门新闻媒体”通讯社在亚美尼亚媒体格局中确立了重要地位，为新闻事业和国际媒体交流作出了贡献。
+
+作为拥有悠久历史和文化联系的邻国，伊朗和亚美尼亚保持着友好关系。我们相信，媒体合作可以在进一步加强这些联系和促进两国人民相互理解方面发挥建设性作用。
+
+我们高度重视“阿尔门新闻媒体”通讯社与Mehr媒体集团之间的合作，并希望在未来几年进一步发展我们的专业关系。
+
+祝您和整个亚美尼亚通讯社团队继续取得成功，”在贺信中说。
+
+
+---
 ### 国民议会议长与联合国儿童基金会代表讨论了一些问题
 
 *2026-12-18 16:06*
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/18/O1kpgXSQX0QezUYyNvaa4ghOVZ6I3KLqeTP8mwqu.webp?w=1200&ssl=1&quality=75" alt="国民议会议长与联合国儿童基金会代表讨论了一些问题"></div><p align="center"><em>国民议会议长与联合国儿童基金会代表讨论了一些问题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FO1kpgXSQX0QezUYyNvaa4ghOVZ6I3KLqeTP8mwqu.webp&q=75" alt="国民议会议长与联合国儿童基金会代表讨论了一些问题"></div><p align="center"><em>国民议会议长与联合国儿童基金会代表讨论了一些问题</em></p>
 
 议会议长鲁本.鲁比尼扬今天会见了联合国儿童基金会驻亚美尼亚代表加桑.哈利勒。议会其他代表和联合国儿童基金会驻亚美尼亚国家办事处代表也出席了会晤。
 
@@ -16,6 +38,28 @@
 
 
 ---
+### 新宪法最重要的信息之一是亚美尼亚国家的持久延续理念：帕什尼扬
+
+*2026-12-18 16:06*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FRwckPLl5Fm6y4223cYbKmKIekYxhHwHfDZnNJ8hV.webp&q=75" alt="新宪法最重要的信息之一是亚美尼亚国家的持久延续理念：帕什尼扬"></div><p align="center"><em>新宪法最重要的信息之一是亚美尼亚国家的持久延续理念：帕什尼扬</em></p>
+
+亚美尼亚总理尼科尔.帕什尼扬表示，新宪法草案的最重要的信息之一是亚美尼亚国家延续性的理念。
+
+“通过新宪法是为了国家的延续，也就是说，为了我们始终拥有一个国家，亚美尼亚始终作为一个国家存在。总的来说，我们不断强调我们几个世纪以来没有国家，这是一种消极表述，而我们没有强调我们必须几个世纪都拥有国家，这是一种积极表述。这正是宪法带入我们现实的积极表述，””他在脸书发布的视频中说。
+
+他接着说，拥有持久国家的理念必须成为公民思维和日常生活的一部分。
+
+“那么如何拥有一个国家？当然，这是一个非常多层次和复杂的问题，但持久国家首先是通过思考它来实现的，首先是通过在我们的大脑、心灵和灵魂中拥有持久国家的理念来实现的。拥有持久国家必须成为我们基因中的思维方式，必须成为我们日常生活的一部分，必须成为我们生活中的一种存在，”他强调。
+
+帕什尼扬指出，新宪法草案的序言确立了拥有持久国家并将其代代相传的战略愿景。
+
+“这也是通过新宪法之所以重要的原因。通过对新宪法投赞成票，每位公民都确认自己支持拥有持久国家的愿景和理念，”总理说。
+
+据他所说，即使在日常问题的条件下，也必须铭记子孙后代、亚美尼亚人民、国家地位和自由的持久延续。
+
+
+---
 ### 安全委员会秘书会见了欧盟特别代表玛格达莱娜.格罗诺
 
 *2026-12-18 16:05*
@@ -24,7 +68,7 @@
 
 安全委员会秘书会见了欧盟特别代表玛格达莱娜.格罗诺
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/18/co2aUxCZCLpe06rd1sHXHXfMw6TLJjt1EWOyTgdB.webp?w=1200&ssl=1&quality=75" alt="安全委员会秘书会见了欧盟特别代表玛格达莱娜.格罗诺"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2Fco2aUxCZCLpe06rd1sHXHXfMw6TLJjt1EWOyTgdB.webp&q=75" alt="安全委员会秘书会见了欧盟特别代表玛格达莱娜.格罗诺"></div>
 
 亚美尼亚安全委员会秘书阿伦·西蒙尼扬于12月18日会见了欧盟南高加索及格鲁吉亚危机问题特别代表玛格达莱娜.格罗诺。
 
@@ -38,7 +82,7 @@
 
 帕什尼扬称开放亚美尼亚-土耳其边境的路线图已经商定
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/17/r0dv33C7OZQvHbx88uXWkFPTZECeeKVH24rth3rk.webp?w=1200&ssl=1&quality=75" alt="帕什尼扬称开放亚美尼亚-土耳其边境的路线图已经商定"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2Fr0dv33C7OZQvHbx88uXWkFPTZECeeKVH24rth3rk.webp&q=75" alt="帕什尼扬称开放亚美尼亚-土耳其边境的路线图已经商定"></div>
 
 总理尼科尔.帕什尼扬在评论土耳其加入《特朗普国际和平与繁荣之路协议宣言》时表示，开放亚美尼亚与土耳其之间边境的路线图已经商定。
 
@@ -54,7 +98,7 @@
 
 *2026-12-17 15:08*
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/17/DNLSykkscmans8sV0bKZh7zTfZb0lCe5mjITmGEv.webp?w=1200&ssl=1&quality=75" alt="帕什尼扬称埃尔多安在“特朗普之路”宣言上的签名确认了土耳其承认亚美尼亚边界"></div><p align="center"><em>帕什尼扬称埃尔多安在“特朗普之路”宣言上的签名确认了土耳其承认亚美尼亚边界</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FDNLSykkscmans8sV0bKZh7zTfZb0lCe5mjITmGEv.webp&q=75" alt="帕什尼扬称埃尔多安在“特朗普之路”宣言上的签名确认了土耳其承认亚美尼亚边界"></div><p align="center"><em>帕什尼扬称埃尔多安在“特朗普之路”宣言上的签名确认了土耳其承认亚美尼亚边界</em></p>
 
 总理尼科尔.帕什尼扬将土耳其总统雷杰普.塔伊普.埃尔多安在《特朗普国际和平与繁荣之路协议宣言》上的签名描述为土耳其承认亚美尼亚的边界和领土完整。
 
@@ -74,7 +118,7 @@
 
 帕什尼扬强调加快在休尼克地区划界以启动TRIPP建设的重要性
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/17/NiRgXneWGgzaY9J7GCOFchs5srnhncvgZ2oB6P3i.webp?w=1200&ssl=1&quality=75" alt="帕什尼扬强调加快在休尼克地区划界以启动TRIPP建设的重要性"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FNiRgXneWGgzaY9J7GCOFchs5srnhncvgZ2oB6P3i.webp&q=75" alt="帕什尼扬强调加快在休尼克地区划界以启动TRIPP建设的重要性"></div>
 
 总理尼科尔.帕什尼扬表示，休尼克地区与伊朗接壤的亚美尼亚-阿塞拜疆边境路段必须尽快划定，以便开始建设TRIPP基础设施。
 
@@ -90,7 +134,7 @@
 
 总理预计到2027年初将明确亚美尼亚铁路的未来管理问题
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/17/FD6s5g9FOMC8eHlbHGIKyzcLFLeZgXnVQ0OdYjoL.webp?w=1200&ssl=1&quality=75" alt="总理预计到2027年初将明确亚美尼亚铁路的未来管理问题"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FFD6s5g9FOMC8eHlbHGIKyzcLFLeZgXnVQ0OdYjoL.webp&q=75" alt="总理预计到2027年初将明确亚美尼亚铁路的未来管理问题"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬表示，关于亚美尼亚铁路网未来管理问题，到2027年1月底或2月初可能会有更明确的答案。
 
@@ -108,7 +152,7 @@
 
 *2026-12-17 15:07*
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/17/NA9h5PFAI6xLucEV8TmXHXuHJF3l5N1ZaPW18hcD.webp?w=1200&ssl=1&quality=75" alt="帕什尼扬直到迈阿密才收到土耳其参与“特朗普之路”宣言的确认"></div><p align="center"><em>帕什尼扬直到迈阿密才收到土耳其参与“特朗普之路”宣言的确认</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FNA9h5PFAI6xLucEV8TmXHXuHJF3l5N1ZaPW18hcD.webp&q=75" alt="帕什尼扬直到迈阿密才收到土耳其参与“特朗普之路”宣言的确认"></div><p align="center"><em>帕什尼扬直到迈阿密才收到土耳其参与“特朗普之路”宣言的确认</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬在记者简报会上介绍了围绕土耳其参与的谈判情况。亚美尼亚方面直到迈阿密才收到确认，即土耳其也将签署“特朗普之路”宣言。
 
@@ -132,7 +176,7 @@
 
 格鲁吉亚不考虑加入“3+3”区域平台的可能性：外交部长
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/17/tFizGHdByIiEln4AxlsNTKn0J8fkpL82LGAwZ0QG.webp?w=1200&ssl=1&quality=75" alt="格鲁吉亚不考虑加入“3+3”区域平台的可能性：外交部长"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FtFizGHdByIiEln4AxlsNTKn0J8fkpL82LGAwZ0QG.webp&q=75" alt="格鲁吉亚不考虑加入“3+3”区域平台的可能性：外交部长"></div>
 
 格鲁吉亚不考虑加入“3+3”区域平台的可能性。
 
@@ -152,7 +196,7 @@
 
 总理尼科尔·帕什尼扬表示，亚美尼亚已与哈萨克斯坦就TRIPP亚美尼亚段的投资进行了初步讨论，但尚未作出最终决定。亚美尼亚国家通讯社在新闻简报会上询问帕什尼扬总理有关投资规模和时限以及待建基础设施的所有权问题。“我们谈论的是投资TRIPP的意愿。我们已与哈萨克斯坦进行了初步讨论，但尚未就此问题作出最终决定。正如我已经说过的，愿意投资的国家和公司数量相当多，我们需要
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/17/YV0x30WcX3m9Dk0fyWZtCT084TNJ6fVjApI8oAah.webp?w=1200&ssl=1&quality=75" alt="亚美尼亚与哈萨克斯坦初步讨论了在TRIPP亚美尼亚段投资的可能性"></div><p align="center"><em>亚美尼亚与哈萨克斯坦初步讨论了在TRIPP亚美尼亚段投资的可能性</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FYV0x30WcX3m9Dk0fyWZtCT084TNJ6fVjApI8oAah.webp&q=75" alt="亚美尼亚与哈萨克斯坦初步讨论了在TRIPP亚美尼亚段投资的可能性"></div><p align="center"><em>亚美尼亚与哈萨克斯坦初步讨论了在TRIPP亚美尼亚段投资的可能性</em></p>
 
 总理尼科尔·帕什尼扬表示，亚美尼亚已与哈萨克斯坦就TRIPP亚美尼亚段的投资进行了初步讨论，但尚未作出最终决定。
 
@@ -174,7 +218,7 @@
 
 格鲁吉亚外长表示，TRIPP不会危及格鲁吉亚的过境作用
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/17/qMDUjBJMHydHY8Y4YFdXchqJuZUuiPnCDnzPd5n1.webp?w=1200&ssl=1&quality=75" alt="格鲁吉亚外长表示，TRIPP不会危及格鲁吉亚的过境作用"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FqMDUjBJMHydHY8Y4YFdXchqJuZUuiPnCDnzPd5n1.webp&q=75" alt="格鲁吉亚外长表示，TRIPP不会危及格鲁吉亚的过境作用"></div>
 
 格鲁吉亚副总理兼外交部长玛卡.博乔里什维利表示，TRIPP项目的发展不会危及格鲁吉亚的过境重要性，相反，可能会增加整个地区的潜力和吸引力。
 
@@ -198,7 +242,7 @@
 
 “和平十字路口”进入实际实施阶段：帕什尼扬谈在美国签署的关于TRIPP的宣言
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/17/rp38smH3RJSn5o5d6c1RhGd2lVUk5Fw91gvqFN2M.webp?w=1200&ssl=1&quality=75" alt="“和平十字路口”进入实际实施阶段：帕什尼扬谈在美国签署的关于TRIPP的宣言"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2Frp38smH3RJSn5o5d6c1RhGd2lVUk5Fw91gvqFN2M.webp&q=75" alt="“和平十字路口”进入实际实施阶段：帕什尼扬谈在美国签署的关于TRIPP的宣言"></div>
 
 总理尼科尔·帕什尼扬表示，通过签署特朗普国际和平与繁荣之路协议宣言，亚美尼亚正成为国际运输路线的关键组成部分。
 
@@ -212,7 +256,7 @@
 
 亚美尼亚政府确定参与成立TRIPP开发公司
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/17/dUm4tROxTYnyxGl5oWLDV4lN9qOfEBpr5oCpA5wD.webp?w=1200&ssl=1&quality=75" alt="亚美尼亚政府确定参与成立TRIPP开发公司"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FdUm4tROxTYnyxGl5oWLDV4lN9qOfEBpr5oCpA5wD.webp&q=75" alt="亚美尼亚政府确定参与成立TRIPP开发公司"></div>
 
 亚美尼亚政府在12月17日的内阁会议上通过相应决定，正式确定亚美尼亚政府参与成立TRIPP开发封闭式股份公司。相关决定被列入亚美尼亚内阁会议的同意议程。
 
@@ -232,7 +276,7 @@
 
 *2026-12-16 11:38*
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/16/Yska9BUKQArTDeZw2bkhEcTNkX6ugBBsncdiWDGX.webp?w=1200&ssl=1&quality=75" alt="国际权威媒体关注了尼科尔.帕什尼扬在G20期间在社交媒体上的活跃表现"></div><p align="center"><em>国际权威媒体关注了尼科尔.帕什尼扬在G20期间在社交媒体上的活跃表现</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F16%2FYska9BUKQArTDeZw2bkhEcTNkX6ugBBsncdiWDGX.webp&q=75" alt="国际权威媒体关注了尼科尔.帕什尼扬在G20期间在社交媒体上的活跃表现"></div><p align="center"><em>国际权威媒体关注了尼科尔.帕什尼扬在G20期间在社交媒体上的活跃表现</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬在迈阿密G20峰会期间发布的社交媒体帖子走红全球，引起主要国际媒体关注。
 
@@ -256,7 +300,7 @@ BBC新闻发布了帕什尼扬拍摄的一段视频，他在视频中带粉丝�
 
 TRIPP的扩展是一项历史性进展：帕什尼扬
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/vqRuCikdYbXc5vVyIb3wyy35CHZ7DGhUtwqtOa9K.webp?w=1200&ssl=1&quality=75" alt="TRIPP的扩展是一项历史性进展：帕什尼扬"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FvqRuCikdYbXc5vVyIb3wyy35CHZ7DGhUtwqtOa9K.webp&q=75" alt="TRIPP的扩展是一项历史性进展：帕什尼扬"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬在该项目宣言签署仪式上将“特朗普国际和平与繁荣之路”（TRIPP）的扩展描述为历史性进展。他表示，TRIPP仍然是亚美尼亚与美国之间的双边项目，阿塞拜疆、土耳其、哈萨克斯坦和乌兹别克斯坦加入了该倡议。
 
@@ -272,7 +316,7 @@ TRIPP的扩展是一项历史性进展：帕什尼扬
 
 *2026-12-16 09:54*
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/ICq5you09OE/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FICq5you09OE%2Fhqdefault.jpg&q=75"></div>
 
 
 ---
@@ -282,7 +326,7 @@ TRIPP的扩展是一项历史性进展：帕什尼扬
 
 哈萨克斯坦和乌兹别克斯坦承诺向TRIPP投资超过3.5亿美元
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/mYMsnYUaIXZwHGXXNJOMwD6QFWl3cXxa2DTMyIlx.webp?w=1200&ssl=1&quality=75" alt="哈萨克斯坦和乌兹别克斯坦承诺向TRIPP投资超过3.5亿美元"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FmYMsnYUaIXZwHGXXNJOMwD6QFWl3cXxa2DTMyIlx.webp&q=75" alt="哈萨克斯坦和乌兹别克斯坦承诺向TRIPP投资超过3.5亿美元"></div>
 
 美国总统唐纳德.特朗普在《特朗普国际和平与繁荣之路宣言》签署仪式上表示，哈萨克斯坦和乌兹别克斯坦已承诺向“特朗普国际和平与繁荣之路”（TRIPP）投资超过3.5亿美元。
 
@@ -300,7 +344,7 @@ TRIPP的扩展是一项历史性进展：帕什尼扬
 
 阿拉拉特.米尔佐扬在迈阿密与阿塞拜疆、乌兹别克斯坦和土耳其同行进行了接触
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/16/Qk5W16rpRdhswRn6jl4RUzhNGjqPHmHo6EpNnDnk.webp?w=1200&ssl=1&quality=75" alt="阿拉拉特.米尔佐扬在迈阿密与阿塞拜疆、乌兹别克斯坦和土耳其同行进行了接触"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F16%2FQk5W16rpRdhswRn6jl4RUzhNGjqPHmHo6EpNnDnk.webp&q=75" alt="阿拉拉特.米尔佐扬在迈阿密与阿塞拜疆、乌兹别克斯坦和土耳其同行进行了接触"></div>
 
 亚美尼亚外交部新闻稿称，作为总理尼科尔.帕什尼扬率领的G20峰会代表团成员的外交与国际贸易部长阿拉拉特.米尔佐扬在迈阿密与阿塞拜疆、乌兹别克斯坦和土耳其同行进行了接触。
 
@@ -312,7 +356,7 @@ TRIPP的扩展是一项历史性进展：帕什尼扬
 
 哈萨克斯坦公司愿意为TRIPP建设铁路和公路
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/6RS4tSYqqw05rNwX8OPqAs2PxYtuqNoNYgbA8tQt.webp?w=1200&ssl=1&quality=75" alt="哈萨克斯坦公司愿意为TRIPP建设铁路和公路"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2F6RS4tSYqqw05rNwX8OPqAs2PxYtuqNoNYgbA8tQt.webp&q=75" alt="哈萨克斯坦公司愿意为TRIPP建设铁路和公路"></div>
 
 哈萨克斯坦总统卡西姆-若马尔特.托卡耶夫在《特朗普国际和平与繁荣之路》宣言签署仪式上表示，哈萨克斯坦准备在阿斯塔纳开设一个区域办事处，以协调参与“特朗普国际和平与繁荣之路”（TRIPP）项目的所有利益相关方的工作。
 
@@ -326,7 +370,7 @@ TRIPP的扩展是一项历史性进展：帕什尼扬
 
 乌兹别克斯坦将通过TRIPP每年运输至少100万吨货物
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/BCR9962infUQ6BumSvRuPQzH8vN31lxEuI0wIbpN.webp?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦将通过TRIPP每年运输至少100万吨货物"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FBCR9962infUQ6BumSvRuPQzH8vN31lxEuI0wIbpN.webp&q=75" alt="乌兹别克斯坦将通过TRIPP每年运输至少100万吨货物"></div>
 
 乌兹别克斯坦总统沙夫卡特.米尔济约耶夫在《特朗普国际和平与繁荣之路》宣言签署仪式上表示，乌兹别克斯坦准备为实施“特朗普国际和平与繁荣之路”（TRIPP）作出重要贡献。
 
@@ -342,7 +386,7 @@ TRIPP的扩展是一项历史性进展：帕什尼扬
 
 TRIPP在许多方面与土耳其长期以来对区域交通联系的愿景相一致：埃尔多安
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/9nuj0W4Pp5NedsUkN9IqgIor9DMExEp3FWBNzOUh.webp?w=1200&ssl=1&quality=75" alt="TRIPP在许多方面与土耳其长期以来对区域交通联系的愿景相一致：埃尔多安"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2F9nuj0W4Pp5NedsUkN9IqgIor9DMExEp3FWBNzOUh.webp&q=75" alt="TRIPP在许多方面与土耳其长期以来对区域交通联系的愿景相一致：埃尔多安"></div>
 
 土耳其总统雷杰普.塔伊普.埃尔多安对“特朗普国际和平与繁荣之路”（TRIPP）项目表示支持，强调该项目对加强南高加索地区和平与合作的重要性。
 
@@ -356,7 +400,7 @@ TRIPP在许多方面与土耳其长期以来对区域交通联系的愿景相一
 
 *2026-12-16 09:54*
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/mQGVJWRtn88peRQiH7OaRvtX0UxgtVNLgUaE5U6F.webp?w=1200&ssl=1&quality=75" alt="唐纳德.特朗普被授予亚美尼亚最高国家荣誉——荣耀勋章"></div><p align="center"><em>唐纳德.特朗普被授予亚美尼亚最高国家荣誉——荣耀勋章</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FmQGVJWRtn88peRQiH7OaRvtX0UxgtVNLgUaE5U6F.webp&q=75" alt="唐纳德.特朗普被授予亚美尼亚最高国家荣誉——荣耀勋章"></div><p align="center"><em>唐纳德.特朗普被授予亚美尼亚最高国家荣誉——荣耀勋章</em></p>
 
 亚美尼亚总理办公室表示，美国总统唐纳德.特朗普因对加强和发展亚美尼亚与美国之间长期友谊以及扩大和深化两国合作的重大个人贡献，根据亚美尼亚总统瓦哈根.哈恰图良的法令被授予“荣耀勋章”。
 
@@ -382,7 +426,7 @@ TRIPP最初是一个区域项目，现在正在成为一个全球项目。这是
 
 *2026-12-16 09:53*
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/16/mcocrqGgPqRgdd9LSkyhhLXh5iB8nFsmjUO7Dr8q.webp?w=1200&ssl=1&quality=75" alt="亚美尼亚总理在迈阿密会见了法国总统"></div><p align="center"><em>亚美尼亚总理在迈阿密会见了法国总统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F16%2FmcocrqGgPqRgdd9LSkyhhLXh5iB8nFsmjUO7Dr8q.webp&q=75" alt="亚美尼亚总理在迈阿密会见了法国总统"></div><p align="center"><em>亚美尼亚总理在迈阿密会见了法国总统</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬与法国总统埃马纽埃尔.马克龙在迈阿密G20峰会框架内举行了会晤。
 
@@ -400,7 +444,7 @@ TRIPP最初是一个区域项目，现在正在成为一个全球项目。这是
 
 尼科尔.帕什尼扬参加了G20框架内的工作会议
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/16/1k8unPjrfZ3FLXTuueILBzn8WdSB7IdWDpWkJB8t.webp?w=1200&ssl=1&quality=75" alt="尼科尔.帕什尼扬参加了G20框架内的工作会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F16%2F1k8unPjrfZ3FLXTuueILBzn8WdSB7IdWDpWkJB8t.webp&q=75" alt="尼科尔.帕什尼扬参加了G20框架内的工作会议"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬与美国总统唐纳德.特朗普和其他G20领导人一起参加了在迈阿密G20领导人峰会期间举行的题为“能源充裕”和“创新”的工作会议。
 
@@ -414,7 +458,7 @@ TRIPP最初是一个区域项目，现在正在成为一个全球项目。这是
 
 在G20框架内签约了《特朗普国际和平与繁荣之路宣言》
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/Tin1iCMqUy1RpSaSpmaTvyDh7WdY6xdsTvkz6jcY.webp?w=1200&ssl=1&quality=75" alt="在G20框架内签约了《特朗普国际和平与繁荣之路宣言》"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FTin1iCMqUy1RpSaSpmaTvyDh7WdY6xdsTvkz6jcY.webp&q=75" alt="在G20框架内签约了《特朗普国际和平与繁荣之路宣言》"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬、美国总统唐纳德.特朗普、阿塞拜疆总统伊利哈姆.阿利耶夫、土耳其总统雷杰普.塔伊普.埃尔多安、哈萨克斯坦总统卡西姆-若马尔特.托卡耶夫和乌兹别克斯坦总统沙夫卡特.米尔济约耶夫在G20峰会框架内签署了《特朗普国际和平与繁荣之路宣言》。
 
@@ -430,7 +474,7 @@ TRIPP（“特朗普国际和平与繁荣之路”）亚美尼亚-美国项目�
 
 *2026-12-15 19:24*
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yvrrdGdFM8g/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FyvrrdGdFM8g%2Fhqdefault.jpg&q=75"></div>
 
 签约关于在中亚和南高加索建立和平与繁荣的协议
 
@@ -442,7 +486,7 @@ TRIPP（“特朗普国际和平与繁荣之路”）亚美尼亚-美国项目�
 
 阿拉拉特.米尔佐扬与克里斯托弗.兰道讨论了与亚美尼亚-美国伙伴关系议程相关的问题
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/p4dK0u1QmbctMYPu9k4FTPlAMIDPJcHovmtkBosg.webp?w=1200&ssl=1&quality=75" alt="阿拉拉特.米尔佐扬与克里斯托弗.兰道讨论了与亚美尼亚-美国伙伴关系议程相关的问题"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2Fp4dK0u1QmbctMYPu9k4FTPlAMIDPJcHovmtkBosg.webp&q=75" alt="阿拉拉特.米尔佐扬与克里斯托弗.兰道讨论了与亚美尼亚-美国伙伴关系议程相关的问题"></div>
 
 亚美尼亚外交与国际贸易部长阿拉拉特.米尔佐扬在迈阿密G20峰会期间会见了美国副国务卿克里斯托弗.兰道。
 
@@ -456,7 +500,7 @@ TRIPP（“特朗普国际和平与繁荣之路”）亚美尼亚-美国项目�
 
 帕什尼扬高度评价在迈阿密与哈萨克斯坦总统的会晤
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/U94YWhYaoZ93VOVQuWHrgFmgIBwNmWQgBX19Dx71.webp?w=1200&ssl=1&quality=75" alt="帕什尼扬高度评价在迈阿密与哈萨克斯坦总统的会晤"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FU94YWhYaoZ93VOVQuWHrgFmgIBwNmWQgBX19Dx71.webp&q=75" alt="帕什尼扬高度评价在迈阿密与哈萨克斯坦总统的会晤"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬称赞他在迈阿密G20峰会期间与哈萨克斯坦总统卡西姆-若马尔特.托卡耶夫的会晤“非常出色”。
 
@@ -472,7 +516,7 @@ TRIPP（“特朗普国际和平与繁荣之路”）亚美尼亚-美国项目�
 
 亚美尼亚中央银行将政策利率上调0.25个百分点至7.25%
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/oqxq9VSyJIRZefYBYc5Uqvn9wh3UZYWcHrkzX44k.webp?w=1200&ssl=1&quality=75" alt="亚美尼亚中央银行将政策利率上调0.25个百分点至7.25%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2Foqxq9VSyJIRZefYBYc5Uqvn9wh3UZYWcHrkzX44k.webp&q=75" alt="亚美尼亚中央银行将政策利率上调0.25个百分点至7.25%"></div>
 
 亚美尼亚中央银行理事会在2026年12月15日的会议上决定将提高政策利率至7.25%。
 
@@ -484,7 +528,7 @@ TRIPP（“特朗普国际和平与繁荣之路”）亚美尼亚-美国项目�
 
 *2026-12-15 10:33*
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/22dGIfHaW2Svq5R3II5cYFxso9heISOX9ii70b9M.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2F22dGIfHaW2Svq5R3II5cYFxso9heISOX9ii70b9M.webp&q=75"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬在G20峰会框架内于马拉戈庄园举行的招待会上发布了一段与美国总统唐纳德.特朗普的视频。
 
@@ -500,7 +544,7 @@ TRIPP（“特朗普国际和平与繁荣之路”）亚美尼亚-美国项目�
 
 亚美尼亚总理出席了以唐纳德.特朗普名义举行的正式晚宴
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/DdMbVGbWRTKBRpiBguHvXVhFdbBhBCY8CNf2Laxv.webp?w=1200&ssl=1&quality=75" alt="亚美尼亚总理出席了以唐纳德.特朗普名义举行的正式晚宴"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FDdMbVGbWRTKBRpiBguHvXVhFdbBhBCY8CNf2Laxv.webp&q=75" alt="亚美尼亚总理出席了以唐纳德.特朗普名义举行的正式晚宴"></div>
 
 总理办公室在声明中表示，亚美尼亚总理尼科尔.帕什尼扬出席了美国总统唐纳德.特朗普为出席G20峰会的代表团团长举办的正式晚宴。
 
@@ -510,7 +554,7 @@ TRIPP（“特朗普国际和平与繁荣之路”）亚美尼亚-美国项目�
 
 *2026-12-15 10:32*
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/fdy2V23aiRwpBLAaG7Nfk7uRjLMqnrWkj7MnJLCO.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2Ffdy2V23aiRwpBLAaG7Nfk7uRjLMqnrWkj7MnJLCO.webp&q=75"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬发布了一段视频，记录了在G20峰会框架内于马拉戈举行的招待会上与美国副总统杰迪.万斯会面的情景。
 
@@ -522,7 +566,7 @@ TRIPP（“特朗普国际和平与繁荣之路”）亚美尼亚-美国项目�
 
 *2026-12-15 10:32*
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/0bVukoPSt5w/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0bVukoPSt5w%2Fhqdefault.jpg&q=75"></div>
 
 
 ---
@@ -532,7 +576,7 @@ TRIPP（“特朗普国际和平与繁荣之路”）亚美尼亚-美国项目�
 
 尼科尔.帕什尼扬在G20峰会框架内与特朗普和其他领导人进行了交流
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/14/ngk3GAeNHJekB60iPwdAEH4AyEZ4j5e2rxFlpgs4.webp?w=1200&ssl=1&quality=75" alt="尼科尔.帕什尼扬在G20峰会框架内与特朗普和其他领导人进行了交流"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F14%2Fngk3GAeNHJekB60iPwdAEH4AyEZ4j5e2rxFlpgs4.webp&q=75" alt="尼科尔.帕什尼扬在G20峰会框架内与特朗普和其他领导人进行了交流"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬在迈阿密G20峰会期间与多位领导人进行了非正式交流，并在其脸书页面上发布了交流照片。
 
@@ -550,45 +594,17 @@ TRIPP（“特朗普国际和平与繁荣之路”）亚美尼亚-美国项目�
 
 亚美尼亚总理与哈萨克斯坦总统在迈阿密会晤
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/9h711Enb0p9YcWzGonAZdKbWH2ISLFfEtr1xaSkM.webp?w=1200&ssl=1&quality=75" alt="亚美尼亚总理与哈萨克斯坦总统在迈阿密会晤"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2F9h711Enb0p9YcWzGonAZdKbWH2ISLFfEtr1xaSkM.webp&q=75" alt="亚美尼亚总理与哈萨克斯坦总统在迈阿密会晤"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬在迈阿密G20峰会框架内会见了哈萨克斯坦总统卡西姆-若马尔特,托卡耶夫。
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/qaub63qHqsglicVwF6oZS6ItKPgslWB2qKl86Kyi.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2Fqaub63qHqsglicVwF6oZS6ItKPgslWB2qKl86Kyi.webp&q=75"></div>
 
 总理办公室在新闻稿中表示，帕什尼扬与托卡耶夫讨论了亚美尼亚与哈萨克斯坦之间的合作议程。两国领导人讨论了贸易和经济关系以及在国际组织内的合作。双方强调了持续发展两国关系的重要性。
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/mGFNJscpQkgsMkrYd61PYgEdGmBOJuRvXflxtPiT.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FmGFNJscpQkgsMkrYd61PYgEdGmBOJuRvXflxtPiT.webp&q=75"></div>
 
 帕什尼扬总理与托卡耶夫总统还就地区事态发展交换了意见，包括TRIPP项目实施所带来的机遇。
-
-
----
-### 尼科尔.帕什尼扬在迈阿密与意大利总理进行了简短交谈
-
-*2026-12-15 09:46*
-
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/jQ87ZKxTDeM6lk8m9PPtxpB5KeshHA2naBS9kbrU.webp?w=1200&ssl=1&quality=75"></div>
-
-亚美尼亚总理尼科尔.帕什尼扬在迈阿密G20峰会框架内与意大利总理焦尔吉娅.梅洛尼进行了简短交谈。
-
-据亚美尼亚通讯社报道，帕什尼扬总理在其脸书页面上发布了这一消息，并公布了视频。
-
-亚美尼亚总理尼科尔.帕什尼扬应美国总统唐纳德.特朗普的邀请在迈阿密参加G20峰会。
-
-
----
-### 尼科尔.帕什尼扬与中国国家主席进行了简短交谈
-
-*2026-12-15 09:46*
-
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/UYgZ4dnRxw9W9uA0gNIiPbz8nlgGysYDqCbt4gws.webp?w=1200&ssl=1&quality=75"></div>
-
-亚美尼亚总理尼科尔.帕什尼扬在迈阿密G20峰会框架内与中国国家主席习近平进行了简短交谈。
-
-据亚美尼亚通讯社报道，帕什尼扬总理在其脸书页面上发布了这一消息，并公布了视频。
-
-亚美尼亚总理尼科尔.帕什尼扬应美国总统唐纳德.特朗普的邀请在迈阿密参加G20峰会
 
 
 ---
@@ -716,7 +732,7 @@ Salesforce董事长兼首席执行官马克.贝尼奥夫。
 
 *2026-12-15 09:46*
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/cqh6vQ9wijsbgqcq289FcwZ4RXixoEVzONaxPFck.webp?w=1200&ssl=1&quality=75" alt="水泥通过铁路从土耳其进口到亚美尼亚"></div><p align="center"><em>水泥通过铁路从土耳其进口到亚美尼亚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2Fcqh6vQ9wijsbgqcq289FcwZ4RXixoEVzONaxPFck.webp&q=75" alt="水泥通过铁路从土耳其进口到亚美尼亚"></div><p align="center"><em>水泥通过铁路从土耳其进口到亚美尼亚</em></p>
 
 亚美尼亚外交与国际贸易部发言人阿尼.巴达良告诉自由电台，12月14日，水泥通过卡尔斯-第比利斯-亚美尼亚铁路从土耳其进口到亚美尼亚。
 
@@ -734,7 +750,7 @@ Salesforce董事长兼首席执行官马克.贝尼奥夫。
 
 亚行预测亚美尼亚2027年实际GDP增长5.5%
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/10/omJb3hsBFxQ6BngUIykyWVO8S2utB3obV5lnp14f.webp?w=1200&ssl=1&quality=75" alt="亚行预测亚美尼亚2027年实际GDP增长5.5%"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F10%2FomJb3hsBFxQ6BngUIykyWVO8S2utB3obV5lnp14f.webp&q=75" alt="亚行预测亚美尼亚2027年实际GDP增长5.5%"></div>
 
 亚洲开发银行（ADB）发布了《亚洲发展展望》报告，预测亚美尼亚实际GDP在2026年和2027年均增长5.5%。
 
@@ -758,7 +774,7 @@ Salesforce董事长兼首席执行官马克.贝尼奥夫。
 
 2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/09/IKrqr7iasIrw4VpEAmWSn6cgSn0khpqAx2r602zC.webp?w=1200&ssl=1&quality=75" alt="2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F09%2FIKrqr7iasIrw4VpEAmWSn6cgSn0khpqAx2r602zC.webp&q=75" alt="2026年上半年，亚美尼亚外国投资净流入额增长两倍，达到21.86亿美元"></div>
 
 亚美尼亚经济部长格沃尔格·帕波扬表示，2026年前六个月亚美尼亚外国投资净流入额为21.86亿美元。
 
@@ -768,137 +784,179 @@ Salesforce董事长兼首席执行官马克.贝尼奥夫。
 
 
 ---
+### 第10届法语国家运动会倒计时启动官方仪式
+
+*2026-12-18 17:08｜格沃尔格·珀库珀基安*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FwEWyUFTZPDQ7NQcAjhMwyQSPdNSJbVwqiiLY7BCI.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FZCeZYf3l5JrdBucXLd180vZxzzA4lXYdsp3bAc3s.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2Fn9ChiAzp6Rs0epxSEqM4YzctD6gY9q6GWw7MvrDF.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FcpkXOFsvmgpDT47GEY5OiVk8TGUv0Xt85yNzpYjW.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FPZgwtzENfCl3iVuGQXuADCGaUzdnuXCwsy9FclYa.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2F3x1CmY9oZmqpEF7fRJ20I6XS5sKdyqx8LyRiLARf.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FtYXAK4ZBmCuzCuqDBCysweI0eIyMcSd4VJNWmJBw.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FKL1GeBxOMMpfdygZBmJTPaTdWMwMZzz4HFaBkhZv.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FMwSlTtwAK873SKwTEL1HbTJBYafPvdSuRAsEguRV.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FpIFBDrNH7uiBxFn1Cxy7ujw3qeimPb7lgW9PwO4W.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FVMIMdX993TLwgoAdce5q8ODvC7u2561uAFp3sT9N.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FE7cYOvdFcIoowHskZpjRzreykRkkU8bg9HGLiBuz.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2Fj16GmhLIhTvwvI5PMpBQwLk8Ni28Em6HU7uoFaUQ.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FkekIsxCIm0vStwWQNKO9AMAKJBGcVeQSZMVP8xvP.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FzNu3Io1jqrl2KYAUxbX5arbGFOUYKTYb57s49RC6.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FRVc1w3KBamAKe8yh7d7ZI84NAit5Kq9RuLSY16Kt.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FOix7o6XJPZDGKCCc7GtqQ76svVKgJZjKPxI9K74S.webp&q=75"></div>
+
+第10届法语国家运动会倒计时启动官方仪式
+
+
+---
 ### 共和国广场上主圣诞树的灯亮了
 
 *2026-12-14 10:26｜哈耶克·曼努基安*
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/qrlKC3y8FbNhbOqqYEPG1Exbcfe709QXsBDsOPdh.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FqrlKC3y8FbNhbOqqYEPG1Exbcfe709QXsBDsOPdh.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/mQE4JFTwxxXmC9a93JPvne3YsClOnyX9dxdJLuDS.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FmQE4JFTwxxXmC9a93JPvne3YsClOnyX9dxdJLuDS.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/28EIzfI9fOrtRFFOYr6ZYA9kKQH1dQ4fc1BemLUZ.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F28EIzfI9fOrtRFFOYr6ZYA9kKQH1dQ4fc1BemLUZ.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/JGdSpBDlVk6OKcRGXpDz0iXVZ7kqecouukhvDz3A.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FJGdSpBDlVk6OKcRGXpDz0iXVZ7kqecouukhvDz3A.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/ENuGLbGyQAsuIS2SlhsBfW759QDxl4t2XYeULTdZ.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FENuGLbGyQAsuIS2SlhsBfW759QDxl4t2XYeULTdZ.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/8Ilr3KZNoP091keCsSsN79huTG9IXFhOijvUdAgH.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F8Ilr3KZNoP091keCsSsN79huTG9IXFhOijvUdAgH.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/snxefUVe7cO7jNCUhC3gfPGYcNbtHmKjIXGf02gH.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FsnxefUVe7cO7jNCUhC3gfPGYcNbtHmKjIXGf02gH.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/VEiB4in1bZ8SmqIwF9TtB3TMYvhKFkzCwiuIOA5V.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FVEiB4in1bZ8SmqIwF9TtB3TMYvhKFkzCwiuIOA5V.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/stJLAX8dfUkXELxZ3WODsWVkPRiMnCo40ShWPkM4.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FstJLAX8dfUkXELxZ3WODsWVkPRiMnCo40ShWPkM4.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/IKzTKGSi1PqqOtxS14zd7sXAG4I3VeSxuFWJomjk.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FIKzTKGSi1PqqOtxS14zd7sXAG4I3VeSxuFWJomjk.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/K6b4gm3ut435XHqxlB0CSZAEUHiOLJW8ZS3MPoJ8.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FK6b4gm3ut435XHqxlB0CSZAEUHiOLJW8ZS3MPoJ8.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/OVwnB76shfv7MB4zVIelWaZmZ1NuUCW9ipVhf54S.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FOVwnB76shfv7MB4zVIelWaZmZ1NuUCW9ipVhf54S.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/Pf1qoWs32OedmJmXs0709TcFbU3hBntfEOBkjJdU.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FPf1qoWs32OedmJmXs0709TcFbU3hBntfEOBkjJdU.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/imaaOgeaOhDuJOZwCFNZ4pjTclTJVV9oTEUfbPNz.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FimaaOgeaOhDuJOZwCFNZ4pjTclTJVV9oTEUfbPNz.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/PrsuyXfGb4l9uM6iLV7JbieAIpVjIzKxohvL2fzR.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FPrsuyXfGb4l9uM6iLV7JbieAIpVjIzKxohvL2fzR.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/ZtB7gLlhbbkTmyROoxzIt1KwRuoSfZxQcFZDte5F.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FZtB7gLlhbbkTmyROoxzIt1KwRuoSfZxQcFZDte5F.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/RV8wbLHcGEyzzdJz6LdJkfZU86plhIvmibIwV3kT.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FRV8wbLHcGEyzzdJz6LdJkfZU86plhIvmibIwV3kT.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/vxYo4zkU80kS7EXaeevumprN5Rm97ZcJ8Mh0FaxC.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FvxYo4zkU80kS7EXaeevumprN5Rm97ZcJ8Mh0FaxC.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/aEynAlJsilrZd33fQf3Ofqa6v2X5JaQC5IrPEhKa.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FaEynAlJsilrZd33fQf3Ofqa6v2X5JaQC5IrPEhKa.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/WS4YE1f0lyette2R3sHnzsuAmBAvyn9DF6RVfjFP.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FWS4YE1f0lyette2R3sHnzsuAmBAvyn9DF6RVfjFP.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/f8tDpcITkc4Ef4qTE95vQsrNYzSq1iNeEskL5rKf.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2Ff8tDpcITkc4Ef4qTE95vQsrNYzSq1iNeEskL5rKf.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/G44KhMHSDYQiEEDE0dSWnxpskB9IkZ0YLZB4sHaM.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FG44KhMHSDYQiEEDE0dSWnxpskB9IkZ0YLZB4sHaM.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/JvelCse8XcKWB2YN7S7IXG4BwhLwnZpcFmQY5XJk.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FJvelCse8XcKWB2YN7S7IXG4BwhLwnZpcFmQY5XJk.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/9o2rsjmQvvteRcv2scVrUtvbKr6oOtpFFqkvJWeo.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F9o2rsjmQvvteRcv2scVrUtvbKr6oOtpFFqkvJWeo.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/wEYWBoinpamOisyCZ7jNvIkLRBo77BfRbA29Ln7Q.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FwEYWBoinpamOisyCZ7jNvIkLRBo77BfRbA29Ln7Q.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/99UK36obYfGiMlP6y7SxnQC0kmMHVHni0nyxLiqO.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F99UK36obYfGiMlP6y7SxnQC0kmMHVHni0nyxLiqO.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/r0ip6TDSfOfS0jk7XdpzL8fmbaWQbcFGI7XnHtMB.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2Fr0ip6TDSfOfS0jk7XdpzL8fmbaWQbcFGI7XnHtMB.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/X5Z6BJOng5fPhD6KMQFaAy48QhvHyw5LsfMSi7BK.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FX5Z6BJOng5fPhD6KMQFaAy48QhvHyw5LsfMSi7BK.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/3B9tlY6707byKhBmsgFMc9qRwnCy8CjcJkO8HNEa.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F3B9tlY6707byKhBmsgFMc9qRwnCy8CjcJkO8HNEa.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/XGB1hcdQHUnRtPTp4cVHkHhdOO0k52SgPq37p3ZC.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FXGB1hcdQHUnRtPTp4cVHkHhdOO0k52SgPq37p3ZC.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/gU30xCOEdFk9OuKFf4ts7Ekuxi8nmT8DQfCCH4FR.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FgU30xCOEdFk9OuKFf4ts7Ekuxi8nmT8DQfCCH4FR.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/5GZDJePc6MYDf5JBvPhH5JWOrnYME3rglBLnEeis.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F5GZDJePc6MYDf5JBvPhH5JWOrnYME3rglBLnEeis.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/DTyqlN9Su18UJXhdKoLa1yWA9GmV84msqOgBTFf3.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FDTyqlN9Su18UJXhdKoLa1yWA9GmV84msqOgBTFf3.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/qoNB5eRxHVMA8Y3tFfqTSbj8jTTbhWDPeVSWFxBG.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FqoNB5eRxHVMA8Y3tFfqTSbj8jTTbhWDPeVSWFxBG.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/cXJMuCpYsw7YU3RWnhCzxBJLTNJKvZ8sra2pFQqb.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FcXJMuCpYsw7YU3RWnhCzxBJLTNJKvZ8sra2pFQqb.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/BFiRGxsblw2shYvXhxw6SlmIH09MeejXxq4uvEhf.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FBFiRGxsblw2shYvXhxw6SlmIH09MeejXxq4uvEhf.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/LjPGq6pA7BlTafmNNe0f96OaaDRvTRBtjFlSC3kb.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FLjPGq6pA7BlTafmNNe0f96OaaDRvTRBtjFlSC3kb.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/WU4LtE5s7pHGkNcXJooQecbqHeZJEyo13PNThgME.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FWU4LtE5s7pHGkNcXJooQecbqHeZJEyo13PNThgME.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/WFQg4GFwolReY6JdbJ2DiYfDwiXrFwwH577C0xbm.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FWFQg4GFwolReY6JdbJ2DiYfDwiXrFwwH577C0xbm.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/xaelaSNVjT0dZzohy3uyASiWVaB0d3npDmLPpF3a.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FxaelaSNVjT0dZzohy3uyASiWVaB0d3npDmLPpF3a.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/lUnKJCCXI9G8Fno0e08Xg2trBuFn1LmGBQd9VT24.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FlUnKJCCXI9G8Fno0e08Xg2trBuFn1LmGBQd9VT24.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/pPQLbrkyPDXnJNl545IZLyJAzPFYWsyi4m6NcvUZ.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FpPQLbrkyPDXnJNl545IZLyJAzPFYWsyi4m6NcvUZ.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/zs3hGlLpLPZGpZ7o71CIqxPqhoEK6iKkcNmlGgsJ.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2Fzs3hGlLpLPZGpZ7o71CIqxPqhoEK6iKkcNmlGgsJ.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/d2FVFLrGv84L7LjkLwpNTxSvzuinHtZzIQOCV0ZA.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2Fd2FVFLrGv84L7LjkLwpNTxSvzuinHtZzIQOCV0ZA.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/d31HP6q9gUxrgtQfv7cjGvalkXFgC8N3kaTJFFno.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2Fd31HP6q9gUxrgtQfv7cjGvalkXFgC8N3kaTJFFno.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/ifebNzjXu94GZbX0RtTvqlNJjgPwhtKHwUc9YUUJ.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FifebNzjXu94GZbX0RtTvqlNJjgPwhtKHwUc9YUUJ.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/gejFLsMUmN040od792P9BMK5iYhKtYJJ10s17Na6.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FgejFLsMUmN040od792P9BMK5iYhKtYJJ10s17Na6.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/XnvPzKXYzUV7zO8lZrZwVFOeOZEsLrndl48qQeWO.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FXnvPzKXYzUV7zO8lZrZwVFOeOZEsLrndl48qQeWO.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/tPildM2ZeOAbwcwzDVfDDR8xwux5vE01Br1zv5A5.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FtPildM2ZeOAbwcwzDVfDDR8xwux5vE01Br1zv5A5.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/U6Xt20OEqXp8Tn3WD5B62vwpyurzGsReg0AIvbjr.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FU6Xt20OEqXp8Tn3WD5B62vwpyurzGsReg0AIvbjr.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/WhTo3F9EibVbtRbqsyUk9o07ezHSID39CTA5wCzw.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FWhTo3F9EibVbtRbqsyUk9o07ezHSID39CTA5wCzw.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/EYSYjRpy1XUklXFEw9ViXBWeiAAd0YPKdeeevzNh.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FEYSYjRpy1XUklXFEw9ViXBWeiAAd0YPKdeeevzNh.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/yiDolJMTkG0wsWbOeh4ZwfgBlslTmCUgNDBgn2Kn.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FyiDolJMTkG0wsWbOeh4ZwfgBlslTmCUgNDBgn2Kn.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/vnTb3qVxAly7GtO8tjDsI5BoRXkSylwObRTbnCdU.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FvnTb3qVxAly7GtO8tjDsI5BoRXkSylwObRTbnCdU.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/8ximjijQCMpMpr4J9JEB5v57ELQUGd3oMIuDePGF.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F8ximjijQCMpMpr4J9JEB5v57ELQUGd3oMIuDePGF.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/mVbTtW7KFrKH9qcIJBzTY9PxT6ZaFy3o0oAhKoxw.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FmVbTtW7KFrKH9qcIJBzTY9PxT6ZaFy3o0oAhKoxw.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/7MdhRz7TUzLdx6hpekn3hGrFSixFwPaz2Z5DgvlK.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2F7MdhRz7TUzLdx6hpekn3hGrFSixFwPaz2Z5DgvlK.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/D2UDa44rxPAraZH4yOI79TvwZ1QJXS9xHLB4H32D.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FD2UDa44rxPAraZH4yOI79TvwZ1QJXS9xHLB4H32D.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/eB1b6krZ56NhTPISAgnYFVEioNdynY01zJ3VNN6H.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FeB1b6krZ56NhTPISAgnYFVEioNdynY01zJ3VNN6H.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/UWqAWVXb7oNm8SdWvldm6hvSKkUFhxfcYedhZuuf.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FUWqAWVXb7oNm8SdWvldm6hvSKkUFhxfcYedhZuuf.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/Q0CiSnMmiLUAdyrB6SxWygW4w2Cn2DLk71ebbN7x.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FQ0CiSnMmiLUAdyrB6SxWygW4w2Cn2DLk71ebbN7x.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/qgYRltdYg8jei3QmIqpszgUAUyHOMXChmLvwsB7C.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FqgYRltdYg8jei3QmIqpszgUAUyHOMXChmLvwsB7C.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/waR1YAIsq5u9CqWlGN0Wgmi2rOdlG6saXczcs5lA.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FwaR1YAIsq5u9CqWlGN0Wgmi2rOdlG6saXczcs5lA.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/12/FAxUZ5tW0OsCejf1KKQIYug44V3Si7jBsQh43YyR.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F12%2FFAxUZ5tW0OsCejf1KKQIYug44V3Si7jBsQh43YyR.webp&q=75"></div>
 
 
 ---
@@ -906,61 +964,43 @@ Salesforce董事长兼首席执行官马克.贝尼奥夫。
 
 *2026-11-24 13:31｜哈耶克·曼努基安*
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/qDduiNdl6gLRf9mi7gBUx7H06zCrxSOGkmuN1Y81.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FqDduiNdl6gLRf9mi7gBUx7H06zCrxSOGkmuN1Y81.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/i69GcojdFdVcDvpTTWxWyRLXep9GnBlOlUHETgL8.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fi69GcojdFdVcDvpTTWxWyRLXep9GnBlOlUHETgL8.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/YvE36njxKWw8WxWU2KTEDfRMNRh4cbihPjmIBtIX.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FYvE36njxKWw8WxWU2KTEDfRMNRh4cbihPjmIBtIX.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/vDUTEzIrGU2FTiIy0c9ZQVPEOe2Bv3EiMeFk7CHq.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FvDUTEzIrGU2FTiIy0c9ZQVPEOe2Bv3EiMeFk7CHq.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/bmJHi7gkeckbd5G738Av73caIskPqw1eWsYPXNtZ.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FbmJHi7gkeckbd5G738Av73caIskPqw1eWsYPXNtZ.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/i1VquSHquea39ssLk9krlon8Barqqt9lvLQcozcG.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fi1VquSHquea39ssLk9krlon8Barqqt9lvLQcozcG.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/nblwmh5xOzvA3EE9C3l2wp64LIvoGmpZGTX5RjbS.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2Fnblwmh5xOzvA3EE9C3l2wp64LIvoGmpZGTX5RjbS.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/8xmErnDzMtZGhI7y17QkZDMVxxtkLQKle35j2cG8.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2F8xmErnDzMtZGhI7y17QkZDMVxxtkLQKle35j2cG8.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/CeOhbrVrqwFPAJdfdSTizQFXANO6VvONKUaVSBDj.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F24%2FCeOhbrVrqwFPAJdfdSTizQFXANO6VvONKUaVSBDj.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/f4ohWRhFdXu0HEZd5LSA2zaZT22YHFRv5SHS5tsB.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2Ff4ohWRhFdXu0HEZd5LSA2zaZT22YHFRv5SHS5tsB.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/9dsyCk7pbGTCPO770ZglGxvIkWo5peQ20P1BqlWr.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2F9dsyCk7pbGTCPO770ZglGxvIkWo5peQ20P1BqlWr.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/KOAX35dbSJYSjo0IzsCvnabIJxgwB8BQBOja5Lba.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FKOAX35dbSJYSjo0IzsCvnabIJxgwB8BQBOja5Lba.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/EpO8bDpWUgaMGIrPIp8CNa5i552SPQnfzSpBFs1t.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FEpO8bDpWUgaMGIrPIp8CNa5i552SPQnfzSpBFs1t.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/QNiWqbxLPiqKeRrEFjxHTHSGFPTxOu9UjPo18d5a.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FQNiWqbxLPiqKeRrEFjxHTHSGFPTxOu9UjPo18d5a.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/6w5n9JpHK4zYFRghv9Om3XpX0VwSS0l33SSkpE4A.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2F6w5n9JpHK4zYFRghv9Om3XpX0VwSS0l33SSkpE4A.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/hrXcgdyP6kdF5lX8JiH9UXRSdVmzOjsE5zpHh1PA.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FhrXcgdyP6kdF5lX8JiH9UXRSdVmzOjsE5zpHh1PA.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/WmMi2RDd1bgDs4uFla2USUb1ReETaypCcZmlJH7n.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FWmMi2RDd1bgDs4uFla2USUb1ReETaypCcZmlJH7n.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/27/zSnWDJu6mrMpBFqazqxBHnis1p0Kpiu3qvxVSG4F.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F11%2F27%2FzSnWDJu6mrMpBFqazqxBHnis1p0Kpiu3qvxVSG4F.webp&q=75"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬与罗马尼亚总统尼库绍尔.丹的一对一会晤
-
-
----
-### 由亚美尼亚总理率领的代表团抵达罗马尼亚
-
-*2026-11-24 09:11｜哈耶克·曼努基安*
-
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/zXtNDvDPtTw38LWYecB3ig0Y2vgFrqnBPmZqCpmE.webp?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/xEtd4YVVzqncAxGDgYuSIqufWot7WAcgNr8DGCkx.webp?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/UdSnH8dMVtHdzdRBhWq17JwTLhFGlME4a4QL3wL1.webp?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/OOj1tQNdpqjcWezvwu0HRM7zUYPnnq8rVQGnNN2Y.webp?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/mIqUPIPtfTukeKglUIokv1Xf6yhlJCetQRWzpNh8.webp?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/11/24/a9AKKVBQRiyMwZbjfpfYRW4izFyc3msumYmNDz09.webp?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -970,7 +1010,7 @@ Salesforce董事长兼首席执行官马克.贝尼奥夫。
 
 签署关于在中亚和南高加索建立和平与繁荣的协议
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/12/15/Cd4jXX5VcC6WQzrCXyFPGsOXoTF258hFUIpJOGdU.webp?w=1200&ssl=1&quality=75" alt="签署关于在中亚和南高加索建立和平与繁荣的协议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FCd4jXX5VcC6WQzrCXyFPGsOXoTF258hFUIpJOGdU.webp&q=75" alt="签署关于在中亚和南高加索建立和平与繁荣的协议"></div>
 
 
 ---
@@ -978,7 +1018,7 @@ Salesforce董事长兼首席执行官马克.贝尼奥夫。
 
 *2026-12-02 20:58*
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/2ON4ujwtxNQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F2ON4ujwtxNQ%2Fhqdefault.jpg&q=75"></div>
 
 
 ---
@@ -988,23 +1028,23 @@ Salesforce董事长兼首席执行官马克.贝尼奥夫。
 
 在2026年世界机器人奥林匹克（WRO）国际公开锦标赛中，“久姆里”发展实验室（GDL）团队夺得欧洲和世界冠军头衔。亚美尼亚青年创新者在“未来创新者”（Future Innovators）类别高年龄组中凭借一款促进无障碍和教育的新颖机器人取得了这一成功。教育类非政府组织Contests Lab联合创始人兼赛事经理安吉拉·巴尔塔
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/22/FTdQ3KCeldVt66WJFNrmoY65BS6VT616Khi4cnvG.webp?w=1200&ssl=1&quality=75" alt="亚美尼亚在世界机器人奥林匹克公开赛中斩获两项冠军"></div><p align="center"><em>亚美尼亚在世界机器人奥林匹克公开赛中斩获两项冠军</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2FFTdQ3KCeldVt66WJFNrmoY65BS6VT616Khi4cnvG.webp&q=75" alt="亚美尼亚在世界机器人奥林匹克公开赛中斩获两项冠军"></div><p align="center"><em>亚美尼亚在世界机器人奥林匹克公开赛中斩获两项冠军</em></p>
 
 在2026年世界机器人奥林匹克（WRO）国际公开锦标赛中，“久姆里”发展实验室（GDL）团队夺得欧洲和世界冠军头衔。亚美尼亚青年创新者在“未来创新者”（Future Innovators）类别高年龄组中凭借一款促进无障碍和教育的新颖机器人取得了这一成功。
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/22/vK0wGepB0E3MzKXCkZrk5i086tZ29X5iSUCKoJ5Q.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2FvK0wGepB0E3MzKXCkZrk5i086tZ29X5iSUCKoJ5Q.webp&q=75"></div>
 
 教育类非政府组织Contests Lab联合创始人兼赛事经理安吉拉·巴尔塔扬告诉“亚美尼亚通讯社”，来自世界各国的约250支队伍参加了10月13日至16日在克罗地亚首都萨格勒布举行的比赛。亚美尼亚派出了六支队伍参赛。两支参加“未来创新者”类别，四支参加“机器人任务”类别。所有参赛者都曾在亚美尼亚全国阶段赢得各自类别。
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/22/18oCkbXWmP1NxxjYJa6DXTAjjh8Uvcv5m5t3926M.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2F18oCkbXWmP1NxxjYJa6DXTAjjh8Uvcv5m5t3926M.webp&q=75"></div>
 
 久姆里发展实验室团队展示了一款用于自动扫描书籍的机器人。它扫描一本书并将其内容转换为不同格式，包括视频、音频和幻灯片演示。该项目旨在帮助有阅读和视觉困难的人，以及需要学习大量文献、备考的学生。
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/22/UcJekAWqFl1fvl9wdkGXRGaLS66ayMDMcVZjvRtA.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2FUcJekAWqFl1fvl9wdkGXRGaLS66ayMDMcVZjvRtA.webp&q=75"></div>
 
 团队成员包括15至16岁的西尔维·哈恰特良、埃伦·哈恰特良和大卫·彼得罗相。他们的教练是阿绍特·齐尔菲米扬。
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/22/TxJ7mfcukLE2s9zvZ5qkAEeBsDq1TdG9d3fkdl6A.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2FTxJ7mfcukLE2s9zvZ5qkAEeBsDq1TdG9d3fkdl6A.webp&q=75"></div>
 
 久姆里发展实验室成立于2021年。它促进儿童技术知识、工程技能和创新思维的发展。
 
@@ -1016,7 +1056,7 @@ Salesforce董事长兼首席执行官马克.贝尼奥夫。
 
 *2026-10-22 10:22*
 
-<div align="center"><img src="https://i3.wp.com/armenpress.am/storage/images/articles/2026/10/22/ka3TVtHoDC6oAdQasOskgOmpx1mrxNnAPk58Ho8y.webp?w=1200&ssl=1&quality=75" alt="英伟达创始人将亚美尼亚公司Firebird视为中亚地区新型云计算平台的建设者"></div><p align="center"><em>英伟达创始人将亚美尼亚公司Firebird视为中亚地区新型云计算平台的建设者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2Fka3TVtHoDC6oAdQasOskgOmpx1mrxNnAPk58Ho8y.webp&q=75" alt="英伟达创始人将亚美尼亚公司Firebird视为中亚地区新型云计算平台的建设者"></div><p align="center"><em>英伟达创始人将亚美尼亚公司Firebird视为中亚地区新型云计算平台的建设者</em></p>
 
 英伟达创始人兼首席执行官黄仁勋在柏林举行的英伟达GTC（GPU Technology Conference）上发表演讲，讨论了人工智能基础设施的扩展以及新型云公司在这一进程中的作用。Firebird代表团也出席了会议。
 

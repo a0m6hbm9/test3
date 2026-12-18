@@ -270,7 +270,7 @@
 
 儘管日復一日面臨來自不同教學現場的挑戰，他們仍堅信：「學校應該營造不論普生、特生都可以安全學習的環境。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg?w=800&ssl=1&quality=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg&q=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
 
 「融合教育」是國際間對於特殊教育的共識，台灣雖已達到高融合率，但因師資人力和支持配套不足，普特融合反而加深更多衝突。理想與實務的落差下，一般生、特教生與教師只能陷入各自承受困境的「三輸」局面？
 
@@ -346,7 +346,7 @@
 
 孩子需要的，從來不是沒有底線的縱容，亦非缺乏理解的懲罰，而是「在被充分理解協助的基礎上，學會為自己的行為負起責任」。期盼社會能凝聚共識，將公共討論的焦點轉向如何建構一個真正能支持教師、承接孩子的制度安全網。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg?w=800&ssl=1&quality=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg&q=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
 
 「融合教育」是國際間對於特殊教育的共識，台灣雖已達到高融合率，但因師資人力和支持配套不足，普特融合反而加深更多衝突。理想與實務的落差下，一般生、特教生與教師只能陷入各自承受困境的「三輸」局面？
 
@@ -1114,7 +1114,7 @@
 
 這個分析方法存在兩項限制，第一項在於衛星影像解析度僅10公尺，且每一格的面積比大多數的樹冠還大，所以較容易偵測大面積的減少，而零星移除或樹冠修剪情形，較不容易偵測，這導致低估樹冠減少值；第二項限制是模型可判斷天數不足3天的區域，會被排除不列入計算，以及衛星影像還存在雲層干擾與高樓陰影等情形，這導致可分析的面積減少。因此最終分析結果的樹冠減少數值為低估值，但2024到2026年的數值變化仍顯示城市樹冠減少。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg?w=800&ssl=1&quality=75" alt="砍樹爭議頻傳，行道樹移除前如何好好說再見？"></div><p align="center"><em>砍樹爭議頻傳，行道樹移除前如何好好說再見？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg&q=75" alt="砍樹爭議頻傳，行道樹移除前如何好好說再見？"></div><p align="center"><em>砍樹爭議頻傳，行道樹移除前如何好好說再見？</em></p>
 
 「如果一棵樹在森林裡倒下，沒有人聽見的話，那它有發出聲音嗎？」近來北市砍樹風波不斷，護樹人士批評市府僅張貼一紙施工公告，缺乏資訊說明與公民參與。樹木倒伏將對人車造成威脅，但在移除之前，如何跟樹好好說再見？
 
@@ -2022,7 +2022,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261006155957-dab79c983f8438f3d0789642bcb57e75-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006155957-dab79c983f8438f3d0789642bcb57e75-mobile.jpg&q=75"></div>
 
 你家的小孩平常怎麼上下學？家長放心讓小孩自己走路上學嗎？近幾年台灣努力改善交通安全，試圖擺脫行人地獄稱號，但國小、國中和高中學生的交通傷亡事故仍逐年上升。政府花上百億元改善通學廊道《報導者》亦推出 數篇報導 ，從數據面和法規面檢討通學區對學童保護的不足之處。
 
@@ -2046,27 +2046,27 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 礙於瀏覽器與行動裝置顯示限制，〈通學路上〉遊戲會自動根據效能顯示約100～1,800萬組降解析度後的高斯點，部分街道與場景細節可能有所缺失。《報導者》盡可能還原現場通學狀況與障礙物，然場景僅捕捉清晨現況，且模型訓練過程中經重建與後製處理，僅作為通學體驗現況參考。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261006204517-0b080f668021e4deef890fd7c7b53b26-w400.png?w=800&ssl=1&quality=75" alt="你的孩子上學安全嗎？"></div><p align="center"><em>你的孩子上學安全嗎？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006204517-0b080f668021e4deef890fd7c7b53b26-w400.png&q=75" alt="你的孩子上學安全嗎？"></div><p align="center"><em>你的孩子上學安全嗎？</em></p>
 
 《報導者》以民團檢核的基礎安全項目，擴大分析至全台3,396筆國中小學校地周邊行路環境，發現在建議通學區範圍內，近7成道路兩側都沒有人行道，速限在30公里以下學校也僅5成多；即使設有人行道，也常因寬度不足或障礙物阻擋，無法讓學童安全通行。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261006204046-e9645ec4d27844654848aa9cd95bb886-w400.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006204046-e9645ec4d27844654848aa9cd95bb886-w400.png&q=75"></div>
 
 台北市外的學校，校園一周20公尺範圍內竟有超過65％的道路不是沒有人行道、就是人行道未符合寬度規定；行道樹、變電箱、停車格內的汽機車，這些在學童過馬路時容易擋住視線影響視距的障礙物，雙北的中小學附近路口有3成都被障礙物阻擋。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261006155854-635fecb758f113b17e8ac6d6d0a2f513-w400.jpg?w=800&ssl=1&quality=75" alt="無法安心行走的通學區：交通安全如何跨出圍牆、連結社區和居民？"></div><p align="center"><em>無法安心行走的通學區：交通安全如何跨出圍牆、連結社區和居民？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006155854-635fecb758f113b17e8ac6d6d0a2f513-w400.jpg&q=75" alt="無法安心行走的通學區：交通安全如何跨出圍牆、連結社區和居民？"></div><p align="center"><em>無法安心行走的通學區：交通安全如何跨出圍牆、連結社區和居民？</em></p>
 
 趕工壓力、居民或里長反對、學校人員不懂交通專業怎麼提案⋯⋯要增加人行道、改變道路或號誌規劃，做出真正安全的通學區有多難？日韓都因重大學童車禍開啟通學區的改革，台灣社會要如何不再固步自封？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250523122744-2083726c5ce349b60913f8b5b4fc7a76-w400.jpg?w=800&ssl=1&quality=75" alt="三峽重大車禍後"></div><p align="center"><em>三峽重大車禍後</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250523122744-2083726c5ce349b60913f8b5b4fc7a76-w400.jpg&q=75" alt="三峽重大車禍後"></div><p align="center"><em>三峽重大車禍後</em></p>
 
 三峽車禍讓社會輿論沸騰，但需要評估回訓的高風險駕駛只有高齡者嗎？還有哪些改革也很重要？台灣的駕照監理制度到底有哪些最關鍵的問題？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230104003957-a0c7c84e556b4fcf16b19839a2177ec2-w400.jpg?w=800&ssl=1&quality=75" alt="行人地獄"></div><p align="center"><em>行人地獄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104003957-a0c7c84e556b4fcf16b19839a2177ec2-w400.jpg&q=75" alt="行人地獄"></div><p align="center"><em>行人地獄</em></p>
 
 台灣的行人交通安全問題經國際媒體披露，以及如台中母子過馬路死亡等嚴重事故一再發生，從地方到中央，政府不得不正視，許多關注交通安全的民間團體提出，規劃合理明確的行人動線，改造馬路設計才是提升行人安全的關鍵。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg?w=800&ssl=1&quality=75" alt="馬路醫生"></div><p align="center"><em>馬路醫生</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg&q=75" alt="馬路醫生"></div><p align="center"><em>馬路醫生</em></p>
 
 25歲的劉冠頡、35歲的莊哲維，兩人因「畫馬路」的狂熱而在網路社群認識。他們除了親身推動馬路改造，也正著手於一本「完全道路設計」，希望成為台灣所有道路設計的規範藍圖。
 
@@ -2106,7 +2106,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 *2026-11-08 16:00*
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261107154200-03844bd24061414c02c5b81ef7264fd5-mobile.jpg?w=800&ssl=1&quality=75" alt="烏克蘭智庫 「塞爾彭斯國際安全中心」（SCIS）2026年10月發布《台灣的黑海戰略藍圖：烏克蘭海軍非對稱作戰的啟示》，報告包含以台灣兩個攻擊無人艇「快奇」與「奮進魔鬼魚號」，跟烏克蘭的「海寶貝」（Sea Baby）與「MAGURA V5」進行比較。圖為2025年10月17日，烏克蘭安全局展示的多用途無人艇「海寶貝」。（攝影／Kyrylo Chubotin／Ukrinform／NurPhoto via Getty Images）"></div><p align="center"><em>烏克蘭智庫 「塞爾彭斯國際安全中心」（SCIS）2026年10月發布《台灣的黑海戰略藍圖：烏克蘭海軍非對稱作戰的啟示》，報告包含以台灣兩個攻擊無人艇「快奇」與「奮進魔鬼魚號」，跟烏克蘭的「海寶貝」（Sea Baby）與「MAGURA V5」進行比較。圖為2025年10月17日，烏克蘭安全局展示的多用途無人艇「海寶貝」。（攝影／Kyrylo Chubotin／Ukrinform／NurPhoto via Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261107154200-03844bd24061414c02c5b81ef7264fd5-mobile.jpg&q=75" alt="烏克蘭智庫 「塞爾彭斯國際安全中心」（SCIS）2026年10月發布《台灣的黑海戰略藍圖：烏克蘭海軍非對稱作戰的啟示》，報告包含以台灣兩個攻擊無人艇「快奇」與「奮進魔鬼魚號」，跟烏克蘭的「海寶貝」（Sea Baby）與「MAGURA V5」進行比較。圖為2025年10月17日，烏克蘭安全局展示的多用途無人艇「海寶貝」。（攝影／Kyrylo Chubotin／Ukrinform／NurPhoto via Getty Images）"></div><p align="center"><em>烏克蘭智庫 「塞爾彭斯國際安全中心」（SCIS）2026年10月發布《台灣的黑海戰略藍圖：烏克蘭海軍非對稱作戰的啟示》，報告包含以台灣兩個攻擊無人艇「快奇」與「奮進魔鬼魚號」，跟烏克蘭的「海寶貝」（Sea Baby）與「MAGURA V5」進行比較。圖為2025年10月17日，烏克蘭安全局展示的多用途無人艇「海寶貝」。（攝影／Kyrylo Chubotin／Ukrinform／NurPhoto via Getty Images）</em></p>
 
 10月19日，烏克蘭的獨立安全智庫 「塞爾彭斯國際安全中心」（Serpens Center for International Security, SCIS），首次發布以台灣為主的報告： 《台灣的黑海戰略藍圖：烏克蘭海軍非對稱作戰的啟示》（The Black Sea Blueprint for Taiwan: Ukraine's Naval Lessons in Asymmetric Warfare） 。這是他們首次將烏克蘭的無人艇經驗，應用在他們不熟悉、條件大相逕庭，但全球關注潛在戰爭風險的台灣海峽。
 
@@ -2134,11 +2134,11 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 2026年6月，他們的分析員也來到台灣，參加由國家智庫「科技、民主與社會研究中心」（DSET）所舉辦的 2026供應鏈韌性戰略國際高峰會 ，了解台灣無人載具產業面上的機會和困境。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261107154855-3b9700cabc1e9273133fd8b4d1156a92-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的奮進魔鬼魚號。（攝影／黃政嘉）"></div><p align="center"><em>2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的奮進魔鬼魚號。（攝影／黃政嘉）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261107154855-3b9700cabc1e9273133fd8b4d1156a92-mobile.jpg&q=75" alt="2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的奮進魔鬼魚號。（攝影／黃政嘉）"></div><p align="center"><em>2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的奮進魔鬼魚號。（攝影／黃政嘉）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261108121602-9a2c422aa7a1682454046e6bf9955438-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的海鯊號。（攝影／黃政嘉）"></div><p align="center"><em>2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的海鯊號。（攝影／黃政嘉）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261108121602-9a2c422aa7a1682454046e6bf9955438-mobile.jpg&q=75" alt="2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的海鯊號。（攝影／黃政嘉）"></div><p align="center"><em>2026年11月4日，於台南市舉辦的台灣海洋科技暨無人載具展，會場裡展示的海鯊號。（攝影／黃政嘉）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261108115009-775cbf2ce9e9481437aa6fa521837c90-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年11月4日，於台南市舉辦的MATURE Taiwan DSET 最新報告〈打造台灣無人艇艦隊：台灣無人艇產業發展、國際合作與烏克蘭啟示〉發表會。（攝影／黃政嘉）"></div><p align="center"><em>2026年11月4日，於台南市舉辦的MATURE Taiwan DSET 最新報告〈打造台灣無人艇艦隊：台灣無人艇產業發展、國際合作與烏克蘭啟示〉發表會。（攝影／黃政嘉）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261108115009-775cbf2ce9e9481437aa6fa521837c90-mobile.jpg&q=75" alt="2026年11月4日，於台南市舉辦的MATURE Taiwan DSET 最新報告〈打造台灣無人艇艦隊：台灣無人艇產業發展、國際合作與烏克蘭啟示〉發表會。（攝影／黃政嘉）"></div><p align="center"><em>2026年11月4日，於台南市舉辦的MATURE Taiwan DSET 最新報告〈打造台灣無人艇艦隊：台灣無人艇產業發展、國際合作與烏克蘭啟示〉發表會。（攝影／黃政嘉）</em></p>
 
 《台灣的黑海戰略藍圖》首先分析烏克蘭在黑海成功與失敗的經驗，接著將台海周邊水文海象、解放軍可能的登陸點列出，也針對台灣目前兩個攻擊無人艇的型號 「快奇」（NCSIST Kuai Chi） 與 「奮進魔鬼魚號」（Endeavor Manta） ，跟烏克蘭的 「海寶貝」（Sea Baby） 與 「MAGURA V5」 進行比較。
 
@@ -2156,7 +2156,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 第三，則是敵人的實力。報告提到，俄羅斯基本上沒有發展自己的無人艇。但中國則是世界海軍第二強，解放軍的艦隊，也是特別針對跨海作戰所設計，包括兩棲攻擊艦、船塢登陸船等。此外，解放軍也有可能學習烏克蘭的經驗，使用無人艇作為攻擊。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261108025613-db38419b68b209c59b23331fe61de878-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年11月2日，台灣海洋科技暨無人載具展在台南安平港實機演示，圖為美國公司STR8 Industries開發的「幽靈尾跡」（Ghostwake）。（攝影／馬雨辰）"></div><p align="center"><em>2026年11月2日，台灣海洋科技暨無人載具展在台南安平港實機演示，圖為美國公司STR8 Industries開發的「幽靈尾跡」（Ghostwake）。（攝影／馬雨辰）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261108025613-db38419b68b209c59b23331fe61de878-mobile.jpg&q=75" alt="2026年11月2日，台灣海洋科技暨無人載具展在台南安平港實機演示，圖為美國公司STR8 Industries開發的「幽靈尾跡」（Ghostwake）。（攝影／馬雨辰）"></div><p align="center"><em>2026年11月2日，台灣海洋科技暨無人載具展在台南安平港實機演示，圖為美國公司STR8 Industries開發的「幽靈尾跡」（Ghostwake）。（攝影／馬雨辰）</em></p>
 
 根據這些差異，報告提出幾大重點。第一是台灣海峽的惡劣氣候，時常被判定是一項劣勢，但多位烏克蘭第一線的無人艇操作員表示，惡劣氣候反而是無人艇的絕佳掩蔽，能幫助避開敵人的攻擊，也提升中國解放軍登陸的挑戰；第二是無人艇的放置與部署，以及在戰爭情況下，台灣作為孤立的島嶼，如何讓生產線具有轉移與調度的韌性。
 
@@ -2186,7 +2186,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 「因此，這項工作現在就可以開始，」布查茨基説。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261108025941-09dc53ba4ecca89451259929754d9528-mobile.jpg?w=800&ssl=1&quality=75" alt="2025年8月14日，烏克蘭國防部情報總局帖木兒特種部隊的成員前往位於黑海的蛇島執行任務。（攝影／Roman Pilipey／AFP）"></div><p align="center"><em>2025年8月14日，烏克蘭國防部情報總局帖木兒特種部隊的成員前往位於黑海的蛇島執行任務。（攝影／Roman Pilipey／AFP）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261108025941-09dc53ba4ecca89451259929754d9528-mobile.jpg&q=75" alt="2025年8月14日，烏克蘭國防部情報總局帖木兒特種部隊的成員前往位於黑海的蛇島執行任務。（攝影／Roman Pilipey／AFP）"></div><p align="center"><em>2025年8月14日，烏克蘭國防部情報總局帖木兒特種部隊的成員前往位於黑海的蛇島執行任務。（攝影／Roman Pilipey／AFP）</em></p>
 
 台灣的軍事專家也強調，雖然黑海與台海條件迥異，烏克蘭在黑海的實戰經驗，有幾點仍能給台灣非常重要的啟發。
 
@@ -2202,7 +2202,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 蘇紫雲在看完報告之後向《報導者》表示：「他們把黑海無人船使用成功的經驗，投射到台灣海峽，反映出歐洲、特別是烏克蘭，開始認知到中國跟俄羅斯這種極權國家是真正的威脅。即使烏克蘭可能還會擔心中國持續支援俄羅斯，仍然選擇發布這份報告，展現出民主國家之間共同的安全意志。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261108030643-dc2aba0dea86fd78e2145a6674ef76f3-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年11月2日，副總統蕭美琴於台南市安平港參觀2026台灣海洋科技暨無人載具展。（攝影／馬雨辰）"></div><p align="center"><em>2026年11月2日，副總統蕭美琴於台南市安平港參觀2026台灣海洋科技暨無人載具展。（攝影／馬雨辰）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261108030643-dc2aba0dea86fd78e2145a6674ef76f3-mobile.jpg&q=75" alt="2026年11月2日，副總統蕭美琴於台南市安平港參觀2026台灣海洋科技暨無人載具展。（攝影／馬雨辰）"></div><p align="center"><em>2026年11月2日，副總統蕭美琴於台南市安平港參觀2026台灣海洋科技暨無人載具展。（攝影／馬雨辰）</em></p>
 
 這份報告的重點，也反映出烏克蘭期待與台灣、亞太盟友有更多的合作。但布查茨基同樣理解，台灣與烏克蘭的關係確實很複雜。
 
@@ -2220,27 +2220,27 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 但作為有別於官方的獨立智庫，布查茨基期待可以打破外交困境，做想做的研究。她也希望告訴台灣的讀者：
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260504182737-6d4c4fdb9745d819052ab1b379a4a41e-w400.jpg?w=800&ssl=1&quality=75" alt="一個烏克蘭軍人的工作清單，和他們在前線建立的「無人機長城」"></div><p align="center"><em>一個烏克蘭軍人的工作清單，和他們在前線建立的「無人機長城」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260504182737-6d4c4fdb9745d819052ab1b379a4a41e-w400.jpg&q=75" alt="一個烏克蘭軍人的工作清單，和他們在前線建立的「無人機長城」"></div><p align="center"><em>一個烏克蘭軍人的工作清單，和他們在前線建立的「無人機長城」</em></p>
 
 在俄軍日夜攻擊的前線城市，我們見證一條24小時運作、橫亙上千公里戰線的「無人機長城」：操作員數量已超過步兵，戰場上的生死節點，正由這些前線部隊自行「客製化」的無人載具接手⋯⋯
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250421171659-f0d49ccb35deb7fb7477ed6246904da6-w400.jpg?w=800&ssl=1&quality=75" alt="走進烏克蘭無人機生產線（上）：軍民合作救國的產業動員，面對哪些供應鏈困境？"></div><p align="center"><em>走進烏克蘭無人機生產線（上）：軍民合作救國的產業動員，面對哪些供應鏈困境？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250421171659-f0d49ccb35deb7fb7477ed6246904da6-w400.jpg&q=75" alt="走進烏克蘭無人機生產線（上）：軍民合作救國的產業動員，面對哪些供應鏈困境？"></div><p align="center"><em>走進烏克蘭無人機生產線（上）：軍民合作救國的產業動員，面對哪些供應鏈困境？</em></p>
 
 幾乎是從無到有，烏克蘭的無人機如今不只是前線進攻主力，更是歐盟取經、加強合作的原因。群眾募資、三班制、還能客製化，記者走進烏克蘭無人機「家庭工廠」，看見年產450萬背後的全民一心與中國供應鏈隱憂。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250421203905-8868223f5a1c28974293d26b1efc046a-w400.jpg?w=800&ssl=1&quality=75" alt="走進烏克蘭無人機生產線（下）：不能只靠政府，從公寓到新創聚落的「國防自主」革命"></div><p align="center"><em>走進烏克蘭無人機生產線（下）：不能只靠政府，從公寓到新創聚落的「國防自主」革命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250421203905-8868223f5a1c28974293d26b1efc046a-w400.jpg&q=75" alt="走進烏克蘭無人機生產線（下）：不能只靠政府，從公寓到新創聚落的「國防自主」革命"></div><p align="center"><em>走進烏克蘭無人機生產線（下）：不能只靠政府，從公寓到新創聚落的「國防自主」革命</em></p>
 
 「我認為最大的推動力，不是市場，而是真實的需求與威脅。這場戰爭影響了每一個烏克蘭人的生活。我們要建立這個（無人機國防自主）產業，要建立我們自己的防衛能力，我們不想再依賴他人。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250317105824-766f236885c0259e0e26cbfd5b1f7490-w400.jpg?w=800&ssl=1&quality=75" alt="專訪烏克蘭國際軍援操盤手：在列強間突圍，烏克蘭絕境求生的第一線觀點"></div><p align="center"><em>專訪烏克蘭國際軍援操盤手：在列強間突圍，烏克蘭絕境求生的第一線觀點</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250317105824-766f236885c0259e0e26cbfd5b1f7490-w400.jpg&q=75" alt="專訪烏克蘭國際軍援操盤手：在列強間突圍，烏克蘭絕境求生的第一線觀點"></div><p align="center"><em>專訪烏克蘭國際軍援操盤手：在列強間突圍，烏克蘭絕境求生的第一線觀點</em></p>
 
 哪個國家能在敵方電子系統的壓力下，於戰場同時測試數以萬計的無人機與其他先進技術？「我相信未來5年內，每個國家都會爭相招攬烏克蘭的軍事專家、工程師、軍工產業的研發經驗與技術人才。這些經驗，我認為對台灣也極具價值。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260413120546-015975661d9cced4c90af23a49acc6b4-w400.jpg?w=800&ssl=1&quality=75" alt="1.25兆的拔河：全球「再武裝」浪潮下，台灣軍購現況、預算僵局卡在哪？"></div><p align="center"><em>1.25兆的拔河：全球「再武裝」浪潮下，台灣軍購現況、預算僵局卡在哪？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260413120546-015975661d9cced4c90af23a49acc6b4-w400.jpg&q=75" alt="1.25兆的拔河：全球「再武裝」浪潮下，台灣軍購現況、預算僵局卡在哪？"></div><p align="center"><em>1.25兆的拔河：全球「再武裝」浪潮下，台灣軍購現況、預算僵局卡在哪？</em></p>
 
 全球因動盪掀起「再武裝」浪潮，但美國軍工產能衰退，各國軍購都面臨供不應求。台灣身處多重窘境的夾攻下，如何發展以小搏大的不對稱戰力，並尋求有社會共識的生存之道？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20221226101436-cb16dbb7e65acd7a7ceebe4154e873a9-w400.jpg?w=800&ssl=1&quality=75" alt="百萬架無人機保台的想像背後，「平戰轉換」如何化為現實？"></div><p align="center"><em>百萬架無人機保台的想像背後，「平戰轉換」如何化為現實？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20221226101436-cb16dbb7e65acd7a7ceebe4154e873a9-w400.jpg&q=75" alt="百萬架無人機保台的想像背後，「平戰轉換」如何化為現實？"></div><p align="center"><em>百萬架無人機保台的想像背後，「平戰轉換」如何化為現實？</em></p>
 
 受烏克蘭經驗啟發， 前聯電董事長曹興誠率先提出「百萬無人機保台」計畫，也有民間組織將操作無人機納入民防訓練項目，期待強化台灣國防的韌性。只是，理想化為現實需要突破那些難關？
 
@@ -2282,7 +2282,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 美國期中選舉後，AI擴張浪潮面臨政治阻力。《報導者》專訪郝珂靈，談論美國在科技角力的競逐與盤算，以及對中國祭出的管制，為何反而帶來對方加速創新的反效果？她也認為台灣握有要求AI產業改變的籌碼，能為環境與勞動權益爭取更多保障。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261106121456-c7dcc67e3ed704e156d9f76fa23a3647-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年5月18日，美籍華裔記者、《AI帝國：從理想到夢魘，OpenAI崛起背後的權力、資本與人類代價》作者郝珂靈（Karen Hao）在柏林的re:publica數位社會節發表演說。她長期追蹤調查AI產業，關注科技巨頭擴張背後的資源消耗與權力衝突。（攝影／Annette Riedl／picture alliance via Getty Images）"></div><p align="center"><em>2026年5月18日，美籍華裔記者、《AI帝國：從理想到夢魘，OpenAI崛起背後的權力、資本與人類代價》作者郝珂靈（Karen Hao）在柏林的re:publica數位社會節發表演說。她長期追蹤調查AI產業，關注科技巨頭擴張背後的資源消耗與權力衝突。（攝影／Annette Riedl／picture alliance via Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261106121456-c7dcc67e3ed704e156d9f76fa23a3647-mobile.jpg&q=75" alt="2026年5月18日，美籍華裔記者、《AI帝國：從理想到夢魘，OpenAI崛起背後的權力、資本與人類代價》作者郝珂靈（Karen Hao）在柏林的re:publica數位社會節發表演說。她長期追蹤調查AI產業，關注科技巨頭擴張背後的資源消耗與權力衝突。（攝影／Annette Riedl／picture alliance via Getty Images）"></div><p align="center"><em>2026年5月18日，美籍華裔記者、《AI帝國：從理想到夢魘，OpenAI崛起背後的權力、資本與人類代價》作者郝珂靈（Karen Hao）在柏林的re:publica數位社會節發表演說。她長期追蹤調查AI產業，關注科技巨頭擴張背後的資源消耗與權力衝突。（攝影／Annette Riedl／picture alliance via Getty Images）</em></p>
 
 生成式AI正以狂飆之姿席捲全球，科技巨頭無不投入大量資源、算力，也在全球各地大舉擴建AI資料中心，以免落後於這場AI科技軍備競賽。2022年11月底，OpenAI推出ChatGPT這一劃時代技術，掀起此波AI浪潮，而早在此之前，美籍華裔記者、《時代》（TIME）雜誌「 2025年全球百大AI影響力人物 」郝珂靈（Karen Hao）就已開始報導AI對全球社會、政治的影響。
 
@@ -2292,7 +2292,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 當今牽動全球科技版圖走向的，除了矽谷科技巨頭外，美中兩國在AI領域的激烈競逐，也是核心變數。這場美中科技角力，也被郝珂靈描繪在《AI帝國》中，她寫出美國對中國AI產業突起的恐懼，但美國為壓制中國而祭出的措施，實際成效卻十分有限，甚至產生反效果。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261105173746-14e168a216a381f0eb2e555e7dfd819e-desktop.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261105173746-14e168a216a381f0eb2e555e7dfd819e-desktop.png&q=65"></div>
 
 2022年10月，美國政府發布「出口管制」禁令，以國家安全為由限制向外國出售半導體等先進技術，郝珂靈指出，「此舉的影響範圍遠遠超出了中國軍方，徹底打亂中國學術界與AI產業的布局，從醫療教育應用到中國版ChatGPT等，各個領域的研究都受到波及。」
 
@@ -2308,7 +2308,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 以下是《報導者》對郝珂靈的專訪，經翻譯潤飾、以QA方式呈現。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261106123059-6c0eab28ac43a42534926256ed1ddcfa-mobile.jpg?w=800&ssl=1&quality=75" alt="AI熱潮帶動資料中心大舉擴建，也引發用水、用電等環境爭議。圖為2026年10月29日，位於美國加州維農（Vernon）的一座49.5兆瓦（MW）的資料中心正在興建。（攝影／Mario Tama／Getty Images）"></div><p align="center"><em>AI熱潮帶動資料中心大舉擴建，也引發用水、用電等環境爭議。圖為2026年10月29日，位於美國加州維農（Vernon）的一座49.5兆瓦（MW）的資料中心正在興建。（攝影／Mario Tama／Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261106123059-6c0eab28ac43a42534926256ed1ddcfa-mobile.jpg&q=75" alt="AI熱潮帶動資料中心大舉擴建，也引發用水、用電等環境爭議。圖為2026年10月29日，位於美國加州維農（Vernon）的一座49.5兆瓦（MW）的資料中心正在興建。（攝影／Mario Tama／Getty Images）"></div><p align="center"><em>AI熱潮帶動資料中心大舉擴建，也引發用水、用電等環境爭議。圖為2026年10月29日，位於美國加州維農（Vernon）的一座49.5兆瓦（MW）的資料中心正在興建。（攝影／Mario Tama／Getty Images）</em></p>
 
 《報導者》（以下簡稱「報」）：《AI帝國》出版後，AI仍持續飆速成長，這一年有哪些關鍵發展是妳認為值得關注的？又有哪些發展超出妳書寫時的預期，或讓妳重新思考書中的判斷？
 
@@ -2346,7 +2346,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 像是，OpenAI已經因為算力不足，不得不放慢發展速度。他們常表示，算力是很大的限制，而之所以受到限制，是因為土地等資源的問題，讓他們無法按照自己希望的速度興建資料中心。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261106124915-944dd2776539a657897631813e3082ab-mobile.jpg?w=800&ssl=1&quality=75" alt="郝珂靈觀察，中國的AI模型正以低成本、高彈性等優勢，吸引美國學界及新創公司採用。圖為2026年6月2日，學生們在中國浙江大學紫金港校區附近的求是AI探索館內參觀。（攝影／ Qilai Shen／ Bloomberg via Getty Images）"></div><p align="center"><em>郝珂靈觀察，中國的AI模型正以低成本、高彈性等優勢，吸引美國學界及新創公司採用。圖為2026年6月2日，學生們在中國浙江大學紫金港校區附近的求是AI探索館內參觀。（攝影／ Qilai Shen／ Bloomberg via Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261106124915-944dd2776539a657897631813e3082ab-mobile.jpg&q=75" alt="郝珂靈觀察，中國的AI模型正以低成本、高彈性等優勢，吸引美國學界及新創公司採用。圖為2026年6月2日，學生們在中國浙江大學紫金港校區附近的求是AI探索館內參觀。（攝影／ Qilai Shen／ Bloomberg via Getty Images）"></div><p align="center"><em>郝珂靈觀察，中國的AI模型正以低成本、高彈性等優勢，吸引美國學界及新創公司採用。圖為2026年6月2日，學生們在中國浙江大學紫金港校區附近的求是AI探索館內參觀。（攝影／ Qilai Shen／ Bloomberg via Getty Images）</em></p>
 
 報：AI發展是否會放緩的另一個重要因素，是美中之間的競爭。妳在書中也提到，美國對中國愈來愈擔憂，並試圖阻擋中國發展AI，但似乎效果不彰？
 
@@ -2390,7 +2390,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 我認為，台積電應該繼續創新，並繼續在台灣過去幾十年培育的製程知識、專業技術和生態系統之上，製造高階晶片，這才是台灣能持續保持優勢的關鍵。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261106130056-97bce8100103084e7480e681155f8b46-mobile.jpg?w=800&ssl=1&quality=75" alt="掌握先進晶片製造的台灣，被形容為「帝國跳動的心臟」，也握有要求AI產業改變的籌碼。圖為位於南部科學園區楠梓園區內的台積電廠房。（攝影／楊子磊）"></div><p align="center"><em>掌握先進晶片製造的台灣，被形容為「帝國跳動的心臟」，也握有要求AI產業改變的籌碼。圖為位於南部科學園區楠梓園區內的台積電廠房。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261106130056-97bce8100103084e7480e681155f8b46-mobile.jpg&q=75" alt="掌握先進晶片製造的台灣，被形容為「帝國跳動的心臟」，也握有要求AI產業改變的籌碼。圖為位於南部科學園區楠梓園區內的台積電廠房。（攝影／楊子磊）"></div><p align="center"><em>掌握先進晶片製造的台灣，被形容為「帝國跳動的心臟」，也握有要求AI產業改變的籌碼。圖為位於南部科學園區楠梓園區內的台積電廠房。（攝影／楊子磊）</em></p>
 
 報：AI的正向發展願景，應是能促進公共利益，如果要讓AI更好地服務大眾，妳認為需要哪些改變？
 
@@ -2458,27 +2458,27 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 回到剛才談到的台灣角色，台灣確實掌握著當前AI產業最重要的資源，這是一個巨大的籌碼，可以幫助這個產業變得更健全，讓自己，也讓世界各地的人都從中受益。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260420141304-ab44c9b7064ef6181b2f5e5fad8b5721-w400.jpg?w=800&ssl=1&quality=75" alt="全球AI熱潮下，台灣資料中心的用電壓力與電網挑戰"></div><p align="center"><em>全球AI熱潮下，台灣資料中心的用電壓力與電網挑戰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260420141304-ab44c9b7064ef6181b2f5e5fad8b5721-w400.jpg&q=75" alt="全球AI熱潮下，台灣資料中心的用電壓力與電網挑戰"></div><p align="center"><em>全球AI熱潮下，台灣資料中心的用電壓力與電網挑戰</em></p>
 
 儘管台灣的AI資料中心並非以超大型為主，直接用電需求不是目前電力供應最迫切壓力來源，但因台灣相關設置多集中於北部都會區，已對既有電網形成新的壓力。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260427182411-4134d94fe2b702cf1edde4a31485b976-w400.jpg?w=800&ssl=1&quality=75" alt="沙漠有一朵吸走水的雲──《雲過無雨》蘇郁心拍下台積電赴美後地貌變遷"></div><p align="center"><em>沙漠有一朵吸走水的雲──《雲過無雨》蘇郁心拍下台積電赴美後地貌變遷</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260427182411-4134d94fe2b702cf1edde4a31485b976-w400.jpg&q=75" alt="沙漠有一朵吸走水的雲──《雲過無雨》蘇郁心拍下台積電赴美後地貌變遷"></div><p align="center"><em>沙漠有一朵吸走水的雲──《雲過無雨》蘇郁心拍下台積電赴美後地貌變遷</em></p>
 
 「大壩徵用河水，河水化為電力，電力成為光子，光子成為數據。過去這些沙漠之水餵養仙人掌與聚落，如今則餵養嗡嗡作響的機台。」《雲過無雨》是蘇郁心的台積電三部曲之一，詩意描繪台積電赴美擴廠對當地環境的影響。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20220523101326-461931d9fed422265ed191c501ceddac-w400.jpg?w=800&ssl=1&quality=75" alt="企業減碳，循環經濟、消費模式..，產業減碳需要更完整政策"></div><p align="center"><em>企業減碳，循環經濟、消費模式..，產業減碳需要更完整政策</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220523101326-461931d9fed422265ed191c501ceddac-w400.jpg&q=75" alt="企業減碳，循環經濟、消費模式..，產業減碳需要更完整政策"></div><p align="center"><em>企業減碳，循環經濟、消費模式..，產業減碳需要更完整政策</em></p>
 
 台積電在台灣陸續擴廠，帶來地方經濟發展的希望，卻也有龐大用電、碳排等成本隱憂，當全台灣碳排放高達57%來自工業部門，除了企業彼此聯盟研發提高效率、減少碳排的技術，政府也應有大局觀從消費型態等源頭思考產業結構調整。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260605105637-7abefab5c99d1f8253920656351330d0-w400.jpg?w=800&ssl=1&quality=75" alt="【投書】當電力不再理所當然：轉向需求與風險分配的「責任用電」制度化"></div><p align="center"><em>【投書】當電力不再理所當然：轉向需求與風險分配的「責任用電」制度化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260605105637-7abefab5c99d1f8253920656351330d0-w400.jpg&q=75" alt="【投書】當電力不再理所當然：轉向需求與風險分配的「責任用電」制度化"></div><p align="center"><em>【投書】當電力不再理所當然：轉向需求與風險分配的「責任用電」制度化</em></p>
 
 隨著半導體與AI產業快速擴張，電力系統所承受的挑戰，已從單純的供給問題，進一步推升到資源如何配置、誰優先使用、以及由誰承擔限制的制度性課題。歐美如何落實「責任用電」制度化？台灣的政策回應還有哪些不足？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260610155346-b4e0e39ad7cf6c0481d4193e2975ae42-w400.jpg?w=800&ssl=1&quality=75" alt="【投書】AI帶動總體經濟成長，為何多數民眾仍無感、K型分化更嚴重？"></div><p align="center"><em>【投書】AI帶動總體經濟成長，為何多數民眾仍無感、K型分化更嚴重？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260610155346-b4e0e39ad7cf6c0481d4193e2975ae42-w400.jpg&q=75" alt="【投書】AI帶動總體經濟成長，為何多數民眾仍無感、K型分化更嚴重？"></div><p align="center"><em>【投書】AI帶動總體經濟成長，為何多數民眾仍無感、K型分化更嚴重？</em></p>
 
 NIRAS Taiwan資深經濟顧問王穎達透過實質GDP組成、比較外銷為主的製造業與對應民生內需的服務業近5年薪資、產值等數據，說明這些年來經濟成長亮眼但多數民眾無感、AI紅利集中特定產業的發展問題，並提出政策建議。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241112200238-6b78f61bc63bd6b50495542d409da285-w400.jpg?w=800&ssl=1&quality=75" alt="【投書】從半屏山野望護國神山"></div><p align="center"><em>【投書】從半屏山野望護國神山</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241112200238-6b78f61bc63bd6b50495542d409da285-w400.jpg&q=75" alt="【投書】從半屏山野望護國神山"></div><p align="center"><em>【投書】從半屏山野望護國神山</em></p>
 
 本文嘗試回溯從日治時期高雄的軍事戰略定位、國府治台以來的經濟布局、後勁反五輕運動，到目前被稱為「護國神山」的台積電來此設廠，而觸及的高雄城市轉型課題。以歷史回望的視角，讓我們一起來思考什麼是城市的永續發展。
 
@@ -3122,7 +3122,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 善終不是簽署一份預立醫療決定，就能安排好所有事情。從健康時與家人討論醫療意願，到生病後尋求緩和醫療、安寧共照與居家安寧資源，本文整理生命不同階段可採取的行動，幫助病人與家屬在病況改變時，持續溝通照護選擇，不必獨自面對難題。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261028101348-591457f553ce1fda18c84a9c95f83d01-mobile.png?w=800&ssl=1&quality=75" alt="那一天來臨前，我該怎麼做──善終對話，持續進行"></div><p align="center"><em>那一天來臨前，我該怎麼做──善終對話，持續進行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261028101348-591457f553ce1fda18c84a9c95f83d01-mobile.png&q=75" alt="那一天來臨前，我該怎麼做──善終對話，持續進行"></div><p align="center"><em>那一天來臨前，我該怎麼做──善終對話，持續進行</em></p>
 
 沒有一個方法可以保證善終，也沒有人能在健康時，把未來可能遇到的每一種處境都決定好。可以做的，是先留下自己在乎的事。重大疾病真正發生後，隨著病況發展，持續討論醫療與照顧選擇，讓病人的意願持續被理解、得到需要的照顧，盡可能接近病人想要的生活。
 
@@ -3190,7 +3190,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 復健科醫師畢柳鶯被外界視為台灣「斷食善終」最積極的倡議者，也成為醫療倫理爭議焦點。專訪中，她不認為自己只倡議斷食，其實是倡議「善終」。但當病人無法表達意願、也未必處於生命末期，家屬能否代為決定停止餵食？《報導者》請她回應醫界與障礙團體的質疑。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240909090946-9c3180060faed28707abf319fa0f25e6-w400.jpg?w=800&ssl=1&quality=75" alt="居家安寧醫療路上關卡"></div><p align="center"><em>居家安寧醫療路上關卡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240909090946-9c3180060faed28707abf319fa0f25e6-w400.jpg&q=75" alt="居家安寧醫療路上關卡"></div><p align="center"><em>居家安寧醫療路上關卡</em></p>
 
 安寧病房、在宅善終、《自主法》上路多年，國人使用安寧緩和醫療狀況卻不如預期；從醫院往社區、居家推廣安寧療護，障礙一關又一關，諸如人力銜接、照護觀念、拿麻管藥都是關卡⋯⋯
 
@@ -3232,7 +3232,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 「核三重啟」公投才剛結束1年多，下週「廢除非核家園」公投即將登場，這是台灣8年來第4次核能公投。AI發展需要核電支持？核電能解決台電虧損、保障國安？核廢料處置怎解？正反方各有哪些立論？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261120214321-e501de776413dbf96b5886fdcb117ed0-mobile.jpg?w=800&ssl=1&quality=75" alt="2025年5月17日，核三廠2號機停機，台灣核能發電歸零。距去年（2025）「核三重啟」公投一年多，台灣再度迎來核能公投，討論是否使用核電振興經濟，以廢除「非核家園」能源政策。（攝影／謝佩穎）"></div><p align="center"><em>2025年5月17日，核三廠2號機停機，台灣核能發電歸零。距去年（2025）「核三重啟」公投一年多，台灣再度迎來核能公投，討論是否使用核電振興經濟，以廢除「非核家園」能源政策。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120214321-e501de776413dbf96b5886fdcb117ed0-mobile.jpg&q=75" alt="2025年5月17日，核三廠2號機停機，台灣核能發電歸零。距去年（2025）「核三重啟」公投一年多，台灣再度迎來核能公投，討論是否使用核電振興經濟，以廢除「非核家園」能源政策。（攝影／謝佩穎）"></div><p align="center"><em>2025年5月17日，核三廠2號機停機，台灣核能發電歸零。距去年（2025）「核三重啟」公投一年多，台灣再度迎來核能公投，討論是否使用核電振興經濟，以廢除「非核家園」能源政策。（攝影／謝佩穎）</em></p>
 
 去年（2025）「核三重啟」公投 一年多後，由國民黨提案的「廢除非核家園」公投，將於11月28日與地方選舉同日投票。
 
@@ -3250,7 +3250,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 以下為《報導者》由公投說明會內容，整理6大爭點。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261120214506-61f923c2c789d35f692885a74b99197e-mobile.jpg?w=800&ssl=1&quality=75" alt="中選會於2026年11月12日至20日舉辦5場「廢除非核家園」公投電視意見發表會，正反方代表依序為牛煦庭、陳培瑜；陳中舜、賴建信；黃士修、沈佩玲；洪毓祥、王守誠；黃士修、鄧宇佑。圖為11月12日第一場意見發表會的牛煦庭（右）與陳培瑜。（照片提供／中選會）"></div><p align="center"><em>中選會於2026年11月12日至20日舉辦5場「廢除非核家園」公投電視意見發表會，正反方代表依序為牛煦庭、陳培瑜；陳中舜、賴建信；黃士修、沈佩玲；洪毓祥、王守誠；黃士修、鄧宇佑。圖為11月12日第一場意見發表會的牛煦庭（右）與陳培瑜。（照片提供／中選會）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120214506-61f923c2c789d35f692885a74b99197e-mobile.jpg&q=75" alt="中選會於2026年11月12日至20日舉辦5場「廢除非核家園」公投電視意見發表會，正反方代表依序為牛煦庭、陳培瑜；陳中舜、賴建信；黃士修、沈佩玲；洪毓祥、王守誠；黃士修、鄧宇佑。圖為11月12日第一場意見發表會的牛煦庭（右）與陳培瑜。（照片提供／中選會）"></div><p align="center"><em>中選會於2026年11月12日至20日舉辦5場「廢除非核家園」公投電視意見發表會，正反方代表依序為牛煦庭、陳培瑜；陳中舜、賴建信；黃士修、沈佩玲；洪毓祥、王守誠；黃士修、鄧宇佑。圖為11月12日第一場意見發表會的牛煦庭（右）與陳培瑜。（照片提供／中選會）</em></p>
 
 第一場反方代表陳培瑜開頭就質疑，「這根本是一場不該開啟的公投討論，根本是一場不該進行的公投票選。」她指出，「非核家園」寫在《環境基本法》第23條與《氣候變遷因應法》第5條，如果國民黨與民眾黨要刪除相關文字，只要在立法院內逐條討論、逐條審查，最後送到院會表決，就可以刪除「非核家園」4個字。
 
@@ -3268,7 +3268,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 陳中舜表示，這次的公投不是要推翻能源轉型，也不是要反對再生能源，「這場公投是希望能夠幫經濟部、幫台灣爭取更多能源的選項，支持核電不是要去打敗誰，而是要建立一條能夠通往永續低碳的橋，為再生能源爭取更多的時間來發展，為國家的財政跟電價穩定保留更多緩衝空間。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261120213322-8d3b27161e349c5822edca5bcf5b404c-mobile.jpg?w=800&ssl=1&quality=75" alt="2024年10月10日，已停機的美國賓州三哩島核電廠。微軟與能源公司Constellation Energy簽訂20年購電協議，電廠預計於2028年重啟機組，供應微軟資料中心所需電力。（攝影／Chip Somodevilla／Getty Images）"></div><p align="center"><em>2024年10月10日，已停機的美國賓州三哩島核電廠。微軟與能源公司Constellation Energy簽訂20年購電協議，電廠預計於2028年重啟機組，供應微軟資料中心所需電力。（攝影／Chip Somodevilla／Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120213322-8d3b27161e349c5822edca5bcf5b404c-mobile.jpg&q=75" alt="2024年10月10日，已停機的美國賓州三哩島核電廠。微軟與能源公司Constellation Energy簽訂20年購電協議，電廠預計於2028年重啟機組，供應微軟資料中心所需電力。（攝影／Chip Somodevilla／Getty Images）"></div><p align="center"><em>2024年10月10日，已停機的美國賓州三哩島核電廠。微軟與能源公司Constellation Energy簽訂20年購電協議，電廠預計於2028年重啟機組，供應微軟資料中心所需電力。（攝影／Chip Somodevilla／Getty Images）</em></p>
 
 牛煦庭指出，「現在是AI算力大爆發時代，」包括輝達、Google等科技公司的投資，以及台積電發展先進製程，都需要龐大且穩定的基載電力，而「間歇性綠電無法當作工業基載，沒有核電作骨幹，高科技產業如何來台灣擴產？」他並主張，國際的趨勢已從使用100%再生能源（RE100）升級為使用全天候無碳電力（24/7 CFE），「全球都在走核綠共存的無碳電力」。
 
@@ -3280,7 +3280,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 第三場反方代表沈佩玲指出，即便科技公司採購核能，都不代表核能就是未來的主流，「他們同時壓了大把大把的資金在再生能源身上。」她表示，企業追求全天候無碳電力，不是只用核能才算數，也可以運用風電、光電、儲能、地熱。她並質疑，如果正方要用核電支應產業需求，但要蓋哪一種機組、何時完工、成本多少都還不清楚，「什麼時候半導體產業跟AI產業可以等到第一度電？而且哪一位縣市首長要來做這一個核能發電廠？」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261120213303-b689910882c4b7668e71cbce79446935-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年1月21日，日本新潟縣柏崎刈羽核電廠中央控制室，工作人員執行6號機反應爐啟動程序。這是該電廠自2011年福島核災後首次重啟機組。（攝影／Japan Pool／Jiji Press／AFP）"></div><p align="center"><em>2026年1月21日，日本新潟縣柏崎刈羽核電廠中央控制室，工作人員執行6號機反應爐啟動程序。這是該電廠自2011年福島核災後首次重啟機組。（攝影／Japan Pool／Jiji Press／AFP）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120213303-b689910882c4b7668e71cbce79446935-mobile.jpg&q=75" alt="2026年1月21日，日本新潟縣柏崎刈羽核電廠中央控制室，工作人員執行6號機反應爐啟動程序。這是該電廠自2011年福島核災後首次重啟機組。（攝影／Japan Pool／Jiji Press／AFP）"></div><p align="center"><em>2026年1月21日，日本新潟縣柏崎刈羽核電廠中央控制室，工作人員執行6號機反應爐啟動程序。這是該電廠自2011年福島核災後首次重啟機組。（攝影／Japan Pool／Jiji Press／AFP）</em></p>
 
 公投理由書提出，在核四廠區興建新一代大型機組，或引進小型模組化反應爐（SMR），為AI與半導體產業供電，也提出以SMR進行海水淡化，以及利用核能產氫的構想。
 
@@ -3294,7 +3294,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 此外，鄧宇佑也指出，因為各種技術發展不順，導致SMR的興建成本比當年預估高出3到7倍，依照澳洲聯邦科學與工業研究組織（CSIRO）的報告，換算下來每度電要7到13元，比舊核電技術還要貴。「連Meta自己都說，跟太陽能、風電比起來，SMR更花錢、開發更久、法規更多。Amazon也說，先進核電還需要投資才可能會成功。對科技巨頭來說，核電是押注未來的實驗；他們現在真正靠的，還是再生能源。」此外SMR因為模組小型化，燃料棒的使用效率差，會產生2到30倍之多的核廢料。鄧宇佑質疑，台灣連現存核廢料的問題都還沒解決了，正方還主張要在科學園區、在人口密集區蓋SMR，「是希望每個縣市都來一個核廢料貯存場嗎？」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261120214557-bdee4f868b362533ce5f20fb7ea3d323-mobile.jpg?w=800&ssl=1&quality=75" alt="2025年5月17日晚間，環保團體在台電大樓前舉辦晚會，將「非核家園」字樣投影於大樓外牆，迎接台灣核能發電歸零的時刻。（攝影／黃世澤）"></div><p align="center"><em>2025年5月17日晚間，環保團體在台電大樓前舉辦晚會，將「非核家園」字樣投影於大樓外牆，迎接台灣核能發電歸零的時刻。（攝影／黃世澤）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120214557-bdee4f868b362533ce5f20fb7ea3d323-mobile.jpg&q=75" alt="2025年5月17日晚間，環保團體在台電大樓前舉辦晚會，將「非核家園」字樣投影於大樓外牆，迎接台灣核能發電歸零的時刻。（攝影／黃世澤）"></div><p align="center"><em>2025年5月17日晚間，環保團體在台電大樓前舉辦晚會，將「非核家園」字樣投影於大樓外牆，迎接台灣核能發電歸零的時刻。（攝影／黃世澤）</em></p>
 
 牛煦庭表示，核能本身具備極強的抗通膨體質，今年來國際化石燃料價格暴漲，是造成台電與中油動輒幾千億虧損的最大元凶。他說，「燃氣發電在台灣占比大量增加，而原料價格就是燃氣發電成本的7成5到8成5，反觀核能發電原料成本只占10％到15％。」
 
@@ -3304,7 +3304,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 陳中舜表示，「政府一再強調說國營事業的虧損是來自於最近國際能源價格上漲，這個時候我們是不是應該調整我們對燃料的需求？」他說，假如用2025年的標準成本來算的話，「若核二、核三還在運轉，省下來的天然氣一年可能有辦法替國庫節省450億到1,350億成本，我們一年有360艘的天然氣船要進港，如果說今天有核能發電的話，至少可以減少60個天然氣船的航班，這對台灣的能源安全相當重要。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261120213415-8efa0c1420d6ddf1602e3a7fbdecdbbd-mobile.jpg?w=800&ssl=1&quality=75" alt="位於桃園觀塘的第三天然氣接收站。台灣高度仰賴進口能源，天然氣的儲備與運輸安全，也是此次核能公投正反雙方交鋒的焦點。（攝影／楊子磊）"></div><p align="center"><em>位於桃園觀塘的第三天然氣接收站。台灣高度仰賴進口能源，天然氣的儲備與運輸安全，也是此次核能公投正反雙方交鋒的焦點。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120213415-8efa0c1420d6ddf1602e3a7fbdecdbbd-mobile.jpg&q=75" alt="位於桃園觀塘的第三天然氣接收站。台灣高度仰賴進口能源，天然氣的儲備與運輸安全，也是此次核能公投正反雙方交鋒的焦點。（攝影／楊子磊）"></div><p align="center"><em>位於桃園觀塘的第三天然氣接收站。台灣高度仰賴進口能源，天然氣的儲備與運輸安全，也是此次核能公投正反雙方交鋒的焦點。（攝影／楊子磊）</em></p>
 
 洪毓祥表示，除了經濟以外，能源的政策更是直接關係到國家安全與能源韌性，「台灣是一座海島，我們的獨立電網沒有辦法像德國一樣，把核電廠關掉後，可以牽電線去跟鄰近的國家買核電。」更嚴峻的是，洪毓祥說，台灣有高達 94.6％ 的能源是仰賴進口，在非核家園的政策底下，為了彌補核電歸零的發電缺口、為了彌補再生能源沒辦法達到的目標，政府把全國50%的電力押注在燃氣發電上，這對國家安全造成極大的風險。
 
@@ -3318,7 +3318,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 第四場反方代表王守誠則認為，台灣沒有核電產業鏈，無論是核燃料或是要更換維修的零組件也都是依賴進口，因此比起重啟核電，更應該加速發展24小時穩定自產的地熱再生能源才是更安全的選項。他說，台灣位處在地震帶上，一旦核電廠所在位置的斷層發生錯動，那不光是造成能源問題，更可能造成核災危機，「與其回頭走一條讓台灣人承擔核安風險的老路，不如加速朝向一條更安全的新路。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261120213250-91fe393aaf002b77afab0b4b070323a2-mobile.jpg?w=800&ssl=1&quality=75" alt="2024年10月23日，台電展開核一廠室外乾式貯存設施熱測試，將用過核燃料從燃料池移往乾式貯存設施。該設施在2024年取得水土保持設施完工證明。（照片提供／台電／中央社）"></div><p align="center"><em>2024年10月23日，台電展開核一廠室外乾式貯存設施熱測試，將用過核燃料從燃料池移往乾式貯存設施。該設施在2024年取得水土保持設施完工證明。（照片提供／台電／中央社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120213250-91fe393aaf002b77afab0b4b070323a2-mobile.jpg&q=75" alt="2024年10月23日，台電展開核一廠室外乾式貯存設施熱測試，將用過核燃料從燃料池移往乾式貯存設施。該設施在2024年取得水土保持設施完工證明。（照片提供／台電／中央社）"></div><p align="center"><em>2024年10月23日，台電展開核一廠室外乾式貯存設施熱測試，將用過核燃料從燃料池移往乾式貯存設施。該設施在2024年取得水土保持設施完工證明。（照片提供／台電／中央社）</em></p>
 
 陳培瑜以核一、核二廠的乾式貯存設施為例，指出台電過去推動乾式貯存時，「新北市不給蓋就是不給蓋，屢屢用各式各樣的為難，沒有辦法讓台電順利成立乾式貯存廠，最後是透過行政訴訟才得以解決。」
 
@@ -3330,7 +3330,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 沈佩玲則提到自己過去一年參訪芬蘭的經驗，「看到這個國家從決定地質到場址、建立法規、整個科學的研究、財務的安排、跟地方的溝通這期間花了40多年。」她表示關鍵在於，「芬蘭製造的核廢料要由芬蘭來處理」，以及「沒有核廢處置方案，我們（芬蘭）就不會設核電廠」。她說，「這廣大的溝通工程就是我們現在所缺乏的。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261120213313-4d70331c5183763a7382b2b869f64924-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年5月18日，工作人員走在芬蘭Onkalo核廢料最終處置場的地下坑道。這座位於地下400多公尺的設施，於同年10月成為全球首座取得運轉執照的高階核廢料深層地質處置場。（攝影／Alessandro Rampazzo／AFP）"></div><p align="center"><em>2026年5月18日，工作人員走在芬蘭Onkalo核廢料最終處置場的地下坑道。這座位於地下400多公尺的設施，於同年10月成為全球首座取得運轉執照的高階核廢料深層地質處置場。（攝影／Alessandro Rampazzo／AFP）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261120213313-4d70331c5183763a7382b2b869f64924-mobile.jpg&q=75" alt="2026年5月18日，工作人員走在芬蘭Onkalo核廢料最終處置場的地下坑道。這座位於地下400多公尺的設施，於同年10月成為全球首座取得運轉執照的高階核廢料深層地質處置場。（攝影／Alessandro Rampazzo／AFP）"></div><p align="center"><em>2026年5月18日，工作人員走在芬蘭Onkalo核廢料最終處置場的地下坑道。這座位於地下400多公尺的設施，於同年10月成為全球首座取得運轉執照的高階核廢料深層地質處置場。（攝影／Alessandro Rampazzo／AFP）</em></p>
 
 鄧宇佑也舉其他國家如何針對核電廠或核廢料處置凝聚社會共識。例如，公投大國瑞士，全國性公投的提案必須歷經國會與社會2到3年的深度討論，確認主文客觀、具體、可執行。而曾經發生過311福島核災的日本，決定是否重啟核電廠的關鍵也不是全國性公投；日本政府與電力公司必須獲得核電廠所在縣市在地居民、地方議會以及知事（也就是縣市長）的實質同意，才有可能重啟核電廠。
 
@@ -3340,27 +3340,27 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 賴建信強調，核廢料的處理、核電是否重啟都是高度專業的問題，「不是靠政治或公投就能解決。」政府始終抱持著核安無虞、核廢有解、社會有共識3個前提在面對核電問題，「無論是既有的核電廠或是新式核電廠，面臨的地質條件、極端氣候風險是否可以管理，機組的老化與劣化如何更新？是否可以安全無虞地運轉？我們希望讓專業人員進行專業的評估與判斷，核電場的安全風險、專業的科學驗證，都無法透過一張公投票去取代。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250816150844-7573a4107c98d8a5ca5bb1a08f7c4073-w400.jpg?w=800&ssl=1&quality=75" alt="核能發電成本最低？核廢處置有新解？7大爭點看「重啟核三公投」正反意見"></div><p align="center"><em>核能發電成本最低？核廢處置有新解？7大爭點看「重啟核三公投」正反意見</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250816150844-7573a4107c98d8a5ca5bb1a08f7c4073-w400.jpg&q=75" alt="核能發電成本最低？核廢處置有新解？7大爭點看「重啟核三公投」正反意見"></div><p align="center"><em>核能發電成本最低？核廢處置有新解？7大爭點看「重啟核三公投」正反意見</em></p>
 
 重啟核三公投將在8月23日投票，此前正反方於5場意見發表會上，針對核電成本、老舊電廠重啟的核安疑慮、核廢料處置等議題進行攻防。《報導者》以7大爭點整理正反方意見，並進行資料補充，提供讀者參考。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250823223742-6ce9392837db894356700ea50923328c-w400.jpg?w=800&ssl=1&quality=75" alt="重啟核三公投：434萬人同意但未達門檻；賴清德：迅速制定安全審查辦法；在野喊話扭轉錯誤能源政策"></div><p align="center"><em>重啟核三公投：434萬人同意但未達門檻；賴清德：迅速制定安全審查辦法；在野喊話扭轉錯誤能源政策</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250823223742-6ce9392837db894356700ea50923328c-w400.jpg&q=75" alt="重啟核三公投：434萬人同意但未達門檻；賴清德：迅速制定安全審查辦法；在野喊話扭轉錯誤能源政策"></div><p align="center"><em>重啟核三公投：434萬人同意但未達門檻；賴清德：迅速制定安全審查辦法；在野喊話扭轉錯誤能源政策</em></p>
 
 這次公投同意雖大幅超過不同意，但比例未達門檻。提案人黃國昌與在野黨魁朱立倫稱這次結果反映民意對核能的支持，環團則認為約3成投票率的結果並不具有民意代表性。相較前兩次核能公投，選民投票動向有哪些改變？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240809222025-e9bb421fad458ad6dab9d98f183d8dae-w400.jpg?w=800&ssl=1&quality=75" alt="台灣核電延役可行嗎？ 美、法、日的老舊反應爐延命診斷"></div><p align="center"><em>台灣核電延役可行嗎？ 美、法、日的老舊反應爐延命診斷</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240809222025-e9bb421fad458ad6dab9d98f183d8dae-w400.jpg&q=75" alt="台灣核電延役可行嗎？ 美、法、日的老舊反應爐延命診斷"></div><p align="center"><em>台灣核電延役可行嗎？ 美、法、日的老舊反應爐延命診斷</em></p>
 
 在台灣最後一部核三廠二號機將在2025年停機之際，延役議題重新引起各方論辯，其中核能大國美國、法國，以及經歷福島核災後，走上核電復興，卻無法忽略斷層問題的日本，如何面對核電延役的法規、成本與核安風險問題？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240812182838-d2005b45aa2eb527b2c47fd6bfea05bc-w400.jpg?w=800&ssl=1&quality=75" alt="屏東恆春反核者的孤獨之路"></div><p align="center"><em>屏東恆春反核者的孤獨之路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240812182838-d2005b45aa2eb527b2c47fd6bfea05bc-w400.jpg&q=75" alt="屏東恆春反核者的孤獨之路"></div><p align="center"><em>屏東恆春反核者的孤獨之路</em></p>
 
 當立委、各方意見領袖爭執是否修法放寬老舊核電廠延役標準時，恆春半島四鄉鎮長也發聲力挺核三延役。但一般在地居民怎麼想？在當地緊密的社群網絡中，仍堅守反核立場的居民，有哪些擔憂？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250524213302-baaf8173c19284bae6b9ccf9231d4870-w400.png?w=800&ssl=1&quality=75" alt="核電歸零後的能源新局，與再生能源進展落後的現實"></div><p align="center"><em>核電歸零後的能源新局，與再生能源進展落後的現實</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250524213302-baaf8173c19284bae6b9ccf9231d4870-w400.png&q=75" alt="核電歸零後的能源新局，與再生能源進展落後的現實"></div><p align="center"><em>核電歸零後的能源新局，與再生能源進展落後的現實</em></p>
 
 隨著核三最後一部核電機組停機，台灣正式「核電歸零」。然而，2016年訂出的2025年天然氣50%、燃煤30%、再生能源20%能源配比目標，卻未同步跟上。記者以圖表全面盤點目標缺口、關鍵項目，檢視政府的承諾與現實落差。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240808212156-715c16765f8ef3097b4f772bfa473957-w400.jpg?w=800&ssl=1&quality=75" alt="【投書】續用核電可提升競爭力，不應輕言放棄"></div><p align="center"><em>【投書】續用核電可提升競爭力，不應輕言放棄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240808212156-715c16765f8ef3097b4f772bfa473957-w400.jpg&q=75" alt="【投書】續用核電可提升競爭力，不應輕言放棄"></div><p align="center"><em>【投書】續用核電可提升競爭力，不應輕言放棄</em></p>
 
 綠能開發進度不如預期，燃氣發電又有供氣不確定性，面對景氣強力復甦與產業不斷擴充的大量用電需求，政府應重新調整現行的能源轉型政策。唯有務實納入續用核電的選項，方可讓民眾與企業都放心。
 
@@ -3404,41 +3404,41 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-mobile.jpg?w=800&ssl=1&quality=75" alt="芒草在賽夏族paSta'ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）"></div><p align="center"><em>芒草在賽夏族paSta'ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-mobile.jpg&q=75" alt="芒草在賽夏族paSta'ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）"></div><p align="center"><em>芒草在賽夏族paSta'ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）</em></p>
 
 人口不多的賽夏族，一年間有十餘個大小祭典，其中最重要的即為paSta'ay（音近巴斯達隘，矮靈祭）。祭典的舉辦是為了表達對矮靈的感謝與歉疚。早在正式祭典前一、兩個月的準備期間，賽夏族人便懷著敬畏之心，謹慎遵循繁複的祭儀與禁忌，並將祭典視為與族群共存亡的象徵。
 
 位於新竹縣五峰鄉的賽夏北群，世代生活於泰雅族部落環繞的環境中，長期的接觸與通婚，使泰雅文化深深影響北群賽夏族人的日常生活。在人口與文化影響力相對弱勢的處境下，賽夏族語亦長期處於瀕危狀態。當族人逐漸失去以自身族語與矮靈溝通、連結的能力，語言的流失也成為paSta'ay祭儀傳承乃至整個族群認同的隱憂。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105753-60905fb778e19b10bcdb57f34323ed4d-mobile.jpg?w=800&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div><p align="center"><em>（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105753-60905fb778e19b10bcdb57f34323ed4d-mobile.jpg&q=75" alt="（攝影／謝佩穎）"></div><p align="center"><em>（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105810-238232a14796ba264bab1a0a7fe50a5f-mobile.jpg?w=800&ssl=1&quality=75" alt="臀鈴是祭典中唯一的響器，與族人的歌聲交織，通常由數根竹管或金屬管組成，綴有小圓鏡、鈴鐺等飾物，垂掛在背負者的腰臀間。族人擺動身體，帶動臀鈴相互碰撞，發出清脆聲響。（攝影／謝佩穎）"></div><p align="center"><em>臀鈴是祭典中唯一的響器，與族人的歌聲交織，通常由數根竹管或金屬管組成，綴有小圓鏡、鈴鐺等飾物，垂掛在背負者的腰臀間。族人擺動身體，帶動臀鈴相互碰撞，發出清脆聲響。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105810-238232a14796ba264bab1a0a7fe50a5f-mobile.jpg&q=75" alt="臀鈴是祭典中唯一的響器，與族人的歌聲交織，通常由數根竹管或金屬管組成，綴有小圓鏡、鈴鐺等飾物，垂掛在背負者的腰臀間。族人擺動身體，帶動臀鈴相互碰撞，發出清脆聲響。（攝影／謝佩穎）"></div><p align="center"><em>臀鈴是祭典中唯一的響器，與族人的歌聲交織，通常由數根竹管或金屬管組成，綴有小圓鏡、鈴鐺等飾物，垂掛在背負者的腰臀間。族人擺動身體，帶動臀鈴相互碰撞，發出清脆聲響。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105840-8fc95b18a829fa13f6ba6c54ade3ab3e-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105840-8fc95b18a829fa13f6ba6c54ade3ab3e-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105919-fde9a34f230569d8c0ed4975c039fff6-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105919-fde9a34f230569d8c0ed4975c039fff6-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105940-8794b41ea75feae4b9626fa08b2d48a7-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105940-8794b41ea75feae4b9626fa08b2d48a7-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210111920-9bf2f7ad9027b7deae2eafc5c3aa42c7-mobile.jpg?w=800&ssl=1&quality=45" alt="北群五峰的十年大祭，由夏家負責背負sinaton（大祭旗）。祭典中，胡姓、章姓族人協助扶旗，每隔兩小時左右會進祭場繞場。（攝影／謝佩穎）"></div><p align="center"><em>北群五峰的十年大祭，由夏家負責背負sinaton（大祭旗）。祭典中，胡姓、章姓族人協助扶旗，每隔兩小時左右會進祭場繞場。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210111920-9bf2f7ad9027b7deae2eafc5c3aa42c7-mobile.jpg&q=50" alt="北群五峰的十年大祭，由夏家負責背負sinaton（大祭旗）。祭典中，胡姓、章姓族人協助扶旗，每隔兩小時左右會進祭場繞場。（攝影／謝佩穎）"></div><p align="center"><em>北群五峰的十年大祭，由夏家負責背負sinaton（大祭旗）。祭典中，胡姓、章姓族人協助扶旗，每隔兩小時左右會進祭場繞場。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112105-6934978016ba06c83293785e7daf03fe-mobile.jpg?w=800&ssl=1&quality=75" alt="肩旗（kilakil）呈倒扇形，南群的肩旗則為長形。旗面寫有家族姓氏，通常綴有鈴鐺與色彩鮮豔的飾物。各姓氏的壯丁扛著肩旗，全程踏著微微跳動的步伐，讓旗身持續搖晃，以此娛樂停留在旗上、觀看祭典的ta'ay（矮靈）。（攝影／謝佩穎）"></div><p align="center"><em>肩旗（kilakil）呈倒扇形，南群的肩旗則為長形。旗面寫有家族姓氏，通常綴有鈴鐺與色彩鮮豔的飾物。各姓氏的壯丁扛著肩旗，全程踏著微微跳動的步伐，讓旗身持續搖晃，以此娛樂停留在旗上、觀看祭典的ta'ay（矮靈）。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112105-6934978016ba06c83293785e7daf03fe-mobile.jpg&q=75" alt="肩旗（kilakil）呈倒扇形，南群的肩旗則為長形。旗面寫有家族姓氏，通常綴有鈴鐺與色彩鮮豔的飾物。各姓氏的壯丁扛著肩旗，全程踏著微微跳動的步伐，讓旗身持續搖晃，以此娛樂停留在旗上、觀看祭典的ta'ay（矮靈）。（攝影／謝佩穎）"></div><p align="center"><em>肩旗（kilakil）呈倒扇形，南群的肩旗則為長形。旗面寫有家族姓氏，通常綴有鈴鐺與色彩鮮豔的飾物。各姓氏的壯丁扛著肩旗，全程踏著微微跳動的步伐，讓旗身持續搖晃，以此娛樂停留在旗上、觀看祭典的ta'ay（矮靈）。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112124-4879656e966e4adb50fe33234efcd014-mobile.jpg?w=800&ssl=1&quality=75" alt="祭典的參加者須先前往祭屋，由朱家族人協助在身上繫上芒草，讓ta'ay（矮靈）辨識出是「自己人」。圖為族人將事先摘好的芒草帶入祭屋。（攝影／謝佩穎）"></div><p align="center"><em>祭典的參加者須先前往祭屋，由朱家族人協助在身上繫上芒草，讓ta'ay（矮靈）辨識出是「自己人」。圖為族人將事先摘好的芒草帶入祭屋。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112124-4879656e966e4adb50fe33234efcd014-mobile.jpg&q=75" alt="祭典的參加者須先前往祭屋，由朱家族人協助在身上繫上芒草，讓ta'ay（矮靈）辨識出是「自己人」。圖為族人將事先摘好的芒草帶入祭屋。（攝影／謝佩穎）"></div><p align="center"><em>祭典的參加者須先前往祭屋，由朱家族人協助在身上繫上芒草，讓ta'ay（矮靈）辨識出是「自己人」。圖為族人將事先摘好的芒草帶入祭屋。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112140-763aa0b0c5d3fc9673adb3f142ba56c7-mobile.jpg?w=800&ssl=1&quality=75" alt="祭儀第二天午夜零時，朱姓總主祭（前中）與趙姓頭目（後中）率領各姓氏爐主走到祭場中央，面向東方祭告矮靈並訓勉族人。（攝影／謝佩穎）"></div><p align="center"><em>祭儀第二天午夜零時，朱姓總主祭（前中）與趙姓頭目（後中）率領各姓氏爐主走到祭場中央，面向東方祭告矮靈並訓勉族人。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112140-763aa0b0c5d3fc9673adb3f142ba56c7-mobile.jpg&q=75" alt="祭儀第二天午夜零時，朱姓總主祭（前中）與趙姓頭目（後中）率領各姓氏爐主走到祭場中央，面向東方祭告矮靈並訓勉族人。（攝影／謝佩穎）"></div><p align="center"><em>祭儀第二天午夜零時，朱姓總主祭（前中）與趙姓頭目（後中）率領各姓氏爐主走到祭場中央，面向東方祭告矮靈並訓勉族人。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112734-c04ea8d7506afce5125a42b0b457065f-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112734-c04ea8d7506afce5125a42b0b457065f-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112316-0676604a0cba48ef2ccc40f009796924-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112316-0676604a0cba48ef2ccc40f009796924-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112507-eb86572907b6a4233b50c463735cd3de-mobile.jpg?w=800&ssl=1&quality=75" alt="族人衝上前撿拾斷梢往東方丟棄，藉此取得矮靈的祝福。（攝影／謝佩穎）"></div><p align="center"><em>族人衝上前撿拾斷梢往東方丟棄，藉此取得矮靈的祝福。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112507-eb86572907b6a4233b50c463735cd3de-mobile.jpg&q=75" alt="族人衝上前撿拾斷梢往東方丟棄，藉此取得矮靈的祝福。（攝影／謝佩穎）"></div><p align="center"><em>族人衝上前撿拾斷梢往東方丟棄，藉此取得矮靈的祝福。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112442-500dca09941906812def451e034ca3a6-mobile.jpg?w=800&ssl=1&quality=75" alt="男性族人躍起抓取繫在台灣赤楊木上的芒草結，相傳抓到的人能沾得福氣。（攝影／謝佩穎）"></div><p align="center"><em>男性族人躍起抓取繫在台灣赤楊木上的芒草結，相傳抓到的人能沾得福氣。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112442-500dca09941906812def451e034ca3a6-mobile.jpg&q=75" alt="男性族人躍起抓取繫在台灣赤楊木上的芒草結，相傳抓到的人能沾得福氣。（攝影／謝佩穎）"></div><p align="center"><em>男性族人躍起抓取繫在台灣赤楊木上的芒草結，相傳抓到的人能沾得福氣。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112417-1af2425dde39298b5e4630229026be3e-mobile.jpg?w=800&ssl=1&quality=75" alt="象徵矮人休憩的樹木架橋固定後，由族人用力抖動支架直到樹梢斷裂，重現矮人墜落場景。（攝影／謝佩穎）"></div><p align="center"><em>象徵矮人休憩的樹木架橋固定後，由族人用力抖動支架直到樹梢斷裂，重現矮人墜落場景。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112417-1af2425dde39298b5e4630229026be3e-mobile.jpg&q=75" alt="象徵矮人休憩的樹木架橋固定後，由族人用力抖動支架直到樹梢斷裂，重現矮人墜落場景。（攝影／謝佩穎）"></div><p align="center"><em>象徵矮人休憩的樹木架橋固定後，由族人用力抖動支架直到樹梢斷裂，重現矮人墜落場景。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112355-9c3e0b2e061261b090b25bfc1fe17e13-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112355-9c3e0b2e061261b090b25bfc1fe17e13-mobile.jpg&q=75"></div>
 
 在尚未建立族語書寫系統、也沒有電子設備協助記錄祭歌與祭儀的年代，族人仰賴口耳相傳與百年來不曾間斷的身體實踐，將paSta'ay所蘊藏的文化意涵一代代傳承至今。然而，如今年輕族人多半在外工作、生活，留在部落者不多，能夠抽出時間返家參與練唱或協助其他祭典事宜，已屬難得。
 
@@ -3446,51 +3446,51 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 祭典結束後，賽夏年輕一代盡情釋放壓力。那些看似無所顧忌的笑鬧與玩樂，仍折射出恐懼、擔憂、不甘、釋然、承擔與希望等交織的情緒，泛著微微的光芒，在彼此身上相互映照。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112540-072b5791676ed5261f6187264f193ed5-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112540-072b5791676ed5261f6187264f193ed5-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112559-f95128721a87012a62b3d85256b23418-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行'a'iyalaeho:（河邊會談）。依照paSta'ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）"></div><p align="center"><em>2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行'a'iyalaeho:（河邊會談）。依照paSta'ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112559-f95128721a87012a62b3d85256b23418-mobile.jpg&q=75" alt="2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行'a'iyalaeho:（河邊會談）。依照paSta'ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）"></div><p align="center"><em>2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行'a'iyalaeho:（河邊會談）。依照paSta'ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112619-a3a715c54de5a7a3c62de79b934ee82d-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112619-a3a715c54de5a7a3c62de79b934ee82d-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112849-0fc6998f1089227053c75dc395ecbaf5-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112849-0fc6998f1089227053c75dc395ecbaf5-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113602-d3494b7072526c901f0de79be4e04efb-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113602-d3494b7072526c901f0de79be4e04efb-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112832-615b25f7a5b256b9070c5e4371e73911-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112832-615b25f7a5b256b9070c5e4371e73911-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261212101058-04d1729e78f5fbbc4727436d52c0ea0f-mobile.jpg?w=800&ssl=1&quality=75" alt="祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta'ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）"></div><p align="center"><em>祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta'ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261212101058-04d1729e78f5fbbc4727436d52c0ea0f-mobile.jpg&q=75" alt="祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta'ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）"></div><p align="center"><em>祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta'ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112920-f41f3bc401a630ddbd0cb73d356dd13a-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112920-f41f3bc401a630ddbd0cb73d356dd13a-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112940-8ceebe2beb7dc0c42cda20ed71ab99a9-mobile.jpg?w=800&ssl=1&quality=75" alt="河邊送靈儀式後，族人終於卸下壓力。青年們以樹枝、空酒瓶及紙板製作簡易的「肩旗」，戲仿祭典中的儀式，以輕鬆玩鬧的方式，重現祭歌與祭舞。（攝影／謝佩穎）"></div><p align="center"><em>河邊送靈儀式後，族人終於卸下壓力。青年們以樹枝、空酒瓶及紙板製作簡易的「肩旗」，戲仿祭典中的儀式，以輕鬆玩鬧的方式，重現祭歌與祭舞。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112940-8ceebe2beb7dc0c42cda20ed71ab99a9-mobile.jpg&q=75" alt="河邊送靈儀式後，族人終於卸下壓力。青年們以樹枝、空酒瓶及紙板製作簡易的「肩旗」，戲仿祭典中的儀式，以輕鬆玩鬧的方式，重現祭歌與祭舞。（攝影／謝佩穎）"></div><p align="center"><em>河邊送靈儀式後，族人終於卸下壓力。青年們以樹枝、空酒瓶及紙板製作簡易的「肩旗」，戲仿祭典中的儀式，以輕鬆玩鬧的方式，重現祭歌與祭舞。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113000-c12540fc902f37d1c08b65c1d85ad123-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113000-c12540fc902f37d1c08b65c1d85ad123-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113015-aaac431fef08d5669c75097f6afd3629-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113015-aaac431fef08d5669c75097f6afd3629-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113029-e7bc9be854e755cc66b2051af1c0a316-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113029-e7bc9be854e755cc66b2051af1c0a316-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg?w=800&ssl=1&quality=75" alt="走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg&q=75" alt="走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定</em></p>
 
 記者隨著《矮人祭之歌》數位修復版放映，走進位於新竹縣五峰鄉原拍攝地的賽夏矮靈祭場。恰逢十年大祭，我們從祭典的準備期、河邊會議、練歌現場、祭場，最後隨著族人抵達溪邊完成河邊送靈儀式，感受到矮人與賽夏人的約定，百年來根深蒂固。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210104200-d6a14c9b5ce48ecbae590e266b13d4f4-w400.jpg?w=800&ssl=1&quality=75" alt="40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化"></div><p align="center"><em>40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210104200-d6a14c9b5ce48ecbae590e266b13d4f4-w400.jpg&q=75" alt="40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化"></div><p align="center"><em>40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化</em></p>
 
 今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230131144600-af3379e30de71062ab6252de3fad4d36-w400.jpg?w=800&ssl=1&quality=75" alt="重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路"></div><p align="center"><em>重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230131144600-af3379e30de71062ab6252de3fad4d36-w400.jpg&q=75" alt="重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路"></div><p align="center"><em>重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路</em></p>
 
 2022年，苗栗南庄首度出現賽夏族人組成的林業合作社，承包林務局伐木業務，寫下台灣林業史新頁──其中還包含曾參與盜伐的山老鼠。歷經近80年與林務局的對立、和解，原住民終以主角身分抬頭挺胸走進森林。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240828151927-e4700943d84a05b0de8d5af24980ee29-w400.jpg?w=800&ssl=1&quality=75" alt="走入日常祭儀的「土坂時間」：擺脫觀光凝視的部落文化展現，如何成為可能？"></div><p align="center"><em>走入日常祭儀的「土坂時間」：擺脫觀光凝視的部落文化展現，如何成為可能？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240828151927-e4700943d84a05b0de8d5af24980ee29-w400.jpg&q=75" alt="走入日常祭儀的「土坂時間」：擺脫觀光凝視的部落文化展現，如何成為可能？"></div><p align="center"><em>走入日常祭儀的「土坂時間」：擺脫觀光凝視的部落文化展現，如何成為可能？</em></p>
 
 在東部振興觀光的討論聲中，位處南迴、沒有大山大水的土坂部落，試著跳脫觀光客的凝視，讓族人在小米收穫祭述說自己的故事。觀光客不再只是遙遠的他者，而是日常祭儀的一分子、部落文化傳播的生力軍。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240828150637-03bc5bb88811d9c1158e6a3d6c5ab559-w400.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240828150637-03bc5bb88811d9c1158e6a3d6c5ab559-w400.jpg&q=75"></div>
 
 有別於許多地方導覽員都是地方耆老，土坂部落見學之旅團隊大膽讓部落高中生、大學生成為引路人，介紹偷跑去喝酒睡覺的小角落，分享自己的夢想、失落和驕傲。這樣的交流讓部落新生代能被看見、也看見更多未來可能⋯⋯
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240813145910-855e7f89906c41d79ca1845d92d87869-w400.JPG?w=800&ssl=1&quality=75" alt="林潤華／重返人間的鬼魅──讀《噤聲之界：北臺灣客庄與原民的百年纏結和對話》"></div><p align="center"><em>林潤華／重返人間的鬼魅──讀《噤聲之界：北臺灣客庄與原民的百年纏結和對話》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240813145910-855e7f89906c41d79ca1845d92d87869-w400.JPG&q=75" alt="林潤華／重返人間的鬼魅──讀《噤聲之界：北臺灣客庄與原民的百年纏結和對話》"></div><p align="center"><em>林潤華／重返人間的鬼魅──讀《噤聲之界：北臺灣客庄與原民的百年纏結和對話》</em></p>
 
 《噤聲之界》作者梁廷毓梳理自身家族、乃至北台灣許多漢人／客家移民開墾史的佚失片段，其中，「無頭祖先」便是帶領讀者進入家族史乃至於族群衝突歷史的楔子，「靈異傳說」讓歷史小人物也能藉魂發聲⋯⋯
 
@@ -4472,7 +4472,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 翻開台灣圓環改造年表，從2022年台南歸仁圓環以來，全台共有11個新設置、或舊圓環大幅度更新標誌標線、或從正交改為圓環⋯⋯本文分析這些變革的成效，也作為其他路口改造的參考。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg?w=800&ssl=1&quality=75" alt="馬路醫生"></div><p align="center"><em>馬路醫生</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg&q=75" alt="馬路醫生"></div><p align="center"><em>馬路醫生</em></p>
 
 25歲的劉冠頡、35歲的莊哲維，兩人因「畫馬路」的狂熱而在網路社群認識。他們除了親身推動馬路改造，也正著手於一本「完全道路設計」，希望成為台灣所有道路設計的規範藍圖。
 

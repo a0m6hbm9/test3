@@ -1,10 +1,116 @@
+### 以色列新总理：哈玛斯仍未瓦解 以军将续留加萨
+
+*2026-12-18 14:05｜更新：2026-12-18 14:40｜SWI swissinfo.ch*
+
+以色列新总理：哈玛斯仍未瓦解 以军将续留加萨
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92568770.jpg%3Fver%3D26bc49a7&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社耶路撒冷18日电） 以色列新总理艾森科特（Gadi Eisenkot）今天表示，以军在「可预见的未来」将继续留在加萨，这场历时3年的大规模战争仍未实现瓦解哈玛斯（Hamas）的目标。
+
+法新社报导，艾森科特视察加萨边境附近时指出：「这项部署将持续非常长的时间；我认为在可预见的未来不会结束，原因很简单：我们在战争第一周订定的战争目标，也就是瓦解伊斯兰圣战组织和哈玛斯的军事及治理力量，至今仍未实现。」
+
+艾森科特曾任以色列国防军参谋总长，于本月10日就任以色列总理，取代前总理尼坦雅胡（Benjamin Netanyahu）。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 以色列总理与乌克兰总统通话　同意近期会面
+
+*2026-12-18 11:05｜更新：2026-12-18 11:35｜SWI swissinfo.ch*
+
+以色列总理与乌克兰总统通话 同意近期会面
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92567080.jpg%3Fver%3Dbdb524f0&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社耶路撒冷17日电） 以色列总理办公室表示，总理艾森科特（Gadi Eisenkot）今天与乌克兰总统泽伦斯基（Volodymyr Zelenskyy）通话，双方同意近期会面。
+
+法新社报导，以色列总理办公室在通话声明中指出，艾森科特提及，他期待以色列与乌克兰的关系持续发展，并推动两国合作。双方领袖同意近期会面。
+
+俄罗斯2022年入侵乌克兰后，以色列维持中立立场，拒绝制裁莫斯科当局，与其他西方国家的做法不同。
+
+然而，俄罗斯与伊朗结盟，伊朗据报导曾向俄国提供攻击无人机，加上俄方谴责加萨战争，以色列与俄国紧张关系随之升高。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### Netflix取得未来两届世足美国转播权　球迷收看恐得付费
+
+*2026-12-18 10:50｜更新：2026-12-18 11:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92566724.jpg%3Fver%3D048d942d&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社洛杉矶17日电） Netflix今天证实，已取得未来两届国际足球总会（FIFA）世界杯在美国的转播权。这笔协议金额据报导最高达40亿美元，意味美国首度所有世足赛事都将付费才能收看。
+
+法新社报导，影音串流巨头Netflix指出，这项协议涵盖2030年及2034年世界杯在美国的英语和西班牙语转播权，每届赛事的104场比赛都将全程直播。
+
+Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划免费提供转播内容给「全美数以万计的酒吧、餐厅及其他地方性场所」，供民众聚集观赛。
+
+美国民主党籍联邦众议员莱恩（Pat Ryan）要求国际足球总会（FIFA）和Netflix承诺，男子及女子世界杯赛事都应提供含广告、无须付费订阅即可收看的管道。
+
+莱恩今天发布声明指出：「全球最多人收看的体育赛事-世界杯，竟然要透过一家市值2000亿美元企业的付费墙才能收看。够了！」
+
+这项协议的消息11日首度曝光，美国媒体报导，Netflix为取得转播权支付的金额介于35亿至40亿美元之间。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 涉嫌训练中国军方飞行员　美前陆战队军官自澳洲引渡返美
+
+*2026-12-18 09:50｜更新：2026-12-18 10:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92566056.jpg%3Fver%3D01c3800a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿18日电） 美国司法部今天表示，前美国陆战队军官杜甘（Daniel Duggan）已从澳洲引渡至美国，将面临涉嫌非法训练中国军方飞行员的指控。
+
+法新社报导，美国哥伦比亚特区联邦检察官皮洛（Jeanine Pirro）指出，预计杜甘明天将首度在华盛顿法院出庭。
+
+皮洛在声明中表示：「杜甘利用自己担任美国陆战队飞行员所累积的专业知识，协助训练与中国军方有关联的军事人员，完全未取得美国法律规定的必要授权。」
+
+皮洛还说：「我国军方投入大量资源，培养世界上最优秀的作战人员，这些专业知识是为了保卫美国，而不是提升外国军队的作战能力。」
+
+杜甘现年57岁，曾是AV-8B猎鹰式攻击机（AV-8B Harrier）飞行员，2002年从美国陆战队退役，退役时官拜少校，他于2016年放弃美国国籍，成为澳洲公民。
+
+他于2017年在美国遭到起诉，罪名是涉嫌在南非一所飞行学校任职期间，训练中国军方飞行员在航空母舰上降落。
+
+杜甘被控洗钱，以及违反美国「国际武器贸易条例」（ITAR）和「武器出口管制法」（AECA），若所有罪名均成立，最高可被判处65年徒刑。
+
+美国人若未取得国务院核发的许可，不得向外国军方提供国防服务。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 义大利外海移民船遇难　至少14人溺毙
+
+*2026-12-18 09:20｜更新：2026-12-18 10:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92566042.jpg%3Fver%3Df7c345c3&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社罗马18日电） 义大利红十字会表示，一艘载运移民的小艇今天摸黑航行时撞上兰佩杜萨岛（Lampedusa Island）外海岩石，至少14人溺毙。
+
+义大利红十字会人员莱（Alessia Lai）告诉法新社，救援人员已救起32名生还者，义大利海岸防卫队仍在附近海域搜寻其他人。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
 ### 瑞士主导的研究发现：经济增长不一定带来幸福
 
 *2026-12-18 08:33｜SWI swissinfo.ch*
 
 洛桑大学牵头的一项国际研究发现，只要 基本需求 得到满足，即使 收入 不高，人们也能感到生活 幸福 。该研究认为，减少生产和 消费 未必需要牺牲 幸福感 ，但摆脱对 经济增长 的依赖仍是一大挑战。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/00589f657dd3b1fe97d44b483bd9cd674516b201-92543355.jpg?w=800&ssl=1&quality=75" alt="研究发现，高收入并非幸福的必要条件。"></div><p align="center"><em>研究发现，高收入并非幸福的必要条件。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F00589f657dd3b1fe97d44b483bd9cd674516b201-92543355.jpg%3Fver%3D614bcf17&q=75" alt="研究发现，高收入并非幸福的必要条件。"></div><p align="center"><em>研究发现，高收入并非幸福的必要条件。</em></p>
 
 研究发现，高收入并非幸福的必要条件。 Keystone-SDA
 
@@ -14,7 +120,7 @@
 
 对于消费水平尚不足以满足基本需求的国家，经济增长应优先用于满足这些需求。洛桑大学指出，研究结果强调了直接关注民众需求的重要性，而不是不惜一切代价追求经济增长。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/07/5bf5aa1afd078ae9c4224a821cfac6fc5a54ba5b-89680889.jpg?w=800&ssl=1&quality=75" alt="瑞士居民对生活总体感到满意。"></div><p align="center"><em>瑞士居民对生活总体感到满意。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2025%2F07%2F5bf5aa1afd078ae9c4224a821cfac6fc5a54ba5b-89680889.jpg%3Fver%3D0fa9b952&q=75" alt="瑞士居民对生活总体感到满意。"></div><p align="center"><em>瑞士居民对生活总体感到满意。</em></p>
 
 此内容发布于 2025年07月21日 根据一项调研，瑞士德语区和法语区的居民对自己的生活总体表示满意。线上比价服务平台Moneyland的这项调研也发现，受访者对政治状况和个人财务的评价则较低。
 
@@ -48,7 +154,7 @@
 
 初次为人父母，看到小宝宝在怀里咿咿呀呀是不是心都化了？可别小看他们哼哼呀呀发出的几个声音，日内瓦大学的研究告诉你，那是他们使尽浑身解数要表达自己的需求和情绪呢。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/83545e9bfe0fd3972601de5750f4e5ae064f599a-92518520.jpg?w=800&ssl=1&quality=75" alt="日内瓦研究团队揭开了婴儿语之谜"></div><p align="center"><em>日内瓦研究团队揭开了婴儿语之谜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F83545e9bfe0fd3972601de5750f4e5ae064f599a-92518520.jpg%3Fver%3D3f55640c&q=75" alt="日内瓦研究团队揭开了婴儿语之谜"></div><p align="center"><em>日内瓦研究团队揭开了婴儿语之谜</em></p>
 
 日内瓦研究团队揭开婴儿发声的秘密。 Keystone-SDA
 
@@ -60,7 +166,7 @@
 
 在一项听力测试中，研究团队向79位成年受试者播放了采集的录音，但并未说明声音收集时的具体场景。测试结果显示：仅凭声音，所有受试者均可准确判断出婴儿当时感到满足还是不开心。从6个月大开始，婴儿传递情感信号变得更加清晰，因为他们的发声在声学特征上逐渐变得更加丰富和细腻。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/06/290486325_highres.jpg?w=800&ssl=1&quality=75" alt="新生儿的手"></div><p align="center"><em>新生儿的手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F06%2F290486325_highres.jpg%3Fver%3D24d38280&q=75" alt="新生儿的手"></div><p align="center"><em>新生儿的手</em></p>
 
 此内容发布于 2026年07月10日 “不婚不育保平安”“养娃太贵了”-这些年，类似的话在中国社交媒体上越来越常见。年轻人为何不愿结婚生子，已经成为中国社会热议的话题。而放眼全球，低生育率同样困扰着越来越多国家。
 
@@ -88,7 +194,7 @@
 
 菲律宾副总统杜特蒂遭弹劾解职 称接受参议院裁决
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92565195.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92565195.jpg%3Fver%3Dd3779fdf&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纳卯18日电） ）菲律宾副总统萨拉．杜特蒂（Sara Duterte）今天表示，她接受参议院对她的弹劾解职决定，并期待以「一般公民」身分度过圣诞节，但并未完全排除采取法律行动的可能性。
 
@@ -108,7 +214,7 @@
 
 *2026-12-18 07:50｜更新：2026-12-18 08:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564975.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564975.jpg%3Fver%3Dcb9a86d8&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社曼谷18日电） 泰国今年冬天异常炎热，白天气温高达摄氏35至36度，比往年高出约2度；政府气象专家指出，强烈的圣婴现象是一大主因。
 
@@ -894,7 +1000,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 *2026-12-17 06:50｜更新：2026-12-17 07:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92557129.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92557129.jpg%3Fver%3D3b3f9e71&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿16日电）美国商务部长卢特尼克（Howard Lutnick）在成为川普（Donald Trump）政府高层要角前，曾是成功的华尔街金融家；他经常在电视上从关税到人工智慧（AI）等各类政策，强硬为总统辩护。
 
@@ -1281,159 +1387,3 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 伊斯兰马巴德当局长期指称，俾路支省的分离主义武装分子以阿富汗领土作为庇护所，并获印度支持；但印度与阿富汗塔利班（Taliban）政府均多次否认这些指控。为报复先前的矿场袭击事件，巴基斯坦曾对阿富汗发动致命空袭。
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 尼泊尔：8月洪灾导致4627人死亡或失踪
-
-*2026-12-16 14:35｜更新：2026-12-16 15:10｜SWI swissinfo.ch*
-
-尼泊尔：8月洪灾导致4627人死亡或失踪
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92554398.jpg%3Fver%3Dbfa0e6d1&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社加德满都16日电） 尼泊尔国家灾害管理当局今天表示，8月发生的严重洪灾造成4627人死亡或失踪，修正这起被列为尼泊尔最严重自然灾害之一的伤亡数字。
-
-尼泊尔国家灾害管理机关发言人今天告诉法新社：「目前确认的死亡人数总计为4027人。」
-
-这项数字包括112名遗体已确认身分的罹难者，以及先前列为失踪、12月初正式宣告死亡的3915人，其中包括623名外籍人士。
-
-此外，当局正在办理另外541人的死亡宣告程序，其中包括38名外籍人士。当局也正在搜集另外59名被认为失踪的外籍人士的相关资料。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 台日签署经济架构协议　涵盖AI及半导体
-
-*2026-12-16 14:05｜更新：2026-12-16 14:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92554033.jpg%3Fver%3D0887e22f&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社台北16日电） 台日双边经贸合作取得新进展，台湾日本关系协会会长谢长廷与日本台湾交流协会会长隅修三，今天下午在东京签署台日经济架构协议（EFA），确立经济韧性与创新、数位贸易等5大优先合作领域，双方同意加强半导体、AI等领域合作。
-
-法新社报导，据台湾方面统计，台湾与日本2025年双边贸易总额达849亿美元，双向投资金额则达30亿美元。
-
-行政院经贸谈判办公室（OTN）在声明中表示，继先前与美国及英国达成协议后，「此次签署是与重要经贸伙伴达成的另一项重大成果」。
-
-声明指出，这项今天在东京签署的经济架构协议，旨在持续推动与日本的经济合作，同时「持续以半导体、人工智慧（AI）及供应链韧性等领域的成功模式为基础，深化合作」。 台日签署协牺前不久，中国国家主席习近平与日本首相高市早苗（Sanae Takaichi）均出席在迈阿密举行的20国集团（G20）峰会。
-
-中国宣称台湾是其领土的一部分，并反对台湾参与国际组织及与其他国家交流。
-
-日本在外交上承认中国，而非台湾，但仍与台湾维持非官方关系。
-
-高市早苗去年曾发表谈话，若中国攻打台湾，日本可能出兵介入，引起中国不悦。日本目前正寻求修补与中国的关系。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 澳洲超市巨头遭骇　网购服务暂停至明年
-
-*2026-12-16 13:20｜更新：2026-12-16 13:40｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92553476.jpg%3Fver%3D32482c5f&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社雪梨16日电） 澳洲超市巨头伍尔沃斯今天表示，一起大规模网路攻击使数以百万计顾客的个人资料暴露于风险中，公司因此将暂停线上服务至明年。
-
-伍尔沃斯（Woolworths）是澳洲最大超市连锁业者之一。骇客入侵一个包含1400万笔顾客纪录的资料库后，伍尔沃斯本月关闭线上服务。这起事件可能是澳洲史上最大规模的个资外泄事件之一。
-
-伍尔沃斯集团执行长巴德威（Amanda Bardwell）在声明中表示：「确认服务安全无虞后，这些服务将分阶段恢复。」
-
-澳洲广播公司（ABC）报导，伍尔沃斯已取得紧急法院命令，禁止他人存取遭窃资料。该公司目前正调查有关骇客已将相关资讯发布到网路上的说法。
-
-伍尔沃斯指出，顾客的姓名、地址及出生日期等资料已遭存取，但信用卡资讯并未受到影响。
-
-伍尔沃斯决定关闭包括配送管理系统在内的多个系统，如今已造成供应延误。
-
-该超市多家分店原本摆满新鲜农产品的货架，现在却显得空空荡荡，店内告示将此情况归咎于「犯罪性网路攻击」。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 北韩朝黄海试射不明飞行物　南韩证实为短程弹道飞弹
-
-*2026-12-16 12:50｜更新：2026-12-16 13:10｜SWI swissinfo.ch*
-
-北韩朝黄海试射不明飞行物 南韩证实为短程弹道飞弹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92552974.jpg%3Fver%3D75b2618e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社首尔16日电） 南韩军方今天表示，北韩今天朝西部外海发射数枚短程弹道飞弹，这是平壤当局连续第2周进行飞弹试射。
-
-南韩合同参谋本部（JCS）稍早指出，军方已侦测到北韩朝黄海方向发射至少1枚不明飞行物。
-
-法新社报导，合同参谋本部稍后表示，南韩军方侦测到「包括短程弹道飞弹在内的多枚飞行物」朝黄海方向发射。
-
-尽管北韩长期受到联合国制裁，但仍持续推动核武器发展，并一再宣称，其核武国家地位是永久且不可逆转的。
-
-北韩上周连续2天发射弹道飞弹。分析人士说，此举可能是为了在二十国集团（G20）峰会举行前，引起国际社会关注。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 菲副总统萨拉．杜特蒂弹劾案17日表决　牵动2028菲国大选
-
-*2026-12-16 12:20｜更新：2026-12-16 12:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92552537.jpg%3Fver%3D8b84b7d7&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社马尼拉16日电） 菲律宾副总统萨拉．杜特蒂（Sara Duterte）弹劾案今天在参议院进行审理，控辩双方律师将于明天提出结辩，随后将由参议员就弹劾案进行投票，决定她的政治前途。
-
-这项投票结果不仅攸关杜特蒂家族的政治前途，也可能牵动菲律宾2028年总统大选局势，以及未来地缘政治走向。
-
-法新社报导，萨拉．杜特蒂是前总统杜特蒂（Rodrigo Duterte）的女儿，她面临财产来源不明的指控。若明天被判有罪，她将遭解除职务，预料也将被终身禁止担任公职。
-
-由众议员组成的检察团队原提出4项指控：滥用机密资金、贿赂政府官员、对总统小马可仕（Ferdinand Marcos Jr.）发出刺杀威胁以及拥有来源不明财富，但后来为了加快弹劾程序，仅保留拥有来源不明财富一项。
-
-菲律宾首席检察官路易斯楚（Gerville Luistro）今天表示，与副总统及其丈夫有关联的帐户中，查出8亿1700万披索（约1280万美元），萨拉．杜特蒂却未对这笔资金提出合理解释。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 美特使抵白俄罗斯　监督俄乌大规模换俘
-
-*2026-12-16 11:20｜更新：2026-12-16 11:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92552056.jpg%3Fver%3D9c674d8f&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社戈麦16日电） 美国特使魏科夫与库许纳今天抵达作为俄罗斯盟友的白俄罗斯，监督由美国斡旋的俄乌换俘行动。这是俄乌战争持续近5年来规模最大的一次战俘交换，预计将有3400多名军人获释返国。
-
-这是俄乌本次大规模换俘行动的第2天；美国总统川普（Donald Trump）的女婿库许纳（Jared Kushner），以及川普的商界盟友魏科夫（Steve Witkoff），今天抵达邻近俄乌边界的白俄罗斯城市戈麦（Gomel）。
-
-库许纳下机时告诉记者，外交工作并不容易，「但今天是一项重大突破，让3404名战俘能在佳节假期前回到家人身边，这值得我们所有人庆祝」。
-
-俄乌战争期间，两国不时交换战俘及阵亡士兵遗体，而邻国白俄罗斯传统上一直是双方进行交换的地点。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 南韩军方：北韩朝黄海方向　至少发射一枚不明飞行物
-
-*2026-12-16 09:35｜更新：2026-12-16 10:10｜SWI swissinfo.ch*
-
-南韩军方：北韩朝黄海方向 至少发射一枚不明飞行物
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92551314.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社首尔16日电） 南韩军方表示，北韩今天朝黄海方向发射至少1枚不明飞行物。北韩前一日才宣布加强自身核武态势的计画。
-
-南韩合同参谋本部（JCS）表示：「北韩朝黄海发射不明飞行物。」
-
-尽管联合国长年实施制裁，北韩仍持续发展核武，并一再宣称，北韩拥核地位永久且不可逆转。
-
-北韩15日表示，计划「重新调整」核武态势，以因应其所称美国、南韩与日本日益升高的军事威胁。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。

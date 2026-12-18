@@ -120,7 +120,7 @@
 
 我国领导人在“二十国集团”（G20）峰会上的讲话，被视为我国经济改革的合理延续，是旨在将国际经济合作推向新阶段的重要政治法律倡议。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/06/18/14/59/BNqD2G0iuryWaDBusXPR5rttvawHWtRM_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在外国投资者理事会会议上的讲话"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F18%2F14%2F59%2FBNqD2G0iuryWaDBusXPR5rttvawHWtRM_low.jpg&q=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在外国投资者理事会会议上的讲话"></div>
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在外国投资者理事会会议上的讲话
 
@@ -142,7 +142,7 @@
 
 据“路透社”看到的一份文件，国际足球联合会（FIFA）拒绝了就与世界锦标赛相关的、被暂停的数十亿美元投资项目进行独立调查的呼吁。
 
-<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/09/08/20/21/RM34bV9looQqxviidGJZ1mcxS1XfVVaR_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦总统强调扩大与国际足联伙伴关系的重要性"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F09%2F08%2F20%2F21%2FRM34bV9looQqxviidGJZ1mcxS1XfVVaR_low.jpg&q=75" alt="乌兹别克斯坦总统强调扩大与国际足联伙伴关系的重要性"></div>
 
 乌兹别克斯坦总统强调扩大与国际足联伙伴关系的重要性
 

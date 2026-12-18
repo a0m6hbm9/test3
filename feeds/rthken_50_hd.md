@@ -1,3 +1,43 @@
+### 'No go for amusement rides at carnival, for now'
+
+*2026-12-18 22:20*
+
+added by RTHK
+
+'No go for amusement rides at carnival, for now'
+
+2026-12-18 HKT 22:20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882089_1_20261218222159.jpg&q=75" alt="Preparation is under way for the carnival's opening on December 22. Photo: RTHK"></div>
+
+Preparation is under way for the carnival's opening on December 22. Photo: RTHK
+
+The government said amusement rides at the AIA Carnival at the Central harbourfront will not be open for public use when it opens on Tuesday. In responding to media enquiries, a government spokesperson said it is believed that some components only arrived at the venue on Thursday. It said the Electrical and Mechanical Services Department has already made it clear to the organisers that it is technically not feasible to complete the approval work for the rides before Tuesday. Authorities said public safety is their main concern. Rides are only allowed upon the department's approval. The department was notified by the organisers early this month that the components would arrive later than scheduled due to shipping delays, and officials will carry out inspections after the organisers finish assembling and testing the rides. The department has also told the organisers that they should inform visitors and relevant stakeholders about the rides’ status as soon as possible and make appropriate ticketing arrangements.
+
+Edited by Edmond Fong
+
+
+---
+### Extended hours at 2 checkpoints for New Year rush
+
+*2026-12-18 21:55*
+
+added by RTHK
+
+Extended hours at 2 checkpoints for New Year rush
+
+2026-12-18 HKT 21:55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882071_1_20261218185743.jpg&q=75" alt="The Shenzhen Bay port will operate round-the-clock heading into January 1. File photo: RTHK"></div>
+
+The Shenzhen Bay port will operate round-the-clock heading into January 1. File photo: RTHK
+
+The government has announced that two boundary control points will stay open longer in anticipation of a surge in mainland visitors celebrating the arrival of 2027. Chief Secretary Eric Chan on Friday chaired a meeting of an interdepartmental working group on arrangements for the long weekend holiday from December 31 to January 3. Authorities expect about 725,000 mainland visitors will be in the SAR for various celebratory and countdown activities during that period, with daily average arrivals up by more than 10 percent year-on-year. The government said the Lo Wu control point – which usually opens till midnight – will operate till 3am on January 1. The final MTR East Rail train to Lo Wu will depart from Admiralty at 1.56am. The Shenzhen Bay port, meanwhile, will operate round-the-clock, instead of closing at midnight. The Hong Kong port of the Hong Kong-Zhuhai-Macao Bridge and the Huanggang port will open 24 hours as usual. The interdepartmental working group also said the Transport Department has contacted various public transport operators to step up capacity, and reserve sufficient vehicles and manpower for passengers during peak periods.
+
+Edited by Edmond Fong
+
+
+---
 ### Evening News on TV32 - Dec 18
 
 *2026-12-18 20:50*
@@ -26,7 +66,7 @@ China speaks out against new Japan military strategy
 
 2026-12-18 HKT 19:35
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882075_1_20261218193506.jpg?w=1200&ssl=1&quality=75" alt="The Foreign Ministry says the international community will closely monitor Japan's actions. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882075_1_20261218193506.jpg&q=75" alt="The Foreign Ministry says the international community will closely monitor Japan's actions. File photo: RTHK"></div>
 
 The Foreign Ministry says the international community will closely monitor Japan's actions. File photo: RTHK
 
@@ -46,7 +86,7 @@ HK told to brace for cold weather
 
 2026-12-18 HKT 18:47
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882062_1_20261218184726.jpg?w=1200&ssl=1&quality=75" alt="The Observatory says the mercury will drop significantly during the day on Saturday and dip further in the next few days. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882062_1_20261218184726.jpg&q=75" alt="The Observatory says the mercury will drop significantly during the day on Saturday and dip further in the next few days. File photo: RTHK"></div>
 
 The Observatory says the mercury will drop significantly during the day on Saturday and dip further in the next few days. File photo: RTHK
 
@@ -66,7 +106,7 @@ Intangible cultural heritage bears honour for its reps
 
 2026-12-18 HKT 17:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882045_2_20261218153319.jpg?w=1200&ssl=1&quality=75" alt="The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882045_2_20261218153319.jpg&q=75" alt="The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association"></div>
 
 The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association
 
@@ -86,7 +126,7 @@ More comprehensive elderly services to arrest declines
 
 2026-12-18 HKT 17:38
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882047_1_20261218153736.jpg?w=1200&ssl=1&quality=75" alt="The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882047_1_20261218153736.jpg&q=75" alt="The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK"></div>
 
 The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK
 
@@ -106,7 +146,7 @@ Hang Seng Index rises as mainland markets end flat
 
 2026-12-18 HKT 17:24
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882050_1_20261218163918.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882050_1_20261218163918.jpg&q=75" alt="The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK"></div>
 
 The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK
 
@@ -126,7 +166,7 @@ IShowSpeed surpasses 64m subscribers in HK
 
 2026-12-18 HKT 16:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882055_1_20261218163833.jpg?w=1200&ssl=1&quality=75" alt="IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882055_1_20261218163833.jpg&q=75" alt="IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream"></div>
 
 IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream
 
@@ -146,7 +186,7 @@ IShowSpeed livestreams HK on second Asian tour
 
 2026-12-18 HKT 16:06
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882039_1_20261218144315.jpg?w=1200&ssl=1&quality=75" alt="IShowSpeed clambers on the bow of the Aqua Luna. Freeze frame courtesy of his livestream"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882039_1_20261218144315.jpg&q=75" alt="IShowSpeed clambers on the bow of the Aqua Luna. Freeze frame courtesy of his livestream"></div>
 
 IShowSpeed clambers on the bow of the Aqua Luna. Freeze frame courtesy of his livestream
 
@@ -166,7 +206,7 @@ added by RTHK
 
 2026-12-18 HKT 16:02
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882044_1_20261218160235.jpg?w=1200&ssl=1&quality=75" alt="Hong Kong Productivity Council executive director Edmond Lai urged local businesses to strengthen their cybersecurity governance. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882044_1_20261218160235.jpg&q=75" alt="Hong Kong Productivity Council executive director Edmond Lai urged local businesses to strengthen their cybersecurity governance. Photo: RTHK"></div>
 
 Hong Kong Productivity Council executive director Edmond Lai urged local businesses to strengthen their cybersecurity governance. Photo: RTHK
 
@@ -186,7 +226,7 @@ Banks take association, clearing websites offline
 
 2026-12-18 HKT 15:50
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882042_1_20261218150135.jpg?w=1200&ssl=1&quality=75" alt="The Hong Kong Association of Banks says it immediately suspended services on its website after detecting abnormal activity. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882042_1_20261218150135.jpg&q=75" alt="The Hong Kong Association of Banks says it immediately suspended services on its website after detecting abnormal activity. File photo: RTHK"></div>
 
 The Hong Kong Association of Banks says it immediately suspended services on its website after detecting abnormal activity. File photo: RTHK
 
@@ -206,7 +246,7 @@ Court fight looms as Trump races for project approvals
 
 2026-12-18 HKT 15:29
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882032_2_20261218143620.jpg?w=1200&ssl=1&quality=75" alt="Protesters demonstrate against the closure of East Potomac Golf Links in Washington. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882032_2_20261218143620.jpg&q=75" alt="Protesters demonstrate against the closure of East Potomac Golf Links in Washington. File photo: Reuters"></div>
 
 Protesters demonstrate against the closure of East Potomac Golf Links in Washington. File photo: Reuters
 
@@ -226,7 +266,7 @@ Seven more new drugs approved under '1+' mechanism
 
 2026-12-18 HKT 15:20
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882035_1_20261218142559.jpg?w=1200&ssl=1&quality=75" alt="The latest additions bring to 30 the number of drugs approved under the '1+' system for treating serious or rare diseases. Photo courtesy of Information Services Dept"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882035_1_20261218142559.jpg&q=75" alt="The latest additions bring to 30 the number of drugs approved under the '1+' system for treating serious or rare diseases. Photo courtesy of Information Services Dept"></div>
 
 The latest additions bring to 30 the number of drugs approved under the '1+' system for treating serious or rare diseases. Photo courtesy of Information Services Dept
 
@@ -955,39 +995,3 @@ Alaina Shum, right, says travel platforms must proactively inform customers of a
 Consumer Council's Kenneth Chan speaks to Janice Lo
 
 Online travel platforms have been urged to stay in close contact with suppliers and promptly update the information it passes on to customers on bookings for overseas attractions, transport passes and day tours. The call by the Consumer Council came as complaints reached almost 500 from the start of 2023 to November this year. This included one filed by a customer, Leung, who was initially told by a platform that she would be given a full refund after the attraction passes she purchased were not accepted. However, when she followed up on the refund days later, Leung was only offered a partial one as she had been told that the passes had expired. Another complainant, Ho, turned to the watchdog after he and his friends failed to gain entry to a museum in Pattaya with tickets that a service platform had claimed to be "book now, use today", with staff at the attraction informing them that the tickets were only valid two hours after completion of the purchase. Ho stressed that nowhere was the two-hour restriction specified in the product information and terms of use. Council chief executive Alaina Shum said platform operators act as a channel between consumers and service providers and that they have to shoulder the responsibility of informing customers on a proactive basis of any service changes and updates. They should, she added, also verify information and list out refund policies clearly. "They should always be gatekeepers to try to select those reliable suppliers that could offer trustful services," Shum said. "And platforms should also provide quality customer service to handle enquiries and disputes." Consumers, for their part, must also study the terms and conditions on top of the details of the travel package that they are about to purchase, Shum said. They are also urged to keep relevant communication records as evidence when discussing refunds and compensation with customer services personnel.
-
-
----
-### 700 organisations sign up for free AI security scans
-
-*2026-12-17 12:21*
-
-added by RTHK
-
-700 organisations sign up for free AI security scans
-
-2026-12-17 HKT 12:21
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881868_1_20261217122112.jpg&q=75" alt="Sun Dong says a single scan or system update cannot guarantee cybersecurity in the long term. Photo: RTHK"></div>
-
-Sun Dong says a single scan or system update cannot guarantee cybersecurity in the long term. Photo: RTHK
-
-About 700 small and medium-sized enterprises (SMEs) and non-governmental organisations have signed up for free, one-off AI-powered security scans since the launch of the programme this month, the government said. The programme is one of 18 government measures to strengthen cybersecurity and personal data protection in response to a wave of recent cyberattacks and data breaches that have hit hospitals, insurers, the Octopus electronic payment system and schools. Speaking at the Cybersecurity Symposium and Summit on Thursday, Secretary for Innovation, Technology and Industry Sun Dong stressed that the government would help businesses strengthen their defences. "To enable SMEs that complete the AI security scans to quickly strengthen their ability to respond to cyber threats, we have further optimised the Digital Transformation Support Pilot Programme to help enterprises adopt readily available cybersecurity solutions," he said. Authorities, Sun added, would also arrange for organisations affected by cybersecurity incidents as well as all government IT contractors to participate in the Hong Kong Cybersecurity Attack and Defence Drill. The contractors' performance, he pointed out, would be taken into account in the future selection process and assessment of their eligibility for government services. Sun stressed cybersecurity could not be guaranteed in the long term with a single scan or system update and that a cybersecurity defence programme would be launched in the first half of next year to establish a mechanism for sharing threat intelligence. Cola Lam, a general manager from the Productivity Council’s digital trust and AI transformation division, said scans had been completed for about 100 organisations so far, with follow-up support planned for those flagged as being at high risk. A second scan would be conducted for those organisations deemed to be at high risk in three months to check whether the vulnerabilities have been fixed, he added.
-
-
----
-### Telcos reminded to make services more elderly-friendly
-
-*2026-12-17 12:16*
-
-added by RTHK
-
-Telcos reminded to make services more elderly-friendly
-
-2026-12-17 HKT 12:16
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881871_3_20261217142159.jpg&q=75" alt="The Consumer Council's Alaina Shum says the elderly could turn to their families for help over mobile phone contracts. Photo: RTHK"></div>
-
-The Consumer Council's Alaina Shum says the elderly could turn to their families for help over mobile phone contracts. Photo: RTHK
-
-The Consumer Council has called on telecommunications firms to step up the transparency of contract arrangements, particularly those for senior customers. Complaints about mobile-phone service contracts surpassed 2,000 annually since 2023, and was among the top five categories filed to the council over the past three years. About 35 percent of the cases involved consumers who are 55 or older. One of the cases involved Tin, in his 70s, who wanted to find a cheaper alternative to his HK$226 monthly mobile plan. Speaking to a sales representative over the phone, Tin said he was put on a HK$136 plan even though he had not agreed to renew his contract. Tin said he was in a noisy environment and failed to hear the details of the new plan, so he made enquiries at a shop. There, he was told that his new 50-month contract would only see the HK$136 monthly fee applied to the first 12 months, and that it would gradually increase to HK$356. The watchdog's chief executive Alaina Shum called on service providers to be more elderly friendly, such as being more patient on phone calls. "We also hope that they could actually adopt larger fonts in terms of how they would like to communicate with the elderly in writing, and also try to offer plans that are more suitable to their own needs," she said. Shum went on to say that these firms should also clearly inform customers of all relevant charges such as tunnel fees. Customers, for their part, should also identify their needs first, or turn to their families for help to find out which plan is the most suitable one. "In case of any aggressive sales tactics by the service operators, they should try to hold on themselves while not coming into contract arrangement, and they could also ask for a copy of the contract being sent to them after committing to a new service contract," Shum said. "This would really help to allow senior customers to make more informed choices before committing to any contract arrangements."

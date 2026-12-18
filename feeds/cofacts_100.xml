@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-18T13:26:26.155000+00:00</updated>
+  <updated>2026-12-18T14:11:13.131000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/b4y1dxhv5e2y</id>
+    <title>https://www.facebook.com/share/r/19tjo1TePk/</title>
+    <updated>2026-12-18T14:11:13.131000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/19tjo1TePk/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/b4y1dxhv5e2y"/>
+    <summary>https://www.facebook.com/share/r/19tjo1TePk/</summary>
+    <published>2026-12-18T14:11:13.131000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/286acranyuami</id>
+    <title>https://vt.tiktok.com/ZSGCwWNpJ/</title>
+    <updated>2026-12-18T14:00:30.943000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://vt.tiktok.com/ZSGCwWNpJ/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/286acranyuami"/>
+    <summary>https://vt.tiktok.com/ZSGCwWNpJ/</summary>
+    <published>2026-12-18T14:00:30.943000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/q9d5eoq0b9by</id>
     <title>所有審核通過後</title>
@@ -2650,55 +2676,5 @@
     <link href="https://cofacts.tw/article/17owfe7b0csgj"/>
     <summary>https://www.facebook.com/share/p/1EEFFuaJX1/?mibextid=wwXIfr</summary>
     <published>2026-12-17T05:51:59.897000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3wgseneu2eji</id>
-    <title>@All 先封鎖再點 領咖啡</title>
-    <updated>2026-12-17T05:35:40.877000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>@All 先封鎖再點 領咖啡
-</p>
-<p>🎄❤️愛．Sharing聖誕好禮分享❤️🎄
-</p>
-<p>🎁限時限量15萬杯咖啡禮
-</p>
-<p>⏩⏩只要好友首次加入
-</p>
-<p>愛．Sharing LINE官方帳號
-</p>
-<p>就送中杯熱拿鐵給您的好友☕️
-</p>
-<p>💓💓💓💓
-</p>
-<p>🎅複製此則訊息及連結 分享給好友吧🎅
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3wgseneu2eji"/>
-    <summary>@All 先封鎖再點 領咖啡</summary>
-    <published>2026-12-17T05:35:40.877000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/258r7munev4dx</id>
-    <title>台北市</title>
-    <updated>2026-12-17T04:57:12.146000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>台北市：
-</p>
-<p>東門國小、北市大附小、成淵高中、仁愛國小、建安國小、新民國小、民族實驗國中、大同高中及北投國中。
-</p>
-<p>新北市：
-</p>
-<p>三芝國中、竹圍高中、正德國中、淡水國中、竹圍國小、文化國小、達觀國中小、大豐國小、新和國小、新店國小、北新國小、光華國小、安康高中、五峰國中、新店高中、蘆洲國中、三和國中、鷺江國小、仁愛國小、忠義國小、及人國小、東海高中。
-</p>
-<p>8所公辦民營：
-</p>
-<p>新埔國小、新埔國中、成功國小、蘆洲國小、三光國小、私立崇光中學、私立康橋青山校區、私立康橋林口校區。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/258r7munev4dx"/>
-    <summary>台北市：</summary>
-    <published>2026-12-17T04:57:12.146000+00:00</published>
   </entry>
 </feed>

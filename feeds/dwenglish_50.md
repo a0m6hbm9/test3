@@ -1,18 +1,28 @@
-### Sara Duterte's ouster: What it means for Philippine politics
+### China-Japan row escalating over Tokyo-Taipei trade deal
 
-*2026-12-18 13:35*
+*2026-12-18 14:51*
 
-The impeachment of Philippine Vice President Sara Duterte has upended the nation’s 2028 presidential race. But "Dutertismo," the political movement her family has inspired, is far from over. Ana P. Santos reports.
+Beijing and Tokyo have been trading barbs since November 2025, when Japan's PM Sanae Takaichi warned a Chinese attack on Taiwan would pose a danger to Japan's existence. The new trade deal is set to ramp up the pressure.
 
 標籤：World
 
 
 ---
-### FDA clears cancer blood test, but survival proof is missing
+### What Sara Duterte's ouster means for Philippine politics
+
+*2026-12-18 13:35*
+
+The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But "Dutertismo," the political movement her family has inspired, is far from over. Ana P. Santos reports.
+
+標籤：World
+
+
+---
+### FDA clears cancer blood test, but does it save lives?
 
 *2026-12-18 13:26*
 
-The US has approved the first blood test that screens dozens of cancers at once. It can find some that have no routine screening, but it misses about two in three. Do experts consider it a breakthrough?
+The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren't routinely screened for, but it misses about two in three. Do experts consider it a breakthrough?
 
 標籤：Health
 
@@ -185,16 +195,6 @@ The AfD's Ulrich Siegmund is the first far-right head of government in Germany s
 For the first time in 72 years, the United States has recorded its first net migration loss. Donald Trump's immigration crackdown has seen a surge of deportations and deterred immigrants from coming to the US.
 
 標籤：News
-
-
----
-### Israel-Syria security deal in high demand, but details still unclear
-
-*2026-12-17 19:32*
-
-This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.
-
-標籤：World
 
 
 ---

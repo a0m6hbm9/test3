@@ -1,48 +1,54 @@
-### 外长菲丹在柏林主持R4外长会议
+### 安卡拉：欧盟工业规则必须尊重关税同盟
 
-*2026-12-18 13:19*
+*2026-12-18 13:54*
 
-R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
+安卡拉方面表示，将土耳其制造的车辆和零部件排除在外，将损害数十年来在关税同盟框架下形成的产业一体化成果。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/18/6b25224eceee856c26968fdc/original/080e7c59-3925-4997-98ee-ab27c8678275-1797595726983.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F22%2F69e8a3ccde488d07035297f5%2Foriginal%2F5d270f0a-3c9d-4d8c-a67f-92d89f5f8c45-1776853964292.png%3Fwidth%3D1080%26format%3Djpg%26quality%3D80&q=75"></div>
 
-土耳其外交部长哈坎·菲丹主持了R4外长会议。
+土耳其贸易部表示，随着欧盟推进新的“欧洲制造”规则计划，土耳其将采取一切必要措施，维护本国产业利益以及其在与欧盟关税同盟框架下享有的权利。
 
-据外交消息人士透露，由土耳其、埃及、巴基斯坦和沙特阿拉伯组成的R4外长在德国首都柏林举行会晤。
+土耳其贸易部周五发表声明称，欧盟提出的《工业加速法》仍在讨论中，相关进程不太可能在2027年上半年结束前完成。
 
-国防部：“F-35战机采购时间表将与CAATSA制裁解除同步推进”
+声明称：“我们将采取一切必要措施，维护我们在关税同盟下享有的权利，以及本国产业的权益。”
 
-土耳其即将“迅速”获得F-35战机一事已成为以色列关注的焦点
+土耳其贸易部表示，将土耳其排除在外，尤其是将其汽车行业排除在外，将无视关税同盟框架下30多年的产业一体化成果。
+
+土耳其将继续在涉及欧盟委员会、欧洲议会和欧盟理事会的谈判中提出这一问题。
+
+土耳其总统雷杰普·塔伊普·埃尔多安本周早些时候表示，拟议规则将削弱欧洲的竞争力，并违背关税同盟的原则。
+
+埃尔多安强调，任何将土耳其排除在外的欧洲政策都不可能成功。他补充说，如果欧盟坚持目前的做法，土耳其将制定自己的替代方案。
+
+土耳其汽车工业深度融入欧洲供应链。福特汽车欧洲区最高负责人上月警告称，将土耳其和其他主要制造业伙伴排除在外可能损害欧盟自身的汽车工业。
 
 
 ---
-### 霍尔木兹海峡附近一天内四艘油轮触雷
+### 美国对中国汽车的销售禁令将至少持续至2042年
 
-*2026-12-18 07:14*
+*2026-12-18 07:24*
 
-伊朗伊斯兰革命卫队警告称，从事"未经授权"的船对船原油转运的船只将面临更严密的监视。
+美国众议院周四以压倒性多数通过一项法案，以国家安全和就业为由，禁止中国汽车在美国销售至少至2042年。该法案被视为数十年来美国汽车行业最重要的监管举措之一，目前已提交总统唐纳德·特朗普签署。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/14/6a55fdad538f29a7c4936a29/original/60fbd306-9ddf-4da6-97d7-32437e2e04ed-1784020397816.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F25%2F69ec99e674f201f2a3201aea%2Foriginal%2Fcd7521b4-9fa6-431b-a950-0bff298715a9-1777113574337.jpg&q=75"></div>
 
-伊朗伊斯兰革命卫队表示，又有两艘油轮在霍尔木兹海峡附近触雷，使当天该地区据报遭遇爆炸的油轮增至四艘。
+这项获得国会最终通过的法案拟禁止与中国、俄罗斯、伊朗或朝鲜有关联的车辆进入美国市场，禁令期限至少为15年。根据该法案，除与上述国家有关联的车辆外，特定汽车软件和硬件的进口、生产及销售也将被禁止。
 
-伊斯兰革命卫队海军周四在一份声明中表示，两艘油轮在海峡以东、阿曼海塞卜港以北的水域发生剧烈爆炸，两艘船均起火。
+法案的重点是汽车产业已开始与美国竞争的中国。中国汽车制造商生产了价格相对低廉、受到全球关注的车型，尤其在电动汽车市场取得了显著成绩。
 
-声明中称，这两艘油轮当时正试图在美国战斗机的保护下，通过未经授权的航线秘密穿越海峡。
+这项名为《联网汽车安全法》的法案在众议院以405票赞成、7票反对获得通过，并于周三在参议院获一致通过，目前将送交特朗普签署。
 
-伊斯兰革命卫队没有说明船只的身份、国籍或所有权，也没有说明是否有人员伤亡。
+该法案授权美国商务部以国家安全为由无限期延长禁令，可能使中国汽车至少一代人无法进入美国这个全球汽车销售利润最高的市场。法案还规定，到2032年，禁令将扩大至包括中国制造的重型卡车和巴士。
 
-普京承诺扩大军队规模和核力量，加剧对北约的威胁
+国会议员认为，中国制造商可能在美国汽车市场占据重要份额，导致本土工厂关闭。还有人声称，这些车辆收集美国驾驶员的数据，会危及美国国家安全。
 
-美国众议院否决1.15万亿美元年度国防政策法案
+批评者则表示，在美国公司停止生产部分电动汽车车型之际，该法案将把低成本、高质量的电动汽车挡在市场之外。
 
-该部队还警告称，从事“未经授权”的船对船原油转运的船只将受到更严密的监视。
+今年9月，尽管美国政界人士和汽车企业普遍反对，特朗普仍表示不会反对中国制造商在美国生产汽车。白宫尚未就特朗普是否会签署该法案作出声明。
 
-今年4月美国中央司令部表示，伊斯兰革命卫队已在这条水道布设水雷，并宣布开始扫雷行动。
+中国外交部发言人郭嘉昆在法案获得参议院通过后表示，呼吁美国尊重市场原则，停止将经贸问题政治化、武器化。
 
-自美国和以色列2月28日对伊朗发动战争以来，霍尔木兹海峡一直是局势紧张的焦点，全球航运和能源供应受到冲击。
-
-美国4月对伊朗港口实施海上封锁，并于7月恢复封锁。
+郭嘉昆在例行记者会上还表示，中方将关注事态发展，并采取措施，坚决维护中国企业的合法权益。
 
 
 ---
@@ -166,37 +172,21 @@ TUBITAK的科学家尤其担忧儿童和青少年容易受到算法偏见的影�
 
 
 ---
-### 印度煤矿爆炸 死亡人数升至42人
+### 外长菲丹在柏林主持R4外长会议
 
-*2026-12-18 13:05*
+*2026-12-18 13:19*
 
-救援人员正冒着极端高温和有毒气体艰难前行，试图抵达仍被困在地下的矿工身边，与此同时，外界担忧更多矿工可能失踪。
+R4小组由土耳其、埃及、巴基斯坦和沙特阿拉伯组成。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b20ec33e59bf2a18a1472f2/original/5f90a7a1-0c0e-494e-a6ea-58a47770500b-1797319731510.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F18%2F6b25224eceee856c26968fdc%2Foriginal%2F080e7c59-3925-4997-98ee-ab27c8678275-1797595726983.jpg&q=75"></div>
 
-印度西孟加拉邦一座煤矿发生爆炸，死亡人数升至42人。救援人员仍在搜寻被困井下的矿工。
+土耳其外交部长哈坎·菲丹主持了R4外长会议。
 
-位于阿桑索尔附近的奇纳库里煤矿由国营的东部煤田有限公司拥有。该公司表示，周五又找到6具遗体。爆炸发生在周日深夜，原因是甲烷气体积聚。
+据外交消息人士透露，由土耳其、埃及、巴基斯坦和沙特阿拉伯组成的R4外长在德国首都柏林举行会晤。
 
-官方最初估计有58名工人被困，但印度媒体报道称，由于部分工人可能未登记姓名便进入矿井，失踪矿工人数可能更多，从而引发人们的担忧。
+国防部：“F-35战机采购时间表将与CAATSA制裁解除同步推进”
 
-东部煤田公司在社交媒体声明中说：“救援和搜寻工作仍在继续，以寻找其余被困工人。”
-
-此前救援队共找到36具遗体，但并非全部被运至地面。
-
-救援人员正克服井下极高温度和有毒气体的影响，而救援行动中最艰难的路段仍在前方。
-
-救援负责人凯沙布·班纳吉告诉法新社：“他们距离最后一段路还有几公里……那一段更加危险。”
-
-班纳吉说，井下找到的遗体严重腐烂，爆炸发生五天后，找到幸存者的希望已经渺茫。
-
-印度总理纳伦德拉·莫迪周五结束四国访问返回新德里后表示，当局正努力向遇难者家属提供“一切可能的援助”。
-
-他在社交媒体上发文说：“我们与所有受到这场悲剧影响的人站在一起。”
-
-自周日以来，失踪矿工亲属一直聚集在矿井外等待家人的消息。至少有3人因与爆炸有关而被捕。
-
-这场灾难使印度采矿业的安全标准再次受到关注。该行业的事故经常被归因于监管规定执行不力。
+土耳其即将“迅速”获得F-35战机一事已成为以色列关注的焦点
 
 
 ---
@@ -620,13 +610,47 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 
 ---
+### 印度煤矿爆炸 死亡人数升至42人
+
+*2026-12-18 13:05*
+
+救援人员正冒着极端高温和有毒气体艰难前行，试图抵达仍被困在地下的矿工身边，与此同时，外界担忧更多矿工可能失踪。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b20ec33e59bf2a18a1472f2%2Foriginal%2F5f90a7a1-0c0e-494e-a6ea-58a47770500b-1797319731510.jpg&q=75"></div>
+
+印度西孟加拉邦一座煤矿发生爆炸，死亡人数升至42人。救援人员仍在搜寻被困井下的矿工。
+
+位于阿桑索尔附近的奇纳库里煤矿由国营的东部煤田有限公司拥有。该公司表示，周五又找到6具遗体。爆炸发生在周日深夜，原因是甲烷气体积聚。
+
+官方最初估计有58名工人被困，但印度媒体报道称，由于部分工人可能未登记姓名便进入矿井，失踪矿工人数可能更多，从而引发人们的担忧。
+
+东部煤田公司在社交媒体声明中说：“救援和搜寻工作仍在继续，以寻找其余被困工人。”
+
+此前救援队共找到36具遗体，但并非全部被运至地面。
+
+救援人员正克服井下极高温度和有毒气体的影响，而救援行动中最艰难的路段仍在前方。
+
+救援负责人凯沙布·班纳吉告诉法新社：“他们距离最后一段路还有几公里……那一段更加危险。”
+
+班纳吉说，井下找到的遗体严重腐烂，爆炸发生五天后，找到幸存者的希望已经渺茫。
+
+印度总理纳伦德拉·莫迪周五结束四国访问返回新德里后表示，当局正努力向遇难者家属提供“一切可能的援助”。
+
+他在社交媒体上发文说：“我们与所有受到这场悲剧影响的人站在一起。”
+
+自周日以来，失踪矿工亲属一直聚集在矿井外等待家人的消息。至少有3人因与爆炸有关而被捕。
+
+这场灾难使印度采矿业的安全标准再次受到关注。该行业的事故经常被归因于监管规定执行不力。
+
+
+---
 ### 土耳其2025年接待6200万国际游客，位列世界第四
 
 *2026-12-18 08:16*
 
 为实现使旅游业覆盖全部81个省并延伸至全年12个月的目标，目前正在文化、美食、信仰、自然、健康、体育、冬季和邮轮旅游等领域开展相关工作。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/04/6ac1f0a46239026b2242507a/original/2d26f6ca-386b-4f2b-9e53-ead4103c69d3-1791094948150.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1f0a46239026b2242507a%2Foriginal%2F2d26f6ca-386b-4f2b-9e53-ead4103c69d3-1791094948150.jpg&q=75"></div>
 
 2025年，土耳其接待了6200万人次国际游客，成为全球接待游客数量第四多的国家。
 
@@ -654,7 +678,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 韩国总统李在明表示，支持在秘鲁建造两艘潜艇的计划，相关工作预计将于明年启动。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/17/6b24644ba96fa814d8416822/original/2ccee913-a4f4-4afb-ab2b-4feec7ec1bca-1797547083016.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F17%2F6b24644ba96fa814d8416822%2Foriginal%2F2ccee913-a4f4-4afb-ab2b-4feec7ec1bca-1797547083016.jpg&q=75"></div>
 
 据韩联社报道，韩国总统李在明周四表示，将支持与秘鲁联合建造潜艇。两国正寻求扩大在国防和造船领域的合作。
 
@@ -678,31 +702,33 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 
 ---
-### 美国对中国汽车的销售禁令将至少持续至2042年
+### 霍尔木兹海峡附近一天内四艘油轮触雷
 
-*2026-12-18 07:24*
+*2026-12-18 07:14*
 
-美国众议院周四以压倒性多数通过一项法案，以国家安全和就业为由，禁止中国汽车在美国销售至少至2042年。该法案被视为数十年来美国汽车行业最重要的监管举措之一，目前已提交总统唐纳德·特朗普签署。
+伊朗伊斯兰革命卫队警告称，从事"未经授权"的船对船原油转运的船只将面临更严密的监视。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F25%2F69ec99e674f201f2a3201aea%2Foriginal%2Fcd7521b4-9fa6-431b-a950-0bff298715a9-1777113574337.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F14%2F6a55fdad538f29a7c4936a29%2Foriginal%2F60fbd306-9ddf-4da6-97d7-32437e2e04ed-1784020397816.JPG&q=75"></div>
 
-这项获得国会最终通过的法案拟禁止与中国、俄罗斯、伊朗或朝鲜有关联的车辆进入美国市场，禁令期限至少为15年。根据该法案，除与上述国家有关联的车辆外，特定汽车软件和硬件的进口、生产及销售也将被禁止。
+伊朗伊斯兰革命卫队表示，又有两艘油轮在霍尔木兹海峡附近触雷，使当天该地区据报遭遇爆炸的油轮增至四艘。
 
-法案的重点是汽车产业已开始与美国竞争的中国。中国汽车制造商生产了价格相对低廉、受到全球关注的车型，尤其在电动汽车市场取得了显著成绩。
+伊斯兰革命卫队海军周四在一份声明中表示，两艘油轮在海峡以东、阿曼海塞卜港以北的水域发生剧烈爆炸，两艘船均起火。
 
-这项名为《联网汽车安全法》的法案在众议院以405票赞成、7票反对获得通过，并于周三在参议院获一致通过，目前将送交特朗普签署。
+声明中称，这两艘油轮当时正试图在美国战斗机的保护下，通过未经授权的航线秘密穿越海峡。
 
-该法案授权美国商务部以国家安全为由无限期延长禁令，可能使中国汽车至少一代人无法进入美国这个全球汽车销售利润最高的市场。法案还规定，到2032年，禁令将扩大至包括中国制造的重型卡车和巴士。
+伊斯兰革命卫队没有说明船只的身份、国籍或所有权，也没有说明是否有人员伤亡。
 
-国会议员认为，中国制造商可能在美国汽车市场占据重要份额，导致本土工厂关闭。还有人声称，这些车辆收集美国驾驶员的数据，会危及美国国家安全。
+普京承诺扩大军队规模和核力量，加剧对北约的威胁
 
-批评者则表示，在美国公司停止生产部分电动汽车车型之际，该法案将把低成本、高质量的电动汽车挡在市场之外。
+美国众议院否决1.15万亿美元年度国防政策法案
 
-今年9月，尽管美国政界人士和汽车企业普遍反对，特朗普仍表示不会反对中国制造商在美国生产汽车。白宫尚未就特朗普是否会签署该法案作出声明。
+该部队还警告称，从事“未经授权”的船对船原油转运的船只将受到更严密的监视。
 
-中国外交部发言人郭嘉昆在法案获得参议院通过后表示，呼吁美国尊重市场原则，停止将经贸问题政治化、武器化。
+今年4月美国中央司令部表示，伊斯兰革命卫队已在这条水道布设水雷，并宣布开始扫雷行动。
 
-郭嘉昆在例行记者会上还表示，中方将关注事态发展，并采取措施，坚决维护中国企业的合法权益。
+自美国和以色列2月28日对伊朗发动战争以来，霍尔木兹海峡一直是局势紧张的焦点，全球航运和能源供应受到冲击。
+
+美国4月对伊朗港口实施海上封锁，并于7月恢复封锁。
 
 
 ---
@@ -712,7 +738,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 国会议员分别批准为期六个月的《外国情报监视法》（FISA）监控延期，将该法案送交参议院
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/22/6a61028ef690893d17434f11/original/fa89b957-8d31-4069-9338-b067f98825db-1784742542289.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F22%2F6a61028ef690893d17434f11%2Foriginal%2Ffa89b957-8d31-4069-9338-b067f98825db-1784742542289.jpg&q=75"></div>
 
 美国众议院周三晚间否决了年度国防政策法案，使共和党领导层在计划于年底休会前遭遇挫折。
 
@@ -748,7 +774,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 俄罗斯总统弗拉基米尔·普京警告称，他将继续扩充国家陆军和海军，并加强核力量，同时不断加大对北约的威胁。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/17/6b24424ee59bf2a18a14860f/original/3d229084-9039-4163-8daf-7bfe54e325c0-1797538382604.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F17%2F6b24424ee59bf2a18a14860f%2Foriginal%2F3d229084-9039-4163-8daf-7bfe54e325c0-1797538382604.jpeg&q=75"></div>
 
 弗拉基米尔·普京指责北约对俄罗斯采取“侵略性行为”，再次发表了近年来克里姆林宫常见的威吓性言论。
 
@@ -770,7 +796,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 救援人员在搜寻西孟加拉邦一座矿井地下仍被困的矿工时面临高温和有毒气体的威胁。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/16/6b22b483e59bf2a18a147c88/original/bae14a07-1c31-4a3c-8c98-56517c296a5a-1797436547690.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F16%2F6b22b483e59bf2a18a147c88%2Foriginal%2Fbae14a07-1c31-4a3c-8c98-56517c296a5a-1797436547690.jpg&q=75"></div>
 
 印度东部一座煤矿发生爆炸，死亡人数升至33人，至今已进入第五天的救援工作仍在继续。
 
@@ -820,7 +846,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其国防部：“本部正密切关注近期取得的积极进展。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/17/6b23a50afc627e56ab5af9c1/original/ca2020cb-8422-4be2-95c7-0b81f79b466f-1797498122676.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F17%2F6b23a50afc627e56ab5af9c1%2Foriginal%2Fca2020cb-8422-4be2-95c7-0b81f79b466f-1797498122676.jpg&q=75"></div>
 
 土耳其国防部表示，在S-400防空系统移交手续完成后，解除《以制裁反击美国敌人法案》（CAATSA）制裁与消除采购F-35战斗机的法律障碍，相关进程可以同步推进。
 
@@ -903,34 +929,6 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 “可以是瑞士或任何中立国家，也可以是沙特阿拉伯、阿拉伯联合酋长国、卡塔尔等此前提出过邀请的近东国家，或者一直表示愿意担任调解人的土耳其，也可能是亚洲国家。”
 
 此外，泽连斯基认为，任何欧洲国家都无法单独抵御俄罗斯的攻击，欧洲国家必须团结一致。
-
-
----
-### 巴基斯坦遭恐袭 10名平民和1名士兵死亡
-
-*2026-12-17 08:13*
-
-巴基斯坦军方称，恐怖分子袭击了沿海公路上的当地居民和过往车辆，安全部队击退了此次袭击。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F10%2F69d8d732ad75c3133967bd94%2Foriginal%2Fb2093ff1-a2f6-4e9d-bb94-2716c4c9cc3b-1775818546636.jpg&q=75"></div>
-
-巴基斯坦军方发表声明称，恐怖分子在该国西南部俾路支省一座沿海城市杀害了至少10名平民和一名士兵。几天前恐怖分子袭击了巴里克矿业公司的雷科迪克铜金矿项目。
-
-军方周二表示，恐怖分子曾试图在俾路支省西南部一条具有战略意义的公路上袭击过往车辆。
-
-不到两周前，该省一座有外国投资的矿场发生重大人质劫持事件，造成人员死亡。
-
-军方媒体部门在声明中表示：“在交火过程中25岁的二等兵穆什塔克……这位英勇的国土之子殉职，另有四名士兵受伤，其中包括一名军官。”
-
-声明还称，10名平民遇害，另有3人受伤。
-
-军方表示，安全部队击毙了六名恐怖分子，其中包括一名女性。
-
-这条沿海公路连接着瓜达尔深水港和巴基斯坦最大城市卡拉奇。
-
-近几个月来俾路支省发生了一系列袭击事件。12月初恐怖分子在雷科迪克矿业项目发动袭击并劫持人质，造成三名外国公民和五名巴基斯坦平民死亡。
-
-俾路支省资源丰富，是巴基斯坦面积最大、最贫困的省份，估计拥有价值数万亿美元的矿产资源。具有战略意义的瓜达尔港也位于该省，是中国“一带一路”基础设施倡议的一部分。
 
 
 ---
@@ -1040,13 +1038,41 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 
 ---
+### 巴基斯坦遭恐袭 10名平民和1名士兵死亡
+
+*2026-12-17 08:13*
+
+巴基斯坦军方称，恐怖分子袭击了沿海公路上的当地居民和过往车辆，安全部队击退了此次袭击。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F10%2F69d8d732ad75c3133967bd94%2Foriginal%2Fb2093ff1-a2f6-4e9d-bb94-2716c4c9cc3b-1775818546636.jpg&q=75"></div>
+
+巴基斯坦军方发表声明称，恐怖分子在该国西南部俾路支省一座沿海城市杀害了至少10名平民和一名士兵。几天前恐怖分子袭击了巴里克矿业公司的雷科迪克铜金矿项目。
+
+军方周二表示，恐怖分子曾试图在俾路支省西南部一条具有战略意义的公路上袭击过往车辆。
+
+不到两周前，该省一座有外国投资的矿场发生重大人质劫持事件，造成人员死亡。
+
+军方媒体部门在声明中表示：“在交火过程中25岁的二等兵穆什塔克……这位英勇的国土之子殉职，另有四名士兵受伤，其中包括一名军官。”
+
+声明还称，10名平民遇害，另有3人受伤。
+
+军方表示，安全部队击毙了六名恐怖分子，其中包括一名女性。
+
+这条沿海公路连接着瓜达尔深水港和巴基斯坦最大城市卡拉奇。
+
+近几个月来俾路支省发生了一系列袭击事件。12月初恐怖分子在雷科迪克矿业项目发动袭击并劫持人质，造成三名外国公民和五名巴基斯坦平民死亡。
+
+俾路支省资源丰富，是巴基斯坦面积最大、最贫困的省份，估计拥有价值数万亿美元的矿产资源。具有战略意义的瓜达尔港也位于该省，是中国“一带一路”基础设施倡议的一部分。
+
+
+---
 ### 特朗普否决公开爱泼斯坦案件档案的法案
 
 *2026-12-17 07:48*
 
 美国总统认为该立法违宪，与此同时，国会议员正准备在国会中对其决定提出挑战。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/17/6afc094d69b19f8dd5341a2a/original/19c758e8-ae66-4afd-b2b8-2bf0f7bb0d6d-1794902349643.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F17%2F6afc094d69b19f8dd5341a2a%2Foriginal%2F19c758e8-ae66-4afd-b2b8-2bf0f7bb0d6d-1794902349643.webp&q=75"></div>
 
 美国总统唐纳德·特朗普否决了一项由两党支持的法案。该法案要求司法部公布更多与已被定罪的性犯罪者杰弗里·爱泼斯坦有关的记录，此举可能引发与国会之间围绕信息披露的冲突。
 
@@ -1086,7 +1112,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 在卡塔尔举行的2026年国际足联洲际杯决赛中，法国球队巴黎圣日耳曼（PSG）以2比0战胜南非球队马梅洛迪日落队，成功夺得冠军。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/16/6b22d9be068e5df372afcb45/original/436a446f-d027-4c6c-9e1c-756a57dad2d7-1797446078354.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F16%2F6b22d9be068e5df372afcb45%2Foriginal%2F436a446f-d027-4c6c-9e1c-756a57dad2d7-1797446078354.jpg&q=75"></div>
 
 在卡塔尔赖扬市艾哈迈德·本·阿里体育场举行的决赛中，费兰·托雷斯和昆汀·恩詹图分别在第44分钟和第87分钟进球，帮助巴黎圣日耳曼夺冠。
 
@@ -1114,7 +1140,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 根据修订后的政策，依法持枪的访客可以将枪支带入游客中心大厅和展览馆。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/17/6b2340f25fb7c92fdd7e91e7/original/1613c29e-a05f-4668-8da2-2e61069d3dbf-1797472498392.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F17%2F6b2340f25fb7c92fdd7e91e7%2Foriginal%2F1613c29e-a05f-4668-8da2-2e61069d3dbf-1797472498392.webp&q=75"></div>
 
 美国国家公园管理局表示，今后将允许游客在游客中心等建筑物的公共区域携带枪支。
 
@@ -1146,7 +1172,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 以色列军方此前宣布，其“误”将位于叙利亚南部、由以方占领的谢赫（赫尔蒙）山上的联合国设施列为打击目标。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/16/6b22dce30dfbbafb5cf9e6c5/original/222331bf-a64e-444e-8573-0160c5a89ce6-1797446883590.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F16%2F6b22dce30dfbbafb5cf9e6c5%2Foriginal%2F222331bf-a64e-444e-8573-0160c5a89ce6-1797446883590.jpg&q=75"></div>
 
 土耳其表示，以色列袭击联合国脱离接触观察员部队（UNDOF）在叙利亚的营地，是以色列无视国际法行为的又一例证。
 
@@ -1170,7 +1196,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 “在二十国集团（G20）峰会上，我特别强调了我们秉持‘构建一个更加公平的世界是可能的’这一理念所开展的工作。”
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/16/6b229d6138ae98ba13aac299/original/b62841a0-40bf-4e27-8bab-d040a384356a-1797430625765.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F16%2F6b229d6138ae98ba13aac299%2Foriginal%2Fb62841a0-40bf-4e27-8bab-d040a384356a-1797430625765.jpg&q=75"></div>
 
 土耳其总统雷杰普·塔伊普·埃尔多安表示：“特朗普先生关于F-35的表态也非常积极，令人充满希望和信心。”
 
@@ -1204,7 +1230,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 第12频道电视台表示，华盛顿批准与安卡拉的F-35协议将改变中东和东地中海地区的空中力量平衡
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b21714fa24536f02a708556/original/0f57a4f0-0e0b-4ce4-aa4f-852939365963-1797353807735.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b21714fa24536f02a708556%2Foriginal%2F0f57a4f0-0e0b-4ce4-aa4f-852939365963-1797353807735.webp&q=75"></div>
 
 美国总统唐纳德·特朗普宣布土耳其将“迅速”获得F-35战斗机一事，成为以色列媒体的焦点。
 
@@ -1244,7 +1270,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur》入围第99届奥斯卡金像奖最佳国际影片奖短名单。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/24/6a12593bd57f6b2c1b7e1868/original/89bdd3ff-7e9b-4a66-a83f-0394bd228742-1779587387114.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F24%2F6a12593bd57f6b2c1b7e1868%2Foriginal%2F89bdd3ff-7e9b-4a66-a83f-0394bd228742-1779587387114.jpg&q=75"></div>
 
 由美国电影艺术与科学学院（AMPAS）主办的第99届奥斯卡金像奖公布了入围短名单。
 
@@ -1268,7 +1294,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 一项覆盖五个国家的调查发现,尽管人们对成本以及政府能否负责任地发展该技术存在担忧,但仍有大量受访者支持将人工智能掌握在本国控制之下。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/08/31/6a9526ae49331ab4bfe5cb87/original/9418e293-409e-43ee-8898-570bdb83e201-1788159662055.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F31%2F6a9526ae49331ab4bfe5cb87%2Foriginal%2F9418e293-409e-43ee-8898-570bdb83e201-1788159662055.jpg&q=75"></div>
 
 周三发布的一份报告显示，在接受调查的五个欧洲国家中，多数受访者表示，为了让人工智能技术处于本国控制之下，他们愿意接受技术水平较低的人工智能系统。
 
@@ -1296,7 +1322,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 伊朗总统马苏德·佩泽希齐扬表示，美国已做好谈判准备，伊朗也相信对话的作用，但绝不会向华盛顿屈服。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/04/19/69e49a280e845a8823b1de75/original/796c537e-3c10-402b-91e5-a6e5a63676a6-1776589352155.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F19%2F69e49a280e845a8823b1de75%2Foriginal%2F796c537e-3c10-402b-91e5-a6e5a63676a6-1776589352155.jpg&q=75"></div>
 
 据伊朗劳工通讯社（ILNA）报道，马苏德·佩泽希齐扬在访问法尔斯省期间，就伊朗与美国之间的外交进程发表了讲话。
 
@@ -1322,7 +1348,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 《多拉尔宣言》呼吁通过削减"过于繁重的繁文缛节和监管规定"来推动经济增长。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b2155b7e59bf2a18a14751c/original/2e0d877f-733d-41f6-b010-8c10e7c554da-1797346743678.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b2155b7e59bf2a18a14751c%2Foriginal%2F2e0d877f-733d-41f6-b010-8c10e7c554da-1797346743678.jpg&q=75"></div>
 
 美国总统唐纳德·特朗普表示，在佛罗里达州迈阿密举行的二十国集团（G20）峰会第二天，也是最后一天，领导人发表了一份名为《多拉尔宣言》的“出色声明”，概述了两天会议讨论的关键议题。
 
@@ -1348,7 +1374,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 土耳其总额达20亿欧元（约合21.5亿美元）的融资计划，旨在帮助2500家生产企业开展出口业务，并支持18万个就业岗位。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/05/01/69f45e917fa4996c50b0d162/original/a94a0170-e36a-4442-89c2-9aca66c7a795-1777622673030.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F05%2F01%2F69f45e917fa4996c50b0d162%2Foriginal%2Fa94a0170-e36a-4442-89c2-9aca66c7a795-1777622673030.jpg&q=75"></div>
 
 土耳其财政部启动了一项由世界银行支持的20亿欧元（约合21.5亿美元）计划，为出口商和具有高潜力的制造企业提供长期融资。
 
@@ -1370,7 +1396,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 中国媒体报道消息称，在上述合作协议出台之际,华盛顿正试图限制中国获取先进芯片,并遏制其在人工智能领域的进展。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/15/6b216e86cac1f582884ccd72/original/179a5a21-dbdf-4f65-9638-e91fa3e70998-1797353094340.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F15%2F6b216e86cac1f582884ccd72%2Foriginal%2F179a5a21-dbdf-4f65-9638-e91fa3e70998-1797353094340.jpg&q=75"></div>
 
 中国官方媒体周三报道，中国国家主席习近平和美国总统唐纳德·特朗普就在半导体领域开展合作达成了共识。
 
@@ -1396,7 +1422,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 示威者要求从预算中为教育和医疗卫生拨出更多经费。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/15/6b2189c091a9f40317d1914c/original/e7bcfc3e-df8f-402c-9d63-4d8cec7f44a0-1797360064577.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F15%2F6b2189c091a9f40317d1914c%2Foriginal%2Fe7bcfc3e-df8f-402c-9d63-4d8cec7f44a0-1797360064577.jpg&q=75"></div>
 
 希腊首都雅典举行抗议活动，反对2027年预算案。
 
@@ -1420,7 +1446,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 印度当局表示，有害气体浓度持续给救援人员带来严峻挑战，与此同时，搜寻失踪矿工工作仍在加紧推进。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/14/6b1faa41a24536f02a707af9/original/23c709c8-d9e4-4712-8a1c-1d74b7779ac3-1797237313120.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F14%2F6b1faa41a24536f02a707af9%2Foriginal%2F23c709c8-d9e4-4712-8a1c-1d74b7779ac3-1797237313120.jpg&q=75"></div>
 
 印度当局表示，印度东部一座煤矿发生爆炸，死亡人数升至18人，另有数十名工人仍被困井下，下落不明。
 
@@ -1448,7 +1474,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 救援队在危险环境和受损通风系统的重重阻碍下仍在努力搜救被困矿工，目前尚未与被困人员取得任何联系。
 
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b20e1501b0363c0a29ed8ff/original/1ea1a686-2577-4817-9df7-6d811f48f9e2-1797316944749.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b20e1501b0363c0a29ed8ff%2Foriginal%2F1ea1a686-2577-4817-9df7-6d811f48f9e2-1797316944749.JPG&q=75"></div>
 
 印度东部一座地下煤矿发生爆炸，造成一人死亡。当地官员表示，截至周二爆炸发生36小时后，至少50名矿工仍被困井下，救援队正艰难地向他们所在位置推进。
 
@@ -1475,26 +1501,6 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 根据全球能源监测机构的一份报告，印度2025年规划中的煤炭开采产能几乎翻了一番。
 
 与此同时，印度政府于2026年2月提交议会的一份报告显示，煤矿事故死亡人数从2022年的28人上升至2024年的49人，2025年进一步增至54人。
-
-
----
-### 基辅和第聂伯罗遭袭
-
-*2026-12-16 06:45*
-
-<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/15/6b21cf00776833bffd54433c/original/4405449e-d807-4ba0-b7b0-956b97c3f52c-1797377792024.jpg?w=1200&ssl=1&quality=75"></div>
-
-据报道，俄罗斯军队对乌克兰首都基辅和第聂伯罗市发动空袭，造成6人死亡。
-
-乌克兰总统弗拉基米尔·泽连斯基在社交媒体上表示，俄罗斯当晚袭击了基辅和第聂伯罗。
-
-普京承诺扩大军队规模和核力量，加剧对北约的威胁
-
-美国众议院否决1.15万亿美元年度国防政策法案
-
-泽连斯基称，根据目前掌握的信息，已有7人死亡，另有人员受伤。
-
-泽连斯基表示，乌克兰仍面临导弹袭击的危险。他说：“美国特别代表史蒂夫·威特科夫和贾里德·库什纳正前往我国边境，以支持交换战俘并为人道主义工作注入更大动力，与此同时，俄罗斯正向乌克兰发射弹道导弹。”
 
 
 ---

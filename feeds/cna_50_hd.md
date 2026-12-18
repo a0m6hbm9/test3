@@ -316,27 +316,31 @@
 
 
 ---
-### 俄羅斯千島群島規模7.2地震　氣象署發布海嘯消息嚴密監視
+### 田馥甄化身領隊開唱　笑喊星期五的團果然不一樣
 
-*2026-12-18 21:38｜更新：2026-12-18 21:42｜黃巧雯*
+*2026-12-18 22:24｜更新：2026-12-18 22:36｜王心妤*
 
-俄羅斯千島群島規模7.2地震 氣象署發布海嘯消息嚴密監視
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1349x900_wmkn_0_C20261218000207.jpg&q=75" alt="歌手田馥甄（圖）18日在台北小巨蛋舉行「要去什麼地方」第4場演唱會，她自稱是領隊，要用歌聲帶著歌迷去旅遊。（何樂音樂提供）中央社記者王心妤傳真 115年12月18日"></div><p align="center"><em>歌手田馥甄（圖）18日在台北小巨蛋舉行「要去什麼地方」第4場演唱會，她自稱是領隊，要用歌聲帶著歌迷去旅遊。（何樂音樂提供）中央社記者王心妤傳真 115年12月18日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1117x691_wmkn_210419717461_0.jpg?w=1200&ssl=1&quality=75" alt="氣象署18日晚間發布海嘯消息。（中央社檔案照片）"></div><p align="center"><em>氣象署18日晚間發布海嘯消息。（中央社檔案照片）</em></p>
+（中央社記者 王心妤 台北18日電）歌手田馥甄今晚在台北小巨蛋「要去什麼地方」第4場演唱會，自稱是領隊，用歌聲帶歌迷旅遊，希望歌迷沒拿螢光棒，騰出雙手鼓掌。她笑說，掌聲熱烈，星期五的團果然不一樣。
 
-（中央社記者台北18日電）交通部中央氣象署今晚9時6分發布海嘯消息，俄羅斯千島群島發生規模7.2地震，太平洋海嘯警報中心研判可能在太平洋地區引發海嘯威脅，氣象署將嚴密監視海嘯的後續影響。
+此次演唱會以旅行團為概念，田馥甄舉著小旗子笑喊：「各位團員集合囉！跟著我的小旗子走。」
 
-氣象署表示，接獲太平洋海嘯警報中心通報，今晚台灣時間8時55分，在俄羅斯千島群島發生規模7.2地震，震央位於東經147.70度、北緯43.80度。
+她分享，從上張專輯「無人知曉」到新專輯「要去什麼地方」隔了6年，生活發生許多變化，開始爬山、旅行、打球、上瑜伽課，「有不一樣的人事物，把這段時間的心境當成旅途，這段時間就像旅途，想透過一首又一首作品，變成一幀一幀，跟你們分享」。
 
-氣象署指出，太平洋海嘯警報中心研判，可能在太平洋地區引發海嘯威脅，氣象署將嚴密監視海嘯的後續影響，隨時提供最新資訊。（編輯：管中維）1151218
+田馥甄笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」前幾天的歌迷把演唱會當成進香團跟隨，非常有氣質，希望歌迷整晚都能給出熱情的掌聲。
 
-日本北海道外海規模7.2地震 最大震度5強
+田馥甄換上水洗寬衫，以新造型演唱「魔鬼中的天使」、「你就不要想起我」、「無人知曉」，讓歌迷聽得如癡如醉。演唱會以新歌「果」壓軸，螢幕引用波斯詩人魯米（Rumi）的詩作，「在是非對錯的想法之外，還有一片原野。我會在那裡與你相遇。」活動在靜謐氣氛中劃下句點。（編輯：管中維）1151218
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1349x900_wmkn_0_C20261218000208.jpg&q=75" alt="歌后田馥甄（圖）18日晚間在台北小巨蛋舉辦第4場「要去什麼地方」演唱會，她笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」（何樂音樂提供）中央社記者王心妤傳真 115年12月18日"></div><p align="center"><em>歌后田馥甄（圖）18日晚間在台北小巨蛋舉辦第4場「要去什麼地方」演唱會，她笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」（何樂音樂提供）中央社記者王心妤傳真 115年12月18日</em></p>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -346,99 +350,29 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：太平洋海嘯警報中心、交通部中央氣象署、海嘯、地震
+標籤：田馥甄、台北小巨蛋
 
 
 ---
-### 高通證實正在全球裁員　反映手機晶片業績差衝擊
+### 「酷寒戰士」賽巴斯汀史坦演完川普後　將演澤倫斯基傳記電影
 
-*2026-12-18 21:34｜更新：2026-12-18 21:47｜張正芊*
+*2026-12-18 22:27｜陳正健*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/960x640_wmkn_642350189279_0.jpg?w=1200&ssl=1&quality=75" alt="美國晶片業巨擘高通證實正在全球進行裁員。（路透社）"></div><p align="center"><em>美國晶片業巨擘高通證實正在全球進行裁員。（路透社）</em></p>
+（中央社洛杉磯17日綜合外電報導）根據美國娛樂媒體「好萊塢報導」，在漫威電影宇宙中飾演「酷寒戰士」的男星賽巴斯汀史坦（Sebastian Stan）將在新片中扮演烏克蘭總統澤倫斯基。
 
-（中央社倫敦18日綜合外電報導）美國晶片業巨擘高通（Qualcomm）今天在向倫敦證券交易所遞交有關收購英國同業Alphawave的監管文件中揭露，其正在全球進行裁員，但未說明集團有多少職位會受影響。
+「好萊塢報導」（The Hollywood Reporter）指出，賽巴斯汀史坦已與導演克雷格吉勒斯皮（Craig Gillespie）合作，籌拍一部由他飾演澤倫斯基（Volodymyr Zelenskyy）的電影。
 
-路透社10月已獨家披露，高通執行長艾蒙（Cristiano Amon）發布內部通知表示，將在年度考核後在全球進行「以績效為依據的裁員」。如今消息證實這則報導。
+這部電影由製片公司Rideback開發並負責製作，改編自「時代雜誌」（Time）記者舒斯特（Simon Shuster）撰寫的傳記著作「表演者」（The Showman）。
 
-高通是全球最大智慧手機晶片製造商之一，但今年因記憶體價格飆漲，導致消費性電子產品在幾個主要市場需求受影響、銷售銳減，衝擊到高通。
+「表演者」探討澤倫斯基如何在2022年俄羅斯入侵烏克蘭期間，轉變成一名戰時領袖。
 
-高通11月發布的第4季智慧手機晶片銷售額不如華爾街預期，歸咎於需求疲軟及iPhone製造商蘋果（Apple）相關營收下滑。當時高通股價便應聲下跌。
+賽巴斯汀史坦在漫威電影宇宙（MCU）中飾演巴奇巴恩斯（Bucky Barnes）/酷寒戰士（Winter Soldier）而走紅全球。
 
-高通今天在申報文件中說，其原先預期，去年已完成的Alphawave收購案不會造成這家公司人力有任何顯著裁減；但如今預估，原屬Alphawave的員工將有約5%被裁。（編譯：張正芊）1151218
+他的相關演出始於2011年電影「美國隊長」（Captain America: The First Avenger），並在之後主演2021年迷你影集「獵鷹與酷寒戰士」（The Falcon and the Winter Soldier）。
 
----
+賽巴斯汀史坦近期也參與「復仇者聯盟：末日崛起」（Avengers: Doomsday）的演出。
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：艾蒙、蘋果、裁員、高通、手機晶片
-
-
----
-### 以色列新總理：以軍將續留加薩　哈瑪斯仍未瓦解
-
-*2026-12-18 21:28｜更新：2026-12-18 21:54｜陳正健*
-
-以色列新總理：以軍將續留加薩 哈瑪斯仍未瓦解
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/895x600_wmkn_87846431579_0.jpg?w=1200&ssl=1&quality=75" alt="以色列新總理艾森科特（Gadi Eisenkot）18日表示，以軍在「可預見的未來」將繼續留在加薩。（路透社）"></div><p align="center"><em>以色列新總理艾森科特（Gadi Eisenkot）18日表示，以軍在「可預見的未來」將繼續留在加薩。（路透社）</em></p>
-
-（中央社耶路撒冷18日綜合外電報導）以色列新總理艾森科特（Gadi Eisenkot）今天表示，以軍在「可預見的未來」將繼續留在加薩，這場歷時3年的大規模戰爭仍未實現瓦解哈瑪斯（Hamas）的目標。
-
-法新社報導，艾森科特視察加薩邊境附近時指出：「這項部署將持續非常長的時間；我認為在可預見的未來不會結束，原因很簡單：我們在戰爭第一週訂定的戰爭目標，也就是瓦解伊斯蘭聖戰組織和哈瑪斯的軍事及治理力量，至今仍未實現。」
-
-艾森科特曾任以色列國防軍參謀總長，於本月10日就任以色列總理，取代前總理尼坦雅胡（Benjamin Netanyahu）。（編譯：）1151218
-
-艾森科特從步兵走向總理大位 如何領導以色列聯合政府成關鍵
-
-以色列通過成立調查委員會 追查哈瑪斯恐攻維安疏失
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：艾森科特、總理、以色列國防軍、以色列、哈瑪斯、伊斯蘭聖戰組織、尼坦雅胡、加薩
-
-
----
-### 徵信社3人認助中共跟監八炯、閩南狼　2027年1月宣判
-
-*2026-12-18 21:28｜更新：2026-12-18 21:51｜曹亞沿*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1268x900_wmkn_0_C20261218000205.jpg?w=1200&ssl=1&quality=75" alt="徵信社經理王秉宏涉配合中共跨國鎮壓，派員跟監、蒐集網紅八炯（圖）及閩南狼個人資料，王秉宏與2名徵信社外務員遭起訴。八炯18日到台灣新北地方法院出庭，庭後呼籲應有新法律重罰才能遏止跨國鎮壓犯罪。（讀者提供）中央社記者曹亞沿傳真 115年12月18日"></div><p align="center"><em>徵信社經理王秉宏涉配合中共跨國鎮壓，派員跟監、蒐集網紅八炯（圖）及閩南狼個人資料，王秉宏與2名徵信社外務員遭起訴。八炯18日到台灣新北地方法院出庭，庭後呼籲應有新法律重罰才能遏止跨國鎮壓犯罪。（讀者提供）中央社記者曹亞沿傳真 115年12月18日</em></p>
-
-（中央社記者 曹亞沿 新北18日電）國華徵信社經理王秉宏配合中共跨國鎮壓，派員跟監、蒐集網紅八炯及閩南狼個人資料，王秉宏與2名徵信社外務員遭起訴。3人今天開庭認罪並向八炯致歉，全案2027年1月26日宣判。
-
-檢方調查，王秉宏去年接受上海市公安局官員及中共派遣人士指示，非法查詢閩南狼PYC（本名陳柏源）與八炯（本名温子渝）個資，還指派一統徵信社吳姓及劉姓外務人員跟監2人參加「反共護台」等活動及返回住處等行蹤。
-
-王秉宏彙整蒐集到的閩南狼、八炯及家屬個資、跟監照後，去年到中國向官員報告調查結果並轉交資料。中共國務院台灣事務辦公室、福建省泉州市公安局同年11月刊登閩南狼、八炯照片及身分證字號並發布通緝，還祭出舉報獎金。台灣新北地方檢察署依違反個資保護法起訴3人。
-
-台灣新北地方法院開庭，王秉宏坦承犯行，在庭上向八炯鞠躬道歉；吳姓與劉姓男子與律師討論後，認罪向八炯表達歉意，八炯請法官依法判決。
-
-全案改採簡式審判程序後辯論終結，法官裁定原本在押的王秉宏新台幣10萬元交保，並限制出境、出海。
-
-八炯庭後告訴媒體，全案僅以違反個資法起訴，台灣目前無法律能加重處罰配合境外勢力的協力者，呼籲應有新法律重罰。（編輯：李明宗）1151218
+2024年，賽巴斯汀史坦曾在劇情片「狂人法則」（The Apprentice）中飾演美國總統川普而飽受批評。（編譯： 陳正健 ）1151218
 
 ---
 
@@ -456,7 +390,335 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：八炯、台灣新北地方檢察署、台灣新北地方法院
+標籤：澤倫斯基、電影、川普
+
+
+---
+### 南早：美中俄峰會爭辯二戰表述 美建議稱中華民國
+
+*2026-12-18 22:13｜廖文綺*
+
+（中央社台北18日電）港媒揭露，11月在深圳舉行的美中俄三方會談，對二戰歷史表述出現爭論，美國建議使用各國當時的國名，即「中華民國」與「蘇聯」。3國在核武管制方面態度也不一致。顯示美中俄在全球重要議題上仍存在巨大分歧。
+
+美中俄元首11月19日在深圳舉行歷史性三方會談，會後發表「和平宣言」，對推動聯合國改革、能源穩定與防止核擴散等方面達成共識。
+
+香港南華早報17日引述3名知情人士報導，在會談前的協商過程，三方激烈爭論。
+
+知情人士指出，中國官員提議在領袖聲明中加入3國在第二次世界大戰期間聯手對抗日本的內容。美國官員則反對這項提議，並表示若納入這段文字，聲明也須另列條款，要求伊朗放棄核武。
+
+據知情人士表示，華府還提議，在涉及第二次世界大戰的表述中，應使用各國當時的國名，即「中華民國」與「蘇聯」，但遭北京拒絕。
+
+中國國家主席習近平9月訪問華府時，中美發布的聯合聲明中提到，中美「是二戰盟友，並肩作戰贏得戰爭勝利」。陸委會當時多次強調，二戰期間真正與美國並肩作戰的是中華民國，中華民國才是美國盟友。
+
+最後和平宣言中沒有出現關於二戰歷史相關表述。但習近平在總結講話時提到，「3國都記得二戰期間並肩作戰的歷史」。俄羅斯總統普丁（Vladimir Putin）也提到，3國因「二戰戰勝國身分」而團結在一起。
+
+川普則未提及二戰，他強調3國共同應對其他國家擴散核武的威脅至關重要，並表示，「這正是我們在伊朗採取的行動…我們絕不能讓伊朗擁有核武」。
+
+知情人士指出，北京則不願在會中討論核武管制，但較願意討論關於降低核風險、防止誤判的機制。
+
+知情人士還透露，日本官員曾就中美聲明提及二戰一事向華府表達關切，並敦促美方避免類似情況再次發生。但即使日本沒有介入，美國國務院也會反對納入相關內容。
+
+知情人士說：「（美國國務院）了解北京試圖在東京方面採取的伎倆，以及北京與（日本首相）高市之間的爭端」。（編輯： 廖文綺 /馮昭）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美中俄峰會、普丁、蘇聯、第二次世界大戰、核武、伊朗、習近平、深圳、川普
+
+
+---
+### 今彩539第115305期　頭獎4注中獎
+
+*2026-12-18 22:06*
+
+今彩539第115305期 頭獎4注中獎
+
+（中央社台北18日電）今彩539第115305期開獎，中獎號碼16、06、03、09、21；派彩結果，頭獎4注中獎，每注獎金新台幣600萬元。
+
+3星彩中獎號碼992，壹獎52注中獎，每注獎金5000元。
+
+4星彩中獎號碼7543，壹獎1注中獎，每注獎金5萬元。
+
+實際中獎獎號及派彩內容，以台彩公司公布為準。1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台彩公司、今彩539、4星彩、3星彩
+
+
+---
+### 澳洲參議員重申挺台立場不變　曾批一中政策無法反映現實
+
+*2026-12-18 22:04｜洪培英*
+
+（中央社雪梨18日綜合外電報導）澳洲參議員、右翼政黨「一族黨」領導人韓森（Pauline Hanson）重申，她對台灣的立場不會改變，始終支持台灣人民有權決定自身未來；她過去曾批評澳洲的「一中政策」是無法反映現實的客套鬧劇。
+
+「澳洲人報」（The Australian）以「韓森不會在一中政策上改變立場」（Hanson not for turning on One China policy）為題發布報導，並稱一族黨（One Nation）的對台政策恐怕不會讓中國國家主席習近平及其手下官員感到高興。
+
+韓森隨後在X、Instagram及臉書（Facebook）等社群平台上轉貼這篇報導，強調「我對台灣的立場不會改變」。
+
+她在貼文中寫道：「我長期支持台灣人民有權決定自己的未來，不受恫嚇與脅迫。」
+
+韓森表示，2024年8月，她曾公開支持一項跨黨派參議院動議，確認聯合國第2758號決議並未確立中華人民共和國對台灣擁有主權。
+
+這項動議當時在參議院獲得一致通過，沒有任何反對票。
+
+韓森強調，她「強烈反對」中國持續對台採取的侵略性行動。
+
+此外，她指出「中國若試圖改變現狀，將嚴重損害澳洲的利益，以及澳洲在印太地區盟友的利益」。
+
+根據「澳洲人報」本週公布的民調，執政工黨的支持度降至25%，自由黨/國家黨聯盟（Liberal-National Coalition）與一族黨則各以26%並列第一。
+
+澳洲News24電視台報導，澳洲工黨籍總理艾班尼斯（Anthony Albanese）去年7月結束訪問中國行程後，韓森在受訪時表示，若中國入侵台灣，澳洲必須「與美國站在一起」。
+
+韓森說：「我們有澳英美三方安全夥伴關係（AUKUS）協議…我們必須讓外界看到，我們支持台灣這個民主國家，不應讓台灣被中國併吞。」
+
+她指出，應向中國傳達明確訊息，讓北京知道「我們不會坐視不管，我們將與美國團結一致，也希望美國會捍衛台灣，避免台灣遭中國併吞」。
+
+澳洲廣播公司（ABC）報導，韓森2024年曾在參議院批評，澳洲的「一中政策」是「無法反映現實的客套鬧劇」。
+
+她還強調：「澳洲及世上其他國家應承認，自1950年代以來，台灣實際上一直是獨立的主權國家。」（編譯： 洪培英 ）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：臉書、2758號決議、美國、艾班尼斯、習近平、中國
+
+
+---
+### 大樂透第115115期　頭獎槓龜
+
+*2026-12-18 22:04*
+
+（中央社台北18日電）大樂透第115115期今晚開獎。中獎號碼為48、40、26、08、04、49，特別號01；派彩結果，頭獎槓龜。
+
+貳獎2注中獎，每注獎金新台幣362萬3867元。
+
+派彩結果及中獎獎號以台彩公布為準。1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：頭獎、台彩、大樂透
+
+
+---
+### 中日韓環境部長會議　中國12年來首次不派部長出席
+
+*2026-12-18 21:57｜馮昭*
+
+（中央社台北18日電）日媒報導，日本環境大臣笹川博義今天在記者會上表示，19、20日在日本橫濱市舉行的日中韓3國環境部長會議，中國不會有部長級官員出席。這將是2014年以來中國首次不派出部長級官員出席。
+
+日本共同社報導，部長缺席時通常由副部長級官員代理出席，但此次中國將由負責相關事務的司長級官員參加。這可能是受到日本首相高市早苗涉台國會答辯（2025年11月「台灣有事」說）引發的日中關係惡化影響。
+
+據報導，在記者會上被問到日中關係惡化的影響，笹川博義表示，「不予置評，這是中方的情況」。
+
+中國未說明缺席理由。韓國將由氣候能源環境部部長金星煥出席。
+
+中日韓3國環境部長會議始於1999年，除受COVID-19（2019冠狀病毒疾病）疫情影響的2020年外，每年舉行。會議由3國輪流舉辦，2025年在中國山東省煙台市舉行，今年是第27屆會議。（編輯： 馮昭 /廖文綺）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：日中關係、橫濱市、韓國、高市早苗、日本、中國
+
+
+---
+### 美媒：以色列女接觸白宮年輕幕僚　FBI示警慎防美人計
+
+*2026-12-18 21:50｜洪啓原*
+
+（中央社華盛頓17日綜合外電報導）「紐約郵報」報導，美國總統川普去年到訪以色列期間，一名被視為以色列間諜的火辣女子遭人目睹對一名白宮年輕幕僚施展魅力，引發聯邦調查局示警白宮幕僚慎防海外美人計。
+
+根據「紐約郵報」（New York Post），消息人士透露，在輝達（NVIDIA）執行長黃仁勳外遇風波引發國安疑慮前，白宮已為外國美人計造成的危險傷透腦筋，那次在以色列的遭遇促使聯邦調查局（FBI）警告白宮幕僚慎防海外色誘。
+
+事發當時，川普政府官員正在參與加薩和平進程，時任以色列總理尼坦雅胡（Benjamin Netanyahu）正力促川普（Donald Trump）繼續對伊朗採取強硬外交政策。
+
+一名美國官員說，這名被視為外國情報資產的女子「之前因主動接近在以色列的美國人，已被列為觀察對象，只是那些人沒有傻到以為自己突然變成男星布萊德彼特（Brad Pitt）」。
+
+她遭人目擊與一名年輕的白宮幕僚共飲。這名幕僚人緣很好，個性隨和、待人友善。
+
+一名美國大使館官員看見這個不尋常的組合，由於他深知這名女子素有對來訪美國人投懷送抱的名聲，便立即通報美國中央情報局（CIA）。之後FBI在一場為十多名白宮西廂高層幕僚舉行的安全與倫理簡報會上，指出美人計的危險性。
+
+五名直接參與此事的消息人士向「紐約郵報」描述這起事件和後續發展；涉事的20多歲白宮幕僚未遭指控有任何不法行為，他本人否認曾落入美人計圈套。
+
+不過，一名川普政府高層幕僚告訴「紐約郵報」：「在一次對以色列正式訪問期間，美國代表團一名成員遭一名已知為外國情報資產的人士靠近。」
+
+這名幕僚說：「駐以色列的美國官員在任何不當行為發生前，就已向美方代表團發出警報」，這項警報是在「正常業務程序下」傳遞，「無需採取進一步行動」。
+
+另一名官員表示：「我們接獲駐以色列團隊的通報，他們目擊這件事發生，指出涉案女子是眾所周知的以色列美人計特工。這引發一陣風波，包括對隨團出訪海外的白宮官員、尤其是年輕又對此毫無頭緒的人進行培訓。」
+
+一名聽取過初步報告且後來參加安全培訓的消息人士透露，這名女子「魅力十足」，整起事件「鬧很大」，引發政府高層討論。
+
+有白宮官員指出：「安全簡報是白宮工作人員的例行公事，並非針對特定事件。」
+
+一名美國官員說：「結果基本上就是讓我們提高白宮及其他政府高層官員的警覺心。那名幕僚並未洩露任何國家機密，他只是對此毫無頭緒罷了。」
+
+以色列是美國的親密盟友，但以國極具傳奇色彩的情報機構仍以密切關注美國政治動態聞名。目前暫無跡象顯示這起事件對美以關係造成負面影響。
+
+這名據說是以色列女間諜接觸對象的年輕幕僚，目前仍是川普政府官員，且已獲得晉升。他強烈反駁同僚說法，告訴「紐約郵報」他從未接獲關於這名女子的警告，也未參加後續培訓。
+
+他說：「這篇報導完全是捏造的。我從未參加過這場安全簡報。我也從未接獲FBI聯繫，如果這是真的，他們在法律上有義務發出警告。」（編譯： 洪啓原 ）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：聯邦調查局、輝達、白宮、以色列、黃仁勳、紐約郵報、美國中央情報局、尼坦雅胡、川普、NVIDIA
+
+
+---
+### 宜陽軍艦火警上士殉職　賴總統要求查明原因檢討工安
+
+*2026-12-18 20:14｜更新：2026-12-18 20:24｜葉素萍*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1701x900_wmkn_0_C20261218000187.jpg&q=75" alt="停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日"></div><p align="center"><em>停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日</em></p>
+
+（中央社記者 葉素萍 、吳書緯台北18日電）宜陽軍艦今天維修時發生火警，張姓上士為救火不幸殉職。總統賴清德晚間表達哀痛與不捨，並表示已指示國防部與海軍全力協助家屬治喪與撫卹，並要求查明原因、檢討工安，避免憾事重演。
+
+蘇澳軍港傳出火警，海軍艦隊指揮部今天表示，所屬宜陽軍艦廠級維修執行燒焊作業時發生火警，張姓士官救火期間受困，經消防人員救出後，緊急送醫搶救不治，另有2名官兵輕微嗆傷，醫檢後無礙留院休養；全案將配合憲檢調查，釐清肇因。
+
+賴總統晚間透過社群平台Threads發文表示，稍早得知宜陽軍艦維修時發生火警，張姓上士為救火不幸殉職，另有同袍送醫，他深感哀痛與不捨。
+
+賴總統向家屬致上最深的哀悼與慰問，也盼受傷人員早日康復。他說，已指示國防部與海軍，全力協助家屬治喪與撫卹，並要求查明原因、檢討工安，避免憾事重演。
+
+此外，海軍艦隊指揮部表示，對於張姓士官不幸殉職，指揮部深表哀痛與不捨，已聯繫家屬，並檢派專人陪伴照撫，全力協助後續撫卹及治喪事宜。（編輯：林克倫、林興盟）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國防部、海軍艦隊指揮部、蘇澳軍港、總統、賴清德、火警
+
+
+---
+### 身權法近20年未大修　立院衛環委員會完成協商送院會
+
+*2026-12-18 21:47｜曾以寧*
+
+（中央社記者 曾以寧 台北18日電）身心障礙者權益保障法上次大幅修正已是民國96年，障團盼盡速完成修法。行政院去年底將修法草案送入立法院，立院衛環委員會今年1月完成初審，並於今天完成黨團協商，法案將送立法院會，只待完成三讀。
+
+台灣身心障礙者自立生活聯盟今天在立法院群賢樓外召開記者會，現場障礙者與支持者用鐵鍊綑綁在一起，象徵障礙者失去自由遭到束縛，提出盡速完成近20年未大修的「身心障礙者權益保障法」修法等訴求。
+
+台灣身心障礙者自立生活聯盟訴求指出，應明定拒絕合理調整即為歧視、建立有效救濟與裁罰機制；障礙認定回歸人權模式，落實無障礙環境及數位平權；並應保障個人助理服務及障礙者對自己生活的自主決定權；建立去機構化策略，明定時程、預算、資源移轉及獨立人權監督機制。
+
+關於「合理調整」部分，根據人權公約施行監督聯盟說明，是為了去除障礙者在與他人平等基礎上享有或行使所有人權及基本自由時所遇到的阻礙。例如，若障礙者有定期回診的需要，雇主可為其調整出勤時間，使該障礙者可順利回診且不影響其出勤考核等。
+
+立法院社會福利及衛生環境委員會今天繼續進行法案黨團協商，針對合理調整部分，擬新增要求機關、學校、事業機構或團體等辦理教育、進用、醫療服務等事項時，應依障礙者個別障礙需求進行合理調整，否則將構成歧視，可依法開罰。
+
+為爭取修法公布後的宣導緩衝時間，衛福部原希望1年內發布指引、指引公布後2年始開罰。不過今天國民黨立委陳菁徽、王育敏、廖偉翔等人表示，希望加速上路時間；民進黨立委林月琴、王正旭則指出，衛福部應說清楚醫療等各界可能反彈的原因及可能範圍。
+
+會議主席、民進黨立委劉建國強調，重點是不能有空窗期，即使還無法開罰，主管機關仍應該有積極作為，包含收到陳情案時，要介入協調，並舉辦教育訓練，讓業者知道這是法律義務、以及該怎麼做，讓障礙者知道被拒絕時如何提起救濟。
+
+衛福部長石崇良表示，考量指引將涉及各事業主管機關，因此仍保留1年內發布指引；但原擬指引發布後2年內開始處罰，可改為修法公布後2年開始處罰。即原本預計要採行的1加2年緩衝期，縮短為2年。
+
+本次修法原有跨黨派立委提出個人協助專章，經現場各黨派立委一致通過，不予增訂，改以附帶決議要求衛福部必須訂定自立生活支持（含個人助理）服務辦法。（編輯：林克倫、林興盟）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台灣身心障礙者自立生活聯盟、身心障礙者權益保障法、廖偉翔、陳菁徽、衛福部、劉建國、立法院社會福利及衛生環境委員會、立法院、石崇良、衛環委員會
 
 
 ---
@@ -498,151 +760,11 @@
 
 
 ---
-### 日本北海道外海規模7.2地震　最大震度5強
-
-*2026-12-18 21:14｜更新：2026-12-18 21:50｜戴雅真*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1047x704_wmkn_494545400301_0.jpg?w=1200&ssl=1&quality=75" alt="日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）"></div><p align="center"><em>日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）</em></p>
-
-（中央社記者 戴雅真 東京18日專電）日本北海道東方外海今天晚間發生規模7.2地震，震源深度40公里，北海道別海町觀測到最大震度5強，搖晃範圍遍及北海道、東北及關東部分地區。日本氣象廳指出，日本沿岸可能出現些微海面變動，但無須擔心海嘯造成災害。
-
-根據日本氣象廳觀測，地震發生於日本時間18日晚間9時55分左右（台灣時間晚間8時55分），震央位於北緯43.7度、東經147.0度，氣象廳一度發布緊急地震速報。
-
-北海道別海町觀測到最大震度5強；根室市、清里町、濱中町、中標津町及標津町觀測到震度5弱；函館市、釧路市、羅臼町等北海道多地，以及青森縣八戶市、岩手縣盛岡市等地均觀測到震度4。
-
-此外，宮城縣及山形縣部分地區觀測到震度3；北海道札幌市、宮城縣仙台市及秋田縣、福島縣、茨城縣、栃木縣、新潟縣部分地區觀測到震度2。就連關東地區的埼玉縣、千葉縣，以及日本海沿岸的石川縣輪島市也觀測到震度1。（編輯：楊昇儒）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：地震、北海道、日本氣象廳
-
-
----
-### 甫完成6連霸　苗縣議員楊恭林涉賄選遭羈押
-
-*2026-12-18 21:10｜郭宣彣*
-
-（中央社記者 郭宣彣 苗栗縣18日電）苗栗縣無黨籍議員楊恭林今年九合一選舉甫完成「6連霸」，但因涉及賄選案遭檢方認定罪嫌重大，且有逃亡、勾串共犯及證人之虞，向法院聲請羈押禁見獲准。
-
-苗栗地檢署今天發布新聞指出，檢察官曾亭瑋、馮美珊、石東超指揮苗栗縣警察局大湖分局、刑警大隊、法務部調查局台中調查站、苗栗縣調查站，偵辦縣議員候選人現金賄選案，自選前至今發動多波搜索、拘提、傳喚及通知，期間接續向法院聲請蕭姓、劉姓、曾姓、戴姓被告羈押禁見獲准。
-
-檢察官進一步向上溯源，認楊恭林涉犯公職人員選舉罷免法第99條第1項之投票行賄罪，犯罪嫌疑重大，且有事實足認有逃亡、勾串共犯及證人之虞，向法院聲請羈押禁見。苗栗地方法院今天下午開庭審理後，裁准羈押禁見。
-
-楊恭林是苗栗縣第六選區（大湖鄉、獅潭鄉、卓蘭鎮）資深議員，此次選舉剛完成「6連霸」，但在距離宣誓就職日前1週遭羈押，恐無法完成宣誓。
-
-依據內政部2006年函釋，縣市議員因故未能於規定日期宣誓就職，需要在議會第2個定期會畢會前辦理完成，如果以1個會期半年的概念，原則上是1年內要宣誓就職。（編輯：龍柏安）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：苗栗地檢署、苗栗地方法院、法務部調查局、苗栗縣警察局、公職人員選舉罷免法
-
-
----
-### 澎湖消防局推防災強韌台灣計畫　獲全國特優
-
-*2026-12-18 21:09｜更新：2026-12-18 21:16*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1228x900_wmkn_0_C20261218000185.jpg?w=1200&ssl=1&quality=75" alt="內政部18日在台北舉辦「強韌台灣大規模風災震災整備與協作計畫」114年績優單位暨115年績優韌性社區頒獎典禮，其中澎湖縣政府獲「特優」肯定，由消防局長許文光（右）代表接受消防署長蕭煥章（左）頒獎表揚。（澎湖縣消防局提供）中央社 115年12月18日"></div><p align="center"><em>內政部18日在台北舉辦「強韌台灣大規模風災震災整備與協作計畫」114年績優單位暨115年績優韌性社區頒獎典禮，其中澎湖縣政府獲「特優」肯定，由消防局長許文光（右）代表接受消防署長蕭煥章（左）頒獎表揚。（澎湖縣消防局提供）中央社 115年12月18日</em></p>
-
-（中央社澎湖縣18日電）澎湖縣政府消防局今天表示，縣府在推動「強韌台灣大規模風災震災整備與協作計畫」評核勇奪縣市政府「特優」，消防局長許文光代表受獎。
-
-根據消防局發布新聞稿，獲獎展現澎湖長期推動防災工作，逐步建立政府與民間共同參與的防災體系。
-
-內政部在高雄車站辦「115年災害防救科技韌性成果展」，結合「強韌台灣大規模風災震災整備與協作計畫」114年度績優單位及人員頒獎典禮、台灣民間自主緊急應變隊（T-CERT）誓師大會暨績優隊伍表揚。
-
-消防局表示，澎湖受地理環境及交通條件限制，災害發生時外部救援資源可能無法即時抵達，須強化在地自主防災能力，縣府持續推動韌性社區、防災士培訓及T-CERT等工作，整合政府、公所、社區、企業與民間力量，逐步建構多層次防災網絡。（編輯：李明宗）1151218
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1411x900_wmkn_0_C20261218000186.jpg?w=1200&ssl=1&quality=75" alt="澎湖縣消防局在內政部舉辦的「強韌台灣大規模風災震災整備與協作計畫」評鑑中，榮獲績市政府組「特優」肯定，由消防局長許文光（左）18日代表赴台北接受表揚。（澎湖縣消防局提供）中央社 115年12月18日"></div><p align="center"><em>澎湖縣消防局在內政部舉辦的「強韌台灣大規模風災震災整備與協作計畫」評鑑中，榮獲績市政府組「特優」肯定，由消防局長許文光（左）18日代表赴台北接受表揚。（澎湖縣消防局提供）中央社 115年12月18日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：澎湖縣政府消防局、澎湖縣政府、許文光、內政部
-
-
----
-### 宜陽軍艦火警上士殉職　賴總統要求查明原因檢討工安
-
-*2026-12-18 20:14｜更新：2026-12-18 20:24｜葉素萍*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1701x900_wmkn_0_C20261218000187.jpg?w=1200&ssl=1&quality=75" alt="停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日"></div><p align="center"><em>停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日</em></p>
-
-（中央社記者 葉素萍 、吳書緯台北18日電）宜陽軍艦今天維修時發生火警，張姓上士為救火不幸殉職。總統賴清德晚間表達哀痛與不捨，並表示已指示國防部與海軍全力協助家屬治喪與撫卹，並要求查明原因、檢討工安，避免憾事重演。
-
-蘇澳軍港傳出火警，海軍艦隊指揮部今天表示，所屬宜陽軍艦廠級維修執行燒焊作業時發生火警，張姓士官救火期間受困，經消防人員救出後，緊急送醫搶救不治，另有2名官兵輕微嗆傷，醫檢後無礙留院休養；全案將配合憲檢調查，釐清肇因。
-
-賴總統晚間透過社群平台Threads發文表示，稍早得知宜陽軍艦維修時發生火警，張姓上士為救火不幸殉職，另有同袍送醫，他深感哀痛與不捨。
-
-賴總統向家屬致上最深的哀悼與慰問，也盼受傷人員早日康復。他說，已指示國防部與海軍，全力協助家屬治喪與撫卹，並要求查明原因、檢討工安，避免憾事重演。
-
-此外，海軍艦隊指揮部表示，對於張姓士官不幸殉職，指揮部深表哀痛與不捨，已聯繫家屬，並檢派專人陪伴照撫，全力協助後續撫卹及治喪事宜。（編輯：林克倫、林興盟）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國防部、海軍艦隊指揮部、蘇澳軍港、總統、賴清德、火警
-
-
----
 ### 蔣萬安證實見鄭麗文　提聽取國民黨團聲音等3建議
 
-*2026-12-18 19:48｜更新：2026-12-18 21:36｜葉蓁芸*
+*2026-12-18 19:48｜更新：2026-12-18 22:11｜葉蓁芸*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/2000x1458_wmky_26626684679671_202612180171000000.jpg?w=1200&ssl=1&quality=75" alt="台北市長蔣萬安（中）18日晚間赴瑠公公園出席「東區奇幻尋羊夜」點燈儀式，抵達現場後和與會來賓打招呼、握手致意。中央社記者趙世勳攝 115年12月18日"></div><p align="center"><em>台北市長蔣萬安（中）18日晚間赴瑠公公園出席「東區奇幻尋羊夜」點燈儀式，抵達現場後和與會來賓打招呼、握手致意。中央社記者趙世勳攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F2000x1458_wmky_26626684679671_202612180171000000.jpg&q=75" alt="台北市長蔣萬安（中）18日晚間赴瑠公公園出席「東區奇幻尋羊夜」點燈儀式，抵達現場後和與會來賓打招呼、握手致意。中央社記者趙世勳攝 115年12月18日"></div><p align="center"><em>台北市長蔣萬安（中）18日晚間赴瑠公公園出席「東區奇幻尋羊夜」點燈儀式，抵達現場後和與會來賓打招呼、握手致意。中央社記者趙世勳攝 115年12月18日</em></p>
 
 （中央社記者 葉蓁芸 台北18日電）台北市長蔣萬安今天證實已與中國國民黨主席鄭麗文會面表示，他建議鄭麗文多與縣市首長交換意見、多聽取國民黨立法院黨團及國民黨籍立法委員聲音，及與台灣民眾黨等保持溝通。
 
@@ -653,6 +775,8 @@
 至於中正紀念堂轉型議題，蔣萬安說，中正紀念堂是台北非常重要的城市觀光地標，具深厚歷史、文化及觀光價值，希望中央政府推動規劃時，充分考量城市觀光及對市民生活的影響，多聽各界、地方聲音與意見。
 
 行政院長卓榮泰17日主持推動轉型正義會報，同意中正紀念堂轉型民主教育園區空間計畫。（編輯：李明宗）1151218
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1235x900_wmky_0_C20261218000171.jpg&q=75"></div>
 
 ---
 
@@ -676,7 +800,9 @@
 ---
 ### 內政部啟動選罷法修法　杜絕深偽影音假訊息干擾選舉
 
-*2026-12-18 19:39｜吳書緯*
+*2026-12-18 19:39｜更新：2026-12-18 22:00｜吳書緯*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmky_175055550745_202512110106000000.jpg&q=75" alt="圖為內政部部徽。（中央社檔案照片）"></div><p align="center"><em>圖為內政部部徽。（中央社檔案照片）</em></p>
 
 （中央社記者 吳書緯 台北18日電）針對九合一選舉期間，匿名帳號「藍色天空1010」等多起網路散布不實訊息案件，內政部今天表示，為杜絕深偽影音、網路假訊息干擾選舉，正在檢討選罷法相關規定，將儘速研擬修正草案報送行政院審議。
 
@@ -708,7 +834,9 @@
 ---
 ### 普發現金1萬可先動支　綠批藍切割預算、白批綠不表態
 
-*2026-12-18 19:29｜更新：2026-12-18 19:41｜許維庭*
+*2026-12-18 19:29｜更新：2026-12-18 21:56｜許維庭*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1174x900_wmky_0_C20261218000141.jpg&q=75" alt="立法院會18日下午經表決，通過國民黨團提出的「116年度中央政府總預算普發現金先予動支案」，民眾黨8席立委投下反對票，民進黨出席的40名立委則全數棄權。圖為表決期間，民眾黨立委陳清龍（左）、洪毓祥（後右）招呼民進黨立法院黨團幹事長莊瑞雄（前右）參與表決。中央社記者鄭清元攝 115年12月18日"></div><p align="center"><em>立法院會18日下午經表決，通過國民黨團提出的「116年度中央政府總預算普發現金先予動支案」，民眾黨8席立委投下反對票，民進黨出席的40名立委則全數棄權。圖為表決期間，民眾黨立委陳清龍（左）、洪毓祥（後右）招呼民進黨立法院黨團幹事長莊瑞雄（前右）參與表決。中央社記者鄭清元攝 115年12月18日</em></p>
 
 （中央社記者 許維庭 、曾以寧台北18日電）立法院會今天表決通過普發現金1萬元預算先予動支案。民進黨立委吳思瑤表示，立法院的職責是在期限內完成總預算審查，而非自行切割、選擇性審查；民眾黨立法院黨團批評，民進黨團在朝野協商時同意抽出逕付二讀，表決時卻不表態。
 
@@ -748,7 +876,7 @@
 
 *2026-12-18 19:26｜更新：2026-12-18 21:11｜葉素萍*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1351x900_wmkn_0_C20261218000198.jpg?w=1200&ssl=1&quality=75" alt="副總統蕭美琴18日出席中國電機工程學會會員暨會員代表大會。（總統府提供）中央社記者葉素萍傳真 115年12月18日"></div><p align="center"><em>副總統蕭美琴18日出席中國電機工程學會會員暨會員代表大會。（總統府提供）中央社記者葉素萍傳真 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1351x900_wmkn_0_C20261218000198.jpg&q=75" alt="副總統蕭美琴18日出席中國電機工程學會會員暨會員代表大會。（總統府提供）中央社記者葉素萍傳真 115年12月18日"></div><p align="center"><em>副總統蕭美琴18日出席中國電機工程學會會員暨會員代表大會。（總統府提供）中央社記者葉素萍傳真 115年12月18日</em></p>
 
 （中央社記者 葉素萍 台北18日電）副總統蕭美琴今天表示，產業發展需要更具韌性的能源基礎，這不僅是台灣，也是全球共同面臨的挑戰，尤其美國正就建置人工智慧資料中心所衍生的能源需求與挑戰進行諸多對話，期盼工程界持續發揮專業，攜手因應全球性挑戰。
 
@@ -794,7 +922,7 @@
 
 *2026-12-18 18:44｜更新：2026-12-18 19:45｜賴于榛*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/2000x1333_wmky_115215228226_202510300177000000.jpg?w=1200&ssl=1&quality=75" alt="立法院會18日經表決，同意普發新台幣1萬元經費可先行予以動支。（中央社檔案照片）"></div><p align="center"><em>立法院會18日經表決，同意普發新台幣1萬元經費可先行予以動支。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F2000x1333_wmky_115215228226_202510300177000000.jpg&q=75" alt="立法院會18日經表決，同意普發新台幣1萬元經費可先行予以動支。（中央社檔案照片）"></div><p align="center"><em>立法院會18日經表決，同意普發新台幣1萬元經費可先行予以動支。（中央社檔案照片）</em></p>
 
 （中央社記者 賴于榛 台北18日電）立法院會今天經表決，同意普發新台幣1萬元經費可先行予以動支。行政院晚間表示，將全力配合立法院決議執行，財政部已依相關程序積極進行準備作業，並加速行政效率，讓民眾能在農曆年前領取1萬元。
 
@@ -826,53 +954,21 @@
 
 
 ---
-### 英智庫：中國挑戰台海秩序　大國應釐清現狀定義與強化規範
+### 高通證實正在全球裁員　反映手機晶片業績差衝擊
 
-*2026-12-18 18:11｜洪培英*
+*2026-12-18 21:34｜更新：2026-12-18 21:47｜張正芊*
 
-（中央社倫敦/高雄18日綜合外電報導）隨著中國對台灣海事管理機關的施壓力道日益升高，倫敦政策智庫「中國戰略風險研究所」警告，反對片面改變現狀的主要大國必須加快行動，明確界定台海現狀的意涵，並強化相關規範。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F960x640_wmkn_642350189279_0.jpg&q=75" alt="美國晶片業巨擘高通證實正在全球進行裁員。（路透社）"></div><p align="center"><em>美國晶片業巨擘高通證實正在全球進行裁員。（路透社）</em></p>
 
-中國戰略風險研究所（China Strategic Risks Institute, CSRI）的報告指出，北京持續逐步侵蝕台灣海峽現狀，包括常態化其軍事存在、活動範圍超越海峽中線，且日益挑戰海事規則與規範。
+（中央社倫敦18日綜合外電報導）美國晶片業巨擘高通（Qualcomm）今天在向倫敦證券交易所遞交有關收購英國同業Alphawave的監管文件中揭露，其正在全球進行裁員，但未說明集團有多少職位會受影響。
 
-CSRI同時強調：「儘管許多國家都表明反對以武力或脅迫方式『單方面改變現狀』，然而，若未能明確界定現狀實際上代表什麼，將妨礙有效究責及採取反制措施。」
+路透社10月已獨家披露，高通執行長艾蒙（Cristiano Amon）發布內部通知表示，將在年度考核後在全球進行「以績效為依據的裁員」。如今消息證實這則報導。
 
-CSRI指出，盟友對於台海現狀的模糊立場，「無法有效制衡中國的挑戰」。
+高通是全球最大智慧手機晶片製造商之一，但今年因記憶體價格飆漲，導致消費性電子產品在幾個主要市場需求受影響、銷售銳減，衝擊到高通。
 
-這份報告名為「強化現狀：定義英國及盟友在台灣海峽的利益」（Reinforcing the Status Quo: Defining British and allied interests in the Taiwan Strait），內文呼應安全官員與外交官的警告，即中國正透過「切香腸」（salami slicing）戰術逐步改變現狀，使局勢朝有利北京的方向發展。
+高通11月發布的第4季智慧手機晶片銷售額不如華爾街預期，歸咎於需求疲軟及iPhone製造商蘋果（Apple）相關營收下滑。當時高通股價便應聲下跌。
 
-報告認為，北京正利用外交上的喘息空間，以及主要大國立場的模糊性，強化其面對周邊國家的籌碼。
-
-擴大與美國、歐洲、日本及其他國家的合作，共同反制中國這類行動，是台灣政府目前的重要議程之一。
-
-國家安全會議秘書長吳釗燮接受「日經亞洲」（Nikkei Asia）專訪時警告，北京的海上脅迫行動目標也包括菲律賓與日本。
-
-報告作者、CSRI資深主任安德葉（Andrew Yeh）告訴日經亞洲：「兩岸現狀讓台灣得以發展為區域最大經濟體之一，並成為全球半導體供應鏈的核心。」
-
-每年有價值數兆美元的貿易活動經過台灣海峽，安德葉表示：「然而，正是那些促使區域貿易順暢流通的現狀規範，包括台灣獨立的關務制度、台灣對鄰近海域與空域的掌控、台灣護照獲得國際承認，以及台海航行自由，如今日益面臨中國灰色地帶行動的壓力。」
-
-安德葉說：「侵蝕現狀對企業與區域貿易都不是好消息。」
-
-「過去一年來，中國每隔幾個月就在台灣周邊跨越新的界線，而每一次都可能在不知不覺中成為北京的新常態。」
-
-他警告若未能採取反制措施，恐被視為默許中國的行動，而採取因應措施的「時間正在流逝」。
-
-吳釗燮也表達相同憂慮，「我們不希望中國破壞現狀之後，反過來指責是我們改變現狀」。
-
-報告列出幾個關鍵施壓地點，不僅包括台灣本島周邊海域，也涵蓋金門、馬祖等離島周邊海域。內文提到，台海本身被視為國際水道的慣例，同樣面臨威脅。
-
-這項研究也點出北京的新施壓行動，例如威脅在台灣周邊海域執行「攔停及搜查」，直接挑戰台灣的海關管轄權。
-
-CSRI呼籲志同道合國家，公開說明並強化台海現狀的相關規範，並透過官方及非官方管道，直接向中國表達關切。
-
-報告寫道：「這麼做並非徒勞，而是能直接反制中國的灰色地帶戰略，該戰略仰賴法律戰、認知戰與敘事戰。」
-
-報告還呼籲英國扮演領導角色，建議倫敦「應建立廣泛聯盟支持這些規範，合作對象不應侷限於傳統上的志同道合夥伴；這些行動都不需要英國（正式）承認台灣，也不必偏離英國長期以來的對台立場」。
-
-根據報告，儘管英國等國家擔心激怒北京，但相較於英國在維持現狀方面享有的更廣泛及長期利益，採取上述行動所付出的代價「微不足道」。
-
-報告表示，在可預見的未來，維持現狀仍是英國與台灣及中國建立安全、穩定且繁榮關係的唯一可行基礎。
-
-CSRI是總部設於倫敦的政策研究機構，由香港立法會前議員郭榮鏗擔任主席。該智庫及其研究成果在英國國會與政府圈具有影響力，包括執政的工黨內部。（編譯： 洪培英 ）1151218
+高通今天在申報文件中說，其原先預期，去年已完成的Alphawave收購案不會造成這家公司人力有任何顯著裁減；但如今預估，原屬Alphawave的員工將有約5%被裁。（編譯：張正芊）1151218
 
 ---
 
@@ -890,35 +986,33 @@ CSRI是總部設於倫敦的政策研究機構，由香港立法會前議員郭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：日經亞洲、英國、吳釗燮、海峽中線、中國
+標籤：蘋果、裁員、高通
 
 
 ---
-### 學生進國會提建言　綠委籲立院建立兒少常態諮詢機制
+### 以色列新總理：以軍將續留加薩　哈瑪斯仍未瓦解
 
-*2026-12-18 18:05｜更新：2026-12-18 18:16｜張璦*
+*2026-12-18 21:28｜更新：2026-12-18 21:58｜陳正健*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1159x900_wmky_0_C20261218000155.jpg?w=1200&ssl=1&quality=75" alt="民進黨立委張雅琳與地球永續公民行動協會18日在立法院舉辦「第3屆兒少行動論壇」，邀請學生提出政策訴求。張雅琳建議，立院應建立常態性兒少諮詢及回應機制。中央社記者張璦攝 115年12月18日"></div><p align="center"><em>民進黨立委張雅琳與地球永續公民行動協會18日在立法院舉辦「第3屆兒少行動論壇」，邀請學生提出政策訴求。張雅琳建議，立院應建立常態性兒少諮詢及回應機制。中央社記者張璦攝 115年12月18日</em></p>
+以色列新總理：以軍將續留加薩 哈瑪斯仍未瓦解
 
-（中央社記者 張璦 台北18日電）第3屆兒少行動論壇今天登場，民進黨立委張雅琳表示，兒少具備觀察社會問題、提出政策建議的能力，面對少子化趨勢，更應重視孩子的政策參與，立法院應建立常態性的兒少諮詢及回應機制。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F895x600_wmkn_87846431579_0.jpg&q=75" alt="以色列新總理艾森科特18日表示，以軍在「可預見的未來」將繼續留在加薩。（路透社）"></div><p align="center"><em>以色列新總理艾森科特18日表示，以軍在「可預見的未來」將繼續留在加薩。（路透社）</em></p>
 
-張雅琳與地球永續公民行動協會今天在立法院舉辦「第3屆兒少行動論壇：兒少議會前進國會」活動，邀請39名學生走進立法院，站上「模擬委員會」質詢台，向環境部、內政部、文化部、經濟部、數發部、教育部、海委會、農業部、衛福部等部會提出政策訴求。
+（中央社耶路撒冷18日綜合外電報導）以色列新總理艾森科特（Gadi Eisenkot）今天表示，以軍在「可預見的未來」將繼續留在加薩，這場歷時3年的大規模戰爭仍未實現瓦解哈瑪斯（Hamas）的目標。
 
-學生在活動中向列席部會代表提出多元議題，包括研議全面禁用塑膠濾嘴、透過法規改善樹木支架綁繩衍生的問題、眷村文化歷史保存、衣物回收機制升級、強化網路防詐與媒體識讀、推動全民減塑等；會中許多部會代表對兒少意見表達贊同。
+法新社報導，艾森科特視察加薩邊境附近時指出：「這項部署將持續非常長的時間；我認為在可預見的未來不會結束，原因很簡單：我們在戰爭第一週訂定的戰爭目標，也就是瓦解伊斯蘭聖戰組織和哈瑪斯的軍事及治理力量，至今仍未實現。」
 
-張雅琳指出，從教育、交通安全、環境永續到數位治理，立法院審議的法案與預算，都在形塑下一代未來生活的社會樣貌。面對台灣少子化趨勢，更應重視兒少的政策參與，立法院應把兒少參與納入開放國會的重要工作，建立常態性的兒少諮詢及回應機制。
+艾森科特曾任以色列國防軍參謀總長，於本月10日就任以色列總理，取代前總理尼坦雅胡（Benjamin Netanyahu）。（編譯：）1151218
 
-張雅琳表示，兒少具備觀察社會問題及提出政策建議的能力，會後將彙整6組團隊的政策訴求及部會回應，透過質詢、預算審查及跨部會協調持續追蹤，並以這次論壇作為推動友善兒少國會的示範，讓兒少參與成為國會常態性的工作。
+艾森科特從步兵走向總理大位 如何領導以色列聯合政府成關鍵
 
-此外，民進黨立委吳沛憶、林月琴、陳培瑜、黃捷、郭昱晴也一同接待兒少團隊共進午餐，並承諾透過立法與質詢持續追蹤相關訴求，民進黨立委沈伯洋、蘇巧慧也給予兒少勉勵。（編輯：林克倫）1151218
+以色列通過成立調查委員會 追查哈瑪斯恐攻維安疏失
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -928,7 +1022,41 @@ CSRI是總部設於倫敦的政策研究機構，由香港立法會前議員郭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：兒少、張雅琳、郭昱晴、蘇巧慧、黃捷、陳培瑜、沈伯洋、吳沛憶、立法院、林月琴
+標籤：艾森科特、總理、以色列國防軍、以色列、哈瑪斯、伊斯蘭聖戰組織、尼坦雅胡、加薩
+
+
+---
+### 日本北海道外海規模7.2地震　最大震度5強
+
+*2026-12-18 21:14｜更新：2026-12-18 21:50｜戴雅真*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1047x704_wmkn_494545400301_0.jpg&q=75" alt="日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）"></div><p align="center"><em>日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）</em></p>
+
+（中央社記者 戴雅真 東京18日專電）日本北海道東方外海今天晚間發生規模7.2地震，震源深度40公里，北海道別海町觀測到最大震度5強，搖晃範圍遍及北海道、東北及關東部分地區。日本氣象廳指出，日本沿岸可能出現些微海面變動，但無須擔心海嘯造成災害。
+
+根據日本氣象廳觀測，地震發生於日本時間18日晚間9時55分左右（台灣時間晚間8時55分），震央位於北緯43.7度、東經147.0度，氣象廳一度發布緊急地震速報。
+
+北海道別海町觀測到最大震度5強；根室市、清里町、濱中町、中標津町及標津町觀測到震度5弱；函館市、釧路市、羅臼町等北海道多地，以及青森縣八戶市、岩手縣盛岡市等地均觀測到震度4。
+
+此外，宮城縣及山形縣部分地區觀測到震度3；北海道札幌市、宮城縣仙台市及秋田縣、福島縣、茨城縣、栃木縣、新潟縣部分地區觀測到震度2。就連關東地區的埼玉縣、千葉縣，以及日本海沿岸的石川縣輪島市也觀測到震度1。（編輯：楊昇儒）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：地震、北海道、日本氣象廳
 
 
 ---
@@ -980,7 +1108,7 @@ CSRI是總部設於倫敦的政策研究機構，由香港立法會前議員郭�
 
 *2026-12-18 20:49｜更新：2026-12-18 21:13｜戴雅真*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/2000x1333_wmkn_36505657807150_0.jpg?w=1200&ssl=1&quality=75" alt="日本國旗。（圖取自Unsplash圖庫）"></div><p align="center"><em>日本國旗。（圖取自Unsplash圖庫）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F2000x1333_wmkn_36505657807150_0.jpg&q=75" alt="日本國旗。（圖取自Unsplash圖庫）"></div><p align="center"><em>日本國旗。（圖取自Unsplash圖庫）</em></p>
 
 （中央社記者 戴雅真 東京18日專電）日本政府今天通過新版「國家安全保障戰略」等安保3文書，除了維持「非核三原則」、仍將中國定位為「前所未有的最大戰略挑戰」，也強調與美國深化包括核武在內的嚇阻合作，並針對中國在台灣周邊軍事活動及實戰能力的提升加強警戒。
 
@@ -1042,7 +1170,7 @@ CSRI是總部設於倫敦的政策研究機構，由香港立法會前議員郭�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：非核三原則、國家安全保障戰略、人工智慧、美國、外務省、高市早苗、安倍晉三、日本政府、中國
+標籤：非核三原則、人工智慧、美國、高市早苗、中國
 
 
 ---
@@ -1050,7 +1178,7 @@ CSRI是總部設於倫敦的政策研究機構，由香港立法會前議員郭�
 
 *2026-12-18 20:34｜更新：2026-12-18 21:35｜洪培英*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1080x708_wmkn_195328210988_0.jpg?w=1200&ssl=1&quality=75" alt="日本正嘗試在太空釀造啤酒，並期望有朝一日將其商品化。圖為「伊勢角屋」釀酒廠展示的啤酒。（路透社）"></div><p align="center"><em>日本正嘗試在太空釀造啤酒，並期望有朝一日將其商品化。圖為「伊勢角屋」釀酒廠展示的啤酒。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1080x708_wmkn_195328210988_0.jpg&q=75" alt="日本正嘗試在太空釀造啤酒，並期望有朝一日將其商品化。圖為「伊勢角屋」釀酒廠展示的啤酒。（路透社）"></div><p align="center"><em>日本正嘗試在太空釀造啤酒，並期望有朝一日將其商品化。圖為「伊勢角屋」釀酒廠展示的啤酒。（路透社）</em></p>
 
 （中央社伊勢18日綜合外電報導）日本正嘗試在太空釀造啤酒，並期望有朝一日將其商品化。國際太空站（ISS）一名太空人上週轉開一個塑膠瓶的瓶蓋，接著搖晃瓶身，展開日本首款太空釀造啤酒的製作過程。
 
@@ -1090,7 +1218,7 @@ CSRI是總部設於倫敦的政策研究機構，由香港立法會前議員郭�
 
 *2026-12-18 19:35｜更新：2026-12-18 19:59｜張正芊*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/960x640_wmkn_113615120680_0.jpg?w=1200&ssl=1&quality=75" alt="CNN引述3名美國現任官員及1名熟悉相關討論的美國前官員報導，美方正在為可能對古巴採取軍事行動進行高層級規劃。（路透社）"></div><p align="center"><em>CNN引述3名美國現任官員及1名熟悉相關討論的美國前官員報導，美方正在為可能對古巴採取軍事行動進行高層級規劃。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F960x640_wmkn_113615120680_0.jpg&q=75" alt="CNN引述3名美國現任官員及1名熟悉相關討論的美國前官員報導，美方正在為可能對古巴採取軍事行動進行高層級規劃。（路透社）"></div><p align="center"><em>CNN引述3名美國現任官員及1名熟悉相關討論的美國前官員報導，美方正在為可能對古巴採取軍事行動進行高層級規劃。（路透社）</em></p>
 
 （中央社華盛頓18日綜合外電報導）美國有線電視新聞網（CNN）引述3名美國現任官員及1名熟悉相關討論的美國前官員報導，美方正在為可能對古巴採取軍事行動進行高層級規劃，但這類行動的目標和時間點仍不明。
 
@@ -1164,57 +1292,11 @@ CNN分析FlightRadar24和Airframes.io上的飛航資料後也發現，過去3個
 
 
 ---
-### 印度清奈水庫蓄水量剩3成　民眾生活用水嚴重不足
-
-*2026-12-18 18:57｜更新：2026-12-18 19:11｜李晉緯*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000170.jpg?w=1200&ssl=1&quality=75" alt="印度清奈水庫的蓄水量剩下32.51%，自來水改為隔天供應。圖為提供民眾取水的水車。中央社記者李晉緯新德里攝 115年12月18日"></div><p align="center"><em>印度清奈水庫的蓄水量剩下32.51%，自來水改為隔天供應。圖為提供民眾取水的水車。中央社記者李晉緯新德里攝 115年12月18日</em></p>
-
-（中央社記者 李晉緯 新德里18日專電）印度清奈水庫蓄水量近期降至32.51%，當局已採取限水措施，自來水改為隔天供應；加上地下水鹽分變高、桶裝水變貴，讓民眾面臨無水煮飯、洗澡、沖馬桶的窘境，日常生活變得極為不便。
-
-「商業標準報」（Business Standard）指出，清奈有6個水庫，目前的蓄水量只剩下總蓄水量的3成多，有關當局不得不採取限水措施，暫時以水車載水給民眾使用，並持續探詢替代水源。
-
-根據當局安排，清奈境內有200個地區必須實施隔日供水，每次供水時間約為1.5小時到2個小時。
-
-印度民眾庫瑪（Pankaj Kumar）告訴中央社記者，他住的地方靠近海邊，地下水鹽分太高，根本不能喝，所以他們很需要自來水，但政府每兩天才供水一次，「大家只好買桶裝水，這樣才有水喝或用來煮飯。」
-
-清奈每年10月、11月的降雨量約為64.5毫米，今年同期只有42.4毫米，降雨量少了約34.3%，是水庫蓄水量大幅下滑的主因之一。
-
-位於印度南部的清奈，是坦米爾那都邦（Tamil Nadu）首府，人口約1115萬人，是印度人口第6多的城市；2019年也曾因熱浪來襲，遭遇嚴重缺水危機。
-
-有關單位目前正積極尋找包括農業水井、地下水、廢棄採礦場等可作為替代水源的地方，試圖補上民生所需。
-
-印度民眾巴爾（Neeraj Pal）受訪表示，自來水公司用水車送來的水品質很差，「水都有怪味，但我們還是得用，因為我們沒有選擇，畢竟所有用水都要靠買桶裝水的話，實在太花錢了。」
-
-巴爾說，「水車來的時候，大家必須盡量裝水，家裡有的容器都得拿出來，但接完水後，還有保存的問題，因為路上的沙子或其他髒東西常會飛進去，讓水變得很髒，也可能會有蚊子靠近、帶來疾病，這些都十分惱人。」
-
-「印度快報」（Indian Express）提到，由於清奈靠海，將海水淡化也是民生供水的一大來源，相關部門正研擬提高海水淡化量的可行性，政府也撥款4.95億盧比（約新台幣1.77億元），興建包括64口水井在內的供水基礎設施。（編輯：陳慧萍）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：坦米爾那都邦、清奈、印度
-
-
----
 ### 赴港上市　台資企業：跟著海外客戶需求走
 
 *2026-12-18 19:53｜更新：2026-12-18 20:06｜李雅雯*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000176.jpg?w=1200&ssl=1&quality=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000176.jpg&q=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
 （中央社記者 李雅雯 昆山18日電）滬士電子、昆山瑪冀電子等在中國的台資企業規劃赴港上市。主要原因在於，海外客戶投資A股的難度較高，赴港上市有助於吸引海外資金，配合海外客戶投資需求走。
 
@@ -1238,9 +1320,9 @@ CNN分析FlightRadar24和Airframes.io上的飛航資料後也發現，過去3個
 
 公開資料顯示，目前在中國上市的台資企業計有67家。（編輯：廖文綺）1151218
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000177.jpg?w=1200&ssl=1&quality=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000177.jpg&q=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000178.jpg?w=1200&ssl=1&quality=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000178.jpg&q=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
 ---
 
@@ -1428,7 +1510,9 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 ---
 ### 川習四會　分析：風險管控大於實質突破
 
-*2026-12-18 13:35｜呂佳蓉*
+*2026-12-18 13:35｜更新：2026-12-18 22:36｜呂佳蓉*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000209.jpg&q=75" alt="中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日"></div><p align="center"><em>中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日</em></p>
 
 （中央社記者 呂佳蓉 台北18日電）川習四會於美國邁阿密當地時間15日晚間舉行。學者分析指出，這場川習會是一場「風險管控大於實質突破」的高層外交，並且認為2027年美中關係的競爭強度應該還會升高。
 
@@ -1524,89 +1608,11 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 
 ---
-### 外媒：中國低負荷、廢棄資料中心越來越多
-
-*2026-12-18 11:25｜朱建陵*
-
-（中央社台北18日電）法國國際廣播電台（RFI）引述法媒報導，中國廢棄的資料中心或低負荷運行的資料中心越來越多。據指出，有些資料中心被廢棄，是因為它們裝載的是低階晶片或中階晶片，已無法跟上人工智慧（AI）大模型的發展步伐，還有一些資料中心項目是因為資金不足而被迫取消。
-
-報導引述法國世界報指出，在中國，每一次資料中心的落地，幾乎都會被宣傳為具有戰略意義的重大項目。這些項目被視為能帶動經濟成長的基礎設施，當地居民被認為應該為這些項目鼓掌歡呼。
-
-例如2026年4月29日，中國科技部主管的科技日報以醒目的標題宣布，位於湖北省利川市、武陵山區腹地的資料中心即將投入建設。標題寫道：「算力走進深山，產業換道轉型！」
-
-按照該報的說法，這裡的茶葉種植、中草藥種植和旅遊業，很快就將成為過去。取而代之的，將是人工智慧和資料算力的新時代。
-
-報導指出，根據中國國務院新聞辦公室9月份發布的報告，截至2026年6月底，中國全國資料中心的數量估計約500個，另有約500個資料中心正在建設之中。中國資料中心的伺服器平均使用率達到71.4%。
-
-但隸屬於中國工信部的中國信息通信研究院數據顯示，中國資料中心伺服器的實際利用率只有36.8%。中國經濟日報11月9日在一篇報導中感嘆：「中國超過60%的智能算力處於閒置狀態。」證券時報9月29日則指出，利用率最低的是由地方城市投資平台建設的智能計算中心。
-
-報導分析稱，中國資料中心首先的問題在於設備水準不符合市場需求。這些資料中心雖然得到了中國國家規畫的支持，但它們通常採用低階或中階晶片，無法跟上人工智慧大模型的發展。因此，它們已難以滿足當前市場需求。
-
-設備水平較低的資料中心最終只能關門。原因是它們的使用率太低，卻要承擔高昂的能源和維護費用。另外，一些原本高調啟動的資料中心項目，也會因為資金不足而被迫放棄。
-
-2025年，約有100個此類項目遭到放棄。主要原因是，雖然私人投資者曾表示願意參與，但最終卻無法拿出承諾的資金。此外，還有一些資料中心項目在正式開工前就被否決或取消。（編輯： 朱建陵 /田瑞華）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、中國信息通信研究院、資料中心、中國國務院
-
-
----
-### 陸委會發布澳門移交27年情勢報告　指國安成為社會運作準則
-
-*2026-12-18 11:16｜呂佳蓉*
-
-（中央社記者 呂佳蓉 台北18日電）陸委會今天公布「澳門移交27週年情勢研析報告」。當中指出，澳府續修訂「維護國家安全委員會」及「司法組織綱要法」等相關國安配套，以及前立法會議員區錦新遭以國安罪判刑，成為澳門移交以來首例國安案件，引發外界對澳門政治及言論自由存續的擔憂。國家安全已成澳門社會運作重要準則。
-
-今年12月20是澳門主權移交27年。陸委會表示，澳門經濟雖續正向增長，觀光旅遊人次也明顯增長，但整體經濟成長幅度有逐漸趨緩跡象。2026年下半年博彩收入持續走跌，後續發展有待觀察。此外，國際報告評析，澳門經濟多元發展雖已展現動能，但成效尚屬有限。
-
-陸委會指出，澳府推動「社團法律制度」修訂，將國家安全列為社團運作及設立准駁的重要審查標準，「天眼」系統及相關智慧通關措施持續增設，令政治監控疑慮難消，國家安全已成澳門社會運作重要準則，社會維穩密度也日趨升高。
-
-此外，陸澳融合定調「國家優先」，琴澳一體化等成澳府施政要項，澳府主要官員陸續率團訪陸，就各項施政向相關機關彙報交流，北京對澳門施政指導態勢不言而喻。
-
-陸委會表示，澳府續與國際保持交流互動，特首岑浩輝率團出訪歐洲與東南亞多國，然而歐美等國發表報告持續關切澳門人口販運、自由人權及政治權利受壓迫等問題。另因陸方對美官員簽證限制問題，美國對澳門維持三級旅遊警示，並拒派高層級官員赴澳出席APEC旅遊部長會議。
-
-陸委會強調，台灣秉持務實原則，辦理多項交流、藝文活動，維繫台澳健康往來，並強化在澳台鄉商服務，協處旅居澳門國人急難救助等。未來亦將持續推進台澳有序互動，以及駐澳門機構運作與為民服務功能。（編輯：朱建陵）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：區錦新、國家安全、岑浩輝、澳門、陸委會
-
-
----
 ### 台航創立80年布局散裝　走過航運市場起伏
 
 *2026-12-18 20:46｜更新：2026-12-18 21:01｜江明晏*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1350x900_wmkn_0_C20261218000195.jpg?w=1200&ssl=1&quality=75" alt="台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日"></div><p align="center"><em>台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1350x900_wmkn_0_C20261218000195.jpg&q=75" alt="台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日"></div><p align="center"><em>台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日</em></p>
 
 （中央社記者 江明晏 台北18日電）台航創立80週年，歷經航運市場起伏，業務逐步拓展至散裝航運、中油代營油輪等，目前擁有23艘散裝船，2026年第2季已有兩艘4萬載重噸級散裝新船交付，另有兩艘6.4萬載重噸級新船，預計於2028年交付。
 
@@ -1646,7 +1652,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 19:27｜更新：2026-12-18 21:01｜江明晏*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1598x900_wmky_0_C20261218000196.jpg?w=1200&ssl=1&quality=75" alt="台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日"></div><p align="center"><em>台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1598x900_wmky_0_C20261218000196.jpg&q=75" alt="台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日"></div><p align="center"><em>台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日</em></p>
 
 （中央社記者 江明晏 台北18日電）台灣智慧機器人應用聯盟（TIRAA）今天宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐；針對近期美國收緊晶片出口管制，胡書賓則強調華碩「合規合法」。
 
@@ -1688,7 +1694,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 19:22｜更新：2026-12-18 19:46｜呂晏慈*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x800_wmky_965354133483_202402010054000000.jpg?w=1200&ssl=1&quality=75" alt="央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）"></div><p align="center"><em>央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmky_965354133483_202402010054000000.jpg&q=75" alt="央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）"></div><p align="center"><em>央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）</em></p>
 
 （中央社記者 呂晏慈 台北18日電）中央銀行理監事會昨天決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。其中，台灣銀行宣布將自今年12月21日起，足額調升新台幣各天期一般存款及新台幣500萬元以上定期存款及定期儲蓄存款牌告利率。
 
@@ -1760,7 +1766,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 18:23｜更新：2026-12-18 18:42｜何秀玲*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260105/2000x1333_wmky_695035275492_0.jpg?w=1200&ssl=1&quality=75" alt="圖為好市多內湖店外觀。（中央社檔案照片）"></div><p align="center"><em>圖為好市多內湖店外觀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260105%2F2000x1333_wmky_695035275492_0.jpg&q=75" alt="圖為好市多內湖店外觀。（中央社檔案照片）"></div><p align="center"><em>圖為好市多內湖店外觀。（中央社檔案照片）</em></p>
 
 （中央社記者 何秀玲 台北18日電）美式賣場好市多（Costco）部分電子產品及家具面臨成本上升壓力，外界關注台灣好市多是否跟進調價；台灣好市多今天回應，將持續因應市場變化及成本波動，滾動調整商品售價，並透過全球採購確保商品穩定供應，未說明具體調價品項、時間及幅度。
 
@@ -1794,7 +1800,7 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 *2026-12-18 17:37｜更新：2026-12-18 21:50｜潘姿羽*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x800_wmky_16115514145_202501090195000000.jpg?w=1200&ssl=1&quality=75" alt="股匯齊揚。（中央社檔案照片）"></div><p align="center"><em>股匯齊揚。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmky_16115514145_202501090195000000.jpg&q=75" alt="股匯齊揚。（中央社檔案照片）"></div><p align="center"><em>股匯齊揚。（中央社檔案照片）</em></p>
 
 （中央社記者 潘姿羽 台北18日電）國際美元自高檔回落，加上台股延續反彈行情，出口商也積極拋匯，帶動新台幣匯率翻揚，新台幣兌美元今天收盤收33.105元，小升1.5分，台北及元太外匯市場總成交金額放大至27.91億美元。
 
@@ -1910,7 +1916,7 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 ● 越南：越央行美元中心匯率創新高 越南盾貶值壓力升
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261208/800x600_wmkn_505933135552_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F800x600_wmkn_505933135552_0.jpg&q=75"></div>
 
 越南：越央行美元中心匯率創新高 越南盾貶值壓力升
 

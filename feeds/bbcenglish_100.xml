@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-18T13:12:29+00:00</updated>
+  <updated>2026-12-18T14:47:37+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Britain can't be a 'museum state', says Burnham on Lords plans</title>
+    <updated>2026-12-18T14:47:37+00:00</updated>
+    <content type="html"><![CDATA[<p>The PM tells the BBC an elected chamber would better represent the whole country - but the Tories say his plans are a "distraction".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The PM tells the BBC an elected chamber would better represent the whole country - but the Tories say his plans are a "distraction".</summary>
+    <published>2026-12-18T14:47:37+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Why has the King got involved in Burnham's Lords plan?</title>
@@ -41,24 +51,14 @@
     <published>2026-12-18T02:38:57+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Justin Timberlake tells documentary he was abused as a toddler</title>
-    <updated>2026-12-18T12:49:23+00:00</updated>
-    <content type="html"><![CDATA[<p>A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.</summary>
-    <published>2026-12-18T12:49:23+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss]]></id>
     <title>Ukraine strikes Russian bridge to Crimea, Moscow-installed official says</title>
-    <updated>2026-12-18T13:12:29+00:00</updated>
+    <updated>2026-12-18T14:44:23+00:00</updated>
     <content type="html"><![CDATA[<p>Train services were temporarily suspended following the strikes but the extent of the damage is unclear.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Train services were temporarily suspended following the strikes but the extent of the damage is unclear.</summary>
-    <published>2026-12-18T13:12:29+00:00</published>
+    <published>2026-12-18T14:44:23+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss]]></id>
@@ -72,7 +72,7 @@
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Flood of console sales for GTA 6 drives up UK shop sales</title>
+    <title>Huge demand for Grand Theft Auto VI drives up shop sales</title>
     <updated>2026-12-18T10:28:56+00:00</updated>
     <content type="html"><![CDATA[<p>Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.
 </p>]]></content>
@@ -81,18 +81,28 @@
     <published>2026-12-18T10:28:56+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Justin Timberlake tells documentary he was abused as a toddler</title>
+    <updated>2026-12-18T12:49:23+00:00</updated>
+    <content type="html"><![CDATA[<p>A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.</summary>
+    <published>2026-12-18T12:49:23+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss]]></id>
     <title>German states back commission to assess possible AfD ban</title>
-    <updated>2026-12-18T12:44:35+00:00</updated>
+    <updated>2026-12-18T14:01:45+00:00</updated>
     <content type="html"><![CDATA[<p>Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.</summary>
-    <published>2026-12-18T12:44:35+00:00</published>
+    <published>2026-12-18T14:01:45+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Girlfriend choosing my new eyes, says blind BBC journalist after rare surgery</title>
+    <title>Girlfriend will help choose my new eyes, says blind BBC journalist after surgery</title>
     <updated>2026-12-18T10:22:03+00:00</updated>
     <content type="html"><![CDATA[<p>The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.
 </p>]]></content>
@@ -101,14 +111,14 @@
     <published>2026-12-18T10:22:03+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Meta loses legal challenge against Ofcom's Online Safety Act fines</title>
-    <updated>2026-12-18T12:26:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".
+    <id><![CDATA[https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>US fans enjoy 'Dunesday' as blockbuster films released on same day</title>
+    <updated>2026-12-18T14:21:37+00:00</updated>
+    <content type="html"><![CDATA[<p>The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".</summary>
-    <published>2026-12-18T12:26:05+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.</summary>
+    <published>2026-12-18T14:21:37+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cjdx1py4dx2go?at_medium=RSS&at_campaign=rss]]></id>
@@ -191,24 +201,14 @@
     <published>2026-12-18T06:03:26+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c39w991q1ezxo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Jade's Law to strip killers' parental rights from behind bars</title>
-    <updated>2026-12-18T11:00:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Jade's Law was campaigned for by the family of Jade Ward, who was murdered by her ex Russell Marsh.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>007 will return - James Bond game sequel revealed to be in the works</title>
+    <updated>2026-12-18T14:00:56+00:00</updated>
+    <content type="html"><![CDATA[<p>The studio's boss Hakan Abrak said the game will be a continuation of First Light in "many ways".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c39w991q1ezxo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Jade's Law was campaigned for by the family of Jade Ward, who was murdered by her ex Russell Marsh.</summary>
-    <published>2026-12-18T11:00:29+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Cartel of building firms overcharged for schools and hospitals, regulator says</title>
-    <updated>2026-12-18T12:20:42+00:00</updated>
-    <content type="html"><![CDATA[<p>An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.</summary>
-    <published>2026-12-18T12:20:42+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The studio's boss Hakan Abrak said the game will be a continuation of First Light in "many ways".</summary>
+    <published>2026-12-18T14:00:56+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss]]></id>
@@ -221,34 +221,44 @@
     <published>2026-12-18T11:57:00+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm9d77zz319xo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Taxi driver accused of spying for Iran to face trial</title>
-    <updated>2026-12-18T11:41:44+00:00</updated>
-    <content type="html"><![CDATA[<p>Rastinifard is originally from Iran but also became a British citizen in 2018.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Cartel of building firms overcharged for schools and hospitals, regulator says</title>
+    <updated>2026-12-18T12:20:42+00:00</updated>
+    <content type="html"><![CDATA[<p>An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm9d77zz319xo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Rastinifard is originally from Iran but also became a British citizen in 2018.</summary>
-    <published>2026-12-18T11:41:44+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.</summary>
+    <published>2026-12-18T12:20:42+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqm2554vnlgzo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>US politicians pressure PM on details of a potential united Ireland vote</title>
-    <updated>2026-12-18T11:25:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Congress members say the question of a border poll is "here to stay" - but the UK rejects the calls.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cx4gnn7re64go?at_medium=RSS&at_campaign=rss]]></id>
+    <title>'Cult' priest who abused congregation members jailed</title>
+    <updated>2026-12-18T13:55:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqm2554vnlgzo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Congress members say the question of a border poll is "here to stay" - but the UK rejects the calls.</summary>
-    <published>2026-12-18T11:25:09+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cx4gnn7re64go?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.</summary>
+    <published>2026-12-18T13:55:05+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Anthropic unveils hundreds of potential biological AI discoveries</title>
-    <updated>2026-12-18T07:06:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The tech giant is offering scientists up to $100m in grants to investigate its findings.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Meta loses legal challenge against Ofcom's Online Safety Act fines</title>
+    <updated>2026-12-18T12:26:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The tech giant is offering scientists up to $100m in grants to investigate its findings.</summary>
-    <published>2026-12-18T07:06:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".</summary>
+    <published>2026-12-18T12:26:05+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c39w991q1ezxo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Jade's Law to strip killers' parental rights from behind bars</title>
+    <updated>2026-12-18T11:00:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Jade's Law was campaigned for by the family of Jade Ward, who was murdered by her ex Russell Marsh.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c39w991q1ezxo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Jade's Law was campaigned for by the family of Jade Ward, who was murdered by her ex Russell Marsh.</summary>
+    <published>2026-12-18T11:00:29+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss]]></id>
@@ -321,6 +331,16 @@
     <published>2026-12-18T10:23:24+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Purdy powers 49ers past Chargers for seventh straight win</title>
+    <updated>2026-12-18T11:21:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Brock Purdy throws three touchdowns to lead the San Francisco 49ers to a 31-21 victory over the Los Angeles Chargers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Brock Purdy throws three touchdowns to lead the San Francisco 49ers to a 31-21 victory over the Los Angeles Chargers.</summary>
+    <published>2026-12-18T11:21:04+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Arsenal to face PSG in Champions League play-off</title>
     <updated>2026-12-18T12:57:18+00:00</updated>
@@ -329,15 +349,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.</summary>
     <published>2026-12-18T12:57:18+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Rapper's locker room visit regrettable - Sharks</title>
-    <updated>2026-12-18T10:53:31+00:00</updated>
-    <content type="html"><![CDATA[<p>The San Jose Sharks say it is "regrettable" that rapper Tekashi 6ix9ine, who has a criminal record, visited their locker room after a game.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The San Jose Sharks say it is "regrettable" that rapper Tekashi 6ix9ine, who has a criminal record, visited their locker room after a game.</summary>
-    <published>2026-12-18T10:53:31+00:00</published>
   </entry>
 </feed>

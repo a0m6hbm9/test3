@@ -1,3 +1,43 @@
+### 'No go for amusement rides at carnival, for now'
+
+*2026-12-18 22:20*
+
+added by RTHK
+
+'No go for amusement rides at carnival, for now'
+
+2026-12-18 HKT 22:20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882089_1_20261218222159.jpg&q=75" alt="Preparation is under way for the carnival's opening on December 22. Photo: RTHK"></div>
+
+Preparation is under way for the carnival's opening on December 22. Photo: RTHK
+
+The government said amusement rides at the AIA Carnival at the Central harbourfront will not be open for public use when it opens on Tuesday. In responding to media enquiries, a government spokesperson said it is believed that some components only arrived at the venue on Thursday. It said the Electrical and Mechanical Services Department has already made it clear to the organisers that it is technically not feasible to complete the approval work for the rides before Tuesday. Authorities said public safety is their main concern. Rides are only allowed upon the department's approval. The department was notified by the organisers early this month that the components would arrive later than scheduled due to shipping delays, and officials will carry out inspections after the organisers finish assembling and testing the rides. The department has also told the organisers that they should inform visitors and relevant stakeholders about the rides’ status as soon as possible and make appropriate ticketing arrangements.
+
+Edited by Edmond Fong
+
+
+---
+### Extended hours at 2 checkpoints for New Year rush
+
+*2026-12-18 21:55*
+
+added by RTHK
+
+Extended hours at 2 checkpoints for New Year rush
+
+2026-12-18 HKT 21:55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882071_1_20261218185743.jpg&q=75" alt="The Shenzhen Bay port will operate round-the-clock heading into January 1. File photo: RTHK"></div>
+
+The Shenzhen Bay port will operate round-the-clock heading into January 1. File photo: RTHK
+
+The government has announced that two boundary control points will stay open longer in anticipation of a surge in mainland visitors celebrating the arrival of 2027. Chief Secretary Eric Chan on Friday chaired a meeting of an interdepartmental working group on arrangements for the long weekend holiday from December 31 to January 3. Authorities expect about 725,000 mainland visitors will be in the SAR for various celebratory and countdown activities during that period, with daily average arrivals up by more than 10 percent year-on-year. The government said the Lo Wu control point – which usually opens till midnight – will operate till 3am on January 1. The final MTR East Rail train to Lo Wu will depart from Admiralty at 1.56am. The Shenzhen Bay port, meanwhile, will operate round-the-clock, instead of closing at midnight. The Hong Kong port of the Hong Kong-Zhuhai-Macao Bridge and the Huanggang port will open 24 hours as usual. The interdepartmental working group also said the Transport Department has contacted various public transport operators to step up capacity, and reserve sufficient vehicles and manpower for passengers during peak periods.
+
+Edited by Edmond Fong
+
+
+---
 ### Evening News on TV32 - Dec 18
 
 *2026-12-18 20:50*
@@ -26,7 +66,7 @@ China speaks out against new Japan military strategy
 
 2026-12-18 HKT 19:35
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882075_1_20261218193506.jpg?w=1200&ssl=1&quality=75" alt="The Foreign Ministry says the international community will closely monitor Japan's actions. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882075_1_20261218193506.jpg&q=75" alt="The Foreign Ministry says the international community will closely monitor Japan's actions. File photo: RTHK"></div>
 
 The Foreign Ministry says the international community will closely monitor Japan's actions. File photo: RTHK
 
@@ -46,7 +86,7 @@ HK told to brace for cold weather
 
 2026-12-18 HKT 18:47
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882062_1_20261218184726.jpg?w=1200&ssl=1&quality=75" alt="The Observatory says the mercury will drop significantly during the day on Saturday and dip further in the next few days. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882062_1_20261218184726.jpg&q=75" alt="The Observatory says the mercury will drop significantly during the day on Saturday and dip further in the next few days. File photo: RTHK"></div>
 
 The Observatory says the mercury will drop significantly during the day on Saturday and dip further in the next few days. File photo: RTHK
 
@@ -66,7 +106,7 @@ Intangible cultural heritage bears honour for its reps
 
 2026-12-18 HKT 17:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882045_2_20261218153319.jpg?w=1200&ssl=1&quality=75" alt="The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882045_2_20261218153319.jpg&q=75" alt="The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association"></div>
 
 The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association
 
@@ -86,7 +126,7 @@ More comprehensive elderly services to arrest declines
 
 2026-12-18 HKT 17:38
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882047_1_20261218153736.jpg?w=1200&ssl=1&quality=75" alt="The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882047_1_20261218153736.jpg&q=75" alt="The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK"></div>
 
 The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK
 
@@ -106,7 +146,7 @@ Hang Seng Index rises as mainland markets end flat
 
 2026-12-18 HKT 17:24
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882050_1_20261218163918.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882050_1_20261218163918.jpg&q=75" alt="The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK"></div>
 
 The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK
 
@@ -126,7 +166,7 @@ IShowSpeed surpasses 64m subscribers in HK
 
 2026-12-18 HKT 16:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882055_1_20261218163833.jpg?w=1200&ssl=1&quality=75" alt="IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882055_1_20261218163833.jpg&q=75" alt="IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream"></div>
 
 IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream
 
@@ -146,7 +186,7 @@ IShowSpeed livestreams HK on second Asian tour
 
 2026-12-18 HKT 16:06
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882039_1_20261218144315.jpg?w=1200&ssl=1&quality=75" alt="IShowSpeed clambers on the bow of the Aqua Luna. Freeze frame courtesy of his livestream"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882039_1_20261218144315.jpg&q=75" alt="IShowSpeed clambers on the bow of the Aqua Luna. Freeze frame courtesy of his livestream"></div>
 
 IShowSpeed clambers on the bow of the Aqua Luna. Freeze frame courtesy of his livestream
 
@@ -166,7 +206,7 @@ added by RTHK
 
 2026-12-18 HKT 16:02
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882044_1_20261218160235.jpg?w=1200&ssl=1&quality=75" alt="Hong Kong Productivity Council executive director Edmond Lai urged local businesses to strengthen their cybersecurity governance. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882044_1_20261218160235.jpg&q=75" alt="Hong Kong Productivity Council executive director Edmond Lai urged local businesses to strengthen their cybersecurity governance. Photo: RTHK"></div>
 
 Hong Kong Productivity Council executive director Edmond Lai urged local businesses to strengthen their cybersecurity governance. Photo: RTHK
 
@@ -186,7 +226,7 @@ Banks take association, clearing websites offline
 
 2026-12-18 HKT 15:50
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882042_1_20261218150135.jpg?w=1200&ssl=1&quality=75" alt="The Hong Kong Association of Banks says it immediately suspended services on its website after detecting abnormal activity. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882042_1_20261218150135.jpg&q=75" alt="The Hong Kong Association of Banks says it immediately suspended services on its website after detecting abnormal activity. File photo: RTHK"></div>
 
 The Hong Kong Association of Banks says it immediately suspended services on its website after detecting abnormal activity. File photo: RTHK
 
@@ -206,7 +246,7 @@ Court fight looms as Trump races for project approvals
 
 2026-12-18 HKT 15:29
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882032_2_20261218143620.jpg?w=1200&ssl=1&quality=75" alt="Protesters demonstrate against the closure of East Potomac Golf Links in Washington. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882032_2_20261218143620.jpg&q=75" alt="Protesters demonstrate against the closure of East Potomac Golf Links in Washington. File photo: Reuters"></div>
 
 Protesters demonstrate against the closure of East Potomac Golf Links in Washington. File photo: Reuters
 
@@ -226,7 +266,7 @@ Seven more new drugs approved under '1+' mechanism
 
 2026-12-18 HKT 15:20
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882035_1_20261218142559.jpg?w=1200&ssl=1&quality=75" alt="The latest additions bring to 30 the number of drugs approved under the '1+' system for treating serious or rare diseases. Photo courtesy of Information Services Dept"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882035_1_20261218142559.jpg&q=75" alt="The latest additions bring to 30 the number of drugs approved under the '1+' system for treating serious or rare diseases. Photo courtesy of Information Services Dept"></div>
 
 The latest additions bring to 30 the number of drugs approved under the '1+' system for treating serious or rare diseases. Photo courtesy of Information Services Dept
 
@@ -1959,43 +1999,3 @@ John Tse, front centre, meets with the regional media representatives. Photo cou
 Representatives from member organisations of the Asia-Pacific Broadcasting Union (ABU) are in Hong Kong for a six-day visit at the invitation of the Information Services Department. The 27-strong group comprises media workers from 14 countries across central, south and southeast Asia as well as the Pacific. Director of Information Services John Tse met with the representatives on Tuesday, the second day of their trip, to brief them on the department's role in telling good stories about Hong Kong. "Through this visit, we hope to provide media organisations across the Asia-Pacific region with a platform for direct dialogue and exchanges, strengthen regional industry cooperation, and enable them to gain first-hand insights into Hong Kong's latest developments in areas such as the economy, trade, innovation and technology, and culture," he said. "This will allow them to share Hong Kong's true and good stories with a global audience." The trip is the first major activity since the department and the union signed a memorandum of understanding on cooperation in August. A series of activities was also arranged to deepen the representative’s understanding of the SAR and promote its strengths, opportunities and latest developments. During their stay, delegates will attend briefings by government departments and public bodies on Hong Kong's commercial and trade development, its first five-year plan, the Belt and Road Initiative, and local broadcasting and telecommunications services. Their itinerary also includes visits to major infrastructure and landmarks such as Kai Tak Sports Park, West Kowloon Cultural District and the Hong Kong-Shenzhen Innovation and Technology Park in the Northern Metropolis. They will also visit local union member organisations, including RTHK, TVB and Phoenix Satellite Television, to foster industry exchanges. The department will support the union in hosting the 2027 Asiavision Coordinators' Meeting and the 33rd ABU Intellectual Property and Legal Committee meeting in January. The department said it would leverage the union's international network to share updates on Hong Kong's achievements and celebratory events with global audiences.
 
 Edited by Edmond Fong
-
-
----
-### HK, mainland slip amid soft domestic demand, AI fears
-
-*2026-12-15 17:07*
-
-added by RTHK
-
-HK, mainland slip amid soft domestic demand, AI fears
-
-2026-12-15 HKT 17:07
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881623_1_20261215164944.jpg&q=75" alt="The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK"></div>
-
-The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK
-
-Hong Kong and mainland stocks ended lower on Tuesday after economic data highlighted persistent softness in domestic demand, while losses in overseas markets over concerns about the AI trade further weighed on sentiment. The benchmark Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 on turnover of HK$165.79 billion. The tech index fell 36 points, or one percent, to 3,596 while the China enterprises index was 52 points, or 0.7 percent, lower at 7,535. On the mainland, the Shanghai Composite Index fell five points, or 0.14 percent, to end at 3,627 on turnover of 649.5 billion yuan. The Shenzhen Component Index rose 22 points, or 0.21 percent, to 10,771 on turnover of 702 billion yuan while the ChiNext Index edged up six points, or 0.28 percent, to 2,329 on turnover of 310.1 billion yuan. The losses came with China's economy closing out the year increasingly reliant on exports as faltering domestic demand and investment expose vulnerabilities that could worsen if rising trade tensions hit growth next year. "China's domestic data came in weaker than expected, with retail sales recovering less robustly and industrial production and fixed asset investment slowing," said Lynn Song, chief economist for Greater China at ING. "The auto sector weighed on activity across the board. Momentum looks sluggish in the fourth quarter, upping the odds of stronger policy support to bolster growth next year." Meanwhile, trade relations between the world's largest economies remained in focus, with a China-US trade truce set to expire on January 10, though US President Donald Trump last week said Washington would extend it. President Xi Jinping said on Monday trade imbalances should be addressed through cooperation rather than restrictions, in contrast to Trump's defence of tariffs as a driver of investment and growth at the G20 summit. "A significant deterioration in external demand remains the most likely trigger for a stronger policy response," ANZ said in a note. "Without such a shock, we expect policymakers to maintain a measured approach, prioritising structural adjustments over broad-based stimulus." In Tokyo, the Nikkei ended 485 points, or 0.8 percent, down for the day at 58,198.21, with losses for chip-equipment makers Advantest and Lasertec. The broader Topix slipped 29 points, or 0.8 percent, to 3,785.84. In Seoul, the Kospi closed down 121 points, or 2.36 percent, at 5,010 on losses of 2.17 and 3.02 percent, respectively, for heavyweights Samsung Electronics and SK Hynix. (Agencies)
-
-Edited by Tony Sabine
-
-
----
-### 'Employees should receive a four-percent raise'
-
-*2026-12-15 16:58*
-
-added by RTHK
-
-'Employees should receive a four-percent raise'
-
-2026-12-15 HKT 16:58
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881618_1_20261215165846.jpg&q=75" alt="Employers have been urged to pay their workers more to match rising costs. Photo: RTHK"></div>
-
-Employers have been urged to pay their workers more to match rising costs. Photo: RTHK
-
-Federation chairman and lawmaker Lam Chun-sing speaks to Marcus Lum
-
-A survey by one of the largest trade unions in Hong Kong on Tuesday recommended an average pay rise of at least four percent for workers, slightly higher than 3.5 percent a year earlier. The survey, conducted by the Federation of Hong Kong & Kowloon Labour Unions between June and September this year, collected data from 1,080 workers. The federation’s chairman Lam Chun-sing said the recommendation was made in view of a rising consumer price index and economic growth after weighing a basket of factors. He said that the consumer price index has continued to rise steadily, with electricity, gas and water up by 12.7 percent year on year, miscellaneous services up by five percent, and transport increasing by 4.5 percent in October. "As you can see in the price index, some of the items, for example, the transportation costs is much higher than four percent or five percent," Lam said. "We hope that a salary increase by four percent that not only to catch up the inflation rate, but can improve the living standards of the employees." He also noted wide variations across sectors, with transport recording the strongest average pay rise of 3.05 percent for 2025-26, while services saw an increase of 1.28 percent and catering was up only 0.43 percent. With Hong Kong's economy growing by 5.1 percent in the first three quarters of this year and full-year growth forecast at 4.8 percent, Lam said he expects pay conditions in the private sector to improve further so workers can share the “fruits of economic success”. The union also urged the government and business sector to step up targeted AI training and productivity support to foster a virtuous cycle of economic transformation and better pay.

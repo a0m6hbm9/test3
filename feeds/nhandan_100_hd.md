@@ -1,3 +1,29 @@
+### 政府党委召开第三次全体会议
+
+*2026-12-18 21:11｜Nhan Dan Online*
+
+12月18日下午，越共中央政治局委员、政府党委书记、政府总理黎明兴主持召开2025—2030年任期政府党委第三次全体会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTppEqctTvT9OOuqbdHHE_akh6n5rPC5jQkXHxsq1gw79bQVwcG3w0SSnrlbv9ENeR7ZOoi3hXup4TsSRTHAS8i48J-EiPuD2kk4_qeYTS7rkw%2F4610184d59511e8e3dcf28e83f7dc16d44d86fe51cjpgavif.jpg.webp&q=75"></div>
+
+会议通过了2026年工作总结、政府党委执行委员会年度领导指导工作及2027年重点任务、党委常务委员会年度自我检查等报告和会议决议草案，并审议通过2027年工作计划、2026年财务报告及党内检查监督工作报告。此外，会议履行了2025—2030年任期政府党委检查委员会增补委员的选举程序，并责成该委员会选举副主任。
+
+会议指出，2026年世界和地区形势快速复杂演变，对经济社会发展造成多重影响。这是越共十四大决议实施的第一年，也是举行第十六届国会和各级人民议会代表选举的一年。在党中央、政治局和书记处领导下，政府党委、政府和政府总理革新领导方式，统筹推进党建、经济社会发展、国防、安全和对外工作。尽管面临超出预期的困难，国家仍在各领域取得重要成果，基本完成既定主要目标。
+
+黎明兴总理要求政府党委各委员根据会议决议制定具体实施方案，重点落实政府2027年《第01/NQ-CP号决议》，确保完成经济社会发展计划、国家财政预算及党建工作各项目标。
+
+关于2027年重点任务，黎明兴总理要求将落实中央和政治局战略决议纳入各部委、部门和地方工作计划，并针对越共中央总书记、国家主席苏林提出的战略性和新出现的问题制定切实措施，重点统筹配置资源，保障2027年实现两位数增长；壮大本土企业，促进国内市场发展，完善商品流通体系；大力发展物流业，降低物流成本，支持生产经营和创造可持续就业。
+
+同时，要深入落实第57-NQ/TW号决议，释放科学技术、创新和数字化转型的新增长动力；精简中间环节，下放决策权限，强化各部委和地方主要负责人的责任，提高资源使用效率，确保2027年形成具体应用成果，提升治理能力、劳动生产率和经济竞争力。
+
+政府总理强调，要完善体制机制，盘活存量资源，推进行政手续改革，破解生产经营瓶颈，做好潜在风险应对，维护宏观经济稳定。
+
+黎明兴总理指出，政府第01号决议及各部委、部门和地方的工作计划必须具体、周密、具有可操作性，并根据高、中、低不同增长情景，制定相应的经济调控方案。（完）
+
+標籤：黎明兴总理、越南政府党委、'黎明兴总理、越南政府党委'
+
+
+---
 ### 具体化越印加强型全面战略伙伴关系
 
 *2026-12-18 20:48｜Nhan Dan Online*
@@ -8,7 +34,7 @@
 
 越南驻印度大使郑明孟在研讨会上强调：越印关系建立在悠久的文化纽带基础之上，由胡志明主席和贾瓦哈拉尔·尼赫鲁总理共同培育，并以相互尊重、政治互信以及对独立与发展的共同追求为基础。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqfPxp0kGz3H1CnVpOQ8yrW6/ad2.jpg.avif?w=1200&ssl=1&quality=75" alt="与会代表合影。"></div><p align="center"><em>与会代表合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqfPxp0kGz3H1CnVpOQ8yrW6%2Fad2.jpg.avif&q=75" alt="与会代表合影。"></div><p align="center"><em>与会代表合影。</em></p>
 
 郑明孟大使认为，在两国均致力于实现各自独立百年之际跻身发达国家行列（越南的目标年份为2045年，印度为2047年），双方在未来可将战略互信转化为战略联通，将传统友谊转化为推动共同发展与繁荣的务实伙伴关系，为越印关系开启新时代奠定坚实基础。
 
@@ -22,15 +48,13 @@
 
 *2026-12-18 20:47｜Nhan Dan Online*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEe5JxIs2-Y6gjgfBtWVbOEsCS4hU6GvRJt7C_qDyYpAw%2F20261218-bnd.jpg.webp&q=75"></div>
+
+2026年12月18日星期五 20:47
+
+越南国会主席陈青敏会见韩国驻越南大使李美研【组图】
+
 12月18日下午，越南国会主席陈青敏在国会大厦会见了韩国驻越南特命全权大使李美研（Lee Mi Yon）。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEe5JxIs2-Y6gjgfBtWVbOEsCS4hU6GvRJt7C_qDyYpAw/20261218-bnd.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-2026年12月15日星期二 11:36
-
-越共中央总书记、国家主席苏林会见乌兹别克斯坦总统【组图】
-
-在美国出席于佛罗里达州迈阿密市举行的2026年二十国集团（G20）领导人峰会并开展双边活动期间，当地时间2026年12月14日下午（河内时间12月15日上午），越共中央总书记、国家主席苏林会见乌兹别克斯坦总统沙夫卡特·米尔济约耶夫。
 
 標籤：韩国、陈青敏、大使馆、会见、'韩国、会见'
 
@@ -42,7 +66,7 @@
 
 12月17日，越南驻东帝汶大使范平潭与东帝汶首都帝力市市长弗朗西斯科·多斯桑托斯举行工作会晤，就拓展帝力市与越南各地方之间的合作前景交换意见，特别是在城市发展和数字化转型领域的合作。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ikKG4OTYmvC5CG_vFl0Gb-/1812.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ikKG4OTYmvC5CG_vFl0Gb-%2F1812.jpg.webp&q=75"></div>
 
 回顾2026年6月赴河内出席东盟城市领导人会议期间对河内的访问，弗朗西斯科·多斯桑托斯市长表示，河内充满活力、现代化且富有文化特色的首都风貌给他留下了深刻印象。他希望深入了解河内在城市规划、基础设施建设、城市管理以及保护和弘扬遗产价值以促进旅游发展等方面的经验。
 
@@ -64,7 +88,7 @@
 
 *2026-12-18 20:46｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGYeUyuGl81fjvu1oM87V2gico8TvfzZUE-Vh7go75uag/phaplysua.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGYeUyuGl81fjvu1oM87V2gico8TvfzZUE-Vh7go75uag%2Fphaplysua.jpg.webp&q=75"></div>
 
 据越通社驻欧洲记者报道，12月17日，联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式在奥地利共和国首都维也纳联合国总部隆重举行。仪式由联合国副秘书长兼法律顾问埃莉诺·哈马舍尔德（Elinor Hammarskjöld）和UNCITRAL执行秘书安娜·茹班-布雷（Anna Joubin Bret）共同主持。
 
@@ -80,53 +104,33 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 
 ---
-### 越南共同主持2026年防范流行病国际日专题讨论会
-
-*2026-12-18 20:46｜Nhan Dan Online*
-
-<div align="center"><img src="https://i3.wp.com/cdn.nhandan.vn/assets/web/styles/img/share_fb.jpg?w=1200&ssl=1&quality=75"></div>
-
-越南常驻联合国代表团与亚美尼亚、文莱、马来西亚常驻联合国代表团以及世界卫生组织（WHO）和联合国基金会日前在美国纽约共同举办专题讨论会，纪念防范流行病国际日（12月27日）。出席讨论会的有各国大使及代表团代表、联合国经社部主管政策协调的助理秘书长比约格·桑德谢尔（Bjørg Sandkjær）、大流行防范和应对独立小组成员迈克尔·卡扎奇金（Michel Kazatchkine）以及联合国部分机构代表。
-
-据越通社驻纽约记者报道，越南常驻联合国代表团团长杜雄越大使在开幕致辞中表示，COVID-19疫情带来的教训表明，疾病预防工作至关重要，特别是提前做好准备、整个政治体系积极参与以及弘扬国际团结精神。这些经验至今仍具有重要价值，尤其是在多种传染病仍在世界各地持续蔓延的背景下。杜雄越大使高度评价联合国过去一年取得的成果，其中包括联合国大会于2026年10月通过关于预防、准备和应对流行病的政治宣言，确认将加强卫生体系、加大疾病预防投入以及开展协调合作以确保紧急援助资源作为优先事项。
-
-与会代表高度评价越南提出设立国际防范流行病日的倡议，认为尽管已有有效疫苗，但世界许多地区仍有传染病肆虐。因此今年的纪念活动具有切实意义。多国代表和卫生领域专家强调，应将疾病预防支出视为对人民健康和经济稳定的长期投资。COVID-19疫情的经验表明，紧急状态结束后，各方的关注度和资金支持往往会减少。一些代表建议，应将疾病预防工作纳入年度计划和预算，以维持疫苗接种、疾病监测，并为民众从预防阶段开始参与创造条件。
-
-各国强调国际团结精神以及多边合作在分享经验、动员资源和支持发展中国家方面的作用。从长远来看，一些代表赞成预先就资金来源和拨款条件达成一致，以便各国在疫情暴发时能够立即获得援助；同时建议研究全球公共投资模式，即各国根据自身能力作出贡献，并根据实际需求获取资源。
-
-2020年12月，在COVID-19疫情期间，联合国大会协商一致通过第75/27号决议，确定每年12月27日为国际防范流行病日，旨在提高认识、分享经验并推动该领域的国际合作。这一倡议由越南与加拿大、尼日尔、圣文森特和格林纳丁斯、塞内加尔和西班牙共同提出，共有114个国家共同发起该决议草案。（完）
-
-標籤：防范流行病国际日、越南、WHO、COVID-19、'防范流行病国际日、COVID-19'
-
-
----
 ### 纪念“全国抗战日”80周年敬香仪式在万福丝绸村举行【组图】
 
 *2026-12-18 18:28｜更新：2026-12-18 20:47｜Nhan Dan Online*
 
 适值纪念“全国抗战日”80周年之际，越共中央政治局委员、政府常务副总理范嘉足与越共中央书记处书记、国家副主席武氏映春率河内市领导代表团12月18日上午前往河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区敬香缅怀。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgCMh8AV8NexH-NJfSEfwQQ8zcH6nIBJDxudktqZpaztXfS_yX7oygQO_14OJJP6zsQqvPzACi2VL5kPA3VyAzQCLc6PUDyeEa-cQ35T-Pt0VA/vna-potal-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-tai-lang-lua-van-phuc.jpg.avif?w=1200&ssl=1&quality=75" alt="政府常务副总理范嘉足、国家副主席武氏映春以及各位代表前往河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区。"></div><p align="center"><em>政府常务副总理范嘉足、国家副主席武氏映春以及各位代表前往河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgCMh8AV8NexH-NJfSEfwQQ8zcH6nIBJDxudktqZpaztXfS_yX7oygQO_14OJJP6zsQqvPzACi2VL5kPA3VyAzQCLc6PUDyeEa-cQ35T-Pt0VA%2Fvna-potal-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-tai-lang-lua-van-phuc.jpg.avif&q=75" alt="政府常务副总理范嘉足、国家副主席武氏映春以及各位代表前往河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区。"></div><p align="center"><em>政府常务副总理范嘉足、国家副主席武氏映春以及各位代表前往河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW_fFp6o7a1i8c9jxjHR2VFI/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-2656.jpg.avif?w=1200&ssl=1&quality=75" alt="政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区敬香缅怀。"></div><p align="center"><em>政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区敬香缅怀。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW_fFp6o7a1i8c9jxjHR2VFI%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-2656.jpg.avif&q=75" alt="政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区敬香缅怀。"></div><p align="center"><em>政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区敬香缅怀。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXWxnnEvicwvC3QqgehKFgMUI/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-2339.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXWxnnEvicwvC3QqgehKFgMUI%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-2339.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW7KgUfZNyBMQNXOSKfvUUy8/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW7KgUfZNyBMQNXOSKfvUUy8%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW4upatSXnKXD1vnh4J2YYQs/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-3430.jpg.avif?w=1200&ssl=1&quality=75" alt="政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在参观“胡志明主席1946年12月居住和工作的故居”国家遗迹区。"></div><p align="center"><em>政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在参观“胡志明主席1946年12月居住和工作的故居”国家遗迹区。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW4upatSXnKXD1vnh4J2YYQs%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-3430.jpg.avif&q=75" alt="政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在参观“胡志明主席1946年12月居住和工作的故居”国家遗迹区。"></div><p align="center"><em>政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在参观“胡志明主席1946年12月居住和工作的故居”国家遗迹区。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW9zdPYz68Q4JFT23MEJLnSc/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-9585.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW9zdPYz68Q4JFT23MEJLnSc%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-9585.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW6QUOP_Bcw_7MWFFQYzuZYc/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-8308.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW6QUOP_Bcw_7MWFFQYzuZYc%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-8308.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW152Ha0FJ542P3W8M1lEM7A/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-1348.jpg.avif?w=1200&ssl=1&quality=75" alt="“胡志明主席1946年12月居住和工作的故居”国家遗迹区。"></div><p align="center"><em>“胡志明主席1946年12月居住和工作的故居”国家遗迹区。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW152Ha0FJ542P3W8M1lEM7A%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-1348.jpg.avif&q=75" alt="“胡志明主席1946年12月居住和工作的故居”国家遗迹区。"></div><p align="center"><em>“胡志明主席1946年12月居住和工作的故居”国家遗迹区。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgCMh8AV8NexH-NJfSEfwQQ8zcH6nIBJDxudktqZpaztXfS_yX7oygQO_14OJJP6zsQqvPzACi2VL5kPA3VyAzQCh47kTmcQr_al7aRX2n_puyf6gkNFrwMQ2nFOuM-Bz7o/vna-potal-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-tai-lang-lua-van-phuc-9127.jpg.avif?w=1200&ssl=1&quality=75" alt="胡志明主席的《全国抗战号召书》副本正在万福村胡志明主席纪念馆内展出。"></div><p align="center"><em>胡志明主席的《全国抗战号召书》副本正在万福村胡志明主席纪念馆内展出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgCMh8AV8NexH-NJfSEfwQQ8zcH6nIBJDxudktqZpaztXfS_yX7oygQO_14OJJP6zsQqvPzACi2VL5kPA3VyAzQCh47kTmcQr_al7aRX2n_puyf6gkNFrwMQ2nFOuM-Bz7o%2Fvna-potal-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-tai-lang-lua-van-phuc-9127.jpg.avif&q=75" alt="胡志明主席的《全国抗战号召书》副本正在万福村胡志明主席纪念馆内展出。"></div><p align="center"><em>胡志明主席的《全国抗战号召书》副本正在万福村胡志明主席纪念馆内展出。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW7qfFIxrKekUAKZI8CNL0KM/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-1682.jpg.avif?w=1200&ssl=1&quality=75" alt="政府常务副总理范嘉足在“胡志明主席1946年12月居住和工作的故居”国家遗迹区的留言簿上写下留言。"></div><p align="center"><em>政府常务副总理范嘉足在“胡志明主席1946年12月居住和工作的故居”国家遗迹区的留言簿上写下留言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW7qfFIxrKekUAKZI8CNL0KM%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-1682.jpg.avif&q=75" alt="政府常务副总理范嘉足在“胡志明主席1946年12月居住和工作的故居”国家遗迹区的留言簿上写下留言。"></div><p align="center"><em>政府常务副总理范嘉足在“胡志明主席1946年12月居住和工作的故居”国家遗迹区的留言簿上写下留言。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXWxyUi6k_1xyILJ7VGziUQNo/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-3237.jpg.avif?w=1200&ssl=1&quality=75" alt="各位代表合影留念。"></div><p align="center"><em>各位代表合影留念。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXWxyUi6k_1xyILJ7VGziUQNo%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-3237.jpg.avif&q=75" alt="各位代表合影留念。"></div><p align="center"><em>各位代表合影留念。</em></p>
 
 標籤：胡志明主席、万福丝绸村、全国抗战日、全国抗战日80周年、'胡志明主席、全国抗战日80周年'
 
@@ -138,7 +142,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 12月18日上午，安江省政府在泰山坊得婆坡（Dốc Bà Đắc）陵园隆重举行237具烈士遗骸瞻仰、追悼与安葬仪式。这批遗骸系2026—2027年旱季第26期搜寻归集、在柬埔寨及国内各战争时期牺牲的越南志愿军和专家烈士遗骸。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFL08vZsfJwFI6w7iwKJWk2HkO3i02eaoDnB-9VyY4dbg/thanhtra.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFL08vZsfJwFI6w7iwKJWk2HkO3i02eaoDnB-9VyY4dbg%2Fthanhtra.jpg.webp&q=75"></div>
 
 据越通社报道，越共中央书记处书记、政府副总理、烈士遗骸搜寻归集与身份确认国家指导委员会（515指导委员会）主任范氏清茶，国防部副部长、515指导委员会副主任阮文熊上将，各部委、安江省代表及当地群众出席仪式。
 
@@ -160,7 +164,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 *2026-12-18 20:45｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAF9eo0jIebE0840mNnKNXiMHkO3i02eaoDnB-9VyY4dbg/hunggari.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAF9eo0jIebE0840mNnKNXiMHkO3i02eaoDnB-9VyY4dbg%2Fhunggari.jpg.webp&q=75"></div>
 
 越通社驻欧洲记者报道，在迎接2027年圣诞节和新年气氛中，12月16日，越南驻匈牙利大使馆与匈牙利越南人协会在匈牙利佐洛埃格塞格市家庭和儿童保护中心联合开展送温暖、献爱心看望慰问活动。
 
@@ -186,55 +190,55 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 值此纪念全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月18日上午，越共中央委员会、国家主席、国会、政府代表团前往向胡志明主席陵敬献花圈和入陵瞻仰胡志明主席遗容，并在北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMYscFQllHUDZN8HsvhudSmXPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DP5-JY9lrOLeJF331Yxlq7NU63eq0Ali7QSsv-4nqTCBVFIUrLGKQqFU8T8uVcZgnS/20261218-1797555695610-6916947087842382600-g2818417892742433768-b5b322ea4fe022e5e46c44929edbb8ae.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林，越南政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦秀以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMYscFQllHUDZN8HsvhudSmXPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DP5-JY9lrOLeJF331Yxlq7NU63eq0Ali7QSsv-4nqTCBVFIUrLGKQqFU8T8uVcZgnS%2F20261218-1797555695610-6916947087842382600-g2818417892742433768-b5b322ea4fe022e5e46c44929edbb8ae.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林，越南政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦秀以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。"></div>
 
 越共中央总书记、国家主席苏林，越南政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦秀以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMqmAzcC_Whw8Vhyoy268E-HPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPaDceIdQWbxARcQCwyGIwoxaqaU718QzXCQfxjaJVfc8vMpkDRGOyyKAznyorq5V3/20261218-1797555696893-6916947087842382600-g2818417892742433768-1f7e696514451571f9b43683568a3a70.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。"></div><p align="center"><em>越共中央总书记、国家主席苏林以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMqmAzcC_Whw8Vhyoy268E-HPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPaDceIdQWbxARcQCwyGIwoxaqaU718QzXCQfxjaJVfc8vMpkDRGOyyKAznyorq5V3%2F20261218-1797555696893-6916947087842382600-g2818417892742433768-1f7e696514451571f9b43683568a3a70.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。"></div><p align="center"><em>越共中央总书记、国家主席苏林以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMcE1EnBA8tIyYVj0LVACws3PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPUEZUa2IS5NlQpHm8UIps2U9up4IKgQtimT9wzBLOmkXr9fXHvzWmErbMHff-jjOY/20261218-1797555697682-6916947087842382600-g2818417892742433768-5e2ad0d44916cf46d5a0e3b28a28efe0.jpg.avif?w=1200&ssl=1&quality=75" alt="党和国家领导、前领导人入陵瞻仰胡志明主席遗容。"></div><p align="center"><em>党和国家领导、前领导人入陵瞻仰胡志明主席遗容。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMcE1EnBA8tIyYVj0LVACws3PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPUEZUa2IS5NlQpHm8UIps2U9up4IKgQtimT9wzBLOmkXr9fXHvzWmErbMHff-jjOY%2F20261218-1797555697682-6916947087842382600-g2818417892742433768-5e2ad0d44916cf46d5a0e3b28a28efe0.jpg.avif&q=75" alt="党和国家领导、前领导人入陵瞻仰胡志明主席遗容。"></div><p align="center"><em>党和国家领导、前领导人入陵瞻仰胡志明主席遗容。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMteHv0TANXQD8YcU-8J62qHPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPkoXpARF-qwSxSHhKNrsQ1aEM0VTlArKP_znHrbPzqWMZE_RXa-fKBBeNq3X2KHh1/20261218-1797555698269-6916947087842382600-g2818417892742433768-aad18bbe0f0454d3000c1d773e43a549.jpg.avif?w=1200&ssl=1&quality=75" alt="越南祖国阵线中央委员会代表团前往胡志明主席陵敬献花圈并入陵瞻仰胡志明主席遗容。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMteHv0TANXQD8YcU-8J62qHPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPkoXpARF-qwSxSHhKNrsQ1aEM0VTlArKP_znHrbPzqWMZE_RXa-fKBBeNq3X2KHh1%2F20261218-1797555698269-6916947087842382600-g2818417892742433768-aad18bbe0f0454d3000c1d773e43a549.jpg.avif&q=75" alt="越南祖国阵线中央委员会代表团前往胡志明主席陵敬献花圈并入陵瞻仰胡志明主席遗容。"></div>
 
 越南祖国阵线中央委员会代表团前往胡志明主席陵敬献花圈并入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMWE28WTk6yAlrvRJRKRAww3PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPEzzPXQBKZp6UmMVsbqQYpWTkrmIWcDnsQ7Rr7G0uE6F6KEzkez2zufq9uwAuaiYe/20261218-1797555698979-6916947087842382600-g2818417892742433768-bcdacf26b7ab5a57026f7e12e712a853.jpg.avif?w=1200&ssl=1&quality=75" alt="越南祖国阵线中央委员会代表团缅怀瞻仰胡志明主席。"></div><p align="center"><em>越南祖国阵线中央委员会代表团缅怀瞻仰胡志明主席。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMWE28WTk6yAlrvRJRKRAww3PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPEzzPXQBKZp6UmMVsbqQYpWTkrmIWcDnsQ7Rr7G0uE6F6KEzkez2zufq9uwAuaiYe%2F20261218-1797555698979-6916947087842382600-g2818417892742433768-bcdacf26b7ab5a57026f7e12e712a853.jpg.avif&q=75" alt="越南祖国阵线中央委员会代表团缅怀瞻仰胡志明主席。"></div><p align="center"><em>越南祖国阵线中央委员会代表团缅怀瞻仰胡志明主席。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMaVOhM33_U91qrhVfHdRQgnPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPpTy7ch6_IDujJLG0feeJXuYC1haS5Kx_NN-LiA41nYZ99jcwqa5Ag3K8jRibBiWz/20261218-1797555701168-6916947087842382600-g2818417892742433768-f3858d1a60b3223484c05b7eef19611d.jpg.avif?w=1200&ssl=1&quality=75" alt="国防部、中央军委代表团缅怀瞻仰胡志明主席。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMaVOhM33_U91qrhVfHdRQgnPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPpTy7ch6_IDujJLG0feeJXuYC1haS5Kx_NN-LiA41nYZ99jcwqa5Ag3K8jRibBiWz%2F20261218-1797555701168-6916947087842382600-g2818417892742433768-f3858d1a60b3223484c05b7eef19611d.jpg.avif&q=75" alt="国防部、中央军委代表团缅怀瞻仰胡志明主席。"></div>
 
 国防部、中央军委代表团缅怀瞻仰胡志明主席。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMBvqknRJdMMe12vyXmoTl73PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPXzJJDMd65Vh93dyEwqEAey20A-54n_CdIic3sViAUIgslkF8jrWWgbu3KbqZcU-e/20261218-1797555704498-6916947087842382600-g2818417892742433768-9d6fd3c39832072f931b6cdb34e1f2cd.jpg.avif?w=1200&ssl=1&quality=75" alt="公安部、中央公安党委代表团缅怀瞻仰胡志明主席。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMBvqknRJdMMe12vyXmoTl73PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPXzJJDMd65Vh93dyEwqEAey20A-54n_CdIic3sViAUIgslkF8jrWWgbu3KbqZcU-e%2F20261218-1797555704498-6916947087842382600-g2818417892742433768-9d6fd3c39832072f931b6cdb34e1f2cd.jpg.avif&q=75" alt="公安部、中央公安党委代表团缅怀瞻仰胡志明主席。"></div>
 
 公安部、中央公安党委代表团缅怀瞻仰胡志明主席。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMFaSM6MsSyHEvK9puHm3e73PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DP8LV1rKi_6flkMmoXwmSbyjrXaKfqcXEu4zvTjs-sVdKZFjj7XBKObx3QKEBuXfww/20261218-1797555705151-6916947087842382600-g2818417892742433768-16aeff0cb6769f0a8aaa5d4a5e6df174.jpg.avif?w=1200&ssl=1&quality=75" alt="越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团入陵瞻仰胡志明主席遗容。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMFaSM6MsSyHEvK9puHm3e73PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DP8LV1rKi_6flkMmoXwmSbyjrXaKfqcXEu4zvTjs-sVdKZFjj7XBKObx3QKEBuXfww%2F20261218-1797555705151-6916947087842382600-g2818417892742433768-16aeff0cb6769f0a8aaa5d4a5e6df174.jpg.avif&q=75" alt="越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团入陵瞻仰胡志明主席遗容。"></div>
 
 越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团入陵瞻仰胡志明主席遗容。
 
 当天上午，越共中央总书记、国家主席苏林率领越共中央委员会、国家主席、国会、政府、越南祖国阵线中央委员会代表团前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMzRVW8Em0IIcWRzb8xJiqlVPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPaIfHHVjriOImvfP31ysDbL7JIJmzbM4w__lZCrz5iJIGP2nl-WtECq3m2Jg1PXAu/20261218-1797558397858-1697477754107832443-g2818417892742433768-8f7ca18ed4dda02dd01ba965ae0f7764.jpg.avif?w=1200&ssl=1&quality=75" alt="党和国家领导、前领导人前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMzRVW8Em0IIcWRzb8xJiqlVPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPaIfHHVjriOImvfP31ysDbL7JIJmzbM4w__lZCrz5iJIGP2nl-WtECq3m2Jg1PXAu%2F20261218-1797558397858-1697477754107832443-g2818417892742433768-8f7ca18ed4dda02dd01ba965ae0f7764.jpg.avif&q=75" alt="党和国家领导、前领导人前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。"></div>
 
 党和国家领导、前领导人前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMFeOhjvRE_NHhKigi-R1XJFPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DP6WRFTzOKdqYn3NSQ5_FjfKMBCZsZwbNNS1_iZNueAwocJdNhhwgxwXeClC8kagWi/20261218-1797557671967-1697477754107832443-g2818417892742433768-a411498b75a46be77276af9fcd88d79f.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMFeOhjvRE_NHhKigi-R1XJFPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DP6WRFTzOKdqYn3NSQ5_FjfKMBCZsZwbNNS1_iZNueAwocJdNhhwgxwXeClC8kagWi%2F20261218-1797557671967-1697477754107832443-g2818417892742433768-a411498b75a46be77276af9fcd88d79f.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMeaTR88ODqk76lMvw5exJWlPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPCL3aHGTswy24V2kS2EddFZq3eb2AgrVyhSkADknk3bou95arkfiWInnOgaP1zqzq/20261218-1797558397886-1697477754107832443-g2818417892742433768-f93c6102ee8f5e4cc62681dd5ea1f2cb.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMeaTR88ODqk76lMvw5exJWlPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPCL3aHGTswy24V2kS2EddFZq3eb2AgrVyhSkADknk3bou95arkfiWInnOgaP1zqzq%2F20261218-1797558397886-1697477754107832443-g2818417892742433768-f93c6102ee8f5e4cc62681dd5ea1f2cb.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMgcEdo_ubhZl0nulUo8sojFPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPiTTMLYcE5NlRjb0zAYiZ59juOXlbRZ8dk_jqBlyyDT-lFxmtcbCJ7IeYM3ix7KlV/20261218-1797557671922-1697477754107832443-g2818417892742433768-d8b2d268f71c83694950ad5e11c0119a.jpg.avif?w=1200&ssl=1&quality=75" alt="越南祖国阵线中央委员会代表缅怀各位英雄烈士。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMgcEdo_ubhZl0nulUo8sojFPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPiTTMLYcE5NlRjb0zAYiZ59juOXlbRZ8dk_jqBlyyDT-lFxmtcbCJ7IeYM3ix7KlV%2F20261218-1797557671922-1697477754107832443-g2818417892742433768-d8b2d268f71c83694950ad5e11c0119a.jpg.avif&q=75" alt="越南祖国阵线中央委员会代表缅怀各位英雄烈士。"></div>
 
 越南祖国阵线中央委员会代表缅怀各位英雄烈士。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMn_Ga0EZb7LqMtheFjzNjIVPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPGpEwER9GKYXew6ZBiZv_VrWhwLX-TyTwfAKnIgMXLOZF1Vl8ljj-LqcVLMAsg3DK/20261218-1797557671930-1697477754107832443-g2818417892742433768-654ae411db03fa91b44e8a44fc91c78a.jpg.avif?w=1200&ssl=1&quality=75" alt="中央军委、国防部代表团缅怀各位英雄烈士。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMn_Ga0EZb7LqMtheFjzNjIVPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPGpEwER9GKYXew6ZBiZv_VrWhwLX-TyTwfAKnIgMXLOZF1Vl8ljj-LqcVLMAsg3DK%2F20261218-1797557671930-1697477754107832443-g2818417892742433768-654ae411db03fa91b44e8a44fc91c78a.jpg.avif&q=75" alt="中央军委、国防部代表团缅怀各位英雄烈士。"></div>
 
 中央军委、国防部代表团缅怀各位英雄烈士。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMXVyNglExrjnpid8GoOl2dlPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPPE1Ni4TiXLJOfL1skXkNW_nijVKhTnta4rCaffeENzsslkF8jrWWgbu3KbqZcU-e/20261218-1797557671904-1697477754107832443-g2818417892742433768-87abebc65f231330a098b74f32600fcd.jpg.avif?w=1200&ssl=1&quality=75" alt="中央公安党委、公安部代表团缅怀各位英雄烈士。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMXVyNglExrjnpid8GoOl2dlPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPPE1Ni4TiXLJOfL1skXkNW_nijVKhTnta4rCaffeENzsslkF8jrWWgbu3KbqZcU-e%2F20261218-1797557671904-1697477754107832443-g2818417892742433768-87abebc65f231330a098b74f32600fcd.jpg.avif&q=75" alt="中央公安党委、公安部代表团缅怀各位英雄烈士。"></div>
 
 中央公安党委、公安部代表团缅怀各位英雄烈士。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMk_51QJvMUEHSj9ZopKzc7VPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPeUwtWvRbfuJXkWUsrf8KlujXcLjXHlmgIQ6zn3iXVklL68HhoDuS_LM7sLDhN8hb/20261218-1797557671880-1697477754107832443-g2818417892742433768-2fa724062046f3e18bcf6313fa2238e4.jpg.avif?w=1200&ssl=1&quality=75" alt="越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团缅怀各位英雄烈士。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMk_51QJvMUEHSj9ZopKzc7VPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPeUwtWvRbfuJXkWUsrf8KlujXcLjXHlmgIQ6zn3iXVklL68HhoDuS_LM7sLDhN8hb%2F20261218-1797557671880-1697477754107832443-g2818417892742433768-2fa724062046f3e18bcf6313fa2238e4.jpg.avif&q=75" alt="越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团缅怀各位英雄烈士。"></div>
 
 越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团缅怀各位英雄烈士。
 
@@ -248,7 +252,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 值此纪念全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月18日上午，越共中央委员会、国家主席、国会、政府代表团前往向胡志明主席陵敬献花圈和入陵瞻仰胡志明主席遗容，并在北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqlmHVH5xgT9VAS55-kg3JcJ_qCQ0WvAxDacU64z4HPug/anh.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqlmHVH5xgT9VAS55-kg3JcJ_qCQ0WvAxDacU64z4HPug%2Fanh.jpg.webp&q=75"></div>
 
 据越通社报道，越共中央总书记、国家主席苏林，越南政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦秀以及各位党和国家领导、前领导人参加活动。
 
@@ -272,7 +276,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 *2026-12-18 18:28｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmi5FFOxlcaH63-n428l2qGZ1TGy93AU7BPX0mvaV5CYVYlgCI9MLxt2cijogP-UVxwCP3bq25NQUxmfr-P6Of7TvpioAwCf9xxI-8zBXggG-aGge83fp4E1cCeX6I1DKd9p_BOTNoUcfFdyNdY5UGG992-sI-9-S6A4QU7Qu4_A/vnanet-potal-viet-nam-va-lhq-gap-go-bao-chi-truoc-them-hoi-nghi-kiem-diem-hiep-uoc-khong-pho-bien-vu-khi-hat-nhan.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmi5FFOxlcaH63-n428l2qGZ1TGy93AU7BPX0mvaV5CYVYlgCI9MLxt2cijogP-UVxwCP3bq25NQUxmfr-P6Of7TvpioAwCf9xxI-8zBXggG-aGge83fp4E1cCeX6I1DKd9p_BOTNoUcfFdyNdY5UGG992-sI-9-S6A4QU7Qu4_A%2Fvnanet-potal-viet-nam-va-lhq-gap-go-bao-chi-truoc-them-hoi-nghi-kiem-diem-hiep-uoc-khong-pho-bien-vu-khi-hat-nhan.jpg.webp&q=75"></div>
 
 当地时间12月17日，越南常驻联合国代表团团长杜雄越大使在题为“维护持久和平：防止冲突重演的领导力与伙伴关系”的高级别公开辩论会上指出，国家自主权、区域伙伴关系与和平文化是实现持久和平的基石。
 
@@ -296,7 +300,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 12月16日，越南第二军区烈士遗骸收集队在老挝北部乌多姆赛省驻地举行追悼仪式，护送14具在老挝执行崇高国际任务时英勇牺牲的越南志愿军和专家烈士遗骸回国。移交仪式后，车队经西庄国际口岸入境，将烈士遗骸送往奠边省清那乡宗考（Tông Khao）烈士陵园安葬。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqhn7GNt0-hwOiIAi7tADAZb-uq9uQC1S5SYISyZ-S9rv3rgVGT0ebMpHZllEl_AyNLHVUiAaEnsbOEP4G02AOOWLSgKLSmecuUaWyZcXZJPxhBt-7dpGE0BSVUoN8CcR-d6pntOfPULELx6UJZsUaQdVUXfP7-5Ezr2kz9HZPFvg/vnanet-potal-dien-bien-to-chuc-truy-dieu-va-an-tang-34-hai-cot-liet-si-tai-nghia-trang-liet-si-tong-khao.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqhn7GNt0-hwOiIAi7tADAZb-uq9uQC1S5SYISyZ-S9rv3rgVGT0ebMpHZllEl_AyNLHVUiAaEnsbOEP4G02AOOWLSgKLSmecuUaWyZcXZJPxhBt-7dpGE0BSVUoN8CcR-d6pntOfPULELx6UJZsUaQdVUXfP7-5Ezr2kz9HZPFvg%2Fvnanet-potal-dien-bien-to-chuc-truy-dieu-va-an-tang-34-hai-cot-liet-si-tai-nghia-trang-liet-si-tong-khao.jpg.webp&q=75"></div>
 
 据越通社报道，这是2026年老挝北部地区开展的第二批烈士遗骸迎回活动，此前于5月26日迎回了首批9具遗骸。自500个昼夜行动启动以来，该收集队已搜寻、迁掘并护送33具烈士遗骸回国，其中4具已确认完整身份和籍贯。
 
@@ -316,7 +320,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 1946年12月19日，越南全国范围内爆发了抗击法国殖民侵略者的战争，开启了保卫民族独立的长期抗战。奋起保卫祖国的决心背后，不仅有党和政府的意志，还有广大人民群众团结起来的力量。这一力量是在越盟阵线、各救国会以及后来的越南国民联合会（简称越联会）动员、团结和组织爱国力量的过程中逐步形成并得到巩固的。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqhn7GNt0-hwOiIAi7tADAZQ5Jr1bWFxcwEKD-Lo6D6Y6vHqT9pmbvjBd0hG2YbIo0xGs9TtPuR-3ntdsQ36cKDSPjOnuAZ5AEqJAGTcIdH9vGNobyw_ffSbDLqTh8WcFyX1-Hsfjs9U_TL5y_7406ZKW_sMV9Z9xNXITa6Kjja1qLO3YGFgzJJYDMu9lAENJw/vnanet-potal-80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-tu-khat-vong-doc-lap-hoa-binh-den-khat-vong-phat-trien.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqhn7GNt0-hwOiIAi7tADAZQ5Jr1bWFxcwEKD-Lo6D6Y6vHqT9pmbvjBd0hG2YbIo0xGs9TtPuR-3ntdsQ36cKDSPjOnuAZ5AEqJAGTcIdH9vGNobyw_ffSbDLqTh8WcFyX1-Hsfjs9U_TL5y_7406ZKW_sMV9Z9xNXITa6Kjja1qLO3YGFgzJJYDMu9lAENJw%2Fvnanet-potal-80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-tu-khat-vong-doc-lap-hoa-binh-den-khat-vong-phat-trien.jpg.webp&q=75"></div>
 
 在革命政权尚处于初创阶段、国家面临重重困难的背景下，各阵线组织在扩大全民团结、巩固革命政权的政治和社会基础、动员人民参与国家建设和保卫事业方面发挥了重要作用。
 
@@ -352,7 +356,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 12月18日上午，胡志明市重大节日纪念活动组委会在支棱公园举行纪念全国抗战日80周年（1946年12月19日—2026年12月19日）图片展开幕式。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTofxnNJiNKD5oNg4tQH42pTAV6h95euv2907erlwt6uhIkc6JyUikGVIPGmPctkmhk1eziNZrG1DN5nGD94L_19QpFFD7Xt4YTjqc9n6xG0k14M0OLO_PTVC7D9AxPu9Wg/ttxvn-tp-ho-chi-minh-trien-lam-anh-ky-niem-80-nam-ngay-toan-quoc-khang-chien.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTofxnNJiNKD5oNg4tQH42pTAV6h95euv2907erlwt6uhIkc6JyUikGVIPGmPctkmhk1eziNZrG1DN5nGD94L_19QpFFD7Xt4YTjqc9n6xG0k14M0OLO_PTVC7D9AxPu9Wg%2Fttxvn-tp-ho-chi-minh-trien-lam-anh-ky-niem-80-nam-ngay-toan-quoc-khang-chien.jpg.webp&q=75"></div>
 
 据越通社报道，图片展按3个主题展出195张图片，再现了民族争取独立、保卫祖国的辉煌历史篇章，生动刻画了新时代自力更生、自强不息的意志以及建设发展国家的渴望。
 
@@ -374,7 +378,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 12月17日，2026年越南—以色列战略技术机构和企业对接会以线上形式举行，会场设在河内和特拉维夫。越南科技部副部长黎春定以及来自两国管理机构、研究院、企业、专家和投资基金的100多名代表参加。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpbvbFuLqxy2T7SZpna8lf7qYg5qkzps_kqBeYaZwRJkw/photo.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpbvbFuLqxy2T7SZpna8lf7qYg5qkzps_kqBeYaZwRJkw%2Fphoto.jpg.webp&q=75"></div>
 
 据越通社报道，研讨会由越南科技部与越南驻以色列大使馆联合举办，旨在加强科学技术和创新创意领域组织和企业的对接，同时在对两国发展具有重要意义的科技产业中寻找合作机会。
 
@@ -398,65 +402,23 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 
 ---
-### 从南部豪迈记忆到当今守护和平的责任
-
-*2026-12-18 11:58｜Nhan Dan Online*
-
-全国抗战日80年后，回望保卫独立、统一国家的斗争历程，我们愈发深刻领悟到和平的价值，以及守护先辈们以巨大牺牲换来的成果的责任。对于胡志明市而言，这份责任具有特殊意义，因为这里曾打响了抗击法国殖民者再次侵略的枪声，也铭刻着解放南方、统一国家事业的最终胜利。
-
-在争取和保卫民族独立的斗争历史中，西贡—堤岸—嘉定既是打响反击法国殖民者再次侵略第一枪的地方，也是铭刻解放南方、统一国家事业最终胜利的地方。
-
-1945年8月25日，西贡—堤岸—嘉定人民奋起夺取政权，与全国一道取得了八月革命的胜利。然而，刚刚赢得的独立很快面临严峻考验——尽管革命政权努力避免冲突，法国殖民者在英军支持下仍接连挑衅。1945年9月23日，南部区委决定发动抗战并电告中央。胡志明主席主持紧急会议，赞同这一主张；“南进”运动随即发起，以人力、物力支援南方。
-
-回顾南部抗战初期的气势，原越南军事历史研究院院长武光道少将、副教授、博士表示，当南部区委正在开会作出抗战决定时，外面数千名群众聚集起来，高呼：“决战！”体现这一精神的典型范例是坚守守语旗台的自卫战士们——尽管武器简陋，他们仍顽强战斗并牺牲至最后一人，绝不投降。南部军民的战斗有助于阻止法国殖民者速战速决的图谋，为全国准备力量、开展长期抗战创造了条件。
-
-在全国范围内，面对法国殖民者的侵略野心，1946年12月19日，胡志明主席发表《全国抗战号召书》，明确指出：“我们想要和平，我们必须忍让。但我们越忍让，法国殖民者越得寸进尺，因为他们决心再次掠夺我们的国家！”号召书鲜明表达了民族立场：渴望和平但坚决捍卫独立与自由；同时号召全民挺身而出，遵循全民、全面、长期、以自力更生为主的抗战路线保卫祖国。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBLXsiJZjRIplAPQeyTrun_H/2.jpg.avif?w=1200&ssl=1&quality=75" alt="2.jpg"></div><p align="center"><em>2.jpg</em></p>
-
-国会主席陈青敏在南圻起义86周年（1940年11月23日—2026年11月23日）之际，前往榕三岔口（Ngã Ba Giồng）国家历史遗迹敬香。（黎成 摄）
-
-历经九年艰苦奋战，西贡—堤岸—嘉定军民与全国一道取得了奠边府大捷和1954年《日内瓦协议》的胜利。在抗美救国战争中，西贡—嘉定继续成为重点战场。身处敌方核心地带，市党部始终坚持扎根人民，组织开展革命斗争运动。1966年7月17日，胡志明主席发表号召书，阐明了“没有什么比独立、自由更宝贵！”的真理。这一一贯思想通过1975年春季大捷化为现实。1975年4月30日后，这座城市步入了抚平战争创伤、恢复生产、稳定人民生活的历程。
-
-历经40年革新，胡志明市已成为全国重要的经济、金融、贸易和科技中心。在与平阳省和巴地头顿省合并后，城市发展空间进一步拓展，人口规模超过1,400万，集中了众多工业园区、出口加工区、高科技园区以及国际商贸枢纽，这对国防与安全任务提出了新的要求。
-
-胡志明市司令部司令武文田少将表示，市武装力量已主动参谋建议，将国防与安全要求纳入可持续发展规划，并与构建防御区紧密结合。城市发展、生产扩张和基础设施投资始终与在和平时期巩固全民国防阵势和人民安全阵势同步推进。
-
-“早保卫、远保卫”祖国的要求，还赋予胡志明市在融入国际进程中应对非传统安全挑战的任务。由于生产、进出口和金融活动高度集中，该市易受世界经济波动、供应链中断以及数据安全风险、网络犯罪、金融诈骗等数字化转型伴生风险的冲击。因此，除提升管理能力和专业人才素质外，还需加强国家机关、武装力量、企业与培训机构之间的协同配合，并为民众普及风险防范技能。此前抗击新冠疫情的实践彰显了武装力量在保护人民中的重要作用，以及主动筹备资源、从基层处置复杂情况的必要性。
-
-在构建全民国防体系中，市武装力量注重提升民兵自卫队和预备役部队质量，加强国防安全教育；同时大力推进群众工作，关爱优抚家庭，帮扶困难群众，并与渔民同行，支持渔民远海捕捞、坚守海域。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBJnL1T4i49X6EXaM_RZkyo8/3.jpg.avif?w=1200&ssl=1&quality=75" alt="3.jpg"></div><p align="center"><em>3.jpg</em></p>
-
-胡志明市武装力量出动开展训练。（黎成 摄）
-
-越共中央政治局2026年5月19日颁布的关于在新时代建设和发展胡志明市的第09-NQ/TW号决议明确提出，到2075年将胡志明市建设成为全球化、智慧、现代、全面发展的城市，并与稳固国防安全紧密结合，以人民为中心和受益主体。
-
-胡志明主席生前曾指出：“如果国家独立了，而人民却不能享受自由与幸福，那么独立也就没有任何意义。”人民的幸福始终是革命事业的最高目标。今天守护和平，正是守护国家发展的条件，让一代又一代越南人民在先辈赢得的独立根基上创造日益美好的生活。（完）
-
-標籤：南部抗战、胡志明市、军事历史、胡志明主席、渴望和平、法国殖民地、'南部抗战、法国殖民地'
-
-
----
-### 《人民报》社开通第57号决议专题网页：推动科技和数字化转型成为发展动力
+### 越南共同主持2026年防范流行病国际日专题讨论会
 
 *2026-12-18 20:46｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7garjL0_LaW2cEiw_fwa3YHWLIJUD61C8ybQu5xM5i8eQ/1812nhandan.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
 
-为深入宣传和推动落实越共中央政治局关于科技、创新和国家数字化转型突破性发展的第57-NQ/TW号决议，《人民报》社正式开通网址为nq57.nhandan.vn的专题网页，将深度政论内容与现代交互技术应用相结合。
+越南常驻联合国代表团与亚美尼亚、文莱、马来西亚常驻联合国代表团以及世界卫生组织（WHO）和联合国基金会日前在美国纽约共同举办专题讨论会，纪念防范流行病国际日（12月27日）。出席讨论会的有各国大使及代表团代表、联合国经社部主管政策协调的助理秘书长比约格·桑德谢尔（Bjørg Sandkjær）、大流行防范和应对独立小组成员迈克尔·卡扎奇金（Michel Kazatchkine）以及联合国部分机构代表。
 
-《人民报》社立足党的机关报职责，建设该专题网页，旨在打造集中、权威且具有深度的信息平台，全面介绍决议提出的观点、目标、任务和举措，同时反映决议落实进程以及科技、创新和数字化转型领域的实践模式、创新举措和突出成果。
+据越通社驻纽约记者报道，越南常驻联合国代表团团长杜雄越大使在开幕致辞中表示，COVID-19疫情带来的教训表明，疾病预防工作至关重要，特别是提前做好准备、整个政治体系积极参与以及弘扬国际团结精神。这些经验至今仍具有重要价值，尤其是在多种传染病仍在世界各地持续蔓延的背景下。杜雄越大使高度评价联合国过去一年取得的成果，其中包括联合国大会于2026年10月通过关于预防、准备和应对流行病的政治宣言，确认将加强卫生体系、加大疾病预防投入以及开展协调合作以确保紧急援助资源作为优先事项。
 
-专题网页的一大亮点是智能查询系统，帮助用户快速获取与决议相关的文件和内容。特别是，专题网页集成了人工智能助手（AI助手），使信息检索、问答和信息利用更加便捷。
+与会代表高度评价越南提出设立国际防范流行病日的倡议，认为尽管已有有效疫苗，但世界许多地区仍有传染病肆虐。因此今年的纪念活动具有切实意义。多国代表和卫生领域专家强调，应将疾病预防支出视为对人民健康和经济稳定的长期投资。COVID-19疫情的经验表明，紧急状态结束后，各方的关注度和资金支持往往会减少。一些代表建议，应将疾病预防工作纳入年度计划和预算，以维持疫苗接种、疾病监测，并为民众从预防阶段开始参与创造条件。
 
-专题网页设有决议全文、焦点视频、论坛、AI问答和民意调查等多个栏目。数据、多媒体内容与人工智能的结合，有助于形成更加灵活、更贴近公众的政策信息获取新方式。
+各国强调国际团结精神以及多边合作在分享经验、动员资源和支持发展中国家方面的作用。从长远来看，一些代表赞成预先就资金来源和拨款条件达成一致，以便各国在疫情暴发时能够立即获得援助；同时建议研究全球公共投资模式，即各国根据自身能力作出贡献，并根据实际需求获取资源。
 
-专题网页致力于成为连接党的方针政策与实践活动的桥梁，以及政策制定者、专家、科研人员、企业和民众之间的纽带，助力弘扬创新精神，推动认知与行动。
+2020年12月，在COVID-19疫情期间，联合国大会协商一致通过第75/27号决议，确定每年12月27日为国际防范流行病日，旨在提高认识、分享经验并推动该领域的国际合作。这一倡议由越南与加拿大、尼日尔、圣文森特和格林纳丁斯、塞内加尔和西班牙共同提出，共有114个国家共同发起该决议草案。（完）
 
-《人民报》社在2026年新闻媒体数字化转型成熟度评估中位居首位。第57号决议专题网页的开通，进一步彰显了《人民报》社在技术应用、政治宣传方式创新以及数字时代政论新闻产品开发方面的先锋作用。（完）
-
-標籤：《人民报》社、专题网页、第57号决议、'《人民报》社、第57号决议'
+標籤：防范流行病国际日、越南、WHO、COVID-19、'防范流行病国际日、COVID-19'
 
 
 ---
@@ -464,7 +426,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 *2026-12-18 20:45｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHS7OhFNR0AzeQTQ2n3PZkHweybKfnrnTrkgUi9y485bakPvRs8a6SkyzwtuSTSmavURxrIUCgjtn5hKlYk9Us74p49U-gOpUslJaqdiEAERA/191140-191139-191131-cac-dai-bieu-nhan-nut-thong-quan-11360118.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHS7OhFNR0AzeQTQ2n3PZkHweybKfnrnTrkgUi9y485bakPvRs8a6SkyzwtuSTSmavURxrIUCgjtn5hKlYk9Us74p49U-gOpUslJaqdiEAERA%2F191140-191139-191131-cac-dai-bieu-nhan-nut-thong-quan-11360118.jpg.webp&q=75"></div>
 
 12月18日，越南高平省里国乡与中国广西壮族自治区崇左市及大新县政府在854—855号界碑区域联合举行货物通关仪式，正式启用里板（越南）—硕龙（中国）双边口岸所属的板孔（Bản Khoòng）—岩应通道。
 
@@ -494,7 +456,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 历史性转折真正始于1986年越南共产党第六次全国代表大会。随着经济社会发展理念和政策发生深刻变化，对旅游业作用和地位的认识也逐步发生根本性转变。值得关注的是，政府于1992年10月重新设立旅游总局，并于1993年6月22日颁布关于革新旅游业管理和发展的第45/CP号决议。这标志着越南旅游业迈入新发展阶段的重要开端，旅游业由此被确定为国家经济社会发展战略中的重要经济产业。从此，越南旅游业逐步从以接待服务为主转向按照市场机制开展经营活动，主动对外开放，积极融入国际社会。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nGg2LsN_Sxaw1rVmfZHJaNluMIe008M-mPR3d7HCp2lK/du-lich.jpg.avif?w=1200&ssl=1&quality=75" alt="越南旅游业的法律体系、发展战略、规划和政策日益健全。（庄英 摄）"></div><p align="center"><em>越南旅游业的法律体系、发展战略、规划和政策日益健全。（庄英 摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nGg2LsN_Sxaw1rVmfZHJaNluMIe008M-mPR3d7HCp2lK%2Fdu-lich.jpg.avif&q=75" alt="越南旅游业的法律体系、发展战略、规划和政策日益健全。（庄英 摄）"></div><p align="center"><em>越南旅游业的法律体系、发展战略、规划和政策日益健全。（庄英 摄）</em></p>
 
 在革新发展方针指引下，越南旅游业的法律体系、发展战略、规划和政策不断健全完善，逐步形成更加协调统一的体系。其间，一系列重要政策文件相继出台，包括1999年《旅游法令》、2005年《旅游法》、2017年《旅游法》等。值得注意的是，2017年1月16日，越共中央政治局颁布第08-NQ/TW号决议，提出推动旅游业发展成为国民经济支柱产业。这一决议在发展理念上实现重大突破，将旅游业定位为带动其他多个行业和领域发展的重要动力。
 
@@ -506,13 +468,13 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 从越南旅游业40年的革新历程可以看到，发展理念和体制机制的不断创新与完善，推动越南旅游业市场规模和增长质量实现了前所未有的跨越。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nLP2qYyWM4Y8GhR90nVc7VNv6d71ApkjHa8nivcoUa27/don-khach.jpg.avif?w=1200&ssl=1&quality=75" alt="去年12月15日，越南隆重举行仪式，迎接2025年赴越旅游的第2000万名国际游客。（越南国家旅游局旅游信息中心供图）"></div><p align="center"><em>去年12月15日，越南隆重举行仪式，迎接2025年赴越旅游的第2000万名国际游客。（越南国家旅游局旅游信息中心供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nLP2qYyWM4Y8GhR90nVc7VNv6d71ApkjHa8nivcoUa27%2Fdon-khach.jpg.avif&q=75" alt="去年12月15日，越南隆重举行仪式，迎接2025年赴越旅游的第2000万名国际游客。（越南国家旅游局旅游信息中心供图）"></div><p align="center"><em>去年12月15日，越南隆重举行仪式，迎接2025年赴越旅游的第2000万名国际游客。（越南国家旅游局旅游信息中心供图）</em></p>
 
 1990年，在革新开放初期，越南旅游业接待的国际游客仅有25万人次。然而，仅4年后，1994年国际游客接待量便突破100万人次，随后于2010年突破500万人次。特别，2011年至2019年，越南旅游业迎来增长最快的时期，国际游客接待量从600多万人次增至1800万人次，国内游客接待量从3000万人次增至8500万人次，旅游总收入达到755万亿越盾。
 
 此后，全球旅游业遭遇新冠疫情前所未有的冲击，越南旅游业的增长势头也因此中断。国际旅游市场几乎陷入停滞，但国内旅游市场发挥了“战略支撑”作用，成为支撑整个行业渡过难关的重要力量。2022年3月，越南旅游业重新开放，并通过实施多项旅游刺激措施以及采取更加开放、灵活的签证政策，迅速恢复并实现突破性增长。此外，越南旅游行政管理机构也得到进一步调整和完善，自2023年7月1日起正式重组为越南国家旅游局。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nJnmomYIB-_8XxYkBW6w8zFZ_0Qy3LjBW5mSdqRXb8m8/ky-luc.jpg.avif?w=1200&ssl=1&quality=75" alt="近年来，越南旅游业国际游客接待量屡创新高。（庄英 摄）"></div><p align="center"><em>近年来，越南旅游业国际游客接待量屡创新高。（庄英 摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nJnmomYIB-_8XxYkBW6w8zFZ_0Qy3LjBW5mSdqRXb8m8%2Fky-luc.jpg.avif&q=75" alt="近年来，越南旅游业国际游客接待量屡创新高。（庄英 摄）"></div><p align="center"><em>近年来，越南旅游业国际游客接待量屡创新高。（庄英 摄）</em></p>
 
 2025年12月15日，越南文化、体育与旅游部在富国国际机场隆重举行仪式，迎接2025年赴越旅游的第2000万名国际游客，创下越南旅游业发展史上一个辉煌而难忘的里程碑。
 
@@ -520,7 +482,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 除了游客规模和旅游收入不断增长外，越南旅游基础设施面貌也发生了翻天覆地的变化。如今，从北到南，全国各地都建成了一批大型综合度假区和现代化娱乐综合体，机场及国际邮轮客运港口等基础设施也不断得到完善。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nDLfiJagUm2rS2qgcsF7U-LGGfHJPt5CkmkaJldvACjt/ha-tang.jpg.avif?w=1200&ssl=1&quality=75" alt="随着游客规模不断扩大、旅游收入持续增长，越南旅游基础设施面貌也发生了巨大变化。（庄英 摄）"></div><p align="center"><em>随着游客规模不断扩大、旅游收入持续增长，越南旅游基础设施面貌也发生了巨大变化。（庄英 摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nDLfiJagUm2rS2qgcsF7U-LGGfHJPt5CkmkaJldvACjt%2Fha-tang.jpg.avif&q=75" alt="随着游客规模不断扩大、旅游收入持续增长，越南旅游基础设施面貌也发生了巨大变化。（庄英 摄）"></div><p align="center"><em>随着游客规模不断扩大、旅游收入持续增长，越南旅游基础设施面貌也发生了巨大变化。（庄英 摄）</em></p>
 
 据越南国家旅游局统计，越南旅游住宿设施已从1990年的350家增至2025年的4万多家，客房总数达70万间，其中包括数百家达到四至五星级标准的酒店，以及众多全球知名酒店管理品牌。旅游基础设施日益完善，朝着更加协调、专业和现代化的方向发展，使越南逐渐成为吸引高消费能力游客和全球超高净值人群的潜力旅游目的地，进一步吸引高端游客群体和国际大型活动。
 
@@ -532,7 +494,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 越南旅游业不断提升专业化水平，在目的地管理、服务质量、产品多样化以及宣传推广方式创新等方面持续改进，越南旅游品牌的国际影响力日益扩大。从20世纪80年代末一个因贫困和战争而鲜为人知的旅游目的地，到如今以“越南——永恒之美”为旅游宣传口号、“S”字形国土形象广为国际社会所熟知，越南旅游业的国际知名度和影响力已显著提升。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nF-s1D6X0oko0PFtu_iuyz49xZO055gXqirkrh0y5dtP/trai-nghiem.jpg.avif?w=1200&ssl=1&quality=75" alt="越南不断开发新的旅游产品，充分发挥各地独特优势，彰显旅游目的地特色与魅力。（庄英 摄）"></div><p align="center"><em>越南不断开发新的旅游产品，充分发挥各地独特优势，彰显旅游目的地特色与魅力。（庄英 摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nF-s1D6X0oko0PFtu_iuyz49xZO055gXqirkrh0y5dtP%2Ftrai-nghiem.jpg.avif&q=75" alt="越南不断开发新的旅游产品，充分发挥各地独特优势，彰显旅游目的地特色与魅力。（庄英 摄）"></div><p align="center"><em>越南不断开发新的旅游产品，充分发挥各地独特优势，彰显旅游目的地特色与魅力。（庄英 摄）</em></p>
 
 近年来，越南旅游业屡获世界旅游大奖（World Travel Awards）多个重要奖项，包括“世界最佳遗产旅游目的地”“亚洲最佳旅游目的地”“亚洲最佳文化旅游目的地”“亚洲最佳美食旅游目的地”等。河内、岘港、胡志明市、富国岛、宁平等越南多个知名旅游目的地也频频获得地区和世界级荣誉，并入选国际知名旅游专业网站和权威旅游杂志的评选榜单。
 
@@ -550,7 +512,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 *2026-12-18 18:28｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmi5FFOxlcaH63-n428l2qMAw9tN9bStMnJGwJNwneHgyk2AnlLTfi1mFY-26FOEGy96gk5duRKIJR8gFjZ1DW/vnanet-potal-gms-28-dien-dan-chinh-quyen-dia-phuong.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmi5FFOxlcaH63-n428l2qMAw9tN9bStMnJGwJNwneHgyk2AnlLTfi1mFY-26FOEGy96gk5duRKIJR8gFjZ1DW%2Fvnanet-potal-gms-28-dien-dan-chinh-quyen-dia-phuong.jpg.webp&q=75"></div>
 
 尽管外部变化难以预料，2026年越南经济仍保持令人瞩目的增长势头。亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨（Scott Roberts）近日接受越通社记者采访时，就2026年越南增长成果、2027年前景及今后需优先推进的改革分享了看法。
 
@@ -726,13 +688,35 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 
 ---
+### 《人民报》社开通第57号决议专题网页：推动科技和数字化转型成为发展动力
+
+*2026-12-18 20:46｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7garjL0_LaW2cEiw_fwa3YHWLIJUD61C8ybQu5xM5i8eQ%2F1812nhandan.jpg.webp&q=75"></div>
+
+为深入宣传和推动落实越共中央政治局关于科技、创新和国家数字化转型突破性发展的第57-NQ/TW号决议，《人民报》社正式开通网址为nq57.nhandan.vn的专题网页，将深度政论内容与现代交互技术应用相结合。
+
+《人民报》社立足党的机关报职责，建设该专题网页，旨在打造集中、权威且具有深度的信息平台，全面介绍决议提出的观点、目标、任务和举措，同时反映决议落实进程以及科技、创新和数字化转型领域的实践模式、创新举措和突出成果。
+
+专题网页的一大亮点是智能查询系统，帮助用户快速获取与决议相关的文件和内容。特别是，专题网页集成了人工智能助手（AI助手），使信息检索、问答和信息利用更加便捷。
+
+专题网页设有决议全文、焦点视频、论坛、AI问答和民意调查等多个栏目。数据、多媒体内容与人工智能的结合，有助于形成更加灵活、更贴近公众的政策信息获取新方式。
+
+专题网页致力于成为连接党的方针政策与实践活动的桥梁，以及政策制定者、专家、科研人员、企业和民众之间的纽带，助力弘扬创新精神，推动认知与行动。
+
+《人民报》社在2026年新闻媒体数字化转型成熟度评估中位居首位。第57号决议专题网页的开通，进一步彰显了《人民报》社在技术应用、政治宣传方式创新以及数字时代政论新闻产品开发方面的先锋作用。（完）
+
+標籤：《人民报》社、专题网页、第57号决议、'《人民报》社、第57号决议'
+
+
+---
 ### 完成ART谈判：为越美全面战略伙伴关系注入新动力
 
 *2026-12-18 18:28｜Nhan Dan Online*
 
 河内律师协会经济问题咨询专家张光勇律师日前就越南和美国签署关于结束《互惠、公平和平衡贸易协定》（ART）谈判的联合声明后所带来的价值和机遇接受了越通社记者采访。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrCO2y0RqvLq_FDMnXj-0kmQRjDPtZ3zwHzjgEtsH_dUfOZS5iee-HMG3vthWf8nNceQ7eLTZ5qgOcH71XJjh1u/9ae6d897-c2cd-425e-a658-9e9e25d6b3de.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrCO2y0RqvLq_FDMnXj-0kmQRjDPtZ3zwHzjgEtsH_dUfOZS5iee-HMG3vthWf8nNceQ7eLTZ5qgOcH71XJjh1u%2F9ae6d897-c2cd-425e-a658-9e9e25d6b3de.jpg.webp&q=75"></div>
 
 张光勇律师认为，结束谈判体现了越南在双方利益存在重大分歧的情况下维持对话、寻求共识的能力，也体现了越南的坚持和说服能力。这一成果使双方于2023年9月10日确立的全面战略伙伴关系得到具体落实。
 
@@ -862,6 +846,46 @@ TNG投资与贸易股份公司常务副董事长阮文时表示：“今后，TN
 
 
 ---
+### 从南部豪迈记忆到当今守护和平的责任
+
+*2026-12-18 11:58｜Nhan Dan Online*
+
+全国抗战日80年后，回望保卫独立、统一国家的斗争历程，我们愈发深刻领悟到和平的价值，以及守护先辈们以巨大牺牲换来的成果的责任。对于胡志明市而言，这份责任具有特殊意义，因为这里曾打响了抗击法国殖民者再次侵略的枪声，也铭刻着解放南方、统一国家事业的最终胜利。
+
+在争取和保卫民族独立的斗争历史中，西贡—堤岸—嘉定既是打响反击法国殖民者再次侵略第一枪的地方，也是铭刻解放南方、统一国家事业最终胜利的地方。
+
+1945年8月25日，西贡—堤岸—嘉定人民奋起夺取政权，与全国一道取得了八月革命的胜利。然而，刚刚赢得的独立很快面临严峻考验——尽管革命政权努力避免冲突，法国殖民者在英军支持下仍接连挑衅。1945年9月23日，南部区委决定发动抗战并电告中央。胡志明主席主持紧急会议，赞同这一主张；“南进”运动随即发起，以人力、物力支援南方。
+
+回顾南部抗战初期的气势，原越南军事历史研究院院长武光道少将、副教授、博士表示，当南部区委正在开会作出抗战决定时，外面数千名群众聚集起来，高呼：“决战！”体现这一精神的典型范例是坚守守语旗台的自卫战士们——尽管武器简陋，他们仍顽强战斗并牺牲至最后一人，绝不投降。南部军民的战斗有助于阻止法国殖民者速战速决的图谋，为全国准备力量、开展长期抗战创造了条件。
+
+在全国范围内，面对法国殖民者的侵略野心，1946年12月19日，胡志明主席发表《全国抗战号召书》，明确指出：“我们想要和平，我们必须忍让。但我们越忍让，法国殖民者越得寸进尺，因为他们决心再次掠夺我们的国家！”号召书鲜明表达了民族立场：渴望和平但坚决捍卫独立与自由；同时号召全民挺身而出，遵循全民、全面、长期、以自力更生为主的抗战路线保卫祖国。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBLXsiJZjRIplAPQeyTrun_H%2F2.jpg.avif&q=75" alt="2.jpg"></div><p align="center"><em>2.jpg</em></p>
+
+国会主席陈青敏在南圻起义86周年（1940年11月23日—2026年11月23日）之际，前往榕三岔口（Ngã Ba Giồng）国家历史遗迹敬香。（黎成 摄）
+
+历经九年艰苦奋战，西贡—堤岸—嘉定军民与全国一道取得了奠边府大捷和1954年《日内瓦协议》的胜利。在抗美救国战争中，西贡—嘉定继续成为重点战场。身处敌方核心地带，市党部始终坚持扎根人民，组织开展革命斗争运动。1966年7月17日，胡志明主席发表号召书，阐明了“没有什么比独立、自由更宝贵！”的真理。这一一贯思想通过1975年春季大捷化为现实。1975年4月30日后，这座城市步入了抚平战争创伤、恢复生产、稳定人民生活的历程。
+
+历经40年革新，胡志明市已成为全国重要的经济、金融、贸易和科技中心。在与平阳省和巴地头顿省合并后，城市发展空间进一步拓展，人口规模超过1,400万，集中了众多工业园区、出口加工区、高科技园区以及国际商贸枢纽，这对国防与安全任务提出了新的要求。
+
+胡志明市司令部司令武文田少将表示，市武装力量已主动参谋建议，将国防与安全要求纳入可持续发展规划，并与构建防御区紧密结合。城市发展、生产扩张和基础设施投资始终与在和平时期巩固全民国防阵势和人民安全阵势同步推进。
+
+“早保卫、远保卫”祖国的要求，还赋予胡志明市在融入国际进程中应对非传统安全挑战的任务。由于生产、进出口和金融活动高度集中，该市易受世界经济波动、供应链中断以及数据安全风险、网络犯罪、金融诈骗等数字化转型伴生风险的冲击。因此，除提升管理能力和专业人才素质外，还需加强国家机关、武装力量、企业与培训机构之间的协同配合，并为民众普及风险防范技能。此前抗击新冠疫情的实践彰显了武装力量在保护人民中的重要作用，以及主动筹备资源、从基层处置复杂情况的必要性。
+
+在构建全民国防体系中，市武装力量注重提升民兵自卫队和预备役部队质量，加强国防安全教育；同时大力推进群众工作，关爱优抚家庭，帮扶困难群众，并与渔民同行，支持渔民远海捕捞、坚守海域。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBJnL1T4i49X6EXaM_RZkyo8%2F3.jpg.avif&q=75" alt="3.jpg"></div><p align="center"><em>3.jpg</em></p>
+
+胡志明市武装力量出动开展训练。（黎成 摄）
+
+越共中央政治局2026年5月19日颁布的关于在新时代建设和发展胡志明市的第09-NQ/TW号决议明确提出，到2075年将胡志明市建设成为全球化、智慧、现代、全面发展的城市，并与稳固国防安全紧密结合，以人民为中心和受益主体。
+
+胡志明主席生前曾指出：“如果国家独立了，而人民却不能享受自由与幸福，那么独立也就没有任何意义。”人民的幸福始终是革命事业的最高目标。今天守护和平，正是守护国家发展的条件，让一代又一代越南人民在先辈赢得的独立根基上创造日益美好的生活。（完）
+
+標籤：南部抗战、胡志明市、军事历史、胡志明主席、渴望和平、法国殖民地、'南部抗战、法国殖民地'
+
+
+---
 ### 越南外汇和黄金市场的相关信息【图表新闻】
 
 *2026-12-18 09:00｜更新：2026-12-18 10:50｜Nhan Dan Online*
@@ -875,58 +899,6 @@ TNG投资与贸易股份公司常务副董事长阮文时表示：“今后，TN
 2026年12月18日上午，越南国家银行所公布的越盾对美元的中心汇率为25725。
 
 標籤：越南外汇、黄金市场、越盾、越南国家银行、美元、中心汇率、'越南外汇、中心汇率'
-
-
----
-### 越共中央总书记、国家主席苏林出席国家主席办公厅2027年核心任务部署会议【组图】
-
-*2026-12-18 00:12｜更新：2026-12-18 01:35｜Nhan Dan Online*
-
-12月17日下午，越共中央总书记、国家主席苏林在河内出席国家主席办公厅2026年工作总结暨2027年核心任务部署会议。
-
-越共中央书记处书记、国家副主席武氏映春出席会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5kpO7TDRR6PxT9F2Vf6fH0%2F02.jpg.avif&q=75" alt="02.jpg"></div><p align="center"><em>02.jpg</em></p>
-
-国家主席办公厅2026年工作总结暨2027年核心任务部署会议现场。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5srt8-TLMTbAeDPYM-cMI-%2F03.jpg.avif&q=75" alt="03.jpg"></div><p align="center"><em>03.jpg</em></p>
-
-越共中央委员、国家主席办公厅主任黎庆海在会上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5usMX3bwEXvvBiB3Pa6ytL%2F04.jpg.avif&q=75" alt="04.jpg"></div><p align="center"><em>04.jpg</em></p>
-
-国家主席办公厅法律司司长阮越德在会上作报告。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh6x2FQK_DtZ-1ROPZ6611jV%2F05.jpg.avif&q=75" alt="05.jpg"></div><p align="center"><em>05.jpg</em></p>
-
-国家主席办公厅对外司司长阮武河黎在会上作报告。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5hd1LK2UN6OalP0WdfKXe3%2F06.jpg.avif&q=75" alt="06.jpg"></div><p align="center"><em>06.jpg</em></p>
-
-越共中央总书记、国家主席苏林在会上发表指导性讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5nwqcPFn_BjXMwCowAGzrc%2F07.jpg.avif&q=75" alt="07.jpg"></div><p align="center"><em>07.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5gRW6XxgZLU7evsopCpqMK%2F08.jpg.avif&q=75" alt="08.jpg"></div><p align="center"><em>08.jpg</em></p>
-
-国家副主席武氏映春向优秀集体和个人授予一级独立勋章和二级、三级劳动勋章。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh4DtA8fUJSR4x6jt0xjMAwL%2F09.jpg.avif&q=75" alt="09.jpg"></div><p align="center"><em>09.jpg</em></p>
-
-国家副主席武氏映春向国家主席办公厅授予政府总理的奖状。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjV1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75" alt="10.jpg"></div><p align="center"><em>10.jpg</em></p>
-
-国家主席办公厅主任黎庆海向优秀集体和个人授予政府总理的奖状。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVcq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75" alt="11.jpg"></div><p align="center"><em>11.jpg</em></p>
-
-国家主席办公厅副主任潘氏金莺在会上发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75" alt="12.jpg"></div><p align="center"><em>12.jpg</em></p>
-
-標籤：越共中央总书记、国家主席、苏林、国家主席办公厅、'越共中央总书记、国家主席办公厅'
 
 
 ---
@@ -1055,6 +1027,58 @@ TNG投资与贸易股份公司常务副董事长阮文时表示：“今后，TN
 莱州省委书记、省人民议会主席黎明银在总结讲话中要求各级党委、党组织向全省干部、党员和人民宣传、传达并深刻领会该决议。省人民委员会需要迅速成立省级2026至2030年阶段国家目标计划指导委员会；将决议的目标、指标、任务和措施具体化到五年和年度计划中；优先安排、整合、有效调动各种资源来落实。（完）
 
 標籤：莱州省、贫困、特困乡、'莱州省、特困乡'
+
+
+---
+### 越共中央总书记、国家主席苏林出席国家主席办公厅2027年核心任务部署会议【组图】
+
+*2026-12-18 00:12｜更新：2026-12-18 01:35｜Nhan Dan Online*
+
+12月17日下午，越共中央总书记、国家主席苏林在河内出席国家主席办公厅2026年工作总结暨2027年核心任务部署会议。
+
+越共中央书记处书记、国家副主席武氏映春出席会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5kpO7TDRR6PxT9F2Vf6fH0%2F02.jpg.avif&q=75" alt="02.jpg"></div><p align="center"><em>02.jpg</em></p>
+
+国家主席办公厅2026年工作总结暨2027年核心任务部署会议现场。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5srt8-TLMTbAeDPYM-cMI-%2F03.jpg.avif&q=75" alt="03.jpg"></div><p align="center"><em>03.jpg</em></p>
+
+越共中央委员、国家主席办公厅主任黎庆海在会上发表讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5usMX3bwEXvvBiB3Pa6ytL%2F04.jpg.avif&q=75" alt="04.jpg"></div><p align="center"><em>04.jpg</em></p>
+
+国家主席办公厅法律司司长阮越德在会上作报告。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh6x2FQK_DtZ-1ROPZ6611jV%2F05.jpg.avif&q=75" alt="05.jpg"></div><p align="center"><em>05.jpg</em></p>
+
+国家主席办公厅对外司司长阮武河黎在会上作报告。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5hd1LK2UN6OalP0WdfKXe3%2F06.jpg.avif&q=75" alt="06.jpg"></div><p align="center"><em>06.jpg</em></p>
+
+越共中央总书记、国家主席苏林在会上发表指导性讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5nwqcPFn_BjXMwCowAGzrc%2F07.jpg.avif&q=75" alt="07.jpg"></div><p align="center"><em>07.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5gRW6XxgZLU7evsopCpqMK%2F08.jpg.avif&q=75" alt="08.jpg"></div><p align="center"><em>08.jpg</em></p>
+
+国家副主席武氏映春向优秀集体和个人授予一级独立勋章和二级、三级劳动勋章。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh4DtA8fUJSR4x6jt0xjMAwL%2F09.jpg.avif&q=75" alt="09.jpg"></div><p align="center"><em>09.jpg</em></p>
+
+国家副主席武氏映春向国家主席办公厅授予政府总理的奖状。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjV1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75" alt="10.jpg"></div><p align="center"><em>10.jpg</em></p>
+
+国家主席办公厅主任黎庆海向优秀集体和个人授予政府总理的奖状。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVcq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75" alt="11.jpg"></div><p align="center"><em>11.jpg</em></p>
+
+国家主席办公厅副主任潘氏金莺在会上发表讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75" alt="12.jpg"></div><p align="center"><em>12.jpg</em></p>
+
+標籤：越共中央总书记、国家主席、苏林、国家主席办公厅、'越共中央总书记、国家主席办公厅'
 
 
 ---
@@ -1396,7 +1420,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 柬埔寨与美国12月16日在金边举行第五次公私对话，重点围绕扩大双边投资、精简贸易法规以及通过加强执法合作来应对网络诈骗等问题展开探讨。
 
-<div align="center"><img src="https://i3.wp.com/cdn.nhandan.vn/assets/web/styles/img/share_fb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
 
 越通社驻柬埔寨记者报道，柬埔寨副首相孙占托（Sun Chanthol）强调，柬美两国经贸关系日益发展，同时指出柬埔寨是首个与华盛顿签署《互惠贸易协定》（ART）的国家。他表示，柬方正优先发展高附加值领域，其中包括医疗设备和器械制造，旨在彰显其作为美国可靠供应链伙伴的地位。
 
@@ -1842,7 +1866,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1643.33点和239.75点。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToCMdrpLQZ9gearWUkzNGoOnJJN6TZHDGJFtfbzr6bYEA/chung-khoan.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToCMdrpLQZ9gearWUkzNGoOnJJN6TZHDGJFtfbzr6bYEA%2Fchung-khoan.png.webp&q=75"></div>
 
 2026年12月09日星期三 09:02
 
@@ -1878,7 +1902,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 温暖、多晴的气候以及基础设施和各类服务的发展，正为越南许多沿海目的地扩大客源市场、摆脱对季节的依赖以及提高旅游经济效益创造了条件。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrvM2iZmtIoUn4xjZfB2tAHyTJv1wVxwV5SS6Mf2Mnzn6QpNUTXwnc3_YHeYBVO3ek/tght-complex-day.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrvM2iZmtIoUn4xjZfB2tAHyTJv1wVxwV5SS6Mf2Mnzn6QpNUTXwnc3_YHeYBVO3ek%2Ftght-complex-day.png.webp&q=75"></div>
 
 每年最后几个月和次年年初，是越南南部许多沿海地区发挥温暖、多晴气候优势的时期，有利于吸引有休闲、避寒和体验娱乐活动需求的游客。
 
@@ -2026,7 +2050,7 @@ VinaCapital集团总经理兼创始股东唐林表示，旅游综合体现有320
 
 中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将于2026年12月20日至22日对越南进行工作访问。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpMqp91DzvwJPWnYLweJlPKqY_0A6c-2PqIDpSAQ3txjg/vuong-ho-ninh.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpMqp91DzvwJPWnYLweJlPKqY_0A6c-2PqIDpSAQ3txjg%2Fvuong-ho-ninh.jpg.webp&q=75"></div>
 
 2026年12月18日星期五 20:47
 
@@ -2044,7 +2068,7 @@ VinaCapital集团总经理兼创始股东唐林表示，旅游综合体现有320
 
 面向越南主办2027年亚太经合组织（APEC）会议，《人民报》在网址 apec2027.nhandan.vn 正式推出“2027年APEC越南”专题网页，致力于打造全面、现代、权威、实用的信息空间，伴随国家这一重要外交事件。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3Wp2TlCSOHK3ej4DbC2PqJ8J-EiPuD2kk4_qeYTS7rkw/1.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3Wp2TlCSOHK3ej4DbC2PqJ8J-EiPuD2kk4_qeYTS7rkw%2F1.jpg.webp&q=75"></div>
 
 越南主办2027年APEC会议具有特别重要的意义，不仅体现了越南的威望、地位，以及在地区和国际合作机制中日益主动、负责任的作用，也为向国际友人推介越南国家形象、风土人情、投资环境及发展潜力开辟了机遇。
 
@@ -2104,6 +2128,62 @@ VinaCapital集团总经理兼创始股东唐林表示，旅游综合体现有320
 
 
 ---
+### 越共中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
+
+*2026-12-15 11:01｜Nhan Dan Online*
+
+当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gMv6UDqJ-wPOaHdkFBUjq5hINO_nHFRakrwcfZ9Xz5GQ%2F1512lamphap.jpg.webp&q=75"></div>
+
+据越通社报道，苏林总书记、国家主席高度评价法国在国际事务和包括G20在内的多边机制中发挥的重要作用及作出的积极贡献。他表示，越南愿同法国一道，继续推动双边关系深入发展，尽快落实两国领导人达成的共识，并积极拓展符合两国共同利益和各自优势的务实合作。
+
+马克龙总统表示，法越关系保持良好发展势头，双方合作取得了积极务实的成果。他高度评价越南在国际事务中的地位和贡献，强调法国愿继续支持越南发展，与越南携手应对全球性挑战。
+
+双方一致同意，继续保持各层级、各渠道的密切沟通与交往，推动现有合作机制发挥实效。
+
+双方认为，科技是两国合作的重要领域，发展潜力广阔。苏林总书记、国家主席建议加强航空航天、高铁、矿产等领域的科研合作、技术转让和技术自主能力建设，同时及时解决合作项目推进过程中遇到的困难，确保项目顺利实施。
+
+在经贸领域，苏林总书记、国家主席对法国议会批准《越南与欧盟投资保护协定》（EVIPA）表示欢迎和赞赏，认为这将为越南、法国及欧盟企业深化投资合作创造更多机遇。双方还同意继续有效落实《越南与欧盟自由贸易协定》（EVFTA），推动双边贸易持续增长。
+
+两国领导人一致认为，应加快落实双方高层达成的各项承诺和协议，尽早将合作共识转化为具体成果，为两国人民和企业带来实实在在的利益。（完）
+
+標籤：苏林、马克龙、越法关系、二十国集团峰会、科技合作、经贸合作、投资保护协定、自由贸易协定、EVIPA、EVFTA
+
+
+---
+### 越共中央总书记、国家主席苏林出席二十国集团领导人峰会
+
+*2026-12-15 10:58｜Nhan Dan Online*
+
+应美国总统唐纳德·特朗普邀请，12月14日，越共中央总书记、国家主席苏林率领越南高级代表团在美国迈阿密出席2026年二十国集团（G20）领导人峰会首日活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ijOQl4ZN8rnqinWBgXNJqbWNyYlFQ74-beAk0E2WOxyw%2F1512trump-du.jpg.webp&q=75"></div>
+
+据越通社报道，本届峰会于12月14日至15日举行，由美国总统特朗普主持，G20成员国领导人及受邀嘉宾出席。峰会聚焦经济增长与繁荣，重点围绕激发增长动力、保障能源供应和鼓励创新三大优先事项展开，旨在探讨全球经济面临的重大问题，寻求释放资源潜力、提高生产率和增强经济韧性的解决方案。
+
+开幕式上，特朗普总统欢迎各国领导人及受邀嘉宾出席，并表示希望峰会围绕共同关心的全球性问题取得务实成果，进一步巩固各国友谊与伙伴关系。他指出，G20成员经济体的国内生产总值（GDP）约占全球的85%，在促进经济增长、改善民生和塑造人类繁荣与和平的未来方面具有巨大潜力。
+
+峰会还强调维护关键供应链、保障海上航行自由、安全和畅通的重要性，反对采取扰乱贸易的措施，并指出国际合作对于维护经济稳定与安全、帮助脆弱国家应对债务挑战具有重要意义。
+
+作为首位在峰会上发言的受邀国家元首，苏林总书记、国家主席指出，世界经济拥有巨大潜力，但受国际环境不稳定、缺乏监管的人工智能发展风险以及制度性壁垒等因素影响，增长正面临放缓压力。为此，他提出三项战略方向：
+
+一是加强战略谋划，营造有利于发展的国际环境。协调推进经济和金融政策，防止经济增长出现分化；坚持通过建设性对话和负责任的合作妥善处理分歧，共同开创繁荣未来；破除体制机制障碍，充分激发企业活力，更好发挥企业在推动经济增长和创新中的引领作用。
+
+二是以创新发展模式为重点，推动生产率提升、科技进步和创新驱动协同发展。积极培育数字经济、银发经济、太空经济、低空经济等新兴经济形态，充分释放新的经济增长空间和潜力。同时，增强国家自主发展能力，提升经济和供应链抵御风险、应对冲击的能力。
+
+三是充分发挥G20的资源优势和战略影响力，推动国际社会共同破解资源、人才和技术基础设施等方面的瓶颈制约；引导资本流向生产率较高的领域，促进知识开放共享，推动构建安全、多元的新型技术供应链，扩大各发展中国家的参与度，让科技革命成果惠及所有国家，实现共同繁荣。
+
+苏林总书记、国家主席强调，作为2027年APEC东道主，越南将把提高生产率作为首要任务，重点推进结构性改革、改善营商环境、数字化转型和创新，发展人力资源，支持私营部门。越南愿与G20成员国及国际社会一道，加强对话与合作，共同培育新的增长动力和增长周期，为各经济体、人民和企业带来切实利益。
+
+各国领导人高度评价苏林总书记、国家主席的发言，特别是其为新阶段G20合作提出的战略方向。
+
+苏林总书记、国家主席出席2026年G20领导人峰会，彰显了越南积极主动、全面深入融入国际社会的方针，体现了越南在多边机制中的责任担当和积极贡献，为加强国际对话与合作、携手应对全球经济挑战作出了贡献。（完）
+
+標籤：G20、全球经济增长、创新发展、数字经济、银发经济、太空经济、低空经济、国际合作、科技创新、供应链韧性
+
+
+---
 ### 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
 *2026-12-17 22:44｜更新：2026-12-18 01:33｜Nhan Dan Online*
@@ -2129,62 +2209,6 @@ VinaCapital集团总经理兼创始股东唐林表示，旅游综合体现有320
 阮明姮副部长强调，越南外交部愿意提供支持、创造便利条件，帮助俄勒冈州加强与越南各部委、地方和企业的联系，为推动越美全面战略伙伴关系不断深入、务实、高效发展作出贡献。（完）
 
 標籤：俄勒冈州、企业、投资、'俄勒冈州、投资'
-
-
----
-### 越共中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
-
-*2026-12-15 11:01｜Nhan Dan Online*
-
-当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gMv6UDqJ-wPOaHdkFBUjq5hINO_nHFRakrwcfZ9Xz5GQ/1512lamphap.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-据越通社报道，苏林总书记、国家主席高度评价法国在国际事务和包括G20在内的多边机制中发挥的重要作用及作出的积极贡献。他表示，越南愿同法国一道，继续推动双边关系深入发展，尽快落实两国领导人达成的共识，并积极拓展符合两国共同利益和各自优势的务实合作。
-
-马克龙总统表示，法越关系保持良好发展势头，双方合作取得了积极务实的成果。他高度评价越南在国际事务中的地位和贡献，强调法国愿继续支持越南发展，与越南携手应对全球性挑战。
-
-双方一致同意，继续保持各层级、各渠道的密切沟通与交往，推动现有合作机制发挥实效。
-
-双方认为，科技是两国合作的重要领域，发展潜力广阔。苏林总书记、国家主席建议加强航空航天、高铁、矿产等领域的科研合作、技术转让和技术自主能力建设，同时及时解决合作项目推进过程中遇到的困难，确保项目顺利实施。
-
-在经贸领域，苏林总书记、国家主席对法国议会批准《越南与欧盟投资保护协定》（EVIPA）表示欢迎和赞赏，认为这将为越南、法国及欧盟企业深化投资合作创造更多机遇。双方还同意继续有效落实《越南与欧盟自由贸易协定》（EVFTA），推动双边贸易持续增长。
-
-两国领导人一致认为，应加快落实双方高层达成的各项承诺和协议，尽早将合作共识转化为具体成果，为两国人民和企业带来实实在在的利益。（完）
-
-標籤：苏林、马克龙、越法关系、二十国集团峰会、科技合作、经贸合作、投资保护协定、自由贸易协定、EVIPA、EVFTA
-
-
----
-### 越共中央总书记、国家主席苏林出席二十国集团领导人峰会
-
-*2026-12-15 10:58｜Nhan Dan Online*
-
-应美国总统唐纳德·特朗普邀请，12月14日，越共中央总书记、国家主席苏林率领越南高级代表团在美国迈阿密出席2026年二十国集团（G20）领导人峰会首日活动。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ijOQl4ZN8rnqinWBgXNJqbWNyYlFQ74-beAk0E2WOxyw/1512trump-du.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-据越通社报道，本届峰会于12月14日至15日举行，由美国总统特朗普主持，G20成员国领导人及受邀嘉宾出席。峰会聚焦经济增长与繁荣，重点围绕激发增长动力、保障能源供应和鼓励创新三大优先事项展开，旨在探讨全球经济面临的重大问题，寻求释放资源潜力、提高生产率和增强经济韧性的解决方案。
-
-开幕式上，特朗普总统欢迎各国领导人及受邀嘉宾出席，并表示希望峰会围绕共同关心的全球性问题取得务实成果，进一步巩固各国友谊与伙伴关系。他指出，G20成员经济体的国内生产总值（GDP）约占全球的85%，在促进经济增长、改善民生和塑造人类繁荣与和平的未来方面具有巨大潜力。
-
-峰会还强调维护关键供应链、保障海上航行自由、安全和畅通的重要性，反对采取扰乱贸易的措施，并指出国际合作对于维护经济稳定与安全、帮助脆弱国家应对债务挑战具有重要意义。
-
-作为首位在峰会上发言的受邀国家元首，苏林总书记、国家主席指出，世界经济拥有巨大潜力，但受国际环境不稳定、缺乏监管的人工智能发展风险以及制度性壁垒等因素影响，增长正面临放缓压力。为此，他提出三项战略方向：
-
-一是加强战略谋划，营造有利于发展的国际环境。协调推进经济和金融政策，防止经济增长出现分化；坚持通过建设性对话和负责任的合作妥善处理分歧，共同开创繁荣未来；破除体制机制障碍，充分激发企业活力，更好发挥企业在推动经济增长和创新中的引领作用。
-
-二是以创新发展模式为重点，推动生产率提升、科技进步和创新驱动协同发展。积极培育数字经济、银发经济、太空经济、低空经济等新兴经济形态，充分释放新的经济增长空间和潜力。同时，增强国家自主发展能力，提升经济和供应链抵御风险、应对冲击的能力。
-
-三是充分发挥G20的资源优势和战略影响力，推动国际社会共同破解资源、人才和技术基础设施等方面的瓶颈制约；引导资本流向生产率较高的领域，促进知识开放共享，推动构建安全、多元的新型技术供应链，扩大各发展中国家的参与度，让科技革命成果惠及所有国家，实现共同繁荣。
-
-苏林总书记、国家主席强调，作为2027年APEC东道主，越南将把提高生产率作为首要任务，重点推进结构性改革、改善营商环境、数字化转型和创新，发展人力资源，支持私营部门。越南愿与G20成员国及国际社会一道，加强对话与合作，共同培育新的增长动力和增长周期，为各经济体、人民和企业带来切实利益。
-
-各国领导人高度评价苏林总书记、国家主席的发言，特别是其为新阶段G20合作提出的战略方向。
-
-苏林总书记、国家主席出席2026年G20领导人峰会，彰显了越南积极主动、全面深入融入国际社会的方针，体现了越南在多边机制中的责任担当和积极贡献，为加强国际对话与合作、携手应对全球经济挑战作出了贡献。（完）
-
-標籤：G20、全球经济增长、创新发展、数字经济、银发经济、太空经济、低空经济、国际合作、科技创新、供应链韧性
 
 
 ---
@@ -2216,7 +2240,7 @@ VinaCapital集团总经理兼创始股东唐林表示，旅游综合体现有320
 
 越南国会主席陈青敏12月17日下午在国会大厦会见了澳大利亚驻越南特命全权大使吉莉安·伯德（Gillian Bird）。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULeJH9V6Gn0oWVb7vsAu6gOctpb2Ofwm8Sob2CFCg6XZQ/20261217-dsc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULeJH9V6Gn0oWVb7vsAu6gOctpb2Ofwm8Sob2CFCg6XZQ%2F20261217-dsc.jpg.webp&q=75"></div>
 
 据越通社报道，会见中，国会主席陈青敏高度评价伯德大使为推动越澳两国全面战略伙伴关系发展作出的积极贡献，并祝愿伯德大使在越南履职期间取得更多成就。
 
@@ -2244,7 +2268,7 @@ VinaCapital集团总经理兼创始股东唐林表示，旅游综合体现有320
 
 在全球经济增长放缓的背景下，越南为2027 APEC年提出了主题和三项优先事项，以提升生产率为重点，并获得各成员高度共识。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2SS2-M_QemJmzX3GE_vjUsHkO3i02eaoDnB-9VyY4dbg/01-1694.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2SS2-M_QemJmzX3GE_vjUsHkO3i02eaoDnB-9VyY4dbg%2F01-1694.jpg.webp&q=75"></div>
 
 越共中央总书记、国家主席苏林在美国迈阿密举行的二十国集团（G20）领导人峰会关于“增长和去监管”议题全体会议上发表讲话时明确指出，作为2027 APEC东道主，越南确定首要优先事项是通过结构性改革和改善营商环境、数字化转型与科技创新、人力资源开发以及扶持私营经济来提升生产率。这一信息是在嘉莱省归仁举行的2027年APEC非正式高官会议（ISOM）仅数日后发出的，当时各成员经济体代表就越南提出的主题和三项优先事项进行了讨论并达成高度共识。
 
@@ -2400,7 +2424,7 @@ VinaCapital集团总经理兼创始股东唐林表示，旅游综合体现有320
 
 中央书记处常务书记陈锦秀指出，越共十四大确定，国家进入新的发展阶段，对创新发展模式、完善体制机制、提升国家治理能力和深度融入国际社会提出了很高要求。在世界形势快速变化、错综复杂，数字技术和人工智能迅猛发展、网络空间竞争日趋激烈的背景下，党的新闻媒体机构必须在思想观念和活动方式上进行全面革新，同时保持政治定力，维护作为党和国家主要、可靠信息来源的公信力，发挥思想文化阵线主力军的作用。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfGhWiBj7e9-G6vZMA5G__CoeQ7eLTZ5qgOcH71XJjh1u/13.jpg.avif?w=1200&ssl=1&quality=75" alt="13.jpg"></div><p align="center"><em>13.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfGhWiBj7e9-G6vZMA5G__CoeQ7eLTZ5qgOcH71XJjh1u%2F13.jpg.avif&q=75" alt="13.jpg"></div><p align="center"><em>13.jpg</em></p>
 
 中央书记处常务书记陈锦秀在会上发表讲话。
 
@@ -2774,68 +2798,6 @@ G20峰会为越美双方加强高层接触、巩固互信、推动双边合作�
 
 
 ---
-### 提升人力资本质量
-
-*2026-12-16 18:47｜Nhan Dan Online*
-
-迈入新的发展阶段，廉价劳动力、自然资源和投资资金等优势已不足以创造长足进步。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD2MGuJ4WbeOZm8iakMXwVIkpTBomcMdr_q_97OZYr2Zpw%2F1-5419.jpg.webp&q=75"></div>
-
-越南需要在更高水平上继续发扬“革新”精神：充分释放人的潜能，将每位公民的知识、文化、胆识与抱负转化为国家突破发展的力量。
-
-对越南未来发展具有决定性意义的问题之一，是转变国家优势模式。多年来，充沛、年轻、勤劳且具成本竞争力的劳动力，为吸引投资、扩大生产和创造就业作出了重要贡献。然而，在自动化、人工智能、数字化转型和绿色转型的背景下，廉价劳动力已无法继续充当长期优势。
-
-2026年7月，在关于新发展阶段劳动力质量与人力资源培训的结论中，越共中央总书记、国家主席苏林明确指出，越南劳动力质量是“国家的无价之宝”；对人力资源的投入“不仅是社会政策，更是国家发展战略”。这一定位十分明确：教育、培训、医疗、文化和社会保障不仅是经济增长之后才需要关照的领域，而正是造就快速、可持续增长的条件。
-
-这一认识必须转化为资源配置方式的根本性转变。投入建设一所好学校、培养一名好教师、打造一家优质医疗机构、配备一座现代化实验室、运行一个高效文化机构或实施一项劳动者再培训计划，都必须被视为对国家生产能力、创造力和长期抗风险能力的投资。
-
-一个国家可以引进机器、技术和先进的管理模式，却无法原封不动地“进口”人的胆识、责任感、共同体精神和奉献抱负。这些品质只能通过教育、文化、社会环境和长期磨砺来形成。
-
-因此，发展人力资源不能仅仅理解为向劳动力市场提供技能，而必须是全面培养在智力、体魄、道德、审美和公民能力等方面均衡发展的越南人的过程。
-
-首先，教育必须真正成为发展战略的基础。越共中央总书记、国家主席苏林强调，教育培训和高素质人力资源开发必须是“重中之重”。
-
-这一要求不仅需要我们加大投入，更要大力创新教育的组织、治理和评价方式。学校必须帮助每位学习者学会自主学习、适应变化、负责任地使用技术，并具备终身学习的能力。
-
-与教育并行的是健康。一支拥有专业水平却缺乏身心健康和抗冲击能力的劳动力队伍，很难造就高生产率的经济。
-
-医疗卫生投入需要从“治病”大力转向“防病”、基层医疗保健、全生命周期健康管理以及培育健康生活方式。心理健康、校园营养、青年体质、食品安全以及优质医疗服务的可及性，必须被视为国家发展能力的直接指标。
-
-特别是，对人的投入离不开对文化的投入。教育提供知识，而文化帮助人将知识用于向善的目的；技术拓展力量，而道德决定这股力量如何被运用。
-
-经济可以创造财富，但文化赋予财富以意义、凝聚力以及使用这些财富的方向。因此，对人的投入必须是对知识、技能、健康、文化、道德和创造力的同步投入。这是一个将人口优势转化为人力优势、将劳动力数量转化为人口质量、将潜能转化为生产力、将个人抱负转化为国家共同发展力量的过程。
-
-如果不提升人力资本质量，越南或许仍能在一段时间内维持增长，但却难以在生产率、附加值和自主能力上实现突破。
-
-要使对人的投入真正成为发展的“金钥匙”，首先必须形成一项统一、贯穿全生命周期的人的发展战略。教育、医疗、就业、人口、文化、科技、住房和社会保障不能继续作为相互割裂的领域进行规划。每一项政策都应共同指向提升人民能力、尊严、创造力和生活质量的共同目标。
-
-第一个突破口是实质性推进教育培训改革。 必须从以传授知识为主的教育转向发展能力和开发潜能的教育。教与学必须面向自主学习能力、批判性思维、创造力、数字技能、外语能力、合作精神和社会责任感。
-
-高等教育需要被置于创新生态系统的中心位置。大学不仅要培养有文凭的人，更要成为产生新知识、新技术、新企业和国家重大问题解决方案的地方。要进行重点投入，形成若干具备国际竞争力的大学、研究院所和卓越中心；同时建立国家、高校、科研院所和企业之间的紧密联动机制。
-
-第二个突破口是建设学习型社会和国家级再培训体系。 在人工智能时代，一张文凭无法保障终身的就业。劳动者将不得不经常学习新技能、实现职业转型并适应新的生产方式。
-
-劳动力市场信息系统必须能够按行业、职业、地区和技术趋势预测人力需求，而不是让培训继续滞后于经济需求。要出台政策鼓励企业为技能培训、研发和改善工作环境投入资金；同时建立企业与教育机构之间的订单式培养、实习和课程开发机制。
-
-第三个突破口是营造让人才涌现、成长和奉献的环境。 人才政策不能仅仅停留在物质待遇或阶段性的引才计划上。有才干的人需要的是干大事的机会、充分的信任、自主创新的空间以及以实绩为标准的公正评价。
-
-必须大胆按能力和成果使用干部，克服平均主义、惧怕差异和忌惮人才的心理。同时，要有机制保护那些为了共同利益敢想、敢干、敢于尝试的人。一个不容许尝试、不宽容诚实失败的社会，很难产生突破性创新。
-
-第四个突破口是保障发展机会的公平。 政策设计必须遵循“越是困难的地方越要多支持、越是弱势的群体越要保护好”的原则。对困难地区的投入不仅是社会层面的分享，更是释放尚未得到发挥的资源。一个国家唯有不让一部分群众掉队，才能实现可持续的突破。
-
-第五个突破口是创新对人投入成效的衡量方式。 生产率、技能、健康预期寿命，教育、医疗、文化的可及性，创新水平、社会信任度和人民幸福感等指标，应当成为规划制定、预算分配和评估执行机构责任的重要依据。
-
-每一笔投入都必须以实际结果跟踪到底，避免分散投入、流于形式，或者重投入而轻产出的现象。
-
-对人的投入是一项长期工作，但刻不容缓。因为今天在教育、健康、文化、就业和创新环境方面作出的决定，将决定未来数十年越南的面貌。这也正是接续发扬40年“革新”精神最务实的方式：为了人民而革新、依靠人民推进革新、激发人民力量推动国家实现突破。（完）
-
-副教授、博士裴怀山 越共中央宣教部副部长
-
-標籤：人力资本、自然资源优势、廉价劳动力、发展阶段、人力资源培养、'人力资本、人力资源培养'
-
-
----
 ### 3D Mapping技术再现越南全民抗战历史
 
 *2026-12-16 18:46｜Nhan Dan Online*
@@ -2874,7 +2836,7 @@ G20峰会为越美双方加强高层接触、巩固互信、推动双边合作�
 
 日前，国际艺术周在柬埔寨白马省Kep West举行，涵盖艺术展示、风筝节、绘画展览、露天电影放映、音乐交流和社区交流等丰富多彩的活动。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jHrW-Y7WuNesKnYWXV0EZV8J-EiPuD2kk4_qeYTS7rkw/1612kep.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jHrW-Y7WuNesKnYWXV0EZV8J-EiPuD2kk4_qeYTS7rkw%2F1612kep.jpg.webp&q=75"></div>
 
 越南驻柬埔寨大使阮明武偕夫人出席活动。白马省省长索姆·皮塞特（Som Piseth）和柬埔寨国土规划与建设部国务秘书彭索帕尔（Pen Sophal）在开幕式上致辞时，高度评价此次活动在促进文化艺术交流和宣传推介白马省旅游潜力方面的重要意义。
 

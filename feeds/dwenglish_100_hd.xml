@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-18T13:35:00+00:00</updated>
+  <updated>2026-12-18T14:51:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,24 +11,35 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
-    <id>https://www.dw.com/en/sara-duterte-s-ouster-what-it-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf</id>
-    <title>Sara Duterte's ouster: What it means for Philippine politics</title>
-    <updated>2026-12-18T13:35:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The impeachment of Philippine Vice President Sara Duterte has upended the nation’s 2028 presidential race. But "Dutertismo," the political movement her family has inspired, is far from over. Ana P. Santos reports.
+    <id>https://www.dw.com/en/china-japan-row-escalating-over-tokyo-taipei-trade-deal/a-80263067?maca=en-rss-en-all-1573-rdf</id>
+    <title>China-Japan row escalating over Tokyo-Taipei trade deal</title>
+    <updated>2026-12-18T14:51:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Beijing and Tokyo have been trading barbs since November 2025, when Japan's PM Sanae Takaichi warned a Chinese attack on Taiwan would pose a danger to Japan's existence. The new trade deal is set to ramp up the pressure.
 </p>]]></content>
-    <link href="https://www.dw.com/en/sara-duterte-s-ouster-what-it-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The impeachment of Philippine Vice President Sara Duterte has upended the nation’s 2028 presidential race. But "Dutertismo," the political movement her family has inspired, is far from over. Ana P. Santos reports.</summary>
+    <link href="https://www.dw.com/en/china-japan-row-escalating-over-tokyo-taipei-trade-deal/a-80263067?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Beijing and Tokyo have been trading barbs since November 2025, when Japan's PM Sanae Takaichi warned a Chinese attack on Taiwan would pose a danger to Japan's existence. The new trade deal is set to ramp up the pressure.</summary>
+    <category term="World"/>
+    <published>2026-12-18T14:51:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf</id>
+    <title>What Sara Duterte's ouster means for Philippine politics</title>
+    <updated>2026-12-18T13:35:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But "Dutertismo," the political movement her family has inspired, is far from over. Ana P. Santos reports.
+</p>]]></content>
+    <link href="https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But "Dutertismo," the political movement her family has inspired, is far from over. Ana P. Santos reports.</summary>
     <category term="World"/>
     <published>2026-12-18T13:35:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/fda-clears-cancer-blood-test-but-survival-proof-is-missing/a-80255380?maca=en-rss-en-all-1573-rdf</id>
-    <title>FDA clears cancer blood test, but survival proof is missing</title>
+    <id>https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf</id>
+    <title>FDA clears cancer blood test, but does it save lives?</title>
     <updated>2026-12-18T13:26:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The US has approved the first blood test that screens dozens of cancers at once. It can find some that have no routine screening, but it misses about two in three. Do experts consider it a breakthrough?
+    <content type="html"><![CDATA[<p>The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren't routinely screened for, but it misses about two in three. Do experts consider it a breakthrough?
 </p>]]></content>
-    <link href="https://www.dw.com/en/fda-clears-cancer-blood-test-but-survival-proof-is-missing/a-80255380?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The US has approved the first blood test that screens dozens of cancers at once. It can find some that have no routine screening, but it misses about two in three. Do experts consider it a breakthrough?</summary>
+    <link href="https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren't routinely screened for, but it misses about two in three. Do experts consider it a breakthrough?</summary>
     <category term="Health"/>
     <published>2026-12-18T13:26:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>For the first time in 72 years, the United States has recorded its first net migration loss. Donald Trump's immigration crackdown has seen a surge of deportations and deterred immigrants from coming to the US.</summary>
     <category term="News"/>
     <published>2026-12-17T20:35:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-all-1573-rdf</id>
-    <title>Israel-Syria security deal in high demand, but details still unclear</title>
-    <updated>2026-12-17T19:32:00+00:00</updated>
-    <content type="html"><![CDATA[<p>This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.
-</p>]]></content>
-    <link href="https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-all-1573-rdf"/>
-    <summary>This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.</summary>
-    <category term="World"/>
-    <published>2026-12-17T19:32:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-former-transport-minister-sentenced-for-deceiving-parliament/a-80259282?maca=en-rss-en-all-1573-rdf</id>

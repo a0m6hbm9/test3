@@ -1,3 +1,11 @@
+### Britain can't be a 'museum state', says Burnham on Lords plans
+
+*2026-12-18 14:47*
+
+The PM tells the BBC an elected chamber would better represent the whole country - but the Tories say his plans are a "distraction".
+
+
+---
 ### Why has the King got involved in Burnham's Lords plan?
 
 *2026-12-18 13:00*
@@ -22,17 +30,9 @@ Between a fierce rebuke on a Epstein bill and his commerce secretary being grill
 
 
 ---
-### Justin Timberlake tells documentary he was abused as a toddler
-
-*2026-12-18 12:49*
-
-A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
-
-
----
 ### Ukraine strikes Russian bridge to Crimea, Moscow-installed official says
 
-*2026-12-18 13:12*
+*2026-12-18 14:44*
 
 Train services were temporarily suspended following the strikes but the extent of the damage is unclear.
 
@@ -46,7 +46,7 @@ Polly Weitzman featured in a 1971 clip that has gone viral after the answers she
 
 
 ---
-### Flood of console sales for GTA 6 drives up UK shop sales
+### Huge demand for Grand Theft Auto VI drives up shop sales
 
 *2026-12-18 10:28*
 
@@ -54,15 +54,23 @@ Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% 
 
 
 ---
+### Justin Timberlake tells documentary he was abused as a toddler
+
+*2026-12-18 12:49*
+
+A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
+
+
+---
 ### German states back commission to assess possible AfD ban
 
-*2026-12-18 12:44*
+*2026-12-18 14:01*
 
 Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.
 
 
 ---
-### Girlfriend choosing my new eyes, says blind BBC journalist after rare surgery
+### Girlfriend will help choose my new eyes, says blind BBC journalist after surgery
 
 *2026-12-18 10:22*
 
@@ -70,11 +78,11 @@ The BBC News correspondent underwent a rare bilateral eye evisceration surgery e
 
 
 ---
-### Meta loses legal challenge against Ofcom's Online Safety Act fines
+### US fans enjoy 'Dunesday' as blockbuster films released on same day
 
-*2026-12-18 12:26*
+*2026-12-18 14:21*
 
-Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".
+The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.
 
 
 ---
@@ -142,19 +150,11 @@ Welsh ministers say enforcement will be limited until the rest of the UK introdu
 
 
 ---
-### Jade's Law to strip killers' parental rights from behind bars
+### 007 will return - James Bond game sequel revealed to be in the works
 
-*2026-12-18 11:00*
+*2026-12-18 14:00*
 
-Jade's Law was campaigned for by the family of Jade Ward, who was murdered by her ex Russell Marsh.
-
-
----
-### Cartel of building firms overcharged for schools and hospitals, regulator says
-
-*2026-12-18 12:20*
-
-An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.
+The studio's boss Hakan Abrak said the game will be a continuation of First Light in "many ways".
 
 
 ---
@@ -166,27 +166,35 @@ Eight of them were women and six were children. A further 32 people were rescued
 
 
 ---
-### Taxi driver accused of spying for Iran to face trial
+### Cartel of building firms overcharged for schools and hospitals, regulator says
 
-*2026-12-18 11:41*
+*2026-12-18 12:20*
 
-Rastinifard is originally from Iran but also became a British citizen in 2018.
-
-
----
-### US politicians pressure PM on details of a potential united Ireland vote
-
-*2026-12-18 11:25*
-
-Congress members say the question of a border poll is "here to stay" - but the UK rejects the calls.
+An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.
 
 
 ---
-### Anthropic unveils hundreds of potential biological AI discoveries
+### 'Cult' priest who abused congregation members jailed
 
-*2026-12-18 07:06*
+*2026-12-18 13:55*
 
-The tech giant is offering scientists up to $100m in grants to investigate its findings.
+Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.
+
+
+---
+### Meta loses legal challenge against Ofcom's Online Safety Act fines
+
+*2026-12-18 12:26*
+
+Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".
+
+
+---
+### Jade's Law to strip killers' parental rights from behind bars
+
+*2026-12-18 11:00*
+
+Jade's Law was campaigned for by the family of Jade Ward, who was murdered by her ex Russell Marsh.
 
 
 ---
@@ -246,16 +254,16 @@ Ferrari fire Matteo Togninalli from his position as head of track engineering.
 
 
 ---
+### Purdy powers 49ers past Chargers for seventh straight win
+
+*2026-12-18 11:21*
+
+Brock Purdy throws three touchdowns to lead the San Francisco 49ers to a 31-21 victory over the Los Angeles Chargers.
+
+
+---
 ### Arsenal to face PSG in Champions League play-off
 
 *2026-12-18 12:57*
 
 Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.
-
-
----
-### Rapper's locker room visit regrettable - Sharks
-
-*2026-12-18 10:53*
-
-The San Jose Sharks say it is "regrettable" that rapper Tekashi 6ix9ine, who has a criminal record, visited their locker room after a game.

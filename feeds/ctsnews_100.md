@@ -1,116 +1,44 @@
-### 金正日逝世15週年！　金正恩赴太陽宮悼念 - 國際
+### 北海道發生規模7.2強震　海面微變化.暫無海嘯風險 - 國際
 
-*2026-12-18 21:35｜華視新聞網*
+*2026-12-18 22:05｜華視新聞網*
+
+北海道發生規模7.2強震 海面微變化.暫無海嘯風險
+
+插播最新消息，稍早台灣時間，8點55分的時候，日本北海道東方外海，發生規模7.2強震，北海道地區，也測出最大5強的震度。
+
+可以看到日本NHK馬上停止原本報導，主播神情嚴肅緊張插播快訊。根據日本氣象廳最新資訊，這起震央在北海道東方外海的7.2強震，震源深度40公里，由於震央在外海位置，因此除了部分北海道沿海地區，測出5強的震度，其餘函館市，震度是4，千歲市，震度是3。雖然地震後日本沿岸可能會出現輕微的海平面變化，目前評估沒有海嘯災害的疑慮，但仍須留意餘震消息。
+
+NHK主播說：「緊急地震速報，北海道東部發生強震，請遠離高處的家具，躲在桌子底下保護頭部，保護自身安全。」
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
 金正日逝世15週年！ 金正恩赴太陽宮悼念
 
-北韓已故領導人金正日，昨(17)日逝世滿15週年，現任領導人金正恩當天也特地前往平壤的錦繡山太陽宮悼念。
+日本靜岡5.7震逾20傷 氣象廳：未來一週提防餘震
 
-可以看到，穿著黑色西裝的金正恩，在眾多官員陪同下鞠躬致哀，前方還有軍方儀隊高舉巨型花籃；同一天也有大批民眾前往萬壽台獻花。安放金日成和金正日遺體的錦繡山太陽宮，除了2022年以外，金正恩每年忌日都會前來致意；而每逢五、逢十週年，北韓也都會在平壤舉行中央追悼大會。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-日本送酵母升空挑戰宇宙釀酒 盼太空啤酒商品化
-
-平壤馬拉松中斷多年 傳北韓2027年10月再次舉辦
-
-日本新版安保3文書出爐 中國仍是最大戰略挑戰
-
-打擊地鐵犯罪！ 紐約警局與聯邦單位將起訴累犯
-
-共同社：日中關係僵局難解 對美傾斜日益明顯
+以色列新總理：以軍將續留加薩 哈瑪斯仍未瓦解
 
 吉林統戰部長邱江被查 今年已65虎落馬追平紀錄
 
-金主愛頻亮相 美媒：金正恩領導權可能由男性子嗣繼承
-
-衛星照片曝光 北韓元山海岸驚見金正恩專屬豪華遊艇
-
-台灣淪晶片走私轉運樞紐？ 美國在台協會AIT電文曝
-
-金正恩也愛摺疊機！ 北韓「自產自銷」 科技實力曝光？
+日本新版安保3文書出爐 中國仍是最大戰略挑戰
 
 日新「安保3文件」拍板 防衛費用66.3兆日圓
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611233104450.jpg"></div>
-
-標籤：北韓、平壤、金正日、悼念、金正恩
-
-
----
-### 日新「安保3文件」拍板　防衛費用66.3兆日圓 - 國際
-
-*2026-12-18 21:35｜華視新聞網*
-
-日新「安保3文件」拍板 防衛費用66.3兆日圓
-
-日本政府今(18)日提前一年，正式通過新版「安保三文件」，全面因應中國、俄羅斯和北韓的區域威脅。
-
-新版文件將中國軍事動向，定位為「前所未有的最大戰略挑戰」，並規劃從明年起、未來五年的防衛費用，拉高到66.3兆日圓，並預計2031年度，安保相關支出將佔GDP約3%。雖然新版文件維持「非核三原則」，不過針對核動力潛艦，日本已明訂要在2027會計年度結束前，就是否引進，展現強化自主防衛的決心。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-台灣淪晶片走私轉運樞紐？ 美國在台協會AIT電文曝
-
-共同社：日中關係僵局難解 對美傾斜日益明顯
-
-吉林統戰部長邱江被查 今年已65虎落馬追平紀錄
-
-中國新疆沙漠又驚現 美日戰機.防空系統標靶
-
-中灰色地帶施壓 日學者呼籲與盟國合作嚇阻
 
 打擊地鐵犯罪！ 紐約警局與聯邦單位將起訴累犯
 
-要求「少女學防衛.家戶備戰7天」 瑞典打造全民防衛
-
 日本送酵母升空挑戰宇宙釀酒 盼太空啤酒商品化
 
-中國社群po晶片推銷文 輝達擬「只租不賣」防走私
+共同社：日中關係僵局難解 對美傾斜日益明顯
 
-日本新版安保3文書出爐 中國仍是最大戰略挑戰
-
-CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610093087882.jpg"></div>
-
-標籤：日本、軍事、防衛
-
-
----
-### 台灣淪晶片走私轉運樞紐？　美國在台協會AIT電文曝 - 國際
-
-*2026-12-18 21:05｜華視新聞網*
+美媒：以色列女接觸白宮年輕幕僚 FBI示警慎防美人計
 
 台灣淪晶片走私轉運樞紐？ 美國在台協會AIT電文曝
 
-美國哥倫比亞廣播公司ＣＢＳ揭露，美國國務院一名派駐台灣官員，半年前透過外交電文提出警告指出，美國商務部未能有效遏止敏感晶片走私到中國，走私活動已經達到產業級規模，台灣也淪為走私轉運中心。手法是透過空殼公司，設置多層中間商偽造文件，而且證據顯示，至少12億美元晶片和其他硬體流入中國，並涉及數十家企業。美國商務部長「盧特尼克」面對國會連番質詢，甚至說對這件事情沒有特別印象。
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113603.jpg"></div>
 
-台灣淪為晶片走私轉運核心嗎，美國CBS揭露，派駐台灣的國務院官員，6個月前的外交電文的警告，指出美國商務部，未能有效遏止敏感晶片，走私至中國，以致走私者膽子愈來愈大，且走私活動，已達系統性和產業級規模，而台灣是走私網絡的核心。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113604.jpg&q=75"></div>
 
-WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI，伺服器出口至中國。」就在電文發出前18個月間，價值至少12億美元，相當397億台幣的，晶片和其他硬體，透過設在台灣或周邊地區的網絡，利用空殼公司，設置多層中間商，偽造文件等手法，流入中國。
-
-涉及數十家公司，實際規模可能更驚人，官員更懷疑，另有價值數十億元美元的，科技產品被轉運到中國，有消息人士說，美國商務部，沒對這些公司採取行動，商務部長難辭其咎，因晶片監管不力，17日在參議院聽證會，遭嚴厲拷問。
-
-參院銀行委員會主席史考特VS.美國商務部長盧特尼克說：「你對國務院2026年6月，電報稱台灣發生價值超過10億美元，走私活動採取行動，工業與安全局，每天都在打擊走私，我的意思是這是他們的職責，他們就像出口管制的聯邦調查局，對吧，走私確實存在，好吧這些晶片都非常稀有，中國試圖走私這些東西，我們正努力阻止，且我們這方面做得不錯。」
-
-盧特尼克不正面回應，再被追問。參院銀行委員會主席史考特VS.美國商務部長盧特尼克說：「你是否根據2026年6月的資訊，將相關企業新增至實體清單，告訴我2026年6月發生什麼事，我對這時間點沒有特別印象。」
-
-面對所有質疑，盧特尼克表示，走私到中國的事一直都在發生，反覆強調已加強打擊走私力道，至於被問到該如何堵住這漏洞。美國商務部長盧特尼克說：「我們正在研擬一項規定，要求晶片公司在軟體中，加入類似GPS的定位功能，一旦晶片進入中國，會停止運作，規定正在研擬中，我認為一個月內會看到進度。」
-
-不過也有人認為，追蹤技術未必可靠，得有其他措施搭配才行，畢竟中國總是有人在想方設法，獲取高階晶片，鴻海旗下的鴻佰科技，也驚爆內鬼走私，輝達晶片到中國。
-
-財經專家謝金河，在臉書發文指出，這件事會不會波及到鴻海，大家都在看，可能會有更多公司被查出來，還說台灣很多人喜歡說，政治歸政治經濟歸經濟，但並非如此，政治是經濟頭頂上的刀刃，政治選錯邊，經濟利益就沒了，謝金河示警，開始算台灣的帳了。
-
-雲報政經產業研究院副社長柴煥欣說：「輝達的人工智慧伺服器的晶片，無論是H100，或者是說像現在的GB200、GB300，價格大概是落在，一百萬元新台幣，到兩百萬元新台幣之間的區間。」
-
-同一時間，台灣經濟部表示，台美雙方已建立出口管制合作機制，協同打擊不法行為，已有數起案件，進入司法調查程序，然而隨著調查逐步深入，會不會出現，令人意想不到的企業，這場科技走私風暴才要開始。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113338.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112176.jpg&q=75"></div>
-
-標籤：美國、走私、晶片、打開世界之門
+標籤：北海道、日本、地震、規模、強震
 
 
 ---
@@ -132,9 +60,9 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113549.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113547.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113547.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113548.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113548.jpg&q=75"></div>
 
 標籤：高雄、陳其邁、巡禮、卸任、鼓山
 
@@ -160,9 +88,9 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113547.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113548.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113548.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113546.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113546.jpg&q=1"></div>
 
 標籤：立委、民進黨、人氣、朝聖、沈伯洋
 
@@ -186,11 +114,11 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 攤開目前彰化縣議會席次結構，總席次55席過半門檻28席，其中國民黨占26席民進黨16席，無黨籍10席民眾黨則握有3席，藍綠雙方都沒有單獨過半，面對藍營可能分裂，綠營也表態將會團進團出，手握13席的無黨籍和民眾黨，成為左右戰局的關鍵少數，在各方勢力互相牽制下，25日的彰化議長寶座爭奪戰，不到最後一刻勝負依舊難料。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/84/72/19/8d/8472198de72629e0d48c85adb324583f.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2F72%2F19%2F8d%2F8472198de72629e0d48c85adb324583f.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110294.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110294.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612063109082.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063109082.jpg&q=75"></div>
 
 標籤：彰化、議員、羈押、議長、謝典霖
 
@@ -212,11 +140,11 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 白玉如這次爆出涉嫌詐領助理費，檢調單位接獲情資，前往她的服務處等多處地點搜索，並帶回相關人員訊問，經過複訊檢方認定，白玉如涉犯貪污治罪條例罪嫌重大，向法院聲請羈押禁見，另外有2人以10萬元交保，其餘都被檢方請回，這回涉入刑事案件，白玉如能否如期在12月25日宣誓就職，以及後續是否影響她的議員資格引發關注。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112430.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112430.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112332.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112332.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/82/af/45/f0/82af45f0792c8ee8457805cbde92409b.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F82%2Faf%2F45%2Ff0%2F82af45f0792c8ee8457805cbde92409b.webp&q=75"></div>
 
 標籤：彰化、詐領、聲押、助理費、白玉如
 
@@ -240,9 +168,9 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 美式賣場強調，不會改成「投幣式」推車，免投幣固然省下換零錢麻煩，但容易擋住通道，也可能造成人力負擔，公告都已經寫給你看，人行道禁止停機車，結果停了這麼多推車，不只是特殊景色，若不小心妨礙通行撞到人，當心違法得面臨罰則。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112320.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112320.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113532.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113532.jpg&q=75"></div>
 
 標籤：手推車、奇景、美式賣場
 
@@ -310,9 +238,9 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 地檢署偵查終結，查出雙方根本素不相識，護理師也沒有任何理由挑釁對方，檢方認定林姓駕駛並非單純過失致死，而是涉嫌故意殺人，只是未來無論判得多重，都換不回護理師寶貴的性命，一家人再也無法團圓。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113531.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113531.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113529.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113529.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113528.jpg&q=1"></div>
 
@@ -338,9 +266,9 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 張俊傑破壞電子手環逃逸，遭到法院發布通緝，而陳政宗先前在偵查階段認罪，高金素梅則否認犯行，如今關鍵人物張俊傑仍在逃，快篩輸入過程中的分工及責任，是否真的違法有待法院進一步釐清。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094482.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094482.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/82/af/45/f0/82af45f0792c8ee8457805cbde92409b.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F82%2Faf%2F45%2Ff0%2F82af45f0792c8ee8457805cbde92409b.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113527.jpg&q=75"></div>
 
@@ -370,9 +298,9 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113528.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610093087876.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610093087876.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610063086857.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610063086857.jpg&q=1"></div>
 
 標籤：台南、警察、命案、逆轉、審判
 
@@ -402,11 +330,11 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 殉職員警凃明誠二姊說：「請問三位承審法官，你們真的知道你們做了什麼事情嗎，這不是寬容，這是對於犯罪的變相縱容。」痛失親人到面對司法判決逆轉，被害家屬悲痛，難以平復，等不到期待中的判決結果，要他們如何承受。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610063086857.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610063086857.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113527.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113526.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113526.jpg&q=75"></div>
 
 標籤：台南、警察、判決、命案、兇嫌
 
@@ -466,13 +394,13 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe9%2F94%2F0a%2Fed%2Fe9940aede37c8275f372b38beee13740.webp&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2F55%2Fb4%2Fbe%2F1755b4bed667c7ba414cf82d5b53d01a.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2F55%2Fb4%2Fbe%2F1755b4bed667c7ba414cf82d5b53d01a.webp&q=65"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2F8c%2F6a%2F11%2F2c8c6a115017262cc8c8004fffb87ad3.webp&q=70"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2Fcd%2F7d%2Fbc%2F1dcd7dbc5c39ad201fdf8b1e87164643.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1c/83/13/7e/1c83137e6a5421eb2a206b4bfe679ebc.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F83%2F13%2F7e%2F1c83137e6a5421eb2a206b4bfe679ebc.webp&q=75"></div>
 
 標籤：自來水、台南、停水、台水
 
@@ -524,9 +452,9 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113323.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113303.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113303.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113319.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113319.jpg&q=75"></div>
 
 標籤：台南、二審、殺警案、無期
 
@@ -538,7 +466,7 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 謝金燕收簡訊稱「遭盜刷9萬」嚇傻：詐騙？ 釣蝦皮官方急示警
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/41/fc/18/20/41fc18206bed4206b7c8f59bf8c105ea.webp" alt="圖／資料照"></div><p align="center"><em>圖／資料照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F41%2Ffc%2F18%2F20%2F41fc18206bed4206b7c8f59bf8c105ea.webp&q=75" alt="圖／資料照"></div><p align="center"><em>圖／資料照</em></p>
 
 女星謝金燕昨天(17日)突發文表示，收到簡訊稱她帳戶疑似遭盜刷，在蝦皮帳號出現一筆未經授權的交易，金額高達9萬元，若未在晚間11點59分前處理好，就會從綁定的卡片完成扣款，且帳戶還可能遭到凍結，因此要她聯繫蝦皮處理，讓她嚇一大跳，懷疑是詐騙。對此，蝦皮官方也親自留言示警了。
 
@@ -550,11 +478,11 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 對此，謝金燕也回應，「加賴這麼恐怖….要不大家把賴都退一退好了 加不到就沒事了」，沒多久，蝦皮官方也現身留言區示警，「姐姐小心！這是新型詐騙！蝦皮官方不會主動要求您加賴，請小心詐騙！」還附上一張圖，寫上「詐騙集團，我抓你」，瞬間笑翻網友。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113234.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113234.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611053097802.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611053097802.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113303.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113303.jpg&q=75"></div>
 
 標籤：詐騙、簡訊、謝金燕、蝦皮
 
@@ -574,25 +502,65 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 氣象署科長林伯東表示，明日鋒面逐漸接近，部分地區開始轉雨，白天北部、東半部地區及恆春半島有局部短暫陣雨，而其他地區亦有零星短暫陣雨。到了晚上鋒面逐漸通過，台灣各地都有降雨機會，中部以北地區可能出現較大雨勢。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ed/f3/61/7f/edf3617ff73009a855df30fc8f46d399.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Ff3%2F61%2F7f%2Fedf3617ff73009a855df30fc8f46d399.webp&q=1"></div>
 
 而今年入冬最強冷空氣也跟著報到，19日晚間起各地氣溫將明顯下降，到了20日晚間至21日清晨是這波冷空氣最低溫時段，尤其北部、宜蘭地區高溫可能只有14度，低溫來到11至12度；南部及東半部低溫13至16度，澎湖16度，金門10度，馬祖9度。
 
 氣象署提醒，空曠地區受到輻射冷卻影響，氣溫可能更低，10度以下低溫區域主要落在北部近山區、丘陵地區及北海岸，新北市山區受到降雨影響，白天高溫也可能不超過12度。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/a9/3c/93/d6/a93c93d659f9d44ce4fa1d0e9820a511.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa9%2F3c%2F93%2Fd6%2Fa93c93d659f9d44ce4fa1d0e9820a511.webp&q=1"></div>
 
 此外，下週一晚間至週二(22日)清晨，雖然高壓已經出海，但受到輻射冷卻影響，新竹、苗栗、台中、彰化、雲林等空曠地區，甚至嘉義，都有可能出現10度以下低溫。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f0/a4/49/6a/f0a4496a4295c9b9fe888c2edc8ca9c9.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff0%2Fa4%2F49%2F6a%2Ff0a4496a4295c9b9fe888c2edc8ca9c9.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f2/5f/e4/49/f25fe4495837e5d170225b4b971a1b9b.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff2%2F5f%2Fe4%2F49%2Ff25fe4495837e5d170225b4b971a1b9b.webp&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/98/c5/be/64/98c5be649aa392277614c46b954cad43.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c5/30/6a/27/c5306a2770e1fcbfff9362a6dd75939a.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc5%2F30%2F6a%2F27%2Fc5306a2770e1fcbfff9362a6dd75939a.webp&q=75"></div>
 
 標籤：天氣、冷氣團、低溫、氣溫、氣象
+
+
+---
+### 金正日逝世15週年！　金正恩赴太陽宮悼念 - 國際
+
+*2026-12-18 21:35｜華視新聞網*
+
+金正日逝世15週年！ 金正恩赴太陽宮悼念
+
+北韓已故領導人金正日，昨(17)日逝世滿15週年，現任領導人金正恩當天也特地前往平壤的錦繡山太陽宮悼念。
+
+可以看到，穿著黑色西裝的金正恩，在眾多官員陪同下鞠躬致哀，前方還有軍方儀隊高舉巨型花籃；同一天也有大批民眾前往萬壽台獻花。安放金日成和金正日遺體的錦繡山太陽宮，除了2022年以外，金正恩每年忌日都會前來致意；而每逢五、逢十週年，北韓也都會在平壤舉行中央追悼大會。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+日本送酵母升空挑戰宇宙釀酒 盼太空啤酒商品化
+
+平壤馬拉松中斷多年 傳北韓2027年10月再次舉辦
+
+日本新版安保3文書出爐 中國仍是最大戰略挑戰
+
+打擊地鐵犯罪！ 紐約警局與聯邦單位將起訴累犯
+
+共同社：日中關係僵局難解 對美傾斜日益明顯
+
+吉林統戰部長邱江被查 今年已65虎落馬追平紀錄
+
+金主愛頻亮相 美媒：金正恩領導權可能由男性子嗣繼承
+
+衛星照片曝光 北韓元山海岸驚見金正恩專屬豪華遊艇
+
+台灣淪晶片走私轉運樞紐？ 美國在台協會AIT電文曝
+
+金正恩也愛摺疊機！ 北韓「自產自銷」 科技實力曝光？
+
+日新「安保3文件」拍板 防衛費用66.3兆日圓
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611233104450.jpg&q=75"></div>
+
+標籤：北韓、平壤、金正日、悼念、金正恩
 
 
 ---
@@ -616,9 +584,9 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/96/79/e1/df/9679e1df407283067810a649ed3bbb5e.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9e/b6/8d/34/9eb68d34854e043a41ce713b4b7b7192.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9e%2Fb6%2F8d%2F34%2F9eb68d34854e043a41ce713b4b7b7192.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609243082461.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609243082461.jpg&q=75"></div>
 
 標籤：商品、聯名、寶可夢、初代
 
@@ -654,7 +622,7 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113550.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113546.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113546.jpg&q=1"></div>
 
 標籤：公益、國票證券
 
@@ -680,11 +648,11 @@ WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI�
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113604.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113604.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113603.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113601.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113601.jpg&q=75"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -726,7 +694,7 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 球芽基金到宜蘭頒獎 董子恩、岳少華鼓舞小球員
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102962.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102962.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094334.jpg&q=75"></div>
 
@@ -756,7 +724,7 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113209.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113619.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
