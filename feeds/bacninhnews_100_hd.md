@@ -1528,7 +1528,7 @@ VSAP Lab一期工程的正式投运，有效填补了越南在先进半导体封
 
 此前，黎明兴总理及中央工作代表团前往国家特别遗迹——奠海城敬献花圈、上香，深切缅怀各位先贤、名将阮知方以及为争取和捍卫祖国独立与主权而英勇战斗、壮烈牺牲的义士和英雄烈士们。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fgd.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/gd.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct1.jpg&q=75"></div>
 
@@ -2048,7 +2048,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 越南Sinowin工业责任有限公司是一家投资超过2507亿越盾的企业，专门为多种科技产品提供磁性材料，如：智能手机、笔记本电脑、汽车零部件、线性电机，战略合作伙伴包括三星、富士康、歌尔等。公司目前有招聘需求，尤其是技术人才。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fgd.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/gd.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁市融合航空业人力资源开发的培训与实践
 
@@ -2080,7 +2080,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 （北宁报网）在越南未来航空技术人力资源开发项目的框架内，Kenan Foundation Asia组织与北宁市教育培训厅前往内排国际航空港进行实地考察。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fgd.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/gd.jpg?w=1200&ssl=1&quality=75"></div>
 
 参观考察内排国际机场运营情况的工作会议现场。
 

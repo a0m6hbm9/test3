@@ -1,3 +1,13 @@
+### Ukraine targets Crimean bridge, one week before Christmas ceasefire
+
+*2026-12-18 11:46*
+
+Crimea's Moscow-installed governor says Ukraine has attacked the Kerch Bridge, which links the Russian-annexed Crimean Peninsula to mainland Russia.
+
+標籤：Unrest, Conflict and War
+
+
+---
 ### Parklands protesters promise to return 'with a vengeance'
 
 *2026-12-18 10:34*
@@ -235,13 +245,3 @@ A mother from Gunning in southern New South Wales is urging every Australian to 
 If it's been a while since you've given your barbecue some love, our experts share their best tips for cleaning it effectively and keeping it clean.
 
 標籤：Home
-
-
----
-### Report shows buying a home is getting harder in regional Victoria
-
-*2026-12-18 05:02｜Elisha Walker*
-
-A new report says the rising cost of houses in regional Victoria is not matching wages, making it increasingly difficult to buy a home.
-
-標籤：Property Prices

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T10:34:37+00:00</updated>
+  <updated>2026-12-18T11:46:47+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126</id>
+    <title>Ukraine targets Crimean bridge, one week before Christmas ceasefire</title>
+    <updated>2026-12-18T11:46:47+00:00</updated>
+    <content type="html"><![CDATA[<p>Crimea's Moscow-installed governor says Ukraine has attacked the Kerch Bridge, which links the Russian-annexed Crimean Peninsula to mainland Russia.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126"/>
+    <summary>Crimea's Moscow-installed governor says Ukraine has attacked the Kerch Bridge, which links the Russian-annexed Crimean Peninsula to mainland Russia.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-18T11:46:47+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/parklands-protesters-gather-on-steps-of-sa-parliament/107519032</id>
     <title>Parklands protesters promise to return 'with a vengeance'</title>
@@ -356,19 +367,5 @@
     <summary>If it's been a while since you've given your barbecue some love, our experts share their best tips for cleaning it effectively and keeping it clean.</summary>
     <category term="Home"/>
     <published>2026-12-18T05:03:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/buying-a-home-is-getting-harder-in-regional-victoria/107515616</id>
-    <title>Report shows buying a home is getting harder in regional Victoria</title>
-    <updated>2026-12-18T05:02:22+00:00</updated>
-    <author>
-      <name>Elisha Walker</name>
-    </author>
-    <content type="html"><![CDATA[<p>A new report says the rising cost of houses in regional Victoria is not matching wages, making it increasingly difficult to buy a home.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/buying-a-home-is-getting-harder-in-regional-victoria/107515616"/>
-    <summary>A new report says the rising cost of houses in regional Victoria is not matching wages, making it increasingly difficult to buy a home.</summary>
-    <category term="Property Prices"/>
-    <published>2026-12-18T05:02:22+00:00</published>
   </entry>
 </feed>

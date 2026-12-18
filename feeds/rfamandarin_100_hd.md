@@ -1390,36 +1390,6 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
-### Radio Free Asia
-
-*2026-10-01*
-
-Sections
-
-Sections Sections
-
-Search
-
-Close
-
-* * *
-
-* Cambodia * China * Laos * Myanmar * North Korea * Tibet * Uyghur * Vietnam * Pacific * South China Sea * Environment * Asia Fact Check Lab * Cartoon * Special report * Video * Opinion * About RFA Show About RFA sub sections
-
-Our apologies... the page you're looking for could not be found on our system. If you followed a link or typed the URL correctly the content may have been moved, deleted or temporarily retracted. Please click the "back" button in your browser or go to our homepage . You may also use our search or archive to find RFA content by topic or date.
-
-* Podcast
-
-* Address Radio Free Asia 1050 Connecticut Ave NW Suite 500 Washington, DC 20036 USA
-
-* Email contact@rfa.org
-
-© 2026 Radio Free Asia
-
-- [x]
-
-
----
 ### 藏人学者：中共政权恐以操弄”观湖”程序，介入达赖喇嘛转世
 
 *2026-11-22 06:32｜记者李志德*

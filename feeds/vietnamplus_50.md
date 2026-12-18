@@ -1,10 +1,22 @@
+### 越南工业地产迎来新一轮增长浪潮
+
+*2026-12-18 15:18｜更新：2026-12-18 15:23｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYFG3-E5MqnxDXkLM9-aquWxedzRXtOkR2akmFC1e6ODJBEOKmM7bti-u5zxQigLkybu_hM11QZ9KNohBm41ZsdjRkPv3zsKCfzVX-f79dV63VMinOe7KqEUc59vPT4FopShcFwZyWC4M3Nqb7TjB-8n/vnanet_potal-hoi-thao-co-hoi-vang-tu-bat-dong-san-cong-nghiep-thanh-pho-ho-chi-minh-8154786.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+越通社河内——据世邦魏理仕（Cushman & Wakefield）发布的《2027年亚太地区工业地产展望报告》（APAC Outlook 2027）预测，工业领域的蓬勃发展浪潮将推动2027年越南经济增长率达到11%。随着外国直接投资（FDI）资金流入，以及物流基础设施体系不断完善，这一增长前景正为越南国内工业地产市场奠定基础。 根据世邦魏理仕越南公司发布的2026年第三季度越南房地产市场最新报告，预计2026年至2028年期间，越南北部工业地产供应量将继续增加。市场预计将新增约8577公顷工业园区用地、近96.5万平方米现成厂房以及约69.2万平方米现成仓库，主要集中在北宁市和海防市。同时，凭借土地储备充足、成本具有竞争力以及互联互通基础设施日益完善等优势，工业发展活动正向兴安省、宁平省和富寿省扩展。 在越南南部，预计2026年至2028年期间，市场将新增约5254公顷工业园区用地和128万平方米现成厂房，并在2030年前新增68.1万平方米现成仓库。截至2026年第三季度，仓库出租率达到93.7%，其中胡志明市高达99.1%。预计新增供应将满足市场现有需求。 此外，隆城国际机场、滨禄—隆城高速公路和三号环城路等重点基础设施项目有望改善区域互联互通能力，从而为货物运输和配送活动提供支持。 与亚太地区（APAC）许多市场供应量下降的趋势相比，越南工业地产仍处于扩张阶段。然而，随着租户日益重视运营效率和物业标准，供应规模已不再是唯一优势。项目质量以及满足企业需求的能力，将在吸引租户方面发挥越来越重要的作用。 世邦魏理仕越南公司办公楼及工业地产租赁部副总监章国端女士认为，尽管亚太地区部分市场的供应量正逐渐收缩，但越南到2030年仍有新增供应的空间。这为市场提前满足企业扩张需求创造了机遇，同时也对产品质量提出了更高要求。 在亚太地区，世邦魏理仕表示，与人工智能（AI）相关产品的出口正成为亚太地区经济的重要增长动力之一。报告显示，来自中国台湾、韩国、中国和东南亚的半导体出口活动正在推动该地区的贸易和商业投资。 除AI之外，国内消费、基础设施投资和生产扩张也继续推动亚太地区工业地产市场发展，帮助印度和东南亚等部分主要经济体保持较高增长，且增长态势比该地区整体水平更加稳定。 由于需求持续保持积极态势，预计亚太地区工业地产市场的空置率将继续下降。根据报告的基准情景，整个地区的空置率将从2025年的10.4%降至2028年的7.2%。这一趋势有望为租金在调整阶段后恢复创造条件。 尽管整体前景积极，市场仍面临三大主要风险：能源价格波动、关税政策，以及受人工智能相关预期影响而出现的股市调整可能性。（完）
+
+標籤：世邦魏理仕、工业地产、越南经济增长、章国端、工业园区、Kinh tế tư nhân、NQ 68
+
+
+---
 ### 2026年越南经济和2027年预测：亚洲开发银行积极评价越南经济增长前景
 
 *2026-12-18 14:24｜更新：2026-12-18 14:53｜Vietnam+ (VietnamPlus)*
 
 越通社河内 ——尽管外部变化难以预料，2026年越南经济仍保持令人瞩目的增长势头。亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨（Scott Roberts）近日接受越通社记者采访时，就2026年越南增长成果、2027年前景及今后需优先推进的改革分享了看法。 斯科特·罗伯茨表示，尽管全球形势不确定，越南经济仍取得令人瞩目的成果。2026年第三季度GDP增长9.95%，前9个月增长9.01%。《2026年12月亚洲发展展望》（ADO）报告预测越南全年经济增长9.0%，通胀率为4.6%。 这一增长势头由制造业、出口、国内消费和投资活动的强劲推动。值得注意的是，贸易和投资持续稳步增长，2026年1月至11月货物贸易总额创下1.14万亿美元纪录。然而，78.1亿美元贸易逆差以及FDI企业出口比重高达81.6%，表明需要提高国内增加值。 斯科特·罗伯茨指出，我们需要更深入看待表面数字背后的情况。过去一年一些增长动力具有可持续结构性，包括越南深度融入全球价值链、投资环境具有吸引力、生产能力不断扩大、基础设施日益改善以及国内市场强劲增长。 与此同时，其他一些因素可能只是暂时性的，如公共投资项目资金拨付进度、信贷增长以及为应对全球贸易不确定性而提前加快的出口活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaUHXHovuvnzOmORQtF-v0q_didm3dwVWRbo_3TBniG0zJ-nogcAGJ23WJq7drJal1LqkjxvrU95ZVMmCO6_qZOC5Xugb6y5Nv_zg2YHJI_jt%2Fvnanet_potal-gms-28-dien-dan-chinh-quyen-dia-phuong-9190350.jpg.avif&q=75" alt="vnanet_potal-gms-28-dien-dan-chinh-quyen-dia-phuong-9190350.jpg"></div><p align="center"><em>vnanet_potal-gms-28-dien-dan-chinh-quyen-dia-phuong-9190350.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaUHXHovuvnzOmORQtF-v0q_didm3dwVWRbo_3TBniG0zJ-nogcAGJ23WJq7drJal1LqkjxvrU95ZVMmCO6_qZOC5Xugb6y5Nv_zg2YHJI_jt/vnanet_potal-gms-28-dien-dan-chinh-quyen-dia-phuong-9190350.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-gms-28-dien-dan-chinh-quyen-dia-phuong-9190350.jpg"></div><p align="center"><em>vnanet_potal-gms-28-dien-dan-chinh-quyen-dia-phuong-9190350.jpg</em></p>
 
 亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨。图自越通社
 
@@ -22,7 +34,7 @@
 
 *2026-12-18 12:32｜更新：2026-12-18 14:26｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt19CVINNIRP1hNc1WuZxFmkQbt_o7W9bYhhpU0G3fYxf6OC9GxS61zcz195fQLJhI2QhQub-XoEzis-mFCyl1JMIaZIXhGc8EO5bB1uMuAz8D1_sUxb73hJ3KI_RNRKuZHAzLFTwyOWf3nF9P9nlUMU%2Fvnanet_potal-hai-quan-day-manh-chuyen-doi-so-ho-tro-doanh-nghiep-xuat-nhap-khau-9086578.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt19CVINNIRP1hNc1WuZxFmkQbt_o7W9bYhhpU0G3fYxf6OC9GxS61zcz195fQLJhI2QhQub-XoEzis-mFCyl1JMIaZIXhGc8EO5bB1uMuAz8D1_sUxb73hJ3KI_RNRKuZHAzLFTwyOWf3nF9P9nlUMU/vnanet_potal-hai-quan-day-manh-chuyen-doi-so-ho-tro-doanh-nghiep-xuat-nhap-khau-9086578.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——越南货物进出口总额历史上首次突破1万亿美元大关，标志着贸易规模与经济一体化水平迈上新台阶。在全球贸易动荡加剧、关税政策多变、各市场对进口商品要求不断提高的背景下，所要面临的挑战不仅在于保持增长势头，还在于拓展市场、提升竞争力，巩固越南货在全球供应链中的地位。
 
@@ -34,19 +46,51 @@
 
 
 ---
-### 护航5500亿美元出口目标：越南驻外商务处成为企业“出海”的坚实后盾
+### 政府总理黎明兴高度评价联合国驻越南协调员为促进双方关系所作贡献
 
-*2026-12-18 10:17｜更新：2026-12-18 10:30｜Vietnam+ (VietnamPlus)*
+*2026-12-18 19:13｜更新：2026-12-18 19:21｜Vietnam+ (VietnamPlus)*
 
-越通社河内——在每一批越南商品进入新市场、每一份合同签署或每一项贸易障碍得到化解的背后，都离不开商务处干部的支持与陪伴。越南驻外商务处系统正日益深入地参与市场开放、企业对接、风险应对以及保护越南商品合法权益等工作。 在越南迈入新发展阶段、力争实现2026—2030年国内生产总值（GDP）年均增长10%以上的背景下，出口继续成为推动经济发展的重要动力。2026年，越南工贸部门被赋予实现出口增长15%至16%的目标，力争将出口额提升至5460亿至5500亿美元。 越南工贸部部长黎孟雄强调，为实现高速和可持续发展目标，越南必须在工业、能源、贸易和国际一体化领域取得实质性突破，着力从粗放式发展向提升质量、效益和附加值转型。在此进程中，越南驻外商务处系统必须成为国家对外经济调控能力的重要组成部分，坚持统一运作、突出重点，并与国家各阶段的发展优先事项紧密结合。 本着以企业为中心的方针，各驻外商务处积极提供市场信息、核实合作伙伴资质、调研分销体系并快速应对突发问题。在菲律宾，越南商务参赞黎富强每日更新市场动态，并运用数字工具和人工智能缩短数据收集时间，将精力集中于分析研判和向企业提出建议。商务处还支持平西食品股份公司与合作伙伴对接、参加展会，拓展进入当地零售体系的机会。 在北欧，越南驻瑞典兼驻丹麦、挪威、爱尔兰和拉脱维亚商务参赞阮氏黄翠表示，产品要想站稳脚跟，必须符合当地法规、消费偏好和市场时机。商务处为此建立了信息网络和合作伙伴数据库，组织宣传推广、试用体验活动并帮助对接分销商。 各驻外商务处还积极助力推动贸易框架协定。历经7年多时间、12轮谈判，《越南与以色列自由贸易协定》（VIFTA）于2023年7月25日正式签署，并于2024年11月17日生效。商务参赞黎泰和表示，越南驻以色列商务处在双方谈判代表团之间发挥了桥梁作用，负责传递信息、督促谈判进度并推动化解难点堵点。2026年，《越南与欧洲自由贸易联盟（EFTA）自由贸易协定》谈判历时14年，经16轮正式谈判和5轮技术谈判后宣告结束。越南驻瑞典商务处为传递EFTA相关标准、支持企业了解市场机遇和法规发挥了作用。
+越通社河内——12月18日，越南政府总理黎明兴会见了即将结束工作任期前来辞行拜会的联合国驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。 黎明兴总理祝贺宝琳·塔梅西斯圆满完成在越任期，并高度评价她近年来在促进越南与联合国合作关系中所作出的努力和切实贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D25DaZrvSeGIcTUs19XlIU2S2w6wQc95RQKDwKSAxuaZVM6XP3O5Ng4jqYx5U6cdxbWro2UAfIvGt8OQ94mzbn2RB0a8LrhigsPFGQ_bbN72AtDUl_dYriLyMgtB16mUH7A%2Fvnanet_potal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-1.jpg.avif&q=75" alt="vnanet_potal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-1.jpg"></div><p align="center"><em>vnanet_potal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-1.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tJSqA9skSQ1pJn8NMEFb1NxP8f9sG5ouRyWOCe65FqCW0E3bCvxKaL6xdcQdn_b6wbB7pfCik6Ojan_I09NqjHDhIyJzl9kBU7M4URpx8g9X5O37CS-Y7DKWJgjB8EmVlg/vnanet_potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9231556-2.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9231556-2.jpg"></div><p align="center"><em>vnanet_potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9231556-2.jpg</em></p>
 
-越南驻墨西哥商务参赞阮氏庄在第32届墨西哥外贸大会（Congreso COMCE 32）上介绍越南展位。图自越通社
+越南政府总理黎明兴发表讲话。图自越通社
 
-在贸易救济领域，越南驻比利时商务参赞陈玉军介绍，商务处持续跟踪政策动态，及时就比利时及欧盟的贸易救济调查风险和技术性贸易壁垒发出预警，涵盖碳边境调节机制（CBAM）、反毁林法规、环保标准及产品溯源体系等。越南木材与林产品协会副主席兼秘书长吴士怀高度评价越南工贸部、贸易防御局及驻外商务处系统在指导企业准备材料、参加听证会以及在美国发起的贸易调查中维护合法权益方面的协调配合。 驻外商务处的支持在多个市场取得了实际成效。在马来西亚，商务处协助Aodai Coffee和NONLA Coffee进入永旺（AEON）超市系统，完善了质量、包装、标签及供应能力等要求。在日本，Food Force公司与越南驻日本大使馆及商务处协同配合，历经近一年的测试、评估与谈判，成功将越南传统鱼露及食品原料引入松屋（Matsuya）连锁餐饮系统。在中东，越南工贸部海外市场发展司、越南驻阿联酋商务处与LuLu集团之间的对接，帮助在海运受阻情况下维持农产品供应。2026年4月和5月执飞的两班包机每班运载约98吨蔬果，有效保障了供应链畅通。 2027年，各驻外商务处将继续推进在马来西亚永旺超市举办“越南商品周”活动，动员北非企业参加“2027年越南国际采购展”（Vietnam International Sourcing 2027），对接投资与技术合作并拓展供应链。驻外商务处系统将继续充当企业在驻在国市场的坚实后盾，推动越南产品和国家信誉更广泛地走向世界。（完）
+黎明兴队宝琳·塔梅西斯在落实《2022—2026年越南与联合国可持续发展合作战略框架》、促进联合国各机构与越南各部委和地方之间协调配合以及支持越南实现可持续发展目标等方面发挥的积极高效协调作用给予充分肯定。
 
-標籤：出口目标、越南驻外商务处、坚实后盾、Kinh tế tư nhân、NQ 68
+黎明兴重申，越南一向重视联合国在维护和平、促进国际合作与可持续发展中的作用，并强调，越南将继续作为联合国积极、负责任的成员国，为联合国致力于和平、合作与发展的共同努力作出实质性贡献。
+
+谈及今后合作方向，黎明兴希望联合国继续与越南同行并深化合作，助力越南提升国家治理能力，推动创新、人工智能治理、可持续发展，应对网络犯罪和气候变化等挑战；同时建议双方联合举办富有意义的纪念活动，庆祝越南加入联合国50周年。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tJSqA9skSQ1pJn8NMEFb1NxP8f9sG5ouRyWOCe65FqCW0E3bCvxKaL6xdcQdn_b6wbB7pfCik6Ojan_I09NqjHDhIyJzl9kBU7M4URpx8g9XV2u__lMNdSfzAIFQkRVGDg/vnanet_potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9231556-3.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9231556-3.jpg"></div><p align="center"><em>vnanet_potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9231556-3.jpg</em></p>
+
+联合国驻越南协调员宝琳·塔梅西斯发表讲话。图自越通社
+
+宝琳·塔梅西斯感谢越南党、国家以及各部委领导人为她顺利完成各项工作任务，推动越南与联合国合作关系日益深化所提供的支持与帮助。
+
+宝琳·塔梅西斯强调，联合国各机构愿与越南同行，支持越南实现到2045年成为高收入国家、到2050年实现净零排放等目标并成功落实各项可持续发展目标。
+
+黎明兴希望宝琳·塔梅西斯继续成为越南与联合国及国际社会之间的桥梁纽带，为推动越南与联合国合作关系日益走深走实作出贡献。（完）
+
+標籤：越南政府总理黎明兴、联合国驻越南协调员宝琳·塔梅西斯、联合国、融入国际、可持续发展目标、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
+### 越南国会主席陈青敏会见联合国驻越南协调员宝琳·塔梅西斯
+
+*2026-12-17 22:06｜Vietnam+ (VietnamPlus)*
+
+12月17日下午，在国会大厦，越南国会主席陈青敏会见了工作任期结束前来辞行拜会的联合国驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FF9HMHlyq3Mw%2Fhqdefault.jpg&q=75"></div>
+
+国会主席陈青敏高度评价宝琳·塔梅西斯在实施联合国与越南2022—2026年战略合作框架过程中发挥的积极协调作用和敬业精神，并强调，在充满变动的背景下，联合国始终与越南保持密切合作，在经济社会复苏、提高公共服务质量、保障社会民生、应对气候变化以及帮助民众克服自然灾害后果等方面提供支持。越南国会衷心感谢联合国驻越南各机构在立法、监督以及决定国家重大问题等工作中发挥的咨询和支持作用。
+
+宝琳·塔梅西斯表示，越南与联合国2022—2026年五年可持续发展战略合作框架以及即将实施的2027—2031年五年合作框架，均以双方共同优先事项以及越南政府和联合国的需求为基础制定，并与人类发展、经济转型、数字化转型、应对气候变化、环境保护和灾后恢复等领域紧密衔接。
+
+国会主席陈青敏相信，凭借对越南的深入了解，无论身处何种岗位，宝琳·塔梅西斯女士都将继续成为越南亲密的朋友，成为越南与联合国及国际社会之间的有效桥梁；继续分享越南的发展成果，展现一个充满活力、勇于创新、自力更生、自强不息并愿与世界各国携手同行的越南形象。（完）
+
+標籤：越南国会主席陈青敏、会见、联合国驻越南协调员宝琳·塔梅西斯、融入国际
 
 
 ---
@@ -62,7 +106,7 @@
 
 黎明兴要求政府党委各委员根据会议决议制定具体实施方案，重点落实政府2027年《第01/NQ-CP号决议》，确保完成经济社会发展计划、国家财政预算及党建工作各项目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp-6dmIcbpmHYXa8_Dyqz2Yt3HMUUgbiHxSV_H3bXTEnC-KfznKyZ2lq2XqqwkXC0E234gO9mHDElyuqb5UaCF5TNUg8-W-arPQJ4f1YY-9nNkZBObnN1TaxcQuYEC5Ydy7x0DsyRJ4DFcXdpxZRBHGY3kOXY1VhQOrNHYcwyP6sA%2Fvnanet_potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-9230124.jpg.avif&q=75" alt="vnanet_potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-9230124.jpg"></div><p align="center"><em>vnanet_potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-9230124.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp-6dmIcbpmHYXa8_Dyqz2Yt3HMUUgbiHxSV_H3bXTEnC-KfznKyZ2lq2XqqwkXC0E234gO9mHDElyuqb5UaCF5TNUg8-W-arPQJ4f1YY-9nNkZBObnN1TaxcQuYEC5Ydy7x0DsyRJ4DFcXdpxZRBHGY3kOXY1VhQOrNHYcwyP6sA/vnanet_potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-9230124.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-9230124.jpg"></div><p align="center"><em>vnanet_potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-9230124.jpg</em></p>
 
 政府总理黎明兴在会议上发表讲话 图自越通社
 
@@ -72,51 +116,13 @@
 
 
 ---
-### 黎明兴总理：将体制打造成为国家动力、资源和竞争优势
-
-*2026-12-17 15:46｜更新：2026-12-17 16:08｜Vietnam+ (VietnamPlus)*
-
-越通社河内 ——12月17日，越南政府总理黎明兴在河内出席司法部门2026年工作总结暨2027年工作部署会议。会议以线上线下相结合方式举行，主会场设在司法部总部，并与全国各省、市人民委员会进行视频连线。 发挥体制质量“把关人”作用 黎明兴总理在会议指导发言时强调，为实现今后快速、可持续发展，越南需要现代、透明、通畅的法律基础，不仅解决瓶颈，还疏通资源，为革新和国家发展开辟道路。 评价2026年工作成果时，黎明兴总理认可司法部做好党建工作、履行好职能任务和组织机构工作，同时接收一些新任务；体制战略参谋工作得到提升，中央完善体制和执行法律指导委员会常设机构作用得到发挥；完成大量立法工作，首次在全国范围组织对4.3万多份法律规范性文件进行全面审查。判决执行、司法行政、司法辅助和数字化转型工作也取得许多进步。 黎明兴总理代表政府表彰司法部门的努力和成果，同时指出一些不足之处，如政策质量不均衡；一些部委立法纪律、规矩不严；法律组织实施仍较薄弱；法制干部队伍质量不均衡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaV7xfT82XSY6v_F0KgVIS7-vBs1ulzcsN8KYwtvQkF3KFW0N_kqc2orVVeixNRkn9wTzjtuO9hLeJu64n9rofOvcxmSVteyvAsX58jLSReAfmWcHnyMSSf7zVzHo2NHM1MUKsmc7wxa0y2wejONeflxB4nYBe2VcmYbb0AVqsVrw%2Fvnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-2027-9225701.jpg.avif&q=75" alt="vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-2027-9225701.jpg"></div><p align="center"><em>vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-2027-9225701.jpg</em></p>
-
-政府总理黎明兴与各位代表合影。图自越通社
-
-黎明兴总理要求司法部门将建党整党与建设专业、现代、廉洁、纪律、规矩的司法行业相结合，发挥政府和国会战略参谋和体制质量把关机构作用，按期保质落实2027年立法计划和第十六届国会立法方向，同时提高政策审查质量并视其为关键任务。 全面革新法律组织实施工作 黎明兴总理要求确保法律生效后同步、及时组织实施，督促颁布各项实施细则，特别是2027年初生效的法律，不让文件积压状况重演。同时，全面革新法律组织实施工作，加强检查、审查、处理矛盾、重叠、不合理规定，并建设法律规范性文件颁布后效果评估指标体系。 2027年，司法部需抓紧完善、提请颁布和开展三项重要方案：完善国家法律体系战略；建设守法文化，确保崇尚宪法和法律成为社会一切主体行为标准；2026—2031年阶段促进革新、提高法律组织实施工作效率。 对于民事判决执行工作，黎明兴总理要求完成被交付指标，在腐败、经济案件，特别是大案资产追回中创造明显转变。 关于国际投资争端，黎明兴总理指示从应对思维转向主动预防，从政策制定和实施大项目环节加强法律风险早期预警，确保国内法与国际承诺相兼容。同时，建设足以参与解决争端、保护国家和民族利益的越南律师、专家队伍。 黎明兴总理要求推进司法领域改革，提高人力资源质量并在数字化转型中实现突破，特别是完善国家法律数据库、行业数字平台和人工智能应用。 强调完善体制、法律是整个政治体系共同任务，不仅是司法行业，黎明兴总理相信，司法部门将圆满完成被交付任务，为将体制真正打造成为国家动力、资源和竞争优势，推动国家快速、可持续发展作出贡献。（完）
-
-標籤：黎明兴总理、机制体制、政府总理、司法、司法部门、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66
-
-
----
-### 越南政府总理黎明兴部署司法部门2027年重点任务
-
-*2026-12-17 18:26｜Vietnam+ (VietnamPlus)*
-
-12月17日，越南政府总理黎明兴在河内出席司法部门2026年工作总结暨2027年工作部署会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F64RNkQrEgDw%2Fhqdefault.jpg&q=75"></div>
-
-评价2026年工作成果时，黎明兴总理认可司法部做好党建工作、履行好职能任务和组织机构工作，同时接收一些新任务；体制战略参谋工作得到提升，中央完善体制和执行法律指导委员会常设机构作用得到发挥；完成大量立法工作，首次在全国范围组织对4.3万多份法律规范性文件进行全面审查。判决执行、司法行政、司法辅助和数字化转型工作也取得许多进步。
-
-黎明兴总理要求司法部门将建党整党与建设专业、现代、廉洁、纪律、规矩的司法行业相结合，发挥政府和国会战略参谋和体制质量把关机构作用，按期保质落实2027年立法计划和第十六届国会立法方向，同时提高政策审查质量并视其为关键任务。确保法律生效后同步、及时组织实施，督促颁布各项实施细则，特别是2027年初生效的法律，不让文件积压状况重演。同时，全面革新法律组织实施工作，加强检查、审查、处理矛盾、重叠、不合理规定，并建设法律规范性文件颁布后效果评估指标体系。
-
-2027年，司法部需抓紧完善、提请颁布和开展三项重要方案：完善国家法律体系战略；建设守法文化，确保崇尚宪法和法律成为社会一切主体行为标准；2026—2031年阶段促进革新、提高法律组织实施工作效率。
-
-对于民事判决执行工作，黎明兴总理要求完成被交付指标，在腐败、经济案件，特别是大案资产追回中创造明显转变。
-
-关于国际投资争端，黎明兴总理指示从应对思维转向主动预防，从政策制定和实施大项目环节加强法律风险早期预警，确保国内法与国际承诺相兼容。（完）
-
-標籤：越南政府总理黎明兴、司法部、2027年重点任务、部署会议
-
-
----
 ### 数字化转型将通关时间缩短至2分钟
 
 *2026-12-18 16:17｜更新：2026-12-18 16:29｜Vietnam+ (VietnamPlus)*
 
 越通社谅山——在谅山省各口岸，货物进出口活动日益活跃，同时对快速、准确、透明办理通关手续也提出了更高要求。为贯彻落实越共中央政治局关于推动科技、创新和国家数字化转型实现突破的第57号决议，推进数字海关系统建设，试点实施与海关单证资料数字化相结合的集中通关模式，越南第六区海关分局已将数字化转型确立为核心举措，旨在提升管理能力，同时为增加财政收入拓展更多空间。 技术赋能改变管理模式 2026年，第六区海关分局继续升级软件系统，开发服务管理与业务工作的应用程序。其中最为突出的是出入境公路运输车辆管理软件，实现了与谅山省数字口岸平台及智慧口岸系统的数据互联共享，为自2027年1月1日起实施口岸基础设施使用费自动征收奠定了基础。 得益于该软件，每辆车的通关手续办理时间从约10分钟缩短至2分钟；一线直接办理业务的海关工作人员从25人减少至5人，精简80%。2026年，该系统累计协助办理出入境车辆超过63.4万辆次，接收电子舱单超过63.4万份。 自2026年9月起，该分局在所有公路口岸推行多份报关单通过同一个二维码进行非现金支付模式。将电子申报、电子货物清单的接收与确认以及在线支付整合起来，有效减少了线下交易和等待时间，进一步提升了公开透明度。 河内阳东发展进出口有限责任公司代表裴林平表示，电子申报和二维码支付帮助企业更加主动地办理手续、调配车辆和安排货物交接计划。经常经由友谊国际口岸通行的宁平省司机阮文安也评价称，电子化手续有助于司机灵活掌握行程，降低额外费用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D25DaZrvSeGIcTUs19XlIU2QwbG2D3rab0NXnlnyez_m6RytV0aw5mDI82GRgBxADLQGXZitheF94lSGb3J5rOUnlEmrFnPXRSwgt90JesfVYEAFzf-KuxiWhbaoHwbWrLw%2Fvnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg.avif&q=75" alt="vnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg"></div><p align="center"><em>vnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D25DaZrvSeGIcTUs19XlIU2QwbG2D3rab0NXnlnyez_m6RytV0aw5mDI82GRgBxADLQGXZitheF94lSGb3J5rOUnlEmrFnPXRSwgt90JesfVYEAFzf-KuxiWhbaoHwbWrLw/vnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg"></div><p align="center"><em>vnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg</em></p>
 
 整机进口机械设备接受友谊国际口岸海关力量对车架号、发动机号及原产地证明的仔细检查。图自越通社
 
@@ -126,15 +132,19 @@
 
 
 ---
-### 越南工业地产迎来新一轮增长浪潮
+### 2027年“家乡之春”活动将于明年1月30日在河内举行
 
-*2026-12-18 15:18｜更新：2026-12-18 15:23｜Vietnam+ (VietnamPlus)*
+*2026-12-18 19:05｜更新：2026-12-18 19:29｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYFG3-E5MqnxDXkLM9-aquWxedzRXtOkR2akmFC1e6ODJBEOKmM7bti-u5zxQigLkybu_hM11QZ9KNohBm41ZsdjRkPv3zsKCfzVX-f79dV63VMinOe7KqEUc59vPT4FopShcFwZyWC4M3Nqb7TjB-8n%2Fvnanet_potal-hoi-thao-co-hoi-vang-tu-bat-dong-san-cong-nghiep-thanh-pho-ho-chi-minh-8154786.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGXIOgRcfXjV6vmuZU0It6LFVeIvTGTDqAAoyp5b2sWUYMKwVdWur3oPAefxu5BkhIivGWzuVxTOOB8_7fR90uLXlPoFguCUD-g6T0psRtYetEh5HxhmDjpmWVa_Tb6XkXl3aJb8Dab782lykS7OfxL/vnanet_potal-chu-tich-nuoc-du-chuong-trinh-nghe-thuat-dac-biet-xuan-que-huong-2026-8581349.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-越通社河内——据世邦魏理仕（Cushman & Wakefield）发布的《2027年亚太地区工业地产展望报告》（APAC Outlook 2027）预测，工业领域的蓬勃发展浪潮将推动2027年越南经济增长率达到11%。随着外国直接投资（FDI）资金流入，以及物流基础设施体系不断完善，这一增长前景正为越南国内工业地产市场奠定基础。 根据世邦魏理仕越南公司发布的2026年第三季度越南房地产市场最新报告，预计2026年至2028年期间，越南北部工业地产供应量将继续增加。市场预计将新增约8577公顷工业园区用地、近96.5万平方米现成厂房以及约69.2万平方米现成仓库，主要集中在北宁市和海防市。同时，凭借土地储备充足、成本具有竞争力以及互联互通基础设施日益完善等优势，工业发展活动正向兴安省、宁平省和富寿省扩展。 在越南南部，预计2026年至2028年期间，市场将新增约5254公顷工业园区用地和128万平方米现成厂房，并在2030年前新增68.1万平方米现成仓库。截至2026年第三季度，仓库出租率达到93.7%，其中胡志明市高达99.1%。预计新增供应将满足市场现有需求。 此外，隆城国际机场、滨禄—隆城高速公路和三号环城路等重点基础设施项目有望改善区域互联互通能力，从而为货物运输和配送活动提供支持。 与亚太地区（APAC）许多市场供应量下降的趋势相比，越南工业地产仍处于扩张阶段。然而，随着租户日益重视运营效率和物业标准，供应规模已不再是唯一优势。项目质量以及满足企业需求的能力，将在吸引租户方面发挥越来越重要的作用。 世邦魏理仕越南公司办公楼及工业地产租赁部副总监章国端女士认为，尽管亚太地区部分市场的供应量正逐渐收缩，但越南到2030年仍有新增供应的空间。这为市场提前满足企业扩张需求创造了机遇，同时也对产品质量提出了更高要求。 在亚太地区，世邦魏理仕表示，与人工智能（AI）相关产品的出口正成为亚太地区经济的重要增长动力之一。报告显示，来自中国台湾、韩国、中国和东南亚的半导体出口活动正在推动该地区的贸易和商业投资。 除AI之外，国内消费、基础设施投资和生产扩张也继续推动亚太地区工业地产市场发展，帮助印度和东南亚等部分主要经济体保持较高增长，且增长态势比该地区整体水平更加稳定。 由于需求持续保持积极态势，预计亚太地区工业地产市场的空置率将继续下降。根据报告的基准情景，整个地区的空置率将从2025年的10.4%降至2028年的7.2%。这一趋势有望为租金在调整阶段后恢复创造条件。 尽管整体前景积极，市场仍面临三大主要风险：能源价格波动、关税政策，以及受人工智能相关预期影响而出现的股市调整可能性。（完）
+越通社河内——据海外越南人国家委员会消息，外交部海外越南人国家委员会将联合有关部门举办2027年“家乡之春”活动，活动定于2027年1月30日（丙午年腊月二十三）在河内举行。
 
-標籤：世邦魏理仕、工业地产、越南经济增长、章国端、工业园区、Kinh tế tư nhân、NQ 68
+活动将包括越南美食大联欢和文艺交流晚会，晚会由越南电视台VTV1和VTV4频道现场直播。“家乡之春”是面向全球越南侨胞举办的年度迎春活动，旨在增进海外侨胞与祖国之间的联系。
+
+组委会邀请在海外生活、工作和学习的越南侨胞于2026年12月30日前通过以下链接报名： https://forms.gle/QdwCNaE9TXCkMmVu5 报名者须准确、完整填写各项信息，特别是电子邮箱地址。信息填写错误、不完整或逾期报名者将不予受理。报名信息提交成功后，侨胞将收到邮件确认。该邮件仅确认组委会已收到报名信息，并非正式邀请函。相关手续完成后，组委会将通过电子邮件发送后续通知及参会指引。 联系方式： 阮氏钗，海外越南人国家委员会社团工作处专员；电话：（84-243）8240401～8240404（分机104）；电子邮箱：vu1.ubnv@gmail.com。 “家乡之春”活动已成为全球越南侨胞每年春节期间相聚的重要平台，充分体现了越南党和国家对海外侨胞的关心，也进一步增进了侨胞与祖国之间的感情。（完）
+
+標籤：家乡之春、2027年春节、海外越南人、越南侨胞、河内、侨胞与祖国联系、VNHP
 
 
 ---
@@ -144,7 +154,7 @@
 
 12月18日下午，古巴驻越南大使馆在河内举行仪式，向越南红十字会移交古巴共和国团结勋章，并向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlG3-E5MqnxDXkLM9-aquWxRfSEi_k3_PpRu_lVJAd2SNSFP34vCxaiiFhlfll4nqOQnoXCK3jIr5OuwgMQrDYEGFc-5_GW_l3yRPi3YXih2bXdQKaML9lktRPu2yYZ9EiSGnp8hHXUU9SQRnFTC8yK%2Fvnanet_potal-nha-nuoc-cuba-trao-tang-huan-chuong-doan-ket-cho-hoi-chu-thap-do-viet-nam-9229833.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlG3-E5MqnxDXkLM9-aquWxRfSEi_k3_PpRu_lVJAd2SNSFP34vCxaiiFhlfll4nqOQnoXCK3jIr5OuwgMQrDYEGFc-5_GW_l3yRPi3YXih2bXdQKaML9lktRPu2yYZ9EiSGnp8hHXUU9SQRnFTC8yK/vnanet_potal-nha-nuoc-cuba-trao-tang-huan-chuong-doan-ket-cho-hoi-chu-thap-do-viet-nam-9229833.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——12月18日下午，受古巴共和国主席委托，古巴驻越南大使馆在河内举行仪式，向越南红十字会移交古巴共和国团结勋章，并向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。 古巴驻越南大使罗赫略·波兰科·富恩特斯对越南人民给予古巴人民的深情厚谊和无私支持表示衷心感谢，并高度评价越南红十字会发起的援古募捐活动。2025年，为期65天的首轮募捐筹集善款逾6500亿越盾（约合2500万美元）；2026年，第二轮募捐再筹集1000亿越盾（约合380万美元），用于向古巴提供粮食援助。 罗赫略·波兰科·富恩特斯强调，授予团结勋章和友谊勋章体现了古巴国家对越南红十字会及阮海英个人在支持古巴人民、培育两个民族特殊友谊方面所作贡献给予的高度认可与珍视。 他重申，古巴人民将永远铭记越南人民的崇高义举，这必将进一步深化两国团结互助的优良传统。 越南红十字会中央委员会副主席阮士长表示，这一荣誉既是对越南红十字会所作贡献的充分肯定，也彰显了越南人民崇尚人道、珍视国际团结的精神，体现了越南民族仁爱、始终如一的传统美德。 由胡志明主席和菲德尔·卡斯特罗领袖亲手缔造，并经两国历代领导人和人民精心培育的越古两国传统特殊友好关系已成为纯洁和始终如一国际团结精神的光辉典范。越南红十字会始终将援古募捐和人道主义援助作为传承和深化两国友谊的实际行动，以切实援助表达越南人民对古巴人民的深厚情谊和坚定支持。
 
@@ -160,7 +170,7 @@
 
 越通社高平——12月18日，越南高平省里国乡与中国广西壮族自治区崇左市及大新县政府在854—855号界碑区域联合举行货物通关仪式，正式启用里板（越南）—硕龙（中国）双边口岸所属的板孔（Bản Khoòng）—岩应通道。 板孔—岩应通道的通关活动依据政府决议实施。这是双方职能部门和地方政府经过协调、交流并做好必要准备后取得的成果，旨在增设贸易连接点，有效开发边境地区的潜力和优势。 在仪式上，里国乡人民委员会主席灵富强表示，板孔—岩应通道投入运营，对于扩大贸易往来、推动越南高平与中国广西之间的经济合作具有重要意义。新通道将为市场对接提供便利，拓宽当地农产品，特别是原料甘蔗的销路，同时为贸易、服务和运输等领域的合作拓展空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbal5LBkm7HZzkbXDx9cCYEzcmR4cTPqqcos4z5oKyJsBKijHusNZIolVbZH_JNAww9kJS5RNSPGgwrXFpjv9RNMptDqZ0XhMFPnwIQpU6qqFm6i1fG5Bad1mQltkzsv42Sw%2F191140-191139-191131-cac-dai-bieu-nhan-nut-thong-quan-11360118-12183318-12184918.jpg.avif&q=75" alt="191140-191139-191131-cac-dai-bieu-nhan-nut-thong-quan-11360118-12183318-12184918.jpg"></div><p align="center"><em>191140-191139-191131-cac-dai-bieu-nhan-nut-thong-quan-11360118-12183318-12184918.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbal5LBkm7HZzkbXDx9cCYEzcmR4cTPqqcos4z5oKyJsBKijHusNZIolVbZH_JNAww9kJS5RNSPGgwrXFpjv9RNMptDqZ0XhMFPnwIQpU6qqFm6i1fG5Bad1mQltkzsv42Sw/191140-191139-191131-cac-dai-bieu-nhan-nut-thong-quan-11360118-12183318-12184918.jpg.avif?w=800&ssl=1&quality=75" alt="191140-191139-191131-cac-dai-bieu-nhan-nut-thong-quan-11360118-12183318-12184918.jpg"></div><p align="center"><em>191140-191139-191131-cac-dai-bieu-nhan-nut-thong-quan-11360118-12183318-12184918.jpg</em></p>
 
 双方代表按下启动按钮，标志着里板—硕龙口岸板孔-岩应通道正式投入运行。图片来源：baocaobang.vn
 
@@ -176,7 +186,7 @@
 
 800年前，李龙祥王叔离开大越，远渡重洋来到高丽，开启了一段特殊的历史旅程。在这片土地上，他开创了华山李氏宗族。历经数百年传承，其后裔始终铭记自己的越南血脉，不忘祖籍渊源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff1HsdOzkg_Q%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/f1HsdOzkg_Q/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 八个世纪过去了，尽管分居两国，华山李氏后裔世世代代始终心系故土，不忘祖源。值此李龙祥王叔赴高丽800周年（1226—2026年）之际，来自韩国及越南多个省市的代表和李氏后裔齐聚李朝发祥地的北宁市都庙（李八帝庙），缅怀先祖，追寻宗族历史。
 
@@ -202,47 +212,11 @@
 
 *2026-12-18 16:39｜更新：2026-12-18 16:44｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt19CVINNIRP1hNc1WuZxFmm-QDbXNSjuIHwbiu35KGpHjSpY42H6sB7Xb9AL4d6Wg0V6g1md61M28BLeJgKQ2cBHUN03TXEjBVXZ9DeTiZVLOxHA1ehcNSTGMsmrYDJtcgvMWTdARRk-usgEGe5Eg8KECji5uWNUErKUnEEQH8Gg%2Fvnanet_potal-lan-toa-tinh-than-nhan-ai-vun-dap-tinh-huu-nghi-viet-nam-hungary-trong-mua-giang-sinh-9228003.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt19CVINNIRP1hNc1WuZxFmm-QDbXNSjuIHwbiu35KGpHjSpY42H6sB7Xb9AL4d6Wg0V6g1md61M28BLeJgKQ2cBHUN03TXEjBVXZ9DeTiZVLOxHA1ehcNSTGMsmrYDJtcgvMWTdARRk-usgEGe5Eg8KECji5uWNUErKUnEEQH8Gg/vnanet_potal-lan-toa-tinh-than-nhan-ai-vun-dap-tinh-huu-nghi-viet-nam-hungary-trong-mua-giang-sinh-9228003.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内 ——越通社驻欧洲记者报道，在迎接2027年圣诞节和新年气氛中，12月16日，越南驻匈牙利大使馆与匈牙利越南人协会在匈牙利佐洛埃格塞格市家庭和儿童保护中心联合开展送温暖、献爱心看望慰问活动。 越南驻匈牙利大使裴黎泰、佐洛埃格塞格市市长巴拉伊茨·佐尔坦、匈牙利越南人协会代表，以及老年人护理中心、家庭和儿童保护中心负责人和该市困难家庭代表参加活动。 裴黎泰在活动上发言时强调，佐洛埃格塞格在越南人民心中始终占有特殊位置，不仅因为这里有胡志明主席雕像——越匈友谊的象征，还因为该市政府和人民数十年来对越南给予的美好感情。 赠送的慰问品虽然物质上不大，但体现了大使馆和匈牙利越南人的真心。 裴黎泰同时感谢市政府、各社会支持机构、匈牙利越南人协会、爱心人士共同努力使活动成功举办。 佐洛埃格塞格市市长巴拉伊茨·佐尔坦高度评价大使馆和匈牙利越南人对市民，特别是困难群众的良好感情和关心，同时强调这些活动对巩固越匈人民友谊的意义。 除佐洛埃格塞格活动外，在2027年圣诞节和新年之际，匈牙利越南人还在布达佩斯多个郡开展志愿活动，与当地困难群众分享爱心。（完）
 
 標籤：圣诞、传播仁爱、爱心、越匈、越南与匈牙利、越南驻匈牙利大使馆、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
-### ☕️ 越通社新闻下午茶（2026.12.18）
-
-*2026-12-18 16:29｜更新：2026-12-18 16:40｜Vietnam+ (VietnamPlus)*
-
-越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NwouKHqO6Xjnk0NMud9dux0DPPO-yCZttoUBECYgqb1eEl7O-EhjO7cgusRmr-AF4MvC_OmxHSDgUfyMvTbyvMShDDK8RwlsTHb5FK8bpUxPZk8IFs8-yG0E9lw3aztdCnSydtC-BQPXgPIObRy5rIxQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1.jpg.avif&q=75" alt="vnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1.jpg"></div><p align="center"><em>vnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1.jpg</em></p>
-
-党和国家领导人瞻仰胡志明主席陵。图自越通社
-
-越通社河内——·值此纪念全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月18日上午，越共中央委员会、国家主席、国会、政府代表团前往向胡志明主席陵敬献花圈和入陵瞻仰胡志明主席遗容，并在北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。 全文 ·应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。 全文 ·12月18日上午，安江省政府在泰山坊得婆坡（Dốc Bà Đắc）陵园隆重举行237具烈士遗骸瞻仰、追悼与安葬仪式。这批遗骸系2026—2027年旱季第26期搜寻归集、在柬埔寨及国内各战争时期牺牲的越南志愿军和专家烈士遗骸。 全文 ·在谅山省各口岸，货物进出口活动日益活跃，同时对快速、准确、透明办理通关手续也提出了更高要求。为贯彻落实越共中央政治局关于推动科技、创新和国家数字化转型实现突破的第57号决议，推进数字海关系统建设，试点实施与海关单证资料数字化相结合的集中通关模式，越南第六区海关分局已将数字化转型确立为核心举措，旨在提升管理能力，同时为增加财政收入拓展更多空间。 全文
-
-·据世邦魏理仕（Cushman & Wakefield）发布的《2027年亚太地区工业地产展望报告》（APAC Outlook 2027）预测，工业领域的蓬勃发展浪潮将推动2027年越南经济增长率达到11%。随着外国直接投资（FDI）资金流入，以及物流基础设施体系不断完善，这一增长前景正为越南国内工业地产市场奠定基础。 全文
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaUHXHovuvnzOmORQtF-v0q94GCXPTJGomrFHah9JUFIMCSaysTN8qVTrsLO7p0D7d9WOeseipsgNK4Efxt9Sfff7hHqOeAojy991OdlRWy73%2Fvnanet_potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-13-8925811.jpg.avif&q=75" alt="vnanet_potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-13-8925811.jpg"></div><p align="center"><em>vnanet_potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-13-8925811.jpg</em></p>
-
-虾类加工出口。图自越通社
-
-·尽管外部变化难以预料，2026年越南经济仍保持令人瞩目的增长势头。亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨（Scott Roberts）近日接受越通社记者采访时，就2026年越南增长成果、2027年前景及今后需优先推进的改革分享了看法。 全文 ·越南货物进出口总额历史上首次突破1万亿美元大关，标志着贸易规模与经济一体化水平迈上新台阶。在全球贸易动荡加剧、关税政策多变、各市场对进口商品要求不断提高的背景下，所要面临的挑战不仅在于保持增长势头，还在于拓展市场、提升竞争力，巩固越南货在全球供应链中的地位。 全文 ·当地时间12月17日，越南常驻联合国代表团团长杜雄越大使在题为“维护持久和平：防止冲突重演的领导力与伙伴关系”的高级别公开辩论会上指出，国家自主权、区域伙伴关系与和平文化是实现持久和平的基石。 全文 ·越通社驻欧洲记者报道，12月16日，越南驻保加利亚大使馆在索非亚举办以“无国界之美——致敬妇女、创意艺术与友谊”为主题的文化、艺术、时尚和美食交流活动。 全文 ·据越通社驻欧洲记者报道，12月17日，联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式在奥地利共和国首都维也纳联合国总部隆重举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajGBO2oUAMwtqT7Ra1JLwhQLnFV7AiJcrbht0uhThvWd-fc7_1bhTqMBL9ugNVwbqD4v5lC1PUl90_sRc17fla_fiCIx-YuzcvyStvRCpaV-dfK2E_RoQpya776UrMnnwR4%2Fvnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg.avif&q=75" alt="vnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg"></div><p align="center"><em>vnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg</em></p>
-
-附图。图自越通社
-
-·为了对教育培训进行根本性的全面革新，打造现代、人文、民主、公平的学习环境，北宁市将于2026—2030年试点推行“社会主义学校”模式。 全文 ·加快调整和重组公立高等教育机构体系，投资发展3至5所按照国际一流研究型大学模式建设的精英大学，是越南教育与培训部确定的重点任务之一。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NyGKvmpxw1zkbLHV3bmNAIJNkRVEYj1EGSpUpgp2nragZtdHiQuo-tZLNb9nCdOEYz3xGRbvDUAfVaj6NZFi7oABbG16bWfTnTfDKKtnG2wUQ%2Fvnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg.avif&q=75" alt="vnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg"></div><p align="center"><em>vnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg</em></p>
-
-大力推广大叻“千花之城”亲善好客、富有特色的形象。图自越通社
-
-·为迎接第十一届大叻花卉节，众多市民和游客前往林同省各花卉展示与艺术展览空间参观赏花。从国际蝴蝶兰展到春香湖畔及大叻市中心的绚丽微景观，斑斓花海营造出热烈的节庆氛围，展现了当地花卉产业的丰富性与多样性。 全文 ·12月18日上午，胡志明市重大节日纪念活动组委会在支棱公园举行纪念全国抗战日80周年（1946年12月19日—2026年12月19日）图片展开幕式。 全文 （完）
-
-標籤：越通社简讯、下午茶、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 
 ---
@@ -308,13 +282,49 @@
 
 
 ---
+### ☕️ 越通社新闻下午茶（2026.12.18）
+
+*2026-12-18 16:29｜更新：2026-12-18 16:40｜Vietnam+ (VietnamPlus)*
+
+越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NwouKHqO6Xjnk0NMud9dux0DPPO-yCZttoUBECYgqb1eEl7O-EhjO7cgusRmr-AF4MvC_OmxHSDgUfyMvTbyvMShDDK8RwlsTHb5FK8bpUxPZk8IFs8-yG0E9lw3aztdCnSydtC-BQPXgPIObRy5rIxQnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1.jpg"></div><p align="center"><em>vnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1.jpg</em></p>
+
+党和国家领导人瞻仰胡志明主席陵。图自越通社
+
+越通社河内——·值此纪念全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月18日上午，越共中央委员会、国家主席、国会、政府代表团前往向胡志明主席陵敬献花圈和入陵瞻仰胡志明主席遗容，并在北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。 全文 ·应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。 全文 ·12月18日上午，安江省政府在泰山坊得婆坡（Dốc Bà Đắc）陵园隆重举行237具烈士遗骸瞻仰、追悼与安葬仪式。这批遗骸系2026—2027年旱季第26期搜寻归集、在柬埔寨及国内各战争时期牺牲的越南志愿军和专家烈士遗骸。 全文 ·在谅山省各口岸，货物进出口活动日益活跃，同时对快速、准确、透明办理通关手续也提出了更高要求。为贯彻落实越共中央政治局关于推动科技、创新和国家数字化转型实现突破的第57号决议，推进数字海关系统建设，试点实施与海关单证资料数字化相结合的集中通关模式，越南第六区海关分局已将数字化转型确立为核心举措，旨在提升管理能力，同时为增加财政收入拓展更多空间。 全文
+
+·据世邦魏理仕（Cushman & Wakefield）发布的《2027年亚太地区工业地产展望报告》（APAC Outlook 2027）预测，工业领域的蓬勃发展浪潮将推动2027年越南经济增长率达到11%。随着外国直接投资（FDI）资金流入，以及物流基础设施体系不断完善，这一增长前景正为越南国内工业地产市场奠定基础。 全文
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaUHXHovuvnzOmORQtF-v0q94GCXPTJGomrFHah9JUFIMCSaysTN8qVTrsLO7p0D7d9WOeseipsgNK4Efxt9Sfff7hHqOeAojy991OdlRWy73/vnanet_potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-13-8925811.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-13-8925811.jpg"></div><p align="center"><em>vnanet_potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-13-8925811.jpg</em></p>
+
+虾类加工出口。图自越通社
+
+·尽管外部变化难以预料，2026年越南经济仍保持令人瞩目的增长势头。亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨（Scott Roberts）近日接受越通社记者采访时，就2026年越南增长成果、2027年前景及今后需优先推进的改革分享了看法。 全文 ·越南货物进出口总额历史上首次突破1万亿美元大关，标志着贸易规模与经济一体化水平迈上新台阶。在全球贸易动荡加剧、关税政策多变、各市场对进口商品要求不断提高的背景下，所要面临的挑战不仅在于保持增长势头，还在于拓展市场、提升竞争力，巩固越南货在全球供应链中的地位。 全文 ·当地时间12月17日，越南常驻联合国代表团团长杜雄越大使在题为“维护持久和平：防止冲突重演的领导力与伙伴关系”的高级别公开辩论会上指出，国家自主权、区域伙伴关系与和平文化是实现持久和平的基石。 全文 ·越通社驻欧洲记者报道，12月16日，越南驻保加利亚大使馆在索非亚举办以“无国界之美——致敬妇女、创意艺术与友谊”为主题的文化、艺术、时尚和美食交流活动。 全文 ·据越通社驻欧洲记者报道，12月17日，联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式在奥地利共和国首都维也纳联合国总部隆重举行。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajGBO2oUAMwtqT7Ra1JLwhQLnFV7AiJcrbht0uhThvWd-fc7_1bhTqMBL9ugNVwbqD4v5lC1PUl90_sRc17fla_fiCIx-YuzcvyStvRCpaV-dfK2E_RoQpya776UrMnnwR4/vnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg"></div><p align="center"><em>vnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg</em></p>
+
+附图。图自越通社
+
+·为了对教育培训进行根本性的全面革新，打造现代、人文、民主、公平的学习环境，北宁市将于2026—2030年试点推行“社会主义学校”模式。 全文 ·加快调整和重组公立高等教育机构体系，投资发展3至5所按照国际一流研究型大学模式建设的精英大学，是越南教育与培训部确定的重点任务之一。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NyGKvmpxw1zkbLHV3bmNAIJNkRVEYj1EGSpUpgp2nragZtdHiQuo-tZLNb9nCdOEYz3xGRbvDUAfVaj6NZFi7oABbG16bWfTnTfDKKtnG2wUQ/vnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg"></div><p align="center"><em>vnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg</em></p>
+
+大力推广大叻“千花之城”亲善好客、富有特色的形象。图自越通社
+
+·为迎接第十一届大叻花卉节，众多市民和游客前往林同省各花卉展示与艺术展览空间参观赏花。从国际蝴蝶兰展到春香湖畔及大叻市中心的绚丽微景观，斑斓花海营造出热烈的节庆氛围，展现了当地花卉产业的丰富性与多样性。 全文 ·12月18日上午，胡志明市重大节日纪念活动组委会在支棱公园举行纪念全国抗战日80周年（1946年12月19日—2026年12月19日）图片展开幕式。 全文 （完）
+
+標籤：越通社简讯、下午茶、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
 ### 越南政府副总理范氏清茶出席安江省237具烈士遗骸追悼安葬仪式
 
 *2026-12-18 16:12｜更新：2026-12-18 16:32｜Vietnam+ (VietnamPlus)*
 
 越通社安江省——12月18日上午，安江省政府在泰山坊得婆坡（Dốc Bà Đắc）陵园隆重举行237具烈士遗骸瞻仰、追悼与安葬仪式。这批遗骸系2026—2027年旱季第26期搜寻归集、在柬埔寨及国内各战争时期牺牲的越南志愿军和专家烈士遗骸。 越共中央书记处书记、政府副总理、烈士遗骸搜寻归集与身份确认国家指导委员会（515指导委员会）主任范氏清茶，国防部副部长阮文熊上将，各部委、安江省代表及当地群众出席仪式。 仪式上，范氏清茶副总理与各位代表敬献花圈和上香，深切缅怀为祖国独立自由及履行崇高国际义务而英勇牺牲的烈士们。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajFpxOnZ9IqLMiS5cOVpXEOlMuY5r8vsrIZ3o3uVLj_RjxOjFUnHiFqOpLp3emKt1aQ3jCCYi6iBoYdHs-1N4oVF3DschTKWwCt6r4njSFeCnoNxXWbQzdEFs8__cnn4e-6ysA1OH6SGGWtWJGHsLa-9n1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_potal-pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-tinh-an-giang-9228445-2.jpg.avif&q=75" alt="vnanet_potal-pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-tinh-an-giang-9228445-2.jpg"></div><p align="center"><em>vnanet_potal-pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-tinh-an-giang-9228445-2.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajFpxOnZ9IqLMiS5cOVpXEOlMuY5r8vsrIZ3o3uVLj_RjxOjFUnHiFqOpLp3emKt1aQ3jCCYi6iBoYdHs-1N4oVF3DschTKWwCt6r4njSFeCnoNxXWbQzdEFs8__cnn4e-6ysA1OH6SGGWtWJGHsLa-9n1wT1HORt0-UfhmcuNu6qQ/vnanet_potal-pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-tinh-an-giang-9228445-2.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-tinh-an-giang-9228445-2.jpg"></div><p align="center"><em>vnanet_potal-pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-tinh-an-giang-9228445-2.jpg</em></p>
 
 自2026—2027年旱季第26期开始至2026年12月10日，搜寻归集队已搜寻237具烈士遗骸，其中1具烈士遗骸已确认身份。图自越通社
 
@@ -332,7 +342,7 @@
 
 *2026-12-18 15:38｜更新：2026-12-18 16:11｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0-zpr2_nASK7UGTBvbJryODKPnHM3qoDwkLt1Ksy7T2PPzRuGAqlTxaqf2k-xoNIavhHoZZHa6Az2qHC56zbqk3q4BBbp7kRQmw22IR1mFBSbMU7sbMnh1Ek7v6IPNSh2IR90Q5B9RAlTH6lN91ckr%2Fvnanet_potal-le-ky-niem-60-nam-thanh-lap-uy-ban-lien-hop-quoc-ve-luat-thuong-mai-quoc-te-9227912.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0-zpr2_nASK7UGTBvbJryODKPnHM3qoDwkLt1Ksy7T2PPzRuGAqlTxaqf2k-xoNIavhHoZZHa6Az2qHC56zbqk3q4BBbp7kRQmw22IR1mFBSbMU7sbMnh1Ek7v6IPNSh2IR90Q5B9RAlTH6lN91ckr/vnanet_potal-le-ky-niem-60-nam-thanh-lap-uy-ban-lien-hop-quoc-ve-luat-thuong-mai-quoc-te-9227912.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——据越通社驻欧洲记者报道，12月17日，联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式在奥地利共和国首都维也纳联合国总部隆重举行。仪式由联合国副秘书长兼法律顾问埃莉诺·哈马舍尔德（Elinor Hammarskjöld）和UNCITRAL执行秘书安娜·茹班-布雷（Anna Joubin Bret）共同主持。 UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统一、协调和现代化，致力于消除跨境贸易中的法律障碍并促进经济可持续发展。此次纪念仪式回顾了委员会过去60年取得的成就，并就国际贸易深刻变革背景下的未来发展方向进行了交流。 越南常驻维也纳联合国各组织代表团团长武黎泰煌大使在纪念仪式上发言时强调了1958年《承认及执行外国仲裁裁决公约》（简称《纽约公约》）、1980年《联合国国际货物销售合同公约》、《贸易法委员会国际商事仲裁示范法》以及电子商务相关文件等UNCITRAL标志性文书，指出这些文件为便利跨境交易、解决争端、推动各国法律改革以及增强企业和投资者信心发挥了重要作用。在多边主义面临诸多挑战、国际贸易与投资深刻演变，以及数字技术、人工智能快速发展和绿色转型加速推进的背景下，UNCITRAL在促进国际合作、制定确保各法律体系间确定性、公平性和可信度的法律解决方案方面发挥着日益重要的作用。 武黎泰煌强调，越南坚定支持多边主义和以国际法为基础、联合国发挥核心作用的国际秩序，将国际法视为和平合作、可持续发展与共同繁荣的基石。作为2025—2031年任期UNCITRAL成员国，越南承诺以积极、建设性和负责任的态度参与委员会工作。越南已在投资者与东道国争端解决机制改革、国际商事仲裁、电子商务等领域作出贡献，并提议研究与碳信用市场相关的法律问题。同时，越南注重推动有效落实UNCITRAL各项法律文件，并落实2025年签署的合作谅解备忘录，加强与秘书处在文件普及、技术援助和法律能力建设方面的合作。 关于今后的发展方向，越南建议UNCITRAL优先完善法律框架以应对贸易与投资领域的新挑战；加大技术援助力度，加强能力建设，推动各项法律文书的实施，尤其是在发展中国家的实施；同时提升包容性，确保拥有不同法律体系、经济条件和发展优先事项的国家都能实质性参与法律文件的制定与实施进程。越南还呼吁各成员国继续支持UNCITRAL，确保秘书处获得可持续资源，并重申愿同各方合作推动形成现代、包容、高效的国际贸易法律框架。（完）
 
@@ -346,7 +356,7 @@
 
 越通社河内 ——越通社驻欧洲记者报道，12月16日，越南驻保加利亚大使馆在索非亚举办以“无国界之美——致敬妇女、创意艺术与友谊”为主题的文化、艺术、时尚和美食交流活动。保加利亚外交部副部长伊万卡·塔舍娃、各位女大使、大使夫人、外交使团代表、企业界、创意艺术界和保加利亚友人出席活动。 越南驻保加利亚大使阮氏明月在开幕发言中强调，外交不仅通过正式会晤和协议实施，还是连接人、增进理解并在共同价值基础上建设关系的过程。时尚、艺术和美食是能够跨越边界和文化差异的语言，有助于拉近人与人之间的距离。 活动上，嘉宾参观、了解三个品牌的产品，包括在越南生产的Lissé手袋系列，带有保加利亚艺术印记的Décollage Studio围巾设计，以及Cela Cafe的越南咖啡产品。 保加利亚外交部副部长伊万卡·塔舍娃在活动上发言时高度评价越南大使馆的倡议，同时认可企业界作用和妇女在促进交流、连接人民和培育两国传统友谊的创意贡献，希望类似合作模式继续发展和推广。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaUHXHovuvnzOmORQtF-v0q-pIcgo_jxdzEn6t1auan6A327nIXScfXVL4aSzihgyNLW02quLozaVJYdto4vNsD3zTmQzW3ipTG9iK0gbssRlBetG8BQj_RN5PUDGZxx5k-XdolvwNpvvzaXKRLs5_Es%2Fvnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg.avif&q=75" alt="vnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg"></div><p align="center"><em>vnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaUHXHovuvnzOmORQtF-v0q-pIcgo_jxdzEn6t1auan6A327nIXScfXVL4aSzihgyNLW02quLozaVJYdto4vNsD3zTmQzW3ipTG9iK0gbssRlBetG8BQj_RN5PUDGZxx5k-XdolvwNpvvzaXKRLs5_Es/vnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg"></div><p align="center"><em>vnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg</em></p>
 
 越南驻保加利亚大使阮氏明月同各时尚品牌代表合影。图自越通社
 
@@ -360,7 +370,7 @@
 
 *2026-12-18 15:33｜更新：2026-12-18 15:46｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8jFneYe5uf9RMg5E3BlPwSGac-dKteL0LEYUFfhdRItov2kb_GRqwLI0UICWJ0hw8PP1qfM5QOhvo7nq0bac6hDoIZ0QHag5z62pr_QOhTqbiPIoY74oISTO7oXPJdB_fifXBPUc5G3T5R-GZy427qp%2Fvnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8jFneYe5uf9RMg5E3BlPwSGac-dKteL0LEYUFfhdRItov2kb_GRqwLI0UICWJ0hw8PP1qfM5QOhvo7nq0bac6hDoIZ0QHag5z62pr_QOhTqbiPIoY74oISTO7oXPJdB_fifXBPUc5G3T5R-GZy427qp/vnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——为了对教育培训进行根本性的全面革新，打造现代、人文、民主、公平的学习环境，北宁市将于2026—2030年试点推行“社会主义学校”模式。首批试点覆盖4所教育机构，包括黎贵惇初中、阮登道高中、北宁民族寄宿制学校以及新安第一高中。选择不同学段和办学类型的学校，旨在评估该模式在不同教学组织条件下的适用性。 按照路线图，自2026年底至2026—2027学年结束，北宁市将重点梳理4所学校的现有条件，建立基础数据，完善评价标准体系并明确投资需求。2027—2028学年起，各试点学校将开始运行该模式的各项要素。北宁市计划在2028—2029学年开展中期评估，2029—2030学年进行总结验收，从而评价实施成效，进一步完善模式并研究推广可行性。
 
@@ -376,7 +386,7 @@
 
 *2026-12-18 11:13｜更新：2026-12-18 14:48｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYFG3-E5MqnxDXkLM9-aquWxBUwGgiGqD9Mq7cFEhAXWJQm7c7SVMGRqtiBA63h_lC8vdW6aEouWLp2ZRYCw0iJDNX-4t2SbnTwHyUhk5ki41qFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-doan-dai-bieu-quoc-hoi-viet-nam-lam-viec-tai-indonesia-9227945.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYFG3-E5MqnxDXkLM9-aquWxBUwGgiGqD9Mq7cFEhAXWJQm7c7SVMGRqtiBA63h_lC8vdW6aEouWLp2ZRYCw0iJDNX-4t2SbnTwHyUhk5ki41qFwXBnJYLgzc2pvtOMH7yc/vnanet_potal-doan-dai-bieu-quoc-hoi-viet-nam-lam-viec-tai-indonesia-9227945.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社雅加达——据越通社驻雅加达记者报道，12月16日至17日，由越共中央委员，国会常务委员会委员，国会国防、安全与对外委员会主任黎晋进上将率领的越南国会常务委员会代表团对印度尼西亚进行工作访问。此访旨在发挥议会外交的作用，将两国高层领导人达成的协议具体化，推动越南与印度尼西亚全面战略伙伴关系框架内的务实合作。 访问期间，越南代表团与印度尼西亚众议院跨议会合作委员会（BKSAP）和印度尼西亚参议院议会合作机构（BKSP）举行了工作会谈。 在会谈中，双方强调，国会及议会合作在巩固政治互信、完善法律框架以及推动双边关系可持续发展方面发挥着重要作用。双方同意加强代表团互访，分享立法和监督经验，并在地区和国际议会论坛上密切协调；同时发挥议员作用，推动两国地方之间建立合作联系，特别是在海洋经济、贸易、农业、旅游和民间交流等领域。 12月17日，越南代表团礼节性拜会了印度尼西亚国防部第一副部长理查德·塔鲁利·霍尔加·坦普布隆（Richard Taruli Horja Tampubolon）大将。黎晋进上将表示，希望加强越南国会国防、安全与对外委员会同印度尼西亚国防部及其专业机构之间的关系；高度评价双方近期在代表团互访、各军兵种合作、海警力量、军医和培训等领域取得的国防合作成果，同时希望印方继续分享经验，进一步加强海军人员培训合作。 双方一致同意继续有效维持现有合作机制，加强海上安全、军医、人道主义援助、灾害救援和网络安全等领域的协调，并在东盟国防合作机制中保持密切配合。 同日，越南代表团礼节性拜会了印度尼西亚外交部副部长阿里夫·哈瓦斯·奥格罗塞诺（Arif Havas Oegroseno）。黎晋进上将强调，印度尼西亚始终在越南外交政策中占有重要地位；建议印度尼西亚外交部继续发挥牵头协调作用，与两国各部委和部门配合，有效落实各项行动计划，并推动高层及各级代表团互访，以巩固政治互信。 黎晋进上将指出，随着双边贸易额已超过170亿美元，双方经济合作仍具有巨大潜力，并建议双方继续协调努力，推动双边贸易额超过180亿美元的目标。双方同意继续在东盟以及地区和国际论坛上保持密切协调，为和平、稳定和共同发展作出贡献。值此机会，阿里夫·哈瓦斯·奥格罗塞诺祝贺越南，并表示将积极支持越南成功担任2027年APEC主席国。 同日，黎晋进上将及工作代表团前往越南驻印度尼西亚大使馆，与使馆及各机构代表、常驻新闻机构和在印度尼西亚经营的越南企业代表进行会面。（完）
 
@@ -407,20 +417,6 @@
 亚行认为，简化行政手续、建立透明的法规体系、加强投资者保护以及改善融资可及性，将有助于进一步释放经济发展资源，为越南经济实现快速、可持续增长奠定基础。（完）
 
 標籤：亚洲开发银行、新闻发布会、越南经济
-
-
----
-### 大力推广大叻“千花之城”亲善好客、富有特色的形象
-
-*2026-12-18 11:19｜更新：2026-12-18 12:37｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZG3-E5MqnxDXkLM9-aquWx9dUAatT52b-_1qMe4Eu6QBj9qOQs5JLKykMNjnj0iVypkklFaatF6gqPKiPlxO-MQGwrqUj6GulCwCcUcr7R7c2QqJYuM0kCqQ9_2BAx2po%2Fvnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg.webp&q=75"></div>
-
-越通社林同省——为迎接第十一届大叻花卉节，众多市民和游客前往林同省各花卉展示与艺术展览空间参观赏花。从国际蝴蝶兰展到春香湖畔及大叻市中心的绚丽微景观，斑斓花海营造出热烈的节庆氛围，展现了当地花卉产业的丰富性与多样性。 在大叻高等专科学校，林同国际蝴蝶兰展与国际艺术鲜花展在花卉节期间打造出别具一格的赏花空间。
-
-据大叻花卉协会介绍，该展览面积约2000平方米，设有20个微景观及配套展位，汇聚了越南国内机构以及来自中国台湾、荷兰和中国内地的企业。 国际艺术鲜花展区设有14个艺术空间，结合40个展位的花卉产业链展示区，集中推出多款兰花品系及花卉新品种。 大叻花卉协会成员武安表示，展区展出了地兰、兜兰、嘉德丽雅兰、天鹅兰等100多个兰花品种，进一步彰显了林同省观赏花卉的经济价值。 大叻高等专科学校古色古香的建筑风貌与缤纷花色交相辉映，愈发绚丽夺目，吸引了大批市民和游客前来拍照打卡、沉浸体验。 大叻花卉节将展区延伸至春香湖畔、市中心主干道及各公园；其中，在大叻花圃举办的国际花卉与观赏植物展将持续至2026年12月18日至2027年1月3日。 主题为“大叻——花色与音乐的交响曲”的2026年第十一届大叻花卉节包含15项主体活动和11项配套响应活动；开幕式将于12月20日晚在林园广场举行，闭幕式暨2027年新年迎新活动定于12月31日晚举行。 林同省人民委员会副主席丁文俊表示，此次盛会推动文化、旅游与农业生产深度融合，激发创新活力，进一步擦亮“大叻—林同”品牌。（完）
-
-標籤：大叻花卉节、国际蝴蝶兰展、林同省花卉产业、大叻高等专科学校、春香湖、微景观、VNHP
 
 
 ---
@@ -775,3 +771,17 @@
 线上投票时间为2026年12月1日8时至12月3日17时。投票截止后，组委会将对上述两种形式的评选结果进行汇总，正式公布2026年文化、体育与旅游十大新闻最终结果。（完）
 
 標籤：文体旅十大新闻、越南文化体育与旅游部、文化报、第80-NQ/TW号决议、第26-NQ/TW号决议、候选事件、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+
+---
+### 大力推广大叻“千花之城”亲善好客、富有特色的形象
+
+*2026-12-18 11:19｜更新：2026-12-18 12:37｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZG3-E5MqnxDXkLM9-aquWx9dUAatT52b-_1qMe4Eu6QBj9qOQs5JLKykMNjnj0iVypkklFaatF6gqPKiPlxO-MQGwrqUj6GulCwCcUcr7R7c2QqJYuM0kCqQ9_2BAx2po/vnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+越通社林同省——为迎接第十一届大叻花卉节，众多市民和游客前往林同省各花卉展示与艺术展览空间参观赏花。从国际蝴蝶兰展到春香湖畔及大叻市中心的绚丽微景观，斑斓花海营造出热烈的节庆氛围，展现了当地花卉产业的丰富性与多样性。 在大叻高等专科学校，林同国际蝴蝶兰展与国际艺术鲜花展在花卉节期间打造出别具一格的赏花空间。
+
+据大叻花卉协会介绍，该展览面积约2000平方米，设有20个微景观及配套展位，汇聚了越南国内机构以及来自中国台湾、荷兰和中国内地的企业。 国际艺术鲜花展区设有14个艺术空间，结合40个展位的花卉产业链展示区，集中推出多款兰花品系及花卉新品种。 大叻花卉协会成员武安表示，展区展出了地兰、兜兰、嘉德丽雅兰、天鹅兰等100多个兰花品种，进一步彰显了林同省观赏花卉的经济价值。 大叻高等专科学校古色古香的建筑风貌与缤纷花色交相辉映，愈发绚丽夺目，吸引了大批市民和游客前来拍照打卡、沉浸体验。 大叻花卉节将展区延伸至春香湖畔、市中心主干道及各公园；其中，在大叻花圃举办的国际花卉与观赏植物展将持续至2026年12月18日至2027年1月3日。 主题为“大叻——花色与音乐的交响曲”的2026年第十一届大叻花卉节包含15项主体活动和11项配套响应活动；开幕式将于12月20日晚在林园广场举行，闭幕式暨2027年新年迎新活动定于12月31日晚举行。 林同省人民委员会副主席丁文俊表示，此次盛会推动文化、旅游与农业生产深度融合，激发创新活力，进一步擦亮“大叻—林同”品牌。（完）
+
+標籤：大叻花卉节、国际蝴蝶兰展、林同省花卉产业、大叻高等专科学校、春香湖、微景观、VNHP

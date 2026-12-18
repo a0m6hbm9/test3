@@ -270,7 +270,7 @@
 
 儘管日復一日面臨來自不同教學現場的挑戰，他們仍堅信：「學校應該營造不論普生、特生都可以安全學習的環境。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg&q=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg?w=800&ssl=1&quality=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
 
 「融合教育」是國際間對於特殊教育的共識，台灣雖已達到高融合率，但因師資人力和支持配套不足，普特融合反而加深更多衝突。理想與實務的落差下，一般生、特教生與教師只能陷入各自承受困境的「三輸」局面？
 
@@ -346,7 +346,7 @@
 
 孩子需要的，從來不是沒有底線的縱容，亦非缺乏理解的懲罰，而是「在被充分理解協助的基礎上，學會為自己的行為負起責任」。期盼社會能凝聚共識，將公共討論的焦點轉向如何建構一個真正能支持教師、承接孩子的制度安全網。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg&q=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg?w=800&ssl=1&quality=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
 
 「融合教育」是國際間對於特殊教育的共識，台灣雖已達到高融合率，但因師資人力和支持配套不足，普特融合反而加深更多衝突。理想與實務的落差下，一般生、特教生與教師只能陷入各自承受困境的「三輸」局面？
 
@@ -1114,7 +1114,7 @@
 
 這個分析方法存在兩項限制，第一項在於衛星影像解析度僅10公尺，且每一格的面積比大多數的樹冠還大，所以較容易偵測大面積的減少，而零星移除或樹冠修剪情形，較不容易偵測，這導致低估樹冠減少值；第二項限制是模型可判斷天數不足3天的區域，會被排除不列入計算，以及衛星影像還存在雲層干擾與高樓陰影等情形，這導致可分析的面積減少。因此最終分析結果的樹冠減少數值為低估值，但2024到2026年的數值變化仍顯示城市樹冠減少。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg&q=75" alt="砍樹爭議頻傳，行道樹移除前如何好好說再見？"></div><p align="center"><em>砍樹爭議頻傳，行道樹移除前如何好好說再見？</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg?w=800&ssl=1&quality=75" alt="砍樹爭議頻傳，行道樹移除前如何好好說再見？"></div><p align="center"><em>砍樹爭議頻傳，行道樹移除前如何好好說再見？</em></p>
 
 「如果一棵樹在森林裡倒下，沒有人聽見的話，那它有發出聲音嗎？」近來北市砍樹風波不斷，護樹人士批評市府僅張貼一紙施工公告，缺乏資訊說明與公民參與。樹木倒伏將對人車造成威脅，但在移除之前，如何跟樹好好說再見？
 

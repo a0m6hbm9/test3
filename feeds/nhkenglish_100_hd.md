@@ -26,6 +26,70 @@ The Japan Innovation Party backs the idea. But some members within the LDP have 
 
 
 ---
+### Top SDF officer apologizes for causing public concern
+
+*2026-12-18 20:19*
+
+Japan's top uniformed Self-Defense Forces officer has issued a heartfelt apology following the arrests of active-duty SDF personnel on suspicion of assault causing injury.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93921_E0000290170_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The chief of the SDF's Joint Staff, General Uchikura Hiroaki, said on Friday that he takes the developments extremely seriously, expressing a strong sense of crisis. He also apologized for causing public concern and anxiety.
+
+Four serving and one former Ground Self-Defense Force members are under arrest for allegedly assaulting a 25-year-old GSDF second lieutenant in what has been described as "private training." The officer later died.
+
+Defense Minister Koizumi Shinjiro has instructed SDF personnel not to take part in dangerous activities that mimic military-style training for the time being.
+
+Uchikura called the move the first practical step to prevent a recurrence. But he added that activities cannot be uniformly judged based solely on the name of the activity. He said the judgement should be made on a case-by-case basis by taking into account the details of the activities, safety management and other factors.
+
+Uchikura said the decision to participate should be left to individual SDF personnel, but that a contact point will be launched so that they can consult with their superiors and others if they are unsure.
+
+Uchikura said it was not a major issue that Koizumi was briefed on the incident via email.
+
+He suggested the method is greatly underestimated, adding that email communication has become the norm in today's digital and networked world.
+
+Uchikura said the key point is whether the facts are accurately conveyed, and that it makes no difference whether the communication is done by email or in person.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Japan panel calls for social media age verification
+
+*2026-12-18 20:26*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93917_E0000290072_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+An expert panel on the use of social media by children is recommending that operators be mandated to implement age verification measures.
+
+The panel from Japan's Children and Families Agency made the recommendation in a report released on Friday.
+
+It stopped short of proposing blanket age restrictions on social media use.
+
+Other countries have imposed such restrictions amid concern that social media could expose children to crime and affect their mental and physical health.
+
+Japan's report says blanket age restrictions should not be adopted, arguing they could block opportunities to learn and communicate online. It says there is insufficient scientific evidence that social media negatively impacts children's mental and physical well-being.
+
+The report proposes operators, especially those with 'infinite scrolling' features, implement safeguards to verify the age of users and prevent excessive use.
+
+It suggests age confirmation could be done by employing Japan's My Number card system and identification certificates.
+
+Other recommendations include setting a cutoff time for late-night notifications and empowering users to decide whether to continue watching videos.
+
+It says non-compliant operators would be issued improvement orders and those without legitimate reasons would be fined.
+
+The report says the proposed regulations should also cover online gaming to protect children potentially exposed to crime and issues related to in-game purchases.
+
+Generative AI platforms would not be covered. The panel says there is insufficient evidence to justify restrictions on AI and that the issue should be considered in the future.
+
+The Children and Families Agency plans to submit a bill to make the proposals law during next year's ordinary Diet session.
+
+It says the aim is to call on operators to assume greater responsibility and it is vowing to protect children by frequently reviewing the regulations amid the rapidly changing social media environment.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### BOJ raises key interest rate to 1.5%
 
 *2026-12-18 15:36*
@@ -50,7 +114,7 @@ Policymakers are believed to have decided that more rate hikes will be necessary
 ---
 ### Expert: BOJ likely to keep raising rates into next year
 
-*2026-12-18 17:47*
+*2026-12-18 20:27*
 
 <div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93790_E0000289405_L.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -92,71 +156,35 @@ Ueda said the BOJ doesn't have a specific pace in mind for further rate hikes.
 
 
 ---
-### UK PM Burnham announces plan to abolish upper house
+### Japan issues guidelines on election disinformation, AI
 
-*2026-12-18 16:39*
+*2026-12-18 19:26｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93787_E0000289404_L.jpg?w=1200&ssl=1&quality=75"></div>
+Election campaigns in Japan face a growing problem of slanderous or false information about candidates or political parties spreading on social media.
 
-British Prime Minister Andy Burnham has announced a plan to abolish the upper house of Parliament, which consists of life peers and senior Church of England clergy, and replace it with a new chamber of elected lawmakers.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93463_E0000289188_L.jpg?w=1200&ssl=1&quality=75"></div>
 
-Burnham unveiled the proposal on Thursday as part of his 10-year plan for the country, calling for a fairer and stronger democracy.
+Japan's Internal Affairs and Communications Ministry released a set of guidelines on Dec. 15 outlining recommended measures that social media platform operators can take to address the problem. The guidelines will take effect on March 1, 2027, ahead of unified local elections in April.
 
-The plan describes the current upper house as "unelected and unaccountable." It also calls for a new chamber that would be "significantly smaller."
+During the campaign for the Lower House election in February, AI-generated fake videos criticizing specific political parties spread widely on social media platforms like Facebook, YouTube and TikTok, which have become easy-to-use sources of information.
 
-The upper house, known as the House of Lords, consists of about 800 members and dates back about 700 years to the 14th century.
+The ministry's guidelines are directed at the operators of these platforms. Social media platforms often have systems that pay people who post comments or videos. The financial reward is based on the number of views they receive. The new guidelines call for a rigorous screening of users eligible for payment. They also call for denying payments in cases where posted information could undermine the fairness of an election.
 
-But there have long been calls for reform, with critics arguing that members of the upper house should be elected, just like those in the lower house.
+The guidelines also say social media platforms should have systems that identify AI-generated content and label it as such to help users recognize it. They also recommend that platforms have a function that prominently displays links to relevant public institutions, candidates and political parties, so users can check information against these sources.
 
-Burnham told Parliament, "I want every single vote cast to count towards electing the whole of Parliament, not just one half of it." He aims to have members of the new chamber chosen at the next general election, which must be held by 2029.
+The guidelines also recommend measures aimed at preventing the deliberate spread of information that could unfairly influence voters' decisions. They say platforms should have systems that automatically detect the spread of large volumes of information through unauthorized methods. Platform operators could then suspend the accounts of those found to be directly involved in such activities. However, the guidelines leave it up to each platform operator to decide what specific measures to take. They also do not require operators to delete problematic posts, based on respect for freedom of expression. The ministry drew up the guidelines following passage of a law in July that obliges social media platform operators to take measures to mitigate the negative effects that social media posts could have on the fairness of elections for public office.
 
-Members of the House of Lords have criticized the plan. Local media say the proposal is likely to face significant obstacles.
+Internal Affairs and Communications Minister Fujii Hisayuki says he hopes a wide range of social media users, including those in the media, will refer to the guidelines when comparing how well each operator is addressing the problem. He says this will help improve the effectiveness of measures taken by operators. He also says the ministry will maintain close communication with platform operators and encourage them to implement appropriate measures.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+Some leading platform operators have commented on the guidelines.
 
+Meta, which operates Facebook and Instagram, says it has already put in place a robust system and a set of measures to ensure the fairness of elections. The company adds that it regularly reviews and updates its policies on this issue.
 
----
-### US Congress overrides Trump's veto of Epstein files bill
+ByteDance, which operates TikTok, says that during election campaigns it displays a banner within the app that allows users to search for information about the election. The company says it will consider and implement whatever measures are necessary to reduce the spread of disinformation that could undermine the fairness of elections.
 
-*2026-12-18 15:19*
+LY Corporation, which operates LINE, a platform widely used in Japan, says that during national election campaigns it issues warnings against posting information that could be defamatory or false. The company says it will continue to consider any necessary measures.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93498_E0000289078_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-The US Congress has overridden President Donald Trump's veto of a bill that calls for the release of more investigative materials related to the late convicted sex offender Jeffrey Epstein. The bill has now become law.
-
-Earlier this month, Congress passed the bill allowing victims to file lawsuits against the Justice Department for the disclosure of additional files. But Trump vetoed the legislation. A presidential veto can be overturned by passing a bill again with a two-thirds majority in both chambers.
-
-The results of Thursday's votes showed overwhelming support for the bill, with many members of Trump's Republican Party also voting in favor.
-
-This marks the first time Congress has overridden a veto by Trump during his second term, and demonstrates bipartisan support for the disclosure of more Epstein files.
-
-Trump said after the votes, "I have nothing to hide." He added that allowing prosecutors to go after anybody in the federal government is unconstitutional.
-
-The Justice Department has already released a series of Epstein-related files under a law requiring their disclosure. But victims say that large portions of the documents had been redacted.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### ECB hikes key interest rate to 2.75%
-
-*2026-12-18 14:03*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93629_E0000289087_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-The European Central Bank has raised interest rates by a quarter of a percentage point to curb inflation.
-
-It is the bank's first rate hike since September and its third this year.
-
-The ECB decided on Thursday to raise its key deposit rate to 2.75 percent.
-
-The bank said, "the energy shock that started in March has proved more persistent over recent months." It said that would create stronger inflationary pressures in the near term.
-
-Eurozone annual inflation was 3.7 percent in November, well above the ECB's 2 percent target.
-
-The ECB says the rate hike will help prevent higher energy costs from spilling over into broader price increases.
-
-Last week, the US Federal Reserve also raised borrowing costs to bring inflation under control.
+As social media plays an increasingly important role in how voters obtain information, the effectiveness of the new guidelines will depend largely on how platform operators put them into practice. The challenge will be to prevent the spread of disinformation while protecting freedom of expression.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -214,32 +242,6 @@ The officer said the ministry lacked crisis management awareness and urged a tho
 
 
 ---
-### Financial assets of individuals in Japan hit record high
-
-*2026-12-17 18:04*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93255_E0000284994_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-Bank of Japan data released on Thursday shows financial assets held by individuals in Japan hit a record high last quarter due to growth in their investment holdings.
-
-The BOJ conducts a quarterly survey covering individual assets including cash savings, securities and insurance.
-
-Total assets as of the end of September came to 2,522.19 trillion yen, or about 15.5 trillion dollars. That was up 8.8 percent from a year earlier.
-
-Equity holdings jumped 37.4 percent. Investment trusts rose 26.5 percent.
-
-Holdings of stocks and investment trusts have risen as more people make use of the government's tax-free investment program known as NISA.
-
-Higher interest rates also helped expand holdings of government and corporate bonds.
-
-Cash and deposits totaled about 1,122 trillion yen, accounting for just under 45 percent of individual assets and the lowest ratio on record.
-
-Liabilities also hit a new high, rising 4.1 percent to about 420 trillion yen. That was partly due to bigger mortgage loans as housing prices soar.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### Japan sees record number of foreign visitors for November
 
 *2026-12-17 21:17*
@@ -268,6 +270,32 @@ Arrivals from the mainland have declined for 12 consecutive months in the wake o
 
 
 ---
+### Financial assets of individuals in Japan hit record high
+
+*2026-12-17 18:04*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93255_E0000284994_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+Bank of Japan data released on Thursday shows financial assets held by individuals in Japan hit a record high last quarter due to growth in their investment holdings.
+
+The BOJ conducts a quarterly survey covering individual assets including cash savings, securities and insurance.
+
+Total assets as of the end of September came to 2,522.19 trillion yen, or about 15.5 trillion dollars. That was up 8.8 percent from a year earlier.
+
+Equity holdings jumped 37.4 percent. Investment trusts rose 26.5 percent.
+
+Holdings of stocks and investment trusts have risen as more people make use of the government's tax-free investment program known as NISA.
+
+Higher interest rates also helped expand holdings of government and corporate bonds.
+
+Cash and deposits totaled about 1,122 trillion yen, accounting for just under 45 percent of individual assets and the lowest ratio on record.
+
+Liabilities also hit a new high, rising 4.1 percent to about 420 trillion yen. That was partly due to bigger mortgage loans as housing prices soar.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### Japan GSDF head says he takes arrests seriously
 
 *2026-12-17 21:12*
@@ -284,47 +312,23 @@ He also said he takes seriously the facts and issues that have come to light. Ar
 
 
 ---
-### UK govt. plans to charge every household to fund BBC
+### $200 mil. in stolen Nvidia chips found near LA
 
-*2026-12-17 13:25*
+*2026-12-18 08:44*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92802_E0000284627_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93452_E0000288351_L.jpg?w=1200&ssl=1&quality=75"></div>
 
-The British government announced a new plan on Wednesday for funding public broadcaster, the BBC. It will scrap the current license fee model and replace it with a levy on every household in the country.
+Police in Southern California say they found Nvidia chips, worth more than 200 million dollars, in two stolen tractor-trailers. They arrested two men, including a driver, and are investigating others.
 
-Prime Minister Andy Burnham said: "At the moment, 95 percent of people are using BBC services, 80 percent paying the license fee. Obviously, that gives us a problem with the sustainability of the BBC."
+Police from the city of Ontario pulled over the first truck during a freeway chase last week, and their investigation led them to the second one.
 
-Burnham added that it would be dangerous to allow the BBC to fall into decline in an era of misinformation. The BBC has seen license fee revenue decline amid the growing popularity of subscription streaming services.
+The city is a major cargo hub east of Los Angeles.
 
-Some opposition lawmakers are against a mandatory payment by all households, calling it a new tax.
+The New York Times cites a police official as saying a "pretty sophisticated criminal syndicate" targeted the loads.
 
-Currently, households are charged 180 pounds, or about 230 dollars, a year to watch or record live TV on any channel, but the government wants all households to pay a lower levy of 150 pounds, or a little over 190 dollars, starting in 2028.
+Washington has restricted exports of Nvidia's most advanced chips.
 
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Olympic figure skaters Miura, Kihara announce marriage
-
-*2026-12-16 20:37*
-
-Miura Riku and Kihara Ryuichi, Japan's first Olympic gold medalists in pairs figure skating, have announced their marriage.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92343_E0000280242_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-The couple, known as "Riku-Ryu," updated their social media accounts on Wednesday.
-
-They said they had officially registered their marriage and shared photos of rings on their left ring fingers.
-
-Miura, who is 24, and 34-year-old Kihara teamed up in 2019. They won two world championships thanks to their precision in executing difficult moves such as lifts and their highly synchronized skating.
-
-At the Milano Cortina 2026 Olympic Winter Games in February, Riku-Ryu placed fifth in the short program. But they delivered a stunning performance in the free skate, setting a world record and staging a dramatic comeback to win the gold medal.
-
-The two retired from competitive skating after the Olympics and announced their engagement in August.
-
-They are currently involved in activities such as producing ice shows to promote pairs figure skating.
-
-In their social media posts, they said they will continue to dedicate themselves to promoting pairs skating as professional skaters, while remaining grateful to everyone who cheers them on and supports them.
+US media outlets say authorities are investigating the case as a potential national security matter.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -540,29 +544,25 @@ Miyuki Omori NHK World Producer
 
 
 ---
-### Foreign accounts posing as Japanese flood social media
+### ECB hikes key interest rate to 2.75%
 
-*2026-12-14 12:24｜NHK (Japan Broadcasting Corporation)*
+*2026-12-18 14:03*
 
-A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93629_E0000289087_L.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261202de84791_E0000232974_L.jpg&q=75"></div>
+The European Central Bank has raised interest rates by a quarter of a percentage point to curb inflation.
 
-A post on X from someone claiming to be a Japanese taxi driver relating their experience with a foreign passenger went viral in November. It said the passenger complained about payment, leading to a dispute, and was viewed nearly two million times.
+It is the bank's first rate hike since September and its third this year.
 
-But the account behind the post listed its location as Africa and had repeatedly shared stories that presented the author as Japanese. They included claims that the car of a colleague's mother was hit by a foreigner, and others involving disputes on a bullet train with a non-Japanese.
+The ECB decided on Thursday to raise its key deposit rate to 2.75 percent.
 
-These posts began to surge in September and more than 10,000 had appeared by mid-November. NHK analyzed 13 accounts that repeatedly shared such content. Together they posted more than 6,500 times in the month through November 15, and they were reposted more than 145,000 times. Posts containing anti-foreigner or discriminatory content were particularly likely to gain traction. A total of 129 such posts were reposted about 48,000 times. One was reposted more than 12,000 times.
+The bank said, "the energy shock that started in March has proved more persistent over recent months." It said that would create stronger inflationary pressures in the near term.
 
-Some posts contained phrases indicating that AI had been used to generate them, such as instructions to shorten the text for X. These accounts appear to have repeatedly posted AI-generated content in an effort to increase views and earn revenue.
+Eurozone annual inflation was 3.7 percent in November, well above the ECB's 2 percent target.
 
-Similar cases have occurred before, when overseas-based accounts spread unverified or false information in Japanese. After the Noto Peninsula earthquake in January 2024, accounts listing locations such as Pakistan, India and the United Arab Emirates posted false rescue requests on X. The posts were deemed to be from "impression zombies" - Japanese slang for accounts earning revenue through large numbers of impressions, or views. Some of the posts disrupted rescue efforts and made accurate disaster information harder to find. One Pakistani man told NHK that he had repeatedly posted in Japanese to earn money. Recently, content depicting Japanese family life and everyday experiences has been posted by accounts based in countries including South Korea, Vietnam and India. Those posts are believed to have been generated using AI. Some of the accounts have posted what appear to be manuals on how to create Japanese-language content, while others have shared reports of the revenue they earned from such activity.
+The ECB says the rate hike will help prevent higher energy costs from spilling over into broader price increases.
 
-NHK reached out to one of the accounts that listed its location as "Africa". It had posted content giving the impression the writer was Japanese and included posts containing discriminatory remarks about foreigners. The account responded by asking what benefit it would gain from speaking to NHK and stopped replying.
-
-Taira Kazuhiro, a professor at J. F. Oberlin University in Tokyo, who specializes in the flow of information on social media, says X has a large user base in Japan compared with many countries, making it an attractive market for people seeking to generate revenue. He says advances in generative AI may be contributing to the rise of a new type of "impression zombie" account. These can produce natural-sounding Japanese posts that are increasingly difficult to distinguish from those of genuine Japanese users.
-
-Taira says posts about foreigners may spread more easily because many are designed to attract attention and provoke anger. He points out that some content creators have realized that posts about foreigners are particularly effective at generating engagement with Japanese users. The professor cautions people against reacting immediately to posts that use emotionally charged language. He advises users to take time to check the source and examine what kind of account is behind the content.
+Last week, the US Federal Reserve also raised borrowing costs to bring inflation under control.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -585,6 +585,34 @@ The new system will introduce nine weight categories for privately-owned vehicle
 The new system will only apply to vehicles registered on or after October 1, 2028.
 
 The government and ruling parties plan to include the changes in their tax reform outline for the new fiscal year starting in April.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Foreign accounts posing as Japanese flood social media
+
+*2026-12-14 12:24｜NHK (Japan Broadcasting Corporation)*
+
+A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000232974_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+A post on X from someone claiming to be a Japanese taxi driver relating their experience with a foreign passenger went viral in November. It said the passenger complained about payment, leading to a dispute, and was viewed nearly two million times.
+
+But the account behind the post listed its location as Africa and had repeatedly shared stories that presented the author as Japanese. They included claims that the car of a colleague's mother was hit by a foreigner, and others involving disputes on a bullet train with a non-Japanese.
+
+These posts began to surge in September and more than 10,000 had appeared by mid-November. NHK analyzed 13 accounts that repeatedly shared such content. Together they posted more than 6,500 times in the month through November 15, and they were reposted more than 145,000 times. Posts containing anti-foreigner or discriminatory content were particularly likely to gain traction. A total of 129 such posts were reposted about 48,000 times. One was reposted more than 12,000 times.
+
+Some posts contained phrases indicating that AI had been used to generate them, such as instructions to shorten the text for X. These accounts appear to have repeatedly posted AI-generated content in an effort to increase views and earn revenue.
+
+Similar cases have occurred before, when overseas-based accounts spread unverified or false information in Japanese. After the Noto Peninsula earthquake in January 2024, accounts listing locations such as Pakistan, India and the United Arab Emirates posted false rescue requests on X. The posts were deemed to be from "impression zombies" - Japanese slang for accounts earning revenue through large numbers of impressions, or views. Some of the posts disrupted rescue efforts and made accurate disaster information harder to find. One Pakistani man told NHK that he had repeatedly posted in Japanese to earn money. Recently, content depicting Japanese family life and everyday experiences has been posted by accounts based in countries including South Korea, Vietnam and India. Those posts are believed to have been generated using AI. Some of the accounts have posted what appear to be manuals on how to create Japanese-language content, while others have shared reports of the revenue they earned from such activity.
+
+NHK reached out to one of the accounts that listed its location as "Africa". It had posted content giving the impression the writer was Japanese and included posts containing discriminatory remarks about foreigners. The account responded by asking what benefit it would gain from speaking to NHK and stopped replying.
+
+Taira Kazuhiro, a professor at J. F. Oberlin University in Tokyo, who specializes in the flow of information on social media, says X has a large user base in Japan compared with many countries, making it an attractive market for people seeking to generate revenue. He says advances in generative AI may be contributing to the rise of a new type of "impression zombie" account. These can produce natural-sounding Japanese posts that are increasingly difficult to distinguish from those of genuine Japanese users.
+
+Taira says posts about foreigners may spread more easily because many are designed to attract attention and provoke anger. He points out that some content creators have realized that posts about foreigners are particularly effective at generating engagement with Japanese users. The professor cautions people against reacting immediately to posts that use emotionally charged language. He advises users to take time to check the source and examine what kind of account is behind the content.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -1107,19 +1135,5 @@ He says the business of scalping has become much easier in recent years. "In the
 Many of the overseas visitors to Akihabara say the same thing is happening in their home countries. One 29-year-old male from the UK said, "Back home in the UK, we have a massive issue of it. It's awful and it kind of takes the enjoyment out for the people who genuinely want to buy and enjoy the cards and just enjoy the hobby." A 34-year-old male from Puerto Rico said, "You are at work or something. By the time you get off, already everybody has gone to the store and purchased before you. So you have to get it at the second-hand market. And that is more expensive." Lawyer Fukui says that although some measures have been taken to curb the abuses, not much has changed. He points out that there have been calls for second-hand marketplaces, and even the police, to get more involved.
 
 Igarashi Jun NHK World Correspondent
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Nvidia CEO Jensen Huang resigns
-
-*2026-11-13 09:08｜NHK (Japan Broadcasting Corporation)*
-
-Nvidia's CEO Jensen Huang has resigned. He stepped down after the AI chip giant was rocked by reports that he had affairs with a suspected Chinese spy and a senior Nvidia executive.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261112de75089_E0000170385_L.jpg&q=75"></div>
-
-The firm issued a statement announcing his resignation as CEO and from the board of directors on Thursday. The New York Times reported last month that he had a relationship with a woman, who was an executive at a data center company based in Singapore, and had ties to Beijing's intelligence service. Nvidia has named its chief financial officer, Colette Kress, as interim CEO. Huang has been the biggest name behind the AI boom. He co-founded the company and helped turn it into the world's leading AI chipmaker. He also has maintained close ties with US President Donald Trump, taking part in efforts to expand AI deals. Trump reportedly had been warned about Huang's relationship with the Chinese woman, but did not take action. The news sent Nvidia's shares plunging. They fell as much as 14 percent in early trading. Huang has been regarded as "irreplaceable," but he had not named a clear successor, and this has sparked investors' concerns about the company's leadership.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster

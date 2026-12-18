@@ -1,3 +1,239 @@
+### 印尼东部海域发生6.3级地震 峇厘岛等多个岛屿有震感
+
+*2026-12-18 19:52｜8world*
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/01/18/istock-846846240.jpg?w=800&ssl=1&quality=75" alt="示意图。图：iStock"></div><p align="center"><em>示意图。图：iStock</em></p>
+
+印度尼西亚东部海域发生6.3级地震，包括热门旅游胜地峇厘岛在内的多个岛屿都有震感。
+
+地震没有引发海啸，当局也没有接到人命伤亡或建筑物损毁的报告。
+
+印尼气象、气候和地球物理局表示，地震发生在雅加达时间下午2点06分，也就是新加坡时间下午3点06分，震中位于东努沙登加拉省外海，震源深度为104公里。
+
+標籤：地震、earthquake、峇厘岛
+
+
+---
+### 安华：马国每月遭数万次网络攻击 部分来自乌克兰
+
+*2026-12-18 17:55｜8world*
+
+摘要：马国首相安华说，马国银行、金融机构、政府机构和私人企业每月面对数万次网络攻击，来源地包括乌克兰。
+
+大部分攻击已被拦截；虽不排除数据外泄可能，安华称整体情况仍受控。
+
+国家安全理事会已召集相关部门商讨加强网络防御，安华也提醒民众核实冒用领袖名义的诈骗信息。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_5.55.01_pm.png?w=800&ssl=1&quality=75" alt="马国当局检测到部分网络攻击源于乌克兰。（图：星报）"></div>
+
+马国当局检测到部分网络攻击源于乌克兰。（图：星报）
+
+马来西亚首相安华说，马国银行和金融机构、政府机构及私人企业每个月面对数万次网络攻击，这些攻击的来源地包括乌克兰。马国《星报》报道，安华今天（18日）在雪州一座回教徒完成祷告后，透露上述消息。他说，美国、欧洲多国以及新加坡近期也成为网络攻击的目标，但要追查这些攻击的真正来源并不容易。他表示，国家安全理事会早前已召集内政部、武装部队、军方网络安全部门及国家网络安全局等单位开会，商讨加强网络防御。安华透露，银行、金融机构、政府部门及私人企业每个月都面对数以万计的网络攻击，但大部分都被拦截。虽然不能排除数据外泄的可能性，但整体情况仍受到控制。他提醒民众提高警惕，勿轻信冒用国家领袖姓名或照片的诈骗信息，尤其在人工智能及社交媒体技术日益普及的情况下，更应先核实消息真伪。
+
+標籤：网络攻击、cyberattack、乌克兰、欧洲、美国、新加坡、马来西亚
+
+
+---
+### 轻快铁内摸乘客大腿 马国基建集团证实男子为旗下特需员工
+
+*2026-12-18 19:15｜张惠婵*
+
+摘要：金务大证实，网传在马来西亚轻快铁列车上触摸男乘客大腿的男子，是旗下有特殊需要员工。
+
+男子家属致歉，称“神经多样性”不能成为行为理由。
+
+金务大将监督男子，并安排专业评估、辅导及行为支援。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+涉事男子在地铁上不断触摸邻座男子的腿部，还捏他大腿。（图：中国报）
+
+马来西亚基建与建筑集团金务大（Gamuda）证实，日前在轻快铁（LRT）列车上 触摸男乘客大腿的男子 ，是公司旗下一名有特殊需要的员工。 金务大集团企业通讯部回复《8视界新闻网》询问时说，公司知悉网上流传的相关视频，并确认视频中的男子是旗下一名有特殊需要的员工。
+
+公司也转达男子家属的回应。家属表示，尽管男子有“神经多样性“（neurodivergence）的问题，但这并不能成为有关行为的理由，并为事件向受影响的乘客及所有因此感到不安的人士致以诚挚歉意。 金务大说，公司得知事件后，已与男子家属保持联系。公司接下来将会密切监督男子，并安排专业评估、辅导及行为支援。 作为雇主，公司非常重视工作场所安全，并会提供内部支援，确保妥善处理此事。 网上日前流传一段视频，马国一名男子在轻快铁列车上不断触摸邻座男乘客的腿部，甚至捏对方的大腿，被触碰的男子随后起身，换到其他座位。 视频曝光后引起热议，有网民指涉事男子疑似曾多次在轻快铁列车上骚扰其他乘客。
+
+標籤：Gamuda、金务大、特需员工、摸大腿、轻快铁、吉隆坡
+
+
+---
+### 涉依托咪酯电子烟案件持续攀升 第三季数量比第一季增加逾五成
+
+*2026-12-18 11:38｜8world*
+
+摘要：今年首九个月，因吸食含依托咪酯电子烟被查获人数持续攀升。第三季案件比首季增逾五成。
+
+当局加强打击吸食者、供应商和进口商，同时协助成瘾者接受康复辅导。
+
+今年首三个季度，每季有约2500人因吸食电子烟受罚，近四分之一是重犯者。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+尽管政府收紧法令并加强执法力度，今年首九个月因吸食含依托咪酯电子烟而被查获的人数仍持续攀升。今年第三季涉及依托咪酯的案件，比第一季增加超过五成。 当局正加大力度打击电子烟吸食者，以及相关供应商和进口商，同时协助成瘾者接受康复辅导。 韦德（化名）是依托咪酯电子烟吸食者，在成瘾情况最严重时，每天吸食三到四颗含依托咪酯的电子烟弹，每天花费数百元。这不仅导致他的身体变得虚弱，也让他与家人的关系逐渐疏远。 韦德说：“我的朋友都在吸食，但我发现自己跟他们不一样。他们吸了之后还能停下来，但我一开始就停不下来。”
+
+政府一直致力于协助吸食者接受康复辅导。不过，有戒瘾辅导员指出，康复不仅仅意味着戒断，也包括帮助成瘾者重新培养健康的生活习惯，重拾以往的兴趣。 关爱之家瘾症康复与教育中心戒瘾辅导员兼项目主管马玉银表示，辅导员会尝试了解受辅导者过去喜欢的活动，并鼓励他们重新尝试这些因成瘾而逐渐放弃的活动。 “有些人也因此重拾以往的兴趣。比如有些人以前喜欢踢足球，重新尝试后又爱上了这项运动。” 数据显示，今年首三个季度，每季约有2500人因吸食电子烟被查获并受到处罚。在被查获的违规者当中，近四分之一是重犯者。
+
+標籤：依托咪酯、电子烟、kpods、Etomidate、vape
+
+
+---
+### 皇马因姆巴佩涉华言论被封杀 西甲主席：有信心年底前解决
+
+*2026-12-18 18:49｜8world*
+
+摘要：西甲主席特巴斯有信心，皇马在中国的电视转播风波可在今年底前找到解决方案。
+
+皇马赛事自10月以来未在中国电视台播出；争议源于姆巴佩称毛泽东为“独裁者”。
+
+皇马代表已赴香港会见中国企业和北京政府代表，消息人士称相关讨论令关系有所改善。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1812soccer.jpeg?w=800&ssl=1&quality=75" alt="西甲联盟主席特巴斯（Javier Tebas）。（图：路透社）"></div>
+
+西甲联盟主席特巴斯（Javier Tebas）。（图：路透社）
+
+西甲联盟主席特巴斯（Javier Tebas）有信心皇家马德里在中国的电视转播风波，能在今年底之前找到解决方案，皇马也正寻求修复因法国球星姆巴佩（Kylian Mbappe）涉及中国前领导人毛泽东的争议言论而引发的商业关系裂痕。路透社报道，这场风波导致皇马赛事自10月以来未在中国电视台播出。特巴斯星期四（17日）指出，事件带来的影响可能危及不止一家球会的财务状况。他在西甲联盟位于马德里的总部向记者说，皇马的问题仍有待解决，联盟将继续努力，为皇马寻找解决方案。
+
+据皇马及西甲联盟消息人士透露，皇马代表团早前前往香港，与中国企业及北京政府代表会面，西班牙媒体《马卡报》（Marca）率先报道了这项行程。消息人士说，除了商业谈判，双方会谈也集中讨论如何缓和姆巴佩称毛泽东为“独裁者“所引发的紧张关系，并指有关讨论已让双方关系有所改善。这场风波也对姆巴佩的商业合作造成影响。中国饮料企业东鹏饮料，以及乳制品企业蒙牛和妙可蓝多，先后宣布终止与姆巴佩的商业合作，皇马也受到牵连。此后，皇马持续在亚洲展开外交接触，相关会面范围从多哈延伸至中国。
+
+特巴斯说，目前仍有一家中国付费电视运营商转播不涉及皇马的西甲赛事。他也预计，西甲联赛很快就能恢复在中国中央电视台（CCTV）的转播。他说：“我相信西甲很快就能重返央视，央视每周播出两场比赛。”不过，特巴斯强调，皇马的转播问题仍须另外解决。他也指出，若中国方面停止播出其他西甲赛事，或不愿支付相应的转播权费用，西甲联赛旗下的各支球队都将受到影响。这场风波源于姆巴佩早前谈及一张、将他的脸合成在中国前领导人毛泽东肖像上的网络梗图，并形容毛泽东为“独裁者“，有关言论在中国引发广泛争议。
+
+標籤：姆巴佩、皇家马德里队、西甲、中国、停播
+
+
+---
+### 科技手段令网络内容真伪难辨 专家：未来或延伸到现实世界
+
+*2026-12-18 18:36｜8world*
+
+摘要：从能够以假乱真的深度伪造内容，到人工智能生成的虚假评论，网络上的欺骗手段越来越难以识破。
+
+受访专家指出，随着机器人技术的发展，未来冒充他人的手法可能会延伸到现实世界，比如伪造指纹等生物特征。
+
+也有人工智能专家认为，世界各地都有不法分子利用新技术，但政府和公众都需要时间才能作出应对。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+从能够以假乱真的深度伪造内容，到人工智能生成的虚假评论，网络上的欺骗手段越来越难以识破。 数据显示，自2019年以来，我国因诈骗造成的损失已超过40亿元。单是今年上半年，每十名诈骗受害者中就有八人，在骗子的操纵和诱导下主动交出钱财。 骗子利用我国领导人的真实影像资料，伪造政府视频会议。有受害者因此上当，还被骗走490万元。 受访网络安全专家指出，制作这类虚假内容的成本越来越低，未来可能会更加难辨真伪。 普华永道新加坡的科技风险与网络安全主管合伙人孙云虎说：“目前深度伪造内容完全是人工合成的，只存在于网络世界。但是随着机器人技术的发展，未来冒充他人的手法可能会延伸到现实世界，比如伪造指纹等生物特征。至于网络上的人工合成内容，相关技术也会变得更加先进。” 除了视频以外，网上评论的真假也越来越难辨别。有专家指出,网络威胁不断演变，政府和公众都需要时间作出应对。 负责人工智能治理与政策相关工作的新加坡国立大学人工智能研究院陈西文教授说：“最大的问题是这场科技军备竞赛，并不是在公平的条件下进行。世界各地都有不法分子利用新技术，但政府需要时间才能在监管方面迎头赶上，用户也需要时间通过教育提升认知。” 专家也提醒公众，辨别网络信息的真伪时，要记得寻找信息的原始出处，或通过官方渠道进行核实。
+
+標籤：人工智能
+
+
+---
+### 马国明年起在四个主要海路关卡 推二维码通关服务
+
+*2026-12-18 18:37｜8world*
+
+摘要：马来西亚明年1月1日起在4个主要海路关卡推出二维码通关，适用于搭乘渡轮和游轮的旅客。
+
+4个关卡位于马六甲、槟城、雪兰莪巴生港口和吉打浮罗交怡；移民局柜台已安装31台二维码扫描器。
+
+二维码通关并非强制，旅客仍可用实体护照人工通关；有意使用者须下载MyNIISe应用并注册。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_183749.png?w=800&ssl=1&quality=75" alt="马国关卡通关。（图：马新社）"></div><p align="center"><em>马国关卡通关。（图：马新社）</em></p>
+
+明年1月1日起，马来西亚将在四个主要海路关卡推出二维码通关服务，搭乘渡轮和游轮的旅客，可使用MyNIISe手机应用程序生成的二维码通关。
+
+马国《星洲网》报道，马国内政部发文告说，四个关卡分别位于马六甲、槟城、雪兰莪巴生港口，以及吉打浮罗交怡。
+
+当局已在移民局柜台安装31台二维码扫描器，以缩短旅客等候时间，缓解大型游轮抵港和假期高峰时段的拥堵情况。
+
+马国内政部指出，二维码通关并非强制性措施，旅客仍可使用实体护照，在人工柜台办理通关手续。
+
+有意使用这项服务的旅客，可提前下载MyNIISe应用程序，并完成账户注册。
+
+马国早前已在主要航空和陆路关卡推行二维码通关，如今进一步扩大到海路关卡。
+
+標籤：MyNIISe、二维码、通关、QR Code
+
+
+---
+### 泰国外长：至少35名公民被招募或诱骗加入俄军 一人死亡一人失踪
+
+*2026-12-18 18:22｜8world*
+
+摘要：泰国外长说，至少35名泰国公民被招募或诱骗加入俄军参与俄乌战争，1人确认死亡、1人失踪。
+
+泰国已要求俄罗斯协助查明这些公民下落，并在适用情况下协助解除雇佣合约。
+
+泰国也联系乌克兰大使馆，并关闭相关招募网站，准备对涉事中介采取法律行动。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_182243.png?w=800&ssl=1&quality=75" alt="泰国一名女子展示被指遭诱骗到俄罗斯参战的父亲照片。（图：路透社）"></div>
+
+泰国一名女子展示被指遭诱骗到俄罗斯参战的父亲照片。（图：路透社）
+
+泰国外交部长西哈萨（Sihasak Phuangketkeow）表示，有至少35名泰国公民被招募或诱骗加入俄罗斯军队，参与俄军对乌克兰的战争，其中一人已确认死亡，另一人失踪。
+
+《路透社》报道，西哈萨表示，俄罗斯国防部今年9月通知泰国驻莫斯科大使馆，首名泰国公民在战场死亡的消息。
+
+泰国当局至今已查明35起个案，包括一人死亡和一人失踪。其余33人当中，有些人相信仍身处前线。
+
+泰国政府这个星期较早前已向俄罗斯远东发展部长切昆科夫（Alexei Chekunkov）提出有关问题，要求俄方协助查明这些泰国公民的下落，并在适用情况下协助解除他们的雇佣合约。
+
+与此同时，泰国外交部也已联系乌克兰驻泰国大使馆，重申泰国不希望本国公民卷入俄乌战争。
+
+为防止更多泰国公民被招募参与战争，泰国多个政府部门已采取措施，包括关闭有关招募网站，并将对涉事中介采取法律行动。
+
+標籤：泰国公民、俄罗斯军队、俄乌战争、诱骗
+
+
+---
+### 新电动巴士车尾设显示屏 提醒倒车开门还能“感谢让道”
+
+*2026-12-18 17:54｜8world*
+
+摘要：陆交局新一批电动巴士将在车尾配备电子显示屏，明年起可显示六种动态提示信息，协助其他公路使用者预判巴士的行驶动态。
+
+显示屏可提醒驾驶者巴士正在倒车、乘客上下车、轮椅坡道正在使用等，也能向驾驶者表达“感谢让道”。
+
+660辆新电动巴士将从今年底起陆续投入服务，并增设多项提升乘客便利和道路安全的设施。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/bus.jpeg?w=800&ssl=1&quality=75" alt="本地新的电动巴士后方有电子显示屏。（图：陆路交通管理局）"></div>
+
+本地新的电动巴士后方有电子显示屏。（图：陆路交通管理局）
+
+我国新一批电动巴士将在车尾配备电子显示屏，除了显示巴士路线号码和目的地，明年起也能显示六种提示信息，包括提醒后方车辆巴士正在倒车、车门已打开，甚至能向其他驾驶者表达“感谢让道”，以提升道路安全。
+
+陆路交通管理局星期三（16日）在社交媒体Facebook发贴文，介绍新电动巴士的电子显示屏（electronic display signs,简称EDS）所展示的六种提示信息，协助其他公路使用者更好地预判巴士的行驶动态。
+
+当巴士倒车时，显示屏将显示“巴士正在倒车”的字样，以提醒后方车辆保持安全距离；当乘客上下车或轮椅坡道正在使用时，显示屏也会分别显示“车门已打开”和“轮椅坡道使用中”。
+
+此外，当巴士准备驶离巴士站、重新汇入车流时，显示屏也会显示“巴士开动”来提醒其他车辆让道，也能以“感谢让道”的字样来向驾驶者表达谢意。显示屏也可显示“危险”字样，提醒驾驶者在超越巴士时格外小心。
+
+陆交局在贴文呼吁：“让我们一起保持马路安全。”
+
+《8视界新闻网》上个月报道 ，陆交局将从今年底起，陆续投入660辆新电动巴士，车内外增设多项方便乘客和提升安全的设施，包括在双层巴士上安装“楼梯红绿灯”，让乘客知道何时可以安全上下楼梯。
+
+根据陆交局，我国的目标是到2030年，让公共巴士车队中的半数巴士采用电力驱动，并在2040年全面使用较清洁能源驱动的巴士。
+
+標籤：陆路交通管理局、电动巴士、电子显示屏
+
+
+---
 ### 81岁老妇逝世 警方发文告寻死者家属
 
 *2026-12-18 17:12｜8world*
@@ -14,7 +250,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Flim_sim_hee_0.jpg%3Fitok%3Dx9LWclRV&q=75" alt="81岁的Lim Sim Hee12月3日去世，她生前曾住在实龙岗北1道第125座组屋。（图：新加坡警察部队）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/lim_sim_hee_0.jpg?w=800&ssl=1&quality=75" alt="81岁的Lim Sim Hee12月3日去世，她生前曾住在实龙岗北1道第125座组屋。（图：新加坡警察部队）"></div>
 
 81岁的Lim Sim Hee12月3日去世，她生前曾住在实龙岗北1道第125座组屋。（图：新加坡警察部队）
 
@@ -44,7 +280,7 @@ singapore police force
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_171832.png%3Fitok%3D6ywl2oIs&q=75" alt="野马汽车。（图：路透社）"></div><p align="center"><em>野马汽车。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_171832.png?w=800&ssl=1&quality=75" alt="野马汽车。（图：路透社）"></div><p align="center"><em>野马汽车。（图：路透社）</em></p>
 
 美国汽车制造商福特（Ford Motor）将在国内召回超过34万3122辆野马（Mustang）汽车，原因是前排乘客安全气囊存在弹出缺陷。
 
@@ -76,7 +312,7 @@ singapore police force
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Finstarem%2520and%2520amaze%2520card.jpg%3Fitok%3DhxEnwJAT&q=75" alt="跨境支付平台Instarem及旗下amaze多币种支付卡。（图：Instagram/Instarem）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=800&ssl=1&quality=75" alt="跨境支付平台Instarem及旗下amaze多币种支付卡。（图：Instagram/Instarem）"></div>
 
 跨境支付平台Instarem及旗下amaze多币种支付卡。（图：Instagram/Instarem）
 
@@ -124,19 +360,19 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpiano_at_pungool.jpeg%3Fitok%3D8TquuqXM&q=75" alt="艺术家为观众带来不一样的视听体验。（图：Facebook/新捷运）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/piano_at_pungool.jpeg?w=800&ssl=1&quality=75" alt="艺术家为观众带来不一样的视听体验。（图：Facebook/新捷运）"></div>
 
 艺术家为观众带来不一样的视听体验。（图：Facebook/新捷运）
 
 榜鹅海岸地铁站迎来一台钢琴，而且不是普通钢琴，而是一台气派非凡的三角钢琴，让搭客有机会一展琴艺，也希望通过音乐拉近居民之间的距离。 这台二手钢琴是新捷运在Share the Joy of Music计划下推出的首台三角钢琴。也是榜鹅集选区议员的副总理兼能源、贸易及工业部部长 (贸易）颜金勇日前为钢琴主持启用仪式。 颜金勇今天（18日）在Facebook分享当天活动的视频，并表示：“这个新设施为居民提供另一个聚集和交流的场所，也有助于通过这些不经意的相遇，加强社区联系。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fcommuters_play_piano.jpg%3Fitok%3DcaJUAkZ5&q=75" alt="公众弹琴献唱，通过音乐交流。（图：Facebook/新捷运）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/commuters_play_piano.jpg?w=800&ssl=1&quality=75" alt="公众弹琴献唱，通过音乐交流。（图：Facebook/新捷运）"></div>
 
 公众弹琴献唱，通过音乐交流。（图：Facebook/新捷运）
 
 启用仪式当天，除了钢琴演奏，也有艺术家运用扩展现实（XR）技术，将数码艺术融入现场演奏，为观众带来不一样的视听体验。现场也有公众弹琴献唱，通过音乐交流。 新捷运也在Facebook贴文说，这台二手钢琴将在社区“开启新的篇章”，并希望通过音乐，让每天擦肩而过的搭客有更多机会交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fexhibition.jpeg%3Fitok%3D-ty4TndD&q=75" alt="新捷运举办的Commute with Tech展览。"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/exhibition.jpeg?w=800&ssl=1&quality=75" alt="新捷运举办的Commute with Tech展览。"></div>
 
 新捷运举办的Commute with Tech展览。
 
@@ -164,7 +400,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_4.45.35_pm.png%3Fitok%3D22wZhJ1o&q=75" alt="女子在机上试图带动其他乘客进行防弹少年团（BTS）应援口号。（图：Instagram）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_4.45.35_pm.png?w=800&ssl=1&quality=75" alt="女子在机上试图带动其他乘客进行防弹少年团（BTS）应援口号。（图：Instagram）"></div>
 
 女子在机上试图带动其他乘客进行防弹少年团（BTS）应援口号。（图：Instagram）
 
@@ -190,150 +426,6 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 
 ---
-### 夜店不慎撞到人惹祸 吉隆坡母子遭20多人围殴抢劫
-
-*2026-12-18 16:03｜8world*
-
-摘要：一对华族母子12月6日凌晨在吉隆坡夜店外遭20多人围殴并抢走逾15万5000令吉财物。
-
-事件疑因厕所外碰撞引发争执；母子、儿子的2名友人受瘀伤和擦伤，其中一人后脑受伤。
-
-警方已逮捕4名嫌犯，按蓄意伤人和刑事恐吓调查，仍追查其他涉案者。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F14%2Fgroup_fighting.jpg%3Fitok%3DYDutuSEc&q=65" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-一对华族母子在吉隆坡一家夜店与人发生争执，离开时遭20多人围殴，随身总值超过15万5000令吉（约4万6753新元）的现金、金饰及名牌物品被抢。
-
-《中国报》报道，事件发生于12月6日大约凌晨12点，地点位于敦拉萨路一间娱乐场所。
-
-据了解，49岁妇女与23岁儿子在厕所外不慎与一名男子碰撞，双方随后起争执。对方随后竟纠集多人折返，对母子及儿子的两名友人动手。
-
-四人分别蒙受瘀伤及擦伤，其中有人后脑受伤。混乱期间，歹徒还抢走4万5000令吉现金（约1万4000新元）、三个名牌包及卡片夹、一条131克金项链和一条卡地亚金手链，损失估计超过15万5000令吉。
-
-事后，母子一家据称持续接到骚扰电话，妇女甚至接获自称是警方D7组人员的来电，要求她撤销报案。
-
-旺沙玛朱警区主任安纳斯助理总监证实，警方已逮捕四名嫌犯，并援引刑事法典第条文（蓄意伤人）及第条文（刑事恐吓）调查，另有涉案者仍在追查中。
-
-標籤：殴打、beaten up、夜店、娱乐场所、围殴、抢走
-
-
----
-### 高通证实全球裁员 未透露受影响员工人数
-
-*2026-12-18 16:59｜8world*
-
-摘要：美国晶片制造商高通证实全球裁员，但未透露受影响人数。
-
-监管文件显示，高通预计裁退去年收购的英国企业Alphawave约5%员工，已调整原先不大幅裁员的计划。
-
-高通业务受消费电子需求疲弱、苹果相关收入下降等压力影响；第四季度智能手机晶片销售额低于预期。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_165946.png%3Fitok%3DGfUKJI1y&q=75" alt="美国晶片制造商高通。（图：路透社)"></div><p align="center"><em>美国晶片制造商高通。（图：路透社)</em></p>
-
-美国晶片制造商高通（Qualcomm）证实在全球裁员，但没有透露受影响员工人数。
-
-高通今天（18日）向伦敦证券交易所提交的监管文件显示，公司预计裁退去年收购的英国企业Alphawave约5%的员工。
-
-高通原本估计收购公司后不会大幅裁员，但已调整计划。
-
-《路透社》早在今年10月报道，高通计划在年度员工绩效评估后，展开全球裁员行动。
-
-今年以来，由于存储晶片价格大涨，影响消费电子产品需求，公司业务面临压力。
-
-高通上个月公布的第四季度智能手机晶片销售额低于市场预期，主要受到需求疲弱，以及苹果相关业务收入下降影响。
-
-高通股价今年以来累计下跌大约1.78%。
-
-標籤：高通、qualcomm、裁员、job cuts
-
-
----
-### 人工智能助长黑客攻击 专家：全球网络安全进入“混乱时期”
-
-*2026-12-18 16:25｜8world*
-
-摘要：11月初以来全球网络攻击激增，专家指AI正加快攻击速度并扩大规模。
-
-新型AI工具Artex被指可能助长攻势，让低技术黑客几乎自动发动攻击；下架后仍有版本流传。
-
-专家称漏洞修复速度赶不上攻击，建议机构更新系统、修补漏洞、启用多重身份验证并监测异常。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F21%2Fscreenshot_2026-11-21_075107.png%3Fitok%3DytAQN-45&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-全球网络攻击事件自11月初以来激增，专家指出，人工智能加快黑客攻击速度及扩大攻击规模，全球网络安全已进入“混乱时期”。
-
-英国广播公司（BBC）报道，网络安全公司Horizon3首席执行官安塔尼（Snehal Antani）指出，过去30天，网络攻击的数量和速度明显增加。
-
-他说，以往技术娴熟的黑客需要数天甚至数周才能完成的攻击，如今仅需数小时。
-
-一名参与英国高层网络安全会议的人员形容，抵御这类网络攻击，犹如“与章鱼搏斗”。
-
-报道指出，近期网络攻击激增，可能与一款名为Artex的新型人工智能工具有关。
-
-这款工具让技术水平较低的黑客，也能在几乎无需人工监督的情况下，自动发动网络攻击。
-
-软件原本旨在协助网络安全专家加强系统防护，却遭犯罪分子滥用。
-
-尽管开发者已于今年10月将软件下架，但相关版本及数十款类似程序仍在网上流传。
-
-包括欧盟委员会及英国就业与养老金部在内的多个机构，都将近期遭遇的网络攻击形容为人工智能辅助攻击，但并非所有事件都涉及先进的人工智能工具。
-
-网络安全公司Xbow创办人兼首席执行官德穆尔（Oege de Moor）指出，随着攻击工具越来越容易取得，加上大量软件存在安全漏洞，各机构修复漏洞的速度已赶不上黑客发现漏洞的速度。
-
-专家建议，各机构应及时更新系统、修复安全漏洞、采用多重身份验证，并密切监测异常活动。
-
-英国国家网络安全中心负责人认为，长远而言，人工智能有望提升网络安全防御能力，但未来一段时间仍将面临严峻挑战。
-
-標籤：AI 人工智能、黑客入侵、Internet、网络安全、漏洞
-
-
----
-### 马国巫统重申支持团结政府直到国会解散 否认曾讨论退出
-
-*2026-12-18 16:45｜8world*
-
-摘要：马来西亚巫统重申，将继续支持首相安华领导的团结政府，直到国会解散。
-
-巫统强调党内从未讨论退出政府，当前首要任务是确保政府稳定和政策延续。
-
-巫统说明，目前同希望联盟合作执政，不代表国民阵线下届大选必须维持相同联盟。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3Dn0wVmRLn&q=75" alt="马来西亚巫统旗帜。（图：CNA/Fadza Ishak）"></div>
-
-马来西亚巫统旗帜。（图：CNA/Fadza Ishak）
-
-马来西亚巫统重申，将继续支持首相安华领导的团结政府，直到国会解散为止，并强调党内从未讨论过退出政府一事。
-
-《东方日报》报道，巫统宣传主任阿莎丽娜发声明说，巫统的立场没有改变，目前的首要任务是确保政府稳定、政策延续，以及保障人民福祉。
-
-阿莎丽娜指出，副首相兼巫统主席阿末扎希，以及署理主席莫哈末哈山都已明确表态，巫统将继续留在团结政府。
-
-不过，她表示，巫统目前同希望联盟合作执政，并不意味着国民阵线在下届大选中，也必须维持相同的政治联盟。
-
-巫统星期二（15日）召开最高理事会会议后，引发外界揣测巫统可能撤回对安华政府的支持。不过，莫哈末哈山否认会议讨论此事。
-
-近期确实有人企图推翻政府，但因没有获得多数议员支持，最终没有得逞。
-
-標籤：UMNO、巫统、团结政府
-
-
----
 ### 全球百大美食榜单 新加坡名列51比去年大幅跃升39位
 
 *2026-12-18 16:37｜8world*
@@ -348,7 +440,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_3.24.23_pm.png%3Fitok%3DcKA4IZoa&q=75" alt="印度煎饼、炒粿条、海南鸡饭。（图：TasteAtlas）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_3.24.23_pm.png?w=800&ssl=1&quality=75" alt="印度煎饼、炒粿条、海南鸡饭。（图：TasteAtlas）"></div>
 
 印度煎饼、炒粿条、海南鸡饭。（图：TasteAtlas）
 
@@ -367,38 +459,6 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 另外有两个东南亚国家的菜肴，也在这百大榜单内，它们分别排在第77位的柬埔寨菜，以及第91位的文莱菜。
 
 標籤：美食榜单、TasteAtlas、印度煎饼、海南鸡饭、炒粿条
-
-
----
-### 美军在加勒比海对一艘船只发动致命打击 船上三人死亡
-
-*2026-12-18 16:26｜8world*
-
-美军在加勒比海对一艘船只发动致命打击，造成船上三人死亡。《路透社》报道，美国南方司令部（SOUTHCOM）在社交网站X平台发文说，经核实的情报显示，有关船只涉及毒品走私活动，行动击毙三名所谓的“毒品恐怖分子”。美军发布的视频显示，有关船只在海上航行，随后遭到攻击并被摧毁。据早前统计，自美国总统特朗普展开第二个任期以来，美军以打击拉丁美洲贩毒集团为由，多次袭击加勒比海和东太平洋海域的船只，至今已造成超过200人死亡。
-
-摘要：美军在加勒比海打击一艘船只，造成船上3人死亡。
-
-美国南方司令部称，情报显示有关船只涉及毒品走私，死者是所谓“毒品恐怖分子”。
-
-特朗普第二任期以来，美军以打击拉美贩毒集团为由，多次袭击相关海域船只，已致逾200人死亡。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_163020.png%3Fitok%3DLtDo1xiq&q=75" alt="美军在加勒比海对一艘船只发动致命打击。（图：SOUTHCOM）"></div>
-
-美军在加勒比海对一艘船只发动致命打击。（图：SOUTHCOM）
-
-美军在加勒比海对一艘船只发动致命打击，造成船上三人死亡。
-
-《路透社》报道，美国南方司令部（SOUTHCOM）在社交网站X平台发文说，经核实的情报显示，有关船只涉及毒品走私活动，行动击毙三名所谓的“毒品恐怖分子”。
-
-美军发布的视频显示，有关船只在海上航行，随后遭到攻击并被摧毁。
-
-据早前统计，自美国总统特朗普展开第二个任期以来，美军以打击拉丁美洲贩毒集团为由，多次袭击加勒比海和东太平洋海域的船只，至今已造成超过200人死亡。
-
-標籤：美军、加勒比海、美国南方司令部、毒品走私
 
 
 ---
@@ -424,181 +484,27 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 
 ---
-### 涉依托咪酯电子烟案件持续攀升 第三季数量比第一季增加逾五成
-
-*2026-12-18 11:38｜8world*
-
-摘要：今年首九个月，因吸食含依托咪酯电子烟被查获人数持续攀升。第三季案件比首季增逾五成。
-
-当局加强打击吸食者、供应商和进口商，同时协助成瘾者接受康复辅导。
-
-今年首三个季度，每季有约2500人因吸食电子烟受罚，近四分之一是重犯者。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F07%2Fscreenshot_2026-09-07_235018.png%3Fitok%3D5-CXzthr&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-尽管政府收紧法令并加强执法力度，今年首九个月因吸食含依托咪酯电子烟而被查获的人数仍持续攀升。今年第三季涉及依托咪酯的案件，比第一季增加超过五成。 当局正加大力度打击电子烟吸食者，以及相关供应商和进口商，同时协助成瘾者接受康复辅导。 韦德（化名）是依托咪酯电子烟吸食者，在成瘾情况最严重时，每天吸食三到四颗含依托咪酯的电子烟弹，每天花费数百元。这不仅导致他的身体变得虚弱，也让他与家人的关系逐渐疏远。 韦德说：“我的朋友都在吸食，但我发现自己跟他们不一样。他们吸了之后还能停下来，但我一开始就停不下来。”
-
-政府一直致力于协助吸食者接受康复辅导。不过，有戒瘾辅导员指出，康复不仅仅意味着戒断，也包括帮助成瘾者重新培养健康的生活习惯，重拾以往的兴趣。 关爱之家瘾症康复与教育中心戒瘾辅导员兼项目主管马玉银表示，辅导员会尝试了解受辅导者过去喜欢的活动，并鼓励他们重新尝试这些因成瘾而逐渐放弃的活动。 “有些人也因此重拾以往的兴趣。比如有些人以前喜欢踢足球，重新尝试后又爱上了这项运动。” 数据显示，今年首三个季度，每季约有2500人因吸食电子烟被查获并受到处罚。在被查获的违规者当中，近四分之一是重犯者。
-
-標籤：依托咪酯、电子烟、kpods、Etomidate、vape
-
-
----
-### 科技手段令网络内容真伪难辨 专家：未来或延伸到现实世界
-
-*2026-12-18 18:36｜8world*
-
-摘要：从能够以假乱真的深度伪造内容，到人工智能生成的虚假评论，网络上的欺骗手段越来越难以识破。
-
-受访专家指出，随着机器人技术的发展，未来冒充他人的手法可能会延伸到现实世界，比如伪造指纹等生物特征。
-
-也有人工智能专家认为，世界各地都有不法分子利用新技术，但政府和公众都需要时间才能作出应对。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Ftyping_.jpeg%3Fitok%3DfWpyNcn2&q=75" alt="从能够以假乱真的深度伪造内容，到人工智能生成的虚假评论，网络上的欺骗手段越来越难以识破。"></div>
-
-从能够以假乱真的深度伪造内容，到人工智能生成的虚假评论，网络上的欺骗手段越来越难以识破。
-
-从能够以假乱真的深度伪造内容，到人工智能生成的虚假评论，网络上的欺骗手段越来越难以识破。 数据显示，自2019年以来，我国因诈骗造成的损失已超过40亿元。单是今年上半年，每十名诈骗受害者中就有八人，在骗子的操纵和诱导下主动交出钱财。 骗子利用我国领导人的真实影像资料，伪造政府视频会议。有受害者因此上当，还被骗走490万元。 受访网络安全专家指出，制作这类虚假内容的成本越来越低，未来可能会更加难辨真伪。 普华永道新加坡的科技风险与网络安全主管合伙人孙云虎说：“目前深度伪造内容完全是人工合成的，只存在于网络世界。但是随着机器人技术的发展，未来冒充他人的手法可能会延伸到现实世界，比如伪造指纹等生物特征。至于网络上的人工合成内容，相关技术也会变得更加先进。” 除了视频以外，网上评论的真假也越来越难辨别。有专家指出,网络威胁不断演变，政府和公众都需要时间作出应对。 负责人工智能治理与政策相关工作的新加坡国立大学人工智能研究院陈西文教授说：“最大的问题是这场科技军备竞赛，并不是在公平的条件下进行。世界各地都有不法分子利用新技术，但政府需要时间才能在监管方面迎头赶上，用户也需要时间通过教育提升认知。” 专家也提醒公众，辨别网络信息的真伪时，要记得寻找信息的原始出处，或通过官方渠道进行核实。
-
-標籤：人工智能
-
-
----
 ### 私企今年平均花红料逾1.8个月 金融及制造业有望获较丰厚花红
 
-*2026-12-18 15:04*
+*2026-12-18 15:04｜蔡可涵*
 
-Edition:
+摘要：我国经济表现亮眼，人力资源专家预计，今年私人企业员工的平均花红有望超过去年的1.8个月，包括第13个月薪金。
 
-8world
+金融和制造业员工有望获得较丰厚的花红，建筑和餐饮业则面对人力成本上涨的压力。
 
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75" alt="Image 8: 8world Telegram"></div><p align="center"><em>Image 8: 8world Telegram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75" alt="Image 9: 8world Weibo"></div><p align="center"><em>Image 9: 8world Weibo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75" alt="Image 10: 8world Instagram"></div><p align="center"><em>Image 10: 8world Instagram</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75" alt="Image 11: 8world Tiktok"></div><p align="center"><em>Image 11: 8world Tiktok</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75" alt="Image 12: 8world Youtube"></div><p align="center"><em>Image 12: 8world Youtube</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75" alt="Image 24: Weather Icon"></div><p align="center"><em>Image 24: Weather Icon</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75" alt="Image 25: Weather Icon"></div><p align="center"><em>Image 25: Weather Icon</em></p>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75" alt="Image 26: Search logo"></div><p align="center"><em>Image 26: Search logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75" alt="Image 27: 8world News Logo"></div><p align="center"><em>Image 27: 8world News Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75" alt="Image 28: 8world Entlife Logo"></div><p align="center"><em>Image 28: 8world Entlife Logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75" alt="Image 29: 8world SoYoung Logo"></div><p align="center"><em>Image 29: 8world SoYoung Logo</em></p>
-
-NOW READING
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-4:48 分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75" alt="Image 30: 词典"></div><p align="center"><em>Image 30: 词典</em></p>
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-Advertisement
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 新加坡
-
-* 文: 蔡可涵
-
-* 发布: 18 Dec 2026 16:17 * 更新: 1小时前
-
-点选设定，提升 Google搜索功能。知道了
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F03%2F01%2F000_339d2pf.jpg%3Fitok%3Dbcta7guL&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
-
-受访人力资源专家预计，今年私人企业员工的平均花红有望高于去年。（图：法新社）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-Listen to this article
-
-5 min
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
-
-摘要
-
-* 我国经济表现亮眼，人力资源专家预计，今年私人企业员工的平均花红有望超过去年的1.8个月，包括第13个月薪金。 * 金融和制造业员工有望获得较丰厚的花红，建筑和餐饮业则面对人力成本上涨的压力。 * 受访上班族对花红的期待各有不同，也有人认为工作与生活之间的平衡比花红更重要
+受访上班族对花红的期待各有不同，也有人认为工作与生活之间的平衡比花红更重要
 
 本摘要由AI辅助生成，仅供参考
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fai-icon-summary.svg&q=75" alt="Image 34: AI-generated summary icon"></div><p align="center"><em>Image 34: AI-generated summary icon</em></p>
+---
 
-Read More
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F03%2F01%2F000_339d2pf.jpg%3Fitok%3Dbcta7guL&q=75" alt="受访人力资源专家预计，今年私人企业员工的平均花红有望高于去年。（图：法新社）"></div>
+
+受访人力资源专家预计，今年私人企业员工的平均花红有望高于去年。（图：法新社）
 
 我国今年经济表现亮眼，经济增长预计达到约6%，公务员也获得比去年更丰厚的年终花红。受访人力资源专家预计，若把第13个月薪金计算在内，今年私人企业员工的平均花红有望超过去年的1.8个月。
 
 人力资源咨询公司 Impact Best 首席顾问卓展靖接受《8视界新闻网》访问时指出，根据全国工资理事会的指导原则、人力部历年的薪酬数据，以及近期的市场调查，今年整体花红行情呈上升趋势。
-
-CONTENT CONTINUES AFTER THIS ADVERTISEMENT
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75" alt="Image 35: ads-default-brand-logo"></div><p align="center"><em>Image 35: ads-default-brand-logo</em></p>
 
 他分析，金融和制造业受惠于人工智能科技的发展，员工有望获得较丰厚的花红。相比之下，建筑和餐饮等较依赖人力的行业，即使营业额有所增长，盈利也可能因为人力成本上涨而受到挤压。
 
@@ -640,119 +546,7 @@ CONTENT CONTINUES AFTER THIS ADVERTISEMENT
 
 按行业来看，公用事业及天然资源业有72%的受访雇主计划发放超过一个月的花红，制造业则有65%，两者均高于整体的53%。
 
-/
-
-<div align="center"><img src="https://www.8world.com/singapore/year-end-performance-bonus-3373966" alt="Image 39"></div><p align="center"><em>Image 39</em></p>
-
-* en (Main), selected
-
-Fullscreen Cast to Chromecast
-
-Text Color Transparency Background Color Transparency Window Color Transparency
-
-This video is not available in your region.
-
-Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
-
-每日接收头条新闻内容
-
-一机在手，掌握天下事
-
-天天送上精选好内容！
-
-1m 1s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1797561921-image.jpg%3Fitok%3DAIjHzy2t&q=75" alt="Image 43: 20261218_pm_birthday"></div><p align="center"><em>Image 43: 20261218_pm_birthday</em></p>
-
-1m 32s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1797564950-image.jpg%3Fitok%3Dovzb-c-B&q=75" alt="Image 44: 20261218_pm_media_wrap"></div><p align="center"><em>Image 44: 20261218_pm_media_wrap</em></p>
-
-41s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="Image 45: 261217_woodlands custom widens lane"></div><p align="center"><em>Image 45: 261217_woodlands custom widens lane</em></p>
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797509720-image.jpg%3Fitok%3DcQlmJaOd&q=75" alt="Image 46: 261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>Image 46: 261217_man smuggle 4 birds into Singapore</em></p>
-
-18/12/2026 02:30
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F11%2F07%2Fistock-1014582602.jpg%3Fitok%3DPC_UFdyp&q=75" alt="Image 47: 未能提交经审计财务报表 六家旅行社被令暂停营业"></div><p align="center"><em>Image 47: 未能提交经审计财务报表 六家旅行社被令暂停营业</em></p>
-
-16/12/2026 22:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F18%2Fndr2026_housing_1.jpg%3Fitok%3D_HJiFyjY&q=75" alt="Image 48: 11月公寓和组屋租赁量持续下滑 租金双双上涨"></div><p align="center"><em>Image 48: 11月公寓和组屋租赁量持续下滑 租金双双上涨</em></p>
-
-17/12/2026 00:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2Fistock-538177056.jpg%3Fitok%3D7hHGFtX_&q=75" alt="Image 49: 星展黄金代币掀投资热潮 入场前你须知道什么？"></div><p align="center"><em>Image 49: 星展黄金代币掀投资热潮 入场前你须知道什么？</em></p>
-
-17/12/2026 03:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F71238267_116314203105792_8540700707576086528_n.jpg%3Fitok%3Dja80IVGw&q=75" alt="Image 50: 啤酒配送平台Drinkies.sg 约3.8万客户个资恐遭外泄"></div><p align="center"><em>Image 50: 啤酒配送平台Drinkies.sg 约3.8万客户个资恐遭外泄</em></p>
-
-* 中港台
-
-17/12/2026 06:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_3.png%3Fitok%3DuIHIQ6gl&q=75" alt="Image 51: 鸿海旗下鸿佰科技近百片英伟达晶片失窃 疑至少十人涉案"></div><p align="center"><em>Image 51: 鸿海旗下鸿佰科技近百片英伟达晶片失窃 疑至少十人涉案</em></p>
-
-* 国际
-
-17/12/2026 09:58
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_234515.png%3Fitok%3DyGHAuW4r&q=75" alt="Image 52: 美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>Image 52: 美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-18/12/2026 12:00
-
-18/12/2026 16:30
-
-18/12/2026 13:55
-
-* 新闻深呼吸
-
-16/12/2026 10:45
-
-18/12/2026 18:00
-
-* 东南亚
-
-18/12/2026 16:46
-
-17/12/2026 22:38
-
-精选内容速递，时时刻刻掌握最新动态。
-
-- [x] 8world
-
-- [x] vibes by 8world
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75" alt="Image 71: Brand logo for 8world"></div><p align="center"><em>Image 71: Brand logo for 8world</em></p>
-
-Download our app and get the latest news updates on-the-go
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75" alt="Image 72: Download 8world on the App Store"></div><p align="center"><em>Image 72: Download 8world on the App Store</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75" alt="Image 73: Download 8world on Google Play"></div><p align="center"><em>Image 73: Download 8world on Google Play</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75" alt="Image 74: Download 8world on Huawei App Gallery"></div><p align="center"><em>Image 74: Download 8world on Huawei App Gallery</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=55" alt="Image 75: Screenshots of 8world app interface"></div><p align="center"><em>Image 75: Screenshots of 8world app interface</em></p>
-
-Mediacorp News Group © 2026
-
-✓
-
-Thanks for sharing!
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F159.0.0.0%20Safari%2F537.36&date=1797593316716&response_time=273&recs=8world-3373971%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3372691%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3372786%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373026%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373296%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201%2C8world-3373481%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v3_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3Ddf17f345-8162-4650-b3cc-4d7247eef8fa-1797593314650%26meid%3D%26widget_id%3DYM_AR93_7Y%26is_webview%3Dfalse%26request_id%3Dbbfe3276-4fe4-4124-8536-c67353d5711d%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3373966%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fsingapore%252Fyear-end-performance-bonus-3373966%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75" alt="Image 78"></div><p align="center"><em>Image 78</em></p>
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=4ede3c51-203e-4a0c-b4a1-5a6effbf7672&iiqpciddate=1797593316874&tsrnd=816_1797593316875&vrref=&jsver=5.082" alt="Image 79"></div><p align="center"><em>Image 79</em></p>
+標籤：年底花红、bonus、year end bonus、分红
 
 
 ---
@@ -792,6 +586,8 @@ Thanks for sharing!
 
 被告今年10月5日被判坐牢12年9个月，以及终身吊销驾照。这是近年来本地致命交通事故案件中，被判处的最长监禁刑期之一。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2Fscreenshot_2026-10-05_144420.png%3Fitok%3DDM56JAIs&q=75" alt="淡滨尼连环车祸致二死 司机判监逾12年终身禁驾"></div><p align="center"><em>淡滨尼连环车祸致二死 司机判监逾12年终身禁驾</em></p>
+
 標籤：致命车祸
 
 
@@ -812,11 +608,77 @@ Thanks for sharing!
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fspf_photo_man_arrested_17122026.png%3Fitok%3DOhRXlZ90&q=75" alt="事发现场。(图:新加坡警察部队)"></div><p align="center"><em>事发现场。(图:新加坡警察部队)</em></p>
 
-一名26岁本地男子因为涉嫌危险驾驶，从大成一带逃避交通警察的追捕，一直到后港一带，还导致两名交警受伤，今天（18日）被控上法庭，共面对六项控状。 亚洲新闻台CNA报道，被告Sern Kai Lun Bryan面对四项交通相关控状，包括危险驾驶导致他人受伤、在吊销驾照期间开车、在没有有效汽车保险的情况下开车，以及不遵从警员指示停车。 另外，被告也面对两项毒品相关控状，包括涉嫌吸食冰毒，以及持有一包相信是重量不超过7.4克的冰毒。 根据法庭文件，被告涉嫌在后港一带多次闯红灯，并撞上一辆交警摩托车，导致警员受伤。 另外，被告其实早在今年8月11日，就被禁止驾驶任何交通工具，至到2028年8月10日。 《8视界新闻网》早前根据警方文告报道((hyperlink))，三名交警星期三（16日）傍晚7点15分左右，在跟进一起未经授权使用车辆的案件时，发现涉事汽车，并示意司机停车接受检查。 不过被告拒绝就范，还开车致伤警员，随后继续逃跑。最终停下车子后，还倒车导致另外一名警员受伤。两名警员随后送往医院接受治疗。
+一名26岁本地男子因为涉嫌危险驾驶，从大成一带逃避交通警察的追捕，一直到后港一带，还导致两名交警受伤，今天（18日）被控上法庭，共面对六项控状。 亚洲新闻台CNA报道，被告Sern Kai Lun Bryan面对四项交通相关控状，包括危险驾驶导致他人受伤、在吊销驾照期间开车、在没有有效汽车保险的情况下开车，以及不遵从警员指示停车。 另外，被告也面对两项毒品相关控状，包括涉嫌吸食冰毒，以及持有一包相信是重量不超过7.4克的冰毒。 根据法庭文件，被告涉嫌在后港一带多次闯红灯，并撞上一辆交警摩托车，导致警员受伤。 另外，被告其实早在今年8月11日，就被禁止驾驶任何交通工具，至到2028年8月10日。 《8视界新闻网》 早前根据警方文告报道 ，三名交警星期三（16日）傍晚7点15分左右，在跟进一起未经授权使用车辆的案件时，发现涉事汽车，并示意司机停车接受检查。 不过被告拒绝就范，还开车致伤警员，随后继续逃跑。最终停下车子后，还倒车导致另外一名警员受伤。两名警员随后送往医院接受治疗。
 
 被告也曾在今年10月30日被控。他涉嫌在10月27日晚上8点23分开车时，在榜鹅中路撞倒一名手持停车指示牌的33岁建筑工地交通指挥员。 在危险驾驶导致他人受伤的控状下，一旦罪成，可被罚款最高1万元或监禁最多两年，或两者兼施。 至于吊销驾照期间开车的刑罚，则是罚款1万元、监禁最多三年或两者兼施。 另外，不遵从警员指示停车的罪名成立的话，也可面对最多三个月监禁，或罚款1000元或两者兼施。
 
 標籤：危险驾驶、交通警察、后港、大成
+
+
+---
+### 夜店不慎撞到人惹祸 吉隆坡母子遭20多人围殴抢劫
+
+*2026-12-18 16:03｜8world*
+
+摘要：一对华族母子12月6日凌晨在吉隆坡夜店外遭20多人围殴并抢走逾15万5000令吉财物。
+
+事件疑因厕所外碰撞引发争执；母子、儿子的2名友人受瘀伤和擦伤，其中一人后脑受伤。
+
+警方已逮捕4名嫌犯，按蓄意伤人和刑事恐吓调查，仍追查其他涉案者。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/14/group_fighting.jpg?w=800&ssl=1&quality=70" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+一对华族母子在吉隆坡一家夜店与人发生争执，离开时遭20多人围殴，随身总值超过15万5000令吉（约4万6753新元）的现金、金饰及名牌物品被抢。
+
+《中国报》报道，事件发生于12月6日大约凌晨12点，地点位于敦拉萨路一间娱乐场所。
+
+据了解，49岁妇女与23岁儿子在厕所外不慎与一名男子碰撞，双方随后起争执。对方随后竟纠集多人折返，对母子及儿子的两名友人动手。
+
+四人分别蒙受瘀伤及擦伤，其中有人后脑受伤。混乱期间，歹徒还抢走4万5000令吉现金（约1万4000新元）、三个名牌包及卡片夹、一条131克金项链和一条卡地亚金手链，损失估计超过15万5000令吉。
+
+事后，母子一家据称持续接到骚扰电话，妇女甚至接获自称是警方D7组人员的来电，要求她撤销报案。
+
+旺沙玛朱警区主任安纳斯助理总监证实，警方已逮捕四名嫌犯，并援引刑事法典第条文（蓄意伤人）及第条文（刑事恐吓）调查，另有涉案者仍在追查中。
+
+標籤：殴打、beaten up、夜店、娱乐场所、围殴、抢走
+
+
+---
+### 马国巫统重申支持团结政府直到国会解散 否认曾讨论退出
+
+*2026-12-18 16:45｜8world*
+
+摘要：马来西亚巫统重申，将继续支持首相安华领导的团结政府，直到国会解散。
+
+巫统强调党内从未讨论退出政府，当前首要任务是确保政府稳定和政策延续。
+
+巫统说明，目前同希望联盟合作执政，不代表国民阵线下届大选必须维持相同联盟。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3Dn0wVmRLn&q=75" alt="马来西亚巫统旗帜。（图：CNA/Fadza Ishak）"></div>
+
+马来西亚巫统旗帜。（图：CNA/Fadza Ishak）
+
+马来西亚巫统重申，将继续支持首相安华领导的团结政府，直到国会解散为止，并强调党内从未讨论过退出政府一事。
+
+《东方日报》报道，巫统宣传主任阿莎丽娜发声明说，巫统的立场没有改变，目前的首要任务是确保政府稳定、政策延续，以及保障人民福祉。
+
+阿莎丽娜指出，副首相兼巫统主席阿末扎希，以及署理主席莫哈末哈山都已明确表态，巫统将继续留在团结政府。
+
+不过，她表示，巫统目前同希望联盟合作执政，并不意味着国民阵线在下届大选中，也必须维持相同的政治联盟。
+
+巫统星期二（15日）召开最高理事会会议后，引发外界揣测巫统可能撤回对安华政府的支持。不过，莫哈末哈山否认会议讨论此事。
+
+近期确实有人企图推翻政府，但因没有获得多数议员支持，最终没有得逞。
+
+標籤：UMNO、巫统、团结政府
 
 
 ---
@@ -878,7 +740,7 @@ Thanks for sharing!
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F25e180bd-056d-4177-b9d1-aae54b5841d2.png%3Fitok%3DMrjL8TGE&q=75" alt="涉嫌泄露马来西亚教育文凭（SPM）考题的三名男教师。（图：星洲网）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/25e180bd-056d-4177-b9d1-aae54b5841d2.png?w=800&ssl=1&quality=75" alt="涉嫌泄露马来西亚教育文凭（SPM）考题的三名男教师。（图：星洲网）"></div>
 
 涉嫌泄露马来西亚教育文凭（SPM）考题的三名男教师。（图：星洲网）
 
@@ -896,11 +758,11 @@ Thanks for sharing!
 
 邀举报SPM泄题女考生上节目惹议 马国网红再道歉
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fig.jpg%3Fitok%3DqngbM4jW&q=75" alt="邀举报SPM泄题女考生上节目惹议 马国网红再道歉"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/ig.jpg?w=800&ssl=1&quality=75" alt="邀举报SPM泄题女考生上节目惹议 马国网红再道歉"></div>
 
 【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_202750.png%3Fitok%3D5u02AiWJ&q=75" alt="【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/screenshot_2026-12-03_202750.png?w=800&ssl=1&quality=75" alt="【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？"></div>
 
 標籤：SPM、男教师、保释、不认罪
 
@@ -920,7 +782,7 @@ Thanks for sharing!
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_151404.png%3Fitok%3DFzH4Oe3F&q=75" alt="泰国政府考虑让未成年人开账户投资股票。（图：彭博社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_151404.png?w=800&ssl=1&quality=75" alt="泰国政府考虑让未成年人开账户投资股票。（图：彭博社）"></div>
 
 泰国政府考虑让未成年人开账户投资股票。（图：彭博社）
 
@@ -982,7 +844,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_134136.png%3Fitok%3DTwOSs9Mw&q=75" alt="一触即通数字公司表示，将按原定计划从明年起，向商家征收0.5%的交易手续费。（图：新海峡时报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_134136.png?w=800&ssl=1&quality=75" alt="一触即通数字公司表示，将按原定计划从明年起，向商家征收0.5%的交易手续费。（图：新海峡时报）"></div>
 
 一触即通数字公司表示，将按原定计划从明年起，向商家征收0.5%的交易手续费。（图：新海峡时报）
 
@@ -992,7 +854,7 @@ securities trading accounts
 
 他指出，公司所收取的费用将用来支付全国支付网络的交易转接费，以及基础设施、网络安全、员工薪资等营运开支。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_133621.png%3Fitok%3D0Y_DeBYh&q=75" alt="倪翔（右）同马国财政部副部长刘镇东召开记者会。（图：星洲日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_133621.png?w=800&ssl=1&quality=75" alt="倪翔（右）同马国财政部副部长刘镇东召开记者会。（图：星洲日报）"></div>
 
 倪翔（右）同马国财政部副部长刘镇东召开记者会。（图：星洲日报）
 
@@ -1018,7 +880,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_9.44.00_am.png%3Fitok%3DttunVy_6&q=75" alt="少女的耳朵在穿耳洞后的三、四天开始肿胀及疼痛。（图：The Thaiger/《泰叻报》）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_9.44.00_am.png?w=800&ssl=1&quality=75" alt="少女的耳朵在穿耳洞后的三、四天开始肿胀及疼痛。（图：The Thaiger/《泰叻报》）"></div>
 
 少女的耳朵在穿耳洞后的三、四天开始肿胀及疼痛。（图：The Thaiger/《泰叻报》）
 
@@ -1042,195 +904,113 @@ securities trading accounts
 
 
 ---
-### 马国大选日期未定 安华：开斋节后随时可能举行大选
+### 高通证实全球裁员 未透露受影响员工人数
 
-*2026-12-18 09:19｜8world*
+*2026-12-18 16:59｜8world*
 
-摘要：马来西亚首相安华说，尚未决定第16届全国大选何时举行。
+摘要：美国晶片制造商高通证实全球裁员，但未透露受影响人数。
 
-开斋节、国庆日或明年东运会结束后，都可能是大选时机。
+监管文件显示，高通预计裁退去年收购的英国企业Alphawave约5%员工，已调整原先不大幅裁员的计划。
 
-安华表示，将权衡可能影响国内政治氛围的因素后再决定。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_091025.png%3Fitok%3DuuWmEzPF&q=75" alt="安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）"></div>
-
-安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）
-
-马来西亚首相安华表示，他还未决定何时举行第16届全国大选，开斋节、国庆日或明年东运会结束后，都可能是举行大选的时机。
-
-马国媒体报道，安华昨晚（18日）同国内外媒体总编辑举行年终汇报会时，被问及全国大选会在明年东运会之前还是之后举行。
-
-安华回应说，开斋节、国庆日和东运会结束后，都是可能举行大选的时机。
-
-他说，他将权衡各种可能影响国内政治氛围的因素再作出决定。
-
-標籤：大选、General Election、马来西亚全国大选、Anwar Ibrahim、安华
-
-
----
-### 马国家庭误付近300新元车资 越南旅游快速反应队助追回
-
-*2026-12-17 23:31｜8world*
-
-摘要：马来西亚一家四口在越南富国搭德士时误付10倍车资。
-
-车费原为约29新元，他们误付约299新元；旅游快速反应队介入后，14日协调退还多付的约269新元。
-
-富国旅游快速反应队今年2月成立，全天候处理游客投诉，协助解决价格、服务、安全等问题。
+高通业务受消费电子需求疲弱、苹果相关收入下降等压力影响；第四季度智能手机晶片销售额低于预期。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_4.png%3Fitok%3D-nTl7_qq&q=75" alt="越南南部一支旅游快速反应队近日协助一个来自马来西亚的家庭，追回误付给当地德士司机的多余车资。（图：Tuoi Tre News）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_165946.png?w=800&ssl=1&quality=75" alt="美国晶片制造商高通。（图：路透社)"></div><p align="center"><em>美国晶片制造商高通。（图：路透社)</em></p>
 
-越南南部一支旅游快速反应队近日协助一个来自马来西亚的家庭，追回误付给当地德士司机的多余车资。（图：Tuoi Tre News）
+美国晶片制造商高通（Qualcomm）证实在全球裁员，但没有透露受影响员工人数。
 
-越南南部一支旅游快速反应队（ tourism rapid response team ）近日协助一个来自马来西亚的家庭，追回误付给当地德士司机的多余车资。
+高通今天（18日）向伦敦证券交易所提交的监管文件显示，公司预计裁退去年收购的英国企业Alphawave约5%的员工。
 
-越南媒体 Tuoi Tre News 报道，当地警方表示，这一家四口事发时搭乘德士，从富国机场前往甘道的娱乐综合体大世界。
+高通原本估计收购公司后不会大幅裁员，但已调整计划。
 
-据报道，车费原为 60 万越南盾（约 29 新元），但这家人却误付了 600 万越南盾（约 299 新元）。
+《路透社》早在今年10月报道，高通计划在年度员工绩效评估后，展开全球裁员行动。
 
-富国旅游快速反应队接获通报后，找到涉事司机，并在协调后，于星期一（ 14 日）安排把多付的 540 万越南盾（约 269 新元）归还给这家人。
+今年以来，由于存储晶片价格大涨，影响消费电子产品需求，公司业务面临压力。
 
-报道指出，这支旅游快速反应队于今年 2 月成立，全天候受理游客的投诉和通报，并根据情况及时派员到现场提供协助，协调解决涉及价格、服务质量、公共安全与秩序，以及游客安全等问题。
+高通上个月公布的第四季度智能手机晶片销售额低于市场预期，主要受到需求疲弱，以及苹果相关业务收入下降影响。
 
-今年以来，富国已接待近 1000 万人次的游客，其中包括 240 多万人次的国际游客，旅游收入超过 55 万亿越南盾（约 27 亿 4120 万新元）。
+高通股价今年以来累计下跌大约1.78%。
 
-標籤：越南、Vietnam、旅游、马来西亚、Malaysia、车资
+標籤：高通、qualcomm、裁员、job cuts
 
 
 ---
-### 安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演
+### 人工智能助长黑客攻击 专家：全球网络安全进入“混乱时期”
 
-*2026-12-17 22:58｜朱静盈*
+*2026-12-18 16:25｜8world*
 
-摘要：安华称数日前再有人企图以“戳穿屋顶”方式推翻政府，但未获多数支持而失败。
+摘要：11月初以来全球网络攻击激增，专家指AI正加快攻击速度并扩大规模。
 
-受访学者认为，安华公开此事是安抚支持者，并警告可能撤回支持的政治人物。
+新型AI工具Artex被指可能助长攻势，让低技术黑客几乎自动发动攻击；下架后仍有版本流传。
 
-分析指，希盟未掌握国会过半，安华政权仍依赖国阵和东马政党支持；大选临近，政治风波料持续。
+专家称漏洞修复速度赶不上攻击，建议机构更新系统、修补漏洞、启用多重身份验证并监测异常。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_230138.png%3Fitok%3DeseM9bk4&q=75" alt="马国首相安华。（图：马新社）"></div><p align="center"><em>马国首相安华。（图：马新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/21/screenshot_2026-11-21_075107.png?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
-马来西亚首相安华指有人企图推翻政府，但因未获得多数支持而失败。受访学者和时事评论员认为，安华选择公开谈及倒政府风波，除了安抚支持者，也意在向企图倒政府的人士发出警告。不过，随着全国大选临近，类似的政治风波依然还会持续。
+全球网络攻击事件自11月初以来激增，专家指出，人工智能加快黑客攻击速度及扩大攻击规模，全球网络安全已进入“混乱时期”。
 
-安华今天（17日）为马国全国公共服务改革大会主持开幕时表示，几天前再次有人企图通过 “戳穿屋顶” （Tebuk Atap）的方式推翻政府。他质疑，有关人士究竟是不认同政府推行的政策，还是单纯为了争夺政权。
+英国广播公司（BBC）报道，网络安全公司Horizon3首席执行官安塔尼（Snehal Antani）指出，过去30天，网络攻击的数量和速度明显增加。
 
-新加坡国际事务学会高级研究员胡逸山博士接受《8视界新闻网》访问时表示，安华选择公开揭露有人企图推翻政府，是要向有关人士发出警告，希望他们不要继续采取类似行动。
+他说，以往技术娴熟的黑客需要数天甚至数周才能完成的攻击，如今仅需数小时。
 
-他指出，在议会民主制度下，任何一方只要争取到过半数国会议员的支持，就有可能推翻现任政府，另组新政府。
+一名参与英国高层网络安全会议的人员形容，抵御这类网络攻击，犹如“与章鱼搏斗”。
 
-胡逸山说：“我想，这种企图成立新政府，或者（要安华下台）促成举行新一届大选的做法，还是会持续下去。”
+报道指出，近期网络攻击激增，可能与一款名为Artex的新型人工智能工具有关。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_231313.png%3Fitok%3DiO3TtHdU&q=75" alt="马国首相安华（中）出席全国公共服务改革大会。（图：马新社）"></div>
+这款工具让技术水平较低的黑客，也能在几乎无需人工监督的情况下，自动发动网络攻击。
 
-马国首相安华（中）出席全国公共服务改革大会。（图：马新社）
+软件原本旨在协助网络安全专家加强系统防护，却遭犯罪分子滥用。
 
-马国时事评论员戴子豪则认为，安华此次公开谈及倒政府风波，主要是希望释放两个讯息。第一，是向支持者信心喊话，表明自己的地位依然稳固，倒政府行动不会得逞。
+尽管开发者已于今年10月将软件下架，但相关版本及数十款类似程序仍在网上流传。
 
-第二个原因则是向那些受邀撤回对政府支持的政治人物或政党发出警告，表明自己已掌握有关动向。
+包括欧盟委员会及英国就业与养老金部在内的多个机构，都将近期遭遇的网络攻击形容为人工智能辅助攻击，但并非所有事件都涉及先进的人工智能工具。
 
-戴子豪形容，安华要向这些政治人物传达的讯息是：“我在看着你们，所以你们在做什么，我知道，而且我先告诉你们，这个行动已经不成功了。”
+网络安全公司Xbow创办人兼首席执行官德穆尔（Oege de Moor）指出，随着攻击工具越来越容易取得，加上大量软件存在安全漏洞，各机构修复漏洞的速度已赶不上黑客发现漏洞的速度。
 
-马新社报道，默迪卡民调中心的最新调查显示，马国首相安华的支持率从今年8月的50%上升至12月的56%，反映公众对其领导表现的评价有所改善。
+专家建议，各机构应及时更新系统、修复安全漏洞、采用多重身份验证，并密切监测异常活动。
 
-戴子豪受访时指出，这项民调的抽样数据可能受到质疑，因为调查结果与近期举行的几场州选成绩并不相符。
+英国国家网络安全中心负责人认为，长远而言，人工智能有望提升网络安全防御能力，但未来一段时间仍将面临严峻挑战。
 
-他说，从柔佛、马六甲、森美兰和砂拉越的州选成绩，加上去年的沙巴州选成绩来看，选民对国阵和希盟的支持已出现两极化现象，部分族群和地区倾向希盟，另一部分则倾向国阵与国盟合作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F27%2Fistock-1441548558.jpg%3Fitok%3DZfz3X2ie&q=75" alt="马国国阵党旗。（图：iStock）"></div><p align="center"><em>马国国阵党旗。（图：iStock）</em></p>
-
-戴子豪分析，安华此次公开揭露有人企图推翻政府，可能是在影射巫统两天前召开的内部会议，而有关会议或许曾讨论撤回对安华支持的事宜。
-
-在这样的政治形势下，有政党撤回对安华的支持，进而导致政府垮台，并非没有可能。
-
-戴子豪说：“只是用政治话语来诠释的话，这不算是推翻政府，而是可能对首相提出不信任动议、要求举行选举，或者撤回对首相的支持。”
-
-《阳光日报》报道，公正党巴西古当国会议员哈山卡林（Hassan Abdul Karim）发文告指出，砂拉越政党联盟和沙巴人民联盟承诺继续支持安华政府，直至来届全国大选。他认为，这是“戳穿屋顶”行动无法得逞的关键。
-
-戴子豪指出，单凭巫统或国阵撤回对安华政府的支持，并不足以撼动现有政权。如果国阵希望通过退出政府促成政权更替，或提前举行全国大选，就必须获得东马政党的支持。
-
-胡逸山则指出，如果东马政党的支持确实是安华政府得以继续运作的原因，这进一步凸显东马在马国政坛的地位日益重要，尤其是在维持政局稳定方面。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_231100.png%3Fitok%3D3KlHdsTs&q=75" alt="公正党巴西古当国会议员哈山卡林。（图：公正党官网）"></div>
-
-公正党巴西古当国会议员哈山卡林。（图：公正党官网）
-
-随着来届全国大选临近，安华除了要应对倒政府风波，也面对如何维系执政联盟的挑战。
-
-胡逸山指出，不仅是巫统，希望联盟内部的民主行动党及其他政党也对安华的施政和领导能力有所不满，而安华领导的人民公正党，在过去一两年也陆续有议员退党。
-
-希盟在2022年全国大选中连同盟友赢得82个国会议席，未能达到单独执政所需的112席门槛，最终在国阵、砂盟等政治联盟的支持下，组成团结政府。
-
-戴子豪指出，由于希盟本身并未掌握过半数国会议席，安华的执政地位取决于其他政治联盟是否愿意继续与希盟合作。
-
-对于提前举行大选的可能性，胡逸山认为，安华政府的任期只剩大约一年，现在举行大选或等到一年后才举行大选，结果其实不会有太大差别。
-
-他预计，来届全国大选，各政党可能选择与志同道合的政党合作，也可能各自上阵，待选举结果出炉后，再以各自赢得的国会议席作为谈判筹码，商讨如何组织下一届联合政府。
-
-標籤：安华、戳穿屋顶、Tebuk Atap、推翻
+標籤：AI 人工智能、黑客入侵、Internet、网络安全、漏洞
 
 
 ---
-### 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯
+### 美军在加勒比海对一艘船只发动致命打击 船上三人死亡
 
-*2026-12-17 19:26｜8world*
+*2026-12-18 16:26｜8world*
 
-摘要：吉隆坡捷运加影线一名年轻男子被指遭邻座男子触摸和捏大腿，视频上网后引发热议。
+美军在加勒比海对一艘船只发动致命打击，造成船上三人死亡。《路透社》报道，美国南方司令部（SOUTHCOM）在社交网站X平台发文说，经核实的情报显示，有关船只涉及毒品走私活动，行动击毙三名所谓的“毒品恐怖分子”。美军发布的视频显示，有关船只在海上航行，随后遭到攻击并被摧毁。据早前统计，自美国总统特朗普展开第二个任期以来，美军以打击拉丁美洲贩毒集团为由，多次袭击加勒比海和东太平洋海域的船只，至今已造成超过200人死亡。
 
-多名网民声称涉事男子疑似性骚扰惯犯，常在清晨接近男学生和年轻男子。
+摘要：美军在加勒比海打击一艘船只，造成船上3人死亡。
 
-Rapid KL称，已交内部安全团队审查和监控，并呼吁受害者报警或提供资料协助调查。
+美国南方司令部称，情报显示有关船只涉及毒品走私，死者是所谓“毒品恐怖分子”。
+
+特朗普第二任期以来，美军以打击拉美贩毒集团为由，多次袭击相关海域船只，已致逾200人死亡。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DLvqeXGNz&q=75" alt="马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。（图：中国报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_163020.png?w=800&ssl=1&quality=75" alt="美军在加勒比海对一艘船只发动致命打击。（图：SOUTHCOM）"></div>
 
-马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。（图：中国报）
+美军在加勒比海对一艘船只发动致命打击。（图：SOUTHCOM）
 
-马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。相关视频上传至社交媒体平台后引发热议，许多网民指控有关男子疑似性骚扰惯犯。
+美军在加勒比海对一艘船只发动致命打击，造成船上三人死亡。
 
-马国《中国报》报道，一名网民昨天（ 16 日）在社交媒体平台发文表示，他在下班搭乘捷运加影线时，目睹事情的经过。
+《路透社》报道，美国南方司令部（SOUTHCOM）在社交网站X平台发文说，经核实的情报显示，有关船只涉及毒品走私活动，行动击毙三名所谓的“毒品恐怖分子”。
 
-这名网民指出，他认为有关行为已构成性骚扰，并呼吁捷运业者 Rapid KL 调查此事。
+美军发布的视频显示，有关船只在海上航行，随后遭到攻击并被摧毁。
 
-另一名网民则称，他事发时也在同一辆列车上，并发现男子除了触摸年轻男子大腿还在对方腿上写字。男子在对方出声警告后，仍继续骚扰对方。
+据早前统计，自美国总统特朗普展开第二个任期以来，美军以打击拉丁美洲贩毒集团为由，多次袭击加勒比海和东太平洋海域的船只，至今已造成超过200人死亡。
 
-他指出，被骚扰的年轻男子最终起身，并换到其他座位。这名网民也于事后向地铁辅警通报。
-
-据报道，多名网民声称，有关男子疑似是性骚扰惯犯，并常在清晨时段出现，主动接近男学生及年轻男子。
-
-有网民透露，他自己曾遇到同一名男子，并指对方不仅会在捷运加影线出现，也似乎于每天清晨 6 点搭乘轻轨大城堡线。
-
-该网民称，他曾发现男子与一名男大学生搭讪。
-
-也有网民表示，自己的儿子曾两度遇上同一名男子，并遭对方触摸与性骚扰。所幸，儿子及时推开对方的手，出声喝止并移往另一节车厢。
-
-她说，儿子第二次遇到该名男子是在今年 10 月左右，由于儿子当时感到害怕，不敢录影，只能远距离拍下对方照片，以便向当局通报。
-
-她称，在儿子离开后，该男子竟转而接近另一名小男孩。
-
-也有网民指出，自己的双胞胎孩子曾多次遇到该名男子，并表示该男子会从另一节车厢走过来，刻意坐在男性乘客、尤其是穿短裤的男性身旁，搭讪对方并不断触摸对方。
-
-Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步行动，并呼吁任何曾遭该名男子骚扰的人士向警方报案。
-
-受害者也可通过即时通信应用软件 WhatsApp 将相关资料分享给支援团队，以协助监控工作。
-
-有多名网民留言称，涉事男子患有自闭症。《8视界新闻网》已向有关机构查询，以进一步了解情况。
-
-標籤：马来西亚、Malaysia、吉隆坡、Kuala Lumpur、地铁、性骚扰、sexual harassment、惯犯
+標籤：美军、加勒比海、美国南方司令部、毒品走私
 
 
 ---
@@ -1248,7 +1028,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F04%2F28%2Fhacker.png%3Fitok%3DIYg5Qxul&q=75" alt="韩国加重对黑客的刑罚。（图：iStock）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/04/28/hacker.png?w=800&ssl=1&quality=75" alt="韩国加重对黑客的刑罚。（图：iStock）"></div>
 
 韩国加重对黑客的刑罚。（图：iStock）
 
@@ -1290,11 +1070,11 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 上议院议长认为伯纳姆的计划在未来可能导致两个民选议院争夺主导权，增加政治僵局的风险。英国最迟需在2029年举行下一届选举。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fyujianai_ep14_web_thumbnail_clean_-_seh_hoon_lee.jpg%3Fitok%3DrGBj3hKv&q=75" alt="遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？"></div><p align="center"><em>遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/yujianai_ep14_web_thumbnail_clean_-_seh_hoon_lee.jpg?w=800&ssl=1&quality=75" alt="遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？"></div><p align="center"><em>遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797493210-image.jpg%3Fitok%3DxRMjgLDA&q=75" alt="星期二特写 | 海岛岁月：梁文福最新MV出炉 许南盛倾情演绎《海·岛·岁月》"></div><p align="center"><em>星期二特写 | 海岛岁月：梁文福最新MV出炉 许南盛倾情演绎《海·岛·岁月》</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797493210-image.jpg?w=800&ssl=1&quality=75" alt="星期二特写 | 海岛岁月：梁文福最新MV出炉 许南盛倾情演绎《海·岛·岁月》"></div><p align="center"><em>星期二特写 | 海岛岁月：梁文福最新MV出炉 许南盛倾情演绎《海·岛·岁月》</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fvlcsnap-2026-12-17-20h59m48s170.png%3Fitok%3DAb75cMBl&q=75" alt="狮城有约 | 8分看视界：粉丝含泪送别日本人气小猴 梁杰财遇害新画面曝光"></div><p align="center"><em>狮城有约 | 8分看视界：粉丝含泪送别日本人气小猴 梁杰财遇害新画面曝光</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-20h59m48s170.png?w=800&ssl=1&quality=75" alt="狮城有约 | 8分看视界：粉丝含泪送别日本人气小猴 梁杰财遇害新画面曝光"></div><p align="center"><em>狮城有约 | 8分看视界：粉丝含泪送别日本人气小猴 梁杰财遇害新画面曝光</em></p>
 
 標籤：十年计划、重塑计划、Andy Burnham、英国首相、英国
 
@@ -1318,7 +1098,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fyujianai_ep14_web_thumbnail_clean_-_seh_hoon_lee.jpg%3Fitok%3DrGBj3hKv&q=75" alt="遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/yujianai_ep14_web_thumbnail_clean_-_seh_hoon_lee.jpg?w=800&ssl=1&quality=75" alt="遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？"></div>
 
 標籤：移民、immigrants、非法移民、卢旺达难民、卢旺达
 
@@ -1420,7 +1200,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_133010.png%3Fitok%3DVcYpVB4j&q=75" alt="截至今年9月底的一年内，超过25万4000人移居澳洲，创下疫情后移民潮以来的最低水平。（图：Newswire）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_133010.png?w=800&ssl=1&quality=75" alt="截至今年9月底的一年内，超过25万4000人移居澳洲，创下疫情后移民潮以来的最低水平。（图：Newswire）"></div>
 
 截至今年9月底的一年内，超过25万4000人移居澳洲，创下疫情后移民潮以来的最低水平。（图：Newswire）
 
@@ -1454,7 +1234,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_131556.png%3Fitok%3DvbVppfnl&q=75" alt="巴西的猴痘病例激增。（图：路透社档案照）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_131556.png?w=800&ssl=1&quality=75" alt="巴西的猴痘病例激增。（图：路透社档案照）"></div>
 
 巴西的猴痘病例激增。（图：路透社档案照）
 
@@ -1476,48 +1256,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 
 ---
-### 因有害成瘾性设计 TikTok遭欧盟重罚19.1亿欧元
-
-*2026-12-18 12:49｜8world*
-
-摘要：欧盟委员会18日以违反数字内容规则为由，对TikTok处以19.1亿欧元创纪录罚款。
-
-欧盟指TikTok的无限播放、自动播放、短视频和个性化推荐等设计具成瘾风险，尤其影响未成年人。
-
-TikTok最迟明年5月须提交整改计划，否则每天可再被罚全球平均每日营业额5%；TikTok称将上诉。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-社交媒体TikTok被指违反数字内容规则，并因其有害成瘾性设计，可能对用户造成有害影响，被欧盟委员会处以19.1亿欧元的重罚。
-
-综合路透社及CNBC的报道，欧盟委员会是在当地时间星期四（18日），以创纪录对TikTok处于19.1亿欧元（约26.6亿新元）的罚款，同时勒令最迟明年5月提交整改计划。
-
-报道说，欧盟此举反映出全球加强保护儿童网络的安全，以及遏制社交媒体成瘾问题的趋势。
-
-欧盟科技事务主管亨娜·维尔库宁（Henna Virkkunen）在一份声明中说：“我们要确保民众上网时的安全，不能接受社交媒体平台把商业利益置于用户福祉之上，尤其是未成年人及弱势成年人。”
-
-她补充说 ，TikTok的成瘾性设计对所有用户构成严重风险，这款应用就像一台老虎机，甚至未成年人都可以全天候使用。为了保护欧盟用户，TikTok现在必须调整其设计。
-
-对此，TikTok表示，强烈反对欧盟委员会的决定，并指公司一直积极想要应付监管机构所关注的问题，但欧盟方面并未给予充分沟通机会。TikTok表示，将通过在法庭上挑战罚款。
-
-据报道，TikTok的内容推荐算法，主要根据用户兴趣推送视频，被视为平台的核心竞争力，也是其在全球取得成功的关键。截至目前，TikTok在欧盟27个成员国共有1亿8900万名用户。
-
-报道说，TikTok 最迟须在明年5月提交整改计划，否则在欧盟《数码服务法》（Digital Services Act）下，每延迟一天，可面对相当于全球平均每日营业额5%的额外罚款。
-
-欧盟此法令是要大型网络平台，必须采取更多措施，处理非法及有害内容，否则可能面对高达全球营业额6%的罚款。
-
-欧盟委员会特别点名TikTok的多项功能，包括无限播放、自动播放、短视频，以及高度个性化的内容推荐。他们要求TikTok修改平台功能，包括关闭关键成瘾功能、包括无限播放等，落实有效的“屏幕使用时间休息机制”，以及防止未成年人在夜间使用平台。
-
-欧洲议会议员金范斯帕伦塔克（Kim van Sparrentak）也呼吁欧盟委员会，对美国大型科技企业采取同样强硬的立场。
-
-她表示，TikTok只是第一步，接下来也必须处理Instagram、Facebook及Snapchat等美国社交平台的成瘾功能，无论谁担任总统，在欧洲经营业务就必须遵守欧洲的规定。
-
-標籤：TikTok、违反数字内容规则、重罚、欧盟委员会
-
-
----
 ### 疑不满廉航额外收费 中国籍男子大闹机舱被带走
 
 *2026-12-18 14:10｜8world*
@@ -1532,7 +1270,7 @@ TikTok最迟明年5月须提交整改计划，否则每天可再被罚全球平�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_12.58.29_pm.png%3Fitok%3DWXDrZ4QF&q=75" alt="男子在成田机场机场人员陪同下离机舱。（图：《星岛头条》）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_12.58.29_pm.png?w=800&ssl=1&quality=75" alt="男子在成田机场机场人员陪同下离机舱。（图：《星岛头条》）"></div>
 
 男子在成田机场机场人员陪同下离机舱。（图：《星岛头条》）
 
@@ -2028,7 +1766,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t171745z_1097317055_rc2twoac5mr5_rtrmadp_3_global-cenbanks.jpg%3Fitok%3DOpsBh_7K&q=75" alt="日本中央银行宣布加息25个基点，把政策利率调高到1.5%，创下31年来的新高。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/2026-12-17t171745z_1097317055_rc2twoac5mr5_rtrmadp_3_global-cenbanks.jpg?w=800&ssl=1&quality=75" alt="日本中央银行宣布加息25个基点，把政策利率调高到1.5%，创下31年来的新高。（图：路透社）"></div>
 
 日本中央银行宣布加息25个基点，把政策利率调高到1.5%，创下31年来的新高。（图：路透社）
 
@@ -2565,34 +2303,6 @@ English Premier League
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
 
 標籤：欧洲杯足球联赛、UEFA Europa League、伯恩茅斯、比尔森胜利
-
-
----
-### 羽联年终总决赛：印度叻斯亚·森逆转击败安东森 有望晋级四强
-
-*2026-12-10 23:20｜8world*
-
-世界羽毛球联合会年终总决赛消息：男子单打B组印度的叻斯亚·森在先失一局的情况下，以18比21、21比19、21比13逆转战胜丹麦的安东森，取得二连胜，如无意外，可顺利晋级四强。泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
-
-摘要：年终总决赛男单B组，印度的叻斯亚·森逆转击败丹麦安东森，取得2连胜，晋级四强在望。
-
-泰国昆拉武特直落两局战胜法国拉尼耶，两人同为1胜1负，出线要看明天最后一场小组赛。
-
-女单头号种子山口茜击败辛德胡，与中国陈雨菲同获2连胜提前出线，明天争夺小组第一。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_232022.png%3Fitok%3D7qR8AYOB&q=75" alt="叻斯亚·森。（图：BWF）"></div><p align="center"><em>叻斯亚·森。（图：BWF）</em></p>
-
-男子单打B组印度的叻斯亚·森在先失一局的情况下，以18比21、21比19、21比13逆转战胜丹麦的安东森，取得二连胜，如无意外，可顺利晋级四强。
-
-泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。
-
-女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
-
-標籤：世界羽毛球联合会年终总决赛、叻斯亚·森、安东森、Lakshya Sen
 
 
 ---

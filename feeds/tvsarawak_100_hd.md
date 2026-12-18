@@ -162,39 +162,11 @@ Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan 
 
 
 ---
-### 3大马男曼谷涉毒落网 泰警起获148公斤冰毒
-
-*2026-12-17 11:18｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FTB_Polis-Thailand-Rampas-Syabu_SINAR-HARIAN.webp&q=75"></div>
-
-（曼谷17日讯）泰国警方在曼谷展开扫毒行动，逮捕3名马来西亚籍男子，并起获重达148公斤冰毒及其他涉案资产，总值估计达1900万泰铢（约230万令吉）。
-
-曼谷大都会警察局周三在官方网站发布文告指出，3名嫌犯年龄介于25岁至45岁。警方早前接获公众举报，指一批外籍男子行迹可疑，随后展开调查，并于本月13日在曼谷廊曼区将3人逮捕。
-
-警方经过一番监视后，发现这批男子经常在夜间将大型且沉重包裹，从租赁车辆搬入一处住所。
-
-“本月10日，警方进一步监视时发现，嫌犯使用另一辆租赁车辆，将大批包裹搬入有关住所。”
-
-警方随后于本月13日展开突击行动，在有关住所厨房柜台下方搜出148包冰毒，总重量约148公斤。
-
-警方也在行动中扣押两辆运动型多用途汽车（SUV）及5部手机。据悉，3名嫌犯在通译员协助下接受警方盘问时，已作出供述。
-
-经查证，3名嫌犯均为马来西亚公民，并于本月初持旅游签证入境泰国。
-
-曼谷大都会警察局指出，经与马来西亚执法单位核实，发现其中一名嫌犯曾涉及4宗刑事案件，另一名嫌犯则有多达22宗刑事案件记录，其中包括11宗毒品相关案件及1宗枪械相关案件。
-
-目前，3名嫌犯连同所有起获证物，已移交调查人员作进一步处理。
-
-泰国警方正持续深入调查，以追查该贩毒网络的其他涉案成员。
-
-
----
 ### Ceroboh Sabah: Tujuh warga Filipina dihukum penjara 15 tahun, 24 sebatan
 
 *2026-12-17 13:55｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-17T215352.722.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-17T215352.722.png?w=1200&ssl=1&quality=75"></div>
 
 LAHAD DATU, 17 Dis: Tujuh lelaki warga Filipina yang ditahan bersama dengan senjata api di tepi pantai Tanjung Batu pada Selasa lepas, masing-masing dijatuhi hukuman penjara 15 tahun dan 24 sebatan selepas mengaku bersalah atas pelbagai pertuduhan di Mahkamah Sesyen di sini hari ini.
 
@@ -230,35 +202,11 @@ Pendakwaan turut dibantu oleh Timbalan Pendakwa Raya Shearil Aizad Murnizam dan 
 
 
 ---
-### 23 warga Filipina termasuk 14 kanak-kanak ditahan di Lahad Datu
-
-*2026-12-17 11:09｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-31.png&q=75"></div>
-
-LAHAD DATU, 17 Dis: Seramai 23 warga Filipina termasuk 14 kanak-kanak ditahan kerana tidak memiliki dokumen sah dalam operasi bersepadu di Kampung Nala dan Kampung Tanduo, di sini, semalam.
-
-Komander Kawasan Keselamatan Khas Pantai Timur Sabah (ESSCOM), Datuk Abdul Fuad Abdul Malek berkata, operasi membabitkan 155 pegawai dan anggota pelbagai agensi penguatkuasaan itu turut membawa kepada rampasan 240 liter diesel bersubsidi dianggarkan bernilai RM1,048.
-
-“Jabatan Imigresen Malaysia (JIM) telah memeriksa 86 individu terdiri daripada 35 lelaki dan 51 perempuan. Daripada jumlah itu, 23 warga Filipina ditahan, terdiri daripada empat lelaki dewasa, lima wanita dewasa, tujuh kanak-kanak lelaki dan tujuh kanak-kanak perempuan,” katanya dalam kenyataan hari ini.
-
-Abdul Fuad berkata, semua warga asing terbabit ditahan mengikut Seksyen 51(5)(b) Akta Imigresen 1959/63 sebelum dibawa ke Ibu Pejabat JIM untuk tindakan lanjut.
-
-Katanya, operasi itu memberi tumpuan kepada kesalahan imigresen dan perkastaman serta kegiatan penyeludupan barang larangan dan barang kawalan, manakala rampasan diesel bersubsidi dilakukan mengikut Seksyen 21 Akta Kawalan Bekalan 1961.
-
-Dalam operasi sama, Jabatan Tanah dan Ukur Sabah turut memasang notis pengosongan di Kampung Nala, manakala kerja perobohan berskala kecil terhadap struktur tidak stabil dilaksanakan di Kampung Tanduo.
-
-Abdul Fuad berkata, ESSCOM akan terus melaksanakan operasi bersepadu secara berkala di kawasan tumpuan di Zon Selamat Sabah Timur (ESS Zone).
-
-“ESSCOM bersama agensi penguatkuasaan akan mempergiat pemantauan terhadap premis dan individu yang disyaki terlibat dalam kegiatan menyalahi undang-undang serta memperkukuh perkongsian maklumat antara agensi,” katanya
-
-
----
 ### Pemantauan risiko banjir kilat di SPS Kuala Lama dipertingkat
 
 *2026-12-17 14:18｜Mahathir Haroun*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-17T221613.225.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-17T221613.225.png?w=1200&ssl=1&quality=75"></div>
 
 MUKAH, 17 Dis: Ahli Dewan Undangan Negeri (ADUN) Tellian, Royston Valentine turun padang meninjau keadaan kawasan penempatan penduduk di Skim Penempatan Semula (SPS) Kuala Lama susulan hujan berterusan sejak malam tadi.
 
@@ -281,6 +229,72 @@ Penduduk juga dinasihatkan supaya tidak meredah kawasan yang ditenggelami air, m
 Royston berkata, usaha meningkatkan infrastruktur dan melaksanakan langkah mitigasi banjir akan terus diberi perhatian secara berperingkat, bukan sahaja di SPS Kuala Lama, malah di kampung-kampung lain yang turut berdepan masalah sama.
 
 “Keselamatan penduduk sentiasa menjadi keutamaan kita. Justeru, langkah pencegahan dan penambahbaikan infrastruktur perlu diteruskan bagi mengurangkan risiko bencana, lebih-lebih lagi ketika berdepan keadaan cuaca ekstrem yang tidak menentu,” jelasnya.-TVS
+
+
+---
+### Jumlah perwakilan Sabah, Sarawak di Parlimen akan ditambah - PM
+
+*2026-12-17 23:17｜更新：2026-12-17 23:17｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F01%2FPIXX-20260117-KL-BERNAMA-PARLIMEN-MALAYSIA.jpg&q=75"></div>
+
+PUTRAJAYA, 18 Dis: Kerajaan komited untuk menambah jumlah kerusi Parlimen serta meningkatkan jumlah perwakilan dari Sabah dan Sarawak, dengan perbincangan mengenai cadangan pindaan itu dijangka bermula tahun depan, kata Perdana Menteri Datuk Seri Anwar Ibrahim.
+
+Beliau berkata sebarang penambahan kerusi Parlimen perlu turut mengambil kira peningkatan nisbah perwakilan bagi kedua-dua negeri namun usaha merealisasikan tuntutan Sabah dan Sarawak berkaitan perkara itu memerlukan rundingan lanjut serta konsensus semua pihak.
+
+“Ya, jumlah kerusi akan ditambah dan nisbah perwakilan juga akan dipertingkat namun untuk mencapai nisbah satu pertiga, saya berpandangan perkara itu perlu dibincang dan konsensus perlu diperoleh,” katanya pada sesi Imbasan 2026 Bersama Dengan Ketua Pengarang Media Tempatan dan Antarabangsa di sini pada Khamis.
+
+Turut hadir Ketua Pegawai Eksekutif Pertubuhan Berita Nasional Malaysia Datuk Arul Rajoo Durar Raj dan Timbalan Ketua Pengarang Perkhidmatan Berita Ekonomi agensi itu, Harlina Samson.
+
+Anwar berkata pindaan terhadap Perlembagaan Persekutuan bagi membolehkan perubahan dalam kerusi perwakilan itu memerlukan sokongan majoriti dua pertiga Ahli Parlimen.
+
+Beliau berkata kerajaan perlu mengadakan libat urus dengan parti politik dan pihak berkepentingan lain bagi mendapatkan sokongan yang diperlukan sebelum meneruskan cadangan pindaan Perlembagaan itu.
+
+Perdana Menteri juga berkata perbincangan berhubung perkara itu boleh dimulakan tahun depan memandangkan proses perlembagaan bagi meminda peruntukan berkaitan jumlah kerusi Parlimen hanya boleh dimulakan pada 2027.
+
+Pada 11 Sept lepas, Anwar berkata kerajaan bersetuju menambah nisbah perwakilan Sabah dan Sarawak di Parlimen melebihi kadar sedia ada selaras dengan semangat Perjanjian Malaysia 1963 (MA63).
+
+Mengulas mengenai hak Sabah untuk menerima 40 peratus daripada hasil yang diperoleh daripada negeri itu, beliau berkata kerajaan kekal komited terhadap ketetapan berkenaan dan telah meningkatkan bayaran interim kepada RM1.5 bilion.
+
+Beliau berkata bayaran itu bersifat sementara dan tidak seharusnya dianggap sebagai penyelesaian muktamad.
+
+“Kita perlu berpegang pada ketetapan itu… ia bukan penyelesaian muktamad, sebab itulah ia dinamakan sebagai aturan interim atau sementara,” katanya.
+
+Perdana Menteri berkata kerajaan telah meningkatkan peruntukan itu secara berperingkat daripada RM200 juta kepada RM400 juta, RM700 juta dan seterusnya RM1.5 bilion selain menyalurkan bantuan tambahan kepada Sabah bagi memenuhi keperluan pembangunan negeri berkenaan.
+
+Anwar, yang juga Menteri Kewangan, berkata Sabah masih berdepan cabaran pembangunan yang besar termasuk permohonan berkaitan bekalan elektrik dan keperluan infrastruktur lain, yang turut diberi perhatian oleh Kerajaan Persekutuan.
+
+Beliau berkata hak untuk menerima 40 peratus hasil negeri itu perlu dibincangkan dalam konteks lebih luas, mengambil kira keperluan pembangunan Sabah dan bantuan yang disalurkan oleh Kerajaan Persekutuan. -TVS
+
+
+---
+### Isu agihan gas di Sarawak selesai - PM Anwar
+
+*2026-12-17 23:10｜更新：2026-12-17 23:51｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T070951.093.jpg&q=75"></div>
+
+PUTRAJAYA, 18 Dis: Isu dasar berkaitan pengagihan gas di Sarawak telah selesai manakala rundingan Petroliam Nasional Bhd (Petronas) dan Petroleum Sarawak Bhd (Petros) mengenai perkara komersial masih dijalankan, kata Perdana Menteri Datuk Seri Anwar Ibrahim.
+
+Anwar yang juga Menteri Kewangan berkata pendirian Sarawak berhubung pengagihan gas hiliran, termasuk kawalan negeri itu terhadap sektor berkenaan telah dimuktamadkan.
+
+Pada masa sama, beliau berkata obligasi kontrak sedia ada yang berkaitan dengan aktiviti huluan turut selesai.
+
+“Perkara berkaitan aktiviti huluan, khususnya mengenai obligasi kontrak sedia ada juga sudah selesai.
+
+“Apa yang belum (selesai) adalah keputusan komersial,” kata beliau ketika ditanya mengenai isu membabitkan pertikaian pengagihan gas di Sarawak dengan kerajaan Persekutuan.
+
+Perdana Menteri berkata demikian pada sesi Taklimat Imbasan 2026 Bersama Ketua-Ketua Pengarang Media Tempatan dan Antarabangsa di sini, pada Khamis.
+
+Menjelaskan selanjutnya, Anwar berkata Petros dan Petronas juga sedang merangka satu mekanisme bagi menyelesaikan perkara komersial berkaitan, malah rundingan itu berjalan lancar.
+
+Beliau berharap perkara berkenaan dapat diselessaikan menjelang akhir tahun ini dan kedua-dua pihak boleh diberi tempoh selama beberapa minggu lagi jika keadaan memerlukan.
+
+Rundingan itu, kata Anwar, bertujuan melindungi kepentingan negara serta negeri dan menekankan bahawa Perjanjian Malaysia 1963 (MA63) adalah satu komitmen nasional dan bukan sekadar isu yang melibatkan Sarawak.
+
+Beliau turut merujuk kepada penyerahan Pelabuhan Bintulu kepada Sarawak yang melibatkan pembayaran berjumlah RM1.8 bilion dan menjadi contoh pelaksanaan komitmen di bawah MA63.
+
+Perdana Menteri berkata Kerajaan Persekutuan mengiktiraf peranan dan keupayaan Sarawak, namun pada masa sama tidak akan berkompromi dalam soal berkaitan Perlembagaan dan kepentingan nasional Malaysia. -TVS
 
 
 ---
@@ -397,72 +411,6 @@ Royston berkata, usaha meningkatkan infrastruktur dan melaksanakan langkah mitig
 至于石角区候任议员沈桂贤，是在2021年12月30日 获委任为砂副首长，并于2022年1月4日正式宣誓就职。
 
 他当时的受委，是为了填补已故丹斯里詹玛欣离世后留下的副首长空缺，同时让砂华社及砂人联党重返砂内阁的最高领导层。
-
-
----
-### Jumlah perwakilan Sabah, Sarawak di Parlimen akan ditambah - PM
-
-*2026-12-17 23:17｜更新：2026-12-17 23:17｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F01%2FPIXX-20260117-KL-BERNAMA-PARLIMEN-MALAYSIA.jpg&q=75"></div>
-
-PUTRAJAYA, 18 Dis: Kerajaan komited untuk menambah jumlah kerusi Parlimen serta meningkatkan jumlah perwakilan dari Sabah dan Sarawak, dengan perbincangan mengenai cadangan pindaan itu dijangka bermula tahun depan, kata Perdana Menteri Datuk Seri Anwar Ibrahim.
-
-Beliau berkata sebarang penambahan kerusi Parlimen perlu turut mengambil kira peningkatan nisbah perwakilan bagi kedua-dua negeri namun usaha merealisasikan tuntutan Sabah dan Sarawak berkaitan perkara itu memerlukan rundingan lanjut serta konsensus semua pihak.
-
-“Ya, jumlah kerusi akan ditambah dan nisbah perwakilan juga akan dipertingkat namun untuk mencapai nisbah satu pertiga, saya berpandangan perkara itu perlu dibincang dan konsensus perlu diperoleh,” katanya pada sesi Imbasan 2026 Bersama Dengan Ketua Pengarang Media Tempatan dan Antarabangsa di sini pada Khamis.
-
-Turut hadir Ketua Pegawai Eksekutif Pertubuhan Berita Nasional Malaysia Datuk Arul Rajoo Durar Raj dan Timbalan Ketua Pengarang Perkhidmatan Berita Ekonomi agensi itu, Harlina Samson.
-
-Anwar berkata pindaan terhadap Perlembagaan Persekutuan bagi membolehkan perubahan dalam kerusi perwakilan itu memerlukan sokongan majoriti dua pertiga Ahli Parlimen.
-
-Beliau berkata kerajaan perlu mengadakan libat urus dengan parti politik dan pihak berkepentingan lain bagi mendapatkan sokongan yang diperlukan sebelum meneruskan cadangan pindaan Perlembagaan itu.
-
-Perdana Menteri juga berkata perbincangan berhubung perkara itu boleh dimulakan tahun depan memandangkan proses perlembagaan bagi meminda peruntukan berkaitan jumlah kerusi Parlimen hanya boleh dimulakan pada 2027.
-
-Pada 11 Sept lepas, Anwar berkata kerajaan bersetuju menambah nisbah perwakilan Sabah dan Sarawak di Parlimen melebihi kadar sedia ada selaras dengan semangat Perjanjian Malaysia 1963 (MA63).
-
-Mengulas mengenai hak Sabah untuk menerima 40 peratus daripada hasil yang diperoleh daripada negeri itu, beliau berkata kerajaan kekal komited terhadap ketetapan berkenaan dan telah meningkatkan bayaran interim kepada RM1.5 bilion.
-
-Beliau berkata bayaran itu bersifat sementara dan tidak seharusnya dianggap sebagai penyelesaian muktamad.
-
-“Kita perlu berpegang pada ketetapan itu… ia bukan penyelesaian muktamad, sebab itulah ia dinamakan sebagai aturan interim atau sementara,” katanya.
-
-Perdana Menteri berkata kerajaan telah meningkatkan peruntukan itu secara berperingkat daripada RM200 juta kepada RM400 juta, RM700 juta dan seterusnya RM1.5 bilion selain menyalurkan bantuan tambahan kepada Sabah bagi memenuhi keperluan pembangunan negeri berkenaan.
-
-Anwar, yang juga Menteri Kewangan, berkata Sabah masih berdepan cabaran pembangunan yang besar termasuk permohonan berkaitan bekalan elektrik dan keperluan infrastruktur lain, yang turut diberi perhatian oleh Kerajaan Persekutuan.
-
-Beliau berkata hak untuk menerima 40 peratus hasil negeri itu perlu dibincangkan dalam konteks lebih luas, mengambil kira keperluan pembangunan Sabah dan bantuan yang disalurkan oleh Kerajaan Persekutuan. -TVS
-
-
----
-### Anwar zahir penghargaan kepada atlet negara harumkan nama Malaysia sepanjang 2026
-
-*2026-12-17 12:16｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2FNOOOOO-WATERMARK-2026-09-13T123808.518.jpg&q=75"></div>
-
-KUALA LUMPUR, 17 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim menzahirkan penghargaan kepada atlet negara yang telah berjuang mengharumkan nama Malaysia di pentas dunia sepanjang 2026.
-
-Beliau berkata sepanjang tahun ini, pelbagai kejayaan yang membanggakan telah dicatatkan oleh atlet negara.
-
-“Terima kasih kepada anak-anak Malaysia atas segala pengorbanan, kegigihan dan tekad yang tidak pernah luntur dalam mengibarkan Jalur Gemilang,” kata beliau menerusi hantaran di Facebook hari ini.
-
-Anwar berkata tatkala atlet negara berjuang, rakyat daripada pelbagai kaum dan agama turut berdebar, bersorak dan meraikan kejayaan bersama-sama.
-
-“Kita tidak menilai mereka yang berjuang di gelanggang daripada warna kulit atau agama mereka. Kita melihat mereka sebagai anak Malaysia.
-
-“Semoga semangat yang menyatukan kita dalam arena sukan ini terus subur dan meresap ke dalam segenap kehidupan kita, menjadi benteng terhadap segala hasutan kebencian dan perkauman yang cuba memecahbelahkan kita,” kata Anwar.
-
-Perdana Menteri turut mengajak rakyat untuk terus mendukung perjuangan atlet negara di pentas dunia.
-
-“Insya-Allah, kita akan menjulang lebih banyak kejayaan bersama-sama sebagai anak Malaysia,” kata beliau.
-
-Sementara itu, dalam hantaran berasingan, Perdana Menteri turut berkongsi dua keping gambar memaparkan beliau memegang jersi kelab bola sepak Manchester United bernombor 10 yang tertera nama “Anwar”.
-
-“Hidup banyak pasang surut, tapi setia itu mahal”, tulisnya.
-
-Jersi nombor 10 Manchester United dipakai oleh penyerang Matheus Cunha. -TVS
 
 
 ---
@@ -587,3 +535,31 @@ Jersi nombor 10 Manchester United dipakai oleh penyerang Matheus Cunha. -TVS
 也是财政部长的安华表示，沙巴目前仍面临诸多发展挑战，包括电力供应及其他基础设施需求，这些问题也受到联邦政府的关注。
 
 他强调，沙巴40%税收权益必须从更全面的角度展开讨论，并综合考量当地的发展需求，以及联邦政府所提供的各项援助。
+
+
+---
+### 3大马男曼谷涉毒落网 泰警起获148公斤冰毒
+
+*2026-12-17 11:18｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/TB_Polis-Thailand-Rampas-Syabu_SINAR-HARIAN.webp?w=1200&ssl=1&quality=75"></div>
+
+（曼谷17日讯）泰国警方在曼谷展开扫毒行动，逮捕3名马来西亚籍男子，并起获重达148公斤冰毒及其他涉案资产，总值估计达1900万泰铢（约230万令吉）。
+
+曼谷大都会警察局周三在官方网站发布文告指出，3名嫌犯年龄介于25岁至45岁。警方早前接获公众举报，指一批外籍男子行迹可疑，随后展开调查，并于本月13日在曼谷廊曼区将3人逮捕。
+
+警方经过一番监视后，发现这批男子经常在夜间将大型且沉重包裹，从租赁车辆搬入一处住所。
+
+“本月10日，警方进一步监视时发现，嫌犯使用另一辆租赁车辆，将大批包裹搬入有关住所。”
+
+警方随后于本月13日展开突击行动，在有关住所厨房柜台下方搜出148包冰毒，总重量约148公斤。
+
+警方也在行动中扣押两辆运动型多用途汽车（SUV）及5部手机。据悉，3名嫌犯在通译员协助下接受警方盘问时，已作出供述。
+
+经查证，3名嫌犯均为马来西亚公民，并于本月初持旅游签证入境泰国。
+
+曼谷大都会警察局指出，经与马来西亚执法单位核实，发现其中一名嫌犯曾涉及4宗刑事案件，另一名嫌犯则有多达22宗刑事案件记录，其中包括11宗毒品相关案件及1宗枪械相关案件。
+
+目前，3名嫌犯连同所有起获证物，已移交调查人员作进一步处理。
+
+泰国警方正持续深入调查，以追查该贩毒网络的其他涉案成员。

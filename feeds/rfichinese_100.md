@@ -1,3 +1,35 @@
+### 华盛顿称中国有关特朗普涉台言论的引用不准确
+
+*2026-12-18 11:43｜艾娃*
+
+美国国务院周五表示，中国外交部在转述美国总统特朗普（Donald Trump）与中国国家主席习近平会晤期间的言论时，有关台湾地区领导人的表述并不准确。并重申，美国对台政策并未改变。
+
+发表时间： 18/12/2026 - 12:43
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6ba6ca9a-f9f5-11f1-a88d-b345180e84f4/w:1024/p:16x9/AP26349852655325.jpg?w=800&ssl=1&quality=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
+
+2026年12月15日星期二，在二十国集团（G20）峰会后举行的晚宴前，美国总统特朗普与中国国家主席习近平会面。（美联社照片/Julia Demaree Nikhinson） AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
+
+在二十国集团（G20）峰会期间，特朗普与习近平本周二在佛罗里达州共进晚餐。峰会结束后，中国外交部称，特朗普表示美国“不支持台湾地区领导人的观点和行动”。
+
+路透社的报道指出，中国经常指责台湾总统赖清德为“分裂分子”，并多次拒绝了他提出的对话呼吁。
+
+周五，美国国务院的一位官员在声明中表示：“我们无意披露总统的私下谈话，但中国外交部的这一引用是不准确的”。但相关的具体细节，这位官员未作进一步说明。只是称：美国的“对台政策没有改变，并将继续与印太地区的伙伴和盟友站在一起，共同促进繁荣、安全与价值观——这其中也包括台湾。”
+
+本周三，在接受路透社采访时，特朗普表示，在与习近平会晤时，并未过多讨论台湾议题。同一天，当被问及中方所称特朗普发表的涉台言论时，中国外交部表示已发布相关声明，但没有其他信息可以补充。
+
+周五，中国外交部发言人郭嘉昆在北京重申，中方已发布会晤情况概述，“大家可以参考该概述”。
+
+对此，台湾方面称中方歪曲美方言论.在台北，负责处理两岸事务的台湾“陆委会”副主委沈有忠周五表示，这并非北京首次试图通过“不精确、翻译不严谨或被歪曲”的言论来“代为”表述美方立场。他说：“我们应高度关注美国政府随后正式表达的观点。其中之一是，美国的对台政策保持不变。另一点是，美国将继续与印太地区的盟友合作，以维护繁荣、发展与和平。”
+
+中国声称实行民主治理的台湾为其领土，并多次要求停止美国对台军售以及任何形式的官方往来。赖清德拒绝接受北京的主权主张，表示台湾的未来只能由台湾人民自己决定。今年5月，特朗普在北京与习近平会晤后曾暗示，他不久后可能会与赖清德通话，但迄今并未发生此类通话。
+
+自1979年美国将外交承认从台北转向北京以来，美国总统与台湾领导人之间就再也没有直接通话。此外，台湾方面也在等待特朗普批准一项价值140亿美元的新军售案；特朗普曾在5月份表示，他尚未就此事做出决定。
+
+標籤：美国、中国、台湾、国际
+
+
+---
 ### 日本政府决定新的安保三文件 中国是前所未有的最大战略挑战
 
 *2026-12-18 11:03｜东京特约记者 楚良一*
@@ -6,7 +38,7 @@
 
 发表时间： 18/12/2026 - 12:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8416f676-fad2-11f1-b285-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T105916Z-1834212462-RC2AAPAJ852O-RTRMADP-3-JAPAN-DEFENCE.jpg&q=75" alt="2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8416f676-fad2-11f1-b285-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105916Z-1834212462-RC2AAPAJ852O-RTRMADP-3-JAPAN-DEFENCE.jpg?w=800&ssl=1&quality=75" alt="2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。</em></p>
 
 2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。 via REUTERS - RIE KIKUCHI
 
@@ -70,7 +102,7 @@
 
 发表时间： 18/12/2026 - 11:04
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F24ec5352-f7b3-11f1-a3bc-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FTrump-3.jpg&q=75" alt="特朗普近照。"></div><p align="center"><em>特朗普近照。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/24ec5352-f7b3-11f1-a3bc-79671445f994/w:1024/p:16x9/Trump-3.jpg?w=800&ssl=1&quality=75" alt="特朗普近照。"></div><p align="center"><em>特朗普近照。</em></p>
 
 特朗普近照。 © AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson摄影
 
@@ -96,7 +128,7 @@
 
 发表时间： 18/12/2026 - 11:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fce9e0148-fac9-11f1-ae0e-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26352170261956.jpg&q=75" alt="2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem）"></div><p align="center"><em>2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem）</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ce9e0148-fac9-11f1-ae0e-93f4f5b28d02/w:1024/p:16x9/AP26352170261956.jpg?w=800&ssl=1&quality=75" alt="2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem）"></div><p align="center"><em>2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem）</em></p>
 
 2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem） AP Photo/Jeoffrey Maitem - Jeoffrey Maitem
 
@@ -126,7 +158,7 @@
 
 发表时间： 18/12/2026 - 10:49 更改时间： 18/12/2026 - 11:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F68dbb086-c48b-11f1-bfeb-53993c5f1f18%2Fw%3A1024%2Fp%3A16x9%2F2026-10-10T031527Z-2034194766-RC220OAERS19-RTRMADP-3-TAIWAN-POLITICS.jpg&q=75" alt="2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。"></div><p align="center"><em>2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/68dbb086-c48b-11f1-bfeb-53993c5f1f18/w:1024/p:16x9/2026-10-10T031527Z-2034194766-RC220OAERS19-RTRMADP-3-TAIWAN-POLITICS.jpg?w=800&ssl=1&quality=75" alt="2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。"></div><p align="center"><em>2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。</em></p>
 
 2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。 REUTERS - Ann Wang
 
@@ -154,7 +186,7 @@
 
 发表时间： 18/12/2026 - 10:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2e3801b8-e8c7-11f1-ab8a-81da3ab2acbb%2Fw%3A1024%2Fp%3A16x9%2FAP26321782239780.jpg&q=75" alt="资料照片——2018年9月26日，在北京举行的中国国际信息通信展览会（PT Expo）上，展示着中国科技公司华为推广5G无线技术的标识。（美联社照片/Mark Schiefelbein，资料照片）"></div><p align="center"><em>资料照片——2018年9月26日，在北京举行的中国国际信息通信展览会（PT Expo）上，展示着中国科技公司华为推广5G无线技术的标识。（美联社照片/Mark Schiefelbein，资料照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2e3801b8-e8c7-11f1-ab8a-81da3ab2acbb/w:1024/p:16x9/AP26321782239780.jpg?w=800&ssl=1&quality=75" alt="资料照片——2018年9月26日，在北京举行的中国国际信息通信展览会（PT Expo）上，展示着中国科技公司华为推广5G无线技术的标识。（美联社照片/Mark Schiefelbein，资料照片）"></div><p align="center"><em>资料照片——2018年9月26日，在北京举行的中国国际信息通信展览会（PT Expo）上，展示着中国科技公司华为推广5G无线技术的标识。（美联社照片/Mark Schiefelbein，资料照片）</em></p>
 
 资料照片——2018年9月26日，在北京举行的中国国际信息通信展览会（PT Expo）上，展示着中国科技公司华为推广5G无线技术的标识。（美联社照片/Mark Schiefelbein，资料照片） AP Photo/Mark Schiefelbein - Mark Schiefelbein
 
@@ -178,7 +210,7 @@
 
 发表时间： 18/12/2026 - 09:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fca51259e-fa69-11f1-aad9-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26351615500339.jpg&q=75" alt="2026年12月17日星期四，商务部长霍华德·卢特尼克（Howard Lutnick）在华盛顿国会大厦出席参议院银行委员会的听证会。"></div><p align="center"><em>2026年12月17日星期四，商务部长霍华德·卢特尼克（Howard Lutnick）在华盛顿国会大厦出席参议院银行委员会的听证会。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ca51259e-fa69-11f1-aad9-93f4f5b28d02/w:1024/p:16x9/AP26351615500339.jpg?w=800&ssl=1&quality=75" alt="2026年12月17日星期四，商务部长霍华德·卢特尼克（Howard Lutnick）在华盛顿国会大厦出席参议院银行委员会的听证会。"></div><p align="center"><em>2026年12月17日星期四，商务部长霍华德·卢特尼克（Howard Lutnick）在华盛顿国会大厦出席参议院银行委员会的听证会。</em></p>
 
 2026年12月17日星期四，商务部长霍华德·卢特尼克（Howard Lutnick）在华盛顿国会大厦出席参议院银行委员会的听证会。 AP Photo/Allison Robbert - Allison Robbert
 
@@ -197,32 +229,6 @@
 去年12月，英伟达表示，正在开发一种位置验证技术，可以识别其芯片在哪个国家运行。当时，这项功能被设计为可供客户自行安装的软件选项，利用图形处理器（GPU）所谓的“机密计算”能力实现位置验证。美国国会议员已将这项名为《芯片安全法案》的芯片追踪法案纳入《国防授权法案》。不过，这项规模庞大的年度国防法案目前陷入僵局，何时能够获得通过仍不明确。《芯片安全法案》也可能在未来几天作为独立法案获得通过。
 
 標籤：美国、政治
-
-
----
-### 富士康员工涉嫌盗取英伟达芯片运往中国，公司称正配合调查
-
-*2026-12-18 08:39｜左依*
-
-据法新社报道，台湾科技巨头富士康表示，正配合有关部门展开调查。此前，台湾媒体周四（12月17日）报道称，富士康一家子公司的员工涉嫌盗取美国芯片巨头英伟达的芯片，并将这些芯片秘密运往中国。
-
-发表时间： 18/12/2026 - 09:39
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F78777662-f8b4-11f1-9ebb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T100005Z-777923509-RC2NFGAQZQCD-RTRMADP-3-NVIDIA-CEO-ALICE.jpg&q=75" alt="资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。"></div><p align="center"><em>资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。</em></p>
-
-资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。 © Dado Ruvic, Reuters
-
-台湾TVBS电视台报道称，富士康旗下台湾子公司Ingrasys（鸿佰科技）有近100枚英伟达芯片遭窃，随后被运往香港及中国大陆其他地区。据该媒体报道，台湾检方正就这起涉嫌盗窃事件，对至少10名主管及员工展开调查。
-
-法新社就此向富士康及检方求证，但双方周五均以调查仍在进行为由，拒绝证实芯片失窃一事。针对电视台的报道，富士康表示，公司“在发现异常情况后，立即向警方报案”，并“全力配合调查”。富士康在周四发布的声明中指出，涉事员工已被解雇。该公司还强调，其“业务运营一切正常，未受到此次事件影响”。
-
-检方向法新社表示，案件仍在调查中，目前无法透露任何细节。
-
-此前，英伟达曾表示，正在审查从台湾出货的受出口管制产品，以确保相关运输符合美国出口管制规定。目前尚不清楚，这起涉嫌芯片盗窃事件是否与英伟达此前宣布的审查行动有关。
-
-不过， 据本台此前的报道 ，美国哥伦比亚广播公司（CBS）查阅的一份外交电报显示，早在六个月前，美国国务院驻台湾官员就已发出警告，指责美国商务部未能有效监管敏感芯片出口。CBS称，美国国务院官员在电报中写道，有证据显示，在此前18个月里，至少价值12亿美元的走私芯片及其他硬件设备，通过“以台湾及其周边地区为基地的网络”流入中国。这一网络涉及数十家公司。美国官员怀疑，另有价值数十亿美元的技术产品也正通过这些渠道被转运至中国。此外，电报详细列举了“多家企业”，指出它们“至少在过去两年里，甚至更长时间内，一直向中国走私人工智能芯片，而且至今仍在继续，毫无顾忌”。
-
-標籤：台湾、政治
 
 
 ---
@@ -340,6 +346,32 @@
 
 
 ---
+### 富士康员工涉嫌盗取英伟达芯片运往中国，公司称正配合调查
+
+*2026-12-18 08:39｜左依*
+
+据法新社报道，台湾科技巨头富士康表示，正配合有关部门展开调查。此前，台湾媒体周四（12月17日）报道称，富士康一家子公司的员工涉嫌盗取美国芯片巨头英伟达的芯片，并将这些芯片秘密运往中国。
+
+发表时间： 18/12/2026 - 09:39
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/78777662-f8b4-11f1-9ebb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T100005Z-777923509-RC2NFGAQZQCD-RTRMADP-3-NVIDIA-CEO-ALICE.jpg?w=800&ssl=1&quality=75" alt="资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。"></div><p align="center"><em>资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。</em></p>
+
+资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。 © Dado Ruvic, Reuters
+
+台湾TVBS电视台报道称，富士康旗下台湾子公司Ingrasys（鸿佰科技）有近100枚英伟达芯片遭窃，随后被运往香港及中国大陆其他地区。据该媒体报道，台湾检方正就这起涉嫌盗窃事件，对至少10名主管及员工展开调查。
+
+法新社就此向富士康及检方求证，但双方周五均以调查仍在进行为由，拒绝证实芯片失窃一事。针对电视台的报道，富士康表示，公司“在发现异常情况后，立即向警方报案”，并“全力配合调查”。富士康在周四发布的声明中指出，涉事员工已被解雇。该公司还强调，其“业务运营一切正常，未受到此次事件影响”。
+
+检方向法新社表示，案件仍在调查中，目前无法透露任何细节。
+
+此前，英伟达曾表示，正在审查从台湾出货的受出口管制产品，以确保相关运输符合美国出口管制规定。目前尚不清楚，这起涉嫌芯片盗窃事件是否与英伟达此前宣布的审查行动有关。
+
+不过， 据本台此前的报道 ，美国哥伦比亚广播公司（CBS）查阅的一份外交电报显示，早在六个月前，美国国务院驻台湾官员就已发出警告，指责美国商务部未能有效监管敏感芯片出口。CBS称，美国国务院官员在电报中写道，有证据显示，在此前18个月里，至少价值12亿美元的走私芯片及其他硬件设备，通过“以台湾及其周边地区为基地的网络”流入中国。这一网络涉及数十家公司。美国官员怀疑，另有价值数十亿美元的技术产品也正通过这些渠道被转运至中国。此外，电报详细列举了“多家企业”，指出它们“至少在过去两年里，甚至更长时间内，一直向中国走私人工智能芯片，而且至今仍在继续，毫无顾忌”。
+
+標籤：台湾、政治
+
+
+---
 ### 香港引入央企「智轨」行走首个智慧集运系统 地产商夺标 料中港企业联手成趋势
 
 *2026-12-18 08:21｜香港特约记者 麦燕庭*
@@ -348,7 +380,7 @@
 
 发表时间： 18/12/2026 - 09:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb32adaa-fabb-11f1-8afb-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F18-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%25A4%25AE%25E4%25BC%2581%25E4%25B8%25AD%25E8%25BD%25A6%25E7%259A%2584-%25E6%2599%25BA%25E8%25BD%25A8-%25E6%25AF%258B%25E9%25A1%25BB%25E9%2593%25BA%25E8%25AE%25BE%25E8%25B7%25AF%25E8%25BD%25A8-%25E8%2597%2589%25E8%25AF%2586%25E5%2588%25AB%25E8%25B7%25AF%25E9%259D%25A2%25E7%259A%2584%25E8%2599%259A%25E7%25BA%25BF%25E6%25A0%2587%25E8%25AE%25B0%25E6%259D%25A5%25E8%2587%25AA%25E5%258A%25A8%25E8%25A1%258C%25E8%25B5%25B0-%25E5%259B%25BE%25E4%25B8%25BA%25E5%259C%25A8%25E5%259B%259B%25E5%25B7%259D%25E5%25AE%259C%25E5%25AE%25BE%25E5%25B8%2582%25E8%2590%25A5%25E8%25BF%2590%25E7%259A%2584-%25E6%2599%25BA%25E8%25BD%25A8-%25E7%25BD%2591%25E4%25B8%258A%25E7%2589%2587%25E6%25AE%25B5%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75" alt="中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。"></div><p align="center"><em>中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cb32adaa-fabb-11f1-8afb-93f4f5b28d02/w:1024/p:16x9/18-12-%E4%B8%AD%E5%9B%BD%E5%A4%AE%E4%BC%81%E4%B8%AD%E8%BD%A6%E7%9A%84-%E6%99%BA%E8%BD%A8-%E6%AF%8B%E9%A1%BB%E9%93%BA%E8%AE%BE%E8%B7%AF%E8%BD%A8-%E8%97%89%E8%AF%86%E5%88%AB%E8%B7%AF%E9%9D%A2%E7%9A%84%E8%99%9A%E7%BA%BF%E6%A0%87%E8%AE%B0%E6%9D%A5%E8%87%AA%E5%8A%A8%E8%A1%8C%E8%B5%B0-%E5%9B%BE%E4%B8%BA%E5%9C%A8%E5%9B%9B%E5%B7%9D%E5%AE%9C%E5%AE%BE%E5%B8%82%E8%90%A5%E8%BF%90%E7%9A%84-%E6%99%BA%E8%BD%A8-%E7%BD%91%E4%B8%8A%E7%89%87%E6%AE%B5%E6%88%AA%E5%9B%BE.jpg?w=800&ssl=1&quality=75" alt="中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。"></div><p align="center"><em>中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。</em></p>
 
 中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。 © 麦燕庭提供(网上片段截图)
 
@@ -378,7 +410,7 @@
 
 发表时间： 18/12/2026 - 07:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fac57c966-faab-11f1-8dde-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F18-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%25AF%25B9%25E4%25B8%2589%25E5%25AE%25B6%25E5%259C%25A8%25E5%258D%258E%25E6%25AC%25A7%25E4%25BC%2581%25E5%25B1%2595%25E5%25BC%2580%25E8%25A1%25A5%25E8%25B4%25B4%25E5%2588%259D%25E6%25AD%25A5%25E8%25B0%2583%25E6%259F%25A5-%25E8%25AF%2584%25E8%25AE%25BA%25E5%2585%25B3%25E6%25B3%25A8%25E4%25B8%25AD%25E6%2596%25B9%25E4%25BB%25A5%25E6%25AD%25A4%25E4%25BD%259C%25E4%25B8%25BA%25E5%25AF%25B9%25E7%25AD%2589%25E5%258F%258D%25E5%2588%25B6%25E4%25B8%258E%25E8%25B0%2588%25E5%2588%25A4%25E7%25AD%25B9%25E7%25A0%2581-%25E6%25AC%25A7%25E7%259B%259F%25E5%25A7%2594%25E5%2591%2598%25E4%25BC%259A%25E8%2584%25B8%25E4%25B9%25A6%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75" alt="中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。"></div><p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ac57c966-faab-11f1-8dde-216aed18483f/w:1024/p:16x9/18-12-%E4%B8%AD%E5%9B%BD%E5%AF%B9%E4%B8%89%E5%AE%B6%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E5%B1%95%E5%BC%80%E8%A1%A5%E8%B4%B4%E5%88%9D%E6%AD%A5%E8%B0%83%E6%9F%A5-%E8%AF%84%E8%AE%BA%E5%85%B3%E6%B3%A8%E4%B8%AD%E6%96%B9%E4%BB%A5%E6%AD%A4%E4%BD%9C%E4%B8%BA%E5%AF%B9%E7%AD%89%E5%8F%8D%E5%88%B6%E4%B8%8E%E8%B0%88%E5%88%A4%E7%AD%B9%E7%A0%81-%E6%AC%A7%E7%9B%9F%E5%A7%94%E5%91%98%E4%BC%9A%E8%84%B8%E4%B9%A6%E6%88%AA%E5%9B%BE.jpg?w=800&ssl=1&quality=75" alt="中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。"></div><p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em></p>
 
 中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。 © 麦燕庭提供 (欧盟委员会脸书截图)
 
@@ -404,7 +436,7 @@
 
 发表时间： 17/12/2026 - 23:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4e0aa938-fa69-11f1-919a-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T210639Z-249033300-RC2W9PAOVUS2-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg&q=75" alt="2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。"></div><p align="center"><em>2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4e0aa938-fa69-11f1-919a-b345180e84f4/w:1024/p:16x9/2026-12-17T210639Z-249033300-RC2W9PAOVUS2-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg?w=800&ssl=1&quality=75" alt="2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。"></div><p align="center"><em>2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。</em></p>
 
 2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。 REUTERS - Evelyn Hockstein
 
@@ -446,13 +478,13 @@
 
 *2026-12-17 23:45｜阿曼亭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 00:45
 
 法国世界报刊出的文章指出，在中国，被废弃的数据中心或 低负荷运行的数据中心越来越多。 文章表示，有些数据中心被废弃，是因为，它们装载的是低端芯片或中端芯片，已无法跟上人工智能（AI）大模型的发展步伐。数十座由市级政府或省级政府建设的数据中心就是属于这种情况。还有一些数据中心项目是因为资金不足而被迫取消了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=800&ssl=1&quality=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -502,7 +534,7 @@
 
 发表时间： 18/12/2026 - 00:42 更改时间： 18/12/2026 - 00:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa91b7da4-f3e6-11f1-bfbe-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26211606109110.jpg&q=75" alt="社交媒体"></div><p align="center"><em>社交媒体</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a91b7da4-f3e6-11f1-bfbe-79671445f994/w:1024/p:16x9/AP26211606109110.jpg?w=800&ssl=1&quality=75" alt="社交媒体"></div><p align="center"><em>社交媒体</em></p>
 
 社交媒体 AP Photo/undefined
 
@@ -534,7 +566,7 @@
 
 发表时间： 17/12/2026 - 22:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F81e0d34e-fa60-11f1-a001-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T162905Z-1043006911-RC2S9PAYV55L-RTRMADP-3-NVIDIA-CEO-LUTNICK.jpg&q=75" alt="US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington"></div><p align="center"><em>US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/81e0d34e-fa60-11f1-a001-c96e65c7c051/w:1024/p:16x9/2026-12-17T162905Z-1043006911-RC2S9PAYV55L-RTRMADP-3-NVIDIA-CEO-LUTNICK.jpg?w=800&ssl=1&quality=75" alt="US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington"></div><p align="center"><em>US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington</em></p>
 
 US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearing on US export controls, in Washington REUTERS - Kylie Cooper
 
@@ -576,7 +608,7 @@ US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearin
 
 发表时间： 17/12/2026 - 22:37 更改时间： 17/12/2026 - 22:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1a6ae6a8-fa62-11f1-bbaf-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T173559Z-1841471508-RC2T9PAU606A-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg&q=75" alt="US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC"></div><p align="center"><em>US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1a6ae6a8-fa62-11f1-bbaf-216aed18483f/w:1024/p:16x9/2026-12-17T173559Z-1841471508-RC2T9PAU606A-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg?w=800&ssl=1&quality=75" alt="US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC"></div><p align="center"><em>US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC</em></p>
 
 US House Minority Leader Jeffries (D-NY) holds a press conference after the House of Representatives voted to override President Trump's veto of the Epstein bill requiring release of more files, on Capitol Hill in Washington, DC REUTERS - Anna Rose Layden
 
@@ -822,38 +854,6 @@ BYD's electric vehicle factory at the Industrial Complex in Camacari REUTERS - P
 
 
 ---
-### 以色列新总理与泽连斯基通电话 双方近期将举行会晤
-
-*2026-12-17 21:49｜更新：2026-12-17 21:50｜安娜*
-
-以色列新任总理艾森科特周四（12月17日）与乌克兰总统泽连斯基通电话，双方商定于“近期”举行会晤。
-
-发表时间： 17/12/2026 - 22:49 更改时间： 17/12/2026 - 22:50
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd589318c-fa63-11f1-a68e-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T145332Z-1215842497-RC2Q7PALMHKY-RTRMADP-3-ISRAEL-POLITICS.jpg&q=75" alt="Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem"></div><p align="center"><em>Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem</em></p>
-
-Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem REUTERS - Ammar Awad
-
-以色列总理办公室发表声明称，艾森科特在通话中表示，希望进一步发展以色列与乌克兰的关系，推动两国开展合作。
-
-俄罗斯2022年2月入侵乌克兰后，以色列采取中立立场，与许多其他西方国家不同，以色列并未对莫斯科实施制裁。
-
-随着俄罗斯与伊朗的联盟关系日益加强，以及俄罗斯当局谴责以色列在加沙地带发动的战争，以俄关系随后逐渐疏远。伊朗被指向俄罗斯提供攻击型无人机。
-
-艾森科特周四还分别与意大利总理梅洛尼、希腊总理米佐塔基斯以及塞浦路斯总统赫里斯托祖利季斯通电话。
-
-声明指出：“各国领导人讨论了双边关系、地区及国际局势的发展，以及当前面临的外交和安全挑战。”
-
-艾森科特承诺，在内塔尼亚胡多年执政之后重塑以色列的国际形象。近日，他还先后与德国总理默茨、法国总统马克龙及欧盟委员会主席冯德莱恩通电话。
-
-艾森科特本周还会见了欧盟外交与安全政策高级代表卡拉斯。以色列上届执政联盟曾中断与卡拉斯的一切联系。
-
-以色列总理办公室当天早些时候宣布，一周前刚刚上任的艾森科特还将于下周二前往美国，与美国总统特朗普举行会晤。特朗普是艾森科特的前任内塔尼亚胡的亲密盟友。
-
-標籤：以色列、乌克兰、泽连斯基、外交、欧洲
-
-
----
 ### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月18日第一次播音北京时间6点至7点
 
 *2026-12-17 23:22｜RFI - 法国国际广播电台*
@@ -892,7 +892,7 @@ Podcast © FMM
 
 美国总统特朗普否决有关公开爱泼斯坦档案法案几小时后，美国参众两院不分党派，以绝对多数推翻总统的否决，由此，该法案正式成法，特朗普遭遇重挫。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4e0aa938-fa69-11f1-919a-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T210639Z-249033300-RC2W9PAOVUS2-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg&q=75" alt="2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。"></div><p align="center"><em>2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4e0aa938-fa69-11f1-919a-b345180e84f4/w:1024/p:16x9/2026-12-17T210639Z-249033300-RC2W9PAOVUS2-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg?w=800&ssl=1&quality=75" alt="2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。"></div><p align="center"><em>2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。</em></p>
 
 2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。 REUTERS - Evelyn Hockstein
 
@@ -1084,6 +1084,38 @@ RFI Pierre RENE-WORMS/FMM
 
 
 ---
+### 以色列新总理与泽连斯基通电话 双方近期将举行会晤
+
+*2026-12-17 21:49｜更新：2026-12-17 21:50｜安娜*
+
+以色列新任总理艾森科特周四（12月17日）与乌克兰总统泽连斯基通电话，双方商定于“近期”举行会晤。
+
+发表时间： 17/12/2026 - 22:49 更改时间： 17/12/2026 - 22:50
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd589318c-fa63-11f1-a68e-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T145332Z-1215842497-RC2Q7PALMHKY-RTRMADP-3-ISRAEL-POLITICS.jpg&q=75" alt="Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem"></div><p align="center"><em>Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem</em></p>
+
+Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem REUTERS - Ammar Awad
+
+以色列总理办公室发表声明称，艾森科特在通话中表示，希望进一步发展以色列与乌克兰的关系，推动两国开展合作。
+
+俄罗斯2022年2月入侵乌克兰后，以色列采取中立立场，与许多其他西方国家不同，以色列并未对莫斯科实施制裁。
+
+随着俄罗斯与伊朗的联盟关系日益加强，以及俄罗斯当局谴责以色列在加沙地带发动的战争，以俄关系随后逐渐疏远。伊朗被指向俄罗斯提供攻击型无人机。
+
+艾森科特周四还分别与意大利总理梅洛尼、希腊总理米佐塔基斯以及塞浦路斯总统赫里斯托祖利季斯通电话。
+
+声明指出：“各国领导人讨论了双边关系、地区及国际局势的发展，以及当前面临的外交和安全挑战。”
+
+艾森科特承诺，在内塔尼亚胡多年执政之后重塑以色列的国际形象。近日，他还先后与德国总理默茨、法国总统马克龙及欧盟委员会主席冯德莱恩通电话。
+
+艾森科特本周还会见了欧盟外交与安全政策高级代表卡拉斯。以色列上届执政联盟曾中断与卡拉斯的一切联系。
+
+以色列总理办公室当天早些时候宣布，一周前刚刚上任的艾森科特还将于下周二前往美国，与美国总统特朗普举行会晤。特朗普是艾森科特的前任内塔尼亚胡的亲密盟友。
+
+標籤：以色列、乌克兰、泽连斯基、外交、欧洲
+
+
+---
 ### 好比老虎机诱人上瘾 欧盟对TikTok开出巨额罚单
 
 *2026-12-17 21:37｜安德烈*
@@ -1168,7 +1200,7 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 发表时间： 17/12/2026 - 16:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc2eda152-fa31-11f1-86d6-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26344759228710.jpg&q=75" alt="Commerce Secretary Howard Lutnick talks with reporters at the White House, Thursday, Dec. 10, 2026, in Washington. (AP Photo/Jacquelyn Martin)"></div><p align="center"><em>Commerce Secretary Howard Lutnick talks with reporters at the White House, Thursday, Dec. 10, 2026, in Washington. (AP Photo/Jacquelyn Martin)</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c2eda152-fa31-11f1-86d6-c96e65c7c051/w:1024/p:16x9/AP26344759228710.jpg?w=800&ssl=1&quality=75" alt="Commerce Secretary Howard Lutnick talks with reporters at the White House, Thursday, Dec. 10, 2026, in Washington. (AP Photo/Jacquelyn Martin)"></div><p align="center"><em>Commerce Secretary Howard Lutnick talks with reporters at the White House, Thursday, Dec. 10, 2026, in Washington. (AP Photo/Jacquelyn Martin)</em></p>
 
 2026年12月10日星期四，华盛顿，商务部长霍华德·卢特尼克（Howard Lutnick）在白宫与记者交谈。（美联社照片/Jacquelyn Martin） AP Photo/Jacquelyn Martin - Jacquelyn Martin
 
@@ -1194,7 +1226,7 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 发表时间： 17/12/2026 - 16:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F097399ee-f9ef-11f1-8d1b-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FJensen-Huang-PDG-de-Nvidia-%25C3%25A0-l-issue-d-une-audition-%25C3%25A0-huis-clos-au-Capitole-le-jeudi-10-d%25C3%25A9cembre-2026-%25C3%25A0-Washington.jpg&q=75" alt="2026年12月10日星期四，英伟达首席执行官黄仁勋在华盛顿国会大厦参加了一场闭门听证会。"></div><p align="center"><em>2026年12月10日星期四，英伟达首席执行官黄仁勋在华盛顿国会大厦参加了一场闭门听证会。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/097399ee-f9ef-11f1-8d1b-c96e65c7c051/w:1024/p:16x9/Jensen-Huang-PDG-de-Nvidia-%C3%A0-l-issue-d-une-audition-%C3%A0-huis-clos-au-Capitole-le-jeudi-10-d%C3%A9cembre-2026-%C3%A0-Washington.jpg?w=800&ssl=1&quality=75" alt="2026年12月10日星期四，英伟达首席执行官黄仁勋在华盛顿国会大厦参加了一场闭门听证会。"></div><p align="center"><em>2026年12月10日星期四，英伟达首席执行官黄仁勋在华盛顿国会大厦参加了一场闭门听证会。</em></p>
 
 2026年12月10日星期四，英伟达首席执行官黄仁勋在华盛顿国会大厦参加了一场闭门听证会。 AP Photo/Rod Lamkey - Rod Lamkey
 
@@ -1222,7 +1254,7 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 澳大利亚籍华裔新闻主播成蕾，2020年8月在中国被拘押，经历超过三年的监禁生活，直到2023年10月获释并返回澳大利亚。 之后，她将这段经历写入回忆录《如果牆能说话：她在国安牢狱的1,154天》。这本书近期也推出了中文版。 今天，本台专访成蕾，与她一起回顾这段漫长历程，也谈谈她如何看待新闻、身份，以及那三年多失去自由的日子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc85d9fbe-fa24-11f1-8caa-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP23291173456949.jpg&q=75" alt="2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。"></div><p align="center"><em>2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c85d9fbe-fa24-11f1-8caa-93f4f5b28d02/w:1024/p:16x9/AP23291173456949.jpg?w=800&ssl=1&quality=75" alt="2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。"></div><p align="center"><em>2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。</em></p>
 
 2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。 © AP - Sarah Hodges
 
@@ -1334,38 +1366,6 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 
 ---
-### 美驻台官员曾在外交电报中警告：英伟达芯片经台湾大规模走私至中国
-
-*2026-12-17 12:51｜左依*
-
-美国哥伦比亚广播公司（CBS）查阅的一份外交电报显示，早在六个月前，美国国务院驻台湾官员就已发出警告，指责美国商务部未能有效监管敏感芯片出口。电报指出，过去两年，美国对英伟达高度敏感芯片出口的检查变得极为宽松，令走私者愈发肆无忌惮，形成了一个“系统性、工业规模的非法转运网络”。据悉，美国驻外外交官通常通过外交电报，向华盛顿官员通报驻在地的最新情况，并提供分析评估和政策建议。
-
-发表时间： 17/12/2026 - 13:51
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3d1bab5e-ef65-11f1-a851-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T173906Z-1813827766-RC2H0PA2KOTY-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg&q=75" alt="2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。"></div><p align="center"><em>2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。</em></p>
-
-2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。 © Nathan Howard, Reuters
-
-CBS称，美国国务院官员在电报中写道，有证据显示，在此前18个月里，至少价值12亿美元的走私芯片及其他硬件设备，通过“以台湾及其周边地区为基地的网络”流入中国。这一网络涉及数十家公司。美国官员怀疑，另有价值数十亿美元的技术产品也正通过这些渠道被转运至中国。此外，电报详细列举了“多家企业”，指出它们“至少在过去两年里，甚至更长时间内，一直向中国走私人工智能芯片，而且至今仍在继续，毫无顾忌”。
-
-电报指出：“台湾已成为一个系统性、工业规模的非法转运网络的中心，该网络涉及先进半导体及推动人工智能发展的关键技术。”
-
-一名了解相关会议情况的消息人士告诉CBS，2026年6月的这份电报曾在美国政府高层引发震动。电报发出数月后，黄仁勋便卷入性丑闻，导致英伟达芯片流入中国的问题受到新一轮公众关注。一名消息人士向CBS展示了这份六页电报的部分内容，所有页面均标有“SBU”，意为“敏感但非机密”。
-
-敏感技术出口的监管职责由美国商务部承担，该部门目前由商务部长霍华德·卢特尼克（Howard Lutnick）领导。卢特尼克预计将于周四出席参议院银行委员会听证会，就商务部为保护英伟达高度敏感芯片采取的措施接受质询。这份长达六页的电报，与卢特尼克过去一周反复强调的说法形成鲜明对比。他一直声称，在自己的领导下，美国商务部加强了对敏感人工智能芯片流向中国的打击力度。
-
-四名前商务部官员告诉CBS，商务部内部对这些报告未能得到高层重视感到不满。他们所指的高层包括商务部副部长杰弗里·凯斯勒（Jeffrey Kessler）和部长卢特尼克。
-
-此前，美国国务院有关官员整理了一份名单，列出他们认为应该被纳入美国商务部实体清单的“数十家又数十家”涉嫌走私的企业。不过，据一名知情人士向CBS透露，国务院官员预计商务部可能提出反对，因此在正式提交名单前，将企业数量缩减至仅12家。该消息人士表示：“商务部没有对这12家企业中的任何一家采取行动。”事实上，根据美国联邦政府记录，商务部曾连续超过13个月没有将任何个人或企业列入实体清单，创下2008年以来最长的空白期。直到上个月，在据报受到国会议员和白宫官员施压后，商务部才将Megaspeed列入黑名单，结束了这一长期未采取行动的局面。
-
-当前，美国正进一步限制中国获取AI芯片，但据路透社报道，中国企业正通过合法或非法途径，寻求获得训练和运行人工智能模型所需的算力。据两名知情人士透露，腾讯和阿里巴巴均曾研究利用美国数据中心的可能性。目前，美国数据中心仍可合法地通过远程访问方式，向中国科技企业出租尖端计算资源。不过，利用美国数据中心可能只是短期解决方案，因为美国政策制定者正推动在不久的将来堵住这一漏洞。此外，另外三名知情人士透露，随着美国开始要求向部分东南亚国家出口先进芯片必须获得许可证，企业也开辟了经由欧洲和韩国走私芯片的新路线。
-
-华盛顿政策研究机构技术与治国方略中心（Center for Technology and Statecraft）的一份报告预测，到2026年底，走私芯片将成为中国人工智能算力的最大来源，占比达到38%。报告指出，合法进口芯片提供的算力则将占中国人工智能算力总量的约五分之一。
-
-標籤：芯片、科技与文化
-
-
----
 ### 法语世界 - 为在全球市场发挥影响力 法语国家成立电子游戏协会联盟
 
 *2026-12-18 11:49｜艾娃*
@@ -1426,7 +1426,7 @@ CBS称，美国国务院官员在电报中写道，有证据显示，在此前18
 
 美国总统特朗普（Donald Trump）与中国国家主席习近平在美国迈阿密举行的二十国集团（G20）峰会期间会面，两人虽然展现友好姿态，并就贸易、半导体、人工智能、台湾及区域安全等议题交换意见，但未能达成重大新协议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ba6ca9a-f9f5-11f1-a88d-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26349852655325.jpg&q=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6ba6ca9a-f9f5-11f1-a88d-b345180e84f4/w:1024/p:16x9/AP26349852655325.jpg?w=800&ssl=1&quality=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
 
 Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận Bình tại Trump National Doral Miami, Florida, bên lề G20, ngày 15/12/2026. AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -1576,6 +1576,38 @@ Uranium deposits lie close to cobalt mining sites in the Democratic Republic of 
 
 
 ---
+### 美驻台官员曾在外交电报中警告：英伟达芯片经台湾大规模走私至中国
+
+*2026-12-17 12:51｜左依*
+
+美国哥伦比亚广播公司（CBS）查阅的一份外交电报显示，早在六个月前，美国国务院驻台湾官员就已发出警告，指责美国商务部未能有效监管敏感芯片出口。电报指出，过去两年，美国对英伟达高度敏感芯片出口的检查变得极为宽松，令走私者愈发肆无忌惮，形成了一个“系统性、工业规模的非法转运网络”。据悉，美国驻外外交官通常通过外交电报，向华盛顿官员通报驻在地的最新情况，并提供分析评估和政策建议。
+
+发表时间： 17/12/2026 - 13:51
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3d1bab5e-ef65-11f1-a851-7347ce762d59/w:1024/p:16x9/2026-12-03T173906Z-1813827766-RC2H0PA2KOTY-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg?w=800&ssl=1&quality=75" alt="2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。"></div><p align="center"><em>2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。</em></p>
+
+2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。 © Nathan Howard, Reuters
+
+CBS称，美国国务院官员在电报中写道，有证据显示，在此前18个月里，至少价值12亿美元的走私芯片及其他硬件设备，通过“以台湾及其周边地区为基地的网络”流入中国。这一网络涉及数十家公司。美国官员怀疑，另有价值数十亿美元的技术产品也正通过这些渠道被转运至中国。此外，电报详细列举了“多家企业”，指出它们“至少在过去两年里，甚至更长时间内，一直向中国走私人工智能芯片，而且至今仍在继续，毫无顾忌”。
+
+电报指出：“台湾已成为一个系统性、工业规模的非法转运网络的中心，该网络涉及先进半导体及推动人工智能发展的关键技术。”
+
+一名了解相关会议情况的消息人士告诉CBS，2026年6月的这份电报曾在美国政府高层引发震动。电报发出数月后，黄仁勋便卷入性丑闻，导致英伟达芯片流入中国的问题受到新一轮公众关注。一名消息人士向CBS展示了这份六页电报的部分内容，所有页面均标有“SBU”，意为“敏感但非机密”。
+
+敏感技术出口的监管职责由美国商务部承担，该部门目前由商务部长霍华德·卢特尼克（Howard Lutnick）领导。卢特尼克预计将于周四出席参议院银行委员会听证会，就商务部为保护英伟达高度敏感芯片采取的措施接受质询。这份长达六页的电报，与卢特尼克过去一周反复强调的说法形成鲜明对比。他一直声称，在自己的领导下，美国商务部加强了对敏感人工智能芯片流向中国的打击力度。
+
+四名前商务部官员告诉CBS，商务部内部对这些报告未能得到高层重视感到不满。他们所指的高层包括商务部副部长杰弗里·凯斯勒（Jeffrey Kessler）和部长卢特尼克。
+
+此前，美国国务院有关官员整理了一份名单，列出他们认为应该被纳入美国商务部实体清单的“数十家又数十家”涉嫌走私的企业。不过，据一名知情人士向CBS透露，国务院官员预计商务部可能提出反对，因此在正式提交名单前，将企业数量缩减至仅12家。该消息人士表示：“商务部没有对这12家企业中的任何一家采取行动。”事实上，根据美国联邦政府记录，商务部曾连续超过13个月没有将任何个人或企业列入实体清单，创下2008年以来最长的空白期。直到上个月，在据报受到国会议员和白宫官员施压后，商务部才将Megaspeed列入黑名单，结束了这一长期未采取行动的局面。
+
+当前，美国正进一步限制中国获取AI芯片，但据路透社报道，中国企业正通过合法或非法途径，寻求获得训练和运行人工智能模型所需的算力。据两名知情人士透露，腾讯和阿里巴巴均曾研究利用美国数据中心的可能性。目前，美国数据中心仍可合法地通过远程访问方式，向中国科技企业出租尖端计算资源。不过，利用美国数据中心可能只是短期解决方案，因为美国政策制定者正推动在不久的将来堵住这一漏洞。此外，另外三名知情人士透露，随着美国开始要求向部分东南亚国家出口先进芯片必须获得许可证，企业也开辟了经由欧洲和韩国走私芯片的新路线。
+
+华盛顿政策研究机构技术与治国方略中心（Center for Technology and Statecraft）的一份报告预测，到2026年底，走私芯片将成为中国人工智能算力的最大来源，占比达到38%。报告指出，合法进口芯片提供的算力则将占中国人工智能算力总量的约五分之一。
+
+標籤：芯片、科技与文化
+
+
+---
 ### 特朗普否决公开爱波斯坦案文件新法案 国会将紧急投票推翻总统的否决
 
 *2026-12-17 10:05｜更新：2026-12-17 11:57｜林兰*
@@ -1717,28 +1749,6 @@ Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026. AP Phot
 一名厄瓜多尔裔美国飞行员上周在厄瓜多尔被捕，此前美国提出了引渡请求。美国指控他为苏斌在中国的公司工作，为中国军队提供作战训练。
 
 標籤：美国、澳大利亚、美洲
-
-
----
-### 马里：18名在矿区遭绑架的中国公民获军方解救
-
-*2026-12-17 09:18｜左依*
-
-马里军方周三（12月16日）宣布，18名中国公民于12月11日在该国南部矿区遭武装团体绑架，两天后在一次特别军事行动中获救。自2012年以来，马里一直深陷严重的安全危机，主要原因包括圣战组织、与其结盟的阿扎瓦德解放阵线（FLA）以及一些族群犯罪团伙实施的暴力活动。
-
-发表时间： 17/12/2026 - 10:18
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd622ed4a-bc42-11f1-b862-91cf9f3cd539%2Fw%3A1024%2Fp%3A16x9%2FMALI-SOLDATS-NIONO.jpg&q=75" alt="2013年1月，一支马里军队车队正前往尼奥诺。（示意图）"></div><p align="center"><em>2013年1月，一支马里军队车队正前往尼奥诺。（示意图）</em></p>
-
-2013年1月，一支马里军队车队正前往尼奥诺。（示意图） AFP - FRED DUFOUR
-
-马里南部战区联合指挥所（PCIAT Sud）负责人迪迪埃·登贝莱上校（Didier Dembélé）表示，18名获救人质目前身体状况良好。他指出，这些人获救后立即接受了马里武装部队（FAMa）医疗人员的检查和照料。他补充说，获救人员随后将被移交给有关主管部门，以便展开调查。
-
-据军方介绍，除成功解救人质外，军方还在此次行动中缴获了武装团体的两辆汽车、三支半自动武器及其他物品。
-
-此次营救行动正值马里多个地区安全局势持续动荡之际。当地武装团体仍对民众安全和经济活动构成威胁，采矿业尤其受到影响。
-
-標籤：非洲、政治
 
 
 ---

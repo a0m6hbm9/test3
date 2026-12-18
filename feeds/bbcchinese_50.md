@@ -26,7 +26,7 @@
 
 少女案件的下一次聆訊定於1月11日舉行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe299%2Flive%2F1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg.webp&q=75" alt="在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。"></div><p align="center"><em>在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。</em></p>
 
 另外兩名涉嫌施襲者分別是17歲和13歲的少年，兩人均被控謀殺罪。
 
@@ -84,7 +84,7 @@
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe299%2Flive%2F1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg.webp&q=75" alt="在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。"></div><p align="center"><em>在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75" alt="一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
@@ -212,8 +212,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 美國國會通過法案，禁止中國汽車進口與銷售至2042年，以保護本土車廠。法案送交給特朗普決定是否簽署生效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
-
 圖像加註文字， 中國汽車製造商給西方競爭對手施加了巨大壓力。
 
 圖像來源， VCG via Getty Images
@@ -235,6 +233,8 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0lk4lmz.jpg.webp&q=75" alt="音頻加註文字， 中國電動車產業為何崛起？"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe299%2Flive%2F1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg.webp&q=75" alt="在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。"></div><p align="center"><em>在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。</em></p>
 
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
@@ -281,8 +281,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 近兩年來，參眾兩院的共和黨人一直努力推進這位美國總統的政策議程——減稅、大幅增加移民執法經費，以及批准他的政府官員與司法任命。
 
 與此同時，特朗普的黨友在立法監督上一直輕描淡寫。當政府官員出席國會委員會作證時，他們通常可以指望共和黨多數給予友善接待。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 在參議院銀行委員會的聽證會上，商務部長霍華德·盧特尼克（Howard Lutnick）——特朗普最親密的朋友與盟友之一——因美國先進電腦晶片出口政策，遭到民主黨與共和黨兩黨議員嚴加詰問。
 
@@ -2928,7 +2926,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe299%2Flive%2F1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg.webp&q=75" alt="在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。"></div><p align="center"><em>在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。</em></p>
 
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 

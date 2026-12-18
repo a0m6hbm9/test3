@@ -78,11 +78,11 @@ Three people have been arrested, and the rescue chief says hope of finding survi
 
 
 ---
-### Germany news: States weigh legal grounds for AfD ban
+### Germany news: States vote on AfD ban review
 
 *2026-12-18 08:08*
 
-Germany's federal states are set to vote on a review of grounds for banning the far-right AfD. Meanwhile, lawmakers have approved compulsory training for military reservists. Follow DW for the latest.
+Germany's federal states have voted on a review of grounds for banning the far-right AfD. Meanwhile, lawmakers have approved compulsory training for military reservists. Follow DW for the latest.
 
 標籤：News
 

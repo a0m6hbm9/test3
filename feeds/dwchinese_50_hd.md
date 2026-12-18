@@ -400,53 +400,13 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 
 ---
-### 罕見互動：高市早苗與習近平交談約90秒
-
-*2026-12-16 11:53｜德正*
-
-G20峰會第二天，日本首相高市早苗主動走向中國國家主席習近平，並與他進行了約90秒的面對面交談。這是高市早苗發表「台灣有事」言論一年多來，兩國領導人罕見的一次交流。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229722_605.jpg&q=75" alt="高市早苗與習近平握手"></div><p align="center"><em>高市早苗與習近平握手</em></p>
-
-12月14日的G20峰會首次全體會議開始前，高市早苗與習近平握手 圖片來源： Kaname Yoneyama/AP Photo/picture alliance
-
-（德國之聲中文網）G20峰會第二天（12月15日）議程開始前， 日本 首相高市早苗走向正與英國首相伯納姆、德國總理梅爾茨等多名與會者站著交談的中國國家主席習近平，並與他進行了約90秒的交談。
-
-畫面顯示，高市早苗滿臉笑容，習近平通過手勢和肢體語言作出了回應，中國外交部長王毅及雙方譯員也在場。這是自2025年11月 高市早苗發表「台灣有事」言論 導致 兩國關係跌入低谷 以來，習近平和高市早苗之間最長的一次交流。
-
-據《日本時報》報導，此前一天，即G20峰會首次全體會議開始前，高市早苗就曾隔著英國首相伯納姆與習近平握手，並就甘肅省地震表達了「深切慰問」。在11月18日和19日深圳舉行的亞太經濟合作組織（APEC）峰會上， 高市早苗遭到中國方面的冷遇 。她雖然 與習近平兩度握手 ，並主動寒暄，但習近平只微笑或點頭，沒有開口回應。
-
-據日本共同社報導，高市早苗在邁阿密舉行的面向日本國內外記者的記者會上透露，她在與習近平的交談中首先表達了再次見到他的喜悅之情，並就中國發生的地震表達了慰問，詢問是否需要日本提供援助，習近平對日方的慰問表示感謝，並介紹了災害應對情況。
-
-報導稱，高市早苗沒有說明習近平是否對日本的援助提議作出肯定答覆。就日中關係發展，高市早苗表示，「希望在全面推進戰略互惠關係的同時，就共同的課題進行溝通，為維護彼此國家利益推進對話，構筑建設性且穩定的關係。」
-
-中國官媒未報導高市早苗與習近平的最新互動。鑑於中日兩國政府已基本凍結高層對話一年多，值得觀察的訊號是，此次互動是否能推動雙方官員復工作層面的接觸。過去13個月裡，日中雙邊關係急劇惡化；中國不僅 發布了針對日本的全面旅行警示 ，還嚴格限制了關鍵礦產的出口。
-
-高市早苗在12月14日措辭強硬的開場發言中，不點名地批評了中國的一些貿易和安全政策，包括以武力脅迫單方面改變現狀、過度補貼、不公平貿易以及任意限制關鍵礦產的出口等。
-
-她說：「任何企圖以武力或脅迫手段單方面改變現狀的行為，在世界任何地方都絕不能容忍。」在談及供應鏈問題時，高市早苗強調：「針對關鍵礦產實施隨意的出口限制，威脅到了對全球經濟發展至關重要的供應鏈。」 她還指出，非市場導向的政策與做法造成了 產能過剩 ，並加劇了全球失衡；國際社會必須協調一致，共同應對這些問題。高市早苗還談到，日本將進一步推進其「自由開放的印太」願景，並致力於在經濟安全領域深化與其他國家的合作。
-
-現場畫面顯示，高市早苗發言時， 習近平 表情嚴肅。
-
-英國《金融時報》援引位於東京的天普大學（Temple University）當代亞洲研究所聯席所長羅伯特‧杜賈裡克（Robert Dujarric）的話指出，儘管日本方面或許希望緩和緊張局勢，但不清楚中國領導人習近平是否也有此意願。杜賈裡克表示，歷任日本首相通常都傾向於維持 兩國關係 的平穩，畢竟雙方在貿易和商業領域有著廣泛的聯繫，考慮到美國總統川普可能在不咨詢盟友日本的情況下與中國達成貿易協議，高市或許會感到壓力格外沉重。
-
-杜賈裡克說：「但從習近平的角度來看……我不確定他對日本表現出緩和姿態能帶來多少好處。他正在塑造一個強大而偉大的中國形象，因此，這場爭端何時結束，答案在北京，而不在東京。」
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-
----
 ### 中國國旗、「亞細亞孤兒」聲援亞裔遊行中的爭議符號
 
 *2026-12-14 15:16｜德正*
 
 華裔廚師梁傑財在美國紐約遭毆打致死，引發全美與歐洲國多地展開聲援亞裔、反對仇恨犯罪的遊行。在訴求聲援亞裔安全、悼念受害者的集會中，也因不同身份認同的表態而出現立場分歧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210522_605.jpg&q=75" alt="圖為12月12日在紐約的遊行"></div><p align="center"><em>圖為12月12日在紐約的遊行</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80210522_605.jpg?w=1200&ssl=1&quality=75" alt="圖為12月12日在紐約的遊行"></div><p align="center"><em>圖為12月12日在紐約的遊行</em></p>
 
 週末，全美各地舉行遊行，悼念在紐約遇害的華裔廚師梁傑財，並聲援亞裔安全。 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -478,7 +438,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 2025年以來，美國持續收緊高技能移民政策，H-1B簽證規則接連調整。移民法專家對德國之聲表示，最新調整可能使應屆畢業生和職場新人處於更加不利的地位。面對就業機會減少和留美門檻提高，有受訪者表示，部分留學生已選擇前往加拿大或返回中國尋找機會。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74110028_605.jpg&q=75" alt="圖為護照和H-1B簽證申請表"></div><p align="center"><em>圖為護照和H-1B簽證申請表</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/74110028_605.jpg?w=1200&ssl=1&quality=75" alt="圖為護照和H-1B簽證申請表"></div><p align="center"><em>圖為護照和H-1B簽證申請表</em></p>
 
 面對就業機會減少和留美門檻提高，華人留學生和科技人才將如何規劃自己的職業發展和身份路徑？ 圖片來源： Dado Ruvic/Reuters
 
@@ -498,7 +458,7 @@ García Hernández 認為， 川普政府 修改H-1B簽證的獲取與使用規�
 
 「持有H-1B簽證的人群通常受過良好教育、足智多謀且具備很強的就業競爭力。他們中的大多數人之所以來到美國，是因為這裡提供了促進其職業發展和改善生活的良好機遇。如果這一前提不再成立，許多人很可能會另尋他處，去往那些既能接納他們作為個體，又高度重視他們作為勞動者價值的地方。」 García Hernández 說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78537990_605.jpg&q=75" alt="圖為川普在簽署行政命令"></div><p align="center"><em>圖為川普在簽署行政命令</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/78537990_605.jpg?w=1200&ssl=1&quality=75" alt="圖為川普在簽署行政命令"></div><p align="center"><em>圖為川普在簽署行政命令</em></p>
 
 移民法專家指出，川普政府修改H-1B簽證的規則、向高薪人才傾斜，使得希望赴美從事薪資較低工作的人，無論其技能、學歷或能力如何，都處於不利地位。 圖片來源： Jim Watson/AFP
 
@@ -544,7 +504,7 @@ DW中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖�
 
 德國漢堡中央火車站剛迎來啟用120周年，卻遭遇一場意想不到的鴿糞危機。數十年來堆積的鴿糞竟讓車站天花板面臨坍塌風險。如何在兼顧動物保護的同時有效控制鴿群數量，也是德國許多城市面臨的難題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80196580_605.jpg&q=75" alt="漢堡火車站一處夾層天花板因大量鴿糞重壓受損"></div><p align="center"><em>漢堡火車站一處夾層天花板因大量鴿糞重壓受損</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80196580_605.jpg?w=1200&ssl=1&quality=75" alt="漢堡火車站一處夾層天花板因大量鴿糞重壓受損"></div><p align="center"><em>漢堡火車站一處夾層天花板因大量鴿糞重壓受損</em></p>
 
 漢堡火車站一處夾層天花板因大量鴿子糞便而面臨坍塌風險 圖片來源： Christian Charisius/dpa/picture alliance
 
@@ -558,7 +518,7 @@ DW中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖�
 
 德鐵表示，此次修繕是改善車站清潔及旅客使用環境的措施之一，未來將加強清潔，並採取符合動物保護原則的驅鳥措施，盡可能避免類似情況再次發生。相關工程預計於2027年春季完工。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80196594_605.jpg&q=75" alt="漢堡火車站內的鴿子"></div><p align="center"><em>漢堡火車站內的鴿子</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80196594_605.jpg?w=1200&ssl=1&quality=75" alt="漢堡火車站內的鴿子"></div><p align="center"><em>漢堡火車站內的鴿子</em></p>
 
 漢堡火車站曾採取架設防鳥網、鋼絲及防鳥刺等措施，但未能有效阻止鴿子筑巢 圖片來源： Christian Charisius/dpa/picture alliance
 
@@ -580,7 +540,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《商報》評論認為，在內需疲軟以及中美衝突不斷加劇的大背景下，歐洲市場對北京而言比以往任何時候都更有吸引力，這也使歐洲在與中國的博弈中變得更為主動。《萊茵郵報》稱，歐印自由貿易協定的簽署是讓歐洲經濟擺脫中美夾擊的聖誕厚禮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229011_605.jpg&q=75" alt="12月14日，中美領導人在邁阿密G20峰會上進行交談。"></div><p align="center"><em>12月14日，中美領導人在邁阿密G20峰會上進行交談。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80229011_605.jpg?w=1200&ssl=1&quality=75" alt="12月14日，中美領導人在邁阿密G20峰會上進行交談。"></div><p align="center"><em>12月14日，中美領導人在邁阿密G20峰會上進行交談。</em></p>
 
 德語媒體：習近平與川普称兄道弟 中美猜忌卻在日益加深 圖片來源： Julia Demaree Nikhinson/AP Photo/dpa/picture alliance
 
@@ -592,7 +552,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 然而，習近平不得不傾聽歐洲人發出的聲音，也恰恰說明了歐洲人當下所處的時機非常有利。因為表面上看起來，川普同習近平關係非常密切，但這種兄弟情誼其實很難掩飾中美兩國漸行漸遠的事實。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80226938_605.jpg&q=75" alt="G20峰會的全家福合影。"></div><p align="center"><em>G20峰會的全家福合影。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80226938_605.jpg?w=1200&ssl=1&quality=75" alt="G20峰會的全家福合影。"></div><p align="center"><em>G20峰會的全家福合影。</em></p>
 
 G20峰會的全家福：德國總理梅爾茨站在第三排。 圖片來源： Jonathan Ernst/REUTERS
 
@@ -608,7 +568,7 @@ G20峰會的全家福：德國總理梅爾茨站在第三排。 圖片來源： 
 
 「這份協定帶來了兩大好處。首先，自由貿易總是會令雙方受益，並給雙方帶來繁榮。歐盟終於向世界人口第一大國打開了門戶：印度早已不再是發展中國家，而已經成了中國陰影之下的世界第六大經濟體。 德國 化工和機械製造行業獲得了一個巨大的銷售及加工市場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80236166_605.jpg&q=75" alt="歐盟領導人同印度總理莫迪在一起。（資料圖）"></div><p align="center"><em>歐盟領導人同印度總理莫迪在一起。（資料圖）</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80236166_605.jpg?w=1200&ssl=1&quality=75" alt="歐盟領導人同印度總理莫迪在一起。（資料圖）"></div><p align="center"><em>歐盟領導人同印度總理莫迪在一起。（資料圖）</em></p>
 
 萊茵郵報：歐盟印度自由貿易協定 - 送給歐洲經濟的聖誕大禮 圖片來源： Manish Swarup/AP Photo/dpa/picture alliance
 
@@ -632,7 +592,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《南德意志報》評論指出，G20峰會上，中國黨和國家領導人習近平就中歐貿易失衡問題所做出的善意表述，也折射出了中國對歐洲市場的依賴。《法蘭克福匯報》評論指出，對人工智慧的發展和管控來說，邁阿密峰會無疑是一場災難。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80214898_605.jpg&q=75" alt="12月13日，歐中領導人在G20峰會前夕舉行會晤。"></div><p align="center"><em>12月13日，歐中領導人在G20峰會前夕舉行會晤。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80214898_605.jpg?w=1200&ssl=1&quality=75" alt="12月13日，歐中領導人在G20峰會前夕舉行會晤。"></div><p align="center"><em>12月13日，歐中領導人在G20峰會前夕舉行會晤。</em></p>
 
 德語媒體：中國真是幫助歐洲走出困境的夥伴？ 圖片來源： Xie Huanchi/Xinhua/picture alliance
 
@@ -640,7 +600,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 因為平衡和平衡之間也是有區別的。習近平是要實現所謂『動態平衡』，即不是通過限制出口，而是通過擴大貿易來實現平衡。其背後的如意算盤是：中國人今後會購買更多的歐洲產品，而並非北京限制對歐出口。果然如此， 貿易失衡 的問題當然能得到解決。但問題卻在於，沒有任何跡象顯示，中國人會突然萌生出對歐洲產品的消費熱情。 今年第三季度，歐洲對華貿易逆差再創新高，達到了1140億歐元。過去的兩年半時間裡，歐中貿易逆差增加了近四分之三：中國對歐出口增加了三分之一，而歐洲對華出口則下降了12%以上。這一狀況同一個困擾中國政府已經多年的問題密切相關，而在邁阿密，習近平又再度向歐洲人承諾會去解決這一問題： 中國國內消費 的極度疲軟。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68722189_605.jpg&q=75" alt="2024年2月，第一艘「比亞迪」號抵達德國布萊梅港。"></div><p align="center"><em>2024年2月，第一艘「比亞迪」號抵達德國布萊梅港。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/68722189_605.jpg?w=1200&ssl=1&quality=75" alt="2024年2月，第一艘「比亞迪」號抵達德國布萊梅港。"></div><p align="center"><em>2024年2月，第一艘「比亞迪」號抵達德國布萊梅港。</em></p>
 
 源源不斷運抵歐洲的中國電動車。 圖片來源： Lars Penning/dpa/picture alliance
 
@@ -676,7 +636,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《新蘇黎世報》評論稱，邁阿密舉行的G20峰會上，歐洲人再度感受到了自身影響力的侷限。無論俄烏戰爭，還是歐中貿易，歐洲代表都未能取得進展。《法蘭克福匯報》評論稱，德國選擇黨政治人物前助理充當中國間諜而被判刑，絕非偶然事件，而是德國選擇黨迷戀威權政治的必然結果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80226991_605.jpg&q=75" alt="G20峰會的全家福"></div><p align="center"><em>G20峰會的全家福</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80226991_605.jpg?w=1200&ssl=1&quality=75" alt="G20峰會的全家福"></div><p align="center"><em>G20峰會的全家福</em></p>
 
 德語媒體：G20峰會 歐洲人只能充當配角 圖片來源： Mandel Ngan/AFP
 
@@ -692,7 +652,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 「對於川普来說，烏克蘭問題根本不值得在G20峰會上進行單獨討論。馬克宏曾發出邀請烏克蘭總統澤倫斯基以嘉賓身份出席峰會的呼籲，但川普却對此不予理會。川普显然更熱衷於經濟增長和放鬆監管的話題。與此同時，他還安排俄羅斯總統普丁在周一發表影片講話。這一切也令歐洲代表陷入了兩難境地：是該保持沉默？還是應當大聲抗議？他們最終決定不進行抵制，而是在 普丁講話 時留在了會議現場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80226123_605.jpg&q=75" alt="12月14日，德國總理梅爾茨和土耳其總統艾爾多安在G20峰會上。"></div><p align="center"><em>12月14日，德國總理梅爾茨和土耳其總統艾爾多安在G20峰會上。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80226123_605.jpg?w=1200&ssl=1&quality=75" alt="12月14日，德國總理梅爾茨和土耳其總統艾爾多安在G20峰會上。"></div><p align="center"><em>12月14日，德國總理梅爾茨和土耳其總統艾爾多安在G20峰會上。</em></p>
 
 德國總理梅爾茨在G20峰會上。 圖片來源： Julia Demaree Nikhinson/AP Photo/dpa/picture alliance
 
@@ -722,7 +682,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《法蘭克福匯報》評論指出，國會聽證活動之後，黃仁勳的婚外情正在演變成圍繞白宮的嚴重政治醜聞，甚至有可能會觸發針對川普总統的彈劾程序。《新蘇黎世報》評論稱，G20期間的川習會或許會延長中美貿易休戰期，但英偉達事件卻給兩國貿易關係增添了新的變數。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75070893_605.jpg&q=75" alt="2025年4月30日，川普和黃仁勳在白宮的一次活動上。"></div><p align="center"><em>2025年4月30日，川普和黃仁勳在白宮的一次活動上。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/75070893_605.jpg?w=1200&ssl=1&quality=75" alt="2025年4月30日，川普和黃仁勳在白宮的一次活動上。"></div><p align="center"><em>2025年4月30日，川普和黃仁勳在白宮的一次活動上。</em></p>
 
 德語媒體：英偉達會成為川普的噩夢嗎？ 圖片來源： Joyce N. Boghosian/White House/ZUMA/picture alliance
 
@@ -738,7 +698,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 G20峰會期間，中美領導人將再度舉行面對面的會晤。《新蘇黎世報》評論指出，這已經是 川普 總統今年第四次會晤中國領導人習近平，會晤次數已經超過了其前任拜登整個總統任期內與習近平會晤的總和，但這一切並不能掩蓋中美關係的緊張程度：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79987722_605.jpg&q=75" alt="中美領導人在深圳亞太經合組織峰會期間。"></div><p align="center"><em>中美領導人在深圳亞太經合組織峰會期間。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79987722_605.jpg?w=1200&ssl=1&quality=75" alt="中美領導人在深圳亞太經合組織峰會期間。"></div><p align="center"><em>中美領導人在深圳亞太經合組織峰會期間。</em></p>
 
 新蘇黎世報：習近平也不希望再度引爆中美貿易戰。 圖片來源： Doug Mills/REUTERS
 
@@ -764,7 +724,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 台灣九合一選舉結束兩天後，國民黨副主席張榮恭赴北京會見國台辦主任宋濤。有評論指出，這是國共的默契：臨近選舉，國民黨收起親中言行；選戰激烈時以認知作戰醜化對手；投完票，再回到「統一大勢不可阻擋」的主旋律。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76687108_605.jpg&q=75" alt="圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手"></div><p align="center"><em>圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/76687108_605.jpg?w=1200&ssl=1&quality=75" alt="圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手"></div><p align="center"><em>圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手</em></p>
 
 台灣《鏡報》論壇一篇專欄文章稱，國民黨這張兩岸牌「打得越來越謹慎，算計得更細致」，手法則很簡單——「只要遇到選舉，國民黨就『暫時』不訪中也不表態親中，投完票後，再肆無忌憚的前往北京」。圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手 圖片來源： Lu Chia-jung/Central News Agency/AFP
 
@@ -810,7 +770,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 華人廚師梁傑財在紐約地鐵遇襲身亡。川普称為此給習近平打了電話，中方不予確認；他罵少年嫌疑人是「禽獸」，北京則操弄此類案件的輿論宣傳。時事評論作家長平指出，兩種反應都是對移民尊嚴的又一次冒犯，同在紐約遇害的按摩女工黃少玲則幾乎無人提起。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80152330_605.jpg&q=75" alt="2026年12月5日，示威者在紐約布魯克林卡德曼廣場（Cadman Plaza）集會，隨後遊行穿過布魯克林大橋前往市政廳，聲援在該市街頭和地鐵中遭受暴力侵害的受害者。"></div><p align="center"><em>2026年12月5日，示威者在紐約布魯克林卡德曼廣場（Cadman Plaza）集會，隨後遊行穿過布魯克林大橋前往市政廳，聲援在該市街頭和地鐵中遭受暴力侵害的受害者。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80152330_605.jpg?w=1200&ssl=1&quality=75" alt="2026年12月5日，示威者在紐約布魯克林卡德曼廣場（Cadman Plaza）集會，隨後遊行穿過布魯克林大橋前往市政廳，聲援在該市街頭和地鐵中遭受暴力侵害的受害者。"></div><p align="center"><em>2026年12月5日，示威者在紐約布魯克林卡德曼廣場（Cadman Plaza）集會，隨後遊行穿過布魯克林大橋前往市政廳，聲援在該市街頭和地鐵中遭受暴力侵害的受害者。</em></p>
 
 上周六（12月5日），約一萬人遊行走過布魯克林大橋。梁傑財的表弟吳吉明（Jimmy Wu）在集會上說：「我們不要仇恨。我們要愛。我們要正義。」 圖片來源： Xavier Diaz/AdMedia/picture alliance
 
@@ -866,7 +826,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 11月30日， 一名20歲的中國留學生在東京JR馬喰町站把一名素不相識的19歲女大學生推下站台 ，致其被列車撞死。日本檢方考慮作精神鑑定。東京都知事小池百合子表示，「那個國家從早到晚都在播放抗日電影」。12月7日，外交部發言人毛寧回應：日方個別人「以偏概全、操弄輿論、挑動仇恨」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80125254_605.jpg&q=75" alt="11月30日晚7時前不久，東京中央區JR馬喰町站站台上，一名女子被站在身後的男子推下軌道。警視廳以涉嫌殺人未遂為由，當場逮捕了一名就讀於日本語言學校的20歲中國籍男子。"></div><p align="center"><em>11月30日晚7時前不久，東京中央區JR馬喰町站站台上，一名女子被站在身後的男子推下軌道。警視廳以涉嫌殺人未遂為由，當場逮捕了一名就讀於日本語言學校的20歲中國籍男子。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80125254_605.jpg?w=1200&ssl=1&quality=75" alt="11月30日晚7時前不久，東京中央區JR馬喰町站站台上，一名女子被站在身後的男子推下軌道。警視廳以涉嫌殺人未遂為由，當場逮捕了一名就讀於日本語言學校的20歲中國籍男子。"></div><p align="center"><em>11月30日晚7時前不久，東京中央區JR馬喰町站站台上，一名女子被站在身後的男子推下軌道。警視廳以涉嫌殺人未遂為由，當場逮捕了一名就讀於日本語言學校的20歲中國籍男子。</em></p>
 
 2026年12月2日，東京中央區JR馬喰町站（Bakurocho）入口附近擺放著許多悼念花束。 圖片來源： Tetsu Joko/AP Photo/picture alliance
 
@@ -1242,49 +1202,37 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 
 ---
-### G20峰會之際 北韓接連試射導彈 是在向誰釋放訊號？
+### 罕見互動：高市早苗與習近平交談約90秒
 
-*2026-12-16 10:08｜德正*
+*2026-12-16 11:53｜德正*
 
-韓國軍方表示，北韓周三發射了包括近距離彈道導彈在內的多枚飛行物。這是一周多來的第三次。就在前一天，平壤剛剛宣佈進一步加強核力量的計畫，並警告將日本的遠程武器部署點列為重點軍事目標。接連試射導彈，究竟在釋放什麼訊號？
+G20峰會第二天，日本首相高市早苗主動走向中國國家主席習近平，並與他進行了約90秒的面對面交談。這是高市早苗發表「台灣有事」言論一年多來，兩國領導人罕見的一次交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80188340_605.jpg&q=75" alt="圖為韓國電視台針對北韓12月9日發射彈道導彈的報導"></div><p align="center"><em>圖為韓國電視台針對北韓12月9日發射彈道導彈的報導</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80229722_605.jpg?w=1200&ssl=1&quality=75" alt="高市早苗與習近平握手"></div><p align="center"><em>高市早苗與習近平握手</em></p>
 
-這是北韓短短一周多時間內，第三次進行彈道導彈發射活動。圖為韓國電視台針對北韓12月9日發射彈道導彈的報導 圖片來源： Ahn Young-joon/AP Photo/picture alliance
+12月14日的G20峰會首次全體會議開始前，高市早苗與習近平握手 圖片來源： Kaname Yoneyama/AP Photo/picture alliance
 
-（德國之聲中文網） 韓國 聯合參謀本部在一份聲明中稱，韓國軍方監測到北韓於當地時間12月16日下午4:20左右從平安北道定州地區向黃海方向發射了「多枚飛行物，其中包括至少一枚近距離彈道導彈」。
+（德國之聲中文網）G20峰會第二天（12月15日）議程開始前， 日本 首相高市早苗走向正與英國首相伯納姆、德國總理梅爾茨等多名與會者站著交談的中國國家主席習近平，並與他進行了約90秒的交談。
 
-這是 北韓 在短短一周多時間內，第三次進行彈道導彈發射活動。
+畫面顯示，高市早苗滿臉笑容，習近平通過手勢和肢體語言作出了回應，中國外交部長王毅及雙方譯員也在場。這是自2025年11月 高市早苗發表「台灣有事」言論 導致 兩國關係跌入低谷 以來，習近平和高市早苗之間最長的一次交流。
 
-韓國聯合參謀本部表示，韓、美、日三國正就此次發射密切共享情報，保持戒備，以應對可能發生的後續發射活動。
+據《日本時報》報導，此前一天，即G20峰會首次全體會議開始前，高市早苗就曾隔著英國首相伯納姆與習近平握手，並就甘肅省地震表達了「深切慰問」。在11月18日和19日深圳舉行的亞太經濟合作組織（APEC）峰會上， 高市早苗遭到中國方面的冷遇 。她雖然 與習近平兩度握手 ，並主動寒暄，但習近平只微笑或點頭，沒有開口回應。
 
-儘管長期受到聯合國制裁，平壤仍持續發展核武器，並多次宣稱其擁核地位是永久且不可逆轉的。
+據日本共同社報導，高市早苗在邁阿密舉行的面向日本國內外記者的記者會上透露，她在與習近平的交談中首先表達了再次見到他的喜悅之情，並就中國發生的地震表達了慰問，詢問是否需要日本提供援助，習近平對日方的慰問表示感謝，並介紹了災害應對情況。
 
-北韓周二剛剛表示，計畫調整其核戰略態勢，以應對其所稱的來自美國、韓國和日本日益增長的軍事威脅。
+報導稱，高市早苗沒有說明習近平是否對日本的援助提議作出肯定答覆。就日中關係發展，高市早苗表示，「希望在全面推進戰略互惠關係的同時，就共同的課題進行溝通，為維護彼此國家利益推進對話，構筑建設性且穩定的關係。」
 
-法新社的報導指出，在此之前，平壤表示將把日本的遠程武器部署點列為重點軍事目標，並指責東京試圖擴大其「先發制人」的打擊能力。
+中國官媒未報導高市早苗與習近平的最新互動。鑑於中日兩國政府已基本凍結高層對話一年多，值得觀察的訊號是，此次互動是否能推動雙方官員復工作層面的接觸。過去13個月裡，日中雙邊關係急劇惡化；中國不僅 發布了針對日本的全面旅行警示 ，還嚴格限制了關鍵礦產的出口。
 
-儘管莫斯科方面警告將採取「反制措施」，日本近期仍在鄰近俄羅斯的北海道部署了遠程導彈。 俄羅斯是北韓除中國以外的另一個重要盟友。
+高市早苗在12月14日措辭強硬的開場發言中，不點名地批評了中國的一些貿易和安全政策，包括以武力脅迫單方面改變現狀、過度補貼、不公平貿易以及任意限制關鍵礦產的出口等。
 
-面對包括北韓核計畫在內的地區安全威脅， 日本近年來逐步調整其傳統的防衛政策，加強軍事能力建設。 上周，東京公佈了一項支出計畫，旨在五年內將年度國防預算提高至國內生產總值（GDP）的3%。
+她說：「任何企圖以武力或脅迫手段單方面改變現狀的行為，在世界任何地方都絕不能容忍。」在談及供應鏈問題時，高市早苗強調：「針對關鍵礦產實施隨意的出口限制，威脅到了對全球經濟發展至關重要的供應鏈。」 她還指出，非市場導向的政策與做法造成了 產能過剩 ，並加劇了全球失衡；國際社會必須協調一致，共同應對這些問題。高市早苗還談到，日本將進一步推進其「自由開放的印太」願景，並致力於在經濟安全領域深化與其他國家的合作。
 
-中國也對日本部署遠程導彈的舉動表示「嚴重關切」，稱這「再次暴露日本『再軍事化』的動向」。
+現場畫面顯示，高市早苗發言時， 習近平 表情嚴肅。
 
-延伸閱讀： 金正恩訪華剛結束 北韓發射多枚彈道導彈
+英國《金融時報》援引位於東京的天普大學（Temple University）當代亞洲研究所聯席所長羅伯特‧杜賈裡克（Robert Dujarric）的話指出，儘管日本方面或許希望緩和緊張局勢，但不清楚中國領導人習近平是否也有此意願。杜賈裡克表示，歷任日本首相通常都傾向於維持 兩國關係 的平穩，畢竟雙方在貿易和商業領域有著廣泛的聯繫，考慮到美國總統川普可能在不咨詢盟友日本的情況下與中國達成貿易協議，高市或許會感到壓力格外沉重。
 
-上周，北韓連續兩天發射彈道導彈。有分析人士認為， 此舉旨在二十國集團（G20）峰會召開前吸引國際社會的關注。
-
-美國總統川普本周在佛羅里達州會見了包括中國國家主席習近平在內的主要經濟體領導人。據中國官媒報導，川普与習近平在佛羅里達州會晤期間，就日本、朝鮮半島等議題交換了意見。
-
-同樣與會G20的韓國總統李在明表示，北韓和美國領導人都「感到有必要」再次會晤，同時他呼籲平壤暫停其核活動。
-
-美韓上周剛就北韓核問題舉行過會晤（「核磋商小組」第七次會議）。在會上，雙方重申了促使北韓放棄核武器的目標。
-
-本周二，北韓高級官員金正植表示，此次會晤「為加速我們的核活動提供了進一步的推動力，並再次凸顯了其必要性和緊迫性」，並再次強調北韓要「加強國家核力量」。
-
-在川普的首個總統任期內，他曾與 北韓領導人金正恩 三次會晤。不過，自2019年雙方在河內舉行的峰會未能達成協議後，平壤加快了其核計畫的推進。
-
-國際原子能機構總幹事格羅西（Rafael Grossi）近期表示， 北韓的核武庫規模 正逼近100枚，且擴張速度「非常快」。
+杜賈裡克說：「但從習近平的角度來看……我不確定他對日本表現出緩和姿態能帶來多少好處。他正在塑造一個強大而偉大的中國形象，因此，這場爭端何時結束，答案在北京，而不在東京。」
 
 ---
 
@@ -1300,7 +1248,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 「出來以後我有很強烈的使命感，我不能夠讓這個苦白受了。」華裔澳洲記者成蕾近日出版回憶錄，詳述她從官媒主播淪為階下囚，在中國被關押1154天的經歷。她接受DW專訪，細談她對女性、身體與自由的獄中覺察。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80186134_605.jpg&q=75" alt="成蕾2026年11月底在台北宣傳新書時接受DW專訪。"></div><p align="center"><em>成蕾2026年11月底在台北宣傳新書時接受DW專訪。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80186134_605.jpg?w=1200&ssl=1&quality=75" alt="成蕾2026年11月底在台北宣傳新書時接受DW專訪。"></div><p align="center"><em>成蕾2026年11月底在台北宣傳新書時接受DW專訪。</em></p>
 
 成蕾在中國從事新聞工作將近20年，她以央視英語財經節目主播的身份聞名，2020年遭到中國國安抓捕，失去自由1154天。 圖片來源： DW
 
@@ -1332,7 +1280,7 @@ DW：人怎麼介紹自己是很有意思的觀察。你在國安看守所沒有
 
 當你能夠一點、一點用你找到的這個自我來充實生活的時候，你就找到了與痛苦並存，並帶有悲憫的一種平靜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80195986_605.jpg&q=75" alt="1984年成蕾父親即將前往澳洲做訪問學者，成蕾與父親、奶奶合照。"></div><p align="center"><em>1984年成蕾父親即將前往澳洲做訪問學者，成蕾與父親、奶奶合照。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80195986_605.jpg?w=1200&ssl=1&quality=75" alt="1984年成蕾父親即將前往澳洲做訪問學者，成蕾與父親、奶奶合照。"></div><p align="center"><em>1984年成蕾父親即將前往澳洲做訪問學者，成蕾與父親、奶奶合照。</em></p>
 
 成蕾出生中國，10歲跟家人移居澳洲，千禧年後又回到中國進入新聞業。她認為自己在語言及文化方面，有著「雙重人格」。 圖片來源： Cheng Lei
 
@@ -1348,7 +1296,7 @@ DW：可不可以解釋一下「指居」的時候，你的作息是什麼？
 
 還有一個我記得眉毛長得很好看的警衛，她說：「我看過你節目。」我說：「那現在你可以看我直播，上廁所睡覺了」（笑）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F61312332_605.jpg&q=75" alt="2022年3月31日，澳洲駐華大使館人員走過北京市第二中級人民法院，澳籍華裔記者成蕾的案件將於當日在此閉門審理。"></div><p align="center"><em>2022年3月31日，澳洲駐華大使館人員走過北京市第二中級人民法院，澳籍華裔記者成蕾的案件將於當日在此閉門審理。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/61312332_605.jpg?w=1200&ssl=1&quality=75" alt="2022年3月31日，澳洲駐華大使館人員走過北京市第二中級人民法院，澳籍華裔記者成蕾的案件將於當日在此閉門審理。"></div><p align="center"><em>2022年3月31日，澳洲駐華大使館人員走過北京市第二中級人民法院，澳籍華裔記者成蕾的案件將於當日在此閉門審理。</em></p>
 
 成蕾被捕前不久，中澳關係因為澳方呼籲調查新冠疫情起源，正處於歷史谷底。輿論廣泛將成蕾事件視為中國「人質外交」的典型案例，中國則否認這項說法。 圖片來源： Noel Celis/AFP/Getty Images
 
@@ -1398,7 +1346,7 @@ DW：他們一個班是4個小時，24小時在輪值？
 
 成蕾： 對。他們一天要看我需要6組人，還有攝像頭。所以國安的錢真的很多，我們也是在創造就業（笑）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80195999_605.jpg&q=75" alt="成蕾與女兒合照。"></div><p align="center"><em>成蕾與女兒合照。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80195999_605.jpg?w=1200&ssl=1&quality=75" alt="成蕾與女兒合照。"></div><p align="center"><em>成蕾與女兒合照。</em></p>
 
 「我一定要讓他們看到媽媽沒有垮，媽媽沒有瘋。」成蕾在獄中最牽掛的是她的孩子們。 圖片來源： Cheng Lei
 
@@ -1420,7 +1368,7 @@ DW：你長期在中國做新聞，CGTN事實上是中國的官媒，你提到�
 
 我所感受到的，更多的是因為貿易戰導致財經領域被政治化。以前我覺得中國企業、外國企業、中國業績、外國業績，經濟數據基本上是客觀的，因為你經濟增長了10%，你說他經濟增長不好嗎？或者是反的也是一樣的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F67073836_605.jpg&q=75" alt="這張由澳洲外交貿易部提供的照片攝於2023年10月11日，成蕾（右）與澳洲外交部長黃英賢（Penny Wong）在墨爾本機場合影。成蕾在中國遭關押三年後返回澳洲。"></div><p align="center"><em>這張由澳洲外交貿易部提供的照片攝於2023年10月11日，成蕾（右）與澳洲外交部長黃英賢（Penny Wong）在墨爾本機場合影。成蕾在中國遭關押三年後返回澳洲。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/67073836_605.jpg?w=1200&ssl=1&quality=75" alt="這張由澳洲外交貿易部提供的照片攝於2023年10月11日，成蕾（右）與澳洲外交部長黃英賢（Penny Wong）在墨爾本機場合影。成蕾在中國遭關押三年後返回澳洲。"></div><p align="center"><em>這張由澳洲外交貿易部提供的照片攝於2023年10月11日，成蕾（右）與澳洲外交部長黃英賢（Penny Wong）在墨爾本機場合影。成蕾在中國遭關押三年後返回澳洲。</em></p>
 
 在失去自由1154天後，成蕾2023年10月獲釋並遭驅逐出境。她回到澳洲，繼續從事新聞工作。 圖片來源： Sarah Hodges/DFAT/AP/picture alliance
 
@@ -1462,7 +1410,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 韓國國會請願網站上的一項呼籲終止對中國人免簽政策的倡議，已徵集到超過5萬人聯署。請願者提出這一要求的理由是保障韓國社會的安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65288237_605.jpg&q=75" alt="首爾仁川機場大廳"></div><p align="center"><em>首爾仁川機場大廳</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/65288237_605.jpg?w=1200&ssl=1&quality=75" alt="首爾仁川機場大廳"></div><p align="center"><em>首爾仁川機場大廳</em></p>
 
 請願者認為，韓國外國人數量增加導致民眾對治安的擔憂升高 圖片來源： Kim Jae-Hwan/ZUMA Wire/imago images
 
@@ -1484,7 +1432,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 相關請願認為，韓國有必要重新評估中國團體遊客免簽政策，並加強外國人在入境前的身份及犯罪風險審查，並進一步加強國際犯罪訊息共享合作。對於有犯罪記錄的外國人，應進一步收緊入境管理措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74223300_605.jpg&q=75" alt="掛有中文招牌的店鋪"></div><p align="center"><em>掛有中文招牌的店鋪</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/74223300_605.jpg?w=1200&ssl=1&quality=75" alt="掛有中文招牌的店鋪"></div><p align="center"><em>掛有中文招牌的店鋪</em></p>
 
 在濟州隨處可見專為中國遊客開設的商鋪 圖片來源： Don Huh/DW
 
@@ -1512,7 +1460,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 知名藝術家艾未未在中國曾被秘密拘押81天。但在德國電視一台一檔時政脫口秀節目中，他表示，自己希望回到中國生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F66843606_605.jpg&q=75" alt="艾未未"></div><p align="center"><em>艾未未</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/66843606_605.jpg?w=1200&ssl=1&quality=75" alt="艾未未"></div><p align="center"><em>艾未未</em></p>
 
 （資料圖片）艾未未：「是的，我想念中國，即使我在那裡受到如此糟糕的對待。」 圖片來源： :Justin Ng/Avalon/Photoshot/picture alliance / Photoshot
 
@@ -1540,7 +1488,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 以為在拍電影，沒想到是親身上戰場！煙火連天、紅旗漫卷，法新社記者在貴州婁山關體驗一次「沉浸式」長征戰役，到底有多震撼？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78255431_605.jpg&q=75" alt="中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。"></div><p align="center"><em>中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/78255431_605.jpg?w=1200&ssl=1&quality=75" alt="中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。"></div><p align="center"><em>中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。</em></p>
 
 中國西南部貴州省的婁山關「紅色旅遊景點」再現昔日戰場 圖片來源： Jade Gao/AFP
 
@@ -1570,7 +1518,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 知情人士稱，英偉達已通知中國客戶，暫停交付四款符合美國出口管制的人工智慧晶片，並取消原定12月小批量出貨的新款RTX Pro 5500。這標誌著英偉達對華戰略大逆轉。英偉達及黃仁勳正面臨美國兩黨的嚴格審查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73594974_605.jpg&q=75" alt="圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/73594974_605.jpg?w=1200&ssl=1&quality=75" alt="圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
 
 騰訊總裁劉熾平說，美國限制中國企業使用海外先進算力的新規「讓中國所有人都倒退了」。圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。 圖片來源： Imaginechina/Sipa USA/picture alliance
 
@@ -1584,7 +1532,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 知情人士還說，英偉達也已告知客戶，取消原定12月對新開發的RTX Pro 5500進行的小批量出貨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79933740_605.jpg&q=75" alt="有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79933740_605.jpg?w=1200&ssl=1&quality=75" alt="有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
 
 有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。美國當局已就Megaspeed可能違反出口管制展開調查。 資料圖片 圖片來源： TVBS/dpa/picture alliance
 
@@ -1978,7 +1926,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 騰訊總裁劉熾平說，美國限制中國企業使用海外先進算力的新規「讓中國所有人都倒退了」。知情人士透露，騰訊、阿里巴巴和字節跳動正把2027年部分英偉達預算轉向國產晶片，但國內產能跟不上需求，中國雲服務商的人工智慧投資預計將放緩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73594974_605.jpg&q=75" alt="2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。"></div><p align="center"><em>2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
+<div align="center"><img src="https://i3.wp.com/static.dw.com/image/73594974_605.jpg?w=1200&ssl=1&quality=75" alt="2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。"></div><p align="center"><em>2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
 
 騰訊總裁劉熾平在談到美國新規時說：「這讓中國所有人都倒退了。」圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。 圖片來源： Imaginechina/Sipa USA/picture alliance
 
