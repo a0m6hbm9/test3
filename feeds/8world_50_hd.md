@@ -40,6 +40,8 @@
 
 有意参与的公众可联络组织，并在这个星期天到巴西立11街第113座的组屋底层集合。活动时间为早上9点到下午4点。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：白沙、巴西立、pasir ris、火患、囤积、义工
 
 
@@ -130,6 +132,8 @@
 
 不过，峰会宣言只支持各国在维护国家主权的前提下，就新兴科技展开自愿合作，并没有采纳卡尼成立科技稳定理事会的建议。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：网络攻击、cyberattack、黑客、应急准备、加拿大
 
 
@@ -163,6 +167,8 @@
 国务院发言人皮戈特（Tommy Pigott）接受福克斯新闻节目访问时说，全球各地都有人在设法入侵每个政府和企业的系统，国务院也一直在适应新的威胁。
 
 如果美国国务院证实被黑客入侵，这将是国务院两个星期内第二次被报道受网络攻击。本月较早时，美国全国广播公司NBC曾报道，美国大使馆使用的一个美国国务院付款工具被入侵。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：安全事故、cyberattack、网络攻击、美国
 
@@ -258,6 +264,8 @@
 
 韩国天团防弹少年团（BTS）这几天在新加坡办演唱会，掀起一股追星热潮！就连国务资政李显龙的社交媒体账号上也发布演唱会的一段视频，引发网民揣测，资政会不会也是BTS粉。 昨晚（17日）是BTS在我国开唱的第一晚，李资政的社交媒体Facebook专页就发出一段23秒的演唱会现场视频，掀起网友热议。 画面中，现场灯光闪烁，BTS在台上载歌载舞，粉丝们兴奋地挥舞着应援灯牌，现场气氛相当热烈。 不过，比起精彩的演出，更吸引网民目光的，却是视频中的一句字幕： “这里没人知道我是李显龙专页的管理员。” 帖文则写道：“国务资政李显龙目前在休假。-管理员” 这番俏皮的发文随即引来大批网民留言，纷纷猜测这位神秘管理员的真实身份，还有人怀疑，发文的该不会就是李资政本人吧？ 有网民直接留言： "李显龙，这明明就是你本人，不是什么管理员啦！哈哈哈哈！" 另一位网友更是神补刀： "现在我们终于知道谁才是真正的管理员了！" 更有网友开玩笑说： "哇！李显龙放假，你（管理员）也跟着放假啊？" 还有网民幽默说道： "李资政也是ARMY（BTS粉丝昵称）！Swee lah！" 还有人大胆猜测： "李资政我们知道是您，您与夫人正在享受演唱会对吧?" 这段视频上载短短七个小时，就已经累积超过4000多个点赞，留言和转发次数也破百。 李资政是在六天前，通过社交媒体宣布自己将会休假到年底。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：李显龙、国务资政、Lee Hsien Loong
 
 
@@ -283,6 +291,8 @@
 女巴士车长因提醒男乘客付车资而遭到对方拳打，全国交通工友联合会（NTWU）严厉谴责这起事件，强调绝不容忍任何针对公共交通从业人员的暴力行为。 全国交通工友联合会也在昨天（17日）的Facebook发文中表示，他们对这起事件深感不安。那本来是女车长的平凡工作日，却以疼痛收场。 “这样的行为绝不可接受，也不应被容忍。” 联合会重申，巴士车长尽心为乘客提供服务，确保我国公共交通顺畅运作，理应受到尊重，安全也应得到保障。这是所有劳动者在工作场所都应享有的基本权益。 “我们呼吁所有乘客以耐心、友善和尊重的态度对待交通从业人员。任何不满或意见分歧，都不能成为辱骂他人或施暴的理由。” 《8视界新闻网》早前报道，一名新捷运女车长提醒男乘客支付车资，没想到却遭对方辱骂和袭击，导致眼睛肿胀、牙齿缺了一角。女车长当时没有还手，而是立即联系控制中心寻求协助，警员到场后将涉事男乘客逮捕。 交通部长萧振祥也对此感到气愤，表示绝不容忍任何对公交人员的暴力行为，将对施暴者追究责任。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3DftMPXWV7&q=75" alt="女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：新捷运、新捷运巴士车长、女性巴士车长、公共交通从业员
 
@@ -368,6 +378,8 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 公众也可以上网提交对明年的愿望，获选寄语将在滨海湾一带展示。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：跨年倒数、滨海湾、Marina Bay、countdown
 
 
@@ -389,6 +401,8 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F28%2Fistock-176060450.jpg%3Fitok%3DT1UGEf7T&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 警方在全岛展开为期两个星期的反诈骗执法行动，共有239人因涉嫌参与诈骗或充当钱骡，正在协助警方调查。调查显示，他们涉及超过649起诈骗案，受害者据报共损失约330万元。 警方今天（17日）发文告说，网络指挥处和七个警署的警员在12月3日至16日展开联合执法行动。共有151名男子和88名女子协助调查，年龄介于16岁至79岁。他们涉嫌欺骗、洗钱或无照提供支付服务。 有关案件主要包括电子商务诈骗、网络钓鱼诈骗、求职诈骗、冒充政府官员诈骗及投资诈骗。 欺骗罪一旦罪成，可被判坐牢最长十年及罚款；洗钱罪一旦罪成，可被判坐牢最长十年、罚款最高50万元，或两者兼施。 无照经营支付服务业务者一旦罪成，可被判罚款最高12万5000元、坐牢最长三年，或两者兼施。 警方指出，诈骗分子、诈骗团伙成员或招募人员将面对至少六下、最多24下的强制鞭刑。 协助诈骗分子清洗诈骗所得、提供手机SIM卡或Singpass登录资料的钱骡，则可能被判最多12下鞭刑。 警方提醒，任何被发现与这类罪案有关的人士都将被追究责任。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：新加坡警察部队、SPF、钱骡、money mules、诈骗、scam
 
@@ -526,6 +540,8 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 在申请出入境准证时作出虚假申报者，一旦罪成可被判罚款最高4000元、监禁最长一年，或两者兼施。有关准证也可能被取消或撤销。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：移民与关卡局、签证、虚假申报、false declaration、visa
 
 
@@ -571,6 +587,8 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 他强调，绝不容忍任何针对公共交通工作人员的辱骂或暴力行为，任何作出这类行为的人都将被追究责任。
 
 “公共交通工作人员载送我们上班、上学，以及回家与家人团聚。他们也理应能够平安回家，与自己的家人团聚。”
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：新捷运、巴士车长、送院、萧振祥
 
@@ -734,6 +752,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 有多名网民留言称，涉事男子患有自闭症。《8视界新闻网》已向有关机构查询，以进一步了解情况。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：马来西亚、Malaysia、吉隆坡、Kuala Lumpur、地铁、性骚扰、sexual harassment、惯犯
 
 
@@ -776,6 +796,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 报道也指，这是该市的垃圾填埋场自 2024 年以来第三次重大火灾。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：马来西亚、Malaysia、沙巴、Sabah、垃圾填埋场、Landfill、火患、fire
 
 
@@ -803,6 +825,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 这意味，被视为2028年总统热门人选的莎拉将被解除副总统职务，并将被禁止竞选公职。
 
 莎拉并未出席今天（17日）的弹劾程序。她否认有任何不当行为，并形容这场弹劾审讯是“政治迫害”。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：弹劾案、菲律宾副总统莎拉、impeachment
 
@@ -880,6 +904,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 根据国际特赦组织印尼分会的数据，截至去年，印尼有超过500名死囚。去年有68人被判死刑，今年上半年则至少有14人，大部分涉及毒品罪行。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：印尼国会、死囚、处决
 
 
@@ -910,6 +936,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 预计，马国政府将耗资3860万令吉，或约1200万新元，提供佳节期间的过路费折扣。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：马国大道、highway、圣诞节、农历新年、开斋节、折扣
 
 
@@ -929,6 +957,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 ---
 
 马来西亚首相安华证实，近日确实有人企图通过所谓“戳穿屋顶”（Tebuk Atap）的方式推翻政府，但有关行动因未获得多数支持而失败。《星洲日报》报道，安华今天（17日）为全国公共服务改革大会主持开幕时指出，政府仍拥有人民赋予的委托，也还有约一年的任期，他不解为何有人企图在这个时候推翻政府。安华说，几天前再次有人企图通过“戳穿屋顶”的方式推翻政府，所幸有关政党内的大多数人都不认同这项行动。他也质疑，有关人士究竟是不认同政府推行的政策，认为政府未能充分落实施政议程，还是单纯为了争夺政权。安华说：“我们已经辛勤工作，历经各种曲折，究竟为何要推翻政府？”他指出，有关人士至今未交代企图推翻政府的原因。他强调，现任政府仍拥有人民赋予的委托，可继续推行施政议程及国家改革工作。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：马来西亚、Malaysia、推翻政府、戳穿屋顶、Tebuk Atap、安华、Anwar
 
@@ -1008,6 +1038,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 检讨结果也显示，当局有必要提升扫描设备以侦测毒品和非金属物质，在闭路电视监控系统中运用人工智能分析技术，进行人工检查，以及加强各机构之间的管理协调和情报共享。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：走私毒品、drug trafficking、drugs、马来西亚
 
 
@@ -1039,6 +1071,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 相比之下，以色列新任总理艾森科特明确将这类袭击定性为“犹太恐怖主义”。
 
 不过，新政府并没有改变扩建犹太定居点的政策。就在前一天，当局才批准在约旦河西岸的犹太定居点兴建超过3000个住宅单位。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：暴力行为、Violence、犹太人、约旦河西岸、以色列
 
@@ -1118,6 +1152,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 分析认为，新政策将进一步巩固美国作为全球汽车制造商首选投资目的地的地位。不过，有业界人士担心，过度保护美国汽车业，可能削弱车商的创新动力和竞争力。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：中国汽车、chinese car ban、禁令、美国
 
 
@@ -1190,6 +1226,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地区的内陆和山区尤其可能因降雪而出现交通受阻的情况，并敦促居民在周末来临之际关注最新天气信息。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：日本、Japan、东京、Tokyo、冬季、winter temperature、降雪、snow
 
 
@@ -1226,6 +1264,8 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 联合国教科文组织今年 3 月发布的《全球教育监测报告》显示，全球超过一半国家已对校园使用手机实施全国性限制，高于 2023 年的不到四分之一。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：英国、United Kingdom、孩童、children、智慧型手机、smartphone
 
 
@@ -1249,6 +1289,8 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 据报道，招聘运动共锁定多达20个国家的男士。而公司大费周章借助人工智能创建假的新闻网站、社媒账号和收据等，所幸记录显示至今只有一人被骗，完成了招聘程序。
 
 人工智能公司OpenAI称这是公司至今见到在技术层面上，最复杂的骗局。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：人工智能、招聘、recruitment
 
@@ -1279,6 +1321,8 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 不过央行行长警告，搬迁将损害央行的独立性和国际信誉。
 
 工会则表示若政府单方面决定搬迁，他们将发动罢工。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：抗议活动、韩国央行、首尔、世宗市
 
@@ -1311,6 +1355,8 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 鸿海表示，因这起案件已进入司法程序，现阶段不便进一步说明，但目前营运一切正常，并未受此事件影响。
 
 据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币万元（约万新元）。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：台湾、Taiwan、鸿海集团、鸿佰科技、英伟达、晶片、中国、China、香港、Hong Kong
 
@@ -1368,6 +1414,8 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 
 目前，武汉儿童医院的专科护理团队也通过远程指导，为当地医护人员提供技术支援，持续跟进男婴的康复情况。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：中国、wuhan、早产儿、先天性疾病、手术
 
 
@@ -1404,6 +1452,8 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 
 香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：个资外泄、personal information、information leaking、网络攻击、香港
 
 
@@ -1429,6 +1479,8 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
 
 外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：华春莹、新闻发言人、外交部、中国
 
@@ -1510,6 +1562,8 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 
 她坦言，三姐妹过去过于关注自己的生活和家庭，忽略了母亲的处境。她们不禁反思，如果当年能更坚决地劝母亲转行，并为她提供更稳定的经济支持，这场悲剧是否就有可能避免。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：性工作、卖淫、勒毙、单亲妈妈、中国
 
 
@@ -1547,6 +1601,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 检方指，广州华多通过上述方式控制欢聚集团，再通过新加坡的 JOYY 公司辗转投资 6 家公司，最终由注册在英属维京群岛的 TF 公司入主 SHOPLINE 。
 
 检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：台湾、Taiwan、起诉、中国、china investor
 
@@ -1588,6 +1644,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：河北、中国、China、Hebei
 
 
@@ -1617,6 +1675,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 另外，黄金交易所正研究如何以更低成本、更短时间，将黄金运往中国大陆提炼和提纯，再运回香港出售。
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：黄金、Gold、Hong Kong、香港
 
@@ -1666,6 +1726,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
 
@@ -1700,6 +1762,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 这名人士坦言，选举结束后，国民党的资金几乎已经耗尽。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：国民党、财务困境、薪水、郑丽文
 
 
@@ -1731,6 +1795,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 案件经过52天审讯后，陪审团一致裁定邝球和蔡天凤的前大伯邝港杰，并以七比一的多数票，裁定前夫邝港智罪成。
 
 法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：名媛蔡天凤碎尸案、谋杀罪、Murder、上诉、香港
 
@@ -1774,6 +1840,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 当酮体在血液中大量积聚，导致血液酸性增加，就可能引发酮症酸中毒。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：中国、china、女子、减肥、注射、中毒
 
 
@@ -1802,6 +1870,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：华尔街股市、Wall Street stock、stock market、美国
 
 
@@ -1823,5 +1893,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-502642453.jpg%3Fitok%3Dyv_S-zzS&q=75" alt="本地三大银行。（图：iStock）"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
 
 本地三大银行股今天（17日）齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。本地三大银行股自11月以来均明显回落，今天进一步下跌。星展集团股价早盘一度跌至58.90元，午后跌幅有所收窄，最终收报59.56元，全日下跌1.24元或2.04%。华侨银行股价早盘一度跌至24.14元，午后有所回升，但随后再次走低，最终收报24.18元，下跌0.57元或2.30%，是三家本地银行中跌幅最大的。大华银行股价早盘一度低见33.10元左右，随后小幅回升，闭市报33.25元，下跌0.75元或2.21%。本地股市今天也整体走低，海峡时报指数闭市报4687.85点，下跌66.95点，跌幅达1.41%。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：大华银行、UOB、华侨银行、OCBC、星展银行、DBS

@@ -1,3 +1,25 @@
+### 'Jewish Australians still at risk after Bondi attacks'
+
+*2026-12-18 10:23*
+
+An inquiry into last year's Bondi shootings cleared intelligence agencies from blame on Friday but said that Jewish...
+
+added by RTHK
+
+'Jewish Australians still at risk after Bondi attacks'
+
+2026-12-18 HKT 10:23
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882002_1_20261218100845.jpg?w=1200&ssl=1&quality=75" alt="An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters"></div>
+
+An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters
+
+An inquiry into last year's Bondi shootings cleared intelligence agencies from blame on Friday but said that Jewish Australians face a "significant and continuing" threat in a climate of antisemitism. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors – and dozens wounded when a father and son allegedly opened fire at a Jewish festival on Sydney's famous Bondi Beach last December. An elderly woman wounded in the attack died last month from complications, bringing the death toll to 16. The killings on a beach emblematic of Australians' love of the sea stirred widespread anger over the failure to shield Jewish Australians from harm. In the wake of the shooting, Prime Minister Anthony Albanese tasked a royal commission with investigating the killings and the circumstances surrounding them, as well as antisemitism in Australia and what could be done to strengthen social cohesion. The high-powered inquiry, led by former High Court Justice Virginia Bell, heard from hundreds of witnesses and received more than 20,000 submissions. On Friday, it found "no reasonable basis" to say intelligence failures led to the attack, but said there was an "enduring" threat to Jewish Australians. The report issued 74 recommendations including that all police forces in Australia establish an armed rapid response capacity and provide antisemitism training to officers. Albanese told journalists the report exposed the "scale of antisemitism" in Australia and promised to adopt its recommendations. After several long-running pro-Palestinian protests on Australian campuses in the wake of the Gaza conflict, the report recommended that universities take steps to ban protest encampments and exclude individuals not connected with campus life. "Acceptance of student protest as part of university life does not entail the right to camp on university property," it said, adding that campus activism had been linked with Jewish students and academics being abused and threatened. The Royal Commission also pointed to a "flawed" process that had led deceased shooter Sajid Akram to obtain a firearms license. New South Wales police "did not act with maximum effectiveness in determining to issue the firearms license to the deceased shooter," it said. Despite strong criticism from the Jewish community of coverage of Israel and Gaza by publicly funded broadcasters, the commission "did not find objective evidence to support a finding of bias or lack of balance". However, it pointed a finger at tech giants, with witnesses reporting "abhorrent antisemitic abuse" was widespread on social media. Facebook and Instagram owner Meta has weakened its policies on content removal, and trust and safety staff for the platforms "are typically not based in Australia and, as a general observation, their tolerance for extreme antisemitic content is high," it said. Although Australia was a world leader in seeking to regulate social media, effective enforcement is "a challenge that needs to be addressed", it added. The report recommended a licensing scheme "for persons responsible for an online service". Albanese also announced that the Australian Security and Intelligence Organisation (ASIO) will receive a AU$310 million funding boost to deal with new forms of radicalisation, including online threats. The commission urged Australian states that have rejected a national Gun Buy-Back Scheme announced by Albanese after the attack to accept it. New South Wales state has begun buying back weapons, but conservative rural lawmakers and the far-right party One Nation have campaigned against the scheme, with Queensland and the Northern Territory refusing to participate. The commissioner said reducing the number of weapons circulating is "an obvious and important preventative measure" but the scheme "depends on the cooperation of the states and territories". "The death toll in the eight minutes of terror at Bondi Beach on 14 December 2025 should give pause to Australians in other jurisdictions who question the need to adopt such measures," the report said. Albanese said the report showed the impact of high-powered weapons, causing the loss of life of 10 people in 29 seconds. He said it was "extraordinary" his government had been criticised by political opponents for seeking gun reform in the wake of the tragedy. (AFP)
+
+Edited by Nazvi Careem
+
+
+---
 ### 'Au Revoir': France-born pandas head to China
 
 *2026-12-18 08:21*
@@ -8,7 +30,7 @@ added by RTHK
 
 2026-12-18 HKT 08:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881989_1_20261218082108.jpg&q=75" alt="The departure of the two pandas was planned as part of a French-Chinese cooperation programme for the conservation of the species. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881989_1_20261218082108.jpg?w=1200&ssl=1&quality=75" alt="The departure of the two pandas was planned as part of a French-Chinese cooperation programme for the conservation of the species. Photo: Reuters"></div>
 
 The departure of the two pandas was planned as part of a French-Chinese cooperation programme for the conservation of the species. Photo: Reuters
 
@@ -28,7 +50,7 @@ US population growth slows as immigration slumps
 
 2026-12-18 HKT 08:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881968_1_20261218081301.jpg&q=75" alt="The decline in population growth the US comes amid the Trump administration's immigration crackdown. File photo: AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881968_1_20261218081301.jpg?w=1200&ssl=1&quality=75" alt="The decline in population growth the US comes amid the Trump administration's immigration crackdown. File photo: AFP"></div>
 
 The decline in population growth the US comes amid the Trump administration's immigration crackdown. File photo: AFP
 
@@ -48,7 +70,7 @@ Brighton punch ticket to Conference League last 16
 
 2026-12-18 HKT 08:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881980_1_20261218071001.jpg&q=75" alt="Brighton bypass February's two-legged knockout phase play-offs by finishing in the top eight. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881980_1_20261218071001.jpg?w=1200&ssl=1&quality=75" alt="Brighton bypass February's two-legged knockout phase play-offs by finishing in the top eight. Photo: Reuters"></div>
 
 Brighton bypass February's two-legged knockout phase play-offs by finishing in the top eight. Photo: Reuters
 
@@ -68,7 +90,7 @@ Everton crush Fleetwood to book League Cup semis spot
 
 2026-12-18 HKT 08:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881977_1_20261218064755.jpg&q=75" alt="Thierno Barry's second-half double fired Everton into their first domestic cup semi-final in a decade. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881977_1_20261218064755.jpg?w=1200&ssl=1&quality=75" alt="Thierno Barry's second-half double fired Everton into their first domestic cup semi-final in a decade. Photo: Reuters"></div>
 
 Thierno Barry's second-half double fired Everton into their first domestic cup semi-final in a decade. Photo: Reuters
 
@@ -88,11 +110,11 @@ Home release for teen girl in Jacky Liang case
 
 2026-12-18 HKT 07:57
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881984_1_20261218075709.jpg&q=75" alt="The 15-year-old girl charged in connection with the fatal attack on Jacky Liang will be allowed to live with her mother in Connecticut while she awaits trial. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881984_1_20261218075709.jpg?w=1200&ssl=1&quality=75" alt="The 15-year-old girl charged in connection with the fatal attack on Jacky Liang will be allowed to live with her mother in Connecticut while she awaits trial. Photo: Reuters"></div>
 
 The 15-year-old girl charged in connection with the fatal attack on Jacky Liang will be allowed to live with her mother in Connecticut while she awaits trial. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881984_2_20261218075709.jpg&q=75" alt="Protesters gathered outside the court to demand justice for the slain Chinese chef. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881984_2_20261218075709.jpg?w=1200&ssl=1&quality=75" alt="Protesters gathered outside the court to demand justice for the slain Chinese chef. Photo: Reuters"></div>
 
 Protesters gathered outside the court to demand justice for the slain Chinese chef. Photo: Reuters
 
@@ -112,7 +134,7 @@ No serious negotiations with US underway: Iran
 
 2026-12-18 HKT 07:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881983_1_20261218073918.jpg&q=75" alt="Iranian Foreign Minister Abbas Araghchi said it's up to Washington to end hostilities and return to diplomacy. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881983_1_20261218073918.jpg?w=1200&ssl=1&quality=75" alt="Iranian Foreign Minister Abbas Araghchi said it's up to Washington to end hostilities and return to diplomacy. File photo: Reuters"></div>
 
 Iranian Foreign Minister Abbas Araghchi said it's up to Washington to end hostilities and return to diplomacy. File photo: Reuters
 
@@ -132,7 +154,7 @@ India mine blast death toll rises to 36
 
 2026-12-18 HKT 07:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881961_1_20261218021533.jpg&q=75" alt="Anxious relatives have been camped outside the Chinakuri Colliery near Asansol, in West Bengal, since Sunday. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881961_1_20261218021533.jpg?w=1200&ssl=1&quality=75" alt="Anxious relatives have been camped outside the Chinakuri Colliery near Asansol, in West Bengal, since Sunday. Photo: Reuters"></div>
 
 Anxious relatives have been camped outside the Chinakuri Colliery near Asansol, in West Bengal, since Sunday. Photo: Reuters
 
@@ -152,7 +174,7 @@ UK PM sets out plan to abolish House of Lords
 
 2026-12-18 HKT 07:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881957_2_20261218071544.jpg&q=75" alt="UK Prime Minister Andy Burnham is proposing to abolish Parliament's unelected upper chamber and replace it with an elected senate. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881957_2_20261218071544.jpg?w=1200&ssl=1&quality=75" alt="UK Prime Minister Andy Burnham is proposing to abolish Parliament's unelected upper chamber and replace it with an elected senate. File photo: Reuters"></div>
 
 UK Prime Minister Andy Burnham is proposing to abolish Parliament's unelected upper chamber and replace it with an elected senate. File photo: Reuters
 
@@ -174,7 +196,7 @@ US Congress passes Chinese car ban
 
 2026-12-18 HKT 07:04
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881979_1_20261218070459.jpg&q=75" alt="The legislation effectively bans the importation of Chinese cars to the US until at least 2042. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881979_1_20261218070459.jpg?w=1200&ssl=1&quality=75" alt="The legislation effectively bans the importation of Chinese cars to the US until at least 2042. File photo: Reuters"></div>
 
 The legislation effectively bans the importation of Chinese cars to the US until at least 2042. File photo: Reuters
 
@@ -194,7 +216,7 @@ US commerce chief shifts blame over Nvidia chip sales
 
 2026-12-18 HKT 06:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881959_1_20261218065631.jpg&q=75" alt="US Commerce Secretary Howard Lutnick pushed back against senators who accused him of being lax on national security. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881959_1_20261218065631.jpg?w=1200&ssl=1&quality=75" alt="US Commerce Secretary Howard Lutnick pushed back against senators who accused him of being lax on national security. Photo: Reuters"></div>
 
 US Commerce Secretary Howard Lutnick pushed back against senators who accused him of being lax on national security. Photo: Reuters
 
@@ -214,7 +236,7 @@ Nvidia supercharges Wall Street surge
 
 2026-12-18 HKT 06:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881969_1_20261218055259.jpg&q=75" alt="The tech-rich Nasdaq surged more than four percent on Thursday, with Nvidia shares jumping nearly 12 percent. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881969_1_20261218055259.jpg?w=1200&ssl=1&quality=75" alt="The tech-rich Nasdaq surged more than four percent on Thursday, with Nvidia shares jumping nearly 12 percent. File photo: Reuters"></div>
 
 The tech-rich Nasdaq surged more than four percent on Thursday, with Nvidia shares jumping nearly 12 percent. File photo: Reuters
 
@@ -969,23 +991,3 @@ Evening News on TV32 - Dec 16
 - President Xi Jinping hails 2026 as a "historic and landmark year" in China-US relations. - Online school platform eClass says it will resume services on Friday after a cyberattack that affected dozens of schools. - Russia and Ukraine have exchanged 1,000 prisoners of war.
 
 Top stories for Wednesday, Dec 16, 2026
-
-
----
-### HK$3.3b Kai Tak transit system tender awarded
-
-*2026-12-16 19:22*
-
-added by RTHK
-
-HK$3.3b Kai Tak transit system tender awarded
-
-2026-12-16 HKT 19:22
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881780_1_20261216191941.jpg&q=75" alt="Roger Lee says a ride from the cruise terminal to Kai Tak MTR Station will cost about HK$6. Photo: RTHK"></div>
-
-Roger Lee says a ride from the cruise terminal to Kai Tak MTR Station will cost about HK$6. Photo: RTHK
-
-A joint venture between Sun Hung Kai Properties and Transport International Holdings, the parent company of Kowloon Motor Bus, has been awarded a HK$3.3 billion tender for the Kai Tak Smart and Green Mass Transit System. Spanning about 3.5 kilometres, the transit system will feature six elevated stations linking Kai Tak Cruise Terminal and Kai Tak MTR Station. It's expected to begin operations in 2031. The joint venture, Smart & Green Transit Holdings Limited, will be responsible for the financing, design, construction, operation and maintenance of the system. A ride from the cruise terminal to Kai Tak MTR Station will cost about HK$6, it said. The government signed a provisional agreement with the joint venture on Wednesday. Authorities will grant property development rights for three sites – one residential and two commercial plots – along the route to provide financial support for the project. Transport International Holdings managing director Roger Lee, who also serves as chief executive of the joint venture, said trains could run every two to five minutes during peak hours. "At the beginning, we will run with three-compartment trains. Each compartment can carry about 60 to 70 people, so each train can carry about 180 to 200 people. Service frequency can reach two to five minutes during peak hours and five to 10 minutes during non-peak hours," he said. The transit system will run from 6am to 1am daily. Lee also stressed the need to boost non-ticket revenue and attract more passengers early on. Secretary for Transport and Logistics Mable Chan said the government has three expectations for the winning consortium: to meticulously refine the project design to ensure maximum convenience for passengers; to maintain safe, high-quality and efficient construction progress; and to create synergy with other public transport services in the district. The minister added that the government will play a supervisory role and closely monitor both construction and operations.
-
-Edited by Edmond Fong

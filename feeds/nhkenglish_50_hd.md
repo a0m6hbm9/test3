@@ -56,7 +56,7 @@ US media outlets say authorities are investigating the case as a potential natio
 ---
 ### New Israeli PM Eisenkot to meet Trump on Tuesday
 
-*2026-12-18 10:37*
+*2026-12-18 11:34*
 
 Israel's new prime minister, Gadi Eisenkot, is expected to meet with US President Donald Trump in the United States next Tuesday. Attention is focused on whether the two leaders will be able to agree on how to deal with Iran.
 

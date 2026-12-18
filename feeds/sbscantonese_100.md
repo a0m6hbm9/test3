@@ -1,3 +1,11 @@
+### 昆州放寬「死火燈」使用規定
+
+*2026-12-18 13:13*
+
+昆州放寬「死火燈」使用規定，以提高道路安全。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS廣東話新聞 (2026 年 12 月 18 日)
 
 *2026-12-18 10:58*
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 *2026-12-07 18:57*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 多項福利金明年元旦起增加3.9%
-
-*2026-12-07 16:56*
-
-明年 1 月 1 日起，部份福利金將上調，近百萬人受惠。 #sbsaudiopodcast #sbscantonese #cantonese

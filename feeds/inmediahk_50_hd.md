@@ -1,3 +1,39 @@
+### 霍啟剛接替父親霍震霆 出任港協暨奧委會會長
+
+*2026-12-18 01:17｜獨媒報導*
+
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/202612181.png"></div>
+
+（獨媒報導）港協暨奧委會昨日（12月17日）舉行周年大會，出任會長達28年的霍震霆卸任，改任永遠名譽會長，由其長子兼本身是副會長的霍啟剛接任會長一職。
+
+現年80歲的霍震霆，是已故前全國政協副主席霍英東長子，自1998年起出任港協暨奧委會會長，亦曾任體育、演藝、文化及出版界別議員長達14年（1998年至2012年）。
+
+霍震霆2023年卸任足總會長 二子霍啟山任主席
+
+現年47歲的霍啟剛，在「完善」選舉制度後的2021年參選立法會，同樣繼承父親，出戰體育、演藝、文化及出版界別成功當選，去年成功連任。他自2016年起擔任港協暨奧委會副會長，並曾任2016年里約熱內盧奧運、2022年杭州亞運香港代表團團長。此外，霍啟剛亦是香港藝術發展局主席，自2023年出任主席至今。他亦是港區全國人大代表。
+
+另外，霍震霆亦曾出任中國香港足球總會會長達26年，在2023年卸任，現為足總名譽會長。在霍震霆卸任後，原任主席貝鈞奇接任足總會長一職，原任副主席兼霍震霆的二子霍啟山則出任主席。
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55713994558_5bb11d9e53_b.jpg?w=1200&ssl=1&quality=75" alt="005"></div><p align="center"><em>005</em></p>
+
+王敏超、邱達根等任副會長 黃寶基成義務秘書長
+
+港協暨奧委會昨日選出的9名義務委員中，5名副會長包括王敏超、邱達根、李聖根、楊祖賜及吳守基，黃寶基則出任義務秘書長，何廸夫、黃顯榮分別成為義務副秘書長及義務司庫。
+
+在卸任會長後，霍震霆改任港協暨奧委會永遠名譽會長。港協暨奧委會形容，霍震霆自1998年起擔任港協暨奧委會會長，多年來積極推動香港體育發展及維護中國香港在國際體壇的參賽地位。
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55713870956_099383f80e_b.jpg?w=1200&ssl=1&quality=75" alt="001"></div><p align="center"><em>001</em></p>
+
+霍啟剛：加強體育界與其他界別跨界合作
+
+霍啟剛則表示，今次選舉迎來多位新面孔，來自不同專業領域及體育項目，其與各位委員將承先啟後，推動機構管治與運動員發展，做好體育總會、運動員、政府、業界及國際間的橋樑角色，特別是加強與國際奧委會及亞奧理事會的聯繫，推動更緊密的合作和接軌，並藉委員的視野和專業知識，加強體育界與其他界別的跨界合作。
+
+在新聞稿中，港協暨奧委會稱根據《組織章程細則》，委員選舉以投票方式進行，所有正式個人會員和正式屬會會員均擁有表決權。港協暨奧委會董事會亦為選舉委員成立選舉委員會，負責監督提名及選舉過程。港協暨奧委會感謝選舉委員會提供專業意見，並感謝所有會員及候選人的積極支持和合作，令是次選舉得以在公平、公正及公開的情況下順利進行。
+
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55714283260_d14ea4d783_b.jpg?w=1200&ssl=1&quality=75" alt="006"></div><p align="center"><em>006</em></p>
+
+
+---
 ### 新地及載通獲批啟德智慧綠色集體運輸系統 全程收費約6元
 
 *2026-12-17 06:54｜獨媒報導*
@@ -8,7 +44,7 @@
 
 本身是九巴母公司載通昨日稱，系統全程收費料約6元，亦將於九巴設轉乘優惠。全程行車時間將為10分鐘，每日服務時間為早上6時至凌晨1時。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713052941_56981692da_b.jpg&q=75" alt="6tarsukDktedlV9a9I3mPDtEvue4kWpbwBMVr8ATFa8"></div><p align="center"><em>6tarsukDktedlV9a9I3mPDtEvue4kWpbwBMVr8ATFa8</em></p>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55713052941_56981692da_b.jpg?w=1200&ssl=1&quality=75" alt="6tarsukDktedlV9a9I3mPDtEvue4kWpbwBMVr8ATFa8"></div><p align="center"><em>6tarsukDktedlV9a9I3mPDtEvue4kWpbwBMVr8ATFa8</em></p>
 
 啟德系統採用中國中車提供的膠輪式智能軌道快運系統，毋須鋪設路軌及架設架空電纜。綠色智軌將負責系統的融資、設計、建造、營運及維修。當局同時批出沿線三幅用地的物業發展權，作為項目的財務資助。
 
@@ -74,7 +110,7 @@
 
 獵人書店就稱，雖然將迎來最後營業日，但指不需太傷感：「我哋唔會就咁遠去的⋯⋯會有復刊消息嘅，等到時ready了再同大家講！」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712085237_25c159c697_h.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55712085237_25c159c697_h.jpg?w=1200&ssl=1&quality=75"></div>
 
 本地的獨立書店今年可謂風雨飄搖。 四間書店先後被指涉出售具煽動意圖刊物等罪 ，負責人及店員被捕，包括一拳書館、獵人書店、留下書舍及田園書屋。其中，留下書舍已經結業，田園書局亦已宣布會在租約期滿後結業。
 
@@ -90,9 +126,9 @@
 
 （獨媒報導）有網民昨日在社交網站圖文並茂，稱「食中午飯，見到個人好面善，但又講唔出口咩名」，圖中人疑為民政及青年事務局局長麥美娟。不過，麥美娟昨晚上澄清，指該兩張圖片均由AI虛構而成，並稱「其實我是不喝凍奶茶的」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713136409_d4250594de_b.jpg&q=75" alt="螢幕截圖 2026-12-17 上午10.55.28"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.55.28</em></p>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55713136409_d4250594de_b.jpg?w=1200&ssl=1&quality=75" alt="螢幕截圖 2026-12-17 上午10.55.28"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.55.28</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712939336_da1e30ca9d_b.jpg&q=75" alt="螢幕截圖 2026-12-17 上午10.56.47"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.56.47</em></p>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55712939336_da1e30ca9d_b.jpg?w=1200&ssl=1&quality=75" alt="螢幕截圖 2026-12-17 上午10.56.47"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.56.47</em></p>
 
 麥美娟昨晚以「有圖有真相？」為題發文，稱今日接獲不少朋友訊息「約食飯」，更喚其不要再一個人吃午飯，兼且有圖為證。
 
@@ -112,7 +148,7 @@
 
 陳文宜
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711474693_ef564bb29c_b.jpg&q=75" alt="無標題"></div><p align="center"><em>無標題</em></p>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55711474693_ef564bb29c_b.jpg?w=1200&ssl=1&quality=75" alt="無標題"></div><p align="center"><em>無標題</em></p>
 
 調查於今年7月至11月進行，包括收回125份有效問卷（57%為受惠方、43%為資助方）、四場聚焦小組及四次深入訪談，共接觸逾170名來自慈善機構、社企、企業、基金會、家族辦公室及影響力投資平台的持份者。
 
@@ -122,7 +158,7 @@
 
 譚穎茜
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711474688_69d209a2d0_b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55711474688_69d209a2d0_b.jpg?w=1200&ssl=1&quality=75"></div>
 
 至於如何說服商界投資社福項目亦可帶來回報？譚穎茜坦言，並非所有社福項目均適合採取有關建議，但銀髮經濟、SEN評估、「平安三寶」（「平安紙」、持久授權書及預設醫療指示）及退休資金配置等均具發展潛力，可透過相關項目創造收益，再將利潤用以支援弱勢社群。她認為社福界亦須轉變思維，以更多元化的方式創造收入，並透過市場力量促進資源配對。
 
@@ -475,81 +511,3 @@ Skye
 另外，李輝立表示，早前已觀看兩支青年隊四課賽事，情況已經有改善。李輝立稱，個人認為「足球嘅嘢幫到就盡量幫」，並透露昨日出席足總主席霍啟山婚禮的時候，曾向足總董事胡偉民提出，希望一併協助U14、U16及U18，對方稱支持，惟足總董事局尚未通過該委任，其或要向其他董事成員商討。
 
 談到流浪今季成績未如理想，李輝立表示「已經無點理」，但認為難以接受：「12場輸8場、和3場，贏東方係好彩，搞咁多動作，不如搞好隊波先，啱唔啱？不過新老闆有新思維，做一年睇吓點先囉。」
-
-
----
-### 【港超聯】至尊沙田贏南區取今季第二勝 李多慧半場表演助慶
-
-*2026-12-13 12:36｜獨媒報導*
-
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/lead-1200x628.jpg"></div>
-
-（獨媒報導）至尊沙田周日在主場斧山道運動場出戰港超聯，以2：0擊敗冠忠南區，取得今季第二場聯賽勝仗，並且為各項共13場賽事以來，第一次保持清白之身。今場焦點之一落在來自韓國的女藝人，現為台灣味全龍 Dragon Beauties 啦啦隊成員李多慧，她在半場表演，並先以流利普通話發言多謝球迷，並熱舞打氣助慶。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705620176_aea72cfe58_b.jpg&q=75"></div>
-
-至尊沙田今場由黃梓謙把關，並盡用6名外援，包括馬斯奧、鄧達思、安沙、鷹取聖、艾托爾及占士史葛。南區則續有隊長佐佐木周任正選，配合黃皓雋、井上龍也及卡朗攻堅。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706030160_36cd107758_b.jpg&q=75"></div>
-
-上半場南區先開波，至尊沙田欲採取主動，18分鐘，占士史葛右路盤球推進，此子勉強起腳，皮球落入林學曦腳下，後者禁區外起腳得手，收死伍瑋謙，主隊先拔頭籌領先1：0。鄧達思及後在禁區內疑犯手球，惟球證黃寶陞未有表示，引起南區球員不滿，至尊沙田半場領先一球。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706031120_d8f44dc8f2_b.jpg&q=75"></div>
-
-李多慧半場表演助慶 安沙下半場入波
-
-今場焦點之一落在來自韓國的女藝人，現為台灣味全龍Dragon Beauties 啦啦隊成員李多慧，至尊沙田邀請其在半場表演，她先以流利普通話發言多謝球迷，並熱舞打氣助慶。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705625641_16356be45b_b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704633937_bf1bf996a2_b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704635267_6d1807256d_b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705817229_7dbdc3b478_b.jpg&q=75"></div>
-
-下半場換邊，南區換入史提芬彭利拿，收起卡朗，惟仍未能取回主導權，只能透過兩翼高空攻勢。56分鐘，至尊沙田一次角球攻勢，安沙接應頂入，主隊贏到2：0。58分鐘，南區眼見勢色不對，派出潘沛軒、川瀨浩太，收起佐佐木周及李嘉耀。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705816469_3a3eb2e15b_b.jpg&q=75"></div>
-
-逾千人入場 王至尊對贏波感非常開心
-
-南區及後繼續加強攻勢，透過高空轟炸。67分鐘，史提芬彭利拿禁區內竟用「上帝之手」拍打皮球，被罰黃牌。兩隊及後互有攻勢，均未能轉化成入球。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705631306_7714227ee2_b.jpg&q=75"></div>
-
-戰至補時階段，潘沛軒左路單刀竟射中柱，未能為南區破蛋，至尊沙田最後2：0贏波，取得今季第二場聯賽勝仗，兼為各項共13場賽事以來，首次保持清白之身，安沙在賽後獲選為今場最佳球員。
-
-今場入場人數為1,033人，至尊沙田班主兼球員王至尊在賽後表示，對贏波感到非常開心，因為球隊今季成為網絡熱話，「流量大咗，成隊波都一齊承受」：「我哋作為升班馬，每一場都進步緊。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705818064_fd01d09155_b.jpg&q=75"></div>
-
-下月簽兩名新外援 指本地球員欠選擇
-
-王至尊讚賞球員今場的拼勁，在防守時的落腳均「俾到足」，重提對上仗不敵東方感到不開心，因為在一場五五波中落敗，但深信球隊向好的方向發展：「今日話到俾大家聽，我哋呢隊波有辦法護級同埋贏到波，所以真係非常之開心。」他稱在首戰東方贏波後，經歷了不少事情，終於可以在斧山道運動場最後一戰贏波而回，感謝球迷不離不棄。
-
-《獨媒》問王至尊在1月會否增兵，他表示將簽入2名外援球員，包括1名前鋒、1名後衛，希望加強攻力及防守。他主動回應網民指至尊沙田簽入多名外援「乒鈴嘭唥」，惟沒有空間簽入本地球員，解釋指：「都冇乜選擇，因為大部份港超球員都係一年、兩年約。」球隊戰術上亦要遷就球員，實在缺乏空間簽入本地球員，原有外援亦會有調整。
-
-預告明年再有「一場限定」 望為香港球市帶來好聲音
-
-被問到會否再有類似大衛施華的「一場限定」世界級球員，王至尊表示已在早兩日達成共識，明年成事的機會很大，惟強調「大衛施華會唔會返嚟」、「呢個球星會唔會幫到隊球隊」都不是最重要，只希望為香港球市帶來好聲音及反應。
-
-記者追問王至尊，該名「一場限定」的世界級球員「有無提示」，他表示「國籍一講就知」、「好大提示㗎啦已經」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705631436_2ba3fed0dc_b.jpg&q=75"></div>
-
-港超聯或改期遷就省港盃 王至尊：希望就唔好改啦
-
-港隊主教練盧比度昨日表示，已知會足總就明年1月初的港超聯比賽改期，以遷就分別在1月6日及13日舉行的省港盃兩回合賽事，避免球隊不想派兵的情況。
-
-至尊沙田原定在1月10日重返「真主場」，在沙田運動場出戰大埔，被問到改期會否打亂部署，王至尊表明至尊沙田完全配合港隊，但球隊現正護級，已沒有失分空間：「希望就唔好改啦，因為後面嗰四場主場嘉賓我都請晒。如果佢一改，我又要再改啲嘉賓，就有啲溝通成本。你話如果配合返港隊，我都願意。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705819129_2ff6261b72_b.jpg&q=75"></div>
-
-力保主場入場人數1,000人 王灝兒落淚
-
-王至尊提到，今季KPI是力保球隊主場平均入場人數為1,000人，即使轉往沙田運動場作賽，亦有信心做到。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706041305_04d60190e5_b.jpg&q=75"></div>
-
-在接受記者訪問後，王至尊向看台嗌咪，感謝一眾球迷尤其創始會員的支持，表示再次贏波並不容易，並揚言在下月對大埔的賽事贏波，其妻子兼歌手王灝兒聞言後落淚，王至尊立刻擁抱安慰。

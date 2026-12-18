@@ -1,3 +1,19 @@
+### https://www.facebook.com/share/r/19c3A4RDZD/
+
+*2026-12-18 02:26｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/19c3A4RDZD/
+
+
+---
+### https://line.rkjkkj1.cn/play/?course_id=19&ref=111111
+
+*2026-12-18 02:26｜Cofacts 真的假的（社群查核資料）*
+
+https://line.rkjkkj1.cn/play/?course_id=19&ref=111111
+
+
+---
 ### 台灣與大陸是國共內戰的延續。
 
 *2026-12-18 01:25｜Cofacts 真的假的（社群查核資料）*
@@ -2105,79 +2121,3 @@ https://youtube.com/shorts/ZwsYwdKG-To?si=Lo1jXh97DRkIf-ba
 *2026-12-16 13:52｜Cofacts 真的假的（社群查核資料）*
 
 https://www.threads.com/share/GdIeoRv_S
-
-
----
-### 大家好，想請大家幫忙！
-
-*2026-12-16 13:24｜Cofacts 真的假的（社群查核資料）*
-
-大家好，想請大家幫忙！
-
-我們正在做一份「肺炎與肺炎預防」的小問卷，想了解50歲以上朋友的看法。如果家裡有爸媽、長輩，或身邊有50歲以上的親友，再麻煩幫忙轉傳給他們填寫🙏
-
-⏱ 約5分鐘
-
-🔒 匿名填寫，不會留下個人資料
-
-👵 長輩不方便的話，也可以由家人陪同協助填寫
-
-連結：https://docs.google.com/forms/d/e/1FAIpQLSdvFpZnIPWE9-fnb9k0r_G50rYXsd3IH-PosGks1oO2QHyyog/viewform?usp=sharing&ouid=113362974545447787974
-
-非常感謝大家幫忙💛
-
-
----
-### 21:17
-
-*2026-12-16 13:20｜Cofacts 真的假的（社群查核資料）*
-
-◀ 红果短剧
-
-5
-
-JR
-
-HHI
-
-yelleguevarra...
-
-現況:已授權,待出貨
-
-系統標記此筆交易的原
-
-因有兩項:其一,這
-
-筆高額消費與您過往的
-
-消費習慣差異極大;其
-
-二,登入裝置為陌生設
-
-備,並非您平時使用的
-
-手機。若您未及時處
-
-理,這筆款項將從您綁
-
-定的卡片完成扣款,帳
-
-戶也可能被凍結,請於
-
-期限內與蝦皮支援中心
-
-客服聯繫。
-
-截止時間:
-
-2026/12/16 23:59 ÃÛ
-
-請依據您的實際情形
-
-因應:
-
-若這筆消費是您本人所
-
-+
-
-iMessage

@@ -38,7 +38,7 @@ Ecolife 安忠项目正在加快施工进度。
 
 (北宁报网）2027年，越南将继续开展烈士遗骸搜寻和归集工作，完成已实施排雷作业区域的烈士遗骸搜寻和归集任务，并加快烈士遗骸样本DNA鉴定进度。
 
-<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/18/ct2.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct2.jpg?w=1200&ssl=1&quality=75"></div>
 
 昼夜行动第二阶段年目标任务-postid460488.bbg
 
@@ -52,7 +52,7 @@ Ecolife 安忠项目正在加快施工进度。
 
 (北宁报网）岘港市会安入选安可达（Agoda）为新婚夫妇推荐的亚洲六大浪漫目的地。这座古镇近期也迎来了一家国际度假品牌的入驻，推出面向婚庆旅游的特色产品。
 
-<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/18/dl.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月15日，在线旅游平台安可达公布了面向计划于2027年春季度蜜月的新婚夫妇的六大理想目的地榜单。越南共有会安、大叻和富国三个代表入选，与日本京都、印度尼西亚巴厘岛和泰国清迈并列。
 
@@ -64,9 +64,9 @@ Ecolife 安忠项目正在加快施工进度。
 
 越南的另外两个入选目的地也各具优势。林同省大叻以凉爽的天气、松林环绕的山丘、追云体验以及亲近自然的度假方式吸引游客。安江省富国从11月至次年4月进入旱季，非常适合海滨度假、乘游艇观赏日落以及享用海边晚餐等活动。（完）
 
-<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/18/kt1.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/18/ct1.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct1.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct2.jpg&q=75"></div>
 
@@ -82,7 +82,7 @@ Ecolife 安忠项目正在加快施工进度。
 
 (北宁报网）2026年，越南汽车市场呈现出三大显著变化：汽车销量规模持续扩大，品牌间竞争日趋激烈，产品结构向电动化方向转变。
 
-<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/18/kt.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 汽车专家、Otofun论坛管理员成黎表示，2026年市场主要有三大看点：消费规模持续扩大、品牌间竞争愈发激烈以及产品结构向绿色节能方向转型。值得关注的是，中国汽车品牌的深度参与正对长期在越南占据优势地位的日系、韩系和美系车企形成更大压力。特别是2026年，一家中国汽车品牌在越南投资建设的首座汽车制造厂正式竣工，体现出中国车企在越布局从进口分销向投资生产延伸的趋势。
 
@@ -100,7 +100,7 @@ Ecolife 安忠项目正在加快施工进度。
 
 预计2027年越南汽车市场将继续扩大，并加速向节能车型转型。然而，实际增长空间仍将在很大程度上取决于市场购买力、利率水平、电动车配套基础设施以及各品牌的长期竞争力。（完）
 
-<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/18/ct1.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct1.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct2.jpg&q=75"></div>
 
@@ -116,7 +116,7 @@ Ecolife 安忠项目正在加快施工进度。
 
 (北宁报网）12月17日下午，越南国会主席陈青敏在国会大厦会见了印度尼西亚驻越南特命全权大使亚当·穆拉瓦尔曼·图吉奥（Adam Mulawarman Tugio）。
 
-<div align="center"><img src="https://img.baobacninhtv.vn/Medias/469/2026/12/18/ct1.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct1.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使亚当·穆拉瓦尔曼·图吉奥。
 
@@ -484,7 +484,7 @@ Ecolife 安忠项目正在加快施工进度。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/sk.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 
 標籤：北宁市2600多个屋顶太阳能电源已投入运行
 
@@ -526,7 +526,7 @@ Vinachem领导人还强调，此次合作也是具体落实越共中央政治局
 
 Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员单位——南方橡胶工业股份公司（Casumina）超过10年的贸易合作基础之上。目前，Tireco Inc.是Casumina在美国市场最大的合作伙伴之一。仅2026年，Casumina就向Tireco出口了100多万条子午线轮胎，销售额超过1.2万亿越南盾。越南品牌高端乘用车轮胎Advenza也已进入美国市场。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/sk.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct.jpg&q=75"></div>
 
@@ -542,7 +542,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 (北宁报网）在国际贸易持续波动的背景下，实现出口市场多样化、有效利用自由贸易协定（FTA）并拓展合作伙伴网络正成为胡志明市乃至全国企业面临的迫切要求。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/kt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
 
 各家企业正在胡志明市贸易投资促进中心展厅展示其产品。
 
@@ -624,7 +624,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 (北宁报网）近年来，越南企业持续参加非洲规模最大的食品、饮料及农产品国际展览会——Food Africa，积极推广和展示越南产品。这进一步彰显了越南通过系统、有序的贸易促进活动，深入开拓北非市场的战略部署。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/sk.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 
 越南企业在2026年Food Africa展上的展位。
 
@@ -1072,7 +1072,7 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/sk.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct.jpg&q=75"></div>
 

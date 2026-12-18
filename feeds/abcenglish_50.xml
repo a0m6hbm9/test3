@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T01:40:13+00:00</updated>
+  <updated>2026-12-18T02:31:41+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,11 +11,71 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/new-victorian-coalition-mp-accused-of-grooming-teenagers/107515956</id>
+    <title>New Victorian MP accused of grooming teenagers</title>
+    <updated>2026-12-18T02:31:41+00:00</updated>
+    <author>
+      <name>Richard Willingham</name>
+    </author>
+    <content type="html"><![CDATA[<p>Victoria's new government says it will not comment on allegations of grooming made against a newly elected Liberal MP.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/new-victorian-coalition-mp-accused-of-grooming-teenagers/107515956"/>
+    <summary>Victoria's new government says it will not comment on allegations of grooming made against a newly elected Liberal MP.</summary>
+    <category term="State and Territory Parliament"/>
+    <category term="Liberals"/>
+    <published>2026-12-18T02:31:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/woman-finds-python-on-rooftop-garden/107515302</id>
+    <title>Woman's 'shiny scales' snake surprise in city rooftop garden</title>
+    <updated>2026-12-18T02:28:24+00:00</updated>
+    <author>
+      <name>Shannon Pearce</name>
+    </author>
+    <content type="html"><![CDATA[<p>An Adelaide woman "didn't know how to react" when she discovered a snake in her inner-city rooftop garden, three floors up.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/woman-finds-python-on-rooftop-garden/107515302"/>
+    <summary>An Adelaide woman "didn't know how to react" when she discovered a snake in her inner-city rooftop garden, three floors up.</summary>
+    <category term="Animals"/>
+    <category term="Animal Behaviour"/>
+    <category term="Pets"/>
+    <category term="Veterinary Medicine"/>
+    <published>2026-12-18T02:28:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/historical-sex-charges-brisbane-doctor/107516756</id>
+    <title>Breaking: Former Brisbane doctor charged with 172 additional sexual assault offences</title>
+    <updated>2026-12-18T02:17:15+00:00</updated>
+    <author>
+      <name>Eden Gillespie</name>
+    </author>
+    <content type="html"><![CDATA[<p>Stan Theodoros was originally issued with 148 charges on May 19 for allegedly sexually assaulting 15 women while working as a doctor at a private health centre.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/historical-sex-charges-brisbane-doctor/107516756"/>
+    <summary>Stan Theodoros was originally issued with 148 charges on May 19 for allegedly sexually assaulting 15 women while working as a doctor at a private health centre.</summary>
+    <category term="Sexual Offences"/>
+    <published>2026-12-18T02:17:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/qld-government-child-deaths-report/107512234</id>
+    <title>Report shows 96 children known to Qld child safety died last financial year</title>
+    <updated>2026-12-18T02:15:02+00:00</updated>
+    <author>
+      <name>Laura Lavelle</name>
+    </author>
+    <content type="html"><![CDATA[<p>Queensland's Child Death Review Board received reports of 96 deaths of children known to the state in the past financial year.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/qld-government-child-deaths-report/107512234"/>
+    <summary>Queensland's Child Death Review Board received reports of 96 deaths of children known to the state in the past financial year.</summary>
+    <category term="State and Territory Government"/>
+    <published>2026-12-18T02:15:02+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-18/gabrielle-williams-named-new-victorian-labor-leader/107515548</id>
-    <title>Breaking: Gabrielle Williams named new Victorian Labor leader</title>
+    <title>Gabrielle Williams named new Victorian Labor leader</title>
     <updated>2026-12-18T01:40:13+00:00</updated>
     <author>
-      <name>Rachel Eddie</name>
+      <name>Rachel Eddie and Melissa Brown</name>
     </author>
     <content type="html"><![CDATA[<p>Until the November election, Gabrielle Williams was Victoria's deputy premier. Now she has the task of rebuilding Victoria's Labor Party.
 </p>]]></content>
@@ -75,7 +135,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/house-of-lords-to-be-abolished-in-government-proposal/107515122</id>
-    <title>House of Lords's history is long and at times troubling</title>
+    <title>King Charles makes rare intervention over UK PM's plan to abolish House of Lords</title>
     <updated>2026-12-18T00:47:40+00:00</updated>
     <author>
       <name>Georgie Hewson</name>
@@ -119,7 +179,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-report/107489684</id>
-    <title>Extra counterterrorism resources would not have prevented Bondi attack, report finds</title>
+    <title>Armed response police couldn't have prevented deaths, report finds</title>
     <updated>2026-12-18T00:09:03+00:00</updated>
     <author>
       <name>Phoebe Pin</name>
@@ -230,15 +290,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/man-woman-charged-with-alleged-murder-of-5-year-old-in-grafton/107515026</id>
-    <title>Man and woman charged with alleged murder of five-year-old boy</title>
+    <title>Man and woman charged with alleged murder of 5yo boy</title>
     <updated>2026-12-17T22:10:48+00:00</updated>
     <author>
       <name>Nakita Jager</name>
     </author>
-    <content type="html"><![CDATA[<p>A 29-year-old man and 33-year-old woman are appearing before bail court today.
+    <content type="html"><![CDATA[<p>A 29-year-old man and a 33-year-old woman have been refused bail in court today after being charged with murder.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-18/man-woman-charged-with-alleged-murder-of-5-year-old-in-grafton/107515026"/>
-    <summary>A 29-year-old man and 33-year-old woman are appearing before bail court today.</summary>
+    <summary>A 29-year-old man and a 33-year-old woman have been refused bail in court today after being charged with murder.</summary>
     <category term="Police"/>
     <category term="Courts"/>
     <published>2026-12-17T22:10:48+00:00</published>
@@ -337,70 +397,5 @@
     <category term="Great Barrier Reef"/>
     <category term="Reptiles"/>
     <published>2026-12-17T21:18:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/city-of-bayswater-walks-back-fogo-bin-system/107511828</id>
-    <title>Council winds back FOGO bins as costs soar and benefits fail to materialise</title>
-    <updated>2026-12-17T21:17:31+00:00</updated>
-    <author>
-      <name>Briana Shepherd</name>
-    </author>
-    <content type="html"><![CDATA[<p>A Perth council could become the first in the state to scrap its food waste recycling system, citing rising costs and a lack of promised benefits.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/city-of-bayswater-walks-back-fogo-bin-system/107511828"/>
-    <summary>A Perth council could become the first in the state to scrap its food waste recycling system, citing rising costs and a lack of promised benefits.</summary>
-    <category term="Recycling and Waste Management"/>
-    <category term="Local Government"/>
-    <category term="Environmental Impacts"/>
-    <category term="Urban Development and Planning"/>
-    <published>2026-12-17T21:17:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/nt-conflict-of-interest-register-auditor-general-blocked/107507884</id>
-    <title>Auditor-general blocked from accessing NT cabinet conflict-of-interest log</title>
-    <updated>2026-12-17T21:00:02+00:00</updated>
-    <author>
-      <name>Jack Hislop</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Northern Territory government has blocked the Auditor-General's access to its conflict-of-interest register, raising questions about how cabinet ministers are managing their conflicts.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/nt-conflict-of-interest-register-auditor-general-blocked/107507884"/>
-    <summary>The Northern Territory government has blocked the Auditor-General's access to its conflict-of-interest register, raising questions about how cabinet ministers are managing their conflicts.</summary>
-    <category term="State and Territory Parliament"/>
-    <published>2026-12-17T21:00:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996</id>
-    <title>Live: PM marks 'courage' of antisemitism royal commission witnesses as final report is handed down</title>
-    <updated>2026-12-17T20:50:53+00:00</updated>
-    <author>
-      <name>Joshua Boscaini, Jeremy Story Carter, Courtney Gould, and Miriah Davis</name>
-    </author>
-    <content type="html"><![CDATA[<p>More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism released today. Follow live.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996"/>
-    <summary>More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism released today. Follow live.</summary>
-    <category term="Royal Commissions"/>
-    <category term="Government and Politics"/>
-    <category term="Community and Society"/>
-    <category term="Discrimination"/>
-    <published>2026-12-17T20:50:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/palm-scheme-worker-living-conditions-investigated/107282940</id>
-    <title>PALM scheme worker paid $110 a week to share a garage with five others</title>
-    <updated>2026-12-17T20:38:08+00:00</updated>
-    <author>
-      <name>Lauren Bohane and Caitlan Charles</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Australian Workers' Union is calling for improved accommodation standards for Pacific Australia Labour Mobility (PALM) scheme workers, after 26 fruit pickers were removed from their accommodation.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/palm-scheme-worker-living-conditions-investigated/107282940"/>
-    <summary>The Australian Workers' Union is calling for improved accommodation standards for Pacific Australia Labour Mobility (PALM) scheme workers, after 26 fruit pickers were removed from their accommodation.</summary>
-    <category term="Agricultural Workers"/>
-    <category term="Horticulture Industry"/>
-    <category term="Human Rights"/>
-    <category term="Fundamental Rights"/>
-    <published>2026-12-17T20:38:08+00:00</published>
   </entry>
 </feed>

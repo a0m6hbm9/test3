@@ -1,3 +1,19 @@
+### https://www.facebook.com/share/r/19c3A4RDZD/
+
+*2026-12-18 02:26｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/19c3A4RDZD/
+
+
+---
+### https://line.rkjkkj1.cn/play/?course_id=19&ref=111111
+
+*2026-12-18 02:26｜Cofacts 真的假的（社群查核資料）*
+
+https://line.rkjkkj1.cn/play/?course_id=19&ref=111111
+
+
+---
 ### 台灣與大陸是國共內戰的延續。
 
 *2026-12-18 01:25｜Cofacts 真的假的（社群查核資料）*
@@ -917,33 +933,3 @@ ID：@304typsx
 台北：環保局公告違規處500元到5,000元
 
 日月潭：2026年7月起1,000元起跳，南投環保局長受訪時說明，再犯會往上加，加到滿為止。
-
-
----
-### https://www.facebook.com/share/p/1EEFFuaJX1/?mibextid=wwXIfr
-
-*2026-12-17 05:51｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/p/1EEFFuaJX1/?mibextid=wwXIfr
-
-
----
-### @All 先封鎖再點 領咖啡
-
-*2026-12-17 05:35｜Cofacts 真的假的（社群查核資料）*
-
-@All 先封鎖再點 領咖啡
-
-🎄❤️愛．Sharing聖誕好禮分享❤️🎄
-
-🎁限時限量15萬杯咖啡禮
-
-⏩⏩只要好友首次加入
-
-愛．Sharing LINE官方帳號
-
-就送中杯熱拿鐵給您的好友☕️
-
-💓💓💓💓
-
-🎅複製此則訊息及連結 分享給好友吧🎅

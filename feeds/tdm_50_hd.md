@@ -44,11 +44,29 @@
 
 
 ---
+### 譚偉文：經屋置換制度明年啟動立法
+
+*2026-12-18 09:53｜澳廣視 TDM（澳門廣播電視）*
+
+政府即將就經屋置換制度開展公開諮詢，運輸工務司司長譚偉文預計明年啟動立法程序，會根據諮詢意見制定具體實施方案，明確制定置換資格、定價計算方式等關鍵安排。軌道建設方面，譚偉文表示，目前輕軌東線工程已完成超過六成，目標2029年下半年具備通車條件。
+
+特區政府在去年8月委託研究機構進行經濟房屋置換制度的可行性研究。對於明年度施政報告提出將根據經屋置換制度公開諮詢的意見總結，擬定相關法案文本提交立法會審議，運輸工務司司長譚偉文表示，爭取盡快開展修改《經濟房屋法》、引入經屋置換制度公開諮詢，廣泛聽取社會意見。
+
+運輸工務司司長譚偉文：“透過建立有序的置換制度，改善現有經屋家庭的居住環境。在這個諮詢結束之後，完成意見的整理和總結後，我們會制定具體的實施方案，明確地確定置換的資格、定價計算的方式、置換的限制等這些關鍵安排。在具條件之下，我們預計2027年會正式啟動立法程序，草擬相關法案，交給立法會審議。”
+
+在完善A區路網建設方面，譚偉文預計A3橋將在明年上半年開通，屆時會連通港珠澳大橋澳門口岸人工島、新城A區、澳門大橋和友誼大馬路等一帶交通，便利居民跨區出行。軌道建設方面，譚偉文表示輕軌東線作為完善城市交通系統的重點項目，目標是在2029年下半年具備通車條件，長遠亦會配合西線和南線建設，打造澳門半島環形軌道網。
+
+運輸工務司司長譚偉文：“我們（東線）整體工程已經完成超過六成，其中一個關鍵的節點，全長3公里的東線跨海隧道已經順利貫通，比原來計劃提前了37天，為實現2029年通車的目標奠定一個穩固基礎，所以我們有信心按時間表推進。公建局亦都會繼續嚴格地監督工程的質量和施工進度，按部就班完成餘下的土建、行車系統的安裝和測試工作。”
+
+提升防洪排澇能力亦有助保持城市韌性，譚偉文表示，位於路環西側防洪（潮）排澇項目第一期圍堰和涉水工程預計明年完工，至於新城A區堤堰優化以及氹仔舊城區排水工程，亦正按計劃同步推進當中。
+
+
+---
 ### 英揆公布10年計劃擬廢除上議院
 
 *2026-12-18 08:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcb9a2a2bbb9747bd09080681ff68c143.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cb9a2a2bbb9747bd09080681ff68c143.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 英國首相貝安德公布 10年發展計劃，當中提議廢除有 700年歷史、非民選的國會上議院，改設由各地區民選代表組成的參議院，成員根據下屆大選投票產生。白金漢宮表示正與政府商討細節；上議院議長警告，有關做法可能破壞憲政制度，引致兩個民選議院爭奪主導權的僵局。
 
@@ -62,9 +80,9 @@
 
 *2026-12-18 08:27｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc14d7c868752e6a2a7c4973df36ca394.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c14d7c868752e6a2a7c4973df36ca394.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F11fdc6c0239aed311f8b3d4854996d31.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/11fdc6c0239aed311f8b3d4854996d31.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 大炮台街凌晨有大廈單位起火，由消防開喉救熄，火警懷疑煮食期間爐頭搶火引致，約 30人自行疏散，沒人受傷或不適。
 
@@ -102,7 +120,7 @@
 
 *2026-12-18 07:06｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffb0c6b58625aec43090c2045a622e4c2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fb0c6b58625aec43090c2045a622e4c2.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 智利首都聖地亞哥發生致命劫案，一名中國籍商人前往銀行途中，遭匪徒攔車搶劫並槍殺。中方提出交涉，要求盡快緝兇。
 
@@ -244,15 +262,15 @@
 
 *2026-12-17 21:25｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3ff3bddae5a0be0b64e81c95c3a5d4ae.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3ff3bddae5a0be0b64e81c95c3a5d4ae.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd7e2dd9fce5c3693fcfbf1fe6aefaae0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d7e2dd9fce5c3693fcfbf1fe6aefaae0.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff82f5d2091292cfd1066e70798e18d84.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f82f5d2091292cfd1066e70798e18d84.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6199d48013695afdd49f9c5f84064e26.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6199d48013695afdd49f9c5f84064e26.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F44dabd1d1607c6036891f9eaa47cce4b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/44dabd1d1607c6036891f9eaa47cce4b.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 工聯青年委員會舉辦座談交流活動，學習貫徹黨的二十屆五中全會精神，近 60名青年參加。
 
@@ -268,7 +286,7 @@
 
 *2026-12-17 21:03｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F673af8ee476ffd462fed19ecf9510d5d.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/673af8ee476ffd462fed19ecf9510d5d.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 醫務委員會舉行全體會議，由醫委會副主席黎啟盛主持。
 
@@ -282,7 +300,7 @@
 
 *2026-12-17 20:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9e62030f99ce4d1af9660f247605e44.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b9e62030f99ce4d1af9660f247605e44.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 湖南張家界法院宣判，利用 AI造謠“張家界大峽谷玻璃橋坍塌”案件，被告人犯編造、故意傳播虛假信息罪，被依法判處有期徒刑 8個月。
 
@@ -294,7 +312,7 @@
 
 *2026-12-17 20:33｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F93d50c43f3dd16c9dbd6f2a011c19901.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/93d50c43f3dd16c9dbd6f2a011c19901.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 輕軌東線延長線 ES1站至市民公園站盾構隧道設計連建造工程的監察服務公開招標，明年 (2027年) 1月20日開標，服務期為 1,260個日曆天。
 
@@ -306,7 +324,7 @@
 
 *2026-12-17 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7b447b271997c31d7f83175535e0c254.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7b447b271997c31d7f83175535e0c254.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台專稿) 全球第一艘風帆助力甲醇雙燃料礦砂船日前在山東交付，將執行中國和巴西航線遠洋礦砂運輸任務。營運的貨運公司稱，這艘運砂船將打造綠色運力差異化優勢，保障鐵礦石運輸通道穩定。請點擊收聽鄭婉英報道。
 
@@ -316,19 +334,19 @@
 
 *2026-12-17 20:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa2f01b0c3113c808ca5215d703ceb9fe.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a2f01b0c3113c808ca5215d703ceb9fe.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9adf06793fb10dd1f3f83841ba9d2753.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9adf06793fb10dd1f3f83841ba9d2753.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa42e7ad444b7180ac1d30c5b065af48c.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a42e7ad444b7180ac1d30c5b065af48c.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd1151ed3fce7c7bf95f00d8d2e1d8e2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd1151ed3fce7c7bf95f00d8d2e1d8e2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F541f0956a58696e2c07a2b0047a0b0c4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/541f0956a58696e2c07a2b0047a0b0c4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F12d57f8583f7124ebbbe4b04c3e63d61.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/12d57f8583f7124ebbbe4b04c3e63d61.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7defcb0066adcf664abc6a66c7b91fe9.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7defcb0066adcf664abc6a66c7b91fe9.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 澳珠開展聯合海上巡查執法行動，分別對各自管轄海域的錨泊船舶作安全排查，共出動 13艘船艇及 54人。期間澳門海事及水務局及珠方人員於十六浦對開水域發現並清理長 4,300米的違法佈放蟹籠。
 
@@ -719,15 +737,3 @@ eClass系統日前遭受惡意攻擊的事件，教育及青年發展局已與�
 (澳門電台消息) 2間學校和 1間托兒所共 14人集體感染流感樣疾病，其中 10人甲型流感病毒陽性。
 
 衛生局稱，患者分別是婦聯小白兔托兒所大 E班 3名幼童、嘉諾撒聖心中學 (幼稚園) K1B班 5名學生、聖羅撒女子中學中文部 P3B班 6名學生。患者週一 (14日)起出現發熱及咳嗽等症狀，部份人已就醫，病情較輕，未見重症或其他嚴重併發症的情況。 (何霆軒 葉永貞)
-
-
----
-### eClass遭網攻 當局: 1校學生資料有外洩風險
-
-*2026-12-17 17:46｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0ea62935c4523517f700227cd1e3991b.jpg&q=75"></div>
-
-(澳門電台消息) 校園綜合管理與電子學習平台“eClass”遭受惡意網絡攻擊。教育及青年發展局表示，已責成服務供應商採取相應措施，將倘有的影響減至最低，確保系統在安全情況下盡快恢復運作，根據服務供應商回覆，今次事件涉及本澳有1所規模較小的學校，約數十名學生的資料有機會涉及風險。
-
-教青局又稱，已發函提醒所有學校留意系統登入、存取或操作情況，並通知使用eClass系統的學校啟動應變機制，採取預防性下線措施，以及採用其他途徑與家長保持聯繫和處理校務工作。提醒校方如發現異常、懷疑遭到網絡攻擊或需要技術支援，應立即聯繫司法警察局或網絡安全事故預警及應急中心。(何霆軒 葉永貞)

@@ -736,6 +736,8 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 木合塔尔 木拉提 编译
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
 
 ---
 ### World Boxing排名：4名哈萨克斯坦选手位居榜首
@@ -767,8 +769,6 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 此外，另有8名哈萨克斯坦拳手晋级前十位。
 
 木合塔尔 哈力木拉 编译
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 8: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 8: 木合塔尔 哈力木拉</em></p>
 
 
 ---

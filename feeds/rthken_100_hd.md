@@ -1,3 +1,25 @@
+### 'Jewish Australians still at risk after Bondi attacks'
+
+*2026-12-18 10:23*
+
+An inquiry into last year's Bondi shootings cleared intelligence agencies from blame on Friday but said that Jewish...
+
+added by RTHK
+
+'Jewish Australians still at risk after Bondi attacks'
+
+2026-12-18 HKT 10:23
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882002_1_20261218100845.jpg?w=1200&ssl=1&quality=75" alt="An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters"></div>
+
+An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters
+
+An inquiry into last year's Bondi shootings cleared intelligence agencies from blame on Friday but said that Jewish Australians face a "significant and continuing" threat in a climate of antisemitism. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors – and dozens wounded when a father and son allegedly opened fire at a Jewish festival on Sydney's famous Bondi Beach last December. An elderly woman wounded in the attack died last month from complications, bringing the death toll to 16. The killings on a beach emblematic of Australians' love of the sea stirred widespread anger over the failure to shield Jewish Australians from harm. In the wake of the shooting, Prime Minister Anthony Albanese tasked a royal commission with investigating the killings and the circumstances surrounding them, as well as antisemitism in Australia and what could be done to strengthen social cohesion. The high-powered inquiry, led by former High Court Justice Virginia Bell, heard from hundreds of witnesses and received more than 20,000 submissions. On Friday, it found "no reasonable basis" to say intelligence failures led to the attack, but said there was an "enduring" threat to Jewish Australians. The report issued 74 recommendations including that all police forces in Australia establish an armed rapid response capacity and provide antisemitism training to officers. Albanese told journalists the report exposed the "scale of antisemitism" in Australia and promised to adopt its recommendations. After several long-running pro-Palestinian protests on Australian campuses in the wake of the Gaza conflict, the report recommended that universities take steps to ban protest encampments and exclude individuals not connected with campus life. "Acceptance of student protest as part of university life does not entail the right to camp on university property," it said, adding that campus activism had been linked with Jewish students and academics being abused and threatened. The Royal Commission also pointed to a "flawed" process that had led deceased shooter Sajid Akram to obtain a firearms license. New South Wales police "did not act with maximum effectiveness in determining to issue the firearms license to the deceased shooter," it said. Despite strong criticism from the Jewish community of coverage of Israel and Gaza by publicly funded broadcasters, the commission "did not find objective evidence to support a finding of bias or lack of balance". However, it pointed a finger at tech giants, with witnesses reporting "abhorrent antisemitic abuse" was widespread on social media. Facebook and Instagram owner Meta has weakened its policies on content removal, and trust and safety staff for the platforms "are typically not based in Australia and, as a general observation, their tolerance for extreme antisemitic content is high," it said. Although Australia was a world leader in seeking to regulate social media, effective enforcement is "a challenge that needs to be addressed", it added. The report recommended a licensing scheme "for persons responsible for an online service". Albanese also announced that the Australian Security and Intelligence Organisation (ASIO) will receive a AU$310 million funding boost to deal with new forms of radicalisation, including online threats. The commission urged Australian states that have rejected a national Gun Buy-Back Scheme announced by Albanese after the attack to accept it. New South Wales state has begun buying back weapons, but conservative rural lawmakers and the far-right party One Nation have campaigned against the scheme, with Queensland and the Northern Territory refusing to participate. The commissioner said reducing the number of weapons circulating is "an obvious and important preventative measure" but the scheme "depends on the cooperation of the states and territories". "The death toll in the eight minutes of terror at Bondi Beach on 14 December 2025 should give pause to Australians in other jurisdictions who question the need to adopt such measures," the report said. Albanese said the report showed the impact of high-powered weapons, causing the loss of life of 10 people in 29 seconds. He said it was "extraordinary" his government had been criticised by political opponents for seeking gun reform in the wake of the tragedy. (AFP)
+
+Edited by Nazvi Careem
+
+
+---
 ### 'Au Revoir': France-born pandas head to China
 
 *2026-12-18 08:21*
@@ -8,7 +30,7 @@ added by RTHK
 
 2026-12-18 HKT 08:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881989_1_20261218082108.jpg&q=75" alt="The departure of the two pandas was planned as part of a French-Chinese cooperation programme for the conservation of the species. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881989_1_20261218082108.jpg?w=1200&ssl=1&quality=75" alt="The departure of the two pandas was planned as part of a French-Chinese cooperation programme for the conservation of the species. Photo: Reuters"></div>
 
 The departure of the two pandas was planned as part of a French-Chinese cooperation programme for the conservation of the species. Photo: Reuters
 
@@ -28,7 +50,7 @@ US population growth slows as immigration slumps
 
 2026-12-18 HKT 08:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881968_1_20261218081301.jpg&q=75" alt="The decline in population growth the US comes amid the Trump administration's immigration crackdown. File photo: AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881968_1_20261218081301.jpg?w=1200&ssl=1&quality=75" alt="The decline in population growth the US comes amid the Trump administration's immigration crackdown. File photo: AFP"></div>
 
 The decline in population growth the US comes amid the Trump administration's immigration crackdown. File photo: AFP
 
@@ -48,7 +70,7 @@ Brighton punch ticket to Conference League last 16
 
 2026-12-18 HKT 08:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881980_1_20261218071001.jpg&q=75" alt="Brighton bypass February's two-legged knockout phase play-offs by finishing in the top eight. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881980_1_20261218071001.jpg?w=1200&ssl=1&quality=75" alt="Brighton bypass February's two-legged knockout phase play-offs by finishing in the top eight. Photo: Reuters"></div>
 
 Brighton bypass February's two-legged knockout phase play-offs by finishing in the top eight. Photo: Reuters
 
@@ -68,7 +90,7 @@ Everton crush Fleetwood to book League Cup semis spot
 
 2026-12-18 HKT 08:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881977_1_20261218064755.jpg&q=75" alt="Thierno Barry's second-half double fired Everton into their first domestic cup semi-final in a decade. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881977_1_20261218064755.jpg?w=1200&ssl=1&quality=75" alt="Thierno Barry's second-half double fired Everton into their first domestic cup semi-final in a decade. Photo: Reuters"></div>
 
 Thierno Barry's second-half double fired Everton into their first domestic cup semi-final in a decade. Photo: Reuters
 
@@ -88,11 +110,11 @@ Home release for teen girl in Jacky Liang case
 
 2026-12-18 HKT 07:57
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881984_1_20261218075709.jpg&q=75" alt="The 15-year-old girl charged in connection with the fatal attack on Jacky Liang will be allowed to live with her mother in Connecticut while she awaits trial. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881984_1_20261218075709.jpg?w=1200&ssl=1&quality=75" alt="The 15-year-old girl charged in connection with the fatal attack on Jacky Liang will be allowed to live with her mother in Connecticut while she awaits trial. Photo: Reuters"></div>
 
 The 15-year-old girl charged in connection with the fatal attack on Jacky Liang will be allowed to live with her mother in Connecticut while she awaits trial. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881984_2_20261218075709.jpg&q=75" alt="Protesters gathered outside the court to demand justice for the slain Chinese chef. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881984_2_20261218075709.jpg?w=1200&ssl=1&quality=75" alt="Protesters gathered outside the court to demand justice for the slain Chinese chef. Photo: Reuters"></div>
 
 Protesters gathered outside the court to demand justice for the slain Chinese chef. Photo: Reuters
 
@@ -112,7 +134,7 @@ No serious negotiations with US underway: Iran
 
 2026-12-18 HKT 07:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881983_1_20261218073918.jpg&q=75" alt="Iranian Foreign Minister Abbas Araghchi said it's up to Washington to end hostilities and return to diplomacy. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881983_1_20261218073918.jpg?w=1200&ssl=1&quality=75" alt="Iranian Foreign Minister Abbas Araghchi said it's up to Washington to end hostilities and return to diplomacy. File photo: Reuters"></div>
 
 Iranian Foreign Minister Abbas Araghchi said it's up to Washington to end hostilities and return to diplomacy. File photo: Reuters
 
@@ -132,7 +154,7 @@ India mine blast death toll rises to 36
 
 2026-12-18 HKT 07:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881961_1_20261218021533.jpg&q=75" alt="Anxious relatives have been camped outside the Chinakuri Colliery near Asansol, in West Bengal, since Sunday. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881961_1_20261218021533.jpg?w=1200&ssl=1&quality=75" alt="Anxious relatives have been camped outside the Chinakuri Colliery near Asansol, in West Bengal, since Sunday. Photo: Reuters"></div>
 
 Anxious relatives have been camped outside the Chinakuri Colliery near Asansol, in West Bengal, since Sunday. Photo: Reuters
 
@@ -152,7 +174,7 @@ UK PM sets out plan to abolish House of Lords
 
 2026-12-18 HKT 07:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881957_2_20261218071544.jpg&q=75" alt="UK Prime Minister Andy Burnham is proposing to abolish Parliament's unelected upper chamber and replace it with an elected senate. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881957_2_20261218071544.jpg?w=1200&ssl=1&quality=75" alt="UK Prime Minister Andy Burnham is proposing to abolish Parliament's unelected upper chamber and replace it with an elected senate. File photo: Reuters"></div>
 
 UK Prime Minister Andy Burnham is proposing to abolish Parliament's unelected upper chamber and replace it with an elected senate. File photo: Reuters
 
@@ -174,7 +196,7 @@ US Congress passes Chinese car ban
 
 2026-12-18 HKT 07:04
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881979_1_20261218070459.jpg&q=75" alt="The legislation effectively bans the importation of Chinese cars to the US until at least 2042. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881979_1_20261218070459.jpg?w=1200&ssl=1&quality=75" alt="The legislation effectively bans the importation of Chinese cars to the US until at least 2042. File photo: Reuters"></div>
 
 The legislation effectively bans the importation of Chinese cars to the US until at least 2042. File photo: Reuters
 
@@ -194,7 +216,7 @@ US commerce chief shifts blame over Nvidia chip sales
 
 2026-12-18 HKT 06:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881959_1_20261218065631.jpg&q=75" alt="US Commerce Secretary Howard Lutnick pushed back against senators who accused him of being lax on national security. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881959_1_20261218065631.jpg?w=1200&ssl=1&quality=75" alt="US Commerce Secretary Howard Lutnick pushed back against senators who accused him of being lax on national security. Photo: Reuters"></div>
 
 US Commerce Secretary Howard Lutnick pushed back against senators who accused him of being lax on national security. Photo: Reuters
 
@@ -214,7 +236,7 @@ Nvidia supercharges Wall Street surge
 
 2026-12-18 HKT 06:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881969_1_20261218055259.jpg&q=75" alt="The tech-rich Nasdaq surged more than four percent on Thursday, with Nvidia shares jumping nearly 12 percent. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881969_1_20261218055259.jpg?w=1200&ssl=1&quality=75" alt="The tech-rich Nasdaq surged more than four percent on Thursday, with Nvidia shares jumping nearly 12 percent. File photo: Reuters"></div>
 
 The tech-rich Nasdaq surged more than four percent on Thursday, with Nvidia shares jumping nearly 12 percent. File photo: Reuters
 
@@ -1963,25 +1985,5 @@ US judge dismisses case against James Comey
 A US federal judge dismissed the US Justice Department's case accusing former FBI director James Comey of leaking classified information in 2016. File photo: Reuters
 
 A US judge on Monday dismissed charges against former FBI director James Comey for allegedly disclosing classified information, the second criminal case brought against the outspoken critic of President Donald Trump to be tossed out. District Judge Trevor McFadden said federal prosecutors had failed to secure a grand jury indictment of Comey on the charges within the required 10-year statute of limitations. Comey was accused of communicating national defence information in October 2016, when he was the head of the Federal Bureau of Investigation, to a "person not entitled to receive it." The dismissal of the charges is the second failed attempt by the Trump Justice Department to bring Comey to trial. Comey was charged in September 2025 with making false statements to Congress and obstructing a congressional proceeding in what was widely seen as retribution by the Republican president against a political foe. A federal judge threw out the case on the grounds that the US attorney handpicked by Trump who brought the charges had been unlawfully appointed. Comey was indicted again in April of this year, this time for allegedly threatening Trump's life in an Instagram post that showed the numbers "86 47" spelled out in sea shells. The Trump administration's Justice Department has claimed that "86 47" constitutes a threat to the president, "86" meaning to kill and "47" a reference to Trump being the 47th president. Comey has denied threatening the president's life. In his opinion dismissing the case, McFadden, a Trump appointee, said "the executive does not wield unbridled power to prosecute and punish as it pleases." "Criminal law operates against background limits on state action, due process protections for those facing the state's punitive wrath," he said. "They act as a check on executive overreach." However he did not close the door on the government pursuing Comey. "Today's ruling does not bar a grand jury from investigating Comey or a timely indictment against him," the judge said. "The Court simply holds that the current information is a legal nullity and cannot serve as a basis for prosecuting Comey." Since returning to the White House, Trump has taken a number of punitive measures against his perceived enemies, purging government officials deemed to be disloyal, targeting law firms involved in past cases against him and pulling federal funding from universities. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Manchester City lawyer 'confident' in financial appeal
-
-*2026-12-15 07:45*
-
-added by RTHK
-
-Manchester City lawyer 'confident' in financial appeal
-
-2026-12-15 HKT 07:45
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881541_1_20261215071118.jpg&q=75" alt="City deny wrongdoing and argue the commission's ruling contains material errors. File photo: Reuters"></div>
-
-City deny wrongdoing and argue the commission's ruling contains material errors. File photo: Reuters
-
-Manchester City lawyer David Pannick said Monday he was "confident" at the start of the club's appeal against the verdict that it had committed multiple breaches of Premier League financial rules. The Premier League announced in September that the 10-time English champions had been found guilty of more than 100 charges following years of speculation over City's financial affairs. Pannick said "I'm always confident", as he and other legal representatives of the club and the Premier League arrived at the International Dispute Resolution Centre in London. UAE-owned City were found to have arranged "sham" deals to artificially inflate revenues, and reduce costs, by more than £900 million over a nine-year period, with the aim of circumventing spending rules. The findings are damning for senior City executives, including chairman Khaldoon Al Mubarak and chief executive Ferran Soriano, who the commission believes were fully aware of a "disguised funding scheme" that enabled City to inflate their sponsorship revenue. City, currently second in the Premier League, deny any wrongdoing and the club is understood to believe it will win its appeal, which it lodged on October 1 – two days after the commission's guilty verdict was published. Under Premier League rules, the hearing can last no more than five days and must be heard in one block, with a decision to be communicated to all parties within 30 days of the final day of the hearing. City manager Enzo Maresca told reporters on Monday that dwelling on the club's appeal was a "waste of energy", stressing that the ongoing case had not affected his players despite their recent poor run of results. Maresca's men, who have won just two of their past 12 matches, host third-tier Bradford in the League Cup quarter-finals on Tuesday. City are the holders after beating Arsenal in last season's final. "Until two days ago, I was thinking about Chelsea (a 3-3 draw on Saturday)," said Maresca. "Now I am thinking tomorrow, then Hull City. "It is something that thinking about (the appeal) would be a waste of energy. I don't have any idea. I don't know." Former Chelsea boss Maresca, who replaced Pep Guardiola at the Etihad Stadium, said he did not ask about the financial misconduct charges when he was appointed in June. Asked why, he added: "At that moment, I didn't think it was a problem. After, yes, but not then. "I was not focused on that, I was just focused on how to rebuild a new cycle, a winning cycle. "When you just change the manager and 50 percent of the squad, there is a rebuild. I was focused on how we can rebuild a winning cycle, not about the noise and the problems around the club." The independent commission found shortfalls in sponsorship revenue at City were plugged by Abu Dhabi United Group, which at the time was the club's ultimate holding company, controlled by owner Sheikh Mansour. The commission found, however, there was "no direct evidence" that owner Sheikh Mansour was aware of the scheme. City contend no deals were subsidised by funding from its owners and were instead part-funded by the Abu Dhabi government and that all payments to the club in question were therefore permissible under Premier League rules. A decision is expected early next year. If City lose their appeal, they could face severe punishment, to be determined at a separate hearing by the original commission. A wide variety of sanctions are available under Premier League rules, including expulsion from the English top flight, a huge points deduction that would effectively relegate City, and a fine. (AFP)
 
 Edited by Cecil Wong

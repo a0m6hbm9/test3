@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-18T01:25:35.520000+00:00</updated>
+  <updated>2026-12-18T02:26:54.740000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/18idbqfbvsjw5</id>
+    <title>https://www.facebook.com/share/r/19c3A4RDZD/</title>
+    <updated>2026-12-18T02:26:54.740000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/19c3A4RDZD/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/18idbqfbvsjw5"/>
+    <summary>https://www.facebook.com/share/r/19c3A4RDZD/</summary>
+    <published>2026-12-18T02:26:54.740000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/2s1irst8x36kj</id>
+    <title><![CDATA[https://line.rkjkkj1.cn/play/?course_id=19&ref=111111]]></title>
+    <updated>2026-12-18T02:26:12.369000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://line.rkjkkj1.cn/play/?course_id=19&ref=111111
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2s1irst8x36kj"/>
+    <summary><![CDATA[https://line.rkjkkj1.cn/play/?course_id=19&ref=111111]]></summary>
+    <published>2026-12-18T02:26:12.369000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/k57imgt09x9n</id>
     <title>台灣與大陸是國共內戰的延續。</title>
@@ -1173,45 +1199,5 @@
     <link href="https://cofacts.tw/article/3lmazxr8hpaui"/>
     <summary>最近開了柴油車，才會注意到這些事情！科技執法！科技執法！科技執法～</summary>
     <published>2026-12-17T05:52:50.571000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/17owfe7b0csgj</id>
-    <title>https://www.facebook.com/share/p/1EEFFuaJX1/?mibextid=wwXIfr</title>
-    <updated>2026-12-17T05:51:59.897000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/p/1EEFFuaJX1/?mibextid=wwXIfr
-</p>]]></content>
-    <link href="https://cofacts.tw/article/17owfe7b0csgj"/>
-    <summary>https://www.facebook.com/share/p/1EEFFuaJX1/?mibextid=wwXIfr</summary>
-    <published>2026-12-17T05:51:59.897000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3wgseneu2eji</id>
-    <title>@All 先封鎖再點 領咖啡</title>
-    <updated>2026-12-17T05:35:40.877000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>@All 先封鎖再點 領咖啡
-</p>
-<p>🎄❤️愛．Sharing聖誕好禮分享❤️🎄
-</p>
-<p>🎁限時限量15萬杯咖啡禮
-</p>
-<p>⏩⏩只要好友首次加入
-</p>
-<p>愛．Sharing LINE官方帳號
-</p>
-<p>就送中杯熱拿鐵給您的好友☕️
-</p>
-<p>💓💓💓💓
-</p>
-<p>🎅複製此則訊息及連結 分享給好友吧🎅
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3wgseneu2eji"/>
-    <summary>@All 先封鎖再點 領咖啡</summary>
-    <published>2026-12-17T05:35:40.877000+00:00</published>
   </entry>
 </feed>

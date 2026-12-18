@@ -40,6 +40,8 @@
 
 有意参与的公众可联络组织，并在这个星期天到巴西立11街第113座的组屋底层集合。活动时间为早上9点到下午4点。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：白沙、巴西立、pasir ris、火患、囤积、义工
 
 
@@ -130,6 +132,8 @@
 
 不过，峰会宣言只支持各国在维护国家主权的前提下，就新兴科技展开自愿合作，并没有采纳卡尼成立科技稳定理事会的建议。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：网络攻击、cyberattack、黑客、应急准备、加拿大
 
 
@@ -163,6 +167,8 @@
 国务院发言人皮戈特（Tommy Pigott）接受福克斯新闻节目访问时说，全球各地都有人在设法入侵每个政府和企业的系统，国务院也一直在适应新的威胁。
 
 如果美国国务院证实被黑客入侵，这将是国务院两个星期内第二次被报道受网络攻击。本月较早时，美国全国广播公司NBC曾报道，美国大使馆使用的一个美国国务院付款工具被入侵。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：安全事故、cyberattack、网络攻击、美国
 
@@ -258,6 +264,8 @@
 
 韩国天团防弹少年团（BTS）这几天在新加坡办演唱会，掀起一股追星热潮！就连国务资政李显龙的社交媒体账号上也发布演唱会的一段视频，引发网民揣测，资政会不会也是BTS粉。 昨晚（17日）是BTS在我国开唱的第一晚，李资政的社交媒体Facebook专页就发出一段23秒的演唱会现场视频，掀起网友热议。 画面中，现场灯光闪烁，BTS在台上载歌载舞，粉丝们兴奋地挥舞着应援灯牌，现场气氛相当热烈。 不过，比起精彩的演出，更吸引网民目光的，却是视频中的一句字幕： “这里没人知道我是李显龙专页的管理员。” 帖文则写道：“国务资政李显龙目前在休假。-管理员” 这番俏皮的发文随即引来大批网民留言，纷纷猜测这位神秘管理员的真实身份，还有人怀疑，发文的该不会就是李资政本人吧？ 有网民直接留言： "李显龙，这明明就是你本人，不是什么管理员啦！哈哈哈哈！" 另一位网友更是神补刀： "现在我们终于知道谁才是真正的管理员了！" 更有网友开玩笑说： "哇！李显龙放假，你（管理员）也跟着放假啊？" 还有网民幽默说道： "李资政也是ARMY（BTS粉丝昵称）！Swee lah！" 还有人大胆猜测： "李资政我们知道是您，您与夫人正在享受演唱会对吧?" 这段视频上载短短七个小时，就已经累积超过4000多个点赞，留言和转发次数也破百。 李资政是在六天前，通过社交媒体宣布自己将会休假到年底。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：李显龙、国务资政、Lee Hsien Loong
 
 
@@ -283,6 +291,8 @@
 女巴士车长因提醒男乘客付车资而遭到对方拳打，全国交通工友联合会（NTWU）严厉谴责这起事件，强调绝不容忍任何针对公共交通从业人员的暴力行为。 全国交通工友联合会也在昨天（17日）的Facebook发文中表示，他们对这起事件深感不安。那本来是女车长的平凡工作日，却以疼痛收场。 “这样的行为绝不可接受，也不应被容忍。” 联合会重申，巴士车长尽心为乘客提供服务，确保我国公共交通顺畅运作，理应受到尊重，安全也应得到保障。这是所有劳动者在工作场所都应享有的基本权益。 “我们呼吁所有乘客以耐心、友善和尊重的态度对待交通从业人员。任何不满或意见分歧，都不能成为辱骂他人或施暴的理由。” 《8视界新闻网》早前报道，一名新捷运女车长提醒男乘客支付车资，没想到却遭对方辱骂和袭击，导致眼睛肿胀、牙齿缺了一角。女车长当时没有还手，而是立即联系控制中心寻求协助，警员到场后将涉事男乘客逮捕。 交通部长萧振祥也对此感到气愤，表示绝不容忍任何对公交人员的暴力行为，将对施暴者追究责任。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3DftMPXWV7&q=75" alt="女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：新捷运、新捷运巴士车长、女性巴士车长、公共交通从业员
 
@@ -368,6 +378,8 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 公众也可以上网提交对明年的愿望，获选寄语将在滨海湾一带展示。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：跨年倒数、滨海湾、Marina Bay、countdown
 
 
@@ -389,6 +401,8 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F28%2Fistock-176060450.jpg%3Fitok%3DT1UGEf7T&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 警方在全岛展开为期两个星期的反诈骗执法行动，共有239人因涉嫌参与诈骗或充当钱骡，正在协助警方调查。调查显示，他们涉及超过649起诈骗案，受害者据报共损失约330万元。 警方今天（17日）发文告说，网络指挥处和七个警署的警员在12月3日至16日展开联合执法行动。共有151名男子和88名女子协助调查，年龄介于16岁至79岁。他们涉嫌欺骗、洗钱或无照提供支付服务。 有关案件主要包括电子商务诈骗、网络钓鱼诈骗、求职诈骗、冒充政府官员诈骗及投资诈骗。 欺骗罪一旦罪成，可被判坐牢最长十年及罚款；洗钱罪一旦罪成，可被判坐牢最长十年、罚款最高50万元，或两者兼施。 无照经营支付服务业务者一旦罪成，可被判罚款最高12万5000元、坐牢最长三年，或两者兼施。 警方指出，诈骗分子、诈骗团伙成员或招募人员将面对至少六下、最多24下的强制鞭刑。 协助诈骗分子清洗诈骗所得、提供手机SIM卡或Singpass登录资料的钱骡，则可能被判最多12下鞭刑。 警方提醒，任何被发现与这类罪案有关的人士都将被追究责任。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：新加坡警察部队、SPF、钱骡、money mules、诈骗、scam
 
@@ -526,6 +540,8 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 在申请出入境准证时作出虚假申报者，一旦罪成可被判罚款最高4000元、监禁最长一年，或两者兼施。有关准证也可能被取消或撤销。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：移民与关卡局、签证、虚假申报、false declaration、visa
 
 
@@ -571,6 +587,8 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 他强调，绝不容忍任何针对公共交通工作人员的辱骂或暴力行为，任何作出这类行为的人都将被追究责任。
 
 “公共交通工作人员载送我们上班、上学，以及回家与家人团聚。他们也理应能够平安回家，与自己的家人团聚。”
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：新捷运、巴士车长、送院、萧振祥
 
@@ -734,6 +752,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 有多名网民留言称，涉事男子患有自闭症。《8视界新闻网》已向有关机构查询，以进一步了解情况。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：马来西亚、Malaysia、吉隆坡、Kuala Lumpur、地铁、性骚扰、sexual harassment、惯犯
 
 
@@ -776,6 +796,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 报道也指，这是该市的垃圾填埋场自 2024 年以来第三次重大火灾。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：马来西亚、Malaysia、沙巴、Sabah、垃圾填埋场、Landfill、火患、fire
 
 
@@ -803,6 +825,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 这意味，被视为2028年总统热门人选的莎拉将被解除副总统职务，并将被禁止竞选公职。
 
 莎拉并未出席今天（17日）的弹劾程序。她否认有任何不当行为，并形容这场弹劾审讯是“政治迫害”。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：弹劾案、菲律宾副总统莎拉、impeachment
 
@@ -880,6 +904,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 根据国际特赦组织印尼分会的数据，截至去年，印尼有超过500名死囚。去年有68人被判死刑，今年上半年则至少有14人，大部分涉及毒品罪行。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：印尼国会、死囚、处决
 
 
@@ -910,6 +936,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 预计，马国政府将耗资3860万令吉，或约1200万新元，提供佳节期间的过路费折扣。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：马国大道、highway、圣诞节、农历新年、开斋节、折扣
 
 
@@ -929,6 +957,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 ---
 
 马来西亚首相安华证实，近日确实有人企图通过所谓“戳穿屋顶”（Tebuk Atap）的方式推翻政府，但有关行动因未获得多数支持而失败。《星洲日报》报道，安华今天（17日）为全国公共服务改革大会主持开幕时指出，政府仍拥有人民赋予的委托，也还有约一年的任期，他不解为何有人企图在这个时候推翻政府。安华说，几天前再次有人企图通过“戳穿屋顶”的方式推翻政府，所幸有关政党内的大多数人都不认同这项行动。他也质疑，有关人士究竟是不认同政府推行的政策，认为政府未能充分落实施政议程，还是单纯为了争夺政权。安华说：“我们已经辛勤工作，历经各种曲折，究竟为何要推翻政府？”他指出，有关人士至今未交代企图推翻政府的原因。他强调，现任政府仍拥有人民赋予的委托，可继续推行施政议程及国家改革工作。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：马来西亚、Malaysia、推翻政府、戳穿屋顶、Tebuk Atap、安华、Anwar
 
@@ -1008,6 +1038,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 检讨结果也显示，当局有必要提升扫描设备以侦测毒品和非金属物质，在闭路电视监控系统中运用人工智能分析技术，进行人工检查，以及加强各机构之间的管理协调和情报共享。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：走私毒品、drug trafficking、drugs、马来西亚
 
 
@@ -1039,6 +1071,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 相比之下，以色列新任总理艾森科特明确将这类袭击定性为“犹太恐怖主义”。
 
 不过，新政府并没有改变扩建犹太定居点的政策。就在前一天，当局才批准在约旦河西岸的犹太定居点兴建超过3000个住宅单位。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：暴力行为、Violence、犹太人、约旦河西岸、以色列
 
@@ -1118,6 +1152,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 分析认为，新政策将进一步巩固美国作为全球汽车制造商首选投资目的地的地位。不过，有业界人士担心，过度保护美国汽车业，可能削弱车商的创新动力和竞争力。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：中国汽车、chinese car ban、禁令、美国
 
 
@@ -1190,6 +1226,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地区的内陆和山区尤其可能因降雪而出现交通受阻的情况，并敦促居民在周末来临之际关注最新天气信息。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：日本、Japan、东京、Tokyo、冬季、winter temperature、降雪、snow
 
 
@@ -1226,6 +1264,8 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 联合国教科文组织今年 3 月发布的《全球教育监测报告》显示，全球超过一半国家已对校园使用手机实施全国性限制，高于 2023 年的不到四分之一。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：英国、United Kingdom、孩童、children、智慧型手机、smartphone
 
 
@@ -1249,6 +1289,8 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 据报道，招聘运动共锁定多达20个国家的男士。而公司大费周章借助人工智能创建假的新闻网站、社媒账号和收据等，所幸记录显示至今只有一人被骗，完成了招聘程序。
 
 人工智能公司OpenAI称这是公司至今见到在技术层面上，最复杂的骗局。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：人工智能、招聘、recruitment
 
@@ -1279,6 +1321,8 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 不过央行行长警告，搬迁将损害央行的独立性和国际信誉。
 
 工会则表示若政府单方面决定搬迁，他们将发动罢工。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：抗议活动、韩国央行、首尔、世宗市
 
@@ -1311,6 +1355,8 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 鸿海表示，因这起案件已进入司法程序，现阶段不便进一步说明，但目前营运一切正常，并未受此事件影响。
 
 据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币万元（约万新元）。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：台湾、Taiwan、鸿海集团、鸿佰科技、英伟达、晶片、中国、China、香港、Hong Kong
 
@@ -1368,6 +1414,8 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 
 目前，武汉儿童医院的专科护理团队也通过远程指导，为当地医护人员提供技术支援，持续跟进男婴的康复情况。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：中国、wuhan、早产儿、先天性疾病、手术
 
 
@@ -1404,6 +1452,8 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 
 香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：个资外泄、personal information、information leaking、网络攻击、香港
 
 
@@ -1429,6 +1479,8 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
 
 外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：华春莹、新闻发言人、外交部、中国
 
@@ -1510,6 +1562,8 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 
 她坦言，三姐妹过去过于关注自己的生活和家庭，忽略了母亲的处境。她们不禁反思，如果当年能更坚决地劝母亲转行，并为她提供更稳定的经济支持，这场悲剧是否就有可能避免。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：性工作、卖淫、勒毙、单亲妈妈、中国
 
 
@@ -1547,6 +1601,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 检方指，广州华多通过上述方式控制欢聚集团，再通过新加坡的 JOYY 公司辗转投资 6 家公司，最终由注册在英属维京群岛的 TF 公司入主 SHOPLINE 。
 
 检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：台湾、Taiwan、起诉、中国、china investor
 
@@ -1588,6 +1644,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：河北、中国、China、Hebei
 
 
@@ -1617,6 +1675,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 另外，黄金交易所正研究如何以更低成本、更短时间，将黄金运往中国大陆提炼和提纯，再运回香港出售。
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：黄金、Gold、Hong Kong、香港
 
@@ -1666,6 +1726,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
 
@@ -1700,6 +1762,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 这名人士坦言，选举结束后，国民党的资金几乎已经耗尽。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：国民党、财务困境、薪水、郑丽文
 
 
@@ -1731,6 +1795,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 案件经过52天审讯后，陪审团一致裁定邝球和蔡天凤的前大伯邝港杰，并以七比一的多数票，裁定前夫邝港智罪成。
 
 法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：名媛蔡天凤碎尸案、谋杀罪、Murder、上诉、香港
 
@@ -1774,6 +1840,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 当酮体在血液中大量积聚，导致血液酸性增加，就可能引发酮症酸中毒。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：中国、china、女子、减肥、注射、中毒
 
 
@@ -1802,6 +1870,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：华尔街股市、Wall Street stock、stock market、美国
 
 
@@ -1823,6 +1893,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-502642453.jpg%3Fitok%3Dyv_S-zzS&q=75" alt="本地三大银行。（图：iStock）"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
 
 本地三大银行股今天（17日）齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。本地三大银行股自11月以来均明显回落，今天进一步下跌。星展集团股价早盘一度跌至58.90元，午后跌幅有所收窄，最终收报59.56元，全日下跌1.24元或2.04%。华侨银行股价早盘一度跌至24.14元，午后有所回升，但随后再次走低，最终收报24.18元，下跌0.57元或2.30%，是三家本地银行中跌幅最大的。大华银行股价早盘一度低见33.10元左右，随后小幅回升，闭市报33.25元，下跌0.75元或2.21%。本地股市今天也整体走低，海峡时报指数闭市报4687.85点，下跌66.95点，跌幅达1.41%。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：大华银行、UOB、华侨银行、OCBC、星展银行、DBS
 
@@ -1860,6 +1932,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 international oil price
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：油价下跌、international oil price、consumer spending、US .消费开支
 
 
@@ -1896,6 +1970,8 @@ international oil price
 
 分析认为，这可能拖慢美国这一季的经济增长。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：美国商业活动、business activity、放缓、美国
 
 
@@ -1919,6 +1995,8 @@ international oil price
 道琼斯工商指数涨203点，报4万7916点；标准与普尔500指数升高81点，报6974点；反映科技股走势的纳斯达克指数上扬342点，报2万3449点。
 
 交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：股票、stock market、科技股、华尔街股市
 
@@ -1953,6 +2031,8 @@ international oil price
 另一方面，新元兑令吉的汇率，也从12月初的3.235令吉高位回落，目前徘徊在3.20令吉左右。
 
 ，新元兑令吉本月再次走高，一度创下逾一年来的新高。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：新币、SGD、人民币、Renminbi、USD、美元、ringgit、马币
 
@@ -1992,6 +2072,8 @@ international oil price
 
 她指出，系统性风险可能有限，但银行将面临融资交易减少及手续费收入下滑的冲击，而数据中心业务对业绩的巨大贡献，短期内恐怕难以完全由其他业务填补。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：华侨银行、星展银行、大华银行、晶片出口
 
 
@@ -2019,6 +2101,8 @@ international oil price
 《纽约时报》引述知情人士的消息说，黄仁勋在上一轮的闭门听证会上承认，同更多外籍女子有染，其中包括一名台湾人。不过，《路透社》报道，目前还无法证实这个消息。
 
 有分析师认为，黄仁勋继续担任英伟达首席执行官的可能性正日益降低。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：英伟达、NVIDIA、股价、shares
 
@@ -2050,6 +2134,8 @@ international oil price
 
 交易员说，市场对经济增长放缓和能源需求下降的担忧，抵消了中东航运面临的威胁，导致油价下跌。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：油价、原油价格、oil prices
 
 
@@ -2075,6 +2161,8 @@ international oil price
 交易员说，原油价格下跌，拖累能源股走低。
 
 此外，云端服务供应商甲骨文（Oracle）的收入预测超越预期，促使公司股价猛涨将近10%，未能带动受挫科技股的买盘，加上市场对人工智能投资回报的广泛担忧依然存在，使股市面对下行压力。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：stock market、全球股市、华尔街股市、美国
 
@@ -2106,6 +2194,8 @@ international oil price
 
 Producer Price Index
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：美国、生产物价、United States、Producer Price Index
 
 
@@ -2132,6 +2222,8 @@ Producer Price Index
 
 交易员说，晶片和人工智能相关类股上星期遭遇抛售后，仍面临下行压力；市场对人工智能投资热潮的担忧，以及联邦储备局加息的预期，也使市场处于守势，影响了股市的表现。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：stock market、全球股市、华尔街股市、美国
 
 
@@ -2150,6 +2242,8 @@ Producer Price Index
 
 利物浦以4比2，击退伯恩茅斯，晋升四强。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：English League Cup、英格兰足球联赛杯、crystal palace、Sunderland A.F.C.
 
 
@@ -2164,6 +2258,8 @@ Producer Price Index
 
 西班牙甲组足球联赛消息：西班牙人和塞尔塔以1比1，打成平手。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：西班牙甲组足球联赛、Spanish La Liga、Espanyol
 
 
@@ -2173,10 +2269,6 @@ Producer Price Index
 *2026-12-15 08:52｜8world*
 
 意大利甲组足球联赛消息：亚特兰大以3比0，轻取热那亚。尤文图斯以1比2，败给蒙扎。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_085229.png%3Fitok%3DhaaNCdnX&q=75" alt="亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）"></div>
-
-亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）
 
 標籤：Atalanta、意大利甲组足球联赛、Italian Serie A
 
@@ -2194,6 +2286,8 @@ Producer Price Index
 
 English Premier League
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：英超、英格兰超级足球联赛、English Premier League、Hull City、Tottenham
 
 
@@ -2207,6 +2301,8 @@ English Premier League
 马德里竞技队遭巴伦西亚以2比2逼和。（图：路透社）
 
 西班牙甲组足球联赛消息：马德里竞技队遭巴伦西亚以2比2逼和。拉科鲁尼亚以1比1，踢和毕尔巴鄂。皇家社会以2比0，击败赫塔费。皇家马德里队以5比0，轻取奥萨苏纳。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：西班牙甲组足球联赛、La Liga、西班牙马德里竞技队、巴伦西亚、Atlético Madrid、Valencia
 
@@ -2222,6 +2318,8 @@ English Premier League
 
 意大利甲组足球联赛消息：拉齐奥以2比1，击败罗马。国际米兰遭都灵以3比3逼和。帕尔马以1比0，击退菲奥伦蒂那。那波利和体育米兰以1比1，打成平手。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：意大利甲组足球联赛、拉齐奥、Lazio、罗马、Roma
 
 
@@ -2235,6 +2333,8 @@ English Premier League
 拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。（图：路透社）
 
 德国甲组足球联赛消息：拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。美因茨以1比4，惨败给弗赖堡。不来梅以0比3，输给莱沃库森。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：德国甲组足球联赛、拜仁慕尼黑、霍芬海姆、Bayern Munich、Bundesliga、Hoffenheim
 
@@ -2251,6 +2351,8 @@ English Premier League
 英格兰超级足球联赛消息：阿申纳以4比1，轻取伯恩茅斯。布莱顿以2比1，小胜埃弗顿。桑德兰以2比2，逼和诺丁汉森林。考文垂以0比6，惨败给埃斯顿维拉。曼彻斯特联队在客场，以1比2不敌水晶宫，加大了降级的风险。
 
 English Premier League
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：英格兰超级足球联赛、English Premier League、EPL、阿申纳、伯恩茅斯
 
@@ -2302,6 +2404,8 @@ English Premier League
 
 另外，马来西亚羽毛球总会长扎富睿也呼吁外界尊重苏伟译的隐私，避免过多追问细节。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：Soh Wooi Yik、苏伟译、退役、羽球、马来西亚、Malaysia
 
 
@@ -2325,6 +2429,8 @@ English Premier League
 英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：欧洲杯足球联赛、UEFA Europa League、伯恩茅斯、比尔森胜利
 
@@ -2354,49 +2460,59 @@ English Premier League
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：世界羽毛球联合会年终总决赛、叻斯亚·森、安东森、Lakshya Sen
 
 
 ---
-### 温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气
+### BTS“ARIRANG”新加坡站：不负盛名，不负热爱
 
-*2026-12-17 16:18｜vibes by 8world*
+*2026-12-18 10:13｜陈秋如*
 
-摘要：温岚时隔10年推出新专辑，在记者会上首度完整谈及今年5月因肾结石相关问题引发败血症休克。
+BTS的知名度，早已不限于K-pop圈。2013年出道，从韩国出发，从唱出青春的迷茫与热血，到逐渐累积人气，音乐作品也愈发成熟、更具厚度，一路走来，BTS早已在美国乃至全球乐坛占有一席之地。如今，他们终于带着“ARIRANG”世界巡演来到新加坡，怎能不令人期待与兴奋？“12月是BTS的”，这句话在朋友之间俨然已成为一种共识。BTS的影响力在这个月展露无遗，而这场演唱会，更是将这股狂热推向了高潮。场内座无虚席，万千目光汇聚于同一个舞台。昨晚（17日）演唱的歌曲大多来自最新专辑“ARIRANG”，包括开场曲“Hooligan”，以及“Aliens”、“Like Animals”、“SWIM”、“Body to Body”等。此外，“MIC DROP”、“FAKE LOVE”、“Butter”及“Dynamite”等人气歌曲也悉数登场。兼顾新作与经典，相信是一份足以让新老粉丝都感到满足的歌单。成员们也不忘“入乡随俗”，聊天环节多次加入Singlish，逗得粉丝们哈哈大笑。最难忘的是在演唱“IDOL”时，7人绕场一周，身后跟随着一众高举BTS旗帜的舞者，场面甚是气派，也让不同区域的粉丝有机会近距离感受偶像的魅力。粉丝们从四面八方奔赴而来，偶像也主动迈步向他们靠近，这场双向奔赴，在这一刻有了具象的呈现。
 
-温岚当时因节食、密集排练、饮水不足及憋尿，病情恶化后入住ICU 11天，接受插管引流与3天洗肾，出院后仍留有伤口。
+摘要：BTS自2013年出道后逐步走向全球乐坛，如今携“ARIRANG”世界巡演来到新加坡，演唱会吸引大批粉丝到场，现场座无虚席。
 
-经历生死关头后，温岚更珍惜当下，也认定男友雷诺是可托付终身的对象；对于婚育计划，她表示暂无准备，一切顺其自然。
+当晚演出以新专辑“ARIRANG”歌曲为主，包括“Hooligan”、“Aliens”等，也献唱“MIC DROP”、“FAKE LOVE”、“Butter”、“Dynamite”等热门作品。
+
+BTS在聊天环节加入Singlish拉近距离，并在演唱“IDOL”时绕场与观众互动，展现成熟舞台实力，也延续了与粉丝紧密连结的特点。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-（综合讯）温岚时隔10年推出全新华语专辑《特有．种》，今天（17日）举行发片记者会，除了首度演唱新歌《去远方走走》，也首度完整分享今年5月因败血症休克、一度入住加护病房（ICU）长达11天的惊险经历。经历生死关头后，她更加珍惜身边的人，也大方认定男友雷诺是可以托付终身的对象。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
 
-温岚透露，今年5月原定前往上海开唱，当时为了演出节食及密集排练，加上饮水不足及习惯性憋尿，身体最终出现严重状况，因肾结石相关问题引发败血症。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
 
-她回忆，当天在机场便感到身体不适，随即转往医院求医，原本还打算搭乘下午的班机，没想到医护人员竟告诉她：“你现在已经休克了。”
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
-当时情况急转直下，医护人员甚至难以找到血管。温岚随后入住加护病房长达11天，期间不仅接受插管引流治疗，还紧急洗肾3天，至今身上仍留下不少伤口。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jt.jpg?w=1200&ssl=1&quality=75"></div>
 
-她透露，加护病房没有窗户，每天只能看着时钟，等待一天一次的探病时间。第一次尝试下床时，双腿甚至完全没有力气，必须由旁人搀扶。
+BTS的知名度，早已不限于K-pop圈。
 
-为了不让妈妈担心，她坚持不让妈妈进入加护病房探望自己，直到转入普通病房后，才让妈妈进来陪伴。她说：“这11天不想让我妈进来看到我的惨状。”
+2013年出道，从韩国出发，从唱出青春的迷茫与热血，到逐渐累积人气，音乐作品也愈发成熟、更具厚度，一路走来，BTS早已在美国乃至全球乐坛占有一席之地。如今，他们终于带着“ARIRANG”世界巡演来到新加坡，怎能不令人期待与兴奋？
 
-温岚透露，父亲过去也是因肺腺癌及败血症离世。自己入住加护病房期间，曾梦见爸爸双手叉腰，对她说：“小意思啦！”
+“12月是BTS的”，这句话在朋友之间俨然已成为一种共识。BTS的影响力在这个月展露无遗，而这场演唱会，更是将这股狂热推向了高潮。场内座无虚席，万千目光汇聚于同一个舞台。
 
-这个梦让她深受鼓舞，告诉自己一定要撑过去，也感谢身边的人给予力量，陪伴她度过难关。
+昨晚（17日）演唱的歌曲大多来自最新专辑“ARIRANG”，包括开场曲“Hooligan”，以及“Aliens”、“Like Animals”、“SWIM”、“Body to Body”等。此外，“MIC DROP”、“FAKE LOVE”、“Butter”及“Dynamite”等人气歌曲也悉数登场。兼顾新作与经典，相信是一份足以让新老粉丝都感到满足的歌单。
 
-经历这场大病后，温岚的人生观也有所改变，如今更懂得及时行乐、活在当下。大病初愈后，她便相约家人及男友一起到日本旅行。
+成员们也不忘“入乡随俗”，聊天环节多次加入Singlish，逗得粉丝们哈哈大笑。最难忘的是在演唱“IDOL”时，7人绕场一周，身后跟随着一众高举BTS旗帜的舞者，场面甚是气派，也让不同区域的粉丝有机会近距离感受偶像的魅力。粉丝们从四面八方奔赴而来，偶像也主动迈步向他们靠近，这场双向奔赴，在这一刻有了具象的呈现。
 
-谈及男友雷诺在自己病重期间的反应，温岚透露，自己平时在男友面前总是表现得比较强壮，突然看到她虚弱地躺在病床上，让男友格外心疼。“他有说那一刻很怕失去我，才发现生命怎么那么脆弱。”
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_02.jpg?w=1200&ssl=1&quality=75"></div>
 
-温岚也大方表示，男友是可以托付终身的对象，更笑言：“他一直陪在我身边，我如果登记一定会让大家去现场见证。”
+在收获全球性的成功之后，如何不忘初衷，始终认真对待每一次舞台，是每一位歌手的必修课。而BTS当晚的表现，让我感受到，即便已跻身当代最具影响力的男团之列，他们的底色依然是对音乐怀有纯粹热爱的人。功成名就并未消磨这份热爱，反而让他们与音乐、与粉丝之间的联结愈发深厚。这一点，尤其令人动容。
 
-她透露，妈妈不时催婚，每次被催婚，她就送妈妈一只狗转移注意力。妈妈甚至希望她至少生一个孩子，她则幽默回应：“我自己就是小孩了。”
+坐在观众席上的我，忽然想起2019年，自己因临时的工作安排，遗憾错过了“Love Yourself”演唱会。
 
-温岚坦言，目前还没有做好当妈妈的准备，也没有冻卵，希望一切顺其自然。身边有朋友48岁仍能自然怀孕，也让她对未来保有期待，笑称希望能在停经前实现生育愿望。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-1.jpg?w=1200&ssl=1&quality=75" alt="BTS 4场狮城演唱会带动旅游收入 分析师估旅游收入达3亿新元"></div><p align="center"><em>BTS 4场狮城演唱会带动旅游收入 分析师估旅游收入达3亿新元</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3DlN9Edz0Q&q=75" alt="开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？"></div><p align="center"><em>开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_bts-1.jpg?w=1200&ssl=1&quality=75" alt="62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
 
 ---
 
@@ -2410,57 +2526,35 @@ English Premier League
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：温岚、Landy Wen
+標籤：BTS、BTS WORLD TOUR 'ARIRANG' IN SINGAPORE
 
 
 ---
-### 许绍雄遗作入围TVB“最佳男配角”，女儿发文拉票！
+### 王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的
 
-*2026-12-17 15:32｜vibes by 8world*
+*2026-12-18 09:29｜vibes by 8world*
 
-摘要：香港TVB公布“万千星辉颁奖典礼2026”16个奖项10强名单，已故许绍雄凭遗作《正义女神》入围“最佳男配角”，女儿许惠菁也发文拉票。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
 
-演技奖竞争激烈：佘诗曼、杨茜尧争视后；视帝方面，《璀璨之城》与《玫瑰战争》各有3人入围。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
 
-颁奖礼将于2027年1月10日在澳门举行，本届取消飞跃进步奖，改设两项“最佳新晋艺人”奖。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
-本摘要由AI辅助生成，仅供参考
+（综合讯）网络上突然疯传王大陆遭判死刑，消息离谱到不少网友都吓了一跳。面对这波传闻，王大陆今天（18日）1.19am突然在微博发文，简短写下：“我在北京挺好的”，疑似亲自报平安，也被外界解读为间接回应死刑传闻。一句话，没有解释，没有反驳，就是告诉大家人还好好的。
 
----
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-（综合讯）香港TVB“万千星辉颁奖典礼2026”昨天（16日）公布16个奖项的10强入围名单。已故资深演员许绍雄凭生前最后一部剧集《正义女神》入围“最佳男配角”，女儿 许惠菁 得知消息后，感性发文为亡父拉票，盼爸爸再获演技肯定！
+事实上，王大陆目前涉及的司法案件主要有3起。个资案部分，新北地方法院于2026年4月22日 一审判处他有期徒刑6个月 ，得易科罚金18万台币（约7080新元），不过王大陆与检方双方都提出上诉，目前 二审尚未宣判 。 逃兵役案 方面，他涉嫌透过伪造病历逃避兵役，2025年11月18日出庭时当庭认罪并鞠躬道歉，检方则求刑1年，目前案件仍待法院判决。另外，先前引发“杀人未遂”争议的司机纠纷，警方最初确实朝杀人未遂方向移送，但检方隔日便将案由改为伤害罪，王大陆以500万台币（约19.7万新元）交保，并遭限制出境、出海及住居。
 
-许绍雄于2025年10月28日病逝，遗作《正》让他跻身演技奖项的角逐行列。女儿许惠菁在IG限时动态分享投票链接，写道：“老豆（爸爸）入围最佳男配角，请大家投他一票！”
+此外，王大陆先前曾因案件遭限制出境，如今却人在北京，也引发外界好奇。依照台湾刑事诉讼相关规定，限制出境有法定期间及延长程序，若期限届满且未再延长，或经法院裁准解除，就能离境。因此，网上流传的遭判死刑消息并无上述案件资讯支持，王大陆目前各案仍须依司法程序进行，不能将网络传言当成判决结果。
 
-她还附上含泪、哭泣及爱心表情符号，并感谢大家的支持，字里行间流露出对父亲的思念。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/06/20250306_ent_darren-wang-5.jpg?w=1200&ssl=1&quality=75" alt="王大陆涉闪兵案首开庭！隔天陪女友吃喝玩乐，再约柯震东续摊至凌晨"></div><p align="center"><em>王大陆涉闪兵案首开庭！隔天陪女友吃喝玩乐，再约柯震东续摊至凌晨</em></p>
 
-本届“最佳男配角”竞争激烈，《正》在10强名单中就占了3席，除了许绍雄，同剧演员马贯东及黄庭锋也成功入围。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/30/20260930_ent_darren-wang-1.jpg?w=1200&ssl=1&quality=75" alt="王大陆个资法案二审 与女友阙沐轩皆否认犯罪"></div><p align="center"><em>王大陆个资法案二审 与女友阙沐轩皆否认犯罪</em></p>
 
-其余入围者包括欧瑞伟、吴伟豪、李成昌、韦家雄、朱敏瀚、阮浩棕及郑子诚。其中，韦家雄更凭《死有对证》及《非份之罪》同时角逐“最佳男主角”及“最佳男配角”。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/29/wa-ta-lu-sentenced-to-6-months-too-lenient.png?w=1200&ssl=1&quality=75" alt="王大陆涉违法查个资遭判6个月 检方认量刑过轻，已提上诉"></div><p align="center"><em>王大陆涉违法查个资遭判6个月 检方认量刑过轻，已提上诉</em></p>
 
-“最佳女主角”方面，佘诗曼凭《正》入围，杨茜尧则凭台庆剧《玫瑰战争》争夺视后宝座。
-
-其余8名入围者为陈炜、陈晓华、刘颖镟、高海宁、张曦雯、林夏薇、姚子羚及王敏奕。
-
-视帝之争同样激烈，《璀璨之城》及《玫》在“最佳男主角”10强名单中各占3席，前者有张智霖、吴卓羲及姜大卫，后者则有陈豪、马国明及陈展鹏。
-
-其余4名入围者为罗子溢、林盛斌、周嘉洛及韦家雄。
-
-“万千星辉颁奖典礼2026”将于2027年1月10日在澳门举行。各奖项最终得主将由观众、业内评审及大会评委会共同选出。
-
-值得一提的是，本届颁奖礼取消设立长达24年的飞跃进步男、女艺员奖，以及最佳男、女新人奖，改设最佳新晋艺人（剧集）奖及最佳新晋艺人（综艺与资讯）奖。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F20261029_ent_charmaine_hui_benz_hui_01.jpg.jpg%3Fitok%3DWgYtckV_&q=75" alt="“我从没试过这么久见不到你......”，许惠菁发文悼念许绍雄"></div><p align="center"><em>“我从没试过这么久见不到你......”，许惠菁发文悼念许绍雄</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F20261029_ent_benz_hui_01.jpg%3Fitok%3DD2JXGzma&q=75" alt="许绍雄逝世一周年！AI视频重现熟悉笑容，幽默“报平安”惹网友泪崩"></div><p align="center"><em>许绍雄逝世一周年！AI视频重现熟悉笑容，幽默“报平安”惹网友泪崩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Fweb_6.png%3Fitok%3D1IS2tKlF&q=75" alt="“欢喜哥”许绍雄离世近一年仍“代言”？ 中国品牌：合约尚未到期"></div><p align="center"><em>“欢喜哥”许绍雄离世近一年仍“代言”？ 中国品牌：合约尚未到期</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F23%2F20260823_ent_charmaine_hui_ruco_chan_sharon_chan_01.jpg%3Fitok%3DArKJwwmp&q=75" alt="许绍雄爱女许惠菁号召星级阵容，陈展鹏、陈敏之加盟打造网络内容"></div><p align="center"><em>许绍雄爱女许惠菁号召星级阵容，陈展鹏、陈敏之加盟打造网络内容</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F17%2F20260417_ent_benz-hui.jpg%3Fitok%3DEJTcM0E3&q=75" alt="许绍雄遗作父子戏，一句“我爱你”太催泪！丘梓谦揭对戏内幕"></div><p align="center"><em>许绍雄遗作父子戏，一句“我爱你”太催泪！丘梓谦揭对戏内幕</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F13%2F20260313_ent_themis.jpg%3Fitok%3D8N_Zf7VL&q=75" alt="佘诗曼化身法官守护公义，许绍雄遗作《正义女神》3月16日上线"></div><p align="center"><em>佘诗曼化身法官守护公义，许绍雄遗作《正义女神》3月16日上线</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/22/20260422_ent_darren-wang-muxuan.jpg?w=1200&ssl=1&quality=75" alt="王大陆和女友找黑白两道查个资，各被判监6个月！"></div><p align="center"><em>王大陆和女友找黑白两道查个资，各被判监6个月！</em></p>
 
 ---
 
@@ -2474,73 +2568,41 @@ English Premier League
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：许绍雄、Benz Hui、许惠菁、Charmaine Hui
+標籤：王大陆、Darren Wang
 
 
 ---
-### 上次连球都没碰到……周杰伦再获澳网邀请，发文问网友：该不该再战？
+### 终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网
 
-*2026-12-17 16:54｜vibes by 8world*
+*2026-12-18 09:01｜vibes by 8world*
 
-（综合讯）天王周杰伦今年1月亮相澳洲网球公开赛，挑战“一分大满贯”表演赛，没想到连球都没碰到就惨遭淘汰！如今时隔近一年，周董再度收到澳网邀请，究竟要重返球场一雪前耻，还是乖乖当个观众？他特地在IG发文询问粉丝意见。除了分享再获邀请的消息，周杰伦还翻出年初参赛的视频，毫不避讳地自嘲：“上次老实说真的太尴尬了。”对于是否再次接受挑战，周杰伦似乎仍在犹豫，更幽默表示：“如果我在球场上赢不了，至少我的装备一定要是冠军。”目前，周杰伦尚未宣布是否接受邀请。粉丝们倒是纷纷留言鼓励：“失去的面子总要补回来”、“你一定要去赴约”。还有人开玩笑表示：“请开始努力练习剪刀石头布。”甚至有歌迷趁机催歌：“哥，你很久之前是不是说你要写一首关于网球的歌。”
+摘要：Meta执行长Mark Zuckerberg与妻子Dr. Priscilla Chan于18日宣布迎来第4个孩子，也是两人的第1个儿子，取名Leo。
 
-摘要：周杰伦时隔近一年再获澳洲网球公开赛邀请，并在IG发文，向粉丝征询是否要重返球场接受挑战。
+两人晒出医院与居家照片分享喜讯；7天前才公开孕照，如今顺利添丁，被视为一家人的圣诞前惊喜。
 
-周杰伦今年1月曾参加澳网“一分大满贯”表演赛，当时连球都没碰到就出局，他也翻出旧视频自嘲表现尴尬。
-
-对于是否再战，周杰伦暂未表态，只幽默称就算球场上赢不了，装备也要像冠军；不少粉丝则留言力挺，还顺势催歌。
+Mark Zuckerberg与Dr. Priscilla Chan婚后已育有3个女儿：Maxima、August和Aurelia；两人从哈佛大学相识，2012年结婚。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
 
-许绍雄遗作入围TVB“最佳男配角”，女儿发文拉票！
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
 
-上次连球都没碰到……周杰伦再获澳网邀请，发文问网友：该不该再战？
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
-天王今年1月亮相澳洲网球公开赛，挑战“一分大满贯”表演赛，没想到
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-2.jpg?w=1200&ssl=1&quality=75"></div>
 
-如今时隔近一年，周董再度收到澳网邀请，究竟要重返球场一雪前耻，还是乖乖当个观众？他特地在IG发文询问粉丝意见。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-3.jpg?w=1200&ssl=1&quality=75"></div>
 
-除了分享再获邀请的消息，周杰伦还翻出年初参赛的视频，毫不避讳地自嘲：“上次老实说真的太尴尬了。”
+（综合讯）家有3个宝贝千金的Meta执行长Mark Zuckerberg，这回终于等来一个儿子。42岁的他与41岁的妻子Dr. Priscilla Chan 今天（18日）一早发文报喜，宣布迎来第4个孩子，也是他们的第1个宝贝儿子，取名Leo。Mark Zuckerberg在贴文简短写下：“Welcome baby Leo！”，并晒出与儿子的甜蜜合照，脸上的喜悦藏都藏不住。
 
-对于是否再次接受挑战，周杰伦似乎仍在犹豫，更幽默表示：“如果我在球场上赢不了，至少我的装备一定要是冠军。”
+从照片看，Mark Zuckerberg在医院低头温柔凝视怀里熟睡的Leo，嘴角露出超融化的微笑。另一张是他与刚生完的Dr. Priscilla Chan的合照，两人眼里满是幸福，Leo贴在妈妈胸前，一边闭眼皱眉，一边把小手举到脸旁，模样超抢戏。最后一张则是已经回到家的温馨日常，Dr. Priscilla Chan换上舒适的灰色圆领针织毛衣，对着镜头露出温柔微笑，怀里紧紧抱着趴睡在胸口的小Leo。
 
-目前，周杰伦尚未宣布是否接受邀请。粉丝们倒是纷纷留言鼓励：“失去的面子总要补回来”、“你一定要去赴约”。还有人开玩笑表示：“请开始努力练习剪刀石头布。”甚至有歌迷趁机催歌：“哥，你很久之前是不是说你要写一首关于网球的歌。”
+就在7天前，Mark Zuckerberg才晒出甜蜜自拍，画面中穿着白T的Dr. Priscilla Chan单手扶着孕肚，笑盈盈地靠在老公身旁，Mark Zuckerberg则挂着含蓄微笑，甜喊：“怀孕的Priscilla最可爱了”。Dr. Priscilla Chan也在IG分享两人牵手漫步花园的照片，直呼：“今年的年终倒数特别令人兴奋！”如今两人顺利迎来Leo，可说是今年最棒的圣诞礼物。
 
-View this post on Instagram
-
-王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_prince_taiwan_hannahquinlivan.jpg%3Fitok%3DG_FJOgVC&q=75" alt="王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅"></div>
-
-华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg%3Fitok%3De3_9owQi&q=75" alt="华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益"></div>
-
-周杰伦武汉演唱会，花$112看大屏幕，你要吗？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2F20261118_ent_e-news-jay-chou-concert_in-wuhanws_.png%3Fitok%3D6qDXuIoo&q=75" alt="周杰伦武汉演唱会，花$112看大屏幕，你要吗？"></div>
-
-葛莱美首设“亚洲流行音乐奖”，周杰伦、林俊杰等华语歌手全落选！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2F20261117_ent_jay-chou-jj-lin_01.jpg%3Fitok%3Dv7huPlLy&q=75" alt="葛莱美首设“亚洲流行音乐奖”，周杰伦、林俊杰等华语歌手全落选！"></div>
-
-周杰伦晒与余文乐打网球画面，陈冠希惊喜留言掀合体呼声！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F14%2F20261114_ent_jay-chou-shaun-yue-edison-chen.jpg%3Fitok%3D2SvDy40Q&q=75" alt="周杰伦晒与余文乐打网球画面，陈冠希惊喜留言掀合体呼声！"></div>
-
-周杰伦网球赛拿亚军 幽默怪球拍：借别人的打不顺手啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_jay-chou-1.jpg%3Fitok%3DOnSqsYb0&q=75" alt="周杰伦网球赛拿亚军 幽默怪球拍：借别人的打不顺手啦"></div>
-
-准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
-
-2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
+事实上，Mark Zuckerberg与Dr. Priscilla Chan婚后育有3个可爱女儿，分别是10岁大姐Maxima、9岁二姐August，与3岁小妹Aurelia。两人从哈佛大学相识，爱情长跑10年，并于2012年5月在加州帕罗奥图自家后院举办惊喜户外婚礼，牵手走过无数里程碑。
 
 ---
 
@@ -2554,7 +2616,163 @@ View this post on Instagram
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：周杰伦、Jay Chou
+標籤：Mark Zuckerberg、Dr. Priscilla Chan
+
+
+---
+### 新加坡最大AI机器人养生馆Natureland Plus进驻Paragon 高压氧舱、石墨烯胶囊、AI推拿一次体验
+
+*2026-12-18 08:48｜吴淑慧*
+
+摘要：Natureland在Paragon开设占地超过4600 ft²的旗舰店Natureland Plus，主打AI机器人养生概念，结合新科技疗程与品牌原有的人手按摩服务。
+
+店内焦点是NIA AI机器人理疗，通过3D扫描和AI穴位定位提供针对性护理，并与治疗师同步进行“Dual Care双效护理”，提升放松与护理效率。
+
+Natureland Plus也推出高压氧治疗、红光热石墨烯胶囊和生物能量足疗等项目；同时保留足底反射疗法、推拿、运动疗法和产前护理等传统人手疗程。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_1.jpg?w=1200&ssl=1&quality=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_3.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_5.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_7.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_8.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_9.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_10.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_11.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_12.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_13.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_14.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_15.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_16.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_17.jpg?w=1200&ssl=1&quality=75"></div>
+
+做SPA按摩也可以很“未来感”！Natureland在Paragon开设全新旗舰店Natureland Plus，占地超过4600 ft²，标榜为新加坡最大的AI机器人养生目的地，把AI机器人理疗、高压氧舱、红光热石墨烯胶囊等新科技，与品牌一向擅长的人手按摩结合在一起。
+
+Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的理解，转化成一套精选科技与个人化疗程。旗舰店最吸睛的是NIA AI机器人理疗，全名Nature Intelligence Assistant，利用3D扫描建立身体数码模型，再以AI穴位和身体模型定位，引导针对性疗程。机器人有多模块附件，可做射频、拔罐刮痧和指压按摩。NIA学习过中医专家标注的超过30万个穴位，以及20年以上经验推拿师傅分享的200多种手法，用来支撑AI指压推拿的精准度和舒适度。
+
+不过Natureland Plus强调，科技不是要取代人手，而是和传统手法并行。招牌的Dual Care双效护理就是机器人与人手同时上阵：NIA负责一个部位，治疗师同时处理颈肩或另一区域，让每一分钟都在放松。NIA Body Relief组合由NIA做腹部或背部、或AI指压推拿，治疗师同步做30分钟颈肩护理，促销价从$60+起；NIA AI Body Sculpting则把机器人精准护理和手持射频结合，同时针对腰、手臂和大腿等部位，从$68+起。
+
+除了机器人，店内还有几项独立科技体验。高压氧治疗（HBOT）让顾客在加压环境中呼吸氧气，增加身体组织的氧气供应，常用于运动恢复和保健；硬壳舱可容纳两人，配独立氧气面罩、舒适座椅和温度控制，50分钟疗程首位$90+、第二位$60+，仅限首次体验。红光热石墨烯胶囊则把六项功能集于一身：石墨烯红外线加热、红光疗法、全身振动、零重力姿势、负离子空气技术和五行音乐，30分钟$45+，还可加$10做15分钟智能眼部护理。生物能量足疗则通过脚底温热帮助放松，Dual Care组合把30分钟足疗和30分钟头肩按摩同时进行，$55+。
+
+当然，传统人手疗程依然是核心，足底反射疗法、身体放松疗法、推拿、运动疗法和产前护理都继续提供，治疗师会根据个人舒适度和紧绷部位调整手法。
+
+地点：Paragon，290 Orchard Road #04-47/48/48A，Singapore 238859
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Natureland Plus、Paragon
+
+
+---
+### 新加坡缆车2027年3月变Hogwarts “Harry Potter”主题车厢、打卡装置一路玩到2028
+
+*2026-12-18 10:21｜吴淑慧*
+
+摘要：新加坡缆车宣布，2027年3月1日起推出“Singapore Cable Car x Harry Potter: Celebrate Hogwarts”主题企划，把魔法体验带到花柏山，活动持续至2028年1月。
+
+花柏山线车厢将换上Hogwarts四大学院配色，乘客可在高空欣赏港景；山顶也会设置“Harry Potter”拍照装置，营造沉浸式主题氛围。
+
+新加坡缆车礼品店将售卖“Harry Potter”相关商品。票价方面，花柏山线往返成人$33、4至12岁儿童$22，3岁以下免费。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_1.jpg?w=1200&ssl=1&quality=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_3.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_5.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_7.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_8.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_9.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_10.jpg?w=1200&ssl=1&quality=75"></div>
+
+麻瓜们，注意啦！新加坡缆车（Singapore Cable Car）宣布，从2027年3月1日起推出“Singapore Cable Car x Harry Potter: Celebrate Hogwarts”主题企划，把Hogwarts的魔法世界带上花柏山和缆车，活动一路持续到2028年1月。
+
+这次企划最吸睛的，是新加坡缆车花柏山线（Mount Faber Line）的车厢将换上Hogwarts四个学院的颜色，Gryffindor、Slytherin、Hufflepuff和Ravenclaw，让乘客在海拔100m的高空，一边看新加坡港景，一边感受魔法氛围。
+
+除了主题车厢，花柏山山顶从大厅到登车处还会设置一系列“Harry Potter”主题拍照装置，新加坡缆车礼品店也会售卖“Harry Potter”相关商品，让你把这段魔法旅程带回家。更多细节会在临近开幕时公布。
+
+票价方面，花柏山线往返成人$33、4至12岁儿童$22，3岁以下免费。活动从2027年3月1日持续到2028年1月，横跨近1年，你可以慢慢安排朝圣时间。
+
+花柏山 Leisure 集团旗下还有SkyHelix Sentosa、圣淘沙岛巴士游、Arbora @ Mount Faber Peak、Dusk @ Mount Faber Peak等设施，配合这次“Harry Potter”主题，从山顶到缆车都能沉浸在魔法氛围里。2027年3月，记得穿上学院袍，去花柏山搭一趟开往Hogwarts的缆车吧。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/20/20251121_ls_mountfaber_pokemon.jpg?w=1200&ssl=1&quality=75" alt="Pokémon空降新加坡缆车，let's catch them all！"></div><p align="center"><em>Pokémon空降新加坡缆车，let's catch them all！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/28/20250728_ls_cable-car-sky-dining-5.jpg?w=1200&ssl=1&quality=75" alt="高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴"></div><p align="center"><em>高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：新加坡缆车、singapore cable car、Harry Potter
 
 
 ---
@@ -2572,9 +2790,15 @@ View this post on Instagram
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DUncG5jDl&q=75" alt="（图：艺人社交媒体）"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg?w=1200&ssl=1&quality=75" alt="（图：艺人社交媒体）"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 韩国天团BTS（防弹少年团）12月17日、19日、20日及22日在新加坡举行4场演唱会，各地粉丝纷纷准备好赴约。原来，本地演艺圈也有3位资深“ARMY”！
 
@@ -2592,7 +2816,7 @@ View this post on Instagram
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3D4csXVvlf&q=75" alt="BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手"></div><p align="center"><em>BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_ji-chang-wook.jpg%3Fitok%3DmvMvkOqf&q=75" alt="池昌旭主持AAA破音笑翻全网，连BTS柾国也转发！本尊高EQ回：大家开心就好"></div><p align="center"><em>池昌旭主持AAA破音笑翻全网，连BTS柾国也转发！本尊高EQ回：大家开心就好</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ent_ji-chang-wook.jpg?w=1200&ssl=1&quality=75" alt="池昌旭主持AAA破音笑翻全网，连BTS柾国也转发！本尊高EQ回：大家开心就好"></div><p align="center"><em>池昌旭主持AAA破音笑翻全网，连BTS柾国也转发！本尊高EQ回：大家开心就好</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
@@ -2614,121 +2838,15 @@ View this post on Instagram
 
 
 ---
-### 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-*2026-12-17 10:20｜vibes by 8world*
-
-“麻瓜们”，准备好一起重返魔法世界了吗？HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣诞节全球首播，全新一代魔法“铁三角”也正式亮相。最新曝光的预告片中，3名小演员互动自然又有默契，让不少网友对新版剧集充满期待。改编自英国作家J.K. Rowling广受全球读者喜爱的系列小说，“Harry Potter”电影系列多年来风靡全球，成为不少观众心目中的经典。如今以8集电视剧形式重新演绎，自宣布开拍以来便备受关注。新版影集由Francesca Gardiner担任编剧及执行制作人，Mark Mylod则负责执导多集剧情，并兼任执行制作人。新一代魔法“铁三角”分别由Dominic McLaughlin饰演“Harry Potter”、Arabella Stanton饰演“Hermione Granger”，以及Alastair Stout饰演“Ron Weasley”。其他演员还包括John Lithgow饰演“Albus Dumbledore”、Janet McTeer饰演“Minerva McGonagall”、Paapa Essiedu饰演“Severus Snape”，以及Nick Frost饰演“Rubeus Hagrid”等。剧集每集约1小时，于12月25日圣诞节全球首播，HBO Max将于4pm一次上线两集。后续集数则从2027年1月4日至2月8日，每逢星期一9am上线。
-
-摘要：HBO原创剧集“Harry Potter and the Philosopher's Stone”定于12月25日圣诞节全球首播，最新预告同步曝光，新版魔法“铁三角”正式亮相。
-
-Dominic McLaughlin、Arabella Stanton和Alastair Stout分别饰演“Harry Potter”、“Hermione Granger”与“Ron Weasley”，3人互动自然，引发关注。
-
-新系列共8集，每集约1小时，HBO Max将于圣诞当天4pm上线两集，后续从2027年1月4日至2月8日每周日9am更新一集。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-“麻瓜们”，准备好一起重返魔法世界了吗？
-
-HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣诞节全球首播，全新一代魔法“铁三角”也正式亮相。最新曝光的预告片中，3名小演员互动自然又有默契，让不少网友对新版剧集充满期待。
-
-改编自英国作家J.K. Rowling广受全球读者喜爱的系列小说，“Harry Potter”电影系列多年来风靡全球，成为不少观众心目中的经典。如今以8集电视剧形式重新演绎，自宣布开拍以来便备受关注。
-
-新版影集由Francesca Gardiner担任编剧及执行制作人，Mark Mylod则负责执导多集剧情，并兼任执行制作人。
-
-新一代魔法“铁三角”分别由Dominic McLaughlin饰演“Harry Potter”、Arabella Stanton饰演“Hermione Granger”，以及Alastair Stout饰演“Ron Weasley”。
-
-其他演员还包括John Lithgow饰演“Albus Dumbledore”、Janet McTeer饰演“Minerva McGonagall”、Paapa Essiedu饰演“Severus Snape”，以及Nick Frost饰演“Rubeus Hagrid”等。
-
-剧集每集约1小时，于12月25日圣诞节全球首播，HBO Max将于4pm一次上线两集。后续集数则从2027年1月4日至2月8日，每逢星期一9am上线。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F26%2F20260326_ent_harry-potter3.jpg%3Fitok%3DMCDIAN0y&q=75" alt="“Harry Potter”电视剧预告片曝光，圣诞节就要开播！"></div><p align="center"><em>“Harry Potter”电视剧预告片曝光，圣诞节就要开播！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F09%2F20260909_ent_harrypotter.jpg%3Fitok%3DCYT4Ofv6&q=75" alt="剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！"></div><p align="center"><em>剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F10%2F20260310_ent_harry-potter-series.jpg%3Fitok%3DppT7le9r&q=75" alt="“Harry Potter”电视剧开拍爆霸凌风波！童星互殴被高层赶出剧组"></div><p align="center"><em>“Harry Potter”电视剧开拍爆霸凌风波！童星互殴被高层赶出剧组</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F16%2F20250716_ent_harrypotter_01.jpg%3Fitok%3D03deniVr&q=75" alt="“Harry Potter”剧集版英国开拍，主角造型剧照曝光！"></div><p align="center"><em>“Harry Potter”剧集版英国开拍，主角造型剧照曝光！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2F20250611_ent_harrypotter.jpg%3Fitok%3DuXRDKSuy&q=75" alt="“Harry Potter”原创剧集再公开9位角色演员名单！"></div><p align="center"><em>“Harry Potter”原创剧集再公开9位角色演员名单！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F31%2F20250531_ent_harrypotter.jpg%3Fitok%3Dwergqyoy&q=75" alt="“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Harry Potter、哈利波特、HBO、Harry Potter and the Philosopher's Stone、圣诞2026
-
-
----
-### 开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？
-
-*2026-12-17 15:04｜vibes by 8world*
-
-摘要：BTS于12月14日晚抵达新加坡，将于17日、19日、20日及22日在国家体育场举行4场“Arirang”世界巡回演唱会。
-
-开唱前，BTS成员在狮城行程满档。J-Hope、V和Jungkook被目击到老巴刹吃沙爹，J-Hope和V也现身滨海湾金沙逛街。
-
-此前，RM、V、Jimin及J-Hope曾光顾桥南路一家韩国餐馆，也有消息指成员到访新加坡国家美术馆，边巡演边体验本地风情。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3D805JfpGM&q=75"></div>
-
-（综合讯）韩国天团 BTS（防弹少年团）今天（17日）正式在狮城开唱 ，成员趁着演出前的空档四处趴趴走，从品尝美食到逛街、欣赏艺术展，尽情体验本地风情。继早前有成员被拍到光顾韩国餐馆后，J-Hope和V昨天又被粉丝目击在滨海湾金沙逛街，晚上更与Jungkook一同现身老巴刹吃沙爹，让巧遇偶像的粉丝惊喜不已！
-
-从网上流传的视频可见，3人在品尝本地美食之余，似乎也在拍摄视频素材，不知是否会与全球粉丝分享这趟狮城之旅。
-
-BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在国家体育场举行4场“Arirang”世界巡回演唱会。
-
-开唱前的几天，成员也没闲着。RM、V、Jimin及J-Hope早前光顾桥南路一家韩国餐馆，4人被拍到从餐馆后门离开。此外，也有消息指成员曾到访新加坡国家美术馆。
-
-从高雄夜市吃到新加坡老巴刹，BTS成员的巡演之旅可谓美食、观光两不误。继沙爹之后，不知还有哪些狮城美食会成功俘虏他们的味蕾？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DbZWrRJVG&q=75" alt="“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_bts-1.jpg%3Fitok%3DSSuPeVDB&q=75" alt="62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3D4csXVvlf&q=75" alt="BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手"></div><p align="center"><em>BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：BTS、BTS热浪、BTS THE CITY ARIRANG SINGAPORE
-
-
----
 ### 认爱“美术系欧巴”金忠宰3年情断 郑恩彩证实分手！
 
 *2026-12-18 10:00｜vibes by 8world*
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_jung-eun-chae-kim-chung-jae-1.jpg%3Fitok%3DYiVB8a78&q=75"></div>
 
@@ -2782,6 +2900,12 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_mayday-ashin-1.jpg%3Fitok%3D4xNaPORF&q=75"></div>
 
 （综合讯）演唱会最后，全场唱起生日快乐歌，阿信许愿，4位五月天团员送上的花篮上，有两个牌子写着：“一场够吗”、“每个孤单天亮、你都一个人唱，再唱、再唱、再唱、再唱……”。
@@ -2824,44 +2948,6 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 
 ---
-### 王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的
-
-*2026-12-18 09:29｜vibes by 8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_darren-wang-2.jpg%3Fitok%3DzsbMgUM9&q=75"></div>
-
-（综合讯）网络上突然疯传王大陆遭判死刑，消息离谱到不少网友都吓了一跳。面对这波传闻，王大陆今天（18日）1.19am突然在微博发文，简短写下：“我在北京挺好的”，疑似亲自报平安，也被外界解读为间接回应死刑传闻。一句话，没有解释，没有反驳，就是告诉大家人还好好的。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_darren-wang-1.jpg%3Fitok%3DWlC2kOa4&q=75"></div>
-
-事实上，王大陆目前涉及的司法案件主要有3起。个资案部分，新北地方法院于2026年4月22日 一审判处他有期徒刑6个月 ，得易科罚金18万台币（约7080新元），不过王大陆与检方双方都提出上诉，目前 二审尚未宣判 。 逃兵役案 方面，他涉嫌透过伪造病历逃避兵役，2025年11月18日出庭时当庭认罪并鞠躬道歉，检方则求刑1年，目前案件仍待法院判决。另外，先前引发“杀人未遂”争议的司机纠纷，警方最初确实朝杀人未遂方向移送，但检方隔日便将案由改为伤害罪，王大陆以500万台币（约19.7万新元）交保，并遭限制出境、出海及住居。
-
-此外，王大陆先前曾因案件遭限制出境，如今却人在北京，也引发外界好奇。依照台湾刑事诉讼相关规定，限制出境有法定期间及延长程序，若期限届满且未再延长，或经法院裁准解除，就能离境。因此，网上流传的遭判死刑消息并无上述案件资讯支持，王大陆目前各案仍须依司法程序进行，不能将网络传言当成判决结果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F06%2F20250306_ent_darren-wang-5.jpg%3Fitok%3DQr-zKrE_&q=75" alt="王大陆涉闪兵案首开庭！隔天陪女友吃喝玩乐，再约柯震东续摊至凌晨"></div><p align="center"><em>王大陆涉闪兵案首开庭！隔天陪女友吃喝玩乐，再约柯震东续摊至凌晨</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F30%2F20260930_ent_darren-wang-1.jpg%3Fitok%3DepQHDzaX&q=75" alt="王大陆个资法案二审 与女友阙沐轩皆否认犯罪"></div><p align="center"><em>王大陆个资法案二审 与女友阙沐轩皆否认犯罪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F29%2Fwa-ta-lu-sentenced-to-6-months-too-lenient.png%3Fitok%3DfVw9QxFs&q=75" alt="王大陆涉违法查个资遭判6个月 检方认量刑过轻，已提上诉"></div><p align="center"><em>王大陆涉违法查个资遭判6个月 检方认量刑过轻，已提上诉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F22%2F20260422_ent_darren-wang-muxuan.jpg%3Fitok%3DMohFPy0z&q=75" alt="王大陆和女友找黑白两道查个资，各被判监6个月！"></div><p align="center"><em>王大陆和女友找黑白两道查个资，各被判监6个月！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：王大陆、Darren Wang
-
-
----
 ### 岛的岁月，故人的情谊 梁文福和许南盛再续新谣情缘
 
 *2026-12-18 08:54｜高明*
@@ -2878,9 +2964,15 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_01.jpeg%3Fitok%3DvMLkvWsL&q=75" alt="（图：梁文福、许南盛提供）"></div><p align="center"><em>（图：梁文福、许南盛提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_01.jpeg?w=1200&ssl=1&quality=75" alt="（图：梁文福、许南盛提供）"></div><p align="center"><em>（图：梁文福、许南盛提供）</em></p>
 
 有些重逢，需要岁月的铺垫；有些歌，必须走过一段共同的生命历程，才唱得出其中的深意。
 
@@ -2888,7 +2980,7 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 这次合作，也让两人重新回望：在这个四面环海的岛国长大，岛——究竟在他们生命里留下了什么？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_02.jpeg%3Fitok%3DA933AHmb&q=75" alt="（图：《星期二特写：海岛岁月》提供）"></div><p align="center"><em>（图：《星期二特写：海岛岁月》提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_02.jpeg?w=1200&ssl=1&quality=75" alt="（图：《星期二特写：海岛岁月》提供）"></div><p align="center"><em>（图：《星期二特写：海岛岁月》提供）</em></p>
 
 在此之前，梁文福也曾受邀为《星期二特写》的《星洲头家》系列谱写主题歌《头家》（张泛主唱）。说起来， 他和新传媒的缘分由来已久。从电视剧《青春123》、《生活歌手》、《悲欢岁月》等，到台歌《看电视》，对他而言，为电视写歌，与当年新谣时期纯粹抒发自我的方式截然不同。
 
@@ -2906,9 +2998,9 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 因此他懂得，《海岛岁月》呈现的不只是地理上的岛屿，更是一种不同的生活节奏与存在方式。每一座离岛都有自己的历史、生态与角色——有人在岛上生活，有人投身研究、环保与保育，默默维系着海洋的生命力。在梁文福眼中，这些都是珍贵的守护。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_03.jpeg%3Fitok%3DhlaJ2U_I&q=75" alt="（图：梁文福提供）"></div><p align="center"><em>（图：梁文福提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_03.jpeg?w=1200&ssl=1&quality=75" alt="（图：梁文福提供）"></div><p align="center"><em>（图：梁文福提供）</em></p>
 
-作为在岛国长大的文人，梁文福并不把岛视作与世隔绝的孤地，而是被大海拥抱着的一片土地。主题曲的核心歌词便问道：“如果不经岁月，大海会是什么？如果不经岁月，我们又会是什么？”
+作为在岛国长大的文人，梁文福并不把岛视作与世隔绝的孤地，而是被大海拥抱着的一片土地。主题曲的核心歌词便问道：“如果没有大海，岛会是什么？若不经岁月，我又是什么？”
 
 辽阔无边的大海面前，岛的确渺小，容易让人联想到孤单；但换个角度，岛其实一直在海的怀抱之中。这让他想到没有广阔腹地、却在历史中走出自己力量的新加坡。有人认为岛民四面环海、无处可退，容易出于自保而显得自私，梁文福却认为，那更是一种自强：“新加坡从过去到现在都有这种精神，我们有危机感，也必须自助和互助。”弱点未必只是局限，也能转化为强大的动力，让人懂得珍惜彼此。
 
@@ -2920,7 +3012,7 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 假设《海·岛·岁月》需要的是一把女声，他会想到歌声带有文艺气息的 黄譓赪 。谈及当年唱过自己作品的黄譓赪，他怀有一份温柔的惦念。曾是新谣中坚分子的她，如今淡出公众视野、过着自己选择的生活，梁文福既尊重，也觉得黄譓赪与离岛有种微妙的相似——虽在本岛之外，却依然是新加坡的一部分；虽不再站在聚光灯下，却依然是新谣时代的一部分，也是大家珍惜的朋友。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_04.jpeg%3Fitok%3DUi--xkTp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_04.jpeg?w=1200&ssl=1&quality=75"></div>
 
 如果说梁文福眼中的岛，是大海怀抱里的土地，那么许南盛对岛的感受，则多了一份亲身经历过的距离与归属。
 
@@ -2932,7 +3024,7 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 这正是他理解的主题曲精神：像一声轻柔的呼唤，邀请忙碌的人们暂时抽离，放慢脚步，重新看清身边的人与风景。离岛与本岛只隔着一片海，时间却仿佛慢了下来，让人在离开喧嚣后，重新发现熟悉的一切有多么珍贵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_05.jpeg%3Fitok%3D5c42r94h&q=75" alt="（图：许南盛提供）"></div><p align="center"><em>（图：许南盛提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_05.jpeg?w=1200&ssl=1&quality=75" alt="（图：许南盛提供）"></div><p align="center"><em>（图：许南盛提供）</em></p>
 
 除了演唱主题曲，许南盛也接下了这个纪录片系列的旁白任务。
 
@@ -2958,9 +3050,9 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 6集《星期二特写：海岛岁月》将在2027年1月5日启播。主题曲《海·岛·岁月》今天（12月18日）9.50am在CAPITAL 958首播。歌曲MV同日起于新传媒8频道、meWATCH、YouTube播出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F28%2F20260328_ent_capital958.jpg%3Fitok%3DTriQnfAw&q=75" alt="新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！"></div><p align="center"><em>新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/28/20260328_ent_capital958.jpg?w=1200&ssl=1&quality=75" alt="新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！"></div><p align="center"><em>新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg%3Fitok%3D8qvIxhby&q=75" alt="时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲"></div><p align="center"><em>时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg?w=1200&ssl=1&quality=75" alt="时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲"></div><p align="center"><em>时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲</em></p>
 
 ---
 
@@ -2984,7 +3076,13 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 我的哥哥是海王微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。冠馨考入哥哥所在的大学后，因冠霆的情债遭混混围堵，幸得建筑系另一位系草刘康盛（杨言饰）出手相救，两人逐渐萌生情愫。然而，冠霆发现康盛的前女友竟是与自己暧昧中的郑依依（吕佳颖饰），怀疑康盛接近妹妹是为了报复自己。冠馨不顾哥哥反对，坚持追求爱情；康盛却在报复过程中动了真情，而依依既想得到冠霆的承诺，又不甘心康盛移情别恋，4人因此陷入错综复杂的情感纠葛。现已在Mediacorp Microdrama TikTok上线；12月24日，星期四，mewatch及Mediacorp Drama YouTube上线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_01.jpg%3Fitok%3DOuSVLA6_&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261217_ent_tvhighlights_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。
 
@@ -2994,7 +3092,7 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 现已在 Mediacorp Microdrama TikTok 上线；12月24日，星期四，mewatch及 Mediacorp Drama YouTube 上线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_04.jpg%3Fitok%3DJXhkBF9h&q=75" alt="（图：Netflix）"></div><p align="center"><em>（图：Netflix）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261217_ent_tvhighlights_04.jpg?w=1200&ssl=1&quality=75" alt="（图：Netflix）"></div><p align="center"><em>（图：Netflix）</em></p>
 
 从巴黎街头到意大利浪漫之旅，Netflix人气剧集“Emily in Paris”陪伴观众走过多段精彩的爱情与职场故事，如今将迎来第6季最终篇章！Lily Collins再度回归，Emily不仅将与Gabriel在希腊重逢，Mindy的三角恋、Sylvie的职场挑战也将迎来新发展，加上希腊、摩纳哥等梦幻场景与令人期待的时尚造型。
 
@@ -3004,7 +3102,7 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 12月24日，星期四，Netflix上线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_02.jpg%3Fitok%3DwrKuGw5O&q=75" alt="（图：HBO Max）"></div><p align="center"><em>（图：HBO Max）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261217_ent_tvhighlights_02.jpg?w=1200&ssl=1&quality=75" alt="（图：HBO Max）"></div><p align="center"><em>（图：HBO Max）</em></p>
 
 HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全球首播，由Dominic McLaughlin饰演“Harry”、Arabella Stanton饰演“Hermione”，以及Alastair Stout饰演“Ron”。
 
@@ -3014,7 +3112,7 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 12月25日，星期五，4pm，HBO频道（Singtel Ch 420；Starhub Ch 601）及HBO Max上线首两集。首两集播出后，剧集将于2027年1月4日至2月8日，每周9am在HBO及HBO Max推出新一集。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_03.jpg%3Fitok%3D3Ryi1qWw&q=75" alt="（图：Disney+）"></div><p align="center"><em>（图：Disney+）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261217_ent_tvhighlights_03.jpg?w=1200&ssl=1&quality=75" alt="（图：Disney+）"></div><p align="center"><em>（图：Disney+）</em></p>
 
 改编自日本超人气手游的“Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw”，延续首季的好口碑，全新8集故事正式展开，熟悉角色与全新挑战即将登场，带领观众再度踏入充满魔法与阴谋的神秘仙境。
 
@@ -3040,33 +3138,49 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 
 ---
-### 终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网
+### 开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？
 
-*2026-12-18 09:01｜vibes by 8world*
+*2026-12-17 15:04｜vibes by 8world*
 
-摘要：Meta执行长Mark Zuckerberg与妻子Dr. Priscilla Chan于18日宣布迎来第4个孩子，也是两人的第1个儿子，取名Leo。
+摘要：BTS于12月14日晚抵达新加坡，将于17日、19日、20日及22日在国家体育场举行4场“Arirang”世界巡回演唱会。
 
-两人晒出医院与居家照片分享喜讯；7天前才公开孕照，如今顺利添丁，被视为一家人的圣诞前惊喜。
+开唱前，BTS成员在狮城行程满档。J-Hope、V和Jungkook被目击到老巴刹吃沙爹，J-Hope和V也现身滨海湾金沙逛街。
 
-Mark Zuckerberg与Dr. Priscilla Chan婚后已育有3个女儿：Maxima、August和Aurelia；两人从哈佛大学相识，2012年结婚。
+此前，RM、V、Jimin及J-Hope曾光顾桥南路一家韩国餐馆，也有消息指成员到访新加坡国家美术馆，边巡演边体验本地风情。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_mark-zuckerberg-1.jpg%3Fitok%3DCzlsisc8&q=75" alt="（图：Mark Zuckerberg FB）"></div><p align="center"><em>（图：Mark Zuckerberg FB）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_mark-zuckerberg-2.jpg%3Fitok%3DETol64yC&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_mark-zuckerberg-3.jpg%3Fitok%3DGIau5bQg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
-（综合讯）家有3个宝贝千金的Meta执行长Mark Zuckerberg，这回终于等来一个儿子。42岁的他与41岁的妻子Dr. Priscilla Chan 今天（18日）一早发文报喜，宣布迎来第4个孩子，也是他们的第1个宝贝儿子，取名Leo。Mark Zuckerberg在贴文简短写下：“Welcome baby Leo！”，并晒出与儿子的甜蜜合照，脸上的喜悦藏都藏不住。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3D805JfpGM&q=75"></div>
 
-从照片看，Mark Zuckerberg在医院低头温柔凝视怀里熟睡的Leo，嘴角露出超融化的微笑。另一张是他与刚生完的Dr. Priscilla Chan的合照，两人眼里满是幸福，Leo贴在妈妈胸前，一边闭眼皱眉，一边把小手举到脸旁，模样超抢戏。最后一张则是已经回到家的温馨日常，Dr. Priscilla Chan换上舒适的灰色圆领针织毛衣，对着镜头露出温柔微笑，怀里紧紧抱着趴睡在胸口的小Leo。
+（综合讯）韩国天团 BTS（防弹少年团）今天（17日）正式在狮城开唱 ，成员趁着演出前的空档四处趴趴走，从品尝美食到逛街、欣赏艺术展，尽情体验本地风情。继早前有成员被拍到光顾韩国餐馆后，J-Hope和V昨天又被粉丝目击在滨海湾金沙逛街，晚上更与Jungkook一同现身老巴刹吃沙爹，让巧遇偶像的粉丝惊喜不已！
 
-就在7天前，Mark Zuckerberg才晒出甜蜜自拍，画面中穿着白T的Dr. Priscilla Chan单手扶着孕肚，笑盈盈地靠在老公身旁，Mark Zuckerberg则挂着含蓄微笑，甜喊：“怀孕的Priscilla最可爱了”。Dr. Priscilla Chan也在IG分享两人牵手漫步花园的照片，直呼：“今年的年终倒数特别令人兴奋！”如今两人顺利迎来Leo，可说是今年最棒的圣诞礼物。
+从网上流传的视频可见，3人在品尝本地美食之余，似乎也在拍摄视频素材，不知是否会与全球粉丝分享这趟狮城之旅。
 
-事实上，Mark Zuckerberg与Dr. Priscilla Chan婚后育有3个可爱女儿，分别是10岁大姐Maxima、9岁二姐August，与3岁小妹Aurelia。两人从哈佛大学相识，爱情长跑10年，并于2012年5月在加州帕罗奥图自家后院举办惊喜户外婚礼，牵手走过无数里程碑。
+BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在国家体育场举行4场“Arirang”世界巡回演唱会。
+
+开唱前的几天，成员也没闲着。RM、V、Jimin及J-Hope早前光顾桥南路一家韩国餐馆，4人被拍到从餐馆后门离开。此外，也有消息指成员曾到访新加坡国家美术馆。
+
+从高雄夜市吃到新加坡老巴刹，BTS成员的巡演之旅可谓美食、观光两不误。继沙爹之后，不知还有哪些狮城美食会成功俘虏他们的味蕾？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DbZWrRJVG&q=75" alt="“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_bts-1.jpg?w=1200&ssl=1&quality=75" alt="62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3D4csXVvlf&q=75" alt="BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手"></div><p align="center"><em>BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 ---
 
@@ -3080,221 +3194,7 @@ Mark Zuckerberg与Dr. Priscilla Chan婚后已育有3个女儿：Maxima、August�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：Mark Zuckerberg、Dr. Priscilla Chan
-
-
----
-### 新加坡最大AI机器人养生馆Natureland Plus进驻Paragon 高压氧舱、石墨烯胶囊、AI推拿一次体验
-
-*2026-12-18 08:48｜吴淑慧*
-
-摘要：Natureland在Paragon开设占地超过4600 ft²的旗舰店Natureland Plus，主打AI机器人养生概念，结合新科技疗程与品牌原有的人手按摩服务。
-
-店内焦点是NIA AI机器人理疗，通过3D扫描和AI穴位定位提供针对性护理，并与治疗师同步进行“Dual Care双效护理”，提升放松与护理效率。
-
-Natureland Plus也推出高压氧治疗、红光热石墨烯胶囊和生物能量足疗等项目；同时保留足底反射疗法、推拿、运动疗法和产前护理等传统人手疗程。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_1.jpg%3Fitok%3D2-kFcdM-&q=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_2.jpg%3Fitok%3D49crr7Kd&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_3.jpg%3Fitok%3DW7eaDF3E&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_4.jpg%3Fitok%3DlvswMj2q&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_5.jpg%3Fitok%3DlBPL5_g3&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_6.jpg%3Fitok%3DjeoKTYN9&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_7.jpg%3Fitok%3Dos6r8o5K&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_8.jpg%3Fitok%3Dp8j-nnRn&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_9.jpg%3Fitok%3DHsQ2rzUT&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_10.jpg%3Fitok%3Dhb-yZWz1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_11.jpg%3Fitok%3DsfwJCbn2&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_12.jpg%3Fitok%3D2oX1ZI3p&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_13.jpg%3Fitok%3D9GgmbRSS&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_14.jpg%3Fitok%3D5MDpYhrM&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_15.jpg%3Fitok%3Dt58NQjA-&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_16.jpg%3Fitok%3DNMmZ_4R9&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_17.jpg%3Fitok%3DP-wECHvi&q=75"></div>
-
-做SPA按摩也可以很“未来感”！Natureland在Paragon开设全新旗舰店Natureland Plus，占地超过4600 ft²，标榜为新加坡最大的AI机器人养生目的地，把AI机器人理疗、高压氧舱、红光热石墨烯胶囊等新科技，与品牌一向擅长的人手按摩结合在一起。
-
-Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的理解，转化成一套精选科技与个人化疗程。旗舰店最吸睛的是NIA AI机器人理疗，全名Nature Intelligence Assistant，利用3D扫描建立身体数码模型，再以AI穴位和身体模型定位，引导针对性疗程。机器人有多模块附件，可做射频、拔罐刮痧和指压按摩。NIA学习过中医专家标注的超过30万个穴位，以及20年以上经验推拿师傅分享的200多种手法，用来支撑AI指压推拿的精准度和舒适度。
-
-不过Natureland Plus强调，科技不是要取代人手，而是和传统手法并行。招牌的Dual Care双效护理就是机器人与人手同时上阵：NIA负责一个部位，治疗师同时处理颈肩或另一区域，让每一分钟都在放松。NIA Body Relief组合由NIA做腹部或背部、或AI指压推拿，治疗师同步做30分钟颈肩护理，促销价从$60+起；NIA AI Body Sculpting则把机器人精准护理和手持射频结合，同时针对腰、手臂和大腿等部位，从$68+起。
-
-除了机器人，店内还有几项独立科技体验。高压氧治疗（HBOT）让顾客在加压环境中呼吸氧气，增加身体组织的氧气供应，常用于运动恢复和保健；硬壳舱可容纳两人，配独立氧气面罩、舒适座椅和温度控制，50分钟疗程首位$90+、第二位$60+，仅限首次体验。红光热石墨烯胶囊则把六项功能集于一身：石墨烯红外线加热、红光疗法、全身振动、零重力姿势、负离子空气技术和五行音乐，30分钟$45+，还可加$10做15分钟智能眼部护理。生物能量足疗则通过脚底温热帮助放松，Dual Care组合把30分钟足疗和30分钟头肩按摩同时进行，$55+。
-
-当然，传统人手疗程依然是核心，足底反射疗法、身体放松疗法、推拿、运动疗法和产前护理都继续提供，治疗师会根据个人舒适度和紧绷部位调整手法。
-
-地点：Paragon，290 Orchard Road #04-47/48/48A，Singapore 238859
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Natureland Plus、Paragon
-
-
----
-### 新加坡最大街头文化盛事Wicked Culture 2027 1月15至17日滨海湾登场
-
-*2026-12-18 08:25｜吴淑慧*
-
-摘要：Culture Cartel与The Wicked Wallop将于2027年1月15日至17日，在滨海湾金沙会议中心及Bayfront Event Space合办Wicked Culture 2027；活动面积达34000㎡，设逾200个室内摊位和近20000㎡户外体验区，预计吸引超过3万名访客。
-
-户外主打汽车与摩托文化，涵盖Show & Shine、Loud & Proud、FMX Australia特技秀、FPV迷你赛车场等，并有MOONEYES、BMW Motorrad、Triumph Motorcycles等品牌亮相，幸运抽奖可赢取Triumph摩托车。
-
-音乐、舞蹈与艺术阵容丰富：Yung Raja担任音乐总监，联手ALYPH、Hanumankind等演出；Brotherhood成员主持舞蹈活动；GucciGhost、JURA和Sheng Sheng也将带来展览与现场创作，另有逾300名纹身师参与比赛。
-
-现场还集合艺术玩具、街头时尚与餐饮品牌；门票一日票$30、三日票$75，可通行室内外区域，部分工作坊需另购票。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_wicked-culture-2027-1.jpg%3Fitok%3DIV0dRszO&q=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
-
-街头文化迷注意啦！Culture Cartel和The Wicked Wallop首次联手，将于2027年1月15日至17日，在滨海湾金沙会议中心及Bayfront Event Space举办Wicked Culture 2027，这也是历来规模最大的一届。整个活动横跨34000㎡，室内超过200个摊位，户外近20000㎡的动作体验区，预计吸引超过3万名访客，把音乐、舞蹈、艺术、纹身、时尚、汽车和收藏品全部汇集在一起。
-
-户外由The Wicked Wallop坐镇，超过150辆摩托车和汽车将在Show & Shine争夺奖项，来自澳大利亚、中国、印度尼西亚、马来西亚和泰国的改装车同场较劲，还有摩托车音响比赛Loud & Proud。FMX Australia的骑手每天两场表演空中飞跃和后空翻，小朋友也可以参加push bike比赛。日本横滨的MOONEYES、BMW Motorrad、Triumph Motorcycles和Wearnes Harley-Davidson都会亮相，幸运抽奖还有机会把一辆Triumph摩托车骑回家。想体验速度感的话，东南亚首个FPV迷你赛车场Mini Me Racing让你坐进全尺寸模拟器，用第一视角操控迷你车跑赛道。
-
-音乐和舞蹈方面，本地嘻哈歌手Yung Raja首次担任音乐总监，在Soundstage带来“Yung Raja & Friends”，阵容包括ALYPH、韩国嘻哈圈冒起的Double Down、印度嘻哈红人Hanumankind、KOALA、omarKENOBI、Shazza、SHIGGA SHAY和YHB Sleepsalot，为活动首尾两晚压轴。户外还有10岁韩日混血DJ Unikorn（Mini Aoki），7岁就开始打碟，带来bass house、drum and bass和trap。1月16日晚间澳大利亚音乐团体SYBER接管舞台，从8pm一直玩到1am。舞蹈方面，世界嘻哈舞蹈锦标赛两届金牌得主Brotherhood的Adrian Vendiola和Alo Galedo将主持工作坊和见面会，新加坡首个LED篮球场则有K-pop Random Dance Play、1对1嘻哈和Open Styles对决。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_1_1.jpg%3Fitok%3DrZ_tKGdG&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_2.jpg%3Fitok%3DMw6Pksx3&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_1.jpg%3Fitok%3DCBsrCisQ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_2_1.jpg%3Fitok%3Dmk56LTOE&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_3.jpg%3Fitok%3D4YbmWDoy&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_4.jpg%3Fitok%3DnPuiqYo7&q=75"></div>
-
-艺术与纹身部分，GucciGhost（Trevor Andrew）带来新加坡首展“Can't Kill a Ghost”，用沉浸式LED屏幕和档案作品重现他当年在布鲁克林的创作空间。在京都二年坂练就手艺、画过超过3万张脸的JURA会现场画 caricature，约10分钟就能完成。12岁上海摄影师Sheng Sheng带来首个新加坡展览“The World Through Her Eyes”，她4岁拿起胶片相机，已拍近1000卷底片，社交平台粉丝超过460万，3天都会在现场拍宝丽来。纹身比赛则有超过300名纹身师参与，涵盖写实、水彩等风格。
-
-收藏品和时尚同样精彩。韩国艺术玩具先驱Coolrain带来MONSTERZ CREW等作品，印尼设计师玩具协会IDS集合10位独立艺术家，马来西亚的LAOWANG1102带来Sneakerhead系列，印尼SKILLO把摩托车文化和街头服饰融合成树脂骷髅头盔角色。时尚方面，Skechers首次把run club带进活动，每天100个名额，有DJ带跑、冰饮和按摩；韩国24HOUR PARTY PEOPLE、马来西亚Anything JB和TNTCO、本地ARKIVE、Aston Abode、ICHA、Inglorious Union、MOONANDBEAM、RVNTARCHIVE，以及日本Mizuno Sportstyle、MR. BROTHERS CUT CLUB和SIGNPOST都会参与。Buffalo Trace也携手Pharaoh's Horses推出联名服饰。
-
-吃的喝的也不少，A Bar Called Bar、Taufik Batisah创办的CHIX HOT CHICK'N、DirtyPasta、Handlebar、ODEM精品马格利酒、京都咖啡Kurasu Singapore、Yung Raja的MAHA CO及RÖSTii和The Smok Hous都会在场。
-
-Wicked Culture 2027一日票$30，三日票$75，一张票可通行室内外区域，部分工作坊需另购票。开放时间为1月15日12pm至10pm、16日11am至1am、17日11am至10pm。这个1月，约上朋友去滨海湾感受街头文化的火力吧。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Wicked Culture 2027
-
-
----
-### Louis Vuitton香港K11 MUSEA旗舰店开幕 咖啡厅、巧克力店同步登场
-
-*2026-12-18 08:01｜吴淑慧*
-
-摘要：Louis Vuitton Visionary Journeys Hong Kong进驻尖沙咀K11 MUSEA，设有11个展厅，串联品牌170多年历史，并推出香港限定胶囊系列。
-
-全新香港旗舰店同步开设Le Café Louis Vuitton和Le Chocolat Maxime Frédéric at Louis Vuitton，结合维港景观，主打法式甜点、香水灵感鸡尾酒及节庆巧克力。
-
-这次项目是继曼谷、首尔和上海The Louis后的新一站，也见证Louis Vuitton在香港发展逾40年；展览每天10am至10pm开放，咖啡厅与巧克力店需经官网或app预约。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-1.jpeg%3Fitok%3D-Oif362J&q=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_1.jpg%3Fitok%3DqYpafRER&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_2.jpg%3Fitok%3DHk8jxFdA&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_3.jpg%3Fitok%3DCIJxs90_&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_4.jpg%3Fitok%3DnC0NrWle&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_5.jpg%3Fitok%3DcwI-43Vj&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_6.jpg%3Fitok%3DaUr57eot&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_7.jpg%3Fitok%3DptDMsrmJ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_8.jpg%3Fitok%3De8ykS_4K&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_9.jpg%3Fitok%3DJ_Av9ds7&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_10.jpg%3Fitok%3Dx7XVjGvo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_lv-hong-kong-_11.jpg%3Fitok%3DvHbH0bHS&q=75"></div>
-
-时尚迷去香港又有新打卡点！Louis Vuitton Visionary Journeys Hong Kong正式进驻尖沙咀K11 MUSEA，除了11个展厅、横跨品牌170多年历史的展览，以及香港限定胶囊系列，还同步带来Le Café Louis Vuitton咖啡厅和Le Chocolat Maxime Frédéric at Louis Vuitton巧克力店，把品牌的时尚、艺术与旅行世界延伸到餐桌。
-
-两间店都坐落于全新香港旗舰店内，室内设计呼应这座亚热带城市的绿意与温暖。巧克力店直接连通咖啡厅的用餐空间，望出去就是维多利亚港的海景，光是用餐环境就已经很值得打卡。咖啡厅的菜单随时段变化，从清爽早餐到午晚餐和下午茶各有安排，下午时段更变身法式茶室，以“A Journey Through Our Signature Delights”为主题，把全球招牌甜点做成迷你entremets，配上热饮，也可以加选香槟。鸡尾酒单则以3款灵感来自Louis Vuitton香水的“Perfume Cocktails”为核心，还有香港奶茶和红豆冰等本地经典。
-
-另一边的巧克力店带来Maxime Frédéric的节庆创作，佳节系列主角是穿上滑雪装的品牌标志Vivienne Ski，还有3款Spinning Blossom巧克力圣诞球和三棵Chocolate Christmas Trees，经典法国国王饼Galette des Rois也在香港首次登场。
-
-Visionary Journeys Hong Kong是继曼谷、首尔和上海The Louis之后的新一站，也标志着Louis Vuitton进驻香港超过40年。品牌1979年在半岛酒店开设首店，2023年Pharrell Williams男装2024早秋系列更在星光大道、维港与K11 MUSEA之间上演。
-
-展览每天10am至10pm开放；咖啡厅与巧克力店都可透过Louis Vuitton官网及app预约，想去的朋友记得先订位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_louis-vuitton-4.jpg%3Fitok%3D2H1Xy4Ti&q=75" alt="Louis Vuitton打造圣诞巧克力森林！滑雪版Vivienne、会转的圣诞球太犯规"></div><p align="center"><em>Louis Vuitton打造圣诞巧克力森林！滑雪版Vivienne、会转的圣诞球太犯规</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ls_louis-vuitton-1.jpg%3Fitok%3D_z610gTM&q=75" alt="Louis Vuitton F1奖杯箱首次公开亮相 9月25日起滨海湾金沙限时展出"></div><p align="center"><em>Louis Vuitton F1奖杯箱首次公开亮相 9月25日起滨海湾金沙限时展出</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F17%2F20260917_ls_louis-vuitton-3.jpg%3Fitok%3Dc3N2JBGs&q=75" alt="世界最佳甜点师Maxime Frédéric操刀！Louis Vuitton把硬箱做成巧克力了，滨海湾金沙开卖！"></div><p align="center"><em>世界最佳甜点师Maxime Frédéric操刀！Louis Vuitton把硬箱做成巧克力了，滨海湾金沙开卖！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2F20260828_ent_yayoi-kusama-louis-vuitton-1.jpg%3Fitok%3DRiW8s2sJ&q=75" alt="草间弥生离世，Louis Vuitton董事长亲悼：与她的合作是所有人的莫大荣幸"></div><p align="center"><em>草间弥生离世，Louis Vuitton董事长亲悼：与她的合作是所有人的莫大荣幸</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Louis Vuitton、Hong Kong、香港
+標籤：BTS、BTS热浪、BTS THE CITY ARIRANG SINGAPORE
 
 
 ---
@@ -3313,6 +3213,12 @@ Visionary Journeys Hong Kong是继曼谷、首尔和上海The Louis之后的新�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3DAtH-sDVJ&q=75"></div>
 
@@ -3374,7 +3280,13 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_bts-_1.jpg%3Fitok%3DKH-dG75n&q=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
 
@@ -3440,67 +3352,41 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 
 ---
-### “Dune: Part Three” 史诗终章谱写权力与宿命的悲歌
+### “Avengers: Doomsday”负评狂洗 导演Joe Russo喊话粉丝：看过再评价
 
-*2026-12-16 19:46｜林家豪*
+*2026-12-18 07:45｜vibes by 8world*
 
-摘要：《Dune: Part Three》为“Dune”系列收官，故事设定在“Paul”登上帝位近20年后，聚焦他从流亡王子变成令人畏惧的皇帝。
+摘要：Joe Russo在伦敦放映活动回应“Avengers: Doomsday”负评，称作品本来就不是“安全牌”，并呼吁观众先亲自看完再判断，避免剧透。
 
-“Paul”与“Irulan公主”维持政治婚姻，却与“Chani”渐行渐远；影片借这段破裂感情，带出权力、信仰与宿命交织下的沉重代价。
+Joe Russo以“Avengers: Infinity War”当年争议为例，指真正让人记住的作品往往会引发讨论，这次回归也是拍给粉丝看的。
 
-Denis Villeneuve延续系列震撼影像风格，沙漠战争与沙虫场面仍具大银幕气势；不过政治、宗教与情感线并行，也让部分剧情显得仓促。
+Joe Russo透露“Avengers: Secret Wars”预计3周后开拍；“Avengers: Doomsday”核心探讨的是，人愿意为所爱之人牺牲到什么程度。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_01.jpg%3Fitok%3DOGP_Oind&q=75" alt="20261216 ent dunepart3 01"></div><p align="center"><em>20261216 ent dunepart3 01</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
 
-（图：Warner Bros.）
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
-改编自经典科幻小说的“Dune”系列电影迎来最终章“Dune: Part Three”，为这段横跨权力、信仰、宿命与爱情的科幻史诗画下句点。电影延续前两部令人叹为观止的视觉美学，却以更阴郁、悲凉的基调，揭示至高权力背后的残酷代价，以及个人在命运洪流中的挣扎与无奈。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_avengers-doomsday-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-“Paul”（Timothée Chalamet饰）夺取帝国统治权的近20年后。昔日背负家族血仇的流亡王子，如今已成为发动无数战争、令人畏惧的皇帝。
+（综合讯）漫威年度巨作“Avengers: Doomsday”上映后评价两极，负评一波一波洗上来，导演Joe Russo在伦敦放映活动上终于开口回应。他没有说负评不成立，只说了一件事：这部电影本来就不是“安全牌”。他喊话粉丝把手机收起来、不要爆雷，你们可以生气、可以争论，但请亲自做出自己的判断，因为这部电影本来就是拍给你们这些粉丝看的。
 
-他与“Irulan公主”（Florence Pugh饰）维持政治婚姻，与挚爱“Chani”（Zendaya饰）的关系却逐渐走向决裂。面对政治阴谋、背叛与帝国崩塌的幻象，“Paul”不得不直面至高权力所带来的沉重代价。
+Joe Russo在活动致词时说，与弟弟两人回归，不是为了拍一部安全牌的电影，观众也不会想看“安全牌”，因为那样的作品不会让人记得好几天、几周甚至好几年。他也提到，2018年“Avengers: Infinity War”上映时，曾有人认为他们“毁了Avengers”；但一年后“Avengers: Endgame”上映，观众仍热烈支持，并迎来故事的戏剧性结局。所以他直喊：“生气吧、争论吧、投入其中”，电影就是为了粉丝而拍。负评先来，判断后到，这种顺序，罗素显然不陌生。
 
-Timothée Chalamet演绎出“Paul”从意气风发的少年蜕变为冷酷帝王后的孤独与偏执，在强势的外表下隐藏着对挚爱的眷恋与无奈。
+Joe Russo也透露“Avengers: Secret Wars”预计3周后开拍，并称“Avengers: Doomsday”探讨的是“你愿意为所爱的人牺牲到什么程度？”这个问题。换句话说，电影要讲的从来不是安全的东西，而是一个难回答的问题。
 
-Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展现内心的挣扎。两人从昔日并肩作战的恋人走向对立，情感张力依旧，却少了前两部那份细腻动人的情感铺垫。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_therussobrothers.jpg?w=1200&ssl=1&quality=75" alt="“Avengers: Doomsday”重磅登场，导演Russo兄弟公开亲笔信呼吁“别剧透”！"></div><p align="center"><em>“Avengers: Doomsday”重磅登场，导演Russo兄弟公开亲笔信呼吁“别剧透”！</em></p>
 
-“Paul”和“Chani”明明深爱彼此，却因各自的坚持而渐行渐远，这段无法善终的爱情，也为电影增添了几分苍凉与悲怆。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_avengers-doomsday_16.jpg%3Fitok%3DVFyqXnhY&q=75" alt="“Avengers: Doomsday” 毁灭是为了新的开始"></div><p align="center"><em>“Avengers: Doomsday” 毁灭是为了新的开始</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_05.jpg%3Fitok%3DZTpvxqj7&q=75" alt="（图：Warner Bros.）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_simu-liu-1.jpg%3Fitok%3DYaz_XbNp&q=75" alt="刘思慕宣传“Avengers: Doomsday”不忘发声 沉痛悼念华裔主厨梁杰财：每个人都该有平安回家的权利"></div><p align="center"><em>刘思慕宣传“Avengers: Doomsday”不忘发声 沉痛悼念华裔主厨梁杰财：每个人都该有平安回家的权利</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_07.jpg%3Fitok%3DHlC_-KWZ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_08.jpg%3Fitok%3D1_VjfXnC&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_06.jpg%3Fitok%3DjG22HZnW&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_03.jpg%3Fitok%3DwOr-nHYU&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_04.jpg%3Fitok%3Dp4DoVQOp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_02.jpg%3Fitok%3DQmk2-0ut&q=75"></div>
-
-导演Denis Villeneuve的影像掌控力依旧令人折服。从浩瀚无垠的沙漠、气势磅礴的军团交锋，到飞行舰队与沙虫冲锋，搭配极具压迫感的配乐，每一帧都彰显大银幕电影的独特魅力。
-
-遗憾的是，电影试图同时处理政治阴谋、宗教信仰、权力反思与人物情感，反而让部分情节显得仓促。
-
-而近20年的时间跨度，也因男女主角依然年轻的外貌而稍显违和。Jason Momoa饰演的Duncan以全新身份回归，却缺乏足够铺垫；Robert Pattinson凭借难以捉摸的演出为影片增添亮点，可惜部分配角仍受限于剧本发挥空间。
-
-“Dune: Part Three”最具野心之处，在于它拒绝以英雄凯旋的方式结束故事，却也未能完全释放悲剧应有的情感力量。
-
-尽管如此，这依然是一部值得走进IMAX影厅欣赏的科幻巨制。或许，当银幕上再次出现一望无际的荒芜沙丘，我们才恍然明白，那不仅是沙漠行星的风景，更是男主角“Paul”内心世界的写照。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3.jpg%3Fitok%3Dt066pmNm&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_01.jpg%3Fitok%3DIt_y4gZR&q=75" alt="“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头"></div><p align="center"><em>“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F20%2F20240420_ent_dune2_10.jpeg%3Fitok%3DZSU6mTC0&q=75" alt="【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说"></div><p align="center"><em>【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ent_avengers-doomsday_01.jpg%3Fitok%3D3xT5DLIQ&q=75" alt="“Avengers: Doomsday”4分钟彩蛋抢先看！“Avengers: Endgame”加码版登陆Disney+"></div><p align="center"><em>“Avengers: Doomsday”4分钟彩蛋抢先看！“Avengers: Endgame”加码版登陆Disney+</em></p>
 
 ---
 
@@ -3514,7 +3400,71 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：Dune: Part Three、Timothée Chalamet、Zendaya、Jason Momoa、Florence Pugh
+標籤：Avengers: Doomsday、Joe Russo
+
+
+---
+### 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
+
+*2026-12-17 10:20｜vibes by 8world*
+
+“麻瓜们”，准备好一起重返魔法世界了吗？HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣诞节全球首播，全新一代魔法“铁三角”也正式亮相。最新曝光的预告片中，3名小演员互动自然又有默契，让不少网友对新版剧集充满期待。改编自英国作家J.K. Rowling广受全球读者喜爱的系列小说，“Harry Potter”电影系列多年来风靡全球，成为不少观众心目中的经典。如今以8集电视剧形式重新演绎，自宣布开拍以来便备受关注。新版影集由Francesca Gardiner担任编剧及执行制作人，Mark Mylod则负责执导多集剧情，并兼任执行制作人。新一代魔法“铁三角”分别由Dominic McLaughlin饰演“Harry Potter”、Arabella Stanton饰演“Hermione Granger”，以及Alastair Stout饰演“Ron Weasley”。其他演员还包括John Lithgow饰演“Albus Dumbledore”、Janet McTeer饰演“Minerva McGonagall”、Paapa Essiedu饰演“Severus Snape”，以及Nick Frost饰演“Rubeus Hagrid”等。剧集每集约1小时，于12月25日圣诞节全球首播，HBO Max将于4pm一次上线两集。后续集数则从2027年1月4日至2月8日，每逢星期一9am上线。
+
+摘要：HBO原创剧集“Harry Potter and the Philosopher's Stone”定于12月25日圣诞节全球首播，最新预告同步曝光，新版魔法“铁三角”正式亮相。
+
+Dominic McLaughlin、Arabella Stanton和Alastair Stout分别饰演“Harry Potter”、“Hermione Granger”与“Ron Weasley”，3人互动自然，引发关注。
+
+新系列共8集，每集约1小时，HBO Max将于圣诞当天4pm上线两集，后续从2027年1月4日至2月8日每周日9am更新一集。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
+“麻瓜们”，准备好一起重返魔法世界了吗？
+
+HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣诞节全球首播，全新一代魔法“铁三角”也正式亮相。最新曝光的预告片中，3名小演员互动自然又有默契，让不少网友对新版剧集充满期待。
+
+改编自英国作家J.K. Rowling广受全球读者喜爱的系列小说，“Harry Potter”电影系列多年来风靡全球，成为不少观众心目中的经典。如今以8集电视剧形式重新演绎，自宣布开拍以来便备受关注。
+
+新版影集由Francesca Gardiner担任编剧及执行制作人，Mark Mylod则负责执导多集剧情，并兼任执行制作人。
+
+新一代魔法“铁三角”分别由Dominic McLaughlin饰演“Harry Potter”、Arabella Stanton饰演“Hermione Granger”，以及Alastair Stout饰演“Ron Weasley”。
+
+其他演员还包括John Lithgow饰演“Albus Dumbledore”、Janet McTeer饰演“Minerva McGonagall”、Paapa Essiedu饰演“Severus Snape”，以及Nick Frost饰演“Rubeus Hagrid”等。
+
+剧集每集约1小时，于12月25日圣诞节全球首播，HBO Max将于4pm一次上线两集。后续集数则从2027年1月4日至2月8日，每逢星期一9am上线。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/26/20260326_ent_harry-potter3.jpg?w=1200&ssl=1&quality=75" alt="“Harry Potter”电视剧预告片曝光，圣诞节就要开播！"></div><p align="center"><em>“Harry Potter”电视剧预告片曝光，圣诞节就要开播！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/09/20260909_ent_harrypotter.jpg?w=1200&ssl=1&quality=75" alt="剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！"></div><p align="center"><em>剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/10/20260310_ent_harry-potter-series.jpg?w=1200&ssl=1&quality=75" alt="“Harry Potter”电视剧开拍爆霸凌风波！童星互殴被高层赶出剧组"></div><p align="center"><em>“Harry Potter”电视剧开拍爆霸凌风波！童星互殴被高层赶出剧组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/16/20250716_ent_harrypotter_01.jpg?w=1200&ssl=1&quality=75" alt="“Harry Potter”剧集版英国开拍，主角造型剧照曝光！"></div><p align="center"><em>“Harry Potter”剧集版英国开拍，主角造型剧照曝光！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/11/20250611_ent_harrypotter.jpg?w=1200&ssl=1&quality=75" alt="“Harry Potter”原创剧集再公开9位角色演员名单！"></div><p align="center"><em>“Harry Potter”原创剧集再公开9位角色演员名单！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/31/20250531_ent_harrypotter.jpg?w=1200&ssl=1&quality=75" alt="“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Harry Potter、哈利波特、HBO、Harry Potter and the Philosopher's Stone、圣诞2026
 
 
 ---
@@ -3534,7 +3484,13 @@ J.Sheon自2017年凭《街巷》崭露头角，随后以《巷子内》《结果
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DpfnGlSF_&q=75" alt="（图：J.Sheon IG）"></div><p align="center"><em>（图：J.Sheon IG）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_jsheon_01.jpg?w=1200&ssl=1&quality=75" alt="（图：J.Sheon IG）"></div><p align="center"><em>（图：J.Sheon IG）</em></p>
 
 由滨海艺术中心呈献的第25届华艺节，将于2027年2月19日至28日登场，以10天的精彩节目欢庆农历新年。适逢火羊年，华艺节2027汇聚多位堪称华人艺术界“历代翘楚”（Greatest Of All Time，简称G.O.A.T.）的艺术家，既有观众熟悉的老朋友，也有首次亮相的新面孔，带来戏剧、音乐、舞蹈及传统艺术等多元节目。
 
@@ -3550,9 +3506,9 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 日期：2027年2月24日（星期三） 时间：7.30pm 地点：滨海艺术中心音乐厅 演出时长：1小时30分钟，无中场休息 票价：$58、$78、$108、$138 购票： www.esplanade.com/huayi
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_chen-liping-mengfm.jpg%3Fitok%3DjVdNQBms&q=75" alt="华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点"></div><p align="center"><em>华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/20261125_ls_chen-liping-mengfm.jpg?w=1200&ssl=1&quality=75" alt="华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点"></div><p align="center"><em>华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F02%2F20251202_ent_huayi2026.jpg%3Fitok%3DBAfLqHty&q=75" alt="华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！"></div><p align="center"><em>华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/02/20251202_ent_huayi2026.jpg?w=1200&ssl=1&quality=75" alt="华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！"></div><p align="center"><em>华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！</em></p>
 
 ---
 
@@ -3586,9 +3542,15 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261216_ent_bestards.jpg%3Fitok%3DWubzGs9Q&q=75" alt="（图：理想混蛋FB）"></div><p align="center"><em>（图：理想混蛋FB）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261216_ent_bestards.jpg?w=1200&ssl=1&quality=75" alt="（图：理想混蛋FB）"></div><p align="center"><em>（图：理想混蛋FB）</em></p>
 
 台湾人气创作乐团理想混蛋带着全新专辑《偶像包袱》回归，将于 12 月 18 日（星期五）在 The Theatre at Mediacorp 举行 “ 不是因为天气晴朗才见面 ” 演唱会。
 
@@ -3662,9 +3624,15 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_music_three-generations-of-cantopop-legends-who-reigns-supreme_01.jpeg%3Fitok%3DD-rS1IrY&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ent_music_three-generations-of-cantopop-legends-who-reigns-supreme_01.jpeg?w=1200&ssl=1&quality=75"></div>
 
 香港“歌神”，公认的只有3个名字：许冠杰、张学友、陈奕迅。
 
@@ -3680,7 +3648,7 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 在商业与舞台成就上，张学友更是创下多项惊世纪录：1993年发行的专辑《吻别》全球销量改写了华语唱片史；1995年夺得世界音乐大奖“全球销量最高亚洲歌手”及“最高销量华人歌手”殊荣；2010至2012年的《1/2世纪世界巡回演唱会》在12个月内吸引逾204万名观众，打破吉尼斯世界纪录。此外，他倾注心血创作并主演的华语原创音乐剧《雪狼湖》连演逾百场，为华语流行乐坛树立了难以逾越的艺术高度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_music_three-generations-of-cantopop-legends-who-reigns-supreme_02.jpeg%3Fitok%3DJxwL8ps0&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ent_music_three-generations-of-cantopop-legends-who-reigns-supreme_02.jpeg?w=1200&ssl=1&quality=75"></div>
 
 千禧年后，实体唱片式微、数码音乐兴起，陈奕迅在乐坛转型期脱颖而出。他不靠炫技或飙高音，而是凭对情绪的精准拿捏与叙事感极强的声线，把歌曲背后的故事直接唱进听众心坎里。《浮夸》唱出小人物渴望被看见的呐喊；《富士山下》道尽爱情里的释怀与遗憾；《好久不见》则在平淡中涌动着久别重逢的复杂心绪。
 
@@ -3692,11 +3660,11 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 从许冠杰到张学友，再到陈奕迅，他们串联起了几代人的集体记忆。 在你心中，谁又是那位真正的“王中之王”呢？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2F20260826_ent_e-news_about-super-stars01.jpeg%3Fitok%3D4_IVevA2&q=75" alt="“天皇巨星”听起来有点过时？还是“天王”、“天后”历久不衰！"></div><p align="center"><em>“天皇巨星”听起来有点过时？还是“天王”、“天后”历久不衰！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/26/20260826_ent_e-news_about-super-stars01.jpeg?w=1200&ssl=1&quality=75" alt="“天皇巨星”听起来有点过时？还是“天王”、“天后”历久不衰！"></div><p align="center"><em>“天皇巨星”听起来有点过时？还是“天王”、“天后”历久不衰！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ent_e-news_the-best-time-of-the-four-heavenly-kings_01.jpeg%3Fitok%3DSfvBVNxp&q=75" alt="回到四大天王颜值巅峰期 张学友只需一支麦克风，其他3王各有“帅”伤力！"></div><p align="center"><em>回到四大天王颜值巅峰期 张学友只需一支麦克风，其他3王各有“帅”伤力！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/25/20260925_ent_e-news_the-best-time-of-the-four-heavenly-kings_01.jpeg?w=1200&ssl=1&quality=75" alt="回到四大天王颜值巅峰期 张学友只需一支麦克风，其他3王各有“帅”伤力！"></div><p align="center"><em>回到四大天王颜值巅峰期 张学友只需一支麦克风，其他3王各有“帅”伤力！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_music_they-sing-perfectly-like-listenting-to-cd.jpeg%3Fitok%3DjRldQ67n&q=75" alt="单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？"></div><p align="center"><em>单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/04/20261104_ent_music_they-sing-perfectly-like-listenting-to-cd.jpeg?w=1200&ssl=1&quality=75" alt="单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？"></div><p align="center"><em>单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？</em></p>
 
 ---
 
@@ -3720,7 +3688,13 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 材料：木薯/500g番薯/400g小西米/100g清水/1300ml椰糖/130g盐/半茶匙椰奶/200ml淡奶/200ml做法：1. 木薯去皮，彻底清除外皮及表面的粉红色或紫色部分，切成大小均匀的小块。2. 番薯去皮，切成适中的滚刀块。3. 小西米用清水快速冲洗，沥干备用。4. 锅中加入清水，放入木薯块，开大火煮至沸腾后，转中小火继续煮约20分钟。加入番薯块，继续煮至木薯完全熟透、番薯软糯。5. 将小西米加入锅中，轻轻搅拌，避免西米沉底粘锅。继续煮约10分钟，期间适当搅拌。当西米外层逐渐透明、中心只剩少许白点时，即可关火。盖上锅盖焖约5分钟至西米熟透。6. 加入椰糖，再加入盐，轻轻搅拌，让椰糖完全融化。7. 倒入椰奶，再加入淡奶，轻轻搅拌均匀。转小火加热，让各种味道充分融合，加热至锅边微微冒小泡即可。8. 刚煮好的木薯甜汤可即刻享用。冷吃的话，可放凉后装入密封容器，冷藏保存。享用前加入少许冷开水或冰块调整浓稠度，即可。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261517_ls_food_cassava-and-sweet-potato-sago-dessert-with-coconut-milk-recipe.jpeg%3Fitok%3DbpnFMwFK&q=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261517_ls_food_cassava-and-sweet-potato-sago-dessert-with-coconut-milk-recipe.jpeg?w=1200&ssl=1&quality=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -3728,15 +3702,15 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 1. 木薯去皮，彻底清除外皮及表面的粉红色或紫色部分，切成大小均匀的小块。 2. 番薯去皮，切成适中的滚刀块。 3. 小西米用清水快速冲洗，沥干备用。 4. 锅中加入清水，放入木薯块，开大火煮至沸腾后，转中小火继续煮约20分钟。加入番薯块，继续煮至木薯完全熟透、番薯软糯。 5. 将小西米加入锅中，轻轻搅拌，避免西米沉底粘锅。继续煮约10分钟，期间适当搅拌。当西米外层逐渐透明、中心只剩少许白点时，即可关火。盖上锅盖焖约5分钟至西米熟透。 6. 加入椰糖，再加入盐，轻轻搅拌，让椰糖完全融化。 7. 倒入椰奶，再加入淡奶，轻轻搅拌均匀。转小火加热，让各种味道充分融合，加热至锅边微微冒小泡即可。 8. 刚煮好的木薯甜汤可即刻享用。冷吃的话，可放凉后装入密封容器，冷藏保存。享用前加入少许冷开水或冰块调整浓稠度，即可。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ls_food_eight-treasure-dessert-soup-recipe.jpeg%3Fitok%3DdyOUMoF8&q=75" alt="食谱：八宝清补凉糖水"></div><p align="center"><em>食谱：八宝清补凉糖水</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_food_eight-treasure-dessert-soup-recipe.jpeg?w=1200&ssl=1&quality=75" alt="食谱：八宝清补凉糖水"></div><p align="center"><em>食谱：八宝清补凉糖水</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg%3Fitok%3DUCIL8ghC&q=75" alt="食谱：番薯姜糖水"></div><p align="center"><em>食谱：番薯姜糖水</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg?w=1200&ssl=1&quality=75" alt="食谱：番薯姜糖水"></div><p align="center"><em>食谱：番薯姜糖水</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg%3Fitok%3D0XrmTVBx&q=75" alt="食谱：红枣龙眼黑糯米粥"></div><p align="center"><em>食谱：红枣龙眼黑糯米粥</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg?w=1200&ssl=1&quality=75" alt="食谱：红枣龙眼黑糯米粥"></div><p align="center"><em>食谱：红枣龙眼黑糯米粥</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg?w=1200&ssl=1&quality=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg%3Fitok%3DGIrjlJ8B&q=75" alt="食谱：海底椰龙眼雪耳莲子"></div><p align="center"><em>食谱：海底椰龙眼雪耳莲子</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg?w=1200&ssl=1&quality=75" alt="食谱：海底椰龙眼雪耳莲子"></div><p align="center"><em>食谱：海底椰龙眼雪耳莲子</em></p>
 
 ---
 
@@ -3771,6 +3745,12 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -3866,6 +3846,12 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_matyeung.jpg%3Fitok%3DqpErky0X&q=75" alt="（图：丰六道 FB）"></div><p align="center"><em>（图：丰六道 FB）</em></p>
@@ -3924,21 +3910,27 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 ---
 
-温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气
+BTS“ARIRANG”新加坡站：不负盛名，不负热爱
 
-许绍雄遗作入围TVB“最佳男配角”，女儿发文拉票！
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div>
 
-上次连球都没碰到……周杰伦再获澳网邀请，发文问网友：该不该再战？
+王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div>
+
+终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_01.jpg%3Fitok%3DyJ0Tdz41&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_01.jpg?w=1200&ssl=1&quality=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
 
 A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 这个小动作，暴露了你对效率、秩序与生活质感的偏好！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_02.jpg%3Fitok%3DlPvDnosi&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_02.jpg?w=1200&ssl=1&quality=75"></div>
 
 你讨厌繁琐流程，遇到问题习惯先干起来再慢慢调整，结果比形式重要。
 
@@ -3958,19 +3950,19 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 一盘海南鸡饭，测出你的处事风格和生活节奏！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_lifetips_quiz_eating-a-plate-of-chicken-ricec_01.png%3Fitok%3Dwy3UpopA&q=75" alt="一盘海南鸡饭，测出你的处事风格和生活节奏！"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_lifetips_quiz_eating-a-plate-of-chicken-ricec_01.png?w=1200&ssl=1&quality=75" alt="一盘海南鸡饭，测出你的处事风格和生活节奏！"></div>
 
 手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_lifetips_quiz-are-you-a-control_-freak-or-a-free-spirit-when-you-left-your-phone-at-home.png%3Fitok%3DI981ZIpj&q=75" alt="手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_lifetips_quiz-are-you-a-control_-freak-or-a-free-spirit-when-you-left-your-phone-at-home.png?w=1200&ssl=1&quality=75" alt="手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！"></div>
 
 从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg%3Fitok%3DzvCHJlo9&q=75" alt="从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/30/20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg?w=1200&ssl=1&quality=75" alt="从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！"></div>
 
 买单时，你会看一眼总额就付钱，还是仔细核对明细？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png%3Fitok%3DhEs1G4Jv&q=75" alt="买单时，你会看一眼总额就付钱，还是仔细核对明细？"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/03/20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png?w=1200&ssl=1&quality=75" alt="买单时，你会看一眼总额就付钱，还是仔细核对明细？"></div>
 
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
@@ -4010,15 +4002,21 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-trusr-your-tongue_on-taste_01.jpg%3Fitok%3D5y6nFc4v&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_bodysos_never-trusr-your-tongue_on-taste_01.jpg?w=1200&ssl=1&quality=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
 
 你以为吃起来不咸，盐分就低？甜味不明显，糖分就少？
 
 其实，舌头并不是判断钠和糖含量的可靠标准。很多食物明明加了不少调味料，却因味道互相掩盖，让你毫无警觉。长期只靠味觉判断，很容易在不知不觉中摄取超标！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-trusr-your-tongue_on-taste_02.jpg%3Fitok%3Dfs45xsLv&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_bodysos_never-trusr-your-tongue_on-taste_02.jpg?w=1200&ssl=1&quality=75"></div>
 
 食物的味道并非独立存在。糖、鲜味和酸味同时出现时，会干扰我们对咸味的感知。像红烧肉、卤味、蜜汁叉烧和糖醋料理，都同时用了糖和酱油；甜味让口感更顺滑，却让人忽略了其中的高钠。
 
@@ -4036,13 +4034,13 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 逐步调淡口味：做菜时有意识地减盐、减糖、少放酱料，多用蒜、姜、葱和天然香料提味，帮味觉慢慢找回对清淡食物的敏感度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_01.jpg%3Fitok%3Dxi1TJ2SB&q=75" alt="别认定它有害无益！碳酸饮料其实还有这些特殊用途！"></div><p align="center"><em>别认定它有害无益！碳酸饮料其实还有这些特殊用途！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_01.jpg?w=1200&ssl=1&quality=75" alt="别认定它有害无益！碳酸饮料其实还有这些特殊用途！"></div><p align="center"><em>别认定它有害无益！碳酸饮料其实还有这些特殊用途！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_bodysos_is-steamed-food-always-healthy_01.jpg%3Fitok%3DQatyMYRv&q=75" alt="清蒸，就一定健康？4类常见蒸食，暗藏高油、高盐、高糖陷阱！"></div><p align="center"><em>清蒸，就一定健康？4类常见蒸食，暗藏高油、高盐、高糖陷阱！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_bodysos_is-steamed-food-always-healthy_01.jpg?w=1200&ssl=1&quality=75" alt="清蒸，就一定健康？4类常见蒸食，暗藏高油、高盐、高糖陷阱！"></div><p align="center"><em>清蒸，就一定健康？4类常见蒸食，暗藏高油、高盐、高糖陷阱！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_bodysos_knowing-it-is-unhealthy-yet-chefs-still-use-so-much_01_0.jpg%3Fitok%3D4occDblL&q=75" alt="明知道不健康，厨师为何还要下重手？"></div><p align="center"><em>明知道不健康，厨师为何还要下重手？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/27/20261127_ls_bodysos_knowing-it-is-unhealthy-yet-chefs-still-use-so-much_01_0.jpg?w=1200&ssl=1&quality=75" alt="明知道不健康，厨师为何还要下重手？"></div><p align="center"><em>明知道不健康，厨师为何还要下重手？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_bodysos_how-much-healthier-could-you-be-if-you-gave-up-chilli_01_0.png%3Fitok%3DasZL7SXu&q=75" alt="戒掉辣椒，能还你多少健康？"></div><p align="center"><em>戒掉辣椒，能还你多少健康？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/24/20260924_ls_bodysos_how-much-healthier-could-you-be-if-you-gave-up-chilli_01_0.png?w=1200&ssl=1&quality=75" alt="戒掉辣椒，能还你多少健康？"></div><p align="center"><em>戒掉辣椒，能还你多少健康？</em></p>
 
 ---
 
@@ -4078,15 +4076,21 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-too-old-to-learn-singing_01.jpg%3Fitok%3D97Itlxws&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_bodysos_never-too-old-to-learn-singing_01.jpg?w=1200&ssl=1&quality=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
 
 即便是知名歌手，很多到了这个年纪，高音越来越吃力，甚至需要降Key演唱，不少人难免怀疑：年纪这么大才找老师学唱歌，是不是白花钱？
 
 只要方法正确，60岁后学唱歌依然能改善发声、提升音质，关键是别再一味追求年轻时的高音。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-too-old-to-learn-singing_02.jpg%3Fitok%3DJTrVrTk5&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_bodysos_never-too-old-to-learn-singing_02.jpg?w=1200&ssl=1&quality=75"></div>
 
 随着年龄增长，声带的弹性、厚度及闭合能力可能发生变化，加上呼吸肌肉力量逐渐下降，都会影响发声表现。这也是部分资深歌手需要降低歌曲调性的原因。
 
@@ -4114,9 +4118,9 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 当然，唱歌不能保证预防失智或治疗呼吸系统疾病，但作为一种身心活动，确实值得中老年人尝试。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F02%2F20260702_sing-like-jay-chou-is-not-an-excuse_01.png%3Fitok%3D6me-a4gp&q=75" alt="“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！"></div><p align="center"><em>“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/02/20260702_sing-like-jay-chou-is-not-an-excuse_01.png?w=1200&ssl=1&quality=75" alt="“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！"></div><p align="center"><em>“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2F20260522_ls_bodysos_when-my-idols-cannot-sing-anymore_01.jpg%3Fitok%3D7sUWjBfL&q=75" alt="我的偶像“不能唱了”……"></div><p align="center"><em>我的偶像“不能唱了”……</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/22/20260522_ls_bodysos_when-my-idols-cannot-sing-anymore_01.jpg?w=1200&ssl=1&quality=75" alt="我的偶像“不能唱了”……"></div><p align="center"><em>我的偶像“不能唱了”……</em></p>
 
 ---
 
@@ -4131,6 +4135,154 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：唱歌、声带、嗓音、身体退化、老化、老年人、养生
+
+
+---
+### 新加坡最大街头文化盛事Wicked Culture 2027 1月15至17日滨海湾登场
+
+*2026-12-18 08:25｜吴淑慧*
+
+摘要：Culture Cartel与The Wicked Wallop将于2027年1月15日至17日，在滨海湾金沙会议中心及Bayfront Event Space合办Wicked Culture 2027；活动面积达34000㎡，设逾200个室内摊位和近20000㎡户外体验区，预计吸引超过3万名访客。
+
+户外主打汽车与摩托文化，涵盖Show & Shine、Loud & Proud、FMX Australia特技秀、FPV迷你赛车场等，并有MOONEYES、BMW Motorrad、Triumph Motorcycles等品牌亮相，幸运抽奖可赢取Triumph摩托车。
+
+音乐、舞蹈与艺术阵容丰富：Yung Raja担任音乐总监，联手ALYPH、Hanumankind等演出；Brotherhood成员主持舞蹈活动；GucciGhost、JURA和Sheng Sheng也将带来展览与现场创作，另有逾300名纹身师参与比赛。
+
+现场还集合艺术玩具、街头时尚与餐饮品牌；门票一日票$30、三日票$75，可通行室内外区域，部分工作坊需另购票。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_wicked-culture-2027-1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
+
+街头文化迷注意啦！Culture Cartel和The Wicked Wallop首次联手，将于2027年1月15日至17日，在滨海湾金沙会议中心及Bayfront Event Space举办Wicked Culture 2027，这也是历来规模最大的一届。整个活动横跨34000㎡，室内超过200个摊位，户外近20000㎡的动作体验区，预计吸引超过3万名访客，把音乐、舞蹈、艺术、纹身、时尚、汽车和收藏品全部汇集在一起。
+
+户外由The Wicked Wallop坐镇，超过150辆摩托车和汽车将在Show & Shine争夺奖项，来自澳大利亚、中国、印度尼西亚、马来西亚和泰国的改装车同场较劲，还有摩托车音响比赛Loud & Proud。FMX Australia的骑手每天两场表演空中飞跃和后空翻，小朋友也可以参加push bike比赛。日本横滨的MOONEYES、BMW Motorrad、Triumph Motorcycles和Wearnes Harley-Davidson都会亮相，幸运抽奖还有机会把一辆Triumph摩托车骑回家。想体验速度感的话，东南亚首个FPV迷你赛车场Mini Me Racing让你坐进全尺寸模拟器，用第一视角操控迷你车跑赛道。
+
+音乐和舞蹈方面，本地嘻哈歌手Yung Raja首次担任音乐总监，在Soundstage带来“Yung Raja & Friends”，阵容包括ALYPH、韩国嘻哈圈冒起的Double Down、印度嘻哈红人Hanumankind、KOALA、omarKENOBI、Shazza、SHIGGA SHAY和YHB Sleepsalot，为活动首尾两晚压轴。户外还有10岁韩日混血DJ Unikorn（Mini Aoki），7岁就开始打碟，带来bass house、drum and bass和trap。1月16日晚间澳大利亚音乐团体SYBER接管舞台，从8pm一直玩到1am。舞蹈方面，世界嘻哈舞蹈锦标赛两届金牌得主Brotherhood的Adrian Vendiola和Alo Galedo将主持工作坊和见面会，新加坡首个LED篮球场则有K-pop Random Dance Play、1对1嘻哈和Open Styles对决。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_sheng-sheng-_1_1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_sheng-sheng-_2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_sheng-sheng-_1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_sheng-sheng-_2_1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_sheng-sheng-_3.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_sheng-sheng-_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+艺术与纹身部分，GucciGhost（Trevor Andrew）带来新加坡首展“Can't Kill a Ghost”，用沉浸式LED屏幕和档案作品重现他当年在布鲁克林的创作空间。在京都二年坂练就手艺、画过超过3万张脸的JURA会现场画 caricature，约10分钟就能完成。12岁上海摄影师Sheng Sheng带来首个新加坡展览“The World Through Her Eyes”，她4岁拿起胶片相机，已拍近1000卷底片，社交平台粉丝超过460万，3天都会在现场拍宝丽来。纹身比赛则有超过300名纹身师参与，涵盖写实、水彩等风格。
+
+收藏品和时尚同样精彩。韩国艺术玩具先驱Coolrain带来MONSTERZ CREW等作品，印尼设计师玩具协会IDS集合10位独立艺术家，马来西亚的LAOWANG1102带来Sneakerhead系列，印尼SKILLO把摩托车文化和街头服饰融合成树脂骷髅头盔角色。时尚方面，Skechers首次把run club带进活动，每天100个名额，有DJ带跑、冰饮和按摩；韩国24HOUR PARTY PEOPLE、马来西亚Anything JB和TNTCO、本地ARKIVE、Aston Abode、ICHA、Inglorious Union、MOONANDBEAM、RVNTARCHIVE，以及日本Mizuno Sportstyle、MR. BROTHERS CUT CLUB和SIGNPOST都会参与。Buffalo Trace也携手Pharaoh's Horses推出联名服饰。
+
+吃的喝的也不少，A Bar Called Bar、Taufik Batisah创办的CHIX HOT CHICK'N、DirtyPasta、Handlebar、ODEM精品马格利酒、京都咖啡Kurasu Singapore、Yung Raja的MAHA CO及RÖSTii和The Smok Hous都会在场。
+
+Wicked Culture 2027一日票$30，三日票$75，一张票可通行室内外区域，部分工作坊需另购票。开放时间为1月15日12pm至10pm、16日11am至1am、17日11am至10pm。这个1月，约上朋友去滨海湾感受街头文化的火力吧。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Wicked Culture 2027
+
+
+---
+### Louis Vuitton香港K11 MUSEA旗舰店开幕 咖啡厅、巧克力店同步登场
+
+*2026-12-18 08:01｜吴淑慧*
+
+摘要：Louis Vuitton Visionary Journeys Hong Kong进驻尖沙咀K11 MUSEA，设有11个展厅，串联品牌170多年历史，并推出香港限定胶囊系列。
+
+全新香港旗舰店同步开设Le Café Louis Vuitton和Le Chocolat Maxime Frédéric at Louis Vuitton，结合维港景观，主打法式甜点、香水灵感鸡尾酒及节庆巧克力。
+
+这次项目是继曼谷、首尔和上海The Louis后的新一站，也见证Louis Vuitton在香港发展逾40年；展览每天10am至10pm开放，咖啡厅与巧克力店需经官网或app预约。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_lv-hong-kong-1.jpeg?w=1200&ssl=1&quality=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_lv-hong-kong-_1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_lv-hong-kong-_2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_lv-hong-kong-_3.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_lv-hong-kong-_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_lv-hong-kong-_5.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_lv-hong-kong-_6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_lv-hong-kong-_7.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_lv-hong-kong-_8.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_lv-hong-kong-_9.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_lv-hong-kong-_10.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_lv-hong-kong-_11.jpg?w=1200&ssl=1&quality=75"></div>
+
+时尚迷去香港又有新打卡点！Louis Vuitton Visionary Journeys Hong Kong正式进驻尖沙咀K11 MUSEA，除了11个展厅、横跨品牌170多年历史的展览，以及香港限定胶囊系列，还同步带来Le Café Louis Vuitton咖啡厅和Le Chocolat Maxime Frédéric at Louis Vuitton巧克力店，把品牌的时尚、艺术与旅行世界延伸到餐桌。
+
+两间店都坐落于全新香港旗舰店内，室内设计呼应这座亚热带城市的绿意与温暖。巧克力店直接连通咖啡厅的用餐空间，望出去就是维多利亚港的海景，光是用餐环境就已经很值得打卡。咖啡厅的菜单随时段变化，从清爽早餐到午晚餐和下午茶各有安排，下午时段更变身法式茶室，以“A Journey Through Our Signature Delights”为主题，把全球招牌甜点做成迷你entremets，配上热饮，也可以加选香槟。鸡尾酒单则以3款灵感来自Louis Vuitton香水的“Perfume Cocktails”为核心，还有香港奶茶和红豆冰等本地经典。
+
+另一边的巧克力店带来Maxime Frédéric的节庆创作，佳节系列主角是穿上滑雪装的品牌标志Vivienne Ski，还有3款Spinning Blossom巧克力圣诞球和三棵Chocolate Christmas Trees，经典法国国王饼Galette des Rois也在香港首次登场。
+
+Visionary Journeys Hong Kong是继曼谷、首尔和上海The Louis之后的新一站，也标志着Louis Vuitton进驻香港超过40年。品牌1979年在半岛酒店开设首店，2023年Pharrell Williams男装2024早秋系列更在星光大道、维港与K11 MUSEA之间上演。
+
+展览每天10am至10pm开放；咖啡厅与巧克力店都可透过Louis Vuitton官网及app预约，想去的朋友记得先订位。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/20261125_ls_louis-vuitton-4.jpg?w=1200&ssl=1&quality=75" alt="Louis Vuitton打造圣诞巧克力森林！滑雪版Vivienne、会转的圣诞球太犯规"></div><p align="center"><em>Louis Vuitton打造圣诞巧克力森林！滑雪版Vivienne、会转的圣诞球太犯规</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/25/20260925_ls_louis-vuitton-1.jpg?w=1200&ssl=1&quality=75" alt="Louis Vuitton F1奖杯箱首次公开亮相 9月25日起滨海湾金沙限时展出"></div><p align="center"><em>Louis Vuitton F1奖杯箱首次公开亮相 9月25日起滨海湾金沙限时展出</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/17/20260917_ls_louis-vuitton-3.jpg?w=1200&ssl=1&quality=75" alt="世界最佳甜点师Maxime Frédéric操刀！Louis Vuitton把硬箱做成巧克力了，滨海湾金沙开卖！"></div><p align="center"><em>世界最佳甜点师Maxime Frédéric操刀！Louis Vuitton把硬箱做成巧克力了，滨海湾金沙开卖！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/28/20260828_ent_yayoi-kusama-louis-vuitton-1.jpg?w=1200&ssl=1&quality=75" alt="草间弥生离世，Louis Vuitton董事长亲悼：与她的合作是所有人的莫大荣幸"></div><p align="center"><em>草间弥生离世，Louis Vuitton董事长亲悼：与她的合作是所有人的莫大荣幸</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Louis Vuitton、Hong Kong、香港
 
 
 ---
@@ -4150,6 +4302,12 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
 （图：Blue Sky Events、ORBA、Mandi Wildlife Group、A Christmas Story）
@@ -4160,7 +4318,7 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 vibes为爸爸妈妈搜罗城中19大圣诞亲子好去处，既有免费互动体验，也有精彩的节庆游乐活动。无论是这个周末（19日、20日）还是圣诞长周末，都能带着孩子开心过节！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_city-square-mall-paw-patrol.jpg%3Fitok%3DNSBE4BPt&q=75" alt="（图：City Square Mall）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_city-square-mall-paw-patrol.jpg?w=1200&ssl=1&quality=75" alt="（图：City Square Mall）"></div>
 
 （图：City Square Mall）
 
@@ -4174,15 +4332,15 @@ vibes为爸爸妈妈搜罗城中19大圣诞亲子好去处，既有免费互动�
 
 入夜后，别忘了到户外绿地参加梦幻泡泡派对，伴着欢快的圣诞音乐，在漫天泡泡中尽情玩乐！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_city-square-mall-guide.jpg%3Fitok%3DPW4NY-QV&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_city-square-mall-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_suntec-city.jpg%3Fitok%3DKLJTchXg&q=75" alt="（图：Suntec City）"></div><p align="center"><em>（图：Suntec City）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_suntec-city.jpg?w=1200&ssl=1&quality=75" alt="（图：Suntec City）"></div><p align="center"><em>（图：Suntec City）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_suntec-city2.jpg%3Fitok%3D9y8QPRrB&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_suntec-city2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_suntec-city3.jpg%3Fitok%3DM-MMNg6q&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_suntec-city3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_suntec-city4.jpg%3Fitok%3DSbxsfpZZ&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_suntec-city4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当The Powerpuff Girls遇上We Bare Bears，会擦出什么欢乐火花？
 
@@ -4192,9 +4350,9 @@ vibes为爸爸妈妈搜罗城中19大圣诞亲子好去处，既有免费互动�
 
 圣诞节当天及周末，The Powerpuff Girls也会现身与粉丝见面。玩到晚上，别忘了到户外广场感受每场长达10分钟的飘雪体验！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_suntec-city-guide.jpg%3Fitok%3Dd5iR5PwZ&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_suntec-city-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2Fpikachu_jewel.png%3Fitok%3DP29duQWJ&q=75" alt="星耀樟宜森林谷将设置超过30个宝可梦主题装置，分布在四个主题区，供公众拍照留念。（图：樟宜机场集团）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/03/pikachu_jewel.png?w=1200&ssl=1&quality=75" alt="星耀樟宜森林谷将设置超过30个宝可梦主题装置，分布在四个主题区，供公众拍照留念。（图：樟宜机场集团）"></div>
 
 星耀樟宜森林谷将设置超过30个宝可梦主题装置，分布在四个主题区，供公众拍照留念。（图：樟宜机场集团）
 
@@ -4208,15 +4366,15 @@ vibes为爸爸妈妈搜罗城中19大圣诞亲子好去处，既有免费互动�
 
 圣诞长周末到访的家庭，记得留到晚上欣赏雨漩涡灯光及飘雪表演！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_changri-airport-guide.jpg%3Fitok%3Dew6BLHNx&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_changri-airport-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_rws.jpg%3Fitok%3DUigxZ0vc&q=75" alt="（图：圣淘沙名胜世界）"></div><p align="center"><em>（图：圣淘沙名胜世界）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_rws.jpg?w=1200&ssl=1&quality=75" alt="（图：圣淘沙名胜世界）"></div><p align="center"><em>（图：圣淘沙名胜世界）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_rws-oceanarium.jpg%3Fitok%3DvttBNCUh&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_rws-oceanarium.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_rws-uss.jpg%3Fitok%3DHwBc6yOI&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_rws-uss.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_rws-uss2.jpg%3Fitok%3D53VnoPnj&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_rws-uss2.jpg?w=1200&ssl=1&quality=75"></div>
 
 今年圣诞节，圣淘沙名胜世界以 “Season of Joy”为主题 ，融入韩流元素，带来多姿多彩的节庆体验。
 
@@ -4226,9 +4384,9 @@ vibes为爸爸妈妈搜罗城中19大圣诞亲子好去处，既有免费互动�
 
 喜欢玩水的家庭，可到水上探险乐园参加韩流主题池畔活动；也可到WEAVE挑选彩色丝带，写下圣诞愿望，欣赏气球造型表演及圣诞颂歌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_rws-guide.jpg%3Fitok%3DB-fptgRz&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_rws-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_tanglin-mall.jpg%3Fitok%3DSQwpBzzd&q=75" alt="（图：Tanglin Mall）"></div><p align="center"><em>（图：Tanglin Mall）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_tanglin-mall.jpg?w=1200&ssl=1&quality=75" alt="（图：Tanglin Mall）"></div><p align="center"><em>（图：Tanglin Mall）</em></p>
 
 说到白色圣诞，Tanglin Mall的经典飘雪体验当然少不了！
 
@@ -4240,9 +4398,9 @@ vibes为爸爸妈妈搜罗城中19大圣诞亲子好去处，既有免费互动�
 
 12月21日至27日，嘉年华将每天开放，爸爸妈妈不必等到周末，也能带孩子来玩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_tanglin-mall-guide.jpg%3Fitok%3DVdAJug2y&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_tanglin-mall-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_downtown-east-www.jpg%3Fitok%3D65EaXb0b&q=75" alt="（图：Downtown East）"></div><p align="center"><em>（图：Downtown East）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_downtown-east-www.jpg?w=1200&ssl=1&quality=75" alt="（图：Downtown East）"></div><p align="center"><em>（图：Downtown East）</em></p>
 
 棒棒糖、姜饼屋、甜甜圈、软糖小熊……今年Downtown East以“A Sweet Christmas”为主题，将圣诞节变成甜度满分的欢乐派对。
 
@@ -4254,9 +4412,9 @@ vibes为爸爸妈妈搜罗城中19大圣诞亲子好去处，既有免费互动�
 
 12月出生的寿星还有机会享受免费入场优惠！活动详情浏览 Downtown East 及 Wild Wild Wet 官网。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_downtown-east-guide.jpg%3Fitok%3Dy-8tYzhM&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_downtown-east-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_cosford-container-park.jpg%3Fitok%3Dx2OeQ5zw&q=75" alt="（图：Cosford Container Park）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_cosford-container-park.jpg?w=1200&ssl=1&quality=75" alt="（图：Cosford Container Park）"></div>
 
 （图：Cosford Container Park）
 
@@ -4268,19 +4426,19 @@ vibes为爸爸妈妈搜罗城中19大圣诞亲子好去处，既有免费互动�
 
 玩累了，一家大小可以坐下来分享重达1.2kg的意大利面，一锅$49.90起，供6至10人享用。现场也将派发免费现烤圣诞牛油饼干及香氛蜡烛，后者每天限量80个，送完为止。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_cosford-container-park-guide.jpg%3Fitok%3DeXBZm6JN&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_cosford-container-park-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-wonderland9.jpg%3Fitok%3DRzMYWYqY&q=75" alt="（图：Blue Sky Events）"></div><p align="center"><em>（图：Blue Sky Events）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_christmas-wonderland9.jpg?w=1200&ssl=1&quality=75" alt="（图：Blue Sky Events）"></div><p align="center"><em>（图：Blue Sky Events）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-wonderland6.jpg%3Fitok%3Dopf8cDRP&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_christmas-wonderland6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-wonderland2.jpg%3Fitok%3DJVwtmKZD&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_christmas-wonderland2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-wonderland4.jpg%3Fitok%3DoN-YHA_0&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_christmas-wonderland4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-wonderland3.jpg%3Fitok%3DicL2xInt&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_christmas-wonderland3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-wonderland5.jpg%3Fitok%3DJ6X9v78H&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_christmas-wonderland5.jpg?w=1200&ssl=1&quality=75"></div>
 
 想知道圣诞老人究竟是如何在一夜之间，把礼物送到世界各地的小朋友手中？今年的Christmas Wonderland圣诞仙境就带你一探究竟！
 
@@ -4290,9 +4448,9 @@ Christmas Wonderland今年带来超过40项节庆景点及体验。一大亮点�
 
 当然，深受欢迎的飞天圣诞老人及梦幻飘雪体验也不能错过！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-wonderland-guide.jpg%3Fitok%3DhEHmG301&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_christmas-wonderland-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_zoolympix.jpg%3Fitok%3DtlvIEU_Q&q=75" alt="（图：Mandai Wildlife Group）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_zoolympix.jpg?w=1200&ssl=1&quality=75" alt="（图：Mandai Wildlife Group）"></div>
 
 （图：Mandai Wildlife Group）
 
@@ -4310,9 +4468,9 @@ Christmas Wonderland今年带来超过40项节庆景点及体验。一大亮点�
 
 如果打算顺道游览新加坡动物园、河川生态园、夜间野生动物园、飞禽公园或雨林探险园西区，各园区也设有额外的动物主题挑战，相关活动已包含在园区门票内。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_zoolympix-village-_guide.jpg%3Fitok%3D9IOarM8a&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_zoolympix-village-_guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_mario-vivocity-_1.jpg%3Fitok%3D-JNO7UKn&q=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_mario-vivocity-_1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
 
 今年圣诞节， VivoCity将经典电子游戏“Super Mario”的世界搬到现实生活中 。
 
@@ -4324,9 +4482,9 @@ Christmas Wonderland今年带来超过40项节庆景点及体验。一大亮点�
 
 想与Mario及Luigi合照的家庭，记得把握12月19日和20日的见面会。圣诞长周末到访，仍可试玩游戏、制作吊牌及欣赏户外飘雪。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_vivocity-guide.jpg%3Fitok%3DkRlpPUkf&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_vivocity-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_a-christmas_story-xmas-tree_0.jpg%3Fitok%3Dhm-PMcLt&q=75" alt="（图：A Christmas Story）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_a-christmas_story-xmas-tree_0.jpg?w=1200&ssl=1&quality=75" alt="（图：A Christmas Story）"></div>
 
 （图：A Christmas Story）
 
@@ -4338,17 +4496,17 @@ Christmas Wonderland今年带来超过40项节庆景点及体验。一大亮点�
 
 一家大小还可逛市集、品尝各国美食，在悠扬的圣诞乐声中度过美好的夜晚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20251216_ls_a-christmas-story-guide.jpg%3Fitok%3DzFXWJ8dR&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20251216_ls_a-christmas-story-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-train-show.jpg%3Fitok%3Dxt2zwXZg&q=75" alt="（图：滨海湾花园）"></div><p align="center"><em>（图：滨海湾花园）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_christmas-train-show.jpg?w=1200&ssl=1&quality=75" alt="（图：滨海湾花园）"></div><p align="center"><em>（图：滨海湾花园）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-train-show2.jpg%3Fitok%3DGzTMHRqo&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_christmas-train-show2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-train-show3.jpg%3Fitok%3DFGnx4JRY&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_christmas-train-show3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-train-show4.jpg%3Fitok%3DK1J_IQUS&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_christmas-train-show4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-train-show5.jpg%3Fitok%3Dxm4xxzmM&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_christmas-train-show5.jpg?w=1200&ssl=1&quality=75"></div>
 
 家里有喜欢火车、地铁的小朋友？滨海湾花园的圣诞列车之旅花卉展（Christmas Train Show）值得列入假期出游清单！
 
@@ -4358,9 +4516,9 @@ Christmas Wonderland今年带来超过40项节庆景点及体验。一大亮点�
 
 爸爸妈妈不妨给孩子出几道观察题：能认出几个地铁站？找到圣诞老人的邮局了吗？哪一列火车先抵达车站？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-train-show-guide.jpg%3Fitok%3DdHsdKNon&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_christmas-train-show-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market.jpg%3Fitok%3DbIuIj9zB&q=75" alt="（图：IKEA Singapore）"></div><p align="center"><em>（图：IKEA Singapore）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_ikea-christmas-vinterland_market.jpg?w=1200&ssl=1&quality=75" alt="（图：IKEA Singapore）"></div><p align="center"><em>（图：IKEA Singapore）</em></p>
 
 原来逛家具店也能变成一场圣诞亲子冒险！IKEA今年推出 Christmas Vinterland圣诞主题活动 ，淡滨尼分店将在12月18日至20日迎来圣诞市集，集合超过20家零售及餐饮商家。
 
@@ -4370,9 +4528,9 @@ Christmas Wonderland今年带来超过40项节庆景点及体验。一大亮点�
 
 活动详情及报名浏览官网，父母出门前建议看 IKEA圣诞官网 及 活动条款 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_ikea-christmas-guide.jpg%3Fitok%3DW3QGuCB1&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_ikea-christmas-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_millenia-walk.jpg%3Fitok%3DXA5lRSBC&q=75" alt="（图：Millenia Walk）"></div><p align="center"><em>（图：Millenia Walk）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_millenia-walk.jpg?w=1200&ssl=1&quality=75" alt="（图：Millenia Walk）"></div><p align="center"><em>（图：Millenia Walk）</em></p>
 
 Millenia Walk今年以“The Season to Sparkle”为主题，除了梦幻灯饰、逛圣诞市集，也在商场打造结合艺术、音乐及创意体验的圣诞庆典。12月19日举行的Play & Sing活动，将由本地艺人诗敏和晟立带来30分钟的智能吉他入门体验，无论有没有音乐基础，都可到场参与。
 
@@ -4380,9 +4538,9 @@ Millenia Walk今年以“The Season to Sparkle”为主题，除了梦幻灯饰�
 
 12月18日至20日，商场户外区域也将迎来The Grand Gathering周末市集，汇集本地创作者、美食及特色商品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_millenia-walk-guide.jpg%3Fitok%3DPfV51Fni&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_millenia-walk-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_10.jpg%3Fitok%3DxB8hZ-VC&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_orchardgateway-_10.jpg?w=1200&ssl=1&quality=75"></div>
 
 喜欢泰国人气小熊Butterbear的大小朋友，可以到乌节路感受甜度满分的圣诞节！
 
@@ -4390,9 +4548,9 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 现场还有10个穿上不同圣诞服装的Butterbear造型摆设。爸爸妈妈不妨和孩子来一场寻找小熊游戏，看看能不能找齐10款造型！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_orchardgateway-guide.jpg%3Fitok%3DqmC2ClIG&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_orchardgateway-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_the-woodleigh-mall.jpg%3Fitok%3DFrpNuPa2&q=75" alt="（图：The Woodleigh Mall）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_the-woodleigh-mall.jpg?w=1200&ssl=1&quality=75" alt="（图：The Woodleigh Mall）"></div>
 
 （图：The Woodleigh Mall）
 
@@ -4404,9 +4562,9 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 寻宝、吃晚餐、玩雪，一次过安排好孩子的半日游行程！活动详情 浏览官网 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_woodleigh-mall-guide.jpg%3Fitok%3DRTDOFLhg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_woodleigh-mall-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_marina-sqaure-monopoly.jpg%3Fitok%3DlEJYUFar&q=75" alt="（图：Marina Square）"></div><p align="center"><em>（图：Marina Square）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_marina-sqaure-monopoly.jpg?w=1200&ssl=1&quality=75" alt="（图：Marina Square）"></div><p align="center"><em>（图：Marina Square）</em></p>
 
 小时候爱玩Monopoly的爸爸妈妈，今年可以带孩子一起走进放大版的桌游世界！
 
@@ -4418,9 +4576,9 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 亲子也能参与40 Seconds to Win挑战，尝试在计时器刚好显示40秒时按停，赢取周年庆礼品。活动详情 浏览官网 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_marina-square-xmas-guide.jpg%3Fitok%3DdfXXQaI5&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_marina-square-xmas-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_kiztopia-marina-sqaure.jpg%3Fitok%3DPk5kYBW9&q=75" alt="（图：Kiztopia）"></div><p align="center"><em>（图：Kiztopia）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_kiztopia-marina-sqaure.jpg?w=1200&ssl=1&quality=75" alt="（图：Kiztopia）"></div><p align="center"><em>（图：Kiztopia）</em></p>
 
 陪伴不少本地孩子成长的Kiztopia Marina Square，将随着Marina Square于2027年3月展开重建而告别原址。今年，也是在这个室内游乐场欢度圣诞节的最后一次机会！
 
@@ -4430,9 +4588,9 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 孩子也能发挥想象力，设计心目中的梦想游乐场；爸爸妈妈则可和孩子一起投票，选出最希望在下一家Kiztopia看到的游乐设施，并在回忆墙留下珍贵的家庭回忆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_kiztopia-christmas-guide.jpg%3Fitok%3Dgz5cPhTd&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_kiztopia-christmas-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_chrsitmas-village-orba.jpg%3Fitok%3D5WtW0wJL&q=75" alt="（图：ORBA）"></div><p align="center"><em>（图：ORBA）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_chrsitmas-village-orba.jpg?w=1200&ssl=1&quality=75" alt="（图：ORBA）"></div><p align="center"><em>（图：ORBA）</em></p>
 
 到乌节路赏灯之余，别忘了带孩子到Great Christmas Village圣诞村尽情放电！
 
@@ -4446,23 +4604,23 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 平安夜来到这里，别错过乌节路的街道派对，有Benjamin Kheng、Maia Lee等艺人演出，从8pm狂欢至圣诞节12.15am。*SCAPE也有马戏团演出、街舞表演、手作活动、涂鸦艺术等朝气蓬勃的活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_great-christmas-village-guide.jpg%3Fitok%3DmVialJ83&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_great-christmas-village-guide.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3DQQqYGi1C&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif?w=1200&ssl=1&quality=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_world-christmas-market-6.png%3Fitok%3D6hc7iVrD&q=75" alt="福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡"></div><p align="center"><em>福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ls_world-christmas-market-6.png?w=1200&ssl=1&quality=75" alt="福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡"></div><p align="center"><em>福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DEQ3vrBmI&q=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_ikea-christmas-vinterland_market2.jpg?w=1200&ssl=1&quality=75" alt="IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_rws-4.jpg%3Fitok%3DpYrvsflF&q=75" alt="圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节"></div><p align="center"><em>圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/20261125_ls_rws-4.jpg?w=1200&ssl=1&quality=75" alt="圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节"></div><p align="center"><em>圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261103_ls_pokemon-11.jpg%3Fitok%3Dv14ovMcm&q=75" alt="Pokémon 30周年“攻占”樟宜机场！Pikachu EDM派对、27只御三家巡游、30多个打卡装置等你解锁"></div><p align="center"><em>Pokémon 30周年“攻占”樟宜机场！Pikachu EDM派对、27只御三家巡游、30多个打卡装置等你解锁</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/04/20261103_ls_pokemon-11.jpg?w=1200&ssl=1&quality=75" alt="Pokémon 30周年“攻占”樟宜机场！Pikachu EDM派对、27只御三家巡游、30多个打卡装置等你解锁"></div><p align="center"><em>Pokémon 30周年“攻占”樟宜机场！Pikachu EDM派对、27只御三家巡游、30多个打卡装置等你解锁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_suntec-city-_5.jpg%3Fitok%3DaEWIvQ6s&q=75" alt="新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底"></div><p align="center"><em>新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/20261125_ls_suntec-city-_5.jpg?w=1200&ssl=1&quality=75" alt="新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底"></div><p align="center"><em>新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F21%2F20261121_ls_travel_ralphlauren_mbs_christmas.jpg%3Fitok%3DTINEWFgU&q=75" alt="Ralph Lauren滨海湾金沙打造冬日小镇！溜冰、制作圣诞花环感受圣诞氛围"></div><p align="center"><em>Ralph Lauren滨海湾金沙打造冬日小镇！溜冰、制作圣诞花环感受圣诞氛围</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/21/20261121_ls_travel_ralphlauren_mbs_christmas.jpg?w=1200&ssl=1&quality=75" alt="Ralph Lauren滨海湾金沙打造冬日小镇！溜冰、制作圣诞花环感受圣诞氛围"></div><p align="center"><em>Ralph Lauren滨海湾金沙打造冬日小镇！溜冰、制作圣诞花环感受圣诞氛围</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ls_dior-beauty-jeanette-aw-chantalle-ng-carrie-wong_0.jpg%3Fitok%3DbRHGfqHa&q=75" alt="Dior在滨海湾金沙打造本地最甜圣诞树！欧萱、黄思恬、黄暄婷抢先来打卡"></div><p align="center"><em>Dior在滨海湾金沙打造本地最甜圣诞树！欧萱、黄思恬、黄暄婷抢先来打卡</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/18/20261118_ls_dior-beauty-jeanette-aw-chantalle-ng-carrie-wong_0.jpg?w=1200&ssl=1&quality=75" alt="Dior在滨海湾金沙打造本地最甜圣诞树！欧萱、黄思恬、黄暄婷抢先来打卡"></div><p align="center"><em>Dior在滨海湾金沙打造本地最甜圣诞树！欧萱、黄思恬、黄暄婷抢先来打卡</em></p>
 
 ---
 
@@ -4477,3 +4635,85 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：圣诞2026、亲子攻略、圣淘沙名胜世界、万态野生动物世界、乌节路、飘雪、The Woodleigh Mall、樟宜机场
+
+
+---
+### 13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
+
+*2026-12-09 12:15｜陈秋如*
+
+摘要：本地cosplayer Akairi拥有超过15年经验，这次以亲手制作的初音未来造型受访。她因喜爱角色背后的音乐与创作文化，持续投入cosplay。
+
+Akairi 13岁开始接触cosplay，初期曾担心被路人嘲笑、偷拍，家人也有顾虑；但随着经验累积，她逐渐建立自信，也获得家人理解与支持。
+
+Akairi曾向民众俱乐部的阿姨学习缝纫，挑战自制服装与道具，并乐在其中。她也指出网购普及后，更多人更容易入门cosplay。
+
+Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础装扮开始，重点是勇敢跨出第一步，享受兴趣带来的快乐。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jt.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_akairi_01.jpg?w=1200&ssl=1&quality=75"></div>
+
+Cosplay – 角色扮演，是动漫或游戏迷将对角色的热爱化为现实的一种方式。他们的出现总引来好奇的眼光：试想在平日沉闷的环境中，突然出现一位跨次元、从2D世界走入3D世界的角色，是不是相当惊喜呢？而在这兴趣背后，是一群默默为爱发电的人。即将于本周亮相Game On, Dreamers!（G.O.D）的本地cosplayer Akairi向vibes分享，自己如何从cosplay找到自信。
+
+顶着一头重约1.2kg的绿色双马尾假发，穿上亲手缝制的兔子服装，拥有超过15年cosplay经验的Akairi，为这次访问化身为自己最喜欢的角色初音未来（Hatsune Miku）。
+
+初音未来是Crypton以Yamaha的VOCALOID语音合成引擎为基础，所开发的虚拟歌手。她能代替真人歌手演唱，协助音乐人在创作时将自行编写的旋律和歌词转化为歌声。苍绿色的双马尾是她最具辨识度的标志。
+
+Akairi喜欢初音未来，不仅因为她的音乐，更因为世界各地有无数音乐人和画家为她创作歌曲、画作及服装。这份来自不同创作者的热爱深深打动了Akairi。
+
+Akairi从13岁开始接触日本动漫，她在好友的介绍和陪伴下踏入cosplay的世界，第一次扮演的是日本动漫《家庭教师 HITMAN REBORN!》中的一名男性角色。为了还原角色复杂的棕色发型，她用上了大量定型喷雾和发胶。虽然觉得过程十分有趣，但第一次装扮成动漫角色出门时，她的心情却难免忐忑。
+
+Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网，引来他人的议论。另外，家人起初对她的兴趣也有所顾虑，认为年纪尚轻的她应该将更多心思放在学业上。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_akairi_02.jpg?w=1200&ssl=1&quality=75"></div>
+
+不过随着cosplay经验的累积，她逐渐学会不过于在意别人的看法，“我又没有做什么错事或者违法的事情……如果他们想讲，就让他们讲吧”。家人的态度也随着时间推移逐渐改变。她透露之前飞往沙特阿拉伯参加比赛，自己为了准备比赛道具把家里弄得乱七八糟，但家人也愿意包容，以自己的方式默默支持她追求兴趣。
+
+对Akairi而言，cosplay不仅是穿上喜欢的角色服装，更是一个发挥创意、挑战自己的过程。她回忆起到民众俱乐部向年长的阿姨们学习缝纫的过程，原本教她制作裙子、裤子和普通衬衫的阿姨们，在看到她想制作的动漫角色服装时，也不禁对那些特别的设计感到新奇。
+
+她曾亲手制作一件缀满大型花朵的蓬蓬裙，其中约一半的花朵都是她用纸张或布料制作的。由于裙子的底部采用铁丝搭建结构，加上服装造型特别，她甚至需要两个人协助才能穿上。尽管制作过程充满挑战，她却乐在其中。
+
+拥有超过15年cosplay经验的Akairi，也见证了这个兴趣圈子的变化。她指出以前电商仍未普及，许多cosplayer需要自己制作服装，或请裁缝代劳，再自行修改钮扣、领子等细节。但如今无论是假发、服装还是道具，都能轻易在网上买到，让更多有兴趣的人能够踏入这个世界。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_akairi_03.jpg?w=1200&ssl=1&quality=75"></div>
+
+在动漫展上，她经常看到其他cosplayer用心装扮自己喜欢的角色，并与志同道合的人交流，分享对动漫、游戏和角色的喜爱。对于越来越多人加入这个行列，她乐见其成。
+
+对于那些想尝试Cosplay，却因为害羞或缺乏自信而迟迟不敢行动的人，Akairi给出的建议很简单：Just do it。
+
+她认为最重要的是勇敢踏出第一步，接下来的事情便会慢慢变得自然。初学者不必一开始就挑战复杂的服装制作，可以先选一个自己喜欢的角色，购买假发和服装，再逐步尝试。当真正穿上喜欢的角色服装时，或许就能体会到其中的乐趣。
+
+从担心被人嘲笑，到如今能够穿着亲手制作的服装出国参赛，Akairi在这些年为cosplay种下一颗颗名为“热爱”的种子，已绽放成绚丽的花朵，让她收获了勇敢做自己的底气。
+
+或许兴趣本该如此：不为迎合他人的眼光，只为忠于自己内心。
+
+日期： 12月11日至13日（Fri-Sun） 时间： 10am – 10pm 地点： 滨海湾金沙会展中心B2 Hall D, E, F 票价： 日间票（10am – 5pm）$35起、夜间票（6pm – 10pm）$20起、全天票$53起、3日通行证$150 官网： www.gameondreamers.com
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/26/20261126_ent_patricia-lim2.jpeg?w=1200&ssl=1&quality=75" alt="Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力"></div><p align="center"><em>Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/20261019_ls_game-on-dreamers.jpg?w=1200&ssl=1&quality=75" alt="电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会"></div><p align="center"><em>电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Game On、Dreamers!、G.O.D、Akairi

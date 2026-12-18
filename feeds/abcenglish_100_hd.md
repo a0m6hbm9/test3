@@ -1,6 +1,46 @@
-### Breaking: Gabrielle Williams named new Victorian Labor leader
+### New Victorian MP accused of grooming teenagers
 
-*2026-12-18 01:40｜Rachel Eddie*
+*2026-12-18 02:31｜Richard Willingham*
+
+Victoria's new government says it will not comment on allegations of grooming made against a newly elected Liberal MP.
+
+標籤：State and Territory Parliament、Liberals
+
+
+---
+### Woman's 'shiny scales' snake surprise in city rooftop garden
+
+*2026-12-18 02:28｜Shannon Pearce*
+
+An Adelaide woman "didn't know how to react" when she discovered a snake in her inner-city rooftop garden, three floors up.
+
+標籤：Animals、Animal Behaviour、Pets、Veterinary Medicine
+
+
+---
+### Breaking: Former Brisbane doctor charged with 172 additional sexual assault offences
+
+*2026-12-18 02:17｜Eden Gillespie*
+
+Stan Theodoros was originally issued with 148 charges on May 19 for allegedly sexually assaulting 15 women while working as a doctor at a private health centre.
+
+標籤：Sexual Offences
+
+
+---
+### Report shows 96 children known to Qld child safety died last financial year
+
+*2026-12-18 02:15｜Laura Lavelle*
+
+Queensland's Child Death Review Board received reports of 96 deaths of children known to the state in the past financial year.
+
+標籤：State and Territory Government
+
+
+---
+### Gabrielle Williams named new Victorian Labor leader
+
+*2026-12-18 01:40｜Rachel Eddie and Melissa Brown*
 
 Until the November election, Gabrielle Williams was Victoria's deputy premier. Now she has the task of rebuilding Victoria's Labor Party.
 
@@ -38,7 +78,7 @@ Police arrested the 35-year-old after her mother was found unresponsive in an Ea
 
 
 ---
-### House of Lords's history is long and at times troubling
+### King Charles makes rare intervention over UK PM's plan to abolish House of Lords
 
 *2026-12-18 00:47｜Georgie Hewson*
 
@@ -68,7 +108,7 @@ The 23,000-seat roofed stadium at Macquarie Point is expected to be ready by the
 
 
 ---
-### Extra counterterrorism resources would not have prevented Bondi attack, report finds
+### Armed response police couldn't have prevented deaths, report finds
 
 *2026-12-18 00:09｜Phoebe Pin*
 
@@ -138,11 +178,11 @@ For Townsville carpenter Sam Lendich the shade offers little relief on hot, humi
 
 
 ---
-### Man and woman charged with alleged murder of five-year-old boy
+### Man and woman charged with alleged murder of 5yo boy
 
 *2026-12-17 22:10｜Nakita Jager*
 
-A 29-year-old man and 33-year-old woman are appearing before bail court today.
+A 29-year-old man and a 33-year-old woman have been refused bail in court today after being charged with murder.
 
 標籤：Police、Courts
 
@@ -205,43 +245,3 @@ A legal loophole allowed a private school to bulldoze koala habitat without any 
 Wildlife officers capture a crocodile that attacked a woman at Fitzroy Island off Cairns, as some visitors raise questions about the adequacy of warnings about a sighting of the reptile earlier that day.
 
 標籤：Animal Attacks、Great Barrier Reef、Reptiles
-
-
----
-### Council winds back FOGO bins as costs soar and benefits fail to materialise
-
-*2026-12-17 21:17｜Briana Shepherd*
-
-A Perth council could become the first in the state to scrap its food waste recycling system, citing rising costs and a lack of promised benefits.
-
-標籤：Recycling and Waste Management、Local Government、Environmental Impacts、Urban Development and Planning
-
-
----
-### Auditor-general blocked from accessing NT cabinet conflict-of-interest log
-
-*2026-12-17 21:00｜Jack Hislop*
-
-The Northern Territory government has blocked the Auditor-General's access to its conflict-of-interest register, raising questions about how cabinet ministers are managing their conflicts.
-
-標籤：State and Territory Parliament
-
-
----
-### Live: PM marks 'courage' of antisemitism royal commission witnesses as final report is handed down
-
-*2026-12-17 20:50｜Joshua Boscaini, Jeremy Story Carter, Courtney Gould, and Miriah Davis*
-
-More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism released today. Follow live.
-
-標籤：Royal Commissions、Government and Politics、Community and Society、Discrimination
-
-
----
-### PALM scheme worker paid $110 a week to share a garage with five others
-
-*2026-12-17 20:38｜Lauren Bohane and Caitlan Charles*
-
-The Australian Workers' Union is calling for improved accommodation standards for Pacific Australia Labour Mobility (PALM) scheme workers, after 26 fruit pickers were removed from their accommodation.
-
-標籤：Agricultural Workers、Horticulture Industry、Human Rights、Fundamental Rights

@@ -736,6 +736,8 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 木合塔尔 木拉提 编译
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
 
 ---
 ### World Boxing排名：4名哈萨克斯坦选手位居榜首
@@ -767,8 +769,6 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 此外，另有8名哈萨克斯坦拳手晋级前十位。
 
 木合塔尔 哈力木拉 编译
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75" alt="Image 8: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 8: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2962,11 +2962,17 @@ Photo credit: Yuz.uz
 ---
 ### 2026年6月至7月西欧平均气温创历史新高
 
-*2026-08-10 14:45｜木合塔尔 木拉提*
+*2026-08-10 14:45*
+
+中文
+
+* 分析
+
+14:45, 10 8月 2026
 
 （哈萨克国际通讯社讯）据德国之声援引欧盟哥白尼气候变化服务局（Copernicus）数据报道，2026年6月至7月，西欧平均气温创有气象观测记录以来同期最高纪录。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007150535im_/https:/img.inform.kz/kazinform-photobank/media/2026-08-10/4a3585c0-ef62-4e78-aefd-95fde956314d.webp?w=800&quality=75" alt="Июнь и июль 2026 года побили рекорды температур в Западной Европе"></div><p align="center"><em>Июнь и июль 2026 года побили рекорды температур в Западной Европе</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-08-10/4a3585c0-ef62-4e78-aefd-95fde956314d.webp?w=800&ssl=1&quality=75" alt="Image 6: Июнь и июль 2026 года побили рекорды температур в Западной Европе"></div><p align="center"><em>Image 6: Июнь и июль 2026 года побили рекорды температур в Западной Европе</em></p>
 
 Фото: People.com
 
@@ -2983,6 +2989,10 @@ Photo credit: Yuz.uz
 数据显示，今年7月，在南纬60度至北纬60度之间的海域，平均海表温度达到20.96摄氏度，超过3年前同期创下的20.89摄氏度纪录。
 
 据此前报道，受持续高温天气影响，罗马尼亚已在全国范围内发布最高级别的红色高温预警。
+
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -4022,17 +4032,11 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 ---
 ### 托卡耶夫总统致电祝贺埃及革命日
 
-*2026-07-23 12:35*
-
-中文
-
-* 分析
-
-12:35, 23 7月 2026
+*2026-07-23 12:35｜更新：2026-07-23 12:35｜达娜 努尔巴克提*
 
 （哈萨克国际通讯社讯） 据总统府新闻局消息，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫7月23日向埃及总统阿卜杜勒·法塔赫·塞西致贺电，祝贺埃及阿拉伯共和国国庆——革命日。
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-23/340c1b21-7515-44a6-ba12-d2e1fb53bcf4.webp?w=800&ssl=1&quality=75" alt="Image 7: Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады"></div><p align="center"><em>Image 7: Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007134326im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-23/340c1b21-7515-44a6-ba12-d2e1fb53bcf4.webp?w=800&quality=75" alt="Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады"></div><p align="center"><em>Мемлекет басшысы Мысыр Президентіне құттықтау жеделхатын жолдады</em></p>
 
 Фото: Ақорда
 
@@ -4040,9 +4044,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 托卡耶夫祝愿塞西总统在履职过程中取得更大成就，并祝愿埃及人民幸福安康、国家繁荣昌盛。
 
-达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+Legacy multi-author rendering via news.Authors removed
 
 
 ---

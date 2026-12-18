@@ -1,16 +1,94 @@
+### 《人民报》推出“2027年APEC越南”专题网页：彰显国家地位，连接越南与国际社会
+
+*2026-12-18 09:39｜Nhan Dan Online*
+
+面向越南主办2027年亚太经合组织（APEC）会议，《人民报》在网址 apec2027.nhandan.vn 正式推出“2027年APEC越南”专题网页，致力于打造全面、现代、权威、实用的信息空间，伴随国家这一重要外交事件。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3Wp2TlCSOHK3ej4DbC2PqJ8J-EiPuD2kk4_qeYTS7rkw/1.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+越南主办2027年APEC会议具有特别重要的意义，不仅体现了越南的威望、地位，以及在地区和国际合作机制中日益主动、负责任的作用，也为向国际友人推介越南国家形象、风土人情、投资环境及发展潜力开辟了机遇。
+
+在此背景下，《人民报》建设的“2027年APEC越南”专题网页旨在同时满足两项要求：深入广泛宣传会议的格局、意义及突出亮点；为来访越南特别是前往专题重点推介地——富国的与会代表、嘉宾、新闻机构和国际游客提供实用的信息系统与便捷服务。
+
+在内容方面，专题网页主要分为议程、新闻、越南—富国、代表、多媒体以及活动日程服务系统等板块。这一架构允许用户根据不同需求获取信息，涵盖跟踪会议动态、了解合作内容、探索国家形象，以及查阅参会与采访报道所需的信息。
+
+专题网页的一大亮点是在电脑端和移动端实现同步开发，界面现代简约，以用户体验为核心。信息系统组织科学，融合新闻内容、数据、图片及活动配套服务，为多元受众群体打造集中统一的访问入口。
+
+特别是，该专题网页的价值并不局限于2027年APEC会议举办期间。凭借有深度的内容体系和长期连接的定位，这里将继续成为投资者、企业、游客和国际公众了解越南、探索富国美景、文化人文以及发掘未来合作机遇的桥梁。
+
+作为党的机关报，《人民报》明确将对外宣传、推介国家形象以及助力提升越南国际地位视为具有战略意义的任务。“2027年APEC越南”专题网页正是体现这一责任的数字新闻产品，有机融合了权威信息、政论深度与现代传播服务功能。
+
+投入建设该专题网页也彰显了《人民报》作为国家电子报平台、在2026年新闻媒体数字化转型成熟度方面位居前列的媒体在技术能力、内容组织以及创新创造方面的实力。借此，《人民报》继续发挥在应用技术、构建能够连接国内外并有效服务国家重大政治和外交活动的数字传播平台方面的先锋作用。（完）
+
+標籤：APEC、专题网、人民报、'APEC、人民报'
+
+
+---
+### 促进越印旅游交流与对接
+
+*2026-12-18 09:35｜Nhan Dan Online*
+
+12月17日下午，印度驻越南大使馆在河内举办“印度—越南旅游交流与对接”活动。两国旅游领域有关机构和企业的200多名代表出席活动。
+
+印度驻越南大使哲灵·W·夏尔巴（Tshering W. Sherpa）在活动开幕式上致辞时表示，在越南履职一年来，他欣喜地看到赴越南旅游的印度游客人数大幅增长，这是两国特殊友好关系的积极信号。他重申：“印度与越南之间最牢固的纽带是人民。”
+
+哲灵·W·夏尔巴大使认为，越南是一个年轻且充满抱负的社会，双方需要制定专门项目，开发时间较短、价格适中的旅游产品，并结合探险、登山、康养等旅游形式，吸引越南年轻人前往传统热门景点以外的目的地。他还建议为越南游客前往佛教圣地朝圣提供更多便利，加强印度相关城市与越南之间的航空交通连接，并推介大吉岭、锡金等其他佛教旅游目的地。
+
+哲灵·W·夏尔巴大使表示：“越南旅游业的成功经验为印度提供了许多可资借鉴的经验。我们需要向越南学习。”他表示，印度驻越南大使馆将继续与越南国家旅游局和各合作伙伴密切配合，促进两国双向旅游。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyCvwytTAXSqn2060LlfuaMq/tie09842.jpg.avif?w=800&ssl=1&quality=75" alt="tie09842.jpg"></div><p align="center"><em>tie09842.jpg</em></p>
+
+越南国家旅游局副局长潘玲芝出席活动。（秋兰 摄）
+
+越南国家旅游局副局长潘玲芝在活动上发表讲话时，高度评价印度驻越南大使馆为加强对接、促进旅游合作和民间交流所提出的倡议。
+
+印度目前是越南旅游业增长较快的客源市场之一。2025年，越南接待印度游客746480人次，同比增长约49%。2026年前11个月，这一数字超过83.3万人次，同比增长27%。
+
+潘玲芝女士强调：“近年来，印度赴越游客人数持续增长，这一积极态势充分体现了越南日益增强的吸引力，同时也展现出两国在旅游领域巨大的合作潜力。”
+
+潘玲芝女士表示，越南正为印度游客提供诸多便利条件，包括最长可停留90天、可单次或多次入境的电子签证政策，以及不断拓展的直飞航线网络。
+
+另一方面，潘玲芝女士认为，对越南游客而言，印度不仅是佛教的发源地、朝圣之旅的圣地，也是探索文化和遗产的魅力目的地。她相信，在两国政府的关心和企业的努力下，旅游将成为今后两国关系中“最突出的合作领域之一”。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBwd3cFrwr1mzVVGzIPcKLo/india.jpg.avif?w=800&ssl=1&quality=75" alt="india.jpg"></div><p align="center"><em>india.jpg</em></p>
+
+印度旅游部高级经济顾问吉安·布尚在活动上发表讲话。（秋兰 摄）
+
+印度旅游部高级经济顾问吉安·布尚（Gyan Bhushan）代表印度旅游部发言时强调，印度与越南有着源远流长的文化和文明交流历史。他指出：“今年5月，两国关系提升为增强型全面战略伙伴关系，这为旅游合作创造了新的机遇，有助于拉近两国人民之间的距离，并为双方创造新的商机。”
+
+吉安·布尚先生对越南在吸引印度游客方面取得的显著成就予以肯定。与此同时，2025年，印度接待东盟国家游客922181人次，其中越南游客为56647人次。他认为，凭借相近的地理位置、紧密的文化联系和日益发展的航空网络，印度在吸引更多越南游客方面仍具有巨大潜力。
+
+目前，直飞航线已将河内和胡志明市与德里、孟买等多个印度城市连接起来。印度还向包括越南在内的东盟国家符合条件的公民免费发放30天电子旅游签证。
+
+在强调两国佛教渊源时，吉安·布尚先生表示，去年越南人民热情迎请来自印度的佛舍利，是两国共同遗产的生动见证。今年7月，佛陀首次说法之地——鹿野苑（Sarnath）佛教遗址被联合国教科文组织列入《世界遗产名录》，使印度的世界遗产总数增至45处。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBRR2-jwWy0l-yp-ggZ-A8e/ando.jpg.avif?w=800&ssl=1&quality=75" alt="ando.jpg"></div><p align="center"><em>ando.jpg</em></p>
+
+活动现场。（秋兰 摄）
+
+吉安·布尚先生表示，印度旅游部愿配合在越南举办联合推广活动，开展越南语宣传推广，并与印度驻越南大使馆共同组织越南旅行社和内容创作者赴印度开展旅游考察。
+
+吉安·布尚先生说：“正如许多印度家庭已经感受到越南的热情好客一样，我们十分期待迎接更多越南家庭前来体验我们的热情好客。”
+
+在活动期间，与会代表还围绕两国佛教交流、印度佛教旅游潜力以及医疗旅游等议题进行了分享和讨论。
+
+据印度驻越南大使馆介绍，近期赴印度就医的越南公民人数有所增加。一段时间以来，印度驻越南大使馆已为越南旅行社和内容创作者组织多次赴印度旅游考察活动，并与老街省、庆和省人民委员会配合，同印度合作伙伴举行线上旅游交流活动。此次活动有望为企业对接搭建更多平台，为促进两国双向旅游和民间交流作出贡献。（完）
+
+標籤：越南、印度、促进旅游合作、旅游签证、'越南、旅游签证'
+
+
+---
 ### “500个昼夜行动””第二阶段2027年目标任务【图表新闻】
 
 *2026-12-18 09:04｜更新：2026-12-18 09:09｜Nhan Dan Online*
 
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrjWqp8mz2jxKZ87FlptFYdCTQ07hJm7V9Ht19EoZ7JsQ/base64.png.webp?w=800&ssl=1&quality=75"></div>
+
+2026年12月18日星期五 09:04
+
+“500个昼夜行动””第二阶段2027年目标任务【图表新闻】
+
 2027年，越南将继续开展烈士遗骸搜寻和归集工作，完成已实施排雷作业区域的烈士遗骸搜寻和归集任务，并加快烈士遗骸样本DNA鉴定进度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrjWqp8mz2jxKZ87FlptFYdCTQ07hJm7V9Ht19EoZ7JsQ%2Fbase64.png.webp&q=75"></div>
-
-2026年12月09日星期三 17:55
-
-2026年前11个月越南旅游业全景图【图表新闻】
-
-2026年前11个月，越南接待国际游客2160万人次，同比增长12.6%，是2020年同期的5.65倍，创下近6年来的最高纪录。
 
 標籤：失踪烈士遗骸、500个昼夜行动、'失踪烈士遗骸、500个昼夜行动'
 
@@ -22,7 +100,7 @@
 
 越共中央总书记、越南社会主义共和国主席苏林和越南高级代表团圆满结束了应美利坚合众国总统唐纳德·特朗普邀请赴美出席2026年二十国集团（G20）领导人峰会并开展双边活动的访问。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw49spPwXuU29FA-I50kWvcpxqExYLX5SRkqeXc0LvSA7A%2F261217a01.png.webp&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw49spPwXuU29FA-I50kWvcpxqExYLX5SRkqeXc0LvSA7A/261217a01.png.webp"></div>
 
 此访在国际友人心中留下了深刻印象，展现了一个不断奋发进取、弘扬合作与团结精神、积极融入国际社会，为全球和平、繁荣与可持续发展作出贡献的越南。通过此次访问取得的成果，越南的外交能力、国际声望和地位进一步提升，为成功举办2027年亚太经合组织（APEC）“越南年”创造了有利条件。
 
@@ -64,45 +142,45 @@
 
 越共中央书记处书记、国家副主席武氏映春出席会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5kpO7TDRR6PxT9F2Vf6fH0%2F02.jpg.avif&q=75" alt="02.jpg"></div><p align="center"><em>02.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5kpO7TDRR6PxT9F2Vf6fH0/02.jpg.avif?w=800&ssl=1&quality=75" alt="02.jpg"></div><p align="center"><em>02.jpg</em></p>
 
 国家主席办公厅2026年工作总结暨2027年核心任务部署会议现场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5srt8-TLMTbAeDPYM-cMI-%2F03.jpg.avif&q=75" alt="03.jpg"></div><p align="center"><em>03.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5srt8-TLMTbAeDPYM-cMI-/03.jpg.avif" alt="03.jpg"></div><p align="center"><em>03.jpg</em></p>
 
 越共中央委员、国家主席办公厅主任黎庆海在会上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5usMX3bwEXvvBiB3Pa6ytL%2F04.jpg.avif&q=75" alt="04.jpg"></div><p align="center"><em>04.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5usMX3bwEXvvBiB3Pa6ytL/04.jpg.avif" alt="04.jpg"></div><p align="center"><em>04.jpg</em></p>
 
 国家主席办公厅法律司司长阮越德在会上作报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh6x2FQK_DtZ-1ROPZ6611jV%2F05.jpg.avif&q=75" alt="05.jpg"></div><p align="center"><em>05.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh6x2FQK_DtZ-1ROPZ6611jV/05.jpg.avif" alt="05.jpg"></div><p align="center"><em>05.jpg</em></p>
 
 国家主席办公厅对外司司长阮武河黎在会上作报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5hd1LK2UN6OalP0WdfKXe3%2F06.jpg.avif&q=75" alt="06.jpg"></div><p align="center"><em>06.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5hd1LK2UN6OalP0WdfKXe3/06.jpg.avif?w=800&ssl=1&quality=75" alt="06.jpg"></div><p align="center"><em>06.jpg</em></p>
 
 越共中央总书记、国家主席苏林在会上发表指导性讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5nwqcPFn_BjXMwCowAGzrc%2F07.jpg.avif&q=75" alt="07.jpg"></div><p align="center"><em>07.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5nwqcPFn_BjXMwCowAGzrc/07.jpg.avif?w=800&ssl=1&quality=75" alt="07.jpg"></div><p align="center"><em>07.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5gRW6XxgZLU7evsopCpqMK%2F08.jpg.avif&q=75" alt="08.jpg"></div><p align="center"><em>08.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5gRW6XxgZLU7evsopCpqMK/08.jpg.avif?w=800&ssl=1&quality=75" alt="08.jpg"></div><p align="center"><em>08.jpg</em></p>
 
 国家副主席武氏映春向优秀集体和个人授予一级独立勋章和二级、三级劳动勋章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh4DtA8fUJSR4x6jt0xjMAwL%2F09.jpg.avif&q=75" alt="09.jpg"></div><p align="center"><em>09.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh4DtA8fUJSR4x6jt0xjMAwL/09.jpg.avif" alt="09.jpg"></div><p align="center"><em>09.jpg</em></p>
 
 国家副主席武氏映春向国家主席办公厅授予政府总理的奖状。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjV1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75" alt="10.jpg"></div><p align="center"><em>10.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjV1ol5tXFHffP6QafuEkaQB/10.jpg.avif?w=800&ssl=1&quality=75" alt="10.jpg"></div><p align="center"><em>10.jpg</em></p>
 
 国家主席办公厅主任黎庆海向优秀集体和个人授予政府总理的奖状。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVcq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75" alt="11.jpg"></div><p align="center"><em>11.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVcq6Pv3esbPzkxLvT8dBWs/11.jpg.avif?w=800&ssl=1&quality=75" alt="11.jpg"></div><p align="center"><em>11.jpg</em></p>
 
 国家主席办公厅副主任潘氏金莺在会上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75" alt="12.jpg"></div><p align="center"><em>12.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEMl2g6SRt57cbTbv453OjVkpO7TDRR6PxT9F2Vf6fH0/12.jpg.avif?w=800&ssl=1&quality=75" alt="12.jpg"></div><p align="center"><em>12.jpg</em></p>
 
 標籤：越共中央总书记、国家主席、苏林、国家主席办公厅、'越共中央总书记、国家主席办公厅'
 
@@ -114,39 +192,11 @@
 
 12月17日下午，越南国会主席陈青敏在国会大厦会见了澳大利亚驻越南特命全权大使吉莉安·伯德（Gillian Bird）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mNTWvFXxMVWeGOURVUmn9WcHkO3i02eaoDnB-9VyY4dbg%2Ftongbithu.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。"></div><p align="center"><em>越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mNTWvFXxMVWeGOURVUmn9WcHkO3i02eaoDnB-9VyY4dbg/tongbithu.jpg.avif?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。"></div><p align="center"><em>越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。</em></p>
 
 越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会【组图】
 
 標籤：国会主席、陈青敏、澳大利亚驻越南大使、吉莉安·伯德、'国会主席、吉莉安·伯德'
-
-
----
-### 2026年经济与2027年展望：越南汽车市场电动化车型渐成主流
-
-*2026-12-17 23:00｜更新：2026-12-18 01:33｜Nhan Dan Online*
-
-2026年，越南汽车市场呈现出三大显著变化：汽车销量规模持续扩大，品牌间竞争日趋激烈，产品结构向电动化方向转变。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3LsxFmtPy0netpRJyzDm26HkO3i02eaoDnB-9VyY4dbg%2F01-6689.jpg.webp&q=75"></div>
-
-汽车专家、Otofun论坛管理员成黎表示，2026年市场主要有三大看点：消费规模持续扩大、品牌间竞争愈发激烈以及产品结构向绿色节能方向转型。值得关注的是，中国汽车品牌的深度参与正对长期在越南占据优势地位的日系、韩系和美系车企形成更大压力。特别是2026年，一家中国汽车品牌在越南投资建设的首座汽车制造厂正式竣工，体现出中国车企在越布局从进口分销向投资生产延伸的趋势。
-
-与此同时，产品结构在动力技术方面日益多元化。除燃油车外，纯电动车、混合动力车以及增程式电动车（REEV）不断增多。比亚迪（BYD）越南公司首席执行官武明力透露，2026年前10个月初步数据显示，越南汽车市场同比增长约23%；新能源汽车占据51%的市场份额，高于传统汽车的49%。其中，纯电动车和混合动力车增长超过70%，插电式混合动力车（PHEV）更是增长超过170%。
-
-业内专家认为，鼓励绿色转型的政策、多元化的产品供应以及价格竞争是支撑购买力的重要因素。众多车企推出的优惠、降价以及最高可达100%的车辆登记费补贴等优惠降低了购车成本，而新设计与新技术也进一步带动了购车和换车需求。
-
-根据越南汽车制造商协会（VAMA）、VinFast以及现代成功最新公布的数据，截至2026年11月底，上述三方累计销量达600286辆。其中，VAMA达337587辆，VinFast达220028辆，现代成功达42671辆。上述数据仅反映这三大企业集团的销售情况，尚未涵盖全市场总量。
-
-汽车专家世达预测，在年末降价促销及购置税补贴政策的推动下，2026年全年越南汽车市场总销量在保守情景下可达约65万辆，在乐观情景下有望接近70万辆。
-
-2027年，成黎预计越南汽车市场销量有望较2026年增长约15%至20%。其中，SUV、城市跨界车（Crossover）以及纯电、混动、增程等电动化车型被认为具有较强的市场吸引力。节能车型凭借较低的运营成本，在营运交通客户群体中也具备拓展潜力。
-
-除购买力外，充电基础设施仍是制约纯电动车和增程式电动车普及的挑战。成黎认为，相关基础设施网络需要进一步协调、完善，才能让消费者安心选择和使用电动化车型。明年另一项值得关注的竞争趋势是售后服务。承诺长期投资、拥有完善保修和保养体系的品牌，将在留住客户方面占据优势。
-
-预计2027年越南汽车市场将继续扩大，并加速向节能车型转型。然而，实际增长空间仍将在很大程度上取决于市场购买力、利率水平、电动车配套基础设施以及各品牌的长期竞争力。（完）
-
-標籤：经济、汽车、电动化车型、绿色节能、'经济、绿色节能'
 
 
 ---
@@ -156,7 +206,7 @@
 
 12月17日下午，越南国会主席陈青敏在国会大厦会见了印度尼西亚驻越南特命全权大使亚当·穆拉瓦尔曼·图吉奥（Adam Mulawarman Tugio）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2JGotVKNcaitfoYrCs6zUUHkO3i02eaoDnB-9VyY4dbg%2F01-6516.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2JGotVKNcaitfoYrCs6zUUHkO3i02eaoDnB-9VyY4dbg/01-6516.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越南国会主席陈青敏欢迎亚当·图吉奥赴越履新，并相信凭借丰富的经验和广博的知识，亚当·穆拉瓦尔曼·图吉奥大使将为推动双边关系发展作出积极贡献。
 
@@ -188,7 +238,7 @@
 
 中央书记处常务书记陈锦秀指出，越共十四大确定，国家进入新的发展阶段，对创新发展模式、完善体制机制、提升国家治理能力和深度融入国际社会提出了很高要求。在世界形势快速变化、错综复杂，数字技术和人工智能迅猛发展、网络空间竞争日趋激烈的背景下，党的新闻媒体机构必须在思想观念和活动方式上进行全面革新，同时保持政治定力，维护作为党和国家主要、可靠信息来源的公信力，发挥思想文化阵线主力军的作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfGhWiBj7e9-G6vZMA5G__CoeQ7eLTZ5qgOcH71XJjh1u%2F13.jpg.avif&q=75" alt="13.jpg"></div><p align="center"><em>13.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfGhWiBj7e9-G6vZMA5G__CoeQ7eLTZ5qgOcH71XJjh1u/13.jpg.avif" alt="13.jpg"></div><p align="center"><em>13.jpg</em></p>
 
 中央书记处常务书记陈锦秀在会上发表讲话。
 
@@ -212,7 +262,7 @@
 
 越共中央总书记、国家主席的许多决策直接关系到国家、民族利益以及人民的合法权益。因此，国家主席办公厅提出的每项建议都必须具备坚实的政治、法律和实践依据。建设精、简、强、专业、务实、高效 的国家主席办公厅，必须是贯穿2027年全年乃至整个任期的总体方向。健全组织机构、建设干部队伍和创新工作方式，都必须着眼于提升参谋和服务质量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfF3z4vbRQWhWrJQeSM4ntBlI8PO9lj38XAFToHaPOOeu%2Fanh-5935.jpg.avif&q=75" alt="anh-5935.jpg"></div><p align="center"><em>anh-5935.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfF3z4vbRQWhWrJQeSM4ntBlI8PO9lj38XAFToHaPOOeu/anh-5935.jpg.avif?w=800&ssl=1&quality=75" alt="anh-5935.jpg"></div><p align="center"><em>anh-5935.jpg</em></p>
 
 越南国家主席办公厅2026年工作总结暨2027年任务部署会议场景。
 
@@ -248,7 +298,7 @@
 
 胡国勇副总理同时要求高平省继续保护和弘扬各民族文化特色，并将文化保护与可持续旅游发展相结合，提升当地农产品价值，创造生计并提高收入；提升教育质量，加大校舍和教学设施投入；保障卫生院的基本医疗服务、设备及药品供应等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfEJTY2HZWsLMTKUmm_C0AIs4hqUBkoiR0Wd9b5_TKG8R%2Fbase64-6061.png.avif&q=75" alt="base64-6061.png"></div><p align="center"><em>base64-6061.png</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfEJTY2HZWsLMTKUmm_C0AIs4hqUBkoiR0Wd9b5_TKG8R/base64-6061.png.avif?w=800&ssl=1&quality=1" alt="base64-6061.png"></div><p align="center"><em>base64-6061.png</em></p>
 
 胡国勇副总理与各位代表出席会议。
 
@@ -270,7 +320,7 @@
 
 越南国会主席陈青敏12月17日下午在国会大厦会见了澳大利亚驻越南特命全权大使吉莉安·伯德（Gillian Bird）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULeJH9V6Gn0oWVb7vsAu6gOctpb2Ofwm8Sob2CFCg6XZQ%2F20261217-dsc.jpg.webp&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULeJH9V6Gn0oWVb7vsAu6gOctpb2Ofwm8Sob2CFCg6XZQ/20261217-dsc.jpg.webp"></div>
 
 据越通社报道，会见中，国会主席陈青敏高度评价伯德大使为推动越澳两国全面战略伙伴关系发展作出的积极贡献，并祝愿伯德大使在越南履职期间取得更多成就。
 
@@ -298,7 +348,7 @@
 
 在全球经济增长放缓的背景下，越南为2027 APEC年提出了主题和三项优先事项，以提升生产率为重点，并获得各成员高度共识。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2SS2-M_QemJmzX3GE_vjUsHkO3i02eaoDnB-9VyY4dbg%2F01-1694.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2SS2-M_QemJmzX3GE_vjUsHkO3i02eaoDnB-9VyY4dbg/01-1694.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林在美国迈阿密举行的二十国集团（G20）领导人峰会关于“增长和去监管”议题全体会议上发表讲话时明确指出，作为2027 APEC东道主，越南确定首要优先事项是通过结构性改革和改善营商环境、数字化转型与科技创新、人力资源开发以及扶持私营经济来提升生产率。这一信息是在嘉莱省归仁举行的2027年APEC非正式高官会议（ISOM）仅数日后发出的，当时各成员经济体代表就越南提出的主题和三项优先事项进行了讨论并达成高度共识。
 
@@ -324,7 +374,7 @@
 
 越南国会主席陈青敏12月17日下午在国会大厦会见印度尼西亚驻越南特命全权大使亚当·穆拉瓦尔曼·图吉奥（Adam Mulawarman Tugio）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mMlY1nlW-_oEBdr5w9n6T3XHkO3i02eaoDnB-9VyY4dbg%2Fchuyengia.jpg.avif&q=75" alt="澳大利亚学者卡尔·塞耶。（受访者供图）"></div><p align="center"><em>澳大利亚学者卡尔·塞耶。（受访者供图）</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mMlY1nlW-_oEBdr5w9n6T3XHkO3i02eaoDnB-9VyY4dbg/chuyengia.jpg.avif?w=800&ssl=1&quality=75" alt="澳大利亚学者卡尔·塞耶。（受访者供图）"></div><p align="center"><em>澳大利亚学者卡尔·塞耶。（受访者供图）</em></p>
 
 越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
 
@@ -338,7 +388,7 @@
 
 12月17日，越南政府总理黎明兴在河内出席司法部门2026年工作总结暨2027年工作部署会议。会议以线上线下相结合方式举行，主会场设在司法部总部，并与全国各省、市人民委员会进行视频连线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo30xqRI3Kv5NaWhP4ulq0qTR2BdLcVPFP3YrAVu_jdnuM_z4Kgp90KDoWtIeYjAbqLD_iu4ZcAQMcmtQgCq5DbWyC5Y_Kw3Ab4jRNDglYNEQw%2F179750482231322207519155175002177735291393725310641n-6802.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo30xqRI3Kv5NaWhP4ulq0qTR2BdLcVPFP3YrAVu_jdnuM_z4Kgp90KDoWtIeYjAbqLD_iu4ZcAQMcmtQgCq5DbWyC5Y_Kw3Ab4jRNDglYNEQw/179750482231322207519155175002177735291393725310641n-6802.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 黎明兴总理在会议指导发言时强调，为实现今后快速、可持续发展，越南需要现代、透明、通畅的法律基础，不仅解决瓶颈，还疏通资源，为革新和国家发展开辟道路。
 
@@ -370,7 +420,7 @@
 
 12月17日上午，越南政府总理黎明兴出席2027年全国司法工作部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToX2r271BgNQXW38ErDCFGr2Zp-G3S8iMGpQz7BPqUEuw%2Fdsc-8630.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToX2r271BgNQXW38ErDCFGr2Zp-G3S8iMGpQz7BPqUEuw/dsc-8630.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月18日星期五 00:12
 
@@ -379,34 +429,6 @@
 12月17日下午，越共中央总书记、国家主席苏林在河内出席国家主席办公厅2026年工作总结暨2027年核心任务部署会议。
 
 標籤：司法工作、黎明兴总理、'司法工作、黎明兴总理'
-
-
----
-### 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
-
-*2026-12-17 22:44｜更新：2026-12-18 01:33｜Nhan Dan Online*
-
-12月17日下午，越南外交部副部长阮明姮在外交部总部会见了12月14日至18日对越南进行工作访问的美国俄勒冈州贸易促进代表团。代表团由俄勒冈州众议院经济发展、小企业和贸易委员会主席丹尼尔· 阮（Daniel Nguyễn）众议员率领。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3YP9SOwfmeejFpsdJ7SxR-HkO3i02eaoDnB-9VyY4dbg%2F01-6553.jpg.webp&q=75"></div>
-
-阮明姮副部长欢迎丹尼尔· 阮众议员再次访问越南，高度评价丹尼尔· 阮以及俄勒冈州各机构和企业对推动越美关系总体发展、促进越南与俄勒冈州合作所给予的关注和作出的积极贡献。
-
-阮明姮副部长对越美全面战略伙伴关系取得积极进展，特别是越共中央总书记、国家主席苏林日前赴美国出席二十国集团（G20）领导人峰会并开展双边活动期间取得成果表示高兴。两国签署关于结束《互惠、公平和平衡贸易协定》（ART）谈判的联合声明，为两国经济、贸易和投资关系开辟了新的发展空间，也为双方地方和企业创造了更多合作机会。
-
-在越南迈入以高增长目标为导向的新发展阶段的背景下，阮明姮副部长建议双方继续加强代表团互访，推动城市间交流对接，鼓励俄勒冈州企业扩大在越南的投资和经营，有效落实已签署的合作协议，积极研究新的合作机遇，重点加强双方具有优势和需求的领域合作，包括贸易、投资、海港、物流、科技、创新、农业、教育和培训等。
-
-阮明姮副部长表示，越南已正式承担2027年亚太经合组织（APEC）东道主职责，并转达邀请，希望代表团以及俄勒冈州各机构和企业参加2027年APEC框架内的各项活动，以推动并寻找与越南开展新的合作机会。
-
-丹尼尔· 阮感谢阮明姮副部长拨冗会见，并对越南经济社会发展成就、越美关系取得的进展以及越南实现经济两位数增长目标的决心留下深刻印象；并强调，俄勒冈州重视越南，希望与越南扩大长期、务实合作。
-
-丹尼尔· 阮表示，此次访问有众多来自俄勒冈州立法机构、经济发展机构、波特兰港以及企业界的代表参加，体现出该州对越南发展潜力和双方合作机遇日益关注。他强调，俄勒冈州希望从2027年起将对越关系提升至新的高度，并在地方合作、经济、贸易、投资、物流、供应链、农业、教育和培训以及民间交流等领域取得具体成果。
-
-丹尼尔· 阮说，俄勒冈州近日获得联邦政府批准的一笔资金支持，用于发展该州半导体生态系统，从而为俄勒冈州与越南在这一战略领域开展合作创造机遇。在文化合作和民间交流方面，该众议员表示，俄勒冈州立法机构已安排预算，支持成立俄勒冈州越裔美国人文化中心，为保护、弘扬和推广越南传统文化价值提供空间。
-
-阮明姮副部长强调，越南外交部愿意提供支持、创造便利条件，帮助俄勒冈州加强与越南各部委、地方和企业的联系，为推动越美全面战略伙伴关系不断深入、务实、高效发展作出贡献。（完）
-
-標籤：俄勒冈州、企业、投资、'俄勒冈州、投资'
 
 
 ---
@@ -526,13 +548,41 @@ T2航站楼：结构和基础建设项目已基本完成；机电系统和自动
 
 
 ---
+### 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
+
+*2026-12-17 22:44｜更新：2026-12-18 01:33｜Nhan Dan Online*
+
+12月17日下午，越南外交部副部长阮明姮在外交部总部会见了12月14日至18日对越南进行工作访问的美国俄勒冈州贸易促进代表团。代表团由俄勒冈州众议院经济发展、小企业和贸易委员会主席丹尼尔· 阮（Daniel Nguyễn）众议员率领。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3YP9SOwfmeejFpsdJ7SxR-HkO3i02eaoDnB-9VyY4dbg%2F01-6553.jpg.webp&q=75"></div>
+
+阮明姮副部长欢迎丹尼尔· 阮众议员再次访问越南，高度评价丹尼尔· 阮以及俄勒冈州各机构和企业对推动越美关系总体发展、促进越南与俄勒冈州合作所给予的关注和作出的积极贡献。
+
+阮明姮副部长对越美全面战略伙伴关系取得积极进展，特别是越共中央总书记、国家主席苏林日前赴美国出席二十国集团（G20）领导人峰会并开展双边活动期间取得成果表示高兴。两国签署关于结束《互惠、公平和平衡贸易协定》（ART）谈判的联合声明，为两国经济、贸易和投资关系开辟了新的发展空间，也为双方地方和企业创造了更多合作机会。
+
+在越南迈入以高增长目标为导向的新发展阶段的背景下，阮明姮副部长建议双方继续加强代表团互访，推动城市间交流对接，鼓励俄勒冈州企业扩大在越南的投资和经营，有效落实已签署的合作协议，积极研究新的合作机遇，重点加强双方具有优势和需求的领域合作，包括贸易、投资、海港、物流、科技、创新、农业、教育和培训等。
+
+阮明姮副部长表示，越南已正式承担2027年亚太经合组织（APEC）东道主职责，并转达邀请，希望代表团以及俄勒冈州各机构和企业参加2027年APEC框架内的各项活动，以推动并寻找与越南开展新的合作机会。
+
+丹尼尔· 阮感谢阮明姮副部长拨冗会见，并对越南经济社会发展成就、越美关系取得的进展以及越南实现经济两位数增长目标的决心留下深刻印象；并强调，俄勒冈州重视越南，希望与越南扩大长期、务实合作。
+
+丹尼尔· 阮表示，此次访问有众多来自俄勒冈州立法机构、经济发展机构、波特兰港以及企业界的代表参加，体现出该州对越南发展潜力和双方合作机遇日益关注。他强调，俄勒冈州希望从2027年起将对越关系提升至新的高度，并在地方合作、经济、贸易、投资、物流、供应链、农业、教育和培训以及民间交流等领域取得具体成果。
+
+丹尼尔· 阮说，俄勒冈州近日获得联邦政府批准的一笔资金支持，用于发展该州半导体生态系统，从而为俄勒冈州与越南在这一战略领域开展合作创造机遇。在文化合作和民间交流方面，该众议员表示，俄勒冈州立法机构已安排预算，支持成立俄勒冈州越裔美国人文化中心，为保护、弘扬和推广越南传统文化价值提供空间。
+
+阮明姮副部长强调，越南外交部愿意提供支持、创造便利条件，帮助俄勒冈州加强与越南各部委、地方和企业的联系，为推动越美全面战略伙伴关系不断深入、务实、高效发展作出贡献。（完）
+
+標籤：俄勒冈州、企业、投资、'俄勒冈州、投资'
+
+
+---
 ### 越南与格鲁吉亚迈向合作新阶段
 
 *2026-12-17 22:00｜更新：2026-12-18 01:31｜Nhan Dan Online*
 
 越南驻格鲁吉亚特命全权大使阮成黎12月15日在格鲁吉亚首都第比利斯总统府向格鲁吉亚总统米哈伊尔·卡韦拉什维利（Mikheil Kavelashvili）递交国书正本。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI3givXQzZEKOgDHtFpW_wKS1Hcw5HDo3LBOaB-I1k5A_2b_NSMEwnSEJ97M4hdO6Z5evQLKI4VKpyWwkxhxEnqSINKeH_sHgUmCTIVPxf9fg%2Fdai-su-nguyen-thanh-le-trinh-quoc-thu-len-tong-thong-grudia.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI3givXQzZEKOgDHtFpW_wKS1Hcw5HDo3LBOaB-I1k5A_2b_NSMEwnSEJ97M4hdO6Z5evQLKI4VKpyWwkxhxEnqSINKeH_sHgUmCTIVPxf9fg/dai-su-nguyen-thanh-le-trinh-quoc-thu-len-tong-thong-grudia.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社驻东欧记者报道，卡韦拉什维利在仪式上发表讲话时，向23个国家的特命全权大使及无任所大使介绍了格鲁吉亚经济社会发展情况以及对外方针政策。他表示，希望各位大使充分发挥桥梁纽带作用，推动格鲁吉亚同各国的友好合作关系，同时为促进各国之间的联系、维护和平、实现繁荣和共同利益作出贡献。
 
@@ -541,30 +591,6 @@ T2航站楼：结构和基础建设项目已基本完成；机电系统和自动
 2027年，越南与格鲁吉亚将迎来建交35周年（1992年6月30日～2027年6月30日）。在传统友谊以及过去30多年合作成果的基础上，这一重要节点将成为推动越格关系迈入新发展阶段的有力开端。（完）
 
 標籤：越南、格鲁吉亚、合作新阶段、'越南、合作新阶段'
-
-
----
-### 发挥侨胞资源优势 促进越德工业合作与供应链发展
-
-*2026-12-17 13:49｜更新：2026-12-17 15:15｜Nhan Dan Online*
-
-由越南工贸部12月16日联合越南驻德国大使馆和旅德越南人联合会主办的“推动越德工业合作与供应链发展的桥梁”旅德越南企业家座谈会在柏林举行。座谈会重点就如何将旅德越南企业界、专家与国内合作伙伴对接，拓展两国经贸合作机遇进行交流。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJXPzUbuJYSp3BrAZ6XZ1CJYyeRX0HtAXjIJyCZVZPVYvFsnpJ0BPi6qe5cE-ATLON93Ss9vh65SCxVZeZHAu75bCF8kFujBfDiwgmjz0lDjm3PBSYL3fyFcRRAFQCgDE8%2Fvnanet-potal-ninh-binh-san-xuat-cong-nghiep-vuot-kho-giu-vung-da-tang-truong.jpg.webp&q=75"></div>
-
-据越通社报道，越南工贸部国外市场发展与多边贸易司副司长阮红阳，越南驻德国大使馆公使衔参赞、副大使邓黄灵以及旅德越南各机构、社团、企业、企业家和知识分子代表出席活动。
-
-越南驻德国大使馆公使衔参赞、副大使邓黄灵在开幕致辞中表示，旅德越南人社群日益发展壮大，不仅数量不断增加，经营能力和专业水平也在持续提升。除了熟悉德国市场和营商环境的企业家队伍外，社群中还汇聚了大批就职于德国企业、研究院所和高校的专家、科学家、工程师和知识分子。这是一支潜力巨大的资源，能够为国内经济发展作出贡献，并推动两国贸易与投资合作。
-
-座谈会上，越南工贸部国外市场发展与多边贸易司副司长阮红阳介绍了越南经济形势以及政府和工贸部旨在为连接、动员海外越南人资源服务国家经济发展所展开的相关计划。
-
-与会代表分享了与德国伙伴开展业务与合作的实践经验，内容涵盖亚洲商品分销、推动越南产品进入德国零售体系以及科技创新、工业合作和培训等领域的对接。
-
-旅德越南创新网络代表朱芳女士透露，该网络目前拥有59名核心成员和200多名支持成员，汇聚了医疗、人工智能、机械制造、汽车工业、能源、生物、金融和教育等领域的教授、博士、科学家和专家。她建议在越南试点推行德国“双元制”职业教育模式，优先聚焦机械、机械制造、电子电气、自动化、汽车工业和能源等急需技术工人的行业。
-
-通过讨论，工业、贸易、科技、培训和供应链发展等领域的合作需求得到进一步明确。与会代表认为，需要保持管理机构、企业和旅德越南人组织之间的经常性交流，明确合作需求和协调对接机制，以继续制定契合两国企业实际需求的具体合作项目。（完）
-
-標籤：侨胞资源、越德工业合作、供应链、越南工贸部、'侨胞资源、越南工贸部'
 
 
 ---
@@ -704,13 +730,41 @@ T2航站楼：结构和基础建设项目已基本完成；机电系统和自动
 
 
 ---
+### 2026年经济与2027年展望：越南汽车市场电动化车型渐成主流
+
+*2026-12-17 23:00｜更新：2026-12-18 01:33｜Nhan Dan Online*
+
+2026年，越南汽车市场呈现出三大显著变化：汽车销量规模持续扩大，品牌间竞争日趋激烈，产品结构向电动化方向转变。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3LsxFmtPy0netpRJyzDm26HkO3i02eaoDnB-9VyY4dbg%2F01-6689.jpg.webp&q=75"></div>
+
+汽车专家、Otofun论坛管理员成黎表示，2026年市场主要有三大看点：消费规模持续扩大、品牌间竞争愈发激烈以及产品结构向绿色节能方向转型。值得关注的是，中国汽车品牌的深度参与正对长期在越南占据优势地位的日系、韩系和美系车企形成更大压力。特别是2026年，一家中国汽车品牌在越南投资建设的首座汽车制造厂正式竣工，体现出中国车企在越布局从进口分销向投资生产延伸的趋势。
+
+与此同时，产品结构在动力技术方面日益多元化。除燃油车外，纯电动车、混合动力车以及增程式电动车（REEV）不断增多。比亚迪（BYD）越南公司首席执行官武明力透露，2026年前10个月初步数据显示，越南汽车市场同比增长约23%；新能源汽车占据51%的市场份额，高于传统汽车的49%。其中，纯电动车和混合动力车增长超过70%，插电式混合动力车（PHEV）更是增长超过170%。
+
+业内专家认为，鼓励绿色转型的政策、多元化的产品供应以及价格竞争是支撑购买力的重要因素。众多车企推出的优惠、降价以及最高可达100%的车辆登记费补贴等优惠降低了购车成本，而新设计与新技术也进一步带动了购车和换车需求。
+
+根据越南汽车制造商协会（VAMA）、VinFast以及现代成功最新公布的数据，截至2026年11月底，上述三方累计销量达600286辆。其中，VAMA达337587辆，VinFast达220028辆，现代成功达42671辆。上述数据仅反映这三大企业集团的销售情况，尚未涵盖全市场总量。
+
+汽车专家世达预测，在年末降价促销及购置税补贴政策的推动下，2026年全年越南汽车市场总销量在保守情景下可达约65万辆，在乐观情景下有望接近70万辆。
+
+2027年，成黎预计越南汽车市场销量有望较2026年增长约15%至20%。其中，SUV、城市跨界车（Crossover）以及纯电、混动、增程等电动化车型被认为具有较强的市场吸引力。节能车型凭借较低的运营成本，在营运交通客户群体中也具备拓展潜力。
+
+除购买力外，充电基础设施仍是制约纯电动车和增程式电动车普及的挑战。成黎认为，相关基础设施网络需要进一步协调、完善，才能让消费者安心选择和使用电动化车型。明年另一项值得关注的竞争趋势是售后服务。承诺长期投资、拥有完善保修和保养体系的品牌，将在留住客户方面占据优势。
+
+预计2027年越南汽车市场将继续扩大，并加速向节能车型转型。然而，实际增长空间仍将在很大程度上取决于市场购买力、利率水平、电动车配套基础设施以及各品牌的长期竞争力。（完）
+
+標籤：经济、汽车、电动化车型、绿色节能、'经济、绿色节能'
+
+
+---
 ### 越南会安入选年底婚礼季热门目的地榜单
 
 *2026-12-17 20:35｜更新：2026-12-18 01:32｜Nhan Dan Online*
 
 岘港市会安入选安可达（Agoda）为新婚夫妇推荐的亚洲六大浪漫目的地。这座古镇近期也迎来了一家国际度假品牌的入驻，推出面向婚庆旅游的特色产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUL4jy2mR3VcGJh_I_-4pqmGSK2VnqqYETX1ubD1sOqEq6QpNUTXwnc3_YHeYBVO3ek%2Fdecember-local-story.jpg.webp&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUL4jy2mR3VcGJh_I_-4pqmGSK2VnqqYETX1ubD1sOqEq6QpNUTXwnc3_YHeYBVO3ek/december-local-story.jpg.webp"></div>
 
 据越通社报道，12月15日，在线旅游平台安可达公布了面向计划于2027年春季度蜜月的新婚夫妇的六大理想目的地榜单。越南共有会安、大叻和富国三个代表入选，与日本京都、印度尼西亚巴厘岛和泰国清迈并列。
 
@@ -732,7 +786,7 @@ T2航站楼：结构和基础建设项目已基本完成；机电系统和自动
 
 法国历史学家让-马克·勒佩奇（Jean-Marc Le Page）认为，共同的历史应成为拉近越法两国距离的重要纽带，因为两国人民之间的共同点远比曾经使双方产生隔阂的战争更加重要。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0H0sg-PYDM8nv9zuAjeszzHkO3i02eaoDnB-9VyY4dbg%2F19-5867.jpg.webp&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0H0sg-PYDM8nv9zuAjeszzHkO3i02eaoDnB-9VyY4dbg/19-5867.jpg.webp"></div>
 
 在纪念1946年12月19日越南全民抗战80周年之际，勒佩奇接受越通社驻巴黎记者采访时指出，1945年至1946年战争的爆发，根源在于法国当局对形势的严重误判，未能认识到越南人民争取民族独立和国家统一的坚定意志。
 
@@ -764,7 +818,7 @@ T2航站楼：结构和基础建设项目已基本完成；机电系统和自动
 
 越南国会通过的《中小企业发展法》有望为占全国企业总数97%以上的中小企业发展实现新突破。凭借资本、税收、生产经营场地、市场、科技、创新和数字化转型等同步政策体系，该法将破解资源瓶颈、释放发展潜力、增强内生动力并提升企业竞争力，从而为经济增长注入更强劲动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2564uDshYCmcPK5JGeg7P_HkO3i02eaoDnB-9VyY4dbg%2F01-3916.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2564uDshYCmcPK5JGeg7P_HkO3i02eaoDnB-9VyY4dbg/01-3916.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 为深入了解该法各项新政策，越通社记者采访了越南财政部私营企业与集体经济发展局局长裴英俊。
 
@@ -802,7 +856,7 @@ T2航站楼：结构和基础建设项目已基本完成；机电系统和自动
 
 17日上午，越日创新空间（Viet Nam - Japan Innovation Hub）在河内和乐高科技园区的国家创新中心（NIC）正式启用，为两国企业、科研人员和技术合作伙伴搭建合作平台，共同开展技术研发、测试和成果商业化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3xi5iSn92uNMfpID-Soe9SHkO3i02eaoDnB-9VyY4dbg%2F01-9048.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3xi5iSn92uNMfpID-Soe9SHkO3i02eaoDnB-9VyY4dbg/01-9048.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 该空间是在日本政府资助、联合国开发计划署（UNDP）与国家创新中心联合实施的“提升国家创新中心创新支持能力”项目框架下建设的，包括人工智能与机械实验室（AI & Mechanics Lab）和无人机原型制作与测试实验室（UAV Prototype Lab），为技术研发和测试提供基础设施。
 
@@ -836,7 +890,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 在签约仪式上发表讲话时，河内市委委员、河内市文化体育与旅游局局长范俊龙强调，此次活动是将中央和市级各项方针主张落到实处的具体举措，其中包括关于发展越南文化的第80-NQ/TW号决议，以及关于推动旅游业成为尖端经济产业的第26-NQ/TW号决议。根据河内市2026—2030年旅游发展规划，到2030年，河内力争接待游客4700万至5050万人次，其中包括1300万至1500万人次国际游客。旅游总收入预计达到295万亿至340万亿越南盾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyCtM0igmsTkFLo2JIM3W6HK%2Fhanoi2.jpg.avif&q=75" alt="hanoi2.jpg"></div><p align="center"><em>hanoi2.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyCtM0igmsTkFLo2JIM3W6HK/hanoi2.jpg.avif?w=800&ssl=1&quality=75" alt="hanoi2.jpg"></div><p align="center"><em>hanoi2.jpg</em></p>
 
 河内市委委员、河内市文化体育与旅游局局长范俊龙发表讲话。
 
@@ -846,7 +900,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 基于这一认识，双方致力于将内排机场打造成为“首都文化和旅游大使”。双方正在研究多种实施形式，包括展示旅游目的地和文化遗产形象，展出手工艺品及传统手工艺村产品，推广美食和节庆活动，以及举办艺术表演和体验活动。相关内容将在符合机场规划、运营条件以及安全保障要求的前提下实施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBXYrz8iNRgH1kwiPAE0Cen%2Fhanoi3.jpg.avif&q=75" alt="hanoi3.jpg"></div><p align="center"><em>hanoi3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBXYrz8iNRgH1kwiPAE0Cen%2Fhanoi3.jpg.avif&q=1" alt="hanoi3.jpg"></div><p align="center"><em>hanoi3.jpg</em></p>
 
 内排国际机场主任郑国俊在仪式上发表讲话。
 
@@ -864,7 +918,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 郑国俊先生表示，应当以全程衔接的视角看待游客的整个旅程，从选择旅游目的地、预订航班、抵达机场、体验河内，到最终离开，每一个环节都应纳入其中。各机关、单位和企业只有加强协调配合，才能共同提升整体服务质量。他同时强调，内排机场将坚定不移地确保安全、安保和运营质量，因为这是各项合作活动实现可持续发展的基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBVNquTRdeQwnRzQ-cN3e3O%2Fhanoi5.jpg.avif&q=75" alt="hanoi5.jpg"></div><p align="center"><em>hanoi5.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBVNquTRdeQwnRzQ-cN3e3O%2Fhanoi5.jpg.avif&q=1" alt="hanoi5.jpg"></div><p align="center"><em>hanoi5.jpg</em></p>
 
 双方互换合作备忘录。
 
@@ -961,38 +1015,6 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 每晚仅需118.6万越南盾，游客便可前往印度城市普里，该城市在榜单中位列第三。普里位于孟加拉湾沿岸，拥有绵长的海岸线和众多著名景点，其中最具代表性的是贾甘纳特神庙。冬季气候凉爽宜人，生活节奏悠闲，使普里成为众多游客年末海滨度假的理想选择。（完）
 
 標籤：大叻、圣诞节、旅游目的地、'大叻、旅游目的地'
-
-
----
-### ART协定：对越南各行业的影响及2027年资金流展望
-
-*2026-12-17 14:57｜更新：2026-12-17 21:03｜Nhan Dan Online*
-
-越南与美国签署关于结束《对等、公平与平衡贸易协定》（ART）谈判的联合声明，有望减少贸易活动中的不确定性，为出口企业创造更有利条件。然而，企业仍须面对来自美国市场的竞争压力、生产成本上升和日益提高的合规要求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo21WYUsfbIy4tJjbDdgV3z_HkO3i02eaoDnB-9VyY4dbg%2F01-6676.jpg.webp&q=75"></div>
-
-安平证券股份公司（ABS）投资银行部总监阮世明就协定对进出口活动的影响及证券市场各行业板块前景接受了越通社记者的采访。他指出，如果协定各项内容在2027年初顺利完善，双方可完成协定剩余工作。
-
-短期内，出口活动可能因企业仍需等待税收政策正式适用时间而受到影响。这可能使一些订单暂时停滞，影响订货和交货周期。
-
-长期来看，当ART完成并生效时，更稳定的贸易环境将有助于提高越南商品竞争力。此外，越南拥有地理位置便利、劳动力成本有竞争力和原料来源丰富等优势。这些将是支持越南商品在美国市场保持竞争力的因素。
-
-阮世明先生表示，受协定影响最明显的行业是劳动密集型行业，典型如纺织服装、木制品、水产和农产品。这些都是越南具有优势的出口行业。实际上，在ART积极信息传出后，水产和纺织服装股票组在证券市场上反应更为积极。
-
-然而，减少贸易不确定性不意味着风险被消除。企业需提高遵守美国市场规定的能力，满足产品质量标准，经常更新政策并主动拓展出口市场，以避免依赖单一市场。
-
-反过来，扩大贸易并为美国进口商品创造更便利条件也加大了对国内企业的竞争压力。这一压力迫使企业调整经营活动、扩大供应链和改进产品。适应快的企业有条件尽早调整，而改变慢的企业可能需要更多时间适应。
-
-对出口企业而言，维持市场份额的能力将决定从协定中受益程度。在购买力复苏未必回到2019年前水平、经济和生活成本仍有许多压力的背景下，企业可能不得不接受减少一部分利润以刺激消费需求。
-
-阮世明认为，尽管难以回到2019年前发展阶段的速度，但更稳定的营商环境将使出口企业2027年增长前景比2025年更乐观。与此同时，国内企业可能至少在一两年内承受竞争压力。
-
-关于证券市场资金流前景，ABS专家认为，2027年资金流有可能回到出口企业组，得益于两个因素：美国消费预计复苏以及该市场增长前景更稳定。
-
-值得注意的是，一些出口行业组股票估值目前处于低位。因此，水产和纺织服装可能成为2027年有能力复苏的行业组，吸引证券市场资金流关注。（完）
-
-標籤：ART协定、资金流、《对等、公平与平衡贸易协定》、出口、生产成本、'ART协定、生产成本'
 
 
 ---
@@ -1130,7 +1152,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日下午，越南国会主席陈青敏在国会大厦会见了即将离任前来辞行拜会的联合国驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mNTWvFXxMVWeGOURVUmn9WcHkO3i02eaoDnB-9VyY4dbg%2Ftongbithu.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。"></div><p align="center"><em>越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mNTWvFXxMVWeGOURVUmn9WcHkO3i02eaoDnB-9VyY4dbg/tongbithu.jpg.avif?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。"></div><p align="center"><em>越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。</em></p>
 
 越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会【组图】
 

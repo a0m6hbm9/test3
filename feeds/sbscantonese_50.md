@@ -1,3 +1,11 @@
+### 昆州放寬「死火燈」使用規定
+
+*2026-12-18 13:13*
+
+昆州放寬「死火燈」使用規定，以提高道路安全。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS廣東話新聞 (2026 年 12 月 18 日)
 
 *2026-12-18 10:58*
@@ -387,11 +395,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-14 10:59*
 
 一項研究首次揭示，澳洲因蜱蟲叮咬而引發肉類過敏症的高危地區。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【潮玩科技】回顧2026科技界轉折 AI攻防與系統挑戰
-
-*2026-12-14 09:45*
-
-2026 年步入尾聲，過去一年科技界經歷連串衝擊與變革。從 Microsoft 大規模系統故障、Telstra 全國斷網，到 AI 代理自主網絡攻擊，科技便利背後的安全隱憂備受關注。另外，汽車功能走向「訂閱制」，LEGO 積木亦加入智能晶片。今集回顧 2026 年重大科技事件，剖析創新突破與潛在消費陷阱。 #sbsaudiopodcast #sbscantonese #cantonese

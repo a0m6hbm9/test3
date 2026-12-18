@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-18T10:58:00+11:00</updated>
+  <updated>2026-12-18T13:13:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/major-hazard-light-rule-change-in-queensland/qsu9kubqz</id>
+    <title>昆州放寬「死火燈」使用規定</title>
+    <updated>2026-12-18T13:13:00+11:00</updated>
+    <content type="html"><![CDATA[<p>昆州放寬「死火燈」使用規定，以提高道路安全。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/major-hazard-light-rule-change-in-queensland/qsu9kubqz"/>
+    <summary><![CDATA[昆州放寬「死火燈」使用規定，以提高道路安全。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-18T13:13:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-18122026/vtggpb0cc</id>
     <title>SBS廣東話新聞 (2026 年 12 月 18 日)</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/the-csiro-has-identified-mammalian-meat-allergy-mma-hotspots/z1nr736uf"/>
     <summary><![CDATA[一項研究首次揭示，澳洲因蜱蟲叮咬而引發肉類過敏症的高危地區。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-14T10:59:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/techworld-year-review-14122026/czlc18l0b</id>
-    <title>【潮玩科技】回顧2026科技界轉折 AI攻防與系統挑戰</title>
-    <updated>2026-12-14T09:45:00+11:00</updated>
-    <content type="html"><![CDATA[<p>2026 年步入尾聲，過去一年科技界經歷連串衝擊與變革。從 Microsoft 大規模系統故障、Telstra 全國斷網，到 AI 代理自主網絡攻擊，科技便利背後的安全隱憂備受關注。另外，汽車功能走向「訂閱制」，LEGO 積木亦加入智能晶片。今集回顧 2026 年重大科技事件，剖析創新突破與潛在消費陷阱。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/techworld-year-review-14122026/czlc18l0b"/>
-    <summary><![CDATA[2026 年步入尾聲，過去一年科技界經歷連串衝擊與變革。從 Microsoft 大規模系統故障、Telstra 全國斷網，到 AI 代理自主網絡攻擊，科技便利背後的安全隱憂備受關注。另外，汽車功能走向「訂閱制」，LEGO 積木亦加入智能晶片。今集回顧 2026 年重大科技事件，剖析創新突破與潛在消費陷阱。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-14T09:45:00+11:00</published>
   </entry>
 </feed>
