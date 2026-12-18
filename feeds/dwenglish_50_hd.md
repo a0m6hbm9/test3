@@ -1,8 +1,18 @@
-### China-Japan row escalating over Tokyo-Taipei trade deal
+### Berlin Christmas market terror attack ten years on: Lessons learned
+
+*2026-12-18 14:59*
+
+What was the impact of the Islamist attack on Berlin's Breitscheidplatz Christmas market on Dec. 19, 2016, and how has the security situation evolved since then?
+
+標籤：Germany
+
+
+---
+### China warns Japan to 'stop crossing the line' on Taiwan
 
 *2026-12-18 14:51*
 
-Beijing and Tokyo have been trading barbs since November 2025, when Japan's PM Sanae Takaichi warned a Chinese attack on Taiwan would pose a danger to Japan's existence. The new trade deal is set to ramp up the pressure.
+China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.
 
 標籤：World
 
@@ -185,16 +195,6 @@ In a bad-tempered Senate hearing, Howard Lutnick denied he was "soft" on nationa
 The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?
 
 標籤：Germany
-
-
----
-### US sees more departures than arrivals amid immigration crackdown
-
-*2026-12-17 20:35*
-
-For the first time in 72 years, the United States has recorded its first net migration loss. Donald Trump's immigration crackdown has seen a surge of deportations and deterred immigrants from coming to the US.
-
-標籤：News
 
 
 ---

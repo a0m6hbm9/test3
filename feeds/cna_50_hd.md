@@ -316,23 +316,103 @@
 
 
 ---
-### 田馥甄化身領隊開唱　笑喊星期五的團果然不一樣
+### 事後避孕藥試辦雙軌制　線上取碼到指定藥局服用
 
-*2026-12-18 22:24｜更新：2026-12-18 22:36｜王心妤*
+*2026-12-18 22:56｜更新：2026-12-18 23:05｜沈佩瑤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1349x900_wmkn_0_C20261218000207.jpg&q=75" alt="歌手田馥甄（圖）18日在台北小巨蛋舉行「要去什麼地方」第4場演唱會，她自稱是領隊，要用歌聲帶著歌迷去旅遊。（何樂音樂提供）中央社記者王心妤傳真 115年12月18日"></div><p align="center"><em>歌手田馥甄（圖）18日在台北小巨蛋舉行「要去什麼地方」第4場演唱會，她自稱是領隊，要用歌聲帶著歌迷去旅遊。（何樂音樂提供）中央社記者王心妤傳真 115年12月18日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_956937464039_202507140110000000.jpg&q=75" alt="圖為衛生福利部食品藥物管理署。（中央社檔案照片）"></div><p align="center"><em>圖為衛生福利部食品藥物管理署。（中央社檔案照片）</em></p>
 
-（中央社記者 王心妤 台北18日電）歌手田馥甄今晚在台北小巨蛋「要去什麼地方」第4場演唱會，自稱是領隊，用歌聲帶歌迷旅遊，希望歌迷沒拿螢光棒，騰出雙手鼓掌。她笑說，掌聲熱烈，星期五的團果然不一樣。
+（中央社記者 沈佩瑤 台北18日電）事後避孕藥將試辦「處方、指示」雙軌制，且僅開放「Levonorgestrel 1.5 mg」，藥廠申請後核發具附款限制的指示藥許可證，民眾線上取得QR碼到指定藥局當場服用。
 
-此次演唱會以旅行團為概念，田馥甄舉著小旗子笑喊：「各位團員集合囉！跟著我的小旗子走。」
+雙軌制預計2027年第1季試辦，衛生福利部次長林靜儀今天說，試辦「不是隨便你賣」、「還沒有要改類」，會擇點有條件販售並事後追蹤。
 
-她分享，從上張專輯「無人知曉」到新專輯「要去什麼地方」隔了6年，生活發生許多變化，開始爬山、旅行、打球、上瑜伽課，「有不一樣的人事物，把這段時間的心境當成旅途，這段時間就像旅途，想透過一首又一首作品，變成一幀一幀，跟你們分享」。
+衛福部食品藥物管理署晚間發布新聞稿表示，試辦計畫採「雙軌用藥模式」，於現行法規架構下維持原處方藥許可證及管理方式，另核發具附款限制的指示藥許可證，限定藥品僅得供應給符合試辦資格指定藥局，並於試辦計畫範圍內使用，同時要求藥商留存相關運銷紀錄。
 
-田馥甄笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」前幾天的歌迷把演唱會當成進香團跟隨，非常有氣質，希望歌迷整晚都能給出熱情的掌聲。
+食藥署藥品組長林意筑接受媒體訪問表示，試辦藥品限定單一成分與劑量「Levonorgestrel 1.5 mg」。
 
-田馥甄換上水洗寬衫，以新造型演唱「魔鬼中的天使」、「你就不要想起我」、「無人知曉」，讓歌迷聽得如癡如醉。演唱會以新歌「果」壓軸，螢幕引用波斯詩人魯米（Rumi）的詩作，「在是非對錯的想法之外，還有一片原野。我會在那裡與你相遇。」活動在靜謐氣氛中劃下句點。（編輯：管中維）1151218
+配套措施方面，林意筑說，試辦藥局藥師須完成資格認定與教育訓練，具備保障隱私諮詢空間，提供用藥評估與衛教服務，並與醫療院所建立合作轉介機制，協助有進一步醫療需求者就醫。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1349x900_wmkn_0_C20261218000208.jpg&q=75" alt="歌后田馥甄（圖）18日晚間在台北小巨蛋舉辦第4場「要去什麼地方」演唱會，她笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」（何樂音樂提供）中央社記者王心妤傳真 115年12月18日"></div><p align="center"><em>歌后田馥甄（圖）18日晚間在台北小巨蛋舉辦第4場「要去什麼地方」演唱會，她笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」（何樂音樂提供）中央社記者王心妤傳真 115年12月18日</em></p>
+購買流程部分，林意筑表示，規劃建置線上資訊系統，提供民眾用藥初步評估及就醫引導，符合用藥條件者可持系統產生QR Code到試辦藥局，由藥師專業評估、提供藥品及用藥衛教，並完成給藥紀錄，且系統建置將兼顧資料保護及民眾隱私。
+
+至於QR Code是否可能被截圖代領，林意筑說，日本在試辦期間及後續全面開放轉類時，規定民眾須「在藥局當場服用」防代領，台灣也朝這方向研議。試辦期仍在草擬確認，如果成效良好，不排除比照國外經驗提早結束。
+
+食藥署說，正積極研議相關法制作業及配套措施，預計2027年第1季公布試辦計畫，未來將依執行成效滾動檢討，兼顧民眾緊急避孕需求與用藥安全。（編輯：李明宗）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：事後避孕藥、林意筑、食品藥物管理署、衛生福利部、林靜儀
+
+
+---
+### 沙丘3電影服裝靈感來自達賴喇嘛　中國試映場取消
+
+*2026-12-18 23:20｜廖文綺*
+
+（中央社台北18日電）科幻史詩電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。外界認為，與電影劇組日前在海外採訪中透露男主角「甜茶」片中服裝造型靈感來自達賴喇嘛有關。
+
+「沙丘：第三部」原訂19、20日在北京、上海和深圳等地試映，今天中國社群媒體微博有多名網友討論試映場遭取消，包括北京、上海、深圳都有網友貼出被平台退票的通知。
+
+「沙丘3或將撤檔」的詞條也衝上微博熱搜。
+
+在中國購票平台貓眼APP上，原本還有販售19、20日上海的試映場，目前已不可見，只剩下26日以後的場次。
+
+據X平台帳號「李老師不是你老師」貼文指出，原因可能與「沙丘：第三部」劇組在海外受訪時透露男主角「甜茶」提摩西夏勒梅（Timothée Chalamet）服裝造型靈感來自達賴喇嘛有關。
+
+有網友認為，考慮到這一話題的政治敏感性，該片在中國大陸地區的宣傳及上映或受影響。
+
+美國時尚媒體「W magazine」10日刊出文章「達賴喇嘛與『魔女嘉莉』如何啟發『沙丘：第三部』的創作」。「沙丘：第三部」的服裝設計師韋斯特（Jacqueline West）在訪問中提及，電影中男主角身穿一件類似僧侶的長袍，靈感來自達賴喇嘛穿過的一套衣服。
+
+她還說，「（提摩西）非常喜歡這件衣服。他說，當他穿上這件衣服時，整個人就像苦行僧一樣，沉沉地坐到地板上，擺出瑜伽姿勢」。（編輯： 廖文綺 /馮昭）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：達賴喇嘛、微博、中國大陸
+
+
+---
+### 梁傑財紐約喪禮　民眾大排長龍送別、西裝遺照前獻白花
+
+*2026-12-18 23:02｜陳正健*
+
+（中央社紐約18日綜合外電報導）中國移民廚師梁傑財最近在紐約地鐵遇害，引發社區強烈不滿，北京當局也予以譴責，紐約今天起舉行一系列梁傑財喪葬儀式，民眾大排長龍進入殯儀館，館外則有人留下各式花束。
+
+法新社報導，梁傑財於12月4日傷重不治，享年42歲。在此數日前，他在紐約地鐵月台遭人猛烈毆打，過程被錄影拍下，涉嫌施暴的兩名男孩目前已被控謀殺罪。
+
+上午8時過後（格林威治時間1300），民眾大排長龍，陸續進入布魯克林區班森賀（Bensonhurst）社區殯儀館。
+
+殯儀館外，前來致意的民眾留下各式花束，其中包括一座大型白色花飾，擺放在梁傑財身穿西裝的肖像照下方。現場有大批警力戒備。
+
+稍後，官員將發表談話，民眾也將有機會瞻仰梁傑財的遺容。梁傑財的遺體安葬前，將有銅管樂隊伴奏的送葬隊伍行進，最後安葬於紐約史塔登島區（Staten Island）。
+
+梁傑財生前曾在一家中餐館每班工作11小時，將所得寄回家中給家人。（編譯： 陳正健 ）1151218
 
 ---
 
@@ -350,7 +430,41 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：田馥甄、台北小巨蛋
+標籤：梁傑財、紐約地鐵
+
+
+---
+### 楊勇緯本季最終戰　世界柔道大師賽銅牌戰惜敗
+
+*2026-12-18 22:43｜陳容琛*
+
+（中央社記者 陳容琛 台北18日電）在塔吉克首都杜桑貝舉行的世界柔道大師賽，台灣「柔道男神」楊勇緯今天在男子60公斤級銅牌戰惜敗哈薩克好手巴克特詹，無緣登上頒獎台，同時結束今年賽季。
+
+前往塔吉克征戰本季最終戰世界柔道大師賽，楊勇緯首輪獲得輪空，接下來連過兩關挺進8強，然而關鍵戰役不敵世錦賽銀牌得主的哈薩克好手達夫拉特夫（Sherzod Davlatov），未能躋身4強之列，所幸楊勇緯敗部復活戰強勢奪勝，仍保有爭奪銅牌的機會。
+
+楊勇緯在銅牌戰面對另一名哈薩克好手巴克特詹（Aman Bakytzhan），雙方上個月才在薩格勒布大獎賽交鋒，當時楊勇緯歷經超過11分鐘激戰，上演逆轉勝摘金，可惜此役未能延續氣勢，楊勇緯先被對手以袖釣込腰摔到半勝，仍試圖扭轉戰局，甚至終場前30秒取得「有效」，但最後還是以第5名作收。
+
+對於楊勇緯銅牌戰吞敗，指導教練劉文等接受中央社採訪時透露有點可惜，特別是8強戰也有獲勝的機會，只是比賽有時候就是這樣子，過程中只要稍微不注意，將會變成對手進攻的契機。
+
+回顧楊勇緯一整年表現，劉文等認為愛徒已經慢慢把自己調整到比較好的狀態，原本是期待名古屋亞運整個發揮出來，不過楊勇緯給予自己過大壓力，但接下來越來越篤定用什麼策略迎戰，「這幾個選手實力都在伯仲之間，相信勇緯明年調整好，能夠延續這樣好的狀態。」（編輯：管中維）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：名古屋亞運、劉文、楊勇緯、塔吉克
 
 
 ---
@@ -391,6 +505,44 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：澤倫斯基、電影、川普
+
+
+---
+### 田馥甄化身領隊開唱　笑喊星期五的團果然不一樣
+
+*2026-12-18 22:24｜更新：2026-12-18 22:36｜王心妤*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1349x900_wmkn_0_C20261218000207.jpg&q=75" alt="歌手田馥甄（圖）18日在台北小巨蛋舉行「要去什麼地方」第4場演唱會，她自稱是領隊，要用歌聲帶著歌迷去旅遊。（何樂音樂提供）中央社記者王心妤傳真 115年12月18日"></div><p align="center"><em>歌手田馥甄（圖）18日在台北小巨蛋舉行「要去什麼地方」第4場演唱會，她自稱是領隊，要用歌聲帶著歌迷去旅遊。（何樂音樂提供）中央社記者王心妤傳真 115年12月18日</em></p>
+
+（中央社記者 王心妤 台北18日電）歌手田馥甄今晚在台北小巨蛋「要去什麼地方」第4場演唱會，自稱是領隊，用歌聲帶歌迷旅遊，希望歌迷沒拿螢光棒，騰出雙手鼓掌。她笑說，掌聲熱烈，星期五的團果然不一樣。
+
+此次演唱會以旅行團為概念，田馥甄舉著小旗子笑喊：「各位團員集合囉！跟著我的小旗子走。」
+
+她分享，從上張專輯「無人知曉」到新專輯「要去什麼地方」隔了6年，生活發生許多變化，開始爬山、旅行、打球、上瑜伽課，「有不一樣的人事物，把這段時間的心境當成旅途，這段時間就像旅途，想透過一首又一首作品，變成一幀一幀，跟你們分享」。
+
+田馥甄笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」前幾天的歌迷把演唱會當成進香團跟隨，非常有氣質，希望歌迷整晚都能給出熱情的掌聲。
+
+田馥甄換上水洗寬衫，以新造型演唱「魔鬼中的天使」、「你就不要想起我」、「無人知曉」，讓歌迷聽得如癡如醉。演唱會以新歌「果」壓軸，螢幕引用波斯詩人魯米（Rumi）的詩作，「在是非對錯的想法之外，還有一片原野。我會在那裡與你相遇。」活動在靜謐氣氛中劃下句點。（編輯：管中維）1151218
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1349x900_wmkn_0_C20261218000208.jpg&q=75" alt="歌后田馥甄（圖）18日晚間在台北小巨蛋舉辦第4場「要去什麼地方」演唱會，她笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」（何樂音樂提供）中央社記者王心妤傳真 115年12月18日"></div><p align="center"><em>歌后田馥甄（圖）18日晚間在台北小巨蛋舉辦第4場「要去什麼地方」演唱會，她笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」（何樂音樂提供）中央社記者王心妤傳真 115年12月18日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：田馥甄、台北小巨蛋
 
 
 ---
@@ -474,6 +626,42 @@
 
 
 ---
+### 宜陽軍艦火警上士殉職　賴總統要求查明原因檢討工安
+
+*2026-12-18 20:14｜更新：2026-12-18 20:24｜葉素萍*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1701x900_wmkn_0_C20261218000187.jpg&q=75" alt="停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日"></div><p align="center"><em>停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日</em></p>
+
+（中央社記者 葉素萍 、吳書緯台北18日電）宜陽軍艦今天維修時發生火警，張姓上士為救火不幸殉職。總統賴清德晚間表達哀痛與不捨，並表示已指示國防部與海軍全力協助家屬治喪與撫卹，並要求查明原因、檢討工安，避免憾事重演。
+
+蘇澳軍港傳出火警，海軍艦隊指揮部今天表示，所屬宜陽軍艦廠級維修執行燒焊作業時發生火警，張姓士官救火期間受困，經消防人員救出後，緊急送醫搶救不治，另有2名官兵輕微嗆傷，醫檢後無礙留院休養；全案將配合憲檢調查，釐清肇因。
+
+賴總統晚間透過社群平台Threads發文表示，稍早得知宜陽軍艦維修時發生火警，張姓上士為救火不幸殉職，另有同袍送醫，他深感哀痛與不捨。
+
+賴總統向家屬致上最深的哀悼與慰問，也盼受傷人員早日康復。他說，已指示國防部與海軍，全力協助家屬治喪與撫卹，並要求查明原因、檢討工安，避免憾事重演。
+
+此外，海軍艦隊指揮部表示，對於張姓士官不幸殉職，指揮部深表哀痛與不捨，已聯繫家屬，並檢派專人陪伴照撫，全力協助後續撫卹及治喪事宜。（編輯：林克倫、林興盟）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國防部、海軍艦隊指揮部、蘇澳軍港、總統、賴清德、火警
+
+
+---
 ### 澳洲參議員重申挺台立場不變　曾批一中政策無法反映現實
 
 *2026-12-18 22:04｜洪培英*
@@ -523,160 +711,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：臉書、2758號決議、美國、艾班尼斯、習近平、中國
-
-
----
-### 大樂透第115115期　頭獎槓龜
-
-*2026-12-18 22:04*
-
-（中央社台北18日電）大樂透第115115期今晚開獎。中獎號碼為48、40、26、08、04、49，特別號01；派彩結果，頭獎槓龜。
-
-貳獎2注中獎，每注獎金新台幣362萬3867元。
-
-派彩結果及中獎獎號以台彩公布為準。1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：頭獎、台彩、大樂透
-
-
----
-### 中日韓環境部長會議　中國12年來首次不派部長出席
-
-*2026-12-18 21:57｜馮昭*
-
-（中央社台北18日電）日媒報導，日本環境大臣笹川博義今天在記者會上表示，19、20日在日本橫濱市舉行的日中韓3國環境部長會議，中國不會有部長級官員出席。這將是2014年以來中國首次不派出部長級官員出席。
-
-日本共同社報導，部長缺席時通常由副部長級官員代理出席，但此次中國將由負責相關事務的司長級官員參加。這可能是受到日本首相高市早苗涉台國會答辯（2025年11月「台灣有事」說）引發的日中關係惡化影響。
-
-據報導，在記者會上被問到日中關係惡化的影響，笹川博義表示，「不予置評，這是中方的情況」。
-
-中國未說明缺席理由。韓國將由氣候能源環境部部長金星煥出席。
-
-中日韓3國環境部長會議始於1999年，除受COVID-19（2019冠狀病毒疾病）疫情影響的2020年外，每年舉行。會議由3國輪流舉辦，2025年在中國山東省煙台市舉行，今年是第27屆會議。（編輯： 馮昭 /廖文綺）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：日中關係、橫濱市、韓國、高市早苗、日本、中國
-
-
----
-### 美媒：以色列女接觸白宮年輕幕僚　FBI示警慎防美人計
-
-*2026-12-18 21:50｜洪啓原*
-
-（中央社華盛頓17日綜合外電報導）「紐約郵報」報導，美國總統川普去年到訪以色列期間，一名被視為以色列間諜的火辣女子遭人目睹對一名白宮年輕幕僚施展魅力，引發聯邦調查局示警白宮幕僚慎防海外美人計。
-
-根據「紐約郵報」（New York Post），消息人士透露，在輝達（NVIDIA）執行長黃仁勳外遇風波引發國安疑慮前，白宮已為外國美人計造成的危險傷透腦筋，那次在以色列的遭遇促使聯邦調查局（FBI）警告白宮幕僚慎防海外色誘。
-
-事發當時，川普政府官員正在參與加薩和平進程，時任以色列總理尼坦雅胡（Benjamin Netanyahu）正力促川普（Donald Trump）繼續對伊朗採取強硬外交政策。
-
-一名美國官員說，這名被視為外國情報資產的女子「之前因主動接近在以色列的美國人，已被列為觀察對象，只是那些人沒有傻到以為自己突然變成男星布萊德彼特（Brad Pitt）」。
-
-她遭人目擊與一名年輕的白宮幕僚共飲。這名幕僚人緣很好，個性隨和、待人友善。
-
-一名美國大使館官員看見這個不尋常的組合，由於他深知這名女子素有對來訪美國人投懷送抱的名聲，便立即通報美國中央情報局（CIA）。之後FBI在一場為十多名白宮西廂高層幕僚舉行的安全與倫理簡報會上，指出美人計的危險性。
-
-五名直接參與此事的消息人士向「紐約郵報」描述這起事件和後續發展；涉事的20多歲白宮幕僚未遭指控有任何不法行為，他本人否認曾落入美人計圈套。
-
-不過，一名川普政府高層幕僚告訴「紐約郵報」：「在一次對以色列正式訪問期間，美國代表團一名成員遭一名已知為外國情報資產的人士靠近。」
-
-這名幕僚說：「駐以色列的美國官員在任何不當行為發生前，就已向美方代表團發出警報」，這項警報是在「正常業務程序下」傳遞，「無需採取進一步行動」。
-
-另一名官員表示：「我們接獲駐以色列團隊的通報，他們目擊這件事發生，指出涉案女子是眾所周知的以色列美人計特工。這引發一陣風波，包括對隨團出訪海外的白宮官員、尤其是年輕又對此毫無頭緒的人進行培訓。」
-
-一名聽取過初步報告且後來參加安全培訓的消息人士透露，這名女子「魅力十足」，整起事件「鬧很大」，引發政府高層討論。
-
-有白宮官員指出：「安全簡報是白宮工作人員的例行公事，並非針對特定事件。」
-
-一名美國官員說：「結果基本上就是讓我們提高白宮及其他政府高層官員的警覺心。那名幕僚並未洩露任何國家機密，他只是對此毫無頭緒罷了。」
-
-以色列是美國的親密盟友，但以國極具傳奇色彩的情報機構仍以密切關注美國政治動態聞名。目前暫無跡象顯示這起事件對美以關係造成負面影響。
-
-這名據說是以色列女間諜接觸對象的年輕幕僚，目前仍是川普政府官員，且已獲得晉升。他強烈反駁同僚說法，告訴「紐約郵報」他從未接獲關於這名女子的警告，也未參加後續培訓。
-
-他說：「這篇報導完全是捏造的。我從未參加過這場安全簡報。我也從未接獲FBI聯繫，如果這是真的，他們在法律上有義務發出警告。」（編譯： 洪啓原 ）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：聯邦調查局、輝達、白宮、以色列、黃仁勳、紐約郵報、美國中央情報局、尼坦雅胡、川普、NVIDIA
-
-
----
-### 宜陽軍艦火警上士殉職　賴總統要求查明原因檢討工安
-
-*2026-12-18 20:14｜更新：2026-12-18 20:24｜葉素萍*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1701x900_wmkn_0_C20261218000187.jpg&q=75" alt="停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日"></div><p align="center"><em>停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日</em></p>
-
-（中央社記者 葉素萍 、吳書緯台北18日電）宜陽軍艦今天維修時發生火警，張姓上士為救火不幸殉職。總統賴清德晚間表達哀痛與不捨，並表示已指示國防部與海軍全力協助家屬治喪與撫卹，並要求查明原因、檢討工安，避免憾事重演。
-
-蘇澳軍港傳出火警，海軍艦隊指揮部今天表示，所屬宜陽軍艦廠級維修執行燒焊作業時發生火警，張姓士官救火期間受困，經消防人員救出後，緊急送醫搶救不治，另有2名官兵輕微嗆傷，醫檢後無礙留院休養；全案將配合憲檢調查，釐清肇因。
-
-賴總統晚間透過社群平台Threads發文表示，稍早得知宜陽軍艦維修時發生火警，張姓上士為救火不幸殉職，另有同袍送醫，他深感哀痛與不捨。
-
-賴總統向家屬致上最深的哀悼與慰問，也盼受傷人員早日康復。他說，已指示國防部與海軍，全力協助家屬治喪與撫卹，並要求查明原因、檢討工安，避免憾事重演。
-
-此外，海軍艦隊指揮部表示，對於張姓士官不幸殉職，指揮部深表哀痛與不捨，已聯繫家屬，並檢派專人陪伴照撫，全力協助後續撫卹及治喪事宜。（編輯：林克倫、林興盟）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國防部、海軍艦隊指揮部、蘇澳軍港、總統、賴清德、火警
 
 
 ---
@@ -990,6 +1024,62 @@
 
 
 ---
+### 美媒：以色列女接觸白宮年輕幕僚　FBI示警慎防美人計
+
+*2026-12-18 21:50｜洪啓原*
+
+（中央社華盛頓17日綜合外電報導）「紐約郵報」報導，美國總統川普去年到訪以色列期間，一名被視為以色列間諜的火辣女子遭人目睹對一名白宮年輕幕僚施展魅力，引發聯邦調查局示警白宮幕僚慎防海外美人計。
+
+根據「紐約郵報」（New York Post），消息人士透露，在輝達（NVIDIA）執行長黃仁勳外遇風波引發國安疑慮前，白宮已為外國美人計造成的危險傷透腦筋，那次在以色列的遭遇促使聯邦調查局（FBI）警告白宮幕僚慎防海外色誘。
+
+事發當時，川普政府官員正在參與加薩和平進程，時任以色列總理尼坦雅胡（Benjamin Netanyahu）正力促川普（Donald Trump）繼續對伊朗採取強硬外交政策。
+
+一名美國官員說，這名被視為外國情報資產的女子「之前因主動接近在以色列的美國人，已被列為觀察對象，只是那些人沒有傻到以為自己突然變成男星布萊德彼特（Brad Pitt）」。
+
+她遭人目擊與一名年輕的白宮幕僚共飲。這名幕僚人緣很好，個性隨和、待人友善。
+
+一名美國大使館官員看見這個不尋常的組合，由於他深知這名女子素有對來訪美國人投懷送抱的名聲，便立即通報美國中央情報局（CIA）。之後FBI在一場為十多名白宮西廂高層幕僚舉行的安全與倫理簡報會上，指出美人計的危險性。
+
+五名直接參與此事的消息人士向「紐約郵報」描述這起事件和後續發展；涉事的20多歲白宮幕僚未遭指控有任何不法行為，他本人否認曾落入美人計圈套。
+
+不過，一名川普政府高層幕僚告訴「紐約郵報」：「在一次對以色列正式訪問期間，美國代表團一名成員遭一名已知為外國情報資產的人士靠近。」
+
+這名幕僚說：「駐以色列的美國官員在任何不當行為發生前，就已向美方代表團發出警報」，這項警報是在「正常業務程序下」傳遞，「無需採取進一步行動」。
+
+另一名官員表示：「我們接獲駐以色列團隊的通報，他們目擊這件事發生，指出涉案女子是眾所周知的以色列美人計特工。這引發一陣風波，包括對隨團出訪海外的白宮官員、尤其是年輕又對此毫無頭緒的人進行培訓。」
+
+一名聽取過初步報告且後來參加安全培訓的消息人士透露，這名女子「魅力十足」，整起事件「鬧很大」，引發政府高層討論。
+
+有白宮官員指出：「安全簡報是白宮工作人員的例行公事，並非針對特定事件。」
+
+一名美國官員說：「結果基本上就是讓我們提高白宮及其他政府高層官員的警覺心。那名幕僚並未洩露任何國家機密，他只是對此毫無頭緒罷了。」
+
+以色列是美國的親密盟友，但以國極具傳奇色彩的情報機構仍以密切關注美國政治動態聞名。目前暫無跡象顯示這起事件對美以關係造成負面影響。
+
+這名據說是以色列女間諜接觸對象的年輕幕僚，目前仍是川普政府官員，且已獲得晉升。他強烈反駁同僚說法，告訴「紐約郵報」他從未接獲關於這名女子的警告，也未參加後續培訓。
+
+他說：「這篇報導完全是捏造的。我從未參加過這場安全簡報。我也從未接獲FBI聯繫，如果這是真的，他們在法律上有義務發出警告。」（編譯： 洪啓原 ）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：聯邦調查局、輝達、白宮、以色列、黃仁勳、紐約郵報、美國中央情報局、尼坦雅胡、川普、NVIDIA
+
+
+---
 ### 以色列新總理：以軍將續留加薩　哈瑪斯仍未瓦解
 
 *2026-12-18 21:28｜更新：2026-12-18 21:58｜陳正健*
@@ -1260,38 +1350,6 @@ CNN分析FlightRadar24和Airframes.io上的飛航資料後也發現，過去3個
 
 
 ---
-### 以色列總理與澤倫斯基通話　同意近期會面
-
-*2026-12-18 19:00｜陳正健*
-
-（中央社耶路撒冷17日綜合外電報導）以色列總理辦公室表示，總理艾森科特（Gadi Eisenkot）今天與烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）通話，雙方同意近期會面。
-
-法新社報導，以色列總理辦公室在通話聲明中指出，艾森科特提及，他期待以色列與烏克蘭的關係持續發展，並推動兩國合作。雙方領袖同意近期會面。
-
-俄羅斯2022年入侵烏克蘭後，以色列維持中立立場，拒絕制裁莫斯科當局，與其他西方國家的做法不同。
-
-然而，俄羅斯與伊朗結盟，伊朗據報導曾向俄國提供攻擊無人機，加上俄方譴責加薩戰爭，以色列與俄國緊張關係隨之升高。（編譯：）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：艾森科特、總理、加薩戰爭、澤倫斯基、伊朗、以色列、烏克蘭、俄羅斯
-
-
----
 ### 赴港上市　台資企業：跟著海外客戶需求走
 
 *2026-12-18 19:53｜更新：2026-12-18 20:06｜李雅雯*
@@ -1341,6 +1399,40 @@ CNN分析FlightRadar24和Airframes.io上的飛航資料後也發現，過去3個
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、證監會、港交所、國台辦、香港、台商、台企聯、中國國務院
+
+
+---
+### 中日韓環境部長會議　中國12年來首次不派部長出席
+
+*2026-12-18 21:57｜馮昭*
+
+（中央社台北18日電）日媒報導，日本環境大臣笹川博義今天在記者會上表示，19、20日在日本橫濱市舉行的日中韓3國環境部長會議，中國不會有部長級官員出席。這將是2014年以來中國首次不派出部長級官員出席。
+
+日本共同社報導，部長缺席時通常由副部長級官員代理出席，但此次中國將由負責相關事務的司長級官員參加。這可能是受到日本首相高市早苗涉台國會答辯（2025年11月「台灣有事」說）引發的日中關係惡化影響。
+
+據報導，在記者會上被問到日中關係惡化的影響，笹川博義表示，「不予置評，這是中方的情況」。
+
+中國未說明缺席理由。韓國將由氣候能源環境部部長金星煥出席。
+
+中日韓3國環境部長會議始於1999年，除受COVID-19（2019冠狀病毒疾病）疫情影響的2020年外，每年舉行。會議由3國輪流舉辦，2025年在中國山東省煙台市舉行，今年是第27屆會議。（編輯： 馮昭 /廖文綺）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：日中關係、橫濱市、韓國、高市早苗、日本、中國
 
 
 ---
@@ -1555,56 +1647,6 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：川習會、吳瑟致、張國城、美中關係、邁阿密、習近平、川普
-
-
----
-### 川習四會　沈有忠：實質成果十分有限
-
-*2026-12-18 12:15｜更新：2026-12-18 13:10｜呂佳蓉*
-
-（中央社記者 呂佳蓉 台北18日電）川習四會甫落幕。陸委會副主委沈有忠今天表示，這次會面目的仍為透過溝通對話管控分歧，避免發生誤判或誤解，不過仍認為川習四會的實質成果十分有限。他也強調，對於任何有助於管理區域風險，維持區域安全穩定的努力，政府都會正面看待。
-
-中華亞太菁英交流協會今天在台北舉行「G20川習再會—美中角力與台海新局」座談會。
-
-沈有忠表示，這次會面目的仍為透過溝通對話，管控分歧，避免發生誤判或誤解。美中各自都將面對國內重要的政治議程，包括美國11月期中選舉後的新府、會關係，以及中方明年的21大，現階段雙方都有將美中競爭關係進行穩定控管的理性基礎。而對於任何有助於管理區域風險，維持區域安全穩定的努力，政府都會正面看待。
-
-針對G20以及美中峰會的成果，沈有忠表示，這次川習四會的實質成果十分有限，白宮官員會前已表示，不預期會有任何重大宣言發布，雖然美國總統川普會前表示中方承諾加大對美農產品及波音飛機採購，但中方過往履行承諾的情況不佳，且美中就AI治理、科技及出口管制等關鍵議題仍未有突破，凸顯雙方會面「形式重於實質」。
-
-他也說，在地緣政治方面，中方在會前藉習與北韓領導人金正恩會談、與俄羅斯進行戰略對話，鞏固威權國家的戰略協作，企圖累積與美國的競爭籌碼，並加大對島鏈國家的威嚇。整體觀之，美中之間戰略競爭的格局不變，雙方在科技、經貿、地緣政治等議題仍存在諸多難解分歧，並不會因高層會面而輕易化解。
-
-針對會後中方宣傳系統對台灣議題的說法，沈有忠提醒，中共官方利用宣傳體系去轉述川普總統或美方的話，經常是扭曲和超譯，這是中方渲染和操作認知戰的一貫手法，這次也不例外。
-
-他說，在G20「川習會」後，中方再次單方宣傳對台既定立場，企圖影響美國對台政策，對此美方官員也表示：「這是中國外交部不準確引述。」同時美方也再次重申：「美方對台政策不變，將繼續與印太地區的朋友和盟友站在一起，推進我們共同的繁榮、安全和價值觀——這其中也包括台灣，並且反對單方面改變現狀。」這樣的立場美方已經多次嚴正表述，而誰在以武力脅迫企圖改變現狀，其實答案也相當明顯。
-
-沈有忠強調，在今年9月聯合國大會及10月G20外長會議期間，美、日等國多次發表聯合聲明，皆重申維持台海和平與穩定至關重要。日本首相高市早苗亦於日前G20峰會上，表示反對以武力改變現狀。國際友盟多次的正式表態，說明維持台海和平穩定現狀符合包括美國在內的全球民主國家的共同利益，也是國際社會普遍共識。美國的對台政策並不是如中共官宣的扭曲和錯誤解讀。
-
-沈有忠也補充，正好就在G20結束後， 12月16日美國參眾兩院通過了「豪豬法案」，目前已送白宮交由總統簽署。這份法案提升台灣防衛能力，將促進「北約」及「北約+」國家透過第三方移轉機制，將美製防衛資源移轉台灣。可以看出美方是以具體行動和法案表達對台灣與維持台海和平穩定現狀的支持。
-
-沈有忠指出，中方刻意操作G20「川習會」作為認知戰的素材，對台操作「疑美論」，這次甚至操作美方「疑賴論」，影響民眾對政府兩岸及外交政策的觀感。此外，中共明年21大在即，習近平為鞏固史無前例的第4任期的正當性，料將持續強化對台施壓，共軍機艦、海警、科研船擾台等灰色地帶行動不會減少。兩岸誰在單方面改變現狀、誰在武力脅迫，國際社會都非常清楚，也都有所警惕。
-
-沈有忠強調，台灣地方選舉剛結束，中共介選力度不減反增，選前選後一面藉著與特定對象交流、一面又擴大跨境鎮壓，顯見對台策略仍是企圖分化社會、破壞民主治理。事實上，中華民國與中華人民共和國互不隸屬，中華人共和國也從未統治過台灣一天，此一客觀事實不會因中共虛假宣傳而撼動。
-
-沈有忠表示，面對中共對台複合性施壓，政府始終堅守國家主權及民主、自由的生活方式，致力維護台海和平穩定，不卑不亢、維持現狀。政府也再次呼籲中共放棄武力脅迫、改變現狀的企圖，與民選政府對話，回應國際社會的期待。
-
-他最後說，未來，台灣將持續強化自我防衛力量，維持與美方溝通管道的暢通，與美、日等民主國家、友我國家深化合作，共同守護台海與印太區域的和平穩定與繁榮。（編輯：朱建陵）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國、陸委會、習近平、沈有忠、中國外交部、中共
 
 
 ---
@@ -2029,35 +2071,3 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台灣50指數、黃昭棠、元大台灣50、富邦投信
-
-
----
-### 東協財經／竣邦-KY增資越南1.15億元　擬建廠購置設備
-
-*2026-12-18 20:27*
-
-機能布料廠竣邦-KY今天代子公司J&B Vietnam Holding Ltd.公告董事會決議現金增資越南子公司J&B Textile Vietnam Co., Ltd.，總金額350萬美元（約新台幣1.15億元）。
-
-掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
-
-（中央社台北18日電）機能布料廠竣邦-KY今天代子公司J&B Vietnam Holding Ltd.公告董事會決議現金增資越南子公司J&B Textile Vietnam Co., Ltd.，總金額350萬美元（約新台幣1.15億元）。
-
-竣邦-KY表示，此次交易目的為興建廠房及設備購置所需資金。
-
-竣邦-KY持續推進越南布局，越南織染2廠今年7月動工後，目前工程進度順利，預計2027年3月完成廠房建置，目標2027年第4季投產；已提前展開品牌合作與訂單洽談，產能建置與市場開發同步進行中。1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：竣邦-KY、越南、Ltd.

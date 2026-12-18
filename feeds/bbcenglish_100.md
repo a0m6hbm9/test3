@@ -2,7 +2,7 @@
 
 *2026-12-18 14:47*
 
-The PM tells the BBC an elected chamber would better represent the whole country - but the Tories say his plans are a "distraction".
+The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a "distraction".
 
 
 ---
@@ -30,11 +30,11 @@ Between a fierce rebuke on a Epstein bill and his commerce secretary being grill
 
 
 ---
-### Ukraine strikes Russian bridge to Crimea, Moscow-installed official says
+### Ukraine strikes Russian bridge to Crimea, Russia says
 
-*2026-12-18 14:44*
+*2026-12-18 15:16*
 
-Train services were temporarily suspended following the strikes but the extent of the damage is unclear.
+Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
 
 
 ---
@@ -62,7 +62,7 @@ A TV series about the pop star and actor says the abuse took place at a Baptist 
 
 
 ---
-### German states back commission to assess possible AfD ban
+### German states back commission to assess possible ban on far-right AfD
 
 *2026-12-18 14:01*
 
@@ -142,19 +142,19 @@ There has been an explosion in hacking in the last two months, hitting services 
 
 
 ---
-### UK's first plastic wet wipes ban begins in Wales but enforcement is limited
+### Boy detained for 15 years for school murder attempt
 
-*2026-12-18 06:03*
+*2026-12-18 15:20*
 
-Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.
+The boy, who is 16, had a hatred of women and was obsessed with killers, his trial heard.
 
 
 ---
-### 007 will return - James Bond game sequel revealed to be in the works
+### US man who faced nine execution dates told by judge he can walk free from court
 
-*2026-12-18 14:00*
+*2026-12-18 14:43*
 
-The studio's boss Hakan Abrak said the game will be a continuation of First Light in "many ways".
+Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.
 
 
 ---
@@ -166,11 +166,19 @@ Eight of them were women and six were children. A further 32 people were rescued
 
 
 ---
-### Cartel of building firms overcharged for schools and hospitals, regulator says
+### 007 will return - James Bond game sequel revealed to be in the works
 
-*2026-12-18 12:20*
+*2026-12-18 14:00*
 
-An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.
+The studio's boss Hakan Abrak said the game will be a continuation of First Light in "many ways".
+
+
+---
+### UK's first plastic wet wipes ban begins in Wales but enforcement is limited
+
+*2026-12-18 06:03*
+
+Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.
 
 
 ---
@@ -184,17 +192,9 @@ Chris Brain was convicted of rape and indecent assaults against 11 women in his 
 ---
 ### Meta loses legal challenge against Ofcom's Online Safety Act fines
 
-*2026-12-18 12:26*
+*2026-12-18 15:20*
 
 Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".
-
-
----
-### Jade's Law to strip killers' parental rights from behind bars
-
-*2026-12-18 11:00*
-
-Jade's Law was campaigned for by the family of Jade Ward, who was murdered by her ex Russell Marsh.
 
 
 ---
@@ -254,16 +254,16 @@ Ferrari fire Matteo Togninalli from his position as head of track engineering.
 
 
 ---
-### Purdy powers 49ers past Chargers for seventh straight win
-
-*2026-12-18 11:21*
-
-Brock Purdy throws three touchdowns to lead the San Francisco 49ers to a 31-21 victory over the Los Angeles Chargers.
-
-
----
 ### Arsenal to face PSG in Champions League play-off
 
 *2026-12-18 12:57*
 
 Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.
+
+
+---
+### England full-back Furbank out with second head injury of season
+
+*2026-12-18 14:01*
+
+Harelquins are without England full-back George Furbank because of a head injury, among this weekend's Prem teams.

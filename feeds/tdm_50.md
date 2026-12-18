@@ -170,6 +170,26 @@
 
 
 ---
+### 《崗頂望角》專場首演 冀打造澳文旅新名片
+
+*2026-12-18 23:10｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3239846d3b0bafd2238500960c496b72.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe94df3fd90144b81c1e9112657d578ee.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb8d3bbebca5fc8039f0bebbd3b8862fc.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F31855f40f698eef3c12d5dc7beafdf25.jpg&q=75"></div>
+
+(澳門電台消息) 澳門原創劇場 《崗頂望角》舉行開幕儀式及專場首演。
+
+劇場由文化體育局主辦、開心麻花承辦。演出以 “大航海時代與文明相遇”為主題，將崗頂劇院不同空間化作舞台，打破傳統舞台界限，引領觀眾隨劇情走訪劇院不同空間流動觀演，並將澳門歷史文化融入喜劇敘事，運用崗頂劇院空間及舞台美術，加深觀眾對崗頂歷史價值及演出的印象。
+
+主辦單位期望，將 《崗頂望角》打造為具澳門特色的標誌性文旅演藝項目，以舞台藝術為載體講好澳門故事，持續向外傳播澳門多元文化魅力，展現獨特的城市文化形象。 (李惠珊 林智文)
+
+
+---
 ### 湘政協原副主席張灼華被開除公職
 
 *2026-12-18 22:40｜澳廣視 TDM（澳門廣播電視）*
@@ -676,7 +696,7 @@
 
 *2026-12-18 16:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcdac98c74dbce05f780e62c3a17b3c59.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc9109989513623aac632424271818d27.jpg&q=75"></div>
 
 (澳門電台消息) 日本通過旨在進一步擴軍備武的新版“安保三文件”，提出推動“防衛力變革”，增強持續作戰能力。就“安保三文件”中不寫入“不運進核武器”的例外規定，中國外交部發言人郭嘉昆回應稱，中方已經多次重申，日本作為《不擴散核武器條約》無核武器締約國，不接受、不製造、不擁有、不擴散核武器是日方不容辯駁、不可推卸的國際法義務。國際社會將密切關注日方後續行動。
 
@@ -745,17 +765,3 @@
 (澳門電台消息) 內地黃河以南地區預料今明 2天 (18日及19日)將再次迎來大範圍雨雪冰凍天氣，安徽、湖北及湖南等地局部地區會有大暴雪或特大暴雪。中央氣象台分別發布冰凍黃色預警、低溫藍色預警及暴雪橙色預警。交通運輸部啟動低溫雨雪冰凍一級防禦響應，要求重點省份的交通部門繼續預置好應急物資力量，及時鏟冰除雪，並精準實施交通管控。
 
 中央氣象台的中期天氣預報指， 未來 10天，受冷空氣和雨雪天氣共同影響，全國大部分地區平均氣溫較常年同期偏低 1至 3℃，下週一 (21日)早上，最低氣溫 0℃線將南壓至江南南部，下週一至三，氣溫有所回升，下週五( 25日)前後，受冷空氣影響，中東部地區氣溫將再度下降。(鄭婉英 林智文)
-
-
----
-### 氹仔孫逸仙博士大馬路下週三起夜間交管6天
-
-*2026-12-18 15:39｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb0ae664c8e89ef163759351fe8515f1f.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5ee3f4b57f0b08230f6e3cc2bc0b28dd.jpg&q=75"></div>
-
-(澳門電台消息) 氹仔孫逸仙博士大馬路下週三 (23日)起夜間臨時交管 6天，配合周邊道路的路面瀝青刨鋪工程。
-
-期間氹仔孫逸仙博士大馬路及孫逸仙博士圓形地於晚上 8時至翌日上午 6時有限度通車，16條巴士路線臨時調整停靠站點，當局呼籲駕駛者遵守現場交通指示。 (黃翠婷 雷翠雲)

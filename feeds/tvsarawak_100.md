@@ -198,6 +198,28 @@ Perdana Menteri berkata Kerajaan Persekutuan mengiktiraf peranan dan keupayaan S
 
 
 ---
+### Lelaki maut selepas tercampak dari pikap di Jalan Gedong
+
+*2026-12-18 03:27｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T103748.373.jpg&q=75"></div>
+
+SERIAN, 18 Dis: Seorang lelaki berusia 38 tahun maut selepas tercampak keluar dari pikap dalam kemalangan kendiri di Jalan Gedong dekat sini, hari ini.
+
+Mangsa, Mohamad Yusof Ahwan, ditemukan tidak sedarkan diri di dalam parit berhampiran lokasi kejadian selepas dipercayai tercampak keluar dari kenderaan terbabit.
+
+Menurut Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.17 pagi.
+
+“Pasukan dari Balai Bomba dan Penyelamat (BBP) Serian tiba di lokasi pada jam 7.38 pagi dengan sembilan anggota.
+
+“Mangsa dikeluarkan dari parit menggunakan pengusung sebelum diserahkan kepada petugas Kementerian Kesihatan Malaysia (KKM) untuk pemeriksaan lanjut,” kata kenyataan itu.
+
+Bagaimanapun, mangsa disahkan meninggal dunia oleh pihak KKM sebelum mayat diserahkan kepada pihak polis untuk tindakan selanjutnya.
+
+Operasi turut mendapat bantuan lima anggota polis dan dua petugas KKM.
+
+
+---
 ### Abdul Karim cadang Lembaga Pengurusan Penyu Sarawak distruktur semula
 
 *2026-12-17 23:47｜TVS*
@@ -219,28 +241,6 @@ Katanya, ordinan dan undang-undang berkaitan juga perlu dikaji semula dengan ker
 Bagaimanapun, beliau menegaskan cadangan itu bukan bertujuan mengetepikan peranan lembaga berkenaan, sebaliknya memastikan kepakaran dan pengalaman petugas sedia ada terus dimanfaatkan.
 
 Katanya, kebajikan serta hak petugas termasuk gaji perlu dipelihara sekiranya penstrukturan semula itu dilaksanakan.
-
-
----
-### Lelaki maut selepas tercampak dari pikap di Jalan Gedong
-
-*2026-12-18 03:27｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T103748.373.jpg&q=75"></div>
-
-SERIAN, 18 Dis: Seorang lelaki berusia 38 tahun maut selepas tercampak keluar dari pikap dalam kemalangan kendiri di Jalan Gedong dekat sini, hari ini.
-
-Mangsa, Mohamad Yusof Ahwan, ditemukan tidak sedarkan diri di dalam parit berhampiran lokasi kejadian selepas dipercayai tercampak keluar dari kenderaan terbabit.
-
-Menurut Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.17 pagi.
-
-“Pasukan dari Balai Bomba dan Penyelamat (BBP) Serian tiba di lokasi pada jam 7.38 pagi dengan sembilan anggota.
-
-“Mangsa dikeluarkan dari parit menggunakan pengusung sebelum diserahkan kepada petugas Kementerian Kesihatan Malaysia (KKM) untuk pemeriksaan lanjut,” kata kenyataan itu.
-
-Bagaimanapun, mangsa disahkan meninggal dunia oleh pihak KKM sebelum mayat diserahkan kepada pihak polis untuk tindakan selanjutnya.
-
-Operasi turut mendapat bantuan lima anggota polis dan dua petugas KKM.
 
 
 ---

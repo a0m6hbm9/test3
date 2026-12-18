@@ -1,3 +1,23 @@
+### 7.2 magnitude quake hits off northern Japan
+
+*2026-12-18 22:53*
+
+added by RTHK
+
+7.2 magnitude quake hits off northern Japan
+
+2026-12-18 HKT 22:53
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882094_1_20261218225355.jpg&q=75" alt="A laptop computer and a television screen in Tokyo display maps and breaking news reports of the quake off Hokkaido. Photo: The Yomiuri Shimbun via AFP"></div>
+
+A laptop computer and a television screen in Tokyo display maps and breaking news reports of the quake off Hokkaido. Photo: The Yomiuri Shimbun via AFP
+
+A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, the meteorological agency said. The Japan Meteorological Agency said the quake on Friday night struck off the eastern coast of Hokkaido at a depth of 40 kilometres (25 miles). There was no danger of a tsunami. There were no immediate reports of damage or injuries from the quake. No abnormality was reported at a nuclear power plant in Aomori prefecture, just south of Hokkaido, the Nuclear Regulation Authority said. Japan is one of the world's most earthquake-prone countries. (AP)
+
+Edited by Edmond Fong
+
+
+---
 ### 'No go for amusement rides at carnival, for now'
 
 *2026-12-18 22:20*
@@ -106,9 +126,9 @@ Intangible cultural heritage bears honour for its reps
 
 2026-12-18 HKT 17:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882045_2_20261218153319.jpg&q=75" alt="The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882045_2_20261218153319.jpg&q=75" alt="The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of the association"></div>
 
-The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association
+The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of the association
 
 The first batch of bearers for items on the Representative List of the Intangible Cultural Heritage of Hong Kong has been named, with 21 individuals and 15 groups recognised across 18 traditions. The items cover a wide range of local performing arts, festivals and traditional craftsmanship. They include Cantonese opera; Hakka Unicorn Dance in Hang Hau in Sai Kung; Quanzhen Temples Taoist Ritual Music; Tai O Dragon Boat Water Parade; Yu Lan Festival of the Hong Kong Chiu Chow Community; Cheung Chau Jiao Festival; the Tai Hang and Pok Fu Lam fire dragon dances; Wong Tai Sin Belief and Customs; the Taoist Ritual Tradition of the Zhengyi School; the Tai Po Night Dragon Boat Parade; and the Yu Lan Festival. Traditional crafts and skills recognised include the Arts of the Guqin, the technique of making Hong Kong cheongsam and Kwan Kwa wedding costumes, the Hong Kong-style milk tea making technique, paper crafting, bamboo theatre building, and Guangcai – the Canton Famille Rose Porcelain making technique. The bearers will be awarded certificates, and the list will be uploaded to the Intangible Cultural Heritage Office's website. The mechanism for recognising bearers was announced in the chief executive's 2024 Policy Address as part of the effort promote the safeguarding and passing on of intangible cultural heritage. Candidates were assessed on their mastery of techniques and the role they played in passing on these traditions – requiring at least 20 years of inheritance and practical experience in Hong Kong. They were also required to be patriotic and demonstrate excellence in both moral integrity and the practice of the items on the Representative List. Judith Ng, head of the Intangible Cultural Heritage Office, said officials took reference from the assessment mechanisms of the country and Guangdong. "Applicants for national intangible cultural heritage bearer have to have more than 25 years of inheritance and practical experience, while Guangdong requires 20 years of experience," she said. "Since Hong Kong and Guangdong have similar traditional cultural customs and social development, we referred to Guangdong's requirements that applicants must accumulate more than 20 years of practical experience." To help the public better understand the bearers and their crafts, the office will film a series of promotional videos in the coming months. Ng said she believed the list would help the bearers gain greater recognition and participate in community events to promote their respective fields. As for the remaining six items on the Representative List that currently have no bearers, including the Tin Hau Festival and Nanyin – the southern tunes, she said some saw no applications, while others did not meet the assessment criteria.
 
@@ -975,23 +995,3 @@ Trump vetoes bill ordering more Epstein file releases
 Republican lawmaker Thomas Massie speaks on the act on Capitol Hill as his congressional colleagues and Epstein survivors look on. File photo: Reuters
 
 US President Donald Trump has vetoed a bill that would have forced the release of more files on sex offender Jeffrey Epstein minutes before a midnight deadline in which it would become law. The Epstein Files Transparency Act II would have automatically passed into law early on Thursday if Trump took no action, but the president's veto on Wednesday night now poses a potentially damaging showdown with lawmakers, who overwhelmingly approved the measure by 419 votes to four in the House and unanimously in the Senate. The clerk for the US House of Representatives "read a veto message from the president regarding HR185 – Epstein Files Transparency Act II," the House Daily Press Gallery said in a post on X. Democratic congresswoman Alexandria Ocasio-Cortez accused Trump of seeking to avoid scrutiny because he was named in the investigative materials. "This guy's all over the Epstein files," she said. Ocasio-Cortez said Trump faced a choice between having to "veto it in front of the entire country" or allowing it to become law without his signature. Trump has denied wrongdoing in connection with Epstein, who died in a New York jail in 2019 while awaiting trial on sex trafficking charges. The president has repeatedly dismissed congressional scrutiny of the case as a waste of time, complaining that lawmakers and the Justice Department have more important business. Despite Trump's veto, the bill could still become law if passed by a two-thirds vote of House and Senate, but time was running out before the holiday recess and the arrival of the new Congress in January. The legislation would strengthen a transparency law Trump signed in November 2025 that required the Justice Department to release records related to Epstein and his associates. Although millions of documents have since been made public, the department has withheld millions more, citing privacy concerns and legal privileges. The legislation would allow Epstein survivors, state attorneys general and members of Congress to sue over improperly withheld or redacted records, while tightening restrictions on the department's ability to invoke legal privileges. The Justice Department has warned that the measure could conflict with court orders and risk exposing victims' identities. Republican congressman Thomas Massie, who championed the legislation alongside Democrat Ro Khanna, had predicted that Trump would allow it to become law without signing it. Massie also said that Congress has time to override a veto before lawmakers adjourn. Democrats, who take control of Congress in January, have vowed to intensify investigations into Epstein's network and the administration's handling of the files. (AFP)
-
-
----
-### Travel platforms 'must play gatekeeper over bookings'
-
-*2026-12-17 14:12*
-
-added by RTHK
-
-Travel platforms 'must play gatekeeper over bookings'
-
-2026-12-17 HKT 14:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881869_1_20261217141207.jpg&q=75" alt="Alaina Shum, right, says travel platforms must proactively inform customers of any changes to service changes. Photo: RTHK"></div>
-
-Alaina Shum, right, says travel platforms must proactively inform customers of any changes to service changes. Photo: RTHK
-
-Consumer Council's Kenneth Chan speaks to Janice Lo
-
-Online travel platforms have been urged to stay in close contact with suppliers and promptly update the information it passes on to customers on bookings for overseas attractions, transport passes and day tours. The call by the Consumer Council came as complaints reached almost 500 from the start of 2023 to November this year. This included one filed by a customer, Leung, who was initially told by a platform that she would be given a full refund after the attraction passes she purchased were not accepted. However, when she followed up on the refund days later, Leung was only offered a partial one as she had been told that the passes had expired. Another complainant, Ho, turned to the watchdog after he and his friends failed to gain entry to a museum in Pattaya with tickets that a service platform had claimed to be "book now, use today", with staff at the attraction informing them that the tickets were only valid two hours after completion of the purchase. Ho stressed that nowhere was the two-hour restriction specified in the product information and terms of use. Council chief executive Alaina Shum said platform operators act as a channel between consumers and service providers and that they have to shoulder the responsibility of informing customers on a proactive basis of any service changes and updates. They should, she added, also verify information and list out refund policies clearly. "They should always be gatekeepers to try to select those reliable suppliers that could offer trustful services," Shum said. "And platforms should also provide quality customer service to handle enquiries and disputes." Consumers, for their part, must also study the terms and conditions on top of the details of the travel package that they are about to purchase, Shum said. They are also urged to keep relevant communication records as evidence when discussing refunds and compensation with customer services personnel.

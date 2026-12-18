@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-18T14:51:00+00:00</updated>
+  <updated>2026-12-18T14:59:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,13 +11,24 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
-    <id>https://www.dw.com/en/china-japan-row-escalating-over-tokyo-taipei-trade-deal/a-80263067?maca=en-rss-en-all-1573-rdf</id>
-    <title>China-Japan row escalating over Tokyo-Taipei trade deal</title>
-    <updated>2026-12-18T14:51:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Beijing and Tokyo have been trading barbs since November 2025, when Japan's PM Sanae Takaichi warned a Chinese attack on Taiwan would pose a danger to Japan's existence. The new trade deal is set to ramp up the pressure.
+    <id>https://www.dw.com/en/berlin-christmas-market-terror-attack-ten-years-on-lessons-learned/a-80261988?maca=en-rss-en-all-1573-rdf</id>
+    <title>Berlin Christmas market terror attack ten years on: Lessons learned</title>
+    <updated>2026-12-18T14:59:00+00:00</updated>
+    <content type="html"><![CDATA[<p>What was the impact of the Islamist attack on Berlin's Breitscheidplatz Christmas market on Dec. 19, 2016, and how has the security situation evolved since then?
 </p>]]></content>
-    <link href="https://www.dw.com/en/china-japan-row-escalating-over-tokyo-taipei-trade-deal/a-80263067?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Beijing and Tokyo have been trading barbs since November 2025, when Japan's PM Sanae Takaichi warned a Chinese attack on Taiwan would pose a danger to Japan's existence. The new trade deal is set to ramp up the pressure.</summary>
+    <link href="https://www.dw.com/en/berlin-christmas-market-terror-attack-ten-years-on-lessons-learned/a-80261988?maca=en-rss-en-all-1573-rdf"/>
+    <summary>What was the impact of the Islamist attack on Berlin's Breitscheidplatz Christmas market on Dec. 19, 2016, and how has the security situation evolved since then?</summary>
+    <category term="Germany"/>
+    <published>2026-12-18T14:59:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-all-1573-rdf</id>
+    <title>China warns Japan to 'stop crossing the line' on Taiwan</title>
+    <updated>2026-12-18T14:51:00+00:00</updated>
+    <content type="html"><![CDATA[<p>China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.
+</p>]]></content>
+    <link href="https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-all-1573-rdf"/>
+    <summary>China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.</summary>
     <category term="World"/>
     <published>2026-12-18T14:51:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?</summary>
     <category term="Germany"/>
     <published>2026-12-17T22:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf</id>
-    <title>US sees more departures than arrivals amid immigration crackdown</title>
-    <updated>2026-12-17T20:35:00+00:00</updated>
-    <content type="html"><![CDATA[<p>For the first time in 72 years, the United States has recorded its first net migration loss. Donald Trump's immigration crackdown has seen a surge of deportations and deterred immigrants from coming to the US.
-</p>]]></content>
-    <link href="https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf"/>
-    <summary>For the first time in 72 years, the United States has recorded its first net migration loss. Donald Trump's immigration crackdown has seen a surge of deportations and deterred immigrants from coming to the US.</summary>
-    <category term="News"/>
-    <published>2026-12-17T20:35:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-former-transport-minister-sentenced-for-deceiving-parliament/a-80259282?maca=en-rss-en-all-1573-rdf</id>

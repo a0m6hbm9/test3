@@ -1,3 +1,23 @@
+### 7.2 magnitude quake hits off northern Japan
+
+*2026-12-18 22:53*
+
+added by RTHK
+
+7.2 magnitude quake hits off northern Japan
+
+2026-12-18 HKT 22:53
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882094_1_20261218225355.jpg&q=75" alt="A laptop computer and a television screen in Tokyo display maps and breaking news reports of the quake off Hokkaido. Photo: The Yomiuri Shimbun via AFP"></div>
+
+A laptop computer and a television screen in Tokyo display maps and breaking news reports of the quake off Hokkaido. Photo: The Yomiuri Shimbun via AFP
+
+A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, the meteorological agency said. The Japan Meteorological Agency said the quake on Friday night struck off the eastern coast of Hokkaido at a depth of 40 kilometres (25 miles). There was no danger of a tsunami. There were no immediate reports of damage or injuries from the quake. No abnormality was reported at a nuclear power plant in Aomori prefecture, just south of Hokkaido, the Nuclear Regulation Authority said. Japan is one of the world's most earthquake-prone countries. (AP)
+
+Edited by Edmond Fong
+
+
+---
 ### 'No go for amusement rides at carnival, for now'
 
 *2026-12-18 22:20*
@@ -106,9 +126,9 @@ Intangible cultural heritage bears honour for its reps
 
 2026-12-18 HKT 17:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882045_2_20261218153319.jpg&q=75" alt="The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882045_2_20261218153319.jpg&q=75" alt="The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of the association"></div>
 
-The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association
+The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of the association
 
 The first batch of bearers for items on the Representative List of the Intangible Cultural Heritage of Hong Kong has been named, with 21 individuals and 15 groups recognised across 18 traditions. The items cover a wide range of local performing arts, festivals and traditional craftsmanship. They include Cantonese opera; Hakka Unicorn Dance in Hang Hau in Sai Kung; Quanzhen Temples Taoist Ritual Music; Tai O Dragon Boat Water Parade; Yu Lan Festival of the Hong Kong Chiu Chow Community; Cheung Chau Jiao Festival; the Tai Hang and Pok Fu Lam fire dragon dances; Wong Tai Sin Belief and Customs; the Taoist Ritual Tradition of the Zhengyi School; the Tai Po Night Dragon Boat Parade; and the Yu Lan Festival. Traditional crafts and skills recognised include the Arts of the Guqin, the technique of making Hong Kong cheongsam and Kwan Kwa wedding costumes, the Hong Kong-style milk tea making technique, paper crafting, bamboo theatre building, and Guangcai – the Canton Famille Rose Porcelain making technique. The bearers will be awarded certificates, and the list will be uploaded to the Intangible Cultural Heritage Office's website. The mechanism for recognising bearers was announced in the chief executive's 2024 Policy Address as part of the effort promote the safeguarding and passing on of intangible cultural heritage. Candidates were assessed on their mastery of techniques and the role they played in passing on these traditions – requiring at least 20 years of inheritance and practical experience in Hong Kong. They were also required to be patriotic and demonstrate excellence in both moral integrity and the practice of the items on the Representative List. Judith Ng, head of the Intangible Cultural Heritage Office, said officials took reference from the assessment mechanisms of the country and Guangdong. "Applicants for national intangible cultural heritage bearer have to have more than 25 years of inheritance and practical experience, while Guangdong requires 20 years of experience," she said. "Since Hong Kong and Guangdong have similar traditional cultural customs and social development, we referred to Guangdong's requirements that applicants must accumulate more than 20 years of practical experience." To help the public better understand the bearers and their crafts, the office will film a series of promotional videos in the coming months. Ng said she believed the list would help the bearers gain greater recognition and participate in community events to promote their respective fields. As for the remaining six items on the Representative List that currently have no bearers, including the Tin Hau Festival and Nanyin – the southern tunes, she said some saw no applications, while others did not meet the assessment criteria.
 
@@ -1979,23 +1999,3 @@ Tsz Wan Shan gas leak prompts evacuation
 Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK
 
 About 50 people were evacuated from a residential building on Tuesday afternoon after a gas leak occurred at a public housing unit in Tsz Wan Shan. Police said emergency services responded to the incident at a flat in Ching Yuen House, Tsz Ching Estate, at around 4.30pm, after a maintenance worker reportedly mistook a water pipe for a gas pipe in the kitchen and cut it. Preliminary findings from firefighters indicate there was no explosion, only a gas leak that stopped once the valve was shut off. Police said no one was injured and added that they are investigating the cause of the incident.
-
-
----
-### Regional media reps to get inside story on HK
-
-*2026-12-15 18:25*
-
-added by RTHK
-
-Regional media reps to get inside story on HK
-
-2026-12-15 HKT 18:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881634_1_20261215180123.jpg&q=75" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
-
-John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept
-
-Representatives from member organisations of the Asia-Pacific Broadcasting Union (ABU) are in Hong Kong for a six-day visit at the invitation of the Information Services Department. The 27-strong group comprises media workers from 14 countries across central, south and southeast Asia as well as the Pacific. Director of Information Services John Tse met with the representatives on Tuesday, the second day of their trip, to brief them on the department's role in telling good stories about Hong Kong. "Through this visit, we hope to provide media organisations across the Asia-Pacific region with a platform for direct dialogue and exchanges, strengthen regional industry cooperation, and enable them to gain first-hand insights into Hong Kong's latest developments in areas such as the economy, trade, innovation and technology, and culture," he said. "This will allow them to share Hong Kong's true and good stories with a global audience." The trip is the first major activity since the department and the union signed a memorandum of understanding on cooperation in August. A series of activities was also arranged to deepen the representative’s understanding of the SAR and promote its strengths, opportunities and latest developments. During their stay, delegates will attend briefings by government departments and public bodies on Hong Kong's commercial and trade development, its first five-year plan, the Belt and Road Initiative, and local broadcasting and telecommunications services. Their itinerary also includes visits to major infrastructure and landmarks such as Kai Tak Sports Park, West Kowloon Cultural District and the Hong Kong-Shenzhen Innovation and Technology Park in the Northern Metropolis. They will also visit local union member organisations, including RTHK, TVB and Phoenix Satellite Television, to foster industry exchanges. The department will support the union in hosting the 2027 Asiavision Coordinators' Meeting and the 33rd ABU Intellectual Property and Legal Committee meeting in January. The department said it would leverage the union's international network to share updates on Hong Kong's achievements and celebratory events with global audiences.
-
-Edited by Edmond Fong
