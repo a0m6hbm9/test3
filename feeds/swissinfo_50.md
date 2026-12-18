@@ -1,8 +1,30 @@
+### Netflix取得未来两届世足美国转播权　球迷收看恐得付费
+
+*2026-12-18 10:50｜更新：2026-12-18 11:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92566724.jpg%3Fver%3D048d942d&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社洛杉矶17日电） Netflix今天证实，已取得未来两届国际足球总会（FIFA）世界杯在美国的转播权。这笔协议金额据报导最高达40亿美元，意味美国首度所有世足赛事都将付费才能收看。
+
+法新社报导，影音串流巨头Netflix指出，这项协议涵盖2030年及2034年世界杯在美国的英语和西班牙语转播权，每届赛事的104场比赛都将全程直播。
+
+Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划免费提供转播内容给「全美数以万计的酒吧、餐厅及其他地方性场所」，供民众聚集观赛。
+
+美国民主党籍联邦众议员莱恩（Pat Ryan）要求国际足球总会（FIFA）和Netflix承诺，男子及女子世界杯赛事都应提供含广告、无须付费订阅即可收看的管道。
+
+莱恩今天发布声明指出：「全球最多人收看的体育赛事-世界杯，竟然要透过一家市值2000亿美元企业的付费墙才能收看。够了！」
+
+这项协议的消息11日首度曝光，美国媒体报导，Netflix为取得转播权支付的金额介于35亿至40亿美元之间。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 涉嫌训练中国军方飞行员　美前陆战队军官自澳洲引渡返美
 
 *2026-12-18 09:50｜更新：2026-12-18 10:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92566056.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92566056.jpg%3Fver%3D01c3800a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿18日电） 美国司法部今天表示，前美国陆战队军官杜甘（Daniel Duggan）已从澳洲引渡至美国，将面临涉嫌非法训练中国军方飞行员的指控。
 
@@ -28,7 +50,7 @@
 
 *2026-12-18 09:20｜更新：2026-12-18 10:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92566042.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92566042.jpg%3Fver%3Df7c345c3&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社罗马18日电） 义大利红十字会表示，一艘载运移民的小艇今天摸黑航行时撞上兰佩杜萨岛（Lampedusa Island）外海岩石，至少14人溺毙。
 
@@ -46,7 +68,7 @@
 
 洛桑大学牵头的一项国际研究发现，只要 基本需求 得到满足，即使 收入 不高，人们也能感到生活 幸福 。该研究认为，减少生产和 消费 未必需要牺牲 幸福感 ，但摆脱对 经济增长 的依赖仍是一大挑战。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/00589f657dd3b1fe97d44b483bd9cd674516b201-92543355.jpg?w=800&ssl=1&quality=75" alt="研究发现，高收入并非幸福的必要条件。"></div><p align="center"><em>研究发现，高收入并非幸福的必要条件。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F00589f657dd3b1fe97d44b483bd9cd674516b201-92543355.jpg%3Fver%3D614bcf17&q=75" alt="研究发现，高收入并非幸福的必要条件。"></div><p align="center"><em>研究发现，高收入并非幸福的必要条件。</em></p>
 
 研究发现，高收入并非幸福的必要条件。 Keystone-SDA
 
@@ -56,7 +78,7 @@
 
 对于消费水平尚不足以满足基本需求的国家，经济增长应优先用于满足这些需求。洛桑大学指出，研究结果强调了直接关注民众需求的重要性，而不是不惜一切代价追求经济增长。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/07/5bf5aa1afd078ae9c4224a821cfac6fc5a54ba5b-89680889.jpg?w=800&ssl=1&quality=75" alt="瑞士居民对生活总体感到满意。"></div><p align="center"><em>瑞士居民对生活总体感到满意。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2025%2F07%2F5bf5aa1afd078ae9c4224a821cfac6fc5a54ba5b-89680889.jpg%3Fver%3D0fa9b952&q=75" alt="瑞士居民对生活总体感到满意。"></div><p align="center"><em>瑞士居民对生活总体感到满意。</em></p>
 
 此内容发布于 2025年07月21日 根据一项调研，瑞士德语区和法语区的居民对自己的生活总体表示满意。线上比价服务平台Moneyland的这项调研也发现，受访者对政治状况和个人财务的评价则较低。
 
@@ -90,7 +112,7 @@
 
 初次为人父母，看到小宝宝在怀里咿咿呀呀是不是心都化了？可别小看他们哼哼呀呀发出的几个声音，日内瓦大学的研究告诉你，那是他们使尽浑身解数要表达自己的需求和情绪呢。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/83545e9bfe0fd3972601de5750f4e5ae064f599a-92518520.jpg?w=800&ssl=1&quality=75" alt="日内瓦研究团队揭开了婴儿语之谜"></div><p align="center"><em>日内瓦研究团队揭开了婴儿语之谜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F83545e9bfe0fd3972601de5750f4e5ae064f599a-92518520.jpg%3Fver%3D3f55640c&q=75" alt="日内瓦研究团队揭开了婴儿语之谜"></div><p align="center"><em>日内瓦研究团队揭开了婴儿语之谜</em></p>
 
 日内瓦研究团队揭开婴儿发声的秘密。 Keystone-SDA
 
@@ -102,7 +124,7 @@
 
 在一项听力测试中，研究团队向79位成年受试者播放了采集的录音，但并未说明声音收集时的具体场景。测试结果显示：仅凭声音，所有受试者均可准确判断出婴儿当时感到满足还是不开心。从6个月大开始，婴儿传递情感信号变得更加清晰，因为他们的发声在声学特征上逐渐变得更加丰富和细腻。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/06/290486325_highres.jpg?w=800&ssl=1&quality=75" alt="新生儿的手"></div><p align="center"><em>新生儿的手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F06%2F290486325_highres.jpg%3Fver%3D24d38280&q=75" alt="新生儿的手"></div><p align="center"><em>新生儿的手</em></p>
 
 此内容发布于 2026年07月10日 “不婚不育保平安”“养娃太贵了”-这些年，类似的话在中国社交媒体上越来越常见。年轻人为何不愿结婚生子，已经成为中国社会热议的话题。而放眼全球，低生育率同样困扰着越来越多国家。
 
@@ -130,7 +152,7 @@
 
 菲律宾副总统杜特蒂遭弹劾解职 称接受参议院裁决
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92565195.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92565195.jpg%3Fver%3Dd3779fdf&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纳卯18日电） ）菲律宾副总统萨拉．杜特蒂（Sara Duterte）今天表示，她接受参议院对她的弹劾解职决定，并期待以「一般公民」身分度过圣诞节，但并未完全排除采取法律行动的可能性。
 
@@ -150,7 +172,7 @@
 
 *2026-12-18 07:50｜更新：2026-12-18 08:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564975.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564975.jpg%3Fver%3Dcb9a86d8&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社曼谷18日电） 泰国今年冬天异常炎热，白天气温高达摄氏35至36度，比往年高出约2度；政府气象专家指出，强烈的圣婴现象是一大主因。
 
@@ -174,7 +196,7 @@
 
 *2026-12-18 07:20｜更新：2026-12-18 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564813.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564813.jpg%3Fver%3Da65a0264&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社阿散索尔18日电） 印度东部西孟加拉邦一座煤矿场13日晚间发生爆炸后，最新统计资料显示罹难人数今天增加6人至42人，救难人员在充斥有毒气体的高温地下坑道内持续搜救。
 
@@ -204,7 +226,7 @@
 
 *2026-12-18 06:50｜更新：2026-12-18 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564827.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564827.jpg%3Fver%3D4a1dbf57&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科18日电） 亲俄罗斯地方领导人表示，乌克兰今天对乌克兰东部俄罗斯控制的卢甘斯克地区发动攻击，造成3人死亡、8人受伤。
 
@@ -224,7 +246,7 @@
 
 *2026-12-18 06:35｜更新：2026-12-18 07:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564683.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564683.jpg%3Fver%3Df1ec238a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎17日电） 法国今天通过立法，明确规定婚姻并不代表配偶负有发生性行为的义务。
 
@@ -260,7 +282,7 @@
 
 *2026-12-18 06:35｜更新：2026-12-18 07:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564711.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564711.jpg%3Fver%3Dc695d308&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社布鲁克林17日电） 中国厨师梁杰财在纽约地铁遇害将举行告别式。这起在纽约地铁发生的谋杀案，引发社区公愤与北京谴责。
 
@@ -298,7 +320,7 @@
 
 *2026-12-18 06:35｜更新：2026-12-18 07:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564669.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564669.jpg%3Fver%3Df3050dba&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 一名美国官员今天告诉法新社，在有报导称川普政府施压古巴官员离境、否则恐面临入侵后，古巴共产政府部分成员已向华府求助，希望能流亡海外。
 
@@ -328,7 +350,7 @@
 
 古巴批美加强侦察飞行 控监控军事设施与航运
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564697.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564697.jpg%3Fver%3D0c4698d8&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那17日电） 古巴武装部队今天谴责美军过去10个月来在古巴岛附近加强侦察飞行，指控美方无人机与侦察机监控军事设施与海上航运。
 
@@ -346,7 +368,7 @@
 
 *2026-12-18 06:20｜更新：2026-12-18 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564605.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564605.jpg%3Fver%3Da746a24b&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 美国商务部长卢特尼克（Howard Lutnick）今天就辉达（Nvidia）丑闻出席听证会作证，遭联邦参议员接连炮轰。他反驳外界指控他轻忽国家安全、应该辞职的声浪。
 
@@ -372,7 +394,7 @@
 
 伊朗革命卫队：4艘油轮荷莫兹海峡触雷爆炸
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564432.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564432.jpg%3Fver%3D641e324e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社德黑兰17日电） 据伊朗官方媒体报导，伊斯兰革命卫队今天表示，4艘油轮试图通过荷莫兹海峡（Strait of Hormuz）时触雷爆炸。
 
@@ -394,7 +416,7 @@
 
 *2026-12-18 04:35｜更新：2026-12-18 05:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564374.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564374.jpg%3Fver%3Dfef3ff1c&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨18日电） 澳洲针对去年邦代（Bondi）枪击案进行的调查今天认定，情报机关无须为此负责，但指出在反犹太主义氛围下，澳洲犹太人面临「重大且持续」的威胁。
 
@@ -440,7 +462,7 @@
 
 *2026-12-18 04:35｜更新：2026-12-18 05:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564388.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564388.jpg%3Fver%3D29a30b2a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京18日电） 日本通膨压力持续升高，日圆疲弱与能源价格飙涨更推升物价，日本中央银行日本银行（BoJ）今天决议升息，将基准利率调高至1.5%。市场预期日银明年可能持续升息，但国内消费疲弱及金融市场波动，也为后续货币政策增添变数。
 

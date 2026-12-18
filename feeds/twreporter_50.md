@@ -4,7 +4,7 @@
 
 從30年前的融合教育實驗班到現在的普特融合班級，普師、特師、普生、特生，每個身處教育現場的人，都希望自己的觀點，能被聽見。不同需求的孩子，彼此支持、真心理解與接納，就是融合教育難以被取代的核心價值。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217202235-cf1d3396483340bdd18eff67533b7105-mobile.png?w=800&ssl=1&quality=75" alt="30年來，融合教育逐漸走入校園，從早期實驗班到今日普及的融合教育，不同世代的特教生，如何理解自己的身分，又如何感受自己在班級中的角色？透過孩子們的聲音，得以看見融合教育落實在日常校園生活中的真實樣貌。（攝影／陳曉威；設計／黃禹禛）"></div><p align="center"><em>30年來，融合教育逐漸走入校園，從早期實驗班到今日普及的融合教育，不同世代的特教生，如何理解自己的身分，又如何感受自己在班級中的角色？透過孩子們的聲音，得以看見融合教育落實在日常校園生活中的真實樣貌。（攝影／陳曉威；設計／黃禹禛）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217202235-cf1d3396483340bdd18eff67533b7105-mobile.png&q=75" alt="30年來，融合教育逐漸走入校園，從早期實驗班到今日普及的融合教育，不同世代的特教生，如何理解自己的身分，又如何感受自己在班級中的角色？透過孩子們的聲音，得以看見融合教育落實在日常校園生活中的真實樣貌。（攝影／陳曉威；設計／黃禹禛）"></div><p align="center"><em>30年來，融合教育逐漸走入校園，從早期實驗班到今日普及的融合教育，不同世代的特教生，如何理解自己的身分，又如何感受自己在班級中的角色？透過孩子們的聲音，得以看見融合教育落實在日常校園生活中的真實樣貌。（攝影／陳曉威；設計／黃禹禛）</em></p>
 
 融合教育已是校園環境逐漸普及的趨勢。台灣普特融合的實踐起點，則可回溯到1990年代由新竹師範學院特教系創系系主任吳淑美推動的「融合教育實驗班」。回望當年特教生與普通生共同學習、相處的經驗，他們如何記得彼此？又如何理解這段共同成長的歲月？30年過去，當前的特教生又是如何看待自己在校園中的處境？透過跨世代特教生的經驗與對話，或許能為難解的現實問題帶來啟發。
 
@@ -12,9 +12,9 @@
 
 從小，王亭就知道自己有些不一樣，她總說自己做事情比較慢，「我要想一下。」反應比較慢、複雜指令理解較差，需要協助。同學對她不理解，讓她的成長歷程不是那麼順遂，受過不少同儕不友善對待。「幼稚園也有被同學抓（傷），臉上有傷口，」又或者是，「國中在補習班的時候，有被人別人欺負，他故意用桌子夾我（手）。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217122643-f5814740b52aa175c2d8f40d5b40b49b-mobile.jpg?w=800&ssl=1&quality=75" alt="王亭手機播放兒時在融合班上課的紀錄影片，多年過去，她也還能一一細數當時的同學和老師。（攝影／陳曉威）"></div><p align="center"><em>王亭手機播放兒時在融合班上課的紀錄影片，多年過去，她也還能一一細數當時的同學和老師。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217122643-f5814740b52aa175c2d8f40d5b40b49b-mobile.jpg&q=75" alt="王亭手機播放兒時在融合班上課的紀錄影片，多年過去，她也還能一一細數當時的同學和老師。（攝影／陳曉威）"></div><p align="center"><em>王亭手機播放兒時在融合班上課的紀錄影片，多年過去，她也還能一一細數當時的同學和老師。（攝影／陳曉威）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217123703-e2dcc311e410b85952f54f582486aa6c-mobile.jpg?w=800&ssl=1&quality=75" alt="如今王亭在公家單位工作自立，在融合班學習的經驗，讓她即使在之後經歷各種困境，仍保有生命中重要的快樂回憶。（攝影／陳曉威）"></div><p align="center"><em>如今王亭在公家單位工作自立，在融合班學習的經驗，讓她即使在之後經歷各種困境，仍保有生命中重要的快樂回憶。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217123703-e2dcc311e410b85952f54f582486aa6c-mobile.jpg&q=75" alt="如今王亭在公家單位工作自立，在融合班學習的經驗，讓她即使在之後經歷各種困境，仍保有生命中重要的快樂回憶。（攝影／陳曉威）"></div><p align="center"><em>如今王亭在公家單位工作自立，在融合班學習的經驗，讓她即使在之後經歷各種困境，仍保有生命中重要的快樂回憶。（攝影／陳曉威）</em></p>
 
 王亭是這所學校第五屆畢業生，每當談起融合教育實驗班求學經驗，她總是藏不住笑意，「學校很好玩啊，跟家一樣溫暖。」直到現在，她清楚記得，班上有27個人，包含自己有6位特教生，有唐氏症、肢體障礙、腦性麻痺等，「我們融合班（感情）就很好。」即使畢業多年，出社會工作，還會開同學會。
 
@@ -24,7 +24,7 @@
 
 不是只是把孩子放在同個教室上課，更重要是，融合班教學要調整課程安排，否則特教生隨班上課會聽不懂。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217125524-ece29fd93b7ef3e5900459f1b104956e-mobile.jpg?w=800&ssl=1&quality=75" alt="新竹師範學院特教系創系系主任吳淑美希望，在融合環境中普通生學習尊重人與人之間的差異，特教生在最少限制的環境中學習，減少未來適應的困難。（攝影／陳曉威）"></div><p align="center"><em>新竹師範學院特教系創系系主任吳淑美希望，在融合環境中普通生學習尊重人與人之間的差異，特教生在最少限制的環境中學習，減少未來適應的困難。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217125524-ece29fd93b7ef3e5900459f1b104956e-mobile.jpg&q=75" alt="新竹師範學院特教系創系系主任吳淑美希望，在融合環境中普通生學習尊重人與人之間的差異，特教生在最少限制的環境中學習，減少未來適應的困難。（攝影／陳曉威）"></div><p align="center"><em>新竹師範學院特教系創系系主任吳淑美希望，在融合環境中普通生學習尊重人與人之間的差異，特教生在最少限制的環境中學習，減少未來適應的困難。（攝影／陳曉威）</em></p>
 
 融合教育實驗班每班由3位老師共同帶班，生師比低，教師更能投入差異化教學、情緒照顧、班級經營。老師也設計多樣化活動，像啦啦隊、合唱隊、話劇、多元智能報告等，創造普生與特生共同參與、交流空間。曾在此體系帶過融合班、現於佛光山均頭國民中學任英文老師的黃寧晏強調，「目的是幫助學生減緩差異，從個別差異設計課程，到進入主題式教學。」
 
@@ -34,11 +34,11 @@
 
 普特互動不只發生在生活照顧，有一次運動會時，黃寧晏觀察到，「所有普通孩子都可以幫助特殊孩子，腦麻和肢體障礙的孩子，坐輪椅參加接力賽，班上同學就推著輪椅完成；跳啦啦隊時，普通生會帶著特教生跑到定位。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217130118-6271494d8ee3b49fbd890b4ef770b3f6-mobile.jpg?w=800&ssl=1&quality=75" alt="融合實驗班的教室中，學生們一起上課、一起享用點心。（照片提供／張靜云）"></div><p align="center"><em>融合實驗班的教室中，學生們一起上課、一起享用點心。（照片提供／張靜云）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217130118-6271494d8ee3b49fbd890b4ef770b3f6-mobile.jpg&q=75" alt="融合實驗班的教室中，學生們一起上課、一起享用點心。（照片提供／財團法人福榮融合教育推廣基金會）"></div><p align="center"><em>融合實驗班的教室中，學生們一起上課、一起享用點心。（照片提供／財團法人福榮融合教育推廣基金會）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217160510-d824c508056d4f09bf093f42dffd8d18-mobile.jpg?w=800&ssl=1&quality=75" alt="融合實驗班裡，普通生也會試著協助特教生同學學習上課的內容。（照片提供／張靜云）"></div><p align="center"><em>融合實驗班裡，普通生也會試著協助特教生同學學習上課的內容。（照片提供／張靜云）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217160510-d824c508056d4f09bf093f42dffd8d18-mobile.jpg&q=75" alt="融合實驗班裡，普通生也會試著協助特教生同學學習上課的內容。（照片提供／財團法人福榮融合教育推廣基金會）"></div><p align="center"><em>融合實驗班裡，普通生也會試著協助特教生同學學習上課的內容。（照片提供／財團法人福榮融合教育推廣基金會）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217160458-a8e403cb78119c38f19622da84f663f4-mobile.jpg?w=800&ssl=1&quality=75" alt="張靜云當年帶領融合實驗班學生參加運動會，看見普通生與特教生可以如何互助協力。（照片提供／張靜云）"></div><p align="center"><em>張靜云當年帶領融合實驗班學生參加運動會，看見普通生與特教生可以如何互助協力。（照片提供／張靜云）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217160458-a8e403cb78119c38f19622da84f663f4-mobile.jpg&q=75" alt="張靜云當年帶領融合實驗班學生參加運動會，看見普通生與特教生可以如何互助協力。（照片提供／財團法人福榮融合教育推廣基金會）"></div><p align="center"><em>張靜云當年帶領融合實驗班學生參加運動會，看見普通生與特教生可以如何互助協力。（照片提供／財團法人福榮融合教育推廣基金會）</em></p>
 
 而且各年齡層融合教育實驗班學生們，都願意這樣做。為何當年可以，現在的「融合」卻行路難？
 
@@ -48,7 +48,7 @@
 
 但徐荻佑媽媽有不同觀點，「每一個孩子都有看不到的天分，不能說有特殊氣質就斷定未來會怎麼樣，對任何一個孩子都不公平。」反而她相信，徐荻佑是有能力協助其他孩子。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217125551-f562bf73a248ababa538caba6eb918e3-mobile.jpg?w=800&ssl=1&quality=75" alt="曾經就讀融合教育實驗班的徐荻佑（右）與媽媽都認為，在融合班與非典型的同學相處互動，是寶貴的成長經驗。（攝影／陳曉威）"></div><p align="center"><em>曾經就讀融合教育實驗班的徐荻佑（右）與媽媽都認為，在融合班與非典型的同學相處互動，是寶貴的成長經驗。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217125551-f562bf73a248ababa538caba6eb918e3-mobile.jpg&q=75" alt="曾經就讀融合教育實驗班的徐荻佑（右）與媽媽都認為，在融合班與非典型的同學相處互動，是寶貴的成長經驗。（攝影／陳曉威）"></div><p align="center"><em>曾經就讀融合教育實驗班的徐荻佑（右）與媽媽都認為，在融合班與非典型的同學相處互動，是寶貴的成長經驗。（攝影／陳曉威）</em></p>
 
 回首過往融合班的經驗，徐荻佑認為最大的收穫是，「長大後，對人有很大的包容性和耐性。」她舉例，曾經跟朋友搭捷運遇到妥瑞氏症患者，朋友並不了解，「我就會跟他們說，那個人不會對你有傷害。」當年融合精神像顆小種子，已在徐荻佑心中開枝散葉，還能擴散到朋友圈。
 
@@ -60,7 +60,7 @@
 
 事實上，若班級經營做得好，讓全班的心凝聚在一起，平時就能減少班上衝突發生。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217130002-b4b0c9e20f8d1db91d89322813ef53fe-mobile.jpg?w=800&ssl=1&quality=75" alt="現於佛光山均頭國民中學任英文老師的黃寧晏（右）與數學老師張靜云（左），兩人將在融合教育實驗班學習到的精神和理念，延伸到現在的教學現場。（攝影／陳曉威）"></div><p align="center"><em>現於佛光山均頭國民中學任英文老師的黃寧晏（右）與數學老師張靜云（左），兩人將在融合教育實驗班學習到的精神和理念，延伸到現在的教學現場。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217130002-b4b0c9e20f8d1db91d89322813ef53fe-mobile.jpg&q=75" alt="現於佛光山均頭國民中學任英文老師的黃寧晏（右）與數學老師張靜云（左），兩人將在融合教育實驗班學習到的精神和理念，延伸到現在的教學現場。（攝影／陳曉威）"></div><p align="center"><em>現於佛光山均頭國民中學任英文老師的黃寧晏（右）與數學老師張靜云（左），兩人將在融合教育實驗班學習到的精神和理念，延伸到現在的教學現場。（攝影／陳曉威）</em></p>
 
 黃寧晏分析，往往孩子情緒爆發的癥結點，來自於深深感受到不公平，「情緒障礙孩子，絕對不會一開始就有攻擊行為，一定是情緒累積、事件刺激，可能老師不在現場的時候，其他孩子講不好聽的話，或是家裡有爭執。」
 
@@ -78,7 +78,7 @@
 
 今年（2026）九年級的黃亮齊，國小求學階段發覺自己的不一樣，「我沒有朋友，（只能）跟一個連對話都有困難的同學，當最好的朋友。」社交互動的困境，持續延伸到國中，黃亮齊剛好遇到父母離異、課業壓力加重、同儕相處困難，身心狀況惡化，他試圖跳樓自殺，後來在精神科醫院住院。返回校園時，他感受到被孤立，「我非常地邊緣，分組沒有人跟我一組，我都覺得我是不是來借座位？」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217130029-a65cb90a06cee6b395341bcdcb68e53e-mobile.jpg?w=800&ssl=1&quality=75" alt="國三學生黃亮齊從小覺得自己與同學相處格格不入，直到確診為亞斯伯格症候群，才終於理解自己並擁抱「特殊」身分，他也嘗試讓同儕更認識自己、翻轉刻板印象。（攝影／陳曉威）"></div><p align="center"><em>國三學生黃亮齊從小覺得自己與同學相處格格不入，直到確診為亞斯伯格症候群，才終於理解自己並擁抱「特殊」身分，他也嘗試讓同儕更認識自己、翻轉刻板印象。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217130029-a65cb90a06cee6b395341bcdcb68e53e-mobile.jpg&q=75" alt="國三學生黃亮齊從小覺得自己與同學相處格格不入，直到確診為亞斯伯格症候群，才終於理解自己並擁抱「特殊」身分，他也嘗試讓同儕更認識自己、翻轉刻板印象。（攝影／陳曉威）"></div><p align="center"><em>國三學生黃亮齊從小覺得自己與同學相處格格不入，直到確診為亞斯伯格症候群，才終於理解自己並擁抱「特殊」身分，他也嘗試讓同儕更認識自己、翻轉刻板印象。（攝影／陳曉威）</em></p>
 
 黃亮齊並不排斥「特教生」這個身分，經過鑑定，反而可以得到適當幫助和資源。他認為最大的差異在於，「會有一個人（特教老師），清楚我有什麼狀況。尤其在處理很多事情（課業、考試）上，也有一定的彈性。 」否則，國一時還沒有身分，只能在輔導室開個案會議，幫助有限。
 
@@ -90,7 +90,7 @@
 
 在融合理念之下，校園內「普特對立」關係緊張，來自於實施方法仍然不夠細緻，缺乏對他者的理解與同理。在現實條件與整體制度尚未改變之下，仍有教師努力透過具體方法，改變班級、化解危機。桃園市僑愛國小生教組長許皓韋就是其中之一。他剛畢業分發到台中豐原國小擔任五年級導師時，班上剛好有一名被鑑定為「情緒障礙合併對立反抗」的特生。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217132116-37a13734be2940bf7b41d72dd27cdbca-mobile.jpg?w=800&ssl=1&quality=75" alt="桃園市僑愛國小生教組長許皓韋，曾經歷過與學生嚴重衝突，也輔導過極為困難的個案，藉由長期觀察與介入，找出彼此尊重與信任的互動方法。（攝影／陳曉威）"></div><p align="center"><em>桃園市僑愛國小生教組長許皓韋，曾經歷過與學生嚴重衝突，也輔導過極為困難的個案，藉由長期觀察與介入，找出彼此尊重與信任的互動方法。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217132116-37a13734be2940bf7b41d72dd27cdbca-mobile.jpg&q=75" alt="桃園市僑愛國小生教組長許皓韋，曾經歷過與學生嚴重衝突，也輔導過極為困難的個案，藉由長期觀察與介入，找出彼此尊重與信任的互動方法。（攝影／陳曉威）"></div><p align="center"><em>桃園市僑愛國小生教組長許皓韋，曾經歷過與學生嚴重衝突，也輔導過極為困難的個案，藉由長期觀察與介入，找出彼此尊重與信任的互動方法。（攝影／陳曉威）</em></p>
 
 許皓韋持續摸索，並調整對待孩子的相處方式，他觀察到，「孩子一到四年級，都沒有任何好朋友，唱反調可能是為了尋求關注。」
 
@@ -110,7 +110,7 @@
 
 許皓韋用策略和方式，讓學生們彼此逐漸打開心房，在普特生之間建立連結。他的經驗也呼應，台灣師範大學特殊教育學系副教授邱春瑜所描述，「建立一個好的環境，達到有人際連結，有效解決方法就是『環境』的調整，環境正向改變，不會只幫到單一的學生。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217140745-95d3029bbdb5c7808c4a135341497e4d-mobile.jpg?w=800&ssl=1&quality=75" alt="台灣師範大學特殊教育學系副教授邱春瑜也認同藉由環境正向改變，塑造理解接納的環境，對有特殊需求的學生與整體都有正面幫助。（攝影／陳曉威）"></div><p align="center"><em>台灣師範大學特殊教育學系副教授邱春瑜也認同藉由環境正向改變，塑造理解接納的環境，對有特殊需求的學生與整體都有正面幫助。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217140745-95d3029bbdb5c7808c4a135341497e4d-mobile.jpg&q=75" alt="台灣師範大學特殊教育學系副教授邱春瑜也認同藉由環境正向改變，塑造理解接納的環境，對有特殊需求的學生與整體都有正面幫助。（攝影／陳曉威）"></div><p align="center"><em>台灣師範大學特殊教育學系副教授邱春瑜也認同藉由環境正向改變，塑造理解接納的環境，對有特殊需求的學生與整體都有正面幫助。（攝影／陳曉威）</em></p>
 
 在現實校園衝突更為棘手的情境下， 需要協助的特生人數逐漸增加 ，現在是生教組長的許皓韋，把過往經驗分享給更多老師。他強調，「要去理解孩子的需求，尤其特生需求比較多。不是特生比較沒有禮貌，是因為功能比較弱。」依據孩子的心理需求，再決定給予合適的回應。
 
@@ -118,11 +118,11 @@
 
 不論從普師、特師、普通生、特教生，每個身處融合教育現場的人，都希望自己的立場和觀點，能被聽見和看見。如同黃亮齊說的，「每一個特教生，他都有需要協助的地方。」不同需求的孩子要共同生活，找到彼此支持方式，真心理解與接納，就是融合教育難以被取代的核心價值。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg?w=800&ssl=1&quality=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg&q=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
 
 「融合教育」是國際間對於特殊教育的共識，台灣雖已達到高融合率，但因師資人力和支持配套不足，普特融合反而加深更多衝突。理想與實務的落差下，一般生、特教生與教師只能陷入各自承受困境的「三輸」局面？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217121014-903302f8e84f9b2b51d74edbe03e3ef5-w400.jpg?w=800&ssl=1&quality=75" alt="以正向支持陪孩子走過情緒風暴：「情支教師」如何調整大人、接住學生？"></div><p align="center"><em>以正向支持陪孩子走過情緒風暴：「情支教師」如何調整大人、接住學生？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217121014-903302f8e84f9b2b51d74edbe03e3ef5-w400.jpg&q=75" alt="以正向支持陪孩子走過情緒風暴：「情支教師」如何調整大人、接住學生？"></div><p align="center"><em>以正向支持陪孩子走過情緒風暴：「情支教師」如何調整大人、接住學生？</em></p>
 
 教育現場中的課堂衝突，是許多親師共同面臨的棘手難題。不少特教老師為了更理解行為問題背後的需求，選擇進修成為情支教師，跨校服務嚴重個案。他們如何與親師及孩子合作，重新找到方向？過程中遇到哪些考驗？
 
@@ -164,7 +164,7 @@
 
 教育現場中的課堂衝突，是許多親師共同面臨的棘手難題。不少特教老師為了更理解行為問題背後的需求，選擇進修成為情支教師，跨校服務嚴重個案。他們如何與親師及孩子合作，重新找到方向？過程中遇到哪些考驗？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217202226-922236a062f291ea6261d26895b5c84a-mobile.png?w=800&ssl=1&quality=75" alt="日前，一場「預防與化解校園衝突」的研習中，與會講者分享：「出問題的孩子通常是環境裡最弱的孩子，他的行為是在發聲與求救。」當遇上這樣的高難度個案，便需要孩子周遭大人跨專業合作。（攝影／陳曉威；設計／黃禹禛）"></div><p align="center"><em>日前，一場「預防與化解校園衝突」的研習中，與會講者分享：「出問題的孩子通常是環境裡最弱的孩子，他的行為是在發聲與求救。」當遇上這樣的高難度個案，便需要孩子周遭大人跨專業合作。（攝影／陳曉威；設計／黃禹禛）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217202226-922236a062f291ea6261d26895b5c84a-mobile.png&q=75" alt="日前，一場「預防與化解校園衝突」的研習中，與會講者分享：「出問題的孩子通常是環境裡最弱的孩子，他的行為是在發聲與求救。」當遇上這樣的高難度個案，便需要孩子周遭大人跨專業合作。（攝影／陳曉威；設計／黃禹禛）"></div><p align="center"><em>日前，一場「預防與化解校園衝突」的研習中，與會講者分享：「出問題的孩子通常是環境裡最弱的孩子，他的行為是在發聲與求救。」當遇上這樣的高難度個案，便需要孩子周遭大人跨專業合作。（攝影／陳曉威；設計／黃禹禛）</em></p>
 
 近年來，教育現場挑戰日益加劇，其中尤以 課堂衝突 ，是許多親師共同面臨的棘手難題。無論普通生或特教生，都可能出現情緒行為問題，除了第一時間的危機處理，如何理解行為背後的需求、避免衝突一再發生，也同樣重要。不少特教老師為了更理解行為問題背後的需求，選擇進修成為「情緒及行為問題專業支援種子教師」（情支教師），跨校服務嚴重個案──透過密集訪視、觀察，陪伴學校與家庭調整環境及互動方式，讓孩子逐步建立情緒調節能力，更好地融入群體。
 
@@ -182,7 +182,7 @@
 
 情支中心介入後，阿玄逐漸有了改變，原本一、兩週失控一次，拉長到三、四週一次；行為強度也從過去動手攻擊，降為罵人等口頭反應；更重要的是，阿玄慢慢長出自我覺察與求助能力，開始能在情緒快失控前踩剎車，主動告訴老師「我現在好不開心、好不舒服，我要去輔導室」。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217121014-903302f8e84f9b2b51d74edbe03e3ef5-mobile.jpg?w=800&ssl=1&quality=75" alt="阿玄示範他在自我覺察到情緒高漲可能要失控時，用摀住口鼻的方式來轉移注意的方式，也學習到如何適時向他人求助。（攝影／陳曉威）"></div><p align="center"><em>阿玄示範他在自我覺察到情緒高漲可能要失控時，用摀住口鼻的方式來轉移注意的方式，也學習到如何適時向他人求助。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217121014-903302f8e84f9b2b51d74edbe03e3ef5-mobile.jpg&q=75" alt="阿玄示範他在自我覺察到情緒高漲可能要失控時，用摀住口鼻的方式來轉移注意的方式，也學習到如何適時向他人求助。（攝影／陳曉威）"></div><p align="center"><em>阿玄示範他在自我覺察到情緒高漲可能要失控時，用摀住口鼻的方式來轉移注意的方式，也學習到如何適時向他人求助。（攝影／陳曉威）</em></p>
 
 「情緒行為障礙」 是一種特殊教育的障礙類別，在 「特殊教育學生及幼兒鑑定辦法」 第10條有明確定義：指學生長期情緒或行為表現異常，嚴重影響學校適應，且並非由智能、感官或健康等因素直接造成。具有注意力不足過動症（ADHD）、焦慮症、情感性疾患等症狀的學生，若經一般教育及輔導介入後，仍有特殊教育需求，並符合鑑定基準，就可能被鑑定為情緒行為障礙學生。
 
@@ -200,7 +200,7 @@
 
 投身教育28年，自臺北市情支團隊創立便參與其中的曾瑞蓉，是資深成員與兼任督導。她解釋，由於特教學生從小容易時時被糾正、質問或罰寫，因此認知也比較敏感，對於其他人覺得「只是一般的」提醒，「特生卻感受到被負面評價。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217121308-cd0051147ad880b63de16c70c7d54bdb-mobile.jpg?w=800&ssl=1&quality=75" alt="現為臺北市東區特教資源中心「情緒行為專業支援團隊」兼任督導的曾瑞蓉，長年投入各級學校的特教生情緒行為處理，與專業支援教師的培訓工作。（攝影／陳曉威）"></div><p align="center"><em>現為臺北市東區特教資源中心「情緒行為專業支援團隊」兼任督導的曾瑞蓉，長年投入各級學校的特教生情緒行為處理，與專業支援教師的培訓工作。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217121308-cd0051147ad880b63de16c70c7d54bdb-mobile.jpg&q=75" alt="現為臺北市東區特教資源中心「情緒行為專業支援團隊」兼任督導的曾瑞蓉，長年投入各級學校的特教生情緒行為處理，與專業支援教師的培訓工作。（攝影／陳曉威）"></div><p align="center"><em>現為臺北市東區特教資源中心「情緒行為專業支援團隊」兼任督導的曾瑞蓉，長年投入各級學校的特教生情緒行為處理，與專業支援教師的培訓工作。（攝影／陳曉威）</em></p>
 
 曾瑞蓉補充，「正向行為支持」便是著重於改變「環境刺激」與「行為問題」間的連結，透過ABC理論（前事Antecedent、行為Behavior、後果Consequence）來找出孩子行為背後的需求，她舉例：
 
@@ -218,11 +218,11 @@
 
 「也許主任很想要，但是特教個管覺得有壓力，普通班老師們覺得，蛤，要入班觀課不止一次，還要定期開會哦，怎麼那麼麻煩，反正我的課還好吧！我應該不需要吧！」張維真說。所以轉介單也就隨風而逝。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217121246-f0750b57b27cdf17c422d9d0149c0500-mobile.jpg?w=800&ssl=1&quality=75" alt="桃園市「情支中心」入校與學校教師討論個案的行為介入策略。（照片提供／張維真）"></div><p align="center"><em>桃園市「情支中心」入校與學校教師討論個案的行為介入策略。（照片提供／張維真）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217121246-f0750b57b27cdf17c422d9d0149c0500-mobile.jpg&q=75" alt="桃園市「情支中心」入校與學校教師討論個案的行為介入策略。（照片提供／張維真）"></div><p align="center"><em>桃園市「情支中心」入校與學校教師討論個案的行為介入策略。（照片提供／張維真）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217121325-b5239ac5d9b92fc0215874ad1ecdd746-mobile.jpg?w=800&ssl=1&quality=75" alt="張維真強調，「融合」不只發生在校園，也是社會真實樣貌，當遇到性格或行為與自己迥異的人，與其試圖改變對方，不如試著調整自己的態度與因應方式。（攝影／陳曉威）"></div><p align="center"><em>張維真強調，「融合」不只發生在校園，也是社會真實樣貌，當遇到性格或行為與自己迥異的人，與其試圖改變對方，不如試著調整自己的態度與因應方式。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217121325-b5239ac5d9b92fc0215874ad1ecdd746-mobile.jpg&q=75" alt="張維真強調，「融合」不只發生在校園，也是社會真實樣貌，當遇到性格或行為與自己迥異的人，與其試圖改變對方，不如試著調整自己的態度與因應方式。（攝影／陳曉威）"></div><p align="center"><em>張維真強調，「融合」不只發生在校園，也是社會真實樣貌，當遇到性格或行為與自己迥異的人，與其試圖改變對方，不如試著調整自己的態度與因應方式。（攝影／陳曉威）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261218150454-8298ab29566fbce69ca81ae5a8f5d79a-mobile.jpg?w=800&ssl=1&quality=75" alt="桃園市「特殊教育學生情緒及行為問題支持資源中心」在主任張維真主持下進行內部討論。（照片提供／張維真）"></div><p align="center"><em>桃園市「特殊教育學生情緒及行為問題支持資源中心」在主任張維真主持下進行內部討論。（照片提供／張維真）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261218150454-8298ab29566fbce69ca81ae5a8f5d79a-mobile.jpg&q=75" alt="桃園市「特殊教育學生情緒及行為問題支持資源中心」在主任張維真主持下進行內部討論。（照片提供／張維真）"></div><p align="center"><em>桃園市「特殊教育學生情緒及行為問題支持資源中心」在主任張維真主持下進行內部討論。（照片提供／張維真）</em></p>
 
 曾瑞蓉也觀察到，有些校內教師早已疲憊不堪，情支團隊畢竟無法取代教師負擔課務，也無法在孩子情緒失控的第一時間趕到現場，因此，有些教師可能認為，這些策略只是紙上談兵。
 
@@ -242,7 +242,7 @@
 
 另一方面，小蕙也調整在親師群組裡與老師的互動方式，試著多給予老師感謝與正面回饋，也更即時與老師同步孩子的資訊。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217203613-42e3dafeaca1b6b9bc068a5c9cd6bef5-mobile.jpg?w=800&ssl=1&quality=75" alt="阿玄媽媽小蕙在與學校老師的互動溝通中，也逐步找到更進一步理解並鼓勵孩子的方式。（攝影／陳曉威）"></div><p align="center"><em>阿玄媽媽小蕙在與學校老師的互動溝通中，也逐步找到更進一步理解並鼓勵孩子的方式。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217203613-42e3dafeaca1b6b9bc068a5c9cd6bef5-mobile.jpg&q=75" alt="阿玄媽媽小蕙在與學校老師的互動溝通中，也逐步找到更進一步理解並鼓勵孩子的方式。（攝影／陳曉威）"></div><p align="center"><em>阿玄媽媽小蕙在與學校老師的互動溝通中，也逐步找到更進一步理解並鼓勵孩子的方式。（攝影／陳曉威）</em></p>
 
 作為孩子周遭大人間的溝通橋梁，張維真坦言，要鬆動大人既有的觀念、促使他們付諸行動，陪伴過程很耗心力。甚至還有學校對情支服務仍抱持錯誤認識，「他們會期待，請這位老師來，是不是可以把學生帶走，好好訓練完後再『放回』學校。」
 
@@ -252,7 +252,7 @@
 
 「一般老師都會因為 校事會議 而流失了，更何況（情支教師）要接的是全市最有需求的孩子，」陳佳慧指出，政府持續培訓人才，真正留下來的人卻不多，呼籲政府應更全面地提供情支教師心理支持。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217121347-26da4fadd6a611ccd665ec0cd1eec784-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年12月3日，基隆七堵國小特教老師陳佳慧（中）出席「台灣特殊教育產業工會籌備會」等11個教師工會發表《特教政策建言書》記者會，在會上以自身的實務經驗提出政策與修法建議。（攝影／陳曉威）"></div><p align="center"><em>2026年12月3日，基隆七堵國小特教老師陳佳慧（中）出席「台灣特殊教育產業工會籌備會」等11個教師工會發表《特教政策建言書》記者會，在會上以自身的實務經驗提出政策與修法建議。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217121347-26da4fadd6a611ccd665ec0cd1eec784-mobile.jpg&q=75" alt="2026年12月3日，基隆七堵國小特教老師陳佳慧（中）出席「台灣特殊教育產業工會籌備會」等11個教師工會發表《特教政策建言書》記者會，在會上以自身的實務經驗提出政策與修法建議。（攝影／陳曉威）"></div><p align="center"><em>2026年12月3日，基隆七堵國小特教老師陳佳慧（中）出席「台灣特殊教育產業工會籌備會」等11個教師工會發表《特教政策建言書》記者會，在會上以自身的實務經驗提出政策與修法建議。（攝影／陳曉威）</em></p>
 
 甚至，有意願加入的教師，借調也未必容易。曾瑞蓉表示，原任學校考量師資替補、行政人力需求，不見得願意放人。
 
@@ -270,11 +270,11 @@
 
 儘管日復一日面臨來自不同教學現場的挑戰，他們仍堅信：「學校應該營造不論普生、特生都可以安全學習的環境。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg?w=800&ssl=1&quality=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg&q=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
 
 「融合教育」是國際間對於特殊教育的共識，台灣雖已達到高融合率，但因師資人力和支持配套不足，普特融合反而加深更多衝突。理想與實務的落差下，一般生、特教生與教師只能陷入各自承受困境的「三輸」局面？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217130029-a65cb90a06cee6b395341bcdcb68e53e-w400.jpg?w=800&ssl=1&quality=75" alt="從小規模實驗到自主發聲倡議，看見跨世代特教生的融合軌跡"></div><p align="center"><em>從小規模實驗到自主發聲倡議，看見跨世代特教生的融合軌跡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217130029-a65cb90a06cee6b395341bcdcb68e53e-w400.jpg&q=75" alt="從小規模實驗到自主發聲倡議，看見跨世代特教生的融合軌跡"></div><p align="center"><em>從小規模實驗到自主發聲倡議，看見跨世代特教生的融合軌跡</em></p>
 
 從30年前的融合教育實驗班到現在的普特融合班級，普師、特師、普生、特生，每個身處教育現場的人，都希望自己的觀點，能被聽見。不同需求的孩子，彼此支持、真心理解與接納，就是融合教育難以被取代的核心價值。
 
@@ -316,7 +316,7 @@
 
 許多人擔憂「醫療介入會削弱管教與紀律」，這反映的正是當前教育與醫療在合作上的斷裂──如果我們能把「醫療診斷」與「教育管教」的角色分工釐清，兩者非但不會互相抵消，反而是彼此最需要的後盾。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217114209-9e6fb91d55d8d1e70df4d75ee3464e9b-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年12月16日，教育部國教署、台灣師範大學特殊教育學系舉辦「校園安全正向防衛與保護性介入進階研習」，數十名來自全台各地的教師報名參加，研習中也邀請諮商心理師針對教學現場的身心覺察到衝突預防，以及共同調節與關係修復進行研討。（攝影／陳曉威）"></div><p align="center"><em>2026年12月16日，教育部國教署、台灣師範大學特殊教育學系舉辦「校園安全正向防衛與保護性介入進階研習」，數十名來自全台各地的教師報名參加，研習中也邀請諮商心理師針對教學現場的身心覺察到衝突預防，以及共同調節與關係修復進行研討。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217114209-9e6fb91d55d8d1e70df4d75ee3464e9b-mobile.jpg&q=75" alt="2026年12月16日，教育部國教署、台灣師範大學特殊教育學系舉辦「校園安全正向防衛與保護性介入進階研習」，數十名來自全台各地的教師報名參加，研習中也邀請諮商心理師針對教學現場的身心覺察到衝突預防，以及共同調節與關係修復進行研討。（攝影／陳曉威）"></div><p align="center"><em>2026年12月16日，教育部國教署、台灣師範大學特殊教育學系舉辦「校園安全正向防衛與保護性介入進階研習」，數十名來自全台各地的教師報名參加，研習中也邀請諮商心理師針對教學現場的身心覺察到衝突預防，以及共同調節與關係修復進行研討。（攝影／陳曉威）</em></p>
 
 近日關於校園管教權與精神醫學角色引發討論，道出了許多第一線教育工作者的真實心聲。身為長期在診間與校園之間奔走的兒童青少年精神科醫師，我們非常理解老師們面對高衝突行為時，那種「缺乏支持系統、卻必須獨自承擔所有後果」的沉重壓力。
 
@@ -330,7 +330,7 @@
 
 精神醫療的角色，在於協助孩子穩定情緒波動、改善注意力與衝動控制，為其搭建得以順利學習的生理與心理基礎；至於是非價值的建立、同理心的培養與團體紀律的內化，則必須結合家庭與學校建立黃金三角；透過品格教育立下清晰的準則，以及良好的溝通技巧。缺乏醫療協助，部分孩子連維持情緒穩定行為控制的基本條件都不具備；但若缺乏紀律與責任的培養，再密集的心理輔導亦難以協助孩子真正適應社會。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217114252-860e569dee800056da5bf987b5468571-mobile.jpg?w=800&ssl=1&quality=75" alt="台北市立聯合醫院松德院區的兒童青少年心理衛生門診。圖中非當事人。（攝影／陳曉威）"></div><p align="center"><em>台北市立聯合醫院松德院區的兒童青少年心理衛生門診。圖中非當事人。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217114252-860e569dee800056da5bf987b5468571-mobile.jpg&q=75" alt="台北市立聯合醫院松德院區的兒童青少年心理衛生門診。圖中非當事人。（攝影／陳曉威）"></div><p align="center"><em>台北市立聯合醫院松德院區的兒童青少年心理衛生門診。圖中非當事人。（攝影／陳曉威）</em></p>
 
 今日基層教師之所以陷入進退維谷的處境，關鍵在於政策端在推動「正向管教」與「創傷知情」的高標準時，未能同步補足第一線所需的支援系統。
 
@@ -346,27 +346,27 @@
 
 孩子需要的，從來不是沒有底線的縱容，亦非缺乏理解的懲罰，而是「在被充分理解協助的基礎上，學會為自己的行為負起責任」。期盼社會能凝聚共識，將公共討論的焦點轉向如何建構一個真正能支持教師、承接孩子的制度安全網。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg?w=800&ssl=1&quality=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg&q=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
 
 「融合教育」是國際間對於特殊教育的共識，台灣雖已達到高融合率，但因師資人力和支持配套不足，普特融合反而加深更多衝突。理想與實務的落差下，一般生、特教生與教師只能陷入各自承受困境的「三輸」局面？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250428173906-979597928ee8c43b6e3a7bbf7f7b2d80-w400.jpg?w=800&ssl=1&quality=75" alt="過動兒身上的束帶，映照融合教育的困境──傾聽特教生的觀點"></div><p align="center"><em>過動兒身上的束帶，映照融合教育的困境──傾聽特教生的觀點</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250428173906-979597928ee8c43b6e3a7bbf7f7b2d80-w400.jpg&q=75" alt="過動兒身上的束帶，映照融合教育的困境──傾聽特教生的觀點"></div><p align="center"><em>過動兒身上的束帶，映照融合教育的困境──傾聽特教生的觀點</em></p>
 
 當「特教生入班」已成常態，「融合教育」更需系統性的配套，建立教師支持與合理調整機制，讓教育工作者有能力、有資源回應學生的特殊需求。這不只是特教老師的責任，更是政府、學校與家長、特教孩子都要共同面對的問題。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240105211944-6632ee3c55f1ca307740fead079e5bcd-w400.jpg?w=800&ssl=1&quality=75" alt="【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河"></div><p align="center"><em>【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240105211944-6632ee3c55f1ca307740fead079e5bcd-w400.jpg&q=75" alt="【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河"></div><p align="center"><em>【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河</em></p>
 
 30年來，台灣校園走向開放，重視兒少主體權，對遊走法律邊緣的少年採「行政輔導先行，司法為後盾」處遇模式。立意雖好，配套卻尚未確實跟上。新北國中生殺人案，逼社會再次面對司法、教學和家庭功能的震盪和不足之處。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250801145813-092d71c6e95b8634119cab03d5d2aed8-w400.jpg?w=800&ssl=1&quality=75" alt="【Podcast】童年創傷不斷重現的背後，是大腦的警報系統失靈？第一線的醫師、心理師們，如何「走出診間」也真正走進孩子心裡？"></div><p align="center"><em>【Podcast】童年創傷不斷重現的背後，是大腦的警報系統失靈？第一線的醫師、心理師們，如何「走出診間」也真正走進孩子心裡？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250801145813-092d71c6e95b8634119cab03d5d2aed8-w400.jpg&q=75" alt="【Podcast】童年創傷不斷重現的背後，是大腦的警報系統失靈？第一線的醫師、心理師們，如何「走出診間」也真正走進孩子心裡？"></div><p align="center"><em>【Podcast】童年創傷不斷重現的背後，是大腦的警報系統失靈？第一線的醫師、心理師們，如何「走出診間」也真正走進孩子心裡？</em></p>
 
 在「廢墟少年二部曲」系列 Podcast 的最後一集，我們走入兒少心理工作者的現場，聽見他們從診間「出走」之後的「野戰」經驗：診間裡的說詞和現場狀況究竟會有哪些落差？近十年的概念「創傷知情治療」，如何幫助第一線的助人工作者面對脆家少年？當孩子辨識危機的警鈴隨時都在響起時，又該如何建立一個新的「開關」呢？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250711185521-422a8cc6efd6c35ee498b26fe26fb989-w400.jpg?w=800&ssl=1&quality=75" alt="走進脆家兒少心理廢墟：用創傷知情，療癒家庭帶來的傷"></div><p align="center"><em>走進脆家兒少心理廢墟：用創傷知情，療癒家庭帶來的傷</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250711185521-422a8cc6efd6c35ee498b26fe26fb989-w400.jpg&q=75" alt="走進脆家兒少心理廢墟：用創傷知情，療癒家庭帶來的傷"></div><p align="center"><em>走進脆家兒少心理廢墟：用創傷知情，療癒家庭帶來的傷</em></p>
 
 近10年，「家庭會傷人」的觀念被更多人理解。除了社工，有醫師、心理師試著踏進脆弱家庭、安置機構、矯正學校，探向兒少與家長的心理狀態，帶入醫療資源。改變未必能立刻發生，他們的願望，是讓傷害到此為止。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241008141354-f0d398259c02fc72d6778aa3df641d5e-w400.jpg?w=800&ssl=1&quality=75" alt="成長的路上，卻走向死亡──國小生自殺通報與死亡率連年增加的警示"></div><p align="center"><em>成長的路上，卻走向死亡──國小生自殺通報與死亡率連年增加的警示</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241008141354-f0d398259c02fc72d6778aa3df641d5e-w400.jpg&q=75" alt="成長的路上，卻走向死亡──國小生自殺通報與死亡率連年增加的警示"></div><p align="center"><em>成長的路上，卻走向死亡──國小生自殺通報與死亡率連年增加的警示</em></p>
 
 根據統計，自殺已成為台灣6～12歲學齡兒童第六大死因，6年來國小生自殺通報數更飆升逾10倍。本該無憂的童年，為何籠罩死亡暗影？記者訪談第一線教師、爬梳國內外研究報告，全面檢視正在浮現的小學生心靈危機。
 
@@ -408,7 +408,7 @@
 
 這集，延續先前節目中照顧者家屬與記者對「斷食」的討論，透過國內外真實案例理解斷食在「醫療倫理」與「法律責任」的爭議與界線如何劃定？當「斷食」被認定為追求有尊嚴的死亡，但尊嚴如何定義？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261023094842-825f2abee6043619adf27ff65057e85d-mobile.jpg?w=800&ssl=1&quality=75" alt="（攝影／黃世澤）"></div><p align="center"><em>（攝影／黃世澤）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023094842-825f2abee6043619adf27ff65057e85d-mobile.jpg&q=75" alt="（攝影／黃世澤）"></div><p align="center"><em>（攝影／黃世澤）</em></p>
 
 「這真是你想要的嗎？」專注於到宅醫療與居家安寧緩和照護的行一診所曾接觸過有斷食期待的病人與家庭，約占整體工作5%；院長張凱評把每個家庭提出的需求視作一把開啟溝通的鑰匙，醫療團隊需小心梳理這項決定是否源自「病人自主」與「愛」。只是，醫護人員協助緩解斷食病人痛苦到離去，會觸犯台灣法律、有協助自殺之嫌嗎？又怎麼確認「自主」？
 
@@ -424,11 +424,11 @@
 
 有人不願再反覆送醫，有人希望撤除鼻胃管，也有人想透過停止飲食飲水，讓生命提前結束。當不同的臨床處境都在台灣民間被稱為「斷食善終」，但，斷食就等於善終嗎？真正需要解決的問題是什麼？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261028101348-591457f553ce1fda18c84a9c95f83d01-w400.png?w=800&ssl=1&quality=75" alt="那一天來臨前，我該怎麼做──善終對話，持續進行"></div><p align="center"><em>那一天來臨前，我該怎麼做──善終對話，持續進行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261028101348-591457f553ce1fda18c84a9c95f83d01-w400.png&q=75" alt="那一天來臨前，我該怎麼做──善終對話，持續進行"></div><p align="center"><em>那一天來臨前，我該怎麼做──善終對話，持續進行</em></p>
 
 善終不是簽署一份預立醫療決定，就能安排好所有事情。從健康時與家人討論醫療意願，到生病後尋求緩和醫療、安寧共照與居家安寧資源，本文整理生命不同階段可採取的行動，幫助病人與家屬在病況改變時，持續溝通照護選擇，不必獨自面對難題。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261023084837-76f9d4d4df61823aa714b86a27f783cd-w400.jpg?w=800&ssl=1&quality=75" alt="「我想斷食」之後──走進三組家庭的疑惑、求助與送別"></div><p align="center"><em>「我想斷食」之後──走進三組家庭的疑惑、求助與送別</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023084837-76f9d4d4df61823aa714b86a27f783cd-w400.jpg&q=75" alt="「我想斷食」之後──走進三組家庭的疑惑、求助與送別"></div><p align="center"><em>「我想斷食」之後──走進三組家庭的疑惑、求助與送別</em></p>
 
 女兒替失能母親選好斷食日期；母親堅持停止飲食，卻在過程中不斷喊痛、喊餓；父親反覆拔除鼻胃管，家人才逐漸理解他的需求。記者走進三組家庭，記錄病人與照顧者在斷食抉擇中的疑惑、掙扎，以及醫療團隊介入後，生命最後一程出現的轉變。
 
@@ -480,7 +480,7 @@
 
 *2026-12-15 16:00*
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261216150419-1961121813d030dadd6822d7aca73331-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年12月11日，紐約地鐵BMT西城線漢密爾頓堡公園大道站，在中國移民梁傑財遇襲的月台上有民眾留下的悼念鮮花。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月11日，紐約地鐵BMT西城線漢密爾頓堡公園大道站，在中國移民梁傑財遇襲的月台上有民眾留下的悼念鮮花。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216150419-1961121813d030dadd6822d7aca73331-mobile.jpg&q=75" alt="2026年12月11日，紐約地鐵BMT西城線漢密爾頓堡公園大道站，在中國移民梁傑財遇襲的月台上有民眾留下的悼念鮮花。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月11日，紐約地鐵BMT西城線漢密爾頓堡公園大道站，在中國移民梁傑財遇襲的月台上有民眾留下的悼念鮮花。（攝影／Adam Gray／Getty Images）</em></p>
 
 2026年美國感恩節前夕，42歲的中國移民梁傑財剛結束在中餐館的工作，隨即在搭乘紐約地鐵返家途中遭陌生少年圍毆至腦死，經搶救10天後仍告不治。這場悲劇不僅讓以華裔為首的美國亞裔社群陷入悲憤，更引爆一場跨越國界的政治論戰。
 
@@ -502,7 +502,7 @@
 
 在場的目擊者表示，從梁傑財在地鐵車廂內遭少年挑釁，到他在月台上被痛毆至腦死，前後竟不到兩分鐘──這場短短兩分鐘的陌路相逢，不僅奪走了梁傑財的生命，更在美國亞裔社群內掀起空前怒火和對「美國夢」的悲憤質疑。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261216150008-76759977147bad63fb3dfda6c8b18b89-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年12月12日，吳繼明在紐約漢密爾頓堡公園大道地鐵站月台，為其表兄梁傑財舉行祭拜儀式。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月12日，吳繼明在紐約漢密爾頓堡公園大道地鐵站月台，為其表兄梁傑財舉行祭拜儀式。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216150008-76759977147bad63fb3dfda6c8b18b89-mobile.jpg&q=75" alt="2026年12月12日，吳繼明在紐約漢密爾頓堡公園大道地鐵站月台，為其表兄梁傑財舉行祭拜儀式。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月12日，吳繼明在紐約漢密爾頓堡公園大道地鐵站月台，為其表兄梁傑財舉行祭拜儀式。（攝影／Adam Gray／Getty Images）</em></p>
 
 梁傑財在地鐵遇襲的消息，起初並未引起紐約市政府與媒體輿論的關注。一來是感恩節連假的節慶氣氛分散了公眾的注意力；二來是被捕的涉案嫌犯均未成年，因此在檢方尚未正式以刑事重罪起訴之前，司法系統不得公開案情細節，尤其是嫌犯的身分與背景資訊；三來則是因為地鐵系統裡的治安事件，對紐約客而言早已是司空見慣的無奈日常。
 
@@ -516,7 +516,7 @@
 
 對於司法界而言，仇恨犯罪的起訴與否，必須考慮客觀證據與定罪機率；但在質疑者眼裡，類似的慘案再三發生，其背後真正的原因，即是亞裔社群的權益並未受到美國主流社會的重視。 因此，在梁傑財傷重不治翌日，以紐約華人為首的北美亞裔社群也開始各種大型集會，上萬人高舉著「為梁傑財伸張正義！」（Justice for Jacky Jie Cai Liang）的標語，要求各界必須更嚴肅地重視針對亞裔的歧視與仇恨犯罪。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261216151714-f44da2b85832cdcb1cc028cec0b2dbc0-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年12月5日，要求為梁傑財伸張正義的示威者穿過布魯克林大橋，前往位於曼哈頓的紐約市政廳參與集會。（攝影／VCG via Getty Images）"></div><p align="center"><em>2026年12月5日，要求為梁傑財伸張正義的示威者穿過布魯克林大橋，前往位於曼哈頓的紐約市政廳參與集會。（攝影／VCG via Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216151714-f44da2b85832cdcb1cc028cec0b2dbc0-mobile.jpg&q=75" alt="2026年12月5日，要求為梁傑財伸張正義的示威者穿過布魯克林大橋，前往位於曼哈頓的紐約市政廳參與集會。（攝影／VCG via Getty Images）"></div><p align="center"><em>2026年12月5日，要求為梁傑財伸張正義的示威者穿過布魯克林大橋，前往位於曼哈頓的紐約市政廳參與集會。（攝影／VCG via Getty Images）</em></p>
 
 根據檢方12月14日在法庭上引述的驗屍報告，梁傑財死於頭部多處鈍傷所引發的併發症，法醫並認定為他殺。而在3名被捕的未成年被告中，少女J雖然涉嫌在車廂內襲擊梁傑財，但目前沒有證據顯示她直接參與導致被害人身亡的月台圍毆，因此僅被以傷害未遂與恐嚇等輕罪起訴；在月台上反覆拳打、踩踏梁傑財頭部的少年G與少年R，則被視為本案主嫌，雙雙面臨謀殺指控。
 
@@ -532,7 +532,7 @@
 
 除了曼達尼在安撫亞裔社群上的消極態度引發不滿，梁傑財案也讓許多非亞裔的紐約市民感到驚懼：一來是擔憂紐約市日漸惡化的青少年犯罪問題，二來則是對作為市民主要交通工具的紐約地鐵，竟已淪為暴力事件溫床而感到絕望。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261216152021-18593eb38cd90050f003f1bcbe35295f-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年12月10日，美國紐約州國民警衛隊與紐約市警察局的警員在福爾頓街車站（Fulton Street station）巡邏。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月10日，美國紐約州國民警衛隊與紐約市警察局的警員在福爾頓街車站（Fulton Street station）巡邏。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216152021-18593eb38cd90050f003f1bcbe35295f-mobile.jpg&q=75" alt="2026年12月10日，美國紐約州國民警衛隊與紐約市警察局的警員在福爾頓街車站（Fulton Street station）巡邏。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月10日，美國紐約州國民警衛隊與紐約市警察局的警員在福爾頓街車站（Fulton Street station）巡邏。（攝影／Adam Gray／Getty Images）</em></p>
 
 意識到市民不滿的曼達尼，在梁傑財死後開始積極亡羊補牢。他先是主動聯繫總統川普，透過外交管道加速梁傑財的家人赴美奔喪；同時，紐約市也向各大地鐵站緊急增派100名駐站巡警，並協調紐約州政府向地鐵站派遣 國民兵 。
 
@@ -562,7 +562,7 @@
 
 儘管數據顯示紐約市的青少年犯罪並未「失控」，但梁傑財之死仍喚起紐約通勤客心中的恐懼。像是31歲的少年緩刑輔導員埃雷拉（Jose Herrera）就對《紐約時報》（The New York Times） 坦承 ，即使自己受過專業訓練，每當在地鐵上看到成群結隊的青少年，還是會感到害怕；下班後，他也會盡量避開那些「擾亂秩序的孩子」，「就是盡可能不要和他們對到眼，然後默默地躲去下一節車廂，」埃雷拉說。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261216154259-006285b697a0f864e4103d2306b9df82-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年12月12日，在紐約參加「全國梁傑財日」（National Jacky Liang Day）悼念活動的遊行群眾。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月12日，在紐約參加「全國梁傑財日」（National Jacky Liang Day）悼念活動的遊行群眾。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216154259-006285b697a0f864e4103d2306b9df82-mobile.jpg&q=75" alt="2026年12月12日，在紐約參加「全國梁傑財日」（National Jacky Liang Day）悼念活動的遊行群眾。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月12日，在紐約參加「全國梁傑財日」（National Jacky Liang Day）悼念活動的遊行群眾。（攝影／Adam Gray／Getty Images）</em></p>
 
 雖然地鐵安全與青少年犯罪問題，已是困擾紐約數十年的市政痼疾，但對於今年1月才就任的曼達尼來說，卻隱藏著極為敏感的政治陷阱。
 
@@ -600,27 +600,27 @@
 
 「所以，如果你希望自己過得安全，就也該希望這個社會願意投入資源，幫助別人過上好日子，讓他們能跟其他人建立連結、找到人生目標，不至於抱著『反正我已經沒什麼好失去的』心態，什麼都無所謂了。」吉瑞達拉達斯表示：「但不幸的是，梁傑財死後的種種反應，讓我們看到自己的思維究竟僵化到了什麼地步。如今有這麼多美國人，只要碰上跟自己原有認知不完全相符的事實與經驗，就已經消化不了。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240106203542-cb8d688948fd7ba5262238b547188195-w400.jpg?w=800&ssl=1&quality=75" alt="少年兇惡犯該不該用重刑？日本愛的法律、韓國刑責年齡、美國「超級掠奪者」的難題"></div><p align="center"><em>少年兇惡犯該不該用重刑？日本愛的法律、韓國刑責年齡、美國「超級掠奪者」的難題</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240106203542-cb8d688948fd7ba5262238b547188195-w400.jpg&q=75" alt="少年兇惡犯該不該用重刑？日本愛的法律、韓國刑責年齡、美國「超級掠奪者」的難題"></div><p align="center"><em>少年兇惡犯該不該用重刑？日本愛的法律、韓國刑責年齡、美國「超級掠奪者」的難題</em></p>
 
 隨著時代變遷，未成年犯罪是否低齡化、殘酷化？是否要加重刑責？如影集《少年法庭》與《黑暗榮耀》所示，台灣周遭的韓國、日本現實上同樣面臨巨大的社會討論和反省。而多年前為了壓制少年犯罪而祭出嚴刑峻法的美國，如今又有何苦果警示？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20210325152447-4a6e616ba4b339089bef8da1842cd940-w400.jpg?w=800&ssl=1&quality=75" alt="杜曜霖／亞特蘭大槍擊案背後的種族、性別和階級──那些亞裔女性面對的騷擾和恐懼"></div><p align="center"><em>杜曜霖／亞特蘭大槍擊案背後的種族、性別和階級──那些亞裔女性面對的騷擾和恐懼</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210325152447-4a6e616ba4b339089bef8da1842cd940-w400.jpg&q=75" alt="杜曜霖／亞特蘭大槍擊案背後的種族、性別和階級──那些亞裔女性面對的騷擾和恐懼"></div><p align="center"><em>杜曜霖／亞特蘭大槍擊案背後的種族、性別和階級──那些亞裔女性面對的騷擾和恐懼</em></p>
 
 亞特蘭大槍擊案是一起交織著種族、性別和階級的悲劇。站在亞裔、女性和媒體工作者的身分交叉口，我聽見身旁因種族因素被打壓之人的怒吼，我看見媒體為了小心拿捏報導的分寸而造成他人的苦痛...
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240220185904-4972711a62208b2b407092b4ccb9af2f-w400.jpg?w=800&ssl=1&quality=75" alt="養不教誰之過？美國牛津高中少年槍擊案，「兇手媽媽也有罪」過失刑責爭議"></div><p align="center"><em>養不教誰之過？美國牛津高中少年槍擊案，「兇手媽媽也有罪」過失刑責爭議</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240220185904-4972711a62208b2b407092b4ccb9af2f-w400.jpg&q=75" alt="養不教誰之過？美國牛津高中少年槍擊案，「兇手媽媽也有罪」過失刑責爭議"></div><p align="center"><em>養不教誰之過？美國牛津高中少年槍擊案，「兇手媽媽也有罪」過失刑責爭議</em></p>
 
 美國司法史上，第一次出現對校園槍擊事件中「未成年兇手的父母」，追究刑事責任、起訴並判以重罪。這在法界引起哪些爭論？除了槍枝管制，對於親職教養、心理醫療資源等議題也將帶來重大影響嗎？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20171202212024-b392a01b57b8880a639f0d4cf380adee-mobile.JPG?w=800&ssl=1&quality=75" alt="走過沈寂的年少 在美亞裔無證青年的告白。"></div><p align="center"><em>走過沈寂的年少 在美亞裔無證青年的告白。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20171202212024-b392a01b57b8880a639f0d4cf380adee-mobile.JPG&q=75" alt="走過沈寂的年少 在美亞裔無證青年的告白。"></div><p align="center"><em>走過沈寂的年少 在美亞裔無證青年的告白。</em></p>
 
 「亞洲移民的聲音太微弱了。」同為社運份子的伊恩明白這道理。「我們必須站出來，因為如果不這麼做，誰會為我們發聲？沒有人。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg?w=800&ssl=1&quality=75" alt="陳昭如／這裡人人皆平等──戰爭下的美國「集中營」"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg&q=75" alt="陳昭如／這裡人人皆平等──戰爭下的美國「集中營」"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
 
 珍珠港事變後，美國裡超過11萬名日裔被視為國家之敵，被送到各地拘留營。移民第二代的是松豐三郎（Fred Korematsu）起身反抗，以他為名的判決，終成美國法律史上記錄種族壓迫的重要一頁。類似日裔移民的故事，由大塚茱麗（Julie Otsuka）寫為小說《天皇蒙塵》。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20220406145218-d3877631ab28d8dc87e6806f28dc7c6a-w400.jpeg?w=800&ssl=1&quality=75" alt="阿潑／韓劇《少年法庭》的法官群像：是審判少年犯還是審判社會？"></div><p align="center"><em>阿潑／韓劇《少年法庭》的法官群像：是審判少年犯還是審判社會？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220406145218-d3877631ab28d8dc87e6806f28dc7c6a-w400.jpeg&q=75" alt="阿潑／韓劇《少年法庭》的法官群像：是審判少年犯還是審判社會？"></div><p align="center"><em>阿潑／韓劇《少年法庭》的法官群像：是審判少年犯還是審判社會？</em></p>
 
 《少年法庭》表面上透過少年刑事法庭的審判，與沈恩錫對少年犯的「厭惡」，傳達一種「應報主義」的觀點；實際上，所有案件卻也清楚呈現這個意旨：法庭上站的是少年，但該受審判的是他們身邊的大人，乃至於這個社會。
 
@@ -662,7 +662,7 @@
 
 「如果一棵樹在森林裡倒下，沒有人聽見的話，那它有發出聲音嗎？」近來北市砍樹風波不斷，護樹人士批評市府僅張貼一紙施工公告，缺乏資訊說明與公民參與。樹木倒伏將對人車造成威脅，但在移除之前，如何跟樹好好說再見？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214095223-a99389d00fc43bd35adca04899844b01-mobile.jpg?w=800&ssl=1&quality=75" alt="當城市裡的行道樹與公園樹成為有倒伏風險的危木，移除前需經過風險評估與資訊公開。圖為台北市萬華區環河南路上一棵茄苳正在被移除。（攝影／謝佩穎）"></div><p align="center"><em>當城市裡的行道樹與公園樹成為有倒伏風險的危木，移除前需經過風險評估與資訊公開。圖為台北市萬華區環河南路上一棵茄苳正在被移除。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214095223-a99389d00fc43bd35adca04899844b01-mobile.jpg&q=75" alt="當城市裡的行道樹與公園樹成為有倒伏風險的危木，移除前需經過風險評估與資訊公開。圖為台北市萬華區環河南路上一棵茄苳正在被移除。（攝影／謝佩穎）"></div><p align="center"><em>當城市裡的行道樹與公園樹成為有倒伏風險的危木，移除前需經過風險評估與資訊公開。圖為台北市萬華區環河南路上一棵茄苳正在被移除。（攝影／謝佩穎）</em></p>
 
 陽明山國家公園中編號2410的楓香、士林美崙公園裡編號1561的榕樹、台灣大學內編號2106的肯氏南洋杉⋯⋯今年（2026）台北市樹木保護委員會一共解除列管51棵「受保護樹木」。解除列管雖有經過樹保委員現場會勘確認有褐根病、腐朽、枯死、倒伏等原因，護樹團體卻批評過程缺乏公民參與及資訊透明：「列管時困難重重、解除時卻相當草率。」
 
@@ -672,7 +672,7 @@
 
 樹有生老病死，在人來人往的城市中，一棵搖搖欲墜的樹宛如不定時炸彈，對行人與行車安全造成威脅，但在樹木移除之前，該如何跟樹好好說再見？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213181332-3de27ae514697b3e4d534fb9afe0c73d-mobile.jpg?w=800&ssl=1&quality=75" alt="松山菸廠文化園區「編號3917」雀榕，伴隨菸廠走過歷史、見證時代變遷，今年（2026）8月檢查出罹患褐根病的病癥後，管理單位為避免倒伏與傳染風險決定將其移除。（攝影／謝佩穎）"></div><p align="center"><em>松山菸廠文化園區「編號3917」雀榕，伴隨菸廠走過歷史、見證時代變遷，今年（2026）8月檢查出罹患褐根病的病癥後，管理單位為避免倒伏與傳染風險決定將其移除。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261213181332-3de27ae514697b3e4d534fb9afe0c73d-mobile.jpg&q=75" alt="松山菸廠文化園區「編號3917」雀榕，伴隨菸廠走過歷史、見證時代變遷，今年（2026）8月檢查出罹患褐根病的病癥後，管理單位為避免倒伏與傳染風險決定將其移除。（攝影／謝佩穎）"></div><p align="center"><em>松山菸廠文化園區「編號3917」雀榕，伴隨菸廠走過歷史、見證時代變遷，今年（2026）8月檢查出罹患褐根病的病癥後，管理單位為避免倒伏與傳染風險決定將其移除。（攝影／謝佩穎）</em></p>
 
 松山煙草工場（松山菸廠前身） 建於1937年，以工業村的方式規劃，在廠區內生活了上千名員工，不僅有生產線，也有育嬰房。大概也在那幾年，「 編號3917的雀榕 」從育嬰房旁的空地長了出來，它和園區內其他13棵受保護樹木一樣，活過了歷史的長河。
 
@@ -720,7 +720,7 @@
 
 然而，《樹木風險評估手冊》屬於參考性質並非全國通用。吳孟玲表示，《森林法》規定各縣市政府每5年普查一次樹木，內容需包含樹木基本資料、健檢及風險管理，樹木管理單位須自行負責所轄範圍的樹木養護與風險管理方法，也可以跟林試所種樹諮詢中心洽詢危木檢測、褐根病診斷等專業服務。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213202548-b92993dcbf8db31d4a49dca668b442be-mobile.jpg?w=800&ssl=1&quality=75" alt="林試所副所長吳孟玲示範使用木槌敲打樹幹，透過聲音評估內部有無空洞、腐朽，若樹幹或根部有樹洞，則可用鋼棒去量測深度。（攝影／謝佩穎）"></div><p align="center"><em>林試所副所長吳孟玲示範使用木槌敲打樹幹，透過聲音評估內部有無空洞、腐朽，若樹幹或根部有樹洞，則可用鋼棒去量測深度。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261213202548-b92993dcbf8db31d4a49dca668b442be-mobile.jpg&q=75" alt="林試所副所長吳孟玲示範使用木槌敲打樹幹，透過聲音評估內部有無空洞、腐朽，若樹幹或根部有樹洞，則可用鋼棒去量測深度。（攝影／謝佩穎）"></div><p align="center"><em>林試所副所長吳孟玲示範使用木槌敲打樹幹，透過聲音評估內部有無空洞、腐朽，若樹幹或根部有樹洞，則可用鋼棒去量測深度。（攝影／謝佩穎）</em></p>
 
 陳鴻楷則提到，樹木風險評估診斷是一個高度專業的技術，例如應力波檢測儀的架設位置，必須在目視診斷階段以專業與經驗判斷，才能找出可能腐朽之處。他以近期複查的一件審查案為例，一棵白千層經目視診斷發現基部腐朽，然而應力波卻架設在樹高130公分處，當然就無法量測到腐朽情況。
 
@@ -740,7 +740,7 @@
 
 以近期民眾關心的案例來說，台北市公園處說明， 敦化南路樹木移植 是因原種植的榕樹嚴重竄根，堵塞社區排水系統，造成居民生活困擾，因此辦理樹木移植及補植作業。 文山區秀明路二段的樹木 ，則因等勢幹裂縫擴大，經兩位專家學者現場評估有樹木倒伏之重大危害風險而移除。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213182156-3419beb90e925fbdf204694627dec1f8-mobile.jpg?w=800&ssl=1&quality=75" alt="台北市敦化南路一段上原種植的榕樹嚴重竄根，堵塞社區排水系統，造成居民生活困擾，而進行移植。現今樹穴已補植樟樹。（攝影／謝佩穎）"></div><p align="center"><em>台北市敦化南路一段上原種植的榕樹嚴重竄根，堵塞社區排水系統，造成居民生活困擾，而進行移植。現今樹穴已補植樟樹。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261213182156-3419beb90e925fbdf204694627dec1f8-mobile.jpg&q=75" alt="台北市敦化南路一段上原種植的榕樹嚴重竄根，堵塞社區排水系統，造成居民生活困擾，而進行移植。現今樹穴已補植樟樹。（攝影／謝佩穎）"></div><p align="center"><em>台北市敦化南路一段上原種植的榕樹嚴重竄根，堵塞社區排水系統，造成居民生活困擾，而進行移植。現今樹穴已補植樟樹。（攝影／謝佩穎）</em></p>
 
 金山南路一段東門市場的茄苳樹 ，是因樹穴過於狹小，已影響到樹木生長，且又危及到樹木前方的五金行建築物，但因樹型良好，原先判定要做移植，但施工廠商判斷移植需要拆屋，卻未經公園處同意就擅自移除，北市府將依「台北市行道樹管理維護自治條例」予以裁罰及求償。
 
@@ -758,7 +758,7 @@
 
 事實上，近年來全台各地罹患褐根病的樹愈來愈多， 根據台北市公園處轄區公園樹及行道樹統計 ，2006年到2016年間發現3,230棵樹木罹患褐根病，占北市所有公園樹及行道樹1.6%，其中有超過4成是榕樹。根據 林試所樹木疫病鑑定中心 統計，2025年全國通報的496件樹木危害案件中，有4成是褐根病，其中又以台北市通報的案件最多。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213212419-d4e17d60fa50aafccca0b79644e1e0aa-mobile.jpg?w=800&ssl=1&quality=75" alt="國父紀念館翠池周圍有十多顆樹木罹患褐根病，因而發生無預警倒伏的高度風險，將於今年底陸續進行移除。（攝影／謝佩穎）"></div><p align="center"><em>國父紀念館翠池周圍有十多顆樹木罹患褐根病，因而發生無預警倒伏的高度風險，將於今年底陸續進行移除。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261213212419-d4e17d60fa50aafccca0b79644e1e0aa-mobile.jpg&q=75" alt="國父紀念館翠池周圍有十多顆樹木罹患褐根病，因而發生無預警倒伏的高度風險，將於今年底陸續進行移除。（攝影／謝佩穎）"></div><p align="center"><em>國父紀念館翠池周圍有十多顆樹木罹患褐根病，因而發生無預警倒伏的高度風險，將於今年底陸續進行移除。（攝影／謝佩穎）</em></p>
 
 長期研究褐根病的林試所研究員傅春旭表示，褐根病是好發於熱帶雨林的褐根病菌所引起，好發於高溫高濕的環境，且是透過子實體孢子傳播，可以傳染的距離非常遠，樹木感染以後可能會出現枝葉稀疏、樹葉枯黃、根部腐朽，最終可能導致全樹枯死、倒塌影響公共安全，因此發現後不只要盡快移除病株，還要土壤蒸燻消毒，才能避免傳染到周圍的樹木，樹木也需要全數送焚化爐處理，以免褐根病菌二次散布。
 
@@ -788,7 +788,7 @@
 
 而交通部公路局的 《行道樹移植暨移除作業注意事項》 規定，只有「涉及連續20株以上米高徑大於20公分的喬木行道樹要移除或移植，應加強資訊公開及地方溝通」，包含施工的10天前舉辦說明會、發布新聞稿，並於7天前在現場進行告示。其餘樹木移除則不用。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213213947-ebdaf39e42ac60271934fdacffc4ae36-mobile.jpg?w=800&ssl=1&quality=60" alt="日本樹木醫受邀來到大安森林公園協助進行樹木健診，會以三人一組的方式診斷樹木健康情況及倒伏風險。（攝影／謝佩穎）"></div><p align="center"><em>日本樹木醫受邀來到大安森林公園協助進行樹木健診，會以三人一組的方式診斷樹木健康情況及倒伏風險。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261213213947-ebdaf39e42ac60271934fdacffc4ae36-mobile.jpg&q=50" alt="日本樹木醫受邀來到大安森林公園協助進行樹木健診，會以三人一組的方式診斷樹木健康情況及倒伏風險。（攝影／謝佩穎）"></div><p align="center"><em>日本樹木醫受邀來到大安森林公園協助進行樹木健診，會以三人一組的方式診斷樹木健康情況及倒伏風險。（攝影／謝佩穎）</em></p>
 
 不過，笠松滋久認為，診斷報告公開未必比較能保護樹木，例如有些民眾很討厭家門前的樹木擋路、落葉，他們如果看到樹木被評估為有風險，可能就會反映說：「那麼危險，快砍掉吧。」所以目前還是只會在高風險樹木上貼公告說，「這棵樹有倒伏風險，即將移除」，跟台北市目前公告的方式相同。
 
@@ -802,7 +802,7 @@
 
 一棵樹死亡、倒下，是結果而不是原因。當政府提出「都市綠蔭倍增計畫」，專家提醒，若管理制度、專業人才、預算沒有跟上，種錯樹種、欠缺養護，都可能讓看似正常的都市樹木，在多年後成為安全風險。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214202446-f65306a2139f01b1cae44d29fef1f745-w400.png?w=800&ssl=1&quality=75" alt="都市樹蔭"></div><p align="center"><em>都市樹蔭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214202446-f65306a2139f01b1cae44d29fef1f745-w400.png&q=75" alt="都市樹蔭"></div><p align="center"><em>都市樹蔭</em></p>
 
 《報導者》分析衛星雲圖資料，粗略計算台北市、台中市區、高雄市區的都市綠蔭狀況，發現台北市的樹冠覆蓋率達到27.5%最高，而高雄市區僅有11.8%、台中市區更只有10.5%，且三大都會區的樹冠覆蓋率近年都有衰退情況。
 
@@ -844,7 +844,7 @@
 
 一棵樹死亡、倒下，是結果而不是原因。當政府提出「都市綠蔭倍增計畫」，專家提醒，若管理制度、專業人才、預算沒有跟上，種錯樹種、欠缺養護，都可能讓看似正常的都市樹木，在多年後成為安全風險。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213223817-933764161224f0c17d30ceb0754fb1a0-mobile.jpg?w=800&ssl=1&quality=75" alt="都市裡的行道樹不僅豐富景觀與生態，還能淨化空氣、減碳與提供綠蔭，是因應全球暖化的重要工具，但要把樹種好卻相當不容易。（攝影／謝佩穎）"></div><p align="center"><em>都市裡的行道樹不僅豐富景觀與生態，還能淨化空氣、減碳與提供綠蔭，是因應全球暖化的重要工具，但要把樹種好卻相當不容易。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261213223817-933764161224f0c17d30ceb0754fb1a0-mobile.jpg&q=75" alt="都市裡的行道樹不僅豐富景觀與生態，還能淨化空氣、減碳與提供綠蔭，是因應全球暖化的重要工具，但要把樹種好卻相當不容易。（攝影／謝佩穎）"></div><p align="center"><em>都市裡的行道樹不僅豐富景觀與生態，還能淨化空氣、減碳與提供綠蔭，是因應全球暖化的重要工具，但要把樹種好卻相當不容易。（攝影／謝佩穎）</em></p>
 
 今年（2026）8月底到9月初，台北、台中、高雄接連發生路樹倒伏事故，造成員警受傷以及多輛車輛受損。
 
@@ -862,7 +862,7 @@
 
 如今的我們必須解決前人種下的問題，「現在不會倒的樹不代表之後不會倒，適當移除很重要，才能解決樹帶給我們的威脅。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213225149-6336d13b71079b327e897e8ccfddb25a-mobile.jpg?w=800&ssl=1&quality=75" alt="多數行道樹在移除後會立即重新種下新的樹苗。台北市政府工務局公園路燈工程管理處的外包廠商員工正在補植樹木。（攝影／謝佩穎）"></div><p align="center"><em>多數行道樹在移除後會立即重新種下新的樹苗。台北市政府工務局公園路燈工程管理處的外包廠商員工正在補植樹木。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261213225149-6336d13b71079b327e897e8ccfddb25a-mobile.jpg&q=75" alt="多數行道樹在移除後會立即重新種下新的樹苗。台北市政府工務局公園路燈工程管理處的外包廠商員工正在補植樹木。（攝影／謝佩穎）"></div><p align="center"><em>多數行道樹在移除後會立即重新種下新的樹苗。台北市政府工務局公園路燈工程管理處的外包廠商員工正在補植樹木。（攝影／謝佩穎）</em></p>
 
 大安森林公園之友基金會副執行長陳鴻楷認為，目前台灣都市樹木管理面臨3大問題：人才專業不足、工程干擾與苗木品質不良。
 
@@ -870,7 +870,7 @@
 
 陳鴻楷說，目前雖然行道樹在修剪、種植、移除有相關規範，但在其他的管線工程、馬路工程、建築施工時，工程人員未必具備樹木專業。為鋪設道路或埋管線，樹木可能遭斷根、樹穴被鋪水泥、被蓋柏油、被倒廢土。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213222501-c07f4a6c9cbf3b5ecab4624430ecaa2c-mobile.jpg?w=800&ssl=1&quality=75" alt="大安森林公園之友基金會副執行長陳鴻楷是國內的都市林專家，長期主張國內需要有更完善的標準苗木規範以及都市林專業人才的認證與培訓。（攝影／謝佩穎）"></div><p align="center"><em>大安森林公園之友基金會副執行長陳鴻楷是國內的都市林專家，長期主張國內需要有更完善的標準苗木規範以及都市林專業人才的認證與培訓。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261213222501-c07f4a6c9cbf3b5ecab4624430ecaa2c-mobile.jpg&q=75" alt="大安森林公園之友基金會副執行長陳鴻楷是國內的都市林專家，長期主張國內需要有更完善的標準苗木規範以及都市林專業人才的認證與培訓。（攝影／謝佩穎）"></div><p align="center"><em>大安森林公園之友基金會副執行長陳鴻楷是國內的都市林專家，長期主張國內需要有更完善的標準苗木規範以及都市林專業人才的認證與培訓。（攝影／謝佩穎）</em></p>
 
 陳鴻楷說，日前 有一棵茄苳倒下來 ，結果發現樹穴底下都是混凝土、水泥，「這不是只有在台北，而是全台各地都有這樣的狀況。」工務單位在闢建道路或公園時，為了遵守「挖填土方就地平衡」的 原則 ，習慣直接將建築廢棄物、鋼筋、瓦片直接回填到土裡，「連大安森林公園早期土壤也都是廢土，在這樣的土壤上種樹，樹當然長不好。」
 
@@ -898,7 +898,7 @@
 
 此外，陳鴻楷也提到，內政部有許多法規都需要因應樹木做調整，都市計畫在狹小空間如何預留樹木所需的空間，上半部與下半部都必須做專業考量，例如下半部空間與五大管線、鋪面的更新競爭，上半部的空間與建築和設施物沒有保持適當距離，導致樹木向光性不良、日後生長歪斜等。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213221319-a7bb6a9138076498b510b9ae7c8abfb0-mobile.jpg?w=800&ssl=1&quality=75" alt="台北市中山北路人行道上的榕樹有竄根情形，為顧及行人安全，樹木已被多個三角錐圍住。（攝影／謝佩穎）"></div><p align="center"><em>台北市中山北路人行道上的榕樹有竄根情形，為顧及行人安全，樹木已被多個三角錐圍住。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261213221319-a7bb6a9138076498b510b9ae7c8abfb0-mobile.jpg&q=75" alt="台北市中山北路人行道上的榕樹有竄根情形，為顧及行人安全，樹木已被多個三角錐圍住。（攝影／謝佩穎）"></div><p align="center"><em>台北市中山北路人行道上的榕樹有竄根情形，為顧及行人安全，樹木已被多個三角錐圍住。（攝影／謝佩穎）</em></p>
 
 除了樹穴空間、樹種選擇外，種植過後的養護也很重要。由於樹一種就是30年以上，但人行道與道路鋪面可能每3到5年就會做更新，在施工過程雖然有相關的樹木保護規範，但人行道時常分屬於不同的單位管理，也有許多是私人土地，不是所有單位或承包商都有樹木養護的觀念。
 
@@ -912,7 +912,7 @@
 
 林試所副所長吳孟玲指出，樹木修剪必須因地制宜並確認修剪目標，不同的目標有不同修剪方法，無法用單一僵化的標準涵蓋所有的樹。平時修剪主要以疏剪維持樹木的透光通風為原則，若有公共安全的疑慮則會採行特殊修剪，例如樹體過於龐大會需要透過截剪、重修樹型，也可能會需要以移除不良枝、修除大腐朽枝條等方式降低風險，修完後可以透過樹型修復恢復，民眾有時看到樹木被過度修剪時不用過於緊張，可以等一、兩年後再回去看樹有沒有長回來。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213225813-bd4b14f36da840dd55d69baf6b860de0-mobile.jpg?w=800&ssl=1&quality=55" alt="樹木修剪是一門高度專業的技術，需要維持透光性、通風性以降低樹木倒伏的風險，同時又要考量到周圍的號誌、景觀、綠意並維持樹木的生長健康。（攝影／謝佩穎）"></div><p align="center"><em>樹木修剪是一門高度專業的技術，需要維持透光性、通風性以降低樹木倒伏的風險，同時又要考量到周圍的號誌、景觀、綠意並維持樹木的生長健康。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261213225813-bd4b14f36da840dd55d69baf6b860de0-mobile.jpg&q=45" alt="樹木修剪是一門高度專業的技術，需要維持透光性、通風性以降低樹木倒伏的風險，同時又要考量到周圍的號誌、景觀、綠意並維持樹木的生長健康。（攝影／謝佩穎）"></div><p align="center"><em>樹木修剪是一門高度專業的技術，需要維持透光性、通風性以降低樹木倒伏的風險，同時又要考量到周圍的號誌、景觀、綠意並維持樹木的生長健康。（攝影／謝佩穎）</em></p>
 
 「行道樹需要更新，要移除後重種，才能維持行道樹的功能。」張育森認為，行道樹不適合作為受保護樹木，因為樹木會生老病死，而都市環境並不適合樹木好好地變老，樹木老了以後遮蔭、防塵、景觀、生態等功能都會隨著年齡遞減，而且會增加倒伏的風險，因此就像地磚要更新、路燈要汰換。
 
@@ -924,7 +924,7 @@
 
 台灣行道樹有數十種，每一棵樹的樹齡、樹形、周圍環境、面臨問題都不同，所需要的修剪及養護方式都不一樣，要把每一項規範具文訂成標準並不容易，也可能過於僵化。因此林試所認為應該要從人才培訓做起。吳孟玲說，一個專業的樹木管理人員，就像醫生一樣，可以面對不同的徵狀，給出適當的處方。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214110419-de5d250fb9b28ee84ab4975f6afad3c3-mobile.jpg?w=800&ssl=1&quality=75" alt="數名外包廠商員工將移除的樹木枝條整理裝載於卡車，依照規定台北市政府公園處承包商移除或修剪的樹木枝葉都需要送往焚化爐處理，不得私自處理。（攝影／謝佩穎）"></div><p align="center"><em>數名外包廠商員工將移除的樹木枝條整理裝載於卡車，依照規定台北市政府公園處承包商移除或修剪的樹木枝葉都需要送往焚化爐處理，不得私自處理。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214110419-de5d250fb9b28ee84ab4975f6afad3c3-mobile.jpg&q=75" alt="數名外包廠商員工將移除的樹木枝條整理裝載於卡車，依照規定台北市政府公園處承包商移除或修剪的樹木枝葉都需要送往焚化爐處理，不得私自處理。（攝影／謝佩穎）"></div><p align="center"><em>數名外包廠商員工將移除的樹木枝條整理裝載於卡車，依照規定台北市政府公園處承包商移除或修剪的樹木枝葉都需要送往焚化爐處理，不得私自處理。（攝影／謝佩穎）</em></p>
 
 事實上，目前坊間的人才考證制度相當複雜，除了各縣市政府的課程，勞動部也有園藝技術士、造園景觀技術士的考證制度，在民間也有來自美國的國際樹藝協會（International Society of Arboriculture, ISA）認證樹藝師。內政部又有要求涉及庭園與景觀、園藝、植生綠化工程的專業營造業者要有相關證照並參與技術研習。
 
@@ -944,7 +944,7 @@
 
 「環境部正在研議一個都市林的專法，預計年底前會把草案送入行政院。」張根穆透露，環境部希望能透過這部專法補上目前的法源空白，讓都市林相關規定更明確，無論是私人土地或公有土地，無論是中央單位或地方政府，只要是在都市公共空間做綠化與造林的規劃、種植、修剪、調查、移除與移植都應該有一套完整的規範，也會對接林保署的樹保人員制度。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261213230016-a3ba424be5b08e7787d4e28e4a976cdc-mobile.jpg?w=800&ssl=1&quality=65" alt="松山菸廠文化園區中有一棵受保護樹木「編號3919」印度橡膠木，雖感染褐根病，仍持續救治，並以支架撐起。（攝影／謝佩穎）"></div><p align="center"><em>松山菸廠文化園區中有一棵受保護樹木「編號3919」印度橡膠木，雖感染褐根病，仍持續救治，並以支架撐起。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261213230016-a3ba424be5b08e7787d4e28e4a976cdc-mobile.jpg&q=60" alt="松山菸廠文化園區中有一棵受保護樹木「編號3919」印度橡膠木，雖感染褐根病，仍持續救治，並以支架撐起。（攝影／謝佩穎）"></div><p align="center"><em>松山菸廠文化園區中有一棵受保護樹木「編號3919」印度橡膠木，雖感染褐根病，仍持續救治，並以支架撐起。（攝影／謝佩穎）</em></p>
 
 談到行政院目前要推動的都市造林計畫，陳鴻楷表示，每到選舉時樹木議題會引起很多民眾與政治人物關注，但一次又一次都只是爭吵而沒有解決問題，他希望這次環境部要訂定都市林專法、建立專責單位，林保署要做專業樹保人員的考訓並通盤檢討目前的諸多弊端，才能長遠解決問題。
 
@@ -956,11 +956,11 @@
 
 柳婉郁說，在造林之前應先建立「既有綠蔭保存、新植空間改善、長期養護」的完整架構，首先要調查既有樹冠在哪裡增加或減少？哪些路段反覆補植？死亡或移除原因是缺水、土壤壓實、根域受限、樹種問題或是施工傷害，「若不掌握這些原因，擴大種植可能只是擴大補植與維護負擔」。既有問題若未解決就貿然種樹，往後可能轉成安全風險的問題。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg?w=800&ssl=1&quality=75" alt="砍樹爭議頻傳，行道樹移除前如何好好說再見？"></div><p align="center"><em>砍樹爭議頻傳，行道樹移除前如何好好說再見？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg&q=75" alt="砍樹爭議頻傳，行道樹移除前如何好好說再見？"></div><p align="center"><em>砍樹爭議頻傳，行道樹移除前如何好好說再見？</em></p>
 
 「如果一棵樹在森林裡倒下，沒有人聽見的話，那它有發出聲音嗎？」近來北市砍樹風波不斷，護樹人士批評市府僅張貼一紙施工公告，缺乏資訊說明與公民參與。樹木倒伏將對人車造成威脅，但在移除之前，如何跟樹好好說再見？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214202446-f65306a2139f01b1cae44d29fef1f745-w400.png?w=800&ssl=1&quality=75" alt="都市樹蔭"></div><p align="center"><em>都市樹蔭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214202446-f65306a2139f01b1cae44d29fef1f745-w400.png&q=75" alt="都市樹蔭"></div><p align="center"><em>都市樹蔭</em></p>
 
 《報導者》分析衛星雲圖資料，粗略計算台北市、台中市區、高雄市區的都市綠蔭狀況，發現台北市的樹冠覆蓋率達到27.5%最高，而高雄市區僅有11.8%、台中市區更只有10.5%，且三大都會區的樹冠覆蓋率近年都有衰退情況。
 
@@ -1000,7 +1000,7 @@
 
 *2026-12-14 16:00*
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214202446-f65306a2139f01b1cae44d29fef1f745-mobile.png?w=800&ssl=1&quality=75" alt="隨著都市發展與擴張，都市中的綠蔭正在逐漸凋零，如何維持都市綠蔭、降低樹木倒伏風險，是面對全球暖化極端高溫下，各國都在試圖解決的問題。（攝影／謝佩穎；設計／黃禹禛）"></div><p align="center"><em>隨著都市發展與擴張，都市中的綠蔭正在逐漸凋零，如何維持都市綠蔭、降低樹木倒伏風險，是面對全球暖化極端高溫下，各國都在試圖解決的問題。（攝影／謝佩穎；設計／黃禹禛）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214202446-f65306a2139f01b1cae44d29fef1f745-mobile.png&q=75" alt="隨著都市發展與擴張，都市中的綠蔭正在逐漸凋零，如何維持都市綠蔭、降低樹木倒伏風險，是面對全球暖化極端高溫下，各國都在試圖解決的問題。（攝影／謝佩穎；設計／黃禹禛）"></div><p align="center"><em>隨著都市發展與擴張，都市中的綠蔭正在逐漸凋零，如何維持都市綠蔭、降低樹木倒伏風險，是面對全球暖化極端高溫下，各國都在試圖解決的問題。（攝影／謝佩穎；設計／黃禹禛）</em></p>
 
 近年來奧斯陸、新加坡、巴賽隆納等多個城市推動「3-30-300」的都市林目標，希望達到家家戶戶窗戶看出去至少有3棵樹、社區樹冠覆蓋率達到30%、從城市各個角落走300公尺就能找到綠地。我國環境部也以此為目標，從2027年啟動「 國土綠蔭氣候調適計畫 」。
 
@@ -1020,7 +1020,7 @@
 
 移除樹木能解決樹木倒伏可能造成的風險，卻也減少了大樹底下原有的樹蔭遮蔽。隨著全球暖化愈來愈嚴峻，極端高溫也威脅著戶外活動的人群，樹蔭是最有效的庇護。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214004213-b9cc5a3761256b4837f2484c8e5415ab-mobile.jpg?w=800&ssl=1&quality=65" alt="樹蔭是免費的冷氣，根據研究，炎熱的夏天在樹蔭底下可降低體感溫度攝氏5度以上，同時又能兼具生態、減碳與景觀功能。（攝影／謝佩穎）"></div><p align="center"><em>樹蔭是免費的冷氣，根據研究，炎熱的夏天在樹蔭底下可降低體感溫度攝氏5度以上，同時又能兼具生態、減碳與景觀功能。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214004213-b9cc5a3761256b4837f2484c8e5415ab-mobile.jpg&q=55" alt="樹蔭是免費的冷氣，根據研究，炎熱的夏天在樹蔭底下可降低體感溫度攝氏5度以上，同時又能兼具生態、減碳與景觀功能。（攝影／謝佩穎）"></div><p align="center"><em>樹蔭是免費的冷氣，根據研究，炎熱的夏天在樹蔭底下可降低體感溫度攝氏5度以上，同時又能兼具生態、減碳與景觀功能。（攝影／謝佩穎）</em></p>
 
 不過，在種樹之前，需先釐清都市中哪裡缺少樹蔭、哪裡還有種樹的空間，找出合適的位置，才能夠規劃出適合當地環境的樹種。
 
@@ -1028,7 +1028,7 @@
 
 《報導者》收集六都開放資料庫發現，每個縣市統計與管理的方式落差很大。目前僅有台北市、台中市有公開全市的行道樹與公園樹樹籍資料，且有在每棵樹上標註QRcode追蹤，高雄市、台南市、桃園市、新北市則僅有公開局部區域或特定樹木的調查資料。以面積最大的高雄市來看，行道樹與公園樹總數應超過32萬棵，但在高雄市農業局的樹木分布地圖，僅登錄734棵特定紀念樹木與受保護樹木，而不包含其他非受保護的樹。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214104826-78f01d47f1867b32ab9dd32207dd57a4-mobile.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214104826-78f01d47f1867b32ab9dd32207dd57a4-mobile.png&q=75"></div>
 
 高雄市政府公園處表示，由於樹木普查所需要的人力行政成本龐大，「只能看每年分配多少預算，才能做多少調查。」且公共行道樹除了公園處管理外，還有很多依照土地分屬於水利局、教育局、觀光局等不同單位管理，很難比較整座城市行道樹增減的情況。
 
@@ -1046,7 +1046,7 @@
 
 台北市政府公園處也坦言，樹木調查的資料準確度確實是一大挑戰，出錯與修正幾乎是每天的家常便飯。公園處副總工程司陳俊成說，要維持18萬棵樹木調查就像有18萬個病歷要記載，需要大量的人力成本，每個月要做巡查的更新，但公園處人力有限，很多同仁白天在外面實地工作，晚上常常回辦公室加班登錄資料，即使人員盡力仍會有登載缺漏。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214004751-0006f8e3b0858037b9918a3fa3d5e3d5-mobile.jpg?w=800&ssl=1&quality=75" alt="樹木是生命體，當人們需要綠蔭時也要給予樹木足夠的生長空間、良好的養護資源，水泥叢林裡的樹木才有辦法長大成蔭，否則可能成為隨時都會倒下的風險因子。（攝影／謝佩穎）"></div><p align="center"><em>樹木是生命體，當人們需要綠蔭時也要給予樹木足夠的生長空間、良好的養護資源，水泥叢林裡的樹木才有辦法長大成蔭，否則可能成為隨時都會倒下的風險因子。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214004751-0006f8e3b0858037b9918a3fa3d5e3d5-mobile.jpg&q=75" alt="樹木是生命體，當人們需要綠蔭時也要給予樹木足夠的生長空間、良好的養護資源，水泥叢林裡的樹木才有辦法長大成蔭，否則可能成為隨時都會倒下的風險因子。（攝影／謝佩穎）"></div><p align="center"><em>樹木是生命體，當人們需要綠蔭時也要給予樹木足夠的生長空間、良好的養護資源，水泥叢林裡的樹木才有辦法長大成蔭，否則可能成為隨時都會倒下的風險因子。（攝影／謝佩穎）</em></p>
 
 行道樹的每木逐棵調查列管曠日費時且所費不貲，能依靠其他科技工具輔佐嗎？
 
@@ -1062,15 +1062,15 @@
 
 分析發現台北市都會區的樹冠面積約減少20公頃，其中有11.5公頃是成片減少，例如北投的洲美焚化爐旁農地、國道一號交流道周圍綠地、溪洲河濱公園與元利莊園建案開發等導致的樹冠縮小，而8.7公頃則是小於0.1公頃的零星樹冠面積縮小則散落在市區各地。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214104849-efa55b2c8626149be57bae582210fef1-mobile.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214104849-efa55b2c8626149be57bae582210fef1-mobile.png&q=75"></div>
 
 台中市都會區內的樹冠則減少約8.7公頃，其中成片減少約5公頃，包含北屯台中巨蛋周圍的土地開發及台中文山焚化爐附近的土地利用等；零星樹冠面積則減少約3.7公頃，但也增加約2.7公頃，減少的區域集中在北屯區，而樹冠增加的區域則大多分布在西屯的東海大學、中央公園及旱溪河濱步道。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214104857-a3859e4e441725c13276a3ae999972fa-mobile.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214104857-a3859e4e441725c13276a3ae999972fa-mobile.png&q=75"></div>
 
 高雄市都會區則減少了約35公頃的樹冠面積，有約26.8公頃是成片樹冠的消失，主要集中在前鎮凱旋站、左營世運站、楠梓台積電以及大林蒲南星計畫周邊的土地開發；而市區零星的樹冠縮減約8.4公頃，有60%位在左營及楠梓區，與近年都市擴張的輪廓相符。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214104904-f0b09e8341158f5745808c3c7f98d62e-mobile.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214104904-f0b09e8341158f5745808c3c7f98d62e-mobile.png&q=75"></div>
 
 需要特別留意的是，由於衛星資料容易受到雲層、光線、資料傳輸解析度的影響，3座城市的可辨識範圍約僅有7成，無法代表全區的情況，僅能看出減少的趨勢。沈聖峰認為，這樣的分析方式合理，也可以看出三大都會區都有樹冠縮減的情況，「但不宜放在一起做排名。」
 
@@ -1086,7 +1086,7 @@
 
 沈聖峰說，擴大樹冠的第一步是讓現有的健康樹木繼續安全長大，減少過度修剪與人為干擾， 若有倒伏或死亡風險的樹木則需要專業診斷與處置 ，以免過度移除；要種植新的樹， 不是哪裡有空間就種哪裡 ，而是應優先種在缺乏樹蔭，且高溫、人口密集、步行需求高的路徑。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214015255-0f544d2071ad39c130b72333f32059fc-mobile.jpg?w=800&ssl=1&quality=75" alt="環境部氣候變遷署副署長張根穆表示，為推動國土綠蔭計畫，環境部將會推動都市林專法並設置專責機關，從根本上解決過去多年來都市林各行其是的情況。（攝影／謝佩穎）"></div><p align="center"><em>環境部氣候變遷署副署長張根穆表示，為推動國土綠蔭計畫，環境部將會推動都市林專法並設置專責機關，從根本上解決過去多年來都市林各行其是的情況。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214015255-0f544d2071ad39c130b72333f32059fc-mobile.jpg&q=75" alt="環境部氣候變遷署副署長張根穆表示，為推動國土綠蔭計畫，環境部將會推動都市林專法並設置專責機關，從根本上解決過去多年來都市林各行其是的情況。（攝影／謝佩穎）"></div><p align="center"><em>環境部氣候變遷署副署長張根穆表示，為推動國土綠蔭計畫，環境部將會推動都市林專法並設置專責機關，從根本上解決過去多年來都市林各行其是的情況。（攝影／謝佩穎）</em></p>
 
 張根穆也坦言，過去公部門在推動植樹計畫常常「重植輕養」，以環境部的「 全國空氣品質淨化區 」為例，從1995年開始推動迄今已經30年，累計核定1,787公頃、種植超過206萬棵樹，但僅有40％有被認養，目前也只剩1,224公頃列管，種下的200多萬棵剩下幾棵也不清楚。部分區域成為公園綠地，但有部分區域則荒廢無人管理，還有一些植生區的土地為國防部等其他單位所有，如果原有單位要把土地要回使用、開發，上面種的樹可能也不容易保存。
 
@@ -1102,7 +1102,7 @@
 
 陳鴻楷說，樹木種植、環境改善、健康診斷、風險評估、移除與修剪各自都是專業，如果專業人才不足，光靠規範還是難以實現目標。他指出，從專業人才的培訓認證、標準樹苗的規範、道路工程與建築法規都需要把都市林納入考量進行調整，需要有完整的配套措施，「種樹造林是漫漫長路，我希望政府不要急於一時，能通盤完整地規劃，否則20年後可能又要回來檢討我們是不是種錯了、沒種好，又要再砍掉重來。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214120039-c2c3b7b279990af9ea23de61f504abaf-mobile.jpg?w=800&ssl=1&quality=75" alt="都市林是氣候變遷的解方，但同時也受到極端氣候的威脅，當暴雨、乾旱、寒害、熱浪加劇，都市裡的樹木也愈來愈難維持健康生長。（攝影／謝佩穎）"></div><p align="center"><em>都市林是氣候變遷的解方，但同時也受到極端氣候的威脅，當暴雨、乾旱、寒害、熱浪加劇，都市裡的樹木也愈來愈難維持健康生長。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214120039-c2c3b7b279990af9ea23de61f504abaf-mobile.jpg&q=75" alt="都市林是氣候變遷的解方，但同時也受到極端氣候的威脅，當暴雨、乾旱、寒害、熱浪加劇，都市裡的樹木也愈來愈難維持健康生長。（攝影／謝佩穎）"></div><p align="center"><em>都市林是氣候變遷的解方，但同時也受到極端氣候的威脅，當暴雨、乾旱、寒害、熱浪加劇，都市裡的樹木也愈來愈難維持健康生長。（攝影／謝佩穎）</em></p>
 
 本文分析台北、縣市合併前的原台中市跟原高雄市的樹冠變化方式，是透過歐洲太空總署解析度為10公尺的哨兵2號（Sentinel-2）衛星影像計算。我們參考中研院生物多樣性研究中心研究員沈聖峰的分析方式，選擇2024、2025、2026年，這三年7～9月間的衛星影像，將影像以10公尺乘10公尺為一格分割，每一個城市分割成百萬格以上，接著判斷每一格中是否有樹冠。
 
@@ -1114,7 +1114,7 @@
 
 這個分析方法存在兩項限制，第一項在於衛星影像解析度僅10公尺，且每一格的面積比大多數的樹冠還大，所以較容易偵測大面積的減少，而零星移除或樹冠修剪情形，較不容易偵測，這導致低估樹冠減少值；第二項限制是模型可判斷天數不足3天的區域，會被排除不列入計算，以及衛星影像還存在雲層干擾與高樓陰影等情形，這導致可分析的面積減少。因此最終分析結果的樹冠減少數值為低估值，但2024到2026年的數值變化仍顯示城市樹冠減少。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg?w=800&ssl=1&quality=75" alt="砍樹爭議頻傳，行道樹移除前如何好好說再見？"></div><p align="center"><em>砍樹爭議頻傳，行道樹移除前如何好好說再見？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg&q=75" alt="砍樹爭議頻傳，行道樹移除前如何好好說再見？"></div><p align="center"><em>砍樹爭議頻傳，行道樹移除前如何好好說再見？</em></p>
 
 「如果一棵樹在森林裡倒下，沒有人聽見的話，那它有發出聲音嗎？」近來北市砍樹風波不斷，護樹人士批評市府僅張貼一紙施工公告，缺乏資訊說明與公民參與。樹木倒伏將對人車造成威脅，但在移除之前，如何跟樹好好說再見？
 
@@ -1160,7 +1160,7 @@
 
 那張近似人類的臉，讓我們得以投射被愛的需求、付出愛與照顧的渴望；也看見超越理論模型限制，在母愛創傷中追求幸福的可能。謝謝Punch來到這個世界，用生命教會人類這麼多事，也療癒我們心裡的小孩。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214150349-283e5359a6e421174fe612749bef391c-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年2月19日，日本千葉縣市川市動植物園，未滿7個月大的日本獼猴Punch拖著紅毛猩猩玩偶行走。出生後未獲母猴照顧的Punch由飼育員人工撫養，牠走到哪裡都帶著玩偶媽媽的身影，透過社群媒體引起全球各地民眾關注。（攝影／Kim Kyung-Hoon／Reuters／達志影像）"></div><p align="center"><em>2026年2月19日，日本千葉縣市川市動植物園，未滿7個月大的日本獼猴Punch拖著紅毛猩猩玩偶行走。出生後未獲母猴照顧的Punch由飼育員人工撫養，牠走到哪裡都帶著玩偶媽媽的身影，透過社群媒體引起全球各地民眾關注。（攝影／Kim Kyung-Hoon／Reuters／達志影像）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214150349-283e5359a6e421174fe612749bef391c-mobile.jpg&q=75" alt="2026年2月19日，日本千葉縣市川市動植物園，未滿7個月大的日本獼猴Punch拖著紅毛猩猩玩偶行走。出生後未獲母猴照顧的Punch由飼育員人工撫養，牠走到哪裡都帶著玩偶媽媽的身影，透過社群媒體引起全球各地民眾關注。（攝影／Kim Kyung-Hoon／Reuters／達志影像）"></div><p align="center"><em>2026年2月19日，日本千葉縣市川市動植物園，未滿7個月大的日本獼猴Punch拖著紅毛猩猩玩偶行走。出生後未獲母猴照顧的Punch由飼育員人工撫養，牠走到哪裡都帶著玩偶媽媽的身影，透過社群媒體引起全球各地民眾關注。（攝影／Kim Kyung-Hoon／Reuters／達志影像）</em></p>
 
 12月11日中午，日本千葉縣市川市動植物園 發布消息 ，曾經緊抱IKEA紅毛猩猩玩偶當成代理母親的日本獼猴Punch（パンチ）過世了，牠到哪都帶著玩偶媽媽的依偎身影令世人心疼，透過網路關心牠寂寞身影。
 
@@ -1176,7 +1176,7 @@
 
 然而，Punch的真正母親甚至根本不存在，與其說Punch經歷分離焦慮，人工的奧蘭媽媽更像是安全堡壘。1963年，依附理論的重要奠基者之一、心理學家安斯沃斯（Mary Ainsworth）根據陌生情境實驗提出「安全堡壘」（secure base）的概念：她發現當主要照顧者在場，嬰兒就能長出對世界的好奇，在環境中自在探索，跟外界建立連結和關係，感覺累或需要支持時，再回到安全堡壘充電。或許，紅毛猩猩玩偶就是Punch的安全堡壘──有她的守望，Punch可以試著接近猴群；有她的等待，Punch可以在被拒絕後回來療傷。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214150203-bb17f180477ca7da40bffe1ddf6470e2-mobile.jpg?w=800&ssl=1&quality=75" alt="1958年，美國心理學家哈洛（Harry F. Harlow）對恆河猴進行一系列研究。研究人員分別以鐵絲網和柔軟的絨布製作代理母親（左圖），發現即使由「鐵絲媽媽」提供奶水，幼猴仍花更多時間依偎在「絨布媽媽」身上，受到驚嚇時也會緊抱絨布媽媽（右圖）。（圖片來源／Harry F. Harlow〈The Nature of Love〉1958／Wikimedia Commons／CC0）"></div><p align="center"><em>1958年，美國心理學家哈洛（Harry F. Harlow）對恆河猴進行一系列研究。研究人員分別以鐵絲網和柔軟的絨布製作代理母親（左圖），發現即使由「鐵絲媽媽」提供奶水，幼猴仍花更多時間依偎在「絨布媽媽」身上，受到驚嚇時也會緊抱絨布媽媽（右圖）。（圖片來源／Harry F. Harlow〈The Nature of Love〉1958／Wikimedia Commons／CC0）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214150203-bb17f180477ca7da40bffe1ddf6470e2-mobile.jpg&q=75" alt="1958年，美國心理學家哈洛（Harry F. Harlow）對恆河猴進行一系列研究。研究人員分別以鐵絲網和柔軟的絨布製作代理母親（左圖），發現即使由「鐵絲媽媽」提供奶水，幼猴仍花更多時間依偎在「絨布媽媽」身上，受到驚嚇時也會緊抱絨布媽媽（右圖）。（圖片來源／Harry F. Harlow〈The Nature of Love〉1958／Wikimedia Commons／CC0）"></div><p align="center"><em>1958年，美國心理學家哈洛（Harry F. Harlow）對恆河猴進行一系列研究。研究人員分別以鐵絲網和柔軟的絨布製作代理母親（左圖），發現即使由「鐵絲媽媽」提供奶水，幼猴仍花更多時間依偎在「絨布媽媽」身上，受到驚嚇時也會緊抱絨布媽媽（右圖）。（圖片來源／Harry F. Harlow〈The Nature of Love〉1958／Wikimedia Commons／CC0）</em></p>
 
 每當看見Punch依偎在玩偶懷中的畫面，總讓我想起依附理論的經典實驗。
 
@@ -1198,7 +1198,7 @@
 
 今年1月，Punch被放到猴山加入群體生活，起初他看起來非常焦慮，其他猴子也會霸凌排擠他。大眾相當擔心Punch的處境，也引發動物福祉的討論：對於圈養的動物，園方是否有義務介入去保護其安全？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214145516-1311ab40d6a482fd1a4638a6556ca0a4-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年12月12日，Punch過世隔天，市川市動植物園在猴山前設置獻花台供民眾悼念。（攝影／Noboru Okumura／The Yomiuri Shimbun via AFP）"></div><p align="center"><em>2026年12月12日，Punch過世隔天，市川市動植物園在猴山前設置獻花台供民眾悼念。（攝影／Noboru Okumura／The Yomiuri Shimbun via AFP）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214145516-1311ab40d6a482fd1a4638a6556ca0a4-mobile.jpg&q=75" alt="2026年12月12日，Punch過世隔天，市川市動植物園在猴山前設置獻花台供民眾悼念。（攝影／Noboru Okumura／The Yomiuri Shimbun via AFP）"></div><p align="center"><em>2026年12月12日，Punch過世隔天，市川市動植物園在猴山前設置獻花台供民眾悼念。（攝影／Noboru Okumura／The Yomiuri Shimbun via AFP）</em></p>
 
 一直以來，日本的動物園或水族館經營都面臨外界詬病，缺乏良好照顧導致動物痛苦或孤獨的死亡。Punch的新聞讓動物園湧入累積將近1億日圓（約新台幣2千萬元）的捐款，大家都希望能改善動物生活的整體環境。從動物明星出發，我們也有機會檢視其他動物的權利和處境，甚至是動物園存在的必要性和正當性。
 
@@ -1210,27 +1210,27 @@
 
 謝謝Punch來到這個世界，用生命教會人類這麼多事，也療癒我們心裡的小孩。Punch再見，希望你已經到了能被媽媽溫柔擁抱的地方，做一隻最自在快樂的猴子。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241022145037-161daf6bfc26839d9857119454cb8467-w400.jpg?w=800&ssl=1&quality=75" alt="阿潑／我是福寶的雲端飼養員"></div><p align="center"><em>阿潑／我是福寶的雲端飼養員</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241022145037-161daf6bfc26839d9857119454cb8467-w400.jpg&q=75" alt="阿潑／我是福寶的雲端飼養員"></div><p align="center"><em>阿潑／我是福寶的雲端飼養員</em></p>
 
 原本以為一部「外國熊貓的紀錄片」不太可能有好票房，《再見，福寶》卻在上映首週就創下1,300萬元的成績，台灣也成為此片海外票房最高的國家，飼養員「姜爺爺」更在來台兩天內開了9場見面會。這個數字來自哪裡？我不免好奇。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20190520175450-4e1ca1daf5fdbea0f648660a5e626835-w400.png?w=800&ssl=1&quality=75" alt="真的假的？有奶不一定就是娘？"></div><p align="center"><em>真的假的？有奶不一定就是娘？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20190520175450-4e1ca1daf5fdbea0f648660a5e626835-w400.png&q=75" alt="真的假的？有奶不一定就是娘？"></div><p align="center"><em>真的假的？有奶不一定就是娘？</em></p>
 
 孩子依戀父母，是因為對食物的需求、還是對撫慰的渴望？美國心理學家哈洛用一群猴子做實驗，帶我們看見了「母愛的本質」...
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20190110113157-dd02bf401c3ee60a77704aa30bef33c5-w400.jpg?w=800&ssl=1&quality=75" alt="培理／遍體鱗傷長大的孩子能復原嗎？關鍵在於「打造療癒社群」。（路透社）"></div><p align="center"><em>培理／遍體鱗傷長大的孩子能復原嗎？關鍵在於「打造療癒社群」。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20190110113157-dd02bf401c3ee60a77704aa30bef33c5-w400.jpg&q=75" alt="培理／遍體鱗傷長大的孩子能復原嗎？關鍵在於「打造療癒社群」。（路透社）"></div><p align="center"><em>培理／遍體鱗傷長大的孩子能復原嗎？關鍵在於「打造療癒社群」。（路透社）</em></p>
 
 遭遇虐待與創傷的兒童，最需要健康的社群以緩解幼年時期的痛苦。有些精神科醫師雖然出於好意，但若急著在孩子遭遇創傷後立刻強迫他們「敞開心胸」或「宣洩怒氣」，只會造成反效果。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20160817181548-8be7dd224e6a75630b352ba9819ce562-mobile.jpg?w=800&ssl=1&quality=75" alt="科學觀點：負面的童年經驗如何影響我們_FB_插畫╱詹喬棻"></div><p align="center"><em>科學觀點：負面的童年經驗如何影響我們_FB_插畫╱詹喬棻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20160817181548-8be7dd224e6a75630b352ba9819ce562-mobile.jpg&q=75" alt="科學觀點：負面的童年經驗如何影響我們_FB_插畫╱詹喬棻"></div><p align="center"><em>科學觀點：負面的童年經驗如何影響我們_FB_插畫╱詹喬棻</em></p>
 
 童年時期的負面經歷，也預告了乖舛的成年人生：在社交生活、或身心狀態面臨較高的健康風險，甚至過早死亡。從臨床研究來看，童年創傷會讓成年容易陷入危害身心的癮症，主因是，一般人視為殘害身心的習慣，卻是許多人面對痛苦時的唯一解答，麻痺那些羞於啟齒的感覺與回憶。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230816100757-98095e6386281a936ec89af38c138b72-w400.jpg?w=800&ssl=1&quality=75" alt="與「水豚君」互動的誘人商機背後──逾4成展演場所不合法，動物福利難把關"></div><p align="center"><em>與「水豚君」互動的誘人商機背後──逾4成展演場所不合法，動物福利難把關</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230816100757-98095e6386281a936ec89af38c138b72-w400.jpg&q=75" alt="與「水豚君」互動的誘人商機背後──逾4成展演場所不合法，動物福利難把關"></div><p align="center"><em>與「水豚君」互動的誘人商機背後──逾4成展演場所不合法，動物福利難把關</em></p>
 
 可以餵食、合照，甚至抱抱水豚君，主打零距離互動的動物展演熱潮近年蔓延全台。然而據調查至少4成展演場所未取得許可，動物福利水準堪憂。對此，公部門的執法困境是什麼？消費者可以怎麼做？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230329161749-cea04f4c9ecc2d6ec062d0428a9af95b-w400.jpg?w=800&ssl=1&quality=75" alt="螢幕前的狒狒之死，與暗影下的野保業務"></div><p align="center"><em>螢幕前的狒狒之死，與暗影下的野保業務</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230329161749-cea04f4c9ecc2d6ec062d0428a9af95b-w400.jpg&q=75" alt="螢幕前的狒狒之死，與暗影下的野保業務"></div><p align="center"><em>螢幕前的狒狒之死，與暗影下的野保業務</em></p>
 
 狒狒之死的情節曲折荒謬，引發民眾怒火。這起羅生門凸顯出官員對野生動物的漫不經心，圍捕過程缺乏專業帶隊者，指揮系統混亂，而問題背後是地方政府長期偏重流浪犬業務、經濟動物，人力不足，野生動物業務遭邊緣化⋯⋯
 
@@ -1272,7 +1272,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261207010617-bc1bfa88e3f692ac3d1fa70ab1ea6236-mobile.jpg?w=800&ssl=1&quality=75" alt="單人自由移動式VR作品《雲在兩千米》於北師美術館展出。（攝影／謝佩穎）"></div><p align="center"><em>單人自由移動式VR作品《雲在兩千米》於北師美術館展出。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261207010617-bc1bfa88e3f692ac3d1fa70ab1ea6236-mobile.jpg&q=75" alt="單人自由移動式VR作品《雲在兩千米》於北師美術館展出。（攝影／謝佩穎）"></div><p align="center"><em>單人自由移動式VR作品《雲在兩千米》於北師美術館展出。（攝影／謝佩穎）</em></p>
 
 2019年我曾為《苦雨之地》寫過一篇 書評 ，題為〈另一種時間〉。那時引起我興趣的是小說裡那道「雲端裂縫」，一種近未來的電腦病毒會破解死者的雲端硬碟，把一把「鑰匙」交到某個人手中，讓活著的人得以潛入亡者的過往。我讀到的是一種離開人類中心的時間感：死去的人可以在網路裡續存，生態系統的存續取代個體的生死，成為丈量一切的新單位。那本質上是一則關於「進入另一座不屬於自身的時空」的寓言，進入另一個人的內心。
 
@@ -1280,13 +1280,13 @@
 
 電影是隔著景框的沉浸。觀眾坐在固定的位置，透過一個矩形的畫面看進故事，看得再入迷，人與畫面之間始終隔著一段觀看的距離；景框既是進入想像故事的窗口，也是劃定距離的牆。文學與VR的沉浸，卻讓人彷彿跨越了這段距離。讀小說時，眼前並沒有銀幕，世界在讀者自己的腦中一寸寸搭建起來，讀者不是望著一個畫面，而是身處在想像的世界裡。VR則是透過頭盔，觀者視野所及之處就是世界，敘事與場景隨著觀者身體移動而開展。文學與VR帶來的沉浸因此是身體性的、第一人稱的，從觀者自身的視野與想像裡長出來。也正因為不再受限於固定的景框，文學與VR都是「未完成」的媒介：世界要等讀者的想像、或體驗者的移動完成，否則故事無法開啟。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261207010339-0df3787ddfd6fd7c467c8e570c895346-mobile.png?w=800&ssl=1&quality=75" alt="《雲在兩千米》VR劇照。（劇照提供／公視、行者影像）"></div><p align="center"><em>《雲在兩千米》VR劇照。（劇照提供／公視、行者影像）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261207010339-0df3787ddfd6fd7c467c8e570c895346-mobile.png&q=75" alt="《雲在兩千米》VR劇照。（劇照提供／公視、行者影像）"></div><p align="center"><em>《雲在兩千米》VR劇照。（劇照提供／公視、行者影像）</em></p>
 
 《雲在兩千米》一展與這件VR作品最迷人的地方，是它很凸顯自己的「文學生產機制」。多數改編會努力讓觀眾忘記原著、讓作品自成一體；這件作品卻反其道而行，不斷提醒你：這一切源於文字，源於一個人坐在書桌前的書寫。故事的核心是一位小說家未完的小說，小說家是男主角關的妻子。她在一場無差別殺人事件中喪生，留下一部以雲豹為題的未完成小說。男主角關透過「雲端裂縫」得到亡妻的檔案，為了讀懂、也更靠近妻子，關決定走進大武山，順著她筆下雲豹的蹤跡，一路透過實地探訪，續寫她未竟的故事。
 
 這部小說本身就已是一則關於沉浸慾望的故事：一個男人想要進入亡妻的內心世界，想要藉著住進她所創造的世界，而重新與她相遇。VR作品精巧地藉由書中虛構的「雲端裂縫」設定，將這個裝置在展場裡化成了真實的VR頭盔，這也是為什麼是VR、而非電影，才是這個故事最好的載體：電影只能讓觀者「看見」關走進去，VR卻能讓觀者自己走進去，實踐「走進一部未完成小說」的文學想像。VR裡的關與妻子由真人演員演出，以近乎真身的尺度，出現在你伸手可及的身旁。體驗者不是觀看別人的悲傷，而是位處悲傷的現場。沉浸之所以能承載哀悼，正因為它取消那道安全距離。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261207005939-6f774cb8860a9ccee91a643388d875d5-mobile.jpg?w=800&ssl=1&quality=75" alt="《雲在兩千米》於北師美術館展覽時，展出野生動物研究者姜博仁多年架設自動相機所拍下的影像。（攝影／謝佩穎）"></div><p align="center"><em>《雲在兩千米》於北師美術館展覽時，展出野生動物研究者姜博仁多年架設自動相機所拍下的影像。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261207005939-6f774cb8860a9ccee91a643388d875d5-mobile.jpg&q=75" alt="《雲在兩千米》於北師美術館展覽時，展出野生動物研究者姜博仁多年架設自動相機所拍下的影像。（攝影／謝佩穎）"></div><p align="center"><em>《雲在兩千米》於北師美術館展覽時，展出野生動物研究者姜博仁多年架設自動相機所拍下的影像。（攝影／謝佩穎）</em></p>
 
 《雲在兩千米》作品以大武山的霧林開展故事，這裡是雲豹的國度，魯凱與排灣族的聖域，透過頭盔我走進了那片霧林。VR體驗區設置在地下室的空間，空間本就瀰漫較高的濕氣，加上樹林芬多精的精油，讓觀者可以更加沉浸其中。故事中場景變換流暢、並且不論是角色內心意識流的空間、或是實際山林的空間，都帶給觀者十分完整的體驗感，樹的輪廓在水氣裡浮浮沉沉，腳下是需要自己一步步試探的路；那隻被寫進小說、也曾是牆上那張皮的雲豹，時而在霧的邊緣一閃，時而只留下不確定是否存在的痕跡。
 
@@ -1300,33 +1300,33 @@
 
 值得注意的是，這場考古也揭示了一件事：媒介往往先被想像，才被製造出來。小說裡的「雲端裂縫」，本是一種虛構的媒介，一個用來潛入他人內在風景的取徑，VR作品將這個想像中的媒介作為進入他人記憶的入口。從這個角度看，整座展覽其實就是一場風景媒介的考古：它將「人們如何把大武山變成風景」的一層層地層全都挖出來並置。在展場裡見到的那些測量與再現裝置，連同一旁導演攤開的VR製作文件，正是對於「走進風景」的古老慾望，在不同時間地層裡反覆現身。它們並不是VR的原始前身，彼此沒有高下之分，每一種都是一次「讓風景現身」的方式。只不過測量與繪圖把風景固定成可供觀看的對象，VR則走到另一端，把被觀看的風景轉化為彷彿可以置身其中的地方。當觀者以為自己在看一片森林，其實看見的是人類為了觀看與進入這片森林所發明過的所有裝置，而每一種讓自然現身的方式背後，都有一套觀看的技術與權力。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261207011300-9e04a2ef3038f368de683a18f5e573d3-mobile.jpg?w=800&ssl=1&quality=75" alt="《雲在兩千米》於北師美術館展出時，展覽牆面貼有導演製作VR過程的文件及筆記。（攝影／謝佩穎）"></div><p align="center"><em>《雲在兩千米》於北師美術館展出時，展覽牆面貼有導演製作VR過程的文件及筆記。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261207011300-9e04a2ef3038f368de683a18f5e573d3-mobile.jpg&q=75" alt="《雲在兩千米》於北師美術館展出時，展覽牆面貼有導演製作VR過程的文件及筆記。（攝影／謝佩穎）"></div><p align="center"><em>《雲在兩千米》於北師美術館展出時，展覽牆面貼有導演製作VR過程的文件及筆記。（攝影／謝佩穎）</em></p>
 
 VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世界的觀看方式。不過走進風景本身並不代表就此掙脫了這些技術與權力。今天最普及的「可以走進去的風景」其實是街景地圖，它讓人彷彿漫步在世界任何角落，卻同時是一次對整個地表史無前例的測量與收編。回到最初的問題，我們為什麼如此渴望沉浸？答案或許是人們始終不甘心隔著景框，將萬物看成一幅可供丈量的畫面。但《雲在兩千米》透過強調文學的本源與VR技術提供的感官體驗，將完全進入故事的這份願望，從頭腦的想像延伸到身體的感官實踐。技術讓我們愈來愈能「投入故事」，而這件作品提醒人們，真正值得追問的或許是：我們究竟選擇走進什麼、又身歷其境於怎麼樣的故事？
 
 ※本文為國家文化藝術基金會、文心藝術基金會「現象書寫──視覺藝評專案」贊助。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260824162848-ba2ca76aa7a8a2cff9d9cad330e6f9d0-w400.jpg?w=800&ssl=1&quality=75" alt="從山神、鹿群到雲豹：陳芯宜走了20年，抵達《雲在兩千米》"></div><p align="center"><em>從山神、鹿群到雲豹：陳芯宜走了20年，抵達《雲在兩千米》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260824162848-ba2ca76aa7a8a2cff9d9cad330e6f9d0-w400.jpg&q=75" alt="從山神、鹿群到雲豹：陳芯宜走了20年，抵達《雲在兩千米》"></div><p align="center"><em>從山神、鹿群到雲豹：陳芯宜走了20年，抵達《雲在兩千米》</em></p>
 
 陳芯宜在VR作品裡呈現的一層又一層的世界，成了她探索夢境與現實、過去與現在、生與死之間模糊界線的最佳載體，並在《雲在兩千米》中更加發揚光大。從威尼斯到台北，許多觀眾毫無心理準備地被觸動而流淚，特別是看到那隻明明知道真實並不存在的台灣雲豹，觸動了心底某段傷逝之情⋯⋯
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20190306122917-9e51c7f2afc60254b88621a6b3182914-w400.jpg?w=800&ssl=1&quality=75" alt="謝一麟／台灣山林野地寶可夢——《苦雨之地》"></div><p align="center"><em>謝一麟／台灣山林野地寶可夢——《苦雨之地》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20190306122917-9e51c7f2afc60254b88621a6b3182914-w400.jpg&q=75" alt="謝一麟／台灣山林野地寶可夢——《苦雨之地》"></div><p align="center"><em>謝一麟／台灣山林野地寶可夢——《苦雨之地》</em></p>
 
 過往的「我們」，共同體的想像大多是人類。現在世界各國的想像，已經把山林河川、特殊動植物農作納入「我們」，從人類的風花雪月，擴展到更大的生命共同體範圍。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20221018150235-5bc80f677560de77e0397dbc0980789a-w400.jpg?w=800&ssl=1&quality=75" alt="無法離開的人，露出最有信念的笑容──陳芯宜用VR跨越死亡撫慰生者"></div><p align="center"><em>無法離開的人，露出最有信念的笑容──陳芯宜用VR跨越死亡撫慰生者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20221018150235-5bc80f677560de77e0397dbc0980789a-w400.jpg&q=75" alt="無法離開的人，露出最有信念的笑容──陳芯宜用VR跨越死亡撫慰生者"></div><p align="center"><em>無法離開的人，露出最有信念的笑容──陳芯宜用VR跨越死亡撫慰生者</em></p>
 
 人在面對死亡時的無能與無力，即使重來一次依舊不會有答案。9月甫抱回威尼斯影展「最佳VR體驗獎」的導演陳芯宜，在她兩部VR作品中透過溫暖的結局，期望讓觀眾終究可以試著放下，也希望自己可以放下。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20200122173558-8c56f69c313cd639809d223f2031a3df-w400.jpg?w=800&ssl=1&quality=75" alt="【藝術的無影手系列2】用VR穿越古今藝術──走入流動的郭熙《早春圖》、蘇軾《寒食帖》之間_(攝影/余志偉)"></div><p align="center"><em>【藝術的無影手系列2】用VR穿越古今藝術──走入流動的郭熙《早春圖》、蘇軾《寒食帖》之間_(攝影/余志偉)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200122173558-8c56f69c313cd639809d223f2031a3df-w400.jpg&q=75" alt="【藝術的無影手系列2】用VR穿越古今藝術──走入流動的郭熙《早春圖》、蘇軾《寒食帖》之間_(攝影/余志偉)"></div><p align="center"><em>【藝術的無影手系列2】用VR穿越古今藝術──走入流動的郭熙《早春圖》、蘇軾《寒食帖》之間_(攝影/余志偉)</em></p>
 
 相較傳統博物館或美術館的畫作展覽，VR等新媒體藝術帶來的沉浸式體驗，讓藝術走出高牆，步入人間。VR藝術家如何與VR科技團隊合作？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260514182316-76355d1a112e699bcd2c0ed991069397-w400.jpg?w=800&ssl=1&quality=75" alt="做一個遊戲，玩的人是我自己──專訪2026威尼斯雙年展台灣館藝術家李亦凡"></div><p align="center"><em>做一個遊戲，玩的人是我自己──專訪2026威尼斯雙年展台灣館藝術家李亦凡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260514182316-76355d1a112e699bcd2c0ed991069397-w400.jpg&q=75" alt="做一個遊戲，玩的人是我自己──專訪2026威尼斯雙年展台灣館藝術家李亦凡"></div><p align="center"><em>做一個遊戲，玩的人是我自己──專訪2026威尼斯雙年展台灣館藝術家李亦凡</em></p>
 
 37歲的李亦凡，是歷屆威尼斯雙年展台灣館代表藝術家裡最年輕的。在這個人人都可透過prompt指令讓AI產出圖片影音的時代，他2021年起嘗試「遊戲引擎」改變動畫製作的方式，具有前瞻性和高度技術掌握能力，更與時代開啟對話。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20180616135233-0a0483b0389f2a24bbe232fc0b93a370-w400.jpg?w=800&ssl=1&quality=75" alt="沈柏逸／內在體驗的南方——《南方以南》南迴藝術計畫_黃博志Po-Chih Huang，《夢啟酒》(Dream Inspired Millet Wine) ，2018，尺寸可變，依空間而定，攝影輸出、木板、霓虹燈、地毯 photography 、wood、neon lighting、carpet 4。(攝影/《南方以南》南迴藝術計畫提供)"></div><p align="center"><em>沈柏逸／內在體驗的南方——《南方以南》南迴藝術計畫_黃博志Po-Chih Huang，《夢啟酒》(Dream Inspired Millet Wine) ，2018，尺寸可變，依空間而定，攝影輸出、木板、霓虹燈、地毯 photography 、wood、neon lighting、carpet 4。(攝影/《南方以南》南迴藝術計畫提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180616135233-0a0483b0389f2a24bbe232fc0b93a370-w400.jpg&q=75" alt="沈柏逸／內在體驗的南方——《南方以南》南迴藝術計畫_黃博志Po-Chih Huang，《夢啟酒》(Dream Inspired Millet Wine) ，2018，尺寸可變，依空間而定，攝影輸出、木板、霓虹燈、地毯 photography 、wood、neon lighting、carpet 4。(攝影/《南方以南》南迴藝術計畫提供)"></div><p align="center"><em>沈柏逸／內在體驗的南方——《南方以南》南迴藝術計畫_黃博志Po-Chih Huang，《夢啟酒》(Dream Inspired Millet Wine) ，2018，尺寸可變，依空間而定，攝影輸出、木板、霓虹燈、地毯 photography 、wood、neon lighting、carpet 4。(攝影/《南方以南》南迴藝術計畫提供)</em></p>
 
 近年來，台灣東南部的藝術能量正不斷積累。我們如何想像南方？我們又要如何重新認知藝術的可能？
 
@@ -2944,7 +2944,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 翻譯美國《自主斷食》專書，卻不認同台灣現行部分「斷食善終」作法？神經內科醫師汪漢澄指出，承認病人希望提前結束生命的需求，不代表醫護就能直接參與。從決策能力的專業評估、醫療照護的必要條件，到醫護人員可能面臨的法律風險，他認為台灣仍缺乏完整的討論與保障。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261023084837-76f9d4d4df61823aa714b86a27f783cd-w400.jpg?w=800&ssl=1&quality=75" alt="「我想斷食」之後──走進三組家庭的疑惑、求助與送別"></div><p align="center"><em>「我想斷食」之後──走進三組家庭的疑惑、求助與送別</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261023084837-76f9d4d4df61823aa714b86a27f783cd-w400.jpg&q=75" alt="「我想斷食」之後──走進三組家庭的疑惑、求助與送別"></div><p align="center"><em>「我想斷食」之後──走進三組家庭的疑惑、求助與送別</em></p>
 
 女兒替失能母親選好斷食日期；母親堅持停止飲食，卻在過程中不斷喊痛、喊餓；父親反覆拔除鼻胃管，家人才逐漸理解他的需求。記者走進三組家庭，記錄病人與照顧者在斷食抉擇中的疑惑、掙扎，以及醫療團隊介入後，生命最後一程出現的轉變。
 
@@ -3166,41 +3166,41 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-mobile.jpg?w=800&ssl=1&quality=75" alt="芒草在賽夏族paSta'ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）"></div><p align="center"><em>芒草在賽夏族paSta'ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-mobile.jpg&q=75" alt="芒草在賽夏族paSta'ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）"></div><p align="center"><em>芒草在賽夏族paSta'ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）</em></p>
 
 人口不多的賽夏族，一年間有十餘個大小祭典，其中最重要的即為paSta'ay（音近巴斯達隘，矮靈祭）。祭典的舉辦是為了表達對矮靈的感謝與歉疚。早在正式祭典前一、兩個月的準備期間，賽夏族人便懷著敬畏之心，謹慎遵循繁複的祭儀與禁忌，並將祭典視為與族群共存亡的象徵。
 
 位於新竹縣五峰鄉的賽夏北群，世代生活於泰雅族部落環繞的環境中，長期的接觸與通婚，使泰雅文化深深影響北群賽夏族人的日常生活。在人口與文化影響力相對弱勢的處境下，賽夏族語亦長期處於瀕危狀態。當族人逐漸失去以自身族語與矮靈溝通、連結的能力，語言的流失也成為paSta'ay祭儀傳承乃至整個族群認同的隱憂。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105753-60905fb778e19b10bcdb57f34323ed4d-mobile.jpg?w=800&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div><p align="center"><em>（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105753-60905fb778e19b10bcdb57f34323ed4d-mobile.jpg&q=75" alt="（攝影／謝佩穎）"></div><p align="center"><em>（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105810-238232a14796ba264bab1a0a7fe50a5f-mobile.jpg?w=800&ssl=1&quality=75" alt="臀鈴是祭典中唯一的響器，與族人的歌聲交織，通常由數根竹管或金屬管組成，綴有小圓鏡、鈴鐺等飾物，垂掛在背負者的腰臀間。族人擺動身體，帶動臀鈴相互碰撞，發出清脆聲響。（攝影／謝佩穎）"></div><p align="center"><em>臀鈴是祭典中唯一的響器，與族人的歌聲交織，通常由數根竹管或金屬管組成，綴有小圓鏡、鈴鐺等飾物，垂掛在背負者的腰臀間。族人擺動身體，帶動臀鈴相互碰撞，發出清脆聲響。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105810-238232a14796ba264bab1a0a7fe50a5f-mobile.jpg&q=75" alt="臀鈴是祭典中唯一的響器，與族人的歌聲交織，通常由數根竹管或金屬管組成，綴有小圓鏡、鈴鐺等飾物，垂掛在背負者的腰臀間。族人擺動身體，帶動臀鈴相互碰撞，發出清脆聲響。（攝影／謝佩穎）"></div><p align="center"><em>臀鈴是祭典中唯一的響器，與族人的歌聲交織，通常由數根竹管或金屬管組成，綴有小圓鏡、鈴鐺等飾物，垂掛在背負者的腰臀間。族人擺動身體，帶動臀鈴相互碰撞，發出清脆聲響。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105840-8fc95b18a829fa13f6ba6c54ade3ab3e-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105840-8fc95b18a829fa13f6ba6c54ade3ab3e-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105919-fde9a34f230569d8c0ed4975c039fff6-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105919-fde9a34f230569d8c0ed4975c039fff6-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105940-8794b41ea75feae4b9626fa08b2d48a7-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105940-8794b41ea75feae4b9626fa08b2d48a7-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210111920-9bf2f7ad9027b7deae2eafc5c3aa42c7-mobile.jpg?w=800&ssl=1&quality=45" alt="北群五峰的十年大祭，由夏家負責背負sinaton（大祭旗）。祭典中，胡姓、章姓族人協助扶旗，每隔兩小時左右會進祭場繞場。（攝影／謝佩穎）"></div><p align="center"><em>北群五峰的十年大祭，由夏家負責背負sinaton（大祭旗）。祭典中，胡姓、章姓族人協助扶旗，每隔兩小時左右會進祭場繞場。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210111920-9bf2f7ad9027b7deae2eafc5c3aa42c7-mobile.jpg&q=50" alt="北群五峰的十年大祭，由夏家負責背負sinaton（大祭旗）。祭典中，胡姓、章姓族人協助扶旗，每隔兩小時左右會進祭場繞場。（攝影／謝佩穎）"></div><p align="center"><em>北群五峰的十年大祭，由夏家負責背負sinaton（大祭旗）。祭典中，胡姓、章姓族人協助扶旗，每隔兩小時左右會進祭場繞場。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112105-6934978016ba06c83293785e7daf03fe-mobile.jpg?w=800&ssl=1&quality=75" alt="肩旗（kilakil）呈倒扇形，南群的肩旗則為長形。旗面寫有家族姓氏，通常綴有鈴鐺與色彩鮮豔的飾物。各姓氏的壯丁扛著肩旗，全程踏著微微跳動的步伐，讓旗身持續搖晃，以此娛樂停留在旗上、觀看祭典的ta'ay（矮靈）。（攝影／謝佩穎）"></div><p align="center"><em>肩旗（kilakil）呈倒扇形，南群的肩旗則為長形。旗面寫有家族姓氏，通常綴有鈴鐺與色彩鮮豔的飾物。各姓氏的壯丁扛著肩旗，全程踏著微微跳動的步伐，讓旗身持續搖晃，以此娛樂停留在旗上、觀看祭典的ta'ay（矮靈）。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112105-6934978016ba06c83293785e7daf03fe-mobile.jpg&q=75" alt="肩旗（kilakil）呈倒扇形，南群的肩旗則為長形。旗面寫有家族姓氏，通常綴有鈴鐺與色彩鮮豔的飾物。各姓氏的壯丁扛著肩旗，全程踏著微微跳動的步伐，讓旗身持續搖晃，以此娛樂停留在旗上、觀看祭典的ta'ay（矮靈）。（攝影／謝佩穎）"></div><p align="center"><em>肩旗（kilakil）呈倒扇形，南群的肩旗則為長形。旗面寫有家族姓氏，通常綴有鈴鐺與色彩鮮豔的飾物。各姓氏的壯丁扛著肩旗，全程踏著微微跳動的步伐，讓旗身持續搖晃，以此娛樂停留在旗上、觀看祭典的ta'ay（矮靈）。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112124-4879656e966e4adb50fe33234efcd014-mobile.jpg?w=800&ssl=1&quality=75" alt="祭典的參加者須先前往祭屋，由朱家族人協助在身上繫上芒草，讓ta'ay（矮靈）辨識出是「自己人」。圖為族人將事先摘好的芒草帶入祭屋。（攝影／謝佩穎）"></div><p align="center"><em>祭典的參加者須先前往祭屋，由朱家族人協助在身上繫上芒草，讓ta'ay（矮靈）辨識出是「自己人」。圖為族人將事先摘好的芒草帶入祭屋。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112124-4879656e966e4adb50fe33234efcd014-mobile.jpg&q=75" alt="祭典的參加者須先前往祭屋，由朱家族人協助在身上繫上芒草，讓ta'ay（矮靈）辨識出是「自己人」。圖為族人將事先摘好的芒草帶入祭屋。（攝影／謝佩穎）"></div><p align="center"><em>祭典的參加者須先前往祭屋，由朱家族人協助在身上繫上芒草，讓ta'ay（矮靈）辨識出是「自己人」。圖為族人將事先摘好的芒草帶入祭屋。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112140-763aa0b0c5d3fc9673adb3f142ba56c7-mobile.jpg?w=800&ssl=1&quality=75" alt="祭儀第二天午夜零時，朱姓總主祭（前中）與趙姓頭目（後中）率領各姓氏爐主走到祭場中央，面向東方祭告矮靈並訓勉族人。（攝影／謝佩穎）"></div><p align="center"><em>祭儀第二天午夜零時，朱姓總主祭（前中）與趙姓頭目（後中）率領各姓氏爐主走到祭場中央，面向東方祭告矮靈並訓勉族人。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112140-763aa0b0c5d3fc9673adb3f142ba56c7-mobile.jpg&q=75" alt="祭儀第二天午夜零時，朱姓總主祭（前中）與趙姓頭目（後中）率領各姓氏爐主走到祭場中央，面向東方祭告矮靈並訓勉族人。（攝影／謝佩穎）"></div><p align="center"><em>祭儀第二天午夜零時，朱姓總主祭（前中）與趙姓頭目（後中）率領各姓氏爐主走到祭場中央，面向東方祭告矮靈並訓勉族人。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112734-c04ea8d7506afce5125a42b0b457065f-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112734-c04ea8d7506afce5125a42b0b457065f-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112316-0676604a0cba48ef2ccc40f009796924-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112316-0676604a0cba48ef2ccc40f009796924-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112507-eb86572907b6a4233b50c463735cd3de-mobile.jpg?w=800&ssl=1&quality=75" alt="族人衝上前撿拾斷梢往東方丟棄，藉此取得矮靈的祝福。（攝影／謝佩穎）"></div><p align="center"><em>族人衝上前撿拾斷梢往東方丟棄，藉此取得矮靈的祝福。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112507-eb86572907b6a4233b50c463735cd3de-mobile.jpg&q=75" alt="族人衝上前撿拾斷梢往東方丟棄，藉此取得矮靈的祝福。（攝影／謝佩穎）"></div><p align="center"><em>族人衝上前撿拾斷梢往東方丟棄，藉此取得矮靈的祝福。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112442-500dca09941906812def451e034ca3a6-mobile.jpg?w=800&ssl=1&quality=75" alt="男性族人躍起抓取繫在台灣赤楊木上的芒草結，相傳抓到的人能沾得福氣。（攝影／謝佩穎）"></div><p align="center"><em>男性族人躍起抓取繫在台灣赤楊木上的芒草結，相傳抓到的人能沾得福氣。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112442-500dca09941906812def451e034ca3a6-mobile.jpg&q=75" alt="男性族人躍起抓取繫在台灣赤楊木上的芒草結，相傳抓到的人能沾得福氣。（攝影／謝佩穎）"></div><p align="center"><em>男性族人躍起抓取繫在台灣赤楊木上的芒草結，相傳抓到的人能沾得福氣。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112417-1af2425dde39298b5e4630229026be3e-mobile.jpg?w=800&ssl=1&quality=75" alt="象徵矮人休憩的樹木架橋固定後，由族人用力抖動支架直到樹梢斷裂，重現矮人墜落場景。（攝影／謝佩穎）"></div><p align="center"><em>象徵矮人休憩的樹木架橋固定後，由族人用力抖動支架直到樹梢斷裂，重現矮人墜落場景。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112417-1af2425dde39298b5e4630229026be3e-mobile.jpg&q=75" alt="象徵矮人休憩的樹木架橋固定後，由族人用力抖動支架直到樹梢斷裂，重現矮人墜落場景。（攝影／謝佩穎）"></div><p align="center"><em>象徵矮人休憩的樹木架橋固定後，由族人用力抖動支架直到樹梢斷裂，重現矮人墜落場景。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112355-9c3e0b2e061261b090b25bfc1fe17e13-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112355-9c3e0b2e061261b090b25bfc1fe17e13-mobile.jpg&q=75"></div>
 
 在尚未建立族語書寫系統、也沒有電子設備協助記錄祭歌與祭儀的年代，族人仰賴口耳相傳與百年來不曾間斷的身體實踐，將paSta'ay所蘊藏的文化意涵一代代傳承至今。然而，如今年輕族人多半在外工作、生活，留在部落者不多，能夠抽出時間返家參與練唱或協助其他祭典事宜，已屬難得。
 
@@ -3208,51 +3208,51 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 祭典結束後，賽夏年輕一代盡情釋放壓力。那些看似無所顧忌的笑鬧與玩樂，仍折射出恐懼、擔憂、不甘、釋然、承擔與希望等交織的情緒，泛著微微的光芒，在彼此身上相互映照。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112540-072b5791676ed5261f6187264f193ed5-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112540-072b5791676ed5261f6187264f193ed5-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112559-f95128721a87012a62b3d85256b23418-mobile.jpg?w=800&ssl=1&quality=75" alt="2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行'a'iyalaeho:（河邊會談）。依照paSta'ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）"></div><p align="center"><em>2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行'a'iyalaeho:（河邊會談）。依照paSta'ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112559-f95128721a87012a62b3d85256b23418-mobile.jpg&q=75" alt="2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行'a'iyalaeho:（河邊會談）。依照paSta'ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）"></div><p align="center"><em>2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行'a'iyalaeho:（河邊會談）。依照paSta'ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112619-a3a715c54de5a7a3c62de79b934ee82d-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112619-a3a715c54de5a7a3c62de79b934ee82d-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112849-0fc6998f1089227053c75dc395ecbaf5-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112849-0fc6998f1089227053c75dc395ecbaf5-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113602-d3494b7072526c901f0de79be4e04efb-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113602-d3494b7072526c901f0de79be4e04efb-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112832-615b25f7a5b256b9070c5e4371e73911-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112832-615b25f7a5b256b9070c5e4371e73911-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261212101058-04d1729e78f5fbbc4727436d52c0ea0f-mobile.jpg?w=800&ssl=1&quality=75" alt="祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta'ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）"></div><p align="center"><em>祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta'ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261212101058-04d1729e78f5fbbc4727436d52c0ea0f-mobile.jpg&q=75" alt="祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta'ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）"></div><p align="center"><em>祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta'ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112920-f41f3bc401a630ddbd0cb73d356dd13a-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112920-f41f3bc401a630ddbd0cb73d356dd13a-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112940-8ceebe2beb7dc0c42cda20ed71ab99a9-mobile.jpg?w=800&ssl=1&quality=75" alt="河邊送靈儀式後，族人終於卸下壓力。青年們以樹枝、空酒瓶及紙板製作簡易的「肩旗」，戲仿祭典中的儀式，以輕鬆玩鬧的方式，重現祭歌與祭舞。（攝影／謝佩穎）"></div><p align="center"><em>河邊送靈儀式後，族人終於卸下壓力。青年們以樹枝、空酒瓶及紙板製作簡易的「肩旗」，戲仿祭典中的儀式，以輕鬆玩鬧的方式，重現祭歌與祭舞。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112940-8ceebe2beb7dc0c42cda20ed71ab99a9-mobile.jpg&q=75" alt="河邊送靈儀式後，族人終於卸下壓力。青年們以樹枝、空酒瓶及紙板製作簡易的「肩旗」，戲仿祭典中的儀式，以輕鬆玩鬧的方式，重現祭歌與祭舞。（攝影／謝佩穎）"></div><p align="center"><em>河邊送靈儀式後，族人終於卸下壓力。青年們以樹枝、空酒瓶及紙板製作簡易的「肩旗」，戲仿祭典中的儀式，以輕鬆玩鬧的方式，重現祭歌與祭舞。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113000-c12540fc902f37d1c08b65c1d85ad123-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113000-c12540fc902f37d1c08b65c1d85ad123-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113015-aaac431fef08d5669c75097f6afd3629-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113015-aaac431fef08d5669c75097f6afd3629-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113029-e7bc9be854e755cc66b2051af1c0a316-mobile.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113029-e7bc9be854e755cc66b2051af1c0a316-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg?w=800&ssl=1&quality=75" alt="走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg&q=75" alt="走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定</em></p>
 
 記者隨著《矮人祭之歌》數位修復版放映，走進位於新竹縣五峰鄉原拍攝地的賽夏矮靈祭場。恰逢十年大祭，我們從祭典的準備期、河邊會議、練歌現場、祭場，最後隨著族人抵達溪邊完成河邊送靈儀式，感受到矮人與賽夏人的約定，百年來根深蒂固。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210104200-d6a14c9b5ce48ecbae590e266b13d4f4-w400.jpg?w=800&ssl=1&quality=75" alt="40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化"></div><p align="center"><em>40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210104200-d6a14c9b5ce48ecbae590e266b13d4f4-w400.jpg&q=75" alt="40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化"></div><p align="center"><em>40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化</em></p>
 
 今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230131144600-af3379e30de71062ab6252de3fad4d36-w400.jpg?w=800&ssl=1&quality=75" alt="重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路"></div><p align="center"><em>重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230131144600-af3379e30de71062ab6252de3fad4d36-w400.jpg&q=75" alt="重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路"></div><p align="center"><em>重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路</em></p>
 
 2022年，苗栗南庄首度出現賽夏族人組成的林業合作社，承包林務局伐木業務，寫下台灣林業史新頁──其中還包含曾參與盜伐的山老鼠。歷經近80年與林務局的對立、和解，原住民終以主角身分抬頭挺胸走進森林。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240828151927-e4700943d84a05b0de8d5af24980ee29-w400.jpg?w=800&ssl=1&quality=75" alt="走入日常祭儀的「土坂時間」：擺脫觀光凝視的部落文化展現，如何成為可能？"></div><p align="center"><em>走入日常祭儀的「土坂時間」：擺脫觀光凝視的部落文化展現，如何成為可能？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240828151927-e4700943d84a05b0de8d5af24980ee29-w400.jpg&q=75" alt="走入日常祭儀的「土坂時間」：擺脫觀光凝視的部落文化展現，如何成為可能？"></div><p align="center"><em>走入日常祭儀的「土坂時間」：擺脫觀光凝視的部落文化展現，如何成為可能？</em></p>
 
 在東部振興觀光的討論聲中，位處南迴、沒有大山大水的土坂部落，試著跳脫觀光客的凝視，讓族人在小米收穫祭述說自己的故事。觀光客不再只是遙遠的他者，而是日常祭儀的一分子、部落文化傳播的生力軍。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240828150637-03bc5bb88811d9c1158e6a3d6c5ab559-w400.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240828150637-03bc5bb88811d9c1158e6a3d6c5ab559-w400.jpg&q=75"></div>
 
 有別於許多地方導覽員都是地方耆老，土坂部落見學之旅團隊大膽讓部落高中生、大學生成為引路人，介紹偷跑去喝酒睡覺的小角落，分享自己的夢想、失落和驕傲。這樣的交流讓部落新生代能被看見、也看見更多未來可能⋯⋯
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240813145910-855e7f89906c41d79ca1845d92d87869-w400.JPG?w=800&ssl=1&quality=75" alt="林潤華／重返人間的鬼魅──讀《噤聲之界：北臺灣客庄與原民的百年纏結和對話》"></div><p align="center"><em>林潤華／重返人間的鬼魅──讀《噤聲之界：北臺灣客庄與原民的百年纏結和對話》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240813145910-855e7f89906c41d79ca1845d92d87869-w400.JPG&q=75" alt="林潤華／重返人間的鬼魅──讀《噤聲之界：北臺灣客庄與原民的百年纏結和對話》"></div><p align="center"><em>林潤華／重返人間的鬼魅──讀《噤聲之界：北臺灣客庄與原民的百年纏結和對話》</em></p>
 
 《噤聲之界》作者梁廷毓梳理自身家族、乃至北台灣許多漢人／客家移民開墾史的佚失片段，其中，「無頭祖先」便是帶領讀者進入家族史乃至於族群衝突歷史的楔子，「靈異傳說」讓歷史小人物也能藉魂發聲⋯⋯
 

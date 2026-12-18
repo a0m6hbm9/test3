@@ -16,7 +16,7 @@
 
 這宗命案引發的公憤遠遠超出紐約，促使市政府官員宣布新措施，旨在改善地鐵安全。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pttg8h.jpg.webp?w=800&ssl=1&quality=75" alt="音頻加註文字， 拆解梁傑財遇襲案新公佈監控畫面"></div><p align="center"><em>音頻加註文字， 拆解梁傑財遇襲案新公佈監控畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pttg8h.jpg.webp&q=75" alt="音頻加註文字， 拆解梁傑財遇襲案新公佈監控畫面"></div><p align="center"><em>音頻加註文字， 拆解梁傑財遇襲案新公佈監控畫面</em></p>
 
 布魯克林家事法庭法官雷米·拉姆瑟—厄舍（Raymi Ramseur-Usher）星期四（12月17日）下令將少女交由母親監護，並要求她在家接受教育。
 
@@ -40,7 +40,7 @@
 
 據哥倫比亞廣播公司（CBS）報導，少女的律師辯稱，作出攻擊行為的「不只是孩子們」，而且「梁先生一次又一次令事態升級」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps8brs.jpg.webp?w=800&ssl=1&quality=75" alt="音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」</em></p>
 
 梁傑財的表弟吳繼明（Jimmy Wu）形容這名中國移民是「一名勤奮工作的廚師、慈愛的父親、盡責的丈夫，以及有責任感的兒子」。
 
@@ -66,7 +66,7 @@
 
 中國的《三角洲行動》玩家付費聘請非洲年輕玩家，代替他們完成遊戲中枯燥乏味的部分。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2d3a/live/3bbbb5b0-f429-11f1-8195-9b194497d3ab.png.webp?w=800&ssl=1&quality=75" alt="肯尼亞一群年輕男子圍坐在白色桌子旁，使用手機或手提電腦玩遊戲。"></div><p align="center"><em>肯尼亞一群年輕男子圍坐在白色桌子旁，使用手機或手提電腦玩遊戲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2d3a%2Flive%2F3bbbb5b0-f429-11f1-8195-9b194497d3ab.png.webp&q=75" alt="肯尼亞一群年輕男子圍坐在白色桌子旁，使用手機或手提電腦玩遊戲。"></div><p align="center"><em>肯尼亞一群年輕男子圍坐在白色桌子旁，使用手機或手提電腦玩遊戲。</em></p>
 
 警告：本文包含部分讀者可能感到冒犯的內容。
 
@@ -86,7 +86,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/46ed/live/852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=75" alt="一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75" alt="一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
 圖像加註文字， 羅伯特·伊薩博克是肯尼亞大學生和玩家，他說他白天上課，晚上打遊戲，收入可觀。
 
@@ -102,11 +102,11 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 過去，面向中國玩家的代跑刀業務大多設在中國境內。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/de30/live/0b4bd940-f42a-11f1-a177-cdd300155b36.png.webp?w=800&ssl=1&quality=75" alt="特寫鏡頭顯示，一雙手握着手機，部分手指套着黑色遊戲指套。手機螢幕上顯示《三角洲行動》的遊戲畫面，一名玩家正望向一條種有棕櫚樹的街道。"></div><p align="center"><em>特寫鏡頭顯示，一雙手握着手機，部分手指套着黑色遊戲指套。手機螢幕上顯示《三角洲行動》的遊戲畫面，一名玩家正望向一條種有棕櫚樹的街道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde30%2Flive%2F0b4bd940-f42a-11f1-a177-cdd300155b36.png.webp&q=75" alt="特寫鏡頭顯示，一雙手握着手機，部分手指套着黑色遊戲指套。手機螢幕上顯示《三角洲行動》的遊戲畫面，一名玩家正望向一條種有棕櫚樹的街道。"></div><p align="center"><em>特寫鏡頭顯示，一雙手握着手機，部分手指套着黑色遊戲指套。手機螢幕上顯示《三角洲行動》的遊戲畫面，一名玩家正望向一條種有棕櫚樹的街道。</em></p>
 
 圖像加註文字， 肯尼亞的遊戲玩家受僱為中國的《三角洲行動》玩家搜集武器和護甲。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pttggw.jpg.webp?w=800&ssl=1&quality=75" alt="音頻加註文字， 中國玩家僱傭非洲年輕人成為遊戲代練？"></div><p align="center"><em>音頻加註文字， 中國玩家僱傭非洲年輕人成為遊戲代練？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pttggw.jpg.webp&q=75" alt="音頻加註文字， 中國玩家僱傭非洲年輕人成為遊戲代練？"></div><p align="center"><em>音頻加註文字， 中國玩家僱傭非洲年輕人成為遊戲代練？</em></p>
 
 內羅畢遊戲工作室的老闆郭鵬表示，他去年在中國創辦了第一家跑刀工作室，但面臨極其激烈的競爭。
 
@@ -120,7 +120,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 後來，他以一家機械設備供應公司高管的身份移居肯尼亞，才意識到可以在當地設立跑刀工作室，按當地薪資水平聘請員工，從而以更低的價格與中國同行競爭。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c8bb/live/66ab6fc0-f9ee-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75" alt="一名短髮男子身穿白色上衣及黑色外套，在建築工地自拍。身後有大型鑽孔機械設備，左側一名戴黃色安全帽的工人坐在泥土堆旁。"></div><p align="center"><em>一名短髮男子身穿白色上衣及黑色外套，在建築工地自拍。身後有大型鑽孔機械設備，左側一名戴黃色安全帽的工人坐在泥土堆旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc8bb%2Flive%2F66ab6fc0-f9ee-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="一名短髮男子身穿白色上衣及黑色外套，在建築工地自拍。身後有大型鑽孔機械設備，左側一名戴黃色安全帽的工人坐在泥土堆旁。"></div><p align="center"><em>一名短髮男子身穿白色上衣及黑色外套，在建築工地自拍。身後有大型鑽孔機械設備，左側一名戴黃色安全帽的工人坐在泥土堆旁。</em></p>
 
 圖像加註文字， 遊戲工作室老闆郭鵬說，肯尼亞的人力成本比中國的低10%到20%。
 
@@ -146,7 +146,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 「隨着年紀增長，我將無法再與這些年輕人競爭，所以我預計自己未來五年還會繼續做這份工作。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/967b/live/af9a2000-fa2a-11f1-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=1" alt="一張非洲熱力地圖，顯示哪些國家曾有中國企業經營「跑刀」業務，包括安哥拉、剛果布、埃塞俄比亞、肯尼亞、馬達加斯加、莫桑比克、尼日利亞、盧旺達及烏干達。其中馬達加斯加的相關企業數量最多，其次是尼日利亞。"></div><p align="center"><em>一張非洲熱力地圖，顯示哪些國家曾有中國企業經營「跑刀」業務，包括安哥拉、剛果布、埃塞俄比亞、肯尼亞、馬達加斯加、莫桑比克、尼日利亞、盧旺達及烏干達。其中馬達加斯加的相關企業數量最多，其次是尼日利亞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F967b%2Flive%2Faf9a2000-fa2a-11f1-b462-6bbda1ac84cb.png.webp&q=75" alt="一張非洲熱力地圖，顯示哪些國家曾有中國企業經營「跑刀」業務，包括安哥拉、剛果布、埃塞俄比亞、肯尼亞、馬達加斯加、莫桑比克、尼日利亞、盧旺達及烏干達。其中馬達加斯加的相關企業數量最多，其次是尼日利亞。"></div><p align="center"><em>一張非洲熱力地圖，顯示哪些國家曾有中國企業經營「跑刀」業務，包括安哥拉、剛果布、埃塞俄比亞、肯尼亞、馬達加斯加、莫桑比克、尼日利亞、盧旺達及烏干達。其中馬達加斯加的相關企業數量最多，其次是尼日利亞。</em></p>
 
 贊比亞音樂人兼內容創作者韋維·盧（Wavey Lu）曾在首都盧薩卡的一家中國跑刀工作室工作。他表示，自己最初是一名跑刀玩家，後來獲晉升，負責培訓新員工如何玩這款遊戲。
 
@@ -174,7 +174,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 郭鵬表示，他看到過很多這類內容，並認為在中國經濟停滯、其他工作室競爭激烈的背景下，發布這些影片的人是試圖藉此招攬生意。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f4d6/live/ac72b9a0-f96c-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75" alt="兩名身穿黑色上衣、戴着眼鏡的人圍着另一名戴太陽眼鏡、正準備將雞蛋打進口中的人。他們的臉部均已經過模糊處理。"></div><p align="center"><em>兩名身穿黑色上衣、戴着眼鏡的人圍着另一名戴太陽眼鏡、正準備將雞蛋打進口中的人。他們的臉部均已經過模糊處理。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff4d6%2Flive%2Fac72b9a0-f96c-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="兩名身穿黑色上衣、戴着眼鏡的人圍着另一名戴太陽眼鏡、正準備將雞蛋打進口中的人。他們的臉部均已經過模糊處理。"></div><p align="center"><em>兩名身穿黑色上衣、戴着眼鏡的人圍着另一名戴太陽眼鏡、正準備將雞蛋打進口中的人。他們的臉部均已經過模糊處理。</em></p>
 
 圖像加註文字， 部分工作室在社交媒體上發布影片，展示員工因表現「不達標」而受到懲罰。圖中一名員工被迫吃生雞蛋。
 
@@ -282,7 +282,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 與此同時，特朗普的黨友在立法監督上一直輕描淡寫。當政府官員出席國會委員會作證時，他們通常可以指望共和黨多數給予友善接待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 在參議院銀行委員會的聽證會上，商務部長霍華德·盧特尼克（Howard Lutnick）——特朗普最親密的朋友與盟友之一——因美國先進電腦晶片出口政策，遭到民主黨與共和黨兩黨議員嚴加詰問。
 
@@ -332,7 +332,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 美國人口普查局最新數據顯示，白宮打壓移民的12個月期間，美人口成長率創有紀錄以來最低，出境人數首度超越入境。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3a51/live/7667c650-fa31-11f1-b7e9-fba478f7680d.jpg.webp?w=800&ssl=1&quality=75" alt="紐約曼哈頓時代廣場附近，行人正在過馬路"></div><p align="center"><em>紐約曼哈頓時代廣場附近，行人正在過馬路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a51%2Flive%2F7667c650-fa31-11f1-b7e9-fba478f7680d.jpg.webp&q=75" alt="紐約曼哈頓時代廣場附近，行人正在過馬路"></div><p align="center"><em>紐約曼哈頓時代廣場附近，行人正在過馬路</em></p>
 
 美國人口增長率降至有紀錄以來最低水平，離開美國的人數超過入境人數。
 
@@ -372,7 +372,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 「學生簽證、常規綠卡審批、以就業為基礎的簽證計畫——農業除外——全都下滑，」華生強調「這是非常重要的部分。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0kdjml2.jpg.webp?w=800&ssl=1&quality=75" alt="音頻加註文字， 「遣返」陰影下，紐約唐人街的中國走線客"></div><p align="center"><em>音頻加註文字， 「遣返」陰影下，紐約唐人街的中國走線客</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0kdjml2.jpg.webp&q=75" alt="音頻加註文字， 「遣返」陰影下，紐約唐人街的中國走線客"></div><p align="center"><em>音頻加註文字， 「遣返」陰影下，紐約唐人街的中國走線客</em></p>
 
 布魯金斯學會人口學家威廉·弗雷（William Frey）指出，他對已有17個州加上華盛頓特區面臨人口下降感到震驚。
 
@@ -406,7 +406,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 英國首相公布十年計劃：廢上議院改民選參議院、限制兒童手機、大舉興建社會住宅、免費巴士與能源公有化，誓言讓英國重拾方向。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5f40/live/d0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 圖像加註文字， 首相在東倫敦發表講話，闡述了他的十年計劃，隨後向議會提交了一份聲明。
 
@@ -418,7 +418,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 這份全面計劃涵蓋多個領域，以下是部分重點新措施：
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c2ff/live/3a352490-f9ee-11f1-9917-b31f8f8e7b3b.png.webp?w=800&ssl=1&quality=75" alt="一張房屋建造過程的照片，照片中一名鷹架工人正在屋頂上鋪瓦。"></div><p align="center"><em>一張房屋建造過程的照片，照片中一名鷹架工人正在屋頂上鋪瓦。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc2ff%2Flive%2F3a352490-f9ee-11f1-9917-b31f8f8e7b3b.png.webp&q=75" alt="一張房屋建造過程的照片，照片中一名鷹架工人正在屋頂上鋪瓦。"></div><p align="center"><em>一張房屋建造過程的照片，照片中一名鷹架工人正在屋頂上鋪瓦。</em></p>
 
 圖像加註文字， 這項為期十年的計畫包括投入600億英鎊用於建造公屋。
 
@@ -436,7 +436,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 許多人表示，在沒有對食物的強烈渴望下，他們的重心便轉向了家庭；但也有人坦言，若聖誕節少了盡情享樂的環節，感覺會有些奇怪。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a243/live/5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75" alt="聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。"></div><p align="center"><em>聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa243%2Flive%2F5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。"></div><p align="center"><em>聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。</em></p>
 
 對愈來愈多服用「猛健樂」（Mounjaro；滿健樂）和「週纖達」（Wegovy）等減重藥物的人來說，今年這個充滿美食的節日季節將會大不相同。
 
@@ -456,7 +456,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 尼克表示，他會選擇喝健怡可樂，而在飲食方面，他只有一項原則：「我不會告訴自己甚麼都不能吃，因為這樣反而會令你更想吃。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f23e/live/0c0b1e60-f329-11f1-be71-e7f20e05de79.jpg.webp?w=800&ssl=1&quality=75" alt="一名留著鬍子、穿著灰色上衣的男子直視著鏡頭。"></div><p align="center"><em>一名留著鬍子、穿著灰色上衣的男子直視著鏡頭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff23e%2Flive%2F0c0b1e60-f329-11f1-be71-e7f20e05de79.jpg.webp&q=75" alt="一名留著鬍子、穿著灰色上衣的男子直視著鏡頭。"></div><p align="center"><em>一名留著鬍子、穿著灰色上衣的男子直視著鏡頭。</em></p>
 
 圖像加註文字， 今年聖誕節，食物在尼克·夏農腦海中佔據的空間少了很多。
 
@@ -474,7 +474,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 她說：「你必須學會與食物和平共處，因為說到底，總會有生日、周年紀念日、復活節、聖誕節，還有每個周末需要應對。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d3a7/live/30f0b880-f3d2-11f1-b3ea-7d6e4c523b25.jpg.webp?w=800&ssl=1&quality=75" alt="艾瑪留著長長的棕色頭髮，穿著棕色上衣，臉上化著妝，正對著鏡頭微笑。"></div><p align="center"><em>艾瑪留著長長的棕色頭髮，穿著棕色上衣，臉上化著妝，正對著鏡頭微笑。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3a7%2Flive%2F30f0b880-f3d2-11f1-b3ea-7d6e4c523b25.jpg.webp&q=75" alt="艾瑪留著長長的棕色頭髮，穿著棕色上衣，臉上化著妝，正對著鏡頭微笑。"></div><p align="center"><em>艾瑪留著長長的棕色頭髮，穿著棕色上衣，臉上化著妝，正對著鏡頭微笑。</em></p>
 
 圖像加註文字， 減重教練艾瑪·霍爾茲沃思表示，聖誕節其實是改善你與食物之間關係的絕佳時機。
 
@@ -502,7 +502,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 斯圖爾特的研究發現，許多使用減重藥物的人選擇不向他人透露，因為他們擔心受到負面評論或批判，又或者歸根究柢，這屬於個人健康私事。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2c00/live/c9666720-f32f-11f1-bdf3-0bcad70d3196.jpg.webp?w=800&ssl=1&quality=75" alt="健康心理學家莎拉-珍·斯圖爾特戴著細框眼鏡。她單手托著臉頰，對著鏡頭微笑。她身穿米白色的毛衣，頸間戴著一條項鍊。"></div><p align="center"><em>健康心理學家莎拉-珍·斯圖爾特戴著細框眼鏡。她單手托著臉頰，對著鏡頭微笑。她身穿米白色的毛衣，頸間戴著一條項鍊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c00%2Flive%2Fc9666720-f32f-11f1-bdf3-0bcad70d3196.jpg.webp&q=75" alt="健康心理學家莎拉-珍·斯圖爾特戴著細框眼鏡。她單手托著臉頰，對著鏡頭微笑。她身穿米白色的毛衣，頸間戴著一條項鍊。"></div><p align="center"><em>健康心理學家莎拉-珍·斯圖爾特戴著細框眼鏡。她單手托著臉頰，對著鏡頭微笑。她身穿米白色的毛衣，頸間戴著一條項鍊。</em></p>
 
 圖像加註文字， 莎拉-珍·斯圖爾特建議，如果有人不想談論自己的減重話題，請給予尊重。
 
@@ -1274,7 +1274,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps8brs.jpg.webp?w=800&ssl=1&quality=75" alt="音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
 
 此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
@@ -1708,7 +1708,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 英國首相與中國領導人的首次會面似乎表明，英國已準備好與北京建立更加可預測的關係。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/50b5/live/094cf7e0-f84f-11f1-ae46-4134ff9a5fd1.jpg.webp?w=800&ssl=1&quality=75" alt="貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。"></div><p align="center"><em>貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50b5%2Flive%2F094cf7e0-f84f-11f1-ae46-4134ff9a5fd1.jpg.webp&q=75" alt="貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。"></div><p align="center"><em>貝安德和習近平分坐於桌子兩側，身穿西裝的工作人員和同事們也坐在旁邊。</em></p>
 
 圖像加註文字， 貝安德在邁阿密舉行的G20峰會期間首次會見了習近平主席。
 
@@ -1786,7 +1786,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 女兒在校園遇害後，黃麗萍如今向涉案男生及其父母、校方人員和馬來西亞政府提出民事訴訟。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pt3br8.jpg.webp?w=800&ssl=1&quality=75" alt="音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）"></div><p align="center"><em>音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt3br8.jpg.webp&q=75" alt="音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）"></div><p align="center"><em>音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）</em></p>
 
 在馬來西亞首都吉隆坡郊區的新公寓裏，黃麗萍（Aapple Wong）細心地整理著女兒的房間。
 
@@ -1808,7 +1808,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 在追尋答案的過程中，她提出的訴訟也帶出一系列更棘手的問題，涉及青少年精神健康、校園安全，以及父母未能履行對子女的照顧責任時，應承擔怎樣的法律責任。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c498/live/a4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp?w=800&ssl=1&quality=75" alt="黃麗萍與葉芯嫙乘船遊河時合照。"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc498%2Flive%2Fa4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp&q=75" alt="黃麗萍與葉芯嫙乘船遊河時合照。"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
 
 圖像加註文字， 黃麗萍（左）與女兒葉芯嫙（右）。黃麗萍形容，涉案男生獲判無罪，令家人再次受到傷害。
 
@@ -1828,7 +1828,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 最終，在同一所學校就讀的男生哥哥協助制止了他，他隨後被扣押。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ba7f/live/1cfec610-f796-11f1-b2e6-bd35a84ac6ac.png.webp?w=800&ssl=1&quality=75" alt="一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。"></div><p align="center"><em>一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fba7f%2Flive%2F1cfec610-f796-11f1-b2e6-bd35a84ac6ac.png.webp&q=75" alt="一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。"></div><p align="center"><em>一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。</em></p>
 
 圖像加註文字， 芯嫙親自設計了自己的臥室。
 
@@ -1860,7 +1860,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 她哽咽著說：「然後就是人生沒有那個目標在那邊了。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9e26/live/f14b55b0-f795-11f1-b2e6-bd35a84ac6ac.png.webp?w=800&ssl=1&quality=75" alt="黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。"></div><p align="center"><em>黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9e26%2Flive%2Ff14b55b0-f795-11f1-b2e6-bd35a84ac6ac.png.webp&q=75" alt="黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。"></div><p align="center"><em>黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。</em></p>
 
 圖像加註文字， 黃麗萍說，她希望能「為我女兒討回公道」。
 
@@ -1890,7 +1890,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 黃麗萍在訴訟中指控，男生的父母知道兒子接觸到「有害內容」，卻「沒有採取任何措施」處理問題，也沒有監察他的網上活動。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06e9/live/a712c320-efc0-11f1-a716-1bf9cf1a0445.jpg.webp?w=800&ssl=1&quality=75" alt="學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。"></div><p align="center"><em>學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06e9%2Flive%2Fa712c320-efc0-11f1-a716-1bf9cf1a0445.jpg.webp&q=75" alt="學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。"></div><p align="center"><em>學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。</em></p>
 
 圖像加註文字， 芯嫙在就讀中學的洗手間內遇害。
 
@@ -1912,7 +1912,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 校方曾勒令男生停學一星期。他復課數天後，便殺害了芯嫙。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8222/live/6cde1760-f798-11f1-b408-ad166cb0a6eb.png.webp?w=800&ssl=1&quality=75" alt="芯嫙戴著毛絨髮箍，對著鏡頭微笑。"></div><p align="center"><em>芯嫙戴著毛絨髮箍，對著鏡頭微笑。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8222%2Flive%2F6cde1760-f798-11f1-b408-ad166cb0a6eb.png.webp&q=75" alt="芯嫙戴著毛絨髮箍，對著鏡頭微笑。"></div><p align="center"><em>芯嫙戴著毛絨髮箍，對著鏡頭微笑。</em></p>
 
 圖像加註文字， 母親形容芯嫙是一個「很陽光的女孩」。
 
@@ -1938,7 +1938,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 被問及這名確診嚴重精神疾病的男生該如何承擔責任時，她只說：「這個是等法院他們去判斷。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3d0c/live/a4268f80-f79e-11f1-b770-bfef53247cca.png.webp?w=800&ssl=1&quality=75" alt="芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。"></div><p align="center"><em>芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3d0c%2Flive%2Fa4268f80-f79e-11f1-b770-bfef53247cca.png.webp&q=75" alt="芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。"></div><p align="center"><em>芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。</em></p>
 
 圖像加註文字， 芯嫙的照片、潤唇膏和髮梳等私人物品，整齊地擺放在書桌上。
 
@@ -1984,7 +1984,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 特朗普（川普）重返白宮後，持續把邁阿密變成世界政治中心：G20將在他的私人度假村舉行，但利益衝突爭議再起。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a54b/live/4c3783d0-f5ad-11f1-a91f-914b36730f79.jpg.webp?w=800&ssl=1&quality=75" alt="照片中，一位頭髮向後梳成灰色的男子（美國總統唐納德·特朗普），身穿海軍藍西裝，繫著鮮紅色的領帶，張著嘴，手指指向鏡頭。一群人站在他身後，房間光線昏暗，擠滿了人，只有鮮豔的綠色燈光照亮著，頭頂上方懸掛著一個大型麥克風。這張照片拍攝於2026年10月31日，地點是馬阿拉歌莊園，當時正值萬聖節派對。"></div><p align="center"><em>照片中，一位頭髮向後梳成灰色的男子（美國總統唐納德·特朗普），身穿海軍藍西裝，繫著鮮紅色的領帶，張著嘴，手指指向鏡頭。一群人站在他身後，房間光線昏暗，擠滿了人，只有鮮豔的綠色燈光照亮著，頭頂上方懸掛著一個大型麥克風。這張照片拍攝於2026年10月31日，地點是馬阿拉歌莊園，當時正值萬聖節派對。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa54b%2Flive%2F4c3783d0-f5ad-11f1-a91f-914b36730f79.jpg.webp&q=75" alt="照片中，一位頭髮向後梳成灰色的男子（美國總統唐納德·特朗普），身穿海軍藍西裝，繫著鮮紅色的領帶，張著嘴，手指指向鏡頭。一群人站在他身後，房間光線昏暗，擠滿了人，只有鮮豔的綠色燈光照亮著，頭頂上方懸掛著一個大型麥克風。這張照片拍攝於2026年10月31日，地點是馬阿拉歌莊園，當時正值萬聖節派對。"></div><p align="center"><em>照片中，一位頭髮向後梳成灰色的男子（美國總統唐納德·特朗普），身穿海軍藍西裝，繫著鮮紅色的領帶，張著嘴，手指指向鏡頭。一群人站在他身後，房間光線昏暗，擠滿了人，只有鮮豔的綠色燈光照亮著，頭頂上方懸掛著一個大型麥克風。這張照片拍攝於2026年10月31日，地點是馬阿拉歌莊園，當時正值萬聖節派對。</em></p>
 
 圖像加註文字， 特朗普出席在其私人海湖莊園俱樂部舉行的活動
 
@@ -2002,7 +2002,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 那麼，特朗普是如何把邁阿密變成全球政治中心？使用特朗普擁有的財產舉辦公共活動是否存在利益衝突呢？
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bbe4/live/e40a58f0-1772-11f1-a2ea-b30ebfec0f91.jpg.webp?w=800&ssl=1&quality=75" alt="一座大型的桃色建築，屋頂鋪著赤陶瓦，拱形建築風格別具一格，四周環繞著高聳的棕櫚樹和鬱鬱蔥蔥的熱帶花園。黃白相間的條紋遮陽傘為露台上的戶外座椅遮蔭，露台可俯瞰一片修剪整齊的綠色草坪。"></div><p align="center"><em>一座大型的桃色建築，屋頂鋪著赤陶瓦，拱形建築風格別具一格，四周環繞著高聳的棕櫚樹和鬱鬱蔥蔥的熱帶花園。黃白相間的條紋遮陽傘為露台上的戶外座椅遮蔭，露台可俯瞰一片修剪整齊的綠色草坪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbbe4%2Flive%2Fe40a58f0-1772-11f1-a2ea-b30ebfec0f91.jpg.webp&q=75" alt="一座大型的桃色建築，屋頂鋪著赤陶瓦，拱形建築風格別具一格，四周環繞著高聳的棕櫚樹和鬱鬱蔥蔥的熱帶花園。黃白相間的條紋遮陽傘為露台上的戶外座椅遮蔭，露台可俯瞰一片修剪整齊的綠色草坪。"></div><p align="center"><em>一座大型的桃色建築，屋頂鋪著赤陶瓦，拱形建築風格別具一格，四周環繞著高聳的棕櫚樹和鬱鬱蔥蔥的熱帶花園。黃白相間的條紋遮陽傘為露台上的戶外座椅遮蔭，露台可俯瞰一片修剪整齊的綠色草坪。</em></p>
 
 圖像加註文字， 特朗普在1985年買下了位於棕櫚灘的海湖莊園。
 
@@ -2016,7 +2016,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 自那時起，尤其是他重返白宮後，這處物業已成為總統與外國領導人及其他國際政治人物會面的主要場所之一。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dcf9/live/508d2070-f43b-11f1-b748-f79af30c14a9.jpg.webp?w=800&ssl=1&quality=75" alt="2025年12月29日，美國總統川普與以色列總理內塔尼亞胡一同抵達位於美國佛羅裡達州棕櫚灘的川普海湖莊園俱樂部，準備開會，並向媒體發表了演說。"></div><p align="center"><em>2025年12月29日，美國總統川普與以色列總理內塔尼亞胡一同抵達位於美國佛羅裡達州棕櫚灘的川普海湖莊園俱樂部，準備開會，並向媒體發表了演說。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdcf9%2Flive%2F508d2070-f43b-11f1-b748-f79af30c14a9.jpg.webp&q=75" alt="2025年12月29日，美國總統川普與以色列總理內塔尼亞胡一同抵達位於美國佛羅裡達州棕櫚灘的川普海湖莊園俱樂部，準備開會，並向媒體發表了演說。"></div><p align="center"><em>2025年12月29日，美國總統川普與以色列總理內塔尼亞胡一同抵達位於美國佛羅裡達州棕櫚灘的川普海湖莊園俱樂部，準備開會，並向媒體發表了演說。</em></p>
 
 圖像加註文字， 海湖莊園是總統會見外國領導人的常規場所。
 
@@ -2034,7 +2034,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 根據《華爾街日報》，這是他兩次總統任期中在佛羅里達停留最長的一次。週一（14日）在多拉爾正式會議後，預計週二與中國國家主席習近平共進晚餐，最可能在他棕櫚灘的私人俱樂部舉行。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/43ee/live/c46f3b00-f5ac-11f1-a91f-914b36730f79.jpg.webp?w=800&ssl=1&quality=75" alt="一座金色雕像描繪了川普總統，他梳著背頭，穿著西裝領帶，高舉緊握的拳頭。這座真人大小的雕像矗立在棕櫚樹叢中，背景是深綠色的樹木，雕像背後可以看到一座裝飾華麗的戶外鐘。"></div><p align="center"><em>一座金色雕像描繪了川普總統，他梳著背頭，穿著西裝領帶，高舉緊握的拳頭。這座真人大小的雕像矗立在棕櫚樹叢中，背景是深綠色的樹木，雕像背後可以看到一座裝飾華麗的戶外鐘。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F43ee%2Flive%2Fc46f3b00-f5ac-11f1-a91f-914b36730f79.jpg.webp&q=75" alt="一座金色雕像描繪了川普總統，他梳著背頭，穿著西裝領帶，高舉緊握的拳頭。這座真人大小的雕像矗立在棕櫚樹叢中，背景是深綠色的樹木，雕像背後可以看到一座裝飾華麗的戶外鐘。"></div><p align="center"><em>一座金色雕像描繪了川普總統，他梳著背頭，穿著西裝領帶，高舉緊握的拳頭。這座真人大小的雕像矗立在棕櫚樹叢中，背景是深綠色的樹木，雕像背後可以看到一座裝飾華麗的戶外鐘。</em></p>
 
 圖像加註文字， 在特朗普國家多拉爾度假村，可以看到美國總統的金色雕像和刻有他名字的鐘錶。
 
@@ -2050,7 +2050,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 認識美國總統的人表示，馬阿拉歌讓他維持從政前作為商人的部分社交生活。「特朗普需要被人群圍繞。」一位經常與總統交談的人告訴BBC西語組。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7abe/live/79a48af0-f4c4-11f1-9328-4b2948afd13d.jpg.webp?w=800&ssl=1&quality=75" alt="一位留著向後梳起的金灰色頭髮、身穿黑色西裝的男士（川普）伸手與一位身穿西裝、手持深色文件夾的黑髮人士握手。他們周圍是熙熙攘攘的室內活動賓客，活動現場燈光以明亮的紅藍為主。畫面右側前景處，一位身著閃亮深色禮服、佩戴金色首飾的女士站在那裡。"></div><p align="center"><em>一位留著向後梳起的金灰色頭髮、身穿黑色西裝的男士（川普）伸手與一位身穿西裝、手持深色文件夾的黑髮人士握手。他們周圍是熙熙攘攘的室內活動賓客，活動現場燈光以明亮的紅藍為主。畫面右側前景處，一位身著閃亮深色禮服、佩戴金色首飾的女士站在那裡。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7abe%2Flive%2F79a48af0-f4c4-11f1-9328-4b2948afd13d.jpg.webp&q=75" alt="一位留著向後梳起的金灰色頭髮、身穿黑色西裝的男士（川普）伸手與一位身穿西裝、手持深色文件夾的黑髮人士握手。他們周圍是熙熙攘攘的室內活動賓客，活動現場燈光以明亮的紅藍為主。畫面右側前景處，一位身著閃亮深色禮服、佩戴金色首飾的女士站在那裡。"></div><p align="center"><em>一位留著向後梳起的金灰色頭髮、身穿黑色西裝的男士（川普）伸手與一位身穿西裝、手持深色文件夾的黑髮人士握手。他們周圍是熙熙攘攘的室內活動賓客，活動現場燈光以明亮的紅藍為主。畫面右側前景處，一位身著閃亮深色禮服、佩戴金色首飾的女士站在那裡。</em></p>
 
 圖像加註文字， 在海湖莊園舉行的盛大晚宴上，特朗普與阿根廷總統哈維爾·米萊握手。
 
@@ -2066,7 +2066,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 「我認為，接近邁阿密政治權力圈也可能吸引有聯邦政府合約的公司，這並非不合理。」她向BBC補充。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e9e5/live/c369b430-0c44-11f1-b8ba-135d136c986f.jpg.webp?w=800&ssl=1&quality=75" alt="從空中俯瞰，一片廣闊的濱水莊園映入眼簾，高大的別墅、陶土屋頂、游泳池和茂密的棕櫚樹環繞著碧綠的海水。一座長長的白色橋樑將這些房產與鄰近的小島連接起來，而廣闊的綠色高爾夫球場則延伸到寬闊的水道和遠處的城市天際線。"></div><p align="center"><em>從空中俯瞰，一片廣闊的濱水莊園映入眼簾，高大的別墅、陶土屋頂、游泳池和茂密的棕櫚樹環繞著碧綠的海水。一座長長的白色橋樑將這些房產與鄰近的小島連接起來，而廣闊的綠色高爾夫球場則延伸到寬闊的水道和遠處的城市天際線。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9e5%2Flive%2Fc369b430-0c44-11f1-b8ba-135d136c986f.jpg.webp&q=75" alt="從空中俯瞰，一片廣闊的濱水莊園映入眼簾，高大的別墅、陶土屋頂、游泳池和茂密的棕櫚樹環繞著碧綠的海水。一座長長的白色橋樑將這些房產與鄰近的小島連接起來，而廣闊的綠色高爾夫球場則延伸到寬闊的水道和遠處的城市天際線。"></div><p align="center"><em>從空中俯瞰，一片廣闊的濱水莊園映入眼簾，高大的別墅、陶土屋頂、游泳池和茂密的棕櫚樹環繞著碧綠的海水。一座長長的白色橋樑將這些房產與鄰近的小島連接起來，而廣闊的綠色高爾夫球場則延伸到寬闊的水道和遠處的城市天際線。</em></p>
 
 圖像加註文字， 印第安溪島是一個高檔住宅區，已成為億萬富翁們最愛的居住地。
 
@@ -2080,7 +2080,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 早在2019年，特朗普第一任期的一名官員宣布，2020年G7峰會將在他的多拉爾度假村舉行。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7016/live/973c7ab0-0838-11f1-9886-2fe6cc4605e8.jpg.webp?w=800&ssl=1&quality=75" alt="兩名身穿海軍藍西裝的男子並排坐在高爾夫球車裡，其中一人（唐納德·特朗普）繫著一條鮮紅色的領帶，戴著一頂印有“讓美國再次偉大”字樣和“45-47”字樣的紅色棒球帽。另一位（艾瑞克·川普）留著深色短髮和鬍鬚，握著方向盤，高爾夫球車停在一片綠色的草坪旁。"></div><p align="center"><em>兩名身穿海軍藍西裝的男子並排坐在高爾夫球車裡，其中一人（唐納德·特朗普）繫著一條鮮紅色的領帶，戴著一頂印有“讓美國再次偉大”字樣和“45-47”字樣的紅色棒球帽。另一位（艾瑞克·川普）留著深色短髮和鬍鬚，握著方向盤，高爾夫球車停在一片綠色的草坪旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7016%2Flive%2F973c7ab0-0838-11f1-9886-2fe6cc4605e8.jpg.webp&q=75" alt="兩名身穿海軍藍西裝的男子並排坐在高爾夫球車裡，其中一人（唐納德·特朗普）繫著一條鮮紅色的領帶，戴著一頂印有“讓美國再次偉大”字樣和“45-47”字樣的紅色棒球帽。另一位（艾瑞克·川普）留著深色短髮和鬍鬚，握著方向盤，高爾夫球車停在一片綠色的草坪旁。"></div><p align="center"><em>兩名身穿海軍藍西裝的男子並排坐在高爾夫球車裡，其中一人（唐納德·特朗普）繫著一條鮮紅色的領帶，戴著一頂印有“讓美國再次偉大”字樣和“45-47”字樣的紅色棒球帽。另一位（艾瑞克·川普）留著深色短髮和鬍鬚，握著方向盤，高爾夫球車停在一片綠色的草坪旁。</em></p>
 
 圖像加註文字， 總統及其子埃里克的許多商業事務都在棕櫚灘進行。
 
@@ -2108,7 +2108,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0psgp6d.jpg.webp?w=800&ssl=1&quality=75" alt="音頻加註文字， 中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人"></div><p align="center"><em>音頻加註文字， 中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psgp6d.jpg.webp&q=75" alt="音頻加註文字， 中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人"></div><p align="center"><em>音頻加註文字， 中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人</em></p>
 
 2025年5月一個飄著細雨的早晨，24歲的中國畢業生小曬（化名），蹬著一輛鏽跡斑斑的自行車，穿過天津的大街小巷。他一路經過低矮的老社區、便利商店，空氣中飄著早餐店剛出爐的包子的香氣。街道逐漸變寬，他轉入沿著海河延伸的繁華商業區。
 
@@ -2128,11 +2128,11 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52e3/live/ee205f60-f3c2-11f1-aa6d-cfaee771ca81.jpg.webp?w=800&ssl=1&quality=75" alt="一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。"></div><p align="center"><em>一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52e3%2Flive%2Fee205f60-f3c2-11f1-aa6d-cfaee771ca81.jpg.webp&q=75" alt="一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。"></div><p align="center"><em>一名男子頭戴寫有「生日快樂」的金色紙皇冠，坐在室內捧着一個插有點燃蠟燭的生日蛋糕，父母站在他兩旁。</em></p>
 
 圖像加註文字， 小曬找不到工作，父母於是花錢請招聘中介幫忙。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/32d9/live/4bf5de20-f3c4-11f1-a11e-7d1d67700488.png.webp?w=800&ssl=1&quality=75" alt="天津一處商業廣場，兩旁是兩座高聳的辦公及商業大樓，入口設有大型拱形玻璃門。"></div><p align="center"><em>天津一處商業廣場，兩旁是兩座高聳的辦公及商業大樓，入口設有大型拱形玻璃門。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F32d9%2Flive%2F4bf5de20-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75" alt="天津一處商業廣場，兩旁是兩座高聳的辦公及商業大樓，入口設有大型拱形玻璃門。"></div><p align="center"><em>天津一處商業廣場，兩旁是兩座高聳的辦公及商業大樓，入口設有大型拱形玻璃門。</em></p>
 
 圖像加註文字， 小曬在「中食物產」的辦公室工作，但實際情況與預期有落差。圖為該公司辦公室所在大樓。
 
@@ -2144,7 +2144,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 為了方便通勤，小曬在公司附近的一個老社區裡，租了一間狹小、破舊的出租屋。日子越過越拮据，他也越來越憤怒：「每天早上起床，我其實都對公司的一些領導心懷敵意和怨恨。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6118/live/b8603b50-f3c4-11f1-aa6d-cfaee771ca81.jpg.webp?w=800&ssl=1&quality=75" alt="從上方俯瞰一間狹長的房間，牆壁和地板均鋪有瓷磚。一名男子站在大型抽油煙機下方的小型爐具前煮食。房內可見雪櫃、微波爐、洗衣機，以及堆滿食物和廚房用品的桌子，還有外露的管道。"></div><p align="center"><em>從上方俯瞰一間狹長的房間，牆壁和地板均鋪有瓷磚。一名男子站在大型抽油煙機下方的小型爐具前煮食。房內可見雪櫃、微波爐、洗衣機，以及堆滿食物和廚房用品的桌子，還有外露的管道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6118%2Flive%2Fb8603b50-f3c4-11f1-aa6d-cfaee771ca81.jpg.webp&q=75" alt="從上方俯瞰一間狹長的房間，牆壁和地板均鋪有瓷磚。一名男子站在大型抽油煙機下方的小型爐具前煮食。房內可見雪櫃、微波爐、洗衣機，以及堆滿食物和廚房用品的桌子，還有外露的管道。"></div><p align="center"><em>從上方俯瞰一間狹長的房間，牆壁和地板均鋪有瓷磚。一名男子站在大型抽油煙機下方的小型爐具前煮食。房內可見雪櫃、微波爐、洗衣機，以及堆滿食物和廚房用品的桌子，還有外露的管道。</em></p>
 
 圖像加註文字， 小曬實際拿到的薪金不足原先承諾的一半，只能負擔得起這間狹小的住所。
 
@@ -2160,7 +2160,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 小曬的母親看到一則這樣的廣告後，就聯絡了中介。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8303/live/99b82660-f3c7-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=65" alt="一個大型室內展覽館舉行招聘會，數百名求職者穿梭於一排排招聘攤位之間。場內以張貼招聘資訊及企業介紹的白色展板分隔通道，求職者排隊、與招聘人員交談及瀏覽職位空缺。"></div><p align="center"><em>一個大型室內展覽館舉行招聘會，數百名求職者穿梭於一排排招聘攤位之間。場內以張貼招聘資訊及企業介紹的白色展板分隔通道，求職者排隊、與招聘人員交談及瀏覽職位空缺。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8303%2Flive%2F99b82660-f3c7-11f1-8195-9b194497d3ab.jpg.webp&q=65" alt="一個大型室內展覽館舉行招聘會，數百名求職者穿梭於一排排招聘攤位之間。場內以張貼招聘資訊及企業介紹的白色展板分隔通道，求職者排隊、與招聘人員交談及瀏覽職位空缺。"></div><p align="center"><em>一個大型室內展覽館舉行招聘會，數百名求職者穿梭於一排排招聘攤位之間。場內以張貼招聘資訊及企業介紹的白色展板分隔通道，求職者排隊、與招聘人員交談及瀏覽職位空缺。</em></p>
 
 圖像加註文字， 中國青年失業率高企，傳統意義上的穩定工作競爭激烈。
 
@@ -2174,7 +2174,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 權衡之下，小曬一家人決定找招募中介試試。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/243d/live/17133e40-f3c5-11f1-973c-5faeaadf2ee9.jpg.webp?w=800&ssl=1&quality=75" alt="一段直式社交媒體影片的截圖，一名女子站在高樓和金屬圍欄前說話，畫面上疊有中文字句。"></div><p align="center"><em>一段直式社交媒體影片的截圖，一名女子站在高樓和金屬圍欄前說話，畫面上疊有中文字句。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F243d%2Flive%2F17133e40-f3c5-11f1-973c-5faeaadf2ee9.jpg.webp&q=75" alt="一段直式社交媒體影片的截圖，一名女子站在高樓和金屬圍欄前說話，畫面上疊有中文字句。"></div><p align="center"><em>一段直式社交媒體影片的截圖，一名女子站在高樓和金屬圍欄前說話，畫面上疊有中文字句。</em></p>
 
 圖像加註文字， 社交媒體上充斥着這類廣告，向為子女就業前景憂心的家長聲稱，只要付費，就能協助大學畢業生找到國企工作。
 
@@ -2190,7 +2190,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 小曬表示，他在職的期間，銷售部門沒有談幾單生意。即便如此，他仍工作得十分賣力。小曬說他當時整理的業務資料也被公司用來培訓新人。BBC向「中食物產」詢問小曬的具體工作內容，但沒有得到回應。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0d94/live/21933e70-f3c9-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75" alt="黃昏時分的天津天際線，蜿蜒河道兩岸的摩天大樓燈火通明。"></div><p align="center"><em>黃昏時分的天津天際線，蜿蜒河道兩岸的摩天大樓燈火通明。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0d94%2Flive%2F21933e70-f3c9-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="黃昏時分的天津天際線，蜿蜒河道兩岸的摩天大樓燈火通明。"></div><p align="center"><em>黃昏時分的天津天際線，蜿蜒河道兩岸的摩天大樓燈火通明。</em></p>
 
 圖像加註文字， 天津是中國重要的工業中心，人口約1400萬，距離北京120公里（75英里）。
 
@@ -2210,7 +2210,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 同時，小曬尋求退款的決心並沒有動搖。他趁著午休悄悄溜出工位，撥打熱線電話檢舉張越偉。到家後，他又向市長信箱寫信，並在網路上講述他的經歷。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8c9e/live/b3df5c30-f3c6-11f1-8195-9b194497d3ab.png.webp?w=800&ssl=1&quality=75" alt="一段直式社交媒體影片的截圖，小曬坐在室內一面素色牆壁前，舉起一根食指對鏡頭說話。"></div><p align="center"><em>一段直式社交媒體影片的截圖，小曬坐在室內一面素色牆壁前，舉起一根食指對鏡頭說話。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8c9e%2Flive%2Fb3df5c30-f3c6-11f1-8195-9b194497d3ab.png.webp&q=75" alt="一段直式社交媒體影片的截圖，小曬坐在室內一面素色牆壁前，舉起一根食指對鏡頭說話。"></div><p align="center"><em>一段直式社交媒體影片的截圖，小曬坐在室內一面素色牆壁前，舉起一根食指對鏡頭說話。</em></p>
 
 圖像加註文字， 小曬開始在社交媒體上分享自己的遭遇，提醒其他人不要重蹈他的覆轍。
 
@@ -2232,7 +2232,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 網友的聲援讓小曬備受鼓舞，也成了他繼續維權的動力。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d1ec/live/5a6727a0-f3c6-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75" alt="從餐桌低角度拍攝的畫面，桌上擺放着藍白花紋的陶瓷餐具，龍娟坐在餐桌另一側。"></div><p align="center"><em>從餐桌低角度拍攝的畫面，桌上擺放着藍白花紋的陶瓷餐具，龍娟坐在餐桌另一側。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd1ec%2Flive%2F5a6727a0-f3c6-11f1-a177-cdd300155b36.jpg.webp&q=75" alt="從餐桌低角度拍攝的畫面，桌上擺放着藍白花紋的陶瓷餐具，龍娟坐在餐桌另一側。"></div><p align="center"><em>從餐桌低角度拍攝的畫面，桌上擺放着藍白花紋的陶瓷餐具，龍娟坐在餐桌另一側。</em></p>
 
 圖像加註文字， 招聘中介龍娟向一名臥底記者表示，她在這一行幹了「十幾年還沒進過（監獄）」。
 
@@ -2256,7 +2256,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 當BBC向龍娟提出相關證據時，龍娟表示不了解上述情況，並稱如報道不實對其公司和個人造成負面影響和經濟損失，她將會按法律報警和起訴。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/629a/live/d9206890-f3c6-11f1-973c-5faeaadf2ee9.jpg.webp?w=800&ssl=1&quality=75" alt="小曬的近鏡肖像。他留着深色頭髮，身穿灰色高領上衣，坐在室內，身後是木製床頭板和淺色牆壁。"></div><p align="center"><em>小曬的近鏡肖像。他留着深色頭髮，身穿灰色高領上衣，坐在室內，身後是木製床頭板和淺色牆壁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F629a%2Flive%2Fd9206890-f3c6-11f1-973c-5faeaadf2ee9.jpg.webp&q=75" alt="小曬的近鏡肖像。他留着深色頭髮，身穿灰色高領上衣，坐在室內，身後是木製床頭板和淺色牆壁。"></div><p align="center"><em>小曬的近鏡肖像。他留着深色頭髮，身穿灰色高領上衣，坐在室內，身後是木製床頭板和淺色牆壁。</em></p>
 
 圖像加註文字， 在投遞了數百份求職申請後，小曬如今在離家不遠的一家工廠找到了一份新工作。
 

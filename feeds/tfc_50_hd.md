@@ -98,6 +98,174 @@
 
 
 ---
+### 移工政策傳言動態
+
+*2026-12-18 06:38｜更新：2026-12-18 10:43｜spring*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157640_2.png&q=75"></div>
+
+2026年，台灣社會持續關注移工議題，本專區聚焦移工政策、勞動權益、生育補助與生活治安等網路傳言，透過事實查核報告釐清各類誤導訊息。（最後更新：2026年12月18日）
+
+2026 年 4 月｜社會熱議「誰開放的？」 ． 網傳焦點 ：稱總統選前否認、選後政策轉彎，質疑誰偷渡開放。 ．查核真相 ：還原政見會 談話脈絡 ；台印 MOU 是由政府簽訂，並經立法院 跨黨派審查 通過。 2026 年 6 月｜傳「最快今年引進」 ． 網傳焦點 ：社群熱傳印度移工最快 2026 年就會引進台灣。 ．查核真相 ：勞動部明確表示引進印度移工「 沒有時間表 」，網傳說法並非事實。 2026 年 11 月｜舊聞重炒，掀起議論 ． 網傳焦點 ：社群大量轉傳舊新聞片段，誤導民眾以為印度移工已開始來台。 ．查核真相 ：印度移工 尚未開放來台 ，討論多為挪用過時新聞引發誤解。 2026 年 12 月｜看圖說故事、衍生新變體 ． 網傳焦點 ：社群流傳「台印直航是為了載移工」、「桃園移民署擠滿印度人」等。 ．查核真相 ： 直航重啟 是航空業者開發轉乘商機（半數乘客為轉機）； 移民署傳言 則是社群留言經媒體擴大渲染的誤導。
+
+1. 產業移工（適用《勞基法》） ． 工作場域： 工廠（製造業）、工地（營造業）、農林牧漁業。 ．關鍵特徵： 受《勞基法》保障，適用基本工資、加班費與法定休假規定。 2. 社福移工（依場域分為兩種） ．家事移工（家庭看護、家庭幫傭）： 在一般家庭照顧長輩或協助家務。不適用《勞基法》，薪資與休假依雙方簽訂的勞動契約辦理。 ．機構移工（機構看護）： 在安養院、長照機構工作。適用《勞基法》。 3. 外國技術人力（非一般移工） ．符合資格： 外籍碼頭技術工、各產業資深移工、大專校院畢業僑生。 ．關鍵特徵： 需要具備特定學歷、語言能力或專業技術門檻，薪資水準與規定皆與一般移工不同。
+
+明年元旦起，每月最低工資將調升。然而，每逢調薪，「本外勞薪資脫鉤」便再度成為討論焦點。 台灣移工依工作性質分為「產業移工」與「家事移工」，絕大多數的家庭看護工與家庭幫傭並未納入《勞基法》適用範圍，薪水是勞雇雙方協商，最低月薪是2萬元，並無年年調薪制度。然而，相關討論在網路上常與長照壓力、經濟焦慮及社會文化混雜，導致公共議題的討論益發糾結。 閱讀完整全文
+
+懷孕移工有高額特殊補助，政府會養小孩到 6 歲？
+
+傳言不實。僅有符合資格的移工產後可請領勞保生育給付，家事類移工沒有納入勞基法，無法請領補助。
+
+移工來台起薪就有 3.9 萬元，待遇比台灣人好？
+
+不是一般移工。3.9 萬是給需具備學歷、語言與專業門檻的「外籍碼頭技術工」。
+
+政府推零付費政策，未來請移工都要雇主全額買單？
+
+僅適用「製造業、漁撈業」。一般家庭請的看護／幫傭（家事移工）與建築業不適用。
+
+政府延長產假、陪產假只給移工，台灣人一項都沒有？
+
+移工只要在台灣工作 10 年，就能領到百萬退休金？
+
+算法錯誤。產業移工適用勞退舊制，請領條件嚴苛，只要更換雇主，年資就會歸零重算，並不是做滿 10 年就能領。
+
+移工確診愛滋病，一來就能直接用台灣健保免費吃藥？
+
+有 2 年門檻。 合法移工必須先自費或靠民間捐助服藥滿 2 年後，才適用健保給付。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4446-7-1.jpg&q=75"></div>
+
+「台印直航」重啟是業者開發轉乘航線商機，目前乘客有半數轉機，無法推論「直航是為了引進印度移工」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4420-1.jpg&q=75"></div>
+
+印度移工尚未開放來台，社群討論挪用舊新聞容易引發誤解
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F06%2F4199-0.jpg&q=75"></div>
+
+勞動部說引進印度移工沒有時間表，並非網傳「最快今年引進」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4114-5.jpg&q=75"></div>
+
+賴清德選前否認開放印度移工、選後政策轉彎？ 還原政見會談話脈絡
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4115-0.jpg&q=75"></div>
+
+誰開放印度移工? 政府簽訂MOU且經立院跨黨派審查通過
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F2027migrantdomesticworker-1.jpg&q=75"></div>
+
+家事移工薪資不隨基本工資調漲，本外勞薪資制度有哪些差異？
+
+網路流傳「移工工作10年領百萬退休金」是錯誤計算的誤導訊息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F4297-1.jpg&q=75"></div>
+
+網傳「移工起薪3.9萬」是錯誤訊息，這是需要學歷、語言與技術門檻的「外籍碼頭技術工」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F05%2F4142-0.jpg&q=75"></div>
+
+網傳「移工只要工作1年能領老人年金」是過度簡化的誤導訊息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F05%2F4143-1.jpg&q=75"></div>
+
+產業移工適用勞退舊制，更換雇主年資就要重新計算，並非網傳「工作10年就能領退休金」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4404-1.jpg&q=75"></div>
+
+產假、陪產假天數延長，本勞、產業及機構移工均適用。網傳「台灣人一項都沒有」刻意誤導、製造對立
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F4369-1.jpg&q=75"></div>
+
+移工零付費政策適用製造、漁撈業，不適用家事、建築類移工
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F07%2F4233-1.jpg&q=75"></div>
+
+移工若染愛滋，自費或民間捐助服藥滿2年後，才適用健保給付
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4129-1.jpg&q=75"></div>
+
+移工請領家屬死亡津貼於法有據，網路傳言提供片面資訊誤導影響勞健保財務
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4125-1.jpg&q=75"></div>
+
+台灣遠洋漁船長期「通訊真空」有違勞權，政府鼓勵裝設WIFI，沒有強制性
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4402-1.jpg&q=75"></div>
+
+外交部臺灣獎學金主要獎助邦交國學生，115學年僅開放500位學生申請
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4394-1.jpg&q=75"></div>
+
+教育部臺灣獎學金每年450個名額，114學年度僅有約2.73%的外籍生有機會領取
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F4333-1.jpg&q=75"></div>
+
+社群謠言挪用過時且錯誤的新聞，誤導移工小孩每天可領600元
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4087-1.jpg&q=75"></div>
+
+網路傳言誇大懷孕移工生育補助及小孩安置費用
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F03%2F4069-1.jpg&q=75"></div>
+
+網傳「懷孕移工可領高額補助、政府養小孩到6歲」為不實訊息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F05%2F4133-1-1.jpg&q=75"></div>
+
+聯合國公約禁止歧視懷孕移工，網傳「日本、韓國、香港發現移工懷孕即遣返」並非事實
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4104_1.jpg&q=75"></div>
+
+網路流傳片面資訊，誤導雇主需照護懷孕移工
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4460-1.jpg&q=75"></div>
+
+持有居留許可的移工，依法可參與合法的集會遊行，並無網傳違法疑慮
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4456-1.jpg&q=75"></div>
+
+台灣照顧勞動產業工會12月20日將在北車周邊發動移工陳抗，並非網傳「癱瘓北車大廳」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4452-7.jpg&q=75"></div>
+
+檢舉逃逸移工須附上具體違法事項，網傳檢舉一人可賺最高7萬，是錯誤訊息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4453-1.jpg&q=75"></div>
+
+移工獲永久居留有高門檻，即便取得也不能投票，網傳「洗人口」推論過於簡化
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4450-7.jpg&q=75"></div>
+
+網傳「500位逃難伊朗女性入境台灣」是AI生成的虛構敘事
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4447-0.jpg&q=75"></div>
+
+社群留言經媒體擴大渲染，誤導「桃園移民署擠滿印度人」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4442-1.jpg&q=75"></div>
+
+網傳「菲籍移工吸毒拒絕遣返，勞動部協助安置」為錯誤訊息。移工先因勞資糾紛被安置，後續才被通報疑似涉毒
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4110-1.jpg&q=75"></div>
+
+網傳「加拿大設告示牌禁止印度人隨地便溺」為變造圖片，實為迦納公衛宣導看板
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4449-1.jpg&q=75"></div>
+
+台北車站黑白格大廳可席地而坐，但禁止躺臥
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4388-1.jpg&q=75"></div>
+
+印尼在台宗教紀念日活動，被誤傳為「印尼閱兵」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F4272-1.jpg&q=75"></div>
+
+「移工免費健康檢查」已經舉辦20多年，跟印尼國慶無關，且僅限持合法身份者參加
+
+
+---
 ### 投資AI就像養小孩？科技變革下的人才需求
 
 *2026-12-17 07:13｜更新：2026-12-17 07:13｜zhangyuteng*
@@ -163,164 +331,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2Fnishinippon-report-screenshot.jpg&q=75"></div>
 
 台灣地方選舉將於 28 日投開票，中國的介入情形嚴重。報導指出，有心人士利用 AI 技術製作候選人的虛假資訊，手法日益巧妙，除造成個人資訊外洩，也可能透過諷刺內容對候選人造成傷害。（原文為付費會員限定，完整內容請見出處。）
-
-
----
-### 移工政策傳言動態
-
-*2026-12-15 06:38｜更新：2026-12-16 08:44｜spring*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157640_2.png&q=75"></div>
-
-2026年，台灣社會持續關注移工議題，本專區聚焦移工政策、勞動權益、生育補助與生活治安等網路傳言，透過事實查核報告釐清各類誤導訊息。（最後更新：2026年12月16日）
-
-2026 年 4 月｜社會熱議「誰開放的？」 ． 網傳焦點 ：稱總統選前否認、選後政策轉彎，質疑誰偷渡開放。 ．查核真相 ：還原政見會 談話脈絡 ；台印 MOU 是由政府簽訂，並經立法院 跨黨派審查 通過。 2026 年 6 月｜傳「最快今年引進」 ． 網傳焦點 ：社群熱傳印度移工最快 2026 年就會引進台灣。 ．查核真相 ：勞動部明確表示引進印度移工「 沒有時間表 」，網傳說法並非事實。 2026 年 11 月｜舊聞重炒，掀起議論 ． 網傳焦點 ：社群大量轉傳舊新聞片段，誤導民眾以為印度移工已開始來台。 ．查核真相 ：印度移工 尚未開放來台 ，討論多為挪用過時新聞引發誤解。 2026 年 12 月｜看圖說故事、衍生新變體 ． 網傳焦點 ：社群流傳「台印直航是為了載移工」、「桃園移民署擠滿印度人」等。 ．查核真相 ： 直航重啟 是航空業者開發轉乘商機（半數乘客為轉機）； 移民署傳言 則是社群留言經媒體擴大渲染的誤導。
-
-1. 產業移工（適用《勞基法》） ． 工作場域： 工廠（製造業）、工地（營造業）、農林牧漁業。 ．關鍵特徵： 受《勞基法》保障，適用基本工資、加班費與法定休假規定。 2. 社福移工（依場域分為兩種） ．家事移工（家庭看護、家庭幫傭）： 在一般家庭照顧長輩或協助家務。不適用《勞基法》，薪資與休假依雙方簽訂的勞動契約辦理。 ．機構移工（機構看護）： 在安養院、長照機構工作。適用《勞基法》。 3. 外國技術人力（非一般移工） ．符合資格： 外籍碼頭技術工、各產業資深移工、大專校院畢業僑生。 ．關鍵特徵： 需要具備特定學歷、語言能力或專業技術門檻，薪資水準與規定皆與一般移工不同。
-
-懷孕移工有高額特殊補助，政府會養小孩到 6 歲？
-
-傳言不實。僅有符合資格的移工產後可請領勞保生育給付，家事類移工沒有納入勞基法，無法請領補助。
-
-移工來台起薪就有 3.9 萬元，待遇比台灣人好？
-
-不是一般移工。3.9 萬是給需具備學歷、語言與專業門檻的「外籍碼頭技術工」。
-
-政府推零付費政策，未來請移工都要雇主全額買單？
-
-僅適用「製造業、漁撈業」。一般家庭請的看護／幫傭（家事移工）與建築業不適用。
-
-政府延長產假、陪產假只給移工，台灣人一項都沒有？
-
-移工只要在台灣工作 10 年，就能領到百萬退休金？
-
-算法錯誤。產業移工適用勞退舊制，請領條件嚴苛，只要更換雇主，年資就會歸零重算，並不是做滿 10 年就能領。
-
-移工確診愛滋病，一來就能直接用台灣健保免費吃藥？
-
-有 2 年門檻。 合法移工必須先自費或靠民間捐助服藥滿 2 年後，才適用健保給付。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4114-5.jpg&q=75"></div>
-
-賴清德選前否認開放印度移工、選後政策轉彎？ 還原政見會談話脈絡
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4115-0.jpg&q=75"></div>
-
-誰開放印度移工? 政府簽訂MOU且經立院跨黨派審查通過
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F06%2F4199-0.jpg&q=75"></div>
-
-勞動部說引進印度移工沒有時間表，並非網傳「最快今年引進」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4420-1.jpg&q=75"></div>
-
-印度移工尚未開放來台，社群討論挪用舊新聞容易引發誤解
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4446-7-1.jpg&q=75"></div>
-
-「台印直航」重啟是業者開發轉乘航線商機，目前乘客有半數轉機，無法推論「直航是為了引進印度移工」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F05%2F4142-0.jpg&q=75"></div>
-
-網傳「移工只要工作1年能領老人年金」是過度簡化的誤導訊息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F05%2F4143-1.jpg&q=75"></div>
-
-產業移工適用勞退舊制，更換雇主年資就要重新計算，並非網傳「工作10年就能領退休金」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F4297-1.jpg&q=75"></div>
-
-網傳「移工起薪3.9萬」是錯誤訊息，這是需要學歷、語言與技術門檻的「外籍碼頭技術工」
-
-網路流傳「移工工作10年領百萬退休金」是錯誤計算的誤導訊息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4125-1.jpg&q=75"></div>
-
-台灣遠洋漁船長期「通訊真空」有違勞權，政府鼓勵裝設WIFI，沒有強制性
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4129-1.jpg&q=75"></div>
-
-移工請領家屬死亡津貼於法有據，網路傳言提供片面資訊誤導影響勞健保財務
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F07%2F4233-1.jpg&q=75"></div>
-
-移工若染愛滋，自費或民間捐助服藥滿2年後，才適用健保給付
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F4369-1.jpg&q=75"></div>
-
-移工零付費政策適用製造、漁撈業，不適用家事、建築類移工
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4404-1.jpg&q=75"></div>
-
-產假、陪產假天數延長，本勞、產業及機構移工均適用。網傳「台灣人一項都沒有」刻意誤導、製造對立
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4394-1.jpg&q=75"></div>
-
-教育部臺灣獎學金每年450個名額，114學年度僅有約2.73%的外籍生有機會領取
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4402-1.jpg&q=75"></div>
-
-外交部臺灣獎學金主要獎助邦交國學生，115學年僅開放500位學生申請
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F03%2F4069-1.jpg&q=75"></div>
-
-網傳「懷孕移工可領高額補助、政府養小孩到6歲」為不實訊息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4087-1.jpg&q=75"></div>
-
-網路傳言誇大懷孕移工生育補助及小孩安置費用
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F4333-1.jpg&q=75"></div>
-
-社群謠言挪用過時且錯誤的新聞，誤導移工小孩每天可領600元
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4104_1.jpg&q=75"></div>
-
-網路流傳片面資訊，誤導雇主需照護懷孕移工
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F05%2F4133-1-1.jpg&q=75"></div>
-
-聯合國公約禁止歧視懷孕移工，網傳「日本、韓國、香港發現移工懷孕即遣返」並非事實
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4110-1.jpg&q=75"></div>
-
-網傳「加拿大設告示牌禁止印度人隨地便溺」為變造圖片，實為迦納公衛宣導看板
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4442-1.jpg&q=75"></div>
-
-網傳「菲籍移工吸毒拒絕遣返，勞動部協助安置」為錯誤訊息。移工先因勞資糾紛被安置，後續才被通報疑似涉毒
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4447-0.jpg&q=75"></div>
-
-社群留言經媒體擴大渲染，誤導「桃園移民署擠滿印度人」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4450-7.jpg&q=75"></div>
-
-網傳「500位逃難伊朗女性入境台灣」是AI生成的虛構敘事
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4452-7.jpg&q=75"></div>
-
-檢舉逃逸移工須附上具體違法事項，網傳檢舉一人可賺最高7萬，是錯誤訊息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4453-1.jpg&q=75"></div>
-
-移工獲永久居留有高門檻，即便取得也不能投票，網傳「洗人口」推論過於簡化
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4456-1.jpg&q=75"></div>
-
-台灣照顧勞動產業工會12月20日將在北車周邊發動移工陳抗，並非網傳「癱瘓北車大廳」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F4272-1.jpg&q=75"></div>
-
-「移工免費健康檢查」已經舉辦20多年，跟印尼國慶無關，且僅限持合法身份者參加
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4388-1.jpg&q=75"></div>
-
-印尼在台宗教紀念日活動，被誤傳為「印尼閱兵」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4449-1.jpg&q=75"></div>
-
-台北車站黑白格大廳可席地而坐，但禁止躺臥
 
 
 ---

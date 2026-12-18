@@ -40,7 +40,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FDSC04455.jpg.webp%3Fitok%3DCBngtMlP%26width%3D289%26height%3D192&q=75" alt="教宗良十四世在教科文组织强力呼吁和平与人的尊严"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
 
@@ -86,11 +86,11 @@
 
 电话：+33 1 45 68 15 24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=1" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FDSC04455.jpg.webp%3Fitok%3DCBngtMlP%26width%3D289%26height%3D192&q=75" alt="教宗良十四世在教科文组织强力呼吁和平与人的尊严"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
 
@@ -122,11 +122,11 @@
 
 电话：+33 1 45 68 17 29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=1" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FDSC04455.jpg.webp%3Fitok%3DCBngtMlP%26width%3D289%26height%3D192&q=75" alt="教宗良十四世在教科文组织强力呼吁和平与人的尊严"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
 
@@ -174,7 +174,7 @@
 
 电话：+33 1 45 68 15 24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=1" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
@@ -214,13 +214,13 @@
 
 电话：+33 1 45 68 17 29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=1" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
 
 標籤：信息与传播
 
@@ -258,13 +258,13 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC_8286-opq5214672346_0.jpg.webp%3Fitok%3DzsHCeLIq%26width%3D289%26height%3D192&q=75" alt="2026IYF长沙篇——青年创作者运用人工智能重构遗产表达"></div><p align="center"><em>2026IYF长沙篇——青年创作者运用人工智能重构遗产表达</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=1" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
 
 標籤：信息与传播
 
@@ -1294,7 +1294,7 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F9_1.png.webp%3Fitok%3D5q_P8DG0%26width%3D289%26height%3D192&q=75" alt="打破沉默的记者：迈·阿尔-阿尼"></div><p align="center"><em>打破沉默的记者：迈·阿尔-阿尼</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_01.jpg.webp&q=75" alt="图书馆的延伸"></div><p align="center"><em>图书馆的延伸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_01.jpg.webp%3Fitok%3DAkqivZ9Q%26width%3D289%26height%3D192&q=75" alt="图书馆的延伸"></div><p align="center"><em>图书馆的延伸</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp&q=75" alt="以孩童之视角审视流亡现象"></div><p align="center"><em>以孩童之视角审视流亡现象</em></p>
 
@@ -1308,97 +1308,21 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 *2026-08-05 17:48*
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/banner_mobile/article/2026-07/HappyChandara-2025-J2-LR-54%20Antony%20Holvoet.jpg.webp?w=800&ssl=1&quality=75" alt="Image 1: Girls learning agroecological knowledge in the field"></div><p align="center"><em>Image 1: Girls learning agroecological knowledge in the field</em></p>
-
-© Antony Holvoet/Toutes à l'école
-
-故事
-
-联合国教科文组织项目致力让科学成果惠及世界每一个角落，而首届在巴黎举行的“科学促进可持续发展国际十年”全球大会，正是这一进程中的里程碑事件。
-
-5 August 2026
-
 7月15-17日，来自世界各地的千余名科学家、决策者、创新人才齐聚教科文组织巴黎总部，出席首届 科学促进可持续发展国际十年（2024—2033年） 全球大会 。经过3天的深入对话与伙伴关系建设，大会发布标志性报告 《处于转折点的科学》 ，对科学十年迄今成果进行首次全球评估。
 
 报告指出，强劲发展势头与不平衡共存。报告梳理了79个国家的397项科学倡议，这些倡议支持全部17项可持续发展目标，动员共5千万美元资源。然而，占全球人口的17.5%的非洲，倡议数量却不足总数的10%。报告呼吁会员国和合作伙伴携手弥合这一差距。
-
-* © UNESCO/Yujuan JING * © UNESCO/Saskia Maitrepierre * © UNESCO/Marie ETCHEGOYEN * © UNESCO/Marie ETCHEGOYEN * © UNESCO/Yujuan JING * © UNESCO/Yujuan JING * © UNESCO/Marie Etchegoyen * © UNESCO/Yujuan JING
-
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55396968646_cb38e5055d_o.jpg.webp?itok=jEjhH4IZ" alt="Image 2: IDSSD Global Conference"></div><p align="center"><em>Image 2: IDSSD Global Conference</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55394415452_3443dde4bd_o.jpg.webp?w=800&ssl=1&quality=75" alt="Image 3: UNESCO Director General at the global confernece"></div><p align="center"><em>Image 3: UNESCO Director General at the global confernece</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55400543862_fed942b056_o.jpg.webp?w=800&ssl=1&quality=75" alt="Image 4: launch of the IDSSD Global Report"></div><p align="center"><em>Image 4: launch of the IDSSD Global Report</em></p>
-
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55400542302_e3ef558434_o.jpg.webp?itok=FKtUcAx8" alt="Image 5: Panel"></div><p align="center"><em>Image 5: Panel</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55397097368_6c2f14577b_o.jpg.webp?w=800&ssl=1&quality=75" alt="Image 6: Exhbition"></div><p align="center"><em>Image 6: Exhbition</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55396030567_05455e5f9c_o.jpg.webp?w=800&ssl=1&quality=75" alt="Image 7: Exhbition"></div><p align="center"><em>Image 7: Exhbition</em></p>
-
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55395812822_f9209f2dc4_o.jpg.webp?itok=RTTLMWB5" alt="Image 8: exhibitions"></div><p align="center"><em>Image 8: exhibitions</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55397145499_7b5c601aa4_o.jpg.webp?w=800&ssl=1&quality=75" alt="Image 9: musicians"></div><p align="center"><em>Image 9: musicians</em></p>
-
-1/
 
 这正是教科文组织着手推进的工作。得益于 “远程访问实验室设备”（UNESRALE） 倡议，资源不足地区的科学家不必离开自己的国家，也不必中断职业发展，便可使用世界一流的先进仪器。该倡议连接研究人员与境外领先机构的尖端设备、计算资源、数字平台，并为他们提供实操培训。
 
 对于苏丹核科学研究员阿卜敦（Nessreen Abdoun）博士而言，这一倡议带来了关键转机。苏丹境内冲突导致其研究工作受阻，而 远程使用 法国洛林大学的单晶X射线衍射仪，为她继续开展晶体结构分析研究提供了重要帮助。正如她所说，这项倡议帮助非洲青年研究人员无须踏上远行的航班，便能获得发展所需的技术、培训、国际合作。
 
-* 2025 training cohort at the University of Lorraine, including Dr. Nessreen Abdoun (centre) and Dr. Donatien Ngendabanyikwa (second from right)
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-04/IMG_20250924_111949.jpg.webp?w=800&ssl=1&quality=75" alt="Image 10: UNESRALE crystallography trainings in Africa"></div><p align="center"><em>Image 10: UNESRALE crystallography trainings in Africa</em></p>
-
-© Emmanuel Wenger * © Emmanuel Wenger
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-04/IMG_20250917_154228.jpg.webp?w=800&ssl=1&quality=75" alt="Image 11: A group of people in a science laboratory"></div><p align="center"><em>Image 11: A group of people in a science laboratory</em></p>
-
 设备只是问题的其中一环，人才同样不可或缺。通过 “全球科学参与网络”（GENS） ，教科文组织将各地科学社群连接成全球学习共同体，并培训教师将实践型科学、技术、工程、数学（STEM）技术带入课堂。在 纳米比亚 ，来自9个国家、210个科学俱乐部的教育工作者参加了专题研修。一些此前从未接触过机器人技术或3D打印的教师，在培训结束后已能够将这些技术带进课堂教学。在 北京 ，来自亚太地区13个国家的57名教育工作者（多数为女性）共同探索从创客教育到人工智能等创新型STEM教学方法，并围绕共同面临的挑战设计解决方案。
 
 资金、基础设施和专业知识不足，大概是在我们地区推广STEM教育所面临的最大困难。但我相信，这一网络将赋予我们许多解决这些挑战的机会。
 
-穆罕默德（Gunawan Muhammad）印尼东南亚教育部长组织科学教师与科学教育工作者进修区域中心
-
-* © MINDSINACTION STEAM CENTRE * © MINDSINACTION STEAM CENTRE * © MINDSINACTION STEAM CENTRE * © MINDSINACTION STEAM CENTRE * © BOE * © China Science and Technology Museum * © China Science and Technology Museum * © China Science and Technology Museum * © China Science and Technology Museum * © China Science and Technology Museum * © China Science and Technology Museum
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-01/DSC09618_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 12: STEM training"></div><p align="center"><em>Image 12: STEM training</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-01/DSC09580.jpg.webp?w=800&ssl=1&quality=75" alt="Image 13: STEM training"></div><p align="center"><em>Image 13: STEM training</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-01/DSC09473.jpg.webp?w=800&ssl=1&quality=75" alt="Image 14: STEM training"></div><p align="center"><em>Image 14: STEM training</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-01/DSC09549_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 15: STEM training"></div><p align="center"><em>Image 15: STEM training</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/Image%20%282%29.jpg.webp?w=800&ssl=1&quality=75" alt="Image 16: Beijing STEM training"></div><p align="center"><em>Image 16: Beijing STEM training</em></p>
-
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/DSC00988.JPG?itok=IYpJgqRT" alt="Image 17: Workshop at a museum"></div><p align="center"><em>Image 17: Workshop at a museum</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/A7400836.JPG?w=800&ssl=1&quality=75" alt="Image 18: Workshop at a museum"></div><p align="center"><em>Image 18: Workshop at a museum</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/A7403226.JPG?w=800&ssl=1&quality=75" alt="Image 19: workshop"></div><p align="center"><em>Image 19: workshop</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/0K3A9021.JPG?w=800&ssl=1&quality=75" alt="Image 20: People in a workshop"></div><p align="center"><em>Image 20: People in a workshop</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/A7400621.JPG?w=800&ssl=1&quality=75" alt="Image 21: People in a workshop"></div><p align="center"><em>Image 21: People in a workshop</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/A7401358.JPG?w=800&ssl=1&quality=75" alt="Image 22: People in a workshop"></div><p align="center"><em>Image 22: People in a workshop</em></p>
-
 对于准备迈出下一步的青年创新者，教科文组织 “科学和工程创业训练营” （Science-Engineering Entrepreneurship Bootcamps）为其提供启动平台。安哥拉一支名为 HEXTECH 的非洲青年工程师团队便通过培训设计出一款智能适配器，用于应对非洲大陆能源获取这一重大挑战。
 
 训练营让我看到了我所说的“非洲英雄”——他们来自非洲，已经投身实践并成为企业家。这让我明白，只要有非洲人能够做到，我也一定能够做到。
-
-贡巴鲁梅（Wellington Gombarume）津巴布韦训练营学员、电子工程师
-
-* The winning team, HEXTECH, with UNESCO staff and jury members
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-05/image-20240913-140815-b19bde07.jpeg.webp?w=800&ssl=1&quality=75" alt="Image 23: A group picture of the winning team HEXTECH"></div><p align="center"><em>Image 23: A group picture of the winning team HEXTECH</em></p>
-
-© UNESCO * © UNESCO * © UNESCO
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-05/11.jpg.webp?w=800&ssl=1&quality=75" alt="Image 24: Group photo of the Entrepreneuship Bootcamp"></div><p align="center"><em>Image 24: Group photo of the Entrepreneuship Bootcamp</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-05/4_2.jpg.webp?w=800&ssl=1&quality=75" alt="Image 25: A group of young engineers discussing with each other"></div><p align="center"><em>Image 25: A group of young engineers discussing with each other</em></p>
 
 教科文组织也在量子科学等前沿领域开辟类似机遇。在这些领域，全球南方女性占比尤为不足。来自非洲15个国家的40名女性科学家参加了由 9场课程 组成的量子计算基础培训。她们提出的见解如今正在为教科文组织“ 全球量子倡议 ”的制定提供参考。
 
@@ -1406,35 +1330,19 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 除教科文组织自身实施的项目外，科学十年的另一项核心机制，是对世界各地的科学倡议给予正式认可。科学十年每年2次公开征集倡议，邀请会员国、机构、科学家、各类组织提交其计划、项目和活动。每项提案均须经过 严格审查 ：首先由秘书处审核，再根据其规模提交咨询委员会和执行委员会审议。通过审议后，倡议可获得正式认可，并以科学十年的名义开展活动。目前，已有70个国家的283项倡议获得认可，支持着全部17项可持续发展目标。科学十年开发了 在线平台 ，对这一日益壮大的社区进行可视化呈现，提高其关注度，并促进倡议之间及倡议与公众之间的交流合作。
 
-* Agroecology farm in Cambodia (NGO free schools for girls), an IDSSD-en-dorsed initiative led by Toutes à l'école and Happy Chandara Schools
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/HappyChandara-2025-J4-LR-38%20Antony%20Holvoet.jpg.webp?w=800&ssl=1&quality=75" alt="Image 26: Agroecology farm for girls in Cambodia"></div><p align="center"><em>Image 26: Agroecology farm for girls in Cambodia</em></p>
-
-© Antony Holvoet/Toutes à l'école * Women at the Core: Digital Community Centers for Inclusive Innovation, an IDSSD-endorsed initiative led by New Sun Road Guatemala
-
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/NewSunRoad-01060%20%281%29.jpg.webp?itok=e3mhT79N" alt="Image 27: Women at the Core: Digital Community Centers for Inclusive Innovation - New Sun Road Guatemala"></div><p align="center"><em>Image 27: Women at the Core: Digital Community Centers for Inclusive Innovation - New Sun Road Guatemala</em></p>
-
-© 2025 Ortiz Osejo, Arrechea and Alvarado, Frontiers in Research Metrics and Analytics. New Sun Road P.B.C., Road Guatemala, S.A. * Wings of Sustainable Development: STEAM Laboratory for Scientific Literacy, an IDSSD-endorsed initiative led by Institute of Gifted Child of the National Academy of Educational Sciences of Ukraine
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/photo_2026-06-05_12-18-33.jpg.webp?w=800&ssl=1&quality=75" alt="Image 28: Wings of Sustainable Development: STEAM Laboratory for Scientific Literacy"></div><p align="center"><em>Image 28: Wings of Sustainable Development: STEAM Laboratory for Scientific Literacy</em></p>
-
-© Maksym Halchenko, Institute of Gifted Child of the National Academy of Educational Sciences of Ukraine * Participants and instructors of the Flyway University Alliance (FUA) Summer School gather for a group photo during a study visit to the United Nations Development Programme (UNDP) China Office. Flyway University Alliance is an IDSSD-endorsed initiative led by Beijing Forestry University.
-
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/Figure3_Summer%20School.jpg.webp?itok=N94XQtUX" alt="Image 29: Flyway University Alliance (FUA)"></div><p align="center"><em>Image 29: Flyway University Alliance (FUA)</em></p>
-
-© Flyway University Alliance Secretariat * Research to Empower (ReTE): Bridging Research Access, an IDSSD-endorsed initiative led by Grace Chenxin Liu.
-
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/ReTE%20Masterclass%20hosted%20at%20Syosset%20Public%20Library%2C%20engaging%20students%20in%20research%20education%20and%20skill-building.%20Photo%20credit%20Grace%20C.%20Liu..jpg.webp?itok=DGvnPUAG" alt="Image 30: Research to Empower (ReTE): Bridging Research Access"></div><p align="center"><em>Image 30: Research to Empower (ReTE): Bridging Research Access</em></p>
-
-© Grace C. Liu and Jessica C. Liu, Research to Empower (ReTE)
-
 正如首届全球大会所展现的那样，科学十年正在将共同愿景转化为集体行动，建立伙伴关系、促进对话，并推动各方作出切实承诺。从巴黎传递出的信息十分明确：推动科学进步，并确保科学成果惠及所有人，是迈向更可持续未来的必由之路。
 
 我们面临的挑战，是确保科学包容、开放、值得信赖，并转化为造福全人类和地球的切实行动。
 
-阿纳尼 联合国教科文组织总干事
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
-Copied to clipboard
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
+
+標籤：科学、技术、工程、数学、年国际量子科技年 2025
 
 
 ---
@@ -3203,70 +3111,6 @@ In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-w
 全民信息计划秘书处项目专家胡献红对互联网治理论坛 数字包容性动态联盟 成员的宝贵贡献表示感谢。新的专题简报还将在全球对话中发挥作用，在 第六届信息无障碍人工智能大会（ AI4IA ） 、 2025 年国际电子政务理论与实践交流会 （ ICEGOV 2025 ）、 全球媒体和信息素养周 （ MIL Week ）、 互联网治理论坛有意义访问政策网络（ PNMA ） 等会议上扩大其影响力 。
 
 全民信息计划系列专题简报以前瞻性为导向，旨在追踪前沿技术的发展及其在构建包容性知识社会方面的影响，探索利用数字公共产品促进可持续发展。其目的是提高会员国和其他利益相关方的认识和能力，使其把握新兴技术带来的机遇，同时应对相关风险。
-
-
----
-### 2025年世界文化政策与可持续发展会议：教科文组织呼吁强化文化政策和艺术家保障
-
-*2025-09-30 18:22*
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/banner_mobile/article/2025-09/MONDIACULT%202025%20%281%29_0.png.webp?w=800&ssl=1&quality=75" alt="Image 1: story_mondiacult_2025"></div><p align="center"><em>Image 1: story_mondiacult_2025</em></p>
-
-© Shutterstock / basiczto
-
-故事
-
-目前，93%提交报告的联合国教科文组织会员国已在本国可持续发展规划中纳入文化维度。然而，2024年一项调查显示，62%的文化专业人员表示其经济与社会权利保障匮乏或缺失。为解决这一问题，2025年“世界文化政策与可持续发展会议”（MONDIACULT 2025）将汇集163国的120多位文化部长和代表，共塑文化政策的未来。
-
-30 September 2025
-
-对津巴布韦音乐家瓜库（Michelle Gamuchirai Gwaku）而言， 音乐不仅是职业 ，还是颂扬自身文化遗产的方式。通过演奏津巴布韦传统乐器姆比拉琴（Mbira），她在延续祖辈传统的同时，也赋予其当代新声。
-
-这不仅关乎音乐，还关乎修筑跨越代际与文化的桥梁，教导年轻一代文化遗产的重要性，并探索保护遗产的新途径。
-
-瓜库
-
-这种对守护文化遗产的执着，在世界各地皆有体现。在墨西哥，传统刺绣不仅是审美表达或谋生手段，更是一种鲜活的语言，承载着故事、象征、地域身份。每个纹样都映刻着与仪式、自然、社会运动相连的集体记忆。
-
-尽管文化在传递意义、促进可持续发展中扮演关键角色，教科文组织2024年开展的调查仍指出进一步行动的必要性。仅9%的受访艺术家和文化专业人员表示，其经济与社会权利受到适当或良好保障。而高达62%的受访者认为其权益保障匮乏甚至缺失，凸显了在保护创意经济人才方面的持续挑战。
-
-我需要专注于建立一个可持续、不只依赖个人资金发展的事业。我的艺术应惠自身，也应滋养社区。
-
-* © UNESCO ROSA * © UNESCO Mexico
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/IMG-20230704-WA0037%20%28002%29.jpg.webp?w=800&ssl=1&quality=75" alt="Image 2: txt-media_Mhofukadzi_mondiacult"></div><p align="center"><em>Image 2: txt-media_Mhofukadzi_mondiacult</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/54397718944_166e617123_c.jpg.webp?w=800&ssl=1&quality=75" alt="Image 3: txt-media_embrodery_mexico"></div><p align="center"><em>Image 3: txt-media_embrodery_mexico</em></p>
-
-1/
-
-教科文组织世界文化政策与可持续发展会议呼吁各国加强文化政策建设和对艺术家的保障。2025年9月29日至10月1日， 会议 在西班牙巴塞罗那汇集120多位文化部长，重申必须将文化作为社会融合和韧性的核心要素全面融入公共政策。
-
-这绝非一次常规会议，而是对紧急状况的回应。我们正面临多边主义的退潮和史无前例的地缘政治分裂。但文化正是凝聚人心、重建秩序与尊严的驱动力量。我们在会议上强调：文化，是对世界种种裂痕的一种政治回应。
-
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/square_64/public/medias/image/people/2022/07/InstallationDG22112021%20%28carr%C3%A9%29.jpg.webp?itok=X9uBSB8c" alt="Image 4: 联合国教科文组织总干事"></div><p align="center"><em>Image 4: 联合国教科文组织总干事</em></p>
-
-奥德蕾·阿祖莱 联合国教科文组织总干事
-
-© UNESCO
-
-今天，文化遗产依然脆弱，面临气候变化、快速城镇化、武装冲突、抢劫、非法贩运等多重威胁。为此，教科文组织在2022年世界文化政策与可持续发展会议（MONDIACULT 2022）上发布了“ 被盗文化财产虚拟博物馆 ”这一开创性平台，纪录被带离其所属社区的文化财产，并提供相关教育内容。该沉浸式平台收录230余件文物，为公众提供探索、研究、欣赏的独特空间，从而提升对文化财产非法贩运问题的认识，并进一步强调在各层级开展合作与保持警觉的紧迫性。
-
-* © UNESCO * Opening ceremony of Mondiacult 2025
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/54820107648_a0e356a685_c.jpg.webp?w=800&ssl=1&quality=75" alt="Image 5: txt-media_mondiacult_story"></div><p align="center"><em>Image 5: txt-media_mondiacult_story</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/54818856457_7f50f18d82_w.jpg.webp?w=800&ssl=1&quality=75" alt="Image 6: txt-media_story_mondiacult"></div><p align="center"><em>Image 6: txt-media_story_mondiacult</em></p>
-
-© UNESCO * Opening ceremony of Mondiacult 2025
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/54819981855_e887717b95_w.jpg.webp?w=800&ssl=1&quality=75" alt="Image 7: txt-media_story_mondiacult"></div><p align="center"><em>Image 7: txt-media_story_mondiacult</em></p>
-
-教科文组织在2025年世界文化政策与可持续发展会议上的领导地位，彰显其将文化置于全球和平与可持续发展议程的核心地位的坚定承诺。为此，教科文组织积极推动将文化作为独立发展目标，纳入联合国2030年后可持续发展议程。
-
-文化不仅是经济增长的引擎，更是基本人权，在促进身份认同、社会融合、韧性方面发挥关键作用。
-
-Copied to clipboard
 
 
 ---

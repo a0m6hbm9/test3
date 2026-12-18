@@ -1,3 +1,23 @@
+### HK told to brace for cold weather
+
+*2026-12-18 18:47*
+
+added by RTHK
+
+HK told to brace for cold weather
+
+2026-12-18 HKT 18:47
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882062_1_20261218184726.jpg&q=75" alt="The Observatory says the mercury will drop significantly during the day on Saturday and dip further in the next few days. File photo: RTHK"></div>
+
+The Observatory says the mercury will drop significantly during the day on Saturday and dip further in the next few days. File photo: RTHK
+
+Temperatures on high ground may approach freezing, with the minimum urban reading forecast to fall to around 10 to 11 degrees Celsius on Sunday and Monday as a cold front affects southern China, the Observatory said. It said the cold front will bring stronger northerly winds and rain, with the mercury falling significantly on Saturday from 19 degrees early on to a low of 13 degrees in the urban areas, and a couple of degrees lower in many areas. Temperatures will remain low on Sunday and Monday, the Observatory said, adding that parts of the New Territories will be very cold, and high ground temperatures may approach freezing. The minimum temperatures in the urban areas will be around 10 to 11 degrees. "As it will be windy, wind chill effect will be significant," the Observatory said. It urged members of the public, especially those taking part in outdoor activities, to pay attention to changes in the weather. It also reminded the public to keep warm and look after the elderly and people with chronic illnesses.
+
+Edited by Edmond Fong
+
+
+---
 ### Intangible cultural heritage bears honour for its reps
 
 *2026-12-18 17:52*
@@ -8,7 +28,7 @@ Intangible cultural heritage bears honour for its reps
 
 2026-12-18 HKT 17:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882045_2_20261218153319.jpg?w=1200&ssl=1&quality=75" alt="The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882045_2_20261218153319.jpg&q=75" alt="The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association"></div>
 
 The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association
 
@@ -28,7 +48,7 @@ More comprehensive elderly services to arrest declines
 
 2026-12-18 HKT 17:38
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882047_1_20261218153736.jpg?w=1200&ssl=1&quality=75" alt="The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882047_1_20261218153736.jpg&q=75" alt="The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK"></div>
 
 The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK
 
@@ -48,7 +68,7 @@ Hang Seng Index rises as mainland markets end flat
 
 2026-12-18 HKT 17:24
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882050_1_20261218163918.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882050_1_20261218163918.jpg&q=75" alt="The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK"></div>
 
 The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK
 
@@ -68,7 +88,7 @@ IShowSpeed surpasses 64m subscribers in HK
 
 2026-12-18 HKT 16:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882055_1_20261218163833.jpg?w=1200&ssl=1&quality=75" alt="IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882055_1_20261218163833.jpg&q=75" alt="IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream"></div>
 
 IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream
 
@@ -1985,21 +2005,3 @@ Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the ag
 The world's largest business organisation, representing more than 45 million companies across over 170 countries, is set to establish a dedicated global trade and finance hub in Hong Kong. The initiative is part of a bilateral agreement signed between the International Chamber of Commerce (ICC) and the Hong Kong Monetary Authority (HKMA) to deepen collaboration on trade finance. HKMA chief executive Eddie Yue said the new hub offers significant benefits both internationally and locally. "From a global perspective, the hub will strengthen the ICC's capacity to develop and maintain international trade finance rules and standards," he said. "With Asia playing an increasingly important role in global trade, bringing more regional perspective and practical market experience into this process will help ensure that these standards remain relevant. "For Hong Kong, having the hub here will bring our financial community closer to the ICC's global network and expertise as well. "This will help our industry keep pace with international developments, facilitate the adoption of global standards, and also support the further modernisation of trade finance in Hong Kong." ICC secretary-general, John Denton, said the establishment of the hub could help narrow a US$2.7 trillion global trade finance gap, referring to the shortfall between what businesses may seek in funding and what lenders approve. "Our aim is to bridge that gap to ensure that US$2.7 trillion gap, which actually is making it impossible for so many good businesses to prosper, to get finance, to drive trade, to actually enable their families and their communities to be as prosperous as they can, is actually met," he said. "We have to build the rules, we have to lower the cost, we actually have to make it available to all those businesses, and that's what we want to do so we can bridge that gap, and that'll be a key part, I think, underlying why we're pulling this whole hub together and placing it in Hong Kong." Under the agreement, the HKMA will work with the ICC and industry associations to help local firms adopt ICC trade finance rules and standards, while supporting the ICC Global Banking Commission in developing practical global rules. Hong Kong will also host the ICC's flagship summit on global digital trade and finance next year, alongside the annual meeting of the ICC Global Banking Commission. In addition, the HKMA, the ICC and the Asia Global Institute of the University of Hong Kong will launch a multi-year research programme on global trade developments. The HKMA and ICC also agreed to boost capacity building through fellowship programmes and pursue closer cooperation in sustainable trade finance, market intelligence, and emerging technologies such as tokenisation and digital money.
 
 Edited by Tony Sabine
-
-
----
-### Warner Cheuk calls for better cybersecurity awareness
-
-*2026-12-15 16:32*
-
-added by RTHK
-
-Warner Cheuk calls for better cybersecurity awareness
-
-2026-12-15 HKT 16:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881615_1_20261215161700.jpg&q=75" alt="Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK"></div>
-
-Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK
-
-Deputy Chief Secretary Warner Cheuk on Tuesday urged data users to raise awareness on safeguarding cybersecurity and enhance their systems to prevent attacks. Cheuk made the call at a joint meeting of the Legislative Council's Panel on Information Technology and Broadcasting and Panel on Security. Cheuk said over the past two months, hackers had been using agentic AI technologies to conduct round-the-clock scanning to look for system vulnerabilities of enterprises and organisations, and steal their customers' data. The city's privacy watchdog received 345 data breach notifications in the first 11 months of this year – a 53 percent increase compared with the same period in 2025, he said. Cheuk said not enough is being done to protect people's personal data. "In recent months, police found that some incidents happened because data users – which are enterprises and organisations – were not doing enough in terms of how they store personal data," he said. "What we are saying is that these were not some high-tech, cutting-edge attacks. Data users basically failed to carry out some basic maintenance." He also called on data users to review whether the data they collect was necessary, and how they could better protect it. Cheuk said the government had rolled out 18 measures to enhance cybersecurity, including offering free one-off AI-powered scans for small and medium enterprises as well as non-governmental organisations. As of Monday, the Hong Kong Computer Emergency Response Team Coordination Centre had received more than 650 applications for such scans, he said. Cheuk added that the centre is expected to offer the AI scans for some 3,000 institutions within three months.

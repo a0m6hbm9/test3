@@ -1,3 +1,23 @@
+### 2026年越南经济和2027年预测：亚洲开发银行积极评价越南经济增长前景
+
+*2026-12-18 14:24｜更新：2026-12-18 14:53｜Vietnam+ (VietnamPlus)*
+
+越通社河内 ——尽管外部变化难以预料，2026年越南经济仍保持令人瞩目的增长势头。亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨（Scott Roberts）近日接受越通社记者采访时，就2026年越南增长成果、2027年前景及今后需优先推进的改革分享了看法。 斯科特·罗伯茨表示，尽管全球形势不确定，越南经济仍取得令人瞩目的成果。2026年第三季度GDP增长9.95%，前9个月增长9.01%。《2026年12月亚洲发展展望》（ADO）报告预测越南全年经济增长9.0%，通胀率为4.6%。 这一增长势头由制造业、出口、国内消费和投资活动的强劲推动。值得注意的是，贸易和投资持续稳步增长，2026年1月至11月货物贸易总额创下1.14万亿美元纪录。然而，78.1亿美元贸易逆差以及FDI企业出口比重高达81.6%，表明需要提高国内增加值。 斯科特·罗伯茨指出，我们需要更深入看待表面数字背后的情况。过去一年一些增长动力具有可持续结构性，包括越南深度融入全球价值链、投资环境具有吸引力、生产能力不断扩大、基础设施日益改善以及国内市场强劲增长。 与此同时，其他一些因素可能只是暂时性的，如公共投资项目资金拨付进度、信贷增长以及为应对全球贸易不确定性而提前加快的出口活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaUHXHovuvnzOmORQtF-v0q_didm3dwVWRbo_3TBniG0zJ-nogcAGJ23WJq7drJal1LqkjxvrU95ZVMmCO6_qZOC5Xugb6y5Nv_zg2YHJI_jt%2Fvnanet_potal-gms-28-dien-dan-chinh-quyen-dia-phuong-9190350.jpg.avif&q=75" alt="vnanet_potal-gms-28-dien-dan-chinh-quyen-dia-phuong-9190350.jpg"></div><p align="center"><em>vnanet_potal-gms-28-dien-dan-chinh-quyen-dia-phuong-9190350.jpg</em></p>
+
+亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨。图自越通社
+
+斯科特·罗伯茨强调，投资必须有助于提高生产率，出口必须创造更多国内价值，消费必须得到收入增长和更高质量就业的支撑。越南已证明快速增长能力。下一个挑战是以更高质量维持这一增长势头。 对于2027年，斯科特·罗伯茨认为，越南将保持强劲增长势头。他指出，2026年12月ADO报告预测2027年越南经济增长8.2%，通胀率为4.2%。 国内消费、公共和私人投资、生产及出口预计将继续成为主要增长动力。越南还可受益于全球供应链多元化、数字化转型和向清洁能源转移趋势。 然而，全球贸易、能源价格、汇率和国际金融条件相关不确定性仍处于高位。国内方面，截至2026年9月银行信贷余额同比增长16.7%，而2025年信贷/GDP比率本已处于145%的高位。因此，投资质量需受到密切监督。 斯科特·罗伯茨表示，越南有可行路线图到2045年成为高收入国家，但需要维持比过去三十年更快的人均收入增长速度。 数十年来，越南经济增长较多依赖丰富劳动力、投资资本、城市化进程和深度融入全球经济。然而，形势正在变化，人口开始老龄化，劳动力成本上升，国际竞争日益更多依赖技术。在此背景下，劳动生产率必须对增长作出更大贡献。 为此，斯科特·罗伯茨强调了三项相互补充的改革优先。第一，营造有利于高生产率和创新创造企业发展的环境。 第二，提高基础设施质量和投资效率。稳定能源来源、高效物流系统、数字连接和适应气候变化的基础设施可帮助显著降低经营成本。此外，公共投资应发挥“种子资本”作用，吸引私人企业共同参与，而不是替代他们工作。 第三，投资于人。教育和培训系统需更贴近企业和新兴产业实际需求。 所有这些改革都要求有效运行的制度、明确划分责任和一致执行能力。
+
+越南不必完全放弃基于投资的增长模式，而需使投资活动更有效、回报更高。目标是在每单位资本、劳动力、能源和自然资源上创造更多价值。成为高收入经济体不只是扩大经济规模，而是全面转变经济创造价值的方式。
+
+亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨
+
+標籤：2026年越南经济、经济预测、亚洲开发银行、越南经济、经济增长前景、亚洲开发银行（ADB）驻越南国别主任、DLVN
+
+
+---
 ### 进出口总额突破1万亿美元大关 越南巩固贸易地位
 
 *2026-12-18 12:32｜更新：2026-12-18 14:26｜Vietnam+ (VietnamPlus)*
@@ -20,7 +40,7 @@
 
 越通社河内——在每一批越南商品进入新市场、每一份合同签署或每一项贸易障碍得到化解的背后，都离不开商务处干部的支持与陪伴。越南驻外商务处系统正日益深入地参与市场开放、企业对接、风险应对以及保护越南商品合法权益等工作。 在越南迈入新发展阶段、力争实现2026—2030年国内生产总值（GDP）年均增长10%以上的背景下，出口继续成为推动经济发展的重要动力。2026年，越南工贸部门被赋予实现出口增长15%至16%的目标，力争将出口额提升至5460亿至5500亿美元。 越南工贸部部长黎孟雄强调，为实现高速和可持续发展目标，越南必须在工业、能源、贸易和国际一体化领域取得实质性突破，着力从粗放式发展向提升质量、效益和附加值转型。在此进程中，越南驻外商务处系统必须成为国家对外经济调控能力的重要组成部分，坚持统一运作、突出重点，并与国家各阶段的发展优先事项紧密结合。 本着以企业为中心的方针，各驻外商务处积极提供市场信息、核实合作伙伴资质、调研分销体系并快速应对突发问题。在菲律宾，越南商务参赞黎富强每日更新市场动态，并运用数字工具和人工智能缩短数据收集时间，将精力集中于分析研判和向企业提出建议。商务处还支持平西食品股份公司与合作伙伴对接、参加展会，拓展进入当地零售体系的机会。 在北欧，越南驻瑞典兼驻丹麦、挪威、爱尔兰和拉脱维亚商务参赞阮氏黄翠表示，产品要想站稳脚跟，必须符合当地法规、消费偏好和市场时机。商务处为此建立了信息网络和合作伙伴数据库，组织宣传推广、试用体验活动并帮助对接分销商。 各驻外商务处还积极助力推动贸易框架协定。历经7年多时间、12轮谈判，《越南与以色列自由贸易协定》（VIFTA）于2023年7月25日正式签署，并于2024年11月17日生效。商务参赞黎泰和表示，越南驻以色列商务处在双方谈判代表团之间发挥了桥梁作用，负责传递信息、督促谈判进度并推动化解难点堵点。2026年，《越南与欧洲自由贸易联盟（EFTA）自由贸易协定》谈判历时14年，经16轮正式谈判和5轮技术谈判后宣告结束。越南驻瑞典商务处为传递EFTA相关标准、支持企业了解市场机遇和法规发挥了作用。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D25DaZrvSeGIcTUs19XlIU2S2w6wQc95RQKDwKSAxuaZVM6XP3O5Ng4jqYx5U6cdxbWro2UAfIvGt8OQ94mzbn2RB0a8LrhigsPFGQ_bbN72AtDUl_dYriLyMgtB16mUH7A/vnanet_potal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-1.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-1.jpg"></div><p align="center"><em>vnanet_potal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D25DaZrvSeGIcTUs19XlIU2S2w6wQc95RQKDwKSAxuaZVM6XP3O5Ng4jqYx5U6cdxbWro2UAfIvGt8OQ94mzbn2RB0a8LrhigsPFGQ_bbN72AtDUl_dYriLyMgtB16mUH7A%2Fvnanet_potal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-1.jpg.avif&q=75" alt="vnanet_potal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-1.jpg"></div><p align="center"><em>vnanet_potal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-1.jpg</em></p>
 
 越南驻墨西哥商务参赞阮氏庄在第32届墨西哥外贸大会（Congreso COMCE 32）上介绍越南展位。图自越通社
 
@@ -30,19 +50,63 @@
 
 
 ---
-### 全国抗战日80周年：党和国家领导人瞻仰胡志明主席陵
+### 越南政府党委召开第三次全体会议
 
-*2026-12-18 09:51｜更新：2026-12-18 09:54｜Vietnam+ (VietnamPlus)*
+*2026-12-18 18:04｜更新：2026-12-18 18:18｜Vietnam+ (VietnamPlus)*
 
-越通社河内——值此纪念全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月18日上午，越共中央委员会、国家主席、国会、政府代表团前往向胡志明主席陵敬献花圈和入陵瞻仰胡志明主席遗容，并在北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。 越共中央总书记、国家主席苏林，越南政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦秀以及诸位领导和原领导同志参加活动。 越南领导代表团的花圈飘带上写着“永远铭记胡志明主席的伟大功劳”。 随后，由越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀率领的越南祖国阵线中央委员会代表团敬献花圈，瞻仰胡志明主席陵。 在胡志明主席英灵前，各位代表表达了无限的感激之情，虔诚缅怀胡志明主席为党和民族革命事业作出的巨大功勋。他将毕生奉献给国家和人民，引领我们党和人民取得了一个又一个辉煌胜利。 80年前的1946年12月19日，面对法国殖民者侵略的野心，胡志明主席发出的《全国抗战号召书》成为江山发出的神圣召唤，强有力地激发了全民族的爱国热情、独立自由意志和团结精神。发动全国抗战的决策彰显了以胡志明主席为首的越南共产党的胆略、智慧与战略眼光；证明了“没有什么比独立和自由更可贵”的真理，成为越南民族坚强不屈意志与和平渴望的光辉象征。 发扬这一精神，在党的领导下，我国人民顽强奋斗，坚决捍卫革命成果，推进国家建设和发展事业。特别是革新开放事业在各领域带来了深刻、全面的变革；越南的潜力、地位和国际威望不断提高，人民生活日益改善。这些成就是全民族大团结力量的生动体现，彰显了对党、胡志明主席和我国人民所选择道路的坚定信念，同时继续凝聚起建设和平、独立、富强、繁荣、文明、幸福的越南的信心、意志和渴望。
+越通社河内——12月18日下午，越共中央政治局委员、政府党委书记、政府总理黎明兴主持召开2025—2030年任期政府党委第三次全体会议。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NwouKHqO6Xjnk0NMud9dux0DPPO-yCZttoUBECYgqb1eEl7O-EhjO7cgusRmr-AF4MvC_OmxHSDgUfyMvTbyvMShDDK8RwlsTHb5FK8bpUxPZk8IFs8-yG0E9lw3aztdCljRpDc4Cc-C4WWSb1n925sQnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-2.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-2.jpg"></div><p align="center"><em>vnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-2.jpg</em></p>
+会议通过了2026年工作总结、政府党委执行委员会年度领导指导工作及2027年重点任务、党委常务委员会年度自我检查等报告和会议决议草案，并审议通过2027年工作计划、2026年财务报告及党内检查监督工作报告。此外，会议履行了2025—2030年任期政府党委检查委员会增补委员的选举程序，并责成该委员会选举副主任。
 
-越南领导代表团前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。同志越通社
+会议指出，2026年世界和地区形势快速复杂演变，对经济社会发展造成多重影响。这是越共十四大决议实施的第一年，也是举行第十六届国会和各级人民议会代表选举的一年。在党中央、政治局和书记处领导下，政府党委、政府和政府总理革新领导方式，统筹推进党建、经济社会发展、国防、安全和对外工作。尽管面临超出预期的困难，国家仍在各领域取得重要成果，基本完成既定主要目标。
 
-随后，越共中央委员会、国家主席、国会、政府代表团以及越南祖国阵线中央委员会代表团前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。越南领导代表团的花圈飘带上写着“永远铭记各位英雄烈士的伟大功劳”。（完）
+黎明兴要求政府党委各委员根据会议决议制定具体实施方案，重点落实政府2027年《第01/NQ-CP号决议》，确保完成经济社会发展计划、国家财政预算及党建工作各项目标。
 
-標籤：全国抗战日80周年、瞻仰胡志明主席陵、苏林总书记、黎明兴总理、陈青敏主席、英雄烈士纪念碑、全国抗战号召书、全民族大团结、CPTPP、NQ 59
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp-6dmIcbpmHYXa8_Dyqz2Yt3HMUUgbiHxSV_H3bXTEnC-KfznKyZ2lq2XqqwkXC0E234gO9mHDElyuqb5UaCF5TNUg8-W-arPQJ4f1YY-9nNkZBObnN1TaxcQuYEC5Ydy7x0DsyRJ4DFcXdpxZRBHGY3kOXY1VhQOrNHYcwyP6sA%2Fvnanet_potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-9230124.jpg.avif&q=75" alt="vnanet_potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-9230124.jpg"></div><p align="center"><em>vnanet_potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-9230124.jpg</em></p>
+
+政府总理黎明兴在会议上发表讲话 图自越通社
+
+关于2027年重点任务，黎明兴要求将落实中央和政治局战略决议纳入各部委、部门和地方工作计划，并针对越共中央总书记、国家主席苏林提出的战略性和新出现的问题制定切实措施，重点统筹配置资源，保障2027年实现两位数增长；壮大本土企业，促进国内市场发展，完善商品流通体系；大力发展物流业，降低物流成本，支持生产经营和创造可持续就业。 同时，要深入落实第57-NQ/TW号决议，释放科学技术、创新和数字化转型的新增长动力；精简中间环节，下放决策权限，强化各部委和地方主要负责人的责任，提高资源使用效率，确保2027年形成具体应用成果，提升治理能力、劳动生产率和经济竞争力。 政府总理强调，要完善体制机制，盘活存量资源，推进行政手续改革，破解生产经营瓶颈，做好潜在风险应对，维护宏观经济稳定。 黎明兴总理指出，政府第01号决议及各部委、部门和地方的工作计划必须具体、周密、具有可操作性，并根据高、中、低不同增长情景，制定相应的经济调控方案。（完）
+
+標籤：越南政府党委、政府党委第三次全体会议、2025—2030年任期、黎明兴、2026年工作总结、2027年工作计划、经济社会发展、党建工作、重点任务、工作措施
+
+
+---
+### 黎明兴总理：将体制打造成为国家动力、资源和竞争优势
+
+*2026-12-17 15:46｜更新：2026-12-17 16:08｜Vietnam+ (VietnamPlus)*
+
+越通社河内 ——12月17日，越南政府总理黎明兴在河内出席司法部门2026年工作总结暨2027年工作部署会议。会议以线上线下相结合方式举行，主会场设在司法部总部，并与全国各省、市人民委员会进行视频连线。 发挥体制质量“把关人”作用 黎明兴总理在会议指导发言时强调，为实现今后快速、可持续发展，越南需要现代、透明、通畅的法律基础，不仅解决瓶颈，还疏通资源，为革新和国家发展开辟道路。 评价2026年工作成果时，黎明兴总理认可司法部做好党建工作、履行好职能任务和组织机构工作，同时接收一些新任务；体制战略参谋工作得到提升，中央完善体制和执行法律指导委员会常设机构作用得到发挥；完成大量立法工作，首次在全国范围组织对4.3万多份法律规范性文件进行全面审查。判决执行、司法行政、司法辅助和数字化转型工作也取得许多进步。 黎明兴总理代表政府表彰司法部门的努力和成果，同时指出一些不足之处，如政策质量不均衡；一些部委立法纪律、规矩不严；法律组织实施仍较薄弱；法制干部队伍质量不均衡。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaV7xfT82XSY6v_F0KgVIS7-vBs1ulzcsN8KYwtvQkF3KFW0N_kqc2orVVeixNRkn9wTzjtuO9hLeJu64n9rofOvcxmSVteyvAsX58jLSReAfmWcHnyMSSf7zVzHo2NHM1MUKsmc7wxa0y2wejONeflxB4nYBe2VcmYbb0AVqsVrw%2Fvnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-2027-9225701.jpg.avif&q=75" alt="vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-2027-9225701.jpg"></div><p align="center"><em>vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-2027-9225701.jpg</em></p>
+
+政府总理黎明兴与各位代表合影。图自越通社
+
+黎明兴总理要求司法部门将建党整党与建设专业、现代、廉洁、纪律、规矩的司法行业相结合，发挥政府和国会战略参谋和体制质量把关机构作用，按期保质落实2027年立法计划和第十六届国会立法方向，同时提高政策审查质量并视其为关键任务。 全面革新法律组织实施工作 黎明兴总理要求确保法律生效后同步、及时组织实施，督促颁布各项实施细则，特别是2027年初生效的法律，不让文件积压状况重演。同时，全面革新法律组织实施工作，加强检查、审查、处理矛盾、重叠、不合理规定，并建设法律规范性文件颁布后效果评估指标体系。 2027年，司法部需抓紧完善、提请颁布和开展三项重要方案：完善国家法律体系战略；建设守法文化，确保崇尚宪法和法律成为社会一切主体行为标准；2026—2031年阶段促进革新、提高法律组织实施工作效率。 对于民事判决执行工作，黎明兴总理要求完成被交付指标，在腐败、经济案件，特别是大案资产追回中创造明显转变。 关于国际投资争端，黎明兴总理指示从应对思维转向主动预防，从政策制定和实施大项目环节加强法律风险早期预警，确保国内法与国际承诺相兼容。同时，建设足以参与解决争端、保护国家和民族利益的越南律师、专家队伍。 黎明兴总理要求推进司法领域改革，提高人力资源质量并在数字化转型中实现突破，特别是完善国家法律数据库、行业数字平台和人工智能应用。 强调完善体制、法律是整个政治体系共同任务，不仅是司法行业，黎明兴总理相信，司法部门将圆满完成被交付任务，为将体制真正打造成为国家动力、资源和竞争优势，推动国家快速、可持续发展作出贡献。（完）
+
+標籤：黎明兴总理、机制体制、政府总理、司法、司法部门、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66
+
+
+---
+### 越南政府总理黎明兴部署司法部门2027年重点任务
+
+*2026-12-17 18:26｜Vietnam+ (VietnamPlus)*
+
+12月17日，越南政府总理黎明兴在河内出席司法部门2026年工作总结暨2027年工作部署会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F64RNkQrEgDw%2Fhqdefault.jpg&q=75"></div>
+
+评价2026年工作成果时，黎明兴总理认可司法部做好党建工作、履行好职能任务和组织机构工作，同时接收一些新任务；体制战略参谋工作得到提升，中央完善体制和执行法律指导委员会常设机构作用得到发挥；完成大量立法工作，首次在全国范围组织对4.3万多份法律规范性文件进行全面审查。判决执行、司法行政、司法辅助和数字化转型工作也取得许多进步。
+
+黎明兴总理要求司法部门将建党整党与建设专业、现代、廉洁、纪律、规矩的司法行业相结合，发挥政府和国会战略参谋和体制质量把关机构作用，按期保质落实2027年立法计划和第十六届国会立法方向，同时提高政策审查质量并视其为关键任务。确保法律生效后同步、及时组织实施，督促颁布各项实施细则，特别是2027年初生效的法律，不让文件积压状况重演。同时，全面革新法律组织实施工作，加强检查、审查、处理矛盾、重叠、不合理规定，并建设法律规范性文件颁布后效果评估指标体系。
+
+2027年，司法部需抓紧完善、提请颁布和开展三项重要方案：完善国家法律体系战略；建设守法文化，确保崇尚宪法和法律成为社会一切主体行为标准；2026—2031年阶段促进革新、提高法律组织实施工作效率。
+
+对于民事判决执行工作，黎明兴总理要求完成被交付指标，在腐败、经济案件，特别是大案资产追回中创造明显转变。
+
+关于国际投资争端，黎明兴总理指示从应对思维转向主动预防，从政策制定和实施大项目环节加强法律风险早期预警，确保国内法与国际承诺相兼容。（完）
+
+標籤：越南政府总理黎明兴、司法部、2027年重点任务、部署会议
 
 
 ---
@@ -52,7 +116,7 @@
 
 越通社谅山——在谅山省各口岸，货物进出口活动日益活跃，同时对快速、准确、透明办理通关手续也提出了更高要求。为贯彻落实越共中央政治局关于推动科技、创新和国家数字化转型实现突破的第57号决议，推进数字海关系统建设，试点实施与海关单证资料数字化相结合的集中通关模式，越南第六区海关分局已将数字化转型确立为核心举措，旨在提升管理能力，同时为增加财政收入拓展更多空间。 技术赋能改变管理模式 2026年，第六区海关分局继续升级软件系统，开发服务管理与业务工作的应用程序。其中最为突出的是出入境公路运输车辆管理软件，实现了与谅山省数字口岸平台及智慧口岸系统的数据互联共享，为自2027年1月1日起实施口岸基础设施使用费自动征收奠定了基础。 得益于该软件，每辆车的通关手续办理时间从约10分钟缩短至2分钟；一线直接办理业务的海关工作人员从25人减少至5人，精简80%。2026年，该系统累计协助办理出入境车辆超过63.4万辆次，接收电子舱单超过63.4万份。 自2026年9月起，该分局在所有公路口岸推行多份报关单通过同一个二维码进行非现金支付模式。将电子申报、电子货物清单的接收与确认以及在线支付整合起来，有效减少了线下交易和等待时间，进一步提升了公开透明度。 河内阳东发展进出口有限责任公司代表裴林平表示，电子申报和二维码支付帮助企业更加主动地办理手续、调配车辆和安排货物交接计划。经常经由友谊国际口岸通行的宁平省司机阮文安也评价称，电子化手续有助于司机灵活掌握行程，降低额外费用。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D25DaZrvSeGIcTUs19XlIU2QwbG2D3rab0NXnlnyez_m6RytV0aw5mDI82GRgBxADLQGXZitheF94lSGb3J5rOUnlEmrFnPXRSwgt90JesfVYEAFzf-KuxiWhbaoHwbWrLw/vnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg"></div><p align="center"><em>vnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D25DaZrvSeGIcTUs19XlIU2QwbG2D3rab0NXnlnyez_m6RytV0aw5mDI82GRgBxADLQGXZitheF94lSGb3J5rOUnlEmrFnPXRSwgt90JesfVYEAFzf-KuxiWhbaoHwbWrLw%2Fvnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg.avif&q=75" alt="vnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg"></div><p align="center"><em>vnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg</em></p>
 
 整机进口机械设备接受友谊国际口岸海关力量对车架号、发动机号及原产地证明的仔细检查。图自越通社
 
@@ -62,41 +126,11 @@
 
 
 ---
-### 构建现代化、具备区域和国际贸易互联互通能力的口岸经济区
-
-*2026-12-15 03:00｜Vietnam+ (VietnamPlus)*
-
-越通社河内——位于越中边境线上的谅山省芝麻口岸多年来已成为重要的贸易枢纽之一，为促进进出口活动，边境贸易发展，为当地居民创造生计作出了积极贡献。随着发展需求不断提高，口岸地区的基础设施和功能空间仍存在一定局限，尚未充分发挥其潜力和优势。 越南政府总理于2026年9月4日签发了第1723/QĐ-TTg号决定，批准《芝麻口岸区域2045年前总体规划》，为推动芝麻口岸发展成为充满活力、现代化、具备区域和国际贸易互联互通能力的口岸经济区提供法律框架并指明长期方向。 拓展发展空间 对于居住在口岸附近的居民而言，规划的落实和发展空间的拓展不仅有助于改善基础设施面貌，也带来了就业、经商和增加收入的新希望。 谅山省母山乡板信村党支部书记、村长王文比表示，未来，当地道路将进一步拓宽，基础设施将进一步完善，商业和服务业也将不断发展，从而创造更多就业机会，增加居民收入，让边民的生活更加稳定。 根据规划，芝麻口岸区域位于母山乡，规模535公顷，按“两廊三区”模式发展，朝着智慧化、现代化口岸方向推进，加大数字技术和数字化转型在监管及货物通关中的应用力度。该地区将被打造成为国家级、国际级口岸服务、口岸贸易和旅游服务中心，同时完善基础设施体系和服务网络，为吸引投资、培养人才创造有利条件。 为早日将规划落到实处，谅山省人民委员会已颁布规划管理规定，明确各机关、单位和地方在空间、建筑、景观管理及规划组织实施中的责任。 同登-谅山口岸经济区管委会副主任武光庆表示，该单位已落实两大内容，一是编制口岸经济区和芝麻口岸区域内的项目清单上报省人民委员会；二是提请省人民委员会在芝麻口岸区域开展第一和第二分区的规划。这将成为投资者提出投资项目和口岸区域内基础设施投资的具体依据。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/CFC6k9u4sUWlUS47M5adf22ztDL_56vHKABvyBSWLVpL-WNVBMV8ZLx_Xyu35iuWhB0eihXDvmocvhV7_xfBUht_ax_9wM6NgV65lNIn4vAhcrEBv_jo4oLjD8vp3BfxwVYCZDGTN282fs_WT9YsRuXdolvwNpvvzaXKRLs5_Es/vnanet_potal-lang-son-thu-thue-xnk-qua-cua-khau-chi-ma-dat-tren-2150-ty-dong-9196353.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-lang-son-thu-thue-xnk-qua-cua-khau-chi-ma-dat-tren-2150-ty-dong-9196353.jpg"></div><p align="center"><em>vnanet_potal-lang-son-thu-thue-xnk-qua-cua-khau-chi-ma-dat-tren-2150-ty-dong-9196353.jpg</em></p>
-
-谅山省芝麻口岸货场区域。图自越通社
-
-适应新的发展要求 《芝麻口岸区域2045年前总体规划》明确推进交通运输体系和技术基础设施建设，为各功能区互联互通奠定基础，提升货物运输和流通能力。 2026年，芝麻口岸进出口总额超过13亿美元，同比增长76%。随着各功能区基础设施逐步完善，进出口活动将迎来更广阔的增长空间，货物接收、仓储和中转能力也将进一步提升。 芝麻口岸海关队副队长赵光和表示，规划落地实施后，进出口基础设施建设将得到应有关注和投入。这将为海关部门顺利开展工作，提高检查监管效率，缩短货物通关时间创造重要条件。同时，海关部门将继续深入推进行政审批制度改革，应用信息技术，为企业经营活动铺平道路。 芝麻口岸边防哨所政治员陈仲泰中校认为，口岸基础设施建设不仅有助于促进贸易便利化，还有助于提高边境管理和保护效能，维护社会治安秩序，改善当地居民生活。 从企业角度看，芝麻HTT综合进出口服务股份公司总经理梅德忠表示，公司正制定长期发展战略，扩大堆场面积和基础设施规模，以开发新的发展空间，提高经营效益。 将政治局关于新时期区域发展和国家发展空间组织的第27号决议进一步具体化的《芝麻口岸区域2045年前总体规划》为谅山省东部边境地区开辟了长期发展愿景。一个新面貌正被期待形成，使芝麻口岸不仅是贸易连接点，更成为发展动力，助力提升祖国边陲民众的生活水平。（完）
-
-標籤：现代化、区域、国际贸易、互联互通、口岸经济区、Nghị quyết 79、Kinh tế nhà nước、NQ79
-
-
----
-### 越南广治省打造联通海港、机场与口岸的七大增长极
-
-*2026-11-18 16:33｜更新：2026-11-18 16:47｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_ZtBmg-3exD75qpc8HaJavFneYe5uf9RMg5E3BlPwSGOAKeakHIsOJSoSrELcpyrN3AjmjCKiUeiGptJ3oqdBoG00akbmdjPs6baI3ik8dAhDolSbwA5HK8d3ir6DmL3w/vnanet_potal-quang-tri-nang-cao-nang-luc-cang-cua-viet-9047154.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-越通社河内——越南广治省确定打造七大增长极，发展联通海港、机场和口岸的经济走廊，拓展全新发展空间。该省提出，到2030年实现地区生产总值（GRDP）年均增长10%以上的目标。 根据广治省规划，七大增长极具体包括：鸿罗—巴屯—广泽；洞海—完老；东河、由灵、越门、南越门、肇平—甘露；广治东南经济区、海陵、延生、美水、永定；查罗（Cha Lo）国际口岸经济区；劳保（Lao Bảo）国际口岸经济区以及拉莱（La Lay）国际口岸。 广治省确立了将各增长极与城市体系、经济区及跨区域交通基础设施紧密衔接的发展方向。其中，广治省将研究并实施与海港、机场、经济区及工业园区相联动的自由贸易区建设方案；同时推进建设劳保（越南）—丹沙湾（老挝）跨境经济贸易合作区方案。 交通基础设施被广治省确定为连接各发展空间的关键要素。该省着力联通高速公路、海港、口岸及物流体系；推动美水港区投入运营，提升鸿罗国际综合港吞吐能力。同时，广治省还规划在广治—顺化—岘港走廊发展物流服务，并与老挝、泰国和缅甸实现互联互通。 在能源领域，广治省优先推进广泽电力中心、海陵液化天然气（LNG）发电厂以及可再生能源等大型重点项目。该省还与中央有关部门协同推进金宝（Ken Bau）、报黄（Bao Vang）气田天然气在广治省登陆上岸项目，同时积极推动从老挝进口电力。 在城市发展方面，广治省集中建设洞海、东河及沿海城市群，使其与经济区、工业园区和交通枢纽有机衔接；同时推进边境地区城镇建设，以加强贸易往来并深化与老挝各地方的互联互通。
-
-该省规划还明确了到2030年的各项具体经济指标，包括：地区生产总值（GRDP）年均增长10%以上；人均GRDP达到5290美元；数字经济占GRDP比重达30%；工业与建筑业占比达40.7%，服务业占比达43%；全要素生产率（TFP）对经济增长的贡献率超过55%等。（完）
-
-標籤：越南广治省、海港、机场、口岸、增长极、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
 ### 越南工业地产迎来新一轮增长浪潮
 
 *2026-12-18 15:18｜更新：2026-12-18 15:23｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYFG3-E5MqnxDXkLM9-aquWxedzRXtOkR2akmFC1e6ODJBEOKmM7bti-u5zxQigLkybu_hM11QZ9KNohBm41ZsdjRkPv3zsKCfzVX-f79dV63VMinOe7KqEUc59vPT4FopShcFwZyWC4M3Nqb7TjB-8n/vnanet_potal-hoi-thao-co-hoi-vang-tu-bat-dong-san-cong-nghiep-thanh-pho-ho-chi-minh-8154786.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYFG3-E5MqnxDXkLM9-aquWxedzRXtOkR2akmFC1e6ODJBEOKmM7bti-u5zxQigLkybu_hM11QZ9KNohBm41ZsdjRkPv3zsKCfzVX-f79dV63VMinOe7KqEUc59vPT4FopShcFwZyWC4M3Nqb7TjB-8n%2Fvnanet_potal-hoi-thao-co-hoi-vang-tu-bat-dong-san-cong-nghiep-thanh-pho-ho-chi-minh-8154786.jpg.webp&q=75"></div>
 
 越通社河内——据世邦魏理仕（Cushman & Wakefield）发布的《2027年亚太地区工业地产展望报告》（APAC Outlook 2027）预测，工业领域的蓬勃发展浪潮将推动2027年越南经济增长率达到11%。随着外国直接投资（FDI）资金流入，以及物流基础设施体系不断完善，这一增长前景正为越南国内工业地产市场奠定基础。 根据世邦魏理仕越南公司发布的2026年第三季度越南房地产市场最新报告，预计2026年至2028年期间，越南北部工业地产供应量将继续增加。市场预计将新增约8577公顷工业园区用地、近96.5万平方米现成厂房以及约69.2万平方米现成仓库，主要集中在北宁市和海防市。同时，凭借土地储备充足、成本具有竞争力以及互联互通基础设施日益完善等优势，工业发展活动正向兴安省、宁平省和富寿省扩展。 在越南南部，预计2026年至2028年期间，市场将新增约5254公顷工业园区用地和128万平方米现成厂房，并在2030年前新增68.1万平方米现成仓库。截至2026年第三季度，仓库出租率达到93.7%，其中胡志明市高达99.1%。预计新增供应将满足市场现有需求。 此外，隆城国际机场、滨禄—隆城高速公路和三号环城路等重点基础设施项目有望改善区域互联互通能力，从而为货物运输和配送活动提供支持。 与亚太地区（APAC）许多市场供应量下降的趋势相比，越南工业地产仍处于扩张阶段。然而，随着租户日益重视运营效率和物业标准，供应规模已不再是唯一优势。项目质量以及满足企业需求的能力，将在吸引租户方面发挥越来越重要的作用。 世邦魏理仕越南公司办公楼及工业地产租赁部副总监章国端女士认为，尽管亚太地区部分市场的供应量正逐渐收缩，但越南到2030年仍有新增供应的空间。这为市场提前满足企业扩张需求创造了机遇，同时也对产品质量提出了更高要求。 在亚太地区，世邦魏理仕表示，与人工智能（AI）相关产品的出口正成为亚太地区经济的重要增长动力之一。报告显示，来自中国台湾、韩国、中国和东南亚的半导体出口活动正在推动该地区的贸易和商业投资。 除AI之外，国内消费、基础设施投资和生产扩张也继续推动亚太地区工业地产市场发展，帮助印度和东南亚等部分主要经济体保持较高增长，且增长态势比该地区整体水平更加稳定。 由于需求持续保持积极态势，预计亚太地区工业地产市场的空置率将继续下降。根据报告的基准情景，整个地区的空置率将从2025年的10.4%降至2028年的7.2%。这一趋势有望为租金在调整阶段后恢复创造条件。 尽管整体前景积极，市场仍面临三大主要风险：能源价格波动、关税政策，以及受人工智能相关预期影响而出现的股市调整可能性。（完）
 
@@ -104,23 +138,19 @@
 
 
 ---
-### 2026年越南经济和2027年预测：亚洲开发银行积极评价越南经济增长前景
+### 越南红十字会荣获古巴团结勋章
 
-*2026-12-18 14:24｜更新：2026-12-18 14:53｜Vietnam+ (VietnamPlus)*
+*2026-12-18 17:52｜更新：2026-12-18 18:19｜Vietnam+ (VietnamPlus)*
 
-越通社河内 ——尽管外部变化难以预料，2026年越南经济仍保持令人瞩目的增长势头。亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨（Scott Roberts）近日接受越通社记者采访时，就2026年越南增长成果、2027年前景及今后需优先推进的改革分享了看法。 斯科特·罗伯茨表示，尽管全球形势不确定，越南经济仍取得令人瞩目的成果。2026年第三季度GDP增长9.95%，前9个月增长9.01%。《2026年12月亚洲发展展望》（ADO）报告预测越南全年经济增长9.0%，通胀率为4.6%。 这一增长势头由制造业、出口、国内消费和投资活动的强劲推动。值得注意的是，贸易和投资持续稳步增长，2026年1月至11月货物贸易总额创下1.14万亿美元纪录。然而，78.1亿美元贸易逆差以及FDI企业出口比重高达81.6%，表明需要提高国内增加值。 斯科特·罗伯茨指出，我们需要更深入看待表面数字背后的情况。过去一年一些增长动力具有可持续结构性，包括越南深度融入全球价值链、投资环境具有吸引力、生产能力不断扩大、基础设施日益改善以及国内市场强劲增长。 与此同时，其他一些因素可能只是暂时性的，如公共投资项目资金拨付进度、信贷增长以及为应对全球贸易不确定性而提前加快的出口活动。
+12月18日下午，古巴驻越南大使馆在河内举行仪式，向越南红十字会移交古巴共和国团结勋章，并向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaUHXHovuvnzOmORQtF-v0q_didm3dwVWRbo_3TBniG0zJ-nogcAGJ23WJq7drJal1LqkjxvrU95ZVMmCO6_qZOC5Xugb6y5Nv_zg2YHJI_jt%2Fvnanet_potal-gms-28-dien-dan-chinh-quyen-dia-phuong-9190350.jpg.avif&q=75" alt="vnanet_potal-gms-28-dien-dan-chinh-quyen-dia-phuong-9190350.jpg"></div><p align="center"><em>vnanet_potal-gms-28-dien-dan-chinh-quyen-dia-phuong-9190350.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlG3-E5MqnxDXkLM9-aquWxRfSEi_k3_PpRu_lVJAd2SNSFP34vCxaiiFhlfll4nqOQnoXCK3jIr5OuwgMQrDYEGFc-5_GW_l3yRPi3YXih2bXdQKaML9lktRPu2yYZ9EiSGnp8hHXUU9SQRnFTC8yK%2Fvnanet_potal-nha-nuoc-cuba-trao-tang-huan-chuong-doan-ket-cho-hoi-chu-thap-do-viet-nam-9229833.jpg.webp&q=75"></div>
 
-亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨。图自越通社
+越通社河内——12月18日下午，受古巴共和国主席委托，古巴驻越南大使馆在河内举行仪式，向越南红十字会移交古巴共和国团结勋章，并向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。 古巴驻越南大使罗赫略·波兰科·富恩特斯对越南人民给予古巴人民的深情厚谊和无私支持表示衷心感谢，并高度评价越南红十字会发起的援古募捐活动。2025年，为期65天的首轮募捐筹集善款逾6500亿越盾（约合2500万美元）；2026年，第二轮募捐再筹集1000亿越盾（约合380万美元），用于向古巴提供粮食援助。 罗赫略·波兰科·富恩特斯强调，授予团结勋章和友谊勋章体现了古巴国家对越南红十字会及阮海英个人在支持古巴人民、培育两个民族特殊友谊方面所作贡献给予的高度认可与珍视。 他重申，古巴人民将永远铭记越南人民的崇高义举，这必将进一步深化两国团结互助的优良传统。 越南红十字会中央委员会副主席阮士长表示，这一荣誉既是对越南红十字会所作贡献的充分肯定，也彰显了越南人民崇尚人道、珍视国际团结的精神，体现了越南民族仁爱、始终如一的传统美德。 由胡志明主席和菲德尔·卡斯特罗领袖亲手缔造，并经两国历代领导人和人民精心培育的越古两国传统特殊友好关系已成为纯洁和始终如一国际团结精神的光辉典范。越南红十字会始终将援古募捐和人道主义援助作为传承和深化两国友谊的实际行动，以切实援助表达越南人民对古巴人民的深厚情谊和坚定支持。
 
-斯科特·罗伯茨强调，投资必须有助于提高生产率，出口必须创造更多国内价值，消费必须得到收入增长和更高质量就业的支撑。越南已证明快速增长能力。下一个挑战是以更高质量维持这一增长势头。 对于2027年，斯科特·罗伯茨认为，越南将保持强劲增长势头。他指出，2026年12月ADO报告预测2027年越南经济增长8.2%，通胀率为4.2%。 国内消费、公共和私人投资、生产及出口预计将继续成为主要增长动力。越南还可受益于全球供应链多元化、数字化转型和向清洁能源转移趋势。 然而，全球贸易、能源价格、汇率和国际金融条件相关不确定性仍处于高位。国内方面，截至2026年9月银行信贷余额同比增长16.7%，而2025年信贷/GDP比率本已处于145%的高位。因此，投资质量需受到密切监督。 斯科特·罗伯茨表示，越南有可行路线图到2045年成为高收入国家，但需要维持比过去三十年更快的人均收入增长速度。 数十年来，越南经济增长较多依赖丰富劳动力、投资资本、城市化进程和深度融入全球经济。然而，形势正在变化，人口开始老龄化，劳动力成本上升，国际竞争日益更多依赖技术。在此背景下，劳动生产率必须对增长作出更大贡献。 为此，斯科特·罗伯茨强调了三项相互补充的改革优先。第一，营造有利于高生产率和创新创造企业发展的环境。 第二，提高基础设施质量和投资效率。稳定能源来源、高效物流系统、数字连接和适应气候变化的基础设施可帮助显著降低经营成本。此外，公共投资应发挥“种子资本”作用，吸引私人企业共同参与，而不是替代他们工作。 第三，投资于人。教育和培训系统需更贴近企业和新兴产业实际需求。 所有这些改革都要求有效运行的制度、明确划分责任和一致执行能力。
+阮士长表示，越南红十字会希望今后继续加强同古巴红十字会的合作关系，与古巴驻越南大使馆保持密切配合，开展交流、经验分享与务实人道主义活动，从而进一步发扬团结、互助、共享的传统，培育越古两国人民之间的特殊友谊与忠贞不渝情谊。 在仪式上，阮海英对荣获古巴友谊勋章感到荣幸。他相信，越古两国关系将万古长青、世代相传。（完）
 
-越南不必完全放弃基于投资的增长模式，而需使投资活动更有效、回报更高。目标是在每单位资本、劳动力、能源和自然资源上创造更多价值。成为高收入经济体不只是扩大经济规模，而是全面转变经济创造价值的方式。
-
-亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨
-
-標籤：2026年越南经济、经济预测、亚洲开发银行、越南经济、经济增长前景、亚洲开发银行（ADB）驻越南国别主任、DLVN
+標籤：古巴驻越南大使罗赫略·波兰科·富恩特斯、团结勋章、友谊勋章、古巴、越古、融入国际、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 
 ---
@@ -130,7 +160,7 @@
 
 越通社高平——12月18日，越南高平省里国乡与中国广西壮族自治区崇左市及大新县政府在854—855号界碑区域联合举行货物通关仪式，正式启用里板（越南）—硕龙（中国）双边口岸所属的板孔（Bản Khoòng）—岩应通道。 板孔—岩应通道的通关活动依据政府决议实施。这是双方职能部门和地方政府经过协调、交流并做好必要准备后取得的成果，旨在增设贸易连接点，有效开发边境地区的潜力和优势。 在仪式上，里国乡人民委员会主席灵富强表示，板孔—岩应通道投入运营，对于扩大贸易往来、推动越南高平与中国广西之间的经济合作具有重要意义。新通道将为市场对接提供便利，拓宽当地农产品，特别是原料甘蔗的销路，同时为贸易、服务和运输等领域的合作拓展空间。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbal5LBkm7HZzkbXDx9cCYEzcmR4cTPqqcos4z5oKyJsBKijHusNZIolVbZH_JNAww9kJS5RNSPGgwrXFpjv9RNMptDqZ0XhMFPnwIQpU6qqFm6i1fG5Bad1mQltkzsv42Sw/191140-191139-191131-cac-dai-bieu-nhan-nut-thong-quan-11360118-12183318-12184918.jpg.avif?w=800&ssl=1&quality=75" alt="191140-191139-191131-cac-dai-bieu-nhan-nut-thong-quan-11360118-12183318-12184918.jpg"></div><p align="center"><em>191140-191139-191131-cac-dai-bieu-nhan-nut-thong-quan-11360118-12183318-12184918.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbal5LBkm7HZzkbXDx9cCYEzcmR4cTPqqcos4z5oKyJsBKijHusNZIolVbZH_JNAww9kJS5RNSPGgwrXFpjv9RNMptDqZ0XhMFPnwIQpU6qqFm6i1fG5Bad1mQltkzsv42Sw%2F191140-191139-191131-cac-dai-bieu-nhan-nut-thong-quan-11360118-12183318-12184918.jpg.avif&q=75" alt="191140-191139-191131-cac-dai-bieu-nhan-nut-thong-quan-11360118-12183318-12184918.jpg"></div><p align="center"><em>191140-191139-191131-cac-dai-bieu-nhan-nut-thong-quan-11360118-12183318-12184918.jpg</em></p>
 
 双方代表按下启动按钮，标志着里板—硕龙口岸板孔-岩应通道正式投入运行。图片来源：baocaobang.vn
 
@@ -146,7 +176,7 @@
 
 800年前，李龙祥王叔离开大越，远渡重洋来到高丽，开启了一段特殊的历史旅程。在这片土地上，他开创了华山李氏宗族。历经数百年传承，其后裔始终铭记自己的越南血脉，不忘祖籍渊源。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/f1HsdOzkg_Q/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff1HsdOzkg_Q%2Fhqdefault.jpg&q=75"></div>
 
 八个世纪过去了，尽管分居两国，华山李氏后裔世世代代始终心系故土，不忘祖源。值此李龙祥王叔赴高丽800周年（1226—2026年）之际，来自韩国及越南多个省市的代表和李氏后裔齐聚李朝发祥地的北宁市都庙（李八帝庙），缅怀先祖，追寻宗族历史。
 
@@ -172,7 +202,7 @@
 
 *2026-12-18 16:39｜更新：2026-12-18 16:44｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt19CVINNIRP1hNc1WuZxFmm-QDbXNSjuIHwbiu35KGpHjSpY42H6sB7Xb9AL4d6Wg0V6g1md61M28BLeJgKQ2cBHUN03TXEjBVXZ9DeTiZVLOxHA1ehcNSTGMsmrYDJtcgvMWTdARRk-usgEGe5Eg8KECji5uWNUErKUnEEQH8Gg/vnanet_potal-lan-toa-tinh-than-nhan-ai-vun-dap-tinh-huu-nghi-viet-nam-hungary-trong-mua-giang-sinh-9228003.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt19CVINNIRP1hNc1WuZxFmm-QDbXNSjuIHwbiu35KGpHjSpY42H6sB7Xb9AL4d6Wg0V6g1md61M28BLeJgKQ2cBHUN03TXEjBVXZ9DeTiZVLOxHA1ehcNSTGMsmrYDJtcgvMWTdARRk-usgEGe5Eg8KECji5uWNUErKUnEEQH8Gg%2Fvnanet_potal-lan-toa-tinh-than-nhan-ai-vun-dap-tinh-huu-nghi-viet-nam-hungary-trong-mua-giang-sinh-9228003.jpg.webp&q=75"></div>
 
 越通社河内 ——越通社驻欧洲记者报道，在迎接2027年圣诞节和新年气氛中，12月16日，越南驻匈牙利大使馆与匈牙利越南人协会在匈牙利佐洛埃格塞格市家庭和儿童保护中心联合开展送温暖、献爱心看望慰问活动。 越南驻匈牙利大使裴黎泰、佐洛埃格塞格市市长巴拉伊茨·佐尔坦、匈牙利越南人协会代表，以及老年人护理中心、家庭和儿童保护中心负责人和该市困难家庭代表参加活动。 裴黎泰在活动上发言时强调，佐洛埃格塞格在越南人民心中始终占有特殊位置，不仅因为这里有胡志明主席雕像——越匈友谊的象征，还因为该市政府和人民数十年来对越南给予的美好感情。 赠送的慰问品虽然物质上不大，但体现了大使馆和匈牙利越南人的真心。 裴黎泰同时感谢市政府、各社会支持机构、匈牙利越南人协会、爱心人士共同努力使活动成功举办。 佐洛埃格塞格市市长巴拉伊茨·佐尔坦高度评价大使馆和匈牙利越南人对市民，特别是困难群众的良好感情和关心，同时强调这些活动对巩固越匈人民友谊的意义。 除佐洛埃格塞格活动外，在2027年圣诞节和新年之际，匈牙利越南人还在布达佩斯多个郡开展志愿活动，与当地困难群众分享爱心。（完）
 
@@ -186,7 +216,7 @@
 
 越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NwouKHqO6Xjnk0NMud9dux0DPPO-yCZttoUBECYgqb1eEl7O-EhjO7cgusRmr-AF4MvC_OmxHSDgUfyMvTbyvMShDDK8RwlsTHb5FK8bpUxPZk8IFs8-yG0E9lw3aztdCnSydtC-BQPXgPIObRy5rIxQnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1.jpg"></div><p align="center"><em>vnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NwouKHqO6Xjnk0NMud9dux0DPPO-yCZttoUBECYgqb1eEl7O-EhjO7cgusRmr-AF4MvC_OmxHSDgUfyMvTbyvMShDDK8RwlsTHb5FK8bpUxPZk8IFs8-yG0E9lw3aztdCnSydtC-BQPXgPIObRy5rIxQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1.jpg.avif&q=75" alt="vnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1.jpg"></div><p align="center"><em>vnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1.jpg</em></p>
 
 党和国家领导人瞻仰胡志明主席陵。图自越通社
 
@@ -194,45 +224,25 @@
 
 ·据世邦魏理仕（Cushman & Wakefield）发布的《2027年亚太地区工业地产展望报告》（APAC Outlook 2027）预测，工业领域的蓬勃发展浪潮将推动2027年越南经济增长率达到11%。随着外国直接投资（FDI）资金流入，以及物流基础设施体系不断完善，这一增长前景正为越南国内工业地产市场奠定基础。 全文
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaUHXHovuvnzOmORQtF-v0q94GCXPTJGomrFHah9JUFIMCSaysTN8qVTrsLO7p0D7d9WOeseipsgNK4Efxt9Sfff7hHqOeAojy991OdlRWy73/vnanet_potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-13-8925811.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-13-8925811.jpg"></div><p align="center"><em>vnanet_potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-13-8925811.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaUHXHovuvnzOmORQtF-v0q94GCXPTJGomrFHah9JUFIMCSaysTN8qVTrsLO7p0D7d9WOeseipsgNK4Efxt9Sfff7hHqOeAojy991OdlRWy73%2Fvnanet_potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-13-8925811.jpg.avif&q=75" alt="vnanet_potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-13-8925811.jpg"></div><p align="center"><em>vnanet_potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-13-8925811.jpg</em></p>
 
 虾类加工出口。图自越通社
 
 ·尽管外部变化难以预料，2026年越南经济仍保持令人瞩目的增长势头。亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨（Scott Roberts）近日接受越通社记者采访时，就2026年越南增长成果、2027年前景及今后需优先推进的改革分享了看法。 全文 ·越南货物进出口总额历史上首次突破1万亿美元大关，标志着贸易规模与经济一体化水平迈上新台阶。在全球贸易动荡加剧、关税政策多变、各市场对进口商品要求不断提高的背景下，所要面临的挑战不仅在于保持增长势头，还在于拓展市场、提升竞争力，巩固越南货在全球供应链中的地位。 全文 ·当地时间12月17日，越南常驻联合国代表团团长杜雄越大使在题为“维护持久和平：防止冲突重演的领导力与伙伴关系”的高级别公开辩论会上指出，国家自主权、区域伙伴关系与和平文化是实现持久和平的基石。 全文 ·越通社驻欧洲记者报道，12月16日，越南驻保加利亚大使馆在索非亚举办以“无国界之美——致敬妇女、创意艺术与友谊”为主题的文化、艺术、时尚和美食交流活动。 全文 ·据越通社驻欧洲记者报道，12月17日，联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式在奥地利共和国首都维也纳联合国总部隆重举行。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajGBO2oUAMwtqT7Ra1JLwhQLnFV7AiJcrbht0uhThvWd-fc7_1bhTqMBL9ugNVwbqD4v5lC1PUl90_sRc17fla_fiCIx-YuzcvyStvRCpaV-dfK2E_RoQpya776UrMnnwR4/vnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg"></div><p align="center"><em>vnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajGBO2oUAMwtqT7Ra1JLwhQLnFV7AiJcrbht0uhThvWd-fc7_1bhTqMBL9ugNVwbqD4v5lC1PUl90_sRc17fla_fiCIx-YuzcvyStvRCpaV-dfK2E_RoQpya776UrMnnwR4%2Fvnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg.avif&q=75" alt="vnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg"></div><p align="center"><em>vnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg</em></p>
 
 附图。图自越通社
 
 ·为了对教育培训进行根本性的全面革新，打造现代、人文、民主、公平的学习环境，北宁市将于2026—2030年试点推行“社会主义学校”模式。 全文 ·加快调整和重组公立高等教育机构体系，投资发展3至5所按照国际一流研究型大学模式建设的精英大学，是越南教育与培训部确定的重点任务之一。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NyGKvmpxw1zkbLHV3bmNAIJNkRVEYj1EGSpUpgp2nragZtdHiQuo-tZLNb9nCdOEYz3xGRbvDUAfVaj6NZFi7oABbG16bWfTnTfDKKtnG2wUQ/vnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg"></div><p align="center"><em>vnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NyGKvmpxw1zkbLHV3bmNAIJNkRVEYj1EGSpUpgp2nragZtdHiQuo-tZLNb9nCdOEYz3xGRbvDUAfVaj6NZFi7oABbG16bWfTnTfDKKtnG2wUQ%2Fvnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg.avif&q=75" alt="vnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg"></div><p align="center"><em>vnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg</em></p>
 
 大力推广大叻“千花之城”亲善好客、富有特色的形象。图自越通社
 
 ·为迎接第十一届大叻花卉节，众多市民和游客前往林同省各花卉展示与艺术展览空间参观赏花。从国际蝴蝶兰展到春香湖畔及大叻市中心的绚丽微景观，斑斓花海营造出热烈的节庆氛围，展现了当地花卉产业的丰富性与多样性。 全文 ·12月18日上午，胡志明市重大节日纪念活动组委会在支棱公园举行纪念全国抗战日80周年（1946年12月19日—2026年12月19日）图片展开幕式。 全文 （完）
 
 標籤：越通社简讯、下午茶、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
-### 越南政府副总理范氏清茶出席安江省237具烈士遗骸追悼安葬仪式
-
-*2026-12-18 16:12｜更新：2026-12-18 16:32｜Vietnam+ (VietnamPlus)*
-
-越通社安江省——12月18日上午，安江省政府在泰山坊得婆坡（Dốc Bà Đắc）陵园隆重举行237具烈士遗骸瞻仰、追悼与安葬仪式。这批遗骸系2026—2027年旱季第26期搜寻归集、在柬埔寨及国内各战争时期牺牲的越南志愿军和专家烈士遗骸。 越共中央书记处书记、政府副总理、烈士遗骸搜寻归集与身份确认国家指导委员会（515指导委员会）主任范氏清茶，国防部副部长阮文熊上将，各部委、安江省代表及当地群众出席仪式。 仪式上，范氏清茶副总理与各位代表敬献花圈和上香，深切缅怀为祖国独立自由及履行崇高国际义务而英勇牺牲的烈士们。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajFpxOnZ9IqLMiS5cOVpXEOlMuY5r8vsrIZ3o3uVLj_RjxOjFUnHiFqOpLp3emKt1aQ3jCCYi6iBoYdHs-1N4oVF3DschTKWwCt6r4njSFeCnoNxXWbQzdEFs8__cnn4e-6ysA1OH6SGGWtWJGHsLa-9n1wT1HORt0-UfhmcuNu6qQ/vnanet_potal-pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-tinh-an-giang-9228445-2.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-tinh-an-giang-9228445-2.jpg"></div><p align="center"><em>vnanet_potal-pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-tinh-an-giang-9228445-2.jpg</em></p>
-
-自2026—2027年旱季第26期开始至2026年12月10日，搜寻归集队已搜寻237具烈士遗骸，其中1具烈士遗骸已确认身份。图自越通社
-
-安江省人民委员会主席胡文孟表示，越南党和国家始终高度重视烈士遗骸搜寻、归集与身份鉴定工作。2001年至今，搜寻归集力量累计找到7058具烈士遗骸，其中在柬埔寨4486具、在省内2572具；已确认588名烈士身份（含在柬埔寨归集的368名和在安江省内归集的220名）。
-
-2026年，各力量就搜寻归集了257具烈士遗骸。响应500个昼夜行动，自2026—2027年旱季第26期开始至2026年12月10日，搜寻归集队已搜寻237具烈士遗骸，其中1具烈士遗骸已确认身份。
-
-胡文蒙强调，安江省将继续妥善照顾革命有功者及烈士家属生活，持续搜寻仍长眠在昔日战场的烈士；同时感谢越柬两国政府、武装力量及人民长期以来的支持与协助。 值此机会，范氏清茶一行看望慰问了烈士家属及执行烈士遗骸搜寻归集任务的各有关力量。（完）
-
-標籤：越南政府副总理范氏清茶、安江省、烈士遗骸、追悼、安葬仪式、500 ngày đêm、Liệt sĩ
 
 
 ---
@@ -298,11 +308,31 @@
 
 
 ---
+### 越南政府副总理范氏清茶出席安江省237具烈士遗骸追悼安葬仪式
+
+*2026-12-18 16:12｜更新：2026-12-18 16:32｜Vietnam+ (VietnamPlus)*
+
+越通社安江省——12月18日上午，安江省政府在泰山坊得婆坡（Dốc Bà Đắc）陵园隆重举行237具烈士遗骸瞻仰、追悼与安葬仪式。这批遗骸系2026—2027年旱季第26期搜寻归集、在柬埔寨及国内各战争时期牺牲的越南志愿军和专家烈士遗骸。 越共中央书记处书记、政府副总理、烈士遗骸搜寻归集与身份确认国家指导委员会（515指导委员会）主任范氏清茶，国防部副部长阮文熊上将，各部委、安江省代表及当地群众出席仪式。 仪式上，范氏清茶副总理与各位代表敬献花圈和上香，深切缅怀为祖国独立自由及履行崇高国际义务而英勇牺牲的烈士们。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajFpxOnZ9IqLMiS5cOVpXEOlMuY5r8vsrIZ3o3uVLj_RjxOjFUnHiFqOpLp3emKt1aQ3jCCYi6iBoYdHs-1N4oVF3DschTKWwCt6r4njSFeCnoNxXWbQzdEFs8__cnn4e-6ysA1OH6SGGWtWJGHsLa-9n1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_potal-pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-tinh-an-giang-9228445-2.jpg.avif&q=75" alt="vnanet_potal-pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-tinh-an-giang-9228445-2.jpg"></div><p align="center"><em>vnanet_potal-pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-tinh-an-giang-9228445-2.jpg</em></p>
+
+自2026—2027年旱季第26期开始至2026年12月10日，搜寻归集队已搜寻237具烈士遗骸，其中1具烈士遗骸已确认身份。图自越通社
+
+安江省人民委员会主席胡文孟表示，越南党和国家始终高度重视烈士遗骸搜寻、归集与身份鉴定工作。2001年至今，搜寻归集力量累计找到7058具烈士遗骸，其中在柬埔寨4486具、在省内2572具；已确认588名烈士身份（含在柬埔寨归集的368名和在安江省内归集的220名）。
+
+2026年，各力量就搜寻归集了257具烈士遗骸。响应500个昼夜行动，自2026—2027年旱季第26期开始至2026年12月10日，搜寻归集队已搜寻237具烈士遗骸，其中1具烈士遗骸已确认身份。
+
+胡文蒙强调，安江省将继续妥善照顾革命有功者及烈士家属生活，持续搜寻仍长眠在昔日战场的烈士；同时感谢越柬两国政府、武装力量及人民长期以来的支持与协助。 值此机会，范氏清茶一行看望慰问了烈士家属及执行烈士遗骸搜寻归集任务的各有关力量。（完）
+
+標籤：越南政府副总理范氏清茶、安江省、烈士遗骸、追悼、安葬仪式、500 ngày đêm、Liệt sĩ
+
+
+---
 ### 越南承诺合作推动现代、包容、高效的国际贸易法律框架
 
 *2026-12-18 15:38｜更新：2026-12-18 16:11｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0-zpr2_nASK7UGTBvbJryODKPnHM3qoDwkLt1Ksy7T2PPzRuGAqlTxaqf2k-xoNIavhHoZZHa6Az2qHC56zbqk3q4BBbp7kRQmw22IR1mFBSbMU7sbMnh1Ek7v6IPNSh2IR90Q5B9RAlTH6lN91ckr/vnanet_potal-le-ky-niem-60-nam-thanh-lap-uy-ban-lien-hop-quoc-ve-luat-thuong-mai-quoc-te-9227912.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0-zpr2_nASK7UGTBvbJryODKPnHM3qoDwkLt1Ksy7T2PPzRuGAqlTxaqf2k-xoNIavhHoZZHa6Az2qHC56zbqk3q4BBbp7kRQmw22IR1mFBSbMU7sbMnh1Ek7v6IPNSh2IR90Q5B9RAlTH6lN91ckr%2Fvnanet_potal-le-ky-niem-60-nam-thanh-lap-uy-ban-lien-hop-quoc-ve-luat-thuong-mai-quoc-te-9227912.jpg.webp&q=75"></div>
 
 越通社河内——据越通社驻欧洲记者报道，12月17日，联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式在奥地利共和国首都维也纳联合国总部隆重举行。仪式由联合国副秘书长兼法律顾问埃莉诺·哈马舍尔德（Elinor Hammarskjöld）和UNCITRAL执行秘书安娜·茹班-布雷（Anna Joubin Bret）共同主持。 UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统一、协调和现代化，致力于消除跨境贸易中的法律障碍并促进经济可持续发展。此次纪念仪式回顾了委员会过去60年取得的成就，并就国际贸易深刻变革背景下的未来发展方向进行了交流。 越南常驻维也纳联合国各组织代表团团长武黎泰煌大使在纪念仪式上发言时强调了1958年《承认及执行外国仲裁裁决公约》（简称《纽约公约》）、1980年《联合国国际货物销售合同公约》、《贸易法委员会国际商事仲裁示范法》以及电子商务相关文件等UNCITRAL标志性文书，指出这些文件为便利跨境交易、解决争端、推动各国法律改革以及增强企业和投资者信心发挥了重要作用。在多边主义面临诸多挑战、国际贸易与投资深刻演变，以及数字技术、人工智能快速发展和绿色转型加速推进的背景下，UNCITRAL在促进国际合作、制定确保各法律体系间确定性、公平性和可信度的法律解决方案方面发挥着日益重要的作用。 武黎泰煌强调，越南坚定支持多边主义和以国际法为基础、联合国发挥核心作用的国际秩序，将国际法视为和平合作、可持续发展与共同繁荣的基石。作为2025—2031年任期UNCITRAL成员国，越南承诺以积极、建设性和负责任的态度参与委员会工作。越南已在投资者与东道国争端解决机制改革、国际商事仲裁、电子商务等领域作出贡献，并提议研究与碳信用市场相关的法律问题。同时，越南注重推动有效落实UNCITRAL各项法律文件，并落实2025年签署的合作谅解备忘录，加强与秘书处在文件普及、技术援助和法律能力建设方面的合作。 关于今后的发展方向，越南建议UNCITRAL优先完善法律框架以应对贸易与投资领域的新挑战；加大技术援助力度，加强能力建设，推动各项法律文书的实施，尤其是在发展中国家的实施；同时提升包容性，确保拥有不同法律体系、经济条件和发展优先事项的国家都能实质性参与法律文件的制定与实施进程。越南还呼吁各成员国继续支持UNCITRAL，确保秘书处获得可持续资源，并重申愿同各方合作推动形成现代、包容、高效的国际贸易法律框架。（完）
 
@@ -316,7 +346,7 @@
 
 越通社河内 ——越通社驻欧洲记者报道，12月16日，越南驻保加利亚大使馆在索非亚举办以“无国界之美——致敬妇女、创意艺术与友谊”为主题的文化、艺术、时尚和美食交流活动。保加利亚外交部副部长伊万卡·塔舍娃、各位女大使、大使夫人、外交使团代表、企业界、创意艺术界和保加利亚友人出席活动。 越南驻保加利亚大使阮氏明月在开幕发言中强调，外交不仅通过正式会晤和协议实施，还是连接人、增进理解并在共同价值基础上建设关系的过程。时尚、艺术和美食是能够跨越边界和文化差异的语言，有助于拉近人与人之间的距离。 活动上，嘉宾参观、了解三个品牌的产品，包括在越南生产的Lissé手袋系列，带有保加利亚艺术印记的Décollage Studio围巾设计，以及Cela Cafe的越南咖啡产品。 保加利亚外交部副部长伊万卡·塔舍娃在活动上发言时高度评价越南大使馆的倡议，同时认可企业界作用和妇女在促进交流、连接人民和培育两国传统友谊的创意贡献，希望类似合作模式继续发展和推广。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaUHXHovuvnzOmORQtF-v0q-pIcgo_jxdzEn6t1auan6A327nIXScfXVL4aSzihgyNLW02quLozaVJYdto4vNsD3zTmQzW3ipTG9iK0gbssRlBetG8BQj_RN5PUDGZxx5k-XdolvwNpvvzaXKRLs5_Es/vnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg"></div><p align="center"><em>vnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaUHXHovuvnzOmORQtF-v0q-pIcgo_jxdzEn6t1auan6A327nIXScfXVL4aSzihgyNLW02quLozaVJYdto4vNsD3zTmQzW3ipTG9iK0gbssRlBetG8BQj_RN5PUDGZxx5k-XdolvwNpvvzaXKRLs5_Es%2Fvnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg.avif&q=75" alt="vnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg"></div><p align="center"><em>vnanet_potal-ngoai-giao-van-hoa-mo-nhip-cau-hop-tac-kinh-te-viet-nam-bulgaria-9228018.jpg</em></p>
 
 越南驻保加利亚大使阮氏明月同各时尚品牌代表合影。图自越通社
 
@@ -330,7 +360,7 @@
 
 *2026-12-18 15:33｜更新：2026-12-18 15:46｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8jFneYe5uf9RMg5E3BlPwSGac-dKteL0LEYUFfhdRItov2kb_GRqwLI0UICWJ0hw8PP1qfM5QOhvo7nq0bac6hDoIZ0QHag5z62pr_QOhTqbiPIoY74oISTO7oXPJdB_fifXBPUc5G3T5R-GZy427qp/vnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8jFneYe5uf9RMg5E3BlPwSGac-dKteL0LEYUFfhdRItov2kb_GRqwLI0UICWJ0hw8PP1qfM5QOhvo7nq0bac6hDoIZ0QHag5z62pr_QOhTqbiPIoY74oISTO7oXPJdB_fifXBPUc5G3T5R-GZy427qp%2Fvnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg.webp&q=75"></div>
 
 越通社河内——为了对教育培训进行根本性的全面革新，打造现代、人文、民主、公平的学习环境，北宁市将于2026—2030年试点推行“社会主义学校”模式。首批试点覆盖4所教育机构，包括黎贵惇初中、阮登道高中、北宁民族寄宿制学校以及新安第一高中。选择不同学段和办学类型的学校，旨在评估该模式在不同教学组织条件下的适用性。 按照路线图，自2026年底至2026—2027学年结束，北宁市将重点梳理4所学校的现有条件，建立基础数据，完善评价标准体系并明确投资需求。2027—2028学年起，各试点学校将开始运行该模式的各项要素。北宁市计划在2028—2029学年开展中期评估，2029—2030学年进行总结验收，从而评价实施成效，进一步完善模式并研究推广可行性。
 
@@ -358,7 +388,7 @@
 
 *2026-12-18 14:18｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/WJbtRRXfGM4/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FWJbtRRXfGM4%2Fhqdefault.jpg&q=75"></div>
 
 在12月16日举行的新闻发布会上，亚洲开发银行（亚行）代表表示，越南经济增长前景持续向好，预计2026年经济增长率约为9%，2027年将达到8.2%，均高于此前预测。不过，在推动经济增长的同时，越南还需注重提高投资质量和生产率，夯实宏观经济稳定基础。
 
@@ -384,25 +414,13 @@
 
 *2026-12-18 11:19｜更新：2026-12-18 12:37｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZG3-E5MqnxDXkLM9-aquWx9dUAatT52b-_1qMe4Eu6QBj9qOQs5JLKykMNjnj0iVypkklFaatF6gqPKiPlxO-MQGwrqUj6GulCwCcUcr7R7c2QqJYuM0kCqQ9_2BAx2po/vnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZG3-E5MqnxDXkLM9-aquWx9dUAatT52b-_1qMe4Eu6QBj9qOQs5JLKykMNjnj0iVypkklFaatF6gqPKiPlxO-MQGwrqUj6GulCwCcUcr7R7c2QqJYuM0kCqQ9_2BAx2po%2Fvnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg.webp&q=75"></div>
 
 越通社林同省——为迎接第十一届大叻花卉节，众多市民和游客前往林同省各花卉展示与艺术展览空间参观赏花。从国际蝴蝶兰展到春香湖畔及大叻市中心的绚丽微景观，斑斓花海营造出热烈的节庆氛围，展现了当地花卉产业的丰富性与多样性。 在大叻高等专科学校，林同国际蝴蝶兰展与国际艺术鲜花展在花卉节期间打造出别具一格的赏花空间。
 
 据大叻花卉协会介绍，该展览面积约2000平方米，设有20个微景观及配套展位，汇聚了越南国内机构以及来自中国台湾、荷兰和中国内地的企业。 国际艺术鲜花展区设有14个艺术空间，结合40个展位的花卉产业链展示区，集中推出多款兰花品系及花卉新品种。 大叻花卉协会成员武安表示，展区展出了地兰、兜兰、嘉德丽雅兰、天鹅兰等100多个兰花品种，进一步彰显了林同省观赏花卉的经济价值。 大叻高等专科学校古色古香的建筑风貌与缤纷花色交相辉映，愈发绚丽夺目，吸引了大批市民和游客前来拍照打卡、沉浸体验。 大叻花卉节将展区延伸至春香湖畔、市中心主干道及各公园；其中，在大叻花圃举办的国际花卉与观赏植物展将持续至2026年12月18日至2027年1月3日。 主题为“大叻——花色与音乐的交响曲”的2026年第十一届大叻花卉节包含15项主体活动和11项配套响应活动；开幕式将于12月20日晚在林园广场举行，闭幕式暨2027年新年迎新活动定于12月31日晚举行。 林同省人民委员会副主席丁文俊表示，此次盛会推动文化、旅游与农业生产深度融合，激发创新活力，进一步擦亮“大叻—林同”品牌。（完）
 
 標籤：大叻花卉节、国际蝴蝶兰展、林同省花卉产业、大叻高等专科学校、春香湖、微景观、VNHP
-
-
----
-### 越南强调实现持久和平的基石
-
-*2026-12-18 11:20｜更新：2026-12-18 12:36｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZG3-E5MqnxDXkLM9-aquWxNz4WjRq_DDXM_HJYiu2wLKU-YO0WVSWNCNe5UBniyS7aa4K3oK4Cc0mpfge8XfnrtcEgH55iRNlNlqH-uR9wG9dK6PzmyPL7KsKAngFEz6cK9vC76vFOBi3U1kGQBw_B3eXuF-wHrhG7xd_wseFCJOXdolvwNpvvzaXKRLs5_Es/vnanet_potal-viet-nam-va-lhq-gap-go-bao-chi-truoc-them-hoi-nghi-kiem-diem-hiep-uoc-khong-pho-bien-vu-khi-hat-nhan-8727506.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-越通社河内——当地时间12月17日，越南常驻联合国代表团团长杜雄越大使在题为“维护持久和平：防止冲突重演的领导力与伙伴关系”的高级别公开辩论会上指出，国家自主权、区域伙伴关系与和平文化是实现持久和平的基石。 与会代表强调，国家自主权是一切转型进程的基础，推崇加强国家制度与能力建设、推进法治、促进民族和解以及从根源上解决冲突成因。 越南常驻联合国代表团团长杜雄越大使对利比里亚在和平转型进程中取得的成就及对联合国作出的贡献表示祝贺。从越南革新开放、融入国际与发展历程来看，杜雄越大使就维护持久和平进程提出三点重要建议。 第一，国家领导力与自主权是一切转型进程的核心，强加模式不会带来效益。杜雄越大使指出，只有尊重各国主权与领土完整、由当事国主导、立足当事国确定的优先事项并与发展相结合，从根源上消除冲突成因、不让任何人掉队，转型进程才具有可持续性。各国都应有权自主选择政治制度和发展道路。 第二，杜雄越大使强调区域伙伴关系是维护和平的重要基石，正如西非国家经济共同体（ECOWAS）在利比里亚、东盟（ASEAN）在东南亚所发挥的作用。杜雄越大使呼吁联合国及各会员国进一步发挥区域组织在预防冲突、和平解决争端以及为争端和冲突寻求长久出路方面的作用。 第三，杜雄越大使建议各国通过对话、增进互信以及遵守《联合国宪章》和国际法来促进和平与合作文化，同时在和平转型中采取整体性方法，将预防冲突、和平解决争端与维持和平及建设和平紧密结合。（完）
-
-標籤：杜雄越、联合国公开辩论会、持久和平、防止冲突重演、国家自主权、区域伙伴关系、和平文化、CPTPP、NQ 59、HNNG 33_2
 
 
 ---
@@ -688,7 +706,7 @@
 
 *2026-12-18 16:51｜更新：2026-12-18 16:58｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-IE6-zh_epy2Xfaeu2lO-tmxUF9peZ353hxsgfSOYmX/logo.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-IE6-zh_epy2Xfaeu2lO-tmxUF9peZ353hxsgfSOYmX%2Flogo.jpg.webp&q=75"></div>
 
 越通社纽约——越南常驻联合国代表团与亚美尼亚、文莱、马来西亚常驻联合国代表团以及世界卫生组织（WHO）和联合国基金会日前在美国纽约共同举办专题讨论会，纪念防范流行病国际日（12月27日）。出席讨论会的有各国大使及代表团代表、联合国经社部主管政策协调的助理秘书长比约格·桑德谢尔（Bjørg Sandkjær）、大流行防范和应对独立小组成员迈克尔·卡扎奇金（Michel Kazatchkine）以及联合国部分机构代表。 据越通社驻纽约记者报道，越南常驻联合国代表团团长杜雄越大使在开幕致辞中表示，COVID-19疫情带来的教训表明，疾病预防工作至关重要，特别是提前做好准备、整个政治体系积极参与以及弘扬国际团结精神，这些经验至今仍具有重要价值，尤其是在多种传染病仍在世界各地持续蔓延的背景下。大使高度评价联合国过去一年取得的成果，其中包括联合国大会于2026年10月通过关于预防、准备和应对流行病的政治宣言，确认将加强卫生体系、加大疾病预防投入以及开展协调合作以确保紧急援助资源作为优先事项。 与会代表高度评价越南提出设立国际防范流行病日的倡议，认为尽管已有有效疫苗，但世界许多地区仍有传染病肆虐，因此今年的纪念活动具有切实意义。多国代表和卫生领域专家强调，应将疾病预防支出视为对人民健康和经济稳定的长期投资。COVID-19疫情的经验表明，紧急状态结束后，各方的关注度和资金支持往往会减少。一些代表建议，应将疾病预防工作纳入年度计划和预算，以维持疫苗接种、疾病监测，并为民众从预防阶段开始参与创造条件。 各国强调国际团结精神以及多边合作在分享经验、动员资源和支持发展中国家方面的作用。从长远来看，一些代表赞成预先就资金来源和拨款条件达成一致，以便各国在疫情暴发时能够立即获得援助；同时建议研究全球公共投资模式，即各国根据自身能力作出贡献，并根据实际需求获取资源。 2020年12月，在COVID-19疫情期间，联合国大会协商一致通过第75/27号决议，确定每年12月27日为国际防范流行病日，旨在提高认识、分享经验并推动该领域的国际合作。这一倡议由越南与加拿大、尼日尔、圣文森特和格林纳丁斯、塞内加尔和西班牙共同提出，共有114个国家共同发起该决议草案。（完）
 
@@ -990,7 +1008,7 @@
 
 编排方式的革新也伴随着对科技与题材的积极探索。在德国，龙卡利马戏团（Roncalli）运用全息三维投影技术在舞台上重现大象、骏马等动物形象，取代了真动物表演。在比利时，Circumstances艺术团直接从演员自身经历中汲取创作素材，例如由53至67岁演员出演的剧目《辉煌之躯》（Glorious Bodies），便以身体随岁月发生的自然变化为核心主题。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVIpq6-woXV-im2kNWilqadXzDEqncqS5FMvKxqXN4cxx/xiec-tre.jpg.avif?w=800&ssl=1&quality=75" alt="xiec-tre.jpg"></div><p align="center"><em>xiec-tre.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVIpq6-woXV-im2kNWilqadXzDEqncqS5FMvKxqXN4cxx%2Fxiec-tre.jpg.avif&q=75" alt="xiec-tre.jpg"></div><p align="center"><em>xiec-tre.jpg</em></p>
 
 马戏剧目《我的村庄》源于21世纪00年代中期的艺术探索，巧妙运用竹子既作为攀爬、翻腾的杂技道具，又搭建出越南北部乡村的舞台意境。图自Vietnam+
 
@@ -998,7 +1016,7 @@
 
 在越南，马戏剧目《我的村庄》（Làng tôi）堪称新马戏发展的一座里程碑。该剧源于21世纪00年代中期的艺术探索，巧妙运用竹子既作为攀爬、翻腾的杂技道具，又搭建出越南北部乡村的舞台意境；在舞台之上，杂技动作与音乐水乳交融，生动再现了当地民众的劳作与生活节奏。这一编排理念随后在《À Ố秀》（À Ố show）和《Teh Dar》（格贺族语意为“围成圆圈”）中得到进一步延续与升华——前者展现越南南部从乡村到都市的变迁律动，后者则将高空杂技与传统民族乐器演奏相结合，勾勒出西原地区独特的文化
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVIpq6-woXV-im2kNWilqadViZIe-d0beBkoMlUNhjGGo/xiec-tre-2.jpg.avif?w=800&ssl=1&quality=75" alt="xiec-tre-2.jpg"></div><p align="center"><em>xiec-tre-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVIpq6-woXV-im2kNWilqadViZIe-d0beBkoMlUNhjGGo%2Fxiec-tre-2.jpg.avif&q=75" alt="xiec-tre-2.jpg"></div><p align="center"><em>xiec-tre-2.jpg</em></p>
 
 2012年成立于胡志明市的艺术企业Lune Production不仅推动《我的村庄》走向国际舞台（该剧在2009—2012年间于海外演出逾300场），还制作了《À Ố秀》和《Teh Dar》，开展常态化演出并组织多部作品赴海外巡演。据越南文化、体育与旅游部统计，2015—2017年间，《À Ố秀》演出近200场，吸引国际观众逾15万人次；结束欧洲巡演后，《Teh Dar》受邀参加了在中国香港举办的“亚艺无疆”艺术节。
 
@@ -1014,7 +1032,7 @@
 
 12月11日晚，以“活出精彩”为主题的2026年越南数字内容创作奖颁奖典礼在胡志明市举行，旨在表彰在数字内容创作领域表现突出、积极履行社会责任，并为传播越南文化、展现越南风土人情作出积极贡献的个人和组织。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jno58Hyt3c3rA6ii1NqfPqHTwkKpG6i6vKdWPBVZG285cpFpKkUCF_Y44QxJ0t8yK8Zz4C99R9Vqvfa3x9u-FBTAEtbOlAtiirxz8TOzYRLhBNK03Fed_VJsezZcQgh0XCTf85d4Z616-nFd5hmg6M7n1wT1HORt0-UfhmcuNu6qQ/vnanet_potal-vietnam-icontent-awards-2026-ton-vinh-nhung-gia-tri-tich-cuc-trong-sang-tao-noi-dung-so-9215934.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jno58Hyt3c3rA6ii1NqfPqHTwkKpG6i6vKdWPBVZG285cpFpKkUCF_Y44QxJ0t8yK8Zz4C99R9Vqvfa3x9u-FBTAEtbOlAtiirxz8TOzYRLhBNK03Fed_VJsezZcQgh0XCTf85d4Z616-nFd5hmg6M7n1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_potal-vietnam-icontent-awards-2026-ton-vinh-nhung-gia-tri-tich-cuc-trong-sang-tao-noi-dung-so-9215934.jpg.webp&q=75"></div>
 
 越通社胡志明市——12月11日晚，以“活出精彩”为主题的2026年越南数字内容创作奖（Vietnam iContent Awards 2026）颁奖典礼在胡志明市举行，旨在表彰在数字内容创作领域表现突出、积极履行社会责任，并为传播越南文化、展现越南风土人情作出积极贡献的个人和组织。 2026年越南数字内容创作奖设有数字创作者、数字产品、公益贡献和多渠道网络（MCN）四大类别，共颁发12个奖项。活动启动两个多月来，共收到近300份提名，数量较2025年增加一倍。其中，近180份提名入围投票环节，社交媒体累计投票达80万次，相关内容的浏览量和评论量达数百万次。 今年数字内容创作奖的一大亮点是对利用数字媒体在现实生活中创造切实改变的公益项目予以充分肯定。 “未来发射站”项目连续第二年荣获“社区公益组织奖”。从2025年获奖时建成的4个教学点起步，该项目目前已在全国建成13个教学点，为改善当地教育基础设施、激发学生学习热情、培养他们的梦想与奉献精神作出了积极贡献。 在“社会公益个人奖”类别中，埃莫拉·范（Emora Pham）和律师陈曰河共同获奖。由埃莫拉·范发起的“百座民生桥”项目目前已建成20座桥梁，有效改善了农村居民的出行条件和生活环境。陈曰河则通过社交媒体发布贴近生活的普法短视频，帮助公众识别诈骗陷阱，提高防范意识，维护自身合法权益。 在数字产品类别中，阮明日（昵称“小日”）凭借作品《致十年后》荣获“励志视频奖”。该作品以珍惜与家人相伴的时光、守护亲情为主题，传递温暖而积极的情感。 另外，宁阳故事（Ninh Dương Story）斩获“年度内容创作者”和“最受欢迎内容创作者”两项大奖；Forest Studio荣获“年度内容创作机构”奖；“人事魁叔”（Chú Khôi Nhân Sự）和“巴西阮”（Brazil Nguyễn）共同获得“最具潜力内容创作者”；Quang Không Gờ荣获“励志内容创作者奖”。 本届赛事的一大创新是增设“年度多渠道网络”奖项，以表彰多渠道网络在人才培养、内容导向以及助力创作者专业化运营方面发挥的重要作用。MCV Network、Yeah1和28 Entertainment三家机构获此荣誉。 值此首届全国文化大会召开80周年暨越南文化日首次在全国范围内举行之际，组委会还表彰了5家在传播越南文化价值方面作出突出贡献的网络平台。 获奖个人、组织和作品的多样性，充分展现了越南数字内容创作领域的蓬勃活力与发展潜力。这些优质内容不仅满足了公众的信息与娱乐需求，也成为普及科学文化知识、弘扬文化特色、推动数字时代文化产业发展的重要载体。（完）
 
@@ -1036,7 +1054,7 @@
 
 此外，乐道幼儿园开展的传统艺术教育活动也得到了家长的积极响应与支持，进一步加强了家庭与学校在教育和保护传统文化价值方面的联系。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tDQ8r8CuKRUxrAAAsWZbbclmw8mw4XbLx95i5No7GmqDUV90WPMg2jCTAmqIHq7iH9CA_oIkcrA2hMk0XClnbBizMvFKXbwMcNqy15N4V8xtmDBQAQsTE2LSrMX3xnUE7g/vnanet_potal-gieo-mam-tinh-yeu-nghe-thuat-truyen-thong-tu-moi-truong-hoc-9188716-2.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-gieo-mam-tinh-yeu-nghe-thuat-truyen-thong-tu-moi-truong-hoc-9188716-2.jpg"></div><p align="center"><em>vnanet_potal-gieo-mam-tinh-yeu-nghe-thuat-truyen-thong-tu-moi-truong-hoc-9188716-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tDQ8r8CuKRUxrAAAsWZbbclmw8mw4XbLx95i5No7GmqDUV90WPMg2jCTAmqIHq7iH9CA_oIkcrA2hMk0XClnbBizMvFKXbwMcNqy15N4V8xtmDBQAQsTE2LSrMX3xnUE7g%2Fvnanet_potal-gieo-mam-tinh-yeu-nghe-thuat-truyen-thong-tu-moi-truong-hoc-9188716-2.jpg.avif&q=75" alt="vnanet_potal-gieo-mam-tinh-yeu-nghe-thuat-truyen-thong-tu-moi-truong-hoc-9188716-2.jpg"></div><p align="center"><em>vnanet_potal-gieo-mam-tinh-yeu-nghe-thuat-truyen-thong-tu-moi-truong-hoc-9188716-2.jpg</em></p>
 
 红明乡裴友延幼儿园将传统艺术融入日常活动，如晨间体育锻炼和音乐教育活动等，让传统艺术自然而然地融入校园生活节奏，使孩子们在学习和游戏的活动中，逐步感受民族文化之美。图自越通社
 
@@ -1056,7 +1074,7 @@
 
 *2026-12-12 09:47｜更新：2026-12-12 12:33｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jno58Hyt3c3rA6ii1NqfPqHBfkjnWMvjO6M_5UVmo5dJo74lA3ezCliXgxsjs-yhewhEKMEyFRySmEvbmUtjK_DvvqDfpzVvtJYPcq5TNd8jw/vnanet_potal-tu-dong-vang-di-san-den-suc-song-du-lich-hoi-an-9044485.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jno58Hyt3c3rA6ii1NqfPqHBfkjnWMvjO6M_5UVmo5dJo74lA3ezCliXgxsjs-yhewhEKMEyFRySmEvbmUtjK_DvvqDfpzVvtJYPcq5TNd8jw%2Fvnanet_potal-tu-dong-vang-di-san-den-suc-song-du-lich-hoi-an-9044485.jpg.webp&q=75"></div>
 
 越通社岘港——从协调遗产保护与城市发展、旅游开发之间的关系，到发挥社区的主体作用，在岘港分享的国际经验为保护和弘扬遗产价值提供了多种有益借鉴，启发了新的思路。 协调遗产保护与城市及旅游发展的故事 城市中的文化遗产与居民日常生活及城市发展需求紧密相连，面临的突出挑战在于如何在守护历史文化价值的同时，合理开发旅游潜力并带动民众增收致富。在“岘港——遗产遇见未来”世界遗产合作会议框架内举行的“保护与弘扬遗产价值国际合作”专题研讨会上，与会各方分享的国际经验为破解这一难题提供了多维路径。该活动由岘港市人民委员会会同越南外交部、联合国教科文组织（UNESCO）驻越南办事处以及维新大学联合主办。 在分享中国澳门的实践经验时，澳门特别行政区政府文化局局长梁惠敏（Deland Leong Wai Man）介绍，澳门历史城区地处人口密集的城市中心，同时面临庞大的客流压力。为缓解核心区域承载压力，澳门着力推动文化、艺术、体育和娱乐活动多元化，全年分时段举办音乐会、节庆及各类特色活动。这一举措有效将游客分流至不同区域，延长了游客停留时间，并丰富了游览体验。 来自意大利热那亚市市长国际关系特使西穆罕默德·卡布尔（Simohamed Kaabour）强调，文化遗产不应沦为“封闭的博物馆”，而应继续融入当地居民的日常生活，成为充满活力的生活与工作空间。他介绍，热那亚市注重将历史遗产建筑与文化活动、学术研究及青年参与相结合，推动遗产保护与社会生活有机融合。他指出，遗产旅游虽然能够带来经济收益，但也可能给当地居民生活带来压力。因此，衡量遗产保护与旅游业可持续发展的成效，不应仅看游客数量，更应关注居民生活质量，以及遗产建筑应对环境变化和抵御风险的能力。 德国图林根州经济、农业和农村部国务秘书马库斯·马尔施（Marcus Malsch）介绍了由德国联邦政府与州政府共同出资数亿欧元设立的城堡保护基金，专门用于历史古迹修缮。他表示，遗产保护与经济发展应相辅相成，且必须将文化价值置于优先位置。图林根州还将各处遗产景点串联成富有故事性的文化游览线路，帮助游客深入了解当地历史、风土人情、传统习俗与特色产品，从而为酒店、餐饮、手工艺人及当地企业参与旅游发展创造广阔机遇。 上述国际经验表明，发展旅游业绝不意味着不惜一切代价开发遗产。各城市必须科学调控客流压力，切实保障居民生活空间，并因地制宜选择契合本地特色的经济业态。（完）
 
@@ -1068,7 +1086,7 @@
 
 *2026-12-12 05:05｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLnof1uVnPrfRUIyh97lPXdA2Q1ZlKG5AkL1PrWoje9MSAm8sRN2uQIXY4HJ4K0n6q-jdloQgBfyRJINXb0jO09I-Dt3dENSsi_XDfu0HjexUJ2noTfQma-QYJD08hmWcE/vnanet_potal-tra-viet-nam-cau-noi-van-hoa-tai-ngay-tra-quoc-te-o-unesco-9213136.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLnof1uVnPrfRUIyh97lPXdA2Q1ZlKG5AkL1PrWoje9MSAm8sRN2uQIXY4HJ4K0n6q-jdloQgBfyRJINXb0jO09I-Dt3dENSsi_XDfu0HjexUJ2noTfQma-QYJD08hmWcE%2Fvnanet_potal-tra-viet-nam-cau-noi-van-hoa-tai-ngay-tra-quoc-te-o-unesco-9213136.jpg.webp&q=75"></div>
 
 越通社河内 ——越通社驻巴黎记者报道，第五届国际茶日近日在法国巴黎联合国教育、科学及文化组织（UNESCO）总部举行，来自多个国家的外交代表、生产者和茶爱好者参加。 越南常驻UNESCO大使阮氏云英在活动上发言时强调，在越南，茶不仅是一种饮品，还是文化生活和民族特色不可或缺的一部分。越南茶产业还具有重要的经济社会意义，为许多农村和山区社区创造生计。 越南是世界领先茶叶生产和出口国之一，拥有白茶、绿茶、红茶和乌龙茶等多种特色产品。越南茶叶产品目前销往70多个国家和地区，为宣传国家形象和文化价值作出贡献。 在国际茶日上，越南茶以多种风味和特色亮相，反映各地区自然条件、原料和生产传统的多样性。 在越南茶展位，游客有机会品尝各类绿茶、白茶、红茶、乌龙茶、太原茶和山雪古树茶。 通过UNESCO国际茶日，越南茶有更多机会接触国际公众，同时介绍文化价值、本土知识和悠久传统。从越南人生活中熟悉的饮品，茶杯正成为增进了解、促进文化交流和扩大越南与世界友人合作的桥梁。 越南保持世界第五大茶叶生产和出口国地位，拥有从北部中游山区到西原，包括太原、富寿、林同、河江等地。2024年茶叶种植面积约12.8万公顷，2025年出口量达136952吨，出口额近2.38亿美元。（完）
 
@@ -1080,7 +1098,7 @@
 
 *2026-12-11 20:13｜更新：2026-12-11 21:04｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JkRJIo6jtlJWThpbMQFtjsi9rty2xqnHjhijRT-HS3IOLlfB_1gAgDXi6zqPYtKjh4tKln1b11BrEvnO1NbIJQMd7ZHTKlfa-ZbXwnn1pdIN0C5H3aloCvzvvNFBRf-uJyFwLSJFVKUo8c3OS6F3ZI1/vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-va-phu-nhan-tham-bao-tang-tranh-tretyakovski-9215153.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JkRJIo6jtlJWThpbMQFtjsi9rty2xqnHjhijRT-HS3IOLlfB_1gAgDXi6zqPYtKjh4tKln1b11BrEvnO1NbIJQMd7ZHTKlfa-ZbXwnn1pdIN0C5H3aloCvzvvNFBRf-uJyFwLSJFVKUo8c3OS6F3ZI1%2Fvnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-va-phu-nhan-tham-bao-tang-tranh-tretyakovski-9215153.jpg.webp&q=75"></div>
 
 越通社河内——越通社特派记者报道，对俄罗斯联邦进行正式访问期间，当地时间12月11日上午，越南国会主席陈青敏和夫人阮氏清娥以及越南高级代表团参观了俄罗斯联邦最重要的文化艺术机构之一——俄罗斯国立特列季亚科夫画廊。 国会主席陈青敏和夫人及越南高级代表团听取了画廊负责人关于画廊形成历史和独特文化艺术价值的介绍，并欣赏了画廊内展出的著名艺术作品。国会主席陈青敏祝愿画廊不断发展壮大，始终成为国内外公众通过艺术了解俄罗斯历史、文化特色和精神生活的标志性场所。 在特列季亚科夫画廊近两百年的历史中，其不仅是艺术遗产的收藏之所，也是开展研究、保护、教育及文化交流的中心。 该画廊以俄罗斯商人、艺术收藏家和艺术赞助商巴维尔·米哈依洛维奇·特列季亚科夫（Pavel Mikhailovich Tretyakov，1832—1898年）的名字命名。1856年他购入首批画作以建立俄罗斯绘画收藏系列，这一年被视为画廊的创立之年。巴维尔·米哈依洛维奇·特列季亚科夫尤为关注当代艺术，积极支持画家并订购了众多俄罗斯代表性文化人物的肖像画。 目前，特列季亚科夫画廊大力推进数字技术在保护和传播遗产价值中的应用，确保特列季亚科夫将艺术转化为公共财富、服务于人民文化发展的初衷在当代社会得到完整传承。（完）
 
@@ -1092,7 +1110,7 @@
 
 *2026-12-11 17:02｜更新：2026-12-11 18:08｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JkRJIo6jtlJWThpbMQFtjsiSjSXefXx4avfuVxe0LT-U45cPzlW6yVLiHDW-tKQI_B7HeRzY4wA0Bz15Be_P1XWjtejWjdQG_yGGK9g0f_KcDDmAMcjZ7POClksneYylYljtBy2wKVV44njnMycJDpc/vnanet_potal-khai-mac-trien-lam-nghe-thuat-quoc-te-giao-luu-viet-nam-han-quoc-ha-noi-art-2026-9213107.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JkRJIo6jtlJWThpbMQFtjsiSjSXefXx4avfuVxe0LT-U45cPzlW6yVLiHDW-tKQI_B7HeRzY4wA0Bz15Be_P1XWjtejWjdQG_yGGK9g0f_KcDDmAMcjZ7POClksneYylYljtBy2wKVV44njnMycJDpc%2Fvnanet_potal-khai-mac-trien-lam-nghe-thuat-quoc-te-giao-luu-viet-nam-han-quoc-ha-noi-art-2026-9213107.jpg.webp&q=75"></div>
 
 越通社河内——12月10日晚，2026年国际艺术展——ART HANOI（越韩艺术交流展）在河内大广场酒店（Grand Plaza）开幕，汇聚了来自越南、韩国及其他一些国家的画廊、艺术家和艺术作品。展览于12月10日至13日举行，将美术作品展览与时装表演相结合，部分收益将用于援助越南橙剂/二恶英受害者。 越南文化产业发展协会主席、ART HANOI越方组委会主任王维边表示，本次艺术交流展充分彰显越韩两国的文化艺术合作精神。将艺术引入酒店空间的办展模式使公众能够更加近距离地欣赏艺术作品，同时也为拓展新型创意空间开辟了广阔前景。 韩国驻越南大使李美妍（Lee Miyon）期待本届展览为两国画家和画廊代表搭建会面、交流与建立合作关系的良好平台。她强调，2027年将迎来韩越建交35周年，并希望ART HANOI不断发展壮大，成为越南具有代表性的国际艺术展览品牌。 越南橙剂/二恶英受害者协会主席、ART HANOI赞助委员会主任阮友正表示，艺术不仅传递美感，更能凝聚人心、传播美好价值。此次展览既是公众欣赏艺术佳作的良机，也是践行人文善举的重要平台。他高度肯定韩国Bom Foundation慈善基金会、各位艺术家及与会嘉宾的积极支持与陪伴，认为这生动体现了两国人民之间的深厚友谊。 本届展览由ART ASIA会同越南美术协会联合主办。这是ART ASIA首次将“酒店艺术博览会”（Hotel Art Fair）模式引入河内。该模式将酒店客房改造为独立的艺术展示空间，布置得如同精致的微型画廊，让观众在贴近日常生活的氛围中沉浸式体验艺术魅力。 活动汇聚了来自4个国家和地区的50多家画廊及艺术机构、120多位艺术家，集中展出涵盖绘画、摄影、装置艺术以及新媒体艺术（Media Art）等领域的400余件作品，其中越南和韩国为两大核心参展国。该模式有效连接艺术家、画廊、收藏家与社会公众，推动双向艺术交流，并为越南艺术作品走向国际市场拓宽了渠道。（完）
 
@@ -1104,7 +1122,7 @@
 
 *2026-12-11 16:03｜更新：2026-12-11 16:05｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYERJIo6jtlJWThpbMQFtjsie8t5rvSIc_BaHwfYVpkDAaObIRxl42qPw6FDz3mle70Nudt5aTMbbJBpkSoKcMVXD7EwX2ORiuwdRWJIbSKmTnyW1N7FPdY18iuH8RcgRFo/vnanet_potal-huong-vi-viet-nam-ket-noi-giao-luu-van-hoa-cac-nuoc-asean-9212610.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYERJIo6jtlJWThpbMQFtjsie8t5rvSIc_BaHwfYVpkDAaObIRxl42qPw6FDz3mle70Nudt5aTMbbJBpkSoKcMVXD7EwX2ORiuwdRWJIbSKmTnyW1N7FPdY18iuH8RcgRFo%2Fvnanet_potal-huong-vi-viet-nam-ket-noi-giao-luu-van-hoa-cac-nuoc-asean-9212610.jpg.webp&q=75"></div>
 
 通社雅加达——12月10日，越南常驻东盟代表团在东盟秘书处总部举办“越南风味”活动，旨在向东盟各国朋友及合作伙伴介绍越南饮食文化的独特魅力。出席活动的有东盟成员国及对话伙伴各国大使、常驻代表团团长，以及东盟秘书处、东盟驻雅加达各中心和研究院的代表。
 
@@ -1124,7 +1142,7 @@
 
 *2026-12-11 11:24｜更新：2026-12-11 14:45｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8jHxKw4cJQPz9HJbJmMHYJsy-5QXGnLRFafxypU71pBtysgcWJ_mhr06WxkMGZBWiY/anh-man-hinh-2026-12-10-luc.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8jHxKw4cJQPz9HJbJmMHYJsy-5QXGnLRFafxypU71pBtysgcWJ_mhr06WxkMGZBWiY%2Fanh-man-hinh-2026-12-10-luc.png.webp&q=75"></div>
 
 越通社河内——在河内嘉林机场举行的2026年越南国际防务展框架内，组委会专门设立了与“一乡一品”（OCOP）产品相结合的越南北中南三地美食推介与体验空间，打造出独具特色的文化经济亮点，助力越南农产品直接触达各国代表团及国际企业。 以“和平、友谊、合作共发展”为主题的2026年越南国际防务展于12月10日开幕，吸引了来自44个国家的约80个代表团参会。这是越南第三次主办该展会，本届规模创历届之最，总面积约12.4万平方米，汇聚来自37个国家的370余家企业及17个国家展馆。据组委会介绍，将“一乡一品”（OCOP）计划融入大型外事防务活动，开辟了极具潜力的贸易促进新渠道。 越南农业与环境部农业贸易促进中心主任阮明进表示，展会上设立的三地美食空间旨在拓展消费市场、加强产销对接并提升越南农产品附加值。在约600平方米的展区内，来自5个地方的约50家企业和合作社在产品质量声明文件、食品安全卫生认证以及包装规范、标签标识等方面均做了充分准备，充分彰显地方特色农产品的信誉与市场竞争力。 今年展区的一大亮点是以饮品、调味品及传统食品为核心，弘扬越南饮食文化精髓。参观者不仅能深入了解胡椒、肉桂、八角、辣椒、草果、山椒（Mắc khén）等特色香料，还可探寻各地优先选用获OCOP认证的传统鱼露及特色发酵酱制品。在美食体验区，厨师现场演示以大米、传统发酵酱料及高地香料为原料的烹饪技艺，分享每道风味背后的文化内涵与故事；来宾还可免费品尝由越南水果、茶叶、咖啡及草本茶调制的各类饮品。
 
@@ -1140,7 +1158,7 @@
 
 *2026-12-10 16:21｜更新：2026-12-10 16:33｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt5Kr59HGDpUCbVjqfCRzTpTGReiKNpVJrcy3t15gf4LPN3aYGOo1jOyORaaXrhjxYM33nGRgB96YKKmbZSY8tiWoDCam-4youSVcGdmMgMG2AhSAU5jZmfUMZHNe0vqq045e8qCAG0REwZCX_gAUYn1S_5qFS92MqN7CfIVx2toJ/vnanet_potal-gieo-mam-tieng-viet-tai-nuoc-ngoai-giu-gin-coi-nguon-tu-nhung-trai-nghiem-doi-thuong-9211699.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt5Kr59HGDpUCbVjqfCRzTpTGReiKNpVJrcy3t15gf4LPN3aYGOo1jOyORaaXrhjxYM33nGRgB96YKKmbZSY8tiWoDCam-4youSVcGdmMgMG2AhSAU5jZmfUMZHNe0vqq045e8qCAG0REwZCX_gAUYn1S_5qFS92MqN7CfIVx2toJ%2Fvnanet_potal-gieo-mam-tieng-viet-tai-nuoc-ngoai-giu-gin-coi-nguon-tu-nhung-trai-nghiem-doi-thuong-9211699.jpg.webp&q=75"></div>
 
 越通社河内——在海外传承弘扬民族文化过程中，越南语不仅是交流工具，更是连接海外越南人与祖国、维系世代情感的纽带。在中国台湾彰化师范大学语言中心任教的越南语讲师范氏玲正努力创新教学方法，使越南语成为在多元文化背景下成长的年轻一代的一种骄傲。 谈及越共中央政治局关于侨务工作的第23-NQ/TW号决议以及《海外越南人弘扬越南语日计划》的意义，范氏玲认为，这为海外越南语教育工作者带来了巨大鼓舞，体现了祖国对海外越南语保护与传播工作的关心和支持。范氏玲在向不同群体授课过程中发现，在多元文化家庭中出生的孩子，由于学习和生活环境主要使用中文，在保持越南语能力方面面临不少困难。更令人担忧的是，语言障碍可能逐渐削弱孩子与祖父母、亲人以及父母民族根源之间的情感联系。因此，保护越南语也是为下一代打开一扇通往民族根源的大门。 范氏玲认为，越南语教学面临的最大挑战并非传授词汇和语法知识，而是如何激发孩子对越南语的热爱，增强他们的自信心和主动使用越南语的意愿。秉持激发兴趣、树立信心、加强实际交流的教学理念，她将文化体验活动融入课堂，如制作斗笠，举行民间游戏，了解越南传统春节习俗以及烹制越南特色美食等。 她同时还组织学生与越南市场、餐馆的商贩开展线上交流，前往台中越南商店开展购物实践活动，并与越南国内学生建立联系，加强语言和文化交流。此外，通过应用技术和人工智能（AI），以及拍摄采访亲人的视频、介绍自己喜爱的美食等创意作业，学生能够主动使用越南语，将被动接受知识转变为主动学习和表达。 下一阶段，范氏玲与研究团队正着手编写专门面向台湾高中生的越南语教材，同时开发适合不同年龄段的数字教学资源和双语资料。她还通过自己创立的彰化越南文化空间以及台湾越南知识分子侨胞协会，进一步拓展文化交流活动，向当地民众推广越南文化。她推出的《3分钟跨越语言障碍》系列短视频，也让越中双语学习更加贴近社区生活，方便民众随时随地学习。 结合实际教学经验，她建议进一步加强当地教师培训，支持本土化教学资源的研究与编写，并将越南语日发展成为贯穿全年的系列活动。她认为，最大的成功不在于开设多少班级或举办多少活动，而在于越南语能够自然而然地融入年轻一代的生活和心灵，让他们无论出生在哪里，都能为自己的越南血脉和民族根源感到自豪，同时珍视自己所生活地区的文化特色，自信地成为连接越南与世界的文化桥梁。（完）
 
@@ -1152,7 +1170,7 @@
 
 *2026-12-10 08:37｜更新：2026-12-10 08:54｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYECtMgRXfVzs-vroGU_y6oVQD6zcnihxJbtNcTeMrtYA8qK-0MJMMAMNctbcXV2msndArSARerLae6jtd6N51AkMaD9iU9Iw0ZVj0xeJD81tJtUekCBCu03Naypa7JnGto/vnanet_potal-phu-nhan-chu-tich-quoc-hoi-tham-hoc-vien-vu-dao-quoc-gia-kazakhstan-9211101.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYECtMgRXfVzs-vroGU_y6oVQD6zcnihxJbtNcTeMrtYA8qK-0MJMMAMNctbcXV2msndArSARerLae6jtd6N51AkMaD9iU9Iw0ZVj0xeJD81tJtUekCBCu03Naypa7JnGto%2Fvnanet_potal-phu-nhan-chu-tich-quoc-hoi-tham-hoc-vien-vu-dao-quoc-gia-kazakhstan-9211101.jpg.webp&q=75"></div>
 
 越通社河内——据越通社特派记者报道，在对哈萨克斯坦进行正式访问期间，越南国会主席夫人阮氏清娥于当地时间12月9日下午造访哈萨克斯坦国家舞蹈学院。 阮氏清娥表示，很高兴能够访问学院，与全身心投入艺术事业、热爱艺术的人士见面；并真诚感谢学院领导、教师和学员们的热情、温暖接待。 阮氏清娥认为，越南和哈萨克斯坦虽然地理位置相距遥远，但两国人民在精神情感、对家乡的热爱以及对民族文化特色的自豪感方面有着共鸣。每一支舞蹈不仅展现艺术之美，也讲述着一个有关民族历史、人民和精神世界的故事。 阮氏清娥指出，舞台上每一个精彩瞬间的背后，都凝聚着无数努力、坚持和对艺术的热爱。她希望学员们始终保持对艺术的热情，为自己的民族根源感到自豪，以才华和青春活力向世界各国朋友展现哈萨克斯坦的文化之美。 哈萨克斯坦国家舞蹈学院院长比比古尔·努西普扎诺娃（Bibigul Nusipzhanova）介绍，该学院是一所国家级公立艺术培训机构，根据哈萨克斯坦总统努尔苏丹·纳扎尔巴耶夫的倡议建立。这是中亚首所建立完整专业舞蹈人才培养体系的高等教育机构，培养层次涵盖小学至博士阶段。 比比古尔·努西普扎诺娃校长真诚感谢越南国会主席夫人阮氏清娥对学院和哈萨克斯坦的深厚情谊，并表示学院愿与越南方面合作，推动未来合作项目的实施。 同日，在欧亚国立大学，阮氏清娥与该校教师罗扎·朱苏波娃（Roza Zhussupova）副教授会面并交谈。罗扎·朱苏波娃的父亲曾作为专家赴越南提供援助。 阮氏清娥表示，很高兴与罗扎·朱苏波娃见面，并对她及其家人长期以来对越南怀有的深厚情谊表示感谢。她强调，越南人民始终铭记哈萨克斯坦人民对越南给予的真挚情感、关怀和宝贵帮助。 阮氏清娥希望，凭借对越南的特殊感情以及作为教育工作者的经验和热忱，罗扎·朱苏波娃继续发挥连接两国人民，特别是青年一代的“桥梁”作用，让老一辈精心培育的美好情谊随着时间推移不断巩固和深化。 同日，阮氏清娥还参观了拜杰列克塔。这座塔是哈萨克斯坦首都阿斯塔纳的标志性建筑，彰显哈萨克斯坦独立后对发展的追求和国家文化特色。（完）
 
@@ -1164,7 +1182,7 @@
 
 *2026-12-10 01:20｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-vnC0qBPb9BCKMANWE2pVFzLNi5Ulyjg54M4eIGIKcT/xiec.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-vnC0qBPb9BCKMANWE2pVFzLNi5Ulyjg54M4eIGIKcT%2Fxiec.jpg.webp&q=75"></div>
 
 越通社河内——越南12岁杂技新秀阮裴嘉欣在俄罗斯联邦图拉市举行的第五届“世界的语言”（By the Language of the World）国际儿童和青少年杂技艺术节上表现出色，荣获金奖。 第五届“世界的语言”国际青少年儿童杂技艺术节于12月4日至6日举行，由俄罗斯联邦文化部和俄罗斯国家马戏局联合主办，吸引了哈萨克斯坦、白俄罗斯、乌兹别克斯坦、越南和俄罗斯联邦等5个国家参赛。本届艺术节汇聚了约120名8至17岁的青少年演员同台竞技，共有20个参赛节目，分为A、B两个组别进行比拼。 来自河内市南余学校7年级8班的学生阮裴嘉欣凭借绸吊顶剑节目《光明公主》，从众多来自杂技传统悠久国家的精彩节目中脱颖而出，赢得评委会的高度认可。 值得一提的是，阮裴嘉欣进入越南杂技联合会接受训练仅约一年半时间。从最初的基础训练到登上国际舞台，她的成长历程充分印证了这位12岁少女对杂技艺术的热爱、执着与不懈努力。 据越南杂技联合会代表介绍，秉持发掘和培养热爱杂技艺术少年儿童的发展方向，该联合会始终为孩子们接触专业训练环境创造便利条件，助力他们不断提升专业能力，逐步掌握高难度表演技巧。 阮裴嘉欣的成功进一步印证了越南在培养青年杂技演员及发挥传统杂技优势方面的正确方向。尤为可喜的是，这也是越南杂技联合会在2026年斩获的第6个国际奖项，持续书写着越南杂技艺术在国际舞台上的辉煌篇章。（完）
 
@@ -1178,13 +1196,13 @@
 
 越通社河内——由艺人黄方红制作的高4米、重近800公斤的巨型灯笼以500张由竹根手工雕刻而成的人脸这一独特之处吸引许多游客驻足观赏并给他们留下深刻的印象。每张人脸都呈现出独特的表情，生动展现了会安人淳朴、善良的特质。 500张面孔，500种会安人的神态 12月初，会安古镇（岘港市会安坊）正在紧锣密鼓地完成各项筹备工作，迎接将于淮河广场举行的2026年首届会安国际灯笼节。 在色彩缤纷的灯笼群中，艺人黄方红的作品格外引人注目。数百张竹根雕刻的人脸交错排列，构成一个生动的人物世界。这盏灯笼直径3米、高4米、重近800公斤，以铁架为主体结构，外部覆盖经过处理的竹片。 最引人注目的是，500张人脸均由竹根纯手工雕刻而成。每张人脸都有独特的神态，有的面带和善的微笑，有的神情沉思、惊讶或诙谐，没有一张面孔完全相同。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc1puH7nIbW92zsCLCT62dCl1yJBFZBgxLw6ZYev1fA4f/den-long1.jpg.avif?w=800&ssl=1&quality=75" alt="den-long1.jpg"></div><p align="center"><em>den-long1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FthxHeyXF0d0SHGLmA0ewc1puH7nIbW92zsCLCT62dCl1yJBFZBgxLw6ZYev1fA4f%2Fden-long1.jpg.avif&q=75" alt="den-long1.jpg"></div><p align="center"><em>den-long1.jpg</em></p>
 
 这盏巨型灯笼高达4米，重量近800公斤，给游客留下深刻的印象。图片：thanhnien.vn
 
 拥有40年竹根雕刻经验的艺人黄方红表示，创作这些造型不仅需要精湛的技艺，还需要对材料有敏锐、细致的感知。艺人必须巧妙利用竹根天然的曲线、竹节和纹理，寻找合适的造型，为每一张人脸赋予灵魂。 黄方红分享道：“这些人脸全部由手工雕刻而成。每张脸都有自己的笑容和神态，淳朴、善良，就像会安人一样。” 他介绍，从构思到完成作品，他与团队成员共花费15天时间。通过这盏灯笼，他希望向各地游客展现会安人民淳厚、热情好客的形象。 从质朴的竹根到会安古城的文化故事 这盏灯笼很快吸引了淮河广场游客的目光。许多游客驻足观赏，仔细欣赏每块竹根上雕刻出的独特表情，并在作品旁拍照留念。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc1puH7nIbW92zsCLCT62dClVV5TVTguasOVFQ9a5-GMk/den-long.jpg.avif?w=800&ssl=1&quality=75" alt="den-long.jpg"></div><p align="center"><em>den-long.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FthxHeyXF0d0SHGLmA0ewc1puH7nIbW92zsCLCT62dClVV5TVTguasOVFQ9a5-GMk%2Fden-long.jpg.avif&q=75" alt="den-long.jpg"></div><p align="center"><em>den-long.jpg</em></p>
 
 框架制作完成后，工匠们依次将竹片覆盖在框架上，逐步塑造作品的整体造型。图片：thanhnien.vn
 
@@ -1200,7 +1218,7 @@
 
 越通社河内——据越通社特派记者报道，在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏及夫人与越南高级代表团于当地时间9日上午参观了哈萨克斯坦国家博物馆。哈萨克斯坦议会副议长努尔兰·别克纳扎罗夫陪同参观。 在博物馆内，国会主席陈青敏及夫人与代表团听取了博物馆负责人对哈萨克斯坦国家博物馆发展历程及其独特文化和历史价值的介绍。在博物馆留言簿上题词时，国会主席陈青敏强调了两国人民之间的传统友好情谊，并表示希望进一步加强越南与哈萨克斯坦的战略伙伴关系。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbahsgBTEiGh_t4O--WyDUVlHNxi1OTqk-BYNwQWViwq1UHg7-4078xhgaGRPhOFKCDCRqVkbpXdKTy1ZqXz41jnAzB_vnHfCUztFu8itgD5iJgThmohOuWcqgpWXx8lthfCDA6zFtcv6UZYsobVWEaEDl3aJb8Dab782lykS7OfxL/vnanet_vnanew-potal-chu-tich-quoc-hoi-tran-thanh-man-tham-quan-bao-tang-quoc-gia-kazakhstan-9209838.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_vnanew-potal-chu-tich-quoc-hoi-tran-thanh-man-tham-quan-bao-tang-quoc-gia-kazakhstan-9209838.jpg"></div><p align="center"><em>vnanet_vnanew-potal-chu-tich-quoc-hoi-tran-thanh-man-tham-quan-bao-tang-quoc-gia-kazakhstan-9209838.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbahsgBTEiGh_t4O--WyDUVlHNxi1OTqk-BYNwQWViwq1UHg7-4078xhgaGRPhOFKCDCRqVkbpXdKTy1ZqXz41jnAzB_vnHfCUztFu8itgD5iJgThmohOuWcqgpWXx8lthfCDA6zFtcv6UZYsobVWEaEDl3aJb8Dab782lykS7OfxL%2Fvnanet_vnanew-potal-chu-tich-quoc-hoi-tran-thanh-man-tham-quan-bao-tang-quoc-gia-kazakhstan-9209838.jpg.avif&q=75" alt="vnanet_vnanew-potal-chu-tich-quoc-hoi-tran-thanh-man-tham-quan-bao-tang-quoc-gia-kazakhstan-9209838.jpg"></div><p align="center"><em>vnanet_vnanew-potal-chu-tich-quoc-hoi-tran-thanh-man-tham-quan-bao-tang-quoc-gia-kazakhstan-9209838.jpg</em></p>
 
 国会主席陈青敏在博物馆留言簿上题词时。图自越通社
 
@@ -1216,7 +1234,7 @@
 
 越通社兴安——继2026年河粉节成功举办后，2027年3月底，该活动将继续在兴安省举行，并推出多项创新举措，既保留民族美食的独特风貌、核心风味和传统特色，又融入现代元素，旨在彰显河粉作为国家文化象征和当代“活态遗产”的价值。 本届活动围绕三大方向展开：以美食为桥梁，向国际友人推介越南河粉的独特魅力；悉心完善申报材料，推动河粉列入联合国教科文组织人类非物质文化遗产代表作名录，并以“一名两遗产村”为定位；培育文化产业，深入挖掘河粉的遗产价值，开发富有特色的旅游产品。 据2026年河粉节组委会代表范青勇介绍，之所以选择兴安庯宪是因为这里曾是著名的商埠，也是红河三角洲遗产丰富的地区。在此举办活动将遗产保护与文化旅游发展紧密结合，使美食成为文化产业的基石，助推“文化出海”。在兴安省大力推进旅游业发展的大背景下，河粉节承载着新的期待：为服务经济注入动力，也让庯宪和越南的国家形象与人民风貌走向全国各地，走进国际友人的心中。 以“一名两遗产村”为主题，本届河粉节重点推介原南定省（现属宁平省）的云衢河粉村以及顺化市的云衢米粉村。宁平省云衢村以制作河粉皮和烹制河粉闻名，与越南北部“云衢河粉”品牌密不可分；而顺化市云衢村则以制作米线著称，为顺化特色米粉美食提供优质原料。 宁平省云衢村是南定河粉的发源地之一，其河粉制作技艺已被列入国家级非物质文化遗产名录；顺化云衢米粉制作技艺也已获越南文化、体育与旅游部认定为遗产。在本次河粉节上，这两个传统手工艺村将通过艺人们的生动故事向公众展示。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D24BTnovAOOYGrYr0eW8ZweOKwgC7ucfhkTXot_FEsJ9nWSkJXR3bP_sixAm1WdCU7fhridUzRxiMpShs_OfuHPPm1I1LKVP98gZr42vNNnA8RyLkMrC6bz2sqQeGTrwc3A/vnanet_potal-festival-pho-2026-ve-voi-dinh-lang-van-cu-mo-trang-di-san-8650815-1.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-festival-pho-2026-ve-voi-dinh-lang-van-cu-mo-trang-di-san-8650815-1.jpg"></div><p align="center"><em>vnanet_potal-festival-pho-2026-ve-voi-dinh-lang-van-cu-mo-trang-di-san-8650815-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D24BTnovAOOYGrYr0eW8ZweOKwgC7ucfhkTXot_FEsJ9nWSkJXR3bP_sixAm1WdCU7fhridUzRxiMpShs_OfuHPPm1I1LKVP98gZr42vNNnA8RyLkMrC6bz2sqQeGTrwc3A%2Fvnanet_potal-festival-pho-2026-ve-voi-dinh-lang-van-cu-mo-trang-di-san-8650815-1.jpg.avif&q=75" alt="vnanet_potal-festival-pho-2026-ve-voi-dinh-lang-van-cu-mo-trang-di-san-8650815-1.jpg"></div><p align="center"><em>vnanet_potal-festival-pho-2026-ve-voi-dinh-lang-van-cu-mo-trang-di-san-8650815-1.jpg</em></p>
 
 越南河粉——国家级非物质文化遗产。图自越通社
 
@@ -1232,7 +1250,7 @@
 
 越通社顺化市——历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。 顺化市广播电视报社社长（原顺化市文化体育局局长）潘青海表示，20世纪，两场持续多年的战争摧毁了顺化古都遗迹群的众多建筑，当时1400座建筑中仅剩约400座，且大部分严重损坏、破败不堪。除战争外，1953年的洪灾、1985年的台风、1999年的特大洪灾以及炎热潮湿的气候也不断加剧遗迹的损毁。若不及时修复，即使是轻微的损坏，也可能导致木结构、建筑材料和装饰细节遭受重大损失。 对于非物质文化遗产而言，损失则更为隐蔽。随着宫廷环境不复存在，艺人四散，传统技艺面临失传风险。因此，顺化遗产保护不仅要修复建筑，还必打通曾经中断的文化脉络。 从一度面临严重损毁风险的遗迹群，顺化市逐步恢复历史风貌并彰显其世界遗产价值。在这一过程中，UNESCO不仅帮助汇聚国际资源，还推动了遗产保护理念、保护方法和专业人才培养方面的转变，为长期保护遗产奠定了基础。 顺化市历史科学协会主席潘进勇表示，2026年是越南加入UNESCO 50周年。在双方合作历程中，顺化文化遗产保护工作留下了独特的印记。 1981年，鉴于顺化古都众多建筑在战争中遭到破坏并随着时间推移日渐破败，时任UNESCO阿马杜·马赫塔尔·姆博(Amadou Mahtar M'Bow)已呼吁国际社会携手保护、修复和发展顺化市。1993年，顺化古都遗迹群被UNESCO列入《世界遗产名录》，成为越南首个世界物质文化遗产。随后，2003年，顺化宫廷雅乐被列为《人类口头与非物质遗产代表作名录》。这些重要里程碑开启了遗产保护工作从动员各方资源抢救文化遗迹转向确立长期保护责任的新阶段。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/CFC6k9u4sUWlUS47M5adf6ssKyr0opkiON7e_fY6SQCEkM0MjDjtADrMz2E6XHLtGQ0EW_ziL_V5En9ecavy85b_vRhcJZEuqBs6HZ-4CU9xzQ8LqwZP_3zvkC18Shjbn4RO7ujzaypxNUKx7q-MsUHidgF7ZVyZhtvQBWqxWvA/vnanet_potal-dong-dao-du-khach-tham-quan-dai-noi-hue-trong-ngay-le-quoc-khanh-8998323.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-dong-dao-du-khach-tham-quan-dai-noi-hue-trong-ngay-le-quoc-khanh-8998323.jpg"></div><p align="center"><em>vnanet_potal-dong-dao-du-khach-tham-quan-dai-noi-hue-trong-ngay-le-quoc-khanh-8998323.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCFC6k9u4sUWlUS47M5adf6ssKyr0opkiON7e_fY6SQCEkM0MjDjtADrMz2E6XHLtGQ0EW_ziL_V5En9ecavy85b_vRhcJZEuqBs6HZ-4CU9xzQ8LqwZP_3zvkC18Shjbn4RO7ujzaypxNUKx7q-MsUHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-dong-dao-du-khach-tham-quan-dai-noi-hue-trong-ngay-le-quoc-khanh-8998323.jpg.avif&q=75" alt="vnanet_potal-dong-dao-du-khach-tham-quan-dai-noi-hue-trong-ngay-le-quoc-khanh-8998323.jpg"></div><p align="center"><em>vnanet_potal-dong-dao-du-khach-tham-quan-dai-noi-hue-trong-ngay-le-quoc-khanh-8998323.jpg</em></p>
 
 众多游客参观顺化大内。图自越通社
 
@@ -1334,6 +1352,18 @@
 
 
 ---
+### 越南强调实现持久和平的基石
+
+*2026-12-18 11:20｜更新：2026-12-18 12:36｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZG3-E5MqnxDXkLM9-aquWxNz4WjRq_DDXM_HJYiu2wLKU-YO0WVSWNCNe5UBniyS7aa4K3oK4Cc0mpfge8XfnrtcEgH55iRNlNlqH-uR9wG9dK6PzmyPL7KsKAngFEz6cK9vC76vFOBi3U1kGQBw_B3eXuF-wHrhG7xd_wseFCJOXdolvwNpvvzaXKRLs5_Es%2Fvnanet_potal-viet-nam-va-lhq-gap-go-bao-chi-truoc-them-hoi-nghi-kiem-diem-hiep-uoc-khong-pho-bien-vu-khi-hat-nhan-8727506.jpg.webp&q=75"></div>
+
+越通社河内——当地时间12月17日，越南常驻联合国代表团团长杜雄越大使在题为“维护持久和平：防止冲突重演的领导力与伙伴关系”的高级别公开辩论会上指出，国家自主权、区域伙伴关系与和平文化是实现持久和平的基石。 与会代表强调，国家自主权是一切转型进程的基础，推崇加强国家制度与能力建设、推进法治、促进民族和解以及从根源上解决冲突成因。 越南常驻联合国代表团团长杜雄越大使对利比里亚在和平转型进程中取得的成就及对联合国作出的贡献表示祝贺。从越南革新开放、融入国际与发展历程来看，杜雄越大使就维护持久和平进程提出三点重要建议。 第一，国家领导力与自主权是一切转型进程的核心，强加模式不会带来效益。杜雄越大使指出，只有尊重各国主权与领土完整、由当事国主导、立足当事国确定的优先事项并与发展相结合，从根源上消除冲突成因、不让任何人掉队，转型进程才具有可持续性。各国都应有权自主选择政治制度和发展道路。 第二，杜雄越大使强调区域伙伴关系是维护和平的重要基石，正如西非国家经济共同体（ECOWAS）在利比里亚、东盟（ASEAN）在东南亚所发挥的作用。杜雄越大使呼吁联合国及各会员国进一步发挥区域组织在预防冲突、和平解决争端以及为争端和冲突寻求长久出路方面的作用。 第三，杜雄越大使建议各国通过对话、增进互信以及遵守《联合国宪章》和国际法来促进和平与合作文化，同时在和平转型中采取整体性方法，将预防冲突、和平解决争端与维持和平及建设和平紧密结合。（完）
+
+標籤：杜雄越、联合国公开辩论会、持久和平、防止冲突重演、国家自主权、区域伙伴关系、和平文化、CPTPP、NQ 59、HNNG 33_2
+
+
+---
 ### 瞄准APEC 2027 澳门工商界积极拓展越南市场
 
 *2026-12-18 11:26｜Vietnam+ (VietnamPlus)*
@@ -1388,27 +1418,11 @@
 
 *2026-12-18 10:25｜更新：2026-12-18 16:32｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8jFneYe5uf9RMg5E3BlPwSG6ukEINR0sEAgy_2gA6-7ZQs4iiOy-6I_84FOiTn41pkirfFz53udiGU8cYDZxVeYF_Z482h9TyRy7mlqLsV7WTU8DvHbY33c8PSHCoPAwRJsiymHKlp3pAZMyCnl6Tqeu97CpKoP3fwYCUcW89zmTw/vnanet_potal-dien-bien-to-chuc-truy-dieu-va-an-tang-34-hai-cot-liet-si-tai-nghia-trang-liet-si-tong-khao-9225338.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8jFneYe5uf9RMg5E3BlPwSG6ukEINR0sEAgy_2gA6-7ZQs4iiOy-6I_84FOiTn41pkirfFz53udiGU8cYDZxVeYF_Z482h9TyRy7mlqLsV7WTU8DvHbY33c8PSHCoPAwRJsiymHKlp3pAZMyCnl6Tqeu97CpKoP3fwYCUcW89zmTw%2Fvnanet_potal-dien-bien-to-chuc-truy-dieu-va-an-tang-34-hai-cot-liet-si-tai-nghia-trang-liet-si-tong-khao-9225338.jpg.webp&q=75"></div>
 
 越通社河内——12月16日，越南第二军区烈士遗骸收集队在老挝北部乌多姆赛省驻地举行追悼仪式，护送14具在老挝执行崇高国际任务时英勇牺牲的越南志愿军和专家烈士遗骸回国。移交仪式后，车队经西庄国际口岸入境，将烈士遗骸送往奠边省清那乡宗考（Tông Khao）烈士陵园安葬。 这是2026年老挝北部地区开展的第二批烈士遗骸迎回活动，此前于5月26日迎回了首批9具遗骸。自500个昼夜行动启动以来，该收集队已搜寻、迁掘并护送33具烈士遗骸回国，其中4具已确认完整身份和籍贯。 越南第二军区烈士遗骸收集队政委阮文富上校表示，即使在雨季，单位仍安排工作组深入偏远地区开展核实、勘察与搜寻。面对地形变迁、档案遗失、目击者年事已高等困难，相关单位不断创新工作方式，协调发送越老双语短信、制作二维码并向当地民众发放传单，动员群众提供线索。 与此同时，身份鉴定工作受到高度重视，相关人员严格按规程采集生物样本用于DNA鉴定，并从现场至样本移交全流程实行独立编号管理，严防差错。 老挝劳动与社会福利部副部长、老挝政府特别工作委员会副主任高·占塔维赛（Keo Chanthavixay）强调，当前首要任务是继续与两国政府特别工作委员会密切协调配合，督促老挝北部6省政府为烈士遗骸搜寻与迁掘工作创造最有利条件。2026—2027年期间，双方将继续支持8支收集队开展工作，加强准确信息收集。（完）
 
 標籤：500个昼夜行动、英烈遗骸、回国、安葬、500 ngày đêm、Liệt sĩ
-
-
----
-### 中国全国政协主席王沪宁即将访问越南
-
-*2026-12-18 09:44｜更新：2026-12-18 10:33｜Vietnam+ (VietnamPlus)*
-
-中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl6R7oNyOrOb_Ly5Rsqy5WCWjc9Yh3m_ID-Eca5F94ttYy4U_m6aVph6RjUIT37UmliQ3QqAR-M816yPK5YgTo3WhcFwZyWC4M3Nqb7TjB-8n/potal-lao-cai-van-hanh-thu-cau-mong-sen-6895177-1.jpg.avif?w=800&ssl=1&quality=75" alt="重构越南北部丘陵和山区发展空间 拓展发展新动力"></div>
-
-重构越南北部丘陵和山区发展空间 拓展发展新动力
-
-行政区划调整后，越南北部丘陵和山区发展空间重新整合为9个省份，为加强各经济中心之间的互联互通并塑造新的发展空间创造了有利条件。越共中央政治局于2026年8月28日颁布的第27-NQ/TW号决议明确提出，将北部丘陵和山区建设成为“绿色、可持续发展的区域，拥有同步、现代的基础设施系统，同首都河内、红河平原和北中部地区紧密相连、畅通无阻；发展连接红河平原各大经济中心的经济走廊”。
-
-標籤：中国全国政协主席、王沪宁、访问越南、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 
 ---

@@ -1,3 +1,103 @@
+### 圣诞佳节重返社会 砂118囚犯获有条件释放
+
+*2026-12-18 10:40｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2021%2F05%2FJail-Prison-Stock-1.jpg&q=75"></div>
+
+（巴达旺18日讯）配合2026年圣诞节，砂共有118名囚犯，获准通过“昌明信徒获释囚犯许可证计划”，有条件提前出狱。
+
+砂监狱局局长特云添益表示，这项计划进一步加强以社区为基础的更生措施，同时让获释囚犯有机会重返社会，为社会作出贡献。
+
+砂监狱局副局长哈玛瑟曼监狱高级助理总监今日在巴达旺婆罗洲高原监狱举行的, 昌明信徒获释囚犯许可证计划活动上，代读特云添益讲词时说，这次以“期盼已久的归来”为主题的释放计划，涉及全砂6所监狱及惩教机构。
+
+“其中，婆罗洲高原监狱获释人数最多，共有44人，其次是诗巫中央监狱39人、民都鲁惩教中心14人、斯里阿曼监狱11人、美里中央监狱8人，以及林梦中央监狱2人。”
+
+他称，选择“期盼已久的归来”作为主题，格外触动人心，尤其是下周就将迎来圣诞节。
+
+“圣诞节所蕴含的精神，正是关爱、宽恕、和平与家人团聚，对于身处铁窗内的人而言，没有什么礼物，比能回到挚爱的家人身边，与他们共度这个特别的节日，更有意义。”
+
+特云添益说，在婆罗洲高原监狱获释的44人当中，25人由家属接回，另外15人则将在指定雇主的安排下，开始工作。
+
+其余4人则被安置在“中途之家”，协助他们逐步适应生活，为全面重返社会做好准备。
+
+所有获准有条件释放的囚犯，都经过严格筛选，包括接受心理评估，并被评定具备良好的纪律，以及重新融入社会的决心。
+
+获释囚犯受促改过自新 珍惜家人关爱与付出
+
+特云添益也敦促获释囚犯改过自新，远离犯罪和毒品，切勿辜负家人的付出与等待。
+
+“大部分获释囚犯年龄介于20至40岁，未来的路还很长，应及早为将来做好打算。”
+
+他也提醒获释囚犯遵守释放条件，维护家人和雇主的声誉，珍惜重新出发的机会。
+
+
+---
+### 大马11月贸易额劲增63.6%
+
+*2026-12-18 10:35｜更新：2026-12-18 10:37｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2Fa-lot-of-oil-crude-gas-tanker-ship-cargo-containe-2026-03-17-05-08-03-utc.jpg&q=75"></div>
+
+（吉隆坡18日讯）我国今年11月贸易表现亮眼，贸易总额按年增长63.6%，达4318亿令吉，进出口双双录得增长，并连续79个月取得贸易顺差。
+
+根据大马统计局（DOSM）公布的数据，我国11月出口额按年增长75.4%，达2369亿令吉；进口额则增长51.3%，达1949亿令吉。
+
+强劲的出口表现带动贸易顺差按年大幅增长578.1%，达420亿令吉。
+
+2026年11月大马贸易表现（按年比较）
+
+不过，按月比较，今年11月的出口额、进口额及贸易总额均较10月微跌1%，贸易顺差则收窄1.3%。
+
+统计局指出，我国出口增长主要得益于对美国、新加坡、台湾、中国、泰国、香港及欧盟的出口增加。
+
+至于进口增长，则主要由来自中国、新加坡、台湾、韩国、越南、美国及日本的进口增加所带动。
+
+
+---
+### 圆嘟嘟欢黎黎启程回国 法国熊猫粉丝依依送别
+
+*2026-12-18 10:21｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-18-182004.png&q=75"></div>
+
+（圣艾尼昂18日讯）2021年在法国博瓦勒动物园出生的双胞胎大熊猫“圆嘟嘟”和“欢黎黎”，于周四（17日）启程返回中国。法国预计将于明年1月迎来一对新的大熊猫。
+
+约12名大熊猫忠实粉丝当天一早便聚集在法国圣艾尼昂的博瓦勒动物园，为这对双胞胎大熊猫送行，并目送它们被送入印有“一路顺风”字样的专用运输箱。
+
+法国博瓦勒动物园园长鲁道夫德洛尔表示，随着这对双胞胎大熊猫离开，动物园将迎来15年来首次没有大熊猫的日子，但这一情况仅属暂时。
+
+“这段时间可能持续几天，也可能是几个星期，但不会太长。我很快就会再次前往中国，接两只新的大熊猫回来。一个星期前，我们曾多次见到它们，它们真的非常棒。”
+
+近180公斤竹子随行 中法饲养员全程陪同
+
+两只大熊猫于当地时间清晨5时40分，在警方护送下乘坐专用卡车离开动物园，并于下午2时过后，从巴黎戴高乐机场搭乘中国国际航空公司的航班返回中国。
+
+为确保旅途顺利，园方准备了近180公斤竹子及饮用水，并安排中法两国的饲养员全程陪同。
+
+“圆嘟嘟”和“欢黎黎”抵达中国后，将被送往位于中国西南部的成都大熊猫繁育研究基地。
+
+
+---
+### 阿旺登雅续辅佐阿邦佐 延续砂发展议程
+
+*2026-12-18 10:16｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-12-2.jpg&q=75"></div>
+
+（古晋18日讯）砂副总理拿督阿玛阿旺登雅承诺，将继续辅佐砂总理拿督巴丁宜丹斯里阿邦佐哈里，确保砂政府各项发展议程按照规划落实。
+
+他表示，在新届政府中获得重新委任为副总理，不仅是一份荣誉与信任，同时也肩负着重大责任。
+
+“我谨此感谢，这是一份荣誉和信任，当然也意味着肩负重大责任，我会尽力安排时间，与相关部门及机构密切配合，协助砂总理，并妥善处理各项部门事务。”
+
+阿旺登雅今天在砂元首府出席宣誓就职仪式后，在元首府外接受媒体采访时，如是指出。
+
+阿旺登雅强调，砂政府当前的首要任务，是确保各项已规划的举措得以有效落实，以推动砂拉越的发展议程，继续致力于履行人民所赋予的委托。
+
+在上届政府中，阿旺登雅也兼任砂国际贸易及投资部长，以及砂天然资源与城市发展部第二部长。
+
+
+---
 ### 安华：乌克兰现网袭据点 我国将加强网络防御
 
 *2026-12-18 09:12｜Siaw Yan*
@@ -29,6 +129,158 @@
 安华进一步指出，我国每月侦测到数万起针对银行与金融机构、政府机构及部门，以及私人企业的网络攻击，政府迄今已成功抵御其中大部分攻击。
 
 他也提醒民众，在进行任何可疑的线上交易前，务必先向相关权威机构查证，以免蒙受损失。
+
+
+---
+### 108 pikap bawa bantuan makanan serta pasukan perubatan ke pedalaman Baram
+
+*2026-12-17 14:05｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-17T214659.296.png&q=75"></div>
+
+BINTULU, 17 Dis: Sebanyak 108 kenderaan pacuan empat roda dari Sarawak, Sabah dan Brunei akan membawa bantuan makanan serta pasukan perubatan ke Long Aton, Ulu Tinjar, Baram, esok.
+
+Ahli Dewan Undangan Negeri (ADUN) Tanjong Batu, Johnny Pang Leong Ming berkata, misi menerusi Konvoi Amal Tanpa Sempadan Ke-13 itu bertujuan membantu penduduk pedalaman yang berdepan kesukaran mendapatkan bekalan keperluan asas dan perkhidmatan kesihatan.
+
+“Matlamat mereka adalah untuk membantu golongan rentan di kawasan pedalaman. Sebab itulah mereka membawa doktor daripada badan kebajikan serta menyediakan banyak bekalan makanan,” katanya ketika ditemui selepas majlis pelepasan konvoi itu di sini, hari ini.
+
+Konvoi yang dijadualkan memulakan perjalanan pada jam 6 pagi esok membawa 300 kilogram beras serta pelbagai barangan keperluan harian untuk diagihkan kepada penduduk.
+
+Pasukan perubatan Jabatan Kesihatan Negeri Sarawak turut menyertai misi itu bagi menyediakan pemeriksaan dan rawatan kesihatan percuma.
+
+Pang berkata, penduduk di kawasan berkenaan perlu menempuh perjalanan kira-kira tiga jam menaiki perahu panjang untuk mendapatkan rawatan perubatan.
+
+Katanya, keadaan jalan yang kurang memuaskan turut menyukarkan usaha membawa bekalan bantuan ke kawasan itu sehingga memerlukan penggunaan kenderaan pacuan empat roda.
+
+Beliau turut mengingatkan peserta supaya mengutamakan keselamatan dan mematuhi arahan ketua konvoi sepanjang perjalanan yang dijangka mengambil masa beberapa hari.
+
+Misi tahunan itu dilaksanakan dengan kerjasama Hope Place Kuching, Kelab 4×4 Bintulu dan Jabatan Kesihatan Negeri Sarawak.
+
+Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan individu tampil menghulurkan bantuan bagi menjayakan misi seumpama itu.
+
+“Saya berharap lebih banyak NGO tampil membantu. Kumpulan ini terdiri daripada individu yang prihatin dan mempunyai inisiatif yang baik untuk membantu masyarakat,” katanya.
+
+
+---
+### 3大马男曼谷涉毒落网 泰警起获148公斤冰毒
+
+*2026-12-17 11:18｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FTB_Polis-Thailand-Rampas-Syabu_SINAR-HARIAN.webp&q=75"></div>
+
+（曼谷17日讯）泰国警方在曼谷展开扫毒行动，逮捕3名马来西亚籍男子，并起获重达148公斤冰毒及其他涉案资产，总值估计达1900万泰铢（约230万令吉）。
+
+曼谷大都会警察局周三在官方网站发布文告指出，3名嫌犯年龄介于25岁至45岁。警方早前接获公众举报，指一批外籍男子行迹可疑，随后展开调查，并于本月13日在曼谷廊曼区将3人逮捕。
+
+警方经过一番监视后，发现这批男子经常在夜间将大型且沉重包裹，从租赁车辆搬入一处住所。
+
+“本月10日，警方进一步监视时发现，嫌犯使用另一辆租赁车辆，将大批包裹搬入有关住所。”
+
+警方随后于本月13日展开突击行动，在有关住所厨房柜台下方搜出148包冰毒，总重量约148公斤。
+
+警方也在行动中扣押两辆运动型多用途汽车（SUV）及5部手机。据悉，3名嫌犯在通译员协助下接受警方盘问时，已作出供述。
+
+经查证，3名嫌犯均为马来西亚公民，并于本月初持旅游签证入境泰国。
+
+曼谷大都会警察局指出，经与马来西亚执法单位核实，发现其中一名嫌犯曾涉及4宗刑事案件，另一名嫌犯则有多达22宗刑事案件记录，其中包括11宗毒品相关案件及1宗枪械相关案件。
+
+目前，3名嫌犯连同所有起获证物，已移交调查人员作进一步处理。
+
+泰国警方正持续深入调查，以追查该贩毒网络的其他涉案成员。
+
+
+---
+### Ceroboh Sabah: Tujuh warga Filipina dihukum penjara 15 tahun, 24 sebatan
+
+*2026-12-17 13:55｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-17T215352.722.png&q=75"></div>
+
+LAHAD DATU, 17 Dis: Tujuh lelaki warga Filipina yang ditahan bersama dengan senjata api di tepi pantai Tanjung Batu pada Selasa lepas, masing-masing dijatuhi hukuman penjara 15 tahun dan 24 sebatan selepas mengaku bersalah atas pelbagai pertuduhan di Mahkamah Sesyen di sini hari ini.
+
+Hakim Suhailla Selag memerintahkan Alsid Hajan Siding, Rahman Timpahan Siding, Mohamad Siding Sakilan, Al-Walid Hajan Siding, Hussin Alawaddin, Al Nordom A Mukhsin dan Fredy Alawaddin, yang berusia lingkungan 23 hingga 64 tahun, menjalani hukuman mulai tarikh mereka ditangkap, iaitu pada 8 Dis lepas.
+
+Mereka berdepan satu pertuduhan di bawah Seksyen 6(1)(c) Akta Imigresen 1959/63, lima pertuduhan di bawah Seksyen 8 Akta Senjata Api (Penalti Lebih Berat) 1971 dan lima pertuduhan di bawah Seksyen 8(a) Akta Senjata 1960.
+
+Bagi pertuduhan memasuki Malaysia tanpa pas yang sah mengikut Seksyen 6(1)(c) Akta Imigresen 1959/63, mahkamah menjatuhkan hukuman penjara 12 bulan dan satu sebatan.
+
+Bagi kesalahan memiliki senjata api mengikut Seksyen 8 Akta Senjata Api (Penalti Lebih Berat) 1971, mahkamah menjatuhkan hukuman penjara 10 tahun dan enam sebatan bagi setiap pertuduhan.
+
+Bagaimanapun, Mohammad Siding dan Hussin dikecualikan daripada sebatan atas faktor usia.
+
+Mahkamah turut menjatuhkan hukuman penjara 10 tahun dan enam sebatan ke atas Alsid Hajan kerana memiliki sepucuk pistol jenis Glock 17. Bagi kesalahan memiliki 28 kelopak senjata api, enam kelopak pistol, 97 butir peluru 9 milimeter (mm), 25 butir peluru ACP.45 Auto dan 716 butir peluru 5.56 mm tanpa lesen atau permit sah, kesemua tertuduh dihukum penjara selama empat tahun bagi setiap pertuduhan.
+
+Kesemua tertuduh, yang didakwa melakukan kesalahan itu di tepi pantai Tanjung Batu di sini pada 8.20 malam 8 Dis lepas, diperintah menjalani hukuman secara berasingan bagi akta berbeza dan serentak bagi akta yang sama.
+
+Terdahulu, Pengarah Pendakwa Negeri Sabah Naziah Mokhtar@ Sota berkata perbuatan membawa senjata tanpa lesen di tempat awam adalah kesalahan yang mengganggu ketenteraman awam dan menimbulkan ketakutan kepada penduduk.
+
+“Pihak pendakwaan memohon supaya hukuman yang dijatuhkan perlu mencerminkan dan berfungsi sebagai benteng dalam melindungi keselamatan, kedaulatan dan kestabilan negara.., kes ini melibatkan kemasukan senjata api secara haram ke dalam negara melalui pencerobohan maritim,” katanya.
+
+Naziah berkata ancaman terhadap keselamatan negara menuntut hukuman penjara maksimum berserta hukuman mandatori sebatan, lebih-lebih lagi Negeri Sabah pernah melalui detik hitam akibat pencerobohan pada 2013.
+
+“Pihak pendakwaan berhujah bahawa kali ini, hasil tindakan pantas dan kewaspadaan pasukan keselamatan negara, kita berjaya mengelakkan kejadian serupa daripada berulang,” katanya.
+
+Sementara itu, Alsid Hajan dan Rahman Timpahan yang berkhidmat sebagai polis di Basilan berkata mereka tidak mempunyai niat jahat sebaliknya mendakwa telah tersesat memasuki perairan Sabah yang disangkakan masih dalam kawasan Filipina.
+
+Alsid berkata kesan kesalahan itu mungkin menyebabkan dia kehilangan pekerjaan sebagai anggota polis selepas pulang ke negaranya.
+
+Mohamad Siding, yang juga seorang guru, pula merayu agar hukuman diringankan kerana perlu menanggung isteri dan 11 anak termasuk empat masih bersekolah.
+
+Pendakwaan turut dibantu oleh Timbalan Pendakwa Raya Shearil Aizad Murnizam dan Timbalan Pendakwa Raya Muhammad Shahril Haja Mohaideen manakala kesemua tertuduh tidak diwakili peguam. – TVS
+
+
+---
+### 23 warga Filipina termasuk 14 kanak-kanak ditahan di Lahad Datu
+
+*2026-12-17 11:09｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-31.png&q=75"></div>
+
+LAHAD DATU, 17 Dis: Seramai 23 warga Filipina termasuk 14 kanak-kanak ditahan kerana tidak memiliki dokumen sah dalam operasi bersepadu di Kampung Nala dan Kampung Tanduo, di sini, semalam.
+
+Komander Kawasan Keselamatan Khas Pantai Timur Sabah (ESSCOM), Datuk Abdul Fuad Abdul Malek berkata, operasi membabitkan 155 pegawai dan anggota pelbagai agensi penguatkuasaan itu turut membawa kepada rampasan 240 liter diesel bersubsidi dianggarkan bernilai RM1,048.
+
+“Jabatan Imigresen Malaysia (JIM) telah memeriksa 86 individu terdiri daripada 35 lelaki dan 51 perempuan. Daripada jumlah itu, 23 warga Filipina ditahan, terdiri daripada empat lelaki dewasa, lima wanita dewasa, tujuh kanak-kanak lelaki dan tujuh kanak-kanak perempuan,” katanya dalam kenyataan hari ini.
+
+Abdul Fuad berkata, semua warga asing terbabit ditahan mengikut Seksyen 51(5)(b) Akta Imigresen 1959/63 sebelum dibawa ke Ibu Pejabat JIM untuk tindakan lanjut.
+
+Katanya, operasi itu memberi tumpuan kepada kesalahan imigresen dan perkastaman serta kegiatan penyeludupan barang larangan dan barang kawalan, manakala rampasan diesel bersubsidi dilakukan mengikut Seksyen 21 Akta Kawalan Bekalan 1961.
+
+Dalam operasi sama, Jabatan Tanah dan Ukur Sabah turut memasang notis pengosongan di Kampung Nala, manakala kerja perobohan berskala kecil terhadap struktur tidak stabil dilaksanakan di Kampung Tanduo.
+
+Abdul Fuad berkata, ESSCOM akan terus melaksanakan operasi bersepadu secara berkala di kawasan tumpuan di Zon Selamat Sabah Timur (ESS Zone).
+
+“ESSCOM bersama agensi penguatkuasaan akan mempergiat pemantauan terhadap premis dan individu yang disyaki terlibat dalam kegiatan menyalahi undang-undang serta memperkukuh perkongsian maklumat antara agensi,” katanya
+
+
+---
+### Pemantauan risiko banjir kilat di SPS Kuala Lama dipertingkat
+
+*2026-12-17 14:18｜Mahathir Haroun*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-17T221613.225.png&q=75"></div>
+
+MUKAH, 17 Dis: Ahli Dewan Undangan Negeri (ADUN) Tellian, Royston Valentine turun padang meninjau keadaan kawasan penempatan penduduk di Skim Penempatan Semula (SPS) Kuala Lama susulan hujan berterusan sejak malam tadi.
+
+Pemantauan yang dilakukan pada pagi Khamis itu bertujuan menilai keadaan semasa kawasan berkenaan khususnya dalam menghadapi risiko banjir kilat sepanjang Monsun Timur Laut.
+
+Royston berkata, SPS Kuala Lama merupakan antara kawasan penempatan yang berkedudukan rendah di Mukah dan berisiko tinggi dilanda banjir kilat terutama ketika hujan lebat berterusan serta fenomena air pasang besar (king tide).
+
+“Keadaan ini memerlukan pemantauan berterusan kerana hujan lebat yang berlaku serentak dengan fenomena air pasang besar boleh meningkatkan risiko banjir kilat di kawasan berkenaan,” katanya.
+
+Beliau berkata, sebagai langkah mitigasi, projek di bawah peruntukan Program Transformasi Luar Bandar (RTP) DUN Tellian bagi 2026 yang melibatkan pembinaan crossover serta penggantian pembetung (culvert) di laluan masuk ke rumah penduduk telah siap dilaksanakan.
+
+Menurutnya, kerja penambahbaikan infrastruktur itu dilaksanakan secara berperingkat termasuk kerja berkaitan bagi meningkatkan kecekapan sistem saliran dan melancarkan aliran air.
+
+“Usaha ini diharap dapat mengurangkan risiko banjir kilat, meminimumkan kesan bencana serta meningkatkan tahap keselamatan dan kesejahteraan penduduk setempat,” ujarnya.
+
+Dalam pada itu, beliau mengingatkan penduduk supaya sentiasa berwaspada dan memantau paras air di kawasan kediaman masing-masing, selain mengikuti perkembangan cuaca serta amaran yang dikeluarkan pihak berkuasa.
+
+Penduduk juga dinasihatkan supaya tidak meredah kawasan yang ditenggelami air, memberi perhatian terhadap keselamatan kanak-kanak, warga emas dan golongan rentan serta segera berpindah ke tempat selamat sekiranya keadaan semakin membimbangkan.
+
+Royston berkata, usaha meningkatkan infrastruktur dan melaksanakan langkah mitigasi banjir akan terus diberi perhatian secara berperingkat, bukan sahaja di SPS Kuala Lama, malah di kampung-kampung lain yang turut berdepan masalah sama.
+
+“Keselamatan penduduk sentiasa menjadi keutamaan kita. Justeru, langkah pencegahan dan penambahbaikan infrastruktur perlu diteruskan bagi mengurangkan risiko bencana, lebih-lebih lagi ketika berdepan keadaan cuaca ekstrem yang tidak menentu,” jelasnya.-TVS
 
 
 ---
@@ -126,126 +378,6 @@
 
 
 ---
-### 【空军运毒案】主嫌押回国 延扣6天助查
-
-*2026-12-17 10:53｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.56.10-PM.jpeg&q=75"></div>
-
-（吉隆坡17日讯）备受瞩目空军资产走私毒品案中的主要嫌犯，德维乌丁已被押返我国，并从今天起延扣6天，以协助警方进一步调查。
-
-今年47岁的德维乌丁，今早8时15分从印尼抵达吉隆坡国际机场，随后被武吉阿曼毒品罪案调查部人员严密押送，带往莎阿南推事庭面控。
-
-据了解，德维乌丁早前从沙巴斗湖乘船潜逃至印尼，最终在马印警方情报共享下，于12月9日在印尼北加里曼丹打拉根落网。
-
-武吉阿曼毒品罪案调查部总监拿督胡仙奥玛今日在吉隆坡国际机场第一航站楼召开记者会时指出，初步调查显示，德维乌丁并非幕后主谋，而是集团左右手，他的落网也让警方锁定了另外3名核心人物。
-
-胡仙奥玛说，这3名在逃嫌犯包括被视为集团总头目的“迈克”，以及他在沙砂左右手，即哈里依拉万（Hari Irawan）和来自砂绰号“老虎”的Thomas Then Soon Chuan。
-
-
----
-### 108 pikap bawa bantuan makanan serta pasukan perubatan ke pedalaman Baram
-
-*2026-12-17 14:05｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-17T214659.296.png&q=75"></div>
-
-BINTULU, 17 Dis: Sebanyak 108 kenderaan pacuan empat roda dari Sarawak, Sabah dan Brunei akan membawa bantuan makanan serta pasukan perubatan ke Long Aton, Ulu Tinjar, Baram, esok.
-
-Ahli Dewan Undangan Negeri (ADUN) Tanjong Batu, Johnny Pang Leong Ming berkata, misi menerusi Konvoi Amal Tanpa Sempadan Ke-13 itu bertujuan membantu penduduk pedalaman yang berdepan kesukaran mendapatkan bekalan keperluan asas dan perkhidmatan kesihatan.
-
-“Matlamat mereka adalah untuk membantu golongan rentan di kawasan pedalaman. Sebab itulah mereka membawa doktor daripada badan kebajikan serta menyediakan banyak bekalan makanan,” katanya ketika ditemui selepas majlis pelepasan konvoi itu di sini, hari ini.
-
-Konvoi yang dijadualkan memulakan perjalanan pada jam 6 pagi esok membawa 300 kilogram beras serta pelbagai barangan keperluan harian untuk diagihkan kepada penduduk.
-
-Pasukan perubatan Jabatan Kesihatan Negeri Sarawak turut menyertai misi itu bagi menyediakan pemeriksaan dan rawatan kesihatan percuma.
-
-Pang berkata, penduduk di kawasan berkenaan perlu menempuh perjalanan kira-kira tiga jam menaiki perahu panjang untuk mendapatkan rawatan perubatan.
-
-Katanya, keadaan jalan yang kurang memuaskan turut menyukarkan usaha membawa bekalan bantuan ke kawasan itu sehingga memerlukan penggunaan kenderaan pacuan empat roda.
-
-Beliau turut mengingatkan peserta supaya mengutamakan keselamatan dan mematuhi arahan ketua konvoi sepanjang perjalanan yang dijangka mengambil masa beberapa hari.
-
-Misi tahunan itu dilaksanakan dengan kerjasama Hope Place Kuching, Kelab 4×4 Bintulu dan Jabatan Kesihatan Negeri Sarawak.
-
-Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan individu tampil menghulurkan bantuan bagi menjayakan misi seumpama itu.
-
-“Saya berharap lebih banyak NGO tampil membantu. Kumpulan ini terdiri daripada individu yang prihatin dan mempunyai inisiatif yang baik untuk membantu masyarakat,” katanya.
-
-
----
-### 济兴善社迎创社2周年 三庆大典传递慈善温情
-
-*2026-12-17 10:00｜Jeeridyne*
-
-（古晋17日讯）秉持“悲天悯人，崇德行善”精神，古晋德教会济兴善社将于2027年1月9日举办创社两周年庆典，并举行祭祀祈福、中医赠医施药及福利慈善布施三庆大典，以实际行动传递关爱，造福有需要的民众。
-
-在社长陈瑞兴领导下，济兴善社目前正积极展开各项筹备工作，并广邀社会贤达及热心公益人士参与，共同推动社区慈善事业。
-
-济兴善社宣教兼赠医施药筹委陈中兴今日分别礼貌拜会古晋北市行政委员薛华东及甲必丹拿督刘思乐，并移交庆典嘉宾请柬。
-
-值得一提的是，届时将邀请由台湾许国模医师率领的安康国际中医团队，携手本地医师为有需要民众提供免费中医服务，弘扬医者仁心精神。
-
-此外，有关活动也获得中发药业集团（TH Group）赞助“脱苦宝消炎镇痛风湿膏”（NEOBUN）药贴，并将于活动当天免费派发给有需要民众。
-
-薛华东与刘思乐也对济兴善社创社近两年来积极推广德教文化、关怀弱势群体，以及深入社区和甘榜举办中医义诊活动的善举给予肯定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-4.19.13-PM.jpeg&q=75" alt="济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。"></div><p align="center"><em>济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。</em></p>
-
-
----
-### 3大马男曼谷涉毒落网 泰警起获148公斤冰毒
-
-*2026-12-17 11:18｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FTB_Polis-Thailand-Rampas-Syabu_SINAR-HARIAN.webp&q=75"></div>
-
-（曼谷17日讯）泰国警方在曼谷展开扫毒行动，逮捕3名马来西亚籍男子，并起获重达148公斤冰毒及其他涉案资产，总值估计达1900万泰铢（约230万令吉）。
-
-曼谷大都会警察局周三在官方网站发布文告指出，3名嫌犯年龄介于25岁至45岁。警方早前接获公众举报，指一批外籍男子行迹可疑，随后展开调查，并于本月13日在曼谷廊曼区将3人逮捕。
-
-警方经过一番监视后，发现这批男子经常在夜间将大型且沉重包裹，从租赁车辆搬入一处住所。
-
-“本月10日，警方进一步监视时发现，嫌犯使用另一辆租赁车辆，将大批包裹搬入有关住所。”
-
-警方随后于本月13日展开突击行动，在有关住所厨房柜台下方搜出148包冰毒，总重量约148公斤。
-
-警方也在行动中扣押两辆运动型多用途汽车（SUV）及5部手机。据悉，3名嫌犯在通译员协助下接受警方盘问时，已作出供述。
-
-经查证，3名嫌犯均为马来西亚公民，并于本月初持旅游签证入境泰国。
-
-曼谷大都会警察局指出，经与马来西亚执法单位核实，发现其中一名嫌犯曾涉及4宗刑事案件，另一名嫌犯则有多达22宗刑事案件记录，其中包括11宗毒品相关案件及1宗枪械相关案件。
-
-目前，3名嫌犯连同所有起获证物，已移交调查人员作进一步处理。
-
-泰国警方正持续深入调查，以追查该贩毒网络的其他涉案成员。
-
-
----
-### 砂盟暂不急结盟 卡林：大选后再评估
-
-*2026-12-17 10:11｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-21-2.png&q=75"></div>
-
-（古晋17日讯）砂土保党宣传主任拿督斯里阿都卡林表示，砂盟目前不倾向于支持西马任何政治阵营，而是将视第16届全国大选前的政治局势发展，再评估未来政治合作方向。
-
-他指出，砂盟预计会在第16届全国大选成绩出炉后，才敲定是否与其他政党建立新政治合作关系，不过他也不排除在国会解散前后出现新变数。
-
-“政治局势瞬息万变，我们会在适当时候再作评估，目前，西马各政党之间已形成多个不同政治联盟。”
-
-阿都卡林今日在古晋婆罗洲文化博物馆出席砂博物馆局美好价值观文化活动后，召开记者会时，如是表示。
-
-他说，砂盟无意卷入西马政治阵营之间的角力，包括希盟与国盟；相反地，他认为砂沙将在第16届全国大选后，继续扮演维护联邦政府稳定的重要角色。
-
-同时，阿都卡林也感谢公正党、国阵、国盟、伊斯兰党及诚信党在第13届砂选举中没有上阵，展现政治上的友好精神与尊重。
-
-“我们很可能明年又会迎来一场选举，既然他们在砂选举时没有干预我们，希望这种做法能延续到全国大选，不要再来干预，让砂人民自己决定自己的命运。”
-
-他希望有关政党在第16届全国大选时，继续保持这种做法，让砂人民有空间自主决定自己的政治方向与未来。
-
-
----
 ### 砂3副总理获续任 今正式宣誓就职
 
 *2026-12-18 07:20｜更新：2026-12-18 08:15｜Bong Yi Sien*
@@ -265,6 +397,72 @@ Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan 
 至于石角区候任议员沈桂贤，是在2021年12月30日 获委任为砂副首长，并于2022年1月4日正式宣誓就职。
 
 他当时的受委，是为了填补已故丹斯里詹玛欣离世后留下的副首长空缺，同时让砂华社及砂人联党重返砂内阁的最高领导层。
+
+
+---
+### Jumlah perwakilan Sabah, Sarawak di Parlimen akan ditambah - PM
+
+*2026-12-17 23:17｜更新：2026-12-17 23:17｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F01%2FPIXX-20260117-KL-BERNAMA-PARLIMEN-MALAYSIA.jpg&q=75"></div>
+
+PUTRAJAYA, 18 Dis: Kerajaan komited untuk menambah jumlah kerusi Parlimen serta meningkatkan jumlah perwakilan dari Sabah dan Sarawak, dengan perbincangan mengenai cadangan pindaan itu dijangka bermula tahun depan, kata Perdana Menteri Datuk Seri Anwar Ibrahim.
+
+Beliau berkata sebarang penambahan kerusi Parlimen perlu turut mengambil kira peningkatan nisbah perwakilan bagi kedua-dua negeri namun usaha merealisasikan tuntutan Sabah dan Sarawak berkaitan perkara itu memerlukan rundingan lanjut serta konsensus semua pihak.
+
+“Ya, jumlah kerusi akan ditambah dan nisbah perwakilan juga akan dipertingkat namun untuk mencapai nisbah satu pertiga, saya berpandangan perkara itu perlu dibincang dan konsensus perlu diperoleh,” katanya pada sesi Imbasan 2026 Bersama Dengan Ketua Pengarang Media Tempatan dan Antarabangsa di sini pada Khamis.
+
+Turut hadir Ketua Pegawai Eksekutif Pertubuhan Berita Nasional Malaysia Datuk Arul Rajoo Durar Raj dan Timbalan Ketua Pengarang Perkhidmatan Berita Ekonomi agensi itu, Harlina Samson.
+
+Anwar berkata pindaan terhadap Perlembagaan Persekutuan bagi membolehkan perubahan dalam kerusi perwakilan itu memerlukan sokongan majoriti dua pertiga Ahli Parlimen.
+
+Beliau berkata kerajaan perlu mengadakan libat urus dengan parti politik dan pihak berkepentingan lain bagi mendapatkan sokongan yang diperlukan sebelum meneruskan cadangan pindaan Perlembagaan itu.
+
+Perdana Menteri juga berkata perbincangan berhubung perkara itu boleh dimulakan tahun depan memandangkan proses perlembagaan bagi meminda peruntukan berkaitan jumlah kerusi Parlimen hanya boleh dimulakan pada 2027.
+
+Pada 11 Sept lepas, Anwar berkata kerajaan bersetuju menambah nisbah perwakilan Sabah dan Sarawak di Parlimen melebihi kadar sedia ada selaras dengan semangat Perjanjian Malaysia 1963 (MA63).
+
+Mengulas mengenai hak Sabah untuk menerima 40 peratus daripada hasil yang diperoleh daripada negeri itu, beliau berkata kerajaan kekal komited terhadap ketetapan berkenaan dan telah meningkatkan bayaran interim kepada RM1.5 bilion.
+
+Beliau berkata bayaran itu bersifat sementara dan tidak seharusnya dianggap sebagai penyelesaian muktamad.
+
+“Kita perlu berpegang pada ketetapan itu… ia bukan penyelesaian muktamad, sebab itulah ia dinamakan sebagai aturan interim atau sementara,” katanya.
+
+Perdana Menteri berkata kerajaan telah meningkatkan peruntukan itu secara berperingkat daripada RM200 juta kepada RM400 juta, RM700 juta dan seterusnya RM1.5 bilion selain menyalurkan bantuan tambahan kepada Sabah bagi memenuhi keperluan pembangunan negeri berkenaan.
+
+Anwar, yang juga Menteri Kewangan, berkata Sabah masih berdepan cabaran pembangunan yang besar termasuk permohonan berkaitan bekalan elektrik dan keperluan infrastruktur lain, yang turut diberi perhatian oleh Kerajaan Persekutuan.
+
+Beliau berkata hak untuk menerima 40 peratus hasil negeri itu perlu dibincangkan dalam konteks lebih luas, mengambil kira keperluan pembangunan Sabah dan bantuan yang disalurkan oleh Kerajaan Persekutuan. -TVS
+
+
+---
+### Anwar zahir penghargaan kepada atlet negara harumkan nama Malaysia sepanjang 2026
+
+*2026-12-17 12:16｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2FNOOOOO-WATERMARK-2026-09-13T123808.518.jpg&q=75"></div>
+
+KUALA LUMPUR, 17 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim menzahirkan penghargaan kepada atlet negara yang telah berjuang mengharumkan nama Malaysia di pentas dunia sepanjang 2026.
+
+Beliau berkata sepanjang tahun ini, pelbagai kejayaan yang membanggakan telah dicatatkan oleh atlet negara.
+
+“Terima kasih kepada anak-anak Malaysia atas segala pengorbanan, kegigihan dan tekad yang tidak pernah luntur dalam mengibarkan Jalur Gemilang,” kata beliau menerusi hantaran di Facebook hari ini.
+
+Anwar berkata tatkala atlet negara berjuang, rakyat daripada pelbagai kaum dan agama turut berdebar, bersorak dan meraikan kejayaan bersama-sama.
+
+“Kita tidak menilai mereka yang berjuang di gelanggang daripada warna kulit atau agama mereka. Kita melihat mereka sebagai anak Malaysia.
+
+“Semoga semangat yang menyatukan kita dalam arena sukan ini terus subur dan meresap ke dalam segenap kehidupan kita, menjadi benteng terhadap segala hasutan kebencian dan perkauman yang cuba memecahbelahkan kita,” kata Anwar.
+
+Perdana Menteri turut mengajak rakyat untuk terus mendukung perjuangan atlet negara di pentas dunia.
+
+“Insya-Allah, kita akan menjulang lebih banyak kejayaan bersama-sama sebagai anak Malaysia,” kata beliau.
+
+Sementara itu, dalam hantaran berasingan, Perdana Menteri turut berkongsi dua keping gambar memaparkan beliau memegang jersi kelab bola sepak Manchester United bernombor 10 yang tertera nama “Anwar”.
+
+“Hidup banyak pasang surut, tapi setia itu mahal”, tulisnya.
+
+Jersi nombor 10 Manchester United dipakai oleh penyerang Matheus Cunha. -TVS
 
 
 ---
@@ -323,70 +521,6 @@ Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan 
 他也保证，只要有充分依据展开调查，就不会包庇任何涉案人士。
 
 首相坦言，政府在打击贪污及金融犯罪方面仍有改善空间，相关工作必须持续加强。
-
-
----
-### Ceroboh Sabah: Tujuh warga Filipina dihukum penjara 15 tahun, 24 sebatan
-
-*2026-12-17 13:55｜Bernama*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-17T215352.722.png?w=1200&ssl=1&quality=75"></div>
-
-LAHAD DATU, 17 Dis: Tujuh lelaki warga Filipina yang ditahan bersama dengan senjata api di tepi pantai Tanjung Batu pada Selasa lepas, masing-masing dijatuhi hukuman penjara 15 tahun dan 24 sebatan selepas mengaku bersalah atas pelbagai pertuduhan di Mahkamah Sesyen di sini hari ini.
-
-Hakim Suhailla Selag memerintahkan Alsid Hajan Siding, Rahman Timpahan Siding, Mohamad Siding Sakilan, Al-Walid Hajan Siding, Hussin Alawaddin, Al Nordom A Mukhsin dan Fredy Alawaddin, yang berusia lingkungan 23 hingga 64 tahun, menjalani hukuman mulai tarikh mereka ditangkap, iaitu pada 8 Dis lepas.
-
-Mereka berdepan satu pertuduhan di bawah Seksyen 6(1)(c) Akta Imigresen 1959/63, lima pertuduhan di bawah Seksyen 8 Akta Senjata Api (Penalti Lebih Berat) 1971 dan lima pertuduhan di bawah Seksyen 8(a) Akta Senjata 1960.
-
-Bagi pertuduhan memasuki Malaysia tanpa pas yang sah mengikut Seksyen 6(1)(c) Akta Imigresen 1959/63, mahkamah menjatuhkan hukuman penjara 12 bulan dan satu sebatan.
-
-Bagi kesalahan memiliki senjata api mengikut Seksyen 8 Akta Senjata Api (Penalti Lebih Berat) 1971, mahkamah menjatuhkan hukuman penjara 10 tahun dan enam sebatan bagi setiap pertuduhan.
-
-Bagaimanapun, Mohammad Siding dan Hussin dikecualikan daripada sebatan atas faktor usia.
-
-Mahkamah turut menjatuhkan hukuman penjara 10 tahun dan enam sebatan ke atas Alsid Hajan kerana memiliki sepucuk pistol jenis Glock 17. Bagi kesalahan memiliki 28 kelopak senjata api, enam kelopak pistol, 97 butir peluru 9 milimeter (mm), 25 butir peluru ACP.45 Auto dan 716 butir peluru 5.56 mm tanpa lesen atau permit sah, kesemua tertuduh dihukum penjara selama empat tahun bagi setiap pertuduhan.
-
-Kesemua tertuduh, yang didakwa melakukan kesalahan itu di tepi pantai Tanjung Batu di sini pada 8.20 malam 8 Dis lepas, diperintah menjalani hukuman secara berasingan bagi akta berbeza dan serentak bagi akta yang sama.
-
-Terdahulu, Pengarah Pendakwa Negeri Sabah Naziah Mokhtar@ Sota berkata perbuatan membawa senjata tanpa lesen di tempat awam adalah kesalahan yang mengganggu ketenteraman awam dan menimbulkan ketakutan kepada penduduk.
-
-“Pihak pendakwaan memohon supaya hukuman yang dijatuhkan perlu mencerminkan dan berfungsi sebagai benteng dalam melindungi keselamatan, kedaulatan dan kestabilan negara.., kes ini melibatkan kemasukan senjata api secara haram ke dalam negara melalui pencerobohan maritim,” katanya.
-
-Naziah berkata ancaman terhadap keselamatan negara menuntut hukuman penjara maksimum berserta hukuman mandatori sebatan, lebih-lebih lagi Negeri Sabah pernah melalui detik hitam akibat pencerobohan pada 2013.
-
-“Pihak pendakwaan berhujah bahawa kali ini, hasil tindakan pantas dan kewaspadaan pasukan keselamatan negara, kita berjaya mengelakkan kejadian serupa daripada berulang,” katanya.
-
-Sementara itu, Alsid Hajan dan Rahman Timpahan yang berkhidmat sebagai polis di Basilan berkata mereka tidak mempunyai niat jahat sebaliknya mendakwa telah tersesat memasuki perairan Sabah yang disangkakan masih dalam kawasan Filipina.
-
-Alsid berkata kesan kesalahan itu mungkin menyebabkan dia kehilangan pekerjaan sebagai anggota polis selepas pulang ke negaranya.
-
-Mohamad Siding, yang juga seorang guru, pula merayu agar hukuman diringankan kerana perlu menanggung isteri dan 11 anak termasuk empat masih bersekolah.
-
-Pendakwaan turut dibantu oleh Timbalan Pendakwa Raya Shearil Aizad Murnizam dan Timbalan Pendakwa Raya Muhammad Shahril Haja Mohaideen manakala kesemua tertuduh tidak diwakili peguam. – TVS
-
-
----
-### Jabatan Perikanan Laut Sarawak sedia laksana FISMA
-
-*2026-12-17 10:59｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-6.38.11-PM.jpeg?w=1200&ssl=1&quality=75"></div>
-
-KUCHING, 17 Dis: Jabatan Perikanan Laut Sarawak (JPLS) bersedia melaksanakan Aplikasi Sokongan dan Pengurusan Teknologi Maklumat Perikanan (FISMA) bagi meningkatkan kecekapan pengurusan aduan selepas pembangunannya disiapkan lebih awal daripada jadual.
-
-JPLS dalam kenyataan hari ini memaklumkan, pembangunan Modul Aduan MTU menerusi sistem berkenaan dilaksanakan sepenuhnya oleh Unit ICT jabatan itu tanpa membabitkan kos tambahan.
-
-“Pembangunan FISMA berjaya melengkapkan dua fasa utama pengujian, iaitu User Acceptance Testing (UAT) pada 4 hingga 5 November 2026 dan Production Acceptance Testing (PAT) sebelum tarikh sasaran 27 November 2026.
-
-“Malah, sistem berkenaan turut melepasi kesemua 10 semakan keselamatan berdasarkan piawaian OWASP Top 10 ketika pengujian PAT dalam persekitaran produksi,” menurut kenyataan itu.
-
-Status pembangunan sistem berkenaan dibentangkan kepada Pengarah Kanan JPLS, Abdul Rahman Wan Wahab, dalam satu taklimat hari ini.
-
-Taklimat itu turut menyaksikan penyerahan dokumen serahan sistem oleh Pegawai Teknologi Maklumat, Chrysostom Thomas.
-
-Pelaksanaan FISMA dijangka mempercepat tindakan susulan terhadap aduan berkaitan penggunaan MTU oleh vesel perikanan, selain memudahkan pemantauan serta pengurusan rekod aduan.
-
-Sistem berkenaan kini diperakukan bersedia untuk pelaksanaan rasmi selepas selesai menjalani semua fasa pengujian dan pengesahan utama.
 
 
 ---
@@ -453,27 +587,3 @@ Sistem berkenaan kini diperakukan bersedia untuk pelaksanaan rasmi selepas seles
 也是财政部长的安华表示，沙巴目前仍面临诸多发展挑战，包括电力供应及其他基础设施需求，这些问题也受到联邦政府的关注。
 
 他强调，沙巴40%税收权益必须从更全面的角度展开讨论，并综合考量当地的发展需求，以及联邦政府所提供的各项援助。
-
-
----
-### 长鼻猴负伤倒卧公路 救援队火速施救脱险
-
-*2026-12-17 10:39｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-9-6.png&q=75"></div>
-
-（斯里阿曼17日讯）一只雄性长鼻猴今日被发现受伤，倒卧在斯里阿曼通往泗里街的道路中央，所幸获砂森林企业机构（SFC）救援。
-
-砂森林企业机构发文告指出，该机构于今早约11时40分接获公众投报后，立即派员赶往现场展开救援行动。
-
-经初步检查，发现该只长鼻猴的左侧头部及左手均有受伤。
-
-“在木中民防部队（APM）协助下，救援人员成功将长鼻猴安全转移至笼内，随后送往木中民防部队办事处暂时安置。”
-
-砂森林企业机构特别行动队（SWAT）预计于明日（18日），将该只长鼻猴送往马当野生动物中心，接受进一步检查及治疗。
-
-砂森林企业机构也向及时提供消息的公众，以及所有参与此次救援行动的相关单位与人员表达谢意。
-
-同时，该机构提醒道路使用者，在驾驶时务必提高警惕，尤其是在靠近野生动物栖息地路段，更应谨慎驾驶。
-
-若民众发现受伤野生动物，应立即向砂森林企业机构通报，切勿擅自接触或尝试处理有关动物，以免发生意外或受伤。

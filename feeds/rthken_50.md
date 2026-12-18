@@ -1,3 +1,23 @@
+### HK told to brace for cold weather
+
+*2026-12-18 18:47*
+
+added by RTHK
+
+HK told to brace for cold weather
+
+2026-12-18 HKT 18:47
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882062_1_20261218184726.jpg&q=75" alt="The Observatory says the mercury will drop significantly during the day on Saturday and dip further in the next few days. File photo: RTHK"></div>
+
+The Observatory says the mercury will drop significantly during the day on Saturday and dip further in the next few days. File photo: RTHK
+
+Temperatures on high ground may approach freezing, with the minimum urban reading forecast to fall to around 10 to 11 degrees Celsius on Sunday and Monday as a cold front affects southern China, the Observatory said. It said the cold front will bring stronger northerly winds and rain, with the mercury falling significantly on Saturday from 19 degrees early on to a low of 13 degrees in the urban areas, and a couple of degrees lower in many areas. Temperatures will remain low on Sunday and Monday, the Observatory said, adding that parts of the New Territories will be very cold, and high ground temperatures may approach freezing. The minimum temperatures in the urban areas will be around 10 to 11 degrees. "As it will be windy, wind chill effect will be significant," the Observatory said. It urged members of the public, especially those taking part in outdoor activities, to pay attention to changes in the weather. It also reminded the public to keep warm and look after the elderly and people with chronic illnesses.
+
+Edited by Edmond Fong
+
+
+---
 ### Intangible cultural heritage bears honour for its reps
 
 *2026-12-18 17:52*
@@ -8,7 +28,7 @@ Intangible cultural heritage bears honour for its reps
 
 2026-12-18 HKT 17:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882045_2_20261218153319.jpg?w=800&ssl=1&quality=70" alt="The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882045_2_20261218153319.jpg&q=75" alt="The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association"></div>
 
 The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association
 
@@ -28,7 +48,7 @@ More comprehensive elderly services to arrest declines
 
 2026-12-18 HKT 17:38
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882047_1_20261218153736.jpg?w=800&ssl=1&quality=75" alt="The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882047_1_20261218153736.jpg&q=75" alt="The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK"></div>
 
 The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK
 
@@ -48,7 +68,7 @@ Hang Seng Index rises as mainland markets end flat
 
 2026-12-18 HKT 17:24
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882050_1_20261218163918.jpg?w=800&ssl=1&quality=75" alt="The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882050_1_20261218163918.jpg&q=75" alt="The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK"></div>
 
 The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK
 
@@ -68,7 +88,7 @@ IShowSpeed surpasses 64m subscribers in HK
 
 2026-12-18 HKT 16:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882055_1_20261218163833.jpg?w=800&ssl=1&quality=75" alt="IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882055_1_20261218163833.jpg&q=75" alt="IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream"></div>
 
 IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream
 
@@ -969,23 +989,3 @@ HK stocks slip as US gains lift rest of region
 The Hang Seng Index fell 114 points, or 0.52 percent, to 21,842 at the start of trading in Hong Kong on Thursday. File photo: Reuters
 
 Stocks rose at the start of trading in Asia on Thursday as a rally in US equities overnight lifted regional shares, as traders counted down to several expected interest rate hikes from global central banks. In Hong Kong, the benchmark Hang Seng Index started trading for the day down 114 points, or 0.52 percent, at 21,842. The tech index slipped nine points, or 0.27 percent, to 3,547 while the China Enterprises Index fell 30 points, or 0.4 percent, to 7,457. Up north, the benchmark Shanghai Composite Index opened up five points, or 0.15 percent, at 3,627. The Shenzhen Component Index was 47 points, or 0.44 percent, higher at 10,853 while the ChiNext Index was up 15 points, or 0.67 percent, at 2,375. In Tokyo, the Nikkei opened 492 points, or 0.84 percent, higher at 58,525 before piling on the gains to be 1,421 points up at one stage before noon. In Seoul, the Kospi started 152 points, or 3.02 percent, up at 5,192 before pulling back to be 94 points higher at one stage before lunch. "The bounce on Wall Street ought to support beleaguered Asian stock markets today, which have been weighed down by the deflating AI trade," said Kyle Rodda, senior market analyst at Capital.com in Melbourne. "The markets are far from out of the woods yet," he added. "There’s not been the sort of circuit-breaker – a story to really flip or shift the narrative – you’d typically expect to turn the trend." The opening market gains came ahead of interest rate decisions by the European Central Bank and the Bank of England later. Both are expected to hike interest rates by 25 basis points, though the UK central bank's decision is more uncertain after Wednesday's inflation data fell below estimates, while the European decision is seen as a lock. (Agencies)
-
-
----
-### Stolen Nvidia chips seized after police freeway chase
-
-*2026-12-17 10:10*
-
-added by RTHK
-
-Stolen Nvidia chips seized after police freeway chase
-
-2026-12-17 HKT 10:10
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881854_1_20261217094427.jpg&q=75" alt="Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department"></div>
-
-Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department
-
-A freeway chase involving a tractor-trailer in Southern California netted an estimated US$200 million in stolen Nvidia computing chips, marking the latest major theft near one of the nation's biggest cargo hubs, police said. Investigators are trying to determine whether the heist near Los Angeles was part of a wider scheme and who else may have been involved. Officers in Ontario, California, pulled over the big rig on a freeway a week ago after it was reported stolen from a truck stop, police said Tuesday. The investigation led to a second stolen truck and so far has resulted in two arrests. Authorities have not said what type of chips were stolen. Prices vary widely and can reach as much as hundreds of thousands of dollars for a single chip. Nvidia is the dominant maker of computer chips used to train and run artificial intelligence models. The Inland Empire Cargo Theft Task Force — a group of law enforcement agencies around the San Bernardino Valley and east of Los Angeles — said the driver of the truck stopped on December 9 was among the two people arrested. Investigators found there were two other vehicles suspected of following the stolen tractor-trailer, Fontana police said. The FBI had no immediate comment on the case. The San Bernardino County District Attorney’s Office also had no comment, saying the case is ongoing. Officers arrested Amrinder Singh, 25, after pulling over the tractor-trailer, police said. Police identified the second suspect as Partap Rana Bhanu, 36, but court records listed him as Bhanu Partap Rana. Court records said they were represented by public defenders at their arraignments. Singh was being held in San Bernardino County on a grand theft charge, and his next court date is scheduled for Monday, according to online jail records. A judge entered a denial plea for him at his arraignment. This is not the first time authorities have investigated the theft of Nvidia cargo in California. Oakland police said they've made no arrests in a separate theft earlier this year. “We are working closely with our law enforcement partners to determine whether the cases may be connected,” the department said in a statement to The Associated Press. A shipment of Nvidia computer hardware worth US$11.4 million disappeared after leaving Oakland in August, according to the Bay Area News Group. The cargo was on its way to Fort Worth, Texas. Authorities lost track of it in San Bernardino County — the same area where last week’s heist occurred, the news group reported. (AP)
-
-Edited by Altis Wong

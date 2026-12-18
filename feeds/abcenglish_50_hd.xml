@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T09:04:02+00:00</updated>
+  <updated>2026-12-18T10:34:37+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/parklands-protesters-gather-on-steps-of-sa-parliament/107519032</id>
+    <title>Parklands protesters promise to return 'with a vengeance'</title>
+    <updated>2026-12-18T10:34:37+00:00</updated>
+    <content type="html"><![CDATA[<p>More than a thousand people opposed to the cutting down of trees in Adelaide's parklands gather on the steps of SA parliament, with the city's parklands association saying the movement is "not going away".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/parklands-protesters-gather-on-steps-of-sa-parliament/107519032"/>
+    <summary>More than a thousand people opposed to the cutting down of trees in Adelaide's parklands gather on the steps of SA parliament, with the city's parklands association saying the movement is "not going away".</summary>
+    <category term="Urban Development and Planning"/>
+    <category term="Environmental Policy"/>
+    <category term="Golf"/>
+    <published>2026-12-18T10:34:37+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/duffy-smith-nz-partnership-hurts-australia-day-two-adelaide-test/107519038</id>
     <title>Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers</title>
@@ -357,21 +370,5 @@
     <summary>A new report says the rising cost of houses in regional Victoria is not matching wages, making it increasingly difficult to buy a home.</summary>
     <category term="Property Prices"/>
     <published>2026-12-18T05:02:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/keith-richards-tony-blair-iraq-war-letter-in-new-files/107516974</id>
-    <title>Keith Richards's Iraq war support among newly declassified UK files</title>
-    <updated>2026-12-18T04:43:31+00:00</updated>
-    <author>
-      <name>Tessa Flemming</name>
-    </author>
-    <content type="html"><![CDATA[<p>The comments were among newly declassified files which also include reactions to Vladimir Putin becoming Russia's acting president in 1999.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/keith-richards-tony-blair-iraq-war-letter-in-new-files/107516974"/>
-    <summary>The comments were among newly declassified files which also include reactions to Vladimir Putin becoming Russia's acting president in 1999.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <category term="World Politics"/>
-    <category term="History"/>
-    <published>2026-12-18T04:43:31+00:00</published>
   </entry>
 </feed>

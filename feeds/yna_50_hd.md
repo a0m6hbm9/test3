@@ -1,3 +1,31 @@
+### 韩国防部召见日驻韩武官 抗议日再度主张独岛主权
+
+*2026-12-18 19:56｜张黎莉*
+
+韩联社首尔12月18日电 韩国国防部18日召见日本驻韩国防武官，就日本政府在新修订的“安保三文件”中再次主张独岛主权提出强烈抗议。
+
+国防部国际政策官代办柳润相（音）当天在国防部大楼召见驻韩防卫驻在官（航空自卫队自卫官）永吉健志，就日本在《国家安全保障战略》中将韩国固有领土独岛称为“两国之间的争端地区”一事表示抗议。国防部阐明，独岛在历史、地理和国际法上均为韩国固有领土，国防部今后也将坚决应对任何有损独岛主权的企图。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816990050400_P4.jpg&q=75" alt="12月18日，因日本在新版“安保三文件”中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社"></div>
+
+12月18日，因日本在新版“安保三文件”中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社
+
+在日本政府当天官宣通过新版“安保三文件”后，国防部随即向媒体发布立场文件称，将坚决应对日本对独岛不当主张主权，国防部捍卫包括独岛在内的国家领土的决心坚定不移，今后也绝不会改变。
+
+日本政府当天召开内阁会议，表决通过“安保三文件”，即《国家安全保障战略》《国家防卫战略》和《防卫力量整备计划》，这是日本自2022年12月以来时隔四年修订三文件。新版《国家安全保障战略》沿用了上一版的表述，声称“对于日本固有领土竹岛（日本对独岛的称呼）的主权问题，将基于日方一贯立场坚决应对，并根据依照国际法和平解决争端的方针，持续付出外交努力”。
+
+另外，新版文件还正式表明将讨论引进核动力潜艇，并决定将至2031年财年，把国防预算扩至国内生产总值（GDP）的3%，大力扩军备武。国防部就此表示，日本的防卫安全政策应坚持和平宪法精神，朝着有利于地区和平与稳定的方向推进。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816970050400_P4.jpg&q=75" alt="12月18日，因日本在新版安保三文件中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社"></div>
+
+12月18日，因日本在新版安保三文件中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社
+
+zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+
+
+---
 ### 2026年12月18日韩联社要闻简报
 
 *2026-12-18 17:00｜李政芸*
@@ -22,7 +50,7 @@
 
 据韩国企划预算处18日发布的《2025会计年度一般政府债务和公共部门债务统计》报告，韩国去年一般政府债务（含央地政府债务和非营利公共机构债务）增加约156万亿韩元，总规模突破1400万亿韩元（约合人民币7.0126万亿元），占国内生产总值（GDP）的比重升至53.3%，创历史新高。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 
 
 ---
@@ -52,7 +80,7 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 2026年1至11月K—POP专辑累计销量排行榜 Circle Chart供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 
 
 ---
@@ -70,7 +98,7 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002600881_02_i_P4.jpg&q=75" alt="资料图片：京畿道平泽港 韩联社"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 
 
 ---
@@ -80,7 +108,7 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 KOSPI收盘报5150.48点，较前一交易日下跌3.18点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div>
 
 韩美元首将迎近一年半四度会晤 或主谈安全议题
 
@@ -92,7 +120,7 @@ KOSPI收盘报5150.48点，较前一交易日下跌3.18点。
 
 KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div>
 
 韩美元首将迎近一年半四度会晤 或主谈安全议题
 
@@ -104,7 +132,7 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 韩元对美元汇率报1338.1，较前一交易日上升6.7韩元。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div>
 
 韩美元首将迎近一年半四度会晤 或主谈安全议题
 
@@ -130,7 +158,7 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在2026年APEC第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 
 
 ---
@@ -152,7 +180,7 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 值得关注的是，政府在韩美首脑会谈即将举行之际作出上述决定。在此之前，产业通商部长官金正官15日至17日访美，并同美国商务部长霍华德·卢特尼克会面。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 
 
 ---
@@ -174,7 +202,7 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 
 
 ---
@@ -194,7 +222,7 @@ zhanglili456@yna.co.kr
 
 同期，公共部门债务（含政府一般政府债务和非金融公共企业债务）为1912.3万亿韩元，较前一年增加173.7万亿韩元，占GDP的71.4%，较前一年上升3.6个百分点，规模与占比均创历史新高。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 
 
 ---
@@ -216,7 +244,7 @@ zhanglili456@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 
 
 ---
@@ -242,7 +270,7 @@ lizhengyun@yna.co.kr
 
 今年5月，“我故乡”女足队曾访韩参加2025—2026赛季亚足联女子冠军联赛，先后击败韩国水原FC女子足球队和日本日视东京绿茵美人队，夺得冠军。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 
 
 ---
@@ -274,7 +302,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 
 
 ---
@@ -310,7 +338,7 @@ lizhengyun@yna.co.kr
 
 当地时间12月17日，在秘鲁总统府，李在明（右）和藤森庆子在欢迎仪式上握手致意。 韩联社/联合记者团（图片严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 
 
 ---
@@ -320,9 +348,9 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218010900038_P1.jpg&q=75" alt="韩政府决定为首个对美投资项目追加汇款76亿美元"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div>
 
-韩政府决定为首个对美投资项目追加汇款76亿美元
+韩美元首将迎近一年半四度会晤 或主谈安全议题
 
 
 ---
@@ -332,9 +360,9 @@ KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
 
 KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218010900038_P1.jpg&q=75" alt="韩政府决定为首个对美投资项目追加汇款76亿美元"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div>
 
-韩政府决定为首个对美投资项目追加汇款76亿美元
+韩美元首将迎近一年半四度会晤 或主谈安全议题
 
 
 ---
@@ -366,7 +394,7 @@ KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
 
 2026年12月11日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div>
 
 韩美元首将迎近一年半四度会晤 或主谈安全议题
 
@@ -390,7 +418,7 @@ KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 
 
 ---
@@ -444,33 +472,7 @@ lizhengyun@yna.co.kr
 
 2025年 韩国宪法裁判所（宪法法院）裁定罢免警察厅厅长赵志浩。赵志浩以参与内乱相关违宪行动遭弹劾，成为韩国宪政史上第一位被罢免的警察厅长。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
-
-
----
-### 朝鲜时隔五年举行金正日去世15周年追悼大会
-
-*2026-12-17 21:02｜更新：2026-12-17 21:10｜朴慧润*
-
-韩联社首尔12月17日电 朝鲜17日在锦绣山太阳宫广场举行已故最高领导人金正日去世15周年中央追悼大会。朝鲜在称颂先辈领导人的同时，强调对国务委员会委员长金正恩的忠诚。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121722310004200_P4.jpg&q=75" alt="据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行，金正恩（右四）、赵甬元（右三）和崔善姬（右二）等出席。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）"></div>
-
-据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行，金正恩（右四）、赵甬元（右三）和崔善姬（右二）等出席。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）
-
-朝鲜中央电视台于17日下午5时播放中央追悼大会录像，时长35分钟。这是朝鲜时隔5年再次举行金正日去世中央追悼大会。除金正恩之外，劳动党中央委员会书记赵甬元、内阁总理朴泰成、外务相崔善姬和劳动党中央委员会总务部长金与正等高干也出席。
-
-虽然相关消息未见报，但金正恩可能参拜锦绣山太阳宫。金正日于2011年12月17日去世，朝鲜在两天之后的19日通过朝中社等官媒发布该消息。金正恩于2012年起每年在金正日祭日参拜锦绣山太阳宫，并在其去世1、2、3周年，以及5周年和10周年在平壤举行中央追悼大会。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121722430004200_P4.jpg&q=75" alt="据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）"></div>
-
-据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121712630004200_P4.jpg&q=75" alt="据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。图为朝鲜居民鞠躬默哀。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）"></div>
-
-据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。图为朝鲜居民鞠躬默哀。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218008600038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 
 
 ---
@@ -766,21 +768,27 @@ lizhengyun@yna.co.kr
 
 
 ---
-### 李在明在G20峰会期间会晤习近平
+### 朝鲜时隔五年举行金正日去世15周年追悼大会
 
-*2026-12-16 08:04｜李政芸*
+*2026-12-17 21:02｜更新：2026-12-17 21:10｜朴慧润*
 
-韩联社迈阿密12月15日电 据韩国总统府青瓦台消息，总统李在明15日在美国迈阿密出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平单独会晤约16分钟。这是两国领导人继上月18日在深圳举行会谈后，时隔约一个月再次会面。
+韩联社首尔12月17日电 朝鲜17日在锦绣山太阳宫广场举行已故最高领导人金正日去世15周年中央追悼大会。朝鲜在称颂先辈领导人的同时，强调对国务委员会委员长金正恩的忠诚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216000200881_03_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121722310004200_P4.jpg&q=75" alt="据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行，金正恩（右四）、赵甬元（右三）和崔善姬（右二）等出席。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）"></div>
 
-当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）
+据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行，金正恩（右四）、赵甬元（右三）和崔善姬（右二）等出席。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）
 
-李在明表示，维护韩半岛及东北亚和平稳定对韩中关系持续发展至关重要，并呼吁中方继续为实现韩半岛和平共处作出建设性努力。双方商定以明年韩中建交35周年为契机，加强各领域交流。（完）
+朝鲜中央电视台于17日下午5时播放中央追悼大会录像，时长35分钟。这是朝鲜时隔5年再次举行金正日去世中央追悼大会。除金正恩之外，劳动党中央委员会书记赵甬元、内阁总理朴泰成、外务相崔善姬和劳动党中央委员会总务部长金与正等高干也出席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121600460001300_P4.jpg&q=75"></div>
+虽然相关消息未见报，但金正恩可能参拜锦绣山太阳宫。金正日于2011年12月17日去世，朝鲜在两天之后的19日通过朝中社等官媒发布该消息。金正恩于2012年起每年在金正日祭日参拜锦绣山太阳宫，并在其去世1、2、3周年，以及5周年和10周年在平壤举行中央追悼大会。（完）
 
-lizhengyun@yna.co.kr
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121722430004200_P4.jpg&q=75" alt="据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）"></div>
+
+据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121712630004200_P4.jpg&q=75" alt="据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。图为朝鲜居民鞠躬默哀。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）"></div>
+
+据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。图为朝鲜居民鞠躬默哀。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）
 
 
 ---

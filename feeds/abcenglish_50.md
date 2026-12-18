@@ -1,3 +1,13 @@
+### Parklands protesters promise to return 'with a vengeance'
+
+*2026-12-18 10:34*
+
+More than a thousand people opposed to the cutting down of trees in Adelaide's parklands gather on the steps of SA parliament, with the city's parklands association saying the movement is "not going away".
+
+標籤：Urban Development and Planning、Environmental Policy、Golf
+
+
+---
 ### Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers
 
 *2026-12-18 09:04｜Russell Jackson*
@@ -235,13 +245,3 @@ If it's been a while since you've given your barbecue some love, our experts sha
 A new report says the rising cost of houses in regional Victoria is not matching wages, making it increasingly difficult to buy a home.
 
 標籤：Property Prices
-
-
----
-### Keith Richards's Iraq war support among newly declassified UK files
-
-*2026-12-18 04:43｜Tessa Flemming*
-
-The comments were among newly declassified files which also include reactions to Vladimir Putin becoming Russia's acting president in 1999.
-
-標籤：Unrest, Conflict and War、World Politics、History

@@ -1,3 +1,43 @@
+### German states approve commission to explore banning far-right AfD
+
+*2026-12-18 11:19*
+
+Germany's Bundesrat has voted to set up a working group to assess legal grounds for banning the far-right Alternative for Germany party (AfD) or cutting off its public funding.
+
+標籤：News
+
+
+---
+### Are Serbia and the EU turning a new page?
+
+*2026-12-18 11:03*
+
+The European Union has pledged support and financial assistance to Serbia and urged a push for reforms. Amid a power change in Belgrade, is there a genuine shift in EU-Serbia relations?
+
+標籤：World
+
+
+---
+### UK PM Burnham says half-size senate to replace House of Lords
+
+*2026-12-18 10:53*
+
+After a rare public statement from the office of King Charles III, Burnham said he would work closely with Buckingham Palace and other political parties to see through the changes.
+
+標籤：News
+
+
+---
+### Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia
+
+*2026-12-18 10:39*
+
+The Kerch Bridge is a key supply road between Russia and the peninsula, which it illegally annexed in 2014.
+
+標籤：News
+
+
+---
 ### Mudslide in Peruvian Andes causes death and destruction
 
 *2026-12-18 08:47*
@@ -175,26 +215,6 @@ A group of Andean villagers have filed a new David vs. Goliath lawsuit against a
 The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the "energy shock that started in March" amid the outbreak of conflict between Iran and the US.
 
 標籤：News
-
-
----
-### Companies exploit lack of labor rights for remote workers in Pakistan
-
-*2026-12-17 14:28*
-
-International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.
-
-標籤：World
-
-
----
-### India's energy security faces major test amid Middle East conflict
-
-*2026-12-17 14:27*
-
-India's dependence on imported energy has become a major foreign policy and economic challenge, as the conflict in the Middle East disrupts oil and gas supplies.
-
-標籤：World
 
 
 ---
@@ -475,23 +495,3 @@ The G20 summit's agenda, Donald Trump's invitation to Vladimir Putin and his ren
 Germany's once-powerful economy has lost some of its edge. It should look to Poland, Bulgaria and Romania for inspiration, says economist Stefan Kolev.
 
 標籤：Germany
-
-
----
-### HAYI terror group, active in Europe, believed to be linked to Iran
-
-*2026-12-13 07:24*
-
-Harakat Ashab al-Yamin al-Islamiya, or HAYI, has been linked to acts of arson, bomb plots and knifings in Europe since February. Experts believe the group has ties to the Iranian regime.
-
-標籤：World
-
-
----
-### Ukrainian steel town in dire straits as Russia's war grinds on
-
-*2026-12-13 06:48*
-
-Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down as Russia's attacks continue. What does this mean for the city's residents?
-
-標籤：World
