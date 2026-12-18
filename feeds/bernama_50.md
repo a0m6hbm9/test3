@@ -230,7 +230,7 @@ MyNIISe二维码通关明年起扩至4海路关卡
 
 圣诞元旦假期大道车流料增11% · PLUS吁
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/eec3a921db222c2ba051e72810c0b30368429f1b55024?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Feec3a921db222c2ba051e72810c0b30368429f1b55024&q=75"></div>
 
 （吉隆坡18日马新社讯）圣诞节及2027年元旦假期即将来临，南北大道公司（PLUS）预计，大道在高峰日的车流量将增至每天多达210万辆次。
 

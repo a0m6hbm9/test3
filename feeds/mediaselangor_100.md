@@ -2758,7 +2758,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 她呼吁公众给予更多理解与配合，并建议雪州政府制定统一的流浪狗管理指南，联同兽医局推动大规模绝育，以事半功倍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F7c7641dfa6f38dff5073873ac0c54843.jpg&q=75" alt="【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键"></div><p align="center"><em>【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7c7641dfa6f38dff5073873ac0c54843.jpg?w=800&ssl=1&quality=75" alt="【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键"></div><p align="center"><em>【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F04%2Ffecf273664443602f09d0b431c1692eb.jpg&q=75" alt="黄瑞林：流浪动物政策须与时并进 确保动物福利获保障"></div><p align="center"><em>黄瑞林：流浪动物政策须与时并进 确保动物福利获保障</em></p>
 
@@ -4310,7 +4310,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F9e9e4e2bd8ee20397dfc53c346dc6c9b.jpg&q=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div><p align="center"><em>鼓浪屿号停靠巴生港口 雪州旅游业迎新契机</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/9e9e4e2bd8ee20397dfc53c346dc6c9b.jpg?w=800&ssl=1&quality=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div><p align="center"><em>鼓浪屿号停靠巴生港口 雪州旅游业迎新契机</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -4822,7 +4822,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F9e9e4e2bd8ee20397dfc53c346dc6c9b.jpg&q=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div><p align="center"><em>鼓浪屿号停靠巴生港口 雪州旅游业迎新契机</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/9e9e4e2bd8ee20397dfc53c346dc6c9b.jpg?w=800&ssl=1&quality=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div><p align="center"><em>鼓浪屿号停靠巴生港口 雪州旅游业迎新契机</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -4860,7 +4860,7 @@ klang_tourism_19&20：
 
 鼓浪屿号停靠巴生港口 雪州旅游业迎新契机
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F9e9e4e2bd8ee20397dfc53c346dc6c9b.jpg&q=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/9e9e4e2bd8ee20397dfc53c346dc6c9b.jpg?w=800&ssl=1&quality=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div>
 
 首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”
 

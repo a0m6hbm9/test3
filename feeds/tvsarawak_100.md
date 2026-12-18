@@ -248,35 +248,25 @@ Operasi turut mendapat bantuan lima anggota polis dan dua petugas KKM.
 
 
 ---
-### Sarawak tambah zon waktu solat kepada 12 mulai 1 Januari
+### Enam termasuk wanita ditahan dalam Ops Tapis Khas di Limbang
 
-*2026-12-18 07:48｜更新：2026-12-18 07:57｜Connie Grace*
+*2026-12-18 06:27｜TVS*
 
-KUCHING, 18 Dis: Sarawak akan melaksanakan pembahagian 12 zon waktu solat berkuat kuasa 1 Januari 2027, berbanding sembilan zon ketika ini, bagi memastikan ketepatan waktu solat berdasarkan kedudukan geografi dan ketinggian sesuatu kawasan.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_1272.jpeg&q=75"></div>
 
-Yang Dipertua Majlis Islam Sarawak (MIS), Datuk Misnu Taha berkata, ketetapan itu dibuat susulan keputusan Mesyuarat Jawatankuasa Fatwa Sarawak pada 6 Mei lalu dan Mesyuarat Majlis Islam Sarawak pada 22 September lalu.
+LIMBANG, 18 Dis: Seorang wanita antara enam individu ditahan dalam Ops Tapis Khas yang dijalankan Jabatan Siasatan Jenayah Narkotik (JSJN) Sarawak di daerah ini selama tiga hari, bermula Selasa lalu.
 
-“Berdasarkan keputusan Mesyuarat Jawatankuasa Fatwa Sarawak Bilangan 46 pada 6 Mei 2026 dan Mesyuarat Majlis Islam Sarawak Bilangan 2 Tahun 2026 pada 22 September 2026, dimaklumkan bahawa zon waktu solat baharu negeri Sarawak akan berkuat kuasa pada 1 Januari 2027,” katanya ketika mengumumkan pelaksanaan zon waktu solat baharu Sarawak, di sini, hari ini.
+Ketua Polis Daerah Limbang, Superintenden Parum Niot, berkata operasi itu dijalankan bagi membanteras kegiatan pengedaran dan penyalahgunaan dadah di sekitar daerah berkenaan.
 
-Misnu berkata, orang ramai diminta menyemak zon dan jadual waktu solat terkini bagi kawasan masing-masing menerusi laman web rasmi Jabatan Mufti Sarawak.
+“Dalam operasi sama, polis turut merampas 0.75 gram dadah jenis methamphetamine. Rampasan itu dipercayai boleh digunakan oleh kira-kira 15 individu yang terlibat dengan penyalahgunaan dadah,” katanya dalam kenyataan, hari ini.
 
-Pengurusan masjid dan surau di seluruh Sarawak turut diminta menyebarkan maklumat mengenai perubahan itu kepada ahli kariah masing-masing, manakala penerbit bahan bercetak serta penyedia kandungan digital perlu mengemas kini jadual waktu solat selaras dengan ketetapan baharu berkenaan.
+Beliau berkata, dua lelaki tempatan ditahan mengikut Seksyen 12(2) Akta Dadah Berbahaya 1952, manakala tiga lelaki dan seorang wanita tempatan ditahan mengikut Seksyen 15(1)(a) akta sama.
 
-Orang ramai yang memerlukan maklumat lanjut boleh menghubungi Bahagian Falak, Jabatan Mufti Sarawak menerusi talian 082-507 155.
+Katanya, kejayaan operasi itu hasil risikan berterusan polis serta kerjasama orang awam dalam menyalurkan maklumat berkaitan kegiatan dadah.
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-ZONWAKTUSOLATSARAWAK.jpg?w=800&ssl=1&quality=60"></div>
+Beliau menegaskan polis tidak akan berkompromi dengan mana-mana pihak yang terbabit dalam kegiatan pengedaran dan pemilikan dadah, termasuk mereka yang melindungi kegiatan berkenaan.
 
-Sementara itu, Mufti Sarawak, Datu Khalidi Ibrahim berkata, penambahan tiga zon waktu solat itu mengambil kira keluasan geografi Sarawak serta perbezaan ketinggian antara kawasan.
-
-Katanya, zon sedia ada, khususnya zon satu, dua dan tiga, meliputi kawasan terlalu luas sehingga perbezaan waktu antara lokasi paling barat dengan paling timur melebihi had empat minit yang ditetapkan di peringkat kebangsaan.
-
-“Perbezaan waktu di sesetengah kawasan boleh mencecah antara lapan hingga 12 minit. Faktor kedua pula melibatkan altitud atau ketinggian sesuatu tempat, seperti di kawasan Bario dan Ba’kelalan,” katanya.
-
-Beliau berkata, kedua-dua kawasan berkenaan kini diletakkan dalam zon khusus berikutan faktor ketinggian yang turut mempengaruhi pengiraan waktu solat.
-
-Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan perubahan waktu solat di seluruh Sarawak.
-
-“Waktu solat tidak berubah secara keseluruhan. Hanya zon-zon yang terlibat dengan penetapan semula sahaja akan mengalami perubahan waktu solat,” katanya.
+Orang ramai yang mempunyai maklumat berkaitan kegiatan dadah diminta menghubungi Ibu Pejabat Polis Daerah (IPD) Limbang di talian 085-211466 atau talian hotline 24 jam JSJN Sarawak di 017-5929211, selain menyalurkan maklumat kepada balai polis berhampiran.
 
 
 ---

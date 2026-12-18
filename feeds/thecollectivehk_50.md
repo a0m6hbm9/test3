@@ -40,9 +40,11 @@
 ---
 ### 精準騙案．豐澤｜苦主失逾八萬元　親述騙徒五部曲　稱退款要求「資金認證」引過數
 
-*2026-12-17 16:23｜更新：2026-12-17 16:31｜集誌社記者*
+*2026-12-17 16:23｜更新：2026-12-18 08:48｜集誌社記者*
 
-香港資訊保安節節敗退，市民個人資料失守，《集誌社》早前報道豐澤電器資料外洩，有騙徒致電客戶企圖「精準行騙」後，有苦主向《集誌社》憶述，本周接到騙徒來電，稱貨品出問題要退換，再轉到「銀聯」客服，聲稱透過 AI 理賠。苦主先用轉數快收到首筆 69 元賠償，再入資料做「資金認證」時，「假過數」最終變「真入錢」，損失逾八萬元。
+香港資訊保安節節敗退，市民個人資料失守，《集誌社》早前報道豐澤電器資料外洩，有騙徒致電客戶企圖「精準行騙」後，有苦主向《集誌社》憶述，本周接到騙徒來電，稱貨品出問題要退換，再轉到「銀聯」客服，聲稱透過 AI 理賠。苦主先用轉數快收到首筆 69 元賠償，再入資料做「資金認證」時，要用自己戶口「假過數」，最終變「真入錢」，損失逾八萬元。
+
+<div align="center"><img src="http://web.archive.org/web/20261218192406im_/https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_2079-1024x768.jpeg"></div>
 
 苦主希望公眾了解騙徒行騙的手法，向《集誌社》憶述，自己在周二（16日）接到一個 9 字頭來電，自稱是豐澤客戶服務員，說出了苦主的單據號碼、買了耳機。「客服」稱廠方指產品有問題要回收，跟苦主約好回收時間，再表示「賠償部」稍後會聯絡，並付以「賠償部」 whatsapp 號碼。
 
@@ -56,15 +58,21 @@
 
 苦主開了電腦，「客服」在電話引導退款。苦主的耳機售價 2069 元，「客服」表示要分兩次退款，先退 69 元「零頭」，苦主提供了轉數快電話號碼，「入咗我戶口，我見到，我問點解唔係銀聯個 heading 退畀我，係個人名？佢話個尾數係咁樣退，之後嗰二千蚊，你就會見到銀聯。」苦主說：「當時佢講到豐澤個單 no，我就冇一個警戒心。」。
 
+<div align="center"><img src="http://web.archive.org/web/20261218192406im_/https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_4606-719x1024.jpeg"></div>
+
 「客服」叫苦主輸入擁有的戶口及結餘，但無須輸入戶口號碼及密碼等。
 
 苦主收了 69 元退款後，「客服」說要再做「資金認證」，「認證吓就叫你過錢」，「客服」叫苦主輸入戶口結餘數目入網頁，「我初頭求奇輸入，話有滙豐，求奇一個 balance，亂打，佢彈出嚟話錯，唔成功。個『客服』話可能未入齊其他戶口，叫諗晒其他戶口，打晒落去，齊晒先可能認證成功。打晒啲戶口同結餘，係唔需要講戶口冧巴，話呢個叫做『資金認證』」。
 
+<div align="center"><img src="http://web.archive.org/web/20261218192406im_/https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_4602-727x1024.jpeg"></div>
+
 「客服」叫苦主做「資金認證」，存款入假的「虛擬戶口」，以取得「支付失敗」的截圖作憑證。
 
-苦主通過「資金認證」後，「客服」再表示，會有些虛擬戶口，會在 AI 彈出，叫苦主做認證，「佢話呢啲戶口係假嘅，叫你輸入嗰啲銀碼都係假嘅，你最後會有個介面彈出嚟話重『支付失敗』，佢話做兩次就可，再由 AI 係你堆戶口度睇吓揀邊間銀行（入退款），你等個 AI 指示啦」。
+苦主通過「資金認證」後，「客服」再表示，會有些虛擬戶口，會在 AI 彈出，叫苦主用自己戶口「假過數」做認證，「佢話呢啲戶口係假嘅，叫你輸入嗰啲銀碼都係假嘅，你最後會有個介面彈出嚟話重『支付失敗』，佢話做兩次就可，再由 AI 係你堆戶口度睇吓揀邊間銀行（入退款），你等個 AI 指示啦」。
 
 苦主第一次打了支付寶的結餘資料，網頁彈出一堆內地人名及類似支付寶數碼，「佢講到明係虛擬，係假戶口，我即刻問過客服，其實係咪做緊犯法嘢，佢話冇，話呢個係資金認證其中一個步驟，話我冇做過所以唔知。佢話跟住 AI 認證咁做，最後係會『支付失敗』，咁我做完個 Alipay 認證，最後係「支付失敗」。
+
+<div align="center"><img src="http://web.archive.org/web/20261218192406im_/https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_4604-730x1024.jpeg"></div>
 
 苦主以花旗銀行戶口過數出現error，「客服」表示不是 failure，要求再用其他戶口一試。
 
@@ -72,9 +80,13 @@
 
 AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗銀行的虛擬戶口號碼，客服叫在這些戶口輸入銀碼，苦主照打，花旗彈出 error 字眼，苦主對客服說，已是第二次認證成功，「客服仲話 error 唔同失敗，唔係 failure」。「呢堆客服，係講廣東話，同識少少英文，但英文唔係好叻」
 
+<div align="center"><img src="http://web.archive.org/web/20261218192406im_/https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_2073-768x1024-1.jpeg"></div>
+
 苦主當時已想放棄，「好想 cut 線」。「客服」叫最後再試滙豐銀行的戶口，「我跟佢資料輸入，佢話再出現「失敗」介面就冇問題，點知滙豐呢個就過數成功」，「佢成個玩法係令你覺得一路只會出現 error, error， 因為呢堆係虛擬戶口，令到你過錢動作已好似已麻木咗，因為佢由 alipay 開始玩起，叫你過廿蚊，佢講到明係過去虛擬戶口，講到明會失敗，叫你截圖失敗個畫面畀佢睇」。
 
 「過數成功，客服就即刻 cut 線」，最初聯絡苦主表示要收機的電話也再打不通，「兩個電話同一時間消失」。
+
+<div align="center"><img src="http://web.archive.org/web/20261218192406im_/https://thecollectivehk.com/wp-content/uploads/2026/12/355fc8a6-be0f-4153-bca1-51a40f91ed94-471x1024.jpeg"></div>
 
 豐澤早前向客戶發電郵表示有騙徒假冒職員行騙。
 
@@ -84,7 +96,9 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 「佢哋話『知』，同埋都重視呢啲嘢，啲官方說話囉」。職員又對苦主說，如公司有產品要回收，正常是用電郵溝通，並表示正常會「原路退款」，「即係你用咩方法畀錢，就用返退嗰個方法退錢畀你，豐澤就咁樣回應」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261217084741im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203-YIK_0804.jpeg&q=75"></div>
+豐澤回覆《集誌社》指，已知悉有可疑人士冒充職員或客服聯絡顧客，就事件已知會個人資料私隱專員公署，並繼續配合機構跟進。 豐澤又指，十分關注有關情況，並正調查事件，並已加強系統保安及相關防護措施。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261218192406im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/20260203-YIK_0804.jpeg?w=800&quality=75"></div>
 
 個人資料私隱專員公署早前回覆，指截至 12 月11 日，就大型機構資料外洩事故接獲 94 宗查詢及119 宗投訴，當中 46 宗查詢及 68 投訴發生在 11 月1 日至 12 月11 日期間。涉及損失金額由約港幣數千元至超過 150 萬元不等。
 
@@ -96,7 +110,7 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217084741im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261218192406im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：精準騙案
 
@@ -104,25 +118,29 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 ---
 ### 蔡天鳳案｜鄺港傑上訴　謀殺罪成三父子皆上訴
 
-*2026-12-17 13:23｜更新：2026-12-17 15:32｜集誌社記者*
+*2026-12-17 13:23*
 
 28 歲女模特兒、譚仔米線創辦人媳婦蔡天鳳 2023 年被殺害並碎屍案，她的前夫鄺港智、前家翁鄺球及前大伯鄺港傑早前被裁定謀殺罪成。繼鄺球、鄺港智日前提出上訴後，鄺港傑亦已就定罪及刑期提上訴，司法機構網頁暫未顯示相關排期聆訊。
 
 鄺港智、鄺球及鄺港傑被控謀殺及阻止合法埋葬屍體，三人均否認謀殺罪。案件本月初在高等法院審結，陪審團裁定三人謀殺罪成，其中前家翁鄺球及前大伯鄺港傑被陪審團一致裁定罪成、前夫鄺港智則被以 7:1 裁定罪成，暫委法官祁彥輝依例判處三人終身監禁。司法機構資料顯示，三被告均已就定罪及刑期提出上訴，案件暫未排期聆訊。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217192437im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/choikwong.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21-6.jpeg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+
+官指鄺球為主要推手
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/choikwong-766x1024.jpeg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
 祁官在月初判刑時曾指，鄺球作為整個謀殺計劃背後的主要推手，聯同兩名兒子計劃殺死蔡天鳳，而兩人願意參與。控方案情指是鄺港智在車上以鎚仔攻擊蔡天鳳的頭部殺死她，再由鄺球、鄺港傑負責處理屍體，但官指在法庭眼中由誰落手殺人並無分別，因三人都有份。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217192437im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21-2.jpeg?w=800&quality=75"></div>
+鄺港傑案發前買該鎚仔、索帶
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21-2.jpeg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
 雙方同意案情顯示鄺港傑在案發前購買該鎚仔、索帶、膠箱、手套等，其中膠箱最終被鄺球及鄺港傑用以搬運蔡天鳳的屍體。鄺港傑作供時解釋鎚仔、索帶、繩索等是打算用以協助父親在龍尾村新居架設圍欄，多次強調自己在案發當日跟從鄺球指示行事；又曾形容自己與蔡天鳳情同兄妹。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217192437im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Screenshot-2026-10-21-at-1.02.04-PM.jpeg?w=800&quality=75"></div>
-
 官在判刑時指是鄺球計劃肢解、叫鄺港傑買工具，令到肢解計劃付諸實行，鄺港傑協助購買的物品用於肢解或放置屍體，以及掩蓋殘肢被煮時的氣味、清理單位。官稱不認為他有親身參與肢解、亦沒有提議肢解，但有做其父鄺球想他做的事，例如在肢解房間鋪帆布及清潔工作。鄺港傑就阻止合法埋葬屍體罪被判囚五年半，與終身監禁同期執行。
 
-標籤：蔡天鳳案
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Screenshot-2026-10-21-at-1.02.04-PM-1024x558.jpeg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 
 ---
@@ -302,7 +320,7 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 ---
 ### SaveLily父母｜申撤男嬰 Danny 保護令遭拒　父母申司法覆核
 
-*2026-12-16 15:54｜更新：2026-12-16 15:55｜集誌社記者*
+*2026-12-16 15:54｜更新：2026-12-17 17:13｜集誌社記者*
 
 「Save Lily」事件的父母早前向法庭申請「釋放」正由收容所照顧的男嬰 Danny，被高等法院撤銷申請。兩人本月初再向少年法庭申請解除保護令，遭拒絕受理，今（16日）向高等法院申請司法覆核。Danny 父親曾偉邦指，少年法庭稱無權處理有關申請，不滿對方將其「排除於司法」。
 
@@ -318,7 +336,7 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216085053im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261218192405im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：SaveLily事件
 
@@ -456,6 +474,6 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215192612im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261215192612im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：國際特赦組織、新疆報告

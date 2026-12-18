@@ -1,3 +1,13 @@
+### Canada Supreme Court rules random traffic stops 'racial profiling'
+
+*2026-12-18 20:39*
+
+The Supreme Court said that random traffic stops in Quebec impose "significant harms" on Black people. The challenge was filed by Joseph-Christopher Luamba, who was stopped nearly a dozen times within 18 months.
+
+標籤：News
+
+
+---
 ### What will happen to Epstein files after Congress overrides Trump veto?
 
 *2026-12-18 19:17*
@@ -185,16 +195,6 @@ Three people have been arrested, and the rescue chief says hope of finding survi
 After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States. But can Europe succeed in its attempt at achieving rapprochement?
 
 標籤：World
-
-
----
-### US strike kills three 'narco-terrorists' in Caribbean
-
-*2026-12-18 04:39*
-
-US Southern Command said it carried out a "lethal strike" on a vessel "operating along established narco-trafficking routes." Critics have questioned the legality and effectiveness of such operations.
-
-標籤：News
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T20:14:22+00:00</updated>
+  <updated>2026-12-18T20:30:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/murder-sentence-as-pressure-mounts-for-critical-incident-answers/107484040</id>
+    <title>Murdered NSW woman's loved ones question slow police response</title>
+    <updated>2026-12-18T20:30:00+00:00</updated>
+    <author>
+      <name>Hannah Ross</name>
+    </author>
+    <content type="html"><![CDATA[<p>A victim's grieving family cannot help but dwell on whether "things could have been different" if police had responded sooner.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/murder-sentence-as-pressure-mounts-for-critical-incident-answers/107484040"/>
+    <summary>A victim's grieving family cannot help but dwell on whether "things could have been different" if police had responded sooner.</summary>
+    <category term="Courts"/>
+    <published>2026-12-18T20:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/australia-sri-lanka-odi-rained-out-medical-emergency/107519542</id>
     <title>Australia and Sri Lanka medicos help collapsed groundskeeper at rained-out ODI</title>
@@ -93,15 +107,15 @@
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-19/myalgic-encephalomyelitis-chronic-fatigue-syndrome-mecfs-burden/107506766"/>
     <summary>ME/CFS sufferers have fought disbelief for decades. Advocates hope a new study could be a turning point.</summary>
-    <category term="Chronic Fatigue Syndrome"/>
     <category term="Disabilities"/>
+    <category term="Chronic Fatigue Syndrome"/>
     <category term="People With Disability"/>
     <category term="Health"/>
     <published>2026-12-18T19:09:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/baby-sent-home-with-brain-bleed-regional-vic-hospital/107510670</id>
-    <title>Baby sent home from hospital in regional Victoria with brain bleed</title>
+    <title>Family shocked after regional Victorian hospital sent baby home with skull fracture</title>
     <updated>2026-12-18T19:08:15+00:00</updated>
     <author>
       <name>Antonia O'Flaherty</name>
@@ -204,69 +218,6 @@
     <published>2026-12-18T18:30:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772</id>
-    <title>Security veterans reject Bondi inquiry's 'no intelligence failure'</title>
-    <updated>2026-12-18T18:00:00+00:00</updated>
-    <author>
-      <name>Olivia Caisley</name>
-    </author>
-    <content type="html"><![CDATA[<p>Former national security and policing leaders have challenged the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict "mystifying".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772"/>
-    <summary>Former national security and policing leaders have challenged the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict "mystifying".</summary>
-    <category term="Security Intelligence"/>
-    <category term="Terrorism"/>
-    <category term="Police"/>
-    <category term="Royal Commissions"/>
-    <category term="Federal Government"/>
-    <published>2026-12-18T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/antisemitism-royal-commission-survivors-family-react/107519030</id>
-    <title>Survivors, families hope royal commission findings steer Australia forward</title>
-    <updated>2026-12-18T18:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/antisemitism-royal-commission-survivors-family-react/107519030"/>
-    <summary>Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.</summary>
-    <category term="Royal Commissions"/>
-    <category term="Terrorism"/>
-    <category term="Religion"/>
-    <category term="Judaism"/>
-    <published>2026-12-18T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/bondi-and-royal-commission-upended-australian-politics/107518812</id>
-    <title>Bondi upended Australian politics. A year on, the divisions endure</title>
-    <updated>2026-12-18T18:00:00+00:00</updated>
-    <author>
-      <name>Clare Armstrong</name>
-    </author>
-    <content type="html"><![CDATA[<p>Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/bondi-and-royal-commission-upended-australian-politics/107518812"/>
-    <summary>Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?</summary>
-    <category term="Royal Commissions"/>
-    <category term="Government and Politics"/>
-    <published>2026-12-18T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/trump-policies-impact-united-nations/107515246</id>
-    <title>'Disinterest and ignorance' could be the biggest threats to global stability</title>
-    <updated>2026-12-18T18:00:00+00:00</updated>
-    <author>
-      <name>Laura Tingle</name>
-    </author>
-    <content type="html"><![CDATA[<p>After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/trump-policies-impact-united-nations/107515246"/>
-    <summary>After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.</summary>
-    <category term="Nuclear Weapons"/>
-    <category term="International Organisations"/>
-    <category term="World Politics"/>
-    <published>2026-12-18T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424</id>
     <title>Fears AI will crack encryption prompts urgent warning from Microsoft</title>
     <updated>2026-12-18T18:00:00+00:00</updated>
@@ -312,6 +263,69 @@
     <category term="Arts, Culture and Entertainment"/>
     <category term="Television"/>
     <category term="Food and Drink"/>
+    <published>2026-12-18T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/trump-policies-impact-united-nations/107515246</id>
+    <title>A decade-old book is horrifyingly prescient about our global outlook</title>
+    <updated>2026-12-18T18:00:00+00:00</updated>
+    <author>
+      <name>Laura Tingle</name>
+    </author>
+    <content type="html"><![CDATA[<p>After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/trump-policies-impact-united-nations/107515246"/>
+    <summary>After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.</summary>
+    <category term="Nuclear Weapons"/>
+    <category term="International Organisations"/>
+    <category term="World Politics"/>
+    <published>2026-12-18T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/bondi-and-royal-commission-upended-australian-politics/107518812</id>
+    <title>As Australia reckons with antisemitism, the political fallout continues</title>
+    <updated>2026-12-18T18:00:00+00:00</updated>
+    <author>
+      <name>Clare Armstrong</name>
+    </author>
+    <content type="html"><![CDATA[<p>Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/bondi-and-royal-commission-upended-australian-politics/107518812"/>
+    <summary>Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?</summary>
+    <category term="Royal Commissions"/>
+    <category term="Government and Politics"/>
+    <published>2026-12-18T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/antisemitism-royal-commission-survivors-family-react/107519030</id>
+    <title>Survivors, families hope royal commission findings steer Australia forward</title>
+    <updated>2026-12-18T18:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/antisemitism-royal-commission-survivors-family-react/107519030"/>
+    <summary>Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.</summary>
+    <category term="Royal Commissions"/>
+    <category term="Terrorism"/>
+    <category term="Religion"/>
+    <category term="Judaism"/>
+    <published>2026-12-18T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772</id>
+    <title>Security veterans reject Bondi inquiry's 'no intelligence failure'</title>
+    <updated>2026-12-18T18:00:00+00:00</updated>
+    <author>
+      <name>Olivia Caisley</name>
+    </author>
+    <content type="html"><![CDATA[<p>Former national security and policing leaders challenge the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict "mystifying".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772"/>
+    <summary>Former national security and policing leaders challenge the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict "mystifying".</summary>
+    <category term="Security Intelligence"/>
+    <category term="Terrorism"/>
+    <category term="Police"/>
+    <category term="Royal Commissions"/>
+    <category term="Federal Government"/>
     <published>2026-12-18T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -364,17 +378,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-18T09:04:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-2/107516586</id>
-    <title>Quick hits: Another Smudge spectacular as Latham gives him a life</title>
-    <updated>2026-12-18T08:34:08+00:00</updated>
-    <content type="html"><![CDATA[<p>Steve Smith's glorious catch in the first session is made all the more painful for New Zealand as Tom Latham drops his opposing captain late on day two. Here are the quick hits from the second Test at the Adelaide Oval.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-2/107516586"/>
-    <summary>Steve Smith's glorious catch in the first session is made all the more painful for New Zealand as Tom Latham drops his opposing captain late on day two. Here are the quick hits from the second Test at the Adelaide Oval.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-18T08:34:08+00:00</published>
   </entry>
 </feed>

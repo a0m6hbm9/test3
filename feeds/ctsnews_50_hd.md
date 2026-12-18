@@ -1,47 +1,3 @@
-### 北海道發生規模7.2強震　海面微變化.暫無海嘯風險 - 國際
-
-*2026-12-18 22:05｜華視新聞網*
-
-北海道發生規模7.2強震 海面微變化.暫無海嘯風險
-
-插播最新消息，稍早台灣時間，8點55分的時候，日本北海道東方外海，發生規模7.2強震，北海道地區，也測出最大5強的震度。
-
-可以看到日本NHK馬上停止原本報導，主播神情嚴肅緊張插播快訊。根據日本氣象廳最新資訊，這起震央在北海道東方外海的7.2強震，震源深度40公里，由於震央在外海位置，因此除了部分北海道沿海地區，測出5強的震度，其餘函館市，震度是4，千歲市，震度是3。雖然地震後日本沿岸可能會出現輕微的海平面變化，目前評估沒有海嘯災害的疑慮，但仍須留意餘震消息。
-
-NHK主播說：「緊急地震速報，北海道東部發生強震，請遠離高處的家具，躲在桌子底下保護頭部，保護自身安全。」
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-金正日逝世15週年！ 金正恩赴太陽宮悼念
-
-日本靜岡5.7震逾20傷 氣象廳：未來一週提防餘震
-
-以色列新總理：以軍將續留加薩 哈瑪斯仍未瓦解
-
-吉林統戰部長邱江被查 今年已65虎落馬追平紀錄
-
-日本新版安保3文書出爐 中國仍是最大戰略挑戰
-
-日新「安保3文件」拍板 防衛費用66.3兆日圓
-
-打擊地鐵犯罪！ 紐約警局與聯邦單位將起訴累犯
-
-日本送酵母升空挑戰宇宙釀酒 盼太空啤酒商品化
-
-共同社：日中關係僵局難解 對美傾斜日益明顯
-
-美媒：以色列女接觸白宮年輕幕僚 FBI示警慎防美人計
-
-台灣淪晶片走私轉運樞紐？ 美國在台協會AIT電文曝
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113603.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113604.jpg&q=75"></div>
-
-標籤：北海道、日本、地震、規模、強震
-
-
----
 ### 金正日逝世15週年！　金正恩赴太陽宮悼念 - 國際
 
 *2026-12-18 21:35｜華視新聞網*
@@ -116,7 +72,7 @@ NHK主播說：「緊急地震速報，北海道東部發生強震，請遠離�
 
 CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610093087882.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610093087882.jpg&q=1"></div>
 
 標籤：日本、軍事、防衛
 
@@ -236,9 +192,9 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 立委(眾)洪毓祥說：「如果普發1萬可以，為什麼普發2萬就不行，(政院)情勒立法院，綁架總預算，我也很明白國民黨怕被罵，怕流失選票。」普發1萬搶先過關，後續總預算怎麼審，朝野角力正要開始。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102653.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102653.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5b%2F0d%2F62%2F72%2F5b0d62720999b3f6921b0c70a88ec7eb.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5b%2F0d%2F62%2F72%2F5b0d62720999b3f6921b0c70a88ec7eb.webp&q=75"></div>
 
 標籤：立法院、三讀、總預算、財政部、普發
 
@@ -250,31 +206,31 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 全台急凍！明晚鋒面通過+冷氣團報到 氣象署曝「10度以下低溫」地區
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/fc/cc/d9/e6/fcccd9e68cb838aff7937d2cdbe16f91.webp" alt="(圖/氣象署 提供)"></div><p align="center"><em>(圖/氣象署 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2Fcc%2Fd9%2Fe6%2Ffcccd9e68cb838aff7937d2cdbe16f91.webp&q=75" alt="(圖/氣象署 提供)"></div><p align="center"><em>(圖/氣象署 提供)</em></p>
 
 冷空氣逐漸移動至台灣附近，中央氣象署指出，鋒面將於明(19)日晚間通過台灣，緊接著後方冷空氣南下，週日(20日)晚間至下週一(21日)清晨是這波冷空氣最低溫時段，中部以北低溫約11至12度，南部及東半部13至16度，澎湖16度，金門10度，馬祖9度。氣象署提醒，空曠地區受到輻射冷卻影響，氣溫可能更低來到10度以下。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/db/7d/b2/66/db7db2667ee6171a03a32069e782047a.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdb%2F7d%2Fb2%2F66%2Fdb7db2667ee6171a03a32069e782047a.webp&q=75"></div>
 
 氣象署科長林伯東表示，明日鋒面逐漸接近，部分地區開始轉雨，白天北部、東半部地區及恆春半島有局部短暫陣雨，而其他地區亦有零星短暫陣雨。到了晚上鋒面逐漸通過，台灣各地都有降雨機會，中部以北地區可能出現較大雨勢。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ed/f3/61/7f/edf3617ff73009a855df30fc8f46d399.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fed%2Ff3%2F61%2F7f%2Fedf3617ff73009a855df30fc8f46d399.webp&q=75"></div>
 
 而今年入冬最強冷空氣也跟著報到，19日晚間起各地氣溫將明顯下降，到了20日晚間至21日清晨是這波冷空氣最低溫時段，尤其北部、宜蘭地區高溫可能只有14度，低溫來到11至12度；南部及東半部低溫13至16度，澎湖16度，金門10度，馬祖9度。
 
 氣象署提醒，空曠地區受到輻射冷卻影響，氣溫可能更低，10度以下低溫區域主要落在北部近山區、丘陵地區及北海岸，新北市山區受到降雨影響，白天高溫也可能不超過12度。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/a9/3c/93/d6/a93c93d659f9d44ce4fa1d0e9820a511.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa9%2F3c%2F93%2Fd6%2Fa93c93d659f9d44ce4fa1d0e9820a511.webp&q=75"></div>
 
 此外，下週一晚間至週二(22日)清晨，雖然高壓已經出海，但受到輻射冷卻影響，新竹、苗栗、台中、彰化、雲林等空曠地區，甚至嘉義，都有可能出現10度以下低溫。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f0/a4/49/6a/f0a4496a4295c9b9fe888c2edc8ca9c9.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff0%2Fa4%2F49%2F6a%2Ff0a4496a4295c9b9fe888c2edc8ca9c9.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f2/5f/e4/49/f25fe4495837e5d170225b4b971a1b9b.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff2%2F5f%2Fe4%2F49%2Ff25fe4495837e5d170225b4b971a1b9b.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/98/c5/be/64/98c5be649aa392277614c46b954cad43.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F98%2Fc5%2Fbe%2F64%2F98c5be649aa392277614c46b954cad43.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c5/30/6a/27/c5306a2770e1fcbfff9362a6dd75939a.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc5%2F30%2F6a%2F27%2Fc5306a2770e1fcbfff9362a6dd75939a.webp&q=75"></div>
 
 標籤：天氣、冷氣團、低溫、氣溫、氣象
 
@@ -292,7 +248,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 陳亞蘭（右3）揪《女俠俱樂部》五星學徒陪260位長者歡喜大圍爐，左起莊凱勛、白雲、郭子乾、王彩樺、Dora謝雨芝。（圖片提供：尊鵬國際股份有限公司）
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/96/a2/e7/56/96a2e7561de47ab0a20c91cf0c6dd636.webp" alt="陳亞蘭（右3）揪《女俠俱樂部》五星學徒陪260位長者歡喜大圍爐，左起莊凱勛、白雲、郭子乾、王彩樺、Dora謝雨芝。（圖片提供：尊鵬國際股份有限公司）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F96%2Fa2%2Fe7%2F56%2F96a2e7561de47ab0a20c91cf0c6dd636.webp&q=75" alt="陳亞蘭（右3）揪《女俠俱樂部》五星學徒陪260位長者歡喜大圍爐，左起莊凱勛、白雲、郭子乾、王彩樺、Dora謝雨芝。（圖片提供：尊鵬國際股份有限公司）"></div>
 
 其中，曾是歌仔戲野台花旦的來春阿嬤，讓陳亞蘭至今難忘。兩人透過公益節目《笑臉攏底家》結識，當陳亞蘭唱起〈身騎白馬〉，阿嬤隨即接唱，熟悉的唱腔與身段，讓她彷彿又回到當年站上戲台的時光。後來陳亞蘭邀請阿嬤參加公益辦桌，沒想到約兩個月後，阿嬤便離開人世，那次一起看戲、對唱的畫面，也成了珍貴回憶。另一位她曾親自登門探訪、邀來辦桌的陳奶奶，則因疫情打亂隔年相聚的約定，之後在疫情期間離世，再也沒能赴約。一次次來不及再見的遺憾，也讓陳亞蘭更堅持，要把握還能相聚的時候，好好陪伴長輩。
 
@@ -300,7 +256,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 《女俠俱樂部》王彩樺出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司）
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/7c/8f/68/65/7c8f686547d88fdcb9a194ab1d534caf.webp" alt="《女俠俱樂部》王彩樺出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7c%2F8f%2F68%2F65%2F7c8f686547d88fdcb9a194ab1d534caf.webp&q=75" alt="《女俠俱樂部》王彩樺出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司）"></div>
 
 從惦記每年圍爐的長輩，到珍惜與母親相處的時光，陳亞蘭也將在《女俠俱樂部》本週第三集中，與母親吳水月罕見同框。節目中，她帶著王彩樺回顧歌仔戲歷史，談起歌仔戲也曾走進電影院賣票演出的年代，並分享一位女前輩的學戲故事：當年妹妹先被送進戲班，因為捨不得妹妹經常哭泣，她決定跟著加入，後來經常扮演包公、關公等花臉角色，被大家稱為「關公月」。王彩樺正聽得津津有味，陳亞蘭才揭曉，這位「阿月阿姨」，就是自己的母親！如今吳水月雖受失智症與青光眼影響，眼睛幾乎看不見，卻仍記得當年唱戲的歌詞。那些陪著她走過戲班歲月的唱詞，至今仍能唱出口，也讓王彩樺在探訪時眼泛淚光。
 
@@ -308,7 +264,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b2/7b/26/7c/b27b267ca969b8e956c38421635766dc.webp" alt="《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb2%2F7b%2F26%2F7c%2Fb27b267ca969b8e956c38421635766dc.webp&q=75" alt="《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司"></div>
 
 陳亞蘭今受訪透露，母親今年已 88 歲，卻仍以為自己 82 或 85 歲，有時才隔幾分鐘，就又問她：「妳什麼時候回來的？」但只要提起歌仔戲，媽媽就特別開心，當年演過的唱詞至今仍能朗朗上口。王彩樺也感動分享，阿月阿姨會拿出以前的照片，介紹自己演過哪些角色，「她的活力跟動力都是來自歌仔戲，看得出來亞蘭姐的熱情是傳承自媽媽。」陳亞蘭表示，母親因視力不佳、擔心跌倒，生活已無法自理，目前由家人及外籍看護共同照顧，幸好有哥哥、嫂嫂與孫子陪伴。她也分享家中運用長照系統的到府看診、體能訓練及喘息服務等照顧資源，讓長輩獲得協助，也讓照顧者有機會休息，直言：「真的很幸運。」
 
@@ -318,13 +274,13 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/47/84/fd/c0/4784fdc0b83e71414e6fcb431eb2d398.webp" alt="《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F47%2F84%2Ffd%2Fc0%2F4784fdc0b83e71414e6fcb431eb2d398.webp&q=75" alt="《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff5%2Ff6%2F00%2Fa1%2Ff5f600a14c14519dd8b872e2505e1fb4.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F14%2F9f%2F94%2F92%2F149f94920c8c25a0ab2423e96b3d7638.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c6/9a/40/b8/c69a40b8042150c3c89fb35699c5f6a3.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F9a%2F40%2Fb8%2Fc69a40b8042150c3c89fb35699c5f6a3.webp&q=75"></div>
 
 標籤：王彩樺、白雲、郭子乾、陳亞蘭、莊凱勛、女俠俱樂部、謝雨芝
 
@@ -430,7 +386,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 鼓山輪渡站新貌！ 陳其邁卸任前巡禮 民眾搶簽名
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113547.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113547.jpg&q=75"></div>
 
 涉詐領助理費 彰化5連霸議員白玉如遭聲押
 
@@ -534,7 +490,7 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113619.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113619.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -644,7 +600,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113619.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113619.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113603.jpg&q=75"></div>
 

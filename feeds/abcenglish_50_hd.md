@@ -1,3 +1,13 @@
+### Murdered NSW woman's loved ones question slow police response
+
+*2026-12-18 20:30｜Hannah Ross*
+
+A victim's grieving family cannot help but dwell on whether "things could have been different" if police had responded sooner.
+
+標籤：Courts
+
+
+---
 ### Australia and Sri Lanka medicos help collapsed groundskeeper at rained-out ODI
 
 *2026-12-18 20:14*
@@ -54,11 +64,11 @@ The conviction of outspoken Vice-President Sara Duterte will have big consequenc
 
 ME/CFS sufferers have fought disbelief for decades. Advocates hope a new study could be a turning point.
 
-標籤：Chronic Fatigue Syndrome、Disabilities、People With Disability、Health
+標籤：Disabilities、Chronic Fatigue Syndrome、People With Disability、Health
 
 
 ---
-### Baby sent home from hospital in regional Victoria with brain bleed
+### Family shocked after regional Victorian hospital sent baby home with skull fracture
 
 *2026-12-18 19:08｜Antonia O'Flaherty*
 
@@ -128,46 +138,6 @@ Rude and frustrating behaviour that wouldn't normally fly in everyday life can s
 
 
 ---
-### Security veterans reject Bondi inquiry's 'no intelligence failure'
-
-*2026-12-18 18:00｜Olivia Caisley*
-
-Former national security and policing leaders have challenged the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict "mystifying".
-
-標籤：Security Intelligence、Terrorism、Police、Royal Commissions、Federal Government
-
-
----
-### Survivors, families hope royal commission findings steer Australia forward
-
-*2026-12-18 18:00*
-
-Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.
-
-標籤：Royal Commissions、Terrorism、Religion、Judaism
-
-
----
-### Bondi upended Australian politics. A year on, the divisions endure
-
-*2026-12-18 18:00｜Clare Armstrong*
-
-Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?
-
-標籤：Royal Commissions、Government and Politics
-
-
----
-### 'Disinterest and ignorance' could be the biggest threats to global stability
-
-*2026-12-18 18:00｜Laura Tingle*
-
-After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.
-
-標籤：Nuclear Weapons、International Organisations、World Politics
-
-
----
 ### Fears AI will crack encryption prompts urgent warning from Microsoft
 
 *2026-12-18 18:00｜Cam Wilson*
@@ -195,6 +165,46 @@ Another heatwave is forecast to descend across Australia's southern states in th
 The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, but the journey hasn't been without its bumps.
 
 標籤：Documentaries、Arts, Culture and Entertainment、Television、Food and Drink
+
+
+---
+### A decade-old book is horrifyingly prescient about our global outlook
+
+*2026-12-18 18:00｜Laura Tingle*
+
+After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.
+
+標籤：Nuclear Weapons、International Organisations、World Politics
+
+
+---
+### As Australia reckons with antisemitism, the political fallout continues
+
+*2026-12-18 18:00｜Clare Armstrong*
+
+Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?
+
+標籤：Royal Commissions、Government and Politics
+
+
+---
+### Survivors, families hope royal commission findings steer Australia forward
+
+*2026-12-18 18:00*
+
+Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.
+
+標籤：Royal Commissions、Terrorism、Religion、Judaism
+
+
+---
+### Security veterans reject Bondi inquiry's 'no intelligence failure'
+
+*2026-12-18 18:00｜Olivia Caisley*
+
+Former national security and policing leaders challenge the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict "mystifying".
+
+標籤：Security Intelligence、Terrorism、Police、Royal Commissions、Federal Government
 
 
 ---
@@ -233,15 +243,5 @@ More than a thousand people opposed to the cutting down of trees in Adelaide's p
 *2026-12-18 09:04｜Russell Jackson*
 
 Australia looked to be having a rare genuinely good day in Adelaide before some new but strangely familiar foes brought them to heel.
-
-標籤：Cricket、Sport
-
-
----
-### Quick hits: Another Smudge spectacular as Latham gives him a life
-
-*2026-12-18 08:34*
-
-Steve Smith's glorious catch in the first session is made all the more painful for New Zealand as Tom Latham drops his opposing captain late on day two. Here are the quick hits from the second Test at the Adelaide Oval.
 
 標籤：Cricket、Sport
