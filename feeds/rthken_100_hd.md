@@ -1,10 +1,28 @@
-### China speaks out against new Japan security strategy
+### Evening News on TV32 - Dec 18
+
+*2026-12-18 20:50*
+
+Top stories for Friday, Dec 18, 2026 &l...
+
+added by RTHK
+
+Evening News on TV32 - Dec 18
+
+2026-12-18 HKT 20:50
+
+- The Hong Kong Association of Banks pauses online services after detecting abnormal activity. - YouTube sensation IShowSpeed greets fans during a whirlwind tour of Hong Kong. - US Congress overrides Donald Trump's veto of a bill to release more Epstein files.
+
+Top stories for Friday, Dec 18, 2026
+
+
+---
+### China speaks out against new Japan military strategy
 
 *2026-12-18 19:35｜Edmond Fong*
 
 added by RTHK
 
-China speaks out against new Japan security strategy
+China speaks out against new Japan military strategy
 
 2026-12-18 HKT 19:35
 
@@ -228,7 +246,7 @@ JPMorgan racing for AI quantum of solace by July
 
 2026-12-18 HKT 13:57
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882028_1_20261218131456.jpg?w=1200&ssl=1&quality=75" alt="Jamie Dimon has told CEOs of other banks that JPMorgan Chase is racing to approach post-quantum encryption by July 1. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882028_1_20261218131456.jpg&q=75" alt="Jamie Dimon has told CEOs of other banks that JPMorgan Chase is racing to approach post-quantum encryption by July 1. File photo: Reuters"></div>
 
 Jamie Dimon has told CEOs of other banks that JPMorgan Chase is racing to approach post-quantum encryption by July 1. File photo: Reuters
 
@@ -270,7 +288,7 @@ AI fear as Tsinghua postdoc beats encryption puzzle
 
 2026-12-18 HKT 13:01
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882022_1_20261218123956.jpg?w=1200&ssl=1&quality=75" alt="GPT‑6.3 Astra, the Tsinghua researcher says, needed just 10 hours to come up with a new algorithm for an encryption algebra puzzle. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882022_1_20261218123956.jpg&q=75" alt="GPT‑6.3 Astra, the Tsinghua researcher says, needed just 10 hours to come up with a new algorithm for an encryption algebra puzzle. File photo: Reuters"></div>
 
 GPT‑6.3 Astra, the Tsinghua researcher says, needed just 10 hours to come up with a new algorithm for an encryption algebra puzzle. File photo: Reuters
 
@@ -290,7 +308,7 @@ Action stations as MTR on track for Hung Shui Kiu
 
 2026-12-18 HKT 12:31
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882006_1_20261218115608.jpg?w=1200&ssl=1&quality=75" alt="Workers assemble one of the modules at the site of the future Hung Shui Kiu Station as a Tuen Ma Line train runs through. Photo courtesy of MTR"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882006_1_20261218115608.jpg&q=75" alt="Workers assemble one of the modules at the site of the future Hung Shui Kiu Station as a Tuen Ma Line train runs through. Photo courtesy of MTR"></div>
 
 Workers assemble one of the modules at the site of the future Hung Shui Kiu Station as a Tuen Ma Line train runs through. Photo courtesy of MTR
 
@@ -310,7 +328,7 @@ Bank of Japan hikes rates to 31-year high
 
 2026-12-18 HKT 12:16
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882012_1_20261218113936.jpg?w=1200&ssl=1&quality=75" alt="Bank of Japan governor Kazuo Ueda is likely to signal that more rate hikes are to come next year. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882012_1_20261218113936.jpg&q=75" alt="Bank of Japan governor Kazuo Ueda is likely to signal that more rate hikes are to come next year. File photo: Reuters"></div>
 
 Bank of Japan governor Kazuo Ueda is likely to signal that more rate hikes are to come next year. File photo: Reuters
 
@@ -330,7 +348,7 @@ Eisenkot, Zelensky agree to meet 'soon' in phone call
 
 2026-12-18 HKT 11:42
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881966_1_20261218044122.jpg?w=1200&ssl=1&quality=75" alt="Gadi Eisenkot also held calls with the leaders of Italy, Greece and Cyprus, amid signs of a diplomatic opening up following Benjamin Netanyahu's divisive tenure. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881966_1_20261218044122.jpg&q=75" alt="Gadi Eisenkot also held calls with the leaders of Italy, Greece and Cyprus, amid signs of a diplomatic opening up following Benjamin Netanyahu's divisive tenure. Photo: Reuters"></div>
 
 Gadi Eisenkot also held calls with the leaders of Italy, Greece and Cyprus, amid signs of a diplomatic opening up following Benjamin Netanyahu's divisive tenure. Photo: Reuters
 
@@ -350,7 +368,7 @@ Netflix wins US$4bn rights to 2030, 2034 World Cups
 
 2026-12-18 HKT 11:19
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881982_1_20261218073523.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881982_1_20261218073523.jpg&q=75"></div>
 
 Fifa President Gianni Infantino hailed Netflix's deal for exclusive rights to the 2030 and 2034 men's World Cups a "landmark agreement". Photo: Reuters
 
@@ -372,7 +390,7 @@ HK rises amid Micron concern for potential Santa rally
 
 2026-12-18 HKT 10:51
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882003_1_20261218103400.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043 in Hong Kong on Friday. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882003_1_20261218103400.jpg&q=75" alt="The Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043 in Hong Kong on Friday. File photo: Reuters"></div>
 
 The Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043 in Hong Kong on Friday. File photo: Reuters
 
@@ -394,7 +412,7 @@ added by RTHK
 
 2026-12-18 HKT 10:23
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882002_1_20261218100845.jpg?w=1200&ssl=1&quality=75" alt="An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882002_1_20261218100845.jpg&q=75" alt="An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters"></div>
 
 An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters
 
@@ -1981,25 +1999,3 @@ Employers have been urged to pay their workers more to match rising costs. Photo
 Federation chairman and lawmaker Lam Chun-sing speaks to Marcus Lum
 
 A survey by one of the largest trade unions in Hong Kong on Tuesday recommended an average pay rise of at least four percent for workers, slightly higher than 3.5 percent a year earlier. The survey, conducted by the Federation of Hong Kong & Kowloon Labour Unions between June and September this year, collected data from 1,080 workers. The federation’s chairman Lam Chun-sing said the recommendation was made in view of a rising consumer price index and economic growth after weighing a basket of factors. He said that the consumer price index has continued to rise steadily, with electricity, gas and water up by 12.7 percent year on year, miscellaneous services up by five percent, and transport increasing by 4.5 percent in October. "As you can see in the price index, some of the items, for example, the transportation costs is much higher than four percent or five percent," Lam said. "We hope that a salary increase by four percent that not only to catch up the inflation rate, but can improve the living standards of the employees." He also noted wide variations across sectors, with transport recording the strongest average pay rise of 3.05 percent for 2025-26, while services saw an increase of 1.28 percent and catering was up only 0.43 percent. With Hong Kong's economy growing by 5.1 percent in the first three quarters of this year and full-year growth forecast at 4.8 percent, Lam said he expects pay conditions in the private sector to improve further so workers can share the “fruits of economic success”. The union also urged the government and business sector to step up targeted AI training and productivity support to foster a virtuous cycle of economic transformation and better pay.
-
-
----
-### Kwong Kau appeals against murder conviction
-
-*2026-12-15 16:45*
-
-Abby Choi’s former father-in-law has appealed against his murder conviction. Kwong Kau, along with Choi’s ex...
-
-added by RTHK
-
-Kwong Kau appeals against murder conviction
-
-2026-12-15 HKT 16:45
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881617_1_20261215162400.jpg&q=75" alt="The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK"></div>
-
-The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK
-
-Abby Choi’s former father-in-law has appealed against his murder conviction. Kwong Kau, along with Choi’s ex-husband Alex and former brother-in-law Anthony, were sentenced to life imprisonment after they were found guilty of murdering the social influencer in 2023 by an eight-member jury at the High Court earlier this month. His two sons have not filed an appeal. The trio were also jailed for preventing the lawful burial of Choi's body, served concurrently with the life sentences. Meanwhile, in handing down the reasons for granting legal aid for the three defendants ahead of the trial, judge Judianna Barnes noted the proceedings – which were scheduled to last 45 days – would have taken much longer if they were unrepresented. “The three defendants are clearly laymen who can hardly be expected to embark on their defence properly,” the judge wrote. “There are procedural matters which are complicated and beyond the grasp of these defendants.”
-
-Edited by Edmond Fong

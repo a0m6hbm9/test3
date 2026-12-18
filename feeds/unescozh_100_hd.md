@@ -254,10 +254,6 @@
 
 电话：+33 1 45 68 17 29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F41_0.jpg.webp%3Fitok%3DMIE-7zdb%26width%3D289%26height%3D192&q=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC_8286-opq5214672346_0.jpg.webp%3Fitok%3DzsHCeLIq%26width%3D289%26height%3D192&q=75" alt="2026IYF长沙篇——青年创作者运用人工智能重构遗产表达"></div><p align="center"><em>2026IYF长沙篇——青年创作者运用人工智能重构遗产表达</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
@@ -747,8 +743,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 在结营仪式的成果交流与总结环节，联合国教科文组织东亚地区办事处协调和特别项目官穆建新教授、黑龙江省林业和草原局自然教育办公室主任王久伟、东北林业大学郭晓瑞教授以及比亚迪集团品牌及公关处品牌副总监鞠飞分别从可持续发展教育、生物多样性保护、自然教育实践和社会公众参与等角度，对三个青年小组的学习成果进行了点评与交流，充分肯定了学员在生态科学知识学习、现代保护技术认知、团队协作及青年行动倡议等方面的积极表现。随后，四位点评专家分别为各青年小组学员颁发了活动参与证书，以表彰他们在三天生态研学中的积极参与和学习成果，并鼓励青年将此次研学收获转化为持续关注自然、传播科学知识和参与生态保护的实际行动。
 
 展望未来，联合国教科文组织将继续携手各方合作伙伴，充分发挥科学、教育与技术创新的协同作用，促进生态保护知识传播与青年能力建设，鼓励更多青年从科学认知走向实际行动，共同推动生物多样性保护与人与自然和谐共生。让科技成为守护自然的力量，让青年成为可持续未来的创造者。
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 
 ---
@@ -2502,58 +2496,6 @@ Region: Europe and North America
 
 *2026-01-28 14:28*
 
-联合国教科文组织《信使》
-
-<div align="center"><img src="https://courier.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg" alt="Image 1: Home"></div><p align="center"><em>Image 1: Home</em></p>
-
-<div align="center"><img src="https://courier.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg" alt="Image 2: Home"></div><p align="center"><em>Image 2: Home</em></p>
-
-快速链接
-
-联合国教科文组织《信使》
-
-* Who we are * About us * UNESCO in Brief * Our history * Key data * Laboratory of ideas * Visit us
-
-* Accountability * Core data portal * Budget & Strategy * Internal Oversight Service * Reform / Strategic transformation * Funding needs and Data * Financial regulations * Access to Information * Stakeholder Response Mechanism (SRM)
-
-* Global Priorities * Gender Equality * Priority Africa
-
-* Key Challenges * Futures of Education * Spirit of Mosul * Ethics of A.I * Biodiversity * All key challenges
-
-* Where we work * UNESCO lists and designations * Creative Cities * Biosphere Reserves * Memory of the World Register * Intangible Cultural Heritage * UNESCO Global Geoparks * World Heritage * Prizes
-
-* UNESCO in the World * Member States * Field Offices * Networks
-
-* For Member States * Governance * Executive Board * General Conference * Headquarters Committee * Country Profiles * Member States Portal * Strategic Management Board
-
-* Calendar of events * All Events * Statutory Meetings * Governing Bodies * Delegates Meetings * Cultural Events at Headquarters * UNESCO commemorations
-
-* Latest activities * News * Credentials * Calls
-
-* Statutory Documents * Headquarters Commitee * General Conference documents * Executive Board documents * Approved programme and budget 2024-2025 (42 C/5)
-
-* Resources * Documents * UNESDOC - Digital library * Art Collection * Multimedia archives * Archives * UNESCO Courier * Official Photo Gallery * Basic Texts
-
-* Databases and Statistics * Core data portal * key data * Observatory of killed Journalists * UNESCO Institute for Statistics * World Inequality Database on Education
-
-All UNESCO websites
-
-中文
-
-* 订阅教科文组织《信使》杂志
-
-Search
-
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/banner_mobile/article/2026-01/COU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 4: Fotohane DARKROOM"></div><p align="center"><em>Image 4: Fotohane DARKROOM</em></p>
-
-© Fotohane DARKROOM
-
-故事
-
-照片：摄影之家暗房
-
-28 January 2026
-
 文字： 卡特琳娜·马尔可洛娃（Katerina Markelova） ，联合国教科文组织
 
 在土耳其东南部马尔丁的一条小巷深处，距离叙利亚边境仅数公里，可见“摄影之家暗房”（Fotohane DARKROOM）的简朴房舍，“Fotohane”在阿拉伯语、库尔德语、波斯语和土耳其语中意为“摄影之家”。在幽暗的光影中，年轻人注视着相纸上逐渐显现的朦胧影像：友人侧影、街角景象，以及他们从叙利亚或伊拉克辗转至此后，日常生活的零散片段。
@@ -2562,83 +2504,21 @@ Search
 
 一年来，已有126名儿童加入这场探索之旅。他们的作品已在伦敦、多伦多、雅典、金奈展出。无论在何处，这些影像都展现出同样的活力——一种源自儿童视角的生活新貌。“摄影之家”的力量在于它的简单朴素：一间暗房、几台相机，以及坚信艺术能够修复暴力所破坏的一切的信念。塞尔贝斯特·萨利赫坦言，每当看到孩子们在显影盘中看到图像如魔法般显现时所流露出的惊叹之情，他总是深受触动。这种魔法虽然转瞬即逝，却不可或缺。
 
-* Mahmut, 9 years old. © Fotohane DARKROOM * Yusuf, 10 years old. © Fotohane DARKROOM
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201.png.webp%3Fitok%3DQqTxKwQb%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织：一个大家庭"></div><p align="center"><em>联合国教科文组织：一个大家庭</em></p>
 
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-02-WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 5: Fotohane DARKROOM"></div><p align="center"><em>Image 5: Fotohane DARKROOM</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/Template%20Web%20DG%201%284%29.png.webp?w=1200&ssl=1&quality=75" alt="保护脑力，不容他人觊觎"></div><p align="center"><em>保护脑力，不容他人觊觎</em></p>
 
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-03-WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 6: Fotohane DARKROOM"></div><p align="center"><em>Image 6: Fotohane DARKROOM</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F3_5.png.webp%3Fitok%3DpLWtQCOH%26width%3D289%26height%3D192&q=75" alt="的里雅斯特：理论物理正开拓新领域"></div><p align="center"><em>的里雅斯特：理论物理正开拓新领域</em></p>
 
-1/
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F9_1.png.webp%3Fitok%3D5q_P8DG0%26width%3D289%26height%3D192&q=75" alt="打破沉默的记者：迈·阿尔-阿尼"></div><p align="center"><em>打破沉默的记者：迈·阿尔-阿尼</em></p>
 
-Previous _chevron\_left_ Next _chevron\_right_
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/COU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="印度尼西亚布朗阿韦村教师阿齐扎的一天"></div><p align="center"><em>印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
 
-* Samet, 13 years old. © Fotohane DARKROOM * Elif, 13 years old. © Fotohane DARKROOM
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_01.jpg.webp%3Fitok%3DAkqivZ9Q%26width%3D289%26height%3D192&q=75" alt="图书馆的延伸"></div><p align="center"><em>图书馆的延伸</em></p>
 
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-04-WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 7: Fotohane DARKROOM"></div><p align="center"><em>Image 7: Fotohane DARKROOM</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_ZOOM_WEB_01_0.jpg.webp%3Fitok%3DCdnvJwRp%26width%3D289%26height%3D192&q=75" alt="走进艺术家韩枫的内心世界，看四季流转"></div><p align="center"><em>走进艺术家韩枫的内心世界，看四季流转</em></p>
 
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-05-WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 8: Fotohane DARKROOM"></div><p align="center"><em>Image 8: Fotohane DARKROOM</em></p>
-
-* Asenet, 8 years old. © Fotohane DARKROOM * Enes, 12 years old. © Fotohane DARKROOM
-
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-06-WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 9: Fotohane DARKROOM"></div><p align="center"><em>Image 9: Fotohane DARKROOM</em></p>
-
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-07-WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 10: Fotohane DARKROOM"></div><p align="center"><em>Image 10: Fotohane DARKROOM</em></p>
-
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-08-WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 11: Fotohane DARKROOM"></div><p align="center"><em>Image 11: Fotohane DARKROOM</em></p>
-
-Saïd, 11 years old and llknur, 7 years old.
-
-* Emir, 13 years old. © Fotohane DARKROOM * Berfin, 9 years old. © Fotohane DARKROOM
-
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-09-WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 12: IA"></div><p align="center"><em>Image 12: IA</em></p>
-
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-10-WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 13: Fotohane DARKROOM"></div><p align="center"><em>Image 13: Fotohane DARKROOM</em></p>
-
-The world in images
-
-印度尼西亚布朗阿韦村教师阿齐扎的一天 6 August 2026
-
-以孩童之视角审视流亡现象 28 January 2026
-
-重拾记忆：格里特·里特韦尔德的作品演绎 31 October 2025
-
-走进艺术家韩枫的内心世界，看四季流转 28 July 2025
-
-观点 联合国教科文组织：一个大家庭 25 November 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201.png.webp%3Fitok%3DQqTxKwQb%26width%3D289%26height%3D192&q=75" alt="Image 14: 联合国教科文组织：一个大家庭"></div><p align="center"><em>Image 14: 联合国教科文组织：一个大家庭</em></p>
-
-观点 保护脑力，不容他人觊觎 25 November 2026
-
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/Template%20Web%20DG%201%284%29.png.webp?w=1200&ssl=1&quality=75" alt="Image 15: 保护脑力，不容他人觊觎"></div><p align="center"><em>Image 15: 保护脑力，不容他人觊觎</em></p>
-
-观点 的里雅斯特：理论物理正开拓新领域 25 November 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F3_5.png.webp%3Fitok%3DpLWtQCOH%26width%3D289%26height%3D192&q=75" alt="Image 16: 的里雅斯特：理论物理正开拓新领域"></div><p align="center"><em>Image 16: 的里雅斯特：理论物理正开拓新领域</em></p>
-
-观点 打破沉默的记者：迈·阿尔-阿尼 25 November 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F9_1.png.webp%3Fitok%3D5q_P8DG0%26width%3D289%26height%3D192&q=75" alt="Image 17: 打破沉默的记者：迈·阿尔-阿尼"></div><p align="center"><em>Image 17: 打破沉默的记者：迈·阿尔-阿尼</em></p>
-
-故事 印度尼西亚布朗阿韦村教师阿齐扎的一天 6 August 2026
-
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/COU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 18: 印度尼西亚布朗阿韦村教师阿齐扎的一天"></div><p align="center"><em>Image 18: 印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
-
-故事 图书馆的延伸 26 April 2026
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_01.jpg.webp%3Fitok%3DAkqivZ9Q%26width%3D289%26height%3D192&q=75" alt="Image 19: 图书馆的延伸"></div><p align="center"><em>Image 19: 图书馆的延伸</em></p>
-
-故事 走进艺术家韩枫的内心世界，看四季流转 28 July 2025
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_ZOOM_WEB_01_0.jpg.webp%3Fitok%3DCdnvJwRp%26width%3D289%26height%3D192&q=75" alt="Image 20: 走进艺术家韩枫的内心世界，看四季流转"></div><p align="center"><em>Image 20: 走进艺术家韩枫的内心世界，看四季流转</em></p>
-
-故事 埃尔奥拉，沙特的沙漠明珠 28 July 2025
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_GA_ALULA_WEB.jpg.webp%3Fitok%3DtbUmeS7w%26width%3D289%26height%3D192&q=75" alt="Image 21: 埃尔奥拉，沙特的沙漠明珠"></div><p align="center"><em>Image 21: 埃尔奥拉，沙特的沙漠明珠</em></p>
-
-We use cookies on this site to enhance your user experience. For more information on how we use cookies, read our privacy notice .
-
-Decline 接受
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_GA_ALULA_WEB.jpg.webp%3Fitok%3DtbUmeS7w%26width%3D289%26height%3D192&q=75" alt="埃尔奥拉，沙特的沙漠明珠"></div><p align="center"><em>埃尔奥拉，沙特的沙漠明珠</em></p>
 
 
 ---
@@ -3264,21 +3144,9 @@ In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-w
 
 *2025-09-30 18:22*
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/banner_mobile/article/2025-09/MONDIACULT%202025%20%281%29_0.png.webp?w=1200&ssl=1&quality=75" alt="Image 1: story_mondiacult_2025"></div><p align="center"><em>Image 1: story_mondiacult_2025</em></p>
-
-© Shutterstock / basiczto
-
-故事
-
-目前，93%提交报告的联合国教科文组织会员国已在本国可持续发展规划中纳入文化维度。然而，2024年一项调查显示，62%的文化专业人员表示其经济与社会权利保障匮乏或缺失。为解决这一问题，2025年“世界文化政策与可持续发展会议”（MONDIACULT 2025）将汇集163国的120多位文化部长和代表，共塑文化政策的未来。
-
-30 September 2025
-
 对津巴布韦音乐家瓜库（Michelle Gamuchirai Gwaku）而言， 音乐不仅是职业 ，还是颂扬自身文化遗产的方式。通过演奏津巴布韦传统乐器姆比拉琴（Mbira），她在延续祖辈传统的同时，也赋予其当代新声。
 
 这不仅关乎音乐，还关乎修筑跨越代际与文化的桥梁，教导年轻一代文化遗产的重要性，并探索保护遗产的新途径。
-
-瓜库
 
 这种对守护文化遗产的执着，在世界各地皆有体现。在墨西哥，传统刺绣不仅是审美表达或谋生手段，更是一种鲜活的语言，承载着故事、象征、地域身份。每个纹样都映刻着与仪式、自然、社会运动相连的集体记忆。
 
@@ -3286,41 +3154,23 @@ In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-w
 
 我需要专注于建立一个可持续、不只依赖个人资金发展的事业。我的艺术应惠自身，也应滋养社区。
 
-* © UNESCO ROSA * © UNESCO Mexico
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/IMG-20230704-WA0037%20%28002%29.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 2: txt-media_Mhofukadzi_mondiacult"></div><p align="center"><em>Image 2: txt-media_Mhofukadzi_mondiacult</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/54397718944_166e617123_c.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 3: txt-media_embrodery_mexico"></div><p align="center"><em>Image 3: txt-media_embrodery_mexico</em></p>
-
-1/
-
 教科文组织世界文化政策与可持续发展会议呼吁各国加强文化政策建设和对艺术家的保障。2025年9月29日至10月1日， 会议 在西班牙巴塞罗那汇集120多位文化部长，重申必须将文化作为社会融合和韧性的核心要素全面融入公共政策。
 
 这绝非一次常规会议，而是对紧急状况的回应。我们正面临多边主义的退潮和史无前例的地缘政治分裂。但文化正是凝聚人心、重建秩序与尊严的驱动力量。我们在会议上强调：文化，是对世界种种裂痕的一种政治回应。
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/square_64/public/medias/image/people/2022/07/InstallationDG22112021%20%28carr%C3%A9%29.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 4: 联合国教科文组织总干事"></div><p align="center"><em>Image 4: 联合国教科文组织总干事</em></p>
-
-奥德蕾·阿祖莱 联合国教科文组织总干事
-
-© UNESCO
-
 今天，文化遗产依然脆弱，面临气候变化、快速城镇化、武装冲突、抢劫、非法贩运等多重威胁。为此，教科文组织在2022年世界文化政策与可持续发展会议（MONDIACULT 2022）上发布了“ 被盗文化财产虚拟博物馆 ”这一开创性平台，纪录被带离其所属社区的文化财产，并提供相关教育内容。该沉浸式平台收录230余件文物，为公众提供探索、研究、欣赏的独特空间，从而提升对文化财产非法贩运问题的认识，并进一步强调在各层级开展合作与保持警觉的紧迫性。
-
-* © UNESCO * Opening ceremony of Mondiacult 2025
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/54820107648_a0e356a685_c.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 5: txt-media_mondiacult_story"></div><p align="center"><em>Image 5: txt-media_mondiacult_story</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/54818856457_7f50f18d82_w.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 6: txt-media_story_mondiacult"></div><p align="center"><em>Image 6: txt-media_story_mondiacult</em></p>
-
-© UNESCO * Opening ceremony of Mondiacult 2025
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/54819981855_e887717b95_w.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 7: txt-media_story_mondiacult"></div><p align="center"><em>Image 7: txt-media_story_mondiacult</em></p>
 
 教科文组织在2025年世界文化政策与可持续发展会议上的领导地位，彰显其将文化置于全球和平与可持续发展议程的核心地位的坚定承诺。为此，教科文组织积极推动将文化作为独立发展目标，纳入联合国2030年后可持续发展议程。
 
 文化不仅是经济增长的引擎，更是基本人权，在促进身份认同、社会融合、韧性方面发挥关键作用。
 
-Copied to clipboard
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
 
 ---

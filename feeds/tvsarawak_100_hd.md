@@ -162,46 +162,6 @@ Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan 
 
 
 ---
-### Ceroboh Sabah: Tujuh warga Filipina dihukum penjara 15 tahun, 24 sebatan
-
-*2026-12-17 13:55｜Bernama*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-17T215352.722.png?w=1200&ssl=1&quality=75"></div>
-
-LAHAD DATU, 17 Dis: Tujuh lelaki warga Filipina yang ditahan bersama dengan senjata api di tepi pantai Tanjung Batu pada Selasa lepas, masing-masing dijatuhi hukuman penjara 15 tahun dan 24 sebatan selepas mengaku bersalah atas pelbagai pertuduhan di Mahkamah Sesyen di sini hari ini.
-
-Hakim Suhailla Selag memerintahkan Alsid Hajan Siding, Rahman Timpahan Siding, Mohamad Siding Sakilan, Al-Walid Hajan Siding, Hussin Alawaddin, Al Nordom A Mukhsin dan Fredy Alawaddin, yang berusia lingkungan 23 hingga 64 tahun, menjalani hukuman mulai tarikh mereka ditangkap, iaitu pada 8 Dis lepas.
-
-Mereka berdepan satu pertuduhan di bawah Seksyen 6(1)(c) Akta Imigresen 1959/63, lima pertuduhan di bawah Seksyen 8 Akta Senjata Api (Penalti Lebih Berat) 1971 dan lima pertuduhan di bawah Seksyen 8(a) Akta Senjata 1960.
-
-Bagi pertuduhan memasuki Malaysia tanpa pas yang sah mengikut Seksyen 6(1)(c) Akta Imigresen 1959/63, mahkamah menjatuhkan hukuman penjara 12 bulan dan satu sebatan.
-
-Bagi kesalahan memiliki senjata api mengikut Seksyen 8 Akta Senjata Api (Penalti Lebih Berat) 1971, mahkamah menjatuhkan hukuman penjara 10 tahun dan enam sebatan bagi setiap pertuduhan.
-
-Bagaimanapun, Mohammad Siding dan Hussin dikecualikan daripada sebatan atas faktor usia.
-
-Mahkamah turut menjatuhkan hukuman penjara 10 tahun dan enam sebatan ke atas Alsid Hajan kerana memiliki sepucuk pistol jenis Glock 17. Bagi kesalahan memiliki 28 kelopak senjata api, enam kelopak pistol, 97 butir peluru 9 milimeter (mm), 25 butir peluru ACP.45 Auto dan 716 butir peluru 5.56 mm tanpa lesen atau permit sah, kesemua tertuduh dihukum penjara selama empat tahun bagi setiap pertuduhan.
-
-Kesemua tertuduh, yang didakwa melakukan kesalahan itu di tepi pantai Tanjung Batu di sini pada 8.20 malam 8 Dis lepas, diperintah menjalani hukuman secara berasingan bagi akta berbeza dan serentak bagi akta yang sama.
-
-Terdahulu, Pengarah Pendakwa Negeri Sabah Naziah Mokhtar@ Sota berkata perbuatan membawa senjata tanpa lesen di tempat awam adalah kesalahan yang mengganggu ketenteraman awam dan menimbulkan ketakutan kepada penduduk.
-
-“Pihak pendakwaan memohon supaya hukuman yang dijatuhkan perlu mencerminkan dan berfungsi sebagai benteng dalam melindungi keselamatan, kedaulatan dan kestabilan negara.., kes ini melibatkan kemasukan senjata api secara haram ke dalam negara melalui pencerobohan maritim,” katanya.
-
-Naziah berkata ancaman terhadap keselamatan negara menuntut hukuman penjara maksimum berserta hukuman mandatori sebatan, lebih-lebih lagi Negeri Sabah pernah melalui detik hitam akibat pencerobohan pada 2013.
-
-“Pihak pendakwaan berhujah bahawa kali ini, hasil tindakan pantas dan kewaspadaan pasukan keselamatan negara, kita berjaya mengelakkan kejadian serupa daripada berulang,” katanya.
-
-Sementara itu, Alsid Hajan dan Rahman Timpahan yang berkhidmat sebagai polis di Basilan berkata mereka tidak mempunyai niat jahat sebaliknya mendakwa telah tersesat memasuki perairan Sabah yang disangkakan masih dalam kawasan Filipina.
-
-Alsid berkata kesan kesalahan itu mungkin menyebabkan dia kehilangan pekerjaan sebagai anggota polis selepas pulang ke negaranya.
-
-Mohamad Siding, yang juga seorang guru, pula merayu agar hukuman diringankan kerana perlu menanggung isteri dan 11 anak termasuk empat masih bersekolah.
-
-Pendakwaan turut dibantu oleh Timbalan Pendakwa Raya Shearil Aizad Murnizam dan Timbalan Pendakwa Raya Muhammad Shahril Haja Mohaideen manakala kesemua tertuduh tidak diwakili peguam. – TVS
-
-
----
 ### Pemantauan risiko banjir kilat di SPS Kuala Lama dipertingkat
 
 *2026-12-17 14:18｜Mahathir Haroun*
@@ -272,7 +232,7 @@ Beliau berkata hak untuk menerima 40 peratus hasil negeri itu perlu dibincangkan
 
 *2026-12-17 23:10｜更新：2026-12-17 23:51｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T070951.093.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-18T070951.093.jpg?w=1200&ssl=1&quality=75"></div>
 
 PUTRAJAYA, 18 Dis: Isu dasar berkaitan pengagihan gas di Sarawak telah selesai manakala rundingan Petroliam Nasional Bhd (Petronas) dan Petroleum Sarawak Bhd (Petros) mengenai perkara komersial masih dijalankan, kata Perdana Menteri Datuk Seri Anwar Ibrahim.
 
@@ -295,6 +255,30 @@ Rundingan itu, kata Anwar, bertujuan melindungi kepentingan negara serta negeri 
 Beliau turut merujuk kepada penyerahan Pelabuhan Bintulu kepada Sarawak yang melibatkan pembayaran berjumlah RM1.8 bilion dan menjadi contoh pelaksanaan komitmen di bawah MA63.
 
 Perdana Menteri berkata Kerajaan Persekutuan mengiktiraf peranan dan keupayaan Sarawak, namun pada masa sama tidak akan berkompromi dalam soal berkaitan Perlembagaan dan kepentingan nasional Malaysia. -TVS
+
+
+---
+### Abdul Karim cadang Lembaga Pengurusan Penyu Sarawak distruktur semula
+
+*2026-12-17 23:47｜TVS*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-07.23.41.jpeg?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 18 Dis: Lembaga Pengurusan Penyu Sarawak dicadang distruktur semula berikutan kekangan bidang kuasa untuk mengambil tindakan terhadap individu yang mengambil dan menjual telur penyu.
+
+Menteri Pelancongan, Industri Kreatif dan Seni Persembahan Sarawak, Dato Sri Abdul Karim Rahman Hamzah, berkata lembaga itu ketika ini masih bergantung kepada agensi lain dalam melaksanakan penguatkuasaan undang-undang berkaitan pemuliharaan penyu.
+
+“Satu kelemahan yang saya lihat yang tidak ada pada Lembaga Pengurusan Penyu adalah dari segi penguatkuasaan.
+
+“Sekiranya ada individu yang ditangkap mengambil dan menjual telur penyu, pihak lembaga masih terpaksa merujuk kepada badan yang lain,” katanya ketika berucap pada Majlis Apresiasi Lembaga Pengurusan Penyu di sini, malam tadi.
+
+Abdul Karim berkata, beliau mencadangkan supaya satu bengkel diadakan bagi mengkaji semula fungsi dan bidang kuasa lembaga itu, termasuk kemungkinan meletakkan pengurusan penyu di bawah Sarawak Forestry Corporation (SFC).
+
+Katanya, ordinan dan undang-undang berkaitan juga perlu dikaji semula dengan kerjasama Pejabat Peguam Besar Negeri Sarawak bagi memperkukuh aspek penguatkuasaan.
+
+Bagaimanapun, beliau menegaskan cadangan itu bukan bertujuan mengetepikan peranan lembaga berkenaan, sebaliknya memastikan kepakaran dan pengalaman petugas sedia ada terus dimanfaatkan.
+
+Katanya, kebajikan serta hak petugas termasuk gaji perlu dipelihara sekiranya penstrukturan semula itu dilaksanakan.
 
 
 ---
@@ -476,7 +460,7 @@ Perdana Menteri berkata Kerajaan Persekutuan mengiktiraf peranan dan keupayaan S
 
 *2026-12-18 07:01｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T070951.093.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-18T070951.093.jpg?w=1200&ssl=1&quality=75"></div>
 
 （布城18日讯）首相拿督斯里安华表示，砂天然气分配的政策问题已获解决，而国油公司（PETRONAS）与砂石油公司（PETROS）仍在就商业事宜进行谈判。
 

@@ -1,88 +1,116 @@
-### 吉林統戰部長邱江被查　今年已65虎落馬追平紀錄 - 國際
+### 金正日逝世15週年！　金正恩赴太陽宮悼念 - 國際
 
-*2026-12-18 19:50｜華視新聞網*
+*2026-12-18 21:35｜華視新聞網*
 
-吉林統戰部長邱江被查 今年已65虎落馬追平紀錄
+金正日逝世15週年！ 金正恩赴太陽宮悼念
 
-為爭取四連任鋪路的中國國家主席習近平，在今年的打虎力道再加大，最新又公告吉林統戰部長「邱江」和黑龍江雙鴨山原副市長「李世芳」被查，等於年底都還沒到，落馬的高官，就搶先追平去年紀錄，達到65人。
+北韓已故領導人金正日，昨(17)日逝世滿15週年，現任領導人金正恩當天也特地前往平壤的錦繡山太陽宮悼念。
 
-中國反貪打虎不停歇，根據統計今年截至目前，就有65名中央管理幹部，遭到立案調查，提前半個月，追平2025年紀錄。記者說：「中共官媒週三(16日)通報，吉林省委常委統戰部部長邱江，因涉嫌違法違紀被調查。」
+可以看到，穿著黑色西裝的金正恩，在眾多官員陪同下鞠躬致哀，前方還有軍方儀隊高舉巨型花籃；同一天也有大批民眾前往萬壽台獻花。安放金日成和金正日遺體的錦繡山太陽宮，除了2022年以外，金正恩每年忌日都會前來致意；而每逢五、逢十週年，北韓也都會在平壤舉行中央追悼大會。
 
-最新落馬的第65隻老虎，就是曾在雲南任職近30年的邱江，事實上他2025年7月，才轉任吉林省委常委和統戰部長，卻沒料到短短一年後，就被官宣調查。記者說：「此前一天黑龍江省雙鴨山市，原黨組書記副市長李世芳，因涉嫌嚴重違紀違法被官宣調查。」
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-回顧中共今年被打下台的大老虎，從軍方地方到金融體系無一倖免，當中最震撼的莫過於軍方二把手張又俠，和前上海市委書記陳吉寧。期間中央部會和金融高層也接連出事，加上最新被查的邱江，等於累計已有65隻老虎，官宣落馬。
+日本送酵母升空挑戰宇宙釀酒 盼太空啤酒商品化
 
-新加坡理工大學RSIS高級研究員Drew Thompson 說：「因此(中共)軍方官員，普遍面臨很大不安全感，這也帶來心理衝擊，這將影響軍隊士氣，並影響軍官彼此間的信任，而這對解放軍實現設定軍事目標，都有很大的影響。」
+平壤馬拉松中斷多年 傳北韓2027年10月再次舉辦
 
-比一比中共這3年落馬高官，2024年就已經多達58人，2025年又攀升到65人，而今年更是提前在年底前追平紀錄，外媒分析這波擴大整肅，反映出習近平對忠誠度的焦慮，必須透過不斷打虎使政敵害怕，只是當高壓整肅成為常態，也讓中共官場人人自危，陷入多做多錯寧可不做的治理困境。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：中國、吉林、習近平、高官、落馬、打開世界之門
-
-
----
-### 打擊地鐵犯罪！　紐約警局與聯邦單位將起訴累犯 - 國際
-
-*2026-12-18 19:50｜華視新聞網*
+日本新版安保3文書出爐 中國仍是最大戰略挑戰
 
 打擊地鐵犯罪！ 紐約警局與聯邦單位將起訴累犯
 
-紐約地鐵向來就是惡名昭彰，不只有許多人在列車或月台上鬧事，乘客逃票與暴力事件也是屢見不鮮。而為了打擊地鐵亂象，紐約警局與美國聯邦當局16日宣布，將啟動名為安全通道行動的計畫，由聯邦單位對地鐵暴力慣犯提起訴訟。
+共同社：日中關係僵局難解 對美傾斜日益明顯
 
-畫面中咖啡色衣服男子，站在月台上等車，沒想到下一秒，一名男子悄悄走近他，並在列車進站之際，用力將他推下月台。美國記者說：「那是兩年前的跨年夜，喬正要前往參加派對，突然間，有人猛地推了他一把，就在這時，列車駛進了車站。」
+吉林統戰部長邱江被查 今年已65虎落馬追平紀錄
 
-當時這位男子奇蹟生還，但顱骨與四根肋骨嚴重骨折，脾臟也出現破裂，遭推落鐵軌男子說：「只要差一毫米或一毫秒，我就沒命了。」紐約地鐵向來就是惡名昭彰，不只暴力事件層出不窮，乘客逃票的狀況也是屢見不鮮。
+金主愛頻亮相 美媒：金正恩領導權可能由男性子嗣繼承
 
-美國記者說：「用跳的，用鑽的，用爬的，同時兩個一起過的。」甚至還有人打開緊急逃生門，讓後方乘客趁機逃票進入地鐵，面對紐約地鐵種種亂象，紐約警局與聯邦當局16日也宣布，將啟動名為安全通道行動的計畫，由聯邦單位對地鐵犯罪慣犯提起訴訟。
+衛星照片曝光 北韓元山海岸驚見金正恩專屬豪華遊艇
 
-紐約市警察局局長Jessica Tisch說：「過去幾年間，大眾運輸系統內犯罪激增，其背後的原因，在於累犯問題。」紐約市警察局局長同天也宣布，聯邦單位將起訴兩名男子。
+台灣淪晶片走私轉運樞紐？ 美國在台協會AIT電文曝
 
-其中一名男子蘇伯，11月4日在布朗克斯區，一處地鐵站開槍傷人，隨後逃離現場，另一名男子埃文斯，則是在這個月14日，涉嫌在曼哈頓洛克菲勒中心地鐵站內與站外，持鐵鎚攻擊兩名路人，從增派警力，到透過聯邦司法機制追究累犯責任，紐約市與聯邦政府雙管齊下，試圖讓通勤乘客，重新找回安全感。
+金正恩也愛摺疊機！ 北韓「自產自銷」 科技實力曝光？
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+日新「安保3文件」拍板 防衛費用66.3兆日圓
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611233104450.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113567.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113568.jpg"></div>
-
-標籤：美國、犯罪、起訴、紐約、地鐵
+標籤：北韓、平壤、金正日、悼念、金正恩
 
 
 ---
-### 當季最新鮮！　草莓.南瓜.青森蘋果成甜點主角 - 生活
+### 日新「安保3文件」拍板　防衛費用66.3兆日圓 - 國際
 
-*2026-12-18 19:45｜華視新聞網*
+*2026-12-18 21:35｜華視新聞網*
 
-當季最新鮮！ 草莓.南瓜.青森蘋果成甜點主角
+日新「安保3文件」拍板 防衛費用66.3兆日圓
 
-講到秋冬當季蔬果，您第一個會想到什麼呢？有飯店業者選用草莓當做耶誕甜點主角，將草莓大福包裝成雪人造型，不只有顏值，還有一整顆新鮮草莓。另外，號稱為全台最難訂的Buffet，也搶搭日本青森蘋果最佳賞味期，推出多款限時甜點。還有星級飯店將南瓜搭配香料，創造出獨特風味內餡，滿足饕客味蕾。
+日本政府今(18)日提前一年，正式通過新版「安保三文件」，全面因應中國、俄羅斯和北韓的區域威脅。
 
-糖粉不斷飄下，就像紛飛白雪，落在雪人身上，飯店推出耶誕限定甜點，不只造型可愛，餡料也不馬虎，包覆著一整顆草莓大福，一刀切下還能看到新鮮草莓。日系星級飯店西點主廚呂明浩說：「現在正是台灣草莓盛產的時候，我們想說支持當季的食材，那現在的季節，剛好做一個應用。」
+新版文件將中國軍事動向，定位為「前所未有的最大戰略挑戰」，並規劃從明年起、未來五年的防衛費用，拉高到66.3兆日圓，並預計2031年度，安保相關支出將佔GDP約3%。雖然新版文件維持「非核三原則」，不過針對核動力潛艦，日本已明訂要在2027會計年度結束前，就是否引進，展現強化自主防衛的決心。
 
-還有這款巧克力塔，以紅茶費南雪為基底，仿造樹木外觀，搭配耶誕裝飾小物，充滿濃厚過節氣氛。而同樣是塔類甜點，另一間星級飯店，則是選用當季南瓜，橘紅色內餡，特別加入肉桂豆蔻，和薑粉等香料提味，增添香氣層次，有別於一般的南瓜塔，連口感都特別講究。
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-星級飯店西點坊主廚黃彥翰說：「我們這次是用日本的貝貝南瓜，然後也是一樣烤兩個小時，日本(南瓜)的話和美國比起來，美國是比較有口感，那日本的話，它是口感比較細膩，比較滑順。」
+台灣淪晶片走私轉運樞紐？ 美國在台協會AIT電文曝
 
-民眾說：「之前都吃南瓜的鹹食料理比較多，那這一次吃甜食的南瓜料理，覺得滿特別的。」民眾說：「通常可能是去國外，比較容易吃得到，在台灣就比較少(南瓜甜點)，剛好也搭上現在年末耶誕節，好像就有一種在國外過節的感覺。」
+共同社：日中關係僵局難解 對美傾斜日益明顯
 
-一口南瓜派一口冰淇淋，成為絕配搭檔，讓甜點控完全停不下來，而講到秋冬當季蔬果，當然不能錯過蘋果。切丁蘋果下鍋熬煮，均勻裹上焦糖的金黃色澤，放入千層塔皮，呈現濃郁果香和酥脆層次，被喻為全台最難訂的Buffet，這回搭上青森蘋果最佳賞味期，推出限時甜點，將香甜多汁的蘋果，變身成泡芙千層酥提拉米蘇等精緻甜點，各家業者搭配當季新鮮食材，推出期間限定甜點，讓美食控大飽口福。
+吉林統戰部長邱江被查 今年已65虎落馬追平紀錄
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+中國新疆沙漠又驚現 美日戰機.防空系統標靶
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+中灰色地帶施壓 日學者呼籲與盟國合作嚇阻
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113567.jpg"></div>
+打擊地鐵犯罪！ 紐約警局與聯邦單位將起訴累犯
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113564.jpg"></div>
+要求「少女學防衛.家戶備戰7天」 瑞典打造全民防衛
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113563.jpg"></div>
+日本送酵母升空挑戰宇宙釀酒 盼太空啤酒商品化
 
-標籤：美食、蔬果、新鮮
+中國社群po晶片推銷文 輝達擬「只租不賣」防走私
+
+日本新版安保3文書出爐 中國仍是最大戰略挑戰
+
+CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610093087882.jpg"></div>
+
+標籤：日本、軍事、防衛
+
+
+---
+### 台灣淪晶片走私轉運樞紐？　美國在台協會AIT電文曝 - 國際
+
+*2026-12-18 21:05｜華視新聞網*
+
+台灣淪晶片走私轉運樞紐？ 美國在台協會AIT電文曝
+
+美國哥倫比亞廣播公司ＣＢＳ揭露，美國國務院一名派駐台灣官員，半年前透過外交電文提出警告指出，美國商務部未能有效遏止敏感晶片走私到中國，走私活動已經達到產業級規模，台灣也淪為走私轉運中心。手法是透過空殼公司，設置多層中間商偽造文件，而且證據顯示，至少12億美元晶片和其他硬體流入中國，並涉及數十家企業。美國商務部長「盧特尼克」面對國會連番質詢，甚至說對這件事情沒有特別印象。
+
+台灣淪為晶片走私轉運核心嗎，美國CBS揭露，派駐台灣的國務院官員，6個月前的外交電文的警告，指出美國商務部，未能有效遏止敏感晶片，走私至中國，以致走私者膽子愈來愈大，且走私活動，已達系統性和產業級規模，而台灣是走私網絡的核心。
+
+WION主播說：「台灣已起訴九人，涉嫌非法將高階人工智慧AI，伺服器出口至中國。」就在電文發出前18個月間，價值至少12億美元，相當397億台幣的，晶片和其他硬體，透過設在台灣或周邊地區的網絡，利用空殼公司，設置多層中間商，偽造文件等手法，流入中國。
+
+涉及數十家公司，實際規模可能更驚人，官員更懷疑，另有價值數十億元美元的，科技產品被轉運到中國，有消息人士說，美國商務部，沒對這些公司採取行動，商務部長難辭其咎，因晶片監管不力，17日在參議院聽證會，遭嚴厲拷問。
+
+參院銀行委員會主席史考特VS.美國商務部長盧特尼克說：「你對國務院2026年6月，電報稱台灣發生價值超過10億美元，走私活動採取行動，工業與安全局，每天都在打擊走私，我的意思是這是他們的職責，他們就像出口管制的聯邦調查局，對吧，走私確實存在，好吧這些晶片都非常稀有，中國試圖走私這些東西，我們正努力阻止，且我們這方面做得不錯。」
+
+盧特尼克不正面回應，再被追問。參院銀行委員會主席史考特VS.美國商務部長盧特尼克說：「你是否根據2026年6月的資訊，將相關企業新增至實體清單，告訴我2026年6月發生什麼事，我對這時間點沒有特別印象。」
+
+面對所有質疑，盧特尼克表示，走私到中國的事一直都在發生，反覆強調已加強打擊走私力道，至於被問到該如何堵住這漏洞。美國商務部長盧特尼克說：「我們正在研擬一項規定，要求晶片公司在軟體中，加入類似GPS的定位功能，一旦晶片進入中國，會停止運作，規定正在研擬中，我認為一個月內會看到進度。」
+
+不過也有人認為，追蹤技術未必可靠，得有其他措施搭配才行，畢竟中國總是有人在想方設法，獲取高階晶片，鴻海旗下的鴻佰科技，也驚爆內鬼走私，輝達晶片到中國。
+
+財經專家謝金河，在臉書發文指出，這件事會不會波及到鴻海，大家都在看，可能會有更多公司被查出來，還說台灣很多人喜歡說，政治歸政治經濟歸經濟，但並非如此，政治是經濟頭頂上的刀刃，政治選錯邊，經濟利益就沒了，謝金河示警，開始算台灣的帳了。
+
+雲報政經產業研究院副社長柴煥欣說：「輝達的人工智慧伺服器的晶片，無論是H100，或者是說像現在的GB200、GB300，價格大概是落在，一百萬元新台幣，到兩百萬元新台幣之間的區間。」
+
+同一時間，台灣經濟部表示，台美雙方已建立出口管制合作機制，協同打擊不法行為，已有數起案件，進入司法調查程序，然而隨著調查逐步深入，會不會出現，令人意想不到的企業，這場科技走私風暴才要開始。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113338.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112176.jpg&q=75"></div>
+
+標籤：美國、走私、晶片、打開世界之門
 
 
 ---
@@ -101,10 +129,6 @@
 高雄市長陳其邁說：「希望能夠把整個鼓山輪渡站，更加的美麗，成為我們鼓山區到旗津，最重要的一個入口。」回顧鼓山和旗津之間的交通，早期都是靠著竹筏、舢舨，後來逐漸發展成機動渡輪載客，一路走過百年歷史，才有如今的渡輪站樣貌，成為不少遊客來到高雄，安排旗津行程時的重要起點。
 
 陳其邁卸任倒數，熱情的市民朋友也一路跟隨市長行程，把握機會給他簽名，甚至有民眾興奮直呼，摸到邁邁市長的手了，開心得不得了，陳其邁把握最後任期，走訪市政建設，如今輪渡站換上全新面貌，打造港灣新風景。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113549.jpg&q=75"></div>
 
@@ -134,10 +158,6 @@
 
 立委(民)沈伯洋說：「我小孩一直很懷念他們的酪梨牛奶跟草莓牛奶，所以昨天(17日)好不容易，有這樣的一個機會能夠到宜蘭。」在買果汁前沈伯洋也先品嘗了對面的肉羹麵，也吸引不少民眾民眾搶著簽名合影，九合一選舉落幕沈伯洋人氣不減反增，也讓店家跟著沾光人氣、買氣同步升溫。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113547.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113548.jpg"></div>
@@ -166,10 +186,6 @@
 
 攤開目前彰化縣議會席次結構，總席次55席過半門檻28席，其中國民黨占26席民進黨16席，無黨籍10席民眾黨則握有3席，藍綠雙方都沒有單獨過半，面對藍營可能分裂，綠營也表態將會團進團出，手握13席的無黨籍和民眾黨，成為左右戰局的關鍵少數，在各方勢力互相牽制下，25日的彰化議長寶座爭奪戰，不到最後一刻勝負依舊難料。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://www.cts.com.tw/data/images/84/72/19/8d/8472198de72629e0d48c85adb324583f.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110294.jpg"></div>
@@ -195,10 +211,6 @@
 2009年首度參選縣議員就當選，當時曾因涉入賄選導致任期中斷，但2014年捲土重來後，至今已經完成議員5連霸，而白玉如也是彰化縣前議長白鴻森的親戚。
 
 白玉如這次爆出涉嫌詐領助理費，檢調單位接獲情資，前往她的服務處等多處地點搜索，並帶回相關人員訊問，經過複訊檢方認定，白玉如涉犯貪污治罪條例罪嫌重大，向法院聲請羈押禁見，另外有2人以10萬元交保，其餘都被檢方請回，這回涉入刑事案件，白玉如能否如期在12月25日宣誓就職，以及後續是否影響她的議員資格引發關注。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112430.jpg"></div>
 
@@ -227,10 +239,6 @@
 回不了家的手推車，得靠著工作人員，一一巡查收回歸位，熟客還有神祕一招！怎麼去就怎麼回來。消費者說：「我們就從很遠的地方推過來的，就順路啊，順路推過來，因為我們去別的賣場買東西，我們就帶這個啊，那也很重，所以想說，乾脆從那邊推(推車)過來算了，可是再走兩步，就看到有另外一部(推)車。」
 
 美式賣場強調，不會改成「投幣式」推車，免投幣固然省下換零錢麻煩，但容易擋住通道，也可能造成人力負擔，公告都已經寫給你看，人行道禁止停機車，結果停了這麼多推車，不只是特殊景色，若不小心妨礙通行撞到人，當心違法得面臨罰則。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112320.jpg"></div>
 
@@ -302,10 +310,6 @@
 
 地檢署偵查終結，查出雙方根本素不相識，護理師也沒有任何理由挑釁對方，檢方認定林姓駕駛並非單純過失致死，而是涉嫌故意殺人，只是未來無論判得多重，都換不回護理師寶貴的性命，一家人再也無法團圓。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113531.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113529.jpg"></div>
@@ -333,10 +337,6 @@
 記者VS.台東縣議員陳政宗說：「跟委員那邊，你們有討論過相關的案情嗎，(沒有)。」北院18日再開準備程序，釐清快篩輸入過程，這次庭上，除了陳政宗的律師，希望增加報關行資料，作為證據內容，也提出下次開庭，要傳喚張俊傑作證，但這名被檢方認定的核心人物，早已潛逃出境。
 
 張俊傑破壞電子手環逃逸，遭到法院發布通緝，而陳政宗先前在偵查階段認罪，高金素梅則否認犯行，如今關鍵人物張俊傑仍在逃，快篩輸入過程中的分工及責任，是否真的違法有待法院進一步釐清。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094482.jpg"></div>
 
@@ -367,10 +367,6 @@
 2022年的這起台南殺警案，凶嫌一審判死刑，二審卻大逆轉，律師分析雖然凶嫌飲酒，但辨識能力沒有顯著減低，依刑法不得減刑，改判無期的關鍵，在憲法法庭判斷。
 
 律師梁䕒璟說：「因為我們的113年度憲判字第8號的判決裡面，已經有講到了，如果個人的可非難性是可降低的話，那就會影響死刑的判斷，也因此二審的法官改判無期徒刑。」警政署也做出回應，力挺警察同仁，主張依法從嚴究責，期盼檢察機關依法提起上訴，台南雙警命案二審判決，不只各界撻伐，確實讓警界士氣，大受打擊。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113528.jpg&q=1"></div>
 
@@ -405,10 +401,6 @@
 合議庭表示，林信吾經專業精神鑑定，確認罹患酒精使用障礙症，案發前林信吾大量飲酒，精神疾患及酒精作用，對衝動控制能力具有影響TGA酒癮成了逃死關鍵，南高分檢回應，將在收到判決書後提起上訴。
 
 殉職員警凃明誠二姊說：「請問三位承審法官，你們真的知道你們做了什麼事情嗎，這不是寬容，這是對於犯罪的變相縱容。」痛失親人到面對司法判決逆轉，被害家屬悲痛，難以平復，等不到期待中的判決結果，要他們如何承受。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610063086857.jpg"></div>
 
@@ -476,10 +468,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2F55%2Fb4%2Fbe%2F1755b4bed667c7ba414cf82d5b53d01a.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2F8c%2F6a%2F11%2F2c8c6a115017262cc8c8004fffb87ad3.webp&q=70"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2Fcd%2F7d%2Fbc%2F1dcd7dbc5c39ad201fdf8b1e87164643.webp&q=75"></div>
@@ -516,42 +504,6 @@
 
 
 ---
-### 台灣首例本土茲卡病毒！台中男確診住院中　主要活動地點曝光 - 生活
-
-*2026-12-17 14:30｜華視新聞網*
-
-台灣首例本土茲卡病毒！台中男確診住院中 主要活動地點曝光
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa7%2F5f%2Ffe%2F26%2Fa75ffe2683d28afe6c54326c02abf38c.webp&q=75" alt="(圖/資料照片)"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-疾病管制署今(17)日公布國內首例本土茲卡病毒感染症確定病例，為台中市本國籍60多歲男性，於12月11日出現全身痠痛、發燒、咳嗽、喉嚨痛等症狀，就醫後經醫院通報登革熱等傳染病採檢送驗，續經疾管署實驗室檢驗確診茲卡病毒感染症。個案目前住院治療中，同住者及密切接觸者均無症狀。
-
-疾管署指出，個案潛伏期無國外旅遊史，主要活動地點為台中市居住地及太平區咬人狗坑步道，研判為本土病例，感染源待進一步釐清。衛生單位已針對個案居住地及主要活動地周邊環境展開病媒蚊監測、孳生源清除、化學防治、接觸者健康監測及衛教等工作；並於咬人狗坑步道(疫情風險區)各入口設立為期1個月告示牌[至明(2027)年1月17日]，提醒民眾非必要避免前往該區域活動。
-
-中央已由疾管署成立機動防疫隊執行病媒蚊孳生源查核、督導化學防治、成效評估及風險點複查；疾管署林副署長亦將於明(18)日南下台中協助防治工作協調與調度；此外本案將透過防疫一體聯合行動，與環境部環境管理署共同合作，強化環境清消、整頓工作。
-
-疾管署呼籲居住或曾出入疫情風險區之民眾配合相關單位防治工作，落實防蚊措施，如出現發燒、紅疹、關節炎及關節痛等茲卡病毒感染症疑似症狀，請儘速至醫療院所就醫，並告知醫師旅遊活動史。本案社區監測預計至明年1月16日。
-
-疾管署說明，國內今年截至12月16日累計3例確定病例，分別為1例本土病例及2例境外移入病例，其中境外移入個案的感染國家分別為泰國及馬爾地夫各1例。我國自2016年迄今累計確診33例茲卡病毒感染症病例，其中僅1例為本土病例(即本案)、32例為境外移入病例。
-
-疾管署表示，茲卡病毒可透過病媒蚊叮咬或性行為傳染，亦可能經由母嬰垂直傳染，一般成人感染茲卡病毒後症狀輕微，典型的症狀為發燒、紅疹、關節炎及關節痛等，症狀與登革熱相似但較輕微，孕婦感染茲卡病毒後可能導致胎兒小頭畸形或死亡，提醒孕婦及計劃懷孕婦女暫緩前往茲卡病毒流行地區。
-
-民眾如需前往，應做好防蚊措施，如穿著淺色長袖衣褲、皮膚裸露處塗抹政府機關核可的防蚊藥劑、住在有紗窗、紗門或空調的房舍等。自流行地區返國後，無論是否出現疑似症狀，男性在3個月內及女性在2個月內均應使用保險套，採取安全性行為，或避免性行為，男性之性伴侶若為孕婦，則性行為時應戴保險套或避免性行為至性伴侶分娩。另請落實自主防蚊措施至少3週，暫緩捐血至少1個月。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/9d/61/a1/7f/9d61a17fc90854df0ca9731d57ce99b0.webp"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdc%2F6e%2F8f%2F08%2Fdc6e8f0837597ba31592a6665ed4d24e.webp&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113093.jpg"></div>
-
-標籤：蚊子、台中、防蚊、疾管署、茲卡病毒、咬人狗坑
-
-
----
 ### 逆轉！台南殺警案二審改判無期　殉職警大姊當場氣昏 - 社會
 
 *2026-12-18 12:10｜華視新聞網*
@@ -570,15 +522,11 @@
 
 台南高分院二審宣判，林信吾身揹的殺人罪改判無期徒刑，他逃過一死，但被害人家屬全都難以接受，全案還可上訴。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113323.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113303.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113303.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113319.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113319.jpg&q=75"></div>
 
 標籤：台南、二審、殺警案、無期
 
@@ -602,83 +550,49 @@
 
 對此，謝金燕也回應，「加賴這麼恐怖….要不大家把賴都退一退好了 加不到就沒事了」，沒多久，蝦皮官方也現身留言區示警，「姐姐小心！這是新型詐騙！蝦皮官方不會主動要求您加賴，請小心詐騙！」還附上一張圖，寫上「詐騙集團，我抓你」，瞬間笑翻網友。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113234.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113234.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611053097802.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113303.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113303.jpg&q=75"></div>
 
 標籤：詐騙、簡訊、謝金燕、蝦皮
 
 
 ---
-### 暖冬！南投國姓梅花提早2週綻放　花海點綴山頭 - 生活
+### 全台急凍！明晚鋒面通過+冷氣團報到　氣象署曝「10度以下低溫」地區 - 氣象
 
-*2026-12-18 19:45｜華視新聞網*
+*2026-12-18 11:30｜華視新聞網*
 
-暖冬！南投國姓梅花提早2週綻放 花海點綴山頭
+全台急凍！明晚鋒面通過+冷氣團報到 氣象署曝「10度以下低溫」地區
 
-南投國姓鄉的賞梅祕境九份二山，今年梅花比往年提早約兩週綻放，從空中俯瞰，雪白花朵點綴山坡，就像是山頭下了一場雪。梅農觀察，今年開花時間是近四年來最早，各區梅林也呈現接力綻放的景象，預估12月下旬到元旦前後，將迎來最佳賞花期。
+<div align="center"><img src="https://www.cts.com.tw/data/images/fc/cc/d9/e6/fcccd9e68cb838aff7937d2cdbe16f91.webp" alt="(圖/氣象署 提供)"></div><p align="center"><em>(圖/氣象署 提供)</em></p>
 
-透過空拍鏡頭往下看，一整片梅花陸續盛開，雪白的花朵一簇簇點綴在山坡上，遠遠看就像山頭下了一場雪。現場遊客說：「有開了，開了大概一半了，不錯。」現場遊客說：「很好看，很漂亮。」
+冷空氣逐漸移動至台灣附近，中央氣象署指出，鋒面將於明(19)日晚間通過台灣，緊接著後方冷空氣南下，週日(20日)晚間至下週一(21日)清晨是這波冷空氣最低溫時段，中部以北低溫約11至12度，南部及東半部13至16度，澎湖16度，金門10度，馬祖9度。氣象署提醒，空曠地區受到輻射冷卻影響，氣溫可能更低來到10度以下。
 
-這片梅花海，就在南投縣國姓鄉九份二山，這邊海拔約700到1000公尺，是當地重要的青梅產區，每到冬天總會吸引不少遊客上山賞梅，不過今年梅花比往年提早約兩週綻放，讓梅農跟遊客都又驚又喜。
+<div align="center"><img src="https://www.cts.com.tw/data/images/db/7d/b2/66/db7db2667ee6171a03a32069e782047a.webp"></div>
 
-梅農張唯暄說：「今年因為暖冬大家以為會延後，但是很意外的今年的梅花提早開了。」根據梅農近四年觀察，往年梅花盛開時間，大多落在12月底到1月中旬，今年開花時間是近年最早，就連各區梅林的開花情形，也跟往年不太一樣。
+氣象署科長林伯東表示，明日鋒面逐漸接近，部分地區開始轉雨，白天北部、東半部地區及恆春半島有局部短暫陣雨，而其他地區亦有零星短暫陣雨。到了晚上鋒面逐漸通過，台灣各地都有降雨機會，中部以北地區可能出現較大雨勢。
 
-梅農張唯暄說：「它有點分區域，所以目前現階段來看有一些地方，可能花開大概在三成左右，整個區域基本上已經超過五成。」有些梅樹已經開滿白花，有些則還含苞待放，各區梅林呈現接力綻放的景象，梅農預估12月下旬到元旦前後，將進入最佳賞花期。
+<div align="center"><img src="https://www.cts.com.tw/data/images/ed/f3/61/7f/edf3617ff73009a855df30fc8f46d399.webp"></div>
 
-近年梅農加強栽培管理不只青梅產量佳，入冬後雪白花朵開滿枝頭，也讓九份二山成了不少遊客口中的賞梅祕境，今年隨著花期提前，這片藏在山林間的雪白美景，也比往年更早登場。
+而今年入冬最強冷空氣也跟著報到，19日晚間起各地氣溫將明顯下降，到了20日晚間至21日清晨是這波冷空氣最低溫時段，尤其北部、宜蘭地區高溫可能只有14度，低溫來到11至12度；南部及東半部低溫13至16度，澎湖16度，金門10度，馬祖9度。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+氣象署提醒，空曠地區受到輻射冷卻影響，氣溫可能更低，10度以下低溫區域主要落在北部近山區、丘陵地區及北海岸，新北市山區受到降雨影響，白天高溫也可能不超過12度。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/a9/3c/93/d6/a93c93d659f9d44ce4fa1d0e9820a511.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111894.jpg"></div>
+此外，下週一晚間至週二(22日)清晨，雖然高壓已經出海，但受到輻射冷卻影響，新竹、苗栗、台中、彰化、雲林等空曠地區，甚至嘉義，都有可能出現10度以下低溫。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113563.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f0/a4/49/6a/f0a4496a4295c9b9fe888c2edc8ca9c9.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113564.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f2/5f/e4/49/f25fe4495837e5d170225b4b971a1b9b.webp"></div>
 
-標籤：南投、梅花、暖冬
+<div align="center"><img src="https://www.cts.com.tw/data/images/98/c5/be/64/98c5be649aa392277614c46b954cad43.webp"></div>
 
+<div align="center"><img src="https://www.cts.com.tw/data/images/c5/30/6a/27/c5306a2770e1fcbfff9362a6dd75939a.webp"></div>
 
----
-### BIGBANG出道20週年！　媒體展VR.全息投影沉浸體驗 - 娛樂
-
-*2026-12-18 19:40｜華視新聞網*
-
-BIGBANG出道20週年！ 媒體展VR.全息投影沉浸體驗
-
-南韓天團BIGBANG出道20週年，他們的媒體展也來到台北，讓粉絲們可以回顧這20年的點滴。除了照片和影片，還能透過VR眼鏡觀賞，彷彿BIGBANG就在面前，讓粉絲笑稱這真的是偶像在臉上跳舞，而全息投影可以增加互動感、和成員們同框合影。現在許多展覽都會強調「沉浸式體驗」，也有動畫展覽是透過大螢幕、環繞音響或是場景重現，帶來沉浸式體驗，專家也說，除了技術成本變化，有互動性也能讓大家產生連結。
-
-南韓天團BIGBANG，成員們跨越20年的時光，出道以來的點點滴滴，20週年媒體展台北站，讓粉絲們能在展區中，再一次跟著偶像一起重溫經歷，音樂與舞台記憶。
-
-不只視覺和聽覺，展覽結合VR等，帶給粉絲們沉浸式體驗，戴上VR眼鏡BIGBANG彷彿就在面前，還有台北限定的演唱會沉浸場景，互動性超高的全息投影拍照，先練習和歐巴互動，能讓兩人同框留下難忘回憶。
-
-粉絲說：「就很感動，我很喜歡VR，因為粉絲界很流行一句話，就是歐巴在你臉上跳舞，VR這件事呈現了，應該說這個會有多一種，我可以互動的感覺。」不管是明星還是動畫作品，辦展覽少不了打卡區，要讓粉絲拍好拍滿。
-
-但現在不只要拍照打卡，許多展覽主打「沉浸式體驗」，像是即將開始的排球少年，動畫10週年紀念展，展場限定大螢幕環繞音響，讓你彷彿置身動畫當中，感受每一個熱血瞬間，膽大黨海外巡迴首站登台，不只能看到幕後製作故事，還有「沉浸式場景重現」，讓粉絲一秒走進動畫中。
-
-品牌再造學院院長王福闓說：「現在廠商應用這些相關技術，成本是比較便宜的，第二個是，消費者對於這種觀感的體驗刺激愈來愈強烈，不論是看到視覺，或是透過一些設備，AR，VR去增加消費者的連結，產生連結這個時候，其實就會帶動周邊產品的購買，或者是一些對於品牌的忠誠度。」
-
-專家也說沉浸式體驗呈現方式，透過AR或VR技術，或是將故事偶像互動，設計成不同的場景，讓觀眾彷彿「置身其中」，展覽不再只有「看」，多了互動也更有吸引力。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113563.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113564.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113550.jpg&q=75"></div>
-
-標籤：展覽、投影、週年、BIGBANG、VR
+標籤：天氣、冷氣團、低溫、氣溫、氣象
 
 
 ---
@@ -700,15 +614,11 @@ BIGBANG出道20週年！ 媒體展VR.全息投影沉浸體驗
 
 卡西法無臉男龍貓等經典角色，通通都出現在衣服上，日系服飾品牌，再度和吉卜力工作室合作，重現《龍貓》、《神隱少女》等作品，獨有的魅力和世界觀，掀起影迷熱烈討論，各大品牌看準商機，和各種人氣經典IP合作，讓粉絲進入滿滿的回憶殺。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://www.cts.com.tw/data/images/96/79/e1/df/9679e1df407283067810a649ed3bbb5e.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9e%2Fb6%2F8d%2F34%2F9eb68d34854e043a41ce713b4b7b7192.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9e/b6/8d/34/9eb68d34854e043a41ce713b4b7b7192.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609243082461.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609243082461.jpg"></div>
 
 標籤：商品、聯名、寶可夢、初代
 
@@ -740,10 +650,6 @@ BIGBANG出道20週年！ 媒體展VR.全息投影沉浸體驗
 
 未來，國票證券將持續結合企業與各分公司的在地資源，深化對不同族群的關懷與支持，讓「全台愛心列車」不只傳遞年末的溫暖，更逐步累積企業與地區之間互助的關係，實踐國票證券與在地共好的永續價值！
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113549.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113550.jpg&q=75"></div>
@@ -774,15 +680,11 @@ BIGBANG出道20週年！ 媒體展VR.全息投影沉浸體驗
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113604.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113603.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113172.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113159.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113144.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113601.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -824,10 +726,6 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 球芽基金到宜蘭頒獎 董子恩、岳少華鼓舞小球員
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102962.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094334.jpg&q=75"></div>
@@ -853,10 +751,6 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
@@ -944,10 +838,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 【台灣大事件】劉邦友血案 真相未明 真凶未緝｜華視新聞雜誌
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
 
 深耕在地母語教育 翁章梁：要讓孩子們聽懂台語俗諺
@@ -973,10 +863,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 宜蘭縣代理縣長林茂盛說：「從我們腳所踏的土地，到我們呼吸的空氣，那從大海到我們的這一個平原，甚至到高山，都是我們在場館理面，所佈置的相關的內容。」
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
@@ -1008,13 +894,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是盧特尼克這番說詞，當然無法說服民主黨首席議員華倫，她也痛批盧特尼克打擊晶片走私不力，如今還一再推卸責任。民主黨籍聯邦參議員華倫說：「我同意甘迺迪參議員的看法，你似乎已經成為我們國家安全的隱患，我不明白為什麼你還是商務部長。」晶片出口究竟該誰把關該誰負責，川普內閣究責攻防恐怕才剛要開始。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113338.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113229.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113229.jpg&q=75"></div>
 
 標籤：美國國會、晶片、台美、輝達、盧特尼克
 
@@ -1056,10 +938,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 藍委提議每人普發1萬元「石油津貼」 主計長：先以凍漲為主
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
@@ -1089,10 +967,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 不只台灣女孩，還有台灣男孩，像是BTS師弟團CORTIS，CORTIS成員趙雨凡說：「準備好了嗎。」，成員中的趙雨凡，以及&TEAM成員王奕翔，都是來自台灣新北，還有一個團體，讓粉絲等好久，今(5)日下午約4點半，終於走進機場入境大廳，有24個人的大型團tripleS，成員中的許念慈，則是台灣台北人，5位台灣囡仔，這次都隨團回家鄉演出。
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/M6T6mZZbUdk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 

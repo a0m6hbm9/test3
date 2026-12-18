@@ -1,3 +1,43 @@
+### Sara Duterte's ouster: What it means for Philippine politics
+
+*2026-12-18 13:35*
+
+The impeachment of Philippine Vice President Sara Duterte has upended the nation’s 2028 presidential race. But "Dutertismo," the political movement her family has inspired, is far from over. Ana P. Santos reports.
+
+標籤：World
+
+
+---
+### FDA clears cancer blood test, but survival proof is missing
+
+*2026-12-18 13:26*
+
+The US has approved the first blood test that screens dozens of cancers at once. It can find some that have no routine screening, but it misses about two in three. Do experts consider it a breakthrough?
+
+標籤：Health
+
+
+---
+### Germany news: Coalition divided over approach to AfD ban
+
+*2026-12-18 13:05*
+
+Germany's governing coalition showed signs of division over a possible ban on the far-right AfD. The party itself accused its political opponents of trying to sideline it. Follow DW for the latest.
+
+標籤：News
+
+
+---
+### Japan embarks on largest postwar military buildup
+
+*2026-12-18 12:31*
+
+Japan has revamped its security strategy and hiked its defense budget with the government citing "a strong sense of crisis" as prompting the move. The shift will allow Japan to fight in a prolonged regional conflict.
+
+標籤：News
+
+
+---
 ### German states approve commission to explore banning far-right AfD
 
 *2026-12-18 11:19*
@@ -78,17 +118,7 @@ Three people have been arrested, and the rescue chief says hope of finding survi
 
 
 ---
-### Germany news: States vote on AfD ban review
-
-*2026-12-18 08:08*
-
-Germany's federal states have voted on a review of grounds for banning the far-right AfD. Meanwhile, lawmakers have approved compulsory training for military reservists. Follow DW for the latest.
-
-標籤：News
-
-
----
-### A reset of diplomatic ties between the EU and the AES?
+### A reset of diplomatic ties between the EU and the Sahel?
 
 *2026-12-18 06:39*
 
@@ -168,16 +198,6 @@ This week's killing of UN peacekeepers by Israeli troops highlights the need for
 
 
 ---
-### US Congress overrides Trump's veto of Epstein files bill
-
-*2026-12-17 19:15*
-
-The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.
-
-標籤：News
-
-
----
 ### Germany: Former transport minister sentenced for deceiving parliament
 
 *2026-12-17 17:14*
@@ -198,7 +218,7 @@ The expansion of the Trump Route for International Peace and Prosperity could bo
 
 
 ---
-### Peruvians target German energy giant in new climate lawsuit
+### Can Peruvians force a German energy giant to pay for climate risks?
 
 *2026-12-17 15:14*
 
@@ -238,7 +258,7 @@ A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Tho
 
 
 ---
-### Why German cities want drivers to pay more for parking
+### Why your parking spot could soon cost more in Germany
 
 *2026-12-17 08:25*
 
@@ -388,7 +408,7 @@ EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey
 
 
 ---
-### Can flying ever be green?
+### Is green flying a myth or a real possibility
 
 *2026-12-15 10:51*
 
@@ -808,16 +828,6 @@ Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspe
 
 
 ---
-### Germany's AfD becomes first far-right party to lead a state since WWII
-
-*2026-12-08 12:07*
-
-In the second round of voting, Ulrich Siegmund became Germany's first far-right state premier since the Nazis were defeated in 1945. Follow DW.
-
-標籤：News
-
-
----
 ### Soaring prices: Can central banks bring inflation under control?
 
 *2026-12-08 10:52*
@@ -985,13 +995,3 @@ Viewers around the world are watching six Finnish puppies grow up live, around t
 A plan to merge SpaceX and Tesla is reportedly moving toward a potential year-end deadline. Any deal is set to face fierce shareholder opposition and regulatory hurdles — and not just in the US.
 
 標籤：Business
-
-
----
-### Women's Bundesliga struggles ahead of World Cup
-
-*2026-12-03 08:08*
-
-Six months before the tournament in Brazil, the German women's football authority faces a stark reality: just €4.5 million from media rights, dwindling free-to-air coverage, and players leaving for England and France.
-
-標籤：Sports

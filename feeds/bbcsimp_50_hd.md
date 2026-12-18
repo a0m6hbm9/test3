@@ -1,65 +1,3 @@
-### 梁傑財出殯前夕 紐約法官下令釋放15歲女孩
-
-*2026-12-18 02:31｜葛莉絲·愛麗莉·古德溫（Grace Eliza Goodwin）*
-
-該名女孩是梁傑財在紐約市地鐵被毆打致死案件中被起訴的三名青少年之一。
-
-圖像加註文字， 梁傑財將於星期五出殯。
-
-圖像來源， Anadolu via Getty Images
-
-一名15歲少女因涉嫌參與紐約市地鐵列車上殘殺梁傑財（Liang 'Jacky' Jie Cai）的案件而被起訴。法官裁定，這名少女將獲准離開拘留所。
-
-這名少女面臨企圖襲擊、恐嚇及逃票等較輕罪名的指控，而涉及同一案件的另外兩名少年則因被控謀殺罪，繼續被拘留。
-
-42歲的華裔廚師梁傑財於11月25日下班回家途中，據稱遭到三名青少年襲擊，最初在列車上遇襲，其後在月台上再遭攻擊。他於12月4日傷重不治。
-
-這宗命案引發的公憤遠遠超出紐約，促使市政府官員宣布新措施，旨在改善地鐵安全。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pttg8h.jpg.webp&q=75" alt="音頻加註文字， 拆解梁傑財遇襲案新公佈監控畫面"></div><p align="center"><em>音頻加註文字， 拆解梁傑財遇襲案新公佈監控畫面</em></p>
-
-布魯克林家事法庭法官雷米·拉姆瑟—厄舍（Raymi Ramseur-Usher）星期四（12月17日）下令將少女交由母親監護，並要求她在家接受教育。
-
-據全國廣播公司（NBC）報導，法官亦裁定，少女必須接受非牟利組織「好牧人」（Good Shepherd）的監督。如果該組織發現她違反規定，便須向法庭報告。
-
-這名未成年少女的律師星期一（14日）辯稱，她面臨的指控相對輕微，而且不應對梁傑財的死亡負上任何責任，因為她從未離開列車，而致命襲擊發生在月台上。
-
-少女案件的下一次聆訊定於1月11日舉行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe299%2Flive%2F1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg.webp&q=75" alt="在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。"></div><p align="center"><em>在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。</em></p>
-
-另外兩名涉嫌施襲者分別是17歲和13歲的少年，兩人均被控謀殺罪。
-
-17歲的少年已被確認為奈扎亞·加迪斯特（Naizaya Gaddist）。他的律師曾試圖將案件轉交量刑較輕的家事法庭審理，但未能成功，因此他將以成年人身份受審。他已否認控罪。
-
-美國媒體取得的襲擊影片顯示，三名年輕人在布魯克林一列地鐵車廂內與梁傑財發生衝突。梁傑財試圖擊退他們，其後跑到地鐵月台上。
-
-布魯克林地方檢察官辦公室在一份刑事控訴書中指稱，梁傑財來到月台後，17歲少年將他擊倒在地，並拳打他的頭部，而13歲少年則跳起踩踏他的頭部。後者在襲擊發生時年僅12歲。
-
-一名執法人員向《紐約時報》（the New York Times）表示，15歲少女亦曾在列車上用膝蓋撞擊梁傑財，但沒有在地鐵月台上襲擊他。
-
-據哥倫比亞廣播公司（CBS）報導，少女的律師辯稱，作出攻擊行為的「不只是孩子們」，而且「梁先生一次又一次令事態升級」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」</em></p>
-
-梁傑財的表弟吳繼明（Jimmy Wu）形容這名中國移民是「一名勤奮工作的廚師、慈愛的父親、盡責的丈夫，以及有責任感的兒子」。
-
-吳繼明表示，梁傑財每天在餐廳工作11小時維持生計。他向記者透露，表兄於2022年來到美國，並利用空閒時間學習英語。
-
-吳繼明在為梁傑財家人發起的籌款活動中表示：「他端出的每一道菜背後，都是一個為了照顧摯愛的人而不辭勞苦工作的男人。他只是在履行對家庭的責任後，像平常一樣乘車回家，卻因為一宗毫無意義的暴力事件，令他辛苦建立的一切瞬間破碎。」
-
-梁傑財的喪禮將於星期五（18日）在紐約市舉行。
-
-這宗襲擊事件引發公眾及地方領袖廣泛譴責，包括有人要求當局將案件列為仇恨犯罪調查。不過，當局表示，目前沒有證據顯示這是一起仇恨犯罪案件。
-
-紐約市長佐蘭·馬姆達尼（Zohran Mamdani）表示，自梁傑財遇害以來，紐約市警察局每天額外派遣100名警員到地鐵系統執勤。
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
-
-標籤：紐約、美國、華人社區、犯罪、法官、法律、中國、中美關係、族群、種族主義
-
-
----
 ### 「代跑刀」《三角洲行動》：中國玩家以低廉成本聘用非洲年輕玩家
 
 *2026-12-18 01:21｜托尼·韓（Tony Han）*
@@ -83,6 +21,8 @@
 在遊戲中，擁有不同武器和穿戴護甲能帶來實質優勢，但獲取這些裝備非常耗時，而且一旦玩家的角色被擊殺，便很容易失去這些裝備。
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe299%2Flive%2F1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg.webp&q=75" alt="在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。"></div><p align="center"><em>在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。</em></p>
 
@@ -206,11 +146,85 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 
 ---
+### 愛潑斯坦案否決被推翻、盧特尼克質詢 特朗普將面臨的嚴峻挑戰
+
+*2026-12-18 03:31｜更新：2026-12-18 08:45*
+
+美國國會罕見跨黨派反擊，近乎一致推翻特朗普（川普）否決，強制公開更多愛潑斯坦檔案。商務部長盧特尼克也遭兩黨嚴加質詢，凸顯總統權威受不小挑戰。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ptv5qw.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 共和、民主兩黨國會議員發言抨擊特朗普否決愛潑斯坦案。 （英文影片）"></div><p align="center"><em>音頻加註文字， 共和、民主兩黨國會議員發言抨擊特朗普否決愛潑斯坦案。 （英文影片）</em></p>
+
+美國國會罕有發生跨黨派譴責總統場面：參眾兩院推翻了唐納德·特朗普（Donald Trump；川普）對一項法案的否決，該法案要求公開更多與已故性犯罪者傑里·愛潑斯坦（Jeffrey Epstein）相關的檔案。
+
+這次否決權推翻——特朗普第二任期以來的首次——由共和黨主導的眾議院與參議院完成，法案隨即生效成為法律。週四（12月17日）的決議距離特朗普在簽署法案生效期限的最後時刻行使否決權不到一天。
+
+特朗普主張，這項法案會危及愛潑斯坦受害者的隱私，並可能讓美國官員面臨法律「攻擊」。他將這次推翻否決形容為「不令人意外」，而他的司法部長托德·布蘭奇（Todd Blanche）則暗示，可能會提出法律挑戰以阻止法案實施。
+
+推翻總統否決需要參眾兩院皆達三分之二多數支持。不過，這次國會打破了以往投票膠著、爭議激烈的常態，幾乎一致同意決議：眾議院以415票對5票推翻總統否決；參議院以98票對1票推翻否決。
+
+以下是來自BBC北美記者安東尼‧澤克爾（Anthony Zurcher）的分析。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75" alt="水平分隔線"></div><p align="center"><em>水平分隔線</em></p>
+
+此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
+
+唐納德·特朗普剛剛體會到，當國會對他採取對抗態度時是什麼感覺。
+
+近兩年來，參眾兩院的共和黨人一直努力推進這位美國總統的政策議程——減稅、大幅增加移民執法經費，以及批准他的政府官員與司法任命。
+
+與此同時，特朗普的黨友在立法監督上一直輕描淡寫。當政府官員出席國會委員會作證時，他們通常可以指望共和黨多數給予友善接待。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
+在參議院銀行委員會的聽證會上，商務部長霍華德·盧特尼克（Howard Lutnick）——特朗普最親密的朋友與盟友之一——因美國先進電腦晶片出口政策，遭到民主黨與共和黨兩黨議員嚴加詰問。
+
+路易斯安那州共和黨參議員約翰·肯尼迪（John Kennedy）對盧特尼克說：「部長先生，我認為你正在真正傷害美國總統，也正在傷害你的國家。」
+
+當商務部長聲稱特朗普政府其他官員才是負責制定晶片出口政策的人時，委員會最高共和黨人、南卡羅來納州參議員蒂姆·斯科特（Tim Scott）表示，他將傳喚那些官員一併作證。
+
+幾乎在盧特尼克與參議院質詢者交鋒的同時，共和民主兩黨歷史性團結起來，推翻特朗普深夜對一項法案的否決。該法案強制官員公開更多與已故性犯罪者愛潑斯坦相關的政府檔案。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ptws92.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 「沒什麼好隱瞞的」：特朗普在國會推翻對愛潑斯坦法案的否決後首次發表評論（英文影片）"></div><p align="center"><em>音頻加註文字， 「沒什麼好隱瞞的」：特朗普在國會推翻對愛潑斯坦法案的否決後首次發表評論（英文影片）</em></p>
+
+乍看之下，很難從政治角度理解，特朗普為何讓自己陷入如此戲劇性的譴責。這似乎註定會引發對總統動機的質疑，尤其因為他的決定是在最後一刻才做出。
+
+民主黨參議員馬克·沃納（Mark Warner）接受BBC採訪時，被問及他認為特朗普為何否決該法案，他說：「他為什麼要否決？除非他真的害怕那些檔案裡藏著什麼。」
+
+特朗普第二任期還剩兩年，且在11月期中選舉慘敗之後，這本已是他政治權威必然削弱的時刻。他對愛潑斯坦法案的否決，以及國會的反應，可能讓華盛頓權力平衡的轉變變得更加鮮明。
+
+公眾——包括許多特朗普支持者——一直支持進一步公開愛潑斯坦相關檔案，並在民調中表示，他們認為這位名譽掃地的金融家的性犯罪，以及他在聯邦拘留期間自殺的完整故事，尚未浮出水面。
+
+事實上，總統的否決只是短暫拖延了不可避免的結果，同時讓特朗普站在公眾意見的錯誤一邊，疏遠了自己黨內的成員，也讓民主黨在明年1月掌權後，更有動力深入挖掘這場爭議。
+
+週三（16日）晚間於眾議院宣讀的特朗普聲明中，以及週四早上多則 Truth Social 貼文中，他主張新立法侵犯了受害者、聯邦官員以及配合執法調查的證人的憲法權利。
+
+他還說這是浪費政府資源，政治人物應該把注意力轉向更重要的事務，又聲稱愛潑斯坦——其與權貴的關係已廣為人知——是民主黨人，而他自己沒有什麼可隱藏的。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0myjxdq.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 美國愛潑斯坦性侵案：今年2月最新文件涉及英國王室前成員安德魯與富商馬斯克"></div><p align="center"><em>音頻加註文字， 美國愛潑斯坦性侵案：今年2月最新文件涉及英國王室前成員安德魯與富商馬斯克</em></p>
+
+美國總統在 Truth Social 寫道：「這項法案按目前寫法是一場違憲災難，我無法批准它，因為『維護、保護並捍衛美國憲法』是我的莊嚴職責。」
+
+此外，總統與司法部長布蘭奇已承諾將在法庭上對抗該法的任何應用，這可能引發漫長的法律戰。
+
+不過，週四並非特朗普首次遭遇國會反對。他曾試圖阻止2025年的愛潑斯坦檔案公開法案，最終仍簽署成為法律。而本月稍早，AI晶片製造商 Nvidia（輝達／英偉達）負責人黃仁勳儘管獲得特朗普全力支持，仍在參議院遭遇兩黨嚴厲質詢。
+
+然而，這次感覺更像是一場「越獄」。隨著民主黨將在明年1月掌控國會，這可能只是未來情況的一個預告。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ptpx09.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 眾議院宣讀特朗普解釋其深夜否決決定的信件（英文影片）"></div><p align="center"><em>音頻加註文字， 眾議院宣讀特朗普解釋其深夜否決決定的信件（英文影片）</em></p>
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：唐納德·川普（唐納德·特朗普）、美國、Jeffrey Epstein、US Congress、法律、共和黨、犯罪、性暴力、女人、年輕人
+
+
+---
 ### 美國國會通過法案禁售中國汽車至2042年
 
 *2026-12-18 07:22｜更新：2026-12-18 07:24｜謝全恩（Osmond Chia)*
 
 美國國會通過法案，禁止中國汽車進口與銷售至2042年，以保護本土車廠。法案送交給特朗普決定是否簽署生效。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 圖像加註文字， 中國汽車製造商給西方競爭對手施加了巨大壓力。
 
@@ -254,79 +268,73 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 
 ---
-### 愛潑斯坦案否決被推翻、盧特尼克質詢 特朗普將面臨的嚴峻挑戰
+### 梁傑財出殯前夕 紐約法官下令釋放15歲女孩
 
-*2026-12-18 03:31｜更新：2026-12-18 08:45*
+*2026-12-18 02:31｜葛莉絲·愛麗莉·古德溫（Grace Eliza Goodwin）*
 
-美國國會罕見跨黨派反擊，近乎一致推翻特朗普（川普）否決，強制公開更多愛潑斯坦檔案。商務部長盧特尼克也遭兩黨嚴加質詢，凸顯總統權威受不小挑戰。
+該名女孩是梁傑財在紐約市地鐵被毆打致死案件中被起訴的三名青少年之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptv5qw.jpg.webp&q=75" alt="音頻加註文字， 共和、民主兩黨國會議員發言抨擊特朗普否決愛潑斯坦案。 （英文影片）"></div><p align="center"><em>音頻加註文字， 共和、民主兩黨國會議員發言抨擊特朗普否決愛潑斯坦案。 （英文影片）</em></p>
+圖像加註文字， 梁傑財將於星期五出殯。
 
-美國國會罕有發生跨黨派譴責總統場面：參眾兩院推翻了唐納德·特朗普（Donald Trump；川普）對一項法案的否決，該法案要求公開更多與已故性犯罪者傑里·愛潑斯坦（Jeffrey Epstein）相關的檔案。
+圖像來源， Anadolu via Getty Images
 
-這次否決權推翻——特朗普第二任期以來的首次——由共和黨主導的眾議院與參議院完成，法案隨即生效成為法律。週四（12月17日）的決議距離特朗普在簽署法案生效期限的最後時刻行使否決權不到一天。
+一名15歲少女因涉嫌參與紐約市地鐵列車上殘殺梁傑財（Liang 'Jacky' Jie Cai）的案件而被起訴。法官裁定，這名少女將獲准離開拘留所。
 
-特朗普主張，這項法案會危及愛潑斯坦受害者的隱私，並可能讓美國官員面臨法律「攻擊」。他將這次推翻否決形容為「不令人意外」，而他的司法部長托德·布蘭奇（Todd Blanche）則暗示，可能會提出法律挑戰以阻止法案實施。
+這名少女面臨企圖襲擊、恐嚇及逃票等較輕罪名的指控，而涉及同一案件的另外兩名少年則因被控謀殺罪，繼續被拘留。
 
-推翻總統否決需要參眾兩院皆達三分之二多數支持。不過，這次國會打破了以往投票膠著、爭議激烈的常態，幾乎一致同意決議：眾議院以415票對5票推翻總統否決；參議院以98票對1票推翻否決。
+42歲的華裔廚師梁傑財於11月25日下班回家途中，據稱遭到三名青少年襲擊，最初在列車上遇襲，其後在月台上再遭攻擊。他於12月4日傷重不治。
 
-以下是來自BBC北美記者安東尼‧澤克爾（Anthony Zurcher）的分析。
+這宗命案引發的公憤遠遠超出紐約，促使市政府官員宣布新措施，旨在改善地鐵安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75" alt="水平分隔線"></div><p align="center"><em>水平分隔線</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pttg8h.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 拆解梁傑財遇襲案新公佈監控畫面"></div><p align="center"><em>音頻加註文字， 拆解梁傑財遇襲案新公佈監控畫面</em></p>
 
-此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
+布魯克林家事法庭法官雷米·拉姆瑟—厄舍（Raymi Ramseur-Usher）星期四（12月17日）下令將少女交由母親監護，並要求她在家接受教育。
 
-唐納德·特朗普剛剛體會到，當國會對他採取對抗態度時是什麼感覺。
+據全國廣播公司（NBC）報導，法官亦裁定，少女必須接受非牟利組織「好牧人」（Good Shepherd）的監督。如果該組織發現她違反規定，便須向法庭報告。
 
-近兩年來，參眾兩院的共和黨人一直努力推進這位美國總統的政策議程——減稅、大幅增加移民執法經費，以及批准他的政府官員與司法任命。
+這名未成年少女的律師星期一（14日）辯稱，她面臨的指控相對輕微，而且不應對梁傑財的死亡負上任何責任，因為她從未離開列車，而致命襲擊發生在月台上。
 
-與此同時，特朗普的黨友在立法監督上一直輕描淡寫。當政府官員出席國會委員會作證時，他們通常可以指望共和黨多數給予友善接待。
+少女案件的下一次聆訊定於1月11日舉行。
 
-在參議院銀行委員會的聽證會上，商務部長霍華德·盧特尼克（Howard Lutnick）——特朗普最親密的朋友與盟友之一——因美國先進電腦晶片出口政策，遭到民主黨與共和黨兩黨議員嚴加詰問。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
-路易斯安那州共和黨參議員約翰·肯尼迪（John Kennedy）對盧特尼克說：「部長先生，我認為你正在真正傷害美國總統，也正在傷害你的國家。」
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe299%2Flive%2F1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg.webp&q=75" alt="在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。"></div><p align="center"><em>在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。</em></p>
 
-當商務部長聲稱特朗普政府其他官員才是負責制定晶片出口政策的人時，委員會最高共和黨人、南卡羅來納州參議員蒂姆·斯科特（Tim Scott）表示，他將傳喚那些官員一併作證。
+另外兩名涉嫌施襲者分別是17歲和13歲的少年，兩人均被控謀殺罪。
 
-幾乎在盧特尼克與參議院質詢者交鋒的同時，共和民主兩黨歷史性團結起來，推翻特朗普深夜對一項法案的否決。該法案強制官員公開更多與已故性犯罪者愛潑斯坦相關的政府檔案。
+17歲的少年已被確認為奈扎亞·加迪斯特（Naizaya Gaddist）。他的律師曾試圖將案件轉交量刑較輕的家事法庭審理，但未能成功，因此他將以成年人身份受審。他已否認控罪。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptws92.jpg.webp&q=75" alt="音頻加註文字， 「沒什麼好隱瞞的」：特朗普在國會推翻對愛潑斯坦法案的否決後首次發表評論（英文影片）"></div><p align="center"><em>音頻加註文字， 「沒什麼好隱瞞的」：特朗普在國會推翻對愛潑斯坦法案的否決後首次發表評論（英文影片）</em></p>
+美國媒體取得的襲擊影片顯示，三名年輕人在布魯克林一列地鐵車廂內與梁傑財發生衝突。梁傑財試圖擊退他們，其後跑到地鐵月台上。
 
-乍看之下，很難從政治角度理解，特朗普為何讓自己陷入如此戲劇性的譴責。這似乎註定會引發對總統動機的質疑，尤其因為他的決定是在最後一刻才做出。
+布魯克林地方檢察官辦公室在一份刑事控訴書中指稱，梁傑財來到月台後，17歲少年將他擊倒在地，並拳打他的頭部，而13歲少年則跳起踩踏他的頭部。後者在襲擊發生時年僅12歲。
 
-民主黨參議員馬克·沃納（Mark Warner）接受BBC採訪時，被問及他認為特朗普為何否決該法案，他說：「他為什麼要否決？除非他真的害怕那些檔案裡藏著什麼。」
+一名執法人員向《紐約時報》（the New York Times）表示，15歲少女亦曾在列車上用膝蓋撞擊梁傑財，但沒有在地鐵月台上襲擊他。
 
-特朗普第二任期還剩兩年，且在11月期中選舉慘敗之後，這本已是他政治權威必然削弱的時刻。他對愛潑斯坦法案的否決，以及國會的反應，可能讓華盛頓權力平衡的轉變變得更加鮮明。
+據哥倫比亞廣播公司（CBS）報導，少女的律師辯稱，作出攻擊行為的「不只是孩子們」，而且「梁先生一次又一次令事態升級」。
 
-公眾——包括許多特朗普支持者——一直支持進一步公開愛潑斯坦相關檔案，並在民調中表示，他們認為這位名譽掃地的金融家的性犯罪，以及他在聯邦拘留期間自殺的完整故事，尚未浮出水面。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」</em></p>
 
-事實上，總統的否決只是短暫拖延了不可避免的結果，同時讓特朗普站在公眾意見的錯誤一邊，疏遠了自己黨內的成員，也讓民主黨在明年1月掌權後，更有動力深入挖掘這場爭議。
+梁傑財的表弟吳繼明（Jimmy Wu）形容這名中國移民是「一名勤奮工作的廚師、慈愛的父親、盡責的丈夫，以及有責任感的兒子」。
 
-週三（16日）晚間於眾議院宣讀的特朗普聲明中，以及週四早上多則 Truth Social 貼文中，他主張新立法侵犯了受害者、聯邦官員以及配合執法調查的證人的憲法權利。
+吳繼明表示，梁傑財每天在餐廳工作11小時維持生計。他向記者透露，表兄於2022年來到美國，並利用空閒時間學習英語。
 
-他還說這是浪費政府資源，政治人物應該把注意力轉向更重要的事務，又聲稱愛潑斯坦——其與權貴的關係已廣為人知——是民主黨人，而他自己沒有什麼可隱藏的。
+吳繼明在為梁傑財家人發起的籌款活動中表示：「他端出的每一道菜背後，都是一個為了照顧摯愛的人而不辭勞苦工作的男人。他只是在履行對家庭的責任後，像平常一樣乘車回家，卻因為一宗毫無意義的暴力事件，令他辛苦建立的一切瞬間破碎。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0myjxdq.jpg.webp&q=75" alt="音頻加註文字， 美國愛潑斯坦性侵案：今年2月最新文件涉及英國王室前成員安德魯與富商馬斯克"></div><p align="center"><em>音頻加註文字， 美國愛潑斯坦性侵案：今年2月最新文件涉及英國王室前成員安德魯與富商馬斯克</em></p>
+梁傑財的喪禮將於星期五（18日）在紐約市舉行。
 
-美國總統在 Truth Social 寫道：「這項法案按目前寫法是一場違憲災難，我無法批准它，因為『維護、保護並捍衛美國憲法』是我的莊嚴職責。」
+這宗襲擊事件引發公眾及地方領袖廣泛譴責，包括有人要求當局將案件列為仇恨犯罪調查。不過，當局表示，目前沒有證據顯示這是一起仇恨犯罪案件。
 
-此外，總統與司法部長布蘭奇已承諾將在法庭上對抗該法的任何應用，這可能引發漫長的法律戰。
+紐約市長佐蘭·馬姆達尼（Zohran Mamdani）表示，自梁傑財遇害以來，紐約市警察局每天額外派遣100名警員到地鐵系統執勤。
 
-不過，週四並非特朗普首次遭遇國會反對。他曾試圖阻止2025年的愛潑斯坦檔案公開法案，最終仍簽署成為法律。而本月稍早，AI晶片製造商 Nvidia（輝達／英偉達）負責人黃仁勳儘管獲得特朗普全力支持，仍在參議院遭遇兩黨嚴厲質詢。
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
 
-然而，這次感覺更像是一場「越獄」。隨著民主黨將在明年1月掌控國會，這可能只是未來情況的一個預告。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptpx09.jpg.webp&q=75" alt="音頻加註文字， 眾議院宣讀特朗普解釋其深夜否決決定的信件（英文影片）"></div><p align="center"><em>音頻加註文字， 眾議院宣讀特朗普解釋其深夜否決決定的信件（英文影片）</em></p>
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-標籤：唐納德·川普（唐納德·特朗普）、美國、Jeffrey Epstein、US Congress、法律、共和黨、犯罪、性暴力、女人、年輕人
+標籤：紐約、美國、華人社區、犯罪、法官、法律、中國、中美關係、族群、種族主義
 
 
 ---
 ### 美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入
 
-*2026-12-18 09:26｜斯蒂芬妮·赫加蒂（Stephanie Hegarty）*
+*2026-12-18 09:26｜更新：2026-12-18 13:06｜斯蒂芬妮·赫加蒂（Stephanie Hegarty）*
 
 美國人口普查局最新數據顯示，白宮打壓移民的12個月期間，美人口成長率創有紀錄以來最低，出境人數首度超越入境。
 
@@ -347,6 +355,8 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 但是，也有許多經濟學家擔心，人口成長停滯甚至下降，將導致繳稅的勞動人口減少，而社會卻須支撐日益老化的人口結構。
 
 今年的年增人數甚至低於新冠疫情（COVID-19 pandemic）期間的52.2萬人，而疫情期間被視為先前最低紀錄。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 數據顯示，這12個月淨移民大幅下滑，同時全國生育率也持續下降，近20年來尤其明顯。
 
@@ -452,6 +462,8 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 他說：「最重要的是與家人相聚，包括我的兄弟和他的伴侶、侄兒，以及表親。」
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
 尼克表示，他會選擇喝健怡可樂，而在飲食方面，他只有一項原則：「我不會告訴自己甚麼都不能吃，因為這樣反而會令你更想吃。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff23e%2Flive%2F0c0b1e60-f329-11f1-be71-e7f20e05de79.jpg.webp&q=75" alt="一名留著鬍子、穿著灰色上衣的男子直視著鏡頭。"></div><p align="center"><em>一名留著鬍子、穿著灰色上衣的男子直視著鏡頭。</em></p>
@@ -542,7 +554,7 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 
 牌照費金額可以由獨立機構制定，也可以由政府直接決定。在英國，文化大臣會在與BBC協商後決定收費金額。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 為因應逃避繳交牌照費的情況日益增加，部分國家已改革收費方式。
 
@@ -654,6 +666,8 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 
 她說，當她告訴布朗，自己想跟他談談中國之行時，布朗邀請她到他的辦公室，並威脅要殺死她。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
 她寫道：「到了這個時候，我身上已經沾了不少市長的口水。」
 
 她星期三（16日）在 Substack 上撰文表示，布朗已向她發出道歉聲明，而她接受了道歉。
@@ -709,6 +723,8 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 一名熟悉程序的消息人士向BBC證實，這些報導屬實。
 
 消息人士補充，這是回應共和黨眾議員埃莉斯·斯特凡尼克（Elise Stefanik）的提問。她問黃仁勳曾與來自多少國家的女性發生性關係。BBC已聯繫斯特凡尼克辦公室求證。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 據BBC了解，這個問題在現場引起強烈反應，但黃仁勳並未提供太多細節。在場有人推測，他可能不清楚委員會已掌握哪些資訊，因此回答得相當謹慎。
 
@@ -778,6 +794,8 @@ Meta副總裁兼副總法律顧問伊森·戴維斯（Ethan Davis）接受BBC採
 
 美國多位州檢察長也表達類似看法。田納西州檢察長喬納森·斯克梅蒂（Jonathan Skrmetti）說：「這些新保障對全美家庭來說是好消息，但孩子很容易從一個平台跳到另一個平台。」
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
 「所有開發供孩子使用產品的公司，都應被要求達到相同標準。」
 
 Google、TikTok與Snap均未回覆BBC的評論請求。
@@ -837,6 +855,8 @@ Google、TikTok與Snap均未回覆BBC的評論請求。
 過去兩星期的事態發展，至少讓我們明白了一件事：政府一度提出將電視牌照費擴展至串流平台訂戶，卻在遭到強烈反對後擱置方案。這反映不滿聲音並非只來自少數一向反對BBC、但敢於高聲表達意見的人。
 
 還有不少人原本未必特別關注這個問題，但如今被要求認真思考時，也開始懷疑，在娛樂和資訊選擇近乎無限的今天，BBC究竟還有多大價值，以及自己所付的錢是否物有所值。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 這些反對聲音相當響亮。到目前為止，除了政府官員，許多支持BBC的人士卻未有積極站出來，宣揚BBC的價值和重要性。
 
@@ -921,6 +941,8 @@ Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長�
 克拉克說：「突然之間，數學科學的發展速度，已遠遠超出人類理解這些進展的能力。」
 
 競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
 
@@ -1072,7 +1094,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
@@ -1156,7 +1178,7 @@ Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片�
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
@@ -1276,6 +1298,8 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
@@ -1370,7 +1394,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
 
@@ -1452,7 +1476,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1604,7 +1628,7 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 他稱，烏克蘭戰爭「並非入侵」，而是旨在保障當地民眾自決權的行動。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 這番言論引發多名歐洲領導人相繼譴責普京，指俄羅斯是戰事的始作俑者，而普京一人便能結束戰爭。
 
@@ -1814,7 +1838,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
@@ -2020,7 +2044,7 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 美國總統與佛羅里達州的關係可追溯至四十多年前。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 1985年，特朗普買下位於棕櫚灘島的豪華豪宅馬阿拉歌，距離多拉爾約一小時車程。「佛羅里達對特朗普一直很重要。但最初，他的焦點在馬阿拉歌，自第一任期以來，他就把它當作『冬季白宮』。」《邁阿密先驅報》記者克萊爾·赫德爾斯（Claire Heddles）今年3月告訴BBC西語部。
 
@@ -2140,7 +2164,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -2330,7 +2354,7 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75" alt="音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2498,7 +2522,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -2594,7 +2618,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -2692,7 +2716,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -2828,7 +2852,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
@@ -2954,7 +2978,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe299%2Flive%2F1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg.webp&q=75" alt="在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。"></div><p align="center"><em>在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。</em></p>
 
@@ -3084,7 +3108,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
@@ -3146,7 +3170,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 
@@ -3306,7 +3330,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
 
@@ -3384,7 +3408,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 不妨參考有關探討人類對壓力態度的研究，「如果你將焦慮重新詮釋為興奮，你的表現會更好，你也會感到比較良好，」密西根大學研究員、即將就任耶魯大學心理學助理教授的米凱拉·羅德里格斯（Micaela Rodriguez）表示。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75" alt="2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
 重新評估壓力甚至能影響我們的生理：如果我們將焦慮視為一種能量的徵兆，在經歷壓力事件後，心臟將會恢復得更快。
 

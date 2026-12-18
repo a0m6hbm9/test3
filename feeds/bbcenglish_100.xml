@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-18T11:57:00+00:00</updated>
+  <updated>2026-12-18T13:12:29+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,14 +11,14 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Palace statement was 'reasonable', Burnham says</title>
-    <updated>2026-12-18T08:37:28+00:00</updated>
-    <content type="html"><![CDATA[<p>The prime minister says the statement released by Buckingham Palace following his announcement was "very reasonable".
+    <id><![CDATA[https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Why has the King got involved in Burnham's Lords plan?</title>
+    <updated>2026-12-18T13:00:09+00:00</updated>
+    <content type="html"><![CDATA[<p>The prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The prime minister says the statement released by Buckingham Palace following his announcement was "very reasonable".</summary>
-    <published>2026-12-18T08:37:28+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.</summary>
+    <published>2026-12-18T13:00:09+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss]]></id>
@@ -41,14 +41,54 @@
     <published>2026-12-18T02:38:57+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Justin Timberlake tells documentary he was abused as a toddler</title>
+    <updated>2026-12-18T12:49:23+00:00</updated>
+    <content type="html"><![CDATA[<p>A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.</summary>
+    <published>2026-12-18T12:49:23+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss]]></id>
     <title>Ukraine strikes Russian bridge to Crimea, Moscow-installed official says</title>
-    <updated>2026-12-18T10:55:10+00:00</updated>
+    <updated>2026-12-18T13:12:29+00:00</updated>
     <content type="html"><![CDATA[<p>Train services were temporarily suspended following the strikes but the extent of the damage is unclear.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Train services were temporarily suspended following the strikes but the extent of the damage is unclear.</summary>
-    <published>2026-12-18T10:55:10+00:00</published>
+    <published>2026-12-18T13:12:29+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Schoolgirl from viral BBC clip now senior lawyer with an OBE</title>
+    <updated>2026-12-18T12:28:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.</summary>
+    <published>2026-12-18T12:28:24+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Flood of console sales for GTA 6 drives up UK shop sales</title>
+    <updated>2026-12-18T10:28:56+00:00</updated>
+    <content type="html"><![CDATA[<p>Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.</summary>
+    <published>2026-12-18T10:28:56+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>German states back commission to assess possible AfD ban</title>
+    <updated>2026-12-18T12:44:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.</summary>
+    <published>2026-12-18T12:44:35+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss]]></id>
@@ -61,54 +101,14 @@
     <published>2026-12-18T10:22:03+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Why some cyclists run red lights - and what could stop them</title>
-    <updated>2026-12-18T00:01:55+00:00</updated>
-    <content type="html"><![CDATA[<p>What the evidence tell us about how best to tackle it - including a potential role for behavioural science.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Meta loses legal challenge against Ofcom's Online Safety Act fines</title>
+    <updated>2026-12-18T12:26:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>What the evidence tell us about how best to tackle it - including a potential role for behavioural science.</summary>
-    <published>2026-12-18T00:01:55+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Flood of console sales for GTA 6 drives up UK retail activity</title>
-    <updated>2026-12-18T10:28:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.</summary>
-    <published>2026-12-18T10:28:56+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed</title>
-    <updated>2026-12-18T07:48:21+00:00</updated>
-    <content type="html"><![CDATA[<p>Lawyers for the disgraced former Theranos CEO have alleged evidence "central to Holmes' defence" was "suppressed" by prosecutors.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Lawyers for the disgraced former Theranos CEO have alleged evidence "central to Holmes' defence" was "suppressed" by prosecutors.</summary>
-    <published>2026-12-18T07:48:21+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>At least 14 migrants dead as dinghy hits rocks off Italian island</title>
-    <updated>2026-12-18T11:57:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.</summary>
-    <published>2026-12-18T11:57:00+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm9d77zz319xo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Taxi driver accused of spying for Iran to face trial</title>
-    <updated>2026-12-18T11:41:44+00:00</updated>
-    <content type="html"><![CDATA[<p>Rastinifard is originally from Iran but also became a British citizen in 2018.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm9d77zz319xo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Rastinifard is originally from Iran but also became a British citizen in 2018.</summary>
-    <published>2026-12-18T11:41:44+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".</summary>
+    <published>2026-12-18T12:26:05+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cjdx1py4dx2go?at_medium=RSS&at_campaign=rss]]></id>
@@ -121,24 +121,14 @@
     <published>2026-12-18T11:35:17+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>How one AI tool is supercharging hacking</title>
-    <updated>2026-12-18T11:56:13+00:00</updated>
-    <content type="html"><![CDATA[<p>There has been an explosion in hacking in the last two months, hitting services and big brands alike.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Why some cyclists run red lights - and what could stop them</title>
+    <updated>2026-12-18T00:01:55+00:00</updated>
+    <content type="html"><![CDATA[<p>What the evidence tell us about how best to tackle it - including a potential role for behavioural science.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>There has been an explosion in hacking in the last two months, hitting services and big brands alike.</summary>
-    <published>2026-12-18T11:56:13+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?</title>
-    <updated>2026-12-17T18:27:05+00:00</updated>
-    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world over the past seven days?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>How much attention did you pay to what happened in the world over the past seven days?</summary>
-    <published>2026-12-17T18:27:05+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>What the evidence tell us about how best to tackle it - including a potential role for behavioural science.</summary>
+    <published>2026-12-18T00:01:55+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss]]></id>
@@ -151,14 +141,14 @@
     <published>2026-12-18T00:34:48+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero</title>
-    <updated>2026-12-18T00:42:47+00:00</updated>
-    <content type="html"><![CDATA[<p>There are hopes this year's blockbuster productions could mean more jobs in film for young people.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?</title>
+    <updated>2026-12-17T18:27:05+00:00</updated>
+    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world over the past seven days?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>There are hopes this year's blockbuster productions could mean more jobs in film for young people.</summary>
-    <published>2026-12-18T00:42:47+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>How much attention did you pay to what happened in the world over the past seven days?</summary>
+    <published>2026-12-17T18:27:05+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo?at_medium=RSS&at_campaign=rss]]></id>
@@ -171,14 +161,24 @@
     <published>2026-12-18T05:58:59+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Watch: Why is the US population growing at its lowest rate in history?</title>
-    <updated>2026-12-17T22:41:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero</title>
+    <updated>2026-12-18T00:42:47+00:00</updated>
+    <content type="html"><![CDATA[<p>There are hopes this year's blockbuster productions could mean more jobs in film for young people.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.</summary>
-    <published>2026-12-17T22:41:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>There are hopes this year's blockbuster productions could mean more jobs in film for young people.</summary>
+    <published>2026-12-18T00:42:47+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>How one AI tool is supercharging hacking</title>
+    <updated>2026-12-18T11:56:13+00:00</updated>
+    <content type="html"><![CDATA[<p>There has been an explosion in hacking in the last two months, hitting services and big brands alike.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>There has been an explosion in hacking in the last two months, hitting services and big brands alike.</summary>
+    <published>2026-12-18T11:56:13+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss]]></id>
@@ -201,6 +201,36 @@
     <published>2026-12-18T11:00:29+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Cartel of building firms overcharged for schools and hospitals, regulator says</title>
+    <updated>2026-12-18T12:20:42+00:00</updated>
+    <content type="html"><![CDATA[<p>An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.</summary>
+    <published>2026-12-18T12:20:42+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>At least 14 migrants dead as dinghy hits rocks off Italian island</title>
+    <updated>2026-12-18T11:57:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.</summary>
+    <published>2026-12-18T11:57:00+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm9d77zz319xo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Taxi driver accused of spying for Iran to face trial</title>
+    <updated>2026-12-18T11:41:44+00:00</updated>
+    <content type="html"><![CDATA[<p>Rastinifard is originally from Iran but also became a British citizen in 2018.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm9d77zz319xo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Rastinifard is originally from Iran but also became a British citizen in 2018.</summary>
+    <published>2026-12-18T11:41:44+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqm2554vnlgzo?at_medium=RSS&at_campaign=rss]]></id>
     <title>US politicians pressure PM on details of a potential united Ireland vote</title>
     <updated>2026-12-18T11:25:09+00:00</updated>
@@ -211,26 +241,6 @@
     <published>2026-12-18T11:25:09+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm8e08nerdz7o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Drivers risking lives for online views at illegal street races and car meets, police warn</title>
-    <updated>2026-12-18T06:04:01+00:00</updated>
-    <content type="html"><![CDATA[<p>Car meets where people take huge risks can have lethal consequences. The police say they must be stopped.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm8e08nerdz7o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Car meets where people take huge risks can have lethal consequences. The police say they must be stopped.</summary>
-    <published>2026-12-18T06:04:01+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck62ppp9w4evo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Kanye West settles lawsuit over house music sample on Donda 2</title>
-    <updated>2026-12-18T11:17:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The rapper, now known as Ye, had been accused of using a 1980s house track without permission.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck62ppp9w4evo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The rapper, now known as Ye, had been accused of using a 1980s house track without permission.</summary>
-    <published>2026-12-18T11:17:04+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss]]></id>
     <title>Anthropic unveils hundreds of potential biological AI discoveries</title>
     <updated>2026-12-18T07:06:04+00:00</updated>
@@ -239,16 +249,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The tech giant is offering scientists up to $100m in grants to investigate its findings.</summary>
     <published>2026-12-18T07:06:04+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwnv44l877q6o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Chloe Mitchell's killer was among NI's most dangerous sex offenders</title>
-    <updated>2026-12-18T10:59:25+00:00</updated>
-    <content type="html"><![CDATA[<p>Brandon Rainey, who was found guilty of murder on Thursday, had a history of violent sexual offending.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwnv44l877q6o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Brandon Rainey, who was found guilty of murder on Thursday, had a history of violent sexual offending.</summary>
-    <published>2026-12-18T10:59:25+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss]]></id>
@@ -301,16 +301,6 @@
     <published>2026-12-18T11:52:33+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Ferrari fire head of track engineering Togninalli</title>
-    <updated>2026-12-18T10:23:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Ferrari fire Matteo Togninalli from his position as head of track engineering.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Ferrari fire Matteo Togninalli from his position as head of track engineering.</summary>
-    <published>2026-12-18T10:23:24+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss]]></id>
     <title>The vulnerability of Liverpool's new cult hero</title>
     <updated>2026-12-18T09:15:33+00:00</updated>
@@ -321,14 +311,24 @@
     <published>2026-12-18T09:15:33+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Brazil striker Endrick wants to leave Real Madrid</title>
-    <updated>2026-12-18T08:02:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Striker Endrick, who has started only two game for Real Madrid this season, says: "I hope to leave in January or late December so I can play again."
+    <id><![CDATA[https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Ferrari fire head of track engineering Togninalli</title>
+    <updated>2026-12-18T10:23:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Ferrari fire Matteo Togninalli from his position as head of track engineering.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Striker Endrick, who has started only two game for Real Madrid this season, says: "I hope to leave in January or late December so I can play again."</summary>
-    <published>2026-12-18T08:02:40+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Ferrari fire Matteo Togninalli from his position as head of track engineering.</summary>
+    <published>2026-12-18T10:23:24+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Arsenal to face PSG in Champions League play-off</title>
+    <updated>2026-12-18T12:57:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.</summary>
+    <published>2026-12-18T12:57:18+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o?at_medium=RSS&at_campaign=rss]]></id>
@@ -339,15 +339,5 @@
     <link href="https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The San Jose Sharks say it is "regrettable" that rapper Tekashi 6ix9ine, who has a criminal record, visited their locker room after a game.</summary>
     <published>2026-12-18T10:53:31+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>'Bring on relegation' - why some Man Utd fans want the drop</title>
-    <updated>2026-12-18T08:13:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?</summary>
-    <published>2026-12-18T08:13:49+00:00</published>
   </entry>
 </feed>

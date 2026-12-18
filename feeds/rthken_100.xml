@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-18T19:35:00+08:00</updated>
+  <updated>2026-12-18T20:50:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -11,15 +11,37 @@
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882076-20261218.htm</id>
+    <title>Evening News on TV32 - Dec 18</title>
+    <updated>2026-12-18T20:50:00+08:00</updated>
+    <content type="html"><![CDATA[<p><font my="my"><b>Top stories for Friday, Dec 18, 2026</b>&l...
+</p>
+<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p><a href="#" </a> <a href="#" </a>
+</p>
+<p>Evening News on TV32 - Dec 18
+</p>
+<p>2026-12-18 HKT 20:50
+</p>
+<p>- The Hong Kong Association of Banks pauses online services after detecting abnormal activity. - YouTube sensation IShowSpeed greets fans during a whirlwind tour of Hong Kong. - US Congress overrides Donald Trump's veto of a bill to release more Epstein files.
+</p>
+<p>Top stories for Friday, Dec 18, 2026
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882076-20261218.htm"/>
+    <summary><![CDATA[<font style="font-size:110%" my="my"><b>Top stories for Friday, Dec 18, 2026</b>&l...]]></summary>
+    <published>2026-12-18T20:50:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882075-20261218.htm</id>
-    <title>China speaks out against new Japan security strategy</title>
-    <updated>2026-12-18T19:35:00+08:00</updated>
+    <title>China speaks out against new Japan military strategy</title>
+    <updated>2026-12-18T13:53:27.825926+00:00</updated>
     <author>
       <name>Edmond Fong</name>
     </author>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
-<p>China speaks out against new Japan security strategy
+<p>China speaks out against new Japan military strategy
 </p>
 <p>2026-12-18 HKT 19:35
 </p>
@@ -258,14 +280,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882028-20261218.htm</id>
     <title>JPMorgan racing for AI quantum of solace by July</title>
-    <updated>2026-12-18T12:24:40.911209+00:00</updated>
+    <updated>2026-12-18T13:53:27.825926+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>JPMorgan racing for AI quantum of solace by July
 </p>
 <p>2026-12-18 HKT 13:57
 </p>
-<p align="center"><img alt="Jamie Dimon has told CEOs of other banks that JPMorgan Chase is racing to approach post-quantum encryption by July 1. File photo: Reuters" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882028_1_20261218131456.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="Jamie Dimon has told CEOs of other banks that JPMorgan Chase is racing to approach post-quantum encryption by July 1. File photo: Reuters" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882028_1_20261218131456.jpg&q=75"/>
 </p>
 <p>Jamie Dimon has told CEOs of other banks that JPMorgan Chase is racing to approach post-quantum encryption by July 1. File photo: Reuters
 </p>
@@ -302,7 +324,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882022-20261218.htm</id>
     <title>AI fear as Tsinghua postdoc beats encryption puzzle</title>
-    <updated>2026-12-18T12:24:40.911209+00:00</updated>
+    <updated>2026-12-18T13:53:27.825926+00:00</updated>
     <author>
       <name>Robert Yeap</name>
     </author>
@@ -314,7 +336,7 @@
 </p>
 <p>2026-12-18 HKT 13:01
 </p>
-<p align="center"><img alt="GPT‑6.3 Astra, the Tsinghua researcher says, needed just 10 hours to come up with a new algorithm for an encryption algebra puzzle. File photo: Reuters" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882022_1_20261218123956.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="GPT‑6.3 Astra, the Tsinghua researcher says, needed just 10 hours to come up with a new algorithm for an encryption algebra puzzle. File photo: Reuters" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882022_1_20261218123956.jpg&q=75"/>
 </p>
 <p>GPT‑6.3 Astra, the Tsinghua researcher says, needed just 10 hours to come up with a new algorithm for an encryption algebra puzzle. File photo: Reuters
 </p>
@@ -329,14 +351,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882006-20261218.htm</id>
     <title>Action stations as MTR on track for Hung Shui Kiu</title>
-    <updated>2026-12-18T12:24:40.911209+00:00</updated>
+    <updated>2026-12-18T13:53:27.825926+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>Action stations as MTR on track for Hung Shui Kiu
 </p>
 <p>2026-12-18 HKT 12:31
 </p>
-<p align="center"><img alt="Workers assemble one of the modules at the site of the future Hung Shui Kiu Station as a Tuen Ma Line train runs through. Photo courtesy of MTR" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882006_1_20261218115608.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="Workers assemble one of the modules at the site of the future Hung Shui Kiu Station as a Tuen Ma Line train runs through. Photo courtesy of MTR" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882006_1_20261218115608.jpg&q=75"/>
 </p>
 <p>Workers assemble one of the modules at the site of the future Hung Shui Kiu Station as a Tuen Ma Line train runs through. Photo courtesy of MTR
 </p>
@@ -351,14 +373,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882012-20261218.htm</id>
     <title>Bank of Japan hikes rates to 31-year high</title>
-    <updated>2026-12-18T12:24:40.911209+00:00</updated>
+    <updated>2026-12-18T13:53:27.825926+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>Bank of Japan hikes rates to 31-year high
 </p>
 <p>2026-12-18 HKT 12:16
 </p>
-<p align="center"><img alt="Bank of Japan governor Kazuo Ueda is likely to signal that more rate hikes are to come next year. File photo: Reuters" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882012_1_20261218113936.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="Bank of Japan governor Kazuo Ueda is likely to signal that more rate hikes are to come next year. File photo: Reuters" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882012_1_20261218113936.jpg&q=75"/>
 </p>
 <p>Bank of Japan governor Kazuo Ueda is likely to signal that more rate hikes are to come next year. File photo: Reuters
 </p>
@@ -373,14 +395,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1881966-20261218.htm</id>
     <title>Eisenkot, Zelensky agree to meet 'soon' in phone call</title>
-    <updated>2026-12-18T12:24:40.911209+00:00</updated>
+    <updated>2026-12-18T13:53:27.825926+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>Eisenkot, Zelensky agree to meet 'soon' in phone call
 </p>
 <p>2026-12-18 HKT 11:42
 </p>
-<p align="center"><img alt="Gadi Eisenkot also held calls with the leaders of Italy, Greece and Cyprus, amid signs of a diplomatic opening up following Benjamin Netanyahu's divisive tenure. Photo: Reuters" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881966_1_20261218044122.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="Gadi Eisenkot also held calls with the leaders of Italy, Greece and Cyprus, amid signs of a diplomatic opening up following Benjamin Netanyahu's divisive tenure. Photo: Reuters" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881966_1_20261218044122.jpg&q=75"/>
 </p>
 <p>Gadi Eisenkot also held calls with the leaders of Italy, Greece and Cyprus, amid signs of a diplomatic opening up following Benjamin Netanyahu's divisive tenure. Photo: Reuters
 </p>
@@ -395,14 +417,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1881982-20261218.htm</id>
     <title>Netflix wins US$4bn rights to 2030, 2034 World Cups</title>
-    <updated>2026-12-18T12:24:40.911209+00:00</updated>
+    <updated>2026-12-18T13:53:27.825926+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>Netflix wins US$4bn rights to 2030, 2034 World Cups
 </p>
 <p>2026-12-18 HKT 11:19
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881982_1_20261218073523.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881982_1_20261218073523.jpg&q=75"/>
 </p>
 <p align="center"><em>Fifa President Gianni Infantino hailed Netflix's deal for exclusive rights to the 2030 and 2034 men's World Cups a "landmark agreement". Photo: Reuters</em>
 </p>
@@ -419,14 +441,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882003-20261218.htm</id>
     <title>HK rises amid Micron concern for potential Santa rally</title>
-    <updated>2026-12-18T12:24:40.911209+00:00</updated>
+    <updated>2026-12-18T13:53:27.825926+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>HK rises amid Micron concern for potential Santa rally
 </p>
 <p>2026-12-18 HKT 10:51
 </p>
-<p align="center"><img alt="The Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043 in Hong Kong on Friday. File photo: Reuters" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882003_1_20261218103400.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="The Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043 in Hong Kong on Friday. File photo: Reuters" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882003_1_20261218103400.jpg&q=75"/>
 </p>
 <p>The Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043 in Hong Kong on Friday. File photo: Reuters
 </p>
@@ -441,7 +463,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882002-20261218.htm</id>
     <title>'Jewish Australians still at risk after Bondi attacks'</title>
-    <updated>2026-12-18T12:24:40.911209+00:00</updated>
+    <updated>2026-12-18T13:53:27.825926+00:00</updated>
     <content type="html"><![CDATA[<p>An inquiry into last year's Bondi shootings cleared intelligence agencies from blame on Friday but said that Jewish...
 </p>
 <p><a href="#top"> <span></span> </a> added by RTHK
@@ -450,7 +472,7 @@
 </p>
 <p>2026-12-18 HKT 10:23
 </p>
-<p align="center"><img alt="An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882002_1_20261218100845.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882002_1_20261218100845.jpg&q=75"/>
 </p>
 <p>An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters
 </p>
@@ -2222,29 +2244,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1881618-20261215.htm"/>
     <summary>A survey by one of the largest trade unions in Hong Kong on Tuesday recommended an average pay rise of at least four per...</summary>
     <published>2026-12-15T16:58:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1881617-20261215.htm</id>
-    <title>Kwong Kau appeals against murder conviction</title>
-    <updated>2026-12-17T16:36:07.784997+00:00</updated>
-    <content type="html"><![CDATA[<p>Abby Choi’s former father-in-law has appealed against his murder conviction. Kwong Kau, along with Choi’s ex...
-</p>
-<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>Kwong Kau appeals against murder conviction
-</p>
-<p>2026-12-15 HKT 16:45
-</p>
-<p align="center"><img alt="The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881617_1_20261215162400.jpg&q=75"/>
-</p>
-<p>The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK
-</p>
-<p>Abby Choi’s former father-in-law has appealed against his murder conviction. Kwong Kau, along with Choi’s ex-husband Alex and former brother-in-law Anthony, were sentenced to life imprisonment after they were found guilty of murdering the social influencer in 2023 by an eight-member jury at the High Court earlier this month. His two sons have not filed an appeal. The trio were also jailed for preventing the lawful burial of Choi's body, served concurrently with the life sentences. Meanwhile, in handing down the reasons for granting legal aid for the three defendants ahead of the trial, judge Judianna Barnes noted the proceedings – which were scheduled to last 45 days – would have taken much longer if they were unrepresented. “The three defendants are clearly laymen who can hardly be expected to embark on their defence properly,” the judge wrote. “There are procedural matters which are complicated and beyond the grasp of these defendants.”
-</p>
-<p>Edited by Edmond Fong
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1881617-20261215.htm"/>
-    <summary>Abby Choi’s former father-in-law has appealed against his murder conviction. Kwong Kau, along with Choi’s ex...</summary>
-    <published>2026-12-15T16:45:00+08:00</published>
   </entry>
 </feed>

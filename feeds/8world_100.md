@@ -1,3 +1,177 @@
+### 斥逾5亿买丹戎巴葛43间店屋 8M创最大宗受保留店屋交易
+
+*2026-12-18 18:57｜8world*
+
+摘要：本地房地产投资公司8M房地产斥资超过5亿元，收购丹戎巴葛和达士敦一带的43间受保留店屋，以涉及店屋数量来看是写下了我国历来最大一宗受保留店屋收购交易。
+
+公司计划与现有和新租户合作，在保留历史建筑特色的同时，引进新的商业和文化活动，为街区注入新活力。
+
+配合明年的新加坡艺术周，公司也计划与本地创意团队合作，通过艺术装置、壁画和互动体验等活动，将后巷打造成创意空间。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_185645.png?w=800&ssl=1&quality=75" alt="位于丹戎巴葛路38号的店屋，是8M房地产在这宗5亿元交易中收购的房地产之一。（图：8M房地产）"></div>
+
+位于丹戎巴葛路38号的店屋，是8M房地产在这宗5亿元交易中收购的房地产之一。（图：8M房地产）
+
+本地房地产投资公司8M房地产斥资超过5亿元，收购丹戎巴葛和达士敦一带的43间受保留店屋，以涉及店屋数量来看是写下了我国历来最大一宗受保留店屋收购交易。
+
+根据房地产网站Stacked Homes报道，这批店屋由房地产投资公司Arcc Holdings出售，分布在达士敦路（Duxton Road）、达士敦山（Duxton Hill）和道拉实街（Tras Street）。
+
+这并非两家公司首次进行交易。8M房地产曾在2019年斥资约8000万元，向Arcc Holdings收购丹戎巴葛路六间店屋。
+
+8M房地产总裁Jocelyn Hao表示，公司花了近八个月评估这项收购。这批房地产兼具规模、地理位置和历史特色的优势，让公司能够更全面地规划和发展当地街区。
+
+Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去。公司希望保留并加强当地多元化的商业特色，而不是让区内的商业活动显得千篇一律。
+
+丹戎巴葛和达士敦山一带目前汇集餐饮业者、精品酒店、创意工作室和专业服务公司等。
+
+標籤：丹戎巴葛、tanjong pagar、受保留店屋、conservation shophouses、达士敦、duxton
+
+
+---
+### 外资撤出旅游业放缓 泰铢跌至20个月新低
+
+*2026-12-18 20:33｜8world*
+
+外资撤出泰国股市，加上旅游业放缓，导致泰铢汇率承压，跌至20个月新低。中国游客减少、外国资金撤离泰国股市，加上美泰货币政策走向不同，泰铢兑美元汇率持续承压，创下20个月新低。彭博社报道，泰铢近期跌势加剧，今天（18日）一度下滑0.3%，至1美元兑34.159泰铢，刷新2025年4月以来的20个月最低纪录，在亚洲主要货币中表现垫底。今年迄今，泰铢累计跌幅已超过7%。本季内外资撤走逾9亿美元中国游客因安全题减少赴泰，影响当地旅游收入及外汇流入。此外，外资持续减持泰股，单是本季度就撤走约9亿零940万美元（约11亿8300万新元），加剧泰铢的贬值压力。新加坡华侨银行外汇策略师黄经隆（Christopher Wong）指出，旅游业复苏步伐不稳定，尤其是近期中国游客人数增速放缓，可能削弱旅游旺季为泰铢带来的支撑。与此同时，外资流出、金价走软及美国和泰铢的利率差距，也不利于泰铢表现。货币政策方面，美国联邦储备局预计将进一步加息，泰国央行则倾向维持现有利率，令两国利差可能继续扩大。泰国央行总裁维泰（Vitai Ratanakorn）本月早些时候表示，当局将继续采取宽松货币政策扶持经济，同时希望汇率维持在有利于出口的水平。请外资撤出旅游业放缓 泰铢跌至20个月新低外资撤出泰国股市，加上旅游业放缓，导致泰铢汇率承压，跌至20个月新低。中国游客减少、外国资金撤离泰国股市，加上美泰货币政策走向不同，泰铢兑美元汇率持续承压，创下20个月新低。彭博社报道，泰铢近期跌势加剧，今天（18日）一度下滑0.3%，至1美元兑34.159泰铢，刷新2025年4月以来的20个月最低纪录，在亚洲主要货币中表现垫底。今年迄今，泰铢累计跌幅已超过7%。新元兑泰铢今天也走强，从早盘26.14一路探高到26.27泰铢，目前约处于26.26水平。本季内外资撤走逾9亿美元中国游客因安全题减少赴泰，影响当地旅游收入及外汇流入。此外，外资持续减持泰股，单是本季度就撤走约9亿零940万美元（约11亿8300万新元），加剧泰铢的贬值压力。新加坡华侨银行外汇策略师黄经隆（Christopher Wong）指出，旅游业复苏步伐不稳定，尤其是近期中国游客人数增速放缓，可能削弱旅游旺季为泰铢带来的支撑。与此同时，外资流出、金价走软及美国和泰铢的利率差距，也不利于泰铢表现。货币政策方面，美国联邦储备局预计将进一步加息，泰国央行则倾向维持现有利率，令两国利差可能继续扩大。泰国央行总裁维泰（Vitai Ratanakorn）本月早些时候表示，当局将继续采取宽松货币政策扶持经济，同时希望汇率维持在有利于出口的水平。
+
+摘要：泰铢兑美元18日跌至1美元兑34.159泰铢，创20个月新低；今年累计跌幅逾7%。
+
+外资本季从泰股撤走约9亿940万美元，中国游客减少也削弱旅游收入和外汇流入。
+
+美联储预计继续加息、泰国央行倾向维持利率，利差可能扩大，进一步压抑泰铢表现。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/istock-2300345891.jpg?w=800&ssl=1&quality=65" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+外资撤出泰国股市，加上旅游业放缓，导致泰铢汇率承压，跌至20个月新低。
+
+中国游客减少、外国资金撤离泰国股市，加上美泰货币政策走向不同，泰铢兑美元汇率持续承压，创下20个月新低。
+
+彭博社报道，泰铢近期跌势加剧，今天（18日）一度下滑0.3%，至1美元兑34.159泰铢，刷新2025年4月以来的20个月最低纪录，在亚洲主要货币中表现垫底。
+
+中国游客因安全题减少赴泰，影响当地旅游收入及外汇流入。此外，外资持续减持泰股，单是本季度就撤走约9亿零940万美元（约11亿8300万新元），加剧泰铢的贬值压力。
+
+新加坡华侨银行外汇策略师黄经隆（Christopher Wong）指出，旅游业复苏步伐不稳定，尤其是近期中国游客人数增速放缓，可能削弱旅游旺季为泰铢带来的支撑。与此同时，外资流出、金价走软及美国和泰铢的利率差距，也不利于泰铢表现。
+
+货币政策方面，美国联邦储备局预计将进一步加息，泰国央行则倾向维持现有利率，令两国利差可能继续扩大。
+
+泰国央行总裁维泰（Vitai Ratanakorn）本月早些时候表示，当局将继续采取宽松货币政策扶持经济，同时希望汇率维持在有利于出口的水平。
+
+请外资撤出旅游业放缓 泰铢跌至20个月新低
+
+新元兑泰铢今天也走强，从早盘26.14一路探高到26.27泰铢，目前约处于26.26水平。
+
+泰国央行总裁维泰（ Vitai Ratanakorn ）本月早些时候表示，当局将继续采取宽松货币政策扶持经济，同时希望汇率维持在有利于出口的水平。
+
+標籤：泰铢、Thai Baht、currency、下跌、旅游业、美元
+
+
+---
+### IB成绩放榜 我国考生平均考获38.3分领先全球29.8分
+
+*2026-12-18 17:56｜8world*
+
+摘要：我国共有2794名考生领取IB考试成绩，比去年增加14%。专业文凭课程考生平均考获38.3分，比全球平均成绩高出8.5分。
+
+更多学生运动员选择延长IB课程修读年限，以兼顾学业和体育事业。新加坡体育学校今年只有14名学生运动员毕业，是开办IB课程以来人数最少的一届。
+
+新加坡艺术学院（SOTA）今年共有167名学生完成IB课程，整体及格率达100%，超过半数专业文凭课程考试的学生考获38分或以上。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/ib_results_ssp_pt_2.jpeg?w=800&ssl=1&quality=75" alt="国际文凭高中课程会考成绩今天（18日）放榜，我国共有2794名考生。"></div>
+
+国际文凭高中课程会考成绩今天（18日）放榜，我国共有2794名考生。
+
+国际文凭高中课程（International Baccalaureate）考试成绩今天（18日）放榜，我国共有2794名考生领取成绩，其中专业文凭课程平均考获38.3分，比全球平均成绩的29.8分高出8.5分。
+
+国际文凭组织昨天（17日）公布成绩，我国今年共有2794名考生获得11月举行的IB专业文凭课程（Diploma Programme）和职业教育证书课程（Career-related Programme）考试成绩，人数比去年多了14%。
+
+我国专业文凭课程考试成绩的平均分数虽然比去年微跌了0.1分，但仍远高于全球平均水平。本地考生的及格率则达96.8%。
+
+全球今年共有超过2万3700名考生获得这两项课程的成绩，比去年增加约8.2%。
+
+我国目前共有29所学校开办IB专业文凭课程，另有三所学校开办职业教育证书课程。
+
+新加坡体育学校今年共有14名学生运动员完成IB专业文凭课程，是校方自2014年开办这项课程以来，人数最少的一届毕业生。
+
+这主要是因为更多学生运动员选择延长修读年限，以兼顾学业和体育事业。
+
+去年开始修读IB课程的24名学生运动员当中，有14人获准将修读年限从两年延长至三年。他们都曾代表我国参加国际赛事，其中五人还参加了今年的亚运会。
+
+其中一名毕业生Nina Joseph是英式篮球员。她当初选择修读IB课程，是希望能在学业和体育事业。不料，去年他的竞技状态正逐步提升时，却因前十字韧带受伤而须接受手术，险些打乱她的计划。
+
+伤患加上学生负担，让她承受不小的心里压力。所幸，在老师的关怀与支持下，她逐渐走出低谷。
+
+她说：“老师们都非常体谅我，他们会录下课堂教学内容，也经常询问我是否需要额外的帮助。正是有了这些支持，我才能更顺利地走出那段低谷期。”
+
+新加坡体育学校今年有超过六成的学生考获38分或以上，Nina也是其中之一。
+
+如今顺利完成IB课程的她，计划修读医科，实现儿时梦想。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/ib_results_ssp_pt_2_0.jpeg?w=800&ssl=1&quality=75" alt="新加坡体育学校毕业生、英式篮球员Nina Joseph。"></div>
+
+新加坡体育学校毕业生、英式篮球员Nina Joseph。
+
+新加坡艺术学院（SOTA）今年共有167名学生完成IB课程，整体及格率达100%。
+
+超过半数修读IB专业文凭课程的学生考获38分或以上，修读职业教育证书课程的学生也取得亮眼成绩。
+
+其中一名学生熊梓宁除了身为我国青年巧固球（tchoukball）代表队的一员，也在艺术学院专修舞蹈，并曾在多项国内外巧固球赛事中夺冠。
+
+熊梓宁表示，当初选择修读IB课程，是希望能在兼顾学业的同时，继续双线发展自己在舞蹈和巧固球方面的兴趣。
+
+“我从小学就开始接触舞蹈，并深深爱上了这门艺术。我希望能在一个与志同道合的人分享这门艺术的环境中学习，激励自己不断进步。”
+
+然而，熊梓宁三年前因左膝肌腱发炎而不得不暂停训练。这次受伤却让他对自己的身体有了更深入的认识，也让他对未来有了新的规划。
+
+他希望在完成国民服役后，修读体育科学和医学，帮助受伤的运动员及艺术表演者康复，尤其是协助他们克服心理障碍，重拾信心，继续追逐梦想。
+
+“我希望他们的康复过程能比我当时更加顺利。”
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/ib_results_day_pt_1.jpeg?w=800&ssl=1&quality=75" alt="新加坡艺术学院学生熊梓宁。"></div><p align="center"><em>新加坡艺术学院学生熊梓宁。</em></p>
+
+標籤：international Baccalaureate、国际文凭高中课程、成绩放榜、Singapore Sports School、SOTA
+
+
+---
+### 西班牙接连发生网络攻击 支付平台税务局等多个机构受影响
+
+*2026-12-18 20:36｜8world*
+
+摘要：西班牙近日多家机构接连遭网络攻击，受影响者包括支付平台、税务局、器官移植组织、机场运营商和内政部属下部门。
+
+媒体报道，其中一起针对政府部门的攻击涉及恶意AI代理；目前无证据显示各事件有关联。
+
+支付平台Redsys上月30日遇袭，约50万人的银行卡资料可能外泄；公司称攻击当天已化解，未发现相关诈骗个案。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/20260713_cyberattack.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+西班牙近日接连发生多起网络攻击事件，受影响机构包括支付平台Redsys、国家税务局、国家器官移植组织、机场运营商Aena，以及内政部属下负责安全事务信息和通讯系统的部门。
+
+西班牙媒体报道，其中一起针对政府部门的网络攻击涉及恶意人工智能代理（AI Agent）。目前没有证据显示，这些网络攻击事件彼此有关。
+
+其中，西班牙支付平台Redsys表示，公司在上个月30日“网络星期一”购物旺季当天遭遇网络攻击，可能导致约50万人的银行卡资料外泄。
+
+Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击已在当天被化解，至今没有发现与事件有关的诈骗个案。不过，公司至今仍未确认实际遭窃取的银行卡资料数量。
+
+標籤：网络攻击、cyberattacks、人工智能代理、政府部门、AI Agent
+
+
+---
 ### 印尼东部海域发生6.3级地震 峇厘岛等多个岛屿有震感
 
 *2026-12-18 19:52｜8world*
@@ -132,72 +306,6 @@
 
 
 ---
-### 马国明年起在四个主要海路关卡 推二维码通关服务
-
-*2026-12-18 18:37｜8world*
-
-摘要：马来西亚明年1月1日起在4个主要海路关卡推出二维码通关，适用于搭乘渡轮和游轮的旅客。
-
-4个关卡位于马六甲、槟城、雪兰莪巴生港口和吉打浮罗交怡；移民局柜台已安装31台二维码扫描器。
-
-二维码通关并非强制，旅客仍可用实体护照人工通关；有意使用者须下载MyNIISe应用并注册。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_183749.png?w=800&ssl=1&quality=75" alt="马国关卡通关。（图：马新社）"></div><p align="center"><em>马国关卡通关。（图：马新社）</em></p>
-
-明年1月1日起，马来西亚将在四个主要海路关卡推出二维码通关服务，搭乘渡轮和游轮的旅客，可使用MyNIISe手机应用程序生成的二维码通关。
-
-马国《星洲网》报道，马国内政部发文告说，四个关卡分别位于马六甲、槟城、雪兰莪巴生港口，以及吉打浮罗交怡。
-
-当局已在移民局柜台安装31台二维码扫描器，以缩短旅客等候时间，缓解大型游轮抵港和假期高峰时段的拥堵情况。
-
-马国内政部指出，二维码通关并非强制性措施，旅客仍可使用实体护照，在人工柜台办理通关手续。
-
-有意使用这项服务的旅客，可提前下载MyNIISe应用程序，并完成账户注册。
-
-马国早前已在主要航空和陆路关卡推行二维码通关，如今进一步扩大到海路关卡。
-
-標籤：MyNIISe、二维码、通关、QR Code
-
-
----
-### 泰国外长：至少35名公民被招募或诱骗加入俄军 一人死亡一人失踪
-
-*2026-12-18 18:22｜8world*
-
-摘要：泰国外长说，至少35名泰国公民被招募或诱骗加入俄军参与俄乌战争，1人确认死亡、1人失踪。
-
-泰国已要求俄罗斯协助查明这些公民下落，并在适用情况下协助解除雇佣合约。
-
-泰国也联系乌克兰大使馆，并关闭相关招募网站，准备对涉事中介采取法律行动。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_182243.png?w=800&ssl=1&quality=75" alt="泰国一名女子展示被指遭诱骗到俄罗斯参战的父亲照片。（图：路透社）"></div>
-
-泰国一名女子展示被指遭诱骗到俄罗斯参战的父亲照片。（图：路透社）
-
-泰国外交部长西哈萨（Sihasak Phuangketkeow）表示，有至少35名泰国公民被招募或诱骗加入俄罗斯军队，参与俄军对乌克兰的战争，其中一人已确认死亡，另一人失踪。
-
-《路透社》报道，西哈萨表示，俄罗斯国防部今年9月通知泰国驻莫斯科大使馆，首名泰国公民在战场死亡的消息。
-
-泰国当局至今已查明35起个案，包括一人死亡和一人失踪。其余33人当中，有些人相信仍身处前线。
-
-泰国政府这个星期较早前已向俄罗斯远东发展部长切昆科夫（Alexei Chekunkov）提出有关问题，要求俄方协助查明这些泰国公民的下落，并在适用情况下协助解除他们的雇佣合约。
-
-与此同时，泰国外交部也已联系乌克兰驻泰国大使馆，重申泰国不希望本国公民卷入俄乌战争。
-
-为防止更多泰国公民被招募参与战争，泰国多个政府部门已采取措施，包括关闭有关招募网站，并将对涉事中介采取法律行动。
-
-標籤：泰国公民、俄罗斯军队、俄乌战争、诱骗
-
-
----
 ### 新电动巴士车尾设显示屏 提醒倒车开门还能“感谢让道”
 
 *2026-12-18 17:54｜8world*
@@ -263,38 +371,6 @@
 singapore police force
 
 標籤：警方、寻亲、next of kin、appeal、新加坡警察部队、singapore police force
-
-
----
-### 美国福特召回逾34万辆野马汽车 前排乘客安全气囊存缺陷
-
-*2026-12-18 17:18｜8world*
-
-摘要：福特将在美国召回逾34万3122辆2018年至2023年生产的野马汽车。
-
-前排乘客安全气囊盖板可能无法按设计打开，影响安全气囊弹出并增加受伤风险。
-
-福特已接到1起相关受伤报告，正制定修复方案；另召回1262辆2018年野马处理停车挡警示缺陷。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_171832.png?w=800&ssl=1&quality=75" alt="野马汽车。（图：路透社）"></div><p align="center"><em>野马汽车。（图：路透社）</em></p>
-
-美国汽车制造商福特（Ford Motor）将在国内召回超过34万3122辆野马（Mustang）汽车，原因是前排乘客安全气囊存在弹出缺陷。
-
-《路透社》报道，被召回的是在2018年和2023年之间生产的野马汽车。
-
-美国国家公路交通安全管理局（NHTSA）指出，这些汽车在发生碰撞，导致前排乘客安全气囊弹出时，仪表板上的安全气囊盖板可能无法按照设计要求，沿预设撕裂线打开。
-
-这个缺陷可能影响安全气囊正常弹出，增加乘客受伤的风险。
-
-福特已接到一起同有关缺陷相关的受伤报告，目前正在制定修复方案。
-
-福特也将另外召回1262辆2018年生产的野马汽车。这些汽车在未推入停车挡时，可能无法发出声音警示，导致司机在未启用停车制动器的情况下离开车辆，增加车辆意外移动的风险。
-
-標籤：福特、Ford Motor Company、野马、Mustang、安全气囊、airbags
 
 
 ---
@@ -476,7 +552,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F11%2F07%2Fistock-1014582602.jpg%3Fitok%3Dv4217DWG&q=75" alt="新加坡旅游业。（图：iStock）"></div><p align="center"><em>新加坡旅游业。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/11/07/istock-1014582602.jpg?w=800&ssl=1&quality=75" alt="新加坡旅游业。（图：iStock）"></div><p align="center"><em>新加坡旅游业。（图：iStock）</em></p>
 
 六家本地旅行社因为没有按规定，提交经审计的财务报表或年度业务资料申报表，被暂停旅行社执照。旅游局表示，在暂停业务期间，这六家旅行社不得接受任何新的旅游订单，但仍须履行对现有客户的义务。 旅游局今天（18日）在网站发声明表示，六家被暂停执照的旅行社是： 1. Broadway Travel & Tours Pte Ltd 2. Desaru Fruit Farm Tour & Travel 3. Dream Holidays DMC Pte. Ltd 4. Global LZ Group Pte. Ltd 5. Super Nice Express Pte. Ltd 6. Travel Buddy Holidays Pte. Ltd 这六家旅行社在执照被暂停期间，不能接受新的旅游预订，但仍须履行对现有客户的义务。旅行社的暂停营业处分，将持续到它们提交所需文件，或最长六个月，以较早者为准。 根据《2017年旅行社条例》，持牌旅行社必须在财政年结束后的六个月内，提交经审计的财务报表和年度业务资料申报表。 旅游局强调，严正看待旅行社的违规行为，并将毫不犹豫采取必要行动，以维护我国旅游业的声誉。任何旅行社如果在执照被暂停期间接受新的预订，将面对执法行动。 公众可通过旅游局的旅游相关用户系统（Travel Related Users’ System，TRUST）网站，查询本地持牌旅行社的名单。
 
@@ -498,7 +574,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F03%2F01%2F000_339d2pf.jpg%3Fitok%3Dbcta7guL&q=75" alt="受访人力资源专家预计，今年私人企业员工的平均花红有望高于去年。（图：法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/03/01/000_339d2pf.jpg?w=800&ssl=1&quality=75" alt="受访人力资源专家预计，今年私人企业员工的平均花红有望高于去年。（图：法新社）"></div>
 
 受访人力资源专家预计，今年私人企业员工的平均花红有望高于去年。（图：法新社）
 
@@ -592,27 +668,69 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 
 ---
-### 涉危险驾驶逃避追捕致两交警受伤 26岁本地男子面对六项控状
+### 马国明年起在四个主要海路关卡 推二维码通关服务
 
-*2026-12-18 14:48｜8world*
+*2026-12-18 18:37｜8world*
 
-摘要：26岁本地男子涉嫌危险驾驶逃避交警追捕，导致两名交警受伤，今天（18日）被控六项罪名。
+摘要：马来西亚明年1月1日起在4个主要海路关卡推出二维码通关，适用于搭乘渡轮和游轮的旅客。
 
-控状包括危险驾驶致伤、吊销驾照期间开车、无有效车险驾驶、不遵从警员停车指示，以及吸食和持有冰毒。
+4个关卡位于马六甲、槟城、雪兰莪巴生港口和吉打浮罗交怡；移民局柜台已安装31台二维码扫描器。
 
-被告今年8月已被禁驾至2028年8月。10月也曾因涉嫌开车撞伤建筑工地交通指挥员被控。
+二维码通关并非强制，旅客仍可用实体护照人工通关；有意使用者须下载MyNIISe应用并注册。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fspf_photo_man_arrested_17122026.png%3Fitok%3DOhRXlZ90&q=75" alt="事发现场。(图:新加坡警察部队)"></div><p align="center"><em>事发现场。(图:新加坡警察部队)</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_183749.png?w=800&ssl=1&quality=75" alt="马国关卡通关。（图：马新社）"></div><p align="center"><em>马国关卡通关。（图：马新社）</em></p>
 
-一名26岁本地男子因为涉嫌危险驾驶，从大成一带逃避交通警察的追捕，一直到后港一带，还导致两名交警受伤，今天（18日）被控上法庭，共面对六项控状。 亚洲新闻台CNA报道，被告Sern Kai Lun Bryan面对四项交通相关控状，包括危险驾驶导致他人受伤、在吊销驾照期间开车、在没有有效汽车保险的情况下开车，以及不遵从警员指示停车。 另外，被告也面对两项毒品相关控状，包括涉嫌吸食冰毒，以及持有一包相信是重量不超过7.4克的冰毒。 根据法庭文件，被告涉嫌在后港一带多次闯红灯，并撞上一辆交警摩托车，导致警员受伤。 另外，被告其实早在今年8月11日，就被禁止驾驶任何交通工具，至到2028年8月10日。 《8视界新闻网》 早前根据警方文告报道 ，三名交警星期三（16日）傍晚7点15分左右，在跟进一起未经授权使用车辆的案件时，发现涉事汽车，并示意司机停车接受检查。 不过被告拒绝就范，还开车致伤警员，随后继续逃跑。最终停下车子后，还倒车导致另外一名警员受伤。两名警员随后送往医院接受治疗。
+明年1月1日起，马来西亚将在四个主要海路关卡推出二维码通关服务，搭乘渡轮和游轮的旅客，可使用MyNIISe手机应用程序生成的二维码通关。
 
-被告也曾在今年10月30日被控。他涉嫌在10月27日晚上8点23分开车时，在榜鹅中路撞倒一名手持停车指示牌的33岁建筑工地交通指挥员。 在危险驾驶导致他人受伤的控状下，一旦罪成，可被罚款最高1万元或监禁最多两年，或两者兼施。 至于吊销驾照期间开车的刑罚，则是罚款1万元、监禁最多三年或两者兼施。 另外，不遵从警员指示停车的罪名成立的话，也可面对最多三个月监禁，或罚款1000元或两者兼施。
+马国《星洲网》报道，马国内政部发文告说，四个关卡分别位于马六甲、槟城、雪兰莪巴生港口，以及吉打浮罗交怡。
 
-標籤：危险驾驶、交通警察、后港、大成
+当局已在移民局柜台安装31台二维码扫描器，以缩短旅客等候时间，缓解大型游轮抵港和假期高峰时段的拥堵情况。
+
+马国内政部指出，二维码通关并非强制性措施，旅客仍可使用实体护照，在人工柜台办理通关手续。
+
+有意使用这项服务的旅客，可提前下载MyNIISe应用程序，并完成账户注册。
+
+马国早前已在主要航空和陆路关卡推行二维码通关，如今进一步扩大到海路关卡。
+
+標籤：MyNIISe、二维码、通关、QR Code
+
+
+---
+### 泰国外长：至少35名公民被招募或诱骗加入俄军 一人死亡一人失踪
+
+*2026-12-18 18:22｜8world*
+
+摘要：泰国外长说，至少35名泰国公民被招募或诱骗加入俄军参与俄乌战争，1人确认死亡、1人失踪。
+
+泰国已要求俄罗斯协助查明这些公民下落，并在适用情况下协助解除雇佣合约。
+
+泰国也联系乌克兰大使馆，并关闭相关招募网站，准备对涉事中介采取法律行动。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_182243.png?w=800&ssl=1&quality=75" alt="泰国一名女子展示被指遭诱骗到俄罗斯参战的父亲照片。（图：路透社）"></div>
+
+泰国一名女子展示被指遭诱骗到俄罗斯参战的父亲照片。（图：路透社）
+
+泰国外交部长西哈萨（Sihasak Phuangketkeow）表示，有至少35名泰国公民被招募或诱骗加入俄罗斯军队，参与俄军对乌克兰的战争，其中一人已确认死亡，另一人失踪。
+
+《路透社》报道，西哈萨表示，俄罗斯国防部今年9月通知泰国驻莫斯科大使馆，首名泰国公民在战场死亡的消息。
+
+泰国当局至今已查明35起个案，包括一人死亡和一人失踪。其余33人当中，有些人相信仍身处前线。
+
+泰国政府这个星期较早前已向俄罗斯远东发展部长切昆科夫（Alexei Chekunkov）提出有关问题，要求俄方协助查明这些泰国公民的下落，并在适用情况下协助解除他们的雇佣合约。
+
+与此同时，泰国外交部也已联系乌克兰驻泰国大使馆，重申泰国不希望本国公民卷入俄乌战争。
+
+为防止更多泰国公民被招募参与战争，泰国多个政府部门已采取措施，包括关闭有关招募网站，并将对涉事中介采取法律行动。
+
+標籤：泰国公民、俄罗斯军队、俄乌战争、诱骗
 
 
 ---
@@ -630,7 +748,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/14/group_fighting.jpg?w=800&ssl=1&quality=70" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F14%2Fgroup_fighting.jpg%3Fitok%3DYDutuSEc&q=65" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 一对华族母子在吉隆坡一家夜店与人发生争执，离开时遭20多人围殴，随身总值超过15万5000令吉（约4万6753新元）的现金、金饰及名牌物品被抢。
 
@@ -662,7 +780,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3Dn0wVmRLn&q=75" alt="马来西亚巫统旗帜。（图：CNA/Fadza Ishak）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_164546.png?w=800&ssl=1&quality=75" alt="马来西亚巫统旗帜。（图：CNA/Fadza Ishak）"></div>
 
 马来西亚巫统旗帜。（图：CNA/Fadza Ishak）
 
@@ -696,7 +814,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fcombined_16_9.jpg%3Fitok%3DZfV8IMwS&q=75" alt="马国八岁马来男童游成都，凭借华语能力帮家人点餐、问路及讨价还价。（图：星洲日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/combined_16_9.jpg?w=800&ssl=1&quality=75" alt="马国八岁马来男童游成都，凭借华语能力帮家人点餐、问路及讨价还价。（图：星洲日报）"></div>
 
 马国八岁马来男童游成都，凭借华语能力帮家人点餐、问路及讨价还价。（图：星洲日报）
 
@@ -740,7 +858,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/25e180bd-056d-4177-b9d1-aae54b5841d2.png?w=800&ssl=1&quality=75" alt="涉嫌泄露马来西亚教育文凭（SPM）考题的三名男教师。（图：星洲网）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F25e180bd-056d-4177-b9d1-aae54b5841d2.png%3Fitok%3DMrjL8TGE&q=75" alt="涉嫌泄露马来西亚教育文凭（SPM）考题的三名男教师。（图：星洲网）"></div>
 
 涉嫌泄露马来西亚教育文凭（SPM）考题的三名男教师。（图：星洲网）
 
@@ -758,11 +876,11 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 邀举报SPM泄题女考生上节目惹议 马国网红再道歉
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/ig.jpg?w=800&ssl=1&quality=75" alt="邀举报SPM泄题女考生上节目惹议 马国网红再道歉"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fig.jpg%3Fitok%3DqngbM4jW&q=75" alt="邀举报SPM泄题女考生上节目惹议 马国网红再道歉"></div>
 
 【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/screenshot_2026-12-03_202750.png?w=800&ssl=1&quality=75" alt="【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_202750.png%3Fitok%3D5u02AiWJ&q=75" alt="【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？"></div>
 
 標籤：SPM、男教师、保释、不认罪
 
@@ -782,7 +900,7 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_151404.png?w=800&ssl=1&quality=75" alt="泰国政府考虑让未成年人开账户投资股票。（图：彭博社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_151404.png%3Fitok%3DFzH4Oe3F&q=75" alt="泰国政府考虑让未成年人开账户投资股票。（图：彭博社）"></div>
 
 泰国政府考虑让未成年人开账户投资股票。（图：彭博社）
 
@@ -844,7 +962,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_134136.png?w=800&ssl=1&quality=75" alt="一触即通数字公司表示，将按原定计划从明年起，向商家征收0.5%的交易手续费。（图：新海峡时报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_134136.png%3Fitok%3DTwOSs9Mw&q=75" alt="一触即通数字公司表示，将按原定计划从明年起，向商家征收0.5%的交易手续费。（图：新海峡时报）"></div>
 
 一触即通数字公司表示，将按原定计划从明年起，向商家征收0.5%的交易手续费。（图：新海峡时报）
 
@@ -854,7 +972,7 @@ securities trading accounts
 
 他指出，公司所收取的费用将用来支付全国支付网络的交易转接费，以及基础设施、网络安全、员工薪资等营运开支。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_133621.png?w=800&ssl=1&quality=75" alt="倪翔（右）同马国财政部副部长刘镇东召开记者会。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_133621.png%3Fitok%3D0Y_DeBYh&q=75" alt="倪翔（右）同马国财政部副部长刘镇东召开记者会。（图：星洲日报）"></div>
 
 倪翔（右）同马国财政部副部长刘镇东召开记者会。（图：星洲日报）
 
@@ -866,41 +984,35 @@ securities trading accounts
 
 
 ---
-### 泰少女花五新元穿耳洞软骨受感染 耳朵恐变形
+### 美国福特召回逾34万辆野马汽车 前排乘客安全气囊存缺陷
 
-*2026-12-18 11:30｜8world*
+*2026-12-18 17:18｜8world*
 
-摘要：泰国武里南府14岁少女在水灯节市集花140泰铢穿耳洞后，出现肿胀、疼痛和软骨感染。
+摘要：福特将在美国召回逾34万3122辆2018年至2023年生产的野马汽车。
 
-医生9日为她切开伤口排脓；17日复诊时告知感染可能导致耳朵畸形。
+前排乘客安全气囊盖板可能无法按设计打开，影响安全气囊弹出并增加受伤风险。
 
-少女仍疼痛、影响睡眠和日常活动，须每天到医院清洗伤口；家属呼吁注意穿耳洞场所卫生和安全。
+福特已接到1起相关受伤报告，正制定修复方案；另召回1262辆2018年野马处理停车挡警示缺陷。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_9.44.00_am.png?w=800&ssl=1&quality=75" alt="少女的耳朵在穿耳洞后的三、四天开始肿胀及疼痛。（图：The Thaiger/《泰叻报》）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_171832.png?w=800&ssl=1&quality=75" alt="野马汽车。（图：路透社）"></div><p align="center"><em>野马汽车。（图：路透社）</em></p>
 
-少女的耳朵在穿耳洞后的三、四天开始肿胀及疼痛。（图：The Thaiger/《泰叻报》）
+美国汽车制造商福特（Ford Motor）将在国内召回超过34万3122辆野马（Mustang）汽车，原因是前排乘客安全气囊存在弹出缺陷。
 
-泰国武里南府（Buriram）一名14岁少女，在水灯节市集以140泰铢（约5.35新元）穿耳洞，却出现肿胀、疼痛及软骨感染，面临耳朵畸形风险。
+《路透社》报道，被召回的是在2018年和2023年之间生产的野马汽车。
 
-据泰国媒体《The Thaiger》报道，这名14岁少女，是在上个月22日在一个水灯节活动的一个摊位，花费140泰铢在左耳中间穿了个耳洞，费用包括耳钉在内。
+美国国家公路交通安全管理局（NHTSA）指出，这些汽车在发生碰撞，导致前排乘客安全气囊弹出时，仪表板上的安全气囊盖板可能无法按照设计要求，沿预设撕裂线打开。
 
-据少女32岁的阿姨表示，当时少女要求表姐妹陪她去穿耳洞，但遭到阿姨拒绝后，便独自前往该摊位穿耳洞。
+这个缺陷可能影响安全气囊正常弹出，增加乘客受伤的风险。
 
-三、四天后，少女的耳朵开始肿胀和疼痛。少女阿姨便带她到武里南市区的一家穿耳洞店取下耳环，当时伤口已经有类似脓液的分泌物。
+福特已接到一起同有关缺陷相关的受伤报告，目前正在制定修复方案。
 
-在家人的陪同下，少女本月7日到一家诊所就诊，发现伤口内有脓液积聚。她过后被送往医院接受治疗，医生于9日为她切开伤口排脓。
+福特也将另外召回1262辆2018年生产的野马汽车。这些汽车在未推入停车挡时，可能无法发出声音警示，导致司机在未启用停车制动器的情况下离开车辆，增加车辆意外移动的风险。
 
-少女昨天（17日）复诊时，被医生告知，她的耳朵软骨已经受到感染，情况或导致耳朵畸形。
-
-目前，少女仍感到疼痛，影响了她的日常活动及睡眠。此外，她必须每天到医院清洗伤口。
-
-少女的阿姨想借此呼吁家长及年轻人，在选择穿耳洞的店时，需留意环境卫生、器具清洁及安全标准，不要为了方便或价格便宜而忽视感染风险。
-
-標籤：穿耳洞、感染、软骨、泰国
+標籤：福特、Ford Motor Company、野马、Mustang、安全气囊、airbags
 
 
 ---
@@ -1028,7 +1140,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/04/28/hacker.png?w=800&ssl=1&quality=75" alt="韩国加重对黑客的刑罚。（图：iStock）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F04%2F28%2Fhacker.png%3Fitok%3DIYg5Qxul&q=75" alt="韩国加重对黑客的刑罚。（图：iStock）"></div>
 
 韩国加重对黑客的刑罚。（图：iStock）
 
@@ -1070,11 +1182,11 @@ securities trading accounts
 
 上议院议长认为伯纳姆的计划在未来可能导致两个民选议院争夺主导权，增加政治僵局的风险。英国最迟需在2029年举行下一届选举。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/yujianai_ep14_web_thumbnail_clean_-_seh_hoon_lee.jpg?w=800&ssl=1&quality=75" alt="遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？"></div><p align="center"><em>遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fyujianai_ep14_web_thumbnail_clean_-_seh_hoon_lee.jpg%3Fitok%3DrGBj3hKv&q=75" alt="遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？"></div><p align="center"><em>遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797493210-image.jpg?w=800&ssl=1&quality=75" alt="星期二特写 | 海岛岁月：梁文福最新MV出炉 许南盛倾情演绎《海·岛·岁月》"></div><p align="center"><em>星期二特写 | 海岛岁月：梁文福最新MV出炉 许南盛倾情演绎《海·岛·岁月》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797493210-image.jpg%3Fitok%3DxRMjgLDA&q=75" alt="星期二特写 | 海岛岁月：梁文福最新MV出炉 许南盛倾情演绎《海·岛·岁月》"></div><p align="center"><em>星期二特写 | 海岛岁月：梁文福最新MV出炉 许南盛倾情演绎《海·岛·岁月》</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-20h59m48s170.png?w=800&ssl=1&quality=75" alt="狮城有约 | 8分看视界：粉丝含泪送别日本人气小猴 梁杰财遇害新画面曝光"></div><p align="center"><em>狮城有约 | 8分看视界：粉丝含泪送别日本人气小猴 梁杰财遇害新画面曝光</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fvlcsnap-2026-12-17-20h59m48s170.png%3Fitok%3DAb75cMBl&q=75" alt="狮城有约 | 8分看视界：粉丝含泪送别日本人气小猴 梁杰财遇害新画面曝光"></div><p align="center"><em>狮城有约 | 8分看视界：粉丝含泪送别日本人气小猴 梁杰财遇害新画面曝光</em></p>
 
 標籤：十年计划、重塑计划、Andy Burnham、英国首相、英国
 
@@ -1098,7 +1210,7 @@ securities trading accounts
 
 遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/yujianai_ep14_web_thumbnail_clean_-_seh_hoon_lee.jpg?w=800&ssl=1&quality=75" alt="遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fyujianai_ep14_web_thumbnail_clean_-_seh_hoon_lee.jpg%3Fitok%3DrGBj3hKv&q=75" alt="遇见AI | 一座 23 米高的菜园，里面几乎没有农夫，菜是谁种的？"></div>
 
 標籤：移民、immigrants、非法移民、卢旺达难民、卢旺达
 
@@ -1200,7 +1312,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_133010.png?w=800&ssl=1&quality=75" alt="截至今年9月底的一年内，超过25万4000人移居澳洲，创下疫情后移民潮以来的最低水平。（图：Newswire）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_133010.png%3Fitok%3DVcYpVB4j&q=75" alt="截至今年9月底的一年内，超过25万4000人移居澳洲，创下疫情后移民潮以来的最低水平。（图：Newswire）"></div>
 
 截至今年9月底的一年内，超过25万4000人移居澳洲，创下疫情后移民潮以来的最低水平。（图：Newswire）
 
@@ -1220,42 +1332,6 @@ securities trading accounts
 
 
 ---
-### 巴西猴痘病例激增 今年累计逾3000起五人死亡
-
-*2026-12-18 13:13｜8world*
-
-摘要：巴西今年猴痘病例激增，截至本月16日累计3002起确诊、5起相关死亡。
-
-病例从9月起增加，圣保罗州和里约热内卢州疫情最严重；病例数仍低于2022年逾1万起水平。
-
-狂欢节临近引发传播担忧，巴西卫生部正洽谈增加疫苗供应并推进本土疫苗研发生产。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_131556.png?w=800&ssl=1&quality=75" alt="巴西的猴痘病例激增。（图：路透社档案照）"></div>
-
-巴西的猴痘病例激增。（图：路透社档案照）
-
-巴西的猴痘（Mpox）病例激增，今年累计超过3000起，并通报五起相关死亡病例。
-
-《路透社》报道，巴西的猴痘病例从今年9月开始激增。截至这个月16日，当地今年累计通报3002起确诊病例，比去年增加一倍以上。患者以男性为主，近半数年龄介于30岁到39岁。
-
-圣保罗州和里约热内卢州的疫情最严重，分别通报932起和825起病例。
-
-不过，今年的病例数仍远低于2022年超过1万起的水平，单周病例也在11月底达到近期高峰后开始回落。
-
-随着巴西一年一度的传统狂欢节临近，外界担心大规模人群聚集和密切接触可能加剧病毒传播。
-
-巴西卫生部表示，当局正同日本一家疫苗制造商展开磋商，增加疫苗供应量，同时也在推进自主研发和生产疫苗的项目。
-
-猴痘主要通过密切接触传播，患者一般会出现类似流感的症状，皮肤也会出现脓疱。在罕见情况下，猴痘可能致命，尤其是对免疫力低下的人士。
-
-標籤：mpox、猴痘、死亡病例、巴西
-
-
----
 ### 疑不满廉航额外收费 中国籍男子大闹机舱被带走
 
 *2026-12-18 14:10｜8world*
@@ -1270,7 +1346,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_12.58.29_pm.png?w=800&ssl=1&quality=75" alt="男子在成田机场机场人员陪同下离机舱。（图：《星岛头条》）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_12.58.29_pm.png%3Fitok%3DWXDrZ4QF&q=75" alt="男子在成田机场机场人员陪同下离机舱。（图：《星岛头条》）"></div>
 
 男子在成田机场机场人员陪同下离机舱。（图：《星岛头条》）
 
@@ -1314,7 +1390,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_3.png%3Fitok%3D5ztx7_z5&q=75" alt="台湾科技集团鸿海。（图：中央社）"></div><p align="center"><em>台湾科技集团鸿海。（图：中央社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_3.png?w=800&ssl=1&quality=75" alt="台湾科技集团鸿海。（图：中央社）"></div><p align="center"><em>台湾科技集团鸿海。（图：中央社）</em></p>
 
 台湾科技集团鸿海旗下的鸿佰科技新竹湖口厂有近百片英伟达（）晶片失窃，疑似至少名主管与员工涉案，晶片疑似被销往香港与中国大陆。
 
@@ -1344,7 +1420,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwuhan.jpg%3Fitok%3DPlQptSsN&q=75" alt="两名武汉医生与当地医护人员组成十多人的手术团队，为男婴进行手术。（图: 极目新闻)"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/wuhan.jpg?w=800&ssl=1&quality=75" alt="两名武汉医生与当地医护人员组成十多人的手术团队，为男婴进行手术。（图: 极目新闻)"></div>
 
 两名武汉医生与当地医护人员组成十多人的手术团队，为男婴进行手术。（图: 极目新闻)
 
@@ -1400,7 +1476,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_111122.png%3Fitok%3DpyX7rDIo&q=75" alt="个人资料私隐专员公署。（图：无线新闻）"></div><p align="center"><em>个人资料私隐专员公署。（图：无线新闻）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_111122.png?w=800&ssl=1&quality=75" alt="个人资料私隐专员公署。（图：无线新闻）"></div><p align="center"><em>个人资料私隐专员公署。（图：无线新闻）</em></p>
 
 为应付近期接连发生的网络攻击事件，香港政府拟议规定机构在发现个人资料外泄后的48小时内，必须通知私隐监管机构和受影响人士，否则可能面对高达800万港元，约相等于133万新元的罚款。
 
@@ -1436,7 +1512,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_085733.png%3Fitok%3Dh-l_4Y1c&q=75" alt="外交部副部长华春莹。（图：中新社）"></div><p align="center"><em>外交部副部长华春莹。（图：中新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_085733.png?w=800&ssl=1&quality=75" alt="外交部副部长华春莹。（图：中新社）"></div><p align="center"><em>外交部副部长华春莹。（图：中新社）</em></p>
 
 中国国务院新闻办公室公布明年的新闻发言人名录，新增多名副部长级发言人，其中包括外交部副部长华春莹。
 
@@ -1462,7 +1538,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612china.jpg%3Fitok%3DOSiYvBkN&q=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612china.jpg?w=800&ssl=1&quality=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
 
 单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）
 
@@ -1542,7 +1618,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftaiwan.jpg%3Fitok%3D-_5QsNbH&q=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/taiwan.jpg?w=800&ssl=1&quality=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
 
 台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）
 
@@ -1580,7 +1656,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fimage.png%3Fitok%3Diput5b4Q&q=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/image.png?w=800&ssl=1&quality=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
 
 中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）
 
@@ -1620,7 +1696,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/p2iq6wu73rp2dnq6wrc2bg6gxe.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
 
@@ -1650,7 +1726,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_2.png%3Fitok%3DlOBc7tRH&q=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_2.png?w=800&ssl=1&quality=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
 
 上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
 
@@ -1698,7 +1774,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-3c77fe7e.jpg%3Fitok%3DrsHIx0Xx&q=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-3c77fe7e.jpg?w=800&ssl=1&quality=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
 
 台湾国民党党主席郑丽文。（图：TVBS新闻）
 
@@ -1732,7 +1808,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_144225.png%3Fitok%3Dc3NEQhaT&q=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144225.png?w=800&ssl=1&quality=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
 
 被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）
 
@@ -1766,7 +1842,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/2026-12-17t171745z_1097317055_rc2twoac5mr5_rtrmadp_3_global-cenbanks.jpg?w=800&ssl=1&quality=75" alt="日本中央银行宣布加息25个基点，把政策利率调高到1.5%，创下31年来的新高。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t171745z_1097317055_rc2twoac5mr5_rtrmadp_3_global-cenbanks.jpg%3Fitok%3DOpsBh_7K&q=75" alt="日本中央银行宣布加息25个基点，把政策利率调高到1.5%，创下31年来的新高。（图：路透社）"></div>
 
 日本中央银行宣布加息25个基点，把政策利率调高到1.5%，创下31年来的新高。（图：路透社）
 
@@ -2056,62 +2132,6 @@ international oil price
 
 
 ---
-### 华尔街三大指数齐跌 道琼斯工商指数挫786点
-
-*2026-12-16 06:49｜8world*
-
-股市动态：美国华尔街股市下跌。道琼斯工商指数滑落786点或1.62%，报4万7714点；标准与普尔500指数下滑91点或1.3%，报6893点；反映科技股走势的纳斯达克指数跌202点或0.87%，报2万3106点。交易员说，原油价格下跌，拖累能源股走低。此外，云端服务供应商甲骨文（Oracle）的收入预测超越预期，促使公司股价猛涨将近10%，未能带动受挫科技股的买盘，加上市场对人工智能投资回报的广泛担忧依然存在，使股市面对下行压力。
-
-摘要：美国华尔街股市下跌，道琼斯指数跌1.62%，标普500指数跌1.3%，纳斯达克指数跌0.87%。
-
-交易员说，原油价格下跌拖累能源股走低。
-
-甲骨文收入预测优于预期、股价猛涨近10%，但未能提振科技股；市场仍担忧AI投资回报。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-道琼斯工商指数滑落786点或1.62%，报4万7714点；标准与普尔500指数下滑91点或1.3%，报6893点；反映科技股走势的纳斯达克指数跌202点或0.87%，报2万3106点。
-
-交易员说，原油价格下跌，拖累能源股走低。
-
-此外，云端服务供应商甲骨文（Oracle）的收入预测超越预期，促使公司股价猛涨将近10%，未能带动受挫科技股的买盘，加上市场对人工智能投资回报的广泛担忧依然存在，使股市面对下行压力。
-
-標籤：stock market、全球股市、华尔街股市、美国
-
-
----
-### 美国最终需求生产物价指数 年比升幅缩至5.7%
-
-*2026-12-16 06:38｜8world*
-
-美国的生产物价五个月来首次下跌，但潜在通货膨胀压力仍未消除。美国劳工部公布，上个月的最终需求生产物价指数（PPI for final demand）按月微跌0.1%，年比升幅缩小到5.7%。不包括食品、能源和贸易服务在内的核心指数则按月起0.4%、年比升幅也扩大到4.9%。
-
-摘要：美国上个月最终需求生产物价指数按月微跌0.1%，为五个月来首次下跌。
-
-年比升幅缩小至5.7%。
-
-核心指数按月升0.4%、年比升4.9%，显示潜在通胀压力仍在。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2Fus_ppi.jpg%3Fitok%3D_FisrWG7&q=75" alt="美国工厂。（图：路透社）"></div><p align="center"><em>美国工厂。（图：路透社）</em></p>
-
-美国的生产物价五个月来首次下跌，但潜在通货膨胀压力仍未消除。
-
-美国劳工部公布，上个月的最终需求生产物价指数（PPI for final demand）按月微跌0.1%，年比升幅缩小到5.7%。
-
-不包括食品、能源和贸易服务在内的核心指数则按月起0.4%、年比升幅也扩大到4.9%。
-
-Producer Price Index
-
-標籤：美国、生产物价、United States、Producer Price Index
-
-
----
 ### 英超： 水晶宫1比0击败桑德兰 打进半决赛
 
 *2026-12-17 09:27｜8world*
@@ -2322,7 +2342,9 @@ BTS在聊天环节加入Singlish拉近距离，并在演唱“IDOL”时绕场�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jt.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=800&ssl=1&quality=75" alt="（摄影：陈秋如）"></div><p align="center"><em>（摄影：陈秋如）</em></p>
 
 BTS的知名度，早已不限于K-pop圈。
 
@@ -2334,17 +2356,17 @@ BTS的知名度，早已不限于K-pop圈。
 
 成员们也不忘“入乡随俗”，聊天环节多次加入Singlish，逗得粉丝们哈哈大笑。最难忘的是在演唱“IDOL”时，7人绕场一周，身后跟随着一众高举BTS旗帜的舞者，场面甚是气派，也让不同区域的粉丝有机会近距离感受偶像的魅力。粉丝们从四面八方奔赴而来，偶像也主动迈步向他们靠近，这场双向奔赴，在这一刻有了具象的呈现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_bts-arirang_02.jpg%3Fitok%3D9YQSa8v9&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_02.jpg?w=800&ssl=1&quality=75"></div>
 
 在收获全球性的成功之后，如何不忘初衷，始终认真对待每一次舞台，是每一位歌手的必修课。而BTS当晚的表现，让我感受到，即便已跻身当代最具影响力的男团之列，他们的底色依然是对音乐怀有纯粹热爱的人。功成名就并未消磨这份热爱，反而让他们与音乐、与粉丝之间的联结愈发深厚。这一点，尤其令人动容。
 
 坐在观众席上的我，忽然想起2019年，自己因临时的工作安排，遗憾错过了“Love Yourself”演唱会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_bts-1.jpg%3Fitok%3DnjeAsDsV&q=75" alt="BTS 4场狮城演唱会带动旅游收入 分析师估旅游收入达3亿新元"></div><p align="center"><em>BTS 4场狮城演唱会带动旅游收入 分析师估旅游收入达3亿新元</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-1.jpg?w=800&ssl=1&quality=75" alt="BTS 4场狮城演唱会带动旅游收入 分析师估旅游收入达3亿新元"></div><p align="center"><em>BTS 4场狮城演唱会带动旅游收入 分析师估旅游收入达3亿新元</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3DlN9Edz0Q&q=75" alt="开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？"></div><p align="center"><em>开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_bts_01.jpg?w=800&ssl=1&quality=75" alt="开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？"></div><p align="center"><em>开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_bts-1.jpg%3Fitok%3DSSuPeVDB&q=75" alt="62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_bts-1.jpg?w=800&ssl=1&quality=75" alt="62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
 
@@ -2424,9 +2446,11 @@ Mark Zuckerberg与Dr. Priscilla Chan婚后已育有3个女儿：Maxima、August�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_mark-zuckerberg-2.jpg%3Fitok%3DETol64yC&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=800&ssl=1&quality=75" alt="（图：Mark Zuckerberg FB）"></div><p align="center"><em>（图：Mark Zuckerberg FB）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_mark-zuckerberg-3.jpg%3Fitok%3DGIau5bQg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-2.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-3.jpg?w=800&ssl=1&quality=75"></div>
 
 （综合讯）家有3个宝贝千金的Meta执行长Mark Zuckerberg，这回终于等来一个儿子。42岁的他与41岁的妻子Dr. Priscilla Chan 今天（18日）一早发文报喜，宣布迎来第4个孩子，也是他们的第1个宝贝儿子，取名Leo。Mark Zuckerberg在贴文简短写下：“Welcome baby Leo！”，并晒出与儿子的甜蜜合照，脸上的喜悦藏都藏不住。
 
@@ -2468,39 +2492,39 @@ Natureland Plus也推出高压氧治疗、红光热石墨烯胶囊和生物能�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_1.jpg%3Fitok%3D2-kFcdM-&q=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_1.jpg?w=800&ssl=1&quality=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_2.jpg%3Fitok%3D49crr7Kd&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_2.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_3.jpg%3Fitok%3DW7eaDF3E&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_4.jpg%3Fitok%3DlvswMj2q&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_4.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_5.jpg%3Fitok%3DlBPL5_g3&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_5.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_6.jpg%3Fitok%3DjeoKTYN9&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_6.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_7.jpg%3Fitok%3Dos6r8o5K&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_7.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_8.jpg%3Fitok%3Dp8j-nnRn&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_8.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_9.jpg%3Fitok%3DHsQ2rzUT&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_9.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_10.jpg%3Fitok%3Dhb-yZWz1&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_10.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_11.jpg%3Fitok%3DsfwJCbn2&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_11.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_12.jpg%3Fitok%3D2oX1ZI3p&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_12.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_13.jpg%3Fitok%3D9GgmbRSS&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_13.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_14.jpg%3Fitok%3D5MDpYhrM&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_14.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_15.jpg%3Fitok%3Dt58NQjA-&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_15.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_16.jpg%3Fitok%3DNMmZ_4R9&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_16.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_17.jpg%3Fitok%3DP-wECHvi&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_17.jpg?w=800&ssl=1&quality=75"></div>
 
 做SPA按摩也可以很“未来感”！Natureland在Paragon开设全新旗舰店Natureland Plus，占地超过4600 ft²，标榜为新加坡最大的AI机器人养生目的地，把AI机器人理疗、高压氧舱、红光热石墨烯胶囊等新科技，与品牌一向擅长的人手按摩结合在一起。
 
@@ -2546,25 +2570,25 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_1.jpg%3Fitok%3DJLStNkLA&q=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_1.jpg?w=800&ssl=1&quality=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_2.jpg%3Fitok%3DfbnPd4JL&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_2.jpg?w=800&ssl=1&quality=60"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_3.jpg%3Fitok%3DKEv2Hm0x&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_3.jpg?w=800&ssl=1&quality=35"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_4.jpg%3Fitok%3DB-FBRxF2&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_4.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_5.jpg%3Fitok%3D5wJkA-4k&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_5.jpg?w=800&ssl=1&quality=35"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_6.jpg%3Fitok%3DPiV2yiJn&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_6.jpg?w=800&ssl=1&quality=55"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_7.jpg%3Fitok%3D5sOTfhUS&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_7.jpg?w=800&ssl=1&quality=30"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_8.jpg%3Fitok%3Dxjz_fVkx&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_8.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_9.jpg%3Fitok%3DJPWIr_W3&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_9.jpg?w=800&ssl=1&quality=35"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_10.jpg%3Fitok%3DMVtcvAWQ&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_10.jpg?w=800&ssl=1&quality=75"></div>
 
 麻瓜们，注意啦！新加坡缆车（Singapore Cable Car）宣布，从2027年3月1日起推出“Singapore Cable Car x Harry Potter: Celebrate Hogwarts”主题企划，把Hogwarts的魔法世界带上花柏山和缆车，活动一路持续到2028年1月。
 
@@ -2576,9 +2600,9 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 花柏山 Leisure 集团旗下还有SkyHelix Sentosa、圣淘沙岛巴士游、Arbora @ Mount Faber Peak、Dusk @ Mount Faber Peak等设施，配合这次“Harry Potter”主题，从山顶到缆车都能沉浸在魔法氛围里。2027年3月，记得穿上学院袍，去花柏山搭一趟开往Hogwarts的缆车吧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F20%2F20251121_ls_mountfaber_pokemon.jpg%3Fitok%3DGCI1uyJt&q=75" alt="Pokémon空降新加坡缆车，let's catch them all！"></div><p align="center"><em>Pokémon空降新加坡缆车，let's catch them all！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/20/20251121_ls_mountfaber_pokemon.jpg?w=800&ssl=1&quality=75" alt="Pokémon空降新加坡缆车，let's catch them all！"></div><p align="center"><em>Pokémon空降新加坡缆车，let's catch them all！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F28%2F20250728_ls_cable-car-sky-dining-5.jpg%3Fitok%3Dn75KzkSJ&q=75" alt="高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴"></div><p align="center"><em>高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/28/20250728_ls_cable-car-sky-dining-5.jpg?w=800&ssl=1&quality=75" alt="高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴"></div><p align="center"><em>高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴</em></p>
 
 ---
 
@@ -2666,7 +2690,7 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_rong-zishan-4.jpg%3Fitok%3DnuhSpx9X&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_rong-zishan-4.jpg?w=800&ssl=1&quality=75"></div>
 
 （综合讯）北京昌平警方昨天（17日）晚间通报， 两名20岁男子涉嫌强奸被刑事拘留 ，包括《央视新闻》在内的多家中国权威媒体直接点名证实“荣某某”正是童星出身的荣梓杉。事件持续发酵，翌日“爆荣梓杉家人开车撞倒孕妇”的话题登上内地社交平台热搜榜，让这宗个人刑案迅速演变成牵连其家人的舆论风波。
 
@@ -2682,9 +2706,9 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 随着新旧负面消息交织，中国社交媒体平台对荣梓杉的评价急转直下，不少网民将矛头直指其家庭背景，批评他们一家“上梁不正下梁歪”，认为其处事态度与公德心早已备受质疑；不过也有网民保持理性，呼吁外界应“一事还一事”，先关注当年涉事孕妇的身体状况，切勿盲目跟风。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_rong-zishan-3.jpg%3Fitok%3DTpA-iZLx&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_rong-zishan-3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_rong-zishan-2.jpg%3Fitok%3DCV40Xekn&q=75" alt="20岁中国男星荣梓杉被控性侵案 警方证实已逮捕，律师示警最重死刑"></div><p align="center"><em>20岁中国男星荣梓杉被控性侵案 警方证实已逮捕，律师示警最重死刑</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_rong-zishan-2.jpg?w=800&ssl=1&quality=75" alt="20岁中国男星荣梓杉被控性侵案 警方证实已逮捕，律师示警最重死刑"></div><p align="center"><em>20岁中国男星荣梓杉被控性侵案 警方证实已逮捕，律师示警最重死刑</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F20251017_ent_rong-zishan-5.jpg%3Fitok%3DWfFv9ThS&q=75" alt="《隐秘的角落》荣梓杉遭控劈腿施暴 与前女友现身警局"></div><p align="center"><em>《隐秘的角落》荣梓杉遭控劈腿施暴 与前女友现身警局</em></p>
 
@@ -3106,7 +3130,7 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DbZWrRJVG&q=75" alt="“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_bts-1.jpg%3Fitok%3DSSuPeVDB&q=75" alt="62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_bts-1.jpg?w=800&ssl=1&quality=75" alt="62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3D4csXVvlf&q=75" alt="BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手"></div><p align="center"><em>BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手</em></p>
 
@@ -4049,3 +4073,77 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：控糖、控盐、高钠、高糖、味觉、饮食健康、不健康食物、隐形糖、隐形盐
+
+
+---
+### 老来才学唱歌，白交学费了吗？
+
+*2026-12-17 10:33｜高明*
+
+60岁才开始学唱歌，真的还有用吗？即便是知名歌手，很多到了这个年纪，高音越来越吃力，甚至需要降Key演唱，不少人难免怀疑：年纪这么大才找老师学唱歌，是不是白花钱？其实，答案恰恰相反。只要方法正确，60岁后学唱歌依然能改善发声、提升音质，关键是别再一味追求年轻时的高音。
+
+摘要：60岁后学唱歌不算晚。虽然年龄增长会影响声带弹性和呼吸力量，但普通人未必有长期用嗓损耗，仍可通过训练改善发声与音质。
+
+声乐训练重点在于放松喉部、加强共鸣与气息控制，并找到适合自己的音域，不必执着挑战年轻时的高音。
+
+想让学费花得值得，应找懂中老年教学和科学发声的老师，从音准、节奏、呼吸等基础练起，若持续沙哑或喉痛应先停练。
+
+学唱歌不只为了好听，也能帮助中老年人丰富生活、调节情绪，并增加社交互动。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-too-old-to-learn-singing_01.jpg%3Fitok%3D97Itlxws&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+
+即便是知名歌手，很多到了这个年纪，高音越来越吃力，甚至需要降Key演唱，不少人难免怀疑：年纪这么大才找老师学唱歌，是不是白花钱？
+
+只要方法正确，60岁后学唱歌依然能改善发声、提升音质，关键是别再一味追求年轻时的高音。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-too-old-to-learn-singing_02.jpg%3Fitok%3DJTrVrTk5&q=75"></div>
+
+随着年龄增长，声带的弹性、厚度及闭合能力可能发生变化，加上呼吸肌肉力量逐渐下降，都会影响发声表现。这也是部分资深歌手需要降低歌曲调性的原因。
+
+不过，职业歌手长期巡演、频繁演唱及不当发声方式，也可能造成声带疲劳或损伤。
+
+相比之下，普通人如果没有长期过度用嗓的经历，声带未必有明显职业性损耗。因此，60岁才开始学唱歌，并不代表已经错过最佳时机。
+
+声乐训练不能让老化的声带重新变回年轻状态，却能帮助改善发声技巧，让声音更稳定、更省力。
+
+减少喉咙用力：学会放松下巴、颈部及喉部肌肉，避免唱高音时一味用力挤压。
+
+改善声音共鸣：通过口腔、咽腔等共鸣训练，让声音更加圆润、饱满，不必靠大声喊唱。
+
+加强气息控制：学习协调呼吸与发声，让长音更稳定，减少唱到一半气息不足的问题。
+
+找到适合自己的音域：不必执着于年轻时的高音，选择适合年龄和声带条件的调性，中低音同样可以唱出韵味。
+
+首先，老师一定要选对。尽量找有中老年声乐教学经验、懂得科学发声的老师，而不是一味要求学生练高音、追求音量的教练。
+
+其次，不要急着挑战高难度歌曲。初期应把重点放在音准、节奏、呼吸、咬字及发声稳定度上。
+
+最后，练习必须循序渐进。如果出现持续声音沙哑、喉咙疼痛或发声困难，应暂停练习并寻求耳鼻喉科评估，不要硬撑。
+
+唱歌需要记忆歌词、旋律和节奏，也需要集中注意力及协调呼吸，对丰富日常生活、调节情绪和增加社交机会都有帮助。
+
+当然，唱歌不能保证预防失智或治疗呼吸系统疾病，但作为一种身心活动，确实值得中老年人尝试。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F02%2F20260702_sing-like-jay-chou-is-not-an-excuse_01.png%3Fitok%3D6me-a4gp&q=75" alt="“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！"></div><p align="center"><em>“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2F20260522_ls_bodysos_when-my-idols-cannot-sing-anymore_01.jpg%3Fitok%3D7sUWjBfL&q=75" alt="我的偶像“不能唱了”……"></div><p align="center"><em>我的偶像“不能唱了”……</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：唱歌、声带、嗓音、身体退化、老化、老年人、养生

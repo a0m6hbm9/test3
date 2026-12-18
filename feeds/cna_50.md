@@ -316,6 +316,292 @@
 
 
 ---
+### 俄羅斯千島群島規模7.2地震　氣象署發布海嘯消息嚴密監視
+
+*2026-12-18 21:38｜更新：2026-12-18 21:42｜黃巧雯*
+
+俄羅斯千島群島規模7.2地震 氣象署發布海嘯消息嚴密監視
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1117x691_wmkn_210419717461_0.jpg?w=800&ssl=1&quality=75" alt="氣象署18日晚間發布海嘯消息。（中央社檔案照片）"></div><p align="center"><em>氣象署18日晚間發布海嘯消息。（中央社檔案照片）</em></p>
+
+（中央社記者台北18日電）交通部中央氣象署今晚9時6分發布海嘯消息，俄羅斯千島群島發生規模7.2地震，太平洋海嘯警報中心研判可能在太平洋地區引發海嘯威脅，氣象署將嚴密監視海嘯的後續影響。
+
+氣象署表示，接獲太平洋海嘯警報中心通報，今晚台灣時間8時55分，在俄羅斯千島群島發生規模7.2地震，震央位於東經147.70度、北緯43.80度。
+
+氣象署指出，太平洋海嘯警報中心研判，可能在太平洋地區引發海嘯威脅，氣象署將嚴密監視海嘯的後續影響，隨時提供最新資訊。（編輯：管中維）1151218
+
+日本北海道外海規模7.2地震 最大震度5強
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：太平洋海嘯警報中心、交通部中央氣象署、海嘯、地震
+
+
+---
+### 高通證實正在全球裁員　反映手機晶片業績差衝擊
+
+*2026-12-18 21:34｜更新：2026-12-18 21:47｜張正芊*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/960x640_wmkn_642350189279_0.jpg?w=800&ssl=1&quality=75" alt="美國晶片業巨擘高通證實正在全球進行裁員。（路透社）"></div><p align="center"><em>美國晶片業巨擘高通證實正在全球進行裁員。（路透社）</em></p>
+
+（中央社倫敦18日綜合外電報導）美國晶片業巨擘高通（Qualcomm）今天在向倫敦證券交易所遞交有關收購英國同業Alphawave的監管文件中揭露，其正在全球進行裁員，但未說明集團有多少職位會受影響。
+
+路透社10月已獨家披露，高通執行長艾蒙（Cristiano Amon）發布內部通知表示，將在年度考核後在全球進行「以績效為依據的裁員」。如今消息證實這則報導。
+
+高通是全球最大智慧手機晶片製造商之一，但今年因記憶體價格飆漲，導致消費性電子產品在幾個主要市場需求受影響、銷售銳減，衝擊到高通。
+
+高通11月發布的第4季智慧手機晶片銷售額不如華爾街預期，歸咎於需求疲軟及iPhone製造商蘋果（Apple）相關營收下滑。當時高通股價便應聲下跌。
+
+高通今天在申報文件中說，其原先預期，去年已完成的Alphawave收購案不會造成這家公司人力有任何顯著裁減；但如今預估，原屬Alphawave的員工將有約5%被裁。（編譯：張正芊）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：艾蒙、蘋果、裁員、高通、手機晶片
+
+
+---
+### 以色列新總理：以軍將續留加薩　哈瑪斯仍未瓦解
+
+*2026-12-18 21:28｜更新：2026-12-18 21:54｜陳正健*
+
+以色列新總理：以軍將續留加薩 哈瑪斯仍未瓦解
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/895x600_wmkn_87846431579_0.jpg?w=800&ssl=1&quality=75" alt="以色列新總理艾森科特（Gadi Eisenkot）18日表示，以軍在「可預見的未來」將繼續留在加薩。（路透社）"></div><p align="center"><em>以色列新總理艾森科特（Gadi Eisenkot）18日表示，以軍在「可預見的未來」將繼續留在加薩。（路透社）</em></p>
+
+（中央社耶路撒冷18日綜合外電報導）以色列新總理艾森科特（Gadi Eisenkot）今天表示，以軍在「可預見的未來」將繼續留在加薩，這場歷時3年的大規模戰爭仍未實現瓦解哈瑪斯（Hamas）的目標。
+
+法新社報導，艾森科特視察加薩邊境附近時指出：「這項部署將持續非常長的時間；我認為在可預見的未來不會結束，原因很簡單：我們在戰爭第一週訂定的戰爭目標，也就是瓦解伊斯蘭聖戰組織和哈瑪斯的軍事及治理力量，至今仍未實現。」
+
+艾森科特曾任以色列國防軍參謀總長，於本月10日就任以色列總理，取代前總理尼坦雅胡（Benjamin Netanyahu）。（編譯：）1151218
+
+艾森科特從步兵走向總理大位 如何領導以色列聯合政府成關鍵
+
+以色列通過成立調查委員會 追查哈瑪斯恐攻維安疏失
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：艾森科特、總理、以色列國防軍、以色列、哈瑪斯、伊斯蘭聖戰組織、尼坦雅胡、加薩
+
+
+---
+### 徵信社3人認助中共跟監八炯、閩南狼　2027年1月宣判
+
+*2026-12-18 21:28｜更新：2026-12-18 21:51｜曹亞沿*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1268x900_wmkn_0_C20261218000205.jpg?w=800&ssl=1&quality=75" alt="徵信社經理王秉宏涉配合中共跨國鎮壓，派員跟監、蒐集網紅八炯（圖）及閩南狼個人資料，王秉宏與2名徵信社外務員遭起訴。八炯18日到台灣新北地方法院出庭，庭後呼籲應有新法律重罰才能遏止跨國鎮壓犯罪。（讀者提供）中央社記者曹亞沿傳真 115年12月18日"></div><p align="center"><em>徵信社經理王秉宏涉配合中共跨國鎮壓，派員跟監、蒐集網紅八炯（圖）及閩南狼個人資料，王秉宏與2名徵信社外務員遭起訴。八炯18日到台灣新北地方法院出庭，庭後呼籲應有新法律重罰才能遏止跨國鎮壓犯罪。（讀者提供）中央社記者曹亞沿傳真 115年12月18日</em></p>
+
+（中央社記者 曹亞沿 新北18日電）國華徵信社經理王秉宏配合中共跨國鎮壓，派員跟監、蒐集網紅八炯及閩南狼個人資料，王秉宏與2名徵信社外務員遭起訴。3人今天開庭認罪並向八炯致歉，全案2027年1月26日宣判。
+
+檢方調查，王秉宏去年接受上海市公安局官員及中共派遣人士指示，非法查詢閩南狼PYC（本名陳柏源）與八炯（本名温子渝）個資，還指派一統徵信社吳姓及劉姓外務人員跟監2人參加「反共護台」等活動及返回住處等行蹤。
+
+王秉宏彙整蒐集到的閩南狼、八炯及家屬個資、跟監照後，去年到中國向官員報告調查結果並轉交資料。中共國務院台灣事務辦公室、福建省泉州市公安局同年11月刊登閩南狼、八炯照片及身分證字號並發布通緝，還祭出舉報獎金。台灣新北地方檢察署依違反個資保護法起訴3人。
+
+台灣新北地方法院開庭，王秉宏坦承犯行，在庭上向八炯鞠躬道歉；吳姓與劉姓男子與律師討論後，認罪向八炯表達歉意，八炯請法官依法判決。
+
+全案改採簡式審判程序後辯論終結，法官裁定原本在押的王秉宏新台幣10萬元交保，並限制出境、出海。
+
+八炯庭後告訴媒體，全案僅以違反個資法起訴，台灣目前無法律能加重處罰配合境外勢力的協力者，呼籲應有新法律重罰。（編輯：李明宗）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：八炯、台灣新北地方檢察署、台灣新北地方法院
+
+
+---
+### 黃國昌：民眾黨總統人選擬3月出爐　時程未與藍串通
+
+*2026-12-18 21:26｜黎婧*
+
+（中央社記者 黎婧 、張璦台北18日電）民眾黨主席黃國昌今天表示，民眾黨2028年總統人選預計3月出爐，與國民黨的時程只是剛好一致，沒有跟國民黨串通，找副手也不是最重要的事；對於創黨主席柯文哲胞妹柯美蘭預告明年離開醫療跑道投入政治工作，黃國昌說，柯美蘭若投身公共事務，將是民眾黨2028年的重要戰力。
+
+民眾黨將在明年1月中旬召開的全國黨代表大會提出「2028年總統、副總統提名特別條例」，通過後立即啟動遴選，希望最遲3月完成；國民黨立法院黨團日前也發表聲明，主張黨中央應於明年3月中旬前提出總統參選人。
+
+黃國昌今天接受「政治一點明」節目專訪，主持人詢問民眾黨與國民黨的總統參選人選提名時程相近，雙方是否已有默契。黃國昌回應，「我完全沒有跟他們串通」。
+
+黃國昌指出，民眾黨對國民黨的誠意與善意沒有改變，即使民眾黨的總統參選人選於明年3月出爐，也不會因為國民黨的人選尚未確定，民眾黨就急著去找副手，因為找副手從來不是最重要的事。
+
+針對2028年大選藍白合議題，黃國昌表示，民眾黨持續展現最大的誠意與善意，只要確認兩黨的目標與政策大方向相同，即便有部分不同也沒關係。
+
+黃國昌說，在大方向、大綱領確認後，透過機制讓兩黨人選不論誰正誰副，都能在同一張選票上爭取最大支持、團結所有力量，這是民眾黨正在努力的方向；他希望國民黨也做一樣的努力，在成熟的時間點讓兩股力量匯聚起來，才能感動人民。
+
+對於柯美蘭宣布參選民眾黨第四屆黨代表爭取連任，並預告明年起將離開熟悉的醫療跑道、投入政治工作，黃國昌認為，柯美蘭是非常優秀的人才，若願意放下優渥的醫師生活投身公共事務，他會大力喝彩。（編輯：林克倫、林興盟）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：藍白合、柯美蘭、國民黨、柯文哲、立法院、民眾黨、黃國昌
+
+
+---
+### 日本北海道外海規模7.2地震　最大震度5強
+
+*2026-12-18 21:14｜更新：2026-12-18 21:50｜戴雅真*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1047x704_wmkn_494545400301_0.jpg?w=800&ssl=1&quality=75" alt="日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）"></div><p align="center"><em>日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）</em></p>
+
+（中央社記者 戴雅真 東京18日專電）日本北海道東方外海今天晚間發生規模7.2地震，震源深度40公里，北海道別海町觀測到最大震度5強，搖晃範圍遍及北海道、東北及關東部分地區。日本氣象廳指出，日本沿岸可能出現些微海面變動，但無須擔心海嘯造成災害。
+
+根據日本氣象廳觀測，地震發生於日本時間18日晚間9時55分左右（台灣時間晚間8時55分），震央位於北緯43.7度、東經147.0度，氣象廳一度發布緊急地震速報。
+
+北海道別海町觀測到最大震度5強；根室市、清里町、濱中町、中標津町及標津町觀測到震度5弱；函館市、釧路市、羅臼町等北海道多地，以及青森縣八戶市、岩手縣盛岡市等地均觀測到震度4。
+
+此外，宮城縣及山形縣部分地區觀測到震度3；北海道札幌市、宮城縣仙台市及秋田縣、福島縣、茨城縣、栃木縣、新潟縣部分地區觀測到震度2。就連關東地區的埼玉縣、千葉縣，以及日本海沿岸的石川縣輪島市也觀測到震度1。（編輯：楊昇儒）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：地震、北海道、日本氣象廳
+
+
+---
+### 甫完成6連霸　苗縣議員楊恭林涉賄選遭羈押
+
+*2026-12-18 21:10｜郭宣彣*
+
+（中央社記者 郭宣彣 苗栗縣18日電）苗栗縣無黨籍議員楊恭林今年九合一選舉甫完成「6連霸」，但因涉及賄選案遭檢方認定罪嫌重大，且有逃亡、勾串共犯及證人之虞，向法院聲請羈押禁見獲准。
+
+苗栗地檢署今天發布新聞指出，檢察官曾亭瑋、馮美珊、石東超指揮苗栗縣警察局大湖分局、刑警大隊、法務部調查局台中調查站、苗栗縣調查站，偵辦縣議員候選人現金賄選案，自選前至今發動多波搜索、拘提、傳喚及通知，期間接續向法院聲請蕭姓、劉姓、曾姓、戴姓被告羈押禁見獲准。
+
+檢察官進一步向上溯源，認楊恭林涉犯公職人員選舉罷免法第99條第1項之投票行賄罪，犯罪嫌疑重大，且有事實足認有逃亡、勾串共犯及證人之虞，向法院聲請羈押禁見。苗栗地方法院今天下午開庭審理後，裁准羈押禁見。
+
+楊恭林是苗栗縣第六選區（大湖鄉、獅潭鄉、卓蘭鎮）資深議員，此次選舉剛完成「6連霸」，但在距離宣誓就職日前1週遭羈押，恐無法完成宣誓。
+
+依據內政部2006年函釋，縣市議員因故未能於規定日期宣誓就職，需要在議會第2個定期會畢會前辦理完成，如果以1個會期半年的概念，原則上是1年內要宣誓就職。（編輯：龍柏安）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：苗栗地檢署、苗栗地方法院、法務部調查局、苗栗縣警察局、公職人員選舉罷免法
+
+
+---
+### 澎湖消防局推防災強韌台灣計畫　獲全國特優
+
+*2026-12-18 21:09｜更新：2026-12-18 21:16*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1228x900_wmkn_0_C20261218000185.jpg?w=800&ssl=1&quality=75" alt="內政部18日在台北舉辦「強韌台灣大規模風災震災整備與協作計畫」114年績優單位暨115年績優韌性社區頒獎典禮，其中澎湖縣政府獲「特優」肯定，由消防局長許文光（右）代表接受消防署長蕭煥章（左）頒獎表揚。（澎湖縣消防局提供）中央社 115年12月18日"></div><p align="center"><em>內政部18日在台北舉辦「強韌台灣大規模風災震災整備與協作計畫」114年績優單位暨115年績優韌性社區頒獎典禮，其中澎湖縣政府獲「特優」肯定，由消防局長許文光（右）代表接受消防署長蕭煥章（左）頒獎表揚。（澎湖縣消防局提供）中央社 115年12月18日</em></p>
+
+（中央社澎湖縣18日電）澎湖縣政府消防局今天表示，縣府在推動「強韌台灣大規模風災震災整備與協作計畫」評核勇奪縣市政府「特優」，消防局長許文光代表受獎。
+
+根據消防局發布新聞稿，獲獎展現澎湖長期推動防災工作，逐步建立政府與民間共同參與的防災體系。
+
+內政部在高雄車站辦「115年災害防救科技韌性成果展」，結合「強韌台灣大規模風災震災整備與協作計畫」114年度績優單位及人員頒獎典禮、台灣民間自主緊急應變隊（T-CERT）誓師大會暨績優隊伍表揚。
+
+消防局表示，澎湖受地理環境及交通條件限制，災害發生時外部救援資源可能無法即時抵達，須強化在地自主防災能力，縣府持續推動韌性社區、防災士培訓及T-CERT等工作，整合政府、公所、社區、企業與民間力量，逐步建構多層次防災網絡。（編輯：李明宗）1151218
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1411x900_wmkn_0_C20261218000186.jpg?w=800&ssl=1&quality=75" alt="澎湖縣消防局在內政部舉辦的「強韌台灣大規模風災震災整備與協作計畫」評鑑中，榮獲績市政府組「特優」肯定，由消防局長許文光（左）18日代表赴台北接受表揚。（澎湖縣消防局提供）中央社 115年12月18日"></div><p align="center"><em>澎湖縣消防局在內政部舉辦的「強韌台灣大規模風災震災整備與協作計畫」評鑑中，榮獲績市政府組「特優」肯定，由消防局長許文光（左）18日代表赴台北接受表揚。（澎湖縣消防局提供）中央社 115年12月18日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：澎湖縣政府消防局、澎湖縣政府、許文光、內政部
+
+
+---
 ### 宜陽軍艦火警上士殉職　賴總統要求查明原因檢討工安
 
 *2026-12-18 20:14｜更新：2026-12-18 20:24｜葉素萍*
@@ -352,129 +638,11 @@
 
 
 ---
-### 情侶檔找親友詐保逾9000萬元　振興醫師涉案
-
-*2026-12-18 19:59｜林長順*
-
-（中央社記者 林長順 、沈佩瑤台北18日電）王姓與陳姓情侶檔涉找親友組詐保集團，佯裝疾病就診，向保險公司詐領保險金，總計詐得超過新台幣9000萬元，振興醫院朱姓醫師涉案，遭拘提12人今天移送檢方複訊。
-
-振興醫院院長魏崢告訴中央社記者，案件正由檢警偵辦，相關單位未向院方透露案情，院方也無法主動過問，須待調查結果出爐才能釐清。
-
-魏崢表示，院方不斷要求醫師與員工守規矩、善待病人，而這是醫師個人行為，院方必定配合檢警釐清真相，後續是否懲處將待調查結果出爐、對案情有初步了解後再進一步處置。
-
-檢警調查，王姓男子、陳姓女子情侶檔分別找父母、兄弟及友人組詐保集團，自民國109年起佯裝罹患精神方面疾病等求診多家醫院，再向保險公司請領高額保險金；據檢方統計，近6年詐領金額超過9000萬元。
-
-檢警查出情侶檔等人另以罹患疾病為由，求診朱姓醫師，朱姓醫師疑開立不實診斷證明，讓詐保集團向保險公司詐得數百萬元保險金。
-
-承辦檢察官見時機成熟，昨天指揮內政部警政署刑事警察局兵分19路搜索情侶檔等人住居所及朱姓醫師辦公處所，拘提情侶檔、朱姓醫師等12人到案，依中華民國刑法詐欺、違反保險法等罪移送台灣台北地方檢察署複訊。（編輯：李明宗）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：振興醫院、魏崢、內政部警政署刑事警察局、台灣台北地方檢察署
-
-
----
-### 豬哥亮驚喜現身「大錢入港」　王陽明打破形象起乩演出
-
-*2026-12-18 19:57｜王心妤*
-
-（中央社記者 王心妤 台北18日電）電影「大錢入港」明年2月上映，今天發布前導預告，讓已故綜藝天王豬哥亮透過AI「復活」，甚至還念出「ㄟ唉（AI），就不會死」的諧音哏；王陽明也在片中拋開偶包成三太子乩身。
-
-「大錢入港」由喜翔、王陽明、張榕容、鄭人碩，以及九孔、王中平、李國超、韓菲、方甯、陳瓊美、黃錦雯、謝順福、徐謀俊、吳勇峰、施柏全、洪愛莉主演，片中角色為了求發財使盡全力，笑料不斷。
-
-王陽明片中化身三太子乩身，一改過往螢幕上的帥哥形象，用國語、台語、英語連飆高音，「豬哥亮」的聲音也吐槽「假鬼假怪」，預告上線後也引來網友驚喜留言：「豬哥亮終於回來了！」
-
-王陽明表示，此次演出應該能讓所有人耳目一新，「這是前所未見的我，對我來說蠻挑戰的，請大家期待。」張榕容則說，電影氣氛歡樂有喜氣，有次導演更誇她適合演出「豬肉攤的扛壩子」，讓她更加期待觀眾看到她的角色。（編輯：龍柏安）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：鄭人碩、豬哥亮、喜翔、張榕容、王陽明、AI
-
-
----
-### 赴港上市　台資企業：跟著海外客戶需求走
-
-*2026-12-18 19:53｜更新：2026-12-18 20:06｜李雅雯*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000176.jpg?w=800&ssl=1&quality=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
-
-（中央社記者 李雅雯 昆山18日電）滬士電子、昆山瑪冀電子等在中國的台資企業規劃赴港上市。主要原因在於，海外客戶投資A股的難度較高，赴港上市有助於吸引海外資金，配合海外客戶投資需求走。
-
-中國全國台灣同胞投資企業聯誼會（台企聯）、中國國務院台灣事務辦公室（國台辦）、中國證券監督管理委員會（證監會）等單位今天在江蘇昆山舉辦「台資企業上市政策說明會」。
-
-昆山台資企業、印刷電路板（PCB）大廠滬士電子於2010年在深交所上市；去年11月向港交所遞件上市申請，規劃成為「A+H」。滬士電子股份有限公司副總經理李明貴對媒體表示，另外申請在港上市、發行H股的主要原因在於，抓緊主要客戶對於公司投資的契機。
-
-李明貴提到，公司在產業發展、技術迭代等部分「必須跟著客戶走」，尤其是跟著輝達（NVIDIA）這類主要客戶走。外資客戶投資A股較困難，目前有客戶表態要投資公司，希望能夠到香港上市，這對於公司整體發展來說只有好處，沒有什麼壞處。
-
-昆山台資企業、昆山瑪冀電子股份有限公司提供先進製程晶片用功率電感器解決方案，其在今年3月向港交所遞件上市申請。昆山瑪冀電子股份有限公司董事長趙宜泰對媒體指出，選擇赴港上市原因在於，海外客人投資A股「很難」，所以較好的選擇是港股。
-
-趙宜泰提到，目前公司布局以人工智慧（AI）市場為主，AI產業發展快速，必須增加固定資產投資。上市將讓公司融資更快速、成本更低，幫助公司在AI領域持續發展；上市也讓公司公開透明化，使客戶更具備信心。
-
-趙宜泰分享籌備上市經驗。他說，首要條件是各個項目必須合乎規範，對於未來的經營路徑、經營預期必須有較明確規劃，加強公司內控是很重要的。
-
-台企聯會長韓螢煥於致詞時提到，登陸中國市場是台資企業拓展融資的管道；不過可以看到一些台資企業在走向資本市場的道路上仍有困難，包括對於上市政策與審核規則了解不夠，在股權架構、關聯交易、財務規範、公司治理等方面，還存在需要逐步處理的問題。
-
-上海證券交易所（上交所）市場發展部副總監彭義剛在說明會上介紹，上交所為目前台資企業上市主要市場，以製造業為主。
-
-彭義剛強調，目前監管原則為嚴防財務造假情況，建議有意籌備上市的企業，除了強化本身技術、聚焦主業發展、合理加大研發投入外，尤其要嚴守財務真實的底線，強化內部控制和管理，確保企業誠信經營。
-
-公開資料顯示，目前在中國上市的台資企業計有67家。（編輯：廖文綺）1151218
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000177.jpg?w=800&ssl=1&quality=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000178.jpg?w=800&ssl=1&quality=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、證監會、港交所、國台辦、香港、台商、台企聯、中國國務院
-
-
----
 ### 蔣萬安證實見鄭麗文　提聽取國民黨團聲音等3建議
 
-*2026-12-18 19:48｜葉蓁芸*
+*2026-12-18 19:48｜更新：2026-12-18 21:36｜葉蓁芸*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/2000x1458_wmky_26626684679671_202612180171000000.jpg?w=800&ssl=1&quality=75" alt="台北市長蔣萬安（中）18日晚間赴瑠公公園出席「東區奇幻尋羊夜」點燈儀式，抵達現場後和與會來賓打招呼、握手致意。中央社記者趙世勳攝 115年12月18日"></div><p align="center"><em>台北市長蔣萬安（中）18日晚間赴瑠公公園出席「東區奇幻尋羊夜」點燈儀式，抵達現場後和與會來賓打招呼、握手致意。中央社記者趙世勳攝 115年12月18日</em></p>
 
 （中央社記者 葉蓁芸 台北18日電）台北市長蔣萬安今天證實已與中國國民黨主席鄭麗文會面表示，他建議鄭麗文多與縣市首長交換意見、多聽取國民黨立法院黨團及國民黨籍立法委員聲音，及與台灣民眾黨等保持溝通。
 
@@ -503,44 +671,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：鄭麗文、卓榮泰、立法院、台灣民眾黨、蔣萬安、中國國民黨、中正紀念堂
-
-
----
-### HBL北市成功首闖8強　教練蔡君豪等了11年喊開心
-
-*2026-12-18 19:47｜更新：2026-12-18 20:16｜陳容琛*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1334x900_wmkn_0_C20261218000183.jpg?w=800&ssl=1&quality=75" alt="高中籃球聯賽HBL北市成功（圖）18日在12強複賽以81比75擊敗錦和高中，加上東泰高中力退南山高中，憑藉對戰勝分差優勢，完成校史首次挺進8強紀錄。（高中體總提供）中央社記者陳容琛傳真 115年12月18日"></div><p align="center"><em>高中籃球聯賽HBL北市成功（圖）18日在12強複賽以81比75擊敗錦和高中，加上東泰高中力退南山高中，憑藉對戰勝分差優勢，完成校史首次挺進8強紀錄。（高中體總提供）中央社記者陳容琛傳真 115年12月18日</em></p>
-
-（中央社記者 陳容琛 台北18日電）高中籃球聯賽HBL北市成功今天以81比75擊敗錦和高中，並靠著對戰優勢完成校史首次挺進8強紀錄，等這一刻長達11年的教練蔡君豪表示，很開心締造生涯執教里程碑。
-
-從104學年度挑戰HBL甲組賽事，北市成功始終無緣8強席次，不過這次12強複賽在「雙箭頭」王振嘉、高丞閎的帶領下，不僅在昨天關鍵戰役寫下校史首度在HBL賽場打敗傳統強權南山高中，加上東泰高中以全勝之姿鎖定分組龍頭，讓北市成功如願締造首闖8強紀錄。
-
-101學年度開始執教北市成功的蔡君豪，賽後接受中央社採訪時透露，其實這屆先發整體素質、經驗值不如其他學校，不過他們平常很努力練習，靠團隊在場上打拚，尤其是王振嘉、高丞閎在緊要關頭挺身而出，成為打破校史最佳的關鍵，「很開心完成生涯執教1個里程碑」。
-
-場邊關注東泰戰況，蔡君豪笑說一開始相當緊張，畢竟晉級掌握權在別人手上，但他對東泰實力很熟悉，從首節就感覺整體發揮比對手來得穩定，因此心情比較放鬆一點。
-
-蔡君豪提到，其實中間幾屆也有機會拚8強，只是最後都未能如願，但他仍沒有想太多，秉持每天堅持目標信念，要求學生做好本分，而這次擁有不錯籤運，他特別鼓勵球員把握住機會，「他們也展現想要贏球企圖心，利用自己時間情蒐，主動分析、討論，才能締造校史最好成績」。
-
-HBL男生組12強複賽分成A、B兩組，取分組前3名直接挺進8強，其餘學校則必須通過外卡戰考驗，而B組維持不敗的東泰，攜手南山、北市成功晉級，尋求3連霸的松山高中則獲得A組龍頭，攜手彰縣成功搶下8強門票。（編輯：管中維）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：東泰高中、HBL
 
 
 ---
@@ -616,7 +746,9 @@ HBL男生組12強複賽分成A、B兩組，取分組前3名直接挺進8強，�
 ---
 ### 蕭副總統談AI發展　能源韌性是全球共同挑戰
 
-*2026-12-18 19:26｜葉素萍*
+*2026-12-18 19:26｜更新：2026-12-18 21:11｜葉素萍*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1351x900_wmkn_0_C20261218000198.jpg?w=800&ssl=1&quality=75" alt="副總統蕭美琴18日出席中國電機工程學會會員暨會員代表大會。（總統府提供）中央社記者葉素萍傳真 115年12月18日"></div><p align="center"><em>副總統蕭美琴18日出席中國電機工程學會會員暨會員代表大會。（總統府提供）中央社記者葉素萍傳真 115年12月18日</em></p>
 
 （中央社記者 葉素萍 台北18日電）副總統蕭美琴今天表示，產業發展需要更具韌性的能源基礎，這不僅是台灣，也是全球共同面臨的挑戰，尤其美國正就建置人工智慧資料中心所衍生的能源需求與挑戰進行諸多對話，期盼工程界持續發揮專業，攜手因應全球性挑戰。
 
@@ -800,6 +932,160 @@ CSRI是總部設於倫敦的政策研究機構，由香港立法會前議員郭�
 
 
 ---
+### 共同社：日中關係僵局難解　對美傾斜日益明顯
+
+*2026-12-18 20:52｜馮昭*
+
+（中央社台北18日電）日本首相高市早苗今年秋季以來配合出席各項國際會議展開的一系列外交行程落幕。日本共同社撰文分析，綜觀這段期間的外交表現，日中關係仍看不到改善前景，日本外交重心不得不繼續向美國傾斜。
+
+日本共同社中文網17日刊文表示，高市早苗在國會就台灣議題的答辯（2025年11月「台灣有事」說）導致對中關係惡化，已成為沉重負擔。
+
+據日本政府相關人士透露，美國總統川普敦促高市早苗與中國國家主席習近平對話，持續面臨在大國之間艱難周旋的局面。
+
+文章分析，高市早苗繼11月在中國深圳舉行的亞太經濟合作會議（APEC）領袖峰會後，於12月20國集團（G20）峰會訪美期間，再次尋求與習近平對話的機會。儘管以支援甘肅地震災區為話題實現了交談，但最終仍未能找到改善關係的突破口。
+
+另一方面，儘管當時尚未正式決定，高市仍告知川普，日本政府「將於近期公布『國家安全保障戰略』」。考量到川普要求盟國增加國防支出，高市在訪美前便敲定，將2027年度起5年間的國防支出定為約66.3兆日圓（新台幣13兆5400億元）。首相官邸相關人士透露：「這場會談是經過周密規劃後舉行的。」
+
+高市並請求川普協助北韓綁架日本人問題，以及俄羅斯拘留北海道新聞社記者一事。在日本與北韓、俄羅斯之間難題堆積如山的情況下，也給外界留下「依賴美國」的印象。
+
+在「多元外交」方面，文章指出，歷任日本首相一直積極利用聯合國大會、東南亞國家協會（ASEAN）相關領袖會議、APEC峰會、G20峰會等國際會議，作為領袖外交的舞台。
+
+2017年，時任日本首相安倍晉三出席4場國際會議期間，舉行的正式雙邊會談次數合計超過30次。2022年和2023年，時任日本首相岸田文雄也分別舉行10次以上。
+
+高市在今年聯合國大會期間、東協相關領袖會議期間、G20峰會期間各舉行3次雙邊會談。但她未利用出席會議的機會，順道訪問會議主辦國以外的國家。
+
+自民黨資深人士指出：「為了避免出現美中兩國攜手合作的局面，與歐洲及東協各國建立關係也很重要。」曾任閣員的人士推測：「只要高市擔任首相，惡化的日中關係就不會改變。」（編輯： 馮昭 /廖文綺）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：日中關係、美國、習近平、高市早苗、亞太經濟合作會議、安倍晉三、川普、日本、中國、20國集團
+
+
+---
+### 日本新版安保3文書出爐　中國仍是最大戰略挑戰
+
+*2026-12-18 20:49｜更新：2026-12-18 21:13｜戴雅真*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/2000x1333_wmkn_36505657807150_0.jpg?w=800&ssl=1&quality=75" alt="日本國旗。（圖取自Unsplash圖庫）"></div><p align="center"><em>日本國旗。（圖取自Unsplash圖庫）</em></p>
+
+（中央社記者 戴雅真 東京18日專電）日本政府今天通過新版「國家安全保障戰略」等安保3文書，除了維持「非核三原則」、仍將中國定位為「前所未有的最大戰略挑戰」，也強調與美國深化包括核武在內的嚇阻合作，並針對中國在台灣周邊軍事活動及實戰能力的提升加強警戒。
+
+日本政府今天召開臨時內閣會議，通過新版「國家安全保障戰略」、「國家防衛戰略」及「防衛力整備計畫」等安保3文書。
+
+日本政府指出，國際社會正迎來歷史性且根本性的變革期，國際秩序面臨重大挑戰，全球不確定性日益增加，美國也認為，世界已不再處於由美國一國支撐國際秩序的時代。加上人工智慧（AI）等科技發展改變作戰型態，日本政府抱持強烈危機感，認為僅憑2022年制定的安保戰略，已難以在加速變化的國際環境中維護國家利益，因此決定重新制定戰略。
+
+在備受關注的非核三原則方面，新版文件載明將「作為政策方針予以堅持」，未針對「不引進核武」明列例外情況，同時強調深化與美國包括核武在內的延伸嚇阻合作。
+
+在日本周邊安全保障環境方面，新版沿用2022年版對中國、北韓及俄羅斯的基本定位，指出中國的對外姿態及軍事動向仍是日本與國際社會深切關切的事項。
+
+文書中指出，在確保日本及國際社會和平與安全、強化以法治為基礎的自由開放國際秩序方面，中國「仍然是前所未有的最大戰略挑戰」，日本應透過綜合國力，以及與同盟國、理念相近國家的合作加以因應。這段文字基本上沿用上一版的措辭。
+
+「每日新聞」先前報導，執政黨內在討論修訂安保3文書時，一度出現將中國定位提升為「威脅」的主張，但政府最終仍維持現行戰略的基本認知，將中國「是前所未有的最大戰略挑戰」微調為「仍然是前所未有的最大戰略挑戰」。
+
+北韓的軍事動向則被定位為「更加重大且迫切的威脅」，與上一版相同；俄羅斯在印太地區的軍事活動，加上與中國的戰略合作及與北韓的軍事合作，仍是「安全保障上的強烈疑慮」，同樣沿用上一版的表述方式。
+
+新版文書增加了中國、俄羅斯及北韓相互合作的相關內容，指出隨著3國持續發展、擴充核戰力並推動現代化，日本周邊情勢變得更加嚴峻且複雜。
+
+在台灣議題方面，新版將中國對台灣「堅持和平統一方針」的措辭改為「表明和平統一方針」。除了指出中國在台灣周邊海空域的軍事活動日益活躍，更首度寫入中國「透過實戰性演習提升具體行動的熟練度」。
+
+此外，新版也調整對台關係的論述順序，將台灣是日本「極為重要的夥伴及珍貴的友人」提前敘述，再交代基於1972年日中共同聲明，日本與台灣維持非政府間實務關係的基本立場不變。
+
+新版仍強調，台海和平與穩定是國際社會安全與繁榮不可或缺的要素，但未納入日本首相高市早苗去年11月在國會答辯時，提及台灣有事可能構成日本「存亡危機事態」的論述。
+
+日本電視台政治部部長井上幸昌分析，高市早苗經常強調「自己的國家自己守護」，這次修訂充分凸顯這項理念，背後除了東亞安全保障環境日益嚴峻之外，另一項重要因素是同盟國美國的動向。
+
+近年美國日益強調「美國優先」，日本擔憂美國在東亞的影響力可能減弱，形成權力真空，進而使中國勢力範圍擴大，因此有必要事先強化自身防衛能力。
+
+井上指出，國際政治中的「同盟困境」，是指同盟國一方面擔心被捲入對方的戰爭，另一方面也擔心在緊急事態發生時遭到盟友拋棄。日本這次強化防衛力，一定程度反映對遭美國拋棄的憂慮。
+
+與此同時，美國川普政府要求日本等同盟國增加防衛支出，日本也希望透過回應美方要求，維持日美同盟關係，促使美國繼續維持在東亞的影響力。
+
+新版安保戰略雖然將中國定位為「最大戰略挑戰」，卻提到日本政府將持續推動日中戰略互惠關係。
+
+「每日新聞」披露，這段對中外交措辭一度引發政府與自民黨人士之間的角力。一名推崇已故前首相安倍晉三、曾擔任自民黨3大要職的重量級人士，對推進日中戰略互惠關係的內容表示不滿，要求外務省高層採用對中國更為強硬的措辭。
+
+然而，由於相關文字是依據高市早苗的意向擬定，政府方面不願修改，這名自民黨重量級人士16日提出，以明文記載安倍名字，作為接受現有措辭的條件。
+
+政府方面認為，若僅在註釋中以陳述歷史事實的方式提及安倍，不會影響整份文件的脈絡，因此接受這項要求。
+
+新版國家安全保障戰略最終在序論的註釋中記載，日本外交方針「自由開放的印度太平洋」（FOIP）是由2016年8月時任首相安倍晉三所倡議。
+
+據悉，這名自民黨重量級人士還特別要求政府方面，「要讓高市首相知道，這是我提出的要求」。（編輯：陳慧萍）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：非核三原則、國家安全保障戰略、人工智慧、美國、外務省、高市早苗、安倍晉三、日本政府、中國
+
+
+---
+### 日本送酵母升空挑戰宇宙釀酒　盼太空啤酒商品化
+
+*2026-12-18 20:34｜更新：2026-12-18 21:35｜洪培英*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1080x708_wmkn_195328210988_0.jpg?w=800&ssl=1&quality=75" alt="日本正嘗試在太空釀造啤酒，並期望有朝一日將其商品化。圖為「伊勢角屋」釀酒廠展示的啤酒。（路透社）"></div><p align="center"><em>日本正嘗試在太空釀造啤酒，並期望有朝一日將其商品化。圖為「伊勢角屋」釀酒廠展示的啤酒。（路透社）</em></p>
+
+（中央社伊勢18日綜合外電報導）日本正嘗試在太空釀造啤酒，並期望有朝一日將其商品化。國際太空站（ISS）一名太空人上週轉開一個塑膠瓶的瓶蓋，接著搖晃瓶身，展開日本首款太空釀造啤酒的製作過程。
+
+路透社報導，在地面上，日本太空機構位於東部城市筑波的設施內，幾名技術人員聚集在螢幕前，透過專線連線觀看關鍵第一步：釋出5個特製瓶罐瓶蓋中的酵母，讓酵母與瓶內液體混合。
+
+這項計畫由名古屋電機工程承包商「高砂電氣」（Takasago Electric）發起，該公司與精釀啤酒廠「伊勢角屋」（Isekado）合作，於上月將麥芽汁及酵母送上國際太空站。這兩者是釀造任何啤酒都不可或缺的關鍵原料。
+
+在太空軌道上釀酒與地球上的做法截然不同，太空沒有重力產生的自然對流，即讓酵母與營養物質在啤酒發酵過程中持續混合的液體流動，因此需要太空人不時搖晃瓶子。
+
+兩週後，這些瓶子將被放進冰箱停止發酵，等到明年5月左右運回地球。這番努力的成果呢？5個塑膠瓶中，將有總共約有100毫升還不能算是真正啤酒的液體。
+
+待這些樣本返回地球，研究人員將取出在太空軌道上開始生長的酵母，並用來釀造一款名為「太空培育酵母艾爾啤酒」（Space-grown Yeast Ale）的產品。
+
+高砂電氣與伊勢角屋希望未來能將這款啤酒推向商業市場，但目前尚未決定售價及生產批量。（編譯： 洪培英 ）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國際太空站
+
+
+---
 ### CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 *2026-12-18 19:35｜更新：2026-12-18 19:59｜張正芊*
@@ -924,97 +1210,37 @@ CNN分析FlightRadar24和Airframes.io上的飛航資料後也發現，過去3個
 
 
 ---
-### 秘魯安地斯山區土石流　至少19死13人失蹤
+### 赴港上市　台資企業：跟著海外客戶需求走
 
-*2026-12-18 18:10｜陳正健*
+*2026-12-18 19:53｜更新：2026-12-18 20:06｜李雅雯*
 
-秘魯安地斯山區土石流 至少19死13人失蹤
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000176.jpg?w=800&ssl=1&quality=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
-（中央社利馬17日綜合外電報導）秘魯當局今天表示，秘魯安地斯山（Andes）山區發生土石流，掩埋多棟山坡民宅，至少造成19人死亡，數十戶家庭流離失所。
+（中央社記者 李雅雯 昆山18日電）滬士電子、昆山瑪冀電子等在中國的台資企業規劃赴港上市。主要原因在於，海外客戶投資A股的難度較高，赴港上市有助於吸引海外資金，配合海外客戶投資需求走。
 
-法新社報導，秘魯官員指出，泥流夾帶岩石昨晚席捲宛卡瓦利省（Huancavelica）阿森松區（Ascension），導致十多人失蹤。
+中國全國台灣同胞投資企業聯誼會（台企聯）、中國國務院台灣事務辦公室（國台辦）、中國證券監督管理委員會（證監會）等單位今天在江蘇昆山舉辦「台資企業上市政策說明會」。
 
-秘魯副國防部長齊加拉（Edwin Zegarra）在今天搜救行動結束後表示：「目前已尋獲19具遺體，另有13人失蹤。」（編譯：）1151218
+昆山台資企業、印刷電路板（PCB）大廠滬士電子於2010年在深交所上市；去年11月向港交所遞件上市申請，規劃成為「A+H」。滬士電子股份有限公司副總經理李明貴對媒體表示，另外申請在港上市、發行H股的主要原因在於，抓緊主要客戶對於公司投資的契機。
 
----
+李明貴提到，公司在產業發展、技術迭代等部分「必須跟著客戶走」，尤其是跟著輝達（NVIDIA）這類主要客戶走。外資客戶投資A股較困難，目前有客戶表態要投資公司，希望能夠到香港上市，這對於公司整體發展來說只有好處，沒有什麼壞處。
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+昆山台資企業、昆山瑪冀電子股份有限公司提供先進製程晶片用功率電感器解決方案，其在今年3月向港交所遞件上市申請。昆山瑪冀電子股份有限公司董事長趙宜泰對媒體指出，選擇赴港上市原因在於，海外客人投資A股「很難」，所以較好的選擇是港股。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+趙宜泰提到，目前公司布局以人工智慧（AI）市場為主，AI產業發展快速，必須增加固定資產投資。上市將讓公司融資更快速、成本更低，幫助公司在AI領域持續發展；上市也讓公司公開透明化，使客戶更具備信心。
 
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+趙宜泰分享籌備上市經驗。他說，首要條件是各個項目必須合乎規範，對於未來的經營路徑、經營預期必須有較明確規劃，加強公司內控是很重要的。
 
-下載中央社「一手新聞」APP，即時掌握最新消息
+台企聯會長韓螢煥於致詞時提到，登陸中國市場是台資企業拓展融資的管道；不過可以看到一些台資企業在走向資本市場的道路上仍有困難，包括對於上市政策與審核規則了解不夠，在股權架構、關聯交易、財務規範、公司治理等方面，還存在需要逐步處理的問題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+上海證券交易所（上交所）市場發展部副總監彭義剛在說明會上介紹，上交所為目前台資企業上市主要市場，以製造業為主。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+彭義剛強調，目前監管原則為嚴防財務造假情況，建議有意籌備上市的企業，除了強化本身技術、聚焦主業發展、合理加大研發投入外，尤其要嚴守財務真實的底線，強化內部控制和管理，確保企業誠信經營。
 
-標籤：秘魯、土石流
+公開資料顯示，目前在中國上市的台資企業計有67家。（編輯：廖文綺）1151218
 
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000177.jpg?w=800&ssl=1&quality=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
----
-### 涉嫌訓練中國飛官　美前陸戰隊軍官自澳洲引渡返美
-
-*2026-12-18 17:50｜陳正健*
-
-（中央社華盛頓17日綜合外電報導）美國司法部今天表示，前美國陸戰隊軍官杜甘（Daniel Duggan）已從澳洲引渡至美國，將面臨涉嫌非法訓練中國軍方飛行員的指控。
-
-法新社報導，美國哥倫比亞特區聯邦檢察官皮洛（Jeanine Pirro）指出，預計杜甘明天將首度在華盛頓法院出庭。
-
-皮洛在聲明中表示：「杜甘利用自己擔任美國陸戰隊飛行員所累積的專業知識，協助訓練與中國軍方有關聯的軍事人員，完全未取得美國法律規定的必要授權。」
-
-皮洛還說：「我國軍方投入大量資源，培養世界上最優秀的作戰人員，這些專業知識是為了保衛美國，而不是提升外國軍隊的作戰能力。」
-
-杜甘現年57歲，曾是AV-8B獵鷹式攻擊機（AV-8B Harrier）飛行員，2002年從美國陸戰隊退役，退役時官拜少校，他於2016年放棄美國國籍，成為澳洲公民。
-
-他於2017年在美國遭到起訴，罪名是涉嫌在南非一所飛行學校任職期間，訓練中國軍方飛行員在航空母艦上降落。
-
-杜甘被控洗錢，以及違反美國「國際武器貿易條例」（ITAR）和「武器出口管制法」（AECA），若所有罪名均成立，最高可被判處65年徒刑。
-
-美國人若未取得國務院核發的許可，不得向外國軍方提供國防服務。（編譯： 陳正健 ）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：杜甘、中國軍方、澳洲、美國司法部、陸戰隊
-
-
----
-### 日本新版安保3文書拍板　5年防衛費增至13兆
-
-*2026-12-18 17:38｜更新：2026-12-18 18:37｜戴雅真*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F2000x1403_wmkn_92424637972609_0.jpg&q=75" alt="日本政府18日在內閣會議上通過「國家安全保障戰略」等新版安保3文書，首相高市在首相官邸向記者發表演說。（共同社）"></div><p align="center"><em>日本政府18日在內閣會議上通過「國家安全保障戰略」等新版安保3文書，首相高市在首相官邸向記者發表演說。（共同社）</em></p>
-
-（中央社記者 戴雅真 東京18日專電）日本政府今天在內閣會議上通過「國家安全保障戰略」等新版安保3文書，未來5年防衛費將增至約66兆3000億日圓（約新台幣13兆4500億元），是現行的1.5倍。此外，為強化反擊能力，文件明載將研議是否引進核動力潛艦，並以在2027年度內得出結論為目標。
-
-產經新聞、共同社報導，日本自2027年度起的5年防衛費總額約為66兆3000億日圓，相當於現行（2023年到2027年度）規模的1.5倍。
-
-防衛費大幅增加的原因之一，是為了因應俄羅斯入侵烏克蘭後凸顯的「新型態作戰方式」。文書納入運用人工智慧（AI）加速決策、大規模運用無人機，以及建立生產基礎以強化「持續作戰能力」等措施。若加計相關經費，總額約達90兆日圓，至2031年度將達國內生產毛額（GDP）的約3%。為確保穩定財源，政府將研議未來調高法人稅。
-
-針對執政黨內部協商的焦點，即不擁有、不製造、不允許核武進入日本的「非核三原則」，新版文件記載「作為政策上的方針予以堅持」，沒有明列打破「不允許核武進入日本」的例外情況。
-
-針對核動力潛艦，歷任日本政府均以「原子能基本法」為依據，不允許日本擁有核動力潛艦。日本政府在內閣官房長官談話中表示，將考量與該法的一致性、經費及國際承諾等問題，「在不預設結論的情況下，進行全面且專業的研議」。
-
-文件明載，「將研議引進以核能作為動力的潛艦，並以2027年度內得出結論為目標」。
-
-新版安保3文書也納入自衛隊組織改革。陸上自衛隊將整合東部方面隊及東北方面隊，由現行5個方面隊改組為4個方面隊。此外，考量引進無人機可減少人力需求，陸上自衛隊將在未來約10年內，把編制員額由14萬9000人削減至13萬9000人，減少1萬人。
-
-另外，為了因應中國、俄羅斯及北韓深化關係而日益嚴峻的安全保障環境，日本政府將致力於自主強化嚇阻及應對能力。在2022年制定的「國家安全保障戰略」所提出的「外交力」、「防衛力」、「經濟力」、「技術力」及「情報力」5項要素之外，新版文書增加了「人才力」，透過6項要素相互連結及協同運作，大幅強化「綜合國力」。（編輯：陳慧萍）1151218
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000178.jpg?w=800&ssl=1&quality=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
 ---
 
@@ -1032,113 +1258,7 @@ CNN分析FlightRadar24和Airframes.io上的飛航資料後也發現，過去3個
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：非核三原則、國家安全保障戰略、核動力潛艦、人工智慧、國防、日本
-
-
----
-### 義大利外海移民船遇難　14人溺斃、32人生還
-
-*2026-12-18 17:16｜陳正健*
-
-義大利外海移民船遇難 14人溺斃、32人生還
-
-（中央社羅馬18日綜合外電報導）義大利紅十字會表示，一艘載運移民的小艇今天摸黑航行時撞上蘭佩杜薩島（Lampedusa Island）外海岩石，至少14人溺斃。
-
-義大利紅十字會人員萊（Alessia Lai）告訴法新社，救援人員已救起32名生還者，義大利海岸防衛隊仍在附近海域搜尋其他人。（編譯：）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：義大利海岸防衛隊
-
-
----
-### 挺川普帳戶為兒童投資　馬斯克與SpaceX將加碼捐股
-
-*2026-12-18 17:04｜陳正健*
-
-挺川普帳戶為兒童投資 馬斯克與SpaceX將加碼捐股
-
-（中央社洛杉磯17日綜合外電報導）美國科技富豪馬斯克（Elon Musk）今天表示，隨著越來越多家長為子女啟用川普帳戶，他與旗下美國太空探索科技公司（SpaceX）將每月捐贈額外股份。
-
-路透社報導，川普帳戶（Trump Account）是一種新設立、享有稅務優惠的兒童投資帳戶。馬斯克先前曾宣布，將從個人持股中，捐給符合資格的川普帳戶兒童每人1股SpaceX股票。（編譯：）1151218
-
-傳SpaceX聯手博通研發AI晶片 馬斯克否認
-
-特斯拉輔助駕駛獲歐盟成員國支持 可望全境推出
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：馬斯克、川普、太空探索科技公司
-
-
----
-### 韓國副總理盼出口自研AI產品　稱正與部分國家洽談
-
-*2026-12-18 16:59｜洪啓原*
-
-（中央社首爾18日綜合外電報導）韓國副總理裴慶勳表示，期盼出口自研人工智慧（AI）基礎設施、模型及應用程式，指出若干國家正關注韓國國家級AI服務進展，一些國家對本國AI產品感興趣、正和部分國家洽談中。
-
-兼任韓國科學技術資訊通信部（MSIT，下稱科技部）的裴慶勳告訴路透社，首爾志在成為全球AI領導者，他指出中東國家對韓國AI產品最感興趣，還說韓國正和中亞國家洽談中。
-
-裴慶勳說：「AI應該是任何人都能使用和從中受惠的技術。」他曾任LG AI研究院（LG AI Research）負責人，主導EXAONE系列AI模型研發工作。
-
-韓國政府發表的免費人工智慧（AI）服務於當地時間15日上午10時開放民眾使用，取名「全民 AI」（AI for All），當局將其定調為AI聊天機器人ChatGPT等外國AI服務的國產替代方案。
-
-科技部攜手電信公司鮮京電信（SK Telecom）、韓國電信（KT Corporation，KT）以及科技公司Kakao推出這些服務，全部採用韓國自研AI模型。
-
-這些服務合計創下每日平均逾200萬名用戶使用的紀錄，目標今年底前各項服務的每月活躍用戶數達到500萬人。裴慶勳形容這個數字相當保守，「我希望能達到1000萬人」。
-
-裴慶勳指出，主要服務對象包含兒童與銀髮族等鮮少使用AI的族群。
-
-ChatGPT開發商OpenAI上月表示，韓國現為付費AI服務的最大使用國之一，且名列ChatGPT Pro付費訂戶的全球前五大市場。
-
-裴慶勳對此表示，首爾希望與外國供應商「共存」，但也說首爾若缺乏自己能夠掌控的AI，就會持續依賴外國技術。
-
-他並表示，有些國家有意引進韓國國產的神經網路處理單元（NPU），美國也對韓國NPU製造商相當感興趣。
-
-裴慶勳強調，AI能力攸關國家主權，「這與韓國生存息息相關」。（編譯： 洪啓原 ）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：裴慶勳、人工智慧、韓國、科技部、OpenAI、Kakao、ChatGPT
+標籤：人工智慧、證監會、港交所、國台辦、香港、台商、台企聯、中國國務院
 
 
 ---
@@ -1482,6 +1602,88 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 
 ---
+### 台航創立80年布局散裝　走過航運市場起伏
+
+*2026-12-18 20:46｜更新：2026-12-18 21:01｜江明晏*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1350x900_wmkn_0_C20261218000195.jpg?w=800&ssl=1&quality=75" alt="台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日"></div><p align="center"><em>台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日</em></p>
+
+（中央社記者 江明晏 台北18日電）台航創立80週年，歷經航運市場起伏，業務逐步拓展至散裝航運、中油代營油輪等，目前擁有23艘散裝船，2026年第2季已有兩艘4萬載重噸級散裝新船交付，另有兩艘6.4萬載重噸級新船，預計於2028年交付。
+
+台航今天舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等逾300人出席。
+
+台航自1946年成立以來，歷經航運市場起伏，業務逐步拓展至遠洋散裝航運、港勤拖船及中油代營油輪等領域，並持續經營高雄與澎湖間的客貨運輸。
+
+今年6月接任董事長的魏健宏表示，台航走過80年，靠前輩一步一腳印打下基礎，他並向歷任經營團隊、退休員工及全體員工致意。
+
+台航表示，目前擁有23艘散裝船，平均船齡約6年，2026年第2季已有兩艘4萬載重噸級散裝新船交付並投入營運，另有兩艘已訂造的6.4萬載重噸級新船，預計分別於2028年第3季及第4季交付。
+
+台航前3季合併營收約新台幣37.22億元，稅後淨利約11.34億元，每股盈餘2.72元，營收及獲利均較去年同期成長。
+
+展望2027年，魏健宏表示，將以重視企業韌性、事業人才傳承及王道永續理念為經營方向。在國內航線，台航規劃於澎湖輪導入生質燃油，推動高雄與澎湖間客貨運輸減碳。（編輯：楊凱翔）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：魏健宏、澎湖輪、澎湖、減碳、台航、高雄、中油
+
+
+---
+### 台灣機器人聯盟啟動　胡書賓：逾300家會員打造供應鏈樞紐
+
+*2026-12-18 19:27｜更新：2026-12-18 21:01｜江明晏*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1598x900_wmky_0_C20261218000196.jpg?w=800&ssl=1&quality=75" alt="台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日"></div><p align="center"><em>台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日</em></p>
+
+（中央社記者 江明晏 台北18日電）台灣智慧機器人應用聯盟（TIRAA）今天宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐；針對近期美國收緊晶片出口管制，胡書賓則強調華碩「合規合法」。
+
+台灣智慧機器人應用聯盟今天宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，目前已逾300家會員，是台灣規模最大的智慧機器人產業推動組織，今後將攜手產官學研各界力量，將攜手各界力量推動各種應用類型的智慧機器人關鍵功能模組，打造產業跨域合作平台，加快廠商開發實體AI產品的腳步。
+
+據了解，去年10月8日由工研院、台南市政府與台灣智慧城市產業聯盟（TSSA）三方合作在TSSA聯盟下成立的智慧機器人應用SIG（工作小組），由於活動頻繁且熱絡已形成產業匯聚效益，會員數從最初的數十家到目前已逾300家，廠商業務性質涵蓋關鍵零組件、系統整合、技術研發、安全驗證及場域應用等領域。
+
+經TSSA聯盟第60次例會決議，為擴大產業效益，同意該SIG升格為台灣智慧機器人應用聯盟。
+
+面對全球實體AI（Physical AI）快速發展，聯盟將由產業交流平台進一步升級為推動產業協作、國際資源與市場需求的媒合，未來一年將聚焦3大推動主軸。第一，強化國產供應鏈：整合關鍵零組件、感測、控制、運算及系統整合業者，推動模組化技術（Building Blocks）與共同規格發展，深化安全及資安驗證，提升國產零組件自主供應能力與技術可信度。
+
+第二、拓展國際鏈結：積極鏈結日本、歐洲、美國及東南亞等國際產業組織、公協會與企業，透過國際論壇、合作備忘錄（MOU）簽署及跨國合作專案，促進技術交流與市場拓展，協助台灣業者接軌全球產業生態系。
+
+第三、加速商用落地：聚焦醫療、餐飲、物流及巡檢等應用領域，串聯場域需求端、研發團隊及系統整合業者，透過需求諮詢、技術媒合與場域驗證，推動研發成果轉化為可複製、可商業化的解決方案。
+
+此外，針對近期美國收緊晶片出口管制，並傳出調查台廠等議題，胡書賓面對媒體提問時強調，「合規合法」，不管是輝達（NVIDIA）或是下游廠商，一定都要配合。（編輯：楊凱翔）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：輝達、華碩、胡書賓
+
+
+---
 ### 央行升息　國銀存款利率12/21起調整
 
 *2026-12-18 19:22｜更新：2026-12-18 19:46｜呂晏慈*
@@ -1519,46 +1721,6 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：存款利率、合庫銀、台企銀、升息、央行、台灣銀行、土銀、中央銀行
-
-
----
-### 台灣機器人聯盟啟動　胡書賓：逾300家會員打造供應鏈樞紐
-
-*2026-12-18 19:27｜江明晏*
-
-（中央社記者 江明晏 台北18日電）台灣智慧機器人應用聯盟（TIRAA）今天宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐；針對近期美國收緊晶片出口管制，胡書賓則強調華碩「合規合法」。
-
-台灣智慧機器人應用聯盟今天宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，目前已逾300家會員，是台灣規模最大的智慧機器人產業推動組織，今後將攜手產官學研各界力量，將攜手各界力量推動各種應用類型的智慧機器人關鍵功能模組，打造產業跨域合作平台，加快廠商開發實體AI產品的腳步。
-
-據了解，去年10月8日由工研院、台南市政府與台灣智慧城市產業聯盟（TSSA）三方合作在TSSA聯盟下成立的智慧機器人應用SIG（工作小組），由於活動頻繁且熱絡已形成產業匯聚效益，會員數從最初的數十家到目前已逾300家，廠商業務性質涵蓋關鍵零組件、系統整合、技術研發、安全驗證及場域應用等領域。
-
-經TSSA聯盟第60次例會決議，為擴大產業效益，同意該SIG升格為台灣智慧機器人應用聯盟。
-
-面對全球實體AI（Physical AI）快速發展，聯盟將由產業交流平台進一步升級為推動產業協作、國際資源與市場需求的媒合，未來一年將聚焦3大推動主軸。第一，強化國產供應鏈：整合關鍵零組件、感測、控制、運算及系統整合業者，推動模組化技術（Building Blocks）與共同規格發展，深化安全及資安驗證，提升國產零組件自主供應能力與技術可信度。
-
-第二、拓展國際鏈結：積極鏈結日本、歐洲、美國及東南亞等國際產業組織、公協會與企業，透過國際論壇、合作備忘錄（MOU）簽署及跨國合作專案，促進技術交流與市場拓展，協助台灣業者接軌全球產業生態系。
-
-第三、加速商用落地：聚焦醫療、餐飲、物流及巡檢等應用領域，串聯場域需求端、研發團隊及系統整合業者，透過需求諮詢、技術媒合與場域驗證，推動研發成果轉化為可複製、可商業化的解決方案。
-
-此外，針對近期美國收緊晶片出口管制，並傳出調查台廠等議題，胡書賓面對媒體提問時強調，「合規合法」，不管是輝達（NVIDIA）或是下游廠商，一定都要配合。（編輯：楊凱翔）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：輝達、華碩、胡書賓
 
 
 ---
@@ -1630,7 +1792,9 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 ---
 ### 股匯雙揚　新台幣小升1.5分仍難逃週線連3黑
 
-*2026-12-18 17:37｜潘姿羽*
+*2026-12-18 17:37｜更新：2026-12-18 21:50｜潘姿羽*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x800_wmky_16115514145_202501090195000000.jpg?w=800&ssl=1&quality=75" alt="股匯齊揚。（中央社檔案照片）"></div><p align="center"><em>股匯齊揚。（中央社檔案照片）</em></p>
 
 （中央社記者 潘姿羽 台北18日電）國際美元自高檔回落，加上台股延續反彈行情，出口商也積極拋匯，帶動新台幣匯率翻揚，新台幣兌美元今天收盤收33.105元，小升1.5分，台北及元太外匯市場總成交金額放大至27.91億美元。
 
@@ -1742,21 +1906,25 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 ---
 ### 2026年12月18日東協快訊
 
-*2026-12-18 17:04*
+*2026-12-18 17:04｜更新：2026-12-18 20:46*
 
 ● 越南：越央行美元中心匯率創新高 越南盾貶值壓力升
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261208/800x600_wmkn_505933135552_0.jpg?w=800&ssl=1&quality=75"></div>
+
+越南：越央行美元中心匯率創新高 越南盾貶值壓力升
 
 （中央社台北12月18日電）越南央行昨天將美元兌越南盾中心匯率調升0.04%至1美元兌2萬5717越南盾，創歷史新高，也是連續第2天調升；今年以來中心匯率已上升2.4%。商業銀行可在中心匯率上下5%區間內買賣美元，國營銀行昨天紛紛調高美元報價，賣出價升至2萬6300越南盾。
 
 越南國營銀行外匯中心指出，美元指數維持在106以上，加上年底付款需求，短期內匯率可能維持高檔。分析人士表示，美國聯準會升息並暗示明年持續緊縮，使越南央行的貨幣政策操作更加困難，但出口、僑匯與外資到位可望減輕匯率壓力。
 
-● 寮國：甘蒙省擬建450百萬瓦風場 進行土地查核
+寮國：甘蒙省擬建450百萬瓦風場 進行土地查核
 
 （中央社台北12月18日電）寮國官方媒體昨天報導，中部甘蒙省當局正為坤坎縣一座規劃中的450百萬瓦（MW）風力發電場評估用地，預定場址約141公頃，鄰近9個村落，並位於3座國家保護林內，開發商為寮國本地企業Phongsapthavy。
 
 「寮國時報」（Laotian Times）報導，當局近日開會討論土地管理、環境與社會影響，以及減輕當地居民生計衝擊的措施，但未說明計畫是否已取得所有許可、完成環境與社會影響評估及動工時程。寮國目前有3座運轉中的風場，總裝置容量約1150百萬瓦，另有十多個計畫開發中，多數規劃將電力售往越南。
 
-● 新加坡：全球最低稅效應 美光蘋果Visa認列補充稅近120億美元
+新加坡：全球最低稅效應 美光蘋果Visa認列補充稅近120億美元
 
 （中央社台北12月18日電）「海峽時報」報導，美國企業美光科技（Micron Technology）、蘋果（Apple）和Visa在2026財政年度合計認列近120億美元（約新台幣3974億元）的新加坡補充稅，顯示全球最低稅制對新加坡公司所得稅收入的影響日益擴大。
 
@@ -1764,37 +1932,37 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 新加坡2025/26財政年度公司所得稅收入達344億新元（約新台幣8744億元），占總稅收973億新元的35.4%，是最大稅收來源；2026/27財政年度預估增至377.7億新元。
 
-● 菲律賓：菲央行連5度升息1碼 政策利率升至5.75%
+菲律賓：菲央行連5度升息1碼 政策利率升至5.75%
 
 （中央社台北12月18日電）菲律賓央行昨天宣布將基準利率調升1碼（0.25個百分點）至5.75%，為連續第5次升息，利率升至2年多來最高；隔夜存款與貸款機制利率也同步調升至5.25%與6.25%。菲律賓央行自4月啟動緊縮以來，已累計升息150個基點。
 
 菲律賓央行總裁表示，能源與食品價格上漲已擴散到其他商品與服務，核心通膨居高不下，整體通膨也遠高於容忍區間，因此再度升息。菲律賓11月通膨率為7.4%，核心通膨率5.4%，為3年多來最高。
 
-● 緬甸：緬中投資貿易展開賣中國商品 盼在制裁下引進必需品
+緬甸：緬中投資貿易展開賣中國商品 盼在制裁下引進必需品
 
 （中央社台北12月18日電）緬中投資貿易促進協會近日在「2026緬中投資貿易博覽會」公布中國進口商品的銷售辦法，展期自16日至20日共5天，商品總量每天按20%比例分配出售，買家須填寫申購表，並出示公民身分證與戶口名簿。
 
 「緬甸環球新光報」報導，博覽會官員在社群媒體表示，舉辦目的是在國際制裁下吸引更多投資、讓中小微企業與工廠恢復營運，並合法引進必要物資，同時有望帶動4.5億美元的緬甸產品出口。
 
-● 馬來西亞：資料中心容量2028年將破3吉瓦 超越星印越總和
+馬來西亞：資料中心容量2028年將破3吉瓦 超越星印越總和
 
 （中央社台北12月18日電）馬來西亞評等機構MARC Ratings最新預估顯示，馬來西亞未來2年將新增1.9吉瓦（GW）資料中心容量，到2028年總容量將超過3吉瓦，多於新加坡、印尼與越南3國的總和，將成區域資料中心龍頭。
 
 「馬新社」（Bernama）報導，MARC Ratings資深經濟學家指出，電力與水資源供應、土地充足及鄰近新加坡，讓馬來西亞成為資料中心投資熱點，預估每10億令吉資料中心資本支出將可帶動4000萬至5500萬令吉的經濟活動。
 
-● 泰國：資料中心占今年外資75% 扣除後投資減少21%
+泰國：資料中心占今年外資75% 扣除後投資減少21%
 
 （中央社台北12月18日電）聯合國貿易和發展會議（UNCTAD）投資研究主管近日表示，泰國投資促進委員會（BOI）今年的投資預測中，數位基礎設施占75%；若扣除數位基礎設施，今年泰國投資將減少21%，顯示亮眼的投資數字靠資料中心與人工智慧（AI）撐起，傳統製造業投資實際上明顯萎縮。
 
 「國家報」（The Nation）報導，泰國2025年外人直接投資成長30%，遠優於全球的6%，但成長幾乎全集中在數位基礎設施。UNCTAD警告，大型資料中心計畫占用有限的電力、水資源、土地與技術人力，正在排擠傳統製造業投資，呼籲泰國將資料中心投資與技術移轉、研發等高附加價值活動掛鉤。
 
-● 柬埔寨：前11月稻米出口120萬噸創新高 全年估達130萬噸
+柬埔寨：前11月稻米出口120萬噸創新高 全年估達130萬噸
 
 （中央社台北12月18日電）柬埔寨稻米聯合會日前表示，今年1到11月柬埔寨出口精米120萬公噸，創歷史新高，總收入近7億美元（約新台幣232億元）；商業部長預估全年出口量可增至130萬公噸。柬埔寨今年10月中旬稻米出口量首度突破100萬公噸。
 
 柬埔寨稻米已出口到全球122個市場，包括中國、歐盟、東協國家及非洲、大洋洲與美洲，其中中國、菲律賓與歐盟為主要市場。副總理表示，出口成長反映消費者對柬埔寨稻米品質與口感的信心，尤其是香米。
 
-● 印尼：與歐盟經濟夥伴協定輸歐零關稅 力拚2027年1月上路
+印尼：與歐盟經濟夥伴協定輸歐零關稅 力拚2027年1月上路
 
 （中央社台北12月18日電）印尼經濟統籌部秘書長近日表示，政府正加速完成「印尼－歐盟全面經濟夥伴協定」（IEU-CEPA）的批准程序，力拚明年1月1日生效，讓印尼產品輸往歐盟27國適用零關稅。他說，過去2、3週已全力推動以總統令完成批准，歐洲方面也已將批准文件送交歐洲議會。
 
@@ -1820,53 +1988,11 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 
 ---
-### 宏亞明年拓展代工與伴手禮市場　低價可可助控成本
+### 006208富邦台50分割案過關擬1拆6　每張價格估降到3萬多元
 
-*2026-12-18 17:03｜何秀玲*
+*2026-12-18 18:59｜更新：2026-12-18 21:24｜曾仁凱*
 
-（中央社記者 何秀玲 台北18日電）生產77乳加巧克力的食品廠宏亞表示，明年將以新品與聯名方式拓展伴手禮及烘焙代工為成長動能。宏亞指出，已趁可可價格回落增加採購，預期明年上半年較不受價格波動影響；烘焙業務則瞄準通路缺工帶動的外包需求，已陸續承接超商、量販等客戶訂單。
-
-宏亞今天受邀參加福邦證券舉辦法人說明會，會後接受中央社記者訪問，說明明年營運布局、原料採購及子公司可頌食品出售觀音廠的進度。
-
-宏亞總經理特助許士彬表示，77品牌明年將持續推出新品及聯名商品；禮坊因應婚慶市場結構改變，拓展節慶禮盒與日常伴手禮，去年在台北101開設的據點接觸國際觀光客，明年會持續進駐全台百貨商場通路，降低對喜慶市場的依賴。
-
-烘焙方面，宏亞在2022年併購可頌食品，跨足麵包等高筋烘焙品，以擴大銷售商品類別，可頌食品八德廠區新麵包產線已進入量產，將以可頌、丹麥麵包等產品拓展代工。
-
-許士彬指出，部分業者受限於工廠投資及人力招募，增加外包需求。宏亞瞄準缺工帶動的烘焙代工商機，已陸續接單，客戶涵蓋超商、量販、餐飲及飯店。
-
-可可原料方面，宏亞主管表示，可可價格自高檔回落後再度上升，已趁回落時增加採購，取得相對低價原料，預期明年上半年較不受可可價格波動影響，並透過精實管理及自動化降低整體成本壓力。
-
-資產處分方面，可頌食品今年10月公告，以新台幣2.186億元出售觀音廠土地及廠房予華城，預計處分利益1.65億元。宏亞財務長林世祺表示，目前尚未完成過戶，盼今年完成過戶，預期明年第1季完成點交。
-
-林世祺說明，若今年完成過戶，有機會於今年認列，實際時間及金額須經會計師確認；公告的1.65億元為可頌個體預估利益，宏亞合併報表須考量收購時資產價值調整，認列金額將有所差異。
-
-宏亞今年前3季營業損失約258萬元，歸屬母公司淨利2283萬元，每股盈餘0.26元；宏亞對今年12月春節備貨持樂觀看法，盼帶動全年本業損益兩平。（編輯：楊凱翔）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：華城、春節、觀音廠、法人說明會、宏亞
-
-
----
-### 006208富邦台50分割案過關　擬1拆6降低投資門檻
-
-*2026-12-18 18:59｜更新：2026-12-18 19:12｜曾仁凱*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_749340457382_202611260091000000.jpg?w=800&ssl=1&quality=75" alt="圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）"></div><p align="center"><em>圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_749340457382_202611260091000000.jpg&q=75" alt="圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）"></div><p align="center"><em>圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）</em></p>
 
 （中央社記者 曾仁凱 台北18日電）熱門市值型ETF富邦台50（006208）今天召開受益人會議，正式通過分割案，預計採取「1拆6」分割，以今天收盤價202.55元來看，每張價格由約20.2萬元降到約3.37萬元，可大幅降低投資門檻。
 
@@ -1900,35 +2026,25 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 
 ---
-### 外資買超台股逾207億　敲進金融股、調節台塑聯電
+### 東協財經／竣邦-KY增資越南1.15億元　擬建廠購置設備
 
-*2026-12-18 18:30｜江明晏*
+*2026-12-18 20:27*
 
-（中央社記者 江明晏 台北18日電）台股今天早盤漲逾千點後拉回，終場上漲170點，39000點得而復失；外資由賣轉買，今天買超逾207億元，敲進多檔金融股，並買超台積電6480張，調節台塑、聯電、華邦電等個股。
+機能布料廠竣邦-KY今天代子公司J&B Vietnam Holding Ltd.公告董事會決議現金增資越南子公司J&B Textile Vietnam Co., Ltd.，總金額350萬美元（約新台幣1.15億元）。
 
-台股今天上漲170.15點，收在38437.38點，成交值新台幣1兆211.88億元；適逢富時台灣指數季度調整生效日，帶動尾盤交易量及個股波動放大。
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
 
-三大法人今天合計買超台股205.01億元。其中，自營商買超17.81億元，投信賣超20.51億元，外資及陸資買超207.71億元。
+（中央社台北18日電）機能布料廠竣邦-KY今天代子公司J&B Vietnam Holding Ltd.公告董事會決議現金增資越南子公司J&B Textile Vietnam Co., Ltd.，總金額350萬美元（約新台幣1.15億元）。
 
-值得注意的是，外資由賣轉買，投信則由買轉賣，自營商連5個交易日買超。
+竣邦-KY表示，此次交易目的為興建廠房及設備購置所需資金。
 
-根據公開資訊指出，外資買超前10名中，金融股占多數，買超中信金14.4萬張居冠，華南金、兆豐金分居田買超第2、3名，其餘依序為永豐金、京元電、台新新光金、長榮航、正新、凱基金、元大台灣正2。
-
-此外，外資買超台積電6480張，投信賣超2788張。
-
-外資賣超前10名清單中，賣超台塑13.2萬居冠，主動中信台灣收益（00406A）賣超逾10.2萬張居次，其餘依序為聯電、華邦電、台塑化、台玻、廣達、南亞科、主動統一升級50（00403A）、大聯大。
-
-富時台灣指數換股於今天收盤後生效，牽動台股相關ETF持股配置。其中，元大台灣50（0050）成分股納入台塑、剔除京元電子；元大中型100（0051）納入冠西電、玉晶光、京元電及統一證，另有4檔成分股遭剔除；元大高股息（0056）則納入緯穎、聯茂、神達、台塑化及祥碩，並剔除5檔成分股。
-
-投信今天買超台塑12.2萬張居冠，其他包括聯電、台塑化、廣達、大聯大等；賣超則以中信金居冠，其餘為華南金、兆豐金、永豐金、長榮航、京元電等。（編輯：張良知）1151218
+竣邦-KY持續推進越南布局，越南織染2廠今年7月動工後，目前工程進度順利，預計2027年3月完成廠房建置，目標2027年第4季投產；已提前展開品牌合作與訂單洽談，產能建置與市場開發同步進行中。1151218
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1938,74 +2054,4 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：台積電、台股、外資、台塑、中信金
-
-
----
-### 德律看好明年良好成長　新產品、半導體和AI基建驅動
-
-*2026-12-18 18:29｜張建中*
-
-（中央社記者 張建中 新竹18日電）檢測設備廠德律今天表示，新產品效益，以及半導體設備出貨成長，和人工智慧（AI）基礎建設持續推升伺服器和高速網通需求增長，明年整體營收可望維持良好成長。
-
-德律今天召開線上法人說明會，財務部協理陳冠元指出，在AI伺服器和半導體相關檢測設備銷售成長帶動下，今年累計前11月營收達到新台幣102.84億元，年增32.91%。
-
-陳冠元說，AI伺服器相關設備營收占總營收比重自去年前11月的29%，攀高至今年前11月的42%水準。今年前11月半導體設備營收占總營收比重約12%，下半年單月比重曾突破18%水準。
-
-展望未來，陳冠元表示，明年營收可望持續良好成長，營運有3大成長動能，第1是明年第1季將推出多款具競爭力的新產品。
-
-陳冠元指出，第2動能是半導體設備出貨成長可期，在日月光等半導體客戶強勁需求驅動下，明年半導體設備業務可望延續今年下半的強勁動能。
-
-陳冠元說，內部看好明年AI基礎建設需求可望持續擴大，並帶動伺服器和高速網通需求增長，是德律明年營收成長一大動能。（編輯：楊蘭軒）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：AI基礎建設、AI伺服器、德律、陳冠元、半導體設備
-
-
----
-### 台股本週上漲1622點　上市公司總市值回升至126兆元
-
-*2026-12-18 17:59｜曾仁凱*
-
-（中央社記者 曾仁凱 台北18日電）台股本週震盪劇烈，週三盤中最低殺破35000點大關後強勢反彈，週五集中市場指數以38437.38點作收，週漲1622.99點或4.4%。根據台灣證券交易所統計，上市公司最新總市值回升到新台幣126兆518億元，較上週增加約5.35兆元。
-
-產業別指數方面，本週漲幅最大為數位雲端類指數上漲12.75%，跌幅最大是玻璃陶瓷類指數下跌8.79%。其他未含金融類指數上漲1618.86點，漲幅約4.97%；未含電子類指數下跌65.51點，跌幅約0.29%；未含金融電子類指數上漲49.59點，漲幅約0.33%。
-
-本週全體上市股票成交金額為3兆5467億元，成交金額前3名產業分別為半導體類1兆2863億元，占全體上市股票交易金額比重36.27%；電子零組件類7959.9億元，占比22.44%；電腦及週邊設備類2669.94億元，占比7.53%。
-
-本週集中市場股票成交量週轉率2.59%，成交量週轉率前3名產業為資訊服務類47.21%、數位雲端類28.38%及玻璃陶瓷類23.52%。
-
-累計今年初開盤迄今共233個交易日，集中市場總成交金額為228兆9906億元，市場日平均成交金額9827.92億元；股票成交量週轉率174.14%，股票日平均成交量週轉率0.75%。（編輯：張良知）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：玻璃陶瓷類指數、台股、台灣證券交易所
+標籤：竣邦-KY、越南、Ltd.
