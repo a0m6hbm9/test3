@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T23:01:38+00:00</updated>
+  <updated>2026-12-18T00:00:34+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/sa-mid-year-budget-review/107514988</id>
+    <title>SA budget remains in black but final cost for new hospital still uncertain</title>
+    <updated>2026-12-18T00:00:34+00:00</updated>
+    <author>
+      <name>Leah MacLennan</name>
+    </author>
+    <content type="html"><![CDATA[<p>The South Australian government has released its mid-year budget review, but the cost of one of its most expensive projects — the Women's and Children's Hospital — is still not finalised.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/sa-mid-year-budget-review/107514988"/>
+    <summary>The South Australian government has released its mid-year budget review, but the cost of one of its most expensive projects — the Women's and Children's Hospital — is still not finalised.</summary>
+    <category term="Budget"/>
+    <category term="State and Territory Government"/>
+    <category term="Government Funding"/>
+    <category term="Government Policy"/>
+    <published>2026-12-18T00:00:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/christmas-lights-train-tours-bring-community-spirit-to-dysart/107502524</id>
+    <title>Christmas lights tour brings festive cheer to small mining community</title>
+    <updated>2026-12-18T00:00:28+00:00</updated>
+    <author>
+      <name>Vanessa Jarrett</name>
+    </author>
+    <content type="html"><![CDATA[<p>It's not just the passengers enjoying the train ride, the entire community gets on board with the fun.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/christmas-lights-train-tours-bring-community-spirit-to-dysart/107502524"/>
+    <summary>It's not just the passengers enjoying the train ride, the entire community gets on board with the fun.</summary>
+    <category term="Regional Communities"/>
+    <category term="Rural and Remote Communities"/>
+    <category term="Christmas"/>
+    <published>2026-12-18T00:00:28+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/grand-ridge-brewery-mirboo-north-restoration-community-hub/107474250</id>
     <title>Couple brings regional brewery back to life as place for community to connect</title>
@@ -51,10 +84,10 @@
     <author>
       <name>Emma Jones</name>
     </author>
-    <content type="html"><![CDATA[<p>For Townsville carpenter Sam Lendich, the shade offers little relief on hot, humid days. When does it become too hot to work?
+    <content type="html"><![CDATA[<p>For Townsville carpenter Sam Lendich the shade offers little relief on hot, humid days. When does it become too hot to work?
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-18/extreme-heat-tradies-work-safety-issues/107510534"/>
-    <summary>For Townsville carpenter Sam Lendich, the shade offers little relief on hot, humid days. When does it become too hot to work?</summary>
+    <summary>For Townsville carpenter Sam Lendich the shade offers little relief on hot, humid days. When does it become too hot to work?</summary>
     <category term="Occupational Health and Safety"/>
     <category term="Heatwaves"/>
     <published>2026-12-17T22:26:27+00:00</published>
@@ -188,7 +221,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/nt-conflict-of-interest-register-auditor-general-blocked/107507884</id>
-    <title>NT government blocks auditor-general from accessing conflict register</title>
+    <title>Auditor-general blocked from accessing NT cabinet conflict-of-interest log</title>
     <updated>2026-12-17T21:00:02+00:00</updated>
     <author>
       <name>Jack Hislop</name>
@@ -202,7 +235,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996</id>
-    <title>Live: Governor-general receives final report from royal commission into antisemitism</title>
+    <title>Live: Royal commission into antisemitism final report makes over 70 recommendations</title>
     <updated>2026-12-17T20:50:53+00:00</updated>
     <author>
       <name>Joshua Boscaini</name>
@@ -370,36 +403,5 @@
     <summary>A man has died in a three-car collision in Melbourne's inner suburbs while a pedestrian has died in a separate incident in south-west Victoria.</summary>
     <category term="Accidents and Emergency Incidents"/>
     <published>2026-12-17T19:33:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/japan-shelves-plans-to-alter-nuclear-ban/107499178</id>
-    <title>Japan drops controversial plan to alter strict nuclear weapons ban</title>
-    <updated>2026-12-17T19:28:12+00:00</updated>
-    <author>
-      <name>Natalie Whiting</name>
-    </author>
-    <content type="html"><![CDATA[<p>Amid rising regional tensions Japan's government backs away from a plan to alter laws so US nuclear-armed ships could make port calls.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/japan-shelves-plans-to-alter-nuclear-ban/107499178"/>
-    <summary>Amid rising regional tensions Japan's government backs away from a plan to alter laws so US nuclear-armed ships could make port calls.</summary>
-    <category term="Nuclear Weapons"/>
-    <category term="Unrest, Conflict and War"/>
-    <category term="World Politics"/>
-    <category term="Defence and National Security"/>
-    <published>2026-12-17T19:28:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/nt-child-protection-court-lodgements-surge-65-per-cent/107506246</id>
-    <title>Warnings of rushed decisions, swamped courts amid NT child protection surge</title>
-    <updated>2026-12-17T19:25:57+00:00</updated>
-    <author>
-      <name>Carly Williams</name>
-    </author>
-    <content type="html"><![CDATA[<p>Northern Territory courts have seen a 65 per cent surge in care and protection applications for children compared to this time last year. Aboriginal legal groups say courts are swamped, decisions are being rushed and children are being removed without fair process.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/nt-child-protection-court-lodgements-surge-65-per-cent/107506246"/>
-    <summary>Northern Territory courts have seen a 65 per cent surge in care and protection applications for children compared to this time last year. Aboriginal legal groups say courts are swamped, decisions are being rushed and children are being removed without fair process.</summary>
-    <category term="Children"/>
-    <published>2026-12-17T19:25:57+00:00</published>
   </entry>
 </feed>

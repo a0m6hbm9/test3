@@ -22,29 +22,11 @@
 
 
 ---
-### 粵澳社保一窗通實現灣區全覆蓋 服務澳人逾5.8萬人次
-
-*2026-12-17 21:59｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a6de914810ef6ddbb86c20083a636c0d.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/39fae6c00b149163936f3fc98eafddbe.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca51f39b894fe7b66da104f9a61218b2.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 澳門社會保障基金與廣州、珠海等 7個大灣區內地城市社保經辦機構聯合簽署 《關於建設“粵澳社保一窗通”專窗的聯合備忘錄》，連同已投入運作的中山及江門專窗，“粵澳社保一窗通”合共 24個專窗網點全面覆蓋大灣區內地城市，標誌粵澳社保服務對接更上一台階。
-
-聯合備忘錄簽署儀式週二 (15日)舉行。社保基金稱，“粵澳社保一窗通”可讓居民同時辦理廣東、澳門兩個地區的社保服務，自2023年首個專窗在橫琴建成以來，累計服務澳門居民逾 5.8萬人次，建議未來進一步將專窗服務延伸至街道及社區，並透過定期培訓提升前線人員的業務水平，為兩地居民帶來專業、可靠的辦事體驗。
-
-另外，粵港澳三地社保交流座談會同日在中山舉行，廣東省社會保險基金管理局、香港強制性公積金計劃管理局，以及澳門社保基金代表分別介紹社保最新發展，並探討社保服務跨境互通及數據互聯等議題。 (李惠珊 黃翠婷)
-
-
----
 ### 《澳門講場特派員》2026年12月14日
 
 *2026-12-14 14:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F95c71bfb93f333d58f144f04458a8556.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/95c71bfb93f333d58f144f04458a8556.png?w=800&ssl=1&quality=75"></div>
 
 係瞓唔好定情緒警號？打破標籤快求助！
 
@@ -53,6 +35,22 @@
 請點擊連結收看： https://www.tdm.com.mo/zh-hant/news-detail/3342?isvideo=shortvideo&lang=zh-hant&shortvideo=1&category=27
 
 《澳門講場特派員》是由澳廣視中文電台新聞及資訊節目科製作的網上短視頻或圖文的節目。我們的特派員會跟進了解《澳門講場》聽眾反映的問題，採訪真情實況。歡迎大家透過澳廣視網站電台節目《澳門講場》網上重溫、澳廣視Facebook專頁、TDM 微信公眾號，以及訂閱TDM YouTube頻道收看短視頻節目。
+
+
+---
+### 美商務部長就英偉達晶片管制問題作證
+
+*2026-12-18 07:59｜澳廣視 TDM（澳門廣播電視）*
+
+美國商務部長盧特尼克出席參議院聽證會，就美國人工智能晶片龍頭英偉達的晶片非法流入中國接受質詢，盧特尼克表示，與英偉達行政總裁黃仁勳有染的女商人黃樂很快面臨起訴。
+
+美國商務部長盧特尼克，當地星期四出席國會參議院銀行委員會聽證會，接受議員質詢，歷時超過3小時。
+
+盧特尼克在聽證會上談及中美關係，形容是最複雜及影響最深遠的貿易關係，必須以強硬態度談判，在先進科技競賽中勝出，但同時不能讓競爭變成衝突。他稱，總統特朗普以及由財長貝森特及貿易代表格里爾領導的貿易團隊，負責美國對華出口管制政策，自己擔當協調與執行的角色。
+
+委員會的民主黨首席議員沃倫提問時指，有報道指盧特尼克兒子的公司與英偉達有業務往來，批評盧特尼克，為謀取私利為英偉達全力護航，在國安議題上態度軟弱，指聯邦出口管制法規，原本可阻止英偉達高階人工智能晶片轉運到中國，但盧特尼克拒絕執行，盧特尼克反駁指對方引用的是假新聞。
+
+另外，盧特尼克又表示，沒有印象國務卿魯比奧曾經向他交代新加坡科企Megaspeed，轉運晶片到中國一事，重申商務部無拖延實施對華晶片出口管制 。他又預計，跟英偉達行政總裁黃仁勳有染的Megaspeed前高層黃樂，很快會被起訴，形容是商務部與司法部合作的成果；不過，司法部長布蘭奇回應時表示，盧特尼克所講的有可能完全正確，但自己不掌握有關消息。
 
 
 ---
@@ -177,6 +175,24 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3675769d4d233b52da416f9651a5e42c.jpg&q=75"></div>
 
 (澳門電台消息) 國家市場監督管理總局通報，針對近日媒體反映的黑龍江省哈爾濱市屠宰銷售瀕死豬肉問題，國務院食安辦高度重視，已對事件查處掛牌督辦，責成黑龍江省徹查屠宰銷售瀕死豬肉違法違規行為，依法嚴懲重處，嚴肅追責問責，切實維護人民群眾飲食安全。農業農村部、市場監管總局已組成工作組第一時間赴當地督促指導。(黃彩嬋 林智文)
+
+
+---
+### 粵澳社保一窗通實現灣區全覆蓋 服務澳人逾5.8萬人次
+
+*2026-12-17 21:59｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a6de914810ef6ddbb86c20083a636c0d.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/39fae6c00b149163936f3fc98eafddbe.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca51f39b894fe7b66da104f9a61218b2.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 澳門社會保障基金與廣州、珠海等 7個大灣區內地城市社保經辦機構聯合簽署 《關於建設“粵澳社保一窗通”專窗的聯合備忘錄》，連同已投入運作的中山及江門專窗，“粵澳社保一窗通”合共 24個專窗網點全面覆蓋大灣區內地城市，標誌粵澳社保服務對接更上一台階。
+
+聯合備忘錄簽署儀式週二 (15日)舉行。社保基金稱，“粵澳社保一窗通”可讓居民同時辦理廣東、澳門兩個地區的社保服務，自2023年首個專窗在橫琴建成以來，累計服務澳門居民逾 5.8萬人次，建議未來進一步將專窗服務延伸至街道及社區，並透過定期培訓提升前線人員的業務水平，為兩地居民帶來專業、可靠的辦事體驗。
+
+另外，粵港澳三地社保交流座談會同日在中山舉行，廣東省社會保險基金管理局、香港強制性公積金計劃管理局，以及澳門社保基金代表分別介紹社保最新發展，並探討社保服務跨境互通及數據互聯等議題。 (李惠珊 黃翠婷)
 
 
 ---
@@ -426,13 +442,13 @@
 
 *2026-12-17 19:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd0719f05f045b154c76c2414e4ae2531.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d0719f05f045b154c76c2414e4ae2531.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff98fa7fe2f2409fb1b1ee1c826936b59.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f98fa7fe2f2409fb1b1ee1c826936b59.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdde67c02cf71aaf942dc6ce90e1dae3e.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dde67c02cf71aaf942dc6ce90e1dae3e.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9598a77a43370e5ccc61e17819689737.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9598a77a43370e5ccc61e17819689737.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 東北大馬路空中走廊主橋鋼結構已全線完成，正裝修橋面。特區政府藉空中走廊建設契機，將同步整改現時東北大馬路周邊地下使用已久的排水管網及重鋪路面，以優化區內排水系統佈局，減少道路井蓋，進一步優化行車環境。
 
@@ -717,15 +733,3 @@ eClass系統日前遭受惡意攻擊的事件，教育及青年發展局已與�
 一項調查結果顯示，受訪者對AI風險意識有所提升，認為未來AI素養的提升，將成為生成式AI由“普及”走向“善用”的關鍵。
 
 澳門互聯網研究學會於今年6至7月成功訪問1,202名澳門居民。結果顯示，受訪網民對生成式AI的認知率由去年的78%升至91%，使用率則升至66%；75%的AI使用者擔心生成內容帶來風險，較去年增加32個百分點。團體指，調查顯示生成式AI目前多屬淺層使用，延伸至學習、工作及服務流程仍有拓展空間，認為應結合本地需要，為教育、不同行業及公共服務設計可實際使用的場景。
-
-
----
-### 蘇格蘭桌球賽：威爾遜擊敗華菲爾躋身16強
-
-*2026-12-17 17:33｜澳廣視 TDM（澳門廣播電視）*
-
-蘇格蘭桌球公開賽，英格蘭球手威爾遜一度接近打出滿分的147分，最終以局數4比2擊敗伊朗的華菲爾，晉身十六強。
-
-近期狀態大勇的威爾遜贏得國際錦標賽、王中王桌球賽，加上早前贏得英國四項本土系列賽之一的北愛爾蘭公開賽，氣勢一時無兩。若然在這項賽事奪冠，縱使二月份威爾斯公開賽未開始，都會成為今季在這四項賽事中累積獎金最高的球手，提前鎖定額外的15萬英鎊獎金，折合超過150萬澳門元。
-
-今場面對伊朗的華菲爾，率先打出117及74分，局數領先2比1。來到第四局更迎來精彩時刻，威爾遜打入15個紅波和14個黑波之後，可惜在打最後一個黑波，白球走位不佳，這個高難度切球打失，這桿停在113分，與滿分的147分擦身而過。華菲爾雖然在第五局追回一局，但威爾遜第六局憑一桿58分，鎖定局數4比2勝出，十六強對手是中國的江俊。

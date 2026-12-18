@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-18T06:54:00+08:00</updated>
+  <updated>2026-12-18T07:25:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,29 @@
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1881981-20261218.htm</id>
+    <title>《環看天下》：歐洲籌備自主載人航天能力　分析指冀減對美依賴</title>
+    <updated>2026-12-18T07:25:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>《環看天下》：歐洲籌備自主載人航天能力 分析指冀減對美依賴
+</p>
+<p>2026-12-18 HKT 07:25
+</p>
+<p align="center"><img alt="歐洲太空總署將展開前期準備，研究如何將太空人送往近地軌道，以及安全返回的系統。（法新社資料圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881981_1_20261218072952.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>歐洲太空總署將展開前期準備，研究如何將太空人送往近地軌道，以及安全返回的系統。（法新社資料圖片）
+</p>
+<p>歐洲太空總署成員國日前一致通過決議，授權啟動歐洲自主載人航天能力的籌備工作，為未來建立載人太空船及加快機械人探月等做準備，目標最快於2036年前，實現首次自主載人升空。 有關決議被視為歐洲銳意在載人航天領域，減少對美國依賴。 不過，分析指在技術可靠度及控制成本方面，歐洲與多個太空大國仍然存在明顯距離。面對地緣局勢緊張，成員國出資的意願短期內亦備受考驗。 編輯：羅宇光
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881981-20261218.htm"/>
+    <summary>歐洲太空總署成員國日前一致通過決議，授權啟動歐洲自主載人航天能力的籌備工作，為未來建立載人太空船及加快機械人探月等做準備，目標最快於2036年前，實現首次自主載人升空。 有關決議被視為歐洲銳意在載人航天領域，減少對美國依賴。 不過，分析指在...</summary>
+    <published>2026-12-18T07:25:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881978-20261218.htm</id>
     <title>愛華頓於英格蘭聯賽盃4:0大勝費列活特</title>
-    <updated>2026-12-18T06:54:00+08:00</updated>
+    <updated>2026-12-17T22:54:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-18 HKT 06:54
@@ -221,14 +241,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881962-20261218.htm</id>
     <title>普京稱歐洲渲染俄羅斯威脅論是為掩蓋自身發展問題</title>
-    <updated>2026-12-17T23:24:31.373771+00:00</updated>
+    <updated>2026-12-17T23:59:03.824688+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>普京稱歐洲渲染俄羅斯威脅論是為掩蓋自身發展問題
 </p>
 <p>2026-12-18 HKT 02:27
 </p>
-<p align="center"><img alt="普京表示，歐洲渲染「俄羅斯威脅」論調，只是為了將自身發展問題歸咎於俄羅斯。（路透社）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881962_1_20261218023245.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="普京表示，歐洲渲染「俄羅斯威脅」論調，只是為了將自身發展問題歸咎於俄羅斯。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881962_1_20261218023245.jpg&q=75"/>
 </p>
 <p>普京表示，歐洲渲染「俄羅斯威脅」論調，只是為了將自身發展問題歸咎於俄羅斯。（路透社）
 </p>
@@ -241,12 +261,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881960-20261218.htm</id>
     <title>俄羅斯稱打擊烏克蘭交通設施和海上船隻</title>
-    <updated>2026-12-17T23:24:31.373771+00:00</updated>
+    <updated>2026-12-17T23:59:03.824688+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-18 HKT 01:17
 </p>
-<p align="center"><img alt="俄羅斯稱打擊烏克蘭交通設施和海上船隻" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881960_1_20261218023552.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="俄羅斯稱打擊烏克蘭交通設施和海上船隻" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881960_1_20261218023552.jpg&q=75"/>
 </p>
 <p align="center"><em>俄羅斯稱打擊烏克蘭交通設施和海上船隻</em>
 </p>
@@ -259,12 +279,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881956-20261218.htm</id>
     <title>廣州東站預計明年下半年全面停運改造</title>
-    <updated>2026-12-17T23:24:31.373771+00:00</updated>
+    <updated>2026-12-17T23:59:03.824688+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-18 HKT 01:16
 </p>
-<p align="center"><img alt="廣州東站預計明年下半年全面停運改造" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881956_1_20261218003438.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="廣州東站預計明年下半年全面停運改造" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881956_1_20261218003438.jpg&q=75"/>
 </p>
 <p align="center"><em>廣州東站預計明年下半年全面停運改造</em>
 </p>
@@ -277,12 +297,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881955-20261218.htm</id>
     <title>秘魯發生山泥傾瀉　至少13人死亡</title>
-    <updated>2026-12-17T23:24:31.373771+00:00</updated>
+    <updated>2026-12-17T23:59:03.824688+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-18 HKT 00:18
 </p>
-<p align="center"><img alt="秘魯萬卡韋利卡省阿帕里納庫山附近發生山泥傾瀉。（法新社）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881955_1_20261218001825.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="秘魯萬卡韋利卡省阿帕里納庫山附近發生山泥傾瀉。（法新社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881955_1_20261218001825.jpg&q=75"/>
 </p>
 <p>秘魯萬卡韋利卡省阿帕里納庫山附近發生山泥傾瀉。（法新社）
 </p>
@@ -295,14 +315,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881954-20261218.htm</id>
     <title>藍十字保險稱電腦系統遭受網絡攻擊　電子平台及應用程式暫停服務</title>
-    <updated>2026-12-17T23:24:31.373771+00:00</updated>
+    <updated>2026-12-17T23:59:03.824688+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>藍十字保險稱電腦系統遭受網絡攻擊 電子平台及應用程式暫停服務
 </p>
 <p>2026-12-18 HKT 00:13
 </p>
-<p align="center"><img alt="藍十字保險表示，星期三發現電腦系統遭受網絡攻擊。（藍十字Facebook）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881954_1_20261218001504.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="藍十字保險表示，星期三發現電腦系統遭受網絡攻擊。（藍十字Facebook）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881954_1_20261218001504.jpg&q=75"/>
 </p>
 <p>藍十字保險表示，星期三發現電腦系統遭受網絡攻擊。（藍十字Facebook）
 </p>
@@ -315,14 +335,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881952-20261217.htm</id>
     <title>美國上星期新申領失業救濟人數創逾57年新低　樓市數據遜預期</title>
-    <updated>2026-12-17T23:24:31.373771+00:00</updated>
+    <updated>2026-12-17T23:59:03.824688+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>美國上星期新申領失業救濟人數創逾57年新低 樓市數據遜預期
 </p>
 <p>2026-12-17 HKT 23:16
 </p>
-<p align="center"><img alt="美國上月新屋動工、建築批則、臨時買賣合約表現均遜預期。（港台圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881952_1_20261217230746.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="美國上月新屋動工、建築批則、臨時買賣合約表現均遜預期。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881952_1_20261217230746.jpg&q=75"/>
 </p>
 <p>美國上月新屋動工、建築批則、臨時買賣合約表現均遜預期。（港台圖片）
 </p>
@@ -335,14 +355,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881953-20261217.htm</id>
     <title>歐盟以令人上癮設計為由罰款TikTok 19.1億歐元</title>
-    <updated>2026-12-17T23:24:31.373771+00:00</updated>
+    <updated>2026-12-17T23:59:03.824688+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>歐盟以令人上癮設計為由罰款TikTok 19.1億歐元
 </p>
 <p>2026-12-17 HKT 23:09
 </p>
-<p align="center"><img alt="TikTok發言人表示，強烈反對歐盟執委會的決定，將會向法院上訴。(路透社資料圖片)" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881953_1_20261217230935.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="TikTok發言人表示，強烈反對歐盟執委會的決定，將會向法院上訴。(路透社資料圖片)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881953_1_20261217230935.jpg&q=75"/>
 </p>
 <p>TikTok發言人表示，強烈反對歐盟執委會的決定，將會向法院上訴。(路透社資料圖片)
 </p>
@@ -355,12 +375,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881951-20261217.htm</id>
     <title>美股初段升約1%至近3%　納指升幅較大</title>
-    <updated>2026-12-17T23:24:31.373771+00:00</updated>
+    <updated>2026-12-17T23:59:03.824688+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-17 HKT 22:51
 </p>
-<p align="center"><img alt="美股初段造好，3大指數升約1%至近3%。（法新社資料圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881951_1_20261217225101.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="美股初段造好，3大指數升約1%至近3%。（法新社資料圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881951_1_20261217225101.jpg&q=75"/>
 </p>
 <p>美股初段造好，3大指數升約1%至近3%。（法新社資料圖片）
 </p>
@@ -373,14 +393,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881950-20261217.htm</id>
     <title>莎拉律師團隊稱尊重裁決但對定罪門檻持保留態度</title>
-    <updated>2026-12-17T23:24:31.373771+00:00</updated>
+    <updated>2026-12-17T23:59:03.824688+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>莎拉律師團隊稱尊重裁決但對定罪門檻持保留態度
 </p>
 <p>2026-12-17 HKT 22:48
 </p>
-<p align="center"><img alt="律師團隊說，莎拉可能向最高法院上訴，證明參議院存在嚴重濫用裁量權行為。（路透社資料圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881950_1_20261217224822.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="律師團隊說，莎拉可能向最高法院上訴，證明參議院存在嚴重濫用裁量權行為。（路透社資料圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881950_1_20261217224822.jpg&q=75"/>
 </p>
 <p>律師團隊說，莎拉可能向最高法院上訴，證明參議院存在嚴重濫用裁量權行為。（路透社資料圖片）
 </p>
@@ -957,25 +977,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1881915-20261217.htm"/>
     <summary>廉政公署早前起訴一名曾任職物業顧問的中間人，行賄一名私人住宅大廈時任業主立案法團秘書，以圖協助一間工程承建商取得大廈逾7000萬元的大維修合約，賄款為工程利潤的3成，即約210萬元。被告在區域法院被判入獄7個月。 被告現年78歲。案情指，被...</summary>
     <published>2026-12-17T18:25:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1881914-20261217.htm</id>
-    <title>通訊局檢視電視節目和廣告標準業務守則　多個電視台歡迎公眾諮詢</title>
-    <updated>2026-12-17T16:36:11.772354+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>通訊局檢視電視節目和廣告標準業務守則 多個電視台歡迎公眾諮詢
-</p>
-<p>2026-12-17 HKT 18:14
-</p>
-<p align="center"><img alt="通訊事務管理局就檢視電視節目和廣告標準業務守則，展開一個月的公眾諮詢。（郭志強攝）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881914_1_20261217182222.jpg&q=75"/>
-</p>
-<p>通訊事務管理局就檢視電視節目和廣告標準業務守則，展開一個月的公眾諮詢。（郭志強攝）
-</p>
-<p>通訊事務管理局就檢視電視節目和廣告標準業務守則，展開為期一個月的公眾諮詢 ，建議進一步放寬電視廣告播放的限制。 無綫集團表示歡迎今次公眾諮詢，將詳細研究相關內容，反映意見。 ViuTV 亦歡迎相關公眾諮詢，認為適時檢視現行守則，將為業界締造更有利的營商環境，同時更具彈性的規管安排，亦有助電視廣播機構更靈活地編排節目。ViuTV將仔細研究諮詢文件，並在諮詢期間結合實際營運經驗，向通訊局提交意見。 HOY媒體網絡發聲明，歡迎公眾諮詢，支持守則以「原則為本」的框架優化標準，認為與提升本地電視業界競爭力的方向一致，並期望當局就AI人工智能應用訂立清晰指引，又會詳細研究文件及提交書面意見。 對於諮詢文件建議引入新型廣告及精簡部分廣告產品規定，HOY表示樂見，並預期將對業界在廣告收入方面帶來正面影響。 編輯：譚佩貞
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881914-20261217.htm"/>
-    <summary>通訊事務管理局就檢視電視節目和廣告標準業務守則，展開為期一個月的公眾諮詢 ，建議進一步放寬電視廣告播放的限制。 無綫集團表示歡迎今次公眾諮詢，將詳細研究相關內容，反映意見。 ViuTV 亦歡迎相關公眾諮詢，認為適時檢視現行守則，將為業界締造...</summary>
-    <published>2026-12-17T18:14:00+08:00</published>
   </entry>
 </feed>

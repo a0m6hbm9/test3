@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-17T20:35:00+00:00</updated>
+  <updated>2026-12-17T23:36:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf</id>
+    <title>US Commerce chief Howard Lutnick denies criticism over Nvidia scandal</title>
+    <updated>2026-12-17T23:36:00+00:00</updated>
+    <content type="html"><![CDATA[<p>In a bad-tempered Senate hearing, Howard Lutnick denied he was "soft" on national security and rejected calls to resign for a failure of oversight of Nvidia chip sales to China.
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf"/>
+    <summary>In a bad-tempered Senate hearing, Howard Lutnick denied he was "soft" on national security and rejected calls to resign for a failure of oversight of Nvidia chip sales to China.</summary>
+    <category term="News"/>
+    <published>2026-12-17T23:36:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf</id>
     <title>US sees more departures than arrivals amid immigration crackdown</title>
@@ -218,17 +229,6 @@
     <summary>Nine Olympic sports — including field hockey, golf and equestrian events — could be cut as the IOC plans for Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them.</summary>
     <category term="Sports"/>
     <published>2026-12-17T08:19:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-delhi-wakes-to-first-fog-of-winter-as-cold-grips-north-india/live-80246953?maca=en-rss-en-all-1573-rdf</id>
-    <title>India: Delhi wakes to first fog of winter as cold grips north India</title>
-    <updated>2026-12-17T07:59:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A dense fog cut visibility across Delhi, with the weather office warning of dense fog over northwest India for the next four to five days. Meanwhile, PM Modi was welcomed with a chocolate 'India Gate' in Brussels.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-delhi-wakes-to-first-fog-of-winter-as-cold-grips-north-india/live-80246953?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A dense fog cut visibility across Delhi, with the weather office warning of dense fog over northwest India for the next four to five days. Meanwhile, PM Modi was welcomed with a chocolate 'India Gate' in Brussels.</summary>
-    <category term="News"/>
-    <published>2026-12-17T07:59:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf</id>

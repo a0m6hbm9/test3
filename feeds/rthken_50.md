@@ -1,3 +1,63 @@
+### No serious negotiations with US underway: Iran
+
+*2026-12-18 07:39*
+
+added by RTHK
+
+No serious negotiations with US underway: Iran
+
+2026-12-18 HKT 07:39
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881983_1_20261218073918.jpg?w=800&ssl=1&quality=75" alt="Iranian Foreign Minister Abbas Araghchi said it's up to Washington to end hostilities and return to diplomacy. File photo: Reuters"></div>
+
+Iranian Foreign Minister Abbas Araghchi said it's up to Washington to end hostilities and return to diplomacy. File photo: Reuters
+
+Messages have been exchanged between Iran and the United States but there is no serious negotiation process currently, Iran's Foreign Minister Abbas Araghchi said in an interview with state TV on Thursday. Reiterating Iran's position that no solution for the Iran-US war can be achieved without Tehran's conditions being met, Araghchi added Iran could adopt stricter conditions if the pressure on Tehran, which is facing a US naval blockade, becomes stronger. The United States and Israel attacked Iran on February 28, prompting Tehran to launch strikes against Israel and Gulf states hosting US military bases. The conflict has drawn in countries across the region, disrupted shipping and pushed up global energy prices. Iran has insisted the US must meet seven conditions set out in a June interim agreement before the Strait of Hormuz can reopen and negotiations resume. Araghchi said on Thursday that no serious negotiation process is underway currently with the US, due to two reasons: "They depend to a big extent on these sanctions, in which they will soon be disappointed and that there is confusion in the White House." "Our conditions are clear to them... if the situation becomes more intense, our conditions for negotiations will change," the Iranian diplomat added. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### India mine blast death toll rises to 36
+
+*2026-12-18 07:19*
+
+added by RTHK
+
+India mine blast death toll rises to 36
+
+2026-12-18 HKT 07:19
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881961_1_20261218021533.jpg?w=800&ssl=1&quality=75" alt="Anxious relatives have been camped outside the Chinakuri Colliery near Asansol, in West Bengal, since Sunday. Photo: Reuters"></div>
+
+Anxious relatives have been camped outside the Chinakuri Colliery near Asansol, in West Bengal, since Sunday. Photo: Reuters
+
+The death toll from a coal mine explosion in eastern India rose to 36 on Thursday, authorities said, as hope faded for the other miners still feared trapped. The blast struck late on Sunday at the Chinakuri mine in West Bengal state after a build-up of toxic methane gas, trapping 58 workers deep underground. State-run Eastern Coalfields Limited, the Coal India subsidiary which owns the mine near the industrial city of Asansol, said three more bodies had been found by the rescue teams. "Toll reaches 36. Efforts are underway to recover the bodies and bring them to the surface," it said in a statement posted on social media. Earlier in the day rescuers found 15 bodies, a day after 18 others were pulled from the mine. Rescuers, including army personnel, have battled extreme heat and poisonous gases in a desperate search for the missing miners. "Five members of the rescue team had to be hospitalised due to the effects of the chemicals, which is why their safety remains our absolute priority," coal minister G Kishan Reddy told reporters. Distraught relatives have camped outside the mine since Sunday, awaiting news of their loved ones. Some were taken to a government hospital on Thursday to provide DNA samples to match with the recovered bodies. Eastern Coalfields Limited said efforts were underway to restore ventilation along underground passages. With hope fading of finding any survivors, criticism mounted from several quarters, including labour unions. The New Trade Union Initiative argued that handing over the operations of a state-owned mine to a private player had diluted safety standards. The union said the change amounted to "the withdrawal of the state from its duty to protect workers' lives," it said in a statement. Some survivors have accused Coal India of ignoring safety warnings and reports of gas building up inside the mine. State Chief Minister Suvendu Adhikari announced a monetary compensation of 9.7 million Indian rupees (HK$823,000) for the victims' families, after meeting some of them in Asansol. Rahul Gandhi, leader of the opposition Congress party, called for an investigation into the accident, recalling the deaths of 176 workers at the same mine in 1958. "Coal India and the government must conduct an impartial investigation, establish accountability, and put robust measures in place for gas monitoring, emergency evacuation, and worker safety," he said on social media. Two officials with the private mine operator were detained on negligence charges earlier this week and a third suspect was arrested on Thursday, a senior state police official, Partha Roy, said. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### UK PM sets out plan to abolish House of Lords
+
+*2026-12-18 07:15*
+
+added by RTHK
+
+UK PM sets out plan to abolish House of Lords
+
+2026-12-18 HKT 07:15
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881957_2_20261218071544.jpg?w=800&ssl=1&quality=65" alt="UK Prime Minister Andy Burnham is proposing to abolish Parliament's unelected upper chamber and replace it with an elected senate. File photo: Reuters"></div>
+
+UK Prime Minister Andy Burnham is proposing to abolish Parliament's unelected upper chamber and replace it with an elected senate. File photo: Reuters
+
+British Prime Minister Andy Burnham said on Thursday he planned to abolish the House of Lords, the unelected upper chamber of parliament which traces its roots back to the Middle Ages, and replace it with an elected senate. In what would be one of the biggest constitutional shakeups in generations, Burnham said he wanted the reformed chamber to represent the regions and four constituent nations of the United Kingdom – England, Scotland, Wales and Northern Ireland – and to be drawn from votes cast at the next parliamentary election. The main opposition Conservative Party accused Burnham of "constitutional vandalism" while the speaker of the House of Lords described the move as akin to sending a "wrecking ball into our constitution". A spokesman for King Charles, Britain's hereditary head of state, said the palace would discuss with the government how the "existing strengths of the Upper Chamber, including in terms of experience and legislative scrutiny, will be safeguarded". The monarch retains the power to summon and dissolve parliament but acts according to constitutional convention, meaning he follows the advice of the prime minister. Burnham unveiled the proposal as part of a wide-ranging 10-year plan for Britain, saying the House of Commons, the lower house, would remain the main law-making body, while the revamped upper chamber would retain its role of scrutinising legislation. "I will not rest until all people and all places are equally represented in our national parliament," Burnham told reporters. Burnham said lawmakers would be elected to the new chamber under a proportional list system. The government will submit legislation for setting up the Senate during this parliament, ahead of the next national election, due by mid-2029. The House of Lords, which has an ornate red and gold chamber in the Palace of Westminster, currently has about 800 members, making it the second-largest legislative body in the world, behind only China's National People's Congress. Most members are currently appointed for life by the prime minister on the advice of political parties or an independent commission. The chamber also includes some Church of England bishops and, until recently, included members of the British aristocracy who held their seats by birthright. According to YouGov polling published in October 2024, about 55 percent of Britons were in favour of an elected upper house. Michael Forsyth, the speaker of the House of Lords, said the plan raised the risk of future gridlock between two elected chambers battling for supremacy. "The House of Lords has always been open to reform, but not reform which sends a wrecking ball into our constitution," Forsyth said. Removing the House of Lords would be like tugging a loose thread in a pullover, said Tony Travers, a politics lecturer at the London School of Economics. Travers said it would raise fundamental questions about Britain's unwritten constitution, including how many lawmakers each of the four nations should have in the upper chamber and how far they could veto government policies. "It will be hard to get (Burnham's plan) through parliament, and it will be a lot of effort for a relatively low-salience political issue," he said. Burnham's governing centre-left Labour Party committed to replacing the House of Lords with an alternative second chamber in its 2024 election manifesto, but his predecessor, Keir Starmer, who served as prime minister from July 2024 to July 2026, had not advanced any proposals on the matter. For decades, various politicians have called for wholesale reform of Britain's upper chamber, describing it as an anachronism, but a lack of consensus on what should replace it has always stalled the plans. The House of Lords traces its origins back to Anglo-Saxon times, when kings consulted a body made up of religious leaders and large landowners. By the 14th century, two distinct Houses of Parliament had emerged. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
 ### US Congress passes Chinese car ban
 
 *2026-12-18 07:04*
@@ -90,7 +150,7 @@ ECB raises interest rates, more hikes possible
 
 2026-12-17 HKT 22:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881949_1_20261217220534.jpg&q=75" alt="Christine Lagarde will step down as ECB president in February. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881949_1_20261217220534.jpg?w=800&ssl=1&quality=75" alt="Christine Lagarde will step down as ECB president in February. Photo: Reuters"></div>
 
 Christine Lagarde will step down as ECB president in February. Photo: Reuters
 
@@ -917,65 +977,3 @@ Govt proposes sweeping privacy law overhaul
 The government has proposed a major overhaul of the Personal Data (Privacy) Ordinance, including mandatory reporting in the case of a breach within 48 hours, direct regulation of data processors and administrative fines of up to HK$8 million. The Constitutional and Mainland Affairs Bureau and the Office of the Privacy Commissioner for Personal Data set out six proposed directions in a paper submitted to the Legislative Council's Panel on Constitutional Affairs. The moves come amid a sharp rise in data breaches in Hong Kong. The privacy commissioner received 203 breach notifications in 2024, rising to 246 in 2025 and 345 in the first 11 months of 2026. It also said some breaches were followed by customers receiving suspected scam calls, showing leaked personal data could be used for "precision fraud". A single breach in October triggered 55 criminal reports involving claimed losses of HK$11 million, the paper said, adding that existing penalties are disproportionate to the risks and damages and lack deterrence. Reporting is currently voluntary, and some data users notified the privacy commissioner and affected parties only days – or in the worst cases, more than four months – after a breach, the paper said. The government proposed a mandatory mechanism requiring data users to notify the commissioner and affected subjects within a specified time of becoming aware of a breach, which it suggests should be 48 hours. Data processors would also have to notify data users without undue delay, to meet the 48-hour deadline. The government also proposed requiring data users to draw up clear personal data retention policies specifying a maximum retention period or criteria for determining the length of the period, and to inform data subjects of the policy at or before collection. Officials also proposed regulating data processors directly. Currently, they are only regulated indirectly through contractual requirements imposed by data users. Under the government proposal, the privacy commissioner will have the powers to issue practical guidance, conduct inspections and investigations, obtain information, issue enforcement notices and impose fines. Many large breaches in recent years have involved third-party IT or cloud service providers or outsourcing arrangements, the paper noted, and the mainland, the EU and Singapore already regulate processors directly. The proposed overhaul also includes the introduction of maximum administrative fines of HK$8 million for breaching the mandatory reporting requirement or the data protection principles. The government will also review penalties for other offences, including providing false or misleading information in data access or correction requests and obstructing the commissioner, and will consider adjusting the penalty for failing to comply with an enforcement notice. As AI becomes more widespread, the government proposed requiring data users to clearly inform data subjects before collecting their data that it will be used in automated decision-making. The government also proposed clarifying the definition of "personal data" to cover data relating to an "identifiable" person, as well as an "identified" person. The current definition, drafted before the internet became widespread, does not account for online data such as cookies, geolocation data, IP addresses or mobile device identifiers, which can be used to identify users. The proposed raft of measures will be discussed in Legco later and the government said it will proceed with drafting work promptly, with a view to implementing the amendments as soon as possible.
 
 Edited by Edmond Fong
-
-
----
-### Claims of leaked data for sale are false: HK Electric
-
-*2026-12-16 16:15*
-
-added by RTHK
-
-Claims of leaked data for sale are false: HK Electric
-
-2026-12-16 HKT 16:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881754_1_20261216161534.jpg&q=75" alt="The company says it takes the protection of customer data and its systems very seriously and is continuously upgrading its defences against cyber attacks. File photo: RTHK"></div>
-
-The company says it takes the protection of customer data and its systems very seriously and is continuously upgrading its defences against cyber attacks. File photo: RTHK
-
-HK Electric on Wednesday said suspected customer data being offered for sale are not authentic, after reports that someone was trying to hawk the firm's customer data through illegal means. Responding to media enquiries, the company said it had carried out a comprehensive review of its systems and the integrity of the related data, and confirmed that everything remained normal. It also reviewed the "customer data" listed and verified that the information is not genuine. A spokesman said that in the face of increasingly severe cybersecurity threats, the company has adopted multi-layered protection measures, including round-the-clock monitoring and enhanced risk assessment, to keep raising its cybersecurity defences. The company also attached great importance to the cybersecurity of its power system, and was continuously strengthening the resilience of critical infrastructure against cyber attacks, so as to ensure the power system operated safely and stably and to maintain a reliable electricity supply. It added that it highly valued the security of customer data and was committed to protecting the personal data of more than 600,000 customers against unauthorised access or leakage.
-
-Edited by Tony Sabine
-
-
----
-### Woolworths online down till 2027 due to hack
-
-*2026-12-16 16:07*
-
-added by RTHK
-
-Woolworths online down till 2027 due to hack
-
-2026-12-16 HKT 16:07
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881762_1_20261216160714.jpg&q=75" alt="Woolworths says its online service will remain suspended until the new year due to a cyberattack on its systems. Photo: Reuters"></div>
-
-Woolworths says its online service will remain suspended until the new year due to a cyberattack on its systems. Photo: Reuters
-
-A massive cyberattack that exposed personal details of millions of Woolworths customers will force the Australian shopping giant to suspend online services until the new year, the company said on Wednesday. One of Australia's largest supermarket chains, Woolworths shut down its online service this month — just weeks before Christmas — after hackers accessed a database containing 14 million customer records, potentially one of the largest breaches in the nation's history. "We are sorry for the deep frustration this has caused you at a special time of year," Woolworths Group chief executive Amanda Bardwell said in a statement. "These services will return in stages once we know they are safe," Bardwell added. The chain said customers' names, addresses and dates of birth had been accessed, among other data, although credit card information was not affected. The decision to shut down a number of systems, including those tasked with managing distribution, to protect customers is now leading to supply delays. Shelves typically packed with fresh produce were bare at some Woolworths branches in Sydney, with a sign blaming "criminal cyberattacks". The firm said it was "rerouting supplies across states and regions" to keep shelves stocked. "Meeting demand at this time of year is always a challenge and these events have added extra complexity." Cherries, mangoes and strawberries normally destined for Australian Christmas tables have been left unpicked or piling up in warehouses as the impact of the cyberattack cascades down to farmers. Other major firms in the country have also reported massive data breaches in recent days, including hardware giant Bunnings, Australia Post and the National Australia Bank. The Australian government has warned that artificial intelligence is increasing cybersecurity threats. Speaking to journalists in Miami on the sidelines of the G20 summit, Australian Prime Minister Anthony Albanese said that cyberattacks aided by artificial intelligence were a global issue and that guardrails are needed in the wake of multiple hacking attacks. "The cyber attacks that have occurred in Australia... have been replicated around the world," Albanese said. "We're not being singled out here," he said, pointing to the need for "regulation, guardrails" in governing the use of AI. Woolworths controls 38 percent of grocery sales nationally and along with fellow supermarket giant Coles is one of Australia's largest employers. In a filing with the Australian stock exchange on Monday, Woolworths said sales had been hit by approximately Aus$180 million (US$116 million), with Aus$140 million of that impacting its supermarket division, since the hack. It previously posted sales of Aus$71.5 billion for the financial year to June. (AFP)
-
-Edited by Tony Sabine
-
-
----
-### Lawmakers propose superyacht marina at West Kowloon
-
-*2026-12-16 15:17*
-
-added by RTHK
-
-Lawmakers propose superyacht marina at West Kowloon
-
-2026-12-16 HKT 15:17
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881756_1_20261216151721.jpg&q=75" alt="The G19 bloc of lawmakers has proposed building a yacht marina along the Tsim Sha Tsui and West Kowloon waterfront. Photo: RTHK"></div>
-
-The G19 bloc of lawmakers has proposed building a yacht marina along the Tsim Sha Tsui and West Kowloon waterfront. Photo: RTHK
-
-Kenneth Fok speaks to Elvis Yu
-
-The G19 bloc of Legislative Council members, a group comprising independently aligned lawmakers, has proposed converting surplus ferry berths at the China Ferry Terminal into yacht berths. The plan is part of a broader proposal to build a superyacht marina capable of accommodating more than 200 vessels along the Tsim Sha Tsui and West Kowloon waterfront. They estimate the proposed marina could be operational within five years, adding that the site would sit near the West Kowloon Cultural District, where infrastructure work is already underway, to minimise disruption to nearby residents. The bloc said the number of berthing spaces in Hong Kong is insufficient, particularly for superyachts measuring 30 to 120 metres in length. It said while there are around 12,000 licensed yachts in the city, only about 4,300 standard berths are available. While the government has proposed building extra yacht berthing spaces, the bloc said the numbers remain limited and the sites are located in outlying areas. ​The underutilised China Ferry Terminal, the bloc said, is an ideal place to convert into yacht berthing spaces. Lawmaker Lothair Lam, who is also licensed to captain a boat, explained that passenger throughput at the cross-boundary ferry terminal stood at just 840,000 in 2025, marking a 90 percent drop from its peak. He warned that the terminal faces heavy maintenance expenses if it remains restricted to a single function as a ferry terminal. The bloc's convener, Kenneth Fok, said the terminal's existing berthing and customs clearance infrastructure could be converted for yacht use quickly and at minimal cost. “We don't need to invest a lot of money. There are already buildings next to it. There's already a breakwater. There are already customs and immigration and also quarantine facilities and also existing parking spaces. So actually, it makes sense from a financial point of view, it could pick up and go straight away,” he said. The water depth of up to seven metres, he said, could also accommodate superyachts that are more than 100 metres in length. The lawmaker stressed that the entire area around the proposed marina would benefit from the boost in high-end tourism. The bloc also suggested upgrading the Tsim Sha Tsui and West Kowloon waterfront promenades to complement the marina development.
-
-Edited by Tony Sabine

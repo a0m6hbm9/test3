@@ -198,7 +198,7 @@
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -401,6 +401,8 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 据了解，牛津洞察自2017年起每年发布《政府人工智能准备度指数》。2026年度研究覆盖全球196个国家，旨在评估各国利用人工智能技术增进社会福祉的准备程度。
 
 木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2378,8 +2380,6 @@ Photo credit: Yuz.uz
 
 叶尔兰 马赞 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-25/b28503d3-9817-47e7-9150-50b5187cdfc0.webp?w=800&ssl=1&quality=75" alt="Image 7: 叶尔兰 马赞"></div><p align="center"><em>Image 7: 叶尔兰 马赞</em></p>
-
 
 ---
 ### 电力能源协会主席谈哈美合作：从油气延伸至关键矿产与核能领域
@@ -3349,8 +3349,6 @@ Photo credit: Anadolu Agency
 * 人民币：买入价69.14坚戈，卖出价71.84坚戈。
 
 达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---

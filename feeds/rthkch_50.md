@@ -1,3 +1,21 @@
+### 《環看天下》：歐洲籌備自主載人航天能力　分析指冀減對美依賴
+
+*2026-12-18 07:25*
+
+added by RTHK
+
+《環看天下》：歐洲籌備自主載人航天能力 分析指冀減對美依賴
+
+2026-12-18 HKT 07:25
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881981_1_20261218072952.jpg?w=800&ssl=1&quality=75" alt="歐洲太空總署將展開前期準備，研究如何將太空人送往近地軌道，以及安全返回的系統。（法新社資料圖片）"></div>
+
+歐洲太空總署將展開前期準備，研究如何將太空人送往近地軌道，以及安全返回的系統。（法新社資料圖片）
+
+歐洲太空總署成員國日前一致通過決議，授權啟動歐洲自主載人航天能力的籌備工作，為未來建立載人太空船及加快機械人探月等做準備，目標最快於2036年前，實現首次自主載人升空。 有關決議被視為歐洲銳意在載人航天領域，減少對美國依賴。 不過，分析指在技術可靠度及控制成本方面，歐洲與多個太空大國仍然存在明顯距離。面對地緣局勢緊張，成員國出資的意願短期內亦備受考驗。 編輯：羅宇光
+
+
+---
 ### 愛華頓於英格蘭聯賽盃4:0大勝費列活特
 
 *2026-12-18 06:54*
@@ -194,7 +212,7 @@ added by RTHK
 
 2026-12-18 HKT 02:27
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881962_1_20261218023245.jpg?w=800&ssl=1&quality=75" alt="普京表示，歐洲渲染「俄羅斯威脅」論調，只是為了將自身發展問題歸咎於俄羅斯。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881962_1_20261218023245.jpg&q=75" alt="普京表示，歐洲渲染「俄羅斯威脅」論調，只是為了將自身發展問題歸咎於俄羅斯。（路透社）"></div>
 
 普京表示，歐洲渲染「俄羅斯威脅」論調，只是為了將自身發展問題歸咎於俄羅斯。（路透社）
 
@@ -210,7 +228,7 @@ added by RTHK
 
 2026-12-18 HKT 01:17
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881960_1_20261218023552.jpg?w=800&ssl=1&quality=75" alt="俄羅斯稱打擊烏克蘭交通設施和海上船隻"></div><p align="center"><em>俄羅斯稱打擊烏克蘭交通設施和海上船隻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881960_1_20261218023552.jpg&q=75" alt="俄羅斯稱打擊烏克蘭交通設施和海上船隻"></div><p align="center"><em>俄羅斯稱打擊烏克蘭交通設施和海上船隻</em></p>
 
 俄羅斯國防部表示，俄軍使用無人機對烏軍使用的交通基礎設施和海上船隻實施打擊。 俄方表示，當地星期四打擊了位於扎波羅熱市第聶伯水電站的一處橋梁，指有關橋梁被烏方用於向頓巴斯地區烏軍部隊運輸武器裝備。俄軍又打擊扎波羅熱地區一處為烏軍工設施提供電力支持的變電站，以及第聶伯羅彼得羅夫斯克州一部用於運輸烏方軍用物資的鐵路機車。 另外，俄軍又在黑海水域打擊一艘載有軍用物資的乾貨船。 編輯︰張萬燕
 
@@ -224,7 +242,7 @@ added by RTHK
 
 2026-12-18 HKT 01:16
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881956_1_20261218003438.jpg?w=800&ssl=1&quality=75" alt="廣州東站預計明年下半年全面停運改造"></div><p align="center"><em>廣州東站預計明年下半年全面停運改造</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881956_1_20261218003438.jpg&q=75" alt="廣州東站預計明年下半年全面停運改造"></div><p align="center"><em>廣州東站預計明年下半年全面停運改造</em></p>
 
 內地傳媒引述廣州鐵路官方發布的視頻報道，廣州東站預計明年下半年全面停運改造。明年春運期間，廣州東站仍然會正常運營。 報道說，廣州東站改造後將升級為高鐵客站，打通廣州鐵路樞紐東向通道瓶頸，強化樞紐各大客站互聯互通，提升大灣區軌道交通通達效率。 改造期間，廣州東站大部分客運業務將調整至廣州站、廣州白雲站、佛山站辦理，其餘部分客運業務，調整至天河東站、石牌站、以及廣州新塘站辦理。廣州東站關閉前，天河東站與石牌站將進行改造，作為臨時客運站承接需求。 編輯︰張萬燕
 
@@ -238,7 +256,7 @@ added by RTHK
 
 2026-12-18 HKT 00:18
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881955_1_20261218001825.jpg?w=800&ssl=1&quality=50" alt="秘魯萬卡韋利卡省阿帕里納庫山附近發生山泥傾瀉。（法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881955_1_20261218001825.jpg&q=30" alt="秘魯萬卡韋利卡省阿帕里納庫山附近發生山泥傾瀉。（法新社）"></div>
 
 秘魯萬卡韋利卡省阿帕里納庫山附近發生山泥傾瀉。（法新社）
 
@@ -256,7 +274,7 @@ added by RTHK
 
 2026-12-18 HKT 00:13
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881954_1_20261218001504.jpg?w=800&ssl=1&quality=75" alt="藍十字保險表示，星期三發現電腦系統遭受網絡攻擊。（藍十字Facebook）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881954_1_20261218001504.jpg&q=75" alt="藍十字保險表示，星期三發現電腦系統遭受網絡攻擊。（藍十字Facebook）"></div>
 
 藍十字保險表示，星期三發現電腦系統遭受網絡攻擊。（藍十字Facebook）
 
@@ -274,7 +292,7 @@ added by RTHK
 
 2026-12-17 HKT 23:16
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881952_1_20261217230746.jpg?w=800&ssl=1&quality=75" alt="美國上月新屋動工、建築批則、臨時買賣合約表現均遜預期。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881952_1_20261217230746.jpg&q=75" alt="美國上月新屋動工、建築批則、臨時買賣合約表現均遜預期。（港台圖片）"></div>
 
 美國上月新屋動工、建築批則、臨時買賣合約表現均遜預期。（港台圖片）
 
@@ -292,7 +310,7 @@ added by RTHK
 
 2026-12-17 HKT 23:09
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881953_1_20261217230935.jpg?w=800&ssl=1&quality=75" alt="TikTok發言人表示，強烈反對歐盟執委會的決定，將會向法院上訴。(路透社資料圖片)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881953_1_20261217230935.jpg&q=75" alt="TikTok發言人表示，強烈反對歐盟執委會的決定，將會向法院上訴。(路透社資料圖片)"></div>
 
 TikTok發言人表示，強烈反對歐盟執委會的決定，將會向法院上訴。(路透社資料圖片)
 
@@ -308,7 +326,7 @@ added by RTHK
 
 2026-12-17 HKT 22:51
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881951_1_20261217225101.jpg?w=800&ssl=1&quality=75" alt="美股初段造好，3大指數升約1%至近3%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881951_1_20261217225101.jpg&q=75" alt="美股初段造好，3大指數升約1%至近3%。（法新社資料圖片）"></div>
 
 美股初段造好，3大指數升約1%至近3%。（法新社資料圖片）
 
@@ -326,7 +344,7 @@ added by RTHK
 
 2026-12-17 HKT 22:48
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881950_1_20261217224822.jpg?w=800&ssl=1&quality=75" alt="律師團隊說，莎拉可能向最高法院上訴，證明參議院存在嚴重濫用裁量權行為。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881950_1_20261217224822.jpg&q=75" alt="律師團隊說，莎拉可能向最高法院上訴，證明參議院存在嚴重濫用裁量權行為。（路透社資料圖片）"></div>
 
 律師團隊說，莎拉可能向最高法院上訴，證明參議院存在嚴重濫用裁量權行為。（路透社資料圖片）
 
@@ -825,21 +843,3 @@ added by RTHK
 被告在區域法院被判入獄7個月。（港台圖片）
 
 廉政公署早前起訴一名曾任職物業顧問的中間人，行賄一名私人住宅大廈時任業主立案法團秘書，以圖協助一間工程承建商取得大廈逾7000萬元的大維修合約，賄款為工程利潤的3成，即約210萬元。被告在區域法院被判入獄7個月。 被告現年78歲。案情指，被告早在2021年西營盤均益大廈二期法團仍未就大維修進行招標時，已企圖行賄，但法團秘書拒絕受賄。 法官陳廣池判刑時表示，法庭絕不能容忍被告的不法行為，必須判處具阻嚇性刑罰。被告在案中擔當「內鬼」角色，為工程承建商「鋪橋搭路」。不過法團秘書沒有受賄，令相關團夥最終未能藉不法手段取得合約。法官以監禁9個月為量刑起點，考慮到被告年長及其健康狀況等求情因素，酌情將刑期扣減至7個月。 編輯：陳樂謙
-
-
----
-### 通訊局檢視電視節目和廣告標準業務守則　多個電視台歡迎公眾諮詢
-
-*2026-12-17 18:14*
-
-added by RTHK
-
-通訊局檢視電視節目和廣告標準業務守則 多個電視台歡迎公眾諮詢
-
-2026-12-17 HKT 18:14
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881914_1_20261217182222.jpg&q=75" alt="通訊事務管理局就檢視電視節目和廣告標準業務守則，展開一個月的公眾諮詢。（郭志強攝）"></div>
-
-通訊事務管理局就檢視電視節目和廣告標準業務守則，展開一個月的公眾諮詢。（郭志強攝）
-
-通訊事務管理局就檢視電視節目和廣告標準業務守則，展開為期一個月的公眾諮詢 ，建議進一步放寬電視廣告播放的限制。 無綫集團表示歡迎今次公眾諮詢，將詳細研究相關內容，反映意見。 ViuTV 亦歡迎相關公眾諮詢，認為適時檢視現行守則，將為業界締造更有利的營商環境，同時更具彈性的規管安排，亦有助電視廣播機構更靈活地編排節目。ViuTV將仔細研究諮詢文件，並在諮詢期間結合實際營運經驗，向通訊局提交意見。 HOY媒體網絡發聲明，歡迎公眾諮詢，支持守則以「原則為本」的框架優化標準，認為與提升本地電視業界競爭力的方向一致，並期望當局就AI人工智能應用訂立清晰指引，又會詳細研究文件及提交書面意見。 對於諮詢文件建議引入新型廣告及精簡部分廣告產品規定，HOY表示樂見，並預期將對業界在廣告收入方面帶來正面影響。 編輯：譚佩貞

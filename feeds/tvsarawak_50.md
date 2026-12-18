@@ -142,30 +142,6 @@
 
 
 ---
-### Jame Reis akhiri khidmat di Tatau, dilantik Ketua Polis Daerah Mukah
-
-*2026-12-16 23:49｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-7.31.55-AM.jpeg&q=75"></div>
-
-TATAU, 17 Dis: Ketua Polis Daerah Tatau, DSP Jame Reis mengakhiri perkhidmatannya di daerah itu selepas lima tahun tujuh bulan menerajui Ibu Pejabat Polis Daerah (IPD) Tatau sebelum berpindah untuk menggalas tanggungjawab baharu sebagai Ketua Polis Daerah Mukah.
-
-Perkara itu dimaklumkan pada Perhimpunan Bulanan Ketua Polis Daerah Tatau bagi Disember 2026 yang berlangsung di Dewan Terbuka IPD Tatau, semalam.
-
-Perhimpunan berkenaan turut menjadi perhimpunan bulanan terakhir beliau bersama warga kerja IPD Tatau sepanjang tempoh perkhidmatannya di daerah itu.
-
-Dalam amanat terakhirnya, Jame merakamkan penghargaan dan ucapan terima kasih kepada seluruh warga kerja IPD Tatau, ketua jabatan dan agensi serta pemimpin masyarakat atas sokongan, kerjasama dan hubungan baik yang terjalin sepanjang beliau menerajui IPD berkenaan.
-
-Beliau turut mengingatkan seluruh warga kerja IPD Tatau supaya sentiasa mengekalkan disiplin, integriti dan profesionalisme serta komitmen tinggi dalam melaksanakan tanggungjawab kepolisan demi memastikan masyarakat terus menerima perkhidmatan terbaik.
-
-Selain itu, beliau menegaskan kepentingan peranan Persatuan Keluarga Polis (PERKEP) dalam memberikan sokongan moral, dorongan dan motivasi kepada pasangan masing-masing bagi memastikan kesejahteraan keluarga serta kelancaran pelaksanaan tugas.
-
-Majlis turut menyaksikan penyampaian Sijil Penghargaan Ketua Polis Daerah Tatau kepada ketua jabatan dan agensi, pemimpin masyarakat serta warga kerja sebagai tanda pengiktirafan terhadap sumbangan dan kerjasama yang diberikan sepanjang tempoh perkhidmatannya.
-
-Jame dijadualkan meneruskan khidmat dalam pasukan Polis Diraja Malaysia (PDRM) sebagai Ketua Polis Daerah Mukah.-TVS
-
-
----
 ### Lelaki 20-an ditahan, 39 kad ATM dirampas
 
 *2026-12-17 00:38｜TVS*
@@ -194,7 +170,7 @@ Beliau berkata, siasatan lanjut sedang dijalankan bagi mengenal pasti rangkaian 
 
 *2026-12-17 00:40｜更新：2026-12-17 02:17｜Luqman Muhammad*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-17T084011.357.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-17T084011.357.jpg?w=800&ssl=1&quality=75"></div>
 
 VIETNAM, 17 Dis: Kuching City FC meneruskan rekod tanpa kalah dalam saingan Kumpulan A Kejuaraan Kelab ASEAN Shopee Cup 2026/2027 selepas terikat 1-1 dengan Ho Chi Minh City Police di Stadium Thong Nhat.
 
@@ -250,7 +226,7 @@ Beliau juga berharap pemain yang beraksi di Vietnam dapat menjalani proses pemul
 
 薛华东与刘思乐也对济兴善社创社近两年来积极推广德教文化、关怀弱势群体，以及深入社区和甘榜举办中医义诊活动的善举给予肯定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-4.19.13-PM.jpeg&q=75" alt="济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。"></div><p align="center"><em>济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。</em></p>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-4.19.13-PM.jpeg?w=800&ssl=1&quality=75" alt="济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。"></div><p align="center"><em>济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。</em></p>
 
 
 ---
@@ -258,7 +234,7 @@ Beliau juga berharap pemain yang beraksi di Vietnam dapat menjalani proses pemul
 
 *2026-12-17 09:50｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-13.01.45-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-13.01.45-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋17日讯）砂盟将继续履行政治承诺，支持联邦团结政府，直至本届国会任期届满，至于未来政治合作方向，则将在届时再作评估。
 
@@ -278,7 +254,7 @@ Beliau juga berharap pemain yang beraksi di Vietnam dapat menjalani proses pemul
 
 *2026-12-17 09:42｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-23-2.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-23-2.png?w=800&ssl=1&quality=75"></div>
 
 （古晋17日讯）砂新内阁料将迎来人事调整，部分部门名称也可能有所更动，完整内阁名单预计最迟于本月28日公布。
 
@@ -304,7 +280,7 @@ Beliau juga berharap pemain yang beraksi di Vietnam dapat menjalani proses pemul
 
 *2026-12-17 09:30｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-11T161715.391.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-11T161715.391.jpg?w=800&ssl=1&quality=75"></div>
 
 （拿笃17日讯）上周二在沙巴拿笃丹绒巴都附近海域持械被捕的7名菲律宾籍男子，昨日在警方严密戒备下，被押往拿笃地庭及推事庭，面对非法入境、非法持有枪械及弹药等多项控罪。
 
@@ -332,7 +308,7 @@ Beliau juga berharap pemain yang beraksi di Vietnam dapat menjalani proses pemul
 
 *2026-12-17 08:58｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-23-3.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-23-3.png?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡17日讯）俄罗斯有意进一步加强与砂合作，其中能源、农业及教育领域，将成为双方未来重点探讨的合作方向。
 
@@ -349,6 +325,32 @@ Beliau juga berharap pemain yang beraksi di Vietnam dapat menjalani proses pemul
 其中，砂可向俄罗斯出口热带水果，而俄罗斯则可向砂供应谷物、肉类及其他农产品，以满足当地市场需求，实现优势互补。
 
 除了农业领域，拉特波夫也看好双方在能源领域的合作前景，并认为教育交流将是深化双方关系、推动长期合作的重要基础。
+
+
+---
+### PRU-16: GPS tidak memihak kepada blok politik Semenanjung
+
+*2026-12-17 05:15｜更新：2026-12-17 06:33｜Ahmad Burhanuddin*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-23-2.png?w=800&ssl=1&quality=75"></div>
+
+KUCHING, 17 Dis: Gabungan Parti Sarawak (GPS) tidak mahu memihak kepada mana-mana blok politik di Semenanjung Malaysia, sebaliknya akan menilai hala tuju kerjasama politik berdasarkan perkembangan menjelang Pilihan Raya Umum ke-16 (PRU-16).
+
+Ketua Penerangan Parti Pesaka Bumiputera Bersatu (PBB), Dato Sri Abdul Karim Rahman Hamzah berkata, keputusan mengenai kerjasama politik baharu dijangka dibuat selepas keputusan PRU-16 diketahui, namun tidak menolak kemungkinan perkembangan berlaku sebelum atau selepas pembubaran Parlimen.
+
+“Saya berpandangan keputusan itu akan dibuat selepas keputusan PRU-16 diketahui, namun apa sahaja boleh berlaku sebelum atau selepas pembubaran Parlimen. Mungkin ada gabungan, mungkin juga tiada gabungan. Dalam politik, keadaan sentiasa berubah dan kita akan menilainya apabila tiba masanya,” katanya.
+
+Beliau berkata demikian pada sidang media selepas Majlis Pembudayaan Nilai-Nilai Murni Jabatan Muzium Sarawak di Muzium Budaya Borneo, di sini, hari ini.
+
+Menurutnya, GPS tidak mahu terlibat dalam persaingan antara gabungan politik di Semenanjung, termasuk Pakatan Harapan (PH) dan Perikatan Nasional (PN), sebaliknya melihat Sarawak dan Sabah memainkan peranan penting dalam memastikan kestabilan Kerajaan Persekutuan selepas PRU-16.
+
+Dalam pada itu, Abdul Karim menghargai semangat setiakawan yang ditunjukkan Parti Keadilan Rakyat (PKR), Barisan Nasional (BN), PN, PAS dan Amanah yang tidak bertanding menentang GPS pada Pilihan Raya Umum Dewan Undangan Negeri (PRU DUN) Sarawak ke-13.
+
+Bagaimanapun, beliau menyifatkan tindakan Parti Tindakan Demokratik (DAP) bertanding pada pilihan raya negeri itu sebagai tidak mencerminkan semangat setiakawan yang sama.
+
+Beliau turut berharap parti-parti berkenaan mengekalkan pendekatan tersebut pada PRU-16 bagi memberi ruang kepada rakyat Sarawak menentukan hala tuju dan masa depan mereka sendiri.
+
+“Jika mereka memilih untuk tidak bertanding menentang kita pada pilihan raya negeri lalu, diharapkan pendekatan sama diteruskan pada PRU akan datang. Biarlah rakyat Sarawak menentukan hala tuju dan masa depan mereka sendiri,” ujarnya. – TVS
 
 
 ---

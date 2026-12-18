@@ -1,3 +1,23 @@
+### SA budget remains in black but final cost for new hospital still uncertain
+
+*2026-12-18 00:00｜Leah MacLennan*
+
+The South Australian government has released its mid-year budget review, but the cost of one of its most expensive projects — the Women's and Children's Hospital — is still not finalised.
+
+標籤：Budget、State and Territory Government、Government Funding、Government Policy
+
+
+---
+### Christmas lights tour brings festive cheer to small mining community
+
+*2026-12-18 00:00｜Vanessa Jarrett*
+
+It's not just the passengers enjoying the train ride, the entire community gets on board with the fun.
+
+標籤：Regional Communities、Rural and Remote Communities、Christmas
+
+
+---
 ### Couple brings regional brewery back to life as place for community to connect
 
 *2026-12-17 23:01｜Rachael Lucas*
@@ -22,7 +42,7 @@ After almost a decade in the global Zeitgeist Denis Villeneuve's Dune trilogy is
 
 *2026-12-17 22:26｜Emma Jones*
 
-For Townsville carpenter Sam Lendich, the shade offers little relief on hot, humid days. When does it become too hot to work?
+For Townsville carpenter Sam Lendich the shade offers little relief on hot, humid days. When does it become too hot to work?
 
 標籤：Occupational Health and Safety、Heatwaves
 
@@ -108,7 +128,7 @@ A Perth council could become the first in the state to scrap its food waste recy
 
 
 ---
-### NT government blocks auditor-general from accessing conflict register
+### Auditor-general blocked from accessing NT cabinet conflict-of-interest log
 
 *2026-12-17 21:00｜Jack Hislop*
 
@@ -118,7 +138,7 @@ The Northern Territory government has blocked the Auditor-General's access to it
 
 
 ---
-### Live: Governor-general receives final report from royal commission into antisemitism
+### Live: Royal commission into antisemitism final report makes over 70 recommendations
 
 *2026-12-17 20:50｜Joshua Boscaini*
 
@@ -225,23 +245,3 @@ Cybercriminals have reused videos from a legitimate fundraising campaign for a t
 A man has died in a three-car collision in Melbourne's inner suburbs while a pedestrian has died in a separate incident in south-west Victoria.
 
 標籤：Accidents and Emergency Incidents
-
-
----
-### Japan drops controversial plan to alter strict nuclear weapons ban
-
-*2026-12-17 19:28｜Natalie Whiting*
-
-Amid rising regional tensions Japan's government backs away from a plan to alter laws so US nuclear-armed ships could make port calls.
-
-標籤：Nuclear Weapons、Unrest, Conflict and War、World Politics、Defence and National Security
-
-
----
-### Warnings of rushed decisions, swamped courts amid NT child protection surge
-
-*2026-12-17 19:25｜Carly Williams*
-
-Northern Territory courts have seen a 65 per cent surge in care and protection applications for children compared to this time last year. Aboriginal legal groups say courts are swamped, decisions are being rushed and children are being removed without fair process.
-
-標籤：Children

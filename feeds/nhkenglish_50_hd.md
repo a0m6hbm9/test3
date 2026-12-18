@@ -98,27 +98,9 @@ Arrivals from the mainland have declined for 12 consecutive months in the wake o
 
 *2026-12-18 06:13*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fplayer_space_1280x720.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-2 hours ago
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
-
 A spokesperson for China's Ministry of Commerce says the country will work to extend a trade truce with the US.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93432_E0000287736_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The agreement is due to expire on January 10.
 
@@ -134,37 +116,7 @@ Under the deal, China agreed to waive plans for strengthening export controls on
 
 Last week, US President Donald Trump expressed his intention to extend the trade truce with China. The comment came before he met Chinese President Xi Jinping in Florida on Tuesday in their fourth summit this year.
 
-* #World
-
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -172,25 +124,7 @@ Our site uses cookies and other technologies to give you the best possible exper
 
 *2026-12-17 22:15*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fplayer_space_1280x720.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-10 hours ago
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93309_E0000286636_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Reuters news agency has reported that US President Donald Trump says he discussed artificial intelligence safeguards with Chinese President Xi Jinping over dinner on Tuesday.
 
@@ -214,37 +148,7 @@ It remains unclear whether a trade truce between the two countries that is set t
 
 Trump mentioned that trade was discussed but did not provide details.
 
-* #World
-
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -252,25 +156,7 @@ Our site uses cookies and other technologies to give you the best possible exper
 
 *2026-12-17 18:04*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fplayer_space_1280x720.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-14 hours ago
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93255_E0000284994_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Bank of Japan data released on Thursday shows financial assets held by individuals in Japan hit a record high last quarter due to growth in their investment holdings.
 
@@ -288,37 +174,7 @@ Cash and deposits totaled about 1,122 trillion yen, accounting for just under 45
 
 Liabilities also hit a new high, rising 4.1 percent to about 420 trillion yen. That was partly due to bigger mortgage loans as housing prices soar.
 
-* #Biz / Tech
-
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -326,25 +182,7 @@ Our site uses cookies and other technologies to give you the best possible exper
 
 *2026-12-17 13:25*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fplayer_space_1280x720.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-18 hours ago
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92802_E0000284627_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The British government announced a new plan on Wednesday for funding public broadcaster, the BBC. It will scrap the current license fee model and replace it with a levy on every household in the country.
 
@@ -356,35 +194,7 @@ Some opposition lawmakers are against a mandatory payment by all households, cal
 
 Currently, households are charged 180 pounds, or about 230 dollars, a year to watch or record live TV on any channel, but the government wants all households to pay a lower levy of 150 pounds, or a little over 190 dollars, starting in 2028.
 
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -494,25 +304,7 @@ At this week's meeting, the policymakers are also expected to discuss how anothe
 
 *2026-12-17 21:09*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fplayer_space_1280x720.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-11 hours ago
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93345_E0000287421_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 In tropical Bangkok, a white Christmas is usually a far-off fantasy. But at one spot in the capital, locals are getting a flurry of festive cheer.
 
@@ -528,37 +320,7 @@ And a young girl said: "My wish is that next year, I can go back to my hometown 
 
 The display will stay up until January 3.
 
-* #Asia
-
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -566,25 +328,7 @@ Our site uses cookies and other technologies to give you the best possible exper
 
 *2026-12-17 21:06*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fplayer_space_1280x720.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-11 hours ago
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93344_E0000287236_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 India and the European Union have signed a free trade agreement that's been called "the mother of all deals." The pact will create a trade zone of about 2 billion people -- roughly a quarter of the world's population.
 
@@ -602,37 +346,7 @@ Going the other way, the agreement will cover 99 percent of Indian exports to th
 
 The EU and India already trade over 190 billion dollars worth of goods and services annually. The agreement is expected to deliver a strong boost to both economies.
 
-* #Asia
-
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -640,25 +354,7 @@ Our site uses cookies and other technologies to give you the best possible exper
 
 *2026-12-17 20:56*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fplayer_space_1280x720.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-11 hours ago
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93342_E0000286928_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Philippine Senate sitting as an impeachment court has voted to convict Vice President Sara Duterte, the eldest daughter of former president Rodrigo Duterte. The guilty verdict ends a months-long trial over allegations of unexplained wealth, among other charges.
 
@@ -674,37 +370,7 @@ Protesters in the Philippines celebrated the news of the guilty verdict.
 
 Duterte's lawyer has reportedly said that she respects the court's decision, which has derailed her plans to run in the presidential election scheduled for 2028.
 
-* #Asia
-
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -736,253 +402,139 @@ Meanwhile, South Korea's military reported that North Korea launched projectiles
 ---
 ### Reviving Thailand's traditional rice wine 'sato'
 
-*2026-12-16 19:14*
+*2026-12-16 19:14｜NHK (Japan Broadcasting Corporation)*
 
 Thailand, a major rice-producing country, has a long tradition of making a fermented rice wine known as sato. Once part of everyday rural life, sato nearly disappeared due to tighter regulations. Recent reforms have helped a new generation of brewers revive the centuries-old drink, reintroducing it to the country and bringing it around the world.
 
-In one of Bangkok's trendiest neighborhoods, the Michelin-listed restaurant Electric Sheep is introducing diners to the fermented sticky rice wine that was once rare on urban menus.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000280722_L.jpg?w=1200&ssl=1&quality=75"></div>
 
-Some customers come specifically to try sato. Others, who are unaware of it, give it a try. One remarked, "It's a locally made drink that I am really not familiar with, but it tasted very delicious."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000280709_L.jpg?w=1200&ssl=1&quality=75" alt="Image 1: The traditional Thai rice wine sato is finding new fans at a popular restaurant in Talat Noi, Bangkok."></div><p align="center"><em>Image 1: The traditional Thai rice wine sato is finding new fans at a popular restaurant in Talat Noi, Bangkok.</em></p>
-
-The traditional Thai rice wine sato is finding new fans at a popular restaurant in Talat Noi, Bangkok.
+In one of Bangkok's trendiest neighborhoods, the Michelin-listed restaurant Electric Sheep is introducing diners to the fermented sticky rice wine that was once rare on urban menus. Some customers come specifically to try sato. Others, who are unaware of it, give it a try. One remarked, "It's a locally made drink that I am really not familiar with, but it tasted very delicious."
 
 Amerigo Tito Sesti, chef and co-founder of Electric Sheep, is among the food and beverage professionals that are embracing sato as part of Thailand's culinary heritage. He says, "Sato has been rediscovered, and I'm grateful that there are some artisans that are devoting their work."
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000279696_L.jpg?w=1200&ssl=1&quality=75" alt="Image 2: Amerigo Tito Sesti, chef and co-founder of Electric Sheep"></div><p align="center"><em>Image 2: Amerigo Tito Sesti, chef and co-founder of Electric Sheep</em></p>
-
-Amerigo Tito Sesti, chef and co-founder of Electric Sheep
-
 His restaurant takes pride in using only locally sourced ingredients and products, so serving sato was a natural choice. He adds, "It pairs particularly well with certain Thai food or with certain ingredients and flavors that we can produce with what we have here."
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000279704_L.jpg?w=1200&ssl=1&quality=75" alt="Image 3: Reviving Thailand's traditional rice wine 'sato'"></div><p align="center"><em>Image 3: Reviving Thailand's traditional rice wine 'sato'</em></p>
+Sato has been connected to Thai culture for a long time. Rural villages brewed their own sato to be shared communally. It was often served at festivals, ceremonies and gatherings during the rice harvest. People would sit in circles and chat about their daily lives while enjoying the drink. But after the Liquor Act in 1950 severely restricted small-scale alcohol production, sato vanished from public view.
 
-Sato has been connected to Thai culture for a long time. Rural villages brewed their own sato to be shared communally. It was often served at festivals, ceremonies and gatherings during the rice harvest. People would sit in circles and chat about their daily lives while enjoying the drink.
+As regulations have gradually been relaxed, sato has made a comeback. Nattachai Ungsriwong, founder and brewmaster of Devanom, started making sato five years ago at his brewery in Nonthaburi, just north of Bangkok. He started out as a craft beer brewer, but he says he always hoped to produce a drink that captured the essence of Thailand. He adds: "We want to honor Thai ingredients while bringing Thai culture and traditional techniques into our work. I saw great potential in Thai rice and wanted to turn it into beverages. So sato was a natural fit."
 
-But after the Liquor Act in 1950 severely restricted small-scale alcohol production, sato vanished from public view.
+But records of traditional sato-making were hard to find. Nattachai visited rural communities, gathering information and experimenting with different techniques. At the heart of sato brewing is "loog pang," a fermentation starter that contains yeasts and molds that turn rice into alcohol. However, he found that natural variations of loog pang make flavors inconsistent. So he took a more scientific approach. His team isolated microbes and developed their own method to bring out the unique characteristics of different rice varieties. Nattachai also uses modern equipment to control fermentation, temperature and aging, which resulted in a consistent, refined flavor.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000279700_L.jpg?w=1200&ssl=1&quality=75" alt="Image 4: Drinking sato is a Thai tradition that has existed for centuries."></div><p align="center"><em>Image 4: Drinking sato is a Thai tradition that has existed for centuries.</em></p>
+The rice undergoes fermentation for approximately 30 days, followed by maturation for three to six months. Today, the sato Nattachai's brewery produces can be found at top restaurants in Thailand and in the premium cabins of Thai Airways' international flights.
 
-Drinking sato is a Thai tradition that has existed for centuries.
+Sato's appeal is extending beyond Thailand. Nattachai traveled to Japan in November to launch exports. At a tasting event in Tokyo, about 40 guests, including those from the food and beverage industry, as well as media members, gathered to sample the alcohol which is unfamiliar to the Japanese. After listening to Nattachai's presentation on the features of sato, they tasted three types of the drink made from different varieties of rice -- jasmine rice, sticky rice and black sticky rice.
 
-As regulations have gradually been relaxed, sato has made a comeback.
+Some guests compared it to Japan's own traditional drink. An official at a high-end Thai restaurant in Tokyo said: "The aromas are quite unique, which is something you don't find in Japanese sake. I think our customers would enjoy that aspect." He added the flavor of sato can pair well with Thai dishes at his restaurant. An owner of a Tokyo sake bar said, "It has distinctive sweetness, and I think it would appeal to younger consumers as well." He also said the Thai rice wine would go well with Japanese dishes seasoned with soy sauce.
 
-Nattachai Ungsriwong, founder and brewmaster of Devanom, started making sato five years ago at his brewery in Nonthaburi, just north of Bangkok. He started out as a craft beer brewer, but he says he always hoped to produce a drink that captured the essence of Thailand.
-
-He adds: "We want to honor Thai ingredients while bringing Thai culture and traditional techniques into our work. I saw great potential in Thai rice and wanted to turn it into beverages. So sato was a natural fit."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000279719_L.jpg?w=1200&ssl=1&quality=75" alt="Image 5: Nattachai's brewery in Nonthaburi, Thailand"></div><p align="center"><em>Image 5: Nattachai's brewery in Nonthaburi, Thailand</em></p>
-
-Nattachai's brewery in Nonthaburi, Thailand
-
-But records of traditional sato-making were hard to find. Nattachai visited rural communities, gathering information and experimenting with different techniques.
-
-At the heart of sato brewing is "loog pang," a fermentation starter that contains yeasts and molds that turn rice into alcohol. However, he found that natural variations of loog pang make flavors inconsistent.
-
-So he took a more scientific approach. His team isolated microbes and developed their own method to bring out the unique characteristics of different rice varieties.
-
-Nattachai also uses modern equipment to control fermentation, temperature and aging, which resulted in a consistent, refined flavor.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000280802_L.jpg?w=1200&ssl=1&quality=75" alt="Image 6: Nattachai shows loog pang, which has the pure mold that his team selected."></div><p align="center"><em>Image 6: Nattachai shows loog pang, which has the pure mold that his team selected.</em></p>
-
-Nattachai shows loog pang, which has the pure mold that his team selected.
-
-The rice undergoes fermentation for approximately 30 days, followed by maturation for three to six months.
-
-Today, the sato Nattachai's brewery produces can be found at top restaurants in Thailand and in the premium cabins of Thai Airways' international flights.
-
-Exploring overseas markets
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000280369_L.jpg?w=1200&ssl=1&quality=75" alt="Image 7: Reviving Thailand's traditional rice wine 'sato'"></div><p align="center"><em>Image 7: Reviving Thailand's traditional rice wine 'sato'</em></p>
-
-Sato's appeal is extending beyond Thailand. Nattachai traveled to Japan in November to launch exports. At a tasting event in Tokyo, about 40 guests, including those from the food and beverage industry, as well as media members, gathered to sample the alcohol which is unfamiliar to the Japanese.
-
-After listening to Nattachai's presentation on the features of sato, they tasted three types of the drink made from different varieties of rice -- jasmine rice, sticky rice and black sticky rice.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000279731_L.jpg?w=1200&ssl=1&quality=75" alt="Image 8: A sato tasting event is held in Tokyo on November 24."></div><p align="center"><em>Image 8: A sato tasting event is held in Tokyo on November 24.</em></p>
-
-A sato tasting event is held in Tokyo on November 24.
-
-Some guests compared it to Japan's own traditional drink. An official at a high-end Thai restaurant in Tokyo said: "The aromas are quite unique, which is something you don't find in Japanese sake. I think our customers would enjoy that aspect." He added the flavor of sato can pair well with Thai dishes at his restaurant.
-
-An owner of a Tokyo sake bar said, "It has distinctive sweetness, and I think it would appeal to younger consumers as well." He also said the Thai rice wine would go well with Japanese dishes seasoned with soy sauce.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000279730_L.jpg?w=1200&ssl=1&quality=75" alt="Image 9: Reviving Thailand's traditional rice wine 'sato'"></div><p align="center"><em>Image 9: Reviving Thailand's traditional rice wine 'sato'</em></p>
-
-Nattachai says the positive response from Japanese consumers, who he notes are exposed to diverse cuisines and have sophisticated palates, has given him confidence. "I'm very happy to see Japanese people drinking sato and smiling, and they like the taste," he says. He adds the growing interest in Thailand's rice wine both at home and abroad makes him more determined to explore sato's potential.
-
-Nattachai stresses: "Our goal is to make sato Thailand's national drink. We want to keep innovating so that sato and its culture will live on for another 100 years and beyond."
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fplayer_space_1280x720.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-Broadcast on December 14
+Nattachai says the positive response from Japanese consumers, who he notes are exposed to diverse cuisines and have sophisticated palates, has given him confidence. "I'm very happy to see Japanese people drinking sato and smiling, and they like the taste," he says. He adds the growing interest in Thailand's rice wine both at home and abroad makes him more determined to explore sato's potential. Nattachai stresses: "Our goal is to make sato Thailand's national drink. We want to keep innovating so that sato and its culture will live on for another 100 years and beyond."
 
 Nakata Yoshiko NHK General Bureau for Asia Producer
 
 Mitsui Shoko NHK World Correspondent
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Aid crisis leaves Sudan's displaced staring into abyss
+
+*2026-12-15 17:55｜NHK (Japan Broadcasting Corporation)*
+
+Sudan faces one of the worst humanitarian crises in modern times. Fighting has displaced millions of people, but they now suffer from a severe lack of international aid. The president of Doctors Without Borders Japan recently spoke to NHK World about the "unimaginable" conditions at three refugee camps she visited in Chad.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91593_E0000276461_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The armed conflict erupted in April 2023 between Sudan's military and the paramilitary Rapid Support Forces. The United Nations Refugee Agency says more than 11 million people have since fled their homes. The figure includes four million who escaped across the border.
+
+Nakajima Yuko is the president of Medecins Sans Frontieres Japan, or Doctors Without Borders Japan. She recently visited Chad, which currently hosts about one million people displaced from neighboring Sudan.
+
+"What struck me was how harsh the living conditions were," she says. "It was so hot and dry. It's unimaginable to think there are people forced to live like that for such a long time." Dr. Nakajima has witnessed firsthand the devastating impact of shrinking international support, not least from the United States, where President Donald Trump effectively dismantled the Agency for International Development last year. Other Western countries have also cut back on humanitarian relief.
+
+Dr. Nakajima says the consequences have been devastating for Sudan's war-torn civilians. "They were already in a very dire situation, with limited access to water, food and medicine. So, it's now just one crisis on top of the other, compounded by cuts to international funding." A Doctors Without Borders survey shows one in five pregnant and breast-feeding women screened between January and June were acutely malnourished. The organization also says the number of children hospitalized with malnutrition between January and April surged by 30 percent compared to the year before.
+
+Water is even in critically short supply. In Metche, eastern Chad, availability in August was just 8 liters per person per day. The emergency minimum is considered 20 liters. "It really is unimaginable how much worse the situation could become, when they are already struggling just to survive," says Dr. Nakajima.
+
+Medical assistance is hardly better. Dr. Nakajima recalls people traveling vast distances just to receive an X-ray. She believes Sudan's displaced civilians are bearing the brunt of a world mired in conflict and unrest. "The crisis in Sudan and Chad has not just been forgotten, but abandoned. I see an increase in conflicts and military attacks across the globe," she says. "It costs a lot of money in terms of national budgets. Why can't they use a little bit of that to help our fellow humans across the world who struggle to even eat?" Dr. Nakajima says Sudan's refugees simply want what all humans deserve: a safe environment with access to water, to sleep without fear, and to live without suffering extreme heat or cold. Their need for the basics is why she refuses to give up.
+
+Takemura Tomomasa NHK World Correspondent
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### All hands on cyberdeck!
 
-*2026-12-14 19:32*
+*2026-12-14 19:32｜NHK (Japan Broadcasting Corporation)*
 
 A new tech trend is capturing the imagination of young people, especially women. It involves making one-of-a-kind miniature computers customized to their creator’s tastes and needs.
 
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000273654_L.jpg?w=1200&ssl=1&quality=75"></div>
+
 A crowd of young women gathered in Manhattan, New York. They are focused on wiring up electronic components like microcontrollers, display screens and circuit boards.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000261405_L.jpg?w=1200&ssl=1&quality=75" alt="Image 1: Cyberdeck workshop in New York"></div><p align="center"><em>Image 1: Cyberdeck workshop in New York</em></p>
-
-Cyberdeck workshop in New York
 
 They are taking part in a workshop to learn how to make a "cyberdeck." It is a do-it-yourself machine tailored to one's own interests and lifestyles. It can be anything from a mini-game, a timer, a journal or whatever else the imagination desires.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000261406_L.jpg?w=1200&ssl=1&quality=75" alt="Image 2: A customizable cyberdeck"></div><p align="center"><em>Image 2: A customizable cyberdeck</em></p>
-
-A customizable cyberdeck
-
 Workshop attendees learn how to set up a simple cyberdeck and customize their devices with stickers and ribbons. Interest in the machines has grown to where workshops are drawing enthusiastic crowds. Many women in their 20s and 30s are first-timers, making these events beginner friendly.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000261407_L.jpg?w=1200&ssl=1&quality=75" alt="Image 3: Workshop participant Joy Kim"></div><p align="center"><em>Image 3: Workshop participant Joy Kim</em></p>
-
-Workshop participant Joy Kim
-
 Joy Kim, a participant, said: "I'm having a little bit of trouble but everyone's helping me out! It’s pretty beginner friendly."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000261408_L.jpg?w=1200&ssl=1&quality=75" alt="Image 4: Workshop participant Jocelyn Garcia"></div><p align="center"><em>Image 4: Workshop participant Jocelyn Garcia</em></p>
-
-Workshop participant Jocelyn Garcia
 
 Jocelyn Garcia, another participant, was interested in making one to have autonomy in technology. She said, "Now I have the knowledge, I guess, for me to make something for myself, and I can go back in and fix it whenever I want."
 
 Sage Cadence is the host of this workshop. She is an electrical engineering student at Stanford University who also creates online tutorials focused on creative electronics projects.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000261409_L.jpg?w=1200&ssl=1&quality=75" alt="Image 5: Sage Cadence says she wants people to be inspired with what they learn in the workshop."></div><p align="center"><em>Image 5: Sage Cadence says she wants people to be inspired with what they learn in the workshop.</em></p>
-
-Sage Cadence says she wants people to be inspired with what they learn in the workshop.
-
 She wants to make hardware more accessible to people without technical backgrounds because she saw the interest from those traditionally not engaged in tech fields. As an engineer, she understands the technical details, which can help bridge the knowledge gap for beginners.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000273660_L.jpg?w=1200&ssl=1&quality=75" alt="Image 6: Cadence sees new possibilities in accessible technology"></div><p align="center"><em>Image 6: Cadence sees new possibilities in accessible technology</em></p>
-
-Cadence sees new possibilities in accessible technology
 
 Cadence sees the trend as a natural progression, saying: "All the digital electronics are becoming more commonplace because everyone has a computer. We are at the point where the technology is accessible enough that people who have creative ideas with it want to be able to execute them."
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000261411_L.jpg?w=1200&ssl=1&quality=75" alt="Image 7: Cadence has hosted sold-out workshops across the US"></div><p align="center"><em>Image 7: Cadence has hosted sold-out workshops across the US</em></p>
-
-Cadence has hosted sold-out workshops across the US
-
-She has hosted several workshops across the US, with all of them selling out and receiving positive feedback. She also started a company, and is now working on more homemade electronic projects.
-
-"We want the participants to be happy that they completed something, but also inspired to do more with what they just learned." she said.
+She has hosted several workshops across the US, with all of them selling out and receiving positive feedback. She also started a company, and is now working on more homemade electronic projects. "We want the participants to be happy that they completed something, but also inspired to do more with what they just learned." she said.
 
 The term "cyberdeck" originates from a Sci-Fi novel published in 1984 called "Neuromancer." It soon became recognized as a portable computer and has been featured in various works of fiction ever since.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000273675_L.jpg?w=1200&ssl=1&quality=75" alt="Image 8: Influencers showcase their cyberdecks"></div><p align="center"><em>Image 8: Influencers showcase their cyberdecks</em></p>
+People have built cyberdecks for years, but recently creators have begun sharing their designs online, inspiring a new generation. They are using purses, antique boxes and even toys as their "shells." Jenny Davis, a professor of sociology at Vanderbilt University, says that influencers have helped spread the new version of cyberdeck culture. She said young women are turning to cyberdecks out of a desire for more control over the technology they use and describes it as "a reclaiming of tech by women."
 
-Influencers showcase their cyberdecks
-
-People have built cyberdecks for years, but recently creators have begun sharing their designs online, inspiring a new generation. They are using purses, antique boxes and even toys as their "shells."
-
-Jenny Davis, a professor of sociology at Vanderbilt University, says that influencers have helped spread the new version of cyberdeck culture. She said young women are turning to cyberdecks out of a desire for more control over the technology they use and describes it as "a reclaiming of tech by women."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000261413_L.jpg?w=1200&ssl=1&quality=75" alt="Image 9: Professor Jenny Davis speaks with NHK."></div><p align="center"><em>Image 9: Professor Jenny Davis speaks with NHK.</em></p>
-
-Professor Jenny Davis speaks with NHK.
-
-She adds that although the tech field remains male dominated, "Women are sort of finding a way to assert their presence and to welcome other women."
-
-Davis explains the feminine autonomy of the trend by saying "What they've done is taken this act of resistance...I'm going to build my own personal computer and make it fun, artistic and feminine."
+She adds that although the tech field remains male dominated, "Women are sort of finding a way to assert their presence and to welcome other women." Davis explains the feminine autonomy of the trend by saying "What they've done is taken this act of resistance...I'm going to build my own personal computer and make it fun, artistic and feminine."
 
 The shift that Davis describes is already taking shape among creators. For New York-based designer Ling Lu, cyberdecks are not just tools or a hobby. They have become a new form of creative expression.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000261414_L.jpg?w=1200&ssl=1&quality=75" alt="Image 10: Ling Lu says that her cyberdecks are a way of creative expression."></div><p align="center"><em>Image 10: Ling Lu says that her cyberdecks are a way of creative expression.</em></p>
-
-Ling Lu says that her cyberdecks are a way of creative expression.
-
 After leaving her job as a product designer, she has been making devices that mix tech and art. Lu describes the machines as an experience for people. "It opens up the ways that I can create and think about how I want to deliver a feeling or a message." she said.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000261415_L.jpg?w=1200&ssl=1&quality=75" alt="Image 11: Lu's creations combine technology and art"></div><p align="center"><em>Image 11: Lu's creations combine technology and art</em></p>
+Lu has made cyberdecks that cannot be found anywhere else. These include devices to know what time the train is coming to her stop, a device to send a heart emoji to let her partner know she's thinking of them and an audio journal shaped like a duck. She views the devices as "a pure form of exploration and expression" and a new way to make art.
 
-Lu's creations combine technology and art
-
-Lu has made cyberdecks that cannot be found anywhere else.
-
-These include devices to know what time the train is coming to her stop, a device to send a heart emoji to let her partner know she's thinking of them and an audio journal shaped like a duck. She views the devices as "a pure form of exploration and expression" and a new way to make art.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000261416_L.jpg?w=1200&ssl=1&quality=75" alt="Image 12: Lu creates cyberdecks for everyday life"></div><p align="center"><em>Image 12: Lu creates cyberdecks for everyday life</em></p>
-
-Lu creates cyberdecks for everyday life
-
-"I hope in the future that more people will be interested in this technology and want to try it themselves and just take it and make it useful for their own lives as well." she said.
-
-Through workshops, social media and communities of makers, a new generation of women is reshaping the relationship between technology and creativity. This new culture is redefining what it means to engage with tech.
+"I hope in the future that more people will be interested in this technology and want to try it themselves and just take it and make it useful for their own lives as well." she said. Through workshops, social media and communities of makers, a new generation of women is reshaping the relationship between technology and creativity. This new culture is redefining what it means to engage with tech.
 
 Lu's creations combine technology and art Instagram/@lingbuilds (*You will exit the NHK WORLD-JAPAN website)
 
 Miyuki Omori NHK World Producer
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### Foreign accounts posing as Japanese flood social media
 
-*2026-12-14 12:24*
+*2026-12-14 12:24｜NHK (Japan Broadcasting Corporation)*
 
 A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
 
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000232974_L.jpg?w=1200&ssl=1&quality=75"></div>
+
 A post on X from someone claiming to be a Japanese taxi driver relating their experience with a foreign passenger went viral in November. It said the passenger complained about payment, leading to a dispute, and was viewed nearly two million times.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000233035_L.jpg?w=1200&ssl=1&quality=75" alt="Image 1: A post on X purporting to describe a Japanese taxi driver's experience went viral."></div><p align="center"><em>Image 1: A post on X purporting to describe a Japanese taxi driver's experience went viral.</em></p>
-
-A post on X purporting to describe a Japanese taxi driver's experience went viral.
 
 But the account behind the post listed its location as Africa and had repeatedly shared stories that presented the author as Japanese. They included claims that the car of a colleague's mother was hit by a foreigner, and others involving disputes on a bullet train with a non-Japanese.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000233036_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-Image 2: The account's location is listed as "Africa".
-
-The account's location is listed as "Africa".
-
-These posts began to surge in September and more than 10,000 had appeared by mid-November.
-
-NHK analyzed 13 accounts that repeatedly shared such content. Together they posted more than 6,500 times in the month through November 15, and they were reposted more than 145,000 times.
-
-Posts containing anti-foreigner or discriminatory content were particularly likely to gain traction. A total of 129 such posts were reposted about 48,000 times. One was reposted more than 12,000 times.
+These posts began to surge in September and more than 10,000 had appeared by mid-November. NHK analyzed 13 accounts that repeatedly shared such content. Together they posted more than 6,500 times in the month through November 15, and they were reposted more than 145,000 times. Posts containing anti-foreigner or discriminatory content were particularly likely to gain traction. A total of 129 such posts were reposted about 48,000 times. One was reposted more than 12,000 times.
 
 Some posts contained phrases indicating that AI had been used to generate them, such as instructions to shorten the text for X. These accounts appear to have repeatedly posted AI-generated content in an effort to increase views and earn revenue.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000233038_L.jpg?w=1200&ssl=1&quality=75" alt="Image 3: Foreign accounts posing as Japanese flood social media"></div><p align="center"><em>Image 3: Foreign accounts posing as Japanese flood social media</em></p>
-
-Similar cases have occurred before, when overseas-based accounts spread unverified or false information in Japanese.
-
-After the Noto Peninsula earthquake in January 2024, accounts listing locations such as Pakistan, India and the United Arab Emirates posted false rescue requests on X. The posts were deemed to be from "impression zombies" - Japanese slang for accounts earning revenue through large numbers of impressions, or views. Some of the posts disrupted rescue efforts and made accurate disaster information harder to find.
-
-One Pakistani man told NHK that he had repeatedly posted in Japanese to earn money.
-
-Recently, content depicting Japanese family life and everyday experiences has been posted by accounts based in countries including South Korea, Vietnam and India. Those posts are believed to have been generated using AI.
-
-Some of the accounts have posted what appear to be manuals on how to create Japanese-language content, while others have shared reports of the revenue they earned from such activity.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000233037_L.jpg?w=1200&ssl=1&quality=75" alt="Image 4: Some posts contain derogatory language about foreigners"></div><p align="center"><em>Image 4: Some posts contain derogatory language about foreigners</em></p>
-
-Some posts contain derogatory language about foreigners
+Similar cases have occurred before, when overseas-based accounts spread unverified or false information in Japanese. After the Noto Peninsula earthquake in January 2024, accounts listing locations such as Pakistan, India and the United Arab Emirates posted false rescue requests on X. The posts were deemed to be from "impression zombies" - Japanese slang for accounts earning revenue through large numbers of impressions, or views. Some of the posts disrupted rescue efforts and made accurate disaster information harder to find. One Pakistani man told NHK that he had repeatedly posted in Japanese to earn money. Recently, content depicting Japanese family life and everyday experiences has been posted by accounts based in countries including South Korea, Vietnam and India. Those posts are believed to have been generated using AI. Some of the accounts have posted what appear to be manuals on how to create Japanese-language content, while others have shared reports of the revenue they earned from such activity.
 
 NHK reached out to one of the accounts that listed its location as "Africa". It had posted content giving the impression the writer was Japanese and included posts containing discriminatory remarks about foreigners. The account responded by asking what benefit it would gain from speaking to NHK and stopped replying.
 
-Taira Kazuhiro, a professor at J. F. Oberlin University in Tokyo, who specializes in the flow of information on social media, says X has a large user base in Japan compared with many countries, making it an attractive market for people seeking to generate revenue.
+Taira Kazuhiro, a professor at J. F. Oberlin University in Tokyo, who specializes in the flow of information on social media, says X has a large user base in Japan compared with many countries, making it an attractive market for people seeking to generate revenue. He says advances in generative AI may be contributing to the rise of a new type of "impression zombie" account. These can produce natural-sounding Japanese posts that are increasingly difficult to distinguish from those of genuine Japanese users.
 
-He says advances in generative AI may be contributing to the rise of a new type of "impression zombie" account. These can produce natural-sounding Japanese posts that are increasingly difficult to distinguish from those of genuine Japanese users.
+Taira says posts about foreigners may spread more easily because many are designed to attract attention and provoke anger. He points out that some content creators have realized that posts about foreigners are particularly effective at generating engagement with Japanese users. The professor cautions people against reacting immediately to posts that use emotionally charged language. He advises users to take time to check the source and examine what kind of account is behind the content.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000233044_L.jpg?w=1200&ssl=1&quality=75" alt="Image 5: Taira Kazuhiro is a professor of media and journalism at J. F. Oberlin University."></div><p align="center"><em>Image 5: Taira Kazuhiro is a professor of media and journalism at J. F. Oberlin University.</em></p>
-
-Taira Kazuhiro is a professor of media and journalism at J. F. Oberlin University.
-
-Taira says posts about foreigners may spread more easily because many are designed to attract attention and provoke anger. He points out that some content creators have realized that posts about foreigners are particularly effective at generating engagement with Japanese users.
-
-The professor cautions people against reacting immediately to posts that use emotionally charged language. He advises users to take time to check the source and examine what kind of account is behind the content.
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -990,25 +542,7 @@ The professor cautions people against reacting immediately to posts that use emo
 
 *2026-12-17 16:48*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fplayer_space_1280x720.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-15 hours ago
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fx.png&q=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93117_E0000284926_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Four US states have filed a lawsuit calling for greater AI safety. They're seeking to block companies from developing and releasing high-risk AI models until controls can be put in place.
 
@@ -1026,37 +560,7 @@ The states say they do not seek to restrain development of AI that does not pose
 
 They also want the firms to devote at least 10 percent of their computing power to researching control procedures.
 
-* #Biz / Tech
-
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -1166,109 +670,43 @@ Katsumata Chieko NHK World Correspondent
 ---
 ### 94-year-old A-bomb survivor vows to keep fighting nukes
 
-*2026-12-04 22:02*
+*2026-12-04 22:02｜NHK (Japan Broadcasting Corporation)*
 
 Imagine witnessing a nuclear bomb explode. Tanaka Terumi knows firsthand what happens when it does. At 94, the co-chair of Japanese atomic bomb survivors group Nihon Hidankyo is going all out to warn the world of the insanity of using nuclear weapons.
 
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261204de86072_E0000241762_L.jpg?w=1200&ssl=1&quality=75"></div>
+
 For decades now, Tanaka has dedicated himself to speaking out on the catastrophic consequences.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261204de86072_E0000240647_L.jpg&q=75" alt="Image 1: 94-year-old A-bomb survivor vows to keep fighting nukes"></div><p align="center"><em>Image 1: 94-year-old A-bomb survivor vows to keep fighting nukes</em></p>
+His efforts helped pave the way for the 2017 Treaty on the Prohibition of Nuclear Weapons, the first international agreement to comprehensively ban nuclear arms. Tanaka says: “When the treaty was adopted, I was so happy. I thought that if nuclear-weapons states, and even Japan, could sign it, the world would change dramatically.”
 
-His efforts helped pave the way for the 2017 Treaty on the Prohibition of Nuclear Weapons, the first international agreement to comprehensively ban nuclear arms.
-
-Tanaka says: “When the treaty was adopted, I was so happy. I thought that if nuclear-weapons states, and even Japan, could sign it, the world would change dramatically.”
-
-Tanaka says he couldn’t believe it when Russia invaded Ukraine while making nuclear threats.
-
-Israel later launched military operations in Gaza, and the United States and Iran are engaged in a conflict that began with US demanding Tehran end its nuclear program.
-
-Against the backdrop of these shifts in the international situation, France announced plans to increase its stockpile of nuclear warheads. Finland passed legislation to allow nuclear weapons onto its territory.
+Tanaka says he couldn’t believe it when Russia invaded Ukraine while making nuclear threats. Israel later launched military operations in Gaza, and the United States and Iran are engaged in a conflict that began with US demanding Tehran end its nuclear program. Against the backdrop of these shifts in the international situation, France announced plans to increase its stockpile of nuclear warheads. Finland passed legislation to allow nuclear weapons onto its territory.
 
 But Tanaka says it's wrong to believe nuclear weapons can deter war.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261204de86072_E0000241668_L.jpg&q=75" alt="Image 2: 94-year-old A-bomb survivor vows to keep fighting nukes"></div><p align="center"><em>Image 2: 94-year-old A-bomb survivor vows to keep fighting nukes</em></p>
+He says as long as people in nuclear-armed countries believe nuclear weapons are essential for deterrence and protecting their nations, the weapons will never be abolished. He adds that because people cannot imagine what it’s like to go through a nuclear attack, they come to believe using nuclear weapons for deterrence and protection is “somehow a good thing.” Tanaka says: “Using nuclear weapons is a crime. We need to create a world where people can say, automatically, that those who order their use are criminals.” He says, right now no one would be held responsible for using them, and an international order must be established that makes accountability possible.
 
-He says as long as people in nuclear-armed countries believe nuclear weapons are essential for deterrence and protecting their nations, the weapons will never be abolished.
+Despite Nihon Hidankyo being awarded the 2024 Nobel Peace Prize, Tanaka feels people still don't fully understand the suffering the atomic bombs inflicted. That conviction continues to drive his efforts. Tanaka was 13 years old on August 9, 1945 when US forces dropped the atomic bomb on Nagasaki. He was at home, about three kilometers from ground zero. He says he feared for his life. He narrowly escaped death but lost five of his relatives.
 
-He adds that because people cannot imagine what it’s like to go through a nuclear attack, they come to believe using nuclear weapons for deterrence and protection is “somehow a good thing.”
+For seven years after World War Two, Tanaka says survivors, known as hibakusha in Japan, were forced into silence during the Allied occupation. He says they weren't able to talk in public about the harm caused by the bombings. On top of that, he says, hibakusha felt the Japanese government had not adequately looked after them, leaving them isolated despite their suffering. Tanaka says the fact that atomic bomb survivors found themselves in such circumstances is still not widely known, even in Japan. He says: "Rumors about the effects of radiation spread unchecked, with no way to stop them, giving rise to discrimination. Talk began to circulate that survivors would become ill or give birth to children with disabilities."
 
-Tanaka says: “Using nuclear weapons is a crime. We need to create a world where people can say, automatically, that those who order their use are criminals.”
+Tanaka says fear spread among atomic bomb survivors as people who appeared unharmed in the immediate aftermath suddenly fell ill and began dying one after another. He says initially he wasn't worried about himself. But the death of a friend from leukemia made him realize for the first time that he, too, could suffer the long-term effects of radiation exposure.
 
-He says, right now no one would be held responsible for using them, and an international order must be established that makes accountability possible.
+Survivors kept quiet. But things changed after the 1954 US hydrogen bomb test at Bikini Atoll that exposed people in surrounding areas to radioactive fallout, including the crew of a Japanese fishing boat.
 
-Despite Nihon Hidankyo being awarded the 2024 Nobel Peace Prize, Tanaka feels people still don't fully understand the suffering the atomic bombs inflicted. That conviction continues to drive his efforts.
+Amid the outrage in Japan over the incident, survivors of Hiroshima and Nagasaki started to speak up in the hope of ridding the world of nuclear weapons. Tanaka says doing that wasn't easy for hibakusha. He says: "It is painful, after all. It's a cruel thing. When you ask someone to talk about their experience, you're forcing them to remember things they wish they could forget." But he adds: "If we don't talk about it, I don't think people can truly understand what happened to us. Despite the pain, we have no choice but to keep telling our stories." To Tanaka, the world today looks very different from the one he has long hoped for. Nuclear weapons are increasingly discussed not as arms that must never be used, but as deterrents to prevent war. Tanaka says: "Nuclear weapons are unlike any other weapon. They are weapons of mass murder. Just one can kill hundreds of thousands of people." He says that conveying that reality is a big challenge as the number of atomic bomb survivors is shrinking.
 
-Tanaka was 13 years old on August 9, 1945 when US forces dropped the atomic bomb on Nagasaki. He was at home, about three kilometers from ground zero. He says he feared for his life. He narrowly escaped death but lost five of his relatives.
+The first Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons is being held in New York through Dec. 4. NHK asked Tanaka what he would say to the leaders of nuclear-armed states if he could speak with them directly. He said: "I'd say, you know what the consequences would be if you gave that order, don't you? It would be a criminal act. You must not speak lightly about something that must never be allowed to happen. You may be saying it merely as a threat, but there will be people who take those words seriously." Tanaka, now in his 90s, has embarked on a new challenge, becoming particularly focused on talking with young people.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261204de86072_E0000241761_L.jpg&q=75" alt="Image 3: Nagasaki in 1945 after US forces dropped the atomic bomb"></div><p align="center"><em>Image 3: Nagasaki in 1945 after US forces dropped the atomic bomb</em></p>
-
-Nagasaki in 1945 after US forces dropped the atomic bomb
-
-For seven years after World War Two, Tanaka says survivors, known as hibakusha in Japan, were forced into silence during the Allied occupation. He says they weren't able to talk in public about the harm caused by the bombings.
-
-On top of that, he says, hibakusha felt the Japanese government had not adequately looked after them, leaving them isolated despite their suffering.
-
-Tanaka says the fact that atomic bomb survivors found themselves in such circumstances is still not widely known, even in Japan.
-
-He says: "Rumors about the effects of radiation spread unchecked, with no way to stop them, giving rise to discrimination. Talk began to circulate that survivors would become ill or give birth to children with disabilities."
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261204de86072_E0000240646_L.jpg&q=75" alt="Image 4: Tanaka Terumi when he was a student in junior high school"></div><p align="center"><em>Image 4: Tanaka Terumi when he was a student in junior high school</em></p>
-
-Tanaka Terumi when he was a student in junior high school
-
-Tanaka says fear spread among atomic bomb survivors as people who appeared unharmed in the immediate aftermath suddenly fell ill and began dying one after another.
-
-He says initially he wasn't worried about himself. But the death of a friend from leukemia made him realize for the first time that he, too, could suffer the long-term effects of radiation exposure.
-
-Survivors kept quiet.
-
-But things changed after the 1954 US hydrogen bomb test at Bikini Atoll that exposed people in surrounding areas to radioactive fallout, including the crew of a Japanese fishing boat.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261204de86072_E0000240642_L.jpg&q=75" alt="Image 5: Castle Bravo thermonuclear test, conducted by the United States in 1954"></div><p align="center"><em>Image 5: Castle Bravo thermonuclear test, conducted by the United States in 1954</em></p>
-
-Castle Bravo thermonuclear test, conducted by the United States in 1954
-
-Amid the outrage in Japan over the incident, survivors of Hiroshima and Nagasaki started to speak up in the hope of ridding the world of nuclear weapons.
-
-Tanaka says doing that wasn't easy for hibakusha.
-
-He says: "It is painful, after all. It's a cruel thing. When you ask someone to talk about their experience, you're forcing them to remember things they wish they could forget."
-
-But he adds: "If we don't talk about it, I don't think people can truly understand what happened to us. Despite the pain, we have no choice but to keep telling our stories."
-
-To Tanaka, the world today looks very different from the one he has long hoped for. Nuclear weapons are increasingly discussed not as arms that must never be used, but as deterrents to prevent war.
-
-Tanaka says: "Nuclear weapons are unlike any other weapon. They are weapons of mass murder. Just one can kill hundreds of thousands of people."
-
-He says that conveying that reality is a big challenge as the number of atomic bomb survivors is shrinking.
-
-The first Review Conference of the Parties to the Treaty on the Prohibition of Nuclear Weapons is being held in New York through Dec. 4.
-
-NHK asked Tanaka what he would say to the leaders of nuclear-armed states if he could speak with them directly.
-
-He said: "I'd say, you know what the consequences would be if you gave that order, don't you? It would be a criminal act. You must not speak lightly about something that must never be allowed to happen. You may be saying it merely as a threat, but there will be people who take those words seriously."
-
-Tanaka, now in his 90s, has embarked on a new challenge, becoming particularly focused on talking with young people.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261204de86072_E0000242569_L.jpg&q=75" alt="Image 6: 94-year-old A-bomb survivor vows to keep fighting nukes"></div><p align="center"><em>Image 6: 94-year-old A-bomb survivor vows to keep fighting nukes</em></p>
-
-Talking with a gathering of young people, Tanaka says: "Your future is yours to create and yours to open up. What's important is to always seek a better future than the present."
-
-He says: "War never makes things better. Every war in history has shown that. The victims of the atomic bomb suffered unimaginably cruel deaths. That is why we must never go to war. Nothing is more precious than life."
-
-Tanaka remains dedicated to his mission of creating a nuclear-arms-free world.
-
-He says: "I saw with my own eyes how nuclear weapons killed people in horrific ways. Such things must never be allowed to happen again. As my awareness grew that I was a hibakusha, I came to feel this was what I was meant to devote my life to. It became my dream and my hope."
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fplayer_space_1280x720.png&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-Broadcast on November 30
+Talking with a gathering of young people, Tanaka says: "Your future is yours to create and yours to open up. What's important is to always seek a better future than the present." He says: "War never makes things better. Every war in history has shown that. The victims of the atomic bomb suffered unimaginably cruel deaths. That is why we must never go to war. Nothing is more precious than life." Tanaka remains dedicated to his mission of creating a nuclear-arms-free world. He says: "I saw with my own eyes how nuclear weapons killed people in horrific ways. Such things must never be allowed to happen again. As my awareness grew that I was a hibakusha, I came to feel this was what I was meant to devote my life to. It became my dream and my hope."
 
 Suzuki Yoshiko NHK World Producer
 
 Takaya Natsuko NHK World Producer
 
 Migita Chiyo NHK World Executive Producer
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -1380,59 +818,31 @@ Moritani Hinako NHK World Correspondent
 ---
 ### Shuri Castle's main hall reopens in Okinawa
 
-*2026-11-24 18:18*
+*2026-11-24 18:18｜NHK (Japan Broadcasting Corporation)*
 
 People are once again flocking to Okinawa Prefecture's most prized architectural gem. Seven years after a devastating fire, the main hall of Shuri Castle in Naha has been meticulously restored and reopened to the public.
 
-Local officials held a ceremony on November 23 to mark the rebirth of what is not just a cultural landmark, but arguably Okinawa's spiritual heart. There was music and dance dating back to the Ryukyu Kingdom, which ruled the islands between the 15th and 19th centuries.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80403_E0000204359_L.jpg&q=75"></div>
 
-The crowds had already gathered from the early morning, eager to get a glimpse of Shuri Castle's main hall, gleaming bright red in the autumn sun.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80403_E0000203492_L.jpg&q=75" alt="Image 1: A fire ravaged Shuri Castle in 2019."></div><p align="center"><em>Image 1: A fire ravaged Shuri Castle in 2019.</em></p>
-
-A fire ravaged Shuri Castle in 2019.
+Local officials held a ceremony on November 23 to mark the rebirth of what is not just a cultural landmark, but arguably Okinawa's spiritual heart. There was music and dance dating back to the Ryukyu Kingdom, which ruled the islands between the 15th and 19th centuries. The crowds had already gathered from the early morning, eager to get a glimpse of Shuri Castle's main hall, gleaming bright red in the autumn sun.
 
 The landmark was destroyed by a fire on October 31, 2019. Authorities are yet to determine the cause. One high school student told NHK he is too young to remember the damage, "but it looks incredibly beautiful now."
 
-"I'm grateful that it has been reborn so magnificently," said one woman. "It makes me proud."
+"I'm grateful that it has been reborn so magnificently," said one woman. "It makes me proud." Reconstruction work continues at other parts of the castle, but the completion of the main hall is a major milestone.
 
-Reconstruction work continues at other parts of the castle, but the completion of the main hall is a major milestone.
-
-Okinawa Governor Koja Genta admitted to being overwhelmed with emotion. "We have received many messages of support since the fire, from Japan and abroad. We have also received a large number of donations.
-
-"Okinawa will do everything it can to ensure the main hall is never again lost in a fire."
+Okinawa Governor Koja Genta admitted to being overwhelmed with emotion. "We have received many messages of support since the fire, from Japan and abroad. We have also received a large number of donations. "Okinawa will do everything it can to ensure the main hall is never again lost in a fire."
 
 Shuri Castle's main hall was also restored in 1992 after being destroyed in the Battle of Okinawa during World War Two. It stood proudly above Naha for more than 25 years before tragedy struck again.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80403_E0000204319_L.jpg&q=75" alt="Image 2: The restoration project has involved all sorts of craftspeople."></div><p align="center"><em>Image 2: The restoration project has involved all sorts of craftspeople.</em></p>
+The project this time has been huge. More than 70,000 people, from historians and carpenters to lacquer specialists and craftspeople, were involved. They worked to get the main hall looking just as it did during the days of the Ryukyu Kingdom. Researchers studied newly found materials and relied on the latest findings. Behind a throne on the second floor, for example, lies an ornate plaque bearing four kanji characters. It was vermilion before the fire. But it has now been changed to yellow based on a historical document found after the hall was previously restored in 1992.
 
-The restoration project has involved all sorts of craftspeople.
+Shuri Castle's main hall is back in business and many local traders are keen to ride the boom with limited-edition goods, including Okinawa's liquor, awamori. The bottles have been produced in the same iconic red. There are even gold coins, which sell for more than 4,000 dollars each. "I will cherish this as a family heirloom," says one of the first customers.
 
-The project this time has been huge. More than 70,000 people, from historians and carpenters to lacquer specialists and craftspeople, were involved. They worked to get the main hall looking just as it did during the days of the Ryukyu Kingdom. Researchers studied newly found materials and relied on the latest findings.
+It's fair to say many people in Okinawa have a spring in their step, now that Shuri Castle's main hall is back to its best. "We watched the restoration process closely, day in day out," says one local high school student who delivered a speech at another ceremony on November 22. "It's a memory only we can share. The people of Okinawa will watch over this castle so that it can be enjoyed by generations to come."
 
-Behind a throne on the second floor, for example, lies an ornate plaque bearing four kanji characters. It was vermilion before the fire. But it has now been changed to yellow based on a historical document found after the hall was previously restored in 1992.
+Video: Shuri Castle: Rebuilding the symbol of Okinawa https://www3.nhk.or.jp/nhkworld/news/video/20261120183855563/ Video: Shuri Castle rises from the ashes after devastating fire https://www3.nhk.or.jp/nhkworld/news/video/20261122115818341/
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80403_E0000203638_L.jpg&q=75" alt="Image 3: This ornate plaque has been reborn in a more accurate color."></div><p align="center"><em>Image 3: This ornate plaque has been reborn in a more accurate color.</em></p>
-
-This ornate plaque has been reborn in a more accurate color.
-
-Shuri Castle's main hall is back in business and many local traders are keen to ride the boom with limited-edition goods, including Okinawa's liquor, awamori. The bottles have been produced in the same iconic red.
-
-There are even gold coins, which sell for more than 4,000 dollars each. "I will cherish this as a family heirloom," says one of the first customers.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80403_E0000204058_L.jpg&q=75" alt="Image 4: A limited-edition gold coin is quite a hit."></div><p align="center"><em>Image 4: A limited-edition gold coin is quite a hit.</em></p>
-
-A limited-edition gold coin is quite a hit.
-
-It's fair to say many people in Okinawa have a spring in their step, now that Shuri Castle's main hall is back to its best.
-
-"We watched the restoration process closely, day in day out," says one local high school student who delivered a speech at another ceremony on November 22.
-
-"It's a memory only we can share. The people of Okinawa will watch over this castle so that it can be enjoyed by generations to come."
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80403_E0000203510_L.jpg&q=75" alt="Image 5: The castle from above, and resplendent in red."></div><p align="center"><em>Image 5: The castle from above, and resplendent in red.</em></p>
-
-The castle from above, and resplendent in red.
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -1528,53 +938,25 @@ President Trump said: "The historic summit offers us the chance to seek out new 
 ---
 ### Former Japanese diplomat on US-China-Russia talks
 
-*2026-11-19 19:28*
+*2026-11-19 19:28｜NHK (Japan Broadcasting Corporation)*
 
-The summit between the leaders of the US, China and Russia is drawing close attention in Japan as well. Foreign policy experts here say that although Japan is not a superpower, it has significant influence in the region, and it is an important time for Japan's diplomatic efforts.
+The summit between the leaders of the US, China and Russia is drawing close attention in Japan as well. Foreign policy experts here say that although Japan is not a superpower, it has significant influence in the region, and it is an important time for Japan's diplomatic efforts. NHK World spoke with Ishii Masafumi, a former Japanese Ambassador to Indonesia, on the implications of the summit.
 
-NHK World spoke with Ishii Masafumi, a former Japanese Ambassador to Indonesia, on the implications of the summit.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78298_E0000191859_L.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000191705_L.jpg?w=1200&ssl=1&quality=75" alt="Image 1: Ishii Masafumi was a Japanese Ambassador to Indonesia."></div><p align="center"><em>Image 1: Ishii Masafumi was a Japanese Ambassador to Indonesia.</em></p>
+Ishii says, "From a wider perspective, my sense is, you should not, you should neither, overestimate nor underestimate the meaning of this meeting." To understand the significance of the US-China-Russia talks, former Ambassador Ishii referred to the Yalta Conference, which was held near the end of World War Two. The meeting brought together British Prime Minister Winston Churchill, US President Franklin Roosevelt, and Soviet leader Joseph Stalin. Their talks helped determine the shape of the international order in the postwar era.
 
-Ishii Masafumi was a Japanese Ambassador to Indonesia.
+Ishii says: "This is called Yalta 2.0. But Yalta 1.0 had a common agenda, which is to decide how to finish the war, and then how to construct the structure of the sort of order after the Second World War." But to Ishii, this time, there is "no common agenda." Ishii does not think there will be any meaningful agreement, which he says means this meeting is without a common basis. He says: "This meeting is not sustainable. This may be the one-shot meeting, so you should not overestimate it." Ishii went on to say that on the other hand, the summit should not be underestimated, because it may be the beginning of a more radical United States. He added that this comes in the wake of President Trump's defeat in the midterm election because he does not have to worry about the election result, particularly in foreign policy.
 
-Ishii says, "From a wider perspective, my sense is, you should not, you should neither, overestimate nor underestimate the meaning of this meeting."
+The former diplomat points out that international relations may become "more unpredictable." He says it raises concerns about major powers discussing regional issues without the direct participation of countries most affected by them. Ishii warns: "It's bad news for alliance partners because the US is ready to make decisions on things which have an impact on alliance partners in the region, not only Japan, but also Korea, the Philippines, Taiwan maybe. So as I said, this is a sign of the beginning of President Trump becoming, more aggressive, more radical." Ishii pointed to how the possible outcome of the talks could impact Japan: "I think best scenario for us is for all three of them to agree on some sort of, nuclear disarmament in China. Or at least to start a regular dialogue about the nuclear management, nuclear weapon management for China's nuclear arsenal. If that happens, that is the best-case scenario. Worst agenda is consensus to be built by three leaders on the future over North Korea, which would perhaps go against our interests or our wishes, like accepting North Korea as a nuclear weapon state."
 
-To understand the significance of the US-China-Russia talks, former Ambassador Ishii referred to the Yalta Conference, which was held near the end of World War Two. The meeting brought together British Prime Minister Winston Churchill, US President Franklin Roosevelt, and Soviet leader Joseph Stalin. Their talks helped determine the shape of the international order in the postwar era.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000192088_L.jpg?w=1200&ssl=1&quality=75" alt="Image 2: The Yalta Conference was held in 1945."></div><p align="center"><em>Image 2: The Yalta Conference was held in 1945.</em></p>
-
-The Yalta Conference was held in 1945.
-
-Ishii says: "This is called Yalta 2.0. But Yalta 1.0 had a common agenda, which is to decide how to finish the war, and then how to construct the structure of the sort of order after the Second World War." But to Ishii, this time, there is "no common agenda." Ishii does not think there will be any meaningful agreement, which he says means this meeting is without a common basis. He says: "This meeting is not sustainable. This may be the one-shot meeting, so you should not overestimate it."
-
-Ishii went on to say that on the other hand, the summit should not be underestimated, because it may be the beginning of a more radical United States. He added that this comes in the wake of President Trump's defeat in the midterm election because he does not have to worry about the election result, particularly in foreign policy.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000192089_L.jpg?w=1200&ssl=1&quality=75" alt="Image 3: US President Donald Trump, Chinese President Xi Jinping, Russian President Vladimir Putin"></div><p align="center"><em>Image 3: US President Donald Trump, Chinese President Xi Jinping, Russian President Vladimir Putin</em></p>
-
-US President Donald Trump, Chinese President Xi Jinping, Russian President Vladimir Putin
-
-The former diplomat points out that international relations may become "more unpredictable." He says it raises concerns about major powers discussing regional issues without the direct participation of countries most affected by them.
-
-Ishii warns: "It's bad news for alliance partners because the US is ready to make decisions on things which have an impact on alliance partners in the region, not only Japan, but also Korea, the Philippines, Taiwan maybe. So as I said, this is a sign of the beginning of President Trump becoming, more aggressive, more radical."
-
-Ishii pointed to how the possible outcome of the talks could impact Japan: "I think best scenario for us is for all three of them to agree on some sort of, nuclear disarmament in China. Or at least to start a regular dialogue about the nuclear management, nuclear weapon management for China's nuclear arsenal. If that happens, that is the best-case scenario. Worst agenda is consensus to be built by three leaders on the future over North Korea, which would perhaps go against our interests or our wishes, like accepting North Korea as a nuclear weapon state."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000192090_L.jpg?w=1200&ssl=1&quality=75" alt="Image 4: Japanese Prime Minister Takaichi Sanae"></div><p align="center"><em>Image 4: Japanese Prime Minister Takaichi Sanae</em></p>
-
-Japanese Prime Minister Takaichi Sanae
-
-The former ambassador explains Japan's influence will ultimately depend on how actively it chooses to engage: "Japan is not a superpower. Japan is not a global power. But Japan is a very important, significant regional power which has the global reach. But Japan does have a global impact. So I think Japan still has the chance to, put it in this way, sort of punching above the weight. And then, it's up to how Japan behaves, what Japan is going to do."
-
-Ishii says Japan's role in the region will be determined not by its size, but by the choices it makes and in order for Japan to stay influential, it should be more proactive in the international community.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fplayer_space_1280x720.png&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-Broadcast on November 18
+The former ambassador explains Japan's influence will ultimately depend on how actively it chooses to engage: "Japan is not a superpower. Japan is not a global power. But Japan is a very important, significant regional power which has the global reach. But Japan does have a global impact. So I think Japan still has the chance to, put it in this way, sort of punching above the weight. And then, it's up to how Japan behaves, what Japan is going to do." Ishii says Japan's role in the region will be determined not by its size, but by the choices it makes and in order for Japan to stay influential, it should be more proactive in the international community.
 
 Igarashi Jun NHK World Correspondent
 
 Endo Yuka NHK World Correspondent
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -1642,65 +1024,33 @@ Omuro Natsumi NHK World Correspondent
 ---
 ### All eyes on Xi-Trump talks at APEC summit
 
-*2026-11-17 17:28*
+*2026-11-17 17:28｜NHK (Japan Broadcasting Corporation)*
 
 The world's eyes are laser focused on southeastern China for a meeting between President Xi Jinping and his US counterpart Donald Trump. The talks take place on the sidelines of the Asia-Pacific Economic Cooperation leaders' summit in Shenzhen, and they come at a crucial time for bilateral ties.
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261117de76922_E0000183368_L.jpg&q=75"></div>
+
 Xi and Trump will meet on Thursday. Doi Kenichi, a senior research fellow at the Institute of Geoeconomics in Tokyo, says trade and economic friction will be high on the agenda.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000182383_L.jpg?w=1200&ssl=1&quality=75" alt="Image 1: Institute of Geoeconomics Senior Research Fellow Doi Kenichi speaks to NHK World."></div><p align="center"><em>Image 1: Institute of Geoeconomics Senior Research Fellow Doi Kenichi speaks to NHK World.</em></p>
-
-Institute of Geoeconomics Senior Research Fellow Doi Kenichi speaks to NHK World.
 
 "The two leaders agreed to extend a trade truce at their previous summit in Washington in September," he says. "But it was shorter than expected. China had hoped for a longer arrangement that would provide greater stability for its economy, and help manage relations with the United States."
 
-At the same time, the United States appears to believe previous agreements have not produced sufficient results.
+At the same time, the United States appears to believe previous agreements have not produced sufficient results. Doi says Washington remains dissatisfied with progress on issues such as China's imports of US agricultural products and exports of rare earth materials. "The relatively short extension to the truce was likely intended to maintain pressure on Beijing and keep negotiations moving," he says.
 
-Doi says Washington remains dissatisfied with progress on issues such as China's imports of US agricultural products and exports of rare earth materials.
+Xi and Trump have cultivated a strong personal relationship in recent years, but Doi says the results of the US midterm elections earlier this month could be a worry for Beijing. "The Republican losses could embolden those in Washington who seek a tougher approach toward China." Doi says both sides have recently described their ties as constructive and strategically stable, and Beijing would worry about that being undermined by any hardliners in the United States. "One of China's goals at the summit will be to prevent any such momentum from gaining further ground."
 
-"The relatively short extension to the truce was likely intended to maintain pressure on Beijing and keep negotiations moving," he says.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000183457_L.jpg?w=1200&ssl=1&quality=75" alt="Image 2: US President Donald Trump brandishes a list of reciprocal tariffs in April 2025."></div><p align="center"><em>Image 2: US President Donald Trump brandishes a list of reciprocal tariffs in April 2025.</em></p>
-
-US President Donald Trump brandishes a list of reciprocal tariffs in April 2025.
-
-Xi and Trump have cultivated a strong personal relationship in recent years, but Doi says the results of the US midterm elections earlier this month could be a worry for Beijing.
-
-"The Republican losses could embolden those in Washington who seek a tougher approach toward China."
-
-Doi says both sides have recently described their ties as constructive and strategically stable, and Beijing would worry about that being undermined by any hardliners in the United States.
-
-"One of China's goals at the summit will be to prevent any such momentum from gaining further ground."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000182381_L.jpg?w=1200&ssl=1&quality=75" alt="Image 3: Chinese President Xi Jinping and US President Donald Trump met in September in Washington."></div><p align="center"><em>Image 3: Chinese President Xi Jinping and US President Donald Trump met in September in Washington.</em></p>
-
-Chinese President Xi Jinping and US President Donald Trump met in September in Washington.
-
-Doi says China appears more focused on preserving stability than pursuing new diplomatic gains at this stage.
-
-He also expects Xi to reiterate that Taiwan remains a core interest for Beijing, and a "red line that should not be crossed."
+Doi says China appears more focused on preserving stability than pursuing new diplomatic gains at this stage. He also expects Xi to reiterate that Taiwan remains a core interest for Beijing, and a "red line that should not be crossed."
 
 "After the midterms, leaders in China are increasingly concerned that stronger support for Taiwan in Washington could lead to changes in US policy," he says. "That includes potential weapons sales."
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000183428_L.jpg?w=1200&ssl=1&quality=75" alt="Image 4: US arms sales to Taiwan are a concern for China."></div><p align="center"><em>Image 4: US arms sales to Taiwan are a concern for China.</em></p>
-
-US arms sales to Taiwan are a concern for China.
-
-The issue has arguably taken on extra importance ahead of local elections in Taiwan on November 28.
-
-"A strong showing by members of the ruling Democratic Progressive Party could enhance their prospects in future presidential elections and extend their grip on power," says Doi.
-
-And if Beijing ever grew more anxious, he suggests Taiwan could face more heat.
-
-"China could put more pressure on Taiwan, including gray-zone activities aimed at undermining the current balance in the Taiwan Strait."
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fcommon%2Fimages%2Fplayer_space_1280x720.png&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+The issue has arguably taken on extra importance ahead of local elections in Taiwan on November 28. "A strong showing by members of the ruling Democratic Progressive Party could enhance their prospects in future presidential elections and extend their grip on power," says Doi. And if Beijing ever grew more anxious, he suggests Taiwan could face more heat. "China could put more pressure on Taiwan, including gray-zone activities aimed at undermining the current balance in the Taiwan Strait."
 
 Nishiumi Naoko NHK World Interviewer
 
 Sekiya Satoshi NHK World Correspondent
 
 Fujie Risa NHK World Correspondent
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---

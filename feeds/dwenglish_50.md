@@ -1,3 +1,13 @@
+### US Commerce chief Howard Lutnick denies criticism over Nvidia scandal
+
+*2026-12-17 23:36*
+
+In a bad-tempered Senate hearing, Howard Lutnick denied he was "soft" on national security and rejected calls to resign for a failure of oversight of Nvidia chip sales to China.
+
+標籤：News
+
+
+---
 ### US sees more departures than arrivals amid immigration crackdown
 
 *2026-12-17 20:35*
@@ -185,16 +195,6 @@ Car owners in German cities can essentially "rent" a patch of public space for p
 Nine Olympic sports — including field hockey, golf and equestrian events — could be cut as the IOC plans for Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them.
 
 標籤：Sports
-
-
----
-### India: Delhi wakes to first fog of winter as cold grips north India
-
-*2026-12-17 07:59*
-
-A dense fog cut visibility across Delhi, with the weather office warning of dense fog over northwest India for the next four to five days. Meanwhile, PM Modi was welcomed with a chocolate 'India Gate' in Brussels.
-
-標籤：News
 
 
 ---

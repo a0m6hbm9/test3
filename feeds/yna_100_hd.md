@@ -1,3 +1,59 @@
+### 2026年12月18日韩国主要报纸头条新闻
+
+*2026-12-18 08:39｜全寅庆*
+
+《朝鲜日报》143名军方元老发声明谴责政府国防政策《中央日报》投机风气高涨 今年个人重整申请大增创近12年新高《东亚日报》执政党弹劾最高院长遭民意和内讧反噬《韩民族日报》高附加值服...
+
+《朝鲜日报》143名军方元老发声明谴责政府国防政策
+
+《中央日报》投机风气高涨 今年个人重整申请大增创近12年新高
+
+《东亚日报》执政党弹劾最高院长遭民意和内讧反噬
+
+《韩民族日报》高附加值服务业20多岁就业人数两年来降近17%
+
+《京乡新闻》社会协商机制建议将核电发电比重设定为30~50%
+
+《每日经济》三星将在美投资1330亿美元建晶圆代工厂
+
+2026年12月17日韩国主要报纸头条新闻
+
+2026年12月16日韩国主要报纸头条新闻
+
+2026年12月15日韩国主要报纸头条新闻
+
+2026年12月14日韩国主要报纸头条新闻
+
+2026年12月11日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div>
+
+金正恩参谒锦绣山太阳宫纪念金正日去世15周年
+
+2026年12月18日韩国主要报纸头条新闻
+
+
+---
+### 金正恩参谒锦绣山太阳宫纪念金正日去世15周年
+
+*2026-12-18 08:28｜李政芸*
+
+韩联社首尔12月18日电 据朝中社18日报道，朝鲜国务委员会委员长金正恩17日参谒锦绣山太阳宫，纪念其父、已故国防委员会委员长金正日去世15周年。
+
+金正恩率朝鲜党政军高层向金日成和金正日的立像致以崇高敬意。当天，金正恩还出席时隔五年在锦绣山太阳宫举行的中央追悼大会。劳动党中央委员会书记赵甬元、内阁总理朴泰成、外务相崔善姬、劳动党中央总务部长金与正等出席。
+
+锦绣山太阳宫是安放金日成和金正日遗体的场所。自金正日于2011年12月17日去世以来，除2022年外，金正恩每年都会在其忌日前后参谒锦绣山太阳宫。在金正日去世后的前三年，以及此后逢五、逢十的周年纪念日，朝鲜均在平壤举行中央追悼大会。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121802620004200_P4.jpg?w=1200&ssl=1&quality=75" alt="据朝中社12月18日报道，朝鲜国务委员长金正恩17日参谒锦绣山太阳宫，纪念已故国防委员会委员长金正日逝世15周年。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
+
+据朝中社12月18日报道，朝鲜国务委员长金正恩17日参谒锦绣山太阳宫，纪念已故国防委员会委员长金正日逝世15周年。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div><p align="center"><em>金正恩参谒锦绣山太阳宫纪念金正日去世15周年</em></p>
+
+
+---
 ### 2026年12月18日韩国历史上的今天
 
 *2026-12-18 00:00｜尹洪京*
@@ -48,7 +104,7 @@
 
 2025年 韩国宪法裁判所（宪法法院）裁定罢免警察厅厅长赵志浩。赵志浩以参与内乱相关违宪行动遭弹劾，成为韩国宪政史上第一位被罢免的警察厅长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div><p align="center"><em>金正恩参谒锦绣山太阳宫纪念金正日去世15周年</em></p>
 
 
 ---
@@ -58,7 +114,7 @@
 
 韩联社首尔12月17日电 朝鲜17日在锦绣山太阳宫广场举行已故最高领导人金正日去世15周年中央追悼大会。朝鲜在称颂先辈领导人的同时，强调对国务委员会委员长金正恩的忠诚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121722310004200_P4.jpg&q=75" alt="据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行，金正恩（右四）、赵甬元（右三）和崔善姬（右二）等出席。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121722310004200_P4.jpg?w=1200&ssl=1&quality=75" alt="据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行，金正恩（右四）、赵甬元（右三）和崔善姬（右二）等出席。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）"></div>
 
 据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行，金正恩（右四）、赵甬元（右三）和崔善姬（右二）等出席。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）
 
@@ -66,15 +122,15 @@
 
 虽然相关消息未见报，但金正恩可能参拜锦绣山太阳宫。金正日于2011年12月17日去世，朝鲜在两天之后的19日通过朝中社等官媒发布该消息。金正恩于2012年起每年在金正日祭日参拜锦绣山太阳宫，并在其去世1、2、3周年，以及5周年和10周年在平壤举行中央追悼大会。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121722430004200_P4.jpg&q=75" alt="据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121722430004200_P4.jpg?w=1200&ssl=1&quality=75" alt="据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）"></div>
 
 据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121712630004200_P4.jpg&q=75" alt="据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。图为朝鲜居民鞠躬默哀。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121712630004200_P4.jpg?w=1200&ssl=1&quality=75" alt="据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。图为朝鲜居民鞠躬默哀。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）"></div>
 
 据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。图为朝鲜居民鞠躬默哀。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div><p align="center"><em>金正恩参谒锦绣山太阳宫纪念金正日去世15周年</em></p>
 
 
 ---
@@ -98,7 +154,7 @@
 
 当地时间12月16日，在美国亚利桑那纪念馆，姜信哲（左）和帕帕罗敬礼。 国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div><p align="center"><em>金正恩参谒锦绣山太阳宫纪念金正日去世15周年</em></p>
 
 
 ---
@@ -126,7 +182,7 @@
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div><p align="center"><em>金正恩参谒锦绣山太阳宫纪念金正日去世15周年</em></p>
 
 
 ---
@@ -152,7 +208,7 @@ zhanglili456@yna.co.kr
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div><p align="center"><em>金正恩参谒锦绣山太阳宫纪念金正日去世15周年</em></p>
 
 
 ---
@@ -172,7 +228,7 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 
 资料图片：友利银行（上）和渣打韩国第一银行标志 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div><p align="center"><em>金正恩参谒锦绣山太阳宫纪念金正日去世15周年</em></p>
 
 
 ---
@@ -192,9 +248,9 @@ lizhengyun@yna.co.kr
 
 韩拟对自华进口PVC悬浮树脂征收最高26%反倾销税
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div>
 
-韩新任外长：望韩美元首会谈加快安全领域协商
+金正恩参谒锦绣山太阳宫纪念金正日去世15周年
 
 韩贸易委建议对中国乙酸乙酯征最高16.22%临时反倾销税
 
@@ -220,9 +276,9 @@ Stray Kids世巡加场 共在31城开46场
 
 Stray Kids釜山游宣传视频播放量破千万
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div>
 
-韩新任外长：望韩美元首会谈加快安全领域协商
+金正恩参谒锦绣山太阳宫纪念金正日去世15周年
 
 
 ---
@@ -232,9 +288,9 @@ Stray Kids釜山游宣传视频播放量破千万
 
 KOSPI收盘报5153.66点，较前一交易日上升113.97点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div>
 
-韩新任外长：望韩美元首会谈加快安全领域协商
+金正恩参谒锦绣山太阳宫纪念金正日去世15周年
 
 
 ---
@@ -256,9 +312,9 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 韩元对美元汇率报1344.8，较前一交易日上升5.2韩元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div>
 
-韩新任外长：望韩美元首会谈加快安全领域协商
+金正恩参谒锦绣山太阳宫纪念金正日去世15周年
 
 15：30外汇汇率:1美元=1344.8韩元
 
@@ -280,7 +336,7 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 12月17日，在仁川国际机场，新任外长任雄淳接受记者采访。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div><p align="center"><em>金正恩参谒锦绣山太阳宫纪念金正日去世15周年</em></p>
 
 
 ---
@@ -298,7 +354,7 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 资料图片：11月19日，在世宗市一高考考场，监考员收缴智能设备。本图片与新闻内容无关。 韩联社/联合采访团
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div><p align="center"><em>金正恩参谒锦绣山太阳宫纪念金正日去世15周年</em></p>
 
 
 ---
@@ -318,7 +374,7 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div><p align="center"><em>金正恩参谒锦绣山太阳宫纪念金正日去世15周年</em></p>
 
 
 ---
@@ -342,9 +398,9 @@ lizhengyun@yna.co.kr
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div>
 
-韩新任外长：望韩美元首会谈加快安全领域协商
+金正恩参谒锦绣山太阳宫纪念金正日去世15周年
 
 
 ---
@@ -366,7 +422,7 @@ lizhengyun@yna.co.kr
 
 国家安保室室长魏圣洛前一日在记者会上表示，此访将寻求两国互利共赢的军工合作模式，助力韩企进军秘鲁市场。他还表示，此访将成为与秘鲁新政府明确人工智能（AI）等领域合作方向的良好契机。继今年7月的南美三国访问和9月的墨西哥访问后，此访也有助于进一步巩固韩国与中南美重要合作伙伴秘鲁的合作网络。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div><p align="center"><em>金正恩参谒锦绣山太阳宫纪念金正日去世15周年</em></p>
 
 
 ---
@@ -386,9 +442,9 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div>
 
-韩新任外长：望韩美元首会谈加快安全领域协商
+金正恩参谒锦绣山太阳宫纪念金正日去世15周年
 
 
 ---
@@ -412,31 +468,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
-
-
----
-### 股市开盘:KOSPI▲152.61
-
-*2026-12-17 09:01｜中文新闻组*
-
-KOSPI开盘报5192.30点，较前一交易日上升152.61点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
-
-韩新任外长：望韩美元首会谈加快安全领域协商
-
-
----
-### 股市开盘:KOSDAQ▲9.39
-
-*2026-12-17 09:01｜中文新闻组*
-
-KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
-
-韩新任外长：望韩美元首会谈加快安全领域协商
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/18/MYH20261218003700038_P1.jpg?w=1200&ssl=1&quality=75" alt="金正恩参谒锦绣山太阳宫纪念金正日去世15周年"></div><p align="center"><em>金正恩参谒锦绣山太阳宫纪念金正日去世15周年</em></p>
 
 
 ---
@@ -453,6 +485,12 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217000100881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 
 ---
@@ -474,6 +512,12 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
 
 ---
 ### 快讯：韩联参称朝鲜向西部海域发射不明飞行器
@@ -483,6 +527,12 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409060001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社"></div>
 
 资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 快讯：韩联参称朝鲜向西部海域发射不明飞行器
 
@@ -503,6 +553,12 @@ zhanglili456@yna.co.kr
 左起依次是康锦实、任雄淳和洪翼杓。 韩联社
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 李在明再次要求国会提交外长等三名人选听证报告
 
@@ -532,6 +588,12 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217161453_P2.jpg&q=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121716710088100_P2.jpg&q=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
 
 ---
 ### 韩美空军举行今年最后一次“双鹰”联演
@@ -549,6 +611,12 @@ lizhengyun@yna.co.kr
 韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217161453_P2.jpg&q=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121716710088100_P2.jpg&q=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 
 ---
@@ -574,6 +642,12 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
 
 ---
 ### 简讯：李在明19日将在迈阿密与特朗普举行会谈
@@ -588,6 +662,12 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
 简讯：李在明19日将在迈阿密与特朗普举行会谈
 
 
@@ -597,6 +677,12 @@ lizhengyun@yna.co.kr
 *2026-12-16 09:47｜边龙珠*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 快讯：李在明19日将在迈阿密与特朗普举行会谈
 
@@ -630,6 +716,12 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217161453_P2.jpg&q=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121716710088100_P2.jpg&q=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
 
 ---
 ### 李在明在G20峰会期间会晤习近平
@@ -647,6 +739,12 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121600460001300_P4.jpg&q=75"></div>
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 
 ---
@@ -670,6 +768,12 @@ lizhengyun@yna.co.kr
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
 
 ---
 ### 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
@@ -685,6 +789,12 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121500630001300_P4.jpg&q=75" alt="资料图片：李在明（中） 韩联社"></div><p align="center"><em>资料图片：李在明（中） 韩联社</em></p>
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217161453_P2.jpg&q=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121716710088100_P2.jpg&q=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
 
@@ -712,6 +822,12 @@ zhanglili456@yna.co.kr
 
 韩国安高官魏圣洛：将力推韩美安全磋商获进展
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217161453_P2.jpg&q=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121716710088100_P2.jpg&q=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
 韩联参议长人选：韩美移交战权条件已很成熟
 
 
@@ -732,25 +848,11 @@ zhanglili456@yna.co.kr
 
 当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
 
----
-### 朝鲜谈及韩美涉核磋商 称将增强核武力量
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
 
-*2026-12-15 09:08｜全寅庆*
-
-韩联社首尔12月15日电 朝鲜15日再次提及韩美核咨商小组会议重申“朝鲜无核化”目标一事，声称将持续增强核武力量，并在年底举行的劳动党中央委员会全体会议上具体讨论相关事宜。
-
-据朝中社报道，朝鲜劳动党中央委员会第一副部长金正植当天发表谈话称，美韩核咨商小组日前讨论相关议题，促使朝方加快推进核活动，且再次突出了其必要性和紧迫性。
-
-金正植介绍称，朝鲜国务委员会委员长金正恩前一天访问重要核武器基地并会见专家，听取工作报告并与他们进行讨论。这意味着，该领域的工作将被列入年底劳动党中央委全会的重要议题。全会小组会议将提出国家在核武建设方面需要采取的关键措施。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F30%2FPYH2026113005560004200_P4.jpg&q=75" alt="资料图片：11月29日，金正恩访问导弹总局旗下武器系统学院进行指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
-
-资料图片：11月29日，金正恩访问导弹总局旗下武器系统学院进行指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-金正植指出，朝方如此决定的原因中有局势背景因素。他提及韩美核咨商小组会议称，国家元首（指金正恩）表示，增强核武力量将为维护国家安全、地区乃至全球稳定作出莫大贡献，并提出了各年份需要达成的核领域活动目标。他主张，鉴于包括核因素在内的美韩日对朝敌对军事政策逐渐演变成严重威胁，朝方重新设定了核护盾、战争遏制力等全方位的自卫活动目标。
-
-韩美国防部门当地时间7日至8日在华盛顿举行核咨商小组第七次会议，重申实现朝鲜无核化是韩美坚定不移的共同目标。 朝鲜劳动党中央委员会总务部长金与正10日发表谈话 ，对该会议结果表示抗议，并主张朝鲜的拥核地位绝对不可侵犯。 朝鲜外务省11日发表声明 ，谴责韩美重申朝鲜无核化目标。（完）
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 
 ---
@@ -771,6 +873,54 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F11%2FPYH2026111113540001300_P4.jpg&q=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217161453_P2.jpg&q=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121716710088100_P2.jpg&q=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+
+---
+### 股市开盘:KOSPI▼8.09
+
+*2026-12-18 09:01｜中文新闻组*
+
+KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
+
+---
+### 股市开盘:KOSPI▲152.61
+
+*2026-12-17 09:01｜中文新闻组*
+
+KOSPI开盘报5192.30点，较前一交易日上升152.61点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217161453_P2.jpg&q=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121716710088100_P2.jpg&q=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+
+---
+### 股市开盘:KOSDAQ▲9.39
+
+*2026-12-17 09:01｜中文新闻组*
+
+KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 
 ---
@@ -802,6 +952,12 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
 
 ---
 ### 股市收盘:KOSDAQ▼8.00
@@ -809,6 +965,12 @@ zhanglili456@yna.co.kr
 *2026-12-16 15:33｜中文新闻组*
 
 KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 
 ---
@@ -818,6 +980,12 @@ KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 
 KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217161453_P2.jpg&q=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121716710088100_P2.jpg&q=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1350.0韩元
@@ -825,6 +993,12 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 *2026-12-16 15:31｜中文新闻组*
 
 韩元对美元汇率报1350.0，较前一交易日下跌5.6韩元。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 15：30外汇汇率:1美元=1350.0韩元
 
@@ -836,6 +1010,12 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217161453_P2.jpg&q=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121716710088100_P2.jpg&q=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▼8.76
@@ -843,6 +1023,12 @@ KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 *2026-12-16 09:01｜中文新闻组*
 
 KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 
 ---
@@ -860,6 +1046,12 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 详讯：韩8月同比新增就业18.4万人 失业率2%
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
 
 ---
 ### 股市收盘:KOSDAQ▲6.35
@@ -867,6 +1059,12 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 *2026-12-15 15:33｜中文新闻组*
 
 KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 
 ---
@@ -876,23 +1074,11 @@ KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
 
 KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
 
----
-### 15：30外汇汇率:1美元=1344.4韩元
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
 
-*2026-12-15 15:30｜中文新闻组*
-
-韩元对美元汇率报1344.4，较前一交易日下跌22.1韩元。
-
-15：30外汇汇率:1美元=1344.4韩元
-
-
----
-### 股市开盘:KOSPI▼26.12
-
-*2026-12-15 09:01｜中文新闻组*
-
-KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 
 ---
@@ -923,6 +1109,12 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 2026年12月11日韩国主要报纸头条新闻
 
 2026年12月10日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 2026年12月17日韩国主要报纸头条新闻
 
@@ -968,6 +1160,12 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
 2020年 韩国水原地方法院刑庭对“华城连环杀人案”第8起案件进行重审，判决因该案蒙冤入狱20年的尹成汝无罪。华城连环杀人案的第8起案件发生于1988年9月16日，一名13岁女初中生在京畿道华城市台安邑遭奸杀。警方于次年抓获尹成汝，认定其为凶手，法院对其判处无期徒刑。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
 
 ---
 ### 2026年12月16日韩联社要闻简报
@@ -991,6 +1189,12 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216003200881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 
 ---
@@ -1020,6 +1224,12 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
 
 ---
 ### 韩政府计划到2040年淘汰燃煤发电 最多保留9台机组
@@ -1043,6 +1253,12 @@ zhanglili456@yna.co.kr
 资料图片：2025年12月31日停运的忠清南道泰安火电站1号机组（最靠右） 韩联社/韩国西部发电供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 
 ---
@@ -1073,6 +1289,12 @@ zhanglili456@yna.co.kr
 2026年12月10日韩国主要报纸头条新闻
 
 2026年12月9日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217161453_P2.jpg&q=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121716710088100_P2.jpg&q=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 2026年12月16日韩国主要报纸头条新闻
 
@@ -1120,6 +1342,12 @@ zhanglili456@yna.co.kr
 
 2020年 韩国佛教庆典活动“燃灯会”（Lantern Lighting Festival in the Republic of Korea）被列入联合国教科文组织《人类非物质文化遗产代表作名录》。联合国教科文组织非物质文化遗产保护政府间委员会在线举行第15次会议，并通过了有关将“燃灯会”入遗的申请。委员会评价称，燃灯会文化传统代代相传并与时俱进，展现出以包容性超越国籍、种族、宗教、残疾界限的文化多元性，并在困难时期为团结社会、攻克难关发挥重要作用。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
 
 ---
 ### 尹锡悦涉嫌违法接受民调案下周终审宣判
@@ -1135,6 +1363,12 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F10%2F07%2F27%2FPCM20261007000127990_P4.jpg&q=75" alt="资料图片：尹锡悦（左二）和明泰均（右一） 韩联社"></div>
 
 资料图片：尹锡悦（左二）和明泰均（右一） 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 
 ---
@@ -1164,6 +1398,12 @@ zhanglili456@yna.co.kr
 
 当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217161453_P2.jpg&q=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 
 ---
 ### 旅德韩国青年勇救坠轨男子 获当地警方感谢信
@@ -1183,6 +1423,12 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215002900881_02_i_P4.jpg&q=75" alt="德国联邦警察局致函感谢崔龙贤。 崔龙贤社交平台截图（图片严禁转载复制）"></div>
 
 德国联邦警察局致函感谢崔龙贤。 崔龙贤社交平台截图（图片严禁转载复制）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 旅德韩国青年勇救坠轨男子 获当地警方感谢信
 
@@ -1204,6 +1450,12 @@ zhanglili456@yna.co.kr
 
 资料图片：12月14日，韩国政企携手推出的全民人工智能（AI）服务平台——“大家的AI”上线庆祝活动在首尔广津区举行。 韩联社/联合采访团
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
 
 ---
 ### 统计：韩国去年一人户家庭占比近四成创新高
@@ -1219,6 +1471,12 @@ zhanglili456@yna.co.kr
 按地区看，一人户家庭占比在首尔最高，为40.5%。其后依次为大田（40.3%）和江原道（40.1%）等。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215002000881_01_i_P4.jpg&q=75" alt="资料图片 韩联社/韩联社TV供图"></div><p align="center"><em>资料图片 韩联社/韩联社TV供图</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 
 ---
@@ -1241,6 +1499,12 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F01%2F15%2FPYH2026011511270088100_P4.jpg&q=75" alt="资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社"></div>
 
 资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
 
 
 ---
@@ -1268,50 +1532,10 @@ zhanglili456@yna.co.kr
 
 2026年12月10日韩国主要报纸头条新闻
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803570088100_P2.jpg?w=1200&ssl=1&quality=75" alt="高丽大学学生谴责弹劾最高院长"></div><p align="center"><em>高丽大学学生谴责弹劾最高院长</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121803480088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩秘领导人亲切握手"></div><p align="center"><em>韩秘领导人亲切握手</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261218/ck_339_20261218083447_P2.jpg?w=1200&ssl=1&quality=75" alt="李在明访问秘鲁海军基地"></div><p align="center"><em>李在明访问秘鲁海军基地</em></p>
+
 2026年12月15日韩国主要报纸头条新闻
-
-
----
-### 2026年12月15日韩国历史上的今天
-
-*2026-12-15 00:00｜尹洪京*
-
-1887年 韩国首任大法院院长金炳鲁（1887—1964）出生。1913年 汉江铁路桥复线化改造工程竣工。1928年 救世军圣诞锅首次亮相韩国。1939年 朝鲜总督府颁布《总动员物...
-
-1887年 韩国首任大法院院长金炳鲁（1887—1964）出生。
-
-1913年 汉江铁路桥复线化改造工程竣工。
-
-1939年 朝鲜总督府颁布《总动员物资使用收用令》。
-
-1954年 基督教广播公司（CBS）开播。
-
-1970年 “南荣”号客轮在从济州驶往釜山途中于巨济岛以南海域沉没，造成326人遇难。
-
-1972年 韩国实施宪法机关“统一主体国民会议”首任代议员选举。
-
-1980年 国防部下调征兵年龄至19岁，将士兵服役时间缩短至30个月。
-
-1987年 引爆大韩航空858号班机的主犯金贤姬被押送至汉城（现首尔）。
-
-1998年 韩国总统金大中在河内同越南国家主席陈德良举行会谈。
-
-1998年 现代建设荣誉会长郑周永启程前往朝鲜，并与朝方讨论金刚山旅游项目及韩朝经济合作项目。
-
-2000年 韩国信息通信部评选SK电讯和韩国电信（KT）联合体为下一代电信服务“IMT-2000”运营商。
-
-2000年 汉城地铁六号线上月谷—鹰岩段开通。
-
-2002年 韩朝在金刚山举行红十字会会谈第二次工作会议，并举行第三次铁路和公路对接工作会议。
-
-2006年 潘基文在联合国总部大会议厅宣誓就任第八届联合国秘书长。
-
-2011年 SK电讯全球率先在香港开通长期演进（LTE）漫游服务。
-
-2013年 韩国防空识别区（KADIZ）扩大方案正式生效。由此，韩国防空识别区范围延伸至韩半岛西南部的离於岛、马罗岛和红岛上空。
-
-2017年 韩国总统文在寅在北京会见中国国务院总理李克强，双方决定重启两国经贸合作机制，加强沟通。
-
-2021年 朝中社报道金日成胞弟、前最高人民会议常任委员会名誉副委员长金英柱的死讯，享年101岁。
-
-2025年 韩国负责调查前总统尹锡悦等人内乱叛国案的独立检察组公布侦查结果，历时180天共对27名涉案人员提起公诉，尹锡悦等3人被批捕。
