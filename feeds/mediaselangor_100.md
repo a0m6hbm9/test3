@@ -1288,7 +1288,7 @@ Suhaila Shahrul Annuar
 
 *2026-12-19 00:00｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/14e8a0a8cf4de5cf955c30dcedca0252.jpg?w=800&ssl=1&quality=75" alt="16支大学队伍 角逐机器人足球赛"></div><p align="center"><em>16支大学队伍 角逐机器人足球赛</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F14e8a0a8cf4de5cf955c30dcedca0252.jpg&q=75" alt="16支大学队伍 角逐机器人足球赛"></div><p align="center"><em>16支大学队伍 角逐机器人足球赛</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a146dc96469f10a9b1e7673f38cc34e8.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -4096,7 +4096,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F10837f9fd44e5e7ba59ece23441dbb3b.png&q=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F8992edbbdbaa5136517326ad41a18832.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8992edbbdbaa5136517326ad41a18832.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F158aed55b7f9f540ba66688067d31702.jpg&q=70" alt="【吃喝玩乐在雪州】新古毛：走进英殖民风小镇"></div><p align="center"><em>【吃喝玩乐在雪州】新古毛：走进英殖民风小镇</em></p>
 
@@ -4392,7 +4392,7 @@ klang_tourism_19&20：
 
 游客2024年12月14日在适耕庄的蝴蝶公园内欣赏各种花卉。（摄影MOHD KHAIRUL HELMY MOHD DIN/MEDIASELANGOR）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -4530,7 +4530,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F10837f9fd44e5e7ba59ece23441dbb3b.png&q=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F8992edbbdbaa5136517326ad41a18832.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8992edbbdbaa5136517326ad41a18832.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F158aed55b7f9f540ba66688067d31702.jpg&q=70" alt="【吃喝玩乐在雪州】新古毛：走进英殖民风小镇"></div><p align="center"><em>【吃喝玩乐在雪州】新古毛：走进英殖民风小镇</em></p>
 
@@ -4670,7 +4670,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F10837f9fd44e5e7ba59ece23441dbb3b.png&q=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F8992edbbdbaa5136517326ad41a18832.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8992edbbdbaa5136517326ad41a18832.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F158aed55b7f9f540ba66688067d31702.jpg&q=70" alt="【吃喝玩乐在雪州】新古毛：走进英殖民风小镇"></div><p align="center"><em>【吃喝玩乐在雪州】新古毛：走进英殖民风小镇</em></p>
 
@@ -4772,7 +4772,7 @@ klang_tourism_19&20：
 
 雪州有许多宝藏景点等待大家挖掘。（雪州旅游局照片）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b9c4b9fcd1b708cd800f8160ee87ebb.jpg&q=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=800&ssl=1&quality=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 

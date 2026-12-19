@@ -356,6 +356,36 @@
 
 
 ---
+### 氣象署發布大雨特報　範圍涵蓋北台灣8縣市
+
+*2026-12-19 23:47*
+
+氣象署發布大雨特報 範圍涵蓋北台灣8縣市
+
+（中央社台北19日電）中央氣象署發布大雨特報，鋒面通過及東北季風影響，今天晚間至明天上午北部地區與宜蘭（頭城）有局部大雨發生的機率。
+
+大雨地區涵蓋基隆市、台北市、新北市、桃園市、新竹市、新竹縣、苗栗縣和宜蘭縣。
+
+中央氣象署還指出，請注意瞬間大雨，山區請留意坍方、落石及溪水暴漲。（編輯：陳彥鈞）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：中央氣象署、鋒面、宜蘭、大雨特報
+
+
+---
 ### 今彩539第115306期　頭獎4注中獎
 
 *2026-12-19 22:03*
@@ -575,48 +605,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：克羅馬、桃園璞園領航猿、P.LEAGUE+、台北富邦勇士、蔡文誠、PLG
-
-
----
-### 城市盃青少棒賽開打 李宏軒開轟助雲林東和勝場開張
-
-*2026-12-19 21:26｜更新：2026-12-19 21:41｜謝靜雯*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmkn_0_C20261219000154.jpg&q=75" alt="2026年台北城市盃青少棒賽19日開打，雲林東和國中首戰吞敗，第2戰與屏東恆春國中交手，靠著隊長李宏軒（左）2分砲帶起攻勢，終場以6比0拿勝。（大會提供）中央社記者謝靜雯傳真 115年12月19日"></div><p align="center"><em>2026年台北城市盃青少棒賽19日開打，雲林東和國中首戰吞敗，第2戰與屏東恆春國中交手，靠著隊長李宏軒（左）2分砲帶起攻勢，終場以6比0拿勝。（大會提供）中央社記者謝靜雯傳真 115年12月19日</em></p>
-
-（中央社記者 謝靜雯 台北19日電）2026年台北城市盃青少棒賽今天開打，雲林東和國中首戰不敵北市長安國中，第2戰與屏東恆春國中交手，靠著隊長李宏軒2分砲帶起攻勢，以6比0勝場開張。
-
-受到場地安排影響，城市盃青少棒邀請賽各隊預賽得面臨一日兩戰。雲林縣東和國中今天首戰與地主台北市長安國中交手，打線受制團隊僅敲出2支安打，終場以0比10吞敗。
-
-雲林縣東和國中短暫休息之後再戰屏東恆春國中，2局上靠著接連四壞保送、孫丞佑安打先馳得點，3局上單局敲出4支安打，包括李宏軒的2分砲，攻下4分、奠定勝基，4局上再靠著保送、盜壘、暴投、失誤，跑回團隊第6分。
-
-雲林縣東和國中先發投手陳宇捷用59球投6局，被敲出4支安打，投出3次三振，黃敬凱後援1局，兩人聯手壓制，沒讓對手拿下分數。
-
-東和總教練洪偉翔賽後表示，投手人力吃緊，一日兩戰就要有取捨，首戰給一年級的球員磨練，第2戰碰上恆春，在南部也是很好的學校，大家還是盡力拿下來，孫丞佑打下第1分很重要。
-
-去年首度參賽的東和就成功突破有新北市二重國中、新竹縣關西國中與2018年冠軍韓國京畿道等強敵的「死亡之組」，16強賽不敵最後的冠軍日本東海。洪偉翔表示：「城市盃強度很夠，我們比較少來北部比賽，很感謝大會給我們機會。」
-
-隊長李宏軒敲出關鍵全壘打，但其實他首戰連續發生守備瑕疵，第1局就被換下場，他開玩笑是太早起床，身體還沒醒，「因為是隊長，給自己壓力太大，但對恆春一定要贏，才有晉級機會。」
-
-李宏軒來自澎湖縣講美國小，原本國中沒打算繼續打球，想專心讀書，但教練洪偉翔主動找他，「我覺得很榮幸，跟家人討論過後他們都很支持我，就決定來台灣打球。」
-
-因路途遙遠，幾個月才回一次家，李宏軒笑說一開始很不適應，「國一的時候會很想家啊，後來慢慢習慣，現在比賽比較多，都把心思放在棒球上。」（編輯：李亨山）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 
 ---

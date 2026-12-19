@@ -44,7 +44,7 @@
 
 
 ---
-### 岑浩輝明赴京述職
+### 岑浩輝週日赴京述職
 
 *2026-12-19 11:00｜澳廣視 TDM（澳門廣播電視）*
 
@@ -53,104 +53,6 @@
 (澳門電台消息) 新聞局表示，行政長官岑浩輝將於 12月 20日至 22日前往北京述職，向國家領導人匯報澳門特區政府過去一年的施政工作和 2027年的施政重點。
 
 行政長官不在澳門期間，由經濟財政司司長吳惠嫻臨時代理行政長官的職務。
-
-
----
-### 特區政府公布2026年度授勳名單
-
-*2026-12-19 12:00｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4a80f7cb3f55fdc29a164f0d0d0a4f27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fce80f61098eff5fe6610e8c01aadffe3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe97cceca67df4c85c030ed68308d899c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F13302b6277eb3e166d99db5764be4391.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9d2ff2789b12aa38a16c400dd041b97.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc16a2caaa127759d0d893eaf271de0f9.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feda85620ca1d13f099e06d73b679d46c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F98370016e069de7e68643a69a86f4a25.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5666af25bf3f3cf090fb80990f0c030b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3bfd58ba39dca6598d22da37e3fbbda9.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1d182ecf87ced35085aed811b591e754.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F809681f8986dd23e5ae1b9607d5192b8.jpg&q=75"></div>
-
-(澳門電台消息) 澳門特別行政區政府今(19)日公佈，根據勳章、獎章和獎狀提名委員會的建議，行政長官向下列人士及實體授予勳章、獎章和獎狀，表揚他們在個人成就、社會貢獻或服務澳門特別行政區方面有傑出的表現。2026年度勳章、獎章和獎狀的頒授儀式，將於2027年1月22日下午4時於澳門文化中心綜合劇院舉行。
-
-獲授予榮譽勳章的人士或實體為：
-
-金蓮花榮譽勳章
-
-賀定一
-
-銀蓮花榮譽勳章
-
-司徒民正 鄺子軒 澳門工會聯合總會 澳門婦女聯合總會
-
-榮譽勳章分為大蓮花榮譽勳章、金蓮花榮譽勳章及銀蓮花榮譽勳章，是用以表揚在本地或外地對澳門特別行政區的形象和聲譽有傑出貢獻的人士或實體或在任何領域對澳門特別行政區的發展有重大貢獻的人士或實體。
-
-獲授予功績勳章的人士或實體為：
-
-專業功績勳章
-
-澳門發展及質量研究所
-
-工商功績勳章
-
-澳門生產力暨科技轉移中心 澳門啤酒有限公司
-
-旅遊功績勳章
-
-費狄龍 天巢法國餐廳 譽瓏軒餐廳
-
-教育功績勳章
-
-尹一橋 張國祥 李寶田 勞校中學
-
-文化功績勳章
-
-陸波 林廣志
-
-仁愛功績勳章
-
-衛生局社區醫療衛生範疇團隊
-
-體育功績勳章
-
-宋子君 蘇楚雯 方文浩 方文慧 第二十屆亞洲運動會空手道男子團體型隊伍
-
-功績勳章共分七種，是用以表揚在從事任何專業活動有傑出或卓越表現；在工商業有卓越和傑出表現或對工商業發展作出貢獻；在推動和發展澳門旅遊業有重要貢獻；在從事教育事業有傑出或卓越表現；在發展藝術和文化事業有積極貢獻；在社會福利和慈善事業有傑出貢獻；以及在國際、區域或全國性的體育賽事中取得佳績或在體育方面值得嘉獎的人士或實體。
-
-獲授予傑出服務獎章的人士或實體為：
-
-勞績獎章
-
-李棟樑 審計署審計局審計二廳
-
-社會服務獎章
-
-澳門婦聯青年協會 澳門中華學生聯合總會 澳門工人武術健身會
-
-傑出服務獎章分為英勇獎章、勞績獎章和社會服務獎章，是用以表揚在執行職務、參與應對公共事件或社會服務方面有突出表現的人士或實體。
-
-獲授予獎狀者為：
-
-功績獎狀
-
-梁馨之 蕭景念 鍾天健 黃頴琪 周子濠 侯家怡 閔予恩 2026年十一國慶中式隊列步操團隊 澳門科技大學“一種抗炎小分子化合物及其合成方法和應用”參賽團隊 聖若瑟教區中學第五校“問診本草”參賽團隊 培正中學(路環校部)“BlueRoots漂浮濕地系統”參賽團隊 新華學校“JourneyGuard AI – 旅行者失物找回與防詐系統”參賽團隊 廣大中學“智盾窗衛PRO”參賽團隊 勞校中學“電機磁動力控制調速與智慧管理研究”參賽團隊 利瑪竇中學“破曉之光”參賽團隊
-
-獎狀分為功績獎狀和榮譽獎狀，是用以表揚對澳門特別行政區的聲譽、發展或社會進步有突出貢獻而應特別受公眾尊敬和重視的人士或實體。
-
-為讓公眾更便捷地獲取勳章、獎章和獎狀的資訊，公眾可瀏覽澳門特別行政區勳章、獎章和獎狀網站(https://www.gov.mo/honours-awards/)了解及認識對澳門特區發展作出傑出貢獻的人士和實體。
 
 
 ---
@@ -214,90 +116,6 @@
 
 
 ---
-### 工聯婦聯獲銀蓮花 意見冀社團續團結各界貢獻力量
-
-*2026-12-19 14:00｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F25dc17c6b6b82b71e4220c6fd695454d.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fecf538fc433d162e778dd294d8e5d1b0.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe5958386a7942cea49a925e345b5bbd7.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2d0c55d37e052648973e9a29cc970268.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcf6276ed8bdac7e6d370ae7bb365b20c.jpg&q=75"></div>
-
-(澳門電台消息) 工聯和婦聯獲授特區政府 2026年度銀蓮花榮譽勳章。
-
-市民容伯伯平時參加不同社團活動豐富退休生活，他認為，本澳社團活動多元，包括長者服務工作方面亦做得不錯，希望社團未來持續為有需要的群體等提供支援；市民余婆婆認為，社團幫助反映民生訴求和為市民提供服務，希望未來繼續舉辦不同主題的宣教活動，讓長者了解更多資訊。
-
-家長譚女士平時亦會同子女參與團體舉辦的親職教育活動，認為可幫助掌握正向教養與溝通技巧；家長歐先生認為，參加親子活動有助增加與子女相處時間，期望社團持續關注社會需求，做好社區服務工作。
-
-文化發展諮詢委員會委員、歸僑總會副會長邢榮發稱，工聯和婦聯獲獎是特區政府對社團長期開展愛國愛澳工作的高度肯定。工聯和婦聯作為本澳核心的傳統社團，在不同方面開展大量工作，不斷團結各界、助力社會建設及和諧進步，為澳門發展貢獻巨大力量。他期望，社團未來繼續發揮團結各界的作用，又相信隨著更多新一代年青人參與社團工作，為社團發展注入新活力。(李美琪 黃翠婷)
-
-
----
-### 黃色低溫提示生效  今晚降至11℃
-
-*2026-12-19 08:32｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4be664507eb81c9d19085186d3a33c89.jpg&q=75"></div>
-
-(澳門電台消息) 黃色低溫提示現正生效，氣象局預料未來數日持續寒冷，呼籲市民適當添衣，注意保暖。
-
-氣象局稱，位於廣東的冷鋒逐漸向南移動，本澳今日 (19日) 日間雨勢頻密，氣溫顯著下降，今晚降至最低約 11℃，明日回歸紀念日將受冬季季風影響，天氣寒冷，早上氣溫進一步降至 8℃左右，天色明顯好轉。展望下週中期氣溫略為回升，雲量逐漸增多。 (何嘉敏 歐婉姍)
-
-音頻: 氣象局氣象高級技術員勞美明講述天氣
-
-
----
-### 人行委任澳門中銀任葡語國家人民幣清算行
-
-*2026-12-19 15:19｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff1af62fae2afd97957289ab4b7142107.jpg&q=75"></div>
-
-(澳門電台消息) 中國人民銀行宣布，委任中國銀行澳門分行擔任葡語國家人民幣清算行。
-
-澳門金融管理局歡迎有關安排，並衷心感謝中央政府及中國人民銀行對澳門金融業發展的支持。有關舉措將有助進一步鞏固及提升澳門“中葡金融服務平台”功能。
-
-當局稱，將繼續深化澳門與內地及國際金融市場的互聯互通，持續完善金融軟硬基礎設施，聯同業界拓展跨境人民幣業務創新，助力人民幣國際化。同時支持業界積極開拓葡語國家市場，不斷提升服務中葡金融往來與經貿合作的能力，充分發揮澳門“精準聯繫人”角色，推動澳門經濟適度多元發展，更好融入及服務國家發展大局。(郭錦冰 黃翠婷)
-
-
----
-### 內地澳門跨境支付通1分鐘到賬 料明年中擴至港元
-
-*2026-12-19 10:01｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F146c79fb08e465e25bbe36eeee9d30a4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feb0307793d419329578c71b96e41a220.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff859ee7c3e738dfb993b0151b54aac7c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7a8b357d35a0ac39550b5da720f38670.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5d1fdd796af2c6444fe41364127b0cbf.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F47490feac4a5b50124fd5af3de2b0ebd.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4f8b9f70cad11a8f9838ad753c4fd714.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7889610bc9159dcf90b6cd33fcf3cf08.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd61873b281221d7c99e7687c8fd2f36a.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F42fc1106dd7e68a3bc86718bd9e59115.jpg&q=75"></div>
-
-(澳門電台消息) 內地與澳門快速支付系統“跨境支付通”週一(14日)推出，實現兩地居民實時跨境匯款。金融管理局稱，截至週五( 18日)下午 5時，“跨境支付通”完成約 1.1萬筆交易，涉及約 2,500萬等值澳門元。
-
-金管局金融基建及資訊科技廳總監黎光暉表示，服務涵蓋“個人對個人”轉賬及試點“個人對企業/機構”繳費等服務，現階段開通澳門元及人民幣服務，實現資金 1分鐘內到賬，打破過往需 1至 3個工作日的限制。局方將監察使用情況，適時評估擴大額度，同時正測試在內地和澳門之間，增加支持以港元發起和接收的跨境轉賬，期望 2027年年中推出，完善三幣並行支付體系。
-
-黎光暉稱，“跨境支付通”屬實時到賬，轉錯賬無法撤回，須聯絡銀行跟進。他又特別提醒，由於兩地系統需嚴格核對收款人及付款人資料以確保資金安全，為避免名字繁簡體轉換不一致及外籍人士需求，系統採用外文姓名和英文地址核驗，市民若轉賬失敗，建議核對及更新銀行預留的英文姓名及地址。 (郭錦冰 雷翠雲)
-
-
----
 ### 《澳門講場特派員》2026年12月14日
 
 *2026-12-14 14:36｜澳廣視 TDM（澳門廣播電視）*
@@ -349,6 +167,70 @@
 42歲的梁傑財11月底在紐約地鐵遭青少年圍毆後重傷，延至今月初不治，事件引起廣泛關注，華人等社群敦促嚴懲涉案者，案中17歲疑犯被控二級謀殺等罪，他早前否認控罪，法官按成人法審理案件，另外兩名未成年被告由家事法庭審理，其中15歲女被告面臨恐嚇等較輕指控，目前有條件獲釋候審。
 
 【此稿於14:00更新】
+
+
+---
+### 王毅籲各國合作應對AI伴生風險
+
+*2026-12-19 23:49｜澳廣視 TDM（澳門廣播電視）*
+
+外長王毅在上海，出席世界人工智能合作組織理事會全體會議，他呼籲各國團結合作，應對人工智能伴生的各種風險。
+
+中央政治局委員、外長王毅周六在上海，出席世界人工智能合作組織理事會全體會議並致辭，他表示當前人工智能發展突飛猛進，技術迭代日新月異，但全球治理碎片化問題仍較突出，各國應當以團結合作姿態，擁抱人工智能帶來的重大機遇，應對人工智能伴生的各種風險。
+
+王毅指出，中方認為人工智能應當以人為本、向上向善、普惠包容、安全可靠，持續向國際社會，特別是全球南方國家提供公共產品，呼籲各成員國致力發展開放、公平、公正和非歧視的人工智能發展環境，支持最終形成聯合國主導，各方協商一致的規則體系，讓安全可控成為壓艙石、讓能力建設成為助推器。
+
+會議審議通過理事會議事規則、秘書處工作條例和財務條例等文件，並任命世界人工智能合作組織首任秘書長。
+
+
+---
+### 尼日利亞燃氣站疑氣體洩漏爆炸多人傷
+
+*2026-12-19 23:48｜澳廣視 TDM（澳門廣播電視）*
+
+西非國家尼日利亞一個燃氣站疑因氣體洩漏，發生爆炸，造成至少三人受傷。
+
+有民眾拍到爆炸瞬間，現場冒出巨大火球，濃煙四起。事發在當地周六早上，尼日利亞最大城市拉各斯一個燃氣站突然發生爆炸，站內辦公室被嚴重燒毀，多人被燒傷。
+
+大火更波及旁邊售賣二手車的停車場，超過四十輛汽車被燒毀。有受影響車商表示，剛接獲通知時以為只是普通火警，趕到現場才發現火勢極為猛烈，根本無法靠近移走車輛。
+
+目前火勢已受控，當局初步懷疑是燃氣站氣體洩漏導致事故，確切原因仍有待進一步調查。
+
+
+---
+### 團體辦國情知識問答賽增認同歸屬感
+
+*2026-12-19 23:42｜澳廣視 TDM（澳門廣播電視）*
+
+為加深本澳休閒產業從業員對國家及澳門特區的了解，有團體舉辦國情知識問答比賽。
+
+休閒產業職工之家舉辦“休閒產業從業員國情知識問答比賽”，比賽內容涵蓋國家發展、國家安全、歷史、經濟、文化等部分。主辦方期望透過比賽，提升本澳休閒產業從業員對國家及澳門特區的認同感和歸屬感。
+
+
+---
+### 演藝人才培育計劃冀為行業注新血
+
+*2026-12-19 23:41｜澳廣視 TDM（澳門廣播電視）*
+
+為積極推進演藝之都建設，加大力度培育演藝人才，有團體舉辦人才培育計劃成果展，展示演藝新生代的學習成果。
+
+全澳聯校演藝人才培育計劃舉行嘉許禮暨成果展，展示本澳演藝新生代的學習成果。演藝人協會理事長梁健邦表示，期望透過計劃培養更多演藝生力軍，為澳門演藝產業發掘儲備年輕人才，助力澳門演藝之都建設。
+
+
+---
+### 王毅: 世界人工智能合作組織正式投入實體化運行
+
+*2026-12-19 23:14｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0ebed70a157edb14abc9e01256bf6ded.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F99d19a5f33acaa179efee551e4707683.jpg&q=75"></div>
+
+(澳門電台消息) 世界人工智能合作組織理事會全體會議在上海舉行。出席的中共中央政治局委員、外長王毅宣布，世界人工智能合作組織正式投入實體化運行。
+
+王毅表示，各成員國要同心聚力，為共同的事業而不懈努力，中方提出 4點建議，包括合作組織要與聯合國框架內的人工智能治理進程相輔相成，致力於打造開放、公平、公正、非歧視的人工智能發展環境；合作組織成員國發展階段各異，要切實加強供需對接，取長補短，共建開源生態；合作組織要高度重視人工智能可能引發的各類內生和衍生風險，切實加強技術監測等。
+
+王毅又稱，中國政府將為合作組織開展工作提供全力支持，協助成員國就人工智能發展戰略、政策法規等開展經驗交流，以及為成員國人工智能發展提供融資和援助等。 (梁婉琦 李美琪)
 
 
 ---

@@ -92,7 +92,7 @@ The proposed guidelines could force social media platforms to redesign how child
 
 *2026-12-19 07:24*
 
-According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.
+According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on the opposition and Peter Magyar, who unseated him to become prime minister.
 
 標籤：World
 

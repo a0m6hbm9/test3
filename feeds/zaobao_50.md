@@ -724,6 +724,38 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 
 ---
+### 西班牙国营铁路公司遭网攻 客户个资外泄
+
+*2026-12-19 23:56｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/894837c4d37cb48d762a9c6e5d1bc490e54a69e8d06ea7789aeeb19079fef29d?w=800&ssl=1&quality=75" alt="图为2019年9月5日在马德里普林西比皮奥火车站拍摄的西班牙国营铁路公司（Renfe）列车。 （法新社档案照片）"></div><p align="center"><em>图为2019年9月5日在马德里普林西比皮奥火车站拍摄的西班牙国营铁路公司（Renfe）列车。 （法新社档案照片）</em></p>
+
+西班牙 国营铁路公司（Renfe）遭到网络攻击，导致客户个人资料外泄。
+
+法新社报道，Renfe星期六（12月19日）公布遭到袭击，并称攻击事件在12月14日被发现，可能始于三天前。不过，公司没有说明有多少客户受到这起网络安全事件的影响。
+
+Renfe在一份声明中说，网络入侵者获取了客户的电子邮件地址和电话号码等个人资料，以及会员奖励计划的密码。
+
+尽管信用卡信息和政府签发的身份证件号码则并未泄露，Renfe仍建议客户更改密码，并对账户的任何异常活动保持警惕。
+
+总部设在荷兰的包裹递送公司GLS的西班牙子公司星期六也说，公司遭到 网络攻击 ，导致部分寄件人和收件人的个人资料外泄。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27cd9f4f9b8c8d7ea781df68643383ad3071cb76733ab630218660caebfbceda&q=75" alt="韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍"></div><p align="center"><em>韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffad5de1ef1b9317e0e172a7c4a3e0d2ae45e406128d45a139a4eef2472edf2c2&q=75" alt="澳洲超市Woolworths网络攻击影响持续 线上购物暂停至2027年"></div><p align="center"><em>澳洲超市Woolworths网络攻击影响持续 线上购物暂停至2027年</em></p>
+
+公司在声明中说，外泄的资料包括姓名、地址、电邮和电话号码，但未说明有多少客户受影响。
+
+近几个月来，西班牙、欧洲其他地区乃至世界其他地方的企业和政府机构，频繁成为网络攻击的目标。
+
+西班牙支付平台Redsys近期也遭遇攻击 ，多达50万张西班牙及外国银行卡的资料“可能已泄露”。
+
+欧洲企业和政府目前处于高度戒备状态，既要防范与俄罗斯和伊朗有关联的组织发动网攻，也面临人工智能辅助的恶意入侵日益增长的威胁。
+
+標籤：网络攻击、西班牙
+
+
+---
 ### 罗马尼亚指俄在黑海发动无人机袭击 击中三艘商船
 
 *2026-12-19 23:38｜联合早报*
@@ -840,7 +872,7 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 *2026-12-19 22:15｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F485da47acc359ddde43e2056f6261c40a63c4b0d828c6707ebf620eee97a46bf%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月19日，在加沙地带中部的马加齐难民营，一名男子在以军袭击后，查看一家民房的受损情况。 （法新社）"></div><p align="center"><em>12月19日，在加沙地带中部的马加齐难民营，一名男子在以军袭击后，查看一家民房的受损情况。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/485da47acc359ddde43e2056f6261c40a63c4b0d828c6707ebf620eee97a46bf?w=800&ssl=1&quality=75" alt="12月19日，在加沙地带中部的马加齐难民营，一名男子在以军袭击后，查看一家民房的受损情况。 （法新社）"></div><p align="center"><em>12月19日，在加沙地带中部的马加齐难民营，一名男子在以军袭击后，查看一家民房的受损情况。 （法新社）</em></p>
 
 以色列新任总理 艾森科特 声称以军将在加沙地带停留很长一段时间后，哈马斯一名高级官员指责他公然无视加沙停火协议。
 
@@ -854,7 +886,7 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf7a4483011e55d03c519cb9b8306640282eb0d0d0c445b492cd3a9a2653e3ba&q=75" alt="以军空袭炸死孕妇 加沙医生紧急剖腹救出婴儿"></div><p align="center"><em>以军空袭炸死孕妇 加沙医生紧急剖腹救出婴儿</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F31b3d457fa29823ffc729f5904677de819885399b4305d7590bdfbe9fed9c85b&q=75" alt="多国祝贺艾森科特出任以色列总理 盼推动加沙和平"></div><p align="center"><em>多国祝贺艾森科特出任以色列总理 盼推动加沙和平</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/31b3d457fa29823ffc729f5904677de819885399b4305d7590bdfbe9fed9c85b?w=800&ssl=1&quality=75" alt="多国祝贺艾森科特出任以色列总理 盼推动加沙和平"></div><p align="center"><em>多国祝贺艾森科特出任以色列总理 盼推动加沙和平</em></p>
 
 以军星期六称，在加沙中部“打击了一名哈马斯恐怖分子”。当地民防局和一家医院则说，以军打死至少五人，其中包括同一家庭的三名成员。
 
@@ -874,7 +906,7 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 *2026-12-19 21:50｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd59a27e08501b3abb61f7d603902424bca82ce8ceac003e01c58a990178e0fb7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为12月17日，柏林市政厅外的圣诞市集游客云集。 （法新社）"></div><p align="center"><em>图为12月17日，柏林市政厅外的圣诞市集游客云集。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d59a27e08501b3abb61f7d603902424bca82ce8ceac003e01c58a990178e0fb7?w=800&ssl=1&quality=75" alt="图为12月17日，柏林市政厅外的圣诞市集游客云集。 （法新社）"></div><p align="center"><em>图为12月17日，柏林市政厅外的圣诞市集游客云集。 （法新社）</em></p>
 
 德国 柏林圣诞市集遭遇恐怖袭击10周年之际，德国总理 默茨 向这起事件中的13名遇难者致哀，并誓言将竭尽全力确保圣诞市集的安全。
 
@@ -902,7 +934,7 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 *2026-12-19 21:28｜姜贵瑛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa29d89e26807231ef76f831c9ed61cb894935bf3742bd7f09dd4777bbc68c932%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普（左五）星期五（12月18日）在佛罗里达州海湖庄园会见到访的韩国总统李在明（左四）。特朗普说，他预计明年某个时候将与朝鲜领导人金正恩会面。 （法新社）"></div><p align="center"><em>美国总统特朗普（左五）星期五（12月18日）在佛罗里达州海湖庄园会见到访的韩国总统李在明（左四）。特朗普说，他预计明年某个时候将与朝鲜领导人金正恩会面。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a29d89e26807231ef76f831c9ed61cb894935bf3742bd7f09dd4777bbc68c932?w=800&ssl=1&quality=75" alt="美国总统特朗普（左五）星期五（12月18日）在佛罗里达州海湖庄园会见到访的韩国总统李在明（左四）。特朗普说，他预计明年某个时候将与朝鲜领导人金正恩会面。 （法新社）"></div><p align="center"><em>美国总统特朗普（左五）星期五（12月18日）在佛罗里达州海湖庄园会见到访的韩国总统李在明（左四）。特朗普说，他预计明年某个时候将与朝鲜领导人金正恩会面。 （法新社）</em></p>
 
 美国总统 特朗普 与韩国总统 李在明 举行第四次峰会，首次将贸易逆差与驻韩美军问题挂钩，直言若无法解决贸易失衡问题，美国可能从韩国撤军。分析认为，特朗普意在以撤军为谈判筹码，迫使韩国在经贸和防务领域作出更多让步。
 
@@ -914,9 +946,9 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 他声称，美国免费为韩国提供4万5000名美军。实际上，驻韩美军规模约为2万8500人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff7ee9a07a7c4471f7ae1eef64c5ad531a2370b38a9243108c1432b839d1ea31f&q=75" alt="特朗普：明年或与朝鲜领导人金正恩会晤"></div><p align="center"><em>特朗普：明年或与朝鲜领导人金正恩会晤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff7ee9a07a7c4471f7ae1eef64c5ad531a2370b38a9243108c1432b839d1ea31f&q=1" alt="特朗普：明年或与朝鲜领导人金正恩会晤"></div><p align="center"><em>特朗普：明年或与朝鲜领导人金正恩会晤</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5063e962ed6025a1a9aca80f5dc3822cc679cae5ae1804fe632975fe87d1519&q=75" alt="李在明星期五会特朗普 料聚焦核潜艇与对美投资"></div><p align="center"><em>李在明星期五会特朗普 料聚焦核潜艇与对美投资</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b5063e962ed6025a1a9aca80f5dc3822cc679cae5ae1804fe632975fe87d1519?w=800&ssl=1&quality=75" alt="李在明星期五会特朗普 料聚焦核潜艇与对美投资"></div><p align="center"><em>李在明星期五会特朗普 料聚焦核潜艇与对美投资</em></p>
 
 李在明委婉回应说，各国都应自行承担保卫国家的责任，韩国正持续增加国防预算，已将国防开支占国内生产总值（GDP）3.5%设为长期目标。
 
@@ -996,9 +1028,9 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 裁决周五出炉后，进口商代表律师发表联合声明说，这项具里程碑意义的裁决“为数以万计的进口商扫清障碍，让他们无须承担提起诉讼的费用、行政负担及法院诉讼压力”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff514813eed2b37b4a66d8fcb7e3274f1c1c7e70b4d8b5d1edc1e2656c882eb16&q=75" alt="美国拟对新加征关税 工人党：强烈反对“毫无理据”的提议"></div><p align="center"><em>美国拟对新加征关税 工人党：强烈反对“毫无理据”的提议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff514813eed2b37b4a66d8fcb7e3274f1c1c7e70b4d8b5d1edc1e2656c882eb16&q=1" alt="美国拟对新加征关税 工人党：强烈反对“毫无理据”的提议"></div><p align="center"><em>美国拟对新加征关税 工人党：强烈反对“毫无理据”的提议</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e33f6f900aa986e2a083bff2d651501a8c787351380576f929f513913dacc8f&q=75" alt="美国进口商起诉特朗普政府 讨要据关税政策征收的300多亿税款"></div><p align="center"><em>美国进口商起诉特朗普政府 讨要据关税政策征收的300多亿税款</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e33f6f900aa986e2a083bff2d651501a8c787351380576f929f513913dacc8f&q=1" alt="美国进口商起诉特朗普政府 讨要据关税政策征收的300多亿税款"></div><p align="center"><em>美国进口商起诉特朗普政府 讨要据关税政策征收的300多亿税款</em></p>
 
 不过，根据美国政府周五提交的法庭文件，当局正考虑对伊顿此前的裁决提出上诉。该裁决允许未单独兴讼的进口商申请退款。伊顿则表明，即便政府上诉，他也不打算推迟落实扩大退款机制的命令。
 
@@ -1012,7 +1044,7 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 *2026-12-19 20:31｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F26a52f81be412d9949d48db8ef6441a61e8c27534065d7ab51cb818f3060088c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为12月1日，美国特拉华州民主党参议员昆斯抵达华盛顿国会山，出席民主党党团领导层选举。 （法新社档案照片）"></div><p align="center"><em>图为12月1日，美国特拉华州民主党参议员昆斯抵达华盛顿国会山，出席民主党党团领导层选举。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/26a52f81be412d9949d48db8ef6441a61e8c27534065d7ab51cb818f3060088c?w=800&ssl=1&quality=75" alt="图为12月1日，美国特拉华州民主党参议员昆斯抵达华盛顿国会山，出席民主党党团领导层选举。 （法新社档案照片）"></div><p align="center"><em>图为12月1日，美国特拉华州民主党参议员昆斯抵达华盛顿国会山，出席民主党党团领导层选举。 （法新社档案照片）</em></p>
 
 即将出任美国参议院外交关系委员会主席的民主党参议员昆斯（Chris Coons）说，他上任后的首批行动之一，就是严厉彻查总统 特朗普 如何将国家卷入了与伊朗的战争中。
 
@@ -1024,9 +1056,9 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 昆斯说：“那么，他（特朗普）是如何犯下如此大错的？在我看来，这是一个合理的调查课题。谁在向他提供建议方面发挥了作用，我们又该如何摆脱这场战争？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4a66964486756ed4b950287df0862ef44c7188a791e17cfd9eadc60609380185&q=70" alt="美国参议院否决限制特朗普对伊朗战争权力决议"></div><p align="center"><em>美国参议院否决限制特朗普对伊朗战争权力决议</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4a66964486756ed4b950287df0862ef44c7188a791e17cfd9eadc60609380185?w=800&ssl=1&quality=70" alt="美国参议院否决限制特朗普对伊朗战争权力决议"></div><p align="center"><em>美国参议院否决限制特朗普对伊朗战争权力决议</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffb6f2fb1829ba4609aa858f0dc5a12d689119a9ea3f18bc9dd842ed0ce75a62e&q=75" alt="美指挥官询问美伊战争“胜利”定义 凸显对特朗普战略困惑"></div><p align="center"><em>美指挥官询问美伊战争“胜利”定义 凸显对特朗普战略困惑</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fb6f2fb1829ba4609aa858f0dc5a12d689119a9ea3f18bc9dd842ed0ce75a62e?w=800&ssl=1&quality=75" alt="美指挥官询问美伊战争“胜利”定义 凸显对特朗普战略困惑"></div><p align="center"><em>美指挥官询问美伊战争“胜利”定义 凸显对特朗普战略困惑</em></p>
 
 不过，昆斯淡化了立即展开调查或弹劾的说法。他承认，一些议员对罢免战争部长赫格塞斯等举动“充满热情”，但他说：“我希望不会走到那一步。”
 
@@ -1043,50 +1075,6 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 昆斯在谈到五角大楼时说，如果总统拒绝在乌克兰或伊朗问题上让步，“国防部就不会得到他们需要的资金。这就是将要发生的事”。
 
 標籤：美国、美国参议院、特朗普、美伊冲突、以色列
-
-
----
-### 父陷危机后一改强硬作风 黄仁勋女儿展开魅力攻势
-
-*2026-12-19 19:45｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3c429e051b7096bbf55a83e76a4dcf9b6a3f9ecdf81e8915ee2be1777f56e7c6%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄敏珊2020年加入英伟达，目前是物理人工智能（AI）产品营销高级总监。 （路透社）"></div><p align="center"><em>黄敏珊2020年加入英伟达，目前是物理人工智能（AI）产品营销高级总监。 （路透社）</em></p>
-
-（华盛顿彭博电）美国晶片巨头 英伟达 首席执行 黄仁勋 经历婚外情风波重返公众视野后，他的女儿黄敏珊也一改昔日强硬作风，以亲和姿态频频露面，协助父亲重塑声望，向外界传递“黄氏家族回归”的信号。
-
-12月初在华盛顿举行的英伟达GTC大会上， 黄仁勋出人意表地现身一场论坛后 ，35岁的黄敏珊（Madison Huang）随即在保安、营销人员以及哥哥黄胜斌（Spencer Huang）等高管的簇拥下巡视展场，公开与合作伙伴合影寒暄。
-
-彭博社引述十多名英伟达现任与前任员工及知情人士报道，黄敏珊六年前加入英伟达，虽挂名负责活动策划与营销，但她在公司内的影响力远超职衔。
-
-她牢牢掌控公司对外公关，甚至亲自审批父亲的宣传照，并长期随行出席公开活动，是内部通往黄仁勋的关键桥梁，被许多人形容为黄仁勋的“幕僚长”。
-
-黄敏珊的快速晋升与强硬作风在公司颇具争议。支持者赞赏她的热情与营销敏锐度，批评者则质疑她的技术背景不足。知情人士称，她像黄仁勋一样要求员工全天候待命并召开周末会议，且经常在公开场合训斥基层员工与高管，甚至因此落得“霸凌者”的名声。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dee280b3683415ff37f59b09d6b3ece552df0ca4a68463cdd366f2fed4803f8&q=75" alt="晶片帝国陷接班危机 分析：黄仁勋就是英伟达"></div><p align="center"><em>晶片帝国陷接班危机 分析：黄仁勋就是英伟达</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3eb4dda5f5c52b0d6362f807f4a4460d0b8f96bb5cf98b287d3ff929b0ec7f74&q=75" alt="英伟达黄仁勋出轨风波前夕 长女黄敏珊突取消访韩活动"></div><p align="center"><em>英伟达黄仁勋出轨风波前夕 长女黄敏珊突取消访韩活动</em></p>
-
-今年秋天， 黄仁勋被揭发与涉嫌为中国从事间谍活动的超速国际前高管黄乐传出婚外情 ，令黄氏家族面临前所未有的危机。在黄仁勋短暂离职的11天里，黄敏珊与同为英伟达高管的丈夫卡普雷兹（Nico Caprez）均保持低调。专注机器人技术工作的黄胜斌则向来远离镁光灯。
-
-随着黄仁勋回归，同事发现黄敏珊出现明显转变——变得和善了。近几周来，她收敛了以往严厉的批评，甚至不吝大加赞赏，令不少员工大感意外。《纽约时报》早前曾报道，她因遭员工投诉而接受了管理风格辅导。
-
-黄敏珊早年并未追随父母攻读工程学，而是先后在伦敦蓝带厨艺学院深造，并在欧洲奢侈品巨头路威酩轩（LVMH）工作三年，负责高级饭店、香水和糕点的营销。
-
-她在2020年加入英伟达时，资历几乎与成败取决于繁复工程技术决策的半导体行业够不上边，但她说，过去的工作让她学会对细节一丝不苟，也让她体会到适时发脾气的作用。
-
-据彭博社查阅的英伟达公司文件，黄敏珊2022年担任营销经理时年薪约16万美元（约20.8万新元），如今已跃升至逾100万美元。按公司架构，黄敏珊、黄胜斌和卡普雷兹目前均向直接汇报给黄仁勋的高管负责，与黄仁勋仅隔一层。
-
-尽管如此，黄敏珊因职务之便，得以和科技业一些重量级人物打交道。今年5月，她随家人赴台湾与台积电创办人张忠谋共进晚餐，7月又陪同黄仁勋在旧金山与三星电子、SK海力士等巨头高层一同会见韩国总统李在明，并负责维系西门子等工业客户的关系。
-
-和她共事过的人说，黄敏珊很少直接提到父亲，但有时公司还没向全体员工宣布策略有变，她就先透露相关内容，让人知道她掌握公司内情。
-
-美国不少知名企业由单一家族通过担任经营要职或对董事会施加影响力来主导公司，但任人唯亲在企业界颇受非议，黄仁勋也不喜欢外界如此形容英伟达。英伟达内部有人揣测黄敏珊可能是接班人选，黄敏珊曾在受访时形容英伟达是一家“家族企业”。面对外界对裙带关系的质疑及接班人猜测，黄仁勋今年10月强调总裁职位并非世袭。
-
-他说：“我不希望她做这份工作。如果黄胜斌或黄敏珊有这个志向，就得靠自己的本事去争取。”
-
-英伟达长期缺乏明确接班计划一直令外界担忧。黄仁勋重新出任首席执行长后，要求他提出明确接班计划的声浪更大了。他早前在国会出席听证会时被追问此事，仍不愿作出任何承诺。
-
-標籤：黄仁勋、英伟达
 
 
 ---
@@ -1798,7 +1786,7 @@ TNG数码强调，征收手续费是为了应付部分营运开销，包括交�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61e0d39f4f6d2f315a08d71e19e2e2f70d38bf05164d15e6ad6fdb83b731e73d&q=75" alt="复任马国交长 陆兆福强调对纳吉居家服刑立场不变"></div><p align="center"><em>复任马国交长 陆兆福强调对纳吉居家服刑立场不变</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd8d70bc90f369582a29e6361dbed1ab644615e629c5753ffc9dbcbc5a141430&q=75" alt="【东谈西论】陆兆福复职之后 民主行动党的原则、现实与前路"></div><p align="center"><em>【东谈西论】陆兆福复职之后 民主行动党的原则、现实与前路</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd8d70bc90f369582a29e6361dbed1ab644615e629c5753ffc9dbcbc5a141430?w=800&ssl=1&quality=75" alt="【东谈西论】陆兆福复职之后 民主行动党的原则、现实与前路"></div><p align="center"><em>【东谈西论】陆兆福复职之后 民主行动党的原则、现实与前路</em></p>
 
 这起风波折射出民行党在当前政局中的两难困境，也考验该党领袖的应变智慧。
 

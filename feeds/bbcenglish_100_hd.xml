@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T15:44:54+00:00</updated>
+  <updated>2026-12-19T15:53:14+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -141,16 +141,6 @@
     <published>2026-12-19T14:57:30+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Sydney to host William's environmental Earthshot Prize in 2027</title>
-    <updated>2026-12-19T13:01:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".</summary>
-    <published>2026-12-19T13:01:23+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Nandy's business class flights to World Cup cost £25,000, BBC learns</title>
     <updated>2026-12-19T11:30:36+00:00</updated>
@@ -159,6 +149,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.</summary>
     <published>2026-12-19T11:30:36+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Sydney to host William's environmental Earthshot Prize in 2027</title>
+    <updated>2026-12-19T13:01:23+00:00</updated>
+    <content type="html"><![CDATA[<p>The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".</summary>
+    <published>2026-12-19T13:01:23+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss]]></id>
@@ -253,12 +253,12 @@
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Emotional Root leads England before Ackerman ton</title>
-    <updated>2026-12-19T15:44:54+00:00</updated>
+    <updated>2026-12-19T15:53:14+00:00</updated>
     <content type="html"><![CDATA[<p>Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.</summary>
-    <published>2026-12-19T15:44:54+00:00</published>
+    <published>2026-12-19T15:53:14+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&at_campaign=rss]]></id>

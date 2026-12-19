@@ -102,19 +102,19 @@ Police believe the device was intended to be delivered to the police station in 
 
 
 ---
-### Sydney to host William's environmental Earthshot Prize in 2027
-
-*2026-12-19 13:01*
-
-The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
-
-
----
 ### Nandy's business class flights to World Cup cost £25,000, BBC learns
 
 *2026-12-19 11:30*
 
 The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
+
+
+---
+### Sydney to host William's environmental Earthshot Prize in 2027
+
+*2026-12-19 13:01*
+
+The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
 
 
 ---
@@ -192,7 +192,7 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 ---
 ### Emotional Root leads England before Ackerman ton
 
-*2026-12-19 15:44*
+*2026-12-19 15:53*
 
 Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.
 

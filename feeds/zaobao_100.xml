@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2026-12-19T23:38:24+08:00</updated>
+  <updated>2026-12-19T23:56:07+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -586,7 +586,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261219-10179007</id>
     <title>官方报告：韩国近10年对华半导体出口额激增逾六成</title>
-    <updated>2026-12-19T23:37:00+08:00</updated>
+    <updated>2026-12-19T15:37:00+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -964,9 +964,52 @@
     <published>2026-12-19T16:57:49+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20261219-10179959</id>
+    <title>西班牙国营铁路公司遭网攻 客户个资外泄</title>
+    <updated>2026-12-19T23:56:07+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img alt="图为2019年9月5日在马德里普林西比皮奥火车站拍摄的西班牙国营铁路公司（Renfe）列车。 （法新社档案照片）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/894837c4d37cb48d762a9c6e5d1bc490e54a69e8d06ea7789aeeb19079fef29d?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>图为2019年9月5日在马德里普林西比皮奥火车站拍摄的西班牙国营铁路公司（Renfe）列车。 （法新社档案照片）</em>
+</p>
+<p>西班牙 国营铁路公司（Renfe）遭到网络攻击，导致客户个人资料外泄。
+</p>
+<p>法新社报道，Renfe星期六（12月19日）公布遭到袭击，并称攻击事件在12月14日被发现，可能始于三天前。不过，公司没有说明有多少客户受到这起网络安全事件的影响。
+</p>
+<p>Renfe在一份声明中说，网络入侵者获取了客户的电子邮件地址和电话号码等个人资料，以及会员奖励计划的密码。
+</p>
+<p>尽管信用卡信息和政府签发的身份证件号码则并未泄露，Renfe仍建议客户更改密码，并对账户的任何异常活动保持警惕。
+</p>
+<p>总部设在荷兰的包裹递送公司GLS的西班牙子公司星期六也说，公司遭到 网络攻击 ，导致部分寄件人和收件人的个人资料外泄。
+</p>
+<p align="center"><img alt="韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27cd9f4f9b8c8d7ea781df68643383ad3071cb76733ab630218660caebfbceda&q=75"/>
+</p>
+<p align="center"><em>韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍</em>
+</p>
+<p align="center"><img alt="澳洲超市Woolworths网络攻击影响持续 线上购物暂停至2027年" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffad5de1ef1b9317e0e172a7c4a3e0d2ae45e406128d45a139a4eef2472edf2c2&q=75"/>
+</p>
+<p align="center"><em>澳洲超市Woolworths网络攻击影响持续 线上购物暂停至2027年</em>
+</p>
+<p>公司在声明中说，外泄的资料包括姓名、地址、电邮和电话号码，但未说明有多少客户受影响。
+</p>
+<p>近几个月来，西班牙、欧洲其他地区乃至世界其他地方的企业和政府机构，频繁成为网络攻击的目标。
+</p>
+<p>西班牙支付平台Redsys近期也遭遇攻击 ，多达50万张西班牙及外国银行卡的资料“可能已泄露”。
+</p>
+<p>欧洲企业和政府目前处于高度戒备状态，既要防范与俄罗斯和伊朗有关联的组织发动网攻，也面临人工智能辅助的恶意入侵日益增长的威胁。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20261219-10179959"/>
+    <summary>西班牙国营铁路公司（Renfe）遭到网络攻击，导致客户个人资料外泄。</summary>
+    <category term="网络攻击"/>
+    <category term="西班牙"/>
+    <published>2026-12-19T23:56:07+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261219-10179910</id>
     <title>罗马尼亚指俄在黑海发动无人机袭击 击中三艘商船</title>
-    <updated>2026-12-19T23:38:24+08:00</updated>
+    <updated>2026-12-19T15:38:24+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1116,11 +1159,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261219-10179790</id>
     <title>哈马斯高官批艾森科特公然无视加沙停火协议</title>
-    <updated>2026-12-19T14:15:57+00:00</updated>
+    <updated>2026-12-19T16:06:16.570591+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="12月19日，在加沙地带中部的马加齐难民营，一名男子在以军袭击后，查看一家民房的受损情况。 （法新社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F485da47acc359ddde43e2056f6261c40a63c4b0d828c6707ebf620eee97a46bf%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="12月19日，在加沙地带中部的马加齐难民营，一名男子在以军袭击后，查看一家民房的受损情况。 （法新社）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/485da47acc359ddde43e2056f6261c40a63c4b0d828c6707ebf620eee97a46bf?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>12月19日，在加沙地带中部的马加齐难民营，一名男子在以军袭击后，查看一家民房的受损情况。 （法新社）</em>
 </p>
@@ -1138,7 +1181,7 @@
 </p>
 <p align="center"><em>以军空袭炸死孕妇 加沙医生紧急剖腹救出婴儿</em>
 </p>
-<p align="center"><img alt="多国祝贺艾森科特出任以色列总理 盼推动加沙和平" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F31b3d457fa29823ffc729f5904677de819885399b4305d7590bdfbe9fed9c85b&q=75"/>
+<p align="center"><img alt="多国祝贺艾森科特出任以色列总理 盼推动加沙和平" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/31b3d457fa29823ffc729f5904677de819885399b4305d7590bdfbe9fed9c85b?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>多国祝贺艾森科特出任以色列总理 盼推动加沙和平</em>
 </p>
@@ -1163,11 +1206,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261219-10179741</id>
     <title>柏林圣诞市集恐袭10周年 默茨誓言全力确保安全</title>
-    <updated>2026-12-19T13:50:04+00:00</updated>
+    <updated>2026-12-19T16:06:16.570591+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="图为12月17日，柏林市政厅外的圣诞市集游客云集。 （法新社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd59a27e08501b3abb61f7d603902424bca82ce8ceac003e01c58a990178e0fb7%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="图为12月17日，柏林市政厅外的圣诞市集游客云集。 （法新社）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d59a27e08501b3abb61f7d603902424bca82ce8ceac003e01c58a990178e0fb7?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>图为12月17日，柏林市政厅外的圣诞市集游客云集。 （法新社）</em>
 </p>
@@ -1203,11 +1246,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261219-10179284</id>
     <title>特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军</title>
-    <updated>2026-12-19T14:12:33.934867+00:00</updated>
+    <updated>2026-12-19T16:06:16.570591+00:00</updated>
     <author>
       <name>姜贵瑛</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="美国总统特朗普（左五）星期五（12月18日）在佛罗里达州海湖庄园会见到访的韩国总统李在明（左四）。特朗普说，他预计明年某个时候将与朝鲜领导人金正恩会面。 （法新社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa29d89e26807231ef76f831c9ed61cb894935bf3742bd7f09dd4777bbc68c932%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="美国总统特朗普（左五）星期五（12月18日）在佛罗里达州海湖庄园会见到访的韩国总统李在明（左四）。特朗普说，他预计明年某个时候将与朝鲜领导人金正恩会面。 （法新社）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a29d89e26807231ef76f831c9ed61cb894935bf3742bd7f09dd4777bbc68c932?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>美国总统特朗普（左五）星期五（12月18日）在佛罗里达州海湖庄园会见到访的韩国总统李在明（左四）。特朗普说，他预计明年某个时候将与朝鲜领导人金正恩会面。 （法新社）</em>
 </p>
@@ -1221,11 +1264,11 @@
 </p>
 <p>他声称，美国免费为韩国提供4万5000名美军。实际上，驻韩美军规模约为2万8500人。
 </p>
-<p align="center"><img alt="特朗普：明年或与朝鲜领导人金正恩会晤" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff7ee9a07a7c4471f7ae1eef64c5ad531a2370b38a9243108c1432b839d1ea31f&q=75"/>
+<p align="center"><img alt="特朗普：明年或与朝鲜领导人金正恩会晤" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff7ee9a07a7c4471f7ae1eef64c5ad531a2370b38a9243108c1432b839d1ea31f&q=1"/>
 </p>
 <p align="center"><em>特朗普：明年或与朝鲜领导人金正恩会晤</em>
 </p>
-<p align="center"><img alt="李在明星期五会特朗普 料聚焦核潜艇与对美投资" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5063e962ed6025a1a9aca80f5dc3822cc679cae5ae1804fe632975fe87d1519&q=75"/>
+<p align="center"><img alt="李在明星期五会特朗普 料聚焦核潜艇与对美投资" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b5063e962ed6025a1a9aca80f5dc3822cc679cae5ae1804fe632975fe87d1519?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>李在明星期五会特朗普 料聚焦核潜艇与对美投资</em>
 </p>
@@ -1311,7 +1354,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261219-10179508</id>
     <title>美法院下令60天内更新系统 向小进口商退还非法征收关税</title>
-    <updated>2026-12-19T14:12:33.934867+00:00</updated>
+    <updated>2026-12-19T16:06:16.570591+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1329,11 +1372,11 @@
 </p>
 <p>裁决周五出炉后，进口商代表律师发表联合声明说，这项具里程碑意义的裁决“为数以万计的进口商扫清障碍，让他们无须承担提起诉讼的费用、行政负担及法院诉讼压力”。
 </p>
-<p align="center"><img alt="美国拟对新加征关税 工人党：强烈反对“毫无理据”的提议" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff514813eed2b37b4a66d8fcb7e3274f1c1c7e70b4d8b5d1edc1e2656c882eb16&q=75"/>
+<p align="center"><img alt="美国拟对新加征关税 工人党：强烈反对“毫无理据”的提议" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff514813eed2b37b4a66d8fcb7e3274f1c1c7e70b4d8b5d1edc1e2656c882eb16&q=1"/>
 </p>
 <p align="center"><em>美国拟对新加征关税 工人党：强烈反对“毫无理据”的提议</em>
 </p>
-<p align="center"><img alt="美国进口商起诉特朗普政府 讨要据关税政策征收的300多亿税款" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e33f6f900aa986e2a083bff2d651501a8c787351380576f929f513913dacc8f&q=75"/>
+<p align="center"><img alt="美国进口商起诉特朗普政府 讨要据关税政策征收的300多亿税款" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e33f6f900aa986e2a083bff2d651501a8c787351380576f929f513913dacc8f&q=1"/>
 </p>
 <p align="center"><em>美国进口商起诉特朗普政府 讨要据关税政策征收的300多亿税款</em>
 </p>
@@ -1351,11 +1394,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261219-10179507</id>
     <title>美参院外委会准主席：将彻查特朗普如何将美国卷入伊朗战争</title>
-    <updated>2026-12-19T14:12:33.934867+00:00</updated>
+    <updated>2026-12-19T16:06:16.570591+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="图为12月1日，美国特拉华州民主党参议员昆斯抵达华盛顿国会山，出席民主党党团领导层选举。 （法新社档案照片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F26a52f81be412d9949d48db8ef6441a61e8c27534065d7ab51cb818f3060088c%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img alt="图为12月1日，美国特拉华州民主党参议员昆斯抵达华盛顿国会山，出席民主党党团领导层选举。 （法新社档案照片）" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/26a52f81be412d9949d48db8ef6441a61e8c27534065d7ab51cb818f3060088c?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>图为12月1日，美国特拉华州民主党参议员昆斯抵达华盛顿国会山，出席民主党党团领导层选举。 （法新社档案照片）</em>
 </p>
@@ -1369,11 +1412,11 @@
 </p>
 <p>昆斯说：“那么，他（特朗普）是如何犯下如此大错的？在我看来，这是一个合理的调查课题。谁在向他提供建议方面发挥了作用，我们又该如何摆脱这场战争？”
 </p>
-<p align="center"><img alt="美国参议院否决限制特朗普对伊朗战争权力决议" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4a66964486756ed4b950287df0862ef44c7188a791e17cfd9eadc60609380185&q=70"/>
+<p align="center"><img alt="美国参议院否决限制特朗普对伊朗战争权力决议" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4a66964486756ed4b950287df0862ef44c7188a791e17cfd9eadc60609380185?w=800&ssl=1&quality=70"/>
 </p>
 <p align="center"><em>美国参议院否决限制特朗普对伊朗战争权力决议</em>
 </p>
-<p align="center"><img alt="美指挥官询问美伊战争“胜利”定义 凸显对特朗普战略困惑" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffb6f2fb1829ba4609aa858f0dc5a12d689119a9ea3f18bc9dd842ed0ce75a62e&q=75"/>
+<p align="center"><img alt="美指挥官询问美伊战争“胜利”定义 凸显对特朗普战略困惑" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fb6f2fb1829ba4609aa858f0dc5a12d689119a9ea3f18bc9dd842ed0ce75a62e?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>美指挥官询问美伊战争“胜利”定义 凸显对特朗普战略困惑</em>
 </p>
@@ -1399,61 +1442,6 @@
     <category term="美伊冲突"/>
     <category term="以色列"/>
     <published>2026-12-19T20:31:10+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261219-10179393</id>
-    <title>父陷危机后一改强硬作风 黄仁勋女儿展开魅力攻势</title>
-    <updated>2026-12-19T13:49:02.430760+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="黄敏珊2020年加入英伟达，目前是物理人工智能（AI）产品营销高级总监。 （路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3c429e051b7096bbf55a83e76a4dcf9b6a3f9ecdf81e8915ee2be1777f56e7c6%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>黄敏珊2020年加入英伟达，目前是物理人工智能（AI）产品营销高级总监。 （路透社）</em>
-</p>
-<p>（华盛顿彭博电）美国晶片巨头 英伟达 首席执行 黄仁勋 经历婚外情风波重返公众视野后，他的女儿黄敏珊也一改昔日强硬作风，以亲和姿态频频露面，协助父亲重塑声望，向外界传递“黄氏家族回归”的信号。
-</p>
-<p>12月初在华盛顿举行的英伟达GTC大会上， 黄仁勋出人意表地现身一场论坛后 ，35岁的黄敏珊（Madison Huang）随即在保安、营销人员以及哥哥黄胜斌（Spencer Huang）等高管的簇拥下巡视展场，公开与合作伙伴合影寒暄。
-</p>
-<p>彭博社引述十多名英伟达现任与前任员工及知情人士报道，黄敏珊六年前加入英伟达，虽挂名负责活动策划与营销，但她在公司内的影响力远超职衔。
-</p>
-<p>她牢牢掌控公司对外公关，甚至亲自审批父亲的宣传照，并长期随行出席公开活动，是内部通往黄仁勋的关键桥梁，被许多人形容为黄仁勋的“幕僚长”。
-</p>
-<p>黄敏珊的快速晋升与强硬作风在公司颇具争议。支持者赞赏她的热情与营销敏锐度，批评者则质疑她的技术背景不足。知情人士称，她像黄仁勋一样要求员工全天候待命并召开周末会议，且经常在公开场合训斥基层员工与高管，甚至因此落得“霸凌者”的名声。
-</p>
-<p align="center"><img alt="晶片帝国陷接班危机 分析：黄仁勋就是英伟达" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dee280b3683415ff37f59b09d6b3ece552df0ca4a68463cdd366f2fed4803f8&q=75"/>
-</p>
-<p align="center"><em>晶片帝国陷接班危机 分析：黄仁勋就是英伟达</em>
-</p>
-<p align="center"><img alt="英伟达黄仁勋出轨风波前夕 长女黄敏珊突取消访韩活动" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3eb4dda5f5c52b0d6362f807f4a4460d0b8f96bb5cf98b287d3ff929b0ec7f74&q=75"/>
-</p>
-<p align="center"><em>英伟达黄仁勋出轨风波前夕 长女黄敏珊突取消访韩活动</em>
-</p>
-<p>今年秋天， 黄仁勋被揭发与涉嫌为中国从事间谍活动的超速国际前高管黄乐传出婚外情 ，令黄氏家族面临前所未有的危机。在黄仁勋短暂离职的11天里，黄敏珊与同为英伟达高管的丈夫卡普雷兹（Nico Caprez）均保持低调。专注机器人技术工作的黄胜斌则向来远离镁光灯。
-</p>
-<p>随着黄仁勋回归，同事发现黄敏珊出现明显转变——变得和善了。近几周来，她收敛了以往严厉的批评，甚至不吝大加赞赏，令不少员工大感意外。《纽约时报》早前曾报道，她因遭员工投诉而接受了管理风格辅导。
-</p>
-<p>黄敏珊早年并未追随父母攻读工程学，而是先后在伦敦蓝带厨艺学院深造，并在欧洲奢侈品巨头路威酩轩（LVMH）工作三年，负责高级饭店、香水和糕点的营销。
-</p>
-<p>她在2020年加入英伟达时，资历几乎与成败取决于繁复工程技术决策的半导体行业够不上边，但她说，过去的工作让她学会对细节一丝不苟，也让她体会到适时发脾气的作用。
-</p>
-<p>据彭博社查阅的英伟达公司文件，黄敏珊2022年担任营销经理时年薪约16万美元（约20.8万新元），如今已跃升至逾100万美元。按公司架构，黄敏珊、黄胜斌和卡普雷兹目前均向直接汇报给黄仁勋的高管负责，与黄仁勋仅隔一层。
-</p>
-<p>尽管如此，黄敏珊因职务之便，得以和科技业一些重量级人物打交道。今年5月，她随家人赴台湾与台积电创办人张忠谋共进晚餐，7月又陪同黄仁勋在旧金山与三星电子、SK海力士等巨头高层一同会见韩国总统李在明，并负责维系西门子等工业客户的关系。
-</p>
-<p>和她共事过的人说，黄敏珊很少直接提到父亲，但有时公司还没向全体员工宣布策略有变，她就先透露相关内容，让人知道她掌握公司内情。
-</p>
-<p>美国不少知名企业由单一家族通过担任经营要职或对董事会施加影响力来主导公司，但任人唯亲在企业界颇受非议，黄仁勋也不喜欢外界如此形容英伟达。英伟达内部有人揣测黄敏珊可能是接班人选，黄敏珊曾在受访时形容英伟达是一家“家族企业”。面对外界对裙带关系的质疑及接班人猜测，黄仁勋今年10月强调总裁职位并非世袭。
-</p>
-<p>他说：“我不希望她做这份工作。如果黄胜斌或黄敏珊有这个志向，就得靠自己的本事去争取。”
-</p>
-<p>英伟达长期缺乏明确接班计划一直令外界担忧。黄仁勋重新出任首席执行长后，要求他提出明确接班计划的声浪更大了。他早前在国会出席听证会时被追问此事，仍不愿作出任何承诺。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261219-10179393"/>
-    <summary>（华盛顿彭博电）美国晶片巨头英伟达首席执行黄仁勋经历婚外情风波重返公众视野后，他的女儿黄敏珊也一改昔日强硬作风，以亲和姿态频频露面，协助父亲重塑声望，向外界传递“黄氏家族回归”的信号。</summary>
-    <category term="黄仁勋"/>
-    <category term="英伟达"/>
-    <published>2026-12-19T19:45:30+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261219-10179626</id>
@@ -2396,7 +2384,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261218-10165451</id>
     <title>陆兆福复职捐薪力平反弹 马国民行党陷两极选民夹缝</title>
-    <updated>2026-12-18T14:57:51.162485+00:00</updated>
+    <updated>2026-12-19T16:06:16.570591+00:00</updated>
     <author>
       <name>林宏祥</name>
     </author>
@@ -2418,7 +2406,7 @@
 </p>
 <p align="center"><em>复任马国交长 陆兆福强调对纳吉居家服刑立场不变</em>
 </p>
-<p align="center"><img alt="【东谈西论】陆兆福复职之后 民主行动党的原则、现实与前路" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd8d70bc90f369582a29e6361dbed1ab644615e629c5753ffc9dbcbc5a141430&q=75"/>
+<p align="center"><img alt="【东谈西论】陆兆福复职之后 民主行动党的原则、现实与前路" loading="lazy" src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd8d70bc90f369582a29e6361dbed1ab644615e629c5753ffc9dbcbc5a141430?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>【东谈西论】陆兆福复职之后 民主行动党的原则、现实与前路</em>
 </p>
@@ -4131,7 +4119,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261219-10177354</id>
     <title>特朗普称台湾晶片为“中国制造” 台外交部指说法有误</title>
-    <updated>2026-12-19T15:47:48.593679+00:00</updated>
+    <updated>2026-12-19T16:06:16.570591+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -4153,7 +4141,7 @@
 </p>
 <p align="center"><em>美国务院：北京引述特朗普涉台言论不准确</em>
 </p>
-<p>彭博社的报道形容，特朗普的最新言论含蓄地损害了台湾作为全球晶片制造中心的声誉以及它作为自治民主政体的地位。报道也说，这番言论无疑将加剧台湾官员近期因中美元首密切互动而产生的不安。此前，台方已对特朗普近日在迈阿密与中国国家主席习近平共进晚餐后北京所发布的通稿表示不满。
+<p>彭博社的报道形容，特朗普的最新言论含蓄地损害了台湾作为全球晶片制造中心的声誉。报道也说，这番言论无疑将加剧台湾官员近期因中美元首密切互动而产生的不安。此前，台方已对特朗普近日在迈阿密与中国国家主席习近平共进晚餐后北京所发布的通稿表示不满。
 </p>
 <p>新华社报道称，特朗普在晚宴上“表示美方对台政策不变，不支持台湾地区领导人的想法和举动”。
 </p>
@@ -4240,6 +4228,61 @@
     <summary>中国新疆乌鲁木齐出现三名中东呼吸综合征患者，其中一人死亡。</summary>
     <category term="中东呼吸综合征"/>
     <published>2026-12-19T07:24:47+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/world/story20261219-10179393</id>
+    <title>父陷危机后一改强硬作风 黄仁勋女儿展开魅力攻势</title>
+    <updated>2026-12-19T13:49:02.430760+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img alt="黄敏珊2020年加入英伟达，目前是物理人工智能（AI）产品营销高级总监。 （路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3c429e051b7096bbf55a83e76a4dcf9b6a3f9ecdf81e8915ee2be1777f56e7c6%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>黄敏珊2020年加入英伟达，目前是物理人工智能（AI）产品营销高级总监。 （路透社）</em>
+</p>
+<p>（华盛顿彭博电）美国晶片巨头 英伟达 首席执行 黄仁勋 经历婚外情风波重返公众视野后，他的女儿黄敏珊也一改昔日强硬作风，以亲和姿态频频露面，协助父亲重塑声望，向外界传递“黄氏家族回归”的信号。
+</p>
+<p>12月初在华盛顿举行的英伟达GTC大会上， 黄仁勋出人意表地现身一场论坛后 ，35岁的黄敏珊（Madison Huang）随即在保安、营销人员以及哥哥黄胜斌（Spencer Huang）等高管的簇拥下巡视展场，公开与合作伙伴合影寒暄。
+</p>
+<p>彭博社引述十多名英伟达现任与前任员工及知情人士报道，黄敏珊六年前加入英伟达，虽挂名负责活动策划与营销，但她在公司内的影响力远超职衔。
+</p>
+<p>她牢牢掌控公司对外公关，甚至亲自审批父亲的宣传照，并长期随行出席公开活动，是内部通往黄仁勋的关键桥梁，被许多人形容为黄仁勋的“幕僚长”。
+</p>
+<p>黄敏珊的快速晋升与强硬作风在公司颇具争议。支持者赞赏她的热情与营销敏锐度，批评者则质疑她的技术背景不足。知情人士称，她像黄仁勋一样要求员工全天候待命并召开周末会议，且经常在公开场合训斥基层员工与高管，甚至因此落得“霸凌者”的名声。
+</p>
+<p align="center"><img alt="晶片帝国陷接班危机 分析：黄仁勋就是英伟达" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dee280b3683415ff37f59b09d6b3ece552df0ca4a68463cdd366f2fed4803f8&q=75"/>
+</p>
+<p align="center"><em>晶片帝国陷接班危机 分析：黄仁勋就是英伟达</em>
+</p>
+<p align="center"><img alt="英伟达黄仁勋出轨风波前夕 长女黄敏珊突取消访韩活动" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3eb4dda5f5c52b0d6362f807f4a4460d0b8f96bb5cf98b287d3ff929b0ec7f74&q=75"/>
+</p>
+<p align="center"><em>英伟达黄仁勋出轨风波前夕 长女黄敏珊突取消访韩活动</em>
+</p>
+<p>今年秋天， 黄仁勋被揭发与涉嫌为中国从事间谍活动的超速国际前高管黄乐传出婚外情 ，令黄氏家族面临前所未有的危机。在黄仁勋短暂离职的11天里，黄敏珊与同为英伟达高管的丈夫卡普雷兹（Nico Caprez）均保持低调。专注机器人技术工作的黄胜斌则向来远离镁光灯。
+</p>
+<p>随着黄仁勋回归，同事发现黄敏珊出现明显转变——变得和善了。近几周来，她收敛了以往严厉的批评，甚至不吝大加赞赏，令不少员工大感意外。《纽约时报》早前曾报道，她因遭员工投诉而接受了管理风格辅导。
+</p>
+<p>黄敏珊早年并未追随父母攻读工程学，而是先后在伦敦蓝带厨艺学院深造，并在欧洲奢侈品巨头路威酩轩（LVMH）工作三年，负责高级饭店、香水和糕点的营销。
+</p>
+<p>她在2020年加入英伟达时，资历几乎与成败取决于繁复工程技术决策的半导体行业够不上边，但她说，过去的工作让她学会对细节一丝不苟，也让她体会到适时发脾气的作用。
+</p>
+<p>据彭博社查阅的英伟达公司文件，黄敏珊2022年担任营销经理时年薪约16万美元（约20.8万新元），如今已跃升至逾100万美元。按公司架构，黄敏珊、黄胜斌和卡普雷兹目前均向直接汇报给黄仁勋的高管负责，与黄仁勋仅隔一层。
+</p>
+<p>尽管如此，黄敏珊因职务之便，得以和科技业一些重量级人物打交道。今年5月，她随家人赴台湾与台积电创办人张忠谋共进晚餐，7月又陪同黄仁勋在旧金山与三星电子、SK海力士等巨头高层一同会见韩国总统李在明，并负责维系西门子等工业客户的关系。
+</p>
+<p>和她共事过的人说，黄敏珊很少直接提到父亲，但有时公司还没向全体员工宣布策略有变，她就先透露相关内容，让人知道她掌握公司内情。
+</p>
+<p>美国不少知名企业由单一家族通过担任经营要职或对董事会施加影响力来主导公司，但任人唯亲在企业界颇受非议，黄仁勋也不喜欢外界如此形容英伟达。英伟达内部有人揣测黄敏珊可能是接班人选，黄敏珊曾在受访时形容英伟达是一家“家族企业”。面对外界对裙带关系的质疑及接班人猜测，黄仁勋今年10月强调总裁职位并非世袭。
+</p>
+<p>他说：“我不希望她做这份工作。如果黄胜斌或黄敏珊有这个志向，就得靠自己的本事去争取。”
+</p>
+<p>英伟达长期缺乏明确接班计划一直令外界担忧。黄仁勋重新出任首席执行长后，要求他提出明确接班计划的声浪更大了。他早前在国会出席听证会时被追问此事，仍不愿作出任何承诺。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/world/story20261219-10179393"/>
+    <summary>（华盛顿彭博电）美国晶片巨头英伟达首席执行黄仁勋经历婚外情风波重返公众视野后，他的女儿黄敏珊也一改昔日强硬作风，以亲和姿态频频露面，协助父亲重塑声望，向外界传递“黄氏家族回归”的信号。</summary>
+    <category term="黄仁勋"/>
+    <category term="英伟达"/>
+    <published>2026-12-19T19:45:30+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261219-10179275</id>
@@ -4713,71 +4756,5 @@
     <category term="军售"/>
     <category term="以色列"/>
     <published>2026-12-19T13:36:12+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261219-10178148</id>
-    <title>受美国管制的英伟达先进晶片究竟如何走私到中国？</title>
-    <updated>2026-12-19T13:49:02.430760+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="英伟达标准的GB300 NVL72服务器机架内置72枚Blackwell Ultra晶片和36枚Grace处理器，重逾1500公斤，体积如同一台大型冰箱。 （路透社示意图）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F886e056fa66afb81a64cd9fe100fc8fa048b5fad623b0c062bad41c4d0a96b02%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>英伟达标准的GB300 NVL72服务器机架内置72枚Blackwell Ultra晶片和36枚Grace处理器，重逾1500公斤，体积如同一台大型冰箱。 （路透社示意图）</em>
-</p>
-<p>面对越来越多证据显示中国企业绕过美国出口管制取得英伟达先进晶片，英伟达首席执行长黄仁勋终于不再否认。彭博社引述美国国会12月1日听证会的官方记录报道，多年来一直宣称晶片走私不存在、后来又淡化其重要性的黄仁勋，当天坦承这是一个“复杂的问题”。
-</p>
-<p>2022年以来，美国以防中国提升军事实力为由，限制对华出口最先进的美国设计人工智能（AI）晶片。然而，多起刑事起诉书及媒体调查显示，一个主要途经东南亚的影子贸易网络，已将对华走私晶片发展成一门庞大生意。美国国会目前正调查黄仁勋与一名涉嫌为中国情报部门效力的女子的关系是否危及国家安全，以及英伟达是否采取足够措施防止受限处理器流向中国。
-</p>
-<p>这并非传统意义上将违禁品藏匿偷渡过境的走私。英伟达标准的GB300 NVL72服务器机架内置72枚Blackwell Ultra晶片和36枚Grace处理器，重逾1500公斤，体积如同一台大型冰箱。
-</p>
-<p>要规避出口管制，首先须掩盖设备的真实最终用户。英伟达的先进晶片虽在台湾制造，但因采用美国设计而受美国出口管制约束。英伟达一般先批准特定最终用户的订单，再将晶片卖给戴尔科技、超微电脑等制造商，由后者组装成完整服务器。
-</p>
-<p>部分中介利用这一机制，为设在中国境外的虚假最终用户下单，甚至设局欺骗企业和政府的合规检查员。例如，美国检方今年3月指控超微电脑一名联合创始人及其台湾办事处总经理，指示一家东南亚企业下单采购价值25亿美元（约32亿新元）的服务器，声称供其自用。知情人士称，这是总部设在曼谷的OBON Corp。这批在美国组装的服务器先运往超微电脑台湾厂房，再转运至该东南亚公司，经重新包装成无标识纸箱后运往中国。
-</p>
-<p align="center"><img alt="美国拟强制晶片安装定位软件 一旦流入中国可触发停用" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bc2f87dd3cf0a0dbe9addbfa9ca16019941383a46b6594816fde8325377c9ce&q=75"/>
-</p>
-<p align="center"><em>美国拟强制晶片安装定位软件 一旦流入中国可触发停用</em>
-</p>
-<p align="center"><img alt="为防晶片私运中国 英伟达拟改用租赁模式保留服务器所有权" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff1ba0c7b1a271f30318c9f95b5d19c98668a3fa1ea4bcc29e6038947e23e9755&q=75"/>
-</p>
-<p align="center"><em>为防晶片私运中国 英伟达拟改用租赁模式保留服务器所有权</em>
-</p>
-<p>美国检方指出，涉案人更两度在假客户仓库摆放服务器复制品，以蒙骗先后上门核查的超微电脑合规团队和美国商务部官员。
-</p>
-<p>关注科技与地缘政治的决策树研究公司总裁艾伦说，走私服务器“通过正常港口进入中国，只是虚报品名”。“中国海关不会查缉这类货物，你只需要担心出口的问题，实际上也不用太担心。”
-</p>
-<p>乔治敦大学安全与新兴技术中心高级数据分析师费尔德戈伊斯指出，海关人员很难在现场核实设备是否受管制。去年的一起案件中，得克萨斯州商人许浩（Alan Hao Hsu，音译）便承认将数千磅含受限英伟达晶片的电路板，伪报为普通电脑配件，从加拿大运往中国。
-</p>
-<p>费尔德戈伊斯说：“海关检查员要查获此类走私行为非常困难。要核实眼前的设备是否属于受管制产品，确实是一项艰巨的挑战。”
-</p>
-<p>中国国内制造商至今仍无法在算力和速度上匹敌最顶尖的美国设计晶片。在国家推动科技自立的背景下，中国企业正全力追赶，但因无法取得荷兰阿斯麦（ASML）最先进的光刻机而受阻。按荷兰现行出口管制，阿斯麦目前获准对华出口的最先进机型已是11年前的技术。
-</p>
-<p>中国AI业界采取的替代方案是“横向扩展”（scale-out），即把大量性能较弱的国产晶片连接成集群来训练AI模型。不过，这种做法耗电量更高、训练时间更长。彭博行业研究（Bloomberg Intelligence）分析师李亚指出，互联技术瓶颈仍制约大型晶片集群的效率，随着网络规模扩大，边际效益会不断递减。
-</p>
-<p>AI研究机构SemiAnalysis根据供应链核查及服务器安装数据对比指出，已有数十万枚、总值数十亿美元的AI晶片流入中国，规模足以填满许多小型数据中心或数座超大规模AI设施。特朗普政府官员称，部分走私晶片流向深度求索（DeepSeek）等中国科技领军企业，助其与美国对手竞争。
-</p>
-<p>彭博社分析中国去年审批的投资文件发现，中国西部沙漠地区正兴建数十座数据中心，计划容纳11万5000枚受管制的英伟达处理器。当时英伟达和不少官员认为，考虑到美国的出口管制，这个计划不切实际，但熟悉美国检控内情的人士透露，美国官员如今相信中国走私获得的算力已达到、甚至超过这一规模。
-</p>
-<p>根据美国商务部“了解你的客户”（know your customer）规定，受限商品的供应商必须采取措施，确保销售行为合规合法。这包括判断是否存在风险信号、对出现的任何风险信号进行调查，以及在出现合理担忧时冻结交易。
-</p>
-<p>随着走私案接连曝光，加上黄仁勋与数据中心营运商超速国际（Megaspeed International）前高管黄乐传出婚外情，而 黄乐被美国怀疑为中国从事间谍活动， 华盛顿的担忧进一步升温。众议院外交事务委员会主席马斯特在12月1日听证会后，批评黄仁勋对美国国家安全“蓄意视而不见”。
-</p>
-<p>黄仁勋在12月10日出席众议院情报委员会闭门会议前发表声明， 承认近期媒体报道似乎证实部分英伟达晶片被转运至中国。 他承诺改革与海外云端服务商的合作模式，包括保留多数海外数据中心内处理器的所有权，而非像过去那样直接出售，并计划定期对海外设施进行实地核查。
-</p>
-<p>美国商务部工业与安全局（Bureau of Industry and Security，简称BIS）负责执行出口管制法律，防止受控商品被转运并追查违规者。不过，截至今年9月，BIS派驻海外的出口管制官员仅有17人；2025财年，他们在73个国家完成了1840次最终用途核查。
-</p>
-<p>BIS高层坦承人手不足。局长凯斯勒今年7月向国会申请增拨经费时说，BIS担心仍有大量违规案件未被发现，或缺乏资源追查。BIS计划在今年底前将海外出口管制官员增至25人。
-</p>
-<p>美国商务部长卢特尼克也因出口管制执行不力饱受抨击，国会议员乃至部分特朗普政府官员指责商务部未能有效阻止英伟达AI晶片流入中国。卢特尼克于12月17日出席参议院银行委员会听证会，就相关决策是否变相便利中国取得晶片，以及黄仁勋等科技领袖对政策的影响力接受质询。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261219-10178148"/>
-    <summary>面对越来越多证据显示中国企业绕过美国出口管制取得英伟达先进晶片，英伟达首席执行长黄仁勋终于不再否认。彭博社引述美国国会12月1日听证会的官方记录报道，多年来一直宣称晶片走私不存在、后来又淡化其重要性的黄仁勋，当天坦承这是一个“复杂的问题”。</summary>
-    <category term="英伟达"/>
-    <category term="晶片"/>
-    <category term="走私"/>
-    <category term="美国商务部"/>
-    <category term="中美科技战"/>
-    <published>2026-12-19T13:23:16+08:00</published>
   </entry>
 </feed>

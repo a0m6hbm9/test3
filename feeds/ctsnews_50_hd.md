@@ -194,7 +194,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 雲林縣府說，因為移工是被查緝才無法繼續照顧動物，非刻意棄養沒有涉及違法棄養問題，不過上百隻天竺鼠一夕之間沒了主人，也成為屋主安置難題，希望透過網路力量，能早日替牠們找到新主人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113816.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113816.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113815.jpg&q=75"></div>
 
