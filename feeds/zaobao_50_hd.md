@@ -368,11 +368,43 @@
 
 
 ---
+### 特朗普将台湾制造晶片称为“中国制造”
+
+*2026-12-19 09:06｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1208eef6d3107cc57e20bcc3726d827dbd729c9c980e0e3899a10428b758ff8a?w=1200&ssl=1&quality=75" alt="美国总统特朗普星期五（12月18日）将台湾制造的晶片称为”中国制造“。图为特朗普星期三（16日）在佛罗里达州出席一场活动。 （法新社）"></div><p align="center"><em>美国总统特朗普星期五（12月18日）将台湾制造的晶片称为”中国制造“。图为特朗普星期三（16日）在佛罗里达州出席一场活动。 （法新社）</em></p>
+
+美国总统特朗普星期五（12月18日）将台湾制造的晶片称为“中国制造”。
+
+综合法新社和彭博社报道，特朗普在佛罗里达州住所告诉记者，晶片是在中国制造的，并多次重复这一说法。他当时是在回应有关美国对半导体实施出口限制的问题。
+
+特朗普说：“这些晶片是在大家都在谈论的那个地方制造的。确切地说，它们是在台湾制造的。它们是在中国制造的。”
+
+彭博社将之解读为，特朗普将中国大陆称为全球半导体制造中心。彭博社认为，此举是对台湾作为全球晶片制造枢纽这一声誉的隐性打击。
+
+特朗普也说：“大家都以为晶片是我们生产的。我们几乎不生产任何晶片，这都是过去历任总统推行愚蠢政策所致。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8cb9fcb5c749b363d750419fa17f695461540018ba2ed539cc73c81bb17ab91a&q=75" alt="美国务院：北京引述特朗普涉台言论不准确"></div><p align="center"><em>美国务院：北京引述特朗普涉台言论不准确</em></p>
+
+彭博社称，特朗普的上述言论无疑会让台湾官员感到不安，这些官员早前对于特朗普近期与中国大陆国家主席习近平的接触，以及中国大陆发布关于两人晚宴的新闻稿，提出批评。
+
+据新华社报道，特朗普在当地时间星期二（15日）举行的晚宴上“表示美方对台政策不变，不支持台湾地区领导人的想法和举动”。
+
+美国尚未发布关于上述晚宴的新闻稿，但美国国务院官员星期五（18日）在声明中说：“我们无意披露总统私下的谈话内容，但中国外交部转述的那番话并不准确。”美国国务院也强调，美国的对台政策没有改变。
+
+台湾外交部曾在星期三（16日）发表声明，批评“北京一如往常的认知操作，又再次刻意扭曲事实，企图借此误导国际社会有关美国对台政策的认知”，并强调台方与美方始终保持紧密联系，完整掌握状况，稳定推进台美关系。
+
+台湾陆委会副主委沈有忠在星期五指北京没有准确呈现习特会中对于台湾议题的谈话，甚至出现过度超译或扭曲的情况，单方面宣传对台既定立场，“企图影响美国对台政策”。
+
+標籤：特朗普、美国、晶片
+
+
+---
 ### 日本修订安保三文件 中国促遏日再军事化图谋
 
 *2026-12-19 08:17｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F26781bd3eb0d200394d049850d836f0de7e773337c8b3f3613a672d6f69e8d2c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）"></div><p align="center"><em>日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/26781bd3eb0d200394d049850d836f0de7e773337c8b3f3613a672d6f69e8d2c?w=1200&ssl=1&quality=75" alt="日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）"></div><p align="center"><em>日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）</em></p>
 
 日本修订安保三文件后，中国批评相关文件炒作“中国威胁”，对此强烈不满、坚决反对，已向日方提出严正交涉，并敦促各方遏止日本再军事化图谋。
 
@@ -384,7 +416,7 @@
 
 新文件继续将中国描述为“前所未有的最大战略挑战”，称朝鲜持续发展核武与导弹构成“更为重大且紧迫的威胁”。文件也指出，俄罗斯与中国和朝鲜加强合作，引发日本“严重的安全关切”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13e2a654b37c3298a79d27c76957e18220f455a37b535a4813018db8199ee13e&q=75" alt="日本修订安保三文件 提高军费强化反击与无人机战力"></div><p align="center"><em>日本修订安保三文件 提高军费强化反击与无人机战力</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/13e2a654b37c3298a79d27c76957e18220f455a37b535a4813018db8199ee13e?w=1200&ssl=1&quality=75" alt="日本修订安保三文件 提高军费强化反击与无人机战力"></div><p align="center"><em>日本修订安保三文件 提高军费强化反击与无人机战力</em></p>
 
 日本媒体报道，文件也强调加强“太平洋防卫”，计划在太平洋监控薄弱地区部署机动式预警管制雷达和无人机，以应对包括中国航空母舰在内的军事活动。不过，文件最终没有采纳执政党联盟日本维新会提出、将中国定位为“严重威胁”的措辞，反映日本政府对中日关系进一步恶化有所顾虑。
 
@@ -424,7 +456,7 @@
 
 *2026-12-19 05:00｜吕爱丽*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5394d7eeb857bc93e514adc243a02efba7db6872f52277faa6abe6aa9f4fe6c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="36岁的杨理博毕业于台大电机系，如今与妻子在台东山林过着简朴生活。他的人生选择近期在台湾成为话题。 （自由时报）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5394d7eeb857bc93e514adc243a02efba7db6872f52277faa6abe6aa9f4fe6c?w=1200&ssl=1&quality=75" alt="36岁的杨理博毕业于台大电机系，如今与妻子在台东山林过着简朴生活。他的人生选择近期在台湾成为话题。 （自由时报）"></div>
 
 36岁的杨理博毕业于台大电机系，如今与妻子在台东山林过着简朴生活。他的人生选择近期在台湾成为话题。 （自由时报）
 
@@ -444,7 +476,7 @@
 
 *2026-12-19 05:00｜李志扬*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F210df74f0b952c3762a2a7967b752f355972d0236969f5f7a088c5f4b29736bb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/210df74f0b952c3762a2a7967b752f355972d0236969f5f7a088c5f4b29736bb?w=1200&ssl=1&quality=75"></div>
 
 几乎没有任何预告，中国知名歌手王菲星期二（12月15日）推出迷你专辑《是名王菲》，相关话题迅速登上微博热搜，专辑也在多个国家和地区的iTunes专辑榜登顶。这是她自2003年以来发行的首张专辑。
 
@@ -462,7 +494,7 @@
 
 *2026-12-18 23:24｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0fe7ab2c271d36f0526cf3341a76c93e5bd6601727b5cc2cd44a2911296e856%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）"></div><p align="center"><em>中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0fe7ab2c271d36f0526cf3341a76c93e5bd6601727b5cc2cd44a2911296e856?w=1200&ssl=1&quality=75" alt="中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）"></div><p align="center"><em>中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）</em></p>
 
 中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。
 
@@ -474,7 +506,7 @@
 
 通报称，梁潮平严重违反中共的政治纪律、组织纪律、廉洁纪律和生活纪律，构成严重职务违法并涉嫌受贿、利用影响力受贿犯罪，且在中共十八大后不收敛、不收手，性质严重，影响恶劣，应予严肃处理。依据有关规定，经中央纪委常委会会议研究并报中共中央批准，决定给予梁潮平开除中共党籍处分；按规定取消他享受的待遇；收缴违纪违法所得；将他涉嫌犯罪问题移送检察机关审查起诉，所涉财物一并移送。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff4f6ae978796b91ebeec73a19a7c1a7ad4882c21631311a1e49381d042a72de9&q=75" alt="中国民航局原纪检组组长梁潮平主动投案"></div><p align="center"><em>中国民航局原纪检组组长梁潮平主动投案</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f4f6ae978796b91ebeec73a19a7c1a7ad4882c21631311a1e49381d042a72de9?w=1200&ssl=1&quality=75" alt="中国民航局原纪检组组长梁潮平主动投案"></div><p align="center"><em>中国民航局原纪检组组长梁潮平主动投案</em></p>
 
 公开资料显示，今年71岁的梁潮平是江西南昌人，历任中办人民大会堂管理局工人、副科长，中办人事局、中办机关党委主任科员、副处长、处长、助理巡视员。
 
@@ -494,7 +526,7 @@
 
 *2026-12-18 22:09｜庄慧良*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a17a2869711bf4a4858284c1ff63a21d5504af2417503ea92e7eca9d281946f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中天电视台主播林宸佑今年1月因涉嫌收受中国大陆资金，制作播放反罢免节目并向六名军人行贿，遭检方声押禁见。 （互联网）"></div><p align="center"><em>中天电视台主播林宸佑今年1月因涉嫌收受中国大陆资金，制作播放反罢免节目并向六名军人行贿，遭检方声押禁见。 （互联网）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a17a2869711bf4a4858284c1ff63a21d5504af2417503ea92e7eca9d281946f?w=1200&ssl=1&quality=75" alt="中天电视台主播林宸佑今年1月因涉嫌收受中国大陆资金，制作播放反罢免节目并向六名军人行贿，遭检方声押禁见。 （互联网）"></div><p align="center"><em>中天电视台主播林宸佑今年1月因涉嫌收受中国大陆资金，制作播放反罢免节目并向六名军人行贿，遭检方声押禁见。 （互联网）</em></p>
 
 卷入共谍案的台湾中天新闻前主播林宸佑 （绰号马德），近日交保裁定两度遭撤销，最终被羁押禁见。这起案件意外引爆高雄桥头地方法院与桥头地检署连日隔空交锋，台湾法务部长郑铭谦与司法院秘书长高金枝也为该案是否应该交由国民法官审理，在立法院爆发口角。
 
@@ -506,7 +538,7 @@
 
 桥头地院当天重新裁定延长羁押，但当晚罕见发布千字新闻稿，批评检方“侦查未达完备即起诉”，起诉书对于部分军人交付机密文件的时间、所获报酬，均以“略”字带过，之后又耗时近七个月才提出机密等级列表，几乎把一审九个月羁押上限耗尽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba24b9332f7727149482983ad0edf9fde3c4c3acd1e443ade83bbd8f412e9ad9&q=75" alt="特稿：从基层官兵到媒体人 大陆对台渗透网络横跨军队社会"></div><p align="center"><em>特稿：从基层官兵到媒体人 大陆对台渗透网络横跨军队社会</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba24b9332f7727149482983ad0edf9fde3c4c3acd1e443ade83bbd8f412e9ad9?w=1200&ssl=1&quality=75" alt="特稿：从基层官兵到媒体人 大陆对台渗透网络横跨军队社会"></div><p align="center"><em>特稿：从基层官兵到媒体人 大陆对台渗透网络横跨军队社会</em></p>
 
 郑铭谦星期四在立法院答询时，对地院先前裁定林宸佑保释深表遗憾，指这会造成重大国安破口。在回应案件是否应该交由国民法官（指普通民众加入职业法官共同审判）审理时，郑铭谦指此案涉及机密，不适合让民众进入法庭旁听。
 
@@ -526,7 +558,7 @@
 
 *2026-12-18 21:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe24b09f21cf059de90dc7ba7e69ad483b29fc8ae9f4ef03eaafa0c45953c7d0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国军方公布，中国移动通信集团设计院和北京永辉超市分别因“围标串标”和“投标提供虚假材料”，被被暂停参加全军采购。图为中国一家永辉超市门店。 （取自中国政府网站）"></div><p align="center"><em>中国军方公布，中国移动通信集团设计院和北京永辉超市分别因“围标串标”和“投标提供虚假材料”，被被暂停参加全军采购。图为中国一家永辉超市门店。 （取自中国政府网站）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/be24b09f21cf059de90dc7ba7e69ad483b29fc8ae9f4ef03eaafa0c45953c7d0?w=1200&ssl=1&quality=75" alt="中国军方公布，中国移动通信集团设计院和北京永辉超市分别因“围标串标”和“投标提供虚假材料”，被被暂停参加全军采购。图为中国一家永辉超市门店。 （取自中国政府网站）"></div><p align="center"><em>中国军方公布，中国移动通信集团设计院和北京永辉超市分别因“围标串标”和“投标提供虚假材料”，被被暂停参加全军采购。图为中国一家永辉超市门店。 （取自中国政府网站）</em></p>
 
 中国军方公布，中国移动通信集团设计院和北京永辉超市分别因“围标串标”和“投标提供虚假材料”，被暂停参加全军采购。
 
@@ -538,7 +570,7 @@
 
 官方称，自暂停发布之日起，暂停供应商法定代表人、自然人控股股东和其他关联人员控股或管理的其他企业参加相应范围军队物资工程服务采购活动资格，暂停授权代表代理其他供应商参加相应范围军队物资工程服务采购活动资格。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd3e1660c560770125ae982323eb02476126dc237c835670ebe35310b8b1a70fb&q=75" alt="下午察：没投过标也被暂停资格，军队采购整肃查什么？"></div><p align="center"><em>下午察：没投过标也被暂停资格，军队采购整肃查什么？</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d3e1660c560770125ae982323eb02476126dc237c835670ebe35310b8b1a70fb?w=1200&ssl=1&quality=75" alt="下午察：没投过标也被暂停资格，军队采购整肃查什么？"></div><p align="center"><em>下午察：没投过标也被暂停资格，军队采购整肃查什么？</em></p>
 
 据中国能源网报道，这已是中国移动设计院短期内第二次在军队采购领域被暂停资格。
 
@@ -560,7 +592,7 @@
 
 *2026-12-18 20:51｜察客*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5d166157e88b0afc06d2c9cc0bae90550c40b322665f35e09eb9f6d0648dbb3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国媒体澎湃新闻“影子调查队”曝光了黑龙江省会哈尔滨市宰销濒死病猪肉的丑闻。图为调查队拍到的病猪肉照片，有的呈异常紫红或深红，有的表皮则布满红斑或疮痂。 （互联网）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5d166157e88b0afc06d2c9cc0bae90550c40b322665f35e09eb9f6d0648dbb3?w=1200&ssl=1&quality=75" alt="中国媒体澎湃新闻“影子调查队”曝光了黑龙江省会哈尔滨市宰销濒死病猪肉的丑闻。图为调查队拍到的病猪肉照片，有的呈异常紫红或深红，有的表皮则布满红斑或疮痂。 （互联网）"></div>
 
 中国媒体澎湃新闻“影子调查队”曝光了黑龙江省会哈尔滨市宰销濒死病猪肉的丑闻。图为调查队拍到的病猪肉照片，有的呈异常紫红或深红，有的表皮则布满红斑或疮痂。 （互联网）
 
@@ -582,7 +614,7 @@
 
 *2026-12-18 19:30｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2154a18c5882b9c9a9f02e5d778b334a9392eb890c684b6abd8bcb17d875ebc%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国全国政协星期五（12月18日）召开主席会议，撤销重庆静昇律师事务所创始合伙人彭静的全国政协委员资格。这名重庆知名“红顶”律师据报今年4月已被带走调查，被外界视为重庆官场反腐风暴关键人物。图为彭静（中）此前在重庆一处社区养老站调研。 （取自中国全国政协官网）"></div><p align="center"><em>中国全国政协星期五（12月18日）召开主席会议，撤销重庆静昇律师事务所创始合伙人彭静的全国政协委员资格。这名重庆知名“红顶”律师据报今年4月已被带走调查，被外界视为重庆官场反腐风暴关键人物。图为彭静（中）此前在重庆一处社区养老站调研。 （取自中国全国政协官网）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2154a18c5882b9c9a9f02e5d778b334a9392eb890c684b6abd8bcb17d875ebc?w=1200&ssl=1&quality=75" alt="中国全国政协星期五（12月18日）召开主席会议，撤销重庆静昇律师事务所创始合伙人彭静的全国政协委员资格。这名重庆知名“红顶”律师据报今年4月已被带走调查，被外界视为重庆官场反腐风暴关键人物。图为彭静（中）此前在重庆一处社区养老站调研。 （取自中国全国政协官网）"></div><p align="center"><em>中国全国政协星期五（12月18日）召开主席会议，撤销重庆静昇律师事务所创始合伙人彭静的全国政协委员资格。这名重庆知名“红顶”律师据报今年4月已被带走调查，被外界视为重庆官场反腐风暴关键人物。图为彭静（中）此前在重庆一处社区养老站调研。 （取自中国全国政协官网）</em></p>
 
 中国全国政协星期五（12月18日）召开主席会议，撤销重庆静昇律师事务所创始合伙人彭静的全国政协委员资格。这名重庆知名“红顶”律师据报今年4月已被带走调查，被外界视为重庆官场反腐风暴关键人物。
 
@@ -594,9 +626,9 @@
 
 据《中国妇女报》和《人民政协报》，现年58岁的彭静毕业于西南政法大学，1996年创立重庆静昇律师事务所，该律所曾连续六年被评为“渝中区重点中介机构”。彭静是第十二、十三、十四届全国政协委员，今年3月两会期间，她提交建设西部金融中心相关提案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8650e051f8d102ebff52b6d778ebc790fd32df2b76ddb94a23aa5fa9f923e2b5&q=75" alt="杨丹旭：胡衡华案背后的女律师与冷钱包"></div><p align="center"><em>杨丹旭：胡衡华案背后的女律师与冷钱包</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8650e051f8d102ebff52b6d778ebc790fd32df2b76ddb94a23aa5fa9f923e2b5?w=1200&ssl=1&quality=75" alt="杨丹旭：胡衡华案背后的女律师与冷钱包"></div><p align="center"><em>杨丹旭：胡衡华案背后的女律师与冷钱包</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F093023d876de28505fcf082f1384cbe37103a2a51ed92f8ed86156b22bb847e8&q=75" alt="重庆知名女律师彭静被带走 疑卷入贪腐案"></div><p align="center"><em>重庆知名女律师彭静被带走 疑卷入贪腐案</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/093023d876de28505fcf082f1384cbe37103a2a51ed92f8ed86156b22bb847e8?w=1200&ssl=1&quality=75" alt="重庆知名女律师彭静被带走 疑卷入贪腐案"></div><p align="center"><em>重庆知名女律师彭静被带走 疑卷入贪腐案</em></p>
 
 据报道，彭静是“官二代”，她的父亲是重庆市委原常委、原副市长肖祖修，兄长肖陵曾任重庆新华书店集团党委书记、董事长、总经理，在今年3月被查。她曾在公开采访中说，自己的成功与父亲的影响分不开，“好家风带出好事业”。
 
@@ -606,25 +638,33 @@
 
 
 ---
-### 台立院通过动支普发1万台币预算 民众有望农历年前领红包
+### 古特雷斯继任者仍未确定 安理会拟选联合国“看守”秘书长
 
-*2026-12-18 17:45｜联合早报*
+*2026-12-19 09:26｜联合早报*
 
-虽然台湾行政院不副署国民党推动三读通过的普发2万元新台币（784新元）特别条例，蓝营立院党团星期五（12月18日）仍力挺普发1万元新台币的预算，让台湾民众有望在农历新年前领到红包。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/860dec35e150d63634751f297998f69f2e5fea5a47eb1d0cb70266750ab690b0?w=1200&ssl=1&quality=75" alt="联合国现任秘书长古特雷斯（图）的任期即将于12月31日结束，但安理会目前仍未敲定他的继任者。 （路透社）"></div><p align="center"><em>联合国现任秘书长古特雷斯（图）的任期即将于12月31日结束，但安理会目前仍未敲定他的继任者。 （路透社）</em></p>
 
-综合台湾《联合报》和中时新闻网报道，明年度中央政府总预算案审议进度不如预期，为避免民众年前领不到1万元新台币，国民党立院党团主张，行政院编列的2357亿元新台币普发现金预算，应脱离总预算案单独处理，排除《立法院职权行使法》相关规定的限制，让行政院得以提前动支。
+据资深外交官透露，联合国安全理事会成员国未能就新任联合国秘书长人选达成共识，现已决定推选一名“看守”秘书长来主持联合国工作。
 
-立法院长韩国瑜星期五召集朝野协商，三党团均同意将此案迳付二读，交由院会讨论。但到了表决阶段，国民党（蓝）、民进党（绿）和民众党（白）各有立场，绿委选择不投票，白委则一致反对，最终经院会重行表决，蓝委以人数优势拍板通过。
+路透社报道，巴拿马常驻联合国代表德阿尔瓦（Eloy Alfaro de Alba）星期五（12月18日）透露这一消息。
 
-对此，行政院长卓荣泰表示，让台湾民众能在春节前共享人工智能（AI）红利，“谢谢立法院，行政院全力配合”。
+安理会成员国当天在纽约开会。德阿尔瓦说，各成员国会与本国政府磋商，并在来临星期一（21日）再次开会，探讨能否就任命一名看守秘书长达成共识。
 
-行政院已编列普发现金并启动前置作业。按照府院先前规划，若立法院明年1月5日前三读总预算案，并于同月20日前公布，普发1万元新台币现金最快可在1月25日受理登记，首波款项有望在1月26日汇入民众账户。民众可分别从2月15日、2月22日起，到提款机、邮局领取现金。
+联合国现任秘书长古特雷斯的任期即将于12月31日结束，各方正为寻找继任者做最后努力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16cb8e550eecad11b6363ec967e104251c385ddcbf0ffce7822f4c5f8d4503eb&q=75" alt="台行政院拒副署全民普发2万新台币法案 任内第11次"></div><p align="center"><em>台行政院拒副署全民普发2万新台币法案 任内第11次</em></p>
+《联合国宪章》并未就如何处理领导层空缺问题作出规定，且此前从未出现过秘书长任期届满时还未选出继任者的情况。
 
-国民党团先前力推普发现金2万元新台币现金特别条例，在11月20日三读通过，但卓荣泰12月4日以条例侵犯行政院编制预算的权限、得另外举债支应，立法程序仓促等因素为由，决定不予副署。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b26180258feccfca44c19df7e511150802c8d3aeaad536ef955b8c8a459d1fb4?w=1200&ssl=1&quality=75" alt="美国批评联合国秘书长古特雷斯领导不力"></div><p align="center"><em>美国批评联合国秘书长古特雷斯领导不力</em></p>
 
-標籤：台湾立法院、新台币
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/92df5b4395070e513fc02babc21663d64f79ca11262bc587265b29fbc69fe33d?w=1200&ssl=1&quality=75" alt="特朗普指伊万卡或任美常驻联合国代表 本人否认"></div><p align="center"><em>特朗普指伊万卡或任美常驻联合国代表 本人否认</em></p>
+
+三位知情人士称，在星期五安理会会议期间，来自圭亚那的联合国高级官员波拉德（Catherine Pollard）被提名为看守秘书长的人选。
+
+其中一人说，波拉德的任期初步定为两个月。
+
+德阿尔瓦也说，获推选的看守秘书长任期可能为两个月，如有必要，还可延长。
+
+標籤：联合国秘书长、联合国安理会、联合国
 
 
 ---
@@ -632,7 +672,7 @@
 
 *2026-12-19 08:53｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F505b3eecd7120a9eb92f3fde931fbc3f20663123f2ad9b81e8d2061264602394%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="长期担任参议院民主党领袖的舒默星期五（12月18日）在美国国会大厦召开记者会。 （路透社）"></div><p align="center"><em>长期担任参议院民主党领袖的舒默星期五（12月18日）在美国国会大厦召开记者会。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/505b3eecd7120a9eb92f3fde931fbc3f20663123f2ad9b81e8d2061264602394?w=1200&ssl=1&quality=75" alt="长期担任参议院民主党领袖的舒默星期五（12月18日）在美国国会大厦召开记者会。 （路透社）"></div><p align="center"><em>长期担任参议院民主党领袖的舒默星期五（12月18日）在美国国会大厦召开记者会。 （路透社）</em></p>
 
 美国参议院候任多数党领袖舒默说，即将重掌国会的民主党会把为人工智能（AI）设置“护栏”列为最高优先事项。
 
@@ -644,9 +684,9 @@
 
 共和党很大程度上倾向于优先推动AI发展，而非进行监管，也拒绝针对AI技术实施限制措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc316feee89447971dbe380c6d92ac9ae1059fd6a617f30b8916a55d6ae0f8f75&q=75" alt="美国众议院民主党支持加强AI监管 主张强制安全测试"></div><p align="center"><em>美国众议院民主党支持加强AI监管 主张强制安全测试</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c316feee89447971dbe380c6d92ac9ae1059fd6a617f30b8916a55d6ae0f8f75?w=1200&ssl=1&quality=75" alt="美国众议院民主党支持加强AI监管 主张强制安全测试"></div><p align="center"><em>美国众议院民主党支持加强AI监管 主张强制安全测试</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb59ad7832c561756418e1b2c8f3437c3973be916d71ced490cfc6188a9a0a633&q=75" alt="贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币"></div><p align="center"><em>贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b59ad7832c561756418e1b2c8f3437c3973be916d71ced490cfc6188a9a0a633?w=1200&ssl=1&quality=75" alt="贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币"></div><p align="center"><em>贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币</em></p>
 
 然而，美国公众对数据中心在全国范围内迅速扩张的反对情绪日益高涨，共和党也因未能有力应对这个问题，在11月中期选举中遭遇巨大阻力，最终丢掉国会两院控制权。
 
@@ -660,7 +700,7 @@
 
 *2026-12-19 08:15｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57af39e3f2133c6fac24cd6db312e954ebe5dca66c76c181672cb9cac4a00c3f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）"></div><p align="center"><em>法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/57af39e3f2133c6fac24cd6db312e954ebe5dca66c76c181672cb9cac4a00c3f?w=1200&ssl=1&quality=75" alt="法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）"></div><p align="center"><em>法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）</em></p>
 
 法国国会在总统大选逼近之际通过2027年国家预算案，这是总统马克龙任期内的最后一份国家预算。
 
@@ -672,9 +712,9 @@
 
 不过，由于其他反对党决定不推翻政府，并强制举行新的选举，四项不信任动议所获支持均未达到法定多数。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e7f32a1e7acfb2cd7c30d48669aeb66394f22860e0e57f65dd078b5861c26e6&q=75" alt="法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑"></div><p align="center"><em>法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e7f32a1e7acfb2cd7c30d48669aeb66394f22860e0e57f65dd078b5861c26e6?w=1200&ssl=1&quality=75" alt="法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑"></div><p align="center"><em>法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3347c74396366500b74f303b679b8938e7794264b76cae2e97d93cf96b4484b9&q=75" alt="法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定"></div><p align="center"><em>法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3347c74396366500b74f303b679b8938e7794264b76cae2e97d93cf96b4484b9?w=1200&ssl=1&quality=75" alt="法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定"></div><p align="center"><em>法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定</em></p>
 
 自12月8日起，勒科尔尼政府共七次援引法国宪法相关条款，绕过国会表决，分批通过两项预算案相关文本。
 
@@ -706,7 +746,7 @@
 
 特朗普：若韩方不承担更多费用 美军就撤出韩国
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F75ce3d22b999e101404914006cf70462898c2b73cc31651cc95abf2a2f2fae5a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（左）举行双边会晤。会晤开始前，特朗普声称华盛顿实际上在为韩国提供“免费军事保护”。 （法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/75ce3d22b999e101404914006cf70462898c2b73cc31651cc95abf2a2f2fae5a?w=1200&ssl=1&quality=75" alt="特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（左）举行双边会晤。会晤开始前，特朗普声称华盛顿实际上在为韩国提供“免费军事保护”。 （法新社）"></div>
 
 特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（左）举行双边会晤。会晤开始前，特朗普声称华盛顿实际上在为韩国提供“免费军事保护”。 （法新社）
 
@@ -722,11 +762,11 @@
 
 美国拟借俄乌和谈限制北约驻军 欧洲进退两难
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc7e9c60be327b18b2514257d781258b25e3b200d8c994f4df99a4985b609b2b1&q=75" alt="美国拟借俄乌和谈限制北约驻军 欧洲进退两难"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7e9c60be327b18b2514257d781258b25e3b200d8c994f4df99a4985b609b2b1?w=1200&ssl=1&quality=75" alt="美国拟借俄乌和谈限制北约驻军 欧洲进退两难"></div>
 
 消息指美陆军部队调往太平洋地区 在欧洲多域作战能力或难维持
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41203f5107eaa4166755d8bdba615621889bd1550135cbfaefff1ba54bf2062e&q=75" alt="消息指美陆军部队调往太平洋地区 在欧洲多域作战能力或难维持"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/41203f5107eaa4166755d8bdba615621889bd1550135cbfaefff1ba54bf2062e?w=1200&ssl=1&quality=75" alt="消息指美陆军部队调往太平洋地区 在欧洲多域作战能力或难维持"></div>
 
 法国政府2027年社保和国家预算案获国会通过
 
@@ -738,7 +778,7 @@
 
 *2026-12-19 07:02｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F239bf77307d54063bad81dd3db2eb259a88ee50fef1ddee6570e5db578cb952e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（未出镜）会晤。特朗普说，希望韩国能与朝鲜对话。 （法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/239bf77307d54063bad81dd3db2eb259a88ee50fef1ddee6570e5db578cb952e?w=1200&ssl=1&quality=75" alt="美国总统特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（未出镜）会晤。特朗普说，希望韩国能与朝鲜对话。 （法新社）"></div>
 
 美国总统特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（未出镜）会晤。特朗普说，希望韩国能与朝鲜对话。 （法新社）
 
@@ -752,7 +792,7 @@
 
 李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc9672a85dc00209599f6f796753177cfc3507f0736535d1adb7b6060cbc1ebd4&q=75" alt="李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c9672a85dc00209599f6f796753177cfc3507f0736535d1adb7b6060cbc1ebd4?w=1200&ssl=1&quality=75" alt="李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措"></div>
 
 金正恩视察核武基地 朝鲜拟进一步强化核力量
 
@@ -772,7 +812,7 @@
 
 *2026-12-19 00:05｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84532f5e31454b3d34ed4924d8a360733a647484cd299e62dc46814018f0c718%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）"></div><p align="center"><em>加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/84532f5e31454b3d34ed4924d8a360733a647484cd299e62dc46814018f0c718?w=1200&ssl=1&quality=75" alt="加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）"></div><p align="center"><em>加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）</em></p>
 
 加拿大最高法院星期五裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。这项裁决料将限制 加拿大 各地警察的执法权力。
 
@@ -784,9 +824,9 @@
 
 法院指出，有关法规赋予警方缺乏明确规范的自由裁量权，使警员在决定截查对象时，可能受到有意识或无意识的种族偏见影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb44f1c74951d64f0c6cc8810c99c6076670b2e4888093fb9f2e31ab492e33da6&q=75" alt="加拿大印度达成贸易协议 逾95%双边贸易将减免关税"></div><p align="center"><em>加拿大印度达成贸易协议 逾95%双边贸易将减免关税</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b44f1c74951d64f0c6cc8810c99c6076670b2e4888093fb9f2e31ab492e33da6?w=1200&ssl=1&quality=75" alt="加拿大印度达成贸易协议 逾95%双边贸易将减免关税"></div><p align="center"><em>加拿大印度达成贸易协议 逾95%双边贸易将减免关税</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F53223c023b031a9014ad3bf018c675dfd11a4b335f65ec244603df5f8d287ca8&q=75" alt="巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普"></div><p align="center"><em>巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/53223c023b031a9014ad3bf018c675dfd11a4b335f65ec244603df5f8d287ca8?w=1200&ssl=1&quality=75" alt="巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普"></div><p align="center"><em>巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普</em></p>
 
 法院也指出，有关法规对道路安全的益处有限且未经证实，却严重伤害黑人群体，并削弱加拿大社会的凝聚力。
 
@@ -806,7 +846,7 @@
 
 *2026-12-18 23:58｜海珂娴*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F672cafc1e8caee97dd47737b47a96a9dfd4f2be6115fa4af9a8b475c39d38bf1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）"></div><p align="center"><em>举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/672cafc1e8caee97dd47737b47a96a9dfd4f2be6115fa4af9a8b475c39d38bf1?w=1200&ssl=1&quality=75" alt="举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）"></div><p align="center"><em>举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）</em></p>
 
 （纽约综合电）在美国纽约地铁站遭围殴身亡的中国厨师梁杰财星期五（12月18日）举行葬礼仪式，前去吊唁的人在殡仪馆外排起了长龙。
 
@@ -818,9 +858,9 @@
 
 梁杰财遇害案 在美中两国 掀起谴责歧视亚裔的政治风暴 ，但他的家属希望葬礼能够平静进行，请求吊唁者保持庄重、肃穆的氛围，避免携带政治横幅或写有特定政治人物姓名的标语牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61067a8f7101d08528657bbac8e89a8119000df884700339df63deecba0a2e84&q=75" alt="姚占新：美国华人的个人成功如何转化为公共力量？"></div><p align="center"><em>姚占新：美国华人的个人成功如何转化为公共力量？</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/61067a8f7101d08528657bbac8e89a8119000df884700339df63deecba0a2e84?w=1200&ssl=1&quality=75" alt="姚占新：美国华人的个人成功如何转化为公共力量？"></div><p align="center"><em>姚占新：美国华人的个人成功如何转化为公共力量？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F268633f166b53b5f0656354487148459f80f23ef54c397a71bc441fbe9c88964&q=75" alt="纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默"></div><p align="center"><em>纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/268633f166b53b5f0656354487148459f80f23ef54c397a71bc441fbe9c88964?w=1200&ssl=1&quality=75" alt="纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默"></div><p align="center"><em>纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默</em></p>
 
 葬礼主要出席者包括梁杰财的前妻、儿子、母亲、堂亲，以及居住在委内瑞拉的兄姐；美国恩平同乡会的许多老乡也到场吊唁。
 
@@ -838,7 +878,7 @@
 
 *2026-12-18 23:34｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab197643fa09fd5043802913da0e770bb6668d23f87ad2a5d522b56dbbb15a82%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）"></div><p align="center"><em>10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab197643fa09fd5043802913da0e770bb6668d23f87ad2a5d522b56dbbb15a82?w=1200&ssl=1&quality=75" alt="10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）"></div><p align="center"><em>10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）</em></p>
 
 法国 社会动荡导致不少富裕游客取消行程，巴黎高档酒店纷纷在圣诞佳节降价揽客，也使原本面对销售疲软困境的奢侈品业雪上加霜。
 
@@ -850,9 +890,9 @@
 
 法国10月爆发数十年来最严重的城市骚乱 ，相关画面传遍全球，多家酒店自那以来陆续接到取消预订的通知。法国酒店业协会指出，取消行程的游客主要来自美国、巴西及亚洲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe91872f6446bbb37ac17610dd3eabe5d97f811ebe662140e7bb72c22a499b3aa&q=75" alt="法国考虑提前举行明年总统选举"></div><p align="center"><em>法国考虑提前举行明年总统选举</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e91872f6446bbb37ac17610dd3eabe5d97f811ebe662140e7bb72c22a499b3aa?w=1200&ssl=1&quality=75" alt="法国考虑提前举行明年总统选举"></div><p align="center"><em>法国考虑提前举行明年总统选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7db52b3a9c9cf98608e8b438345d7889d65d95b28f0ad11f538c906ffb0fc0bf&q=75" alt="被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会"></div><p align="center"><em>被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7db52b3a9c9cf98608e8b438345d7889d65d95b28f0ad11f538c906ffb0fc0bf?w=1200&ssl=1&quality=75" alt="被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会"></div><p align="center"><em>被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会</em></p>
 
 巴黎一家高端旅游公司的负责人说：“有客户10月17日抵达机场后，从手机上看到当地发生的情况，随即掉头离开。”
 
@@ -866,7 +906,7 @@
 
 *2026-12-18 23:24｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F69604f15bc87b457f04d3f8c5ae432666f3bbd875cc72c11bf67a493fa4eed16%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）"></div><p align="center"><em>一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/69604f15bc87b457f04d3f8c5ae432666f3bbd875cc72c11bf67a493fa4eed16?w=1200&ssl=1&quality=75" alt="一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）"></div><p align="center"><em>一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）</em></p>
 
 一艘载有49名非洲移民的橡皮艇在 意大利 南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙、两人失踪，另有32人生还。
 
@@ -878,7 +918,7 @@
 
 海岸警卫队说，部分移民在橡皮艇触礁后自行上岸，警方于当地时间星期五凌晨零时50分左右发现他们。据幸存者透露，其中一名移民在渡海途中落水。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8197cc74603117216cb258f8badc021fb1b9366359780a5be1ebaa0940c83116&q=75" alt="美科技巨头大举发债 意大利忧AI泡沫波及欧洲"></div><p align="center"><em>美科技巨头大举发债 意大利忧AI泡沫波及欧洲</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8197cc74603117216cb258f8badc021fb1b9366359780a5be1ebaa0940c83116?w=1200&ssl=1&quality=75" alt="美科技巨头大举发债 意大利忧AI泡沫波及欧洲"></div><p align="center"><em>美科技巨头大举发债 意大利忧AI泡沫波及欧洲</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3&q=75" alt="意大利通过新法 禁13岁以下儿童用社媒"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
 
@@ -898,7 +938,7 @@
 
 *2026-12-18 22:41｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36c8f6275ab2d730a7f444b6b79270867f9cbc26882f04dfc58c1160b8e09d98%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）"></div><p align="center"><em>12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/36c8f6275ab2d730a7f444b6b79270867f9cbc26882f04dfc58c1160b8e09d98?w=1200&ssl=1&quality=75" alt="12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）"></div><p align="center"><em>12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）</em></p>
 
 以色列新任总理 艾森科特 说，经过三年激烈战争，以色列仍未实现瓦解哈马斯的目标，以军将在加沙地带驻扎很长一段时间，在可预见的未来不会撤军。
 
@@ -910,33 +950,15 @@
 
 艾森科特政府主张加强与美国合作，落实美国总统特朗普去年9月提出的加沙和平计划。根据这项计划，以色列将随着哈马斯解除武装而逐步撤军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe732925b80e4b37d8c6ad3454fa3df6717b0363031e32af45e0bdf5b7e863676&q=75" alt="艾森科特上任首日誓言加强以色列军队建设"></div><p align="center"><em>艾森科特上任首日誓言加强以色列军队建设</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e732925b80e4b37d8c6ad3454fa3df6717b0363031e32af45e0bdf5b7e863676?w=1200&ssl=1&quality=75" alt="艾森科特上任首日誓言加强以色列军队建设"></div><p align="center"><em>艾森科特上任首日誓言加强以色列军队建设</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62b6ca8a20eee2a0040f6cd8115ac4b290e429c6ac311e4f25ba17b72852f86a&q=75" alt="以色列新总理艾森科特下周赴美会晤特朗普"></div><p align="center"><em>以色列新总理艾森科特下周赴美会晤特朗普</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/62b6ca8a20eee2a0040f6cd8115ac4b290e429c6ac311e4f25ba17b72852f86a?w=1200&ssl=1&quality=75" alt="以色列新总理艾森科特下周赴美会晤特朗普"></div><p align="center"><em>以色列新总理艾森科特下周赴美会晤特朗普</em></p>
 
 艾森科特强调，他对哈马斯“不抱任何幻想”，并重申在18个月内彻底瓦解哈马斯实力的目标。
 
 他说：“我们不会接受任何低于这一目标的结果……我们的承诺，包括我个人的承诺，都是明确无疑的，我们不会在这个问题上妥协。”
 
 標籤：以色列、以哈冲突、艾森科特、加沙
-
-
----
-### 日本修订安保三文件 提高军费强化反击与无人机战力
-
-*2026-12-18 22:18｜符祝慧*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6785446bb330c667cb6ad0827fbaf70522e567ec896f707a37deabb62e17d59d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）"></div><p align="center"><em>日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）</em></p>
-
-日本 政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件，未来五年军事总支出将提高至66.3万亿日元（约5300亿新元），较2022年的计划增加54%。这是为了推动尖端军事技术研发和更新军备，全面提升防卫能力。文件也提出研究引进核动力潜艇，争取在2027财政年内得出结论。
-
-日本首相 高市早苗 在记者会上说，日本周边安全环境日益复杂严峻，政府在持续通过外交维护和平与稳定的同时，也必须加强防卫力量，保护国民及领土、领海和领空。 新修订的“安全保障相关三文件”（简称“安保三文件”）将增强以反击能力为核心的威慑力，包括增加远程导弹储备、延长导弹射程，以及建造搭载垂直发射系统（VLS）的常规动力潜艇，将导弹发射阵地扩展至水下。 安保三文件也将大规模运用无人机列为重点建设的四大能力之一，计划投入约4万亿日元，建立以无人化和减少人力需求为核心的新型防卫体制。此外，日本首次制定“防卫产业基础战略”，将发展防卫产业列为强化防卫力量的重要一环。 日本安保三文件每五年修订一次，上次是在2022年，原定2027年才进行下一轮修订；这次提前修订是高市上台后作出的决定。日本政府说，日元贬值和物价上涨导致原先规划的防卫预算可能不足以应对周边安全局势恶化。 新文件继续将中国描述为“前所未有的最大战略挑战”，称朝鲜持续发展核武与导弹构成“更为重大且紧迫的威胁”。文件也指出，俄罗斯与中国和朝鲜加强合作，引发日本“严重的安全关切”。 《每日新闻》报道，文件也强调加强“太平洋防卫”，计划在太平洋监控薄弱地区部署机动式预警管制雷达和无人机，以应对包括中国航空母舰在内的军事活动。不过，文件最终没有采纳执政党联盟日本维新会提出、将中国定位为“严重威胁”的措辞，反映日本政府对中日关系进一步恶化有所顾虑。 在核政策方面，日本继续坚持“无核三原则”，没有把允许核武器运入日本的例外情况明确写入条文。不过，文件提出研究引进核动力潜艇。高市说，政府将在2028年3月前决定是否拥有核动力潜艇。 长崎原子弹受害者团体代表川副忠子对此表示担忧。她指出：“拥有核动力潜艇就等同于拥有核力量，这与《不扩散核武器条约》相抵触，我们坚决反对。” 首相官邸外也有民众示威，有示威者高举写上“这是要准备打仗了吗？”和“不需要核动力潜艇”等标语的牌子。一名示威者说：“与其扩军，不如通过外交谈判维护安全，这才是更具成本效益的做法。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9b3ef2c1f21714a260448f59212db465b63419488edccd9af9b7bb22d656725&q=75" alt="高市赴美前夕军费增至66万亿日元 为访美送大礼"></div><p align="center"><em>高市赴美前夕军费增至66万亿日元 为访美送大礼</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ccb26794a2685708463ea5735b1517df0d4437f45cc4b0173a4392904a0d01a&q=75" alt="日本料通过新版安保三文件 环时警告迈向“新型军国主义”"></div><p align="center"><em>日本料通过新版安保三文件 环时警告迈向“新型军国主义”</em></p>
-
-標籤：日本、高市早苗、军事、中日关系
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T00:42:52+00:00</updated>
+  <updated>2026-12-19T01:33:51+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,76 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/exhibition-tells-story-of-the-trans-australian-railway/107511606</id>
+    <title>Building the railway that linked WA to the nation</title>
+    <updated>2026-12-19T01:33:51+00:00</updated>
+    <author>
+      <name>Emma Wynne</name>
+    </author>
+    <content type="html"><![CDATA[<p>An archival exhibition tells the story of how a landmark infrastructure project built with the aid of camels brought Australia together after federation.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/exhibition-tells-story-of-the-trans-australian-railway/107511606"/>
+    <summary>An archival exhibition tells the story of how a landmark infrastructure project built with the aid of camels brought Australia together after federation.</summary>
+    <category term="History"/>
+    <category term="Regional Communities"/>
+    <category term="Trains"/>
+    <published>2026-12-19T01:33:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/coalition-states-urged-not-play-politics-antisemitism/107519742</id>
+    <title>Labor MPs urge rivals not to play politics with antisemitism royal commission</title>
+    <updated>2026-12-19T01:09:22+00:00</updated>
+    <author>
+      <name>Jake Evans</name>
+    </author>
+    <content type="html"><![CDATA[<p>Labor MPs urge their political rivals not to play politics with the findings of the Royal Commission on Antisemitism and Social Cohesion after it endorsed several policies previously opposed by the Coalition and state governments.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/coalition-states-urged-not-play-politics-antisemitism/107519742"/>
+    <summary>Labor MPs urge their political rivals not to play politics with the findings of the Royal Commission on Antisemitism and Social Cohesion after it endorsed several policies previously opposed by the Coalition and state governments.</summary>
+    <category term="Royal Commissions"/>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="Federal Parliament"/>
+    <category term="Terrorism"/>
+    <category term="Security Intelligence"/>
+    <category term="Gun Control"/>
+    <category term="Social Media"/>
+    <published>2026-12-19T01:09:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/neglected-dog-gabby-recovers-after-rspca-finds-loving-family/107502818</id>
+    <title>Saving Gabby 'the most rewarding thing' for new owner</title>
+    <updated>2026-12-19T01:02:05+00:00</updated>
+    <author>
+      <name>Briana Fiore</name>
+    </author>
+    <content type="html"><![CDATA[<p>Gabby was severely emaciated but has found a new home via the RSPCA, with the charity predicting a rise in animals being surrendered due to cost-of-living pressures.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/neglected-dog-gabby-recovers-after-rspca-finds-loving-family/107502818"/>
+    <summary>Gabby was severely emaciated but has found a new home via the RSPCA, with the charity predicting a rise in animals being surrendered due to cost-of-living pressures.</summary>
+    <category term="Animal Cruelty"/>
+    <category term="Dogs"/>
+    <category term="Pets"/>
+    <published>2026-12-19T01:02:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/queensland-boy-13-confined-sexual-assualt-public-safety-concerns/107503976</id>
+    <title>Tribunal rules 13-year-old's confinement justified over safety concerns</title>
+    <updated>2026-12-19T00:58:17+00:00</updated>
+    <author>
+      <name>Christopher Testa</name>
+    </author>
+    <content type="html"><![CDATA[<p>A tribunal has upheld the Queensland child safety department's decision to keep a teenage boy in "restrictive" confinement in his care home because of concerns that he would commit sexual assaults, run onto train tracks or be shot by police.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/queensland-boy-13-confined-sexual-assualt-public-safety-concerns/107503976"/>
+    <summary>A tribunal has upheld the Queensland child safety department's decision to keep a teenage boy in "restrictive" confinement in his care home because of concerns that he would commit sexual assaults, run onto train tracks or be shot by police.</summary>
+    <category term="Courts"/>
+    <category term="Children"/>
+    <category term="Child Abuse"/>
+    <category term="Child Sexual Abuse"/>
+    <published>2026-12-19T00:58:17+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/us-soldier-guilty-of-wire-fraud-after-nicolas-maduro-bet/107519678</id>
     <title>US soldier who won bet on Nicolás Maduro removal found guilty of wire fraud</title>
@@ -24,7 +94,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/inquest-truck-driver-fatal-pedestrian-strike-stuart-highway-nt/107509130</id>
-    <title>Police tell court of truck driver's failure to stop after fatal hit-and-run</title>
+    <title>Police disappointed truck driver wasn't charged for fatal 'hit-and-run'</title>
     <updated>2026-12-19T00:31:42+00:00</updated>
     <author>
       <name>James Elton</name>
@@ -40,15 +110,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736</id>
-    <title>Live: Head eyeing another Adelaide Oval ton as Aussies resume on day three</title>
+    <title>Live: Head delights home crowd with another Adelaide Oval ton</title>
     <updated>2026-12-19T00:07:50+00:00</updated>
     <author>
       <name>Chris De Silva, Dean Bilton, and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Travis Head and Steve Smith resume on day three, hoping to push Australia towards New Zealand's first-innings score of 384. Follow live.
+    <content type="html"><![CDATA[<p>Local boy Travis Head has passed three figures at Adelaide Oval for the fifth Test in a row, with Australia having made a positive start to day three. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736"/>
-    <summary>Travis Head and Steve Smith resume on day three, hoping to push Australia towards New Zealand's first-innings score of 384. Follow live.</summary>
+    <summary>Local boy Travis Head has passed three figures at Adelaide Oval for the fifth Test in a row, with Australia having made a positive start to day three. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-19T00:07:50+00:00</published>
@@ -91,6 +161,8 @@
     <link href="https://www.abc.net.au/news/2026-12-19/australia-queensland-texas-data-centre-lessons/107516102"/>
     <summary>The deep south in the United States and rural Queensland have a lot in common, including becoming sought-after destinations for data centre developers.</summary>
     <category term="Data Centres"/>
+    <category term="Agriculture"/>
+    <category term="Regional Development and Planning"/>
     <published>2026-12-18T23:31:44+00:00</published>
   </entry>
   <entry>
@@ -122,15 +194,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640</id>
-    <title>Kmart becomes latest to reveal customer data breach via third party</title>
+    <title>Kmart, Officeworks latest to reveal customer data breach via third party</title>
     <updated>2026-12-18T22:35:45+00:00</updated>
     <author>
       <name>Brianna Morris-Grant</name>
     </author>
-    <content type="html"><![CDATA[<p>The retail giant issues a notice to customers confirming their data has been accessed following a cybersecurity breach at third-party provider Yotpo.
+    <content type="html"><![CDATA[<p>Retail giants Kmart and Officeworks issue a notice to customers confirming their data has been accessed following cybersecurity breaches at third-party providers.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"/>
-    <summary>The retail giant issues a notice to customers confirming their data has been accessed following a cybersecurity breach at third-party provider Yotpo.</summary>
+    <summary>Retail giants Kmart and Officeworks issue a notice to customers confirming their data has been accessed following cybersecurity breaches at third-party providers.</summary>
     <category term="Cyber Security"/>
     <category term="Business, Economics and Finance"/>
     <category term="Consumer Protection"/>
@@ -320,64 +392,5 @@
     <summary>A proposal to rename K'gari may have exposed a Queensland LNP government keen to head off One Nation, writes Alex Brewster.</summary>
     <category term="State and Territory Government"/>
     <published>2026-12-18T21:06:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/rampant-cost-of-living-creating-higher-demand-for-act-charities/107484644</id>
-    <title>Canberrans can't afford to donate their normal contributions this festive season</title>
-    <updated>2026-12-18T21:06:31+00:00</updated>
-    <author>
-      <name>Annabel Whitehouse</name>
-    </author>
-    <content type="html"><![CDATA[<p>With soaring cost of living engulfing the ACT, many charities are struggling to meet the demand of those in need during the holidays, but insist Canberrans are still being generous this festive season.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/rampant-cost-of-living-creating-higher-demand-for-act-charities/107484644"/>
-    <summary>With soaring cost of living engulfing the ACT, many charities are struggling to meet the demand of those in need during the holidays, but insist Canberrans are still being generous this festive season.</summary>
-    <category term="Charities"/>
-    <category term="Cost of Living"/>
-    <category term="Christmas"/>
-    <published>2026-12-18T21:06:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/cleanaway-rubbish-strike-to-hit-bin-collections/107372064</id>
-    <title>Rubbish strike to hit bin collections across Victoria ahead of Christmas</title>
-    <updated>2026-12-18T20:59:42+00:00</updated>
-    <author>
-      <name>Danielle Pope</name>
-    </author>
-    <content type="html"><![CDATA[<p>Hundreds of Cleanaway workers are expected to walk off the job on Monday morning, throwing bin collection into chaos.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/cleanaway-rubbish-strike-to-hit-bin-collections/107372064"/>
-    <summary>Hundreds of Cleanaway workers are expected to walk off the job on Monday morning, throwing bin collection into chaos.</summary>
-    <category term="Industrial Relations"/>
-    <category term="Wages and Benefits"/>
-    <category term="Recycling and Waste Management"/>
-    <category term="Unions"/>
-    <published>2026-12-18T20:59:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/murder-sentence-as-pressure-mounts-for-critical-incident-answers/107484040</id>
-    <title>Murdered NSW woman's loved ones question slow police response</title>
-    <updated>2026-12-18T20:30:00+00:00</updated>
-    <author>
-      <name>Hannah Ross</name>
-    </author>
-    <content type="html"><![CDATA[<p>A victim's grieving family cannot help but dwell on whether "things could have been different" if police had responded sooner.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/murder-sentence-as-pressure-mounts-for-critical-incident-answers/107484040"/>
-    <summary>A victim's grieving family cannot help but dwell on whether "things could have been different" if police had responded sooner.</summary>
-    <category term="Courts"/>
-    <published>2026-12-18T20:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/australia-sri-lanka-odi-rained-out-medical-emergency/107519542</id>
-    <title>Australia and Sri Lanka medicos help collapsed groundskeeper at rained-out ODI</title>
-    <updated>2026-12-18T20:14:22+00:00</updated>
-    <content type="html"><![CDATA[<p>A member of the ground staff in Dambulla is assisted by Australia and Sri Lanka team staff after collapsing on the field during a rained-out second ODI.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/australia-sri-lanka-odi-rained-out-medical-emergency/107519542"/>
-    <summary>A member of the ground staff in Dambulla is assisted by Australia and Sri Lanka team staff after collapsing on the field during a rained-out second ODI.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-18T20:14:22+00:00</published>
   </entry>
 </feed>

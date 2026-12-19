@@ -1,14 +1,14 @@
-### 譚偉文: 經屋置換制度明年啟動立法
+### 黃色低溫提示生效  今晚降至11℃
 
-*2026-12-18 11:57｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-19 08:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F55f2dd18566c3394da5d10ce7503f330.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4be664507eb81c9d19085186d3a33c89.jpg?w=1200&ssl=1&quality=75"></div>
 
-(澳門電台消息) 運輸工務司司長譚偉文預計，明年(2027年)啟動修改經屋法立法程序，引入經屋置換制度，根據公開諮詢意見制定具體實施方案，明確經屋置換資格、定價計算方式和置換限制等關鍵安排。政府會廣泛聽取社會意見，草擬法案文本提交立法會，期望透過建立有序的置換制度，改善現有經屋家庭的居住環境。
+(澳門電台消息) 黃色低溫提示現正生效，氣象局預料未來數日持續寒冷，呼籲市民適當添衣，注意保暖。
 
-譚偉文接受澳廣視專訪時提到，A3橋預計明年上半年開通，屆時會連通港珠澳大橋澳門口岸人工島、新城A區、澳門大橋和友誼大馬路等一帶交通，便利居民跨區出行；而路環西側防洪(潮)排澇項目首期圍堰和涉水工程亦預計明年完工。
+氣象局稱，位於廣東的冷鋒逐漸向南移動，本澳今日 (19日) 日間雨勢頻密，氣溫顯著下降，今晚降至最低約 11℃，明日回歸紀念日將受冬季季風影響，天氣寒冷，早上氣溫進一步降至 8℃左右，天色明顯好轉。展望下週中期氣溫略為回升，雲量逐漸增多。 (何嘉敏 歐婉姍)
 
-軌道建設方面，譚偉文形容，輕軌東線是完善城市交通系統的重點項目，目前整體工程已完成逾 6成，其中全長 3公里的東線跨海隧道已經順利貫通，較預期提早 37天，為實現 2029年下半年通車奠定穩固基礎；公共建設局會繼續嚴格監督工程的質量和進展，按部就班完成餘下的土建、行車系統安裝和測試工作。(譚偉浩 黃翠婷)
+音頻: 氣象局氣象高級技術員勞美明講述天氣
 
 
 ---
@@ -38,21 +38,7 @@
 
 俄羅斯副總理胡斯努林當地週五 (18日) 受訪時表示，經檢查橋樑沒有重大損毀，雖然存在風險，相信仍能正常通行。克里姆林宮發言人佩斯科夫稱，大橋修復工作會盡快完成，向克里米亞運送燃料及食品的替代路線如常運作。
 
-另一方面，俄烏雙方將於當地下週四 (24日) 至明年 (2027年) 1月 8日期間，分三次各實施為期 48小時的停火。烏克蘭總統澤連斯基表示，已促請美國總統特朗普把聖誕及新年假期的停火延長至 1月 8日之後，但沒有透露特朗普的回應。他並建議節日後在阿聯酋首都阿布扎比舉行新一輪烏美俄三方會談。 (歐婉姍 何嘉敏)
-
-
----
-### 黃色低溫提示生效  今晚降至11℃
-
-*2026-12-19 08:32｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4be664507eb81c9d19085186d3a33c89.jpg&q=75"></div>
-
-(澳門電台消息) 黃色低溫提示現正生效，氣象局預料未來數日持續寒冷，呼籲市民適當添衣，注意保暖。
-
-氣象局稱，位於廣東的冷鋒逐漸向南移動，本澳今日 (19日) 日間雨勢頻密，氣溫顯著下降，今晚降至最低約 11℃，明日回歸紀念日將受冬季季風影響，天氣寒冷，早上氣溫進一步降至 8℃左右，天色明顯好轉。展望下週中期氣溫略為回升，雲量逐漸增多。 (何嘉敏 歐婉姍)
-
-音頻: 氣象局氣象高級技術員勞美明講述天氣
+另一方面，俄烏雙方將於下週四至明年 (2027年) 1月 8日期間，分三次各實施為期 48小時的停火。烏克蘭總統澤連斯基表示，已促請美國總統特朗普協助延長停火期限，但沒有透露對方的回應。他並建議節日後在阿聯酋首都阿布扎比舉行新一輪烏美俄三方會談。 (歐婉姍 何嘉敏)
 
 
 ---
@@ -76,11 +62,11 @@
 
 *2026-12-19 07:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2deb98c458c3fb0347a1e7a541ff947e.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2deb98c458c3fb0347a1e7a541ff947e.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F369883bbfc7b4331c398de7495446502.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/369883bbfc7b4331c398de7495446502.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fed098eea1fa6d5edb26c3b408b874989.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ed098eea1fa6d5edb26c3b408b874989.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 中國公民梁杰財在美國紐約市地鐵站遇襲身亡，親屬在布魯克林區的殯儀館舉辦喪禮，並開放公眾弔唁，靈柩隨後移送至公墓安葬。
 
@@ -94,7 +80,7 @@
 
 *2026-12-19 06:11｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F937b0fb1a9205fda1a56e4e820748763.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/937b0fb1a9205fda1a56e4e820748763.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 馬六甲街有地鋪起火冒煙，消防懷疑拖把電線短路引致，沒人受傷或疏散。
 
@@ -106,7 +92,7 @@
 
 *2026-12-18 23:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fce3855e1051e50823d4b0f34e4c632c9.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ce3855e1051e50823d4b0f34e4c632c9.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 外交部發言人就日本政府通過新版“安保三文件”答記者問，指出日本將防衛費增幅提到戰後最高，強化進攻性軍事力量，以“安保”為幌子擴軍備武，嚴重背離日方承諾的“專守防衛”原則，嚴重違背日方應遵守的國際義務，嚴重挑戰戰後國際秩序，嚴重威脅地區和平穩定。相關文件還罔顧事實，炒作所謂“中國威脅”，妄稱中國為“最大戰略挑戰”，中方強烈不滿、堅決反對，已向日方提出嚴正交涉。
 
@@ -228,13 +214,13 @@
 
 *2026-12-18 23:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3239846d3b0bafd2238500960c496b72.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3239846d3b0bafd2238500960c496b72.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe94df3fd90144b81c1e9112657d578ee.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e94df3fd90144b81c1e9112657d578ee.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb8d3bbebca5fc8039f0bebbd3b8862fc.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b8d3bbebca5fc8039f0bebbd3b8862fc.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F31855f40f698eef3c12d5dc7beafdf25.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/31855f40f698eef3c12d5dc7beafdf25.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 澳門原創劇場 《崗頂望角》舉行開幕儀式及專場首演。
 
@@ -248,7 +234,7 @@
 
 *2026-12-18 22:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F603e12857795d8aaffba94396af4d7b0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/603e12857795d8aaffba94396af4d7b0.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 湖南省政協原副主席張灼華嚴重職務違法被開除公職。經國家監委調查，張灼華政治意識淡漠，違反政治要求，不落實“黨委領導下的校長負責制”，造成惡劣影響；違反中央八項規定精神，違規收受禮品、禮金，接受可能影響公正行使公權力的宴請和旅遊活動安排，違規佔用公務用車；違反組織要求，請托他人為其獲取學術稱號提供幫助，違規引進任用高校人才，在幹部選拔任用、職工錄用等工作中違規為他人謀取利益；違反廉潔要求，利用職權為親友謀利，違規參與營利性活動，搞權色、錢色交易；騙取公款佔為己有；搞權錢交易，利用職務便利為他人在工程承攬、設備採購等方面謀利，並非法收受鉅額財物。
 
@@ -260,13 +246,13 @@
 
 *2026-12-18 22:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd248ff0efc281067879f50cc65b719b3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d248ff0efc281067879f50cc65b719b3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fafc3a688d130a9061632a7eb1377da6f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/afc3a688d130a9061632a7eb1377da6f.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe8ec9c9b37b5c28671329bc39a0e123f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e8ec9c9b37b5c28671329bc39a0e123f.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F04cba34f2f656235fa43dea39a809a5a.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/04cba34f2f656235fa43dea39a809a5a.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 臨近聖誕節及元旦等假期，本澳將陸續舉辦多項大型慶祝活動。治安警預計，大批市民及旅客將在各區參與活動，當局已預先開展風險評估工作，並制訂相應警務部署，維護節慶期間市面治安平穩及口岸通關暢順。
 
@@ -280,7 +266,7 @@
 
 *2026-12-18 21:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0ef2b43b3cae133e48091b616c555a42.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0ef2b43b3cae133e48091b616c555a42.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 漁翁街大水塘水廠附近傍晚有水管爆漏，自來水公司表示，已即時派員到場緊急處理，目前止漏工作已基本完成，期間用戶供水不受影響。
 
@@ -292,7 +278,7 @@
 
 *2026-12-18 21:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F84776147b0b34251e9d49e062ef21535.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/84776147b0b34251e9d49e062ef21535.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 日本北海道以東海域發生7.2級地震，震源深度 40公里。
 
@@ -306,25 +292,25 @@
 
 *2026-12-18 21:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F36559acc417dd90a285365bc74a680fc.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/36559acc417dd90a285365bc74a680fc.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F508c761f85c06a2e818356b14ab2370d.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/508c761f85c06a2e818356b14ab2370d.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe0292db7694de7798698144b0949fde4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e0292db7694de7798698144b0949fde4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F116d004694438d1e3a650c188d2b0e4c.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/116d004694438d1e3a650c188d2b0e4c.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F54b510e2a097d9a321a9524e11ea9fda.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/54b510e2a097d9a321a9524e11ea9fda.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0115ac5ad0533a48460870e6a5935088.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0115ac5ad0533a48460870e6a5935088.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7b8519c6b1405512e5e9ee28de631f2f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7b8519c6b1405512e5e9ee28de631f2f.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2078aea80676e59fe5f2332d607493bd.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2078aea80676e59fe5f2332d607493bd.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3437a2f1a0077d587da7e0ca3c9d9d49.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3437a2f1a0077d587da7e0ca3c9d9d49.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F28734b1cdc92367d5530501ea93f17ac.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/28734b1cdc92367d5530501ea93f17ac.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 澳門中華文化藝術發展協會主辦，澳門廣播電視股份有限公司媒體支持的第 5屆“金蓮花開”澳門原創音樂會，在澳門綜藝二館舉行，今屆以 “五載蓮綻・經典留韻・原創和鳴”為主題，分為 3大篇章，帶來 20多首音樂作品。
 
@@ -340,7 +326,7 @@
 
 *2026-12-18 21:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff4e8373aaad1e7871f3aad8efd4de8c8.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f4e8373aaad1e7871f3aad8efd4de8c8.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國務院總理李強主持召開國務院常務會議。會議指出，近期部分地方遭遇大範圍雨雪冰凍天氣，對群眾生產生活造成影響，要高度重視防災減災救災工作，加強動態監測和預警，做好值班值守和應急準備，一旦發生災情迅速反應、及時處置，保障交通暢通、電力穩定運行和重要物資供應。
 
@@ -354,7 +340,7 @@
 
 *2026-12-18 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2a0e30709880cbb406e652966d0e71cb.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2a0e30709880cbb406e652966d0e71cb.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台專稿) 1隻於元代景德鎮製造瓷碗，藏於西藏近 700年，西藏博物館的１名策展人指，這件珍品不僅是多民族文化交融的實物見證，更打破了外界對官窯賞賜屬於文化同化的誤解。請點擊收聽鄭婉英報道。
 
@@ -364,7 +350,7 @@
 
 *2026-12-18 20:07｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F401644a175294e8b8d10d87ab9b845f3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/401644a175294e8b8d10d87ab9b845f3.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 俄羅斯總統普京簽署總統令，將俄羅斯武裝力量編制員額確定為 244.383萬名，其中現役軍人 155.27萬名。
 
@@ -376,13 +362,13 @@
 
 *2026-12-18 20:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a1651a174528168c1186df5d4030ddf.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a1651a174528168c1186df5d4030ddf.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb3d729446f949ca2a0205d390dde8d8e.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b3d729446f949ca2a0205d390dde8d8e.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3374582944f08f733ae52625e53b488b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3374582944f08f733ae52625e53b488b.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F744e3be3ceed07837d48bfa3a91af1a0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/744e3be3ceed07837d48bfa3a91af1a0.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) “2026年國際醫院認證與質量安全發展大會”在海南舉行，澳門山頂醫院 2項質量改進成果入選“2026年CIHA持續改進最佳實踐項目”，分別是“輸血服務的優化”和“基於PDCA循環的危急值閉環管理體系建設與資訊化改進實踐”。
 
@@ -396,7 +382,7 @@
 
 *2026-12-18 19:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffba25af56a23c7003f4d71c954612730.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fba25af56a23c7003f4d71c954612730.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 伊朗外交部長阿拉格齊表示，在伊方訴求得到滿足前，霍爾木茲海峽不會重新開放。
 
@@ -410,7 +396,7 @@
 
 *2026-12-18 19:07｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5e12d66dc55b0554755c0f7a17c27564.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5e12d66dc55b0554755c0f7a17c27564.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 漁翁街大水塘水廠附近有大量水湧出地面。交通事務局稱，現場實施有限度通車。
 
@@ -680,7 +666,7 @@
 
 *2026-12-18 17:42｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe9011fc1d69c7331db127801ee718b79.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e9011fc1d69c7331db127801ee718b79.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 行政長官岑浩輝在中共二十屆五中全會精神宣講會上指出，深化公共行政改革，切實提升依法治理效能。
 
@@ -694,21 +680,21 @@
 
 *2026-12-18 17:33｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb21e3382f167efbf6669994e2a2f971e.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b21e3382f167efbf6669994e2a2f971e.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F72c87f07c65b1b687e0af48fb5209c11.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/72c87f07c65b1b687e0af48fb5209c11.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9eadc1a3247d10bf5d418aa31889642d.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9eadc1a3247d10bf5d418aa31889642d.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F156d000b22541400a789c050083ca998.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/156d000b22541400a789c050083ca998.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd414a33d2bfa192d8515eb3b059b4954.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d414a33d2bfa192d8515eb3b059b4954.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8949f5c1c34804a338aeaa39e74a2774.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8949f5c1c34804a338aeaa39e74a2774.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc0346ff9e80369f3701ed2ac8c49b5e4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c0346ff9e80369f3701ed2ac8c49b5e4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9f46b817edb4a6ad8e8d6fac26f593a6.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9f46b817edb4a6ad8e8d6fac26f593a6.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 街總片區發展中心舉辦展覽，即日 (18日)起在媽閣塘片區展出 1輛已退役的新福利平治 O814巴士，以日常詩意、交匯旅程及城市聲音 3個主題，回顧澳門公共交通的演變，以及巴士與日常生活的密切關係。展期計劃約半年。
 
@@ -722,7 +708,7 @@
 
 *2026-12-18 17:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F984ce9e5baa83bf9a1af75e9d8532bf8.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/984ce9e5baa83bf9a1af75e9d8532bf8.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 1名男初中生潛入學生辦公室先後盜取合共 32,900元現金，被判加重盜竊罪罪成，判處 1年 6個月徒刑，緩刑 3年，期間須接受社工跟進。
 
@@ -736,7 +722,7 @@
 
 *2026-12-18 17:17｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F647dbfde1747348ae769404541846c6a.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/647dbfde1747348ae769404541846c6a.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 內地男子涉嫌盜竊同住男子 1隻價值約 15萬元人民幣的手表，並在皇朝區押店典當變現，案件移送檢察院偵辦。
 
@@ -748,10 +734,22 @@
 
 *2026-12-18 17:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Febb906a27d656556b0c420fd76e3a797.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ebb906a27d656556b0c420fd76e3a797.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 治安警揭發假結婚案，拘捕 2名男女。涉案本澳女子懷疑被男方電話恐嚇，報警求助而揭發案件。
 
 治安警稱，涉案女子上月 (11月)報案，聲稱因拒絕簽署內地“丈夫”的申請來澳定居文件，遭對方電話恐嚇。警方調查後發現，2人於 2022年在內地登記結婚，涉案男子因而取得探親簽注，並來澳工作，但雙方婚後甚少來往；2人又協議，涉案男子每月支付 3,000至 4,000元作報酬，累計已支付 18萬元，但上月 (11月)起涉案男子拒絕支付相關費用。
 
 治安警表示，相關人士承認假結婚，案件移送檢察院偵辦。(陳依琳 林智文)
+
+
+---
+### 初級法院依法接納國安首案上訴 案件將上呈中級法院
+
+*2026-12-18 17:02｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2894823e727c657828bd9b250f0e5ee7.jpg&q=75"></div>
+
+(澳門電台消息) 初級法院表示，關於嫌犯區錦新被起訴觸犯國安法等犯罪的案件，初級法院刑事法庭已於 11月 6日作出一審有罪裁判。檢察院及嫌犯區錦新分別就相關裁決向初級法院提起上訴。
+
+初級法院案件主理法官已依法作出批示，接納雙方提出的上訴並將卷宗上呈中級法院。

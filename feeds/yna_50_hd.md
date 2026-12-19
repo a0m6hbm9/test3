@@ -1,3 +1,43 @@
+### 详讯：韩美元首会晤 就安全问题各抒己见
+
+*2026-12-19 10:16｜全寅庆*
+
+韩联社华盛顿、棕榈滩12月18日电 韩国总统李在明18日在位于美国佛罗里达州棕榈滩的海湖庄园同美国总统特朗普举行会谈，双方就重要安全问题之一的战时作战指挥权（战权）及驻韩美军问题交换意见。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/etc/af/2026/12/19/PAF20261219077001009_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月18日，在位于佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）与美国总统特朗普举行会谈。 韩联社"></div>
+
+当地时间12月18日，在位于佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）与美国总统特朗普举行会谈。 韩联社
+
+李在明指出韩方正持续加码防卫费支出，并强调尽早移交战权的必要性。特朗普则提及美国对韩贸易出现逆差，并提出驻韩美军撤军的可能性。双方还就朝美对话及韩朝对话、核动力潜艇建造等诸多话题发表各自的看法和意见。
+
+两位领导人在举行闭门会谈之前接受了媒体记者采访。被问及“是否会在此次会谈上与特朗普总统就战权移交问题找到契合点”时，李在明表示，韩方愿凭借自身力量保卫国家，双方将在会谈上讨论相关问题。
+
+李在明指出，所有国家都应实现自主防卫。韩国经济实力已大幅提升，防卫费支出也达到相当水平。按照特朗普总统提出的要求，韩方在防卫费支出占国内生产总值3.5%的目标下不断提升防卫费支出。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902220001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+被问及“如何才能更加巩固韩美同盟关系”时，特朗普表示，长期以来，韩方免费享受美方提供的军事援助，却给美方带来巨大的贸易逆差。虽然美韩维持良好关系，但美方始终是输的一方。美国对韩贸易逆差达到900亿美元，甚至军队也由美方来照看。他说，“我们必须解决该问题，否则美方不能（与韩方）做交易。我们不傻，所以不能与造成贸易逆差且军队也要由我们来照顾的国家做生意。”
+
+特朗普强调，希望能找到解决方案，否则我们（指驻韩美军）应该撤离。被问及“这句话是否意味着美方将从韩国全面撤离军队”时，特朗普说，我的意思是，美方正在为军事保护支付费用。美国喜欢和尊重韩国，但相关经费应由韩方来承担。美方在韩国驻有4.5万名军人，但什么也得不到，这不公平，希望韩方能理解美方应获得报酬这一点。
+
+驻韩美军兵力规模为2.85万人，特朗普在进行发言时多次说错，将兵力规模夸大为“4.5万人”。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+双方还谈及韩朝对话和朝美对话问题。特朗普表示，我与朝鲜相处得非常好，我想我和朝鲜领导人金正恩明年会安排会面。
+
+特朗普说，我觉得金正恩和李在明总统之间还没有进行过对话，希望他们能够对话，那将是一件好事。特朗普还直接询问李在明是否曾与金正恩进行过对话，李在明作出否定回答。特朗普随即表示，“没有对话总是存在风险的。”
+
+对于“是否会在任期内向韩国潜艇提供核燃料”的提问，特朗普没有给出明确答复。他回答说，我爱韩国人，也许是爱所有韩国人（包括朝鲜人）。我与韩国人相处得非常好，也与贵国优秀的总统（李在明）相处得非常好。
+
+两国元首还在开场发言中互相表达了赞赏。李在明表示，我最近看了经济增长率数据，看到在特朗普总统的卓越领导下，美国经济重新焕发生机，感到非常高兴。特朗普表示，我们一直与韩国保持着良好关系。李在明总统就职以来，我一直把他当作朋友。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902230001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+
+
+---
 ### 韩美领导人在海湖庄园举行会谈
 
 *2026-12-19 09:25｜全寅庆*
@@ -8,7 +48,7 @@
 
 李在明指出，所有国家都应实现自主防卫。韩国经济实力已大幅提升，防卫费支出也达到相当水平。按照特朗普总统提出的要求，韩方在防卫费支出占国内生产总值3.5%的目标下不断提升防卫费支出。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121901320001300_P4.jpg&q=75" alt="当地时间12月18日，在位于佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）与美国总统特朗普举行会谈。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121901320001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月18日，在位于佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）与美国总统特朗普举行会谈。 韩联社"></div>
 
 当地时间12月18日，在位于佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）与美国总统特朗普举行会谈。 韩联社
 
@@ -30,7 +70,7 @@
 
 韩联社首尔12月19日电 【要闻回顾】韩片《可能的爱》狂揽北美两大影评人协会奖项；Stray Kids发布新数字专辑；BIGBANG世巡东京站演出圆满落幕；演员朴宝剑连续两年被评选为“年度最闪耀艺人”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_06_i_P4.jpg&q=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_06_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 ▲韩片《可能的爱》狂揽北美两大影评人协会奖项
 
@@ -40,13 +80,13 @@
 
 在此之前，该片荣膺美国波士顿影评人协会的年度最佳外语片奖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_01_i_P4.jpg&q=75" alt="资料图片：李沧东（左）和全度妍 韩联社"></div><p align="center"><em>资料图片：李沧东（左）和全度妍 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：李沧东（左）和全度妍 韩联社"></div><p align="center"><em>资料图片：李沧东（左）和全度妍 韩联社</em></p>
 
 据经纪公司JYP娱乐17日消息，旗下人气男团Stray Kids当天发布新数字专辑《SKZ-REPLAY 2026 Pt.2》。
 
 新专辑共收录21首歌曲，包括主打歌《Irreplaceable》、日本正规二辑收录曲《Christmas Love》韩文版、《副作用》（音乐节版）、《13》、《Maybe》以及曾公开的自创歌曲。成员方灿、彰彬和铉辰参与了《Irreplaceable》词曲创作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_03_i_P4.jpg&q=75" alt="Stray Kids新专辑预告图 JYP娱乐供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_03_i_P4.jpg?w=1200&ssl=1&quality=75" alt="Stray Kids新专辑预告图 JYP娱乐供图（图片严禁转载复制）"></div>
 
 Stray Kids新专辑预告图 JYP娱乐供图（图片严禁转载复制）
 
@@ -54,7 +94,7 @@ Stray Kids新专辑预告图 JYP娱乐供图（图片严禁转载复制）
 
 这是BIGBANG纪念出道20周年世界巡演“XX : COSMOS”的东京站演出，此次他们时隔9年再次登上东京巨蛋舞台。他们还将于本月26日至27日在瑞穗PayPay福冈巨蛋举行演唱会，为日本四大巨蛋演出画上句号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_05_i_P4.jpg&q=75" alt="BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_05_i_P4.jpg?w=1200&ssl=1&quality=75" alt="BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）"></div>
 
 BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
@@ -64,7 +104,7 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 韩国盖洛普自11月12日至12月2日，面向除济州外的全国1753名13周岁以上民众进行了关于“今年表现最活跃艺人”的问卷调查，并于16日公布调查结果。结果显示，选择朴宝剑的受访者最多，占11.6%。朴宝剑去年凭借奈飞（Netflix）剧集《苦尽柑来遇见你》获评第一，今年虽未推出新的影视作品，但仍成功守住榜首位置，连续两年成为最闪耀艺人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_02_i_P4.jpg&q=75" alt="资料图片：朴宝剑 韩联社"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_02_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：朴宝剑 韩联社"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 
@@ -494,7 +534,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -504,13 +544,13 @@ lizhengyun@yna.co.kr
 
 韩联社利马12月17日电 正在秘鲁访问的韩国总统李在明17日同秘鲁总统藤森庆子举行会谈。他在会后发表联合新闻公报时表示，双方商定在过去15年的双边自贸协定（FTA）成果基础上，进一步深化贸易、产业、基础设施、关键矿产等领域的经济合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121801290001300_P4.jpg&q=75" alt="当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子举行会谈。图为两位领导人发表联合新闻公报后合影。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121801290001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子举行会谈。图为两位领导人发表联合新闻公报后合影。 韩联社"></div>
 
 当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子举行会谈。图为两位领导人发表联合新闻公报后合影。 韩联社
 
 李在明表示，双方签署了关于促进贸易合作的谅解备忘录（MOU），并将以此为契机重启高级别对话机制，进一步扩大双边贸易和投资。根据谅解备忘录，双方明年上半年举行FTA联合委员会会议，探讨FTA现代化转型。他还表示，韩方请求秘方为韩企积极参与当地主要建设项目予以关注和支持。关键矿产方面，双方将基于2024年签署的合作谅解备忘录，持续发掘后续合作措施，助力韩企顺利开展经营活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121801110001300_P4.jpg&q=75" alt="当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子在会谈后发表联合新闻公报。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121801110001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子在会谈后发表联合新闻公报。 韩联社"></div>
 
 当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子在会谈后发表联合新闻公报。 韩联社
 
@@ -518,7 +558,7 @@ lizhengyun@yna.co.kr
 
 李在明还介绍，双方商定基于人工智能（AI）等尖端技术在保护公民安全、民生领域深化合作。韩方根据关于气象气候合作的MOU，与秘方分享气象预测技术和经验。双方还商定加强AI合作、共同应对跨境犯罪，并为加强智慧农业和粮食安全奠定基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121800760001300_P4.jpg&q=75" alt="当地时间12月17日，在秘鲁总统府，李在明（左一）和藤森庆子（右一）举行大范围会谈。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121800760001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月17日，在秘鲁总统府，李在明（左一）和藤森庆子（右一）举行大范围会谈。 韩联社"></div>
 
 当地时间12月17日，在秘鲁总统府，李在明（左一）和藤森庆子（右一）举行大范围会谈。 韩联社
 
@@ -526,9 +566,11 @@ lizhengyun@yna.co.kr
 
 另外，两国领导人在会谈结束后共同发表了涵盖会谈主要成果的《韩秘联合声明》。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121800840001300_P4.jpg&q=75" alt="当地时间12月17日，在秘鲁总统府，李在明（右）和藤森庆子在欢迎仪式上握手致意。 韩联社/联合记者团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121800840001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月17日，在秘鲁总统府，李在明（右）和藤森庆子在欢迎仪式上握手致意。 韩联社/联合记者团（图片严禁转载复制）"></div>
 
 当地时间12月17日，在秘鲁总统府，李在明（右）和藤森庆子在欢迎仪式上握手致意。 韩联社/联合记者团（图片严禁转载复制）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -552,6 +594,8 @@ lizhengyun@yna.co.kr
 
 当地时间12月16日，在美国亚利桑那纪念馆，姜信哲（左）和帕帕罗敬礼。 国防部供图（图片严禁转载复制）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121813540088100_P2.jpg&q=75" alt="雪落雪岳"></div><p align="center"><em>雪落雪岳</em></p>
+
 
 ---
 ### 韩新任外长：望韩美元首会谈加快安全领域协商
@@ -566,9 +610,11 @@ lizhengyun@yna.co.kr
 
 总统李在明当天上午批准任雄淳任命案 ，此前担任国家安保室第二次长的任雄淳随即被任命为外长，在未举行就职仪式的情况下就启程赴迈阿密，将陪同出席韩美元首会谈。李在明和美国总统特朗普将于当地时间18日在美国佛罗里达州海湖庄园举行会谈。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121711800001300_P4.jpg&q=75" alt="12月17日，在仁川国际机场，新任外长任雄淳接受记者采访。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121711800001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月17日，在仁川国际机场，新任外长任雄淳接受记者采访。 韩联社"></div>
 
 12月17日，在仁川国际机场，新任外长任雄淳接受记者采访。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121813540088100_P2.jpg&q=75" alt="雪落雪岳"></div><p align="center"><em>雪落雪岳</em></p>
 
 
 ---
@@ -590,6 +636,8 @@ lizhengyun@yna.co.kr
 
 国家安保室室长魏圣洛前一日在记者会上表示，此访将寻求两国互利共赢的军工合作模式，助力韩企进军秘鲁市场。他还表示，此访将成为与秘鲁新政府明确人工智能（AI）等领域合作方向的良好契机。继今年7月的南美三国访问和9月的墨西哥访问后，此访也有助于进一步巩固韩国与中南美重要合作伙伴秘鲁的合作网络。（完）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 李在明批准外交部长官任命案
@@ -607,6 +655,8 @@ lizhengyun@yna.co.kr
 资料图片：12月10日，任雄淳出席国会人事听证会。 韩联社
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -630,6 +680,8 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 韩美防长商定借明年初安保会议推进同盟现代化
@@ -642,9 +694,11 @@ lizhengyun@yna.co.kr
 
 韩美安保会议是两国防长讨论战权移交、延伸威慑等国防议题的例行协商机制。两位防长今年10月底在菲律宾商定12月举行双边会谈，并就明年初举行韩美安保会议达成一致。这是该会议自1998年以来时隔28年再次跨年度举行。据分析，双方在此次会谈上着力缩小在战权移交问题上的分歧。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217000100881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217000100881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -666,6 +720,8 @@ lizhengyun@yna.co.kr
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 快讯：韩联参称朝鲜向西部海域发射不明飞行器
@@ -675,6 +731,8 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409060001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社"></div>
 
 资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 快讯：韩联参称朝鲜向西部海域发射不明飞行器
 
@@ -695,6 +753,8 @@ zhanglili456@yna.co.kr
 左起依次是康锦实、任雄淳和洪翼杓。 韩联社
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 李在明再次要求国会提交外长等三名人选听证报告
 
@@ -724,23 +784,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-
----
-### 韩美空军举行今年最后一次“双鹰”联演
-
-*2026-12-16 11:25｜李政芸*
-
-韩联社首尔12月16日电 韩国空军16日表示，韩美空军本月14日至18日在群山空军基地举行今年最后一次“双鹰”（Buddy Squadron）联合空中演习。
-
-韩国空军的F-35A和F-15K战机也将参加部分演练，以提升第四代和第五代战机的协同作战能力。此次演习科目包括防御性制空、空中遮断及紧急近距离空中支援等。
-
-据空军介绍，“双鹰”联演始于1991年，在韩美两国空军基地轮流举行。今年起，演习计划由每年8次减至4次，但单次参演兵力规模和战机出动架次均有所增加。由于应美方要求取消了第三次演习，今年实际共举行3次。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121603580001300_P4.jpg&q=75" alt="韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）"></div>
-
-韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）
-
-lizhengyun@yna.co.kr
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -759,6 +803,8 @@ lizhengyun@yna.co.kr
 据朝中社12月18日报道，朝鲜国务委员长金正恩17日参谒锦绣山太阳宫，纪念已故国防委员会委员长金正日逝世15周年。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121813540088100_P2.jpg&q=75" alt="雪落雪岳"></div><p align="center"><em>雪落雪岳</em></p>
 
 
 ---
@@ -784,6 +830,8 @@ lizhengyun@yna.co.kr
 
 据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。图为朝鲜居民鞠躬默哀。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 详讯：韩11月同比新增就业9.4万人 失业率2%
@@ -804,6 +852,8 @@ lizhengyun@yna.co.kr
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121813540088100_P2.jpg&q=75" alt="雪落雪岳"></div><p align="center"><em>雪落雪岳</em></p>
+
 
 ---
 ### 股市开盘:KOSPI▼8.09
@@ -812,6 +862,8 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲4.10
@@ -819,6 +871,8 @@ KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
 *2026-12-18 09:01｜中文新闻组*
 
 KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -846,6 +900,8 @@ KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 韩贸易委建议对中国乙酸乙酯征最高16.22%临时反倾销税
@@ -864,6 +920,8 @@ lizhengyun@yna.co.kr
 
 韩拟对自华进口PVC悬浮树脂征收最高26%反倾销税
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 韩贸易委建议对中国乙酸乙酯征最高16.22%临时反倾销税
 
 
@@ -874,6 +932,8 @@ lizhengyun@yna.co.kr
 
 KOSPI收盘报5153.66点，较前一交易日上升113.97点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 股市收盘:KOSDAQ▲10.94
@@ -882,6 +942,8 @@ KOSPI收盘报5153.66点，较前一交易日上升113.97点。
 
 KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1344.8韩元
@@ -889,6 +951,8 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 *2026-12-17 15:30｜中文新闻组*
 
 韩元对美元汇率报1344.8，较前一交易日上升5.2韩元。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 15：30外汇汇率:1美元=1344.8韩元
 
@@ -910,6 +974,8 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 股市开盘:KOSPI▲152.61
@@ -918,6 +984,8 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报5192.30点，较前一交易日上升152.61点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲9.39
@@ -925,6 +993,8 @@ KOSPI开盘报5192.30点，较前一交易日上升152.61点。
 *2026-12-17 09:01｜中文新闻组*
 
 KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -956,6 +1026,8 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 股市收盘:KOSDAQ▼8.00
@@ -964,6 +1036,8 @@ zhanglili456@yna.co.kr
 
 KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▲29.65
@@ -971,6 +1045,8 @@ KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 *2026-12-16 15:31｜中文新闻组*
 
 KOSPI收盘报5039.69点，较前一交易日上升29.65点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -1001,6 +1077,8 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 2026年12月14日韩国主要报纸头条新闻
 
 2026年12月11日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 2026年12月18日韩国主要报纸头条新闻
 
@@ -1055,3 +1133,5 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 2023年 朝鲜向韩半岛东部海域发射一枚洲际弹道导弹（ICBM）。朝鲜次日通过媒体报道主张前一日进行使用固体燃料的“火星-18”型洲际导弹发射训练。
 
 2025年 韩国宪法裁判所（宪法法院）裁定罢免警察厅厅长赵志浩。赵志浩以参与内乱相关违宪行动遭弹劾，成为韩国宪政史上第一位被罢免的警察厅长。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>

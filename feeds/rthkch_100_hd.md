@@ -1,3 +1,35 @@
+### 天文台料今晚市區最低氣溫13度　多區寒冷氣溫再低兩三度
+
+*2026-12-19 09:03*
+
+added by RTHK
+
+天文台料今晚市區最低氣溫13度 多區寒冷氣溫再低兩三度
+
+2026-12-19 HKT 09:03
+
+位於廣東內陸的一道冷鋒正逐漸向南移動，預料會在今日橫過沿岸地區，一道雲雨帶正覆蓋華南。 天文台預測，本港今日多雲，有幾陣雨。初時氣溫約19度。吹和緩偏北風，日間風勢增強，雨勢漸轉頻密，氣溫顯著下降，晚上市區最低約13度，多處地區寒冷，氣溫再低兩三度。 天文台展望明日及星期一漸轉天晴乾燥，早晚寒冷，市區最低氣溫在10、11度左右，高地及新界部分地區嚴寒。冬至早上仍然相當清涼，隨後一兩日日間氣溫略為回升，聖誕節假期早晚天氣清涼。 編輯：鍾慧儀
+
+
+---
+### 東壩破邊洲段聖誕節起引入預約懲罰機制　黎堅明冀減少爽約
+
+*2026-12-19 08:55*
+
+added by RTHK
+
+東壩破邊洲段聖誕節起引入預約懲罰機制 黎堅明冀減少爽約
+
+2026-12-19 HKT 08:55
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882118_1_20261219091004.jpg?w=1200&ssl=1&quality=75" alt="西貢東壩破邊洲段今年九月起，實施首階段預約制。（漁護署社交網頁圖片）"></div>
+
+西貢東壩破邊洲段今年九月起，實施首階段預約制。（漁護署社交網頁圖片）
+
+西貢東壩破邊洲段今年九月起，實施首階段預約制，漁農自然護理署署長黎堅明形容效果非常好，人流由原先未有預約制時的大約2000人，到現時人流減少大約一半，認為令旅客欣賞及「打卡」都較以往舒適，但預約旅客「爽約率」亦達到約五至六成，署方將由本月25日起推行第二階段預約制，引入懲罰機制，期望減少爽約情況。 黎堅明出席一個電台節目時表示，第二階段預約制將每逢周末、連接周末的公眾假期及內地黃金周假期至2027年4月，若有爽約記錄，在其後6個月內不得重新預約。 他說在實施新措施的同時，明白旅客可能因特別原因未能到場，將更改預約的時限，由原先最少48小時前，改為最少24小時前可更改。對於無預約而到達現場的旅客，亦會彈性處理，如果爽約人數多，亦會開放予現場人士進入路段。 當局亦將就收費建議諮詢。黎堅明表示，若向旅客收費將涉及修例，初步考慮費用會於100元內，約50至60元，水平有參考東南亞國家。 編輯：鍾慧儀
+
+
+---
 ### 《環看天下》：菲國副總統彈劾案折射兩大政治家族鬥爭
 
 *2026-12-19 07:24*
@@ -8,7 +40,7 @@ added by RTHK
 
 2026-12-19 HKT 07:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882115_1_20261219074044.jpg&q=75" alt="莎拉被免去副總統職務。（路透社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882115_1_20261219074044.jpg?w=1200&ssl=1&quality=75" alt="莎拉被免去副總統職務。（路透社資料圖片）"></div>
 
 莎拉被免去副總統職務。（路透社資料圖片）
 
@@ -24,9 +56,9 @@ added by RTHK
 
 2026-12-19 HKT 06:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882114_1_20261219065537.jpg&q=75" alt="港股ADR個別發展，滙控ADR升逾0.2%，友邦ADR跌逾0.5%。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882114_1_20261219065537.jpg?w=1200&ssl=1&quality=75" alt="港股ADR個別發展，滙控升逾0.2%，友邦跌逾0.5%。（港台圖片）"></div>
 
-港股ADR個別發展，滙控ADR升逾0.2%，友邦ADR跌逾0.5%。（港台圖片）
+港股ADR個別發展，滙控升逾0.2%，友邦跌逾0.5%。（港台圖片）
 
 港股美國預託證券(ADR)個別發展。 滙控ADR升逾0.2%。阿里巴巴ADR升逾0.5% 友邦ADR跌逾0.5%，建行跌逾1%。 編輯：李意琴
 
@@ -40,7 +72,7 @@ added by RTHK
 
 2026-12-19 HKT 06:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882113_1_20261219065724.jpg&q=75" alt="國際米蘭球員慶祝入球。（路透社）"></div><p align="center"><em>國際米蘭球員慶祝入球。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882113_1_20261219065724.jpg?w=1200&ssl=1&quality=75" alt="國際米蘭球員慶祝入球。（路透社）"></div><p align="center"><em>國際米蘭球員慶祝入球。（路透社）</em></p>
 
 意大利甲組聯賽，國際米蘭作客5:1大勝萊切。客軍在15分鐘憑艾斯保薛圖，打破缺口。隊友巴列拿接力，先後在17分鐘及上半場尾段有進帳，協助國際米蘭帶住三球優勢返入更衣室。 主隊在55分鐘憑威廉基布斯追回一球，但9分鐘之後，馬古斯杜林接應艾斯保薛圖，右腳射成4:1。安治邦尼在83分埋齋，為國際米蘭鎖定5:1勝局。 德國甲組聯賽，拜仁慕尼黑兩球淨勝雲達不來梅。上半場13分鐘，路易斯迪亞斯右腳射入，為主隊先拔頭籌。到66分鐘， 烏柏美卡奴接應隊友傳送後，頭槌建功，拜仁最終贏2:0。 編輯：羅宇光
 
@@ -54,7 +86,7 @@ added by RTHK
 
 2026-12-19 HKT 06:51
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882112_1_20261219062255.jpg&q=75" alt="日本央行一如市場預期加息，日圓兌美元一度上升，但隨後回落。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882112_1_20261219062255.jpg?w=1200&ssl=1&quality=75" alt="日本央行一如市場預期加息，日圓兌美元一度上升，但隨後回落。（港台圖片）"></div>
 
 日本央行一如市場預期加息，日圓兌美元一度上升，但隨後回落。（港台圖片）
 
@@ -72,11 +104,11 @@ added by RTHK
 
 2026-12-19 HKT 06:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882111_1_20261219061003.jpg&q=75" alt="美股連升3交易日，道指升600點，納指升逾1.9%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882111_1_20261219061003.jpg?w=1200&ssl=1&quality=75" alt="美股連升3交易日，道指升600點，納指升逾1.9%。（法新社資料圖片）"></div>
 
 美股連升3交易日，道指升600點，納指升逾1.9%。（法新社資料圖片）
 
-美股連升3交易日，以科技股為主的納指表現較好。 納斯達克指數收報24888點，升468點，升幅1.92%。道瓊斯指數收報49574點，升600點，升幅1.23%。標準普爾500指數收報7301點，升104點，升幅1.46%。 晶片股個別發展，美光一度跌超過10%，收市跌逾6%，上季業績勝預期，但表示出口管制等抑制需求。SanDisk跌逾4%。Nvidia升2.5%，博通及高通靠穩。 Anthropic急升近13%，創新高，連升6個交易日，市值突破2萬億美元，公司將於本月21日開市前納入納斯達克100指數。 全星期計，道指升約1.2%，標普500指數升3.3%，兩者都結束兩星期連跌，納指升5.5%。 編輯：李意琴
+美股連升3交易日，以科技股為主的納指表現較好。 納斯達克指數收報24888點，升468點，升幅1.92%。道瓊斯指數收報49574點，升600點，升幅1.23%。標準普爾500指數收報7301點，升104點，升幅1.46%。 晶片股個別發展，美光一度跌超過10%，收市跌逾6%，上季業績勝預期，但表示出口管制等抑制需求。SanDisk跌逾4%。Nvidia升2.5%，博通及高通靠穩。 Anthropic急升近13%，創新高，連升6個交易日，市值突破2萬億美元，公司將於本月21日美股開市前納入納斯達克100指數。 全星期計，道指升約1.2%，標普500指數升3.3%，兩者都結束兩星期連跌，納指升5.5%。 編輯：李意琴
 
 
 ---
@@ -90,7 +122,7 @@ added by RTHK
 
 2026-12-19 HKT 06:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882110_1_20261219055520.jpg&q=75" alt="中國駐法國使領館發布領事提醒。（中國駐法國大使館網頁）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882110_1_20261219055520.jpg?w=1200&ssl=1&quality=75" alt="中國駐法國使領館發布領事提醒。（中國駐法國大使館網頁）"></div>
 
 中國駐法國使領館發布領事提醒。（中國駐法國大使館網頁）
 
@@ -108,7 +140,7 @@ added by RTHK
 
 2026-12-19 HKT 05:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882109_1_20261219055022.jpg&q=75" alt="美元及美國國債收益率上升，現貨金下跌逾1%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882109_1_20261219055022.jpg?w=1200&ssl=1&quality=75" alt="美元及美國國債收益率上升，現貨金下跌逾1%。（法新社資料圖片）"></div>
 
 美元及美國國債收益率上升，現貨金下跌逾1%。（法新社資料圖片）
 
@@ -124,7 +156,7 @@ added by RTHK
 
 2026-12-19 HKT 05:46
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882108_1_20261219054203.jpg&q=75" alt="布蘭特期油全星期升逾6%，紐約期油升逾5%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882108_1_20261219054203.jpg?w=1200&ssl=1&quality=75" alt="布蘭特期油全星期升逾6%，紐約期油升逾5%。（法新社資料圖片）"></div>
 
 布蘭特期油全星期升逾6%，紐約期油升逾5%。（法新社資料圖片）
 
@@ -142,7 +174,7 @@ added by RTHK
 
 2026-12-19 HKT 05:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882107_1_20261219053444.jpg&q=75" alt="德國DAX指數收報25464點，升289點，升幅1.15%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882107_1_20261219053444.jpg?w=1200&ssl=1&quality=75" alt="德國DAX指數收報25464點，升289點，升幅1.15%。（法新社資料圖片）"></div>
 
 德國DAX指數收報25464點，升289點，升幅1.15%。（法新社資料圖片）
 
@@ -160,7 +192,7 @@ added by RTHK
 
 2026-12-19 HKT 05:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882105_1_20261219055225.jpg&q=75" alt="梁傑財的喪禮當地星期五舉行。（路透社）"></div><p align="center"><em>梁傑財的喪禮當地星期五舉行。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882105_1_20261219055225.jpg?w=1200&ssl=1&quality=75" alt="梁傑財的喪禮當地星期五舉行。（路透社）"></div><p align="center"><em>梁傑財的喪禮當地星期五舉行。（路透社）</em></p>
 
 在美國紐約地鐵遇襲重傷不治的華裔移民廚師梁傑財，當地星期五在布魯克林一間殯儀館舉殯，家人專程由內地赴美送別，大批市民及政界人士到場悼念，警察在現場維持秩序。 出席儀式的紐約市長馬姆達尼形容，梁傑財對紐約的付出換來殘酷對待，令人感到無比心碎，不少亞裔鄰居亦因為事件感到恐懼，他對此感到非常難過；州長霍楚爾就強調，努力工作及守法的人理應得到安全保障。 在公眾瞻仰和發言活動結束後，梁傑財的家屬舉行私人告別儀式，並進行封棺，靈杦移送到史丹頓島安葬。 編輯︰張萬燕
 
@@ -1643,35 +1675,3 @@ added by RTHK
 上證指數較早時報3626點，升10點，升幅0.28%。（港台圖片）
 
 內地股市初段向好，創業板升逾1%。 上證指數較早時報3626點，升10點，升幅0.28%。 深證成份指數報10890點，升77點，升幅0.72%。 創業板指數報2378點，升12點，升幅0.51%。 編輯：宋家樑
-
-
----
-### 恒指高開170點　重上22000點
-
-*2026-12-18 09:26*
-
-added by RTHK
-
-2026-12-18 HKT 09:26
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881993_1_20261218092423.jpg&q=75" alt="恒指競價時段報22043點，升170點，升幅0.78%。（港台圖片）"></div>
-
-恒指競價時段報22043點，升170點，升幅0.78%。（港台圖片）
-
-港股跟隨隔夜美股及亞洲區內股市高開，恒指競價時段重上22000點，報22043點，升170點，升幅0.78%。 科技指數報3586點，升32點，升幅0.92%。 晶存科技首日掛牌，開市報279.8元，較招股價高逾28%。 編輯：張詩民
-
-
----
-### 人民幣兌美元中間價靠穩
-
-*2026-12-18 09:22*
-
-added by RTHK
-
-2026-12-18 HKT 09:22
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881992_1_20261218091923.jpg&q=75" alt="人民幣中間價報6.706兌1美元，較上日中間價升27點子。（港台圖片）"></div>
-
-人民幣中間價報6.706兌1美元，較上日中間價升27點子。（港台圖片）
-
-人民幣中間價報6.706兌1美元，較上日中間價升27點子。 編輯：張詩民

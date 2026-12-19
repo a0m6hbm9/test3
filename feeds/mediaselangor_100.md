@@ -1,14 +1,92 @@
+### 黄思汉确诊骨痛热症 暂停实体行程居家休养
+
+*2026-12-19 01:33｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a2bf12f5073d2364a2b83b5b1cb143ee.jpg?w=800&ssl=1&quality=75" alt="黄思汉确诊骨痛热症 暂停实体行程居家休养"></div><p align="center"><em>黄思汉确诊骨痛热症 暂停实体行程居家休养</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/be59baf86596d0ba07c4fa304111269e.jpg?w=800&ssl=1&quality=75"></div>
+
+（莎阿南19日讯）雪兰莪投资、贸易及公共交通行政议员黄思汉确诊感染骨痛热症，目前遵照医生指示在家休养，并暂时暂停所有实体行程，工作则继续在线上跟进。
+
+黄思汉昨日在脸书发文指出，他前几天出席会议时已出现全身骨头酸痛的症状，起初以为只是过度疲累，惟服用普拿疼（Panadol）后仍持续发冷。
+
+他指出，自己在会议结束后于昨日凌晨前往诊所求医并接受验血，最终证实感染骨痛热症。
+
+他说，目前已按照医生指示在家休息、多喝水，并定期回诊验血，以监测身体状况。
+
+“这几天先暂停实体行程，工作会在线上继续跟进。”
+
+黄思汉也感谢各界关心，并表示会好好休养，争取尽快康复，以便恢复出席活动及会议。
+
+他也借此提醒民众，若出现发烧及骨头酸痛等症状，应尽早求医并接受验血检查。
+
+物流中心料创300职缺 黄思汉：8成留给大马人
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F66e46271739d2ba856ea5aa7c6232164.jpg&q=75" alt="物流中心料创300职缺 黄思汉：8成留给大马人"></div>
+
+金銮区第十届百家米活动开跑 黄思汉邀民众捐米共享百家饭
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fea4fe13e980e6f026a6edbe72744bde7.jpg&q=75" alt="金銮区第十届百家米活动开跑 黄思汉邀民众捐米共享百家饭"></div>
+
+即日起开放申请佳节购物券 助金銮区选民“过好年”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F06ade99c3b285017667233a69d23f28f.jpg&q=30" alt="即日起开放申请佳节购物券 助金銮区选民“过好年”"></div>
+
+雪州精明巴士接驳TBG与LRT 黄思汉：鼓励民众乘搭
+
+Suhaila Shahrul Annuar
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5792875bd73eaab6a7aad5bbaf3fb2e5.jpg&q=75" alt="雪州精明巴士接驳TBG与LRT 黄思汉：鼓励民众乘搭"></div>
+
+標籤：黄思汉、骨痛热症、休养
+
+
+---
+### 士拉央热水湖料明年3月竣工 430万提升工程迎重开
+
+*2026-12-19 01:15｜Ahmad Nahar Sulaiman*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/747ec3f9a53993678ee7d0f02c297fac.jpg?w=800&ssl=1&quality=75" alt="士拉央热水湖料明年3月竣工 430万提升工程迎重开"></div><p align="center"><em>士拉央热水湖料明年3月竣工 430万提升工程迎重开</em></p>
+
+（士拉央19日讯）耗资430万令吉的 士拉央热水湖 重建及提升工程预计于2027年3月竣工，届时将重新开放予公众使用。
+
+这项工程原定于2026年11月完工，惟施工期间在寻找新的热水湖水源时面对技术挑战，导致工程进度延误。
+
+邓普勒州议员谢安宝指出，工程目前面对的主要挑战，是通过钻设管井寻找新的热水湖水源，以提高供水容量及水压，确保所有温泉池都能获得充足的热水供应。
+
+她日前与士拉央市议会（MPS）工作人员巡视工程进展后，接受《雪兰莪媒体》访问时表示，尽管工程延误引起外界关注，但解决水源问题仍是首要任务，以确保相关设施日后能够长期稳定运作。
+
+“随着成功找到管井水源，我们预计工程可在2027年2月完成。虽然进度稍有延误，但确保温泉水源足以供应所有温泉池，是非常重要的。”
+
+她指出，提升工程也涵盖增设穆斯林女性及儿童专属空间、商业营业区、贵宾空间，以及可供举办活动的室内设施。
+
+她希望，随着各项设施提升，士拉央热水湖未来能成为更舒适的家庭休闲景点，同时为当地居民带来更多经济机会。
+
+谈及旅游发展潜力，谢安宝透露，她已与雪州旅游局展开讨论，探讨将士拉央热水湖纳入旅游配套，进一步吸引游客到访。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/3ddf87cf1e55b28639b7faaeb51ba0bc.jpg?w=800&ssl=1&quality=75" alt="推进鹅唛-乌冷地质公园申遗 士拉央热水湖斥资450万提升"></div><p align="center"><em>推进鹅唛-乌冷地质公园申遗 士拉央热水湖斥资450万提升</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5018396496d73a1aa1edbd4180824aa3.jpg?w=800&ssl=1&quality=75" alt="雪州助特殊儿童升小学 谢安宝：为家长提供入学前指导"></div><p align="center"><em>雪州助特殊儿童升小学 谢安宝：为家长提供入学前指导</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/882b0dc90b932d75ac8ba9b15792d131.jpg?w=800&ssl=1&quality=75" alt="雪州加强水灾应对机制 两小时豪雨即启动救援戒备"></div><p align="center"><em>雪州加强水灾应对机制 两小时豪雨即启动救援戒备</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/247b4c629f8de317331526f3713e8c1b.jpg?w=800&ssl=1&quality=75" alt="【雪州与残友同行2】放眼1%员工为OKU YANIS主动倡导企业聘用"></div><p align="center"><em>【雪州与残友同行2】放眼1%员工为OKU YANIS主动倡导企业聘用</em></p>
+
+標籤：士拉央热水湖、谢安宝、士拉央
+
+
+---
 ### 益山慈悯市集雪州5地点开卖 欢迎居民携环保袋选购
 
 *2026-12-19 01:00｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F132b7b44d8d0350a5007a51ba3c323ec.jpg&q=75" alt="益山慈悯市集雪州5地点开卖 欢迎居民携环保袋选购"></div><p align="center"><em>益山慈悯市集雪州5地点开卖 欢迎居民携环保袋选购</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/132b7b44d8d0350a5007a51ba3c323ec.jpg?w=800&ssl=1&quality=75" alt="益山慈悯市集雪州5地点开卖 欢迎居民携环保袋选购"></div><p align="center"><em>益山慈悯市集雪州5地点开卖 欢迎居民携环保袋选购</em></p>
 
 （莎阿南19日讯）益山慈悯市集今日走入雪兰莪州5个地点举办促销活动，居民可携带环保袋到场选购各类新鲜食材。
 
 雪州农业发展机构（PKPS）在脸书发文指出，市集将于上午9时30分至下午1时营业，今日设摊的州选区包括万达镇、丹绒士拔、圣淘沙、柏马登及冷巴再也。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe88e1ec305deb6636f8add6b2321b28e.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e88e1ec305deb6636f8add6b2321b28e.jpg?w=800&ssl=1&quality=75"></div>
 
 由雪州政府推出的“雪州人民市集”，如今与雪州国内贸易和生活成本局合作，易名为益山慈悯市集（Jualan Ehsan Rahmah）。
 
@@ -18,17 +96,17 @@
 
 益山慈悯市集明登场 雪州4地优惠售新鲜食材
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fc6ed10dd184f82ae5cf528a330603eb7.jpg&q=75" alt="益山慈悯市集明登场 雪州4地优惠售新鲜食材"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/c6ed10dd184f82ae5cf528a330603eb7.jpg?w=800&ssl=1&quality=75" alt="益山慈悯市集明登场 雪州4地优惠售新鲜食材"></div>
 
 益山慈悯市集今早4地点登场 优惠价售卖新鲜食材日用品
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fe67721dfcd7d9242eb5044a235b5830f.jpg&q=75" alt="益山慈悯市集今早4地点登场 优惠价售卖新鲜食材日用品"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/e67721dfcd7d9242eb5044a235b5830f.jpg?w=800&ssl=1&quality=75" alt="益山慈悯市集今早4地点登场 优惠价售卖新鲜食材日用品"></div>
 
 雪州6州选区今迎益山慈悯市集 班达马兰等地开卖方便居民采购食材
 
 慈悯市集今日6地点开卖 欢迎民众前来选购食材
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F10%2F752c7f276a95be61ec9b6a985fda4317.jpg&q=75" alt="慈悯市集今日6地点开卖 欢迎民众前来选购食材"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/10/752c7f276a95be61ec9b6a985fda4317.jpg?w=800&ssl=1&quality=75" alt="慈悯市集今日6地点开卖 欢迎民众前来选购食材"></div>
 
 標籤：慈悯市集、促销、食材、PKPS
 
@@ -38,7 +116,7 @@
 
 *2026-12-19 00:49｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F01%2F0b1db56bfcb83715e266474a558215dd.webp&q=75" alt="大马经济料明年增长4.6% IMF：经济韧性仍强"></div><p align="center"><em>大马经济料明年增长4.6% IMF：经济韧性仍强</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/01/0b1db56bfcb83715e266474a558215dd.webp?w=800&ssl=1&quality=75" alt="大马经济料明年增长4.6% IMF：经济韧性仍强"></div><p align="center"><em>大马经济料明年增长4.6% IMF：经济韧性仍强</em></p>
 
 （吉隆坡18日讯）国际货币基金组织（IMF）预测，在国内经济活动持续、投资动能强劲，以及经济在全球不确定因素下仍展现韧性的带动下，马来西亚于2027年有望达到4.6%的经济增长。
 
@@ -68,13 +146,13 @@
 
 “这些措施也能推动数码及人工智能（AI）技能发展，并进一步改善劳动力与市场需求之间的衔接。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fae2416b8a49c4ab35f2bf8e2fbbab6a4.jpg&q=75" alt="经济增长5.7%仍有人“无感” 刘镇东：各行业处境不一样"></div><p align="center"><em>经济增长5.7%仍有人“无感” 刘镇东：各行业处境不一样</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/ae2416b8a49c4ab35f2bf8e2fbbab6a4.jpg?w=800&ssl=1&quality=75" alt="经济增长5.7%仍有人“无感” 刘镇东：各行业处境不一样"></div><p align="center"><em>经济增长5.7%仍有人“无感” 刘镇东：各行业处境不一样</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F36b3bc6f57b892e57fa4b9188b821394.jpg&q=75" alt="IMF：今年全球经济增长 料放缓至3.1%"></div><p align="center"><em>IMF：今年全球经济增长 料放缓至3.1%</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/36b3bc6f57b892e57fa4b9188b821394.jpg?w=800&ssl=1&quality=75" alt="IMF：今年全球经济增长 料放缓至3.1%"></div><p align="center"><em>IMF：今年全球经济增长 料放缓至3.1%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F96f9377526c552aa28f4143e8eb6463c.jpg&q=75" alt="受伊朗战争影响 IMF：能源价格料续处高位"></div><p align="center"><em>受伊朗战争影响 IMF：能源价格料续处高位</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/96f9377526c552aa28f4143e8eb6463c.jpg?w=800&ssl=1&quality=75" alt="受伊朗战争影响 IMF：能源价格料续处高位"></div><p align="center"><em>受伊朗战争影响 IMF：能源价格料续处高位</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2020%2F10%2F0ef80fa9a531f2b7290fc590f5df42c7.jpg&q=75" alt="国际货币基金组织警告 全球金融风险日益加剧"></div><p align="center"><em>国际货币基金组织警告 全球金融风险日益加剧</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2020/10/0ef80fa9a531f2b7290fc590f5df42c7.jpg?w=800&ssl=1&quality=75" alt="国际货币基金组织警告 全球金融风险日益加剧"></div><p align="center"><em>国际货币基金组织警告 全球金融风险日益加剧</em></p>
 
 標籤：IMF、经济活动、经济增长、GDP
 
@@ -84,7 +162,7 @@
 
 *2026-12-19 00:00｜Rafiqah Rauf*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd7486ce22b5703abc861a1ca0bfa068d.png&q=75" alt="专家：周末报复性补眠 或加剧“忧郁星期一”症状"></div><p align="center"><em>专家：周末报复性补眠 或加剧“忧郁星期一”症状</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d7486ce22b5703abc861a1ca0bfa068d.png?w=800&ssl=1&quality=75" alt="专家：周末报复性补眠 或加剧“忧郁星期一”症状"></div><p align="center"><em>专家：周末报复性补眠 或加剧“忧郁星期一”症状</em></p>
 
 （莎阿南19日讯）平日睡眠不足，周末便睡到较迟以补回失去的休息时间，这种所谓的“报复性补眠”习惯，可能扰乱人体生理时钟，反而影响睡眠规律。
 
@@ -112,13 +190,13 @@ MSU医疗中心精神科专家莫哈末纳吉医生指出，周末改变睡眠�
 
 “身体会逐渐适应这项规律，让我们慢慢恢复正常的睡眠模式。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F27c1694cb0075fad5937319733eea43c.png&q=75" alt="男性习惯压抑情绪 专家：突然暴躁或是抑郁征兆"></div><p align="center"><em>男性习惯压抑情绪 专家：突然暴躁或是抑郁征兆</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/27c1694cb0075fad5937319733eea43c.png?w=800&ssl=1&quality=75" alt="男性习惯压抑情绪 专家：突然暴躁或是抑郁征兆"></div><p align="center"><em>男性习惯压抑情绪 专家：突然暴躁或是抑郁征兆</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2F05f5fbc7342d36243b09e74d2dcf8268.jpg&q=75" alt="失业并非世界末日 专家：提升自己再出发"></div><p align="center"><em>失业并非世界末日 专家：提升自己再出发</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/05f5fbc7342d36243b09e74d2dcf8268.jpg?w=800&ssl=1&quality=75" alt="失业并非世界末日 专家：提升自己再出发"></div><p align="center"><em>失业并非世界末日 专家：提升自己再出发</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2019%2F10%2F248085d9f9e34dae425240d8af432795.jpg&q=75" alt="工作除了讲究薪水 心理健康更重要"></div><p align="center"><em>工作除了讲究薪水 心理健康更重要</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2019/10/248085d9f9e34dae425240d8af432795.jpg?w=800&ssl=1&quality=75" alt="工作除了讲究薪水 心理健康更重要"></div><p align="center"><em>工作除了讲究薪水 心理健康更重要</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9365b83a1d77bc44c4d0fe91a3330229.jpg&q=75" alt="交通灯裸奔男已送精神科治疗 警正积极寻找亲属"></div><p align="center"><em>交通灯裸奔男已送精神科治疗 警正积极寻找亲属</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/9365b83a1d77bc44c4d0fe91a3330229.jpg?w=800&ssl=1&quality=75" alt="交通灯裸奔男已送精神科治疗 警正积极寻找亲属"></div><p align="center"><em>交通灯裸奔男已送精神科治疗 警正积极寻找亲属</em></p>
 
 標籤：精神科、睡眠
 
@@ -128,11 +206,11 @@ MSU医疗中心精神科专家莫哈末纳吉医生指出，周末改变睡眠�
 
 *2026-12-19 00:00｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F14e8a0a8cf4de5cf955c30dcedca0252.jpg&q=75" alt="16支大学队伍 角逐机器人足球赛"></div><p align="center"><em>16支大学队伍 角逐机器人足球赛</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/14e8a0a8cf4de5cf955c30dcedca0252.jpg?w=800&ssl=1&quality=75" alt="16支大学队伍 角逐机器人足球赛"></div><p align="center"><em>16支大学队伍 角逐机器人足球赛</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa146dc96469f10a9b1e7673f38cc34e8.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a146dc96469f10a9b1e7673f38cc34e8.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9ca89b36e23a1ab00c7805feb0aa94e6.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9ca89b36e23a1ab00c7805feb0aa94e6.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡19日讯）马来西亚首次举办全自主人形机器人足球挑战赛，来自16所大学的队伍带着各自研发的人形机器人参赛，展示人工智能（AI）与机器人技术的应用成果。
 
@@ -190,13 +268,13 @@ ASEM总经理刘安琪指出，通过培训来自16所大学的工程系学生�
 
 赛事另吸引约50名来自日本、澳门、中国大陆、泰国、越南、印度及印尼的国际嘉宾参与，现场也开放公众入场观赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7e0febfe74497f01ee59c8fa9f0e532c.jpg&q=75" alt="Sidec首办AI人形机器人足球赛 16大学队伍同场竞技"></div><p align="center"><em>Sidec首办AI人形机器人足球赛 16大学队伍同场竞技</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7e0febfe74497f01ee59c8fa9f0e532c.jpg?w=800&ssl=1&quality=75" alt="Sidec首办AI人形机器人足球赛 16大学队伍同场竞技"></div><p align="center"><em>Sidec首办AI人形机器人足球赛 16大学队伍同场竞技</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F3ce33e974b3046704fc40f2b958d2cbd.jpg&q=75" alt="【雪州议会】SIDEC扩建机器人生态圈 雪州放眼引领机器人产业"></div><p align="center"><em>【雪州议会】SIDEC扩建机器人生态圈 雪州放眼引领机器人产业</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/3ce33e974b3046704fc40f2b958d2cbd.jpg?w=800&ssl=1&quality=75" alt="【雪州议会】SIDEC扩建机器人生态圈 雪州放眼引领机器人产业"></div><p align="center"><em>【雪州议会】SIDEC扩建机器人生态圈 雪州放眼引领机器人产业</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F1c29f3e50d1936052a73ddaffb93c0a8.jpg&q=75" alt="小学生已开始编程制机器人 法米亚：机器人产业挑战大"></div><p align="center"><em>小学生已开始编程制机器人 法米亚：机器人产业挑战大</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/1c29f3e50d1936052a73ddaffb93c0a8.jpg?w=800&ssl=1&quality=75" alt="小学生已开始编程制机器人 法米亚：机器人产业挑战大"></div><p align="center"><em>小学生已开始编程制机器人 法米亚：机器人产业挑战大</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fdb75fe79f5bbf7a958b970af469678d0.jpg&q=75" alt="世界机器人挑战赛 大马队夺2金1银2铜载誉而归"></div><p align="center"><em>世界机器人挑战赛 大马队夺2金1银2铜载誉而归</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/db75fe79f5bbf7a958b970af469678d0.jpg?w=800&ssl=1&quality=75" alt="世界机器人挑战赛 大马队夺2金1银2铜载誉而归"></div><p align="center"><em>世界机器人挑战赛 大马队夺2金1银2铜载誉而归</em></p>
 
 標籤：机器人、足球赛、SIDEC
 
@@ -206,7 +284,7 @@ ASEM总经理刘安琪指出，通过培训来自16所大学的工程系学生�
 
 *2026-12-18 12:30｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F220d5de0220bd663865ce1619538300d.jpg&q=75" alt="Sidec联手AWS及CloudMile 助初创企业将AI构想转化实际产品"></div><p align="center"><em>Sidec联手AWS及CloudMile 助初创企业将AI构想转化实际产品</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/220d5de0220bd663865ce1619538300d.jpg?w=800&ssl=1&quality=70" alt="Sidec联手AWS及CloudMile 助初创企业将AI构想转化实际产品"></div><p align="center"><em>Sidec联手AWS及CloudMile 助初创企业将AI构想转化实际产品</em></p>
 
 （蒲种18日讯）雪兰莪资讯科技及数码经济机构（Sidec）联手亚马逊云端服务（AWS）及CloudMile，推出为期3个月的人工智能（AI）培育计划，协助马来西亚半导体及数码领域初创企业，将AI构想转化为可运作的原型产品。
 
@@ -244,13 +322,13 @@ Sidec也将探讨把表现最佳的原型部署至Sidec AI Factory。
 
 有意参与计划的初创企业，可发 电邮 查询。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F14e8a0a8cf4de5cf955c30dcedca0252.jpg&q=75" alt="16支大学队伍 角逐机器人足球赛"></div><p align="center"><em>16支大学队伍 角逐机器人足球赛</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/14e8a0a8cf4de5cf955c30dcedca0252.jpg?w=800&ssl=1&quality=75" alt="16支大学队伍 角逐机器人足球赛"></div><p align="center"><em>16支大学队伍 角逐机器人足球赛</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7e0febfe74497f01ee59c8fa9f0e532c.jpg&q=75" alt="Sidec首办AI人形机器人足球赛 16大学队伍同场竞技"></div><p align="center"><em>Sidec首办AI人形机器人足球赛 16大学队伍同场竞技</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7e0febfe74497f01ee59c8fa9f0e532c.jpg?w=800&ssl=1&quality=75" alt="Sidec首办AI人形机器人足球赛 16大学队伍同场竞技"></div><p align="center"><em>Sidec首办AI人形机器人足球赛 16大学队伍同场竞技</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F2b55381cb54b40ce211a93a7670ce073.jpg&q=75" alt="【雪州议会】雪州拟打造区域eVTOL产业枢纽 推动高科技投资"></div><p align="center"><em>【雪州议会】雪州拟打造区域eVTOL产业枢纽 推动高科技投资</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/2b55381cb54b40ce211a93a7670ce073.jpg?w=800&ssl=1&quality=75" alt="【雪州议会】雪州拟打造区域eVTOL产业枢纽 推动高科技投资"></div><p align="center"><em>【雪州议会】雪州拟打造区域eVTOL产业枢纽 推动高科技投资</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F3ce33e974b3046704fc40f2b958d2cbd.jpg&q=75" alt="【雪州议会】SIDEC扩建机器人生态圈 雪州放眼引领机器人产业"></div><p align="center"><em>【雪州议会】SIDEC扩建机器人生态圈 雪州放眼引领机器人产业</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/3ce33e974b3046704fc40f2b958d2cbd.jpg?w=800&ssl=1&quality=75" alt="【雪州议会】SIDEC扩建机器人生态圈 雪州放眼引领机器人产业"></div><p align="center"><em>【雪州议会】SIDEC扩建机器人生态圈 雪州放眼引领机器人产业</em></p>
 
 標籤：SIDEC
 
@@ -260,9 +338,9 @@ Sidec也将探讨把表现最佳的原型部署至Sidec AI Factory。
 
 *2026-12-18 12:20｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7e4f675938194bbfb724ed44c234b916.jpg&q=75" alt="安华批准紧急拨款 修复打昔花园国中教师厕所"></div><p align="center"><em>安华批准紧急拨款 修复打昔花园国中教师厕所</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7e4f675938194bbfb724ed44c234b916.jpg?w=800&ssl=1&quality=75" alt="安华批准紧急拨款 修复打昔花园国中教师厕所"></div><p align="center"><em>安华批准紧急拨款 修复打昔花园国中教师厕所</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2c175889b5b7f01d8a44da9a9361da0a.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2c175889b5b7f01d8a44da9a9361da0a.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南18日讯）首相拿督斯里安华批准紧急拨款，维修及重新粉刷位于安邦的打昔花园国中（SMK Taman Tasik）教师厕所。
 
@@ -280,7 +358,7 @@ Sidec也将探讨把表现最佳的原型部署至Sidec AI Factory。
 
 “感谢一名关心校园情况的网民分享有关问题，我将密切跟进工程进展。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F02%2Fa3c5d10e6aa491cf32b3de84eb5f8a42.jpg&q=65" alt="安华：1198万援助奖掖予霹渔民"></div><p align="center"><em>安华：1198万援助奖掖予霹渔民</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/02/a3c5d10e6aa491cf32b3de84eb5f8a42.jpg?w=800&ssl=1&quality=75" alt="安华：1198万援助奖掖予霹渔民"></div><p align="center"><em>安华：1198万援助奖掖予霹渔民</em></p>
 
 乌克兰成网络攻击据点之一 安华：不排除政府资料外泄
 
@@ -322,9 +400,9 @@ Sidec也将探讨把表现最佳的原型部署至Sidec AI Factory。
 
 MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发送讯息的紧急预警系统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F67a142d0938c18b0aeb8d74d6a18587f.jpg&q=75" alt="张念群建议NADMA地方政府 商议开放MySiren使用权限"></div><p align="center"><em>张念群建议NADMA地方政府 商议开放MySiren使用权限</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/67a142d0938c18b0aeb8d74d6a18587f.jpg?w=800&ssl=1&quality=75" alt="张念群建议NADMA地方政府 商议开放MySiren使用权限"></div><p align="center"><em>张念群建议NADMA地方政府 商议开放MySiren使用权限</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F64eade7de3a246f8cc03476794c217d0.jpg&q=75" alt="法米促NADMA立即启动MySiren 确保居民获水灾风险资讯和警报"></div><p align="center"><em>法米促NADMA立即启动MySiren 确保居民获水灾风险资讯和警报</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/64eade7de3a246f8cc03476794c217d0.jpg?w=800&ssl=1&quality=75" alt="法米促NADMA立即启动MySiren 确保居民获水灾风险资讯和警报"></div><p align="center"><em>法米促NADMA立即启动MySiren 确保居民获水灾风险资讯和警报</em></p>
 
 標籤：MySiren、地方政府
 
@@ -334,7 +412,7 @@ MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发�
 
 *2026-12-18 11:52｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2F6bba0150d981e96b7c134e15c7336fdd.webp&q=75" alt="利用商业执照牟利 移民局雪州2区捕51名违规外劳"></div><p align="center"><em>利用商业执照牟利 移民局雪州2区捕51名违规外劳</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/6bba0150d981e96b7c134e15c7336fdd.webp?w=800&ssl=1&quality=75" alt="利用商业执照牟利 移民局雪州2区捕51名违规外劳"></div><p align="center"><em>利用商业执照牟利 移民局雪州2区捕51名违规外劳</em></p>
 
 （布城18日讯）马来西亚移民局识破外籍人士利用本地人的商业执照作为掩护，以牟取利益的伎俩，并成功在雪兰莪史里肯邦安及蒲种区，逮捕51名涉案人士。
 
@@ -352,13 +430,13 @@ MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发�
 
 “此次行动是移民局持续展开执法工作的其中一环，旨在打击非法移民滞留我国的问题，尤其是服务业领域，同时确保移民法律及条例，皆获严格遵守，绝不妥协。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F92022c58d325646d935df7ff8af95a35.webp&q=75" alt="窝藏及雇用非法外劳 雪州移民局开罚385万"></div><p align="center"><em>窝藏及雇用非法外劳 雪州移民局开罚385万</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/92022c58d325646d935df7ff8af95a35.webp?w=800&ssl=1&quality=75" alt="窝藏及雇用非法外劳 雪州移民局开罚385万"></div><p align="center"><em>窝藏及雇用非法外劳 雪州移民局开罚385万</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6729482bf69725a0bccc6688ed044f8c.jpg&q=75" alt="移民局凌晨突击卡尤阿拉组屋 255外籍人士落网"></div><p align="center"><em>移民局凌晨突击卡尤阿拉组屋 255外籍人士落网</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6729482bf69725a0bccc6688ed044f8c.jpg?w=800&ssl=1&quality=75" alt="移民局凌晨突击卡尤阿拉组屋 255外籍人士落网"></div><p align="center"><em>移民局凌晨突击卡尤阿拉组屋 255外籍人士落网</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6b5d23506ba710c55fbc8fe9964d0df7.jpg&q=75" alt="雪州6地点展开联合取缔行动 移民局逮捕68名外籍人士"></div><p align="center"><em>雪州6地点展开联合取缔行动 移民局逮捕68名外籍人士</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6b5d23506ba710c55fbc8fe9964d0df7.jpg?w=800&ssl=1&quality=70" alt="雪州6地点展开联合取缔行动 移民局逮捕68名外籍人士"></div><p align="center"><em>雪州6地点展开联合取缔行动 移民局逮捕68名外籍人士</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b0656cf8f1a2ffebad28920e5357bde.webp&q=75" alt="龙溪外籍人士聚集地卷土重来 移民局严密监督"></div><p align="center"><em>龙溪外籍人士聚集地卷土重来 移民局严密监督</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b0656cf8f1a2ffebad28920e5357bde.webp?w=800&ssl=1&quality=75" alt="龙溪外籍人士聚集地卷土重来 移民局严密监督"></div><p align="center"><em>龙溪外籍人士聚集地卷土重来 移民局严密监督</em></p>
 
 標籤：移民局、外籍人士、执法行动、商业执照
 
@@ -368,7 +446,7 @@ MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发�
 
 *2026-12-18 11:19｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F74e3af9d9fb63bc7929065a64a72c29d.jpg&q=75" alt="圣诞元旦假期大道车流料增11% PLUS吁民遵循建议出行时间"></div><p align="center"><em>圣诞元旦假期大道车流料增11% PLUS吁民遵循建议出行时间</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/74e3af9d9fb63bc7929065a64a72c29d.jpg?w=800&ssl=1&quality=75" alt="圣诞元旦假期大道车流料增11% PLUS吁民遵循建议出行时间"></div><p align="center"><em>圣诞元旦假期大道车流料增11% PLUS吁民遵循建议出行时间</em></p>
 
 （吉隆坡18日讯）圣诞节及2027年元旦假期即将来临，南北大道公司（PLUS）预计，大道在高峰日的车流量将增至每天多达210万辆次。
 
@@ -396,11 +474,11 @@ PLUS说，这些措施包括视当时交通状况，在34个策略性地点启�
 
 “做好这些准备有助于避免交易中断，并确保收费站交通更顺畅。若发生交易问题切勿倒车。请按下收费车道内的对讲机按钮，向工作人员寻求协助。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fb41faeafc3b7071622ab100d566d5f4b.png&q=75" alt="圣诞节料每日340万辆车使用大道 南北大道车流量最高"></div><p align="center"><em>圣诞节料每日340万辆车使用大道 南北大道车流量最高</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/b41faeafc3b7071622ab100d566d5f4b.png?w=800&ssl=1&quality=75" alt="圣诞节料每日340万辆车使用大道 南北大道车流量最高"></div><p align="center"><em>圣诞节料每日340万辆车使用大道 南北大道车流量最高</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fde195f08ed9528fb32e1b42c77d2f6b3.png&q=75" alt="国庆及学校假期高峰期 PLUS大道车流料达220万辆"></div><p align="center"><em>国庆及学校假期高峰期 PLUS大道车流料达220万辆</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/de195f08ed9528fb32e1b42c77d2f6b3.png?w=800&ssl=1&quality=75" alt="国庆及学校假期高峰期 PLUS大道车流料达220万辆"></div><p align="center"><em>国庆及学校假期高峰期 PLUS大道车流料达220万辆</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Ffdc95c05e760a8aa64a8498b5f7a6717.jpg&q=75" alt="ELITE北上精明通道下周起 关闭5个月让路维修"></div><p align="center"><em>ELITE北上精明通道下周起 关闭5个月让路维修</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/fdc95c05e760a8aa64a8498b5f7a6717.jpg?w=800&ssl=1&quality=75" alt="ELITE北上精明通道下周起 关闭5个月让路维修"></div><p align="center"><em>ELITE北上精明通道下周起 关闭5个月让路维修</em></p>
 
 標籤：南北大道、PLUS、元旦、车流量
 
@@ -410,11 +488,11 @@ PLUS说，这些措施包括视当时交通状况，在34个策略性地点启�
 
 *2026-12-18 11:00｜Sarah Zulkifli*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6aca80129babe4f10c900d0457bf865e.jpg&q=75" alt="UiTM学生设计获选 SS7社区绿色走廊料月底动工"></div><p align="center"><em>UiTM学生设计获选 SS7社区绿色走廊料月底动工</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6aca80129babe4f10c900d0457bf865e.jpg?w=800&ssl=1&quality=75" alt="UiTM学生设计获选 SS7社区绿色走廊料月底动工"></div><p align="center"><em>UiTM学生设计获选 SS7社区绿色走廊料月底动工</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc1bf7f29bffef417367688016d92a5a1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c1bf7f29bffef417367688016d92a5a1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F630d914a9012e3dbbb2129b419b31ee8.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/630d914a9012e3dbbb2129b419b31ee8.jpg?w=800&ssl=1&quality=75"></div>
 
 （八打灵再也18日讯）八打灵再也市政厅（MBPJ）计划将位于SS7区Lengkok Golf的一段400公尺长排水保留地，改造为社区绿色廊道，工程预计本月底动工。
 
@@ -450,13 +528,13 @@ PLUS说，这些措施包括视当时交通状况，在34个策略性地点启�
 
 莫哈末雅兹也希望，八打灵再也未来能发展为一座“活实验室”，通过地方政府、学术机构及社区之间的合作，共同探索解决城市发展挑战的创新方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbdebebe8b0fa9fc2177b8fdf5a990e27.jpg&q=75" alt="灵市政厅亮相东盟学习型城市大会 分享数码创新与终身学习计划"></div><p align="center"><em>灵市政厅亮相东盟学习型城市大会 分享数码创新与终身学习计划</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bdebebe8b0fa9fc2177b8fdf5a990e27.jpg?w=800&ssl=1&quality=75" alt="灵市政厅亮相东盟学习型城市大会 分享数码创新与终身学习计划"></div><p align="center"><em>灵市政厅亮相东盟学习型城市大会 分享数码创新与终身学习计划</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5a127876dc444eee24ca5084dea3a9c5.jpg&q=75" alt="灵市厅加强食肆卫生监管 151家饮食店遭勒令停业"></div><p align="center"><em>灵市厅加强食肆卫生监管 151家饮食店遭勒令停业</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5a127876dc444eee24ca5084dea3a9c5.jpg?w=800&ssl=1&quality=75" alt="灵市厅加强食肆卫生监管 151家饮食店遭勒令停业"></div><p align="center"><em>灵市厅加强食肆卫生监管 151家饮食店遭勒令停业</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1878df474a1b867e652ef54b2458dd95.jpg&q=75" alt="流浪者占用阿拉白沙罗巴士站 MBPJ完成清理恢复整洁"></div><p align="center"><em>流浪者占用阿拉白沙罗巴士站 MBPJ完成清理恢复整洁</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1878df474a1b867e652ef54b2458dd95.jpg?w=800&ssl=1&quality=75" alt="流浪者占用阿拉白沙罗巴士站 MBPJ完成清理恢复整洁"></div><p align="center"><em>流浪者占用阿拉白沙罗巴士站 MBPJ完成清理恢复整洁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F46f431358dd04fa67068badf4d16453d.jpg&q=75" alt="八打灵再也市厅表扬118干净食肆及公厕管理单位"></div><p align="center"><em>八打灵再也市厅表扬118干净食肆及公厕管理单位</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/46f431358dd04fa67068badf4d16453d.jpg?w=800&ssl=1&quality=75" alt="八打灵再也市厅表扬118干净食肆及公厕管理单位"></div><p align="center"><em>八打灵再也市厅表扬118干净食肆及公厕管理单位</em></p>
 
 標籤：MBPJ、UiTM、排水
 
@@ -468,7 +546,7 @@ PLUS说，这些措施包括视当时交通状况，在34个策略性地点启�
 
 巫统强调，该党早前召开的最高理事会议，从未讨论任何被指策动政变的“掀屋顶”行动，或撤换国家最高领导层。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F74a4dd39b4fdf8166efa2b5085423e67.png&q=75" alt="巫统否认策动“掀屋顶”夺权行动 总秘书解释仅讨论大选备战"></div><p align="center"><em>巫统否认策动“掀屋顶”夺权行动 总秘书解释仅讨论大选备战</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/74a4dd39b4fdf8166efa2b5085423e67.png?w=800&ssl=1&quality=75" alt="巫统否认策动“掀屋顶”夺权行动 总秘书解释仅讨论大选备战"></div><p align="center"><em>巫统否认策动“掀屋顶”夺权行动 总秘书解释仅讨论大选备战</em></p>
 
 （吉隆坡18日讯）巫统强调，该党早前召开的，从未讨论任何被指策动政变的“掀屋顶”（ tebuk atap）夺权行动，或撤换国家最高领导层。
 
@@ -484,15 +562,15 @@ PLUS说，这些措施包括视当时交通状况，在34个策略性地点启�
 
 巫统重申支持团结政府 阿莎丽娜：直至国会解散
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2018%2F12%2Fb535021b341f58bd6e6e24140757c144.jpg&q=75" alt="巫统重申支持团结政府 阿莎丽娜：直至国会解散"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2018/12/b535021b341f58bd6e6e24140757c144.jpg?w=800&ssl=1&quality=75" alt="巫统重申支持团结政府 阿莎丽娜：直至国会解散"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F293266fc065c4f7945c49f2827bef7c2.webp&q=75" alt="森州大臣风波：扎希与末哈山入宫觐见严端"></div><p align="center"><em>森州大臣风波：扎希与末哈山入宫觐见严端</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/293266fc065c4f7945c49f2827bef7c2.webp?w=800&ssl=1&quality=75" alt="森州大臣风波：扎希与末哈山入宫觐见严端"></div><p align="center"><em>森州大臣风波：扎希与末哈山入宫觐见严端</em></p>
 
 纳吉团结基金达筹款目标 巫统宣布关账户停止众筹
 
 被控发表冒犯基督教徒言论 巫统雪邦区部主席否认有罪
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F09%2F9b01860aaf1aef6653a1615ae7f4a0bf.webp&q=75" alt="被控发表冒犯基督教徒言论 巫统雪邦区部主席否认有罪"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/09/9b01860aaf1aef6653a1615ae7f4a0bf.webp?w=800&ssl=1&quality=75" alt="被控发表冒犯基督教徒言论 巫统雪邦区部主席否认有罪"></div>
 
 標籤：巫统、阿斯拉夫、全国大选
 
@@ -502,7 +580,7 @@ PLUS说，这些措施包括视当时交通状况，在34个策略性地点启�
 
 *2026-12-18 10:25｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fcb2c63d8d8ff9267e119647cf5623d80.png&q=75" alt="印尼东部发生6.3级地震 峇厘岛等数岛屿有震感"></div><p align="center"><em>印尼东部发生6.3级地震 峇厘岛等数岛屿有震感</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/cb2c63d8d8ff9267e119647cf5623d80.png?w=800&ssl=1&quality=75" alt="印尼东部发生6.3级地震 峇厘岛等数岛屿有震感"></div><p align="center"><em>印尼东部发生6.3级地震 峇厘岛等数岛屿有震感</em></p>
 
 （雅加达18日讯）印尼东部今日发生6.3级 地 震，包括热门旅游胜地峇厘岛在内的多个岛屿，均有震感，所幸此次地震并未引发海啸威胁。
 
@@ -520,11 +598,11 @@ PLUS说，这些措施包括视当时交通状况，在34个策略性地点启�
 
 此外，马来西亚气象局证实，印尼萨武海（Laut Savu）发生的地震不会对我国构成海啸威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F530aa976667034075e07b53100e0ca0c.jpg&q=75" alt="中国甘肃清晨地震62人遇难 逾6300间房屋受损"></div><p align="center"><em>中国甘肃清晨地震62人遇难 逾6300间房屋受损</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/530aa976667034075e07b53100e0ca0c.jpg?w=800&ssl=1&quality=75" alt="中国甘肃清晨地震62人遇难 逾6300间房屋受损"></div><p align="center"><em>中国甘肃清晨地震62人遇难 逾6300间房屋受损</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F171bc573bc2c3621ab2f7773e024980e.webp&q=75" alt="中国甘肃5.8级地震 多人死亡数人受困"></div><p align="center"><em>中国甘肃5.8级地震 多人死亡数人受困</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/171bc573bc2c3621ab2f7773e024980e.webp?w=800&ssl=1&quality=75" alt="中国甘肃5.8级地震 多人死亡数人受困"></div><p align="center"><em>中国甘肃5.8级地震 多人死亡数人受困</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F7418c8ef6c73ec3de57a593458722b4e.jpg&q=75" alt="沙巴兰瑙3.0级轻微地震 消拯局检查后无发现损坏"></div><p align="center"><em>沙巴兰瑙3.0级轻微地震 消拯局检查后无发现损坏</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/7418c8ef6c73ec3de57a593458722b4e.jpg?w=800&ssl=1&quality=75" alt="沙巴兰瑙3.0级轻微地震 消拯局检查后无发现损坏"></div><p align="center"><em>沙巴兰瑙3.0级轻微地震 消拯局检查后无发现损坏</em></p>
 
 標籤：地震、印尼、峇厘岛
 
@@ -536,7 +614,7 @@ PLUS说，这些措施包括视当时交通状况，在34个策略性地点启�
 
 泰国污染控制厅预测，12月18日至20日曼谷及周边PM2.5浓度再攀升，17日曼谷43监测站全数超标，最高达70.6微克。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fac2545f6eea6b562ffd553a7e0793048.png&q=75" alt="泰国16府空气品质不达标 曼谷及周边污染最严重"></div><p align="center"><em>泰国16府空气品质不达标 曼谷及周边污染最严重</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/ac2545f6eea6b562ffd553a7e0793048.png?w=800&ssl=1&quality=75" alt="泰国16府空气品质不达标 曼谷及周边污染最严重"></div><p align="center"><em>泰国16府空气品质不达标 曼谷及周边污染最严重</em></p>
 
 （曼谷18日讯）曼谷空气污染恐进一步恶化！泰国污染控制厅预测，12月18日至20日，曼谷及周边地区、中部与西部的PM2.5浓度将再度攀升，唯有北部与南部可望维持良好空气品质。
 
@@ -558,13 +636,13 @@ PLUS说，这些措施包括视当时交通状况，在34个策略性地点启�
 
 污染控制厅也呼吁民众密切留意自身健康，减少户外活动并佩戴适当防护装备；高风险及敏感族群更应限制外出，一旦出现不适症状，务必尽速就医。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2f5a6d989b593c8d1cd1608448e80876.webp&q=75" alt="深夜搬运大包裹引民众举报 3大马男子藏148袋冰毒被捕"></div><p align="center"><em>深夜搬运大包裹引民众举报 3大马男子藏148袋冰毒被捕</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2f5a6d989b593c8d1cd1608448e80876.webp?w=800&ssl=1&quality=75" alt="深夜搬运大包裹引民众举报 3大马男子藏148袋冰毒被捕"></div><p align="center"><em>深夜搬运大包裹引民众举报 3大马男子藏148袋冰毒被捕</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fc9724bbdcb4e4c3631030bd028122ab0.jpg&q=75" alt="曼谷暴雨成灾 数千人撤往疏散中心"></div><p align="center"><em>曼谷暴雨成灾 数千人撤往疏散中心</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/c9724bbdcb4e4c3631030bd028122ab0.jpg?w=800&ssl=1&quality=75" alt="曼谷暴雨成灾 数千人撤往疏散中心"></div><p align="center"><em>曼谷暴雨成灾 数千人撤往疏散中心</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F03%2F9103393f5a8b6582bca3049e55d6dc01.webp&q=75" alt="曼谷昭披耶河渡轮撞码头 24人受伤包括2名大马人"></div><p align="center"><em>曼谷昭披耶河渡轮撞码头 24人受伤包括2名大马人</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/03/9103393f5a8b6582bca3049e55d6dc01.webp?w=800&ssl=1&quality=75" alt="曼谷昭披耶河渡轮撞码头 24人受伤包括2名大马人"></div><p align="center"><em>曼谷昭披耶河渡轮撞码头 24人受伤包括2名大马人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F34cb3535c226d5582111e668ce803be8.jpg&q=75" alt="曼谷洪灾消退"></div><p align="center"><em>曼谷洪灾消退</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/34cb3535c226d5582111e668ce803be8.jpg?w=800&ssl=1&quality=75" alt="曼谷洪灾消退"></div><p align="center"><em>曼谷洪灾消退</em></p>
 
 標籤：曼谷、空气污染指数、泰国
 
@@ -574,7 +652,7 @@ PLUS说，这些措施包括视当时交通状况，在34个策略性地点启�
 
 *2026-12-18 09:49｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F025c3baf54d535c93c74153508c29f16.jpg&q=75" alt="MyNIISe二维码通关扩至4个码头 明年1月1日启用"></div><p align="center"><em>MyNIISe二维码通关扩至4个码头 明年1月1日启用</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/025c3baf54d535c93c74153508c29f16.jpg?w=800&ssl=1&quality=75" alt="MyNIISe二维码通关扩至4个码头 明年1月1日启用"></div><p align="center"><em>MyNIISe二维码通关扩至4个码头 明年1月1日启用</em></p>
 
 （莎阿南18日讯）国家综合移民系统（MyNIISe）手机应用程式的二维码通关服务将从明年1月1日起，扩大至国内4个主要海上入境处，让乘客可选择使用二维码办理移民检查手续。
 
@@ -592,13 +670,13 @@ PLUS说，这些措施包括视当时交通状况，在34个策略性地点启�
 
 目前提供这项服务的地点包括吉隆坡国际机场（KLIA）第一及第二航站楼、柔佛新山苏丹依斯干达大厦移民、关税及检疫综合大厦（BSI）、苏丹阿布巴卡综合大厦（KSAB），以及砂拉越与汶莱边境入境处。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F50426bbab203283f26d5073486021760.png&q=75" alt="MyNIISe明年1月落实 逾150万人已登记使用"></div><p align="center"><em>MyNIISe明年1月落实 逾150万人已登记使用</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/50426bbab203283f26d5073486021760.png?w=800&ssl=1&quality=75" alt="MyNIISe明年1月落实 逾150万人已登记使用"></div><p align="center"><em>MyNIISe明年1月落实 逾150万人已登记使用</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F4da43f4e145f2924361961a3152e9ee0.png&q=75" alt="内长：BSI关卡MyNIISe二维码用户 今起优先通关"></div><p align="center"><em>内长：BSI关卡MyNIISe二维码用户 今起优先通关</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/4da43f4e145f2924361961a3152e9ee0.png?w=800&ssl=1&quality=75" alt="内长：BSI关卡MyNIISe二维码用户 今起优先通关"></div><p align="center"><em>内长：BSI关卡MyNIISe二维码用户 今起优先通关</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F9013e8d6f96c39ce66837c96c9b14ca5.webp&q=75" alt="巴生港及浮罗交怡港 1215起启用MyNIISe二维码通关"></div><p align="center"><em>巴生港及浮罗交怡港 1215起启用MyNIISe二维码通关</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/9013e8d6f96c39ce66837c96c9b14ca5.webp?w=800&ssl=1&quality=75" alt="巴生港及浮罗交怡港 1215起启用MyNIISe二维码通关"></div><p align="center"><em>巴生港及浮罗交怡港 1215起启用MyNIISe二维码通关</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fb27e5e95295db1f5b5c274d87f274932.jpg&q=75" alt="告别出入境繁琐流程 MyNIISe带来数码新体验"></div><p align="center"><em>告别出入境繁琐流程 MyNIISe带来数码新体验</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/b27e5e95295db1f5b5c274d87f274932.jpg?w=800&ssl=1&quality=75" alt="告别出入境繁琐流程 MyNIISe带来数码新体验"></div><p align="center"><em>告别出入境繁琐流程 MyNIISe带来数码新体验</em></p>
 
 標籤：MyNIISe、内政部、码头
 
@@ -798,59 +876,13 @@ SPM试卷外泄案3名被告向怡保高庭申请保释，高庭裁定辩方程�
 
 首相也提醒民众，在进行任何可疑的线上交易之前，务必先向有关当局交叉核实相关资讯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7e4f675938194bbfb724ed44c234b916.jpg&q=75" alt="安华批准紧急拨款 修复打昔花园国中教师厕所"></div><p align="center"><em>安华批准紧急拨款 修复打昔花园国中教师厕所</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7e4f675938194bbfb724ed44c234b916.jpg?w=800&ssl=1&quality=75" alt="安华批准紧急拨款 修复打昔花园国中教师厕所"></div><p align="center"><em>安华批准紧急拨款 修复打昔花园国中教师厕所</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F388759539bc8bf4a9280420ace12e48f.jpg&q=75" alt="企业黑手党报告期限将届 安华指示向内阁汇报进展"></div><p align="center"><em>企业黑手党报告期限将届 安华指示向内阁汇报进展</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2018%2F09%2F0852d270bc1ce3da959876fcee7aee86.jpg&q=75" alt="安华：政府重点提升教育素质 不仓促恢复UPSR与PT3"></div><p align="center"><em>安华：政府重点提升教育素质 不仓促恢复UPSR与PT3</em></p>
 
 標籤：安华、乌克兰、网络攻击、资料
-
-
----
-### 阿米鲁丁促加强执法 取缔无认证鸡只屠宰场
-
-*2026-12-18 08:10｜Suhaila Shahrul Annuar*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc979b0b670cdcb0cfd61d43d92648da0.jpg&q=75" alt="阿米鲁丁促加强执法 取缔无认证鸡只屠宰场"></div><p align="center"><em>阿米鲁丁促加强执法 取缔无认证鸡只屠宰场</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F50134bc9cc4fcc7f93958b3a8d9700d9.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb53b2151652c2c6e2958c7fcb5cb20c6.jpg&q=75"></div>
-
-（沙白安南18日讯）雪兰莪州大臣阿米鲁丁促请当局加强执法，严厉取缔没有获得认证及资格的屠宰场，确保业者遵守既定条例。
-
-阿米鲁丁指出，遵守相关规定不仅涉及商业盈利，也关系到宗教教义，以及穆斯林消费者的权益。
-
-他赞扬雪州伊斯兰宗教局（JAIS）采取行动，并呼吁各单位加强合作，对违规业者采取更严厉措施。
-
-“我也呼吁所有食品经营者，尤其是涉及鸡只等动物屠宰的业者，必须申请执照，并聘用具备认证资格的屠宰员。
-
-“这不仅是商业盈亏的问题，也涉及穆斯林的宗教教义，而当地大部分穆斯林都从有关地区获取鸡肉供应。”
-
-阿米鲁丁今日巡视沙白安南县应对大涨潮现象的准备工作后，接受媒体访问时这么表示。
-
-他认为，当局应更频密地展开提醒及执法行动，确保所有业者遵守既定规定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1e41b0bfec1f71014171a07d16db93ce.jpg&q=75"></div>
-
-其中包括一家位于蒲种的屠宰场，该场所于今年10月 遭突击检查 ，当时怀疑其屠宰程序不符合伊斯兰教法。
-
-调查发现，鸡只在遭受超过允许电压的电击、死亡后才被屠宰。
-
-此外，雪州伊斯兰宗教局与莎阿南市政厅（MBSA）及国内贸易及生活成本部雪州分局（KPDN） 展开联合执法行动 后，另有4家没有获得认证及资格的鸡只屠宰场被勒令立即停业。
-
-所有涉事场所也因违反2007年莎阿南市政厅食品场所执照小条例而接获罚单，执法人员同时充公相关物品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4305656f5004cb74b1b8b1963d996698.jpg&q=75" alt="理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度"></div><p align="center"><em>理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F99979136b73a735a25cff30786f73510.jpg&q=75" alt="“别等损坏才处理” 阿米鲁丁促JKR按数据定期维修"></div><p align="center"><em>“别等损坏才处理” 阿米鲁丁促JKR按数据定期维修</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0546ae2dfa56e7b3bf847482e9b60aa5.jpg&q=75" alt="NADMA与各机构紧密合作 强化天气雷达监测系统"></div><p align="center"><em>NADMA与各机构紧密合作 强化天气雷达监测系统</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe35fe66f0be78203fad9a1aa22eeb644.jpg&q=75" alt="阿米鲁丁：人民比政治重要 雪州全力投入救灾"></div><p align="center"><em>阿米鲁丁：人民比政治重要 雪州全力投入救灾</em></p>
-
-標籤：雪州大臣、阿米鲁丁、宰鸡场
 
 
 ---
@@ -904,7 +936,7 @@ SPM试卷外泄案3名被告向怡保高庭申请保释，高庭裁定辩方程�
 
 巫统重申续留团结政府，阿莎丽娜指支持安华立场不变，直至第15届国会解散，首要任务确保行政稳定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2018%2F12%2Fb535021b341f58bd6e6e24140757c144.jpg&q=75" alt="巫统重申支持团结政府 阿莎丽娜：直至国会解散"></div><p align="center"><em>巫统重申支持团结政府 阿莎丽娜：直至国会解散</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2018/12/b535021b341f58bd6e6e24140757c144.jpg?w=800&ssl=1&quality=75" alt="巫统重申支持团结政府 阿莎丽娜：直至国会解散"></div><p align="center"><em>巫统重申支持团结政府 阿莎丽娜：直至国会解散</em></p>
 
 （莎阿南18日讯）巫统重申将继续留在团结政府，并在第15届国会解散前持续支持首相拿督斯里安华领导的政府。
 
@@ -922,11 +954,11 @@ SPM试卷外泄案3名被告向怡保高庭申请保释，高庭裁定辩方程�
 
 安华昨日也曾表示，许多巫统领袖认为，团结政府的合作关系应持续至本届政府任期届满。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F74a4dd39b4fdf8166efa2b5085423e67.png&q=75" alt="巫统否认策动“掀屋顶”夺权行动 总秘书解释仅讨论大选备战"></div><p align="center"><em>巫统否认策动“掀屋顶”夺权行动 总秘书解释仅讨论大选备战</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/74a4dd39b4fdf8166efa2b5085423e67.png?w=800&ssl=1&quality=75" alt="巫统否认策动“掀屋顶”夺权行动 总秘书解释仅讨论大选备战"></div><p align="center"><em>巫统否认策动“掀屋顶”夺权行动 总秘书解释仅讨论大选备战</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F293266fc065c4f7945c49f2827bef7c2.webp&q=75" alt="森州大臣风波：扎希与末哈山入宫觐见严端"></div><p align="center"><em>森州大臣风波：扎希与末哈山入宫觐见严端</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/293266fc065c4f7945c49f2827bef7c2.webp?w=800&ssl=1&quality=75" alt="森州大臣风波：扎希与末哈山入宫觐见严端"></div><p align="center"><em>森州大臣风波：扎希与末哈山入宫觐见严端</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F09%2F9b01860aaf1aef6653a1615ae7f4a0bf.webp&q=75" alt="被控发表冒犯基督教徒言论 巫统雪邦区部主席否认有罪"></div><p align="center"><em>被控发表冒犯基督教徒言论 巫统雪邦区部主席否认有罪</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/09/9b01860aaf1aef6653a1615ae7f4a0bf.webp?w=800&ssl=1&quality=75" alt="被控发表冒犯基督教徒言论 巫统雪邦区部主席否认有罪"></div><p align="center"><em>被控发表冒犯基督教徒言论 巫统雪邦区部主席否认有罪</em></p>
 
 標籤：巫统、团结政府
 
@@ -1181,6 +1213,52 @@ MakerLab是一种创意学习空间，让学生通过机器人技术、编程及
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F02%2F9eb46fe5e91ba9c75898cc9e10a76cc0.jpg&q=75" alt="公立大专无线网络计划近尾声 张念群：预计本月底全面完工"></div><p align="center"><em>公立大专无线网络计划近尾声 张念群：预计本月底全面完工</em></p>
 
 標籤：张念群、通讯及多媒体委员会（MCMC）、林冠英、创客实验室
+
+
+---
+### 阿米鲁丁促加强执法 取缔无认证鸡只屠宰场
+
+*2026-12-18 08:10｜Suhaila Shahrul Annuar*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc979b0b670cdcb0cfd61d43d92648da0.jpg&q=75" alt="阿米鲁丁促加强执法 取缔无认证鸡只屠宰场"></div><p align="center"><em>阿米鲁丁促加强执法 取缔无认证鸡只屠宰场</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F50134bc9cc4fcc7f93958b3a8d9700d9.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb53b2151652c2c6e2958c7fcb5cb20c6.jpg&q=75"></div>
+
+（沙白安南18日讯）雪兰莪州大臣阿米鲁丁促请当局加强执法，严厉取缔没有获得认证及资格的屠宰场，确保业者遵守既定条例。
+
+阿米鲁丁指出，遵守相关规定不仅涉及商业盈利，也关系到宗教教义，以及穆斯林消费者的权益。
+
+他赞扬雪州伊斯兰宗教局（JAIS）采取行动，并呼吁各单位加强合作，对违规业者采取更严厉措施。
+
+“我也呼吁所有食品经营者，尤其是涉及鸡只等动物屠宰的业者，必须申请执照，并聘用具备认证资格的屠宰员。
+
+“这不仅是商业盈亏的问题，也涉及穆斯林的宗教教义，而当地大部分穆斯林都从有关地区获取鸡肉供应。”
+
+阿米鲁丁今日巡视沙白安南县应对大涨潮现象的准备工作后，接受媒体访问时这么表示。
+
+他认为，当局应更频密地展开提醒及执法行动，确保所有业者遵守既定规定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1e41b0bfec1f71014171a07d16db93ce.jpg&q=75"></div>
+
+其中包括一家位于蒲种的屠宰场，该场所于今年10月 遭突击检查 ，当时怀疑其屠宰程序不符合伊斯兰教法。
+
+调查发现，鸡只在遭受超过允许电压的电击、死亡后才被屠宰。
+
+此外，雪州伊斯兰宗教局与莎阿南市政厅（MBSA）及国内贸易及生活成本部雪州分局（KPDN） 展开联合执法行动 后，另有4家没有获得认证及资格的鸡只屠宰场被勒令立即停业。
+
+所有涉事场所也因违反2007年莎阿南市政厅食品场所执照小条例而接获罚单，执法人员同时充公相关物品。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4305656f5004cb74b1b8b1963d996698.jpg&q=75" alt="理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度"></div><p align="center"><em>理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F99979136b73a735a25cff30786f73510.jpg&q=75" alt="“别等损坏才处理” 阿米鲁丁促JKR按数据定期维修"></div><p align="center"><em>“别等损坏才处理” 阿米鲁丁促JKR按数据定期维修</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0546ae2dfa56e7b3bf847482e9b60aa5.jpg&q=75" alt="NADMA与各机构紧密合作 强化天气雷达监测系统"></div><p align="center"><em>NADMA与各机构紧密合作 强化天气雷达监测系统</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe35fe66f0be78203fad9a1aa22eeb644.jpg&q=75" alt="阿米鲁丁：人民比政治重要 雪州全力投入救灾"></div><p align="center"><em>阿米鲁丁：人民比政治重要 雪州全力投入救灾</em></p>
+
+標籤：雪州大臣、阿米鲁丁、宰鸡场
 
 
 ---
@@ -1647,98 +1725,6 @@ MPAJ吁关注骨痛热症 及早行动防患未然
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2F077b09a50d813f8f634849507752ad4e.jpg&q=75" alt="应对非传染疾病上升 雪州加强预防与早期筛查"></div><p align="center"><em>应对非传染疾病上升 雪州加强预防与早期筛查</em></p>
 
 標籤：雪州保健卡计划、ISS、Selgate、阿米鲁丁
-
-
----
-### 雪州PICKLESPARK计划达标 着力培养匹克球年轻人才
-
-*2026-12-18 01:19｜Suhaila Shahrul Annuar*
-
-雪州PICKLESPARK计划达标，为50校500学生及100教师提供匹克球培训，覆盖五大区域并拓展场地。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F235feba1549c5eb140ab2cd9f5e51a3e.jpg&q=75" alt="雪州PICKLESPARK计划达标 着力培养匹克球年轻人才"></div><p align="center"><em>雪州PICKLESPARK计划达标 着力培养匹克球年轻人才</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F78c6452ad9d867ea2d03b740c9a08efa.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F8dd8c83802c39586982f66fdfbfee758.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F791fa2bf746f39ef0d7aefee1517210c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F898c759f395470a7251d0e1e02329a03.jpg&q=75"></div>
-
-（莎阿南18日讯）雪兰莪州匹克球发展计划 （PICKLESPARK） 成功达标，已为来自50所学校的500名学生提供培训，在年轻一代中推广这项运动，并发掘具有潜力的新秀。
-
-雪州青年、体育及企业家事务行政议员纳兹旺表示，这项计划由2025年雪兰莪州财政预算案提出的 雪兰莪匹克球嘉年华 重新整合而成。计划不仅惠及学生，也为100名教师提供接触匹克球并接受培训的机会。
-
-计划于今年5月左右启动，覆盖州内五大区域，包括莎阿南与巴生、蒲种与梳邦、八打灵再也与白沙罗、加影与无拉港，以及士拉央与万挠。
-
-纳兹旺向《雪兰莪媒体》指出，PICKLESPARK的目标不仅是向学生介绍匹克球，更重要的是搭建平台，培养运动兴趣、发掘新人才，并释放他们的运动潜能。
-
-参与计划的教师同步接受教练培训，以便将所学带回各自学校，推动匹克球在校园持续发展。
-
-他希望，这些努力能鼓励年轻人养成健康生活方式，同时为潜力新秀创造更多成长机会，让他们日后有机会代表雪兰莪参加更高水平赛事。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Ff5ad1108d299fdf6cf801ce5d783fcb9.jpg&q=75"></div>
-
-这项计划由多个单位共同推动，合作伙伴包括雪兰莪州体育理事会、雪兰莪州教育局、各地方政府、玛拉工艺大学及雪兰莪匹克球协会。
-
-纳兹旺透露，州政府看好匹克球的发展潜力，目前正研究如何更有效利用现有体育设施，为这项运动拓展空间。
-
-相关工作包括与地方政府合作，根据各地区实际需求与场地适用性，物色合适的羽球场和空地，并提升为可供匹克球使用的场地。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F88702c3925690ca9a6f9419551f8b1a8.jpg&q=75"></div>
-
-他强调，州政府的目标不仅是增加球场数量，更要让更多雪兰莪人享受这项运动，确保年轻人、社区居民及家庭都有机会参与。
-
-匹克球 的发展不应局限于休闲娱乐，还须加强人才培育、系统化训练，以及参与更高水平的竞技赛事。
-
-州政府将持续发掘可用空间与发展机会，推动匹克球成长，让雪兰莪成为这项运动蓬勃发展的州属，并具备培养优秀选手、登上全国竞技舞台的实力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2339b75e41cddb46123f0a37780bad3f.jpg&q=75" alt="Picklespark走进校园 培育匹克球新秀冲州队"></div><p align="center"><em>Picklespark走进校园 培育匹克球新秀冲州队</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fdbf9702b46d894a2f8d4b44620d11743.jpg&q=75" alt="Picklespark放眼培训500学生 发掘雪州匹克球人才"></div><p align="center"><em>Picklespark放眼培训500学生 发掘雪州匹克球人才</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F940706ae904e362a4e644d48db0d7be1.jpg&q=75" alt="雪州匹克球大满贯赛 带动旅游潜力与经济"></div><p align="center"><em>雪州匹克球大满贯赛 带动旅游潜力与经济</em></p>
-
-標籤：PICKLESPARK、匹克球、纳兹旺
-
-
----
-### 莎阿南市政厅推乐龄人士免停车费优惠 须年满60岁
-
-*2026-12-18 00:00｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F01%2Ff3296d4d44678d5a9033c947447abe89.jpg&q=75" alt="莎阿南市政厅推乐龄人士免停车费优惠 须年满60岁"></div><p align="center"><em>莎阿南市政厅推乐龄人士免停车费优惠 须年满60岁</em></p>
-
-（莎阿南18日讯）莎阿南市政厅（MBSA）为符合资格的乐龄人士提供免费停车优惠，申请者须年满60岁，并符合指定条件。
-
-莎阿南市政厅通过脸书发文指出，这项措施是当局向乐龄群体表达关怀的其中一项举措。
-
-申请者除了必须年满60岁，也必须是莎阿南市政厅辖区内的门牌税纳税人。
-
-此外，申请免费停车优惠的车辆必须注册在有关乐龄人士名下，每份申请仅限一辆车。
-
-当局指出，符合资格者可扫描二维码，获取申请表格及相关申请条件。
-
-如有疑问，公众可联系莎阿南市政厅财政局收入管理组，亲临MBSA大厦21楼，或拨打03-5510 5133，转接1658或1757查询。
-
-双溪毛糯新镇饮食摊老旧 莎市厅拟重建提升舒适度
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fba134bd3912ed0bdf41aef67efdeb098.jpg&q=75" alt="双溪毛糯新镇饮食摊老旧 莎市厅拟重建提升舒适度"></div>
-
-实达阿南山坡土崩区已铺设帆布 防范二次坍塌
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa290695d999910b258865d1dfc166f81.jpg&q=65" alt="实达阿南山坡土崩区已铺设帆布 防范二次坍塌"></div>
-
-实达阿南土崩区铺防水帆布防再崩塌 市厅促地主修复斜坡
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc948455cc3597fab61f9d9053a966054.jpg&q=50" alt="实达阿南土崩区铺防水帆布防再崩塌 市厅促地主修复斜坡"></div>
-
-MBSA全体职员承诺与市长 齐心加强服务传递
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2F3b058904cd902e04ac24a0ee816960a7.webp&q=75" alt="MBSA全体职员承诺与市长 齐心加强服务传递"></div>
-
-標籤：MBSA、乐龄人士、停车
 
 
 ---
@@ -2212,7 +2198,7 @@ MBSA全体职员承诺与市长 齐心加强服务传递
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fabfc56397044479baa293c857f87b2f4.jpg&q=75" alt="警捣巴生港口贩毒集团 起5205万毒品捕10人"></div><p align="center"><em>警捣巴生港口贩毒集团 起5205万毒品捕10人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F9013e8d6f96c39ce66837c96c9b14ca5.webp&q=75" alt="巴生港及浮罗交怡港 1215起启用MyNIISe二维码通关"></div><p align="center"><em>巴生港及浮罗交怡港 1215起启用MyNIISe二维码通关</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/9013e8d6f96c39ce66837c96c9b14ca5.webp?w=800&ssl=1&quality=75" alt="巴生港及浮罗交怡港 1215起启用MyNIISe二维码通关"></div><p align="center"><em>巴生港及浮罗交怡港 1215起启用MyNIISe二维码通关</em></p>
 
 標籤：巴生港口、巴生港务局、港口、谢汉廷、蔡胜华、报关行、货运
 
@@ -2474,7 +2460,7 @@ Car Medic呼吁车主切勿将废车弃之不理，尤其报废程序目前已�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F6f0fe7dadb18b4d91d6531be18fb105a.jpg&q=75" alt="安邦市会今年销毁276废车 一站式中心助民众报废"></div><p align="center"><em>安邦市会今年销毁276废车 一站式中心助民众报废</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fdf2d8719d73bf8fd0d01b855d699e155.jpg&q=75" alt="3管道加速废弃车处置程序 房政部新指南料明年2月落实"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/df2d8719d73bf8fd0d01b855d699e155.jpg?w=800&ssl=1&quality=75" alt="3管道加速废弃车处置程序 房政部新指南料明年2月落实"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c1347021ac8a431a0f6eecd66ccb11c.jpg&q=70" alt="法米：内阁同意修订弃置车管理指南"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
 
@@ -2540,7 +2526,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 “我们目前在雪州与加影市议会合作，同时希望把此模式推广至全雪州，欢迎与其他地方政府合作，加速清理废车，改善社区环境。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fdf2d8719d73bf8fd0d01b855d699e155.jpg&q=75" alt="3管道加速废弃车处置程序 房政部新指南料明年2月落实"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/df2d8719d73bf8fd0d01b855d699e155.jpg?w=800&ssl=1&quality=75" alt="3管道加速废弃车处置程序 房政部新指南料明年2月落实"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c1347021ac8a431a0f6eecd66ccb11c.jpg&q=70" alt="法米：内阁同意修订弃置车管理指南"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
 
@@ -3616,7 +3602,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 适耕庄热浪沙滩的游乐园充满梦幻少女感，是新晋的打卡景点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F12%2F93da0c982586745af0156d1c1ad0d60d.jpg&q=75" alt="雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！"></div><p align="center"><em>雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！</em></p>
 
@@ -3786,7 +3772,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 📍 643-C,Tkt Bawah,Jalan Merdeka,Kg.Baru Ampang 68000,Selangor.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -3916,7 +3902,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 双溪威新村历史文物馆是雪兰莪州首个设立历史文物馆的新村（摄影：Remy Ariffin/Media Selangor）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -3978,7 +3964,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 2025雪州旅游年的项目和活动多达60多个，并特别推广与注重生态旅游、农业、艺术和文化等几个领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -4332,7 +4318,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b9c4b9fcd1b708cd800f8160ee87ebb.jpg&q=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F9e9e4e2bd8ee20397dfc53c346dc6c9b.jpg&q=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div><p align="center"><em>鼓浪屿号停靠巴生港口 雪州旅游业迎新契机</em></p>
 
@@ -4880,7 +4866,7 @@ klang_tourism_19&20：
 
 雪州旅游展惊喜连连 民众游客争相探索隐藏景点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div>
 
 鼓浪屿号停靠巴生港口 雪州旅游业迎新契机
 

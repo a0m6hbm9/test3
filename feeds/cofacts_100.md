@@ -1,3 +1,29 @@
+### https://www.facebook.com/share/v/1ARAEFcpwM/?mibextid=wwXIfr
+
+*2026-12-19 01:19｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1ARAEFcpwM/?mibextid=wwXIfr
+
+
+---
+### https://youtube.com/shorts/3MDO_jsGprc?si=6M5ZyGAHYVBI3fPp
+
+*2026-12-19 01:06｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/3MDO_jsGprc?si=6M5ZyGAHYVBI3fPp
+
+
+---
+### 這一屆的立法院，從來沒有正常的在正確的年度完成預算審核。
+
+*2026-12-19 00:56｜Cofacts 真的假的（社群查核資料）*
+
+這一屆的立法院，從來沒有正常的在正確的年度完成預算審核。
+
+無論哪個黨執政，每年都還是可以討論完明年預算，但這一屆的，完全不是，這就是上次公民發動罷免的原因之一。
+
+
+---
 ### https://youtu.be/onhg2C6eRZY?si=5Y3OkhcJvHHbBYdX
 
 *2026-12-19 00:42｜Cofacts 真的假的（社群查核資料）*
@@ -1979,43 +2005,3 @@ https://restful-living.cloud/Ap-v1/zh-Hant/?ma_src=6b0e3705126dd4937b6512c1&lpto
 我為你準備了一份聖誕驚喜 🎄
 
 點一下星星吧 👇
-
-
----
-### https://www.facebook.com/share/p/1DAUSJBkSV/?mibextid=wwXIfr
-
-*2026-12-17 12:01｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/p/1DAUSJBkSV/?mibextid=wwXIfr
-
-
----
-### 強烈建議大家把這二隻電話號碼存到自己的手機通訊錄裡
-
-*2026-12-17 11:38｜Cofacts 真的假的（社群查核資料）*
-
-強烈建議大家把這二隻電話號碼存到自己的手機通訊錄裡
-
-法務部調查局:
-
-電話: 0800-007-007
-
-國家NCC專線:
-
-電話: 0800-177-177
-
-
----
-### https://youtu.be/c8qx_x2cw1Y?si=-QsmyNQlocs-BcXj
-
-*2026-12-17 11:37｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/c8qx_x2cw1Y?si=-QsmyNQlocs-BcXj
-
-
----
-### https://www.facebook.com/share/r/19zWQsVvBz/
-
-*2026-12-17 11:23｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/19zWQsVvBz/

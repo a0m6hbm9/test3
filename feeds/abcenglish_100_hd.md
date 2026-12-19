@@ -1,3 +1,43 @@
+### Building the railway that linked WA to the nation
+
+*2026-12-19 01:33｜Emma Wynne*
+
+An archival exhibition tells the story of how a landmark infrastructure project built with the aid of camels brought Australia together after federation.
+
+標籤：History、Regional Communities、Trains
+
+
+---
+### Labor MPs urge rivals not to play politics with antisemitism royal commission
+
+*2026-12-19 01:09｜Jake Evans*
+
+Labor MPs urge their political rivals not to play politics with the findings of the Royal Commission on Antisemitism and Social Cohesion after it endorsed several policies previously opposed by the Coalition and state governments.
+
+標籤：Royal Commissions、Federal Government、Government and Politics、Federal Parliament、Terrorism、Security Intelligence、Gun Control、Social Media
+
+
+---
+### Saving Gabby 'the most rewarding thing' for new owner
+
+*2026-12-19 01:02｜Briana Fiore*
+
+Gabby was severely emaciated but has found a new home via the RSPCA, with the charity predicting a rise in animals being surrendered due to cost-of-living pressures.
+
+標籤：Animal Cruelty、Dogs、Pets
+
+
+---
+### Tribunal rules 13-year-old's confinement justified over safety concerns
+
+*2026-12-19 00:58｜Christopher Testa*
+
+A tribunal has upheld the Queensland child safety department's decision to keep a teenage boy in "restrictive" confinement in his care home because of concerns that he would commit sexual assaults, run onto train tracks or be shot by police.
+
+標籤：Courts、Children、Child Abuse、Child Sexual Abuse
+
+
+---
 ### US soldier who won bet on Nicolás Maduro removal found guilty of wire fraud
 
 *2026-12-19 00:42*
@@ -8,7 +48,7 @@ The special forces soldier was acquitted on additional charges, including allega
 
 
 ---
-### Police tell court of truck driver's failure to stop after fatal hit-and-run
+### Police disappointed truck driver wasn't charged for fatal 'hit-and-run'
 
 *2026-12-19 00:31｜James Elton*
 
@@ -18,11 +58,11 @@ Northern Territory police wanted the driver of a truck that struck and killed a 
 
 
 ---
-### Live: Head eyeing another Adelaide Oval ton as Aussies resume on day three
+### Live: Head delights home crowd with another Adelaide Oval ton
 
 *2026-12-19 00:07｜Chris De Silva, Dean Bilton, and Henry Hanson*
 
-Travis Head and Steve Smith resume on day three, hoping to push Australia towards New Zealand's first-innings score of 384. Follow live.
+Local boy Travis Head has passed three figures at Adelaide Oval for the fifth Test in a row, with Australia having made a positive start to day three. Follow live.
 
 標籤：Cricket、Sport
 
@@ -54,7 +94,7 @@ A young rider is dead and his 15-year-old female pillion passenger is in hospita
 
 The deep south in the United States and rural Queensland have a lot in common, including becoming sought-after destinations for data centre developers.
 
-標籤：Data Centres
+標籤：Data Centres、Agriculture、Regional Development and Planning
 
 
 ---
@@ -78,11 +118,11 @@ They are two simple ingredients but they come together to make one of the world'
 
 
 ---
-### Kmart becomes latest to reveal customer data breach via third party
+### Kmart, Officeworks latest to reveal customer data breach via third party
 
 *2026-12-18 22:35｜Brianna Morris-Grant*
 
-The retail giant issues a notice to customers confirming their data has been accessed following a cybersecurity breach at third-party provider Yotpo.
+Retail giants Kmart and Officeworks issue a notice to customers confirming their data has been accessed following cybersecurity breaches at third-party providers.
 
 標籤：Cyber Security、Business, Economics and Finance、Consumer Protection
 
@@ -205,43 +245,3 @@ A stalled gun buyback scheme introduced in the wake of last year's terror attack
 A proposal to rename K'gari may have exposed a Queensland LNP government keen to head off One Nation, writes Alex Brewster.
 
 標籤：State and Territory Government
-
-
----
-### Canberrans can't afford to donate their normal contributions this festive season
-
-*2026-12-18 21:06｜Annabel Whitehouse*
-
-With soaring cost of living engulfing the ACT, many charities are struggling to meet the demand of those in need during the holidays, but insist Canberrans are still being generous this festive season.
-
-標籤：Charities、Cost of Living、Christmas
-
-
----
-### Rubbish strike to hit bin collections across Victoria ahead of Christmas
-
-*2026-12-18 20:59｜Danielle Pope*
-
-Hundreds of Cleanaway workers are expected to walk off the job on Monday morning, throwing bin collection into chaos.
-
-標籤：Industrial Relations、Wages and Benefits、Recycling and Waste Management、Unions
-
-
----
-### Murdered NSW woman's loved ones question slow police response
-
-*2026-12-18 20:30｜Hannah Ross*
-
-A victim's grieving family cannot help but dwell on whether "things could have been different" if police had responded sooner.
-
-標籤：Courts
-
-
----
-### Australia and Sri Lanka medicos help collapsed groundskeeper at rained-out ODI
-
-*2026-12-18 20:14*
-
-A member of the ground staff in Dambulla is assisted by Australia and Sri Lanka team staff after collapsing on the field during a rained-out second ODI.
-
-標籤：Cricket、Sport

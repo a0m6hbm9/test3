@@ -1,3 +1,23 @@
+### Hundreds turn out in New York for Jacky Liang funeral
+
+*2026-12-19 09:07*
+
+added by RTHK
+
+Hundreds turn out in New York for Jacky Liang funeral
+
+2026-12-19 HKT 09:07
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882119_1_20261219090725.jpg?w=800&ssl=1&quality=75" alt="Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters"></div>
+
+Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters
+
+Hundreds of mourners, including New York City Mayor Zohran Mamdani and New York Governor Kathy Hochul, gathered on Friday for the funeral of Jacky Liang, a Chinese immigrant who was fatally beaten by teenagers on a subway platform in an attack that has prompted protests across the city. Video footage showed the teenagers brutally beating Liang and leaving him unconscious at a Brooklyn subway station on November 25, the night before Thanksgiving. His killing has prompted calls for greater protection against discrimination, improved public safety and tougher juvenile justice laws. Inside a funeral home in southwest Brooklyn, Liang’s body lay in an open coffin surrounded by dozens of wreaths. Mourners bowed before the casket as they entered. "As we pursue justice for Jacky, let us strive, too, to build a city that honours his extraordinary life," Mamdani said in public remarks. "Let us take the devotion that defined his time here and extend it to every one of our neighbours." Hochul said she was committed to making the subways safer by expanding the National Guard's presence, providing state funding for police overtime and installing cameras on every train. "We will not tolerate this because an attack on one is an attack on all," Hochul said. "It's that simple." A 17-year-old charged with Liang's murder pleaded not guilty on Monday to second-degree murder and manslaughter charges. He is being tried as an adult. The two other teenagers charged in the attack, aged 13 and 15, are being tried in family court because of their ages. New York City Council members and officials from the district attorney’s office prosecuting the teenage suspects attended Friday's funeral, sitting in a room adjacent to where Liang's body lay. Liang's cousin, Jimmy Wu, wept as he paid tribute to Liang in Cantonese. After the coffin was loaded into a hearse, Wu followed it on foot, accompanied by Liang's 11-year-old son. Outside the funeral home, mourners held a small rally, chanting “Justice for all” and unfurling banners, including one that read: “No violence, no mercy for killers.” (Reuters)
+
+Edited by Robert Kemp
+
+
+---
 ### Luigi Mangione sentenced to 35 years in jail
 
 *2026-12-19 08:20*
@@ -8,7 +28,7 @@ Luigi Mangione sentenced to 35 years in jail
 
 2026-12-19 HKT 08:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882117_1_20261219082042.jpg&q=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882117_1_20261219082042.jpg?w=800&ssl=1&quality=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
 
 A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters
 
@@ -28,7 +48,7 @@ US stock markets leap on hopes of higher profits
 
 2026-12-19 HKT 08:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882116_1_20261219081512.jpg&q=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882116_1_20261219081512.jpg?w=800&ssl=1&quality=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
 
 Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters
 
@@ -50,7 +70,7 @@ Cuban economy comes under pressure
 
 2026-12-19 HKT 05:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882106_1_20261219053642.jpg&q=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882106_1_20261219053642.jpg?w=800&ssl=1&quality=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
 
 Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters
 
@@ -983,21 +1003,3 @@ St Paul's reports eClass breach amid Shue Yan hack
 St Paul's Co-educational College says the data of 2,800 people was affected in the eClass breach. File photo: RTHK
 
 The Office of the Privacy Commissioner for Personal Data said on Thursday that the personal data of around 2,800 people at St Paul's Co-educational College was affected in a cyberattack on online school platform eClass. The city’s privacy watchdog said it was informed of the data breach on Wednesday by the school. It said preliminary investigations showed 2,800 people, including students, parents and staff, were affected in the incident. Compromised data might include the individuals’ names, phone numbers, email addresses and content, as well as photos of students, it added. The office said the school had requested eClass provide a report of the incident and an impact assessment, while activating a backup communication mechanism to maintain school operations. eClass has said it expects to resume services on Friday following the cyberattack, which affected around 50 schools in Hong Kong. Meanwhile, Shue Yan University reported yet another cyberattack, this time breaching more than 7,700 accounts in its online form system. The university said the compromised data included the names, email addresses, contact addresses and phone numbers of staff, students, their parents, admission applicants and event participants. The latest breach comes after two cyberattacks on its systems earlier this month.
-
-
----
-### China sets up hubs to monitor spacecraft
-
-*2026-12-17 16:02｜Robert Yeap*
-
-added by RTHK
-
-China sets up hubs to monitor spacecraft
-
-2026-12-17 HKT 16:02
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881891_2_20261217160247.jpg&q=75" alt="China says it attaches great importance to outer space security governance. File photo: Reuters"></div>
-
-China says it attaches great importance to outer space security governance. File photo: Reuters
-
-China has recently put into operation a national space security emergency response and control centre as well as a national space object surveillance centre. The former is primarily responsible for supervising the safety of Chinese craft's space activities and coordinating responses to space security incidents. The latter is mainly responsible for work related to space object surveillance. In the next phase, the two centres will remain committed to the vision of building a community with a shared future for mankind in outer space. They will carry out space exchanges and cooperation with other countries, improve the effectiveness of crisis management and overall governance in outer space, coordinate the planning and allocation of spectrum and orbital resources for spacecraft, and strengthen the integration of space situational awareness resources, contributing to the nation's efforts in the peaceful exploration and utilisation of outer space. China attaches great importance to outer space security governance. It has established coordination and liaison channels with more than 20 major spacefaring countries and international space organisations and institutions for spacecraft collision avoidance. The nation has also worked with foreign partners to successfully carry out more than 200 collision-avoidance coordination operations, making tangible contributions to the safe and stable operation of in-orbit spacecraft. (Xinhua)

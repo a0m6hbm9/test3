@@ -1,3 +1,23 @@
+### Hundreds turn out in New York for Jacky Liang funeral
+
+*2026-12-19 09:07*
+
+added by RTHK
+
+Hundreds turn out in New York for Jacky Liang funeral
+
+2026-12-19 HKT 09:07
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882119_1_20261219090725.jpg?w=800&ssl=1&quality=75" alt="Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters"></div>
+
+Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters
+
+Hundreds of mourners, including New York City Mayor Zohran Mamdani and New York Governor Kathy Hochul, gathered on Friday for the funeral of Jacky Liang, a Chinese immigrant who was fatally beaten by teenagers on a subway platform in an attack that has prompted protests across the city. Video footage showed the teenagers brutally beating Liang and leaving him unconscious at a Brooklyn subway station on November 25, the night before Thanksgiving. His killing has prompted calls for greater protection against discrimination, improved public safety and tougher juvenile justice laws. Inside a funeral home in southwest Brooklyn, Liang’s body lay in an open coffin surrounded by dozens of wreaths. Mourners bowed before the casket as they entered. "As we pursue justice for Jacky, let us strive, too, to build a city that honours his extraordinary life," Mamdani said in public remarks. "Let us take the devotion that defined his time here and extend it to every one of our neighbours." Hochul said she was committed to making the subways safer by expanding the National Guard's presence, providing state funding for police overtime and installing cameras on every train. "We will not tolerate this because an attack on one is an attack on all," Hochul said. "It's that simple." A 17-year-old charged with Liang's murder pleaded not guilty on Monday to second-degree murder and manslaughter charges. He is being tried as an adult. The two other teenagers charged in the attack, aged 13 and 15, are being tried in family court because of their ages. New York City Council members and officials from the district attorney’s office prosecuting the teenage suspects attended Friday's funeral, sitting in a room adjacent to where Liang's body lay. Liang's cousin, Jimmy Wu, wept as he paid tribute to Liang in Cantonese. After the coffin was loaded into a hearse, Wu followed it on foot, accompanied by Liang's 11-year-old son. Outside the funeral home, mourners held a small rally, chanting “Justice for all” and unfurling banners, including one that read: “No violence, no mercy for killers.” (Reuters)
+
+Edited by Robert Kemp
+
+
+---
 ### Luigi Mangione sentenced to 35 years in jail
 
 *2026-12-19 08:20*
@@ -8,7 +28,7 @@ Luigi Mangione sentenced to 35 years in jail
 
 2026-12-19 HKT 08:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882117_1_20261219082042.jpg&q=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882117_1_20261219082042.jpg?w=800&ssl=1&quality=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
 
 A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters
 
@@ -28,7 +48,7 @@ US stock markets leap on hopes of higher profits
 
 2026-12-19 HKT 08:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882116_1_20261219081512.jpg&q=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882116_1_20261219081512.jpg?w=800&ssl=1&quality=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
 
 Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters
 
@@ -50,7 +70,7 @@ Cuban economy comes under pressure
 
 2026-12-19 HKT 05:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882106_1_20261219053642.jpg&q=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882106_1_20261219053642.jpg?w=800&ssl=1&quality=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
 
 Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters
 
@@ -1989,21 +2009,3 @@ Jamie Clarke reports
 President Xi Jinping on Tuesday told the G20 summit that the development of artificial intelligence should remain "people-centred". He also called for continued advances in the technology and said it must "be used for good", while US President Donald Trump rejected global regulation of AI. Xi pitched China as a partner on international AI governance and promoted a Beijing-led framework for cooperation. "China and the United States have established an AI dialogue, and China is prepared to have dialogue and cooperation with other countries in this field," Xi said. The president said China would establish a joint research centre on emerging technology governance and said it had established the World Artificial Intelligence Cooperation Organization, an intergovernmental body Beijing launched in July with 29 countries aimed at promoting international cooperation and global governance in AI. Xi invited G20 members to participate. "Be it artificial intelligence or superintelligence, it must remain people-centred, keep making advances, and be used for good," Xi said. Xi said that G20 members are responsible for guiding innovation toward the benefit of all humanity, calling on countries to adopt macroeconomic policies and international cooperation that are conducive to innovation. Trump, meanwhile, spoke out against imposing overly harsh barriers to the continued development of AI. "The United States totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence," Trump said, using his preferred term for AI. He also signalled that he was leaning towards having the world's two biggest economies, the United States and China, play a leading role. British Prime Minister Andy Burnham, whose country takes over the G20 presidency next year, said that the UK will make forging global rules on AI an urgent priority. But Trump told G20 leaders: "We can do it ourselves, or we can do it as a group. We can do it with one or two other countries that are really leaders." For a start, Trump said, he expected that it would be China and the United States "talking as to whether or not we want to put on some guardrails." Burnham warned that the world could potentially be "weeks away" from a dangerous incident involving AI. Other leaders echoed Burnham's views, with Brazilian President Luiz Inacio Lula da Silva cautioning that the current lack of regulation was a "recipe for disaster." French President Emmanuel Macron said it was important to have "a safe AI that we can trust," which calls for international regulatory standards. Italian Prime Minister Giorgia Meloni called for G20 governments and AI developers to agree on "verifiable commitments" in areas where humans risk losing control of the technology, citing the use and design of nuclear, biological and chemical weapons, cyberattacks on critical infrastructure, and systems able to improve themselves without human oversight. Finnish President Alexander Stubb said frontier AI models needed to be contained and that governments had to act together, comparing the stakes to climate change. "AI is going to destroy us and cause conflict if we don't do it together," Stubb said, adding that the European Union already has a regulatory framework in place through its AI Act and Chips Act. (Agencies)
 
 Edited by Cecil Wong
-
-
----
-### 'China will ensure safety of panda cubs born in ROK'
-
-*2026-12-15 22:30｜Aaron Tam*
-
-added by RTHK
-
-'China will ensure safety of panda cubs born in ROK'
-
-2026-12-15 HKT 22:30
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881666_1_20261215223018.jpg&q=75" alt="The Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao. Photo: Xinhua"></div>
-
-The Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao. Photo: Xinhua
-
-China is ready to receive two giant panda cubs born in the Republic of Korea (ROK) and provide proper care to ensure their safety and health, Foreign Ministry Spokesperson Guo Jiakun told a daily press briefing on Tuesday. The ROK's Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao, who were born there. Many of their fans came to the event and wished the two bears good health. Noting that the giant panda cubs' scheduled return is a standard arrangement between China and the ROK under a cooperation agreement, Guo said preparations have been made for the twins' return. Their parents, Le Bao and Ai Bao, have lived at Everland since 2016, where the twins' younger sibling, born on June 3, will also remain. (Xinhua)

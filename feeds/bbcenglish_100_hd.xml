@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T00:33:50+00:00</updated>
+  <updated>2026-12-19T01:28:59+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -131,13 +131,33 @@
     <published>2026-12-18T14:21:37+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>You love your partner, but who wins the fight over where to spend Christmas?</title>
+    <updated>2026-12-19T01:09:04+00:00</updated>
+    <content type="html"><![CDATA[<p>From alternating between families to going separate ways - couples tell us how they're spending it.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>From alternating between families to going separate ways - couples tell us how they're spending it.</summary>
+    <published>2026-12-19T01:09:04+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>The Papers: 'Museum state' and 'In the bleak Mid-Windsor'</title>
+    <updated>2026-12-19T01:28:59+00:00</updated>
+    <content type="html"><![CDATA[<p>The government's House of Lords plan and the Royals feature prominently in Saturday's papers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The government's House of Lords plan and the Royals feature prominently in Saturday's papers.</summary>
+    <published>2026-12-19T01:28:59+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Our activist friend got 10 more years in jail and now he's scared we'll forget him</title>
     <updated>2026-12-18T23:01:59+00:00</updated>
-    <content type="html"><![CDATA[<p>The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.
+    <content type="html"><![CDATA[<p>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.</summary>
+    <summary>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.</summary>
     <published>2026-12-18T23:01:59+00:00</published>
   </entry>
   <entry>
@@ -161,26 +181,6 @@
     <published>2026-12-18T02:38:57+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Why some cyclists run red lights - and what could stop them</title>
-    <updated>2026-12-18T00:01:55+00:00</updated>
-    <content type="html"><![CDATA[<p>What the evidence tell us about how best to tackle it - including a potential role for behavioural science.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>What the evidence tell us about how best to tackle it - including a potential role for behavioural science.</summary>
-    <published>2026-12-18T00:01:55+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?</title>
-    <updated>2026-12-17T18:27:05+00:00</updated>
-    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world over the past seven days?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>How much attention did you pay to what happened in the world over the past seven days?</summary>
-    <published>2026-12-17T18:27:05+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo?at_medium=RSS&at_campaign=rss]]></id>
     <title>The 999 calls police say they shouldn't be answering</title>
     <updated>2026-12-18T05:58:59+00:00</updated>
@@ -199,6 +199,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>There has been an explosion in hacking in the last two months, hitting services and big brands alike.</summary>
     <published>2026-12-18T16:25:48+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>I make unsettling, spiky outfits out of the tools I used as a child labourer</title>
+    <updated>2026-12-19T01:13:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.</summary>
+    <published>2026-12-19T01:13:58+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cx4gnn7re64go?at_medium=RSS&at_campaign=rss]]></id>
@@ -249,16 +259,6 @@
     <link href="https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.</summary>
     <published>2026-12-18T18:04:32+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Roger becomes first chimp to get pacemaker, sanctuary says</title>
-    <updated>2026-12-18T15:46:31+00:00</updated>
-    <content type="html"><![CDATA[<p>The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.</summary>
-    <published>2026-12-18T15:46:31+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss]]></id>

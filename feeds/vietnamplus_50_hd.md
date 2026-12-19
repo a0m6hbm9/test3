@@ -1,8 +1,24 @@
+### 越南政府总理黎明兴：坚决全面开展党的各项工作
+
+*2026-12-18 20:47｜更新：2026-12-18 20:55｜Vietnam+ (VietnamPlus)*
+
+越通社河内——12月18日下午，越共中央政治局委员、政府党委书记、政府总理黎明兴在政府驻地主持召开政府党委2026年工作总结暨2027年重点任务部署会议。 会议全面评估2026年政府党委和政府在党建工作以及领导与指导完成政治任务方面取得的成效；同时直面并客观指出存在的问题、局限及其原因，总结经验教训；准确预测形势、优势、潜力与机遇；明确2027年政府党委工作的重点方向、任务以及具体可行的解决方案。 2026年，在充满困难、挑战和压力的背景下，政府党委集中领导、指导全面同步贯彻落实越共十四大决议及其行动计划、越共十四届二中全会、三中全会和四中全会的各项决议与结论、党中央和政治局的战略性决议以及越共政府第一次代表大会（2025-2030年任期）决议；将党建工作制度化和具体化，同时履行政治任务、促进经济社会发展、保障国防安全、开展对外工作、完善体制机制以及建设现代、专业、廉洁、统一、畅通、高效的行政体系，在经济、投资、文化、社会保障、教育、医疗卫生等领域取得了积极全面的成果。 黎明兴总理在会议上发表讲话时强调，2027年被确定为加速突破之年，为胜利落实越共十四大决议和五年计划奠定基础。政府党委及各级党委、党组织要继续创新领导方式，从年初起主动制定工作纲领和计划，集中领导与指导落实好各项重点方向与任务。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tJSqA9skSQ1pJn8NMEFb1NxP8f9sG5ouRyWOCe65FqCW7xPB_WeC73HI4i1fKidQAdhALFGUnGkkgcJq_poVn1-TZHjtdLHhP--jhV9iOj4pVELl3CqTPlcLicXKigQTnfziYT-LDyUJO6hWfwkegkOAy9sVbXasVSgGsxb_Ri3S/vnanet_potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-9230124.jpg.avif?w=1200&ssl=1&quality=75" alt="vnanet_potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-9230124.jpg"></div><p align="center"><em>vnanet_potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-9230124.jpg</em></p>
+
+政府总理黎明兴发表讲话。图自越通社
+
+黎明兴要求领导与指导坚决、全面、高效开展有关政治、思想、道德等党建工作，加强捍卫党的思想基础；同步严格执行干部工作各项规定，提高党员素质，做好内部政治保卫工作；加强检查监督工作；持续提升群众工作效能，充分发挥各政治社会组织的作用；在立法工作中严格遵循权力制约原则，绝不允许在立法工作中夹带私利。 在经济社会发展、保障国防安全、对外工作方面，黎明兴指出，要按照政府2027年第1号决议，将落实党中央和政治局各项战略性决议的任务纳入各部委和地方的工作任务安排。 其中，黎明兴总理特别强调了4组重点任务，包括在保持宏观经济稳定、保持经济运行在合理区间的基础上，统筹调动充足资源并高效分配资源，服务于实现2027年两位数增长目标；巩固和发展本土企业体系，同时推动国内市场与分销网络发展；大力发展物流系统，大幅降低物流成本，支持生产经营活动；创造可持续就业岗位。 与此同时，要扎实推进完善体制和法律；保障两级地方政府模式顺畅运行；落实宏观经济调控政策；教育、医疗、文化、社会保障和各国家目标计划；国防安全、对外与融入国际社会等领域的任务与解决方案。 在组织实施方面，黎明兴要求政府直属机关党委抓紧制定并落实具体的工作计划，力争出色完成2027年党建工作和政治任务。 借此机会，黎明兴总理正式发起2027年爱国竞赛运动。（完）
+
+標籤：政府党委、政府总理黎明兴、政府、工作总结、重点任务部署会议、党建、越共十四大决议、Kỷ nguyên mới、KNM、Hệ giá trị Việt _2
+
+
+---
 ### 越南国会主席陈青敏会见韩国驻越南大使
 
 *2026-12-18 20:33｜更新：2026-12-18 20:51｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGXIOgRcfXjV6vmuZU0It6LcqoXUenDr7BkCMnN3QJsMBAecK9-8qV32Ymcpi1Ug2IMntmFsTKxnL_oDNgEtEiv-4ew3lj075BGpfcpyzGzyuXdolvwNpvvzaXKRLs5_Es%2Fvnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dai-su-han-quoc-9231373.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGXIOgRcfXjV6vmuZU0It6LcqoXUenDr7BkCMnN3QJsMBAecK9-8qV32Ymcpi1Ug2IMntmFsTKxnL_oDNgEtEiv-4ew3lj075BGpfcpyzGzyuXdolvwNpvvzaXKRLs5_Es/vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dai-su-han-quoc-9231373.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——12月18日下午，越南国会主席陈青敏在国会大厦会见韩国驻越南特命全权大使李美妍，双方就深化越韩全面战略伙伴关系、加强议会合作、扩大经贸投资及人文交流等问题交换意见。 会见中，陈青敏表示，近35年来，特别是两国关系提升为全面战略伙伴关系近5年来，越韩合作不断深化。韩国继续保持越南最大外资来源国地位，累计投资额达1055亿美元；是越南第二大旅游客源市场，游客人数达370万人次；也是越南第三大贸易伙伴，2026年前11个月双边贸易额达1170亿美元。 陈青敏强调，越南高度重视对韩关系，将继续完善透明、便利的法律环境，为包括韩国企业在内的外国投资者在越南长期、稳定投资创造有利条件，同时为在越生活和工作的韩国公民提供便利。 陈青敏建议李美妍发挥桥梁作用，推动巩固两国政治互信，加强议会合作，促进两国高层领导人以及各部门、地方达成的承诺和协议得到有效落实。 双方应共同努力，实现到2030年双边贸易额达到1500亿美元的目标，推动贸易平衡、可持续发展；加强文化、旅游、劳务和地方间合作，并在共同关心的国际和地区问题上继续保持协调与相互支持。 李美妍表示，韩国政府和国会高度重视越韩全面战略伙伴关系，将继续推动两国深化各领域的合作。她高度评价越南国会在完善法律框架、为外国企业在越南投资经营创造有利条件方面发挥的作用，并表示将加强与越南国会各机关及有关合作伙伴的协调。 双方将重点筹备2027年越韩建交35周年系列纪念活动。韩国将积极支持越南成功举办2027亚太经合组织（APEC）“越南年”各项活动。（完）
 
@@ -14,7 +30,7 @@
 
 *2026-12-18 20:02｜更新：2026-12-18 20:10｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGBgLSaKCh6QBuojRa1Eu7E8pePmxocQ4Kw_ZRARW7AIPMLbuhnrXL6_PQdY4HK4RxsrAFjHMPZdcL4qotT3rhztVQ-6T6g0PBuHRE8fkdd06FwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-khong-khi-du-xuan-tai-khu-vuc-ho-hoan-kiem-chieu-28-tet-8594185.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGBgLSaKCh6QBuojRa1Eu7E8pePmxocQ4Kw_ZRARW7AIPMLbuhnrXL6_PQdY4HK4RxsrAFjHMPZdcL4qotT3rhztVQ-6T6g0PBuHRE8fkdd06FwXBnJYLgzc2pvtOMH7yc/vnanet_potal-khong-khi-du-xuan-tai-khu-vuc-ho-hoan-kiem-chieu-28-tet-8594185.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——越共中央政治局委员、中央书记处常务书记陈锦秀近日签署第21-CT/TW号指示，就做好2027年丁未春节期间各项工作作出部署，要求各级党委、党组织、政府、越南祖国阵线及各政治社会组织密切配合，切实保障人民群众欢度一个欢乐、健康、安全、节俭的春节。 指示强调，要将保障民生、做好社会救助作为春节期间的重要工作，全面落实各项社会保障政策，及时解决就业问题，切实保障劳动者工资、奖金和社会保险等合法权益，帮助生活困难的劳动者返乡或留在工作地过年。各地要广泛动员社会力量，关心关爱贫困群众、困难家庭、孤寡老人、残疾人、孤儿以及偏远地区、受灾地区、边境和海岛地区群众，确保人人都能过上温暖、欢乐的春节。 与此同时，要做好市场保供稳价工作，保障电力、成品油、清洁用水等基本生活物资供应，满足群众出行需求；加强市场监管，严厉打击囤积居奇、商业欺诈以及制售假冒伪劣商品等行为。各地还须加强食品安全、环境卫生和疾病防控工作，保障医疗服务和急救工作正常开展。 在文化活动方面，指示要求组织好越南共产党成立97周年（1930年2月3日—2027年2月3日）纪念活动及迎春庆祝活动，宣传国家革新事业取得的成就和越共十四大决议实施第一年的成果。各地应结合实际，开展丰富多彩的文化、艺术、体育和节庆活动，弘扬传统春节文化和各民族文化特色，营造健康文明的节日氛围，坚决防止铺张浪费、形式主义以及节庆活动商业化。各地可根据实际情况决定是否举行新年烟花活动，但必须坚持节俭、安全原则。 指示还要求加强国防、安全和对外工作，严格落实值班和战备制度，维护国家独立、主权、统一和领土完整，确保国家安全和社会秩序。有关部门要加强犯罪预防和打击力度，重点防范春节期间走私、高科技犯罪、网络诈骗、“黑贷”、毒品犯罪及其他社会弊端；做好交通安全、消防、救援等工作，及时处理复杂的群众投诉和举报，防止发生影响社会治安的突发事件。 在对外工作方面，要积极开展对外交往，推动边境地区贸易和民间交流，丰富海外越南人的精神文化生活，办好2027年“家乡之春”活动，为海外越南人返乡过年和外国游客来访创造便利、安全的条件。
 
@@ -26,33 +42,75 @@
 
 
 ---
-### 政府总理黎明兴高度评价联合国驻越南协调员为促进双方关系所作贡献
+### 全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
 
-*2026-12-18 19:13｜更新：2026-12-18 19:21｜Vietnam+ (VietnamPlus)*
+*2026-12-19 08:30｜Vietnam+ (VietnamPlus)*
 
-越通社河内——12月18日，越南政府总理黎明兴会见了即将结束工作任期前来辞行拜会的联合国驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。 黎明兴总理祝贺宝琳·塔梅西斯圆满完成在越任期，并高度评价她近年来在促进越南与联合国合作关系中所作出的努力和切实贡献。
+1946年12月19日是越南历史上的重要里程碑，标志着越南人民抗击法国殖民侵略、捍卫民族独立的长期抗战。响应胡志明主席发出的《全民抗战号召》，全国军民团结一心，以“决死让祖国决生”的坚定信念，毅然投身抗战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tJSqA9skSQ1pJn8NMEFb1NxP8f9sG5ouRyWOCe65FqCW0E3bCvxKaL6xdcQdn_b6wbB7pfCik6Ojan_I09NqjHDhIyJzl9kBU7M4URpx8g9X5O37CS-Y7DKWJgjB8EmVlg%2Fvnanet_potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9231556-2.jpg.avif&q=75" alt="vnanet_potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9231556-2.jpg"></div><p align="center"><em>vnanet_potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9231556-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
-越南政府总理黎明兴发表讲话。图自越通社
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
-黎明兴队宝琳·塔梅西斯在落实《2022—2026年越南与联合国可持续发展合作战略框架》、促进联合国各机构与越南各部委和地方之间协调配合以及支持越南实现可持续发展目标等方面发挥的积极高效协调作用给予充分肯定。
+標籤：越南革命、国家发展、全国抗战
 
-黎明兴重申，越南一向重视联合国在维护和平、促进国际合作与可持续发展中的作用，并强调，越南将继续作为联合国积极、负责任的成员国，为联合国致力于和平、合作与发展的共同努力作出实质性贡献。
 
-谈及今后合作方向，黎明兴希望联合国继续与越南同行并深化合作，助力越南提升国家治理能力，推动创新、人工智能治理、可持续发展，应对网络犯罪和气候变化等挑战；同时建议双方联合举办富有意义的纪念活动，庆祝越南加入联合国50周年。
+---
+### 全国抗战80周年：正义的力量与民心所向
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tJSqA9skSQ1pJn8NMEFb1NxP8f9sG5ouRyWOCe65FqCW0E3bCvxKaL6xdcQdn_b6wbB7pfCik6Ojan_I09NqjHDhIyJzl9kBU7M4URpx8g9XV2u__lMNdSfzAIFQkRVGDg%2Fvnanet_potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9231556-3.jpg.avif&q=75" alt="vnanet_potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9231556-3.jpg"></div><p align="center"><em>vnanet_potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9231556-3.jpg</em></p>
+*2026-12-14 11:06｜更新：2026-12-16 15:17｜Vietnam+ (VietnamPlus)*
 
-联合国驻越南协调员宝琳·塔梅西斯发表讲话。图自越通社
+越通社河内——回顾1946年12月19日全国抗战爆发这一历史事件，越南学家桑德拉·斯卡廖蒂（Sandra Scagliotti）强调，越南人民为捍卫国家独立和主权而进行的抗战具有充分正义性，彰显了全民族团结一心的强大力量。
 
-宝琳·塔梅西斯感谢越南党、国家以及各部委领导人为她顺利完成各项工作任务，推动越南与联合国合作关系日益深化所提供的支持与帮助。
+这是越南学家、越南研究中心主席、越南驻都灵名誉领事桑德拉·斯卡廖蒂在接受越通社驻意大利记者采访时作出的评价。她认为，从1946年夏秋两季艰难的外交谈判到12月19日全国抗战爆发，这一历程集中体现了越南人民对和平的执着追求、一个新生独立国家捍卫主权的正当性以及全民族团结抗敌的内在力量。
 
-宝琳·塔梅西斯强调，联合国各机构愿与越南同行，支持越南实现到2045年成为高收入国家、到2050年实现净零排放等目标并成功落实各项可持续发展目标。
+斯卡廖蒂指出，胡志明主席和越南民主共和国政府始终努力通过外交谈判寻求和平解决方案，但双方力量对比悬殊，根本分歧难以弥合。
 
-黎明兴希望宝琳·塔梅西斯继续成为越南与联合国及国际社会之间的桥梁纽带，为推动越南与联合国合作关系日益走深走实作出贡献。（完）
+胡志明主席长期在欧洲从事革命活动，深刻了解欧洲政治和文化；1920年加入法国共产党后，始终将民族解放事业与时代进步思想紧密相连。
 
-標籤：越南政府总理黎明兴、联合国驻越南协调员宝琳·塔梅西斯、联合国、融入国际、可持续发展目标、CPTPP、NQ 59、HNNG 33_2、NQ10
+胡志明主席尊重欧洲文化价值，但坚决反对东方民族遭受歧视和不平等待遇。在她看来，西方大国在落实“民族自决权”原则时存在明显双重标准：一旦涉及殖民利益，这一原则往往被限制适用，甚至被置之不理。
+
+1946年4月至5月的越法大叻预备会议因双方在根本问题上分歧严重而陷入僵局：越方坚持维护国家独立和领土统一，法方则企图将越南置于法国主导的印度支那政治架构之下。
+
+同年夏，胡志明主席应邀访法，越南代表团参加7月至9月的枫丹白露会议，但双方始终未能就越南独立问题达成全面协议。
+
+9月14日，胡志明主席与法国海外部长马里于斯·穆泰签署《临时协定》，为继续对话争取时间，却未能从根本上缓解矛盾。
+
+1946年秋，越法关系持续恶化。11月20日起，法军在海防发动攻击和炮击，局势进一步升级，和平解决冲突的最后希望日益渺茫。胡志明主席多次呼吁两国人民和平共处，最终未能阻止法国殖民主义者发动侵略战争。
+
+随着和平解决冲突的可能性逐渐消失，胡志明主席于1946年12月在万福村起草《全国抗战号召书》，号召全国人民奋起保卫独立和自由。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/Rk-N8DMe4JOoALYpj1MVQ6VzDpdbz4m3HrzXpjRVLUERYpBI4gODxczwv1YRUHcdOHdFDmUCuXsRyVrQkwf7v92RRpGsB8M3QPqshWak5lF8DRZZJwuMU_5ytZxqzN5B4HQrsE0DLrNkqxYXWDZ7-J2nc2kQPugX4Jicph4Xa6dVPcvjbkZZIr79HdQh-nlqn1wT1HORt0-UfhmcuNu6qQ/vnanet_potal-80-nam-toan-quoc-khang-chien-tu-khat-vong-hoa-binh-den-ban-hung-ca-chinh-nghia-va-suc-manh-toan-dan-9218457.jpg.avif?w=1200&ssl=1&quality=75" alt="vnanet_potal-80-nam-toan-quoc-khang-chien-tu-khat-vong-hoa-binh-den-ban-hung-ca-chinh-nghia-va-suc-manh-toan-dan-9218457.jpg"></div><p align="center"><em>vnanet_potal-80-nam-toan-quoc-khang-chien-tu-khat-vong-hoa-binh-den-ban-hung-ca-chinh-nghia-va-suc-manh-toan-dan-9218457.jpg</em></p>
+
+越南学家、越南研究中心主席、越南驻都灵名誉领事桑德拉·斯卡廖蒂 图自越通社
+
+斯卡廖蒂认为，这份历史性文献具有强大感召力，首先在于其鲜明的正义性和明确的斗争目标。这场抗战是正当的自卫斗争，是越南在通过《初步协定》和《临时协定》等外交努力仍无法阻止法国侵略的情况下作出的选择。“我们宁可牺牲一切，也决不丧失国家，决不做亡国奴。”这一坚定宣示将全民族的选择升华为不可动摇的道义准则：独立和自由是神圣的价值，绝不能以屈服为代价。
+
+《全国抗战号召书》还以民族大团结精神凝聚起广泛社会力量，超越阶级、年龄、性别、宗教、党派和民族成分的界限。面对双方在军事装备和作战能力上的差距，胡志明主席主张实行全民、全面抗战，充分发挥人民战争的力量，动员全体人民利用一切条件和手段投入抗战，通过多种斗争形式阻止敌军推进。在河内等城市的英勇战斗中，“决死为祖国决胜”的精神得到充分彰显，激发了全民族保卫独立的坚定意志。
+
+斯卡廖蒂指出，1946年全国抗战不仅是越南民族保卫独立斗争的重要转折点，也为随后9年的抗法战争奠定了军事、政治和精神基础。
+
+以奠边府大捷为巅峰的1954年历史性胜利是越南坚持长期抗战、以自力更生为主要方针的成果。
+
+在胡志明主席和武元甲大将的领导下，越南人民军不断发展壮大，武装斗争、游击战争和大规模战役逐步成熟；根据地建设和农村活动区域的扩大，为抗战持续推进提供了坚实支撑。
+
+她强调，军事斗争与政治斗争紧密结合、社会共识不断凝聚，是取得最终胜利的重要因素。人民始终如一的支持，加上9年抗战中积累的国家治理和群众动员经验，共同构筑了推动抗战走向胜利的坚实力量。
+
+斯卡廖蒂认为，从抗法战争到此后各个历史时期，越南人民始终坚持不懈追求独立与自由，向世界展现了这一崇高理想的强大生命力，也证明了以人民和正义为核心的战略方针具有持久而深远的价值。（完）
+
+標籤：越南全国抗战80周年、1946年12月19日、越南抗法战争、胡志明主席、越南民族独立、捍卫国家主权、全民抗战、民族大团结、越法关系、奠边府大捷
+
+
+---
+### 全国抗战80周年：与胡志明思想紧密相连的核心价值
+
+*2026-12-10 16:41｜更新：2026-12-10 16:43｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIYCtMgRXfVzs-vroGU_y6oVS3IQWmQ5ndv0MDSZIm0de3693byVlbDYvm-AlZ0z2wwq-PKQ72OV-2hRX3odhMkj_I9w1vcYhViYkTRqTYQhoe8kqJzDcF3tM_KLRcEdneQ/vnanet_potal-toan-quoc-khang-chien-gia-tri-cot-loi-gan-lien-voi-ho-chi-minh-9211009.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+越通社河内——1946年12月19日20时03分，整个城市电力骤然切断，朗炮台（Pháo đài Láng）向河内城内的法军各目标开火。这声炮响拉开了全国抗战的序幕。历经80载岁月洗礼，全国抗战这一重大历史事件的深远格局与核心价值依然保持着历久弥新的历史意义和现实价值。 1946年12月20日上午，通过越南之声广播电台的电波，胡志明主席的《全国抗战号召书》传遍各地，号召全国同胞奋起保卫民族独立。 历经80载岁月洗礼，全国抗战这一重大历史事件的深远格局与核心价值依然保持着历久弥新的历史意义和现实价值。这集中体现为坚决捍卫独立与自由的钢铁意志、动员并凝聚全民族综合力量的高超艺术，尤其是民族解放与保卫祖国事业中关于胡志明外交风范的宝贵经验。 俄越友好协会第一副主席、外交官、越南历史研究学者彼得·茨韦托夫（Petr Tsvetov）博士在接受越通社驻莫斯科记者采访时强调，发动全国抗战（1946年12月19日）的决定是必然且正确的选择，深刻体现了胡志明主席“以不变应万变”的思想。 彼得·茨韦托夫博士认为，在1945—1946年阶段国家局势极其复杂的背景下，胡志明主席实施了诸多灵活高明的外交策略，旨在维护和平，逐步迫使法国政府承认越南民主共和国是一个拥有独立政府、议会、军队和财政的自由国家。 俄罗斯学者高度评价胡志明主席1946年在法国展现的独特外交风范，并指出他没有直接担任谈判代表团团长，而是仅在关键时刻介入，或许有助于在谈判中保持高度的主动性与灵活性。然而，当法国殖民主义者于1946年12月17日至19日接连发出最后通牒，企图剥夺越南的自卫权，致使和平的一切可能荡然无存时，胡志明主席果断发表了《全国抗战号召书》。 彼得·茨韦托夫博士强调，这一历史文献既彰显了捍卫国家独立与最高主权目标的坚定魄力，也体现了胡志明主席在唤醒深厚民族意识、凝聚北中南三地全民大团结力量以保卫祖国方面的战略远见。（完）
+
+標籤：全国抗战80周年、全国抗战号召书、开火、胡志明外交风范、以不变应万变、彼得·茨韦托夫博士、俄越友好协会、VNHP
 
 
 ---
@@ -70,30 +128,6 @@
 
 
 ---
-### 加强配合有效落实“500个昼夜行动”第二期工作
-
-*2026-10-30 15:23｜更新：2026-10-30 15:55｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8hkP-ohjOupSjZF8BRC5l0kXKWWh5JMrVQge6UZ6d9VRkPv3zsKCfzVX-f79dV63apmkPIKOGZj6Fwqqr6mNDUsHgmQa8Vr0POHBbYiIXotOlCz7XXZKgaKp4OG19mhF_WJGY3IenbV3nYtRX6I8kI%2Fvnanet_potal-thanh-pho-ho-chi-minh-so-ket-giai-doan-1-chien-dich-500-ngay-dem-9120384.jpg.webp&q=75"></div>
-
-越通社胡志明市——10月29日下午，胡志明市烈士遗骸搜寻、迁移和身份鉴定指导委员会（以下简称市指委会）召开“加快推进烈士遗骸搜寻、归集和身份鉴定500个昼夜战役”第一期总结会议。 一段时间以来，市指委会在全市范围内展信息宣传、信息接收与处理、相关地区排查核实及形成结论等工作，并为“500个昼夜行动”提供经费和装备保障。截至10月28日，全市已收敛烈士遗骸857具，其中，黎氏莲公园852具，常新乡5具。10月14日，市指委会隆重举行了将搜寻收敛自黎氏莲公园的731具烈士遗骸运回市烈士陵园，并为其举行吊唁、追悼和安葬仪式。 关于烈士陵园内身份不明烈士遗骸样本采集工作，全市同步部署了15个工作小组，完成全市18处烈士陵园样本采集工作。在总共9875座无信息墓穴中，有7082座符合DNA鉴定条件。胡志明市已将7113份烈士遗骸生物样本运往河内移交给专业单位进行DNA鉴定，同时继续采集烈士亲属生物样本，以便在接下来的时间里进行信息比对。 此外，通过各种资料来源，全市共有16个地点和区域存有烈士遗骸相关信息。截至目前，已在5个地点组织搜寻，其余11个地点正抓紧收集信息，制定下一步的搜寻计划。 在会议上，与会代表对第一期的实施过程进行了分析和总结经验，并提出了加强协调、提高“500个昼夜行动”第二期任务执行效率的解决方案。 市指委会领导在指导讲话中要求各机关、单位和地方继续深入贯彻各项政治任务，克服第一期存在的不足，以最高责任精神加强协作配合，确保“只要有信息就组织核实，只要有可能就全力搜寻”，切实“把名字还给烈士”。 值此机会，市指委会向在战役实施过程中取得优异成绩的集体和个人颁发了奖状。（完）
-
-標籤：500个昼夜行动、烈士陵园、样本采集工作、500 ngày đêm、Liệt sĩ
-
-
----
-### 越南庆和省应用科技手段搜寻烈士遗骸
-
-*2026-10-20 01:00｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt82Gep3tq4-V_5ULp1PzuSudgXweOg5GfXLGVJOX7yu4Q74x-2slkkpJaRUIrfLy2IKvlLiFzoAi3zuNDqNmhEoTYMlvj3IoN3eM7CoL5dAD4M49GHeiTgnDZgyeX2OsZF7O_Xh7oAYECPYgBkmY8sg%2Fvnanet_potal-khanh-hoa-ung-dung-cong-nghe-mo-huong-tim-kiem-hai-cot-liet-si-9093394.jpg.webp&q=75"></div>
-
-越通社庆和省——在落实为期500个昼夜的烈士遗骸搜寻、归集和身份确认行动中，庆和省积极应用探地雷达等科技手段，提高复杂地形和昔日战场遗址的搜寻效率。目前，该省已归集74具烈士遗骸。 10月中旬，庆和省普降大雨。天气好转后，省烈士遗骸搜寻归集队立即使用探地雷达，在Rù Rì山口及1968年春节攻势纪念碑区域开展探测。2012年，当地修路时曾在该区域发掘出22具烈士遗骸，涉及黄星团、第90特工连及地方武装力量。 经过两天探测，队员根据设备信号划定地下疑似异常区域，为后续挖掘提供依据，同时避免大范围开挖，减少对居民和企业财产的影响。然而，截至目前，该区域尚未发现烈士遗骸，相关工作暂时停止，以进一步完善档案资料。 庆和省军事指挥部政治副主任杜光厚中校表示，探地雷达原用于地质勘测和地下工程调查，将其应用于烈士遗骸搜寻，有助于减轻人员劳动强度，提高定位精度。完成第五军区组织的培训后，相关力量于10月14日起将设备投入实地应用，通过分析地层变化，确定疑似区域的位置和深度，减少大范围勘测所需的时间和人力。 与此同时，搜寻队与地方力量深入福河乡Là A村Láng Tranh地区的深山密林开展搜寻。队员们涉水过溪、穿越险峻岩石地带，成功找到并归集3具烈士遗骸。随后，地方党委、政府及有关力量举行敬香仪式，并将遗骸送往宁顺烈士陵园暂存，准备按规定举行追悼和安葬仪式。 二等兵陈玉辉表示，尽管搜寻工作艰苦，队员们始终相互鼓励、全力完成任务。他说，烈士们为祖国牺牲，才换来今天的和平，年轻一代更应珍惜和平，努力完成500个昼夜行动的任务。 据庆和省军事指挥部介绍，该省已在7座烈士陵园开展遗骸DNA采样工作，全部发掘任务已提前近4个月完成。下一步，该省将继续从历史档案、相关资料等渠道收集线索，综合运用勘测、核实和重点区域划定等措施，搜寻可能存在集体埋葬墓穴的区域。 庆和省军事指挥部副政委武文远上校表示，每找到一具烈士遗骸，就意味着一名战友得以归来，也为苦苦等待多年的家庭带来希望。尽管地形变化、战场遗迹逐渐模糊，搜寻人员仍将坚持努力，让烈士早日回到故乡，回到战友、家人的身边，让为祖国献身的人们重新找回姓名。 (完)
-
-標籤：越南、庆和省、烈士遗骸、探地雷达、烈士遗骸搜寻、烈士遗骸归集、DNA采样、500天昼夜行动、越南国防部、500 ngày đêm
-
-
----
 ### 越南国会主席陈青敏会见柬埔寨驻越南大使
 
 *2026-12-18 21:08｜更新：2026-12-18 21:25｜Vietnam+ (VietnamPlus)*
@@ -103,22 +137,6 @@
 越通社河内——12月18日下午，越南国会主席陈青敏在国会大厦会见了柬埔寨王国驻越南特命全权大使索帕拉特（Touch Sopharat）。 会见中，国会主席陈青敏祝贺索帕拉特获得柬埔寨国王诺罗敦·西哈莫尼和柬埔寨政府的信任，担任柬埔寨王国驻越南特命全权大使。 陈青敏高兴地看到越柬睦邻友好和传统友谊继续强劲发展，政治互信不断增强，防务安全合作继续作为两国关系的支柱。经贸合作成为亮点，2026年前11个月，双边贸易额达114亿美元，同比增长9.7%。教育培训、文化、旅游和民间交流合作持续得到加强。 索帕拉特对担任柬埔寨驻越南大使深感荣幸和自豪。她强调，将竭尽全力履行好职责使命，为进一步巩固和加强两国立法机构乃至两国之间的友好、团结与良好合作关系作出贡献。 值此机会，索帕拉特表达了柬埔寨人民对越南党、国家和人民，特别是当年为帮助柬埔寨摆脱波尔布特种族灭绝制度、赢得和平与独立而牺牲的越南志愿军的深切感激之情，并感谢越南对柬埔寨当今国家发展事业给予的大力支持。 陈青敏赞同索帕拉特提出关于继续培育两国和两国人民日益紧密、持久传统友谊的建议，并强调，越南国会及相关机构将为索帕拉特顺利履职创造便利条件。双方将重视议会合作，配合办好2027年越柬建交60周年纪念活动，向两国人民特别是年轻一代宣传双方团结互助的优良传统和越柬友谊的宝贵价值。 值此机会，陈青敏向柬埔寨国王诺罗敦·西哈莫尼、柬埔寨人民党主席兼参议院主席洪森、国会主席昆·索达莉、首相洪玛奈及其他领导人转达诚挚问候。（完）
 
 標籤：陈青敏、索帕拉特、越南国会、议会外交、柬埔寨、越柬、融入国际、CPTPP、NQ 59、HNNG 33_2
-
-
----
-### 越南政府总理黎明兴：坚决全面开展党的各项工作
-
-*2026-12-18 20:47｜更新：2026-12-18 20:55｜Vietnam+ (VietnamPlus)*
-
-越通社河内——12月18日下午，越共中央政治局委员、政府党委书记、政府总理黎明兴在政府驻地主持召开政府党委2026年工作总结暨2027年重点任务部署会议。 会议全面评估2026年政府党委和政府在党建工作以及领导与指导完成政治任务方面取得的成效；同时直面并客观指出存在的问题、局限及其原因，总结经验教训；准确预测形势、优势、潜力与机遇；明确2027年政府党委工作的重点方向、任务以及具体可行的解决方案。 2026年，在充满困难、挑战和压力的背景下，政府党委集中领导、指导全面同步贯彻落实越共十四大决议及其行动计划、越共十四届二中全会、三中全会和四中全会的各项决议与结论、党中央和政治局的战略性决议以及越共政府第一次代表大会（2025-2030年任期）决议；将党建工作制度化和具体化，同时履行政治任务、促进经济社会发展、保障国防安全、开展对外工作、完善体制机制以及建设现代、专业、廉洁、统一、畅通、高效的行政体系，在经济、投资、文化、社会保障、教育、医疗卫生等领域取得了积极全面的成果。 黎明兴总理在会议上发表讲话时强调，2027年被确定为加速突破之年，为胜利落实越共十四大决议和五年计划奠定基础。政府党委及各级党委、党组织要继续创新领导方式，从年初起主动制定工作纲领和计划，集中领导与指导落实好各项重点方向与任务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tJSqA9skSQ1pJn8NMEFb1NxP8f9sG5ouRyWOCe65FqCW7xPB_WeC73HI4i1fKidQAdhALFGUnGkkgcJq_poVn1-TZHjtdLHhP--jhV9iOj4pVELl3CqTPlcLicXKigQTnfziYT-LDyUJO6hWfwkegkOAy9sVbXasVSgGsxb_Ri3S%2Fvnanet_potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-9230124.jpg.avif&q=75" alt="vnanet_potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-9230124.jpg"></div><p align="center"><em>vnanet_potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-9230124.jpg</em></p>
-
-政府总理黎明兴发表讲话。图自越通社
-
-黎明兴要求领导与指导坚决、全面、高效开展有关政治、思想、道德等党建工作，加强捍卫党的思想基础；同步严格执行干部工作各项规定，提高党员素质，做好内部政治保卫工作；加强检查监督工作；持续提升群众工作效能，充分发挥各政治社会组织的作用；在立法工作中严格遵循权力制约原则，绝不允许在立法工作中夹带私利。 在经济社会发展、保障国防安全、对外工作方面，黎明兴指出，要按照政府2027年第1号决议，将落实党中央和政治局各项战略性决议的任务纳入各部委和地方的工作任务安排。 其中，黎明兴总理特别强调了4组重点任务，包括在保持宏观经济稳定、保持经济运行在合理区间的基础上，统筹调动充足资源并高效分配资源，服务于实现2027年两位数增长目标；巩固和发展本土企业体系，同时推动国内市场与分销网络发展；大力发展物流系统，大幅降低物流成本，支持生产经营活动；创造可持续就业岗位。 与此同时，要扎实推进完善体制和法律；保障两级地方政府模式顺畅运行；落实宏观经济调控政策；教育、医疗、文化、社会保障和各国家目标计划；国防安全、对外与融入国际社会等领域的任务与解决方案。 在组织实施方面，黎明兴要求政府直属机关党委抓紧制定并落实具体的工作计划，力争出色完成2027年党建工作和政治任务。 借此机会，黎明兴总理正式发起2027年爱国竞赛运动。（完）
-
-標籤：政府党委、政府总理黎明兴、政府、工作总结、重点任务部署会议、党建、越共十四大决议、Kỷ nguyên mới、KNM、Hệ giá trị Việt _2
 
 
 ---
@@ -420,9 +438,9 @@
 
 2026年11月19日，越共中央总书记、国家主席苏林出席2026年亚太经合组织第33次领导人非正式会议并接任2027年东道主职责。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc/vnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=1200&ssl=1&quality=75" alt="全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程"></div>
 
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
 
 標籤：APEC 2027、越南APEC、圣彼得堡国际经济论坛、黎氏秋姮、亚太经合组织、数字化转型、供应链韧性、自由开放贸易、绿色增长、多边贸易体系
 
@@ -568,9 +586,9 @@
 
 得乐省咖啡种植面积超过21.7万公顷，年产量超过58万吨。依托规模化咖啡种植优势，该省正积极发展农业体验旅游。每年11月至12月的咖啡采收旺季，果实成熟饱满的咖啡园吸引众多游客前来体验。游客不仅可以亲身了解咖啡种植、管护和采收全过程，还能深入感受当地咖啡文化，进一步彰显特色农产品品质，展现西原地区独特的文化魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc/vnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=1200&ssl=1&quality=75" alt="全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程"></div>
 
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
 
 標籤：咖啡、合作社
 
@@ -582,9 +600,9 @@
 
 岘港市拥有至今保存最为丰富、多样且独特的占婆文化遗产体系。其中，美山圣地是世界文化遗产，岘港占婆雕刻博物馆保存着2569件原件文物，其中包括12件国宝。岘港市汇聚了充分条件，成为在国家与国际层面上研究、连接知识、保护与传播占婆文明价值的中心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc/vnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=1200&ssl=1&quality=75" alt="全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程"></div>
 
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
 
 標籤：占婆文化、美山圣地、占婆雕刻博物馆、世界文化遗产、国宝、文化遗产保护
 
@@ -601,20 +619,6 @@
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
 標籤：APEC 2027、富国岛
-
-
----
-### 守护盐碱地上的“微缩版同塔梅”生态绿洲
-
-*2026-12-15 08:00｜Vietnam+ (VietnamPlus)*
-
-同塔梅生态保护区保存着独具特色的湿地生态系统，栖息着数十种动植物，为保护生物多样性、推动可持续发展奠定了基础。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-標籤：生物多样性、生态环境、同塔
 
 
 ---
@@ -680,7 +684,7 @@
 
 *2026-12-18 16:51｜更新：2026-12-18 16:58｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-IE6-zh_epy2Xfaeu2lO-tmxUF9peZ353hxsgfSOYmX%2Flogo.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-IE6-zh_epy2Xfaeu2lO-tmxUF9peZ353hxsgfSOYmX/logo.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社纽约——越南常驻联合国代表团与亚美尼亚、文莱、马来西亚常驻联合国代表团以及世界卫生组织（WHO）和联合国基金会日前在美国纽约共同举办专题讨论会，纪念防范流行病国际日（12月27日）。出席讨论会的有各国大使及代表团代表、联合国经社部主管政策协调的助理秘书长比约格·桑德谢尔（Bjørg Sandkjær）、大流行防范和应对独立小组成员迈克尔·卡扎奇金（Michel Kazatchkine）以及联合国部分机构代表。 据越通社驻纽约记者报道，越南常驻联合国代表团团长杜雄越大使在开幕致辞中表示，COVID-19疫情带来的教训表明，疾病预防工作至关重要，特别是提前做好准备、整个政治体系积极参与以及弘扬国际团结精神，这些经验至今仍具有重要价值，尤其是在多种传染病仍在世界各地持续蔓延的背景下。大使高度评价联合国过去一年取得的成果，其中包括联合国大会于2026年10月通过关于预防、准备和应对流行病的政治宣言，确认将加强卫生体系、加大疾病预防投入以及开展协调合作以确保紧急援助资源作为优先事项。 与会代表高度评价越南提出设立国际防范流行病日的倡议，认为尽管已有有效疫苗，但世界许多地区仍有传染病肆虐，因此今年的纪念活动具有切实意义。多国代表和卫生领域专家强调，应将疾病预防支出视为对人民健康和经济稳定的长期投资。COVID-19疫情的经验表明，紧急状态结束后，各方的关注度和资金支持往往会减少。一些代表建议，应将疾病预防工作纳入年度计划和预算，以维持疫苗接种、疾病监测，并为民众从预防阶段开始参与创造条件。 各国强调国际团结精神以及多边合作在分享经验、动员资源和支持发展中国家方面的作用。从长远来看，一些代表赞成预先就资金来源和拨款条件达成一致，以便各国在疫情暴发时能够立即获得援助；同时建议研究全球公共投资模式，即各国根据自身能力作出贡献，并根据实际需求获取资源。 2020年12月，在COVID-19疫情期间，联合国大会协商一致通过第75/27号决议，确定每年12月27日为国际防范流行病日，旨在提高认识、分享经验并推动该领域的国际合作。这一倡议由越南与加拿大、尼日尔、圣文森特和格林纳丁斯、塞内加尔和西班牙共同提出，共有114个国家共同发起该决议草案。（完）
 
@@ -694,7 +698,7 @@
 
 越通社谅山——在谅山省各口岸，货物进出口活动日益活跃，同时对快速、准确、透明办理通关手续也提出了更高要求。为贯彻落实越共中央政治局关于推动科技、创新和国家数字化转型实现突破的第57号决议，推进数字海关系统建设，试点实施与海关单证资料数字化相结合的集中通关模式，越南第六区海关分局已将数字化转型确立为核心举措，旨在提升管理能力，同时为增加财政收入拓展更多空间。 技术赋能改变管理模式 2026年，第六区海关分局继续升级软件系统，开发服务管理与业务工作的应用程序。其中最为突出的是出入境公路运输车辆管理软件，实现了与谅山省数字口岸平台及智慧口岸系统的数据互联共享，为自2027年1月1日起实施口岸基础设施使用费自动征收奠定了基础。 得益于该软件，每辆车的通关手续办理时间从约10分钟缩短至2分钟；一线直接办理业务的海关工作人员从25人减少至5人，精简80%。2026年，该系统累计协助办理出入境车辆超过63.4万辆次，接收电子舱单超过63.4万份。 自2026年9月起，该分局在所有公路口岸推行多份报关单通过同一个二维码进行非现金支付模式。将电子申报、电子货物清单的接收与确认以及在线支付整合起来，有效减少了线下交易和等待时间，进一步提升了公开透明度。 河内阳东发展进出口有限责任公司代表裴林平表示，电子申报和二维码支付帮助企业更加主动地办理手续、调配车辆和安排货物交接计划。经常经由友谊国际口岸通行的宁平省司机阮文安也评价称，电子化手续有助于司机灵活掌握行程，降低额外费用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D25DaZrvSeGIcTUs19XlIU2QwbG2D3rab0NXnlnyez_m6RytV0aw5mDI82GRgBxADLQGXZitheF94lSGb3J5rOUnlEmrFnPXRSwgt90JesfVYEAFzf-KuxiWhbaoHwbWrLw%2Fvnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg.avif&q=75" alt="vnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg"></div><p align="center"><em>vnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D25DaZrvSeGIcTUs19XlIU2QwbG2D3rab0NXnlnyez_m6RytV0aw5mDI82GRgBxADLQGXZitheF94lSGb3J5rOUnlEmrFnPXRSwgt90JesfVYEAFzf-KuxiWhbaoHwbWrLw/vnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg.avif?w=1200&ssl=1&quality=75" alt="vnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg"></div><p align="center"><em>vnanet_potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8931371-1.jpg</em></p>
 
 整机进口机械设备接受友谊国际口岸海关力量对车架号、发动机号及原产地证明的仔细检查。图自越通社
 
@@ -765,3 +769,17 @@
 线上投票时间为2026年12月1日8时至12月3日17时。投票截止后，组委会将对上述两种形式的评选结果进行汇总，正式公布2026年文化、体育与旅游十大新闻最终结果。（完）
 
 標籤：文体旅十大新闻、越南文化体育与旅游部、文化报、第80-NQ/TW号决议、第26-NQ/TW号决议、候选事件、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+
+---
+### 大力推广大叻“千花之城”亲善好客、富有特色的形象
+
+*2026-12-18 11:19｜更新：2026-12-18 12:37｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZG3-E5MqnxDXkLM9-aquWx9dUAatT52b-_1qMe4Eu6QBj9qOQs5JLKykMNjnj0iVypkklFaatF6gqPKiPlxO-MQGwrqUj6GulCwCcUcr7R7c2QqJYuM0kCqQ9_2BAx2po/vnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+越通社林同省——为迎接第十一届大叻花卉节，众多市民和游客前往林同省各花卉展示与艺术展览空间参观赏花。从国际蝴蝶兰展到春香湖畔及大叻市中心的绚丽微景观，斑斓花海营造出热烈的节庆氛围，展现了当地花卉产业的丰富性与多样性。 在大叻高等专科学校，林同国际蝴蝶兰展与国际艺术鲜花展在花卉节期间打造出别具一格的赏花空间。
+
+据大叻花卉协会介绍，该展览面积约2000平方米，设有20个微景观及配套展位，汇聚了越南国内机构以及来自中国台湾、荷兰和中国内地的企业。 国际艺术鲜花展区设有14个艺术空间，结合40个展位的花卉产业链展示区，集中推出多款兰花品系及花卉新品种。 大叻花卉协会成员武安表示，展区展出了地兰、兜兰、嘉德丽雅兰、天鹅兰等100多个兰花品种，进一步彰显了林同省观赏花卉的经济价值。 大叻高等专科学校古色古香的建筑风貌与缤纷花色交相辉映，愈发绚丽夺目，吸引了大批市民和游客前来拍照打卡、沉浸体验。 大叻花卉节将展区延伸至春香湖畔、市中心主干道及各公园；其中，在大叻花圃举办的国际花卉与观赏植物展将持续至2026年12月18日至2027年1月3日。 主题为“大叻——花色与音乐的交响曲”的2026年第十一届大叻花卉节包含15项主体活动和11项配套响应活动；开幕式将于12月20日晚在林园广场举行，闭幕式暨2027年新年迎新活动定于12月31日晚举行。 林同省人民委员会副主席丁文俊表示，此次盛会推动文化、旅游与农业生产深度融合，激发创新活力，进一步擦亮“大叻—林同”品牌。（完）
+
+標籤：大叻花卉节、国际蝴蝶兰展、林同省花卉产业、大叻高等专科学校、春香湖、微景观、VNHP

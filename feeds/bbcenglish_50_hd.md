@@ -94,11 +94,27 @@ The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a c
 
 
 ---
+### You love your partner, but who wins the fight over where to spend Christmas?
+
+*2026-12-19 01:09*
+
+From alternating between families to going separate ways - couples tell us how they're spending it.
+
+
+---
+### The Papers: 'Museum state' and 'In the bleak Mid-Windsor'
+
+*2026-12-19 01:28*
+
+The government's House of Lords plan and the Royals feature prominently in Saturday's papers.
+
+
+---
 ### Our activist friend got 10 more years in jail and now he's scared we'll forget him
 
 *2026-12-18 23:01*
 
-The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.
+Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
 
 
 ---
@@ -118,22 +134,6 @@ Between a fierce rebuke on a Epstein bill and his commerce secretary being grill
 
 
 ---
-### Why some cyclists run red lights - and what could stop them
-
-*2026-12-18 00:01*
-
-What the evidence tell us about how best to tackle it - including a potential role for behavioural science.
-
-
----
-### Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?
-
-*2026-12-17 18:27*
-
-How much attention did you pay to what happened in the world over the past seven days?
-
-
----
 ### The 999 calls police say they shouldn't be answering
 
 *2026-12-18 05:58*
@@ -147,6 +147,14 @@ Police Scotland says officers are spending too much time responding to mental he
 *2026-12-18 16:25*
 
 There has been an explosion in hacking in the last two months, hitting services and big brands alike.
+
+
+---
+### I make unsettling, spiky outfits out of the tools I used as a child labourer
+
+*2026-12-19 01:13*
+
+Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.
 
 
 ---
@@ -187,14 +195,6 @@ Officials from the UK and Mauritius met this week as they seek to find a "diplom
 *2026-12-18 18:04*
 
 Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.
-
-
----
-### Roger becomes first chimp to get pacemaker, sanctuary says
-
-*2026-12-18 15:46*
-
-The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.
 
 
 ---
