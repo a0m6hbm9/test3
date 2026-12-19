@@ -84,7 +84,7 @@
 
 *2026-12-18 10:39｜Ariuka Ariunbold*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FL20Cl6Vp1x0%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FF0ggdLPZ9Uo%2Fhqdefault.jpg&q=75"></div>
 
 
 ---
@@ -114,7 +114,7 @@
 
 *2026-12-18 08:43｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjCHgPWejDiHb1wms888g939740160_122249868908108374_7469585666467002814_n.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F94uOk051oJzPXFOwyJzDrgemtel.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月18日电， 蒙古国国家创伤与骨科中心领导人和专家代表近日赴中国天津市，到访天津医院和天津彭瑞利医院，并与两家医院签署了国际医疗服务合作备忘录。
 
@@ -180,7 +180,7 @@
 
 蒙通社乌兰巴托12月18日电，12月16日，蒙古国与俄罗斯政府间经贸科技合作委员会第28次会议在莫斯科举行。 期间，蒙俄政府间委员会蒙方主席扎·恩赫巴亚尔与俄方主席阿·科兹洛夫共同签署了蒙俄政府间经...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjCHgPWejDiHb1wms888g939740160_122249868908108374_7469585666467002814_n.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FPBfJtTM6IqQX3cMxagdm71.jpg&q=75"></div>
 
 ，12月16日，蒙古国与俄罗斯政府间经贸科技合作委员会第28次会议在莫斯科举行。
 
@@ -236,7 +236,7 @@
 
 *2026-12-17 08:09｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjCHgPWejDiHb1wms888g939740160_122249868908108374_7469585666467002814_n.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F2kHBNJRt5kkfMOknmaRHFimage-8fd4a4ae-fb3e-4c55-8d78-be7248596ec6.jpeg&q=75"></div>
 
 蒙通社乌兰巴托12月17日电 ， 国际货币基金组织（IMF）于2026年10月8日发布的蒙古国工作组访问声明指出，鉴于通胀压力依然较大，蒙央行有必要进一步收紧货币政策。
 

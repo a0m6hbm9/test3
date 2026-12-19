@@ -32,9 +32,9 @@
 
 黃仁勳復職內情 輝達致函議員揭曾諮詢美國安官員
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113666.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113666.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113659.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113659.jpg&q=75"></div>
 
 北市巷弄民宅火警已撲滅無人傷亡 警：不排除人為縱火
 
@@ -116,7 +116,7 @@
 
 日新「安保3文件」拍板 防衛費用66.3兆日圓
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611233104450.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611233104450.jpg&q=75"></div>
 
 標籤：北韓、平壤、金正日、悼念、金正恩
 
@@ -156,7 +156,7 @@
 
 CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610093087882.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610093087882.jpg&q=75"></div>
 
 標籤：日本、軍事、防衛
 
@@ -168,7 +168,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 台南1/6起停水38小時！影響逾22萬戶 停水時間、範圍一次看
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/fc/3d/9c/ef/fc3d9cef751b4acc39857d74345c90ce.webp" alt="(圖/台南市政府 提供)"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F3d%2F9c%2Fef%2Ffc3d9cef751b4acc39857d74345c90ce.webp&q=75" alt="(圖/台南市政府 提供)"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
 
 台水公司為配合辦理「南化淨水場導水管小水力發電設備建置」之原水線銜接封鈑拆除工程。將自116年1月6日(星期三)上午9時起至116年1月7日(星期四)下午23時止，停水施工38小時，本次停水影響區域計17行政區，市府經濟發展局呼籲請用戶提前儲水備用，並請第六區管理處儘速完工復水，以降低民眾用水的影響。
 
@@ -214,15 +214,15 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 提醒民眾於停水期間，記得關閉電動抽水機電源，慎防火警。當恢復供水時，初期送水可能較混濁，請用戶暫勿取用俟水清後再進水。另籲請民眾，節約用水，不要倒掉多餘的儲水，可沖廁所等使用，珍惜水源，並於水公司正常供水後，注意儲水容器是否仍有積水，以免孳生登革熱病媒蚊。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/e9/94/0a/ed/e9940aede37c8275f372b38beee13740.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe9%2F94%2F0a%2Fed%2Fe9940aede37c8275f372b38beee13740.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/17/55/b4/be/1755b4bed667c7ba414cf82d5b53d01a.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2F55%2Fb4%2Fbe%2F1755b4bed667c7ba414cf82d5b53d01a.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/2c/8c/6a/11/2c8c6a115017262cc8c8004fffb87ad3.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2F8c%2F6a%2F11%2F2c8c6a115017262cc8c8004fffb87ad3.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1d/cd/7d/bc/1dcd7dbc5c39ad201fdf8b1e87164643.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2Fcd%2F7d%2Fbc%2F1dcd7dbc5c39ad201fdf8b1e87164643.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1c/83/13/7e/1c83137e6a5421eb2a206b4bfe679ebc.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F83%2F13%2F7e%2F1c83137e6a5421eb2a206b4bfe679ebc.webp&q=75"></div>
 
 標籤：自來水、台南、停水、台水
 
@@ -244,11 +244,11 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 雖然這回選舉失利，但阿腰姐並不氣餒，還有意下屆再戰，從沿街叫賣到參選里長，40多年來不變的是對唱歌的熱愛，也讓她的歌聲成為大里街頭的特色之一。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113111130.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111130.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c1/50/61/c0/c15061c09421208eaf2f98964b2beb52.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2F50%2F61%2Fc0%2Fc15061c09421208eaf2f98964b2beb52.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/72/07/bc/e4/7207bce4922ed4695a2d2bea1db1186f.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F72%2F07%2Fbc%2Fe4%2F7207bce4922ed4695a2d2bea1db1186f.webp&q=75"></div>
 
 標籤：台中、唱歌、里長、大里、阿腰姐
 
@@ -260,11 +260,11 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 嘉義國際管樂節「踩街嘉年華」12/19登場！ 49支隊伍走上嘉義市街頭
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/57/28/5e/f9/57285ef973f5620eab99ddcd2fb56733.webp" alt="2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)"></div><p align="center"><em>2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F57%2F28%2F5e%2Ff9%2F57285ef973f5620eab99ddcd2fb56733.webp&q=75" alt="2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)"></div><p align="center"><em>2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)</em></p>
 
 「2026嘉義市國際管樂節」於今(18)日熱鬧展開，邀集國內外優秀團隊及音樂家帶來多元演出。而年度重頭戲「踩街嘉年華」將於明(19)日下午2時起正式登場，由49支隊伍吹著管樂、揮舞旗幟、變換隊形，走上嘉義市街頭！其中亮點包括日本八王子高校吹奏樂部將以百人大編制來嘉演出，帶來全日本金獎團隊的演奏與隊形變化。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/81/47/97/2e/8147972ea32b466e337a02dae529936d.webp" alt="(圖/翻攝自 嘉義市政府文化局 臉書)"></div><p align="center"><em>(圖/翻攝自 嘉義市政府文化局 臉書)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F81%2F47%2F97%2F2e%2F8147972ea32b466e337a02dae529936d.webp&q=75" alt="(圖/翻攝自 嘉義市政府文化局 臉書)"></div><p align="center"><em>(圖/翻攝自 嘉義市政府文化局 臉書)</em></p>
 
 「2026嘉義市國際管樂節」將於12月18日至2027年1月1日熱鬧展開，今年以「全嘉一起飛，Let's Play in Chiayi」為主題，邀集來自11國的16組團隊及5位音樂大師參與，帶來吹奏樂、爵士樂及行進樂等多元演出。
 
@@ -274,11 +274,11 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 另外從20日起一路到明年1月1日，還有54場免費戶外音樂會，分別在文化公園、中正公園演出，由學生樂團、市民樂團與海外團隊輪番演出，從地中海、波蘭爵士到大編制管樂，曲風各有特色！
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109225.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109225.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611013096177.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611013096177.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610103088275.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610103088275.jpg&q=75"></div>
 
 標籤：演出、嘉義市、踩街嘉年華、管樂、管樂節
 
@@ -302,9 +302,9 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 立委(眾)洪毓祥說：「如果普發1萬可以，為什麼普發2萬就不行，(政院)情勒立法院，綁架總預算，我也很明白國民黨怕被罵，怕流失選票。」普發1萬搶先過關，後續總預算怎麼審，朝野角力正要開始。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611183102653.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102653.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/5b/0d/62/72/5b0d62720999b3f6921b0c70a88ec7eb.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5b%2F0d%2F62%2F72%2F5b0d62720999b3f6921b0c70a88ec7eb.webp&q=75"></div>
 
 標籤：立法院、三讀、總預算、財政部、普發
 
@@ -316,7 +316,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 童年偷夾一塊肉捨不得吞 《女俠俱樂部》陳亞蘭憶戲班苦日子紅鼻頭
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F39%2F2b%2F9a%2F02%2F392b9a0258d277c82006607518246c1d.webp&q=1" alt="《女俠俱樂部》王彩樺聽戲班傳奇入迷 陳亞蘭揭「關公月」身分：就是我媽媽！"></div><p align="center"><em>《女俠俱樂部》王彩樺聽戲班傳奇入迷 陳亞蘭揭「關公月」身分：就是我媽媽！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F39%2F2b%2F9a%2F02%2F392b9a0258d277c82006607518246c1d.webp&q=75" alt="《女俠俱樂部》王彩樺聽戲班傳奇入迷 陳亞蘭揭「關公月」身分：就是我媽媽！"></div><p align="center"><em>《女俠俱樂部》王彩樺聽戲班傳奇入迷 陳亞蘭揭「關公月」身分：就是我媽媽！</em></p>
 
 「去年一起吃飯、看戲的奶奶，今年怎麼沒有來？」陳亞蘭每年舉辦公益圍爐，總會向社工問起熟悉的面孔，卻有時等來長輩已離世的消息，讓她格外不捨。身兼社團法人臺北市歌仔戲推廣協會理事長及台灣優質生命協會副理事長的陳亞蘭，今（ 18 ）日帶著《女俠俱樂部》郭子乾、王彩樺、白雲、莊凱勛及 Dora 謝雨芝，一同出席由陳亞蘭歌仔戲團主辦、台灣優質生命協會協辦的「歡喜大圍爐暨媒體餐敘記者會」，陪伴 260 位長者「吃飯配歌仔戲」。對她而言，每年圍爐最珍貴的，就是還能與長輩再見一面、一起吃頓飯。
 
@@ -330,7 +330,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 《女俠俱樂部》王彩樺出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7c%2F8f%2F68%2F65%2F7c8f686547d88fdcb9a194ab1d534caf.webp&q=75" alt="《女俠俱樂部》王彩樺出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7c%2F8f%2F68%2F65%2F7c8f686547d88fdcb9a194ab1d534caf.webp&q=75" alt="《女俠俱樂部》王彩樺出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司）"></div>
 
 從惦記每年圍爐的長輩，到珍惜與母親相處的時光，陳亞蘭也將在《女俠俱樂部》本週第三集中，與母親吳水月罕見同框。節目中，她帶著王彩樺回顧歌仔戲歷史，談起歌仔戲也曾走進電影院賣票演出的年代，並分享一位女前輩的學戲故事：當年妹妹先被送進戲班，因為捨不得妹妹經常哭泣，她決定跟著加入，後來經常扮演包公、關公等花臉角色，被大家稱為「關公月」。王彩樺正聽得津津有味，陳亞蘭才揭曉，這位「阿月阿姨」，就是自己的母親！如今吳水月雖受失智症與青光眼影響，眼睛幾乎看不見，卻仍記得當年唱戲的歌詞。那些陪著她走過戲班歲月的唱詞，至今仍能唱出口，也讓王彩樺在探訪時眼泛淚光。
 
@@ -348,7 +348,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F47%2F84%2Ffd%2Fc0%2F4784fdc0b83e71414e6fcb431eb2d398.webp&q=75" alt="《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F47%2F84%2Ffd%2Fc0%2F4784fdc0b83e71414e6fcb431eb2d398.webp&q=75" alt="《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff5%2Ff6%2F00%2Fa1%2Ff5f600a14c14519dd8b872e2505e1fb4.webp&q=75"></div>
 
@@ -357,28 +357,6 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F9a%2F40%2Fb8%2Fc69a40b8042150c3c89fb35699c5f6a3.webp&q=75"></div>
 
 標籤：王彩樺、白雲、郭子乾、陳亞蘭、莊凱勛、女俠俱樂部、謝雨芝
-
-
----
-### 原美軍諾克斯級巡防艦　宜陽艦服役逾半世紀 - 政治
-
-*2026-12-19 09:00｜華視新聞網*
-
-原美軍諾克斯級巡防艦 宜陽艦服役逾半世紀
-
-發生火警的「宜陽號巡防艦」，在美、台兩國海軍服役合計已經超過50年，不僅是台灣東部海域的反潛主力，去年元宵節更曾在海上第一線，與共軍淮北艦無線電喊話應處，戰備表現亮眼，後續修復與戰力銜接，也成為外界關注焦點。
-
-去年元宵節共軍淮北艦，在台灣周邊海域巡航時，透過無線電隔空喊話，當時站在第一線近距離監控應處的，正是海軍宜陽艦。海軍宜陽艦VS.解放軍淮北艦(114.2.12)說：「中國海軍淮北艦叫，我是宜陽艦，請回答。」這艘舷號939的宜陽艦，前身是美國海軍諾克斯級巡防艦，1974年在美軍服役，1998年移交台灣，1999年正式成軍，在美、台兩國服役時間加起來，已經超過50年，肩負深水海域的水下監控重任。
-
-戰略學專家林穎佑說：「它的最主要任務在做偵蒐反潛，那因為有拖曳聲納所以它其實在這一個，潛艦攻擊或偵蒐上面有它比較重要的一個位置。」不僅水下反潛戰力強大，2006年完成「武三化」改裝後，強化了區域防空能力，近年面對共軍頻頻擾台，宜陽艦屢屢站在最前線，2023年解放軍環台軍演，它曾在東部外海緊盯共軍徐州號，雙方一度逼近到只剩5海里。戰備表現亮眼，如今卻在維修期間傳出火警，後續修復與戰力銜接，也成為外界關注焦點。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113642.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113641.jpg&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113645.jpg"></div>
-
-標籤：火警、巡防艦、宜陽號
 
 
 ---
@@ -440,11 +418,11 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 演員陳亞蘭說：「我做這個節目的初衷就是希望把，台灣的文化台語文化歌仔戲文化，然後還有一些民間的藝術家，然後在這個節目當中讓大家看到，會覺得說，原來歌仔戲是可以這麼潮。」一年一度的公益圍爐，讓長輩們在表演中、提前迎接新年。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113642.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113642.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113641.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113646.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113646.jpg&q=75"></div>
 
 標籤：辦桌、弱勢家庭、陳亞蘭、獨居長輩
 
@@ -798,6 +776,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113405.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F39%2F2b%2F9a%2F02%2F392b9a0258d277c82006607518246c1d.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F39%2F2b%2F9a%2F02%2F392b9a0258d277c82006607518246c1d.webp&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-19T01:54:00+00:00</updated>
+  <updated>2026-12-19T03:22:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf</id>
+    <title>NYC subway killing: Jacky Liang's family demands tougher juvenile laws</title>
+    <updated>2026-12-19T03:22:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Hundreds of mourners, including New York Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.
+</p>]]></content>
+    <link href="https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Hundreds of mourners, including New York Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.</summary>
+    <category term="News"/>
+    <published>2026-12-19T03:22:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf</id>
     <title>US soldier convicted of fraud over Polymarket bets on Maduro's capture</title>
@@ -218,17 +229,6 @@
     <summary>Search and rescue operations are underway after a mudslide killed at least 19 people. Almost two dozen homes have been destroyed.</summary>
     <category term="News"/>
     <published>2026-12-18T08:47:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-rdf</id>
-    <title>US Congress votes overwhelmingly to ban Chinese cars</title>
-    <updated>2026-12-18T08:31:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The US House of Representatives and Senate have approved a bill to keep Chinese automobiles out of the US market for at least 15 years. It now needs President Donald Trump's assent.
-</p>]]></content>
-    <link href="https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The US House of Representatives and Senate have approved a bill to keep Chinese automobiles out of the US market for at least 15 years. It now needs President Donald Trump's assent.</summary>
-    <category term="News"/>
-    <published>2026-12-18T08:31:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-rdf</id>

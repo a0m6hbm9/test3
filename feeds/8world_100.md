@@ -12,7 +12,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，将同F15SG和F3
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/rsaf_first_f-35b_fighter_aircraft.jpg?w=800&ssl=1&quality=75" alt="我国空军首架F-35B型战斗机正式亮相。（图：国防部）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Frsaf_first_f-35b_fighter_aircraft.jpg%3Fitok%3DztoNd_sQ&q=75" alt="我国空军首架F-35B型战斗机正式亮相。（图：国防部）"></div>
 
 我国空军首架F-35B型战斗机正式亮相。（图：国防部）
 
@@ -48,7 +48,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012_3.png?w=800&ssl=1&quality=75" alt="法国这个周末预计将举行新一轮大规模示威活动。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_3.png%3Fitok%3DTEDwF12X&q=75" alt="法国这个周末预计将举行新一轮大规模示威活动。（图：法新社）"></div>
 
 法国这个周末预计将举行新一轮大规模示威活动。（图：法新社）
 
@@ -80,7 +80,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012_2.png?w=800&ssl=1&quality=75" alt="泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞。（图：Khaosod English）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_2.png%3Fitok%3DAMDNyiBt&q=75" alt="泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞。（图：Khaosod English）"></div>
 
 泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞。（图：Khaosod English）
 
@@ -120,7 +120,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_at_10.25.05_am.png?w=800&ssl=1&quality=75" alt="日本多地感受到晃动。（图：日本气象厅）"></div><p align="center"><em>日本多地感受到晃动。（图：日本气象厅）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_10.25.05_am.png%3Fitok%3DUYPCREai&q=75" alt="日本多地感受到晃动。（图：日本气象厅）"></div><p align="center"><em>日本多地感受到晃动。（图：日本气象厅）</em></p>
 
 日本北海道外海发生7.4级地震后，当地民众形容摇晃时间长、感觉异样。身在日本的新加坡人也分享亲身经历，指在机场、札幌及函馆均感受到震动，有人甚至误以为是电影音效。社交平台Threads上有台湾网民分享照片，显示不少人坐在疑似酒店大厅的地方。日本网民也在TikTok留言形容，地震持续时间比预期长，摇晃的感觉相当奇怪。有人说自己因害怕而整晚睡不着，也有人形容震动仿佛一直没有停止。在Facebook群组“Singaporeans in Hokkaido”中，多名新加坡人也绘述亲身经历。有人说在新千岁机场明显感受到震动，也有人在札幌感觉床铺摇晃，身在函馆的网民则说，当地时间晚上10点10分左右感受到震动。还有新加坡网民开玩笑说，当时正在电影院观看《复仇者联盟：末日》（Avengers: Doomsday），起初还以为是电影音效特别逼真。日本气象厅警告再发生大地震风险升高日本气象厅警告，当地未来约一周内再发生大地震的风险升高，呼吁民众提高警惕，做好防灾准备。我国驻东京大使馆也提醒身在日本的新加坡人保持警惕，密切留意最新消息。
 
@@ -142,7 +142,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012_1.png?w=800&ssl=1&quality=75" alt="现任秘书长古特雷斯。（图：路透社）"></div><p align="center"><em>现任秘书长古特雷斯。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_1.png%3Fitok%3Dn4lhO1Vu&q=75" alt="现任秘书长古特雷斯。（图：路透社）"></div><p align="center"><em>现任秘书长古特雷斯。（图：路透社）</em></p>
 
 联合国安全理事会成员国未能就新任联合国秘书长的人选达成共识，因而决定推选一名代理秘书长，暂时领导联合国。
 
@@ -174,7 +174,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/moneymax.png?w=800&ssl=1&quality=75" alt="银丰金融当店（截图：银丰金融网站）"></div><p align="center"><em>银丰金融当店（截图：银丰金融网站）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fmoneymax.png%3Fitok%3DA4qZQLO9&q=75" alt="银丰金融当店（截图：银丰金融网站）"></div><p align="center"><em>银丰金融当店（截图：银丰金融网站）</em></p>
 
 本地金融服务集团银丰金融（MoneyMax Financial Services）发生网络安全事故，部分服务器遭未经授权访问。集团正调查是否有个人资料外泄。
 
@@ -208,7 +208,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/15/istock-155388326.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F15%2Fistock-155388326.jpg%3Fitok%3D7bsOb1eo&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 随着新柔地铁预计明年启用，加上我国计划扩大海外保健储蓄计划，让符合条件的国人在马来西亚指定医疗机构接受部分影像检查时使用保健储蓄，跨境求医有望更加便利。
 
@@ -288,7 +288,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 *2026-12-19 09:52｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-03t171414z_1592937089_rc2h0paddkjv_rtrmadp_3_nvidia-ceo-congress.jpg?w=800&ssl=1&quality=75" alt="黄仁勋。（图：路透社）"></div><p align="center"><em>黄仁勋。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F2026-12-03t171414z_1592937089_rc2h0paddkjv_rtrmadp_3_nvidia-ceo-congress.jpg%3Fitok%3D6lJAWz9Y&q=75" alt="黄仁勋。（图：路透社）"></div><p align="center"><em>黄仁勋。（图：路透社）</em></p>
 
 美国晶片巨头英伟达董事会透露，公司是在获得特朗普政府高层官员保证，确认黄仁勋不会对国家安全构成威胁后，才重新委任他为首席执行官。
 
@@ -318,7 +318,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012_0.png?w=800&ssl=1&quality=75" alt="美国纽约市布鲁克林区一条超过百年历史的地下水管爆裂。（图：美联社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_0.png%3Fitok%3DWHxWWmYb&q=75" alt="美国纽约市布鲁克林区一条超过百年历史的地下水管爆裂。（图：美联社）"></div>
 
 美国纽约市布鲁克林区一条超过百年历史的地下水管爆裂。（图：美联社）
 
@@ -352,7 +352,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/s--qWvbuwL5--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/Screenshot%202026-12-19%20095025.png?w=800&ssl=1&quality=75" alt="兀兰关卡出境车龙上午9点半时延伸至兀兰立交桥一带。（图：陆交局OneMotoring网站）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2FScreenshot%25202026-12-19%2520095025.png%3Fitok%3DS9ANCSTc&q=75" alt="兀兰关卡出境车龙上午9点半时延伸至兀兰立交桥一带。（图：陆交局OneMotoring网站）"></div>
 
 兀兰关卡出境车龙上午9点半时延伸至兀兰立交桥一带。（图：陆交局OneMotoring网站）
 
@@ -384,7 +384,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/31/istock-2240286508.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F31%2Fistock-2240286508.jpg%3Fitok%3DNWGpKyV4&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 本地近期接连发生网络安全事故，多家机构的客户个人资料外泄。数码发展及新闻部兼保健卫生部高级政务部长陈杰豪指出，骗子可能利用外泄的个人资料，让诈骗手法更具说服力。
 
@@ -448,7 +448,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/22/screenshot_2026-11-22_064049.png?w=800&ssl=1&quality=75" alt="美国总统特朗普。（图：路透社）"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2Fscreenshot_2026-11-22_064049.png%3Fitok%3DZ3iarZZe&q=75" alt="美国总统特朗普。（图：路透社）"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
 
 美国总统特朗普警告，如果美国和韩国无法就解决美国对韩国的贸易逆差问题达成协议，美国将从韩国撤军。
 
@@ -619,12 +619,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 ### 遇骗子就施“闪身步” 移民局借魔性舞步教公众防诈骗
 
 *2026-12-18 22:57｜8world*
-
-摘要：[x] 简体 繁体
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fwhatsapp_image_2026-12-18_at_11.03.47_pm.jpeg%3Fitok%3DL2qfZpAi&q=75" alt="移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民与关卡局）"></div>
 
@@ -1106,7 +1100,7 @@ CNN称，美军运输机飞抵关塔那摩湾基地次数近几周增至近三�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/18/2026-05-14t172654z_162330770_rc229lauheir_rtrmadp_3_cuba-crisis-blackouts.jpg?w=800&ssl=1&quality=75" alt="古巴。（图：路透社）"></div><p align="center"><em>古巴。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F18%2F2026-05-14t172654z_162330770_rc229lauheir_rtrmadp_3_cuba-crisis-blackouts.jpg%3Fitok%3DLkrbP-Dy&q=75" alt="古巴。（图：路透社）"></div><p align="center"><em>古巴。（图：路透社）</em></p>
 
 据报道，美国军方高层正在为美国可能对古巴采取军事行动制定方案，但行动的目标和时间仍不明确。
 
@@ -1140,7 +1134,7 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012.png?w=800&ssl=1&quality=75" alt="日本北海道东部外海发生地震.（图：共同网）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012.png%3Fitok%3D2SwSnkNd&q=75" alt="日本北海道东部外海发生地震.（图：共同网）"></div>
 
 日本北海道东部外海发生地震.（图：共同网）
 
@@ -1178,7 +1172,7 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/63736.PNG?w=800&ssl=1&quality=75" alt="资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis"></div><p align="center"><em>资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F63736.PNG%3Fitok%3D5YaDOULP&q=75" alt="资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis"></div><p align="center"><em>资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis</em></p>
 
 资料照片：美国总统特朗普和朝鲜领袖金正恩
 
@@ -1212,7 +1206,7 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/11/t4iycqsoivldjjeylmbvdy2sbu-ezgif.com-avif-to-png-converter.png?w=800&ssl=1&quality=75" alt="美国商务部。（图：路透社）"></div><p align="center"><em>美国商务部。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F11%2Ft4iycqsoivldjjeylmbvdy2sbu-ezgif.com-avif-to-png-converter.png%3Fitok%3DDVaKAFGn&q=75" alt="美国商务部。（图：路透社）"></div><p align="center"><em>美国商务部。（图：路透社）</em></p>
 
 美国商务部将全球47个实体列入出口管制名单，包括卷入晶片巨头英伟达风波的云端计算服务供应商超速国际Megaspeed的印度尼西亚分公司。
 
@@ -1242,7 +1236,7 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/Screenshot%202026-12-05%20073011_0.png?w=800&ssl=1&quality=75" alt="以色列军队。（图：美联社）"></div><p align="center"><em>以色列军队。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2FScreenshot%25202026-12-05%2520073011_0.png%3Fitok%3DZd0n3QTw&q=75" alt="以色列军队。（图：美联社）"></div><p align="center"><em>以色列军队。（图：美联社）</em></p>
 
 以色列新任总理艾森科特表示，以军将在卡萨地带驻扎很长一段时间，因为持续超过三年的战事，至今仍未达到瓦解巴勒斯坦武装组织哈马斯的目标。
 
@@ -2726,6 +2720,106 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 
 ---
+### “Dune: Part Three” 中国试映突取消！男主角服装设计疑成导火线
+
+*2026-12-19 11:37｜vibes by 8world*
+
+摘要：“Dune: Part Three”原定12月31日在中国上映，但北京、上海、广州等多地影院于18日突取消19日、20日超前试映，并安排退票。
+
+风波源于服装设计师Jacqueline West受访时提到，Timothée Chalamet角色造型灵感之一来自达赖喇嘛，相关言论在中国网络传播后引发敏感争议。
+
+目前12月26日、27日第2轮试映及12月31日正式上映尚无取消公告；不过发行安排和Denis Villeneuve北京宣传行程都增添变数，部分影迷已计划赴香港观影。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_dune-part-3-paul.png%3Fitok%3D3eFvthCY&q=75"></div>
+
+（综合讯）好莱坞科幻大片 “Dune: Part Three” 原定12月31日在中国上映，不料北京、上海、广州等多地影院昨天（18日）突然取消试映场次，并安排退票。据悉，风波疑与服装设计师Jacqueline West谈及男主角戏服设计灵感时，提及达赖喇嘛有关。
+
+综合外媒报道，中国电影监管部门昨天晚上紧急通知各地影院，以触碰“红线”为由，取消原定今明（19日、20日）两天举行的超前试映会。
+
+曾5度入围奥斯卡的服装设计师Jacqueline West，早前接受时尚杂志“W Magazine”访问时，透露由Timothée Chalamet饰演的男主角“Paul Atreides”，其戏服设计灵感之一来自达赖喇嘛。
+
+新片故事设定在上一部电影的17年后，Jacqueline West选用意大利手工编织的厚重布料，搭配棕色系设计，借此呈现男主角成为帝王后的沧桑与忧郁，同时象征他背负的沉重心理负担。她也希望将角色塑造成一个如达赖喇嘛般善于沉思、肩负重任的人物。
+
+相关言论被翻译成中文并在中国网络流传后，疑触及政治敏感议题。由于北京当局将达赖喇嘛视为分裂主义者，事件引发轩然大波，多地影院陆续取消IMAX及CINITY等特效影厅的试映场次，微博上的相关讨论也遭封锁。
+
+截至目前，原定12月26日及27日举行的第2轮试映，以及12月31日的正式上映，并没有取消公告。不过，中国发行方透露仍在等待通知，导演Denis Villeneuve原定下周赴北京出席首映礼及校园交流活动，也增添变数。
+
+消息传出后，大批中国大陆影迷涌入电影官方微博留言，要求片方尽快展开危机公关，甚至喊话开除服装设计师。还有上海影迷担心电影最终撤档，急忙更改行程，打算元旦飞往香港观影。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_01.jpg%3Fitok%3DIO9rr16w&q=75" alt="20261216 ent dunepart3 01"></div><p align="center"><em>20261216 ent dunepart3 01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_01.jpg%3Fitok%3DIt_y4gZR&q=75" alt="“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头"></div><p align="center"><em>“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Dune: Part Three
+
+
+---
+### 刘嘉玲61岁生日饭局一场接一场！杨千嬅、丁子高邀好友庆祝
+
+*2026-12-19 11:09｜vibes by 8world*
+
+摘要：刘嘉玲12月8日迎来61岁生日，继早前与梁朝伟等人庆祝后，近日再获杨千嬅、丁子高夫妇安排生日聚会。
+
+刘嘉玲18日在IG晒出庆生照，并感谢杨千嬅夫妇准备蛋糕送惊喜；现场还有周汶锜、上山诗钠、雷兆光与雷林静怡等好友到场。
+
+杨千嬅虽少与刘嘉玲幕前合作，但私下交情深厚，近年常互相现身生日饭局；丁子高也与刘嘉玲来往密切，平日会相约聚会、跑步。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_carina-lau.jpg%3Fitok%3D1BtriNCn&q=75" alt="（图：艺人社媒）"></div><p align="center"><em>（图：艺人社媒）</em></p>
+
+（综合讯） 刘嘉玲 12月8日迎来61岁生日，一向在演艺圈拥有好人缘的她，生日饭局一场接一场！继早前与老公梁朝伟、侄子刘兆恩及好友何超琼庆祝后，近日再获杨千嬅、丁子高夫妇悉心安排生日聚会，与一众好友欢聚。
+
+刘嘉玲昨天（18日）在IG分享庆生照，尽管生日已过了10天，杨千嬅夫妇仍特地为她准备蛋糕送上惊喜，让她感动留言：“感谢丁先生与千嬅的暖心安排，这份心意真的太贴心了”。
+
+照片中，刘嘉玲顶着一头清爽利落的短发，身穿红色上衣，搭配剪裁别致的粉红色外套及项链，造型优雅又不失俏皮，气色红润的她显得神采奕奕。她与杨千嬅、丁子高头贴头合照，3人笑容灿烂，手捧插着蜡烛的生日蛋糕，蛋糕上的巧克力牌更写着“Happy Birthday to +0”，巧妙以谐音代替刘嘉玲的名字，尽显老友之间的默契。
+
+除了杨千嬅夫妇，多位圈中好友及名媛也现身聚会，包括身穿粉紫色无袖长裙、与寿星不约而同以粉色系造型亮相的香港名模周汶锜，以及顶着一头金色短发、以全黑造型示人的闺密上山诗钠，还有香港九巴家族后人雷兆光与太太雷林静怡等。众人齐聚一堂，场面温馨热闹。
+
+虽然杨千嬅与刘嘉玲鲜少在幕前合作，但两人私下交情甚笃，近年来也经常出现在彼此的生日饭局及私人聚会上。今年2月，杨千嬅低调庆祝52岁生日，刘嘉玲也亲自到场送上祝福，并在社媒分享合照。丁子高与刘嘉玲同样交情不浅，除了不时相约聚会，还会一起跑步。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_carina-lau_01.jpg%3Fitok%3D6W9Y5E19&q=65" alt="被问王菲、谢霆锋悄悄返京行踪！刘嘉玲回应被赞超有分寸感"></div><p align="center"><em>被问王菲、谢霆锋悄悄返京行踪！刘嘉玲回应被赞超有分寸感</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_carina-lau-tony-leung_01.jpg%3Fitok%3DPw45Kip0&q=75" alt="牵手梁朝伟放闪！刘嘉玲甜曝61岁生日收大礼：很感动"></div><p align="center"><em>牵手梁朝伟放闪！刘嘉玲甜曝61岁生日收大礼：很感动</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F31%2F20260831_ent_carina-lau-1.jpg%3Fitok%3DJKprg6qD&q=75" alt="刘嘉玲带建筑师侄子赴百亿豪门派对！与已故赌王傅老榕孙子傅厚民同框"></div><p align="center"><em>刘嘉玲带建筑师侄子赴百亿豪门派对！与已故赌王傅老榕孙子傅厚民同框</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F18%2F20260818_ent_carina-lau-stephen-chow.jpg%3Fitok%3DI2OERNBO&q=75" alt="刘嘉玲想牵线周星驰、梁朝伟合作拍片，星爷8字回应！"></div><p align="center"><em>刘嘉玲想牵线周星驰、梁朝伟合作拍片，星爷8字回应！</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：刘嘉玲、Carina Lau、Miriam Yeung、杨千嬅
+
+
+---
 ### 王菲时隔23年推新作创纪录！不现身演出展览门票1分钟售罄
 
 *2026-12-19 09:50｜vibes by 8world*
@@ -2934,108 +3028,6 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 
 ---
-### 谭咏麟相隔近半世纪惊喜再拍剧 客串《家在澳门》被网民笑本色演出
-
-*2026-12-18 15:01｜vibes by 8world*
-
-摘要：76岁的谭咏麟惊喜客串央视新剧《家在澳门》饰演“福伯”，这是他相隔47年再度拍剧；该剧早于2年多前拍摄，也邀来多位香港演员特别演出。
-
-谭咏麟在剧中以朴素街坊造型亮相，饰演活泼亲切的长者“福伯”，自然状态和亲民演出获得不少网民关注。
-
-“福伯”因患糖尿病仍偷吃甜食、被当场揭穿的情节带出笑点，也让网民联想到谭咏麟现实中爱分享美食，热议他近乎“本色演出”。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_alan-tam-1.jpg%3Fitok%3DTUbLHJ1s&q=75"></div>
-
-（综合讯）一个金马影帝，47年后回来演一个偷吃甜食的“福伯”，还被当场抓包！现年76岁的乐坛“校长”谭咏麟，惊喜现身央视新剧《家在澳门》第，集，客串饰演“福伯”一角。该剧早于2年多前拍摄，这更是他相隔近半世纪后再次拍剧，剧组还邀得马德钟、夏文汐、恬妞、刘玉翠、李子雄、林晓峰及赖水清等多位香港演员特别演出，消息随即在网上引起热烈讨论。
-
-谭咏麟这次彻底放下巨星包袱，以一身朴素的街坊装束登场。他穿上军绿色衬衫内搭纯白T恤，颈挂系有翡翠玉吊坠的黑色挂绳，架起老花眼镜兼留着两鬓微白的头发，造型十足一般长者；虽然打扮贴地，但他依然身形健硕、精神饱满，对着镜头更时而微笑、时而嘟嘴，获网民大赞毫无架子。
-
-剧中，他化身性格活泼友善的福伯，处处与街坊打成一片，但患有糖尿病的他却相当贪吃，更因偷吃甜食导致血糖升高而被“笃爆”，他即席撒娇直呼：“才一点点嘛”，场面搞笑。由于现实中的谭咏麟同样出名爱吃，经常分享各地美食，网民纷纷笑指这次根本是“本色演出”，更调侃道：“剧里吃货人设也不能倒吗？”至于剧中的打牌情节，也被网民打趣留言：“锄大D天王，电视剧也教人打牌！”
-
-虽然谭咏麟在乐坛地位超然，在影坛也同样分量十足，曾凭借《假如我是真的》夺得金马影帝并参演多部卖座电影，但回顾其演艺生涯，拍剧纪录却寥寥可数。翻查资料，他对上一次参与剧集演出已是1978年的《青春热潮》及1979年的《天虹》。当年拍摄《天虹》期间，谭咏麟因档期爆满而无法应付全剧共85集的拍摄工作，最终在剧集中段的第43集被安排角色离世。这次相隔足足47年再战拍剧，确实让一众剧迷相当惊喜。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ent_alan-tam.jpg%3Fitok%3D9E8xxvyI&q=75" alt="谭咏麟吉隆坡开唱，陈秋霞来捧场！“校长”身材忽胖忽瘦引担忧"></div><p align="center"><em>谭咏麟吉隆坡开唱，陈秋霞来捧场！“校长”身材忽胖忽瘦引担忧</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ent_zhang_songwen_gardner_tse_01.jpeg%3Fitok%3Ds2vhFbM-&q=75" alt="张颂文30年前克拉码头巧遇谭咏麟！一场搞笑合影，藏着AI无法复制的人生记忆！"></div><p align="center"><em>张颂文30年前克拉码头巧遇谭咏麟！一场搞笑合影，藏着AI无法复制的人生记忆！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F24%2F20261024_ent_alantam_erictseng_jackiechan.jpg%3Fitok%3DsluyWnSk&q=75" alt="香港演艺圈殿堂级巨星世纪聚餐！成龙竟是最年轻男星，谭咏麟喝到满脸通红"></div><p align="center"><em>香港演艺圈殿堂级巨星世纪聚餐！成龙竟是最年轻男星，谭咏麟喝到满脸通红</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F09%2F20260909_ent_harrypotter.jpg%3Fitok%3DCYT4Ofv6&q=75" alt="剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！"></div><p align="center"><em>剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：谭咏麟、Alan Tam
-
-
----
-### 2026年没新剧照样第一！朴宝剑蝉联韩国年度电视演员，金智媛、金裕贞紧追
-
-*2026-12-18 14:27｜vibes by 8world*
-
-摘要：韩国盖洛普公布“2026年最活跃电视演员”调查，朴宝剑以11.6%支持率居首，连续2年夺冠，也是第3次登顶。
-
-朴宝剑今年虽无新剧，仍凭过往作品与持续人气守住榜首，成为该调查自2007年设立以来首位三度夺冠的演员。
-
-金智媛以10.1%排第2，金裕贞以8.6%列第3；边佑锡、IU、苏志燮紧随其后，朴志训、高胤祯、朱智勋则首度打入10强。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_park-bogum-1.jpg%3Fitok%3DW84sUEUr&q=75"></div>
-
-（综合讯）韩国盖洛普（Gallup Korea）日前公布“2026年最活跃电视演员”调查结果，朴宝剑以11.6%的支持率夺冠，连续2年登顶，同时也是他第三度登上榜首。更特别的是，他今年并没有新剧集推出，却还是把第一名守住了。这项调查于11月12日至12月2日进行，访问全韩国（济州岛除外）1753名13岁以上民众，询问他们今年表现最出色的演员，受访者最多可选出两人。
-
-朴宝剑2025年凭Netflix剧集“When Life Gives You Tangerines”登上榜首，今年虽无新剧，仍再度蝉联冠军，至今已第3次登顶，成为自2007年该调查设立以来首位三度夺冠的演员。事实上，他早在2016年便凭“Reply 1988”及“Love in the Moonlight”掀起热潮，首次夺下榜首。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_kim-jiwon-1.jpg%3Fitok%3DtABqm1n3&q=75"></div>
-
-排名第2的金智媛获得10.1%支持率，她过去凭“Descendants of the Sun”、“Fight for My Way”、“My Liberation Notes”及“Queen of Tears”等作品累积人气，今年秋季再凭“Doctor X: Mafia in White”饰演“桂秀晶”一角，展现鲜明演技，再次获得观众肯定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_kim-youjung-1.jpg%3Fitok%3DRBHERON7&q=75"></div>
-
-金裕贞则以8.6%支持率排名第3，她2025年凭“Dear X”挑战突破性角色，今年再于以日治时期为背景的“100 Days of Deception”中饰演间谍“李佳景”，精湛表现让她继2016年排名第四后，再度跻身榜单前三。
-
-边佑锡与IU分别以7.3%及6.4%支持率排名第四及第五，两人今年因出演“Perfect Crown”而受到关注。苏志燮则以6.3%排名第六，凭“Agent Kim Reactivated”饰演特务“金部长”，带动剧集人气，该剧收视及讨论度表现亮眼。其余跻身10大演员的包括申敏儿（4.8%）、朴志训（4.2%）、高胤祯（3.4%）及朱智勋（2.6%），分别排名第7至第10，其中朴志训、高胤祯及朱智勋都是首度打入10强。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_park_bo-gum_01.jpg.jpg%3Fitok%3DFeSnNY98&q=75" alt="私人航班、住宿资讯遭网络贩售，朴宝剑怒发文警告！"></div><p align="center"><em>私人航班、住宿资讯遭网络贩售，朴宝剑怒发文警告！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F14%2F20261114_ent_ko-kyung-pyo.jpg%3Fitok%3Dzeox2boM&q=75" alt="《请回答1988》高庚杓酒驾撞车！朴宝剑节目恐受牵连"></div><p align="center"><em>《请回答1988》高庚杓酒驾撞车！朴宝剑节目恐受牵连</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F12%2F20260812_ent_park_bo-gum_01.jpg%3Fitok%3D_5e9SEFj&q=75" alt="朴宝剑行善暖举+1！亲赴儿童癌症活动、长期默默捐款支持"></div><p align="center"><em>朴宝剑行善暖举+1！亲赴儿童癌症活动、长期默默捐款支持</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F08%2F20260408_ls_dyson-new-ambassadors.gif%3Fitok%3DImPQCYSC&q=75" alt="张员瑛＋朴宝剑双星加持！Dyson美发与居家科技绽放韩流魅力"></div><p align="center"><em>张员瑛＋朴宝剑双星加持！Dyson美发与居家科技绽放韩流魅力</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：朴宝剑、Park Bo Gum、金智媛、Kim Ji Won、金裕贞、Kim You Jung
-
-
----
 ### 开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？
 
 *2026-12-17 15:04｜vibes by 8world*
@@ -3068,9 +3060,9 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3D4csXVvlf&q=75" alt="BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手"></div><p align="center"><em>BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/20261019_ent_bts_01.jpg?w=800&ssl=1&quality=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_03.jpg?w=800&ssl=1&quality=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
@@ -3122,9 +3114,9 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_pandamart.png%3Fitok%3Dw5YQ-qyS&q=75" alt="（图：foodpanda）"></div><p align="center"><em>（图：foodpanda）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/20261019_ent_bts_01.jpg?w=800&ssl=1&quality=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_03.jpg?w=800&ssl=1&quality=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 

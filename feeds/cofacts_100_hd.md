@@ -1,3 +1,27 @@
+### https://11e3oe.cfd/go.php?id=456
+
+*2026-12-19 03:40｜Cofacts 真的假的（社群查核資料）*
+
+https://11e3oe.cfd/go.php?id=456
+
+
+---
+### https://vivatok.com/x22/%E6%B7%91%E8%8A%AC
+
+*2026-12-19 03:33｜Cofacts 真的假的（社群查核資料）*
+
+https://vivatok.com/x22/%E6%B7%91%E8%8A%AC
+
+
+---
+### https://www.facebook.com/share/p/1E4eGm4ALa/
+
+*2026-12-19 03:20｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/p/1E4eGm4ALa/
+
+
+---
 ### John您好！
 
 *2026-12-19 02:39｜Cofacts 真的假的（社群查核資料）*
@@ -2045,27 +2069,3 @@ https://vt.tiktok.com/ZSGPyas5G/
 *2026-12-17 13:43｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/bpq8u6VLdnQ?si=Y6d2pqqVzHOsQwMs
-
-
----
-### https://www.facebook.com/share/r/1Ea1VaHXoM/
-
-*2026-12-17 13:40｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1Ea1VaHXoM/
-
-
----
-### https://www.facebook.com/share/v/14xTJfFjbuX/
-
-*2026-12-17 13:17｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/14xTJfFjbuX/
-
-
----
-### https://malarapex.site/betternn
-
-*2026-12-17 13:07｜Cofacts 真的假的（社群查核資料）*
-
-https://malarapex.site/betternn

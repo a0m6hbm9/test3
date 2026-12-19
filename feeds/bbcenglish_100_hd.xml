@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T03:02:12+00:00</updated>
+  <updated>2026-12-19T03:10:23+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -211,6 +211,16 @@
     <published>2026-12-19T01:46:42+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Japan approves major defence spending boost in response to 'strong sense of crisis'</title>
+    <updated>2026-12-19T03:10:23+00:00</updated>
+    <content type="html"><![CDATA[<p>The plan said China was Japan's "greatest strategic challenge", prompting Beijing to accuse Tokyo of threatening regional peace.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The plan said China was Japan's "greatest strategic challenge", prompting Beijing to accuse Tokyo of threatening regional peace.</summary>
+    <published>2026-12-19T03:10:23+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss]]></id>
     <title>I make unsettling, spiky outfits out of the tools I used as a child labourer</title>
     <updated>2026-12-19T01:13:58+00:00</updated>
@@ -239,16 +249,6 @@
     <link href="https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.</summary>
     <published>2026-12-18T14:21:37+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Fresh talks on future of Chagos Islands set for new year</title>
-    <updated>2026-12-18T19:50:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Officials from the UK and Mauritius met this week as they seek to find a "diplomatic solution".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Officials from the UK and Mauritius met this week as they seek to find a "diplomatic solution".</summary>
-    <published>2026-12-18T19:50:41+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&at_campaign=rss]]></id>

@@ -1,8 +1,36 @@
+### 樟宜机场三个搭客大厦转机区设饮料瓶罐回收机 方便出境旅客归还瓶罐
+
+*2026-12-19 11:16｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa0c3ccaad6d57afa2ec92b685e646526c532b2321ba2ec6a878c6d24eba0ad70%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="樟宜机场和星耀樟宜目前共设有八台饮料瓶罐回收机，其中三台设在三个搭客大厦的转机区内。 （蔡庆威脸书截图）"></div><p align="center"><em>樟宜机场和星耀樟宜目前共设有八台饮料瓶罐回收机，其中三台设在三个搭客大厦的转机区内。 （蔡庆威脸书截图）</em></p>
+
+樟宜机场第一、第二和第三搭客大厦的转机区域已设有饮料瓶罐退费制的回收机，方便旅客在出境时归还饮料容器。
+
+根据全国回收机分布位置图， 樟宜机场 和 星耀樟宜 （Jewel）目前共设有八台饮料瓶罐回收机，其中三台设在三个搭客大厦的转机区内。
+
+工人党盛港集选区议员 蔡庆威 星期五（12月18日）在脸书贴文笑说：“以后出国度假时再也不用随身带着饮料瓶罐了。”
+
+饮料瓶罐退费制 4月1日起启动，所有150毫升至3公升的铝罐和塑料瓶装饮料，都须附上1角押金标签和专属条码。这些瓶罐由非营利机构Beverage Container Return Scheme（简称BCRS）负责回收。
+
+全国设有超过1070台饮料瓶罐回收机，公众可 上网 查询回收机位置，前往最近的地点投放瓶罐，取回押金。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f0bc55a518bd1aafeb9e1dc921f77737980104330d935755681b14ed709b2f1&q=75" alt="【红蚂蚁】瓶罐退费制要人配合 也要配合人"></div><p align="center"><em>【红蚂蚁】瓶罐退费制要人配合 也要配合人</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9d0eca38e9d0b68867f18b9b8541773702d1f5a3e1831e563e4bfee06ebbb00&q=75" alt="充电宝当空瓶罐投放 男子疑恶作剧被警方调查"></div><p align="center"><em>充电宝当空瓶罐投放 男子疑恶作剧被警方调查</em></p>
+
+截至9月13日，全国已回收超过3300万个饮料瓶罐，共处理553公吨回收物。其中，约55%为塑料容器，另外45%为金属容器。
+
+计划首年目标是回收市场上至少60%的饮料容器，并在2029年，也就是计划推行第三年时，将回收率提高至80%。
+
+標籤：饮料瓶罐退费制、樟宜机场、星耀樟宜、回收、环保、蔡庆威
+
+
+---
 ### 我国首架F-35B战机在美国出厂 仍须通过测试才能正式交付
 
 *2026-12-19 10:55｜林煇智*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4e03db75bd9a1cb5f72872cf6ba40b151040572c2c7dd2328c3c5d3d1a9f319?w=1200&ssl=1&quality=75" alt="印有我国狮头标志的首架F-35B战机星期六（12月19日）在美国航空航天与国防企业洛克希德·马丁（Lockheed Martin）位于得克萨斯州沃斯堡（Fort Worth）的生产厂亮相。 （国防部提供）"></div><p align="center"><em>印有我国狮头标志的首架F-35B战机星期六（12月19日）在美国航空航天与国防企业洛克希德·马丁（Lockheed Martin）位于得克萨斯州沃斯堡（Fort Worth）的生产厂亮相。 （国防部提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4e03db75bd9a1cb5f72872cf6ba40b151040572c2c7dd2328c3c5d3d1a9f319%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="印有我国狮头标志的首架F-35B战机星期六（12月19日）在美国航空航天与国防企业洛克希德·马丁（Lockheed Martin）位于得克萨斯州沃斯堡（Fort Worth）的生产厂亮相。 （国防部提供）"></div><p align="center"><em>印有我国狮头标志的首架F-35B战机星期六（12月19日）在美国航空航天与国防企业洛克希德·马丁（Lockheed Martin）位于得克萨斯州沃斯堡（Fort Worth）的生产厂亮相。 （国防部提供）</em></p>
 
 印有我国狮头标志的首架F-35B战机在美国出厂，新加坡空军部队明年起将在美国展开这款第五代战机的飞行训练。
 
@@ -12,15 +40,15 @@
 
 F-35B型战机配备先进的隐形技术和感应系统，能在敌我双方争夺控制权的环境下执行任务，让飞行员更全面地掌握战场态势。这款战机能短距离起飞，也能像直升机般垂直降落，适合幅员小的新加坡。F-35A型战机则须在常规跑道起降，但能携带更多燃料和武器。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4eaf1662dfd60703e8e05324be122b14c926cbadce5a549b8a8dae4cf56971c7?w=1200&ssl=1&quality=75" alt="美国战争部报告：我国向美购20架F-35战机 总价逾51亿元八架部署本地"></div><p align="center"><em>美国战争部报告：我国向美购20架F-35战机 总价逾51亿元八架部署本地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4eaf1662dfd60703e8e05324be122b14c926cbadce5a549b8a8dae4cf56971c7&q=75" alt="美国战争部报告：我国向美购20架F-35战机 总价逾51亿元八架部署本地"></div><p align="center"><em>美国战争部报告：我国向美购20架F-35战机 总价逾51亿元八架部署本地</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d299ada713cdc9ea2449cde448dd6d9701753213570c7468e3302c7bf81ec9c5?w=1200&ssl=1&quality=75" alt="陈振声：采购四架波音P-8A海事巡逻机 料2030年代初投役"></div><p align="center"><em>陈振声：采购四架波音P-8A海事巡逻机 料2030年代初投役</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd299ada713cdc9ea2449cde448dd6d9701753213570c7468e3302c7bf81ec9c5&q=75" alt="陈振声：采购四架波音P-8A海事巡逻机 料2030年代初投役"></div><p align="center"><em>陈振声：采购四架波音P-8A海事巡逻机 料2030年代初投役</em></p>
 
 我国于2019年宣布采购四架F-35B型战机，2023年再增购八架同型号战机，2024年又宣布添购八架F-35A型战机，总数达20架。这批第五代战机将逐步取代我国空军现役的F-16型战机。
 
 国防部说，首架F-35B型战机出厂，是我国空军F-35计划的重要里程碑，也是打造未来战机队伍的重要一步。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/82aa5cf4163461ae66fc1622f7e36fa12c151a527f6a933b4a2de5b2c275fc7a?w=1200&ssl=1&quality=75" alt="我国空军总长范瑞祥少将在美国航空航天与国防企业洛克希德·马丁（Lockheed Martin）位于得克萨斯州沃斯堡的生产厂，主持首架F-35B型战机的出厂仪式。（国防部提供）"></div><p align="center"><em>我国空军总长范瑞祥少将在美国航空航天与国防企业洛克希德·马丁（Lockheed Martin）位于得克萨斯州沃斯堡的生产厂，主持首架F-35B型战机的出厂仪式。（国防部提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82aa5cf4163461ae66fc1622f7e36fa12c151a527f6a933b4a2de5b2c275fc7a&q=75" alt="我国空军总长范瑞祥少将在美国航空航天与国防企业洛克希德·马丁（Lockheed Martin）位于得克萨斯州沃斯堡的生产厂，主持首架F-35B型战机的出厂仪式。（国防部提供）"></div><p align="center"><em>我国空军总长范瑞祥少将在美国航空航天与国防企业洛克希德·马丁（Lockheed Martin）位于得克萨斯州沃斯堡的生产厂，主持首架F-35B型战机的出厂仪式。（国防部提供）</em></p>
 
 国防部说，F-35B型战机日后将与F-35A和F-15SG型战机组成我国空军的战机队伍，三款战机的性能相辅相成，以应对我国不断变化的国防需求。
 
@@ -30,7 +58,7 @@ F-35B型战机配备先进的隐形技术和感应系统，能在敌我双方争
 
 我国空军人员也有机会与其他国家的F-35型战机操作人员共同训练，交流经验、互相学习。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/79baf2833d30dd73429ff14e6c43f6e6b6fbc753abca8b98df6ef3c54ca9ad43?w=1200&ssl=1&quality=75" alt="F-35B型战机配备先进的隐形技术和感应系统，能在敌我双方争夺控制权的环境下执行任务，让飞行员更全面地掌握战场态势。（国防部提供）"></div><p align="center"><em>F-35B型战机配备先进的隐形技术和感应系统，能在敌我双方争夺控制权的环境下执行任务，让飞行员更全面地掌握战场态势。（国防部提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F79baf2833d30dd73429ff14e6c43f6e6b6fbc753abca8b98df6ef3c54ca9ad43&q=75" alt="F-35B型战机配备先进的隐形技术和感应系统，能在敌我双方争夺控制权的环境下执行任务，让飞行员更全面地掌握战场态势。（国防部提供）"></div><p align="center"><em>F-35B型战机配备先进的隐形技术和感应系统，能在敌我双方争夺控制权的环境下执行任务，让飞行员更全面地掌握战场态势。（国防部提供）</em></p>
 
 国防部说，F-35计划稳步推进，反映新美两国长期互惠的防务伙伴关系稳固。
 
@@ -42,7 +70,7 @@ F-35B型战机配备先进的隐形技术和感应系统，能在敌我双方争
 
 *2026-12-19 10:14｜姚进顺*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/827f2bd409d2db5920f43c54fd6962707bd5f48e7a2eba2a54822fe885fda317?w=1200&ssl=1&quality=75" alt="30岁男子早上骑脚踏车上班，疑在过斑马线时与电单车相撞，重伤昏迷送院。 （受访者提供）"></div><p align="center"><em>30岁男子早上骑脚踏车上班，疑在过斑马线时与电单车相撞，重伤昏迷送院。 （受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F827f2bd409d2db5920f43c54fd6962707bd5f48e7a2eba2a54822fe885fda317%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="30岁男子早上骑脚踏车上班，疑在过斑马线时与电单车相撞，重伤昏迷送院。 （受访者提供）"></div><p align="center"><em>30岁男子早上骑脚踏车上班，疑在过斑马线时与电单车相撞，重伤昏迷送院。 （受访者提供）</em></p>
 
 30岁男子早上骑脚踏车上班，疑在过斑马线时与电单车相撞，重伤昏迷送院。他接受头部手术后，目前仍在加护病房留医，尚未脱离危险。家属急寻目击者，盼还原事发经过。
 
@@ -50,19 +78,19 @@ F-35B型战机配备先进的隐形技术和感应系统，能在敌我双方争
 
 伤者的弟弟黄济贤（27岁）接受《联合早报》访问时说，哥哥事发时正骑脚踏车上班，疑在过斑马线时遭一辆电单车撞倒。事发后，黄煜贤的一名同事恰巧路过，目睹他倒在斑马线附近、脚踏车倒在一旁，随后托朋友通知家属。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3694b59255b8f797f1fef5dba7812e77db088c4a42d67aef3d2f7ef97d2a9703?w=1200&ssl=1&quality=75" alt="事发后，黄煜贤的一名同事恰巧路过，目睹他倒在斑马线（红圈）附近，脚踏车跌在一旁。（受访者提供）"></div><p align="center"><em>事发后，黄煜贤的一名同事恰巧路过，目睹他倒在斑马线（红圈）附近，脚踏车跌在一旁。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3694b59255b8f797f1fef5dba7812e77db088c4a42d67aef3d2f7ef97d2a9703&q=75" alt="事发后，黄煜贤的一名同事恰巧路过，目睹他倒在斑马线（红圈）附近，脚踏车跌在一旁。（受访者提供）"></div><p align="center"><em>事发后，黄煜贤的一名同事恰巧路过，目睹他倒在斑马线（红圈）附近，脚踏车跌在一旁。（受访者提供）</em></p>
 
 黄济贤指出，他当天早上曾发短信给哥哥，但对方一反常态未回复；他起初以为哥哥忙于工作，并未起疑。直到上午约11时得知哥哥出事，他急忙拨电，接听电话的医护人员告知哥哥已被送往国立大学医院。
 
 “我当时吓坏了，完全不知道发生了什么事。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/96b141dd6bdce6881d2dd7a628dc10bbae4c17e89df2316940acce11a0a87acc?w=1200&ssl=1&quality=75" alt="斑马线上遭货车撞飞 57岁骑士昏迷送院"></div><p align="center"><em>斑马线上遭货车撞飞 57岁骑士昏迷送院</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96b141dd6bdce6881d2dd7a628dc10bbae4c17e89df2316940acce11a0a87acc&q=75" alt="斑马线上遭货车撞飞 57岁骑士昏迷送院"></div><p align="center"><em>斑马线上遭货车撞飞 57岁骑士昏迷送院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/34da8c2f93f0ac1386e38edc4cc4a7fbd239ebf6adbe098aa0a3607a812c58a5?w=1200&ssl=1&quality=75" alt="两少年夜骑遇车祸受伤 热心路人停车施援"></div><p align="center"><em>两少年夜骑遇车祸受伤 热心路人停车施援</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34da8c2f93f0ac1386e38edc4cc4a7fbd239ebf6adbe098aa0a3607a812c58a5&q=75" alt="两少年夜骑遇车祸受伤 热心路人停车施援"></div><p align="center"><em>两少年夜骑遇车祸受伤 热心路人停车施援</em></p>
 
 黄济贤赶到医院后，得知哥哥头部伤势严重，送院时已陷入昏迷。黄煜贤随后接受头部手术，术后仍未苏醒，目前在加护病房接受密切观察。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/24a6a662776380cfc99f3c5bd27e54816c2fb08e2ee2cf9d25ba0fbbf24fcbf2?w=1200&ssl=1&quality=75" alt="弟弟黄济贤透露，哥哥黄煜贤（图中）接受了头部手术，术后仍未苏醒，目前在加护病房接受密切观察。（受访者提供）"></div><p align="center"><em>弟弟黄济贤透露，哥哥黄煜贤（图中）接受了头部手术，术后仍未苏醒，目前在加护病房接受密切观察。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F24a6a662776380cfc99f3c5bd27e54816c2fb08e2ee2cf9d25ba0fbbf24fcbf2&q=75" alt="弟弟黄济贤透露，哥哥黄煜贤（图中）接受了头部手术，术后仍未苏醒，目前在加护病房接受密切观察。（受访者提供）"></div><p align="center"><em>弟弟黄济贤透露，哥哥黄煜贤（图中）接受了头部手术，术后仍未苏醒，目前在加护病房接受密切观察。（受访者提供）</em></p>
 
 据黄济贤透露，哥哥骑脚踏车上班已有多年，一向十分小心。他指出，警方虽已确认涉事电单车骑士的身份，但现场缺乏电眼画面，涉事骑士也说不清事发经过。
 
@@ -78,7 +106,7 @@ F-35B型战机配备先进的隐形技术和感应系统，能在敌我双方争
 
 *2026-12-19 10:04｜黄银川*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eef605c928a1d0036b1b03028268ef0d676cb4b3bbcafe18f0e7d73a91659ef9?w=1200&ssl=1&quality=75" alt="Seedly发生网安事故，截至目前的调查显示，外泄的个人资料包括用户姓名、电邮地址和电话号码，以及所连接金融账户的名称、类型、余额和货币种类。 （Seedly提供）"></div><p align="center"><em>Seedly发生网安事故，截至目前的调查显示，外泄的个人资料包括用户姓名、电邮地址和电话号码，以及所连接金融账户的名称、类型、余额和货币种类。 （Seedly提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feef605c928a1d0036b1b03028268ef0d676cb4b3bbcafe18f0e7d73a91659ef9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="Seedly发生网安事故，截至目前的调查显示，外泄的个人资料包括用户姓名、电邮地址和电话号码，以及所连接金融账户的名称、类型、余额和货币种类。 （Seedly提供）"></div><p align="center"><em>Seedly发生网安事故，截至目前的调查显示，外泄的个人资料包括用户姓名、电邮地址和电话号码，以及所连接金融账户的名称、类型、余额和货币种类。 （Seedly提供）</em></p>
 
 理财平台Seedly的系统遭入侵，用户的姓名、电邮、电话号码，以及此前通过平台连接的银行和保险账户 资料外泄 。
 
@@ -90,9 +118,9 @@ Seedly提供个人支出追踪功能，用户可将银行和保险账户连接�
 
 目前还没发现用户的Seedly账户密码被他人获取。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e86fa23a1286cf5aa5c710cbab03f7bbabae8d5be7eda9ebf9e1da428ba0447?w=1200&ssl=1&quality=75" alt="【红蚂蚁】AI“不用休息” 网安事故成“家常便饭”？"></div><p align="center"><em>【红蚂蚁】AI“不用休息” 网安事故成“家常便饭”？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e86fa23a1286cf5aa5c710cbab03f7bbabae8d5be7eda9ebf9e1da428ba0447&q=75" alt="【红蚂蚁】AI“不用休息” 网安事故成“家常便饭”？"></div><p align="center"><em>【红蚂蚁】AI“不用休息” 网安事故成“家常便饭”？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6542b3e4168248448c6a20bf9fbc7d2ff56cc721f517afe0ecca4098a19fc6f5?w=1200&ssl=1&quality=75" alt="【茶水间三问】网安与资料外泄、12月反常高温、字述一年"></div><p align="center"><em>【茶水间三问】网安与资料外泄、12月反常高温、字述一年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6542b3e4168248448c6a20bf9fbc7d2ff56cc721f517afe0ecca4098a19fc6f5&q=75" alt="【茶水间三问】网安与资料外泄、12月反常高温、字述一年"></div><p align="center"><em>【茶水间三问】网安与资料外泄、12月反常高温、字述一年</em></p>
 
 Seedly提醒用户，不法分子可能利用所取得的个人和财务资料，冒充平台、银行或保险公司，通过电话、电邮或短信进行诈骗，骗取更多个人资料、账户登录信息或金钱。
 
@@ -110,7 +138,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 09:41｜何家炜*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1023a57f2ef8c44f071c615075cb55b8e30829f847f8ff69db47fa7ef09afcf0?w=1200&ssl=1&quality=75" alt="自12月7日以来，警方已接获至少五起涉及韩国男团防弹少年团（BTS）演唱会门票的这类诈骗案，损失总额至少5000元。 （新加坡警察部队提供）"></div><p align="center"><em>自12月7日以来，警方已接获至少五起涉及韩国男团防弹少年团（BTS）演唱会门票的这类诈骗案，损失总额至少5000元。 （新加坡警察部队提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1023a57f2ef8c44f071c615075cb55b8e30829f847f8ff69db47fa7ef09afcf0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="自12月7日以来，警方已接获至少五起涉及韩国男团防弹少年团（BTS）演唱会门票的这类诈骗案，损失总额至少5000元。 （新加坡警察部队提供）"></div><p align="center"><em>自12月7日以来，警方已接获至少五起涉及韩国男团防弹少年团（BTS）演唱会门票的这类诈骗案，损失总额至少5000元。 （新加坡警察部队提供）</em></p>
 
 演唱会门票诈骗出现新目标：过去受害者多为购票歌迷，如今持票卖家也成了骗子下手对象。
 
@@ -122,15 +150,15 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 根据警方公布的对话截图，一名骗子以安全为由要求卖家与他通话，两人随后进行长达九分钟的视频通话。卖家过后尝试联系对方，询问有关见面的细节，却未获回复。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/86cefaeff7f3afbc1d3dabd056edaf2b78279b8b09347f828c6b71047de0befe?w=1200&ssl=1&quality=75" alt="BTS演唱会未开唱骗子先下手 警方接逾188起诈骗案涉款17.5万元"></div><p align="center"><em>BTS演唱会未开唱骗子先下手 警方接逾188起诈骗案涉款17.5万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86cefaeff7f3afbc1d3dabd056edaf2b78279b8b09347f828c6b71047de0befe&q=75" alt="BTS演唱会未开唱骗子先下手 警方接逾188起诈骗案涉款17.5万元"></div><p align="center"><em>BTS演唱会未开唱骗子先下手 警方接逾188起诈骗案涉款17.5万元</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/76db5d4edd7b6f5a626f39d5b44c3955ab430a50c3bb001a9b6c0ab3827fa7ef?w=1200&ssl=1&quality=75" alt="假意转售BTS门票骗案持续累积 60多起骗案损失近7万元"></div><p align="center"><em>假意转售BTS门票骗案持续累积 60多起骗案损失近7万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F76db5d4edd7b6f5a626f39d5b44c3955ab430a50c3bb001a9b6c0ab3827fa7ef&q=75" alt="假意转售BTS门票骗案持续累积 60多起骗案损失近7万元"></div><p align="center"><em>假意转售BTS门票骗案持续累积 60多起骗案损失近7万元</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4eea75b3d88b18caa977c68e3e37a22a16eb76815f2845a948d45b44e7875631?w=1200&ssl=1&quality=75" alt="（新加坡警察部队提供）"></div><p align="center"><em>（新加坡警察部队提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4eea75b3d88b18caa977c68e3e37a22a16eb76815f2845a948d45b44e7875631&q=75" alt="（新加坡警察部队提供）"></div><p align="center"><em>（新加坡警察部队提供）</em></p>
 
 另一张截图显示，受害者原本持有星期天（20日）晚上7时在国家体育场举行的BTS《ARIRANG》世界巡回演唱会门票，但门票状态已显示为“已转移”（Transferred）。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/90852bf049b63261c6693a1ec94e6f499b6d902f3bc1929cb34688473d809df7?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90852bf049b63261c6693a1ec94e6f499b6d902f3bc1929cb34688473d809df7&q=75"></div>
 
 《联合早报》早前报道 ，BTS演唱会尚未开唱，警方已接获至少188起涉及演唱会门票销售的诈骗案，损失金额至少17万5000元。除了有意购票的歌迷，手握门票的卖家也成了骗子下手的对象。
 
@@ -340,57 +368,33 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 
 ---
-### 加拿大总理为黄循财总理庆生
-
-*2026-12-18 21:27｜林伟杰*
-
-12月18日是黄循财总理的54岁生日，加拿大总理卡尼在晚宴上提前为即将结束访问的黄总理庆生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1de4503c42fd5c1facf2b8cff3952d9d717069708fe93dde0ab746371eefbff%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="加拿大总理卡尼（背对镜头，右）为黄循财总理（面对镜头，中）准备了生日蛋糕惊喜。黄总理身旁是我国非常驻加拿大最高专员陈振泉（面对镜头，右二）。 （取自黄循财总理X平台）"></div>
-
-加拿大总理卡尼（背对镜头，右）为黄循财总理（面对镜头，中）准备了生日蛋糕惊喜。黄总理身旁是我国非常驻加拿大最高专员陈振泉（面对镜头，右二）。 （取自黄循财总理X平台）
-
-12月18日是总理的54岁生日，加拿大总理卡尼在晚宴上提前为即将结束访问的黄总理庆生。
-
-黄总理新加坡时间星期五（18日）凌晨在社交媒体平台X发文，感谢卡尼为他秘密庆祝生日，说这会是他首次访问加国首都渥太华的特别回忆。
-
-卡尼在加拿大当地时间星期三（16日）晚间为黄总理设宴。黄总理贴文附上的照片显示，他面前有一个点亮蜡烛的小蛋糕，他满脸笑容地双手合十，感谢大家献上生日祝福。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d547ec8e5900fb932a811f76736b90cfd4ba495890635dda4a6a2fce1636db9&q=75" alt="黄总理 生日快乐！"></div><p align="center"><em>黄总理 生日快乐！</em></p>
-
-新加坡与加拿大签署《经济伙伴关系框架》 锁定六大方向深化合作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fddc136026186bac1ccdcf3b4d9d0e506a83c2da14b13bcfbc311990579eeeb0a&q=75" alt="新加坡与加拿大签署《经济伙伴关系框架》 锁定六大方向深化合作"></div>
-
-新捷运与导盲犬协会签两年合作 每年拟办六场活动助视障者融入社会
-
-个人资料外泄恐助长诈骗 陈杰豪提醒公众提高警惕
-
-標籤：黄循财、加拿大、外交
-
-
----
-### 尊界制造商决定召回超2.5万辆车以更换制动踏板总成
+### 官方发布尊界V800调查结果 制造商召回超2.5万辆汽车
 
 *2026-12-19 11:09｜联合早报*
 
-中国高端汽车品牌尊界的制造商江淮汽车集团，决定召回超过2万5300辆尊界汽车，以更换制动踏板总成。
+中国高端汽车品牌尊界早前陷入刹车踏板支架断裂争议，官方调查结果出炉，通报指涉事支架结构强度设计存在问题。制造商也决定召回超过2万5300辆尊界汽车，以更换制动踏板总成。
 
-中国国家市场监督管理总局官网星期六（12月19日）公布，江淮汽车集团召回2025年4月21日至2026年9月27日生产的尊界S800汽车，共计2万1161辆；2026年7月3日至2026年10月7日生产的尊界V800汽车，共计3667辆；2026年7月22日至2026年10月5日生产的尊界V680汽车，共计493辆。
+由工业和信息化部、中央网信办、市场监管总局三个部门成立的联合调查组，星期六（12月19日）发布关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报。
 
-相关公告称，本次召回范围内的车辆，由于制动踏板总成设计原因，极端情况下可能造成制动踏板功能失效，存在安全隐患。公司将对召回范围内的车辆免费更换优化后的制动踏板总成。
-
-汽车资讯平台“懂车帝”10月发布测试视频显示，由中国科技巨头华为与江淮汽车联合打造的百万元级（人民币，19万新元）豪车尊界，出现刹车踏板支架断裂的情况。华为和尊界因此陷入舆论风波。
-
-中国官方为此宣布，将对此成立联合调查组核查，并与30多家车企业座谈，要求不得作虚假、夸大或引人误解的宣传。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b3707e6be1bfa0efdc4a013dc0f1a904bc759c685d82e4f2bb54cf4edde3716a?w=1200&ssl=1&quality=75" alt="中国多部门核查尊界刹车问题 组织30多家车企座谈禁止夸大宣传"></div><p align="center"><em>中国多部门核查尊界刹车问题 组织30多家车企座谈禁止夸大宣传</em></p>
-
-由工业和信息化部、中央网信办、市场监管总局三个部门成立的联合调查组，也在星期六发布调查情况通报称，支架断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。
+根据发布在工业和信息化部旗下微信公众号的通报，支架断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改，尊界制造商江淮汽车“未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题”。
 
 据新华社报道，所谓制动踏板总成，指的是驾驶员脚踩的刹车踏板连同它背后整套机械结构，支架则是其中一个关键结构件。如果支架与总成其他部件的设计或安装匹配不当，或者支架自身的结构设计和性能存在不足，都可能影响制动可靠性，严重时或将导致支架断裂等风险。
 
-联合调查组也说，江淮汽车已对相关制动踏板总成支架进行了设计改进和试验验证，制定了尊界V800等车型召回方案，将履行召回法定义务。
+汽车资讯平台“懂车帝”10月发布测试视频显示，由中国科技巨头华为与江淮汽车联合打造的百万元级（人民币，19万新元）豪车尊界，出现刹车踏板支架断裂的情况。华为和尊界因此陷入舆论风波。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3707e6be1bfa0efdc4a013dc0f1a904bc759c685d82e4f2bb54cf4edde3716a&q=75" alt="中国多部门核查尊界刹车问题 组织30多家车企座谈禁止夸大宣传"></div><p align="center"><em>中国多部门核查尊界刹车问题 组织30多家车企座谈禁止夸大宣传</em></p>
+
+中国官方随后成立联合调查组核查，并与30多家车企业座谈，要求不得作虚假、夸大或引人误解的宣传。
+
+联合调查组说，江淮汽车已对相关制动踏板总成支架进行了设计改进和试验验证，制定了尊界V800等车型召回方案，将履行召回法定义务。
+
+中国国家市场监督管理总局官网也在星期六公布，江淮汽车集团召回2025年4月21日至2026年9月27日生产的尊界S800汽车，共计2万1161辆；2026年7月3日至2026年10月7日生产的尊界V800汽车，共计3667辆；2026年7月22日至2026年10月5日生产的尊界V680汽车，共计493辆。
+
+相关公告称，本次召回范围内的车辆，由于制动踏板总成设计原因，极端情况下可能造成制动踏板功能失效，存在安全隐患。公司将对召回范围内的车辆免费更换优化后的制动踏板总成。
+
+江淮汽车星期六发布致歉声明，称诚恳接受调查结论，将认真抓好整改落实，立即启动召回工作。
+
+江淮汽车还说，对由此给广大用户和社会各界带来的困扰深表歉意，同时对大家的关注和监督表示衷心感谢。
 
 標籤：汽车、召回
 
@@ -400,7 +404,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 10:23｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ff7788760ed2e4bd1f39bdf7674f2ea57366dd6f1d07addbe01a56cbaf477ad9?w=1200&ssl=1&quality=75" alt="电影《沙丘3》在中国的上映计划据报陷入不确定性。图为《沙丘3》演员12月9日出席在伦敦举行的电影英国首映礼。 （路透社）"></div><p align="center"><em>电影《沙丘3》在中国的上映计划据报陷入不确定性。图为《沙丘3》演员12月9日出席在伦敦举行的电影英国首映礼。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff7788760ed2e4bd1f39bdf7674f2ea57366dd6f1d07addbe01a56cbaf477ad9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="电影《沙丘3》在中国的上映计划据报陷入不确定性。图为《沙丘3》演员12月9日出席在伦敦举行的电影英国首映礼。 （路透社）"></div><p align="center"><em>电影《沙丘3》在中国的上映计划据报陷入不确定性。图为《沙丘3》演员12月9日出席在伦敦举行的电影英国首映礼。 （路透社）</em></p>
 
 原订12月31日在中国上映的科幻史诗电影《沙丘3》（Dune: Part Three），一些超前点映场次突传取消。有发行方称，上映计划陷入不确定性。此前，电影服装设计师在访谈中提到，男主角的服饰设计灵感来源与西藏精神领袖达赖喇嘛有关。
 
@@ -426,7 +430,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 09:06｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1208eef6d3107cc57e20bcc3726d827dbd729c9c980e0e3899a10428b758ff8a?w=1200&ssl=1&quality=75" alt="美国总统特朗普星期五（12月18日）将台湾制造的晶片称为”中国制造“。图为特朗普星期三（16日）在佛罗里达州出席一场活动。 （法新社）"></div><p align="center"><em>美国总统特朗普星期五（12月18日）将台湾制造的晶片称为”中国制造“。图为特朗普星期三（16日）在佛罗里达州出席一场活动。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1208eef6d3107cc57e20bcc3726d827dbd729c9c980e0e3899a10428b758ff8a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普星期五（12月18日）将台湾制造的晶片称为”中国制造“。图为特朗普星期三（16日）在佛罗里达州出席一场活动。 （法新社）"></div><p align="center"><em>美国总统特朗普星期五（12月18日）将台湾制造的晶片称为”中国制造“。图为特朗普星期三（16日）在佛罗里达州出席一场活动。 （法新社）</em></p>
 
 美国总统特朗普星期五（12月18日）将台湾制造的晶片称为“中国制造”。
 
@@ -458,7 +462,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 08:17｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/26781bd3eb0d200394d049850d836f0de7e773337c8b3f3613a672d6f69e8d2c?w=1200&ssl=1&quality=75" alt="日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）"></div><p align="center"><em>日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F26781bd3eb0d200394d049850d836f0de7e773337c8b3f3613a672d6f69e8d2c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）"></div><p align="center"><em>日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）</em></p>
 
 日本修订安保三文件后，中国批评相关文件炒作“中国威胁”，对此强烈不满、坚决反对，已向日方提出严正交涉，并敦促各方遏止日本再军事化图谋。
 
@@ -470,7 +474,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 新文件继续将中国描述为“前所未有的最大战略挑战”，称朝鲜持续发展核武与导弹构成“更为重大且紧迫的威胁”。文件也指出，俄罗斯与中国和朝鲜加强合作，引发日本“严重的安全关切”。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/13e2a654b37c3298a79d27c76957e18220f455a37b535a4813018db8199ee13e?w=1200&ssl=1&quality=75" alt="日本修订安保三文件 提高军费强化反击与无人机战力"></div><p align="center"><em>日本修订安保三文件 提高军费强化反击与无人机战力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13e2a654b37c3298a79d27c76957e18220f455a37b535a4813018db8199ee13e&q=75" alt="日本修订安保三文件 提高军费强化反击与无人机战力"></div><p align="center"><em>日本修订安保三文件 提高军费强化反击与无人机战力</em></p>
 
 日本媒体报道，文件也强调加强“太平洋防卫”，计划在太平洋监控薄弱地区部署机动式预警管制雷达和无人机，以应对包括中国航空母舰在内的军事活动。不过，文件最终没有采纳执政党联盟日本维新会提出、将中国定位为“严重威胁”的措辞，反映日本政府对中日关系进一步恶化有所顾虑。
 
@@ -510,7 +514,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 05:00｜吕爱丽*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5394d7eeb857bc93e514adc243a02efba7db6872f52277faa6abe6aa9f4fe6c?w=1200&ssl=1&quality=75" alt="36岁的杨理博毕业于台大电机系，如今与妻子在台东山林过着简朴生活。他的人生选择近期在台湾成为话题。 （自由时报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5394d7eeb857bc93e514adc243a02efba7db6872f52277faa6abe6aa9f4fe6c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="36岁的杨理博毕业于台大电机系，如今与妻子在台东山林过着简朴生活。他的人生选择近期在台湾成为话题。 （自由时报）"></div>
 
 36岁的杨理博毕业于台大电机系，如今与妻子在台东山林过着简朴生活。他的人生选择近期在台湾成为话题。 （自由时报）
 
@@ -530,7 +534,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 05:00｜李志扬*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/210df74f0b952c3762a2a7967b752f355972d0236969f5f7a088c5f4b29736bb?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F210df74f0b952c3762a2a7967b752f355972d0236969f5f7a088c5f4b29736bb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 几乎没有任何预告，中国知名歌手王菲星期二（12月15日）推出迷你专辑《是名王菲》，相关话题迅速登上微博热搜，专辑也在多个国家和地区的iTunes专辑榜登顶。这是她自2003年以来发行的首张专辑。
 
@@ -548,7 +552,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-18 23:24｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0fe7ab2c271d36f0526cf3341a76c93e5bd6601727b5cc2cd44a2911296e856?w=1200&ssl=1&quality=75" alt="中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）"></div><p align="center"><em>中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0fe7ab2c271d36f0526cf3341a76c93e5bd6601727b5cc2cd44a2911296e856%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）"></div><p align="center"><em>中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）</em></p>
 
 中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。
 
@@ -560,7 +564,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 通报称，梁潮平严重违反中共的政治纪律、组织纪律、廉洁纪律和生活纪律，构成严重职务违法并涉嫌受贿、利用影响力受贿犯罪，且在中共十八大后不收敛、不收手，性质严重，影响恶劣，应予严肃处理。依据有关规定，经中央纪委常委会会议研究并报中共中央批准，决定给予梁潮平开除中共党籍处分；按规定取消他享受的待遇；收缴违纪违法所得；将他涉嫌犯罪问题移送检察机关审查起诉，所涉财物一并移送。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f4f6ae978796b91ebeec73a19a7c1a7ad4882c21631311a1e49381d042a72de9?w=1200&ssl=1&quality=75" alt="中国民航局原纪检组组长梁潮平主动投案"></div><p align="center"><em>中国民航局原纪检组组长梁潮平主动投案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff4f6ae978796b91ebeec73a19a7c1a7ad4882c21631311a1e49381d042a72de9&q=75" alt="中国民航局原纪检组组长梁潮平主动投案"></div><p align="center"><em>中国民航局原纪检组组长梁潮平主动投案</em></p>
 
 公开资料显示，今年71岁的梁潮平是江西南昌人，历任中办人民大会堂管理局工人、副科长，中办人事局、中办机关党委主任科员、副处长、处长、助理巡视员。
 
@@ -646,7 +650,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 11:11｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/deef3ade0cef09a91996fec3176fccf3e93f966aeb093a1d2949d7cecc5f0ff4?w=1200&ssl=1&quality=75" alt="Anthropic限制的研究范畴涵盖训练数据、分词器、模型架构、优化器，以及针对各种规模模型的扩展研究。 （路透社）"></div><p align="center"><em>Anthropic限制的研究范畴涵盖训练数据、分词器、模型架构、优化器，以及针对各种规模模型的扩展研究。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdeef3ade0cef09a91996fec3176fccf3e93f966aeb093a1d2949d7cecc5f0ff4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="Anthropic限制的研究范畴涵盖训练数据、分词器、模型架构、优化器，以及针对各种规模模型的扩展研究。 （路透社）"></div><p align="center"><em>Anthropic限制的研究范畴涵盖训练数据、分词器、模型架构、优化器，以及针对各种规模模型的扩展研究。 （路透社）</em></p>
 
 美国人工智能（AI）巨头Anthropic说，会加强对AI研究领域使用公司旗下AI助手Claude的各项保障措施；在公司下一代大语言模型Opus中，会禁止进行与“预训练”相关的研究，从而防止AI技术出现难以控制的快速演进。
 
@@ -658,9 +662,9 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 Anthropic还说，会调整公司旗下公开模型（如Claude Opus 5.5）的训练方式，以便放缓这些模型在相关领域的能力提升速度。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/498ce0f6482acc767110faff96ff58d6511ed4504b43cd2106c1c5bd8e65c1c7?w=1200&ssl=1&quality=75" alt="舒默：为AI设置“护栏”是美参院民主党优先议程"></div><p align="center"><em>舒默：为AI设置“护栏”是美参院民主党优先议程</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F498ce0f6482acc767110faff96ff58d6511ed4504b43cd2106c1c5bd8e65c1c7&q=75" alt="舒默：为AI设置“护栏”是美参院民主党优先议程"></div><p align="center"><em>舒默：为AI设置“护栏”是美参院民主党优先议程</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/27cd9f4f9b8c8d7ea781df68643383ad3071cb76733ab630218660caebfbceda?w=1200&ssl=1&quality=75" alt="韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍"></div><p align="center"><em>韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27cd9f4f9b8c8d7ea781df68643383ad3071cb76733ab630218660caebfbceda&q=75" alt="韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍"></div><p align="center"><em>韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍</em></p>
 
 Anthropic希望能够确保，新模型在这些方面的能力不会大幅超越Claude Opus 5.5。
 
@@ -676,7 +680,7 @@ Claude Opus 5.5是Anthropic于今年9月底发布的 Claude 5.5系列首款旗�
 
 特朗普：卢特尼克与贝森特已解决对华晶片出口分歧
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5d8bea1b2ed751e9cd02cbf09c71511126045166ef808471ff6d085f79c737c?w=1200&ssl=1&quality=75" alt="美国商务部长卢特尼克星期四（12月17日）在国会出席参议院银行委员会的听证会，他将对华晶片出口相关决策的责任，都归于森特和美国贸易代表格里尔等其他官员。 （彭博社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5d8bea1b2ed751e9cd02cbf09c71511126045166ef808471ff6d085f79c737c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国商务部长卢特尼克星期四（12月17日）在国会出席参议院银行委员会的听证会，他将对华晶片出口相关决策的责任，都归于森特和美国贸易代表格里尔等其他官员。 （彭博社）"></div>
 
 美国商务部长卢特尼克星期四（12月17日）在国会出席参议院银行委员会的听证会，他将对华晶片出口相关决策的责任，都归于森特和美国贸易代表格里尔等其他官员。 （彭博社）
 
@@ -700,6 +704,8 @@ Claude Opus 5.5是Anthropic于今年9月底发布的 Claude 5.5系列首款旗�
 
 英伟达董事会：获美政府官员保证黄仁勋无国安风险后才复职
 
+Anthropic加强Claude保障措施 限制预训练研究
+
 標籤：卢特尼克、贝森特、特朗普、特朗普政府、晶片
 
 
@@ -708,7 +714,7 @@ Claude Opus 5.5是Anthropic于今年9月底发布的 Claude 5.5系列首款旗�
 
 *2026-12-19 10:09｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4c3ca3a9e2251198bf12c6fa03d6c8039bd4747ee7eb714d2549687bdc36d642?w=1200&ssl=1&quality=75" alt="黄仁勋11月12日辞去英伟达首席执行官职务，后又于当月17日复职。图为黄仁勋6月2日在台北参加活动，他手中拿着英伟达的Blackwell平台。 （路透社档案照片）"></div><p align="center"><em>黄仁勋11月12日辞去英伟达首席执行官职务，后又于当月17日复职。图为黄仁勋6月2日在台北参加活动，他手中拿着英伟达的Blackwell平台。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c3ca3a9e2251198bf12c6fa03d6c8039bd4747ee7eb714d2549687bdc36d642%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄仁勋11月12日辞去英伟达首席执行官职务，后又于当月17日复职。图为黄仁勋6月2日在台北参加活动，他手中拿着英伟达的Blackwell平台。 （路透社档案照片）"></div><p align="center"><em>黄仁勋11月12日辞去英伟达首席执行官职务，后又于当月17日复职。图为黄仁勋6月2日在台北参加活动，他手中拿着英伟达的Blackwell平台。 （路透社档案照片）</em></p>
 
 英伟达董事会说，特朗普政府高层确认黄仁勋不构成国家安全风险后，英伟达才重新聘用他担任首席执行官。
 
@@ -718,7 +724,7 @@ Claude Opus 5.5是Anthropic于今年9月底发布的 Claude 5.5系列首款旗�
 
 上述信函写给美国民主党参议员布克（Cory Booker）。信中说，在11月12日至16日期间，英伟达部分董事会成员和代表曾就国家安全和经济安全问题，与多名高级官员沟通，其中包括国家情报总监克莱顿（Jay Clayton）和财政部长贝森特。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2bc2f87dd3cf0a0dbe9addbfa9ca16019941383a46b6594816fde8325377c9ce?w=1200&ssl=1&quality=75" alt="美国拟强制晶片安装定位软件 一旦流入中国可触发停用"></div><p align="center"><em>美国拟强制晶片安装定位软件 一旦流入中国可触发停用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bc2f87dd3cf0a0dbe9addbfa9ca16019941383a46b6594816fde8325377c9ce&q=75" alt="美国拟强制晶片安装定位软件 一旦流入中国可触发停用"></div><p align="center"><em>美国拟强制晶片安装定位软件 一旦流入中国可触发停用</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F514e8c700156f9de324bbadacb3e4ab0aae8970583c45950c5e1a83270f07249&q=75" alt="美商务部长预计黄乐很快就会被起诉"></div><p align="center"><em>美商务部长预计黄乐很快就会被起诉</em></p>
 
@@ -752,7 +758,7 @@ Claude Opus 5.5是Anthropic于今年9月底发布的 Claude 5.5系列首款旗�
 
 *2026-12-19 09:26｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/860dec35e150d63634751f297998f69f2e5fea5a47eb1d0cb70266750ab690b0?w=1200&ssl=1&quality=75" alt="联合国现任秘书长古特雷斯（图）的任期即将于12月31日结束，但安理会目前仍未敲定他的继任者。 （路透社）"></div><p align="center"><em>联合国现任秘书长古特雷斯（图）的任期即将于12月31日结束，但安理会目前仍未敲定他的继任者。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F860dec35e150d63634751f297998f69f2e5fea5a47eb1d0cb70266750ab690b0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="联合国现任秘书长古特雷斯（图）的任期即将于12月31日结束，但安理会目前仍未敲定他的继任者。 （路透社）"></div><p align="center"><em>联合国现任秘书长古特雷斯（图）的任期即将于12月31日结束，但安理会目前仍未敲定他的继任者。 （路透社）</em></p>
 
 据资深外交官透露，联合国安全理事会成员国未能就新任联合国秘书长人选达成共识，现已决定推选一名“看守”秘书长来主持联合国工作。
 
@@ -764,9 +770,9 @@ Claude Opus 5.5是Anthropic于今年9月底发布的 Claude 5.5系列首款旗�
 
 《联合国宪章》并未就如何处理领导层空缺问题作出规定，且此前从未出现过秘书长任期届满时还未选出继任者的情况。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b26180258feccfca44c19df7e511150802c8d3aeaad536ef955b8c8a459d1fb4?w=1200&ssl=1&quality=75" alt="美国批评联合国秘书长古特雷斯领导不力"></div><p align="center"><em>美国批评联合国秘书长古特雷斯领导不力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb26180258feccfca44c19df7e511150802c8d3aeaad536ef955b8c8a459d1fb4&q=75" alt="美国批评联合国秘书长古特雷斯领导不力"></div><p align="center"><em>美国批评联合国秘书长古特雷斯领导不力</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/92df5b4395070e513fc02babc21663d64f79ca11262bc587265b29fbc69fe33d?w=1200&ssl=1&quality=75" alt="特朗普指伊万卡或任美常驻联合国代表 本人否认"></div><p align="center"><em>特朗普指伊万卡或任美常驻联合国代表 本人否认</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92df5b4395070e513fc02babc21663d64f79ca11262bc587265b29fbc69fe33d&q=75" alt="特朗普指伊万卡或任美常驻联合国代表 本人否认"></div><p align="center"><em>特朗普指伊万卡或任美常驻联合国代表 本人否认</em></p>
 
 三位知情人士称，在星期五安理会会议期间，来自圭亚那的联合国高级官员波拉德（Catherine Pollard）被提名为看守秘书长的人选。
 

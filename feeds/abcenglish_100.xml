@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T03:01:53+00:00</updated>
+  <updated>2026-12-19T03:40:46+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/toddler-2-dies-after-being-struck-by-pta-bus-baldivis/107519910</id>
+    <title>Two-year-old dies after being struck by bus in Perth</title>
+    <updated>2026-12-19T03:40:46+00:00</updated>
+    <content type="html"><![CDATA[<p>The girl's death, and a separate fatal crash in Perth's south-east, take the state's road toll above the highest annual figure for at least 10 years.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/toddler-2-dies-after-being-struck-by-pta-bus-baldivis/107519910"/>
+    <summary>The girl's death, and a separate fatal crash in Perth's south-east, take the state's road toll above the highest annual figure for at least 10 years.</summary>
+    <category term="Accidents and Emergency Incidents"/>
+    <category term="Public Transport"/>
+    <category term="Transport"/>
+    <published>2026-12-19T03:40:46+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/arrival-of-hooded-plover-prompts-call-for-protection/107515952</id>
     <title>New hooded plover chicks prompt call for protection</title>
@@ -74,7 +87,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/fatal-crash-western-highway-near-stawell/107519796</id>
-    <title>Two dead after crash on Victoria's notorious Western Highway</title>
+    <title>Two die in fiery collision on Victoria's notorious Western Highway</title>
     <updated>2026-12-19T02:04:12+00:00</updated>
     <author>
       <name>Jean Bell</name>
@@ -202,15 +215,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736</id>
-    <title>Live: Head delights home crowd with another Adelaide Oval ton</title>
+    <title>Live: Travis Head pushing on after notching yet another hometown ton</title>
     <updated>2026-12-19T00:07:50+00:00</updated>
     <author>
       <name>Chris De Silva, Dean Bilton, and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Local boy Travis Head passes three figures at Adelaide Oval for the fifth Test in a row but Australia loses both Steve Smith and Cam Green in an absorbing morning session. Follow live.
+    <content type="html"><![CDATA[<p>Local boy Travis Head passes three figures for the fifth Adelaide Oval Test in a row, but Australia loses both Steve Smith and Cam Green as New Zealand fights hard on day three. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736"/>
-    <summary>Local boy Travis Head passes three figures at Adelaide Oval for the fifth Test in a row but Australia loses both Steve Smith and Cam Green in an absorbing morning session. Follow live.</summary>
+    <summary>Local boy Travis Head passes three figures for the fifth Adelaide Oval Test in a row, but Australia loses both Steve Smith and Cam Green as New Zealand fights hard on day three. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-19T00:07:50+00:00</published>
@@ -376,21 +389,5 @@
     <category term="Doctors and Medical Professionals"/>
     <category term="Women's Health"/>
     <published>2026-12-18T21:44:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/charities-welcome-food-donations-amid-woolworths-cyber-attack/107516758</id>
-    <title>Charities welcome surge in food donations amid Woolies cyber attack</title>
-    <updated>2026-12-18T21:34:51+00:00</updated>
-    <author>
-      <name>Selina Green, Fiona Breen, and Tahlia Fahey</name>
-    </author>
-    <content type="html"><![CDATA[<p>Fresh food that otherwise would go to waste because it cannot get to Woolworths stores is being diverted to grateful food charities.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/charities-welcome-food-donations-amid-woolworths-cyber-attack/107516758"/>
-    <summary>Fresh food that otherwise would go to waste because it cannot get to Woolworths stores is being diverted to grateful food charities.</summary>
-    <category term="Charities"/>
-    <category term="Local Food Systems"/>
-    <category term="Agricultural Crops"/>
-    <published>2026-12-18T21:34:51+00:00</published>
   </entry>
 </feed>

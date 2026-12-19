@@ -1,3 +1,13 @@
+### NYC subway killing: Jacky Liang's family demands tougher juvenile laws
+
+*2026-12-19 03:22*
+
+Hundreds of mourners, including New York Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.
+
+標籤：News
+
+
+---
 ### US soldier convicted of fraud over Polymarket bets on Maduro's capture
 
 *2026-12-19 01:54*
@@ -183,16 +193,6 @@ The Kerch Bridge is a key supply road between Russia and the peninsula, which it
 *2026-12-18 08:47*
 
 Search and rescue operations are underway after a mudslide killed at least 19 people. Almost two dozen homes have been destroyed.
-
-標籤：News
-
-
----
-### US Congress votes overwhelmingly to ban Chinese cars
-
-*2026-12-18 08:31*
-
-The US House of Representatives and Senate have approved a bill to keep Chinese automobiles out of the US market for at least 15 years. It now needs President Donald Trump's assent.
 
 標籤：News
 

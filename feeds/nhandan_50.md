@@ -1,3 +1,93 @@
+### 全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程【组图】
+
+*2026-12-19 10:35｜更新：2026-12-19 10:48｜Nhan Dan Online*
+
+1946年12月19日是越南历史上的重要里程碑，标志着越南人民抗击法国殖民侵略、捍卫民族独立的长期抗战开始。响应胡志明主席发出的《全民抗战号召书》，全国军民团结一心，以“决死为祖国决生”的坚定信念，毅然投身抗战。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJI62iUaGkcuvw0GDnIkkp813GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-01-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="1946年12月19日晚，胡志明主席代表党中央和政府向全国同胞发出抗战号召。图为胡志明主席号召全国同胞奋起抗击法国侵略者。（资料图片：越通社）"></div><p align="center"><em>1946年12月19日晚，胡志明主席代表党中央和政府向全国同胞发出抗战号召。图为胡志明主席号召全国同胞奋起抗击法国侵略者。（资料图片：越通社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLYGvTa9YUaTSTVm9XZkiWd13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-02-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="1950年秋冬边界战役的胜利，使越南抗法战争迎来重大转折。图为1950年9月16日清晨，胡志明主席来到报东 (Báo Đông) 山上的观察点，密切关注东溪敌军据点的战况。当天，边界战役正式打响。（资料图片：越通社）"></div><p align="center"><em>1950年秋冬边界战役的胜利，使越南抗法战争迎来重大转折。图为1950年9月16日清晨，胡志明主席来到报东 (Báo Đông) 山上的观察点，密切关注东溪敌军据点的战况。当天，边界战役正式打响。（资料图片：越通社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKBUOri-BywRYhR3bCfAi3s13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="1954年5月7日下午，越南人民军“决战决胜”旗帜在法国军队指挥官德卡斯特里（De Castries）将军的指挥部地堡顶上高高飘扬，标志着奠边府战役取得全面胜利。奠边府大捷以“煊赫五洲，震动地球”的辉煌战绩，成为越南民族抗击外来侵略历史上的光辉篇章和伟大壮举，也是世界各被压迫民族的共同胜利。（资料图片： 越通社）"></div><p align="center"><em>1954年5月7日下午，越南人民军“决战决胜”旗帜在法国军队指挥官德卡斯特里（De Castries）将军的指挥部地堡顶上高高飘扬，标志着奠边府战役取得全面胜利。奠边府大捷以“煊赫五洲，震动地球”的辉煌战绩，成为越南民族抗击外来侵略历史上的光辉篇章和伟大壮举，也是世界各被压迫民族的共同胜利。（资料图片： 越通社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKq_kLs003-YYD-1olWgwZT13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-04-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="1954年9月19日上午，在富寿省，胡志明主席会见即将进驻河内、接管首都的先锋师干部时，留下了一句流传后世的名言：“雄王有建国之功，我们有卫国之责”。 （资料图片：越通社）"></div><p align="center"><em>1954年9月19日上午，在富寿省，胡志明主席会见即将进驻河内、接管首都的先锋师干部时，留下了一句流传后世的名言：“雄王有建国之功，我们有卫国之责”。 （资料图片：越通社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLlETXcZ-ap3a02MIbvh8rF13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-05-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="1975年春季大捷，特别是具有历史意义的4月30日胜利，彻底解放了南方，实现了国家统一，在越南民族历史和越南共产党历史上写下了光辉篇章，开启了独立、自由、全国迈向社会主义的新时代。图为1975年4月30日，解放军坦克驶入独立宫。（资料图片： 越通社）"></div><p align="center"><em>1975年春季大捷，特别是具有历史意义的4月30日胜利，彻底解放了南方，实现了国家统一，在越南民族历史和越南共产党历史上写下了光辉篇章，开启了独立、自由、全国迈向社会主义的新时代。图为1975年4月30日，解放军坦克驶入独立宫。（资料图片： 越通社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI04jasPoUDgQB7O1TUJuaL13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-06-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="越南积极主动融入国际社会，不断提升国际地位。图为2026年9月，越南第四工兵队圆满完成在联合国阿卜耶伊临时安全部队特派团（UNISFA）的维和任务后，抵达河内内排国际机场。（图片来源： 越通社）"></div><p align="center"><em>越南积极主动融入国际社会，不断提升国际地位。图为2026年9月，越南第四工兵队圆满完成在联合国阿卜耶伊临时安全部队特派团（UNISFA）的维和任务后，抵达河内内排国际机场。（图片来源： 越通社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLmY6kWG4-RmZRhfhEtDe5d13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-07-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="建设强大的国防力量，构筑坚实的人民战争阵势，是推动越南迈入新发展阶段的一项重要任务和基本举措。图为越南海军第四区军舰在越南海域执行任务。（图片来源： 越通社）"></div><p align="center"><em>建设强大的国防力量，构筑坚实的人民战争阵势，是推动越南迈入新发展阶段的一项重要任务和基本举措。图为越南海军第四区军舰在越南海域执行任务。（图片来源： 越通社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLKsl9ZUVbw5aiBmLgpQuQs13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-08-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="越南军队正朝着精干、精锐、强大的方向调整改革，并优先加大对部分军兵种和力量现代化建设的投入，以更好地满足新形势下保卫祖国的任务要求。（图片来源： 越通社）"></div><p align="center"><em>越南军队正朝着精干、精锐、强大的方向调整改革，并优先加大对部分军兵种和力量现代化建设的投入，以更好地满足新形势下保卫祖国的任务要求。（图片来源： 越通社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI8LQlykrJJkxVal232xpkG13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-09-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="今日越南——展现发展新貌，迈向美好未来。图为富国岛接吻桥，成为富国岛南部海岛风光与城市旅游综合体交相辉映的亮丽风景。（图片来源： 越通社）"></div><p align="center"><em>今日越南——展现发展新貌，迈向美好未来。图为富国岛接吻桥，成为富国岛南部海岛风光与城市旅游综合体交相辉映的亮丽风景。（图片来源： 越通社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKUFVoCSf_TrrpPuxRn2S4d13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-10-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="革新以来，越南经济实现跨越式发展，保持稳健增长，持续深化与区域及全球经济的融合。图为位于南云峰经济区的Hyundai—Vinashin船舶制造厂专用码头，主要服务于船舶制造和维修产业。（图片来源：越通社）"></div><p align="center"><em>革新以来，越南经济实现跨越式发展，保持稳健增长，持续深化与区域及全球经济的融合。图为位于南云峰经济区的Hyundai—Vinashin船舶制造厂专用码头，主要服务于船舶制造和维修产业。（图片来源：越通社）</em></p>
+
+標籤：越南革命、国家发展、全国抗战、'越南革命、全国抗战'
+
+
+---
+### 越南社会主义建设事业具有划时代意义的伟⼤创举
+
+*2026-12-19 09:54｜更新：2026-12-19 10:52｜Nhan Dan Online*
+
+1986年越共六⼤作出实⾏全⾯⾰新的历史性决策，是越南社会主义建设事业具有划时代意义的伟⼤创举，充分彰显了越南共产党的政治勇⽓、理论创新精神和卓越领导能⼒。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV3G4mN0eiy5AGkHndcjO10uMfTQjcIebFHOrIdf0X63HQ%2F261218-luu-anh.jpg.webp&q=75"></div>
+
+这是中国人民大学重阳金融研究院研究员刘英就1986年越南共产党决定发起⾰新事业这⼀创举的意义和革新40年来的成就接受越南《人民报》驻华记者专访时所强调的。
+
+刘英认为，40年来，越南共产党坚持把⻢克思列宁主义、胡志明思想同本国具体实际相结合，坚持⺠族独⽴与社会主义相结合，创造性地发展社会主义定向市场经济，成功探索出⼀条符合越南国情的发展道路，取得了具有历史意义的巨⼤成就，也为世界社会主义事业发展贡献了越南智慧和越南经验。
+
+第⼀，经济实⼒实现历史性跨越，发展活⼒持续释放。 越南以⾰新经济思维为先导，从农业⾰新破题，逐步破除制约⽣产⼒发展的体制机制障碍。1988年，越共中央政治局颁布第10号决议，确⽴农户的⾃主经济地位。仅⼀年后，越南便从⻓期粮⻝短缺转向出⼝⼤⽶120万吨。如今，越南已成为全球重要的农产品出⼝国和新兴制造业基地。2025年，越南国内⽣产总值增⻓超过8%，经济总量超过5140亿美元，⼈均国内⽣产总值超过5026美元。不仅如此，越南计划在未来一段时间经济增⻓速度超过10%，2045年步⼊⾼收⼊国家⾏列。
+
+越南共产党坚持把⻢克思列宁主义、胡志明思想同本国具体实际相结合，坚持⺠族独⽴与社会主义相结合，创造性地发展社会主义定向市场经济，成功探索出⼀条符合越南国情的发展道路，取得了具有历史意义的巨⼤成就，也为世界社会主义事业发展贡献了越南智慧和越南经验
+
+第⼆，⼈⺠⽣活实现根本性改善，社会主义制度优越性充分彰显。 越南坚持以⼈⺠为中⼼，把经济增⻓同社会进步和公平紧密结合，让⼴⼤⼈⺠共享⾰新发展成果。2025年，全国按多维贫困标准认定的贫困户⽐例降⾄约1.3%，医疗保险覆盖率超过95%，⼈均预期寿命达到74.7岁。越南减贫事业取得举世瞩⽬的成就，为⼴⼤发展中国家探索经济发展与⺠⽣改善相互促进的发展道路提供了宝贵借鉴。
+
+第三，主动积极融⼊国际经济，国际地位和影响⼒显著提升。 越南坚持独⽴⾃主、多边化、多样化的对外路线，1995年加⼊东盟，1998年加⼊亚太经合组织，2007年加⼊世界贸易组织，先后加⼊到《全⾯与进步跨太平洋伙伴关系协定》《区域全⾯经济伙伴关系协定》等，后者是全球最⼤的⾃贸区。越南借此深度融⼊全球产业链供应链，2025年，越南货物进出⼝总额突破9300亿美元，相当于当年国内⽣产总值的1.8倍，中越贸易超过2961亿美元（中方统计数据），这充分展现了越南经济的开放程度与发展活⼒。
+
+越南40年⾰新实践表明，坚持党的领导、坚持社会主义⽅向、坚持以⼈⺠为中⼼、坚持⾰新开放，是越南取得辉煌成就的重要法宝。相信在越共⼗四⼤精神指引下，越南必将在⺠族奋发图强的新纪元，朝着建设⺠富、国强、⺠主、公平、⽂明的社会主义越南的宏伟⽬标阔步前进。
+
+谈及中越两国今后加强合作交流的重要性和必要性时，刘英指出，中越两国是⼭⽔相连、唇⻮相依的社会主义友好邻邦，是具有战略意义的命运共同体。中国改⾰开放和越南⾰新事业虽各具特⾊，但理想信念相通、发展道路相近、前途命运与共。中国提出到本世纪中叶建成社会主义现代化强国，越南提出到2045年建成⾼收⼊发达国家。两国发展战略⾼度契合、经济优势⾼度互补、现代化建设进程相互促进。双⽅可以重点从以下五个⽅⾯深化合作、互学互鉴、相互成就。
+
+第⼀，加强治党治国经验交流，丰富社会主义现代化建设实践。 充分发挥党际交往的特殊作⽤，办好中越两党理论研讨会，加强⼲部交流培训，围绕全⾯深化改⾰、精简机构、国有企业改⾰、⺠营经济发展、反腐倡廉等要深⼊交流，共同探索社会主义制度与市场经济有机结合的有效途径，为世界社会主义发展贡献更多理论和实践成果。
+
+中国式现代化为越南⾰新事业带来新的发展机遇，越南的繁荣发展也将为中国⾼质量发展增添动⼒。两国完全可以在各⾃现代化征程上相互⽀持、彼此成就，推动构建更⾼⽔平具 有战略意义的中越命运共同体。
+
+第⼆，加强发展战略对接，⼤幅提升中越两国的互联互通⽔平。 深⼊推进共建“⼀带⼀路”倡议和“两廊⼀圈”深⼊对接合作，以⽼街—河内—海防标准轨铁路建设为牵引，加快推进跨境经济合作区、智慧⼝岸和国际物流通道建设。为抓住⼈⼯智能时代机遇，要加强和促进中越电⼒算⼒中⼼建设，促进基础设施“硬联通”、规则标准“软联通”和两国⼈⺠“⼼联通”。
+
+第三，加强科技创新与产业合作，共同培育经济增⻓的新动能。 发挥中国产业体系完备、技术创新和超⼤规模市场优势，结合越南年轻⼈⼒资源丰富、深度融⼊全球产业链的优势，在⼈⼯智能、智能制造、数字经济、清洁能源等领域共建联合实验室和产业园区，推动合作从商品贸易向联合研发、协同制造、品牌共建延伸。
+
+第四，加强减贫与乡村振兴合作，让发展成果更好惠及两国⼈⺠。 中国脱贫攻坚、乡村振兴和农村电商发展的经验与越南新农村建设、“⼀乡⼀品”计划各具特⾊。双⽅可以在现代农业、农产品精深加⼯、乡村旅游、基层治理等领域加强互鉴，打造更多富⺠惠⺠的示范项⽬。
+
+第五，加强区域和全球经济治理合作，共同维护开放型世界经济。 以中越两国接续担任2026年、2027年亚太经合组织东道主为契机，深化中国—东盟合作，⾼质量实施《区域全⾯经济伙伴关系协定》，共同推动贸易投资⾃由化便利化，维护多边贸易体制，携⼿构建亚太共同体。
+
+最后，刘英特别强调，中国式现代化为越南⾰新事业带来新的发展机遇，越南的繁荣发展也将为中国⾼质量发展增添动⼒。两国完全可以在各⾃现代化征程上相互⽀持、彼此成就，推动构建更⾼⽔平具有战略意义的中越命运共同体。（完）
+
+標籤：中国、刘英研究员、人民大学、越南革新40周年、'中国、越南革新40周年'
+
+
+---
+### 越南全国已搜寻并归集烈士遗骸 5100 多具【图表新闻】
+
+*2026-12-19 09:47｜更新：2026-12-19 10:45｜Nhan Dan Online*
+
+截至2026年11月30日，越南全国已搜索、归集烈士遗骸5,135具，完成“500个昼夜行动”既定目标的73.36%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1PRE-srvwg-Mv6I_J1Rf7H_ZsdzXbjZ860VNwA98HXZg%2Fhai-cot-liet-si.png.webp&q=75"></div>
+
+2026年12月09日星期三 09:02
+
+越南外汇和黄金市场的相关信息【图表新闻】
+
+2026年12月9日上午，越南国家银行所公布的越盾对美元的中心汇率为25694。
+
+標籤：500个昼夜、烈士遗骸、'500个昼夜、烈士遗骸'
+
+
+---
 ### 越南政府总理黎明兴：坚决全面开展党的各项工作
 
 *2026-12-19 00:00｜Nhan Dan Online*
@@ -49,92 +139,6 @@
 此次会谈为双方加强交流、推动落实既有合作内容以及寻找新合作机遇提供了良机，有助于推动越南与俄勒冈州之间的经贸投资关系日益深广、务实和高效发展，为越美全面战略伙伴关系作出积极贡献。（完）
 
 標籤：半导体、高科技、俄勒冈州、加工制造业、'半导体、加工制造业'
-
-
----
-### 越共中央部署2027年丁未春节工作
-
-*2026-12-19 00:00｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmrCnJHeKVNUjaLUpq4UiF%2Ftet.jpg.webp&q=75"></div>
-
-越共中央政治局委员、中央书记处常务书记陈锦秀近日签署第21-CT/TW号指示，就做好2027年丁未春节期间各项工作作出部署，要求各级党委、党组织、政府、越南祖国阵线及各政治社会组织密切配合，切实保障人民群众欢度一个欢乐、健康、安全、节俭的春节。
-
-指示强调，要将保障民生、做好社会救助作为春节期间的重要工作，全面落实各项社会保障政策，及时解决就业问题，切实保障劳动者工资、奖金和社会保险等合法权益，帮助生活困难的劳动者返乡或留在工作地过年。各地要广泛动员社会力量，关心关爱贫困群众、困难家庭、孤寡老人、残疾人、孤儿以及偏远地区、受灾地区、边境和海岛地区群众，确保人人都能过上温暖、欢乐的春节。
-
-与此同时，要做好市场保供稳价工作，保障电力、成品油、清洁用水等基本生活物资供应，满足群众出行需求；加强市场监管，严厉打击囤积居奇、商业欺诈以及制售假冒伪劣商品等行为。各地还须加强食品安全、环境卫生和疾病防控工作，保障医疗服务和急救工作正常开展。
-
-在文化活动方面，指示要求组织好越南共产党成立97周年（1930年2月3日—2027年2月3日）纪念活动及迎春庆祝活动，宣传国家革新事业取得的成就和越共十四大决议实施第一年的成果。各地应结合实际，开展丰富多彩的文化、艺术、体育和节庆活动，弘扬传统春节文化和各民族文化特色，营造健康文明的节日氛围，坚决防止铺张浪费、形式主义以及节庆活动商业化。各地可根据实际情况决定是否举行新年烟花活动，但必须坚持节俭、安全原则。
-
-指示还要求加强国防、安全和对外工作，严格落实值班和战备制度，维护国家独立、主权、统一和领土完整，确保国家安全和社会秩序。有关部门要加强犯罪预防和打击力度，重点防范春节期间走私、高科技犯罪、网络诈骗、“黑贷”、毒品犯罪及其他社会弊端；做好交通安全、消防、救援等工作，及时处理复杂的群众投诉和举报，防止发生影响社会治安的突发事件。
-
-在对外工作方面，要积极开展对外交往，推动边境地区贸易和民间交流，丰富海外越南人的精神文化生活，办好2027年“家乡之春”活动，为海外越南人返乡过年和外国游客来访创造便利、安全的条件。
-
-指示强调，各级党委和党组织特别是主要负责人要带头遵守党纪国法，弘扬廉洁奉公、勤俭节约的优良作风，践行为人民服务的宗旨，坚决反对铺张浪费和不正之风。
-
-严禁利用工作时间参加个人节庆、春游及娱乐活动；严禁组织或参与走访、拜年、慰问上级领导等活动，严禁以任何名义和形式动用公款向各级领导赠送春节礼品。
-
-春节期间的走访慰问和礼品发放，必须严格按照规定的对象、标准和额度执行，确保全过程公开透明。
-
-指示要求各级党委和党组织确保各机关、单位在春节前后正常运转，合理安排人员值班，及时处理组织、个人和企业的各项事务。春节假期结束后，干部、公职人员须及时返岗，迅速投入工作，不得因欢度春节影响工作进度和质量。
-
-2027年伊始，整个政治体系要以高度的决心和有力举措推进各项任务，主动破解困难和障碍，释放资源潜力，促进生产经营，增加就业和收入，努力实现国内生产总值（GDP）增长10%以上，同时保持宏观经济稳定、控制通胀、保障社会民生，推动文化、社会和人的全面发展，加强国防安全，提升对外工作和国际融入成效。
-
-指示明确了政府党委、中央军事委员会、中央公安党委、外交部党委以及各级地方党委等单位的具体职责，要求加强协作，做好春节各项保障工作，并及时检查、督促和汇报指示落实情况。（完）
-
-標籤：丁未春节、宏观经济、控制通胀、社会民生、'丁未春节、社会民生'
-
-
----
-### MB在新加坡开设代表处 加强国际投资对接
-
-*2026-12-19 00:00｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmi5FFOxlcaH63-n428l2qla7WbLZ54pkAiqZQIYdmf8qeIuDmVI6ld6j7ijZz5UpdgDUVhr8buIO6I_uCkeFw-5V1CO0kc2RqCl-zQgiSPfFxvHwkplSoISjD_SzM7s0%2Fvnanet-potal-ngan-hang-mb-khai-truong-van-phong-dai-dien-tai-singapore.jpg.webp&q=75"></div>
-
-据越通社驻新加坡记者报道，12月18日，越南军队股份商业银行（MB）正式在新加坡开设代表处，标志着该行在拓展国际市场布局、加强与全球金融机构和投资者对接并促进越新贸易投资合作战略上迈出新步伐。
-
-MB董事长刘忠泰在揭牌仪式上强调，MB驻新加坡代表处将聚焦三大重点任务，包括巩固与现有合作伙伴的关系并拓展新合作伙伴网络；与国际标准接轨，提升财务、技术与治理能力；主动寻找、对接并把握双边合作机遇。他表示，MB的目标不仅是扩大国际业务网络，更致力于成为连接越南、新加坡与全球投资者的桥梁，创造更多合作共赢机会。
-
-越南驻新加坡大使陈福英认为，2025年3月双边关系提升为全面战略伙伴关系以及2026年8月首次越新战略对话的举行，为两国在贸易、投资、金融、科技、创新和培训等领域开辟了广阔合作空间。在这一进程中，企业界在将两国领导人作出的承诺转化为具体成果、为双方带来实实在在利益方面发挥着重要作用。他透露，近年来越新经贸合作持续取得积极成果。预计2026年双边贸易额首次突破500亿新加坡元（逾380亿美元）大关。新加坡继续稳居对越最大外资来源国行列。
-
-陈福英大使评价称，MB在新加坡设立代表处还反映了越南企业的成熟度、竞争力以及走向国际市场的雄心。他相信MB驻新加坡代表处将成为两国企业界之间的桥梁，并重申，越南驻新加坡大使馆愿为在新加坡开展业务的越南企业提供支持、创造便利条件并同行协作。
-
-越南国家银行国家外汇储备管理局副局长吕氏秋贤评价说，MB在新加坡拓展布局是越南银行业融入国际社会进程中的重要一步。为构建现代、透明、安全且具有国际竞争力的银行体系，越南各家银行需要主动对接全球主要金融中心，加强与先进国际标准接轨。
-
-谈及合作前景时，MB驻新加坡代表处首席代表杰奎琳·亚历克西斯·汤（Jacqueline Alexis Thng）表示，越南经济的增长潜力与新加坡在金融和国际互联互通方面的优势相结合正创造诸多双向投资机遇。MB代表处的开设是进一步有效挖掘两国经济互补优势、促进两国企业与投资者合作的良好开端。
-
-MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10月29日，MB董事会已批准在该中心设立全资国际银行的计划。MB驻新加坡代表处有望助力MB进一步拓展合作伙伴网络、加强与投资者对接，并吸取国际金融市场发展经验。（完）
-
-標籤：新加坡、MB、国际市场、投资对接、'新加坡、投资对接'
-
-
----
-### 越南红十字会荣获古巴团结勋章
-
-*2026-12-18 23:59｜Nhan Dan Online*
-
-12月18日下午，古巴驻越南大使馆在河内举行仪式，向越南红十字会移交古巴共和国团结勋章，并向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEyemSerctJrE---eljFTcNTCDFCt-vVVioSxNA6M6gSA%2Fdoanketsua.jpg.webp&q=75"></div>
-
-12月18日下午，受古巴国家主席委托，古巴驻越南大使馆在河内举行仪式，向越南红十字会移交古巴共和国团结勋章，并向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。
-
-古巴驻越南大使罗赫略·波兰科·富恩特斯对越南人民给予古巴人民的深情厚谊和无私支持表示衷心感谢，并高度评价越南红十字会发起的援古募捐活动。2025年，为期65天的首轮募捐筹集善款逾6500亿越盾（约合2500万美元）；2026年，第二轮募捐再筹集1000亿越盾（约合380万美元），用于向古巴提供粮食援助。
-
-罗赫略·波兰科·富恩特斯大使强调，授予团结勋章和友谊勋章体现了古巴国家对越南红十字会及阮海英个人在支持古巴人民、培育两个民族特殊友谊方面所作贡献给予的高度认可与珍视。
-
-他重申，古巴人民将永远铭记越南人民的崇高义举。这必将进一步深化两国团结互助的优良传统。
-
-越南红十字会中央委员会副主席阮士长表示，这一荣誉既是对越南红十字会所作贡献的充分肯定，也彰显了越南人民崇尚人道、珍视国际团结的精神，体现了越南民族仁爱、始终如一的传统美德。
-
-由胡志明主席和菲德尔·卡斯特罗领袖亲手缔造，并经两国历代领导人和人民精心培育的越古两国传统特殊友好关系已成为纯洁和始终如一国际团结精神的光辉典范。越南红十字会始终将援古募捐和人道主义援助作为传承和深化两国友谊的实际行动，以切实援助表达越南人民对古巴人民的深厚情谊和坚定支持。
-
-越南红十字会中央委员会副主席阮士长表示，越南红十字会希望今后继续加强同古巴红十字会的合作关系，与古巴驻越南大使馆保持密切配合，开展交流、经验分享与务实人道主义活动，从而进一步发扬团结、互助、共享的传统，培育越古两国人民之间的特殊友谊与忠贞不渝情谊。
-
-在仪式上，原越南红十字会副主席兼秘书长阮海英对荣获古巴友谊勋章感到荣幸。他相信，越古两国关系将万古长青、世代相传。（完）
-
-標籤：红十字会、团结勋章、古巴、特殊友谊、'红十字会、特殊友谊'
 
 
 ---
@@ -278,11 +282,11 @@ MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEe5JxIs2-Y6gjgfBtWVbOEsCS4hU6GvRJt7C_qDyYpAw%2F20261218-bnd.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 16:12
+2026年12月15日星期二 14:06
 
-越共中央书记处常务书记陈锦绣出席检察部门总结会议【组图】
+越共中央总书记、国家主席苏林出席二十国集团领导人峰会【组图】
 
-12月14日上午，越南最高人民检察院在河内举行2027年人民检察工作部署会议。越共中央政治局委员、中央书记处常务书记、中央党机关党委书记陈锦绣出席会议并发表指导性讲话。
+应美国总统唐纳德·特朗普邀请，12月14日，越共中央总书记、国家主席苏林率领越南高级代表团在美国迈阿密出席2026年二十国集团（G20）领导人峰会首日活动。
 
 標籤：韩国、陈青敏、大使馆、会见、'韩国、会见'
 
@@ -344,109 +348,37 @@ MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10
 
 
 ---
-### 在圣诞季传播仁爱精神、培育越匈友谊
+### 越共中央部署2027年丁未春节工作
 
-*2026-12-18 20:45｜Nhan Dan Online*
+*2026-12-19 00:00｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAF9eo0jIebE0840mNnKNXiMHkO3i02eaoDnB-9VyY4dbg%2Fhunggari.jpg.webp&q=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmrCnJHeKVNUjaLUpq4UiF%2Ftet.jpg.webp&q=75"></div>
 
-越通社驻欧洲记者报道，在迎接2027年圣诞节和新年气氛中，12月16日，越南驻匈牙利大使馆与匈牙利越南人协会在匈牙利佐洛埃格塞格市家庭和儿童保护中心联合开展送温暖、献爱心看望慰问活动。
+越共中央政治局委员、中央书记处常务书记陈锦秀近日签署第21-CT/TW号指示，就做好2027年丁未春节期间各项工作作出部署，要求各级党委、党组织、政府、越南祖国阵线及各政治社会组织密切配合，切实保障人民群众欢度一个欢乐、健康、安全、节俭的春节。
 
-越南驻匈牙利大使裴黎泰、佐洛埃格塞格市市长巴拉伊茨·佐尔坦、匈牙利越南人协会代表，以及老年人护理中心、家庭和儿童保护中心负责人和该市困难家庭代表参加活动。
+指示强调，要将保障民生、做好社会救助作为春节期间的重要工作，全面落实各项社会保障政策，及时解决就业问题，切实保障劳动者工资、奖金和社会保险等合法权益，帮助生活困难的劳动者返乡或留在工作地过年。各地要广泛动员社会力量，关心关爱贫困群众、困难家庭、孤寡老人、残疾人、孤儿以及偏远地区、受灾地区、边境和海岛地区群众，确保人人都能过上温暖、欢乐的春节。
 
-裴黎泰大使在活动上发言时强调，佐洛埃格塞格市在越南人民心中始终占有特殊位置，不仅因为这里有胡志明主席雕像——越匈友谊的象征，还因为该市政府和人民数十年来对越南给予的美好感情。
+与此同时，要做好市场保供稳价工作，保障电力、成品油、清洁用水等基本生活物资供应，满足群众出行需求；加强市场监管，严厉打击囤积居奇、商业欺诈以及制售假冒伪劣商品等行为。各地还须加强食品安全、环境卫生和疾病防控工作，保障医疗服务和急救工作正常开展。
 
-赠送的慰问品虽然物质上不大，但体现了大使馆和旅居匈牙利越南人的真心。
+在文化活动方面，指示要求组织好越南共产党成立97周年（1930年2月3日—2027年2月3日）纪念活动及迎春庆祝活动，宣传国家革新事业取得的成就和越共十四大决议实施第一年的成果。各地应结合实际，开展丰富多彩的文化、艺术、体育和节庆活动，弘扬传统春节文化和各民族文化特色，营造健康文明的节日氛围，坚决防止铺张浪费、形式主义以及节庆活动商业化。各地可根据实际情况决定是否举行新年烟花活动，但必须坚持节俭、安全原则。
 
-裴黎泰大使同时感谢市政府、各社会支持机构、匈牙利越南人协会、爱心人士共同努力使活动成功举办。
+指示还要求加强国防、安全和对外工作，严格落实值班和战备制度，维护国家独立、主权、统一和领土完整，确保国家安全和社会秩序。有关部门要加强犯罪预防和打击力度，重点防范春节期间走私、高科技犯罪、网络诈骗、“黑贷”、毒品犯罪及其他社会弊端；做好交通安全、消防、救援等工作，及时处理复杂的群众投诉和举报，防止发生影响社会治安的突发事件。
 
-佐洛埃格塞格市市长巴拉伊茨·佐尔坦高度评价大使馆和旅居匈牙利越南人对市民，特别是困难群众的良好感情和关心，同时强调这些活动对巩固越匈人民友谊的意义。
+在对外工作方面，要积极开展对外交往，推动边境地区贸易和民间交流，丰富海外越南人的精神文化生活，办好2027年“家乡之春”活动，为海外越南人返乡过年和外国游客来访创造便利、安全的条件。
 
-除了在佐洛埃格塞格市举行的活动外，在2027年圣诞节和新年之际，旅居匈牙利越南人社群还在布达佩斯多个郡开展志愿活动，与当地困难群众分享爱心。（完）
+指示强调，各级党委和党组织特别是主要负责人要带头遵守党纪国法，弘扬廉洁奉公、勤俭节约的优良作风，践行为人民服务的宗旨，坚决反对铺张浪费和不正之风。
 
-標籤：圣诞季、仁爱、佐洛埃格塞格市、胡志明主席雕像、'圣诞季、胡志明主席雕像'
+严禁利用工作时间参加个人节庆、春游及娱乐活动；严禁组织或参与走访、拜年、慰问上级领导等活动，严禁以任何名义和形式动用公款向各级领导赠送春节礼品。
 
+春节期间的走访慰问和礼品发放，必须严格按照规定的对象、标准和额度执行，确保全过程公开透明。
 
----
-### 全国抗战日80周年：党和国家领导人入陵瞻仰胡志明主席遗容【组图】
+指示要求各级党委和党组织确保各机关、单位在春节前后正常运转，合理安排人员值班，及时处理组织、个人和企业的各项事务。春节假期结束后，干部、公职人员须及时返岗，迅速投入工作，不得因欢度春节影响工作进度和质量。
 
-*2026-12-18 18:29｜Nhan Dan Online*
+2027年伊始，整个政治体系要以高度的决心和有力举措推进各项任务，主动破解困难和障碍，释放资源潜力，促进生产经营，增加就业和收入，努力实现国内生产总值（GDP）增长10%以上，同时保持宏观经济稳定、控制通胀、保障社会民生，推动文化、社会和人的全面发展，加强国防安全，提升对外工作和国际融入成效。
 
-值此纪念全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月18日上午，越共中央委员会、国家主席、国会、政府代表团前往向胡志明主席陵敬献花圈和入陵瞻仰胡志明主席遗容，并在北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
+指示明确了政府党委、中央军事委员会、中央公安党委、外交部党委以及各级地方党委等单位的具体职责，要求加强协作，做好春节各项保障工作，并及时检查、督促和汇报指示落实情况。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMYscFQllHUDZN8HsvhudSmXPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DP5-JY9lrOLeJF331Yxlq7NU63eq0Ali7QSsv-4nqTCBVFIUrLGKQqFU8T8uVcZgnS%2F20261218-1797555695610-6916947087842382600-g2818417892742433768-b5b322ea4fe022e5e46c44929edbb8ae.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林，越南政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦秀以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。"></div>
-
-越共中央总书记、国家主席苏林，越南政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦秀以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMqmAzcC_Whw8Vhyoy268E-HPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPaDceIdQWbxARcQCwyGIwoxaqaU718QzXCQfxjaJVfc8vMpkDRGOyyKAznyorq5V3%2F20261218-1797555696893-6916947087842382600-g2818417892742433768-1f7e696514451571f9b43683568a3a70.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。"></div><p align="center"><em>越共中央总书记、国家主席苏林以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMcE1EnBA8tIyYVj0LVACws3PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPUEZUa2IS5NlQpHm8UIps2U9up4IKgQtimT9wzBLOmkXr9fXHvzWmErbMHff-jjOY%2F20261218-1797555697682-6916947087842382600-g2818417892742433768-5e2ad0d44916cf46d5a0e3b28a28efe0.jpg.avif&q=75" alt="党和国家领导、前领导人入陵瞻仰胡志明主席遗容。"></div><p align="center"><em>党和国家领导、前领导人入陵瞻仰胡志明主席遗容。</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMteHv0TANXQD8YcU-8J62qHPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPkoXpARF-qwSxSHhKNrsQ1aEM0VTlArKP_znHrbPzqWMZE_RXa-fKBBeNq3X2KHh1%2F20261218-1797555698269-6916947087842382600-g2818417892742433768-aad18bbe0f0454d3000c1d773e43a549.jpg.avif&q=75" alt="越南祖国阵线中央委员会代表团前往胡志明主席陵敬献花圈并入陵瞻仰胡志明主席遗容。"></div>
-
-越南祖国阵线中央委员会代表团前往胡志明主席陵敬献花圈并入陵瞻仰胡志明主席遗容。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMWE28WTk6yAlrvRJRKRAww3PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPEzzPXQBKZp6UmMVsbqQYpWTkrmIWcDnsQ7Rr7G0uE6F6KEzkez2zufq9uwAuaiYe%2F20261218-1797555698979-6916947087842382600-g2818417892742433768-bcdacf26b7ab5a57026f7e12e712a853.jpg.avif&q=75" alt="越南祖国阵线中央委员会代表团缅怀瞻仰胡志明主席。"></div><p align="center"><em>越南祖国阵线中央委员会代表团缅怀瞻仰胡志明主席。</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMaVOhM33_U91qrhVfHdRQgnPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPpTy7ch6_IDujJLG0feeJXuYC1haS5Kx_NN-LiA41nYZ99jcwqa5Ag3K8jRibBiWz%2F20261218-1797555701168-6916947087842382600-g2818417892742433768-f3858d1a60b3223484c05b7eef19611d.jpg.avif&q=75" alt="国防部、中央军委代表团缅怀瞻仰胡志明主席。"></div>
-
-国防部、中央军委代表团缅怀瞻仰胡志明主席。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMBvqknRJdMMe12vyXmoTl73PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPXzJJDMd65Vh93dyEwqEAey20A-54n_CdIic3sViAUIgslkF8jrWWgbu3KbqZcU-e%2F20261218-1797555704498-6916947087842382600-g2818417892742433768-9d6fd3c39832072f931b6cdb34e1f2cd.jpg.avif&q=75" alt="公安部、中央公安党委代表团缅怀瞻仰胡志明主席。"></div>
-
-公安部、中央公安党委代表团缅怀瞻仰胡志明主席。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMFaSM6MsSyHEvK9puHm3e73PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DP8LV1rKi_6flkMmoXwmSbyjrXaKfqcXEu4zvTjs-sVdKZFjj7XBKObx3QKEBuXfww%2F20261218-1797555705151-6916947087842382600-g2818417892742433768-16aeff0cb6769f0a8aaa5d4a5e6df174.jpg.avif&q=75" alt="越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团入陵瞻仰胡志明主席遗容。"></div>
-
-越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团入陵瞻仰胡志明主席遗容。
-
-当天上午，越共中央总书记、国家主席苏林率领越共中央委员会、国家主席、国会、政府、越南祖国阵线中央委员会代表团前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMzRVW8Em0IIcWRzb8xJiqlVPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPaIfHHVjriOImvfP31ysDbL7JIJmzbM4w__lZCrz5iJIGP2nl-WtECq3m2Jg1PXAu%2F20261218-1797558397858-1697477754107832443-g2818417892742433768-8f7ca18ed4dda02dd01ba965ae0f7764.jpg.avif&q=75" alt="党和国家领导、前领导人前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。"></div>
-
-党和国家领导、前领导人前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMFeOhjvRE_NHhKigi-R1XJFPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DP6WRFTzOKdqYn3NSQ5_FjfKMBCZsZwbNNS1_iZNueAwocJdNhhwgxwXeClC8kagWi%2F20261218-1797557671967-1697477754107832443-g2818417892742433768-a411498b75a46be77276af9fcd88d79f.jpg.avif&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMeaTR88ODqk76lMvw5exJWlPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPCL3aHGTswy24V2kS2EddFZq3eb2AgrVyhSkADknk3bou95arkfiWInnOgaP1zqzq%2F20261218-1797558397886-1697477754107832443-g2818417892742433768-f93c6102ee8f5e4cc62681dd5ea1f2cb.jpg.avif&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMgcEdo_ubhZl0nulUo8sojFPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPiTTMLYcE5NlRjb0zAYiZ59juOXlbRZ8dk_jqBlyyDT-lFxmtcbCJ7IeYM3ix7KlV%2F20261218-1797557671922-1697477754107832443-g2818417892742433768-d8b2d268f71c83694950ad5e11c0119a.jpg.avif&q=75" alt="越南祖国阵线中央委员会代表缅怀各位英雄烈士。"></div>
-
-越南祖国阵线中央委员会代表缅怀各位英雄烈士。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMn_Ga0EZb7LqMtheFjzNjIVPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPGpEwER9GKYXew6ZBiZv_VrWhwLX-TyTwfAKnIgMXLOZF1Vl8ljj-LqcVLMAsg3DK%2F20261218-1797557671930-1697477754107832443-g2818417892742433768-654ae411db03fa91b44e8a44fc91c78a.jpg.avif&q=75" alt="中央军委、国防部代表团缅怀各位英雄烈士。"></div>
-
-中央军委、国防部代表团缅怀各位英雄烈士。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMXVyNglExrjnpid8GoOl2dlPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPPE1Ni4TiXLJOfL1skXkNW_nijVKhTnta4rCaffeENzsslkF8jrWWgbu3KbqZcU-e%2F20261218-1797557671904-1697477754107832443-g2818417892742433768-87abebc65f231330a098b74f32600fcd.jpg.avif&q=75" alt="中央公安党委、公安部代表团缅怀各位英雄烈士。"></div>
-
-中央公安党委、公安部代表团缅怀各位英雄烈士。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMk_51QJvMUEHSj9ZopKzc7VPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPeUwtWvRbfuJXkWUsrf8KlujXcLjXHlmgIQ6zn3iXVklL68HhoDuS_LM7sLDhN8hb%2F20261218-1797557671880-1697477754107832443-g2818417892742433768-2fa724062046f3e18bcf6313fa2238e4.jpg.avif&q=75" alt="越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团缅怀各位英雄烈士。"></div>
-
-越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团缅怀各位英雄烈士。
-
-標籤：''
-
-
----
-### 越南将在新加坡和泰国举办系列文化交流活动
-
-*2026-12-18 23:59｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFSKTfaff5vYqLnrkgdGAdQ5OGsdYeYz0_wOHbP3d5kug%2Fgiaolluusua.jpg.webp&q=75"></div>
-
-据越南外交部消息，2026年12月20日至23日，越南将与新加坡、泰国联合举办系列文化外交活动，通过美术、时装和美食展示越南文化特色，促进人文交流，增进双边友好关系。
-
-在新加坡，南洋艺术学院将举办“越南美术：革新40年（1986—2026）”展览，展出40件绘画和雕塑作品，汇集不同世代越南艺术家的创作，展现越南革新40年来的社会变迁、民族文化特色和艺术创新成果。
-
-在泰国，值此越泰建交50周年（1976—2026年）之际，越南将举办“遗产丝线：编织友谊”时装秀和“越南河粉：遗产之旅”美食节，通过时装和美食展现两国文化特色与共同价值，促进民间交流，增进两国友谊。
-
-此次活动是落实越共中央政治局关于发展越南文化的第80号决议和《至2035年文化外交战略、展望2045年》的具体举措，旨在发挥文化软实力，向国际社会展现一个文化底蕴深厚、充满活力、富有创新精神并积极融入国际社会的越南。
-
-越共中央总书记、国家主席苏林夫人吴芳璃将出席在新加坡和泰国举行的系列活动。此次活动将进一步增进越南与新加坡、泰国人民之间的相互了解和友谊，推动越南与新加坡和泰国的全面战略伙伴关系不断深入发展。（完）
-
-標籤：新加坡、泰国、文化交流、战略伙伴关系、'新加坡、战略伙伴关系'
+標籤：丁未春节、宏观经济、控制通胀、社会民生、'丁未春节、社会民生'
 
 
 ---
@@ -469,6 +401,54 @@ MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10
 这一前景得益于年末生产和消费活动带来的进口需求，以及企业充分利用各项自由贸易协定、积极开拓市场的能力。
 
 標籤：2026年前11个月、进出口、越南货物进出口总额、进出口贸易方案、进出口税收、'2026年前11个月、进出口税收'
+
+
+---
+### 越南红十字会荣获古巴团结勋章
+
+*2026-12-18 23:59｜Nhan Dan Online*
+
+12月18日下午，古巴驻越南大使馆在河内举行仪式，向越南红十字会移交古巴共和国团结勋章，并向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEyemSerctJrE---eljFTcNTCDFCt-vVVioSxNA6M6gSA%2Fdoanketsua.jpg.webp&q=75"></div>
+
+12月18日下午，受古巴国家主席委托，古巴驻越南大使馆在河内举行仪式，向越南红十字会移交古巴共和国团结勋章，并向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。
+
+古巴驻越南大使罗赫略·波兰科·富恩特斯对越南人民给予古巴人民的深情厚谊和无私支持表示衷心感谢，并高度评价越南红十字会发起的援古募捐活动。2025年，为期65天的首轮募捐筹集善款逾6500亿越盾（约合2500万美元）；2026年，第二轮募捐再筹集1000亿越盾（约合380万美元），用于向古巴提供粮食援助。
+
+罗赫略·波兰科·富恩特斯大使强调，授予团结勋章和友谊勋章体现了古巴国家对越南红十字会及阮海英个人在支持古巴人民、培育两个民族特殊友谊方面所作贡献给予的高度认可与珍视。
+
+他重申，古巴人民将永远铭记越南人民的崇高义举。这必将进一步深化两国团结互助的优良传统。
+
+越南红十字会中央委员会副主席阮士长表示，这一荣誉既是对越南红十字会所作贡献的充分肯定，也彰显了越南人民崇尚人道、珍视国际团结的精神，体现了越南民族仁爱、始终如一的传统美德。
+
+由胡志明主席和菲德尔·卡斯特罗领袖亲手缔造，并经两国历代领导人和人民精心培育的越古两国传统特殊友好关系已成为纯洁和始终如一国际团结精神的光辉典范。越南红十字会始终将援古募捐和人道主义援助作为传承和深化两国友谊的实际行动，以切实援助表达越南人民对古巴人民的深厚情谊和坚定支持。
+
+越南红十字会中央委员会副主席阮士长表示，越南红十字会希望今后继续加强同古巴红十字会的合作关系，与古巴驻越南大使馆保持密切配合，开展交流、经验分享与务实人道主义活动，从而进一步发扬团结、互助、共享的传统，培育越古两国人民之间的特殊友谊与忠贞不渝情谊。
+
+在仪式上，原越南红十字会副主席兼秘书长阮海英对荣获古巴友谊勋章感到荣幸。他相信，越古两国关系将万古长青、世代相传。（完）
+
+標籤：红十字会、团结勋章、古巴、特殊友谊、'红十字会、特殊友谊'
+
+
+---
+### 越南将在新加坡和泰国举办系列文化交流活动
+
+*2026-12-18 23:59｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFSKTfaff5vYqLnrkgdGAdQ5OGsdYeYz0_wOHbP3d5kug%2Fgiaolluusua.jpg.webp&q=75"></div>
+
+据越南外交部消息，2026年12月20日至23日，越南将与新加坡、泰国联合举办系列文化外交活动，通过美术、时装和美食展示越南文化特色，促进人文交流，增进双边友好关系。
+
+在新加坡，南洋艺术学院将举办“越南美术：革新40年（1986—2026）”展览，展出40件绘画和雕塑作品，汇集不同世代越南艺术家的创作，展现越南革新40年来的社会变迁、民族文化特色和艺术创新成果。
+
+在泰国，值此越泰建交50周年（1976—2026年）之际，越南将举办“遗产丝线：编织友谊”时装秀和“越南河粉：遗产之旅”美食节，通过时装和美食展现两国文化特色与共同价值，促进民间交流，增进两国友谊。
+
+此次活动是落实越共中央政治局关于发展越南文化的第80号决议和《至2035年文化外交战略、展望2045年》的具体举措，旨在发挥文化软实力，向国际社会展现一个文化底蕴深厚、充满活力、富有创新精神并积极融入国际社会的越南。
+
+越共中央总书记、国家主席苏林夫人吴芳璃将出席在新加坡和泰国举行的系列活动。此次活动将进一步增进越南与新加坡、泰国人民之间的相互了解和友谊，推动越南与新加坡和泰国的全面战略伙伴关系不断深入发展。（完）
+
+標籤：新加坡、泰国、文化交流、战略伙伴关系、'新加坡、战略伙伴关系'
 
 
 ---
@@ -622,13 +602,37 @@ MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSFjHFtwRuiscF9KSQjWC1uj6BPre3A9jTqh8yUst2SOw%2Ftongbithu.jpg.webp&q=75"></div>
 
-2026年12月18日星期五 20:47
+2026年12月19日星期六 10:35
 
-越南国会主席陈青敏会见韩国驻越南大使李美研【组图】
+全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程【组图】
 
-12月18日下午，越南国会主席陈青敏在国会大厦会见了韩国驻越南特命全权大使李美研（Lee Mi Yon）。
+1946年12月19日是越南历史上的重要里程碑，标志着越南人民抗击法国殖民侵略、捍卫民族独立的长期抗战开始。响应胡志明主席发出的《全民抗战号召书》，全国军民团结一心，以“决死为祖国决生”的坚定信念，毅然投身抗战。
 
 標籤：越共中央总书记、国家主席苏林、宴会、美国总统唐纳德·特朗普、'越共中央总书记、美国总统唐纳德·特朗普'
+
+
+---
+### MB在新加坡开设代表处 加强国际投资对接
+
+*2026-12-19 00:00｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmi5FFOxlcaH63-n428l2qla7WbLZ54pkAiqZQIYdmf8qeIuDmVI6ld6j7ijZz5UpdgDUVhr8buIO6I_uCkeFw-5V1CO0kc2RqCl-zQgiSPfFxvHwkplSoISjD_SzM7s0%2Fvnanet-potal-ngan-hang-mb-khai-truong-van-phong-dai-dien-tai-singapore.jpg.webp&q=75"></div>
+
+据越通社驻新加坡记者报道，12月18日，越南军队股份商业银行（MB）正式在新加坡开设代表处，标志着该行在拓展国际市场布局、加强与全球金融机构和投资者对接并促进越新贸易投资合作战略上迈出新步伐。
+
+MB董事长刘忠泰在揭牌仪式上强调，MB驻新加坡代表处将聚焦三大重点任务，包括巩固与现有合作伙伴的关系并拓展新合作伙伴网络；与国际标准接轨，提升财务、技术与治理能力；主动寻找、对接并把握双边合作机遇。他表示，MB的目标不仅是扩大国际业务网络，更致力于成为连接越南、新加坡与全球投资者的桥梁，创造更多合作共赢机会。
+
+越南驻新加坡大使陈福英认为，2025年3月双边关系提升为全面战略伙伴关系以及2026年8月首次越新战略对话的举行，为两国在贸易、投资、金融、科技、创新和培训等领域开辟了广阔合作空间。在这一进程中，企业界在将两国领导人作出的承诺转化为具体成果、为双方带来实实在在利益方面发挥着重要作用。他透露，近年来越新经贸合作持续取得积极成果。预计2026年双边贸易额首次突破500亿新加坡元（逾380亿美元）大关。新加坡继续稳居对越最大外资来源国行列。
+
+陈福英大使评价称，MB在新加坡设立代表处还反映了越南企业的成熟度、竞争力以及走向国际市场的雄心。他相信MB驻新加坡代表处将成为两国企业界之间的桥梁，并重申，越南驻新加坡大使馆愿为在新加坡开展业务的越南企业提供支持、创造便利条件并同行协作。
+
+越南国家银行国家外汇储备管理局副局长吕氏秋贤评价说，MB在新加坡拓展布局是越南银行业融入国际社会进程中的重要一步。为构建现代、透明、安全且具有国际竞争力的银行体系，越南各家银行需要主动对接全球主要金融中心，加强与先进国际标准接轨。
+
+谈及合作前景时，MB驻新加坡代表处首席代表杰奎琳·亚历克西斯·汤（Jacqueline Alexis Thng）表示，越南经济的增长潜力与新加坡在金融和国际互联互通方面的优势相结合正创造诸多双向投资机遇。MB代表处的开设是进一步有效挖掘两国经济互补优势、促进两国企业与投资者合作的良好开端。
+
+MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10月29日，MB董事会已批准在该中心设立全资国际银行的计划。MB驻新加坡代表处有望助力MB进一步拓展合作伙伴网络、加强与投资者对接，并吸取国际金融市场发展经验。（完）
+
+標籤：新加坡、MB、国际市场、投资对接、'新加坡、投资对接'
 
 
 ---
@@ -1010,35 +1014,79 @@ TNG投资与贸易股份公司常务副董事长阮文时表示：“今后，TN
 
 
 ---
+### 全国抗战日80周年：党和国家领导人入陵瞻仰胡志明主席遗容【组图】
+
+*2026-12-18 18:29｜Nhan Dan Online*
+
+值此纪念全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月18日上午，越共中央委员会、国家主席、国会、政府代表团前往向胡志明主席陵敬献花圈和入陵瞻仰胡志明主席遗容，并在北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMYscFQllHUDZN8HsvhudSmXPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DP5-JY9lrOLeJF331Yxlq7NU63eq0Ali7QSsv-4nqTCBVFIUrLGKQqFU8T8uVcZgnS%2F20261218-1797555695610-6916947087842382600-g2818417892742433768-b5b322ea4fe022e5e46c44929edbb8ae.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林，越南政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦秀以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。"></div>
+
+越共中央总书记、国家主席苏林，越南政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦秀以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMqmAzcC_Whw8Vhyoy268E-HPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPaDceIdQWbxARcQCwyGIwoxaqaU718QzXCQfxjaJVfc8vMpkDRGOyyKAznyorq5V3%2F20261218-1797555696893-6916947087842382600-g2818417892742433768-1f7e696514451571f9b43683568a3a70.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。"></div><p align="center"><em>越共中央总书记、国家主席苏林以及各位党和国家领导、前领导人入陵瞻仰胡志明主席遗容。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMcE1EnBA8tIyYVj0LVACws3PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPUEZUa2IS5NlQpHm8UIps2U9up4IKgQtimT9wzBLOmkXr9fXHvzWmErbMHff-jjOY%2F20261218-1797555697682-6916947087842382600-g2818417892742433768-5e2ad0d44916cf46d5a0e3b28a28efe0.jpg.avif&q=75" alt="党和国家领导、前领导人入陵瞻仰胡志明主席遗容。"></div><p align="center"><em>党和国家领导、前领导人入陵瞻仰胡志明主席遗容。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMteHv0TANXQD8YcU-8J62qHPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPkoXpARF-qwSxSHhKNrsQ1aEM0VTlArKP_znHrbPzqWMZE_RXa-fKBBeNq3X2KHh1%2F20261218-1797555698269-6916947087842382600-g2818417892742433768-aad18bbe0f0454d3000c1d773e43a549.jpg.avif&q=75" alt="越南祖国阵线中央委员会代表团前往胡志明主席陵敬献花圈并入陵瞻仰胡志明主席遗容。"></div>
+
+越南祖国阵线中央委员会代表团前往胡志明主席陵敬献花圈并入陵瞻仰胡志明主席遗容。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMWE28WTk6yAlrvRJRKRAww3PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPEzzPXQBKZp6UmMVsbqQYpWTkrmIWcDnsQ7Rr7G0uE6F6KEzkez2zufq9uwAuaiYe%2F20261218-1797555698979-6916947087842382600-g2818417892742433768-bcdacf26b7ab5a57026f7e12e712a853.jpg.avif&q=75" alt="越南祖国阵线中央委员会代表团缅怀瞻仰胡志明主席。"></div><p align="center"><em>越南祖国阵线中央委员会代表团缅怀瞻仰胡志明主席。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMaVOhM33_U91qrhVfHdRQgnPVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPpTy7ch6_IDujJLG0feeJXuYC1haS5Kx_NN-LiA41nYZ99jcwqa5Ag3K8jRibBiWz%2F20261218-1797555701168-6916947087842382600-g2818417892742433768-f3858d1a60b3223484c05b7eef19611d.jpg.avif&q=75" alt="国防部、中央军委代表团缅怀瞻仰胡志明主席。"></div>
+
+国防部、中央军委代表团缅怀瞻仰胡志明主席。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMBvqknRJdMMe12vyXmoTl73PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DPXzJJDMd65Vh93dyEwqEAey20A-54n_CdIic3sViAUIgslkF8jrWWgbu3KbqZcU-e%2F20261218-1797555704498-6916947087842382600-g2818417892742433768-9d6fd3c39832072f931b6cdb34e1f2cd.jpg.avif&q=75" alt="公安部、中央公安党委代表团缅怀瞻仰胡志明主席。"></div>
+
+公安部、中央公安党委代表团缅怀瞻仰胡志明主席。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMFaSM6MsSyHEvK9puHm3e73PVtp1ijuzYCQWmLK_i_WASkhXSr49kQDiTYbERl6DP8LV1rKi_6flkMmoXwmSbyjrXaKfqcXEu4zvTjs-sVdKZFjj7XBKObx3QKEBuXfww%2F20261218-1797555705151-6916947087842382600-g2818417892742433768-16aeff0cb6769f0a8aaa5d4a5e6df174.jpg.avif&q=75" alt="越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团入陵瞻仰胡志明主席遗容。"></div>
+
+越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团入陵瞻仰胡志明主席遗容。
+
+当天上午，越共中央总书记、国家主席苏林率领越共中央委员会、国家主席、国会、政府、越南祖国阵线中央委员会代表团前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMzRVW8Em0IIcWRzb8xJiqlVPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPaIfHHVjriOImvfP31ysDbL7JIJmzbM4w__lZCrz5iJIGP2nl-WtECq3m2Jg1PXAu%2F20261218-1797558397858-1697477754107832443-g2818417892742433768-8f7ca18ed4dda02dd01ba965ae0f7764.jpg.avif&q=75" alt="党和国家领导、前领导人前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。"></div>
+
+党和国家领导、前领导人前往北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMFeOhjvRE_NHhKigi-R1XJFPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DP6WRFTzOKdqYn3NSQ5_FjfKMBCZsZwbNNS1_iZNueAwocJdNhhwgxwXeClC8kagWi%2F20261218-1797557671967-1697477754107832443-g2818417892742433768-a411498b75a46be77276af9fcd88d79f.jpg.avif&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMeaTR88ODqk76lMvw5exJWlPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPCL3aHGTswy24V2kS2EddFZq3eb2AgrVyhSkADknk3bou95arkfiWInnOgaP1zqzq%2F20261218-1797558397886-1697477754107832443-g2818417892742433768-f93c6102ee8f5e4cc62681dd5ea1f2cb.jpg.avif&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMgcEdo_ubhZl0nulUo8sojFPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPiTTMLYcE5NlRjb0zAYiZ59juOXlbRZ8dk_jqBlyyDT-lFxmtcbCJ7IeYM3ix7KlV%2F20261218-1797557671922-1697477754107832443-g2818417892742433768-d8b2d268f71c83694950ad5e11c0119a.jpg.avif&q=75" alt="越南祖国阵线中央委员会代表缅怀各位英雄烈士。"></div>
+
+越南祖国阵线中央委员会代表缅怀各位英雄烈士。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMn_Ga0EZb7LqMtheFjzNjIVPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPGpEwER9GKYXew6ZBiZv_VrWhwLX-TyTwfAKnIgMXLOZF1Vl8ljj-LqcVLMAsg3DK%2F20261218-1797557671930-1697477754107832443-g2818417892742433768-654ae411db03fa91b44e8a44fc91c78a.jpg.avif&q=75" alt="中央军委、国防部代表团缅怀各位英雄烈士。"></div>
+
+中央军委、国防部代表团缅怀各位英雄烈士。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMXVyNglExrjnpid8GoOl2dlPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPPE1Ni4TiXLJOfL1skXkNW_nijVKhTnta4rCaffeENzsslkF8jrWWgbu3KbqZcU-e%2F20261218-1797557671904-1697477754107832443-g2818417892742433768-87abebc65f231330a098b74f32600fcd.jpg.avif&q=75" alt="中央公安党委、公安部代表团缅怀各位英雄烈士。"></div>
+
+中央公安党委、公安部代表团缅怀各位英雄烈士。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HHIPxW12OtarCnRcSuWLxqdMBdafjmn1DMkPEm_BJ1JMk_51QJvMUEHSj9ZopKzc7VPo8KhyXVRn601_t9GbyW8SkhXSr49kQDiTYbERl6DPeUwtWvRbfuJXkWUsrf8KlujXcLjXHlmgIQ6zn3iXVklL68HhoDuS_LM7sLDhN8hb%2F20261218-1797557671880-1697477754107832443-g2818417892742433768-2fa724062046f3e18bcf6313fa2238e4.jpg.avif&q=75" alt="越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团缅怀各位英雄烈士。"></div>
+
+越南祖国阵线河内市委员会、河内市委、市人民议会、市人民委员会代表团缅怀各位英雄烈士。
+
+標籤：''
+
+
+---
 ### 越南国会主席陈青敏会见澳大利亚驻越南大使吉莉安·伯德【组图】
 
 *2026-12-17 23:54｜更新：2026-12-18 01:34｜Nhan Dan Online*
 
 12月17日下午，越南国会主席陈青敏在国会大厦会见了澳大利亚驻越南特命全权大使吉莉安·伯德（Gillian Bird）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mNTWvFXxMVWeGOURVUmn9WcHkO3i02eaoDnB-9VyY4dbg%2Ftongbithu.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。"></div><p align="center"><em>越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzBL8Ry2LYtKXF4bwnATRy6HczRJbpmAh0iNjNyhPrFVUNfMtQ-ganlJ9pynigcnVyCnHpC9TQ-qWumLN_ps2K3rv7Fvkt7aeAuEwuQcHyXTV%2Fvnanet-03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程【组图】"></div>
 
-越共中央总书记、国家主席苏林出席美国总统唐纳德·特朗普及夫人举行的招待宴会【组图】
+全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程【组图】
 
 標籤：国会主席、陈青敏、澳大利亚驻越南大使、吉莉安·伯德、'国会主席、吉莉安·伯德'
-
-
----
-### 越南政府总理黎明兴出席2027年全国司法工作部署会议【组图】
-
-*2026-12-17 21:10｜Nhan Dan Online*
-
-12月17日上午，越南政府总理黎明兴出席2027年全国司法工作部署会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToX2r271BgNQXW38ErDCFGr2Zp-G3S8iMGpQz7BPqUEuw%2Fdsc-8630.jpg.webp&q=75"></div>
-
-2026年12月18日星期五 20:47
-
-越南国会主席陈青敏会见韩国驻越南大使李美研【组图】
-
-12月18日下午，越南国会主席陈青敏在国会大厦会见了韩国驻越南特命全权大使李美研（Lee Mi Yon）。
-
-標籤：司法工作、黎明兴总理、'司法工作、黎明兴总理'
 
 
 ---
@@ -1263,26 +1311,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 第十一届全国运动会将于2030年在岘港市举办。（完）
 
 標籤：第十届全国运动会、运动员、比赛、'第十届全国运动会、比赛'
-
-
----
-### 越南承诺合作推动现代、包容、高效的国际贸易法律框架
-
-*2026-12-18 20:46｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGYeUyuGl81fjvu1oM87V2gico8TvfzZUE-Vh7go75uag%2Fphaplysua.jpg.webp&q=75"></div>
-
-据越通社驻欧洲记者报道，12月17日，联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式在奥地利共和国首都维也纳联合国总部隆重举行。仪式由联合国副秘书长兼法律顾问埃莉诺·哈马舍尔德（Elinor Hammarskjöld）和UNCITRAL执行秘书安娜·茹班-布雷（Anna Joubin Bret）共同主持。
-
-UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统一、协调和现代化，致力于消除跨境贸易中的法律障碍并促进经济可持续发展。此次纪念仪式回顾了委员会过去60年取得的成就，并就国际贸易深刻变革背景下的未来发展方向进行了交流。
-
-越南常驻维也纳联合国各组织代表团团长武黎泰煌大使在纪念仪式上发言时强调了1958年《承认及执行外国仲裁裁决公约》（简称《纽约公约》）、1980年《联合国国际货物销售合同公约》、《贸易法委员会国际商事仲裁示范法》以及电子商务相关文件等UNCITRAL标志性文书，指出这些文件为便利跨境交易、解决争端、推动各国法律改革以及增强企业和投资者信心发挥了重要作用。在多边主义面临诸多挑战、国际贸易与投资深刻演变，以及数字技术、人工智能快速发展和绿色转型加速推进的背景下，UNCITRAL在促进国际合作、制定确保各法律体系间确定性、公平性和可信度的法律解决方案方面发挥着日益重要的作用。
-
-武黎泰煌大使强调，越南坚定支持多边主义和以国际法为基础、联合国发挥核心作用的国际秩序，将国际法视为和平合作、可持续发展与共同繁荣的基石。作为2025—2031年任期UNCITRAL成员国，越南承诺以积极、建设性和负责任的态度参与委员会工作。越南已在投资者与东道国争端解决机制改革、国际商事仲裁、电子商务等领域作出贡献，并提议研究与碳信用市场相关的法律问题。同时，越南注重推动有效落实UNCITRAL各项法律文件，并落实2025年签署的合作谅解备忘录，加强与秘书处在文件普及、技术援助和法律能力建设方面的合作。
-
-关于今后的发展方向，越南建议UNCITRAL优先完善法律框架以应对贸易与投资领域的新挑战；加大技术援助力度，加强能力建设，推动各项法律文书的实施，尤其是在发展中国家的实施；同时提升包容性，确保拥有不同法律体系、经济条件和发展优先事项的国家都能实质性参与法律文件的制定与实施进程。越南还呼吁各成员国继续支持UNCITRAL，确保秘书处获得可持续资源，并重申愿同各方合作推动形成现代、包容、高效的国际贸易法律框架。（完）
-
-標籤：贸易法律、UNCITRAL、国际合作、跨境交易、'贸易法律、跨境交易'
 
 
 ---

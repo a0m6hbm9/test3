@@ -1,3 +1,13 @@
+### Two-year-old dies after being struck by bus in Perth
+
+*2026-12-19 03:40*
+
+The girl's death, and a separate fatal crash in Perth's south-east, take the state's road toll above the highest annual figure for at least 10 years.
+
+標籤：Accidents and Emergency Incidents、Public Transport、Transport
+
+
+---
 ### New hooded plover chicks prompt call for protection
 
 *2026-12-19 03:01｜Anthony Pancia*
@@ -38,7 +48,7 @@ Onshore fuel requirements for importers and refiners will return to normal in Fe
 
 
 ---
-### Two dead after crash on Victoria's notorious Western Highway
+### Two die in fiery collision on Victoria's notorious Western Highway
 
 *2026-12-19 02:04｜Jean Bell*
 
@@ -118,11 +128,11 @@ Northern Territory police wanted the driver of a truck that struck and killed a 
 
 
 ---
-### Live: Head delights home crowd with another Adelaide Oval ton
+### Live: Travis Head pushing on after notching yet another hometown ton
 
 *2026-12-19 00:07｜Chris De Silva, Dean Bilton, and Henry Hanson*
 
-Local boy Travis Head passes three figures at Adelaide Oval for the fifth Test in a row but Australia loses both Steve Smith and Cam Green in an absorbing morning session. Follow live.
+Local boy Travis Head passes three figures for the fifth Adelaide Oval Test in a row, but Australia loses both Steve Smith and Cam Green as New Zealand fights hard on day three. Follow live.
 
 標籤：Cricket、Sport
 
@@ -235,13 +245,3 @@ The Taroona High School students have pulled more than 3,000 northern Pacific se
 A long-serving Bendigo obstetrician and gynaecologist has been suspended from practising medicine, prompting a call from a central Victorian hospital for concerned patients to come forward.
 
 標籤：Doctors and Medical Professionals、Women's Health
-
-
----
-### Charities welcome surge in food donations amid Woolies cyber attack
-
-*2026-12-18 21:34｜Selina Green, Fiona Breen, and Tahlia Fahey*
-
-Fresh food that otherwise would go to waste because it cannot get to Woolworths stores is being diverted to grateful food charities.
-
-標籤：Charities、Local Food Systems、Agricultural Crops

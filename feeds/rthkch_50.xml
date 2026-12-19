@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-19T10:59:00+08:00</updated>
+  <updated>2026-12-19T11:37:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,16 +11,50 @@
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882139-20261219.htm</id>
+    <title>屯門山景邨發生火警　100人疏散無人傷</title>
+    <updated>2026-12-19T11:37:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p><a href="#" </a> <a href="#" </a>
+</p>
+<p>2026-12-19 HKT 11:37
+</p>
+<p>屯門山景邨早上發生火警，100人疏散，無人受傷。 警方早上7時半接報，指山景邨景富樓低座有單位發生火警，大約半小時後救熄，初步懷疑涉及嬰兒暖墊。 編輯：鍾慧儀
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882139-20261219.htm"/>
+    <summary>屯門山景邨早上發生火警，100人疏散，無人受傷。 警方早上7時半接報，指山景邨景富樓低座有單位發生火警，大約半小時後救熄，初步懷疑涉及嬰兒暖墊。 編輯：鍾慧儀</summary>
+    <published>2026-12-19T11:37:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882136-20261219.htm</id>
+    <title>李家超明日至下周二到北京述職</title>
+    <updated>2026-12-19T11:04:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>2026-12-19 HKT 11:04
+</p>
+<p align="center"><img alt="李家超將於明日至下星期二到北京述職。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882136_1_20261219111434.jpg&q=75"/>
+</p>
+<p>李家超將於明日至下星期二到北京述職。（港台圖片）
+</p>
+<p>行政長官李家超將於明日至下星期二到北京述職，向國家領導人匯報香港各方面的最新情況。行政長官辦公室主任葉文娟將會隨行。 在李家超離港期間，由政務司司長陳國基署理行政長官職務。 編輯：鍾慧儀
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882136-20261219.htm"/>
+    <summary>行政長官李家超將於明日至下星期二到北京述職，向國家領導人匯報香港各方面的最新情況。行政長官辦公室主任葉文娟將會隨行。 在李家超離港期間，由政務司司長陳國基署理行政長官職務。 編輯：鍾慧儀</summary>
+    <published>2026-12-19T11:04:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882135-20261219.htm</id>
     <title>港鐵今天起加強東鐵綫港島綫班次　平安夜除夕大部份路綫通宵行駛</title>
-    <updated>2026-12-19T10:59:00+08:00</updated>
+    <updated>2026-12-19T03:46:40.637833+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>港鐵今天起加強東鐵綫港島綫班次 平安夜除夕大部份路綫通宵行駛
 </p>
 <p>2026-12-19 HKT 10:59
 </p>
-<p align="center"><img alt="港鐵今天起加強東鐵綫及港島綫班次。（港台圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882135_1_20261219110621.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="港鐵今天起加強東鐵綫及港島綫班次。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882135_1_20261219110621.jpg&q=75"/>
 </p>
 <p>港鐵今天起加強東鐵綫及港島綫班次。（港台圖片）
 </p>
@@ -33,14 +67,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882134-20261219.htm</id>
     <title>兒童醫院女童疑被錯餵配方奶　院方初步調查職員未有核對病人資料</title>
-    <updated>2026-12-19T10:49:00+08:00</updated>
+    <updated>2026-12-19T03:46:40.637833+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>兒童醫院女童疑被錯餵配方奶 院方初步調查職員未有核對病人資料
 </p>
 <p>2026-12-19 HKT 10:49
 </p>
-<p align="center"><img alt="院方確認事件中並無其他病人受影響，亦已即時督促前線醫護人員必須嚴格遵守派發配方奶的程序。（港台圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882134_1_20261219110703.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="院方確認事件中並無其他病人受影響，亦已即時督促前線醫護人員必須嚴格遵守派發配方奶的程序。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882134_1_20261219110703.jpg&q=75"/>
 </p>
 <p>院方確認事件中並無其他病人受影響，亦已即時督促前線醫護人員必須嚴格遵守派發配方奶的程序。（港台圖片）
 </p>
@@ -53,14 +87,16 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882133-20261219.htm</id>
     <title>Nvidia據報獲美國政府高層保證不涉國安才同意黃仁勳回巢</title>
-    <updated>2026-12-19T10:47:00+08:00</updated>
+    <updated>2026-12-19T03:46:40.637833+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
 </p>
 <p>Nvidia據報獲美國政府高層保證不涉國安才同意黃仁勳回巢
 </p>
 <p>2026-12-19 HKT 10:47
+</p>
+<p align="center"><img alt="路透社取得一封信件，顯示Nvidia獲美國政府高層保證不涉國安才同意黃仁勳回巢出任行政總裁。（路透社資料圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882133_1_20261219113953.jpg&q=75"/>
+</p>
+<p>路透社取得一封信件，顯示Nvidia獲美國政府高層保證不涉國安才同意黃仁勳回巢出任行政總裁。（路透社資料圖片）
 </p>
 <p>路透社取得一封信件，顯示美國晶片商Nvidia董事會曾經向一名聯邦參議員表示，公司是在美國政府高層官員保證黃仁勳不構成國安風險後，才同意黃仁勳重新出任行政總裁。 捲入婚外情風波的黃仁勳，上月12日辭任Nvidia行政總裁職務及退出董事會。董事會主席同月17日說，不會重新聘任黃仁勳。 報道說有關信件顯示，上月22日美國副總統萬斯的國家安全顧問，向Nvidia董事會代表表示，讓黃仁勳復職不構成任何國家安全風險。到上月23日，Nvidia表示董事會一致投票，決定由黃仁勳擔任行政總裁，又指董事會認為黃仁勳是領導公司的合適人選，符合公司及股東的最佳利益。 編輯：羅宇光
 </p>]]></content>
@@ -71,14 +107,16 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882132-20261219.htm</id>
     <title>李慧琼：某些政策政府無向議員「摸底」　冀行政立法更好良性互動</title>
-    <updated>2026-12-19T10:46:00+08:00</updated>
+    <updated>2026-12-19T03:46:40.637833+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
 </p>
 <p>李慧琼：某些政策政府無向議員「摸底」 冀行政立法更好良性互動
 </p>
 <p>2026-12-19 HKT 10:46
+</p>
+<p align="center"><img alt="李慧琼說，某些政策推出前，議員沒有被政府「摸底」，例如較具爭議的公共醫療收費改革措施。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882132_1_20261219111725.jpg&q=75"/>
+</p>
+<p>李慧琼說，某些政策推出前，議員沒有被政府「摸底」，例如較具爭議的公共醫療收費改革措施。（港台圖片）
 </p>
 <p>第八屆立法會的首個會期共舉行33次會議，審議時間超過320小時，通過18項政府法案。 立法會主席李慧琼出席一個電台節目時形容，行政立法關係普遍而言是暢順良好，她又解釋為何政府的法例全部都獲立法會通過，是因為政府提交條例草案前，一般會先向議員「摸底」諮詢，政府亦不會提出大多數議員不接納的法例。 不過，李慧琼說，某些政策推出前，議員沒有被政府「摸底」，例如較具爭議的公共醫療收費改革措施，雖然大家明白需要改革，但不少人都指新的收費對於市民的負擔太重，特別是藥費或專科門診收費，一些「邊緣中產」或者有少量資產的長者，其實有很大意見，最近仍有街坊質問她，為何議員沒有做好把關。 李慧琼又說，立法會議員可以就政府的政策表達意見，但沒有審批權，議員都希望在政策醞釀階段可以早一些向政府提供意見，期待政府在堅持和完善行政主導方面，研究是否能夠有系統性地，令行政立法有更好的良性互動。 編輯：鍾慧儀
 </p>]]></content>
@@ -89,14 +127,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882129-20261219.htm</id>
     <title>eClass：昨早起分批恢復全港學校系統服務　今日仍持續進行</title>
-    <updated>2026-12-19T10:38:00+08:00</updated>
+    <updated>2026-12-19T03:46:40.637833+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>eClass：昨早起分批恢復全港學校系統服務 今日仍持續進行
 </p>
 <p>2026-12-19 HKT 10:38
 </p>
-<p align="center"><img alt="平台表示，自昨天早上9時起已開始陸續分批恢復全港學校eClass系統服務，相關工作今日仍持續進行。（港台圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882129_1_L_20261219105903.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="平台表示，自昨天早上9時起已開始陸續分批恢復全港學校eClass系統服務，相關工作今日仍持續進行。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882129_1_20261219105903.jpg&q=75"/>
 </p>
 <p>平台表示，自昨天早上9時起已開始陸續分批恢復全港學校eClass系統服務，相關工作今日仍持續進行。（港台圖片）
 </p>
@@ -109,14 +147,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882128-20261219.htm</id>
     <title>政府擬修例收緊狗隻管束措施等　黎堅明：冀做到人寵共融</title>
-    <updated>2026-12-19T10:36:00+08:00</updated>
+    <updated>2026-12-19T03:46:40.637833+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>政府擬修例收緊狗隻管束措施等 黎堅明：冀做到人寵共融
 </p>
 <p>2026-12-19 HKT 10:36
 </p>
-<p align="center"><img alt="政府建議修例，收緊狗隻管束措施及打擊殘酷對待動物，提高多項最高罰則。（港台圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882128_1_20261219104956.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="政府建議修例，收緊狗隻管束措施及打擊殘酷對待動物，提高多項最高罰則。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882128_1_20261219104956.jpg&q=75"/>
 </p>
 <p>政府建議修例，收緊狗隻管束措施及打擊殘酷對待動物，提高多項最高罰則。（港台圖片）
 </p>
@@ -129,14 +167,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882127-20261219.htm</id>
     <title>陳美寶稱洪水橋已建好低空經濟展示區　屬「北都速度」最佳示範</title>
-    <updated>2026-12-19T03:09:35.291029+00:00</updated>
+    <updated>2026-12-19T03:46:40.637833+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>陳美寶稱洪水橋已建好低空經濟展示區 屬「北都速度」最佳示範
 </p>
 <p>2026-12-19 HKT 10:23
 </p>
-<p align="center"><img alt="陳美寶說，洪水橋現場已興建好低空經濟展示區，可謂「北都速度」的最佳示範。（運輸及物流局局長網誌）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882127_1_20261219103203.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="陳美寶說，洪水橋現場已興建好低空經濟展示區，可謂「北都速度」的最佳示範。（運輸及物流局局長網誌）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882127_1_20261219103203.jpg&q=75"/>
 </p>
 <p>陳美寶說，洪水橋現場已興建好低空經濟展示區，可謂「北都速度」的最佳示範。（運輸及物流局局長網誌）
 </p>
@@ -167,14 +205,16 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882123-20261219.htm</id>
     <title>特朗普稱商務部長與財長涉對華出口高科技晶片的分歧已理順</title>
-    <updated>2026-12-19T01:54:00+00:00</updated>
+    <updated>2026-12-19T03:46:40.637833+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
 </p>
 <p>特朗普稱商務部長與財長涉對華出口高科技晶片的分歧已理順
 </p>
 <p>2026-12-19 HKT 09:54
+</p>
+<p align="center"><img alt="特朗普（右）表示，商務部長盧特尼克與財長貝森特已經會面，理順兩人之間就限制美國晶片商Nvidia，向中國出口高科技晶片而產生的分歧。（路透社資料圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882123_1_20261219114218.jpg&q=75"/>
+</p>
+<p>特朗普（右）表示，商務部長盧特尼克與財長貝森特已經會面，理順兩人之間就限制美國晶片商Nvidia，向中國出口高科技晶片而產生的分歧。（路透社資料圖片）
 </p>
 <p>美國總統特朗普表示，商務部長盧特尼克與財長貝森特已經會面，理順兩人之間就限制美國晶片商Nvidia，向中國出口高科技晶片而產生的分歧。 特朗普在韓國總統李在明國事訪問美國期間，於名下在佛羅里達州的海湖莊園會見傳媒時形容，其實盧特尼克與貝森特所講的事情是異曲同工，只是用字不同，或者理解上有差異，但他認為事件已大致理順。 特朗普又說是在當地星期五，聯同白宮幕僚長米勒與盧特尼克及貝森特會面，雖然貝森特與盧特尼克是截然不同的人，但兩人會後展現團結。 在當地星期四舉行的國會參議院金融委員會聽證會上，出席作證的盧特尼克被追問，是否對先進Nvidia晶片走私到中國的行為視而不見，以及為何遲遲無將Nvidia行政總裁黃仁勳的婚外情對象黃樂曾任職高層的Megaspeed公司，列入禁止獲取美國敏感技術的企業黑名單。 盧特尼克回應說，對華出口政策是由擔任財長的貝森特負責，自己只是政策執行者。路透社報道，在特朗普內閣中，貝森特與盧特尼克是競爭對手，貝森特早前曾公開指責對方拖延將Megaspeed列入黑名單。 在北京，外交部發言人昨日回應有關盧特尼克在聽證會的證詞的提問時指出，中方在美國輸華晶片問題上，立場一貫；而在本月較早時的外交部例行記者會上，發言人回應涉及黃仁勳及晶片的提問時就強調，中國科技發展依靠的是自主創新與開放合作。 編輯：羅宇光
 </p>]]></content>
@@ -185,14 +225,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882122-20261219.htm</id>
     <title>有議員被指「刷發言」　李慧琼：已作提醒惟合理重複可以理解</title>
-    <updated>2026-12-19T03:09:35.291029+00:00</updated>
+    <updated>2026-12-19T03:46:40.637833+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>有議員被指「刷發言」 李慧琼：已作提醒惟合理重複可以理解
 </p>
 <p>2026-12-19 HKT 09:49
 </p>
-<p align="center"><img alt="李慧琼表示，明年起議員提出無立法效力議案時，需要附上初步調研成果及具體倡議。" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882122_1_20261219101434.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="李慧琼表示，明年起議員提出無立法效力議案時，需要附上初步調研成果及具體倡議。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882122_1_20261219101434.jpg&q=75"/>
 </p>
 <p>李慧琼表示，明年起議員提出無立法效力議案時，需要附上初步調研成果及具體倡議。
 </p>
@@ -205,14 +245,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882120-20261219.htm</id>
     <title>天文台料今晚市區最低氣溫13度　多區寒冷氣溫再低兩三度</title>
-    <updated>2026-12-19T03:09:35.291029+00:00</updated>
+    <updated>2026-12-19T03:46:40.637833+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>天文台料今晚市區最低氣溫13度 多區寒冷氣溫再低兩三度
 </p>
 <p>2026-12-19 HKT 09:03
 </p>
-<p align="center"><img alt="天文台預料冷鋒會在今日橫過沿岸地區，一道雲雨帶正覆蓋華南。（港台圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882120_1_20261219095438.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="天文台預料冷鋒會在今日橫過沿岸地區，一道雲雨帶正覆蓋華南。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882120_1_20261219095438.jpg&q=75"/>
 </p>
 <p>天文台預料冷鋒會在今日橫過沿岸地區，一道雲雨帶正覆蓋華南。（港台圖片）
 </p>
@@ -225,14 +265,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882118-20261219.htm</id>
     <title>東壩破邊洲段聖誕節起引入預約懲罰機制　黎堅明冀減少爽約</title>
-    <updated>2026-12-19T03:09:35.291029+00:00</updated>
+    <updated>2026-12-19T03:46:40.637833+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>東壩破邊洲段聖誕節起引入預約懲罰機制 黎堅明冀減少爽約
 </p>
 <p>2026-12-19 HKT 08:55
 </p>
-<p align="center"><img alt="西貢東壩破邊洲段今年九月起，實施首階段預約制。（漁護署社交網頁圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882118_1_20261219091004.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="西貢東壩破邊洲段今年九月起，實施首階段預約制。（漁護署社交網頁圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882118_1_20261219091004.jpg&q=75"/>
 </p>
 <p>西貢東壩破邊洲段今年九月起，實施首階段預約制。（漁護署社交網頁圖片）
 </p>
@@ -711,14 +751,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882088-20261218.htm</id>
     <title>國常會：加強財政資源及預算統籌　做好地震災區抗震救災工作</title>
-    <updated>2026-12-19T03:09:35.291029+00:00</updated>
+    <updated>2026-12-19T03:46:40.637833+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>國常會：加強財政資源及預算統籌 做好地震災區抗震救災工作
 </p>
 <p>2026-12-18 HKT 21:38
 </p>
-<p align="center"><img alt="李強主持召開國務院常務會議。會議指出，要加強國家重大戰略任務及基本民生財力保障，健全政府債務管理機制。（新華社資料圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882088_1_20261219094431.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img alt="李強主持召開國務院常務會議。會議指出，要加強國家重大戰略任務及基本民生財力保障，健全政府債務管理機制。（新華社資料圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882088_1_20261219094431.jpg&q=75"/>
 </p>
 <p>李強主持召開國務院常務會議。會議指出，要加強國家重大戰略任務及基本民生財力保障，健全政府債務管理機制。（新華社資料圖片）
 </p>
@@ -935,39 +975,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882077-20261218.htm"/>
     <summary>基層醫療署本月30日起，在地區康健中心推出「長者健齡服務」，65至69歲長者及衞生署長者健康中心會員，支付80元就可以接受認知、行動、泌尿問題及心理等方面的初步篩查及評估，計劃首年提供12萬個名額。 編輯：梁家奇</summary>
     <published>2026-12-18T19:48:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882072-20261218.htm</id>
-    <title>【重溫】2026年12月18日新聞天地</title>
-    <updated>2026-12-18T11:44:00+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
-</p>
-<p>2026-12-18 HKT 19:44
-</p>
-<p>詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882072-20261218.htm"/>
-    <summary>詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。</summary>
-    <published>2026-12-18T19:44:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882074-20261218.htm</id>
-    <title>在岸人民幣兌美元高收近百點子</title>
-    <updated>2026-12-18T16:20:40.874222+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>2026-12-18 HKT 19:39
-</p>
-<p align="center"><img alt="在岸人民幣收報6.70269元兌1美元，較昨日收市價升96點子。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882074_1_20261218193333.jpg&q=75"/>
-</p>
-<p>在岸人民幣收報6.70269元兌1美元，較昨日收市價升96點子。（港台圖片）
-</p>
-<p>在岸人民幣收市報6.70269元兌1美元，較昨日收市價升約96點子，中間價升至6.706元兌1美元，再度轉為較市場預測偏弱45點子。 有市場人士指，美元指數在亞洲時段高位反覆，預料人民幣短期或進入整固格局，但相信調整空間有限。 編輯：宋家樑
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882074-20261218.htm"/>
-    <summary>在岸人民幣收市報6.70269元兌1美元，較昨日收市價升約96點子，中間價升至6.706元兌1美元，再度轉為較市場預測偏弱45點子。 有市場人士指，美元指數在亞洲時段高位反覆，預料人民幣短期或進入整固格局，但相信調整空間有限。 編輯：宋家樑</summary>
-    <published>2026-12-18T19:39:00+08:00</published>
   </entry>
 </feed>

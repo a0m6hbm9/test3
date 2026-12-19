@@ -158,6 +158,14 @@ The parents of James Corlett, who died on a night out, are calling for young men
 
 
 ---
+### Japan approves major defence spending boost in response to 'strong sense of crisis'
+
+*2026-12-19 03:10*
+
+The plan said China was Japan's "greatest strategic challenge", prompting Beijing to accuse Tokyo of threatening regional peace.
+
+
+---
 ### I make unsettling, spiky outfits out of the tools I used as a child labourer
 
 *2026-12-19 01:13*
@@ -179,14 +187,6 @@ Chris Brain was convicted of rape and indecent assaults against 11 women in his 
 *2026-12-18 14:21*
 
 The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.
-
-
----
-### Fresh talks on future of Chagos Islands set for new year
-
-*2026-12-18 19:50*
-
-Officials from the UK and Mauritius met this week as they seek to find a "diplomatic solution".
 
 
 ---

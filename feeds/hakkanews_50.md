@@ -2,7 +2,7 @@
 
 *2026-12-19 09:04｜李台源*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-0-2.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-0-2.webp&q=75"></div>
 
 文／邱秀坊，幼兒園、國中、高中支援老師摎客語薪傳師，屏東客家人，這下歇板橋，感謝新楊平邱鴻春先生指導客語寫作（南四縣腔）
 
@@ -46,7 +46,7 @@
 
 *2026-12-19 04:00｜MyGoPen事實查證網站*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797612500916.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1797612500916.webp&q=75"></div>
 
 編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
 
@@ -56,11 +56,11 @@
 
 （3）終止契約、通報失聯及遞補是不同程序。不能把遞補等待期解讀成雇主不能解約。
 
-<div align="center"><img src="https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkRpeFBiN68B3Zopofz7DBPNZLwO_rQCMuqvavV0p_xhZVJ0Qe3RGgkMl-wdB3IFp4DdDSkOj5uR7zRG5ShyphenhyphenT695C7QWpJYHUNypkl1V5up84EvDoH8xj0vAKBeJeVoFBom-mVi3blYB31fYH9hqG46XbMKA18o8vdoT1odLAViC7-YgBaoqckFLH5S7Q/s1600/social-cover-1797612500916.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjkRpeFBiN68B3Zopofz7DBPNZLwO_rQCMuqvavV0p_xhZVJ0Qe3RGgkMl-wdB3IFp4DdDSkOj5uR7zRG5ShyphenhyphenT695C7QWpJYHUNypkl1V5up84EvDoH8xj0vAKBeJeVoFBom-mVi3blYB31fYH9hqG46XbMKA18o8vdoT1odLAViC7-YgBaoqckFLH5S7Q%2Fs1600%2Fsocial-cover-1797612500916.png&q=75"></div>
 
 移工失聯不算曠職也不能解約，反觀本國勞工三天就被炒！勞動部這樣規定合理嗎？ #勞動部 #洪申翰 #移工 #勞基法 #勞工權益 #台灣新聞 #時事 #熱門話題 #社會新聞 #職場
 
-<div align="center"><img src="https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYPvdwqgK6EuqGqNZKs8xbJdrY4i1kH6nTnxT_YIbC8zUgyIsyNJ8nv2hcG890JsGyuLOoB2tOoD6NvPr9B497ZWRLJ6HOZ9ufsW0p8gYV8kumhOHtX-E8a5EDH5rSpT_-DvQsaFVvBrf02ysS1q9bKoYFFPtYMl-xDGWZ53sG5sMuf80We9lYHLj92Ss/s1600/%E6%88%AA%E5%9C%96%202026-12-19%20%E5%87%8C%E6%99%A812.33.30-stamped.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjYPvdwqgK6EuqGqNZKs8xbJdrY4i1kH6nTnxT_YIbC8zUgyIsyNJ8nv2hcG890JsGyuLOoB2tOoD6NvPr9B497ZWRLJ6HOZ9ufsW0p8gYV8kumhOHtX-E8a5EDH5rSpT_-DvQsaFVvBrf02ysS1q9bKoYFFPtYMl-xDGWZ53sG5sMuf80We9lYHLj92Ss%2Fs1600%2F%E6%88%AA%E5%9C%96%2B2026-12-19%2B%E5%87%8C%E6%99%A812.33.30-stamped.png&q=75"></div>
 
 網傳社群圖卡以勞動部長洪申翰的照片搭配文字，稱「移工失聯不能解除契約」，並把「失聯不算是曠職」歸為洪申翰的發言。
 
@@ -70,7 +70,7 @@
 
 （2） 家事移工： 家庭看護工、家庭幫傭不適用《勞基法》。勞動部指出，依家事類勞動契約約定，若無正當理由連續曠職三日以上，雇主得不經預告提前終止。個案仍須核對契約與缺勤事實，不能只憑暫時聯絡不上就認定已符合要件。
 
-<div align="center"><img src="https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgz14ay02TMLClNo5ThWIMXXG880bnmOMwJI160W5Pamsld6YXhMh82meHYl-KiiqWCf2BwxoBchSE4fDM4fx4w-TId81zJ-QVSIxKGKZhMJZ-gX_nqbqBHF5ahdpd4pl_O5g3EuB07snOcfFdPkztJrU-OlEN_KN9eGnQ3O-oZmKoWc3AF4J0R9qwk3Dw/s1600/%E9%99%84%E5%9C%96_-%E9%87%8D%E8%A6%81%E6%BE%84%E6%B8%85%E5%85%AC%E5%91%8A-%E7%B6%B2%E5%82%B3-%E7%A7%BB%E5%B7%A5%E5%A4%B1%E8%81%AF%E9%9B%87%E4%B8%BB%E4%B8%8D%E8%83%BD%E8%A7%A3%E9%99%A4%E5%A5%91%E7%B4%84-%E5%8B%9E%E5%8B%95%E9%83%A8%E5%9A%B4%E6%AD%A3%E6%BE%84%E6%B8%85-%E6%AD%A4%E7%82%BA%E9%8C%AF%E8%AA%A4%E8%A8%8A%E6%81%AF-%E9%9B%87%E4%B8%BB%E4%BE%9D%E6%B3%95%E5%8F%AF%E7%B5%82%E6%AD%A2%E5%8B%9E%E5%8B%95%E5%A5%91%E7%B4%84.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgz14ay02TMLClNo5ThWIMXXG880bnmOMwJI160W5Pamsld6YXhMh82meHYl-KiiqWCf2BwxoBchSE4fDM4fx4w-TId81zJ-QVSIxKGKZhMJZ-gX_nqbqBHF5ahdpd4pl_O5g3EuB07snOcfFdPkztJrU-OlEN_KN9eGnQ3O-oZmKoWc3AF4J0R9qwk3Dw%2Fs1600%2F%E9%99%84%E5%9C%96_-%E9%87%8D%E8%A6%81%E6%BE%84%E6%B8%85%E5%85%AC%E5%91%8A-%E7%B6%B2%E5%82%B3-%E7%A7%BB%E5%B7%A5%E5%A4%B1%E8%81%AF%E9%9B%87%E4%B8%BB%E4%B8%8D%E8%83%BD%E8%A7%A3%E9%99%A4%E5%A5%91%E7%B4%84-%E5%8B%9E%E5%8B%95%E9%83%A8%E5%9A%B4%E6%AD%A3%E6%BE%84%E6%B8%85-%E6%AD%A4%E7%82%BA%E9%8C%AF%E8%AA%A4%E8%A8%8A%E6%81%AF-%E9%9B%87%E4%B8%BB%E4%BE%9D%E6%B3%95%E5%8F%AF%E7%B5%82%E6%AD%A2%E5%8B%9E%E5%8B%95%E5%A5%91%E7%B4%84.png&q=75"></div>
 
 依 《就業服務法》第 56 條、第 73 條 與 勞動力發展署說明 ，移工在應工作日連續曠職三日且失去聯繫，雇主應自符合要件的次日起三日內依法書面通報，聘僱許可則由主管機關依法處理。這是行政程序，不等於勞動契約自動終止。
 
@@ -90,19 +90,19 @@
 
 *2026-12-18 18:42｜更新：2026-12-18 18:48｜李台源*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-twqr-1.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-twqr-1.webp&q=75"></div>
 
 【李台源／綜合報導】客家委員會自去年推出「客家幣」，成為首個導入TWQR金流平台的政府機關，客委會主委古秀妃今（18）天在台北世貿一館出席「FinTech Taipei 2026台北金融科技展」時表示，客家幣透過數位金融串聯全台客語友善店家，讓民眾在消費過程中自然地以客語與店家交流，將數位支付、地方經濟與客家文化緊密結合。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-28-1-8.webp?w=800&ssl=1&quality=75" alt="17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-8.webp&q=75" alt="17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
 
 客家幣導入TWQR金流平台後，店家只須與一家金融機構合作，即可透過TWQR整合收款，無須設置多組QR Code，消費款項也能快速入帳；行政機關則可透過平台完成核銷，減少人工審核負擔。民眾也能透過整合支付工具完成付款，兼顧便利性與資訊安全。
 
 古秀妃並感謝財金公司、中央銀行、數位發展部及各金融機構共同合作。她表示，去年推出的客家幣1.0，總消費金額達1.88億元，占2億元發行額度逾九成，並帶動約4億多元的經濟效益；民眾及店家使用滿意度也達九成以上，顯示政策獲得良好回響。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-1-0.webp?w=800&ssl=1&quality=75" alt="FinTech Taipei 2026台北金融科技展客家幣數位券展區。客家委員會提供"></div><p align="center"><em>FinTech Taipei 2026台北金融科技展客家幣數位券展區。客家委員會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-1-0.webp&q=75" alt="FinTech Taipei 2026台北金融科技展客家幣數位券展區。客家委員會提供"></div><p align="center"><em>FinTech Taipei 2026台北金融科技展客家幣數位券展區。客家委員會提供</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-5.webp?w=800&ssl=1&quality=75" alt="客委會表示，客家幣可讓每一次消費互動都成為練習客語的機會。客家委員會提供"></div><p align="center"><em>客委會表示，客家幣可讓每一次消費互動都成為練習客語的機會。客家委員會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-5.webp&q=75" alt="客委會表示，客家幣可讓每一次消費互動都成為練習客語的機會。客家委員會提供"></div><p align="center"><em>客委會表示，客家幣可讓每一次消費互動都成為練習客語的機會。客家委員會提供</em></p>
 
 古秀妃說，客家幣2.0已於今年12月啟用，鑑於客家幣推動成效良好，且民眾使用意願高，未來將規劃客家幣3.0，朝長期推動方向努力，持續促進地方經濟發展、客語使用及數位支付工具普及。
 
@@ -116,21 +116,21 @@
 
 *2026-12-18 17:44｜洪藝晅*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-file-1797587076.webp?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-file-1797587076.webp&q=75"></div>
 
 【生活中心／綜合報導】 迎接2027新年的到來，想嗨多晚、就嗨多晚！台北捷運宣布，自 2026年12月31日6時至2027年1月1日24時「連續42小時不收班」（小碧潭支線及新北投支線除外） ；松山新店線續推搭車優惠，2027年1月1日0時至2027年1月1日6時，從南京三民站、台北小巨蛋站持電子票證進站搭車，當趟車資免費。
 
 為了加速跨年疏運人流，北捷表示，鄰近跨年晚會的市政府站及國父紀念館站，全面啟用閘門LED通行識別指示燈，改以更直覺的綠、紅燈號顯示票卡感應，加速旅客通行。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-a4eaa49f-54b0-46b4-ad91-13eb34c1388e.webp?w=800&ssl=1&quality=45" alt="台北捷運宣布，自2026年12月31日6時至2027年1月1日24時「連續42小時不收班」。台北捷運 提供"></div><p align="center"><em>台北捷運宣布，自2026年12月31日6時至2027年1月1日24時「連續42小時不收班」。台北捷運 提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-a4eaa49f-54b0-46b4-ad91-13eb34c1388e.webp&q=75" alt="台北捷運宣布，自2026年12月31日6時至2027年1月1日24時「連續42小時不收班」。台北捷運 提供"></div><p align="center"><em>台北捷運宣布，自2026年12月31日6時至2027年1月1日24時「連續42小時不收班」。台北捷運 提供</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=800&ssl=1&quality=75" alt="捷運國父紀念館站閘門「LED通行識別指示燈」全數啟用。台北捷運提供"></div><p align="center"><em>捷運國父紀念館站閘門「LED通行識別指示燈」全數啟用。台北捷運提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-led-1.webp&q=75" alt="捷運國父紀念館站閘門「LED通行識別指示燈」全數啟用。台北捷運提供"></div><p align="center"><em>捷運國父紀念館站閘門「LED通行識別指示燈」全數啟用。台北捷運提供</em></p>
 
 根據以往跨年散場的經驗，淡水信義線及板南線等候進站時間較長，北捷強調，與其排隊等進站，不如步行搭綠線，多走幾分鐘，不只享免費搭乘優惠，還能減少排隊等候時間。
 
 2027年1月1日0時至2027年1月1日6時，持電子票證從南京三民站、台北小巨蛋站直接刷票進站乘車，享有不限站數、當趟車資免費優惠措施；使用單程票者，可至南京三民站或臺北小巨蛋站自動售票機前的專屬服務櫃檯，領取單程票免費搭乘。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-0e609097-ac3b-4aac-b090-72c21d2a0c5d.webp?w=800&ssl=1&quality=50" alt="根據以往跨年散場的經驗，淡水信義線及板南線等候進站時間較長，北捷強調，與其排隊等進站，不如步行搭綠線，多走幾分鐘，不只享免費搭乘優惠，還能減少排隊等候時間。台北捷運 提供"></div><p align="center"><em>根據以往跨年散場的經驗，淡水信義線及板南線等候進站時間較長，北捷強調，與其排隊等進站，不如步行搭綠線，多走幾分鐘，不只享免費搭乘優惠，還能減少排隊等候時間。台北捷運 提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-0e609097-ac3b-4aac-b090-72c21d2a0c5d.webp&q=70" alt="根據以往跨年散場的經驗，淡水信義線及板南線等候進站時間較長，北捷強調，與其排隊等進站，不如步行搭綠線，多走幾分鐘，不只享免費搭乘優惠，還能減少排隊等候時間。台北捷運 提供"></div><p align="center"><em>根據以往跨年散場的經驗，淡水信義線及板南線等候進站時間較長，北捷強調，與其排隊等進站，不如步行搭綠線，多走幾分鐘，不只享免費搭乘優惠，還能減少排隊等候時間。台北捷運 提供</em></p>
 
 跨年當天全線車站將備有維安裝備，包括圓盾、防禦鋼叉、防禦木棍、護目鏡、面罩、防割手套等均整備就緒，重點車站指揮中心另增配伏暴魔束帶；同時加強警消單位、軌道運輸同業、聯合防災中心或共構聯開單位橫向聯繫，確保重大突發事件時迅速應對。
 
@@ -146,7 +146,7 @@
 
 *2026-12-18 17:13｜更新：2026-12-18 17:42｜李台源*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-313-1.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-313-1.webp&q=75"></div>
 
 【李台源／綜合報導】九合一大選後共有8席區域 立委 因當選縣市長而須補選， 中央選舉委員會 今天會議討論通過，第11屆立法委員缺額補選投票日期，定於明年年3月13日（星期六）舉行投票。
 
@@ -170,7 +170,7 @@
 
 北市跨年晚會分3階段交管 活動周邊首度全面禁菸 【黎西荃／新竹竹北海陸腔】台北市交通局舉辦「2027台北最HIGH新年城」交通管制、禁菸區等宣導記者會，北市府今天提醒，因應舞台搭建與拆除，將自25日下午1時至116年1月2日中午12時全線封閉市府路、新仁愛路。 台北市交通局表示，信義區周邊則在31日晚間7時起3階段交管...
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-68d7501c019797aa741914030aeb0e0f.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-68d7501c019797aa741914030aeb0e0f.webp&q=75"></div>
 
 【黎西荃／新竹竹北海陸腔】台北市交通局舉辦「2027台北最HIGH新年城」交通管制、禁菸區等宣導記者會，北市府今天提醒，因應舞台搭建與拆除，將自25日下午1時至116年1月2日中午12時全線封閉市府路、新仁愛路。 台北市交通局表示，信義區周邊則在31日晚間7時起3階段交管，路邊汽機車停車格下午5時起禁止停車。考量跨年人潮眾多，管制區內禁騎自行車，下午5時起信義計畫區周邊43個YouBike站暫停營運，晚間7時起擴大至69個站，可利用龍門廣場、捷運大安站2號出口等站點借還車。 另配合無菸城市政策，31日下午2時至凌晨1時，在逸仙路及特1號道路以東、松智路以西、松高路以南、松壽路以北區域實施禁菸管制。（中央社）
 
@@ -196,7 +196,7 @@ NCC委員設置7儕，行政院過去2擺提名NCC委員名單都無得著立法
 
 行憲紀念日、元旦國定假日 勞工出勤工資應加倍 【羅盛滿／新竹竹東海陸腔】勞動部今天表示，25日「行憲紀念日」及明年1月1日「中華民國開國紀念日」都是國定假日，勞工應休假、雇主也應照給工資，若徵得勞工同意出勤，工資應加倍發給。（中央社） 台灣棒球名人堂新增2候選人 高英傑、呂明賜入列 台灣棒球名人堂昨天召開...
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-a9b4e313436aaac72e9246867a7c78f3.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-a9b4e313436aaac72e9246867a7c78f3.webp&q=75"></div>
 
 【羅盛滿／新竹竹東海陸腔】勞動部今天表示，25日「行憲紀念日」及明年1月1日「中華民國開國紀念日」都是國定假日，勞工應休假、雇主也應照給工資，若徵得勞工同意出勤，工資應加倍發給。（中央社）
 
@@ -220,7 +220,7 @@ NCC委員設置7儕，行政院過去2擺提名NCC委員名單都無得著立法
 
 *2026-12-18 15:47｜李台源*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-1-6.webp?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-1-6.webp&q=75"></div>
 
 【生活中心／綜合報導】買房族注意！中央銀行第4季理監事會決議升息半碼，符合市場預期，重貼現率2.125%為金融海嘯2008 年12月以來最高水準。不過央行同一時間也宣布，房市管制有4大鬆綁，包含刪除自然人第2戶購屋貸款的貸款成數上限規定，調整高價住宅認定標準等。
 
@@ -228,7 +228,7 @@ NCC委員設置7儕，行政院過去2擺提名NCC委員名單都無得著立法
 
 央行重貼現率、擔保放款融通利率及短期融通利率各調升0.125個百分點，分別由年息2%、2.375%及4.25%調整為2.125%、2.5%及4.375%，自今年12月18日起實施。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2025/04/2025-04-09-errrrr-1462.webp?w=800&ssl=1&quality=75" alt="中央銀行第4季理監事會決議升息半碼，符合市場預期，重貼現率2.125%為金融海嘯以來最高水準。洪藝晅攝（資料照）"></div><p align="center"><em>中央銀行第4季理監事會決議升息半碼，符合市場預期，重貼現率2.125%為金融海嘯以來最高水準。洪藝晅攝（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F04%2F2025-04-09-errrrr-1462.webp&q=75" alt="中央銀行第4季理監事會決議升息半碼，符合市場預期，重貼現率2.125%為金融海嘯以來最高水準。洪藝晅攝（資料照）"></div><p align="center"><em>中央銀行第4季理監事會決議升息半碼，符合市場預期，重貼現率2.125%為金融海嘯以來最高水準。洪藝晅攝（資料照）</em></p>
 
 房市方面，央行今年9月第二度放寬自然人第2戶購屋貸款的貸款成數上限，並刪除購地貸款一定期間動工興建規定以來，銀行持續強化不動產授信風險控管，信用資源過度流向不動產市場情形持續改善，10月底全體銀行不動產貸款占總放款比率（不動產貸款集中度）由9月底的34.02%降至33.73%，已較2024年6月底的近期高點37.61%下降3.88個百分點，並降至2006年4月以來低點。
 
@@ -252,7 +252,7 @@ NCC委員設置7儕，行政院過去2擺提名NCC委員名單都無得著立法
 
 桃園敬老愛心卡 116年起每月增200點農會消費補助 【羅盛滿／新竹竹東海陸腔】桃園市長張善政今天表示，桃園自明年元旦起擴大敬老愛心卡服務，新增每月200點農會消費補助，每點可折抵新台幣1元；農會消費點數限當月使用，購買後僅限換貨，不得退點或現金。 張善政上午出席「桃園好農迎新年．敬老愛心卡好康大集合記者會」時表示，桃...
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-10adf8fc50fbdfcb6c8edbbf3ea739b7.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-10adf8fc50fbdfcb6c8edbbf3ea739b7.webp&q=75"></div>
 
 【羅盛滿／新竹竹東海陸腔】桃園市長張善政今天表示，桃園自明年元旦起擴大敬老愛心卡服務，新增每月200點農會消費補助，每點可折抵新台幣1元；農會消費點數限當月使用，購買後僅限換貨，不得退點或現金。
 
@@ -286,7 +286,7 @@ NCC委員設置7儕，行政院過去2擺提名NCC委員名單都無得著立法
 
 本土劇團、繪本金門話多元創作 盼保留在地故事及語言 【鍾惠欣／桃園龍潭四縣腔】金門本土劇團「鱟劇團」民國99年成立，來自各行各業的金門人至今仍籌備在地故事，如述說金門僑鄉與戰地歷史的「金門夢1960」、改編金門歷史人物蔡復一傳說的「七隻白鶴的故事」等，不定期在金門校園、演藝場館演出。 團長李閩峰表示，最初劇團成立目的是...
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-e685e67710681c2a7a7e9918d78b4abe.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-e685e67710681c2a7a7e9918d78b4abe.webp&q=75"></div>
 
 【鍾惠欣／桃園龍潭四縣腔】金門本土劇團「鱟劇團」民國99年成立，來自各行各業的金門人至今仍籌備在地故事，如述說金門僑鄉與戰地歷史的「金門夢1960」、改編金門歷史人物蔡復一傳說的「七隻白鶴的故事」等，不定期在金門校園、演藝場館演出。
 
@@ -712,7 +712,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-18 10:20｜更新：2026-12-18 10:23｜李台源*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-file-1797560580.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-file-1797560580.webp&q=75"></div>
 
 【生活中心／綜合報導】東北季風今（18）天稍減弱，各地氣溫回升，明天鋒面接近，北部、東半部地區及恆春半島有局部短暫陣雨，其他地區有零星短暫陣雨。氣象專家吳德榮表示，明晚起鋒面挾水氣通過，20日至22日清晨受首波大陸冷氣團影響，苗栗以北平地最低氣溫將降至8度以下。
 
@@ -736,7 +736,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-18 04:00｜MyGoPen事實查證網站*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797515428952.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1797515428952.webp&q=75"></div>
 
 編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
 
@@ -744,15 +744,15 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 （2）移民署桃園市服務站受理居留與延期業務，近期申辦的印籍人士主要是白領專業人員及學生，傳言也未提出可核對的人數依據。
 
-<div align="center"><img src="https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEislZHIFtBIPMVNGFqG3CC84EcZMKKCrLKBQrbosiAm4w4fP1RwQCE2Lwx0K4XPU77J57Rj-p-5YxmtHTkbso7CVgG-NLobWbylt4eGNR4kucYyI3F1QAfPHuiTUnCo71BROj2raT46-XD2WHFgu5DWFdXnxTfxh7TWEbdDmFR6j2xwdR4aVJsKy2Okj5g/s1600/social-cover-1797515428952.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEislZHIFtBIPMVNGFqG3CC84EcZMKKCrLKBQrbosiAm4w4fP1RwQCE2Lwx0K4XPU77J57Rj-p-5YxmtHTkbso7CVgG-NLobWbylt4eGNR4kucYyI3F1QAfPHuiTUnCo71BROj2raT46-XD2WHFgu5DWFdXnxTfxh7TWEbdDmFR6j2xwdR4aVJsKy2Okj5g%2Fs1600%2Fsocial-cover-1797515428952.png&q=75"></div>
 
 長榮航空 12 月開啟印度直航，桃園移民署天天擠滿辦簽證的印度人，政府已經偷偷開放印度移工卻蓋牌不講！
 
 勞動部才剛喊「沒進度」，桃園移民署卻被直擊天天擠滿排隊辦簽證的印度人？🤯 有人踢爆疑似拿學生簽證進產學專班，變相來台全職打工！雖然在地業者緩頰說大多是商務客和竹科工程師，但政府資訊總是蓋牌不透明，難怪大家對治安憂心忡忡、根本不買單！ 這波操作你怎麼看？留言區說說你的想法👇 #印度移工 #勞動部 #移民署 #台灣時事 #政治新聞 #社會議題
 
-<div align="center"><img src="https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKrh_DiV0YiSHwZ9DbnYhC1xF0MxUoJraNYpMTCOFtmScwtM7hyphenhyphenJGbjLFkz5yY6Xd3n-5ycjTeVLPIPWJsVfY2Vn3GfOk3L7MvOdjQlR8-esM5tq6JOJO_miFqiJjEsqQJQZUX6lSfgjZZH6U6g6W7z8ekeaemF-VboJSnwXmK5yaLpLzerHLFwu4qYbU/s1600/%E6%88%AA%E5%9C%96%202026-12-17%20%E6%99%9A%E4%B8%8A7.06.54-stamped.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhKrh_DiV0YiSHwZ9DbnYhC1xF0MxUoJraNYpMTCOFtmScwtM7hyphenhyphenJGbjLFkz5yY6Xd3n-5ycjTeVLPIPWJsVfY2Vn3GfOk3L7MvOdjQlR8-esM5tq6JOJO_miFqiJjEsqQJQZUX6lSfgjZZH6U6g6W7z8ekeaemF-VboJSnwXmK5yaLpLzerHLFwu4qYbU%2Fs1600%2F%E6%88%AA%E5%9C%96%2B2026-12-17%2B%E6%99%9A%E4%B8%8A7.06.54-stamped.png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVb1NZNV9zX3dTgh-OcZmkc5ogQrGjDDISNxAi1xBVNP3nUVu38tkT-uNft7ByeWTgNf82pwXiFjQa-1uzW7qNkiDosg3w_sSkBwtCLa5J3_2gX2DejSgX6_ZG5n4s5sXJGW7b-NsXLmkQMu508OD0B9Nc7HF0eEZqUhip52Rm2x3bMeYvEK5eYGcAbGY/s1600/%E6%88%AA%E5%9C%96%202026-12-17%20%E6%99%9A%E4%B8%8A9.18.07-stamped.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhVb1NZNV9zX3dTgh-OcZmkc5ogQrGjDDISNxAi1xBVNP3nUVu38tkT-uNft7ByeWTgNf82pwXiFjQa-1uzW7qNkiDosg3w_sSkBwtCLa5J3_2gX2DejSgX6_ZG5n4s5sXJGW7b-NsXLmkQMu508OD0B9Nc7HF0eEZqUhip52Rm2x3bMeYvEK5eYGcAbGY%2Fs1600%2F%E6%88%AA%E5%9C%96%2B2026-12-17%2B%E6%99%9A%E4%B8%8A9.18.07-stamped.png&q=75"></div>
 
 依 長榮航空 2026 年 12 月 1 日的開航公告 ，桃園至德里每週提供 5 班直飛服務，服務商務、觀光及轉機旅客。長榮也說明，旅客可經桃園轉往北美或澳洲。通航資訊能證實航線開通，無法據此判定個別旅客來台的身分或目的，也不是勞動部開放移工來源國的公告。
 
@@ -782,7 +782,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-17 19:47｜簡琬真*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-2-2.webp?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-2-2.webp&q=75"></div>
 
 【生活中心／綜合報導】非客庄學校也能站上客語最高舞台！新北市今年有2校斬獲全國中小學客家藝文競賽一冠一亞成績，包含私立林口啟文幼兒園奪下客語戲劇類幼兒園組全國第1名、五股區成州國小獲客語戲劇類國小高年級組第2名。其中，啟文幼兒園園長陳鳳珠將獎項歸功於師生的長期努力，指導老師吳權芸今（17）天也謙虛地說，不敢居功，很感謝園長及師生辛勤付出及家長支持。
 
@@ -790,13 +790,13 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 新北市政府表示，新北學校非傳統客庄，學生日常接觸客語的環境有限，仍能站上全國決賽舞台，並與苗栗、桃園、屏東、花蓮等客家文化深厚地區隊伍同場競技，奪下一冠一亞佳績，更顯難能可貴。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-20261.webp?w=800&ssl=1&quality=75" alt="新北客語扎根有成2026全國客家藝文競賽傳捷報，新北市私立林口啟文幼兒園勇奪「客語戲劇類幼兒園組全國第1名」。新北市政府提供"></div><p align="center"><em>新北客語扎根有成2026全國客家藝文競賽傳捷報，新北市私立林口啟文幼兒園勇奪「客語戲劇類幼兒園組全國第1名」。新北市政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-20261.webp&q=75" alt="新北客語扎根有成2026全國客家藝文競賽傳捷報，新北市私立林口啟文幼兒園勇奪「客語戲劇類幼兒園組全國第1名」。新北市政府提供"></div><p align="center"><em>新北客語扎根有成2026全國客家藝文競賽傳捷報，新北市私立林口啟文幼兒園勇奪「客語戲劇類幼兒園組全國第1名」。新北市政府提供</em></p>
 
 兒園組全國冠軍的林口啟文幼兒園長年深耕客語教育，每年選拔並培訓大班幼兒代表參賽，多次代表新北晉級全國總決賽。
 
 啟文幼兒園創辦人兼園長陳鳳珠說，園所自2016年起申請客家事務局補助，已連續10年辦理客語教學，2018年起成為幼幼客語認證場所；本次參賽11名幼兒中僅2名具客家背景，其餘9名皆非客籍，孩子的客語能力主要來自老師長期陪伴與生活化教學，從日常對話、遊戲到表演練習，逐步建立開口說客語的自信。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-file-1797498929.webp?w=800&ssl=1&quality=75" alt="勇奪幼兒園組全國冠軍的林口啟文幼兒園長年深耕客語教育。新北市政府提供"></div><p align="center"><em>勇奪幼兒園組全國冠軍的林口啟文幼兒園長年深耕客語教育。新北市政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-file-1797498929.webp&q=75" alt="勇奪幼兒園組全國冠軍的林口啟文幼兒園長年深耕客語教育。新北市政府提供"></div><p align="center"><em>勇奪幼兒園組全國冠軍的林口啟文幼兒園長年深耕客語教育。新北市政府提供</em></p>
 
 啟文幼兒園以「時髦阿婆當古琢」作品為題抱回組別冠軍，傳達阿婆不老派、客家文化不退流行，結合交通安全、公園生活及客家歌舞等情節，並運用《十八姑娘一朵花》等熟悉旋律，由客語薪傳師吳權芸指導山歌及客家小調，最後以傳統客家山歌收尾，象徵客語文化代代傳承，獲評審高度讚賞。
 
@@ -806,19 +806,19 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 吳權芸也分享教學秘訣，每次上課還會帶水果到教室，讓小朋友中間有休息時間以增加專注力，並須時常以大聲、活潑地方式教學。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-1-2.webp?w=800&ssl=1&quality=60" alt="全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠"></div><p align="center"><em>全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-2.webp&q=65" alt="全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠"></div><p align="center"><em>全國86隊角逐客家藝文競賽總決賽 苗栗縣23隊獲獎居冠</em></p>
 
 同樣是來自新北市的五股區成州國小，於2023年轉型為新北第6座哈客館據點，提供學生客語學習、藝文研習及交流空間，連續兩年以非傳統客庄學校之姿晉級全國總決賽，今年摘下亞軍。
 
 對此，成州國小表示，孩子完成的不只是一場演出，更用自己的方式「讓語言被聽見、讓文化繼續傳承」。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-2026.webp?w=800&ssl=1&quality=75" alt="新北客語扎根有成2026全國客家藝文競賽傳捷報，新北市五股區成州國小榮獲「客語戲劇類」高年級組亞軍。新北市政府提供"></div><p align="center"><em>新北客語扎根有成2026全國客家藝文競賽傳捷報，新北市五股區成州國小榮獲「客語戲劇類」高年級組亞軍。新北市政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-2026.webp&q=75" alt="新北客語扎根有成2026全國客家藝文競賽傳捷報，新北市五股區成州國小榮獲「客語戲劇類」高年級組亞軍。新北市政府提供"></div><p align="center"><em>新北客語扎根有成2026全國客家藝文競賽傳捷報，新北市五股區成州國小榮獲「客語戲劇類」高年級組亞軍。新北市政府提供</em></p>
 
 新北市政府客家事務局局長劉冠吟表示，此次獲獎不只是孩子的舞台表現受到肯定，更代表客語教育從小扎根、逐步開花結果；客家局今年度共補助55所幼兒園，創近3年新高，並由客語薪傳師入園授課，透過客語故事、童謠教唱、日常對話、闖關及手作DIY等方式，讓孩子在遊戲中自然使用客語。
 
 「孩子願意開口說，就是語言傳承最重要的第一步。」劉冠吟指出，自2019年起，新北補助684校推動客語相關課程，累計逾10萬人次參與，且新北並非客語通行語地區，更需要透過校園、家庭及社區共同創造使用客語的環境，此次輔導的兩校在全國舞台獲獎，證明即使身處都會區、非傳統客庄，客語同樣可以透過教育在下一代心中生根。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-file-1797498935.webp?w=800&ssl=1&quality=60" alt="新北市私立林口啟文幼兒園參賽作品以「時髦阿婆當古琢」為主題，傳達阿婆不老派。新北市政府提供"></div><p align="center"><em>新北市私立林口啟文幼兒園參賽作品以「時髦阿婆當古琢」為主題，傳達阿婆不老派。新北市政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-file-1797498935.webp&q=70" alt="新北市私立林口啟文幼兒園參賽作品以「時髦阿婆當古琢」為主題，傳達阿婆不老派。新北市政府提供"></div><p align="center"><em>新北市私立林口啟文幼兒園參賽作品以「時髦阿婆當古琢」為主題，傳達阿婆不老派。新北市政府提供</em></p>
 
 劉冠吟也預告，新北將持續推動全齡客語學習，補助範圍從幼兒園、國中小、高中職延伸至大專院校，明年度補助計畫預計明年1月起受理，凡辦理客語、客家文化教學或相關活動的學校與園所，皆可提出申請。
 
@@ -1260,17 +1260,17 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-11 17:52｜廖文琪*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-1-4.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-4.webp&q=75"></div>
 
 【生活中心／新竹報導】 新竹縣 政府今日起開放 敬老 卡、 愛心卡 「委託代買」申請，符合資格者備妥文件至戶籍所在地公所或縣府一樓聯合服務中心送件，審核通過取得專屬防偽貼紙，即可委託親友持卡至簽約合作通路採購、健保就醫時使用點數，讓長輩與身障者安全用卡，生活更為便利。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-acca.webp?w=800&ssl=1&quality=1" alt="中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝"></div><p align="center"><em>中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-acca.webp&q=75" alt="中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝"></div><p align="center"><em>中市客委會《貓頭鳥》獲多項國際大獎 再奪AACA最佳動畫國家優勝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-1-2.webp?w=800&ssl=1&quality=75" alt="台灣紅龍果登上日本小學營養午餐 茨城縣590名師生讚清甜爽口"></div><p align="center"><em>台灣紅龍果登上日本小學營養午餐 茨城縣590名師生讚清甜爽口</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-2.webp&q=75" alt="台灣紅龍果登上日本小學營養午餐 茨城縣590名師生讚清甜爽口"></div><p align="center"><em>台灣紅龍果登上日本小學營養午餐 茨城縣590名師生讚清甜爽口</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796974902.webp?w=800&ssl=1&quality=75" alt="新竹縣政府一樓聯合服務中心今起受理「委託代買」申請。新竹縣政府提供"></div><p align="center"><em>新竹縣政府一樓聯合服務中心今起受理「委託代買」申請。新竹縣政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796974902.webp&q=75" alt="新竹縣政府一樓聯合服務中心今起受理「委託代買」申請。新竹縣政府提供"></div><p align="center"><em>新竹縣政府一樓聯合服務中心今起受理「委託代買」申請。新竹縣政府提供</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796974896.webp?w=800&ssl=1&quality=75" alt="受委託人持審核通過的敬老卡、愛心卡，即可至合作商家或醫療院所消費、抵扣點數。新竹縣政府提供"></div><p align="center"><em>受委託人持審核通過的敬老卡、愛心卡，即可至合作商家或醫療院所消費、抵扣點數。新竹縣政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796974896.webp&q=75" alt="受委託人持審核通過的敬老卡、愛心卡，即可至合作商家或醫療院所消費、抵扣點數。新竹縣政府提供"></div><p align="center"><em>受委託人持審核通過的敬老卡、愛心卡，即可至合作商家或醫療院所消費、抵扣點數。新竹縣政府提供</em></p>
 
 為照顧失能或行動不便、無法親自採買的長輩與身心障礙朋友，新竹縣政府宣布敬老卡及愛心卡「委託代買機制」於今日正式開放申請；符合資格持卡人備妥相關文件，至前往戶籍所在地公所或新竹縣政府一樓聯合服務中心辦理。
 
@@ -1458,13 +1458,13 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-09 18:11｜簡琬真*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-fb.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75"></div>
 
 【生活中心／綜合報導】「坐上救護車，就是急救的開始！」最近進入中風高風險期，醫師提醒，一旦出現臉歪嘴斜、單側無力或口齒不清，應立即撥打119，把握4.5小時黃金搶救時間，而非選擇休息觀望、自駕送醫、猶豫治療等常見NG行為，逾8成溶栓患者都是靠救護車救回來的。
 
 台灣腦中風學會今（9）天舉辦衛教記者會，公布「歲末10大腦中風急性誘發因子」包括劇烈溫差、低溫、少喝水、大喜大悲、激烈爭執、熬夜趕工、聚餐溫差與飲酒、掃除搬重物、輕忽心房顫動及連假斷藥，全都是地雷。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-91011945.webp?w=800&ssl=1&quality=75" alt="台灣腦中風學會9日舉辦衛教記者會，公布「歲末10大腦中風急性誘發因子」。醫師提醒，一旦出現臉歪嘴斜、單側無力或口齒不清等症狀切勿輕忽，應立即撥打119，把握4.5小時黃金搶救時間。中央社"></div><p align="center"><em>台灣腦中風學會9日舉辦衛教記者會，公布「歲末10大腦中風急性誘發因子」。醫師提醒，一旦出現臉歪嘴斜、單側無力或口齒不清等症狀切勿輕忽，應立即撥打119，把握4.5小時黃金搶救時間。中央社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-91011945.webp&q=75" alt="台灣腦中風學會9日舉辦衛教記者會，公布「歲末10大腦中風急性誘發因子」。醫師提醒，一旦出現臉歪嘴斜、單側無力或口齒不清等症狀切勿輕忽，應立即撥打119，把握4.5小時黃金搶救時間。中央社"></div><p align="center"><em>台灣腦中風學會9日舉辦衛教記者會，公布「歲末10大腦中風急性誘發因子」。醫師提醒，一旦出現臉歪嘴斜、單側無力或口齒不清等症狀切勿輕忽，應立即撥打119，把握4.5小時黃金搶救時間。中央社</em></p>
 
 台大醫院腦中風加護病房主任湯頌君指出，心房顫動患者中風風險高出一般人3至5倍，糖尿病與高血壓近3倍、高血脂逾2倍，同樣是脆弱血管底子，但三高族群中每10人就有3人發病前渾然不覺，「很多人在倒下前，根本不知道自己早就排在危險名單上。」
 
@@ -1472,9 +1472,9 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 湯頌君提醒，最近已進入中風高風險期，「在這1、2週，全國都能感受到」，像昨天凌晨接到院內照會電話，便提到當時腦中風加護病床已滿，照會個案只能先轉到其他加護病房。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1.webp?w=800&ssl=1&quality=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div><p align="center"><em>今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-1.webp&q=75" alt="今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼"></div><p align="center"><em>今晚變天！兩波鋒面接力報到 週四北台灣明顯轉涼</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-37f2ae61708946c7425d669cedb35d10m.webp?w=800&ssl=1&quality=75" alt="2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店"></div><p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-37f2ae61708946c7425d669cedb35d10m.webp&q=75" alt="2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店"></div><p align="center"><em>2027年健康幣擴大兌換通路 有望納入旅宿業、連鎖店</em></p>
 
 對於中風患者常見的NG行為，衛生福利部雙和醫院神經內科顧問醫師陳龍指出，以下3種行為最容易耽誤搶救時機，首先是「休息觀望」，逾6成患者發作當下未認出是中風，約25%決定先休息或睡一覺。
 
@@ -1588,7 +1588,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2024-01-16 18:39｜更新：2024-01-17 17:07｜蘇佑昇*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2024/01/%E5%AE%A2%E5%B0%81%E9%9D%A2-%E8%97%8D%E7%B6%A0%E7%99%BD%E5%9B%8A%E6%8B%AC34%E5%B8%AD%E6%AC%A1-jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2-%25E8%2597%258D%25E7%25B6%25A0%25E7%2599%25BD%25E5%259B%258A%25E6%258B%25AC34%25E5%25B8%25AD%25E6%25AC%25A1-jpg.webp&q=75"></div>
 
 【蘇佑昇／綜合報導】第十六任總統副總統與第十一屆立法委員選舉結果於1月13日晚間出爐，中央選舉委員會公布，本次共選出113立委席次，分別是79位區域立委，以及34位不分區立委，其中政黨票34席不分區立委席次，分別由國民黨拿下13席、民進黨13席、台灣民眾黨8席；本次政黨票三足鼎立，其他小黨全因政黨票未過5％門檻，全軍覆沒，未取得任何席次。
 

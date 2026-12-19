@@ -188,7 +188,7 @@ FKJ 2026 yang berlangsung selama 12 hari bermula 17 hingga 28 Disember di Padang
 
 *2026-12-18 06:27｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_1272.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_1272.jpeg&q=75"></div>
 
 LIMBANG, 18 Dis: Seorang wanita antara enam individu ditahan dalam Ops Tapis Khas yang dijalankan Jabatan Siasatan Jenayah Narkotik (JSJN) Sarawak di daerah ini selama tiga hari, bermula Selasa lalu.
 
@@ -203,28 +203,6 @@ Katanya, kejayaan operasi itu hasil risikan berterusan polis serta kerjasama ora
 Beliau menegaskan polis tidak akan berkompromi dengan mana-mana pihak yang terbabit dalam kegiatan pengedaran dan pemilikan dadah, termasuk mereka yang melindungi kegiatan berkenaan.
 
 Orang ramai yang mempunyai maklumat berkaitan kegiatan dadah diminta menghubungi Ibu Pejabat Polis Daerah (IPD) Limbang di talian 085-211466 atau talian hotline 24 jam JSJN Sarawak di 017-5929211, selain menyalurkan maklumat kepada balai polis berhampiran.
-
-
----
-### Lelaki maut selepas tercampak dari pikap di Jalan Gedong
-
-*2026-12-18 03:27｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T103748.373.jpg&q=75"></div>
-
-SERIAN, 18 Dis: Seorang lelaki berusia 38 tahun maut selepas tercampak keluar dari pikap dalam kemalangan kendiri di Jalan Gedong dekat sini, hari ini.
-
-Mangsa, Mohamad Yusof Ahwan, ditemukan tidak sedarkan diri di dalam parit berhampiran lokasi kejadian selepas dipercayai tercampak keluar dari kenderaan terbabit.
-
-Menurut Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.17 pagi.
-
-“Pasukan dari Balai Bomba dan Penyelamat (BBP) Serian tiba di lokasi pada jam 7.38 pagi dengan sembilan anggota.
-
-“Mangsa dikeluarkan dari parit menggunakan pengusung sebelum diserahkan kepada petugas Kementerian Kesihatan Malaysia (KKM) untuk pemeriksaan lanjut,” kata kenyataan itu.
-
-Bagaimanapun, mangsa disahkan meninggal dunia oleh pihak KKM sebelum mayat diserahkan kepada pihak polis untuk tindakan selanjutnya.
-
-Operasi turut mendapat bantuan lima anggota polis dan dua petugas KKM.
 
 
 ---
@@ -245,6 +223,38 @@ Operasi turut mendapat bantuan lima anggota polis dan dua petugas KKM.
 另一方面，济兴善社昨晚举行药圣李时珍仙师神诞祭祀祈福仪式后，也特别安排中医义诊，为有需要的会员提供服务。
 
 陈瑞兴感谢医师陈中兴及陈铭志参与善社慈善活动，提供中医义诊服务，同时感谢中发药业集团（TH Group）赞助“脱苦宝消炎镇痛风湿膏”（NEOBUN）药贴，供义诊活动免费派发。
+
+
+---
+### Sarawak tambah zon waktu solat kepada 12 mulai 1 Januari
+
+*2026-12-18 07:48｜更新：2026-12-19 00:16｜Connie Grace*
+
+KUCHING, 18 Dis: Sarawak akan melaksanakan pembahagian 12 zon waktu solat berkuat kuasa 1 Januari 2027, berbanding sembilan zon ketika ini, bagi memastikan ketepatan waktu solat berdasarkan kedudukan geografi dan ketinggian sesuatu kawasan.
+
+Yang Dipertua Majlis Islam Sarawak (MIS), Datuk Misnu Taha berkata, ketetapan itu dibuat susulan keputusan Mesyuarat Jawatankuasa Fatwa Sarawak pada 6 Mei lalu dan Mesyuarat Majlis Islam Sarawak pada 22 September lalu.
+
+“Berdasarkan keputusan Mesyuarat Jawatankuasa Fatwa Sarawak Bilangan 46 pada 6 Mei 2026 dan Mesyuarat Majlis Islam Sarawak Bilangan 2 Tahun 2026 pada 22 September 2026, dimaklumkan bahawa zon waktu solat baharu negeri Sarawak akan berkuat kuasa pada 1 Januari 2027,” katanya ketika mengumumkan pelaksanaan zon waktu solat baharu Sarawak, di sini, hari ini.
+
+Misnu berkata, orang ramai diminta menyemak zon dan jadual waktu solat terkini bagi kawasan masing-masing menerusi laman web rasmi Jabatan Mufti Sarawak.
+
+Pengurusan masjid dan surau di seluruh Sarawak turut diminta menyebarkan maklumat mengenai perubahan itu kepada ahli kariah masing-masing, manakala penerbit bahan bercetak serta penyedia kandungan digital perlu mengemas kini jadual waktu solat selaras dengan ketetapan baharu berkenaan.
+
+Orang ramai yang memerlukan maklumat lanjut boleh menghubungi Bahagian Falak, Jabatan Mufti Sarawak menerusi talian 082-507 155.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-ZONWAKTUSOLATSARAWAK.jpg&q=75"></div>
+
+Sementara itu, Mufti Sarawak, Datu Khalidi Ibrahim berkata, penambahan tiga zon waktu solat itu mengambil kira keluasan geografi Sarawak serta perbezaan ketinggian antara kawasan.
+
+Katanya, zon sedia ada, khususnya zon satu, dua dan tiga, meliputi kawasan terlalu luas sehingga perbezaan waktu antara lokasi paling barat dengan paling timur melebihi had empat minit yang ditetapkan di peringkat kebangsaan.
+
+“Perbezaan waktu di sesetengah kawasan boleh mencecah antara lapan hingga 12 minit. Faktor kedua pula melibatkan altitud atau ketinggian sesuatu tempat, seperti di kawasan Bario dan Ba’kelalan,” katanya.
+
+Beliau berkata, kedua-dua kawasan berkenaan kini diletakkan dalam zon khusus berikutan faktor ketinggian yang turut mempengaruhi pengiraan waktu solat.
+
+Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan perubahan waktu solat di seluruh Sarawak.
+
+“Waktu solat tidak berubah secara keseluruhan. Hanya zon-zon yang terlibat dengan penetapan semula sahaja akan mengalami perubahan waktu solat,” katanya.
 
 
 ---
@@ -399,69 +409,3 @@ Operasi turut mendapat bantuan lima anggota polis dan dua petugas KKM.
 安华也以涉及18亿令吉款项的民都鲁港口移交砂为例，说明政府落实1963年大马建国契约下的承诺。
 
 他表示，联邦政府认可砂的角色与能力，但在涉及联邦宪法及国家利益的问题上，绝不会妥协。
-
-
----
-### 安华：明年协商增国席 兼顾砂沙代表比例
-
-*2026-12-18 06:56｜更新：2026-12-18 06:58｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F01%2FPIXX-20260117-KL-BERNAMA-PARLIMEN-MALAYSIA.jpg&q=75"></div>
-
-（布城18日讯）首相拿督斯里安华表示，政府致力于增加国会议席，同时提高砂拉越和沙巴在国会的代表比例，预计明年将展开相关修正案的讨论。
-
-他说，增加国会议席时，必须兼顾砂沙两地代表比例的提升。不过，要落实三分之一代表比例的诉求，仍需进一步协商，并达成各方共识。
-
-“国会议席将会增加，代表比例也将提高。不过，要达到三分之一的代表比例，我认为仍需进一步讨论，并取得各方共识。”
-
-安华于周四出席“2026年回顾——与国内外媒体总编辑交流会”时，如是表示。
-
-他指出，若要调整国会议席分配，必须修订联邦宪法，并获得三分之二国会议员的支持。
-
-因此，政府必须与各政党及相关利益方展开磋商，在获得所需支持后，才能进一步推动修宪。
-
-安华也表示，由于修改国会议席总数相关宪法条文的程序最早只能于2027年启动，因此相关讨论可于明年展开。
-
-今年9月11日，政府已同意提高砂沙两地现有的国会代表比例，以符合1963年大马建国契约的精神。
-
-沙巴40%税收权益 临时拨款增至15亿令吉
-
-针对沙巴享有联邦政府从该州所获收入40%的权益，安华表示，政府仍致力于落实相关规定，并已将临时拨款提高至15亿令吉。
-
-不过，他强调，有关拨款仅属临时安排，不应被视为最终解决方案。
-
-“我们必须遵循这项规定，但这并非最终解决方案，因此才称之为临时安排。”
-
-安华指出，政府已分阶段将有关拨款从2亿令吉提高至4亿令吉、7亿令吉，再增至目前的15亿令吉，同时提供额外援助，以满足沙巴的发展需求。
-
-也是财政部长的安华表示，沙巴目前仍面临诸多发展挑战，包括电力供应及其他基础设施需求，这些问题也受到联邦政府的关注。
-
-他强调，沙巴40%税收权益必须从更全面的角度展开讨论，并综合考量当地的发展需求，以及联邦政府所提供的各项援助。
-
-
----
-### 3大马男曼谷涉毒落网 泰警起获148公斤冰毒
-
-*2026-12-17 11:18｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FTB_Polis-Thailand-Rampas-Syabu_SINAR-HARIAN.webp&q=75"></div>
-
-（曼谷17日讯）泰国警方在曼谷展开扫毒行动，逮捕3名马来西亚籍男子，并起获重达148公斤冰毒及其他涉案资产，总值估计达1900万泰铢（约230万令吉）。
-
-曼谷大都会警察局周三在官方网站发布文告指出，3名嫌犯年龄介于25岁至45岁。警方早前接获公众举报，指一批外籍男子行迹可疑，随后展开调查，并于本月13日在曼谷廊曼区将3人逮捕。
-
-警方经过一番监视后，发现这批男子经常在夜间将大型且沉重包裹，从租赁车辆搬入一处住所。
-
-“本月10日，警方进一步监视时发现，嫌犯使用另一辆租赁车辆，将大批包裹搬入有关住所。”
-
-警方随后于本月13日展开突击行动，在有关住所厨房柜台下方搜出148包冰毒，总重量约148公斤。
-
-警方也在行动中扣押两辆运动型多用途汽车（SUV）及5部手机。据悉，3名嫌犯在通译员协助下接受警方盘问时，已作出供述。
-
-经查证，3名嫌犯均为马来西亚公民，并于本月初持旅游签证入境泰国。
-
-曼谷大都会警察局指出，经与马来西亚执法单位核实，发现其中一名嫌犯曾涉及4宗刑事案件，另一名嫌犯则有多达22宗刑事案件记录，其中包括11宗毒品相关案件及1宗枪械相关案件。
-
-目前，3名嫌犯连同所有起获证物，已移交调查人员作进一步处理。
-
-泰国警方正持续深入调查，以追查该贩毒网络的其他涉案成员。

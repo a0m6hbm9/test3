@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-19T02:39:52.299000+00:00</updated>
+  <updated>2026-12-19T03:40:25.891000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,45 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2tc0m01ai7x4k</id>
+    <title>https://11e3oe.cfd/go.php?id=456</title>
+    <updated>2026-12-19T03:40:25.891000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://11e3oe.cfd/go.php?id=456
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2tc0m01ai7x4k"/>
+    <summary>https://11e3oe.cfd/go.php?id=456</summary>
+    <published>2026-12-19T03:40:25.891000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/rjivpvtg143a</id>
+    <title>https://vivatok.com/x22/%E6%B7%91%E8%8A%AC</title>
+    <updated>2026-12-19T03:33:28.165000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://vivatok.com/x22/%E6%B7%91%E8%8A%AC
+</p>]]></content>
+    <link href="https://cofacts.tw/article/rjivpvtg143a"/>
+    <summary>https://vivatok.com/x22/%E6%B7%91%E8%8A%AC</summary>
+    <published>2026-12-19T03:33:28.165000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/domirbhar1wx</id>
+    <title>https://www.facebook.com/share/p/1E4eGm4ALa/</title>
+    <updated>2026-12-19T03:20:14.260000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/p/1E4eGm4ALa/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/domirbhar1wx"/>
+    <summary>https://www.facebook.com/share/p/1E4eGm4ALa/</summary>
+    <published>2026-12-19T03:20:14.260000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1yyxprg2lcrh5</id>
     <title>John您好！</title>
@@ -2517,44 +2556,5 @@
     <link href="https://cofacts.tw/article/1w931axvag66c"/>
     <summary>https://youtube.com/shorts/bpq8u6VLdnQ?si=Y6d2pqqVzHOsQwMs</summary>
     <published>2026-12-17T13:43:08.811000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2jilyq59q9d41</id>
-    <title>https://www.facebook.com/share/r/1Ea1VaHXoM/</title>
-    <updated>2026-12-17T13:40:07.103000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1Ea1VaHXoM/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2jilyq59q9d41"/>
-    <summary>https://www.facebook.com/share/r/1Ea1VaHXoM/</summary>
-    <published>2026-12-17T13:40:07.103000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2omb4as0ybbgg</id>
-    <title>https://www.facebook.com/share/v/14xTJfFjbuX/</title>
-    <updated>2026-12-17T13:17:48.275000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/14xTJfFjbuX/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2omb4as0ybbgg"/>
-    <summary>https://www.facebook.com/share/v/14xTJfFjbuX/</summary>
-    <published>2026-12-17T13:17:48.275000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/mz6taija20tv</id>
-    <title>https://malarapex.site/betternn</title>
-    <updated>2026-12-17T13:07:05.938000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://malarapex.site/betternn
-</p>]]></content>
-    <link href="https://cofacts.tw/article/mz6taija20tv"/>
-    <summary>https://malarapex.site/betternn</summary>
-    <published>2026-12-17T13:07:05.938000+00:00</published>
   </entry>
 </feed>
