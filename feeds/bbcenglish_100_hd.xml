@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T07:27:23+00:00</updated>
+  <updated>2026-12-19T07:39:44+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -71,26 +71,6 @@
     <published>2026-12-18T16:36:56+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Churchill's last surviving female spy tells how she smuggled secrets past the Nazis</title>
-    <updated>2026-12-19T05:57:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.</summary>
-    <published>2026-12-19T05:57:02+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride</title>
-    <updated>2026-12-18T21:12:38+00:00</updated>
-    <content type="html"><![CDATA[<p>Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.</summary>
-    <published>2026-12-18T21:12:38+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Grooming gangs made victims 'dig their own graves', inquiry told</title>
     <updated>2026-12-18T22:46:45+00:00</updated>
@@ -99,36 +79,6 @@
     <link href="https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.</summary>
     <published>2026-12-18T22:46:45+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Release of new Epstein files face uncertain path even with new law, legal experts say</title>
-    <updated>2026-12-19T03:33:24+00:00</updated>
-    <content type="html"><![CDATA[<p>The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.</summary>
-    <published>2026-12-19T03:33:24+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Ukraine strikes Russian bridge to Crimea, Russia says</title>
-    <updated>2026-12-19T05:13:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.</summary>
-    <published>2026-12-19T05:13:33+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony</title>
-    <updated>2026-12-19T00:33:50+00:00</updated>
-    <content type="html"><![CDATA[<p>The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.</summary>
-    <published>2026-12-19T00:33:50+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss]]></id>
@@ -141,14 +91,14 @@
     <published>2026-12-19T00:00:00+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>The Papers: 'Museum state' and 'In the bleak Mid-Windsor'</title>
-    <updated>2026-12-19T05:20:25+00:00</updated>
-    <content type="html"><![CDATA[<p>The government's House of Lords plan and the Royals feature prominently in Saturday's papers.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Churchill's last surviving female spy tells how she smuggled secrets past the Nazis</title>
+    <updated>2026-12-19T05:57:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The government's House of Lords plan and the Royals feature prominently in Saturday's papers.</summary>
-    <published>2026-12-19T05:20:25+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.</summary>
+    <published>2026-12-19T05:57:02+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss]]></id>
@@ -161,16 +111,6 @@
     <published>2026-12-19T01:09:04+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Our activist friend got 10 more years in jail and now he's scared we'll forget him</title>
-    <updated>2026-12-18T23:01:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.</summary>
-    <published>2026-12-18T23:01:59+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss]]></id>
     <title>How Tulum's 'barefoot-luxury' tourism boom went bust</title>
     <updated>2026-12-19T01:58:10+00:00</updated>
@@ -181,24 +121,54 @@
     <published>2026-12-19T01:58:10+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>How one AI tool is supercharging hacking</title>
-    <updated>2026-12-18T16:25:48+00:00</updated>
-    <content type="html"><![CDATA[<p>There has been an explosion in hacking in the last two months, hitting services and big brands alike.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride</title>
+    <updated>2026-12-18T21:12:38+00:00</updated>
+    <content type="html"><![CDATA[<p>Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>There has been an explosion in hacking in the last two months, hitting services and big brands alike.</summary>
-    <published>2026-12-18T16:25:48+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.</summary>
+    <published>2026-12-18T21:12:38+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Schoolgirl from viral BBC clip now senior lawyer with an OBE</title>
-    <updated>2026-12-18T12:28:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>The Papers: 'Museum state' and 'In the bleak Mid-Windsor'</title>
+    <updated>2026-12-19T05:20:25+00:00</updated>
+    <content type="html"><![CDATA[<p>The government's House of Lords plan and the Royals feature prominently in Saturday's papers.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.</summary>
-    <published>2026-12-18T12:28:24+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The government's House of Lords plan and the Royals feature prominently in Saturday's papers.</summary>
+    <published>2026-12-19T05:20:25+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Release of new Epstein files face uncertain path even with new law, legal experts say</title>
+    <updated>2026-12-19T03:33:24+00:00</updated>
+    <content type="html"><![CDATA[<p>The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.</summary>
+    <published>2026-12-19T03:33:24+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony</title>
+    <updated>2026-12-19T00:33:50+00:00</updated>
+    <content type="html"><![CDATA[<p>The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.</summary>
+    <published>2026-12-19T00:33:50+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Our activist friend got 10 more years in jail and now he's scared we'll forget him</title>
+    <updated>2026-12-18T23:01:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.</summary>
+    <published>2026-12-18T23:01:59+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss]]></id>
@@ -211,36 +181,6 @@
     <published>2026-12-19T07:27:23+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm702pred2k3o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>'Check on your mates' - the parents calling for change after their son died on a night out</title>
-    <updated>2026-12-19T01:46:42+00:00</updated>
-    <content type="html"><![CDATA[<p>The parents of James Corlett, who died on a night out, are calling for young men to look out for each other.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm702pred2k3o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The parents of James Corlett, who died on a night out, are calling for young men to look out for each other.</summary>
-    <published>2026-12-19T01:46:42+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Japan approves major defence spending boost in response to 'strong sense of crisis'</title>
-    <updated>2026-12-19T03:10:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The plan said China was Japan's "greatest strategic challenge", prompting Beijing to accuse Tokyo of threatening regional peace.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The plan said China was Japan's "greatest strategic challenge", prompting Beijing to accuse Tokyo of threatening regional peace.</summary>
-    <published>2026-12-19T03:10:23+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Government publishes data on foreign national convictions after legal challenge</title>
-    <updated>2026-12-18T19:55:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.</summary>
-    <published>2026-12-18T19:55:04+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss]]></id>
     <title>I make unsettling, spiky outfits out of the tools I used as a child labourer</title>
     <updated>2026-12-19T01:13:58+00:00</updated>
@@ -251,14 +191,44 @@
     <published>2026-12-19T01:13:58+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Afghan men jailed for train sex attack on girl, 14</title>
-    <updated>2026-12-18T18:04:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmx277dj3nd0o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>The 116-year-old Christmas tree that is still used every year</title>
+    <updated>2026-12-18T12:55:39+00:00</updated>
+    <content type="html"><![CDATA[<p>The Titanic was still being built when the tree was bought in 1910, and is still in the same family.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.</summary>
-    <published>2026-12-18T18:04:32+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmx277dj3nd0o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The Titanic was still being built when the tree was bought in 1910, and is still in the same family.</summary>
+    <published>2026-12-18T12:55:39+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmj4rjl7yxlro?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Busker's joy as friend tops charts with Babydoll</title>
+    <updated>2026-12-14T13:09:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Jason Allan speaks about the success of his friend and former busking partner Jamie Miller.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmj4rjl7yxlro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Jason Allan speaks about the success of his friend and former busking partner Jamie Miller.</summary>
+    <published>2026-12-14T13:09:18+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cq5y11l33d32o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Missing cat found at hotel 40 miles from home</title>
+    <updated>2026-12-17T13:32:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Three-year-old Daisy, from Enfield in London, has been found in Tunbridge Wells by hotel staff.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq5y11l33d32o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Three-year-old Daisy, from Enfield in London, has been found in Tunbridge Wells by hotel staff.</summary>
+    <published>2026-12-17T13:32:23+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c5n4erkkkxvxo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Boy's 'normal Christmas' after life-saving op</title>
+    <updated>2026-12-14T06:04:12+00:00</updated>
+    <content type="html"><![CDATA[<p>Ollie Roberts, from Gobowen, is back at home with his family after life-saving surgery to repair a heart defect.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c5n4erkkkxvxo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Ollie Roberts, from Gobowen, is back at home with his family after life-saving surgery to repair a heart defect.</summary>
+    <published>2026-12-14T06:04:12+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss]]></id>
@@ -291,16 +261,6 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>A day later, England show glimpses of new era</title>
-    <updated>2026-12-18T19:41:25+00:00</updated>
-    <content type="html"><![CDATA[<p>While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.</summary>
-    <published>2026-12-18T19:41:25+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Russell leads Bath to record away win at Newcastle</title>
     <updated>2026-12-18T23:07:20+00:00</updated>
@@ -311,6 +271,26 @@
     <published>2026-12-18T23:07:20+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Muller helps Vancouver Whitecaps win first MLS Cup</title>
+    <updated>2026-12-19T07:34:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.</summary>
+    <published>2026-12-19T07:34:41+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Fernandez v Cherki - Man City's revolving door at number 10</title>
+    <updated>2026-12-19T07:39:44+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.</summary>
+    <published>2026-12-19T07:39:44+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Van Gerwen through and Coates beats Wright</title>
     <updated>2026-12-18T21:14:45+00:00</updated>
@@ -319,25 +299,5 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.</summary>
     <published>2026-12-18T21:14:45+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Frank 'irritated and angry' as Palace face 14 matches in 45 days</title>
-    <updated>2026-12-18T16:30:08+00:00</updated>
-    <content type="html"><![CDATA[<p>Thomas Frank says he is "irritated and angry" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Thomas Frank says he is "irritated and angry" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.</summary>
-    <published>2026-12-18T16:30:08+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss]]></id>
-    <title>The future is now? Breaking down Netflix's £3.1bn World Cup swoop</title>
-    <updated>2026-12-18T20:14:31+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.</summary>
-    <published>2026-12-18T20:14:31+00:00</published>
   </entry>
 </feed>

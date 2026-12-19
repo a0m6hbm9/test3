@@ -46,51 +46,11 @@ Andy Burnham faces a huge challenge to get his Lords plan through - a row with t
 
 
 ---
-### Churchill's last surviving female spy tells how she smuggled secrets past the Nazis
-
-*2026-12-19 05:57*
-
-Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
-
-
----
-### Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride
-
-*2026-12-18 21:12*
-
-Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.
-
-
----
 ### Grooming gangs made victims 'dig their own graves', inquiry told
 
 *2026-12-18 22:46*
 
 Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.
-
-
----
-### Release of new Epstein files face uncertain path even with new law, legal experts say
-
-*2026-12-19 03:33*
-
-The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
-
-
----
-### Ukraine strikes Russian bridge to Crimea, Russia says
-
-*2026-12-19 05:13*
-
-Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
-
-
----
-### 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony
-
-*2026-12-19 00:33*
-
-The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.
 
 
 ---
@@ -102,11 +62,11 @@ We compiled more than 40 end-of-year lists to create a definitive ranking, inclu
 
 
 ---
-### The Papers: 'Museum state' and 'In the bleak Mid-Windsor'
+### Churchill's last surviving female spy tells how she smuggled secrets past the Nazis
 
-*2026-12-19 05:20*
+*2026-12-19 05:57*
 
-The government's House of Lords plan and the Royals feature prominently in Saturday's papers.
+Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
 
 
 ---
@@ -118,14 +78,6 @@ From alternating between families to going separate ways - couples tell us how t
 
 
 ---
-### Our activist friend got 10 more years in jail and now he's scared we'll forget him
-
-*2026-12-18 23:01*
-
-Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
-
-
----
 ### How Tulum's 'barefoot-luxury' tourism boom went bust
 
 *2026-12-19 01:58*
@@ -134,19 +86,43 @@ Millennials flocked to the Mexican vacation spot during Covid, but locals say a 
 
 
 ---
-### How one AI tool is supercharging hacking
+### Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride
 
-*2026-12-18 16:25*
+*2026-12-18 21:12*
 
-There has been an explosion in hacking in the last two months, hitting services and big brands alike.
+Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.
 
 
 ---
-### Schoolgirl from viral BBC clip now senior lawyer with an OBE
+### The Papers: 'Museum state' and 'In the bleak Mid-Windsor'
 
-*2026-12-18 12:28*
+*2026-12-19 05:20*
 
-Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.
+The government's House of Lords plan and the Royals feature prominently in Saturday's papers.
+
+
+---
+### Release of new Epstein files face uncertain path even with new law, legal experts say
+
+*2026-12-19 03:33*
+
+The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
+
+
+---
+### 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony
+
+*2026-12-19 00:33*
+
+The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.
+
+
+---
+### Our activist friend got 10 more years in jail and now he's scared we'll forget him
+
+*2026-12-18 23:01*
+
+Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
 
 
 ---
@@ -158,30 +134,6 @@ The State Department claims Somali refugees present a "persistent terrorist thre
 
 
 ---
-### 'Check on your mates' - the parents calling for change after their son died on a night out
-
-*2026-12-19 01:46*
-
-The parents of James Corlett, who died on a night out, are calling for young men to look out for each other.
-
-
----
-### Japan approves major defence spending boost in response to 'strong sense of crisis'
-
-*2026-12-19 03:10*
-
-The plan said China was Japan's "greatest strategic challenge", prompting Beijing to accuse Tokyo of threatening regional peace.
-
-
----
-### Government publishes data on foreign national convictions after legal challenge
-
-*2026-12-18 19:55*
-
-The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.
-
-
----
 ### I make unsettling, spiky outfits out of the tools I used as a child labourer
 
 *2026-12-19 01:13*
@@ -190,11 +142,35 @@ Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping p
 
 
 ---
-### Afghan men jailed for train sex attack on girl, 14
+### The 116-year-old Christmas tree that is still used every year
 
-*2026-12-18 18:04*
+*2026-12-18 12:55*
 
-Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.
+The Titanic was still being built when the tree was bought in 1910, and is still in the same family.
+
+
+---
+### Busker's joy as friend tops charts with Babydoll
+
+*2026-12-14 13:09*
+
+Jason Allan speaks about the success of his friend and former busking partner Jamie Miller.
+
+
+---
+### Missing cat found at hotel 40 miles from home
+
+*2026-12-17 13:32*
+
+Three-year-old Daisy, from Enfield in London, has been found in Tunbridge Wells by hotel staff.
+
+
+---
+### Boy's 'normal Christmas' after life-saving op
+
+*2026-12-14 06:04*
+
+Ollie Roberts, from Gobowen, is back at home with his family after life-saving surgery to repair a heart defect.
 
 
 ---
@@ -222,14 +198,6 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### A day later, England show glimpses of new era
-
-*2026-12-18 19:41*
-
-While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.
-
-
----
 ### Russell leads Bath to record away win at Newcastle
 
 *2026-12-18 23:07*
@@ -238,24 +206,24 @@ Finn Russell scores two tries and enjoys a 100% success rate with the boot as Ba
 
 
 ---
+### Muller helps Vancouver Whitecaps win first MLS Cup
+
+*2026-12-19 07:34*
+
+Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.
+
+
+---
+### Fernandez v Cherki - Man City's revolving door at number 10
+
+*2026-12-19 07:39*
+
+BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.
+
+
+---
 ### Van Gerwen through and Coates beats Wright
 
 *2026-12-18 21:14*
 
 Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.
-
-
----
-### Frank 'irritated and angry' as Palace face 14 matches in 45 days
-
-*2026-12-18 16:30*
-
-Thomas Frank says he is "irritated and angry" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.
-
-
----
-### The future is now? Breaking down Netflix's £3.1bn World Cup swoop
-
-*2026-12-18 20:14*
-
-BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.

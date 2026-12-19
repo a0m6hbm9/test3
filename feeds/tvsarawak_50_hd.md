@@ -120,34 +120,6 @@
 
 
 ---
-### 特殊群体圣诞市集 古晋华利广场温馨登场
-
-*2026-12-18 08:08｜Siaw Yan*
-
-（古晋18日讯）古晋特殊群体潜能发展协会2026年圣诞市集于12月16日至20日，在古晋华利购物广场举行，透过展售特殊群体亲手制作的手工艺品及创意产品，让更多公众认识他们的才华与潜能。
-
-该协会顾问拿督沈坚石发文告指出，这项年度活动不仅为特殊群体提供展示才华的平台，也让他们有机会与公众交流，从中获得肯定与鼓励。
-
-他表示，市集展售的产品包括手工艺品、绘画作品、手提袋、纪念品及其他创意作品，每件作品都体现了创作者的努力与个人特色。
-
-“对特殊群体而言，每一件作品都是努力与付出的成果，而每一笔销售也是对他们劳动成果的肯定。”
-
-沈坚石也感谢华利集团长期以来对特殊群体的支持，并再次为圣诞市集提供场地及展示平台。
-
-他指出，这项合作不仅体现企业履行社会责任的精神，也展现企业与社区携手推动社会共融的重要意义。
-
-通过展示及销售创意产品，特殊群体不仅能够发挥所长、培养技能及建立自信，也能凭借自身努力获得收入，逐步迈向独立自主的生活。
-
-沈坚石呼吁公众及工商界人士踊跃前往参观市集，欣赏特殊群体的创作，并通过购买相关产品，给予他们实际的支持与鼓励。
-
-他强调，真正共融的社会，应让每个人都有机会发挥自身能力、参与社会活动，并为社区作出贡献。
-
-他也表示，协会未来将继续加强与华利集团及其他企业伙伴的合作，为特殊群体提供更多培训、技能发展及参与经济活动的机会，共同建设一个更加包容、关爱与和谐的砂拉越。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-4.00.42-PM.jpeg&q=75" alt="古晋特殊群体潜能发展协会展示的商品。"></div><p align="center"><em>古晋特殊群体潜能发展协会展示的商品。</em></p>
-
-
----
 ### Usahawan Sabah, Sarawak meriahkan Festival Kraf Johor 2026
 
 *2026-12-18 10:05｜TVS*
@@ -192,53 +164,91 @@ FKJ 2026 yang berlangsung selama 12 hari bermula 17 hingga 28 Disember di Padang
 
 
 ---
-### Sarawak tambah zon waktu solat kepada 12 mulai 1 Januari
+### MBM cari penyelesaian isu Bazar Gong Xi Miri, nasib peniaga jadi keutamaan - Adam Yii
 
-*2026-12-18 07:48｜更新：2026-12-19 00:16｜Connie Grace*
+*2026-12-18 09:13｜Muqri Aziz*
 
-KUCHING, 18 Dis: Sarawak akan melaksanakan pembahagian 12 zon waktu solat berkuat kuasa 1 Januari 2027, berbanding sembilan zon ketika ini, bagi memastikan ketepatan waktu solat berdasarkan kedudukan geografi dan ketinggian sesuatu kawasan.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-MIRI-ADAMYII-01.jpg&q=75"></div>
 
-Yang Dipertua Majlis Islam Sarawak (MIS), Datuk Misnu Taha berkata, ketetapan itu dibuat susulan keputusan Mesyuarat Jawatankuasa Fatwa Sarawak pada 6 Mei lalu dan Mesyuarat Majlis Islam Sarawak pada 22 September lalu.
+MIRI, 18 Dis: Majlis Bandaraya Miri (MBM) sedang mencari penyelesaian bagi memastikan Bazar Gong Xi Miri dapat diteruskan susulan keputusan Dewan Perniagaan dan Perindustrian Cina Miri (MCCCI) untuk tidak meneruskan penganjuran acara tahunan itu dengan kebajikan peniaga yang telah membayar deposit menjadi keutamaan.
 
-“Berdasarkan keputusan Mesyuarat Jawatankuasa Fatwa Sarawak Bilangan 46 pada 6 Mei 2026 dan Mesyuarat Majlis Islam Sarawak Bilangan 2 Tahun 2026 pada 22 September 2026, dimaklumkan bahawa zon waktu solat baharu negeri Sarawak akan berkuat kuasa pada 1 Januari 2027,” katanya ketika mengumumkan pelaksanaan zon waktu solat baharu Sarawak, di sini, hari ini.
+Datuk Bandar Miri, Adam Yii Siew Sang berkata MBM telah mengatur pertemuan dengan pihak penganjur bazar Tahun Baharu Cina di Times Square bagi membincangkan kemungkinan kerjasama dan penyelarasan bagi menangani situasi berkenaan.
 
-Misnu berkata, orang ramai diminta menyemak zon dan jadual waktu solat terkini bagi kawasan masing-masing menerusi laman web rasmi Jabatan Mufti Sarawak.
+Menurutnya, keutamaan segera MBM adalah menangani kebimbangan peniaga yang terjejas serta meneroka segala penyelesaian bersesuaian supaya masyarakat Miri masih dapat menikmati kemeriahan bazar berkenaan sempena Tahun Baharu Cina.
 
-Pengurusan masjid dan surau di seluruh Sarawak turut diminta menyebarkan maklumat mengenai perubahan itu kepada ahli kariah masing-masing, manakala penerbit bahan bercetak serta penyedia kandungan digital perlu mengemas kini jadual waktu solat selaras dengan ketetapan baharu berkenaan.
+“Keutamaan segera kami adalah menangani kebimbangan peniaga yang terjejas dan meneroka segala aturan yang boleh dilaksanakan bagi memastikan masyarakat Miri, termasuk mereka yang pulang ke kampung halaman sempena Tahun Baharu Cina, dapat terus menikmati suasana perayaan serta kenangan bermakna yang sinonim dengan Bazar Gong Xi Miri,” katanya dalam kenyataan hari ini.
 
-Orang ramai yang memerlukan maklumat lanjut boleh menghubungi Bahagian Falak, Jabatan Mufti Sarawak menerusi talian 082-507 155.
+Adam berkata MBM turut memahami cabaran yang dihadapi MCCCI termasuk peningkatan kos operasi, penyertaan peniaga yang terhad serta pertambahan bazar perayaan seumpamanya yang dianjurkan di lokasi berbeza.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-ZONWAKTUSOLATSARAWAK.jpg&q=75"></div>
+Justeru, beliau berharap kerjasama lebih erat antara pihak berkepentingan dapat diwujudkan bagi mengelakkan sumber dan penyertaan berpecah, sekali gus membentuk model penganjuran lebih mampan yang memberi manfaat kepada peniaga serta orang ramai.
 
-Sementara itu, Mufti Sarawak, Datu Khalidi Ibrahim berkata, penambahan tiga zon waktu solat itu mengambil kira keluasan geografi Sarawak serta perbezaan ketinggian antara kawasan.
+Dalam pada itu, beliau berharap Ahli Parlimen Miri, Chiew Choon Man bersama tiga Ahli Dewan Undangan Negeri (ADUN) di kawasan ini dapat bekerjasama mendapatkan peruntukan kewangan secara berkala daripada Kerajaan Persekutuan dan Kerajaan Sarawak bagi menyokong penganjuran bazar berkenaan pada masa hadapan.
 
-Katanya, zon sedia ada, khususnya zon satu, dua dan tiga, meliputi kawasan terlalu luas sehingga perbezaan waktu antara lokasi paling barat dengan paling timur melebihi had empat minit yang ditetapkan di peringkat kebangsaan.
+Menurutnya, peruntukan itu juga berpotensi menyokong pembangunan industri pelancongan Miri serta usaha menghidupkan semula kawasan pusat bandar bersejarah.
 
-“Perbezaan waktu di sesetengah kawasan boleh mencecah antara lapan hingga 12 minit. Faktor kedua pula melibatkan altitud atau ketinggian sesuatu tempat, seperti di kawasan Bario dan Ba’kelalan,” katanya.
+Beliau berkata, kawasan Jalan High Street dan sekitar Times Square mempunyai kedudukan strategik, selain kemudahan akses dan tempat letak kereta yang berpotensi menampung penganjuran bazar berskala besar.
 
-Beliau berkata, kedua-dua kawasan berkenaan kini diletakkan dalam zon khusus berikutan faktor ketinggian yang turut mempengaruhi pengiraan waktu solat.
+Bazar Gong Xi Miri yang telah berlangsung lebih dua dekad bukan sekadar acara perdagangan, malah menjadi sebahagian daripada identiti budaya bandar raya itu dan tradisi sambutan Tahun Baharu Cina masyarakat setempat.
 
-Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan perubahan waktu solat di seluruh Sarawak.
+“Bazar Gong Xi Miri bukan milik penganjur atau peniaga semata-mata, sebaliknya turut menjadi milik masyarakat Miri. Tradisi ini wajar dipelihara, kenangannya perlu dilindungi dan legasinya harus diwariskan kepada generasi akan datang,” katanya.
 
-“Waktu solat tidak berubah secara keseluruhan. Hanya zon-zon yang terlibat dengan penetapan semula sahaja akan mengalami perubahan waktu solat,” katanya.
+MBM akan terus berusaha mencari penyelesaian terbaik dan memaklumkan perkembangan lanjut kepada orang ramai. – TVS
 
 
 ---
-### Nelayan Santubong terima bantuan peralatan perikanan
+### 圣诞佳节重返社会 砂118囚犯获有条件释放
 
-*2026-12-18 07:30｜TVS*
+*2026-12-18 10:40｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-18T151637.198.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2021%2F05%2FJail-Prison-Stock-1.jpg&q=75"></div>
 
-SANTUBONG, 18 Dis: Seorang nelayan menerima bantuan peralatan menangkap ikan bernilai RM28,617 menerusi Geran Agropreneur NextGen (GAN) Start-Up.
+（巴达旺18日讯）配合2026年圣诞节，砂共有118名囚犯，获准通过“昌明信徒获释囚犯许可证计划”，有条件提前出狱。
 
-Bantuan kepada Abdul Wazan Jamel itu disalurkan Jabatan Perikanan Laut Sarawak (JPLS) di bawah Program Agropreneur NextGen (PAN), Kementerian Pertanian dan Keterjaminan Makanan (KPKM).
+砂监狱局局长特云添益表示，这项计划进一步加强以社区为基础的更生措施，同时让获释囚犯有机会重返社会，为社会作出贡献。
 
-Menurut kenyataan JPLS, bantuan itu membabitkan sebuah enjin sangkut berkuasa 40 kuasa kuda, peti ikan, alat GPS, pelampung, pemberat timah, pukat tangsi dan tali.
+砂监狱局副局长哈玛瑟曼监狱高级助理总监今日在巴达旺婆罗洲高原监狱举行的, 昌明信徒获释囚犯许可证计划活动上，代读特云添益讲词时说，这次以“期盼已久的归来”为主题的释放计划，涉及全砂6所监狱及惩教机构。
 
-“Penyaluran peralatan itu bertujuan meningkatkan keupayaan operasi perikanan selain membantu peserta meningkatkan produktiviti menerusi penggunaan peralatan yang bersesuaian dengan keperluan aktiviti menangkap ikan,” kata kenyataan itu.
+“其中，婆罗洲高原监狱获释人数最多，共有44人，其次是诗巫中央监狱39人、民都鲁惩教中心14人、斯里阿曼监狱11人、美里中央监狱8人，以及林梦中央监狱2人。”
 
-JPLS akan meneruskan pemberian bantuan kepada golongan nelayan bagi meningkatkan produktiviti dan daya saing mereka.
+他称，选择“期盼已久的归来”作为主题，格外触动人心，尤其是下周就将迎来圣诞节。
+
+“圣诞节所蕴含的精神，正是关爱、宽恕、和平与家人团聚，对于身处铁窗内的人而言，没有什么礼物，比能回到挚爱的家人身边，与他们共度这个特别的节日，更有意义。”
+
+特云添益说，在婆罗洲高原监狱获释的44人当中，25人由家属接回，另外15人则将在指定雇主的安排下，开始工作。
+
+其余4人则被安置在“中途之家”，协助他们逐步适应生活，为全面重返社会做好准备。
+
+所有获准有条件释放的囚犯，都经过严格筛选，包括接受心理评估，并被评定具备良好的纪律，以及重新融入社会的决心。
+
+获释囚犯受促改过自新 珍惜家人关爱与付出
+
+特云添益也敦促获释囚犯改过自新，远离犯罪和毒品，切勿辜负家人的付出与等待。
+
+“大部分获释囚犯年龄介于20至40岁，未来的路还很长，应及早为将来做好打算。”
+
+他也提醒获释囚犯遵守释放条件，维护家人和雇主的声誉，珍惜重新出发的机会。
+
+
+---
+### Hospital Sibu terima sumbangan troli pesakit bernilai RM102,000
+
+*2026-12-18 10:29｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-18T171053.906.png&q=75"></div>
+
+SIBU, 18 Dis: Hospital Sibu menerima sumbangan enam unit troli pengangkutan pesakit bernilai keseluruhan RM102,000 daripada dua syarikat swasta bagi memperkukuh kemudahan perkhidmatan kesihatan di hospital berkenaan.
+
+Sumbangan daripada Tiasa Mesra Sdn Bhd dan SGTT Sdn Bhd itu diterima oleh Pengarah Hospital Sibu Dr Nanthakumar Thirunavukkarasu daripada wakil kedua-dua syarikat dalam satu sesi penyerahan.
+
+Hospital Sibu dalam kenyataan hari ini memaklumkan, Tiasa Mesra Sdn Bhd menyumbangkan empat unit troli bernilai RM68,000, manakala SGTT Sdn Bhd menyumbangkan dua unit bernilai RM34,000.
+
+Menurut kenyataan itu, setiap unit troli pengangkutan pesakit berkenaan bernilai RM17,000 dan akan digunakan di dewan bedah Hospital Sibu.
+
+Sumbangan peralatan perubatan itu dijangka membantu melancarkan proses pemindahan dan pengurusan pesakit, sekali gus meningkatkan kecekapan penyampaian perkhidmatan kesihatan.
+
+Selain itu, kemudahan berkenaan turut membantu meningkatkan tahap keselesaan dan keselamatan pesakit serta petugas kesihatan dalam menjalankan tugas harian.
+
+Inisiatif tanggungjawab sosial korporat (CSR) kedua-dua syarikat itu memperlihatkan komitmen sektor swasta dalam menyokong usaha memperkukuh kemudahan penjagaan kesihatan awam demi manfaat masyarakat setempat. -TVS
 
 
 ---
@@ -343,72 +353,6 @@ JPLS akan meneruskan pemberian bantuan kepada golongan nelayan bagi meningkatkan
 他说，乌克兰是近期被侦测到针对我国发动网络攻击的据点所在地之一。
 
 不过，由于网络攻击的据点不断转移，导致追查真正攻击源头的工作更具挑战。他也不排除相关攻击可能造成政府信息外泄。
-
-
----
-### 圣诞佳节重返社会 砂118囚犯获有条件释放
-
-*2026-12-18 10:40｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2021%2F05%2FJail-Prison-Stock-1.jpg&q=75"></div>
-
-（巴达旺18日讯）配合2026年圣诞节，砂共有118名囚犯，获准通过“昌明信徒获释囚犯许可证计划”，有条件提前出狱。
-
-砂监狱局局长特云添益表示，这项计划进一步加强以社区为基础的更生措施，同时让获释囚犯有机会重返社会，为社会作出贡献。
-
-砂监狱局副局长哈玛瑟曼监狱高级助理总监今日在巴达旺婆罗洲高原监狱举行的, 昌明信徒获释囚犯许可证计划活动上，代读特云添益讲词时说，这次以“期盼已久的归来”为主题的释放计划，涉及全砂6所监狱及惩教机构。
-
-“其中，婆罗洲高原监狱获释人数最多，共有44人，其次是诗巫中央监狱39人、民都鲁惩教中心14人、斯里阿曼监狱11人、美里中央监狱8人，以及林梦中央监狱2人。”
-
-他称，选择“期盼已久的归来”作为主题，格外触动人心，尤其是下周就将迎来圣诞节。
-
-“圣诞节所蕴含的精神，正是关爱、宽恕、和平与家人团聚，对于身处铁窗内的人而言，没有什么礼物，比能回到挚爱的家人身边，与他们共度这个特别的节日，更有意义。”
-
-特云添益说，在婆罗洲高原监狱获释的44人当中，25人由家属接回，另外15人则将在指定雇主的安排下，开始工作。
-
-其余4人则被安置在“中途之家”，协助他们逐步适应生活，为全面重返社会做好准备。
-
-所有获准有条件释放的囚犯，都经过严格筛选，包括接受心理评估，并被评定具备良好的纪律，以及重新融入社会的决心。
-
-获释囚犯受促改过自新 珍惜家人关爱与付出
-
-特云添益也敦促获释囚犯改过自新，远离犯罪和毒品，切勿辜负家人的付出与等待。
-
-“大部分获释囚犯年龄介于20至40岁，未来的路还很长，应及早为将来做好打算。”
-
-他也提醒获释囚犯遵守释放条件，维护家人和雇主的声誉，珍惜重新出发的机会。
-
-
----
-### MBM cari penyelesaian isu Bazar Gong Xi Miri, nasib peniaga jadi keutamaan - Adam Yii
-
-*2026-12-18 09:13｜Muqri Aziz*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-MIRI-ADAMYII-01.jpg&q=75"></div>
-
-MIRI, 18 Dis: Majlis Bandaraya Miri (MBM) sedang mencari penyelesaian bagi memastikan Bazar Gong Xi Miri dapat diteruskan susulan keputusan Dewan Perniagaan dan Perindustrian Cina Miri (MCCCI) untuk tidak meneruskan penganjuran acara tahunan itu dengan kebajikan peniaga yang telah membayar deposit menjadi keutamaan.
-
-Datuk Bandar Miri, Adam Yii Siew Sang berkata MBM telah mengatur pertemuan dengan pihak penganjur bazar Tahun Baharu Cina di Times Square bagi membincangkan kemungkinan kerjasama dan penyelarasan bagi menangani situasi berkenaan.
-
-Menurutnya, keutamaan segera MBM adalah menangani kebimbangan peniaga yang terjejas serta meneroka segala penyelesaian bersesuaian supaya masyarakat Miri masih dapat menikmati kemeriahan bazar berkenaan sempena Tahun Baharu Cina.
-
-“Keutamaan segera kami adalah menangani kebimbangan peniaga yang terjejas dan meneroka segala aturan yang boleh dilaksanakan bagi memastikan masyarakat Miri, termasuk mereka yang pulang ke kampung halaman sempena Tahun Baharu Cina, dapat terus menikmati suasana perayaan serta kenangan bermakna yang sinonim dengan Bazar Gong Xi Miri,” katanya dalam kenyataan hari ini.
-
-Adam berkata MBM turut memahami cabaran yang dihadapi MCCCI termasuk peningkatan kos operasi, penyertaan peniaga yang terhad serta pertambahan bazar perayaan seumpamanya yang dianjurkan di lokasi berbeza.
-
-Justeru, beliau berharap kerjasama lebih erat antara pihak berkepentingan dapat diwujudkan bagi mengelakkan sumber dan penyertaan berpecah, sekali gus membentuk model penganjuran lebih mampan yang memberi manfaat kepada peniaga serta orang ramai.
-
-Dalam pada itu, beliau berharap Ahli Parlimen Miri, Chiew Choon Man bersama tiga Ahli Dewan Undangan Negeri (ADUN) di kawasan ini dapat bekerjasama mendapatkan peruntukan kewangan secara berkala daripada Kerajaan Persekutuan dan Kerajaan Sarawak bagi menyokong penganjuran bazar berkenaan pada masa hadapan.
-
-Menurutnya, peruntukan itu juga berpotensi menyokong pembangunan industri pelancongan Miri serta usaha menghidupkan semula kawasan pusat bandar bersejarah.
-
-Beliau berkata, kawasan Jalan High Street dan sekitar Times Square mempunyai kedudukan strategik, selain kemudahan akses dan tempat letak kereta yang berpotensi menampung penganjuran bazar berskala besar.
-
-Bazar Gong Xi Miri yang telah berlangsung lebih dua dekad bukan sekadar acara perdagangan, malah menjadi sebahagian daripada identiti budaya bandar raya itu dan tradisi sambutan Tahun Baharu Cina masyarakat setempat.
-
-“Bazar Gong Xi Miri bukan milik penganjur atau peniaga semata-mata, sebaliknya turut menjadi milik masyarakat Miri. Tradisi ini wajar dipelihara, kenangannya perlu dilindungi dan legasinya harus diwariskan kepada generasi akan datang,” katanya.
-
-MBM akan terus berusaha mencari penyelesaian terbaik dan memaklumkan perkembangan lanjut kepada orang ramai. – TVS
 
 
 ---

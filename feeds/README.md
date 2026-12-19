@@ -50,7 +50,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 官方網站 Official site：https://cofacts.tw/
 - 授權條款 License：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）
 - 轉載條件 Reuse terms：須署名並以相同方式分享（CC BY-SA 4.0）；資料由公民協作產生、真偽由社群查核，公開轉載前請自行到 cofacts.tw 確認最新授權條款。
-- 最新文章時間 Latest article：2026-12-19 07:22 UTC
+- 最新文章時間 Latest article：2026-12-19 07:59 UTC
 - 訂閱 Subscribe：[XML 50篇](cofacts_50.xml)｜[MD 50篇](cofacts_50.md)｜[XML 50篇高清 HD](cofacts_50_hd.xml)｜[MD 50篇高清 HD](cofacts_50_hd.md)｜[XML 100篇](cofacts_100.xml)｜[MD 100篇](cofacts_100.md)｜[XML 100篇高清 HD](cofacts_100_hd.xml)｜[MD 100篇高清 HD](cofacts_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/hkcitycreation.com.ico" width="20" height="20"> 大城誌
@@ -151,7 +151,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬香港電台（RTHK）所有及公眾
 - 轉載條件 Reuse terms：香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 12:52 UTC
+- 最新文章時間 Latest article：2026-12-19 15:36 UTC
 - 訂閱 Subscribe：[XML 50篇](rthkch_50.xml)｜[MD 50篇](rthkch_50.md)｜[XML 50篇高清 HD](rthkch_50_hd.xml)｜[MD 50篇高清 HD](rthkch_50_hd.md)｜[XML 100篇](rthkch_100.xml)｜[MD 100篇](rthkch_100.md)｜[XML 100篇高清 HD](rthkch_100_hd.xml)｜[MD 100篇高清 HD](rthkch_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico" width="20" height="20"> RTHK English News (Hong Kong public broadcaster)
@@ -160,7 +160,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 - 轉載條件 Reuse terms：RTHK is Hong Kong SAR Government fully-funded public broadcaster; this feed attributes RTHK and links to originals, for information only.
 - 公帑資助聲明 Public-funding statement：RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 13:13 UTC
+- 最新文章時間 Latest article：2026-12-19 15:23 UTC
 - 訂閱 Subscribe：[XML 50篇](rthken_50.xml)｜[MD 50篇](rthken_50.md)｜[XML 50篇高清 HD](rthken_50_hd.xml)｜[MD 50篇高清 HD](rthken_50_hd.md)｜[XML 100篇](rthken_100.xml)｜[MD 100篇](rthken_100.md)｜[XML 100篇高清 HD](rthken_100_hd.xml)｜[MD 100篇高清 HD](rthken_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/news.pts.org.tw.ico" width="20" height="20"> 公視新聞網 PTS News
@@ -169,7 +169,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬公共電視文化事業基金會（公視）及公眾
 - 轉載條件 Reuse terms：公視由台灣政府依《公共電視法》出資設立；須註明出處《公視新聞網》並附原文連結。
 - 公帑資助聲明 Public-funding statement：公視由台灣納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 13:30 UTC
+- 最新文章時間 Latest article：2026-12-19 14:45 UTC
 - 訂閱 Subscribe：[XML 50篇](ptsnews_50.xml)｜[MD 50篇](ptsnews_50.md)｜[XML 50篇高清 HD](ptsnews_50_hd.xml)｜[MD 50篇高清 HD](ptsnews_50_hd.md)｜[XML 100篇](ptsnews_100.xml)｜[MD 100篇](ptsnews_100.md)｜[XML 100篇高清 HD](ptsnews_100_hd.xml)｜[MD 100篇高清 HD](ptsnews_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www3.nhk.or.jp.ico" width="20" height="20"> NHK WORLD-JAPAN 中文新聞
@@ -196,7 +196,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬中央通訊社（中央社 CNA）及公眾
 - 轉載條件 Reuse terms：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明 Public-funding statement：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 15:19 UTC
+- 最新文章時間 Latest article：2026-12-19 15:53 UTC
 - 訂閱 Subscribe：[XML 50篇](cna_50.xml)｜[MD 50篇](cna_50.md)｜[XML 50篇高清 HD](cna_50_hd.xml)｜[MD 50篇高清 HD](cna_50_hd.md)｜[XML 100篇](cna_100.xml)｜[MD 100篇](cna_100.md)｜[XML 100篇高清 HD](cna_100_hd.xml)｜[MD 100篇高清 HD](cna_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico" width="20" height="20"> SBS 中文（澳洲特別廣播服務）
@@ -214,7 +214,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬德國之聲（Deutsche Welle）及公眾
 - 轉載條件 Reuse terms：DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-18 15:27 UTC
+- 最新文章時間 Latest article：2026-12-19 07:40 UTC
 - 訂閱 Subscribe：[XML 50篇](dwchinese_50.xml)｜[MD 50篇](dwchinese_50.md)｜[XML 50篇高清 HD](dwchinese_50_hd.xml)｜[MD 50篇高清 HD](dwchinese_50_hd.md)｜[XML 100篇](dwchinese_100.xml)｜[MD 100篇](dwchinese_100.md)｜[XML 100篇高清 HD](dwchinese_100_hd.xml)｜[MD 100篇高清 HD](dwchinese_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/world.kbs.co.kr.ico" width="20" height="20"> KBS World 韓國廣播公司中文新聞
@@ -232,7 +232,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬新傳媒私人有限公司（Mediacorp）及公眾
 - 轉載條件 Reuse terms：新傳媒為新加坡政府全資擁有（淡馬錫控股）的媒體集團；須註明出處 8world 並附原文連結。
 - 公帑資助聲明 Public-funding statement：新傳媒（8world）由新加坡政府全資擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 15:04 UTC
+- 最新文章時間 Latest article：2026-12-19 16:04 UTC
 - 訂閱 Subscribe：[XML 50篇](8world_50.xml)｜[MD 50篇](8world_50.md)｜[XML 50篇高清 HD](8world_50_hd.xml)｜[MD 50篇高清 HD](8world_50_hd.md)｜[XML 100篇](8world_100.xml)｜[MD 100篇](8world_100.md)｜[XML 100篇高清 HD](8world_100_hd.xml)｜[MD 100篇高清 HD](8world_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.bbc.com.ico" width="20" height="20"> BBC News 中文（繁體）
@@ -259,7 +259,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬澳門廣播電視股份有限公司（TDM）及公眾
 - 轉載條件 Reuse terms：TDM 內容受版權保護，須註明出處 澳廣視 TDM 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：TDM 由澳門特別行政區政府主要出資（公帑資助）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 15:19 UTC
+- 最新文章時間 Latest article：2026-12-19 15:56 UTC
 - 訂閱 Subscribe：[XML 50篇](tdm_50.xml)｜[MD 50篇](tdm_50.md)｜[XML 50篇高清 HD](tdm_50_hd.xml)｜[MD 50篇高清 HD](tdm_50_hd.md)｜[XML 100篇](tdm_100.xml)｜[MD 100篇](tdm_100.md)｜[XML 100篇高清 HD](tdm_100_hd.xml)｜[MD 100篇高清 HD](tdm_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.rfa.org.ico" width="20" height="20"> 自由亞洲電台粵語 RFA Cantonese
@@ -304,7 +304,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件 Reuse terms：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 07:27 UTC
+- 最新文章時間 Latest article：2026-12-19 07:39 UTC
 - 訂閱 Subscribe：[XML 50篇](bbcenglish_50.xml)｜[MD 50篇](bbcenglish_50.md)｜[XML 50篇高清 HD](bbcenglish_50_hd.xml)｜[MD 50篇高清 HD](bbcenglish_50_hd.md)｜[XML 100篇](bbcenglish_100.xml)｜[MD 100篇](bbcenglish_100.md)｜[XML 100篇高清 HD](bbcenglish_100_hd.xml)｜[MD 100篇高清 HD](bbcenglish_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico" width="20" height="20"> ABC News English（澳洲廣播公司英文）
@@ -349,7 +349,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬新報業媒體信託（SPH Media Trust）所有
 - 轉載條件 Reuse terms：聯合早報由新加坡政府資助之新報業媒體信託出版；須註明出處 聯合早報並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：聯合早報所屬新報業媒體信託獲新加坡政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 15:21 UTC
+- 最新文章時間 Latest article：2026-12-19 15:56 UTC
 - 訂閱 Subscribe：[XML 50篇](zaobao_50.xml)｜[MD 50篇](zaobao_50.md)｜[XML 50篇高清 HD](zaobao_50_hd.xml)｜[MD 50篇高清 HD](zaobao_50_hd.md)｜[XML 100篇](zaobao_100.xml)｜[MD 100篇](zaobao_100.md)｜[XML 100篇高清 HD](zaobao_100_hd.xml)｜[MD 100篇高清 HD](zaobao_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.redants.sg.ico" width="20" height="20"> 紅螞蟻 RedAnts（新報業媒體信託 SPH Media）
@@ -367,7 +367,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬馬來西亞國家新聞社（BERNAMA）所有
 - 轉載條件 Reuse terms：馬新社為馬來西亞政府公帑營運之國家通訊社；須註明出處 馬新社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：馬新社（BERNAMA）由馬來西亞通訊部公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 15:17 UTC
+- 最新文章時間 Latest article：2026-12-19 15:48 UTC
 - 訂閱 Subscribe：[XML 50篇](bernama_50.xml)｜[MD 50篇](bernama_50.md)｜[XML 50篇高清 HD](bernama_50_hd.xml)｜[MD 50篇高清 HD](bernama_50_hd.md)｜[XML 100篇](bernama_100.xml)｜[MD 100篇](bernama_100.md)｜[XML 100篇高清 HD](bernama_100_hd.xml)｜[MD 100篇高清 HD](bernama_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.tvsarawak.my.ico" width="20" height="20"> 砂拉越電視台 TVS 華語（Sarawak Media Group）
@@ -403,7 +403,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 - 轉載條件 Reuse terms：西貢解放日報為胡志明市市委機關報（越南唯一華文日報）；須註明出處 西貢解放日報並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：西貢解放日報為胡志明市市委機關報（國有黨政媒體）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 14:15 UTC
+- 最新文章時間 Latest article：2026-12-19 15:07 UTC
 - 訂閱 Subscribe：[XML 50篇](sggp_50.xml)｜[MD 50篇](sggp_50.md)｜[XML 50篇高清 HD](sggp_50_hd.xml)｜[MD 50篇高清 HD](sggp_50_hd.md)｜[XML 100篇](sggp_100.xml)｜[MD 100篇](sggp_100.md)｜[XML 100篇高清 HD](sggp_100_hd.xml)｜[MD 100篇高清 HD](sggp_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/cn.akp.gov.kh.ico" width="20" height="20"> 柬埔寨新聞社中文 AKP（Agence Kampuchea Presse）
@@ -439,7 +439,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬蒙古國家通訊社（MONTSAME）所有
 - 轉載條件 Reuse terms：蒙通社為蒙古國家通訊社（政府公帑）；須註明出處 蒙通社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：蒙通社（MONTSAME）由蒙古國政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-18 13:28 UTC
+- 最新文章時間 Latest article：2026-12-19 06:42 UTC
 - 訂閱 Subscribe：[XML 50篇](montsame_50.xml)｜[MD 50篇](montsame_50.md)｜[XML 50篇高清 HD](montsame_50_hd.xml)｜[MD 50篇高清 HD](montsame_50_hd.md)｜[XML 100篇](montsame_100.xml)｜[MD 100篇](montsame_100.md)｜[XML 100篇高清 HD](montsame_100_hd.xml)｜[MD 100篇高清 HD](montsame_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/cn.kabar.kg.ico" width="20" height="20"> 卡巴爾國家通訊社中文 Kabar（吉爾吉斯）
@@ -484,7 +484,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬土耳其廣播電視公司（TRT）所有
 - 轉載條件 Reuse terms：TRT 為土耳其國家公共廣播電視公司（公帑營運）；須註明出處 TRT 中文並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：TRT 由土耳其政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-18 13:54 UTC
+- 最新文章時間 Latest article：2026-12-19 07:45 UTC
 - 訂閱 Subscribe：[XML 50篇](trtchinese_50.xml)｜[MD 50篇](trtchinese_50.md)｜[XML 50篇高清 HD](trtchinese_50_hd.xml)｜[MD 50篇高清 HD](trtchinese_50_hd.md)｜[XML 100篇](trtchinese_100.xml)｜[MD 100篇](trtchinese_100.md)｜[XML 100篇高清 HD](trtchinese_100_hd.xml)｜[MD 100篇高清 HD](trtchinese_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.aps.dz.ico" width="20" height="20"> 阿爾及利亞新聞社中文 APS（Algérie Presse Service）
@@ -529,7 +529,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬瑞士廣播電視集團（SRG SSR）所有
 - 轉載條件 Reuse terms：swissinfo.ch 屬 SRG SSR（收視費及聯邦政府撥款）；須註明出處 swissinfo.ch 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：瑞士資訊（swissinfo.ch）由瑞士公帑（收視費＋聯邦撥款）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 06:35 UTC
+- 最新文章時間 Latest article：2026-12-19 07:20 UTC
 - 訂閱 Subscribe：[XML 50篇](swissinfo_50.xml)｜[MD 50篇](swissinfo_50.md)｜[XML 50篇高清 HD](swissinfo_50_hd.xml)｜[MD 50篇高清 HD](swissinfo_50_hd.md)｜[XML 100篇](swissinfo_100.xml)｜[MD 100篇](swissinfo_100.md)｜[XML 100篇高清 HD](swissinfo_100_hd.xml)｜[MD 100篇高清 HD](swissinfo_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.deutschland.de.ico" width="20" height="20"> deutschland.de 中文版（德國聯邦外交部資助）
@@ -574,7 +574,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬中央廣播電臺及公眾
 - 轉載條件 Reuse terms：Rti 由台灣政府捐助成立，屬國家對外廣播電臺；須註明出處 中央廣播電臺並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：中央廣播電臺由台灣政府公帑捐助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 15:32 UTC
+- 最新文章時間 Latest article：2026-12-19 16:04 UTC
 - 訂閱 Subscribe：[XML 50篇](rtinews_50.xml)｜[MD 50篇](rtinews_50.md)｜[XML 50篇高清 HD](rtinews_50_hd.xml)｜[MD 50篇高清 HD](rtinews_50_hd.md)｜[XML 100篇](rtinews_100.xml)｜[MD 100篇](rtinews_100.md)｜[XML 100篇高清 HD](rtinews_100_hd.xml)｜[MD 100篇高清 HD](rtinews_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.fhbs594.com.tw.ico" width="20" height="20"> 復興廣播電臺 FHBS（國防部政戰局）
@@ -619,7 +619,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬雪蘭莪媒體（Media Selangor）及公眾
 - 轉載條件 Reuse terms：Media Selangor 由雪蘭莪州大臣機構（MBI）全資擁有，屬州級公營媒體；須註明出處 Media Selangor 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：Media Selangor 由馬來西亞雪蘭莪州政府（MBI）公帑擁有；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 07:44 UTC
+- 最新文章時間 Latest article：2026-12-19 08:14 UTC
 - 訂閱 Subscribe：[XML 50篇](mediaselangor_50.xml)｜[MD 50篇](mediaselangor_50.md)｜[XML 50篇高清 HD](mediaselangor_50_hd.xml)｜[MD 50篇高清 HD](mediaselangor_50_hd.md)｜[XML 100篇](mediaselangor_100.xml)｜[MD 100篇](mediaselangor_100.md)｜[XML 100篇高清 HD](mediaselangor_100_hd.xml)｜[MD 100篇高清 HD](mediaselangor_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/vietnam.vnanet.vn.ico" width="20" height="20"> 越南畫報中文網（越通社 VNA）
@@ -691,7 +691,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬法國國際廣播電台（RFI）及公眾
 - 轉載條件 Reuse terms：RFI 華語屬法國國有公共廣播集團 France Médias Monde；須註明出處 法廣 RFI 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：RFI 由法國政府公帑（國有公共廣播集團）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 06:01 UTC
+- 最新文章時間 Latest article：2026-12-19 08:04 UTC
 - 訂閱 Subscribe：[XML 50篇](rfichinese_50.xml)｜[MD 50篇](rfichinese_50.md)｜[XML 50篇高清 HD](rfichinese_50_hd.xml)｜[MD 50篇高清 HD](rfichinese_50_hd.md)｜[XML 100篇](rfichinese_100.xml)｜[MD 100篇](rfichinese_100.md)｜[XML 100篇高清 HD](rfichinese_100_hd.xml)｜[MD 100篇高清 HD](rfichinese_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/ici.radio-canada.ca.ico" width="20" height="20"> 加拿大國際廣播電臺 RCI 中文（CBC/Radio-Canada）
@@ -709,7 +709,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬 TV BRICS（多國媒體夥伴聯營網絡）及公眾
 - 轉載條件 Reuse terms：TV BRICS 為俄羅斯股份公司聯同 35+ 國 100+ 媒體夥伴聯營之多國官媒換稿網絡；須註明出處 TV BRICS 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：TV BRICS 由多國政府媒體夥伴公帑聯營；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-16 00:00 UTC
+- 最新文章時間 Latest article：2026-12-14 00:00 UTC
 - 訂閱 Subscribe：[XML 50篇](tvbrics_50.xml)｜[MD 50篇](tvbrics_50.md)｜[XML 50篇高清 HD](tvbrics_50_hd.xml)｜[MD 50篇高清 HD](tvbrics_50_hd.md)｜[XML 100篇](tvbrics_100.xml)｜[MD 100篇](tvbrics_100.md)｜[XML 100篇高清 HD](tvbrics_100_hd.xml)｜[MD 100篇高清 HD](tvbrics_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.unesco.org.ico" width="20" height="20"> 聯合國教科文組織 UNESCO 中文（跨國政府組織）

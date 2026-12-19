@@ -26,7 +26,7 @@
 
 少女案件的下一次聆訊定於1月11日舉行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56d4%2Flive%2F16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 另外兩名涉嫌施襲者分別是17歲和13歲的少年，兩人均被控謀殺罪。
 
@@ -168,7 +168,7 @@
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56d4%2Flive%2F16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75" alt="一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
@@ -318,7 +318,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56d4%2Flive%2F16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
@@ -417,8 +417,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 *2026-12-18 07:45｜伊旺·薩默維爾（Ewan Somerville）*
 
 英國首相公布十年計劃：廢上議院改民選參議院、限制兒童手機、大舉興建社會住宅、免費巴士與能源公有化，誓言讓英國重拾方向。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 圖像加註文字， 首相在東倫敦發表講話，闡述了他的十年計劃，隨後向議會提交了一份聲明。
 
@@ -2924,6 +2922,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 我們很多人身體內藏著別人的細胞，可能來自媽媽、消失雙胞胎甚至性伴侶的「嵌合細胞」正悄悄影響傷口癒合、免疫與自體免疫疾病。這發現正重寫人類對遺傳的認知。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56d4%2Flive%2F16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
+
 圖像來源， BBC/ Emmanuel Lafont
 
 我們許多人體內都帶有來自母親、祖母、在世手足，甚至「消失雙胞胎」的細胞——這對健康有深遠影響。
@@ -2939,8 +2939,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 當莉迪雅還是胎兒時，她在母親的子宮內發育時吸收了另一枚受精卵的細胞，也就是所謂的「消失雙胞胎」。
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 

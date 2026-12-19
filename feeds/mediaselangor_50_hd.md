@@ -1,3 +1,47 @@
+### 两艘油轮疑非法拖带 执法单位扣船调查
+
+*2026-12-19 08:14｜雪兰莪媒体团队*
+
+两艘油轮涉嫌在未获批准的情况下进行拖带作业，昨晚在登雅岛以西约14海里处遭马来西亚海事执法机构扣查。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdf7a7fddb0b5e038744fb32bf503966e.jpg&q=75" alt="两艘油轮疑非法拖带 执法单位扣船调查"></div><p align="center"><em>两艘油轮疑非法拖带 执法单位扣船调查</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1b1dbf189c088d83c8ad182eb2fb4149.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F094e395abe70fa95ea23120aa55691ae.jpg&q=75"></div>
+
+（莎阿南19日讯）两艘油轮涉嫌在未获批准的情况下进行拖带作业，昨晚在登雅岛（Pulau Tengah）以西约14海里处遭马来西亚海事执法机构扣查。
+
+雪州海事执法机构行动副主任莫哈末费鲁斯尼占阿都拉萨海事指挥官指出，巡逻艇执行海上执法巡逻时，发现两艘油轮行踪可疑，因此上前检查。
+
+他说，检查发现，其中一艘油轮正在拖带另一艘油轮；后者据报一周前在森美兰州海域发生故障。
+
+不过，当局发现有关拖带作业并未取得马来西亚海事局总监的书面批准，相关船只也没有配备符合航行安全标准的拖带设备。
+
+他今日发文告指出，这类违规作业可能引发船只碰撞及海洋污染风险，尤其是在马六甲海峡这类繁忙航运航道。
+
+进一步检查发现，两艘船只共有25名泰国及缅甸籍船员，年龄介于30岁至67岁，所有人均持有有效身份证明文件。
+
+当局已对两艘油轮发出扣留令，并将涉及两艘船只的4名人员，包括各船船长及轮机师，带往雪州海事执法机构总部协助调查。
+
+此案援引1952年商船条例中有关未向马来西亚海事局通报及取得批准便进行拖带作业的条文展开调查。
+
+马来西亚海事执法机构表示，将继续加强海上巡逻及监控，确保航行安全及维护国家海域主权。
+
+公众若发现海上可疑活动，可拨打999，或联系雪州海事行动中心（013-660 6652），以及马来西亚海事行动中心（03-8995 7820）提供情报。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fa2b23c51875332bc21f2255794a7cc08.jpg&q=75" alt="1.16吨氯胺酮走私案 警方锁定涉案者身份"></div><p align="center"><em>1.16吨氯胺酮走私案 警方锁定涉案者身份</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fe2281d104c28da48beb7bcaa2baaedb6.jpg&q=75" alt="未经批准停泊雪州海域 海事机构扣押油轮"></div><p align="center"><em>未经批准停泊雪州海域 海事机构扣押油轮</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff334f42f0980046283f66fa092ca6ac1.jpg&q=75" alt="法米：另一艘大马油轮料周末抵达"></div><p align="center"><em>法米：另一艘大马油轮料周末抵达</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F3bd2cc1c177c9ae0690675ccc9422b77.jpg&q=75" alt="安华感谢伊朗让步 大马启动油船及员工撤离行动"></div><p align="center"><em>安华感谢伊朗让步 大马启动油船及员工撤离行动</em></p>
+
+標籤：油轮、大马海事执法机构、泰国、缅甸
+
+
+---
 ### 明年续拨220万加强疾病预防 阿米鲁丁促民善用免费筛查服务
 
 *2026-12-19 07:44｜雪兰莪媒体团队*
@@ -922,6 +966,8 @@ GM Klang总经理陈向慧指出，KFitness进驻反映商场持续提升商业�
 
 此外，政府将拨出2070万令吉初步拨款予国家网络安全机构，为207个联邦公共服务机构展开脆弱性评估及渗透测试。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F01%2Ff902f67cff84ed502c58cd78914bce9e.png&q=75" alt="国行：金融机构提升网安戒备 部分系统暂停服务"></div><p align="center"><em>国行：金融机构提升网安戒备 部分系统暂停服务</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F64eade7de3a246f8cc03476794c217d0.jpg&q=75" alt="法米：未发现重大网络威胁 加快转向量子安全通讯系统"></div><p align="center"><em>法米：未发现重大网络威胁 加快转向量子安全通讯系统</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F81e94274c8e4a286340eab94f8aba191.jpg&q=75" alt="应对网络危害勿各自为政 法米促加强跨境监管合作"></div><p align="center"><em>应对网络危害勿各自为政 法米促加强跨境监管合作</em></p>
@@ -1011,50 +1057,6 @@ GM Klang总经理陈向慧指出，KFitness进驻反映商场持续提升商业�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2020%2F10%2F0ef80fa9a531f2b7290fc590f5df42c7.jpg&q=75" alt="国际货币基金组织警告 全球金融风险日益加剧"></div><p align="center"><em>国际货币基金组织警告 全球金融风险日益加剧</em></p>
 
 標籤：IMF、经济活动、经济增长、GDP
-
-
----
-### 专家：周末报复性补眠 或加剧“忧郁星期一”症状
-
-*2026-12-19 00:00｜Rafiqah Rauf*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd7486ce22b5703abc861a1ca0bfa068d.png&q=75" alt="专家：周末报复性补眠 或加剧“忧郁星期一”症状"></div><p align="center"><em>专家：周末报复性补眠 或加剧“忧郁星期一”症状</em></p>
-
-（莎阿南19日讯）平日睡眠不足，周末便睡到较迟以补回失去的休息时间，这种所谓的“报复性补眠”习惯，可能扰乱人体生理时钟，反而影响睡眠规律。
-
-MSU医疗中心精神科专家莫哈末纳吉医生指出，周末改变睡眠时间，可能导致人在星期日晚难以入睡，进而成为星期一忧郁（Monday Blues）的原因之一。
-
-他说，周末延长睡眠时间也不一定能确保获得高质量休息，因为额外的睡眠可能并不连续，过程中容易醒来，再重新入睡，甚至出现梦呓等情况。
-
-“一个星期工作五天，有些人甚至工作六天，因此到了星期六或星期日，就想多睡一会儿，直到上午11时才起床，以为已经补回之前不足的睡眠。
-
-“但如果进行睡眠研究，会发现这些额外睡眠未必完整，因为过程中可能短暂醒来、再次入睡，有时还会出现梦呓。”
-
-他在《雪兰莪媒体》制作的”时事对话”（Bicara Semasa）节目中，以“为什么睡醒后仍然感到疲累？”为题分享时，这么指出。
-
-他举例，一些人在星期日晨间祈祷后重新入睡，直到上午较迟时段才起床，这种习惯可能导致他们当晚难以入睡，因为身体已经获得足够休息。
-
-结果，当他们隔天必须提早起床上班时，实际睡眠时间反而缩短。
-
-“人们常说星期一忧郁，但这是否完全因为想到要面对工作而感到压力，还是因为我们在周末大量补眠，导致星期日晚睡眠不足？”
-
-因此，莫哈末纳吉建议民众每天保持固定的起床时间，包括周末，以协助调节人体昼夜节律（Circadian Rhythm），也就是生理时钟。
-
-他说，不规律的睡眠作息可能扰乱人体生理平衡，进而影响睡眠质量。
-
-“即使面对睡眠问题，也应尽量确保每天在相近的时间起床。
-
-“身体会逐渐适应这项规律，让我们慢慢恢复正常的睡眠模式。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F27c1694cb0075fad5937319733eea43c.png&q=75" alt="男性习惯压抑情绪 专家：突然暴躁或是抑郁征兆"></div><p align="center"><em>男性习惯压抑情绪 专家：突然暴躁或是抑郁征兆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2F05f5fbc7342d36243b09e74d2dcf8268.jpg&q=75" alt="失业并非世界末日 专家：提升自己再出发"></div><p align="center"><em>失业并非世界末日 专家：提升自己再出发</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2019%2F10%2F248085d9f9e34dae425240d8af432795.jpg&q=75" alt="工作除了讲究薪水 心理健康更重要"></div><p align="center"><em>工作除了讲究薪水 心理健康更重要</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9365b83a1d77bc44c4d0fe91a3330229.jpg&q=75" alt="交通灯裸奔男已送精神科治疗 警正积极寻找亲属"></div><p align="center"><em>交通灯裸奔男已送精神科治疗 警正积极寻找亲属</em></p>
-
-標籤：精神科、睡眠
 
 
 ---

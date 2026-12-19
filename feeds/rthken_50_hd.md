@@ -1,3 +1,27 @@
+### AFCD set for start on Po Pin Chau bans, dog controls
+
+*2026-12-19 15:23*
+
+added by RTHK
+
+AFCD set for start on Po Pin Chau bans, dog controls
+
+2026-12-19 HKT 15:23
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882145_1_20261219141246.jpg&q=75" alt="People who reserve slots for Po Pin Chau trail walks but fail to turn up face six-month bans starting Christmas Day. File photo: RTHK"></div>
+
+People who reserve slots for Po Pin Chau trail walks but fail to turn up face six-month bans starting Christmas Day. File photo: RTHK
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882145_2_20261219152356.jpg&q=75" alt="The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK"></div>
+
+The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK
+
+People who made Po Pin Chau trail reservations but do not turn up will be barred from making new bookings for six months in a move that starts on December 25, Director of Agriculture, Fisheries and Conservation Mickey Lai said on Saturday. Under second-phase rules, the deadline to cancel a booking without being penalised has been relaxed from 48 hours to 24 hours before the time of the slot reserved. Speaking on Commercial Radio, Lai said the first phase of the trial booking system, introduced to ease overcrowding at the popular destination in Sai Kung during peak periods, saw around 50 percent of booked visitors failing to turn up. Meanwhile, he said the government is planning a two-stage legislative review to tighten dog-control duties and impose heavier penalties for animal cruelty. "As a dog owner, you should get vaccinations, obtain a licence and control your dog properly," Lai said. "If you have a large dog and take it out on the street, you must use a leash, a leash no longer than two metres, to lead and control it. "If it falls into a category we consider fighting dogs, the requirement is even stricter: 1.5 metres, and it must wear a muzzle." Lai also said the department is looking to strengthen adoption and re-homing channels with partner welfare groups so owners who can no longer keep their pets have alternatives rather than abandoning them. In addition, proposed amendments to the Prevention of Cruelty to Animals Ordinance, if approved, would allow AFCD officers to apply for a court warrant to enter private premises and remove animals when there are reasonable grounds to suspect abuse was happening. "In many cruelty cases happening inside residences, when our colleagues arrive, under the current law we don’t have the power to deal with them," Lai said. "So we hope that once the law is amended, we’ll have the power to enter where there are reasonable grounds to suspect abuse or possible abuse to handle it." The proposal is also expected to fight back non-medical cosmetic mutilations of pets. "We will increase penalties; in addition, we will list certain acts done to animals in the law to prohibit them, such as tail docking, ear cropping, debarking and for cats, declawing," Lai said. "We will spell these out clearly in the legislation so they are no longer permitted."
+
+Edited by Edmond Fong
+
+
+---
 ### Kai Tak transit 'may stop during extreme weather'
 
 *2026-12-19 13:13*
@@ -532,10 +556,6 @@ Action stations as MTR on track for Hung Shui Kiu
 
 2026-12-18 HKT 12:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882006_1_20261218115608.jpg&q=75" alt="Workers assemble one of the modules at the site of the future Hung Shui Kiu Station as a Tuen Ma Line train runs through. Photo courtesy of MTR"></div>
-
-Workers assemble one of the modules at the site of the future Hung Shui Kiu Station as a Tuen Ma Line train runs through. Photo courtesy of MTR
-
 The MTR on Friday said it had started assembling the structures for Hung Shui Kiu Station that will form part of the Tuen Ma Line when its construction is completed. The station is the first in the world to be constructed using a "build first, skid later" approach on an operating railway viaduct. The structures – two modules weighing around 10,000 tonnes each – will be guided into place using a hydraulic skidding system next year. Alan Yan, the railway operator's head of project delivery for New Territories South, said foundation work on both sides of the operating viaduct has been completed and that the skidding operation would be carried out in phases. He said work would start on the track heading towards the direction of Wu Kai Sha, known as the down track. It would then shift to the up track, which heads towards Tuen Mun. "The main station structures on the down track have been largely completed. We are now installing electrical and mechanical equipment, as well as platform screen doors," Yan said. "We will first conduct the skidding operation on the down track in the first half of next year, followed by the up track in the second half." The MTR, he said, is carrying out ground engineering works and several skidding tests have been conducted, with the results matching expectations. The MTR expects Hung Shui Kiu Station to open in 2030.
 
 Edited by Tony Sabine
@@ -989,25 +1009,5 @@ New QMH clinical block to begin services on Jan 11
 Libby Lee, left, and HA chairman Chan Kin-por meet the media. Photo: RTHK
 
 The Hospital Authority (HA) said clinical services at Queen Mary Hospital will be moved to its new clinical block starting from January 11. A new emergency room at the new facility is expected to open on January 20, while all services at the new building will come into operation by the Lunar New Year, which starts on February 6. Speaking to reporters on Thursday, HA chief executive Libby Lee said authorities have completed inspections of the 28 lifts at the building. Faulty lifts at the new block had delayed the launch of the hospital's clinical services. Lee added that the new facility would become a hub for acute and critical care services on Hong Kong Island. “Following the opening of the new clinical block, Queen Mary Hospital will become the largest public hospital on Hong Kong Island,” she said. “The new building features a rooftop helipad, which can enhance the city’s air rescue network for emergency and critically ill patients while strengthening support for patients on outlying islands. “It reinforces the role of the hospital as a trauma centre.” When there is a major disaster or an incident involving a large number of injured people, the helipad can be used as an emergency landing site for rescue operations, Lee said. She also said the new facility would improve treatment for patients who suffer a stroke or chest pain. The HA hopes to cut the time required for patients to receive treatment from 100 minutes to 50 minutes.
-
-Edited by Edmond Fong
-
-
----
-### Revamped body to keep focus on grassroots retraining
-
-*2026-12-17 18:46*
-
-added by RTHK
-
-Revamped body to keep focus on grassroots retraining
-
-2026-12-17 HKT 18:46
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881909_1_20261217184653.jpg&q=75" alt="Chris Sun joins in a group photo after the Employees Retraining Board signs a memorandum of understanding with Tencent on AI Skills+ Scheme. Photo: RTHK"></div>
-
-Chris Sun joins in a group photo after the Employees Retraining Board signs a memorandum of understanding with Tencent on AI Skills+ Scheme. Photo: RTHK
-
-The Employees Retraining Board will continue to direct its resources to supporting grassroots workers once it has been renamed Upskill Hong Kong next April, Secretary for Labour and Welfare Chris Sun said on Thursday. The renaming is part of the statutory body's official rebranding after the passage of the Employees Retraining Amendment Bill this month. Speaking at a ceremony, Sun said Upskill Hong Kong would uphold its commitment to providing training for local grassroots workers while empowering a resilient, flexible and adaptable workforce that embraces lifelong learning. "Even though we will officially be renamed Upskill Hong Kong starting April 1 next year, our primary duty will remain the same as before, helping our broad grassroots workforce transform," he said, stressing that the majority of the board's resources will still be dedicated to this segment of the labour force. "However, we can all clearly see that alongside economic transformation and continuous technological advancement, the education level of our workforce has also significantly improved." Sun stressed that the board will take on greater responsibilities in the future by catering to grassroots workers while also offering transformational training for employees who are more highly educated. As its first major initiative, Upskill Hong Kong will launch the AI Skills+ Scheme in April to equip the local workforce with practical artificial intelligence skills to navigate technological shifts in the workplace. The 18-month, two-phase scheme will offer around 100 free courses to eligible residents aged 15 or above and is expected to benefit at least 40,000 people. The first stage will feature online modules covering fundamental workplace AI knowledge. Participants who complete the core modules, pass a competency assessment and obtain an e-certificate can then enrol in the second stage. The second phase will include online courses on advanced AI knowledge, alongside face-to-face classes covering practical applications across different sectors.
 
 Edited by Edmond Fong

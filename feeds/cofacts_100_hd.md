@@ -1,3 +1,65 @@
+### 3:58
+
+*2026-12-19 07:59｜Cofacts 真的假的（社群查核資料）*
+
+3
+
+ahmed_elshater... >
+
+登入紀錄暨訂購確認】
+
+【帳號登入資訊】
+
+》您的 Apple 帳號已被
+
+用於在網頁瀏覽器登入
+
+【Apple Store 購物商城】。
+
+作業系統:Windows
+
+(Chrome)
+
+IP 位址:182.249.0.125
+
+【商品訂購資訊】
+
+商品名稱:Apple Gift
+
+Card 電子禮品卡
+
+商品類型:電子禮品卡
+
+禮品卡面額:NT$3,000
+
+購買數量:8張
+
+訂單總金額:
+
++
+
+iMessage
+
+
+---
+### 國際
+
+*2026-12-19 07:30｜Cofacts 真的假的（社群查核資料）*
+
+國際
+
+G20剛結束 川普:這些晶
+
+片…確切地說 在台灣製造
+
+的 也就是在中國製造的
+
+▲美國總統川普。達志影像/美聯社
+
+2026.12.19
+
+
+---
 ### Apple官方通知⚠️
 
 *2026-12-19 07:22｜Cofacts 真的假的（社群查核資料）*
@@ -2183,19 +2245,3 @@ https://youtube.com/shorts/Bd8CXus8ZYg?si=9oQS9oBJJjEvx1-n
 *2026-12-17 22:48｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/ZwsYwdKG-To?si=r6p3z2iO6SNqsyDq
-
-
----
-### https://www.facebook.com/share/v/1E7pno7kog/
-
-*2026-12-17 22:34｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1E7pno7kog/
-
-
----
-### https://youtu.be/XJ9I4pixF-o?si=1lEOPBHRP6gGLPdf
-
-*2026-12-17 16:58｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/XJ9I4pixF-o?si=1lEOPBHRP6gGLPdf

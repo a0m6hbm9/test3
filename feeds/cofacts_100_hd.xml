@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-19T07:22:39.771000+00:00</updated>
+  <updated>2026-12-19T07:59:58.229000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,79 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/TTlQjaIBEY7yIwhpldcb</id>
+    <title>3:58</title>
+    <updated>2026-12-19T07:59:58.229000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>3
+</p>
+<p>ahmed_elshater... >
+</p>
+<p>登入紀錄暨訂購確認】
+</p>
+<p>【帳號登入資訊】
+</p>
+<p>》您的 Apple 帳號已被
+</p>
+<p>用於在網頁瀏覽器登入
+</p>
+<p>【Apple Store 購物商城】。
+</p>
+<p>作業系統:Windows
+</p>
+<p>(Chrome)
+</p>
+<p>IP 位址:182.249.0.125
+</p>
+<p>【商品訂購資訊】
+</p>
+<p>商品名稱:Apple Gift
+</p>
+<p>Card 電子禮品卡
+</p>
+<p>商品類型:電子禮品卡
+</p>
+<p>禮品卡面額:NT$3,000
+</p>
+<p>購買數量:8張
+</p>
+<p>訂單總金額:
+</p>
+<p>+
+</p>
+<p>iMessage
+</p>]]></content>
+    <link href="https://cofacts.tw/article/TTlQjaIBEY7yIwhpldcb"/>
+    <summary>3:58</summary>
+    <published>2026-12-19T07:59:58.229000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/xjk1jaIBEY7yIwhpNtZ6</id>
+    <title>國際</title>
+    <updated>2026-12-19T07:30:04.195000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>國際
+</p>
+<p>G20剛結束 川普:這些晶
+</p>
+<p>片…確切地說 在台灣製造
+</p>
+<p>的 也就是在中國製造的
+</p>
+<p>▲美國總統川普。達志影像/美聯社
+</p>
+<p>2026.12.19
+</p>]]></content>
+    <link href="https://cofacts.tw/article/xjk1jaIBEY7yIwhpNtZ6"/>
+    <summary>國際</summary>
+    <published>2026-12-19T07:30:04.195000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/asdk7b72xjmh</id>
     <title>Apple官方通知⚠️</title>
@@ -2659,31 +2732,5 @@
     <link href="https://cofacts.tw/article/1fpgr2f4zp2oq"/>
     <summary>https://youtube.com/shorts/ZwsYwdKG-To?si=r6p3z2iO6SNqsyDq</summary>
     <published>2026-12-17T22:48:02.110000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1fas0l2s3ilt6</id>
-    <title>https://www.facebook.com/share/v/1E7pno7kog/</title>
-    <updated>2026-12-17T22:34:59.013000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1E7pno7kog/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1fas0l2s3ilt6"/>
-    <summary>https://www.facebook.com/share/v/1E7pno7kog/</summary>
-    <published>2026-12-17T22:34:59.013000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/5a2gkssannud</id>
-    <title>https://youtu.be/XJ9I4pixF-o?si=1lEOPBHRP6gGLPdf</title>
-    <updated>2026-12-17T16:58:59.739000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtu.be/XJ9I4pixF-o?si=1lEOPBHRP6gGLPdf
-</p>]]></content>
-    <link href="https://cofacts.tw/article/5a2gkssannud"/>
-    <summary>https://youtu.be/XJ9I4pixF-o?si=1lEOPBHRP6gGLPdf</summary>
-    <published>2026-12-17T16:58:59.739000+00:00</published>
   </entry>
 </feed>

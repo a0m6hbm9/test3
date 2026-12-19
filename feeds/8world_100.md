@@ -1,3 +1,99 @@
+### 驻日美军再有士兵涉酒驾被捕 新行为准则成效受质疑
+
+*2026-12-19 16:04｜8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_160444.png%3Fitok%3DlJuRkUqv&q=75" alt="日美联合巡逻中。（图：共同社）"></div><p align="center"><em>日美联合巡逻中。（图：共同社）</em></p>
+
+又有一名驻日美军士兵涉嫌酒驾被捕。他可能违反驻日美军早前修订的非执勤时间行为准则，引发外界对新措施成效的质疑。
+
+《共同网》报道，这名29岁的美军士兵今天(19日）凌晨1点15分左右，涉嫌在冲绳市酒后驾驶，被当地警方当场逮捕。车上当时还有另一名美军士兵。
+
+警方表示，嫌疑人的呼气酒精检测结果超标。不过，他否认酒驾，声称当时以为自己已经酒醒。
+
+鉴于驻日美军人员接连涉及抢劫杀人和酒驾等案件，驻日美军这个月修订非执勤时间行为准则，以防止类似事件再次发生。
+
+根据新规定，所有驻日美军军人原则上不得在午夜12点到清晨5点之间在军事基地外饮酒，军阶较低的士兵也不得在这段时间外出。
+
+美军和冲绳市警方昨天（18日）深夜到今天（19日）凌晨，在当地街区展开新规定实施以来的首次日美联合巡逻。日本外交部副部长堀井岩也参与了巡逻。
+
+冲绳县警方也在当地道路设卡检查，涉事美军士兵就是在接受检查时被捕的。
+
+
+---
+### 美国收紧索马里移民政策 逾4000名难民或被驱逐出境
+
+*2026-12-19 15:58｜8world*
+
+摘要：美国进一步收紧索马里移民政策，逾4000名未获合法永久居民身份的索马里难民可能被驱逐。
+
+美国国务院称，索马里对美国构成持续恐怖主义威胁，这些难民可能严重不利于美国外交政策。
+
+美国助理国务卿约翰逊称措施旨在打击福利诈骗；明尼苏达州公共援助诈骗案中近100人被控。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F16%2Fezgif.com-webp-to-jpg-converter-7.jpg%3Fitok%3DRmJDSacl&q=75" alt="美国白宫。（图：路透社）"></div><p align="center"><em>美国白宫。（图：路透社）</em></p>
+
+美国进一步收紧针对索马里移民的政策，超过4000名尚未取得美国合法永久居民身份的索马里难民可能被驱逐出境。
+
+《法新社》报道，美国国务院昨天（18日）发表声明说，这些难民可能对美国外交政策造成严重不利影响。
+
+声明说，索马里对美国构成持续的恐怖主义威胁，并指恐怖分子利用索马里部分地区作为据点，策划和展开恐怖活动。
+
+美国助理国务卿约翰逊（Dylan Johnson）表示，这项措施旨在打击社会福利诈骗行为。他指在美国的索马里人通过公共福利诈骗获取的大量非法所得，被转移到索马里。
+
+拥有全美最大索马里社群的明尼苏达州早前爆出公共援助资金诈骗案，涉及挪用原本用于为儿童提供免费餐食的3亿美元公共拨款。近100人因涉案被控，其中85人是索马里裔。
+
+美国国土安全部早前已撤销索马里公民的临时保护身份。
+
+美国总统特朗普也曾多次公开抨击索马里裔民主党籍联邦众议员奥马尔（Ilhan Omar），并贬低索马里移民为“低智商人士”。
+
+標籤：索马里移民、Somali refugees、驱逐出境、外交政策
+
+
+---
+### 厄瓜多尔严重洪灾 至少11死12人失踪
+
+*2026-12-19 15:32｜8world*
+
+南美洲国家厄瓜多尔发生严重洪灾，造成至少11人死亡，另外12人失踪。《法新社》报道，受厄尔尼诺现象引发的风暴影响，厄瓜多尔近日遭遇强降雨和洪灾。总统诺沃亚（Daniel Noboa）宣布全国进入紧急状态。当地紧急救援部门表示，西部城镇圣维森特（San Vicente）昨天（18日）有九人被发现死亡，另有12人下落不明。附近港口城市曼塔（Manta）也有两人因洪灾丧命。当地媒体播出的画面显示，泥浆夹杂着巨大的原木冲过街道，居民则躲到一栋房屋的露台上避难。两个星期前，圣维森特也发生山体滑坡，多栋房屋被掩埋，造成四人死亡。厄尔尼诺会导致热带太平洋海水温度升高，造成部分地区出现严重干旱，另一些地区则遭遇严重洪灾。联合国世界气象组织指出，今年的厄尔尼诺现象是自1950年有现代记录以来最强的一次。根据厄瓜多尔国家风险管理部门的数据，自8月29日以来，厄尔尼诺现象引发的相关灾害已在全国造成74人死亡。
+
+摘要：厄瓜多尔强降雨引发严重洪灾，造成至少11人死亡、12人失踪。
+
+总统诺沃亚宣布全国进入紧急状态；西部城镇圣维森特灾情最重，18日发现9人死亡。
+
+国家风险管理部门称，自8月29日以来，厄尔尼诺相关灾害已在厄瓜多尔造成74人死亡。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_153212.png%3Fitok%3Dk9Pn4FiK&q=75" alt="南美洲国家厄瓜多尔发生严重洪灾。（图：法新社）"></div>
+
+南美洲国家厄瓜多尔发生严重洪灾。（图：法新社）
+
+南美洲国家厄瓜多尔发生严重洪灾，造成至少11人死亡，另外12人失踪。
+
+《法新社》报道，受厄尔尼诺现象引发的风暴影响，厄瓜多尔近日遭遇强降雨和洪灾。总统诺沃亚（Daniel Noboa）宣布全国进入紧急状态。
+
+当地紧急救援部门表示，西部城镇圣维森特（San Vicente）昨天（18日）有九人被发现死亡，另有12人下落不明。附近港口城市曼塔（Manta）也有两人因洪灾丧命。
+
+当地媒体播出的画面显示，泥浆夹杂着巨大的原木冲过街道，居民则躲到一栋房屋的露台上避难。
+
+两个星期前，圣维森特也发生山体滑坡，多栋房屋被掩埋，造成四人死亡。
+
+厄尔尼诺会导致热带太平洋海水温度升高，造成部分地区出现严重干旱，另一些地区则遭遇严重洪灾。
+
+联合国世界气象组织指出，今年的厄尔尼诺现象是自1950年有现代记录以来最强的一次。
+
+根据厄瓜多尔国家风险管理部门的数据，自8月29日以来，厄尔尼诺现象引发的相关灾害已在全国造成74人死亡。
+
+標籤：厄瓜多尔、洪灾、floods、紧急状态
+
+
+---
 ### 马国男子癫痫发作酿车祸 被误认吸毒驾车遭围殴
 
 *2026-12-19 13:17｜8world*
@@ -48,7 +144,7 @@
 
 根据全国回收机分布位置图，樟宜机场和星耀樟宜目前共设有八台饮料瓶罐回收机，其中三台分别位于第一、第二和第三搭客大厦的过境区内。
 
-有网民上周还在TikTok分享一组照片，讲述父亲喝完在机场过境区购买的矿泉水后，为取回押金，一家人带瓶旅游的经历。
+有网民上周还在分享一组照片，讲述父亲喝完在机场过境区购买的矿泉水后，为取回押金，一家人带瓶旅游的经历。
 
 这名网民幽默地记录下矿泉水瓶在这次旅程中相伴的点滴，赢得不少网友点赞，浏览量已接近9万。
 
@@ -336,112 +432,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 
 ---
-### 泰国轿车横越铁轨遭火车撞飞 33岁女司机重伤
-
-*2026-12-19 10:48｜8world*
-
-摘要：泰国宋卡府17日发生火车撞轿车事故，33岁女司机重伤，轿车车头严重损毁。
-
-事故发生在沙道县一处无栏杆铁路道口；警方初步认为女司机可能未停车查看便横越铁轨。
-
-这是宋卡府三天内第二起类似事故；15日一辆学生接送车与火车相撞，造成1死3伤。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_2.png%3Fitok%3DAMDNyiBt&q=75" alt="泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞。（图：Khaosod English）"></div>
-
-泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞。（图：Khaosod English）
-
-泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞，车头严重损毁，33岁女司机身受重伤。这是当地三天内发生的第二起火车与汽车相撞事故。
-
-泰国媒体Khaosod English报道，事故发生于星期四（17日）早上8点半左右，地点位于宋卡府沙道县巴东勿刹一处铁路道口。事发地点设有停车警示牌，但没有栏杆。
-
-一列从曼谷开往巴东勿刹的45号列车撞上一辆轿车，导致轿车被撞飞至铁轨旁的草地，车头严重损毁。
-
-女司机脸部和身体其他部位也受伤，随后被救援人员送院治疗。
-
-据报道，火车并未严重受损，之后继续驶往巴东勿刹车站。
-
-警方正在调查事故原因，初步认为女司机可能未停车查看是否有火车驶近，便横越铁轨。
-
-据悉，女司机向亲戚借用轿车，事发时正准备归还车辆，事故地点距离车主住家仅约100米。
-
-宋卡府星期二（15日）也发生一起火车与学生接送客货车相撞的事故，造成一人死亡、三人受伤。
-
-事发铁路道口设有自动栏杆，但闭路电视画面显示，客货车当时绕过栏杆驶入铁轨。
-
-標籤：泰国、宋卡府、铁路道口、火车事故、railway accident
-
-
----
-### 北海道外海7.4级地震 国人在机场及札幌感受到震动
-
-*2026-12-19 09:22｜8world*
-
-摘要：日本北海道外海发生7.4级地震，当地民众称摇晃时间长、感觉异样。
-
-身在日本的新加坡人在新千岁机场、札幌和函馆等地感受到震动，有人一度误以为是电影音效。
-
-日本气象厅警告未来约一周再发生大地震风险升高；我国驻东京大使馆提醒在日新加坡人保持警惕。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_10.25.05_am.png%3Fitok%3DUYPCREai&q=75" alt="日本多地感受到晃动。（图：日本气象厅）"></div><p align="center"><em>日本多地感受到晃动。（图：日本气象厅）</em></p>
-
-日本北海道外海发生7.4级地震后，当地民众形容摇晃时间长、感觉异样。身在日本的新加坡人也分享亲身经历，指在机场、札幌及函馆均感受到震动，有人甚至误以为是电影音效。
-
-社交平台Threads上有台湾网民分享照片，显示不少人坐在疑似酒店大厅的地方。
-
-日本网民也在TikTok留言形容，地震持续时间比预期长，摇晃的感觉相当奇怪。有人说自己因害怕而整晚睡不着，也有人形容震动仿佛一直没有停止。
-
-在Facebook群组“Singaporeans in Hokkaido”中，多名新加坡人也绘述亲身经历。有人说在新千岁机场明显感受到震动，也有人在札幌感觉床铺摇晃，身在函馆的网民则说，当地时间晚上10点10分左右感受到震动。
-
-还有新加坡网民开玩笑说，当时正在电影院观看《复仇者联盟：末日》（Avengers: Doomsday），起初还以为是电影音效特别逼真。
-
-日本气象厅警告，当地未来约一周内再发生大地震的风险升高，呼吁民众提高警惕，做好防灾准备。
-
-我国驻东京大使馆也提醒身在日本的新加坡人保持警惕，密切留意最新消息。
-
-標籤：日本北海道、大地震、日本气象厅、Japan earthquake、hokkaido
-
-
----
-### 联合国安理会成员国决定推选代理秘书长
-
-*2026-12-19 10:18｜8world*
-
-摘要：安理会未能就新任联合国秘书长人选达成共识，决定推选代理秘书长暂时领导联合国。
-
-古特雷斯任期本月底届满；联合国宪章未规定职位悬空处理方式，联合国过去也无类似情况。
-
-据知情人士，圭亚那籍联合国副秘书长波拉德获提名出任代理秘书长，初步任期可能为两个月。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_1.png%3Fitok%3Dn4lhO1Vu&q=75" alt="现任秘书长古特雷斯。（图：路透社）"></div><p align="center"><em>现任秘书长古特雷斯。（图：路透社）</em></p>
-
-联合国安全理事会成员国未能就新任联合国秘书长的人选达成共识，因而决定推选一名代理秘书长，暂时领导联合国。
-
-《路透社》报道，巴拿马驻联合国代表阿尔法罗（Eloy Alfaro de Alba）透露，各成员国将征询各自政府的意见，并在下星期一（21日）再次开会，争取就代理秘书长的人选达成共识。
-
-现任秘书长古特雷斯的任期将在这个月底届满。《联合国宪章》并没有规定如何处理秘书长职位悬空的情况，联合国过去也不曾出现秘书长任期届满，却还没有接班人的情况。
-
-报道引述三名知情人士的话说，来自南美洲国家圭亚那（Guyana）的联合国副秘书长波拉德（Catherine Pollard）获提名出任代理秘书长，初步任期可能为两个月，必要时可以延长。
-
-波拉德目前主管联合国的管理战略、政策和合规事务。
-
-安理会成员国这个星期较早时举行第11轮非正式投票，两名热门人选——阿拉伯联合酋长国外交官努赛贝（Lana Nusseibeh）和哥斯达黎加前副总统格林斯潘（Rebeca Grynspan），都未能获得安理会五个常任理事国的一致支持。
-
-標籤：Antonio Guterres、联合国、安全理事会、联合国秘书长
-
-
----
 ### 银丰金融发生网安事故 正调查个人资料是否外泄
 
 *2026-12-19 09:56｜8world*
@@ -506,7 +496,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 
 ---
-### 一文看懂：个人资料外泄恐让骗术更逼真 如何识破骗局及保护自己？
+### 【一文看懂】个人资料外泄恐让骗术更逼真 如何识破骗局及保护自己？
 
 *2026-12-19 08:23｜8world*
 
@@ -566,7 +556,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 陈杰豪也呼吁公众将这些防诈骗资讯分享给亲友，帮助他们识破原本可能信以为真的骗局。
 
-標籤：网络安全事故、cybersecurity、骗局、online scam、个人资料、personal data
+標籤：网络安全事故、cybersecurity、骗局、online scam、个人资料、personal data、一文看懂（1537571）
 
 
 ---
@@ -683,6 +673,46 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2Fscreenshot-2026-11-05-163724.png%3Fitok%3DezbklNG4&q=75" alt="圣诞节和元旦假期 兀兰和大士关卡料持续拥堵"></div>
 
 標籤：兀兰关卡、大士关卡、通关时间、ica、Checkpoint
+
+
+---
+### 泰国轿车横越铁轨遭火车撞飞 33岁女司机重伤
+
+*2026-12-19 10:48｜8world*
+
+摘要：泰国宋卡府17日发生火车撞轿车事故，33岁女司机重伤，轿车车头严重损毁。
+
+事故发生在沙道县一处无栏杆铁路道口；警方初步认为女司机可能未停车查看便横越铁轨。
+
+这是宋卡府三天内第二起类似事故；15日一辆学生接送车与火车相撞，造成1死3伤。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_2.png%3Fitok%3DAMDNyiBt&q=75" alt="泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞。（图：Khaosod English）"></div>
+
+泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞。（图：Khaosod English）
+
+泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞，车头严重损毁，33岁女司机身受重伤。这是当地三天内发生的第二起火车与汽车相撞事故。
+
+泰国媒体Khaosod English报道，事故发生于星期四（17日）早上8点半左右，地点位于宋卡府沙道县巴东勿刹一处铁路道口。事发地点设有停车警示牌，但没有栏杆。
+
+一列从曼谷开往巴东勿刹的45号列车撞上一辆轿车，导致轿车被撞飞至铁轨旁的草地，车头严重损毁。
+
+女司机脸部和身体其他部位也受伤，随后被救援人员送院治疗。
+
+据报道，火车并未严重受损，之后继续驶往巴东勿刹车站。
+
+警方正在调查事故原因，初步认为女司机可能未停车查看是否有火车驶近，便横越铁轨。
+
+据悉，女司机向亲戚借用轿车，事发时正准备归还车辆，事故地点距离车主住家仅约100米。
+
+宋卡府星期二（15日）也发生一起火车与学生接送客货车相撞的事故，造成一人死亡、三人受伤。
+
+事发铁路道口设有自动栏杆，但闭路电视画面显示，客货车当时绕过栏杆驶入铁轨。
+
+標籤：泰国、宋卡府、铁路道口、火车事故、railway accident
 
 
 ---
@@ -956,6 +986,72 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 
 ---
+### 北海道外海7.4级地震 国人在机场及札幌感受到震动
+
+*2026-12-19 09:22｜8world*
+
+摘要：日本北海道外海发生7.4级地震，当地民众称摇晃时间长、感觉异样。
+
+身在日本的新加坡人在新千岁机场、札幌和函馆等地感受到震动，有人一度误以为是电影音效。
+
+日本气象厅警告未来约一周再发生大地震风险升高；我国驻东京大使馆提醒在日新加坡人保持警惕。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_10.25.05_am.png%3Fitok%3DUYPCREai&q=75" alt="日本多地感受到晃动。（图：日本气象厅）"></div><p align="center"><em>日本多地感受到晃动。（图：日本气象厅）</em></p>
+
+日本北海道外海发生7.4级地震后，当地民众形容摇晃时间长、感觉异样。身在日本的新加坡人也分享亲身经历，指在机场、札幌及函馆均感受到震动，有人甚至误以为是电影音效。
+
+社交平台Threads上有台湾网民分享照片，显示不少人坐在疑似酒店大厅的地方。
+
+日本网民也在TikTok留言形容，地震持续时间比预期长，摇晃的感觉相当奇怪。有人说自己因害怕而整晚睡不着，也有人形容震动仿佛一直没有停止。
+
+在Facebook群组“Singaporeans in Hokkaido”中，多名新加坡人也绘述亲身经历。有人说在新千岁机场明显感受到震动，也有人在札幌感觉床铺摇晃，身在函馆的网民则说，当地时间晚上10点10分左右感受到震动。
+
+还有新加坡网民开玩笑说，当时正在电影院观看《复仇者联盟：末日》（Avengers: Doomsday），起初还以为是电影音效特别逼真。
+
+日本气象厅警告，当地未来约一周内再发生大地震的风险升高，呼吁民众提高警惕，做好防灾准备。
+
+我国驻东京大使馆也提醒身在日本的新加坡人保持警惕，密切留意最新消息。
+
+標籤：日本北海道、大地震、日本气象厅、Japan earthquake、hokkaido
+
+
+---
+### 联合国安理会成员国决定推选代理秘书长
+
+*2026-12-19 10:18｜8world*
+
+摘要：安理会未能就新任联合国秘书长人选达成共识，决定推选代理秘书长暂时领导联合国。
+
+古特雷斯任期本月底届满；联合国宪章未规定职位悬空处理方式，联合国过去也无类似情况。
+
+据知情人士，圭亚那籍联合国副秘书长波拉德获提名出任代理秘书长，初步任期可能为两个月。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_1.png%3Fitok%3Dn4lhO1Vu&q=75" alt="现任秘书长古特雷斯。（图：路透社）"></div><p align="center"><em>现任秘书长古特雷斯。（图：路透社）</em></p>
+
+联合国安全理事会成员国未能就新任联合国秘书长的人选达成共识，因而决定推选一名代理秘书长，暂时领导联合国。
+
+《路透社》报道，巴拿马驻联合国代表阿尔法罗（Eloy Alfaro de Alba）透露，各成员国将征询各自政府的意见，并在下星期一（21日）再次开会，争取就代理秘书长的人选达成共识。
+
+现任秘书长古特雷斯的任期将在这个月底届满。《联合国宪章》并没有规定如何处理秘书长职位悬空的情况，联合国过去也不曾出现秘书长任期届满，却还没有接班人的情况。
+
+报道引述三名知情人士的话说，来自南美洲国家圭亚那（Guyana）的联合国副秘书长波拉德（Catherine Pollard）获提名出任代理秘书长，初步任期可能为两个月，必要时可以延长。
+
+波拉德目前主管联合国的管理战略、政策和合规事务。
+
+安理会成员国这个星期较早时举行第11轮非正式投票，两名热门人选——阿拉伯联合酋长国外交官努赛贝（Lana Nusseibeh）和哥斯达黎加前副总统格林斯潘（Rebeca Grynspan），都未能获得安理会五个常任理事国的一致支持。
+
+標籤：Antonio Guterres、联合国、安全理事会、联合国秘书长
+
+
+---
 ### 【一文看懂】亚洲医疗旅游竞争升温 马泰韩抢客 新加坡如何定位？
 
 *2026-12-19 08:25｜8world*
@@ -1163,108 +1259,6 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 古巴国民议会前天（17日）发表声明，誓言一旦美国发动军事行动，古巴将全力反击。
 
 標籤：美国军方、古巴、军事行动、Cuba
-
-
----
-### 日本北海道东部外海发生7.4级地震 再发生强震风险升高
-
-*2026-12-19 08:35｜8world*
-
-摘要：日本北海道东部外海18日晚发生7.4级地震，震源深度52公里，无海啸风险。
-
-日本气象厅警告，北海道根室外海至东北部三陆外海一带再发生大地震风险升高。
-
-当局吁北海道至千叶县七个都道县民众未来一周提高警惕；新加坡驻东京大使馆提醒在日国人留意消息。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012.png%3Fitok%3D2SwSnkNd&q=75" alt="日本北海道东部外海发生地震.（图：共同网）"></div>
-
-日本北海道东部外海发生地震.（图：共同网）
-
-日本北海道东部外海发生7.4级地震，我国驻东京大使馆呼吁在日本的新加坡人密切留意最新消息。日本气象厅也警告，当地再发生大地震的风险升高。
-
-我国驻东京大使馆在社交网站Facebook发文，提醒在日本有需要寻求领事援助的国人，同大使馆联系。
-
-日本《共同社》报道，日本气象厅今天（19日）凌晨将当地时间昨晚9点55分发生的地震震级，从原本的7.2级上调到7.4级，震源深度也从40公里修正为52公里。地震没有引发海啸的危险。
-
-气象厅也发布后续地震警报，指从北海道根室外海到日本东北部三陆外海一带，发生大地震的风险升高。
-
-当局呼吁从北海道到千叶县的七个都道县的民众，在未来一个星期提高警惕，做好随时撤离的准备。
-
-气象厅估计，当地未来七天发生8级或以上地震的概率，已从平时的千分之一提高到百分之一。
-
-北海道警方表示，截至昨晚，没有接到任何伤亡报告。
-
-標籤：日本北海道、大地震、日本气象厅、Japan earthquake、Hokkaido
-
-
----
-### 特朗普：预计明年安排同金正恩举行会晤
-
-*2026-12-19 08:14｜8world*
-
-美国总统特朗普表示，预计明年将安排同朝鲜领导人金正恩举行会晤。《路透社》报道，特朗普昨天（18日）同韩国总统李在明举行会晤时告诉记者，他同金正恩的关系非常好，预计双方会在明年某个时候举行会晤。他也希望韩朝双方能够展开对话。朝鲜驻联合国代表团还未回应特朗普的言论。特朗普一直寻求恢复同金正恩的对话。他在首个总统任期内，曾在2018年和2019年三次同金正恩会晤，但双方最终因为美国要求朝鲜放弃核武器，导致谈判破裂。报道指出，金正恩在特朗普首个任期时，寻求美国放宽制裁；然而，近年来，朝鲜同中国和俄罗斯的关系日益密切，贸易往来的扩大也带动了朝鲜的经济发展，因此，金正恩如今对会晤的意愿可能较低。
-
-摘要：特朗普表示，预计明年将同朝鲜领导人金正恩会晤。
-
-特朗普18日会见韩国总统李在明时说，他同金正恩关系良好，并希望韩朝展开对话。
-
-朝鲜未回应；报道指朝鲜近年同中俄关系更密切，金正恩会晤意愿可能较低。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F63736.PNG%3Fitok%3D5YaDOULP&q=75" alt="资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis"></div><p align="center"><em>资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis</em></p>
-
-资料照片：美国总统特朗普和朝鲜领袖金正恩
-
-图: REUTERS/Leah Millis
-
-美国总统特朗普表示，预计明年将安排同朝鲜领导人金正恩举行会晤。
-
-《路透社》报道，特朗普昨天（18日）同韩国总统李在明举行会晤时告诉记者，他同金正恩的关系非常好，预计双方会在明年某个时候举行会晤。
-
-朝鲜驻联合国代表团还未回应特朗普的言论。
-
-特朗普一直寻求恢复同金正恩的对话。他在首个总统任期内，曾在2018年和2019年三次同金正恩会晤，但双方最终因为美国要求朝鲜放弃核武器，导致谈判破裂。
-
-报道指出，金正恩在特朗普首个任期时，寻求美国放宽制裁；然而，近年来，朝鲜同中国和俄罗斯的关系日益密切，贸易往来的扩大也带动了朝鲜的经济发展，因此，金正恩如今对会晤的意愿可能较低。
-
-標籤：特朗普、金正恩、会晤、kim jung un
-
-
----
-### 美国将全球47个实体列入出口管制名单 包括超速国际印尼分公司
-
-*2026-12-19 08:08｜8world*
-
-摘要：美国商务部把全球47个实体列入出口管制名单，包括超速国际Megaspeed印尼分公司。
-
-这些实体来自多地，被指涉及或可能涉及把先进计算产品转供给美方关注的终端用户或用途，风险相当高。
-
-超速国际此前因涉嫌转运英伟达晶片到中国大陆，其新加坡总部及马来西亚、泰国分公司已被列入名单。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F11%2Ft4iycqsoivldjjeylmbvdy2sbu-ezgif.com-avif-to-png-converter.png%3Fitok%3DDVaKAFGn&q=75" alt="美国商务部。（图：路透社）"></div><p align="center"><em>美国商务部。（图：路透社）</em></p>
-
-美国商务部将全球47个实体列入出口管制名单，包括卷入晶片巨头英伟达风波的云端计算服务供应商超速国际Megaspeed的印度尼西亚分公司。
-
-《法新社》报道，美国商务部表示，这些实体来自巴西、中国大陆、法国、日本、马来西亚、巴基斯坦、新加坡、韩国、台湾、泰国和阿拉伯联合酋长国。它们涉及或可能涉及将先进计算产品转供给美方关注的终端用户，或用于美方关注的用途，风险相当高。
-
-较早前，超速国际因涉嫌将英伟达晶片转运到中国大陆，美国已将这家公司的新加坡总部、马来西亚和泰国分公司列入出口管制名单。
-
-美国商务部长卢特尼克前天（17日）就英伟达风波到国会作证时，受到多名参议员的严厉批评。
-
-卢特尼克也透露，被部分美国官员指控为中国从事间谍活动的超速国际前高管黄乐（Alice Huang）很快就会被提控。不过，美国司法部长布兰奇表示，他并不知情。
-
-標籤：美国商务部、出口管制、英伟达、超速国际、Megaspeed
 
 
 ---
@@ -2340,45 +2334,85 @@ English Premier League
 
 
 ---
-### 马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友
+### 理想混蛋提前与狮城“小混蛋”欢庆圣诞、新年，鸡丁爆料建廷将推出写真集！
 
-*2026-12-18 22:31｜吴淑慧*
+*2026-12-19 10:50｜林家豪*
 
-摘要：《才华横溢出新秀2024》夫妻档马䲰娗、沈少豐今天（18日）通过IG发联合声明，宣布两人“婚姻无效”。
+摘要：台湾乐团理想混蛋19日在新传媒剧院举行“不是因为天气晴朗才见面”演唱会，带着新专辑《偶像包袱》回归狮城，并以多首作品掀起全场合唱。
 
-两人表示结束婚姻不涉互相责怪，原因属私人因素，不会公开详情。
+新加坡是理想混蛋2022年首次海外演出地，这次适逢成军9周年，也是2026年最后一场专场，乐团特别献唱新加坡限定《平衡木》圣诞版。
 
-马䲰娗与沈少豐称今后仍是好友，会继续关心和支持彼此；这也是针对此事唯一公开回应，之后不再受访。
-
-两人感谢外界一路陪伴与支持，也盼大家给予善意和空间，陪他们度过这段转变期。
+理想混蛋全场妙语连珠，点歌、合唱、录视频样样配合，还提前带观众倒数迎接2027年；乐团也表示期待明年10周年再度来新开唱。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
-《才华横溢出新秀2024》夫妻档马䲰娗、沈少豐（曾用名：沈伟洋）今天（18日）透过IG发布联合声明，宣布两人“婚姻无效”。虽然不再是夫妻，但两人依旧是好朋友，也会继续为彼此加油打气。
+（图：CK Star Entertainment ）
 
-两人在声明中表示，一路走来，他们与大家分享了生活中的许多点滴，因此希望由他们亲自宣布这个消息。
+（图：CK Star Entertainment ）
 
-对于结束婚姻关系的原因，两人强调彼此并没有任何责怪，基于私人因素，他们选择不对外透露详情。
+台湾人气创作乐团理想混蛋再度来新开唱！他们带着全新专辑《偶像包袱》回归狮城，于昨天（18日）在新传媒剧院举行“不是因为天气晴朗才见面”演唱会。除了献上新加坡限定曲目，团员们妙语连珠、宠粉有求必应，让“小混蛋”（粉丝昵称）度过一个充满欢笑与惊喜的夜晚。
 
-“我们依然是好朋友，仍然深深关心着彼此，也会继续为对方加油。”
+演唱会一开场，主唱鸡丁、吉他手阿哲和建廷，以及鼓手可沛以一身全黑酷炫造型登场，率先带来节奏强劲的《天真世界的叛徒》，紧接着献唱《离开的一路上》，引发全场大合唱。
 
-两人也表明这份声明将是他们针对此事唯一的公开回应，往后不会再回答相关问题，也不会接受任何采访。
+4名成员随后轮流自我介绍，还不忘秀英文与狮城“小混蛋”互动。可沛更透露自己的英文名字其实是Patrick，艺名则是Look，还入乡随俗，用Singlish向台下歌迷喊话：“You guys are so sexy sia！”
 
-马䲰娗和沈少豐不忘感谢大家一路以来的陪伴，以及过去给予他们的喜爱与支持，希望即使两人不再以夫妻身份同行，大家依然能以同样的善意对待他们，并给予他们一些空间，让他们度过这段转变期。
+鸡丁感慨距离上一次在新加坡举办专场演唱会已有一段时间，直言团员们期待这一天已久。而理想混蛋也准备了新加坡站独有的惊喜，让“小混蛋”一起揭开这个有趣又好玩的夜晚。
 
-两人最后也以一句别具意义的话为声明作结：“Still Sim. Still Bay. Just a different kind of ‘&’.”（依然是沈少豐，依然是马䲰娗，只是换了一种方式相伴。）
+鸡丁也感性表示，理想混蛋的成员当初因学校吉他社而结缘，从未想过有一天能推出自己的专辑、举办演唱会，甚至一路唱到新加坡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F09%2F20261009_ent_e-news_gladys-bay-wins-seoul-international-drama-awards_01.png%3Fitok%3DtrTJZqyJ&q=75" alt="勇夺“杰出亚洲之星：新加坡”大奖 马䲰娗亲赴首尔领奖、走红毯秀韩语！"></div><p align="center"><em>勇夺“杰出亚洲之星：新加坡”大奖 马䲰娗亲赴首尔领奖、走红毯秀韩语！</em></p>
+他坦言，新加坡对理想混蛋有着特别的意义，因为2022年乐团首次到海外演出，就是来到新加坡，因此每次回来都有不一样的心情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F16%2F20260916_ent_singapore-south_korea_romantic_comedy_gladys_bay_02.jpg%3Fitok%3D7AgKDAHF&q=75" alt="马䲰娗再演韩剧！和这两位韩星合演新传媒、韩国共同打造的浪漫喜剧"></div><p align="center"><em>马䲰娗再演韩剧！和这两位韩星合演新传媒、韩国共同打造的浪漫喜剧</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_08.jpg%3Fitok%3D9FeOVdRW&q=75" alt="（图：CK Star Entertainment ）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F24%2F20260724_ent_gladysbay_seoul_international_drama_awards.jpg%3Fitok%3D5kNpzCav&q=75" alt="获逾42%票数，马䲰娗夺首尔国际电视节“杰出亚洲之星”"></div><p align="center"><em>获逾42%票数，马䲰娗夺首尔国际电视节“杰出亚洲之星”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_07.jpg%3Fitok%3D0-f1EwSo&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F14%2F20260514_ent_gladysbay.jpg%3Fitok%3DRtD5PB0f&q=75" alt="入行将近2年，“最佳潜力星”马䲰娗办首场粉丝见面会"></div><p align="center"><em>入行将近2年，“最佳潜力星”马䲰娗办首场粉丝见面会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_06.jpg%3Fitok%3Ddp2fC1-S&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_10.jpg%3Fitok%3DhOGRzX9X&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_05.jpg%3Fitok%3DfE6N766d&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_04.jpg%3Fitok%3DxRiEhtau&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_09.jpg%3Fitok%3DA0gi8JUv&q=75"></div>
+
+适逢理想混蛋成军9周年，新加坡站也是乐团2026年最后一场专场演唱会，4名成员不仅邀请歌迷一起庆生，更特别带来新加坡限定的《平衡木》圣诞版，提前与狮城“小混蛋”欢庆佳节。
+
+团员还在台上化身爱情顾问，鼓励处于暧昧阶段的歌迷趁机告白，意外发现台下竟有一对当天刚结婚的新人，让鸡丁直呼感动。
+
+来到歌迷最期待的点歌环节，理想混蛋出题考验粉丝对乐团歌曲的熟悉程度，可沛还搞笑提醒大家不要点唱BTS的歌曲。
+
+鸡丁笑说：“谢谢你们来看Bestards，BTS！”更自称4人是“混蛋少年团”，逗得全场笑声不断。一名昵称“面包”的资深男歌迷成功获得点歌机会，不仅主动要求鸡丁清唱《被你讨厌也没关系》，还如愿与偶像合唱。
+
+理想混蛋在点歌环节更是对“小混蛋”有求必应，除了满足歌迷的点歌心愿，还应一名女粉丝要求录制视频，督促对方用功读书，展现宠粉的一面。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_03.jpg%3Fitok%3DT_QmRTrS&q=75"></div>
+
+（图：CK Star Entertainment ）
+
+来到encore环节，理想混蛋接连带来《在地球爆炸之前》、《一样会爱上你》、《什么什么》及《一定会的》。团员们与狮城“小混蛋”玩得意犹未尽，直呼现场有种提前跨年的感觉，更带领全场一起倒数，齐喊“Happy New Year”，提前迎接2027年。
+
+吉他手建廷曾在演唱会上破例裸着上身弹奏吉他，大秀健硕身材，鸡丁更在台上爆料，建廷已答应在理想混蛋成军10周年时推出写真集！
+
+鸡丁甚至搞笑地为本地歌迷出谋划策，笑称届时可以请台湾朋友帮忙代购写真集，或直接将写真集运来新加坡，逗乐全场。
+
+演唱会接近尾声，理想混蛋感谢歌迷一路以来的支持，并期待明年迎来成军10周年之际，再度来新开唱。虽然这次的歌单难免有遗珠之憾，但理想混蛋用音乐带来感动，以幽默互动带来欢笑，让这个夜晚格外难忘。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_02.jpg%3Fitok%3D8_EpnIt2&q=75"></div>
+
+（图：CK Star Entertainment ）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261216_ent_bestards.jpg%3Fitok%3DLX2MO2ha&q=75" alt="理想混蛋10年来相爱相杀，新加坡演出要拿榴梿当惩罚！"></div><p align="center"><em>理想混蛋10年来相爱相杀，新加坡演出要拿榴梿当惩罚！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F07%2F20261007_ent_bestards_01.jpg%3Fitok%3D97rWi3Wb&q=75" alt="“不是因为天气晴朗才见面”，台湾乐团理想混蛋12月来新开唱！"></div><p align="center"><em>“不是因为天气晴朗才见面”，台湾乐团理想混蛋12月来新开唱！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F16%2F20250716_ent_groovedriver_01.jpg%3Fitok%3DmuheiB99&q=75" alt="GrooveDriver音乐节回归，Henry Moodie、理想混蛋、Karencici等海内外歌手接力开唱！"></div><p align="center"><em>GrooveDriver音乐节回归，Henry Moodie、理想混蛋、Karencici等海内外歌手接力开唱！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F24%2F20250324_ent_bestards_01.jpg%3Fitok%3DVBeqmvii&q=75" alt="一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲"></div><p align="center"><em>一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲</em></p>
 
 ---
 
@@ -2392,7 +2426,7 @@ English Premier League
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：马䲰娗、Gladys Bay、沈少豐、沈伟洋、Marcus Sim
+標籤：理想混蛋、bestards、可沛、鸡丁、建廷、阿哲
 
 
 ---
@@ -2460,6 +2494,62 @@ English Premier League
 
 
 ---
+### 马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友
+
+*2026-12-18 22:31｜吴淑慧*
+
+摘要：《才华横溢出新秀2024》夫妻档马䲰娗、沈少豐今天（18日）通过IG发联合声明，宣布两人“婚姻无效”。
+
+两人表示结束婚姻不涉互相责怪，原因属私人因素，不会公开详情。
+
+马䲰娗与沈少豐称今后仍是好友，会继续关心和支持彼此；这也是针对此事唯一公开回应，之后不再受访。
+
+两人感谢外界一路陪伴与支持，也盼大家给予善意和空间，陪他们度过这段转变期。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+《才华横溢出新秀2024》夫妻档马䲰娗、沈少豐（曾用名：沈伟洋）今天（18日）透过IG发布联合声明，宣布两人“婚姻无效”。虽然不再是夫妻，但两人依旧是好朋友，也会继续为彼此加油打气。
+
+两人在声明中表示，一路走来，他们与大家分享了生活中的许多点滴，因此希望由他们亲自宣布这个消息。
+
+对于结束婚姻关系的原因，两人强调彼此并没有任何责怪，基于私人因素，他们选择不对外透露详情。
+
+“我们依然是好朋友，仍然深深关心着彼此，也会继续为对方加油。”
+
+两人也表明这份声明将是他们针对此事唯一的公开回应，往后不会再回答相关问题，也不会接受任何采访。
+
+马䲰娗和沈少豐不忘感谢大家一路以来的陪伴，以及过去给予他们的喜爱与支持，希望即使两人不再以夫妻身份同行，大家依然能以同样的善意对待他们，并给予他们一些空间，让他们度过这段转变期。
+
+两人最后也以一句别具意义的话为声明作结：“Still Sim. Still Bay. Just a different kind of ‘&’.”（依然是沈少豐，依然是马䲰娗，只是换了一种方式相伴。）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F09%2F20261009_ent_e-news_gladys-bay-wins-seoul-international-drama-awards_01.png%3Fitok%3DtrTJZqyJ&q=75" alt="勇夺“杰出亚洲之星：新加坡”大奖 马䲰娗亲赴首尔领奖、走红毯秀韩语！"></div><p align="center"><em>勇夺“杰出亚洲之星：新加坡”大奖 马䲰娗亲赴首尔领奖、走红毯秀韩语！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F16%2F20260916_ent_singapore-south_korea_romantic_comedy_gladys_bay_02.jpg%3Fitok%3D7AgKDAHF&q=75" alt="马䲰娗再演韩剧！和这两位韩星合演新传媒、韩国共同打造的浪漫喜剧"></div><p align="center"><em>马䲰娗再演韩剧！和这两位韩星合演新传媒、韩国共同打造的浪漫喜剧</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F24%2F20260724_ent_gladysbay_seoul_international_drama_awards.jpg%3Fitok%3D5kNpzCav&q=75" alt="获逾42%票数，马䲰娗夺首尔国际电视节“杰出亚洲之星”"></div><p align="center"><em>获逾42%票数，马䲰娗夺首尔国际电视节“杰出亚洲之星”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F14%2F20260514_ent_gladysbay.jpg%3Fitok%3DRtD5PB0f&q=75" alt="入行将近2年，“最佳潜力星”马䲰娗办首场粉丝见面会"></div><p align="center"><em>入行将近2年，“最佳潜力星”马䲰娗办首场粉丝见面会</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：马䲰娗、Gladys Bay、沈少豐、沈伟洋、Marcus Sim
+
+
+---
 ### Galaxy Z Fold8实测：一屏三用，工作娱乐兼顾，还是追星好帮手！
 
 *2026-12-19 09:01｜林家豪*
@@ -2475,6 +2565,8 @@ Galaxy AI加入My FanCam与Photo Assist，可自动追踪指定偶像并快速�
 ---
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_galaxyzfold8_03.jpg%3Fitok%3DNrHMTnQV&q=75" alt="（图：Samsung）"></div><p align="center"><em>（图：Samsung）</em></p>
 
 折叠手机不再只是追求大屏幕，轻薄、便携与实用性同样重要。Samsung打造的Galaxy Z Fold8采用全新的宽幅折叠设计，除了改善机身比例与握持手感，更结合多任务处理及Galaxy AI功能，让工作、娱乐、内容创作甚至追星体验更加便利。
 
@@ -2628,75 +2720,15 @@ The Story of Studio Ghibli 日期： 12月18日 - 2027年7月4日 时间： 11am
 
 
 ---
-### BTS“ARIRANG”新加坡站：不负盛名，不负热爱
+### 新加坡缆车2027年3月变Hogwarts “Harry Potter”主题车厢、打卡装置一路玩到2028
 
-*2026-12-18 10:13｜陈秋如*
+*2026-12-18 10:21｜吴淑慧*
 
-BTS的知名度，早已不限于K-pop圈。2013年出道，从韩国出发，从唱出青春的迷茫与热血，到逐渐累积人气，音乐作品也愈发成熟、更具厚度，一路走来，BTS早已在美国乃至全球乐坛占有一席之地。如今，他们终于带着“ARIRANG”世界巡演来到新加坡，怎能不令人期待与兴奋？“12月是BTS的”，这句话在朋友之间俨然已成为一种共识。BTS的影响力在这个月展露无遗，而这场演唱会，更是将这股狂热推向了高潮。场内座无虚席，万千目光汇聚于同一个舞台。昨晚（17日）演唱的歌曲大多来自最新专辑“ARIRANG”，包括开场曲“Hooligan”，以及“Aliens”、“Like Animals”、“SWIM”、“Body to Body”等。此外，“MIC DROP”、“FAKE LOVE”、“Butter”及“Dynamite”等人气歌曲也悉数登场。兼顾新作与经典，相信是一份足以让新老粉丝都感到满足的歌单。成员们也不忘“入乡随俗”，聊天环节多次加入Singlish，逗得粉丝们哈哈大笑。最难忘的是在演唱“IDOL”时，7人绕场一周，身后跟随着一众高举BTS旗帜的舞者，场面甚是气派，也让不同区域的粉丝有机会近距离感受偶像的魅力。粉丝们从四面八方奔赴而来，偶像也主动迈步向他们靠近，这场双向奔赴，在这一刻有了具象的呈现。
+摘要：新加坡缆车宣布，2027年3月1日起推出“Singapore Cable Car x Harry Potter: Celebrate Hogwarts”主题企划，把魔法体验带到花柏山，活动持续至2028年1月。
 
-摘要：BTS自2013年出道后逐步走向全球乐坛，如今携“ARIRANG”世界巡演来到新加坡，演唱会吸引大批粉丝到场，现场座无虚席。
+花柏山线车厢将换上Hogwarts四大学院配色，乘客可在高空欣赏港景；山顶也会设置“Harry Potter”拍照装置，营造沉浸式主题氛围。
 
-当晚演出以新专辑“ARIRANG”歌曲为主，包括“Hooligan”、“Aliens”等，也献唱“MIC DROP”、“FAKE LOVE”、“Butter”、“Dynamite”等热门作品。
-
-BTS在聊天环节加入Singlish拉近距离，并在演唱“IDOL”时绕场与观众互动，展现成熟舞台实力，也延续了与粉丝紧密连结的特点。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_bts-arirang_01.jpg%3Fitok%3DNGXaPWYp&q=75" alt="（摄影：陈秋如）"></div><p align="center"><em>（摄影：陈秋如）</em></p>
-
-BTS的知名度，早已不限于K-pop圈。
-
-2013年出道，从韩国出发，从唱出青春的迷茫与热血，到逐渐累积人气，音乐作品也愈发成熟、更具厚度，一路走来，BTS早已在美国乃至全球乐坛占有一席之地。如今，他们终于带着“ARIRANG”世界巡演来到新加坡，怎能不令人期待与兴奋？
-
-“12月是BTS的”，这句话在朋友之间俨然已成为一种共识。BTS的影响力在这个月展露无遗，而这场演唱会，更是将这股狂热推向了高潮。场内座无虚席，万千目光汇聚于同一个舞台。
-
-昨晚（17日）演唱的歌曲大多来自最新专辑“ARIRANG”，包括开场曲“Hooligan”，以及“Aliens”、“Like Animals”、“SWIM”、“Body to Body”等。此外，“MIC DROP”、“FAKE LOVE”、“Butter”及“Dynamite”等人气歌曲也悉数登场。兼顾新作与经典，相信是一份足以让新老粉丝都感到满足的歌单。
-
-成员们也不忘“入乡随俗”，聊天环节多次加入Singlish，逗得粉丝们哈哈大笑。最难忘的是在演唱“IDOL”时，7人绕场一周，身后跟随着一众高举BTS旗帜的舞者，场面甚是气派，也让不同区域的粉丝有机会近距离感受偶像的魅力。粉丝们从四面八方奔赴而来，偶像也主动迈步向他们靠近，这场双向奔赴，在这一刻有了具象的呈现。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_bts-arirang_02.jpg%3Fitok%3D9YQSa8v9&q=75"></div>
-
-在收获全球性的成功之后，如何不忘初衷，始终认真对待每一次舞台，是每一位歌手的必修课。而BTS当晚的表现，让我感受到，即便已跻身当代最具影响力的男团之列，他们的底色依然是对音乐怀有纯粹热爱的人。功成名就并未消磨这份热爱，反而让他们与音乐、与粉丝之间的联结愈发深厚。这一点，尤其令人动容。
-
-坐在观众席上的我，忽然想起2019年，自己因临时的工作安排，遗憾错过了“Love Yourself”演唱会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_bts-1.jpg%3Fitok%3DnjeAsDsV&q=75" alt="BTS 4场狮城演唱会带动旅游收入 分析师估旅游收入达3亿新元"></div><p align="center"><em>BTS 4场狮城演唱会带动旅游收入 分析师估旅游收入达3亿新元</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3DlN9Edz0Q&q=75" alt="开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？"></div><p align="center"><em>开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_bts-1.jpg%3Fitok%3DSSuPeVDB&q=75" alt="62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：BTS、BTS WORLD TOUR 'ARIRANG' IN SINGAPORE
-
-
----
-### 新加坡最大AI机器人养生馆Natureland Plus进驻Paragon 高压氧舱、石墨烯胶囊、AI推拿一次体验
-
-*2026-12-18 08:48｜吴淑慧*
-
-摘要：Natureland在Paragon开设占地超过4600 ft²的旗舰店Natureland Plus，主打AI机器人养生概念，结合新科技疗程与品牌原有的人手按摩服务。
-
-店内焦点是NIA AI机器人理疗，通过3D扫描和AI穴位定位提供针对性护理，并与治疗师同步进行“Dual Care双效护理”，提升放松与护理效率。
-
-Natureland Plus也推出高压氧治疗、红光热石墨烯胶囊和生物能量足疗等项目；同时保留足底反射疗法、推拿、运动疗法和产前护理等传统人手疗程。
+新加坡缆车礼品店将售卖“Harry Potter”相关商品。票价方面，花柏山线往返成人$33、4至12岁儿童$22，3岁以下免费。
 
 本摘要由AI辅助生成，仅供参考
 
@@ -2704,51 +2736,39 @@ Natureland Plus也推出高压氧治疗、红光热石墨烯胶囊和生物能�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_1.jpg%3Fitok%3D2-kFcdM-&q=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_1.jpg%3Fitok%3DJLStNkLA&q=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_2.jpg%3Fitok%3D49crr7Kd&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_2.jpg%3Fitok%3DfbnPd4JL&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_3.jpg%3Fitok%3DW7eaDF3E&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_3.jpg%3Fitok%3DKEv2Hm0x&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_4.jpg%3Fitok%3DlvswMj2q&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_4.jpg%3Fitok%3DB-FBRxF2&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_5.jpg%3Fitok%3DlBPL5_g3&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_5.jpg%3Fitok%3D5wJkA-4k&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_6.jpg%3Fitok%3DjeoKTYN9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_6.jpg%3Fitok%3DPiV2yiJn&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_7.jpg%3Fitok%3Dos6r8o5K&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_7.jpg%3Fitok%3D5sOTfhUS&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_8.jpg%3Fitok%3Dp8j-nnRn&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_8.jpg%3Fitok%3Dxjz_fVkx&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_9.jpg%3Fitok%3DHsQ2rzUT&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_9.jpg%3Fitok%3DJPWIr_W3&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_10.jpg%3Fitok%3Dhb-yZWz1&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_10.jpg%3Fitok%3DMVtcvAWQ&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_11.jpg%3Fitok%3DsfwJCbn2&q=75"></div>
+麻瓜们，注意啦！新加坡缆车（Singapore Cable Car）宣布，从2027年3月1日起推出“Singapore Cable Car x Harry Potter: Celebrate Hogwarts”主题企划，把Hogwarts的魔法世界带上花柏山和缆车，活动一路持续到2028年1月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_12.jpg%3Fitok%3D2oX1ZI3p&q=75"></div>
+这次企划最吸睛的，是新加坡缆车花柏山线（Mount Faber Line）的车厢将换上Hogwarts四个学院的颜色，Gryffindor、Slytherin、Hufflepuff和Ravenclaw，让乘客在海拔100m的高空，一边看新加坡港景，一边感受魔法氛围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_13.jpg%3Fitok%3D9GgmbRSS&q=75"></div>
+除了主题车厢，花柏山山顶从大厅到登车处还会设置一系列“Harry Potter”主题拍照装置，新加坡缆车礼品店也会售卖“Harry Potter”相关商品，让你把这段魔法旅程带回家。更多细节会在临近开幕时公布。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_14.jpg%3Fitok%3D5MDpYhrM&q=75"></div>
+票价方面，花柏山线往返成人$33、4至12岁儿童$22，3岁以下免费。活动从2027年3月1日持续到2028年1月，横跨近1年，你可以慢慢安排朝圣时间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_15.jpg%3Fitok%3Dt58NQjA-&q=75"></div>
+花柏山 Leisure 集团旗下还有SkyHelix Sentosa、圣淘沙岛巴士游、Arbora @ Mount Faber Peak、Dusk @ Mount Faber Peak等设施，配合这次“Harry Potter”主题，从山顶到缆车都能沉浸在魔法氛围里。2027年3月，记得穿上学院袍，去花柏山搭一趟开往Hogwarts的缆车吧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_16.jpg%3Fitok%3DNMmZ_4R9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F20%2F20251121_ls_mountfaber_pokemon.jpg%3Fitok%3DGCI1uyJt&q=75" alt="Pokémon空降新加坡缆车，let's catch them all！"></div><p align="center"><em>Pokémon空降新加坡缆车，let's catch them all！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_17.jpg%3Fitok%3DP-wECHvi&q=75"></div>
-
-做SPA按摩也可以很“未来感”！Natureland在Paragon开设全新旗舰店Natureland Plus，占地超过4600 ft²，标榜为新加坡最大的AI机器人养生目的地，把AI机器人理疗、高压氧舱、红光热石墨烯胶囊等新科技，与品牌一向擅长的人手按摩结合在一起。
-
-Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的理解，转化成一套精选科技与个人化疗程。旗舰店最吸睛的是NIA AI机器人理疗，全名Nature Intelligence Assistant，利用3D扫描建立身体数码模型，再以AI穴位和身体模型定位，引导针对性疗程。机器人有多模块附件，可做射频、拔罐刮痧和指压按摩。NIA学习过中医专家标注的超过30万个穴位，以及20年以上经验推拿师傅分享的200多种手法，用来支撑AI指压推拿的精准度和舒适度。
-
-不过Natureland Plus强调，科技不是要取代人手，而是和传统手法并行。招牌的Dual Care双效护理就是机器人与人手同时上阵：NIA负责一个部位，治疗师同时处理颈肩或另一区域，让每一分钟都在放松。NIA Body Relief组合由NIA做腹部或背部、或AI指压推拿，治疗师同步做30分钟颈肩护理，促销价从$60+起；NIA AI Body Sculpting则把机器人精准护理和手持射频结合，同时针对腰、手臂和大腿等部位，从$68+起。
-
-除了机器人，店内还有几项独立科技体验。高压氧治疗（HBOT）让顾客在加压环境中呼吸氧气，增加身体组织的氧气供应，常用于运动恢复和保健；硬壳舱可容纳两人，配独立氧气面罩、舒适座椅和温度控制，50分钟疗程首位$90+、第二位$60+，仅限首次体验。红光热石墨烯胶囊则把六项功能集于一身：石墨烯红外线加热、红光疗法、全身振动、零重力姿势、负离子空气技术和五行音乐，30分钟$45+，还可加$10做15分钟智能眼部护理。生物能量足疗则通过脚底温热帮助放松，Dual Care组合把30分钟足疗和30分钟头肩按摩同时进行，$55+。
-
-当然，传统人手疗程依然是核心，足底反射疗法、身体放松疗法、推拿、运动疗法和产前护理都继续提供，治疗师会根据个人舒适度和紧绷部位调整手法。
-
-地点：Paragon，290 Orchard Road #04-47/48/48A，Singapore 238859
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F28%2F20250728_ls_cable-car-sky-dining-5.jpg%3Fitok%3Dn75KzkSJ&q=75" alt="高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴"></div><p align="center"><em>高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴</em></p>
 
 ---
 
@@ -2762,7 +2782,7 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：Natureland Plus、Paragon
+標籤：新加坡缆车、singapore cable car、Harry Potter
 
 
 ---
@@ -2821,104 +2841,6 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：罗青浩、Law Ching-Ho
-
-
----
-### 理想混蛋提前与狮城“小混蛋”欢庆圣诞、新年，鸡丁爆料建廷将推出写真集！
-
-*2026-12-19 10:50｜林家豪*
-
-摘要：台湾乐团理想混蛋19日在新传媒剧院举行“不是因为天气晴朗才见面”演唱会，带着新专辑《偶像包袱》回归狮城，并以多首作品掀起全场合唱。
-
-新加坡是理想混蛋2022年首次海外演出地，这次适逢成军9周年，也是2026年最后一场专场，乐团特别献唱新加坡限定《平衡木》圣诞版。
-
-理想混蛋全场妙语连珠，点歌、合唱、录视频样样配合，还提前带观众倒数迎接2027年；乐团也表示期待明年10周年再度来新开唱。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_01.jpg%3Fitok%3DIwx8A2tQ&q=75" alt="20261219 ent bestards 01"></div><p align="center"><em>20261219 ent bestards 01</em></p>
-
-（图：CK Star Entertainment ）
-
-（图：CK Star Entertainment ）
-
-台湾人气创作乐团理想混蛋再度来新开唱！他们带着全新专辑《偶像包袱》回归狮城，于昨天（18日）在新传媒剧院举行“不是因为天气晴朗才见面”演唱会。除了献上新加坡限定曲目，团员们妙语连珠、宠粉有求必应，让“小混蛋”（粉丝昵称）度过一个充满欢笑与惊喜的夜晚。
-
-演唱会一开场，主唱鸡丁、吉他手阿哲和建廷，以及鼓手可沛以一身全黑酷炫造型登场，率先带来节奏强劲的《天真世界的叛徒》，紧接着献唱《离开的一路上》，引发全场大合唱。
-
-4名成员随后轮流自我介绍，还不忘秀英文与狮城“小混蛋”互动。可沛更透露自己的英文名字其实是Patrick，艺名则是Look，还入乡随俗，用Singlish向台下歌迷喊话：“You guys are so sexy sia！”
-
-鸡丁感慨距离上一次在新加坡举办专场演唱会已有一段时间，直言团员们期待这一天已久。而理想混蛋也准备了新加坡站独有的惊喜，让“小混蛋”一起揭开这个有趣又好玩的夜晚。
-
-鸡丁也感性表示，理想混蛋的成员当初因学校吉他社而结缘，从未想过有一天能推出自己的专辑、举办演唱会，甚至一路唱到新加坡。
-
-他坦言，新加坡对理想混蛋有着特别的意义，因为2022年乐团首次到海外演出，就是来到新加坡，因此每次回来都有不一样的心情。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_08.jpg%3Fitok%3D9FeOVdRW&q=75" alt="（图：CK Star Entertainment ）"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_07.jpg%3Fitok%3D0-f1EwSo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_06.jpg%3Fitok%3Ddp2fC1-S&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_10.jpg%3Fitok%3DhOGRzX9X&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_05.jpg%3Fitok%3DfE6N766d&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_04.jpg%3Fitok%3DxRiEhtau&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_09.jpg%3Fitok%3DA0gi8JUv&q=75"></div>
-
-适逢理想混蛋成军9周年，新加坡站也是乐团2026年最后一场专场演唱会，4名成员不仅邀请歌迷一起庆生，更特别带来新加坡限定的《平衡木》圣诞版，提前与狮城“小混蛋”欢庆佳节。
-
-团员还在台上化身爱情顾问，鼓励处于暧昧阶段的歌迷趁机告白，意外发现台下竟有一对当天刚结婚的新人，让鸡丁直呼感动。
-
-来到歌迷最期待的点歌环节，理想混蛋出题考验粉丝对乐团歌曲的熟悉程度，可沛还搞笑提醒大家不要点唱BTS的歌曲。
-
-鸡丁笑说：“谢谢你们来看Bestards，BTS！”更自称4人是“混蛋少年团”，逗得全场笑声不断。一名昵称“面包”的资深男歌迷成功获得点歌机会，不仅主动要求鸡丁清唱《被你讨厌也没关系》，还如愿与偶像合唱。
-
-理想混蛋在点歌环节更是对“小混蛋”有求必应，除了满足歌迷的点歌心愿，还应一名女粉丝要求录制视频，督促对方用功读书，展现宠粉的一面。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_03.jpg%3Fitok%3DT_QmRTrS&q=75"></div>
-
-（图：CK Star Entertainment ）
-
-来到encore环节，理想混蛋接连带来《在地球爆炸之前》、《一样会爱上你》、《什么什么》及《一定会的》。团员们与狮城“小混蛋”玩得意犹未尽，直呼现场有种提前跨年的感觉，更带领全场一起倒数，齐喊“Happy New Year”，提前迎接2027年。
-
-吉他手建廷曾在演唱会上破例裸着上身弹奏吉他，大秀健硕身材，鸡丁更在台上爆料，建廷已答应在理想混蛋成军10周年时推出写真集！
-
-鸡丁甚至搞笑地为本地歌迷出谋划策，笑称届时可以请台湾朋友帮忙代购写真集，或直接将写真集运来新加坡，逗乐全场。
-
-演唱会接近尾声，理想混蛋感谢歌迷一路以来的支持，并期待明年迎来成军10周年之际，再度来新开唱。虽然这次的歌单难免有遗珠之憾，但理想混蛋用音乐带来感动，以幽默互动带来欢笑，让这个夜晚格外难忘。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_02.jpg%3Fitok%3D8_EpnIt2&q=75"></div>
-
-（图：CK Star Entertainment ）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261216_ent_bestards.jpg%3Fitok%3DLX2MO2ha&q=75" alt="理想混蛋10年来相爱相杀，新加坡演出要拿榴梿当惩罚！"></div><p align="center"><em>理想混蛋10年来相爱相杀，新加坡演出要拿榴梿当惩罚！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F07%2F20261007_ent_bestards_01.jpg%3Fitok%3D97rWi3Wb&q=75" alt="“不是因为天气晴朗才见面”，台湾乐团理想混蛋12月来新开唱！"></div><p align="center"><em>“不是因为天气晴朗才见面”，台湾乐团理想混蛋12月来新开唱！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F16%2F20250716_ent_groovedriver_01.jpg%3Fitok%3DmuheiB99&q=75" alt="GrooveDriver音乐节回归，Henry Moodie、理想混蛋、Karencici等海内外歌手接力开唱！"></div><p align="center"><em>GrooveDriver音乐节回归，Henry Moodie、理想混蛋、Karencici等海内外歌手接力开唱！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F24%2F20250324_ent_bestards_01.jpg%3Fitok%3DVBeqmvii&q=75" alt="一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲"></div><p align="center"><em>一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：理想混蛋、bestards、可沛、鸡丁、建廷、阿哲
 
 
 ---
@@ -3618,6 +3540,66 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 
 ---
+### BTS“ARIRANG”新加坡站：不负盛名，不负热爱
+
+*2026-12-18 10:13｜陈秋如*
+
+BTS的知名度，早已不限于K-pop圈。2013年出道，从韩国出发，从唱出青春的迷茫与热血，到逐渐累积人气，音乐作品也愈发成熟、更具厚度，一路走来，BTS早已在美国乃至全球乐坛占有一席之地。如今，他们终于带着“ARIRANG”世界巡演来到新加坡，怎能不令人期待与兴奋？“12月是BTS的”，这句话在朋友之间俨然已成为一种共识。BTS的影响力在这个月展露无遗，而这场演唱会，更是将这股狂热推向了高潮。场内座无虚席，万千目光汇聚于同一个舞台。昨晚（17日）演唱的歌曲大多来自最新专辑“ARIRANG”，包括开场曲“Hooligan”，以及“Aliens”、“Like Animals”、“SWIM”、“Body to Body”等。此外，“MIC DROP”、“FAKE LOVE”、“Butter”及“Dynamite”等人气歌曲也悉数登场。兼顾新作与经典，相信是一份足以让新老粉丝都感到满足的歌单。成员们也不忘“入乡随俗”，聊天环节多次加入Singlish，逗得粉丝们哈哈大笑。最难忘的是在演唱“IDOL”时，7人绕场一周，身后跟随着一众高举BTS旗帜的舞者，场面甚是气派，也让不同区域的粉丝有机会近距离感受偶像的魅力。粉丝们从四面八方奔赴而来，偶像也主动迈步向他们靠近，这场双向奔赴，在这一刻有了具象的呈现。
+
+摘要：BTS自2013年出道后逐步走向全球乐坛，如今携“ARIRANG”世界巡演来到新加坡，演唱会吸引大批粉丝到场，现场座无虚席。
+
+当晚演出以新专辑“ARIRANG”歌曲为主，包括“Hooligan”、“Aliens”等，也献唱“MIC DROP”、“FAKE LOVE”、“Butter”、“Dynamite”等热门作品。
+
+BTS在聊天环节加入Singlish拉近距离，并在演唱“IDOL”时绕场与观众互动，展现成熟舞台实力，也延续了与粉丝紧密连结的特点。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_bts-arirang_01.jpg%3Fitok%3DNGXaPWYp&q=75" alt="（摄影：陈秋如）"></div><p align="center"><em>（摄影：陈秋如）</em></p>
+
+BTS的知名度，早已不限于K-pop圈。
+
+2013年出道，从韩国出发，从唱出青春的迷茫与热血，到逐渐累积人气，音乐作品也愈发成熟、更具厚度，一路走来，BTS早已在美国乃至全球乐坛占有一席之地。如今，他们终于带着“ARIRANG”世界巡演来到新加坡，怎能不令人期待与兴奋？
+
+“12月是BTS的”，这句话在朋友之间俨然已成为一种共识。BTS的影响力在这个月展露无遗，而这场演唱会，更是将这股狂热推向了高潮。场内座无虚席，万千目光汇聚于同一个舞台。
+
+昨晚（17日）演唱的歌曲大多来自最新专辑“ARIRANG”，包括开场曲“Hooligan”，以及“Aliens”、“Like Animals”、“SWIM”、“Body to Body”等。此外，“MIC DROP”、“FAKE LOVE”、“Butter”及“Dynamite”等人气歌曲也悉数登场。兼顾新作与经典，相信是一份足以让新老粉丝都感到满足的歌单。
+
+成员们也不忘“入乡随俗”，聊天环节多次加入Singlish，逗得粉丝们哈哈大笑。最难忘的是在演唱“IDOL”时，7人绕场一周，身后跟随着一众高举BTS旗帜的舞者，场面甚是气派，也让不同区域的粉丝有机会近距离感受偶像的魅力。粉丝们从四面八方奔赴而来，偶像也主动迈步向他们靠近，这场双向奔赴，在这一刻有了具象的呈现。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_bts-arirang_02.jpg%3Fitok%3D9YQSa8v9&q=75"></div>
+
+在收获全球性的成功之后，如何不忘初衷，始终认真对待每一次舞台，是每一位歌手的必修课。而BTS当晚的表现，让我感受到，即便已跻身当代最具影响力的男团之列，他们的底色依然是对音乐怀有纯粹热爱的人。功成名就并未消磨这份热爱，反而让他们与音乐、与粉丝之间的联结愈发深厚。这一点，尤其令人动容。
+
+坐在观众席上的我，忽然想起2019年，自己因临时的工作安排，遗憾错过了“Love Yourself”演唱会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_bts-1.jpg%3Fitok%3DnjeAsDsV&q=75" alt="BTS 4场狮城演唱会带动旅游收入 分析师估旅游收入达3亿新元"></div><p align="center"><em>BTS 4场狮城演唱会带动旅游收入 分析师估旅游收入达3亿新元</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3DlN9Edz0Q&q=75" alt="开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？"></div><p align="center"><em>开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_bts-1.jpg%3Fitok%3DSSuPeVDB&q=75" alt="62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：BTS、BTS WORLD TOUR 'ARIRANG' IN SINGAPORE
+
+
+---
 ### 华艺节2027音乐阵容再升级，J.Sheon首办狮城大型个人专场
 
 *2026-12-16 08:48｜vibes by 8world*
@@ -3954,11 +3936,11 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 ---
 
-马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友
+理想混蛋提前与狮城“小混蛋”欢庆圣诞、新年，鸡丁爆料建廷将推出写真集！
 
 刘德华红馆开唱甜蜜放闪！台下与朱丽蒨十指紧扣、台上曝光油画风婚照
 
-Galaxy Z Fold8实测：一屏三用，工作娱乐兼顾，还是追星好帮手！
+马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 

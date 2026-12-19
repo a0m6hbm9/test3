@@ -148,7 +148,7 @@ Emergency services were called to the collision at Deep Lead on Saturday morning
 
 
 ---
-### When the group chat buys an apartment block
+### Six friends bought a whole apartment block to hack the housing market
 
 *2026-12-19 02:00｜Annabelle Kablean*
 
@@ -218,11 +218,11 @@ Northern Territory police wanted the driver of a truck that struck and killed a 
 
 
 ---
-### Live: Kiwi openers looking to survive after Inglis's agonising 99
+### Live: Black Caps reach stumps unscathed after Inglis falls for 99
 
 *2026-12-19 00:07｜Chris De Silva, Dean Bilton, and Henry Hanson*
 
-Josh Inglis falls agonisingly short of a third Test century, with Australia all out and New Zealand taking a 21 lead into the second innings in Adelaide. Follow live.
+Kiwi openers Tom Latham and Devon Conway negotiate a tricky little period to reach stumps at 0-25 in their second innings. Follow live.
 
 標籤：Cricket、Sport
 

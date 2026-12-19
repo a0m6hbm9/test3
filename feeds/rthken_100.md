@@ -1,3 +1,27 @@
+### AFCD set for start on Po Pin Chau bans, dog controls
+
+*2026-12-19 15:23*
+
+added by RTHK
+
+AFCD set for start on Po Pin Chau bans, dog controls
+
+2026-12-19 HKT 15:23
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882145_1_20261219141246.jpg&q=75" alt="People who reserve slots for Po Pin Chau trail walks but fail to turn up face six-month bans starting Christmas Day. File photo: RTHK"></div>
+
+People who reserve slots for Po Pin Chau trail walks but fail to turn up face six-month bans starting Christmas Day. File photo: RTHK
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882145_2_20261219152356.jpg&q=75" alt="The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK"></div>
+
+The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK
+
+People who made Po Pin Chau trail reservations but do not turn up will be barred from making new bookings for six months in a move that starts on December 25, Director of Agriculture, Fisheries and Conservation Mickey Lai said on Saturday. Under second-phase rules, the deadline to cancel a booking without being penalised has been relaxed from 48 hours to 24 hours before the time of the slot reserved. Speaking on Commercial Radio, Lai said the first phase of the trial booking system, introduced to ease overcrowding at the popular destination in Sai Kung during peak periods, saw around 50 percent of booked visitors failing to turn up. Meanwhile, he said the government is planning a two-stage legislative review to tighten dog-control duties and impose heavier penalties for animal cruelty. "As a dog owner, you should get vaccinations, obtain a licence and control your dog properly," Lai said. "If you have a large dog and take it out on the street, you must use a leash, a leash no longer than two metres, to lead and control it. "If it falls into a category we consider fighting dogs, the requirement is even stricter: 1.5 metres, and it must wear a muzzle." Lai also said the department is looking to strengthen adoption and re-homing channels with partner welfare groups so owners who can no longer keep their pets have alternatives rather than abandoning them. In addition, proposed amendments to the Prevention of Cruelty to Animals Ordinance, if approved, would allow AFCD officers to apply for a court warrant to enter private premises and remove animals when there are reasonable grounds to suspect abuse was happening. "In many cruelty cases happening inside residences, when our colleagues arrive, under the current law we don’t have the power to deal with them," Lai said. "So we hope that once the law is amended, we’ll have the power to enter where there are reasonable grounds to suspect abuse or possible abuse to handle it." The proposal is also expected to fight back non-medical cosmetic mutilations of pets. "We will increase penalties; in addition, we will list certain acts done to animals in the law to prohibit them, such as tail docking, ear cropping, debarking and for cats, declawing," Lai said. "We will spell these out clearly in the legislation so they are no longer permitted."
+
+Edited by Edmond Fong
+
+
+---
 ### Kai Tak transit 'may stop during extreme weather'
 
 *2026-12-19 13:13*
@@ -531,10 +555,6 @@ added by RTHK
 Action stations as MTR on track for Hung Shui Kiu
 
 2026-12-18 HKT 12:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882006_1_20261218115608.jpg&q=75" alt="Workers assemble one of the modules at the site of the future Hung Shui Kiu Station as a Tuen Ma Line train runs through. Photo courtesy of MTR"></div>
-
-Workers assemble one of the modules at the site of the future Hung Shui Kiu Station as a Tuen Ma Line train runs through. Photo courtesy of MTR
 
 The MTR on Friday said it had started assembling the structures for Hung Shui Kiu Station that will form part of the Tuen Ma Line when its construction is completed. The station is the first in the world to be constructed using a "build first, skid later" approach on an operating railway viaduct. The structures – two modules weighing around 10,000 tonnes each – will be guided into place using a hydraulic skidding system next year. Alan Yan, the railway operator's head of project delivery for New Territories South, said foundation work on both sides of the operating viaduct has been completed and that the skidding operation would be carried out in phases. He said work would start on the track heading towards the direction of Wu Kai Sha, known as the down track. It would then shift to the up track, which heads towards Tuen Mun. "The main station structures on the down track have been largely completed. We are now installing electrical and mechanical equipment, as well as platform screen doors," Yan said. "We will first conduct the skidding operation on the down track in the first half of next year, followed by the up track in the second half." The MTR, he said, is carrying out ground engineering works and several skidding tests have been conducted, with the results matching expectations. The MTR expects Hung Shui Kiu Station to open in 2030.
 
@@ -1171,10 +1191,6 @@ added by RTHK
 Travel platforms 'must play gatekeeper over bookings'
 
 2026-12-17 HKT 14:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881869_1_20261217141207.jpg&q=75" alt="Alaina Shum, right, says travel platforms must proactively inform customers of any changes to service changes. Photo: RTHK"></div>
-
-Alaina Shum, right, says travel platforms must proactively inform customers of any changes to service changes. Photo: RTHK
 
 Consumer Council's Kenneth Chan speaks to Janice Lo
 
@@ -1987,25 +2003,3 @@ Jamie Clarke reports
 Russia and Ukraine exchanged 500 prisoners of war each on Tuesday, both sides said, the first part of a major swap dubbed the "largest" of the almost five-year war. The prisoner swap, the first stage of which was due to take place over Tuesday and Wednesday, was brokered during direct negotiations between the warring sides in November. Russian human rights commissioner Yana Lantratova and Ukrainian counterpart Dmytro Lubinets greeted each other in Belarus ahead of the swap, video published by Russia's state TASS news agency showed. "500 Russian service members have been returned from territory controlled by the Kyiv regime," the Russian defence ministry said in a statement on the state-backed MAX social media platform. "In exchange, 500 Ukrainian Armed Forces prisoners of war were handed over." Ukrainian President Volodymyr Zelensky confirmed the swap, saying on social media that among the released were "people who are seriously ill or severely wounded. Some have been held in Russian captivity since 2022." Images he posted showed the released Ukrainians, many looking gaunt with their heads shaven and wrapped in the country's blue-and-yellow flags as they rejoiced. "The next stages should follow in the very near future," Zelensky added, thanking the United States "for its mediation". US President Donald Trump said on his Truth Social network that the exchanges would involve 1,702 prisoners from each side. Ukraine's POW coordination centre described the agreed exchanges as the "largest ever". Images published by Belarusian state media showed what appeared to be buses carrying Ukrainian POWs travelling towards the Belarusian-Ukrainian border, having been flown into Belarus earlier. The Kremlin said on Friday that Russian President Vladimir Putin proposed the pre-Christmas prisoner exchange in a phone call with Trump. The latest exchange came after Ukraine and Russia confirmed on Monday that their forces would observe a ceasefire over Christmas – both Catholic and Orthodox dates – and the New Year. AFP reporters in northern Ukraine saw families gathering in heated tents ahead of the exchange, braving cold weather, hoping to hear news about their relatives. Many had brought flags and placards featuring images of their loved ones and the dates and locations of when they went missing. Nadiia Ostapovych, a Ukrainian mother whose two sons went missing in combat, said she was holding out hope they would be returned. "They are alive. What does a mother feel? Every mother has a feeling. They are alive. We hope until the very end," she told AFP. She said she came to every prisoner swap between the two sides, in the hope she would be reunited with her sons. Since Russia launched a full-scale war against Ukraine in February 2022, the exchange of prisoners and the remains of fallen fighters have been one of the few areas of cooperation between the warring sides. Both Moscow and Kyiv have exchanged thousands of captive soldiers since the conflict began. US-led efforts to broker an end to the war, Europe's deadliest since World War II, remain deadlocked over multiple issues, including territory. Later on Tuesday a Russian ballistic missile attack on the Ukrainian capital killed at least seven people and caused heating outages, Kyiv Mayor Vitali Klitschko said. Another person was killed in a strike on the Ukrainian-held eastern city of Dnipro, the regional governor Oleksandr Ganja said. (AFP)
 
 Edited by Cecil Wong
-
-
----
-### Death toll in Indian mine disaster rises to 18
-
-*2026-12-16 07:21*
-
-added by RTHK
-
-Death toll in Indian mine disaster rises to 18
-
-2026-12-16 HKT 07:21
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881675_1_20261215235243.jpg&q=75" alt="Relatives of some of the miners who remain trapped underground have been awaiting news of their loved ones as rescue work continues. Photo: Reuters"></div>
-
-Relatives of some of the miners who remain trapped underground have been awaiting news of their loved ones as rescue work continues. Photo: Reuters
-
-The death toll from an explosion in a coal mine that trapped at least 50 miners underground in eastern India has risen to 18, officials said on Wednesday. Rescuers earlier found four bodies in the mine in eastern India, where an explosion two days ago trapped at least 50 miners. Rescue efforts have been hampered by hazardous conditions underground, damaged ventilation infrastructure and difficulties clearing debris from the mine's roadways, the officials overseeing the operation said earlier on condition of anonymity. Some rescue workers have also fallen ill during the operation, adding to the difficulties faced by the teams trying to reach the trapped miners, they said. A team from the National Disaster Response Force found the four bodies inside the mine, Suvendu Adhikari, chief minister of the eastern Indian state of West Bengal, told reporters late on Tuesday. With the location of those bodies, the toll has gone up to five after Sunday's explosion, when one person was killed. The incident has renewed scrutiny of mine safety at a time when the industry is stepping up capacity. Mine deaths in India have almost doubled since 2022, prompting a union to call for an end to privately operated mines. An army team will join rescue operations at the coal mine in Asansol, while a team of mining experts from Australia was expected to arrive in Kathmandu, Nepal's capital, late on Tuesday before travelling to the site, Adhikari said. "The hazardous gas at the site makes the operation extremely dangerous," he said. The mine, Chinakuri No. 3, is in the Raniganj coalfield. India's east, where West Bengal state is situated, is known for its vast coal deposits. Earlier, Eastern Coalfields Ltd (ECL), a subsidiary of state-run Coal India Ltd, the world's biggest coal miner, said rescue teams had established ventilation down to the mine's 27th level out of 32, without disclosing the cause of the blast. Rescuers had advanced 1,190 metres along the mine's roadways, with the trapped miners likely to be about 3,000 metres from the entrance, the officials said earlier. The distance refers to the route inside the mine, not the depth. Outside, relatives gathered near the site, sitting in groups and making phone calls to update family members on the situation. "We have been sitting here for 36 hours, but nobody is telling us anything. We have had no news of him. I will sit here on a fast until death. I will not eat anything or drink water until we hear about him," said 47-year-old Harul Lal Das, whose 27-year-old son-in-law, Amit Kumar Das, is trapped in the mine. "He was our lifeline. If he dies, we will all die. We are lifeless now. Our only hope is that he comes back alive. Only then will we come back to life," Harul Lal Das said. "The reported carbon monoxide concentration exceeding 2,000 parts per million (in the mine), against the permissible limit of 50 ppm in mine roadways, indicates an extremely hazardous atmosphere," said Varun Adhikari, a principal geologist, who has provided technical assistance in tunnelling incidents. The Chinakuri mines have had deadlier accidents in the past. An explosion at Chinakuri No. 1 and No. 2 in 1958 killed 176 miners. "This (latest) disaster is not merely an accident, but the result of gross negligence of safety and practical neglect of appropriate monitoring systems," Colliery Mazdoor Sabha of India, a trade union representing coal mine workers, said in a statement. The union called for the government to remove private developers from coal mines and scrap the revenue-sharing model, and hand all mines that private companies run under these arrangements to Coal India and its subsidiaries. (Reuters) _____________________________
-
-Last updated: 2026-12-16 HKT 11:34
-
-Edited by Tony Sabine
