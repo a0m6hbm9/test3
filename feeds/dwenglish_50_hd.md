@@ -1,3 +1,13 @@
+### US soldier convicted of fraud over Polymarket bets on Maduro's capture
+
+*2026-12-19 01:54*
+
+A US soldier was accused of using his knowledge of plans to capture former Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.
+
+標籤：News
+
+
+---
 ### Trump calls Taiwan-made chips 'made in China'
 
 *2026-12-19 00:08*
@@ -185,16 +195,6 @@ Search and rescue operations are underway after a mudslide killed at least 19 pe
 The US House of Representatives and Senate have approved a bill to keep Chinese automobiles out of the US market for at least 15 years. It now needs President Donald Trump's assent.
 
 標籤：News
-
-
----
-### Why UN's search for a new leader has proven to be so difficult
-
-*2026-12-18 08:29*
-
-UN Secretary-General Antonio Guterres' term ends in two weeks. Despite having a year to decide, the Security Council still hasn't agreed on a successor. How did we get here, and what happens next?
-
-標籤：World
 
 
 ---

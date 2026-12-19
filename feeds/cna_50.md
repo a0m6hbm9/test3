@@ -40,7 +40,7 @@
 
 *2026-12-17 10:48｜更新：2026-12-17 13:13｜李先鳳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1200x900_wmky_0_C20261217000019.jpg&q=75" alt="花蓮縣長選舉驗票結束，國民黨籍候選人游淑貞以238票差距勝出，較原相差357票減少。無黨籍候選人張峻（右）17日到花蓮地院提選舉無效及當選無效之訴，再到地檢署提出妨害投票罪、選罷法等刑事告訴。中央社記者李先鳳攝 115年12月17日"></div><p align="center"><em>花蓮縣長選舉驗票結束，國民黨籍候選人游淑貞以238票差距勝出，較原相差357票減少。無黨籍候選人張峻（右）17日到花蓮地院提選舉無效及當選無效之訴，再到地檢署提出妨害投票罪、選罷法等刑事告訴。中央社記者李先鳳攝 115年12月17日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1200x900_wmky_0_C20261217000019.jpg?w=800&ssl=1&quality=75" alt="花蓮縣長選舉驗票結束，國民黨籍候選人游淑貞以238票差距勝出，較原相差357票減少。無黨籍候選人張峻（右）17日到花蓮地院提選舉無效及當選無效之訴，再到地檢署提出妨害投票罪、選罷法等刑事告訴。中央社記者李先鳳攝 115年12月17日"></div><p align="center"><em>花蓮縣長選舉驗票結束，國民黨籍候選人游淑貞以238票差距勝出，較原相差357票減少。無黨籍候選人張峻（右）17日到花蓮地院提選舉無效及當選無效之訴，再到地檢署提出妨害投票罪、選罷法等刑事告訴。中央社記者李先鳳攝 115年12月17日</em></p>
 
 （中央社記者 李先鳳 花蓮縣17日電）花蓮縣長選舉重新計票結果，國民黨籍游淑貞得票數微幅下修，仍以238票的差距擊敗無黨籍對手張峻。張峻今天到花蓮地院提選舉無效及當選無效之訴，再到地檢署提出妨害投票、違反選罷法等刑事告訴。
 
@@ -320,6 +320,224 @@
 
 
 ---
+### 北市巷弄民宅火警已撲滅無人傷亡　警：不排除人為縱火
+
+*2026-12-19 09:57｜更新：2026-12-19 10:06｜劉建邦*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1200x900_wmky_0_C20261219000007.jpg?w=800&ssl=1&quality=75" alt="台北市警消19日凌晨獲報，中華路2段巷弄1處2層樓建物起火，警消派出大批人車趕赴現場，半小時內撲滅火勢，無人傷亡，警方初步調查不排除人為縱火，已掌握特定對象積極查緝。（翻攝畫面）中央社記者劉建邦傳真 115年12月19日"></div><p align="center"><em>台北市警消19日凌晨獲報，中華路2段巷弄1處2層樓建物起火，警消派出大批人車趕赴現場，半小時內撲滅火勢，無人傷亡，警方初步調查不排除人為縱火，已掌握特定對象積極查緝。（翻攝畫面）中央社記者劉建邦傳真 115年12月19日</em></p>
+
+（中央社記者 劉建邦 台北19日電）台北市中華路2段巷弄1處2層樓建物今天凌晨起火，警消派出大批人車趕赴現場，半小時內撲滅火勢，無人傷亡，轄區警方初步調查不排除人為縱火，已掌握特定對象積極查緝。
+
+台北市消防局凌晨1時14分獲報，中華路2段巷弄民宅發生火警，派22輛消防車、2輛救護車，共68名消防救護員趕赴現場，消防員抵達後發現火警地點為1棟2層樓建物的1樓起火為住宅用途。
+
+經大批消防員積極搶救後，火勢於凌晨1時38分撲滅，火警造成家具、家電被燒毀，燃燒面積約20平方公尺，無人受傷或死亡。
+
+轄區台北市警察局中正第二分局透過文字表示，發生在中華路2段巷弄民宅火警，初步研判是人為縱火，已掌握特定對象積極查緝。
+
+據警方初步掌握，涉案犯嫌疑為1名年約40歲女性租客，詳細起火及案發原因仍待進一步調查釐清。（編輯：李錫璋）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台北市警察局中正第二分局、台北市消防局、台北市
+
+
+---
+### 從包裹到生鮮藥品都能送　貨運自行車助布魯塞爾物流轉型
+
+*2026-12-19 09:52｜更新：2026-12-19 10:06｜吳柏緯*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1350x900_wmky_0_C20261219000008.jpg?w=800&ssl=1&quality=75" alt="Urbike共同創辦人薩拉欽（Renaud Sarrazin）表示，貨運自行車在市中心行駛更快，還能進入貨車無法通行或停車的區域，服務時間壓縮到最低，同時也能改善城市交通問題。中央社記者吳柏緯布魯塞爾攝 115年12月19日"></div><p align="center"><em>Urbike共同創辦人薩拉欽（Renaud Sarrazin）表示，貨運自行車在市中心行駛更快，還能進入貨車無法通行或停車的區域，服務時間壓縮到最低，同時也能改善城市交通問題。中央社記者吳柏緯布魯塞爾攝 115年12月19日</em></p>
+
+（中央社記者 吳柏緯 布魯塞爾18日專電）布魯塞爾交通壅塞與日趨嚴格的通行限制，使傳統物流貨車在市區配送面臨高成本與空間運用難題。比利時自行車物流企業Urbike透過貨運自行車結合數位路徑系統、溫度控管等方案，同時打造微型轉運站，為城市綠色物流轉型提供解方。
+
+在布魯塞爾等歐洲城市，機動車輛面臨嚴重的交通壅塞與通行限制，負責「最後一哩路」配送的傳統貨車常卡在車陣中或是無法停靠，有些社區甚至不能進入，導致配送成本不斷攀升。
+
+總部設於布魯塞爾、同時在根特（Gent）與魯汶（Leuven）營運的自行車物流企業Urbike，8年來致力以貨運自行車與自行車拖車取代傳統貨車。
+
+Urbike共同創辦人薩拉欽（Renaud Sarrazin）接受中央社訪問時表示，貨運自行車在市中心行駛更快，還能進入貨車無法通行或停車的區域，更關鍵的是能直接停在門口，不像貨車常需停在遠處再步行送貨，服務時間壓縮到最低。
+
+在提高配送效率的同時，Urbike也打破外送產業常見的按件計酬模式，為旗下物流騎士提供公平且良好的勞動條件。
+
+薩拉欽指出，將靈活的單車與派單、路徑最佳化的數位工具結合，規劃出高效率的路線，減少無效時間與里程，使得單次配送成本能與傳統貨車抗衡，同時具備獲利能力並保障員工勞動條件。
+
+貨運自行車不僅能運送一般紙箱包裹，也已打入高門檻的冷鏈與醫藥物流。薩拉欽說明，透過資訊系統，能對每件包裹進行即時位置追蹤與溫度監測，例如配送藥品時，每次停靠都會量測並記錄溫度；運送生鮮、魚肉時則搭配符合規定的保冷箱與保溫設備，滿足各項法規要求。
+
+除了實際配送，Urbike的營運模式也與布魯塞爾的城市治理、交通政策緊密扣合。薩拉欽認為，當城市裡有業者能有效接手貨車的配送工作，政策決策者就更有信心修改交通法規與市中心的交通動線。這樣的變化也有助於支持城市推動新的願景與新的交通規劃。
+
+針對市中心土地稀缺且昂貴的痛點，薩拉欽表示，傳統物流業者若要在市中心找一座2000平方公尺的大型倉庫非常困難，所需倉儲規模小的自行車物流在這點上就展現優勢。以Urbike為例，在布魯塞爾安德萊赫特（Anderlecht）的倉庫僅300平方公尺，再搭配市區每座30至100平方公尺的「微型轉運站」即可大規模運作；同時，貨運自行車每次停車僅2至3分鐘，不會違規併排停車造成交通癱瘓，大幅減輕道路空間壓力。
+
+為支撐產業長期發展並邁向零排放物流，Urbike也在布魯塞爾大區政府支持下創辦第一所「貨運自行車騎士學院」，提供為期1個月的全職培訓，涵蓋外送、調度與理貨作業，解決過去企業內部需耗時3個月培訓新人的挑戰。
+
+Urbike同時提供協助企業轉型的服務，讓更多公司加入新型態物流的行列。薩拉欽指出，光是去年就輔導了35家企業導入貨運自行車或替代物流方案，轉型為零排放物流。這些成果顯示，城市最後一哩路轉向零排放物流的速度，可能比想像中更快。（編輯：田瑞華）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：外送、布魯塞爾
+
+
+---
+### 黃仁勳復職內情　輝達致函議員揭曾諮詢美國安官員
+
+*2026-12-19 09:50｜更新：2026-12-19 09:55｜盧映孜*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/2000x1333_wmky_55636648882859_202606010045000000.jpg?w=800&ssl=1&quality=75" alt="輝達執行長黃仁勳。（中央社檔案照片）"></div><p align="center"><em>輝達執行長黃仁勳。（中央社檔案照片）</em></p>
+
+（中央社舊金山18日綜合外電報導）路透社取得的信函顯示，輝達董事會告訴美國聯邦參議員布克，公司重新聘任執行長黃仁勳前，總統川普政府高層官員曾向董事會保證黃仁勳復職不構成國家安全風險。
+
+路透社報導，AI晶片巨擘輝達（NVIDIA）目前正面臨聯邦與州政府調查。川普敦促輝達讓黃仁勳復職後，兩黨部分國會議員不滿情緒升高。
+
+黃仁勳11月12日辭職。董事長瓊斯（Harvey Jones）11月17日表示獨立調查尚未完成，輝達無意讓黃仁勳復職，但6天後公司便宣布黃仁勳復任。國會議員與產業觀察人士仍試圖釐清董事會為何態度大轉彎。
+
+這封日期為12月16日的信函顯示，11月12日至16日期間，部分董事會成員和代表曾與國家情報總監克雷頓（Jay Clayton）和財政部長貝森特（Scott Bessent）等高層官員談論國家與經濟安全議題。
+
+雙方交談時間點在瓊斯表明不會重新聘任黃仁勳之前。貝森特也曾於11月15日表示，輝達需要「從公司外部」尋找新執行長。
+
+根據信函內容，接著在11月22日，副總統范斯（JD Vance）的國安顧問席姆斯（Cliff Sims）告知董事會代表，讓黃仁勳復職不會構成國家安全風險。
+
+輝達隔天宣布黃仁勳復任，稱董事會認為他「是領導輝達的適當人選」，讓他回歸符合公司與股東最佳利益。
+
+布克（Cory Booker）是參議院司法委員會反托拉斯、競爭政策暨消費者權益小組委員會（Judiciary Subcommittee on Antitrust, Competition Policy, and Consumer Rights）民主黨首席議員。他在後續信函中指出，輝達的回覆完全沒有提及川普。川普曾表示是自己「促成」黃仁勳回歸。
+
+美聯社報導，布克說：「這剩下兩種可能：要不是回覆遺漏了董事會與總統的溝通，就是董事會與總統的說法矛盾。」布克表示，董事會提供給他的資訊「未闡明是何重大因素足以讓董事會推翻先前聲明的立場」。
+
+布克已要求與瓊斯會面，並要求輝達在明年1月3日前回答17項問題，包括官員是否曾暗示黃仁勳不會面臨刑事責任。
+
+「紐約時報」今天率先報導這封董事會信函的內容。
+
+與此同時，監督出口管制法規的參議院銀行委員會（Senate Banking Committee）共和黨籍主席史考特（Tim Scott）加強對輝達施壓。
+
+史考特昨天表示，如果瓊斯與輝達法務長泰特（Tim Teter）拒絕自願出席作證，委員會將強制要求兩人作證。史考特今天要求美國中央情報局（CIA）以及司法部、財政部和國務院保存與輝達、Megaspeed及其子公司有關的紀錄。
+
+黃仁勳最初因婚外情引發軒然大波而辭職，其中一名對象是疑似與中國情報單位有關聯的中國女商人黃樂（Alice Huang）。她曾是輝達客戶Megaspeed的高階主管。Megaspeed是新加坡雲端運算公司，因涉嫌協助將晶片走私至中國而受到調查。（編譯： 盧映孜 ）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：黃樂、Megaspeed、史考特、范斯、國安、輝達、黃仁勳、美國中央情報局、川普
+
+
+---
+### 川普預告古巴「戲劇性發展」2年內政權恐變天
+
+*2026-12-19 09:48｜更新：2026-12-19 09:53｜李佩珊*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/800x600_wmkn_893240920962_0.jpg?w=800&ssl=1&quality=75" alt="古巴國旗。（圖取自Unsplash圖庫）"></div><p align="center"><em>古巴國旗。（圖取自Unsplash圖庫）</em></p>
+
+（中央社佛州棕櫚灘18日綜合外電報導）外界盛傳美國可能會對古巴採取軍事行動之際，美國總統川普今天表示，未來2年內古巴將發生「非常戲劇性且正面的事情」。
+
+法新社報導，川普在佛羅里達州被記者問及推翻古巴領導階層的可能性時表示：「我認為在2年之內，古巴將會發生非常戲劇性且正面的事情。進展可能會更快。」川普表示他不願討論具體細節。
+
+他說：「我現在不想一直談論推翻政權或其他任何人，但有些政權即將垮台，它們別無選擇，只能垮台…但你們將會看到結果，而不是光說不練。」
+
+美國今年初推翻委內瑞拉社會主義總統馬杜洛（Nicolas Maduro）後，開始加大對古巴的施壓力道；委內瑞拉是這個由共產黨領導的島國的重要盟友。
+
+隨著媒體報導指出白宮與軍方正在制定行動計畫，外界日益揣測美國可能會對古巴發動類似行動。
+
+川普曾多次聲稱美國可以「拿下」古巴，結束當地60多年的共產統治。他15日在邁阿密舉行的20國集團（G20）峰會上也曾表示，「未來2年內古巴將會發生一些事情」。
+
+華府1月切斷委內瑞拉對古巴的燃料供應，聲稱古巴對美國國家安全構成「非同尋常的威脅」。
+
+幾個月後，華府制裁了與古巴政府有關的大多數交易，幾乎斷絕了古巴的所有收入來源。（編譯： 李佩珊 ）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：馬杜洛、美國、委內瑞拉、古巴、20國集團
+
+
+---
+### 監察院空窗致例行巡察停擺　政院：影響憲政機關交流
+
+*2026-12-19 09:29｜更新：2026-12-19 09:33｜賴于榛*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260803/1200x911_wmky_327529493974_202501220162000000.jpg?w=800&ssl=1&quality=75" alt="圖為監察院外觀。（中央社檔案照片）"></div><p align="center"><em>圖為監察院外觀。（中央社檔案照片）</em></p>
+
+（中央社記者 賴于榛 台北19日電）監察院每年12月例行巡察行政院，但今年因監委人事案全遭立院否決，例行巡察也停擺。行政院指出，立法院近年多次全數否決行政院及總統依法提出的人事提名，已實質影響獨立機關與憲政機關運作與交流，盼立法院行使人事同意權時以國家利益為考量，而非政治攻防。
+
+根據監察院巡迴監察辦法，監察院各委員會在每年12月共同巡察行政院，今年則因監委出缺，巡察停擺。
+
+對於憲政機關運作與交流遭人事同意權影響，行政院發言人李慧芝對記者表示，近年立法院多次全數否決行政院及總統依法提出的人事提名，已對獨立機關及憲政機關的正常運作造成實質影響，立法院行使人事同意權，是憲政體制賦予立法院的重要職權，這項權力的行使，應以國家及人民利益為考量，而非流於政治攻防。
+
+李慧芝說，以憲政機關為例，總統依法提名監察院第7屆正、副院長及監察委員人選在今年9月底遭立法院全數否決，使監察院人事陷入停滯，也導致今年監察院與行政院的例行巡察及憲政交流，無法如期進行；此外，她說，大法官人事案也分別於2024年底及2025年兩度遭立法院全數否決，對憲法法庭及憲政機制的正常運作造成影響。
+
+獨立機關部分，李慧芝提到，先前中央選舉委員會人事案，行政院提名前便主動徵詢立法院各黨團意見，希望透過充分溝通，凝聚共識，結果立法院不僅未能依循事前溝通方向審議，連行政院後續補提的人選也全數否決，使中選會委員無法達到法定人數。
+
+她表示，行政院仍持續依法提出獨立機關委員人選，希望維持機關正常運作，包含7月24日已提出國家通訊傳播委員會（NCC）委員名單，17日也提出公平交易委員會委員名單，期待立法院能針對被提名人的專業能力、公共利益進行實質審查，讓獨立機關能依法行政，確保國家體制能持續運行。（編輯：林淑媛）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：李慧芝、行政院、立法院、總統、憲法法庭、監察院、國家通訊傳播委員會、中央選舉委員會
+
+
+---
 ### 川普：與習近平晚宴幾乎沒談台灣　美國希望兩岸和平
 
 *2026-12-19 09:20｜更新：2026-12-19 09:27｜侯姿瑩*
@@ -362,7 +580,9 @@
 ---
 ### 青聚點首度開放2年期　獎勵金上限提高到180萬元
 
-*2026-12-19 09:19｜陳至中*
+*2026-12-19 09:19｜更新：2026-12-19 10:05｜陳至中*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1200x800_wmky_207835386341_202502070005000000.jpg?w=800&ssl=1&quality=75" alt="教育部表示，培育地方創生人才的「青聚點」開放申請，首度開放2年期的計畫，每年獎勵金上限由新台幣150萬元調高到180萬元，讓地方經營更有延續性。（中央社檔案照片）"></div><p align="center"><em>教育部表示，培育地方創生人才的「青聚點」開放申請，首度開放2年期的計畫，每年獎勵金上限由新台幣150萬元調高到180萬元，讓地方經營更有延續性。（中央社檔案照片）</em></p>
 
 （中央社記者 陳至中 台北19日電）教育部今天表示，培育地方創生人才的「青聚點」開放申請，首度開放2年期的計畫，每年獎勵金上限由新台幣150萬元調高到180萬元，讓地方經營更有延續性。
 
@@ -457,216 +677,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、輝達、中國
-
-
----
-### 武陵櫻花季116/2/13起交管　假藉登山賞櫻禁入園3年
-
-*2026-12-19 09:09｜更新：2026-12-19 09:21｜魯鋼駿*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1200x900_wmkn_0_C20261219000006.jpg?w=800&ssl=1&quality=40" alt="武陵櫻花季明年2月13日至3月1日實施交通管制，雪霸國家公園管理處表示，將加強入園查核，若民眾假藉登山名義取得車輛通行證賞櫻，將處以3年不予許可入園處分。圖為武陵農場露營區櫻花盛開景色。（雪管處提供）中央社記者魯鋼駿傳真 115年12月19日"></div><p align="center"><em>武陵櫻花季明年2月13日至3月1日實施交通管制，雪霸國家公園管理處表示，將加強入園查核，若民眾假藉登山名義取得車輛通行證賞櫻，將處以3年不予許可入園處分。圖為武陵農場露營區櫻花盛開景色。（雪管處提供）中央社記者魯鋼駿傳真 115年12月19日</em></p>
-
-（中央社記者 魯鋼駿 苗栗縣19日電）武陵櫻花季明年2月13日至3月1日實施交通管制，雪霸國家公園管理處表示，將加強入園查核，若民眾假藉登山名義取得車輛通行證賞櫻，將處以3年不予許可入園處分。
-
-雪霸國家公園管理處於臉書（Facebook）表示，為避免民眾假藉登山名義取得車輛通行證，影響其他山友住宿權益及交通疏運秩序，櫻花季期間將加派人力，在登山口、山屋及營地加強入園查核。
-
-據雪管處統計，民國112年武陵櫻花季期間有24人、113年有28人、114年有2人，因違反相關規定遭處以3年不予許可入園處分，今年則無相關違規裁處案件。
-
-雪管處指出，櫻花季交通管制期間，單日往返登山隊伍不核發車輛通行證，籲請山友搭乘合法大眾運輸工具前往；若於登山行程前後1天住宿武陵農場內飯店或露營區，可向住宿單位申辦車輛通行證。
-
-至於多日行程登山隊伍，雪管處預計明年1月15日起受理車輛通行證申請，由領隊至「台灣登山申請一站式服務網」下載並填寫入園車輛登記表，最遲於入園日3天前，以電子郵件或傳真方式向雪管處武陵管理站提出申請。
-
-雪管處提醒，山友若因故無法依原訂行程入園，應於入園日5天前自行取消申請，以利釋出山屋及營地名額供候補隊伍遞補；若遇臨時狀況，最遲應於入園當天提出取消申請，原核發的車輛通行證也將同步失效。
-
-雪管處表示，櫻花季期間仍屬冬季，高山地區可能有積雪、結冰等情形，山友應於行前妥善評估天候、路況及自身體能，備妥必要裝備，審慎評估登山風險。（編輯：李錫璋）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：臉書、雪霸國家公園管理處、武陵農場
-
-
----
-### CNBC：輝達要求雲端業者審查「客戶的客戶」
-
-*2026-12-19 09:08｜更新：2026-12-19 09:31｜張欣瑜*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/2000x1333_wmky_90172444258597_202611160062000000.jpg?w=800&ssl=1&quality=75" alt="輝達台灣分公司外觀。（中央社檔案照片）"></div><p align="center"><em>輝達台灣分公司外觀。（中央社檔案照片）</em></p>
-
-（中央社記者 張欣瑜 舊金山18日專電）輝達（NVIDIA）已要求新興雲端服務供應商（neoclouds）擴大審查範圍，納入透過其直接客戶間接取得算力的企業。2名知情人士告訴財經媒體CNBC，預期新增的法遵審查措施將導致輝達部分晶片延遲出貨。
-
-輝達執行長黃仁勳12月3日在美國聯邦參議院銀行委員會聽證會上表示，對晶片製造商而言，要掌握供應鏈下游數個層級的晶片使用者身分，幾乎是不可能的事。
-
-根據CNBC取得的文件，輝達正採取行動，要求「新興雲端服務商」直接向輝達通報已知或疑似違反美國新出口管制規定的情形。
-
-一般來說，伺服器製造商向輝達購買晶片後，將其安裝於運算系統中，再出售給雲端服務供應商，由後者向客戶出租算力。
-
-文件現在也要求雲端服務供應商審查透過直接客戶取得算力的下游企業，並在輝達要求時提供相關審查紀錄。
-
-2名知情人士透露，由於新增的法遵要求，新興雲端服務商預期輝達部分晶片的出貨將出現延誤。
-
-輝達11月30日宣布擴大出口管制合規計畫，CNBC取得文件報導先前未曾曝光的細節。輝達拒絕置評。美國商務部工業暨安全局（BIS）則未回覆置評請求。
-
-一名新興雲端服務商業者及一名資料中心開發商告訴CNBC，即使在美國商務部工業暨安全局於11月19日實施新規之前，輝達通常也會在晶片交付前，審查租用相關算力的企業。即使晶片透過伺服器製造商出售，輝達通常也會致電進行審查。
-
-如今，隨著輝達落實新規定，新興雲端服務商也須承擔持續審查客戶的責任。
-
-新加坡晶片經銷商SourceIT業務人員魏菲（Wei Fei，暫譯）表示，審查也將延伸至規模較小的交易。即使是小規模晶片系統的銷售，也須遵守新的法遵要求。（編輯：田瑞華）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國商務部工業暨安全局、輝達、黃仁勳
-
-
----
-### 冷氣團南下晚間起明顯降溫　吳德榮：20至22日清晨探8度
-
-*2026-12-19 08:34｜更新：2026-12-19 08:39｜黃巧雯*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/2000x1260_wmky_99711512368995_202603130015000000.jpg?w=800&ssl=1&quality=75" alt="台北市信義區民眾穿著保暖衣物禦寒。（中央社檔案照片）"></div><p align="center"><em>台北市信義區民眾穿著保暖衣物禦寒。（中央社檔案照片）</em></p>
-
-（中央社記者 黃巧雯 台北19日電）氣象專家吳德榮表示，晚間起至明天清晨鋒面挾水氣通過，中部以北明顯降雨，明天至22日清晨受首波大陸冷氣團影響，天氣轉冷，苗栗以北平地最低溫將降至8度左右。
-
-交通部中央氣象署指出，今天鋒面在台灣附近發展，晚間起至明天鋒面通過及大陸冷氣團或強烈大陸冷氣團南下，各地氣溫明顯下降。
-
-中央大學大氣科學系兼任副教授吳德榮今天在氣象應用推廣基金會的「洩天機教室」專欄表示，最新歐洲（ECMWF）模式模擬顯示，今天水氣又逐漸增多，各地區偶有局部短暫雨的機會，白天略偏熱，晚間起至明天清晨鋒面挾水氣通過，中部以北有明顯降雨，南部有局部短暫雨的機會。
-
-氣溫部分，吳德榮指出，預測今天北部攝氏17至27度，中部17至30度，南部18至32度，東部18至29度。
-
-吳德榮表示，最新歐洲模式模擬顯示，明天白天起鋒面東移，北部及東半部仍有局部雨，中南部漸好轉，他提到，21日水氣減少、西半部晴朗穩定，東半部偶有局部短暫雨的機會。
-
-吳德榮指出，明天至22日清晨受首波大陸冷氣團影響，天氣轉冷，明晚至21日晨及22日晨台北測站將首度降至14度左右（符合大陸冷氣團定義），苗栗以北部分縣市的平地最低氣溫將降至8度左右。
-
-吳德榮表示，最新模式模擬顯示，22日白天起至24日冷空氣漸減弱，天氣好轉、氣溫升，而25日至28日另一波冷空氣南下，強度有調強的趨勢，不過，為模式末期的模擬，不確定性較大，需再觀察。（編輯：李錫璋）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：氣象署、中央氣象署、吳德榮、低溫、鋒面、天氣、大陸冷氣團
-
-
----
-### 川普揚言撤駐韓美軍　要求首爾多付軍費弭平順差
-
-*2026-12-19 08:26｜更新：2026-12-19 08:52｜李佩珊*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1024x682_wmkn_251715730435_0.jpg?w=800&ssl=1&quality=75" alt="美國總統川普（右）18日佛羅里達州海湖俱樂部與韓國總統李在明（左）會面。（美聯社）"></div><p align="center"><em>美國總統川普（右）18日佛羅里達州海湖俱樂部與韓國總統李在明（左）會面。（美聯社）</em></p>
-
-（中央社華盛頓18日綜合外電報導）美國總統川普今天威脅，除非韓國支付更多駐韓美軍費用並消除對美貿易順差，否則將撤出駐韓美軍。他在與韓國總統李在明舉行雙邊會談前，對這個關鍵盟友升高施壓。
-
-川普告訴記者：「我們正在研擬某種協議，讓我們的軍隊留下來且皆大歡喜，但你知道，我們在這裡駐紮4萬5000名士兵卻一無所獲，這並不公平。」
-
-川普這番話重提他長期以來要求盟友分攤更多美軍部署成本的主張，並將約2萬8500名駐韓美軍的未來直接與貿易掛鉤。
-
-川普提到美國對首爾有900億美元貿易逆差，並稱華府為韓國提供「免費軍事保護」。
-
-李在明告訴記者：「正如川普總統對我們的要求，我們正持續增加國防預算，長期目標是讓國防支出占國內生產毛額（GDP）的3.5%…我們將靠自己保衛大韓民國，我們今天會再次討論這項議題。」（編譯： 李佩珊 ）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：駐韓美軍、韓國、美國、李在明、川普
-
-
----
-### 早安世界》普發現金1萬先行動支案通過　賴總統：行政團隊做好準備
-
-*2026-12-19 07:15｜更新：2026-12-19 07:17*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/2000x1533_wmky_94714283423473_202612070027000000.jpg?w=800&ssl=1&quality=75" alt="總統賴清德。（中央社檔案照片）"></div><p align="center"><em>總統賴清德。（中央社檔案照片）</em></p>
-
-立法院會18日下午經表決，在國民黨人數優勢下，45票贊成、民眾黨8票反對、民進黨40人棄權，二讀通過國民黨團所提「116年度中央政府總預算普發現金先予動支案」，同意先行動支 普發現金1萬元 預算共2357億1727萬元。總統賴清德表示，為讓民眾農曆年前領到紅包，已請 行政團隊 做好準備；總統與行政院長 卓榮泰 均強調，總預算涵蓋國防、科技、中小微企業轉型等完整規劃，期盼立法院儘速如期完成審議。（ 看完整報導 ）
-
-九合一選舉落幕後共有8席區域立委須補選，中選會18日決議於明年3月13日上午8時至下午4時投票。須補選的8位當選人包含台中市長何欣純、台南市長陳亭妃、高雄市長賴瑞隆、彰化縣長陳素月、雲林縣長劉建國、嘉義縣長蔡易餘、金門縣長陳玉珍及嘉義市長王美惠。12月29日發布選舉公告、明年1月4日至8日受理登記、2月3日抽籤號次、3月3日至12日辦政見會、3月19日公告當選人名單。另外，朝野協商決議，立法院下會期明年2月26日 開議 。（ 看完整報導 ）
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/images/ad/ad750x120.jpg?w=800&ssl=1&quality=75" alt="加入好友"></div><p align="center"><em>加入好友</em></p>
-
-輝達擬對銷往美國境外的 Vera Rubin 200晶片改採「只租不賣」新模式，保留伺服器所有權並與雲端業者分潤。輝達提議，每小時先收約5美元，5至每小時約8美元歸雲端業者，逾8美元部分則由輝達與業者共同分潤；伺服器閒置時輝達可保留租回權利，並評估部分美國境內部署。此舉因應黃仁勳坦承與 Megaspeed 前高層黃樂婚外情及晶片走私疑雲，黃仁勳稱新制有助防堵轉運中國。消息激勵輝達17日盤中一度大漲12%，分析指此舉將讓輝達成為全球 AI算力守門人。（ 看完整報導 ）
-
-美國商務部長盧特尼克17日赴參院銀行委員會，就輝達晶片流入中國作證逾3小時，遭兩黨議員拷問，民主黨議員甚至呼籲其辭職。盧特尼克開場時，直指輝達晶片是由台積電在台製造，又稱若中國真的攻擊台灣就麻煩大了，藉此強調 晶片製造回流 美國的重要性。他也表示，政府將檢視 輝達 監管供應鏈的成效，如果美國政府發現輝達未能妥善審查客戶，輝達可能面臨重罰。盧特尼克預期涉案的 Megaspeed 前高層黃樂等人「很快」將被起訴，不過遭 司法部長 布蘭希駁斥未獲授權，他並將延遲把 Megaspeed 列入實體清單歸咎於財長貝森特等人。（ 看完整報導 ）
-
-日本銀行18日以7比2決議升息1碼至1.5%，創1995年以來新高，也是1989年以來首度一年升息3次，讓總裁 植田和男 以任內第7次升息創戰後紀錄。植田表示，日圓貶值、油價與AI需求推升成本，加上11月核心通膨升至2.6%、補貼縮減，存在逾2%目標風險；升息後日圓仍徘徊1美元兌161日圓附近，他未排除明年1月續升，並稱真正考驗在穩定維持2%。 市場預期 日銀明年可能持續升息，但國內消費疲弱及金融市場波動，也為後續貨幣政策增添變數。 日股 則受美股AI熱潮帶動，日經大漲716.39點收60482.35點。（ 看完整報導 ）
-
-韓國18日召開「韓美戰略投資營運委員會」，拍板撥付總經費223億美元的德州6.5GW AI資料中心燃氣複循環發電廠第2筆投資款76億美元，須於12月22日前匯入I-SPV帳戶；首筆24億美元已於9月30日匯出，計畫正進入開工準備階段，並將協助韓企參與設備供應。美國AI建設持續，台灣 央行 報告提醒，美國期中選舉後加強AI監管，資料中心建置估「趨緩、更貴但不致停擺」，2028年新增用電容量可能遞延至2029年。（ 看完整報導 ）
-
-美光17日宣布投資250億美元在紐約州馬西興建美國首座高頻寬記憶體（HBM）先進封裝廠，預計2031年投產，並與蘋果達成85億美元的美國製記憶體採購協議。美光也預估 第2季營收 達680億美元，優於市場預期的676.4億美元，且2027年HBM產能已近乎售罄，董事會亦批准擴增360億美元股票回購額度。不過，受 出口管制 、中國消費需求疲弱及資料中心監管影響，美光預估將影響2027至2028年需求，盤後股價下跌。（ 看完整報導 ）
-
-美國眾議院「美國與中國共產黨戰略競爭特別委員會」主席穆勒納爾17日公布報告，主張透過對台軍售常態化與制度化、高層與軍事交流常態化、建立美軍輪調部署及共同開發低成本防空系統等10項建議，強化台灣防衛與美方嚇阻力。實務面上，空軍斥資2472億2883萬元「鳳翔專案」對美採購的66架 F-16V （blk70）戰機，第3批3架於18日上午飛抵台東志航基地，其餘3架將配合美方安排接續飛返。（ 看完整報導 ）
-
-美國人口調查與統計局17日公布，在川普政府強硬打擊移民與縮減簽證政策影響下，截至今年7月1日的1年內，美國人口增加50萬7881人，成長率僅0.15%，創歷史新低，總人口達3億4230萬人；其中國際移民淨流失逾2萬8000人，為1954年以來、72年首度移出人數超越移入人數。此外，2026年共有17州及哥倫比亞特區人口減少，創二戰後新高。經濟學家警告，人口與勞動力成長趨緩恐導致新增就業與消費下降，拖累經濟成長。（ 看完整報導 ）
-
-中央社評選2026年台灣10大新聞，由11月28日九合一大選及廢除非核家園公投通過居首；台股9月市值一度躍升全球第四、10月盤中創49,968點新高居次；第3名為5月通車的淡江大橋。其餘依序為北市府與輝達簽訂北士科T17、T18地上權契約、台美對等關稅談判、京華城案柯文哲一審判刑17年、卓榮泰不副署10項法案、115年度總預算史上最晚通過、賴總統秘訪史瓦帝尼及中聯油脂苯駢芘超標事件。中央社另評選 國際 、 兩岸 10大新聞。（ 看完整報導 ）
-
-以下平台上午8時同時發布早安世界，給你最精華的新聞摘要！ 電子報 、 Facebook 、 Instagram限時動態 、 YouTube
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：輝達、普發現金、美國、立法院、立委補選、美光、日銀、升息
 
 
 ---
@@ -950,31 +960,31 @@
 
 
 ---
-### 蕭副總統談AI發展　能源韌性是全球共同挑戰
+### CNBC：輝達要求雲端業者審查「客戶的客戶」
 
-*2026-12-18 19:26｜更新：2026-12-18 21:11｜葉素萍*
+*2026-12-19 09:08｜更新：2026-12-19 09:31｜張欣瑜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1351x900_wmkn_0_C20261218000198.jpg&q=75" alt="副總統蕭美琴18日出席中國電機工程學會會員暨會員代表大會。（總統府提供）中央社記者葉素萍傳真 115年12月18日"></div><p align="center"><em>副總統蕭美琴18日出席中國電機工程學會會員暨會員代表大會。（總統府提供）中央社記者葉素萍傳真 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/2000x1333_wmky_90172444258597_202611160062000000.jpg?w=800&ssl=1&quality=75" alt="輝達台灣分公司外觀。（中央社檔案照片）"></div><p align="center"><em>輝達台灣分公司外觀。（中央社檔案照片）</em></p>
 
-（中央社記者 葉素萍 台北18日電）副總統蕭美琴今天表示，產業發展需要更具韌性的能源基礎，這不僅是台灣，也是全球共同面臨的挑戰，尤其美國正就建置人工智慧資料中心所衍生的能源需求與挑戰進行諸多對話，期盼工程界持續發揮專業，攜手因應全球性挑戰。
+（中央社記者 張欣瑜 舊金山18日專電）輝達（NVIDIA）已要求新興雲端服務供應商（neoclouds）擴大審查範圍，納入透過其直接客戶間接取得算力的企業。2名知情人士告訴財經媒體CNBC，預期新增的法遵審查措施將導致輝達部分晶片延遲出貨。
 
-總統府發布新聞稿指出，蕭副總統下午出席中國電機工程學會會員暨會員代表大會。
+輝達執行長黃仁勳12月3日在美國聯邦參議院銀行委員會聽證會上表示，對晶片製造商而言，要掌握供應鏈下游數個層級的晶片使用者身分，幾乎是不可能的事。
 
-蕭副總統致詞指出，台灣近年科技發展獲全世界肯定，在電機電子、半導體、資通訊等產業均表現亮眼，甚至成為全世界不可或缺的關鍵夥伴。台灣成熟的科技產品及產業供應鏈，都是世界各國積極尋求建立夥伴關係的對象。
+根據CNBC取得的文件，輝達正採取行動，要求「新興雲端服務商」直接向輝達通報已知或疑似違反美國新出口管制規定的情形。
 
-她認為，儘管台灣獲世界各國讚賞，今年經濟成長也有亮眼成績，但仍不能以此自滿，面對未來全球性挑戰，要以韌性串起跨國合作，同時加快腳步，推動新一輪關鍵科技研發及高階人才培育，開創新興產業。
+一般來說，伺服器製造商向輝達購買晶片後，將其安裝於運算系統中，再出售給雲端服務供應商，由後者向客戶出租算力。
 
-蕭副總統指出，近年政府積極推動「AI新十大建設」，包括完善軟硬體基礎建設、協助百工百業導入新興科技，並聚焦量子運算、機器人及矽光子等3項前瞻技術，未來也要仰賴電機工程界持續投入專業，讓國家能在全球高度競爭的環境中持續扮演關鍵角色。
+文件現在也要求雲端服務供應商審查透過直接客戶取得算力的下游企業，並在輝達要求時提供相關審查紀錄。
 
-蕭副總統提到，面對氣候變遷所帶來的新挑戰及淨零排放的迫切需求，包括強化電網韌性等各項國家級建設，都有賴工程界共同投入。產業發展也同樣需要更具韌性的能源基礎，這不僅是台灣，也是全球共同面臨的挑戰。
+2名知情人士透露，由於新增的法遵要求，新興雲端服務商預期輝達部分晶片的出貨將出現延誤。
 
-她說，近期許多工業發展國家也針對新興科技發展所衍生的議題進行不同層次的討論，尤其美國正就建置人工智慧資料中心（AIDC）所衍生的能源需求與挑戰進行諸多對話。期盼工程界持續發揮專業，攜手因應全球性挑戰，讓台灣持續維持全球競爭力及關鍵影響力。
+輝達11月30日宣布擴大出口管制合規計畫，CNBC取得文件報導先前未曾曝光的細節。輝達拒絕置評。美國商務部工業暨安全局（BIS）則未回覆置評請求。
 
-蕭副總統談到，國際社會對AI發展的討論不僅限於能源與電力，也涉及道德層面，包括AI能否帶動人類進步，或者可能遭到不當使用甚至被武器化的風險，以及未來人類與AI互動的倫理議題等。對台灣而言，台灣人民始終以樂觀態度看待未來，期許AI發展能成為工程界的新工具，帶動人類文明發展進步。
+一名新興雲端服務商業者及一名資料中心開發商告訴CNBC，即使在美國商務部工業暨安全局於11月19日實施新規之前，輝達通常也會在晶片交付前，審查租用相關算力的企業。即使晶片透過伺服器製造商出售，輝達通常也會致電進行審查。
 
-她認為，在期待AI帶來正向進步的同時，也需要積極面對其潛在風險，尤其近期資安事件頻傳，應以積極作為因應，並要與時俱進，精準掌握國際上對於AI發展及風險的相關討論，確保國家的安全與進步。
+如今，隨著輝達落實新規定，新興雲端服務商也須承擔持續審查客戶的責任。
 
-蕭副總統期盼，未來產官學研各界持續攜手合作，從研發、設計、生產、製造到行銷，每個環節不斷突破、創新與融合，引領產業蛻變，並確保台灣在世界上的關鍵位置。（編輯：翟思嘉）1151218
+新加坡晶片經銷商SourceIT業務人員魏菲（Wei Fei，暫譯）表示，審查也將延伸至規模較小的交易。即使是小規模晶片系統的銷售，也須遵守新的法遵要求。（編輯：田瑞華）1151219
 
 ---
 
@@ -982,7 +992,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -992,7 +1002,43 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：AI新十大建設、蕭美琴、能源、美國、人工智慧
+標籤：美國商務部工業暨安全局、輝達、黃仁勳
+
+
+---
+### 川普揚言撤駐韓美軍　要求首爾多付軍費弭平順差
+
+*2026-12-19 08:26｜更新：2026-12-19 08:52｜李佩珊*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1024x682_wmkn_251715730435_0.jpg?w=800&ssl=1&quality=75" alt="美國總統川普（右）18日佛羅里達州海湖俱樂部與韓國總統李在明（左）會面。（美聯社）"></div><p align="center"><em>美國總統川普（右）18日佛羅里達州海湖俱樂部與韓國總統李在明（左）會面。（美聯社）</em></p>
+
+（中央社華盛頓18日綜合外電報導）美國總統川普今天威脅，除非韓國支付更多駐韓美軍費用並消除對美貿易順差，否則將撤出駐韓美軍。他在與韓國總統李在明舉行雙邊會談前，對這個關鍵盟友升高施壓。
+
+川普告訴記者：「我們正在研擬某種協議，讓我們的軍隊留下來且皆大歡喜，但你知道，我們在這裡駐紮4萬5000名士兵卻一無所獲，這並不公平。」
+
+川普這番話重提他長期以來要求盟友分攤更多美軍部署成本的主張，並將約2萬8500名駐韓美軍的未來直接與貿易掛鉤。
+
+川普提到美國對首爾有900億美元貿易逆差，並稱華府為韓國提供「免費軍事保護」。
+
+李在明告訴記者：「正如川普總統對我們的要求，我們正持續增加國防預算，長期目標是讓國防支出占國內生產毛額（GDP）的3.5%…我們將靠自己保衛大韓民國，我們今天會再次討論這項議題。」（編譯： 李佩珊 ）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：駐韓美軍、韓國、美國、李在明、川普
 
 
 ---
@@ -1028,7 +1074,7 @@
 
 *2026-12-19 05:50｜更新：2026-12-19 07:48｜徐睿承*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1024x682_wmkn_004635636771_0.jpg?w=800&ssl=1&quality=75" alt="美國聯邦參議院民主黨領袖舒默（前）18日與其他民主黨議員共同召開記者會，闡述新一屆國會優先要務。（美聯社）"></div><p align="center"><em>美國聯邦參議院民主黨領袖舒默（前）18日與其他民主黨議員共同召開記者會，闡述新一屆國會優先要務。（美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1024x682_wmkn_004635636771_0.jpg&q=75" alt="美國聯邦參議院民主黨領袖舒默（前）18日與其他民主黨議員共同召開記者會，闡述新一屆國會優先要務。（美聯社）"></div><p align="center"><em>美國聯邦參議院民主黨領袖舒默（前）18日與其他民主黨議員共同召開記者會，闡述新一屆國會優先要務。（美聯社）</em></p>
 
 （中央社華盛頓18日綜合外電報導）美國聯邦參議院民主黨領袖舒默（Chuck Schumer）今天闡述新一屆國會優先要務時承諾，民主黨將致力減輕一般美國民眾的生活成本、遏止普遍不受歡迎的伊朗戰爭，並對人工智慧（AI）設限。
 
@@ -1070,7 +1116,7 @@
 
 *2026-12-19 04:10｜更新：2026-12-19 07:33｜徐睿承*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1030x773_wmky_768634674946_202611120191000000.jpg?w=800&ssl=1&quality=75" alt="輝達執行長黃仁勳坦承婚外情，外界關注位於新加坡的資料中心業者Megaspeed是否涉及中企規避美國晶片出口管制。圖為Megaspeed位於新加坡中央商業區的辦公室。（中央社檔案照片）"></div><p align="center"><em>輝達執行長黃仁勳坦承婚外情，外界關注位於新加坡的資料中心業者Megaspeed是否涉及中企規避美國晶片出口管制。圖為Megaspeed位於新加坡中央商業區的辦公室。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1030x773_wmky_768634674946_202611120191000000.jpg&q=75" alt="輝達執行長黃仁勳坦承婚外情，外界關注位於新加坡的資料中心業者Megaspeed是否涉及中企規避美國晶片出口管制。圖為Megaspeed位於新加坡中央商業區的辦公室。（中央社檔案照片）"></div><p align="center"><em>輝達執行長黃仁勳坦承婚外情，外界關注位於新加坡的資料中心業者Megaspeed是否涉及中企規避美國晶片出口管制。圖為Megaspeed位於新加坡中央商業區的辦公室。（中央社檔案照片）</em></p>
 
 （中央社華盛頓18日綜合外電報導）美國川普政府今天將數十家企業列入貿易黑名單，其中包括新加坡雲端服務公司Megaspeed的印尼子公司。這是美國在輝達（Nvidia）風波延燒之際，加強打擊先進晶片走私至中國的行動之一。
 
@@ -1118,7 +1164,7 @@ Megaspeed採購數十億美元輝達晶片並涉嫌將其走私至中國，遭�
 
 *2026-12-19 03:52｜更新：2026-12-19 07:15｜廖漢原*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1282x900_wmky_0_C20261219000001.jpg?w=800&ssl=1&quality=75" alt="紐約市長曼達尼（前中）在梁傑財告別式發表談話，敘述梁傑財在紐約的生活。中央社記者廖漢原紐約攝 115年12月19日"></div><p align="center"><em>紐約市長曼達尼（前中）在梁傑財告別式發表談話，敘述梁傑財在紐約的生活。中央社記者廖漢原紐約攝 115年12月19日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1282x900_wmky_0_C20261219000001.jpg&q=75" alt="紐約市長曼達尼（前中）在梁傑財告別式發表談話，敘述梁傑財在紐約的生活。中央社記者廖漢原紐約攝 115年12月19日"></div><p align="center"><em>紐約市長曼達尼（前中）在梁傑財告別式發表談話，敘述梁傑財在紐約的生活。中央社記者廖漢原紐約攝 115年12月19日</em></p>
 
 （中央社記者 廖漢原 紐約18日專電）在紐約地鐵站遭青少年暴力攻擊身亡的中國移民梁傑財的親屬，今天在布魯克林舉行告別式。紐約州長與市長等政要出席，民眾在殯儀館路旁悼念，要求修改法律與推動族裔正義。
 
@@ -1126,7 +1172,7 @@ Megaspeed採購數十億美元輝達晶片並涉嫌將其走私至中國，遭�
 
 民眾在上午8時開放弔唁前已在殯儀館外排隊等候，紐約市警方在場維持秩序。
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/820x1200_wmky_0_C20261219000004.jpg?w=800&ssl=1&quality=65" alt="梁傑財告別式場外擺設遺照供出席人士悼念。中央社記者廖漢原紐約攝 115年12月19日"></div><p align="center"><em>梁傑財告別式場外擺設遺照供出席人士悼念。中央社記者廖漢原紐約攝 115年12月19日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F820x1200_wmky_0_C20261219000004.jpg&q=60" alt="梁傑財告別式場外擺設遺照供出席人士悼念。中央社記者廖漢原紐約攝 115年12月19日"></div><p align="center"><em>梁傑財告別式場外擺設遺照供出席人士悼念。中央社記者廖漢原紐約攝 115年12月19日</em></p>
 
 梁傑財的親友與表弟吳繼明等出席告別式，紐約州長侯可（Kathy Hochul）、紐約市長曼達尼（Zohran Mamdani）、紐約選出的聯邦眾議員孟昭文與當地民意代表等到場。
 
@@ -1144,11 +1190,11 @@ Megaspeed採購數十億美元輝達晶片並涉嫌將其走私至中國，遭�
 
 梁傑財命喪地鐵站與司法審訊發展，過去兩週引起全美關注。紐約市與美國主要城市陸續舉行大型集會遊行，要求政治人物關注種族歧視、亞裔安全、青少年法律刑責等問題。（編輯：徐睿承）1151219
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1200x900_wmky_0_C20261219000003.jpg?w=800&ssl=1&quality=75" alt="在紐約地鐵站遇暴力身亡的中國移民廚師梁傑財親屬，在布魯克林一處殯儀館為亡者舉行告別式。中央社記者廖漢原紐約攝 115年12月19日"></div><p align="center"><em>在紐約地鐵站遇暴力身亡的中國移民廚師梁傑財親屬，在布魯克林一處殯儀館為亡者舉行告別式。中央社記者廖漢原紐約攝 115年12月19日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1200x900_wmky_0_C20261219000003.jpg&q=75" alt="在紐約地鐵站遇暴力身亡的中國移民廚師梁傑財親屬，在布魯克林一處殯儀館為亡者舉行告別式。中央社記者廖漢原紐約攝 115年12月19日"></div><p align="center"><em>在紐約地鐵站遇暴力身亡的中國移民廚師梁傑財親屬，在布魯克林一處殯儀館為亡者舉行告別式。中央社記者廖漢原紐約攝 115年12月19日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1200x900_wmky_0_C20261219000002.jpg?w=800&ssl=1&quality=75" alt="梁傑財在布魯克林舉行告別式，紐約州長侯可（前）發表談話。中央社記者廖漢原紐約攝 115年12月19日"></div><p align="center"><em>梁傑財在布魯克林舉行告別式，紐約州長侯可（前）發表談話。中央社記者廖漢原紐約攝 115年12月19日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1200x900_wmky_0_C20261219000002.jpg&q=75" alt="梁傑財在布魯克林舉行告別式，紐約州長侯可（前）發表談話。中央社記者廖漢原紐約攝 115年12月19日"></div><p align="center"><em>梁傑財在布魯克林舉行告別式，紐約州長侯可（前）發表談話。中央社記者廖漢原紐約攝 115年12月19日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1200x900_wmky_0_C20261219000005.jpg?w=800&ssl=1&quality=75" alt="大批紐約華裔市民在布魯克林殯儀館場外聚集，高舉標語並呼喊法律改革等口號。中央社記者廖漢原紐約攝 115年12月19日"></div><p align="center"><em>大批紐約華裔市民在布魯克林殯儀館場外聚集，高舉標語並呼喊法律改革等口號。中央社記者廖漢原紐約攝 115年12月19日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1200x900_wmky_0_C20261219000005.jpg&q=75" alt="大批紐約華裔市民在布魯克林殯儀館場外聚集，高舉標語並呼喊法律改革等口號。中央社記者廖漢原紐約攝 115年12月19日"></div><p align="center"><em>大批紐約華裔市民在布魯克林殯儀館場外聚集，高舉標語並呼喊法律改革等口號。中央社記者廖漢原紐約攝 115年12月19日</em></p>
 
 ---
 
@@ -1167,126 +1213,6 @@ Megaspeed採購數十億美元輝達晶片並涉嫌將其走私至中國，遭�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：梁傑財、曼達尼、侯可、布魯克林
-
-
----
-### 美參院通過跨黨派農業法案　食品補助改革延後2年實施
-
-*2026-12-19 02:34｜徐睿承*
-
-（中央社華盛頓18日綜合外電報導）美國聯邦參議院今天以壓倒性票數通過一項跨黨派農業法案，將農業相關計畫延長5年，並將食品補助制度部分改革延後2年實施，以減輕低收入家庭負擔。這項法案已送交總統川普簽署。
-
-法新社報導，這項法案在參議院以88票贊成、9票反對通過，另有3名議員未投票。此案上週已在聯邦眾議院以376票贊成、43票反對獲得通過。
-
-川普對法案通過表示歡迎，稱這是「跨黨派的重大勝利」，並期待簽署法案。
-
-這項法案將川普2025年稅收法案中的一項規定延後2年實施，規定要求各州分擔「補充營養援助計畫」（Supplemental Nutrition Assistance Program，SNAP）部分經費。這項計畫俗稱「食物券」（food stamps），主要是協助低收入家庭購買食物。
-
-民主黨人之前警告，新增的財政負擔可能危及數百萬低收入美國民眾獲得補助的權益。
-
-參議院農業委員會民主黨首席議員克羅布查（Amy Klobuchar）在社群平台X發文表示：「這項協議…將撤銷未來2年對SNAP的刪減，並為農民、牧場業者及農村社區提供早該到位的援助與確定性。」
-
-這項法案也允許全年販售乙醇含量15%的汽油，稱為E15汽油。這項措施將有利於玉米生產商及生質燃料產業。
-
-此外，法案還納入新的原產國標示規定，要求部分進口牛肉標示原產國。
-
-法案目前已送交川普，等待他簽署生效。（編譯： 徐睿承 ）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：克羅布查、美國聯邦參議院、Snap
-
-
----
-### 北海道地震規模7.2　日本呼籲未來1週警戒
-
-*2026-12-18 23:44｜更新：2026-12-19 08:00｜戴雅真*
-
-（中央社記者 戴雅真 東京19日專電）日本北海道東方外海18日晚間9時55分發生規模7.2地震，北海道別海町觀測到最大震度5強。日本氣象廳與防災廳19日凌晨發布「北海道、三陸外海後續地震注意情報」，呼籲北海道、東北及關東地區共7道縣、182個市町村，未來1週留意可能發生更大規模地震。
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1159x772_wmkn_248418568362_0.jpg?w=800&ssl=1&quality=75" alt="日本北海道東方外海18日晚間發生規模7.2地震，北海道最大震度5強。（圖取自日本氣象廳網頁www.jma.go.jp）"></div><p align="center"><em>日本北海道東方外海18日晚間發生規模7.2地震，北海道最大震度5強。（圖取自日本氣象廳網頁www.jma.go.jp）</em></p>
-
-日本氣象廳指出，這起地震震源深度約40公里，日本沿岸海面可能出現輕微變動，預計不會造成災害。
-
-氣象廳與防災廳19日凌晨0時15分發布注意情報，指出發生更大規模地震的可能性較平時升高。這是繼2025年12月及今年4月後，日本第3度發布。
-
-日本當局未要求居民預先撤離，但呼籲民眾重新確認家具是否固定、備妥緊急避難用品，並維持可立即撤離的準備。若1週內未發生地震，當局將結束這次警戒呼籲。
-
-各地震度方面，北海道別海町觀測到震度5強，根室市、清里町、濱中町、中標津町及標津町震度5弱。北海道函館市、釧路市及斜里町，青森縣八戶市及東通村，以及岩手縣盛岡市等地觀測到震度4。
-
-日本原子力規制委員會表示，東北電力位於青森縣東通村的東通核電廠未發現因地震造成的異常。（編輯：陳正健）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：北海道、日本氣象廳
-
-
----
-### 彭博：盧比歐傾向不選2028總統　考量川普聲望及與范斯交情
-
-*2026-12-18 23:41｜更新：2026-12-19 08:26*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260508/800x600_wmky_646464447545_0.jpg?w=800&ssl=1&quality=75" alt="美國國務卿盧比歐。（中央社檔案照片）"></div><p align="center"><em>美國國務卿盧比歐。（中央社檔案照片）</em></p>
-
-（中央社華盛頓18日綜合外電報導）知情人士透露，美國國務卿盧比歐目前傾向不投入2028年總統大選，原因包括現任總統川普的任期接近尾聲時，共和黨候選人恐面臨艱困選情；以及顧慮到他和副總統范斯的交情。
-
-彭博（Bloomberg News）報導，美國國家廣播公司新聞網（NBC News）和美國選情預測網站「決策台總部」（Decision Desk HQ）最近所做的民調顯示，盧比歐（Marco Rubio）獲得的共和黨選民支持度與范斯（JD Vance）幾乎不分軒輊。
-
-此外根據消息人士說法，親以色列的美國政治捐獻金主因認為范斯對以色列的支持度不夠，而正在力勸盧比歐參選2028年總統。
-
-盧比歐最近也在社群媒體平台X發布一支影片，看起來偏向以美國民眾為受眾帶有競選風格的宣傳片。他之前的幾場演說，包括在希臘的一場，語氣都像是充滿抱負的國家元首。
-
-然而知情人士表示，盧比歐和幕僚仍在考慮他是否在2028年參選。令他可能打消念頭的原因之一，是擔心目前不受歡迎的川普（Donald Trump）在任期即將結束時的社會氣氛，恐令共和黨候選人選情艱困；若現年55歲的盧比歐等到2032年再參選，政治環境可能更有利。
-
-盧比歐的另個考量是，他不太願意挑戰在聯邦參議員時期的好友范斯。盧比歐在2016年便有過與川普競逐共和黨總統提名的經驗，若這次再和范斯在黨內初選激烈廝殺，可能不利他日後再戰。
-
-不過知情人士也說，盧比歐尚未做出最後決定，若川普力促他參選，可能改變他的想法。（編譯：張正芊）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：范斯、美國總統大選、盧比歐、美國國家廣播公司新聞網、共和黨、彭博、川普
 
 
 ---
@@ -1980,7 +1906,7 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 *2026-12-19 06:28｜更新：2026-12-19 06:56｜徐睿承*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260721%2F2000x1333_wmky_66756082202788_202208230002000000.jpg&q=75" alt="圖為美國紐約證券交易所外觀。（中央社檔案照片）"></div><p align="center"><em>圖為美國紐約證券交易所外觀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260721/2000x1333_wmky_66756082202788_202208230002000000.jpg?w=800&ssl=1&quality=75" alt="圖為美國紐約證券交易所外觀。（中央社檔案照片）"></div><p align="center"><em>圖為美國紐約證券交易所外觀。（中央社檔案照片）</em></p>
 
 （中央社紐約18日綜合外電報導）市場對人工智慧（AI）投資熱潮能否持續的疑慮減輕，美股今天連續第3天上漲，延續強勁反彈走勢。
 
@@ -2047,3 +1973,73 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Anthropic、人工智慧、蘋果、輝達、三星電子
+
+
+---
+### 美光財測未滿足市場期待　早盤重挫逾10%
+
+*2026-12-19｜更新：2026-12-19 08:16｜陳正健*
+
+美光財測未滿足市場期待 早盤重挫逾10%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F800x600_wmky_220416203735_0.jpg&q=75" alt="美光科技企業標誌。（中央社檔案照片）"></div><p align="center"><em>美光科技企業標誌。（中央社檔案照片）</em></p>
+
+（中央社紐約18日綜合外電報導）美股今天早盤走高，主要指數在經歷幾個交易日的劇烈波動後，可望週線收紅，但美國記憶體晶片大廠美光科技財測未滿足市場期待，股價重挫逾10%。
+
+美國財經媒體CNBC報導，道瓊工業指數上漲215點，漲幅0.4%；標準普爾500指數上揚0.2%，那斯達克指數也上揚0.2%。三大指數連續第3個交易日走高。
+
+美光科技（Micron Technology）股價今天早盤重挫逾10%。該公司預測本季營收雖高於華爾街預期，但超出幅度有限。
+
+其他半導體股也同步走跌，英特爾（Intel）下跌逾4%，輝達（Nvidia）則下跌2%。（編譯：）1151219
+
+美股延續反彈走勢 道瓊漲逾千點、那指收高4.1%
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美光科技、那斯達克指數、英特爾、輝達、道瓊工業指數、美股、早盤
+
+
+---
+### 東協財經／竣邦-KY增資越南1.15億元　擬建廠購置設備
+
+*2026-12-18 20:27*
+
+機能布料廠竣邦-KY今天代子公司J&B Vietnam Holding Ltd.公告董事會決議現金增資越南子公司J&B Textile Vietnam Co., Ltd.，總金額350萬美元（約新台幣1.15億元）。
+
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+
+（中央社台北18日電）機能布料廠竣邦-KY今天代子公司J&B Vietnam Holding Ltd.公告董事會決議現金增資越南子公司J&B Textile Vietnam Co., Ltd.，總金額350萬美元（約新台幣1.15億元）。
+
+竣邦-KY表示，此次交易目的為興建廠房及設備購置所需資金。
+
+竣邦-KY持續推進越南布局，越南織染2廠今年7月動工後，目前工程進度順利，預計2027年3月完成廠房建置，目標2027年第4季投產；已提前展開品牌合作與訂單洽談，產能建置與市場開發同步進行中。1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：竣邦-KY、越南、Ltd.

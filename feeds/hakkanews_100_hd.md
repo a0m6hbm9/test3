@@ -868,19 +868,19 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-14 19:28｜蔡依璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-t-0.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-t-0.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】文化總會製作的春節特別節目《2027 WE ARE 我們的除夕夜》宣布回歸，迎接開播五週年，今年規劃10大主題單元，延續跨界共演特色，更加碼攜手總統府、中華職棒大聯盟推出國家級聯名周邊「羊年限定聯名帽T」，即日起於「台灣狼」網站開賣，節目則將於2027年2月5日晚間8時播出。
 
 《WE ARE》節目由文化總會製作，過去以跨界共演及融合台灣文化的內容受到觀眾關注。今年迎接第五年，節目將延續娛樂性、設計感與台灣文化特色，規劃跨文化、跨年齡及跨次元單元，目前演出陣容尚未公布，不過文總預告卡司將「跌破大家眼鏡」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-05-2027-we-are-t.webp&q=75" alt="正面實穿「2027 WE ARE 羊年限定聯名帽T」。文總提供"></div><p align="center"><em>正面實穿「2027 WE ARE 羊年限定聯名帽T」。文總提供</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-05-2027-we-are-t.webp?w=1200&ssl=1&quality=75" alt="正面實穿「2027 WE ARE 羊年限定聯名帽T」。文總提供"></div><p align="center"><em>正面實穿「2027 WE ARE 羊年限定聯名帽T」。文總提供</em></p>
 
 這次主視覺邀請到屢獲紐約ADC、iF設計獎、金點設計獎、亞洲最具影響力設計獎等國際大獎肯定的設計師何庭安操刀，以別出心裁又振奮人心的桃紅色作為設計主軸，並延伸出超萌綿羊圖樣，要祝福民眾在新的一年裡「羊羊」得意、「咩」力四射。
 
 配合節目開播五週年，文總也攜手總統府及中華職棒大聯盟推出「2027 WE ARE 羊年限定聯名帽T」，將除夕夜闔家團聚與棒球賽場上的熱血應援精神結合，延伸節目品牌特色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-06-2027-we-are-t-e1797237429809.webp&q=75" alt="反面實穿「2027 WE ARE 羊年限定聯名帽T」。文總提供"></div><p align="center"><em>反面實穿「2027 WE ARE 羊年限定聯名帽T」。文總提供</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-06-2027-we-are-t-e1797237429809.webp?w=1200&ssl=1&quality=75" alt="反面實穿「2027 WE ARE 羊年限定聯名帽T」。文總提供"></div><p align="center"><em>反面實穿「2027 WE ARE 羊年限定聯名帽T」。文總提供</em></p>
 
 文化總會秘書長李厚慶表示，經過幾年累積，《WE ARE》的節目定位逐漸鮮明，為了讓不同世代、不同背景的觀眾，都能在除夕夜找到歸屬感，從節目編排到主題選擇，都以「陪伴感」為重要核心，希望透過節目讓網路世代也能感受年節的純粹感動。
 
@@ -896,7 +896,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-14 18:29｜蔡依璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-2.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-1-2.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】客家電視台推出全新運動實境節目《人生撞走 MAP ME OUT》，以「定向越野」為主題，集結金牌國手林郁婷、文姿云、羅嘉翎，以及楊一展、黃河、曹佑寧、夏騰宏、賈斯汀等9位選手，在禁用導航的情況下，僅憑地圖與指北針尋找目標，考驗體力、判斷力與團隊默契。節目深入台灣山海及客庄秘境，記錄選手在挑戰中突破自我、探索在地文化，預計明年播出。
 
@@ -904,7 +904,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 同樣首度參加運動競賽節目的黃河，則直呼這次體驗「超新鮮、超好玩的！」他表示，平時雖然多專注於戲劇演出，但自己相當喜歡大自然，平時也熱愛親近山林、溪水與野生動物，希望透過比賽認識新朋友，也深入探索各地歷史與在地文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-map-me-out.webp&q=75" alt="人生撞走MAP ME OUT開鏡。客台提供"></div><p align="center"><em>人生撞走MAP ME OUT開鏡。客台提供</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-map-me-out.webp?w=1200&ssl=1&quality=75" alt="人生撞走MAP ME OUT開鏡。客台提供"></div><p align="center"><em>人生撞走MAP ME OUT開鏡。客台提供</em></p>
 
 談到團隊競賽，黃河認為自己比較擅長看地圖解題，但因過去較習慣單車、游泳等個人運動，對團隊合作稍有顧慮，擔心影響其他隊員。他也提到，這次能與《星空下的黑潮島嶼》合作過的老戰友重新合體，感到相當安心，尤其有曹佑寧加入，更讓他放心。
 
@@ -912,7 +912,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 楊一展則對自己的體能及團隊能力有信心，認為自己擅長耐力型任務，若遇到長距離競賽或負重挑戰，應該能夠勝任。他也看重團隊合作中的協調、穩定度，以及鼓勵隊員的能力，認為這些都是團隊競賽的重要關鍵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-file-1797226987.webp&q=75" alt="金牌選手與金獎演員全員九人集結。(左起)楊一展、文姿云、吳念軒、賈斯汀、林郁婷、羅嘉翎、夏騰宏、黃河、曹佑寧。客台提供"></div><p align="center"><em>金牌選手與金獎演員全員九人集結。(左起)楊一展、文姿云、吳念軒、賈斯汀、林郁婷、羅嘉翎、夏騰宏、黃河、曹佑寧。客台提供</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-file-1797226987.webp?w=1200&ssl=1&quality=75" alt="金牌選手與金獎演員全員九人集結。(左起)楊一展、文姿云、吳念軒、賈斯汀、林郁婷、羅嘉翎、夏騰宏、黃河、曹佑寧。客台提供"></div><p align="center"><em>金牌選手與金獎演員全員九人集結。(左起)楊一展、文姿云、吳念軒、賈斯汀、林郁婷、羅嘉翎、夏騰宏、黃河、曹佑寧。客台提供</em></p>
 
 客家電視台表示，《人生撞走 MAP ME OUT》將帶領觀眾透過「定向越野」這項全新形式，探索台灣客家文化與各地風土，「撞走」是客語「迷路」的意思，節目不只帶著一群迷路的選手走進山海與客庄秘境，也將陪伴他們在人生的地圖上尋找出路。隨著選手挑戰不同地形、探索各地風光，觀眾也將看見他們在競賽過程中的成長，以及內心深處那張屬於自己的人生地圖。
 
@@ -930,7 +930,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 《吳濁流全集》計11卷23冊，分中文、日文兩部分，收錄吳濁流自1919年至1976年間作品，包含已出版的小說、散文、漢詩、評論及書簡、未發表手稿。擔任主編之一及日文翻譯的吳佩珍說明，其中收錄十篇未曾以日文出版的短篇小說，並且在翻譯上，特別注重將吳濁流以舊日文假名狀聲的客語標示出來，以客語羅馬字呈現。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-18-file-1794995466.webp&q=75" alt="見證台灣歷史記憶！《吳濁流全集》問世 卓榮泰：補上客家文學重要拼圖"></div><p align="center"><em>見證台灣歷史記憶！《吳濁流全集》問世 卓榮泰：補上客家文學重要拼圖</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-18-file-1794995466.webp?w=1200&ssl=1&quality=75" alt="見證台灣歷史記憶！《吳濁流全集》問世 卓榮泰：補上客家文學重要拼圖"></div><p align="center"><em>見證台灣歷史記憶！《吳濁流全集》問世 卓榮泰：補上客家文學重要拼圖</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-13-mom08384.webp&q=75" alt="《吳濁流全集》主編之一兼日文翻譯吳佩珍說明，本次在翻譯上，特別注重將吳濁流以舊日文假名狀聲的客語標示出來。"></div><p align="center"><em>《吳濁流全集》主編之一兼日文翻譯吳佩珍說明，本次在翻譯上，特別注重將吳濁流以舊日文假名狀聲的客語標示出來。</em></p>
 
@@ -958,7 +958,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-11 17:55｜李宥妍*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-5.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-1-5.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】金曲音樂人 林生祥 創作生涯30週年演唱會《人生如電》在樂迷熱烈敲碗下，將於12月19日回到家鄉高雄，在駁二LIVE WAREHOUSE舉辦壓軸加場。高雄場不僅是這趟30週年音樂之旅的最終章，林生祥更重磅揭曉南部限定特別嘉賓，邀請淺堤、9m88、Leo王與MC JJ跨界同台，將為南部樂迷獻上一場絕無僅有的「一期一會」。
 
@@ -966,15 +966,15 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 台中場則展現室內樂深度，由Cicada改編《陽光普照》配樂，也邀來滅火器樂團主唱楊大正，以及金曲歌后鄭宜農，更讓樂評人馬世芳化身藍調吉他手，滑奏吉他、口琴驚艷全場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-24-1-1.webp&q=75" alt="林生祥自嘲「沒顏值沒肌肉」 歌迷不離棄：影響力是雋永等級"></div><p align="center"><em>林生祥自嘲「沒顏值沒肌肉」 歌迷不離棄：影響力是雋永等級</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-24-1-1.webp?w=1200&ssl=1&quality=75" alt="林生祥自嘲「沒顏值沒肌肉」 歌迷不離棄：影響力是雋永等級"></div><p align="center"><em>林生祥自嘲「沒顏值沒肌肉」 歌迷不離棄：影響力是雋永等級</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796977078.webp&q=75" alt="林生祥與《都市開基祖》演員群一起合唱菊花夜行軍。山下民謠提供"></div><p align="center"><em>林生祥與《都市開基祖》演員群一起合唱菊花夜行軍。山下民謠提供</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796977078.webp?w=1200&ssl=1&quality=75" alt="林生祥與《都市開基祖》演員群一起合唱菊花夜行軍。山下民謠提供"></div><p align="center"><em>林生祥與《都市開基祖》演員群一起合唱菊花夜行軍。山下民謠提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796977074.webp&q=75" alt="林生祥（右2）與《都市開基祖》演員群莊凱勛（左1）、陳竹昇（左2）、張耀仁（右1）一起合唱菊花夜行軍。山下民謠提供"></div><p align="center"><em>林生祥（右2）與《都市開基祖》演員群莊凱勛（左1）、陳竹昇（左2）、張耀仁（右1）一起合唱菊花夜行軍。山下民謠提供</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796977074.webp?w=1200&ssl=1&quality=75" alt="林生祥（右2）與《都市開基祖》演員群莊凱勛（左1）、陳竹昇（左2）、張耀仁（右1）一起合唱菊花夜行軍。山下民謠提供"></div><p align="center"><em>林生祥（右2）與《都市開基祖》演員群莊凱勛（左1）、陳竹昇（左2）、張耀仁（右1）一起合唱菊花夜行軍。山下民謠提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-14-2026-36-1-0.webp&q=75" alt="為林生祥再拿起吉他 馬世芳笑稱：上次彈是36年前"></div><p align="center"><em>為林生祥再拿起吉他 馬世芳笑稱：上次彈是36年前</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/09/2026-09-14-2026-36-1-0.webp?w=1200&ssl=1&quality=75" alt="為林生祥再拿起吉他 馬世芳笑稱：上次彈是36年前"></div><p align="center"><em>為林生祥再拿起吉他 馬世芳笑稱：上次彈是36年前</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796977071.webp&q=75" alt="台中場馬世芳（右2）化身藍調吉他手。山下民謠提供"></div><p align="center"><em>台中場馬世芳（右2）化身藍調吉他手。山下民謠提供</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796977071.webp?w=1200&ssl=1&quality=75" alt="台中場馬世芳（右2）化身藍調吉他手。山下民謠提供"></div><p align="center"><em>台中場馬世芳（右2）化身藍調吉他手。山下民謠提供</em></p>
 
 談及為何決定在北、中、南三場規劃「三份完全不同的歌單與節目設計」，林生祥笑說：「原本想說每張專輯至少挑一首，再加上這幾年做的七部電影配樂，算一算曲目量實在太龐大，一場根本唱不完，乾脆每一場都做全新的節目編排！」
 
@@ -984,13 +984,13 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 對於近年台灣新世代母語及獨立音樂創作者百花齊放，林生祥抱持著開放與欣賞的態度。他坦言自己不會對後輩指指點點，只想獻上最真摯的「恭喜與祝福」，樂見多元的音樂類型持續豐富這片土地的聲音風景。此次在高雄場與這群風格鮮明的新生代音樂人同台，將會如何重新演繹林生祥的經典歌曲，已成為樂迷最期待的焦點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-30.webp&q=75" alt="林生祥30週年演唱會《人生如電》主視覺。山下民謠提供"></div><p align="center"><em>林生祥30週年演唱會《人生如電》主視覺。山下民謠提供</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-30.webp?w=1200&ssl=1&quality=75" alt="林生祥30週年演唱會《人生如電》主視覺。山下民謠提供"></div><p align="center"><em>林生祥30週年演唱會《人生如電》主視覺。山下民謠提供</em></p>
 
 從2001年《菊花夜行軍》提出「音樂電影」概念，到2017年意外踏入電影配樂領域、接連打造《大佛普拉斯》、《陽光普照》等經典銀幕聲響，林生祥以獨特的「六弦月琴」與傳統說唱詩意，走過了三十載波瀾壯闊的音樂路。
 
 「來到創作生涯的三十年，用辦演唱會的方式邀請大家來聚一聚，」林生祥感性表示，在這個當下還有能力辦演唱會、創造和老朋友與新聽眾相聚的機會，展現不同的音樂形式與演出組合，本身就是一種難得的「一期一會」。他邀請喜愛音樂與電影的樂迷，12月19日齊聚高雄駁二 LIVE WAREHOUSE，共同見證這場跨越三十年的時代風景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-11-file-1796977065.webp&q=75" alt="山下民謠提供"></div><p align="center"><em>山下民謠提供</em></p>
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2026/12/2026-12-11-file-1796977065.webp?w=1200&ssl=1&quality=75" alt="山下民謠提供"></div><p align="center"><em>山下民謠提供</em></p>
 
 客家金曲歌王林生祥 山下民謠提供
 
@@ -1002,13 +1002,13 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-01 12:09｜洪藝晅*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796098156.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-file-1796098156.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】飛機上禁紙菸及電子煙已行之多年，但對「加熱菸」卻無明確規範，為確保航空器飛航及緊急逃生安全，從今天（12月1日）起，「加熱菸」於航空器上全程禁止使用；「電子煙」則維持全程禁止使用之規定，違規者依《民用航空法》第102條規定，處5年以下有期徒刑、拘役或新台幣15萬元以下罰金；致重傷者，處3年以上10年以下有期徒刑；因而致人於死者，處無期徒刑或7年以上有期徒刑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F04%2F1920x1280_wmkn_52034899703_0-jpg.webp&q=75" alt="從今天（12月1日）起，「加熱菸」於航空器上全程禁止使用；「電子煙」則維持全程禁止使用之規定。示意圖／圖取自Pixabay圖庫"></div><p align="center"><em>從今天（12月1日）起，「加熱菸」於航空器上全程禁止使用；「電子煙」則維持全程禁止使用之規定。示意圖／圖取自Pixabay圖庫</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2023/04/1920x1280_wmkn_52034899703_0-jpg.webp?w=1200&ssl=1&quality=75" alt="從今天（12月1日）起，「加熱菸」於航空器上全程禁止使用；「電子煙」則維持全程禁止使用之規定。示意圖／圖取自Pixabay圖庫"></div><p align="center"><em>從今天（12月1日）起，「加熱菸」於航空器上全程禁止使用；「電子煙」則維持全程禁止使用之規定。示意圖／圖取自Pixabay圖庫</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796096845.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-file-1796096845.webp?w=1200&ssl=1&quality=75"></div>
 
 民航局提醒，民眾搭機前可至航空公司網站或於報到櫃檯確認相關規定；搭機後，應將電子煙、加熱菸等相關用品保持關閉狀態，並於飛航全程不得使用，以共同維護安全、舒適之飛行環境。
 
@@ -2786,7 +2786,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 【簡琬真／台北報導】金曲歌王林生祥出道30週年，舉辦2場「人生如電」大型演唱會，上週五在台北南港Legacy TERA舉行的台北場，邀請音樂詩人雷光夏、百合花樂團、演員莊凱勛、陳竹昇、張耀仁及頂尖爵士樂手助陣，更大篇幅演出《大佛普拉斯》、《陽光普照》、《都市開基祖》、《丟包阿公到我家》等經典電影配樂，林生祥也在演唱前受訪表示，就算音樂做了30年，心情一樣很緊張，這次主題人生如電，感受時間就像電一樣走很快，像電影鏡頭一下就轉過去。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-24-1-1.webp&q=75" alt="林生祥自嘲「沒顏值沒肌肉」 歌迷不離棄：影響力是雋永等級"></div><p align="center"><em>林生祥自嘲「沒顏值沒肌肉」 歌迷不離棄：影響力是雋永等級</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-24-1-1.webp?w=1200&ssl=1&quality=75" alt="林生祥自嘲「沒顏值沒肌肉」 歌迷不離棄：影響力是雋永等級"></div><p align="center"><em>林生祥自嘲「沒顏值沒肌肉」 歌迷不離棄：影響力是雋永等級</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-24-mom07851.webp&q=75" alt="金曲歌王林生祥在安可曲演唱〈菊花夜行軍〉、〈阿欽選鄉長〉兩首經典歌，將現場氣氛推至高潮下完美收場。簡琬真攝"></div><p align="center"><em>金曲歌王林生祥在安可曲演唱〈菊花夜行軍〉、〈阿欽選鄉長〉兩首經典歌，將現場氣氛推至高潮下完美收場。簡琬真攝</em></p>
 
@@ -3532,11 +3532,11 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 跨國催生「台客流」！黃子軒、邱舒攜加拿大音樂人發4語言新歌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-t-0.webp&q=75" alt="文總除夕夜節目《WE ARE》回歸 聯名總統府、中職羊年限定帽T"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-t-0.webp?w=1200&ssl=1&quality=75" alt="文總除夕夜節目《WE ARE》回歸 聯名總統府、中職羊年限定帽T"></div>
 
 文總除夕夜節目《WE ARE》回歸 聯名總統府、中職羊年限定帽T
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-2.webp&q=75" alt="林郁婷挑戰實境節目「興奮到睡不著」 客台《人生撞走》9選手闖客庄"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-1-2.webp?w=1200&ssl=1&quality=75" alt="林郁婷挑戰實境節目「興奮到睡不著」 客台《人生撞走》9選手闖客庄"></div>
 
 林郁婷挑戰實境節目「興奮到睡不著」 客台《人生撞走》9選手闖客庄
 
@@ -3544,7 +3544,7 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 《吳濁流全集》發表與朱宥勳對談 吳佩珍：注重將客語詞彙翻譯出來
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-5.webp&q=75" alt="林生祥開唱揪淺堤、9m88、Leo王 高雄場將端「塵封隱藏歌單」"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-1-5.webp?w=1200&ssl=1&quality=75" alt="林生祥開唱揪淺堤、9m88、Leo王 高雄場將端「塵封隱藏歌單」"></div>
 
 林生祥開唱揪淺堤、9m88、Leo王 高雄場將端「塵封隱藏歌單」
 

@@ -236,7 +236,7 @@
 
 *2026-12-17 08:09｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F2kHBNJRt5kkfMOknmaRHFimage-8fd4a4ae-fb3e-4c55-8d78-be7248596ec6.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F0pGI6TUg5hOQByvykIQdq%D0%98%D0%BD%D1%84%D0%BB%D1%8F%D1%86%2B14%2B%D1%85%D1%83%D0%B2%D1%8C%2B%D0%B1%D0%BE%D0%BB%D0%B6%2B%D1%81%D2%AF%D2%AF%D0%BB%D0%B8%D0%B9%D0%BD%2B%D0%B4%D3%A9%D1%80%D0%B2%D3%A9%D0%BD%2B%D0%B6%D0%B8%D0%BB%D0%B8%D0%B9%D0%BD%2B%D0%B4%D1%8D%D1%8D%D0%B4%2B%D1%82%D2%AF%D0%B2%D1%88%D0%B8%D0%BD%D0%B4%2B%D1%85%D2%AF%D1%80%D1%8D%D0%B2.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月17日电 ， 国际货币基金组织（IMF）于2026年10月8日发布的蒙古国工作组访问声明指出，鉴于通胀压力依然较大，蒙央行有必要进一步收紧货币政策。
 

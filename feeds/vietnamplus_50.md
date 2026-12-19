@@ -140,6 +140,36 @@
 
 
 ---
+### 《全国抗战号召书》：以檄文之势，赴归期之约
+
+*2026-12-19 09:08｜Vietnam+ (VietnamPlus)*
+
+1945年八月革命成功后，新生革命政权面临重重困难。当全国人民渴望和平环境以巩固政权、建设新生活之时，法国殖民者却接连采取挑衅、侵犯行动，破坏已签署的协议，决心再次侵略越南。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/G0KlOm36fPo/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+
+在祖国垂危、民族命运面临存亡之际，1946年12月19日夜，胡志明主席发出《全国抗战号召书》。
+
+“…… 我们要和平，我们已让步。但我们越让步，法国殖民越得寸进尺，因为他们决心再次夺取我国！不！我们宁可牺牲一切，也决不肯亡国，决不肯做奴隶。”
+
+范鸿纵教授——原越南学与发展科学研究院院长：胡志明主席的《全国抗战号召书》带有浓厚的救国檄文印记，其宣言极为简短，却如一排排直射敌人的子弹，同时又如战鼓催促我国人民奔赴战场。
+
+响应胡志明主席的号召，河内军民以“决死为祖国决生”的精神投入战斗。1946年12月19日20时03分整，从朗炮台响起大炮声，正式开启民族长期抗战。
+
+当年的小卫兵冯第，是东京义塾区第一联区第103营第15连的联络员，激动地回忆道：
+
+人民艺术家 冯第中校：人民已得到政府的准备，如果法国挑衅就随时应战，所以号召河内市内的居民疏散回乡下，人力车、牛车熙熙攘攘地回乡，让河内空下来，战争准备的气氛已经很明显了。身体强壮的人，需要在哪里凿就在哪里凿，战争爆发后街道上没有人走，放倒树木、电线杆、路灯杆、床柜……全家把家具搬出来堵塞道路做障碍物。敌人的优势是有机械化，它进入街道我们就无法抵抗，但我们这样做机械化就无法发挥。命令是开火时不连发，只发一次大炮，晚上8点整关灯，家家熄灯，城市一片漆黑，那就是双方开火的信号。
+
+在力量对比悬殊的情况下，凭借爱国精神、团结精神和智慧胆略，河内军民以十分简陋的武器顽强战斗，把每一条街道、每一座房屋变成阵地，牵制法军。1947年1月6日，首都团成立，继续与人民并肩战斗，为保卫党和政府首脑机关作出贡献，为长期抗战创造条件。1947年2月初，我方力量继续实施多场有影响力的战斗，使法军损失大量人员和装备。然而，经过两个月连续战斗，我方在第一联区的阵地日益缩小；粮食、武器弹药已耗尽，外部补给有限。面对这一形势，首都团奉命转移到安全区以保存力量，为长期抗战服务。对于已与河内紧密相连并战斗保卫河内的士兵们来说，这不仅是一次转移，更是与首都充满眷恋的告别。
+
+人民艺术家 冯第中校：接到转移命令时，因为全团要在一夜内撤出，有规定时间，出来时才开始知道要离开首都。大家都不愿意，许多战士哭了，拿起砖头在墙上写：非法侵略军们，我们约好胜利归来。河内啊，我们暂时离去，约好胜利归来。那些口号是情感、是对家乡的爱，对河内的不舍和惋惜，不愿让敌人践踏自己的家乡。虽然还没走，但他们就已相信，一定有一天会回来。
+
+那些匆匆写在街头墙壁上的归期之约，不仅表达了士兵对河内的感情，更是对继续战斗决心的肯定，对胜利之日的信念。与河内一道，全国军民齐声英勇奋起抗击法国殖民侵略者。全民族万众一心，同心协力，一致拿起武器抗击外敌，意志沸腾，决心牺牲，坚信必胜。1954年5月7日奠边府战役胜利，结束了抗击法国殖民者的抗战。1954年10月10日，首都团的战士们又率先带领先锋大军团的行列进入接管首都。从五个城门，军队浩浩荡荡进入，在人民欢欣鼓舞的欢迎中，金星红旗在河内天空飘扬。（完）
+
+標籤：全国抗战号召书、越南历史、越南革命、法国殖民者、八月革命
+
+
+---
 ### 挖掘海洋旅游潜力与优势 拓展经济增长空间
 
 *2026-12-19 06:00｜Vietnam+ (VietnamPlus)*
@@ -162,7 +192,7 @@
 
 80年前，面对法国殖民者的侵略野心，胡志明主席发表《全国抗战号召书》，号召全国人民奋起保卫民族独立。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fc-G80zgWeRs%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/c-G80zgWeRs/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 为纪念全国抗战80周年，12月18日下午，越南通讯社在河内文庙—国子监国家特别遗迹区举办“全国抗战80周年——胡志明时代的号召永远回响”图片展。
 
@@ -194,7 +224,7 @@
 
 12月18日，越南高平省里国乡与中国广西壮族自治区崇左市及大新县政府在854—855号界碑区域联合举行货物通关仪式，正式启用越南里板—中国硕龙双边口岸所属的板孔（Bản Khoòng）—岩应通道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9i7xFqc31J0%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/9i7xFqc31J0/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 板孔—岩应通道投入运营，对于扩大贸易往来、推动越南高平与中国广西之间的经济合作具有重要意义。新通道将为市场对接提供便利，拓宽当地农产品，特别是原料甘蔗的销路，同时为贸易、服务和运输等领域的合作拓展空间。
 
@@ -217,18 +247,6 @@
 越通社河内——12月18日下午，越南工贸部副部长梁黄泰在工贸部驻地与由美国俄勒冈州众议院经济发展、小企业和贸易委员会主席丹尼尔· 阮（Daniel Nguyễn）众议员率领的俄勒冈州贸易促进代表团举行工作会谈。 会见中，梁黄泰强调，越美全面战略伙伴关系正呈现积极发展态势。特别是两国近期签署关于结束《互惠、公平和平衡贸易协定》（ART）内容谈判的联合声明，这是一个重要里程碑，为两国企业界和地方合作注入了新动力并开辟新机遇。 梁黄泰高度评价越南与俄勒冈州经济之间的合作潜力与互补性，并建议双方继续加强企业对接，推进贸易与投资促进活动，有效挖掘农产品、食品、木材及木制品、加工制造业、半导体产业和高科技等彼此具有优势和需求领域的合作潜力。 此外，梁黄泰希望双方加强在供应链发展、辅助工业、高素质人力资源培训、港口联通和物流服务等领域的合作，从而助力提升企业竞争力，推动双边贸易关系朝着稳定、和谐、可持续方向发展。 梁黄泰还建议俄勒冈州各贸易促进机构、组织及企业积极参与由越南工贸部主办的贸易对接活动，其中包括2027年越南国际商品供应链对接系列活动（Viet Nam International Sourcing），以寻找合作伙伴、拓展市场并促进在越经营与投资合作机遇。 丹尼尔· 阮表示，俄勒冈州希望继续扩大与越南的长期务实合作，充分发挥该州在半导体产业、高科技、农业、木材加工、港口和物流等领域的优势。 此次会谈为双方加强交流、推动落实既有合作内容以及寻找新合作机遇提供了良机，有助于推动越南与俄勒冈州之间的经贸投资关系日益深广、务实和高效发展，为越美全面战略伙伴关系作出积极贡献。（完）
 
 標籤：越南工贸部、美国、俄勒冈州、半导体、高科技、融入国际、越美、互惠、公平和平衡贸易协定、CPTPP
-
-
----
-### 越南与爱尔兰分享经济发展经验
-
-*2026-12-18 20:57｜更新：2026-12-18 21:27｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlG3-E5MqnxDXkLM9-aquWxUFRuBQ5cWmv7ReCRj1t8BxMRgiCFW_cvFMeD7Q7SU5ivvE4z4-ubrvuR-Q3Ud2uIekC7Vn1Qd9mY5t3Hi05CbBGHdemXD_JCsL6xCNPNr9jpuZopud-o_mQVrKAmTZFA%2Fvnanet_potal-30-nam-quan-he-viet-nam-ireland-chia-se-kinh-nghiem-ve-phat-trien-kinh-te-9230044.jpg.webp&q=75"></div>
-
-越通社河内——12月18日下午，值此越南与爱尔兰建交30周年（1996—2026年）之际，胡志明国家政治学院同爱尔兰驻越南大使馆在河内联合举办“越爱关系30年：经济发展经验分享”国际学术研讨会。 越共中央委员、胡志明国家政治学院常务副院长黎海平与爱尔兰驻越大使迪尔德丽·尼·法鲁因（Deirdre Ní Fhallúin）共同主持研讨会。 黎海平致开幕辞时强调，越南与爱尔兰虽然地理相隔遥远，但在历史、文化、争取民族独立的斗争传统以及对和平、自主和发展的渴望等方面有着诸多相似之处，为两国友谊、互信与合作奠定了坚实基础。 黎海平指出，两国关系正发生质的转变，从发展合作转向共同发展伙伴关系，为双方迈向新的合作框架创造了基础。 迪尔德丽·尼·法鲁因提及双方可加强合作的主要领域，包括支持偏远地区少数民族社区、适应气候变化、解决中部各省遗留炸弹地雷和爆炸物问题、粮食体系转型、高等教育、营养和治理等。 胡志明国家政治学院代表在研讨会上围绕打造具有全球竞争力的经济产业、培育本土供应商、高效使用投资支持基金、以成效衡量政策以及爱尔兰在吸引外商直接投资（FDI）和技术转让方面的经验等议题进行讨论。 爱尔兰驻越南大使馆发展合作处处长埃德尔·克里宾（Edel Cribbin）表示，两国关系拥有20年发展合作的坚实基础，爱尔兰将继续秉持团结原则，优先支持排雷工作、适应气候变化以及孕产妇和新生儿健康护理等领域。 黎海平发表总结讲话时强调，过去三十年为越爱两国扩大和提升合作水平奠定了牢固基础。 黎海平认为，知识、科技和人的发展应成为两国合作的重要支柱；在越南—欧盟关系已提升为全面战略伙伴关系、爱尔兰正担任欧洲联盟理事会轮值主席国的背景下，应充分发挥爱尔兰在越欧关系中的桥梁作用以及越南在爱尔兰—东盟关系中的桥梁作用。 黎海平建议胡志明国家政治学院各专业单位完善服务于政策参谋咨询的科研成果，加强同爱尔兰合作伙伴的学术交流与联合研究活动。（完）
-
-標籤：越南、爱尔兰、建交、胡志明国家政治学院、越爱关系30年、经济发展经验、国际学术研讨会、融入国际、CPTPP、NQ 59
 
 
 ---
@@ -280,13 +298,25 @@
 
 
 ---
+### 越南与爱尔兰分享经济发展经验
+
+*2026-12-18 20:57｜更新：2026-12-18 21:27｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlG3-E5MqnxDXkLM9-aquWxUFRuBQ5cWmv7ReCRj1t8BxMRgiCFW_cvFMeD7Q7SU5ivvE4z4-ubrvuR-Q3Ud2uIekC7Vn1Qd9mY5t3Hi05CbBGHdemXD_JCsL6xCNPNr9jpuZopud-o_mQVrKAmTZFA%2Fvnanet_potal-30-nam-quan-he-viet-nam-ireland-chia-se-kinh-nghiem-ve-phat-trien-kinh-te-9230044.jpg.webp&q=75"></div>
+
+越通社河内——12月18日下午，值此越南与爱尔兰建交30周年（1996—2026年）之际，胡志明国家政治学院同爱尔兰驻越南大使馆在河内联合举办“越爱关系30年：经济发展经验分享”国际学术研讨会。 越共中央委员、胡志明国家政治学院常务副院长黎海平与爱尔兰驻越大使迪尔德丽·尼·法鲁因（Deirdre Ní Fhallúin）共同主持研讨会。 黎海平致开幕辞时强调，越南与爱尔兰虽然地理相隔遥远，但在历史、文化、争取民族独立的斗争传统以及对和平、自主和发展的渴望等方面有着诸多相似之处，为两国友谊、互信与合作奠定了坚实基础。 黎海平指出，两国关系正发生质的转变，从发展合作转向共同发展伙伴关系，为双方迈向新的合作框架创造了基础。 迪尔德丽·尼·法鲁因提及双方可加强合作的主要领域，包括支持偏远地区少数民族社区、适应气候变化、解决中部各省遗留炸弹地雷和爆炸物问题、粮食体系转型、高等教育、营养和治理等。 胡志明国家政治学院代表在研讨会上围绕打造具有全球竞争力的经济产业、培育本土供应商、高效使用投资支持基金、以成效衡量政策以及爱尔兰在吸引外商直接投资（FDI）和技术转让方面的经验等议题进行讨论。 爱尔兰驻越南大使馆发展合作处处长埃德尔·克里宾（Edel Cribbin）表示，两国关系拥有20年发展合作的坚实基础，爱尔兰将继续秉持团结原则，优先支持排雷工作、适应气候变化以及孕产妇和新生儿健康护理等领域。 黎海平发表总结讲话时强调，过去三十年为越爱两国扩大和提升合作水平奠定了牢固基础。 黎海平认为，知识、科技和人的发展应成为两国合作的重要支柱；在越南—欧盟关系已提升为全面战略伙伴关系、爱尔兰正担任欧洲联盟理事会轮值主席国的背景下，应充分发挥爱尔兰在越欧关系中的桥梁作用以及越南在爱尔兰—东盟关系中的桥梁作用。 黎海平建议胡志明国家政治学院各专业单位完善服务于政策参谋咨询的科研成果，加强同爱尔兰合作伙伴的学术交流与联合研究活动。（完）
+
+標籤：越南、爱尔兰、建交、胡志明国家政治学院、越爱关系30年、经济发展经验、国际学术研讨会、融入国际、CPTPP、NQ 59
+
+
+---
 ### 越南将在新加坡和泰国举办系列文化交流活动
 
 *2026-12-18 19:37｜更新：2026-12-18 20:17｜Vietnam+ (VietnamPlus)*
 
 越通社河内——据越南外交部消息，2026年12月20日至23日，越南将与新加坡、泰国联合举办系列文化外交活动，通过美术、时装和美食展示越南文化特色，促进人文交流，增进双边友好关系。 在新加坡，南洋艺术学院将举办“越南美术：革新40年（1986—2026）”展览，展出40件绘画和雕塑作品，汇集不同世代越南艺术家的创作，展现越南革新40年来的社会变迁、民族文化特色和艺术创新成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp-6dmIcbpmHYXa8_Dyqz2Yvl7T2XYO5q7zDW_tmKOWai1oHKZ97eHXQjXAmJPJcVstcAD2ZwRvXjgMPHgqzCGDiuDtFOcWBmFY6AuiI_s53t%2Fvnanet_potal-quang-ba-hoi-hoa-viet-nam-tai-singapore-8654861.jpg.avif&q=75" alt="vnanet_potal-quang-ba-hoi-hoa-viet-nam-tai-singapore-8654861.jpg"></div><p align="center"><em>vnanet_potal-quang-ba-hoi-hoa-viet-nam-tai-singapore-8654861.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp-6dmIcbpmHYXa8_Dyqz2Yvl7T2XYO5q7zDW_tmKOWai1oHKZ97eHXQjXAmJPJcVstcAD2ZwRvXjgMPHgqzCGDiuDtFOcWBmFY6AuiI_s53t/vnanet_potal-quang-ba-hoi-hoa-viet-nam-tai-singapore-8654861.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-quang-ba-hoi-hoa-viet-nam-tai-singapore-8654861.jpg"></div><p align="center"><em>vnanet_potal-quang-ba-hoi-hoa-viet-nam-tai-singapore-8654861.jpg</em></p>
 
 丙午年腊月二十八日下午，众多民众和游客选择在还剑湖周边区域游玩。图：越通社
 
@@ -304,7 +334,7 @@
 
 *2026-12-18 19:35｜更新：2026-12-18 20:05｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlG3-E5MqnxDXkLM9-aquWxRP4X0Us9gkbZoyMAaWDaQ6NgA5W3xHq7c_p_dTp8PBx5736uYMQCreCiajkT5aLmM33ON9ZII50RR24EU5ch65IaenyEddRT1JBGcVMLzIo%2Fvnanet_potal-ngan-hang-mb-khai-truong-van-phong-dai-dien-tai-singapore-9229983.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlG3-E5MqnxDXkLM9-aquWxRP4X0Us9gkbZoyMAaWDaQ6NgA5W3xHq7c_p_dTp8PBx5736uYMQCreCiajkT5aLmM33ON9ZII50RR24EU5ch65IaenyEddRT1JBGcVMLzIo/vnanet_potal-ngan-hang-mb-khai-truong-van-phong-dai-dien-tai-singapore-9229983.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——据越通社驻新加坡记者报道，12月18日，越南军队股份商业银行（MB）正式在新加坡开设代表处，标志着该行在拓展国际市场布局、加强与全球金融机构和投资者对接并促进越新贸易投资合作战略上迈出新步伐。 MB董事长刘忠泰在揭牌仪式上强调，MB驻新加坡代表处将聚焦三大重点任务，包括巩固与现有合作伙伴的关系并拓展新合作伙伴网络；与国际标准接轨，提升财务、技术与治理能力；主动寻找、对接并把握双边合作机遇。他表示，MB的目标不仅是扩大国际业务网络，更致力于成为连接越南、新加坡与全球投资者的桥梁，创造更多合作共赢机会。 越南驻新加坡大使陈福英认为，2025年3月双边关系提升为全面战略伙伴关系以及2026年8月首次越新战略对话的举行，为两国在贸易、投资、金融、科技、创新和培训等领域开辟了广阔合作空间。在这一进程中，企业界在将两国领导人作出的承诺转化为具体成果、为双方带来实实在在利益方面发挥着重要作用。他透露，近年来越新经贸合作持续取得积极成果。预计2026年双边贸易额首次突破500亿新加坡元（逾380亿美元）大关。新加坡继续稳居对越最大外资来源国行列。 陈福英评价称，MB在新加坡设立代表处还反映了越南企业的成熟度、竞争力以及走向国际市场的雄心。他相信MB驻新加坡代表处将成为两国企业界之间的桥梁，并重申，越南驻新加坡大使馆愿为在新加坡开展业务的越南企业提供支持、创造便利条件并同行协作。 越南国家银行国家外汇储备管理局副局长吕氏秋贤评价说，MB在新加坡拓展布局是越南银行业融入国际社会进程中的重要一步。为构建现代、透明、安全且具有国际竞争力的银行体系，越南各家银行需要主动对接全球主要金融中心，加强与先进国际标准接轨。 谈及合作前景时，MB驻新加坡代表处首席代表杰奎琳·亚历克西斯·汤（Jacqueline Alexis Thng）表示，越南经济的增长潜力与新加坡在金融和国际互联互通方面的优势相结合正创造诸多双向投资机遇。MB代表处的开设是进一步有效挖掘两国经济互补优势、促进两国企业与投资者合作的良好开端。 MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10月29日，MB董事会已批准在该中心设立全资国际银行的计划。MB驻新加坡代表处有望助力MB进一步拓展合作伙伴网络、加强与投资者对接，并汲取国际金融市场发展经验。（完）
 
@@ -316,7 +346,7 @@
 
 *2026-12-18 19:05｜更新：2026-12-18 19:29｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGXIOgRcfXjV6vmuZU0It6LFVeIvTGTDqAAoyp5b2sWUYMKwVdWur3oPAefxu5BkhIivGWzuVxTOOB8_7fR90uLXlPoFguCUD-g6T0psRtYetEh5HxhmDjpmWVa_Tb6XkXl3aJb8Dab782lykS7OfxL%2Fvnanet_potal-chu-tich-nuoc-du-chuong-trinh-nghe-thuat-dac-biet-xuan-que-huong-2026-8581349.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGXIOgRcfXjV6vmuZU0It6LFVeIvTGTDqAAoyp5b2sWUYMKwVdWur3oPAefxu5BkhIivGWzuVxTOOB8_7fR90uLXlPoFguCUD-g6T0psRtYetEh5HxhmDjpmWVa_Tb6XkXl3aJb8Dab782lykS7OfxL/vnanet_potal-chu-tich-nuoc-du-chuong-trinh-nghe-thuat-dac-biet-xuan-que-huong-2026-8581349.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——据海外越南人国家委员会消息，外交部海外越南人国家委员会将联合有关部门举办2027年“家乡之春”活动，活动定于2027年1月30日（丙午年腊月二十三）在河内举行。
 
@@ -381,42 +411,6 @@
 越通社河内 ——越通社驻欧洲记者报道，在迎接2027年圣诞节和新年气氛中，12月16日，越南驻匈牙利大使馆与匈牙利越南人协会在匈牙利佐洛埃格塞格市家庭和儿童保护中心联合开展送温暖、献爱心看望慰问活动。 越南驻匈牙利大使裴黎泰、佐洛埃格塞格市市长巴拉伊茨·佐尔坦、匈牙利越南人协会代表，以及老年人护理中心、家庭和儿童保护中心负责人和该市困难家庭代表参加活动。 裴黎泰在活动上发言时强调，佐洛埃格塞格在越南人民心中始终占有特殊位置，不仅因为这里有胡志明主席雕像——越匈友谊的象征，还因为该市政府和人民数十年来对越南给予的美好感情。 赠送的慰问品虽然物质上不大，但体现了大使馆和匈牙利越南人的真心。 裴黎泰同时感谢市政府、各社会支持机构、匈牙利越南人协会、爱心人士共同努力使活动成功举办。 佐洛埃格塞格市市长巴拉伊茨·佐尔坦高度评价大使馆和匈牙利越南人对市民，特别是困难群众的良好感情和关心，同时强调这些活动对巩固越匈人民友谊的意义。 除佐洛埃格塞格活动外，在2027年圣诞节和新年之际，匈牙利越南人还在布达佩斯多个郡开展志愿活动，与当地困难群众分享爱心。（完）
 
 標籤：圣诞、传播仁爱、爱心、越匈、越南与匈牙利、越南驻匈牙利大使馆、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
-### ☕️ 越通社新闻下午茶（2026.12.18）
-
-*2026-12-18 16:29｜更新：2026-12-18 16:40｜Vietnam+ (VietnamPlus)*
-
-越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NwouKHqO6Xjnk0NMud9dux0DPPO-yCZttoUBECYgqb1eEl7O-EhjO7cgusRmr-AF4MvC_OmxHSDgUfyMvTbyvMShDDK8RwlsTHb5FK8bpUxPZk8IFs8-yG0E9lw3aztdCnSydtC-BQPXgPIObRy5rIxQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1.jpg.avif&q=75" alt="vnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1.jpg"></div><p align="center"><em>vnanet_potal-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9227927-1.jpg</em></p>
-
-党和国家领导人瞻仰胡志明主席陵。图自越通社
-
-越通社河内——·值此纪念全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月18日上午，越共中央委员会、国家主席、国会、政府代表团前往向胡志明主席陵敬献花圈和入陵瞻仰胡志明主席遗容，并在北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。 全文 ·应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。 全文 ·12月18日上午，安江省政府在泰山坊得婆坡（Dốc Bà Đắc）陵园隆重举行237具烈士遗骸瞻仰、追悼与安葬仪式。这批遗骸系2026—2027年旱季第26期搜寻归集、在柬埔寨及国内各战争时期牺牲的越南志愿军和专家烈士遗骸。 全文 ·在谅山省各口岸，货物进出口活动日益活跃，同时对快速、准确、透明办理通关手续也提出了更高要求。为贯彻落实越共中央政治局关于推动科技、创新和国家数字化转型实现突破的第57号决议，推进数字海关系统建设，试点实施与海关单证资料数字化相结合的集中通关模式，越南第六区海关分局已将数字化转型确立为核心举措，旨在提升管理能力，同时为增加财政收入拓展更多空间。 全文
-
-·据世邦魏理仕（Cushman & Wakefield）发布的《2027年亚太地区工业地产展望报告》（APAC Outlook 2027）预测，工业领域的蓬勃发展浪潮将推动2027年越南经济增长率达到11%。随着外国直接投资（FDI）资金流入，以及物流基础设施体系不断完善，这一增长前景正为越南国内工业地产市场奠定基础。 全文
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaUHXHovuvnzOmORQtF-v0q94GCXPTJGomrFHah9JUFIMCSaysTN8qVTrsLO7p0D7d9WOeseipsgNK4Efxt9Sfff7hHqOeAojy991OdlRWy73%2Fvnanet_potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-13-8925811.jpg.avif&q=75" alt="vnanet_potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-13-8925811.jpg"></div><p align="center"><em>vnanet_potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-13-8925811.jpg</em></p>
-
-虾类加工出口。图自越通社
-
-·尽管外部变化难以预料，2026年越南经济仍保持令人瞩目的增长势头。亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨（Scott Roberts）近日接受越通社记者采访时，就2026年越南增长成果、2027年前景及今后需优先推进的改革分享了看法。 全文 ·越南货物进出口总额历史上首次突破1万亿美元大关，标志着贸易规模与经济一体化水平迈上新台阶。在全球贸易动荡加剧、关税政策多变、各市场对进口商品要求不断提高的背景下，所要面临的挑战不仅在于保持增长势头，还在于拓展市场、提升竞争力，巩固越南货在全球供应链中的地位。 全文 ·当地时间12月17日，越南常驻联合国代表团团长杜雄越大使在题为“维护持久和平：防止冲突重演的领导力与伙伴关系”的高级别公开辩论会上指出，国家自主权、区域伙伴关系与和平文化是实现持久和平的基石。 全文 ·越通社驻欧洲记者报道，12月16日，越南驻保加利亚大使馆在索非亚举办以“无国界之美——致敬妇女、创意艺术与友谊”为主题的文化、艺术、时尚和美食交流活动。 全文 ·据越通社驻欧洲记者报道，12月17日，联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式在奥地利共和国首都维也纳联合国总部隆重举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajGBO2oUAMwtqT7Ra1JLwhQLnFV7AiJcrbht0uhThvWd-fc7_1bhTqMBL9ugNVwbqD4v5lC1PUl90_sRc17fla_fiCIx-YuzcvyStvRCpaV-dfK2E_RoQpya776UrMnnwR4%2Fvnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg.avif&q=75" alt="vnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg"></div><p align="center"><em>vnanet_potal-bac-ninh-dua-tri-tue-nhan-tao-vao-day-hoc-mon-toan-tu-lop-3-den-lop-12-9204140.jpg</em></p>
-
-附图。图自越通社
-
-·为了对教育培训进行根本性的全面革新，打造现代、人文、民主、公平的学习环境，北宁市将于2026—2030年试点推行“社会主义学校”模式。 全文 ·加快调整和重组公立高等教育机构体系，投资发展3至5所按照国际一流研究型大学模式建设的精英大学，是越南教育与培训部确定的重点任务之一。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NyGKvmpxw1zkbLHV3bmNAIJNkRVEYj1EGSpUpgp2nragZtdHiQuo-tZLNb9nCdOEYz3xGRbvDUAfVaj6NZFi7oABbG16bWfTnTfDKKtnG2wUQ%2Fvnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg.avif&q=75" alt="vnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg"></div><p align="center"><em>vnanet_potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem-9227991.jpg</em></p>
-
-大力推广大叻“千花之城”亲善好客、富有特色的形象。图自越通社
-
-·为迎接第十一届大叻花卉节，众多市民和游客前往林同省各花卉展示与艺术展览空间参观赏花。从国际蝴蝶兰展到春香湖畔及大叻市中心的绚丽微景观，斑斓花海营造出热烈的节庆氛围，展现了当地花卉产业的丰富性与多样性。 全文 ·12月18日上午，胡志明市重大节日纪念活动组委会在支棱公园举行纪念全国抗战日80周年（1946年12月19日—2026年12月19日）图片展开幕式。 全文 （完）
-
-標籤：越通社简讯、下午茶、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 
 ---
@@ -614,9 +608,9 @@
 
 当夕阳余晖将吻桥畔的天际线染成一片绯红，素有“玉岛”美誉的富国岛不仅展现出世界知名度假天堂的迷人魅力，更彰显其作为国际交流与融合重要平台的独特地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc/vnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75" alt="全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程"></div>
 
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
 
 標籤：APEC 2027、富国岛
 

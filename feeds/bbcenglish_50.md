@@ -6,19 +6,19 @@ Before the sentence, Brian Thompson's family offered tearful testimony and Mangi
 
 
 ---
+### Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
+
+*2026-12-19 00:16*
+
+Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
+
+
+---
 ### Married at First Sight UK cast members urge Ofcom to investigate show
 
 *2026-12-19 00:27*
 
 The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
-
-
----
-### Britain can't be a 'museum state', says Burnham on Lords plans
-
-*2026-12-18 16:03*
-
-The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a "distraction".
 
 
 ---
@@ -94,11 +94,11 @@ The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a c
 
 
 ---
-### You love your partner, but who wins the fight over where to spend Christmas?
+### The best albums and songs of 2026
 
-*2026-12-19 01:09*
+*2026-12-19*
 
-From alternating between families to going separate ways - couples tell us how they're spending it.
+We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.
 
 
 ---
@@ -110,11 +110,27 @@ The government's House of Lords plan and the Royals feature prominently in Satur
 
 
 ---
+### You love your partner, but who wins the fight over where to spend Christmas?
+
+*2026-12-19 01:09*
+
+From alternating between families to going separate ways - couples tell us how they're spending it.
+
+
+---
 ### Our activist friend got 10 more years in jail and now he's scared we'll forget him
 
 *2026-12-18 23:01*
 
 Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
+
+
+---
+### How Tulum's 'barefoot-luxury' tourism boom went bust
+
+*2026-12-19 01:58*
+
+Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.
 
 
 ---
@@ -126,27 +142,19 @@ Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's 
 
 
 ---
-### Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto
-
-*2026-12-18 02:38*
-
-Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.
-
-
----
-### The 999 calls police say they shouldn't be answering
-
-*2026-12-18 05:58*
-
-Police Scotland says officers are spending too much time responding to mental health emergencies.
-
-
----
 ### How one AI tool is supercharging hacking
 
 *2026-12-18 16:25*
 
 There has been an explosion in hacking in the last two months, hitting services and big brands alike.
+
+
+---
+### 'Check on your mates' - the parents calling for change after their son died on a night out
+
+*2026-12-19 01:46*
+
+The parents of James Corlett, who died on a night out, are calling for young men to look out for each other.
 
 
 ---
@@ -163,14 +171,6 @@ Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping p
 *2026-12-18 13:55*
 
 Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.
-
-
----
-### Justin Timberlake tells documentary he was abused as a toddler
-
-*2026-12-18 12:49*
-
-A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
 
 
 ---

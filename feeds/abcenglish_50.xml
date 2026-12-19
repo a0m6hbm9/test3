@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T01:33:51+00:00</updated>
+  <updated>2026-12-19T02:05:52+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,53 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/fuel-secure-christmas-mso-lift-july/107519866</id>
+    <title>Onshore fuel requirements to be lifted from next year</title>
+    <updated>2026-12-19T02:05:52+00:00</updated>
+    <author>
+      <name>Jake Evans</name>
+    </author>
+    <content type="html"><![CDATA[<p>Onshore fuel requirements for importers and refiners will return to normal in February, and be lifted by two to three days in July, the energy minister has announced, as he expresses confidence fuel will be secure for Christmas.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/fuel-secure-christmas-mso-lift-july/107519866"/>
+    <summary>Onshore fuel requirements for importers and refiners will return to normal in February, and be lifted by two to three days in July, the energy minister has announced, as he expresses confidence fuel will be secure for Christmas.</summary>
+    <category term="Oil and Gas"/>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="Federal Parliament"/>
+    <published>2026-12-19T02:05:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/fatal-crash-western-highway-near-stawell/107519796</id>
+    <title>Two dead after crash on Victoria's notorious Western Highway</title>
+    <updated>2026-12-19T02:04:12+00:00</updated>
+    <author>
+      <name>Jean Bell</name>
+    </author>
+    <content type="html"><![CDATA[<p>Emergency services were called to the collision at Deep Lead on Saturday morning.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/fatal-crash-western-highway-near-stawell/107519796"/>
+    <summary>Emergency services were called to the collision at Deep Lead on Saturday morning.</summary>
+    <category term="Road Accidents and Incidents"/>
+    <published>2026-12-19T02:04:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/housing-co-op-friends-apartment-block-co-owners/107489904</id>
+    <title>When the group chat buys an apartment block</title>
+    <updated>2026-12-19T02:00:00+00:00</updated>
+    <author>
+      <name>Annabelle Kablean</name>
+    </author>
+    <content type="html"><![CDATA[<p>Six friends disenchanted with the housing market bought a whole apartment block to hack the system. Five years on, here's how it all panned out.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/housing-co-op-friends-apartment-block-co-owners/107489904"/>
+    <summary>Six friends disenchanted with the housing market bought a whole apartment block to hack the system. Five years on, here's how it all panned out.</summary>
+    <category term="Community and Society"/>
+    <category term="Home"/>
+    <category term="Rental Housing"/>
+    <published>2026-12-19T02:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/exhibition-tells-story-of-the-trans-australian-railway/107511606</id>
     <title>Building the railway that linked WA to the nation</title>
@@ -344,53 +391,5 @@
     <category term="Euthanasia"/>
     <category term="State and Territory Government"/>
     <published>2026-12-18T21:09:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/macquarie-point-stadium-costs-what-we-know/107515808</id>
-    <title>The known and unknown costs of Hobart's stadium project</title>
-    <updated>2026-12-18T21:09:45+00:00</updated>
-    <author>
-      <name>Adam Holmes</name>
-    </author>
-    <content type="html"><![CDATA[<p>Hobart's Macquarie Point stadium contract has been signed, but there are still plenty of unknowns over funding, interest and the broader impact.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/macquarie-point-stadium-costs-what-we-know/107515808"/>
-    <summary>Hobart's Macquarie Point stadium contract has been signed, but there are still plenty of unknowns over funding, interest and the broader impact.</summary>
-    <category term="Infrastructure"/>
-    <category term="State and Territory Government"/>
-    <published>2026-12-18T21:09:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/royal-commission-vindicates-albanese-gun-buyback-push/107517144</id>
-    <title>Gun control row rumbles on despite royal commission vindicating PM's stance</title>
-    <updated>2026-12-18T21:09:19+00:00</updated>
-    <author>
-      <name>Jake Evans</name>
-    </author>
-    <content type="html"><![CDATA[<p>A stalled gun buyback scheme introduced in the wake of last year's terror attack at Bondi has been supported by royal commissioner Virginia Bell, who offered pointed remarks for critics.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/royal-commission-vindicates-albanese-gun-buyback-push/107517144"/>
-    <summary>A stalled gun buyback scheme introduced in the wake of last year's terror attack at Bondi has been supported by royal commissioner Virginia Bell, who offered pointed remarks for critics.</summary>
-    <category term="Royal Commissions"/>
-    <category term="Gun Control"/>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <category term="Terrorism"/>
-    <published>2026-12-18T21:09:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/kgari-fraser-island-naming-lnp-one-nation-voters/107512052</id>
-    <title>Proposed renaming of island in One Nation 'epicentre' turns heads</title>
-    <updated>2026-12-18T21:06:55+00:00</updated>
-    <author>
-      <name>Alex Brewster</name>
-    </author>
-    <content type="html"><![CDATA[<p>A proposal to rename K'gari may have exposed a Queensland LNP government keen to head off One Nation, writes Alex Brewster.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/kgari-fraser-island-naming-lnp-one-nation-voters/107512052"/>
-    <summary>A proposal to rename K'gari may have exposed a Queensland LNP government keen to head off One Nation, writes Alex Brewster.</summary>
-    <category term="State and Territory Government"/>
-    <published>2026-12-18T21:06:55+00:00</published>
   </entry>
 </feed>

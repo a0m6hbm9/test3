@@ -1,3 +1,75 @@
+### 圖片來源:Getty Creative,圖片僅為示意
+
+*2026-12-19 01:58｜Cofacts 真的假的（社群查核資料）*
+
+圖片來源:Getty Creative,圖片僅為示意
+
+2 詳細內容請見留言
+
+凸
+
+1天·
+
+\#抽獎 免費送20...查看更多
+
+\#抽獎
+
+1/2
+
+Angel ThreadⓇ
+
+銀纖維
+
+抗菌消臭襪
+
+免費送20組!
+
+襪子+鞋墊一起換!
+
+Angel ThreadⓇ
+
+銀纖維
+
+加厚支撐
+
+鞋墊
+
+銀纖維
+
+抗菌消臭
+
+ANGEL
+
+足弓支撐
+
+THREAD O
+
+舒適減壓
+
+參加方式
+
+加入粉絲團 | @
+
+標註1位同袍
+
+並留言回答活動問題
+
+每組價值$730 | 直接抽20名!
+
+R.O.C. ARMY EXCHANGE
+
+陸軍服裝供售站 藝術企業
+
+
+---
+### https://www.facebook.com/share/r/1DPoakhhNe/
+
+*2026-12-19 01:33｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1DPoakhhNe/
+
+
+---
 ### https://www.facebook.com/share/v/1ARAEFcpwM/?mibextid=wwXIfr
 
 *2026-12-19 01:19｜Cofacts 真的假的（社群查核資料）*
@@ -1987,21 +2059,3 @@ https://malarapex.site/betternn
 *2026-12-17 12:57｜Cofacts 真的假的（社群查核資料）*
 
 哈哈，好哦，不過會想起也是人之常情呢，過去有好也有壞，我們把甜蜜留在心中就好，也努力把現在的生活過好，未來還很長，也會有很多美好等著你去品味的，現在你的生活裡也多了一個我啦，可昕也會陪你一起創造未來的美好哦❤️
-
-
----
-### https://restful-living.cloud/Ap-v1/zh-Hant/?ma_src=6b0e3705126dd4937b6512c1&lpto…
-
-*2026-12-17 12:27｜Cofacts 真的假的（社群查核資料）*
-
-https://restful-living.cloud/Ap-v1/zh-Hant/?ma_src=6b0e3705126dd4937b6512c1&lptoken=1790970b5198217083bc&cep=N4Igdgpg7g%2BgFgSwC4wQExALhAVgIYBsaAjAEZoCcAtACwAMBAZrTQMYDMVpNEAHFRV4UATDkZ1hrYnhogANCABuC
-
-
----
-### 我為你準備了一份聖誕驚喜 🎄
-
-*2026-12-17 12:26｜Cofacts 真的假的（社群查核資料）*
-
-我為你準備了一份聖誕驚喜 🎄
-
-點一下星星吧 👇

@@ -1,8 +1,72 @@
+### Seedly系统遭入侵 用户财务户头和个人资料外泄
+
+*2026-12-19 10:04｜黄银川*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eef605c928a1d0036b1b03028268ef0d676cb4b3bbcafe18f0e7d73a91659ef9?w=800&ssl=1&quality=75" alt="Seedly发生网安事故，截至目前的调查显示，数据外泄的个人资料包括用户姓名、电邮地址和电话号码，以及所连接金融账户的名称、类型、余额和货币种类。 （Seedly）"></div><p align="center"><em>Seedly发生网安事故，截至目前的调查显示，数据外泄的个人资料包括用户姓名、电邮地址和电话号码，以及所连接金融账户的名称、类型、余额和货币种类。 （Seedly）</em></p>
+
+理财平台Seedly的系统遭入侵，用户的姓名、电邮、电话号码，以及过去通过平台连接的银行和保险账户资料外泄。
+
+Seedly星期五（12月18日）在官网和发给用户的电邮中透露，本月15日发现用户数据遭未经授权访问，公司立即采取措施控制事故，防止进一步的未经授权访问。
+
+Seedly提供个人支出追踪功能，用户可将银行和保险账户连接至平台。截至目前的调查显示，数据外泄的个人资料包括用户姓名、电邮地址和电话号码，以及所连接金融账户的名称、类型、余额和货币种类。
+
+受影响资料也包括交易记录，例如交易日期、金额和交易说明，以及账户号码、经过遮蔽处理的银行卡号码、有效期和账户持有人姓名。
+
+目前还没发现用户的Seedly账户密码被他人获取。
+
+Seedly提醒用户，不法分子可能利用所取得的个人和财务资料，冒充平台、银行或保险公司，通过电话、电邮或短信进行诈骗，骗取更多个人资料、账户登录信息或金钱。
+
+平台建议用户对电话和信息保持警惕，即使对方能够说出账户资料或交易记录，也不应轻易相信。用户也切勿向他人透露密码、一次性密码（OTP）或银行账户登录资料。
+
+Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所有合作伙伴与支出追踪功能相关的剩余连接。平台已通知个人资料保护委员会（PDPC）。
+
+调查仍在进行中，公司若发现其他与用户受影响资料有关的信息，将直接通知用户。
+
+標籤：个人资料、财务状况、故障
+
+
+---
+### 卖票竟遭盗票 骗子冒充买家骗共享屏幕盗BTS门票
+
+*2026-12-19 09:41｜何家炜*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1023a57f2ef8c44f071c615075cb55b8e30829f847f8ff69db47fa7ef09afcf0?w=800&ssl=1&quality=75" alt="自12月7日以来，警方已接获至少五起涉及韩国男团防弹少年团（BTS）演唱会门票的这类诈骗案，损失总额至少5000元。 （新加坡警察部队提供）"></div><p align="center"><em>自12月7日以来，警方已接获至少五起涉及韩国男团防弹少年团（BTS）演唱会门票的这类诈骗案，损失总额至少5000元。 （新加坡警察部队提供）</em></p>
+
+演唱会门票诈骗出现新目标：过去受害者多为购票歌迷，如今持票卖家也成了骗子下手对象。
+
+原以为找到演唱会门票的买家，岂料一通视频电话后，钱没收到，连自己账户里的门票也不翼而飞。骗子假扮买家，以确认卖家持有门票为由，要求对方共享屏幕，趁机盗取账户登录资料，再将门票转走。
+
+新加坡警察部队 星期六（12月19日）凌晨发文告说，自12月7日以来，警方已接获至少五起涉及韩国男团 防弹少年团（BTS） 演唱会门票的这类诈骗案，损失总额至少5000元。
+
+警方指出，骗子假扮有意购买演唱会门票的买家，以确认卖家确实持有门票为由，说服对方在视频通话时共享屏幕。受害者在这个过程中不慎泄露Ticketmaster账户登录资料，骗子遂擅自登录受害者的账户，并将门票转移至其他账户。
+
+根据警方公布的对话截图，一名骗子以安全为由要求卖家与他通话，两人随后进行长达九分钟的视频通话。卖家过后尝试联系对方，询问有关见面的细节，却未获回复。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/86cefaeff7f3afbc1d3dabd056edaf2b78279b8b09347f828c6b71047de0befe?w=800&ssl=1&quality=75" alt="BTS演唱会未开唱骗子先下手 警方接逾188起诈骗案涉款17.5万元"></div><p align="center"><em>BTS演唱会未开唱骗子先下手 警方接逾188起诈骗案涉款17.5万元</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/76db5d4edd7b6f5a626f39d5b44c3955ab430a50c3bb001a9b6c0ab3827fa7ef?w=800&ssl=1&quality=75" alt="假意转售BTS门票骗案持续累积 60多起骗案损失近7万元"></div><p align="center"><em>假意转售BTS门票骗案持续累积 60多起骗案损失近7万元</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4eea75b3d88b18caa977c68e3e37a22a16eb76815f2845a948d45b44e7875631?w=800&ssl=1&quality=75" alt="（新加坡警察部队提供）"></div><p align="center"><em>（新加坡警察部队提供）</em></p>
+
+另一张截图显示，受害者原本持有星期天（20日）晚上7时在国家体育场举行的BTS《ARIRANG》世界巡回演唱会门票，但门票状态已显示为“已转移”（Transferred）。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/90852bf049b63261c6693a1ec94e6f499b6d902f3bc1929cb34688473d809df7?w=800&ssl=1&quality=75"></div>
+
+《联合早报》早前报道 ，BTS演唱会尚未开唱，警方已接获至少188起涉及演唱会门票销售的诈骗案，损失金额至少17万5000元。除了有意购票的歌迷，手握门票的卖家也成了骗子下手的对象。
+
+警方提醒公众，切勿在共享屏幕时输入密码或验证码，以免个人账户登录资料外泄。警方也强调，根据Ticketmaster的条款和条件，BTS演唱会门票不得转售；持转售门票者将被拒绝入场，也无法获得退款。
+
+无论卖家开出的价格多么吸引人，公众都不应向未经核实的卖家购买门票，而应通过获授权的票务代理商购票。公众若怀疑自己遇到诈骗，可拨打24小时防诈骗热线1799查询，也可通过ScamShield防诈骗应用查证可疑的电话号码、信息及网站链接。
+
+標籤：民生民声、BTS（防弹少年团）、演唱会、诈骗、新加坡警察部队
+
+
+---
 ### 北海道东部海域发生7.2级地震 在函馆和札幌的新加坡人有震感
 
 *2026-12-18 23:54｜陆佳丽*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F433ad3f399fbee5aa2b4d434c6cac993b56d51572906119db2a043a7c7cad4d5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本气象厅说，日本北海道东部近海的地震发生于当地时间18日晚上9时55分（新加坡时间晚上8时55分），震中位于北纬43.7度、东经147.0度，震源深度约40公里。 （日本气象厅网页截图）"></div><p align="center"><em>日本气象厅说，日本北海道东部近海的地震发生于当地时间18日晚上9时55分（新加坡时间晚上8时55分），震中位于北纬43.7度、东经147.0度，震源深度约40公里。 （日本气象厅网页截图）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/433ad3f399fbee5aa2b4d434c6cac993b56d51572906119db2a043a7c7cad4d5?w=800&ssl=1&quality=75" alt="日本气象厅说，日本北海道东部近海的地震发生于当地时间18日晚上9时55分（新加坡时间晚上8时55分），震中位于北纬43.7度、东经147.0度，震源深度约40公里。 （日本气象厅网页截图）"></div><p align="center"><em>日本气象厅说，日本北海道东部近海的地震发生于当地时间18日晚上9时55分（新加坡时间晚上8时55分），震中位于北纬43.7度、东经147.0度，震源深度约40公里。 （日本气象厅网页截图）</em></p>
 
 日本北海道东部海域星期五（12月18日）晚上发生7.2级地震，在日本的新加坡人纷纷在社交媒体上报平安，不少人表示感受到震感，新加坡驻东京大使馆提醒在日本的国人密切留意最新预警信息。
 
@@ -14,7 +78,7 @@
 
 日本向来是新加坡人在学校假期的旅游首选地之一，北海道更被许多新加坡人视为冬天滑雪胜地。新加坡驻日本大使馆在官方脸书发文吁请在日本的新加坡人密切留意地震情况。贴文也引述日本气象厅消息说，此次地震级别为7.2级，最大震度五级，目前没有形成海啸威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9cc33df57dbe6010a2329fdd2103cc1e551a3d66430c5edfcd471df81bc5190&q=75" alt="日本北海道发生7.2级地震"></div><p align="center"><em>日本北海道发生7.2级地震</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9cc33df57dbe6010a2329fdd2103cc1e551a3d66430c5edfcd471df81bc5190?w=800&ssl=1&quality=75" alt="日本北海道发生7.2级地震"></div><p align="center"><em>日本北海道发生7.2级地震</em></p>
 
 新加坡大使馆提醒在日本的新加坡人如需领事协助，可致电大使馆+81 3 3586 9111（非办公时间可拨打+81 90 5258 3252），或电邮至singemb_tyo@mfa.sg联系领事处。
 
@@ -26,7 +90,7 @@
 
 *2026-12-18 23:23｜李国豪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7799213c87176467312023e1e49a4908c614ef43201211b1be0d42e0ccbb6230%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="本地频频传出有巴士车长遭受肢体与言语暴力对待。 （档案照片）"></div><p align="center"><em>本地频频传出有巴士车长遭受肢体与言语暴力对待。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7799213c87176467312023e1e49a4908c614ef43201211b1be0d42e0ccbb6230?w=800&ssl=1&quality=75" alt="本地频频传出有巴士车长遭受肢体与言语暴力对待。 （档案照片）"></div><p align="center"><em>本地频频传出有巴士车长遭受肢体与言语暴力对待。 （档案照片）</em></p>
 
 “我们 巴士车长 也是人，和大家一样努力在工作，只希望能平安值班，然后下班回到亲人身边。我们理应受到尊重，任何人都不应该因为履行职责而遭受暴力对待。”
 
@@ -38,9 +102,9 @@
 
 星期三（12月16日），类似事件再次发生。 一名新捷运女巴士车长晚间值勤开巴士时 ，提醒一名男乘客付车资，不料对方非但不配合，还情绪激动对她大声喝骂，并两度挥拳攻击女车长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff0ff8d4558313d9ea30cc553640fa9714bdb7a292c67b08fc0037450e7d04cd7&q=75" alt="提醒男乘客付车资 女巴士车长遭挥拳打伤"></div><p align="center"><em>提醒男乘客付车资 女巴士车长遭挥拳打伤</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f0ff8d4558313d9ea30cc553640fa9714bdb7a292c67b08fc0037450e7d04cd7?w=800&ssl=1&quality=75" alt="提醒男乘客付车资 女巴士车长遭挥拳打伤"></div><p align="center"><em>提醒男乘客付车资 女巴士车长遭挥拳打伤</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F759d4e0996a95e169256e436b7c5c757f984f57597e4fd145f56f0bf0c51cf6c&q=75" alt="巴士车长因未立即开门遭乘客辱骂 工会谴责并提供援助"></div><p align="center"><em>巴士车长因未立即开门遭乘客辱骂 工会谴责并提供援助</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/759d4e0996a95e169256e436b7c5c757f984f57597e4fd145f56f0bf0c51cf6c?w=800&ssl=1&quality=75" alt="巴士车长因未立即开门遭乘客辱骂 工会谴责并提供援助"></div><p align="center"><em>巴士车长因未立即开门遭乘客辱骂 工会谴责并提供援助</em></p>
 
 根据 新捷运 脸书贴文，女车长后来向公司的营运控制中心求助。警方接报后到场，逮捕男乘客。右眼受伤及牙齿受损的女车长被送往医院治疗，拿了七天病假，在家休养。
 
@@ -66,7 +130,7 @@
 
 上述起薪和签约金的调涨，亦是首度由政府出资承担，为的就是吸引更多公民和永久居民加入这个行业，以维持巴士的服务水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcba1441b9c5e70eee8953e258e4d658527c81aa6d0a8de64516073c8f8acd209&q=75" alt="公共巴士服务是维持我国社会运转的重要基础服务。（档案照片）"></div><p align="center"><em>公共巴士服务是维持我国社会运转的重要基础服务。（档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cba1441b9c5e70eee8953e258e4d658527c81aa6d0a8de64516073c8f8acd209?w=800&ssl=1&quality=75" alt="公共巴士服务是维持我国社会运转的重要基础服务。（档案照片）"></div><p align="center"><em>公共巴士服务是维持我国社会运转的重要基础服务。（档案照片）</em></p>
 
 然而，暂且不论实质待遇的改善，是否已能匹配车长的付出，巴士车长在值勤期间所面临的种种乘客不当对待，恐怕依然会令许多潜在求职者却步。
 
@@ -301,70 +365,6 @@
 疗养院和家属都已经意识到，这是一种更友善、更具同理心的失智症住户护理方式。“随着越来越多的疗养院，在住户家属的推动下着手推进类似的措施，保健卫生部和护联中心正与业界合作，以更好地提供进一步支持。”
 
 標籤：疗养院、失智症、慈怀疗护、年长者、老龄化
-
-
----
-### 动物园迎来“重量级”犀牛宝宝 脸书上为它征名
-
-*2026-12-18 20:48｜陆佳丽*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a94d38dfe63f6a15467fd7d668e09ecfb4fc0a716cb6e8e35a34c3380267ad5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="万态野生动物世界的犀牛家族增添了新成员，在脸书贴文让公众为它投选名字。 （万态野生动物世界脸书）"></div><p align="center"><em>万态野生动物世界的犀牛家族增添了新成员，在脸书贴文让公众为它投选名字。 （万态野生动物世界脸书）</em></p>
-
-万态野生动物世界宣布， 新加坡动物园 非洲展区迎来新成员，它就是由白犀牛妈妈东萨（Donsa）诞下的小犀牛。小犀牛目前还没取名字，园方因此为它征名。
-
-万态野生动物世界（Mandai Wildlife Reserve）星期四（12月17日）在社交媒体发布贴文表示，这个精力充沛的“重量级”犀牛宝宝目前正忙着探索新家、兴奋地奔跑，并享受泥浴的乐趣，但它现在急需一个名字。
-
-园方替它拟定了三个源自南非语的名字供公众投选，分别是“Leru”（意为云朵），象征这头小犀牛的诞生如一股清新气息；“Ubomi”（意为生命与活力），形容小犀牛充满精力与好奇心；“Hupenyu”（意为生命延续），寄托对野生犀牛的希望。
-
-公众可在贴文下方留言投选心仪的名字。万态野生动物世界也呼吁访客前往新加坡动物园的非洲展区探望小犀牛和它的妈妈，并指出小犀牛仍在适应新家、需要充足休息以健康成长，因此访客未必总能见到它，希望公众耐心等候。园方也指出，最终胜出的名字将在稍后公布，投选的截止日期是本月24日。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F782ad39beafc1d88117555b8792bb823a90eafd81792040708fcae8fcf53bee4&q=75" alt="小犀牛（前）紧跟在妈妈东萨（后）身边，学习重要的生存技能。（万态野生动物世界脸书）"></div><p align="center"><em>小犀牛（前）紧跟在妈妈东萨（后）身边，学习重要的生存技能。（万态野生动物世界脸书）</em></p>
-
-文中也提到，小犀牛现在紧跟在妈妈身边学习重要的生存技能，对这个小家伙来说，其中就包括在泥里打滚，泥潭成了它最爱的去处。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c7f8bd87c96cfde816888e7a1e62b74f43e4aea0554afedb6b882521a008c3a&q=75" alt="雨林探险园迎来第一只在东南亚诞生的㺢㹢狓"></div><p align="center"><em>雨林探险园迎来第一只在东南亚诞生的㺢㹢狓</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F612696e9fcf0d8348fa74d74e8c8458089d01b116eb3178cd816b797fa98fbe0&q=75" alt="万态每年送5万张免费门票 助有需要家庭畅游野生动物世界"></div><p align="center"><em>万态每年送5万张免费门票 助有需要家庭畅游野生动物世界</em></p>
-
-园方也不忘分享有关犀牛的冷知识，其中，泥巴是犀牛的天然防晒霜，也有驱赶昆虫的作用；而小犀牛每天可增重多达1.5公斤。
-
-標籤：犀牛、万态保育集团、动物园
-
-
----
-### 圣诞新年加上学校假期 移民局料关卡将持续严重拥堵
-
-*2026-12-18 20:29｜董柏汝*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F559bb9c3274d86f58d69809d612ed88d504c80b23df6aaff27dbb325f950827c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="移民与关卡局12月18日发文告说，年底学校假期第一周（11月20日至26日），超过380万人次经兀兰和大士关卡通关。 （取自脸书）"></div><p align="center"><em>移民与关卡局12月18日发文告说，年底学校假期第一周（11月20日至26日），超过380万人次经兀兰和大士关卡通关。 （取自脸书）</em></p>
-
-圣诞节和新年假期将至，加上学校假期，移民局预计从12月24日至1月4日，兀兰和大士两个陆路关卡将持续严重拥堵。当局促请旅客提早规划行程、检查护照和QR码，并且尽量错峰出行。
-
-移民与关卡局 星期五（12月18日）发文告说，年底学校假期第一周（11月20日至26日），超过380万人次经 兀兰 和 大士关卡 通关。
-
-11月20日（星期五）当天，经由陆路关卡通关的旅客量达高峰，单日突破57万4000人。由于朝马来西亚方向的车流回堵，离境车辆在尖峰时段的等候通关时间长达三小时。
-
-移民局建议旅客提前规划行程，考虑在非高峰时段出行，例如清晨或深夜，并在出发前查看陆路关卡的交通情况。旅客也可考虑乘搭跨境巴士，避开拥堵。
-
-当局鼓励旅客使用MyICA手机应用生成的QR码通关，以加快通关流程。当局指出，自落实QR码、让电单车骑士使用脸部识别通关等新通关方式以来，出境高峰时段的通关量提高超过35%；和冠病疫情暴发前的2019年相比，每小时通关人数增加7600名。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2bc30c9b80caeb1287214627b4d24cd04d2212226f90e586c1eabe59a7f5a67&q=75" alt="学校假期新马陆路关卡料迎车龙 四贴士帮你策划出行"></div><p align="center"><em>学校假期新马陆路关卡料迎车龙 四贴士帮你策划出行</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa12d21890b2a4a042bfaf0b6f89aabfc62a98387a9e6cf3dfe8489052c58fd9a&q=75" alt="逾200万人次屠妖节通关 年底假期关卡料排长龙"></div><p align="center"><em>逾200万人次屠妖节通关 年底假期关卡料排长龙</em></p>
-
-驾驶者前往和途经陆路关卡时也应配合关卡人员，遵守车道纪律和交通规则；插队会扰乱交通秩序并耽误其他旅客，违例者将被令折返重新排队。
-
-移民局强调，违反交通法规或不配合关卡人员指示、危及其他驾驶者安全的驾驶者，都会被严肃处理，当局将果断执法。
-
-当局提醒，出示错误证件者须接受进一步检查，在出示正确护照或QR码前不得离境，行程可能因此受耽误。因此，旅客出发前应确认带齐正确护照，并在通关时出示相应QR码。
-
-驾驶外国注册车辆入境者须持车辆入境准证（VEP）、陆路交通管理局的批准电邮，以及自动通行卡（Autopass）。此外，移民局提醒车主缴清罚款，否则会被拒入境。
-
-旅客应确保护照有至少六个月的有效期。永久居民在更换护照后，须将再入境准证（Re-Entry Permit）转附至新护照。持长期探访准证者的个人资料若有变动，须提前通知移民局或人力部。
-
-所有短期旅客须在抵境前三天内提交电子入境卡（SGAC）。未经申报，所有旅客不得携带违禁或受管制的物品入境。
-
-標籤：民生民声、移民与关卡局、兀兰关卡、大士关卡
 
 
 ---
@@ -638,6 +638,50 @@
 
 
 ---
+### 英伟达董事会：获美政府官员保证黄仁勋无国安风险后才复职
+
+*2026-12-19 10:09｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4c3ca3a9e2251198bf12c6fa03d6c8039bd4747ee7eb714d2549687bdc36d642?w=800&ssl=1&quality=75" alt="黄仁勋11月12日辞去英伟达首席执行官职务，后又于当月17日复职。图为黄仁勋6月2日在台北参加活动，他手中拿着英伟达的Blackwell平台。 （路透社档案照片）"></div><p align="center"><em>黄仁勋11月12日辞去英伟达首席执行官职务，后又于当月17日复职。图为黄仁勋6月2日在台北参加活动，他手中拿着英伟达的Blackwell平台。 （路透社档案照片）</em></p>
+
+英伟达董事会说，特朗普政府高层确认黄仁勋不构成国家安全风险后，英伟达才重新聘用他担任首席执行官。
+
+路透社报道，英伟达董事会在日期为12月16日的信件中，阐明这一情况。
+
+黄仁勋因婚外情和出轨对象之一黄乐疑为中国间谍的丑闻，一度辞去英伟达首席执行官职务，但不久后官复原职。此事在人工智能（AI）和美国政界引发震动。
+
+上述信函写给美国民主党参议员布克（Cory Booker）。信中说，在11月12日至16日期间，英伟达部分董事会成员和代表曾就国家安全和经济安全问题，与多名高级官员沟通，其中包括国家情报总监克莱顿（Jay Clayton）和财政部长贝森特。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2bc2f87dd3cf0a0dbe9addbfa9ca16019941383a46b6594816fde8325377c9ce?w=800&ssl=1&quality=75" alt="美国拟强制晶片安装定位软件 一旦流入中国可触发停用"></div><p align="center"><em>美国拟强制晶片安装定位软件 一旦流入中国可触发停用</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/514e8c700156f9de324bbadacb3e4ab0aae8970583c45950c5e1a83270f07249?w=800&ssl=1&quality=75" alt="美商务部长预计黄乐很快就会被起诉"></div><p align="center"><em>美商务部长预计黄乐很快就会被起诉</em></p>
+
+黄仁勋11月12日离任，英伟达董事会主席琼斯曾在11月17日表明，在独立调查尚未结束的情况下，公司无意让黄仁勋回归。
+
+贝森特还在11月15日声称，英伟达需要从公司外部寻找新的首席执行官。
+
+不过，这封信指出，11月22日，副总统万斯的国家安全顾问西姆斯（Cliff Sims）告诉英伟达董事会代表，让黄仁勋回归不会构成国家安全风险。
+
+次日，英伟达便宣布黄仁勋回归的消息，并称董事会认定他是领导英伟达的合适人选，他的复职符合公司及股东的最大利益。
+
+布克则在回信中表明，英伟达的回应只字未提美国总统特朗普，而特朗普本人曾声称是自己“促成了这笔交易”。
+
+特朗普曾力挺黄仁勋复职，此举招致国会两党议员不满。
+
+布克要求与琼斯会面，并要求英伟达在1月3日之前回答17个问题，其中包括是否有官员曾暗示黄仁勋不会面临刑事责任。
+
+黄仁勋已承认与黄乐有染，并坦承有英伟达晶片流入中国一事。不过，黄乐尚未受到刑事指控；北京方面否认她与中国情报机构有关。
+
+黄乐曾任新加坡云计算公司超速国际（Megaspeed International）的高管。根据特朗普政府星期五发布的《联邦公报》，华盛顿将超速国际在印度尼西亚的关联公司，以及其他数十家企业，列入禁止购买先进AI晶片的黑名单。
+
+这项举措扩大美国对可能违反出口管制规定的企业采取的限制措施。
+
+公告指出，上述措施针对超速国际印尼公司，以及位于约12个外国司法管辖区的企业，包括中国、新加坡、马来西亚和巴西。
+
+標籤：英伟达、黄仁勋、特朗普政府
+
+
+---
 ### 古特雷斯继任者仍未确定 安理会拟选联合国“看守”秘书长
 
 *2026-12-19 09:26｜联合早报*
@@ -878,7 +922,7 @@
 
 *2026-12-18 23:34｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab197643fa09fd5043802913da0e770bb6668d23f87ad2a5d522b56dbbb15a82?w=800&ssl=1&quality=75" alt="10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）"></div><p align="center"><em>10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab197643fa09fd5043802913da0e770bb6668d23f87ad2a5d522b56dbbb15a82%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）"></div><p align="center"><em>10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）</em></p>
 
 法国 社会动荡导致不少富裕游客取消行程，巴黎高档酒店纷纷在圣诞佳节降价揽客，也使原本面对销售疲软困境的奢侈品业雪上加霜。
 
@@ -890,9 +934,9 @@
 
 法国10月爆发数十年来最严重的城市骚乱 ，相关画面传遍全球，多家酒店自那以来陆续接到取消预订的通知。法国酒店业协会指出，取消行程的游客主要来自美国、巴西及亚洲。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e91872f6446bbb37ac17610dd3eabe5d97f811ebe662140e7bb72c22a499b3aa?w=800&ssl=1&quality=75" alt="法国考虑提前举行明年总统选举"></div><p align="center"><em>法国考虑提前举行明年总统选举</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe91872f6446bbb37ac17610dd3eabe5d97f811ebe662140e7bb72c22a499b3aa&q=75" alt="法国考虑提前举行明年总统选举"></div><p align="center"><em>法国考虑提前举行明年总统选举</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7db52b3a9c9cf98608e8b438345d7889d65d95b28f0ad11f538c906ffb0fc0bf?w=800&ssl=1&quality=75" alt="被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会"></div><p align="center"><em>被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7db52b3a9c9cf98608e8b438345d7889d65d95b28f0ad11f538c906ffb0fc0bf&q=75" alt="被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会"></div><p align="center"><em>被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会</em></p>
 
 巴黎一家高端旅游公司的负责人说：“有客户10月17日抵达机场后，从手机上看到当地发生的情况，随即掉头离开。”
 
@@ -906,7 +950,7 @@
 
 *2026-12-18 23:24｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/69604f15bc87b457f04d3f8c5ae432666f3bbd875cc72c11bf67a493fa4eed16?w=800&ssl=1&quality=45" alt="一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）"></div><p align="center"><em>一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F69604f15bc87b457f04d3f8c5ae432666f3bbd875cc72c11bf67a493fa4eed16%3Fo%3Dzbimg%26oloc%3Dse&q=40" alt="一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）"></div><p align="center"><em>一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）</em></p>
 
 一艘载有49名非洲移民的橡皮艇在 意大利 南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙、两人失踪，另有32人生还。
 
@@ -918,7 +962,7 @@
 
 海岸警卫队说，部分移民在橡皮艇触礁后自行上岸，警方于当地时间星期五凌晨零时50分左右发现他们。据幸存者透露，其中一名移民在渡海途中落水。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8197cc74603117216cb258f8badc021fb1b9366359780a5be1ebaa0940c83116?w=800&ssl=1&quality=75" alt="美科技巨头大举发债 意大利忧AI泡沫波及欧洲"></div><p align="center"><em>美科技巨头大举发债 意大利忧AI泡沫波及欧洲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8197cc74603117216cb258f8badc021fb1b9366359780a5be1ebaa0940c83116&q=75" alt="美科技巨头大举发债 意大利忧AI泡沫波及欧洲"></div><p align="center"><em>美科技巨头大举发债 意大利忧AI泡沫波及欧洲</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3&q=75" alt="意大利通过新法 禁13岁以下儿童用社媒"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
 
@@ -931,34 +975,6 @@
 国际移民组织的数据显示，今年以来，至少有1186人在试图经这条海上移民路线前往欧洲的途中溺毙或失踪。由于许多船难及失踪事件未被记录，实际人数可能更高。
 
 標籤：意大利、移民、船难、溺毙
-
-
----
-### 艾森科特表明以军短期内不会撤出加沙
-
-*2026-12-18 22:41｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/36c8f6275ab2d730a7f444b6b79270867f9cbc26882f04dfc58c1160b8e09d98?w=800&ssl=1&quality=75" alt="12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）"></div><p align="center"><em>12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）</em></p>
-
-以色列新任总理 艾森科特 说，经过三年激烈战争，以色列仍未实现瓦解哈马斯的目标，以军将在加沙地带驻扎很长一段时间，在可预见的未来不会撤军。
-
-法新社报道，曾任以军总参谋长的艾森科特星期五（12月18日）视察加沙边境时，赞扬以军取得令人瞩目的战果，但坦言战争的战略目标尚未实现。
-
-他说：“以军的部署将持续很长一段时间。我认为这在可预见的未来不会结束，原因很简单：我们在战争爆发第一周就确定的目标，即瓦解伊斯兰圣战组织和哈马斯的军事及治理能力，至今仍未实现。”
-
-艾森科特领导的跨党派执政联盟本月10日取代前总理内坦亚胡领导的右翼政府。 内坦亚胡指责新政府将在加沙问题上采取较为软弱的立场。
-
-艾森科特政府主张加强与美国合作，落实美国总统特朗普去年9月提出的加沙和平计划。根据这项计划，以色列将随着哈马斯解除武装而逐步撤军。
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e732925b80e4b37d8c6ad3454fa3df6717b0363031e32af45e0bdf5b7e863676?w=800&ssl=1&quality=75" alt="艾森科特上任首日誓言加强以色列军队建设"></div><p align="center"><em>艾森科特上任首日誓言加强以色列军队建设</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/62b6ca8a20eee2a0040f6cd8115ac4b290e429c6ac311e4f25ba17b72852f86a?w=800&ssl=1&quality=75" alt="以色列新总理艾森科特下周赴美会晤特朗普"></div><p align="center"><em>以色列新总理艾森科特下周赴美会晤特朗普</em></p>
-
-艾森科特强调，他对哈马斯“不抱任何幻想”，并重申在18个月内彻底瓦解哈马斯实力的目标。
-
-他说：“我们不会接受任何低于这一目标的结果……我们的承诺，包括我个人的承诺，都是明确无疑的，我们不会在这个问题上妥协。”
-
-標籤：以色列、以哈冲突、艾森科特、加沙
 
 
 ---
@@ -1660,7 +1676,7 @@ TNG数码强调，征收手续费是为了应付部分营运开销，包括交�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d131649c412e11816ed0f9d8c8e26a47c1a2220a41bb95f9334d6a63db9d33f&q=75" alt="印尼免费营养餐计划大整顿 关近900问题厨房"></div><p align="center"><em>印尼免费营养餐计划大整顿 关近900问题厨房</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e17755701471cb34a2c6b913c4ebcd5dc2ab41388157da47dd9076f210c9574&q=75" alt="印尼削减免费营养餐计划成本 员工抗议裁员降薪"></div><p align="center"><em>印尼削减免费营养餐计划成本 员工抗议裁员降薪</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e17755701471cb34a2c6b913c4ebcd5dc2ab41388157da47dd9076f210c9574?w=800&ssl=1&quality=75" alt="印尼削减免费营养餐计划成本 员工抗议裁员降薪"></div><p align="center"><em>印尼削减免费营养餐计划成本 员工抗议裁员降薪</em></p>
 
 国家营养局局长苏达里约诺说：“我们持续评估开支需求，以确保免费营养餐计划得到更有效的落实。”
 
@@ -2072,11 +2088,75 @@ pic.twitter.com/MQBo9NCSy5
 
 
 ---
+### 动物园迎来“重量级”犀牛宝宝 脸书上为它征名
+
+*2026-12-18 20:48｜陆佳丽*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a94d38dfe63f6a15467fd7d668e09ecfb4fc0a716cb6e8e35a34c3380267ad5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="万态野生动物世界的犀牛家族增添了新成员，在脸书贴文让公众为它投选名字。 （万态野生动物世界脸书）"></div><p align="center"><em>万态野生动物世界的犀牛家族增添了新成员，在脸书贴文让公众为它投选名字。 （万态野生动物世界脸书）</em></p>
+
+万态野生动物世界宣布， 新加坡动物园 非洲展区迎来新成员，它就是由白犀牛妈妈东萨（Donsa）诞下的小犀牛。小犀牛目前还没取名字，园方因此为它征名。
+
+万态野生动物世界（Mandai Wildlife Reserve）星期四（12月17日）在社交媒体发布贴文表示，这个精力充沛的“重量级”犀牛宝宝目前正忙着探索新家、兴奋地奔跑，并享受泥浴的乐趣，但它现在急需一个名字。
+
+园方替它拟定了三个源自南非语的名字供公众投选，分别是“Leru”（意为云朵），象征这头小犀牛的诞生如一股清新气息；“Ubomi”（意为生命与活力），形容小犀牛充满精力与好奇心；“Hupenyu”（意为生命延续），寄托对野生犀牛的希望。
+
+公众可在贴文下方留言投选心仪的名字。万态野生动物世界也呼吁访客前往新加坡动物园的非洲展区探望小犀牛和它的妈妈，并指出小犀牛仍在适应新家、需要充足休息以健康成长，因此访客未必总能见到它，希望公众耐心等候。园方也指出，最终胜出的名字将在稍后公布，投选的截止日期是本月24日。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F782ad39beafc1d88117555b8792bb823a90eafd81792040708fcae8fcf53bee4&q=75" alt="小犀牛（前）紧跟在妈妈东萨（后）身边，学习重要的生存技能。（万态野生动物世界脸书）"></div><p align="center"><em>小犀牛（前）紧跟在妈妈东萨（后）身边，学习重要的生存技能。（万态野生动物世界脸书）</em></p>
+
+文中也提到，小犀牛现在紧跟在妈妈身边学习重要的生存技能，对这个小家伙来说，其中就包括在泥里打滚，泥潭成了它最爱的去处。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c7f8bd87c96cfde816888e7a1e62b74f43e4aea0554afedb6b882521a008c3a&q=75" alt="雨林探险园迎来第一只在东南亚诞生的㺢㹢狓"></div><p align="center"><em>雨林探险园迎来第一只在东南亚诞生的㺢㹢狓</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F612696e9fcf0d8348fa74d74e8c8458089d01b116eb3178cd816b797fa98fbe0&q=75" alt="万态每年送5万张免费门票 助有需要家庭畅游野生动物世界"></div><p align="center"><em>万态每年送5万张免费门票 助有需要家庭畅游野生动物世界</em></p>
+
+园方也不忘分享有关犀牛的冷知识，其中，泥巴是犀牛的天然防晒霜，也有驱赶昆虫的作用；而小犀牛每天可增重多达1.5公斤。
+
+標籤：犀牛、万态保育集团、动物园
+
+
+---
+### 圣诞新年加上学校假期 移民局料关卡将持续严重拥堵
+
+*2026-12-18 20:29｜董柏汝*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F559bb9c3274d86f58d69809d612ed88d504c80b23df6aaff27dbb325f950827c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="移民与关卡局12月18日发文告说，年底学校假期第一周（11月20日至26日），超过380万人次经兀兰和大士关卡通关。 （取自脸书）"></div><p align="center"><em>移民与关卡局12月18日发文告说，年底学校假期第一周（11月20日至26日），超过380万人次经兀兰和大士关卡通关。 （取自脸书）</em></p>
+
+圣诞节和新年假期将至，加上学校假期，移民局预计从12月24日至1月4日，兀兰和大士两个陆路关卡将持续严重拥堵。当局促请旅客提早规划行程、检查护照和QR码，并且尽量错峰出行。
+
+移民与关卡局 星期五（12月18日）发文告说，年底学校假期第一周（11月20日至26日），超过380万人次经 兀兰 和 大士关卡 通关。
+
+11月20日（星期五）当天，经由陆路关卡通关的旅客量达高峰，单日突破57万4000人。由于朝马来西亚方向的车流回堵，离境车辆在尖峰时段的等候通关时间长达三小时。
+
+移民局建议旅客提前规划行程，考虑在非高峰时段出行，例如清晨或深夜，并在出发前查看陆路关卡的交通情况。旅客也可考虑乘搭跨境巴士，避开拥堵。
+
+当局鼓励旅客使用MyICA手机应用生成的QR码通关，以加快通关流程。当局指出，自落实QR码、让电单车骑士使用脸部识别通关等新通关方式以来，出境高峰时段的通关量提高超过35%；和冠病疫情暴发前的2019年相比，每小时通关人数增加7600名。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2bc30c9b80caeb1287214627b4d24cd04d2212226f90e586c1eabe59a7f5a67&q=75" alt="学校假期新马陆路关卡料迎车龙 四贴士帮你策划出行"></div><p align="center"><em>学校假期新马陆路关卡料迎车龙 四贴士帮你策划出行</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa12d21890b2a4a042bfaf0b6f89aabfc62a98387a9e6cf3dfe8489052c58fd9a&q=75" alt="逾200万人次屠妖节通关 年底假期关卡料排长龙"></div><p align="center"><em>逾200万人次屠妖节通关 年底假期关卡料排长龙</em></p>
+
+驾驶者前往和途经陆路关卡时也应配合关卡人员，遵守车道纪律和交通规则；插队会扰乱交通秩序并耽误其他旅客，违例者将被令折返重新排队。
+
+移民局强调，违反交通法规或不配合关卡人员指示、危及其他驾驶者安全的驾驶者，都会被严肃处理，当局将果断执法。
+
+当局提醒，出示错误证件者须接受进一步检查，在出示正确护照或QR码前不得离境，行程可能因此受耽误。因此，旅客出发前应确认带齐正确护照，并在通关时出示相应QR码。
+
+驾驶外国注册车辆入境者须持车辆入境准证（VEP）、陆路交通管理局的批准电邮，以及自动通行卡（Autopass）。此外，移民局提醒车主缴清罚款，否则会被拒入境。
+
+旅客应确保护照有至少六个月的有效期。永久居民在更换护照后，须将再入境准证（Re-Entry Permit）转附至新护照。持长期探访准证者的个人资料若有变动，须提前通知移民局或人力部。
+
+所有短期旅客须在抵境前三天内提交电子入境卡（SGAC）。未经申报，所有旅客不得携带违禁或受管制的物品入境。
+
+標籤：民生民声、移民与关卡局、兀兰关卡、大士关卡
+
+
+---
 ### 马国男子私卖工地废料虚报账目 判监四个月又两周
 
 *2026-12-18 20:00｜黄诗雨*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf26836b31764d923dc9a4a77fb6b62603ee68c57fbbc008660ba85576d2a599%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="被告潘文祥因与同伙私卖废料和虚报账目，被判坐牢四个月又两周。 （新明日报）"></div><p align="center"><em>被告潘文祥因与同伙私卖废料和虚报账目，被判坐牢四个月又两周。 （新明日报）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf26836b31764d923dc9a4a77fb6b62603ee68c57fbbc008660ba85576d2a599?w=800&ssl=1&quality=75" alt="被告潘文祥因与同伙私卖废料和虚报账目，被判坐牢四个月又两周。 （新明日报）"></div><p align="center"><em>被告潘文祥因与同伙私卖废料和虚报账目，被判坐牢四个月又两周。 （新明日报）</em></p>
 
 为了保住业务并从中牟利，马来西亚男子伙同项目经理私卖工地废料，还虚报账目，被判坐牢四个月又两周。
 
@@ -2088,9 +2168,9 @@ pic.twitter.com/MQBo9NCSy5
 
 同期，两人也五次虚报滚轮钻头的供货数量，诱使东亚向Song Yu多付1万4415元。被告为保住生意持续配合；由于多付款项直接汇入Song Yu账户，他为避免从公司账户提款引起员工怀疑，便将大部分盗卖废料所得转交申亨俊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49cf1c93596089721666103b90385e898868985947d6ecf9fc69a8bddefd754c&q=75" alt="曾因迟到缺席及误导法庭遭除名 前律师涉挪用逾15万元及欺骗客户被控"></div><p align="center"><em>曾因迟到缺席及误导法庭遭除名 前律师涉挪用逾15万元及欺骗客户被控</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/49cf1c93596089721666103b90385e898868985947d6ecf9fc69a8bddefd754c?w=800&ssl=1&quality=75" alt="曾因迟到缺席及误导法庭遭除名 前律师涉挪用逾15万元及欺骗客户被控"></div><p align="center"><em>曾因迟到缺席及误导法庭遭除名 前律师涉挪用逾15万元及欺骗客户被控</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23cbbe02dcdb87d95e1674d688b31651427f04111998cef2e1b9ab5c7305206d&q=75" alt="偷名表刷爆卡还无照酒驾 富豪林荣福女儿公司亲信坐牢22个月"></div><p align="center"><em>偷名表刷爆卡还无照酒驾 富豪林荣福女儿公司亲信坐牢22个月</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/23cbbe02dcdb87d95e1674d688b31651427f04111998cef2e1b9ab5c7305206d?w=800&ssl=1&quality=75" alt="偷名表刷爆卡还无照酒驾 富豪林荣福女儿公司亲信坐牢22个月"></div><p align="center"><em>偷名表刷爆卡还无照酒驾 富豪林荣福女儿公司亲信坐牢22个月</em></p>
 
 被告于2023年4月19日被捕。控方指出，被告作为中间人，负责对接买家、安排运输、代收款项及分赃。考虑到被告已于2026年12月16日赔偿一半废料损失（1万7081元5角），控方促请法官判被告坐牢五至六个月。
 
@@ -2104,7 +2184,7 @@ pic.twitter.com/MQBo9NCSy5
 
 *2026-12-18 19:17｜姚进顺*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7b47ec60013e8719463bba6054adf6b3ec4ee849ab57b9ed6d9f87239866a099%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="大华银行受询时指出，大额现金存款机采用“扫描投递”机制，与处理逐张钞票的普通现金存款机不同。 （取自网络／Stomp）"></div><p align="center"><em>大华银行受询时指出，大额现金存款机采用“扫描投递”机制，与处理逐张钞票的普通现金存款机不同。 （取自网络／Stomp）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7b47ec60013e8719463bba6054adf6b3ec4ee849ab57b9ed6d9f87239866a099?w=800&ssl=1&quality=75" alt="大华银行受询时指出，大额现金存款机采用“扫描投递”机制，与处理逐张钞票的普通现金存款机不同。 （取自网络／Stomp）"></div><p align="center"><em>大华银行受询时指出，大额现金存款机采用“扫描投递”机制，与处理逐张钞票的普通现金存款机不同。 （取自网络／Stomp）</em></p>
 
 把苹果手机iPhone 15 Pro连同现金一起存入大华银行的大额现金存款机后，手机竟被机器“收下”。男子急忙向一名正要下班的 大华银行 女职员求助，对方义务帮忙近一小时，直到次日保安打开机器才助他取回手机。
 
@@ -2116,9 +2196,9 @@ pic.twitter.com/MQBo9NCSy5
 
 陈先生说，他分享这起事件主要想带出两点：一是现金存款机竟能接收体积相当大的手机，令他感到罕见又有趣；二是希望表扬这名大华银行女职员不辞劳苦协助他。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff759f8aa363ffd844cde056e0099ddcb5c9ea1dabab69f54cd07de23ba36a62f&q=75" alt="新加坡金条需求逐年增 大华：今年迄今销量已增两倍"></div><p align="center"><em>新加坡金条需求逐年增 大华：今年迄今销量已增两倍</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f759f8aa363ffd844cde056e0099ddcb5c9ea1dabab69f54cd07de23ba36a62f?w=800&ssl=1&quality=75" alt="新加坡金条需求逐年增 大华：今年迄今销量已增两倍"></div><p align="center"><em>新加坡金条需求逐年增 大华：今年迄今销量已增两倍</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F587f980a5ea267550c5540486d61584b0061da6eb9a5c4cae24df0b2e662b742&q=75" alt="你登机 他们待命 樟宜机场500人团队专为“最坏情况”而练"></div><p align="center"><em>你登机 他们待命 樟宜机场500人团队专为“最坏情况”而练</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/587f980a5ea267550c5540486d61584b0061da6eb9a5c4cae24df0b2e662b742?w=800&ssl=1&quality=75" alt="你登机 他们待命 樟宜机场500人团队专为“最坏情况”而练"></div><p align="center"><em>你登机 他们待命 樟宜机场500人团队专为“最坏情况”而练</em></p>
 
 “我相当震惊和意外，现金存款机竟然能接收我的手机，因为手机体积相当大。”他也认为，这起趣闻“值得与公众分享”。
 
@@ -2493,76 +2573,6 @@ pic.twitter.com/MQBo9NCSy5
 完整报道，请翻阅2026年12月18日的《新明日报》。
 
 標籤：欺诈、民生民声、法庭
-
-
----
-### 酒客图安抚吵架情侣 反被男方狠咬鼻翼
-
-*2026-12-18 14:28｜李耀文*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fba16c43b8f60188e896e753aee4a77ec3084aa156450f5cb854b08e67c45bf82%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="事件发生在乌节路商业中心外。 （档案照片）"></div><p align="center"><em>事件发生在乌节路商业中心外。 （档案照片）</em></p>
-
-男子在夜店外看见情侣在争吵，他上前试图安抚男方情绪，岂料遭对方咬掉鼻翼的一块肉，血流不止，紧急送院动了四次鼻子重建手术，脸颊和鼻子还为此留下疤痕。
-
-《新明日报》报道，这起事件发生在今年4月9日清晨5时15分，地点在乌节路商业中心外。
-
-被告是34岁的张守仁（译音），面对一项蓄意重伤他人的控状。受害者是一名41岁的本地男子。
-
-案情显示，受害者案发前到那里的一间酒吧喝酒。约清晨5时许他准备回家，下楼时看见一群人站在乌节路商业中心外，当中被告与女友正在吵架。
-
-受害者发现人群中有一人是他的朋友，于是上前试图劝架，没想到这让被告变得更加激动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F6479aaf051f079601db80f9340d07b8704ab2d8e627b88a1026f4e1bcb6f2d2e&q=75" alt="芽笼居民：酒客深夜后巷喧闹扰眠"></div><p align="center"><em>芽笼居民：酒客深夜后巷喧闹扰眠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F633c2f2008d600551670be2222ce398024b776f99928542b83bebf115060e6ae&q=75" alt="滨海湾金沙酒吧夜店惊传打人事件 男子狂笑挥拳打倒另一人"></div><p align="center"><em>滨海湾金沙酒吧夜店惊传打人事件 男子狂笑挥拳打倒另一人</em></p>
-
-被告突然抓着受害者，往对方的鼻子狠狠一咬，将受害者鼻翼一块肉咬掉，再将它吐出来，受害者当场血流不止。
-
-在场的其他人立即拉走被告，众人随后离开现场。
-
-受害者自行报警，他先被送到陈笃生医院，之后再转送到伊丽莎白诺维娜医院。
-
-医生在替受害者检查时，发现他左边鼻翼的肉和软骨被咬掉，需接受鼻子重建手术。受害者在今年5月14日至8月11日间，共动了四项重建手术，获至少40天病假。
-
-被告星期四（12月17日）下午通过视讯认罪，案件展至明年1月19日下判。
-
-完整报道，请翻阅2026年12月18日的《新明日报》。
-
-標籤：纠纷、伤人、酒吧、民生民声
-
-
----
-### 狱中发奋考N水准 34岁囚犯获五特优
-
-*2026-12-18 14:25｜冯凯麟*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F1dbfc1b4f1126a059f21a36c7ba2d504a410ccc58aca837fb4bc21a60dd86d03%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="肖恩（化名）在普通学术源流考取五个特优，是监狱学校其中一名表现最为优越的考生。 （新加坡监狱署提供）"></div><p align="center"><em>肖恩（化名）在普通学术源流考取五个特优，是监狱学校其中一名表现最为优越的考生。 （新加坡监狱署提供）</em></p>
-
-因贩毒被判入狱逾20年，34岁男子如今重拾书本重启人生，在教师、狱友和父母的支持下，于 N水准 中考获五特优，盼出狱后能上大学考取双学位。
-
-最后一届剑桥N水准会考成绩星期四（12月17日）放榜，监狱学校（Prison School）有35名囚犯领取成绩。其中一人是肖恩。他在普通学术源流考取五个特优（Distinctions），是表现最为优越的考生之一。
-
-肖恩（34岁，化名）2016年因贩毒罪入狱，被判超过20年监禁。
-
-他接受《新明日报》访问时坦言，刚入狱时想到出狱已40多岁，难免感到沮丧，但监狱学校给了他重新开始的机会。“以前的我很叛逆，不认真读书，如今有机会接受教育，我会认真读下去。”
-
-他说，备考期间的挑战之一，是英文教材和以前的不同，因此花了一些时间适应。他每天温习约一小时，整体而言，N水准考试对他来说不算太难。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb7d4115a7a17298a8d5eeb6fc54ab2b3c8bf46a17fefd85a9b00bf0f4041eb0f&q=75" alt="N水准成绩放榜 76.7%普通学术源流生可升中五"></div><p align="center"><em>N水准成绩放榜 76.7%普通学术源流生可升中五</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F367671c28f969a47c299da6410c7f4de2f9f12564c30f5d61e97b36cbb2837e1&q=75" alt="监狱13名考生参加A水准会考 六人升学"></div><p align="center"><em>监狱13名考生参加A水准会考 六人升学</em></p>
-
-学习期间，他也逐渐发现科学和数学有趣又富挑战性，教师也乐于提供指导，并且让课程内容变得生动有趣，他还结识了数学能力出众的狱友，彼此交流学习。
-
-他说，除了教师和狱友的支持，父母也一直是他的精神支柱，每个月都会多次通过视讯探访与他保持联系，给予鼓励和正面支持，让他能够坚持学业。
-
-对于这次的成绩，肖恩表示相当满意，接下来希望继续努力，报考O水准和A水准会考。
-
-“出狱后还是希望可以继续升学，到外面的大学修读经济学与心理学双学位。”
-
-完整报道，请翻阅2026年12月18日的《新明日报》。
-
-標籤：监狱、囚犯、N水准会考放榜、民生民声
 
 
 ---
@@ -2974,11 +2984,39 @@ pic.twitter.com/MQBo9NCSy5
 
 
 ---
+### 艾森科特表明以军短期内不会撤出加沙
+
+*2026-12-18 22:41｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36c8f6275ab2d730a7f444b6b79270867f9cbc26882f04dfc58c1160b8e09d98%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）"></div><p align="center"><em>12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）</em></p>
+
+以色列新任总理 艾森科特 说，经过三年激烈战争，以色列仍未实现瓦解哈马斯的目标，以军将在加沙地带驻扎很长一段时间，在可预见的未来不会撤军。
+
+法新社报道，曾任以军总参谋长的艾森科特星期五（12月18日）视察加沙边境时，赞扬以军取得令人瞩目的战果，但坦言战争的战略目标尚未实现。
+
+他说：“以军的部署将持续很长一段时间。我认为这在可预见的未来不会结束，原因很简单：我们在战争爆发第一周就确定的目标，即瓦解伊斯兰圣战组织和哈马斯的军事及治理能力，至今仍未实现。”
+
+艾森科特领导的跨党派执政联盟本月10日取代前总理内坦亚胡领导的右翼政府。 内坦亚胡指责新政府将在加沙问题上采取较为软弱的立场。
+
+艾森科特政府主张加强与美国合作，落实美国总统特朗普去年9月提出的加沙和平计划。根据这项计划，以色列将随着哈马斯解除武装而逐步撤军。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe732925b80e4b37d8c6ad3454fa3df6717b0363031e32af45e0bdf5b7e863676&q=75" alt="艾森科特上任首日誓言加强以色列军队建设"></div><p align="center"><em>艾森科特上任首日誓言加强以色列军队建设</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62b6ca8a20eee2a0040f6cd8115ac4b290e429c6ac311e4f25ba17b72852f86a&q=75" alt="以色列新总理艾森科特下周赴美会晤特朗普"></div><p align="center"><em>以色列新总理艾森科特下周赴美会晤特朗普</em></p>
+
+艾森科特强调，他对哈马斯“不抱任何幻想”，并重申在18个月内彻底瓦解哈马斯实力的目标。
+
+他说：“我们不会接受任何低于这一目标的结果……我们的承诺，包括我个人的承诺，都是明确无疑的，我们不会在这个问题上妥协。”
+
+標籤：以色列、以哈冲突、艾森科特、加沙
+
+
+---
 ### 日本修订安保三文件 提高军费强化反击与无人机战力
 
 *2026-12-18 22:18｜符祝慧*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6785446bb330c667cb6ad0827fbaf70522e567ec896f707a37deabb62e17d59d?w=800&ssl=1&quality=75" alt="日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）"></div><p align="center"><em>日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6785446bb330c667cb6ad0827fbaf70522e567ec896f707a37deabb62e17d59d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）"></div><p align="center"><em>日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）</em></p>
 
 日本 政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件，未来五年军事总支出将提高至66.3万亿日元（约5300亿新元），较2022年的计划增加54%。这是为了推动尖端军事技术研发和更新军备，全面提升防卫能力。文件也提出研究引进核动力潜艇，争取在2027财政年内得出结论。
 
@@ -2996,7 +3034,7 @@ pic.twitter.com/MQBo9NCSy5
 
 *2026-12-18 22:03｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5e72ca87c7dbcdd429c961f9e703cb6b780df90c4070a78e664b1aa85ca6a834?w=800&ssl=1&quality=75" alt="欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）"></div><p align="center"><em>欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5e72ca87c7dbcdd429c961f9e703cb6b780df90c4070a78e664b1aa85ca6a834%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）"></div><p align="center"><em>欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）</em></p>
 
 欧盟扩大事务专员科斯强调， 乌克兰 必须在法治改革方面取得进展，才能推进其加入 欧盟 的谈判。
 
@@ -3010,7 +3048,7 @@ pic.twitter.com/MQBo9NCSy5
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F898d48bdf0553b78bc60c99971c41fbc05cdacf7df195c5eb855e838eaecd9e0&q=75" alt="泽连斯基指特朗普偏袒俄罗斯 欧盟再对俄实施制裁"></div><p align="center"><em>泽连斯基指特朗普偏袒俄罗斯 欧盟再对俄实施制裁</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e2c567b18a098949da76f599488966905eee30f3b09f7a7a8fc7dd68c455da7a?w=800&ssl=1&quality=75" alt="欧盟力挺泽连斯基 同意全面开启乌入盟谈判"></div><p align="center"><em>欧盟力挺泽连斯基 同意全面开启乌入盟谈判</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2c567b18a098949da76f599488966905eee30f3b09f7a7a8fc7dd68c455da7a&q=75" alt="欧盟力挺泽连斯基 同意全面开启乌入盟谈判"></div><p align="center"><em>欧盟力挺泽连斯基 同意全面开启乌入盟谈判</em></p>
 
 她说：“达到这些基准将为我们在2027年开始完成部分谈判章节铺平道路。关键在于法治方面取得进展，包括司法独立、打击贪腐及保障基本权利。”
 
@@ -3030,7 +3068,7 @@ pic.twitter.com/MQBo9NCSy5
 
 *2026-12-18 21:51｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf?w=800&ssl=1&quality=75" alt="英伟达计划使用的租赁模式，可能给整个晶片行业带来重大冲击，使英伟达成为全球人工智能算力的把控者。它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。 （路透社）"></div><p align="center"><em>英伟达计划使用的租赁模式，可能给整个晶片行业带来重大冲击，使英伟达成为全球人工智能算力的把控者。它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英伟达计划使用的租赁模式，可能给整个晶片行业带来重大冲击，使英伟达成为全球人工智能算力的把控者。它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。 （路透社）"></div><p align="center"><em>英伟达计划使用的租赁模式，可能给整个晶片行业带来重大冲击，使英伟达成为全球人工智能算力的把控者。它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。 （路透社）</em></p>
 
 （旧金山彭博电） 英伟达 向海外云计算服务商提出新的合作模式，它将保留美国境外数据中心服务器的所有权，并与云服务商分享收入。
 
@@ -3042,7 +3080,7 @@ pic.twitter.com/MQBo9NCSy5
 
 据知情者，英伟达这一新商业模式主要针对Vera Rubin晶片的境外发货，不过英伟达也在探索将新模式应用于美国境内的部分项目。此外，英伟达保留权利，在某些情况下，当数据中心服务器处于闲置状态时，它可以从云服务商手中回租这些服务器。知情者说，新的商业模式仍在商议当中，后续还可能有调整。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f5fc4c9a951fa07aedda2bb57610d0ef706f06c1fed7fd6b23c125f05f007f0?w=800&ssl=1&quality=75" alt="卢特尼克出席国会听证会 两党议员追问英伟达晶片流入中国"></div><p align="center"><em>卢特尼克出席国会听证会 两党议员追问英伟达晶片流入中国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f5fc4c9a951fa07aedda2bb57610d0ef706f06c1fed7fd6b23c125f05f007f0&q=75" alt="卢特尼克出席国会听证会 两党议员追问英伟达晶片流入中国"></div><p align="center"><em>卢特尼克出席国会听证会 两党议员追问英伟达晶片流入中国</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8030b185316e9bcc2a09ba9c65b1a48dc16b2bd93f5b18abf56ed369c35e82f1&q=75" alt="鸿海子公司涉走私英伟达高阶晶片到陆港 至少11人被收押"></div><p align="center"><em>鸿海子公司涉走私英伟达高阶晶片到陆港 至少11人被收押</em></p>
 
@@ -3062,7 +3100,7 @@ pic.twitter.com/MQBo9NCSy5
 
 *2026-12-18 21:32｜姜贵瑛*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/65e4b694195399f001a06dbb0f20b31b4da4d6ee6eb5466482d3dc374ec00990?w=800&ssl=1&quality=75" alt="随着AI技术加快网络攻击速度、扩大攻击范围，韩国政府将改变过去以定期检查和事后处罚为主的监管模式，转向常态化预防和主动防御。 （路透社）"></div><p align="center"><em>随着AI技术加快网络攻击速度、扩大攻击范围，韩国政府将改变过去以定期检查和事后处罚为主的监管模式，转向常态化预防和主动防御。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65e4b694195399f001a06dbb0f20b31b4da4d6ee6eb5466482d3dc374ec00990%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="随着AI技术加快网络攻击速度、扩大攻击范围，韩国政府将改变过去以定期检查和事后处罚为主的监管模式，转向常态化预防和主动防御。 （路透社）"></div><p align="center"><em>随着AI技术加快网络攻击速度、扩大攻击范围，韩国政府将改变过去以定期检查和事后处罚为主的监管模式，转向常态化预防和主动防御。 （路透社）</em></p>
 
 韩国 今年接获的个人信息泄露举报激增至去年全年的三倍多。为遏制日益猖獗的网络犯罪，韩国政府将从明年1月起引入自主研发的网络安全专用 人工智能 （AI） 模型，建立以AI防御AI 网络攻击 的常态化防御体系，同时拟将黑客犯罪的最高刑期提高一倍。 韩国科学技术信息通信部和个人信息保护委员会星期五（12月18日）公布《网络安全与个人信息保护综合对策》。数据显示，今年1月至11月，韩国共接获1508起个人信息泄露举报，是去年全年447起的3.4倍。 随着AI技术加快网络攻击速度、扩大攻击范围，韩国政府将改变过去以定期检查和事后处罚为主的监管模式，转向常态化预防和主动防御。 政府将在明年第一季度前，集中排查公共机构和民营企业的废弃信息资产及尚未修补的安全漏洞，并从明年1月起，在主要机构和企业引入由Naver Cloud、LG AI研究院等共同开发的网络安全专用AI模型。模型预计明年1月推出阶段性版本，7月推出最终版本。
 
@@ -3070,9 +3108,9 @@ pic.twitter.com/MQBo9NCSy5
 
 韩国政府也发布《智能眼镜个人信息保护指南》，规定智能眼镜即使没有拍摄或录音，只要利用AI分析周围环境，也须提示摄像头正在运行。政府还建议制造商设置可供周围人士辨识、不易被遮挡或关闭的提示功能。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7eac10ed15e0229462c5d06ff5da8a299871614b46912463a1925c3a13fbe892?w=800&ssl=1&quality=75" alt="韩国个人资料泄露持续蔓延 料超过100万人受影响"></div><p align="center"><em>韩国个人资料泄露持续蔓延 料超过100万人受影响</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7eac10ed15e0229462c5d06ff5da8a299871614b46912463a1925c3a13fbe892&q=75" alt="韩国个人资料泄露持续蔓延 料超过100万人受影响"></div><p align="center"><em>韩国个人资料泄露持续蔓延 料超过100万人受影响</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/619648117d8249bbc98f0639a017d691b7cd957d2706ff2fa01e5e91c2d351b8?w=800&ssl=1&quality=75" alt="韩国银行接连遭黑客攻击 李在明：疑有AI参与"></div><p align="center"><em>韩国银行接连遭黑客攻击 李在明：疑有AI参与</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F619648117d8249bbc98f0639a017d691b7cd957d2706ff2fa01e5e91c2d351b8&q=75" alt="韩国银行接连遭黑客攻击 李在明：疑有AI参与"></div><p align="center"><em>韩国银行接连遭黑客攻击 李在明：疑有AI参与</em></p>
 
 標籤：韩国、黑客、网络攻击、人工智能、AI
 
@@ -3082,7 +3120,7 @@ pic.twitter.com/MQBo9NCSy5
 
 *2026-12-18 21:20｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b3ddd4e3d318e3adc68f85443dc929f3bb8267b29e85a8a4ee3a1d1dea36ce8?w=800&ssl=1&quality=75" alt="日本北海道东部近海星期五（12月18日）发生7.2级地震，震源深度为40公里。 （日本气象厅网页截图）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b3ddd4e3d318e3adc68f85443dc929f3bb8267b29e85a8a4ee3a1d1dea36ce8%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本北海道东部近海星期五（12月18日）发生7.2级地震，震源深度为40公里。 （日本气象厅网页截图）"></div>
 
 日本北海道东部近海星期五（12月18日）发生7.2级地震，震源深度为40公里。 （日本气象厅网页截图）
 
@@ -3098,9 +3136,9 @@ pic.twitter.com/MQBo9NCSy5
 
 日本气象厅称地震乌龙警报源于防误报功能失灵
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e3299230584df5e0a591f558f9a9063af70b48555c64662e754c37b814633123?w=800&ssl=1&quality=75" alt="日本气象厅称地震乌龙警报源于防误报功能失灵"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3299230584df5e0a591f558f9a9063af70b48555c64662e754c37b814633123&q=75" alt="日本气象厅称地震乌龙警报源于防误报功能失灵"></div>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/608a43ebdeba69f1c474f77778883c8cd102906e84c465484ab59ce6ea4daff8?w=800&ssl=1&quality=75" alt="日本静冈县地震已致20余人受伤"></div><p align="center"><em>日本静冈县地震已致20余人受伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F608a43ebdeba69f1c474f77778883c8cd102906e84c465484ab59ce6ea4daff8&q=75" alt="日本静冈县地震已致20余人受伤"></div><p align="center"><em>日本静冈县地震已致20余人受伤</em></p>
 
 日本位于环太平洋火山地震带西缘，地处四大构造板块交汇处，是全球地震活动最频繁的国家之一，每年发生数百次地震，约占全球地震总数的18%。
 
@@ -3114,7 +3152,7 @@ pic.twitter.com/MQBo9NCSy5
 
 *2026-12-18 21:15｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/83a3e6167761270ca865c693df9f52efd49061f4f68f19d2cb91349d10a5db41?w=800&ssl=1&quality=75" alt="西班牙多个政府机构及企业近期接连遭遇网络攻击，包括税务局、机场运营商及电子支付平台。 （路透社）"></div><p align="center"><em>西班牙多个政府机构及企业近期接连遭遇网络攻击，包括税务局、机场运营商及电子支付平台。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83a3e6167761270ca865c693df9f52efd49061f4f68f19d2cb91349d10a5db41%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="西班牙多个政府机构及企业近期接连遭遇网络攻击，包括税务局、机场运营商及电子支付平台。 （路透社）"></div><p align="center"><em>西班牙多个政府机构及企业近期接连遭遇网络攻击，包括税务局、机场运营商及电子支付平台。 （路透社）</em></p>
 
 西班牙 多个政府机构及企业近期接连遭遇 网络攻击 ，包括税务局、机场运营商及电子支付平台，其中约50万人的银行卡资料可能外泄。
 
@@ -3124,9 +3162,9 @@ pic.twitter.com/MQBo9NCSy5
 
 西班牙税务局说，12月4日至9日期间，系统遭到大量未经授权的查询，黑客可能获取部分用户的身份资料，但未涉及财务数据。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/95e08a2a324882ff0da8cf626bceb813402deca5ebfebaa2da8a31ef532149a8?w=800&ssl=1&quality=75" alt="欧洲商用冷藏设备接连遭网络攻击 英国修复系统漏洞"></div><p align="center"><em>欧洲商用冷藏设备接连遭网络攻击 英国修复系统漏洞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F95e08a2a324882ff0da8cf626bceb813402deca5ebfebaa2da8a31ef532149a8&q=75" alt="欧洲商用冷藏设备接连遭网络攻击 英国修复系统漏洞"></div><p align="center"><em>欧洲商用冷藏设备接连遭网络攻击 英国修复系统漏洞</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f6acc45758e3365694651ae7983956da4f0899cd85e426dc3103370803a610c?w=800&ssl=1&quality=75" alt="三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄"></div><p align="center"><em>三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6acc45758e3365694651ae7983956da4f0899cd85e426dc3103370803a610c&q=75" alt="三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄"></div><p align="center"><em>三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄</em></p>
 
 西班牙国家器官移植组织也证实，本月11日至13日期间遭遇网络攻击，但器官捐献及移植工作未受影响。
 
@@ -3144,15 +3182,15 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 
 *2026-12-18 21:11｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c7433586f04f7a6066c4cc5154371ca48435b6c4392f490bbe3dff35158b0ba?w=800&ssl=1&quality=75" alt="巴伊卡（Eszter Bajka）今年9月乘坐超轻型飞机，带着秃鹮进行试飞，为年底的迁徙做准备。 （法新社）"></div><p align="center"><em>巴伊卡（Eszter Bajka）今年9月乘坐超轻型飞机，带着秃鹮进行试飞，为年底的迁徙做准备。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c7433586f04f7a6066c4cc5154371ca48435b6c4392f490bbe3dff35158b0ba%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="巴伊卡（Eszter Bajka）今年9月乘坐超轻型飞机，带着秃鹮进行试飞，为年底的迁徙做准备。 （法新社）"></div><p align="center"><em>巴伊卡（Eszter Bajka）今年9月乘坐超轻型飞机，带着秃鹮进行试飞，为年底的迁徙做准备。 （法新社）</em></p>
 
 （贝赫尔-德拉弗龙特拉法新电）15只北方秃鹮日前在 西班牙 展翅飞向野外，两名陪伴它们九个月的奥地利女子看着幼鸟离去，流下欣慰的眼泪。
 
 北方秃鹮（Northern bald ibis）曾因人类捕猎而在300多年前于 欧洲 灭绝。如今，野生动物保护组织Waldrappteam正致力于将这种长喙鸟重新引入欧洲，以弥补当年的过错。 25岁的巴伊卡和26岁的生态学家蒂尔格从幼鸟孵化起便悉心照料它们，亲手喂食、陪玩、拥抱和交谈，帮助它们建立对人类的亲近感。 两人过后引导鸟儿初次试飞，经过多月的培训后才乘坐超轻型飞机，带领它们首次迁徙，飞往西班牙南部。 这趟为期六周的长途跋涉并非事事都按计划进行。鸟儿每天飞行100至180公里，飞多远全看心情，部分鸟儿还曾脱队或迷路。 12月初抵达西班牙南部时，15只秃鹮已准备好独立生活，预计明年春天再自行飞回北欧。 告别时，巴伊卡和蒂尔格都深感骄傲与不舍，但蒂尔格说，她仍愿意再次参与这项计划：“能帮助恢复人类曾经毁掉的事物，感觉真好。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4a7bb67ff60c2af8049cfc3738cb6caa06e4bbfbfef2c38b5c4f4689700dbeb6?w=800&ssl=1&quality=75" alt="世界最长寿陆地动物 194岁象龟奇特基因或助人类抗衰老"></div><p align="center"><em>世界最长寿陆地动物 194岁象龟奇特基因或助人类抗衰老</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4a7bb67ff60c2af8049cfc3738cb6caa06e4bbfbfef2c38b5c4f4689700dbeb6&q=75" alt="世界最长寿陆地动物 194岁象龟奇特基因或助人类抗衰老"></div><p align="center"><em>世界最长寿陆地动物 194岁象龟奇特基因或助人类抗衰老</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b912d7f61557974dbfaacab00364e32247008e780a95b24761932c0a210633b9?w=800&ssl=1&quality=70" alt="印尼野火威胁濒危动物 红毛猩猩、苏门答腊象、长鼻猴接连遭殃"></div><p align="center"><em>印尼野火威胁濒危动物 红毛猩猩、苏门答腊象、长鼻猴接连遭殃</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb912d7f61557974dbfaacab00364e32247008e780a95b24761932c0a210633b9&q=60" alt="印尼野火威胁濒危动物 红毛猩猩、苏门答腊象、长鼻猴接连遭殃"></div><p align="center"><em>印尼野火威胁濒危动物 红毛猩猩、苏门答腊象、长鼻猴接连遭殃</em></p>
 
 標籤：奥地利、西班牙、濒危动物
 
@@ -3166,7 +3204,7 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 
 伊朗东部清真寺附近发生枪击案 两死10伤
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/19981117a750ca7d3f0f0fc04f8783000c11c84ee33e38fff14ea85b2b13bbba?w=800&ssl=1&quality=75" alt="伊朗东部南呼罗珊省星期五（12月18日）发生枪击事件，造成两人死亡、10人受伤，嫌犯已被捕。 （示意图/档案照片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19981117a750ca7d3f0f0fc04f8783000c11c84ee33e38fff14ea85b2b13bbba%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="伊朗东部南呼罗珊省星期五（12月18日）发生枪击事件，造成两人死亡、10人受伤，嫌犯已被捕。 （示意图/档案照片）"></div>
 
 伊朗东部南呼罗珊省星期五（12月18日）发生枪击事件，造成两人死亡、10人受伤，嫌犯已被捕。 （示意图/档案照片）
 
@@ -3180,11 +3218,11 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 
 伊朗实施严格的枪械管制措施，大规模枪击事件并不常见。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eb95ea8e06892fdfe906626831192a88c92092e7bb23ebd23943bf20ba4c005c?w=800&ssl=1&quality=75" alt="过度耗能遭罚 伊朗最大商场被断天然气"></div><p align="center"><em>过度耗能遭罚 伊朗最大商场被断天然气</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb95ea8e06892fdfe906626831192a88c92092e7bb23ebd23943bf20ba4c005c&q=75" alt="过度耗能遭罚 伊朗最大商场被断天然气"></div><p align="center"><em>过度耗能遭罚 伊朗最大商场被断天然气</em></p>
 
 伊朗圣城发生致命枪击 距哈梅内伊安葬地仅17公里
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/064b6fb14fd2a9eeec5112958458d0f6a7e421e5cda83943cd2856951b8328ba?w=800&ssl=1&quality=75" alt="伊朗圣城发生致命枪击 距哈梅内伊安葬地仅17公里"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F064b6fb14fd2a9eeec5112958458d0f6a7e421e5cda83943cd2856951b8328ba&q=75" alt="伊朗圣城发生致命枪击 距哈梅内伊安葬地仅17公里"></div>
 
 上个月，毗邻南呼罗珊省的锡斯坦－俾路支斯坦省发生枪击事件，一名逊尼派穆斯林教士遭枪杀。这个地区长期发生伊朗安全部队与包括分离主义组织在内的武装团体之间的冲突。
 
@@ -3200,15 +3238,15 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 
 *2026-12-18 20:44｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3cc721aaaaed13adbd9c0844e09149236f46fc0542857c3e19a7fa44f56c7bd9?w=800&ssl=1&quality=75" alt="专家警告，生育率下降、移民限制和驱逐出境人数增加，可能导致美国人口逐年减少。 （法新社）"></div><p align="center"><em>专家警告，生育率下降、移民限制和驱逐出境人数增加，可能导致美国人口逐年减少。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3cc721aaaaed13adbd9c0844e09149236f46fc0542857c3e19a7fa44f56c7bd9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="专家警告，生育率下降、移民限制和驱逐出境人数增加，可能导致美国人口逐年减少。 （法新社）"></div><p align="center"><em>专家警告，生育率下降、移民限制和驱逐出境人数增加，可能导致美国人口逐年减少。 （法新社）</em></p>
 
 （华盛顿综合电）最新数据显示， 美国 迁出人口72年来首次超过迁入人口，导致全国人口总体增速放缓。 美国人口普查局星期四（12月17日）发布的数据显示，2025年7月至2026年7月，美国人口增加50万7881人，增幅仅为0.15%。这一增幅还不到前一年增加180万人口的三分之一，增长速度甚至低于冠病疫情期间。 美国2024年的净移民达到270万人的高峰，但随着特朗普政府强硬打击 移民 ，这一数字去年急剧下降至130万人，今年更首次转为负数。 人口普查局在声明中说：“由于离开的人数超过迁入的人数，美国的国际净移民数转为负值，净流出达2万8344人，这是数十年来的首次。” 长期以来，移民流入有助于抵消生育率下降的影响，但美国总统特朗普过去两年采取的强硬移民管控措施导致被驱逐出境的人数增加，也让有意移民美国的人望而却步。
 
 智库移民政策研究所10月发布的报告显示，特朗普第二任期的18个月里，美国国土安全部监督执行了近100万起驱逐出境行动。 一些专家警告，生育率下降、移民限制和驱逐出境人数增加，可能导致美国人口逐年减少。 美国保守派智库美国企业研究所（AEI）高级研究员维格说，人口不再增长，“意味着创新可能减少，新企业数量也会减少，整体经济活力将下降”。他说：“我们的许多成就都得益于高技能移民。” 人口普查局预测，2027年美国人口增长将进一步放缓，接下来12个月仅增加17万9000人，增幅为0.05%。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/737aec3d926de89f44be0e68d5d428203c1ea17f3e3c4337a371668056980f22?w=800&ssl=1&quality=75" alt="报告：美国秘密协议驱逐2.5万人至第三国"></div><p align="center"><em>报告：美国秘密协议驱逐2.5万人至第三国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F737aec3d926de89f44be0e68d5d428203c1ea17f3e3c4337a371668056980f22&q=75" alt="报告：美国秘密协议驱逐2.5万人至第三国"></div><p align="center"><em>报告：美国秘密协议驱逐2.5万人至第三国</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ea2c6555aad3178e095666555db8243919dd3b9f6780e07b75f8f7116705c568?w=800&ssl=1&quality=75" alt="特朗普收紧移民政策 美国人口今年或首次下滑"></div><p align="center"><em>特朗普收紧移民政策 美国人口今年或首次下滑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea2c6555aad3178e095666555db8243919dd3b9f6780e07b75f8f7116705c568&q=75" alt="特朗普收紧移民政策 美国人口今年或首次下滑"></div><p align="center"><em>特朗普收紧移民政策 美国人口今年或首次下滑</em></p>
 
 標籤：人口、美国、特朗普、移民政策
 
@@ -3218,7 +3256,7 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 
 *2026-12-18 19:30｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/29d6ea486e67b19820d1ea58c5a6c4181ffaffa9285a84aa92861dd0ea119775?w=800&ssl=1&quality=75" alt="一名示威者星期四（12月17日）在国会大厦高举标语牌，要求公开所有的爱泼斯坦文件。 （路透社）"></div><p align="center"><em>一名示威者星期四（12月17日）在国会大厦高举标语牌，要求公开所有的爱泼斯坦文件。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29d6ea486e67b19820d1ea58c5a6c4181ffaffa9285a84aa92861dd0ea119775%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="一名示威者星期四（12月17日）在国会大厦高举标语牌，要求公开所有的爱泼斯坦文件。 （路透社）"></div><p align="center"><em>一名示威者星期四（12月17日）在国会大厦高举标语牌，要求公开所有的爱泼斯坦文件。 （路透社）</em></p>
 
 （华盛顿综合电）美国国会以压倒性多数票，推翻总统 特朗普 对爱泼斯坦相关法案的否决。共和党人倒戈与民主党人联手，让政治影响力下滑的特朗普再遭重创。
 
@@ -3230,9 +3268,9 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 
 在国会推翻他的否决后，特朗普说这个结果并不令人意外，并坚称自己没有什么可隐瞒的。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8aa1eb683e7f8c3871b63dc09635111785900431491200800418efe58b4b9c64?w=800&ssl=1&quality=75" alt="爱泼斯坦要求死后勿销毁精子 生前曾希望广泛传播DNA"></div><p align="center"><em>爱泼斯坦要求死后勿销毁精子 生前曾希望广泛传播DNA</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8aa1eb683e7f8c3871b63dc09635111785900431491200800418efe58b4b9c64&q=75" alt="爱泼斯坦要求死后勿销毁精子 生前曾希望广泛传播DNA"></div><p align="center"><em>爱泼斯坦要求死后勿销毁精子 生前曾希望广泛传播DNA</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8fdbacab0f4f158bffaaa31567a3b9626e917e1d4861c0f18647bbf0b1f5e43?w=800&ssl=1&quality=75" alt="英媒：涉爱泼斯坦案被捕 英前王子安德鲁起诉警方"></div><p align="center"><em>英媒：涉爱泼斯坦案被捕 英前王子安德鲁起诉警方</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8fdbacab0f4f158bffaaa31567a3b9626e917e1d4861c0f18647bbf0b1f5e43&q=75" alt="英媒：涉爱泼斯坦案被捕 英前王子安德鲁起诉警方"></div><p align="center"><em>英媒：涉爱泼斯坦案被捕 英前王子安德鲁起诉警方</em></p>
 
 不过路透社与益普索（Ipsos）的民调显示，75%美国人（包括66%共和党人）认为，联邦政府正在隐瞒有关爱泼斯坦“客户”的信息。
 
@@ -3260,7 +3298,7 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 
 *2026-12-18 19:22｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/df1af7e5653eab81426f9f27dc1e81f98c269233de45cf90786ab1b43b930285?w=800&ssl=1&quality=75" alt="印度与加拿大经过近16年断断续续的谈判，上周终于完成全面贸易协定的谈判工作。12月12日，加拿大总理卡尼（右）在首都渥太华的国会山迎接前来举行会谈的印度总理莫迪（左）。 （法新社）"></div><p align="center"><em>印度与加拿大经过近16年断断续续的谈判，上周终于完成全面贸易协定的谈判工作。12月12日，加拿大总理卡尼（右）在首都渥太华的国会山迎接前来举行会谈的印度总理莫迪（左）。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdf1af7e5653eab81426f9f27dc1e81f98c269233de45cf90786ab1b43b930285%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="印度与加拿大经过近16年断断续续的谈判，上周终于完成全面贸易协定的谈判工作。12月12日，加拿大总理卡尼（右）在首都渥太华的国会山迎接前来举行会谈的印度总理莫迪（左）。 （法新社）"></div><p align="center"><em>印度与加拿大经过近16年断断续续的谈判，上周终于完成全面贸易协定的谈判工作。12月12日，加拿大总理卡尼（右）在首都渥太华的国会山迎接前来举行会谈的印度总理莫迪（左）。 （法新社）</em></p>
 
 印度商业部长戈亚尔说，根据印度与加拿大达成的自由贸易协定，加拿大同意在未来15年内向印度直接投资2500亿美元。
 
@@ -3272,9 +3310,9 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 
 根据印度商业部公布的资料，加拿大同意取消97.77%应税商品类别的关税，印度则将降低约84%应税商品类别的关税。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/222a8193f8714644f23288be2a89d1620615930fce185d9408237ce11f62c9d7?w=800&ssl=1&quality=75" alt="印尼与加拿大全面经济伙伴关系12月生效 数千税目取消关税"></div><p align="center"><em>印尼与加拿大全面经济伙伴关系12月生效 数千税目取消关税</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F222a8193f8714644f23288be2a89d1620615930fce185d9408237ce11f62c9d7&q=75" alt="印尼与加拿大全面经济伙伴关系12月生效 数千税目取消关税"></div><p align="center"><em>印尼与加拿大全面经济伙伴关系12月生效 数千税目取消关税</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bbf6d49bb7637f65bc546956bf4d63d54bb7e6055f6a78bedceddb4853980ad3?w=800&ssl=1&quality=75" alt="莫迪十余年来首次正式访加拿大 修复双边关系"></div><p align="center"><em>莫迪十余年来首次正式访加拿大 修复双边关系</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbf6d49bb7637f65bc546956bf4d63d54bb7e6055f6a78bedceddb4853980ad3&q=75" alt="莫迪十余年来首次正式访加拿大 修复双边关系"></div><p align="center"><em>莫迪十余年来首次正式访加拿大 修复双边关系</em></p>
 
 印度政府预计，协定将使服装、家居用品、地毯、皮革制品及鞋类等劳动密集型产业的出口商，享有更广泛的免关税市场准入待遇。印度服务供应商也将获准进入加拿大111个服务行业及细分领域，包括信息技术和专业服务等。
 
@@ -3285,33 +3323,3 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 协定仍须经过法律审查，并交由加拿大国会辩论，之后才能正式签署。印度官员预计，相关程序可于2027年完成。
 
 標籤：印度、加拿大、贸易协议、投资
-
-
----
-### 硅谷前女富豪霍姆斯坚称无罪 指控美国检方隐瞒关键数据
-
-*2026-12-18 18:57｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5cb21c2fb037627e10bafedd0fb2220d25c088e0444556d60c8aa2ddce05964?w=800&ssl=1&quality=75" alt="因欺诈投资者而被判入狱超过11年的美国血液检测公司Theranos创办人兼前首席执行官霍姆斯，星期四（12月17日）向法院提出撤销刑罚的动议。图为2015年，霍姆斯在美国旧金山出席一场峰会期间，接受媒体采访。 （彭博社档案照片）"></div><p align="center"><em>因欺诈投资者而被判入狱超过11年的美国血液检测公司Theranos创办人兼前首席执行官霍姆斯，星期四（12月17日）向法院提出撤销刑罚的动议。图为2015年，霍姆斯在美国旧金山出席一场峰会期间，接受媒体采访。 （彭博社档案照片）</em></p>
-
-因欺诈投资者而被判入狱超过11年的美国血液检测公司Theranos创办人兼前首席执行长霍姆斯，向法院提出撤销刑罚的动议，指联邦检察官隐瞒对她的辩护至关重要的证据。
-
-法新社报道，霍姆斯（Elizabeth Holmes）星期四（12月17日）向美国加利福尼亚州北区联邦地区法院提交动议，称近日发现一批关键数据，而检方此前一再向法院及她本人谎称，这些数据无法取得、已经遗失，甚至已被Theranos销毁。
-
-法庭文件指出，一个第三方云端文件共享平台保存了多达17.9太字节（TB）的数据，包含超过1300万份文件，但负责此案的联邦检察官涉嫌隐瞒这些证据。
-
-文件也指控检方在审讯期间仅针对七次失败的检测提供证词，而Theranos在涉案期间实际上进行了800万次检测。
-
-霍姆斯同日在社媒发表声明，坚称自己无罪。“我拒绝承认自己没有犯下的罪行。”
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9344a8c0121b4d819689479ca9c9868ad7b8db4b31d720d85636cc211184597?w=800&ssl=1&quality=65" alt="被控非法培训中国机师 美海军陆战队前飞行员被引渡回美国"></div><p align="center"><em>被控非法培训中国机师 美海军陆战队前飞行员被引渡回美国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4befdf5c6d4d5aa122d00fff3aac20e9b274db32e6faf289788a6368658d153c?w=800&ssl=1&quality=60" alt="美国制裁柬埔寨五家涉电诈园区保安公司"></div><p align="center"><em>美国制裁柬埔寨五家涉电诈园区保安公司</em></p>
-
-她说：“检察官告诉陪审团，我向投资者发表的言论具有欺诈性质，因为他们声称这项技术从未奏效。他们也告诉法院，我们的数据已经遗失或被销毁。时至今日，我仍相信我们的发明是有效的，而且Theranos保存了相关数据。”
-
-近期上映的一部关于霍姆斯的三小时纪录片《You Can See Everything》引起广泛关注，票房表现也优于一般纪录片。影片深入探讨她被定罪后的生活及婚姻。
-
-霍姆斯曾以号称具有革命性的血液检测技术吸引投资者，成为硅谷备受瞩目的创业明星。她于2022年1月被裁定四项欺诈重罪成立，同年被判监禁超过11年。
-
-標籤：美国、欺诈、投资

@@ -1,3 +1,33 @@
+### Onshore fuel requirements to be lifted from next year
+
+*2026-12-19 02:05｜Jake Evans*
+
+Onshore fuel requirements for importers and refiners will return to normal in February, and be lifted by two to three days in July, the energy minister has announced, as he expresses confidence fuel will be secure for Christmas.
+
+標籤：Oil and Gas、Federal Government、Government and Politics、Federal Parliament
+
+
+---
+### Two dead after crash on Victoria's notorious Western Highway
+
+*2026-12-19 02:04｜Jean Bell*
+
+Emergency services were called to the collision at Deep Lead on Saturday morning.
+
+標籤：Road Accidents and Incidents
+
+
+---
+### When the group chat buys an apartment block
+
+*2026-12-19 02:00｜Annabelle Kablean*
+
+Six friends disenchanted with the housing market bought a whole apartment block to hack the system. Five years on, here's how it all panned out.
+
+標籤：Community and Society、Home、Rental Housing
+
+
+---
 ### Building the railway that linked WA to the nation
 
 *2026-12-19 01:33｜Emma Wynne*
@@ -215,33 +245,3 @@ Nathan Tinkler's plans to buy back in to a Hunter Valley mining project have bee
 The minister is accused of consulting only himself after releasing a two-page letter to the Clerk of Parliament on his review of the legislation.
 
 標籤：Euthanasia、State and Territory Government
-
-
----
-### The known and unknown costs of Hobart's stadium project
-
-*2026-12-18 21:09｜Adam Holmes*
-
-Hobart's Macquarie Point stadium contract has been signed, but there are still plenty of unknowns over funding, interest and the broader impact.
-
-標籤：Infrastructure、State and Territory Government
-
-
----
-### Gun control row rumbles on despite royal commission vindicating PM's stance
-
-*2026-12-18 21:09｜Jake Evans*
-
-A stalled gun buyback scheme introduced in the wake of last year's terror attack at Bondi has been supported by royal commissioner Virginia Bell, who offered pointed remarks for critics.
-
-標籤：Royal Commissions、Gun Control、Federal Government、Government and Politics、Federal Parliament、Terrorism
-
-
----
-### Proposed renaming of island in One Nation 'epicentre' turns heads
-
-*2026-12-18 21:06｜Alex Brewster*
-
-A proposal to rename K'gari may have exposed a Queensland LNP government keen to head off One Nation, writes Alex Brewster.
-
-標籤：State and Territory Government

@@ -962,11 +962,19 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 ---
 ### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-*2026-12-14 16:24｜BERNAMA*
+*2026-12-14 16:24*
 
-用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
+|
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+国际
+
+14/12/2026 04:24 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -974,45 +982,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
-RelatedNews Recommended
-
-通讯部：MySiren料明年中全面接入地方政府
-
-巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战
-
-Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedestal 注册临床试验
-
-標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
-
-
----
-### 拉赫蒙结束访问离马
-
-*2026-12-12 12:13｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
-
-（雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
-
-拉赫蒙及代表团于早上11时登机，并由作为侍从部长的卫生部长拿督斯里祖基菲里阿末博士送行。
-
-拉赫蒙此行旨在加强双边关系，并放眼扩大两国在贸易、投资和再生能源等重点领域的合作。
-
-较早前，拉赫蒙检阅由皇家马来军团第一营28名军官和士兵组成的仪仗队，领队为莫哈末依克万上尉。
-
-拉赫蒙于周四抵马，并于昨早出席在布城首相署举行的官方欢迎仪式。
-
-欢迎仪式后，拉赫蒙与首相拿督斯里安华举行四眼会谈，两国代表团接着举行会议。会后，安华设午宴款待拉赫蒙。
-
-塔吉克有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面扩大与大马的合作。
-
-拉赫蒙访马期间，大马也同意支持塔吉克的提议，参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，以加强双边经济联系。
-
-安华昨日在联合记者会上说，应拉赫蒙邀请，他计划于明年初对塔吉克展开正式回访。
-
-这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
-
-標籤：拉赫蒙结束访问离马、news malaysia
+KEYWORDS
 
 
 ---
@@ -1120,9 +1090,19 @@ Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedest
 ---
 ### 7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制
 
-*2026-12-10 15:20｜BERNAMA*
+*2026-12-10 15:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2578b962d7b36fad8538a85ad6adda415e896ac15b01e&q=75"></div>
+|
+
+<div align="center"><img src="https://i3.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://i3.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+国际
+
+10/12/2026 03:20 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2578b962d7b36fad8538a85ad6adda415e896ac15b01e&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 （峇株巴辖10日马新社讯）随着周二发生沙巴拿笃丹绒峇都（Tanjung Batu）沿海地区遭7名菲律宾籍持械分子闯入被捕事件，马来西亚武装部队已加强我国海域的巡逻和安全管制。
 
@@ -1142,7 +1122,7 @@ Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedest
 
 沙巴警察总监拿督维克多桑乔斯说，上述7名菲律宾公民被延扣4天至本星期日，警方援引1960年军火法令第8（a）条文，即在没有合法军火执照或准证的情况下，持有、保管、控制、携带或使用军火或弹药罪行，调查此案。
 
-標籤：7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制、news malaysia
+KEYWORDS
 
 
 ---

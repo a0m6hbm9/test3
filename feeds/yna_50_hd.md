@@ -594,7 +594,7 @@ lizhengyun@yna.co.kr
 
 当地时间12月16日，在美国亚利桑那纪念馆，姜信哲（左）和帕帕罗敬礼。 国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121813540088100_P2.jpg&q=75" alt="雪落雪岳"></div><p align="center"><em>雪落雪岳</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -614,7 +614,7 @@ lizhengyun@yna.co.kr
 
 12月17日，在仁川国际机场，新任外长任雄淳接受记者采访。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121813540088100_P2.jpg&q=75" alt="雪落雪岳"></div><p align="center"><em>雪落雪岳</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -624,13 +624,13 @@ lizhengyun@yna.co.kr
 
 韩联社利马12月16日电 韩国总统李在明在美国迈阿密结束二十国集团（G20）领导人峰会行程后，于16日飞抵秘鲁首都利马，开启对秘鲁的正式访问。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700310001300_P4.jpg&q=75" alt="当地时间12月16日，韩国总统李在明（左）和夫人金惠景乘专机抵达秘鲁利马。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700310001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月16日，韩国总统李在明（左）和夫人金惠景乘专机抵达秘鲁利马。 韩联社"></div>
 
 当地时间12月16日，韩国总统李在明（左）和夫人金惠景乘专机抵达秘鲁利马。 韩联社
 
 当天，李在明将与当地韩人韩侨举行座谈会。17日，李在明将与秘鲁总统藤森庆子举行秘鲁新政府成立以来的首场双边会谈。据悉，韩国综合产业集团HD现代会长郑基宣及军工企业相关人士陪同访秘，此访能否在韩国潜艇出口南美等军工领域取得成果备受关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700370001300_P4.jpg&q=75" alt="当地时间12月16日，韩国总统李在明（右二）和夫人金惠景（右一）乘专机抵达秘鲁利马。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700370001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月16日，韩国总统李在明（右二）和夫人金惠景（右一）乘专机抵达秘鲁利马。 韩联社"></div>
 
 当地时间12月16日，韩国总统李在明（右二）和夫人金惠景（右一）乘专机抵达秘鲁利马。 韩联社
 
@@ -650,7 +650,7 @@ lizhengyun@yna.co.kr
 
 青瓦台有关人士表示，考虑到外长缺席韩美首脑会谈有欠妥当，李在明将报告提交期限设为16日，并于期限届满后立即批准任命。预计任雄淳将出席定于韩国时间19日在美国佛罗里达州海湖庄园举行的韩美首脑会谈。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121012960001300_P4.jpg&q=75" alt="资料图片：12月10日，任雄淳出席国会人事听证会。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121012960001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：12月10日，任雄淳出席国会人事听证会。 韩联社"></div>
 
 资料图片：12月10日，任雄淳出席国会人事听证会。 韩联社
 
@@ -674,7 +674,7 @@ lizhengyun@yna.co.kr
 
 朝鲜常驻联合国代表金星在表决前发言，批评美国和西方国家将人权问题政治化，指责美国在国际刑事法院及人权问题上奉行双重标准。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217000300881_03_i_P4.jpg&q=75" alt="当地时间12月16日，在纽约联合国总部，朝鲜常驻联合国代表金星发言。 联合国网络直播截图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217000300881_03_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月16日，在纽约联合国总部，朝鲜常驻联合国代表金星发言。 联合国网络直播截图（图片严禁转载复制）"></div>
 
 当地时间12月16日，在纽约联合国总部，朝鲜常驻联合国代表金星发言。 联合国网络直播截图（图片严禁转载复制）
 
@@ -714,7 +714,7 @@ lizhengyun@yna.co.kr
 
 当天稍早前传出韩国总统李在明将同美国总统特朗普举行会谈的消息，因此朝鲜此次射弹引人关注。李在明将于当地时间18日在美国佛罗里达州海湖庄园同特朗普举行会谈，双方将就维护韩半岛和平与稳定的合作方案及安全事务等问题交换意见。此外，特朗普还借二十国集团（G20）领导人峰会同中国国家主席习近平举行了会谈，并商讨韩半岛问题。在此背景下，朝鲜射弹或旨在刷存在感，同时释放抗议和警告的信号。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409050001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409050001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社"></div>
 
 资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社
 
@@ -728,7 +728,7 @@ zhanglili456@yna.co.kr
 
 *2026-12-16 16:56｜边龙珠*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409060001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409060001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社"></div>
 
 资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社
 
@@ -748,7 +748,7 @@ zhanglili456@yna.co.kr
 
 国会未能在原定期限15日之前通过上述三人的听证报告。根据韩国《人事听证会法》，总统可要求国会在10天内再次提交报告。若国会逾期仍未提交，总统可直接任命相关人选。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F16%2F33%2FPCM20261216000033990_P4.jpg&q=75" alt="左起依次是康锦实、任雄淳和洪翼杓。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/12/16/33/PCM20261216000033990_P4.jpg?w=1200&ssl=1&quality=75" alt="左起依次是康锦实、任雄淳和洪翼杓。 韩联社"></div>
 
 左起依次是康锦实、任雄淳和洪翼杓。 韩联社
 
@@ -776,7 +776,7 @@ lizhengyun@yna.co.kr
 
 青瓦台高官表示，政府希望借此次会谈加快推进核动力潜艇建造、铀浓缩及乏燃料后处理权限等相关磋商，争取明年初重启工作层谈判。双方还可能谈及战时作战指挥权移交问题及朝美首脑会谈的可能性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910300088100_P4.jpg&q=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910300088100_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
 
 资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
 
@@ -804,7 +804,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121813540088100_P2.jpg&q=75" alt="雪落雪岳"></div><p align="center"><em>雪落雪岳</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -852,7 +852,7 @@ lizhengyun@yna.co.kr
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121813540088100_P2.jpg&q=75" alt="雪落雪岳"></div><p align="center"><em>雪落雪岳</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---

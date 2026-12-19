@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T01:28:59+00:00</updated>
+  <updated>2026-12-19T01:58:10+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,6 +21,16 @@
     <published>2026-12-18T23:54:54+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Emotional testimony and an apology: Inside Luigi Mangione’s sentencing</title>
+    <updated>2026-12-19T00:16:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.</summary>
+    <published>2026-12-19T00:16:22+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Married at First Sight UK cast members urge Ofcom to investigate show</title>
     <updated>2026-12-19T00:27:37+00:00</updated>
@@ -29,16 +39,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.</summary>
     <published>2026-12-19T00:27:37+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Britain can't be a 'museum state', says Burnham on Lords plans</title>
-    <updated>2026-12-18T16:03:19+00:00</updated>
-    <content type="html"><![CDATA[<p>The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a "distraction".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a "distraction".</summary>
-    <published>2026-12-18T16:03:19+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss]]></id>
@@ -131,14 +131,14 @@
     <published>2026-12-18T14:21:37+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>You love your partner, but who wins the fight over where to spend Christmas?</title>
-    <updated>2026-12-19T01:09:04+00:00</updated>
-    <content type="html"><![CDATA[<p>From alternating between families to going separate ways - couples tell us how they're spending it.
+    <id><![CDATA[https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss]]></id>
+    <title>The best albums and songs of 2026</title>
+    <updated>2026-12-19T00:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>From alternating between families to going separate ways - couples tell us how they're spending it.</summary>
-    <published>2026-12-19T01:09:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.</summary>
+    <published>2026-12-19T00:00:00+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss]]></id>
@@ -151,6 +151,16 @@
     <published>2026-12-19T01:28:59+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>You love your partner, but who wins the fight over where to spend Christmas?</title>
+    <updated>2026-12-19T01:09:04+00:00</updated>
+    <content type="html"><![CDATA[<p>From alternating between families to going separate ways - couples tell us how they're spending it.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>From alternating between families to going separate ways - couples tell us how they're spending it.</summary>
+    <published>2026-12-19T01:09:04+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Our activist friend got 10 more years in jail and now he's scared we'll forget him</title>
     <updated>2026-12-18T23:01:59+00:00</updated>
@@ -159,6 +169,16 @@
     <link href="https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.</summary>
     <published>2026-12-18T23:01:59+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>How Tulum's 'barefoot-luxury' tourism boom went bust</title>
+    <updated>2026-12-19T01:58:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.</summary>
+    <published>2026-12-19T01:58:10+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cjdx1py4dx2go?at_medium=RSS&at_campaign=rss]]></id>
@@ -171,26 +191,6 @@
     <published>2026-12-18T11:35:17+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto</title>
-    <updated>2026-12-18T02:38:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.</summary>
-    <published>2026-12-18T02:38:57+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>The 999 calls police say they shouldn't be answering</title>
-    <updated>2026-12-18T05:58:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Police Scotland says officers are spending too much time responding to mental health emergencies.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Police Scotland says officers are spending too much time responding to mental health emergencies.</summary>
-    <published>2026-12-18T05:58:59+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss]]></id>
     <title>How one AI tool is supercharging hacking</title>
     <updated>2026-12-18T16:25:48+00:00</updated>
@@ -199,6 +199,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>There has been an explosion in hacking in the last two months, hitting services and big brands alike.</summary>
     <published>2026-12-18T16:25:48+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm702pred2k3o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>'Check on your mates' - the parents calling for change after their son died on a night out</title>
+    <updated>2026-12-19T01:46:42+00:00</updated>
+    <content type="html"><![CDATA[<p>The parents of James Corlett, who died on a night out, are calling for young men to look out for each other.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm702pred2k3o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The parents of James Corlett, who died on a night out, are calling for young men to look out for each other.</summary>
+    <published>2026-12-19T01:46:42+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss]]></id>
@@ -219,16 +229,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cx4gnn7re64go?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.</summary>
     <published>2026-12-18T13:55:05+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Justin Timberlake tells documentary he was abused as a toddler</title>
-    <updated>2026-12-18T12:49:23+00:00</updated>
-    <content type="html"><![CDATA[<p>A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.</summary>
-    <published>2026-12-18T12:49:23+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss]]></id>
