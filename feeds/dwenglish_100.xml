@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-19T20:47:00+00:00</updated>
+  <updated>2026-12-19T21:30:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf</id>
+    <title>Chile suspends Anglo American copper mine after pollution spill</title>
+    <updated>2026-12-19T21:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.
+</p>]]></content>
+    <link href="https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.</summary>
+    <category term="News"/>
+    <published>2026-12-19T21:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf</id>
     <title>Christmas in Ukraine: Bombarded by Russia and hoping for a miracle</title>
@@ -218,17 +229,6 @@
     <summary>A US soldier was accused of using his knowledge of plans to capture Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.</summary>
     <category term="News"/>
     <published>2026-12-19T01:54:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf</id>
-    <title>Trump calls Taiwan-made chips 'made in China'</title>
-    <updated>2026-12-19T00:08:00+00:00</updated>
-    <content type="html"><![CDATA[<p>In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as "made in China."
-</p>]]></content>
-    <link href="https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf"/>
-    <summary>In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as "made in China."</summary>
-    <category term="News"/>
-    <published>2026-12-19T00:08:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf</id>

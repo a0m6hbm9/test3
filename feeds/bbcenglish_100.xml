@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T20:38:17+00:00</updated>
+  <updated>2026-12-19T22:02:29+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,6 +31,26 @@
     <published>2026-12-19T20:38:17+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Strictly Come Dancing crowns its latest winner</title>
+    <updated>2026-12-19T21:49:01+00:00</updated>
+    <content type="html"><![CDATA[<p>The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.</summary>
+    <published>2026-12-19T21:49:01+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>King's Christmas message to come from Highgrove for first time</title>
+    <updated>2026-12-19T22:02:29+00:00</updated>
+    <content type="html"><![CDATA[<p>The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.</summary>
+    <published>2026-12-19T22:02:29+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling</title>
     <updated>2026-12-19T10:21:20+00:00</updated>
@@ -51,16 +71,6 @@
     <published>2026-12-19T17:16:57+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Your ultimate guide to 2026's best albums and songs - plus the stories behind them</title>
-    <updated>2026-12-19T00:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.</summary>
-    <published>2026-12-19T00:00:00+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss]]></id>
     <title>Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years</title>
     <updated>2026-12-19T13:17:05+00:00</updated>
@@ -69,6 +79,16 @@
     <link href="https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.</summary>
     <published>2026-12-19T13:17:05+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Your ultimate guide to 2026's best albums and songs - plus the stories behind them</title>
+    <updated>2026-12-19T00:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.</summary>
+    <published>2026-12-19T00:00:00+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss]]></id>
@@ -99,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>From alternating between families to going separate ways - couples tell us how they're spending it.</summary>
     <published>2026-12-19T01:09:04+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him</title>
-    <updated>2026-12-18T23:01:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.</summary>
-    <published>2026-12-18T23:01:59+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss]]></id>
@@ -251,6 +261,16 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Two-goal Gakpo offers Liverpool timely reminder of quality</title>
+    <updated>2026-12-19T21:58:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.</summary>
+    <published>2026-12-19T21:58:13+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss]]></id>
     <title>Brook defended after ugly dismissal in first Test</title>
     <updated>2026-12-19T18:09:04+00:00</updated>
@@ -269,16 +289,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.</summary>
     <published>2026-12-19T18:46:10+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Greaves last woman standing as Chisnall beats Ashton</title>
-    <updated>2026-12-19T16:55:25+00:00</updated>
-    <content type="html"><![CDATA[<p>Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.</summary>
-    <published>2026-12-19T16:55:25+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss]]></id>

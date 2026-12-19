@@ -222,33 +222,29 @@ Beliau berkata usaha itu turut memerlukan sokongan kepada pertubuhan komuniti da
 
 
 ---
-### 国家网络安全等级上调 24日起进入警戒状态
+### Empat pemandu bas positif dadah, saringan rawak dipertingkat sempena Krismas
 
-*2026-12-19 03:45｜Siaw Yan*
+*2026-12-19 08:54｜Muqri Aziz*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-ENVATO-CYBER-SIBER.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg?w=800&ssl=1&quality=75"></div>
 
-（布城19日讯）为防范国家关键服务系统受到潜在网络攻击，我国网络安全威胁等级（NCTL）将从本月24日起，由“中度”上调至“警戒”级别。
+MIRI, 19 Dis: Jabatan Pengangkutan Jalan (JPJ) Sarawak akan mempertingkat ujian saringan secara rawak terhadap pemandu bas sempena musim perayaan Krismas susulan empat pemandu dikesan positif dadah daripada 327 individu yang disaring sepanjang operasi perayaan tahun ini.
 
-国家安全理事会（MKN）发文告指出，这项决定是在首相拿督斯里安华于星期五主持的国家安全理事会特别会议上作出。
+Menteri Pengangkutan Sarawak, Dato Sri Lee Kim Shin berkata saringan yang dilaksanakan Agensi Antidadah Kebangsaan (AADK) sepanjang operasi Tahun Baharu Cina, Hari Raya Aidilfitri dan Hari Gawai itu menunjukkan masih terdapat pemandu bas yang terlibat dengan penyalahgunaan dadah.
 
-文告指出，尽管我国目前的网络安全形势仍受控，但鉴于美国、欧洲以及近期新加坡樟宜机场集团相继发生网络安全事件，政府决定进一步提高警戒水平。
+“JPJ bersama agensi berkaitan akan terus memberikan perhatian serius terhadap isu ini. Kita berharap ujian saringan secara rawak dapat dilaksanakan dengan lebih kerap bagi memastikan pemandu bas bebas daripada pengaruh dan penyalahgunaan dadah.
 
-国家网络安全机构（NACSA）将向国家关键信息基础设施（NCII）相关单位发出指示，要求加强应对网络威胁的准备工作，并于本月21日召开汇报会。
+“Perkara ini amat penting kerana melibatkan keselamatan penumpang. Pada masa sama, kerjasama erat daripada semua pengusaha bas turut diperlukan bagi memastikan pemandu masing-masing sentiasa dipantau. Kita juga menggalakkan pengusaha bas melaksanakan ujian saringan secara kendiri sekiranya perlu,” katanya.
 
-与此同时，国家网络协调与控制中心（NC4）也将通过24小时运作机制，加强网络安全监测、威胁侦测及风险评估，并及时发布安全警报与防范建议。
+Beliau berkata demikian ketika ditemui media pada Program Kempen Advokasi Keselamatan Jalan Raya sempena Perayaan Hari Krismas di Terminal Bas Miri Sentral, di sini hari ini.
 
-会议也同意加强我国自主人工智能（AI）网络安全防御能力，包括与相关机构合作设立网络安全人工智能实验室。
+Selain aspek penyalahgunaan dadah, beliau turut mengingatkan pengusaha dan pemandu bas supaya memastikan penumpang memakai tali pinggang keledar sepanjang perjalanan, khususnya bagi perjalanan jarak jauh.
 
-此外，大马武装部队及皇家警察部队的网络安全防御能力也将进一步提升，以应对人工智能带来的潜在威胁。
+Katanya, beberapa laluan di sekitar Miri dikenal pasti sebagai kawasan yang kerap berlaku kemalangan antaranya Kilometer (KM) 14-KM22 Jalan Miri/Bintulu, KM30-KM39 Jalan Miri/Bintulu, KM44-KM52 Jalan Pesisir Miri/Bintulu serta Jalan Airport/Miri dan Jalan Beluru/Bakong.
 
-国家安全理事会指出，政府已向国家网络安全机构提供2070万令吉的初步拨款，为207个联邦公共服务机构展开安全漏洞评估及渗透测试。
+“Pemandu bas turut diingatkan supaya sentiasa mematuhi had laju yang ditetapkan dan tidak memandu melebihi kelajuan dibenarkan. Saranan ini turut ditekankan oleh JPJ bagi memastikan keselamatan pengguna jalan raya sentiasa terpelihara,” katanya lagi.
 
-较早前，首相安华表示，我国面临的网络攻击威胁日益严峻，有必要加强安全部队及网络防御系统的应对能力。
-
-他说，乌克兰是近期被侦测到针对我国发动网络攻击的据点所在地之一。
-
-不过，由于网络攻击的据点不断转移，导致追查真正攻击源头的工作更具挑战。他也不排除相关攻击可能造成政府信息外泄。
+Tambah Lee, pemeriksaan sempena musim cuti persekolahan dan perayaan Krismas akan dilaksanakan di empat stesen bas utama di Sarawak iaitu Kuching, Sibu, Miri dan Bintulu. – TVS
 
 
 ---

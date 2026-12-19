@@ -82,6 +82,8 @@
 
 馬姆達尼說：「他在紐約度過的歲月充滿了愛，卻在人生最後一刻遭到如此殘酷的對待，這將永遠令我深感悲痛。」
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
+
 「但願他曾知道自己為這座城市帶來了多大的影響。但願我們曾讓他知道，我們有多愛他。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv4q78.jpg.webp&q=75" alt="音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席"></div><p align="center"><em>音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席</em></p>
@@ -143,6 +145,8 @@
 近兩年來，參眾兩院的共和黨人一直努力推進這位美國總統的政策議程——減稅、大幅增加移民執法經費，以及批准他的政府官員與司法任命。
 
 與此同時，特朗普的黨友在立法監督上一直輕描淡寫。當政府官員出席國會委員會作證時，他們通常可以指望共和黨多數給予友善接待。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 在參議院銀行委員會的聽證會上，商務部長霍華德·盧特尼克（Howard Lutnick）——特朗普最親密的朋友與盟友之一——因美國先進電腦晶片出口政策，遭到民主黨與共和黨兩黨議員嚴加詰問。
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T21:13:55+00:00</updated>
+  <updated>2026-12-19T22:01:02+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,53 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/sunshine-coast-council-cyber-vishing-scam/107519864</id>
+    <title>Queensland council hit by scammers as caller impersonates IT help staff</title>
+    <updated>2026-12-19T22:01:02+00:00</updated>
+    <author>
+      <name>Owen Jacques</name>
+    </author>
+    <content type="html"><![CDATA[<p>One of the state's largest councils is the latest to fall victim to a simple but increasingly sophisticated data scam.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/sunshine-coast-council-cyber-vishing-scam/107519864"/>
+    <summary>One of the state's largest councils is the latest to fall victim to a simple but increasingly sophisticated data scam.</summary>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <category term="Local Government"/>
+    <category term="Defence and National Security"/>
+    <category term="Data Privacy"/>
+    <published>2026-12-19T22:01:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/qld-fatal-house-fire-southport/107520978</id>
+    <title>Man dead and woman critical after explosion in makeshift spray-paint booth</title>
+    <updated>2026-12-19T21:48:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Emergency services were called to a house fire in Southport on Saturday morning, believed to have been triggered by an explosion in a garage.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/qld-fatal-house-fire-southport/107520978"/>
+    <summary>Emergency services were called to a house fire in Southport on Saturday morning, believed to have been triggered by an explosion in a garage.</summary>
+    <category term="House Fires"/>
+    <category term="Explosions"/>
+    <published>2026-12-19T21:48:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/heritage-buildings-get-new-lease-on-life/107504976</id>
+    <title>Residents preserve town's historic buildings by simply moving in</title>
+    <updated>2026-12-19T21:30:39+00:00</updated>
+    <author>
+      <name>Em Jensen</name>
+    </author>
+    <content type="html"><![CDATA[<p>They chose to live in the building instead of turning it into a museum.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/heritage-buildings-get-new-lease-on-life/107504976"/>
+    <summary>They chose to live in the building instead of turning it into a museum.</summary>
+    <category term="Rural and Remote Communities"/>
+    <category term="History"/>
+    <published>2026-12-19T21:30:39+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814</id>
-    <title>'End of an era' as suburban David Jones stores begin to empty</title>
+    <title>Festive cheer replaced by empty shelves at some David Jones stores</title>
     <updated>2026-12-19T21:13:55+00:00</updated>
     <author>
       <name>Candice Prosser</name>
@@ -107,21 +152,6 @@
     <summary>The bottles of Brown Brothers prosecco were labelled as not containing alcohol when they had an alcohol content of 11.5 per cent.</summary>
     <category term="Alcoholic Drinks"/>
     <published>2026-12-19T20:16:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/how-much-work-protecting-online-data-after-breach-cybersecurity/107518338</id>
-    <title>How much work is it to protect your data after a breach? A lot</title>
-    <updated>2026-12-19T19:59:39+00:00</updated>
-    <author>
-      <name>Ellen-Maree Elliot</name>
-    </author>
-    <content type="html"><![CDATA[<p>After starting as one of the first teenage guinea pigs on social media, is there any way a previously carefree "digital native" can claw back her data security as the breaches pile up?
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/how-much-work-protecting-online-data-after-breach-cybersecurity/107518338"/>
-    <summary>After starting as one of the first teenage guinea pigs on social media, is there any way a previously carefree "digital native" can claw back her data security as the breaches pile up?</summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <published>2026-12-19T19:59:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/annie-kemp-murder-marked-after-163-years/107467582</id>
@@ -238,20 +268,6 @@
     <published>2026-12-19T18:43:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/qld-how-to-spend-christmas-alone/107506756</id>
-    <title>Staying true to 'what you need' key when spending Christmas alone, experts say</title>
-    <updated>2026-12-19T18:30:00+00:00</updated>
-    <author>
-      <name>Jordan Bissell</name>
-    </author>
-    <content type="html"><![CDATA[<p>The holiday period is often considered a time to spend with family and friends, but if you're spending the holidays solo, here's how you can make the most of it.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/qld-how-to-spend-christmas-alone/107506756"/>
-    <summary>The holiday period is often considered a time to spend with family and friends, but if you're spending the holidays solo, here's how you can make the most of it.</summary>
-    <category term="Christmas"/>
-    <published>2026-12-19T18:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-20/hard-quiz-tom-gleeson-weekly-trivia/107341652</id>
     <title>I'm back! Are you ready to play, HARD?</title>
     <updated>2026-12-19T18:30:00+00:00</updated>
@@ -277,6 +293,20 @@
     <summary>New Australian game Loftia was built on naive ambitions and a vibrant social media community.</summary>
     <category term="Entertainment"/>
     <category term="Video Games"/>
+    <published>2026-12-19T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/qld-how-to-spend-christmas-alone/107506756</id>
+    <title>What to do if you are spending Christmas alone</title>
+    <updated>2026-12-19T18:30:00+00:00</updated>
+    <author>
+      <name>Jordan Bissell</name>
+    </author>
+    <content type="html"><![CDATA[<p>The holiday period is often considered a time to spend with family and friends, but if you're spending the holidays solo, here's how you can make the most of it.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/qld-how-to-spend-christmas-alone/107506756"/>
+    <summary>The holiday period is often considered a time to spend with family and friends, but if you're spending the holidays solo, here's how you can make the most of it.</summary>
+    <category term="Christmas"/>
     <published>2026-12-19T18:30:00+00:00</published>
   </entry>
   <entry>
@@ -313,21 +343,6 @@
     <published>2026-12-19T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778</id>
-    <title>The developer built apartments, but the people have made a village</title>
-    <updated>2026-12-19T18:00:00+00:00</updated>
-    <author>
-      <name>Margaret Burin, Teresa Tan, Ashley Kyd, and Cristen Tilley</name>
-    </author>
-    <content type="html"><![CDATA[<p>While social isolation is on the rise, neighbours in this apartment complex have created a village.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778"/>
-    <summary>While social isolation is on the rise, neighbours in this apartment complex have created a village.</summary>
-    <category term="Mental Wellbeing"/>
-    <category term="Community Organisations"/>
-    <published>2026-12-19T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258</id>
     <title>Preparing for emergencies when a cyber attack can clear a supermarket shelf</title>
     <updated>2026-12-19T18:00:00+00:00</updated>
@@ -347,30 +362,18 @@
     <published>2026-12-19T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/ukraine-strike-russian-oil-refinery/107520618</id>
-    <title>Ukrainian authorities charge man over car bombing that killed four people</title>
-    <updated>2026-12-19T15:31:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukrainian authorities have charged a 66-year-old man suspected of planting a car bomb that killed four people, including a decorated Ukrainian commander.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/ukraine-strike-russian-oil-refinery/107520618"/>
-    <summary>Ukrainian authorities have charged a 66-year-old man suspected of planting a car bomb that killed four people, including a decorated Ukrainian commander.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-19T15:31:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576</id>
-    <title>Royals could visit Australia for Prince William's environmental prize</title>
-    <updated>2026-12-19T13:01:16+00:00</updated>
+    <id>https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778</id>
+    <title>The developer built apartments, but the people have made a village</title>
+    <updated>2026-12-19T18:00:00+00:00</updated>
     <author>
-      <name>Bridget Rollason</name>
+      <name>Margaret Burin, Teresa Tan, Ashley Kyd, and Cristen Tilley</name>
     </author>
-    <content type="html"><![CDATA[<p>The Earthshot Prize will be held in Sydney next year, with the prince enlisting Australian entertainment and environmental royalty to help announce the move.
+    <content type="html"><![CDATA[<p>While social isolation is on the rise, neighbours in this apartment complex have created a village.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576"/>
-    <summary>The Earthshot Prize will be held in Sydney next year, with the prince enlisting Australian entertainment and environmental royalty to help announce the move.</summary>
-    <category term="Environment"/>
-    <category term="Awards and Prizes"/>
-    <category term="Royalty"/>
-    <published>2026-12-19T13:01:16+00:00</published>
+    <link href="https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778"/>
+    <summary>While social isolation is on the rise, neighbours in this apartment complex have created a village.</summary>
+    <category term="Mental Wellbeing"/>
+    <category term="Community Organisations"/>
+    <published>2026-12-19T18:00:00+00:00</published>
   </entry>
 </feed>

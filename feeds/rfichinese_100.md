@@ -428,7 +428,7 @@ Anthropic成立时间六年，创始团队由一批离开ChatGPT开发商OpenAI�
 
 *2026-12-19 17:33｜瑞迪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 19/12/2026 - 18:33
 
@@ -1582,7 +1582,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 18/12/2026 - 22:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F710ed0ce-fb29-11f1-83c6-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T202633Z-1077299773-RC2SKOAUPROP-RTRMADP-3-MEGASPEED-NVIDIA-SHAO.jpg&q=75" alt="The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore"></div><p align="center"><em>The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/710ed0ce-fb29-11f1-83c6-93f4f5b28d02/w:1024/p:16x9/2026-12-10T202633Z-1077299773-RC2SKOAUPROP-RTRMADP-3-MEGASPEED-NVIDIA-SHAO.jpg?w=800&ssl=1&quality=75" alt="The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore"></div><p align="center"><em>The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore</em></p>
 
 The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore REUTERS - SUHAIMI ABDULLAH
 
@@ -1614,7 +1614,7 @@ The Ocean Financial Centre building, where the registered office address of Sing
 
 发表时间： 18/12/2026 - 22:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75" alt="France"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg?w=800&ssl=1&quality=75" alt="France"></div><p align="center"><em>France</em></p>
 
 France © 网络
 
@@ -1646,7 +1646,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 18/12/2026 - 22:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg&q=75" alt="Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington"></div><p align="center"><em>Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02/w:1024/p:16x9/2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg?w=800&ssl=1&quality=75" alt="Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington"></div><p align="center"><em>Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington</em></p>
 
 Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington REUTERS - Evelyn Hockstein
 
@@ -1776,7 +1776,7 @@ La Chine se prépare aux droits de douane avec une production automobile record 
 
 发表时间： 18/12/2026 - 16:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6698af76-173c-11ea-8e4a-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2Fmers.jpg&q=75" alt="中东呼吸综合征（MERS）病毒 资料配图"></div><p align="center"><em>中东呼吸综合征（MERS）病毒 资料配图</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6698af76-173c-11ea-8e4a-005056bf7c53/w:1024/p:16x9/mers.jpg?w=800&ssl=1&quality=75" alt="中东呼吸综合征（MERS）病毒 资料配图"></div><p align="center"><em>中东呼吸综合征（MERS）病毒 资料配图</em></p>
 
 中东呼吸综合征（MERS）病毒 资料配图 © DR
 

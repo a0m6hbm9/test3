@@ -1,4 +1,34 @@
-### 'End of an era' as suburban David Jones stores begin to empty
+### Queensland council hit by scammers as caller impersonates IT help staff
+
+*2026-12-19 22:01｜Owen Jacques*
+
+One of the state's largest councils is the latest to fall victim to a simple but increasingly sophisticated data scam.
+
+標籤：Cyber Security、Cyber Crime、Local Government、Defence and National Security、Data Privacy
+
+
+---
+### Man dead and woman critical after explosion in makeshift spray-paint booth
+
+*2026-12-19 21:48*
+
+Emergency services were called to a house fire in Southport on Saturday morning, believed to have been triggered by an explosion in a garage.
+
+標籤：House Fires、Explosions
+
+
+---
+### Residents preserve town's historic buildings by simply moving in
+
+*2026-12-19 21:30｜Em Jensen*
+
+They chose to live in the building instead of turning it into a museum.
+
+標籤：Rural and Remote Communities、History
+
+
+---
+### Festive cheer replaced by empty shelves at some David Jones stores
 
 *2026-12-19 21:13｜Candice Prosser*
 
@@ -65,16 +95,6 @@ A Sydney diver goes to unusual lengths under the sea in a bid to improve his fav
 The bottles of Brown Brothers prosecco were labelled as not containing alcohol when they had an alcohol content of 11.5 per cent.
 
 標籤：Alcoholic Drinks
-
-
----
-### How much work is it to protect your data after a breach? A lot
-
-*2026-12-19 19:59｜Ellen-Maree Elliot*
-
-After starting as one of the first teenage guinea pigs on social media, is there any way a previously carefree "digital native" can claw back her data security as the breaches pile up?
-
-標籤：Cyber Security、Cyber Crime
 
 
 ---
@@ -158,16 +178,6 @@ Matthew Dellavedova may not be the most famous athlete with his name, but when i
 
 
 ---
-### Staying true to 'what you need' key when spending Christmas alone, experts say
-
-*2026-12-19 18:30｜Jordan Bissell*
-
-The holiday period is often considered a time to spend with family and friends, but if you're spending the holidays solo, here's how you can make the most of it.
-
-標籤：Christmas
-
-
----
 ### I'm back! Are you ready to play, HARD?
 
 *2026-12-19 18:30*
@@ -185,6 +195,16 @@ Did you miss me? Kidding, I don't care either way. Time to put your trivia knowl
 New Australian game Loftia was built on naive ambitions and a vibrant social media community.
 
 標籤：Entertainment、Video Games
+
+
+---
+### What to do if you are spending Christmas alone
+
+*2026-12-19 18:30｜Jordan Bissell*
+
+The holiday period is often considered a time to spend with family and friends, but if you're spending the holidays solo, here's how you can make the most of it.
+
+標籤：Christmas
 
 
 ---
@@ -208,16 +228,6 @@ Companies in several countries, including Australia, are betting on lab-grown me
 
 
 ---
-### The developer built apartments, but the people have made a village
-
-*2026-12-19 18:00｜Margaret Burin, Teresa Tan, Ashley Kyd, and Cristen Tilley*
-
-While social isolation is on the rise, neighbours in this apartment complex have created a village.
-
-標籤：Mental Wellbeing、Community Organisations
-
-
----
 ### Preparing for emergencies when a cyber attack can clear a supermarket shelf
 
 *2026-12-19 18:00｜Jeremy Story Carter*
@@ -228,20 +238,10 @@ As cyber attacks lead to empty supermarket shelves, does Australia need to rethi
 
 
 ---
-### Ukrainian authorities charge man over car bombing that killed four people
+### The developer built apartments, but the people have made a village
 
-*2026-12-19 15:31*
+*2026-12-19 18:00｜Margaret Burin, Teresa Tan, Ashley Kyd, and Cristen Tilley*
 
-Ukrainian authorities have charged a 66-year-old man suspected of planting a car bomb that killed four people, including a decorated Ukrainian commander.
+While social isolation is on the rise, neighbours in this apartment complex have created a village.
 
-標籤：Unrest, Conflict and War
-
-
----
-### Royals could visit Australia for Prince William's environmental prize
-
-*2026-12-19 13:01｜Bridget Rollason*
-
-The Earthshot Prize will be held in Sydney next year, with the prince enlisting Australian entertainment and environmental royalty to help announce the move.
-
-標籤：Environment、Awards and Prizes、Royalty
+標籤：Mental Wellbeing、Community Organisations

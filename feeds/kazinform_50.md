@@ -722,6 +722,8 @@ Photo source: gov.kz
 
 木合塔尔 哈力木拉 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+
 
 ---
 ### 迪玛希意大利歌迷举办慈善音乐会 支持自闭症儿童

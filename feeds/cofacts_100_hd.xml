@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-19T20:17:31.427000+00:00</updated>
+  <updated>2026-12-19T22:04:28.784000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/4v3a4squ9bhz</id>
+    <title><![CDATA[https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_c…]]></title>
+    <updated>2026-12-19T22:04:28.784000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_campaign=chatbot_custom&utm_content=article
+</p>]]></content>
+    <link href="https://cofacts.tw/article/4v3a4squ9bhz"/>
+    <summary><![CDATA[https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_campaign=chatbot_custom&utm_content=article]]></summary>
+    <published>2026-12-19T22:04:28.784000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/2odokds8nfbqs</id>
     <title>https://www.threads.com/share/EKcs-AiVo</title>
@@ -1729,22 +1742,5 @@
     <link href="https://cofacts.tw/article/3j3qfespqpmdz"/>
     <summary>https://torffa.com.tw/products/16077636821501222612571755</summary>
     <published>2026-12-18T15:22:04.214000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/36ojijbytq44x</id>
-    <title>銀行：中國信託忠孝分行</title>
-    <updated>2026-12-18T15:19:46.201000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>銀行：中國信託忠孝分行
-</p>
-<p>代碼：822
-</p>
-<p>帳號：185538021007
-</p>]]></content>
-    <link href="https://cofacts.tw/article/36ojijbytq44x"/>
-    <summary>銀行：中國信託忠孝分行</summary>
-    <published>2026-12-18T15:19:46.201000+00:00</published>
   </entry>
 </feed>

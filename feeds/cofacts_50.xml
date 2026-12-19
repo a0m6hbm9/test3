@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-19T20:17:31.427000+00:00</updated>
+  <updated>2026-12-19T22:04:28.784000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/4v3a4squ9bhz</id>
+    <title><![CDATA[https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_c…]]></title>
+    <updated>2026-12-19T22:04:28.784000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_campaign=chatbot_custom&utm_content=article
+</p>]]></content>
+    <link href="https://cofacts.tw/article/4v3a4squ9bhz"/>
+    <summary><![CDATA[https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_campaign=chatbot_custom&utm_content=article]]></summary>
+    <published>2026-12-19T22:04:28.784000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/2odokds8nfbqs</id>
     <title>https://www.threads.com/share/EKcs-AiVo</title>
@@ -1041,44 +1054,5 @@
     <link href="https://cofacts.tw/article/gx1sopfx59ea"/>
     <summary>https://youtube.com/shorts/ElaLkG0zZlY?si=ZbcarbaU5uLlaAx8</summary>
     <published>2026-12-19T06:18:43.941000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/201w25sy2ra2j</id>
-    <title>【緊急通知】Apple 帳號安全小組偵測到未經確認的大額交易</title>
-    <updated>2026-12-19T05:19:28.413000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>【緊急通知】Apple 帳號安全小組偵測到未經確認的大額交易
-</p>
-<p>親愛的使用者：
-</p>
-<p>這是來自 Apple 帳號安全小組的通知！我們的系統在今天監控到一筆掛在您的 Apple ID 之下的訂單，因為消費模式與過往明顯不符，加上異常的登入來源，所以已經被列為高風險交易。
-</p>
-<p>📌 待確認交易
-</p>
-<p>交易日期：2026/12/17
-</p>
-<p>購買內容：Apple Gift Card NT$3,000 × 30
-</p>
-<p>總金額：NT$90,000
-</p>
-<p>目前：扣款失敗，尚未實際付款
-</p>
-<p>⚠️ 重要時限：必須在 2026/12/17 23:59 之前完成確認，避免帳號遭到凍結！
-</p>
-<p>若是您本人的訂單：系統會自動扣款，請勿重複支付！
-</p>
-<p>若是遭到盜用：請立刻聯繫 Apple 支援中心鎖住帳號，並且更新密碼！
-</p>
-<p>Apple 支援官方客服 LINE
-</p>
-<p>ID：@593pqjfi
-</p>
-<p>這個才是要放進資料庫的完整訊息
-</p>]]></content>
-    <link href="https://cofacts.tw/article/201w25sy2ra2j"/>
-    <summary>【緊急通知】Apple 帳號安全小組偵測到未經確認的大額交易</summary>
-    <published>2026-12-19T05:19:28.413000+00:00</published>
   </entry>
 </feed>

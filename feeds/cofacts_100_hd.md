@@ -1,3 +1,11 @@
+### https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_c…
+
+*2026-12-19 22:04｜Cofacts 真的假的（社群查核資料）*
+
+https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_campaign=chatbot_custom&utm_content=article
+
+
+---
 ### https://www.threads.com/share/EKcs-AiVo
 
 *2026-12-19 20:17｜Cofacts 真的假的（社群查核資料）*
@@ -1317,15 +1325,3 @@ https://youtu.be/fZ2p8zACv2A
 *2026-12-18 15:22｜Cofacts 真的假的（社群查核資料）*
 
 https://torffa.com.tw/products/16077636821501222612571755
-
-
----
-### 銀行：中國信託忠孝分行
-
-*2026-12-18 15:19｜Cofacts 真的假的（社群查核資料）*
-
-銀行：中國信託忠孝分行
-
-代碼：822
-
-帳號：185538021007

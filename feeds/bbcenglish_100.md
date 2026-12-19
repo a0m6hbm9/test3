@@ -14,6 +14,22 @@ Thomas Massie had accused Donald Trump of resisting allowing files relating to J
 
 
 ---
+### Strictly Come Dancing crowns its latest winner
+
+*2026-12-19 21:49*
+
+The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
+
+
+---
+### King's Christmas message to come from Highgrove for first time
+
+*2026-12-19 22:02*
+
+The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.
+
+
+---
 ### Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
 
 *2026-12-19 10:21*
@@ -30,19 +46,19 @@ Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening
 
 
 ---
-### Your ultimate guide to 2026's best albums and songs - plus the stories behind them
-
-*2026-12-19*
-
-From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.
-
-
----
 ### Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years
 
 *2026-12-19 13:17*
 
 The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
+
+
+---
+### Your ultimate guide to 2026's best albums and songs - plus the stories behind them
+
+*2026-12-19*
+
+From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.
 
 
 ---
@@ -67,14 +83,6 @@ Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping p
 *2026-12-19 01:09*
 
 From alternating between families to going separate ways - couples tell us how they're spending it.
-
-
----
-### Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him
-
-*2026-12-18 23:01*
-
-Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
 
 
 ---
@@ -190,6 +198,14 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
+### Two-goal Gakpo offers Liverpool timely reminder of quality
+
+*2026-12-19 21:58*
+
+Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.
+
+
+---
 ### Brook defended after ugly dismissal in first Test
 
 *2026-12-19 18:09*
@@ -203,14 +219,6 @@ Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugl
 *2026-12-19 18:46*
 
 Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.
-
-
----
-### Greaves last woman standing as Chisnall beats Ashton
-
-*2026-12-19 16:55*
-
-Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.
 
 
 ---

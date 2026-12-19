@@ -108,36 +108,6 @@ FRANCE24記者說：「它們起初用於偵察但也可用於攻擊，只要把
 
 
 ---
-### 美禁令無用？　華爾街日報：共軍對輝達晶片需求高 - 國際
-
-*2026-12-19 21:40｜華視新聞網*
-
-美禁令無用？ 華爾街日報：共軍對輝達晶片需求高
-
-輝達執行長黃仁勳婚外情事件，掀起華府加大對輝達晶片出口管制討論，尤其輝達低階晶片仍是中國解放軍最大採購目標，華爾街日報最新報導，引述喬治城大學一份研究報告指出，由於輝達產品性能還是比中國國產晶片更好，中國解放軍對輝達晶片需求依舊居高不下，甚至在招標公告直接點名，就是要買輝達產品。
-
-指令一下機器人士兵，迅速匍匐前進，動作一氣呵成，在中國最大的珠海航展上，軍用機器人和配備自動瞄準裝置的機器，各種先進軍備，成為萬眾矚目的亮點。
-
-珠海航展參加者說：「不論怎麼樣在前線作戰的，我更希望能讓我們的子弟兵們，不要有傷亡的出現，然後這種無人的裝備，就可以很大地緩解這種情況。」
-
-要讓精密機器人發揮作用，就得有內含先進AI晶片的，強大性能硬體，而說到現今全球最熱門的晶片，當然非輝達產品莫屬，美國華爾街日報最新報導再指出，儘管有美國出口管制，加上中國希望擺脫對美國依賴，解放軍還是想方設法，要獲得輝達晶片。
-
-YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術中心，CSET分析了2023年年中以來，中國軍方未公開的招標公告，發現其中至少有79份，中國軍方或相關機構尋求採購，用在資料中心上的AI晶片。」
-
-喬治城大學安全與新興技術中心，CSET表示共軍招標公告上，就算沒明確指定購買輝達晶片，要求的產品規格也和輝達產品，幾乎相同，數據分析甚至指出，在輝達發布新產品幾個月內，共軍就開始採取措施，要買到新晶片，CSET也強調這項調查還沒列進，設為機密的未公開招標，顯示解放軍對輝達晶片需求，可能更大。
-
-輝達執行長黃仁勳說：「不用擔心這(中國依賴美國晶片)，因為中國軍方和美國軍方一樣，不會尋求彼此的科技做為基石，他們就是不能依賴於此。」輝達執行長黃仁勳曾表示，共軍不會依賴美國晶片的說法，也持續受到外界熱議審視。
-
-華爾街日報分析指出，比起自主研發新的尖端模型，解放軍更注重將現有AI技術，運用在軍事領域上，尤其輝達旗下，例如Jetson AGX Orin晶片，相較中國生產的類似產品，性能越好功耗更小，是機器人在戰場上的重要優勢，而Jetson AGX Orin晶片，並未列進美國管制出口清單。
-
-記者Josh Boswell說：「這些晶片有些曾經能，合法賣給中國，後來美國政府，在某個時間點後禁賣，所以我們現在面臨的情況是，這些晶片可能是中國現有庫存，也可能是最近走私進來的。」
-
-越多華府貿易鷹派人士，也呼籲美國擴大對，邊緣AI晶片出口管制，才能拖慢中國解放軍，在智慧化戰爭領域的進展。
-
-標籤：晶片、共軍、輝達、打開世界之門
-
-
----
 ### 武陵櫻花季鑽漏洞　「假登山真賞櫻」者禁入園3年 - 綜合
 
 *2026-12-19 19:45｜華視新聞網*
@@ -162,7 +132,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 為了防堵亂象，明年雪管處也將加派人力，在登山口山屋及營地加強查核，畢竟山屋名額有限，別為了賞櫻，占著床位卻不登山，犧牲其他山友的登山權益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113817.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113817.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113816.jpg&q=75"></div>
 
@@ -198,7 +168,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113815.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113814.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113814.jpg&q=75"></div>
 
 標籤：查緝、認養、天竺鼠、移工
 
@@ -230,7 +200,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9f%2F14%2F03%2F65%2F9f140365d7aca445234b4419b61730de.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F57%2F19%2F07%2F085719077f889a1b60efc2ed47606ff1.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F57%2F19%2F07%2F085719077f889a1b60efc2ed47606ff1.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd5%2F53%2Fc7%2F79%2Fd553c7795644077a6aa8bbb272bb704d.webp&q=75"></div>
 
@@ -264,9 +234,9 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 輝達晶片走私風波愈擴愈大，台廠如果以身試法想圖謀暴利，恐怕只會踩上紅線得不償失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113814.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113814.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113813.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113813.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113812.jpg&q=75"></div>
 
@@ -298,7 +268,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 新團隊即將走馬上任，未來4年府會生態，帶來什麼新氣象？外界高度關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111485.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111485.jpg&q=1"></div>
 
 標籤：周榆修、李四川、副市長、小內閣、藍白合
 
@@ -322,7 +292,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113812.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113810.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113810.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113811.jpg&q=75"></div>
 
@@ -398,7 +368,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113804.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113802.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113802.jpg&q=1"></div>
 
 標籤：玩家、嘉年華、無人機、炫技
 
@@ -452,11 +422,11 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 浪漫花景吸引大批人潮，里長提醒民眾，拍照時注意音量，別伸手觸碰攀折花朵，同時要注意別站在車道擋住車輛通行，開心拍照之餘更要注意安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe4%2F76%2F59%2F07%2Fe47659079bb5776c82b906b2b17a9e7a.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe4%2F76%2F59%2F07%2Fe47659079bb5776c82b906b2b17a9e7a.webp&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611023096551.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2F42%2F9a%2F67%2F56429a67a469d5c515ef49c59bf068b6.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2F42%2F9a%2F67%2F56429a67a469d5c515ef49c59bf068b6.webp&q=1"></div>
 
 標籤：景點、台中、民眾、庭院、打卡、洋紅風鈴木
 
@@ -468,7 +438,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 台南1/6起停水38小時！影響逾22萬戶 停水時間、範圍一次看
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F3d%2F9c%2Fef%2Ffc3d9cef751b4acc39857d74345c90ce.webp&q=75" alt="(圖/台南市政府 提供)"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/fc/3d/9c/ef/fc3d9cef751b4acc39857d74345c90ce.webp" alt="(圖/台南市政府 提供)"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
 
 台水公司為配合辦理「南化淨水場導水管小水力發電設備建置」之原水線銜接封鈑拆除工程。將自116年1月6日(星期三)上午9時起至116年1月7日(星期四)下午23時止，停水施工38小時，本次停水影響區域計17行政區，市府經濟發展局呼籲請用戶提前儲水備用，並請第六區管理處儘速完工復水，以降低民眾用水的影響。
 
@@ -514,15 +484,15 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 提醒民眾於停水期間，記得關閉電動抽水機電源，慎防火警。當恢復供水時，初期送水可能較混濁，請用戶暫勿取用俟水清後再進水。另籲請民眾，節約用水，不要倒掉多餘的儲水，可沖廁所等使用，珍惜水源，並於水公司正常供水後，注意儲水容器是否仍有積水，以免孳生登革熱病媒蚊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe9%2F94%2F0a%2Fed%2Fe9940aede37c8275f372b38beee13740.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/e9/94/0a/ed/e9940aede37c8275f372b38beee13740.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2F55%2Fb4%2Fbe%2F1755b4bed667c7ba414cf82d5b53d01a.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/17/55/b4/be/1755b4bed667c7ba414cf82d5b53d01a.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2F8c%2F6a%2F11%2F2c8c6a115017262cc8c8004fffb87ad3.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/2c/8c/6a/11/2c8c6a115017262cc8c8004fffb87ad3.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2Fcd%2F7d%2Fbc%2F1dcd7dbc5c39ad201fdf8b1e87164643.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1d/cd/7d/bc/1dcd7dbc5c39ad201fdf8b1e87164643.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F83%2F13%2F7e%2F1c83137e6a5421eb2a206b4bfe679ebc.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1c/83/13/7e/1c83137e6a5421eb2a206b4bfe679ebc.webp"></div>
 
 標籤：自來水、台南、停水、台水
 
@@ -542,9 +512,9 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 不過農業局也提醒民眾不要自行捕捉，如果發現綠鬣蜥，可以撥打1999專線通報，會有專業團隊前往現場。其實過去綠鬣蜥大多出現在農田一帶，如今連高雄市區都能看到牠們的身影，甚至出現在人來人往的人行道旁，出沒範圍越來越廣，也讓外來種入侵的防治問題，再度受到關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612103110661.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612103110661.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611123100197.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611123100197.jpg"></div>
 
 標籤：綠鬣蜥、人行道、農業局、水溝蓋
 
@@ -568,13 +538,43 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 張俊傑破壞電子手環逃逸，遭到法院發布通緝，而陳政宗先前在偵查階段認罪，高金素梅則否認犯行，如今關鍵人物張俊傑仍在逃，快篩輸入過程中的分工及責任，是否真的違法有待法院進一步釐清。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094482.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094482.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F82%2Faf%2F45%2Ff0%2F82af45f0792c8ee8457805cbde92409b.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/82/af/45/f0/82af45f0792c8ee8457805cbde92409b.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113801.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113801.jpg"></div>
 
 標籤：高金素梅、開庭、起訴、違法、陳政宗
+
+
+---
+### 美禁令無用？　華爾街日報：共軍對輝達晶片需求高 - 國際
+
+*2026-12-19 21:40｜華視新聞網*
+
+美禁令無用？ 華爾街日報：共軍對輝達晶片需求高
+
+輝達執行長黃仁勳婚外情事件，掀起華府加大對輝達晶片出口管制討論，尤其輝達低階晶片仍是中國解放軍最大採購目標，華爾街日報最新報導，引述喬治城大學一份研究報告指出，由於輝達產品性能還是比中國國產晶片更好，中國解放軍對輝達晶片需求依舊居高不下，甚至在招標公告直接點名，就是要買輝達產品。
+
+指令一下機器人士兵，迅速匍匐前進，動作一氣呵成，在中國最大的珠海航展上，軍用機器人和配備自動瞄準裝置的機器，各種先進軍備，成為萬眾矚目的亮點。
+
+珠海航展參加者說：「不論怎麼樣在前線作戰的，我更希望能讓我們的子弟兵們，不要有傷亡的出現，然後這種無人的裝備，就可以很大地緩解這種情況。」
+
+要讓精密機器人發揮作用，就得有內含先進AI晶片的，強大性能硬體，而說到現今全球最熱門的晶片，當然非輝達產品莫屬，美國華爾街日報最新報導再指出，儘管有美國出口管制，加上中國希望擺脫對美國依賴，解放軍還是想方設法，要獲得輝達晶片。
+
+YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術中心，CSET分析了2023年年中以來，中國軍方未公開的招標公告，發現其中至少有79份，中國軍方或相關機構尋求採購，用在資料中心上的AI晶片。」
+
+喬治城大學安全與新興技術中心，CSET表示共軍招標公告上，就算沒明確指定購買輝達晶片，要求的產品規格也和輝達產品，幾乎相同，數據分析甚至指出，在輝達發布新產品幾個月內，共軍就開始採取措施，要買到新晶片，CSET也強調這項調查還沒列進，設為機密的未公開招標，顯示解放軍對輝達晶片需求，可能更大。
+
+輝達執行長黃仁勳說：「不用擔心這(中國依賴美國晶片)，因為中國軍方和美國軍方一樣，不會尋求彼此的科技做為基石，他們就是不能依賴於此。」輝達執行長黃仁勳曾表示，共軍不會依賴美國晶片的說法，也持續受到外界熱議審視。
+
+華爾街日報分析指出，比起自主研發新的尖端模型，解放軍更注重將現有AI技術，運用在軍事領域上，尤其輝達旗下，例如Jetson AGX Orin晶片，相較中國生產的類似產品，性能越好功耗更小，是機器人在戰場上的重要優勢，而Jetson AGX Orin晶片，並未列進美國管制出口清單。
+
+記者Josh Boswell說：「這些晶片有些曾經能，合法賣給中國，後來美國政府，在某個時間點後禁賣，所以我們現在面臨的情況是，這些晶片可能是中國現有庫存，也可能是最近走私進來的。」
+
+越多華府貿易鷹派人士，也呼籲美國擴大對，邊緣AI晶片出口管制，才能拖慢中國解放軍，在智慧化戰爭領域的進展。
+
+標籤：晶片、共軍、輝達、打開世界之門
 
 
 ---
@@ -660,7 +660,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113832.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113817.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113817.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -890,15 +890,15 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 中國宣布10項對台措施 柯志恩：盼走得長遠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -920,7 +920,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113734.jpg&q=75"></div>
 

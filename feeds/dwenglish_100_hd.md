@@ -1,3 +1,13 @@
+### Chile suspends Anglo American copper mine after pollution spill
+
+*2026-12-19 21:30*
+
+Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.
+
+標籤：News
+
+
+---
 ### Christmas in Ukraine: Bombarded by Russia and hoping for a miracle
 
 *2026-12-19 20:47*
@@ -183,16 +193,6 @@ Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the
 *2026-12-19 01:54*
 
 A US soldier was accused of using his knowledge of plans to capture Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.
-
-標籤：News
-
-
----
-### Trump calls Taiwan-made chips 'made in China'
-
-*2026-12-19 00:08*
-
-In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as "made in China."
 
 標籤：News
 

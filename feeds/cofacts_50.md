@@ -1,3 +1,11 @@
+### https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_c…
+
+*2026-12-19 22:04｜Cofacts 真的假的（社群查核資料）*
+
+https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_campaign=chatbot_custom&utm_content=article
+
+
+---
 ### https://www.threads.com/share/EKcs-AiVo
 
 *2026-12-19 20:17｜Cofacts 真的假的（社群查核資料）*
@@ -779,37 +787,3 @@ https://youtu.be/bAmQn3W7eLg?si=h2E-CRzfqsn1lHCf
 *2026-12-19 06:18｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/ElaLkG0zZlY?si=ZbcarbaU5uLlaAx8
-
-
----
-### 【緊急通知】Apple 帳號安全小組偵測到未經確認的大額交易
-
-*2026-12-19 05:19｜Cofacts 真的假的（社群查核資料）*
-
-【緊急通知】Apple 帳號安全小組偵測到未經確認的大額交易
-
-親愛的使用者：
-
-這是來自 Apple 帳號安全小組的通知！我們的系統在今天監控到一筆掛在您的 Apple ID 之下的訂單，因為消費模式與過往明顯不符，加上異常的登入來源，所以已經被列為高風險交易。
-
-📌 待確認交易
-
-交易日期：2026/12/17
-
-購買內容：Apple Gift Card NT$3,000 × 30
-
-總金額：NT$90,000
-
-目前：扣款失敗，尚未實際付款
-
-⚠️ 重要時限：必須在 2026/12/17 23:59 之前完成確認，避免帳號遭到凍結！
-
-若是您本人的訂單：系統會自動扣款，請勿重複支付！
-
-若是遭到盜用：請立刻聯繫 Apple 支援中心鎖住帳號，並且更新密碼！
-
-Apple 支援官方客服 LINE
-
-ID：@593pqjfi
-
-這個才是要放進資料庫的完整訊息
