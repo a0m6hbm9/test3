@@ -274,13 +274,15 @@ MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10
 
 *2026-12-18 20:47｜Nhan Dan Online*
 
+12月18日下午，越南国会主席陈青敏在国会大厦会见了韩国驻越南特命全权大使李美研（Lee Mi Yon）。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEe5JxIs2-Y6gjgfBtWVbOEsCS4hU6GvRJt7C_qDyYpAw%2F20261218-bnd.jpg.webp&q=75"></div>
 
-2026年12月18日星期五 20:47
+2026年12月14日星期一 16:12
 
-越南国会主席陈青敏会见韩国驻越南大使李美研【组图】
+越共中央书记处常务书记陈锦绣出席检察部门总结会议【组图】
 
-12月18日下午，越南国会主席陈青敏在国会大厦会见了韩国驻越南特命全权大使李美研（Lee Mi Yon）。
+12月14日上午，越南最高人民检察院在河内举行2027年人民检察工作部署会议。越共中央政治局委员、中央书记处常务书记、中央党机关党委书记陈锦绣出席会议并发表指导性讲话。
 
 標籤：韩国、陈青敏、大使馆、会见、'韩国、会见'
 
@@ -618,7 +620,7 @@ MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10
 
 当地时间12月14日晚（河内时间12月15日上午），越共中央总书记、国家主席苏林出席了在二十国集团（G20）峰会框架内举行的招待宴会。宴会由美国总统唐纳德·特朗普及夫人梅拉尼娅·特朗普在美国佛罗里达州棕榈滩市的海湖庄园度假区（Mar-a-Lago）主持。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSFjHFtwRuiscF9KSQjWC1uj6BPre3A9jTqh8yUst2SOw/tongbithu.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSFjHFtwRuiscF9KSQjWC1uj6BPre3A9jTqh8yUst2SOw%2Ftongbithu.jpg.webp&q=75"></div>
 
 2026年12月18日星期五 20:47
 
@@ -1030,11 +1032,11 @@ TNG投资与贸易股份公司常务副董事长阮文时表示：“今后，TN
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToX2r271BgNQXW38ErDCFGr2Zp-G3S8iMGpQz7BPqUEuw%2Fdsc-8630.jpg.webp&q=75"></div>
 
-2026年12月15日星期二 11:36
+2026年12月18日星期五 20:47
 
-越共中央总书记、国家主席苏林会见乌兹别克斯坦总统【组图】
+越南国会主席陈青敏会见韩国驻越南大使李美研【组图】
 
-在美国出席于佛罗里达州迈阿密市举行的2026年二十国集团（G20）领导人峰会并开展双边活动期间，当地时间2026年12月14日下午（河内时间12月15日上午），越共中央总书记、国家主席苏林会见乌兹别克斯坦总统沙夫卡特·米尔济约耶夫。
+12月18日下午，越南国会主席陈青敏在国会大厦会见了韩国驻越南特命全权大使李美研（Lee Mi Yon）。
 
 標籤：司法工作、黎明兴总理、'司法工作、黎明兴总理'
 

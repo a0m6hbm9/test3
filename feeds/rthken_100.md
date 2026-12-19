@@ -1,3 +1,23 @@
+### Man arrested over Yau Ma Tei stabbing
+
+*2026-12-19 10:10*
+
+added by RTHK
+
+Man arrested over Yau Ma Tei stabbing
+
+2026-12-19 HKT 10:10
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882121_1_20261219094751.jpg&q=75" alt="Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK"></div>
+
+Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK
+
+A 62-year-old man has been arrested on suspicion of wounding after allegedly stabbing his flatmate in the early hours of Saturday. Police said they received a report about the incident at around 1 am. Preliminary investigations indicate the two men shared a flat on Pitt Street in Yau Ma Tei and got into a dispute over noise. Officers said a 46-year-old man suffered leg injuries after allegedly being attacked with a 33-centimetre fruit knife. Both the injured man and the suspect were taken to Kwong Wah Hospital.
+
+Edited by Robert Kemp
+
+
+---
 ### Hundreds turn out in New York for Jacky Liang funeral
 
 *2026-12-19 09:07*
@@ -8,7 +28,7 @@ Hundreds turn out in New York for Jacky Liang funeral
 
 2026-12-19 HKT 09:07
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882119_1_20261219090725.jpg?w=800&ssl=1&quality=75" alt="Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882119_1_20261219090725.jpg&q=75" alt="Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters"></div>
 
 Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters
 
@@ -28,7 +48,7 @@ Luigi Mangione sentenced to 35 years in jail
 
 2026-12-19 HKT 08:20
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882117_1_20261219082042.jpg?w=800&ssl=1&quality=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882117_1_20261219082042.jpg&q=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
 
 A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters
 
@@ -48,7 +68,7 @@ US stock markets leap on hopes of higher profits
 
 2026-12-19 HKT 08:15
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882116_1_20261219081512.jpg?w=800&ssl=1&quality=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882116_1_20261219081512.jpg&q=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
 
 Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters
 
@@ -70,7 +90,7 @@ Cuban economy comes under pressure
 
 2026-12-19 HKT 05:36
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882106_1_20261219053642.jpg?w=800&ssl=1&quality=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882106_1_20261219053642.jpg&q=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
 
 Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters
 
@@ -1985,27 +2005,5 @@ Wall Street closes lower as rally fizzles out
 Oracle surged nearly 10 percent after reporting better-than-expected sales, but shares of Nvidia plunged 3.6 percent. File photo: Reuters
 
 Wall Street stocks endured another ugly day on Tuesday after an early rally fizzled as uncertainty over the artificial intelligence buildout and interest rates led to more hefty losses. Major US indices had retreated more than one percent on Monday, part of a December pull-back that has prompted hopes that bargain hunting could lead the way to an end-of-year rally. The tech-heavy Nasdaq opened up nearly one percent but quickly gave up the gains, finishing down 0.9 percent after repeat efforts at a rally failed to take hold. Investors "can look at any number of indices, stocks, sectors, industries, and say that they're oversold and due for a bounce, but you're still not seeing it," said Briefing.com analyst Patrick O'Hare. "There's definitely a lack of buying interest here, there's just not a lot of conviction," O'Hare said. Shares of Nvidia plunged 3.6 percent, pushing the stock to less than half its peak level in early October. The company has lost nearly US$2.9 trillion in market value. But Tuesday's losses went well beyond tech and AI. All 30 companies in the Dow finished in the red along with each of the 11 sectors in the S&P 500. An exception was Oracle, which surged nearly 10 percent after reporting better than expected sales, with revenue from cloud infrastructure more than doubling. But the report did not dispel growing concerns about profitability and the rising costs of financing for data centres and other crucial AI infrastructure hounded stocks last week. The Dow Jones Industrial Average fell 786.04 points, or 1.6 percent, to 47,713.51, the S&P 500 lost 91.12 points, or 1.3 percent, to 6,893.46 and the Nasdaq Composite gave up 202.32 points, or 0.9 percent, to 23,106.43. The Dow recorded its fifth consecutive decline and closed down on a year-to-date basis for the first time in 2026. Monthly US producer prices eased in November, but an increase in the cost of services suggested inflation could stay elevated for a while, as consumer inflation data last week also indicated. In the 12 months through November, the PPI advanced 5.7 percent after rising 6.3 percent in October. New York Federal Reserve President John Williams said higher borrowing costs will likely be needed next year to get inflation back to desired levels. Expectations for a Fed hike of at least 25 basis points at its January meeting stand at 82.7 percent, according to CME FedWatch, up from roughly 67 percent a week ago. Some brokerages have recently turned cautious in their outlooks. JP Morgan lowered its S&P 500 target to 7,700, while Jefferies cut its target to 8,200 from 9,000 late on Monday, warning tighter financial conditions and AI investment uncertainty could pressure stocks. (Agencies)
-
-Edited by Cecil Wong
-
-
----
-### Xi calls for people-centred AI development at G20
-
-*2026-12-16 06:34*
-
-added by RTHK
-
-Xi calls for people-centred AI development at G20
-
-2026-12-16 HKT 06:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881686_2_20261216063414.jpg&q=75" alt='President Xi Jinping called for a "people-centred" approach on AI development, saying the technology must be used for good. Photo: Xinhua'></div>
-
-President Xi Jinping called for a "people-centred" approach on AI development, saying the technology must be used for good. Photo: Xinhua
-
-Jamie Clarke reports
-
-President Xi Jinping on Tuesday told the G20 summit that the development of artificial intelligence should remain "people-centred". He also called for continued advances in the technology and said it must "be used for good", while US President Donald Trump rejected global regulation of AI. Xi pitched China as a partner on international AI governance and promoted a Beijing-led framework for cooperation. "China and the United States have established an AI dialogue, and China is prepared to have dialogue and cooperation with other countries in this field," Xi said. The president said China would establish a joint research centre on emerging technology governance and said it had established the World Artificial Intelligence Cooperation Organization, an intergovernmental body Beijing launched in July with 29 countries aimed at promoting international cooperation and global governance in AI. Xi invited G20 members to participate. "Be it artificial intelligence or superintelligence, it must remain people-centred, keep making advances, and be used for good," Xi said. Xi said that G20 members are responsible for guiding innovation toward the benefit of all humanity, calling on countries to adopt macroeconomic policies and international cooperation that are conducive to innovation. Trump, meanwhile, spoke out against imposing overly harsh barriers to the continued development of AI. "The United States totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence," Trump said, using his preferred term for AI. He also signalled that he was leaning towards having the world's two biggest economies, the United States and China, play a leading role. British Prime Minister Andy Burnham, whose country takes over the G20 presidency next year, said that the UK will make forging global rules on AI an urgent priority. But Trump told G20 leaders: "We can do it ourselves, or we can do it as a group. We can do it with one or two other countries that are really leaders." For a start, Trump said, he expected that it would be China and the United States "talking as to whether or not we want to put on some guardrails." Burnham warned that the world could potentially be "weeks away" from a dangerous incident involving AI. Other leaders echoed Burnham's views, with Brazilian President Luiz Inacio Lula da Silva cautioning that the current lack of regulation was a "recipe for disaster." French President Emmanuel Macron said it was important to have "a safe AI that we can trust," which calls for international regulatory standards. Italian Prime Minister Giorgia Meloni called for G20 governments and AI developers to agree on "verifiable commitments" in areas where humans risk losing control of the technology, citing the use and design of nuclear, biological and chemical weapons, cyberattacks on critical infrastructure, and systems able to improve themselves without human oversight. Finnish President Alexander Stubb said frontier AI models needed to be contained and that governments had to act together, comparing the stakes to climate change. "AI is going to destroy us and cause conflict if we don't do it together," Stubb said, adding that the European Union already has a regulatory framework in place through its AI Act and Chips Act. (Agencies)
 
 Edited by Cecil Wong

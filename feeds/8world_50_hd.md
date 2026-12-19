@@ -1,3 +1,57 @@
+### 北海道外海7.4级地震 国人在机场及札幌感受到震动
+
+*2026-12-19 09:22｜8world*
+
+摘要：日本北海道外海发生7.4级地震，当地民众称摇晃时间长、感觉异样。
+
+身在日本的新加坡人在新千岁机场、札幌和函馆等地感受到震动，有人一度误以为是电影音效。
+
+日本气象厅警告未来约一周再发生大地震风险升高；我国驻东京大使馆提醒在日新加坡人保持警惕。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_10.25.05_am.png%3Fitok%3DUYPCREai&q=75" alt="日本多地感受到晃动。（图：日本气象厅）"></div><p align="center"><em>日本多地感受到晃动。（图：日本气象厅）</em></p>
+
+日本北海道外海发生7.4级地震后，当地民众形容摇晃时间长、感觉异样。身在日本的新加坡人也分享亲身经历，指在机场、札幌及函馆均感受到震动，有人甚至误以为是电影音效。社交平台Threads上有台湾网民分享照片，显示不少人坐在疑似酒店大厅的地方。日本网民也在TikTok留言形容，地震持续时间比预期长，摇晃的感觉相当奇怪。有人说自己因害怕而整晚睡不着，也有人形容震动仿佛一直没有停止。在Facebook群组“Singaporeans in Hokkaido”中，多名新加坡人也绘述亲身经历。有人说在新千岁机场明显感受到震动，也有人在札幌感觉床铺摇晃，身在函馆的网民则说，当地时间晚上10点10分左右感受到震动。还有新加坡网民开玩笑说，当时正在电影院观看《复仇者联盟：末日》（Avengers: Doomsday），起初还以为是电影音效特别逼真。日本气象厅警告再发生大地震风险升高日本气象厅警告，当地未来约一周内再发生大地震的风险升高，呼吁民众提高警惕，做好防灾准备。我国驻东京大使馆也提醒身在日本的新加坡人保持警惕，密切留意最新消息。
+
+標籤：日本北海道、大地震、日本气象厅、Japan earthquake、hokkaido
+
+
+---
+### 联合国安理会成员国决定推选代理秘书长
+
+*2026-12-19 10:18｜8world*
+
+摘要：安理会未能就新任联合国秘书长人选达成共识，决定推选代理秘书长暂时领导联合国。
+
+古特雷斯任期本月底届满；联合国宪章未规定职位悬空处理方式，联合国过去也无类似情况。
+
+据知情人士，圭亚那籍联合国副秘书长波拉德获提名出任代理秘书长，初步任期可能为两个月。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_1.png%3Fitok%3Dn4lhO1Vu&q=75" alt="现任秘书长古特雷斯。（图：路透社）"></div><p align="center"><em>现任秘书长古特雷斯。（图：路透社）</em></p>
+
+联合国安全理事会成员国未能就新任联合国秘书长的人选达成共识，因而决定推选一名代理秘书长，暂时领导联合国。
+
+《路透社》报道，巴拿马驻联合国代表阿尔法罗（Eloy Alfaro de Alba）透露，各成员国将征询各自政府的意见，并在下星期一（21日）再次开会，争取就代理秘书长的人选达成共识。
+
+现任秘书长古特雷斯的任期将在这个月底届满。《联合国宪章》并没有规定如何处理秘书长职位悬空的情况，联合国过去也不曾出现秘书长任期届满，却还没有接班人的情况。
+
+报道引述三名知情人士的话说，来自南美洲国家圭亚那（Guyana）的联合国副秘书长波拉德（Catherine Pollard）获提名出任代理秘书长，初步任期可能为两个月，必要时可以延长。
+
+波拉德目前主管联合国的管理战略、政策和合规事务。
+
+安理会成员国这个星期较早时举行第11轮非正式投票，两名热门人选——阿拉伯联合酋长国外交官努赛贝（Lana Nusseibeh）和哥斯达黎加前副总统格林斯潘（Rebeca Grynspan），都未能获得安理会五个常任理事国的一致支持。
+
+標籤：Antonio Guterres、联合国、安全理事会、联合国秘书长
+
+
+---
 ### 银丰金融发生网安事故 正调查个人资料是否外泄
 
 *2026-12-19 09:56｜8world*
@@ -12,7 +66,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/moneymax.png?w=1200&ssl=1&quality=75" alt="银丰金融当店（截图：银丰金融网站）"></div><p align="center"><em>银丰金融当店（截图：银丰金融网站）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fmoneymax.png%3Fitok%3DA4qZQLO9&q=75" alt="银丰金融当店（截图：银丰金融网站）"></div><p align="center"><em>银丰金融当店（截图：银丰金融网站）</em></p>
 
 本地金融服务集团银丰金融（MoneyMax Financial Services）发生网络安全事故，部分服务器遭未经授权访问。集团正调查是否有个人资料外泄。
 
@@ -46,7 +100,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/15/istock-155388326.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F15%2Fistock-155388326.jpg%3Fitok%3D7bsOb1eo&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 随着新柔地铁预计明年启用，加上我国计划扩大海外保健储蓄计划，让符合条件的国人在马来西亚指定医疗机构接受部分影像检查时使用保健储蓄，跨境求医有望更加便利。
 
@@ -126,7 +180,7 @@
 
 *2026-12-19 09:52｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-03t171414z_1592937089_rc2h0paddkjv_rtrmadp_3_nvidia-ceo-congress.jpg?w=1200&ssl=1&quality=75" alt="黄仁勋。（图：路透社）"></div><p align="center"><em>黄仁勋。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F2026-12-03t171414z_1592937089_rc2h0paddkjv_rtrmadp_3_nvidia-ceo-congress.jpg%3Fitok%3D6lJAWz9Y&q=75" alt="黄仁勋。（图：路透社）"></div><p align="center"><em>黄仁勋。（图：路透社）</em></p>
 
 美国晶片巨头英伟达董事会透露，公司是在获得特朗普政府高层官员保证，确认黄仁勋不会对国家安全构成威胁后，才重新委任他为首席执行官。
 
@@ -156,7 +210,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012_0.png?w=1200&ssl=1&quality=75" alt="美国纽约市布鲁克林区一条超过百年历史的地下水管爆裂。（图：美联社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_0.png%3Fitok%3DWHxWWmYb&q=75" alt="美国纽约市布鲁克林区一条超过百年历史的地下水管爆裂。（图：美联社）"></div>
 
 美国纽约市布鲁克林区一条超过百年历史的地下水管爆裂。（图：美联社）
 
@@ -171,8 +225,6 @@
 纽约市环境保护局表示，爆裂的水管是在1890年铺设的，至今已有136年历史。水管爆裂的原因仍在调查中。
 
 当局正安排结构工程师监测受影响的建筑物是否进一步移位，同时评估受损情况，展开抢修工作。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：美国纽约市、布鲁克林、地下水管爆裂事故、路面塌陷、紧急疏散
 
@@ -192,7 +244,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/Screenshot%202026-12-19%20095025.png?w=1200&ssl=1&quality=75" alt="兀兰关卡出境车龙上午9点半时延伸至兀兰立交桥一带。（图：陆交局OneMotoring网站）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2FScreenshot%25202026-12-19%2520095025.png%3Fitok%3DS9ANCSTc&q=75" alt="兀兰关卡出境车龙上午9点半时延伸至兀兰立交桥一带。（图：陆交局OneMotoring网站）"></div>
 
 兀兰关卡出境车龙上午9点半时延伸至兀兰立交桥一带。（图：陆交局OneMotoring网站）
 
@@ -224,7 +276,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/31/istock-2240286508.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F31%2Fistock-2240286508.jpg%3Fitok%3DNWGpKyV4&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 本地近期接连发生网络安全事故，多家机构的客户个人资料外泄。数码发展及新闻部兼保健卫生部高级政务部长陈杰豪指出，骗子可能利用外泄的个人资料，让诈骗手法更具说服力。
 
@@ -288,7 +340,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/22/screenshot_2026-11-22_064049.png?w=1200&ssl=1&quality=75" alt="美国总统特朗普。（图：路透社）"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2Fscreenshot_2026-11-22_064049.png%3Fitok%3DZ3iarZZe&q=75" alt="美国总统特朗普。（图：路透社）"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
 
 美国总统特朗普警告，如果美国和韩国无法就解决美国对韩国的贸易逆差问题达成协议，美国将从韩国撤军。
 
@@ -318,7 +370,7 @@ CNN称，美军运输机飞抵关塔那摩湾基地次数近几周增至近三�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/18/2026-05-14t172654z_162330770_rc229lauheir_rtrmadp_3_cuba-crisis-blackouts.jpg?w=1200&ssl=1&quality=75" alt="古巴。（图：路透社）"></div><p align="center"><em>古巴。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F18%2F2026-05-14t172654z_162330770_rc229lauheir_rtrmadp_3_cuba-crisis-blackouts.jpg%3Fitok%3DLkrbP-Dy&q=75" alt="古巴。（图：路透社）"></div><p align="center"><em>古巴。（图：路透社）</em></p>
 
 据报道，美国军方高层正在为美国可能对古巴采取军事行动制定方案，但行动的目标和时间仍不明确。
 
@@ -333,8 +385,6 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 特朗普政府过去一年不断加大对古巴的经济和能源制裁力度，也多次提出采取军事行动的可能性，试图迫使古巴政府作出改变。
 
 古巴国民议会前天（17日）发表声明，誓言一旦美国发动军事行动，古巴将全力反击。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：美国军方、古巴、军事行动、Cuba
 
@@ -354,7 +404,7 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012.png?w=1200&ssl=1&quality=75" alt="日本北海道东部外海发生地震.（图：共同网）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012.png%3Fitok%3D2SwSnkNd&q=75" alt="日本北海道东部外海发生地震.（图：共同网）"></div>
 
 日本北海道东部外海发生地震.（图：共同网）
 
@@ -392,7 +442,7 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/63736.PNG?w=1200&ssl=1&quality=75" alt="资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis"></div><p align="center"><em>资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F63736.PNG%3Fitok%3D5YaDOULP&q=75" alt="资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis"></div><p align="center"><em>资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis</em></p>
 
 资料照片：美国总统特朗普和朝鲜领袖金正恩
 
@@ -412,36 +462,6 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 
 ---
-### 美国将全球47个实体列入出口管制名单 包括超速国际印尼分公司
-
-*2026-12-19 08:08｜8world*
-
-摘要：美国商务部把全球47个实体列入出口管制名单，包括超速国际Megaspeed印尼分公司。
-
-这些实体来自多地，被指涉及或可能涉及把先进计算产品转供给美方关注的终端用户或用途，风险相当高。
-
-超速国际此前因涉嫌转运英伟达晶片到中国大陆，其新加坡总部及马来西亚、泰国分公司已被列入名单。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/11/t4iycqsoivldjjeylmbvdy2sbu-ezgif.com-avif-to-png-converter.png?w=1200&ssl=1&quality=75" alt="美国商务部。（图：路透社）"></div><p align="center"><em>美国商务部。（图：路透社）</em></p>
-
-美国商务部将全球47个实体列入出口管制名单，包括卷入晶片巨头英伟达风波的云端计算服务供应商超速国际Megaspeed的印度尼西亚分公司。
-
-《法新社》报道，美国商务部表示，这些实体来自巴西、中国大陆、法国、日本、马来西亚、巴基斯坦、新加坡、韩国、台湾、泰国和阿拉伯联合酋长国。它们涉及或可能涉及将先进计算产品转供给美方关注的终端用户，或用于美方关注的用途，风险相当高。
-
-较早前，超速国际因涉嫌将英伟达晶片转运到中国大陆，美国已将这家公司的新加坡总部、马来西亚和泰国分公司列入出口管制名单。
-
-美国商务部长卢特尼克前天（17日）就英伟达风波到国会作证时，受到多名参议员的严厉批评。
-
-卢特尼克也透露，被部分美国官员指控为中国从事间谍活动的超速国际前高管黄乐（Alice Huang）很快就会被提控。不过，美国司法部长布兰奇表示，他并不知情。
-
-標籤：美国商务部、出口管制、英伟达、超速国际、Megaspeed
-
-
----
 ### 骗子假扮买家盗取BTS演唱会门票 至少五人受骗损失5000元
 
 *2026-12-19 07:54｜8world*
@@ -456,7 +476,7 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/scammers%20bts%20concert%20tickets.jpg?w=1200&ssl=1&quality=75" alt="骗子利用视频通话的屏幕共享功能，盗取防弹少年团演唱会门票。（图：新加坡警察部队）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscammers%2520bts%2520concert%2520tickets.jpg%3Fitok%3DCtaAcXKD&q=75" alt="骗子利用视频通话的屏幕共享功能，盗取防弹少年团演唱会门票。（图：新加坡警察部队）"></div>
 
 骗子利用视频通话的屏幕共享功能，盗取防弹少年团演唱会门票。（图：新加坡警察部队）
 
@@ -467,6 +487,10 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 受害者在过程中泄露了Ticketmaster账户的登录资料，让骗子得以擅自登入他们的账户，并将门票转到其他账户。
 
 警方再次提醒公众，使用屏幕共享功能时，不要输入密码或验证码。根据Ticketmaster的条款和条件，防弹少年团演唱会的门票不得转售。持有转售门票的人将被拒绝入场，也无法获得退款。
+
+骗子利用屏幕共享功能 盗取BTS演唱会门票
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscamshield_bts_concert_tickets.png%3Fitok%3D2nx8XI9I&q=75" alt="骗子利用屏幕共享功能 盗取BTS演唱会门票"></div>
 
 標籤：警方、新加坡警察部队、防弹少年团、BTS、ticketmaster
 
@@ -486,7 +510,7 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/937799132_1623431393148818_5270156726800205620_n.jpg?w=1200&ssl=1&quality=75" alt="少年旅过去两天在Facebook发文，表示目前仍需要更多人手，以确保食品礼包能及时送到有需要的家庭手中。（图：Facebook/The Boys' Brigade Share-a-Gift）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F937799132_1623431393148818_5270156726800205620_n.jpg%3Fitok%3D_6CsgZdv&q=75" alt="少年旅过去两天在Facebook发文，表示目前仍需要更多人手，以确保食品礼包能及时送到有需要的家庭手中。（图：Facebook/The Boys' Brigade Share-a-Gift）"></div>
 
 少年旅过去两天在Facebook发文，表示目前仍需要更多人手，以确保食品礼包能及时送到有需要的家庭手中。（图：Facebook/The Boys' Brigade Share-a-Gift）
 
@@ -516,7 +540,7 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/car_on_fire.jpeg?w=1200&ssl=1&quality=75" alt="一辆汽车在快速公路上起火燃烧。（图：fb/Farizatul Firdaus）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcar_on_fire.jpeg%3Fitok%3DOvO7260d&q=75" alt="一辆汽车在快速公路上起火燃烧。（图：fb/Farizatul Firdaus）"></div>
 
 一辆汽车在快速公路上起火燃烧。（图：fb/Farizatul Firdaus）
 
@@ -540,7 +564,7 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/e0c16490-a11f-4161-be3f-5f27ab87fc12.jpg?w=1200&ssl=1&quality=75" alt="兀兰关卡周五深夜的出境交通依然拥堵。（图：Checkpoint.sg手机应用程序）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fe0c16490-a11f-4161-be3f-5f27ab87fc12.jpg%3Fitok%3DPcdAn9E2&q=75" alt="兀兰关卡周五深夜的出境交通依然拥堵。（图：Checkpoint.sg手机应用程序）"></div>
 
 兀兰关卡周五深夜的出境交通依然拥堵。（图：Checkpoint.sg手机应用程序）
 
@@ -548,7 +572,7 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 圣诞节和元旦假期 兀兰和大士关卡料持续拥堵
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/05/screenshot-2026-11-05-163724.png?w=1200&ssl=1&quality=75" alt="圣诞节和元旦假期 兀兰和大士关卡料持续拥堵"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2Fscreenshot-2026-11-05-163724.png%3Fitok%3DezbklNG4&q=75" alt="圣诞节和元旦假期 兀兰和大士关卡料持续拥堵"></div>
 
 標籤：兀兰关卡、大士关卡、通关时间、ica、Checkpoint
 
@@ -586,8 +610,6 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 警方表示，33岁的男轿车司机正在协助调查，调查工作仍在进行中。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
-
 標籤：BKE、woodlands、accident、武吉知马快速公路、车祸、送院
 
 
@@ -595,12 +617,6 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 ### 遇骗子就施“闪身步” 移民局借魔性舞步教公众防诈骗
 
 *2026-12-18 22:57｜8world*
-
-摘要：[x] 简体 繁体
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fwhatsapp_image_2026-12-18_at_11.03.47_pm.jpeg%3Fitok%3DL2qfZpAi&q=75" alt="移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民与关卡局）"></div>
 
@@ -621,8 +637,6 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 当局也强调，绝不会通过电话或信息，要求公众转账或提供银行户口资料。
 
 公众如果对所接获的信息是否涉及诈骗存有疑问，也可拨打ScamShield求助热线1799。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：移民与关卡局、Immigration & Checkpoints Authority
 
@@ -658,8 +672,6 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 院方同时也会加强慈怀疗护方面的专业能力。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
-
 標籤：疗养院、nursing home、失智症、dementia、众圣之家、all saints home、王乙康、Ong Ye Kung
 
 
@@ -678,7 +690,7 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/Screenshot%202026-12-18%20231121.png?w=1200&ssl=1&quality=75" alt="新捷运的女巴士车长被乘客袭击。（图：全国职工总会）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2FScreenshot%25202026-12-18%2520231121.png%3Fitok%3DyTaKEiCu&q=75" alt="新捷运的女巴士车长被乘客袭击。（图：全国职工总会）"></div>
 
 新捷运的女巴士车长被乘客袭击。（图：全国职工总会）
 
@@ -708,6 +720,10 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 警方答复《8视界新闻网》询问时也说，他们在星期三（16日）晚上11点30分左右接获通报，指兴都路（Hindoo Road）一带发生事故。 一名47岁男子在《精神健康法令》下被拘留，并因涉嫌蓄意伤人协助调查。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Ffemale_bus_captain_assaulted.png%3Fitok%3DrcGIVzUK&q=75" alt="女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责"></div><p align="center"><em>女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3DftMPXWV7&q=75" alt="女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
+
 標籤：新捷运、SBS、巴士车长、bus driver
 
 
@@ -728,7 +744,7 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_221411.png?w=1200&ssl=1&quality=75" alt="明才园位于武吉知马一带。（图：谷歌地图）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_221411.png%3Fitok%3D2TNHcrRL&q=75" alt="明才园位于武吉知马一带。（图：谷歌地图）"></div>
 
 明才园位于武吉知马一带。（图：谷歌地图）
 
@@ -755,8 +771,6 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 也是荷兰-武吉知马集选区议员的外交部兼内政部第二部长沈颖，也针对事件在社交媒体Facebook发文，提醒屋主保持警惕。
 
 她傍晚同义工、警员及人民协会工作人员走访明才园一带，并向屋主讲解破门行窃的风险及防范措施。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：破门行窃、housebreaking、明才园、Binjai Park、新加坡警察部队、singapore police force
 
@@ -800,8 +814,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 一名 52 岁邻居说，案发当晚凌晨约 1 点，曾先后听见两声尖叫，相隔约两三分钟。当时他曾外出查看，但未发现异常便以为自己听错，如今怀疑尖叫声可能与命案有关。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
-
 標籤：谋杀、murder、虐杀、勒颈、砸破头、strangled、hit in the head、death、少女、20岁
 
 
@@ -832,8 +844,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 除了国内政治局势，菲律宾的政治变化也受到美国及中国关注，尤其是马尼拉在南中国海问题上的立场。 菲律宾宪法规定，总统只能担任一届即六年任期。报道指出，小马可斯可能希望下一任总统是政治盟友，以避免自己日后遭到政治报复。 杜特尔特执政期间，菲律宾外交政策倾向中国。不过，小马可斯2022年上台后，政府对中国在争议海域的主张采取更强硬立场，同时加强与美国及其盟友的防务关系；美国与菲律宾是共同防御条约伙伴。 这项外交路线也影响菲律宾民众对中国的看法。近年来，菲律宾民众对中国的不信任日益加深，但这种情绪并未削弱杜特尔特家族在部分民众中的支持度。 孔特雷拉斯指出，民调一再显示菲律宾民众不信任中国，但在评估政治候选人时，外交立场未必是他们考虑的主要因素。 他说，菲律宾选民投票时往往更看重政治人物本身，而非政策议题。 贝莱诺则认为，菲律宾在美国与中国之间反复调整外交立场，导致政策缺乏延续性，部分发展计划被搁置，国家发展及外交政策也因此缺乏明确方向。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
-
 標籤：杜特尔特、莎拉、Sara Duterte、菲律宾、政局、一文看懂
 
 
@@ -849,8 +859,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 地震没有引发海啸，当局也没有接到人命伤亡或建筑物损毁的报告。
 
 印尼气象、气候和地球物理局表示，地震发生在雅加达时间下午2点06分，也就是新加坡时间下午3点06分，震中位于东努沙登加拉省外海，震源深度为104公里。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：地震、earthquake、峇厘岛
 
@@ -875,8 +883,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 马国当局检测到部分网络攻击源于乌克兰。（图：星报）
 
 马来西亚首相安华说，马国银行和金融机构、政府机构及私人企业每个月面对数万次网络攻击，这些攻击的来源地包括乌克兰。马国《星报》报道，安华今天（18日）在雪州一座回教徒完成祷告后，透露上述消息。他说，美国、欧洲多国以及新加坡近期也成为网络攻击的目标，但要追查这些攻击的真正来源并不容易。他表示，国家安全理事会早前已召集内政部、武装部队、军方网络安全部门及国家网络安全局等单位开会，商讨加强网络防御。安华透露，银行、金融机构、政府部门及私人企业每个月都面对数以万计的网络攻击，但大部分都被拦截。虽然不能排除数据外泄的可能性，但整体情况仍受到控制。他提醒民众提高警惕，勿轻信冒用国家领袖姓名或照片的诈骗信息，尤其在人工智能及社交媒体技术日益普及的情况下，更应先核实消息真伪。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：网络攻击、cyberattack、乌克兰、欧洲、美国、新加坡、马来西亚
 
@@ -903,8 +909,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 马来西亚基建与建筑集团金务大（Gamuda）证实，日前在轻快铁（LRT）列车上 触摸男乘客大腿的男子 ，是公司旗下一名有特殊需要的员工。 金务大集团企业通讯部回复《8视界新闻网》询问时说，公司知悉网上流传的相关视频，并确认视频中的男子是旗下一名有特殊需要的员工。
 
 公司也转达男子家属的回应。家属表示，尽管男子有“神经多样性“（neurodivergence）的问题，但这并不能成为有关行为的理由，并为事件向受影响的乘客及所有因此感到不安的人士致以诚挚歉意。 金务大说，公司得知事件后，已与男子家属保持联系。公司接下来将会密切监督男子，并安排专业评估、辅导及行为支援。 作为雇主，公司非常重视工作场所安全，并会提供内部支援，确保妥善处理此事。 网上日前流传一段视频，马国一名男子在轻快铁列车上不断触摸邻座男乘客的腿部，甚至捏对方的大腿，被触碰的男子随后起身，换到其他座位。 视频曝光后引起热议，有网民指涉事男子疑似曾多次在轻快铁列车上骚扰其他乘客。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：Gamuda、金务大、特需员工、摸大腿、轻快铁、吉隆坡
 
@@ -937,8 +941,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 有意使用这项服务的旅客，可提前下载MyNIISe应用程序，并完成账户注册。
 
 马国早前已在主要航空和陆路关卡推行二维码通关，如今进一步扩大到海路关卡。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：MyNIISe、二维码、通关、QR Code
 
@@ -974,8 +976,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 为防止更多泰国公民被招募参与战争，泰国多个政府部门已采取措施，包括关闭有关招募网站，并将对涉事中介采取法律行动。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
-
 標籤：泰国公民、俄罗斯军队、俄乌战争、诱骗
 
 
@@ -1007,8 +1007,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 事后，母子一家据称持续接到骚扰电话，妇女甚至接获自称是警方D7组人员的来电，要求她撤销报案。
 
 旺沙玛朱警区主任安纳斯助理总监证实，警方已逮捕四名嫌犯，并援引刑事法典第条文（蓄意伤人）及第条文（刑事恐吓）调查，另有涉案者仍在追查中。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：殴打、beaten up、夜店、娱乐场所、围殴、抢走
 
@@ -1043,8 +1041,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 巫统星期二（15日）召开最高理事会会议后，引发外界揣测巫统可能撤回对安华政府的支持。不过，莫哈末哈山否认会议讨论此事。
 
 近期确实有人企图推翻政府，但因没有获得多数议员支持，最终没有得逞。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：UMNO、巫统、团结政府
 
@@ -1087,8 +1083,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 她透露，大儿子从幼儿园开始学习华语，两个女儿也在学习华语。
 
 帖文引起不少网民关注，纷纷称赞男童不仅能听懂当地人的华语，还能在年纪小小的时候自信地与陌生人交流，令人欣慰。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：马来西亚、马来人、男童、Chengdu、出国旅游
 
@@ -1168,9 +1162,37 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 securities trading accounts
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
-
 標籤：投资交易、securities trading accounts、投资理财、泰国
+
+
+---
+### 美国将全球47个实体列入出口管制名单 包括超速国际印尼分公司
+
+*2026-12-19 08:08｜8world*
+
+摘要：美国商务部把全球47个实体列入出口管制名单，包括超速国际Megaspeed印尼分公司。
+
+这些实体来自多地，被指涉及或可能涉及把先进计算产品转供给美方关注的终端用户或用途，风险相当高。
+
+超速国际此前因涉嫌转运英伟达晶片到中国大陆，其新加坡总部及马来西亚、泰国分公司已被列入名单。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F11%2Ft4iycqsoivldjjeylmbvdy2sbu-ezgif.com-avif-to-png-converter.png%3Fitok%3DDVaKAFGn&q=75" alt="美国商务部。（图：路透社）"></div><p align="center"><em>美国商务部。（图：路透社）</em></p>
+
+美国商务部将全球47个实体列入出口管制名单，包括卷入晶片巨头英伟达风波的云端计算服务供应商超速国际Megaspeed的印度尼西亚分公司。
+
+《法新社》报道，美国商务部表示，这些实体来自巴西、中国大陆、法国、日本、马来西亚、巴基斯坦、新加坡、韩国、台湾、泰国和阿拉伯联合酋长国。它们涉及或可能涉及将先进计算产品转供给美方关注的终端用户，或用于美方关注的用途，风险相当高。
+
+较早前，超速国际因涉嫌将英伟达晶片转运到中国大陆，美国已将这家公司的新加坡总部、马来西亚和泰国分公司列入出口管制名单。
+
+美国商务部长卢特尼克前天（17日）就英伟达风波到国会作证时，受到多名参议员的严厉批评。
+
+卢特尼克也透露，被部分美国官员指控为中国从事间谍活动的超速国际前高管黄乐（Alice Huang）很快就会被提控。不过，美国司法部长布兰奇表示，他并不知情。
+
+標籤：美国商务部、出口管制、英伟达、超速国际、Megaspeed
 
 
 ---
@@ -1188,7 +1210,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/Screenshot%202026-12-05%20073011_0.png?w=1200&ssl=1&quality=75" alt="以色列军队。（图：美联社）"></div><p align="center"><em>以色列军队。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2FScreenshot%25202026-12-05%2520073011_0.png%3Fitok%3DZd0n3QTw&q=75" alt="以色列军队。（图：美联社）"></div><p align="center"><em>以色列军队。（图：美联社）</em></p>
 
 以色列新任总理艾森科特表示，以军将在卡萨地带驻扎很长一段时间，因为持续超过三年的战事，至今仍未达到瓦解巴勒斯坦武装组织哈马斯的目标。
 
@@ -1199,8 +1221,6 @@ securities trading accounts
 对此，艾森科特重申，要在18个月内彻底瓦解哈马斯的能力，并强调绝不妥协。
 
 另一方面，卡萨民防部门说，以军昨天（18日）在卡萨市东部发动袭击，造成两名儿童死亡，多人受伤。以军则表示，袭击是为了消除可疑人员构成的威胁。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：以巴冲突、以色列、巴勒斯坦、哈马斯、Israel、Palestinian、Hamas
 
@@ -1220,7 +1240,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/Screenshot%202026-12-05%20073011.png?w=1200&ssl=1&quality=75" alt="大批民众出席梁杰财的葬礼。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2FScreenshot%25202026-12-05%2520073011.png%3Fitok%3Dh8orwUKB&q=75" alt="大批民众出席梁杰财的葬礼。（图：法新社）"></div>
 
 大批民众出席梁杰财的葬礼。（图：法新社）
 
@@ -1236,77 +1256,7 @@ securities trading accounts
 
 Chinese chef subway murder
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
-
 標籤：华裔厨师遇袭、Chinese chef subway murder、梁杰财、Jacky Liang Jie Cai、地铁袭击、Subway Attack
-
-
----
-### 俄指乌军无人机袭击连接克里米亚大桥 铁路交通中断数小时现已恢复
-
-*2026-12-19 07:26｜8world*
-
-俄罗斯指乌克兰再次出动无人机，袭击连接俄罗斯和克里米亚半岛的大桥。《法新社》报道，袭击导致大桥的铁路交通中断数小时，目前已经恢复。大桥受损程度不明，乌克兰方面也还未承认发动袭击。这座全长19公里的公路和铁路两用大桥，上个月遭到袭击后，公路交通至今仍未恢复。这座大桥被视为俄罗斯总统普京对黑海半岛统治的象征。另一方面，《路透社》报道，克里米亚半岛以及乌克兰南部赫尔松（Kherson）和扎波罗热（Zaporizhzhia）的俄控地区也发生停电事故。当地官员说，事故源头在这些地区以外，抢修工作正在进行。与此同时，针对俄乌双方即将落实由美国斡旋达成的三次节日短暂停火协议，乌克兰总统泽连斯基表示，只要俄罗斯也有意愿，这些短暂停火仍有望促成持久停火。较早前，双方同意在圣诞节、元旦和明年1月的东正教圣诞节期间停火。
-
-摘要：俄罗斯称乌克兰再次以无人机袭击连接俄罗斯与克里米亚的大桥。
-
-袭击导致大桥铁路交通中断数小时后恢复；受损程度不明，乌克兰未承认发动袭击。
-
-泽连斯基说，只要俄罗斯有意愿，美方斡旋的三次节日短暂停火仍有望促成持久停火。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073011.png?w=1200&ssl=1&quality=75" alt="连接俄罗斯和克里米亚半岛的大桥。（图：路透社）"></div>
-
-连接俄罗斯和克里米亚半岛的大桥。（图：路透社）
-
-俄罗斯指乌克兰再次出动无人机，袭击连接俄罗斯和克里米亚半岛的大桥。
-
-《法新社》报道，袭击导致大桥的铁路交通中断数小时，目前已经恢复。大桥受损程度不明，乌克兰方面也还未承认发动袭击。
-
-这座全长19公里的公路和铁路两用大桥，上个月遭到袭击后，公路交通至今仍未恢复。
-
-这座大桥被视为俄罗斯总统普京对黑海半岛统治的象征。
-
-另一方面，《路透社》报道，克里米亚半岛以及乌克兰南部赫尔松（Kherson）和扎波罗热（Zaporizhzhia）的俄控地区也发生停电事故。当地官员说，事故源头在这些地区以外，抢修工作正在进行。
-
-与此同时，针对俄乌双方即将落实由美国斡旋达成的三次节日短暂停火协议，乌克兰总统泽连斯基表示，只要俄罗斯也有意愿，这些短暂停火仍有望促成持久停火。
-
-较早前，双方同意在圣诞节、元旦和明年1月的东正教圣诞节期间停火。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
-
-標籤：乌克兰危机、乌克兰、俄罗斯、Ukraine、Russia、克里米亚半岛、无人机
-
-
----
-### 拒接待外国食客惹议 日本餐馆店主发帖称收死亡恐吓
-
-*2026-12-18 23:43｜8world*
-
-摘要：日本熊本市一名螃蟹料理餐馆店主称收到死亡恐吓；他此前因表示拒绝接待部分外国游客引发争议。
-
-店主18日在Instagram公开恐吓留言截图，称自己非常害怕，甚至不敢待在家里。
-
-网民促他报警；但目前无法确认他是否已报警，也无法单凭截图证实威胁者身份和动机。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1812japan.jpeg%3Fitok%3DYnIgoko7&q=75" alt="店主在社媒发文称接到死亡恐吓。（图：Instagram/ @matsuba60）"></div>
-
-店主在社媒发文称接到死亡恐吓。（图：Instagram/ @matsuba60）
-
-近期因表示拒绝接待部分外国游客而引发争议的日本熊本市螃蟹料理餐馆店主，在社媒发帖称收到死亡恐吓，并表示对方扬言要杀害他。
-
-他在帖中以日文说自己因此感到害怕，并且向警方求助。店主星期五（18日）在Instagram帖文中附上截图，截图中显示一名网民留言写道：“死亡，就是你将收到的圣诞礼物。”另一则留言则恐吓说：“要是让我知道你住在哪里，我就杀了你。”店主发文称，自己非常害怕，甚至不敢待在家里。
-
-相关帖文引起网民关注，有人认为有关威胁已经超出言论争议的底线，劝他立即报警。然而，根据店主公开的帖文及截图，目前无法确认他是否已报警，也无法单凭截图证实威者的身份和动机。
-
-標籤：熊本市、拒绝招待、死亡恐吓、报警、Kumamoto
 
 
 ---
@@ -1321,8 +1271,6 @@ Chinese chef subway murder
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。 路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。 当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。
 
 乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。 另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。 当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。 据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。 根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。 中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。 世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。 不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：中东呼吸综合征、MERS、新疆、死亡
 
@@ -1355,8 +1303,6 @@ Chinese chef subway murder
 不过贸易增长还未带动海南经济结构出现根本性转变。今年首九个月，海南经济仅增长1.2%。
 
 经济学家指出，房地产投资和消费疲弱，仍是拖累当地经济的主要因素。未来五年海南力争实现经济年均增长超过6%，并在2035年成为中国对外开放的标杆。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：中国海南、免税、free trade、经济转型
 
@@ -1400,8 +1346,6 @@ Chinese chef subway murder
 
 这起事件引起不少网民批评男子行为失礼，表示“好丢人”“搭飞机最害怕遇到这种人”。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
-
 標籤：香港快运航空、闹事、付费、廉价航空
 
 
@@ -1433,8 +1377,6 @@ Chinese chef subway murder
 鸿海表示，因这起案件已进入司法程序，现阶段不便进一步说明，但目前营运一切正常，并未受此事件影响。
 
 据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币万元（约万新元）。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：台湾、Taiwan、鸿海集团、鸿佰科技、英伟达、晶片、中国、China、香港、Hong Kong
 
@@ -1492,8 +1434,6 @@ Chinese chef subway murder
 
 目前，武汉儿童医院的专科护理团队也通过远程指导，为当地医护人员提供技术支援，持续跟进男婴的康复情况。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
-
 標籤：中国、wuhan、早产儿、先天性疾病、手术
 
 
@@ -1530,8 +1470,6 @@ Chinese chef subway murder
 
 香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
-
 標籤：个资外泄、personal information、information leaking、网络攻击、香港
 
 
@@ -1557,8 +1495,6 @@ Chinese chef subway murder
 华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
 
 外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：华春莹、新闻发言人、外交部、中国
 
@@ -1640,8 +1576,6 @@ Chinese chef subway murder
 
 她坦言，三姐妹过去过于关注自己的生活和家庭，忽略了母亲的处境。她们不禁反思，如果当年能更坚决地劝母亲转行，并为她提供更稳定的经济支持，这场悲剧是否就有可能避免。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
-
 標籤：性工作、卖淫、勒毙、单亲妈妈、中国
 
 
@@ -1679,8 +1613,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 检方指，广州华多通过上述方式控制欢聚集团，再通过新加坡的 JOYY 公司辗转投资 6 家公司，最终由注册在英属维京群岛的 TF 公司入主 SHOPLINE 。
 
 检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：台湾、Taiwan、起诉、中国、china investor
 
@@ -1722,8 +1654,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
-
 標籤：河北、中国、China、Hebei
 
 
@@ -1753,8 +1683,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 另外，黄金交易所正研究如何以更低成本、更短时间，将黄金运往中国大陆提炼和提纯，再运回香港出售。
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：黄金、Gold、Hong Kong、香港
 
@@ -1804,8 +1732,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
-
 標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
 
@@ -1824,7 +1750,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/12/istock-1451753827.jpg?w=1200&ssl=1&quality=75" alt="美国华尔街。（图：iStock）"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F12%2Fistock-1451753827.jpg%3Fitok%3DRdx8DXjF&q=75" alt="美国华尔街。（图：iStock）"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
 
 美国华尔街股市在非必需消费品类股领涨的带动下，连续第三个交易日上扬，但美光科技（Micron）股价下跌，抑制了半导体类股的涨幅。
 
@@ -1833,8 +1759,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 美光科技在星期四（17日）闭市后公布的季度业绩虽然好过市场预期，但公司警告，美国出口管制措施、中国市场需求疲弱以及数据中心监管措施收紧，都可能影响晶片需求。
 
 这导致公司股价昨天闭市下跌6.2%，费城半导体指数只微升0.1%，远低于前两个交易日累计的15.2%涨幅。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：华尔街股市
 
@@ -1879,7 +1803,5 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 华侨银行表示，绝大部分数据中心相关风险敞口涉及美国超大规模云服务供应商。星展银行则预计，正在筹备的融资项目不会受到显著影响。
 
 不过，摩根大通认为，随着股息收益率提高，风险与回报的关系也变得更具吸引力，这轮抛售带来了投资机会。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797613816-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：星展银行、DBS、大华银行、UOB、华侨银行、OCBC、市值蒸发

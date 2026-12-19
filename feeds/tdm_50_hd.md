@@ -2,13 +2,45 @@
 
 *2026-12-19 08:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4be664507eb81c9d19085186d3a33c89.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4be664507eb81c9d19085186d3a33c89.jpg&q=75"></div>
 
 (澳門電台消息) 黃色低溫提示現正生效，氣象局預料未來數日持續寒冷，呼籲市民適當添衣，注意保暖。
 
 氣象局稱，位於廣東的冷鋒逐漸向南移動，本澳今日 (19日) 日間雨勢頻密，氣溫顯著下降，今晚降至最低約 11℃，明日回歸紀念日將受冬季季風影響，天氣寒冷，早上氣溫進一步降至 8℃左右，天色明顯好轉。展望下週中期氣溫略為回升，雲量逐漸增多。 (何嘉敏 歐婉姍)
 
 音頻: 氣象局氣象高級技術員勞美明講述天氣
+
+
+---
+### 內地澳門跨境支付通1分鐘到賬 料明年中擴至港元
+
+*2026-12-19 10:01｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F146c79fb08e465e25bbe36eeee9d30a4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feb0307793d419329578c71b96e41a220.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff859ee7c3e738dfb993b0151b54aac7c.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7a8b357d35a0ac39550b5da720f38670.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5d1fdd796af2c6444fe41364127b0cbf.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F47490feac4a5b50124fd5af3de2b0ebd.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4f8b9f70cad11a8f9838ad753c4fd714.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7889610bc9159dcf90b6cd33fcf3cf08.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd61873b281221d7c99e7687c8fd2f36a.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F42fc1106dd7e68a3bc86718bd9e59115.jpg&q=75"></div>
+
+(澳門電台消息) 內地與澳門快速支付系統“跨境支付通”週一(14日)推出，實現兩地居民實時跨境匯款。金融管理局稱，截至週五( 18日)下午 5時，“跨境支付通”完成約 1.1萬筆交易，涉及約 2,500萬等值澳門元。
+
+金管局金融基建及資訊科技廳總監黎光暉表示，服務涵蓋“個人對個人”轉賬及試點“個人對企業/機構”繳費等服務，現階段開通澳門元及人民幣服務，實現資金 1分鐘內到賬，打破過往需 1至 3個工作日的限制。局方將監察使用情況，適時評估擴大額度，同時正測試在內地和澳門之間，增加支持以港元發起和接收的跨境轉賬，期望 2027年年中推出，完善三幣並行支付體系。
+
+黎光暉稱，“跨境支付通”屬實時到賬，轉錯賬無法撤回，須聯絡銀行跟進。他又特別提醒，由於兩地系統需嚴格核對收款人及付款人資料以確保資金安全，為避免名字繁簡體轉換不一致及外籍人士需求，系統採用外文姓名和英文地址核驗，市民若轉賬失敗，建議核對及更新銀行預留的英文姓名及地址。 (郭錦冰 雷翠雲)
 
 
 ---
@@ -28,13 +60,63 @@
 
 
 ---
+### 交局：按進度分階段落實輕軌轉乘優惠
+
+*2026-12-19 09:45｜澳廣視 TDM（澳門廣播電視）*
+
+交通事務局表示與輕軌公司會按系統對接及測試進度，分階段落實轉乘優惠計劃的具體票務規則及實施時間表等安排。
+
+交通事務局回覆議員李良汪書面質詢時指新巴士合同已明確要求巴士公司建立營運及票務資料收集系統，為日後落實轉乘優惠提供數據基礎，隨著新巴士合同生效及輕軌新閘機投入使用，交通事務局與輕軌公司會按系統對接及測試進度，分階段落實轉乘優惠計劃的具體票務規則及實施時間表等安排。當局亦要求兩間巴士公司配合擴充視障助乘系統的覆蓋度，目標於2028年內延伸至所有巴士路線。
+
+當局又引述金融管理局表示“聚易用+”乘車碼支付工具已享有等同“澳門通”的車資優惠票價與轉乘優惠，由於學生、長者殘疾卡持有人享有的額外車資補貼涉及資格審核要求，將繼續推動金融機構配合政策，研究將有關車資優惠的方案擴展適用至乘車碼。
+
+
+---
+### 澳門內地“跨境支付通”明年擬增港元幣種
+
+*2026-12-19 09:45｜澳廣視 TDM（澳門廣播電視）*
+
+“跨境支付通”已正式推出，提供澳門與內地之間澳門元及人民幣的雙向即時跨境轉賬，截至周五下午五時約1.1萬筆交易，涉及約2,500萬等值澳門元，金融管理局指措施實現兩地資金，基本一分鐘內到帳，預計明年年中可新增港元作為轉帳幣種。
+
+“跨境支付通”連通本澳“過數易”與內地網上跨行轉帳系統，現階段共有12間澳門銀行及10間內地銀行參與，其中“北向”匯款，即澳門客戶由澳門轉帳至內地，全年無休，24小時運作，每日上限一萬元人民幣，每年累計二十萬元人民幣。至於“南向”匯款，由內地轉帳至澳門，服務時間個人對個人為每日早上7時至晚上11時，每年累計上限為等值五萬美元。
+
+金管局金融基建及資訊科技廳總監黎光暉：“和以往有什麼不同呢？其實主要是速度快了很多，因為以往做一些跨境匯款的話，最快都要大約半天左右，甚至有時可能兩至三天，現在打通了兩邊的系統之後，基本上轉帳可以在一分鐘之內到帳，更加快捷和方便。”
+
+現階段服務支援澳門元及人民幣，當局正進行測試，預計約明年年中可新增港元作為兩地轉帳幣種，相信屆時會有更多銀行加入，系統亦有自動挑選最優惠匯率功能，市民可按需要自行選擇。
+
+當局又特別提醒為避免繁簡體轉換出現誤差及照顧外籍人士需要，系統會以外文姓名及地址作核對。
+
+金管局金融基建及資訊科技廳總監黎光暉：“跨境支付通，我們用外文的姓名和地址來做檢查，如果大家首一兩次轉帳發覺有問題的時候，可以去相關銀行的應用程式或者聯絡相關銀行去檢查究竟你在那間銀行有沒有留正確的外文姓名和地址。”
+
+金管局強調由於資金實時到帳後無法直接退款，若市民不慎轉錯帳，需按現行網上轉帳的既定機制，聯絡銀行協助處理，未來亦會密切留意使用情況，評估是否有條件擴大匯款額度。
+
+而為確保資金安全，金管局亦已將與司警合作的可疑帳戶及電話號碼防詐騙提示，延伸至“跨境支付通”。
+
+
+---
+### 中珠江澳誠信店互認激活消費活力
+
+*2026-12-19 09:44｜澳廣視 TDM（澳門廣播電視）*
+
+中山發布首批50間優質誠信店聯動珠海、江門、澳門推動四地信用互通、灣區統一誠信評價標準落地，讓市民跨城消費更有保障。
+
+在中珠江澳誠信消費合作共建暨優質誠信店發布活動中，中山發布首批50間優質誠信店，覆蓋餐飲、文旅、商超零售、生活服務等重點民生領域，並聯動珠海、江門、澳門啟動四地信用互認。
+
+中山市發展和改革局副局長王學振：“讓誠信經營看得見、有價值、得實惠，激勵廣大商戶自覺守信、規範經營，讓廣大消費者在大灣區跨城、跨境消費更安心、更放心，持續擦亮大灣區放心消費金字招牌。”
+
+珠海市發展和改革局信用建設（財政金融）科職員于冰：“四地共同認可的優質誠信店，實現了灣區標準一地認可，多地共同推薦和互認，實現了大灣區誠信商戶能夠跨區域互通，讓誠信能够更好的在灣區內流通。”
+
+下一步，中山將持續豐富“信用＋消費”應用場景，深化四地常態化協同共建，進一步激活消費活力，優化營商環境，為粵港澳大灣區高質量發展，注入信用動能。
+
+
+---
 ### 朝鮮勞動黨召開九屆三中全會
 
 *2026-12-19 09:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/20b1ee8c1de012d500886a76e54c52d5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F20b1ee8c1de012d500886a76e54c52d5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/198dd670963156d0de42d6c4f6c8d58c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F198dd670963156d0de42d6c4f6c8d58c.jpg&q=75"></div>
 
 (澳門電台消息) 朝鮮領袖金正恩主持勞動黨第九屆中央委員會第三次擴大會議。
 
@@ -46,7 +128,7 @@
 
 *2026-12-19 08:58｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/417ed029abe8aaa4a81c118f640694f7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F417ed029abe8aaa4a81c118f640694f7.jpg&q=75"></div>
 
 (澳門電台消息) 俄羅斯官員表示，克里米亞大橋再遭烏克蘭空襲，橋上交通一度中斷。烏方未有回應。
 
@@ -687,71 +769,3 @@
 澳門學者同盟秘書長鄞益奮認為，五中全會精神對本澳公共行政改革及提升治理效能具重要啟發意義，建議改革應貫穿政治引領、問題導向、守正創新及依規施政 4個原則推進，建立以民為本、廉政高效的服務型政府。當中應將公職人員政治素養作為任用、晉升及培訓的核心尺度，並加快落實跨職程晉升及推進“放管服”改革，理順部門職能、完善跨部門合作機制，善用數據及人工智能升級“一戶通”、重組政務流程，並修改過時法規，提供法治和制度保障。
 
 澳大公共行政碩士課程主任陳建新認同，當局近年重整部門職能的方向，認為行政改革不應停留在“有做事”的思維，關鍵在於市民能否親身感受成效，建議檢視服務承諾及滿意度調查等既有工作的整合，他亦期望電子平台的作用大於單純便民，更應從被動等待申請轉為主動推送服務。 (陳嘉信 雷翠雲)
-
-
----
-### 媽閣塘展出退役巴士講述社區故事
-
-*2026-12-18 17:33｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb21e3382f167efbf6669994e2a2f971e.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F72c87f07c65b1b687e0af48fb5209c11.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9eadc1a3247d10bf5d418aa31889642d.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F156d000b22541400a789c050083ca998.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd414a33d2bfa192d8515eb3b059b4954.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8949f5c1c34804a338aeaa39e74a2774.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc0346ff9e80369f3701ed2ac8c49b5e4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9f46b817edb4a6ad8e8d6fac26f593a6.jpg&q=75"></div>
-
-(澳門電台消息) 街總片區發展中心舉辦展覽，即日 (18日)起在媽閣塘片區展出 1輛已退役的新福利平治 O814巴士，以日常詩意、交匯旅程及城市聲音 3個主題，回顧澳門公共交通的演變，以及巴士與日常生活的密切關係。展期計劃約半年。
-
-中心指導委員會主席陳家良在開幕儀式上稱，片區活化不單是硬件改造，更要注入社區溫度、凝聚社區人氣，展覽透過車長、市民的真實故事及舊照片等，讓退役巴士蛻變成為講述社區故事的記憶空間。他又提到，媽閣塘片區週末將有連串活動，歡迎市民和旅客到片區遊覽消費。
-
-協辦的新福利常務董事曾云強致辭稱，巴士是串聯社區、連繫民生的城市重要動脈，公司將繼續優化巴士路線、升級車輛設備，同時朝綠色低碳、智慧便捷方向推動公交轉型，提升公交服務質素，講好澳門公共交通故事。 (李惠珊 李芬艷)
-
-
----
-### 初中生盜校款 判1年6個月徒刑緩刑3年
-
-*2026-12-18 17:22｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F984ce9e5baa83bf9a1af75e9d8532bf8.jpg&q=75"></div>
-
-(澳門電台消息) 1名男初中生潛入學生辦公室先後盜取合共 32,900元現金，被判加重盜竊罪罪成，判處 1年 6個月徒刑，緩刑 3年，期間須接受社工跟進。
-
-案發於 2022年，涉案學生以不明途徑取得 4張門卡，於非辦公時間潛入已上鎖的教員室及事務處，盜取學校向學生收取的活動費用，不正當據為己有，並收藏於住所內，其後被司警檢獲 3.2萬元現金及 1張門卡。
-
-案件於初級法院裁定罪成，被告不服，向中級法院提起上訴，主張審查證據有明顯錯誤及量刑過重。中級法院合議庭指出，監控錄影及門禁紀錄足以佐證上訴人於非辦公時間進入已上鎖的場所作案；上訴人亦未有如實交代其他門卡下落，守法意識薄弱，原審判處較長緩刑期並附帶社工輔導，亦是必需且適當，過度的寬容不僅無法喚起犯錯者的悔意，反而會導致對方失去約束，難以形成正確的價值觀和遵紀守法的觀念。中級法院最終裁定上訴理由不成立，維持原判。 (李芬艷 雷翠雲)
-
-
----
-### 內地漢涉盜友15萬元手表
-
-*2026-12-18 17:17｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F647dbfde1747348ae769404541846c6a.jpg&q=75"></div>
-
-(澳門電台消息) 內地男子涉嫌盜竊同住男子 1隻價值約 15萬元人民幣的手表，並在皇朝區押店典當變現，案件移送檢察院偵辦。
-
-司警表示，案中 2人結伴來澳賭博，同住中區酒店客房，受害入住翌日睡醒，發現手表失竊，警方接報後在皇朝區截獲嫌疑人，在他身上搜獲 6.4萬元。嫌疑人承認作案，典當手表後已花去當中 1,000元。(陳依琳 林智文)
-
-
----
-### 2男女疑因金錢糾紛報警被揭假結婚
-
-*2026-12-18 17:09｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Febb906a27d656556b0c420fd76e3a797.jpg&q=75"></div>
-
-(澳門電台消息) 治安警揭發假結婚案，拘捕 2名男女。涉案本澳女子懷疑被男方電話恐嚇，報警求助而揭發案件。
-
-治安警稱，涉案女子上月 (11月)報案，聲稱因拒絕簽署內地“丈夫”的申請來澳定居文件，遭對方電話恐嚇。警方調查後發現，2人於 2022年在內地登記結婚，涉案男子因而取得探親簽注，並來澳工作，但雙方婚後甚少來往；2人又協議，涉案男子每月支付 3,000至 4,000元作報酬，累計已支付 18萬元，但上月 (11月)起涉案男子拒絕支付相關費用。
-
-治安警表示，相關人士承認假結婚，案件移送檢察院偵辦。(陳依琳 林智文)

@@ -92,7 +92,7 @@ Northern Territory police wanted the driver of a truck that struck and killed a 
 
 *2026-12-19 00:07｜Chris De Silva, Dean Bilton, and Henry Hanson*
 
-Local boy Travis Head has passed three figures at Adelaide Oval for the fifth Test in a row, with Australia having made a positive start to day three. Follow live.
+Local boy Travis Head passes three figures at Adelaide Oval for the fifth Test in a row but Australia loses both Steve Smith and Cam Green in an absorbing morning session. Follow live.
 
 標籤：Cricket、Sport
 

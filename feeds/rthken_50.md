@@ -1,3 +1,23 @@
+### Man arrested over Yau Ma Tei stabbing
+
+*2026-12-19 10:10*
+
+added by RTHK
+
+Man arrested over Yau Ma Tei stabbing
+
+2026-12-19 HKT 10:10
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882121_1_20261219094751.jpg&q=75" alt="Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK"></div>
+
+Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK
+
+A 62-year-old man has been arrested on suspicion of wounding after allegedly stabbing his flatmate in the early hours of Saturday. Police said they received a report about the incident at around 1 am. Preliminary investigations indicate the two men shared a flat on Pitt Street in Yau Ma Tei and got into a dispute over noise. Officers said a 46-year-old man suffered leg injuries after allegedly being attacked with a 33-centimetre fruit knife. Both the injured man and the suspect were taken to Kwong Wah Hospital.
+
+Edited by Robert Kemp
+
+
+---
 ### Hundreds turn out in New York for Jacky Liang funeral
 
 *2026-12-19 09:07*
@@ -8,7 +28,7 @@ Hundreds turn out in New York for Jacky Liang funeral
 
 2026-12-19 HKT 09:07
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882119_1_20261219090725.jpg?w=800&ssl=1&quality=75" alt="Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882119_1_20261219090725.jpg&q=75" alt="Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters"></div>
 
 Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters
 
@@ -28,7 +48,7 @@ Luigi Mangione sentenced to 35 years in jail
 
 2026-12-19 HKT 08:20
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882117_1_20261219082042.jpg?w=800&ssl=1&quality=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882117_1_20261219082042.jpg&q=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
 
 A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters
 
@@ -48,7 +68,7 @@ US stock markets leap on hopes of higher profits
 
 2026-12-19 HKT 08:15
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882116_1_20261219081512.jpg?w=800&ssl=1&quality=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882116_1_20261219081512.jpg&q=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
 
 Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters
 
@@ -70,7 +90,7 @@ Cuban economy comes under pressure
 
 2026-12-19 HKT 05:36
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882106_1_20261219053642.jpg?w=800&ssl=1&quality=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882106_1_20261219053642.jpg&q=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
 
 Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters
 
@@ -985,21 +1005,3 @@ HK stocks fall as mainland ends mixed on chip hopes
 The Hang Seng Index ended trading down 84 points, or 0.4 percent, at 21,872 in Hong Kong on Thursday. File photo: RTHK
 
 Chinese mainland stocks were largely flat on Thursday as optimism about US-China chip cooperation countered concerns over still-weak domestic fundamentals. In Hong Kong, the benchmark Hang Seng Index ended trading for the day down 84 points, or 0.4 percent, at 21,872 on turnover of HK$150.43 billion. The tech index slipped two points to 3,553 while the China Enterprises Index lost 15 points, or 0.2 percent, to finish at 7,472. On the mainland, the benchmark Shanghai Composite Index ended down six points, or 0.17 percent, at 3,616. The Shenzhen Component Index closed seven points, or 0.07 percent, higher at 10,813 while the ChiNext rose seven points, or 0.31 percent, to 2,366. The combined turnover of the Shanghai and Shenzhen stock markets amounted to 1.35 trillion yuan, down from 1.4 trillion yuan on Wednesday. Shares in the medical device, electronic information and automobile manufacturing sectors gained while those in the ceramics, furniture and textile machinery sectors declined. The CSI AI Index gained 0.9 percent while the info tech index climbed 0.4 percent. The US is willing to sell China less advanced chips, US President Donald Trump said after leaders of the two countries agreed on cooperating on chips and AI for mutual benefit. However, it remains unclear whether they have made progress towards extending their trade truce before its January 10 expiry. In Tokyo, the Nikkei surged up 1,732 points, or 2.99 percent, to 59,765 for its sharpest gain in three weeks on the back of gains such as 8.24 percent for chip-testing equipment maker Advantest, 5.88 percent for chip-making equipment maker, 10.72 percent for memory chip maker Kioxia and 11.23 percent for technology investor SoftBank. The broader Topix advanced 67 points, or 1.8 percent, to 3,815. In Seoul, the Kospi climbed up 113 points, or 2.26 percent, to 5,153, helped by gains of 2.87 percent for chipmaker Samsung Electronics and 4.08 percent for peer SK Hynix. (Agencies)
-
-
----
-### St Paul's reports eClass breach amid Shue Yan hack
-
-*2026-12-17 16:48*
-
-added by RTHK
-
-St Paul's reports eClass breach amid Shue Yan hack
-
-2026-12-17 HKT 16:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881897_1_20261217160316.jpg&q=75" alt="St Paul's Co-educational College says the data of 2,800 people was affected in the eClass breach. File photo: RTHK"></div>
-
-St Paul's Co-educational College says the data of 2,800 people was affected in the eClass breach. File photo: RTHK
-
-The Office of the Privacy Commissioner for Personal Data said on Thursday that the personal data of around 2,800 people at St Paul's Co-educational College was affected in a cyberattack on online school platform eClass. The city’s privacy watchdog said it was informed of the data breach on Wednesday by the school. It said preliminary investigations showed 2,800 people, including students, parents and staff, were affected in the incident. Compromised data might include the individuals’ names, phone numbers, email addresses and content, as well as photos of students, it added. The office said the school had requested eClass provide a report of the incident and an impact assessment, while activating a backup communication mechanism to maintain school operations. eClass has said it expects to resume services on Friday following the cyberattack, which affected around 50 schools in Hong Kong. Meanwhile, Shue Yan University reported yet another cyberattack, this time breaching more than 7,700 accounts in its online form system. The university said the compromised data included the names, email addresses, contact addresses and phone numbers of staff, students, their parents, admission applicants and event participants. The latest breach comes after two cyberattacks on its systems earlier this month.

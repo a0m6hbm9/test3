@@ -228,38 +228,6 @@ Orang ramai yang mempunyai maklumat berkaitan kegiatan dadah diminta menghubungi
 
 
 ---
-### Sarawak tambah zon waktu solat kepada 12 mulai 1 Januari
-
-*2026-12-18 07:48｜更新：2026-12-19 00:16｜Connie Grace*
-
-KUCHING, 18 Dis: Sarawak akan melaksanakan pembahagian 12 zon waktu solat berkuat kuasa 1 Januari 2027, berbanding sembilan zon ketika ini, bagi memastikan ketepatan waktu solat berdasarkan kedudukan geografi dan ketinggian sesuatu kawasan.
-
-Yang Dipertua Majlis Islam Sarawak (MIS), Datuk Misnu Taha berkata, ketetapan itu dibuat susulan keputusan Mesyuarat Jawatankuasa Fatwa Sarawak pada 6 Mei lalu dan Mesyuarat Majlis Islam Sarawak pada 22 September lalu.
-
-“Berdasarkan keputusan Mesyuarat Jawatankuasa Fatwa Sarawak Bilangan 46 pada 6 Mei 2026 dan Mesyuarat Majlis Islam Sarawak Bilangan 2 Tahun 2026 pada 22 September 2026, dimaklumkan bahawa zon waktu solat baharu negeri Sarawak akan berkuat kuasa pada 1 Januari 2027,” katanya ketika mengumumkan pelaksanaan zon waktu solat baharu Sarawak, di sini, hari ini.
-
-Misnu berkata, orang ramai diminta menyemak zon dan jadual waktu solat terkini bagi kawasan masing-masing menerusi laman web rasmi Jabatan Mufti Sarawak.
-
-Pengurusan masjid dan surau di seluruh Sarawak turut diminta menyebarkan maklumat mengenai perubahan itu kepada ahli kariah masing-masing, manakala penerbit bahan bercetak serta penyedia kandungan digital perlu mengemas kini jadual waktu solat selaras dengan ketetapan baharu berkenaan.
-
-Orang ramai yang memerlukan maklumat lanjut boleh menghubungi Bahagian Falak, Jabatan Mufti Sarawak menerusi talian 082-507 155.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-ZONWAKTUSOLATSARAWAK.jpg&q=75"></div>
-
-Sementara itu, Mufti Sarawak, Datu Khalidi Ibrahim berkata, penambahan tiga zon waktu solat itu mengambil kira keluasan geografi Sarawak serta perbezaan ketinggian antara kawasan.
-
-Katanya, zon sedia ada, khususnya zon satu, dua dan tiga, meliputi kawasan terlalu luas sehingga perbezaan waktu antara lokasi paling barat dengan paling timur melebihi had empat minit yang ditetapkan di peringkat kebangsaan.
-
-“Perbezaan waktu di sesetengah kawasan boleh mencecah antara lapan hingga 12 minit. Faktor kedua pula melibatkan altitud atau ketinggian sesuatu tempat, seperti di kawasan Bario dan Ba’kelalan,” katanya.
-
-Beliau berkata, kedua-dua kawasan berkenaan kini diletakkan dalam zon khusus berikutan faktor ketinggian yang turut mempengaruhi pengiraan waktu solat.
-
-Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan perubahan waktu solat di seluruh Sarawak.
-
-“Waktu solat tidak berubah secara keseluruhan. Hanya zon-zon yang terlibat dengan penetapan semula sahaja akan mengalami perubahan waktu solat,” katanya.
-
-
----
 ### 济兴善社周日施医赠药 免费中医义诊惠及社区
 
 *2026-12-18 08:52｜Siaw Yan*

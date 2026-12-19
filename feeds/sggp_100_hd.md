@@ -166,7 +166,7 @@
 
 *2026-12-19 08:10*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/img-9792-3385-9405.jpeg?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏会见柬埔寨驻越南大使索帕拉特。图自越通社"></div><p align="center"><em>越南国会主席陈青敏会见柬埔寨驻越南大使索帕拉特。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fimg-9792-3385-9405.jpeg&q=75" alt="越南国会主席陈青敏会见柬埔寨驻越南大使索帕拉特。图自越通社"></div><p align="center"><em>越南国会主席陈青敏会见柬埔寨驻越南大使索帕拉特。图自越通社</em></p>
 
 据越通社报道，12月18日下午，越南国会主席陈青敏在国会大厦会见了柬埔寨王国驻越南特命全权大使索帕拉特（Touch Sopharat）。
 
@@ -186,13 +186,43 @@
 
 
 ---
+### 越南与爱尔兰分享经济发展经验
+
+*2026-12-19 09:18*
+
+据越通社报道，12月18日下午，值此越南与爱尔兰建交30周年（1996—2026年）之际，胡志明国家政治学院同爱尔兰驻越南大使馆在河内联合举办“越爱关系30年：经济发展经验分享”国际学术研讨会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_19%2Fimg-9079-614-3706.jpeg&q=75" alt="越南党中央委员、胡志明国家政治学院常务副院长黎海平在会上发表讲话。图自越通社"></div><p align="center"><em>越南党中央委员、胡志明国家政治学院常务副院长黎海平在会上发表讲话。图自越通社</em></p>
+
+越南党中央委员、胡志明国家政治学院常务副院长黎海平与爱尔兰驻越大使迪尔德丽·尼·法鲁因（Deirdre Ní Fhallúin）共同主持研讨会。
+
+黎海平常务副院长致开幕辞时强调，越南与爱尔兰虽然地理相隔遥远，但在历史、文化、争取民族独立的斗争传统以及对和平、自主和发展的渴望等方面有着诸多相似之处，为两国友谊、互信与合作奠定了坚实基础。
+
+黎海平常务副院长指出，两国关系正发生质的转变，从发展合作转向共同发展伙伴关系，为双方迈向新的合作框架创造了基础。
+
+迪尔德丽·尼·法鲁因大使提及双方可加强合作的主要领域，包括支持偏远地区少数民族社区、适应气候变化、解决中部各省遗留炸弹地雷和爆炸物问题、粮食体系转型、高等教育、营养和治理等。
+
+胡志明国家政治学院代表在研讨会上围绕打造具有全球竞争力的经济产业、培育本土供应商、高效使用投资支持基金、以成效衡量政策以及爱尔兰在吸引外商直接投资（FDI）和技术转让方面的经验等议题进行讨论。
+
+爱尔兰驻越南大使馆发展合作处处长埃德尔·克里宾（Edel Cribbin）表示，两国关系拥有20年发展合作的坚实基础，爱尔兰将继续秉持团结原则，优先支持排雷工作、适应气候变化以及孕产妇和新生儿健康护理等领域。
+
+黎海平常务副院长发表总结讲话时强调，过去三十年为越爱两国扩大和提升合作水平奠定了牢固基础。
+
+黎海平常务副院长认为，知识、科技和人的发展应成为两国合作的重要支柱；在越南—欧盟关系已提升为全面战略伙伴关系、爱尔兰正担任欧洲联盟理事会轮值主席国的背景下，应充分发挥爱尔兰在越欧关系中的桥梁作用以及越南在爱尔兰—东盟关系中的桥梁作用。
+
+黎海平常务副院长建议胡志明国家政治学院各专业单位完善服务于政策参谋咨询的科研成果，加强同爱尔兰合作伙伴的学术交流与联合研究活动。
+
+標籤：越南、爱尔兰、胡志明国家政治学院、爱尔兰大使馆、建交30周年、经济发展、发展经验、国际研讨会、学术交流、双边关系
+
+
+---
 ### 越南扩大与美国俄勒冈州在半导体和高科技领域的合作
 
 *2026-12-19 08:41*
 
 据越通社报道，12月18日下午，越南工商部副部长梁黄泰在工商部驻地与由美国俄勒冈州众议院经济发展、小企业和贸易委员会主席丹尼尔·阮（Daniel Nguyễn）众议员率领的俄勒冈州贸易促进代表团举行工作会谈。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_19/img-9074-1720-9046.jpeg?w=1200&ssl=1&quality=75" alt="会谈现场。图自工商部"></div><p align="center"><em>会谈现场。图自工商部</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_19%2Fimg-9074-1720-9046.jpeg&q=75" alt="会谈现场。图自工商部"></div><p align="center"><em>会谈现场。图自工商部</em></p>
 
 会见中，梁黄泰副部长强调，越美全面战略伙伴关系正呈现积极发展态势。特别是两国近期签署关于结束《互惠、公平和平衡贸易协定》（ART）内容谈判的联合声明，这是一个重要里程碑，为两国企业界和地方合作注入了新动力并开辟新机遇。
 
@@ -216,13 +246,13 @@
 
 12月18日下午，党中央委员、胡志明市市委副书记、市人委会主席黎国峰主持与41个坊的工作会议，讨论2026年社会经济发展形势、2027年重点任务及解决方案。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_18/2aoborknanf57bogxs2x1qfxdvf6sil44yd9kmam-3204-3562jpg-2630-1719.jpg?w=1200&ssl=1&quality=75" alt="胡志明市人委会主席黎国峰在工作会议上发言。图：越勇"></div><p align="center"><em>胡志明市人委会主席黎国峰在工作会议上发言。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_18%2F2aoborknanf57bogxs2x1qfxdvf6sil44yd9kmam-3204-3562jpg-2630-1719.jpg&q=75" alt="胡志明市人委会主席黎国峰在工作会议上发言。图：越勇"></div><p align="center"><em>胡志明市人委会主席黎国峰在工作会议上发言。图：越勇</em></p>
 
 会上，黎国峰同志要求各部门、机构在12月31日前对地方提出的要求作出回应，并尽快调查和解决各具体项目遇到的障碍。各坊要努力完成2026年剩余任务，为2027年各项任务的实施做好充分准备，并发挥各区优势，为全市整体发展做出贡献。一项尤为重要的任务是落实《2025-2050年胡志明市总体规划及百年远景》。各坊人委会主席必须投入时间认真学习并积极参与规划的实施工作。
 
 各坊还必须从2027年1月起就集中精力拨付公共投资资金；制定具体计划以实现预算收入目标；并果断解决长期停滞的项目。同时，在实施重点项目，特别是地铁线路、环市路和主干线等项目时，应优先落实各坊职责范围内的任务。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_18/2aoborklhjlvpkbg9e5cvpdrbbz5dfaprii0nogi-2237-8854jpg-811-4511.jpg?w=1200&ssl=1&quality=75" alt="2aoborklhjlvpkbg9e5cvpdrbbz5dfaprii0nogi-2237-8854.jpg.jpg"></div><p align="center"><em>2aoborklhjlvpkbg9e5cvpdrbbz5dfaprii0nogi-2237-8854.jpg.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_18%2F2aoborklhjlvpkbg9e5cvpdrbbz5dfaprii0nogi-2237-8854jpg-811-4511.jpg&q=75" alt="2aoborklhjlvpkbg9e5cvpdrbbz5dfaprii0nogi-2237-8854.jpg.jpg"></div><p align="center"><em>2aoborklhjlvpkbg9e5cvpdrbbz5dfaprii0nogi-2237-8854.jpg.jpg</em></p>
 
 新山和坊人委会主席陈明武发表意见。图：越勇
 
@@ -242,7 +272,7 @@
 
 据越通社报道，1946年12月19日，越南全国范围内爆发了抗击法国殖民侵略者的战争，开启了保卫民族独立的长期抗战。奋起保卫祖国的决心背后，不仅有党和政府的意志，还有广大人民群众团结起来的力量。这一力量是在越盟阵线、各救国会以及后来的越南国民联合会（简称越联会）动员、团结和组织爱国力量的过程中逐步形成并得到巩固的。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-tu-khat-vong-doc-lap-hoa-binh-den-khat-vong-phat-trien-9213840-8666-236.jpeg?w=1200&ssl=1&quality=75" alt="1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。"></div><p align="center"><em>1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2F80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-tu-khat-vong-doc-lap-hoa-binh-den-khat-vong-phat-trien-9213840-8666-236.jpeg&q=75" alt="1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。"></div><p align="center"><em>1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。</em></p>
 
 在革命政权尚处于初创阶段、国家面临重重困难的背景下，各阵线组织在扩大全民团结、巩固革命政权的政治和社会基础、动员人民参与国家建设和保卫事业方面发挥了重要作用。
 
@@ -272,38 +302,6 @@
 
 
 ---
-### 越南政府党委召开第三次全体会议
-
-*2026-12-18 19:20*
-
-据越通社报道，12月18日下午，越南党中央政治局委员、政府党委书记、政府总理黎明兴主持召开2025—2030年任期政府党委第三次全体会议。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_18/thu-tuong-le-minh-hung-chu-tri-hoi-nghi-lan-thu-ba-ban-chap-hanh-dang-bo-chinh-phu-nhiem-ky-2025-2030-chieu-18-12-anh-viet-chung-3159-8167jpg-939-4424.jpg?w=1200&ssl=1&quality=75" alt="thu-tuong-le-minh-hung-chu-tri-hoi-nghi-lan-thu-ba-ban-chap-hanh-dang-bo-chinh-phu-nhiem-ky-2025-2030-chieu-18-12-anh-viet-chung-3159-8167.jpg.jpg"></div><p align="center"><em>thu-tuong-le-minh-hung-chu-tri-hoi-nghi-lan-thu-ba-ban-chap-hanh-dang-bo-chinh-phu-nhiem-ky-2025-2030-chieu-18-12-anh-viet-chung-3159-8167.jpg.jpg</em></p>
-
-越南党中央政治局委员、政府党委书记、政府总理黎明兴主持会议。 图：曰忠
-
-会议通过了2026年工作总结、政府党委执行委员会年度领导指导工作及2027年重点任务、党委常务处年度自我检查等报告和会议决议草案，并审议通过2027年工作计划、2026年财务报告及党内检查监督工作报告。此外，会议履行了2025—2030年任期政府党委检查委员会增补委员的选举程序，并责成该委员会选举副主任。
-
-会议指出，2026年世界和地区形势快速复杂演变，对经济社会发展造成多重影响。这是党十四大决议实施的第一年，也是举行第十六届国会和各级人民议会代表选举的一年。在党中央、党中央政治局和书记处领导下，政府党委、政府和政府总理革新领导方式，统筹推进党建、经济社会发展、国防、安全和对外工作。尽管面临超出预期的困难，国家仍在各领域取得重要成果，基本完成既定主要目标。
-
-黎明兴总理要求政府党委各委员根据会议决议制定具体实施方案，重点落实政府2027年《第01号决议》，确保完成经济社会发展计划、国家财政预算及党建工作各项目标。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-1-3871-9941.jpg?w=1200&ssl=1&quality=75" alt="potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-1.jpg"></div><p align="center"><em>potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-1.jpg</em></p>
-
-政府总理黎明兴在会议上发表讲话。 图自越通社
-
-关于2027年重点任务，黎明兴总理要总理求将落实党中央和党中央政治局战略决议纳入各部委、部门和地方工作计划，并针对越南党中央总书记、国家主席苏林提出的战略性和新出现的问题制定切实措施，重点统筹配置资源，保障2027年实现两位数增长；壮大本土企业，促进国内市场发展，完善商品流通体系；大力发展物流业，降低物流成本，支持生产经营和创造可持续就业。
-
-同时，要深入落实第57号决议，释放科学技术、创新和数字化转型的新增长动力；精简中间环节，下放决策权限，强化各部委和地方主要负责人的责任，提高资源使用效率，确保2027年形成具体应用成果，提升治理能力、劳动生产率和经济竞争力。
-
-政府总理强调，要完善体制机制，盘活存量资源，推进行政手续改革，破解生产经营瓶颈，做好潜在风险应对，维护宏观经济稳定。
-
-黎明兴总理指出，政府第01号决议及各部委、部门和地方的工作计划必须具体、周密、具有可操作性，并根据高、中、低不同增长情景，制定相应的经济调控方案。
-
-標籤：越南政府党委第三次全体会议、政府总理、黎明兴、政府第01号决议、党内检查监督工作、国内市场、商品流通暢通、物流业、第57号决议、科学技术创新
-
-
----
 ### 释慧功和尚荣获国家主席授予二等劳动勋章
 
 *2026-12-17 19:06｜更新：2026-12-17 21:47｜仁建*
@@ -324,13 +322,49 @@
 
 
 ---
+### 北部出现严寒天气，中部强降雨，南部持续高温
+
+*2026-12-19 09:30｜福文*
+
+国家民防指委会刚发布公文，要求从河靖省至嘉莱省的各地方主动应对大范围强降雨天气，防范强冷空气影响引发的洪涝、山洪及山体滑坡风险。
+
+根据公文，12月19日晚至20日，从河靖省至岘港市，以及从广义省至嘉莱省东面地区将出现降雨，普遍雨量为30至60毫米，局部地区超过120毫米。
+
+这轮降雨可能从12月20日晚持续至21日。其中，顺化市、岘港市以及从广义省至嘉莱省东面地区普遍雨量为20至50毫米，局部地区超过100毫米。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fthoi-tiet-314-7392.jpeg&q=75" alt="thoi-tiet.jpeg"></div><p align="center"><em>thoi-tiet.jpeg</em></p>
+
+强降雨导致11月25日经过广治省罗莱（La Lay）乡的15D国道发生山体滑坡。图：文胜
+
+强降雨主要集中在中部中区及中部南区东面地区，可能导致低洼地区、城市和工业区发生受淹，并引发小溪、河流山洪以及山坡地区山体滑坡。
+
+国家民防指委会要求各省、市人委会及时向民众通报相关信息，做好就地部署救援力量的准备，以应对灾害并协助开展灾后恢复工作。
+
+国家气象水文预报中心12月19日清晨发布的最新信息显示，冷空气已影响北部东区，目前正向北部西区、中部北区、中部中区扩展，并深入中部南区部分地方。
+
+未来2至3天，冷空气将继续扩大影响范围，并自北向南增强。各地区将先后受到影响，但影响程度和时间各不相同。
+
+北部地区直接受到冷空气影响，天气转为严寒。自12月19日晚起，冷空气影响范围继续向中部北区扩展，导致该地区转为严寒天气。从广治省至顺化市，天气转冷。
+
+关于最低气温，国家气象水文预报中心表示，北部地区普遍为8至11摄氏度，山区部分地方低于6摄氏度。
+
+中部北区普遍为10至13摄氏度；广治省至顺化市普遍为15至18摄氏度。河内最低气温普遍为9至11摄氏度。
+
+气象部门表示，12月19日南部地区维持晴朗天气，东区和胡志明市部分地方仍出现高温，最高气温普遍为33至36摄氏度。今天高温天气仍将持续。
+
+从12月20日起，随着冷空气进一步向南扩散，日照强度和气温预计略有下降，12月21日至23日气温可能下降约1至2摄氏度。
+
+標籤：北部强冷空气来袭、北部严寒、中部强降雨、南部高温、国家民防指委会、国家气象水文预报中心、河靖省全科医院、嘉莱、顺化、广治
+
+
+---
 ### 2026年12月18日越南经济十大要闻
 
 *2026-12-19 08:58｜秋恒*
 
 回顾2026年12月18日越南经济领域的重要资讯。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_19/img-9076-4853-9216.jpeg?w=1200&ssl=1&quality=75" alt="Kte"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_19%2Fimg-9076-4853-9216.jpeg&q=75" alt="Kte"></div><p align="center"><em>Kte</em></p>
 
 兴安省税务部门力争于2026年12月完成“清理税号——消除经营障碍”专项行动，确保数据准确、畅通、透明。图片：秋怀／越通社
 
@@ -340,7 +374,7 @@
 
 三、进出口总额突破1万亿美元，越南巩固贸易地位 ：越南货物进出口总额首次突破1万亿美元，标志着贸易规模和经济融入国际进程迈上新台阶，同时也对扩大市场、提升竞争力以应对全球关税变动提出新要求。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_19/img-9077-95-5019.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_19%2Fimg-9077-95-5019.jpeg&q=75"></div>
 
 榕桔炼油厂。图片：范强／越通社
 
@@ -350,7 +384,7 @@
 
 六、广安沿海经济区逾3.8万亿元港口项目动工 ：12月18日上午，HATECO集团与DEEP C工业园区联合体在广宁省莲和坊动工兴建峥河3号港口项目，并启动北前锋工业园区港口系统。项目总投资约3万8228亿元，占地124.65公顷，设有6个泊位，可接纳载重5万吨级船舶，年吞吐能力约1200万吨。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_19/img-9078-6139-3636.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_19%2Fimg-9078-6139-3636.jpeg&q=75"></div>
 
 新港工业基础设施投资股份公司正为项目施工做好人力和设备准备。图片：越黄／越通社
 
@@ -372,7 +406,7 @@
 
 据越通社驻欧洲记者报道，自2027年1月1日起，欧盟（EU）将越南原产6类钢铁产品的专属关税配额从每季度约27万6006吨提高至30万7889吨，增幅为11.55%。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/bajokv/2026_12_19/img-9075-2247-1366.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_19%2Fimg-9075-2247-1366.png&q=75"></div>
 
 欧盟委员会（EC）于12月17日在比利时布鲁塞尔通过钢铁进口配额分配第2026/2819号《实施条例》，并于12月18日刊登在《欧盟官方公报》上。该条例自12月19日起生效，并于2027年初实施，取代今年6月颁布的临时规定。
 
@@ -390,7 +424,7 @@
 
 据越通社报道，越南货物进出口总额历史上首次突破1万亿美元大关，标志着贸易规模与经济一体化水平迈上新台阶。在全球贸易动荡加剧、关税政策多变、各市场对进口商品要求不断提高的背景下，所面临的挑战不仅在于保持增长势头，还在于拓展市场、提升竞争力，巩固越南货在全球供应链中的地位。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9041-4981-7988.jpeg?w=1200&ssl=1&quality=75" alt="海防市沥县港。图自越通社"></div><p align="center"><em>海防市沥县港。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9041-4981-7988.jpeg&q=75" alt="海防市沥县港。图自越通社"></div><p align="center"><em>海防市沥县港。图自越通社</em></p>
 
 据工商部报告，2026年10月，货物进出口总额即突破1万亿美元。今年前11个月，进出口总额约达1万1372亿美元，同比增长35.2%。其中，出口额为5647亿美元，增长31%；进口额为5725亿美元，增长39.5%。值得注意的是，出口增速接近政府设定的全年15%至16%目标的两倍。
 
@@ -418,7 +452,7 @@
 
 *2026-12-19 07:37*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8078-1762.jpg?w=1200&ssl=1&quality=75" alt="企业和货主在友谊国际口岸海关办理货物进出口手续。图自越通社"></div><p align="center"><em>企业和货主在友谊国际口岸海关办理货物进出口手续。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8078-1762.jpg&q=75" alt="企业和货主在友谊国际口岸海关办理货物进出口手续。图自越通社"></div><p align="center"><em>企业和货主在友谊国际口岸海关办理货物进出口手续。图自越通社</em></p>
 
 据越通社报道，在谅山省各口岸，货物进出口活动日益活跃，同时对快速、准确、透明办理通关手续也提出了更高要求。为贯彻落实越南党中央政治局关于推动科技、创新和国家数字化转型实现突破的第57号决议，推进数字海关系统建设，试点实施与海关单证资料数字化相结合的集中通关模式，越南第六区海关分局已将数字化转型确立为核心举措，旨在提升管理能力，同时为增加财政收入拓展更多空间。
 
@@ -430,7 +464,7 @@
 
 河内阳东发展进出口有限责任公司代表裴林平表示，电子申报和二维码支付帮助企业更加主动地办理手续、调配车辆和安排货物交接计划。经常经由友谊国际口岸通行的宁平省司机阮文安也评价称，电子化手续有助于司机灵活掌握行程，降低额外费用。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1-1746-8996.jpg?w=1200&ssl=1&quality=75" alt="potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1.jpg"></div><p align="center"><em>potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1-1746-8996.jpg&q=75" alt="potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1.jpg"></div><p align="center"><em>potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1.jpg</em></p>
 
 整机进口机械设备接受友谊国际口岸海关力量对车架号、发动机号及原产地证明的仔细检查。图自越通社
 
@@ -458,7 +492,7 @@
 
 据越通社报道，12月17日，联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式在奥地利首都维也纳联合国总部隆重举行。仪式由联合国副秘书长兼法律顾问埃莉诺·哈马舍尔德（Elinor Hammarskjöld）和UNCITRAL执行秘书安娜·茹班-布雷（Anna Joubin Bret）共同主持。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9042-2114-7122.jpeg?w=1200&ssl=1&quality=75" alt="联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社"></div><p align="center"><em>联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9042-2114-7122.jpeg&q=75" alt="联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社"></div><p align="center"><em>联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社</em></p>
 
 UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统一、协调和现代化，致力于消除跨境贸易中的法律障碍，促进经济可持续发展。此次纪念仪式回顾了委员会过去60年取得的成就，并就国际贸易深刻变革背景下的未来发展方向进行了交流。
 
@@ -476,7 +510,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 *2026-12-18 22:00*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-6229-629.jpg?w=1200&ssl=1&quality=75" alt="虾类加工出口。图自越通社"></div><p align="center"><em>虾类加工出口。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-6229-629.jpg&q=75" alt="虾类加工出口。图自越通社"></div><p align="center"><em>虾类加工出口。图自越通社</em></p>
 
 据越通社报道，尽管外部变化难以预料，2026年越南经济仍保持令人瞩目的增长势头。亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨（Scott Roberts）近日接受越通社记者采访时，就2026年越南增长成果、2027年前景及今后需优先推进的改革分享了看法。
 
@@ -488,7 +522,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 与此同时，其他一些因素可能只是暂时性的，如公共投资项目资金拨付进度、信贷增长以及为应对全球贸易不确定性而提前加快的出口活动。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/potal-gms-28-dien-dan-chinh-quyen-dia-phuong-1-548-4540.jpg?w=1200&ssl=1&quality=75" alt="potal-gms-28-dien-dan-chinh-quyen-dia-phuong-1.jpg"></div><p align="center"><em>potal-gms-28-dien-dan-chinh-quyen-dia-phuong-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-gms-28-dien-dan-chinh-quyen-dia-phuong-1-548-4540.jpg&q=75" alt="potal-gms-28-dien-dan-chinh-quyen-dia-phuong-1.jpg"></div><p align="center"><em>potal-gms-28-dien-dan-chinh-quyen-dia-phuong-1.jpg</em></p>
 
 亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨。图自越通社
 
@@ -524,7 +558,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 *2026-12-18 21:30*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9040-1867-773.jpeg?w=1200&ssl=1&quality=75" alt="胡志明市协福工业区一角。图：越通社"></div><p align="center"><em>胡志明市协福工业区一角。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9040-1867-773.jpeg&q=75" alt="胡志明市协福工业区一角。图：越通社"></div><p align="center"><em>胡志明市协福工业区一角。图：越通社</em></p>
 
 据越通社报道，世邦魏理仕（Cushman & Wakefield）发布的《2027年亚太地区工业地产展望报告》（APAC Outlook 2027）预测，工业领域的蓬勃发展浪潮将推动2027年越南经济增长率达到11%。随着外国直接投资（FDI）资金流入，以及物流基础设施体系不断完善，这一增长前景正为越南国内工业地产市场奠定基础。
 
@@ -547,38 +581,6 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 尽管整体前景积极，市场仍面临三大主要风险：能源价格波动、关税政策，以及受人工智能相关预期影响而出现的股市调整可能性。
 
 標籤：工业地产、外国投资、外资流入、物流基建、现成厂房、现成仓库、北宁、海防、兴安、宁平
-
-
----
-### 国会代表赴昆岛敬香缅怀英雄烈士
-
-*2026-12-18 21:00｜孟强、庆芝*
-
-18日上午，在昆岛特区开展工作期间，第十六届国会专职代表与胡志明市国会代表团联合前往杭胶陵园、杭阳陵园及昆岛祠堂，举行敬香仪式，缅怀英雄烈士。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9046-7221-8573.jpeg?w=1200&ssl=1&quality=75" alt="各位代表在昆岛敬香，缅怀英雄烈士。"></div><p align="center"><em>各位代表在昆岛敬香，缅怀英雄烈士。</em></p>
-
-出席活动的有：国会代表工作委员会常务副主任谢氏安，胡志明市市委常务处委员、市国会代表团专职副团长武玉清竹。
-
-在庄严肃穆的气氛中，代表团前往杭胶陵园敬香，并默哀缅怀在昆岛战争岁月中英勇牺牲的英雄烈士和爱国同胞。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9047-8062-753.jpeg?w=1200&ssl=1&quality=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
-
-各位代表瞻仰杭阳陵园。
-
-随后，代表团前往杭阳陵园，虔诚敬香，缅怀为祖国独立、自由而英勇牺牲的先烈。
-
-在英雄烈士和爱国同胞英灵前，代表们向先辈作出的巨大贡献和牺牲表达深切谢意，并表示将继承革命传统，团结一致，努力完成党、国家和人民交付的任务。
-
-在昆岛祠堂，代表团举行鸣钟仪式，并敬香缅怀胡志明主席、已故党中央总书记黎鸿峰及在昆岛牺牲的英雄烈士。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9048-1994-7153.jpeg?w=1200&ssl=1&quality=75"></div>
-
-瞻仰人民武装力量英雄烈士武氏六之墓。
-
-代表团此次敬香缅怀英雄烈士的活动恰逢12月，意义更加深远。目前，全党、全民和全军正迎来全国抗战日80周年、越南人民军建军82周年及全民国防日37周年纪念。
-
-標籤：国会代表、昆岛、胡志明市、杭胶陵园、杭阳陵园、昆岛祠堂、英雄烈士、敬香仪式、烈士陵园、武氏六
 
 
 ---
@@ -814,6 +816,38 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 
 ---
+### 国会代表赴昆岛敬香缅怀英雄烈士
+
+*2026-12-18 21:00｜孟强、庆芝*
+
+18日上午，在昆岛特区开展工作期间，第十六届国会专职代表与胡志明市国会代表团联合前往杭胶陵园、杭阳陵园及昆岛祠堂，举行敬香仪式，缅怀英雄烈士。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9046-7221-8573.jpeg&q=75" alt="各位代表在昆岛敬香，缅怀英雄烈士。"></div><p align="center"><em>各位代表在昆岛敬香，缅怀英雄烈士。</em></p>
+
+出席活动的有：国会代表工作委员会常务副主任谢氏安，胡志明市市委常务处委员、市国会代表团专职副团长武玉清竹。
+
+在庄严肃穆的气氛中，代表团前往杭胶陵园敬香，并默哀缅怀在昆岛战争岁月中英勇牺牲的英雄烈士和爱国同胞。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9047-8062-753.jpeg&q=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
+
+各位代表瞻仰杭阳陵园。
+
+随后，代表团前往杭阳陵园，虔诚敬香，缅怀为祖国独立、自由而英勇牺牲的先烈。
+
+在英雄烈士和爱国同胞英灵前，代表们向先辈作出的巨大贡献和牺牲表达深切谢意，并表示将继承革命传统，团结一致，努力完成党、国家和人民交付的任务。
+
+在昆岛祠堂，代表团举行鸣钟仪式，并敬香缅怀胡志明主席、已故党中央总书记黎鸿峰及在昆岛牺牲的英雄烈士。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9048-1994-7153.jpeg&q=75"></div>
+
+瞻仰人民武装力量英雄烈士武氏六之墓。
+
+代表团此次敬香缅怀英雄烈士的活动恰逢12月，意义更加深远。目前，全党、全民和全军正迎来全国抗战日80周年、越南人民军建军82周年及全民国防日37周年纪念。
+
+標籤：国会代表、昆岛、胡志明市、杭胶陵园、杭阳陵园、昆岛祠堂、英雄烈士、敬香仪式、烈士陵园、武氏六
+
+
+---
 ### 电动车市场：须完善配套生态体系，掌握核心技术自主权
 
 *2026-12-18 20:32*
@@ -946,7 +980,7 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 12月18日，越南政府办公厅发布政府副总理阮文胜在有关暂缓出境问题及处理积压税号会议上的总结通知，提出相关工作成果及排除羁绊的措施。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9068-2181-9740.jpeg?w=1200&ssl=1&quality=75" alt="政府副总理阮文胜在有关暂缓出境问题及处理积压税号的成果报告和排除羁绊措施会议上。图片：政府办公厅"></div><p align="center"><em>政府副总理阮文胜在有关暂缓出境问题及处理积压税号的成果报告和排除羁绊措施会议上。图片：政府办公厅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9068-2181-9740.jpeg&q=75" alt="政府副总理阮文胜在有关暂缓出境问题及处理积压税号的成果报告和排除羁绊措施会议上。图片：政府办公厅"></div><p align="center"><em>政府副总理阮文胜在有关暂缓出境问题及处理积压税号的成果报告和排除羁绊措施会议上。图片：政府办公厅</em></p>
 
 根据通知，副总理责成财政部牵头，与司法部及有关部委、机构协调，研究在落实国会第63号《决议》期间暂停采取暂缓出境措施的方案。该《决议》关于处理营业牌照税欠款及滞纳金的特别政策，旨在为纳税人排除困难，有效期至2028年6月底。财政部须将有关方案纳入政府关于实施税收管理法律特别政策、为纳税人排除困难的《决议》草案，并于12月内提交政府，征求政府成员意见。
 
@@ -988,63 +1022,35 @@ ACV须尽快完善企业权限范围内的整体优惠计划，包括服务价�
 
 
 ---
-### 越中陆地边界联委会举行第十三次会议
+### 越南政府党委召开第三次全体会议
 
-*2026-12-18 19:00*
+*2026-12-18 19:20*
 
-12月16日至17日，越中陆地边界联合委员会第十三次会议在中国云南省举行。会上，双方一致同意继续加强协调配合，妥善处理边境发生的各类事件，并积极落实两国合作发展协议与倡议。
+据越通社报道，12月18日下午，越南党中央政治局委员、政府党委书记、政府总理黎明兴主持召开2025—2030年任期政府党委第三次全体会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9059-4261-2922.jpeg&q=75" alt="双方代表团团长签署并交换会议备忘录。（图：茶眉）"></div><p align="center"><em>双方代表团团长签署并交换会议备忘录。（图：茶眉）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_18%2Fthu-tuong-le-minh-hung-chu-tri-hoi-nghi-lan-thu-ba-ban-chap-hanh-dang-bo-chinh-phu-nhiem-ky-2025-2030-chieu-18-12-anh-viet-chung-3159-8167jpg-939-4424.jpg&q=75" alt="thu-tuong-le-minh-hung-chu-tri-hoi-nghi-lan-thu-ba-ban-chap-hanh-dang-bo-chinh-phu-nhiem-ky-2025-2030-chieu-18-12-anh-viet-chung-3159-8167.jpg.jpg"></div><p align="center"><em>thu-tuong-le-minh-hung-chu-tri-hoi-nghi-lan-thu-ba-ban-chap-hanh-dang-bo-chinh-phu-nhiem-ky-2025-2030-chieu-18-12-anh-viet-chung-3159-8167.jpg.jpg</em></p>
 
-越南代表团由外交部国家边界委员会副主任阮黄海率领。中国代表团由外交部边界与海洋事务司公使衔参赞、中国分委会主席陈晨率领。双方联委会分委会成员单位的各部、部门及地方代表也出席了会议。
+越南党中央政治局委员、政府党委书记、政府总理黎明兴主持会议。 图：曰忠
 
-在亲切友好、真诚坦率、相互尊重和理解的气氛中，联委会总结了自第十二次会议（2025年11月）以来取得的成果及尚待解决的问题，并据此确定下一阶段需要重点推进的任务。
+会议通过了2026年工作总结、政府党委执行委员会年度领导指导工作及2027年重点任务、党委常务处年度自我检查等报告和会议决议草案，并审议通过2027年工作计划、2026年财务报告及党内检查监督工作报告。此外，会议履行了2025—2030年任期政府党委检查委员会增补委员的选举程序，并责成该委员会选举副主任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9060-2847-726.jpeg&q=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
+会议指出，2026年世界和地区形势快速复杂演变，对经济社会发展造成多重影响。这是党十四大决议实施的第一年，也是举行第十六届国会和各级人民议会代表选举的一年。在党中央、党中央政治局和书记处领导下，政府党委、政府和政府总理革新领导方式，统筹推进党建、经济社会发展、国防、安全和对外工作。尽管面临超出预期的困难，国家仍在各领域取得重要成果，基本完成既定主要目标。
 
-双方代表合影留念。（图：茶眉）
+黎明兴总理要求政府党委各委员根据会议决议制定具体实施方案，重点落实政府2027年《第01号决议》，确保完成经济社会发展计划、国家财政预算及党建工作各项目标。
 
-两国代表团一致认为，近期联委会机制运行顺畅，取得多项积极成果。双方经常交流边境情况信息，及时审批边境工程，妥善处理边境事件，有效维护边界线及界碑的稳定，并积极推动边境地区经济社会发展合作。双方有关部门密切配合，有效落实越中陆地边界三份法律文件，为建设和平、友好、合作、可持续发展的边界线作出贡献。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-1-3871-9941.jpg&q=75" alt="potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-1.jpg"></div><p align="center"><em>potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-1.jpg</em></p>
 
-双方还一致同意，指导主管部门积极落实边境地区发展合作协议与倡议，推动跨境交通连接项目。
+政府总理黎明兴在会议上发表讲话。 图自越通社
 
-第十三次会议圆满举行。会议结束时，双方签署会议备忘录，记录达成共识的各项内容，作为有关部门下一阶段开展工作的依据。
+关于2027年重点任务，黎明兴总理要总理求将落实党中央和党中央政治局战略决议纳入各部委、部门和地方工作计划，并针对越南党中央总书记、国家主席苏林提出的战略性和新出现的问题制定切实措施，重点统筹配置资源，保障2027年实现两位数增长；壮大本土企业，促进国内市场发展，完善商品流通体系；大力发展物流业，降低物流成本，支持生产经营和创造可持续就业。
 
-標籤：越中边界、联委会、云南、陆地边界、边境合作、边境管理、界碑、边境事件、边境工程、法律文件
+同时，要深入落实第57号决议，释放科学技术、创新和数字化转型的新增长动力；精简中间环节，下放决策权限，强化各部委和地方主要负责人的责任，提高资源使用效率，确保2027年形成具体应用成果，提升治理能力、劳动生产率和经济竞争力。
 
+政府总理强调，要完善体制机制，盘活存量资源，推进行政手续改革，破解生产经营瓶颈，做好潜在风险应对，维护宏观经济稳定。
 
----
-### 越南与以色列加强对接 推动战略技术合作
+黎明兴总理指出，政府第01号决议及各部委、部门和地方的工作计划必须具体、周密、具有可操作性，并根据高、中、低不同增长情景，制定相应的经济调控方案。
 
-*2026-12-18 18:30*
-
-据越通社报道，12月17日，2026年越南—以色列战略技术机构和企业对接会以线上形式举行，连接河内和特拉维夫两个会场，越南科技部副部长黎春定以及来自两国管理机构、研究院、企业、专家和投资基金的100多名代表参加。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Fpotal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-3479-6462.jpg&q=75" alt="2026年越南—以色列战略技术机构和企业对接会以线上形式举行。图自越通社"></div><p align="center"><em>2026年越南—以色列战略技术机构和企业对接会以线上形式举行。图自越通社</em></p>
-
-研讨会由越南科技部与越南驻以色列大使馆联合举办，旨在加强科学技术和创新创意领域组织和企业的对接，同时在对两国发展具有重要意义的科技产业中寻找合作机会。
-
-以色列驻越南大使伊里特·萨维翁·瓦伊德戈恩在对接会上发言时表示，越南在生产制造、国内市场以及全球供应链方面具有优势，而以色列在研发（R&D）和创新创意方面表现突出。双方可发挥互补优势，加强政府、高等院校和企业对接，推动技术转让、研究成果商业化，并共同开发服务国内和国际市场的解决方案。
-
-以色列大使高度评价越以在农业领域，特别是节水灌溉方面的合作成果，同时建议扩大网络安全、清洁能源、医疗、人工智能（AI）、半导体和量子技术等领域交流。她强调促进两国研究者、工程师和企业间交流、互动的重要性，利用《越南—以色列自由贸易协定》（VIFTA）推动合作。期待研讨会上的想法和构想将为2027年越以政府间委员会第四次会议作出贡献。
-
-越南驻以色列大使阮奇山在特拉维夫会场发言时表示，越南正大力推进科学技术、创新创意和国家数字化转型，同时集中完善体制、发展高素质人力资源、建设研究基础设施、推动研究成果商业化、逐步掌握战略技术。在这一过程中，国际合作，特别是与以色列等科技强国合作，具有切实意义。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Fpotal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-1-1421-5301.jpg&q=75" alt="potal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-1.jpg"></div><p align="center"><em>potal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-1.jpg</em></p>
-
-越南驻以色列大使阮奇山在活动上发表讲话。图自越通社
-
-阮奇山大使指出，越南拥有超过1亿人口市场、活跃人力资源、日益发展的生产能力和深度融入国际水平，为成为以色列科技企业伙伴和助力以色列企业进入东南亚市场门户创造有利条件。
-
-研讨会上，代表们集中就量子技术、半导体、AI、技术转让、创新创业和风险投资等多个尖端技术领域交换了意见。
-
-研讨会亮点之一是介绍以色列企业技术解决方案，帮助越南伙伴触达新技术，同时了解其在生产、研发中的应用可能性。
-
-在开放讨论环节，代表们集中就“激活风险资本流和推动越以技术转让”主题交换意见。
-
-此次企业对接会为扩大越以科学技术与创新生态系统之间的连接作出贡献，为双方今后推动联合研究计划、人才培训、技术转让和投资项目奠定基础，从而将科学技术和创新创意打造成为双边关系中日益重要的合作支柱。
-
-標籤：越南、《越南—以色列自由贸易协定》（VIFTA）、以色列、越南驻以色列大使、阮奇山、2026年越南—以色列战略技术机构和企业对接会、科技部、河内、特拉维夫、越南驻以色列大使馆
+標籤：越南政府党委第三次全体会议、政府总理、黎明兴、政府第01号决议、党内检查监督工作、国内市场、商品流通暢通、物流业、第57号决议、科学技术创新
 
 
 ---
@@ -1400,7 +1406,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 根据政府2026年5月20日颁布关于对基础科学、关键工程和战略技术专业奖学金政策的第179号《议定》，2025年和2026年录取的学习者自2026年9月1日起可获评审和发放奖学金。尽管教育与培训部已颁布指引文本，但一些学校执行相当缓慢。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/sinhvien-thuchanh-174-4813jpg-4710-4459.jpg?w=1200&ssl=1&quality=75" alt="胡志明市技术工程大学自动化工程技术专业学生在上实践课。图：青雄"></div><p align="center"><em>胡志明市技术工程大学自动化工程技术专业学生在上实践课。图：青雄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2Fsinhvien-thuchanh-174-4813jpg-4710-4459.jpg&q=75" alt="胡志明市技术工程大学自动化工程技术专业学生在上实践课。图：青雄"></div><p align="center"><em>胡志明市技术工程大学自动化工程技术专业学生在上实践课。图：青雄</em></p>
 
 根据第179号《议定》，共有15个专业类别的111个培养专业可享受国家奖学金政策。本科生奖学金约为每月370万至550万元；硕士学员和研究生约为每月550万至840万元。
 
@@ -1608,6 +1614,40 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 
 ---
+### 越南与以色列加强对接 推动战略技术合作
+
+*2026-12-18 18:30*
+
+据越通社报道，12月17日，2026年越南—以色列战略技术机构和企业对接会以线上形式举行，连接河内和特拉维夫两个会场，越南科技部副部长黎春定以及来自两国管理机构、研究院、企业、专家和投资基金的100多名代表参加。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Fpotal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-3479-6462.jpg&q=75" alt="2026年越南—以色列战略技术机构和企业对接会以线上形式举行。图自越通社"></div><p align="center"><em>2026年越南—以色列战略技术机构和企业对接会以线上形式举行。图自越通社</em></p>
+
+研讨会由越南科技部与越南驻以色列大使馆联合举办，旨在加强科学技术和创新创意领域组织和企业的对接，同时在对两国发展具有重要意义的科技产业中寻找合作机会。
+
+以色列驻越南大使伊里特·萨维翁·瓦伊德戈恩在对接会上发言时表示，越南在生产制造、国内市场以及全球供应链方面具有优势，而以色列在研发（R&D）和创新创意方面表现突出。双方可发挥互补优势，加强政府、高等院校和企业对接，推动技术转让、研究成果商业化，并共同开发服务国内和国际市场的解决方案。
+
+以色列大使高度评价越以在农业领域，特别是节水灌溉方面的合作成果，同时建议扩大网络安全、清洁能源、医疗、人工智能（AI）、半导体和量子技术等领域交流。她强调促进两国研究者、工程师和企业间交流、互动的重要性，利用《越南—以色列自由贸易协定》（VIFTA）推动合作。期待研讨会上的想法和构想将为2027年越以政府间委员会第四次会议作出贡献。
+
+越南驻以色列大使阮奇山在特拉维夫会场发言时表示，越南正大力推进科学技术、创新创意和国家数字化转型，同时集中完善体制、发展高素质人力资源、建设研究基础设施、推动研究成果商业化、逐步掌握战略技术。在这一过程中，国际合作，特别是与以色列等科技强国合作，具有切实意义。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Fpotal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-1-1421-5301.jpg&q=75" alt="potal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-1.jpg"></div><p align="center"><em>potal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-1.jpg</em></p>
+
+越南驻以色列大使阮奇山在活动上发表讲话。图自越通社
+
+阮奇山大使指出，越南拥有超过1亿人口市场、活跃人力资源、日益发展的生产能力和深度融入国际水平，为成为以色列科技企业伙伴和助力以色列企业进入东南亚市场门户创造有利条件。
+
+研讨会上，代表们集中就量子技术、半导体、AI、技术转让、创新创业和风险投资等多个尖端技术领域交换了意见。
+
+研讨会亮点之一是介绍以色列企业技术解决方案，帮助越南伙伴触达新技术，同时了解其在生产、研发中的应用可能性。
+
+在开放讨论环节，代表们集中就“激活风险资本流和推动越以技术转让”主题交换意见。
+
+此次企业对接会为扩大越以科学技术与创新生态系统之间的连接作出贡献，为双方今后推动联合研究计划、人才培训、技术转让和投资项目奠定基础，从而将科学技术和创新创意打造成为双边关系中日益重要的合作支柱。
+
+標籤：越南、《越南—以色列自由贸易协定》（VIFTA）、以色列、越南驻以色列大使、阮奇山、2026年越南—以色列战略技术机构和企业对接会、科技部、河内、特拉维夫、越南驻以色列大使馆
+
+
+---
 ### 保护濒临野外灭绝的越南仰鼻猴
 
 *2026-12-18 16:30*
@@ -1798,7 +1838,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 *2026-12-15 20:02*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_15/potal-ngay-viet-nam-e28093-eu-2026-phat-huy-gia-tri-di-san-vi-phat-trien-ben-vung-9861-8821-6227.jpg?w=1200&ssl=1&quality=75" alt="各位代表合影。图自越通社"></div><p align="center"><em>各位代表合影。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_15%2Fpotal-ngay-viet-nam-e28093-eu-2026-phat-huy-gia-tri-di-san-vi-phat-trien-ben-vung-9861-8821-6227.jpg&q=75" alt="各位代表合影。图自越通社"></div><p align="center"><em>各位代表合影。图自越通社</em></p>
 
 据越通社报道，12月15日，越南外交部同欧盟驻越南代表团在河内共同举办题为“弘扬遗产价值 促进可持续发展”的2026年“越南—欧盟日”活动。
 
@@ -2094,7 +2134,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，尼日利亚疾病预防控制中心12月15日发布的报告显示，截至11月29日，该国今年已累计报告1266例拉沙热确诊病例，其中283人死亡，病死率达22.4%，高于去年同期的18.1%。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=1200&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -2108,7 +2148,7 @@ quangcaohoavan09@gmail.com;
 
 12月15日，暴雪、结冰和气温骤降导致中国中部和东部地区大范围交通受阻。超过830架次航班取消，多条铁路和公路线路被迫暂时停运。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_15/bao-tuyet-2466-1183-2162-4554.jpeg?w=1200&ssl=1&quality=75" alt="2026年12月13日，中国湖北省襄阳市保康县，专用车辆在224号省道上清理积雪。图：新华社"></div><p align="center"><em>2026年12月13日，中国湖北省襄阳市保康县，专用车辆在224号省道上清理积雪。图：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_15%2Fbao-tuyet-2466-1183-2162-4554.jpeg&q=75" alt="2026年12月13日，中国湖北省襄阳市保康县，专用车辆在224号省道上清理积雪。图：新华社"></div><p align="center"><em>2026年12月13日，中国湖北省襄阳市保康县，专用车辆在224号省道上清理积雪。图：新华社</em></p>
 
 据《南华早报》报道，截至当日上午11时（当地时间），湖北省武汉市天河国际机场有320架次航班取消、10架次航班延误。河南省郑州市新郑国际机场则有141架次航班取消、2架次航班延误。
 
@@ -2132,7 +2172,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社援引《以色列时报》12月15日报道，耶路撒冷市中心一栋高层建筑14日晚发生火灾，53名被困人员全部获救，其中28人受伤。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=1200&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -2146,7 +2186,7 @@ quangcaohoavan09@gmail.com;
 
 据越通社报道，出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越南党中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_15/1000044246-4565-8213.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_15%2F1000044246-4565-8213.jpg&q=75"></div>
 
 在与印度尼西亚总统普拉博沃·苏比安托交谈时，苏林总书记、国家主席表示希望加强与普拉博沃总统的密切合作，推动双边关系持续走深走实。普拉博沃总统表示将应苏林总书记、国家主席邀请早日访问越南，重视并希望不断在多个领域发展与越南的全面战略伙伴关系。双方一致同意进一步加强在地区和国际场合，特别是东盟和联合国的密切合作和立场协调，巩固和发挥东盟中心作用，建设强大、团结的东盟共同体。
 
@@ -2168,7 +2208,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，即将卸任的联合国秘书长古特雷斯12月14日在联大发表告别演说时表示，自己怀着沉重的心情离开联合国。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/thu-ky-lien-hiep-quoc-4590-9386.jpg?w=1200&ssl=1&quality=75" alt="联合国秘书长古特雷斯。"></div><p align="center"><em>联合国秘书长古特雷斯。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fthu-ky-lien-hiep-quoc-4590-9386.jpg&q=75" alt="联合国秘书长古特雷斯。"></div><p align="center"><em>联合国秘书长古特雷斯。</em></p>
 
 联合国大会12月14日下午举行全会，通过一项向古特雷斯秘书长致敬的《决议》。《决议》指出，古特雷斯秘书长在政治、外交和组织工作方面取得的成就值得铭记。第81届联大主席拉赫曼和地区组织代表分别发言，向古特雷斯秘书长表达敬意。古特雷斯秘书长随后发表告别演说。
 
@@ -2188,7 +2228,7 @@ quangcaohoavan09@gmail.com;
 
 据中新社12月15日报道，巴黎公共交通纸质车票于15日走入历史。自当天起，纸质车票正式停用。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_15/ve-xe-paris-2032-2095.jpg?w=1200&ssl=1&quality=75" alt="12月15日起，巴黎公共交通纸质车票正式停用。图为巴黎公共交通纸质车票，在未停用前可凭票在巴黎乘坐地铁、公交车、轻轨列车等交通工具。 中新社记者 李洋 摄"></div><p align="center"><em>12月15日起，巴黎公共交通纸质车票正式停用。图为巴黎公共交通纸质车票，在未停用前可凭票在巴黎乘坐地铁、公交车、轻轨列车等交通工具。 中新社记者 李洋 摄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fve-xe-paris-2032-2095.jpg&q=75" alt="12月15日起，巴黎公共交通纸质车票正式停用。图为巴黎公共交通纸质车票，在未停用前可凭票在巴黎乘坐地铁、公交车、轻轨列车等交通工具。 中新社记者 李洋 摄"></div><p align="center"><em>12月15日起，巴黎公共交通纸质车票正式停用。图为巴黎公共交通纸质车票，在未停用前可凭票在巴黎乘坐地铁、公交车、轻轨列车等交通工具。 中新社记者 李洋 摄</em></p>
 
 根据巴黎大区交通管理局公布的规定，纸质车票的最后使用日期为2026年12月14日。15日起，纸质车票验证失效，届时将无法刷开地铁验票闸机。
 
@@ -2212,7 +2252,7 @@ quangcaohoavan09@gmail.com;
 
 据越通社报道，当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越南党中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=1200&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 苏林总书记、国家主席高度评价法国在国际事务和包括G20在内的多边机制中发挥的重要作用及作出的积极贡献。他表示，越南愿同法国一道，继续推动双边关系深入发展，尽快落实两国领导人达成的共识，并积极拓展符合两国共同利益和各自优势的务实合作。
 
@@ -2236,7 +2276,7 @@ quangcaohoavan09@gmail.com;
 
 据越通社报道，当地时间12月14日下午，值二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越南党中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436-4155-8636.jpg?w=1200&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林与美国总统特朗普。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林与美国总统特朗普。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436-4155-8636.jpg&q=75" alt="越南党中央总书记、国家主席苏林与美国总统特朗普。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林与美国总统特朗普。图自越通社</em></p>
 
 在签署仪式上发表讲话时，特朗普总统高度评价苏林总书记、国家主席的领导力，并强调两国领导人之间的相互理解。特朗普总统指出，越南是美国第七大贸易伙伴，两国经贸合作给双方人民带来了巨大福祉。
 
@@ -2264,7 +2304,7 @@ quangcaohoavan09@gmail.com;
 
 在本交易时段内，截至越南时间下午1时46分，布伦特原油期货价格上涨1.1%，报每桶85.72美元；美国西得克萨斯中间基原油（WTI）期货价格上涨1%，报每桶77.99美元。此前，在12月11日的上周末交易日中，这两大国际基准油价曾双双暴跌近6%，双双跌至2026年8月初以来的最低点。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_14/potal-eu-ban-giai-phap-ha-nhiet-gia-nang-luong-truoc-them-mua-dong-stand-2420-5468.jpg?w=1200&ssl=1&quality=75" alt="在法国阿斯克新城（Villeneuve-d'Ascq）的一家加油站，工作人员正在为车辆加油。图：新华社 / 越通社播发"></div><p align="center"><em>在法国阿斯克新城（Villeneuve-d'Ascq）的一家加油站，工作人员正在为车辆加油。图：新华社 / 越通社播发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fpotal-eu-ban-giai-phap-ha-nhiet-gia-nang-luong-truoc-them-mua-dong-stand-2420-5468.jpg&q=75" alt="在法国阿斯克新城（Villeneuve-d'Ascq）的一家加油站，工作人员正在为车辆加油。图：新华社 / 越通社播发"></div><p align="center"><em>在法国阿斯克新城（Villeneuve-d'Ascq）的一家加油站，工作人员正在为车辆加油。图：新华社 / 越通社播发</em></p>
 
 在地缘政治风险方面，继上周末传出油轮遇袭事件的报道后，霍尔木兹海峡的海上航运交通量急剧下降。伊朗海军方面宣称，12月13日有5艘船只在该海峡触雷，但美国中央司令部已出面予以否认。上述复杂事态正值美伊双方旨在化解冲突的外交努力依然陷入僵局之际。
 
@@ -2282,7 +2322,7 @@ quangcaohoavan09@gmail.com;
 
 12月14日下午，中国官方表示，发生在该国西北部地区的5.8级地震已造成61人死亡，另有120多人受伤，数千栋房屋倒塌或受损。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_14/anh-luc-luong-cuu-hoa-va-cuu-ho-tinh-cam-tuc-lam-nhiem-vu-tai-khu-vuc-xay-ra-dong-dat-8243-8583.jpeg?w=1200&ssl=1&quality=75" alt="甘肃省消防救援力量在地震灾区执行救援任务。图：中国日报（China Daily）"></div><p align="center"><em>甘肃省消防救援力量在地震灾区执行救援任务。图：中国日报（China Daily）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fanh-luc-luong-cuu-hoa-va-cuu-ho-tinh-cam-tuc-lam-nhiem-vu-tai-khu-vuc-xay-ra-dong-dat-8243-8583.jpeg&q=75" alt="甘肃省消防救援力量在地震灾区执行救援任务。图：中国日报（China Daily）"></div><p align="center"><em>甘肃省消防救援力量在地震灾区执行救援任务。图：中国日报（China Daily）</em></p>
 
 （又訊）12月14日凌晨，中国西北部甘肃省白银市会宁县发生5.8级地震。据中国官方媒体报道，此次地震已造成至少39人死亡、88人受伤。
 
@@ -2290,7 +2330,7 @@ quangcaohoavan09@gmail.com;
 
 正在美国迈阿密出席二十国集团（G20）峰会的中国国家主席习近平作出重要指示，要求有关职能力量全力开展搜救工作，最大限度减少人命伤亡，密切监测震情动态，切实防范次生灾害发生。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_14/1-luc-luong-cuu-hoa-va-cuu-ho-tinh-cam-tuc-trien-khai-cong-tac-cuu-nan-tai-khu-vuc-xay-ra-dong-dat-9638-7030.jpeg?w=1200&ssl=1&quality=75" alt="1-Lực lượng cứu hỏa và cứu hộ tỉnh Cam Túc triển khai công tác cứu nạn tại khu vực xảy ra động đất.jpeg"></div><p align="center"><em>1-Lực lượng cứu hỏa và cứu hộ tỉnh Cam Túc triển khai công tác cứu nạn tại khu vực xảy ra động đất.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2F1-luc-luong-cuu-hoa-va-cuu-ho-tinh-cam-tuc-trien-khai-cong-tac-cuu-nan-tai-khu-vuc-xay-ra-dong-dat-9638-7030.jpeg&q=75" alt="1-Lực lượng cứu hỏa và cứu hộ tỉnh Cam Túc triển khai công tác cứu nạn tại khu vực xảy ra động đất.jpeg"></div><p align="center"><em>1-Lực lượng cứu hỏa và cứu hộ tỉnh Cam Túc triển khai công tác cứu nạn tại khu vực xảy ra động đất.jpeg</em></p>
 
 甘肃省消防救援队伍在地震发生区域开展抢险救灾工作。图：中国日报（China Daily）
 
@@ -2298,7 +2338,7 @@ quangcaohoavan09@gmail.com;
 
 据中国中央电视台（CCTV）播出的画面显示，在救援人员正在开展搜救作业的区域，倒塌建筑物的废墟上覆盖着一层积雪。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_14/2-luc-luong-chuc-nang-tim-kiem-cuu-nan-tai-khu-vuc-xay-ra-dong-dat-6631-5776.jpeg?w=1200&ssl=1&quality=75" alt="2-Lực lượng chức năng tìm kiếm, cứu nạn tại khu vực xảy ra động đất.jpeg"></div><p align="center"><em>2-Lực lượng chức năng tìm kiếm, cứu nạn tại khu vực xảy ra động đất.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2F2-luc-luong-chuc-nang-tim-kiem-cuu-nan-tai-khu-vuc-xay-ra-dong-dat-6631-5776.jpeg&q=75" alt="2-Lực lượng chức năng tìm kiếm, cứu nạn tại khu vực xảy ra động đất.jpeg"></div><p align="center"><em>2-Lực lượng chức năng tìm kiếm, cứu nạn tại khu vực xảy ra động đất.jpeg</em></p>
 
 职能部门救援力量在地震灾区进行搜救作业。图：中国日报（China Daily）
 
@@ -2312,7 +2352,7 @@ quangcaohoavan09@gmail.com;
 
 12月14日凌晨，中国西北部发生地震，至少14人遇难。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=1200&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -2326,7 +2366,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引菲律宾媒体12月13日报道，一架直升机当天在菲律宾首都地区蒙廷卢帕市起飞后不久坠毁，机上5人受伤并被送医治疗。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=1200&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -2340,7 +2380,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道， 菲律宾火山地震研究所12月13日表示，坎拉翁火山当天清晨连续发生两次中等强度爆发式喷发，前后历时17分钟。西内格罗斯省两地出现火山灰飘落。目前，该火山维持2级警戒。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_13/f3476a52-3a4c-40b4-ba94-74c213bffa20-zsite-4615-1809.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月13日清晨，菲律宾坎拉翁火山连续发生两次中等强度爆发式喷发。菲律宾火山地震研究所供图"></div><p align="center"><em>当地时间12月13日清晨，菲律宾坎拉翁火山连续发生两次中等强度爆发式喷发。菲律宾火山地震研究所供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Ff3476a52-3a4c-40b4-ba94-74c213bffa20-zsite-4615-1809.jpg&q=75" alt="当地时间12月13日清晨，菲律宾坎拉翁火山连续发生两次中等强度爆发式喷发。菲律宾火山地震研究所供图"></div><p align="center"><em>当地时间12月13日清晨，菲律宾坎拉翁火山连续发生两次中等强度爆发式喷发。菲律宾火山地震研究所供图</em></p>
 
 菲火山地震研究所监测信息显示，第一次喷发发生于当天清晨4时35分至清晨4时36分，持续约1分钟；第二次发生于清晨4时42分至清晨4时52分，持续约10分钟。两次喷发产生的火山灰柱均升至火山口上方约3000米，随后向西偏南方向飘散。
 
@@ -2364,7 +2404,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社消息，据菲律宾媒体13日报道，该国甲米地省日前发生一起运钞车劫案，7名武装人员劫持运钞车并抢走大约2亿菲律宾比索（约合312万美元）的现金，目前案件正在调查中。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=1200&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -2378,7 +2418,7 @@ quangcaohoavan09@gmail.com;
 
 军工厂爆炸致11死1772伤，爆炸时天空腾起巨大蘑菇云，塞尔维亚宣布全国哀悼三天，两地进入紧急状态，最新情况汇总
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_13/hien-truong-vu-no-3736-6634.jpg?w=1200&ssl=1&quality=75" alt="12月12日在塞尔维亚首都贝尔格莱德西南郊区巴里奇拍摄的爆炸现场（无人机照片）。新华社发"></div><p align="center"><em>12月12日在塞尔维亚首都贝尔格莱德西南郊区巴里奇拍摄的爆炸现场（无人机照片）。新华社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_13%2Fhien-truong-vu-no-3736-6634.jpg&q=75" alt="12月12日在塞尔维亚首都贝尔格莱德西南郊区巴里奇拍摄的爆炸现场（无人机照片）。新华社发"></div><p align="center"><em>12月12日在塞尔维亚首都贝尔格莱德西南郊区巴里奇拍摄的爆炸现场（无人机照片）。新华社发</em></p>
 
 据中新社报导，当地时间12日凌晨，塞尔维亚首都贝尔格莱德郊区巴里奇地区一军工厂发生重大爆炸事故。目前，救援工作仍在继续。
 
@@ -2412,7 +2452,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，塞尔维亚内务部应急管理部门负责人12月12日说，当天凌晨，首都贝尔格莱德郊区一家军工厂发生剧烈爆炸，已造成人员死亡，另有约700人受伤。目前具体死亡人数尚未公布。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_12/photo-2026-12-11-23-09-53-20261212-051036-20261212-051425-2424-1247jpeg-1-6831-5552.jpg?w=1200&ssl=1&quality=75" alt="从远处拍摄的Prva Iskra Namenska专用工业工厂爆炸现场。图：TELEGRAM"></div><p align="center"><em>从远处拍摄的Prva Iskra Namenska专用工业工厂爆炸现场。图：TELEGRAM</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_12%2Fphoto-2026-12-11-23-09-53-20261212-051036-20261212-051425-2424-1247jpeg-1-6831-5552.jpg&q=75" alt="从远处拍摄的Prva Iskra Namenska专用工业工厂爆炸现场。图：TELEGRAM"></div><p align="center"><em>从远处拍摄的Prva Iskra Namenska专用工业工厂爆炸现场。图：TELEGRAM</em></p>
 
 塞内务部应急管理部门负责人卢卡·恰乌希奇在现场对媒体说，遇难者中包括一名消防救援人员。军工厂在爆炸中几乎被夷为平地，周边大量民房严重受损，部分房屋坍塌。消防救援人员已阻止火势向其他区域蔓延，正在逐户搜寻被困人员。
 
@@ -2476,7 +2516,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，塞尔维亚媒体报道，当地时间12月12日凌晨，塞首都贝尔格莱德西南郊区巴里奇地区发生多次爆炸，暂不清楚事故原因。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=1200&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -2490,13 +2530,13 @@ quangcaohoavan09@gmail.com;
 
 据越通社报道，12月11日，在越南国会主席陈青敏对俄罗斯进行正式访问期间，越南国会副主席、越俄友好议员小组主席阮克定在俄罗斯联邦委员会驻地会见了俄罗斯联邦委员会第一副主席、俄越国会合作工作组主席安德烈·亚茨金（A.V. Yatskin）。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_12/potal-pho-chu-tich-quoc-hoi-nguyen-khac-dinh-lam-viec-voi-pho-chu-tich-thu-nhat-hoi-dong-lien-bang-nga-av-yatskin-1-9104-7921.jpg?w=1200&ssl=1&quality=75" alt="越南国会副主席、越俄友好议员小组主席阮克定会见俄罗斯联邦委员会第一副主席、俄越国会合作工作组主席安德烈·亚茨金。图自越通社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-pho-chu-tich-quoc-hoi-nguyen-khac-dinh-lam-viec-voi-pho-chu-tich-thu-nhat-hoi-dong-lien-bang-nga-av-yatskin-1-9104-7921.jpg&q=75" alt="越南国会副主席、越俄友好议员小组主席阮克定会见俄罗斯联邦委员会第一副主席、俄越国会合作工作组主席安德烈·亚茨金。图自越通社"></div>
 
 会谈中，双方围绕越南国会主席与俄罗斯联邦委员会主席会谈所取得的成果，就拓展合作内容交换意见；同时相互通报了两个小组的运行情况，《越南国会与俄罗斯联邦委员会2026—2029年阶段联合行动计划》的实施进度和举措。
 
 双方就发挥越俄友好议员小组及两国立法机构的作用进行了探讨，强调应加强立法经验交流，完善法律框架，推动落实两国高层达成的各项协议，并加强对协议落实情况的监督，为双边合作项目和计划顺利实施创造有利条件。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_12/potal-pho-chu-tich-quoc-hoi-nguyen-khac-dinh-lam-viec-voi-pho-chu-tich-thu-nhat-hoi-dong-lien-bang-nga-av-yatskin-2-9629-2509.jpg?w=1200&ssl=1&quality=75" alt="potal-pho-chu-tich-quoc-hoi-nguyen-khac-dinh-lam-viec-voi-pho-chu-tich-thu-nhat-hoi-dong-lien-bang-nga-av-yatskin-2.jpg"></div><p align="center"><em>potal-pho-chu-tich-quoc-hoi-nguyen-khac-dinh-lam-viec-voi-pho-chu-tich-thu-nhat-hoi-dong-lien-bang-nga-av-yatskin-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fpotal-pho-chu-tich-quoc-hoi-nguyen-khac-dinh-lam-viec-voi-pho-chu-tich-thu-nhat-hoi-dong-lien-bang-nga-av-yatskin-2-9629-2509.jpg&q=75" alt="potal-pho-chu-tich-quoc-hoi-nguyen-khac-dinh-lam-viec-voi-pho-chu-tich-thu-nhat-hoi-dong-lien-bang-nga-av-yatskin-2.jpg"></div><p align="center"><em>potal-pho-chu-tich-quoc-hoi-nguyen-khac-dinh-lam-viec-voi-pho-chu-tich-thu-nhat-hoi-dong-lien-bang-nga-av-yatskin-2.jpg</em></p>
 
 越南国会副主席、越俄友好议员小组主席阮克定会见俄罗斯联邦委员会第一副主席、俄越国会合作工作组主席安德烈·亚茨金。图自越通社
 
@@ -2514,7 +2554,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社12月12日援引日本共同社报道，日本一架载有3人的小型飞机12月11日在爱媛县附近海域坠毁，机上3人下落不明。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_08/screenshot-2026-08-27-142833-9605-876-911-3797.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_08%2Fscreenshot-2026-08-27-142833-9605-876-911-3797.png&q=75"></div>
 
 报道称，涉事飞机当天执行飞行员培训任务，于当地时间12月11日上午8时10分左右从大分机场起飞，原计划于上午9时30分左右返回该机场，但途中在爱媛县附近海域上空失联。
 
@@ -2532,7 +2572,7 @@ quangcaohoavan09@gmail.com;
 
 当地时间12月11日，英国政府宣布正紧急调查本国公民个人数据从6个国家出入境管理系统中泄露的风险。在面临信息泄露风险的数百万名人员中，有多位是知名政要、英国王室成员以及各大科技集团领导。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_12/screenshot-2026-12-12-at-075932-352-5527-3143-7170.png?w=1200&ssl=1&quality=75" alt="12月11日，尼日利亚移民局（NIS）就边境管控系统数据泄露指控发布官方通告。图：NIS/X"></div><p align="center"><em>12月11日，尼日利亚移民局（NIS）就边境管控系统数据泄露指控发布官方通告。图：NIS/X</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fscreenshot-2026-12-12-at-075932-352-5527-3143-7170.png&q=75" alt="12月11日，尼日利亚移民局（NIS）就边境管控系统数据泄露指控发布官方通告。图：NIS/X"></div><p align="center"><em>12月11日，尼日利亚移民局（NIS）就边境管控系统数据泄露指控发布官方通告。图：NIS/X</em></p>
 
 此前，在美工作的网络安全研究专家伊顿·兹维尔（Eaton Zveare）披露，在尼日利亚、埃塞俄比亚、斐济、斯里兰卡、赞比亚和加纳的出入境管理系统中发现了安全漏洞。这些漏洞可能使未经授权的访问者非法获取护照信息、签证申请档案、指纹、出行轨迹以及其他多项个人隐私数据。
 
@@ -2550,7 +2590,7 @@ quangcaohoavan09@gmail.com;
 
 当地时间12月11日，美国总统唐纳德·特朗普表示，他已与俄罗斯总统弗拉基米尔·普京通电话，俄罗斯领导人同意在节日期间于乌克兰境内实施两阶段停火协议，同时双方还敲定了将于下周交换数千名俄乌战俘的相关协议。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_12/anh-viber-2026-12-12-06-54-50-131-4802-6655-3679-5623.jpg?w=1200&ssl=1&quality=75" alt="4月11日战俘交换行动中，获释的乌克兰战俘被送往乌克兰北部边境地区的一家医院。图：Peter Druk/新华社"></div><p align="center"><em>4月11日战俘交换行动中，获释的乌克兰战俘被送往乌克兰北部边境地区的一家医院。图：Peter Druk/新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_12%2Fanh-viber-2026-12-12-06-54-50-131-4802-6655-3679-5623.jpg&q=75" alt="4月11日战俘交换行动中，获释的乌克兰战俘被送往乌克兰北部边境地区的一家医院。图：Peter Druk/新华社"></div><p align="center"><em>4月11日战俘交换行动中，获释的乌克兰战俘被送往乌克兰北部边境地区的一家医院。图：Peter Druk/新华社</em></p>
 
 普京总统还表示，两国领导人的此次通话还促成特朗普总统作出承诺，将释放本月早些时候遭美国国土安全部拘留的一名俄罗斯记者。
 
@@ -2791,29 +2831,3 @@ quangcaohoavan09@gmail.com;
 值此，市领导向历任主教赠送圣诞礼物，致以节日祝贺。
 
 標籤：胡志明市、春禄教区、同奈市、主教府、张氏碧幸、若望主教、多明我、圣诞节、元旦、天主教
-
-
----
-### 优化运行调度，提升胡志明市防潮防涝项目成效
-
-*2026-12-18 17:31｜国雄*
-
-12月18日中午，越南农业与环境部副部长、建设工程竣工验收检查委员会主席阮黄协率工作代表团，检查胡志明市涉及气候变暖因素的防潮防涝项目一期工程全部竣工验收工作。工作期间，代表团实地考察胡志明市芽皮乡芒蕉防潮闸。这是该项目的一项重点工程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fimg-9783-1042-5116.jpeg&q=75" alt="越南农业与环境部副部长阮黄协实地检查在胡志明市芽皮乡的芒蕉防潮闸。图：国雄"></div><p align="center"><em>越南农业与环境部副部长阮黄协实地检查在胡志明市芽皮乡的芒蕉防潮闸。图：国雄</em></p>
-
-越南农业与环境部副部长阮黄协评价称，根据实地监测结果，该项目基本实现既定目标。若进一步做好测算、调整并优化工程运行调度，项目成效有望超过最初设定的目标。
-
-阮黄协副部长提醒，各单位须继续核查并完善运行规程，根据降雨和潮汐变化，测算并制定合理的闸门调度方案。工程运行须确保能够降低系统水位，主动腾出蓄水空间，以便在发生强降雨时协助排水，尤其是在降雨与高潮位同时出现的情况下。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fimg-9784-4261-8218.jpeg&q=75" alt="du-an-ngan-trieu-1.jpeg"></div><p align="center"><em>du-an-ngan-trieu-1.jpeg</em></p>
-
-芒蕉中心调度楼负责调度整个防潮闸系统的运行。图：国雄
-
-阮黄协副部长表示，南面都市的内涝主要由潮汛和降雨造成。对于胡志明市，防潮项目一期工程有能力保护570平方公里区域免于受淹。如果继续实施二期工程，保护范围可再扩大约400平方公里。然而，要从根本上解决内涝问题，胡志明市仍须研究更多防范降雨引发内涝的措施，确保防潮系统与城市排水基础设施协调配套。
-
-胡志明市防潮项目是一项重点水利工程，旨在控制潮汛引发的内涝，调节河流、及涌渠系统水位，协助排放雨水，并适应气候变化。项目包括8座防潮闸、6公里沿河堤坝及护岸、沿堤41座小型闸门，以及抽水能力约为每秒120立方米的泵站系统。
-
-预计该项目将于12月27日竣工并正式投入运行。
-
-標籤：胡志明市防潮防涝项目、气候变暖、芒蕉防潮闸、越南农业与环境部、阮黄协、城市排水基础设施、沿河堤坝与护岸工程、气候变化适应

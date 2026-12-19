@@ -1,10 +1,156 @@
+### 公共交通融入年轻人生活 学生通勤省钱又方便
+
+*2026-12-19 02:44｜Nadiah Zamlus*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7f1a0ff35558e5857e811bd5343ed115.jpg&q=75" alt="公共交通融入年轻人生活 学生通勤省钱又方便"></div><p align="center"><em>公共交通融入年轻人生活 学生通勤省钱又方便</em></p>
+
+随着 莎阿南轻快铁第三干线 （LRT3）于今年6月 通车 ，巴生谷西部地区居民如今多了一项出行选择，路线连接万达镇、八打灵再也及巴生佐汉斯迪亚，进一步扩大公共交通网络。
+
+对部分民众而言，公共交通已不再只是替代私人交通工具的选项，而是逐渐融入日常生活，成为通勤及外出的重要方式。
+
+学生群体是公共交通的主要使用者之一。由于尚未拥有私人交通工具，或希望减轻汽车拥有及使用成本，大学巴士、客货车和轨道交通成为他们往返住家、校园及其他地点的主要代步方式。
+
+雪州管理与科学大学（MSU）3名学生的出行经历，反映公共交通在年轻群体日常生活中扮演着重要角色，不仅提供便利，也有助节省交通开销，让他们不必事事依赖私人交通工具。
+
+交通部长陆兆福去年曾以数据说明公共交通对缓解道路拥堵的重要性。他指出，一趟列车每次可载送约300名乘客，相当于减少约300辆汽车同时行驶在道路上。
+
+“如果每人每天使用公共交通两次，就能减少50万辆汽车在路上行驶。试想，如果没有公共交通系统，我国的交通拥堵情况肯定会更加严重。”
+
+经济部长阿克玛纳斯鲁拉今年5月也指出，轨道交通及巴士乘客人数增加，反映人民的生活方式正在转变，也显示他们在管理日常开销方面变得更加谨慎。
+
+数据显示，今年4月轨道交通每日平均乘客量达到108万5580人次，较3月增加7.6%。
+
+19岁的吴振恒（译音，Alan Ng Zhen Heng）表示，LRT3的路线让他出行更加方便，也省去了城市驾驶者经常面对的烦恼，即寻找停车位。
+
+他说，自己开车不仅需要支付汽油费，还必须额外准备停车费。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbc560344a4c4c89f91741c7ff1d7beb3.jpg&q=75"></div>
+
+这类情况并不罕见。全球咨询公司波士顿咨询集团（BCG）在《解锁城市》（Unlocking Cities）报告中指出，吉隆坡居民平均每天花费25分钟寻找停车位。
+
+“搭乘公共交通就不必太担心停车问题，而且能够更快抵达目的地，尤其是在晚上。”
+
+他说，日常出行时，他会使用My50月票，相较于每次乘搭公共交通都支付车资，这种方式更加经济。
+
+不过，公共交通也并非毫无不足。他坦言，轻快铁偶尔在特定时段出现延误，仍会影响出行安排。
+
+21岁的莎丝米达则表示，尽管自己已经考获驾驶执照，但不代表每次出行都会优先选择开车。
+
+她指出，汽油费有时高达数百令吉，因此自己更倾向于使用公共交通，包括LRT3。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F476a1aa522a8422e61fd574f9482fe48.jpg&q=75"></div>
+
+她从巴生住家附近的车站出发，约45分钟即可抵达目的地，单程车资为4令吉50仙。不过，使用My50月票后，整体交通开销变得更加容易控制。
+
+“从费用角度来看，My50确实更省钱，我不必每次乘搭轻快铁时都另外掏钱。”
+
+她说，乘搭列车的体验也会因时段而有所不同。清晨时段通常还有座位，但傍晚放工时段则会变得更加拥挤。
+
+虽然她不介意站着乘车，但希望其他乘客能够提高意识，主动让座给年长者及有需要的人士。
+
+她认为，减少对私人交通工具的依赖或许看似只是小小的举动，但随着越来越多人选择公共交通，道路上的车辆数量也能相应减少。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F562d03fd8c7432091298cc5f216571e7.jpg&q=75"></div>
+
+21岁的杜拉图迈拉认为，LRT3是实用的出行选择，尤其是前往医院等经常面对停车位不足问题的地点时，更能发挥便利。
+
+对她而言，交通开销并非唯一考量。选择自行开车，还必须把寻找停车位及面对交通拥堵所耗费的时间，纳入出行成本。
+
+“如果搭乘公共交通，我通常只需花费不到20令吉；如果自己开车，费用可能更高。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F85af2e75c353d03f1911a0684adbae09.jpg&q=75" alt="雪州多区空气污染恶化 佐汉斯迪亚及巴生居全国前列"></div><p align="center"><em>雪州多区空气污染恶化 佐汉斯迪亚及巴生居全国前列</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F67d43a70eada0564eb0f749bf896601c.jpg&q=75" alt="LRT3智能列车系统创全国纪录 每年料省500万减碳32%"></div><p align="center"><em>LRT3智能列车系统创全国纪录 每年料省500万减碳32%</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fc22019db71c32ceb828c2cd9e172b8fe.webp&q=75" alt="LRT3发展兼顾步行·微型交通 雪州打造安全便捷出行环境"></div><p align="center"><em>LRT3发展兼顾步行·微型交通 雪州打造安全便捷出行环境</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F187bf8dee9d22c5acd25cfbe4b48f9a6.jpg&q=75" alt="安全准时可靠是关键 鼓励民众使用公共交通"></div><p align="center"><em>安全准时可靠是关键 鼓励民众使用公共交通</em></p>
+
+標籤：LRT3、佐汉斯迪亚、巴生、学生
+
+
+---
+### 忧手续费转嫁消费者 FOMCA促TNG重新检讨收费
+
+*2026-12-19 02:30｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fee9e35282d72783af72da005ee61f70c.webp&q=75" alt="忧手续费转嫁消费者 FOMCA促TNG重新检讨收费"></div><p align="center"><em>忧手续费转嫁消费者 FOMCA促TNG重新检讨收费</em></p>
+
+（莎阿南19日讯）马来西亚消费人协会联合会（FOMCA）呼吁，一触即通数字私人有限公司（TNG Digital）重新检讨向商家 征收交易手续费 的决定，以免有关措施从明年1月1日起生效后，加重消费者及小商家的经济负担。
+
+据《阳光日报》报道，FOMCA总执行长沙拉瓦南指出，这项收费可能增加小商家的营运成本，进而促使他们将额外开销转嫁给消费者。
+
+他强调，商家不应通过直接征收附加费，或调涨商品及服务价格的方式，将交易手续费转嫁给消费者。
+
+“消费者目前已经面对生活成本压力，不应该因为选择数码支付方式就必须承担额外费用。”
+
+他说，有关收费也可能促使商家为了避免额外成本而重新采用现金交易，进而影响国家推动无现金交易的努力。
+
+针对部分商家开始规定顾客只能以现金付款，沙拉瓦南指出，这反映小商家在承担数码交易成本方面所面对的两难处境。
+
+因此，他认为政府，尤其是 财政部 及国家银行有必要介入，确保无现金支付的发展不会加重消费者及商家的负担。
+
+他说，建议措施包括暂缓落实收费，直到完成影响评估及与相关利益方展开协商，同时维持收费豁免，尤其是针对商家的豁免安排。
+
+他也建议国内贸易及生活成本部（KPDN）与国家银行加强监督，并设立明确的投诉机制，以便处理商家向消费者额外收费的问题。
+
+FOMCA也建议更多数码支付服务供应商，为商家提供收费较低甚至免手续费的支付方案。
+
+“数码化本应协助降低商业营运成本，让消费者的交易更加便利，而不是为人民带来新的经济负担。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F02%2F248f1a1a5a60330c19c0973a0c6ca5d9.jpg&q=75" alt="TNG明年如期征0.5%手续费 月交易额低于RM4000商家豁免"></div><p align="center"><em>TNG明年如期征0.5%手续费 月交易额低于RM4000商家豁免</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fc197f60de9f2d3f405684134804d6593.jpg&q=75" alt="刘镇东：网安成本须有人承担 政府不干预TNG征MDR决定"></div><p align="center"><em>刘镇东：网安成本须有人承担 政府不干预TNG征MDR决定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2F1a1af92bd078fa492b61ad22468a7ef0.jpg&q=75" alt="调查印尼号码发威胁信息 法迪拉：液化天然气设施加强安保"></div><p align="center"><em>调查印尼号码发威胁信息 法迪拉：液化天然气设施加强安保</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2020%2F01%2F21feab0849252e69c1c85cd4f9cb3678.jpg&q=75" alt="无现金支付渐普及 FOMCA：消费者仍应有现金选择"></div><p align="center"><em>无现金支付渐普及 FOMCA：消费者仍应有现金选择</em></p>
+
+標籤：TNG、FOMCA、手续费、一触即通电子钱包
+
+
+---
+### 气象局向彭亨柔佛发黄色警报 持续降雨至下周一
+
+*2026-12-19 02:24｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F45ea27967027c454bea7cca7b13af8c4.png&q=75" alt="气象局向彭亨柔佛发黄色警报 持续降雨至下周一"></div><p align="center"><em>气象局向彭亨柔佛发黄色警报 持续降雨至下周一</em></p>
+
+（莎阿南19日讯）马来西亚气象局针对彭亨及柔佛多个地区发布黄色持续降雨警报，警报从今日起生效，直至下周一（21日）。
+
+气象局发文告指出，彭亨州受影响地区包括云冰、北根及关丹；柔佛州则包括丰盛港、哥打丁宜、居銮、古来及新山。
+
+根据气象局的天气预测模型分析，半岛东部的东风气流预计将持续至本月24日，可能导致彭亨及柔佛上述地区在这段期间持续降雨。
+
+民众可通过气象局官方网站、官方社交媒体平台，以及myCuaca手机应用程式，查询最新天气资讯。
+
+如有疑问，可拨打气象局热线1-300-22-1638。
+
+极强厄尔尼诺来袭 大马明年1月起迎酷热干旱
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F89c0d37910f60d6a509100b6463efb30.png&q=75" alt="极强厄尔尼诺来袭 大马明年1月起迎酷热干旱"></div>
+
+雪州3县区雷雨预警至傍晚6时 气象局促民众留意最新天气资讯
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fca3117b463b348ca90ddef06928a4dcc.jpg&q=75" alt="雪州3县区雷雨预警至傍晚6时 气象局促民众留意最新天气资讯"></div>
+
+雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff8591c8524946708169c80662411bc96.webp&q=75" alt="雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Fb32a7b107748f7437b5fc3f545934867.webp&q=75" alt="雷雨持续 雪隆与多州续有雨至7pm"></div><p align="center"><em>雷雨持续 雪隆与多州续有雨至7pm</em></p>
+
+標籤：气象局、彭亨、柔佛、黄色警报、降雨
+
+
+---
 ### KFitness进驻巨盟批发城 健身空间融入生活体验
 
 *2026-12-19 02:13｜Advertorial*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e0d12ba56e56ebfe3dd3aecabef83c6e.jpg?w=800&ssl=1&quality=75" alt="KFitness进驻巨盟批发城 健身空间融入生活体验"></div><p align="center"><em>KFitness进驻巨盟批发城 健身空间融入生活体验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe0d12ba56e56ebfe3dd3aecabef83c6e.jpg&q=75" alt="KFitness进驻巨盟批发城 健身空间融入生活体验"></div><p align="center"><em>KFitness进驻巨盟批发城 健身空间融入生活体验</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2001043de6d0b5735a59358344e38b99.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2001043de6d0b5735a59358344e38b99.jpg&q=75"></div>
 
 （巴生19日讯） 巴生巨盟批发城 （GM Klang）迎来全新现代化健身中心KFitness，结合动感音乐、炫酷灯光及宽敞训练空间，为健身爱好者带来有别于传统健身房的独特运动体验。
 
@@ -26,7 +172,7 @@ KFitness创办人萧国华（译音，Kenny Siew Kok Wah）在创立品牌前，
 
 这套经营方式也帮助KFitness建立独特的运动氛围，尤其通过现代化设施及充满活力的环境，吸引年轻世代参与，让健身逐渐融入日常生活。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b30933e8970d6586fe3b1a1b7aef90a5.jpg?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb30933e8970d6586fe3b1a1b7aef90a5.jpg&q=60"></div>
 
 在寻求八打灵再也以外的扩展机会时，萧国华看好巴生市场的发展潜力，主要考量当地人口密度、消费者购买力，以及市场对大型现代化健身设施的需求。
 
@@ -42,13 +188,13 @@ GM Klang总经理陈向慧指出，KFitness进驻反映商场持续提升商业�
 
 “当访客有更多理由到访并停留在这里，GM Klang商家的业务也将拥有更大的发展机会。”
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b1ee9f2ec54c797d71353b3748d3287e.jpg?w=800&ssl=1&quality=75" alt="2026 MyOKU嘉年华 残疾企业家翻倍至24人"></div><p align="center"><em>2026 MyOKU嘉年华 残疾企业家翻倍至24人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb1ee9f2ec54c797d71353b3748d3287e.jpg&q=75" alt="2026 MyOKU嘉年华 残疾企业家翻倍至24人"></div><p align="center"><em>2026 MyOKU嘉年华 残疾企业家翻倍至24人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/eb6fa47ef550b8af2c9fe0d0262a70bb.jpg?w=800&ssl=1&quality=75" alt="GM Klang迎来PISB最大分店 获大马纪录大全认证"></div><p align="center"><em>GM Klang迎来PISB最大分店 获大马纪录大全认证</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Feb6fa47ef550b8af2c9fe0d0262a70bb.jpg&q=75" alt="GM Klang迎来PISB最大分店 获大马纪录大全认证"></div><p align="center"><em>GM Klang迎来PISB最大分店 获大马纪录大全认证</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/90862ea67f27b780d16b59b62930ce16.jpg?w=800&ssl=1&quality=75" alt="GM Klang环保清洁走出批发城 吸引逾50人响应护环境"></div><p align="center"><em>GM Klang环保清洁走出批发城 吸引逾50人响应护环境</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F90862ea67f27b780d16b59b62930ce16.jpg&q=75" alt="GM Klang环保清洁走出批发城 吸引逾50人响应护环境"></div><p align="center"><em>GM Klang环保清洁走出批发城 吸引逾50人响应护环境</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/e35ca6f4f8619af3c004a45443e7b2ac.jpg?w=800&ssl=1&quality=75" alt="助残企拓展销售市场 GM Klang打造包容商圈"></div><p align="center"><em>助残企拓展销售市场 GM Klang打造包容商圈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fe35ca6f4f8619af3c004a45443e7b2ac.jpg&q=75" alt="助残企拓展销售市场 GM Klang打造包容商圈"></div><p align="center"><em>助残企拓展销售市场 GM Klang打造包容商圈</em></p>
 
 標籤：巴生巨盟批发城、健身房、KFitness
 
@@ -76,11 +222,11 @@ GM Klang总经理陈向慧指出，KFitness进驻反映商场持续提升商业�
 
 此外，政府将拨出2070万令吉初步拨款予国家网络安全机构，为207个联邦公共服务机构展开脆弱性评估及渗透测试。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/64eade7de3a246f8cc03476794c217d0.jpg?w=800&ssl=1&quality=75" alt="法米：未发现重大网络威胁 加快转向量子安全通讯系统"></div><p align="center"><em>法米：未发现重大网络威胁 加快转向量子安全通讯系统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F64eade7de3a246f8cc03476794c217d0.jpg&q=75" alt="法米：未发现重大网络威胁 加快转向量子安全通讯系统"></div><p align="center"><em>法米：未发现重大网络威胁 加快转向量子安全通讯系统</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/81e94274c8e4a286340eab94f8aba191.jpg?w=800&ssl=1&quality=75" alt="应对网络危害勿各自为政 法米促加强跨境监管合作"></div><p align="center"><em>应对网络危害勿各自为政 法米促加强跨境监管合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F81e94274c8e4a286340eab94f8aba191.jpg&q=75" alt="应对网络危害勿各自为政 法米促加强跨境监管合作"></div><p align="center"><em>应对网络危害勿各自为政 法米促加强跨境监管合作</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2017/01/6d833bc443cdde7e31b263281f348e5d.jpg?w=800&ssl=1&quality=75" alt="国内金融机构仍具韧性 国行：网络风险仍居首"></div><p align="center"><em>国内金融机构仍具韧性 国行：网络风险仍居首</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2017%2F01%2F6d833bc443cdde7e31b263281f348e5d.jpg&q=75" alt="国内金融机构仍具韧性 国行：网络风险仍居首"></div><p align="center"><em>国内金融机构仍具韧性 国行：网络风险仍居首</em></p>
 
 標籤：网络威胁、网络攻击、干扰
 
@@ -90,9 +236,9 @@ GM Klang总经理陈向慧指出，KFitness进驻反映商场持续提升商业�
 
 *2026-12-19 01:33｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a2bf12f5073d2364a2b83b5b1cb143ee.jpg?w=800&ssl=1&quality=75" alt="黄思汉确诊骨痛热症 暂停实体行程居家休养"></div><p align="center"><em>黄思汉确诊骨痛热症 暂停实体行程居家休养</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa2bf12f5073d2364a2b83b5b1cb143ee.jpg&q=75" alt="黄思汉确诊骨痛热症 暂停实体行程居家休养"></div><p align="center"><em>黄思汉确诊骨痛热症 暂停实体行程居家休养</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/be59baf86596d0ba07c4fa304111269e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbe59baf86596d0ba07c4fa304111269e.jpg&q=75"></div>
 
 （莎阿南19日讯）雪兰莪投资、贸易及公共交通行政议员黄思汉确诊感染骨痛热症，目前遵照医生指示在家休养，并暂时暂停所有实体行程，工作则继续在线上跟进。
 
@@ -110,21 +256,21 @@ GM Klang总经理陈向慧指出，KFitness进驻反映商场持续提升商业�
 
 物流中心料创300职缺 黄思汉：8成留给大马人
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/66e46271739d2ba856ea5aa7c6232164.jpg?w=800&ssl=1&quality=75" alt="物流中心料创300职缺 黄思汉：8成留给大马人"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F66e46271739d2ba856ea5aa7c6232164.jpg&q=75" alt="物流中心料创300职缺 黄思汉：8成留给大马人"></div>
 
 金銮区第十届百家米活动开跑 黄思汉邀民众捐米共享百家饭
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/ea4fe13e980e6f026a6edbe72744bde7.jpg?w=800&ssl=1&quality=75" alt="金銮区第十届百家米活动开跑 黄思汉邀民众捐米共享百家饭"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fea4fe13e980e6f026a6edbe72744bde7.jpg&q=75" alt="金銮区第十届百家米活动开跑 黄思汉邀民众捐米共享百家饭"></div>
 
 即日起开放申请佳节购物券 助金銮区选民“过好年”
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/06ade99c3b285017667233a69d23f28f.jpg?w=800&ssl=1&quality=30" alt="即日起开放申请佳节购物券 助金銮区选民“过好年”"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F06ade99c3b285017667233a69d23f28f.jpg&q=30" alt="即日起开放申请佳节购物券 助金銮区选民“过好年”"></div>
 
 雪州精明巴士接驳TBG与LRT 黄思汉：鼓励民众乘搭
 
 Suhaila Shahrul Annuar
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5792875bd73eaab6a7aad5bbaf3fb2e5.jpg?w=800&ssl=1&quality=75" alt="雪州精明巴士接驳TBG与LRT 黄思汉：鼓励民众乘搭"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5792875bd73eaab6a7aad5bbaf3fb2e5.jpg&q=75" alt="雪州精明巴士接驳TBG与LRT 黄思汉：鼓励民众乘搭"></div>
 
 標籤：黄思汉、骨痛热症、休养
 
@@ -134,7 +280,7 @@ Suhaila Shahrul Annuar
 
 *2026-12-19 01:15｜Ahmad Nahar Sulaiman*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/747ec3f9a53993678ee7d0f02c297fac.jpg?w=800&ssl=1&quality=75" alt="士拉央热水湖料明年3月竣工 430万提升工程迎重开"></div><p align="center"><em>士拉央热水湖料明年3月竣工 430万提升工程迎重开</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F747ec3f9a53993678ee7d0f02c297fac.jpg&q=75" alt="士拉央热水湖料明年3月竣工 430万提升工程迎重开"></div><p align="center"><em>士拉央热水湖料明年3月竣工 430万提升工程迎重开</em></p>
 
 （士拉央19日讯）耗资430万令吉的 士拉央热水湖 重建及提升工程预计于2027年3月竣工，届时将重新开放予公众使用。
 
@@ -152,11 +298,11 @@ Suhaila Shahrul Annuar
 
 谈及旅游发展潜力，谢安宝透露，她已与雪州旅游局展开讨论，探讨将士拉央热水湖纳入旅游配套，进一步吸引游客到访。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/3ddf87cf1e55b28639b7faaeb51ba0bc.jpg?w=800&ssl=1&quality=75" alt="推进鹅唛-乌冷地质公园申遗 士拉央热水湖斥资450万提升"></div><p align="center"><em>推进鹅唛-乌冷地质公园申遗 士拉央热水湖斥资450万提升</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F3ddf87cf1e55b28639b7faaeb51ba0bc.jpg&q=75" alt="推进鹅唛-乌冷地质公园申遗 士拉央热水湖斥资450万提升"></div><p align="center"><em>推进鹅唛-乌冷地质公园申遗 士拉央热水湖斥资450万提升</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5018396496d73a1aa1edbd4180824aa3.jpg?w=800&ssl=1&quality=75" alt="雪州助特殊儿童升小学 谢安宝：为家长提供入学前指导"></div><p align="center"><em>雪州助特殊儿童升小学 谢安宝：为家长提供入学前指导</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5018396496d73a1aa1edbd4180824aa3.jpg&q=75" alt="雪州助特殊儿童升小学 谢安宝：为家长提供入学前指导"></div><p align="center"><em>雪州助特殊儿童升小学 谢安宝：为家长提供入学前指导</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/882b0dc90b932d75ac8ba9b15792d131.jpg?w=800&ssl=1&quality=75" alt="雪州加强水灾应对机制 两小时豪雨即启动救援戒备"></div><p align="center"><em>雪州加强水灾应对机制 两小时豪雨即启动救援戒备</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F882b0dc90b932d75ac8ba9b15792d131.jpg&q=75" alt="雪州加强水灾应对机制 两小时豪雨即启动救援戒备"></div><p align="center"><em>雪州加强水灾应对机制 两小时豪雨即启动救援戒备</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F247b4c629f8de317331526f3713e8c1b.jpg&q=75" alt="【雪州与残友同行2】放眼1%员工为OKU YANIS主动倡导企业聘用"></div><p align="center"><em>【雪州与残友同行2】放眼1%员工为OKU YANIS主动倡导企业聘用</em></p>
 
@@ -770,64 +916,6 @@ PLUS说，这些措施包括视当时交通状况，在34个策略性地点启�
 
 
 ---
-### 灵市新项目须设无障碍设施 2%停车位保留给障友
-
-*2026-12-18 09:27｜Sarah Zulkifli*
-
-八打灵再也市政厅规定新项目须设无障碍设施，2%停车位保留障友；电讯塔执照合规率仅19.43%，市长表不满。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F05%2F70c5a7a843ab640766d9b09c8824b742.jpg&q=75" alt="灵市新项目须设无障碍设施 2%停车位保留给障友"></div><p align="center"><em>灵市新项目须设无障碍设施 2%停车位保留给障友</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F267c24bed5adf3f9996037d934bce9b1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F539e49487bd3d4213de38260b75fa227.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F247b4c629f8de317331526f3713e8c1b.jpg&q=75"></div>
-
-（莎阿南18日讯）八打灵再也市政厅规定，市内所有新发展项目必须配备无障碍设施，并将总停车位的2%划为障友专属车位，全面落实通用设计原则，确保障友平等使用公共空间与便利设施。
-
-八打灵再也市长莫哈末雅兹今日在市政厅常月会议上指出，相关设施要求除了障友专属车位，也涵盖坡道、导盲砖、电梯及安全的人行道。
-
-他说，市政厅正通过无障碍城市计划，并强制所有新发展项目符合通用设计原则，借此推动建设包容性社会。
-
-上述措施也是配合每年12月3日的国际残疾人日而提出。莫哈末雅兹表示，今年庆祝活动的主题为“《残疾人权利公约》20周年：巩固进展，塑造未来”。
-
-他指出，这一主题旨在纪念《残疾人权利公约》通过20周年，强调保障障友权益的重要性，并确保他们在教育、就业、医疗保健、交通及社区生活等领域享有平等机会。
-
-他强调，当局必须持续加强障友赋权工作，包括提供障友友善的公共设施、打造无障碍环境，以及拓展更全面的参与渠道。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F12934533b253f8ff9a5d5dd805e97952.jpg&q=75"></div>
-
-目前，八打灵再也市政厅也为障友提供多项支援服务，包括免费接驳客货车、按通用设计原则打造的八打灵再也城市巴士服务，以及障友车辆贴纸网上申请系统。
-
-莫哈末雅兹表示，这些举措不仅让障友享有平等的出行便利，也确保他们有同等机会积极参与社会、经济及社区生活。
-
-他呼吁各方携手打造一个充满关怀、尊重多元，并认可每个人潜力的社会，让所有人共享八打灵再也的发展成果与福祉，不让任何人掉队。
-
-另一方面，莫哈末雅兹在会上也点出，八打灵再也区内电讯塔及传输系统运营商（TSOs）的执照申请合规率依然偏低。
-
-截至本周一（14日），市政厅已在辖区内鉴定705个电讯传输结构地点，但迄今仅有137个获得执照，合规率仅为19.43%。
-
-他透露，市政厅共收到23份执照申请，其中只有8份文件齐全，其余15份仍缺漏资料。
-
-莫哈末雅兹直言，目前的合规水平令人不满，并促请所有尚未提交执照申请的运营商立即提出申请。
-
-他也呼吁文件不齐的运营商尽快补交所需资料，以便市政厅展开评估与审批程序。
-
-他强调，对于未提交申请、仍在无有效执照下运作的运营商，市政厅将依法采取执法行动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd30e8198d1227f5050c798b334291fae.jpg&q=75" alt="八打灵再也非法工厂漂白计划开跑 市长促业者尽快提呈申请"></div><p align="center"><em>八打灵再也非法工厂漂白计划开跑 市长促业者尽快提呈申请</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fb57e21c30047719385349a693e189e00.jpg&q=75" alt="市长：伟大城市靠民众塑造 灵市厅表彰22社区"></div><p align="center"><em>市长：伟大城市靠民众塑造 灵市厅表彰22社区</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F420d949456963ebc4cf0cad59000cc21.webp&q=75" alt="持利器劫金店损失30万 警方追缉嫌犯"></div><p align="center"><em>持利器劫金店损失30万 警方追缉嫌犯</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75" alt="外籍女子遭男友泼酸灼伤 警方追缉涉案男子"></div><p align="center"><em>外籍女子遭男友泼酸灼伤 警方追缉涉案男子</em></p>
-
-標籤：八打灵再也、无障碍建设、残疾人士
-
-
----
 ### SPM泄题案3被告保释申请 怡保高庭择定下周一聆审
 
 *2026-12-18 09:02｜雪兰莪媒体团队*
@@ -1040,123 +1128,61 @@ SPM试卷外泄案3名被告向怡保高庭申请保释，高庭裁定辩方程�
 
 
 ---
-### 刘镇东：网安成本须有人承担 政府不干预TNG征MDR决定
+### 灵市新项目须设无障碍设施 2%停车位保留给障友
 
-*2026-12-18 07:11｜马新社*
+*2026-12-18 09:27｜Sarah Zulkifli*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fc197f60de9f2d3f405684134804d6593.jpg&q=75" alt="刘镇东：网安成本须有人承担 政府不干预TNG征MDR决定"></div><p align="center"><em>刘镇东：网安成本须有人承担 政府不干预TNG征MDR决定</em></p>
+八打灵再也市政厅规定新项目须设无障碍设施，2%停车位保留障友；电讯塔执照合规率仅19.43%，市长表不满。
 
-（吉隆坡18日讯）财政部副部长刘镇东说，政府优先关注数码支付生态系统中的网络安全问题，无意干预数码支付服务供应商的商业决策。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F05%2F70c5a7a843ab640766d9b09c8824b742.jpg&q=75" alt="灵市新项目须设无障碍设施 2%停车位保留给障友"></div><p align="center"><em>灵市新项目须设无障碍设施 2%停车位保留给障友</em></p>
 
-“政府理解TNG征收商户折扣率（MDR）的立场，主要是因为我们关注网安问题，而网安的成本必须有人承担。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F267c24bed5adf3f9996037d934bce9b1.jpg&q=75"></div>
 
-“就以 Touch ‘n Go 的例子，由于他们不能动用用户资金，因此，必须通过某种收费方式来承担网安成本。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F539e49487bd3d4213de38260b75fa227.jpg&q=75"></div>
 
-他今日在一触即通数码私人有限公司（TNG数码）举行的MDR记者会，针对TNG对商户二维码交易征收0.5%的MDR政策一事，这么说。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F247b4c629f8de317331526f3713e8c1b.jpg&q=75"></div>
 
-刘镇东解释，有别于商业银行获准将客户存款用于投资和贷款，使大型银行能够提供零MDR的二维码服务，电子钱包则受到大马国家银行的严格限制，不得动用客户资金，有关资金必须存放在信托账户。
+（莎阿南18日讯）八打灵再也市政厅规定，市内所有新发展项目必须配备无障碍设施，并将总停车位的2%划为障友专属车位，全面落实通用设计原则，确保障友平等使用公共空间与便利设施。
 
-有鉴于此，他说，不认同MDR收费的商家，可以选择转用其他支付服务提供商，包括不征收这项费用的银行。
+八打灵再也市长莫哈末雅兹今日在市政厅常月会议上指出，相关设施要求除了障友专属车位，也涵盖坡道、导盲砖、电梯及安全的人行道。
 
-“他们（TNG数码）已向我保证，对于有意转用其他平台的商家，他们将协助客户转用其他不征收MDR的大型银行。”
+他说，市政厅正通过无障碍城市计划，并强制所有新发展项目符合通用设计原则，借此推动建设包容性社会。
 
-刘镇东说，国家二维码基础设施让商家能够根据各自的需求和营运成本，转用其他服务提供商。
+上述措施也是配合每年12月3日的国际残疾人日而提出。莫哈末雅兹表示，今年庆祝活动的主题为“《残疾人权利公约》20周年：巩固进展，塑造未来”。
 
-他说，政府也准备与受影响的商家接洽，并协助他们完成转换。
+他指出，这一主题旨在纪念《残疾人权利公约》通过20周年，强调保障障友权益的重要性，并确保他们在教育、就业、医疗保健、交通及社区生活等领域享有平等机会。
 
-TNG数码今日重申，将维持原有决定，从2027年1月1日起，对TNG电子钱包商户二维码交易征收0.5%。
+他强调，当局必须持续加强障友赋权工作，包括提供障友友善的公共设施、打造无障碍环境，以及拓展更全面的参与渠道。
 
-该公司总执行长倪翔说，该公司过去3年已为此补贴近2亿令吉，落实收费是为了让二维码支付业务达到收支平衡。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F12934533b253f8ff9a5d5dd805e97952.jpg&q=75"></div>
 
-他说，旗下一共约有50万名活跃商家，其中64%（约32万家）因每月通过TNG二维码的收款额在4000令吉或以下，实际不会受到影响；其余36%（约18万家）月收款额超过4000令吉，须缴付0.5%的MDR。
+目前，八打灵再也市政厅也为障友提供多项支援服务，包括免费接驳客货车、按通用设计原则打造的八打灵再也城市巴士服务，以及障友车辆贴纸网上申请系统。
 
-对于每月收款超过4000令吉的商家，他说，若有意改用银行的二维码供应商，TNG 也会与联昌银行（CIMB）合作协助商家了解申请流程。
+莫哈末雅兹表示，这些举措不仅让障友享有平等的出行便利，也确保他们有同等机会积极参与社会、经济及社区生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F16fcd72b5d5db971dc4ef4d050e9cbd8.webp&q=75" alt="SARA余额不能带入2027年 受惠者受促把握期限"></div><p align="center"><em>SARA余额不能带入2027年 受惠者受促把握期限</em></p>
+他呼吁各方携手打造一个充满关怀、尊重多元，并认可每个人潜力的社会，让所有人共享八打灵再也的发展成果与福祉，不让任何人掉队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F02%2F107c554e95cea1cfd17d801e4fd9f5ee.jpg&q=75" alt="境外电商明年起须开电子发票 拼多多及Temu料受影响"></div><p align="center"><em>境外电商明年起须开电子发票 拼多多及Temu料受影响</em></p>
+另一方面，莫哈末雅兹在会上也点出，八打灵再也区内电讯塔及传输系统运营商（TSOs）的执照申请合规率依然偏低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F11%2F1f630f048cef527cd7ec513e30cc4d5d.jpg&q=75" alt="菲查获1064万张假大马税票 刘镇东：明年起推数码标签"></div><p align="center"><em>菲查获1064万张假大马税票 刘镇东：明年起推数码标签</em></p>
+截至本周一（14日），市政厅已在辖区内鉴定705个电讯传输结构地点，但迄今仅有137个获得执照，合规率仅为19.43%。
 
-標籤：刘镇东、数码、TNG
+他透露，市政厅共收到23份执照申请，其中只有8份文件齐全，其余15份仍缺漏资料。
 
+莫哈末雅兹直言，目前的合规水平令人不满，并促请所有尚未提交执照申请的运营商立即提出申请。
 
----
-### 含受管制毒性物质氢醌 Perfect Skin爽肤水被禁售
+他也呼吁文件不齐的运营商尽快补交所需资料，以便市政厅展开评估与审批程序。
 
-*2026-12-18 06:12｜雪兰莪媒体团队*
+他强调，对于未提交申请、仍在无有效执照下运作的运营商，市政厅将依法采取执法行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb0dc25459b3658e80d09748f3501bb97.jpg&q=75" alt="含受管制毒性物质氢醌 Perfect Skin爽肤水被禁售"></div><p align="center"><em>含受管制毒性物质氢醌 Perfect Skin爽肤水被禁售</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd30e8198d1227f5050c798b334291fae.jpg&q=75" alt="八打灵再也非法工厂漂白计划开跑 市长促业者尽快提呈申请"></div><p align="center"><em>八打灵再也非法工厂漂白计划开跑 市长促业者尽快提呈申请</em></p>
 
-（莎阿南18日讯）卫生部宣布，Perfect Skin爽肤水（Perfect Skin Extra Strength Rejuvenating Toner 60ml）因产品通知有效期已届满，且被检出含有受管制毒性物质氢醌（Hydroquinone），已不获准在我国销售。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fb57e21c30047719385349a693e189e00.jpg&q=75" alt="市长：伟大城市靠民众塑造 灵市厅表彰22社区"></div><p align="center"><em>市长：伟大城市靠民众塑造 灵市厅表彰22社区</em></p>
 
-卫生部提醒公众，切勿购买或使用有关产品，以免对健康造成不良影响。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F420d949456963ebc4cf0cad59000cc21.webp&q=75" alt="持利器劫金店损失30万 警方追缉嫌犯"></div><p align="center"><em>持利器劫金店损失30万 警方追缉嫌犯</em></p>
 
-卫生部今日发文告指出，氢醌是不允许添加于化妆品中的成分，若用于药物，则必须在医疗专业人员建议及监督下使用。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75" alt="外籍女子遭男友泼酸灼伤 警方追缉涉案男子"></div><p align="center"><em>外籍女子遭男友泼酸灼伤 警方追缉涉案男子</em></p>
 
-“若在缺乏适当监督的情况下使用，可能引发多种不良反应，包括涂抹部位皮肤发红、不适、出现不理想的肤色变化，以及皮肤变得过度敏感。”
-
-卫生部也指出，氢醌会抑制皮肤色素形成，降低皮肤抵御有害紫外线（UV）的保护能力，进而增加患上皮肤癌的风险。
-
-因此，卫生部促请所有销售及分销有关产品的商家，立即停止销售和分销活动。
-
-卫生部指出，销售及分销未获通知认证的化妆品，违反1984年药品及化妆品管制条例第18A（1）（a）条文，并根据同一条例第18A（15）条文构成违法行为，可援引1952年药品销售法令第12条文提控。
-
-一旦罪成，个人首次违法可被判罚款不超过2万5000令吉，或监禁不超过3年，或两者兼施；再次违法则可被判罚款不超过5万令吉，或监禁不超过5年，或两者兼施。
-
-至于公司，首次违法可被判罚款最高5万令吉，再次违法则可被判罚款最高10万令吉。
-
-卫生部也鼓励公众通过国家药剂监管局（NPRA） 官方网站 ，查询化妆品的通知认证状态，以及已被撤销通知认证的产品名单。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fcf1a749d6c7cd9e7093ce1656daef629.jpg&q=75" alt="两款护肤品含违禁成分 卫生部促民众立即停用"></div><p align="center"><em>两款护肤品含违禁成分 卫生部促民众立即停用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F03%2Ffc81a6c8d8a9a451d902f46f6679c519.jpg&q=75" alt="2款护肤品含毒 卫生部促立刻下架停用"></div><p align="center"><em>2款护肤品含毒 卫生部促立刻下架停用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2Fd2df2983e8dfd001d800efa08a6979f5.webp&q=75" alt="卫生部明年元旦起禁售瓶装烟油 防电子烟被滥用吸食违禁物质"></div><p align="center"><em>卫生部明年元旦起禁售瓶装烟油 防电子烟被滥用吸食违禁物质</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1bb1bd14c389fbb82e43aa5c3a553102.jpg&q=75" alt="卫生部：放眼医疗机构数码化 提前5年达标"></div><p align="center"><em>卫生部：放眼医疗机构数码化 提前5年达标</em></p>
-
-標籤：卫生部、护肤品
-
-
----
-### 5类雇主及职位豁免呈报职缺 拉马南：兼顾企业营运需求
-
-*2026-12-18 05:54｜马新社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F05%2Fcc3d30214e912a72d96baa6898a707ff.jpg&q=75" alt="5类雇主及职位豁免呈报职缺 拉马南：兼顾企业营运需求"></div><p align="center"><em>5类雇主及职位豁免呈报职缺 拉马南：兼顾企业营运需求</em></p>
-
-（吉隆坡18日讯）人力资源部长拿督斯里拉马南宣布，自2027年1月2日起，5个类别获得豁免义务向社险机构呈报职位空缺。
-
-他说，这个5个豁免类别包括雇员少于75人的制造业雇主、雇员少于30人的其他领域雇主、家庭帮佣的职缺或新增职位，以及合约期限不超过3个月的短期合约职位。
-
-他今日发文告说，豁免范围也涵盖马来西亚职业分类标准（MASCO）第5至第9主要职业组别的职缺或新增职位，包括服务与销售人员、农业、林业、畜牧业及渔业熟练员工；技工及相关手工业人员、工厂设备和机器操作员与装配员，以及基础劳务人员。
-
-“所有雇主，包括豁免类别的雇主，在聘用外籍员工填补有关职位前，还必须通过MYFutureJobs平台向社险机构呈报职缺或新增职位。
-
-“这项决定充分考量雇主规模、工作性质和企业营运需求，并认真看待雇主对这项呈报义务所提出的意见和顾虑。”
-
-拉马南指出，呈报职缺的义务旨在扩大国人的就业机会，并协助雇主物色合适的人选，而非加重任何一方的负担。
-
-他说，加强就业配对的努力，不应仅以失业率作为评估依据，而是必须结合就业状况和技能匹配程度加以评估。
-
-因此，上述5类豁免旨在兼顾扩大劳动力市场服务覆盖范围的需求，以及确保雇主的业务营运顺畅。
-
-拉马南说，若雇主有任何疑问，可查阅所属雇主类别和所提供的职位类别，也可联系社险机构，以了解2017年就业保险制度及就业服务法令（800法令）第45F（1）条文下，适用于自身的呈报义务。
-
-“社险机构人员随时准备提供指导与协助。我也强调，第45F（1）条文下的惩罚规定，将仅作为最后手段。
-
-他表明，当局将优先采取指导、教育、劝导和协商的方式解决任何问题，以实现双赢局面。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F11%2Fa65fd3a4f11bb712ca79e2227573622e.jpg&q=75" alt="拉马南寻求上诉庭裁定银行劳资纠纷 暂缓令仍生效无法恢复谈判"></div><p align="center"><em>拉马南寻求上诉庭裁定银行劳资纠纷 暂缓令仍生效无法恢复谈判</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F832dda382cf7c8bf0e932d63888359b2.jpg&q=75" alt="HRD Corp培训补助金申请激增 拉马南：改革带来正面影响"></div><p align="center"><em>HRD Corp培训补助金申请激增 拉马南：改革带来正面影响</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fa5bb6fb56e320cdb0a4b54f05f9698b7.jpg&q=75" alt="雪州Jobcare提供逾一万份职缺 大臣：逾半薪资超过3000令吉"></div><p align="center"><em>雪州Jobcare提供逾一万份职缺 大臣：逾半薪资超过3000令吉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F30767deccc323ce363d069df57f39609.jpg&q=75" alt="人资部两修正法案呈国会一读 涵盖跨境工作及产后福利"></div><p align="center"><em>人资部两修正法案呈国会一读 涵盖跨境工作及产后福利</em></p>
-
-標籤：人资部、拉马南、雇主、职缺、社会保险机构
+標籤：八打灵再也、无障碍建设、残疾人士
 
 
 ---
@@ -1164,11 +1190,11 @@ TNG数码今日重申，将维持原有决定，从2027年1月1日起，对TNG�
 
 *2026-12-18 08:54｜Norrasyidah Arshad*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bac99affa174d9f96aae60903162f277.jpg?w=800&ssl=1&quality=75" alt="雪兰莪媒体与UNISEL签署合作备忘录 加强传播与媒体领域发展"></div><p align="center"><em>雪兰莪媒体与UNISEL签署合作备忘录 加强传播与媒体领域发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbac99affa174d9f96aae60903162f277.jpg&q=75" alt="雪兰莪媒体与UNISEL签署合作备忘录 加强传播与媒体领域发展"></div><p align="center"><em>雪兰莪媒体与UNISEL签署合作备忘录 加强传播与媒体领域发展</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/07486687aece5c4ed4765419b4c7923e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F07486687aece5c4ed4765419b4c7923e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6768857b84d2e9d4605b30bc809edd25.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6768857b84d2e9d4605b30bc809edd25.jpg&q=75"></div>
 
 （瓜拉雪兰莪18日讯）雪兰莪媒体私人有限公司与雪兰莪大学（UNISEL）签署战略合作备忘录，通过专业知识交流、人才培育及研究合作，加强传播与媒体领域的发展。
 
@@ -1178,7 +1204,7 @@ TNG数码今日重申，将维持原有决定，从2027年1月1日起，对TNG�
 
 “这是一个良好的合作起点，希望未来能进一步扩大合作范围，不局限于教育领域。”
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/814f33397d2aa356ad7606f4b8fc0f1c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F814f33397d2aa356ad7606f4b8fc0f1c.jpg&q=75"></div>
 
 他今日在UNISEL最佳再也校区出席雪兰莪媒体与UNISEL签署合作备忘录仪式后，接受媒体访问时这么表示。有关备忘录由他与UNISEL校长兼副校长哈山巴斯里教授共同签署。
 
@@ -1192,7 +1218,7 @@ TNG数码今日重申，将维持原有决定，从2027年1月1日起，对TNG�
 
 “我们希望教育专业媒体从业人员，也将传播伦理的理念推广至社会，让公众成为具备道德意识的传播参与者。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2a3a1e5e22cca124f3923cad21fa70e9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2a3a1e5e22cca124f3923cad21fa70e9.jpg&q=75"></div>
 
 “科技发展迅速，我们必须共同应对，并尽可能结合教育、研究与当前产业需求。”
 
@@ -1202,13 +1228,13 @@ TNG数码今日重申，将维持原有决定，从2027年1月1日起，对TNG�
 
 此外，双方也同意探讨提供专业知识支援，以及参与行业讲座、工作坊和企业社会责任（CSR）活动。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ed4376813a6dc11117995689cca15f9e.jpg?w=800&ssl=1&quality=75" alt="MBDK表彰媒体贡献 雪兰莪媒体斩获3大奖"></div><p align="center"><em>MBDK表彰媒体贡献 雪兰莪媒体斩获3大奖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fed4376813a6dc11117995689cca15f9e.jpg&q=75" alt="MBDK表彰媒体贡献 雪兰莪媒体斩获3大奖"></div><p align="center"><em>MBDK表彰媒体贡献 雪兰莪媒体斩获3大奖</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/bad4ffe1ca241c45e9effab4bb6ecd0d.png?w=800&ssl=1&quality=75" alt="雪兰莪媒体多元服务获业者青睐 策略伙伴看好合作潜力"></div><p align="center"><em>雪兰莪媒体多元服务获业者青睐 策略伙伴看好合作潜力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fbad4ffe1ca241c45e9effab4bb6ecd0d.png&q=75" alt="雪兰莪媒体多元服务获业者青睐 策略伙伴看好合作潜力"></div><p align="center"><em>雪兰莪媒体多元服务获业者青睐 策略伙伴看好合作潜力</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/ee66ea9eb0ff038e02da90879f156739.jpg?w=800&ssl=1&quality=75" alt="不再局限传统新闻报道 雪兰莪媒体明年拓展业务"></div><p align="center"><em>不再局限传统新闻报道 雪兰莪媒体明年拓展业务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fee66ea9eb0ff038e02da90879f156739.jpg&q=75" alt="不再局限传统新闻报道 雪兰莪媒体明年拓展业务"></div><p align="center"><em>不再局限传统新闻报道 雪兰莪媒体明年拓展业务</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/a86199568da353824ee9e3dc1c0d9a8e.jpg?w=800&ssl=1&quality=75" alt="媒体下乡2.0走进乌鲁音 多机构携手服务乡民"></div><p align="center"><em>媒体下乡2.0走进乌鲁音 多机构携手服务乡民</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fa86199568da353824ee9e3dc1c0d9a8e.jpg&q=75" alt="媒体下乡2.0走进乌鲁音 多机构携手服务乡民"></div><p align="center"><em>媒体下乡2.0走进乌鲁音 多机构携手服务乡民</em></p>
 
 標籤：雪兰莪媒体、UNISEL
 
@@ -2458,7 +2484,7 @@ Car Medic呼吁车主切勿将废车弃之不理，尤其报废程序目前已�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F6f0fe7dadb18b4d91d6531be18fb105a.jpg&q=75" alt="安邦市会今年销毁276废车 一站式中心助民众报废"></div><p align="center"><em>安邦市会今年销毁276废车 一站式中心助民众报废</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/df2d8719d73bf8fd0d01b855d699e155.jpg?w=800&ssl=1&quality=75" alt="3管道加速废弃车处置程序 房政部新指南料明年2月落实"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fdf2d8719d73bf8fd0d01b855d699e155.jpg&q=75" alt="3管道加速废弃车处置程序 房政部新指南料明年2月落实"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c1347021ac8a431a0f6eecd66ccb11c.jpg&q=70" alt="法米：内阁同意修订弃置车管理指南"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
 

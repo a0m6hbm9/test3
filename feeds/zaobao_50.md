@@ -1,28 +1,68 @@
+### 骑脚踏车上班途中疑过斑马线被撞 30岁男子昏迷 家属急寻目击者
+
+*2026-12-19 10:14｜姚进顺*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F827f2bd409d2db5920f43c54fd6962707bd5f48e7a2eba2a54822fe885fda317%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="30岁男子早上骑脚踏车上班，疑在过斑马线时与电单车相撞，重伤昏迷送院。 （受访者提供）"></div><p align="center"><em>30岁男子早上骑脚踏车上班，疑在过斑马线时与电单车相撞，重伤昏迷送院。 （受访者提供）</em></p>
+
+30岁男子早上骑脚踏车上班，疑在过斑马线时与电单车相撞，重伤昏迷送院。他接受头部手术后，目前仍在加护病房留医，尚未脱离危险。家属急寻目击者，盼还原事发经过。
+
+这起车祸发生在星期三（12月16日）早上8时35分，地点是惹兰布罗（Jalan Buroh）一带，前往先驱路（Pioneer Road）的路段。伤者是30岁的仓库工作人员黄煜贤。
+
+伤者的弟弟黄济贤（27岁）接受《联合早报》访问时说，哥哥事发时正骑脚踏车上班，疑在过斑马线时遭一辆电单车撞倒。事发后，黄煜贤的一名同事恰巧路过，目睹他倒在斑马线附近、脚踏车倒在一旁，随后托朋友通知家属。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3694b59255b8f797f1fef5dba7812e77db088c4a42d67aef3d2f7ef97d2a9703&q=75" alt="事发后，黄煜贤的一名同事恰巧路过，目睹他倒在斑马线（红圈）附近，脚踏车跌在一旁。（受访者提供）"></div><p align="center"><em>事发后，黄煜贤的一名同事恰巧路过，目睹他倒在斑马线（红圈）附近，脚踏车跌在一旁。（受访者提供）</em></p>
+
+黄济贤指出，他当天早上曾发短信给哥哥，但对方一反常态未回复；他起初以为哥哥忙于工作，并未起疑。直到上午约11时得知哥哥出事，他急忙拨电，接听电话的医护人员告知哥哥已被送往国立大学医院。
+
+“我当时吓坏了，完全不知道发生了什么事。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96b141dd6bdce6881d2dd7a628dc10bbae4c17e89df2316940acce11a0a87acc&q=75" alt="斑马线上遭货车撞飞 57岁骑士昏迷送院"></div><p align="center"><em>斑马线上遭货车撞飞 57岁骑士昏迷送院</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34da8c2f93f0ac1386e38edc4cc4a7fbd239ebf6adbe098aa0a3607a812c58a5&q=75" alt="两少年夜骑遇车祸受伤 热心路人停车施援"></div><p align="center"><em>两少年夜骑遇车祸受伤 热心路人停车施援</em></p>
+
+黄济贤赶到医院后，得知哥哥头部伤势严重，送院时已陷入昏迷。黄煜贤随后接受头部手术，术后仍未苏醒，目前在加护病房接受密切观察。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F24a6a662776380cfc99f3c5bd27e54816c2fb08e2ee2cf9d25ba0fbbf24fcbf2&q=75" alt="弟弟黄济贤透露，哥哥黄煜贤（图中）接受了头部手术，术后仍未苏醒，目前在加护病房接受密切观察。（受访者提供）"></div><p align="center"><em>弟弟黄济贤透露，哥哥黄煜贤（图中）接受了头部手术，术后仍未苏醒，目前在加护病房接受密切观察。（受访者提供）</em></p>
+
+据黄济贤透露，哥哥骑脚踏车上班已有多年，一向十分小心。他指出，警方虽已确认涉事电单车骑士的身份，但现场缺乏电眼画面，涉事骑士也说不清事发经过。
+
+为了厘清真相，家属已在社交媒体发文呼吁：“如果你当时刚好经过现场，或有相关视频、照片及任何线索，恳请私信联系我们。”
+
+新加坡警察部队和民防部队答复《联合早报》询问时证实，这起车祸涉及一辆脚踏车和一辆电单车。一名30岁男脚踏车骑士在昏迷状态下被送往国立大学医院，另一名30岁男电单车骑士则清醒送院，目前正在协助调查。
+
+標籤：车祸、新加坡警察部队、新加坡民防部队、电单车、脚踏车、民生民声
+
+
+---
 ### Seedly系统遭入侵 用户财务户头和个人资料外泄
 
 *2026-12-19 10:04｜黄银川*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eef605c928a1d0036b1b03028268ef0d676cb4b3bbcafe18f0e7d73a91659ef9?w=800&ssl=1&quality=75" alt="Seedly发生网安事故，截至目前的调查显示，数据外泄的个人资料包括用户姓名、电邮地址和电话号码，以及所连接金融账户的名称、类型、余额和货币种类。 （Seedly）"></div><p align="center"><em>Seedly发生网安事故，截至目前的调查显示，数据外泄的个人资料包括用户姓名、电邮地址和电话号码，以及所连接金融账户的名称、类型、余额和货币种类。 （Seedly）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feef605c928a1d0036b1b03028268ef0d676cb4b3bbcafe18f0e7d73a91659ef9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="Seedly发生网安事故，截至目前的调查显示，外泄的个人资料包括用户姓名、电邮地址和电话号码，以及所连接金融账户的名称、类型、余额和货币种类。 （Seedly提供）"></div><p align="center"><em>Seedly发生网安事故，截至目前的调查显示，外泄的个人资料包括用户姓名、电邮地址和电话号码，以及所连接金融账户的名称、类型、余额和货币种类。 （Seedly提供）</em></p>
 
-理财平台Seedly的系统遭入侵，用户的姓名、电邮、电话号码，以及过去通过平台连接的银行和保险账户资料外泄。
+理财平台Seedly的系统遭入侵，用户的姓名、电邮、电话号码，以及此前通过平台连接的银行和保险账户 资料外泄 。
 
 Seedly星期五（12月18日）在官网和发给用户的电邮中透露，本月15日发现用户数据遭未经授权访问，公司立即采取措施控制事故，防止进一步的未经授权访问。
 
-Seedly提供个人支出追踪功能，用户可将银行和保险账户连接至平台。截至目前的调查显示，数据外泄的个人资料包括用户姓名、电邮地址和电话号码，以及所连接金融账户的名称、类型、余额和货币种类。
+Seedly提供个人支出追踪功能，用户可将银行和保险账户连接至平台。截至目前的调查显示，外泄的个人资料包括用户姓名、电邮地址和电话号码，以及所连接金融账户的名称、类型、余额和货币种类。
 
 受影响资料也包括交易记录，例如交易日期、金额和交易说明，以及账户号码、经过遮蔽处理的银行卡号码、有效期和账户持有人姓名。
 
 目前还没发现用户的Seedly账户密码被他人获取。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e86fa23a1286cf5aa5c710cbab03f7bbabae8d5be7eda9ebf9e1da428ba0447&q=75" alt="【红蚂蚁】AI“不用休息” 网安事故成“家常便饭”？"></div><p align="center"><em>【红蚂蚁】AI“不用休息” 网安事故成“家常便饭”？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6542b3e4168248448c6a20bf9fbc7d2ff56cc721f517afe0ecca4098a19fc6f5&q=75" alt="【茶水间三问】网安与资料外泄、12月反常高温、字述一年"></div><p align="center"><em>【茶水间三问】网安与资料外泄、12月反常高温、字述一年</em></p>
+
 Seedly提醒用户，不法分子可能利用所取得的个人和财务资料，冒充平台、银行或保险公司，通过电话、电邮或短信进行诈骗，骗取更多个人资料、账户登录信息或金钱。
 
 平台建议用户对电话和信息保持警惕，即使对方能够说出账户资料或交易记录，也不应轻易相信。用户也切勿向他人透露密码、一次性密码（OTP）或银行账户登录资料。
 
-Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所有合作伙伴与支出追踪功能相关的剩余连接。平台已通知个人资料保护委员会（PDPC）。
+Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所有合作伙伴与支出追踪功能相关的其余连接。平台已通知个人资料保护委员会（PDPC）。
 
 调查仍在进行中，公司若发现其他与用户受影响资料有关的信息，将直接通知用户。
 
-標籤：个人资料、财务状况、故障
+標籤：个人资料、财务状况、故障、资料外泄、网络攻击、网络袭击
 
 
 ---
@@ -30,7 +70,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 09:41｜何家炜*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1023a57f2ef8c44f071c615075cb55b8e30829f847f8ff69db47fa7ef09afcf0?w=800&ssl=1&quality=75" alt="自12月7日以来，警方已接获至少五起涉及韩国男团防弹少年团（BTS）演唱会门票的这类诈骗案，损失总额至少5000元。 （新加坡警察部队提供）"></div><p align="center"><em>自12月7日以来，警方已接获至少五起涉及韩国男团防弹少年团（BTS）演唱会门票的这类诈骗案，损失总额至少5000元。 （新加坡警察部队提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1023a57f2ef8c44f071c615075cb55b8e30829f847f8ff69db47fa7ef09afcf0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="自12月7日以来，警方已接获至少五起涉及韩国男团防弹少年团（BTS）演唱会门票的这类诈骗案，损失总额至少5000元。 （新加坡警察部队提供）"></div><p align="center"><em>自12月7日以来，警方已接获至少五起涉及韩国男团防弹少年团（BTS）演唱会门票的这类诈骗案，损失总额至少5000元。 （新加坡警察部队提供）</em></p>
 
 演唱会门票诈骗出现新目标：过去受害者多为购票歌迷，如今持票卖家也成了骗子下手对象。
 
@@ -42,15 +82,15 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 根据警方公布的对话截图，一名骗子以安全为由要求卖家与他通话，两人随后进行长达九分钟的视频通话。卖家过后尝试联系对方，询问有关见面的细节，却未获回复。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/86cefaeff7f3afbc1d3dabd056edaf2b78279b8b09347f828c6b71047de0befe?w=800&ssl=1&quality=75" alt="BTS演唱会未开唱骗子先下手 警方接逾188起诈骗案涉款17.5万元"></div><p align="center"><em>BTS演唱会未开唱骗子先下手 警方接逾188起诈骗案涉款17.5万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86cefaeff7f3afbc1d3dabd056edaf2b78279b8b09347f828c6b71047de0befe&q=75" alt="BTS演唱会未开唱骗子先下手 警方接逾188起诈骗案涉款17.5万元"></div><p align="center"><em>BTS演唱会未开唱骗子先下手 警方接逾188起诈骗案涉款17.5万元</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/76db5d4edd7b6f5a626f39d5b44c3955ab430a50c3bb001a9b6c0ab3827fa7ef?w=800&ssl=1&quality=75" alt="假意转售BTS门票骗案持续累积 60多起骗案损失近7万元"></div><p align="center"><em>假意转售BTS门票骗案持续累积 60多起骗案损失近7万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F76db5d4edd7b6f5a626f39d5b44c3955ab430a50c3bb001a9b6c0ab3827fa7ef&q=75" alt="假意转售BTS门票骗案持续累积 60多起骗案损失近7万元"></div><p align="center"><em>假意转售BTS门票骗案持续累积 60多起骗案损失近7万元</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4eea75b3d88b18caa977c68e3e37a22a16eb76815f2845a948d45b44e7875631?w=800&ssl=1&quality=75" alt="（新加坡警察部队提供）"></div><p align="center"><em>（新加坡警察部队提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4eea75b3d88b18caa977c68e3e37a22a16eb76815f2845a948d45b44e7875631&q=75" alt="（新加坡警察部队提供）"></div><p align="center"><em>（新加坡警察部队提供）</em></p>
 
 另一张截图显示，受害者原本持有星期天（20日）晚上7时在国家体育场举行的BTS《ARIRANG》世界巡回演唱会门票，但门票状态已显示为“已转移”（Transferred）。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/90852bf049b63261c6693a1ec94e6f499b6d902f3bc1929cb34688473d809df7?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90852bf049b63261c6693a1ec94e6f499b6d902f3bc1929cb34688473d809df7&q=75"></div>
 
 《联合早报》早前报道 ，BTS演唱会尚未开唱，警方已接获至少188起涉及演唱会门票销售的诈骗案，损失金额至少17万5000元。除了有意购票的歌迷，手握门票的卖家也成了骗子下手的对象。
 
@@ -66,7 +106,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-18 23:54｜陆佳丽*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/433ad3f399fbee5aa2b4d434c6cac993b56d51572906119db2a043a7c7cad4d5?w=800&ssl=1&quality=75" alt="日本气象厅说，日本北海道东部近海的地震发生于当地时间18日晚上9时55分（新加坡时间晚上8时55分），震中位于北纬43.7度、东经147.0度，震源深度约40公里。 （日本气象厅网页截图）"></div><p align="center"><em>日本气象厅说，日本北海道东部近海的地震发生于当地时间18日晚上9时55分（新加坡时间晚上8时55分），震中位于北纬43.7度、东经147.0度，震源深度约40公里。 （日本气象厅网页截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F433ad3f399fbee5aa2b4d434c6cac993b56d51572906119db2a043a7c7cad4d5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本气象厅说，日本北海道东部近海的地震发生于当地时间18日晚上9时55分（新加坡时间晚上8时55分），震中位于北纬43.7度、东经147.0度，震源深度约40公里。 （日本气象厅网页截图）"></div><p align="center"><em>日本气象厅说，日本北海道东部近海的地震发生于当地时间18日晚上9时55分（新加坡时间晚上8时55分），震中位于北纬43.7度、东经147.0度，震源深度约40公里。 （日本气象厅网页截图）</em></p>
 
 日本北海道东部海域星期五（12月18日）晚上发生7.2级地震，在日本的新加坡人纷纷在社交媒体上报平安，不少人表示感受到震感，新加坡驻东京大使馆提醒在日本的国人密切留意最新预警信息。
 
@@ -78,7 +118,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 日本向来是新加坡人在学校假期的旅游首选地之一，北海道更被许多新加坡人视为冬天滑雪胜地。新加坡驻日本大使馆在官方脸书发文吁请在日本的新加坡人密切留意地震情况。贴文也引述日本气象厅消息说，此次地震级别为7.2级，最大震度五级，目前没有形成海啸威胁。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9cc33df57dbe6010a2329fdd2103cc1e551a3d66430c5edfcd471df81bc5190?w=800&ssl=1&quality=75" alt="日本北海道发生7.2级地震"></div><p align="center"><em>日本北海道发生7.2级地震</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9cc33df57dbe6010a2329fdd2103cc1e551a3d66430c5edfcd471df81bc5190&q=75" alt="日本北海道发生7.2级地震"></div><p align="center"><em>日本北海道发生7.2级地震</em></p>
 
 新加坡大使馆提醒在日本的新加坡人如需领事协助，可致电大使馆+81 3 3586 9111（非办公时间可拨打+81 90 5258 3252），或电邮至singemb_tyo@mfa.sg联系领事处。
 
@@ -90,7 +130,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-18 23:23｜李国豪*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7799213c87176467312023e1e49a4908c614ef43201211b1be0d42e0ccbb6230?w=800&ssl=1&quality=75" alt="本地频频传出有巴士车长遭受肢体与言语暴力对待。 （档案照片）"></div><p align="center"><em>本地频频传出有巴士车长遭受肢体与言语暴力对待。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7799213c87176467312023e1e49a4908c614ef43201211b1be0d42e0ccbb6230%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="本地频频传出有巴士车长遭受肢体与言语暴力对待。 （档案照片）"></div><p align="center"><em>本地频频传出有巴士车长遭受肢体与言语暴力对待。 （档案照片）</em></p>
 
 “我们 巴士车长 也是人，和大家一样努力在工作，只希望能平安值班，然后下班回到亲人身边。我们理应受到尊重，任何人都不应该因为履行职责而遭受暴力对待。”
 
@@ -102,9 +142,9 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 星期三（12月16日），类似事件再次发生。 一名新捷运女巴士车长晚间值勤开巴士时 ，提醒一名男乘客付车资，不料对方非但不配合，还情绪激动对她大声喝骂，并两度挥拳攻击女车长。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f0ff8d4558313d9ea30cc553640fa9714bdb7a292c67b08fc0037450e7d04cd7?w=800&ssl=1&quality=75" alt="提醒男乘客付车资 女巴士车长遭挥拳打伤"></div><p align="center"><em>提醒男乘客付车资 女巴士车长遭挥拳打伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff0ff8d4558313d9ea30cc553640fa9714bdb7a292c67b08fc0037450e7d04cd7&q=75" alt="提醒男乘客付车资 女巴士车长遭挥拳打伤"></div><p align="center"><em>提醒男乘客付车资 女巴士车长遭挥拳打伤</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/759d4e0996a95e169256e436b7c5c757f984f57597e4fd145f56f0bf0c51cf6c?w=800&ssl=1&quality=75" alt="巴士车长因未立即开门遭乘客辱骂 工会谴责并提供援助"></div><p align="center"><em>巴士车长因未立即开门遭乘客辱骂 工会谴责并提供援助</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F759d4e0996a95e169256e436b7c5c757f984f57597e4fd145f56f0bf0c51cf6c&q=75" alt="巴士车长因未立即开门遭乘客辱骂 工会谴责并提供援助"></div><p align="center"><em>巴士车长因未立即开门遭乘客辱骂 工会谴责并提供援助</em></p>
 
 根据 新捷运 脸书贴文，女车长后来向公司的营运控制中心求助。警方接报后到场，逮捕男乘客。右眼受伤及牙齿受损的女车长被送往医院治疗，拿了七天病假，在家休养。
 
@@ -130,7 +170,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 上述起薪和签约金的调涨，亦是首度由政府出资承担，为的就是吸引更多公民和永久居民加入这个行业，以维持巴士的服务水平。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cba1441b9c5e70eee8953e258e4d658527c81aa6d0a8de64516073c8f8acd209?w=800&ssl=1&quality=75" alt="公共巴士服务是维持我国社会运转的重要基础服务。（档案照片）"></div><p align="center"><em>公共巴士服务是维持我国社会运转的重要基础服务。（档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcba1441b9c5e70eee8953e258e4d658527c81aa6d0a8de64516073c8f8acd209&q=75" alt="公共巴士服务是维持我国社会运转的重要基础服务。（档案照片）"></div><p align="center"><em>公共巴士服务是维持我国社会运转的重要基础服务。（档案照片）</em></p>
 
 然而，暂且不论实质待遇的改善，是否已能匹配车长的付出，巴士车长在值勤期间所面临的种种乘客不当对待，恐怕依然会令许多潜在求职者却步。
 
@@ -328,43 +368,29 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 
 ---
-### 众圣之家推失智症与慈怀护理新举措 打造更有归属感疗养院
+### 服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性
 
-*2026-12-18 21:01｜郭跃男*
+*2026-12-19 10:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9eee1aceafa240ad533af5abe91f0abce5bbd8c4392c3e5bfd10c300802a124%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="众圣之家40年来从最初仅30个床位的疗养院，发展至如今有四家疗养院及三家乐龄护理中心与活跃乐龄中心的社服机构。图为筹款董事部主席陈志明（左起）、主席杨友仁医生、社会政策统筹部长兼保健卫生部长王乙康、总裁陈志群，创始总裁李宗楷。 （李冠卫摄）"></div><p align="center"><em>众圣之家40年来从最初仅30个床位的疗养院，发展至如今有四家疗养院及三家乐龄护理中心与活跃乐龄中心的社服机构。图为筹款董事部主席陈志明（左起）、主席杨友仁医生、社会政策统筹部长兼保健卫生部长王乙康、总裁陈志群，创始总裁李宗楷。 （李冠卫摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff7788760ed2e4bd1f39bdf7674f2ea57366dd6f1d07addbe01a56cbaf477ad9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="电影《沙丘3》服装设计师在接受访问时称，男主角的服饰设计灵感来源与西藏精神领袖达赖喇嘛有关后，电影上映计划据报陷入不确定性。图为《沙丘3》演员12月9日出席在伦敦举行的电影英国首映礼。 （路透社）"></div><p align="center"><em>电影《沙丘3》服装设计师在接受访问时称，男主角的服饰设计灵感来源与西藏精神领袖达赖喇嘛有关后，电影上映计划据报陷入不确定性。图为《沙丘3》演员12月9日出席在伦敦举行的电影英国首映礼。 （路透社）</em></p>
 
-告别冷冰冰的病床和走廊，未来住在疗养院里，也能像在自家一样推开房门走进客厅，和邻居一起在餐桌前聊天、叠衣服。众圣之家明年将翻新淡滨尼、义顺和后港疗养院舍的部分房间，给日益增多的 失智症 及体弱长者打造真正有归属感的“家”。
+电影《沙丘3》（Dune: Part Three）服装设计师在一个访谈中称，男主角的服饰设计灵感来源与西藏精神领袖达赖喇嘛有关后，电影上映计划据报陷入不确定性。
 
-社会政策统筹部长兼保健卫生部长 王乙康 ，星期五（12月18日）出席众圣之家（All Saints Home）40周年感恩晚宴时，作出以上宣布。
+《沙丘3》服装设计师韦斯特（Jacqueline West）曾接受《W》杂志访问，在谈到男演员查拉梅（Timothée Chalamet）在电影中所穿的服饰时说：“它的灵感来源于我看到达赖喇嘛穿过的一款设计，但是在意大利手工编织。”《W》杂志12月11日在官网刊登了访谈内容。
 
-这项翻新预计于2027年初完工，翻新后的病房将设有卧室、公共客厅和餐厅，住户可以在那里一起用餐、相互交流，也能更自由地在卧室和公共空间之间走动。
+香港《明报》报道，该访问被译成中文后，北上广深多地网民星期五（18日）晚间说，点映（优先场）取消，收到退票通知。多名发行方告诉《明报》，上映计划陷入不确定性，“目前还在等通知”。
 
-在裕廊东的众圣之家率先启动的试点计划中，住户能共同用餐、参与备餐，行动较方便的住户还能自己叠衣服、帮忙清洗餐具。和以往模式不同的是，住户们能对自己的生活更有参与感，还能促进彼此间的人际关系。
+电影制片商传奇影业本月7日宣布，计划于星期六和星期天（19日和20日）安排中国大陆少量超前点映场次，供影迷先睹为快。报道称，截至星期五晚间，北京、上海、广州、深圳等多个城市的超前点映场次已取消，暂未知下周末的第二轮超前点映是否受到影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e51181aad1e85f53e124cc7b7d7835672637453c7293b34f368c1d675b75634&q=75" alt="裕廊东的众圣之家率先启动的试点计划，让住户们共同用餐、拔豆芽备菜，保持活跃的同时增进感情。（海峡时报）"></div><p align="center"><em>裕廊东的众圣之家率先启动的试点计划，让住户们共同用餐、拔豆芽备菜，保持活跃的同时增进感情。（海峡时报）</em></p>
+有中国网民在微博写到，传闻《沙丘3》星期六和星期天的京、沪、深等地点映场次取消。
 
-王乙康说：“久而久之，这里将成为一个他们感到更熟悉、更有归属感的居所。”
+《沙丘3》官网微博账号在星期五下午12时许发文公布，预售已开启，12月19日-20日、12月26日-27日超前点映，12月31日全国上映。该贴文发布后，账号截至目前尚未更新。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fb7972d6dcc750672bf9291da8df8bf29874f983438007ac7a74320d0a3ce1f&q=75" alt="把握失智症前黄金期 邱德拔医院设门诊专攻早期诊断与干预"></div><p align="center"><em>把握失智症前黄金期 邱德拔医院设门诊专攻早期诊断与干预</em></p>
+美国《好莱坞报道》杂志（The Hollywood Reporter）则引述在北京的知情人士报道，中国电影局星期五晚间通知当地影院，原定周末在中国各大城市举行的放映活动取消，原因是触及红线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7658af3cc647d8bc3d1f3bcc0391dc5b0ef61d1b4e13ef39234b0458622dc2d2&q=75" alt="本地首推基层医疗及早介入慈怀疗护 未来四年惠及1200人"></div><p align="center"><em>本地首推基层医疗及早介入慈怀疗护 未来四年惠及1200人</em></p>
+知情人士也说，周末放映活动取消与韦斯特的上述访谈有关。《好莱坞报道》杂志也称，电影能否按计划在12月31日全国上映，尚不明确。
 
-众圣之家也正将住户与周边的社区联系起来。裕廊东的众圣之家正与裕廊—金文泰—武吉巴督市镇理事会合作，修建直接通往隔壁社区健身角落的衔接门，为住户提供锻炼、结识他人并继续融入社区生活的场所。
-
-众圣之家说，疗养院将采用“以人为本”的护理模式，启动为期五年的转型计划，强化失智症护理是计划的核心举措之一。
-
-除了翻新设施外，众圣之家还通过内部失智症培训体系大力投资人才培养。目前，超过70%的员工已完成失智症护理基础培训，同时还有更多员工正在修读初级和中级失智症护理课程。
-
-除了失智症护理，众圣之家也正积极拓展 慈怀护理 能力，以应对院友日益复杂的晚期护理需求。机构已委任一名临床带头人接受高级慈怀护理培训及临床实习，并与樟宜综合医院、圣路加医院等机构展开合作，加强对重症及临终年长者与他们家属的支持。
-
-王乙康说，随着人口老龄化和寿命延长，将有更多年长者面临失智症的困扰。
-
-传统的做法是出于担心他们伤害到自己，而限制这些疗养院住户的行动，但这牺牲了住户的福祉和尊严。如今越来越多住户的家属希望他们的亲人能像在家一样，拥有更多的行动自由。
-
-疗养院和家属都已经意识到，这是一种更友善、更具同理心的失智症住户护理方式。“随着越来越多的疗养院，在住户家属的推动下着手推进类似的措施，保健卫生部和护联中心正与业界合作，以更好地提供进一步支持。”
-
-標籤：疗养院、失智症、慈怀疗护、年长者、老龄化
+標籤：达赖喇嘛
 
 
 ---
@@ -372,7 +398,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 09:06｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1208eef6d3107cc57e20bcc3726d827dbd729c9c980e0e3899a10428b758ff8a?w=800&ssl=1&quality=75" alt="美国总统特朗普星期五（12月18日）将台湾制造的晶片称为”中国制造“。图为特朗普星期三（16日）在佛罗里达州出席一场活动。 （法新社）"></div><p align="center"><em>美国总统特朗普星期五（12月18日）将台湾制造的晶片称为”中国制造“。图为特朗普星期三（16日）在佛罗里达州出席一场活动。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1208eef6d3107cc57e20bcc3726d827dbd729c9c980e0e3899a10428b758ff8a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普星期五（12月18日）将台湾制造的晶片称为”中国制造“。图为特朗普星期三（16日）在佛罗里达州出席一场活动。 （法新社）"></div><p align="center"><em>美国总统特朗普星期五（12月18日）将台湾制造的晶片称为”中国制造“。图为特朗普星期三（16日）在佛罗里达州出席一场活动。 （法新社）</em></p>
 
 美国总统特朗普星期五（12月18日）将台湾制造的晶片称为“中国制造”。
 
@@ -404,7 +430,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 08:17｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/26781bd3eb0d200394d049850d836f0de7e773337c8b3f3613a672d6f69e8d2c?w=800&ssl=1&quality=75" alt="日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）"></div><p align="center"><em>日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F26781bd3eb0d200394d049850d836f0de7e773337c8b3f3613a672d6f69e8d2c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）"></div><p align="center"><em>日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）</em></p>
 
 日本修订安保三文件后，中国批评相关文件炒作“中国威胁”，对此强烈不满、坚决反对，已向日方提出严正交涉，并敦促各方遏止日本再军事化图谋。
 
@@ -416,7 +442,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 新文件继续将中国描述为“前所未有的最大战略挑战”，称朝鲜持续发展核武与导弹构成“更为重大且紧迫的威胁”。文件也指出，俄罗斯与中国和朝鲜加强合作，引发日本“严重的安全关切”。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/13e2a654b37c3298a79d27c76957e18220f455a37b535a4813018db8199ee13e?w=800&ssl=1&quality=75" alt="日本修订安保三文件 提高军费强化反击与无人机战力"></div><p align="center"><em>日本修订安保三文件 提高军费强化反击与无人机战力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13e2a654b37c3298a79d27c76957e18220f455a37b535a4813018db8199ee13e&q=75" alt="日本修订安保三文件 提高军费强化反击与无人机战力"></div><p align="center"><em>日本修订安保三文件 提高军费强化反击与无人机战力</em></p>
 
 日本媒体报道，文件也强调加强“太平洋防卫”，计划在太平洋监控薄弱地区部署机动式预警管制雷达和无人机，以应对包括中国航空母舰在内的军事活动。不过，文件最终没有采纳执政党联盟日本维新会提出、将中国定位为“严重威胁”的措辞，反映日本政府对中日关系进一步恶化有所顾虑。
 
@@ -456,7 +482,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 05:00｜吕爱丽*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5394d7eeb857bc93e514adc243a02efba7db6872f52277faa6abe6aa9f4fe6c?w=800&ssl=1&quality=75" alt="36岁的杨理博毕业于台大电机系，如今与妻子在台东山林过着简朴生活。他的人生选择近期在台湾成为话题。 （自由时报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5394d7eeb857bc93e514adc243a02efba7db6872f52277faa6abe6aa9f4fe6c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="36岁的杨理博毕业于台大电机系，如今与妻子在台东山林过着简朴生活。他的人生选择近期在台湾成为话题。 （自由时报）"></div>
 
 36岁的杨理博毕业于台大电机系，如今与妻子在台东山林过着简朴生活。他的人生选择近期在台湾成为话题。 （自由时报）
 
@@ -476,7 +502,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 05:00｜李志扬*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/210df74f0b952c3762a2a7967b752f355972d0236969f5f7a088c5f4b29736bb?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F210df74f0b952c3762a2a7967b752f355972d0236969f5f7a088c5f4b29736bb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 几乎没有任何预告，中国知名歌手王菲星期二（12月15日）推出迷你专辑《是名王菲》，相关话题迅速登上微博热搜，专辑也在多个国家和地区的iTunes专辑榜登顶。这是她自2003年以来发行的首张专辑。
 
@@ -494,7 +520,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-18 23:24｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0fe7ab2c271d36f0526cf3341a76c93e5bd6601727b5cc2cd44a2911296e856?w=800&ssl=1&quality=75" alt="中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）"></div><p align="center"><em>中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0fe7ab2c271d36f0526cf3341a76c93e5bd6601727b5cc2cd44a2911296e856%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）"></div><p align="center"><em>中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）</em></p>
 
 中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。
 
@@ -506,7 +532,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 通报称，梁潮平严重违反中共的政治纪律、组织纪律、廉洁纪律和生活纪律，构成严重职务违法并涉嫌受贿、利用影响力受贿犯罪，且在中共十八大后不收敛、不收手，性质严重，影响恶劣，应予严肃处理。依据有关规定，经中央纪委常委会会议研究并报中共中央批准，决定给予梁潮平开除中共党籍处分；按规定取消他享受的待遇；收缴违纪违法所得；将他涉嫌犯罪问题移送检察机关审查起诉，所涉财物一并移送。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f4f6ae978796b91ebeec73a19a7c1a7ad4882c21631311a1e49381d042a72de9?w=800&ssl=1&quality=75" alt="中国民航局原纪检组组长梁潮平主动投案"></div><p align="center"><em>中国民航局原纪检组组长梁潮平主动投案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff4f6ae978796b91ebeec73a19a7c1a7ad4882c21631311a1e49381d042a72de9&q=75" alt="中国民航局原纪检组组长梁潮平主动投案"></div><p align="center"><em>中国民航局原纪检组组长梁潮平主动投案</em></p>
 
 公开资料显示，今年71岁的梁潮平是江西南昌人，历任中办人民大会堂管理局工人、副科长，中办人事局、中办机关党委主任科员、副处长、处长、助理巡视员。
 
@@ -526,7 +552,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-18 22:09｜庄慧良*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a17a2869711bf4a4858284c1ff63a21d5504af2417503ea92e7eca9d281946f?w=800&ssl=1&quality=75" alt="中天电视台主播林宸佑今年1月因涉嫌收受中国大陆资金，制作播放反罢免节目并向六名军人行贿，遭检方声押禁见。 （互联网）"></div><p align="center"><em>中天电视台主播林宸佑今年1月因涉嫌收受中国大陆资金，制作播放反罢免节目并向六名军人行贿，遭检方声押禁见。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a17a2869711bf4a4858284c1ff63a21d5504af2417503ea92e7eca9d281946f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中天电视台主播林宸佑今年1月因涉嫌收受中国大陆资金，制作播放反罢免节目并向六名军人行贿，遭检方声押禁见。 （互联网）"></div><p align="center"><em>中天电视台主播林宸佑今年1月因涉嫌收受中国大陆资金，制作播放反罢免节目并向六名军人行贿，遭检方声押禁见。 （互联网）</em></p>
 
 卷入共谍案的台湾中天新闻前主播林宸佑 （绰号马德），近日交保裁定两度遭撤销，最终被羁押禁见。这起案件意外引爆高雄桥头地方法院与桥头地检署连日隔空交锋，台湾法务部长郑铭谦与司法院秘书长高金枝也为该案是否应该交由国民法官审理，在立法院爆发口角。
 
@@ -538,7 +564,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 桥头地院当天重新裁定延长羁押，但当晚罕见发布千字新闻稿，批评检方“侦查未达完备即起诉”，起诉书对于部分军人交付机密文件的时间、所获报酬，均以“略”字带过，之后又耗时近七个月才提出机密等级列表，几乎把一审九个月羁押上限耗尽。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba24b9332f7727149482983ad0edf9fde3c4c3acd1e443ade83bbd8f412e9ad9?w=800&ssl=1&quality=75" alt="特稿：从基层官兵到媒体人 大陆对台渗透网络横跨军队社会"></div><p align="center"><em>特稿：从基层官兵到媒体人 大陆对台渗透网络横跨军队社会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba24b9332f7727149482983ad0edf9fde3c4c3acd1e443ade83bbd8f412e9ad9&q=75" alt="特稿：从基层官兵到媒体人 大陆对台渗透网络横跨军队社会"></div><p align="center"><em>特稿：从基层官兵到媒体人 大陆对台渗透网络横跨军队社会</em></p>
 
 郑铭谦星期四在立法院答询时，对地院先前裁定林宸佑保释深表遗憾，指这会造成重大国安破口。在回应案件是否应该交由国民法官（指普通民众加入职业法官共同审判）审理时，郑铭谦指此案涉及机密，不适合让民众进入法庭旁听。
 
@@ -558,7 +584,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-18 21:23｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/be24b09f21cf059de90dc7ba7e69ad483b29fc8ae9f4ef03eaafa0c45953c7d0?w=800&ssl=1&quality=75" alt="中国军方公布，中国移动通信集团设计院和北京永辉超市分别因“围标串标”和“投标提供虚假材料”，被被暂停参加全军采购。图为中国一家永辉超市门店。 （取自中国政府网站）"></div><p align="center"><em>中国军方公布，中国移动通信集团设计院和北京永辉超市分别因“围标串标”和“投标提供虚假材料”，被被暂停参加全军采购。图为中国一家永辉超市门店。 （取自中国政府网站）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe24b09f21cf059de90dc7ba7e69ad483b29fc8ae9f4ef03eaafa0c45953c7d0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国军方公布，中国移动通信集团设计院和北京永辉超市分别因“围标串标”和“投标提供虚假材料”，被被暂停参加全军采购。图为中国一家永辉超市门店。 （取自中国政府网站）"></div><p align="center"><em>中国军方公布，中国移动通信集团设计院和北京永辉超市分别因“围标串标”和“投标提供虚假材料”，被被暂停参加全军采购。图为中国一家永辉超市门店。 （取自中国政府网站）</em></p>
 
 中国军方公布，中国移动通信集团设计院和北京永辉超市分别因“围标串标”和“投标提供虚假材料”，被暂停参加全军采购。
 
@@ -570,7 +596,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 官方称，自暂停发布之日起，暂停供应商法定代表人、自然人控股股东和其他关联人员控股或管理的其他企业参加相应范围军队物资工程服务采购活动资格，暂停授权代表代理其他供应商参加相应范围军队物资工程服务采购活动资格。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d3e1660c560770125ae982323eb02476126dc237c835670ebe35310b8b1a70fb?w=800&ssl=1&quality=75" alt="下午察：没投过标也被暂停资格，军队采购整肃查什么？"></div><p align="center"><em>下午察：没投过标也被暂停资格，军队采购整肃查什么？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd3e1660c560770125ae982323eb02476126dc237c835670ebe35310b8b1a70fb&q=75" alt="下午察：没投过标也被暂停资格，军队采购整肃查什么？"></div><p align="center"><em>下午察：没投过标也被暂停资格，军队采购整肃查什么？</em></p>
 
 据中国能源网报道，这已是中国移动设计院短期内第二次在军队采购领域被暂停资格。
 
@@ -592,7 +618,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-18 20:51｜察客*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5d166157e88b0afc06d2c9cc0bae90550c40b322665f35e09eb9f6d0648dbb3?w=800&ssl=1&quality=75" alt="中国媒体澎湃新闻“影子调查队”曝光了黑龙江省会哈尔滨市宰销濒死病猪肉的丑闻。图为调查队拍到的病猪肉照片，有的呈异常紫红或深红，有的表皮则布满红斑或疮痂。 （互联网）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5d166157e88b0afc06d2c9cc0bae90550c40b322665f35e09eb9f6d0648dbb3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国媒体澎湃新闻“影子调查队”曝光了黑龙江省会哈尔滨市宰销濒死病猪肉的丑闻。图为调查队拍到的病猪肉照片，有的呈异常紫红或深红，有的表皮则布满红斑或疮痂。 （互联网）"></div>
 
 中国媒体澎湃新闻“影子调查队”曝光了黑龙江省会哈尔滨市宰销濒死病猪肉的丑闻。图为调查队拍到的病猪肉照片，有的呈异常紫红或深红，有的表皮则布满红斑或疮痂。 （互联网）
 
@@ -610,31 +636,37 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 
 ---
-### 重庆反腐风暴关键人物 “红顶”女律师彭静被撤中国政协委员资格
+### 特朗普：卢特尼克与贝森特已解决对华晶片出口分歧
 
-*2026-12-18 19:30｜联合早报*
+*2026-12-19 10:12｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2154a18c5882b9c9a9f02e5d778b334a9392eb890c684b6abd8bcb17d875ebc?w=800&ssl=1&quality=75" alt="中国全国政协星期五（12月18日）召开主席会议，撤销重庆静昇律师事务所创始合伙人彭静的全国政协委员资格。这名重庆知名“红顶”律师据报今年4月已被带走调查，被外界视为重庆官场反腐风暴关键人物。图为彭静（中）此前在重庆一处社区养老站调研。 （取自中国全国政协官网）"></div><p align="center"><em>中国全国政协星期五（12月18日）召开主席会议，撤销重庆静昇律师事务所创始合伙人彭静的全国政协委员资格。这名重庆知名“红顶”律师据报今年4月已被带走调查，被外界视为重庆官场反腐风暴关键人物。图为彭静（中）此前在重庆一处社区养老站调研。 （取自中国全国政协官网）</em></p>
+特朗普：卢特尼克与贝森特已解决对华晶片出口分歧
 
-中国全国政协星期五（12月18日）召开主席会议，撤销重庆静昇律师事务所创始合伙人彭静的全国政协委员资格。这名重庆知名“红顶”律师据报今年4月已被带走调查，被外界视为重庆官场反腐风暴关键人物。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5d8bea1b2ed751e9cd02cbf09c71511126045166ef808471ff6d085f79c737c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国商务部长卢特尼克星期四（12月17日）在国会出席参议院银行委员会的听证会，他将对华晶片出口相关决策的责任，都归于森特和美国贸易代表格里尔等其他官员。 （彭博社）"></div>
 
-据新华社报道，中国全国政协第14届全国委员会第59次主席会议，星期五在北京召开。中共政治局常委、中国全国政协主席王沪宁主持并讲话。会议审议通过关于撤销彭静政协第14届全国委员会委员资格的决定，提请政协第14届全国委员会常务委员会第20次会议追认。
+美国商务部长卢特尼克星期四（12月17日）在国会出席参议院银行委员会的听证会，他将对华晶片出口相关决策的责任，都归于森特和美国贸易代表格里尔等其他官员。 （彭博社）
 
-中国媒体《财新》4月报道彭静被有关部门带走的消息，称她被查给当地政、商、法界“投下一颗深水炸弹”。
+美国总统特朗普说，商务部长卢特尼克与财政部长贝森特已会晤，并解决了双方在对华出口英伟达高端晶片限制问题上的分歧
 
-这名当地律师界的标志性人物，据报是重庆本轮反腐风暴的交织点。除了今年被查的重庆原市长黄奇帆、胡衡华和重庆两江新区原区委书记罗蔺，更早前落马的重庆市原副市长江敦涛、重庆市政法委原书记陆克华，据说都与她关系不浅。她的律所被怀疑通过律师费等方式参与资金转移或洗钱。
+路透社报道，特朗普星期五（12月18日）在佛罗里达州海湖庄园向记者发表这番言论。
 
-据《中国妇女报》和《人民政协报》，现年58岁的彭静毕业于西南政法大学，1996年创立重庆静昇律师事务所，该律所曾连续六年被评为“渝中区重点中介机构”。彭静是第十二、十三、十四届全国政协委员，今年3月两会期间，她提交建设西部金融中心相关提案。
+卢特尼克与贝森特都是特朗普本届内阁中的要员，但两人在对华出口晶片限制政策上立场不一。贝森特属于强硬派，主张严堵漏洞；卢特尼克则持温和立场，被指在落实限制措施问题上处理不力。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8650e051f8d102ebff52b6d778ebc790fd32df2b76ddb94a23aa5fa9f923e2b5?w=800&ssl=1&quality=75" alt="杨丹旭：胡衡华案背后的女律师与冷钱包"></div><p align="center"><em>杨丹旭：胡衡华案背后的女律师与冷钱包</em></p>
+特朗普作上述讲话前，卢特尼克星期四（17日）在国会出席参议院银行委员会的听证会。他将对华晶片出口相关决策的责任，归咎于贝森特和美国贸易代表格里尔等其他官员。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/093023d876de28505fcf082f1384cbe37103a2a51ed92f8ed86156b22bb847e8?w=800&ssl=1&quality=75" alt="重庆知名女律师彭静被带走 疑卷入贪腐案"></div><p align="center"><em>重庆知名女律师彭静被带走 疑卷入贪腐案</em></p>
+特朗普则说，他本人参加了星期五与卢特尼克、贝森特以及白宫幕僚长米勒的会议；卢特尼克和贝森特属于“截然不同”的类型，但经过此次会议，他们已“团结一致”。
 
-据报道，彭静是“官二代”，她的父亲是重庆市委原常委、原副市长肖祖修，兄长肖陵曾任重庆新华书店集团党委书记、董事长、总经理，在今年3月被查。她曾在公开采访中说，自己的成功与父亲的影响分不开，“好家风带出好事业”。
+美国拟强制晶片安装定位软件 一旦流入中国可触发停用
 
-另据《重庆日报》报道，重庆静昇律师事务所深度参与了西部陆海新通道项目。2021年，在渝中区政府支持下，这家律所牵头组建了“中新互联互通项目投资贸易服务联盟”。这个联盟面向中国西部及亚细安企业，提供法律、财务、关务、人力、投融资等一站式服务。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bc2f87dd3cf0a0dbe9addbfa9ca16019941383a46b6594816fde8325377c9ce&q=75" alt="美国拟强制晶片安装定位软件 一旦流入中国可触发停用"></div>
 
-標籤：重庆、中国、中共反腐、中国政治、中国政坛人事
+强硬反驳失职指控 卢特尼克英伟达听证会五大看点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff299d7ba5a70a64890afc7e53334876e08b597c8ea56a0ba2c17a6c774531d1&q=75" alt="强硬反驳失职指控 卢特尼克英伟达听证会五大看点"></div>
+
+英伟达董事会：获美政府官员保证黄仁勋无国安风险后才复职
+
+標籤：卢特尼克、贝森特、特朗普、特朗普政府、晶片
 
 
 ---
@@ -642,7 +674,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 10:09｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4c3ca3a9e2251198bf12c6fa03d6c8039bd4747ee7eb714d2549687bdc36d642?w=800&ssl=1&quality=75" alt="黄仁勋11月12日辞去英伟达首席执行官职务，后又于当月17日复职。图为黄仁勋6月2日在台北参加活动，他手中拿着英伟达的Blackwell平台。 （路透社档案照片）"></div><p align="center"><em>黄仁勋11月12日辞去英伟达首席执行官职务，后又于当月17日复职。图为黄仁勋6月2日在台北参加活动，他手中拿着英伟达的Blackwell平台。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c3ca3a9e2251198bf12c6fa03d6c8039bd4747ee7eb714d2549687bdc36d642%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄仁勋11月12日辞去英伟达首席执行官职务，后又于当月17日复职。图为黄仁勋6月2日在台北参加活动，他手中拿着英伟达的Blackwell平台。 （路透社档案照片）"></div><p align="center"><em>黄仁勋11月12日辞去英伟达首席执行官职务，后又于当月17日复职。图为黄仁勋6月2日在台北参加活动，他手中拿着英伟达的Blackwell平台。 （路透社档案照片）</em></p>
 
 英伟达董事会说，特朗普政府高层确认黄仁勋不构成国家安全风险后，英伟达才重新聘用他担任首席执行官。
 
@@ -652,9 +684,9 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 上述信函写给美国民主党参议员布克（Cory Booker）。信中说，在11月12日至16日期间，英伟达部分董事会成员和代表曾就国家安全和经济安全问题，与多名高级官员沟通，其中包括国家情报总监克莱顿（Jay Clayton）和财政部长贝森特。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2bc2f87dd3cf0a0dbe9addbfa9ca16019941383a46b6594816fde8325377c9ce?w=800&ssl=1&quality=75" alt="美国拟强制晶片安装定位软件 一旦流入中国可触发停用"></div><p align="center"><em>美国拟强制晶片安装定位软件 一旦流入中国可触发停用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bc2f87dd3cf0a0dbe9addbfa9ca16019941383a46b6594816fde8325377c9ce&q=75" alt="美国拟强制晶片安装定位软件 一旦流入中国可触发停用"></div><p align="center"><em>美国拟强制晶片安装定位软件 一旦流入中国可触发停用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/514e8c700156f9de324bbadacb3e4ab0aae8970583c45950c5e1a83270f07249?w=800&ssl=1&quality=75" alt="美商务部长预计黄乐很快就会被起诉"></div><p align="center"><em>美商务部长预计黄乐很快就会被起诉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F514e8c700156f9de324bbadacb3e4ab0aae8970583c45950c5e1a83270f07249&q=75" alt="美商务部长预计黄乐很快就会被起诉"></div><p align="center"><em>美商务部长预计黄乐很快就会被起诉</em></p>
 
 黄仁勋11月12日离任，英伟达董事会主席琼斯曾在11月17日表明，在独立调查尚未结束的情况下，公司无意让黄仁勋回归。
 
@@ -686,7 +718,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 09:26｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/860dec35e150d63634751f297998f69f2e5fea5a47eb1d0cb70266750ab690b0?w=800&ssl=1&quality=75" alt="联合国现任秘书长古特雷斯（图）的任期即将于12月31日结束，但安理会目前仍未敲定他的继任者。 （路透社）"></div><p align="center"><em>联合国现任秘书长古特雷斯（图）的任期即将于12月31日结束，但安理会目前仍未敲定他的继任者。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F860dec35e150d63634751f297998f69f2e5fea5a47eb1d0cb70266750ab690b0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="联合国现任秘书长古特雷斯（图）的任期即将于12月31日结束，但安理会目前仍未敲定他的继任者。 （路透社）"></div><p align="center"><em>联合国现任秘书长古特雷斯（图）的任期即将于12月31日结束，但安理会目前仍未敲定他的继任者。 （路透社）</em></p>
 
 据资深外交官透露，联合国安全理事会成员国未能就新任联合国秘书长人选达成共识，现已决定推选一名“看守”秘书长来主持联合国工作。
 
@@ -698,9 +730,9 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 《联合国宪章》并未就如何处理领导层空缺问题作出规定，且此前从未出现过秘书长任期届满时还未选出继任者的情况。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b26180258feccfca44c19df7e511150802c8d3aeaad536ef955b8c8a459d1fb4?w=800&ssl=1&quality=75" alt="美国批评联合国秘书长古特雷斯领导不力"></div><p align="center"><em>美国批评联合国秘书长古特雷斯领导不力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb26180258feccfca44c19df7e511150802c8d3aeaad536ef955b8c8a459d1fb4&q=75" alt="美国批评联合国秘书长古特雷斯领导不力"></div><p align="center"><em>美国批评联合国秘书长古特雷斯领导不力</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/92df5b4395070e513fc02babc21663d64f79ca11262bc587265b29fbc69fe33d?w=800&ssl=1&quality=75" alt="特朗普指伊万卡或任美常驻联合国代表 本人否认"></div><p align="center"><em>特朗普指伊万卡或任美常驻联合国代表 本人否认</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92df5b4395070e513fc02babc21663d64f79ca11262bc587265b29fbc69fe33d&q=75" alt="特朗普指伊万卡或任美常驻联合国代表 本人否认"></div><p align="center"><em>特朗普指伊万卡或任美常驻联合国代表 本人否认</em></p>
 
 三位知情人士称，在星期五安理会会议期间，来自圭亚那的联合国高级官员波拉德（Catherine Pollard）被提名为看守秘书长的人选。
 
@@ -716,7 +748,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 08:53｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/505b3eecd7120a9eb92f3fde931fbc3f20663123f2ad9b81e8d2061264602394?w=800&ssl=1&quality=75" alt="长期担任参议院民主党领袖的舒默星期五（12月18日）在美国国会大厦召开记者会。 （路透社）"></div><p align="center"><em>长期担任参议院民主党领袖的舒默星期五（12月18日）在美国国会大厦召开记者会。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F505b3eecd7120a9eb92f3fde931fbc3f20663123f2ad9b81e8d2061264602394%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="长期担任参议院民主党领袖的舒默星期五（12月18日）在美国国会大厦召开记者会。 （路透社）"></div><p align="center"><em>长期担任参议院民主党领袖的舒默星期五（12月18日）在美国国会大厦召开记者会。 （路透社）</em></p>
 
 美国参议院候任多数党领袖舒默说，即将重掌国会的民主党会把为人工智能（AI）设置“护栏”列为最高优先事项。
 
@@ -728,9 +760,9 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 共和党很大程度上倾向于优先推动AI发展，而非进行监管，也拒绝针对AI技术实施限制措施。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c316feee89447971dbe380c6d92ac9ae1059fd6a617f30b8916a55d6ae0f8f75?w=800&ssl=1&quality=75" alt="美国众议院民主党支持加强AI监管 主张强制安全测试"></div><p align="center"><em>美国众议院民主党支持加强AI监管 主张强制安全测试</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc316feee89447971dbe380c6d92ac9ae1059fd6a617f30b8916a55d6ae0f8f75&q=75" alt="美国众议院民主党支持加强AI监管 主张强制安全测试"></div><p align="center"><em>美国众议院民主党支持加强AI监管 主张强制安全测试</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b59ad7832c561756418e1b2c8f3437c3973be916d71ced490cfc6188a9a0a633?w=800&ssl=1&quality=75" alt="贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币"></div><p align="center"><em>贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb59ad7832c561756418e1b2c8f3437c3973be916d71ced490cfc6188a9a0a633&q=75" alt="贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币"></div><p align="center"><em>贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币</em></p>
 
 然而，美国公众对数据中心在全国范围内迅速扩张的反对情绪日益高涨，共和党也因未能有力应对这个问题，在11月中期选举中遭遇巨大阻力，最终丢掉国会两院控制权。
 
@@ -744,7 +776,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 08:15｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/57af39e3f2133c6fac24cd6db312e954ebe5dca66c76c181672cb9cac4a00c3f?w=800&ssl=1&quality=75" alt="法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）"></div><p align="center"><em>法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57af39e3f2133c6fac24cd6db312e954ebe5dca66c76c181672cb9cac4a00c3f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）"></div><p align="center"><em>法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）</em></p>
 
 法国国会在总统大选逼近之际通过2027年国家预算案，这是总统马克龙任期内的最后一份国家预算。
 
@@ -756,9 +788,9 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 不过，由于其他反对党决定不推翻政府，并强制举行新的选举，四项不信任动议所获支持均未达到法定多数。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e7f32a1e7acfb2cd7c30d48669aeb66394f22860e0e57f65dd078b5861c26e6?w=800&ssl=1&quality=75" alt="法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑"></div><p align="center"><em>法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e7f32a1e7acfb2cd7c30d48669aeb66394f22860e0e57f65dd078b5861c26e6&q=75" alt="法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑"></div><p align="center"><em>法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3347c74396366500b74f303b679b8938e7794264b76cae2e97d93cf96b4484b9?w=800&ssl=1&quality=75" alt="法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定"></div><p align="center"><em>法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3347c74396366500b74f303b679b8938e7794264b76cae2e97d93cf96b4484b9&q=75" alt="法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定"></div><p align="center"><em>法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定</em></p>
 
 自12月8日起，勒科尔尼政府共七次援引法国宪法相关条款，绕过国会表决，分批通过两项预算案相关文本。
 
@@ -790,7 +822,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 特朗普：若韩方不承担更多费用 美军就撤出韩国
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/75ce3d22b999e101404914006cf70462898c2b73cc31651cc95abf2a2f2fae5a?w=800&ssl=1&quality=75" alt="特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（左）举行双边会晤。会晤开始前，特朗普声称华盛顿实际上在为韩国提供“免费军事保护”。 （法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F75ce3d22b999e101404914006cf70462898c2b73cc31651cc95abf2a2f2fae5a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（左）举行双边会晤。会晤开始前，特朗普声称华盛顿实际上在为韩国提供“免费军事保护”。 （法新社）"></div>
 
 特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（左）举行双边会晤。会晤开始前，特朗普声称华盛顿实际上在为韩国提供“免费军事保护”。 （法新社）
 
@@ -806,11 +838,11 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 美国拟借俄乌和谈限制北约驻军 欧洲进退两难
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7e9c60be327b18b2514257d781258b25e3b200d8c994f4df99a4985b609b2b1?w=800&ssl=1&quality=75" alt="美国拟借俄乌和谈限制北约驻军 欧洲进退两难"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc7e9c60be327b18b2514257d781258b25e3b200d8c994f4df99a4985b609b2b1&q=75" alt="美国拟借俄乌和谈限制北约驻军 欧洲进退两难"></div>
 
 消息指美陆军部队调往太平洋地区 在欧洲多域作战能力或难维持
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/41203f5107eaa4166755d8bdba615621889bd1550135cbfaefff1ba54bf2062e?w=800&ssl=1&quality=75" alt="消息指美陆军部队调往太平洋地区 在欧洲多域作战能力或难维持"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41203f5107eaa4166755d8bdba615621889bd1550135cbfaefff1ba54bf2062e&q=75" alt="消息指美陆军部队调往太平洋地区 在欧洲多域作战能力或难维持"></div>
 
 法国政府2027年社保和国家预算案获国会通过
 
@@ -822,7 +854,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 07:02｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/239bf77307d54063bad81dd3db2eb259a88ee50fef1ddee6570e5db578cb952e?w=800&ssl=1&quality=75" alt="美国总统特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（未出镜）会晤。特朗普说，希望韩国能与朝鲜对话。 （法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F239bf77307d54063bad81dd3db2eb259a88ee50fef1ddee6570e5db578cb952e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（未出镜）会晤。特朗普说，希望韩国能与朝鲜对话。 （法新社）"></div>
 
 美国总统特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（未出镜）会晤。特朗普说，希望韩国能与朝鲜对话。 （法新社）
 
@@ -836,7 +868,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c9672a85dc00209599f6f796753177cfc3507f0736535d1adb7b6060cbc1ebd4?w=800&ssl=1&quality=75" alt="李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc9672a85dc00209599f6f796753177cfc3507f0736535d1adb7b6060cbc1ebd4&q=75" alt="李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措"></div>
 
 金正恩视察核武基地 朝鲜拟进一步强化核力量
 
@@ -856,7 +888,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 00:05｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/84532f5e31454b3d34ed4924d8a360733a647484cd299e62dc46814018f0c718?w=800&ssl=1&quality=75" alt="加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）"></div><p align="center"><em>加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84532f5e31454b3d34ed4924d8a360733a647484cd299e62dc46814018f0c718%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）"></div><p align="center"><em>加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）</em></p>
 
 加拿大最高法院星期五裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。这项裁决料将限制 加拿大 各地警察的执法权力。
 
@@ -868,9 +900,9 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 法院指出，有关法规赋予警方缺乏明确规范的自由裁量权，使警员在决定截查对象时，可能受到有意识或无意识的种族偏见影响。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b44f1c74951d64f0c6cc8810c99c6076670b2e4888093fb9f2e31ab492e33da6?w=800&ssl=1&quality=75" alt="加拿大印度达成贸易协议 逾95%双边贸易将减免关税"></div><p align="center"><em>加拿大印度达成贸易协议 逾95%双边贸易将减免关税</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb44f1c74951d64f0c6cc8810c99c6076670b2e4888093fb9f2e31ab492e33da6&q=75" alt="加拿大印度达成贸易协议 逾95%双边贸易将减免关税"></div><p align="center"><em>加拿大印度达成贸易协议 逾95%双边贸易将减免关税</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/53223c023b031a9014ad3bf018c675dfd11a4b335f65ec244603df5f8d287ca8?w=800&ssl=1&quality=75" alt="巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普"></div><p align="center"><em>巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F53223c023b031a9014ad3bf018c675dfd11a4b335f65ec244603df5f8d287ca8&q=75" alt="巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普"></div><p align="center"><em>巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普</em></p>
 
 法院也指出，有关法规对道路安全的益处有限且未经证实，却严重伤害黑人群体，并削弱加拿大社会的凝聚力。
 
@@ -890,7 +922,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-18 23:58｜海珂娴*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/672cafc1e8caee97dd47737b47a96a9dfd4f2be6115fa4af9a8b475c39d38bf1?w=800&ssl=1&quality=75" alt="举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）"></div><p align="center"><em>举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F672cafc1e8caee97dd47737b47a96a9dfd4f2be6115fa4af9a8b475c39d38bf1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）"></div><p align="center"><em>举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）</em></p>
 
 （纽约综合电）在美国纽约地铁站遭围殴身亡的中国厨师梁杰财星期五（12月18日）举行葬礼仪式，前去吊唁的人在殡仪馆外排起了长龙。
 
@@ -902,9 +934,9 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 梁杰财遇害案 在美中两国 掀起谴责歧视亚裔的政治风暴 ，但他的家属希望葬礼能够平静进行，请求吊唁者保持庄重、肃穆的氛围，避免携带政治横幅或写有特定政治人物姓名的标语牌。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/61067a8f7101d08528657bbac8e89a8119000df884700339df63deecba0a2e84?w=800&ssl=1&quality=75" alt="姚占新：美国华人的个人成功如何转化为公共力量？"></div><p align="center"><em>姚占新：美国华人的个人成功如何转化为公共力量？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61067a8f7101d08528657bbac8e89a8119000df884700339df63deecba0a2e84&q=75" alt="姚占新：美国华人的个人成功如何转化为公共力量？"></div><p align="center"><em>姚占新：美国华人的个人成功如何转化为公共力量？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/268633f166b53b5f0656354487148459f80f23ef54c397a71bc441fbe9c88964?w=800&ssl=1&quality=75" alt="纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默"></div><p align="center"><em>纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F268633f166b53b5f0656354487148459f80f23ef54c397a71bc441fbe9c88964&q=75" alt="纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默"></div><p align="center"><em>纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默</em></p>
 
 葬礼主要出席者包括梁杰财的前妻、儿子、母亲、堂亲，以及居住在委内瑞拉的兄姐；美国恩平同乡会的许多老乡也到场吊唁。
 
@@ -943,38 +975,6 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 法国明年4月将迎来总统选举，社会紧张局势料将持续。法国星期六（12月19日）将再有示威活动，当局部署数千名警察防范暴力事件。零售业顾问预计，游客对赴巴黎旅游的顾虑将延续至明年。
 
 標籤：法国、巴黎、酒店、示威
-
-
----
-### 意大利近海移民船触礁倾覆 15名妇孺溺毙
-
-*2026-12-18 23:24｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F69604f15bc87b457f04d3f8c5ae432666f3bbd875cc72c11bf67a493fa4eed16%3Fo%3Dzbimg%26oloc%3Dse&q=40" alt="一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）"></div><p align="center"><em>一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）</em></p>
-
-一艘载有49名非洲移民的橡皮艇在 意大利 南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙、两人失踪，另有32人生还。
-
-综合法新社和路透社报道，这起悲剧发生在星期五（12月18日）国际移民日当天。慈善组织救助儿童会说，事发时橡皮艇距离安全地带仅数米之遥。
-
-意大利海岸警卫队说，遇难者包括八名妇女和七名儿童，其中五名儿童是男孩。
-
-这艘八米长的橡皮艇星期三（16日）上午从利比亚出发，星期五凌晨在兰佩杜萨岛东南部近海触礁。船上移民来自埃塞俄比亚、加纳、尼日利亚、苏丹及索马里。
-
-海岸警卫队说，部分移民在橡皮艇触礁后自行上岸，警方于当地时间星期五凌晨零时50分左右发现他们。据幸存者透露，其中一名移民在渡海途中落水。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8197cc74603117216cb258f8badc021fb1b9366359780a5be1ebaa0940c83116&q=75" alt="美科技巨头大举发债 意大利忧AI泡沫波及欧洲"></div><p align="center"><em>美科技巨头大举发债 意大利忧AI泡沫波及欧洲</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3&q=75" alt="意大利通过新法 禁13岁以下儿童用社媒"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
-
-兰佩杜萨岛市长曼尼诺说：“我在海滩上看到了遗体。他们差一点就成功抵达了。汹涌的海浪想必将他们冲向礁石。”
-
-曼尼诺推测，移民可能受到附近机场灯光的吸引，试图靠岸登陆，但他们当中许多人甚至不会游泳。
-
-意大利总理梅洛尼向遇难者表示哀悼，并感谢救援人员在恶劣天气下搜救幸存者。她说，这起悲剧凸显了打击人口贩运活动的必要性。
-
-国际移民组织的数据显示，今年以来，至少有1186人在试图经这条海上移民路线前往欧洲的途中溺毙或失踪。由于许多船难及失踪事件未被记录，实际人数可能更高。
-
-標籤：意大利、移民、船难、溺毙
 
 
 ---
@@ -1676,7 +1676,7 @@ TNG数码强调，征收手续费是为了应付部分营运开销，包括交�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d131649c412e11816ed0f9d8c8e26a47c1a2220a41bb95f9334d6a63db9d33f&q=75" alt="印尼免费营养餐计划大整顿 关近900问题厨房"></div><p align="center"><em>印尼免费营养餐计划大整顿 关近900问题厨房</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e17755701471cb34a2c6b913c4ebcd5dc2ab41388157da47dd9076f210c9574?w=800&ssl=1&quality=75" alt="印尼削减免费营养餐计划成本 员工抗议裁员降薪"></div><p align="center"><em>印尼削减免费营养餐计划成本 员工抗议裁员降薪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e17755701471cb34a2c6b913c4ebcd5dc2ab41388157da47dd9076f210c9574&q=75" alt="印尼削减免费营养餐计划成本 员工抗议裁员降薪"></div><p align="center"><em>印尼削减免费营养餐计划成本 员工抗议裁员降薪</em></p>
 
 国家营养局局长苏达里约诺说：“我们持续评估开支需求，以确保免费营养餐计划得到更有效的落实。”
 

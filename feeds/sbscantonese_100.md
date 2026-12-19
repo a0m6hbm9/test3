@@ -1,11 +1,3 @@
-### 【聖誕歌聲送祝福】華人歌手揭澳洲街頭表演規舉多
-
-*2026-12-19 13:04*
-
-聖誕將近，兩位活躍於雪梨的香港背景街頭表演者馬富平 (Jacky) 與何可 (Kaye) ，分享在他們為何堅持透過歌聲、在佳節將歡樂與祝蝠傳遞給大眾的 Busking 經驗，更揭露卻在街頭表演時不守規舉、隨時可以被驅趕。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
 ### 獨遊薩摩亞 為何Mavis在酒店門外苦等兩小時？
 
 *2026-12-19 10:14*
@@ -795,3 +787,11 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 *2026-12-08 13:06*
 
 信用評分滿分仍遭銀行拒批？基準利率維持在 18 年高位，澳洲按揭壓力測試規定是否需要重新檢討，備受關注。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【醫家等你Call】白內障手術應該何時做？
+
+*2026-12-08 12:46*
+
+白內障是常見的眼睛疾病，患者因眼睛內的晶狀體逐漸混濁，導致視力模糊，影響日常生活。 #sbsaudiopodcast #sbscantonese #cantonese

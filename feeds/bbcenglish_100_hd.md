@@ -86,14 +86,6 @@ The newly unsealed court records also detail the suspect's possible motive and e
 
 
 ---
-### US fans enjoy 'Dunesday' as blockbuster films released on same day
-
-*2026-12-18 14:21*
-
-The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.
-
-
----
 ### The best albums and songs of 2026
 
 *2026-12-19*
@@ -174,11 +166,11 @@ Chris Brain was convicted of rape and indecent assaults against 11 women in his 
 
 
 ---
-### Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial
+### US fans enjoy 'Dunesday' as blockbuster films released on same day
 
-*2026-12-18 19:55*
+*2026-12-18 14:21*
 
-"We are standing here, not because of hatred but because of love," his cousin told the crowd, which included immigrants and people who'd never met "Jacky".
+The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.
 
 
 ---

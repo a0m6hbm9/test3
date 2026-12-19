@@ -1,45 +1,3 @@
-### 輝達晶片風波續燒　台12家企業及2個人列美管制清單 - 財經
-
-*2026-12-19 09:25｜華視新聞網*
-
-輝達晶片風波續燒 台12家企業及2個人列美管制清單
-
-隨著輝達AI晶片走私風波延燒，根據美國政府18日發布的聯邦公報，負責監管出口管制的商務部，將47個企業、機構或個人，添加到實體管制黑名單的清單中。
-
-其中包含新加坡Megaspeed的一家印尼子公司，還有台灣10家企業及2名個人也在黑名單行列，包括上櫃公司德晉科技、雲端遊戲業者優必達台灣等。這份管制黑名單涵蓋台灣、中國、日本、南韓、新加坡、印尼及馬來西亞等12個國家及地區，新規即日起生效。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-輝達晶片走私風波 中國取得管道及國產技術進展受關注
-
-輝達擴大國安出口管制 追蹤高階AI晶片防非法轉運
-
-輝達壓線補交季報 出口台晶片恐面臨罰款處分
-
-美加強管制輝達晶片 專家籲台灣AI供應鏈正視地緣政治風險
-
-晶片業者尋求降低對輝達依賴 SK海力士台積電面臨營收集中風險
-
-輝達再陷出口危機！ 美議員要求撤對中出口許可
-
-美警方追捕遭竊曳引車 尋獲價值66億輝達晶片
-
-盧特尼克赴參院作證 稱輝達晶片流中.黃樂會被起訴
-
-美禁令無用？ 華爾街日報：共軍對輝達晶片需求高
-
-美國學者傅立門：沒台灣幫忙 亞利桑那晶片廠一片黑暗
-
-輝達晶片走私風波延燒 美商務部長國會舌戰議員
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113338.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113229.jpg&q=75"></div>
-
-標籤：台灣、美國、晶片、管制、清單、輝達
-
-
----
 ### 金正日逝世15週年！　金正恩赴太陽宮悼念 - 國際
 
 *2026-12-18 21:35｜華視新聞網*
@@ -202,7 +160,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 雖然這回選舉失利，但阿腰姐並不氣餒，還有意下屆再戰，從沿街叫賣到參選里長，40多年來不變的是對唱歌的熱愛，也讓她的歌聲成為大里街頭的特色之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111130.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111130.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2F50%2F61%2Fc0%2Fc15061c09421208eaf2f98964b2beb52.webp&q=75"></div>
 
@@ -218,11 +176,11 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 嘉義國際管樂節「踩街嘉年華」12/19登場！ 49支隊伍走上嘉義市街頭
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/57/28/5e/f9/57285ef973f5620eab99ddcd2fb56733.webp" alt="2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)"></div><p align="center"><em>2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F57%2F28%2F5e%2Ff9%2F57285ef973f5620eab99ddcd2fb56733.webp&q=75" alt="2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)"></div><p align="center"><em>2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)</em></p>
 
 「2026嘉義市國際管樂節」於今(18)日熱鬧展開，邀集國內外優秀團隊及音樂家帶來多元演出。而年度重頭戲「踩街嘉年華」將於明(19)日下午2時起正式登場，由49支隊伍吹著管樂、揮舞旗幟、變換隊形，走上嘉義市街頭！其中亮點包括日本八王子高校吹奏樂部將以百人大編制來嘉演出，帶來全日本金獎團隊的演奏與隊形變化。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/81/47/97/2e/8147972ea32b466e337a02dae529936d.webp" alt="(圖/翻攝自 嘉義市政府文化局 臉書)"></div><p align="center"><em>(圖/翻攝自 嘉義市政府文化局 臉書)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F81%2F47%2F97%2F2e%2F8147972ea32b466e337a02dae529936d.webp&q=75" alt="(圖/翻攝自 嘉義市政府文化局 臉書)"></div><p align="center"><em>(圖/翻攝自 嘉義市政府文化局 臉書)</em></p>
 
 「2026嘉義市國際管樂節」將於12月18日至2027年1月1日熱鬧展開，今年以「全嘉一起飛，Let's Play in Chiayi」為主題，邀集來自11國的16組團隊及5位音樂大師參與，帶來吹奏樂、爵士樂及行進樂等多元演出。
 
@@ -232,11 +190,11 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 另外從20日起一路到明年1月1日，還有54場免費戶外音樂會，分別在文化公園、中正公園演出，由學生樂團、市民樂團與海外團隊輪番演出，從地中海、波蘭爵士到大編制管樂，曲風各有特色！
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109225.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109225.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611013096177.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611013096177.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610103088275.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610103088275.jpg&q=75"></div>
 
 標籤：演出、嘉義市、踩街嘉年華、管樂、管樂節
 
@@ -260,9 +218,9 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 立委(眾)洪毓祥說：「如果普發1萬可以，為什麼普發2萬就不行，(政院)情勒立法院，綁架總預算，我也很明白國民黨怕被罵，怕流失選票。」普發1萬搶先過關，後續總預算怎麼審，朝野角力正要開始。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611183102653.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102653.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/5b/0d/62/72/5b0d62720999b3f6921b0c70a88ec7eb.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5b%2F0d%2F62%2F72%2F5b0d62720999b3f6921b0c70a88ec7eb.webp&q=75"></div>
 
 標籤：立法院、三讀、總預算、財政部、普發
 
@@ -280,7 +238,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 陳亞蘭（右3）揪《女俠俱樂部》五星學徒陪260位長者歡喜大圍爐，左起莊凱勛、白雲、郭子乾、王彩樺、Dora謝雨芝。（圖片提供：尊鵬國際股份有限公司）
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/96/a2/e7/56/96a2e7561de47ab0a20c91cf0c6dd636.webp" alt="陳亞蘭（右3）揪《女俠俱樂部》五星學徒陪260位長者歡喜大圍爐，左起莊凱勛、白雲、郭子乾、王彩樺、Dora謝雨芝。（圖片提供：尊鵬國際股份有限公司）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F96%2Fa2%2Fe7%2F56%2F96a2e7561de47ab0a20c91cf0c6dd636.webp&q=75" alt="陳亞蘭（右3）揪《女俠俱樂部》五星學徒陪260位長者歡喜大圍爐，左起莊凱勛、白雲、郭子乾、王彩樺、Dora謝雨芝。（圖片提供：尊鵬國際股份有限公司）"></div>
 
 其中，曾是歌仔戲野台花旦的來春阿嬤，讓陳亞蘭至今難忘。兩人透過公益節目《笑臉攏底家》結識，當陳亞蘭唱起〈身騎白馬〉，阿嬤隨即接唱，熟悉的唱腔與身段，讓她彷彿又回到當年站上戲台的時光。後來陳亞蘭邀請阿嬤參加公益辦桌，沒想到約兩個月後，阿嬤便離開人世，那次一起看戲、對唱的畫面，也成了珍貴回憶。另一位她曾親自登門探訪、邀來辦桌的陳奶奶，則因疫情打亂隔年相聚的約定，之後在疫情期間離世，再也沒能赴約。一次次來不及再見的遺憾，也讓陳亞蘭更堅持，要把握還能相聚的時候，好好陪伴長輩。
 
@@ -288,7 +246,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 《女俠俱樂部》王彩樺出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司）
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/7c/8f/68/65/7c8f686547d88fdcb9a194ab1d534caf.webp" alt="《女俠俱樂部》王彩樺出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7c%2F8f%2F68%2F65%2F7c8f686547d88fdcb9a194ab1d534caf.webp&q=75" alt="《女俠俱樂部》王彩樺出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司）"></div>
 
 從惦記每年圍爐的長輩，到珍惜與母親相處的時光，陳亞蘭也將在《女俠俱樂部》本週第三集中，與母親吳水月罕見同框。節目中，她帶著王彩樺回顧歌仔戲歷史，談起歌仔戲也曾走進電影院賣票演出的年代，並分享一位女前輩的學戲故事：當年妹妹先被送進戲班，因為捨不得妹妹經常哭泣，她決定跟著加入，後來經常扮演包公、關公等花臉角色，被大家稱為「關公月」。王彩樺正聽得津津有味，陳亞蘭才揭曉，這位「阿月阿姨」，就是自己的母親！如今吳水月雖受失智症與青光眼影響，眼睛幾乎看不見，卻仍記得當年唱戲的歌詞。那些陪著她走過戲班歲月的唱詞，至今仍能唱出口，也讓王彩樺在探訪時眼泛淚光。
 
@@ -296,7 +254,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b2/7b/26/7c/b27b267ca969b8e956c38421635766dc.webp" alt="《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb2%2F7b%2F26%2F7c%2Fb27b267ca969b8e956c38421635766dc.webp&q=75" alt="《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司"></div>
 
 陳亞蘭今受訪透露，母親今年已 88 歲，卻仍以為自己 82 或 85 歲，有時才隔幾分鐘，就又問她：「妳什麼時候回來的？」但只要提起歌仔戲，媽媽就特別開心，當年演過的唱詞至今仍能朗朗上口。王彩樺也感動分享，阿月阿姨會拿出以前的照片，介紹自己演過哪些角色，「她的活力跟動力都是來自歌仔戲，看得出來亞蘭姐的熱情是傳承自媽媽。」陳亞蘭表示，母親因視力不佳、擔心跌倒，生活已無法自理，目前由家人及外籍看護共同照顧，幸好有哥哥、嫂嫂與孫子陪伴。她也分享家中運用長照系統的到府看診、體能訓練及喘息服務等照顧資源，讓長輩獲得協助，也讓照顧者有機會休息，直言：「真的很幸運。」
 
@@ -306,69 +264,57 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/47/84/fd/c0/4784fdc0b83e71414e6fcb431eb2d398.webp" alt="《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F47%2F84%2Ffd%2Fc0%2F4784fdc0b83e71414e6fcb431eb2d398.webp&q=75" alt="《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff5%2Ff6%2F00%2Fa1%2Ff5f600a14c14519dd8b872e2505e1fb4.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F14%2F9f%2F94%2F92%2F149f94920c8c25a0ab2423e96b3d7638.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c6/9a/40/b8/c69a40b8042150c3c89fb35699c5f6a3.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F9a%2F40%2Fb8%2Fc69a40b8042150c3c89fb35699c5f6a3.webp&q=75"></div>
 
 標籤：王彩樺、白雲、郭子乾、陳亞蘭、莊凱勛、女俠俱樂部、謝雨芝
 
 
 ---
-### 「越獄大王」徐開喜出獄不到3年　再犯強盜罪遭判10年 - 社會
+### 輝達晶片風波續燒　台12家企業及2個人列美管制清單 - 財經
 
-*2026-12-19 09:05｜華視新聞網*
+*2026-12-19 09:25｜華視新聞網*
 
-「越獄大王」徐開喜出獄不到3年 再犯強盜罪遭判10年
+輝達晶片風波續燒 台12家企業及2個人列美管制清單
 
-越獄10次，有8次越獄成功、服刑長達51年，綽號「越獄大王」的徐開喜，現年76歲的他已改名為徐睿宏，2021年5月刑滿出獄，卻在2024年春節期間再涉犯強盜案，當時他與同夥鎖定屏東賭場，假冒便衣警察擄人行搶，接著又持槍闖民宅，洗劫上百萬元財物，警方據報循線將涉案搶匪逮捕送辦。屏東地院日前偵結，依強盜未遂及加重強盜罪，判處他有期徒刑10年，昔日的越獄大王，又將重回牢籠。
+隨著輝達AI晶片走私風波延燒，根據美國政府18日發布的聯邦公報，負責監管出口管制的商務部，將47個企業、機構或個人，添加到實體管制黑名單的清單中。
 
-昔日的越獄大王變網紅，透過直播大談自己越獄過程，現年76歲的徐開喜，已改名為徐睿宏。「越獄大王」徐開喜說：「在我感覺上好像欺負我們這樣，所以說我就挑那一班才跑。」他在1990年代，犯下超過50起銀樓搶案，入獄服刑51年，10度越獄8次成功，2021年5月間出獄，沒想到不到3年，2024年春節期間，又涉犯兩起強盜案。
+其中包含新加坡Megaspeed的一家印尼子公司，還有台灣10家企業及2名個人也在黑名單行列，包括上櫃公司德晉科技、雲端遊戲業者優必達台灣等。這份管制黑名單涵蓋台灣、中國、日本、南韓、新加坡、印尼及馬來西亞等12個國家及地區，新規即日起生效。
 
-記者VS.當地居民說：「從這裡進去，他就走進去，走到那一頭進去，就是搶劫就對了(對對對)。」第一件鎖定屏東縣高樹鄉泰山村一處賭場，同夥假冒便衣刑警，攔截車輛行搶，不久持槍闖民宅，洗劫上百萬元財物，後來警方獲報循線逮人。
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-警方說：「來，另一邊，過來。」同夥一個個被抓，策劃搶案的徐睿宏，認為自己藏身幕後，可以隱匿犯案事實，陪同另一名同夥到案，卻因此自投羅網遭逮捕。屏東里港分局偵查隊前隊長陳忠義說：「都派4個顧著，顧在旁邊，怕又被他落跑，顧到去地檢署聲押後，4個(員警)才回來。」
+輝達晶片走私風波 中國取得管道及國產技術進展受關注
 
-多次的越獄紀錄，警方不敢大意，加派警力押解送辦，屏東地院日前偵結宣判。屏東地方法院發言人鍾佩真說：「徐睿宏犯強盜未遂罪，又犯結夥三人以上攜帶凶器侵入住宅強盜罪，應執行有期徒刑10年。」
+輝達擴大國安出口管制 追蹤高階AI晶片防非法轉運
 
-對於結夥行搶，徐睿宏始終否認犯案，然而共犯都直指是他下的指導棋，終究還是難以脫罪，越獄大王又得重回牢籠，面對漫漫長日的刑期。
+輝達壓線補交季報 出口台晶片恐面臨罰款處分
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611053097885.jpg"></div>
+美加強管制輝達晶片 專家籲台灣AI供應鏈正視地緣政治風險
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113647.jpg"></div>
+晶片業者尋求降低對輝達依賴 SK海力士台積電面臨營收集中風險
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113641.jpg&q=75"></div>
+輝達再陷出口危機！ 美議員要求撤對中出口許可
 
-標籤：判刑、強盜罪、越獄、出獄、徐開喜
+美警方追捕遭竊曳引車 尋獲價值66億輝達晶片
 
+盧特尼克赴參院作證 稱輝達晶片流中.黃樂會被起訴
 
----
-### 陳亞蘭公益辦桌！　陪獨居長輩.弱勢家庭聽戲 - 娛樂
+美禁令無用？ 華爾街日報：共軍對輝達晶片需求高
 
-*2026-12-19 09:05｜華視新聞網*
+美國學者傅立門：沒台灣幫忙 亞利桑那晶片廠一片黑暗
 
-陳亞蘭公益辦桌！ 陪獨居長輩.弱勢家庭聽戲
+輝達晶片走私風波延燒 美商務部長國會舌戰議員
 
-演員陳亞蘭推出歌仔戲節目，18日帶領著團隊，陪同超過兩百位長者、邊圍爐、邊聽歌仔戲，她也透露自己88歲的母親，雖然罹患失智症，但因為實在太熱愛聽戲了，所以至今聽到唱詞，依舊能夠朗朗上口，她也強調，過年圍爐最珍貴的，就是還能跟長輩再見一面。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113338.jpg&q=75"></div>
 
-歌仔戲、熱鬧開演，同時台下、熱騰騰的佳餚上桌，長輩們大啖美食、一邊聽戲，這是由演員「陳亞蘭」，每一年固定舉辦的「公益圍爐」，讓獨居長者、以及弱勢家庭，可以在歲末年終、吃上團圓飯。歌手王彩樺說：「你們要看誰的(歌仔戲)，楊麗花歌仔戲，現在沒有辦法看，現在要看誰，陳亞蘭。{長者說：「高興到差點睡不著，很感恩啦，有辦法這樣表演給長輩們看，覺得很感恩。」
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113229.jpg&q=75"></div>
 
-提前感受年味，台上炒熱氣氛，長者們也暖胃又暖心。而陳亞蘭也透露，他過去曾邀請一位阿嬤來參加「公益辦桌」，沒想到兩個月後，對方卻離開人世，那一次一同看戲的畫面，也成了珍貴回憶，這讓陳亞蘭更堅持要把握還能相聚的時候，好好陪伴長輩。
-
-演員陳亞蘭說：「(媽媽)她一直覺得她是82歲還是85歲，你一提到歌仔戲她就很開心啦，那其他的，她可能就會忘，常常會忘記，她每次3分鐘就問我說，妳什麼時候回來的。」起88歲母親的近況，陳亞蘭說、儘管媽媽的記憶力大不如前，但有哥哥嫂嫂用心照顧，現在一聽到歌仔戲、依然會露出笑容，自己也將這份愛化為行動，溫暖更多需要陪伴的長輩。
-
-演員陳亞蘭說：「我做這個節目的初衷就是希望把，台灣的文化台語文化歌仔戲文化，然後還有一些民間的藝術家，然後在這個節目當中讓大家看到，會覺得說，原來歌仔戲是可以這麼潮。」一年一度的公益圍爐，讓長輩們在表演中、提前迎接新年。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113642.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113641.jpg&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113646.jpg"></div>
-
-標籤：辦桌、弱勢家庭、陳亞蘭、獨居長輩
+標籤：台灣、美國、晶片、管制、清單、輝達
 
 
 ---
@@ -388,7 +334,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113641.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113645.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113645.jpg&q=75"></div>
 
 標籤：火警、巡防艦、宜陽號
 
@@ -430,7 +376,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113637.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113638.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113638.jpg&q=75"></div>
 
 今白天雲量增各地有雨 越晚越冷低溫探15度
 
@@ -440,31 +386,29 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 
 ---
-### 回憶殺！初代寶可夢聯名商品　粉絲清晨6點排隊搶買 - 綜合
+### 陳亞蘭公益辦桌！　陪獨居長輩.弱勢家庭聽戲 - 娛樂
 
-*2026-12-18 14:00｜華視新聞網*
+*2026-12-19 09:05｜華視新聞網*
 
-回憶殺！初代寶可夢聯名商品 粉絲清晨6點排隊搶買
+陳亞蘭公益辦桌！ 陪獨居長輩.弱勢家庭聽戲
 
-重溫童年回憶！日本生活雜貨品牌推出寶可夢30週年紀念商品，以初代寶可夢為核心，將關都地區151隻角色圖案，融入日常生活用品當中，讓粉絲能夠被寶可夢團團包圍，喚起回憶殺，今(18)日正式在台灣門市開賣，一大早就吸引許多粉絲前來排隊。另外，包含連鎖壽司品牌以及日系服飾，近期也接連和經典人氣IP合作，搶攻商機。
+演員陳亞蘭推出歌仔戲節目，18日帶領著團隊，陪同超過兩百位長者、邊圍爐、邊聽歌仔戲，她也透露自己88歲的母親，雖然罹患失智症，但因為實在太熱愛聽戲了，所以至今聽到唱詞，依舊能夠朗朗上口，她也強調，過年圍爐最珍貴的，就是還能跟長輩再見一面。
 
-一大早西門町商場外，排起長長隊伍領取號碼牌，頭香民眾甚至提前五個小時就來排隊，全是為了寶可夢30週年紀念商品，開傘，打開傘上頭滿版的，關都地區151隻初代寶可夢，還有帆布拖特包，除了集結全部角色外，還能正反雙面背超級卡哇伊，另外還有多款生活用品，包含玻璃杯收納包保鮮盒等，日常生活都能被寶可夢團團包圍。
+歌仔戲、熱鬧開演，同時台下、熱騰騰的佳餚上桌，長輩們大啖美食、一邊聽戲，這是由演員「陳亞蘭」，每一年固定舉辦的「公益圍爐」，讓獨居長者、以及弱勢家庭，可以在歲末年終、吃上團圓飯。歌手王彩樺說：「你們要看誰的(歌仔戲)，楊麗花歌仔戲，現在沒有辦法看，現在要看誰，陳亞蘭。{長者說：「高興到差點睡不著，很感恩啦，有辦法這樣表演給長輩們看，覺得很感恩。」
 
-3C達人Tim哥說：「這個夾鏈袋我覺得很可愛，尤其是這個尺寸的版本，初代的當然是應該是大家的辨識度會比較高，比如說小火龍，噴火龍。」寶可夢粉絲說：「(這次週邊)它比較特別，因為它集結了，初代151隻寶可夢的圖鑑在上面，因為圖鑑類的(週邊)真的比較少。」
+提前感受年味，台上炒熱氣氛，長者們也暖胃又暖心。而陳亞蘭也透露，他過去曾邀請一位阿嬤來參加「公益辦桌」，沒想到兩個月後，對方卻離開人世，那一次一同看戲的畫面，也成了珍貴回憶，這讓陳亞蘭更堅持要把握還能相聚的時候，好好陪伴長輩。
 
-畢竟寶可夢，已經陪伴大家30個年頭，是許多人的童年回憶，粉絲們長大有了經濟能力後，也將童年情懷轉化成消費力，因此不少品牌抓準回憶殺商機，推出懷舊聯名商品。
+演員陳亞蘭說：「(媽媽)她一直覺得她是82歲還是85歲，你一提到歌仔戲她就很開心啦，那其他的，她可能就會忘，常常會忘記，她每次3分鐘就問我說，妳什麼時候回來的。」起88歲母親的近況，陳亞蘭說、儘管媽媽的記憶力大不如前，但有哥哥嫂嫂用心照顧，現在一聽到歌仔戲、依然會露出笑容，自己也將這份愛化為行動，溫暖更多需要陪伴的長輩。
 
-經典IP「超人力霸王」，今年迎接60週年，和日本連鎖壽司品牌攜手合作，集結歷代人氣英雄和經典怪獸，推出21款限定扭蛋，初代超人力霸王，以經典紅銀配色飛身出擊，讓粉絲能重溫兒時的熱血回憶。
+演員陳亞蘭說：「我做這個節目的初衷就是希望把，台灣的文化台語文化歌仔戲文化，然後還有一些民間的藝術家，然後在這個節目當中讓大家看到，會覺得說，原來歌仔戲是可以這麼潮。」一年一度的公益圍爐，讓長輩們在表演中、提前迎接新年。
 
-卡西法無臉男龍貓等經典角色，通通都出現在衣服上，日系服飾品牌，再度和吉卜力工作室合作，重現《龍貓》、《神隱少女》等作品，獨有的魅力和世界觀，掀起影迷熱烈討論，各大品牌看準商機，和各種人氣經典IP合作，讓粉絲進入滿滿的回憶殺。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113642.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/96/79/e1/df/9679e1df407283067810a649ed3bbb5e.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113641.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9e%2Fb6%2F8d%2F34%2F9eb68d34854e043a41ce713b4b7b7192.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113646.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609243082461.jpg&q=75"></div>
-
-標籤：商品、聯名、寶可夢、初代
+標籤：辦桌、弱勢家庭、陳亞蘭、獨居長輩
 
 
 ---
@@ -520,9 +464,9 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 超過1200度的高溫煅燒，陶土經歷淬鍊與重組，浴火出窯，文化創意產業，不是我們的也可以回收，甚至想要，跨足花器香氛居家用品，他想要的永續是能夠透過創意，如同品茶一樣融入生活，在慢工細活中，砌出工藝永續發展的可能。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611233104405.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611233104405.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110133.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110133.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113641.jpg&q=75"></div>
 
@@ -550,7 +494,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113637.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113639.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113639.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113628.jpg&q=75"></div>
 
@@ -582,7 +526,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113603.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113601.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113601.jpg&q=75"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -648,7 +592,7 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
@@ -769,34 +713,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113603.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
-
-
----
-### 盧特尼克憂過度依賴台灣　強調晶片製造應回流美國 - 國際
-
-*2026-12-18 19:30｜華視新聞網*
-
-盧特尼克憂過度依賴台灣 強調晶片製造應回流美國
-
-輝達晶片走私風波持續擴大。美國商務部長盧特尼克17日接受國會質詢，強調晶片製造回流美國的重要性，面更直言中國一旦攻打台灣，美國就麻煩大了。不過對議員質疑商務部把關不力，他卻接連把責任推給其他閣員，就連前總統拜登也被他點名。而隨著輝達晶片走私風波持續延燒，美國參議院銀行委員會主席史考特接受CNN專訪時，也表態希望黃樂夫妻都能赴國會作證。
-
-美國商務部長盧特尼克說：「這些晶片都是在台灣生產，而他們必須在美國生產，我的老天他們必須在美國生產，如果中國攻打台灣，我們就麻煩大了。」美國商務部長盧特尼克赴國會作證，再次大談晶片製造回流美國的重要性，而隨著輝達晶片走私調查持續擴大，美國國會如今還想找來另外兩名關鍵人物。
-
-參院銀行委員會主席史考特說：「我倒是很樂意看到Megaspeed的代表，還有黃樂，坦白說還有她的先生，也能到參議院銀行委員會來。」輝達執行長黃仁勳不久前，才剛接受國會質詢，如今美國參議院銀行委員會主席史考特，還想聽聽他的婚外情對象，黃樂本人現身說法。
-
-參院銀行委員會主席史考特說：「毫無疑問，中國掌握的先進晶片越多，我們的國家安全就越受到威脅。」不過路透社先前就報導指出，目前黃樂人還在北京，兩人能不能赴美作證都是未知數，美國商務部長盧特尼克，倒是先在國會預告了。
-
-美國商務部長盧特尼克說：「就我所知，我預期黃樂和她的合作夥伴康偉，最終都會遭到起訴，而且我認為很快就會發生。」然而這句話卻是立即遭到，美國司法部長布蘭奇打臉，他不只不清楚黃樂，是否即將遭到起訴，還強調自己並未授權盧特尼克這樣說，而面對議員質疑商務部把關不力，盧特尼克更把責任，推給財政部長貝森特，就連前總統拜登也躺著中槍。
-
-共和黨籍聯邦參議員甘迺迪VS.盧特尼克說：「拜登政府(對中)批准了H800晶片，效能基本上相當於，全球最頂尖晶片的一半，所以買兩顆就能擁有同等運算能力，接著他們又批准了H20晶片，這款晶片的記憶體容量位居全球第二，(所以都是拜登總統的錯)，我不知道他們為什麼這麼崇拜黃仁勳，我們商務部可沒有，(所以拜登吃了你的作業)，這些都是事實都是事實。」
-
-只是盧特尼克這番說詞，當然無法說服民主黨首席議員華倫，她也痛批盧特尼克打擊晶片走私不力，如今還一再推卸責任。民主黨籍聯邦參議員華倫說：「我同意甘迺迪參議員的看法，你似乎已經成為我們國家安全的隱患，我不明白為什麼你還是商務部長。」晶片出口究竟該誰把關該誰負責，川普內閣究責攻防恐怕才剛要開始。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113338.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113229.jpg&q=75"></div>
-
-標籤：美國國會、晶片、台美、輝達、盧特尼克
 
 
 ---

@@ -1,11 +1,3 @@
-### 【聖誕歌聲送祝福】華人歌手揭澳洲街頭表演規舉多
-
-*2026-12-19 13:04*
-
-聖誕將近，兩位活躍於雪梨的香港背景街頭表演者馬富平 (Jacky) 與何可 (Kaye) ，分享在他們為何堅持透過歌聲、在佳節將歡樂與祝蝠傳遞給大眾的 Busking 經驗，更揭露卻在街頭表演時不守規舉、隨時可以被驅趕。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
 ### 獨遊薩摩亞 為何Mavis在酒店門外苦等兩小時？
 
 *2026-12-19 10:14*
@@ -395,3 +387,11 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-14 17:19*
 
 雪梨邦迪海灘恐襲一周年，有案發時曾身在現場的港人，分享這一年來的感受。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【光影會客室】藝人劉佩玥及鄭家聲訪澳 如有三日假期如何安排？
+
+*2026-12-14 16:18*
+
+香港藝人劉佩玥 (Moon) 及鄭家聲 (Nelson) 早前來到雪梨出席活動，與本地華人見面，並接受 SBS 廣東話訪問。 #sbsaudiopodcast #sbscantonese #cantonese
