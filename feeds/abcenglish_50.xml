@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T19:59:39+00:00</updated>
+  <updated>2026-12-19T20:16:17+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,19 +11,15 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/how-much-work-protecting-online-data-after-breach-cybersecurity/107518338</id>
-    <title>How much work is it to protect your data after a breach? A lot</title>
-    <updated>2026-12-19T19:59:39+00:00</updated>
-    <author>
-      <name>Ellen-Maree Elliot</name>
-    </author>
-    <content type="html"><![CDATA[<p>After starting as one of the first teenage guinea pigs on social media, is there any way a previously carefree "digital native" can claw back her data security as the breaches pile up?
+    <id>https://www.abc.net.au/news/2026-12-20/brown-brothers-recall-prosecco-wrongly-labelled-alcohol-free/107520930</id>
+    <title>Prosecco recalled after it was wrongly labelled alcohol-free</title>
+    <updated>2026-12-19T20:16:17+00:00</updated>
+    <content type="html"><![CDATA[<p>The bottles of Brown Brothers prosecco were labelled as not containing alcohol when they had an alcohol content of 11.5 per cent.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/how-much-work-protecting-online-data-after-breach-cybersecurity/107518338"/>
-    <summary>After starting as one of the first teenage guinea pigs on social media, is there any way a previously carefree "digital native" can claw back her data security as the breaches pile up?</summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <published>2026-12-19T19:59:39+00:00</published>
+    <link href="https://www.abc.net.au/news/2026-12-20/brown-brothers-recall-prosecco-wrongly-labelled-alcohol-free/107520930"/>
+    <summary>The bottles of Brown Brothers prosecco were labelled as not containing alcohol when they had an alcohol content of 11.5 per cent.</summary>
+    <category term="Alcoholic Drinks"/>
+    <published>2026-12-19T20:16:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/annie-kemp-murder-marked-after-163-years/107467582</id>
@@ -57,8 +53,19 @@
     <published>2026-12-19T19:33:35+00:00</published>
   </entry>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660</id>
+    <title>Houthis threaten Red Sea ports after Saudi strikes</title>
+    <updated>2026-12-19T19:28:03+00:00</updated>
+    <content type="html"><![CDATA[<p>Seven people are dead after Saudi-led strikes on Yemen's capital, as Houthi forces launch attacks on the Saudi power grid.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660"/>
+    <summary>Seven people are dead after Saudi-led strikes on Yemen's capital, as Houthi forces launch attacks on the Saudi power grid.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-19T19:28:03+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-20/coronial-inquest-william-tyrrell-disappearance-findings-expected/107477968</id>
-    <title>After 12 years, could we finally answer what happened to William Tyrrell?</title>
+    <title>William Tyrrell mystery reaches a defining moment after 12 years</title>
     <updated>2026-12-19T19:21:16+00:00</updated>
     <author>
       <name>Lia Harris</name>
@@ -188,25 +195,6 @@
     <published>2026-12-19T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258</id>
-    <title>How to prepare for a crisis when cyber attacks clear supermarket shelves</title>
-    <updated>2026-12-19T18:00:00+00:00</updated>
-    <author>
-      <name>Jeremy Story Carter</name>
-    </author>
-    <content type="html"><![CDATA[<p>As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258"/>
-    <summary>As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.</summary>
-    <category term="Cyber Security"/>
-    <category term="Disaster Preparedness"/>
-    <category term="Supermarkets"/>
-    <category term="Cyber Crime"/>
-    <category term="Fires"/>
-    <category term="Climate Change"/>
-    <published>2026-12-19T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892</id>
     <title>Australia spent over $500m on Naoero detention programs in 12 months</title>
     <updated>2026-12-19T18:00:00+00:00</updated>
@@ -235,6 +223,25 @@
     <summary>While social isolation is on the rise, neighbours in this apartment complex have created a village.</summary>
     <category term="Mental Wellbeing"/>
     <category term="Community Organisations"/>
+    <published>2026-12-19T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258</id>
+    <title>Preparing for emergencies when a cyber attack can clear a supermarket shelf</title>
+    <updated>2026-12-19T18:00:00+00:00</updated>
+    <author>
+      <name>Jeremy Story Carter</name>
+    </author>
+    <content type="html"><![CDATA[<p>As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258"/>
+    <summary>As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.</summary>
+    <category term="Cyber Security"/>
+    <category term="Disaster Preparedness"/>
+    <category term="Supermarkets"/>
+    <category term="Cyber Crime"/>
+    <category term="Fires"/>
+    <category term="Climate Change"/>
     <published>2026-12-19T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -361,17 +368,5 @@
     <summary>Authorities are urging drivers to take care on the state's roads during the festive season after two fatalities on Friday.</summary>
     <category term="Road Accidents and Incidents"/>
     <published>2026-12-19T06:10:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/nba-josh-giddey-bulls-wembanyama-spurs-australian-record/107520248</id>
-    <title>Giddey breaks Aussie NBA record as Bulls tame Wemby's Spurs</title>
-    <updated>2026-12-19T05:36:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Josh Giddey plays his part in the Chicago Bulls' 111-107 victory over Victor Wembanyama and his San Antonio Spurs.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/nba-josh-giddey-bulls-wembanyama-spurs-australian-record/107520248"/>
-    <summary>Josh Giddey plays his part in the Chicago Bulls' 111-107 victory over Victor Wembanyama and his San Antonio Spurs.</summary>
-    <category term="Basketball"/>
-    <category term="Sport"/>
-    <published>2026-12-19T05:36:23+00:00</published>
   </entry>
 </feed>

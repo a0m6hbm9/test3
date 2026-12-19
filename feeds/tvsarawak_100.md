@@ -168,6 +168,32 @@ Katanya, usaha memastikan setiap projek dilaksanakan dengan baik akan diteruskan
 
 
 ---
+### 诗巫林开臻路完成提升 工程提前16天竣工
+
+*2026-12-19 04:01｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-23-1.jpg&q=75"></div>
+
+（诗巫19日讯）历经逾3个月的施工，诗巫林开臻路第二期道路提升工程顺利竣工，比原定完工日期提前16天。
+
+柏拉旺区候任议员拿督程明智表示，有关工程已于本月17日完成最终现场检查。
+
+他指出，有关路段目前已拓宽至4条车道，包括两条直行车道、一条右转车道，以及一条供右转及掉头使用的车道。
+
+他说，更有系统的车道规划，有助于减少转弯车辆对直行车流造成的干扰，进而缓解交通拥堵问题，尤其是在交通高峰时段。
+
+“在逾3个月的施工期间，我与团队多次亲临现场，监督工程进度，确保施工质量。”
+
+“道路提升工程不容轻视，因为这条道路是许多居民日常上下班及孩童上下学的重要通道。因此，从施工质量到道路安全，每个环节都必须受到重视。”
+
+程明智是于昨日巡视有关道路提升工程后，如是表示。
+
+他对工程能够比原定日期提前16天竣工感到欣慰，同时感谢当地居民在施工期间给予的耐心与配合，以及诗巫市议会（MPS）和工程执行团队的共同努力，促成工程顺利完成。
+
+他表示，将继续致力于确保各项工程妥善落实，进一步改善交通流畅度，提升道路使用者的安全与舒适度。
+
+
+---
 ### Bahasa pribumi dicadang diajar enam tahun di sekolah rendah - Baru Bian
 
 *2026-12-18 23:41｜Muqri Aziz*
@@ -193,32 +219,6 @@ Selain itu, beliau mengesyorkan penubuhan atau pengukuhan Majlis Bahasa Pribumi 
 Beliau berkata usaha itu turut memerlukan sokongan kepada pertubuhan komuniti dan institusi kebudayaan menerusi pemberian geran bagi melaksanakan kelas bahasa serta aktiviti yang menggalakkan pewarisan bahasa antara generasi.
 
 “Saya ingin menegaskan bahawa tanpa peruntukan belanjawan kerajaan yang khusus dan mampan, banyak idea yang baik mungkin hanya tinggal sebagai cadangan,” katanya lagi. – TVS
-
-
----
-### 诗巫林开臻路完成提升 工程提前16天竣工
-
-*2026-12-19 04:01｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-23-1.jpg&q=75"></div>
-
-（诗巫19日讯）历经逾3个月的施工，诗巫林开臻路第二期道路提升工程顺利竣工，比原定完工日期提前16天。
-
-柏拉旺区候任议员拿督程明智表示，有关工程已于本月17日完成最终现场检查。
-
-他指出，有关路段目前已拓宽至4条车道，包括两条直行车道、一条右转车道，以及一条供右转及掉头使用的车道。
-
-他说，更有系统的车道规划，有助于减少转弯车辆对直行车流造成的干扰，进而缓解交通拥堵问题，尤其是在交通高峰时段。
-
-“在逾3个月的施工期间，我与团队多次亲临现场，监督工程进度，确保施工质量。”
-
-“道路提升工程不容轻视，因为这条道路是许多居民日常上下班及孩童上下学的重要通道。因此，从施工质量到道路安全，每个环节都必须受到重视。”
-
-程明智是于昨日巡视有关道路提升工程后，如是表示。
-
-他对工程能够比原定日期提前16天竣工感到欣慰，同时感谢当地居民在施工期间给予的耐心与配合，以及诗巫市议会（MPS）和工程执行团队的共同努力，促成工程顺利完成。
-
-他表示，将继续致力于确保各项工程妥善落实，进一步改善交通流畅度，提升道路使用者的安全与舒适度。
 
 
 ---

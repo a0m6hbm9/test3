@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-19T17:39:42.019000+00:00</updated>
+  <updated>2026-12-19T20:17:31.427000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2odokds8nfbqs</id>
+    <title>https://www.threads.com/share/EKcs-AiVo</title>
+    <updated>2026-12-19T20:17:31.427000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.threads.com/share/EKcs-AiVo
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2odokds8nfbqs"/>
+    <summary>https://www.threads.com/share/EKcs-AiVo</summary>
+    <published>2026-12-19T20:17:31.427000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/3pli9ab1hqtq1</id>
     <title>https://youtube.com/shorts/gcCzwzXfHcI?si=1JPk3LWaHpBzuU0b</title>
@@ -1733,18 +1746,5 @@
     <link href="https://cofacts.tw/article/36ojijbytq44x"/>
     <summary>銀行：中國信託忠孝分行</summary>
     <published>2026-12-18T15:19:46.201000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/24dixo062vwfa</id>
-    <title>https://vt.tiktok.com/ZSGYd3Lpm/</title>
-    <updated>2026-12-18T14:57:49.027000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://vt.tiktok.com/ZSGYd3Lpm/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/24dixo062vwfa"/>
-    <summary>https://vt.tiktok.com/ZSGYd3Lpm/</summary>
-    <published>2026-12-18T14:57:49.027000+00:00</published>
   </entry>
 </feed>

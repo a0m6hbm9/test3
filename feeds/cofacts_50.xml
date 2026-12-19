@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-19T17:39:42.019000+00:00</updated>
+  <updated>2026-12-19T20:17:31.427000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2odokds8nfbqs</id>
+    <title>https://www.threads.com/share/EKcs-AiVo</title>
+    <updated>2026-12-19T20:17:31.427000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.threads.com/share/EKcs-AiVo
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2odokds8nfbqs"/>
+    <summary>https://www.threads.com/share/EKcs-AiVo</summary>
+    <published>2026-12-19T20:17:31.427000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/3pli9ab1hqtq1</id>
     <title>https://youtube.com/shorts/gcCzwzXfHcI?si=1JPk3LWaHpBzuU0b</title>
@@ -1067,20 +1080,5 @@
     <link href="https://cofacts.tw/article/201w25sy2ra2j"/>
     <summary>【緊急通知】Apple 帳號安全小組偵測到未經確認的大額交易</summary>
     <published>2026-12-19T05:19:28.413000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1jzov1j8zwc4q</id>
-    <title>我為你準備了一份聖誕驚喜 🎄</title>
-    <updated>2026-12-19T05:05:31.291000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>我為你準備了一份聖誕驚喜 🎄
-</p>
-<p>點一下星星吧 👇
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1jzov1j8zwc4q"/>
-    <summary>我為你準備了一份聖誕驚喜 🎄</summary>
-    <published>2026-12-19T05:05:31.291000+00:00</published>
   </entry>
 </feed>

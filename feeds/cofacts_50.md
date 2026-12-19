@@ -1,3 +1,11 @@
+### https://www.threads.com/share/EKcs-AiVo
+
+*2026-12-19 20:17｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/EKcs-AiVo
+
+
+---
 ### https://youtube.com/shorts/gcCzwzXfHcI?si=1JPk3LWaHpBzuU0b
 
 *2026-12-19 17:39｜Cofacts 真的假的（社群查核資料）*
@@ -805,13 +813,3 @@ Apple 支援官方客服 LINE
 ID：@593pqjfi
 
 這個才是要放進資料庫的完整訊息
-
-
----
-### 我為你準備了一份聖誕驚喜 🎄
-
-*2026-12-19 05:05｜Cofacts 真的假的（社群查核資料）*
-
-我為你準備了一份聖誕驚喜 🎄
-
-點一下星星吧 👇

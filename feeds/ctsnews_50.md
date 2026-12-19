@@ -232,7 +232,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F57%2F19%2F07%2F085719077f889a1b60efc2ed47606ff1.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd5%2F53%2Fc7%2F79%2Fd553c7795644077a6aa8bbb272bb704d.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd5%2F53%2Fc7%2F79%2Fd553c7795644077a6aa8bbb272bb704d.webp&q=1"></div>
 
 標籤：沙丘、電影、中國、暫停、試映
 
@@ -456,7 +456,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611023096551.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2F42%2F9a%2F67%2F56429a67a469d5c515ef49c59bf068b6.webp&q=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2F42%2F9a%2F67%2F56429a67a469d5c515ef49c59bf068b6.webp&q=1"></div>
 
 標籤：景點、台中、民眾、庭院、打卡、洋紅風鈴木
 
@@ -568,9 +568,9 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 張俊傑破壞電子手環逃逸，遭到法院發布通緝，而陳政宗先前在偵查階段認罪，高金素梅則否認犯行，如今關鍵人物張俊傑仍在逃，快篩輸入過程中的分工及責任，是否真的違法有待法院進一步釐清。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094482.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094482.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/82/af/45/f0/82af45f0792c8ee8457805cbde92409b.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F82%2Faf%2F45%2Ff0%2F82af45f0792c8ee8457805cbde92409b.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113801.jpg&q=75"></div>
 

@@ -758,7 +758,7 @@ Thứ năm, 10/12/2026, 14:38
 
 以“和平·友好·合作共促发展”为主题，2026年越南国际防务展不仅展示军事成就，还为各伙伴对话和对接搭建平台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_tsct_am_anh_1.jpg&q=75" alt="Image 33: 2026年越南国际防务展开幕式。"></div><p align="center"><em>Image 33: 2026年越南国际防务展开幕式。</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_tsct_am_anh_1.jpg?w=1200&ssl=1&quality=75" alt="Image 33: 2026年越南国际防务展开幕式。"></div><p align="center"><em>Image 33: 2026年越南国际防务展开幕式。</em></p>
 
 2026年越南国际防务展开幕式。
 
@@ -926,6 +926,26 @@ Thứ năm, 10/12/2026, 10:43
 
 
 ---
+### 欧盟提出紧急贸易防御工具
+
+*2026-12-10 03:54*
+
+Thứ năm, 10/12/2026, 10:54
+
+[VOVWORLD] - 欧盟提出紧急贸易防御工具
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_fms_6.jpg?w=800&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+
+12月9日，欧盟提出一套新的工具，其中包括紧急进口限制措施，旨在应对可能发生的贸易战。若该机制获批，欧盟将能够比现有手段更迅速地采取行动，阻止来自欧盟以外国家的进口，或对其加征额外关税。 此外，欧盟还计划推出相关举措，鼓励欧洲企业实现供应链多元化，以防在进口原材料和电子元件供应突然中断的情况下，欧洲制造业陷入瘫痪。 欧盟是在与中国进行旨在避免双方爆发贸易战的谈判的背景下提出上述措施的。此间，针对欧盟的这一举动，中国外交部发言人毛宁当天表示，中方希望欧盟不要出台更多歧视性措施。中方将密切关注欧盟关于贸易工具的动向，并将坚定维护自身的合法权益。
+
+标签:VOV / VOVWORLD / 欧盟 / 提出 / 紧急 / 贸易 / 防御 / 工具
+
+在线收听 VOV5
+
+1. 岘港港投资4.87亿美元建设莲沼港 2. 广宁力争在2027年第一季度完成海域划拨工作 3. 推动中越关系走实 4. 弘扬抗战精神，释放一切资源，推动国家发展 5. 确保2027年APEC高级别会议周的绝对安全 6. 从抗战之冬到和平之春的80年 7. 全国抗战日80周年纪念活动在河内举行 8. 陈青敏会见柬埔寨和韩国驻越南大使 9. 2026年越南广宁—中国广西的精彩艺术交流活动 10. 胡志明市加快大数据发展，迈向全球智慧城市50强
+
+
+---
 ### 超级厄尔尼诺现象即将达到顶峰，其影响将持续到2027年
 
 *2026-12-11 07:35*
@@ -936,7 +956,7 @@ Thứ năm, 10/12/2026, 10:43
 
 即使在厄尔尼诺现象达到顶峰之后，其对气温、降雨和海洋生态系统的影响仍将持续。世界气象组织敦促各国积极做好准备并采取措施保护民众。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/8.12_tsqt_fm_anh_1.jpg?w=1200&ssl=1&quality=75" alt="Image 32: 2026 年 11 月 19 日，巴西亚马逊州马瑙斯，亚马逊河流域长期干旱导致普拉克夸拉湖干涸，这是厄尔尼诺现象造成的后果 图自: REUTERS/Bruno Kelly"></div><p align="center"><em>Image 32: 2026 年 11 月 19 日，巴西亚马逊州马瑙斯，亚马逊河流域长期干旱导致普拉克夸拉湖干涸，这是厄尔尼诺现象造成的后果 图自: REUTERS/Bruno Kelly</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/8.12_tsqt_fm_anh_1.jpg" alt="Image 32: 2026 年 11 月 19 日，巴西亚马逊州马瑙斯，亚马逊河流域长期干旱导致普拉克夸拉湖干涸，这是厄尔尼诺现象造成的后果 图自: REUTERS/Bruno Kelly"></div><p align="center"><em>Image 32: 2026 年 11 月 19 日，巴西亚马逊州马瑙斯，亚马逊河流域长期干旱导致普拉克夸拉湖干涸，这是厄尔尼诺现象造成的后果 图自: REUTERS/Bruno Kelly</em></p>
 
 2026 年 11 月 19 日，巴西亚马逊州马瑙斯，亚马逊河流域长期干旱导致普拉克夸拉湖干涸，这是厄尔尼诺现象造成的后果 图自: REUTERS/Bruno Kelly
 
@@ -956,52 +976,6 @@ Thứ năm, 10/12/2026, 10:43
 
 
 ---
-### 欧盟提出紧急贸易防御工具
-
-*2026-12-10 03:54*
-
-Thứ năm, 10/12/2026, 10:54
-
-[VOVWORLD] - 欧盟提出紧急贸易防御工具
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_fms_6.jpg?w=1200&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
-
-12月9日，欧盟提出一套新的工具，其中包括紧急进口限制措施，旨在应对可能发生的贸易战。若该机制获批，欧盟将能够比现有手段更迅速地采取行动，阻止来自欧盟以外国家的进口，或对其加征额外关税。 此外，欧盟还计划推出相关举措，鼓励欧洲企业实现供应链多元化，以防在进口原材料和电子元件供应突然中断的情况下，欧洲制造业陷入瘫痪。 欧盟是在与中国进行旨在避免双方爆发贸易战的谈判的背景下提出上述措施的。此间，针对欧盟的这一举动，中国外交部发言人毛宁当天表示，中方希望欧盟不要出台更多歧视性措施。中方将密切关注欧盟关于贸易工具的动向，并将坚定维护自身的合法权益。
-
-标签:VOV / VOVWORLD / 欧盟 / 提出 / 紧急 / 贸易 / 防御 / 工具
-
-在线收听 VOV5
-
-1. 陈青敏在岘港市国家级特别遗迹区奠海城上香 2. 苏林参观纪念画家苏玉云的专题陈列空间 3. 越共十四届中央委员会候补委员知识更新培训班开班 4. 2026/12/19 5. 庆和省保护海洋动物免受近海捕鱼活动伤害 6. 岘港港投资4.87亿美元建设莲沼港 7. 广宁力争在2027年第一季度完成海域划拨工作 8. 推动中越关系走实 9. 弘扬抗战精神，释放一切资源，推动国家发展 10. 确保2027年APEC高级别会议周的绝对安全
-
-
----
-### 塔吉克斯坦总统拉赫蒙圆满结束对越南的正式访问
-
-*2026-12-10 11:16*
-
-Thứ năm, 10/12/2026, 18:16
-
-[VOVWORLD] - 塔吉克斯坦总统拉赫蒙（Emomali Rahmon）12月10日下午圆满结束了应越共中央总书记、国家主席苏林的邀请，于12月8日至10日对越南进行的正式访问。
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_am_11_0.jpg?w=1200&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
-
-塔吉克斯坦总统拉赫蒙（左）与越共中央总书记、国家主席苏林。
-
-访问期间，苏林总书记、国家主席主持仪式，欢迎拉赫蒙总统对越南进行正式访问。随后，两国领导人举行会谈；签署越南社会主义共和国和塔吉克斯坦共和国关于在新时代继续发展友好关系和全面互利合作的联合声明；出席两国合作文件的交换仪式；并会见记者。
-
-越南政府总理黎明兴也与塔吉克斯坦总统拉赫蒙举行了会晤。
-
-塔吉克斯坦总统拉赫蒙访问越南期间，在胡志明主席陵敬献花圈；在烈士纪念碑敬献花圈；与越南主要企业代表举行圆桌会议；并参观了越南军事历史博物馆。
-
-标签:VOV / VOVWORLD / 塔吉克斯坦 / 总统 / 拉赫蒙 / 圆满 / 结束 / 越南 / 正式 / 访问
-
-在线收听 VOV5
-
-1. 庆和省保护海洋动物免受近海捕鱼活动伤害 2. 岘港港投资4.87亿美元建设莲沼港 3. 广宁力争在2027年第一季度完成海域划拨工作 4. 推动中越关系走实 5. 弘扬抗战精神，释放一切资源，推动国家发展 6. 确保2027年APEC高级别会议周的绝对安全 7. 从抗战之冬到和平之春的80年 8. 全国抗战日80周年纪念活动在河内举行 9. 陈青敏会见柬埔寨和韩国驻越南大使 10. 2026年越南广宁—中国广西的精彩艺术交流活动
-
-
----
 ### 越方领导人就甘肃地震灾害向中方致慰问电
 
 *2026-12-14 12:23*
@@ -1018,7 +992,7 @@ Thứ năm, 10/12/2026, 18:16
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_17.jpg" alt="Image 30: 中国甘肃地震：死亡人数升至61人"></div><p align="center"><em>Image 30: 中国甘肃地震：死亡人数升至61人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F14.12_am_12_0.jpg&q=75" alt="Image 31: 中国甘肃地震造成至少39人死亡"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_12_0.jpg" alt="Image 31: 中国甘肃地震造成至少39人死亡"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
 
 在线收听 VOV5
 
@@ -1034,7 +1008,7 @@ Thứ năm, 10/12/2026, 18:16
 
 [VOVWORLD] - 越南主张在国际法基础上，尊重各国独立、主权和正当利益，以和平方式解决分歧、争端。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_11.12_fms_5.jpg" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_11.12_fms_5.jpg?w=1200&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
 
 越南人民军总参谋长、国防部副部长阮新疆大将与来越出席2026年第三届“越南海警与朋友们”交流活动的十国代表团团长12月10日下午在河内举行会晤。
 
@@ -1045,6 +1019,52 @@ Thứ năm, 10/12/2026, 18:16
 代表各国代表团发言时，中国海警局南海分局副局长詹达东大校高度评价越南的交流倡议；同时表示，相信各场会面、交流活动将有助于增进互相了解和信任，同时扩大各力量之间的协调。从而有助于推动务实合作，共同建设和平、稳定、安全的海洋环境。
 
 标签:VOV / VOVWORLD / 越南 / 加强 / 国际 / 协调 / 保障 / 海上 / 安全
+
+
+---
+### 从G20出发，为越南拓展合作与发展空间
+
+*2026-12-12 05:44*
+
+星期六, 12/12/2026, 12:44
+
+[VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+
+这是越南自2010年以来第七次受邀出席二十国集团峰会，表明国际社会对越南发展成就、信誉以及日益积极贡献的认可。
+
+在G20贡献越南声音与发展经验
+
+在世界经济继续面临诸多变动的背景下，二十国集团在协调经贸、金融政策和全球治理中的作用日益重要。
+
+对于越南来说，出席这一论坛不仅是与主要经济体交流的机会，也是分享发展经验、就影响世界经济未来的问题贡献观点和倡议的机会。越南的重点方向是推动国际经济和金融体系改革朝着公平、透明、增强代表性并更好满足发展中国家需求的方向发展。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/12.12_tsct_am_anh_2.jpg" alt="Image 33: 外交部副部长阮明恒"></div><p align="center"><em>Image 33: 外交部副部长阮明恒</em></p>
+
+外交部副部长阮明恒
+
+外交部副部长阮明恒表示： “越南希望与二十国集团成员共同贡献声音，推动国际经济和金融体系改革，使其更好适应和有效治理不断涌现的新问题，增强代表性和透明度，更符合发展中国家需求，特别是在获取资金、技术和创新成果方面。越南将以主动、积极和负责任的精神参会，分享发展经验，提出符合国家利益和条件的倡议，并推动与各伙伴的务实合作。”
+
+值得注意的是，出席本次峰会还与越南为2027年APEC东道国角色所做的准备相关联。阮明恒强调： “作为2027年APEC东道国，出席本次峰会也是越南加强交流、争取二十国集团成员和合作伙伴支持2027年APEC倡议和优先方向的重要机会，从而为2027越南APEC年的成功作出贡献。元首外交有助于继续拓展发展空间、提升战略自主能力、吸引国际资源服务国家增长和发展目标。”
+
+因此，出席本次峰会不仅拓展全球合作机会，还为越南准备和发挥2027年APEC东道主作用创造更多条件。
+
+越南—美国：巩固信任，挖掘合作新动力
+
+除多边活动外，在美国的双边接触和工作会谈也对推动两国关系具有重要意义。
+
+越南驻美国大使阮国勇表示： “美国担任二十国集团峰会主席国并邀请越南出席峰会，是两国加强高层接触、巩固信任并在全面战略伙伴关系基础上推动双边合作的机会。值得注意的是，美国在本次峰会主席年内的优先方向与越南的发展方向有许多相似之处，特别是在体制改革、保障能源安全、科学技术和创新创意方面。”
+
+与美国在半导体、人工智能、数字经济和人力资源培训方面的合作，不仅帮助越南接触先进技术成果，还为提升生产能力、人力资源质量和在全球价值链中的地位创造条件。
+
+从二十国集团峰会到APEC 2027，从多边合作到双边关系，苏林总书记、国家主席此访表明，提升国际地位的目标与为国家发展调动资源的要求正日益紧密结合。
+
+标签:VOV / VOVWORLD / G2 / 0出发 / 越南 / 拓展 / 合作 / 发展 / 空间
+
+在线收听 VOV5
+
+1. 全国抗战日80周年纪念仪式在河内隆重举行 2. 2026/12/18 3. 越南继续为联合国共同事业作出实质贡献 4. 2027年优先调动充足资源并有效分配资源 5. 越南审查2026年《安全、有序和正常移民全球契约》落实情况 6. 河内举办系列活动纪念全国抗战日80周年 7. 全国抗战日80周年——越南民族捍卫独立、自由意志的象征 8. 沉洞——发出《全国抗战号召书》之地 9. 党和国家领导人在全国抗战日80周年之际缅怀胡志明主席 10. 越南承诺为构建国际贸易法律框架作出负责任贡献
 
 
 ---
@@ -1101,6 +1121,54 @@ Thứ năm, 10/12/2026, 18:16
 英国著名的查塔姆研究所在其2026年总结报告中指出，过去一年的变化表明，2026年是后冷战时代国际体系正式分裂为以交易和竞争为特征的势力范围的一年。在这种环境下，未来的变化将更加难以预测。（完）
 
 标签:VOV / VOVWORLD / 2026年 / 美中俄 / 峰会 / 全球 / 地缘 / 政治 / 格局
+
+
+---
+### 二十国集团峰会优先考虑能源和技术
+
+*2026-12-16 11:47*
+
+星期三, 16/12/2026, 18:47
+
+光勇
+
+[VOVWORLD] - 12月15日，二十国集团（G20）主要经济体领导人通过了《多拉尔宣言》，展现了在贸易、技术和能源等一系列重大问题上采取的新思路。然而，该宣言忽视了共识原则，且未能解决气候变化问题，因此引发了许多人的质疑。
+
+今年的G20峰会于12月14日至15日在美国佛罗里达州迈阿密 举行，为期两天。G20成员国和组织的领导人以及17个特邀国的代表齐聚一堂。
+
+新介入方法
+
+白宫在今年二十国集团峰会闭幕当天发布的《多拉尔宣言》着重强调了支持放松管制、增加能源供应和促进技术创新等务实支柱。宣言还谴责了将粮食武器化的做法，并将人工智能称为超级智能。大多数二十国集团成员国批准了宣言，但巴西因与美国总统特朗普在贸易和能源政策上的分歧而投了反对票。作为二十国集团创始成员国之一的南非也缺席了此次会议，因为美国没有邀请它参加。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_16.12_tsqt_am_anh_2_0.jpg" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
+
+二十国集团领导人在12月15日举行的全体会议上讨论相关议题
+
+二十国集团通过《多拉尔宣言》反映了该多边机制在处理全球问题上的几个显著变化。首先，尽管巴西反对，但《多拉尔宣言》仍获得通过，这打破了二十国集团以往的共识传统。据观察人士称，虽然二十国集团没有条约或程序规则要求必须达成共识，但历任主席国一直将其视为惯例，在成员国未能达成共识的情况下，东道国通常会发表“主席宣言”。因此，今年《多拉尔宣言》的通过表明，二十国集团成员国不再试图掩盖内部分歧，而近年来，随着许多成员国之间地缘政治和贸易紧张的升级，这些分歧日益明显。另一个值得注意的点是，《多拉尔宣言》只字未提应对气候变化，而气候变化多年来一直是二十国集团的首要议题之一。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/16.12_tsqt_am_anh_1_0.jpg" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
+
+二十国集团领导人合影 图自: REUTERS/Jonathan Ernst
+
+巴西总统卢拉·达席尔瓦表示：“值得一提的是，这是18年来二十国集团峰会首次忽视气候变化问题。这种选择违背了现实。过去一个月，全球平均气温比工业化前水平上升了2摄氏度以上。全球经济和地球未来面临的风险真实存在，并且正在加剧。”
+
+关于其他议题，《多拉尔宣言》指出，监管现代化、确保能源供应充足、促进创新创意和贸易是全球经济增长的关键驱动力。宣言还指出，全球经济失衡问题依然存在，并呼吁国际货币基金组织（IMF）在评估造成这种失衡的因素时，确保评估的一致性、客观性和公平性。能源安全也是《多拉尔宣言》的核心内容之一。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/16.12_tsqt_am_anh_3_0.jpg" alt="Image 35"></div><p align="center"><em>Image 35</em></p>
+
+英国首相安迪·伯纳姆、中国国家主席习近平、美国总统特朗普出席15日举行的会议
+
+重要的双边进展
+
+尽管二十国集团峰会是世界最大经济体的多边论坛，但今年的峰会因会外的一些双边进展而备受关注，特别是美国与印度签署价值高达5000亿美元的框架协议，以及美国和越南签署关于结束公平与平衡贸易协定（ART）谈判的联合声明。
+
+值得注意的是，在今年的二十国集团峰会期间，美国总统特朗普和中国国家主席习近平举行了今年的第四次面对面会 晤，这表明双方越来越重视稳定双方战略竞争关系。会晤后，特朗普总统表示，美国可以与中国合作，建立与人工智能技术相关的保障机制。此举意义重大，因为控制人工智能正日益成为许多国家关注的问题，并且很可能成为明年由英国主办的二十国集团峰会的最重要议题。
+
+英国首相安迪·伯纳姆表示：“显然，我们正面临着与人工智能（AI）相关的一项重大议题。这一领域正日新月异地发展。网络攻击日益猖獗，我们刚才也讨论过这个问题。形势瞬息万变，我们不能再拖延了；我们必须立即着手解决这个问题。这就要求英国发挥作为2027年二十国集团轮值主席国的作用，连接中国和美国，共同寻求前进的道路。”
+
+最后，尽管二十国集团峰会是一个以经济为重点的多边论坛，但地缘政治紧张也引起了今年峰会的关注。俄罗斯总统普京发表了自俄乌冲突爆发以来的首次线上讲话。在讲话中，普京谈到了俄罗斯与欧洲的关系，以及结束俄乌冲突的条件。此举激化了峰会上俄罗斯和欧洲代表团之间的争论，双方都指责对方导致冲突升级和持续。（完）
+
+标签:VOV / VOVWORLD / 二十国 / 集团 / 峰会 / 优先 / 考虑 / 能源 / 技术
 
 
 ---
@@ -1388,78 +1456,6 @@ VOV5、丽芝
 
 
 ---
-### 与鼓行画对话：让遗产更贴近年轻人
-
-*2026-11-21 10:00*
-
-图集和视频 与鼓行画对话：让遗产更贴近年轻人
-
-星期六, 21/11/2026, 17:00
-
-VOV5、何芳
-
-[VOVWORLD] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
-
-在河内古街空间，南香亭成为传统艺术与当代创意的握手之地。“与鼓行画对话”展览是由艺术家阮世山开发的“街亭故事”项目的一项活动。该项目是2026年河内创意设计节“街道行业故事”系列活动的亮点。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_2.jpg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-展览空间设在南香亭院内，距还剑湖及黎太祖皇帝雕像不远。这处遗产的背景在悠久文化价值与当代艺术创作之间创造了特殊的连接。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_3.jpg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-鼓行画——昔日升龙独特民间画派——通过历史、形象和艺术特色向公众介绍。从熟悉的线条、色彩，公众有机会更多了解“河内人”文化记忆的一部分。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_4.jpg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-青年画家春蓝以喷绘、CNC切割、木上裱纸等材料创作的《五虎图》，灵感来自鼓行画派的同名原作。这是作者在民间画与影像浮雕上的尝试，结合纸上铅笔画和现代广告业常用的喷绘材料。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_5.jpg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-游客对已故画家武民新1984年在报纸材料上创作的6幅虎画颇感兴趣。通过“虎翁”形象，武民新40多年前对鼓行画的造型价值有自己的解读。如今，这些作品与同样挖掘鼓行画派材料、色彩和形象的新作并置。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_6.jpg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-多种不同材料的作品带来对传统艺术的另一种切入方式。柔软材料和当代造型语言有助于扩展民间文化中早已熟悉形象的表现力。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_7.jpg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-作品的共同点是挖掘民间元素，但每位艺术家都有自己的解读，表明遗产总能唤起新灵感。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_8.jpg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
-
-不仅仅是熟悉的材料，艺术家阮世山、范水仙、怀江、裴草眉、邓美玲和裴金贤还将鼓行画的“精神”带入漆画、摄影、丝绸、浮雕和木刻等新材料。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_9.jpg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
-
-每件作品都是与遗产对话的一种方式：有的保留特色线条，也有的改变表现形式、材料和构图。由此，鼓行画不仅作为过去的文化价值，让人回望，还成为当代创作的灵感来源。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_10.jpg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-展览另一个值得注意之处是通过亲身体验让公众更接近传统艺术。参与者不仅观看作品，还可以了解材料、技术和创作民间画的过程。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_11.jpeg" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-从古老形象到现代表现方式，“与鼓行画对话”启发了一种新的遗产守护方式：不仅通过保存原件，更通过创新和延续。当年轻人有机会观看、理解并亲身实践时，民间画不再是“过去的故事”，还成为当今文化生活灵感的一部分。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-Dinh%20Nam%20Huong%2012.jpg" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-来自河内市西湖坊的青年阮庆芳表示：“以前，我主要通过书报了解鼓行画。来到展览，虎、鲤鱼、孔雀等熟悉形象在不同材料上呈现，让我惊讶。这让我想更深入了解这一民间画派。我喜欢画家们将传统元素与当代创意结合的方式。作品仍保留鼓行画特色，但有新颖的表现方式。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-Dinh%20Nam%20Huong%2013.jpg" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-南香亭每个小角落都有自己的故事，保存昔日京城文化印记和记忆。随着时间的推移，南香亭成为有生命力的空间，帮助传统价值继续得到后代守护和延续。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-Dinh%20Nam%20Huong%2014.jpg" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
-
-时间在流逝，人群在流动，街坊在流变，但南香亭仍静静地守护在河内中心的一角，保存升龙这片土地的传统文化和独特之美。
-
-标签:VOV / VOVWORLD / 鼓行画 / 对话 / 遗产 / 贴近 / 年轻人
-
-
----
 ### 到谅山感受侬潘斯岭族传统服饰精华
 
 *2026-11-18 05:14*
@@ -1472,11 +1468,11 @@ VOV5、志芳
 
 标签:VOV / VOVWORLD / 谅山 / 感受 / 侬潘斯岭 / 传统 / 服饰 / 精华 / 少数民族
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/van_mieu_3.jpg?w=1200&ssl=1&quality=75" alt="Image 32: 文庙—国子监950年：继承越南民族好学传统"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=75" alt="Image 32: 文庙—国子监950年：继承越南民族好学传统"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75" alt="Image 33: 嘉莱省诸登亚火山进入金色花季"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/bang_lang_3.jpg?w=1200&ssl=1&quality=75" alt="Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=75" alt="Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
 
 在线收听 VOV5
 
@@ -1642,7 +1638,7 @@ VTCNEWS
 
 9月底，几场阵雨后，在天然岩壁上生长的野生紫薇同时抽出嫩绿新芽并绽放紫花，织成一幅绝美的风景画。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/bang_lang_3.jpg?w=1200&ssl=1&quality=75" alt="Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。"></div><p align="center"><em>Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=75" alt="Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。"></div><p align="center"><em>Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。</em></p>
 
 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。
 

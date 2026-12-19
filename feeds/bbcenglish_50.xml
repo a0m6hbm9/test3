@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T18:46:10+00:00</updated>
+  <updated>2026-12-19T20:35:02+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -49,6 +49,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.</summary>
     <published>2026-12-19T17:16:57+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years</title>
+    <updated>2026-12-19T13:17:05+00:00</updated>
+    <content type="html"><![CDATA[<p>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.</summary>
+    <published>2026-12-19T13:17:05+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss]]></id>
@@ -101,14 +111,14 @@
     <published>2026-12-18T23:01:59+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years</title>
-    <updated>2026-12-19T13:17:05+00:00</updated>
-    <content type="html"><![CDATA[<p>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Dune distributor apologises for costume designer's comments after China premiere cancelled</title>
+    <updated>2026-12-19T12:37:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Cinemas in several Chinese cities have also pulled advance screenings.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.</summary>
-    <published>2026-12-19T13:17:05+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Cinemas in several Chinese cities have also pulled advance screenings.</summary>
+    <published>2026-12-19T12:37:58+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss]]></id>
@@ -119,16 +129,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.</summary>
     <published>2026-12-19T15:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Dune distributor apologises for costume designer's comments after China premiere cancelled</title>
-    <updated>2026-12-19T12:37:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Cinemas in several Chinese cities have also pulled advance screenings.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Cinemas in several Chinese cities have also pulled advance screenings.</summary>
-    <published>2026-12-19T12:37:58+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss]]></id>
@@ -269,5 +269,15 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.</summary>
     <published>2026-12-19T16:55:25+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Steve McClaren takes interim charge of Rotherham after Bruce sacking</title>
+    <updated>2026-12-19T20:35:02+00:00</updated>
+    <content type="html"><![CDATA[<p>League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.</summary>
+    <published>2026-12-19T20:35:02+00:00</published>
   </entry>
 </feed>

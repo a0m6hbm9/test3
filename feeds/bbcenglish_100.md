@@ -30,6 +30,14 @@ Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening
 
 
 ---
+### Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years
+
+*2026-12-19 13:17*
+
+The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
+
+
+---
 ### Your ultimate guide to 2026's best albums and songs - plus the stories behind them
 
 *2026-12-19*
@@ -70,11 +78,11 @@ Hong Kong activist Joshua Wong’s letters to friends have become a way to hold 
 
 
 ---
-### Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years
+### Dune distributor apologises for costume designer's comments after China premiere cancelled
 
-*2026-12-19 13:17*
+*2026-12-19 12:37*
 
-The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
+Cinemas in several Chinese cities have also pulled advance screenings.
 
 
 ---
@@ -83,14 +91,6 @@ The presenter held back tears while paying tribute to her co-presenter Charlie S
 *2026-12-19 15:59*
 
 Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.
-
-
----
-### Dune distributor apologises for costume designer's comments after China premiere cancelled
-
-*2026-12-19 12:37*
-
-Cinemas in several Chinese cities have also pulled advance screenings.
 
 
 ---
@@ -203,3 +203,11 @@ Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disb
 *2026-12-19 16:55*
 
 Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.
+
+
+---
+### Steve McClaren takes interim charge of Rotherham after Bruce sacking
+
+*2026-12-19 20:35*
+
+League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.

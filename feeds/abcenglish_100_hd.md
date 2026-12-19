@@ -1,10 +1,10 @@
-### How much work is it to protect your data after a breach? A lot
+### Prosecco recalled after it was wrongly labelled alcohol-free
 
-*2026-12-19 19:59｜Ellen-Maree Elliot*
+*2026-12-19 20:16*
 
-After starting as one of the first teenage guinea pigs on social media, is there any way a previously carefree "digital native" can claw back her data security as the breaches pile up?
+The bottles of Brown Brothers prosecco were labelled as not containing alcohol when they had an alcohol content of 11.5 per cent.
 
-標籤：Cyber Security、Cyber Crime
+標籤：Alcoholic Drinks
 
 
 ---
@@ -28,7 +28,17 @@ As governments and institutions work to implement the recommendations of the roy
 
 
 ---
-### After 12 years, could we finally answer what happened to William Tyrrell?
+### Houthis threaten Red Sea ports after Saudi strikes
+
+*2026-12-19 19:28*
+
+Seven people are dead after Saudi-led strikes on Yemen's capital, as Houthi forces launch attacks on the Saudi power grid.
+
+標籤：Unrest, Conflict and War
+
+
+---
+### William Tyrrell mystery reaches a defining moment after 12 years
 
 *2026-12-19 19:21｜Lia Harris*
 
@@ -118,16 +128,6 @@ Companies in several countries, including Australia, are betting on lab-grown me
 
 
 ---
-### How to prepare for a crisis when cyber attacks clear supermarket shelves
-
-*2026-12-19 18:00｜Jeremy Story Carter*
-
-As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.
-
-標籤：Cyber Security、Disaster Preparedness、Supermarkets、Cyber Crime、Fires、Climate Change
-
-
----
 ### Australia spent over $500m on Naoero detention programs in 12 months
 
 *2026-12-19 18:00｜Ewa Staszewska*
@@ -145,6 +145,16 @@ New documents shed light on the costs associated with Australia's opaque offshor
 While social isolation is on the rise, neighbours in this apartment complex have created a village.
 
 標籤：Mental Wellbeing、Community Organisations
+
+
+---
+### Preparing for emergencies when a cyber attack can clear a supermarket shelf
+
+*2026-12-19 18:00｜Jeremy Story Carter*
+
+As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.
+
+標籤：Cyber Security、Disaster Preparedness、Supermarkets、Cyber Crime、Fires、Climate Change
 
 
 ---
@@ -235,13 +245,3 @@ The 43-year-old man arrived on a flight from Perth to Darwin on Saturday afterno
 Authorities are urging drivers to take care on the state's roads during the festive season after two fatalities on Friday.
 
 標籤：Road Accidents and Incidents
-
-
----
-### Giddey breaks Aussie NBA record as Bulls tame Wemby's Spurs
-
-*2026-12-19 05:36*
-
-Josh Giddey plays his part in the Chicago Bulls' 111-107 victory over Victor Wembanyama and his San Antonio Spurs.
-
-標籤：Basketball、Sport

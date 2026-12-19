@@ -1,3 +1,11 @@
+### https://www.threads.com/share/EKcs-AiVo
+
+*2026-12-19 20:17｜Cofacts 真的假的（社群查核資料）*
+
+https://www.threads.com/share/EKcs-AiVo
+
+
+---
 ### https://youtube.com/shorts/gcCzwzXfHcI?si=1JPk3LWaHpBzuU0b
 
 *2026-12-19 17:39｜Cofacts 真的假的（社群查核資料）*
@@ -1321,11 +1329,3 @@ https://torffa.com.tw/products/16077636821501222612571755
 代碼：822
 
 帳號：185538021007
-
-
----
-### https://vt.tiktok.com/ZSGYd3Lpm/
-
-*2026-12-18 14:57｜Cofacts 真的假的（社群查核資料）*
-
-https://vt.tiktok.com/ZSGYd3Lpm/
