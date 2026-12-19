@@ -1,3 +1,11 @@
+### 【鮮味十足】香草鮮茄海鮮盛宴
+
+*2026-12-20 07:00*
+
+海鮮鮮甜與番茄微酸互相融合，味道層次豐富，無論配搭意粉、麵包或白飯都十分適合。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 獨遊薩摩亞 為何Mavis在酒店門外苦等兩小時？
 
 *2026-12-19 10:14*
@@ -387,11 +395,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-14 17:19*
 
 雪梨邦迪海灘恐襲一周年，有案發時曾身在現場的港人，分享這一年來的感受。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【光影會客室】藝人劉佩玥及鄭家聲訪澳 如有三日假期如何安排？
-
-*2026-12-14 16:18*
-
-香港藝人劉佩玥 (Moon) 及鄭家聲 (Nelson) 早前來到雪梨出席活動，與本地華人見面，並接受 SBS 廣東話訪問。 #sbsaudiopodcast #sbscantonese #cantonese

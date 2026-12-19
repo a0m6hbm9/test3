@@ -3838,7 +3838,7 @@ The Associated Press, adaptation en chinois par Donna Chan.
 
 另一名青少年則在布魯克林家庭法院面臨指控，該法院專門審理因年齡過小而無法承擔刑事責任的未成年人案件。案發時他12歲，現年13歲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnew-york-jie-cai-manifestation-mamdani-violence.jpg&q=75" alt="人們示威。"></div><p align="center"><em>人們示威。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/new-york-jie-cai-manifestation-mamdani-violence.jpg?w=1200&ssl=1&quality=75" alt="人們示威。"></div><p align="center"><em>人們示威。</em></p>
 
 梁杰財的慘劇，除了令外界對非常婉惜外，也對兒童犯下嚴重罪行的刑罰、亞裔在美國受歧視等問題引起激烈討論。 照片：Getty Images / Ryan Murphy
 
@@ -3986,7 +3986,7 @@ CBC News, adaptation en chinois par Donna Chan.
 
 上周六，社區領袖、政界人士及大批民眾游行穿過布魯克林大橋（Brooklyn Bridge），呼吁為梁杰財伸張正義，他的部分家屬也參加了游行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnew-york-jie-cai-manifestation-mamdani-violence.jpg&q=75" alt="民眾游行呼吁為梁杰財伸張正義。"></div><p align="center"><em>民眾游行呼吁為梁杰財伸張正義。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/new-york-jie-cai-manifestation-mamdani-violence.jpg?w=1200&ssl=1&quality=75" alt="民眾游行呼吁為梁杰財伸張正義。"></div><p align="center"><em>民眾游行呼吁為梁杰財伸張正義。</em></p>
 
 上周六，大批民眾游行呼吁為梁杰財伸張正義，他的家屬也參加了游行。 照片：Getty Images / Ryan Murphy
 

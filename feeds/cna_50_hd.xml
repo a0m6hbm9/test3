@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-20T03:08:00+08:00</updated>
+  <updated>2026-12-20T03:57:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -498,9 +498,64 @@
     <published>2026-12-19T21:51:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612200004.aspx</id>
+    <title>紐時稱AI擬接手部分航管工作　美FAA駁斥</title>
+    <updated>2026-12-20T03:57:00+08:00</updated>
+    <author>
+      <name>徐崇哲</name>
+    </author>
+    <content type="html"><![CDATA[<p>（中央社華盛頓19日綜合外電報導）「紐約時報」報導，美國聯邦航空總署（FAA）官員正推動由人工智慧（AI）接手部分目前由航空交通管制員執行的工作。FAA今天駁斥這項報導。
+</p>
+<p>FAA告訴法新社，「任何暗示」該署計劃以AI取代航管員的說法，都「完全不實」。
+</p>
+<p>「紐約時報」（The New York Times）昨天引述官員說法及一場近期會議的紀錄報導，這項計畫仍處於初期階段，由FAA署長貝德福（Bryan Bedford）主導推動，目前尚無明確實施時程。
+</p>
+<p>FAA今天告訴法新社，貝德福與運輸部長達菲（Sean Duffy）已明確表示，AI不會取代航管員。
+</p>
+<p>達菲4月接受哥倫比亞廣播公司新聞網（CBS News）訪問時說：「AI是一項工具，但在空域管理上，我們不會用它取代人類。」
+</p>
+<p>FAA已開始使用AI驅動的系統，包括「空域、航路與航跡策略管理」（SMART）及「流量管理資料與服務」（FMDS）平台。
+</p>
+<p>SMART於11月10日在全美部署，是一套向航管員提供改道建議的AI程式，藉此避免天候與航班排程造成的延誤。這項技術已引發安全疑慮。
+</p>
+<p>民主黨國會議員在聯邦眾議院運輸委員會10月發布的聲明中表示：「SMART使用AI，確實引發外界對其可靠性及安全效益的重大質疑，尤其是它可能干擾資深航管員的決策，或憑空產生攸關安全的錯誤資訊。」（編譯： 徐崇哲 ）1151220
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"/>
+</p>
+<p align="center"><em>google news</em>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612200004.aspx"/>
+    <summary>「紐約時報」報導，美國聯邦航空總署（FAA）官員正推動由人工智慧（AI）接手部分目前由航空交通管制員執行的工作。FAA今天駁斥這項報導。</summary>
+    <category term="貝德福"/>
+    <category term="聯邦航空總署"/>
+    <category term="達菲"/>
+    <category term="人工智慧"/>
+    <category term="哥倫比亞廣播公司新聞網"/>
+    <category term="美國聯邦航空總署"/>
+    <category term="紐約時報"/>
+    <published>2026-12-20T03:57:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612200003.aspx</id>
     <title>塞爾維亞炸藥工廠大爆炸　紐時：美情報指俄軍情局主使</title>
-    <updated>2026-12-20T03:08:00+08:00</updated>
+    <updated>2026-12-19T19:08:00+00:00</updated>
     <author>
       <name>徐崇哲</name>
     </author>
@@ -782,70 +837,6 @@
     <category term="俄羅斯"/>
     <category term="火災"/>
     <published>2026-12-19T21:39:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aloc/202612190175.aspx</id>
-    <title>李四川延攬新北副市長 周榆修：落實地方聯合治理</title>
-    <updated>2026-12-19T14:54:06.342849+00:00</updated>
-    <author>
-      <name>黃旭昇</name>
-    </author>
-    <content type="html"><![CDATA[<p>（中央社記者 黃旭昇 新北19日電）新北市長當選人李四川今天公布小內閣名單，延攬台灣民眾黨秘書長周榆修擔任副市長。周榆修晚間表示，藍白兩黨落實地方聯合治理從新北開始；綠營議員則批評，新團隊換湯不換藥。
-</p>
-<p align="center"><img alt="新北市長當選人李四川19日公布未來市府小內閣名單，延攬台灣民眾黨秘書長周榆修（圖）出任副市長。（李四川辦公室提供）中央社記者黃旭昇傳真 115年12月19日" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x2475_wmkn_42322886555259_202612190119000000.jpg&q=75"/>
-</p>
-<p align="center"><em>新北市長當選人李四川19日公布未來市府小內閣名單，延攬台灣民眾黨秘書長周榆修（圖）出任副市長。（李四川辦公室提供）中央社記者黃旭昇傳真 115年12月19日</em>
-</p>
-<p>周榆修晚間透過媒體群組錄影表示，徵詢過程中，他曾與民眾黨主席黃國昌及李四川交換意見，感謝李四川肯定。未來將與新市府團隊研商，具體落實李四川的競選承諾，以及李四川所採納的黃國昌所提政見。
-</p>
-<p>周榆修說，黃國昌與李四川都認為，他進入新北市府，代表從全國人口最多的新北市開始落實地方聯合治理。他也接受民眾黨創黨主席柯文哲及黃國昌提醒，進入市府就是團隊一員，未來將秉持理性、科學、務實態度服務市民，他將全力襄助李四川一起捲起袖子打拚。
-</p>
-<p>國民黨籍立法委員洪孟楷透過臉書（Facebook）表示，新團隊有經驗、有戰力、有衝勁，肯定周榆修出任副市長，也認為李四川用人重視專業，願意給年輕人舞台。他並肯定錢震宇、吳亮賢及朱思戎等新任主管的專業與歷練。
-</p>
-<p>國民黨新北市議員陳偉杰表示，新團隊延續市長侯友宜的施政經驗，也延攬跨黨派的人才，不分顏色合作。市民期待看到的是新思維、新做法，而不是舊瓶新裝。他肯定市議員江怡臻擔任市長辦公室主任，會是得力助手。
-</p>
-<p>民眾黨新北市議員陳世軒以影片表示，李四川的人事安排對民眾黨而言，從來不是政治利益的算計；李四川延攬周榆修代表用人不分黨派、聯合治理的理念。周榆修曾任台北市社會局長，也在台北市議會歷練過，熟悉市政與府會溝通。他自己身為市議員，把關監督不會打折，以回應市民的期待。
-</p>
-<p>民進黨新北市議員黃淑君告訴中央社記者，新市長李四川即將上任，小內閣成員卻是換湯不換藥，看不出副市長劉和然轉任新北捷運公司董事長的意義，可預見未來原希望改善的市政事項，將還是原地踏步。
-</p>
-<p>李四川辦公室發布新聞稿表示，李四川今晚前往永和區出席感恩餐會，謝票行程於今日圓滿完成。李四川致詞表示，將會奉獻42年市政與工程經驗，全力拚建設，以市政成果回報鄉親的支持與信賴。（編輯：龍柏安）1151219
-</p>
-<p align="center"><img alt="準新北市長李四川（前右）19日晚間到永和區參加感恩餐會，選後謝票行程圓滿完成。李四川表示，將奉獻多年市政與工程經驗，全力推動新北建設。（李四川辦公室提供）中央社記者黃旭昇傳真 115年12月19日" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1268x900_wmkn_0_C20261219000155.jpg&q=75"/>
-</p>
-<p align="center"><em>準新北市長李四川（前右）19日晚間到永和區參加感恩餐會，選後謝票行程圓滿完成。李四川表示，將奉獻多年市政與工程經驗，全力推動新北建設。（李四川辦公室提供）中央社記者黃旭昇傳真 115年12月19日</em>
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aloc/202612190175.aspx"/>
-    <summary>新北市長當選人李四川今天公布小內閣名單，延攬台灣民眾黨秘書長周榆修擔任副市長。周榆修晚間表示，藍白兩黨落實地方聯合治理從新北開始；綠營議員則批評，新團隊換湯不換藥。</summary>
-    <category term="臉書"/>
-    <category term="黃淑君"/>
-    <category term="陳世軒"/>
-    <category term="柯文哲"/>
-    <category term="侯友宜"/>
-    <category term="李四川"/>
-    <category term="台灣民眾黨"/>
-    <category term="劉和然"/>
-    <category term="新北市"/>
-    <category term="黃國昌"/>
-    <published>2026-12-19T21:36:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612190168.aspx</id>
@@ -1494,104 +1485,6 @@
     <summary>塞爾維亞一座炸藥工廠12日發生原因不明的連環爆炸，死亡數已經增加到16人。緊急救援當局昨天表示，消防人員撲滅了殘餘火勢，以利展開調查作業。</summary>
     <category term="巴瑞克"/>
     <published>2026-12-19T19:52:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612190165.aspx</id>
-    <title>紐時：黃仁勳曾施壓拜登政府　要求放寬晶片出口管制</title>
-    <updated>2026-12-19T14:12:03.512783+00:00</updated>
-    <author>
-      <name>洪培英</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img alt="紐約時報報導稱，輝達執行長黃仁勳（圖）在美國前總統拜登執政時前，就已強烈反對晶片出口管制。（中央社檔案照片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x1333_wmky_29043468485185_202606020015000000.jpg&q=75"/>
-</p>
-<p align="center"><em>紐約時報報導稱，輝達執行長黃仁勳（圖）在美國前總統拜登執政時前，就已強烈反對晶片出口管制。（中央社檔案照片）</em>
-</p>
-<p>（中央社華盛頓19日綜合外電報導）「紐約時報」引述知情人士報導，美國前總統拜登執政時期，輝達執行長黃仁勳就已強烈反對實施晶片出口管制，並在與華府官員討論相關國安疑慮時，展現相當強硬的態度。
-</p>
-<p>紐約時報（The New York Times）表示，2025年1月初，拜登（Joe Biden）政府發布旨在限制先進人工智慧（AI）晶片銷往海外的規定前，黃仁勳曾與白宮進行視訊會議。
-</p>
-<p>黃仁勳與輝達（NVIDIA）法務長泰特（Tim Teter）共同出席會議，螢幕另一端則是時任白宮幕僚長齊安茲（Jeffrey D. Zients）及數名制定這項政策的官員。
-</p>
-<p>3名知情人士透露，黃仁勳當時稱時任國安顧問蘇利文（Jake Sullivan）「這個傢伙」，並指他「試圖推動這項瘋狂的規定。」
-</p>
-<p>黃仁勳還說，蘇利文與白宮國家安全會議（NSC）的幕僚才是問題所在，並要求齊安茲設法約束他們。
-</p>
-<p>他似乎沒有意識到還有其他人在場，蘇利文則出聲表示：「仁勳（Jensen），我本人就在這裡。」
-</p>
-<p>蘇利文並補充，他們先前已討論過這個問題。紐時指出，黃仁勳先前曾在通話中告訴蘇利文，那項新規是個糟糕的主意，且尤其反對對銷往東南亞的晶片設置上限。
-</p>
-<p>在視訊會議中，蘇利文再次說明制定AI出口規則的理由。根據這項規定，只有美國的親密盟友能不受限制購買最先進晶片，其他國家則面臨限制，此舉目的之一是增加中國取得這些晶片的難度。
-</p>
-<p>黃仁勳與泰特回應，白宮不了解輝達的業務，且正在損害公司利益；泰特更稱這項計畫「失職」。
-</p>
-<p>黃仁勳在會議中曾明確表示，他必須讓公司營收持續成長，達到足以支撐輝達目前市值的程度。
-</p>
-<p>一名與會者回憶自己聽到這番話時相當訝異，因為這場會議要討論的應是國安問題。
-</p>
-<p>大約20分鐘後，齊安茲尷尬地結束這場視訊。拜登政府官員紛紛互相議論，對剛才聽到的內容感到驚訝。
-</p>
-<p>紐時指出，這次會面顯示，早在黃仁勳對現任美國總統川普（Donald Trump）政府的影響力成為政治與政策爭議焦點前，他就已經直接且不懈地施壓華府最高層決策者。
-</p>
-<p>知情人士透露，黃仁勳有時表現得親切迷人，有時顯得受到委屈，有時則態度強硬、具有對抗性。
-</p>
-<p>拜登政府後於2025年1月13日公布AI出口管制規定，不過同年5月13日，川普政府宣布撤銷該規定。
-</p>
-<p>紐時寫道，多年來，黃仁勳一直刻意塑造自己遠離政治的形象，而他在2016年以前，確實也從未向聯邦層級候選人捐款。他曾告訴美國聯邦眾議院調查人員，拜登執政期間，輝達在華府仍是「生面孔」，甚至「根本不知道該找誰溝通」。
-</p>
-<p>然而，拜登執政期間，黃仁勳就已直接與負責制定出口政策的最高層官員打交道，其主要溝通對象是時任美國商務部長雷蒙多（Gina Raimondo）。
-</p>
-<p>拜登2021年1月就任總統後，蘇利文的團隊在2021年至2022年間制定了一套先進晶片出口管制的新制度，其策略是盡可能擴大美國在這項關鍵技術上的領先優勢。
-</p>
-<p>根據雷蒙多的行程紀錄，2023年1月至2024年8月期間，她曾與黃仁勳進行正式電話會談。一名知情人士說，黃仁勳也經常直接撥打她的手機。
-</p>
-<p>另一名知情人士提到，黃仁勳一再抱怨，雷蒙多的政策使輝達無法獲得原本能賺到的營收。
-</p>
-<p>黃仁勳主張，讓中國依賴美國技術，對美方反而比較有利，因為如此一來，北京就不會那麼積極發展本土晶片產業。
-</p>
-<p>拜登政府部分國安高層對這項論點抱持懷疑態度，因為早在美國制定出口管制措施前，中國就已積極發展本土晶片產業。
-</p>
-<p>幾名美國官員認為，黃仁勳將銷售利益置於國安之上；其中一人更直言，輝達並非「愛國企業」。
-</p>
-<p>雷蒙多2023年8月訪問中國期間，華為發布新款手機Mate 60 Pro。這款手機搭載的晶片，比美國官員原先預期中國有能力製造的晶片更先進。
-</p>
-<p>同年12月，雷蒙多在加州舉行的雷根國防論壇（Reagan National Defense Forum）上，公開對輝達等晶片製造商發出嚴正警告。
-</p>
-<p>她說：「如果你們為了避開特定的管制門檻而重新設計晶片，讓中國能用來發展AI，那麼我隔天就會對這款晶片實施管制。」
-</p>
-<p>兩天後黃仁勳致電雷蒙多，詢問她是否喜歡輝達，並強調自己是一名愛國者，心中只關心美國的利益。他表示，如果自己做錯了什麼，雷蒙多應該直接告訴他。（編譯： 洪培英 ）1151219
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612190165.aspx"/>
-    <summary>「紐約時報」引述知情人士報導，美國前總統拜登執政時期，輝達執行長黃仁勳就已強烈反對實施晶片出口管制，並在與華府官員討論相關國安疑慮時，展現相當強硬的態度。</summary>
-    <category term="人工智慧"/>
-    <category term="蘇利文"/>
-    <category term="雷蒙多"/>
-    <category term="輝達"/>
-    <category term="雷根"/>
-    <category term="黃仁勳"/>
-    <category term="紐約時報"/>
-    <category term="拜登"/>
-    <category term="川普"/>
-    <category term="中國"/>
-    <published>2026-12-19T19:24:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612190134.aspx</id>
@@ -2768,5 +2661,43 @@
     <category term="馬來西亞"/>
     <category term="金居"/>
     <published>2026-12-18T20:25:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/afe/202612183009.aspx</id>
+    <title>東協財經／金像電泰國子公司擬斥資4.2億元購地</title>
+    <updated>2026-12-18T12:24:00+00:00</updated>
+    <content type="html"><![CDATA[<p>掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+</p>
+<p>（中央社台北18日電）印刷電路板（PCB）廠金像電今天代子公司GCE（Thailand）Co., Ltd.公告董事會決議取得土地，交易金額約4.35億泰銖（約新台幣4.22億元）。
+</p>
+<p>金像電表示，標的物坐落於泰國巴真府568地號，土地面積約121.65675萊（約19.46萬平方公尺），每萊358萬泰銖，總金額約4.35億泰銖。交易相對人為304 INDUSTRIAL PARK 7 COMPANY LIMITED。
+</p>
+<p>此外，金像電代子公司Gold Circuit Electronics （Thailand）Co.,Ltd.公告取得廠務工程，累計交易總金額約新台幣5.29億元，目的為供生產及營運用，交易相對人為AIRNETT ENVIRONMENTAL TECHNOLOGY（THAILAND）CO., LTD.。
+</p>
+<p>金像電主要經營業務為雙層、多層印刷電路板製造加工及買賣業務，生產據點分布於台灣、中國大陸及泰國。1151218
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/afe/202612183009.aspx"/>
+    <summary>印刷電路板（PCB）廠金像電今天代子公司GCE（Thailand）Co., Ltd.公告董事會決議取得土地，交易金額約4.35億泰銖（約新台幣4.22億元）。</summary>
+    <category term="金像電"/>
+    <published>2026-12-18T20:24:00+08:00</published>
   </entry>
 </feed>

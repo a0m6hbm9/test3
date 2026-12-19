@@ -203,11 +203,3 @@ Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disb
 *2026-12-19 16:55*
 
 Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.
-
-
----
-### Jaissle's improving Newcastle are Premier League's best away team
-
-*2026-12-19 17:35*
-
-Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.

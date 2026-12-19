@@ -1,18 +1,38 @@
-### Saudi strikes hit Yemen as Houthis target Saudi power grid
+### How much work is it to protect your data after a breach? A lot
 
-*2026-12-19 19:28*
+*2026-12-19 19:59｜Ellen-Maree Elliot*
 
-Seven people are dead after Saudi-led strikes on Yemen's capital, as Houthi forces launch attacks on the Saudi power grid.
+After starting as one of the first teenage guinea pigs on social media, is there any way a previously carefree "digital native" can claw back her data security as the breaches pile up?
 
-標籤：Unrest, Conflict and War
+標籤：Cyber Security、Cyber Crime
 
 
 ---
-### The 'closing of a chapter' in Tyrrell case to leave questions unanswered
+### Murder victim gets graveside justice 163 years after cover-up
+
+*2026-12-19 19:35｜Fiona Parker and Fiona Parker*
+
+A "terrible injustice" in the 19th century is finally exposed in a cemetery in central Victoria.
+
+標籤：History、Crime、Death and Dying、Ethics
+
+
+---
+### Antisemitic terror attack fears persist after royal commission findings
+
+*2026-12-19 19:33｜Phoebe Pin and Gavin Coote*
+
+As governments and institutions work to implement the recommendations of the royal commission on antisemitism, a prominent Jewish Australian says safety remains one of his community’s top concerns.
+
+標籤：Royal Commissions
+
+
+---
+### After 12 years, could we finally answer what happened to William Tyrrell?
 
 *2026-12-19 19:21｜Lia Harris*
 
-After 12 long years, this week could finally provide some answers to one of the country's most baffling mysteries: What happened to William Tyrrell?
+After more than a decade, this week could finally provide some answers to one of the country's most baffling mysteries.
 
 標籤：Missing Person、Courts、Police
 
@@ -23,6 +43,8 @@ After 12 long years, this week could finally provide some answers to one of the 
 *2026-12-19 19:12｜James Oaten*
 
 Liz Bullen works tirelessly to support people in need with Ben's Place, as food charities face rising demand with fewer donations.
+
+標籤：Charities
 
 
 ---
@@ -46,7 +68,7 @@ Jacky Liang has become a symbol of the violence many Asian Americans have endure
 
 
 ---
-### Why Matthew Dellavedova had trains on the brain while in a tennis final
+### Matthew Dellavedova's 100-win season earns him a place among the greats
 
 *2026-12-19 18:43｜Jon Healy*
 
@@ -223,23 +245,3 @@ Authorities are urging drivers to take care on the state's roads during the fest
 Josh Giddey plays his part in the Chicago Bulls' 111-107 victory over Victor Wembanyama and his San Antonio Spurs.
 
 標籤：Basketball、Sport
-
-
----
-### Two die in Barton Highway crash a day after renewed calls for upgrades
-
-*2026-12-19 05:24｜Emmy Groves*
-
-Two people have died at a site known for fatal crashes, a day after a local council called for authorities to prioritise expanding the Barton highway to improve safety.
-
-標籤：Road Accidents and Incidents
-
-
----
-### Premier defends response to allegations against new Liberal MP, as accuser speaks
-
-*2026-12-19 05:08*
-
-Newly elected Bayswater MP David Kitchen is on leave while police investigate historical allegations he groomed a teenager, which he denies.
-
-標籤：State and Territory Government

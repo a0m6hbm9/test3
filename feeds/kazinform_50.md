@@ -162,8 +162,6 @@
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
-
 
 ---
 ### 哈萨克斯坦制造业加速发展 产业链不断完善
@@ -261,8 +259,6 @@ GamePreneurs项目旨在打造专业的电子游戏开发者社区，并为哈�
 至此，哈萨克斯坦正式进入以穆斯林人口为主的经济体前十行列。需要说明的是，名义国内生产总值是指一定时期内一国境内按当期价格计算的最终商品和服务总价值。该指标主要反映经济总量规模，但并不直接等同于民众的富裕程度或实际购买力。
 
 达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -462,6 +458,8 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 哈萨克斯坦跻身全球劳动力市场效率前20强
@@ -493,8 +491,6 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 哈萨克斯坦劳动和社会保障部表示，未来将继续把推进高质量就业、提升工作岗位质量、完善劳动立法、推动劳动关系数字化以及开发公民专业潜力作为工作重点。核心目标是构建一个顺应经济发展需求、切实保障劳动权益、并助力每位公民实现职业抱负与增收的现代化、高竞争力劳动力市场。
 
 达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -602,8 +598,6 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
-
 
 ---
 ### 国家元首向卡塔尔埃米尔致贺电
@@ -636,8 +630,6 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
-
 
 ---
 ### 托卡耶夫总统会见“萨姆鲁克-卡泽纳”国家基金董事长
@@ -667,8 +659,6 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 最后，国家元首作出多项指示，旨在加强该基金运作的透明度与问责制，提升其被投企业的运营效率，并确保对国家具有战略意义的项目能够及时、高质量地得到落实。
 
 木合塔尔 哈力木拉 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -739,8 +729,6 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 专家分析，哈萨克斯坦的“多方位外交”政策不仅限于与各大力量中心保持关系，还涵盖了在这些力量中心之间培育共同经济利益的能力。
 
 木合塔尔 哈力木拉 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---

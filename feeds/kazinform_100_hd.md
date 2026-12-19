@@ -162,8 +162,6 @@
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
-
 
 ---
 ### 哈萨克斯坦制造业加速发展 产业链不断完善
@@ -261,8 +259,6 @@ GamePreneurs项目旨在打造专业的电子游戏开发者社区，并为哈�
 至此，哈萨克斯坦正式进入以穆斯林人口为主的经济体前十行列。需要说明的是，名义国内生产总值是指一定时期内一国境内按当期价格计算的最终商品和服务总价值。该指标主要反映经济总量规模，但并不直接等同于民众的富裕程度或实际购买力。
 
 达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -462,6 +458,8 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 哈萨克斯坦跻身全球劳动力市场效率前20强
@@ -493,8 +491,6 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 哈萨克斯坦劳动和社会保障部表示，未来将继续把推进高质量就业、提升工作岗位质量、完善劳动立法、推动劳动关系数字化以及开发公民专业潜力作为工作重点。核心目标是构建一个顺应经济发展需求、切实保障劳动权益、并助力每位公民实现职业抱负与增收的现代化、高竞争力劳动力市场。
 
 达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -602,8 +598,6 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
-
 
 ---
 ### 国家元首向卡塔尔埃米尔致贺电
@@ -636,8 +630,6 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
-
 
 ---
 ### 托卡耶夫总统会见“萨姆鲁克-卡泽纳”国家基金董事长
@@ -667,8 +659,6 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 最后，国家元首作出多项指示，旨在加强该基金运作的透明度与问责制，提升其被投企业的运营效率，并确保对国家具有战略意义的项目能够及时、高质量地得到落实。
 
 木合塔尔 哈力木拉 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -739,8 +729,6 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 专家分析，哈萨克斯坦的“多方位外交”政策不仅限于与各大力量中心保持关系，还涵盖了在这些力量中心之间培育共同经济利益的能力。
 
 木合塔尔 哈力木拉 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2632,11 +2620,17 @@ Photo credit: Akimat of the Mangistau region
 ---
 ### 古特雷斯在阿萨德政权倒台后首次访问叙利亚
 
-*2026-07-26 13:23｜木合塔尔 木拉提*
+*2026-07-26 13:23*
+
+中文
+
+* 分析
+
+13:23, 26 7月 2026
 
 （哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯在阿萨德政权倒台后首次访问叙利亚时表示，叙利亚不仅有机会实现战后重建，更有望建设一个稳定、包容和繁荣的国家。据联合国新闻网站报道，古特雷斯是在访问期间作出上述表态的。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007125345im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-26/ce1d8a2d-7481-4c71-83f9-6dd12b74c216.webp?w=1200&quality=75" alt="Глава ООН находится с первым после падения режима Асада визитом в Сирии"></div><p align="center"><em>Глава ООН находится с первым после падения режима Асада визитом в Сирии</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-26/ce1d8a2d-7481-4c71-83f9-6dd12b74c216.webp?w=1200&ssl=1&quality=75" alt="Image 6: Глава ООН находится с первым после падения режима Асада визитом в Сирии"></div><p align="center"><em>Image 6: Глава ООН находится с первым после падения режима Асада визитом в Сирии</em></p>
 
 Фото: служба новостей ООН
 
@@ -2646,25 +2640,27 @@ Photo credit: Akimat of the Mangistau region
 
 他说，尽管叙利亚人民多年来经历了苦难、悲痛和不确定性，但依然展现出坚韧不拔的精神和巨大的发展潜力。
 
-古特雷斯表示：“今天，叙利亚迎来了新的历史机遇。这不仅是克服战争创伤的机会，更是建设一个稳定、包容、繁荣未来的重要契机。”
+> 古特雷斯表示：“今天，叙利亚迎来了新的历史机遇。这不仅是克服战争创伤的机会，更是建设一个稳定、包容、繁荣未来的重要契机。”
 
 他指出，要实现国家重建，每一位叙利亚民众都应当感受到自己是国家未来的一部分。叙利亚的未来应由叙利亚人民自主决定，并建立服务于后代的国家治理体系。
 
 古特雷斯同时表示，经历十多年冲突后，叙利亚无法在缺乏国际社会支持的情况下完成重建。
 
-他说：“现在是国际社会支持叙利亚的时候了。帮助叙利亚重建不仅是一项人道主义责任，也是对和平、发展和地区稳定的重要投资。”
+> 他说：“现在是国际社会支持叙利亚的时候了。帮助叙利亚重建不仅是一项人道主义责任，也是对和平、发展和地区稳定的重要投资。”
 
 古特雷斯呼吁国际金融机构和发展伙伴支持叙利亚恢复经济和基础设施建设，推动基本公共服务恢复运行，创造更多就业机会，并为难民返乡提供支持。
 
 古特雷斯重申，联合国坚定支持叙利亚的主权、独立和领土完整。
 
-他说：“任何侵犯叙利亚主权和领土完整的行为都是不可接受的，必须立即停止。”
+> 他说：“任何侵犯叙利亚主权和领土完整的行为都是不可接受的，必须立即停止。”
 
 谈及戈兰高地问题时，古特雷斯强调，戈兰高地属于叙利亚领土，当前当地局势令人无法接受。
 
 根据访问安排，古特雷斯还将分别会见叙利亚总统艾哈迈德·沙拉、叙利亚政府高级官员、联合国驻戈兰高地观察员部队代表，以及妇女组织和民间社会代表。
 
 此外，古特雷斯还将于周一在叙利亚新一届人民议会发表讲话，随后启程前往塞浦路斯。
+
+木合塔尔 木拉提 编译
 
 
 ---

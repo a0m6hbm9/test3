@@ -1,3 +1,11 @@
+### 【鮮味十足】香草鮮茄海鮮盛宴
+
+*2026-12-20 07:00*
+
+海鮮鮮甜與番茄微酸互相融合，味道層次豐富，無論配搭意粉、麵包或白飯都十分適合。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 獨遊薩摩亞 為何Mavis在酒店門外苦等兩小時？
 
 *2026-12-19 10:14*
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 *2026-12-08 13:06*
 
 信用評分滿分仍遭銀行拒批？基準利率維持在 18 年高位，澳洲按揭壓力測試規定是否需要重新檢討，備受關注。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【醫家等你Call】白內障手術應該何時做？
-
-*2026-12-08 12:46*
-
-白內障是常見的眼睛疾病，患者因眼睛內的晶狀體逐漸混濁，導致視力模糊，影響日常生活。 #sbsaudiopodcast #sbscantonese #cantonese

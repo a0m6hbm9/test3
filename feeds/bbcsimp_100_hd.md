@@ -22,6 +22,8 @@
 
 傳奇東方週六（12月19日）發聲明表示，對電影的服裝設計師受訪時的個人表述可能引發誤解感到遺憾，而該表述「並不代表片方立場⋯⋯影片本身不涉及任何與現實政治相關的議題」。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff07c%2Flive%2F83e4a600-fae9-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="清晨時分，紐約布魯克林萬壽殯儀館外，一位女士舉起手機拍下遇害華人梁傑財遺照（18/12/2026）"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，一位女士舉起手機拍下遇害華人梁傑財遺照（18/12/2026）</em></p>
+
 聲明指：「我們始終尊重中國的法律法規、文化傳統與觀眾情感，高度重視中國市場」。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb63f%2Flive%2F755d4390-fb83-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="電影《沙丘3》的劇照。安雅·泰勒-喬伊（Anya Taylor-Joy）飾演的厄莉婭戴着白色頭巾，提摩西·查拉梅飾演的保羅·厄崔迪則身穿棕色上衣和長褲。"></div><p align="center"><em>電影《沙丘3》的劇照。安雅·泰勒-喬伊（Anya Taylor-Joy）飾演的厄莉婭戴着白色頭巾，提摩西·查拉梅飾演的保羅·厄崔迪則身穿棕色上衣和長褲。</em></p>
@@ -208,6 +210,8 @@
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff07c%2Flive%2F83e4a600-fae9-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="清晨時分，紐約布魯克林萬壽殯儀館外，一位女士舉起手機拍下遇害華人梁傑財遺照（18/12/2026）"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，一位女士舉起手機拍下遇害華人梁傑財遺照（18/12/2026）</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75" alt="一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
 圖像加註文字， 羅伯特·伊薩博克是肯尼亞大學生和玩家，他說他白天上課，晚上打遊戲，收入可觀。
@@ -355,6 +359,8 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0lk4lmz.jpg.webp&q=75" alt="音頻加註文字， 中國電動車產業為何崛起？"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff07c%2Flive%2F83e4a600-fae9-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="清晨時分，紐約布魯克林萬壽殯儀館外，一位女士舉起手機拍下遇害華人梁傑財遺照（18/12/2026）"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，一位女士舉起手機拍下遇害華人梁傑財遺照（18/12/2026）</em></p>
 
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 

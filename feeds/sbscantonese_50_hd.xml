@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-19T10:14:00+11:00</updated>
+  <updated>2026-12-20T07:00:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/seafood-stew-with-tomato-and-herbs/iguwr4xwm</id>
+    <title>【鮮味十足】香草鮮茄海鮮盛宴</title>
+    <updated>2026-12-20T07:00:00+11:00</updated>
+    <content type="html"><![CDATA[<p>海鮮鮮甜與番茄微酸互相融合，味道層次豐富，無論配搭意粉、麵包或白飯都十分適合。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/seafood-stew-with-tomato-and-herbs/iguwr4xwm"/>
+    <summary><![CDATA[海鮮鮮甜與番茄微酸互相融合，味道層次豐富，無論配搭意粉、麵包或白飯都十分適合。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-20T07:00:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/late-night-arrival-in-samoa-why-solo-traveller-mavis-was-locked-out-of-her-hotel-for-two-hours/pcwg913b8</id>
     <title>獨遊薩摩亞 為何Mavis在酒店門外苦等兩小時？</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/one-year-after-hong-kong-witness-escaping-bondi-beach-terror-attack/ca6y4nl3h"/>
     <summary><![CDATA[雪梨邦迪海灘恐襲一周年，有案發時曾身在現場的港人，分享這一年來的感受。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-14T17:19:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/now-showing-moon-nelson/vcqjtlenb</id>
-    <title>【光影會客室】藝人劉佩玥及鄭家聲訪澳 如有三日假期如何安排？</title>
-    <updated>2026-12-14T16:18:00+11:00</updated>
-    <content type="html"><![CDATA[<p>香港藝人劉佩玥 (Moon) 及鄭家聲 (Nelson) 早前來到雪梨出席活動，與本地華人見面，並接受 SBS 廣東話訪問。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/now-showing-moon-nelson/vcqjtlenb"/>
-    <summary><![CDATA[香港藝人劉佩玥 (Moon) 及鄭家聲 (Nelson) 早前來到雪梨出席活動，與本地華人見面，並接受 SBS 廣東話訪問。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-14T16:18:00+11:00</published>
   </entry>
 </feed>

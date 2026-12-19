@@ -1,3 +1,89 @@
+### 圖輯｜oh christmas tree
+
+*2026-12-19 23:48*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 影像 * 2026-12-19 * 11:48 pm * 集誌社記者
+
+分享：
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00199-1024x683.jpeg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00432-1024x683.jpeg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09617-1024x683.jpeg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09666-1024x683.jpeg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09731-1024x683.jpeg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS04965-1024x683.jpeg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS05032-1024x683.jpeg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS05587-1024x683.jpeg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS05741-1024x683.jpeg" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08419-1024x683.jpeg" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09844-1024x683.jpeg" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09777-1024x683.jpeg" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07079-1-e1797694219865-500x263.jpeg?v=1797694226" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9501-20261218yik-YIK_9400_3-1-e1797671589360-500x263.jpeg?v=1797671609" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07739-1-e1797669753541-500x263.jpeg?v=1797669759" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9079-1-e1797498575548-500x263.jpeg?v=1797498581" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+Prev Previous 友邦嘉年華｜周二如期開幕 機動遊戲牌照未能同日批出 主辦方：適時公布遊戲開放安排
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+
+
+---
+### 友邦嘉年華｜周二如期開幕　機動遊戲牌照未能同日批出　主辦方：適時公布遊戲開放安排
+
+*2026-12-19 23:30*
+
+友邦嘉年華的機動遊戲組裝，臨陣「甩轆」，機電工程署昨（18日）表示，組件前日（17日）才運抵現場， 在開幕（22日）前全數完成審批，技術上不可行。友邦嘉年華今（19日）表示，會如期在 22 日（周二）開幕，至於機動遊戲能否如期「有得玩」？主辦方指，會適時公布各機動遊戲設施開放安排」，並表明原定於 22日、23日、24日使用的入場門票，將自動延長適用日期，至2月21日。
+
+政府發言人昨表示，機電署本月初接獲主辦方通知，因船期延誤，機動遊戲機組件延遲抵港。機動遊戲機組裝、測試後，機電署會按《機動遊戲機（安全）條例》檢查及發許可證，在開幕前完成全數審批，「技術上並不可行」。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07079-1024x683.jpeg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+
+友邦嘉年華今表示，按進度，預期嘉年華會如期在 22 日（周二）開幕。記者今日現場觀察，工作人員在細雨寒風下，進行組裝工作。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07553-1024x683.jpeg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07558-1024x683.jpeg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+友邦嘉年華說，部分機動遊戲設施組件，較原定時間遲了抵港，遲來的原因，是「受全球船期延誤影響」。翻查資料，十月已有「全球船期延誤」的消息，當時已有指全球約 12% 貨櫃船運力，受港口擠塞影響，創四年新高。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07609-1024x683.jpeg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS06989-1024x683.jpeg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+友邦嘉年華又指，在世界各地，調派額外技術人員來港，場內組裝工作，目前進展良好，會全力完成餘下組裝及測試，及與機電工程署保持緊密合作。友邦嘉年華表示，「衷心感謝」機電工程署及相關政府部門「提供專業協助」，強調安全是首要考慮，尊重並配合既定檢查及審批程序。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07189-1024x683.jpeg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+
+---
 ### 圖輯｜又到聖誕
 
 *2026-12-19 17:13｜集誌社記者*
@@ -5,6 +91,50 @@
 精準騙案．豐澤｜苦主失逾八萬元 親述騙徒五部曲 稱退款要求「資金認證」引過數
 
 標籤：圖輯、聖誕節
+
+
+---
+### 凍｜寒冷天氣警告生效　明日之後　預計高地氣溫或近冰點
+
+*2026-12-19 16:41*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 影像 * 2026-12-19 * 4:41 pm * 集誌社記者
+
+分享：
+
+天寒地凍，受強烈冬季季候風影響，今天（19日）一覺醒來，氣温驟降，寒冷天氣警告在 11 時 45 分生效。冷雨下寒風刺骨，下午近四時，氣温 16.8 度，天文台預計，明日 （20日）及後日（21日）早晚寒冷，市區最低氣溫在10、11度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07291-1024x683.jpeg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07376-1024x683.jpeg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07739-1024x683.jpeg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS06860-1024x683.jpeg" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/0N5A5270-1024x683.jpeg" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09844-1-e1797695336859-500x263.jpeg?v=1797695349" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07079-1-e1797694219865-500x263.jpeg?v=1797694226" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9501-20261218yik-YIK_9400_3-1-e1797671589360-500x263.jpeg?v=1797671609" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9079-1-e1797498575548-500x263.jpeg?v=1797498581" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責人：結業後不會影響派飯
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 
 ---
@@ -244,8 +374,6 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 政府投入逾 1.6 億元營運的「一邦國際網上仲調中心」， KPI 不達標、收入不如預期 ，《集誌社》訪問其名冊上的調解員，拆解「死因」。 6 名受訪調解員中，有 4 人加入名冊近兩年仍「零接案」；曾接案的調解員則批評，一邦沒開拓商業市場，依靠調解員「義務」處理街坊滲水糾紛，質疑其定位「高不成、低不就」難自負盈虧，「唔知會唔會成為第二個郵局？」 有知情人士指業界流傳律政司或許「一邦」開刀，內部亦擔心用盡資助後就要結業。專門研究爭議解決的英國學者易知恩表示，從有限的業績數據來看，一邦營運似乎不太成功，看來「工作不夠積極」，建議管理層加強宣傳免浪費公帑。一邦則指，新冠疫情令平台發展受影響，而線上爭議解決在港屬「嶄新服務」，培養用家習慣需時，形容近年「發展軌跡持續向上」。
 
-<div align="center"><img src="http://web.archive.org/web/20261217192437im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00151-1024x683.jpeg"></div>
-
 港府近年大力推動香港成「調解之都」，如撥款逾 4.6 億元將舊灣仔警署改建為國際調解院。較鮮為人認知的是，政府亦撥款逾 1.6 億元支持調解平台「一邦」的營運。
 
 獲 1.6 億元公帑資助、成立已 9 年「一邦」多個調解、仲裁項目 KPI 不達標，機構近年不再公布接案數字，稱要考慮多元指標，又強調截至今處理超過 100 宗免費滲水調解案。公司調解和仲裁平台投入運作第 7 年，一邦名冊上現有近 200 名調解員，《集誌社》早前隨機致電 31 名在履歷附上電話的調解員，其中 6 人願意匿名受訪；6 人中，有 4 人從未透過一邦接案、只有兩人曾處理包括義務性質的少量案件。
@@ -265,8 +393,6 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 至於一邦的仲裁平台，X 女士稱即使仲裁員受過訓練，亦未必能讓客戶信任，因仲裁庭裁決具司法管轄權，若裁決錯誤會被「踢契」（註：業界術語，指推翻裁決），客戶自然想尋找更具公信力的仲裁機構，如擁有 40 年歷史的香港國際仲裁中心（HKIAC），而非一邦。她自稱曾在內地經手數十宗仲裁案，「一邦我暫時接到零單，我諗我做多 5 年都係零單」。
 
 X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁庭競爭，另一方面未開拓小市民和中小企的調解市場，「眼見依間機構浪費納稅人錢咁長時間，我實在擔心又無奈」。記者曾以電話及電郵向一邦主席蘇紹聰查詢，截稿前未獲回覆。
-
-<div align="center"><img src="http://web.archive.org/web/20261217192437im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20260327%E4%BC%81%E6%A5%AD%E5%87%BA%E6%B5%B7-1024x683.jpeg"></div>
 
 一邦名冊上的調解員批評公司定位高不成低不就，引主席蘇紹聰（右二）曾批評郵局連年虧損，質疑一邦會否成「第二個郵局」，強調管理層要改善經營策略。（一邦相片）
 
