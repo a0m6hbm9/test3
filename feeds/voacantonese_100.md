@@ -1516,7 +1516,7 @@ by 美國之音
 
 ?????????????????????????????????????????????????????????????
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260719101533im_/https:/gdb.voanews.com/a7a06ffc-4727-4fb2-8677-652ce78a6912_w250_r1_s.jpg?w=800&quality=75" alt="??????2024???????????(????????)"></div><p align="center"><em>??????2024???????????(????????)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260719101533im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa7a06ffc-4727-4fb2-8677-652ce78a6912_w250_r1_s.jpg&q=75" alt="??????2024???????????(????????)"></div><p align="center"><em>??????2024???????????(????????)</em></p>
 
 俄羅斯與中國2024年舉行聯合軍演的地點。(美國之音資料圖片)
 
@@ -2986,7 +2986,7 @@ _(本文依據了路透社的報導。)_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
@@ -3100,7 +3100,7 @@ _(本文依據了路透社的報導。)_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=800&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-20T07:00:00+11:00</updated>
+  <updated>2026-12-20T09:15:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261220-career-kickstart-guide-dec-ep47/2lrm4kk7l</id>
+    <title>【創業搵食GUIDE】十分鐘休息值三千萬？從一連鎖快餐店集體訴訟看勞工權益</title>
+    <updated>2026-12-20T09:15:00+11:00</updated>
+    <content type="html"><![CDATA[<p>聯邦法院批准連鎖快餐店 KFC 涉及 2,880 萬元的集體訴訟和解協議，案件涉及員工未獲應有的有薪 10 分鐘休息時間。究竟澳洲勞工法例如何保障員工的休息權益？今集【創業搵食GUIDE】詳細講解。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261220-career-kickstart-guide-dec-ep47/2lrm4kk7l"/>
+    <summary><![CDATA[聯邦法院批准連鎖快餐店 KFC 涉及 2,880 萬元的集體訴訟和解協議，案件涉及員工未獲應有的有薪 10 分鐘休息時間。究竟澳洲勞工法例如何保障員工的休息權益？今集【創業搵食GUIDE】詳細講解。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-20T09:15:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/seafood-stew-with-tomato-and-herbs/iguwr4xwm</id>
     <title>【鮮味十足】香草鮮茄海鮮盛宴</title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/global-military-spend-europeans-lead-increase/4av2gx73t"/>
     <summary><![CDATA[全球武裝衝突增加及國防開支上升，全球最大型軍火製造商的總收入創下歷史新高。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-08T13:44:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/mortgage-prison-08-12-2026/ddy6qediy</id>
-    <title>高息加劇3%壓力測試重擔 按揭人士困「房貸監獄」</title>
-    <updated>2026-12-08T13:06:00+11:00</updated>
-    <content type="html"><![CDATA[<p>信用評分滿分仍遭銀行拒批？基準利率維持在 18 年高位，澳洲按揭壓力測試規定是否需要重新檢討，備受關注。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/mortgage-prison-08-12-2026/ddy6qediy"/>
-    <summary><![CDATA[信用評分滿分仍遭銀行拒批？基準利率維持在 18 年高位，澳洲按揭壓力測試規定是否需要重新檢討，備受關注。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-08T13:06:00+11:00</published>
   </entry>
 </feed>

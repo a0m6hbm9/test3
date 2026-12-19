@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T22:02:29+00:00</updated>
+  <updated>2026-12-19T23:37:55+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -259,6 +259,26 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m00359jb?at_mid=O6k2YyDNkx&amp;at_campaign=Gladiator_II&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m00359jb&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Gladiator_II&amp;at_bbc_team=BBC"/>
     <summary>A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory</summary>
     <published>2026-12-11T23:18:20+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Match of the Day</title>
+    <updated>2026-12-19T23:37:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Five games from the Premier League, including high-flying Hull’s trip to Manchester City.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Five games from the Premier League, including high-flying Hull’s trip to Manchester City.</summary>
+    <published>2026-12-19T23:37:55+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Pochettino was once his 'protection', now Arteta is the benchmark</title>
+    <updated>2026-12-19T22:30:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?</summary>
+    <published>2026-12-19T22:30:48+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss]]></id>

@@ -108,7 +108,7 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261218192406im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261218192406im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=70"></div>
 
 標籤：精準騙案
 

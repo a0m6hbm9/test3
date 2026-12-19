@@ -1,3 +1,11 @@
+### 【創業搵食GUIDE】十分鐘休息值三千萬？從一連鎖快餐店集體訴訟看勞工權益
+
+*2026-12-20 09:15*
+
+聯邦法院批准連鎖快餐店 KFC 涉及 2,880 萬元的集體訴訟和解協議，案件涉及員工未獲應有的有薪 10 分鐘休息時間。究竟澳洲勞工法例如何保障員工的休息權益？今集【創業搵食GUIDE】詳細講解。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【鮮味十足】香草鮮茄海鮮盛宴
 
 *2026-12-20 07:00*
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 *2026-12-08 13:44*
 
 全球武裝衝突增加及國防開支上升，全球最大型軍火製造商的總收入創下歷史新高。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 高息加劇3%壓力測試重擔 按揭人士困「房貸監獄」
-
-*2026-12-08 13:06*
-
-信用評分滿分仍遭銀行拒批？基準利率維持在 18 年高位，澳洲按揭壓力測試規定是否需要重新檢討，備受關注。 #sbsaudiopodcast #sbscantonese #cantonese

@@ -1,3 +1,23 @@
+### Advocates say partners staying on maternity wards overnight 'necessary, needed'
+
+*2026-12-19 22:32｜Grace Atta*
+
+Mothers giving birth in public hospitals are regularly denied the option of having their partner or support person stay overnight, with hospitals citing their visiting hours policy. But some are questioning if that's best practice.
+
+標籤：Women's Health、Health Policy、Public Health
+
+
+---
+### US to sell nearly $US7 billion worth of weapons to Israel
+
+*2026-12-19 22:16*
+
+The Trump administration approves $US7.7 billion in arms sales to four countries including Israel and the UAE, despite congressional objections.
+
+標籤：World Politics、Unrest, Conflict and War
+
+
+---
 ### Queensland council hit by scammers as caller impersonates IT help staff
 
 *2026-12-19 22:01｜Owen Jacques*
@@ -225,23 +245,3 @@ New documents shed light on the costs associated with Australia's opaque offshor
 Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.
 
 標籤：Science and Technology、Food and Beverage Processing Industry、Animals、Livestock Farming
-
-
----
-### Preparing for emergencies when a cyber attack can clear a supermarket shelf
-
-*2026-12-19 18:00｜Jeremy Story Carter*
-
-As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.
-
-標籤：Cyber Security、Disaster Preparedness、Supermarkets、Cyber Crime、Fires、Climate Change
-
-
----
-### The developer built apartments, but the people have made a village
-
-*2026-12-19 18:00｜Margaret Burin, Teresa Tan, Ashley Kyd, and Cristen Tilley*
-
-While social isolation is on the rise, neighbours in this apartment complex have created a village.
-
-標籤：Mental Wellbeing、Community Organisations

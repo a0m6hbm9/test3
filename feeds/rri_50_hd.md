@@ -4,6 +4,8 @@
 
 据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/eveniment-promovare-ciie-iuliu-stocklosa.jpg" alt="罗首都工商会推介中国提供的商机"></div><p align="center"><em>罗首都工商会推介中国提供的商机</em></p>
+
 Serban Toader (谢芦宾) , 30.05.2023, 17:29
 
 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆、上海的国家会展中心、罗马尼亚出口理事会、中国-罗马尼亚国际贸易经济促进会（AFPICE）以及布加勒斯特工商会联合举办的，并且获得了中国银行（布加勒斯特 – 中东欧分行）的支持。
@@ -37,6 +39,8 @@ România Internațional
 *2020-01-23 10:33｜România Internațional*
 
 罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/img-6529.jpg" alt="春节快乐！"></div><p align="center"><em>春节快乐！</em></p>
 
 România Internațional
 
@@ -98,6 +102,8 @@ Su Yan (苏燕) , 20.12.2019, 13:44
 
 中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg" alt="中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展"></div>
+
 Su Yan (苏燕) , 28.11.2019, 10:59
 
 中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展
@@ -119,6 +125,8 @@ Su Yan (苏燕) , 28.11.2019, 10:59
 *2019-11-14 10:42｜Serban Toader (谢芦宾)*
 
 亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg" alt="2019年11月14日：罗中关系，历史一瞥（第十部）"></div><p align="center"><em>2019年11月14日：罗中关系，历史一瞥（第十部）</em></p>
 
 Serban Toader (谢芦宾) , 14.11.2019, 12:42
 
@@ -167,6 +175,8 @@ Milescu在离开了中国以后写了3本书：《西伯利亚路线》、《国
 *2019-11-09 09:22｜Su Yan (苏燕)*
 
 各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/su.jpg" alt="《汉字之美》来到罗马尼亚"></div><p align="center"><em>《汉字之美》来到罗马尼亚</em></p>
 
 Su Yan (苏燕) , 09.11.2019, 11:22
 
@@ -230,6 +240,8 @@ ASTRA电影节是1993年成立的，以民族学纪录片为主题。目前为�
 
 很高兴有机会于10月9日在罗马尼亚中部的布拉索夫市《特兰西瓦尼亚》大学聆听中东欧研究中心主任丁超教授的讲演。感谢丁超老师为促进罗马尼亚和中国两国人民的友谊作出的贡献！
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ding-chao.jpg" alt="丁超教授在《特兰西瓦尼亚》大学礼堂发表了演讲"></div>
+
 
 ---
 ### 中国艺术家参加《艺术漫游》
@@ -237,6 +249,8 @@ ASTRA电影节是1993年成立的，以民族学纪录片为主题。目前为�
 *2019-09-28 10:31｜Serban Toader (谢芦宾)*
 
 27日星期五晚间题为《艺术漫游》的年度艺术展览会在罗马尼亚首都布加勒斯特拉开了帷幕。来自中国的包括近30名艺术家的代表团以当代艺术作品参加此次展览会，其标题为《中国制造》。中华人民共和国驻罗马尼亚大使姜瑜、《艺术漫游》创始人兼经理Ioana Ciocan以及罗马尼亚文化部、《布加勒斯特中国文化中心》、《罗马尼亚文化中心》的代表出席了开幕式。
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/art-safari-2019.png" alt="中国艺术家参加《艺术漫游》"></div><p align="center"><em>中国艺术家参加《艺术漫游》</em></p>
 
 Serban Toader (谢芦宾) , 28.09.2019, 13:31
 
@@ -276,6 +290,8 @@ Su Yan (苏燕) , 21.09.2019, 11:00
 
 今年 10月份罗马尼亚与中国庆祝建交 70周年。罗马尼亚国际广播电台的汉语编辑部也庆贺成立 20周年，我们是 1999年10月1日成立的。
 
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg" alt="罗中关系"></div><p align="center"><em>罗中关系</em></p>
+
 Serban Toader (谢芦宾) , 19.09.2019, 13:19
 
 罗马尼亚华侨华人社团为庆祝新中国成立及中-罗建交70周年发表了以罗马尼亚古老建筑跟风光为主题的一套明信片，共包括10张。
@@ -291,6 +307,8 @@ Serban Toader (谢芦宾) , 19.09.2019, 13:19
 *2019-09-16 08:40｜Serban Toader (谢芦宾)*
 
 亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg" alt="罗中关系，历史一瞥（第二部)"></div><p align="center"><em>罗中关系，历史一瞥（第二部)</em></p>
 
 Serban Toader (谢芦宾) , 16.09.2019, 11:40
 
@@ -327,6 +345,8 @@ Serban Toader (谢芦宾) , 16.09.2019, 11:40
 *2019-09-07 14:00｜Serban Toader (谢芦宾)*
 
 《欧洲时报》驻罗马尼亚办事处9月7日（周六）于罗首都布加勒斯特成立。中华人民共和国驻我国大使姜瑜女士出席了揭牌仪式活动及座谈会。
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg" alt="最新新闻："></div><p align="center"><em>最新新闻：</em></p>
 
 参加揭牌仪式人士还包括《欧洲时报》文化媒体集团张晓贝总裁、《欧洲时报》中东欧分社王敢总经理、《欧洲时报》驻罗马尼亚办事处代表曾旭东先生以及旅罗华侨华人社团负责人、中资华企、布大孔院中方院长李立教授、罗马尼亚华文媒体等。（谢芦宾报道）
 

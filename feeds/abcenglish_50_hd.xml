@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T22:01:02+00:00</updated>
+  <updated>2026-12-19T22:32:27+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,34 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/maternity-care-public-hospitals-overnight-family-support-plea/107489434</id>
+    <title>Advocates say partners staying on maternity wards overnight 'necessary, needed'</title>
+    <updated>2026-12-19T22:32:27+00:00</updated>
+    <author>
+      <name>Grace Atta</name>
+    </author>
+    <content type="html"><![CDATA[<p>Mothers giving birth in public hospitals are regularly denied the option of having their partner or support person stay overnight, with hospitals citing their visiting hours policy. But some are questioning if that's best practice.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/maternity-care-public-hospitals-overnight-family-support-plea/107489434"/>
+    <summary>Mothers giving birth in public hospitals are regularly denied the option of having their partner or support person stay overnight, with hospitals citing their visiting hours policy. But some are questioning if that's best practice.</summary>
+    <category term="Women's Health"/>
+    <category term="Health Policy"/>
+    <category term="Public Health"/>
+    <published>2026-12-19T22:32:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944</id>
+    <title>US to sell nearly $US7 billion worth of weapons to Israel</title>
+    <updated>2026-12-19T22:16:42+00:00</updated>
+    <content type="html"><![CDATA[<p>The Trump administration approves $US7.7 billion in arms sales to four countries including Israel and the UAE, despite congressional objections.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944"/>
+    <summary>The Trump administration approves $US7.7 billion in arms sales to four countries including Israel and the UAE, despite congressional objections.</summary>
+    <category term="World Politics"/>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-19T22:16:42+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/sunshine-coast-council-cyber-vishing-scam/107519864</id>
     <title>Queensland council hit by scammers as caller impersonates IT help staff</title>
@@ -340,40 +368,6 @@
     <category term="Food and Beverage Processing Industry"/>
     <category term="Animals"/>
     <category term="Livestock Farming"/>
-    <published>2026-12-19T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258</id>
-    <title>Preparing for emergencies when a cyber attack can clear a supermarket shelf</title>
-    <updated>2026-12-19T18:00:00+00:00</updated>
-    <author>
-      <name>Jeremy Story Carter</name>
-    </author>
-    <content type="html"><![CDATA[<p>As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258"/>
-    <summary>As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.</summary>
-    <category term="Cyber Security"/>
-    <category term="Disaster Preparedness"/>
-    <category term="Supermarkets"/>
-    <category term="Cyber Crime"/>
-    <category term="Fires"/>
-    <category term="Climate Change"/>
-    <published>2026-12-19T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778</id>
-    <title>The developer built apartments, but the people have made a village</title>
-    <updated>2026-12-19T18:00:00+00:00</updated>
-    <author>
-      <name>Margaret Burin, Teresa Tan, Ashley Kyd, and Cristen Tilley</name>
-    </author>
-    <content type="html"><![CDATA[<p>While social isolation is on the rise, neighbours in this apartment complex have created a village.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778"/>
-    <summary>While social isolation is on the rise, neighbours in this apartment complex have created a village.</summary>
-    <category term="Mental Wellbeing"/>
-    <category term="Community Organisations"/>
     <published>2026-12-19T18:00:00+00:00</published>
   </entry>
 </feed>

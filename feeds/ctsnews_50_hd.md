@@ -132,7 +132,7 @@ FRANCE24記者說：「它們起初用於偵察但也可用於攻擊，只要把
 
 為了防堵亂象，明年雪管處也將加派人力，在登山口山屋及營地加強查核，畢竟山屋名額有限，別為了賞櫻，占著床位卻不登山，犧牲其他山友的登山權益。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113817.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113817.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113816.jpg&q=75"></div>
 
@@ -168,7 +168,7 @@ FRANCE24記者說：「它們起初用於偵察但也可用於攻擊，只要把
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113815.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113814.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113814.jpg&q=75"></div>
 
 標籤：查緝、認養、天竺鼠、移工
 
@@ -200,7 +200,7 @@ FRANCE24記者說：「它們起初用於偵察但也可用於攻擊，只要把
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9f%2F14%2F03%2F65%2F9f140365d7aca445234b4419b61730de.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F57%2F19%2F07%2F085719077f889a1b60efc2ed47606ff1.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F57%2F19%2F07%2F085719077f889a1b60efc2ed47606ff1.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd5%2F53%2Fc7%2F79%2Fd553c7795644077a6aa8bbb272bb704d.webp&q=75"></div>
 
@@ -234,9 +234,9 @@ FRANCE24記者說：「它們起初用於偵察但也可用於攻擊，只要把
 
 輝達晶片走私風波愈擴愈大，台廠如果以身試法想圖謀暴利，恐怕只會踩上紅線得不償失。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113814.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113814.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113813.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113813.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113812.jpg&q=75"></div>
 
@@ -268,7 +268,7 @@ FRANCE24記者說：「它們起初用於偵察但也可用於攻擊，只要把
 
 新團隊即將走馬上任，未來4年府會生態，帶來什麼新氣象？外界高度關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111485.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111485.jpg&q=75"></div>
 
 標籤：周榆修、李四川、副市長、小內閣、藍白合
 
@@ -292,7 +292,7 @@ FRANCE24記者說：「它們起初用於偵察但也可用於攻擊，只要把
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113812.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113810.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113810.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113811.jpg&q=75"></div>
 
@@ -368,7 +368,7 @@ FRANCE24記者說：「它們起初用於偵察但也可用於攻擊，只要把
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113804.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113802.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113802.jpg&q=75"></div>
 
 標籤：玩家、嘉年華、無人機、炫技
 
@@ -422,11 +422,11 @@ FRANCE24記者說：「它們起初用於偵察但也可用於攻擊，只要把
 
 浪漫花景吸引大批人潮，里長提醒民眾，拍照時注意音量，別伸手觸碰攀折花朵，同時要注意別站在車道擋住車輛通行，開心拍照之餘更要注意安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe4%2F76%2F59%2F07%2Fe47659079bb5776c82b906b2b17a9e7a.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe4%2F76%2F59%2F07%2Fe47659079bb5776c82b906b2b17a9e7a.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611023096551.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2F42%2F9a%2F67%2F56429a67a469d5c515ef49c59bf068b6.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2F42%2F9a%2F67%2F56429a67a469d5c515ef49c59bf068b6.webp&q=75"></div>
 
 標籤：景點、台中、民眾、庭院、打卡、洋紅風鈴木
 
@@ -438,7 +438,7 @@ FRANCE24記者說：「它們起初用於偵察但也可用於攻擊，只要把
 
 台南1/6起停水38小時！影響逾22萬戶 停水時間、範圍一次看
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/fc/3d/9c/ef/fc3d9cef751b4acc39857d74345c90ce.webp" alt="(圖/台南市政府 提供)"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F3d%2F9c%2Fef%2Ffc3d9cef751b4acc39857d74345c90ce.webp&q=75" alt="(圖/台南市政府 提供)"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
 
 台水公司為配合辦理「南化淨水場導水管小水力發電設備建置」之原水線銜接封鈑拆除工程。將自116年1月6日(星期三)上午9時起至116年1月7日(星期四)下午23時止，停水施工38小時，本次停水影響區域計17行政區，市府經濟發展局呼籲請用戶提前儲水備用，並請第六區管理處儘速完工復水，以降低民眾用水的影響。
 
@@ -484,17 +484,67 @@ FRANCE24記者說：「它們起初用於偵察但也可用於攻擊，只要把
 
 提醒民眾於停水期間，記得關閉電動抽水機電源，慎防火警。當恢復供水時，初期送水可能較混濁，請用戶暫勿取用俟水清後再進水。另籲請民眾，節約用水，不要倒掉多餘的儲水，可沖廁所等使用，珍惜水源，並於水公司正常供水後，注意儲水容器是否仍有積水，以免孳生登革熱病媒蚊。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/e9/94/0a/ed/e9940aede37c8275f372b38beee13740.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe9%2F94%2F0a%2Fed%2Fe9940aede37c8275f372b38beee13740.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/17/55/b4/be/1755b4bed667c7ba414cf82d5b53d01a.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2F55%2Fb4%2Fbe%2F1755b4bed667c7ba414cf82d5b53d01a.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/2c/8c/6a/11/2c8c6a115017262cc8c8004fffb87ad3.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2F8c%2F6a%2F11%2F2c8c6a115017262cc8c8004fffb87ad3.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1d/cd/7d/bc/1dcd7dbc5c39ad201fdf8b1e87164643.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2Fcd%2F7d%2Fbc%2F1dcd7dbc5c39ad201fdf8b1e87164643.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1c/83/13/7e/1c83137e6a5421eb2a206b4bfe679ebc.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F83%2F13%2F7e%2F1c83137e6a5421eb2a206b4bfe679ebc.webp&q=75"></div>
 
 標籤：自來水、台南、停水、台水
+
+
+---
+### 《女俠俱樂部》王彩樺聽戲班傳奇入迷 陳亞蘭揭「關公月」身分：就是我媽媽！ - 娛樂
+
+*2026-12-18 14:49｜華視新聞網*
+
+童年偷夾一塊肉捨不得吞 《女俠俱樂部》陳亞蘭憶戲班苦日子紅鼻頭
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F39%2F2b%2F9a%2F02%2F392b9a0258d277c82006607518246c1d.webp&q=75" alt="《女俠俱樂部》王彩樺聽戲班傳奇入迷 陳亞蘭揭「關公月」身分：就是我媽媽！"></div><p align="center"><em>《女俠俱樂部》王彩樺聽戲班傳奇入迷 陳亞蘭揭「關公月」身分：就是我媽媽！</em></p>
+
+「去年一起吃飯、看戲的奶奶，今年怎麼沒有來？」陳亞蘭每年舉辦公益圍爐，總會向社工問起熟悉的面孔，卻有時等來長輩已離世的消息，讓她格外不捨。身兼社團法人臺北市歌仔戲推廣協會理事長及台灣優質生命協會副理事長的陳亞蘭，今（ 18 ）日帶著《女俠俱樂部》郭子乾、王彩樺、白雲、莊凱勛及 Dora 謝雨芝，一同出席由陳亞蘭歌仔戲團主辦、台灣優質生命協會協辦的「歡喜大圍爐暨媒體餐敘記者會」，陪伴 260 位長者「吃飯配歌仔戲」。對她而言，每年圍爐最珍貴的，就是還能與長輩再見一面、一起吃頓飯。
+
+陳亞蘭（右3）揪《女俠俱樂部》五星學徒陪260位長者歡喜大圍爐，左起莊凱勛、白雲、郭子乾、王彩樺、Dora謝雨芝。（圖片提供：尊鵬國際股份有限公司）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F96%2Fa2%2Fe7%2F56%2F96a2e7561de47ab0a20c91cf0c6dd636.webp&q=75" alt="陳亞蘭（右3）揪《女俠俱樂部》五星學徒陪260位長者歡喜大圍爐，左起莊凱勛、白雲、郭子乾、王彩樺、Dora謝雨芝。（圖片提供：尊鵬國際股份有限公司）"></div>
+
+其中，曾是歌仔戲野台花旦的來春阿嬤，讓陳亞蘭至今難忘。兩人透過公益節目《笑臉攏底家》結識，當陳亞蘭唱起〈身騎白馬〉，阿嬤隨即接唱，熟悉的唱腔與身段，讓她彷彿又回到當年站上戲台的時光。後來陳亞蘭邀請阿嬤參加公益辦桌，沒想到約兩個月後，阿嬤便離開人世，那次一起看戲、對唱的畫面，也成了珍貴回憶。另一位她曾親自登門探訪、邀來辦桌的陳奶奶，則因疫情打亂隔年相聚的約定，之後在疫情期間離世，再也沒能赴約。一次次來不及再見的遺憾，也讓陳亞蘭更堅持，要把握還能相聚的時候，好好陪伴長輩。
+
+陳亞蘭自 2019 年發起歌仔戲公益辦桌，希望邀請獨居及弱勢長輩走出家門，有人陪著吃頓飯、看齣戲，重溫「吃飯配歌仔戲」的熱鬧時光，也因此與許多長輩結下緣分。共同投入這份關懷的台灣優質生命協會，長期照顧超過 255 位獨居及弱勢長輩，透過到宅訪視、生活物資、經濟補助及多元照顧服務，協助長輩度過生活難關。除了基本生活需求，協會也重視長輩的情感支持與社會參與，藉由公益活動讓他們走出家門、認識朋友，讓平日可能只有一個人吃飯的長輩，多一些與人相聚、談天說笑的機會。
+
+《女俠俱樂部》王彩樺出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7c%2F8f%2F68%2F65%2F7c8f686547d88fdcb9a194ab1d534caf.webp&q=75" alt="《女俠俱樂部》王彩樺出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司）"></div>
+
+從惦記每年圍爐的長輩，到珍惜與母親相處的時光，陳亞蘭也將在《女俠俱樂部》本週第三集中，與母親吳水月罕見同框。節目中，她帶著王彩樺回顧歌仔戲歷史，談起歌仔戲也曾走進電影院賣票演出的年代，並分享一位女前輩的學戲故事：當年妹妹先被送進戲班，因為捨不得妹妹經常哭泣，她決定跟著加入，後來經常扮演包公、關公等花臉角色，被大家稱為「關公月」。王彩樺正聽得津津有味，陳亞蘭才揭曉，這位「阿月阿姨」，就是自己的母親！如今吳水月雖受失智症與青光眼影響，眼睛幾乎看不見，卻仍記得當年唱戲的歌詞。那些陪著她走過戲班歲月的唱詞，至今仍能唱出口，也讓王彩樺在探訪時眼泛淚光。
+
+談起童年，陳亞蘭也憶起父母忙於戲班，將她與哥哥寄養在鄰家的日子。她不確定是否因寄養費不足，記憶中兄妹倆從未吃過肉，直到有一次她忍不住偷偷夾了一塊，「我第一次做過偷竊的行為，就是偷夾了一塊肉，才知道原來肉的味道這麼香。」捨不得吞下的她，就這樣將肉含在嘴裡反覆嚼，後來玩累了，在樓梯口睡著，醒來才發現，那塊捨不得吃完的肉竟然還留在口中。一塊肉，道盡兒時生活的匱乏，也牽動她對父母奔忙歲月的回憶。王彩樺探訪阿月阿姨時眼泛淚光，陳亞蘭說起往事，也忍不住紅了鼻頭，讓這趟尋訪歌仔戲歷史的旅程，多了一份對家人與上一代藝人的理解與不捨。
+
+《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb2%2F7b%2F26%2F7c%2Fb27b267ca969b8e956c38421635766dc.webp&q=75" alt="《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司"></div>
+
+陳亞蘭今受訪透露，母親今年已 88 歲，卻仍以為自己 82 或 85 歲，有時才隔幾分鐘，就又問她：「妳什麼時候回來的？」但只要提起歌仔戲，媽媽就特別開心，當年演過的唱詞至今仍能朗朗上口。王彩樺也感動分享，阿月阿姨會拿出以前的照片，介紹自己演過哪些角色，「她的活力跟動力都是來自歌仔戲，看得出來亞蘭姐的熱情是傳承自媽媽。」陳亞蘭表示，母親因視力不佳、擔心跌倒，生活已無法自理，目前由家人及外籍看護共同照顧，幸好有哥哥、嫂嫂與孫子陪伴。她也分享家中運用長照系統的到府看診、體能訓練及喘息服務等照顧資源，讓長輩獲得協助，也讓照顧者有機會休息，直言：「真的很幸運。」
+
+《女俠俱樂部》開播後，連楊麗花也加入追節目行列！陳亞蘭透露，楊麗花特別交代「每一集都要看」，她也已陪恩師看了兩集。被問到楊麗花如何評價，她笑說恩師標準太高，「沒有說出很嚴重的話，就表示過關了！」言談間透露面對師父驗收，自己同樣不敢掉以輕心。陳亞蘭表示，製作節目的初衷，是讓更多人看見台語、歌仔戲文化及民間藝術家，沒想到也吸引許多年輕觀眾，留言直呼「原來歌仔戲可以這麼潮」。尤其看她嚴格指導郭子乾、白雲，意外成為年輕人追看的樂趣，也讓她看見傳統戲曲接近不同世代的新可能。
+
+《女俠俱樂部》除了溫暖的母女故事，本週也將迎來黃西田女兒黃露瑤加入，體驗成為歌仔戲練習生，與陳亞蘭、王彩樺、白雲一同挑戰極限擺盪與高空垂降！歌仔戲舞台上不乏吊鋼絲、飛躍等橋段，楊麗花也曾為演出親自吊上高空，邊打邊唱，展現深厚功力。這回換明星學徒親自面對高度考驗，從戲台走向半空中，究竟誰能跨出那一步、誰又會先放聲尖叫？《女俠俱樂部》每週六晚間 8 點於華視播出。
+
+《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F47%2F84%2Ffd%2Fc0%2F4784fdc0b83e71414e6fcb431eb2d398.webp&q=75" alt="《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff5%2Ff6%2F00%2Fa1%2Ff5f600a14c14519dd8b872e2505e1fb4.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F14%2F9f%2F94%2F92%2F149f94920c8c25a0ab2423e96b3d7638.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F9a%2F40%2Fb8%2Fc69a40b8042150c3c89fb35699c5f6a3.webp&q=75"></div>
+
+標籤：王彩樺、白雲、郭子乾、陳亞蘭、莊凱勛、女俠俱樂部、謝雨芝
 
 
 ---
@@ -512,39 +562,11 @@ FRANCE24記者說：「它們起初用於偵察但也可用於攻擊，只要把
 
 不過農業局也提醒民眾不要自行捕捉，如果發現綠鬣蜥，可以撥打1999專線通報，會有專業團隊前往現場。其實過去綠鬣蜥大多出現在農田一帶，如今連高雄市區都能看到牠們的身影，甚至出現在人來人往的人行道旁，出沒範圍越來越廣，也讓外來種入侵的防治問題，再度受到關注。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612103110661.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612103110661.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611123100197.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611123100197.jpg&q=75"></div>
 
 標籤：綠鬣蜥、人行道、農業局、水溝蓋
-
-
----
-### 涉人頭輸入7.44萬劑快篩　高金案再開庭傳陳政宗 - 政治
-
-*2026-12-18 18:20｜華視新聞網*
-
-涉人頭輸入7.44萬劑快篩 高金案再開庭傳陳政宗
-
-立委高金素梅、台東縣議員等人，涉嫌在疫情期間，利用人頭以個人自用名義，輸入7萬4400劑中國製快篩，再由團隊統籌發放，涉嫌違反醫療器材管理法，遭北檢起訴。北院今(18)日下午再開準備程序，陳政宗方希望能增加報關行資料作為證據，並提出傳喚已經潛逃出境的高金素梅辦公室主任張俊傑，出庭作證。
-
-記者VS.台東縣議員陳政宗說：「持續保持認罪嗎，謝謝。」黑色口罩棒球帽，手上還夾著外套，台東縣議員陳政宗走出法院，面對媒體一路追問，持續往外走。記者VS.台東縣議員陳政宗說：「因為今天是準備庭，所以還是要等後續，一切審理再說，謝謝。」
-
-簡單回應等待後續審理，陳政宗曾是高金素梅的國會助理，也曾與她聯手參選立委，如今兩人因為涉嫌，非法輸入中國製快篩，同樣遭到起訴。立委(無)高金素梅說：「今天這一批是送給你們的，接下來還有需求的話，我們在場的大家都會幫忙你們。」
-
-手持小蜜蜂對著台下喊話，高金素梅2022年疫情期間，創立「人間有情社會有愛」平台，廣邀各界募捐快篩試劑，卻被檢方查出，疑似授權辦公室主任張俊傑，指示陳政宗等人蒐集人頭名單，以個人名義，輸入7萬多件中國製快篩，涉嫌違反醫療器材管理法。
-
-記者VS.台東縣議員陳政宗說：「跟委員那邊，你們有討論過相關的案情嗎，(沒有)。」北院18日再開準備程序，釐清快篩輸入過程，這次庭上，除了陳政宗的律師，希望增加報關行資料，作為證據內容，也提出下次開庭，要傳喚張俊傑作證，但這名被檢方認定的核心人物，早已潛逃出境。
-
-張俊傑破壞電子手環逃逸，遭到法院發布通緝，而陳政宗先前在偵查階段認罪，高金素梅則否認犯行，如今關鍵人物張俊傑仍在逃，快篩輸入過程中的分工及責任，是否真的違法有待法院進一步釐清。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094482.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/82/af/45/f0/82af45f0792c8ee8457805cbde92409b.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113801.jpg"></div>
-
-標籤：高金素梅、開庭、起訴、違法、陳政宗
 
 
 ---
@@ -660,7 +682,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113832.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113817.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113817.jpg&q=75"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -890,15 +912,15 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 中國宣布10項對台措施 柯志恩：盼走得長遠
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -920,7 +942,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113734.jpg&q=75"></div>
 

@@ -198,6 +198,22 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
+### Match of the Day
+
+*2026-12-19 23:37*
+
+Five games from the Premier League, including high-flying Hull’s trip to Manchester City.
+
+
+---
+### Pochettino was once his 'protection', now Arteta is the benchmark
+
+*2026-12-19 22:30*
+
+Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?
+
+
+---
 ### Two-goal Gakpo offers Liverpool timely reminder of quality
 
 *2026-12-19 21:58*

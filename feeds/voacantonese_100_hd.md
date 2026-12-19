@@ -1092,7 +1092,7 @@ by 美國之音
 
 *2025-03-12 16:04｜魏之*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260413015721im_/https:/gdb.voanews.com/093e0000-0a00-0242-9699-08da1332356a_w250_r1_s.jpg?w=1200&quality=75" alt="北京的中國商務部大樓。 (2019年1月9日）"></div><p align="center"><em>北京的中國商務部大樓。 (2019年1月9日）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260413015721im_%2Fhttps%3A%2Fgdb.voanews.com%2F093e0000-0a00-0242-9699-08da1332356a_w250_r1_s.jpg&q=75" alt="北京的中國商務部大樓。 (2019年1月9日）"></div><p align="center"><em>北京的中國商務部大樓。 (2019年1月9日）</em></p>
 
 在美國總統唐納德·特朗普(Donald Trump)3月4日宣布對中國商品徵收10%的額外關稅當天，中國宣布禁止進口美國的醫療設備製造商因美納(Illumina)的基因測序儀。此前，它已被北京列入“不可靠實體”清單。美國相關專家認為，除了報復美國對中國實施的關稅外，中國此舉是為了保護中國生技公司，以加速該產業的成長。
 
@@ -1584,7 +1584,7 @@ _(美國之音記者李逸華對本篇報導亦有貢獻。)_
 
 *2025-03-14 09:54｜美國之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251210005439im_/https:/gdb.voanews.com/6914beaa-7531-4d80-af24-818445725097_cx0_cy5_cw84_w250_r1_s.png?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251210005439im_%2Fhttps%3A%2Fgdb.voanews.com%2F6914beaa-7531-4d80-af24-818445725097_cx0_cy5_cw84_w250_r1_s.png&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251210005439im_/https:/gdb.voanews.com/6914beaa-7531-4d80-af24-818445725097_w250_r1.png?w=1200&quality=75" alt="特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談"></div><p align="center"><em>特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談</em></p>
 

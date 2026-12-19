@@ -1,3 +1,19 @@
+### https://fb.watch/LCEyiEmz0n/?fs=e
+
+*2026-12-19 22:14｜Cofacts 真的假的（社群查核資料）*
+
+https://fb.watch/LCEyiEmz0n/?fs=e
+
+
+---
+### https://share.google/Uh7aZfBO5SEZUg5JQ
+
+*2026-12-19 22:13｜Cofacts 真的假的（社群查核資料）*
+
+https://share.google/Uh7aZfBO5SEZUg5JQ
+
+
+---
 ### https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_c…
 
 *2026-12-19 22:04｜Cofacts 真的假的（社群查核資料）*
@@ -771,19 +787,3 @@ Apple官方通知⚠️
 若此交易非您本人操作，您的登入憑證恐有遭竊風險，請儘速與 Apple 技術服務人員取得聯繫。
 
 Apple 客戶服務 LINE ID : @309vvvrw
-
-
----
-### https://youtu.be/bAmQn3W7eLg?si=h2E-CRzfqsn1lHCf
-
-*2026-12-19 06:20｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/bAmQn3W7eLg?si=h2E-CRzfqsn1lHCf
-
-
----
-### https://youtube.com/shorts/ElaLkG0zZlY?si=ZbcarbaU5uLlaAx8
-
-*2026-12-19 06:18｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/ElaLkG0zZlY?si=ZbcarbaU5uLlaAx8

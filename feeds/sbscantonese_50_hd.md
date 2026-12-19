@@ -1,3 +1,11 @@
+### 【創業搵食GUIDE】十分鐘休息值三千萬？從一連鎖快餐店集體訴訟看勞工權益
+
+*2026-12-20 09:15*
+
+聯邦法院批准連鎖快餐店 KFC 涉及 2,880 萬元的集體訴訟和解協議，案件涉及員工未獲應有的有薪 10 分鐘休息時間。究竟澳洲勞工法例如何保障員工的休息權益？今集【創業搵食GUIDE】詳細講解。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【鮮味十足】香草鮮茄海鮮盛宴
 
 *2026-12-20 07:00*
@@ -387,11 +395,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-14 18:22*
 
 雪梨一名 80 多歲華裔長者，近日接到電話，當事人稱對方聲音與認識、曾協助申請家居養老服務的工作人員一樣，要求她代買禮品卡 (Gift Card)，並提供卡背面密碼 (PIN)，結果被騙去 2,000 元。警方懷疑，近期發生多宗禮品卡騙案，是以華人社區為目標。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【邦迪恐襲一周年】港人親歷者：聽到聲響仍「嚇一嚇」 感治安轉差
-
-*2026-12-14 17:19*
-
-雪梨邦迪海灘恐襲一周年，有案發時曾身在現場的港人，分享這一年來的感受。 #sbsaudiopodcast #sbscantonese #cantonese

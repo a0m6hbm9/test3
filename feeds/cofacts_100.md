@@ -1,3 +1,19 @@
+### https://fb.watch/LCEyiEmz0n/?fs=e
+
+*2026-12-19 22:14｜Cofacts 真的假的（社群查核資料）*
+
+https://fb.watch/LCEyiEmz0n/?fs=e
+
+
+---
+### https://share.google/Uh7aZfBO5SEZUg5JQ
+
+*2026-12-19 22:13｜Cofacts 真的假的（社群查核資料）*
+
+https://share.google/Uh7aZfBO5SEZUg5JQ
+
+
+---
 ### https://health.gvm.com.tw/article/122387?utm_source=line&utm_medium=social&utm_c…
 
 *2026-12-19 22:04｜Cofacts 真的假的（社群查核資料）*
@@ -1309,19 +1325,3 @@ https://youtube.com/shorts/FnpmtNmNCaQ?is=P47nNkACu0I7b8DN
 *2026-12-18 15:46｜Cofacts 真的假的（社群查核資料）*
 
 https://www.storm.mg/lifestyle/11192013?utm_source=threads&utm_medium=stormmedia_post&utm_campaign=261218
-
-
----
-### https://youtu.be/fZ2p8zACv2A
-
-*2026-12-18 15:26｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/fZ2p8zACv2A
-
-
----
-### https://torffa.com.tw/products/16077636821501222612571755
-
-*2026-12-18 15:22｜Cofacts 真的假的（社群查核資料）*
-
-https://torffa.com.tw/products/16077636821501222612571755
