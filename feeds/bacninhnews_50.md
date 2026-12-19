@@ -682,7 +682,7 @@
 
 （北宁报网）2027年，北宁市提出经济增长10.5%—11%、全市国家财政收入达105万亿越盾以上以及着力推进战略基础设施工程建设等目标。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt.jpg&q=75"></div>
 
 2026年，北宁省的工业产值将位居全国第二。
 
@@ -712,9 +712,9 @@
 
 会议结束后，北宁市人民委员会及各级各部门须立即将各项决议细化为具体行动方案和工作计划，确保责任人明确、任务明确、责任明确、进度明确、结果明确。要集中力量破解发展瓶颈，畅通资源配置渠道，创新经济增长模式，充分发挥科技、创新和数字化转型的作用，推动私营经济、高科技工业和绿色工业发展，坚定实现两位数增长目标。同时，要将经济发展与改善人民生活质量、保障社会民生和促进可持续发展紧密结合起来。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/ct2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/tang-qua.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Ftang-qua.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/hon-26-nghin-nguon-dien-mat-troi-mai-nha-da-dua-vao-van-hanh.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -962,7 +962,7 @@
 
 （北宁报网）当前北宁市在城市、工业和人口规模方面发展迅速，因此对环保的要求随之越来越高。由此，经济增长与污染控制、生活环境改善并重是一项重要任务，加以面向建设绿色、文明、宜居城市的目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/xh-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
 随着工业区、产业集群规模扩大和成市化，本市的废弃物量日益增加。根据农业与环境厅2026年度报告，本市每个月生活垃圾量约为61780吨，其收运处置率达96.4%。一般工业废物、危险废物和医疗废物的收运处置率达100%。正在运营的全部工业区都设有污水集中处理设施；99.63%的生产经营单位达到环境标准。
 
@@ -1086,7 +1086,7 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct.jpg&q=75"></div>
 
@@ -1130,7 +1130,7 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：发挥侨胞作用、传播国家软实力
 

@@ -1,10 +1,40 @@
 ### 圖輯｜又到聖誕
 
-*2026-12-19 17:13｜集誌社記者*
+*2026-12-19 17:13*
 
-精準騙案．豐澤｜苦主失逾八萬元 親述騙徒五部曲 稱退款要求「資金認證」引過數
+又到聖誕，又到聖誕⋯⋯普天同慶的聖誕節，聖誕老人偷偷爬入學校、鹿車「闖進」文化中心、外星人「佔領」了聖誕樹、街舖的聖誕裝飾熱賣，冬日的街頭，可有感受到聖誕氣氛？
 
-標籤：圖輯、聖誕節
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9501-20261218yik-YIK_9400_3-1024x654.jpeg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9502-20261218yik-YIK_9456_2-1024x684.jpeg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9504-20261215yik-YIK_8808_2-1024x666.jpeg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9505-20261214yik-YIK_8348_2-1024x695.jpeg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9503-20261215yik-YIK_8640_2-1024x684.jpeg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9506-20261214yik-YIK_8035_2-1024x695.jpeg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9507-20261214yik-YIK_8057_2-1024x714.jpeg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9508-20261214yik-YIK_8381_2-1024x683.jpeg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9509-20261214yik-YIK_8410_2-1024x708.jpeg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9510-20261215yik-YIK_8672_2-1024x683.jpeg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9511-20261215yik-YIK_8749_2-1024x681.jpeg" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9512-20261215yik-YIK_8820_2-1024x701.jpeg" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9513-20261218yik-YIK_9240_2-1024x687.jpeg" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9514-20261218yik-YIK_9331_2-1024x695.jpeg" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9515-20261218yik-YIK_9472_2-1024x683.jpeg" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 
 ---
@@ -108,7 +138,7 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261218192406im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261218192406im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：精準騙案
 

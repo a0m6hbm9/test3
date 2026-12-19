@@ -68,6 +68,10 @@ Saturday, 19 December 2026
 
 同一规则60公斤级比赛中，马克西姆·卡扎库获胜，他先后战胜格鲁吉亚选手塔哈马兹·加萨诺夫和摩尔多瓦选手阿尔图尔·萨图罗维奇。低踢规则60公斤级比赛中，维克托·涅奇泰洛夺冠：半决赛中白俄罗斯选手战胜罗马尼亚选手安德烈·巴龙，金牌战中击败亚美尼亚选手格里戈尔·达维江。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797701072_50406_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797699675_50405_medium.jpg&q=75"></div>
+
 卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
 
 卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
@@ -294,7 +298,9 @@ Saturday, 19 December 2026
 
 黛安娜·潘琴科补充说：“完全可以理解，事情不可能这样。有人也想欺骗白俄罗斯，但白俄罗斯没有上当。对我来说，白俄罗斯就是那个我们未曾拥有、却被我们自己从自己手中夺走的乌克兰。我不推卸自己或任何人的责任。”
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797697430_50403_medium.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797699675_50405_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797684090_50395_medium.jpg&q=75"></div>
 
 卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
 
@@ -404,9 +410,9 @@ Saturday, 19 December 2026
 
 这位校长指出，全白俄罗斯人民大会的决定为整个五年规划确定了明确方向。她总结说：“学校的任务不仅是传授知识，而是帮助每个孩子自觉选择自己的道路，并自信地为故乡城市和国家建设未来。”
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797690572_50398_medium.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797701072_50406_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797684090_50395_medium.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797684090_50395_medium.jpg&q=75"></div>
 
 卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
 
@@ -511,6 +517,8 @@ Saturday, 19 December 2026
 德米特里·巴拉巴称咨文是国家生活中最重要的事件。这位中央理事会主席强调：“我们听到了如何行动。我们绝不会辜负我们的总统。”
 
 他还单独谈到与技术发展相关的挑战：“我们每天都将面临新威胁。但我希望我们的国家安全体系能够迅速轻松地适应它们，我们将尽一切努力及时介入，绝不漏掉任何问题，始终把握脉搏。希望我们一切顺利。”德米特里·巴拉巴总结道。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797684090_50395_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797683957_50394_medium.jpg&q=75"></div>
 
@@ -622,6 +630,8 @@ Saturday, 19 December 2026
 
 亚历山大肿瘤学和医学放射学科学实践中心科研副主任还特别指出，需要更新放射治疗设备。他强调，现代设备不仅需要共和国级肿瘤中心，也需要州级和跨区医疗机构。谢尔盖·克拉斯内表示希望：“这是今天非常尖锐的问题。我认为近期将会解决，放射治疗的等待时间将会缩短。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797684090_50395_medium.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797683957_50394_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797683639_50392_medium.jpg&q=75"></div>
@@ -730,7 +740,7 @@ Saturday, 19 December 2026
 
 双方讨论了白俄罗斯与格鲁吉亚关系的现状，并就两国在多边平台协调互动交换了意见。
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797690145_50397_medium.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797690145_50397_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797675503_50386_medium.jpg&q=75"></div>
 
@@ -740,7 +750,7 @@ Saturday, 19 December 2026
 
 俄外交部：俄罗斯密切关注全白俄罗斯人民大会的决定
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797591982_50359_medium.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797591982_50359_medium.jpg&q=75"></div>
 
 白俄罗斯与俄罗斯在明斯克举行外交部间人权问题磋商
 
@@ -898,9 +908,9 @@ noindex /noindex /noindex
 
 
 ---
-### 哪些国家可以代表欧洲参加谈判？政治学家提出推测
+### 白俄罗斯与亚美尼亚副外长通电话讨论欧安组织框架内互动
 
-*2026-12-19 18:49*
+*2026-12-19 18:00*
 
 Saturday, 19 December 2026
 
@@ -960,15 +970,29 @@ Saturday, 19 December 2026
 
 西韦茨：白俄罗斯在国际关系方面完全遵守自己的义务
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797691076_50399_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797690145_50397_big.jpg&q=75"></div>
 
-白通社明斯克12月19日电 白通社报道。政治学家彼得·彼得罗夫斯基在白通社“主题”项目中推测了哪些国家可以代表欧洲参加乌克兰冲突谈判。
+双方讨论了地区局势以及在欧洲安全与合作组织框架内的互动。
 
-彼得·彼得罗夫斯基列举了芬兰和挪威，这两个国家的领导人相比法国或德国同行推行更具建设性的政策。他表示：“芬兰总统和挪威首相并不是什么亲俄派，但他们选择了务实的立场。芬兰和挪威都不希望扩大本国预算缺口，也不想像德国人、法国人、波兰人那样借债打仗。”
+白通社明斯克12月19日电 白通社从白俄罗斯外交部获悉。应亚美尼亚方面提议，12月19日白俄罗斯外交部副部长伊戈尔·谢克列塔与亚美尼亚外交部副部长罗伯特·阿比索戈莫尼扬通电话。
 
-彼得·彼得罗夫斯基强调：“在我看来，从欧洲方面看，以斯堪的纳维亚国家为代表的这一方是合乎逻辑的。他们不是俄罗斯的支持者，但至少是逻辑和务实的支持者。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797696468_50402_medium.jpg&q=75"></div>
 
-他还注意到芬兰总统亚历山大·斯图布和挪威首相约纳斯·加尔·斯特勒与俄罗斯总统弗拉基米尔·普京通电话在欧洲引起的矛盾反应。这位政治学家指出：“我们看到欧洲一片混乱和动摇，一些国家说自己是主要的，其他所有国家都应当安静坐着，不要采取任何行动。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797675503_50386_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797617873_50375_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797601402_50367_medium.jpg&q=75"></div>
+
+俄外交部：俄罗斯密切关注全白俄罗斯人民大会的决定
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797591982_50359_medium.jpg&q=75"></div>
+
+白俄罗斯与俄罗斯在明斯克举行外交部间人权问题磋商
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797586618_50345_medium.jpg&q=75"></div>
+
+雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
 
 卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
 
@@ -996,27 +1020,17 @@ noindex /noindex /noindex
 
 全白俄罗斯人民大会选举七名最高法院新法官
 
-雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
-
 卢卡申科：白俄罗斯不需要战争，但对方在激化局势
 
 卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
 
 
 ---
-### 全白俄罗斯人民大会代表：青年希望在白俄罗斯工作、发展并建设自己的未来
+### 来自新格鲁多克的全白俄罗斯人民大会代表：这座城市具备成为白俄罗斯地图上亮点的所有条件
 
-*2026-12-19 18:28*
+*2026-12-19 17:30*
 
 Saturday, 19 December 2026
-
-能源系统应当超前运行：代表谈现代化改造与基础设施发展
-
-乌克兰人开始明白什么？潘琴科谈“天堂花园”的期望落空
-
-现代学校不能脱离劳动力市场孤立发展：校长谈全白俄罗斯人民大会与人才培养
-
-克拉斯内：预防和早期诊断应成为医疗卫生发展的主要方向
 
 白俄罗斯与格鲁吉亚讨论双边关系及多边平台互动
 
@@ -1066,15 +1080,33 @@ Saturday, 19 December 2026
 
 西韦茨：白俄罗斯在国际关系方面完全遵守自己的义务
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797690572_50398_big.jpg&q=75"></div>
+国家银行：人们既对白俄罗斯卢布汇率有信心，也对国家政策整体有信心
 
-白通社明斯克12月19日电 白通社报道。青年应当看到在白俄罗斯实现职业和个人发展的前景，而全白俄罗斯人民大会代表的任务是推动创造这样的条件。明斯克公民社会全白俄罗斯人民大会代表玛丽娜·格里采娃向白通社记者作出上述表示。
+从关爱家庭到强劲经济：“维佳济”员工认为国家发展中最重要的是什么
 
-据她介绍，总统咨文是备受期待的事件，不仅白俄罗斯人，外国受众也在关注。让她特别感兴趣的话题包括外交政策形势和令年轻一代关切的问题。玛丽娜·格里采娃表示："作为在职青年的代表，我经常听到年轻人和同事的问题与诉求。所有人都确实关心地缘政治局势。国家元首明确表示，一切都在掌控之中，不必担心：我们将应对所有挑战和威胁。"
+莫吉廖夫州行政区划自2027年起变更：德里宾区将扩大
 
-她还指出，咨文中提到了青年在社交网络上积极讨论的话题。特别是，对她而言，提到保护动物和对虐待动物追责很重要。这位代表表示："听到国家元首关于保护动物的信息对我来说非常重要。甚至这个话题，甚至那只引起广泛社会反响的狗的情况，都在关注范围内。这说明咨文不仅要反映全球性问题，也要反映涉及我们'小兄弟'的问题。"
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797684090_50395_big.jpg&q=75"></div>
 
-谈到总统关于白俄罗斯人应当自己建设天堂的论点，玛丽娜·格里采娃强调：国家的未来取决于每个人的日常劳动及其对待工作的态度。她强调："我们今天在自己的工作岗位上如何工作，如何把国家元首的主要信息传达给在职青年，就决定了我们的国家会是什么样。对我们全白俄罗斯人民大会代表来说，最重要的任务是让青年愿意在自己的国家工作、发展、组建家庭并在这里看到自己的未来。我们正在为此尽一切努力。"
+白通社格罗德诺12月19日电 白通社记者报道，第七届全白俄罗斯人民大会代表、新格鲁多克区人民代表苏维埃主席斯韦特兰娜·科罗利科向白通社记者表示，历史名城新格鲁多克具备成为全国有吸引力旅游目的地的所有可能性。
+
+斯韦特兰娜·科罗利科说：“白俄罗斯总理在发言中将‘城堡环’列为旅游发展优先地区之一，新格鲁多克与米尔和涅斯维日一同入选。这意味着我们面临的任务是重点有效发展新格鲁多克地区旅游潜力。我们的历史土地具备一切条件。今天已有数千游客和来宾前来参观著名城堡、拉夫里舍夫修道院、柳布恰及其城堡和教堂。”
+
+新格鲁多克城堡前景广阔。据区苏维埃主席介绍，在修复后的幸存塔楼希托夫卡中，正准备开设常设博物馆展览，讲述城市历史并展示在城堡山上发现的文物。而今天，通过现代技术可以看到城堡昔日的全貌。得益于在州公民倡议竞赛中获胜的“穿越世纪的目光”项目，在密茨凯维奇丘，即城市最高点，安装了固定双筒望远镜，在城堡山上安装了专用三维面板，可以将城堡失去的部分虚拟叠加到现存部分上，完整再现其原貌。
+
+斯韦特兰娜·科罗利科解释说：“我们不仅想吸引客人，还想让他们留在新格鲁多克地区，为此正在建设新酒店、完善基础设施。今年‘城堡旁’酒店迎来首批住客，酒店内还开设了咖啡馆。不久的将来，带会议厅的大型酒店将开始运营。该地区有19家农业生态庄园，其服务也有需求。最有趣的庄园之一在晓尔瑟，以赫列普托维奇庄园闻名，那里开设了小博物馆。”
+
+柳布恰城堡潜力也在增长，该城堡在同名慈善基金会支持下修复。拉夫里舍夫男子修道院吸引朝圣者和普通客人，该修道院以14世纪手抄福音书闻名，福音书在修道院800周年时更新。游览路线包括参观新格鲁多克和弗谢柳布的古老教堂，那里有管风琴音乐，并举办教堂面包烘焙大师班。
+
+斯韦特兰娜·科罗利科强调：“新格鲁多克不仅是历史城市，也是宜居城市，为此做了很多。道路网定期更新，这对居民和所有来客都很重要。目前正在维修门诊部和医院楼舍，已建成放置磁共振设备的场所，设备将在区中心运行。我们具备使新格鲁多克成为白俄罗斯地图上亮点的所有条件，我们将尽一切努力完成既定任务。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797683957_50394_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797683639_50392_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797683459_50391_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797681723_50390_medium.jpg&q=75"></div>
 
 卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
 
@@ -1184,6 +1216,10 @@ Saturday, 19 December 2026
 
 例如，第558航空修理厂正在掌握轻型多用途飞机生产。“伊瓦采维奇木材”公司将建设新厂以扩大刨花板产量。巴拉诺维奇棉纺联合企业织布厂正在现代化改造。加工工业还有一系列项目在实施，包括科布林黄油奶酪厂、卢尼涅茨乳品厂和普鲁扎内乳品联合企业。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797701072_50406_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797699675_50405_medium.jpg&q=75"></div>
+
 卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
 
 卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
@@ -1290,15 +1326,127 @@ Saturday, 19 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797703958_50407_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797696086_50401_medium.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797696086_50401_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797692219_50400_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797684241_50396_medium.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797684241_50396_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1797660229_50379_medium.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797660229_50379_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797613262_50372_medium.jpg&q=75"></div>
+
+卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
+
+卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
+
+白俄罗斯如何开启五年周期？图尔钦总结2026年并列举主要数据
+
+全白俄罗斯人民大会首次选举中央选举委员会主席和委员
+
+noindex /noindex /noindex
+
+卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
+
+白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
+
+卢卡申科要求不要将资金“死锁”在黄金外汇储备中
+
+卢卡申科承诺研究明斯克及更多地区的住房价格问题
+
+白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
+
+分析人士：2027年对新德里的高层访问可为白俄罗斯与印度关系注入动力
+
+卢卡申科谈全白俄罗斯人民大会议程：有经济就会有国防和社会发展
+
+全白俄罗斯人民大会选举七名最高法院新法官
+
+雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
+
+卢卡申科：白俄罗斯不需要战争，但对方在激化局势
+
+卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
+
+
+---
+### “强大的国家始于热心人”：布列斯特大学生谈全白俄罗斯人民大会与青年在国家生活中的作用
+
+*2026-12-19 16:01*
+
+Saturday, 19 December 2026
+
+能源系统应当超前运行：代表谈现代化改造与基础设施发展
+
+乌克兰人开始明白什么？潘琴科谈“天堂花园”的期望落空
+
+现代学校不能脱离劳动力市场孤立发展：校长谈全白俄罗斯人民大会与人才培养
+
+克拉斯内：预防和早期诊断应成为医疗卫生发展的主要方向
+
+白俄罗斯与格鲁吉亚讨论双边关系及多边平台互动
+
+经济分析师：工业投资是居民收入增长的关键
+
+哪些国家可以代表欧洲参加谈判？政治学家提出推测
+
+全白俄罗斯人民大会代表：青年希望在白俄罗斯工作、发展并建设自己的未来
+
+白俄罗斯与亚美尼亚副外长通电话讨论欧安组织框架内互动
+
+来自新格鲁多克的全白俄罗斯人民大会代表：这座城市具备成为白俄罗斯地图上亮点的所有条件
+
+发达原料基地与现代化改造：布列斯特州增加工业生产
+
+工业与农工综合体：白俄罗斯与乌兹别克斯坦讨论协作前景
+
+“强大的国家始于热心人”：布列斯特大学生谈全白俄罗斯人民大会与青年在国家生活中的作用
+
+分析人士：五年政府规划切实可行，已考虑外部挑战
+
+穆拉韦伊科谈维捷布斯克州社会领域和农工综合体的发展
+
+善举的吸引中心：潘琴科谈白俄罗斯在大规模战俘交换中的作用
+
+总统冰球队赢得共和国冰球联盟新赛季第二场比赛
+
+索拉在乌法俄罗斯冬季两项杯分站追逐赛中获得第三名
+
+伊帕托夫：白俄罗斯有意与拉美和加勒比议会更加系统化合作
+
+扎斯拉夫尔博物馆保护区馆长：10世纪古遗址与当代民间绘画博物馆构成独特吸引力
+
+意大利音乐与中国现代艺术：明斯克歌剧论坛将呈现哪些演出
+
+全白俄罗斯人民大会代表：白俄罗斯已具备提升旅游业在GDP中占比的条件
+
+什帕科夫斯基谈战俘交换：落实人道行动，我们促进和平临近
+
+莱夫舒诺夫的进球和助攻帮助“芝加哥”在北美职业冰球联赛比赛中获胜
+
+2027年白俄罗斯再融资利率将是多少？欧亚开发银行分析师给出预测
+
+全白俄罗斯人民大会代表谈防御准备：从列兵到最高军衔军官都应掌握新方法
+
+昆采维奇：人们期待“来自基层”的解决方案，全白俄罗斯人民大会会议正是为满足这一诉求
+
+西韦茨：白俄罗斯在国际关系方面完全遵守自己的义务
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797683639_50392_big.jpg&q=75"></div>
+
+白通社布列斯特12月19日电 白通社记者报道，国家的未来取决于每个公民的责任感、劳动意愿和为共同事业作贡献的准备。青年在其中发挥特殊作用，他们将落实既定计划。以普希金命名的布列斯特国立大学法律系四年级学生德米特里·米哈利琴科观看第七届全白俄罗斯人民大会第三次会议后向白通社记者表达了这一看法。
+
+这位年轻人说：“全白俄罗斯人民大会是我国最重要的社会政治事件，会上确定国家发展的战略方针。重要的是任何计划和倡议都要用具体行动来证实。从发言中我们看到已经做了什么。全白俄罗斯人民大会通过的决定不仅改变整个国家的生活，也改变个别城市和村庄的生活。”
+
+据他所说，没有公民本身的积极参与就不可能实现既定目标。德米特里·米哈利琴科强调：“我认为国家的未来取决于我们每个人的责任感。只有团结一致、共同努力，我们才能实现所有既定目标。我相信，强大的国家始于热心人，他们愿意为国家利益工作，在国际舞台上捍卫国家利益。”
+
+据他所说，正在为青年创造条件发挥主动性、参与社会政治生活并影响国家未来。这位大学生指出：“我们看到全白俄罗斯人民大会代表中也有学生。会议期间指出旅游业在发展，外国游客流在增长。这表明我国有尚待开发的潜力。青年在这里正发挥关键作用，因为未来议程要由他们来形成。”
+
+他认为，评价所通过决定成效的主要指标应是改善人民生活条件。这位年轻人总结说：“体面的工资、住房、优质医疗、教育、居民点环境整治，人们正是应根据这些指标来评价工作。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797701072_50406_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797699675_50405_medium.jpg&q=75"></div>
 
 卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
 

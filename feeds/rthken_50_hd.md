@@ -1,3 +1,43 @@
+### Israel gets US$7bn weapons ahead of new Congress
+
+*2026-12-20 06:13*
+
+added by RTHK
+
+Israel gets US$7bn weapons ahead of new Congress
+
+2026-12-20 HKT 06:13
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882150_1_20261219162654.jpg&q=75" alt="Heavily-armed Israeli soldiers nab a Palestinian man during a West Bank raid. File photo: Reuters"></div>
+
+Heavily-armed Israeli soldiers nab a Palestinian man during a West Bank raid. File photo: Reuters
+
+The Trump administration moved to advance nearly US$7 billion in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times has reported, citing State Department documents. A spokesman for the department said the administration had moved ahead with notifying Congress of 13 arms sales cases, totaling US$7.775 billion, to four countries. "These sales, which were fully consulted with Congress, deliver important self-defence capabilities for key security partners worldwide and benefit our defence industrial base," the spokesman said in an email, without providing details about the proposed transfers. US senator Jeanne Shaheen, the ranking Democrat on the senate foreign relations committee, said in a statement: "I condemn the State Department's decision to disregard the concerns I have raised and to send US$6 billion in offensive weapons to Israel." US President Donald Trump is expected to meet Israel's new prime minister, Gadi Eisenkot, in Florida next week. The Times reported that the State Department formally notified Congress of the proposed transfers, including tens of thousands of heavy bombs and equipment used in airstrikes, citing the documents. The department also bypassed congressional approval to push through arms sales to the United Arab Emirates, El Salvador and Georgia, the newspaper said, citing a document and a US official. Shaheen called the decision "premature" and urged the administration to "immediately reverse course". "Waiting until the end of this Congress to blow through the longstanding holds that I have placed on these sales is the antithesis of transparency and a wholesale disregard for the critical role Congress plays in ensuring arms sales benefit the national security of the United States," she said. US public support for Israel has fallen, particularly among Democrats but also among Trump's fellow Republicans, over Israel's conduct in the war in Gaza and over the unpopular war Trump launched alongside Israel's then-prime minister, Benjamin Netanyahu, this year against Iran. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
+### US pushing for AI takeover of some air-traffic roles
+
+*2026-12-20 06:06*
+
+added by RTHK
+
+US pushing for AI takeover of some air-traffic roles
+
+2026-12-20 HKT 06:06
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882156_1_20261219172323.jpg&q=75" alt="A passenger airline jet on a landing approach for LaGuardia Airport in New York. File photo: Reuters"></div>
+
+A passenger airline jet on a landing approach for LaGuardia Airport in New York. File photo: Reuters
+
+US Federal Aviation Administration (FAA) officials are pushing for artificial intelligence to take over some duties performed by human air traffic controllers, according to a New York Times report. FAA administrator Bryan Bedford is spearheading the effort, which is in the early stages, the Times said, citing officials and an account of a recent meeting. There is no clear timeline for implementation, it added. According to the report, Chris Wilbanks, the deputy chief of the FAA's air traffic division, said last month that the agency intends to begin allowing AI to "direct aircraft at high altitudes," with human supervisors taking over "in emergencies or other unforeseen circumstances". The FAA has already begun using AI-powered systems including the Strategic Management of Airspace, Routes and Trajectories (Smart) and Flow Management Data and Services (FMDS) platforms. Smart, which was deployed nationwide on November 10, is an AI programme that provides rerouting recommendations to controllers to avoid weather and scheduling-related delays. The technology has raised safety concerns. "The use of artificial intelligence within Smart has rightfully raised serious questions about its reliability and safety benefits, particularly on its potential to interfere with decision-making by experienced air traffic controllers or to hallucinate safety-critical information," Democratic lawmakers said in a statement released by the House Committee on Transportation and Infrastructure in October. The FAA came under scrutiny in November following a nationwide ground stop that left hundreds of thousands of passengers in limbo and disrupted travel worldwide. The ground stop was blamed on a botched replacement of old copper wire communication lines, raising concerns about the country's ageing infrastructure. (AFP)
+
+Edited by Tony Sabine
+
+
+---
 ### Despite parts delays, carnival will open as scheduled
 
 *2026-12-19 22:21*
@@ -951,47 +991,5 @@ India mine blast death toll rises to 36
 Anxious relatives have been camped outside the Chinakuri Colliery near Asansol, in West Bengal, since Sunday. Photo: Reuters
 
 The death toll from a coal mine explosion in eastern India rose to 36 on Thursday, authorities said, as hope faded for the other miners still feared trapped. The blast struck late on Sunday at the Chinakuri mine in West Bengal state after a build-up of toxic methane gas, trapping 58 workers deep underground. State-run Eastern Coalfields Limited, the Coal India subsidiary which owns the mine near the industrial city of Asansol, said three more bodies had been found by the rescue teams. "Toll reaches 36. Efforts are underway to recover the bodies and bring them to the surface," it said in a statement posted on social media. Earlier in the day rescuers found 15 bodies, a day after 18 others were pulled from the mine. Rescuers, including army personnel, have battled extreme heat and poisonous gases in a desperate search for the missing miners. "Five members of the rescue team had to be hospitalised due to the effects of the chemicals, which is why their safety remains our absolute priority," coal minister G Kishan Reddy told reporters. Distraught relatives have camped outside the mine since Sunday, awaiting news of their loved ones. Some were taken to a government hospital on Thursday to provide DNA samples to match with the recovered bodies. Eastern Coalfields Limited said efforts were underway to restore ventilation along underground passages. With hope fading of finding any survivors, criticism mounted from several quarters, including labour unions. The New Trade Union Initiative argued that handing over the operations of a state-owned mine to a private player had diluted safety standards. The union said the change amounted to "the withdrawal of the state from its duty to protect workers' lives," it said in a statement. Some survivors have accused Coal India of ignoring safety warnings and reports of gas building up inside the mine. State Chief Minister Suvendu Adhikari announced a monetary compensation of 9.7 million Indian rupees (HK$823,000) for the victims' families, after meeting some of them in Asansol. Rahul Gandhi, leader of the opposition Congress party, called for an investigation into the accident, recalling the deaths of 176 workers at the same mine in 1958. "Coal India and the government must conduct an impartial investigation, establish accountability, and put robust measures in place for gas monitoring, emergency evacuation, and worker safety," he said on social media. Two officials with the private mine operator were detained on negligence charges earlier this week and a third suspect was arrested on Thursday, a senior state police official, Partha Roy, said. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### UK PM sets out plan to abolish House of Lords
-
-*2026-12-18 07:15*
-
-added by RTHK
-
-UK PM sets out plan to abolish House of Lords
-
-2026-12-18 HKT 07:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881957_2_20261218071544.jpg&q=75" alt="UK Prime Minister Andy Burnham is proposing to abolish Parliament's unelected upper chamber and replace it with an elected senate. File photo: Reuters"></div>
-
-UK Prime Minister Andy Burnham is proposing to abolish Parliament's unelected upper chamber and replace it with an elected senate. File photo: Reuters
-
-Jamie Clarke reports
-
-British Prime Minister Andy Burnham said on Thursday he planned to abolish the House of Lords, the unelected upper chamber of parliament which traces its roots back to the Middle Ages, and replace it with an elected senate. In what would be one of the biggest constitutional shakeups in generations, Burnham said he wanted the reformed chamber to represent the regions and four constituent nations of the United Kingdom – England, Scotland, Wales and Northern Ireland – and to be drawn from votes cast at the next parliamentary election. The main opposition Conservative Party accused Burnham of "constitutional vandalism" while the speaker of the House of Lords described the move as akin to sending a "wrecking ball into our constitution". A spokesman for King Charles, Britain's hereditary head of state, said the palace would discuss with the government how the "existing strengths of the Upper Chamber, including in terms of experience and legislative scrutiny, will be safeguarded". The monarch retains the power to summon and dissolve parliament but acts according to constitutional convention, meaning he follows the advice of the prime minister. Burnham unveiled the proposal as part of a wide-ranging 10-year plan for Britain, saying the House of Commons, the lower house, would remain the main law-making body, while the revamped upper chamber would retain its role of scrutinising legislation. "I will not rest until all people and all places are equally represented in our national parliament," Burnham told reporters. Burnham said lawmakers would be elected to the new chamber under a proportional list system. The government will submit legislation for setting up the Senate during this parliament, ahead of the next national election, due by mid-2029. The House of Lords, which has an ornate red and gold chamber in the Palace of Westminster, currently has about 800 members, making it the second-largest legislative body in the world, behind only China's National People's Congress. Most members are currently appointed for life by the prime minister on the advice of political parties or an independent commission. The chamber also includes some Church of England bishops and, until recently, included members of the British aristocracy who held their seats by birthright. According to YouGov polling published in October 2024, about 55 percent of Britons were in favour of an elected upper house. Michael Forsyth, the speaker of the House of Lords, said the plan raised the risk of future gridlock between two elected chambers battling for supremacy. "The House of Lords has always been open to reform, but not reform which sends a wrecking ball into our constitution," Forsyth said. Removing the House of Lords would be like tugging a loose thread in a pullover, said Tony Travers, a politics lecturer at the London School of Economics. Travers said it would raise fundamental questions about Britain's unwritten constitution, including how many lawmakers each of the four nations should have in the upper chamber and how far they could veto government policies. "It will be hard to get (Burnham's plan) through parliament, and it will be a lot of effort for a relatively low-salience political issue," he said. Burnham's governing centre-left Labour Party committed to replacing the House of Lords with an alternative second chamber in its 2024 election manifesto, but his predecessor, Keir Starmer, who served as prime minister from July 2024 to July 2026, had not advanced any proposals on the matter. For decades, various politicians have called for wholesale reform of Britain's upper chamber, describing it as an anachronism, but a lack of consensus on what should replace it has always stalled the plans. The House of Lords traces its origins back to Anglo-Saxon times, when kings consulted a body made up of religious leaders and large landowners. By the 14th century, two distinct Houses of Parliament had emerged. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### US Congress passes Chinese car ban
-
-*2026-12-18 07:04*
-
-added by RTHK
-
-US Congress passes Chinese car ban
-
-2026-12-18 HKT 07:04
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881979_1_20261218070459.jpg&q=75" alt="The legislation effectively bans the importation of Chinese cars to the US until at least 2042. File photo: Reuters"></div>
-
-The legislation effectively bans the importation of Chinese cars to the US until at least 2042. File photo: Reuters
-
-The US House of Representatives overwhelmingly passed legislation on Thursday that would ban Chinese cars from the US market until at least 2042 over national security and job concerns, sending the most significant US auto legislation in decades to President Donald Trump. The legislation approved by the House on a 405-7 vote was unanimously approved by the Senate on Wednesday. It would allow the US Commerce Department to extend the ban indefinitely on national security grounds and could effectively keep Chinese vehicles out of the US market, the world's most profitable place to sell cars, for at least a generation. It would extend the prohibitions to Chinese heavy-duty trucks and buses by 2032. Lawmakers argue Chinese automakers could win a significant share of the US auto market, forcing domestic plant closures and imperilling US national security because the cars collect data from American drivers. Critics say the bill will keep out low-cost, high-quality electric vehicles at a time when US companies are dropping EV models. Trump said in September he would not oppose Chinese automakers building cars in the United States despite widespread opposition from US lawmakers and car companies. The White House did not immediately say if he will sign the bill. Lawmakers cited massive job losses in Europe, where Chinese automakers have gained significant market share, including Ford's announcement it would halt vehicle production at its century-old factory in Germany. The measure has prompted sharp objections from China. A change was made to the threshold where minority ownership by Chinese investors would trigger the law's requirements, clearing the way for its passage. Chinese EVs face roughly 100 percent tariffs in the United States as well. A regulation imposed by former US President Joe Biden's administration in early 2025 effectively banned most Chinese automakers from selling or building passenger vehicles in the US because they could send sensitive driver data to China. (Reuters)
 
 Edited by Cecil Wong

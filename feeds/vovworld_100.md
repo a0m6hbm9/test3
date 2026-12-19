@@ -758,7 +758,7 @@ Thứ năm, 10/12/2026, 14:38
 
 以“和平·友好·合作共促发展”为主题，2026年越南国际防务展不仅展示军事成就，还为各伙伴对话和对接搭建平台。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_tsct_am_anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 33: 2026年越南国际防务展开幕式。"></div><p align="center"><em>Image 33: 2026年越南国际防务展开幕式。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F10.12_tsct_am_anh_1.jpg&q=75" alt="Image 33: 2026年越南国际防务展开幕式。"></div><p align="center"><em>Image 33: 2026年越南国际防务展开幕式。</em></p>
 
 2026年越南国际防务展开幕式。
 
@@ -828,7 +828,7 @@ Thứ năm, 10/12/2026, 18:38
 
 [VOVWORLD] - 越共中央总书记、国家主席苏林同党、国家领导人以及来自44个国家的约80个代表团出席开幕式。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_tin_tieu_diem_anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_tin_tieu_diem_anh_1.jpg&q=75" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
 
 以“和平·友好·合作共促发展”为主题的2026年越南国际防务展12月10日上午在河内嘉林机场开幕。
 
@@ -855,6 +855,36 @@ Thứ năm, 10/12/2026, 18:38
 2026年越南国际防务展是迄今最大规模的防务展。其中，室内展区共2万3500平方米，展示先进国防产品和技术。室外展区2万4600平方米，布置大型军事装备和车辆，介绍已编入越南人民军序列的武器技术装备和越南研发的产品。组委会也首次布置面积约14000平方米的国防、军事游戏体验区。
 
 标签:VOV / VOVWORLD / 2026年 / 越南 / 国际 / 防务展 / 开幕 / 和平 / 友谊 / 合作 / 共同 / 发展 / 防务 / 国防
+
+
+---
+### 越美结束ART协定谈判
+
+*2026-12-15 02:36*
+
+星期二, 15/12/2026, 09:36
+
+[VOVWORLD] - 越美结束ART协定谈判
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_15.12_fms_2_anh_1.jpg" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+
+越南时间12月15日凌晨，越共中央总书记、国家主席苏林与美国总统特朗普共同签署了关于结束《越南—美国对等、公平与平衡贸易协定》（ART）谈判的联合声明。
+
+特朗普在签字仪式上对媒体表示，越南是美国的第七大贸易伙伴，两国经贸关系为两国人民带来巨大利益。该协定具有历史意义和突破性，有助于解决双边贸易关系中的结构性问题，构建更加强劲和可持续的经济伙伴关系。
+
+他说：“今天，经过两国代表近两年的深入谈判，我很高兴地宣布，这项具有突破性的协议将在多个方面作出调整，同时构建更加强劲、更可持续的经济伙伴关系，以及比以往任何时候都更加良好的对越关系。这标志着美越关系翻开新篇章，对于两国而言，这确实是一项黄金标准的贸易协议。这是一项重大协议，也将成为两国之间日益紧密友谊的开端”。
+
+苏林重申，越南将继续为美国企业在越长期投资兴业创造便利条件；同时，与美国密切配合，推动双边贸易关系朝着平衡、和谐、互利的方向发展。
+
+他说：“贸易逆差将不再是双边经贸关系中的重大问题。越美双边贸易平衡可能将在不久的将来实现。就在昨天，本次二十国集团峰会期间，两国企业也签署了价值260亿美元的合同。越南将继续创造最佳条件，成为美国企业成功投资和开展业务的可靠目的地。越南是美国最重要的贸易伙伴之一”。
+
+值此之际，苏林诚挚邀请特朗普总统对越南进行国事访问并出席2027年亚太经合组织领导人非正式会议；同时，邀请美国企业赴越考察并把握投资与商业合作机遇。
+
+标签:VOV / VOVWORLD / 越美 / 结束 / ART / 协定 / 谈判
+
+在线收听 VOV5
+
+1. 陈青敏在岘港市国家级特别遗迹区奠海城上香 2. 苏林参观纪念画家苏玉云的专题陈列空间 3. 越共十四届中央委员会候补委员知识更新培训班开班 4. 2026/12/19 5. 庆和省保护海洋动物免受近海捕鱼活动伤害 6. 岘港港投资4.87亿美元建设莲沼港 7. 广宁力争在2027年第一季度完成海域划拨工作 8. 推动中越关系走实 9. 弘扬抗战精神，释放一切资源，推动国家发展 10. 确保2027年APEC高级别会议周的绝对安全
 
 
 ---
@@ -1024,7 +1054,7 @@ Thứ năm, 10/12/2026, 18:16
 
 [VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12%20tsct%20am%20anh%201.jpg?w=800&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
 
 这是越南自2010年以来第七次受邀出席二十国集团峰会，表明国际社会对越南发展成就、信誉以及日益积极贡献的认可。
 
@@ -1376,7 +1406,7 @@ VOV5、黎辉
 
 越共中央委员会委员、中央宣教部副部长、越南之声广播电台台长杜进士，外交部副部长黎氏秋姮，越南之声广播电台副台长吴明贤，对外部（VOV5）主任傅锦华与对外部获奖作者合影。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq-thong_tin_doi_ngoai_7.png?w=800&ssl=1&quality=1" alt="Image 43"></div><p align="center"><em>Image 43</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-thong_tin_doi_ngoai_7.png&q=75" alt="Image 43"></div><p align="center"><em>Image 43</em></p>
 
 对外部领导和广播类别一等奖及倡议类别鼓励奖获奖作者合影。
 
@@ -1534,7 +1564,7 @@ VOV5、志芳
 
 标签:VOV / VOVWORLD / 谅山 / 感受 / 侬潘斯岭 / 传统 / 服饰 / 精华 / 少数民族
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/van_mieu_3.jpg?w=800&ssl=1&quality=70" alt="Image 32: 文庙—国子监950年：继承越南民族好学传统"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=65" alt="Image 32: 文庙—国子监950年：继承越南民族好学传统"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75" alt="Image 33: 嘉莱省诸登亚火山进入金色花季"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
 
@@ -1768,7 +1798,7 @@ VOV5、志芳
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-07/27.07_chtrinh_dacbiet_11.jpg" alt="Image 30: 在渭川云雾中、岩石间寻找战友"></div><p align="center"><em>Image 30: 在渭川云雾中、岩石间寻找战友</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/15.10_psa_09.jpg?w=800&ssl=1&quality=75" alt="Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式"></div><p align="center"><em>Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10_psa_09.jpg&q=75" alt="Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式"></div><p align="center"><em>Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式</em></p>
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-09/28.9-tsct_am-anh_3.jpg" alt="Image 32: 携手共创民族未来"></div><p align="center"><em>Image 32: 携手共创民族未来</em></p>
 
@@ -1884,7 +1914,7 @@ Thứ năm, 15/10/2026, 16:30
 
 然而，越南拥有超过1700万老年人口，预计到2036年，60岁及以上人口将占总人口的20%以上，这将使越南进入人口老龄化阶段，并对收入、医疗保健和长期护理产生迫切需求。自然灾害、流行病、自动化和劳动力市场波动也带来了新的脆弱性。为了保护民众免受上述风险的影响，国家必须制定正确的政策，并且社会保障体系必须具备预测、应对和及时提供支持的能力。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/15.10-tsct-am-anh2.jpg?w=800&ssl=1&quality=75" alt="Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了"></div><p align="center"><em>Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10-tsct-am-anh2.jpg&q=75" alt="Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了"></div><p align="center"><em>Image 33: 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了</em></p>
 
 西宁省宣平乡加荣村的范氏原居民（32岁）现在有了稳定的工作和收入，负担减轻了
 
@@ -1906,7 +1936,7 @@ Thứ năm, 17/09/2026, 19:15
 
 [VOVWORLD] - 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议，9月17日上午在河内举行。在党领导革命近100年的历程中，许多规律性经验得到总结，成为越南在新发展阶段的宝贵财富。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/17.9-tsct%20am-anh%201.jpg?w=800&ssl=1&quality=75" alt="Image 32: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。"></div><p align="center"><em>Image 32: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F17.9-tsct%2520am-anh%25201.jpg&q=75" alt="Image 32: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。"></div><p align="center"><em>Image 32: 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。</em></p>
 
 越南共产党领导革命100年总结、未来100年国家发展领导方向暨社会主义过渡时期国家建设纲领40年实施总结指导委员会第二次会议举行。苏林总书记、国家主席主持会议并发表讲话。
 
@@ -1974,7 +2004,7 @@ Thứ năm, 22/10/2026, 16:41
 
 更重要的是，规划、土地价格、补偿和安置计划等信息的公开必须与接收和处理公民建议意见的机制相辅相成。当土地相关决策得到清晰解释、贯彻执行并落实问责时，社会共识才能得到加强。国会主席陈青敏强调完善法律草案的重要性，并指出：“土地法必须精心、全面地起草、讨论。鉴于《土地法》关系到整体经济和人民生活，我们必须在本次会议上优先完成并通过《土地法》。”
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/22.10-tsct_am-anh_3.jpg?w=800&ssl=1&quality=75" alt="Image 35: 10月22日的延鸿会场 图自: quochoi.vn"></div><p align="center"><em>Image 35: 10月22日的延鸿会场 图自: quochoi.vn</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F22.10-tsct_am-anh_3.jpg&q=75" alt="Image 35: 10月22日的延鸿会场 图自: quochoi.vn"></div><p align="center"><em>Image 35: 10月22日的延鸿会场 图自: quochoi.vn</em></p>
 
 10月22日的延鸿会场 图自: quochoi.vn
 
@@ -1994,7 +2024,7 @@ Thứ năm, 22/10/2026, 16:41
 
 [VOVWORLD] - 越南共产党第十四届中央委员会第四次全体会议于10月8日在河内闭幕。会议讨论的内容之一，是干部队伍建设以及根本、全面革新干部工作。一切决策，只有由品质、能力、责任感都过硬的干部队伍来执行，才能真正落地见效。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/08.10-tsct-anh1.jpg?w=800&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F08.10-tsct-anh1.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
 
 做好干部工作、重用人才，是党的各项工作一以贯之的方针，而在当前，这一要求比以往任何时候都更加紧迫：要实现宏大的发展目标，就必须有与之相适应的干部队伍；要疏通并用好社会资源，就必须善于发现、使用和重用真正有能力的人。
 
@@ -2036,7 +2066,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/10.09_tsct_am_01_0.jpg?w=800&ssl=1&quality=75" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F10.09_tsct_am_01_0.jpg&q=75" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
 
 在新阶段，问题不在于如何让海外侨胞作出更多贡献，而在于如何让有能力、有意愿贡献的人找到正确的地方、正确的需求，以及足够便利的机制，将其能力转化为国家的价值。中央第23号决议正是一个重要基础，为海外侨胞直接、实质和有效参与国家发展进程提供了机制和便利条件。
 
@@ -2204,7 +2234,7 @@ Thứ năm, 10/09/2026, 14:57
 
 和发兴安工业园区基础设施发展有限公司经理陈建强表示：“我们与兴安省合作发展工业基础设施已有20年，目前已在兴安省建成两个工业园区，并计划开发更多园区。在此过程中，我们始终得到各部门、机构和省政府在项目实施方面给予的支持与合作。”
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/16-22.11-kinh_te-anh_2.jpg?w=800&ssl=1&quality=75" alt="Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目"></div><p align="center"><em>Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F16-22.11-kinh_te-anh_2.jpg&q=75" alt="Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目"></div><p align="center"><em>Image 34: 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目</em></p>
 
 现有的莲河泰工业园已成功吸引了数百个投资、生产和商业项目
 
@@ -2374,7 +2404,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 越南音乐家协会与河内中国文化中心12月8日晚在河内妪姬剧院联合举办“声入人心•唱响中越情”的2026年中文歌曲大赛越南全国总决赛暨颁奖典礼。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/09.12_fms_7.jpg?w=800&ssl=1&quality=75" alt="Image 31: 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。"></div><p align="center"><em>Image 31: 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F09.12_fms_7.jpg&q=75" alt="Image 31: 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。"></div><p align="center"><em>Image 31: 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。</em></p>
 
 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。
 
@@ -2410,7 +2440,7 @@ Thứ năm, 10/09/2026, 14:57
 
 在线收听 VOV5
 
-1. 全国抗战日80周年纪念仪式在河内隆重举行 2. 2026/12/18 3. 越南继续为联合国共同事业作出实质贡献 4. 2027年优先调动充足资源并有效分配资源 5. 越南审查2026年《安全、有序和正常移民全球契约》落实情况 6. 河内举办系列活动纪念全国抗战日80周年 7. 全国抗战日80周年——越南民族捍卫独立、自由意志的象征 8. 沉洞——发出《全国抗战号召书》之地 9. 党和国家领导人在全国抗战日80周年之际缅怀胡志明主席 10. 越南承诺为构建国际贸易法律框架作出负责任贡献
+1. 陈青敏在岘港市国家级特别遗迹区奠海城上香 2. 苏林参观纪念画家苏玉云的专题陈列空间 3. 越共十四届中央委员会候补委员知识更新培训班开班 4. 2026/12/19 5. 庆和省保护海洋动物免受近海捕鱼活动伤害 6. 岘港港投资4.87亿美元建设莲沼港 7. 广宁力争在2027年第一季度完成海域划拨工作 8. 推动中越关系走实 9. 弘扬抗战精神，释放一切资源，推动国家发展 10. 确保2027年APEC高级别会议周的绝对安全
 
 
 ---
@@ -2486,7 +2516,7 @@ Thứ năm, 10/09/2026, 14:57
 
 在线收听 VOV5
 
-1. 全国抗战日80周年纪念仪式在河内隆重举行 2. 2026/12/18 3. 越南继续为联合国共同事业作出实质贡献 4. 2027年优先调动充足资源并有效分配资源 5. 越南审查2026年《安全、有序和正常移民全球契约》落实情况 6. 河内举办系列活动纪念全国抗战日80周年 7. 全国抗战日80周年——越南民族捍卫独立、自由意志的象征 8. 沉洞——发出《全国抗战号召书》之地 9. 党和国家领导人在全国抗战日80周年之际缅怀胡志明主席 10. 越南承诺为构建国际贸易法律框架作出负责任贡献
+1. 陈青敏在岘港市国家级特别遗迹区奠海城上香 2. 苏林参观纪念画家苏玉云的专题陈列空间 3. 越共十四届中央委员会候补委员知识更新培训班开班 4. 2026/12/19 5. 庆和省保护海洋动物免受近海捕鱼活动伤害 6. 岘港港投资4.87亿美元建设莲沼港 7. 广宁力争在2027年第一季度完成海域划拨工作 8. 推动中越关系走实 9. 弘扬抗战精神，释放一切资源，推动国家发展 10. 确保2027年APEC高级别会议周的绝对安全
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T22:32:27+00:00</updated>
+  <updated>2026-12-19T23:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,71 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092</id>
+    <title>When Christmas means spreading love and joy to those who need it most</title>
+    <updated>2026-12-19T23:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>In 2008, Susie and her son Cam organised their first Christmas lunch on the Gold Coast to share love and connection with 200 people who were doing it tough or would otherwise have spent the day alone. This year, they expect 2,000 people to attend what's become an annual festival.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092"/>
+    <summary>In 2008, Susie and her son Cam organised their first Christmas lunch on the Gold Coast to share love and connection with 200 people who were doing it tough or would otherwise have spent the day alone. This year, they expect 2,000 people to attend what's become an annual festival.</summary>
+    <category term="Family and Relationships"/>
+    <category term="Human Interest"/>
+    <published>2026-12-19T23:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/gladstone-boy-hailed-a-hero-for-saving-dad/107516904</id>
+    <title>Eleven-year-old boy hailed a hero after saving dad's life</title>
+    <updated>2026-12-19T22:56:49+00:00</updated>
+    <author>
+      <name>Ava Timms</name>
+    </author>
+    <content type="html"><![CDATA[<p>Brandon Newton's quick thinking and makeshift tourniquet helped save his father's life after a workshop accident severed an artery.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/gladstone-boy-hailed-a-hero-for-saving-dad/107516904"/>
+    <summary>Brandon Newton's quick thinking and makeshift tourniquet helped save his father's life after a workshop accident severed an artery.</summary>
+    <category term="Human Interest"/>
+    <published>2026-12-19T22:56:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/darwin-catholic-church-installs-high-fence-antisocial-behaviour/107516252</id>
+    <title>Fence installed around historic cathedral in Darwin over crime concerns</title>
+    <updated>2026-12-19T22:41:43+00:00</updated>
+    <author>
+      <name>Matt Garrick</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Catholic Diocese of Darwin says it has been forced to install a large fence around its historic CBD cathedral, as the Top End city grapples with ongoing antisocial behaviour.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/darwin-catholic-church-installs-high-fence-antisocial-behaviour/107516252"/>
+    <summary>The Catholic Diocese of Darwin says it has been forced to install a large fence around its historic CBD cathedral, as the Top End city grapples with ongoing antisocial behaviour.</summary>
+    <category term="Churches"/>
+    <category term="Fences"/>
+    <category term="Antisocial Behaviour"/>
+    <category term="Local Government"/>
+    <category term="State and Territory Government"/>
+    <category term="NT CLP"/>
+    <category term="Substance Abuse"/>
+    <category term="Police"/>
+    <category term="Homelessness"/>
+    <published>2026-12-19T22:41:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/ai-toys-could-threaten-childhood-privacy/107513550</id>
+    <title>Experts warn of privacy concerns with AI toys targeted at children</title>
+    <updated>2026-12-19T22:35:21+00:00</updated>
+    <author>
+      <name>Gavin McGrath and Kristofor Lawson</name>
+    </author>
+    <content type="html"><![CDATA[<p>A new wave of AI toys are being marketed ahead of Christmas, raising concerns about the potential for serious invasions of privacy.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/ai-toys-could-threaten-childhood-privacy/107513550"/>
+    <summary>A new wave of AI toys are being marketed ahead of Christmas, raising concerns about the potential for serious invasions of privacy.</summary>
+    <category term="AI"/>
+    <category term="AI Ethics"/>
+    <category term="Retail Industry"/>
+    <category term="Chatbots"/>
+    <published>2026-12-19T22:35:21+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/maternity-care-public-hospitals-overnight-family-support-plea/107489434</id>
     <title>Advocates say partners staying on maternity wards overnight 'necessary, needed'</title>
@@ -307,67 +372,5 @@
     <category term="Human Interest"/>
     <category term="Comedy"/>
     <published>2026-12-19T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354</id>
-    <title>Husband and wife quit their jobs to build the game they wanted to play</title>
-    <updated>2026-12-19T18:30:00+00:00</updated>
-    <author>
-      <name>Francisco Dominguez</name>
-    </author>
-    <content type="html"><![CDATA[<p>New Australian game Loftia was built on naive ambitions and a vibrant social media community.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354"/>
-    <summary>New Australian game Loftia was built on naive ambitions and a vibrant social media community.</summary>
-    <category term="Entertainment"/>
-    <category term="Video Games"/>
-    <published>2026-12-19T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/qld-how-to-spend-christmas-alone/107506756</id>
-    <title>What to do if you are spending Christmas alone</title>
-    <updated>2026-12-19T18:30:00+00:00</updated>
-    <author>
-      <name>Jordan Bissell</name>
-    </author>
-    <content type="html"><![CDATA[<p>The holiday period is often considered a time to spend with family and friends, but if you're spending the holidays solo, here's how you can make the most of it.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/qld-how-to-spend-christmas-alone/107506756"/>
-    <summary>The holiday period is often considered a time to spend with family and friends, but if you're spending the holidays solo, here's how you can make the most of it.</summary>
-    <category term="Christmas"/>
-    <published>2026-12-19T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892</id>
-    <title>Australia spent over $500m on Naoero detention programs in 12 months</title>
-    <updated>2026-12-19T18:00:00+00:00</updated>
-    <author>
-      <name>Ewa Staszewska</name>
-    </author>
-    <content type="html"><![CDATA[<p>New documents shed light on the costs associated with Australia's opaque offshore detention program with Naoero.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892"/>
-    <summary>New documents shed light on the costs associated with Australia's opaque offshore detention program with Naoero.</summary>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <published>2026-12-19T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304</id>
-    <title>Lab-grown meat finds promise and problems with scaling in Asia</title>
-    <updated>2026-12-19T18:00:00+00:00</updated>
-    <author>
-      <name>Mary Tran</name>
-    </author>
-    <content type="html"><![CDATA[<p>Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304"/>
-    <summary>Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.</summary>
-    <category term="Science and Technology"/>
-    <category term="Food and Beverage Processing Industry"/>
-    <category term="Animals"/>
-    <category term="Livestock Farming"/>
-    <published>2026-12-19T18:00:00+00:00</published>
   </entry>
 </feed>

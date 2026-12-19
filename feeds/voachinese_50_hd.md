@@ -568,7 +568,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-12-18 02:12｜利平*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261218150716im_%2Fhttps%3A%2Fgdb.voanews.com%2Fb427c2c8-58f7-4469-ea94-08df5c48ddaa_cx0_cy3_cw0_w250_r1_s.jpg&q=75" alt="美国国务院发言人汤米·皮戈特在国务院接受美国之音记者利平专访。(2026年12月17日)"></div><p align="center"><em>美国国务院发言人汤米·皮戈特在国务院接受美国之音记者利平专访。(2026年12月17日)</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261218150716im_/https:/gdb.voanews.com/b427c2c8-58f7-4469-ea94-08df5c48ddaa_cx0_cy3_cw0_w250_r1_s.jpg?w=1200&quality=75" alt="美国国务院发言人汤米·皮戈特在国务院接受美国之音记者利平专访。(2026年12月17日)"></div><p align="center"><em>美国国务院发言人汤米·皮戈特在国务院接受美国之音记者利平专访。(2026年12月17日)</em></p>
 
 美国国务院向美国之音(VOA)表示，在推进俄乌和谈的同时，特朗普政府正加快推动一套针对乌克兰的欧洲安全框架。
 
@@ -726,7 +726,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-12-17 19:50｜美国之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261218151143im_/https:/gdb.voanews.com/811a3289-6a43-4c8e-aca6-40385a24c052_cx0_cy8_cw0_w250_r1_s.jpg?w=1200&quality=75" alt="美国商务部长霍华德·卢特尼克在华盛顿国会大厦出席参议院银行委员会的听证会。(2026年12月17日)"></div><p align="center"><em>美国商务部长霍华德·卢特尼克在华盛顿国会大厦出席参议院银行委员会的听证会。(2026年12月17日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261218151143im_%2Fhttps%3A%2Fgdb.voanews.com%2F811a3289-6a43-4c8e-aca6-40385a24c052_cx0_cy8_cw0_w250_r1_s.jpg&q=75" alt="美国商务部长霍华德·卢特尼克在华盛顿国会大厦出席参议院银行委员会的听证会。(2026年12月17日)"></div><p align="center"><em>美国商务部长霍华德·卢特尼克在华盛顿国会大厦出席参议院银行委员会的听证会。(2026年12月17日)</em></p>
 
 美国两党参议员星期四(12月17日)质询商务部长霍华德·卢特尼克(Howard Lutnick)，要求他说明商务部如何执行美国的出口管制。此前有指控称，价值数十亿美元的先进超级智能芯片（通常称为人工智能或AI芯片）被非法转运至中国。
 
@@ -867,6 +867,46 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 美国与台湾维持非官方关系。根据1979年通过的《台湾关系法》，美国将向台湾提供使其能够维持足够自卫能力所需的防御性武器和服务。
 
 標籤：国会报道、台湾、每日要闻
+
+
+---
+### 欧盟以TikTok设计具“成瘾性”对其处罚20亿美元
+
+*2026-12-17 18:32*
+
+欧盟星期四(12月17日)对视频应用TikTok处以20.4亿美元罚款，并命令其调整部分监管机构认为会助长社交媒体成瘾的功能，尤其是对儿童和易受影响的成年人群体。处罚是根据欧盟《数字服务法案》(DSA)做出的，金额是此前根据法案所处任何罚款的三倍多。
+
+欧盟委员会在X上帖文说，“今天，我们根据《数字服务法案》对TikTok处以19.1亿欧元的罚款，原因是其忽视了自身令人上瘾的设计对用户福祉造成的有害影响，尤其是对儿童，”“TikTok 现须通过有效措施对其设计做出调整。”
+
+欧盟委员会说，TikTok未能充分评估并应对与无限滚动、自动播放、短视频以及高度个性化的内容推荐相关的风险。
+
+它要求这个平台禁用关键的让人上瘾的功能，引入有效的屏幕使用间歇机制，并防止未成年人在夜间访问这个应用。
+
+欧盟科技事务负责人亨娜·维尔库宁(Henna Virkkunen)在一份声明中说，“我们无法接受社交媒体平台将利润置于福祉之上，今天的决定就证明了这一点，”“TikTok令人上瘾的设计给所有用户带来了严重的健康与福祉风险。这款应用就像一台老虎机，即使未成年人也能每天24小时接触它。”
+
+维尔库宁对记者说，欧洲用户有望在夏季前看到变化。
+
+中国公司字节跳动(ByteDance)旗下的TikTok拒绝接受这一决定，并表示将在欧盟法院提出上诉。
+
+TikTok在一份声明中说，“我们本着诚意进行了沟通，并提出了切实可行的方案以回应对方的关切；然而，他们却选择置之不理，反而基于政治考量而非客观证据做出了相关决定。”
+
+TikTok发言人表示，令人遗憾的是，委员会针对其提出的方案“做出了政治决定，并未进行实质性接触”。
+
+2023年，这家公司为18岁以下用户引入了自动设置的每天60分钟使用时间限制，以及夜间睡眠提醒功能。
+
+欧盟委员会援引数据显示，在使用TikTok的未成年人中，有15%的人每天在该社交媒体平台上超过四个小时；TikTok在欧盟27个成员国共拥有1.89亿用户。
+
+根据欧盟《数字服务法案》项下的指令，TikTok须在2027年5月前提交一份行动计划；否则，它可能面临额外的每日罚款，最高可达其全球日均营业额的5%。
+
+欧洲议会议员金·范·斯帕伦塔克(Kim van Sparrentak)敦促欧盟委员会对美国科技公司采取类似行动。
+
+“我们现在必须采取果断行动。TikTok只是第一步，但我们还必须着手应对Instagram、Facebook和Snapchat等同样令人上瘾的美国平台。”范·斯帕伦塔克并说，“在欧洲，就得按我们的规矩来。”
+
+此次罚款源于2024年2月启动的一项调查。
+
+该法律2023年生效，要求大型平台评估并降低其服务给用户带来的风险，否则将面临最高可达其全球销售额6%的罚款。
+
+这一决定是在国际社会日益努力保护儿童、使其免受社交媒体负面影响的背景下做出的。
 
 
 ---
@@ -1195,6 +1235,20 @@ Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.v
 ### 美国在G20峰会期间推进与印度、越南的贸易协议
 
 *2026-12-15 20:05*
+
+下一页
+
+关闭 上一页 下一页
+
+美国在G20峰会期间推进与印度、越南的贸易协议
+
+* 美国之音
+
+2026年12月16日 04:05
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F84400f2e-998d-47b7-e6f8-08df3f2283ee_cx0_cy8_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 美国总统唐纳德·特朗普与越南国家主席苏林在佛罗里达州多拉尔市的特朗普国家多拉尔度假村（Trump National Doral resort）举行双边签署仪式，期间两人共同展示了一份已签署的文件。（2026年12月14日）"></div><p align="center"><em>Image 9: 美国总统唐纳德·特朗普与越南国家主席苏林在佛罗里达州多拉尔市的特朗普国家多拉尔度假村（Trump National Doral resort）举行双边签署仪式，期间两人共同展示了一份已签署的文件。（2026年12月14日）</em></p>
+
+美国总统唐纳德·特朗普与越南国家主席苏林在佛罗里达州多拉尔市的特朗普国家多拉尔度假村（Trump National Doral resort）举行双边签署仪式，期间两人共同展示了一份已签署的文件。（2026年12月14日）
 
 美国星期一(12月14日)宣布，在与印度和越南的两项重大贸易协定方面取得进展，这些协定的目的是减少贸易壁垒并扩大美国出口。
 
@@ -2339,31 +2393,3 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 无国界记者的 2026年指数 对180个国家和地区作出评估，该报告将挪威列为新闻最自由的国家，这是挪威连续10年高居榜首。
 
 美国被该报告列在第64位。按照第一名为最佳、第180名为最差的排序，俄罗斯的排名为172，中国、朝鲜、厄立特里亚在该指数中垫底，排名分别是178、179和180。
-
-
----
-### 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外
-
-*2026-12-02*
-
-2026年12月3日 10:00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5dee22eb-2335-4e0b-c291-08df3efe370f_tv_w1023_r0.jpg&q=75" alt="Image 7: 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外"></div><p align="center"><em>Image 7: 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外</em></p>
-
-北约各国外长周三在布鲁塞尔开会，讨论如何应对俄罗斯日益加剧的威胁。美国国务卿卢比奥警告，乌克兰战争有蔓延到其它国家的风险，波兰则敦促盟友趁还来得及，摧毁俄罗斯的导弹和无人机。
-
-* 2026年12月19日 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼 * 2026年12月18日 菲律宾副总统萨拉·杜特尔特遭弹劾免职 * 2026年12月16日 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间 * 2026年12月16日 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦 * 2026年12月16日 G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目 * 2026年12月16日 G20峰会落幕 美中能源竞争，谁掌握未来？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75" alt="Image 17: 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼"></div><p align="center"><em>Image 17: 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75" alt="Image 19: 菲律宾副总统萨拉·杜特尔特遭弹劾免职"></div><p align="center"><em>Image 19: 菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75" alt="Image 21: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div><p align="center"><em>Image 21: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 23: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦"></div><p align="center"><em>Image 23: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75" alt="Image 25: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 25: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 27: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 27: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
-
-Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.voachinese.com%2Fa%2Fnato-russia-20261202%2F8230686.html&tw_engaged_ms=2&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797698938666-65289651&tw_session_start=1&twpid=tw.1797698938666.432096065376507685&txn_id=o9g5u&type=javascript&version=2.4.14)Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.voachinese.com%2Fa%2Fnato-russia-20261202%2F8230686.html&tw_engaged_ms=2&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797698938666-65289651&tw_session_start=1&twpid=tw.1797698938666.432096065376507685&txn_id=o9g5u&type=javascript&version=2.4.14)

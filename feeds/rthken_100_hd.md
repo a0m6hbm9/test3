@@ -1,3 +1,43 @@
+### Israel gets US$7bn weapons ahead of new Congress
+
+*2026-12-20 06:13*
+
+added by RTHK
+
+Israel gets US$7bn weapons ahead of new Congress
+
+2026-12-20 HKT 06:13
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882150_1_20261219162654.jpg&q=75" alt="Heavily-armed Israeli soldiers nab a Palestinian man during a West Bank raid. File photo: Reuters"></div>
+
+Heavily-armed Israeli soldiers nab a Palestinian man during a West Bank raid. File photo: Reuters
+
+The Trump administration moved to advance nearly US$7 billion in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times has reported, citing State Department documents. A spokesman for the department said the administration had moved ahead with notifying Congress of 13 arms sales cases, totaling US$7.775 billion, to four countries. "These sales, which were fully consulted with Congress, deliver important self-defence capabilities for key security partners worldwide and benefit our defence industrial base," the spokesman said in an email, without providing details about the proposed transfers. US senator Jeanne Shaheen, the ranking Democrat on the senate foreign relations committee, said in a statement: "I condemn the State Department's decision to disregard the concerns I have raised and to send US$6 billion in offensive weapons to Israel." US President Donald Trump is expected to meet Israel's new prime minister, Gadi Eisenkot, in Florida next week. The Times reported that the State Department formally notified Congress of the proposed transfers, including tens of thousands of heavy bombs and equipment used in airstrikes, citing the documents. The department also bypassed congressional approval to push through arms sales to the United Arab Emirates, El Salvador and Georgia, the newspaper said, citing a document and a US official. Shaheen called the decision "premature" and urged the administration to "immediately reverse course". "Waiting until the end of this Congress to blow through the longstanding holds that I have placed on these sales is the antithesis of transparency and a wholesale disregard for the critical role Congress plays in ensuring arms sales benefit the national security of the United States," she said. US public support for Israel has fallen, particularly among Democrats but also among Trump's fellow Republicans, over Israel's conduct in the war in Gaza and over the unpopular war Trump launched alongside Israel's then-prime minister, Benjamin Netanyahu, this year against Iran. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
+### US pushing for AI takeover of some air-traffic roles
+
+*2026-12-20 06:06*
+
+added by RTHK
+
+US pushing for AI takeover of some air-traffic roles
+
+2026-12-20 HKT 06:06
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882156_1_20261219172323.jpg&q=75" alt="A passenger airline jet on a landing approach for LaGuardia Airport in New York. File photo: Reuters"></div>
+
+A passenger airline jet on a landing approach for LaGuardia Airport in New York. File photo: Reuters
+
+US Federal Aviation Administration (FAA) officials are pushing for artificial intelligence to take over some duties performed by human air traffic controllers, according to a New York Times report. FAA administrator Bryan Bedford is spearheading the effort, which is in the early stages, the Times said, citing officials and an account of a recent meeting. There is no clear timeline for implementation, it added. According to the report, Chris Wilbanks, the deputy chief of the FAA's air traffic division, said last month that the agency intends to begin allowing AI to "direct aircraft at high altitudes," with human supervisors taking over "in emergencies or other unforeseen circumstances". The FAA has already begun using AI-powered systems including the Strategic Management of Airspace, Routes and Trajectories (Smart) and Flow Management Data and Services (FMDS) platforms. Smart, which was deployed nationwide on November 10, is an AI programme that provides rerouting recommendations to controllers to avoid weather and scheduling-related delays. The technology has raised safety concerns. "The use of artificial intelligence within Smart has rightfully raised serious questions about its reliability and safety benefits, particularly on its potential to interfere with decision-making by experienced air traffic controllers or to hallucinate safety-critical information," Democratic lawmakers said in a statement released by the House Committee on Transportation and Infrastructure in October. The FAA came under scrutiny in November following a nationwide ground stop that left hundreds of thousands of passengers in limbo and disrupted travel worldwide. The ground stop was blamed on a botched replacement of old copper wire communication lines, raising concerns about the country's ageing infrastructure. (AFP)
+
+Edited by Tony Sabine
+
+
+---
 ### Despite parts delays, carnival will open as scheduled
 
 *2026-12-19 22:21*
@@ -1935,49 +1975,5 @@ Woolworths online down till 2027 due to hack
 Woolworths says its online service will remain suspended until the new year due to a cyberattack on its systems. Photo: Reuters
 
 A massive cyberattack that exposed personal details of millions of Woolworths customers will force the Australian shopping giant to suspend online services until the new year, the company said on Wednesday. One of Australia's largest supermarket chains, Woolworths shut down its online service this month — just weeks before Christmas — after hackers accessed a database containing 14 million customer records, potentially one of the largest breaches in the nation's history. "We are sorry for the deep frustration this has caused you at a special time of year," Woolworths Group chief executive Amanda Bardwell said in a statement. "These services will return in stages once we know they are safe," Bardwell added. The chain said customers' names, addresses and dates of birth had been accessed, among other data, although credit card information was not affected. The decision to shut down a number of systems, including those tasked with managing distribution, to protect customers is now leading to supply delays. Shelves typically packed with fresh produce were bare at some Woolworths branches in Sydney, with a sign blaming "criminal cyberattacks". The firm said it was "rerouting supplies across states and regions" to keep shelves stocked. "Meeting demand at this time of year is always a challenge and these events have added extra complexity." Cherries, mangoes and strawberries normally destined for Australian Christmas tables have been left unpicked or piling up in warehouses as the impact of the cyberattack cascades down to farmers. Other major firms in the country have also reported massive data breaches in recent days, including hardware giant Bunnings, Australia Post and the National Australia Bank. The Australian government has warned that artificial intelligence is increasing cybersecurity threats. Speaking to journalists in Miami on the sidelines of the G20 summit, Australian Prime Minister Anthony Albanese said that cyberattacks aided by artificial intelligence were a global issue and that guardrails are needed in the wake of multiple hacking attacks. "The cyber attacks that have occurred in Australia... have been replicated around the world," Albanese said. "We're not being singled out here," he said, pointing to the need for "regulation, guardrails" in governing the use of AI. Woolworths controls 38 percent of grocery sales nationally and along with fellow supermarket giant Coles is one of Australia's largest employers. In a filing with the Australian stock exchange on Monday, Woolworths said sales had been hit by approximately Aus$180 million (US$116 million), with Aus$140 million of that impacting its supermarket division, since the hack. It previously posted sales of Aus$71.5 billion for the financial year to June. (AFP)
-
-Edited by Tony Sabine
-
-
----
-### Lawmakers propose superyacht marina at West Kowloon
-
-*2026-12-16 15:17*
-
-added by RTHK
-
-Lawmakers propose superyacht marina at West Kowloon
-
-2026-12-16 HKT 15:17
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881756_1_20261216151721.jpg&q=75" alt="The G19 bloc of lawmakers has proposed building a yacht marina along the Tsim Sha Tsui and West Kowloon waterfront. Photo: RTHK"></div>
-
-The G19 bloc of lawmakers has proposed building a yacht marina along the Tsim Sha Tsui and West Kowloon waterfront. Photo: RTHK
-
-Kenneth Fok speaks to Elvis Yu
-
-The G19 bloc of Legislative Council members, a group comprising independently aligned lawmakers, has proposed converting surplus ferry berths at the China Ferry Terminal into yacht berths. The plan is part of a broader proposal to build a superyacht marina capable of accommodating more than 200 vessels along the Tsim Sha Tsui and West Kowloon waterfront. They estimate the proposed marina could be operational within five years, adding that the site would sit near the West Kowloon Cultural District, where infrastructure work is already underway, to minimise disruption to nearby residents. The bloc said the number of berthing spaces in Hong Kong is insufficient, particularly for superyachts measuring 30 to 120 metres in length. It said while there are around 12,000 licensed yachts in the city, only about 4,300 standard berths are available. While the government has proposed building extra yacht berthing spaces, the bloc said the numbers remain limited and the sites are located in outlying areas. ​The underutilised China Ferry Terminal, the bloc said, is an ideal place to convert into yacht berthing spaces. Lawmaker Lothair Lam, who is also licensed to captain a boat, explained that passenger throughput at the cross-boundary ferry terminal stood at just 840,000 in 2025, marking a 90 percent drop from its peak. He warned that the terminal faces heavy maintenance expenses if it remains restricted to a single function as a ferry terminal. The bloc's convener, Kenneth Fok, said the terminal's existing berthing and customs clearance infrastructure could be converted for yacht use quickly and at minimal cost. “We don't need to invest a lot of money. There are already buildings next to it. There's already a breakwater. There are already customs and immigration and also quarantine facilities and also existing parking spaces. So actually, it makes sense from a financial point of view, it could pick up and go straight away,” he said. The water depth of up to seven metres, he said, could also accommodate superyachts that are more than 100 metres in length. The lawmaker stressed that the entire area around the proposed marina would benefit from the boost in high-end tourism. The bloc also suggested upgrading the Tsim Sha Tsui and West Kowloon waterfront promenades to complement the marina development.
-
-Edited by Tony Sabine
-
-
----
-### Lai Chi Chong emergency alert test on Jan 6
-
-*2026-12-16 13:55*
-
-added by RTHK
-
-Lai Chi Chong emergency alert test on Jan 6
-
-2026-12-16 HKT 13:55
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881746_1_20261216134813.jpg&q=75" alt="Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. Photo: RTHK"></div>
-
-Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. Photo: RTHK
-
-Noel Tai speaks to Hailey Yip
-
-The government will conduct a one-off emergency alert system (EAS) test in the vicinity of Lai Chi Chong in Sai Kung at 1pm on January 6. During the test, people in Lai Chi Chong, Sham Chung, Nam Shan Tung, Tai Mei Tuk and surrounding areas will receive a text message on their mobile phones, accompanied by a 10-second alarm and vibration. The EAS, launched in 2020, allows government departments to disseminate important real-time messages to mobile phone users during emergencies such as extreme weather events, major public safety incidents or large-scale public health emergencies. Noel Tai, assistant secretary of the Security Bureau, said the system was enhanced in February to support alerts on either a territory-wide or regional basis, covering one or more of Hong Kong’s 18 districts. She added that the administrative processing time needed to issue an alert had been shortened from an hour to about 15 minutes. Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. According to Tai, members of the Civil Aid Service, care teams and other relevant personnel have already begun contacting residents and villagers in the area to explain the test in advance, and notices have been posted nearby for potential hikers. “Many countries or places will conduct this type of test for the emergency alert system, or [an] equivalent type of system, and under these circumstances they will conduct it whether on an annual basis or on an irregular basis based on [necessity]," she said. "They will also clearly mention that it is for testing purposes only. So Hong Kong’s practice [for] the coming test is consistent with the practice [seen] worldwide.” Asked whether the test would be regularised, Tai said the government had been conducting ongoing internal tests on a regular basis and would review the results of the upcoming test. "If it is required and we consider there is a necessity, we will definitely consider holding this type of test at another location," she said. "The running of this test for this time is concerned many collaboration in between different departments and also it will cause some effect to the citizens as well." She added that feedback and materials collected from the test, including public response, would be used for future publicity.
 
 Edited by Tony Sabine

@@ -54,49 +54,43 @@ People should recheck their evacuation routes and reassess what they should do i
 
 
 ---
-### Japan is expected to join ICC contact group
+### GSDF member made to agree not to hold organizer liable
 
-*2026-12-19 23:21*
+*2026-12-20 07:58*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94289_E0000293035_L.jpg?w=800&ssl=1&quality=75"></div>
+NHK has learned that a member of Japan's Ground Self-Defense Force who participated in what was described as "private training" and later died was made to agree not to hold the organizer liable for injury and other potential problems.
 
-NHK has learned Japan is expected to join a contact group to be established under the Assembly of States Parties to the Rome Statute of the International Criminal Court. The group aims to facilitate dialogue with the United States.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261220de94465_E0000293167_L.jpg?w=800&ssl=1&quality=75"></div>
 
-Diplomatic sources say Japan and South Korea have been nominated through an informal written procedure to become members representing the Asia-Pacific region.
+Investigative sources said that the organizer made the 25-year-old GSDF second lieutenant submit an agreement to that effect.
 
-Nominations of representatives from other regions are underway. The President of the ICC's Assembly of States Parties is expected to appoint up to 11 members to the group.
+The training was held in September in the mountains of Nagano Prefecture, central Japan.
 
-The ICC's 125 member states agreed to establish the contact group to engage in dialogue with the US at the Assembly of States Parties held earlier this month in The Hague, Netherlands.
+The organizer, who is a corporate executive in Hyogo Prefecture and a former member of the GSDF, was arrested along with four active GSDF members on suspicion of inflicting bodily injury. The active members range in age from 28 to 34 years old.
 
-The Japanese government has consistently stressed the importance of engaging in dialogue with non-States Parties, such as the US.
+Meanwhile, apparent video of the private training seized by police shows the second lieutenant undergoing training with a whip, a bamboo sword and a stun gun. Police suspect he was assaulted as the use of such tools is far from standard training practice. Police are investigating whether such violence led to his death.
 
-The move comes as US President Donald Trump's administration has imposed sanctions on the ICC.
-
-By joining the group, Japan may play a role in resolving issues.
-
-Officials from ICC member states say they will immediately address the issue of lifting sanctions with the US after the contact group is set up.
+Police are also analyzing voices in the video to find out exactly what occurred.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
-### N.Korea's Workers' Party Central Committee meeting begins
+### 3 Japanese AI firms added to list under US export curbs
 
-*2026-12-20 04:16*
+*2026-12-20 06:28*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94360_E0000292803_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261220de94452_E0000292762_L.jpg?w=800&ssl=1&quality=75"></div>
 
-A plenary meeting of the Central Committee of North Korea's ruling Workers' Party began on Friday in Pyongyang.
+The US Department of Commerce has placed an additional 47 corporations and individuals, including three Japanese AI firms, under tighter export restrictions.
 
-Saturday's edition of the party's newspaper, Rodong Sinmun, reported that the meeting convened with leader Kim Jong Un in attendance.
+In announcing the decision on Friday, the department said the entities are acting contrary to the national security or foreign policy interests of the United States. Entities from Taiwan and Southeast Asia are among those included.
 
-This is the Central Committee's first plenary meeting since June. It was expected to continue on Saturday.
+The three Japanese companies are Ubitus, Visual Technology and NHP Solution. They are all based in Tokyo.
 
-The agenda reportedly includes discussing additional measures to bolster the country's nuclear arsenal, examining the implementation of this year's policies, and deciding on policy directions for the coming year.
+Ubitus's official website says the company received new investment funding from US chip giant Nvidia in 2024. It has been leveraging a grant from Japan's Ministry of Economy, Trade and Industry to build a data center in Maizuru, Kyoto Prefecture. The data center will utilize advanced Nvidia semiconductors. The Commerce Department says the 47 entities are involved in the diversion to unauthorized end users of advanced semiconductors and servers used to develop cutting edge super intelligence technology, or AI. It did not mention specifically to where the technology was diverted.
 
-Attention is focused on what military and diplomatic policies will be announced at the Central Committee meeting. This comes as US President Donald Trump said on Friday that a US-North Korea summit may be held next year.
-
-Committee members may take up the deployment of long-range missiles at a Ground Self-Defense Force camp in Japan's northern prefecture of Hokkaido. North Korea previously indicated that it would decide to designate locations hosting long-range missiles as major targets at an important meeting to be held this year.
+Washington has been tightening its restrictions on chip exports following suspicions that advanced Nvidia chips were illegally diverted to China.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -204,6 +198,32 @@ A Chiba prefectural police officer said that the authorities want to prevent hum
 
 
 ---
+### Japan is expected to join ICC contact group
+
+*2026-12-19 23:21*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94289_E0000293035_L.jpg?w=800&ssl=1&quality=75"></div>
+
+NHK has learned Japan is expected to join a contact group to be established under the Assembly of States Parties to the Rome Statute of the International Criminal Court. The group aims to facilitate dialogue with the United States.
+
+Diplomatic sources say Japan and South Korea have been nominated through an informal written procedure to become members representing the Asia-Pacific region.
+
+Nominations of representatives from other regions are underway. The President of the ICC's Assembly of States Parties is expected to appoint up to 11 members to the group.
+
+The ICC's 125 member states agreed to establish the contact group to engage in dialogue with the US at the Assembly of States Parties held earlier this month in The Hague, Netherlands.
+
+The Japanese government has consistently stressed the importance of engaging in dialogue with non-States Parties, such as the US.
+
+The move comes as US President Donald Trump's administration has imposed sanctions on the ICC.
+
+By joining the group, Japan may play a role in resolving issues.
+
+Officials from ICC member states say they will immediately address the issue of lifting sanctions with the US after the contact group is set up.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### Nvidia chips reportedly stolen in Taiwan, sold to China
 
 *2026-12-19 09:34*
@@ -222,21 +242,23 @@ An Nvidia Taiwan employee and several others were indicted in August for alleged
 
 
 ---
-### 3 Japanese AI firms added to list under US export curbs
+### N.Korea's Workers' Party Central Committee meeting begins
 
-*2026-12-20 06:28*
+*2026-12-20 04:16*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261220de94452_E0000292762_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94360_E0000292803_L.jpg?w=800&ssl=1&quality=75"></div>
 
-The US Department of Commerce has placed an additional 47 corporations and individuals, including three Japanese AI firms, under tighter export restrictions.
+A plenary meeting of the Central Committee of North Korea's ruling Workers' Party began on Friday in Pyongyang.
 
-In announcing the decision on Friday, the department said the entities are acting contrary to the national security or foreign policy interests of the United States. Entities from Taiwan and Southeast Asia are among those included.
+Saturday's edition of the party's newspaper, Rodong Sinmun, reported that the meeting convened with leader Kim Jong Un in attendance.
 
-The three Japanese companies are Ubitus, Visual Technology and NHP Solution. They are all based in Tokyo.
+This is the Central Committee's first plenary meeting since June. It was expected to continue on Saturday.
 
-Ubitus's official website says the company received new investment funding from US chip giant Nvidia in 2024. It has been leveraging a grant from Japan's Ministry of Economy, Trade and Industry to build a data center in Maizuru, Kyoto Prefecture. The data center will utilize advanced Nvidia semiconductors. The Commerce Department says the 47 entities are involved in the diversion to unauthorized end users of advanced semiconductors and servers used to develop cutting edge super intelligence technology, or AI. It did not mention specifically to where the technology was diverted.
+The agenda reportedly includes discussing additional measures to bolster the country's nuclear arsenal, examining the implementation of this year's policies, and deciding on policy directions for the coming year.
 
-Washington has been tightening its restrictions on chip exports following suspicions that advanced Nvidia chips were illegally diverted to China.
+Attention is focused on what military and diplomatic policies will be announced at the Central Committee meeting. This comes as US President Donald Trump said on Friday that a US-North Korea summit may be held next year.
+
+Committee members may take up the deployment of long-range missiles at a Ground Self-Defense Force camp in Japan's northern prefecture of Hokkaido. North Korea previously indicated that it would decide to designate locations hosting long-range missiles as major targets at an important meeting to be held this year.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -592,7 +614,7 @@ Taira says posts about foreigners may spread more easily because many are design
 
 For some injured Ukrainian soldiers, leaving the battlefield means their struggles have just begun. Physical and psychological wounds from combat can be debilitating. But an effort to heal them is underway that gives these fighters a new mission: reaching the peak of Africa's highest mountain. The documentary "Second Wind" follows wounded warriors as they attempt to scale Mount Kilimanjaro. Their journey is part of a movement to help veterans rebuild their lives through the challenge and community of sport.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89817_E0000265811_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89817_E0000265811_L.jpg&q=75"></div>
 
 The documentary records five Ukrainian soldiers injured in the war as they climb Kilimanjaro, which reaches 5,895 meters above sea level. It's an arduous ascent even for experienced climbers in peak shape. Among the participants taking on the challenge are one soldier who was severely wounded in combat and four others with prosthetic legs.
 
@@ -766,7 +788,7 @@ Hirata Miyu NHK World Correspondent
 
 The Japanese government is planning to revise the country's three key national security documents by the end of 2026. The move has prompted discussions within the ruling coalition on a range of security issues, as well as pushback from some opposition parties. One of the major points of debate is the Three Non-Nuclear Principles, which state the country shall not possess, produce or permit the introduction of nuclear weapons.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261126de82127_E0000216915_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261126de82127_E0000216915_L.jpg&q=75"></div>
 
 The key national security documents are the National Security Strategy, the National Defense Strategy and the Defense Buildup Program, which outline the government's basic policies on national security and defense. The documents were adopted in 2022. The revision had originally been scheduled for 2027. But after Prime Minister Takaichi Sanae took office in October 2025, she brought the timetable forward. She said in her first policy speech at the Diet: "It is necessary for Japan to fundamentally strengthen its defense capabilities. We will begin deliberations with the aim of revising the three security documents by the end of next year."
 
@@ -844,7 +866,7 @@ Moritani Hinako NHK World Correspondent
 
 People are once again flocking to Okinawa Prefecture's most prized architectural gem. Seven years after a devastating fire, the main hall of Shuri Castle in Naha has been meticulously restored and reopened to the public.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80403_E0000204359_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80403_E0000204359_L.jpg&q=75"></div>
 
 Local officials held a ceremony on November 23 to mark the rebirth of what is not just a cultural landmark, but arguably Okinawa's spiritual heart. There was music and dance dating back to the Ryukyu Kingdom, which ruled the islands between the 15th and 19th centuries. The crowds had already gathered from the early morning, eager to get a glimpse of Shuri Castle's main hall, gleaming bright red in the autumn sun.
 
@@ -874,7 +896,7 @@ Video: Shuri Castle: Rebuilding the symbol of Okinawa https://www3.nhk.or.jp/nhk
 
 Government officials held a ceremony in Okinawa Prefecture on Sunday to mark the reconstruction of Shuri Castle's main hall.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261122de79804_E0000200743_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261122de79804_E0000200743_L.jpg&q=75"></div>
 
 The castle is a centuries-old historic landmark that attracts many tourists throughout Japan and around the world. But in October 2019, a fire burned down the structure and other buildings. Efforts to rebuild it kicked off in November 2022. The main hall will open to the public at noon on Monday. To mark the completion of the restoration effort, the Cabinet Office's Okinawa General Bureau held the ceremony at the "Unaa," the plaza in front of the hall. Attendees included national and prefectural government officials, as well as those involved in the reconstruction effort. Japanese Chief Cabinet Secretary Kihara Minoru delivered remarks. He said, "Not only is Shuri Castle the pride of the people of Okinawa, it is also where people from Japan and overseas come to experience Okinawa's tradition and culture." He added, "This is therefore crucially important to the history and cultural heritage of Japan. With this latest restoration of the main hall, together with the people of Okinawa, we intend to further tourism and regional development." Okinawa Governor Koja Genta also spoke. He said: "The fire came as a tremendous shock to the people of Okinawa. Seven years later, as we mark this milestone in the restoration of the main hall, I am deeply moved and truly delighted. He added: "We would never have reached this day without the support of people in Okinawa and throughout Japan, as well as from around the world. We are also deeply grateful for the swift and extraordinary efforts made by the national government. I would like to express my heartfelt appreciation to everyone who made this day possible."
 
@@ -948,7 +970,7 @@ For Trump, Xi and Putin, the summit provided a chance to project strength abroad
 
 *2026-11-19 22:53｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78401_E0000192042_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78401_E0000192042_L.jpg&q=75"></div>
 
 The US, Chinese and Russian leaders have held a trilateral summit for the first time ever. The historic talks between Presidents Donald Trump, Xi Jinping and Vladimir Putin took place in Shenzhen, China.
 
@@ -964,7 +986,7 @@ President Trump said: "The historic summit offers us the chance to seek out new 
 
 The summit between the leaders of the US, China and Russia is drawing close attention in Japan as well. Foreign policy experts here say that although Japan is not a superpower, it has significant influence in the region, and it is an important time for Japan's diplomatic efforts. NHK World spoke with Ishii Masafumi, a former Japanese Ambassador to Indonesia, on the implications of the summit.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000191859_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78298_E0000191859_L.jpg&q=75"></div>
 
 Ishii says, "From a wider perspective, my sense is, you should not, you should neither, overestimate nor underestimate the meaning of this meeting." To understand the significance of the US-China-Russia talks, former Ambassador Ishii referred to the Yalta Conference, which was held near the end of World War Two. The meeting brought together British Prime Minister Winston Churchill, US President Franklin Roosevelt, and Soviet leader Joseph Stalin. Their talks helped determine the shape of the international order in the postwar era.
 

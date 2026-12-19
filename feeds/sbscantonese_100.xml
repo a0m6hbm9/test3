@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-20T09:15:00+11:00</updated>
+  <updated>2026-12-20T10:00:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/culture-360-the-thirteen-hongs-of-canton-part-3/899f5ua4t</id>
+    <title>【文化360】《廣州十三行》（三）</title>
+    <updated>2026-12-20T10:00:00+11:00</updated>
+    <content type="html"><![CDATA[<p>曾經商船雲集、富商輩出的廣州十三行，隨著鴉片戰爭及對外貿易制度的改變，逐漸走向衰落。1842 年《南京條約》簽訂，清朝開放五口通商，十三行的貿易壟斷制度隨之瓦解。1856 年，十三行商館區更在第二次鴉片戰爭期間被大火焚毀。究竟廣州十三行如何由盛轉衰？昔日富甲一方的行商又有何下場？本集《文化360》，陳玉清將為《廣州十三行》系列作結，回顧這段商貿傳奇如何走向終結。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/culture-360-the-thirteen-hongs-of-canton-part-3/899f5ua4t"/>
+    <summary><![CDATA[曾經商船雲集、富商輩出的廣州十三行，隨著鴉片戰爭及對外貿易制度的改變，逐漸走向衰落。1842 年《南京條約》簽訂，清朝開放五口通商，十三行的貿易壟斷制度隨之瓦解。1856 年，十三行商館區更在第二次鴉片戰爭期間被大火焚毀。究竟廣州十三行如何由盛轉衰？昔日富甲一方的行商又有何下場？本集《文化360》，陳玉清將為《廣州十三行》系列作結，回顧這段商貿傳奇如何走向終結。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-20T10:00:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261220-career-kickstart-guide-dec-ep47/2lrm4kk7l</id>
     <title>【創業搵食GUIDE】十分鐘休息值三千萬？從一連鎖快餐店集體訴訟看勞工權益</title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261208-sbscantonese-nightly-news/elak5j93o"/>
     <summary><![CDATA[請收聽本台為大家準備的每日重點新聞簡報。<br /><br />#sbscantonese #cantonese]]></summary>
     <published>2026-12-08T18:30:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/global-military-spend-europeans-lead-increase/4av2gx73t</id>
-    <title>全球軍費開支飆升創歷史新高 百大軍火商完整排名</title>
-    <updated>2026-12-08T13:44:00+11:00</updated>
-    <content type="html"><![CDATA[<p>全球武裝衝突增加及國防開支上升，全球最大型軍火製造商的總收入創下歷史新高。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/global-military-spend-europeans-lead-increase/4av2gx73t"/>
-    <summary><![CDATA[全球武裝衝突增加及國防開支上升，全球最大型軍火製造商的總收入創下歷史新高。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-08T13:44:00+11:00</published>
   </entry>
 </feed>

@@ -1,3 +1,43 @@
+### When Christmas means spreading love and joy to those who need it most
+
+*2026-12-19 23:00*
+
+In 2008, Susie and her son Cam organised their first Christmas lunch on the Gold Coast to share love and connection with 200 people who were doing it tough or would otherwise have spent the day alone. This year, they expect 2,000 people to attend what's become an annual festival.
+
+標籤：Family and Relationships、Human Interest
+
+
+---
+### Eleven-year-old boy hailed a hero after saving dad's life
+
+*2026-12-19 22:56｜Ava Timms*
+
+Brandon Newton's quick thinking and makeshift tourniquet helped save his father's life after a workshop accident severed an artery.
+
+標籤：Human Interest
+
+
+---
+### Fence installed around historic cathedral in Darwin over crime concerns
+
+*2026-12-19 22:41｜Matt Garrick*
+
+The Catholic Diocese of Darwin says it has been forced to install a large fence around its historic CBD cathedral, as the Top End city grapples with ongoing antisocial behaviour.
+
+標籤：Churches、Fences、Antisocial Behaviour、Local Government、State and Territory Government、NT CLP、Substance Abuse、Police、Homelessness
+
+
+---
+### Experts warn of privacy concerns with AI toys targeted at children
+
+*2026-12-19 22:35｜Gavin McGrath and Kristofor Lawson*
+
+A new wave of AI toys are being marketed ahead of Christmas, raising concerns about the potential for serious invasions of privacy.
+
+標籤：AI、AI Ethics、Retail Industry、Chatbots
+
+
+---
 ### Advocates say partners staying on maternity wards overnight 'necessary, needed'
 
 *2026-12-19 22:32｜Grace Atta*
@@ -205,43 +245,3 @@ Matthew Dellavedova may not be the most famous athlete with his name, but when i
 Did you miss me? Kidding, I don't care either way. Time to put your trivia knowledge to the test.
 
 標籤：TV Comedy、Human Interest、Comedy
-
-
----
-### Husband and wife quit their jobs to build the game they wanted to play
-
-*2026-12-19 18:30｜Francisco Dominguez*
-
-New Australian game Loftia was built on naive ambitions and a vibrant social media community.
-
-標籤：Entertainment、Video Games
-
-
----
-### What to do if you are spending Christmas alone
-
-*2026-12-19 18:30｜Jordan Bissell*
-
-The holiday period is often considered a time to spend with family and friends, but if you're spending the holidays solo, here's how you can make the most of it.
-
-標籤：Christmas
-
-
----
-### Australia spent over $500m on Naoero detention programs in 12 months
-
-*2026-12-19 18:00｜Ewa Staszewska*
-
-New documents shed light on the costs associated with Australia's opaque offshore detention program with Naoero.
-
-標籤：Federal Government、Government and Politics、Federal Parliament
-
-
----
-### Lab-grown meat finds promise and problems with scaling in Asia
-
-*2026-12-19 18:00｜Mary Tran*
-
-Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.
-
-標籤：Science and Technology、Food and Beverage Processing Industry、Animals、Livestock Farming

@@ -56,6 +56,8 @@
 
 *2026-12-19*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fe5108957e28cd20af8ab6d1fd33c7a56.webp&q=75"></div>
+
 阿尔及利亚：弘扬中庸与适度价值观、打击恐怖主义与极端主义的灯塔
 
 2026年十二月19日 周六 18:22
