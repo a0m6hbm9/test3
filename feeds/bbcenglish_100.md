@@ -30,14 +30,6 @@ The hit Channel 4 show was cancelled after the BBC revealed rape allegations, wh
 
 
 ---
-### Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?
-
-*2026-12-18 16:36*
-
-Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
-
-
----
 ### Grooming gangs made victims 'dig their own graves', inquiry told
 
 *2026-12-18 22:46*
@@ -70,6 +62,14 @@ Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being fo
 
 
 ---
+### Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?
+
+*2026-12-18 16:36*
+
+Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
+
+
+---
 ### You love your partner, but who wins the fight over where to spend Christmas?
 
 *2026-12-19 01:09*
@@ -90,7 +90,7 @@ Millennials flocked to the Mexican vacation spot during Covid, but locals say a 
 
 *2026-12-18 21:12*
 
-Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.
+Police Scotland say a 21-year-old woman and a nine-year-old girl were also taken to hospital by ambulance.
 
 
 ---
@@ -206,19 +206,19 @@ Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first
 
 
 ---
-### Russell leads Bath to record away win at Newcastle
-
-*2026-12-18 23:07*
-
-Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.
-
-
----
 ### Second Test evenly poised after Head hits 151 - Australia v New Zealand scorecard
 
 *2026-12-17*
 
 Latest scorecard as Australia face New Zealand in the second Test in Adelaide.
+
+
+---
+### Russell leads Bath to record away win at Newcastle
+
+*2026-12-18 23:07*
+
+Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.
 
 
 ---

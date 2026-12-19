@@ -320,29 +320,29 @@
 
 
 ---
-### 微軟加速導入後量子加密技術　因應AI威脅
+### 冷氣團南下　21日清晨低溫下探11度
 
-*2026-12-19 16:40｜更新：2026-12-19 16:53｜劉淑琴*
+*2026-12-19 17:12｜更新：2026-12-19 17:25｜黃巧雯*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261110/1080x720_wmkn_870648659062_0.jpg?w=1200&ssl=1&quality=75" alt="微軟Logo。（路透社）"></div><p align="center"><em>微軟Logo。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x1333_wmky_92016092299334_202612150125000000.jpg&q=75" alt="氣象署表示，這波大陸冷氣團最冷時間點將會是在21日清晨，預計台南以北與宜蘭低溫僅剩攝氏11至14度。圖為台北市信義商圈逛街人潮，民眾穿戴毛帽、圍巾等保暖配件外出。（中央社檔案照片）"></div><p align="center"><em>氣象署表示，這波大陸冷氣團最冷時間點將會是在21日清晨，預計台南以北與宜蘭低溫僅剩攝氏11至14度。圖為台北市信義商圈逛街人潮，民眾穿戴毛帽、圍巾等保暖配件外出。（中央社檔案照片）</em></p>
 
-（中央社華盛頓18日綜合外電報導）美國國家安全局（NSA）警告，人工智慧（AI）技術突破對密碼學構成重大威脅後，微軟（Microsoft）今天表示，將加速在關鍵產品與服務中導入更強大的後量子密碼技術。
+（中央社記者 黃巧雯 台北19日電）氣象署表示，今晚至明天清晨鋒面通過，降雨明顯，北部留意局部大雨，而大陸冷氣團南下，各地氣溫將明顯下降，最冷時間點將出現在21日清晨，台南以北與宜蘭低溫下探攝氏11度。
 
-路透社報導，此舉反映外界日益擔憂，AI技術進展可能削弱現行廣泛使用的加密方式，促使科技公司加快轉向後量子密碼學，以因應強大量子電腦可能發動的攻擊。
+今天鋒面在台灣附近發展，交通部中央氣象署預報員張承傳告訴中央社記者，今晚至明天清晨鋒面通過，降雨將最明顯，各地都有雨，其中北部地區有陣雨，慎防局部大雨，中部也有短暫陣雨並留意較大雨勢，其他地區則以局部降雨為主。
 
-微軟表示，已將關鍵產品與服務轉換為混合式密碼技術的目標時程，從2029年提前至2027年底。
+張承傳指出，明天白天鋒面逐漸遠離，雨勢漸趨緩，僅北部、東半部、恆春半島、中南部山區有局部短暫雨，中南部平地逐漸轉為多雲，他提到，明晚至21日雨區再縮小，僅桃園以北、東北部有局部短暫雨，花東、恆春半島零星雨，新竹以南則是多雲到晴。
 
-混合式密碼技術結合傳統加密方式與後量子密碼演算法。
+22日大陸冷氣團減弱，張承傳表示，22至24日降雨較少，風向逐漸轉偏東風，其中22日、23日基隆北海岸、東半部、恆春半島有局部降雨，大台北、南部山區也會有零星雨，其他地區多雲到晴；至於24日僅剩基隆北海岸、東半部、恆春半島有局部短暫雨，其他地區多雲到晴。
 
-本月稍早，Alphabet旗下Google與Mozilla表示，旗下瀏覽器將逐步停止使用廣泛採用的P-256橢圓曲線密碼學標準。
+張承傳指出，25日、26日另一波大陸冷氣團南下，各地天氣又會逐漸轉冷，北部、東半部與恆春半島有局部短暫雨，其他地區多雲到晴，預估屆時冷氣團強度與目前這波類似。
 
-微軟今天也加入Linux基金會旗下的「後量子密碼學聯盟」（Post-Quantum Cryptography Alliance），共同制定相關標準，讓企業無須重新撰寫應用程式，就能替換加密演算法。
+氣溫部分，張承傳表示，明天中部以北、東北部凌晨氣溫17至20度，中午將進一步降到15至17度，入夜後僅剩12至14度，而南部、花東中午約20至23度，晚間也會降到15至17度；此外，預估明天3500公尺以上高山有零星降雪機會。
 
-微軟表示，將於2027年初推出新的資安工具，協助企業辨識過時的加密技術、評估安全漏洞，並排定升級優先順序。
+張承傳指出，這波大陸冷氣團最冷時間點將會是在21日清晨，預計台南以北與宜蘭低溫僅剩11至14度，其他地區15至17度，他提到，21日白天北部、東北部仍持續偏冷，高溫僅15、16度，其他地區高溫將回升至20度左右。
 
-微軟補充，相關措施包括Microsoft Security Exposure Management與Microsoft Perception旗下的計畫，以及用於辨識原始碼中密碼學風險的自動化工具。
+張承傳表示，22日清晨仍較寒冷，加上輻射冷卻作用影響，溫度與21日清晨類似，但白天起氣溫將明顯回升，北部、東北部高溫20至21度，中南部可達25度，而23、24日氣溫將逐日回升，各地低溫17至19度，北部、東半部高溫22至24度，中南部27、28度。（編輯：李亨山）1151219
 
-微軟計畫於2027年1月底公布加密技術轉型藍圖的進一步細節。（編譯： 劉淑琴 ）1151219
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1587x1587_wmkn_325911384335_0.jpg&q=75" alt="（圖取自facebook.com/cwa.weather）"></div><p align="center"><em>（圖取自facebook.com/cwa.weather）</em></p>
 
 ---
 
@@ -360,35 +360,29 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：美國國家安全局、人工智慧、微軟、Google
+標籤：交通部中央氣象署、輻射冷卻、張承傳、花東、台南、鋒面、恆春半島、宜蘭、大陸冷氣團
 
 
 ---
-### 嘉義市國際管樂節踩街　雨水澆不熄圍觀民眾熱情
+### 沙丘3中國首映取消　中共官媒：涉達賴喇嘛越過紅線
 
-*2026-12-19 16:20｜更新：2026-12-19 16:46｜黃國芳*
+*2026-12-19 17:11｜更新：2026-12-19 17:25｜廖文綺*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1471x900_wmky_0_C20261219000097.jpg?w=1200&ssl=1&quality=75" alt="2026嘉義市國際管樂節踩街19日下午登場，由在地的國立嘉義女中樂儀旗隊領軍，陸續從中山路的中央噴水池圓環出發。中央社記者黃國芳攝 115年12月19日"></div><p align="center"><em>2026嘉義市國際管樂節踩街19日下午登場，由在地的國立嘉義女中樂儀旗隊領軍，陸續從中山路的中央噴水池圓環出發。中央社記者黃國芳攝 115年12月19日</em></p>
+（中央社台北19日電）科幻史詩電影「沙丘：第三部」因服裝參考達賴喇嘛在中國引發爭議持續延燒，今天官方微博宣布取消下週的首映禮及相關觀影活動，未公布原因。對此，中共官媒環球時報今天發文提到達賴喇嘛，還引述學者稱，任何涉及分裂勢力的內容都越過紅線，絕不容忍。
 
-（中央社記者 黃國芳 嘉義市19日電）2026嘉義市國際管樂節踩街今天登場，來自日本、美國、馬來西亞等國際團隊，與全國各地學校樂旗隊、國軍樂儀隊及在地團隊接力行進，雖然天空飄著雨，未澆熄民眾觀看熱情。
+「沙丘：第三部」（中國稱沙丘3）原定於31日在中國大陸上映，昨天傳出取消多場19日及20日的試映會。今天沙丘3官方在微博公告，原定於21日及22日舉辦的中國首映禮及相關觀影活動，因活動安排調整，現決定全部取消。
 
-嘉義市國際管樂節下午在中央噴水池圓環舉行踩街開幕儀式，由嘉義大學管樂團以台灣經典旋律「快樂的出帆」揭開序幕，美國德州三一大學交響管樂團接力演出，隨後日本八王子高校吹奏樂部、東吳高職表藝科加入聯演，展現跨國合作的青春活力。
+據官方先前公告，沙丘3導演丹尼維勒納夫（Denis Villeneuve）原本將出席21日及22日的中國首映。
 
-踩街活動由在地的國立嘉義女中樂儀旗隊領軍，陸續從噴水池圓環出發，雖然天空飄著雨，並未澆熄民眾觀看熱情，中山路沿途仍擠滿觀賞人潮。
+沙丘3官方並未公布取消首映的具體原因。但外界猜測，可能是因為該片的服裝設計師韋斯特（Jacqueline West）在接受媒體訪問時透露，男主角「甜茶」提摩西夏勒梅（Timothée Chalamet）在電影中一套長袍「靈感來自她看到的達賴喇嘛的穿著」。
 
-今年國際團隊陣容堅強，包括日本八王子高校吹奏樂部、美國德州三一大學交響管樂團、馬來西亞南華中學軍樂隊、日本北海道YOSAKOI SORAN聯合舞團、香港保良局雨川小學管樂團及步操樂團，展現不同國家行進樂文化的多元特色。
+韋斯特在接受美國娛樂週刊「綜藝」（Variety）訪談時還提到：「我想賦予他（男主角）一種憂鬱感，讓他看起來有點像達賴喇嘛——既充滿沉思的氣質，又彷彿肩負著整個世界的重擔。」
 
-國內隊伍中，除嘉女樂儀旗隊外，北一女中、景美女中、中山女高、建國中學、高雄女中及台中女中等全國知名學校樂旗隊接力展演，海軍陸戰隊樂儀隊及陸、海、空軍官校樂儀隊也展現整齊隊形與雄壯氣勢。
+對此，環球時報（Global Times）英文版今天報導指出，中國外交部發言人先前曾稱，「達賴喇嘛不是一個單純的宗教人士，而是一個披著宗教外衣從事反華分裂活動的政治流亡者」。
 
-嘉義市長黃敏惠透過新聞稿表示，嘉義市國際管樂節自1993年舉辦至今已邁入第34屆，踩街嘉年華是最能展現城市活力與全民參與的時刻。
+報導引述南京師範大學文化研究員、副教授張鵬表示，所有在中國上映的電影，無論是試映還是正式發行，都必須符合中國的法律、法規和主流文化價值。電影中的元素以及演員的銀幕形象和幕後言論，都可能對電影產生影響。
 
-嘉義市文化局表示，2026嘉義市國際管樂節自12月18日至明年1月1日舉行，集結16組國際團隊，攜手國內優秀樂團，規劃超過100場次精彩演出，包含室內外音樂會、國際交流及城市演出等系列活動。（編輯：吳素柔）1151219
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1596x900_wmky_0_C20261219000098.jpg?w=1200&ssl=1&quality=75" alt="2026嘉義市國際管樂節踩街19日下午登場，踩街隊伍海軍軍官學校軍樂隊，展現整齊隊形與雄壯氣勢。中央社記者黃國芳攝 115年12月19日"></div><p align="center"><em>2026嘉義市國際管樂節踩街19日下午登場，踩街隊伍海軍軍官學校軍樂隊，展現整齊隊形與雄壯氣勢。中央社記者黃國芳攝 115年12月19日</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1600x900_wmky_0_C20261219000099.jpg?w=1200&ssl=1&quality=75" alt="2026嘉義市國際管樂節踩街19日下午登場，嘉義在地踩街隊伍南興國中管樂旗隊，展現嘹亮樂聲、繽紛旗舞。中央社記者黃國芳攝 115年12月19日"></div><p align="center"><em>2026嘉義市國際管樂節踩街19日下午登場，嘉義在地踩街隊伍南興國中管樂旗隊，展現嘹亮樂聲、繽紛旗舞。中央社記者黃國芳攝 115年12月19日</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1548x900_wmky_0_C20261219000100.jpg?w=1200&ssl=1&quality=75" alt="2026嘉義市國際管樂節踩街19日下午登場，今年國際團隊陣容堅強，包括馬來西亞南華中學軍樂隊，展現不同國家行進樂文化特色。中央社記者黃國芳攝 115年12月19日"></div><p align="center"><em>2026嘉義市國際管樂節踩街19日下午登場，今年國際團隊陣容堅強，包括馬來西亞南華中學軍樂隊，展現不同國家行進樂文化特色。中央社記者黃國芳攝 115年12月19日</em></p>
+張鵬強調，「任何涉及分裂勢力、破壞國家統一和領土完整的內容都越過了紅線，絕不容忍」。（編輯： 廖文綺 /楊昇儒）1151219
 
 ---
 
@@ -406,31 +400,23 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：嘉義市國際管樂節、嘉義市、黃敏惠
+標籤：環球時報、達賴喇嘛、微博、中國外交部
 
 
 ---
-### 新北U18棒球賽藍隊9連霸　楊孝承盼穀保「翻篇」前留美好回憶
+### 余家昶紀念牌獻花遭移走　北捷：尊重紀念、已放回原處
 
-*2026-12-19 16:19｜更新：2026-12-19 16:36｜謝靜雯*
+*2026-12-19 17:06｜更新：2026-12-19 17:10｜葉蓁芸*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1349x900_wmkn_0_C20261219000096.jpg?w=1200&ssl=1&quality=75" alt="2026新北富邦國際城市U18棒球邀請賽冠軍戰19日上演「新北內戰」，比賽2度因雨暫停，新北藍隊終場以4比1、5局因雨裁定搶勝，完成9連霸。圖為打回全隊第1分的藍隊野手陳耀杰。（大會提供）中央社記者謝靜雯傳真 115年12月19日"></div><p align="center"><em>2026新北富邦國際城市U18棒球邀請賽冠軍戰19日上演「新北內戰」，比賽2度因雨暫停，新北藍隊終場以4比1、5局因雨裁定搶勝，完成9連霸。圖為打回全隊第1分的藍隊野手陳耀杰。（大會提供）中央社記者謝靜雯傳真 115年12月19日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1539x1063_wmkn_470717958036_202601130176000000.jpg&q=75" alt="位於台北車站往M8出口的通道牆面的余家昶紀念牌。（台北捷運公司提供）"></div><p align="center"><em>位於台北車站往M8出口的通道牆面的余家昶紀念牌。（台北捷運公司提供）</em></p>
 
-（中央社記者 謝靜雯 新北19日電）新北富邦U18棒球賽冠軍戰「新北內戰」，兩度因雨暫停，新北藍以4比1、5局因雨裁定勝白隊，完成9連霸，總教練楊孝承表示，在穀保家商「翻篇」前每個盃賽全力拚、留下回憶。
+（中央社記者 葉蓁芸 台北19日電）北捷隨機攻擊案滿1年，有網友指民眾至捷運台北車站的余家昶紀念牌獻花，卻被北捷人員移走。台北捷運公司今天表示，已放回原處，尊重民眾紀念方式，並對余家昶事蹟表達敬佩。
 
-新北富邦國際城市U18棒球邀請賽冠軍戰兩支地主球隊交手，新北藍隊以穀保家商代表，新北白隊則是鶯歌工商代表。
+北捷台北車站、中山站周邊去年12月19日發生隨機攻擊事件，引發全國震撼，余家昶當時為阻擋犯嫌而傷重不治。北捷後續在捷運台北車站B1層通往M8出口的通道牆面，設置永久紀念牌。
 
-新北藍隊3局上胡辰睿率先敲出二壘打，1人出局後陳耀杰補上二壘打幫助球隊先馳得點，4局上1人出局後羅烈敲出二壘打，陳泊佑補上安打送回球隊第2分，5局上新北藍隊靠著觸身球保送、接連安打、盜本壘攻勢串聯，單局再添2分保險分。
+有網友今天在社群平台Threads發布貼文與照片表示，看見1名婦人到余家昶紀念牌獻花致意並在旁停留，但不久後花束就被北捷人員收走，引發討論。
 
-新北白隊前4局沒有拿下分數，5局下石正侑內野安打，靠著失誤、保送、滾地球追回1分，但攻勢沒有延續，比賽5局打完因為雨勢不斷裁定。
-
-新北藍隊先發投手楊曜丞用69球投4.1局，被敲出5支安打，投出4次三振、3次四死球保送，失掉1分非責失分，吳昊翔後援0.2局沒被敲出安打，無失分，替球隊守住勝利。
-
-新北藍隊完成賽會9連霸，總教練楊孝承表示，可以好好睡個覺，感謝新北市政府、體育局對於棒球的支持，辦這個比賽花費不少，也感謝領隊蔡明堂一直出錢出力支持球隊。
-
-穀保家商15日剛拿下本學年度鋁棒聯賽冠軍，今天再拿下新北U18冠軍，楊孝承直言感觸很深，感謝校方30多年的支持，希望在下個學年度球隊移往三重「翻篇」之前，可以盡力把每個盃賽最好成績留下來，讓大家有美好回憶。（編輯：李亨山）1151219
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1349x900_wmkn_0_C20261219000101.jpg?w=1200&ssl=1&quality=75" alt="2026新北富邦國際城市U18棒球邀請賽冠軍戰19日登場，新北藍隊先發投手楊曜丞（圖）先發4.1局，失1分非責失分，終場由新北藍以4比1、5局因雨裁定拿勝。（大會提供）中央社記者謝靜雯傳真 115年12月19日"></div><p align="center"><em>2026新北富邦國際城市U18棒球邀請賽冠軍戰19日登場，新北藍隊先發投手楊曜丞（圖）先發4.1局，失1分非責失分，終場由新北藍以4比1、5局因雨裁定拿勝。（大會提供）中央社記者謝靜雯傳真 115年12月19日</em></p>
+北捷對此回應，車站人員發現花束後，曾移至詢問處並回報，經請示討論處理情形後，立即依指示擺放回原處。北捷說，尊重民眾紀念表達方式，並對余家昶英勇事蹟表達敬佩之意。（編輯：李亨山）1151219
 
 ---
 
@@ -448,7 +434,185 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：楊曜丞、吳昊翔、楊孝承、石正侑、鶯歌工商、新北白隊、穀保家商、新北藍隊、新北市政府、棒球
+標籤：余家昶、台北捷運公司、台北車站、中山站
+
+
+---
+### AKIRA兌現人生規劃 2027年6月唱進日本武道館
+
+*2026-12-19 17:05｜洪素津*
+
+（中央社記者 洪素津 台北19日電）日本天團EXILE放浪兄弟成員AKIRA迎來入團滿20週年，他宣布6月10日將首度以個人身分登上日本武道館，這恰好也是他20年前初登場的地方。
+
+AKIRA今年除推出首張個人EP「URBAN SAVAGE」，7月起更展開首次個人巡迴演唱會，據新聞稿，AKIRA於18日在東京個人巡演追加公演最終場的安可時段，驚喜宣布將登上日本武道館，他說：「當時就想著，展開個人活動後，有朝一日一定要站上武道館，很高興如今能夠說到做到。」
+
+AKIRA補充說：「武道館對我而言是一切開始的地方，希望這場演出能為20週年做個總結，同時也是另一個起點。」演出除回顧自己的音樂根源，也要超越過去20年的自己。
+
+「EXILE AKIRA LIVE 2027 in BUDOKAN "URBAN SAVAGE"-OCTOPIA-」將於2027年6月10日於東京的日本武道館演出。（編輯：龍柏安）1141219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：日本武道館、AKIRA
+
+
+---
+### 轉型正義8件教案獲獎　教育部與9大學商討推在地課程
+
+*2026-12-19 17:02｜吳書緯*
+
+（中央社記者 吳書緯 台北19日電）辜寬敏基金會今天舉辦「2026轉型正義教案徵選」頒獎典禮，8件教案作品獲獎。教育部常務次長朱俊彰表示，「國家轉型正義教育行動綱領」明年進入第2期，盼結合在地脈絡增進學習動機，目前與9所大學討論推出在地課程。
+
+2026轉型正義教案徵選頒獎典禮今天下午在二二八國家紀念館舉行，國小、國中與高中組共8件教案作品得獎。辜寬敏基金會表示，接下來將辦理工作坊把得獎教案繼續優化，透過交流分享給大眾，讓歷史意識融入到公共意識。
+
+辜寬敏基金會董事長王美琇表示，台灣的民主沒有想像中穩固，面對中共不斷加快對台灣滲透的速度與力道，透過小紅書與抖音等方式，加大危害台灣的下一代，台灣是在跟時間賽跑。
+
+王美琇說，需要透過歷史記憶與歷史教育，讓台灣孩子在成長過程接受台灣歷史的教育，知道自己是誰，以及作為台灣人的意義與存在價值，讓新世代知道自己的身分認同、土地認同，乃至於國家認同，這是民主鞏固的最重要基礎。
+
+朱俊彰致詞表示，老師在學校推動轉型正義教育需要勇敢，因為涉及到學生是否有動機、家長是否接受，以及學校是否支持，因此支持老師的勇敢是教育部責任，感謝辜寬敏基金會提供這個平台，讓參賽的老師投入心力。
+
+朱俊彰說明，明年就是第2期的「國家轉型正義教育行動綱領」，從第1期的「扎根與理解」，第2期將強調「深化與支持」，以今天得獎教案為例，教育部要探討如何將教案擴大，讓更多師生可以參與，以及結合在地脈絡增加學生學習的動機；因此，教育部正與9所大學討論，製作在地的課程、走讀地圖等。
+
+民進黨立委陳培瑜致詞表示，很多重要的事情，都不是在教學時能夠得到成果，教育的影響是淵遠流長，只要每一個人都願意做一點事情，相信改變就會慢慢發生，民進黨立法院黨團一定支持教育部在轉型正義教育的相關預算。（編輯：林克倫、楊凱翔）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：二二八國家紀念館、辜寬敏基金會、小紅書、王美琇、陳培瑜、朱俊彰、立法院、教育部、抖音
+
+
+---
+### 曾與澤倫斯基有分歧　烏軍前總司令辭駐英大使職務
+
+*2026-12-19 16:56｜更新：2026-12-19 17:04｜洪培英*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1200x800_wmkn_419539559334_0.jpg&q=75" alt="烏克蘭駐英國大使扎盧茲尼。（路透社）"></div><p align="center"><em>烏克蘭駐英國大使扎盧茲尼。（路透社）</em></p>
+
+（中央社基輔19日綜合外電報導）一名烏克蘭高層官員表示，烏克蘭武裝部隊前總司令扎盧茲尼已辭去駐英國大使職務。扎盧茲尼先前因與總統澤倫斯基意見不合，於2024年被解除總司令一職。
+
+路透社報導，扎盧茲尼（Valeriy Zaluzhnyi）於2021年7月至2024年2月期間，擔任烏克蘭武裝部隊總司令。
+
+2022年2月俄羅斯全面入侵烏克蘭後，烏軍成功阻止俄軍最初向基輔推進的攻勢。扎盧茲尼因他在這場戰事的領導表現，獲得烏克蘭民眾廣泛支持。
+
+然而，扎盧茲尼與澤倫斯基（Volodymyr Zelenskyy）多次發生意見分歧後遭到撤職，由瑟爾斯基（Oleksandr Syrskyi）接任總司令，不過瑟爾斯基後來也遭解職。扎盧茲尼隨後獲任命為駐英國大使。
+
+烏克蘭2023年備受期待的反攻以失利告終，扎盧茲尼曾歸咎於澤倫斯基，指他未能為這場行動投入足夠資源。（編譯： 洪培英 ）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：澤倫斯基、英國、瑟爾斯基、烏克蘭、扎盧茲尼
+
+
+---
+### 新聞盃軟式棒球賽王建民「投打二刀」　直呼體力有落差
+
+*2026-12-19 16:56｜謝靜雯*
+
+（中央社記者 謝靜雯 新北19日電）新聞盃軟式棒球賽今天開打，「沉默王牌」王建民驚喜現身，第2次參戰的他展現「投打二刀流」，用3分力投2局吞敗投，3打席無安打僅靠著保送上壘，笑稱體力有點落差。
+
+由台灣棒球記者作家協會主辦的第9屆新聞盃軟式棒球賽今天在社子島棒球場熱鬧開打，今年共有中信兄弟、富邦悍將、樂天桃猿、統一7-ELEVEn獅隊、味全龍、台鋼雄鷹6支中華職棒球團工作人員，以及中華職棒聯盟、中華民國棒球協會、原棒協、DAZN、展逸國際以及棒球記者，共12隊參戰。
+
+王建民上一次參戰已是2018年，當時還是富邦悍將客座教練，今年受經紀公司展逸國際邀請參戰，穿上寫著「Flight」的藍色球衣帥氣登板，場邊各隊球員、球迷紛紛拿起手機錄影，就連裁判也找空檔與他合照。
+
+再次參加新聞盃，王建民表示：「有些朋友很久沒有看到，就來這邊看看朋友，也跟大家一起玩。」只不過2次參加相比，他也笑說：「體力好像有差了一點。」
+
+王建民今天在對戰台鋼雄鷹隊之戰擔任先發第1棒、投手，投2局被敲4支安打、包含2支二壘安打，第2局遇到亂流加上隊友發生失誤，丟掉3分都是非責失分，球隊2比5輸球，王建民吞下敗投，他表示，今天大概出3分力在投，「軟式沒辦法用力扣球。」
+
+特別的是，今天兼任打者的王建民留下3打席無安打、1次保送上壘的成績，談到難得上場打擊，王建民笑說：「表現當然不好啊。一個高飛、一個滾地出局，然後保送。軟式好像太出力打，球就會旋走。」
+
+而王建民下一次登板將是明年西武獅台灣系列賽OB傳奇對決，將代表台灣OB出賽，他表示，預計1月才會開始準備，投球局數還沒確定，總教練郭泰源只跟他說，「能丟多少就算多少。」
+
+由台灣棒球記者作家協會主辦的新聞盃賽事，透過軟式棒球賽聯繫感情，今年協辦單位包含中華職棒大聯盟、中信育樂、富邦育樂、挺悍運動行銷以及勝優國際。（編輯：龍柏安）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：郭泰源、味全龍、台鋼雄鷹、樂天桃猿、富邦悍將、王建民、中信兄弟
+
+
+---
+### 振興骨科醫師涉助詐保　院方暫停職務、強化內控
+
+*2026-12-19 16:52｜沈佩瑤*
+
+（中央社記者 沈佩瑤 台北19日電）振興醫院朱姓醫師涉詐保案，院方發布4點聲明指出，已第一時間啟動內部調查，並暫停該名醫師看診、手術及行政職務，患者全面安排資深醫師接手照護，另將強化內控與檢討機制。
+
+王姓與陳姓情侶檔涉找親友組詐保集團，佯裝疾病就診，向保險公司詐領保險金，總計詐得超過新台幣9000萬元，振興醫院朱姓醫師涉案；遭拘提的12人昨天移送檢方複訊後，諭令朱姓醫師50萬元交保。
+
+振興醫院今天發布4點聲明，首先是全力配合司法調查；第二，啟動內部行政調查與處置，即日起已暫停該名醫師臨床看診、手術及相關行政職務；第三，為保障病患就醫權益不受影響，該名醫師負責的門診、住院及手術病患，全面安排同科資深主治醫師接手照護。
+
+第四為強化內控與檢討機制。院方強調，高度重視醫療倫理與內控管理，針對此次個別醫師行為，將全面檢視並強化相關醫療作業與診斷證明開立審核機制，防杜類似情事再度發生，以不負社會大眾對醫院的信賴。（編輯：吳素柔）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：振興醫院、保險公司
 
 
 ---
@@ -456,7 +620,7 @@
 
 *2026-12-19 16:06｜更新：2026-12-19 16:48｜沈佩瑤*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1350x900_wmky_0_C20261219000071.jpg?w=1200&ssl=1&quality=75" alt="中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（圖）出席並致詞。中央社記者裴禛攝 115年12月19日"></div><p align="center"><em>中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（圖）出席並致詞。中央社記者裴禛攝 115年12月19日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000071.jpg&q=75" alt="中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（圖）出席並致詞。中央社記者裴禛攝 115年12月19日"></div><p align="center"><em>中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（圖）出席並致詞。中央社記者裴禛攝 115年12月19日</em></p>
 
 （中央社記者 沈佩瑤 台北19日電）總統賴清德今天出席公立醫院協會研討會時表示，台灣共19家醫院入選全球最佳智慧醫院，未來應擴大為國家級動能；政府正推動AI新十大建設，智慧醫院就是智慧國力的一環。
 
@@ -472,7 +636,7 @@
 
 賴總統也談到「智慧國力」，政府正推動「AI新十大建設」與「智慧國家行動方案」，預計未來10年公私協力投入1000億美元（約新台幣3.3兆元）建置2GW算力，並打造基礎建設，同時落實「均衡台灣」，讓各區域公平獲得算力支持。他說，醫界發展智慧醫院就是建置智慧國力的一環，各行各業攜手合作，台灣在AI時代必能持續佔據領先地位。（編輯：李亨山）1151219
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1350x900_wmky_0_C20261219000070.jpg?w=1200&ssl=1&quality=75" alt="中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（中）由總統府健康台灣推動委員會副召集人陳志鴻（左）等人陪同出席。中央社記者裴禛攝 115年12月19日"></div><p align="center"><em>中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（中）由總統府健康台灣推動委員會副召集人陳志鴻（左）等人陪同出席。中央社記者裴禛攝 115年12月19日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000070.jpg&q=75" alt="中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（中）由總統府健康台灣推動委員會副召集人陳志鴻（左）等人陪同出席。中央社記者裴禛攝 115年12月19日"></div><p align="center"><em>中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（中）由總統府健康台灣推動委員會副召集人陳志鴻（左）等人陪同出席。中央社記者裴禛攝 115年12月19日</em></p>
 
 ---
 
@@ -491,138 +655,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：健康台灣深耕計畫、AI新十大建設、賴清德、新聞週刊
-
-
----
-### 美增出口管制清單　專家：恐加劇零組件與伺服器代工廠出貨遞延
-
-*2026-12-19 16:01｜更新：2026-12-19 16:19｜鍾榮峰*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/2000x1333_wmky_51134851887561_202312040137000000.jpg?w=1200&ssl=1&quality=75" alt="進出口示意圖。（中央社檔案照片）"></div><p align="center"><em>進出口示意圖。（中央社檔案照片）</em></p>
-
-（中央社記者 鍾榮峰 台北19日電）美國今天新增實體出口管制清單，台灣10家企業入列。台灣經濟研究院產經資料庫總監劉佩真分析，美國對台灣半導體及人工智慧AI供應鏈合規審查全面升級，美方重點鎖定轉運先進半導體與伺服器的物流、貿易及系統業者，顯示未來台灣供應鏈在接單、出貨與客戶背景審查等，將面臨更嚴格限制，可能加劇相關零組件與伺服器代工廠的出貨遞延與增加行政成本。
-
-台新投顧策略長黃文清指出，相關出口管制黑名單未波及台積電、鴻海、廣達等一線大廠，但二線廠承壓，美國將更嚴格要求晶片商落實終端用戶追蹤，這將使台灣伺服器組裝廠及IC通路商接單時，必須向上下游層層追查「客戶的客戶」。
-
-美國商務部工業暨安全局公布新一波出口管制措施，將47個實體列入出口管制清單，其中台灣名下有10家企業及2名個人入列。
-
-中央社記者透過電郵方式詢問德晉科技、優必達台灣、飛虎智能等，截稿為止，相關公司並未回覆。
-
-劉佩真指出，美國這項新規將台灣企業與個人列入實體清單，對台灣半導體及人工智慧AI供應鏈最直接的衝擊在於合規審查全面升級，美方重點鎖定轉運先進半導體與伺服器的物流、貿易及系統業者，未來台灣供應鏈在接單、出貨與客戶背景審查上，將面臨更嚴格的限制。
-
-劉佩真指出，此次美方新規釋出訊號，任何間接將敏感算力流向中國的風險，都可能招致連帶制裁，此次管制範圍延伸至包含美國技術的境外製造產品，這將迫使台灣上下游廠商重新檢視合作夥伴的合規性，以免誤觸美方紅線。
-
-黃文清分析，相關出口管制黑名單對一線大廠直接衝擊極小，但二線廠承壓，他表示，台灣主力代工廠與晶圓廠，主要直接對接北美雲端巨頭（CSP），並未直接供貨給名單中的中小型貿易商。
-
-同時，劉佩真也認為，短期內這次被點名台灣企業多屬於中小型貿易、物流或特定利基型業者，對台灣整體半導體製造龍頭的營收影響有限，但仍可能加劇相關零組件與伺服器代工廠的出貨遞延與行政成本。
-
-觀察後續影響，劉佩真分析，美方此次將台灣獨立分類並大動作執法，也明確釋出要求台灣科技業徹底阻斷洗產地與規避管制通道的訊號，長遠來看，台灣AI與半導體生態系，必須進一步強化內控機制與供應鏈透明度，才能在美中科技角力中確保自身的關鍵戰略地位與美方信任。
-
-黃文清指出，美國商務部正研議要求晶片商落實更嚴格的終端用戶追蹤，這使台灣伺服器組裝廠、IC通路商在接單時，必須向上下游層層追查「客戶的客戶」。
-
-美國商務部工業暨安全局公布新一波出口管制措施，根據美國聯邦公報（Federal Register）公開文件，台灣名下企業包括德晉科技（Skardin Industrial Corporation）、優必達台灣（Ubitus Taiwan Limited）、台灣天虎國際物流（Air Tiger Express Logistics （Taiwan） Co., Ltd.）、飛虎智能（Flying Tiger Technology Co., Ltd.）、華運國際物流（Fortune Global Logistics Co.）、長頴國際貿易（Long Wins Ltd.）、商富（Shang Fu Co., Ltd.）及塞席爾商速朋科技（Super Pendl Technology Co., Ltd.）、瑞仕通科技（Redstone Auto Electrics Co., Ltd.）及阿普洛科技（Alprotek Technology Limited）。（編輯：林淑媛）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：黃文清、劉佩真、人工智慧、AI
-
-
----
-### 中東戰爭爆發以來　荷莫茲海峽周邊發生逾200起商船遇襲事件
-
-*2026-12-19 15:53｜更新：2026-12-19 16:10｜施施*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1200x711_wmkn_278833029963_0.jpg&q=75" alt="法新社統計自中東戰爭爆發以來，荷莫茲海峽及周邊海域已發生至少200起商船遇襲事件。圖為船隻6月15日航行於荷莫茲海峽。（路透社）"></div><p align="center"><em>法新社統計自中東戰爭爆發以來，荷莫茲海峽及周邊海域已發生至少200起商船遇襲事件。圖為船隻6月15日航行於荷莫茲海峽。（路透社）</em></p>
-
-（中央社巴黎18日綜合外電報導）法新社彙整的事故通報資料顯示，自中東戰爭爆發以來，荷莫茲海峽（Strait of Hormuz）及周邊海域已發生至少200起經確認的商船遇襲事件。
-
-這條能源運輸要道已成為美伊戰爭的重要戰場之一。近月來，伊朗加強攻擊在美國協助下穿越海峽的船隻；美國也曾攻擊部分船舶，並試圖透過實施海上封鎖，在經濟上扼殺伊朗。
-
-國際海事組織（International Maritime Organization，IMO）指出，這些攻擊至少造成27名海員死亡、5人失蹤，另有超過60人受傷。
-
-船舶遇襲事件引發航運業及各界廣泛批評，各方呼籲交戰雙方勿將商船捲入衝突。
-
-根據國際海事組織及由西方國家海軍聯盟運作的聯合海事資訊中心（JMIC）事故通報，已確認的遇襲事件中，約有2/3以油輪為目標。
-
-海事數據供應商Kpler指出，近300天的衝突期間，至少有6艘船舶沉沒，其中2艘是在美軍攻擊後沉沒，另有2艘船舶受損嚴重，已無法修復。
-
-專家表示，這些統計數字可能低估了攻擊的實際規模。
-
-英國海事安全公司Orbital Risk Intelligence的凱利（Martin Kelly）告訴法新社，許多船東擔心通報事故會「影響保險費用、企業聲譽或與伊朗的關係」，因此不願通報。
-
-此外，部分通報不符合國際機構的嚴格查證標準，因此未納入已確認的遇襲事件統計。
-
-根據Kpler數據，12月10日至16日，經由這條戰略水道運輸的石油平均每日達990萬桶，約為戰前水準的58%。在承平時期，全球約1/5的海運石油及20%的液化天然氣（LNG）都經由荷莫茲海峽運輸。（編譯： 施施 ）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美伊戰爭、Kpler、荷莫茲海峽、美國、伊朗、國際海事組織
-
-
----
-### AI算力帶動散熱需求　北科大與產業共探智慧冷卻
-
-*2026-12-19 15:50｜更新：2026-12-19 16:01｜陳至中*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1476x900_wmkn_0_C20261219000086.jpg?w=1200&ssl=1&quality=75" alt="台北科技大學日前舉辦「AI冷卻．永續未來」技術研討會，邀集產業專家、歷屆系友及師生等與會，共同探討AI發展後帶動的散熱與能源效率議題。（北科大提供）中央社記者陳至中傳真 115年12月19日"></div><p align="center"><em>台北科技大學日前舉辦「AI冷卻．永續未來」技術研討會，邀集產業專家、歷屆系友及師生等與會，共同探討AI發展後帶動的散熱與能源效率議題。（北科大提供）中央社記者陳至中傳真 115年12月19日</em></p>
-
-（中央社記者 陳至中 台北19日電）台北科技大學舉辦「AI冷卻，永續未來」技術研討會，探討AI發展後帶動的散熱與能源效率議題，邀請產學專家一同探索節能與節水的平衡。
-
-台北科技大學今天發布新聞稿指出，能源與冷凍空調工程系系友會、新世代節能與AI散熱技術研究中心於18日共同舉辦研討會，探討人工智慧（AI）與高效能運算需求持續攀升下，如何兼顧散熱效率、能源使用與水資源永續。
-
-北科大能源與冷凍空調工程系系友會理事長凃煌秋表示，當全世界都在關注AI的算力，學界更應該關注支撐算力背後的冷卻能力。在AI的發展下，冷凍空調專業已從傳統環境溫控，延伸到半導體、AI資料中心及高科技產業的關鍵基礎建設。
-
-深耕冷凍空調產業40多年的凃煌秋強調，系友會除了凝聚系友情誼，更肩負產學資源鏈結與專業經驗傳承的使命。期盼透過技術研討會，將產業實務經驗及國際技術趨勢帶回母校，促進不同世代工程人才的交流與創新。
-
-金日實業總經理李世文在會中分享，他們歷經4年研發，已推出3種AI資料中心專用冷卻塔量產機型。業界有些設計可以減少耗水量，但卻增加耗能，由此可見資料中心須綜合考量區域氣候、水資源供應及能源成本，尋求整體系統效益的平衡。
-
-北科大副校長黃育賢表示，AI產業快速發展，散熱與能源效率已成為重要的技術課題。北科大作為技職教育的領航大學，須持續深化產學合作與實務教育，培育兼具專業技術與永續思維的工程人才，才能回應產業轉型需求。（編輯：李錫璋）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：AI資料中心、台北科技大學、人工智慧
 
 
 ---
@@ -668,7 +700,7 @@
 
 *2026-12-19 15:06｜更新：2026-12-19 16:11｜葉素萍*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1494x900_wmkn_0_C20261219000089.jpg?w=1200&ssl=1&quality=75" alt="副總統蕭美琴（右）19日出席凱達格蘭學校政經學院國家領導與發展策略班第31期結業典禮。（總統府提供）中央社記者葉素萍傳真 115年12月19日"></div><p align="center"><em>副總統蕭美琴（右）19日出席凱達格蘭學校政經學院國家領導與發展策略班第31期結業典禮。（總統府提供）中央社記者葉素萍傳真 115年12月19日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1494x900_wmkn_0_C20261219000089.jpg&q=75" alt="副總統蕭美琴（右）19日出席凱達格蘭學校政經學院國家領導與發展策略班第31期結業典禮。（總統府提供）中央社記者葉素萍傳真 115年12月19日"></div><p align="center"><em>副總統蕭美琴（右）19日出席凱達格蘭學校政經學院國家領導與發展策略班第31期結業典禮。（總統府提供）中央社記者葉素萍傳真 115年12月19日</em></p>
 
 （中央社記者 葉素萍 台北19日電）副總統蕭美琴今天表示，國家安全不僅是軍事議題，也包括天然災害防救及資通安全等挑戰，目前政府每天面臨超過200萬次資安攻擊，企業、醫療及金融機構也面臨風險。她並強調，國家安全、經濟繁榮及社會照顧同等重要，必須同步推動，才能提升台灣整體韌性。
 
@@ -896,21 +928,29 @@
 
 
 ---
-### 劉世芳化身防災士講師　指導青少年地震應變技能
+### 台積電帶動效應　德國薩克森邦21機構打造台灣樞紐
 
-*2026-12-19 13:02｜更新：2026-12-19 13:11｜吳書緯*
+*2026-12-19 16:47｜林尚縈*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1589x900_wmky_0_C20261219000047.jpg&q=75" alt="內政部長劉世芳（前排右4）19日出席首場青少年防災士專班，鼓勵學員將所學防災技能帶回家庭、分享給同儕。中央社記者吳書緯攝 115年12月19日"></div><p align="center"><em>內政部長劉世芳（前排右4）19日出席首場青少年防災士專班，鼓勵學員將所學防災技能帶回家庭、分享給同儕。中央社記者吳書緯攝 115年12月19日</em></p>
+（中央社記者 林尚縈 柏林19日專電）台積電赴德設廠帶動台德交流升溫，德國薩克森邦政府昨天公布由21家機構共同簽署的合作意向書，盼以半導體產業為基礎，將對台合作拓展至人才培育、學術研究及文化交流等領域，攜手打造德國「台灣樞紐」（Taiwan-Hub）。
 
-（中央社記者 吳書緯 台北19日電）內政部攜手台灣少年權益與福利促進聯盟，開設首場青少年防災士專班，內政部長劉世芳今天化身防災士講師，指導青少年在地震發生時的正確應變方式，鼓勵將所學防災技能帶回家庭、分享給同儕，讓防災觀念融入日常生活。
+薩克森（Sachsen）邦經濟部長潘特（Dirk Panter）表示，隨著歐洲半導體製造公司（ESMC）落腳德勒斯登（Dresden），台灣已走進薩克森邦的核心，下一步是將這項大型投資轉化為長期且廣泛的夥伴關係，讓薩克森成為台灣在德國的首選地。
 
-內政部發布新聞稿指出，為強化青少年防災知能，內政部與台灣少年權益與福利促進聯盟，針對12歲至18歲的青少年，開設首場青少年防災士專班，並以青少年的視角來編寫專屬教材，讓防災知識更容易理解，也更貼近青少年的日常生活。
+參與簽署意向書的21家機構橫跨產官學界及民間團體，包括德勒斯登、萊比錫（Leipzig）及開姆尼茲（Chemnitz）市政府、德勒斯登工業大學（TU Dresden）、佛羅恩霍夫（Fraunhofer）研究所、半導體產業協會「薩克森矽谷」（Silicon Saxony），以及德勒斯登台商會、德國薩克森邦－台灣交流協會等。
 
-劉世芳致詞時化身防災士講師，透過實作與互動教學，指導青少年在地震發生時跪地、趴下並護住頭頸，學習正確應變方式；她也鼓勵學生從自身做起，將所學防災技能帶回家庭、分享給同儕，讓防災觀念融入日常生活。
+根據意向書，合作目標除了吸引更多台灣企業及機構進駐，也包括協助薩克森企業開拓台灣市場、深化雙方科研與技術移轉合作，並招募台灣專業人才、技職培訓生及大學生。
 
-內政部強調，這次專班是培養「青少年防災種子」的重要起點，未來將持續擴大辦理，並轉化為青少年易讀易懂的內容，讓參訓青少年透過系統性的防災知識及技能訓練，使自己成為能夠自主防災應變，也能幫助別人的一員；同時也能將所學帶回校園，與同儕分享，並進一步延伸至家庭及生活周遭，形成由個人、家庭到校園的防災教育網絡。
+值得注意的是，改善台灣人在當地的生活體驗也被列為長期合作目標之一，希望透過文化及社會交流，讓赴德求學、工作的台灣人及其家屬更快融入當地生活。
 
-內政部進一步指出，過去防災士培訓主要以成人為對象，但青少年在認知發展、生活經驗及學習方式都和成人不同，這次專班除了培訓青少年防災士外，也期盼蒐集回饋與建議，期望更能理解青少年的想法，做為編寫防災士教材的重要養分。（編輯：林淑媛）1151219
+為整合各機構的對台交流資源，薩克森邦今年7月啟動「台灣事務窗口」（Taiwan Desk），11月2日舉行正式啟動會議，由邦經濟部主導協調各方合作，由包曾市（Bautzen）前市長、具法律及漢學背景的艾倫斯（Alexander Ahrens）擔任主要聯絡人。
+
+艾倫斯11月接受邦經濟部官網專訪時表示，長遠而言，希望薩克森之於台灣，能如同今日杜塞道夫（Düsseldorf）之於日本，在經濟、文化及社會層面建立緊密連結。杜塞道夫是歐洲重要的日本企業聚集地，當地發展出成熟的日本人社群及生活圈。
+
+台積電與博世（Bosch）、英飛凌（Infineon）及恩智浦（NXP）合資成立的歐洲半導體製造公司，正在德勒斯登興建台積電在歐洲的首座晶圓廠，投資規模逾100億歐元。
+
+邦政府發出的新聞稿指出，這是為德國史上規模最大的工業投資案之一，預計直接創造多達2000個工作機會，並帶動周邊供應鏈及服務業發展。
+
+根據薩克森邦經濟部統計，2025年薩克森對台出口額達17.4億歐元，台灣為該邦第11大出口市場。目前薩克森的高等教育機構、研究單位及企業與台灣已有約65項合作關係。（編輯：陳承功）1151219
 
 ---
 
@@ -928,7 +968,97 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：劉世芳、台灣少年權益與福利促進聯盟、內政部
+標籤：德勒斯登、台積電、薩克森邦、德國
+
+
+---
+### 微軟加速導入後量子加密技術　因應AI威脅
+
+*2026-12-19 16:40｜更新：2026-12-19 16:53｜劉淑琴*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261110%2F1080x720_wmkn_870648659062_0.jpg&q=75" alt="微軟Logo。（路透社）"></div><p align="center"><em>微軟Logo。（路透社）</em></p>
+
+（中央社華盛頓18日綜合外電報導）美國國家安全局（NSA）警告，人工智慧（AI）技術突破對密碼學構成重大威脅後，微軟（Microsoft）今天表示，將加速在關鍵產品與服務中導入更強大的後量子密碼技術。
+
+路透社報導，此舉反映外界日益擔憂，AI技術進展可能削弱現行廣泛使用的加密方式，促使科技公司加快轉向後量子密碼學，以因應強大量子電腦可能發動的攻擊。
+
+微軟表示，已將關鍵產品與服務轉換為混合式密碼技術的目標時程，從2029年提前至2027年底。
+
+混合式密碼技術結合傳統加密方式與後量子密碼演算法。
+
+本月稍早，Alphabet旗下Google與Mozilla表示，旗下瀏覽器將逐步停止使用廣泛採用的P-256橢圓曲線密碼學標準。
+
+微軟今天也加入Linux基金會旗下的「後量子密碼學聯盟」（Post-Quantum Cryptography Alliance），共同制定相關標準，讓企業無須重新撰寫應用程式，就能替換加密演算法。
+
+微軟表示，將於2027年初推出新的資安工具，協助企業辨識過時的加密技術、評估安全漏洞，並排定升級優先順序。
+
+微軟補充，相關措施包括Microsoft Security Exposure Management與Microsoft Perception旗下的計畫，以及用於辨識原始碼中密碼學風險的自動化工具。
+
+微軟計畫於2027年1月底公布加密技術轉型藍圖的進一步細節。（編譯： 劉淑琴 ）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國國家安全局、人工智慧、微軟、Google
+
+
+---
+### 中東戰爭爆發以來　荷莫茲海峽周邊發生逾200起商船遇襲事件
+
+*2026-12-19 15:53｜更新：2026-12-19 16:10｜施施*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1200x711_wmkn_278833029963_0.jpg&q=75" alt="法新社統計自中東戰爭爆發以來，荷莫茲海峽及周邊海域已發生至少200起商船遇襲事件。圖為船隻6月15日航行於荷莫茲海峽。（路透社）"></div><p align="center"><em>法新社統計自中東戰爭爆發以來，荷莫茲海峽及周邊海域已發生至少200起商船遇襲事件。圖為船隻6月15日航行於荷莫茲海峽。（路透社）</em></p>
+
+（中央社巴黎18日綜合外電報導）法新社彙整的事故通報資料顯示，自中東戰爭爆發以來，荷莫茲海峽（Strait of Hormuz）及周邊海域已發生至少200起經確認的商船遇襲事件。
+
+這條能源運輸要道已成為美伊戰爭的重要戰場之一。近月來，伊朗加強攻擊在美國協助下穿越海峽的船隻；美國也曾攻擊部分船舶，並試圖透過實施海上封鎖，在經濟上扼殺伊朗。
+
+國際海事組織（International Maritime Organization，IMO）指出，這些攻擊至少造成27名海員死亡、5人失蹤，另有超過60人受傷。
+
+船舶遇襲事件引發航運業及各界廣泛批評，各方呼籲交戰雙方勿將商船捲入衝突。
+
+根據國際海事組織及由西方國家海軍聯盟運作的聯合海事資訊中心（JMIC）事故通報，已確認的遇襲事件中，約有2/3以油輪為目標。
+
+海事數據供應商Kpler指出，近300天的衝突期間，至少有6艘船舶沉沒，其中2艘是在美軍攻擊後沉沒，另有2艘船舶受損嚴重，已無法修復。
+
+專家表示，這些統計數字可能低估了攻擊的實際規模。
+
+英國海事安全公司Orbital Risk Intelligence的凱利（Martin Kelly）告訴法新社，許多船東擔心通報事故會「影響保險費用、企業聲譽或與伊朗的關係」，因此不願通報。
+
+此外，部分通報不符合國際機構的嚴格查證標準，因此未納入已確認的遇襲事件統計。
+
+根據Kpler數據，12月10日至16日，經由這條戰略水道運輸的石油平均每日達990萬桶，約為戰前水準的58%。在承平時期，全球約1/5的海運石油及20%的液化天然氣（LNG）都經由荷莫茲海峽運輸。（編譯： 施施 ）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美伊戰爭、Kpler、荷莫茲海峽、美國、伊朗、國際海事組織
 
 
 ---
@@ -936,7 +1066,7 @@
 
 *2026-12-19 15:31｜更新：2026-12-19 15:46｜洪培英*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1200x800_wmkn_786828460341_0.jpg?w=1200&ssl=1&quality=75" alt="南美洲國家厄瓜多總統13日宣布，全國因強降雨與洪水進入緊急狀態。圖為西部城鎮聖維森特民眾乘車穿越積淹水的路段。（路透社）"></div><p align="center"><em>南美洲國家厄瓜多總統13日宣布，全國因強降雨與洪水進入緊急狀態。圖為西部城鎮聖維森特民眾乘車穿越積淹水的路段。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1200x800_wmkn_786828460341_0.jpg&q=75" alt="南美洲國家厄瓜多總統13日宣布，全國因強降雨與洪水進入緊急狀態。圖為西部城鎮聖維森特民眾乘車穿越積淹水的路段。（路透社）"></div><p align="center"><em>南美洲國家厄瓜多總統13日宣布，全國因強降雨與洪水進入緊急狀態。圖為西部城鎮聖維森特民眾乘車穿越積淹水的路段。（路透社）</em></p>
 
 （中央社基多18日綜合外電報導）南美洲國家厄瓜多持續受到聖嬰現象影響，當地緊急救援單位表示，西部城鎮聖維森特及曼塔今天遭受強烈洪水侵襲，至少造成11人死亡，另有12人失蹤。
 
@@ -1149,100 +1279,6 @@ Google未立即回覆置評請求。（編譯： 劉淑琴 ）1151219
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國國籍暨移民局、盧比歐、美國國務院、國土安全部、川普政府、川普
-
-
----
-### 彭博：黃仁勳之女黃敏珊展現親和力　助黃家重拾公司影響力
-
-*2026-12-19 14:09｜更新：2026-12-19 14:18*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x1334_wmky_34071794077500_202605250148000003.jpg&q=75" alt="輝達執行長黃仁勳女兒的黃敏珊（前）今年5月現身台北市中山區餐廳用餐。（中央社檔案照片）"></div><p align="center"><em>輝達執行長黃仁勳女兒的黃敏珊（前）今年5月現身台北市中山區餐廳用餐。（中央社檔案照片）</em></p>
-
-（中央社華盛頓18日綜合外電報導）輝達（Nvidia）執行長黃仁勳的女兒黃敏珊（Madison Huang）月初在華府舉行的GTC大會上率領一行人巡視展場，並與合作夥伴及與會者合影互動，傳達黃家重新回到檯面的訊息。
-
-彭博（Bloomberg News）報導，黃仁勳臨時現身一場座談會後，女兒黃敏珊也率領一行人走進展場。隨行人員包括維安、行銷人員及其他公司高層，哥哥黃勝斌（Spencer Huang）也在其中。
-
-黃敏珊6年前加入輝達，如今已是公司內部舉足輕重的人物，影響力遠超過其活動策劃和行銷的正式職務。她掌握公司對外溝通，父親公開露面時也常陪在身邊，是公司內部接近黃仁勳的重要管道，許多人形容她像是父親的幕僚長。
-
-彭博訪問逾12名輝達的現任、前任員工與公司相關人士。他們表示，黃敏珊升遷迅速、作風直接，在公司內部評價兩極；有人肯定她的熱情、行銷能力及跟上父親快節奏的本事，也有人認為她的影響力並非靠實力取得，且缺乏技術知識。
-
-受訪者指出，35歲的黃敏珊與父親一樣，要求員工高度投入，包括日夜不停工作及週末開會。她曾在公開場合斥責資淺員工，也會對高階主管發飆。黃仁勳也曾開玩笑地說，要派女兒去「整頓員工」。
-
-今年秋天，黃仁勳的婚外情曝光，引發外界前所未見的關注。據與黃敏珊共事者表示，在黃仁勳缺席前與缺席的11天期間，她一度低調許多，減少發送群組訊息，也很少在視訊會議發言。黃仁勳回歸後，她似乎調整作風，近幾週不僅減少嚴厲批評，甚至不時大力稱讚員工。「紐約時報」報導，黃敏珊因員工抱怨其管理方式，曾接受管理教練指導。
-
-黃敏珊曾說，她最初考慮追隨父母腳步研讀工程，但後來她與父親都認為，專注自己更有興趣的領域較合適。她曾在法國精品集團酩悅軒尼詩－路易威登集團（LVMH）任職3年，負責高級旅館、香水及糕點行銷，也曾在倫敦藍帶廚藝學院（Le Cordon Bleu London）等烹飪學校進修。
-
-她2020年加入輝達，2022年擔任行銷經理時年薪約16萬美元，此後迅速晉升；根據公司文件，她目前年薪已超過100萬美元。
-
-她也協助維繫公司與重要客戶的關係。今年5月，她與家人赴台，在台積電創辦人張忠謀家中共進晚餐；7月則在舊金山陪同父親與三星電子（Samsung Electronics）、SK海力士（SK Hynix）等企業領袖會見南韓總統。她也參與維繫包括西門子（Siemens）在內的工業客戶關係。
-
-曾與黃敏珊共事的人士說，黃敏珊很少直接提及父親，但會藉由提前談論尚未公布的策略變動，展現特殊身分。她曾稱輝達是「家族企業」，一方面因為家人在公司任職，另一方面也因員工「像個大家庭」。
-
-然而，用人唯親仍是家族企業難以擺脫的負面觀感，黃仁勳對此說法並不認同。儘管有人揣測黃敏珊可能接班，黃仁勳10月表示，執行長職位不是繼承而來，若黃敏珊或兒子黃勝斌有此抱負，就必須靠自己爭取。
-
-多年來輝達缺乏接班計畫，一直令部分人士憂心；黃仁勳重新出任執行長後，要求他說明接班安排的壓力更大。他在國會作證時也遭追問，但他拒絕做出任何承諾。（編譯：施施）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：黃敏珊、GTC大會、輝達、黃仁勳、彭博、三星電子
-
-
----
-### 川普會李在明　美方著重對韓貿易逆差、駐韓美軍
-
-*2026-12-19 13:11｜更新：2026-12-19 13:14｜楊啟芳*
-
-（中央社記者 楊啟芳 首爾19日專電）韓國總統李在明與美國總統川普（Donald Trump）今天在佛羅里達進行會談，雙方重申造船合作意願，李在明並呼籲加速核動力潛艦、核能等議題的協商，川普則著重於美國對韓貿易逆差及駐韓美軍費用等問題。
-
-根據韓聯社報導，青瓦台國家安保室長魏聖洛今天在當地進行簡報時表示，這場會談從當地時間下午4時8分持續至下午6時左右，歷時約2小時。
-
-魏聖洛表示，在這次會談中，總統李在明為使去年10月慶州韓美領袖會談達成共識的核動力潛艦、核能等安全領域議題取得實質進展，呼籲川普給予關注與協助，以加速兩國間的協商。
-
-雙方也針對包括造船領域在內的經濟合作展開討論，韓美領袖重申兩國在造船領域的合作意願，並一致認為，包括軍艦建造在內的造船領域，是能同時為兩國經濟與安全做出貢獻的戰略合作領域。
-
-雙方也肯定透過韓國企業對美投資等方式，兩國造船合作的基礎正逐步擴大，並同意加快努力，以取得具體成果。
-
-魏聖洛指出，李在明也提議，在不斷變化的安全環境下，維持穩固的韓美聯合防衛態勢，並持續緊密合作，進一步強化韓美同盟。李在明尤其說明韓國強化自主國防能力的情況，並表示韓國將善盡身為盟友的責任。
-
-川普則提及歷史悠久的韓美同盟重要性，並表示期待就美國對韓國的貿易逆差及駐韓美軍駐紮費用等各項議題緊密合作，使兩國同盟未來在軍事及經濟方面朝更加互惠的方向發展。魏聖洛指出，美方尤其著重討論日益擴大的貿易逆差問題。
-
-在朝鮮半島和平議題方面，李在明呼籲川普持續關注並發揮作用，包括推動美國與北韓對話，以實現朝鮮半島持續的和平。川普重申與北韓對話的意願，雙方也同意就此持續緊密溝通與合作。
-
-魏聖洛表示，這次會談的重要意義在於雙方檢視韓美同盟當前面臨的課題，並透過坦誠對話，就互惠發展方向進行深入討論。
-
-另外，魏聖洛說明，兩國領袖在會談轉為非公開形式後，移至俱樂部內的「圖書館酒吧」，一邊享用簡單餐點及飲品，一邊繼續交談。魏聖洛指出，根據美方說明，圖書館酒吧是川普與非常親近的朋友共享餐點、飲品及交流的場所，在這裡安排領袖間的行程相當罕見。（編輯：田瑞華）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：核動力潛艦、魏聖洛、駐韓美軍、貿易逆差、李在明、佛羅里達、北韓、川普
 
 
 ---
@@ -1500,7 +1536,7 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 ---
 ### 沙丘3電影服裝靈感來自達賴喇嘛　中國試映場取消
 
-*2026-12-18 23:20｜更新：2026-12-19 07:28｜廖文綺*
+*2026-12-18 23:20｜更新：2026-12-19 17:25｜廖文綺*
 
 （中央社台北18日電）科幻史詩電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。外界認為，與電影劇組日前在海外採訪中透露男主角「甜茶」片中服裝造型靈感來自達賴喇嘛有關。
 
@@ -1538,33 +1574,33 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 
 
 ---
-### 南華早報：美中俄峰會爭辯二戰表述　美建議稱中華民國
+### 美增出口管制清單　專家：恐加劇零組件與伺服器代工廠出貨遞延
 
-*2026-12-18 22:13｜更新：2026-12-19 07:52｜廖文綺*
+*2026-12-19 16:01｜更新：2026-12-19 16:19｜鍾榮峰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261119%2F1024x682_wmkn_73795981248_0.jpg&q=75" alt="俄羅斯總統普丁（左）、中國國家主席習近平（中）及美國總統川普（右）11月19日展開美中俄領袖會談。（美聯社）"></div><p align="center"><em>俄羅斯總統普丁（左）、中國國家主席習近平（中）及美國總統川普（右）11月19日展開美中俄領袖會談。（美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x1333_wmky_51134851887561_202312040137000000.jpg&q=75" alt="進出口示意圖。（中央社檔案照片）"></div><p align="center"><em>進出口示意圖。（中央社檔案照片）</em></p>
 
-（中央社台北18日電）港媒揭露，11月在深圳舉行的美中俄三方會談，對二戰歷史表述出現爭論，美國建議使用各國當時的國名，即「中華民國」與「蘇聯」。3國在核武管制方面態度也不一致。顯示美中俄在全球重要議題上仍存在巨大分歧。
+（中央社記者 鍾榮峰 台北19日電）美國今天新增實體出口管制清單，台灣10家企業入列。台灣經濟研究院產經資料庫總監劉佩真分析，美國對台灣半導體及人工智慧AI供應鏈合規審查全面升級，美方重點鎖定轉運先進半導體與伺服器的物流、貿易及系統業者，顯示未來台灣供應鏈在接單、出貨與客戶背景審查等，將面臨更嚴格限制，可能加劇相關零組件與伺服器代工廠的出貨遞延與增加行政成本。
 
-美中俄元首11月19日在深圳舉行歷史性三方會談，會後發表「和平宣言」，對推動聯合國改革、能源穩定與防止核擴散等方面達成共識。
+台新投顧策略長黃文清指出，相關出口管制黑名單未波及台積電、鴻海、廣達等一線大廠，但二線廠承壓，美國將更嚴格要求晶片商落實終端用戶追蹤，這將使台灣伺服器組裝廠及IC通路商接單時，必須向上下游層層追查「客戶的客戶」。
 
-香港南華早報17日引述3名知情人士報導，在會談前的協商過程，三方激烈爭論。
+美國商務部工業暨安全局公布新一波出口管制措施，將47個實體列入出口管制清單，其中台灣名下有10家企業及2名個人入列。
 
-知情人士指出，中國官員提議在領袖聲明中加入3國在第二次世界大戰期間聯手對抗日本的內容。美國官員則反對這項提議，並表示若納入這段文字，聲明也須另列條款，要求伊朗放棄核武。
+中央社記者透過電郵方式詢問德晉科技、優必達台灣、飛虎智能等，截稿為止，相關公司並未回覆。
 
-據知情人士表示，華府還提議，在涉及第二次世界大戰的表述中，應使用各國當時的國名，即「中華民國」與「蘇聯」，但遭北京拒絕。
+劉佩真指出，美國這項新規將台灣企業與個人列入實體清單，對台灣半導體及人工智慧AI供應鏈最直接的衝擊在於合規審查全面升級，美方重點鎖定轉運先進半導體與伺服器的物流、貿易及系統業者，未來台灣供應鏈在接單、出貨與客戶背景審查上，將面臨更嚴格的限制。
 
-中國國家主席習近平9月訪問華府時，中美發布的聯合聲明中提到，中美「是二戰盟友，並肩作戰贏得戰爭勝利」。陸委會當時多次強調，二戰期間真正與美國並肩作戰的是中華民國，中華民國才是美國盟友。
+劉佩真指出，此次美方新規釋出訊號，任何間接將敏感算力流向中國的風險，都可能招致連帶制裁，此次管制範圍延伸至包含美國技術的境外製造產品，這將迫使台灣上下游廠商重新檢視合作夥伴的合規性，以免誤觸美方紅線。
 
-最後和平宣言中沒有出現關於二戰歷史相關表述。但習近平在總結講話時提到，「3國都記得二戰期間並肩作戰的歷史」。俄羅斯總統普丁（Vladimir Putin）也提到，3國因「二戰戰勝國身分」而團結在一起。
+黃文清分析，相關出口管制黑名單對一線大廠直接衝擊極小，但二線廠承壓，他表示，台灣主力代工廠與晶圓廠，主要直接對接北美雲端巨頭（CSP），並未直接供貨給名單中的中小型貿易商。
 
-川普則未提及二戰，他強調3國共同應對其他國家擴散核武的威脅至關重要，並表示，「這正是我們在伊朗採取的行動…我們絕不能讓伊朗擁有核武」。
+同時，劉佩真也認為，短期內這次被點名台灣企業多屬於中小型貿易、物流或特定利基型業者，對台灣整體半導體製造龍頭的營收影響有限，但仍可能加劇相關零組件與伺服器代工廠的出貨遞延與行政成本。
 
-知情人士指出，北京則不願在會中討論核武管制，但較願意討論關於降低核風險、防止誤判的機制。
+觀察後續影響，劉佩真分析，美方此次將台灣獨立分類並大動作執法，也明確釋出要求台灣科技業徹底阻斷洗產地與規避管制通道的訊號，長遠來看，台灣AI與半導體生態系，必須進一步強化內控機制與供應鏈透明度，才能在美中科技角力中確保自身的關鍵戰略地位與美方信任。
 
-知情人士還透露，日本官員曾就中美聲明提及二戰一事向華府表達關切，並敦促美方避免類似情況再次發生。但即使日本沒有介入，美國國務院也會反對納入相關內容。
+黃文清指出，美國商務部正研議要求晶片商落實更嚴格的終端用戶追蹤，這使台灣伺服器組裝廠、IC通路商在接單時，必須向上下游層層追查「客戶的客戶」。
 
-知情人士說：「（美國國務院）了解北京試圖在東京方面採取的伎倆，以及北京與（日本首相）高市之間的爭端」。（編輯： 廖文綺 /馮昭）1151218
+美國商務部工業暨安全局公布新一波出口管制措施，根據美國聯邦公報（Federal Register）公開文件，台灣名下企業包括德晉科技（Skardin Industrial Corporation）、優必達台灣（Ubitus Taiwan Limited）、台灣天虎國際物流（Air Tiger Express Logistics （Taiwan） Co., Ltd.）、飛虎智能（Flying Tiger Technology Co., Ltd.）、華運國際物流（Fortune Global Logistics Co.）、長頴國際貿易（Long Wins Ltd.）、商富（Shang Fu Co., Ltd.）及塞席爾商速朋科技（Super Pendl Technology Co., Ltd.）、瑞仕通科技（Redstone Auto Electrics Co., Ltd.）及阿普洛科技（Alprotek Technology Limited）。（編輯：林淑媛）1151219
 
 ---
 
@@ -1572,7 +1608,7 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1582,7 +1618,7 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：美中俄峰會、普丁、蘇聯、第二次世界大戰、核武、伊朗、習近平、深圳、川普
+標籤：黃文清、劉佩真、人工智慧、Ltd.、AI
 
 
 ---
@@ -1984,7 +2020,7 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 
 （中央社紐約18日綜合外電報導）市場對人工智慧（AI）投資熱潮能否持續的疑慮減輕，美股今天連續第3天上漲，延續強勁反彈走勢。
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260721/2000x1333_wmky_66756082202788_202208230002000000.jpg?w=1200&ssl=1&quality=75" alt="圖為美國紐約證券交易所外觀。（中央社檔案照片）"></div><p align="center"><em>圖為美國紐約證券交易所外觀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260721%2F2000x1333_wmky_66756082202788_202208230002000000.jpg&q=75" alt="圖為美國紐約證券交易所外觀。（中央社檔案照片）"></div><p align="center"><em>圖為美國紐約證券交易所外觀。（中央社檔案照片）</em></p>
 
 道瓊工業指數終場上漲600.84點，或1.23%，收在49574.63點。
 
@@ -2058,7 +2094,7 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 
 美光財測未滿足市場期待 早盤重挫逾10%
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/800x600_wmky_220416203735_0.jpg?w=1200&ssl=1&quality=75" alt="美光科技企業標誌。（中央社檔案照片）"></div><p align="center"><em>美光科技企業標誌。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F800x600_wmky_220416203735_0.jpg&q=75" alt="美光科技企業標誌。（中央社檔案照片）"></div><p align="center"><em>美光科技企業標誌。（中央社檔案照片）</em></p>
 
 （中央社紐約18日綜合外電報導）美股今天早盤走高，主要指數在經歷幾個交易日的劇烈波動後，可望週線收紅，但美國記憶體晶片大廠美光科技財測未滿足市場期待，股價重挫逾10%。
 
@@ -2087,65 +2123,3 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美光科技、那斯達克指數、英特爾、輝達、道瓊工業指數、美股、早盤
-
-
----
-### 東協財經／竣邦-KY增資越南1.15億元　擬建廠購置設備
-
-*2026-12-18 20:27*
-
-機能布料廠竣邦-KY今天代子公司J&B Vietnam Holding Ltd.公告董事會決議現金增資越南子公司J&B Textile Vietnam Co., Ltd.，總金額350萬美元（約新台幣1.15億元）。
-
-掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
-
-（中央社台北18日電）機能布料廠竣邦-KY今天代子公司J&B Vietnam Holding Ltd.公告董事會決議現金增資越南子公司J&B Textile Vietnam Co., Ltd.，總金額350萬美元（約新台幣1.15億元）。
-
-竣邦-KY表示，此次交易目的為興建廠房及設備購置所需資金。
-
-竣邦-KY持續推進越南布局，越南織染2廠今年7月動工後，目前工程進度順利，預計2027年3月完成廠房建置，目標2027年第4季投產；已提前展開品牌合作與訂單洽談，產能建置與市場開發同步進行中。1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：竣邦-KY、越南、Ltd.
-
-
----
-### 東協財經／金居通過馬來西亞銅箔廠投資計畫　上限130億元
-
-*2026-12-18 20:25*
-
-掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
-
-（中央社台北18日電）銅箔廠金居今天表示，董事會決議通過馬來西亞銅箔廠投資計畫，預計投資金額約新台幣130億元內，投資日期為2027年第1季至2029年第4季。
-
-金居指出，因應全球人工智慧產業蓬勃發展、高速運算及高速傳輸相關應用產品對高階低粗糙度銅箔（HVLP）需求持續成長，將擴充生產規模、完善全球產能布局及提升國際市場競爭力，擬於馬來西亞吉打州居林工業區籌建銅箔廠。
-
-金居說明，資金來源為自有資金及外部籌資。1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：馬來西亞、金居

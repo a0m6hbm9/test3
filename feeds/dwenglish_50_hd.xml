@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-19T08:53:00+00:00</updated>
+  <updated>2026-12-19T09:22:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf</id>
+    <title>Trump eyes talks with North Korea's Kim Jong Un 'next year'</title>
+    <updated>2026-12-19T09:22:00+00:00</updated>
+    <content type="html"><![CDATA[<p>While hosting South Korea's president, US President Donald Trump said he expected to meet Kim Jong Un. He also threatened to withdraw US troops from the allied country unless the two sides reached a deal over costs.
+</p>]]></content>
+    <link href="https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf"/>
+    <summary>While hosting South Korea's president, US President Donald Trump said he expected to meet Kim Jong Un. He also threatened to withdraw US troops from the allied country unless the two sides reached a deal over costs.</summary>
+    <category term="News"/>
+    <published>2026-12-19T09:22:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/china-dune-premier-canceled-amid-rumored-costume-furore/a-80265577?maca=en-rss-en-all-1573-rdf</id>
     <title>China 'Dune' premier canceled amid rumored costume furore</title>
@@ -218,17 +229,6 @@
     <summary>Japan has revamped its security strategy and hiked its defense budget with the government citing "a strong sense of crisis" as prompting the move. The shift will allow Japan to fight in a prolonged regional conflict.</summary>
     <category term="News"/>
     <published>2026-12-18T12:31:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-rdf</id>
-    <title>German states approve commission to explore banning far-right AfD</title>
-    <updated>2026-12-18T11:19:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Germany's Bundesrat has voted to set up a working group to assess legal grounds for banning the far-right Alternative for Germany party (AfD) or cutting off its public funding.
-</p>]]></content>
-    <link href="https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Germany's Bundesrat has voted to set up a working group to assess legal grounds for banning the far-right Alternative for Germany party (AfD) or cutting off its public funding.</summary>
-    <category term="News"/>
-    <published>2026-12-18T11:19:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-all-1573-rdf</id>

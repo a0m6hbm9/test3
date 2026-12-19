@@ -110,7 +110,7 @@
 
 梁杰財告別式湧人潮 11歲兒捧牌位送父最後一程
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113700.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113700.jpg&q=75"></div>
 
 總統召開策勵營 10縣市首長當選人齊聚黨中央
 
@@ -162,9 +162,9 @@
 
 這回講師名單，包括行政院長卓榮泰、國安會諮詢委員黃重諺，另外還有即將卸任的嘉義縣長翁章梁，唯一連任的屏東縣長周春米也將以「學姊」之姿分享地方治理經驗。屏東縣長當選人周春米說：「我也是要再連任，所以我也還有四年的功課跟任務，後面可能有一點點時間，可以跟大家分享這四年的心得。」民進黨中央大陣仗舉辦交流活動，就盼未來四年，10個綠營執政縣市，能夠交出完美成績單。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113695.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113695.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113694.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113694.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113693.jpg&q=75"></div>
 
@@ -382,7 +382,7 @@ CNN：美軍研議對古巴採取軍事行動 高層已召開會議
 
 紐時：川普政府繞過國會 推動約70億美元對以色列軍售
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611213103651.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611213103651.jpg&q=1"></div>
 
 標籤：參議院、英國、首相
 
@@ -462,7 +462,7 @@ CNN：美軍研議對古巴採取軍事行動 高層已召開會議
 
 最後的氣象小叮嚀，再次提醒您，冷氣團來襲，週日、週一氣溫急凍，一定要做好保暖工作，而今天鋒面通過，部分地區風勢偏強，外出要小心，另外，追雪族看過來，週日海拔3500公尺以上的高山，降雪機率，以上這一節的氣象資訊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113694.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113694.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113693.jpg&q=75"></div>
 

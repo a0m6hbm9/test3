@@ -2,7 +2,7 @@
 
 *2026-12-19 17:00｜张俊*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/318e16b851b9e8a87f004487d4672e6491f400e6936a2ca070940ee5844a1f6b?w=800&ssl=1&quality=75" alt="传染病管理局工作人员展示冠病和流感的预测趋势图。当局每周预测未来四周的疾病走势，为传染病防控提供参考。 （曾坤顺摄）"></div><p align="center"><em>传染病管理局工作人员展示冠病和流感的预测趋势图。当局每周预测未来四周的疾病走势，为传染病防控提供参考。 （曾坤顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F318e16b851b9e8a87f004487d4672e6491f400e6936a2ca070940ee5844a1f6b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="传染病管理局工作人员展示冠病和流感的预测趋势图。当局每周预测未来四周的疾病走势，为传染病防控提供参考。 （曾坤顺摄）"></div><p align="center"><em>传染病管理局工作人员展示冠病和流感的预测趋势图。当局每周预测未来四周的疾病走势，为传染病防控提供参考。 （曾坤顺摄）</em></p>
 
 每逢岁末，出国旅游和聚会活动增多，也是呼吸道疾病的高发期。新加坡当局借助人工智能等技术，每周针对未来四周的冠病和流感走势作出内部预测，以便及早做好防疫准备。
 
@@ -14,9 +14,9 @@
 
 传染病管理局空气与飞沫传播疾病署署长赛伊德（Zubaidah Said）医生说：“有了这些数据，我们不仅能了解当前情况，也能预判未来几周可能出现的趋势，从而做好更充分的准备。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/862b39e82dd562e83dd6f608c0a9ae21a89ad4c46a43262a886c0aa179d8835c?w=800&ssl=1&quality=75" alt="默沙东21价肺炎球菌疫苗获批 本地成年人可接种"></div><p align="center"><em>默沙东21价肺炎球菌疫苗获批 本地成年人可接种</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F862b39e82dd562e83dd6f608c0a9ae21a89ad4c46a43262a886c0aa179d8835c&q=75" alt="默沙东21价肺炎球菌疫苗获批 本地成年人可接种"></div><p align="center"><em>默沙东21价肺炎球菌疫苗获批 本地成年人可接种</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a86878849021801c765c673a4318ca118763fa8561f71ca9d1868b6f430e264?w=800&ssl=1&quality=75" alt="全球禽流感疫情持续蔓延 新加坡飞禽公园展开疫苗接种试点"></div><p align="center"><em>全球禽流感疫情持续蔓延 新加坡飞禽公园展开疫苗接种试点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a86878849021801c765c673a4318ca118763fa8561f71ca9d1868b6f430e264&q=75" alt="全球禽流感疫情持续蔓延 新加坡飞禽公园展开疫苗接种试点"></div><p align="center"><em>全球禽流感疫情持续蔓延 新加坡飞禽公园展开疫苗接种试点</em></p>
 
 她指出，传染病预测平台使用的AI模型参考国际标准，并结合本地情况开发。不过，预测结果只是当局评估呼吸道疾病形势的多项指标之一。
 
@@ -40,13 +40,13 @@
 
 各诊所采集的样本随后送往国家公共卫生实验室，利用可同时检测22种呼吸道病原体的多重分子检测技术进行分析，以了解各类病原体在社区的传播情况。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/88fce760dc26a78b73c321d338a7027ffd5be141409bc8602b82f6fb608a5d19?w=800&ssl=1&quality=75" alt="260多家参与监测计划的诊所采集的样本，由传染病管理局工作人员（窗口外橙色制服者）送至国家公共卫生实验室进行检测分析。（曾坤顺摄）"></div><p align="center"><em>260多家参与监测计划的诊所采集的样本，由传染病管理局工作人员（窗口外橙色制服者）送至国家公共卫生实验室进行检测分析。（曾坤顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88fce760dc26a78b73c321d338a7027ffd5be141409bc8602b82f6fb608a5d19&q=75" alt="260多家参与监测计划的诊所采集的样本，由传染病管理局工作人员（窗口外橙色制服者）送至国家公共卫生实验室进行检测分析。（曾坤顺摄）"></div><p align="center"><em>260多家参与监测计划的诊所采集的样本，由传染病管理局工作人员（窗口外橙色制服者）送至国家公共卫生实验室进行检测分析。（曾坤顺摄）</em></p>
 
 为进一步了解病毒的演变情况，科研人员也会对部分流感或冠病病毒检测呈阳性的样本进行全基因组测序，以识别具有公共卫生意义的新变异株及基因突变。流感病毒的测序数据也有助当局了解社区流行的病毒株与疫苗所针对的病毒株之间的差异。
 
 传染病管理局将实验室检测结果与求诊人次、住院情况及疾病严重程度等监测数据相结合，以掌握疾病传播趋势，并评估呼吸道疾病对本地人口的整体影响。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/46cb009de85eb07b3d2b04b647f721a73a8c1951493d254d366e6ca23ab69412?w=800&ssl=1&quality=75" alt="国家公共卫生实验室科研人员检测从各诊所采集的样本，以鉴定患者感染的呼吸道病原体。（曾坤顺摄）"></div><p align="center"><em>国家公共卫生实验室科研人员检测从各诊所采集的样本，以鉴定患者感染的呼吸道病原体。（曾坤顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46cb009de85eb07b3d2b04b647f721a73a8c1951493d254d366e6ca23ab69412&q=75" alt="国家公共卫生实验室科研人员检测从各诊所采集的样本，以鉴定患者感染的呼吸道病原体。（曾坤顺摄）"></div><p align="center"><em>国家公共卫生实验室科研人员检测从各诊所采集的样本，以鉴定患者感染的呼吸道病原体。（曾坤顺摄）</em></p>
 
 钟伊诊所早在2020年就已参与流感样疾病监测计划。今年12月以来，诊所每天接诊约30名至50名呼吸道疾病患者，比11月同期增加约三成，每天有一名至五名患者自愿参与监测计划。
 
@@ -62,7 +62,7 @@
 
 *2026-12-19 17:00｜刘芸如*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8460cbea7cd4186b848709673c134bc0c803af6ea80a0eabf694388cabe3ad0?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8460cbea7cd4186b848709673c134bc0c803af6ea80a0eabf694388cabe3ad0&q=75"></div>
 
 首次约会就该去小贩中心？关于红娘的五个奇葩问题
 
@@ -82,7 +82,7 @@
 
 *2026-12-19 15:56｜李高乐*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c57e7fdc3483d3c9b4dc37d025e312729c073603109d25e99c1f0f8c76a3f054?w=800&ssl=1&quality=60" alt="妇女（右）涉偷窃正协助警方调查。 （受访者提供）"></div><p align="center"><em>妇女（右）涉偷窃正协助警方调查。 （受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc57e7fdc3483d3c9b4dc37d025e312729c073603109d25e99c1f0f8c76a3f054%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="妇女（右）涉偷窃正协助警方调查。 （受访者提供）"></div><p align="center"><em>妇女（右）涉偷窃正协助警方调查。 （受访者提供）</em></p>
 
 七旬妇疑在宏茂桥坊偷走一件价值35元的衣服，两天后又出现在同一摊位，遭店员当面对质。店员指妇女起初矢口否认，直到看了闭路电视画面才认账。警方到场调查。
 
@@ -94,9 +94,9 @@
 
 她说，当时忙着招呼其他顾客，没留意妇女的举动，不过对面商店的店员目睹了整个过程。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/aded4ba1bca0ae1be72d54a3a17cc1c34a88e8164f0bb1bbced92bf5f6c4c71b?w=800&ssl=1&quality=75" alt="涉在多家超市零售店偷窃 11名男女下星期面控"></div><p align="center"><em>涉在多家超市零售店偷窃 11名男女下星期面控</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faded4ba1bca0ae1be72d54a3a17cc1c34a88e8164f0bb1bbced92bf5f6c4c71b&q=75" alt="涉在多家超市零售店偷窃 11名男女下星期面控"></div><p align="center"><em>涉在多家超市零售店偷窃 11名男女下星期面控</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/89596bce06cba44e08c1f8bc337b7b345bafbc6a8ea7a96c3efb5d787a9b3399?w=800&ssl=1&quality=75" alt="妹游说姐合伙行窃 偷美妆品上网转卖"></div><p align="center"><em>妹游说姐合伙行窃 偷美妆品上网转卖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F89596bce06cba44e08c1f8bc337b7b345bafbc6a8ea7a96c3efb5d787a9b3399&q=75" alt="妹游说姐合伙行窃 偷美妆品上网转卖"></div><p align="center"><em>妹游说姐合伙行窃 偷美妆品上网转卖</em></p>
 
 “她拿了衣服，走到另一侧，再塞进自己的包包里。对面的店员看到，还问她有没有付钱，但是她没有回答，还越走越远。对方过后就叫我留意情况。”
 
@@ -124,7 +124,7 @@
 
 *2026-12-19 15:50｜杨量而*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f444205f3e4de5a0d11054a5194a2544a21ebd39803d1d4f50c64b3d328eed3f?w=800&ssl=1&quality=75" alt="女佣偷喝雇主家里的威士忌，还偷走超市礼券。 （示意图／iStock）"></div><p align="center"><em>女佣偷喝雇主家里的威士忌，还偷走超市礼券。 （示意图／iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff444205f3e4de5a0d11054a5194a2544a21ebd39803d1d4f50c64b3d328eed3f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="女佣偷喝雇主家里的威士忌，还偷走超市礼券。 （示意图／iStock）"></div><p align="center"><em>女佣偷喝雇主家里的威士忌，还偷走超市礼券。 （示意图／iStock）</em></p>
 
 女佣偷走雇主家里两瓶超过700元的威士忌，喝光一瓶，另一瓶喝一半藏书桌下，雇主解雇她时，才揭发威士忌被偷。
 
@@ -136,9 +136,9 @@
 
 5月21日，由于被告工作表现差，加上饮酒行为，女雇主决定解除与被告的雇佣关系，将被告送回女佣中介。隔天，女雇主针对被告的偷窃行为报警。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/04c39e35d3b6d4693047b0b50b22d3e44138ae5a9a780cb190f153e211d1dc17?w=800&ssl=1&quality=75" alt="偷记密码五度开雇主保险箱 印尼女佣盗近万元判监三个月"></div><p align="center"><em>偷记密码五度开雇主保险箱 印尼女佣盗近万元判监三个月</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04c39e35d3b6d4693047b0b50b22d3e44138ae5a9a780cb190f153e211d1dc17&q=75" alt="偷记密码五度开雇主保险箱 印尼女佣盗近万元判监三个月"></div><p align="center"><em>偷记密码五度开雇主保险箱 印尼女佣盗近万元判监三个月</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/816488b3758f6830ec3e597eaedb3747563b67ac7866dacdbda0726a2fef566b?w=800&ssl=1&quality=75" alt="每周赌场花千元搏杀 女佣偷雇主金饰套现逾6万元"></div><p align="center"><em>每周赌场花千元搏杀 女佣偷雇主金饰套现逾6万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F816488b3758f6830ec3e597eaedb3747563b67ac7866dacdbda0726a2fef566b&q=75" alt="每周赌场花千元搏杀 女佣偷雇主金饰套现逾6万元"></div><p align="center"><em>每周赌场花千元搏杀 女佣偷雇主金饰套现逾6万元</em></p>
 
 女雇主解雇被告后，在孩子的书桌下发现半瓶酒，进一步检查后，发现客厅另一瓶酒也不见。调查揭露，被告于5月19日和20日偷走两瓶原本放在客厅的展示柜上，总值701.88元的威士忌。
 
@@ -152,7 +152,7 @@
 
 *2026-12-19 15:46｜黄慧君*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab9bc42a524cdc9aa431c52569872cb5c172cdd13eabbd9d6d167d0370ed8ae4?w=800&ssl=1&quality=75" alt="男子涉嫌翻墙闯入明才园民宅。 （庄耿闻摄）"></div><p align="center"><em>男子涉嫌翻墙闯入明才园民宅。 （庄耿闻摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab9bc42a524cdc9aa431c52569872cb5c172cdd13eabbd9d6d167d0370ed8ae4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="男子涉嫌翻墙闯入明才园民宅。 （庄耿闻摄）"></div><p align="center"><em>男子涉嫌翻墙闯入明才园民宅。 （庄耿闻摄）</em></p>
 
 45岁本地男子涉嫌翻墙闯入明才园民宅，企图破门行窃，被警方当场逮捕。警方强调，这起案件与武吉知马近期窃案无关。
 
@@ -164,9 +164,9 @@
 
 初步调查显示，男子爬墙进入住宅后决定离开，最终没有偷任何东西。屋主当时并不在家，接获警方通知才知悉此事。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/705c27cdceb7f1405d1c118f1c75b4002639b6665ff3df0684cd387d17f74527?w=800&ssl=1&quality=75" alt="店家钥匙忘拔成“入门券” 32岁男子涉破门行窃被捕"></div><p align="center"><em>店家钥匙忘拔成“入门券” 32岁男子涉破门行窃被捕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F705c27cdceb7f1405d1c118f1c75b4002639b6665ff3df0684cd387d17f74527&q=75" alt="店家钥匙忘拔成“入门券” 32岁男子涉破门行窃被捕"></div><p align="center"><em>店家钥匙忘拔成“入门券” 32岁男子涉破门行窃被捕</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/de02bf71a3eefd2e1b67843e85e735921e4212de9f31e1a5cc29bbbfe27954e8?w=800&ssl=1&quality=75" alt="下午入境晚上破门 34岁中国籍男子押回现场重组"></div><p align="center"><em>下午入境晚上破门 34岁中国籍男子押回现场重组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fde02bf71a3eefd2e1b67843e85e735921e4212de9f31e1a5cc29bbbfe27954e8&q=75" alt="下午入境晚上破门 34岁中国籍男子押回现场重组"></div><p align="center"><em>下午入境晚上破门 34岁中国籍男子押回现场重组</em></p>
 
 警方强调，这起事件与最近发生在武吉知马一带的破门行窃案，并不相关。
 
@@ -188,7 +188,7 @@
 
 *2026-12-19 15:21｜姚进顺*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b86812eb2113f725a65245467baf6f7ee45171935c874836fd87216cdd2f469?w=800&ssl=1&quality=70" alt="记者星期五（12月18日）上午走访时，发现树上结出的芒果目前仍偏小，距离成熟期还有一段时间。 （取自Stomp、郑一鸣摄）"></div><p align="center"><em>记者星期五（12月18日）上午走访时，发现树上结出的芒果目前仍偏小，距离成熟期还有一段时间。 （取自Stomp、郑一鸣摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b86812eb2113f725a65245467baf6f7ee45171935c874836fd87216cdd2f469%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="记者星期五（12月18日）上午走访时，发现树上结出的芒果目前仍偏小，距离成熟期还有一段时间。 （取自Stomp、郑一鸣摄）"></div><p align="center"><em>记者星期五（12月18日）上午走访时，发现树上结出的芒果目前仍偏小，距离成熟期还有一段时间。 （取自Stomp、郑一鸣摄）</em></p>
 
 一根三四米长的自制金属长竿伸向路边芒果树，男子在兀兰“收割”树上芒果，引来居民两极反应：有人笑称帮路人除隐患，有人质疑“不许采为何种”。市镇理事会提醒，擅自采摘公共区域果实属违法，园艺团队会在果实成熟后采摘分发给居民。
 
@@ -196,19 +196,19 @@
 
 根据目击者提供的照片，这名身穿绿衣黑短裤的男子，手持一根绑着绳子、可伸缩至三四米高的自制金属长竿，仰头从高处拉下芒果，随后装进红色塑料袋中。目击者称，这两年来已几次在果树结果时，撞见同一名男子如此行事。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/53745692fb682a2cdce1e8f503002bf1257882123a949de1d4747ebe45bc9064?w=800&ssl=1&quality=75" alt="一名身穿绿衣黑短裤的男子，被目击手持约三四米长的自制金属长竿，在兀兰5道一带从高处采摘芒果。（取自Stomp）"></div><p align="center"><em>一名身穿绿衣黑短裤的男子，被目击手持约三四米长的自制金属长竿，在兀兰5道一带从高处采摘芒果。（取自Stomp）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F53745692fb682a2cdce1e8f503002bf1257882123a949de1d4747ebe45bc9064&q=75" alt="一名身穿绿衣黑短裤的男子，被目击手持约三四米长的自制金属长竿，在兀兰5道一带从高处采摘芒果。（取自Stomp）"></div><p align="center"><em>一名身穿绿衣黑短裤的男子，被目击手持约三四米长的自制金属长竿，在兀兰5道一带从高处采摘芒果。（取自Stomp）</em></p>
 
 《联合早报》记者星期五（12月18日）上午走访兀兰5道，发现组屋周围确实种了不少芒果树。树上目前已结出一些芒果，但果实偏小，距离成熟掉落还有一段时间。由于这些芒果树约有四层楼高，加上果皮呈绿色，与树叶颜色相近，路过居民若不特意抬头，不易察觉树上的果实。
 
 对居住在这一区多年的居民来说，“采果客”并非新鲜事。住了30多年的居民库马尔（Kumar）受访时说，几个月前就曾看见一名男子持长竿在楼下摘芒果；他不认识对方，相信不是本区居民。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/54066ea4c642117bd8571570e47d92f725b89adc0598dd56e56220d4d3fe8767?w=800&ssl=1&quality=75" alt="公众诉勿洛公园一带芒果树多 果实掉地腐臭"></div><p align="center"><em>公众诉勿洛公园一带芒果树多 果实掉地腐臭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F54066ea4c642117bd8571570e47d92f725b89adc0598dd56e56220d4d3fe8767&q=75" alt="公众诉勿洛公园一带芒果树多 果实掉地腐臭"></div><p align="center"><em>公众诉勿洛公园一带芒果树多 果实掉地腐臭</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cfe5f05e59429d160aa6e472c964a2e5254cbf05833bb48d98411e8cd670b3b3?w=800&ssl=1&quality=75" alt="罗弄榴梿落果成熟 居民树下静候望尝鲜"></div><p align="center"><em>罗弄榴梿落果成熟 居民树下静候望尝鲜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcfe5f05e59429d160aa6e472c964a2e5254cbf05833bb48d98411e8cd670b3b3&q=75" alt="罗弄榴梿落果成熟 居民树下静候望尝鲜"></div><p align="center"><em>罗弄榴梿落果成熟 居民树下静候望尝鲜</em></p>
 
 库马尔并不介意，也认为没什么好抱怨。“我觉得没关系，至少他也是做了件好事。人们在人行道上走动，万一芒果掉下来砸到头怎么办？”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/08d30e10cdb805effb63af07147b186a8d2fe2120d4f23d547d0d492cc99f1d9?w=800&ssl=1&quality=65" alt="兀兰5道组屋区种了不少芒果树，树身约有四层楼高。由于绿色的芒果隐身在枝叶间，路人若不抬头，不易察觉。（郑一鸣摄）"></div><p align="center"><em>兀兰5道组屋区种了不少芒果树，树身约有四层楼高。由于绿色的芒果隐身在枝叶间，路人若不抬头，不易察觉。（郑一鸣摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08d30e10cdb805effb63af07147b186a8d2fe2120d4f23d547d0d492cc99f1d9&q=60" alt="兀兰5道组屋区种了不少芒果树，树身约有四层楼高。由于绿色的芒果隐身在枝叶间，路人若不抬头，不易察觉。（郑一鸣摄）"></div><p align="center"><em>兀兰5道组屋区种了不少芒果树，树身约有四层楼高。由于绿色的芒果隐身在枝叶间，路人若不抬头，不易察觉。（郑一鸣摄）</em></p>
 
 不过，也有居民认为这种行为不可取。83岁居民侯女士说，若撞见有人摘芒果，她会提醒对方这不合法；但她也坦言，对方既然敢明目张胆地摘，想必不怕犯法，“谁敢讲他”。
 
@@ -236,7 +236,7 @@
 
 *2026-12-19 14:45｜吴佳芸*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8d29894b2e400f8b61db9a7fe13cfc1b403e158d86bd70d4bfd96c9b04504b37?w=800&ssl=1&quality=75" alt="榜鹅历史走道第二段开放后的首个星期六（12月19日），来自碧山民众俱乐部骑行兴趣小组的21人从碧山出发，一路骑脚踏车来参观走道，在地下通道的壁画前打卡拍照。 （关俊威摄）"></div><p align="center"><em>榜鹅历史走道第二段开放后的首个星期六（12月19日），来自碧山民众俱乐部骑行兴趣小组的21人从碧山出发，一路骑脚踏车来参观走道，在地下通道的壁画前打卡拍照。 （关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8d29894b2e400f8b61db9a7fe13cfc1b403e158d86bd70d4bfd96c9b04504b37%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="榜鹅历史走道第二段开放后的首个星期六（12月19日），来自碧山民众俱乐部骑行兴趣小组的21人从碧山出发，一路骑脚踏车来参观走道，在地下通道的壁画前打卡拍照。 （关俊威摄）"></div><p align="center"><em>榜鹅历史走道第二段开放后的首个星期六（12月19日），来自碧山民众俱乐部骑行兴趣小组的21人从碧山出发，一路骑脚踏车来参观走道，在地下通道的壁画前打卡拍照。 （关俊威摄）</em></p>
 
 新加坡最早的动物园之一，近百年前就坐落在今天的 榜鹅数码园区 内；孟加拉虎“阿帕伊”（Apay）踏过的土地，未来或许会留下机器人的“足迹”。昔日的旧榜鹅路陆续改造为历史步道，第二段走道开放的首个星期六，有不少公众步行或骑脚踏车来感受穿插在高楼间的绿意。
 
@@ -246,19 +246,19 @@
 
 榜鹅居民林源仁（70岁，杂工）说，壁画有一些眼熟的图案，如动物园和甘榜。“这里早期还有养猪场，我也记得18岁的时候曾来附近的甘榜找朋友玩。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/611a99969135056639c87b3565d6d4abf7bc23293d46b7c411b0a1261e5f3dbf?w=800&ssl=1&quality=75" alt="榜鹅历史走道第二段地下通道内的壁画，重现了不少旧榜鹅的风貌，如榴梿树、老式巴士、甘榜和乡道等。（关俊威摄）"></div><p align="center"><em>榜鹅历史走道第二段地下通道内的壁画，重现了不少旧榜鹅的风貌，如榴梿树、老式巴士、甘榜和乡道等。（关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F611a99969135056639c87b3565d6d4abf7bc23293d46b7c411b0a1261e5f3dbf&q=75" alt="榜鹅历史走道第二段地下通道内的壁画，重现了不少旧榜鹅的风貌，如榴梿树、老式巴士、甘榜和乡道等。（关俊威摄）"></div><p align="center"><em>榜鹅历史走道第二段地下通道内的壁画，重现了不少旧榜鹅的风貌，如榴梿树、老式巴士、甘榜和乡道等。（关俊威摄）</em></p>
 
 国家公园局也与国家文物局合作，在沿途设立解说牌，向较年轻的公众讲述榜鹅甘榜的故事，介绍榜鹅动物园主人巴萨帕（W.L.S. Basapa）饲养的孟加拉虎“阿帕伊”（Apay），以及上世纪60年代在这里出没的鳄鱼。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec9ada32be26f738f857b6ded75f8c4903e4192ef5e610b79254f3249e25b1cb?w=800&ssl=1&quality=75" alt="颜金勇：科企进驻榜鹅数码园区 为居民创造更多就近就业机会"></div><p align="center"><em>颜金勇：科企进驻榜鹅数码园区 为居民创造更多就近就业机会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec9ada32be26f738f857b6ded75f8c4903e4192ef5e610b79254f3249e25b1cb&q=75" alt="颜金勇：科企进驻榜鹅数码园区 为居民创造更多就近就业机会"></div><p align="center"><em>颜金勇：科企进驻榜鹅数码园区 为居民创造更多就近就业机会</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b5119372c351fa136cef480782c5af080ab7957288cc9ab1e9d97910c84d7cf0?w=800&ssl=1&quality=75" alt="榜鹅数码园区及周边组屋区首设机器人区域 为日后全岛广泛应用探路"></div><p align="center"><em>榜鹅数码园区及周边组屋区首设机器人区域 为日后全岛广泛应用探路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5119372c351fa136cef480782c5af080ab7957288cc9ab1e9d97910c84d7cf0&q=75" alt="榜鹅数码园区及周边组屋区首设机器人区域 为日后全岛广泛应用探路"></div><p align="center"><em>榜鹅数码园区及周边组屋区首设机器人区域 为日后全岛广泛应用探路</em></p>
 
 居民陈育祥（53岁，工程师）说，作为第一代移民，他虽然不太了解榜鹅的历史，但从2009年入住以来也亲眼见证不少变化，如榜鹅数码园区落成。
 
 “榜鹅码头附近现在也有海鲜餐馆，我和妻子还去吃过几次，所以觉得壁画挺有意义的。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3b19a752cf70d0627662ff268360ec09acb9283b99a216d15b42518fe90bce23?w=800&ssl=1&quality=75" alt="榜鹅居民金丽芳星期六骑脚踏车经过历史走道，欣赏身边壁画所描绘的旧榜鹅风貌。（关俊威摄）"></div><p align="center"><em>榜鹅居民金丽芳星期六骑脚踏车经过历史走道，欣赏身边壁画所描绘的旧榜鹅风貌。（关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b19a752cf70d0627662ff268360ec09acb9283b99a216d15b42518fe90bce23&q=75" alt="榜鹅居民金丽芳星期六骑脚踏车经过历史走道，欣赏身边壁画所描绘的旧榜鹅风貌。（关俊威摄）"></div><p align="center"><em>榜鹅居民金丽芳星期六骑脚踏车经过历史走道，欣赏身边壁画所描绘的旧榜鹅风貌。（关俊威摄）</em></p>
 
 宽敞的步道吸引不少脚踏车骑士，来自碧山的21人骑行队伍特意将走道纳入路线。碧山民众俱乐部骑行兴趣小组负责人余惠卿（73岁，退休）受访时说，他们一行人年龄介于50多岁至70多岁，星期六从碧山出发一路骑到科尼岛，再来到榜鹅历史走道，全程约35公里。
 
@@ -270,7 +270,7 @@
 
 居民金丽芳（52岁，幼儿园教师）也和丈夫骑车经过走道，由于坡道较陡峭，两人在上坡时需要下车推行。“我们是来运动的，所以不觉得累，这个地形也是这里的特色。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9b1cd1564937c0257875b06d10381a598eae9d3d2f6f0b14f221b789d1fd6470?w=800&ssl=1&quality=70" alt="榜鹅历史走道第二段全长400米，保留了这个区域原有的绿化和起伏的地形。（关俊威摄）"></div><p align="center"><em>榜鹅历史走道第二段全长400米，保留了这个区域原有的绿化和起伏的地形。（关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b1cd1564937c0257875b06d10381a598eae9d3d2f6f0b14f221b789d1fd6470&q=65" alt="榜鹅历史走道第二段全长400米，保留了这个区域原有的绿化和起伏的地形。（关俊威摄）"></div><p align="center"><em>榜鹅历史走道第二段全长400米，保留了这个区域原有的绿化和起伏的地形。（关俊威摄）</em></p>
 
 走道沿途还有几个休息点，历史走道也保留部分原有绿化，包括生长超过半个世纪的海杏树和五桠果树。当局还栽种了在本地极度濒危的滨玉蕊和小花苹婆，以及其他本土树种。
 
@@ -294,7 +294,7 @@
 
 *2026-12-19 14:40｜黄慧君*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/12f117d0bc4a6ffe479761dfc238a3087d42b66ad16875310cac1fca6ba2cd47?w=800&ssl=1&quality=75" alt="蓝衣妇女曾在桌面整理包包近三分钟（左），之后突然指向桌面，指那里出现死老鼠。 （受访者提供）"></div><p align="center"><em>蓝衣妇女曾在桌面整理包包近三分钟（左），之后突然指向桌面，指那里出现死老鼠。 （受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F12f117d0bc4a6ffe479761dfc238a3087d42b66ad16875310cac1fca6ba2cd47%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="蓝衣妇女曾在桌面整理包包近三分钟（左），之后突然指向桌面，指那里出现死老鼠。 （受访者提供）"></div><p align="center"><em>蓝衣妇女曾在桌面整理包包近三分钟（左），之后突然指向桌面，指那里出现死老鼠。 （受访者提供）</em></p>
 
 小贩中心遭指控桌上有死老鼠，小贩商会调查闭路电视画面后，怀疑有人蓄意“投放死老鼠”，最终决定报警处理，以查明真相。
 
@@ -306,9 +306,9 @@
 
 豆花水档员工瞿女士（50岁）说，这类事情是首次发生，相信是有人恶作剧将死老鼠放在桌上。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/f9fa242f5926b809ad9c29311e6ac6f255e655b930fab3902b7bc2ed773931bc?w=800&ssl=1&quality=75" alt="牛车水熟食中心“内忧外患” 里头遍地垃圾外头烟客云集 食客诉脏乱"></div><p align="center"><em>牛车水熟食中心“内忧外患” 里头遍地垃圾外头烟客云集 食客诉脏乱</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ff9fa242f5926b809ad9c29311e6ac6f255e655b930fab3902b7bc2ed773931bc&q=75" alt="牛车水熟食中心“内忧外患” 里头遍地垃圾外头烟客云集 食客诉脏乱"></div><p align="center"><em>牛车水熟食中心“内忧外患” 里头遍地垃圾外头烟客云集 食客诉脏乱</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/3e059c25c873e66a1582f401aabd507ee549e031423a4f76be63b10e29ae5ded?w=800&ssl=1&quality=75" alt="金吉坊小贩中心翻新重开 加设防鸟刺封堵鼠道"></div><p align="center"><em>金吉坊小贩中心翻新重开 加设防鸟刺封堵鼠道</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F3e059c25c873e66a1582f401aabd507ee549e031423a4f76be63b10e29ae5ded&q=75" alt="金吉坊小贩中心翻新重开 加设防鸟刺封堵鼠道"></div><p align="center"><em>金吉坊小贩中心翻新重开 加设防鸟刺封堵鼠道</em></p>
 
 “当时我们将打包好的豆花水放到桌上等外送员来取，当时桌子是空的，如果有老鼠我们不可能把豆花水放在旁边，这并不符合常理。”
 
@@ -340,7 +340,7 @@
 
 *2026-12-19 14:31｜张凯倩*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/f17185d711f37cdf89018a3208dc6762d2bc6966ac6c3736d3109bae4db361c2?w=800&ssl=1&quality=75" alt="林明财为全屋喷蚊油。 （张凯倩摄）"></div><p align="center"><em>林明财为全屋喷蚊油。 （张凯倩摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ff17185d711f37cdf89018a3208dc6762d2bc6966ac6c3736d3109bae4db361c2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="林明财为全屋喷蚊油。 （张凯倩摄）"></div><p align="center"><em>林明财为全屋喷蚊油。 （张凯倩摄）</em></p>
 
 烟霾期间还饱受蚊虫叮咬之苦，不少盛港居民向议员大吐苦水，并猜测是否因附近施工所造成。议员受访时说，施工处并未发现蚊虫滋生，和各当局联手展开灭蚊行动后，情况已改善。
 
@@ -352,9 +352,9 @@
 
 独居在第172C座组屋高楼的蔡先生（45岁，维护工程师）也“中招”。“我在厨房剥鸡蛋被咬，吃饭也被咬，晚上玩电脑也被咬……很担心被咬后会发烧什么的。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9619b2521e61ed494f0ee415b24b8b6783c08d46f5eeaf2aeb9cb15dcb3617d?w=800&ssl=1&quality=75" alt="伊蚊绝育计划10周年覆盖过半家庭 当局评估数据制定下一步策略"></div><p align="center"><em>伊蚊绝育计划10周年覆盖过半家庭 当局评估数据制定下一步策略</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9619b2521e61ed494f0ee415b24b8b6783c08d46f5eeaf2aeb9cb15dcb3617d&q=75" alt="伊蚊绝育计划10周年覆盖过半家庭 当局评估数据制定下一步策略"></div><p align="center"><em>伊蚊绝育计划10周年覆盖过半家庭 当局评估数据制定下一步策略</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/88f59a6f4309a2a34bbdf971b1a487d2b7ecca725081044ba73d51a07629707f?w=800&ssl=1&quality=75" alt="伊蚊绝育计划扩大至宏茂桥 覆盖全国半数家庭"></div><p align="center"><em>伊蚊绝育计划扩大至宏茂桥 覆盖全国半数家庭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88f59a6f4309a2a34bbdf971b1a487d2b7ecca725081044ba73d51a07629707f&q=75" alt="伊蚊绝育计划扩大至宏茂桥 覆盖全国半数家庭"></div><p align="center"><em>伊蚊绝育计划扩大至宏茂桥 覆盖全国半数家庭</em></p>
 
 最严重的时候，他在12小时内徒手“消灭”六只蚊子。
 
@@ -378,7 +378,7 @@
 
 *2026-12-19 14:30｜杨量而*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/6c007108f7ad4fd13dd7ba2c0ea10f7207fed058af8fc28613c478287d6d8ae3?w=800&ssl=1&quality=75" alt="被告遭公众制伏后坐在路边。 （档案照片）"></div><p align="center"><em>被告遭公众制伏后坐在路边。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F6c007108f7ad4fd13dd7ba2c0ea10f7207fed058af8fc28613c478287d6d8ae3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="被告遭公众制伏后坐在路边。 （档案照片）"></div><p align="center"><em>被告遭公众制伏后坐在路边。 （档案照片）</em></p>
 
 46岁狮城男搭讪中国女游客，带她换钱、找酒店，却趁她走累后托他提包时，拎着装有8000元现金的古驰包逃跑，最终被两名路人制伏，如今换来牢狱之灾。
 
@@ -390,9 +390,9 @@
 
 根据案情，受害者于8月29日抵达狮城，这也是她第一次到狮城旅游。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/2c086173d36038bb2f66bc94e423c34bab89c19a6ffac53fb85e15aec64f2a2d?w=800&ssl=1&quality=75" alt="38岁男子图抢59万元 闯后港私宅勒伤女子"></div><p align="center"><em>38岁男子图抢59万元 闯后港私宅勒伤女子</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F2c086173d36038bb2f66bc94e423c34bab89c19a6ffac53fb85e15aec64f2a2d&q=75" alt="38岁男子图抢59万元 闯后港私宅勒伤女子"></div><p align="center"><em>38岁男子图抢59万元 闯后港私宅勒伤女子</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/af090f17a3845b82155c89ecb0effb74f77242ed324a9eb0117538e4714b397e?w=800&ssl=1&quality=75" alt="19岁男子持刀闯便利店 抢劫不果挥刀划伤收银员双臂"></div><p align="center"><em>19岁男子持刀闯便利店 抢劫不果挥刀划伤收银员双臂</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf090f17a3845b82155c89ecb0effb74f77242ed324a9eb0117538e4714b397e&q=75" alt="19岁男子持刀闯便利店 抢劫不果挥刀划伤收银员双臂"></div><p align="center"><em>19岁男子持刀闯便利店 抢劫不果挥刀划伤收银员双臂</em></p>
 
 事发当天傍晚5时半，被告在牛车水看到受害者后上前搭讪。过程中，受害者说要换些新币，被告于是带对方到珍珠坊。受害者换完钱后，把现金放入手提包里。
 
@@ -407,6 +407,34 @@
 完整报道，请翻阅2026年12月19日的《新明日报》。
 
 標籤：游客、抢劫、民生民声
+
+
+---
+### 中国12年来首次不派部长级官员参加中日韩环境部长会议
+
+*2026-12-19 17:09｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8fe2a51832cd3c4272940c9ee6e65db4ad4d794a9cc8e3e53b6e89b0658132b3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本环境部长笹川博义星期四（12月18日）在记者会上介绍，中国将派司级官员参加今年在日本横滨举行的中日韩环境部长会议。图为笹川博义9月18日在就任部长记者会上发言。 （日本环境部长笹川博义X账号）"></div><p align="center"><em>日本环境部长笹川博义星期四（12月18日）在记者会上介绍，中国将派司级官员参加今年在日本横滨举行的中日韩环境部长会议。图为笹川博义9月18日在就任部长记者会上发言。 （日本环境部长笹川博义X账号）</em></p>
+
+中日韩环境部长会议今、明两天在日本举行，日本官方透露，中国将派司级官员参会。这是中国自2014年以来首次不派部长级官员与会。
+
+据日本共同社报道，日本环境部长笹川博义星期五（12月18日）在记者会上透露，中国将不派出部长级官员出席12月19日至20日在横滨市举行的日中韩环境部长会议。
+
+他称，部长缺席时通常由副部长级官员代理出席，但中方这次将由负责相关事务的司长级官员参加。
+
+日本环境部介绍，日本官方已在星期四（12月17日）收到中方通知。据悉，中方未说明部长级官员缺席理由。韩国将由气候能源环境部部长金星焕出席。
+
+报道称，这将是2014年以来中国首次不派部长级官员出席，或许与日本首相高市早苗去年11月在国会答辩发表的涉台言论导致日中关系恶化有关。
+
+笹川博义在记者会上介绍称：“这次会议的召开具有意义。”对于日中关系恶化对会议的影响，他表示“不予置评，这是中方的情况”。
+
+中日韩环境部长会议开始于1999年，由中日韩三国轮流主办，是三国环境领域最高级别的对话平台，除2020年受冠病疫情影响暂停外，每年举行。
+
+据悉，今年的会议预计将就生物多样性和气候变化问题汇总联合声明。
+
+去年会议9月在山东烟台举行，中国生态环境部部长黄润秋、日本环境部长浅尾庆一郎、韩国环境部部长金星焕分别率团出席会议。
+
+標籤：中日关系、环境
 
 
 ---
@@ -430,6 +458,8 @@
 
 台外交部：与美加强沟通 促进对台湾供应链贡献的了解
 
+中国12年来首次不派部长级官员参加中日韩环境部长会议
+
 標籤：中东呼吸综合征、新疆、乌鲁木齐
 
 
@@ -448,7 +478,7 @@
 
 台湾外交部也说，台湾是美国重要且值得信赖的民主伙伴，双方在经贸、科技及供应链等领域具有紧密且互补的合作关系。“对相关错误论述，外交部将持续与美国及理念相近国家加强沟通，促进各方对台湾在高科技产业供应链贡献的正确了解，并在此基础上，共同致力打造安全、韧性及可信赖的全球供应链。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b82fa70df97dbe39762653766c7b19b6b791e9322631574f72acc323685abcbf?w=800&ssl=1&quality=75" alt="特朗普将台湾制造晶片称为“中国制造”"></div><p align="center"><em>特朗普将台湾制造晶片称为“中国制造”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb82fa70df97dbe39762653766c7b19b6b791e9322631574f72acc323685abcbf&q=75" alt="特朗普将台湾制造晶片称为“中国制造”"></div><p align="center"><em>特朗普将台湾制造晶片称为“中国制造”</em></p>
 
 標籤：台湾外交部、美国、特朗普、供应链、台美关系
 
@@ -468,7 +498,7 @@
 
 香港《明报》报道，该访问被译成中文后，北上广深多地网民星期五（18日）晚间说，点映（优先场）取消，收到退票通知。多名发行方告诉《明报》，上映计划陷入不确定性，“目前还在等通知”。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0897299387297571a51ff12cb8ce109a988b243eb7b540783d53c16cb25b814?w=800&ssl=1&quality=75" alt="服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0897299387297571a51ff12cb8ce109a988b243eb7b540783d53c16cb25b814&q=75" alt="服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
 
 电影制片商传奇影业本月7日宣布，计划于星期六和星期天（19日和20日）安排中国大陆少量超前点映场次，供影迷先睹为快。《明报》报道称，截至星期五晚间，北京、上海、广州、深圳等多个城市的超前点映场次已取消，暂未知下周末的第二轮超前点映是否受到影响。
 
@@ -484,7 +514,7 @@
 
 *2026-12-19 15:15｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc0a01dac693b05c33aee363ec987b5af5c37025c14b10ec9b76956e3f6c247e?w=800&ssl=1&quality=75" alt="中俄蒙边防部队今年9月在内蒙古满洲里市三方交界的边境指定区域组织“边防合作—2026”联合演练。 （中国央视新闻）"></div><p align="center"><em>中俄蒙边防部队今年9月在内蒙古满洲里市三方交界的边境指定区域组织“边防合作—2026”联合演练。 （中国央视新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc0a01dac693b05c33aee363ec987b5af5c37025c14b10ec9b76956e3f6c247e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中俄蒙边防部队今年9月在内蒙古满洲里市三方交界的边境指定区域组织“边防合作—2026”联合演练。 （中国央视新闻）"></div><p align="center"><em>中俄蒙边防部队今年9月在内蒙古满洲里市三方交界的边境指定区域组织“边防合作—2026”联合演练。 （中国央视新闻）</em></p>
 
 中国军方与外国军队经常举行联演联训，官方最新发布《中外联合军事训练条例》，重点围绕中外联合军事训练工作的筹划准备、组织实施等环节，规范程序方法，加强全流程管理。
 
@@ -494,7 +524,7 @@
 
 《条例》共九章82条，适应紧贴实战、体系练兵的需要，重点围绕中外联合军事训练工作的筹划准备、组织实施、总结评估、成果转化等环节，进一步厘清职责权限，规范程序方法，加强全流程管理，优化运行支撑机制，构建系列制度性安排，为提升中外联合军事训练质效、推动国际军事合作工作高质量发展提供有力保障。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e1f9f7ddc3743ada6fd72025fe7adb24603d6daa71c0d281e4c7ac07b01cd2ce?w=800&ssl=1&quality=75" alt="中老联合保障训练中心启用 分析：或深化中国在东南亚军事存在"></div><p align="center"><em>中老联合保障训练中心启用 分析：或深化中国在东南亚军事存在</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe1f9f7ddc3743ada6fd72025fe7adb24603d6daa71c0d281e4c7ac07b01cd2ce&q=75" alt="中老联合保障训练中心启用 分析：或深化中国在东南亚军事存在"></div><p align="center"><em>中老联合保障训练中心启用 分析：或深化中国在东南亚军事存在</em></p>
 
 公开资料显示，解放军与外军的联演联训相当频繁，今年6月至今已有十多场，比如中俄“海上联合-2026”联合演习、中泰“鹰击-2026”空军联合训练、中埃“文明之鹰-2026”空军联合训练、中巴“喀喇昆仑-2026”陆军联合训练、中俄蒙“边防合作-2026”联合演练、中柬“金龙-2026”联合演习等。
 
@@ -540,7 +570,7 @@
 
 中国官方随后成立联合调查组进行核查。调查结果星期六出炉，通报称，支架断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改，尊界制造商江淮汽车“未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题”。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b3707e6be1bfa0efdc4a013dc0f1a904bc759c685d82e4f2bb54cf4edde3716a?w=800&ssl=1&quality=75" alt="官方发布尊界V800调查结果 制造商召回超2.5万辆汽车"></div><p align="center"><em>官方发布尊界V800调查结果 制造商召回超2.5万辆汽车</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3707e6be1bfa0efdc4a013dc0f1a904bc759c685d82e4f2bb54cf4edde3716a&q=75" alt="官方发布尊界V800调查结果 制造商召回超2.5万辆汽车"></div><p align="center"><em>官方发布尊界V800调查结果 制造商召回超2.5万辆汽车</em></p>
 
 江淮汽车随后发布致歉声明，称诚恳接受调查结论，将认真抓好整改落实，立即启动召回工作。
 
@@ -552,7 +582,7 @@
 
 *2026-12-19 13:30｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f34cb94ebe01b3e3b06673321000b645cbd8a2720f14027d2473b474bb5f9416?w=800&ssl=1&quality=75" alt="今年7月落马的湖南政协原副主席张灼华，被开除公职并移送司法。 （互联网）"></div><p align="center"><em>今年7月落马的湖南政协原副主席张灼华，被开除公职并移送司法。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff34cb94ebe01b3e3b06673321000b645cbd8a2720f14027d2473b474bb5f9416%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="今年7月落马的湖南政协原副主席张灼华，被开除公职并移送司法。 （互联网）"></div><p align="center"><em>今年7月落马的湖南政协原副主席张灼华，被开除公职并移送司法。 （互联网）</em></p>
 
 今年7月落马的湖南政协原副主席、南华大学原校长张灼华案再有进展，被开除公职并移送司法。他被指不落实“党委领导下的校长负责制”，违规引进和任用高校人才，搞权色、钱色交易等。
 
@@ -564,7 +594,7 @@
 
 公开资料显示，张灼华今年63岁，湖南长沙人，深耕医学遗传学领域。他1980年进入湖南医学院，1989年取得医学遗传学硕士，1991年赴美深造取得博士学位，1996年返回中国进入湖南医科大学医学遗传学国家重点实验室任副教授，两年半后升任教授。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ea7700484f3818d876ebfe97b344a4b2cf8cebd91c1b9a00eb2ae519e6b1e135?w=800&ssl=1&quality=75" alt="湖南高校加码反腐 与军工密切南华大学两任校长被查"></div><p align="center"><em>湖南高校加码反腐 与军工密切南华大学两任校长被查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea7700484f3818d876ebfe97b344a4b2cf8cebd91c1b9a00eb2ae519e6b1e135&q=75" alt="湖南高校加码反腐 与军工密切南华大学两任校长被查"></div><p align="center"><em>湖南高校加码反腐 与军工密切南华大学两任校长被查</em></p>
 
 张灼华2003年转任中南大学医学遗传学国家重点实验室教授，2008年出任实验室主任、中南大学校长助理，2010年底升任副校长。
 
@@ -588,9 +618,9 @@
 
 松本正义15日受访时说：“中国有很多日本企业的工厂，双方是无法切割的关系。想要表达的是希望让经济界仍能像以往一样开展活动。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/57e66389aa12e8e1f2647edf0e418b76f33f0facd86f7812476193a28e4bffb0?w=800&ssl=1&quality=75" alt="边“破冰”边“取暖” 高市G20奔走会习特"></div><p align="center"><em>边“破冰”边“取暖” 高市G20奔走会习特</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57e66389aa12e8e1f2647edf0e418b76f33f0facd86f7812476193a28e4bffb0&q=75" alt="边“破冰”边“取暖” 高市G20奔走会习特"></div><p align="center"><em>边“破冰”边“取暖” 高市G20奔走会习特</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2203dc431d488a41ff7d0d6fd0474eec23e8bf98d89de193a0c8409376a0d17?w=800&ssl=1&quality=75" alt="日本修订安保三文件 中国促遏日再军事化图谋"></div><p align="center"><em>日本修订安保三文件 中国促遏日再军事化图谋</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2203dc431d488a41ff7d0d6fd0474eec23e8bf98d89de193a0c8409376a0d17&q=75" alt="日本修订安保三文件 中国促遏日再军事化图谋"></div><p align="center"><em>日本修订安保三文件 中国促遏日再军事化图谋</em></p>
 
 据报道，日本关西经济界在历史上与中国联系深厚。自1971年中日邦交正常化之前起，已累计八次派遣访华团。
 
@@ -604,7 +634,7 @@
 
 *2026-12-19 12:35｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9323fd1fb69b5f94e9f2c2ee596ec3cba4704c67cf7fcc254657c2fa84afa4cf?w=800&ssl=1&quality=75" alt="澎湃新闻曝光的哈尔滨市宰销濒死猪肉丑闻震惊中国。 （互联网）"></div><p align="center"><em>澎湃新闻曝光的哈尔滨市宰销濒死猪肉丑闻震惊中国。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9323fd1fb69b5f94e9f2c2ee596ec3cba4704c67cf7fcc254657c2fa84afa4cf%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="澎湃新闻曝光的哈尔滨市宰销濒死猪肉丑闻震惊中国。 （互联网）"></div><p align="center"><em>澎湃新闻曝光的哈尔滨市宰销濒死猪肉丑闻震惊中国。 （互联网）</em></p>
 
 针对黑龙江哈尔滨市濒死病猪非法屠宰销售事件，中国国务院食安办等四部门约谈哈尔滨政府主要负责人。黑龙江省委常委会会议也强调，要以最严格的监管、最严肃的问责，全面排查整治食品安全全链条各环节风险隐患。
 
@@ -616,9 +646,9 @@
 
 另据黑龙江日报报道，中共黑龙江省委书记许勤星期五（12月18日）主持召开省委常委会会议，传达贯彻中共总书记习近平在二十国集团领导人第二十一次峰会上的重要讲话、对法治宣传教育工作的重要指示和全国法治宣传教育大会精神等。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c4bf0481a77e334a71976bfc5488dce185872e337beb5a417e71b7d2ad12f93?w=800&ssl=1&quality=75" alt="哈尔滨濒死病猪再引中国食安担忧 报道被删加剧信任危机"></div><p align="center"><em>哈尔滨濒死病猪再引中国食安担忧 报道被删加剧信任危机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c4bf0481a77e334a71976bfc5488dce185872e337beb5a417e71b7d2ad12f93&q=75" alt="哈尔滨濒死病猪再引中国食安担忧 报道被删加剧信任危机"></div><p align="center"><em>哈尔滨濒死病猪再引中国食安担忧 报道被删加剧信任危机</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/351d0228ffa92c59f8acac1b4cb91faca85663db2ee4242a3fd2662205ab586f?w=800&ssl=1&quality=75" alt="下午察：病死猪肉与经济下行"></div><p align="center"><em>下午察：病死猪肉与经济下行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F351d0228ffa92c59f8acac1b4cb91faca85663db2ee4242a3fd2662205ab586f&q=75" alt="下午察：病死猪肉与经济下行"></div><p align="center"><em>下午察：病死猪肉与经济下行</em></p>
 
 会议对加强食品安全工作作出部署，要求各地各有关部门单位坚决贯彻落实习近平关于食品安全的重要论述，全面落实中共中央决策和国务院部署，把保障食品安全的政治责任扛在肩上、落实在行动上，以最严谨的标准、最严格的监管、最严厉的处罚、最严肃的问责，全面排查整治食品安全全链条各环节风险隐患，坚决查处违法违规行为，严格执行监管制度机制，切实筑牢食品安全防线。
 
@@ -630,38 +660,6 @@
 
 
 ---
-### 中国林草局官网不见局长刘国洪资料
-
-*2026-12-19 12:03｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0e5cda38569edb1f7e65c8f1a9ff81bb5ad2d266a306a5b2bc6dc7ad3231717?w=800&ssl=1&quality=75" alt="中国国家林业和草原局官网“领导专区”栏目目前展示五名副局长等官员的信息，但不见局长刘国洪的资料。 （取自中国国家林业和草原局官网）"></div>
-
-中国国家林业和草原局官网“领导专区”栏目目前展示五名副局长等官员的信息，但不见局长刘国洪的资料。 （取自中国国家林业和草原局官网）
-
-中国国家林业和草原局官网“领导专区”栏目最新信息显示，已找不到局长刘国洪的资料。
-
-截至星期六（12月19日）早上，“领导专区”栏目展示了五名副局长等官员的信息，但不见刘国洪的资料。百度百科信息则显示，刘国洪已不再担任国家林业和草原局局长。
-
-公开资料显示，刘国洪今年60岁，曾任自然资源部耕地保护监督司司长，自然资源部国土空间规划局局长，自然资源部总工程师，自然资源部党组成员、副部长等职。
-
-刘国洪2025年1月出任国家林业和草原局（国家公园管理局）中共党组书记、局长，2026年7月出任自然资源部党组书记，但不到半年后中共中央组织部有关负责人宣布，海南副省长巴特尔接替刘国洪，出任自然资源部中共党组书记。
-
-不到半年再换帅 海南副省长巴特尔任自然资源部中共党组书记
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/36005c6e86c157a649a219bb953e6c80f0cf9010aed6720489e8a71db880ea56?w=800&ssl=1&quality=75" alt="不到半年再换帅 海南副省长巴特尔任自然资源部中共党组书记"></div>
-
-刘国洪任自然资源部中共党组书记 料将接任部长
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec67620289342f94214221172c991991f99cc07e3759e84e0d42167c33869fcb?w=800&ssl=1&quality=75" alt="刘国洪任自然资源部中共党组书记 料将接任部长"></div>
-
-官方发布尊界V800调查结果 制造商召回超2.5万辆汽车
-
-中国国务院食安办等四部门约谈哈尔滨政府主要负责人
-
-標籤：中国政坛人事
-
-
----
 ### 圣诞老人“飞檐走壁” 首尔鞍山上演节日攀岩
 
 *2026-12-19 16:58｜联合早报*
@@ -670,7 +668,7 @@
 
 圣诞老人“飞檐走壁” 首尔鞍山上演节日攀岩
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a31ae32dcb094a0ee2e8c41763ec8d9d7181fa92c266c0a19946b27d987c2572?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa31ae32dcb094a0ee2e8c41763ec8d9d7181fa92c266c0a19946b27d987c2572%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 圣诞节将至，首尔鞍山星期六（12月19日）出现一群“圣诞老人”攀岩的趣味画面。当地气温约零下1摄氏度，一个登山俱乐部的成员换上圣诞老人服装，戴上红帽、粘上白胡子，在鞍山的岩壁上举行圣诞主题攀岩活动，提前庆祝佳节。
 
@@ -680,7 +678,7 @@
 
 “最难做的面包”潘尼朵尼 糅进圣诞的温暖香甜
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/422939996c66d10ca9779ce2a9584264dd25d811f8c84845b2185711fd87e269?w=800&ssl=1&quality=75" alt="“最难做的面包”潘尼朵尼 糅进圣诞的温暖香甜"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F422939996c66d10ca9779ce2a9584264dd25d811f8c84845b2185711fd87e269&q=75" alt="“最难做的面包”潘尼朵尼 糅进圣诞的温暖香甜"></div>
 
 强降雨致厄瓜多尔洪灾 至少11死12失踪
 
@@ -692,7 +690,7 @@
 
 *2026-12-19 16:39｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9566e9b4ceda2bfe89da7299cfd697fd33621352c025f8d5cff88861ad11c0f?w=800&ssl=1&quality=75" alt="12月18日，厄瓜多尔西部城镇曼塔市的居民在淹水的街道上行走。 （法新社）"></div><p align="center"><em>12月18日，厄瓜多尔西部城镇曼塔市的居民在淹水的街道上行走。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9566e9b4ceda2bfe89da7299cfd697fd33621352c025f8d5cff88861ad11c0f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月18日，厄瓜多尔西部城镇曼塔市的居民在淹水的街道上行走。 （法新社）"></div><p align="center"><em>12月18日，厄瓜多尔西部城镇曼塔市的居民在淹水的街道上行走。 （法新社）</em></p>
 
 厄瓜多尔 沿海地区连续 强降雨 导致发生洪水、泥石流等灾害，两座受灾城镇已有至少11人死亡，另有12人失踪。
 
@@ -704,9 +702,9 @@
 
 莱昂内斯说，由于当前的天气状况不允许，对失踪者的搜救工作将在星期六（19日）恢复。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a28dd92343d055cd20726ce4df9bfcb4f574eef35543ad1ba6f5271f13f6367d?w=800&ssl=1&quality=75" alt="美国西南部强降雨引发洪水 多地强制撤离"></div><p align="center"><em>美国西南部强降雨引发洪水 多地强制撤离</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa28dd92343d055cd20726ce4df9bfcb4f574eef35543ad1ba6f5271f13f6367d&q=75" alt="美国西南部强降雨引发洪水 多地强制撤离"></div><p align="center"><em>美国西南部强降雨引发洪水 多地强制撤离</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/98744ef1f138e5216438544229a0daa5c01a0dfba20f3d7f8cad4953d91d3250?w=800&ssl=1&quality=75" alt="加沙强降雨导致沙堤坍塌 六人受伤四人丧命"></div><p align="center"><em>加沙强降雨导致沙堤坍塌 六人受伤四人丧命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F98744ef1f138e5216438544229a0daa5c01a0dfba20f3d7f8cad4953d91d3250&q=75" alt="加沙强降雨导致沙堤坍塌 六人受伤四人丧命"></div><p align="center"><em>加沙强降雨导致沙堤坍塌 六人受伤四人丧命</em></p>
 
 厄瓜多尔政府8月29日宣布，受厄尔尼诺现象影响，全国进入红色警报状态。国家风险管理秘书处报告指出，自今年8月29日以来，厄瓜多尔因降雨相关灾害事件死亡的人数已升至74人。
 
@@ -722,7 +720,7 @@
 
 *2026-12-19 16:17｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa576c8c425064c8ffa220fefc08d38a6f693874046fb6d0771700a07782279c?w=800&ssl=1&quality=75" alt="目前澳洲已禁止16岁以下青少年使用社媒，英国也准备出台类似限制。图为今年2月23日，伦敦两名高中生使用手机。 （路透社档案照片）"></div><p align="center"><em>目前澳洲已禁止16岁以下青少年使用社媒，英国也准备出台类似限制。图为今年2月23日，伦敦两名高中生使用手机。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa576c8c425064c8ffa220fefc08d38a6f693874046fb6d0771700a07782279c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="目前澳洲已禁止16岁以下青少年使用社媒，英国也准备出台类似限制。图为今年2月23日，伦敦两名高中生使用手机。 （路透社档案照片）"></div><p align="center"><em>目前澳洲已禁止16岁以下青少年使用社媒，英国也准备出台类似限制。图为今年2月23日，伦敦两名高中生使用手机。 （路透社档案照片）</em></p>
 
 随着各国政府日益收紧对未成年人使用社交媒体的监管， 印度 儿童权利监督机构提议限制未成年人能够使用的社媒功能，包括对他们接触社交媒体算法和 人工智能 （AI） 聊天机器人实施全面限制。
 
@@ -734,9 +732,9 @@
 
 平台还必须防止陌生成年人联系儿童、限制定向广告，并禁用旨在鼓励过度游戏或消费的功能。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/337987a1faf9b91a07ad44eb7f203231c83381382ed189a1178488c7d74606b5?w=800&ssl=1&quality=75" alt="澳洲社媒禁令实施一年 仍有逾四成儿童持有社媒账号"></div><p align="center"><em>澳洲社媒禁令实施一年 仍有逾四成儿童持有社媒账号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F337987a1faf9b91a07ad44eb7f203231c83381382ed189a1178488c7d74606b5&q=75" alt="澳洲社媒禁令实施一年 仍有逾四成儿童持有社媒账号"></div><p align="center"><em>澳洲社媒禁令实施一年 仍有逾四成儿童持有社媒账号</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3?w=800&ssl=1&quality=75" alt="意大利通过新法 禁13岁以下儿童用社媒"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3&q=75" alt="意大利通过新法 禁13岁以下儿童用社媒"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
 
 监督机构说：“保护措施将针对危害，而不是儿童在网络上的存在。”
 
@@ -756,7 +754,7 @@
 
 *2026-12-19 15:40｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/514cc586a16c9b48e7598f29004702e321229c062461d04ba604c543b2d2a74a?w=800&ssl=1&quality=75" alt="12月17日，美国佛罗里达州劳德代尔堡-好莱坞国际机场在当地遭遇雷暴和突发性洪水袭击后，被下达了地面停飞令，多架飞机在地面等待。 （法新社）"></div><p align="center"><em>12月17日，美国佛罗里达州劳德代尔堡-好莱坞国际机场在当地遭遇雷暴和突发性洪水袭击后，被下达了地面停飞令，多架飞机在地面等待。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F514cc586a16c9b48e7598f29004702e321229c062461d04ba604c543b2d2a74a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月17日，美国佛罗里达州劳德代尔堡-好莱坞国际机场在当地遭遇雷暴和突发性洪水袭击后，被下达了地面停飞令，多架飞机在地面等待。 （法新社）"></div><p align="center"><em>12月17日，美国佛罗里达州劳德代尔堡-好莱坞国际机场在当地遭遇雷暴和突发性洪水袭击后，被下达了地面停飞令，多架飞机在地面等待。 （法新社）</em></p>
 
 美国媒体报道，美国联邦航空管理局正在推动由人工智能接管部分目前由人类空中交通管制员承担的职责。
 
@@ -768,9 +766,9 @@
 
 这套工具已于11月10日在全美范围内部署，但遭到了20多名众议院民主党人的反对，他们对系统的部署表示严重关切。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0b694007b8e85468f0d0fda53977866ae213e853c186ea11acb06c058c46b6e?w=800&ssl=1&quality=75" alt="数码出入境系统频故障 航空业者预警圣诞通关恐大排长龙"></div><p align="center"><em>数码出入境系统频故障 航空业者预警圣诞通关恐大排长龙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0b694007b8e85468f0d0fda53977866ae213e853c186ea11acb06c058c46b6e&q=75" alt="数码出入境系统频故障 航空业者预警圣诞通关恐大排长龙"></div><p align="center"><em>数码出入境系统频故障 航空业者预警圣诞通关恐大排长龙</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae6a0231a4dbd7b81a7676c2cc62bdcba4146bd98f6264fecfe3de13fc3ebaf8?w=800&ssl=1&quality=75" alt="美国纽约机场致命碰撞 两空管员提前下班遭解雇"></div><p align="center"><em>美国纽约机场致命碰撞 两空管员提前下班遭解雇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fae6a0231a4dbd7b81a7676c2cc62bdcba4146bd98f6264fecfe3de13fc3ebaf8&q=75" alt="美国纽约机场致命碰撞 两空管员提前下班遭解雇"></div><p align="center"><em>美国纽约机场致命碰撞 两空管员提前下班遭解雇</em></p>
 
 报道称，联邦航空局空中交通部门副主管威尔班克斯（Chris Wilbanks）在11月的一次会议上告诉员工，联邦航空局打算超越初步实验阶段，允许AI在高空指挥飞机，人类监督员则仅作为“例外控制”（control by exception）之用。
 
@@ -1344,6 +1342,36 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 
 ---
+### 越捷摆脱租赁纠纷 两周内将接收14架新客机
+
+*2026-12-19 17:05｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c9b55041194834b9229ee6de93df9b149bdf5acca2e027a79bd6c1e7de6e7b3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为2025年5月28日，一架越捷航空的飞机停在越南河内的机场。 （路透社档案照片）"></div><p align="center"><em>图为2025年5月28日，一架越捷航空的飞机停在越南河内的机场。 （路透社档案照片）</em></p>
+
+越南 廉价航空公司越捷航空（VietJet Aviation）将在未来两星期内，接收14架新客机，力图摆脱长期困扰其宏大扩张计划的租赁纠纷。
+
+彭博社报道，这家廉价航空公司在电邮声明中说，公司将在星期六（12月19日）接收首架空中客车A330neo和四架A321neo ACF客机。
+
+随后的14天内，公司还将接收六架波音737-8、一架空客A330neo和两架空客A321neo ACF客机。
+
+声明指出，这架A330neo是越捷订购的40架空客A330neo宽体客机中首架交付的飞机，配备罗尔斯·罗伊斯（Rolls-Royce）遄达7000（Trent 7000）引擎。
+
+越捷目前拥有约112架飞机的机队，并持有超过300架新客机的庞大订单，主要来自空客和波音。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F879ae5a001e1fa64861d1eb7f6b0dd641dbc383ca80772da1cef43f9b616224c&q=75" alt="中国商飞获多笔飞机订单 把按时交付作为首要任务"></div><p align="center"><em>中国商飞获多笔飞机订单 把按时交付作为首要任务</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F227752c297eef8045e3c76cf1a1154ab60529a39aceb3a334d8dd9a1d181c1f5&q=75" alt="美国拟对巴西商品加征新关税 成品飞机将面临10%关税"></div><p align="center"><em>美国拟对巴西商品加征新关税 成品飞机将面临10%关税</em></p>
+
+据当地媒体报道，越捷在澳洲新设立的国内航空公司Cherrie Aviation，预计将在今年底前迎来首架波音737 MAX 8客机。
+
+越捷因拒绝向伦敦投资公司FitzWalter Capital旗下的FW航空（FW Aviation）偿还冠病疫情期间欠下的2亿5000万美元（约3亿2560万新元）债务，今年10月被英国法院下令冻结全球资产。英国高等法院法官当时裁定，越捷存在隐匿或转移资产的风险，因此批准了冻结令。
+
+据路透社星期五（18日）报道，越捷此前已达成协议，解决围绕飞机租赁付款的法律纠纷，最终和解金额低于2亿美元。越捷未立即就法律和解一事回应置评请求。
+
+標籤：越南、越捷航空
+
+
+---
 ### 阿末扎希驳斥巫统图走后门指控 暗讽安华自乱阵脚推卸责任
 
 *2026-12-19 14:53｜联合早报*
@@ -1679,35 +1707,3 @@ TNG数码强调，征收手续费是为了应付部分营运开销，包括交�
 农业产品出口也恢复增长，上扬20.2%至107亿3000万令吉。其中，棕榈油及相关农产品的出口价格及数量齐升，取得28.4%增长至85亿6000万令吉。
 
 標籤：马来西亚、出口、贸易、人工智能、统计局、AI
-
-
----
-### 强厄尔尼诺现象致泰国暖冬 明夏或达44摄氏度
-
-*2026-12-18 16:28｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbfbbaa167f8ab77a01ad46a97128507484c0c8000221af52d0205b0e3d2dc48d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="由于风力异常微弱，污染物难以扩散，近期的曼谷被雾霾和空气污染物笼罩。泰国政府气象专家称，泰国正经历一个异常温暖的冬天。 （法新社）"></div><p align="center"><em>由于风力异常微弱，污染物难以扩散，近期的曼谷被雾霾和空气污染物笼罩。泰国政府气象专家称，泰国正经历一个异常温暖的冬天。 （法新社）</em></p>
-
-（曼谷法新电） 泰国 今年冬季异常炎热，白天气温达35至36摄氏度，高于往年同期的33至34摄氏度。泰国气象局专家指出，强厄尔尼诺现象是导致泰国出现暖冬的原因之一。
-
-泰国气象局专家颂宽星期四（12月17日）说：“往年冬季通常会迎来几轮寒潮，称得上是真正的冬天，但今年往往只凉快一天，隔天又热起来了。”
-
-由于风力异常微弱，污染物难以扩散，犹如一层毯子笼罩着曼谷。当地官员本周早些时候已呼吁民众居家办公，以减少吸入空气中的PM2.5颗粒。
-
-泰国今年11月正式进入冬季，按照往年情况这段时期天气较为凉爽。
-
-颂宽指出，强厄尔尼诺现象削弱了东北季候风，使来自中国的冷空气难以南下。“虽然现在是冬季，但我们正经历一个受到强烈厄尔尼诺现象影响的冬季。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59b9688b43b13a1aaebb07f36c61760efe0a89d608f553d5378f66fdac94072e&q=75" alt="厄尔尼诺加剧亚洲林火 全球火灾碳排反降至24年最低"></div><p align="center"><em>厄尔尼诺加剧亚洲林火 全球火灾碳排反降至24年最低</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8836d9e34bd40535a163bcb365e136ff8bb917d2a6791cd7341e1e20f2e6c38b&q=75" alt="气候变化叠加厄尔尼诺 全球珊瑚礁恐再遭大规模白化"></div><p align="center"><em>气候变化叠加厄尔尼诺 全球珊瑚礁恐再遭大规模白化</em></p>
-
-世界气象组织说，本轮 厄尔尼诺现象 是1950年有现代观测记录以来最强的一次。
-
-颂宽说，今年迄今，除了一个月外，泰国其余月份的气温均高于历史平均水平，预计2027年也将十分炎热。明年夏季，泰国北部和东北部偏北地区的气温可能高达44摄氏度。
-
-除了厄尔尼诺现象带来的短期影响，颂宽也担忧气候变化导致气温持续上升，天气越来越难以预测。“我们恐怕再也无法迎来过去那样寒冷的天气了，气温只会越来越高。”
-
-他呼吁各方做好应对准备，“问题在于我们该如何适应这些变化”。
-
-標籤：泰国、厄尔尼诺现象、气候变暖、气候变化

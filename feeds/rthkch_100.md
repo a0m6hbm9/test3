@@ -1,3 +1,17 @@
+### 再有駐日本沖繩美軍涉嫌酒駕被捕
+
+*2026-12-19 17:13*
+
+added by RTHK
+
+2026-12-19 HKT 17:13
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882154_1_20261219171342.jpg&q=75" alt="再有駐日本沖繩美軍涉嫌酒駕被捕"></div><p align="center"><em>再有駐日本沖繩美軍涉嫌酒駕被捕</em></p>
+
+日本共同社報道，沖繩縣警方凌晨拘捕一名涉嫌酒後駕駛的駐沖繩美軍士兵。 警方說，這名29歲的美軍駕車經過警方檢查站時，被驗出酒精呼氣測試超標。車上還有另一名美軍士兵。 本月以來，已有至少兩名駐沖繩美軍涉嫌酒駕被捕。警方本月6日拘捕一名涉嫌酒後駕駛的美國海軍陸戰隊士兵。 日本媒體報道，駐日美軍日前宣佈，原則上禁止所有駐日美軍，每日零時至凌晨5時在基地外飲酒，規定已於本月7日中午起生效。 編輯：方潤南
+
+
+---
 ### 天文台：冷鋒已橫過廣東沿岸　本港下午氣溫普遍較昨日低5至7度
 
 *2026-12-19 16:43*
@@ -8,7 +22,7 @@ added by RTHK
 
 2026-12-19 HKT 16:43
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882152_1_20261219165015.jpg?w=800&ssl=1&quality=75" alt="天文台表示，本港下午各區氣溫普遍較昨日低5至7度。（張連登攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882152_1_20261219165015.jpg&q=75" alt="天文台表示，本港下午各區氣溫普遍較昨日低5至7度。（張連登攝）"></div>
 
 天文台表示，本港下午各區氣溫普遍較昨日低5至7度。（張連登攝）
 
@@ -26,7 +40,7 @@ added by RTHK
 
 2026-12-19 HKT 16:30
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882151_1_20261219163028.jpg?w=800&ssl=1&quality=75" alt="自洛杉磯奧運會起，參加國際奧委會女子項目賽事的運動員須為生理女性，並完成一次性SRY基因篩查。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882151_1_20261219163028.jpg&q=75" alt="自洛杉磯奧運會起，參加國際奧委會女子項目賽事的運動員須為生理女性，並完成一次性SRY基因篩查。（路透社資料圖片）"></div>
 
 自洛杉磯奧運會起，參加國際奧委會女子項目賽事的運動員須為生理女性，並完成一次性SRY基因篩查。（路透社資料圖片）
 
@@ -44,7 +58,7 @@ added by RTHK
 
 2026-12-19 HKT 16:11
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882149_1_20261219161353.jpg?w=800&ssl=1&quality=75" alt="警方呼籲市民提供一名懷疑在馬鞍山失蹤少女的消息。（政府新聞處）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882149_1_20261219161353.jpg&q=75" alt="警方呼籲市民提供一名懷疑在馬鞍山失蹤少女的消息。（政府新聞處）"></div>
 
 警方呼籲市民提供一名懷疑在馬鞍山失蹤少女的消息。（政府新聞處）
 
@@ -76,7 +90,7 @@ added by RTHK
 
 2026-12-19 HKT 15:32
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882146_1_20261219154039.jpg?w=800&ssl=1&quality=75" alt="華貴邨華孝樓火警一度傳出爆炸聲 約10人疏散無人受傷"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882146_1_20261219154039.jpg&q=75" alt="華貴邨華孝樓火警一度傳出爆炸聲 約10人疏散無人受傷"></div>
 
 香港仔華貴邨華孝樓早上有單位發生火警，並傳出爆炸聲，初步調查指一部在睡房的抽濕機起火，無人受傷，約10人疏散。 警方早上10時50分接報，消防到場，早上約11時將火救熄。 編輯：任順熙
 
@@ -92,7 +106,7 @@ added by RTHK
 
 2026-12-19 HKT 12:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882144_1_20261219125904.jpg?w=800&ssl=1&quality=75" alt="特朗普與訪美的李在明談及韓朝對話和朝美對話。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882144_1_20261219125904.jpg&q=75" alt="特朗普與訪美的李在明談及韓朝對話和朝美對話。（路透社）"></div>
 
 特朗普與訪美的李在明談及韓朝對話和朝美對話。（路透社）
 
@@ -110,7 +124,7 @@ added by RTHK
 
 2026-12-19 HKT 12:27
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882143_1_20261219123225.jpg?w=800&ssl=1&quality=75" alt="陳健波表示，本地大學團隊一直有透過醫管局的數據實驗室，取得有用資料，用作醫療健康科研之用。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882143_1_20261219123225.jpg&q=75" alt="陳健波表示，本地大學團隊一直有透過醫管局的數據實驗室，取得有用資料，用作醫療健康科研之用。（港台圖片）"></div>
 
 陳健波表示，本地大學團隊一直有透過醫管局的數據實驗室，取得有用資料，用作醫療健康科研之用。（港台圖片）
 
@@ -128,7 +142,7 @@ added by RTHK
 
 2026-12-19 HKT 11:49
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882140_1_20261219120651.jpg?w=800&ssl=1&quality=75" alt="天文台提醒市民注意保暖，並關顧長者及慢性病患者。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882140_1_20261219120651.jpg&q=75" alt="天文台提醒市民注意保暖，並關顧長者及慢性病患者。（港台圖片）"></div>
 
 天文台提醒市民注意保暖，並關顧長者及慢性病患者。（港台圖片）
 
@@ -144,7 +158,7 @@ added by RTHK
 
 2026-12-19 HKT 11:37
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882139_1_20261219115924.jpg?w=800&ssl=1&quality=75" alt="屯門山景邨早上發生火警，100人疏散，無人受傷。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882139_1_20261219115924.jpg&q=75" alt="屯門山景邨早上發生火警，100人疏散，無人受傷。"></div>
 
 屯門山景邨早上發生火警，100人疏散，無人受傷。
 
@@ -304,7 +318,7 @@ added by RTHK
 
 2026-12-19 HKT 10:04
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882125_1_20261219123806.jpg?w=800&ssl=1&quality=75" alt="艾森科特表示，以方計劃給哈馬斯4個月時間解除武裝，否則以軍將發起一場大規模軍事行動。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882125_1_20261219123806.jpg&q=75" alt="艾森科特表示，以方計劃給哈馬斯4個月時間解除武裝，否則以軍將發起一場大規模軍事行動。（路透社資料圖片）"></div>
 
 艾森科特表示，以方計劃給哈馬斯4個月時間解除武裝，否則以軍將發起一場大規模軍事行動。（路透社資料圖片）
 
@@ -1687,19 +1701,3 @@ added by RTHK
 張建泰稱美國聯儲局鷹派立場明顯，日圓匯率暫時難見大幅反彈。（港台圖片）
 
 日本央行一如預期加息0.25厘。方德證券首席全球宏觀分析師張建泰相信，日本央行加息主要為避免與美元息差進一步擴闊，考慮到聯儲局明年仍有機會加息，估計日本將再加息兩次，下一次可能在明年3月，以觀望俗稱「春鬥」的春季勞資談判結果。 張建泰指出，聯儲局鷹派立場明顯，日圓匯率暫時難見大幅反彈，相信日圓兌美元跌至162時，市場會擔心當局干預，短線或於160至162之間波動。 英倫銀行出乎意料維持利率不變。張建泰認為，英國息口已相對偏高，加上油價近期開始回落，明年AI相關投資亦可能放緩，通脹壓力較小，估計明年只會再加息1次，以免拖累經濟。 編輯：宋家樑
-
-
----
-### 古洞北公共運輸交匯處周日啟用
-
-*2026-12-18 12:25*
-
-added by RTHK
-
-2026-12-18 HKT 12:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882019_1_20261218133220.jpg&q=75" alt="古洞北公共運輸交匯處將於星期日啓用，以配合古洞北新發展區的交通需求。（ 運輸署社交網頁圖片)"></div>
-
-古洞北公共運輸交匯處將於星期日啓用，以配合古洞北新發展區的交通需求。（ 運輸署社交網頁圖片)
-
-運輸署表示，位於古洞北第25區鄉梓路29號的古洞北公共運輸交匯處，將於星期日啓用，以配合古洞北新發展區的房屋發展項目帶來的交通需求。 發言人說，署方因應古洞北新發展區分階段入伙，已規劃開辦全新專營巴士路線及調整現有路線，便利接駁至鐵路站及區內主要社區設施，如北區醫院，或九龍東、九龍西、荃灣和元朗等跨區服務。 古洞北有蓋交匯處設專營巴士總站、專線小巴總站、市區和新界的士站、一般上落客區及單車停泊處。公共運輸及設施將分階段投入服務，其中在星期日起，新開辦的新界專線小巴第509號線投入服務，由古洞北交匯處來往鳳凰嶺邨。現有九巴第76A及77號線會在本月27日遷入古洞北交匯處為總站。視乎區內發展進度及乘客需求，運輸署明年初起會陸續新增3條專營巴士線停靠古洞北交匯處。 編輯：譚佩貞

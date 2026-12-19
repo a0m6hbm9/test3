@@ -1,3 +1,17 @@
+### 再有駐日本沖繩美軍涉嫌酒駕被捕
+
+*2026-12-19 17:13*
+
+added by RTHK
+
+2026-12-19 HKT 17:13
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882154_1_20261219171342.jpg&q=75" alt="再有駐日本沖繩美軍涉嫌酒駕被捕"></div><p align="center"><em>再有駐日本沖繩美軍涉嫌酒駕被捕</em></p>
+
+日本共同社報道，沖繩縣警方凌晨拘捕一名涉嫌酒後駕駛的駐沖繩美軍士兵。 警方說，這名29歲的美軍駕車經過警方檢查站時，被驗出酒精呼氣測試超標。車上還有另一名美軍士兵。 本月以來，已有至少兩名駐沖繩美軍涉嫌酒駕被捕。警方本月6日拘捕一名涉嫌酒後駕駛的美國海軍陸戰隊士兵。 日本媒體報道，駐日美軍日前宣佈，原則上禁止所有駐日美軍，每日零時至凌晨5時在基地外飲酒，規定已於本月7日中午起生效。 編輯：方潤南
+
+
+---
 ### 天文台：冷鋒已橫過廣東沿岸　本港下午氣溫普遍較昨日低5至7度
 
 *2026-12-19 16:43*
@@ -8,7 +22,7 @@ added by RTHK
 
 2026-12-19 HKT 16:43
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882152_1_20261219165015.jpg?w=800&ssl=1&quality=75" alt="天文台表示，本港下午各區氣溫普遍較昨日低5至7度。（張連登攝）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882152_1_20261219165015.jpg&q=75" alt="天文台表示，本港下午各區氣溫普遍較昨日低5至7度。（張連登攝）"></div>
 
 天文台表示，本港下午各區氣溫普遍較昨日低5至7度。（張連登攝）
 
@@ -26,7 +40,7 @@ added by RTHK
 
 2026-12-19 HKT 16:30
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882151_1_20261219163028.jpg?w=800&ssl=1&quality=75" alt="自洛杉磯奧運會起，參加國際奧委會女子項目賽事的運動員須為生理女性，並完成一次性SRY基因篩查。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882151_1_20261219163028.jpg&q=75" alt="自洛杉磯奧運會起，參加國際奧委會女子項目賽事的運動員須為生理女性，並完成一次性SRY基因篩查。（路透社資料圖片）"></div>
 
 自洛杉磯奧運會起，參加國際奧委會女子項目賽事的運動員須為生理女性，並完成一次性SRY基因篩查。（路透社資料圖片）
 
@@ -44,7 +58,7 @@ added by RTHK
 
 2026-12-19 HKT 16:11
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882149_1_20261219161353.jpg?w=800&ssl=1&quality=75" alt="警方呼籲市民提供一名懷疑在馬鞍山失蹤少女的消息。（政府新聞處）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882149_1_20261219161353.jpg&q=75" alt="警方呼籲市民提供一名懷疑在馬鞍山失蹤少女的消息。（政府新聞處）"></div>
 
 警方呼籲市民提供一名懷疑在馬鞍山失蹤少女的消息。（政府新聞處）
 
@@ -76,7 +90,7 @@ added by RTHK
 
 2026-12-19 HKT 15:32
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882146_1_20261219154039.jpg?w=800&ssl=1&quality=75" alt="華貴邨華孝樓火警一度傳出爆炸聲 約10人疏散無人受傷"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882146_1_20261219154039.jpg&q=75" alt="華貴邨華孝樓火警一度傳出爆炸聲 約10人疏散無人受傷"></div>
 
 香港仔華貴邨華孝樓早上有單位發生火警，並傳出爆炸聲，初步調查指一部在睡房的抽濕機起火，無人受傷，約10人疏散。 警方早上10時50分接報，消防到場，早上約11時將火救熄。 編輯：任順熙
 
@@ -92,7 +106,7 @@ added by RTHK
 
 2026-12-19 HKT 12:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882144_1_20261219125904.jpg?w=800&ssl=1&quality=75" alt="特朗普與訪美的李在明談及韓朝對話和朝美對話。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882144_1_20261219125904.jpg&q=75" alt="特朗普與訪美的李在明談及韓朝對話和朝美對話。（路透社）"></div>
 
 特朗普與訪美的李在明談及韓朝對話和朝美對話。（路透社）
 
@@ -110,7 +124,7 @@ added by RTHK
 
 2026-12-19 HKT 12:27
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882143_1_20261219123225.jpg?w=800&ssl=1&quality=75" alt="陳健波表示，本地大學團隊一直有透過醫管局的數據實驗室，取得有用資料，用作醫療健康科研之用。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882143_1_20261219123225.jpg&q=75" alt="陳健波表示，本地大學團隊一直有透過醫管局的數據實驗室，取得有用資料，用作醫療健康科研之用。（港台圖片）"></div>
 
 陳健波表示，本地大學團隊一直有透過醫管局的數據實驗室，取得有用資料，用作醫療健康科研之用。（港台圖片）
 
@@ -128,7 +142,7 @@ added by RTHK
 
 2026-12-19 HKT 11:49
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882140_1_20261219120651.jpg?w=800&ssl=1&quality=75" alt="天文台提醒市民注意保暖，並關顧長者及慢性病患者。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882140_1_20261219120651.jpg&q=75" alt="天文台提醒市民注意保暖，並關顧長者及慢性病患者。（港台圖片）"></div>
 
 天文台提醒市民注意保暖，並關顧長者及慢性病患者。（港台圖片）
 
@@ -144,7 +158,7 @@ added by RTHK
 
 2026-12-19 HKT 11:37
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882139_1_20261219115924.jpg?w=800&ssl=1&quality=75" alt="屯門山景邨早上發生火警，100人疏散，無人受傷。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882139_1_20261219115924.jpg&q=75" alt="屯門山景邨早上發生火警，100人疏散，無人受傷。"></div>
 
 屯門山景邨早上發生火警，100人疏散，無人受傷。
 
@@ -304,7 +318,7 @@ added by RTHK
 
 2026-12-19 HKT 10:04
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882125_1_20261219123806.jpg?w=800&ssl=1&quality=75" alt="艾森科特表示，以方計劃給哈馬斯4個月時間解除武裝，否則以軍將發起一場大規模軍事行動。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882125_1_20261219123806.jpg&q=75" alt="艾森科特表示，以方計劃給哈馬斯4個月時間解除武裝，否則以軍將發起一場大規模軍事行動。（路透社資料圖片）"></div>
 
 艾森科特表示，以方計劃給哈馬斯4個月時間解除武裝，否則以軍將發起一場大規模軍事行動。（路透社資料圖片）
 
@@ -841,19 +855,3 @@ added by RTHK
 醫衞局重申，高度重視網絡安全及個人資料保障，已全面檢視事件，積極加強系統的監察及保護措施。（港台圖片）
 
 醫務衞生局公布，該局轄下研究基金秘書處的研究項目管理電腦系統，本月2日發生系統保安事件，系統帳戶及資料懷疑遭到未經授權取用，受影響帳戶約5000個，涉及姓名、辦公室地址、電郵、電話號碼等。另外大約2600名為基金評審申請或項目報告的非本地評審員收款資料，亦遭到未經授權查閱，其中約1000項紀錄載有銀行帳戶號碼。醫衞局已通知受影響人士，並即時採取應對措施，包括聘用外部顧問為系統進行全面掃描、修復及驗證，在安全威脅解除後已於本月14日恢復系統對外服務。 局方表示，事件發生初期，系統的應用程式顯示只有5個帳戶遭未經授權登入。有關系統是用以處理研究基金資助項目的文書往來，包括撥款申請、評審及報告提交事宜，並由外判承辦商負責維護。系統用戶主要為基金申請人和評審人員，大多為大學的研究人員。 秘書處於本月2日偵測到懷疑未經授權的登入活動後，即時將系統與互聯網斷開連接。同日向數字政策辦公室、保安局和警務處網罪科通報，翌日通知私隱專員公署。外部顧問於本月17日向醫衞局提交報告，確定受影響帳戶數目。 局方重申，高度重視網絡安全及個人資料保障，已全面檢視事件，積極加強系統的監察及保護措施。 編輯：許敬軒
-
-
----
-### 一艘載有非法移民的橡皮艇在意大利蘭佩杜薩島觸礁至少14死
-
-*2026-12-18 20:40*
-
-added by RTHK
-
-一艘載有非法移民的橡皮艇在意大利蘭佩杜薩島觸礁至少14死
-
-2026-12-18 HKT 20:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882085_1_20261218204002.jpg&q=75" alt="搜救工作繼續。（法新社）"></div><p align="center"><em>搜救工作繼續。（法新社）</em></p>
-
-一艘載有49名非法移民的橡皮艇，在意大利蘭佩杜薩島附近海域撞上礁石，造成14人死亡。 意大利海岸防衛隊表示，橡皮艇星期三上午從利比亞出發，橡皮艇撞到礁石後，部分人自行設法抵達岸邊，警方凌晨發現他們。至於死者大部分是婦女及兒童，目前有32人獲救，仍有三人下落不明，搜救工作繼續。 意大利傳媒報道，船上人員來自埃塞俄比亞、加納、尼日利亞等國家。 編輯：許敬軒

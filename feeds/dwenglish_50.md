@@ -1,3 +1,13 @@
+### Trump eyes talks with North Korea's Kim Jong Un 'next year'
+
+*2026-12-19 09:22*
+
+While hosting South Korea's president, US President Donald Trump said he expected to meet Kim Jong Un. He also threatened to withdraw US troops from the allied country unless the two sides reached a deal over costs.
+
+標籤：News
+
+
+---
 ### China 'Dune' premier canceled amid rumored costume furore
 
 *2026-12-19 08:53*
@@ -183,16 +193,6 @@ The governing coalition showed signs of division on a possible ban for the far-r
 *2026-12-18 12:31*
 
 Japan has revamped its security strategy and hiked its defense budget with the government citing "a strong sense of crisis" as prompting the move. The shift will allow Japan to fight in a prolonged regional conflict.
-
-標籤：News
-
-
----
-### German states approve commission to explore banning far-right AfD
-
-*2026-12-18 11:19*
-
-Germany's Bundesrat has voted to set up a working group to assess legal grounds for banning the far-right Alternative for Germany party (AfD) or cutting off its public funding.
 
 標籤：News
 

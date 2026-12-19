@@ -1,3 +1,65 @@
+### 中东战事以来 霍尔木兹海峡周边商船已遭至少200起袭击
+
+*2026-12-19 17:25｜8world*
+
+摘要：中东战争爆发以来，霍尔木兹海峡及周边水域商船遭至少200起经证实袭击。
+
+袭击造成至少27名海员死亡、5人失踪、逾60人受伤；三分之二目标为油轮。
+
+专家认为实际规模或被低估；12月10日至16日，经霍尔木兹海峡运输的石油量降至战前约58%。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F12%2F2026-10-12t053630z_900757617_rc2e1oa5dwny_rtrmadp_3_iran-crisis-oman-hormuz.jpg%3Fitok%3DPe5q3_Mx&q=75" alt="霍尔木兹海峡。（图：路透社）"></div><p align="center"><em>霍尔木兹海峡。（图：路透社）</em></p>
+
+据统计，自中东战争爆发以来，霍尔木兹海峡和周边水域的商船，已遭遇至少200起经证实的袭击事件。
+
+《法新社》报道，国际海事组织（IMO）的数据显示，这些袭击事件已造成至少27名海员死亡、五人失踪，另有超过60人受伤。
+
+根据国际海事组织和联合海事信息中心（JMIC）发布的报告指出，在已获证实的袭击事件中，三分之二以油轮为目标。
+
+海事数据供应商Kpler的数据显示，在持续近300天的冲突中，至少六艘船只沉没，其中两艘是在遭到美军袭击后沉没。
+
+专家指出，这些数据可能低估了袭击事件的实际规模。许多船东担心事件影响保险费用、声誉或同伊朗的关系，因此选择不通报遇袭事件。
+
+Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输的石油平均每天达990万桶，相当于战前水平的约58%。
+
+在和平时期，全球约五分之一的海运石油和20%的液化天然气经由霍尔木兹海峡运输。
+
+標籤：伊朗遇袭、Attack on Iran、伊朗、以色列、Strait of Hormuz、霍尔木兹海峡
+
+
+---
+### 年底车市旺季买气不一 电动车回扣将减少带动购车需求
+
+*2026-12-19 17:20｜曾琬瑜*
+
+摘要：受访车商反映，今年年底汽车市场买气不一，明年电动车购车回扣将减少多达1万元，带动部分消费者提前购车。
+
+不过，也有车商观察到近期买气比去年同期逊色两成多，拥车证成价高企也促使更多消费者转向二手车市场。
+
+为了刺激年底和农历新年前的买气，车商纷纷推出车价折扣和汽车贷款利率等优惠。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage_-_2026-12-19t172118.945.jpeg%3Fitok%3DDPaCFn88&q=75" alt="永利盛汽车公司执行董事兼新加坡车业公会第一副会长陈侠发受访时指出，近年来，消费者的购车习惯有所改变，不再像过去一样，特意等到农历新年前购买新车或换车，因此佳节对汽车市场买气的带动作用已不如以往明显。（图：曾琬瑜）"></div>
+
+永利盛汽车公司执行董事兼新加坡车业公会第一副会长陈侠发受访时指出，近年来，消费者的购车习惯有所改变，不再像过去一样，特意等到农历新年前购买新车或换车，因此佳节对汽车市场买气的带动作用已不如以往明显。（图：曾琬瑜）
+
+年底和农历新年前向来是汽车销售旺季，不过，受访车商反映，今年的汽车市场买气不一。随着明年电动车购车回扣进一步减少，一些消费者赶在年底前购车。也有车商观察到， 拥车证 成价高企，促使更多消费者转向二手车市场。 新加坡车业公会第一副会长陈侠发受访时指出，近年来，消费者的购车习惯有所改变，不再像过去一样，特意等到农历新年前购买新车或换车，因此佳节对汽车市场买气的带动作用已不如以往明显。 他指出，今年年底的新车市场买气有所回升，主要是受到电动车回扣即将减少所带动。不过，与去年同期相比，整体买气的增幅并不显著。 根据陆路交通管理局公布的安排，今年注册符合条件的电动车，可享有最高3万元的综合回扣。随着电动车提前采用奖励计划明年终止，最高综合回扣将减至2万元，相差多达1万元。 陈侠发指出，原本计划在明年二月至四月购买电动车的消费者，可能因此提前进场，希望赶在年底前享有较高的回扣。 他也说，由于拥车证成价仍处于高水平，近期新车售价没有太大变化。不过，部分汽车代理商推出年底促销活动，让消费者有机会以较低的价格购车。 #有车商买气下滑两成多 更多消费者青睐二手车 另一方面，平行进口车行CarTimes分行经理李东全估计，近期的整体买气比去年同期逊色两成多，不少消费者仍持观望态度。 他观察到，虽然新车的询问量仍算不错，但考虑到价格因素，不少消费者最终还是选择购买二手车。 陈侠发也指出，同款汽车在二手车市场的每年折旧额一般比新车来得低。以部分车款为例，新车的每年折旧额约为1万9000元至2万元，二手车则约为1万7000元。 他表示，一些消费者认为农历新年前的车价会比较高，因此选择在佳节过后才进场。不过，汽车售价主要取决于市场供需情况，如果需求减少，车价反而可能比平时来得低。
+
+李东全也观察到，随着中小型汽车组和大型及豪华车组的拥车证成价差距缩小，选择购买新车的消费者也更倾向购买大型汽车。 他以公司销售的部分车款为例，中小型汽车的售价介于19万元至20万元，大型汽车的售价则介于22万元至24万元。 由于两组拥车证成价相近，一些消费者认为，多花几万元就能购买较大型的汽车，相对更为划算。
+
+为了吸引消费者在年底和农历新年前购车，车商也从售价、贷款配套等方面着手刺激买气，有车商推出多项促销优惠，包括车价折扣、汽车贷款利率优惠，以及赠送汽车配件等。 陈侠发指出，汽车城在整个12月都推出促销活动，希望通过贷款配套和其他购车优惠吸引消费者。 至于明年的汽车市场走势，陈侠发认为，电动车售价除了受到回扣调整影响，也将取决于拥车证成价走势和市场供需情况。 他解释，即使电动车购车回扣减少，如果拥车证成价回落，仍有可能抵消部分购车成本，吸引消费者进场。反之，如果市场需求增加，而供应未能跟上，车价也可能进一步上涨。
+
+標籤：车辆销量、电动车、年底
+
+
+---
 ### 泰国男子度假村内身亡 生前疑喝酒吃榴梿
 
 *2026-12-19 15:35｜8world*
@@ -12,7 +74,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_at_3.35.05_pm.png?w=1200&ssl=1&quality=75" alt="男子饮酒后吃榴莲在度假村死亡，死因仍在调查中。（图：泰国头条新闻）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_3.35.05_pm.png%3Fitok%3DRMQOzWUx&q=75" alt="男子饮酒后吃榴莲在度假村死亡，死因仍在调查中。（图：泰国头条新闻）"></div>
 
 男子饮酒后吃榴莲在度假村死亡，死因仍在调查中。（图：泰国头条新闻）
 
@@ -36,7 +98,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_selected_respiratory_samples_that_test_positive_for_respiratory_viruses_are_then_prepared_for_whole_genome_sequencing.jpg?w=1200&ssl=1&quality=75" alt="部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_selected_respiratory_samples_that_test_positive_for_respiratory_viruses_are_then_prepared_for_whole_genome_sequencing.jpg%3Fitok%3DkulPtlca&q=75" alt="部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）"></div>
 
 部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）
 
@@ -46,13 +108,13 @@
 
 记者走访位于直落布兰雅的钟伊诊所，家庭医生透露，这个月平均每天接诊30到50名急性上呼吸道感染病患，比上个月多约三成。 医生每天会从出现高烧、肌肉酸痛等较严重症状的病患中，在征得他们同意后，采集一至五份样本，送往传染病管理局的国家公共卫生实验室检测。 钟荣康医生说：“通过检测，诊所能够了解周边社区有哪些病毒正在流行，以及哪些病毒的感染情况有上升趋势，从而提前做好防范措施，包括确保药物供应充足。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_collecting_sample.jpg?w=1200&ssl=1&quality=75" alt="国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_collecting_sample.jpg%3Fitok%3DzrfAydct&q=75" alt="国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）"></div>
 
 国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）
 
 全国急性呼吸道感染监测计划的前身，是冠病疫情暴发前在指定综合诊疗所和全科诊所推行的类流感病例哨点监测计划。计划在2022年5月扩大监测范围，将出现不同呼吸道症状的病患纳入计划。 目前，全岛有超过260家综合诊疗所和全科诊所参与这项计划，过去两年平均每周采集300份样本。 到参与计划的诊所求医、符合条件的急性呼吸道感染病患，可能被随机选中接受聚合酶链式反应检测（PCR）。病患可自行决定是否参与，病患和诊所都无须承担检测费用。 计划涵盖各年龄层，包括新加坡公民、永久居民，以及工作准证和就业准证持有者。检测的主要目的是进行公共卫生监测，而非为个别病患提供诊断或治疗。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_multiplex_molecular_testing.jpg?w=1200&ssl=1&quality=75" alt="通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_multiplex_molecular_testing.jpg%3Fitok%3D4VKdOOkd&q=75" alt="通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）"></div>
 
 通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）
 
@@ -78,7 +140,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/s--gMx5ZG5M--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/10/24/w_3.jpg?w=1200&ssl=1&quality=75" alt="美国麻疹检测中心。（图：路透社）"></div><p align="center"><em>美国麻疹检测中心。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gMx5ZG5M--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F24%2Fw_3.jpg%3Fitok%3DdK5wg2LQ&q=75" alt="美国麻疹检测中心。（图：路透社）"></div><p align="center"><em>美国麻疹检测中心。（图：路透社）</em></p>
 
 美国正面对35年来最严重的麻疹疫情，当地今年通报的麻疹病例超过9000起，麻疹相关死亡人数达22人。
 
@@ -114,7 +176,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/whatsapp_image_2026-12-19_at_16.25.44.jpeg?w=1200&ssl=1&quality=75" alt="下午4点21分的兀兰关卡交通情况。（截图：Checkpoint.sg）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_16.25.44.jpeg%3Fitok%3DYo85rf0s&q=75" alt="下午4点21分的兀兰关卡交通情况。（截图：Checkpoint.sg）"></div>
 
 下午4点21分的兀兰关卡交通情况。（截图：Checkpoint.sg）
 
@@ -131,6 +193,8 @@
 由于圣诞节和元旦假期适逢年底学校假期，移民与关卡局预计从下个星期四（24日）到明年1月4日，兀兰和大士关卡将持续出现交通拥堵的情况。
 
 移民与关卡局建议旅客在出发前先查看交通状况，并关注当局的Facebook专页，以获取最新消息。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2Fscreenshot-2026-11-05-163724.png%3Fitok%3DezbklNG4&q=75" alt="圣诞节和元旦假期 兀兰和大士关卡料持续拥堵"></div><p align="center"><em>圣诞节和元旦假期 兀兰和大士关卡料持续拥堵</em></p>
 
 標籤：兀兰关卡、交通拥堵、Immigration and Checkpoint Authority、移民与关卡局、Woodlands checkpoint
 
@@ -150,7 +214,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/22/screenshot_2026-11-22_131402.png?w=1200&ssl=1&quality=75" alt="马来西亚国民阵线主席阿末扎希。（图：CNA/Fadza Ishak）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2Fscreenshot_2026-11-22_131402.png%3Fitok%3DYHHEw3rK&q=75" alt="马来西亚国民阵线主席阿末扎希。（图：CNA/Fadza Ishak）"></div>
 
 马来西亚国民阵线主席阿末扎希。（图：CNA/Fadza Ishak）
 
@@ -184,7 +248,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_163302.png?w=1200&ssl=1&quality=75" alt="马国数码支付服务。（图：当今大马）"></div><p align="center"><em>马国数码支付服务。（图：当今大马）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_163302.png%3Fitok%3Drq3HGCjo&q=75" alt="马国数码支付服务。（图：当今大马）"></div><p align="center"><em>马国数码支付服务。（图：当今大马）</em></p>
 
 鉴于金融领域面临的网络安全威胁加剧，马来西亚银行和金融机构宣布，暂时将部分数码支付服务的单笔交易金额上限设为1万令吉（约3111新元）。
 
@@ -220,7 +284,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_161756.png?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_161756.png%3Fitok%3DuWQxaFwe&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国黑龙江省哈尔滨市发生濒死病猪遭非法屠宰和销售的事件，中国国务院食品安全委员会办公室等四个部门约谈哈尔滨市政府主要负责人，要求彻查事件，严惩违法犯罪行为。
 
@@ -254,7 +318,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_at_3.31.37_pm.png?w=1200&ssl=1&quality=75" alt="智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_3.31.37_pm.png%3Fitok%3DVqSDkkhG&q=75" alt="智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）"></div>
 
 智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）
 
@@ -332,70 +396,6 @@
 
 
 ---
-### 厄瓜多尔严重洪灾 至少11死12人失踪
-
-*2026-12-19 15:32｜8world*
-
-南美洲国家厄瓜多尔发生严重洪灾，造成至少11人死亡，另外12人失踪。《法新社》报道，受厄尔尼诺现象引发的风暴影响，厄瓜多尔近日遭遇强降雨和洪灾。总统诺沃亚（Daniel Noboa）宣布全国进入紧急状态。当地紧急救援部门表示，西部城镇圣维森特（San Vicente）昨天（18日）有九人被发现死亡，另有12人下落不明。附近港口城市曼塔（Manta）也有两人因洪灾丧命。当地媒体播出的画面显示，泥浆夹杂着巨大的原木冲过街道，居民则躲到一栋房屋的露台上避难。两个星期前，圣维森特也发生山体滑坡，多栋房屋被掩埋，造成四人死亡。厄尔尼诺会导致热带太平洋海水温度升高，造成部分地区出现严重干旱，另一些地区则遭遇严重洪灾。联合国世界气象组织指出，今年的厄尔尼诺现象是自1950年有现代记录以来最强的一次。根据厄瓜多尔国家风险管理部门的数据，自8月29日以来，厄尔尼诺现象引发的相关灾害已在全国造成74人死亡。
-
-摘要：厄瓜多尔强降雨引发严重洪灾，造成至少11人死亡、12人失踪。
-
-总统诺沃亚宣布全国进入紧急状态；西部城镇圣维森特灾情最重，18日发现9人死亡。
-
-国家风险管理部门称，自8月29日以来，厄尔尼诺相关灾害已在厄瓜多尔造成74人死亡。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_153212.png%3Fitok%3Dk9Pn4FiK&q=75" alt="南美洲国家厄瓜多尔发生严重洪灾。（图：法新社）"></div>
-
-南美洲国家厄瓜多尔发生严重洪灾。（图：法新社）
-
-南美洲国家厄瓜多尔发生严重洪灾，造成至少11人死亡，另外12人失踪。
-
-《法新社》报道，受厄尔尼诺现象引发的风暴影响，厄瓜多尔近日遭遇强降雨和洪灾。总统诺沃亚（Daniel Noboa）宣布全国进入紧急状态。
-
-当地紧急救援部门表示，西部城镇圣维森特（San Vicente）昨天（18日）有九人被发现死亡，另有12人下落不明。附近港口城市曼塔（Manta）也有两人因洪灾丧命。
-
-当地媒体播出的画面显示，泥浆夹杂着巨大的原木冲过街道，居民则躲到一栋房屋的露台上避难。
-
-两个星期前，圣维森特也发生山体滑坡，多栋房屋被掩埋，造成四人死亡。
-
-厄尔尼诺会导致热带太平洋海水温度升高，造成部分地区出现严重干旱，另一些地区则遭遇严重洪灾。
-
-联合国世界气象组织指出，今年的厄尔尼诺现象是自1950年有现代记录以来最强的一次。
-
-根据厄瓜多尔国家风险管理部门的数据，自8月29日以来，厄尔尼诺现象引发的相关灾害已在全国造成74人死亡。
-
-標籤：厄瓜多尔、洪灾、floods、紧急状态
-
-
----
-### 马国男子癫痫发作酿车祸 被误认吸毒驾车遭围殴
-
-*2026-12-19 13:17｜8world*
-
-摘要：马来西亚槟城17日上午发生车祸，一名25岁男子疑开车时癫痫发作，失控撞上汉堡摊和两辆交通工具。
-
-男子清醒后遭民众误指吸毒并殴打；朋友介入制止，并召救护车送院。
-
-警方逮捕3名30至45岁男女助查，并以持武器或危险方式蓄意伤人方向调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_13.17.38.jpeg%3Fitok%3D4ebddhbh&q=75" alt="男子癫痫发作失去意识撞上摊位，民众却误以为他毒驾。（图：中国报）"></div>
-
-男子癫痫发作失去意识撞上摊位，民众却误以为他毒驾。（图：中国报）
-
-马来西亚一名25岁男子开车时癫痫发作，失控撞上汉堡摊及两辆交通工具，清醒后却遭民众误指吸毒并殴打，警方已逮捕三名涉案人士。 《中国报》报道，事件于星期四（17日）上午约11点40分，在槟城清洁海滨路（Jalan Pantai Bersih）一家洗衣店附近发生。 现场冲突被拍下并上传社交媒体，引起关注。 视频显示，男子被数名民众包围，有人指责他超速驾驶。 男子解释自己当时已经失去意识，但未获众人谅解。期间，数名男子斥责他若撞死人该怎么办，并要求他道歉，甚至有人出手打他的头，一名女子也掌掴他。 根据报案记录，来自新邦安拔的男子是一名太阳能技术员。他清醒后被人拉出车外，随即遭三人袭击，包括一名持对讲机的男子、一名女子及一名使用电缆的男子。 男子的朋友及时介入制止冲突，并召来救护车，将他送往诗布朗再也医院治疗。 威北警区主任安努亚证实警方已接获投报，并逮捕三名年龄介于30至45岁的男女协助调查。 警方将以持武器或以危险方式蓄意伤人调查此案，初步相信冲突是男子驾驶时癫痫发作所引起。
-
-標籤：癫痫、Epilepsy、毒驾、摊位、围殴、beaten up
-
-
----
 ### 樟宜机场第一至三搭客大厦过境区 新设饮料瓶罐回收机
 
 *2026-12-19 15:04｜8world*
@@ -422,11 +422,11 @@
 
 根据全国回收机分布位置图，樟宜机场和星耀樟宜目前共设有八台饮料瓶罐回收机，其中三台分别位于第一、第二和第三搭客大厦的过境区内。
 
-有网民上周还在 TikTok 分享一组照片，讲述父亲喝完在机场过境区购买的矿泉水后，为取回押金，一家人带瓶旅游的经历。
+有网民上周还在 TikTok 分享一组照片，讲述父亲喝完在机场过境区购买的矿泉水后，因为找不到瓶罐回收机，一家人带瓶出国的经历。
 
 这名网民幽默地记录下矿泉水瓶在这次旅程中相伴的点滴，赢得不少网友点赞，浏览量已接近9万。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/whatsapp_image_2026-12-19_at_16.14.42.jpeg?w=1200&ssl=1&quality=75" alt="网民记录携带空瓶出国的经历。（图：Tiktok/cchloelow）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_16.14.42.jpeg%3Fitok%3DoaI4jvG9&q=75" alt="网民记录携带空瓶出国的经历。（图：Tiktok/cchloelow）"></div>
 
 网民记录携带空瓶出国的经历。（图：Tiktok/cchloelow）
 
@@ -494,7 +494,7 @@ MyRepublic表示，公司非常重视保障客户资料安全的责任，并正�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/whatsapp_image_2026-12-19_at_1.22.49_pm.jpeg?w=1200&ssl=1&quality=75" alt="榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现。（图：Facebook/Simon Kwok）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_1.22.49_pm.jpeg%3Fitok%3DynOWfb8a&q=75" alt="榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现。（图：Facebook/Simon Kwok）"></div>
 
 榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现。（图：Facebook/Simon Kwok）
 
@@ -564,7 +564,7 @@ Seedly透露，星期二发现其系统遭未经授权访问，已在同一天�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/whatsapp_image_2026-12-19_at_11.57.33.jpeg?w=1200&ssl=1&quality=75" alt="Seedly昨天发声明透露系统遭入侵。（图：Seedly网站）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_11.57.33.jpeg%3Fitok%3DAs_yMmhL&q=75" alt="Seedly昨天发声明透露系统遭入侵。（图：Seedly网站）"></div>
 
 Seedly昨天发声明透露系统遭入侵。（图：Seedly网站）
 
@@ -786,57 +786,27 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 
 ---
-### 少年旅召集义工 为逾万名受惠者派送圣诞礼包
+### 马国男子癫痫发作酿车祸 被误认吸毒驾车遭围殴
 
-*2026-12-19 07:58｜8world*
+*2026-12-19 13:17｜8world*
 
-摘要：少年旅爱心礼物年度送暖活动正在进行中，主办方呼吁公众、家庭及企业团体加入义工行列，协助向超过1万6000名受惠者派送食品礼包。
+摘要：马来西亚槟城17日上午发生车祸，一名25岁男子疑开车时癫痫发作，失控撞上汉堡摊和两辆交通工具。
 
-有车人士可上网报名，派送工作每天进行至12月23日，义工须前往邝道10号少年旅总部集合。
+男子清醒后遭民众误指吸毒并殴打；朋友介入制止，并召救护车送院。
 
-没有汽车的公众也可参与步行派送，在12月19日及20日分别前往榜鹅苏芒巷和黄埔惹兰登德兰协助派送礼包。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F937799132_1623431393148818_5270156726800205620_n.jpg%3Fitok%3D_6CsgZdv&q=75" alt="少年旅过去两天在Facebook发文，表示目前仍需要更多人手，以确保食品礼包能及时送到有需要的家庭手中。（图：Facebook/The Boys' Brigade Share-a-Gift）"></div>
-
-少年旅过去两天在Facebook发文，表示目前仍需要更多人手，以确保食品礼包能及时送到有需要的家庭手中。（图：Facebook/The Boys' Brigade Share-a-Gift）
-
-少年旅爱心礼物年度送暖活动正在进行中，由于须向超过1万6000名受惠者派送食品礼包，主办方呼吁公众、家庭及企业团体加入义工行列，协助派送礼包。
-
-少年旅过去两天在Facebook发文，表示目前仍需要更多人手，以确保食品礼包能及时送到有需要的家庭手中。
-
-主办方指出，礼包派送工作每天进行，直到12月23日。拥有汽车的个人、家庭、朋友及企业团体都可参与，并在指定时间前往邝道10号的少年旅总部集合，领取须派送的礼包。
-
-没有汽车的公众也可加入行善行列。他们上网登记后，可在今明两天，分别到榜鹅苏芒巷（Sumang Lane）和黄埔惹兰登德兰（Jalan Tenteram）协助派送礼包。
-
-標籤：新加坡、Singapore、少年旅、少年旅爱心礼包活动
-
-
----
-### 快速公路轿车引擎起火 民防人员到场协助灭火
-
-*2026-12-19 00:25｜8world*
-
-摘要：一辆轿车在实里达快速公路上起火燃烧，火势涉及轿车的引擎。民防人员到场后把火扑灭，事故没有造成人员伤亡。
-
-一段在网上流传的视频显示，实里达快速公路上因这起事故出现交通缓行的情况，有三名民防人员手持水枪朝一辆汽车喷水。
-
-民防部队证实，星期五（18日）早上约9点05分时接获通报，实里达快速公路（SLE）朝中央快速公路（CTE）方向，靠近杨厝港出口前的路段发生汽车起火事故。
+警方逮捕3名30至45岁男女助查，并以持武器或危险方式蓄意伤人方向调查。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcar_on_fire.jpeg%3Fitok%3DOvO7260d&q=75" alt="一辆汽车在快速公路上起火燃烧。（图：fb/Farizatul Firdaus）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_13.17.38.jpeg%3Fitok%3D4ebddhbh&q=75" alt="男子癫痫发作失去意识撞上摊位，民众却误以为他毒驾。（图：中国报）"></div>
 
-一辆汽车在快速公路上起火燃烧。（图：fb/Farizatul Firdaus）
+男子癫痫发作失去意识撞上摊位，民众却误以为他毒驾。（图：中国报）
 
-一辆轿车在实里达快速公路上起火燃烧，火势涉及轿车的引擎。民防人员到场后把火扑灭，事故没有造成人员伤亡。一段在网上流传的视频显示，实里达快速公路上因这起事故出现交通缓行的情况，有三名民防人员手持水枪朝一辆汽车喷水。该辆汽车的火已灭，车子被严重烧毁。现场停放着一辆消防车，还有数名警员在路上维持交通秩序。民防部队向《8视界新闻网》证实，星期五（18日）早上约9点05分时接获通报，实里达快速公路（SLE）朝中央快速公路（CTE）方向，靠近杨厝港出口前的路段发生汽车起火事故。火势涉及汽车的引擎部分，民防人员到场后使用一支水枪和一条消防水喉将火扑灭。事故没有造成人员受伤，起火原因仍在调查中。
+马来西亚一名25岁男子开车时癫痫发作，失控撞上汉堡摊及两辆交通工具，清醒后却遭民众误指吸毒并殴打，警方已逮捕三名涉案人士。 《中国报》报道，事件于星期四（17日）上午约11点40分，在槟城清洁海滨路（Jalan Pantai Bersih）一家洗衣店附近发生。 现场冲突被拍下并上传社交媒体，引起关注。 视频显示，男子被数名民众包围，有人指责他超速驾驶。 男子解释自己当时已经失去意识，但未获众人谅解。期间，数名男子斥责他若撞死人该怎么办，并要求他道歉，甚至有人出手打他的头，一名女子也掌掴他。 根据报案记录，来自新邦安拔的男子是一名太阳能技术员。他清醒后被人拉出车外，随即遭三人袭击，包括一名持对讲机的男子、一名女子及一名使用电缆的男子。 男子的朋友及时介入制止冲突，并召来救护车，将他送往诗布朗再也医院治疗。 威北警区主任安努亚证实警方已接获投报，并逮捕三名年龄介于30至45岁的男女协助调查。 警方将以持武器或以危险方式蓄意伤人调查此案，初步相信冲突是男子驾驶时癫痫发作所引起。
 
-標籤：新加坡民防部队、交通事故、汽车起火
+標籤：癫痫、Epilepsy、毒驾、摊位、围殴、beaten up
 
 
 ---
@@ -854,7 +824,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_at_1.02.44_pm.png?w=1200&ssl=1&quality=75" alt="涉嫌组建犯罪团伙，招募印尼人作为俄罗斯充当战斗人员。（图： 印尼国家警察公共关系处）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_1.02.44_pm.png%3Fitok%3D3b2TE8vT&q=75" alt="涉嫌组建犯罪团伙，招募印尼人作为俄罗斯充当战斗人员。（图： 印尼国家警察公共关系处）"></div>
 
 涉嫌组建犯罪团伙，招募印尼人作为俄罗斯充当战斗人员。（图： 印尼国家警察公共关系处）
 
@@ -878,7 +848,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012_2.png?w=1200&ssl=1&quality=75" alt="泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞。（图：Khaosod English）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_2.png%3Fitok%3DAMDNyiBt&q=75" alt="泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞。（图：Khaosod English）"></div>
 
 泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞。（图：Khaosod English）
 
@@ -1074,37 +1044,43 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 
 ---
-### 泰国外长：至少35名公民被招募或诱骗加入俄军 一人死亡一人失踪
+### 厄瓜多尔严重洪灾 至少11死12人失踪
 
-*2026-12-18 18:22｜8world*
+*2026-12-19 15:32｜8world*
 
-摘要：泰国外长说，至少35名泰国公民被招募或诱骗加入俄军参与俄乌战争，1人确认死亡、1人失踪。
+南美洲国家厄瓜多尔发生严重洪灾，造成至少11人死亡，另外12人失踪。《法新社》报道，受厄尔尼诺现象引发的风暴影响，厄瓜多尔近日遭遇强降雨和洪灾。总统诺沃亚（Daniel Noboa）宣布全国进入紧急状态。当地紧急救援部门表示，西部城镇圣维森特（San Vicente）昨天（18日）有九人被发现死亡，另有12人下落不明。附近港口城市曼塔（Manta）也有两人因洪灾丧命。当地媒体播出的画面显示，泥浆夹杂着巨大的原木冲过街道，居民则躲到一栋房屋的露台上避难。两个星期前，圣维森特也发生山体滑坡，多栋房屋被掩埋，造成四人死亡。厄尔尼诺会导致热带太平洋海水温度升高，造成部分地区出现严重干旱，另一些地区则遭遇严重洪灾。联合国世界气象组织指出，今年的厄尔尼诺现象是自1950年有现代记录以来最强的一次。根据厄瓜多尔国家风险管理部门的数据，自8月29日以来，厄尔尼诺现象引发的相关灾害已在全国造成74人死亡。
 
-泰国已要求俄罗斯协助查明这些公民下落，并在适用情况下协助解除雇佣合约。
+摘要：厄瓜多尔强降雨引发严重洪灾，造成至少11人死亡、12人失踪。
 
-泰国也联系乌克兰大使馆，并关闭相关招募网站，准备对涉事中介采取法律行动。
+总统诺沃亚宣布全国进入紧急状态；西部城镇圣维森特灾情最重，18日发现9人死亡。
+
+国家风险管理部门称，自8月29日以来，厄尔尼诺相关灾害已在厄瓜多尔造成74人死亡。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_182243.png%3Fitok%3DbSZBQ4fS&q=75" alt="泰国一名女子展示被指遭诱骗到俄罗斯参战的父亲照片。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_153212.png%3Fitok%3Dk9Pn4FiK&q=75" alt="南美洲国家厄瓜多尔发生严重洪灾。（图：法新社）"></div>
 
-泰国一名女子展示被指遭诱骗到俄罗斯参战的父亲照片。（图：路透社）
+南美洲国家厄瓜多尔发生严重洪灾。（图：法新社）
 
-泰国外交部长西哈萨（Sihasak Phuangketkeow）表示，有至少35名泰国公民被招募或诱骗加入俄罗斯军队，参与俄军对乌克兰的战争，其中一人已确认死亡，另一人失踪。
+南美洲国家厄瓜多尔发生严重洪灾，造成至少11人死亡，另外12人失踪。
 
-《路透社》报道，西哈萨表示，俄罗斯国防部今年9月通知泰国驻莫斯科大使馆，首名泰国公民在战场死亡的消息。
+《法新社》报道，受厄尔尼诺现象引发的风暴影响，厄瓜多尔近日遭遇强降雨和洪灾。总统诺沃亚（Daniel Noboa）宣布全国进入紧急状态。
 
-泰国当局至今已查明35起个案，包括一人死亡和一人失踪。其余33人当中，有些人相信仍身处前线。
+当地紧急救援部门表示，西部城镇圣维森特（San Vicente）昨天（18日）有九人被发现死亡，另有12人下落不明。附近港口城市曼塔（Manta）也有两人因洪灾丧命。
 
-泰国政府这个星期较早前已向俄罗斯远东发展部长切昆科夫（Alexei Chekunkov）提出有关问题，要求俄方协助查明这些泰国公民的下落，并在适用情况下协助解除他们的雇佣合约。
+当地媒体播出的画面显示，泥浆夹杂着巨大的原木冲过街道，居民则躲到一栋房屋的露台上避难。
 
-与此同时，泰国外交部也已联系乌克兰驻泰国大使馆，重申泰国不希望本国公民卷入俄乌战争。
+两个星期前，圣维森特也发生山体滑坡，多栋房屋被掩埋，造成四人死亡。
 
-为防止更多泰国公民被招募参与战争，泰国多个政府部门已采取措施，包括关闭有关招募网站，并将对涉事中介采取法律行动。
+厄尔尼诺会导致热带太平洋海水温度升高，造成部分地区出现严重干旱，另一些地区则遭遇严重洪灾。
 
-標籤：泰国公民、俄罗斯军队、俄乌战争、诱骗
+联合国世界气象组织指出，今年的厄尔尼诺现象是自1950年有现代记录以来最强的一次。
+
+根据厄瓜多尔国家风险管理部门的数据，自8月29日以来，厄尔尼诺现象引发的相关灾害已在全国造成74人死亡。
+
+標籤：厄瓜多尔、洪灾、floods、紧急状态
 
 
 ---
@@ -1124,7 +1100,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/04/063_2303474600.jpg?w=1200&ssl=1&quality=75" alt="美国白宫。（图：法新社）"></div><p align="center"><em>美国白宫。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F063_2303474600.jpg%3Fitok%3DIZDh9m27&q=75" alt="美国白宫。（图：法新社）"></div><p align="center"><em>美国白宫。（图：法新社）</em></p>
 
 据报道，美国白宫绕过国会审批程序，批准向以色列出售总值60亿美元的武器。
 
@@ -1383,36 +1359,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 当局正安排结构工程师监测受影响的建筑物是否进一步移位，同时评估受损情况，展开抢修工作。
 
 標籤：美国纽约市、布鲁克林、地下水管爆裂事故、路面塌陷、紧急疏散
-
-
----
-### 特朗普：若贸易逆差问题未达成协议 美国将从韩国撤军
-
-*2026-12-19 08:53｜8world*
-
-摘要：特朗普警告，美韩若无法就美国对韩贸易逆差达成协议，美国将从韩国撤军。
-
-特朗普称，美国不应同时承受对韩贸易逆差和保护韩国的军事开支；美国目前在韩国驻军约2万8500人。
-
-李在明表示，韩国计划把国防开支提高到GDP的3.5%，并加强自身防卫。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2Fscreenshot_2026-11-22_064049.png%3Fitok%3DZ3iarZZe&q=75" alt="美国总统特朗普。（图：路透社）"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
-
-美国总统特朗普警告，如果美国和韩国无法就解决美国对韩国的贸易逆差问题达成协议，美国将从韩国撤军。
-
-《彭博社》报道，特朗普昨天（18日）在佛罗里达州海湖庄园同到访的韩国总统李在明举行会晤时表示，美国不能一方面对韩国存在贸易逆差，另一方面又承担保护韩国的军事开支，因为这在经济上说不通。他希望双方能达成协议，否则美军就必须撤离。
-
-李在明则表示，韩国的目标是将国防开支提高到国内生产总值的3.5%。他也强调，韩国致力于加强自身防卫。
-
-美国目前在韩国驻扎大约2万8500名军人。特朗普去年已向韩国施压，要求韩方承担更多驻军费用。今年8月，他也下令缩减美韩联合军事演习的规模。
-
-贸易方面，美国上个月提议对韩国产品征收15%的关税，并以韩国制造业涉嫌产能过剩为由，可能将税率提高到25%，引起韩方反对。
-
-標籤：特朗普、美韩、贸易逆差、撤军、trade deficit
 
 
 ---
@@ -1811,3 +1757,61 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
 標籤：河北、中国、China、Hebei
+
+
+---
+### 港金所拟在荃湾设500吨黄金仓库 倡北都设黄金产业园区
+
+*2026-12-15 19:10｜8world*
+
+摘要：香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，整合储存、提炼、物流及检测服务。
+
+交易所也正研究如何降低跨境运输成本，加强与中国大陆黄金提炼厂的合作。
+
+交易所主席建议政府兴建大型黄金储存设施，吸引更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+
+香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
+
+《香港电台》报道，香港黄金交易所主席张德熙表示，目前香港的黄金产业设施较为分散，因此建议整合黄金储存、提炼、物流、检测等服务，以降低业者的营运成本。
+
+他认为，香港地价和人工成本高昂，本地中小型黄金提炼厂可加强同中国大陆的大型厂商合作。
+
+另外，黄金交易所正研究如何以更低成本、更短时间，将黄金运往中国大陆提炼和提纯，再运回香港出售。
+
+张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
+
+標籤：黄金、Gold、Hong Kong、香港
+
+
+---
+### 华尔街股市连续三个交易日上扬 三股指涨幅逾1%
+
+*2026-12-19 06:39｜8world*
+
+摘要：华尔街三大股指连续第三个交易日上扬，涨幅均逾1%。
+
+道指涨1.23%，标普500指数升1.46%，纳指涨1.92%。
+
+美光科技警告晶片需求或受出口管制、中国需求疲弱等影响，股价跌6.2%，拖累半导体类股涨幅。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F12%2Fistock-1451753827.jpg%3Fitok%3DRdx8DXjF&q=75" alt="美国华尔街。（图：iStock）"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
+
+美国华尔街股市在非必需消费品类股领涨的带动下，连续第三个交易日上扬，但美光科技（Micron）股价下跌，抑制了半导体类股的涨幅。
+
+道琼斯工商指数涨601点或1.23%，报将近4万9575点；标准与普尔500指数升高105点或1.46%，报大约7301点。反映科技股走势的纳斯达克指数也涨468点或1.92%，闭市报2万4888点。
+
+美光科技在星期四（17日）闭市后公布的季度业绩虽然好过市场预期，但公司警告，美国出口管制措施、中国市场需求疲弱以及数据中心监管措施收紧，都可能影响晶片需求。
+
+这导致公司股价昨天闭市下跌6.2%，费城半导体指数只微升0.1%，远低于前两个交易日累计的15.2%涨幅。
+
+標籤：华尔街股市

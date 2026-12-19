@@ -8,7 +8,7 @@ Gradual resumption of eClass services days after hack
 
 2026-12-19 HKT 16:33
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882131_1_20261219104158.jpg?w=1200&ssl=1&quality=75" alt="eClass says it has filed a report with the police. Image courtesy of eClass website"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882131_1_20261219104158.jpg&q=75" alt="eClass says it has filed a report with the police. Image courtesy of eClass website"></div>
 
 eClass says it has filed a report with the police. Image courtesy of eClass website
 
@@ -28,7 +28,7 @@ Cost, war, AI curbs top plans for Dems in new Congress
 
 2026-12-19 HKT 16:27
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882126_1_20261219101729.jpg?w=1200&ssl=1&quality=75" alt="Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882126_1_20261219101729.jpg&q=75" alt="Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters"></div>
 
 Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters
 
@@ -48,7 +48,7 @@ Cold weather warning in force
 
 2026-12-19 HKT 16:22
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882148_1_20261219162231.jpg?w=1200&ssl=1&quality=75" alt="Temperatures are expected to fall to 10 to 11 degrees Celsius over the next two days in urban ares. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882148_1_20261219162231.jpg&q=75" alt="Temperatures are expected to fall to 10 to 11 degrees Celsius over the next two days in urban ares. Photo: RTHK"></div>
 
 Temperatures are expected to fall to 10 to 11 degrees Celsius over the next two days in urban ares. Photo: RTHK
 
@@ -68,11 +68,11 @@ AFCD set for start on Po Pin Chau bans, dog controls
 
 2026-12-19 HKT 15:23
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882145_1_20261219141246.jpg?w=1200&ssl=1&quality=75" alt="People who reserve slots for Po Pin Chau trail walks but fail to turn up face six-month bans starting Christmas Day. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882145_1_20261219141246.jpg&q=75" alt="People who reserve slots for Po Pin Chau trail walks but fail to turn up face six-month bans starting Christmas Day. File photo: RTHK"></div>
 
 People who reserve slots for Po Pin Chau trail walks but fail to turn up face six-month bans starting Christmas Day. File photo: RTHK
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882145_2_20261219152356.jpg?w=1200&ssl=1&quality=75" alt="The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882145_2_20261219152356.jpg&q=75" alt="The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK"></div>
 
 The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK
 

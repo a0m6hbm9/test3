@@ -144,58 +144,6 @@ FKJ 2026 yang berlangsung selama 12 hari bermula 17 hingga 28 Disember di Padang
 
 
 ---
-### 济兴善社周日施医赠药 免费中医义诊惠及社区
-
-*2026-12-18 08:52｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-4.34.26-PM.jpeg&q=75"></div>
-
-（古晋18日讯）配合药圣李时珍仙师神诞，古晋德教会济兴善社将于本月20日（星期日）上午9时至中午12时，在位于福州第一路的社址举办免费中医义诊及施医赠药活动，欢迎各族有需要的民众前往接受服务。
-
-济兴善社社长陈瑞兴表示，此次义诊主要提供针灸服务，旨在弘扬中医仁心，将关爱传递至社区，不分种族惠及各界民众。
-
-他说，善社秉持德教精神，将施医赠药作为传统慈善服务之一，并邀请本固鲁陈兴枝及甲必丹林传政参与此次活动。
-
-有意参与义诊或欲了解详情的民众，可致电019-8173106或011-36964389询问。
-
-另一方面，济兴善社昨晚举行药圣李时珍仙师神诞祭祀祈福仪式后，也特别安排中医义诊，为有需要的会员提供服务。
-
-陈瑞兴感谢医师陈中兴及陈铭志参与善社慈善活动，提供中医义诊服务，同时感谢中发药业集团（TH Group）赞助“脱苦宝消炎镇痛风湿膏”（NEOBUN）药贴，供义诊活动免费派发。
-
-
----
-### MBM cari penyelesaian isu Bazar Gong Xi Miri, nasib peniaga jadi keutamaan - Adam Yii
-
-*2026-12-18 09:13｜Muqri Aziz*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-MIRI-ADAMYII-01.jpg&q=75"></div>
-
-MIRI, 18 Dis: Majlis Bandaraya Miri (MBM) sedang mencari penyelesaian bagi memastikan Bazar Gong Xi Miri dapat diteruskan susulan keputusan Dewan Perniagaan dan Perindustrian Cina Miri (MCCCI) untuk tidak meneruskan penganjuran acara tahunan itu dengan kebajikan peniaga yang telah membayar deposit menjadi keutamaan.
-
-Datuk Bandar Miri, Adam Yii Siew Sang berkata MBM telah mengatur pertemuan dengan pihak penganjur bazar Tahun Baharu Cina di Times Square bagi membincangkan kemungkinan kerjasama dan penyelarasan bagi menangani situasi berkenaan.
-
-Menurutnya, keutamaan segera MBM adalah menangani kebimbangan peniaga yang terjejas serta meneroka segala penyelesaian bersesuaian supaya masyarakat Miri masih dapat menikmati kemeriahan bazar berkenaan sempena Tahun Baharu Cina.
-
-“Keutamaan segera kami adalah menangani kebimbangan peniaga yang terjejas dan meneroka segala aturan yang boleh dilaksanakan bagi memastikan masyarakat Miri, termasuk mereka yang pulang ke kampung halaman sempena Tahun Baharu Cina, dapat terus menikmati suasana perayaan serta kenangan bermakna yang sinonim dengan Bazar Gong Xi Miri,” katanya dalam kenyataan hari ini.
-
-Adam berkata MBM turut memahami cabaran yang dihadapi MCCCI termasuk peningkatan kos operasi, penyertaan peniaga yang terhad serta pertambahan bazar perayaan seumpamanya yang dianjurkan di lokasi berbeza.
-
-Justeru, beliau berharap kerjasama lebih erat antara pihak berkepentingan dapat diwujudkan bagi mengelakkan sumber dan penyertaan berpecah, sekali gus membentuk model penganjuran lebih mampan yang memberi manfaat kepada peniaga serta orang ramai.
-
-Dalam pada itu, beliau berharap Ahli Parlimen Miri, Chiew Choon Man bersama tiga Ahli Dewan Undangan Negeri (ADUN) di kawasan ini dapat bekerjasama mendapatkan peruntukan kewangan secara berkala daripada Kerajaan Persekutuan dan Kerajaan Sarawak bagi menyokong penganjuran bazar berkenaan pada masa hadapan.
-
-Menurutnya, peruntukan itu juga berpotensi menyokong pembangunan industri pelancongan Miri serta usaha menghidupkan semula kawasan pusat bandar bersejarah.
-
-Beliau berkata, kawasan Jalan High Street dan sekitar Times Square mempunyai kedudukan strategik, selain kemudahan akses dan tempat letak kereta yang berpotensi menampung penganjuran bazar berskala besar.
-
-Bazar Gong Xi Miri yang telah berlangsung lebih dua dekad bukan sekadar acara perdagangan, malah menjadi sebahagian daripada identiti budaya bandar raya itu dan tradisi sambutan Tahun Baharu Cina masyarakat setempat.
-
-“Bazar Gong Xi Miri bukan milik penganjur atau peniaga semata-mata, sebaliknya turut menjadi milik masyarakat Miri. Tradisi ini wajar dipelihara, kenangannya perlu dilindungi dan legasinya harus diwariskan kepada generasi akan datang,” katanya.
-
-MBM akan terus berusaha mencari penyelesaian terbaik dan memaklumkan perkembangan lanjut kepada orang ramai. – TVS
-
-
----
 ### 圣诞佳节重返社会 砂118囚犯获有条件释放
 
 *2026-12-18 10:40｜Mui Chin Tay*
@@ -249,6 +197,56 @@ Sumbangan peralatan perubatan itu dijangka membantu melancarkan proses pemindaha
 Selain itu, kemudahan berkenaan turut membantu meningkatkan tahap keselesaan dan keselamatan pesakit serta petugas kesihatan dalam menjalankan tugas harian.
 
 Inisiatif tanggungjawab sosial korporat (CSR) kedua-dua syarikat itu memperlihatkan komitmen sektor swasta dalam menyokong usaha memperkukuh kemudahan penjagaan kesihatan awam demi manfaat masyarakat setempat. -TVS
+
+
+---
+### Sarawak - Indonesia perkukuh koordinasi pengurusan imigresen
+
+*2026-12-18 10:33｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-18T171216.983.png&q=75"></div>
+
+KUCHING, 18 Dis:Jabatan Imigresen Malaysia Negeri Sarawak (JIM Sarawak) mengadakan kunjungan hormat ke Konsulat Republik Indonesia di Kuching bagi membincangkan penyelarasan pengurusan imigresen serta kerjasama dua hala antara kedua-dua negara.
+
+Delegasi JIM Sarawak diketuai Pengarah Imigresen Malaysia Negeri Sarawak, Datuk Abdul Halim Abang Naili, bersama beberapa pegawai kanan jabatan itu.
+
+Ketibaan delegasi berkenaan semalam disambut Konsul Jeneral Republik Indonesia di Kuching, Dr. Abdullah Zulkifli.
+
+Menurut kenyataan JIM Sarawak, antara perkara dibincangkan ialah pelaksanaan sistem Foreign Workers Transformation Approach (FWTA) serta cadangan penggunaan sistem Sri Mata Depot di Depot Imigresen Semuja dan Depot Imigresen Bekenu, Miri.
+
+“Perbincangan itu turut memberi tumpuan kepada penyelarasan keperluan pelaksanaan sistem serta prosedur berkaitan bagi memastikan pengurusan imigresen dilaksanakan dengan lebih teratur dan cekap.
+
+“Selain itu, kedua-dua pihak turut bertukar pandangan mengenai hal ehwal Community Learning Centre (CLC), khususnya perkara yang memerlukan penyelarasan dan kerjasama antara pihak berkaitan,” kata kenyataan itu.
+
+JIM Sarawak berharap kunjungan hormat itu dapat mengeratkan hubungan serta meningkatkan kerjasama antara Malaysia dan Indonesia, khususnya dalam aspek pengurusan imigresen, penyelarasan prosedur dan penyampaian perkhidmatan.-TVS
+
+
+---
+### Ruai FACA 2026 perkasa potensi keusahawanan mahasiswa UNIMAS
+
+*2026-12-18 14:45｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-18T221057.052.png&q=75"></div>
+
+KOTA SAMARAHAN, 18 Dis: Penganjuran Ruai FACA 2026 menjadi platform kepada mahasiswa Fakulti Seni Gunaan dan Kreatif (FSGK), Universiti Malaysia Sarawak (UNIMAS), untuk meneroka peluang keusahawanan dalam industri seni kreatif menerusi pengalaman mengurus dan melaksanakan acara secara praktikal.
+
+Timbalan Naib Canselor (Hal Ehwal Pelajar dan Alumni) UNIMAS, Profesor Ir. Ts. Dr. Al Khalid Othman berkata, pengalaman mengendalikan program dengan penglibatan pihak industri bukan sahaja memberi pendedahan kepada mahasiswa mengenai pengurusan acara, malah membuka peluang untuk mereka membina potensi sebagai usahawan dalam bidang seni.
+
+Menurutnya, mahasiswa perlu memanfaatkan pengalaman sepanjang penganjuran program bagi mencipta peluang baharu serta membina keyakinan untuk menceburi industri kreatif secara profesional.
+
+“Kalau boleh, jadikanlah peluang pengalaman ini sebagai satu wadah yang terbaik untuk anak-anak atau pelajar-pelajar membina atau mencipta satu peluang baharu dalam anda menjadi usahawan-usahawan dalam industri seni. Inilah peluang untuk anda mencipta peluang kerjaya, ”
+
+Teks ucapannya dibacakan oleh Pengarah Pusat Pembangunan Pelajar UNIMAS, Dr Edris Aden ketika berucap pada Majlis Penutupan Ruai FACA 2026 yang berlangsung di laman FSGK pada malam Jumaat.
+
+Ujar Al Khalid, kerjasama strategik antara institusi pengajian tinggi dengan pemain industri turut memainkan peranan penting dalam memperkayakan pengalaman pembelajaran mahasiswa, khususnya menerusi pendedahan kepada amalan profesional dalam industri kreatif.
+
+Katanya, penglibatan pihak industri dan alumni dalam program seumpama itu dapat membantu mahasiswa memperluas jaringan profesional serta memahami keperluan sebenar pengurusan acara dan persembahan seni.
+
+Tambahnya, pengalaman tersebut juga selari dengan usaha melahirkan graduan yang berdaya saing serta memiliki kemahiran menyesuaikan diri dengan cabaran semasa, khususnya dalam mendepani perkembangan ekonomi kreatif.
+
+Beliau berharap mahasiswa terus memanfaatkan peluang yang tersedia untuk mengembangkan kreativiti, berinovasi dan mencipta impak bermakna kepada industri seni serta masyarakat.
+
+Ruai FACA 2026 berlangsung selama lima hari bermula Isnin lalu dan dilaksanakan oleh mahasiswa tahun dua Program Pengurusan Seni, FSGK, sebagai sebahagian daripada proses pembelajaran bagi kursus Pengurusan Acara Seni Lanjutan-TVS
 
 
 ---
@@ -356,33 +354,11 @@ Inisiatif tanggungjawab sosial korporat (CSR) kedua-dua syarikat itu memperlihat
 
 
 ---
-### Sarawak - Indonesia perkukuh koordinasi pengurusan imigresen
-
-*2026-12-18 10:33｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-18T171216.983.png?w=1200&ssl=1&quality=75"></div>
-
-KUCHING, 18 Dis:Jabatan Imigresen Malaysia Negeri Sarawak (JIM Sarawak) mengadakan kunjungan hormat ke Konsulat Republik Indonesia di Kuching bagi membincangkan penyelarasan pengurusan imigresen serta kerjasama dua hala antara kedua-dua negara.
-
-Delegasi JIM Sarawak diketuai Pengarah Imigresen Malaysia Negeri Sarawak, Datuk Abdul Halim Abang Naili, bersama beberapa pegawai kanan jabatan itu.
-
-Ketibaan delegasi berkenaan semalam disambut Konsul Jeneral Republik Indonesia di Kuching, Dr. Abdullah Zulkifli.
-
-Menurut kenyataan JIM Sarawak, antara perkara dibincangkan ialah pelaksanaan sistem Foreign Workers Transformation Approach (FWTA) serta cadangan penggunaan sistem Sri Mata Depot di Depot Imigresen Semuja dan Depot Imigresen Bekenu, Miri.
-
-“Perbincangan itu turut memberi tumpuan kepada penyelarasan keperluan pelaksanaan sistem serta prosedur berkaitan bagi memastikan pengurusan imigresen dilaksanakan dengan lebih teratur dan cekap.
-
-“Selain itu, kedua-dua pihak turut bertukar pandangan mengenai hal ehwal Community Learning Centre (CLC), khususnya perkara yang memerlukan penyelarasan dan kerjasama antara pihak berkaitan,” kata kenyataan itu.
-
-JIM Sarawak berharap kunjungan hormat itu dapat mengeratkan hubungan serta meningkatkan kerjasama antara Malaysia dan Indonesia, khususnya dalam aspek pengurusan imigresen, penyelarasan prosedur dan penyampaian perkhidmatan.-TVS
-
-
----
 ### 大马11月贸易额劲增63.6%
 
 *2026-12-18 10:35｜更新：2026-12-18 10:37｜Mui Chin Tay*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/a-lot-of-oil-crude-gas-tanker-ship-cargo-containe-2026-03-17-05-08-03-utc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2Fa-lot-of-oil-crude-gas-tanker-ship-cargo-containe-2026-03-17-05-08-03-utc.jpg&q=75"></div>
 
 （吉隆坡18日讯）我国今年11月贸易表现亮眼，贸易总额按年增长63.6%，达4318亿令吉，进出口双双录得增长，并连续79个月取得贸易顺差。
 
@@ -404,7 +380,7 @@ JIM Sarawak berharap kunjungan hormat itu dapat mengeratkan hubungan serta menin
 
 *2026-12-18 10:21｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-18-182004.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-18-182004.png&q=75"></div>
 
 （圣艾尼昂18日讯）2021年在法国博瓦勒动物园出生的双胞胎大熊猫“圆嘟嘟”和“欢黎黎”，于周四（17日）启程返回中国。法国预计将于明年1月迎来一对新的大熊猫。
 
@@ -421,57 +397,3 @@ JIM Sarawak berharap kunjungan hormat itu dapat mengeratkan hubungan serta menin
 为确保旅途顺利，园方准备了近180公斤竹子及饮用水，并安排中法两国的饲养员全程陪同。
 
 “圆嘟嘟”和“欢黎黎”抵达中国后，将被送往位于中国西南部的成都大熊猫繁育研究基地。
-
-
----
-### 阿旺登雅续辅佐阿邦佐 延续砂发展议程
-
-*2026-12-18 10:16｜Bong Yi Sien*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-12-2.jpg?w=1200&ssl=1&quality=75"></div>
-
-（古晋18日讯）砂副总理拿督阿玛阿旺登雅承诺，将继续辅佐砂总理拿督巴丁宜丹斯里阿邦佐哈里，确保砂政府各项发展议程按照规划落实。
-
-他表示，在新届政府中获得重新委任为副总理，不仅是一份荣誉与信任，同时也肩负着重大责任。
-
-“我谨此感谢，这是一份荣誉和信任，当然也意味着肩负重大责任，我会尽力安排时间，与相关部门及机构密切配合，协助砂总理，并妥善处理各项部门事务。”
-
-阿旺登雅今天在砂元首府出席宣誓就职仪式后，在元首府外接受媒体采访时，如是指出。
-
-阿旺登雅强调，砂政府当前的首要任务，是确保各项已规划的举措得以有效落实，以推动砂拉越的发展议程，继续致力于履行人民所赋予的委托。
-
-在上届政府中，阿旺登雅也兼任砂国际贸易及投资部长，以及砂天然资源与城市发展部第二部长。
-
-
----
-### 安华：乌克兰现网袭据点 我国将加强网络防御
-
-*2026-12-18 09:12｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-KL-BERNAMA-ANWARIBRAHIM-01.jpg?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡18日讯）首相拿督斯里安华透露，乌克兰被侦测为近期针对大马发动网络攻击的据点之一。
-
-不过，他指出，由于网络攻击的据点不断转移，因此难以追查攻击的真正来源。
-
-安华表示，网络安全威胁日益严峻，我国必须进一步提升安全部队及国家网络防御系统的应对能力。
-
-“由于难以追查网络攻击的实际来源，我已在今天召开的国家安全理事会（MKN）特别会议上作出指示，要求进一步提升安全部队及国家防御系统的能力，以应对高强度的网络攻击。”
-
-他也要求所有政府机构、金融机构及私人企业共同加强网络防御能力，以应对我国日益严峻的网络安全威胁。
-
-安华今日在安邦一所清真寺完成周五祈祷后，接受媒体访问时，针对我国近期遭遇的一系列网络攻击事件，如是表示。
-
-针对网络攻击是否导致政府资料外泄，也是财政部长的安华并未排除有关可能性，但强调目前整体情况仍受到控制。
-
-“若说完全没有资料外泄，并不正确。不过，目前整体情况仍受控。我已要求相关机构向民众说明哪些资料外泄、出现哪些问题，以及哪些领域受到重点攻击。”
-
-他也要求安全部队、大马武装部队网络安全单位、国家安全理事会、国家网络安全机构（NACSA）及内政部，向公众发布相关资讯。
-
-安华强调，有关措施至关重要，因为目前网络攻击的相关资讯似乎未能充分传达给民众，而这些威胁不仅可能导致政府机构运作瘫痪，更可能危及国家安全。
-
-每月录数万起网络攻击 政府成功抵御大部分攻击
-
-安华进一步指出，我国每月侦测到数万起针对银行与金融机构、政府机构及部门，以及私人企业的网络攻击，政府迄今已成功抵御其中大部分攻击。
-
-他也提醒民众，在进行任何可疑的线上交易前，务必先向相关权威机构查证，以免蒙受损失。

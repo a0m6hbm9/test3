@@ -412,7 +412,7 @@ AI尚未显著影响可自动化的工作，但已经在重新塑造技能需求
 
 *2026-09-16 20:14*
 
-<div align="center"><img src="https://i3.wp.com/www.shihang.org/zh/news/press-release/2026/09/16/media_12c1a34b821b8eb476e00fff05f9fbec7fa4823a3.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.shihang.org%2Fzh%2Fnews%2Fpress-release%2F2026%2F09%2F16%2Fmedia_12c1a34b821b8eb476e00fff05f9fbec7fa4823a3.avif%3Foptimize%3Dmedium&q=75"></div>
 
 世界银行集团任命迈克尔·克雷默为首席经济学家
 

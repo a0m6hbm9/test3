@@ -1,3 +1,31 @@
+### 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
+
+*2026-12-18*
+
+2026年12月19日 07:02
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_w1023_r0.jpg&q=75" alt="Image 12: 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼"></div><p align="center"><em>Image 12: 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼</em></p>
+
+华人厨师梁杰财的葬礼周五(12月18日)在纽约布鲁克林举行。现场聚集大批亲友与社区民众送他最后一程。纽约州长霍楚尔与市长马姆达尼双双出席悼念，而针对这起案件涉案青少年的最新裁决，也再度引发社区对司法正义的强烈关注。请看美国之音记者王愉贺从现场发回的报导。
+
+* 2026年12月18日 菲律宾副总统萨拉·杜特尔特遭弹劾免职 * 2026年12月16日 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间 * 2026年12月16日 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦 * 2026年12月16日 G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目 * 2026年12月16日 G20峰会落幕 美中能源竞争，谁掌握未来？ * 2026年12月16日 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75" alt="Image 14: 菲律宾副总统萨拉·杜特尔特遭弹劾免职"></div><p align="center"><em>Image 14: 菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75" alt="Image 16: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div><p align="center"><em>Image 16: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 18: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦"></div><p align="center"><em>Image 18: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75" alt="Image 20: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 20: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 22: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 22: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 24: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会"></div><p align="center"><em>Image 24: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会</em></p>
+
+Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.voachinese.com%2Fa%2Fjacky-laing-20261218%2F8237716.html&tw_engaged_ms=2&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797672466193-359247816&tw_session_start=1&twpid=tw.1797672466193.610399561201693153&txn_id=o9g5u&type=javascript&version=2.4.14)Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.voachinese.com%2Fa%2Fjacky-laing-20261218%2F8237716.html&tw_engaged_ms=2&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797672466193-359247816&tw_session_start=1&twpid=tw.1797672466193.610399561201693153&txn_id=o9g5u&type=javascript&version=2.4.14)
+
+
+---
 ### 特朗普为否决“爱泼斯坦文件”法案辩护：“没什么可隐瞒的”
 
 *2026-12-18 20:37*
@@ -12,7 +40,7 @@
 
 2026年12月19日 04:37
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/045875de-dc0f-4f4d-a8d9-cc4cbc34dfe0_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 资料照片：唐纳德·特朗普总统抵达亚利桑那州卢克空军基地。在走向车队准备登车时，他竖起了大拇指。(2026年12月4日)"></div><p align="center"><em>Image 9: 资料照片：唐纳德·特朗普总统抵达亚利桑那州卢克空军基地。在走向车队准备登车时，他竖起了大拇指。(2026年12月4日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F045875de-dc0f-4f4d-a8d9-cc4cbc34dfe0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：唐纳德·特朗普总统抵达亚利桑那州卢克空军基地。在走向车队准备登车时，他竖起了大拇指。(2026年12月4日)"></div><p align="center"><em>Image 9: 资料照片：唐纳德·特朗普总统抵达亚利桑那州卢克空军基地。在走向车队准备登车时，他竖起了大拇指。(2026年12月4日)</em></p>
 
 资料照片：唐纳德·特朗普总统抵达亚利桑那州卢克空军基地。在走向车队准备登车时，他竖起了大拇指。(2026年12月4日)
 
@@ -62,7 +90,7 @@
 
 2026年12月19日 03:52
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4effccb3-47ca-4b47-b620-a5b58b2fc085_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 资料照片：位于克里米亚刻赤海峡的克里米亚大桥此前遇袭受损情况卫星照片。(2026年11月19日)"></div><p align="center"><em>Image 8: 资料照片：位于克里米亚刻赤海峡的克里米亚大桥此前遇袭受损情况卫星照片。(2026年11月19日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4effccb3-47ca-4b47-b620-a5b58b2fc085_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：位于克里米亚刻赤海峡的克里米亚大桥此前遇袭受损情况卫星照片。(2026年11月19日)"></div><p align="center"><em>Image 9: 资料照片：位于克里米亚刻赤海峡的克里米亚大桥此前遇袭受损情况卫星照片。(2026年11月19日)</em></p>
 
 资料照片：位于克里米亚刻赤海峡的克里米亚大桥此前遇袭受损情况卫星照片。(2026年11月19日)
 
@@ -110,7 +138,7 @@
 
 2026年12月19日 01:58
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/90130dbf-13dd-4670-93e2-ba063f5799cc_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 资料照片：富士康(Foxconn)的标志出现在台湾台北该公司一处园区的顶部。(2026年1月27日)"></div><p align="center"><em>Image 8: 资料照片：富士康(Foxconn)的标志出现在台湾台北该公司一处园区的顶部。(2026年1月27日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F90130dbf-13dd-4670-93e2-ba063f5799cc_w1023_r1_s.jpg&q=75" alt="Image 8: 资料照片：富士康(Foxconn)的标志出现在台湾台北该公司一处园区的顶部。(2026年1月27日)"></div><p align="center"><em>Image 8: 资料照片：富士康(Foxconn)的标志出现在台湾台北该公司一处园区的顶部。(2026年1月27日)</em></p>
 
 资料照片：富士康(Foxconn)的标志出现在台湾台北该公司一处园区的顶部。(2026年1月27日)
 
@@ -384,7 +412,7 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 2026年12月18日 10:12
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b427c2c8-58f7-4469-ea94-08df5c48ddaa_cx0_cy3_cw0_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 美国国务院发言人汤米·皮戈特在国务院接受美国之音记者利平专访。(2026年12月17日)"></div><p align="center"><em>Image 9: 美国国务院发言人汤米·皮戈特在国务院接受美国之音记者利平专访。(2026年12月17日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb427c2c8-58f7-4469-ea94-08df5c48ddaa_cx0_cy3_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 美国国务院发言人汤米·皮戈特在国务院接受美国之音记者利平专访。(2026年12月17日)"></div><p align="center"><em>Image 9: 美国国务院发言人汤米·皮戈特在国务院接受美国之音记者利平专访。(2026年12月17日)</em></p>
 
 美国国务院发言人汤米·皮戈特在国务院接受美国之音记者利平专访。(2026年12月17日)
 
@@ -394,7 +422,7 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 根据该战略，白宫特使贾里德·库什纳(Jared Kushner)和史蒂夫·威特科夫(Steve Witkoff)提出了一套安全框架，由欧洲主导支持乌克兰防御，并建立防止未来战争的欧洲机制，以补充他们此前为促成俄乌直接和平谈判所做的努力。乌克兰及其欧洲伙伴随后同意与美国携手，共同制定这一安全框架。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/db650fd7-b7d9-4a3a-aa7f-937b20bbdd4d_w100_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 11: 资料照片：美国总统唐纳德·特朗普的女婿贾里德·库什纳(左)在乌克兰基辅举行的一场联合记者上发言，美国特使史蒂夫·威特科夫(右)在一旁聆听。(2026年9月6日)"></div><p align="center"><em>Image 11: 资料照片：美国总统唐纳德·特朗普的女婿贾里德·库什纳(左)在乌克兰基辅举行的一场联合记者上发言，美国特使史蒂夫·威特科夫(右)在一旁聆听。(2026年9月6日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdb650fd7-b7d9-4a3a-aa7f-937b20bbdd4d_w100_r1.jpg&q=75" alt="Image 11: 资料照片：美国总统唐纳德·特朗普的女婿贾里德·库什纳(左)在乌克兰基辅举行的一场联合记者上发言，美国特使史蒂夫·威特科夫(右)在一旁聆听。(2026年9月6日)"></div><p align="center"><em>Image 11: 资料照片：美国总统唐纳德·特朗普的女婿贾里德·库什纳(左)在乌克兰基辅举行的一场联合记者上发言，美国特使史蒂夫·威特科夫(右)在一旁聆听。(2026年9月6日)</em></p>
 
 请同时参阅： 美国特使:阿布扎比会谈目标是促使俄罗斯和乌克兰讨论战后安全
 
@@ -452,7 +480,7 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 2026年12月18日 06:57
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b7e79d37-520d-4d9e-9783-2142b7cd05d3_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 资料照片：这张摄于2023年9月11日的资料照片显示，在位于中国江苏省苏州市太仓港的国际集装箱码头，比亚迪电动汽车正排队等待装船。"></div><p align="center"><em>Image 8: 资料照片：这张摄于2023年9月11日的资料照片显示，在位于中国江苏省苏州市太仓港的国际集装箱码头，比亚迪电动汽车正排队等待装船。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb7e79d37-520d-4d9e-9783-2142b7cd05d3_w1023_r1_s.jpg&q=75" alt="Image 8: 资料照片：这张摄于2023年9月11日的资料照片显示，在位于中国江苏省苏州市太仓港的国际集装箱码头，比亚迪电动汽车正排队等待装船。"></div><p align="center"><em>Image 8: 资料照片：这张摄于2023年9月11日的资料照片显示，在位于中国江苏省苏州市太仓港的国际集装箱码头，比亚迪电动汽车正排队等待装船。</em></p>
 
 资料照片：这张摄于2023年9月11日的资料照片显示，在位于中国江苏省苏州市太仓港的国际集装箱码头，比亚迪电动汽车正排队等待装船。
 
@@ -692,7 +720,7 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 *2026-12-17 18:46｜林枫*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261218151157im_/https:/gdb.voanews.com/b4e1027b-84a6-47c7-10ea-08df3f223b28_cx0_cy3_cw0_w250_r1_s.jpg?w=1200&quality=75" alt="资料照片：美国华盛顿特区国会大厦外景。(2026年9月1日)"></div><p align="center"><em>资料照片：美国华盛顿特区国会大厦外景。(2026年9月1日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261218151157im_%2Fhttps%3A%2Fgdb.voanews.com%2Fb4e1027b-84a6-47c7-10ea-08df3f223b28_cx0_cy3_cw0_w250_r1_s.jpg&q=75" alt="资料照片：美国华盛顿特区国会大厦外景。(2026年9月1日)"></div><p align="center"><em>资料照片：美国华盛顿特区国会大厦外景。(2026年9月1日)</em></p>
 
 美国国会众议院星期三(12月16日)通过一项跨党派法案，旨在加快美国对台军售审批程序，并为美国盟友向台湾转让美制军事装备提供便利，以增强台湾的自卫能力。
 
@@ -1146,7 +1174,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-12-17 00:05｜锺辰芳*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217150744im_/https:/gdb.voanews.com/b66d4479-3947-4ea8-b2b4-af01ffa5e67a_cx0_cy6_cw0_w250_r1_s.jpg?w=1200&quality=75" alt="在美国佛罗里达州多拉尔的特朗普多拉尔国家度假村举行的二十国集团(G20)领导人峰会双边晚宴开始前，美国总统唐纳德·特朗普与中国国家主席习近平合影。(2026年12月15日)"></div><p align="center"><em>在美国佛罗里达州多拉尔的特朗普多拉尔国家度假村举行的二十国集团(G20)领导人峰会双边晚宴开始前，美国总统唐纳德·特朗普与中国国家主席习近平合影。(2026年12月15日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261217150744im_%2Fhttps%3A%2Fgdb.voanews.com%2Fb66d4479-3947-4ea8-b2b4-af01ffa5e67a_cx0_cy6_cw0_w250_r1_s.jpg&q=75" alt="在美国佛罗里达州多拉尔的特朗普多拉尔国家度假村举行的二十国集团(G20)领导人峰会双边晚宴开始前，美国总统唐纳德·特朗普与中国国家主席习近平合影。(2026年12月15日)"></div><p align="center"><em>在美国佛罗里达州多拉尔的特朗普多拉尔国家度假村举行的二十国集团(G20)领导人峰会双边晚宴开始前，美国总统唐纳德·特朗普与中国国家主席习近平合影。(2026年12月15日)</em></p>
 
 一名美国官员星期三(12月16日)在回复美国之音(VOA)置评请求时表示，美国的对台政策和芯片出口政策均未改变，美国不支持任何单方面改变台海现状的做法。此前，北京在迈阿密特习会后的通报中称，美国总统唐纳德·特朗普(Donald Trump)对中国国家主席习近平表示，美方不支持台湾领导人的“想法和举动”，并愿意向中国出口更多芯片。台湾外交部驳斥了中方的涉台说法。
 
@@ -1290,15 +1318,15 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 * 美国之音
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/664e40f8-c470-4bb3-8547-08df5c4514b2_w1023_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 6: VOA今日焦点 (2026年12月18日) 大批民众聚集纽约梁杰财葬礼 纽约州长市长出席哀悼"></div><p align="center"><em>Image 6: VOA今日焦点 (2026年12月18日) 大批民众聚集纽约梁杰财葬礼 纽约州长市长出席哀悼</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F664e40f8-c470-4bb3-8547-08df5c4514b2_w1023_r1.jpg&q=75" alt="Image 6: VOA今日焦点 (2026年12月18日) 大批民众聚集纽约梁杰财葬礼 纽约州长市长出席哀悼"></div><p align="center"><em>Image 6: VOA今日焦点 (2026年12月18日) 大批民众聚集纽约梁杰财葬礼 纽约州长市长出席哀悼</em></p>
 
 2026年12月18日《VOA今日焦点》重点新闻内容包括：特朗普总统会晤韩国总统李在明，聚焦韩国发展核潜艇计划；纽约州长市长出席梁杰财葬礼，大批民众聚集现场哀悼；美国国务院向美国之音表示：美国正推进乌克兰欧洲安全框架；美官员对VOA说：中方不准确引述特朗普涉台言论；"特习会"后 美售台第三批F-16新型战机抵台；日本通过新版“安保三文件”大幅增加军事预算；走进美国历史名镇米德尔堡 感受浓浓节日气氛。
 
 * 2026年12月18日 VOA今日焦点 (2026年12月17日) 特朗普总统：愿与中国合作超级智能安全护栏 * 2026年12月17日 VOA今日焦点 (2026年12月16日) 美中领导人今年四度会晤 美议员吁保持对话但勿放松警惕 * 2026年12月16日 G20特别报道：特朗普总统记者会与美中元首峰会 * 2026年12月15日 G20峰会特别报道 * 2026年12月12日 VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤 * 2026年12月11日 VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/189d3fdc-adc5-462b-fd4b-08df5c4820b1_w33_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 8: VOA今日焦点 (2026年12月17日) 特朗普总统：愿与中国合作超级智能安全护栏"></div><p align="center"><em>Image 8: VOA今日焦点 (2026年12月17日) 特朗普总统：愿与中国合作超级智能安全护栏</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F189d3fdc-adc5-462b-fd4b-08df5c4820b1_w33_r1.jpg&q=75" alt="Image 8: VOA今日焦点 (2026年12月17日) 特朗普总统：愿与中国合作超级智能安全护栏"></div><p align="center"><em>Image 8: VOA今日焦点 (2026年12月17日) 特朗普总统：愿与中国合作超级智能安全护栏</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/149303a5-de84-4f9e-9a49-08df3efe2be5_w33_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 10: VOA今日焦点 (2026年12月16日) 美中领导人今年四度会晤 美议员吁保持对话但勿放松警惕"></div><p align="center"><em>Image 10: VOA今日焦点 (2026年12月16日) 美中领导人今年四度会晤 美议员吁保持对话但勿放松警惕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F149303a5-de84-4f9e-9a49-08df3efe2be5_w33_r1.jpg&q=75" alt="Image 10: VOA今日焦点 (2026年12月16日) 美中领导人今年四度会晤 美议员吁保持对话但勿放松警惕"></div><p align="center"><em>Image 10: VOA今日焦点 (2026年12月16日) 美中领导人今年四度会晤 美议员吁保持对话但勿放松警惕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe203a7e2-70a9-441c-113e-08df3f223b28_w33_r1.jpg&q=75" alt="Image 12: G20特别报道：特朗普总统记者会与美中元首峰会"></div><p align="center"><em>Image 12: G20特别报道：特朗普总统记者会与美中元首峰会</em></p>
 
@@ -1314,29 +1342,29 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-12-18*
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/56125c87-18b8-43f7-7dbc-08de3bec8ac7_w144_r5.jpg?w=1200&ssl=1&quality=75" alt="Image 7: 美国之音中文广播"></div><p align="center"><em>Image 7: 美国之音中文广播</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F56125c87-18b8-43f7-7dbc-08de3bec8ac7_w144_r5.jpg&q=75" alt="Image 7: 美国之音中文广播"></div><p align="center"><em>Image 7: 美国之音中文广播</em></p>
 
 2026年12月19日 07:00
 
 * 美国之音
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e2a2fff9-377e-46d6-21cb-08df5c3da72b_w250_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 美国之音中文广播 (2026年12月18日) 日本通过新版“安保三文件”：大增国防预算，沿用中国为“最大战略挑战”表述；特朗普为否决“爱泼斯坦文件”法案辩护：“没什么可隐瞒的”"></div><p align="center"><em>Image 8: 美国之音中文广播 (2026年12月18日) 日本通过新版“安保三文件”：大增国防预算，沿用中国为“最大战略挑战”表述；特朗普为否决“爱泼斯坦文件”法案辩护：“没什么可隐瞒的”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe2a2fff9-377e-46d6-21cb-08df5c3da72b_w250_r1.jpg&q=75" alt="Image 8: 美国之音中文广播 (2026年12月18日) 日本通过新版“安保三文件”：大增国防预算，沿用中国为“最大战略挑战”表述；特朗普为否决“爱泼斯坦文件”法案辩护：“没什么可隐瞒的”"></div><p align="center"><em>Image 8: 美国之音中文广播 (2026年12月18日) 日本通过新版“安保三文件”：大增国防预算，沿用中国为“最大战略挑战”表述；特朗普为否决“爱泼斯坦文件”法案辩护：“没什么可隐瞒的”</em></p>
 
 今天的重点新闻内容包括：1)克里米亚地区领导人说，乌克兰再次对俄罗斯与克里米亚之间大桥发动空袭，导致大桥的铁路运输停摆数小时 2)特朗普在国会推翻了他对一项要求公开更多有关爱泼斯坦记录法案的否决之后说，自己“没什么可隐瞒的” 3)日本通过了国家安全保障战略三文件的修订，并延续过去称中国为前所未有最大战略挑战的说法 4)美国国务院说，特朗普政府正在推进一项安全保障框架，由欧洲在保障乌克兰安全方面发挥主导作用。
 
 * 2026年12月18日 美国之音中文广播 (2026年12月17日)-商务部长卢特尼克说，美国与中国虽然在超级智能等高科技领域激烈竞争 * 2026年12月17日 美国之音中文广播 (2026年12月16日)-特朗普说，如果德黑兰在伊斯法罕省的地下核设施内重启核活动，美军将对伊朗的镐山发动打击 * 2026年12月16日 美国之音中文广播 (2026年12月15日) 俄罗斯与乌克兰将交换3404名战俘，为战争以来规模最大的一次交换；美国对委内瑞拉宣布释放政治犯表示欢迎 * 2026年12月15日 美国之音中文广播 (2026年12月14日) 特朗普总统在迈阿密开启G20峰会，呼吁加强伙伴关系；美国官员告诉VOA：所有飞越科威特的伊朗无人机都被拦截 * 2026年12月12日 美国之音中文广播 (2026年12月11日) 以色列议会批准组建新的联合政府，中间派艾森科特出任总理，右翼内塔尼亚胡下台；法国常驻联合国代表: 伊朗无权管控霍尔木兹海峡；法国支持在乌克兰实现公正和平 * 2026年12月11日 美国之音中文广播 (2026年12月10日)
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/0f0e33c8-6b3a-45d6-ea92-08df5c48ddaa_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0f0e33c8-6b3a-45d6-ea92-08df5c48ddaa_w256_r1.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/7090f359-ab99-4553-116d-08df3f223b28_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7090f359-ab99-4553-116d-08df3f223b28_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/ef51326f-03b7-4711-9a2f-08df3efe2be5_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fef51326f-03b7-4711-9a2f-08df3efe2be5_w256_r1.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/645be5dc-5c63-4d5f-e6e7-08df3f2283ee_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F645be5dc-5c63-4d5f-e6e7-08df3f2283ee_w256_r1.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/caba7c5e-594a-44af-f29a-08df3efe22be_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fcaba7c5e-594a-44af-f29a-08df3efe22be_w256_r1.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/1d4ae712-9d04-4a31-999f-08df3efe2be5_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1d4ae712-9d04-4a31-999f-08df3efe2be5_w256_r1.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---
@@ -1550,11 +1578,43 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 
 ---
+### 美国务院太空产业考察团访台寻商机，萧美琴：太空领域攸关台湾安全与韧性通讯
+
+*2026-12-11 21:18｜锺辰芳*
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261214030331im_/https:/gdb.voanews.com/1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg?w=1200&quality=75" alt="台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
+
+由美国国务院组织的一个太空产业考察团本星期访问了台湾，与台湾政府和产业界领袖会晤，探讨如何强化美台商业太空领域的合作。台湾副总统萧美琴在会晤代表团时表示，太空领域对台湾安全至关重要，尤其是台湾对外连结的海底电缆经常遭到“蓄意破坏”，太空通讯对台湾强化韧性通讯与备援能力更是关键一环。
+
+美国在台协会(AIT)星期五(12月11日)在其社交媒体平台脸书(Facebook)上的帐号发文说，美国国务院太空产业“伙伴机会考察团”(Partnership Opportunity Delegation, POD)于12月7日至9日访问了台湾，与当地产业、官方和学界领袖会晤，共同探索如何强化商业太空领域的合作，考察团成员包括美国国务院官员及美国商业太空产业具代表性的专业人士。
+
+贴文说，这是AIT首度迎来商业太空“伙伴机会考察团”，该机构乐见美台公私部门领袖齐聚一堂，携手帮助美台太空合作更上一层楼。在AIT处长谷立言(Raymond Greene)主持的圆桌会议中，美国产业界代表与台湾太空中心(TASA)、经济部及资通讯科技制造商互动交流，随后进一步与经济部及台湾国家科学及技术委员会举行会谈，并参访位于新竹的台湾太空中心，与太空及卫星产业供应商交流，之后也前往总统府与副总统萧美琴会面。
+
+“考察团在本次访台期间，与伙伴讨论了美国及台湾太空产业的发展现况、台湾第三期太空科技发展计划、NASA的月球相关计划，并一同探索如何与台湾携手合作，善用台湾在电子、半导体及精密制造领域世界顶尖的实力。这些领域正是太空产业生态系中的重要关键，”AIT的中文贴文写道。
+
+AIT指出，美台在开创性太空科技领域携手合作，是从1990年代共同开发卫星开始，一直到福尔摩挲卫星3号(COSMIC/FORMOSAT-3)及福卫7号(COSMIC-2/FORMOSAT-7)气象卫星升空等重大里程碑，至今已有超过30年历史，“此次考察团访台正是这股合作动能的延续，不仅串联产官学领袖、拓展商业与科技合作契机，更致力打造值得信赖的供应链合作。”
+
+台湾副总统萧美琴也在与美国太空代表团会面时强调，太空领域体现在情报、监视与侦查和紧急通讯上，这些层面对台湾安全至关重要，尤其是台湾连结世界其他地区的海底电缆经常遭到她所说的“蓄意破坏”，太空通讯对台湾强化韧性通讯更是重要关键。
+
+台湾总统府12月9日发布的新闻稿说，副总统萧美琴在与美国太空代表团会面时表示，尽管台湾在其他关键技术和全球科技供应链方面已取得丰硕成果与进展，但在太空领域的起步相对较晚。
+
+“太空领域的竞争日益激烈，对我国国家安全更是至关重要。这不仅体现在情报、监视与侦查(ISR)及紧急通讯上，也涵盖我国正在研发、可于台湾周边进行超视距运作的新型无人系统之间的通讯连结，”她说。
+
+除了提到台湾企业正开始以供应商角色积极参与太空领域全球供应链外，萧美琴也指出，台湾虽然拥有绵密的光线通讯网络，“但连结台湾与世界其他地区的海底电缆曾多次发生遭蓄意破坏及受损事件”，因此台湾必须增加具有韧性及备援能力的通讯方式，而太空通讯正是其中关键的一环。
+
+此外，萧美琴还告诉美方代表团，台湾期待与国际伙伴讨论如何因应气候变化、环境挑战和其他科学探索等议题，包括为美国的阿尔忒弥斯(Artemis)计划做出贡献的可能性。她说，台湾国家太空中心已经受邀，就台湾如何为该项目做出贡献提出方案。
+
+阿尔忒弥斯是美国国家航空航天局(NASA)主导，有多国参与的载人月球探索计划，此计划旨在将宇航员再度送上月球，建立可持续驻留机制，并探索更多月球的科学奥秘、经济益处，为未来登陆火星的任务积累更多经验，该计划也支持并鼓励私营公司的参与。
+
+標籤：印太、科技、台湾、每日要闻
+
+
+---
 ### 日本在北海道部署远程导弹，分析人士：这是事关东北亚安全的里程碑事件
 
 *2026-12-11 21:02｜吴心欣*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261212101319im_/https:/gdb.voanews.com/4091ff75-a976-4003-c387-08df3efe370f_w250_r1_s.jpg?w=1200&quality=75" alt="资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)"></div><p align="center"><em>资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261212101319im_%2Fhttps%3A%2Fgdb.voanews.com%2F4091ff75-a976-4003-c387-08df3efe370f_w250_r1_s.jpg&q=75" alt="资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)"></div><p align="center"><em>资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)</em></p>
 
 星期五(12月11日)，日本证实已在北海道部署远程导弹“25式高速滑翔弹”。中国和俄罗斯对此部署提出抗议。不过也有分析人士认为，此项部署是东北亚安全的里程碑事件，预计将对东北亚地区安全带来积极影响。
 
@@ -1616,7 +1676,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 2026年12月10日 05:28
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/aca971da-8674-46c8-bbb3-4b20d58fe53f_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。"></div><p align="center"><em>Image 9: 韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Faca971da-8674-46c8-bbb3-4b20d58fe53f_w1023_r1_s.jpg&q=75" alt="Image 9: 韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。"></div><p align="center"><em>Image 9: 韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。</em></p>
 
 韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。
 
@@ -1656,7 +1716,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 2026年12月8日 04:01
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/f65bbaf4-482c-41bf-829a-25759b4f0b50_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。"></div><p align="center"><em>Image 9: 2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff65bbaf4-482c-41bf-829a-25759b4f0b50_w1023_r1_s.jpg&q=75" alt="Image 9: 2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。"></div><p align="center"><em>Image 9: 2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。</em></p>
 
 2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。
 
@@ -1758,7 +1818,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 2026年12月4日 22:37
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/f0f6bdc1-d024-498f-f1e8-08df3efe22be_cx0_cy4_cw0_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 资料照片：德国外交部长约翰·瓦德富尔在马德里与西班牙外长举行联合新闻发布会时发言。瓦德富尔将于12月7日访问中国。(2025年5月26日)"></div><p align="center"><em>Image 8: 资料照片：德国外交部长约翰·瓦德富尔在马德里与西班牙外长举行联合新闻发布会时发言。瓦德富尔将于12月7日访问中国。(2025年5月26日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff0f6bdc1-d024-498f-f1e8-08df3efe22be_cx0_cy4_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：德国外交部长约翰·瓦德富尔在马德里与西班牙外长举行联合新闻发布会时发言。瓦德富尔将于12月7日访问中国。(2025年5月26日)"></div><p align="center"><em>Image 9: 资料照片：德国外交部长约翰·瓦德富尔在马德里与西班牙外长举行联合新闻发布会时发言。瓦德富尔将于12月7日访问中国。(2025年5月26日)</em></p>
 
 资料照片：德国外交部长约翰·瓦德富尔在马德里与西班牙外长举行联合新闻发布会时发言。瓦德富尔将于12月7日访问中国。(2025年5月26日)
 
@@ -1928,7 +1988,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 2026年12月4日 02:01
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5ba09b17-d186-4ed4-a9d3-140ddf9f553d_cx0_cy9_cw0_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 资料照片：一架中国轰-6轰炸机正在东中国海上空飞行。该照片由日本航空自卫队战机在紧急升空应对时拍摄。(2019年4月15日)"></div><p align="center"><em>Image 8: 资料照片：一架中国轰-6轰炸机正在东中国海上空飞行。该照片由日本航空自卫队战机在紧急升空应对时拍摄。(2019年4月15日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5ba09b17-d186-4ed4-a9d3-140ddf9f553d_cx0_cy9_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 资料照片：一架中国轰-6轰炸机正在东中国海上空飞行。该照片由日本航空自卫队战机在紧急升空应对时拍摄。(2019年4月15日)"></div><p align="center"><em>Image 8: 资料照片：一架中国轰-6轰炸机正在东中国海上空飞行。该照片由日本航空自卫队战机在紧急升空应对时拍摄。(2019年4月15日)</em></p>
 
 资料照片：一架中国轰-6轰炸机正在东中国海上空飞行。该照片由日本航空自卫队战机在紧急升空应对时拍摄。(2019年4月15日)
 
@@ -2092,7 +2152,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 2026年12月1日 22:31
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/662d2002-0c12-4b65-0fa8-08df3f223b28_cx0_cy3_cw0_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)"></div><p align="center"><em>Image 9: 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F662d2002-0c12-4b65-0fa8-08df3f223b28_cx0_cy3_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)"></div><p align="center"><em>Image 9: 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)</em></p>
 
 在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)
 
@@ -2146,7 +2206,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 2026年12月1日 05:18
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/fa071e90-8c64-4521-c24e-08df3efe370f_cx0_cy5_cw0_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)"></div><p align="center"><em>Image 9: 资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffa071e90-8c64-4521-c24e-08df3efe370f_cx0_cy5_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)"></div><p align="center"><em>Image 9: 资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)</em></p>
 
 资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)
 
@@ -2280,7 +2340,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 2026年11月28日 00:19
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-ab86-08dc91f24d87_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 菲律宾武装部队2024年6月17日发布的视频截图照片显示，中国海岸警卫队成员在南中国海第二托马斯沙洲（中国称为仁爱礁）附近冲撞菲律宾海岸警卫队船只并发生暴力冲突。"></div><p align="center"><em>Image 9: 菲律宾武装部队2024年6月17日发布的视频截图照片显示，中国海岸警卫队成员在南中国海第二托马斯沙洲（中国称为仁爱礁）附近冲撞菲律宾海岸警卫队船只并发生暴力冲突。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-ab86-08dc91f24d87_w1023_r1_s.jpg&q=75" alt="Image 9: 菲律宾武装部队2024年6月17日发布的视频截图照片显示，中国海岸警卫队成员在南中国海第二托马斯沙洲（中国称为仁爱礁）附近冲撞菲律宾海岸警卫队船只并发生暴力冲突。"></div><p align="center"><em>Image 9: 菲律宾武装部队2024年6月17日发布的视频截图照片显示，中国海岸警卫队成员在南中国海第二托马斯沙洲（中国称为仁爱礁）附近冲撞菲律宾海岸警卫队船只并发生暴力冲突。</em></p>
 
 菲律宾武装部队2024年6月17日发布的视频截图照片显示，中国海岸警卫队成员在南中国海第二托马斯沙洲（中国称为仁爱礁）附近冲撞菲律宾海岸警卫队船只并发生暴力冲突。
 
@@ -2366,7 +2426,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 2026年12月15日 04:43
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/6231406a-3c9e-4cd0-e6de-08df3f2283ee_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 美国总统唐纳德·特朗普出席在佛罗里达州多拉尔特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议。（2026年12月14日）"></div><p align="center"><em>Image 9: 美国总统唐纳德·特朗普出席在佛罗里达州多拉尔特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议。（2026年12月14日）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6231406a-3c9e-4cd0-e6de-08df3f2283ee_w1023_r1_s.jpg&q=75" alt="Image 9: 美国总统唐纳德·特朗普出席在佛罗里达州多拉尔特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议。（2026年12月14日）"></div><p align="center"><em>Image 9: 美国总统唐纳德·特朗普出席在佛罗里达州多拉尔特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议。（2026年12月14日）</em></p>
 
 美国总统唐纳德·特朗普出席在佛罗里达州多拉尔特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议。（2026年12月14日）
 
@@ -2447,83 +2507,3 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 这13个国家是阿尔巴尼亚、澳大利亚、加拿大、爱沙尼亚、以色列、日本、拉脱维亚、立陶宛、马绍尔群岛、北马其顿、帕劳、英国和美国。
 
 中国常驻联合国代表团发言人当天称联合声明的发布“出于政治目的”，中国对此“强烈不满、坚决反对、严正拒绝”。
-
-
----
-### 2026年回顾：遇害记者人数减少，但全球新闻自由状况恶化，中国关押记者最多
-
-*2026-12-09 23:43*
-
-下一页
-
-关闭 上一页 下一页
-
-* 美国之音
-
-2026年12月10日 07:43
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/f171ae6b-af90-4a3d-a0b6-5e3e71cb8974_cx0_cy5_cw0_w250_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）"></div><p align="center"><em>Image 8: 资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）</em></p>
-
-资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）
-
-华盛顿 — 国际媒体监督组织星期三(12月9日)警告说，尽管2026年被杀害或遭监禁的记者人数有所下降，但全球新闻自由状况出现恶化，其中，中东和拉丁美洲被列为对记者而言最危险的地区。
-
-无国界记者(RSF)组织记录到全球共有35名新闻工作者被杀害，这是20年来最低数字，较前一年下降了49%。国际记者联盟(IFJ)则记录到24起死亡事件。
-
-根据无国界记者的年度报告，13名新闻工作者在冲突区被打死，包括七人在加沙和黎巴嫩遇难。该报告说，有21名记者被杀害的方式通常与那些涉有组织犯罪人员有关。
-
-国际记者联盟说，2025年全世界有128名记者被杀害，而无国界记者的最新报告说，2025年遇害记者人数为67人。两组织使用了不同的统计方法。
-
-无国界记者形容死亡人数下降是“具有欺骗性的进步迹象”，其原因主要是冲突区的杀戮减少，特别是在加沙停火之后。
-
-根据这份报告，35名被打死的记者中有18名在拉美遇害，其中墨西哥记录到九起死亡案例，使该国成为无国界记者统计的被杀记者最多的国家。
-
-“新闻工作者没有遭到杀害，也不意味着新闻业没有走向死亡，”无国界记者组织秘书长柏儒廷(Thibaut Bruttin) 对美联社(The Associated Press)表示，“新闻自由的劫掠者已经改变了手法。”
-
-威胁不断加大
-
-无国界记者和国际记者联盟的年度报告都提到针对新闻自由不断加大的威胁，包括逮捕、恐吓、无人机袭击和经济压力。
-
-无国界记者在28个国家记录到至少451起针对报道抗议的记者的暴力或妨碍行为。该组织说，65%的案例涉及执法人员侵犯权利。受影响最大的是法国、塞尔维亚和阿尔巴尼亚。
-
-在无国界记者组织评估的180个国家和地区中，超过半数的新闻自由状况首次被评为“困难”或“非常严重”。
-
-无国界记者的统计显示，全球46个国家共有474名记者被拘押，国际记者联盟的记录则为475人。两组织均指出，中国是全球关押记者人数最多的国家。
-
-两家监督组织警告说，政府和犯罪组织越来越利用逮捕、滥讼、限制准入、经济压力和网上骚扰来威胁或破坏新闻行业。
-
-无国界记者秘书长柏儒廷说：“新闻行业正在达到一个临界点。”
-
-国际记者联盟祖利亚娜·莱内斯(Zuliana Lainez)呼吁加强对新闻工作者的国际保护。
-
-她说：“我们需要国际工具来追究那些针对、恐吓和杀害新闻工作者的人。”
-
-无国界记者的 2026年指数 对180个国家和地区作出评估，该报告将挪威列为新闻最自由的国家，这是挪威连续10年高居榜首。
-
-美国被该报告列在第64位。按照第一名为最佳、第180名为最差的排序，俄罗斯的排名为172，中国、朝鲜、厄立特里亚在该指数中垫底，排名分别是178、179和180。
-
-
----
-### 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外
-
-*2026-12-02*
-
-2026年12月3日 10:00
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5dee22eb-2335-4e0b-c291-08df3efe370f_tv_w1023_r0.jpg?w=1200&ssl=1&quality=75" alt="Image 7: 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外"></div><p align="center"><em>Image 7: 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外</em></p>
-
-北约各国外长周三在布鲁塞尔开会，讨论如何应对俄罗斯日益加剧的威胁。美国国务卿卢比奥警告，乌克兰战争有蔓延到其它国家的风险，波兰则敦促盟友趁还来得及，摧毁俄罗斯的导弹和无人机。
-
-* 2026年12月19日 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼 * 2026年12月18日 菲律宾副总统萨拉·杜特尔特遭弹劾免职 * 2026年12月16日 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间 * 2026年12月16日 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦 * 2026年12月16日 G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目 * 2026年12月16日 G20峰会落幕 美中能源竞争，谁掌握未来？
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 17: 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼"></div><p align="center"><em>Image 17: 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/d87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 19: 菲律宾副总统萨拉·杜特尔特遭弹劾免职"></div><p align="center"><em>Image 19: 菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75" alt="Image 21: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div><p align="center"><em>Image 21: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 23: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦"></div><p align="center"><em>Image 23: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75" alt="Image 25: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 25: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 27: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 27: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
