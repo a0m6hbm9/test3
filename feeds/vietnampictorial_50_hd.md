@@ -1778,7 +1778,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2Fvna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg&q=75" alt="拔河——连接多元文化的遗产"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/16-8-59-4.jpg?w=1200&ssl=1&quality=75" alt="2027 APEC年：越南为塑造区域议程作出贡献"></div><p align="center"><em>2027 APEC年：越南为塑造区域议程作出贡献</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F16-8-59-4.jpg&q=75" alt="2027 APEC年：越南为塑造区域议程作出贡献"></div><p align="center"><em>2027 APEC年：越南为塑造区域议程作出贡献</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F26%2Fwww26-12-41-19.jpg&q=75" alt="烟火气里的无界课堂"></div><p align="center"><em>烟火气里的无界课堂</em></p>
 
@@ -1922,7 +1922,7 @@
 
 特别是，庆祝越南文化日特别文艺演出《越南万千风采》吸引约5万名观众，有助于宣传首都河内形象，丰富游客的旅游体验。 打造世界一流特色旅游目的地 越南文化体育与旅游业力争2027年接待国际游客2800万至2900万人次，国内游客1.55亿人次，旅游总收入约达1230万亿越盾。 值得关注的是，越南旅游部门计划培育15家具有强大品牌影响力的旅游集团和总公司，发挥河内、胡志明市和岘港三大增长极的作用，同时推动安江省富国成为新的增长极，着力将其打造成为世界一流的特色旅游目的地。 为实现上述目标，越南文化、体育与旅游部将重点完善法律体系，为企业和地方有效开发各类资源创造便利条件；同时，推动重点任务从增加活动和景点数量转向提升游客体验质量、品牌价值和可持续经济效益。 另一方面，优先打造多元化旅游产品，包括演艺与遗产、电影与旅游目的地、音乐与节庆活动相结合的产品，以及美食旅游、夜间旅游和会奖旅游（MICE）产品。旅游推广和宣传活动也将朝着专业化、重点化方向推进，加强市场研究和数据应用，为需求预测和政策制定提供依据等。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/vna-potal-khong-gian-ky-uc-ha-noi-san-pham-du-lich-trai-nghiem-doc-dao-cua-thu-do-92024396-22-16-55.jpg?w=1200&ssl=1&quality=75" alt="河内记忆空间——首都独特的体验旅游产品"></div><p align="center"><em>河内记忆空间——首都独特的体验旅游产品</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2Fvna-potal-khong-gian-ky-uc-ha-noi-san-pham-du-lich-trai-nghiem-doc-dao-cua-thu-do-92024396-22-16-55.jpg&q=75" alt="河内记忆空间——首都独特的体验旅游产品"></div><p align="center"><em>河内记忆空间——首都独特的体验旅游产品</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-22-53-33.png&q=75" alt="越南会安入选年底婚礼季热门目的地榜单"></div><p align="center"><em>越南会安入选年底婚礼季热门目的地榜单</em></p>
 
@@ -2440,9 +2440,9 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 越中海警携手建设和平、稳定、尊重法律的海域
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/18/potal-nam-bat-cac-co-hoi-lon-cho-hop-tac-trung-viet-nham-thuc-day-xay-dung-cong-dong-chau-a-thai-binh-duong-916167518-21-41-39.png?w=1200&ssl=1&quality=75" alt="抓住中越合作大机遇，促进亚太共同体建设"></div><p align="center"><em>抓住中越合作大机遇，促进亚太共同体建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F18%2Fpotal-nam-bat-cac-co-hoi-lon-cho-hop-tac-trung-viet-nham-thuc-day-xay-dung-cong-dong-chau-a-thai-binh-duong-916167518-21-41-39.png&q=75" alt="抓住中越合作大机遇，促进亚太共同体建设"></div><p align="center"><em>抓住中越合作大机遇，促进亚太共同体建设</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/2aoborc6czosrykadcy8qw5aoyeom8npttfu7rzu17-13-21-15.jpg?w=1200&ssl=1&quality=75" alt="连接越中传媒的数字之桥"></div><p align="center"><em>连接越中传媒的数字之桥</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F2aoborc6czosrykadcy8qw5aoyeom8npttfu7rzu17-13-21-15.jpg&q=75" alt="连接越中传媒的数字之桥"></div><p align="center"><em>连接越中传媒的数字之桥</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F16%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean-trung-quoc-lan-thu-29-915679616-21-35-58.jpg&q=75" alt="第49届东盟峰会：深化东盟与中国合作"></div><p align="center"><em>第49届东盟峰会：深化东盟与中国合作</em></p>
 

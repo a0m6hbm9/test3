@@ -194,7 +194,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 雲林縣府說，因為移工是被查緝才無法繼續照顧動物，非刻意棄養沒有涉及違法棄養問題，不過上百隻天竺鼠一夕之間沒了主人，也成為屋主安置難題，希望透過網路力量，能早日替牠們找到新主人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113816.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113816.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113815.jpg&q=75"></div>
 
@@ -398,7 +398,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113804.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113802.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113802.jpg&q=75"></div>
 
 標籤：玩家、嘉年華、無人機、炫技
 
@@ -426,7 +426,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113804.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113802.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113802.jpg&q=75"></div>
 
 標籤：世界、高空、義大、驚魂
 
@@ -525,36 +525,6 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F83%2F13%2F7e%2F1c83137e6a5421eb2a206b4bfe679ebc.webp&q=75"></div>
 
 標籤：自來水、台南、停水、台水
-
-
----
-### 嘉義國際管樂節「踩街嘉年華」12/19登場！　49支隊伍走上嘉義市街頭 - 生活
-
-*2026-12-18 10:05｜華視新聞網*
-
-嘉義國際管樂節「踩街嘉年華」12/19登場！ 49支隊伍走上嘉義市街頭
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F57%2F28%2F5e%2Ff9%2F57285ef973f5620eab99ddcd2fb56733.webp&q=75" alt="2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)"></div><p align="center"><em>2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)</em></p>
-
-「2026嘉義市國際管樂節」於今(18)日熱鬧展開，邀集國內外優秀團隊及音樂家帶來多元演出。而年度重頭戲「踩街嘉年華」將於明(19)日下午2時起正式登場，由49支隊伍吹著管樂、揮舞旗幟、變換隊形，走上嘉義市街頭！其中亮點包括日本八王子高校吹奏樂部將以百人大編制來嘉演出，帶來全日本金獎團隊的演奏與隊形變化。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F81%2F47%2F97%2F2e%2F8147972ea32b466e337a02dae529936d.webp&q=75" alt="(圖/翻攝自 嘉義市政府文化局 臉書)"></div><p align="center"><em>(圖/翻攝自 嘉義市政府文化局 臉書)</em></p>
-
-「2026嘉義市國際管樂節」將於12月18日至2027年1月1日熱鬧展開，今年以「全嘉一起飛，Let's Play in Chiayi」為主題，邀集來自11國的16組團隊及5位音樂大師參與，帶來吹奏樂、爵士樂及行進樂等多元演出。
-
-今日下午來自日本北海道 YOSAKOI SORAN 聯合舞團將率先展開城市巡演，走進文化夜市；還有日本早稻田爵士樂聲將會到到旅宿與商場，帶來精彩演出。另外從今日一直到23日，共有15場演出，來自各國的優秀團隊走進嘉義。
-
-重頭戲「踩街嘉年華」及大型晚會將於明日登場，上午先由軍樂隊同場較勁，下午2時將在中央噴水池圓環舉行開幕典禮，正式展開管樂踩街嘉年華，由49支隊伍吹著管樂、揮舞旗幟、變換隊形，走上嘉義市街頭。大型晚會將於晚間6時登場，由葉樹涵、林芯儀、QMSO、阿爆與那屋瓦等音樂人，攜手國內外團隊帶來合作演出。
-
-另外從20日起一路到明年1月1日，還有54場免費戶外音樂會，分別在文化公園、中正公園演出，由學生樂團、市民樂團與海外團隊輪番演出，從地中海、波蘭爵士到大編制管樂，曲風各有特色！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109225.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611013096177.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610103088275.jpg&q=75"></div>
-
-標籤：演出、嘉義市、踩街嘉年華、管樂、管樂節
 
 
 ---

@@ -2,7 +2,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219232938_31.JPG?w=1200&ssl=1&quality=75" alt="張永江議長捐贈100萬元作為東引白馬尊王廟修繕經費，希望為家鄉信仰中心盡一份心力，也感謝東引鄉親多年來的厚愛與支持。（圖／文：陳其敏）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219232938_31.JPG&q=75" alt="張永江議長捐贈100萬元作為東引白馬尊王廟修繕經費，希望為家鄉信仰中心盡一份心力，也感謝東引鄉親多年來的厚愛與支持。（圖／文：陳其敏）"></div>
 
 張永江議長捐贈100萬元作為東引白馬尊王廟修繕經費，希望為家鄉信仰中心盡一份心力，也感謝東引鄉親多年來的厚愛與支持。（圖／文：陳其敏）
 
@@ -54,9 +54,9 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219233053_62.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219233053_62.JPG&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219233054_36.JPG?w=1200&ssl=1&quality=75" alt="連江縣長王忠銘偕同議長張永江致送當選證書給東引鄉新當選的地方民代及村長，分享當選喜悅。（圖／文：陳其敏）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219233054_36.JPG&q=75" alt="連江縣長王忠銘偕同議長張永江致送當選證書給東引鄉新當選的地方民代及村長，分享當選喜悅。（圖／文：陳其敏）"></div>
 
 連江縣長王忠銘偕同議長張永江致送當選證書給東引鄉新當選的地方民代及村長，分享當選喜悅。（圖／文：陳其敏）
 
@@ -120,7 +120,7 @@ li> 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 ShareThis B
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219233157_76.JPG?w=1200&ssl=1&quality=75" alt="縣長王忠銘連任成功，19日到東引鄉展開謝票行程，親自向鄉親致謝，感謝大家的支持與信任。（圖／文：陳其敏）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219233157_76.JPG&q=75" alt="縣長王忠銘連任成功，19日到東引鄉展開謝票行程，親自向鄉親致謝，感謝大家的支持與信任。（圖／文：陳其敏）"></div>
 
 縣長王忠銘連任成功，19日到東引鄉展開謝票行程，親自向鄉親致謝，感謝大家的支持與信任。（圖／文：陳其敏）
 
@@ -174,7 +174,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-20*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219233426_40.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219233426_40.jpg&q=75"></div>
 
 【本報訊】冬季東北季風增強，海象不佳影響海上交通，新臺馬輪近期連續停航，造成台灣寄往馬祖的郵包延誤，尤其生鮮蔬果等具有時效性的物資，更讓民眾擔心久候腐壞。鄉親透過馬祖日報「馬上處理」反映，希望縣府及郵局協調貨輪協助疏運，並建立替代運輸機制。全港通航業19日回應表示，目前與郵局已有類似貨輪轉運的合作條款，但實際啟動仍須考量貨輪艙位、郵局人力及車輛調度，以及貨物進港時間等條件，並非客輪停航、貨輪開航就能立即轉運。 署名「島民」的鄉親於12月17日以「我等的蘋果還不來」為題投書指出，新臺馬輪近期因海象不佳連續停航，導致郵包運送受到影響，但期間仍有貨輪正常開航，因而建議相關單位評估利用貨輪協助運送郵件。投書並引用馬祖日報2020年相關報導，提及過去曾協調新華1號等貨輪載運郵件應急，希望相關單位比照過往經驗，適時啟動替代運輸措施。 投書民眾表示，蔬菜、水果等生鮮物資具有保存期限，若只能等待客輪恢復航行，恐怕貨物尚未送達就已經腐壞，因此希望了解，當客輪停航而貨輪仍能正常開航時，縣府及郵局能否協調貨輪協助運送郵包，並針對冬季海運不穩定的情況，研議易腐壞物資優先疏運或其他替代方案。 對此，全港通航業表示，由於目前尚不清楚投書鄉親的貨物採取何種寄運方式，因此就實際運作情形說明。新臺馬輪若預期將有連續多日停航，通常會提前發布相關訊息，建議民眾如有急件或具短期時效性的商品，可在可預期的停航期間改採郵局快捷寄送，但須符合郵局相關尺寸及寄運規定，也可洽詢其他貨運業者，選擇較合適的運送方式，以降低貨物延誤風險。 至於客輪與貨輪之間的轉運機制，業者指出，目前與郵局已有類似轉運條款，但由於新臺馬輪及臺馬之星的航班安排較貨船密集，因此平時較少有啟動轉運的機會。若遇客輪連續停航，確有透過貨輪協助疏運郵包的需求，仍須先確認貨輪當下是否有足夠艙位，以及郵局現場人員、車輛能否配合貨輪進貨時間，及時將郵包籠車轉運上船。 業者也提醒，貨輪艙位有限，若未事先確認載運空間，或對可承載數量評估錯誤，可能造成部分貨物無法上船，只能留在碼頭等待下一航次。如此一來，未能及時轉運的郵包，最終抵達時間甚至可能比等待客輪復航還晚，因此轉運作業必須審慎評估，並非只要貨輪有開航就能全面接手郵包運輸。 在郵包收運及存放作業方面，全港通航業進一步說明，基隆郵局目前是將每日收取的郵包裝入籠車，再逐日運送至新臺馬輪儲放，並非集中存放在郵局內等待船班；至於其他物流公司、民營貨運行及菜商等業者的貨物，則採取新臺馬輪有開航才收貨的方式辦理。 業者並強調，目前並無任何條款規定物流公司、貨運行或商販的貨物必須由新臺馬輪承運，各業者可依客輪、貨輪實際開航情況或停航預告，自行選擇適合的運輸工具。 另外，針對今年海上運輸情形，全港通表示，截至12月19日回覆時的紀錄，新臺馬輪今年基隆往馬祖航次已開航209天，臺馬之星開航60天，合計269天，預估至年底兩艘船合計可開航約275天。業者指出，若排除颱風及強烈東北季風影響，海上運輸幾乎每天都有航班。 對於民眾關心的郵包延誤及替代運輸問題，業者表示，若有相關疑問或運送需求，可撥打全港通航業服務電話0836-77077洽詢。
 
@@ -236,7 +236,7 @@ li> 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 ShareThis BEGIN S
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219233616_68.jpg?w=1200&ssl=1&quality=75" alt="猛澳港漁船浮動平台再遭撞擊，固定鋼柱明顯傾斜，停泊一旁的2艘小船也受到波及。（圖／文：蔡夢玲）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219233616_68.jpg&q=75" alt="猛澳港漁船浮動平台再遭撞擊，固定鋼柱明顯傾斜，停泊一旁的2艘小船也受到波及。（圖／文：蔡夢玲）"></div>
 
 猛澳港漁船浮動平台再遭撞擊，固定鋼柱明顯傾斜，停泊一旁的2艘小船也受到波及。（圖／文：蔡夢玲）
 
@@ -290,7 +290,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-19*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218232008_92.jpg?w=1200&ssl=1&quality=75" alt="連江縣強韌臺灣計畫成果獲評特優，6組單位及人員獲防災表揚。（圖：連江縣消防局）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218232008_92.jpg&q=75" alt="連江縣強韌臺灣計畫成果獲評特優，6組單位及人員獲防災表揚。（圖：連江縣消防局）"></div>
 
 連江縣強韌臺灣計畫成果獲評特優，6組單位及人員獲防災表揚。（圖：連江縣消防局）
 
@@ -352,7 +352,7 @@ li> ShareThis BEGIN ShareThis END 王忠銘頒發縣議員當選人林明揚當�
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218232143_53.jpg?w=1200&ssl=1&quality=75" alt="王忠銘頒發縣議員當選人林明揚當選證書。（圖／文：馮紹夫）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218232143_53.jpg&q=75" alt="王忠銘頒發縣議員當選人林明揚當選證書。（圖／文：馮紹夫）"></div>
 
 王忠銘頒發縣議員當選人林明揚當選證書。（圖／文：馮紹夫）
 
@@ -418,7 +418,7 @@ li> 感謝鄉親支持肯定 曹爾章選舉補助款全數捐贈馬祖家扶 Sh
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218232337_60.jpg?w=1200&ssl=1&quality=75" alt="曹爾章連任後捐出選舉補助款，回饋馬祖家扶中心傳遞愛心。（圖：曹爾章提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218232337_60.jpg&q=75" alt="曹爾章連任後捐出選舉補助款，回饋馬祖家扶中心傳遞愛心。（圖：曹爾章提供）"></div>
 
 曹爾章連任後捐出選舉補助款，回饋馬祖家扶中心傳遞愛心。（圖：曹爾章提供）
 
@@ -472,7 +472,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-19*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218232609_57.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218232609_57.JPG&q=75"></div>
 
 【本報訊】東北季風持續影響，馬祖近來天氣濕冷，各島低溫已下探至12、13度，寒意明顯。中央氣象署預報，週六（19日）晚間起，隨著鋒面通過及入冬以來最強冷氣團南下，各地氣溫將明顯下降，北部及離島地區首當其衝。馬祖原本已相當寒冷，這波強冷空氣來襲，低溫可能進一步跌破10度，提醒鄉親及早做好保暖準備。 根據中央氣象署預報，今天白天鋒面逐漸接近，北部地區有短暫陣雨，中部、東半部及恆春半島也有局部短暫陣雨，其他地區則有零星降雨。隨著鋒面於晚間通過，冷氣團開始南下，週日至週一清晨將是這波冷空氣影響最明顯的時段，各地氣溫明顯下滑，天氣轉為濕冷。 氣象署指出，週六晚間至週日上午，中部以北地區降雨較為廣泛且持續，並有局部較大雨勢發生的機率；週日下午起雨勢逐漸趨緩，但冷空氣威力持續發揮，北部及宜蘭地區整天偏冷，高溫僅約15度。週日深夜至週一清晨冷空氣最強，中部以北及花蓮局部地區低溫有機會降至12度左右，南部及台東也僅14度上下。 馬祖方面，近期受到東北季風影響，各島氣溫已降至12、13度，加上風勢及濕度影響，體感溫度更加寒冷。這波入冬最強冷氣團接續南下，馬祖氣溫還會進一步下降，低溫可能跌破10度，寒冷程度將達寒流等級，尤其夜間及清晨寒意更為明顯。 氣象署提醒，民眾應留意氣溫變化，適時增添衣物，尤其長者及心血管疾病患者，更要注意頭頸部及四肢保暖，避免氣溫驟降造成身體不適；使用電暖器及瓦斯熱水器時，也應注意用電安全與室內通風。此外，東北季風增強期間，馬祖及沿海空曠地區風勢較強，海面浪大，民眾應避免前往海邊活動。
 
@@ -522,7 +522,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-18｜馮紹夫*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217231852_79.jpg?w=1200&ssl=1&quality=75" alt="連江政府召開年度治安會報，盤點全年治安成果。（圖／文：馮紹夫）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217231852_79.jpg&q=75" alt="連江政府召開年度治安會報，盤點全年治安成果。（圖／文：馮紹夫）"></div>
 
 連江政府召開年度治安會報，盤點全年治安成果。（圖／文：馮紹夫）
 
@@ -574,7 +574,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-18*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217232039_31.jpg?w=1200&ssl=1&quality=75" alt="民航局長何淑萍昨（17）日至國會辦公室拜會立委陳雪生，就北竿機場擴建及「邊建邊飛」方案，說明後續規劃。（圖：立委陳雪生辦公室）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217232039_31.jpg&q=75" alt="民航局長何淑萍昨（17）日至國會辦公室拜會立委陳雪生，就北竿機場擴建及「邊建邊飛」方案，說明後續規劃。（圖：立委陳雪生辦公室）"></div>
 
 民航局長何淑萍昨（17）日至國會辦公室拜會立委陳雪生，就北竿機場擴建及「邊建邊飛」方案，說明後續規劃。（圖：立委陳雪生辦公室）
 
@@ -636,7 +636,7 @@ li> ShareThis BEGIN ShareThis END 縣選委會主委王忠銘頒發縣議員當�
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217232322_78.jpg?w=1200&ssl=1&quality=75" alt="縣選委會主委王忠銘頒發縣議員當選人曹爾章（左）、林惠萍（中）、曹以標（右）當選證書，備傳統禮餅分享當選喜悅。（圖／文：馮紹夫）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217232322_78.jpg&q=75" alt="縣選委會主委王忠銘頒發縣議員當選人曹爾章（左）、林惠萍（中）、曹以標（右）當選證書，備傳統禮餅分享當選喜悅。（圖／文：馮紹夫）"></div>
 
 縣選委會主委王忠銘頒發縣議員當選人曹爾章（左）、林惠萍（中）、曹以標（右）當選證書，備傳統禮餅分享當選喜悅。（圖／文：馮紹夫）
 
@@ -690,7 +690,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-18*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217232558_31.JPG?w=1200&ssl=1&quality=75" alt="北台灣海面及北部海峽近期海象惡劣，過去10天台馬長程船班僅成行一趟。（圖：資料照片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217232558_31.JPG&q=75" alt="北台灣海面及北部海峽近期海象惡劣，過去10天台馬長程船班僅成行一趟。（圖：資料照片）"></div>
 
 北台灣海面及北部海峽近期海象惡劣，過去10天台馬長程船班僅成行一趟。（圖：資料照片）
 
@@ -742,7 +742,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-17｜馮紹夫*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217001112_77.jpg?w=1200&ssl=1&quality=75" alt="世華企業股份有限公司取得馬祖酒廠台灣總經銷，自明年1月1日起展開合作。（圖／文：馮紹夫）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217001112_77.jpg&q=75" alt="世華企業股份有限公司取得馬祖酒廠台灣總經銷，自明年1月1日起展開合作。（圖／文：馮紹夫）"></div>
 
 世華企業股份有限公司取得馬祖酒廠台灣總經銷，自明年1月1日起展開合作。（圖／文：馮紹夫）
 
@@ -794,11 +794,11 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-17｜鄭禮頤*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217001351_63.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217001351_63.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217001351_33.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217001351_33.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217001351_65.jpg?w=1200&ssl=1&quality=75" alt="縣長王忠銘16日上午偕同代理秘書長陳明傑、民政社會處處長曾玉花前往北竿，頒發縣議員、鄉民代表及村長當選證書。（圖／文：鄭禮頤）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217001351_65.jpg&q=75" alt="縣長王忠銘16日上午偕同代理秘書長陳明傑、民政社會處處長曾玉花前往北竿，頒發縣議員、鄉民代表及村長當選證書。（圖／文：鄭禮頤）"></div>
 
 縣長王忠銘16日上午偕同代理秘書長陳明傑、民政社會處處長曾玉花前往北竿，頒發縣議員、鄉民代表及村長當選證書。（圖／文：鄭禮頤）
 
@@ -850,7 +850,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-17｜鄭綿綿*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217001519_18.jpg?w=1200&ssl=1&quality=75" alt="縣長王忠銘頒發當選證書給新任南竿鄉民代表及村長。（圖／文：鄭綿綿）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217001519_18.jpg&q=75" alt="縣長王忠銘頒發當選證書給新任南竿鄉民代表及村長。（圖／文：鄭綿綿）"></div>
 
 縣長王忠銘頒發當選證書給新任南竿鄉民代表及村長。（圖／文：鄭綿綿）
 
@@ -902,7 +902,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-17*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217091917_98.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217091917_98.jpg&q=75"></div>
 
 連江縣衛生局針對該局醫檢師公費生支援衛生局作出說明： 一、基於留才前提，若公費生返鄉當下並無職缺，皆會徵求當事人意願，採全時支援借調衛生局方式等待衛生所及縣立醫院職缺，所有借調均事前徵得當事人同意。 二、該員陳述的身心狀況亦表關心及重視，但病況及身心健康屬個人隱私，本局不宜公開作出回應。 三、明（116年）縣立醫院公費約用醫檢師調台，由於當事人表態想要回歸醫療現場服務，將依程序辦理。 四、至於提到公文延宕等情事，本局已進行查處、檢討並要求各科落實內部行政管理，一切依規定辦理。 衛生局強調，考量公費養成醫事人員因求學、考照等階段變數，有可能會發生返鄉空窗期或同期返鄉人數激增，會造成本縣當下無職缺可分發，公費醫事人員需至其他離島縣市衛生所尋找職缺，基於留住培育不易醫事人才，若返鄉當下無職缺，徵求當事人意願，採全時支援借調衛生局方式等待衛生所及縣立醫院職缺，並隨時支援各衛生所及醫院，站在整體人力運用的角度來處理因請假等因素產生人力不足困境。
 
@@ -952,7 +952,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-16*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261215234832_24.jpg?w=1200&ssl=1&quality=75" alt="立委陳雪生15日立院施政總質詢，針對北竿機場邊建邊飛、馬祖大橋加速核定及離島財劃向行政院長卓榮泰質詢。（圖：立委陳雪生辦公室）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261215234832_24.jpg&q=75" alt="立委陳雪生15日立院施政總質詢，針對北竿機場邊建邊飛、馬祖大橋加速核定及離島財劃向行政院長卓榮泰質詢。（圖：立委陳雪生辦公室）"></div>
 
 立委陳雪生15日立院施政總質詢，針對北竿機場邊建邊飛、馬祖大橋加速核定及離島財劃向行政院長卓榮泰質詢。（圖：立委陳雪生辦公室）
 
@@ -1004,7 +1004,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-16｜馮紹夫*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261215235011_28.jpg?w=1200&ssl=1&quality=75" alt="福澳港啟動整體發展規劃，持續朝「北貨南客」目標推進。（圖／文：馮紹夫）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261215235011_28.jpg&q=75" alt="福澳港啟動整體發展規劃，持續朝「北貨南客」目標推進。（圖／文：馮紹夫）"></div>
 
 福澳港啟動整體發展規劃，持續朝「北貨南客」目標推進。（圖／文：馮紹夫）
 
@@ -1056,7 +1056,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-16｜鄭綿綿*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261215235208_75.jpg?w=1200&ssl=1&quality=75" alt="連江縣政府昨日召開第264次縣務會議暨115年第7次主管月報。（圖／文：鄭綿綿）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261215235208_75.jpg&q=75" alt="連江縣政府昨日召開第264次縣務會議暨115年第7次主管月報。（圖／文：鄭綿綿）"></div>
 
 連江縣政府昨日召開第264次縣務會議暨115年第7次主管月報。（圖／文：鄭綿綿）
 
@@ -1120,7 +1120,7 @@ li> 高馬航線每週3班 縣府：朝全年固定航班努力 ShareThis BEGIN 
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261216000317_50.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261216000317_50.jpg&q=75"></div>
 
 【本報訊】今（115）年度高馬航線既有之2個定期航班，經統計平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，連江縣政府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 消息公布後，網友對於縣府的努力予以肯定，但也關心明年10月以後的規劃是否仍維持每週三班。 縣府指出，高馬航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 縣府表示，將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施，也感謝鄉親與旅客對高馬航線的支持與關心。
 
@@ -1172,7 +1172,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-15｜馮紹夫*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261214232008_68.jpg?w=1200&ssl=1&quality=75" alt="高馬航線載客表現亮眼，華信航空明年4月到9月增為每週一、三、五開航。（圖：本報資料室）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214232008_68.jpg&q=75" alt="高馬航線載客表現亮眼，華信航空明年4月到9月增為每週一、三、五開航。（圖：本報資料室）"></div>
 
 高馬航線載客表現亮眼，華信航空明年4月到9月增為每週一、三、五開航。（圖：本報資料室）
 
@@ -1236,7 +1236,7 @@ li> 縣選委會頒發南竿、北竿、莒光鄉長當選證書 ShareThis BEGIN
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261214232305_99.jpg?w=1200&ssl=1&quality=75" alt="南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214232305_99.jpg&q=75" alt="南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫）"></div>
 
 南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮連任當選，連江縣選委會14日頒發當選證書。（圖／文：馮紹夫）
 
@@ -1290,7 +1290,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-15｜鄭綿綿*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261214232452_89.jpg?w=1200&ssl=1&quality=75" alt="南竿鄉介壽村林木花女士歡慶90歲壽辰，縣長王忠銘昨日偕同代理秘書長陳明傑、民政社會處副處長劉剛前往祝壽。縣長並親自替林木花戴上金戒指，致贈祝壽禮金與禮物，獻上誠摯的生日祝福。（圖／文：鄭綿綿）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214232452_89.jpg&q=75" alt="南竿鄉介壽村林木花女士歡慶90歲壽辰，縣長王忠銘昨日偕同代理秘書長陳明傑、民政社會處副處長劉剛前往祝壽。縣長並親自替林木花戴上金戒指，致贈祝壽禮金與禮物，獻上誠摯的生日祝福。（圖／文：鄭綿綿）"></div>
 
 南竿鄉介壽村林木花女士歡慶90歲壽辰，縣長王忠銘昨日偕同代理秘書長陳明傑、民政社會處副處長劉剛前往祝壽。縣長並親自替林木花戴上金戒指，致贈祝壽禮金與禮物，獻上誠摯的生日祝福。（圖／文：鄭綿綿）
 

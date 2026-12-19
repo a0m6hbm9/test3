@@ -256,7 +256,7 @@ Beliau berkata usaha itu turut memerlukan sokongan kepada pertubuhan komuniti da
 
 *2026-12-19 03:25｜Mahathir Haroun*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-19T112514.220.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-19T112514.220.jpg&q=75"></div>
 
 KUCHING, 19 Dis: Usaha memastikan sistem perparitan berada dalam keadaan baik dan berfungsi dengan sempurna terus diberi perhatian apabila Timbalan Menteri di Jabatan Premier Sarawak (Penyelaras Projek untuk Agensi Pembangunan Wilayah, DBKU dan Hal Ehwal Islam), Datuk Dr Abdul Rahman Junaidi turun padang meninjau keadaan saliran di beberapa lorong di Kampung Buntal, pada Jumaat.
 

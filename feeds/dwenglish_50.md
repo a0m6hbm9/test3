@@ -1,3 +1,33 @@
+### Sudan war still world's largest humanitarian crisis
+
+*2026-12-19 16:49*
+
+The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.
+
+標籤：World
+
+
+---
+### Romania says Russia is targeting ships in Black Sea drone attacks
+
+*2026-12-19 16:48*
+
+Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions.
+
+標籤：News
+
+
+---
+### US retailers pull sex-talking AI toys before Christmas
+
+*2026-12-19 16:43*
+
+Amazon, Macy's and Walmart have pulled toys from the shelves this holiday season over safety concerns. The AI-chatbot-equipped toys are said to have engaged in sexually explicit talk and given kids harmful advice.
+
+標籤：News
+
+
+---
 ### Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon
 
 *2026-12-19 15:37*
@@ -173,26 +203,6 @@ In a historic vote, the US Congress has overturned the president's veto of the E
 *2026-12-18 17:33*
 
 German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.
-
-標籤：News
-
-
----
-### France drops 'conjugal duty' from civil code
-
-*2026-12-18 16:29*
-
-France's parliament has passed a law to change a rule that some courts have interpreted as requiring married couples to have sex regularly.
-
-標籤：News
-
-
----
-### At least 15 people drown after boat capsizes off Italy's Lampedusa
-
-*2026-12-18 15:35*
-
-The victims were on a boat carrying about 50 people when it left Libya on Wednesday. The drownings, which pushed this year's Mediterranean death toll to nearly 2,000, happened on International Migrants Day.
 
 標籤：News
 
@@ -485,13 +495,3 @@ Ulrich Siegmund, the first state premier from the far-right AfD, has presented h
 Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum and make life difficult for German Chancellor Friedrich Merz.
 
 標籤：Germany
-
-
----
-### Why earthlings want new rules to keep companies from cluttering space
-
-*2026-12-14 05:38*
-
-As ever more satellites and debris clutter outer space, calls for stricter rules and regulations are growing. So what are companies and governments permitted to do in space? And what is forbidden?
-
-標籤：Science

@@ -6,7 +6,7 @@
 
 发表时间： 19/12/2026 - 17:04 更改时间： 19/12/2026 - 17:06
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/45aca682-f0ec-11f1-8a6c-6f4f4903fd92/w:1024/p:16x9/2026-11-20T163246Z-320438031-RC22ROALR140-RTRMADP-3-USA-IPO-ANTHROPIC.jpg?w=800&ssl=1&quality=75" alt="资料图片"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F45aca682-f0ec-11f1-8a6c-6f4f4903fd92%2Fw%3A1024%2Fp%3A16x9%2F2026-11-20T163246Z-320438031-RC22ROALR140-RTRMADP-3-USA-IPO-ANTHROPIC.jpg&q=75" alt="资料图片"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 REUTERS - Shannon Stapleton
 
@@ -66,7 +66,7 @@ Anthropic成立时间六年，创始团队由一批离开ChatGPT开发商OpenAI�
 
 发表时间： 19/12/2026 - 16:08
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/7b3f0fa4-f93b-11f1-89f9-216aed18483f/w:1024/p:16x9/2026-12-15T232859Z-1483467581-RC2G8PA5VGUL-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="G20东道主特朗普举行了新闻发布会，为峰会画上句号。"></div><p align="center"><em>G20东道主特朗普举行了新闻发布会，为峰会画上句号。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7b3f0fa4-f93b-11f1-89f9-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T232859Z-1483467581-RC2G8PA5VGUL-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="G20东道主特朗普举行了新闻发布会，为峰会画上句号。"></div><p align="center"><em>G20东道主特朗普举行了新闻发布会，为峰会画上句号。</em></p>
 
 G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS - Yves Herman
 
@@ -94,7 +94,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 15:17 更改时间： 19/12/2026 - 16:07
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/22b187d4-e1dc-11f1-9b2c-29048b396e03/w:1024/p:16x9/AP2-Mark-Schiefelbein-1.jpg?w=800&ssl=1&quality=75" alt="2026年11月11日星期三，在弗吉尼亚州阿灵顿的阿灵顿国家公墓，唐纳德·特朗普总统与副总统J.D.万斯出席了在无名战士墓举行的全国退伍军人日纪念仪式。（美联社照片/马克·希菲尔拜因）"></div><p align="center"><em>2026年11月11日星期三，在弗吉尼亚州阿灵顿的阿灵顿国家公墓，唐纳德·特朗普总统与副总统J.D.万斯出席了在无名战士墓举行的全国退伍军人日纪念仪式。（美联社照片/马克·希菲尔拜因）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F22b187d4-e1dc-11f1-9b2c-29048b396e03%2Fw%3A1024%2Fp%3A16x9%2FAP2-Mark-Schiefelbein-1.jpg&q=75" alt="2026年11月11日星期三，在弗吉尼亚州阿灵顿的阿灵顿国家公墓，唐纳德·特朗普总统与副总统J.D.万斯出席了在无名战士墓举行的全国退伍军人日纪念仪式。（美联社照片/马克·希菲尔拜因）"></div><p align="center"><em>2026年11月11日星期三，在弗吉尼亚州阿灵顿的阿灵顿国家公墓，唐纳德·特朗普总统与副总统J.D.万斯出席了在无名战士墓举行的全国退伍军人日纪念仪式。（美联社照片/马克·希菲尔拜因）</em></p>
 
 2026年11月11日星期三，在弗吉尼亚州阿灵顿的阿灵顿国家公墓，唐纳德·特朗普总统与副总统J.D.万斯出席了在无名战士墓举行的全国退伍军人日纪念仪式。（美联社照片/马克·希菲尔拜因） © AP Photo/Mark Schiefelbein - Mark Schiefelbein
 
@@ -128,7 +128,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 13:08 更改时间： 19/12/2026 - 13:08
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1caf7c6a-fb22-11f1-b451-c96e65c7c051/w:1024/p:16x9/AFP-20261218-HL-XBOUZAS-3425147-v1-HighRes-FrancePoliticsNationalAssemblyNoConf.jpg?w=800&ssl=1&quality=75" alt="2026年12月18日，法国巴黎，波旁宫（Palais Bourbon）——法国国民议会（Assemblée nationale）议事厅内。在针对《2027年社会保障融资法案》（PLFSS 2027）最终审议阶段启动宪法第49条第3款（Article 49.3）程序后，根据该条款规定，两项不信任动议被正式提出。在国民议会举行的一场公开会议上，法兰西共和国总理塞巴斯蒂安·勒科尔尼（Sébastien Lecornu）在议会讲坛发表了讲话，此次会议旨在对上述两项不信任动议进行辩论并付诸表决。"></div><p align="center"><em>2026年12月18日，法国巴黎，波旁宫（Palais Bourbon）——法国国民议会（Assemblée nationale）议事厅内。在针对《2027年社会保障融资法案》（PLFSS 2027）最终审议阶段启动宪法第49条第3款（Article 49.3）程序后，根据该条款规定，两项不信任动议被正式提出。在国民议会举行的一场公开会议上，法兰西共和国总理塞巴斯蒂安·勒科尔尼（Sébastien Lecornu）在议会讲坛发表了讲话，此次会议旨在对上述两项不信任动议进行辩论并付诸表决。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1caf7c6a-fb22-11f1-b451-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261218-HL-XBOUZAS-3425147-v1-HighRes-FrancePoliticsNationalAssemblyNoConf.jpg&q=75" alt="2026年12月18日，法国巴黎，波旁宫（Palais Bourbon）——法国国民议会（Assemblée nationale）议事厅内。在针对《2027年社会保障融资法案》（PLFSS 2027）最终审议阶段启动宪法第49条第3款（Article 49.3）程序后，根据该条款规定，两项不信任动议被正式提出。在国民议会举行的一场公开会议上，法兰西共和国总理塞巴斯蒂安·勒科尔尼（Sébastien Lecornu）在议会讲坛发表了讲话，此次会议旨在对上述两项不信任动议进行辩论并付诸表决。"></div><p align="center"><em>2026年12月18日，法国巴黎，波旁宫（Palais Bourbon）——法国国民议会（Assemblée nationale）议事厅内。在针对《2027年社会保障融资法案》（PLFSS 2027）最终审议阶段启动宪法第49条第3款（Article 49.3）程序后，根据该条款规定，两项不信任动议被正式提出。在国民议会举行的一场公开会议上，法兰西共和国总理塞巴斯蒂安·勒科尔尼（Sébastien Lecornu）在议会讲坛发表了讲话，此次会议旨在对上述两项不信任动议进行辩论并付诸表决。</em></p>
 
 2026年12月18日，法国巴黎，波旁宫（Palais Bourbon）——法国国民议会（Assemblée nationale）议事厅内。在针对《2027年社会保障融资法案》（PLFSS 2027）最终审议阶段启动宪法第49条第3款（Article 49.3）程序后，根据该条款规定，两项不信任动议被正式提出。在国民议会举行的一场公开会议上，法兰西共和国总理塞巴斯蒂安·勒科尔尼（Sébastien Lecornu）在议会讲坛发表了讲话，此次会议旨在对上述两项不信任动议进行辩论并付诸表决。 Hans Lucas via AFP - XOSE BOUZAS
 
@@ -154,7 +154,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 13:02
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d1b93f6c-fba2-11f1-8bd4-93f4f5b28d02/w:1024/p:16x9/2026-12-18T213746Z-595471024-RC2LAPAQ63S2-RTRMADP-3-NORTHKOREA-POLITICS.jpg?w=800&ssl=1&quality=75" alt="朝鲜官方通讯社朝中社2026年12月19日发布图片称，朝鲜劳动党九届三中扩大全会18日在平壤开幕。金正恩（中）主持会议。"></div><p align="center"><em>朝鲜官方通讯社朝中社2026年12月19日发布图片称，朝鲜劳动党九届三中扩大全会18日在平壤开幕。金正恩（中）主持会议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1b93f6c-fba2-11f1-8bd4-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T213746Z-595471024-RC2LAPAQ63S2-RTRMADP-3-NORTHKOREA-POLITICS.jpg&q=75" alt="朝鲜官方通讯社朝中社2026年12月19日发布图片称，朝鲜劳动党九届三中扩大全会18日在平壤开幕。金正恩（中）主持会议。"></div><p align="center"><em>朝鲜官方通讯社朝中社2026年12月19日发布图片称，朝鲜劳动党九届三中扩大全会18日在平壤开幕。金正恩（中）主持会议。</em></p>
 
 朝鲜官方通讯社朝中社2026年12月19日发布图片称，朝鲜劳动党九届三中扩大全会18日在平壤开幕。金正恩（中）主持会议。 via REUTERS - KCNA
 
@@ -182,7 +182,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 10:39
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3d1bab5e-ef65-11f1-a851-7347ce762d59/w:1024/p:16x9/2026-12-03T173906Z-1813827766-RC2H0PA2KOTY-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg?w=800&ssl=1&quality=75" alt="2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。"></div><p align="center"><em>2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3d1bab5e-ef65-11f1-a851-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T173906Z-1813827766-RC2H0PA2KOTY-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg&q=75" alt="2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。"></div><p align="center"><em>2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。</em></p>
 
 2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。 © Nathan Howard, Reuters
 
@@ -334,7 +334,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 大家好，欢迎收听法国报纸摘要。12月19日圣诞佳节前的最后周末，法国又将迎来严峻考验！《解放报》头版引述内政部长洛朗·努涅斯警告称，面对新一轮抗议活动，本周末将有7万名警察和宪兵部署在全国各地街头，他们将“绝不手软”……《费加罗报》则关注法国预算马拉松，指出周五政府被迫援引宪法第49.3条，强制就国家预算和社会保障法案进行信任投票，并以2027年大幅增税告终！与此同时，据《世界报》援用美媒《好莱坞报道》杂志消息表示，许多中国影院宣布取消原定于12月31日上映的美国大片《沙丘3》的官方首映礼，理由是“红线”已被突破。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1a54c1a4-fb9b-11f1-9df1-c96e65c7c051/w:1024/p:16x9/DUNE.jpg?w=800&ssl=1&quality=75" alt="服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1a54c1a4-fb9b-11f1-9df1-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FDUNE.jpg&q=75" alt="服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
 
 服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性 © 图片截自华语青年挺藏会 Lhasa Spring X
 
@@ -376,7 +376,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 10:55
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/bd3f0c8a-eb01-11f1-8131-1991d4929b54/w:1024/p:16x9/AP26325572482749.jpg?w=800&ssl=1&quality=75" alt="2026年11月21日星期六，在巴黎，抗议者举行游行示威，要求提高公共部门薪资，采取措施应对生活成本问题，并改善学校条件。"></div><p align="center"><em>2026年11月21日星期六，在巴黎，抗议者举行游行示威，要求提高公共部门薪资，采取措施应对生活成本问题，并改善学校条件。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbd3f0c8a-eb01-11f1-8131-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2FAP26325572482749.jpg&q=75" alt="2026年11月21日星期六，在巴黎，抗议者举行游行示威，要求提高公共部门薪资，采取措施应对生活成本问题，并改善学校条件。"></div><p align="center"><em>2026年11月21日星期六，在巴黎，抗议者举行游行示威，要求提高公共部门薪资，采取措施应对生活成本问题，并改善学校条件。</em></p>
 
 2026年11月21日星期六，在巴黎，抗议者举行游行示威，要求提高公共部门薪资，采取措施应对生活成本问题，并改善学校条件。 © Thibault Camus / AP Photo
 
@@ -402,7 +402,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 10:18
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1e0b5f64-fb8d-11f1-87eb-dda51d11c6f2/w:1024/p:16x9/AP19138369123392.jpg?w=800&ssl=1&quality=75" alt="In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen"></div><p align="center"><em>In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1e0b5f64-fb8d-11f1-87eb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP19138369123392.jpg&q=75" alt="In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen"></div><p align="center"><em>In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen</em></p>
 
 在这张拍摄于2019年5月8日的照片中，猪群待在中国北方河北省庞各庄村一家养猪场的圈舍内。由于中国在庞大的生猪养殖群体中努力扑灭非洲猪瘟，导致猪肉价格飙升了多达40%，这让全球各地的猪肉爱好者感到苦不堪言，也给全球肉类市场带来了巨大冲击。（美联社照片/Mark Schiefelbein） AP - Mark Schiefelbein
 
@@ -428,7 +428,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 10:26
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e03028ae-f94e-11f1-b74c-216aed18483f/w:1024/p:16x9/2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026."></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe03028ae-f94e-11f1-b74c-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026."></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
 
 美国财政部长贝森特与美国总统特朗普。美国佛罗里达州，2026年12月15日 © Brian Snyder / Reuters
 
@@ -454,7 +454,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 10:21 更改时间： 19/12/2026 - 11:42
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/00adae56-9ead-11f0-9808-005056a97e36/w:1024/p:16x9/AP21118738727960.jpg?w=800&ssl=1&quality=75" alt="2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。"></div><p align="center"><em>2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F00adae56-9ead-11f0-9808-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FAP21118738727960.jpg&q=75" alt="2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。"></div><p align="center"><em>2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。</em></p>
 
 2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。 AP - John Minchillo
 
@@ -482,7 +482,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 10:14 更改时间： 19/12/2026 - 11:41
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/62dfd140-f5dc-11f0-b4ca-005056a97e36/w:1024/p:16x9/Capture-3289.jpg?w=800&ssl=1&quality=75" alt="民众党籍立委黄国昌资料图片"></div><p align="center"><em>民众党籍立委黄国昌资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F62dfd140-f5dc-11f0-b4ca-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FCapture-3289.jpg&q=75" alt="民众党籍立委黄国昌资料图片"></div><p align="center"><em>民众党籍立委黄国昌资料图片</em></p>
 
 民众党籍立委黄国昌资料图片 © 网络图片
 
@@ -512,7 +512,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 09:04 更改时间： 19/12/2026 - 13:25
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/904b7bce-6f89-11ee-b37a-005056a90321/w:1024/p:16x9/ccdfc64_1688459905732-semi-conducteur.png?w=800&ssl=1&quality=75" alt="Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F904b7bce-6f89-11ee-b37a-005056a90321%2Fw%3A1024%2Fp%3A16x9%2Fccdfc64_1688459905732-semi-conducteur.png&q=75" alt="Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
 
 Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023 © STR / AFP
 
@@ -546,7 +546,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 2026年中国大专院校毕业生人数达1,270万人，创下新高，中国青年失业率已逼近20 %。更有网友戏称，毕业即失业，渐渐成为常态。不是个人不够努力是大环境这样，能够有工作不容易。但真的是如此吗？看看微博上中国网友们如何议论现今求职市场？
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ec41e3bc-61f0-11f1-92ac-005056a90284/w:1024/p:16x9/000-49NL3FQ.jpg?w=800&ssl=1&quality=75" alt="Des parents prennent des photos de leurs enfants à leur sortie de l'examen national d'entrée à l'université (NCEE), connu sous le nom de « gaokao », à Nankin, dans la province du Jiangsu (est de la Chine), le 9 juin 2025."></div><p align="center"><em>Des parents prennent des photos de leurs enfants à leur sortie de l'examen national d'entrée à l'université (NCEE), connu sous le nom de « gaokao », à Nankin, dans la province du Jiangsu (est de la Chine), le 9 juin 2025.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fec41e3bc-61f0-11f1-92ac-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F000-49NL3FQ.jpg&q=75" alt="Des parents prennent des photos de leurs enfants à leur sortie de l'examen national d'entrée à l'université (NCEE), connu sous le nom de « gaokao », à Nankin, dans la province du Jiangsu (est de la Chine), le 9 juin 2025."></div><p align="center"><em>Des parents prennent des photos de leurs enfants à leur sortie de l'examen national d'entrée à l'université (NCEE), connu sous le nom de « gaokao », à Nankin, dans la province du Jiangsu (est de la Chine), le 9 juin 2025.</em></p>
 
 Des parents prennent des photos de leurs enfants à leur sortie de l'examen national d'entrée à l'université (NCEE), connu sous le nom de « gaokao », à Nankin, dans la province du Jiangsu (est de la Chine), le 9 juin 2025. AFP - -
 
@@ -682,7 +682,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 19/12/2026 - 09:38
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2a84cce4-c4fb-11f1-adcc-53993c5f1f18/w:1024/p:16x9/000-C6VH7ZR.jpg?w=800&ssl=1&quality=75" alt="资料图片：2026年8月25日，在日本东京霞关地区。"></div><p align="center"><em>资料图片：2026年8月25日，在日本东京霞关地区。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2a84cce4-c4fb-11f1-adcc-53993c5f1f18%2Fw%3A1024%2Fp%3A16x9%2F000-C6VH7ZR.jpg&q=75" alt="资料图片：2026年8月25日，在日本东京霞关地区。"></div><p align="center"><em>资料图片：2026年8月25日，在日本东京霞关地区。</em></p>
 
 资料图片：2026年8月25日，在日本东京霞关地区。 AFP - PHILIP FONG
 
@@ -732,13 +732,13 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 *2026-12-18 23:33｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 第一次播音 06:00 - 07:00（北京时间）
 
 法广2026年12月19日第一次播音北京时间6点至7点
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/26293c24-61e4-11ea-a991-005056a98db9/w:1024/p:16x9/WB161909-RFI-CN-20150122.png?w=800&ssl=1&quality=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F26293c24-61e4-11ea-a991-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2FWB161909-RFI-CN-20150122.png&q=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
 
 Podcast © FMM
 
@@ -760,7 +760,7 @@ Podcast © FMM
 
 *2026-12-18 23:15｜安德烈*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 19/12/2026 - 00:15
 
@@ -958,7 +958,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 18/12/2026 - 22:31
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02/w:1024/p:16x9/2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg?w=800&ssl=1&quality=75" alt="Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington"></div><p align="center"><em>Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg&q=75" alt="Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington"></div><p align="center"><em>Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington</em></p>
 
 Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington REUTERS - Evelyn Hockstein
 
@@ -992,7 +992,7 @@ Senate Democratic Leaders preview the vision of the new Democratic majority on C
 
 发表时间： 19/12/2026 - 14:21
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6bbfdd90-5bbc-11ed-85df-005056a90284/w:1024/p:16x9/23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png?w=800&ssl=1&quality=75" alt="一种基于mRNA的疫苗，可同时预防新冠肺炎和流感"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6bbfdd90-5bbc-11ed-85df-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png&q=75" alt="一种基于mRNA的疫苗，可同时预防新冠肺炎和流感"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
 
 一种基于mRNA的疫苗，可同时预防新冠肺炎和流感 © AFP
 
@@ -1118,7 +1118,7 @@ Senate Democratic Leaders preview the vision of the new Democratic majority on C
 
 *2026-12-18 11:38｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d1c43e8a-7000-11ed-9256-005056a97e36/w:480/p:1x1/carre-3000-%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F-actualiteamericaine.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1c43e8a-7000-11ed-9256-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25BE%258E%25E5%259B%25BD%25E4%25B8%2593%25E6%25A0%258F-actualiteamericaine.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 12:38
 
@@ -2310,7 +2310,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 14/12/2026 - 13:10
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=800&ssl=1&quality=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&q=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）</em></p>
 
 资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片） REUTERS - Tingshu Wang
 
@@ -2400,7 +2400,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 *2026-12-12 23:36｜安东尼*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 13/12/2026 - 00:36
 
@@ -2656,7 +2656,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 20:17
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/bddb55de-f7f1-11f1-895b-2dd007c79b74/w:1024/p:16x9/2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg?w=800&ssl=1&quality=75" alt="法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbddb55de-f7f1-11f1-895b-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg&q=75" alt="法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
 
 法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。 © Benoit Tessier, Reuters
 
@@ -2680,7 +2680,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 19:17 更改时间： 14/12/2026 - 19:22
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/57eef73e-f7e8-11f1-9a34-c77440bc5c4d/w:1024/p:16x9/2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg?w=800&ssl=1&quality=75" alt="2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57eef73e-f7e8-11f1-9a34-c77440bc5c4d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg&q=75" alt="2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
 
 2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。 © Sarah Meyssonnier, Reuters
 
@@ -2698,13 +2698,13 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2026-12-14 14:32｜艾米*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=75" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd05a247e-b451-11ee-94f4-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fmain-paris--autre-angle-v3.png&q=75" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
 
 发表时间： 14/12/2026 - 15:32
 
 如今在法国做年轻人更难吗？这是一段时间以来，尤其是法国高中大学生抗议潮以来，媒体高度关注的话题，报道分析的一个焦点集中在Z 世代和婴儿潮一代之间代际冲突。退休、工作、住房等引发 Z 世代和婴儿潮一代之间代际冲突的热门话题。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/10d7825e-c709-11f1-adf6-e362370cce2e/w:1024/p:16x9/2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75" alt="2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F10d7825e-c709-11f1-adf6-e362370cce2e%2Fw%3A1024%2Fp%3A16x9%2F2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg&q=75" alt="2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
 
 2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。 REUTERS - Abdul Saboor
 
@@ -3162,13 +3162,13 @@ Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicol
 
 *2026-12-06 22:30｜更新：2026-12-07 00:47｜娜塔莎*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 06/12/2026 - 23:30
 
 法新社报道，法国2027年总统大选竞逐升温，社会民主派候选人格吕克斯曼星期日举行首场大型竞选集会，试图在民调落后的情况下建立声势。他向支持者表示，希望避免法国走向一场由极右翼国民联盟领袖勒庞，与左翼激进派领袖梅朗雄对决的“自杀式第二轮选举”。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e461785a-f1b1-11f1-bc24-dbc46eed09f8/w:1024/p:16x9/2026-12-06T184905Z-337013913-RC2C2PANIT6R-RTRMADP-3-FRANCE-POLITICS.jpg?w=800&ssl=1&quality=75" alt="2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。"></div><p align="center"><em>2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe461785a-f1b1-11f1-bc24-dbc46eed09f8%2Fw%3A1024%2Fp%3A16x9%2F2026-12-06T184905Z-337013913-RC2C2PANIT6R-RTRMADP-3-FRANCE-POLITICS.jpg&q=75" alt="2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。"></div><p align="center"><em>2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。</em></p>
 
 2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。 © Sarah Meyssonnier, Reuters
 
@@ -3260,7 +3260,7 @@ Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa 
 
 发表时间： 05/12/2026 - 21:43
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/16b0a8c8-f0c0-11f1-8aa3-3d6b480227b1/w:1024/p:16x9/AP26339463580873.jpg?w=800&ssl=1&quality=75" alt="Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde."></div><p align="center"><em>Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F16b0a8c8-f0c0-11f1-8aa3-3d6b480227b1%2Fw%3A1024%2Fp%3A16x9%2FAP26339463580873.jpg&q=75" alt="Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde."></div><p align="center"><em>Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde.</em></p>
 
 Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde. AP Photo/Andy Wong - Andy Wong
 
@@ -3290,13 +3290,13 @@ Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 4
 
 *2026-12-04 22:30｜娜塔莎*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 04/12/2026 - 23:30
 
 法国巴黎近郊特拉普市一宗涉及种族动机袭击案的死者家属和支持者，星期五举行游行，悼念26岁黑人男子彭戈・博西奥・万吉(Pengo Bossio Wangi)，并呼吁法国社会正视种族主义问题。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5491b0d8-efc1-11f1-b54c-39135063a4e7/w:1024/p:16x9/AFP-20261204-HL-XBOUZAS-3412356-v1-HighRes-FrancePoliticsNationalTributeTerrori.jpg?w=800&ssl=1&quality=75" alt="2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。"></div><p align="center"><em>2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5491b0d8-efc1-11f1-b54c-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261204-HL-XBOUZAS-3412356-v1-HighRes-FrancePoliticsNationalTributeTerrori.jpg&q=75" alt="2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。"></div><p align="center"><em>2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。</em></p>
 
 2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。 © Xose Bouzas / Hans Lucas via AFP
 

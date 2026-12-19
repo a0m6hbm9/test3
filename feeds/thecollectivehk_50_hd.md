@@ -10,50 +10,6 @@
 
 
 ---
-### 凍｜寒冷天氣警告生效　明日之後　預計高地氣溫或近冰點
-
-*2026-12-19 16:41*
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-專業傳承 在地記錄
-
-Search
-
-* 影像 * 2026-12-19 * 4:41 pm * 集誌社記者
-
-分享：
-
-天寒地凍，受強烈冬季季候風影響，今天（19日）一覺醒來，氣温驟降，寒冷天氣警告在 11 時 45 分生效。冷雨下寒風刺骨，下午近四時，氣温 16.8 度，天文台預計，明日 （20日）及後日（21日）早晚寒冷，市區最低氣溫在10、11度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07291-1024x683.jpeg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07376-1024x683.jpeg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07739-1024x683.jpeg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS06860-1024x683.jpeg" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/0N5A5270-1024x683.jpeg" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9501-20261218yik-YIK_9400_3-1-e1797671589360-500x263.jpeg?v=1797671609" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9079-1-e1797498575548-500x263.jpeg?v=1797498581" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_2079-1-e1797495864492-500x263.jpeg?v=1797495875" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/C-2-500x263.png" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
-
-Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責人：結業後不會影響派飯
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
-
-
----
 ### 膳心辦館｜最後營業日　貓店長「臨別喵喵」　負責人：結業後不會影響派飯
 
 *2026-12-17 17:08｜更新：2026-12-17 17:09｜集誌社記者*

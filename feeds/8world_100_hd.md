@@ -54,7 +54,7 @@
 
 
 ---
-### AI生成柔摄政王跳舞视频疯传 警援煽动法令调查
+### AI生成柔摄政王跳舞视频疯传 警援煽动法调查
 
 *2026-12-19 23:50｜8world*
 
@@ -72,17 +72,17 @@
 
 柔佛州摄政王兼王储东姑依斯迈。（图：星报）
 
-网上流传一段疑似利用人工智能（AI）生成的柔佛摄政王东姑依斯迈跳舞的视频。柔佛州警方已接获投报，并援引煽动法令及通讯与多媒体法令展开调查。
+网上流传一段疑似利用人工智能（AI）生成柔佛摄政王东姑依斯迈跳舞的视频。柔佛州警方接获投报，并援引煽动法令及通讯与多媒体法令展开调查。
 
 综合马来西亚《星报》和《东方日报》报道，柔佛州总警长拉哈曼今天（19日）发表文告说，警方昨天早上接获一名46岁男子投报，指Threads平台上一个名为“@mirasskedua”的账号上传有关视频。
 
 初步调查显示，视频相信利用AI技术篡改柔佛摄政王的影像，让身穿正式服装的摄政王做出类似跳舞的动作。
 
-警方认为，有关内容可能贬损柔佛王室的尊严和地位，引发他人仿效或嘲讽王室。
+警方在声明中说，有关内容被视为贬损柔佛王室的尊严和地位，引发他人仿效或嘲讽王室。
 
 虽然原始视频已被删除，但有人将视频重新上传至社交平台X，并累计获得超过80万次观看、1300个点赞及51则留言。
 
-警方也发现，原发布者曾上传另一段视频，显示自己身穿警察制服，与马来西亚首相安华一起跳舞。
+警方也发现，原发布者曾上传另一段视频，片中的他身穿警察制服，与马来西亚首相安华一起跳舞。
 
 拉哈曼指出，由于视频也涉及警察形象，警方正调查有关内容是否违法。
 
@@ -320,6 +320,16 @@ artificial intelligence
 
 *2026-12-19 22:02｜8world*
 
+摘要：美国商务部把全球47个实体列入出口管制名单，包括13家新加坡公司。
+
+美国称这些实体涉及或可能涉及把先进计算产品转供给美方关注的终端用户或用途。
+
+被卷入英伟达晶片风波的超速国际印尼分公司也被列入；其新加坡总部及马来西亚、泰国分公司早前已被管制。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F28%2F2026-09-28_16h44_50.png%3Fitok%3DnjwsgJcR&q=75" alt="示意图。（图：法新社）"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 美国商务部将全球47个实体列入出口管制名单，当中包括13家新加坡公司，以及被卷入晶片巨头英伟达风波的云端计算服务供应商超速国际Megaspeed的印度尼西亚分公司。
@@ -448,15 +458,15 @@ artificial intelligence
 
 
 ---
-### 19岁马国女子疑被骗赴台后失联 陌生人向家属索讨近2.5万元
+### 19岁马国少女赴台失联 据报涉诈骗被警方逮捕
 
 *2026-12-19 21:36｜8world*
 
-摘要：马来西亚19岁华裔女子黄鑫汇6日称赴吉隆坡受训后离家，疑转赴台湾工作，并自15日起失联。
+摘要：马来西亚19岁华裔女子黄鑫汇离家后失联，最新消息称，她疑涉诈骗案已被台湾警方逮捕并扣留。
 
-父亲称，有陌生人指她拿走8万令吉并要求家属赔偿；女儿曾称赴台工作后怀疑涉及诈骗，离开时未带护照。
+她本月6日称赴吉隆坡受训离家，随后透露已到台湾工作；家属自15日起无法联系上她，她也未按承诺，于17日返马。
 
-家属已报警并要求查出境记录，警方要求21日跟进；父亲不排除赴台湾报警寻人。
+有人曾向家属声称她拿走8万令吉要求赔偿；有关被捕消息尚未获台湾警方或其父亲证实。
 
 本摘要由AI辅助生成，仅供参考
 
@@ -466,7 +476,13 @@ artificial intelligence
 
 马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。（图：社交媒体）
 
-马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。有人联系家属，声称被她拿走8万令吉（约2万4888新元），要求家属赔偿。父亲担心女儿可能遭诈骗集团控制，已向警方报案求助。
+马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。有人联系家属，声称被她拿走8万令吉（约2万4888新元），要求家属赔偿。最新消息指，这名女子疑涉及诈骗，已被台湾警方逮捕。
+
+马国媒体《中国报》报道，知情人士周六（19日）傍晚透露，失联女子黄鑫汇目前人身安全，但因涉嫌诈骗案被台湾警方逮捕，目前被扣留在拘留所。
+
+知情人士透露，家属已获悉有关消息，正设法联系台湾警方，以进一步确认她的现况及了解案件详情。
+
+不过，有关消息尚未获得台湾警方及黄鑫汇的父亲黄进华证实。
 
 综合马国媒体《星洲日报》和《东方日报》报道，失联女子黄鑫汇于本月6日告诉家人要到吉隆坡受训，随后离家，但没有交代受训详情。
 
@@ -486,11 +502,9 @@ artificial intelligence
 
 家人也曾再次联系声称女儿拿走8万令吉的人，但对方无法出示相关证据，家属也无法确认对方是否别有所图。
 
-黄进华目前已报警，并要求查询女儿的出境记录，希望尽快确认她是否已离开马国，以及是否身在台湾。
+黄进华早前已报警，并要求查询女儿的出境记录，希望尽快确认她是否已离开马国，以及是否身在台湾。
 
 警方要求家属下周一（21日）再到警局跟进案件。黄进华也不排除亲自前往台湾报警及寻找女儿。
-
-黄进华希望台湾民众协助留意女儿的下落，并透露女儿身高约162公分，身材微胖，且有一颗虎牙。
 
 標籤：失联、求职骗局、马来西亚、台湾
 
@@ -801,44 +815,6 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2Fscreenshot-2026-11-05-163724.png%3Fitok%3DezbklNG4&q=75" alt="圣诞节和元旦假期 兀兰和大士关卡料持续拥堵"></div><p align="center"><em>圣诞节和元旦假期 兀兰和大士关卡料持续拥堵</em></p>
 
 標籤：兀兰关卡、交通拥堵、Immigration and Checkpoint Authority、移民与关卡局、Woodlands checkpoint
-
-
----
-### 樟宜机场第一至三搭客大厦过境区 新设饮料瓶罐回收机
-
-*2026-12-19 15:04｜8world*
-
-摘要：樟宜机场第一、第二和第三搭客大厦的过境区已设饮料瓶罐回收机，方便旅客登机前归还符合条件的饮料容器，取回押金。
-
-工人党盛港集选区议员蔡庆威昨天（18日）在Facebook发文分享这项消息，并打趣说，旅客不必再将饮料瓶罐带出国。
-
-樟宜机场和星耀樟宜目前共设有八台回收机，其中三台位于三个搭客大厦的过境区。一名网民早前分享父亲为取回押金而带着空矿泉水瓶出国旅游的经历，视频浏览量接近9万。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F957892699_3672718976228739_6901960161059391888_n.jpg%3Fitok%3DB0oforrB&q=75" alt="樟宜机场第一、第二和第三搭客大厦的过境区已设有饮料瓶罐回收机。（图：Facebook/Chua Kheng Wee 蔡庆威﻿）"></div>
-
-樟宜机场第一、第二和第三搭客大厦的过境区已设有饮料瓶罐回收机。（图：Facebook/Chua Kheng Wee 蔡庆威﻿）
-
-樟宜机场第一、第二和第三搭客大厦的过境区已设有饮料瓶罐回收机，方便旅客在登机前归还饮料瓶罐，取回押金。
-
-工人党盛港集选区议员蔡庆威昨天（18日）在Facebook发文指出，第一、第二和第三搭客大厦的过境区如今都设有回收机。
-
-他在贴文中还打趣写道：“旅客不必再将饮料瓶罐带出国了"。
-
-根据全国回收机分布位置图，樟宜机场和星耀樟宜目前共设有八台饮料瓶罐回收机，其中三台分别位于第一、第二和第三搭客大厦的过境区内。
-
-有网民上周还在 TikTok 分享一组照片，讲述父亲喝完在机场过境区购买的矿泉水后，因为找不到瓶罐回收机，一家人带瓶出国的经历。
-
-这名网民幽默地记录下矿泉水瓶在这次旅程中相伴的点滴，赢得不少网友点赞，浏览量已接近9万。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_16.14.42.jpeg%3Fitok%3DoaI4jvG9&q=75" alt="网民记录携带空瓶出国的经历。（图：Tiktok/cchloelow）"></div>
-
-网民记录携带空瓶出国的经历。（图：Tiktok/cchloelow）
-
-標籤：新加坡、Singapore、changi 樟宜机场、BCRS
 
 
 ---
@@ -2446,6 +2422,98 @@ English Premier League
 
 
 ---
+### 【微博文化交流之夜2026】李南星、洪慧芳、林湘萍齐获殊荣 孙政：中国也成为我第2个家
+
+*2026-12-19 23:32｜吴淑慧*
+
+摘要：“微博文化交流之夜2026”12月19日在滨海湾金沙举行，汇聚海内外艺人和体育名将，现场星光熠熠。
+
+本地艺人成绩亮眼，李南星、洪慧芳、李国煌、林湘萍、孙政，以及李伟菘、李偲菘兄弟分别摘下7项奖。
+
+洪慧芳分享对表演的热爱，强调演戏是能做一辈子的事业；孙政回顾赴中国发展近3年，称中国已成为他的第2个家。
+
+孙政还与162年历史的老赛桃园潮剧团同台，把潮剧融入《月下煮茶》演出；罗志祥、刘雨昕、尤长靖等也轮番献唱。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+本地艺人扬威“微博文化交流之夜”！洪慧芳获奖感性谈演艺初心，孙政回顾赴中国发展的历程，直言中国已成为他的第2个家，李国煌虽缺席盛会，也获颁“年度杰出喜剧人”殊荣。
+
+继2025年首次登陆新加坡后，“ 微博文化交流之夜 ”今年再度重返狮城，今天（19日） 在滨海湾金沙盛大举行 ，集结罗志祥、刘雨昕、许魏洲、张榕容、何超仪、陈子聪、尤长靖等海内外艺人，中国乒乓球名将邓亚萍也受邀出席， 星光熠熠 。
+
+本地演艺圈今晚收获颇丰！除了洪慧芳、孙政及李国煌，“阿哥”李南星和林湘萍也分别获颁“年度影视杰出成就艺人”及“年度荧屏经典演员”。音乐人李伟菘、李偲菘兄弟则分别凭多年来在华语乐坛的贡献，拿下“年度华语音乐传承制作人”及“年度华语原创音乐标杆制作人”。
+
+获颁“年度影视杰出成就艺人”的李南星，上台领奖时直言感到非常荣幸，也不忘感谢多年来支持自己的观众及粉丝。
+
+“感谢这些年我所拍过的角色，让我有机会走进更多的人生。”
+
+在演艺圈打滚多年的“阿哥”，也表示接下来会继续努力。
+
+同样出道数十年的洪慧芳，演了大半辈子的戏，依然乐在其中！
+
+获颁“年度资深实力女演员”的她，在台上分享自己对演艺事业的热爱：“出道几十年，演过无数的角色。对我来说，演戏是一个可以做一辈子的工作。”
+
+对洪慧芳而言，每个角色背后都有不同的故事，也让她不断体验人生、学习和成长，能够透过戏剧与观众结缘，更是她的一大收获。
+
+她不忘感谢一路上给予她照顾与支持的导演、制作团队、演员伙伴及观众，并表示这份肯定对自己而言是莫大的鼓励。
+
+“我会继续努力，用心地演好每一个角色。”
+
+获颁“年度荧屏经典演员”的林湘萍，视这份肯定为珍贵的荣耀。对她而言，身为演员，最开心的莫过于自己演绎的角色能在观众心中留下印记。
+
+“对演员来说，最开心的就是自己的角色能够被观众记住，成为大家心目中美好的回忆。”
+
+她感性表示这些年来透过不同的角色和作品陪伴大家，自己也累积了许多难忘的回忆。
+
+林湘萍也感谢一路爱护她的观众，直言大家的支持与鼓励，让她更有动力继续努力，并期待未来能带来更多、更好的作品。
+
+获颁“年度影视交流实力演员”的孙政，则有感而发地回顾自己赴中国发展的点滴。
+
+“记得2024年1月，我满怀欢喜地去到中国拍了第1部戏，这一眨眼3年就过去了，中国也成为我第2个家。”
+
+孙政庆幸这几年来参演的作品，让更多人认识到一个来自新加坡、热爱演戏的自己。他也向一路支持自己的粉丝喊话：“演戏这条路是非常漫长的，我也希望能够继续和喜欢我、支持我的人一起一路同行。”
+
+除了以演员身份获奖，孙政今晚还以歌声推广本地传统文化，特别邀请拥有162年历史的老赛桃园潮剧团同台献艺。
+
+3名表演者原来都是新加坡潮州人！他们此次将传统潮剧融入电影《 给阿嬷的情书 》主题曲《月下煮茶》，让流行音乐与传统戏曲碰撞出不一样的火花。孙政也希望借这个舞台，让更多海外朋友认识新加坡的华族文化。
+
+凭BL短剧《回信》走红的“霖嵩CP”刘翰霖与方屿崧，分别拿下“年度新锐青年演员”及“年度新锐突破演员”，两人双双获得肯定。
+
+香港艺人何超仪与老公陈子聪也各有斩获，一个获颁“年度广受瞩目女演员”，一个拿下“年度杰出影视制作人”，何超仪旗下新人演员Iman（二蚊）也获颁“年度潜力影视新人”。
+
+亚太影后张榕容获颁“年度华语银幕魅力演员”，张睿、秦霄贤、罗一舟、雷嘉汭及朱美吉等演员也榜上有名。资深演员王刚及乒乓球名将邓亚萍，则分别获颁“年度经典荧幕文化传承艺术家”及“年度体育传奇人物”。
+
+除了见证众星捧奖，今晚的盛典也不乏音乐看点。
+
+获颁“年度亚洲唱跳实力艺人”的“小猪”罗志祥带来《有点爱》，拿下“年度国际影响力歌手”的刘雨昕则献唱《看着月亮想你》。
+
+两名马来西亚歌手尤长靖及张与辰也各有收获，分别获颁“年度华语唱作歌手”及“年度跨域唱作音乐人”，并带来《是你想成为的大人吗》及“Novara”。
+
+从张睿的《花非花，雾非雾》、井胧的《不删》，到罗一舟的“Rooftop”、秦霄贤的《卿卿》及吕思曈的《勋章》，不同世代的艺人轮番献唱，为这场星光熠熠的文化交流盛会增添音乐色彩。
+
+年度影视杰出成就艺人：李南星 年度资深实力女演员：洪慧芳 年度杰出喜剧人：李国煌 年度荧屏经典演员：林湘萍 年度影视交流实力演员：孙政 年度华语音乐传承制作人：李伟菘 年度华语原创音乐标杆制作人：李偲菘
+
+年度跨域流行艺人：吕晶 年度突破表现力演员：朱美吉 年度新锐青年演员：刘翰霖 年度新锐突破演员：方屿崧 年度华语流行交流艺人：闫睿豪 年度新锐影视演员：雷嘉汭 年度潜力影视新人：Iman（二蚊） 年度国际影坛潜力新人：吕思曈 年度新生代全能艺人：黄朔 年度影视与音乐双栖艺人：张睿 年度全能跨界音乐人：陈凯琳 年度华语银幕魅力演员：张榕容 年度跨域唱作音乐人：张与辰 年度品质歌手：井胧 年度新锐演员：罗一舟 年度亚洲唱跳实力艺人：罗志祥 年度杰出影视制作人：陈子聪 年度广受瞩目女演员：何超仪 年度多元银幕表演者：秦霄贤 年度国际文化交流音乐人：许魏洲 年度青年原创音乐人：张子墨 年度人气舞台新星：童禹坤 年度人气新声歌手：邓佳鑫 年度华语唱作歌手：尤长靖 年度最受瞩目华语出海剧目：音乐剧《风声》 年度国际影响力歌手：刘雨昕 年度经典荧幕文化传承艺术家：王刚 年度体育传奇人物：邓亚萍
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：微博文化交流之夜、Weibo Cultural Communication Night 2026、李国煌、洪慧芳、孙政、林湘萍、李南星、李伟菘、李偲菘
+
+
+---
 ### “微博文化交流之夜”再登狮城！海内外群星闪耀红毯，粉丝尖叫声不断
 
 *2026-12-19 19:32｜吴淑慧*
@@ -2513,68 +2581,6 @@ English Premier League
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：微博文化交流之夜、Weibo Cultural Communication Night 2026
-
-
----
-### 王鹤棣被问最离谱传闻，直球回答惊呆黄子韬、黄晓明！
-
-*2026-12-19 18:41｜vibes by 8world*
-
-摘要：王鹤棣在《宇宙闪烁请注意2》真心话环节，被问及最离谱新闻时，直接拿“做手术”传闻自嘲回应，现场黄子韬、黄晓明和刘耀文都被他的坦率逗到。
-
-这起风波源于9月16日网上流传的伪造聊天记录，影射王鹤棣在上海一家医美机构接受私密部位手术后出事故。
-
-涉事医美机构随后否认王鹤棣曾到院就诊，王鹤棣工作室也完成证据公证并向北京警方报案；涉事网红后来道歉，账号遭禁言。
-
-节目片段播出后迅速登上热搜，王鹤棣再次以公开回应方式辟谣。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-（综合讯）中国男星 王鹤棣 今年9月卷入荒唐谣言，被影射接受阴茎增大手术，因注射玻尿酸导致血管栓塞、组织坏死。当时他曾幽默报平安：“我的哥们儿很好。”今天（19日）播出的中国综艺节目《宇宙闪烁请注意2》中，王鹤棣在真心话游戏环节被问及关于自己最离谱的新闻，没想到他毫不避讳，直接拿这起风波开玩笑，惊呆现场众人！
-
-节目中，身穿亮绿色连帽外套的王鹤棣站在舞台中央，被要求说出关于自己最离谱的一则新闻。他起初略显犹豫，转头反问：“真的要说吗？”随后豁出去直言：“这有什么，说我做手术了！”说完自己也忍不住笑到弯腰拍腿。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_dylan-wang2_0.jpg%3Fitok%3DM8aW2Mq3&q=75"></div>
-
-这番直球回应让现场众人措手不及，黄子韬惊得张大嘴巴，一脸难以置信，黄晓明则瞪大双眼，露出既惊讶又佩服的表情，两人的反应十分爆笑。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_z-tao.jpg%3Fitok%3DrCUxayaf&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_dylan-wang-huang-xiaoming.jpg%3Fitok%3DkMMuBqQP&q=75"></div>
-
-现场随即笑声四起，众人纷纷举起手中的玩具向王鹤棣致意，就连一旁的刘耀文也忍不住直呼“佩服”，显然对他的坦率和敢言甘拜下风。
-
-回顾整起风波，今年9月16日，中国网络疯传伪造的微信聊天记录截图，影射王鹤棣在上海一家医美机构接受私密部位增大手术，结果发生血管栓塞及组织坏死的事故。更有网红恶意制造负面话题，将相关传闻推上热搜。
-
-涉事医美机构随后发声明澄清，证实王鹤棣从未到该机构就诊。王鹤棣工作室也在事发当天完成证据公证，并向北京警方报案追责。涉事网红最终发文道歉，账号也遭禁言。
-
-王鹤棣9月底在风波后首次现身录制节目时，曾以一句 “哥们的哥们儿也好得很”幽默报平安 。
-
-如今，他大方在节目中重提这则荒唐谣言，以自嘲方式再次辟谣。相关片段播出后迅速登上热搜，不少网民大赞他坦荡、有胆识，纷纷留言力挺：“你们都敢大肆造谣，怎么不让人大声辟谣”、“王鹤棣堂堂正正就是敢说”、“被造谣的当然敢大声说啦，我们坦坦荡荡”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_xiao-zhan-zhang-linghe-dylan-wang_01.jpg%3Fitok%3DgOJ3HaqN&q=75" alt="WeTV公布2027年新剧片单 肖战、张凌赫、王鹤棣等人气明星齐登场"></div><p align="center"><em>WeTV公布2027年新剧片单 肖战、张凌赫、王鹤棣等人气明星齐登场</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F30%2F20260930_ent_dylan-wang-1.jpg%3Fitok%3Dsbccp_7i&q=75" alt="王鹤棣爆下体坏死首露面发声！主动报平安：我的哥们儿很好"></div><p align="center"><em>王鹤棣爆下体坏死首露面发声！主动报平安：我的哥们儿很好</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F16%2F20260916_ent_dylan_wang_01.jpg%3Fitok%3D9iH4fUhC&q=75" alt="王鹤棣遭恶意诋毁！造谣者公开道歉，工作室已报警"></div><p align="center"><em>王鹤棣遭恶意诋毁！造谣者公开道歉，工作室已报警</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F11%2F20260211_ls_dylan-wang-1.jpg%3Fitok%3D1LmWpJwQ&q=75" alt="王鹤棣把D.DESIRABLE海外首站献给了新加坡"></div><p align="center"><em>王鹤棣把D.DESIRABLE海外首站献给了新加坡</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：王鹤棣、Dylan Wang、黄晓明、黄子韬
 
 
 ---
@@ -2900,83 +2906,53 @@ The Story of Studio Ghibli 日期： 12月18日 - 2027年7月4日 时间： 11am
 
 
 ---
-### 【微博文化交流之夜2026】李南星、洪慧芳、林湘萍齐获殊荣 孙政：中国也成为我第2个家
+### 王鹤棣被问最离谱传闻，直球回答惊呆黄子韬、黄晓明！
 
-*2026-12-19 23:32｜吴淑慧*
+*2026-12-19 18:41｜vibes by 8world*
 
-摘要：“微博文化交流之夜2026”12月19日在滨海湾金沙举行，汇聚海内外艺人和体育名将，现场星光熠熠。
+摘要：王鹤棣在《宇宙闪烁请注意2》真心话环节，被问及最离谱新闻时，直接拿“做手术”传闻自嘲回应，现场黄子韬、黄晓明和刘耀文都被他的坦率逗到。
 
-本地艺人成绩亮眼，李南星、洪慧芳、李国煌、林湘萍、孙政，以及李伟菘、李偲菘兄弟分别摘下7项奖。
+这起风波源于9月16日网上流传的伪造聊天记录，影射王鹤棣在上海一家医美机构接受私密部位手术后出事故。
 
-洪慧芳分享对表演的热爱，强调演戏是能做一辈子的事业；孙政回顾赴中国发展近3年，称中国已成为他的第2个家。
+涉事医美机构随后否认王鹤棣曾到院就诊，王鹤棣工作室也完成证据公证并向北京警方报案；涉事网红后来道歉，账号遭禁言。
 
-孙政还与162年历史的老赛桃园潮剧团同台，把潮剧融入《月下煮茶》演出；罗志祥、刘雨昕、尤长靖等也轮番献唱。
+节目片段播出后迅速登上热搜，王鹤棣再次以公开回应方式辟谣。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_dylan-wang.jpg%3Fitok%3DlKuDfHs3&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_weibo-gala-night-2.jpeg%3Fitok%3DAKfXrDBI&q=75" alt="（摄影：李俊磊、吴淑慧）"></div><p align="center"><em>（摄影：李俊磊、吴淑慧）</em></p>
+（综合讯）中国男星 王鹤棣 今年9月卷入荒唐谣言，被影射接受阴茎增大手术，因注射玻尿酸导致血管栓塞、组织坏死。当时他曾幽默报平安：“我的哥们儿很好。”今天（19日）播出的中国综艺节目《宇宙闪烁请注意2》中，王鹤棣在真心话游戏环节被问及关于自己最离谱的新闻，没想到他毫不避讳，直接拿这起风波开玩笑，惊呆现场众人！
 
-本地艺人扬威“微博文化交流之夜”！洪慧芳获奖感性谈演艺初心，孙政回顾赴中国发展的历程，直言中国已成为他的第2个家，李国煌虽缺席盛会，也获颁“年度杰出喜剧人”殊荣。
+节目中，身穿亮绿色连帽外套的王鹤棣站在舞台中央，被要求说出关于自己最离谱的一则新闻。他起初略显犹豫，转头反问：“真的要说吗？”随后豁出去直言：“这有什么，说我做手术了！”说完自己也忍不住笑到弯腰拍腿。
 
-继2025年首次登陆新加坡后，“ 微博文化交流之夜 ”今年再度重返狮城，今天（19日） 在滨海湾金沙盛大举行 ，集结罗志祥、刘雨昕、许魏洲、张榕容、何超仪、陈子聪、尤长靖等海内外艺人，中国乒乓球名将邓亚萍也受邀出席， 星光熠熠 。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_dylan-wang2_0.jpg%3Fitok%3DM8aW2Mq3&q=75"></div>
 
-本地演艺圈今晚收获颇丰！除了洪慧芳、孙政及李国煌，“阿哥”李南星和林湘萍也分别获颁“年度影视杰出成就艺人”及“年度荧屏经典演员”。音乐人李伟菘、李偲菘兄弟则分别凭多年来在华语乐坛的贡献，拿下“年度华语音乐传承制作人”及“年度华语原创音乐标杆制作人”。
+这番直球回应让现场众人措手不及，黄子韬惊得张大嘴巴，一脸难以置信，黄晓明则瞪大双眼，露出既惊讶又佩服的表情，两人的反应十分爆笑。
 
-获颁“年度影视杰出成就艺人”的李南星，上台领奖时直言感到非常荣幸，也不忘感谢多年来支持自己的观众及粉丝。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_z-tao.jpg%3Fitok%3DrCUxayaf&q=75"></div>
 
-“感谢这些年我所拍过的角色，让我有机会走进更多的人生。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_dylan-wang-huang-xiaoming.jpg%3Fitok%3DkMMuBqQP&q=75"></div>
 
-在演艺圈打滚多年的“阿哥”，也表示接下来会继续努力。
+现场随即笑声四起，众人纷纷举起手中的玩具向王鹤棣致意，就连一旁的刘耀文也忍不住直呼“佩服”，显然对他的坦率和敢言甘拜下风。
 
-同样出道数十年的洪慧芳，演了大半辈子的戏，依然乐在其中！
+回顾整起风波，今年9月16日，中国网络疯传伪造的微信聊天记录截图，影射王鹤棣在上海一家医美机构接受私密部位增大手术，结果发生血管栓塞及组织坏死的事故。更有网红恶意制造负面话题，将相关传闻推上热搜。
 
-获颁“年度资深实力女演员”的她，在台上分享自己对演艺事业的热爱：“出道几十年，演过无数的角色。对我来说，演戏是一个可以做一辈子的工作。”
+涉事医美机构随后发声明澄清，证实王鹤棣从未到该机构就诊。王鹤棣工作室也在事发当天完成证据公证，并向北京警方报案追责。涉事网红最终发文道歉，账号也遭禁言。
 
-对洪慧芳而言，每个角色背后都有不同的故事，也让她不断体验人生、学习和成长，能够透过戏剧与观众结缘，更是她的一大收获。
+王鹤棣9月底在风波后首次现身录制节目时，曾以一句 “哥们的哥们儿也好得很”幽默报平安 。
 
-她不忘感谢一路上给予她照顾与支持的导演、制作团队、演员伙伴及观众，并表示这份肯定对自己而言是莫大的鼓励。
+如今，他大方在节目中重提这则荒唐谣言，以自嘲方式再次辟谣。相关片段播出后迅速登上热搜，不少网民大赞他坦荡、有胆识，纷纷留言力挺：“你们都敢大肆造谣，怎么不让人大声辟谣”、“王鹤棣堂堂正正就是敢说”、“被造谣的当然敢大声说啦，我们坦坦荡荡”。
 
-“我会继续努力，用心地演好每一个角色。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_xiao-zhan-zhang-linghe-dylan-wang_01.jpg%3Fitok%3DgOJ3HaqN&q=75" alt="WeTV公布2027年新剧片单 肖战、张凌赫、王鹤棣等人气明星齐登场"></div><p align="center"><em>WeTV公布2027年新剧片单 肖战、张凌赫、王鹤棣等人气明星齐登场</em></p>
 
-获颁“年度荧屏经典演员”的林湘萍，视这份肯定为珍贵的荣耀。对她而言，身为演员，最开心的莫过于自己演绎的角色能在观众心中留下印记。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F30%2F20260930_ent_dylan-wang-1.jpg%3Fitok%3Dsbccp_7i&q=75" alt="王鹤棣爆下体坏死首露面发声！主动报平安：我的哥们儿很好"></div><p align="center"><em>王鹤棣爆下体坏死首露面发声！主动报平安：我的哥们儿很好</em></p>
 
-“对演员来说，最开心的就是自己的角色能够被观众记住，成为大家心目中美好的回忆。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F16%2F20260916_ent_dylan_wang_01.jpg%3Fitok%3D9iH4fUhC&q=75" alt="王鹤棣遭恶意诋毁！造谣者公开道歉，工作室已报警"></div><p align="center"><em>王鹤棣遭恶意诋毁！造谣者公开道歉，工作室已报警</em></p>
 
-她感性表示这些年来透过不同的角色和作品陪伴大家，自己也累积了许多难忘的回忆。
-
-林湘萍也感谢一路爱护她的观众，直言大家的支持与鼓励，让她更有动力继续努力，并期待未来能带来更多、更好的作品。
-
-获颁“年度影视交流实力演员”的孙政，则有感而发地回顾自己赴中国发展的点滴。
-
-“记得2024年1月，我满怀欢喜地去到中国拍了第1部戏，这一眨眼3年就过去了，中国也成为我第2个家。”
-
-孙政庆幸这几年来参演的作品，让更多人认识到一个来自新加坡、热爱演戏的自己。他也向一路支持自己的粉丝喊话：“演戏这条路是非常漫长的，我也希望能够继续和喜欢我、支持我的人一起一路同行。”
-
-除了以演员身份获奖，孙政今晚还以歌声推广本地传统文化，特别邀请拥有162年历史的老赛桃园潮剧团同台献艺。
-
-3名表演者原来都是新加坡潮州人！他们此次将传统潮剧融入电影《 给阿嬷的情书 》主题曲《月下煮茶》，让流行音乐与传统戏曲碰撞出不一样的火花。孙政也希望借这个舞台，让更多海外朋友认识新加坡的华族文化。
-
-凭BL短剧《回信》走红的“霖嵩CP”刘翰霖与方屿崧，分别拿下“年度新锐青年演员”及“年度新锐突破演员”，两人双双获得肯定。
-
-香港艺人何超仪与老公陈子聪也各有斩获，一个获颁“年度广受瞩目女演员”，一个拿下“年度杰出影视制作人”，何超仪旗下新人演员Iman（二蚊）也获颁“年度潜力影视新人”。
-
-亚太影后张榕容获颁“年度华语银幕魅力演员”，张睿、秦霄贤、罗一舟、雷嘉汭及朱美吉等演员也榜上有名。资深演员王刚及乒乓球名将邓亚萍，则分别获颁“年度经典荧幕文化传承艺术家”及“年度体育传奇人物”。
-
-除了见证众星捧奖，今晚的盛典也不乏音乐看点。
-
-获颁“年度亚洲唱跳实力艺人”的“小猪”罗志祥带来《有点爱》，拿下“年度国际影响力歌手”的刘雨昕则献唱《看着月亮想你》。
-
-两名马来西亚歌手尤长靖及张与辰也各有收获，分别获颁“年度华语唱作歌手”及“年度跨域唱作音乐人”，并带来《是你想成为的大人吗》及“Novara”。
-
-从张睿的《花非花，雾非雾》、井胧的《不删》，到罗一舟的“Rooftop”、秦霄贤的《卿卿》及吕思曈的《勋章》，不同世代的艺人轮番献唱，为这场星光熠熠的文化交流盛会增添音乐色彩。
-
-年度影视杰出成就艺人：李南星 年度资深实力女演员：洪慧芳 年度杰出喜剧人：李国煌 年度荧屏经典演员：林湘萍 年度影视交流实力演员：孙政 年度华语音乐传承制作人：李伟菘 年度华语原创音乐标杆制作人：李偲菘
-
-年度跨域流行艺人：吕晶 年度突破表现力演员：朱美吉 年度新锐青年演员：刘翰霖 年度新锐突破演员：方屿崧 年度华语流行交流艺人：闫睿豪 年度新锐影视演员：雷嘉汭 年度潜力影视新人：Iman（二蚊） 年度国际影坛潜力新人：吕思曈 年度新生代全能艺人：黄朔 年度影视与音乐双栖艺人：张睿 年度全能跨界音乐人：陈凯琳 年度华语银幕魅力演员：张榕容 年度跨域唱作音乐人：张与辰 年度品质歌手：井胧 年度新锐演员：罗一舟 年度亚洲唱跳实力艺人：罗志祥 年度杰出影视制作人：陈子聪 年度广受瞩目女演员：何超仪 年度多元银幕表演者：秦霄贤 年度国际文化交流音乐人：许魏洲 年度青年原创音乐人：张子墨 年度人气舞台新星：童禹坤 年度人气新声歌手：邓佳鑫 年度华语唱作歌手：尤长靖 年度最受瞩目华语出海剧目：音乐剧《风声》 年度国际影响力歌手：刘雨昕 年度经典荧幕文化传承艺术家：王刚 年度体育传奇人物：邓亚萍
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F11%2F20260211_ls_dylan-wang-1.jpg%3Fitok%3D1LmWpJwQ&q=75" alt="王鹤棣把D.DESIRABLE海外首站献给了新加坡"></div><p align="center"><em>王鹤棣把D.DESIRABLE海外首站献给了新加坡</em></p>
 
 ---
 
@@ -2990,7 +2966,7 @@ The Story of Studio Ghibli 日期： 12月18日 - 2027年7月4日 时间： 11am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：微博文化交流之夜、Weibo Cultural Communication Night 2026、李国煌、洪慧芳、孙政、林湘萍、李南星、李伟菘、李偲菘
+標籤：王鹤棣、Dylan Wang、黄晓明、黄子韬
 
 
 ---
@@ -4076,9 +4052,9 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 ---
 
-“微博文化交流之夜”再登狮城！海内外群星闪耀红毯，粉丝尖叫声不断
+【微博文化交流之夜2026】李南星、洪慧芳、林湘萍齐获殊荣 孙政：中国也成为我第2个家
 
-王鹤棣被问最离谱传闻，直球回答惊呆黄子韬、黄晓明！
+“微博文化交流之夜”再登狮城！海内外群星闪耀红毯，粉丝尖叫声不断
 
 刘德华红馆开唱甜蜜放闪！台下与朱丽蒨十指紧扣、台上曝光油画风婚照
 
@@ -4327,3 +4303,69 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：海南会馆、新加坡海南会馆、Singapore Hainan Hwee Kuan
+
+
+---
+### 新加坡缆车2027年3月变Hogwarts “Harry Potter”主题车厢、打卡装置一路玩到2028
+
+*2026-12-18 10:21｜吴淑慧*
+
+摘要：新加坡缆车宣布，2027年3月1日起推出“Singapore Cable Car x Harry Potter: Celebrate Hogwarts”主题企划，把魔法体验带到花柏山，活动持续至2028年1月。
+
+花柏山线车厢将换上Hogwarts四大学院配色，乘客可在高空欣赏港景；山顶也会设置“Harry Potter”拍照装置，营造沉浸式主题氛围。
+
+新加坡缆车礼品店将售卖“Harry Potter”相关商品。票价方面，花柏山线往返成人$33、4至12岁儿童$22，3岁以下免费。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_1.jpg%3Fitok%3DJLStNkLA&q=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_2.jpg%3Fitok%3DfbnPd4JL&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_3.jpg%3Fitok%3DKEv2Hm0x&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_4.jpg%3Fitok%3DB-FBRxF2&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_5.jpg%3Fitok%3D5wJkA-4k&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_6.jpg%3Fitok%3DPiV2yiJn&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_7.jpg%3Fitok%3D5sOTfhUS&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_8.jpg%3Fitok%3Dxjz_fVkx&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_9.jpg%3Fitok%3DJPWIr_W3&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_10.jpg%3Fitok%3DMVtcvAWQ&q=75"></div>
+
+麻瓜们，注意啦！新加坡缆车（Singapore Cable Car）宣布，从2027年3月1日起推出“Singapore Cable Car x Harry Potter: Celebrate Hogwarts”主题企划，把Hogwarts的魔法世界带上花柏山和缆车，活动一路持续到2028年1月。
+
+这次企划最吸睛的，是新加坡缆车花柏山线（Mount Faber Line）的车厢将换上Hogwarts四个学院的颜色，Gryffindor、Slytherin、Hufflepuff和Ravenclaw，让乘客在海拔100m的高空，一边看新加坡港景，一边感受魔法氛围。
+
+除了主题车厢，花柏山山顶从大厅到登车处还会设置一系列“Harry Potter”主题拍照装置，新加坡缆车礼品店也会售卖“Harry Potter”相关商品，让你把这段魔法旅程带回家。更多细节会在临近开幕时公布。
+
+票价方面，花柏山线往返成人$33、4至12岁儿童$22，3岁以下免费。活动从2027年3月1日持续到2028年1月，横跨近1年，你可以慢慢安排朝圣时间。
+
+花柏山 Leisure 集团旗下还有SkyHelix Sentosa、圣淘沙岛巴士游、Arbora @ Mount Faber Peak、Dusk @ Mount Faber Peak等设施，配合这次“Harry Potter”主题，从山顶到缆车都能沉浸在魔法氛围里。2027年3月，记得穿上学院袍，去花柏山搭一趟开往Hogwarts的缆车吧。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F20%2F20251121_ls_mountfaber_pokemon.jpg%3Fitok%3DGCI1uyJt&q=75" alt="Pokémon空降新加坡缆车，let's catch them all！"></div><p align="center"><em>Pokémon空降新加坡缆车，let's catch them all！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F28%2F20250728_ls_cable-car-sky-dining-5.jpg%3Fitok%3Dn75KzkSJ&q=75" alt="高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴"></div><p align="center"><em>高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：新加坡缆车、singapore cable car、Harry Potter

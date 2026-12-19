@@ -1,8 +1,8 @@
 ### Romania accuses Russia of attacking three cargo ships in Nato country's waters
 
-*2026-12-19 15:05*
+*2026-12-19 16:20*
 
-Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.
+Concern has been growing across Europe over Russian moves against countries backing Ukraine.
 
 
 ---
@@ -16,7 +16,7 @@ The university says it has investigated Labour peer Lord Chris Smith over "inapp
 ---
 ### Glasgow carnival ride accident 'was like watching a car crash'
 
-*2026-12-19 12:59*
+*2026-12-19 16:21*
 
 A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.
 
@@ -86,11 +86,11 @@ Hong Kong activist Joshua Wong’s letters to friends have become a way to hold 
 
 
 ---
-### Married at First Sight UK cast members urge Ofcom to investigate show
+### Ukraine says it has identified suspect in Kyiv car bomb that killed senior general
 
-*2026-12-19 00:27*
+*2026-12-19 15:59*
 
-The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
+Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.
 
 
 ---
@@ -110,6 +110,14 @@ The Freedom of Information disclosure follows a row over similar flights by Scot
 
 
 ---
+### West End star 'unnerved' after hotel staff entered room
+
+*2026-12-19 13:45*
+
+Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.
+
+
+---
 ### Sydney to host William's environmental Earthshot Prize in 2027
 
 *2026-12-19 13:01*
@@ -120,17 +128,9 @@ The Prince of Wales says the region "is on the frontline of so many of the chall
 ---
 ### Three dead in Londonderry house fire
 
-*2026-12-19 13:30*
+*2026-12-19 16:46*
 
 Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
-
-
----
-### Sunshine and rain for UK this weekend as Storm Diane batters western Europe
-
-*2026-12-19 09:38*
-
-It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.
 
 
 ---

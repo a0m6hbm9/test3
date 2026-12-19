@@ -724,11 +724,47 @@ CERNET介绍：“服务覆盖学术检索、开源软件、技术社区、人�
 
 
 ---
+### AI深伪假扮安全局行骗 乌克兰崛起为欧洲最大电诈之都
+
+*2026-12-20 00:08｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F28ce119cf5fc59e9be459413575919f80e32bfd32ddc12e3c667b70c47d0ff03%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="乌克兰扎波罗热一栋公寓星期六（12月19日）凌晨遭俄罗斯无人机击中爆炸起火，消防员赶到现场灌救。俄乌之间的长期战事导致经济低迷，诈骗中心提供的高薪诱使年轻人投身赚快钱。 （路透社）"></div><p align="center"><em>乌克兰扎波罗热一栋公寓星期六（12月19日）凌晨遭俄罗斯无人机击中爆炸起火，消防员赶到现场灌救。俄乌之间的长期战事导致经济低迷，诈骗中心提供的高薪诱使年轻人投身赚快钱。 （路透社）</em></p>
+
+（基辅讯） 乌克兰 过去10年崛起为欧洲最大的电信诈骗之都。
+
+这条已令全球受害者损失至少数千亿美元的黑色产业链，不仅借助 人工智能 （AI） 与深伪技术不断升级，幕后“保护伞”更直通权力高层。基辅扫荡不力，不仅令其与欧洲盟友的关系复杂化，也让基辅加入欧盟的雄心蒙上阴影。
+
+美国有线电视新闻网（CNN）报道，尽管乌克兰国会今年9月将参与诈骗中心工作的最高刑罚提高至监禁10年，执法部门过去一年也捣毁340多个诈骗中心，但在战时经济低迷时期，高薪诱惑仍吸引大批年轻人入行。
+
+全球反诈骗联盟调查显示，去年四分之三欧洲人曾遭遇诈骗，全球损失估计高达4420亿美元（约5760亿新元）。俄联邦储蓄银行去年也估计，乌克兰诈骗中心单是打往俄罗斯的电话，每天就多达800万通，每天有5万至7万名俄罗斯人受骗。
+
+前诈骗中心主管赫尔曼透露，电诈行业分工严密，由底层“冷呼员”筛选目标，再交由资深“收单员”诱骗汇款。团伙从暗网购买个资，利用人工智能锁定年长者、赌徒或多重借贷者等群体，并改号伪装成银行、税务局或安全部门来电。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81e4220eb09e9a4f3200ff50eda47b28b7f150a93c9dd9d1890fff33a7615dc5&q=75" alt="消息：俄罗斯就乌克兰战场用核问题展开民调"></div><p align="center"><em>消息：俄罗斯就乌克兰战场用核问题展开民调</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd76731e7231c85fcbbd61e762c955c435843cf769c0a76ccd2f409655bf3dd6&q=75" alt="欧盟与乌克兰启动所有领域入盟谈判 强调法治改革是关键"></div><p align="center"><em>欧盟与乌克兰启动所有领域入盟谈判 强调法治改革是关键</em></p>
+
+语音克隆与深伪（deepfake）更成行骗利器。俄罗斯音乐人扎布卢多夫斯基便因接到酷似50年老友声音的语音求助，被骗走数千美元。赫尔曼披露，他管理的中心甚至搭建仿造俄联邦安全局（FSB）的摄影棚，挂上普京肖像、穿上制服并套上深伪面具，通过视频恐吓受害者。
+
+乌克兰当局指出，多数诈骗员工为10多岁至20多岁年轻人，不乏未成年人。中心开出每月3万至4万格里夫纳（约860至1150新元）的高额底薪，并附赠手机与旅游奖励。
+
+一群从基辅转移至敖德萨的青少年诈骗分子向记者炫耀，团队单条电话线最高曾进账1亿4000万卢布（约219万新元），10人一周约骗500万卢布。
+
+招募者甚至将行骗包装为“影子经济战线”，宣称骗取俄罗斯人钱财是抗俄的一部分。随着俄罗斯民众收入减少及富豪外流，团伙已转向欧洲其他国家，甚至招募外籍人员与语言教师行骗。欧盟刑事司法合作署（Eurojust）指出，诈骗案已占该署工作量的三分之一以上。
+
+捷克网络犯罪调查员布莱哈指出，战争与根深蒂固的贪腐使乌克兰打击电诈举步维艰。今年秋季，乌克兰反贪机构起诉多名安全部门、警方及总检察长办公室高官，指他们受贿包庇诈骗中心。
+
+一名前诈骗中心主管直言，每家中心的月保护费已从早年2000美元飙升至2万1000美元，由警方、乌克兰安全局和检察官平分。一名在职员工更称，即便特种部队突击搜查，经理往往在律师交涉并付钱后，中心便能继续运作。
+
+標籤：乌克兰、俄乌战争、诈骗、诈骗集团、电信诈骗案
+
+
+---
 ### 西班牙国营铁路公司遭网攻 客户个资外泄
 
 *2026-12-19 23:56｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/894837c4d37cb48d762a9c6e5d1bc490e54a69e8d06ea7789aeeb19079fef29d?w=800&ssl=1&quality=75" alt="图为2019年9月5日在马德里普林西比皮奥火车站拍摄的西班牙国营铁路公司（Renfe）列车。 （法新社档案照片）"></div><p align="center"><em>图为2019年9月5日在马德里普林西比皮奥火车站拍摄的西班牙国营铁路公司（Renfe）列车。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F894837c4d37cb48d762a9c6e5d1bc490e54a69e8d06ea7789aeeb19079fef29d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为2019年9月5日在马德里普林西比皮奥火车站拍摄的西班牙国营铁路公司（Renfe）列车。 （法新社档案照片）"></div><p align="center"><em>图为2019年9月5日在马德里普林西比皮奥火车站拍摄的西班牙国营铁路公司（Renfe）列车。 （法新社档案照片）</em></p>
 
 西班牙 国营铁路公司（Renfe）遭到网络攻击，导致客户个人资料外泄。
 
@@ -872,7 +908,7 @@ Renfe在一份声明中说，网络入侵者获取了客户的电子邮件地址
 
 *2026-12-19 22:15｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/485da47acc359ddde43e2056f6261c40a63c4b0d828c6707ebf620eee97a46bf?w=800&ssl=1&quality=75" alt="12月19日，在加沙地带中部的马加齐难民营，一名男子在以军袭击后，查看一家民房的受损情况。 （法新社）"></div><p align="center"><em>12月19日，在加沙地带中部的马加齐难民营，一名男子在以军袭击后，查看一家民房的受损情况。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F485da47acc359ddde43e2056f6261c40a63c4b0d828c6707ebf620eee97a46bf%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月19日，在加沙地带中部的马加齐难民营，一名男子在以军袭击后，查看一家民房的受损情况。 （法新社）"></div><p align="center"><em>12月19日，在加沙地带中部的马加齐难民营，一名男子在以军袭击后，查看一家民房的受损情况。 （法新社）</em></p>
 
 以色列新任总理 艾森科特 声称以军将在加沙地带停留很长一段时间后，哈马斯一名高级官员指责他公然无视加沙停火协议。
 
@@ -886,7 +922,7 @@ Renfe在一份声明中说，网络入侵者获取了客户的电子邮件地址
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf7a4483011e55d03c519cb9b8306640282eb0d0d0c445b492cd3a9a2653e3ba&q=75" alt="以军空袭炸死孕妇 加沙医生紧急剖腹救出婴儿"></div><p align="center"><em>以军空袭炸死孕妇 加沙医生紧急剖腹救出婴儿</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/31b3d457fa29823ffc729f5904677de819885399b4305d7590bdfbe9fed9c85b?w=800&ssl=1&quality=75" alt="多国祝贺艾森科特出任以色列总理 盼推动加沙和平"></div><p align="center"><em>多国祝贺艾森科特出任以色列总理 盼推动加沙和平</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F31b3d457fa29823ffc729f5904677de819885399b4305d7590bdfbe9fed9c85b&q=75" alt="多国祝贺艾森科特出任以色列总理 盼推动加沙和平"></div><p align="center"><em>多国祝贺艾森科特出任以色列总理 盼推动加沙和平</em></p>
 
 以军星期六称，在加沙中部“打击了一名哈马斯恐怖分子”。当地民防局和一家医院则说，以军打死至少五人，其中包括同一家庭的三名成员。
 
@@ -906,7 +942,7 @@ Renfe在一份声明中说，网络入侵者获取了客户的电子邮件地址
 
 *2026-12-19 21:50｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d59a27e08501b3abb61f7d603902424bca82ce8ceac003e01c58a990178e0fb7?w=800&ssl=1&quality=75" alt="图为12月17日，柏林市政厅外的圣诞市集游客云集。 （法新社）"></div><p align="center"><em>图为12月17日，柏林市政厅外的圣诞市集游客云集。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd59a27e08501b3abb61f7d603902424bca82ce8ceac003e01c58a990178e0fb7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为12月17日，柏林市政厅外的圣诞市集游客云集。 （法新社）"></div><p align="center"><em>图为12月17日，柏林市政厅外的圣诞市集游客云集。 （法新社）</em></p>
 
 德国 柏林圣诞市集遭遇恐怖袭击10周年之际，德国总理 默茨 向这起事件中的13名遇难者致哀，并誓言将竭尽全力确保圣诞市集的安全。
 
@@ -934,7 +970,7 @@ Renfe在一份声明中说，网络入侵者获取了客户的电子邮件地址
 
 *2026-12-19 21:28｜姜贵瑛*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a29d89e26807231ef76f831c9ed61cb894935bf3742bd7f09dd4777bbc68c932?w=800&ssl=1&quality=75" alt="美国总统特朗普（左五）星期五（12月18日）在佛罗里达州海湖庄园会见到访的韩国总统李在明（左四）。特朗普说，他预计明年某个时候将与朝鲜领导人金正恩会面。 （法新社）"></div><p align="center"><em>美国总统特朗普（左五）星期五（12月18日）在佛罗里达州海湖庄园会见到访的韩国总统李在明（左四）。特朗普说，他预计明年某个时候将与朝鲜领导人金正恩会面。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa29d89e26807231ef76f831c9ed61cb894935bf3742bd7f09dd4777bbc68c932%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普（左五）星期五（12月18日）在佛罗里达州海湖庄园会见到访的韩国总统李在明（左四）。特朗普说，他预计明年某个时候将与朝鲜领导人金正恩会面。 （法新社）"></div><p align="center"><em>美国总统特朗普（左五）星期五（12月18日）在佛罗里达州海湖庄园会见到访的韩国总统李在明（左四）。特朗普说，他预计明年某个时候将与朝鲜领导人金正恩会面。 （法新社）</em></p>
 
 美国总统 特朗普 与韩国总统 李在明 举行第四次峰会，首次将贸易逆差与驻韩美军问题挂钩，直言若无法解决贸易失衡问题，美国可能从韩国撤军。分析认为，特朗普意在以撤军为谈判筹码，迫使韩国在经贸和防务领域作出更多让步。
 
@@ -946,9 +982,9 @@ Renfe在一份声明中说，网络入侵者获取了客户的电子邮件地址
 
 他声称，美国免费为韩国提供4万5000名美军。实际上，驻韩美军规模约为2万8500人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff7ee9a07a7c4471f7ae1eef64c5ad531a2370b38a9243108c1432b839d1ea31f&q=1" alt="特朗普：明年或与朝鲜领导人金正恩会晤"></div><p align="center"><em>特朗普：明年或与朝鲜领导人金正恩会晤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff7ee9a07a7c4471f7ae1eef64c5ad531a2370b38a9243108c1432b839d1ea31f&q=75" alt="特朗普：明年或与朝鲜领导人金正恩会晤"></div><p align="center"><em>特朗普：明年或与朝鲜领导人金正恩会晤</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b5063e962ed6025a1a9aca80f5dc3822cc679cae5ae1804fe632975fe87d1519?w=800&ssl=1&quality=75" alt="李在明星期五会特朗普 料聚焦核潜艇与对美投资"></div><p align="center"><em>李在明星期五会特朗普 料聚焦核潜艇与对美投资</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5063e962ed6025a1a9aca80f5dc3822cc679cae5ae1804fe632975fe87d1519&q=75" alt="李在明星期五会特朗普 料聚焦核潜艇与对美投资"></div><p align="center"><em>李在明星期五会特朗普 料聚焦核潜艇与对美投资</em></p>
 
 李在明委婉回应说，各国都应自行承担保卫国家的责任，韩国正持续增加国防预算，已将国防开支占国内生产总值（GDP）3.5%设为长期目标。
 
@@ -1028,53 +1064,15 @@ Renfe在一份声明中说，网络入侵者获取了客户的电子邮件地址
 
 裁决周五出炉后，进口商代表律师发表联合声明说，这项具里程碑意义的裁决“为数以万计的进口商扫清障碍，让他们无须承担提起诉讼的费用、行政负担及法院诉讼压力”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff514813eed2b37b4a66d8fcb7e3274f1c1c7e70b4d8b5d1edc1e2656c882eb16&q=1" alt="美国拟对新加征关税 工人党：强烈反对“毫无理据”的提议"></div><p align="center"><em>美国拟对新加征关税 工人党：强烈反对“毫无理据”的提议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff514813eed2b37b4a66d8fcb7e3274f1c1c7e70b4d8b5d1edc1e2656c882eb16&q=75" alt="美国拟对新加征关税 工人党：强烈反对“毫无理据”的提议"></div><p align="center"><em>美国拟对新加征关税 工人党：强烈反对“毫无理据”的提议</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e33f6f900aa986e2a083bff2d651501a8c787351380576f929f513913dacc8f&q=1" alt="美国进口商起诉特朗普政府 讨要据关税政策征收的300多亿税款"></div><p align="center"><em>美国进口商起诉特朗普政府 讨要据关税政策征收的300多亿税款</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e33f6f900aa986e2a083bff2d651501a8c787351380576f929f513913dacc8f&q=75" alt="美国进口商起诉特朗普政府 讨要据关税政策征收的300多亿税款"></div><p align="center"><em>美国进口商起诉特朗普政府 讨要据关税政策征收的300多亿税款</em></p>
 
 不过，根据美国政府周五提交的法庭文件，当局正考虑对伊顿此前的裁决提出上诉。该裁决允许未单独兴讼的进口商申请退款。伊顿则表明，即便政府上诉，他也不打算推迟落实扩大退款机制的命令。
 
 美国海关官员披露，截至11月24日，当局已退款1380亿美元。由于款项包含利息，这意味着政府最终须偿付的总额，预计将超过最高法院作出裁决前所征收的1660亿美元非法税款。
 
 標籤：关税、美国政府、最高法院
-
-
----
-### 美参院外委会准主席：将彻查特朗普如何将美国卷入伊朗战争
-
-*2026-12-19 20:31｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/26a52f81be412d9949d48db8ef6441a61e8c27534065d7ab51cb818f3060088c?w=800&ssl=1&quality=75" alt="图为12月1日，美国特拉华州民主党参议员昆斯抵达华盛顿国会山，出席民主党党团领导层选举。 （法新社档案照片）"></div><p align="center"><em>图为12月1日，美国特拉华州民主党参议员昆斯抵达华盛顿国会山，出席民主党党团领导层选举。 （法新社档案照片）</em></p>
-
-即将出任美国参议院外交关系委员会主席的民主党参议员昆斯（Chris Coons）说，他上任后的首批行动之一，就是严厉彻查总统 特朗普 如何将国家卷入了与伊朗的战争中。
-
-这位特拉华州参议员上个月以较大优势成功连任。他星期五（12月18日）接受路透社采访时说，在竞选期间，他交谈过的每一个家庭都提到了汽油和食品杂货价格上涨的问题，并将此归咎于战争以及特朗普政府的关税政策。
-
-昆斯在描述他对委员会的早期规划时说，他预计将就美国和以色列于今年2月28日发动的对伊朗战争的起因举行听证会。
-
-他将这场冲突视为特朗普政府未能与长期合作伙伴协作的一个例子。他问道：“一场彻底打破海湾地区战略平衡、以至于数百万美国人经常抱怨的战争，我们的北约盟友和海湾伙伴怎么会完全没有得到咨询或告知？”
-
-昆斯说：“那么，他（特朗普）是如何犯下如此大错的？在我看来，这是一个合理的调查课题。谁在向他提供建议方面发挥了作用，我们又该如何摆脱这场战争？”
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4a66964486756ed4b950287df0862ef44c7188a791e17cfd9eadc60609380185?w=800&ssl=1&quality=70" alt="美国参议院否决限制特朗普对伊朗战争权力决议"></div><p align="center"><em>美国参议院否决限制特朗普对伊朗战争权力决议</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fb6f2fb1829ba4609aa858f0dc5a12d689119a9ea3f18bc9dd842ed0ce75a62e?w=800&ssl=1&quality=75" alt="美指挥官询问美伊战争“胜利”定义 凸显对特朗普战略困惑"></div><p align="center"><em>美指挥官询问美伊战争“胜利”定义 凸显对特朗普战略困惑</em></p>
-
-不过，昆斯淡化了立即展开调查或弹劾的说法。他承认，一些议员对罢免战争部长赫格塞斯等举动“充满热情”，但他说：“我希望不会走到那一步。”
-
-昆斯对以色列的态度也受到密切关注。长期以来，他以密切支持以色列闻名，但他最近说，美以关系应重新审视。
-
-昆斯说，他期待与以色列新任总理 艾森科特 交谈，并称他已经看到艾森科特正朝着正确方向迈进的一些迹象，但改变现状需要时间和行动。昆斯也在本月初发布了一份希望用于重启两国关系的“初步措施”清单。
-
-报道指出，这反映出在以色列对加沙的袭击造成大量巴勒斯坦平民伤亡之际，华盛顿对两国军事关系的不安情绪日益加剧。
-
-昆斯说：“未来的美以关系不会再是一种‘毫无质疑’的关系。我们与许多其他国家有着数十年的密切伙伴和联盟关系，当他们的行为不反映我们的价值观时，我们会提出质疑和挑战，我认为这至少将成为美以关系的新常态。”
-
-尽管特朗普仍可签署或否决提交到他办公桌上的法案，但民主党承诺，将比过去两年他的共和党同僚做出更强硬的反击。这包括利用国会对支出的控制权在内，来影响他在伊朗问题上的决定，并纠正他们认为他在乌克兰抗击俄罗斯入侵方面支持不足的问题。
-
-昆斯在谈到五角大楼时说，如果总统拒绝在乌克兰或伊朗问题上让步，“国防部就不会得到他们需要的资金。这就是将要发生的事”。
-
-標籤：美国、美国参议院、特朗普、美伊冲突、以色列
 
 
 ---
@@ -1786,7 +1784,7 @@ TNG数码强调，征收手续费是为了应付部分营运开销，包括交�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61e0d39f4f6d2f315a08d71e19e2e2f70d38bf05164d15e6ad6fdb83b731e73d&q=75" alt="复任马国交长 陆兆福强调对纳吉居家服刑立场不变"></div><p align="center"><em>复任马国交长 陆兆福强调对纳吉居家服刑立场不变</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd8d70bc90f369582a29e6361dbed1ab644615e629c5753ffc9dbcbc5a141430?w=800&ssl=1&quality=75" alt="【东谈西论】陆兆福复职之后 民主行动党的原则、现实与前路"></div><p align="center"><em>【东谈西论】陆兆福复职之后 民主行动党的原则、现实与前路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd8d70bc90f369582a29e6361dbed1ab644615e629c5753ffc9dbcbc5a141430&q=75" alt="【东谈西论】陆兆福复职之后 民主行动党的原则、现实与前路"></div><p align="center"><em>【东谈西论】陆兆福复职之后 民主行动党的原则、现实与前路</em></p>
 
 这起风波折射出民行党在当前政局中的两难困境，也考验该党领袖的应变智慧。
 

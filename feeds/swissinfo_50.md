@@ -1153,3 +1153,27 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 此外，唐宁街表示，英国将建立人工智慧（AI）自主能力，并「成为全球主要晶片制造国之一，生产AI运作所仰赖的晶片。
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 卢特尼克赴参议院作证　称黄乐很快会被起诉
+
+*2026-12-17 15:35｜更新：2026-12-17 16:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92562254.jpg%3Fver%3D2b55a0b0&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿17日电） 美国商务部长卢特尼克今天到联邦参议院就辉达公司晶片出口议题作证时语气强硬，反驳外界指控他对于国安问题态度软弱的说法，并宣称Megaspeed前高阶主管黄乐很快会被起诉。
+
+卢特尼克（Howard Lutnick）向参议院银行委员会表示：「我要说清楚，当有人指称我在国家安全问题上态度软弱时，我不会默不作声。」
+
+他说道，新加坡云端服务业者Megaspeed有走私部分辉达（NVIDIA）先进晶片到中国，预计该公司前高阶主管黄乐（Alice Huang）很快会被起诉。
+
+黄乐先前被指控与中国情报单位有关联，而辉达执行长黄仁勋已经承认曾跟这位中国籍女商人有过婚外情。
+
+卢特尼克还指出，辉达在Megaspeed问题上做了应做的事情，其禁售名单就等同于美国商务部的黑名单。
+
+他更提及，财政部长贝森特（Scott Bessent）所谓商务部拒绝把Megaspeed列入美国出口管制黑名单的说法「是错误的」。
+
+美国政府于今年11月下旬将Megaspeed列入贸易黑名单，禁止这家公司在未取得许可的情况下采购先进晶片。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

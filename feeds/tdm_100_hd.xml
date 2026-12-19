@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-19T23:49:00+00:00</updated>
+  <updated>2026-12-20T00:20:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -235,6 +235,22 @@
     <published>2026-12-19T13:25:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1274838</id>
+    <title>週六逾77萬人次出入境</title>
+    <updated>2026-12-20T00:20:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4b7744d45daba48f788138dfc07bc35b.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 澳門回歸紀念日、冬至、聖誕節的長假期展開，治安警公布，週六 (19日) 全日本澳各口岸共錄得逾 77萬人次出入境，其中 40.7萬人次出境，澳門居民佔 16.6萬人次。
+</p>
+<p>全日入境旅客 14.7萬人次，出境旅客 14.2萬人次。 (梁婉琦   李美琪)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1274838"/>
+    <published>2026-12-20T00:20:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1274835</id>
     <title>王毅籲各國合作應對AI伴生風險</title>
     <updated>2026-12-19T23:49:00+00:00</updated>
@@ -307,26 +323,6 @@
     <published>2026-12-19T23:41:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1274826</id>
-    <title>王毅: 世界人工智能合作組織正式投入實體化運行</title>
-    <updated>2026-12-19T23:14:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0ebed70a157edb14abc9e01256bf6ded.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F99d19a5f33acaa179efee551e4707683.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 世界人工智能合作組織理事會全體會議在上海舉行。出席的中共中央政治局委員、外長王毅宣布，世界人工智能合作組織正式投入實體化運行。
-</p>
-<p>王毅表示，各成員國要同心聚力，為共同的事業而不懈努力，中方提出 4點建議，包括合作組織要與聯合國框架內的人工智能治理進程相輔相成，致力於打造開放、公平、公正、非歧視的人工智能發展環境；合作組織成員國發展階段各異，要切實加強供需對接，取長補短，共建開源生態；合作組織要高度重視人工智能可能引發的各類內生和衍生風險，切實加強技術監測等。
-</p>
-<p>王毅又稱，中國政府將為合作組織開展工作提供全力支持，協助成員國就人工智能發展戰略、政策法規等開展經驗交流，以及為成員國人工智能發展提供融資和援助等。 (梁婉琦  李美琪)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1274826"/>
-    <published>2026-12-19T23:14:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1274829</id>
     <title>俄羅斯軍方醫院火災7死</title>
     <updated>2026-12-19T23:14:00+00:00</updated>
@@ -341,6 +337,26 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1274829"/>
     <published>2026-12-19T23:14:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1274826</id>
+    <title>王毅: 世界人工智能合作組織正式投入實體化運行</title>
+    <updated>2026-12-19T23:14:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0ebed70a157edb14abc9e01256bf6ded.jpg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F99d19a5f33acaa179efee551e4707683.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 世界人工智能合作組織理事會全體會議在上海舉行。出席的中共中央政治局委員、外長王毅宣布，世界人工智能合作組織正式投入實體化運行。
+</p>
+<p>王毅表示，各成員國要同心聚力，為共同的事業而不懈努力，中方提出 4點建議，包括合作組織要與聯合國框架內的人工智能治理進程相輔相成，致力於打造開放、公平、公正、非歧視的人工智能發展環境；合作組織成員國發展階段各異，要切實加強供需對接，取長補短，共建開源生態；合作組織要高度重視人工智能可能引發的各類內生和衍生風險，切實加強技術監測等。
+</p>
+<p>王毅又稱，中國政府將為合作組織開展工作提供全力支持，協助成員國就人工智能發展戰略、政策法規等開展經驗交流，以及為成員國人工智能發展提供融資和援助等。 (梁婉琦  李美琪)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1274826"/>
+    <published>2026-12-19T23:10:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1274775</id>
@@ -2192,23 +2208,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1274439"/>
     <published>2026-12-18T20:05:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1274433</id>
-    <title>伊朗稱滿足訴求前不會重開霍爾木茲海峽</title>
-    <updated>2026-12-19T02:12:16.412207+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffba25af56a23c7003f4d71c954612730.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 伊朗外交部長阿拉格齊表示，在伊方訴求得到滿足前，霍爾木茲海峽不會重新開放。
-</p>
-<p>阿拉格齊稱，伊朗的訴求包括解除近期實施的所有制裁和封鎖，恢復戰前狀態。美方必須履行在伊斯蘭堡接受並簽署的協議，並取消相關制裁。他稱，只有在確信協議能夠確保戰爭不再發生、伊朗人民利益得到保障，以及伊方目標得以實現的情況下，才會談判並達成協議。敵方在軍事上未能實現的目標，在政治和談判中同樣無法實現。
-</p>
-<p>阿拉格齊又表示，如果美方拒絕接受伊方條件，繼續實施海上封鎖，當前局面將會持續。伊方將繼續行使自衛權，直至敵方放棄軍事、經濟和政治施壓手段，接受能夠保障伊朗人民利益的協議。(林智文  李美琪)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1274433"/>
-    <published>2026-12-18T19:15:00+00:00</published>
   </entry>
 </feed>

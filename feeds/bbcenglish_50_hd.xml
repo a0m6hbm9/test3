@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T15:53:14+00:00</updated>
+  <updated>2026-12-19T16:46:33+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Romania accuses Russia of attacking three cargo ships in Nato country's waters</title>
-    <updated>2026-12-19T15:05:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.
+    <updated>2026-12-19T16:20:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Concern has been growing across Europe over Russian moves against countries backing Ukraine.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.</summary>
-    <published>2026-12-19T15:05:05+00:00</published>
+    <summary>Concern has been growing across Europe over Russian moves against countries backing Ukraine.</summary>
+    <published>2026-12-19T16:20:25+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss]]></id>
@@ -33,12 +33,12 @@
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Glasgow carnival ride accident 'was like watching a car crash'</title>
-    <updated>2026-12-19T12:59:24+00:00</updated>
+    <updated>2026-12-19T16:21:38+00:00</updated>
     <content type="html"><![CDATA[<p>A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.</summary>
-    <published>2026-12-19T12:59:24+00:00</published>
+    <published>2026-12-19T16:21:38+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss]]></id>
@@ -121,14 +121,14 @@
     <published>2026-12-18T23:01:59+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Married at First Sight UK cast members urge Ofcom to investigate show</title>
-    <updated>2026-12-19T00:27:37+00:00</updated>
-    <content type="html"><![CDATA[<p>The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Ukraine says it has identified suspect in Kyiv car bomb that killed senior general</title>
+    <updated>2026-12-19T15:59:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.</summary>
-    <published>2026-12-19T00:27:37+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.</summary>
+    <published>2026-12-19T15:59:59+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&at_campaign=rss]]></id>
@@ -151,6 +151,16 @@
     <published>2026-12-19T11:30:36+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>West End star 'unnerved' after hotel staff entered room</title>
+    <updated>2026-12-19T13:45:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.</summary>
+    <published>2026-12-19T13:45:40+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss]]></id>
     <title>Sydney to host William's environmental Earthshot Prize in 2027</title>
     <updated>2026-12-19T13:01:23+00:00</updated>
@@ -163,22 +173,12 @@
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Three dead in Londonderry house fire</title>
-    <updated>2026-12-19T13:30:41+00:00</updated>
+    <updated>2026-12-19T16:46:33+00:00</updated>
     <content type="html"><![CDATA[<p>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.</summary>
-    <published>2026-12-19T13:30:41+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Sunshine and rain for UK this weekend as Storm Diane batters western Europe</title>
-    <updated>2026-12-19T09:38:37+00:00</updated>
-    <content type="html"><![CDATA[<p>It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.</summary>
-    <published>2026-12-19T09:38:37+00:00</published>
+    <published>2026-12-19T16:46:33+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqy0er9xd207o?at_medium=RSS&at_campaign=rss]]></id>
