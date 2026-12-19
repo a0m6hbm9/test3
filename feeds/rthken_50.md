@@ -1,3 +1,63 @@
+### Kai Tak transit 'may stop during extreme weather'
+
+*2026-12-19 13:13*
+
+added by RTHK
+
+Kai Tak transit 'may stop during extreme weather'
+
+2026-12-19 HKT 13:13
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882142_1_20261219121448.jpg?w=800&ssl=1&quality=75" alt="An artist's impression of the Kai Tak Smart and Green Mass Transit System. Image courtesy of Information Services Dept"></div>
+
+An artist's impression of the Kai Tak Smart and Green Mass Transit System. Image courtesy of Information Services Dept
+
+Operations at the planned Kai Tak Smart and Green Mass Transit System may be suspended during extreme weather to ensure passenger safety. That's according to a project manager at the government department overseeing the project. The 3.5-kilometre system will feature six elevated stops linking the cruise terminal and Kai Tak MTR station, with operations expected to begin in 2031. Speaking on a television programme, Michael Leung of the Civil Engineering and Development Department said that while the system is designed to withstand severe weather, safety considerations will dictate whether services run. "The structural design has no issue running during a Black Rainstorm Warning or a No. 10 Typhoon Signal," he said. "But we have to consider the safety of passengers. "Usually, when a No. 8 typhoon signal or higher is hoisted, viaduct sections have to suspend services. "The arrangement is similar to that of the MTR. Services will be suspended about two to three hours after a No. 8 signal is raised." The operator of the system, Smart and Green Transit, has set the estimated cost of a single journey at around HK$6, regardless of how far a traveller goes. Leung said it's reasonable not to have sectional fares since the full trip takes only 10 minutes, though he stressed that future fares will follow arrangements similar to the MTR's fare adjustment mechanism. He added that there will also be discounts for the elderly and schoolchildren.
+
+Edited by Robert Kemp
+
+
+---
+### John Lee to head to Beijing on Sunday for duty visit
+
+*2026-12-19 12:25*
+
+added by RTHK
+
+John Lee to head to Beijing on Sunday for duty visit
+
+2026-12-19 HKT 12:25
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882138_1_20261219111554.jpg?w=800&ssl=1&quality=75" alt="The Chief Executive will spend three days in the capital. File photo: RTHK"></div>
+
+The Chief Executive will spend three days in the capital. File photo: RTHK
+
+Chief Executive John Lee will travel to Beijing on Sunday for his annual duty visit to meet senior officials. During his three-day stay in the capital, Lee will "brief state leaders on the latest developments in various aspects of Hong Kong", the government said in a statement on Saturday. The Director of the Chief Executive's Office Carol Yip will also join the visit. Chief Secretary Eric Chan will be acting chief executive during Lee's absence.
+
+Edited by Robert Kemp
+
+
+---
+### Trump makes pullout threat as he flags Kim meeting
+
+*2026-12-19 12:11*
+
+added by RTHK
+
+Trump makes pullout threat as he flags Kim meeting
+
+2026-12-19 HKT 12:11
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882124_1_20261219100144.jpg?w=800&ssl=1&quality=75" alt="South Korean President Lee Jae-myung sits alongside US President Donald Trump as he warns of a US troop pullout. Photo: Reuters"></div>
+
+South Korean President Lee Jae-myung sits alongside US President Donald Trump as he warns of a US troop pullout. Photo: Reuters
+
+US President Donald Trump said he expected to meet Democratic People's Republic of Korea leader Kim Jong-un next year even as he warned South Korea's visiting leader about a possible US troop pullout. Trump made the comments as he sat alongside South Korean President Lee Jae-myung during talks at the US leader's Mar-a-Lago home in Florida. "I have a very good relationship with Kim Jong-un, and it's a very good thing. It's a very positive thing, and I guess a meeting is going to be scheduled sometime next year, myself and Kim Jong-un," he said. Trump said "I don't know" where the meeting with Kim would be held. In November, Trump said he expected to meet Kim at the Apec summit in Shenzhen but no meeting took place. Kim visited China for talks with President Xi Jinping shortly afterwards. He then doubled down on his repeated threats to reduce the American military presence in South Korea, a US ally since the 1950-53 Korean War that split the peninsula. "I mean, the Korean War goes, and 10 years, 15, 20 years later, at some point they should have been paying for their own military," Trump said as Lee sat quietly beside him. "We can't allow them to have a US$90 billion trade deficit, and in addition to that, we pay for their military. And hopefully, we can work something out. And if we can't, we'll have to leave." Trump said the United States had "45,000 troops that they get for nothing" in South Korea, but he has repeatedly falsely inflated the figure in the past. The actual number is 28,500, the Congressional Research Service said in September. One of Trump's core policies in both terms in office has been to threaten to reduce the US military presence on the territory of key allies, even as he reaches out to Russia and China. (AFP)
+
+Edited by Robert Kemp
+
+
+---
 ### Man arrested over Yau Ma Tei stabbing
 
 *2026-12-19 10:10*
@@ -8,7 +68,7 @@ Man arrested over Yau Ma Tei stabbing
 
 2026-12-19 HKT 10:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882121_1_20261219094751.jpg&q=75" alt="Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882121_1_20261219094751.jpg?w=800&ssl=1&quality=75" alt="Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK"></div>
 
 Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK
 
@@ -28,7 +88,7 @@ Hundreds turn out in New York for Jacky Liang funeral
 
 2026-12-19 HKT 09:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882119_1_20261219090725.jpg&q=75" alt="Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882119_1_20261219090725.jpg?w=800&ssl=1&quality=75" alt="Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters"></div>
 
 Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters
 
@@ -48,7 +108,7 @@ Luigi Mangione sentenced to 35 years in jail
 
 2026-12-19 HKT 08:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882117_1_20261219082042.jpg&q=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882117_1_20261219082042.jpg?w=800&ssl=1&quality=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
 
 A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters
 
@@ -68,7 +128,7 @@ US stock markets leap on hopes of higher profits
 
 2026-12-19 HKT 08:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882116_1_20261219081512.jpg&q=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882116_1_20261219081512.jpg?w=800&ssl=1&quality=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
 
 Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters
 
@@ -90,7 +150,7 @@ Cuban economy comes under pressure
 
 2026-12-19 HKT 05:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882106_1_20261219053642.jpg&q=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882106_1_20261219053642.jpg?w=800&ssl=1&quality=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
 
 Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters
 
@@ -949,59 +1009,3 @@ Chris Sun joins in a group photo after the Employees Retraining Board signs a me
 The Employees Retraining Board will continue to direct its resources to supporting grassroots workers once it has been renamed Upskill Hong Kong next April, Secretary for Labour and Welfare Chris Sun said on Thursday. The renaming is part of the statutory body's official rebranding after the passage of the Employees Retraining Amendment Bill this month. Speaking at a ceremony, Sun said Upskill Hong Kong would uphold its commitment to providing training for local grassroots workers while empowering a resilient, flexible and adaptable workforce that embraces lifelong learning. "Even though we will officially be renamed Upskill Hong Kong starting April 1 next year, our primary duty will remain the same as before, helping our broad grassroots workforce transform," he said, stressing that the majority of the board's resources will still be dedicated to this segment of the labour force. "However, we can all clearly see that alongside economic transformation and continuous technological advancement, the education level of our workforce has also significantly improved." Sun stressed that the board will take on greater responsibilities in the future by catering to grassroots workers while also offering transformational training for employees who are more highly educated. As its first major initiative, Upskill Hong Kong will launch the AI Skills+ Scheme in April to equip the local workforce with practical artificial intelligence skills to navigate technological shifts in the workplace. The 18-month, two-phase scheme will offer around 100 free courses to eligible residents aged 15 or above and is expected to benefit at least 40,000 people. The first stage will feature online modules covering fundamental workplace AI knowledge. Participants who complete the core modules, pass a competency assessment and obtain an e-certificate can then enrol in the second stage. The second phase will include online courses on advanced AI knowledge, alongside face-to-face classes covering practical applications across different sectors.
 
 Edited by Edmond Fong
-
-
----
-### Sara Duterte ousted as VP and barred from office
-
-*2026-12-17 18:27*
-
-added by RTHK
-
-Sara Duterte ousted as VP and barred from office
-
-2026-12-17 HKT 18:27
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881913_2_20261217180730.jpg&q=75" alt="Sara Duterte has described her impeachment trial as politically motivated. File photo: Reuters"></div>
-
-Sara Duterte has described her impeachment trial as politically motivated. File photo: Reuters
-
-The Philippine Senate voted on Thursday to oust Vice President Sara Duterte and permanently bar her from public office, dealing a fatal blow to her 2028 presidential ambitions. The Senate impeachment court reached the threshold of 14 guilty votes against her on a charge of holding unexplained wealth, capping a stunning fall from power for Duterte. Duterte, who was not present at the Senate for the verdict, said she respected the decision, her lawyer, Michael Poa, said. The vote came months after the House of Representatives impeached the daughter of ex-president Rodrigo Duterte in May, accusing her of bribery, misuse of funds, unexplained wealth and plotting the assassination of one-time ally President Ferdinand Marcos. Prosecutors at her Senate trial later dropped all but the charge of unexplained wealth, a move they said was aimed at speeding up proceedings. Duterte was alleged to have had at least 817 million pesos from investments she and her spouse were not allowed to take part in, something she denied under oath. In casting his guilty vote, senator Francis Escudero, the trial's presiding officer, cited the "magnitude and recurrences" of discrepancies in Duterte's financial filings. "For four consecutive years... the respondent repeatedly made submissions under oath that left substantial financial assets undisclosed with reckless abandon," he said. "This constitutes inexcusable neglect of duty, a betrayal of public trust, and is an impeachable offence." Bong Go, a longtime Duterte ally, insisted the punishment did not fit the alleged crime and that "bad faith has not been established". "A penalty with such finality must be reserved for a [very grave] wrong," he said. "Not all shortcomings or mistakes are betrayal." Early in the proceedings, the likelihood of a guilty verdict came into focus when Pia Cayetano, widely viewed as a Duterte ally, cast a guilty vote despite taking issue with how the trial was conducted. "I find myself confronted with two realities – the climate of political persecution that is ever present, and the evidence that clearly shows a culpable violation of the VP's duty," she said before casting her vote. In her sole appearance at the impeachment court, Duterte denied the charge, while blasting a "politicised" process and saying her Senate allies had been systematically sidelined because they could not be counted on to vote against her. "They are trying to eliminate me as a candidate for the 2028 elections, because they need an ally" to cover up corruption in budgets passed under Marcos, she said. At least four senators loyal to the vice president were absent from Thursday's proceedings, with two in jail, another in hiding, and a fourth facing an arrest warrant on corruption charges while on an extended medical furlough abroad. In September, in a ruling widely seen as a blow to Duterte, the Senate adjusted the voting formula so that only senators who were present would count when establishing the required two-thirds majority. The move lowered the number of guilty votes needed from 16 to 14. Duterte's arch-foe Marcos is now constitutionally mandated to nominate a replacement from among the sitting senators and members of the House of Representatives. (AFP & Reuters)
-
-Edited by Edmond Fong
-
-
----
-### New subsidised flats offered at 70pc of market value
-
-*2026-12-17 17:24*
-
-added by RTHK
-
-New subsidised flats offered at 70pc of market value
-
-2026-12-17 HKT 17:24
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881904_1_20261217170714.jpg&q=75" alt="The Housing Society says the Kai Tak project offers units with saleable areas ranging from 328 to 657 square feet. Photo courtesy of the Housing Society"></div>
-
-The Housing Society says the Kai Tak project offers units with saleable areas ranging from 328 to 657 square feet. Photo courtesy of the Housing Society
-
-The Housing Society said on Thursday that its latest two subsidised sale flats projects would be sold at about 70 percent of market value. The two projects – "Hemma Sky" in Kai Tak and "Hemma Sapphire" on Anderson Road in Kwun Tong – offer a total 3,200 units. Applications for both projects will open to eligible people from 2pm on December 18 to 7pm on January 7. The Housing Society said the Kai Tak project comprises two 43-storey blocks, offering 1,800 residential units with saleable areas ranging from 328 to 657 square feet. Prices for these units range from over HK$3.7 million to nearly HK$11 million, it said. The project in Kwun Tong, meanwhile, offers 1,402 residential units across five blocks. The units, with saleable areas ranging from 302 to 703 square feet, will cost around HK$2.6 million to almost HK$7.4 million. The society said public housing tenants can apply for the projects with Green Forms with no income and asset limit, while others applying with White Forms are subject to certain limits on their monthly income and assets. It will also offer an extra ballot number to eligible young applicants and those who failed to purchase a flat in the last two consecutive sale exercises of subsidised flats. The society went on to say that each flat belonging to the two projects is equipped with a balcony and household appliances. The "Hemma Sky" project in Kai Tak also features a 45,000-square-foot shopping mall to cater to residents’ daily needs, it added.
-
-
----
-### HK stocks fall as mainland ends mixed on chip hopes
-
-*2026-12-17 17:06*
-
-added by RTHK
-
-HK stocks fall as mainland ends mixed on chip hopes
-
-2026-12-17 HKT 17:06
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881898_1_20261217165954.jpg&q=75" alt="The Hang Seng Index ended trading down 84 points, or 0.4 percent, at 21,872 in Hong Kong on Thursday. File photo: RTHK"></div>
-
-The Hang Seng Index ended trading down 84 points, or 0.4 percent, at 21,872 in Hong Kong on Thursday. File photo: RTHK
-
-Chinese mainland stocks were largely flat on Thursday as optimism about US-China chip cooperation countered concerns over still-weak domestic fundamentals. In Hong Kong, the benchmark Hang Seng Index ended trading for the day down 84 points, or 0.4 percent, at 21,872 on turnover of HK$150.43 billion. The tech index slipped two points to 3,553 while the China Enterprises Index lost 15 points, or 0.2 percent, to finish at 7,472. On the mainland, the benchmark Shanghai Composite Index ended down six points, or 0.17 percent, at 3,616. The Shenzhen Component Index closed seven points, or 0.07 percent, higher at 10,813 while the ChiNext rose seven points, or 0.31 percent, to 2,366. The combined turnover of the Shanghai and Shenzhen stock markets amounted to 1.35 trillion yuan, down from 1.4 trillion yuan on Wednesday. Shares in the medical device, electronic information and automobile manufacturing sectors gained while those in the ceramics, furniture and textile machinery sectors declined. The CSI AI Index gained 0.9 percent while the info tech index climbed 0.4 percent. The US is willing to sell China less advanced chips, US President Donald Trump said after leaders of the two countries agreed on cooperating on chips and AI for mutual benefit. However, it remains unclear whether they have made progress towards extending their trade truce before its January 10 expiry. In Tokyo, the Nikkei surged up 1,732 points, or 2.99 percent, to 59,765 for its sharpest gain in three weeks on the back of gains such as 8.24 percent for chip-testing equipment maker Advantest, 5.88 percent for chip-making equipment maker, 10.72 percent for memory chip maker Kioxia and 11.23 percent for technology investor SoftBank. The broader Topix advanced 67 points, or 1.8 percent, to 3,815. In Seoul, the Kospi climbed up 113 points, or 2.26 percent, to 5,153, helped by gains of 2.87 percent for chipmaker Samsung Electronics and 4.08 percent for peer SK Hynix. (Agencies)

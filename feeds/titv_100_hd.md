@@ -1,10 +1,56 @@
+### 瑞穗國中運動會 融入原民元素展多元文化
+
+*2026-12-19 04:18｜更新：2026-12-19 05:47｜黃聖逸/數位編輯*
+
+花蓮瑞穗國中12/18舉行兩年一度的運動會，許多家長也暫時放下手邊的工作參與活動，給孩子們大大的支持。由於該校目前也是原民重點學校之一，學校也將許多原民元素加入在流程當中，展現校內多元族群的文化樣貌。
+
+<div align="center"><img src="https://i3.wp.com/titv-images.tellustek.com/2026/12/%E7%91%9E%E7%A9%97%E5%9C%8B%E4%B8%AD%E9%81%8B%E5%8B%95%E6%9C%83-%E8%9E%8D%E5%85%A5%E5%8E%9F%E6%B0%91%E5%85%83%E7%B4%A0%E5%B1%95%E5%A4%9A%E5%85%83%E6%96%87%E5%8C%96.jpg?w=1200&ssl=1&quality=75"></div>
+
+起點裁判鳴槍，選手們齊力向前衝刺，爭取100公尺冠軍的榮譽，瑞穗國中舉行兩年一度的村校運動會，現場齊聚校內師生之外，許多家長也特別撥空參加，為孩子們加油鼓勵。
+
+學生 Lawa（邱唯心）：「就是覺得很驕傲，因為畢竟出去比賽，也沒有得過什麼獎。」
+
+學生 Biyang（洪憫璇）：「運動會是兩年一次，剛好我們8年級，國中只有（遇到）一次也是最後一次，我就把全部項目都報了，盡量玩 盡量跑，拿第一名也是有點意外，我自己以為我會輸他。」
+
+家長 Watan（許力昇）：「這次是來參加，我大女兒跟兒子的運動會，因為兩年前我大女兒1年級，我沒有參加，這次就是圓他的夢，感覺氣氛很好，天氣也好，跑得（成績）也不錯。」
+
+目前瑞穗國中共有151位學生，原民學生則有114人，校方也在開幕安排舞蹈隊展演，同時從點聖火到選手宣誓及班級進場，也加入許多原民元素，呈現校內的多元族群樣貌，校長更在暖身操部分邀請家長一起參與。
+
+校長 胡智翔：「我很喜歡跟孩子同樂，孩子也很高興，校長能夠跟他們一起參與，我也認了一個小老師說，要教我跳舞 因為我真的不太會跳舞，但是我覺得能夠一起律動，這件事情，我覺得是一件很舒服的事情，從陪伴孩子跑步，陪伴孩子加油，陪伴孩子做任何一件事情，對孩子來講很重要，今天天氣很好，家長來的也很多，其實我們很高興。」
+
+校長表示，孩子們在成長過程中，最重要的就是家庭的陪伴。近年來學生們也在藝術、語文及體育等多項領域奪得佳績，校長則認為培養鼓勵孩子們的興趣，並且透過老師們因材施教，才是最大的關鍵，期待孩子們在一個友善精進、多元包容的校園環境下成長茁壯，未來回饋鄉里、回饋社會。
+
+標籤：原鄉、體育
+
+
+---
+### 急凍探10度！各氣溫穿衣保暖與護心指南
+
+*2026-12-19 04:01｜更新：2026-12-19 05:38｜黃聖逸/數位編輯*
+
+冷氣團南下，今天晚間開始會明顯降溫，尤其明天到下周二最低溫可能會降到十度以下，因此晚歸的族人朋友們，記得多帶件外套，做好保暖！天氣變化快速，有時白天暖、早晚卻偏涼，有時氣溫說降就降。面對多變的冬季氣候，不同氣溫該怎麼穿衣保暖，家中長者與心血管患者又該注意哪些細節。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_lBJcFHH-wQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+明明已經12月了，但天氣還是忽冷忽熱，讓人出門真的很難穿衣服，其實只要針對不同氣溫變化，調整穿衣與保暖方式就能輕鬆應對。
+
+首先看到圖卡是白天暖、早晚涼的時候，推薦「裡面穿薄一點、外面搭防風外套」的洋蔥式穿法方便穿脫；出門也可以隨身帶條輕便的圍巾或背心，只要脖子跟身體核心有暖到，就不容易著涼。不過一旦冷空氣報到，我們看到畫面右半部分，當氣溫整個掉下來，光靠薄外套可能就不太夠了，這時候裡面就要改穿貼身保暖的衣物、外面再防風，才不會穿得像粽子一樣不好活動；另外也可以把暖暖包貼在後腰或肚子下方，或是睡前用溫水泡泡腳，都能幫身體把暖意鎖住。
+
+那不管是早晚溫差大，還是天氣突然變冷，家裡有長輩或是心血管疾病患者的話，真的要特別小心喔，因為冷熱溫差一刺激，血管很容易急速收縮、血壓跟著往上飆，心臟跟腦血管的負擔就會變很大。一旦血壓波動太劇烈，就可能會頭暈、胸悶，甚至提高中風或心肌梗塞的風險。
+
+提醒各位特別是清晨與深夜室內外溫差較大，長輩與心血管患者起床記得「慢一點」，先在被窩裡動動手腳、披上外套再下床；早晚出門也要戴好帽子與圍巾，把頭跟脖子顧好；洗澡前後也要注意浴室的冷熱溫差、水溫不要調太高，多留意血壓變化，才能平平安安度過這個冬天。
+
+標籤：生活
+
+
+---
 ### HBL南澳快攻猛烈 預賽輕取宜商奪三連勝
 
 *2026-12-18 11:32｜更新：2026-12-18 11:58｜Nxy/數位編輯*
 
 HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中今天（17）下午對上宜蘭高商，靠著高壓防守，多次製造對手失誤，並透過快速攻守轉換拉開比分，終場以71比23拿下勝利，迎來預賽三連勝。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fpip13kZ5T_4%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/pip13kZ5T_4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 看準時機抄掉對手傳球，隨即發動快攻，一路殺進禁區，一個精準的背後傳球，助攻隊友得分，南澳高中展現快節奏的球風 。
 
@@ -34,7 +80,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 原本為了幫家人準備「原住民自製獵槍安全教育訓練」的測驗，沒想到意外成為更多族人的學習工具。兩位原住民青年運用資訊專長，自主將紙本題庫轉化成線上模擬測驗網站，讓族人拿起手機就能練習，也希望透過數位工具，讓獵槍安全知識更容易學習。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E7%8D%B5%E6%A7%8D%E7%B4%99%E6%9C%AC%E9%A1%8C%E5%BA%AB%E6%95%B8%E4%BD%8D%E5%8C%96-%E5%8E%9F%E6%B0%91%E9%9D%92%E5%B9%B4%E6%9E%B6%E7%B6%B2%E7%B7%9A%E4%B8%8A%E7%B7%B4%E7%BF%92.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/titv-images.tellustek.com/2026/12/%E7%8D%B5%E6%A7%8D%E7%B4%99%E6%9C%AC%E9%A1%8C%E5%BA%AB%E6%95%B8%E4%BD%8D%E5%8C%96-%E5%8E%9F%E6%B0%91%E9%9D%92%E5%B9%B4%E6%9E%B6%E7%B6%B2%E7%B7%9A%E4%B8%8A%E7%B7%B4%E7%BF%92.jpg?w=1200&ssl=1&quality=75"></div>
 
 宜蘭縣大同鄉泰雅傳統狩獵文化協會理事長 董駿森：「授權主管機關審查指定自然保護區的法律是 1（A） 《國家公園法》 B 《文化資產保存法》 C 野生動物保護（育）法 D 《動物保護法》 B 答對了。」
 
@@ -84,7 +130,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 讓族語學習更加日常，原語會12/18發布族語線上辭典APP，介面專為手機操作優化，還附延伸學習的功能。就是系統會依照使用者的搜尋紀錄，推播相關聯的詞彙，原語會也表示未來持續加速42語詞彙擴編，讓族語變成日常。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F6jxfdGuAdkE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/6jxfdGuAdkE/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 互動答題得分歡呼，原語會12/18舉辦原住民族語言線上辭典APP發表會。APP聚焦AI智慧詞彙推薦，會依照使用者搜尋紀錄等，主動推播關聯詞彙，還能將詞彙收藏分類，並推出離線下載的功能，民眾在沒有網路的狀態下，也能使用。
 
@@ -108,7 +154,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 近期氣溫變化大，流感疫情不容輕忽，嘉義縣阿里山鄉衛生所提醒民眾，應儘早接種流感疫苗。而今年阿里山鄉疫苗接種情形良好，不只長輩、小孩，青壯年接種意願也逐漸提升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fvjny6l_gBM0%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/vjny6l_gBM0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 全台近日氣溫變化大，擔心流感疫情在部落升溫，嘉義阿里山鄉衛生所提醒民眾，應及早接種流感疫苗，衛生所也統計目前疫苗接種率學生族群達96%，65歲以上長者也有57%，接種狀況良好人數也持續增加。
 
@@ -132,7 +178,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 為了打造「健康台灣」，政府訂下目標，希望在2032年國人平均餘命能提高到82歲。不過，根據內政部統計，113年原住民族的平均餘命只有73.23歲，加上族人在部分疾病的死亡率也明顯高於全國平均。為了改善族人健康，政府推出「原住民族健康韌性國家行動計畫」，規劃未來4年投入295億元，不過這筆經費將用在哪？又能為族人帶來哪些改變？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FekdnslMMNfY%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/ekdnslMMNfY/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 「原住民族健康韌性國家行動計畫」。相信不少族人有這樣的經驗，平常在部落如果身體不舒服，簡單一點就是到附近衛生所看病、拿藥，但如果是大病或要進一步做檢查，可能就要到遠一點的大醫院，然而，部落到市區的交通往往就要花上一、兩個小時，光是交通就是一筆不小的負擔。
 
@@ -166,7 +212,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 下週當選的地方縣市首長及相關公職人員就要正式走馬上任。在立法院內共有八位立委當選地方首長，隨著職務的異動，他們的立委缺額也將在明(116)年三月前舉辦補選。不過補選都還沒開始，國民黨立法院黨團已早早呼籲2028總統人選儘快出爐。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcLM6uow3W44%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/cLM6uow3W44/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 下週12/25新任地方首長就職，準備轉換職位的立委12/18在立院發表臨別感言。九合一選舉過後，分別有何欣純、蔡易餘、王美惠、陳亭妃、賴瑞隆、劉建國、陳素月，以及國民黨立委陳玉珍當選地方首長。而這些職位空缺，明年三月前就要舉辦補選。
 
@@ -190,7 +236,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 *2026-12-18 11:04｜更新：2026-12-18 11:35｜Nxy/數位編輯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOrjvjaoGsag%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OrjvjaoGsag/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 無黨籍花蓮縣長候選人張峻在律師的陪同下前往花蓮地檢署，對花蓮選委會及游淑貞分別提出選舉無效及當選無效之訴，同時提出妨害投票、違反《選罷法》等刑事告訴 。
 
@@ -208,11 +254,11 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 ---
 ### 娜麓灣展演掀授權爭議 傳智權保護漏洞浮現
 
-*2026-12-18 11:01｜黃聖逸/數位編輯*
+*2026-12-18 11:01｜更新：2026-12-19 05:39｜黃聖逸/數位編輯*
 
 娜麓灣樂舞劇團展演雅美達悟族歌舞，引發文化挪用爭議，蘭嶼族人質疑演出未獲充分授權、缺乏文化尊重，雖然舞團回應正建立部落合意機制，但事件也點出傳統智慧創作，在尚未完成專用權登記前，所面臨的法律保護漏洞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E5%A8%9C%E9%BA%93%E7%81%A3%E5%B1%95%E6%BC%94%E6%8E%80%E6%8E%88%E6%AC%8A%E7%88%AD%E8%AD%B0-%E5%82%B3%E6%99%BA%E6%AC%8A%E4%BF%9D%E8%AD%B7%E6%BC%8F%E6%B4%9E%E6%B5%AE%E7%8F%BE.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UBOziL8GZ7o/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 娜麓灣樂舞劇團近期前往海委會活動中展演雅美達悟族歌舞，由於演出內容與呈現方式，被質疑未經部落充分授權，也缺乏對族群文化的理解，隨即引發蘭嶼族人強烈不滿，認為自身文化未受到應有的尊重，而舞團過去就曾因演出涉及不同族群的傳統文化，多次引發文化挪用爭議。
 
@@ -240,7 +286,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 台中市和平區圖書館推動佳陽部落歷史人文調查，透過耆老口述、田野訪查及歷史文獻蒐集，梳理部落發展與遷移歷程，也重新看見佳陽在梨山地區歷史中的重要角色，並透過成果分享，保存部落歷史，讓部落故事持續傳承。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FDPkSZF7eBpU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/DPkSZF7eBpU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 泰雅族傳統樂舞演出，透過歌聲與舞步展現部落文化，也為佳陽部落歷史人文調查成果發表會增添文化傳承的意義。由台中市和平區圖書館舉辦，透過田野調查、耆老口述，以及歷史文獻蒐集，讓部落的故事可以世代共享，延續文化記憶。
 
@@ -266,7 +312,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 國民法官制度上路邁入第三年，立法院司法及法制委員會今天（17）針對制度運作情形進行討論。立委林倩綺指出，國民法官案件轉回一般審判程序的比例逐年攀升，質疑制度適用標準是否過於寬鬆，也關注涉及國家安全的案件，是否適合交由國民法官參與審理。相關制度如何兼顧審判效能與案件性質，成為這次討論焦點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FmyvDs7dhWgg%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/myvDs7dhWgg/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 國民法官制度上路至今邁入第三年，但案件轉回一般審判程序的比例卻逐年增加 。國民黨立委林倩綺17日指出，轉軌率已從112年的14%，增加到114年的42%，質疑制度適用標準是否過於寬鬆，要求司法院檢討轉軌條件，建立成效追蹤機制 。
 
@@ -288,7 +334,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 過去，高一生家族的生命故事曾透過報章雜誌、電影及歌舞展演等不同形式呈現，這次則首度以漫畫形式，聚焦高菊花的人生經歷。新書《誰在深邃處吟唱》以虛實交錯的方式，描繪高菊花從快樂童年到經歷白色恐怖的生命歷程，也讓家屬有機會重新面對過去，期盼透過新書出版，讓更多人認識這段歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJX8IrK2tZD4%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/JX8IrK2tZD4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 透過漫畫形式，記錄白色恐怖受難者遺族高菊花的生命故事。新書《誰在深邃處吟唱》發表會上，高菊花家屬親自現身分享，家庭故事首次以漫畫呈現，讓家屬感到新鮮，也有不同的感受。
 
@@ -314,7 +360,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 為了迎接明年農曆新年，原視12/17錄製新春特別節目《Nga'ay ho！叔叔請客！Picaferan開桌了》，邀請戲劇《往Picaferan的路上》的演員們齊聚一堂，提前圍爐過新年，展現戲裡戲外的好交情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKucbIbFrJB8%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/KucbIbFrJB8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 終於有機會坐下來好好吃頓飯 。原視戲劇《往Picaferan的路上》演員民雄、黃莉，這回化身主持人，邀請同劇組的范逸臣、是元介、張本渝、小薰及Sakinu，齊聚一堂，錄製原視新春特別節目 。
 
@@ -344,7 +390,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 迎接即將到來的聖誕佳節，台東縣金峰鄉聖誕點燈活動，今年在賓茂國中舉行，邀集不同鄉鎮、不同宗派的教會共同參與，除了歌舞表演、義賣園遊會及親子趣味競賽，晚間也透過敬拜讚美及點燈儀式，凝聚部落情感，傳遞聖誕節歡慶救主誕生的喜悅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FIHAfOJNHxkE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/IHAfOJNHxkE/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 教友們隨著輕快的音樂節奏熱情舞動，小朋友也帶來活潑可愛的舞蹈表演，為聖誕佳節增添歡樂氣氛。金峰鄉聖誕點燈活動，邀集南迴地區各教會共同參與，除了歌舞表演，也規劃義賣園遊會及親子趣味競賽，透過跨鄉鎮、跨教派的合作，傳遞聖誕節救主誕生的歡慶喜悅。
 
@@ -366,7 +412,7 @@ HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中對上宜蘭高商，�
 
 聖誕佳節即將到來，為了提供923堰塞湖受災的中繼屋住戶們一個溫馨過節的氣氛，光復鄉青年結合各項資源自主籌劃晚會提前舉辦，除了陪伴受災民眾回顧今年的歷程，同時祝福明年一切順遂。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FgFdFZYAtXKw%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/gFdFZYAtXKw/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 眾人手持小蠟燭一同齊唱《平安夜》，迎接即將到來的聖誕佳節，現場充滿溫馨氣氛 。為了給中繼屋的受災民眾們加油打氣，Sakafiyaw工作站結合各界資源，舉辦聖誕晚會，將愛與溫暖帶給每一位住戶 。
 
@@ -392,7 +438,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 南投信義鄉久美國小施行民族教育已邁入第八年，為了復振布農族傳統文化，以及找回過去各項祭祀文化的記憶，特地舉辦目前部落裡顯少看見的下倉祭，希望藉此讓每位學生融會貫通各個祭祀儀的內涵，也讓學生深化對布農傳統文化的學習。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FqJmzd835QHA%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qJmzd835QHA/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 布農族在過去傳統生活裡，依循節氣在每個季節都有相對應的祭祀儀式，其中像是大家耳熟能詳的進倉祭，但進倉祭之後到播種祭之前，其實還有一個下倉祭，但目前在部落已不多見 。
 
@@ -418,7 +464,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 這個周末高中和大學籃球聯賽都非常熱鬧，HBL男子組 12 強複賽進入白熱化階段，各隊小將頂著換血壓力，力拚八強門票。而去年在高中舞臺發光發熱的原民學長們，升上 UBA 大學聯賽後也立刻站穩主力、大放異彩。最新戰況與原民好手表現，由記者Aitan為大家整理報導。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBAYpAX-GTWw%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/BAYpAX-GTWw/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 帶大家了解這個禮拜學生籃球最高殿堂 HBL 戰況進入白熱化。
 
@@ -440,7 +486,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 *2026-12-17 11:23｜更新：2026-12-17 11:42｜Nxy/數位編輯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F6eoo9Xc4xTk%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/6eoo9Xc4xTk/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 在耆老悠揚的歌聲中，族人齊聚一堂，為新落成的泰雅獵人傳統家屋祈福，見證部落文化傳承的重要時刻 。
 
@@ -468,7 +514,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 來自法國的中研院學者齊莉莎，34年前因學術研究走入台灣部落，一路記錄下珍貴的族語資料，後來更進一步投入瀕危語言搶救與數位保存，長年貢獻讓她獲頒「行政院傑出科技貢獻獎」肯定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FdN8m1rbnZps%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/dN8m1rbnZps/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 從行政院長手中接過獎座，全場響起熱烈掌聲。今年行政院傑出科技貢獻獎共有32個推薦案角逐，最終僅兩件脫穎而出。其中一位得獎者是來自法國、長年投入台灣南島語言研究的齊莉莎，不過頒獎典禮上，齊莉莎因故未能到場，由兒女代為上臺領獎並發表感言。
 
@@ -490,7 +536,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 學了多年族語，卻仍然不知道如何開口表達，是不少族語教師與學習者共同面臨的困境。為了突破過去以華語思維學習族語的模式，政大原住民族研究中心昨天（16）發表阿美語、布農語及賽德克語進階教材，期盼從族人原有的語言思維出發，調整族語教學方式，讓學習者不只是記住詞彙與語法，更能真正理解並運用族語。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_xzlmaF3leI%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/_xzlmaF3leI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 歷經兩年的編輯及試教，政大原住民族研究中心12/16舉辦原住民族語文進階教材編輯成果發表會。這次由教育部國教署委託編輯的秀姑巒阿美語、巒群布農語及德鹿谷賽德克語三套族語進階教材，編輯團隊除了重新檢視過去的教材內容，也希望改變以華語思維編寫的方式。
 
@@ -512,7 +558,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 *2026-12-17 11:12｜更新：2026-12-17 11:41｜Nxy/數位編輯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FCiC-l0Jub_g%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/CiC-l0Jub_g/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 搭飛機使用手機拍照也可能觸法，臺東地檢署今年偵辦一起違反民用航空法案件，兩名遊客搭乘德安航空蘭嶼飛往臺東班機時，竟公然使用手機拍攝，遭同機乘客檢舉，最終檢方各罰2萬元並以緩起訴結案 。
 
@@ -536,7 +582,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 東縣政府耗時11年，完成豐榮、豐樂區段以及馬當部落周邊共11.7公頃的土地徵收，並在12/16舉行第一期工程剪綵儀式，園區內除了規劃防災滯洪池、消防分隊與社會住宅，也興建了馬當部落聚會所，不過面對未來的第二期開發，當地族人期盼都市規劃能保留部落原本風貌，並納入更多部落意見。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fj8Ui8yvifos%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/j8Ui8yvifos/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 耗時長達11年，台東縣政府終於完成豐榮、豐樂區段以及台東馬當部落附近約11.7公頃的土地徵收，12/16舉辦剪綵儀式，而目前徵收區段已完成道路、停車場、滯洪池和消防分隊，以及馬當部落聚會所等公共設施，並納入廉政平臺避免土地炒作，未來還會從7.4公頃住宅區中，規劃300多戶社會住宅，紓解舊市區擁擠的空間。
 
@@ -562,7 +608,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 連接卓溪鄉與富里鄉的重要道路「花75線16K」，上方邊坡災後復建工程已順利完工，花蓮縣政府特別舉行謝土典禮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FbdrpNo_Vmbo%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/bdrpNo_Vmbo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 竣工謝土典禮，部落族人帶來的阿美族舞蹈，特別為典禮增添熱鬧氣氛。連接卓溪鄉與富里鄉的重要道路「花75線16K+540」上方邊坡，受到小犬颱風重創，經過工程團隊積極復建，如今已經順利完工，花蓮縣政府特別舉行謝土典禮，宣告道路恢復正常通行。
 
@@ -588,7 +634,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 原鄉及偏遠地區一旦遭遇重大災害，往往面臨道路中斷、救援不及及物資短缺等問題。立法院12/16審查「災害防救法」修正草案，原民立委提出強化在地防災人力、增加緊急物資儲備及簡化中央救災經費申請等建議，同時要求災後重建納入部落主體性，從災前準備到災後復原，補強原鄉防災體系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOKRFw9PYmo8%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/OKRFw9PYmo8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 台灣地震、颱風等天然災害頻繁，原鄉及偏遠地區受地形及交通條件限制，災害發生時，經常面臨救援資源難以及時抵達的問題。立法院內政委員會16日逐條審查「災害防救法」部分條文修正草案，原民立委分別從在地防災、緊急資源調度及災後重建等面向，提出修法建議。民進黨立委伍麗華指出，原鄉防災不能只依賴中央救援，必須強化地方自主應變能力。她主張「培訓在地防災人才」、「強化原民特搜隊」、「活化在地專業人力」及「設置防災協作中心」。
 
@@ -610,7 +656,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 出身新竹尖石鄉的創業家林世聰，投入半導體產業有成，他也希望培育更多原民人才，對此12/16與國立台南大學簽署合作意向書，為原民學生增添進入半導體產業的發展機會。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F8jgnw5vvHoM%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/8jgnw5vvHoM/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 國立台南大學與知名半導體公司，簽署合作意向書。為協助培育原住民人才，出身新竹尖石鄉的創業家林世聰，旗下公司業務涵蓋半導體、封裝測試及光電板等領域，12/16與台南大學攜手，將藉由產學合作，讓原民學生有機會投入科技產業。
 
@@ -632,7 +678,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 兩年一度的卑南族聯合年聚，將在明年2月9日盛大登場，本屆由臺東縣卑南鄉大巴六九部落接棒主辦，週末也特別在部落巴拉冠舉行記者會，不僅邀集卑南族十部落領袖與耆老齊聚迎旗，更首度公開發表全新創作的族語主題曲《盾牌頌》，為明年盛會揭開序幕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FsVXmUNpfyg8%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/sVXmUNpfyg8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 在部落莊嚴隆重的迎旗儀式中，卑南族十部落代表齊聚大巴六九部落巴拉冠，齊聲高唱卑南族版圖歌，用歌聲展現對土地與族群的深厚情感，也共同為2027卑南族聯合年聚活動揭開序幕 。
 
@@ -654,7 +700,7 @@ Fata’an部落青年 Sra Saciyang：「很希望大家持續關注這些事情�
 
 為響應世界人權日，喜樂島聯盟與臺灣人權文化協會舉辦人權文化音樂會，邀請由西拉雅族人組成的合唱團登臺演出，透過歌聲展現族群文化特色，也藉此傳遞人權理念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fx4H33VIzOvc%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/x4H33VIzOvc/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 一首《部落平安》，帶動音樂會氣氛。喜樂島聯盟與臺灣人權文化協會在高雄HH大樓舉辦人權文化音樂會，除了邀請二胡、揚琴等演奏，更邀請傳唱西拉雅語歌謠的Nawnamu喜樂合唱團演出，傳遞多元族群以及人權理念。
 
@@ -676,7 +722,7 @@ Nawnamu喜樂合唱團成員 毛淑慧：「我們很樂意地去做分享，尤
 
 HBL高中籃球甲級聯賽複賽第三天，彰化縣成功高中迎戰南湖高中。彰化成功開賽就靠著抄截快攻拉開比分，前三節打完已經領先33分。儘管南湖第四節找回進攻節奏，終場仍以74比97落敗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FkqaxErNz80c%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/kqaxErNz80c/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 抄到球，馬上往前衝！彰化成功球員接連發動快攻，連續兩波抄截都轉換成得分，場邊響起歡呼聲。
 
@@ -706,7 +752,7 @@ HBL高中籃球甲級聯賽複賽第三天，彰化縣成功高中迎戰南湖�
 
 HBL高中籃球甲級聯賽複賽來到第三天，東泰高中12/16上午迎戰三重商工，現場湧入1300多名在地應援團，其中東泰高中就有900多名師生搭乘遊覽車到場助陣。東泰也在主場氣勢全開，終場以110比39大勝三重商工，球隊更希望透過複賽，提前為八強賽拉高比賽強度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUaTIBl5pc5w%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UaTIBl5pc5w/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 接住隊友傳球， 許恩翔在空中順勢上籃，漂亮完成空中接力，場邊也響起熱烈的歡呼聲。
 
@@ -738,7 +784,7 @@ HBL高中籃球甲級聯賽複賽來到第三天，東泰高中12/16上午迎戰
 
 長期致力巴西原住民族土地權利保障的領袖拉奧尼（Raoni Metuktire），在巴西當地時間14號逝世，享耆壽94歲。過往推動原住民族保護區及傳統領域劃設，對巴西原住民族影響深遠。巴西總統魯拉也宣布，全國哀悼三天。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F-lFjRBj3Nes%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-lFjRBj3Nes/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 巴西重要的原住民族領袖Raoni Metuktire在當地時間12/14因病逝世，享耆壽94歲。巴西總統魯拉人在美國參與G20峰會，也透過社群宣布全國哀悼三天。
 
@@ -760,7 +806,7 @@ Raoni的事蹟使他曾獲諾貝爾和平獎提名，去年也獲得Liberatum文
 
 平埔原住民族群取得法定身分後，相關權益如何落實，成為接下來的法制課題。中部平埔族群青年聯盟質疑，政府透過預算決議及行政函文，要求各部會將部分法規所稱的原住民區分為山地及平地原住民，將平埔原住民族群排除在部分現行原住民族法規的保障範圍之外；原民會則強調，是依照法律的立法意旨向各部會說明適用規定，目前也已經啟動了跨部會法規盤點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FlFTiTpEjXfI%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/lFTiTpEjXfI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 中部平埔族群青年聯盟發言人 Kaisanan Ahuan(王商益)：「我們認為平埔原住民就是原住民，所以原基法的原住民定義，本身就應該包含了平埔原住民。」
 
@@ -790,7 +836,7 @@ Raoni的事蹟使他曾獲諾貝爾和平獎提名，去年也獲得Liberatum文
 
 立法院今天（16）審查教師待遇條例，預計要調整教師停聘後復職的相關權益，以及輔導老師的加給。不過各界也關注，與教師權益息息相關的校事會議情況，目前教育部是朝退場方向執行，也與各方討論中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZfThqU213go%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/ZfThqU213go/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 配合今年教師法修正，立法院12/16審查教師待遇條例，老師因爭議遭停聘，後來經法律救濟或調查而恢復教職，應補發停聘期間未領的薪資。因為依照目前現行法規，老師只能追回停聘期間的本薪。而在教師法修正後，改為本薪加學術研究加給。不過這次審查教師待遇條例，不少立委呼籲地域加給也得一併追回。
 
@@ -816,7 +862,7 @@ Raoni的事蹟使他曾獲諾貝爾和平獎提名，去年也獲得Liberatum文
 
 台灣教師聯盟公布「2026教育十大紀事」，盤點今年教育現場面臨的挑戰，其中少子化下高中職學生學籍喪失人數，十年間增加超過一倍，凸顯學生學習支持與教育資源配置仍有待檢討。另外，科技與雙語教育如何縮短城鄉差距，也成為教育改革的重要課題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FTp1_4Qbduf8%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Tp1_4Qbduf8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 透過口號，表達對教育現場面臨的挑戰，從少子化、學生受教權，到教師工作環境及科技發展，都牽動台灣下一代的學習。長期關注教育政策的台灣教師聯盟，15日公布「2026教育十大紀事」，盤點年度教育議題，也藉此提出未來改革方向。
 
@@ -842,7 +888,7 @@ Raoni的事蹟使他曾獲諾貝爾和平獎提名，去年也獲得Liberatum文
 
 醫療機構以留任獎金或加薪為誘因，要求護理師簽署長期合約，卻暗藏離職須賠償高額違約金的綁約陷阱，12/16多名護理師在工會陪同下召開記者會，控訴院方行為，呼籲衛福部與勞動部正視血汗現況，別讓留任美意淪為限制離職的工具。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcM35n490jVk%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/cM35n490jVk/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 「加薪是騙局！合約是陷阱！醫院養套殺，政府還裝傻？」
 
@@ -870,7 +916,7 @@ Raoni的事蹟使他曾獲諾貝爾和平獎提名，去年也獲得Liberatum文
 
 為了改善護理人員過勞問題，衛福部原先承諾在明年（116）底前全面實施三班護病比，不過，考量各級醫院及不同地區的護理人力差異，衛福部決定採取分階段實施，其中原住民族地區的醫院更要等到後年（117）5月才上路。由於實施時程與當初的承諾有所落差，引起部分護理團體不滿。此外，有立委認為，原鄉並非缺乏護理人才，而是缺乏合適的就業環境，建議政府應積極改善，而非延後實施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FTrsy63YOs_Q%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Trsy63YOs_Q/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 不滿衛福部延後三班護病比的實施時程，護理團體12/15冒著寒風來到立法院前抗議。因為早在今年（115）5月，衛福部長石崇良就承諾，要在明年（116）底前全面實施三班護病比。根據衛福部公布的實施時程，醫學中心將在明年5月1號率先上路，區域醫院則是在後年（117）元旦，至於地區醫院，以及花東、離島和原住民族地區的醫院，則要等到後年5/1才實施。
 
@@ -898,7 +944,7 @@ Raoni的事蹟使他曾獲諾貝爾和平獎提名，去年也獲得Liberatum文
 
 政府近年投入不少資源，從長照、社會福利到原住民族健康照護，都是希望讓民眾獲得更完善的照顧。不過，現行政策仍有不足，朝野立委12/15在立法院質詢時，分別針對第一線照護人員的行政負擔、都會族人的健康照護等問題提出多項建議，希望政府在擴大服務的同時，也能兼顧現場的實際需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FezoTnoPDjoQ%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/ezoTnoPDjoQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 政府近年不斷擴大長照及社福服務，不過，有立委指出，現在第一線照護人力明顯不足，除了有個案要照顧外，還要處理不少行政業務，因此要求衛福部簡化行政流程。
 
@@ -922,7 +968,7 @@ Raoni的事蹟使他曾獲諾貝爾和平獎提名，去年也獲得Liberatum文
 
 台9線南迴公路發生落石傷人事故，12/15在金崙往多良的南下路段，一名機車騎士疑因輾壓路面落石，導致自摔受傷，所幸送醫後無生命危險。當地居民表示，該路段平時就不時有落石掉落，若遇上天候不佳，情況更為嚴重，而公路局近年除了已施作邊坡防護工程及落實加強道路巡查，也提醒用路人行經該路段時，務必提高警覺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0Eqq7e7zHr4%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/0Eqq7e7zHr4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 一顆顆大小不一的石塊，從山壁掉落至路面，這裡是台9線南迴公路399.7公里處，金崙往多良的南下路段，12/15一名機車騎士，疑似輾壓路面落石，導致車輛失控自摔，造成臉部及四肢挫傷，所幸送醫後無生命危險。當地居民表示，這處山壁平時就不時有落石掉落，若遇上天候不佳或連續降雨，落石情況更為嚴重，也讓經常行經這個路段的用路人相當擔憂。
 
@@ -946,7 +992,7 @@ Raoni的事蹟使他曾獲諾貝爾和平獎提名，去年也獲得Liberatum文
 
 近期水利署第九河川分署，在花蓮馬太鞍溪北岸進行土地取得作業，範圍分成「50公尺內」以及「50公尺到740公尺」兩大類，不過，九河分署統統引用「土地徵收條例」，還要求地主在12月31日前回覆要不要賣地，這樣的做法，引發當地居民和學者的質疑，認為不僅於法無據，收購機制也很不合理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FGSsNKsjbG5s%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/GSsNKsjbG5s/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 砂石車在臨時運輸道路，來來回回的載運堰塞湖沖刷下來的沙土，送往位在鳳林鎮Takomo（世耕地）的暫置場，而在數個月的堆置後，大量的沙土已經堆積如山。
 
@@ -976,7 +1022,7 @@ Raoni的事蹟使他曾獲諾貝爾和平獎提名，去年也獲得Liberatum文
 
 傳統織布不只是工藝技術，也承載著布農族的生活記憶與文化智慧。南投縣信義鄉原住民文化館今年開設四大文化課程，邀請在地講師帶領族人學習傳統技藝，並透過《布齊而遇》的成果聯展，呈現布農族傳統地織技術文化傳承的學習成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FbVXAzcbGL0k%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/bVXAzcbGL0k/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 經緯線交錯，透過雙手一點一滴編織的織文，呈現布農族傳統服飾的工藝特色。對布農族而言，織布不只是生活技術，也蘊含家族記憶與圖騰象徵。南投縣信義鄉原住民文化館透過傳統技藝課程，讓族人重新接觸工藝，認識其中的文化意涵。
 
@@ -1004,7 +1050,7 @@ Raoni的事蹟使他曾獲諾貝爾和平獎提名，去年也獲得Liberatum文
 
 115年度全國原住民族文化館績優表揚12/10登場，各地人員齊聚。原民會及原民文化發展中心指出，未來將持續文物返還、交流等計畫，持續促進文化傳承。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FWdLEsVil5T0%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/WdLEsVil5T0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 新北烏來泰雅民族博物館獲得115年度原文館考評特優金賞館肯定，回顧這年克服館藏有限等限制，也遠赴歐洲考察並簽署MOU，逐漸找回族人對文物歷史的詮釋權，同時對傳統物件展開多方討論。
 
@@ -1032,7 +1078,7 @@ Raoni的事蹟使他曾獲諾貝爾和平獎提名，去年也獲得Liberatum文
 
 HBL男子組12強複賽，能仁家商延續前一戰氣勢，面對南湖高中展現強烈進攻火力，首節就取得雙位數領先。儘管南湖下半場一度將分差追近到8分，能仁仍穩住陣腳，靠著團隊防守與謝瑋恩單場27分的表現，終場以91比74收下二連勝。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9Qh6dTGFyI0%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/9Qh6dTGFyI0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 一開賽，能仁家商延續前一戰的氣勢，進攻端火力全開，第一節就打出28比15的攻勢，迅速拉開比分差距 。即使南湖高中試圖透過換人調整節奏，能仁仍掌握比賽主導權，上半場結束以54比36取得領先 。
 
@@ -1058,7 +1104,7 @@ HBL男子組12強複賽，能仁家商延續前一戰氣勢，面對南湖高中
 
 新竹尖石鄉秀巒村是知名賞楓勝地，不過今年受到氣溫偏暖影響，楓葉遲遲沒有轉紅，連帶衝擊上山人潮與周邊商機。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fb9DrNnEeyJc%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/b9DrNnEeyJc/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 記者 Sayun（黃容媞）：「記者現在所在的位置，在新竹尖石鄉的秀巒村，往年秋冬之際，許多遊客都會上山賞楓旅遊，不過今年因為氣候偏暖的影響，楓紅的時間比較晚，也連帶著影響到部落的觀光旺季，也跟著延後。」
 
@@ -1084,7 +1130,7 @@ HBL男子組12強複賽，能仁家商延續前一戰氣勢，面對南湖高中
 
 曾效力日本職棒，目前效力中華職棒富邦悍將的張奕，最近來到花蓮玉里高中指導棒球隊選手，透過自身豐富的職棒經驗，從基本動作、投球技巧到比賽觀念，與球員們分享實戰心得。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E6%97%85%E6%97%A5%E5%A5%BD%E6%89%8B%E5%BC%B5%E5%A5%95%E5%89%8D%E9%80%B2%E7%8E%89%E9%87%8C-%E8%A6%AA%E6%8E%88%E8%81%B7%E6%A3%92%E5%AF%A6%E6%88%B0%E5%BF%83%E6%B3%95.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/titv-images.tellustek.com/2026/12/%E6%97%85%E6%97%A5%E5%A5%BD%E6%89%8B%E5%BC%B5%E5%A5%95%E5%89%8D%E9%80%B2%E7%8E%89%E9%87%8C-%E8%A6%AA%E6%8E%88%E8%81%B7%E6%A3%92%E5%AF%A6%E6%88%B0%E5%BF%83%E6%B3%95.jpg?w=1200&ssl=1&quality=75"></div>
 
 張奕親自示範投球、傳球，以及暖身、肌群伸展等訓練動作，讓球員近距離觀摩職業選手的專業技巧。為了提升棒球隊的訓練品質與運動技術，玉里高中特別邀請曾效力日本職棒、目前效力中華職棒富邦悍將的張奕到校，分享職業賽場經驗，並親自指導球員訓練。
 
@@ -1108,7 +1154,7 @@ HBL男子組12強複賽，能仁家商延續前一戰氣勢，面對南湖高中
 
 HBL高中籃球聯賽複賽來到第二天，高苑工商對上彰化縣成功高中。高苑開賽外線火燙，一度領先14分，不過成功高中第二節靠著防守包夾、快攻追分，中場只落後1分，下半場再把握攻勢，終場成功高中以89比65逆轉擊敗高苑工商。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FkaVu5TjcPXU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/kaVu5TjcPXU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 HBL複賽第二天，高苑工商對上彰化成功高中。高苑開賽時，外線手感火熱，接連投進三分球，第一節打完，成功高中15比26落後。
 
@@ -1136,7 +1182,7 @@ HBL複賽第二天，高苑工商對上彰化成功高中。高苑開賽時，�
 
 聖誕節將近，由多個企業、社區及個人共同響應，走進台中市和平區環山部落平等國小，為偏鄉學童送上聖誕禮物，希望透過實際行動，把節日祝福與關懷帶進山區校園。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQ7l-5mXPuvU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Q7l-5mXPuvU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 翻越山路，愛心夥伴將精心準備的聖誕禮物，送進最偏遠的Sqoyaw（環山）部落，走進百年歷史的平等國小，透過抽號碼方式讓孩子依序領取，在陪伴與互動中，讓偏鄉學童感受社會關懷，也為校園增添節日歡樂氣氛。
 
@@ -1162,7 +1208,7 @@ HBL複賽第二天，高苑工商對上彰化成功高中。高苑開賽時，�
 
 聖誕節即將來臨，各部落教會等團體如火如荼準備相關活動，而在都會地區的族人也正積極籌備當中。在臺北市的萬民敬拜禱告中心，選在聖誕節前夕辦理《聖誕特快車》活動，吸引不少原民青年參與。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FAjk3Y5Hnlso%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Ajk3Y5Hnlso/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 濃厚溫馨的聖誕節氛圍布置，位在臺北市的萬民敬拜禱告中心，12/13舉辦「聖誕特快車」活動，吸引不少原民青年參與。
 
@@ -1184,7 +1230,7 @@ HBL複賽第二天，高苑工商對上彰化成功高中。高苑開賽時，�
 
 桃園市原住民族學生語言競賽初賽12/15登場，有12支隊伍參賽。學生從開學、暑假就開始準備，有人上場前直呼緊張，也有人已經多次參賽、信心十足；各組第一名將代表桃園市參加全國賽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FIpP-5QD3uc4%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/IpP-5QD3uc4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 比賽還沒開始，學生們先一起喊話，替自己加油。桃園市原住民族學生語言競賽初賽登場，參賽隊伍把平時練習的族語帶進賽場。
 
@@ -1210,7 +1256,7 @@ HBL複賽第二天，高苑工商對上彰化成功高中。高苑開賽時，�
 
 歷經一年多的風風雨雨，桃園KIRI國際原住民族文創園區在市府與原OT廠商解約後，迎來新的經營階段。除了商家租金大幅調降，園區環境及買氣也逐漸改善。不過，如何維持穩定人流及改善園區設施，仍是市府接下來要努力的方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FL2gJOevxWZ4%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/L2gJOevxWZ4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 延燒多時的桃園KIRI國際原住民族文創園區委外經營爭議，隨著桃園市府與原OT廠商解約，終於告一段落。而市府接管後，過去讓商家苦不堪言的租金問題，也有了大幅改善。
 
@@ -1236,7 +1282,7 @@ HBL複賽第二天，高苑工商對上彰化成功高中。高苑開賽時，�
 
 因應部落農村缺工，並提升原鄉特色作物生產效率，台東區農業改良場12/15在延平鄉舉辦小米機械化採收觀摩會，現場示範改良後的聯合收穫機，將一分地採收時間從人工兩天縮短到一小時內，不過農機造價高達兩百萬，未來計畫朝代耕模式推廣，減輕小農負擔。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FEB1PhfrwWRE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EB1PhfrwWRE/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 大型聯合收穫機開進小米田，機器所到之處，成排小米整齊割下，飽滿的小米穗捲進機身，經過脫穀、風扇篩選，金黃的小米粒就能直接收集完成，相較過去一個人採收一分地，大約需要2天時間，透過機械化收割，台東農改場預估能縮短在45到60分鐘內完成，大幅縮減人力與時間成本。
 
@@ -1262,7 +1308,7 @@ HBL複賽第二天，高苑工商對上彰化成功高中。高苑開賽時，�
 
 新竹尖石鄉近日有民眾在社群反映，鄉內道路缺乏減速裝置。儘管部分路段設有相關設施，但族人認為仍有改善空間，期盼相關單位持續關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fv8EtQF1NKI0%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/v8EtQF1NKI0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 日前有民眾在社群平臺發文，指出新竹尖石鄉的部落道路缺乏減速設施。記者實際走訪發現，部分通學路段已劃設減速標線與警示牌，但除了設置不夠普及，轉彎處的反光鏡也破損未修，加上車輛行經速度偏快，存在安全隱憂。
 
@@ -1286,7 +1332,7 @@ HBL複賽第二天，高苑工商對上彰化成功高中。高苑開賽時，�
 
 內政部警政署刑事局12/11推出了三部防詐微電影，改編自常見的詐騙手法，邀請演員鄭人碩、于子育領銜主演，希望透過戲劇情境讓民眾提高警覺、守住荷包。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXzEySJv6lJo%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/XzEySJv6lJo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 刑事局12/11舉辦全新防詐騙影展首映會，打破過去政令宣導形式，將假交友投資、假檢警與二次詐騙手法，分別改編為愛情、諜報與科幻駭客題材短片。
 
@@ -1312,7 +1358,7 @@ HBL複賽第二天，高苑工商對上彰化成功高中。高苑開賽時，�
 
 花蓮野生動物狂犬病疫情持續受到關注，近一年已累計檢出10例陽性案例，包括8隻鼬獾及2隻白鼻心。近日壽豐鄉池南村又傳出民眾疑似遭鼬獾咬傷，縣府呼籲民眾提高警覺，避免接觸野生動物，降低感染風險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9wc5vMCsqlE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/9wc5vMCsqlE/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 花蓮縣議員林品仰表示，池南村是觀光景點，近期發生民眾遭野生動物咬傷事件，希望縣府加強防疫宣導，提供居民及遊客正確資訊，避免影響地方觀光。
 
@@ -1334,7 +1380,7 @@ HBL複賽第二天，高苑工商對上彰化成功高中。高苑開賽時，�
 
 立法院明天（16）將審查災害防救法修正草案，而草案內容除了要強化政府的防救災量能，也將建立地方防災協作機制。不過有民團指出，這次修法不僅缺乏與民間溝通，對於地方災後長期的重建需求，也沒有充分考量，呼籲政府應多聽取地方聲音。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FYhSs_KUtWVo%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/YhSs_KUtWVo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 為了強化國內防災量能，行政院今年8月提出《災害防救法》修正草案，除了要成立防救災專責機關，也要在各地公所設置防災協作中心。不過，就在修正草案審查前一天（15），有民間團體站出來，指出這次修法缺乏與民間的充分溝通。
 
@@ -1364,7 +1410,7 @@ Cilah鹽巴工作站長 Kulas Umo：「這次的修法應該要把，部落他�
 
 睽違14年，日本武士隊將在2027年3/6-7兩天，再度來臺進行交流賽。這次將與總教練高志綱領軍的TEAM TAIWAN對決。而這場交流賽也被視為臺灣挑戰年底世界十二強賽的重要熱身。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZXWubQFmGQs%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/ZXWubQFmGQs/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 由中華職棒各球團應援代表女孩活力揭開序幕，臺日棒球交流賽明年3月6日、7日將在大巨蛋登場 。
 
@@ -1392,7 +1438,7 @@ TEAM TAIWAN總教練 高志綱：「旅外也會納入考量，日職那邊是�
 
 UBA女籃賽場上，台北市立大學迎戰台北大學，大一新秀高喜恩替補上陣，短短17分鐘就攻下18分，刷新個人UBA單場得分紀錄，幫助球隊一路掌握比賽節奏，終場北市大以38分領先收下勝利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FAn5zLtRHK3g%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/An5zLtRHK3g/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 替補上場就來一記三分球，台北市立大學的大一球員高喜恩展現進攻手感，在17分鐘內攻下18分，不僅刷新個人UBA單場得分新高，也成為場上亮點。UBA女籃北市大對上台北大學，第一節就靠著穩定的進攻節奏，逐漸拉開比分，展現強勢氣勢，也奠定勝基。
 
@@ -1416,7 +1462,7 @@ UBA女籃賽場上，台北市立大學迎戰台北大學，大一新秀高喜�
 
 歲末年終，花蓮卓溪鄉公所舉辦族語聖詩歌傳愛活動，集結全鄉19個教會與團隊，用不同族語接力獻唱聖詩，並結合苦茶油等在地產業市集，傳遞平安祝福。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FqtY28q_I3Fc%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qtY28q_I3Fc/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 《部落共好－族語聖詩歌傳愛》活動，邀集卓溪全鄉19個在地教會及展演團隊接力獻唱，透過純淨而充滿力量的歌聲，以不同原住民族語詮釋聖詩，不僅展現族語文化的豐厚底蘊，也將歲末的愛與平安祝福傳遞給每一位參與者 。
 
@@ -1440,7 +1486,7 @@ UBA女籃賽場上，台北市立大學迎戰台北大學，大一新秀高喜�
 
 全國語文競賽原住民語個人在12/13在基隆熱鬧登場，其中代表新北市出賽的王陳家三兄妹都是太魯閣族，但大哥比的是高中組太魯閣族語朗讀，二妹及小妹分別參加德鹿谷賽德克語的比賽，他們表示因為語言高度互通，在老師推薦下，兩位妹妹就開始嘗試用德鹿谷賽德克語比賽，從語言開始接觸文化，也慢慢開始認識自己。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOpm3NdDwtY0%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Opm3NdDwtY0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 選手休息室裡，身穿族服的大哥反覆練習朗讀，老師在旁提醒發音；另一頭，小妹也抓緊時間熟悉講稿。兩人是這次代表新北市出賽的選手，明明都是太魯閣族，但大哥參賽的項目是太魯閣族語朗讀，二妹及小妹參加的卻是德鹿谷賽德克語情境式演說以及朗讀，讓外界相當好奇。
 
@@ -1466,7 +1512,7 @@ UBA女籃賽場上，台北市立大學迎戰台北大學，大一新秀高喜�
 
 115學年度HBL男子組12強複賽，錦和高中首戰對上基隆商工。這場比賽不僅攸關八強門票，更上演錦和「前後任教頭」的正面交鋒，現任總教練賴運昌，帶領球隊擊敗前任教練張立杰領軍的基商，終場以89比85驚險搶下首勝，也替接下來的八強卡位戰打出氣勢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0NdY6HZYh2M%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/0NdY6HZYh2M/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 115學年度HBL男子組12強複賽登場，錦和高中首戰碰上基隆商工，並以89比85收下第一場勝利。場上除了是攸關八強資格的關鍵賽事，也有一段教練傳承的故事。過去曾帶領錦和打進八強的基隆商工教練張立傑，如今帶著基商與昔日球隊正面交手，再次與前東家站上12強舞臺，心中也有不同感觸。
 
@@ -1492,7 +1538,7 @@ UBA女籃賽場上，台北市立大學迎戰台北大學，大一新秀高喜�
 
 HBL男子組12強複賽第一天，能仁家商就打出精彩一戰。今年面臨陣容換血的能仁，首戰就碰到上屆衛冕軍松山高中，開賽一度落後超過20分，球隊仍沒有放棄，在傷癒歸隊的葉以勒帶動下，下半場逐步追回比分，終場以69比66逆轉擊敗松山。由於今年A組強隊雲集，能仁這一勝也替接下來拚進八強拿下關鍵的優勢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUstVIvLeeX4%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/UstVIvLeeX4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 HBL男子組12強複賽，能仁家商面對上屆衛冕軍松山高中，以驚人韌性上演精采的逆轉勝，終場以69比66、3分的領先拿下勝利 。
 
@@ -1522,7 +1568,7 @@ HBL男子組12強複賽，能仁家商面對上屆衛冕軍松山高中，以驚
 
 U18富邦城市邀請賽在新北市舉行，12/14上午彰化縣代表隊首戰迎戰韓國首爾藍。彰化前半段攻守一度不順，五局上半把握滿壘機會，打下關鍵分數，拿下首勝。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FdyZWOw0mOxU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/dyZWOw0mOxU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 滿壘時刻，吳哲愷敲出一壘安打，送回壘上兩名隊友，板凳席的隊友們情緒激動、替隊加油打氣，彰化再添兩分，比數來到5比2。
 
@@ -1546,7 +1592,7 @@ U18富邦城市邀請賽在新北市舉行，12/14上午彰化縣代表隊首戰
 
 族語傳承不只在課堂，也來自生活中的日常對話。泰雅語推青年團舉辦《linhuyan mrkyas Tayal－青年族語論壇》迴響場次，邀請六位青年以族語分享學習歷程，並從古調、部落故事到AI語料標註及Podcast等面向，交流族語傳承的多元實踐，讓族語在年輕世代的生活中持續延伸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKUm577dQbDg%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/KUm577dQbDg/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 臺下觀眾專注聆聽，不時低頭做筆記，紙上除了中文，也記錄著泰雅族語羅馬拼音 。臺上則是青年以泰雅族語分享自身經驗，讓族語不只是討論的主題，更成為現場交流的語言 。這是由泰雅語推青年團、泰雅語推組織及清華大學原住民語言學習中心共同舉辦的《從族語出發，說我們的文化與未來》青年論壇迴響場 。
 
@@ -1570,7 +1616,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 平埔原住民族群復權歷程持續推進，相關法制化也讓族群身分認定進入新的階段。國立自然科學博物館推出《臺灣平埔原住民族復權特展》，呈現近年各地復權發展，同時舉辦2026平埔論壇，邀集族群代表、學者及民眾交流，從不同角度檢視復權後的實際需求與制度挑戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F-rp7hTCOt24%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/-rp7hTCOt24/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 透過歷史文獻、影像與文化資料，帶領民眾認識平埔原住民族群的復權行動，近年逐步從地方倡議延伸至政府政策與公共參與。國立自然科學博物館透過展覽，整理各地近兩年推動過程中的發展，讓民眾從法制面認識平埔原住民族群的復權歷程 。
 
@@ -1600,7 +1646,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 平埔原住民族群身分法在去年（114）上路之後，相關權益如何落實，仍有不同看法。近期中部平埔族群青年聯盟質疑，政府透過行政函文及預算主決議限縮適用範圍，而原民立委伍麗華、鄭天財也分別從身分認定及立法制度提出不同主張。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FVbu_Ie64hc8%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Vbu_Ie64hc8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 寫著「平埔原住民就是原住民，不應再以行政手段製造排除」，中部平埔族群青年聯盟日前發出聲明質疑，政府在平埔族群權益保障上進展有限，卻透過行政函文及預算主決議，要求各部會限縮平埔族群適用現行原住民族相關法規的範圍，形同排除族群權益保障 。
 
@@ -1626,7 +1672,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 花蓮壽豐鄉臺11線與花蓮大橋西側路口，12/13下午發生逆向對撞車禍，一名男子疑似路況不熟誤闖對向車道，與迎面而來的轎車正面撞上，所幸無人受傷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fy2bga5xEmY8%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/y2bga5xEmY8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 畫面中白色轎車沿路行駛，卻一路開進對向車道，下一秒直接與迎面而來的車輛正面撞上。13日下午4點半左右，花蓮壽豐鄉臺11線與花蓮大橋西側路口，兩輛白色自小客車在橋頭迎面碰撞，車頭緊緊貼在一起，引擎蓋與保險桿受損。
 
@@ -1648,7 +1694,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 屏東來義鄉義林村近日因遊客尋找停車位，引發溝通誤會。有民眾在網路反映，部落集會所未開放、廁所上鎖，質疑對遊客不友善。對此，義林村長隨即發文說明當晚情況，希望釐清誤解，也呼籲遊客與公部門共同維護部落環境，在尊重部落生活與觀光需求之間取得平衡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F5obuz8PHpKM%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/5obuz8PHpKM/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 日前有外地遊客開車前往屏東來義鄉義林村旅遊，事後卻在社群平臺發文反映想在當地停車卻被告知未對外開放，周邊廁所也上鎖，認為對遊客不夠友善，引發網友討論 。對此，來義鄉義林村長隨即發文說明，集會所周邊平時由部落自主管理、並未對外開放；當晚發現有外地休旅車停放，上前關心詢問時雙方溝通出現落差，期間也發現男廁原本固定的鎖頭一度不見，只好先用鐵絲固定門扇 。不過考量山區天色已晚、遊客不熟路況，基於安全最後仍同意讓對方暫停一晚，隔天巡視時鎖頭也已經找回 。
 
@@ -1670,7 +1716,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 為了建構部落土地利用與管理制度，台東普悠瑪部落與台東縣政府合作，共同推動「Patatallu 共管計畫」，雙方經過了一整年的山林踏查與對話，日前還特別舉辦成果展，還同步發表年度紀實影片，帶領族人從歷史根源出發，一步步建立屬於自己的部落治理模式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FolFbNsDoCX8%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/olFbNsDoCX8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 展場裡一張張珍貴的歷史照片與田調紀錄，訴說著 Patatallu 南王山與普悠瑪部落相關的淵源與故事，由台東縣政府與普悠瑪部落共同舉辦地的 115 年 Patatallu 共管計畫成果展，以「『管』你什麼事？」為主題，希望透過展覽完整呈現部落組織與議事運作機制。
 
@@ -1692,7 +1738,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 臺灣高科技產業用電需求持續增加，企業對再生能源的需求也日益提高。隨著臺積電等企業加入RE100倡議，地熱等再生能源如何加速開發、突破技術與成本瓶頸，也成為立法院教文委員會12/14的質詢焦點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRMyDyZV2Eog%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/RMyDyZV2Eog/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 臺灣高科技產業持續發展，用電需求也隨之增加，如何兼顧供電穩定與能源轉型，成為政府面臨的課題 。國際再生能源倡議組織推動的RE100，號召全球企業承諾在2050年前全面使用再生能源，臺積電也是倡議成員之一 。立委伍麗華在立法院質詢時，關注地熱能源開發進度，要求國科會說明如何協助突破相關瓶頸 。
 
@@ -1714,7 +1760,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 立法院12/14舉行社會救助法修法方向公聽會，由於社會救助法超過十年沒有大修，各團體及學者紛紛表達立場。尤其在判定中低收入戶資格，採家戶計算方式，以及設定虛擬所得等方式，不少與會人士呼籲調整。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcWeKuKJbbDo%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/cWeKuKJbbDo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 社會救助法超過十年沒有大修過，12/14立法院展開修法方向公聽會。有民間團體及立委鎖定長久以來原保地以及禁伐補償被列入收入，而影響族人中低收入資格問題。
 
@@ -1740,7 +1786,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 這個月初開放查詢明年度教召資訊，之後網路上一片哀嚎。因為教召制度除了改為每年一召，教召天數也延長14天。但這14天不只一般民眾有疑慮，現在也有許多雇主擔心，這麼長的教召時間，薪資照給但還要重新安排相關人力，恐怕成本費用造成負擔。國防部長顧立雄12/14指出，會再研議。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fu9T_G8WkP84%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/u9T_G8WkP84/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 國軍教召從兩年一召改為一年一召，且集中四年完成，累計四次後就能解除教召編管。只不過教召一次就是14天，引起各界討論。
 
@@ -1768,7 +1814,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 南投信義鄉公所，舉辦全鄉部落文健站聯合成果發表會，來自11個部落文健站的長輩熱情參與，現場除了展現長輩平日的運動健身，以及預防延緩失能的亮眼成果，還有精緻的手作工藝與族語展現，藉此機會也讓長輩跨部落交流聯絡情感，場面是格外地溫馨與熱鬧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FVmV0RDYE5ro%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/VmV0RDYE5ro/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 長者上臺表演展現笑容也充滿活力，南投信義鄉公所舉辦，全鄉部落文健站聯合成果發表會，共有11個部落文健站長輩及照服員出席參加，就連部落村長代表等，也都前來共襄盛舉，宛如一場別開生面的嘉年華會。
 
@@ -1792,7 +1838,7 @@ Pasang表示，這場論壇也是泰雅語推青年團今年最後一場活動�
 
 第五屆G-EIGHT獨立遊戲展在台北登場，今年集結來自9個國家的172組參展團隊，展出超過260款遊戲，規模創下歷屆新高。其中，有遊戲開發團隊將布農族傳說、歲時祭儀及部落文化融入大富翁的遊戲玩法，希望透過遊戲為原民文化提供不同管道的推廣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FnqOXJPdvgcU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/nqOXJPdvgcU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 大門一開，民眾迫不及待湧入會場，另一頭遊戲攤位前，也能看到不少民眾準備試玩。這裡是第五屆G-EIGHT獨立遊戲展，今年（115）集結來自9個國家的172組參展團隊，展出超過260款遊戲，規模創下歷屆新高。
 
@@ -1816,7 +1862,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 小米收成後，布農族人會舉行進倉祭，把新米迎進穀倉，也把舊米分享給有需要的族人。新北市今年最後一場歲時祭儀，12/12上午由布農族進倉祭在新北市原力廣場畫下句點，現場也安排體驗活動，邀請民眾一起認識布農族文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FSWf1vdwyirQ%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/SWf1vdwyirQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 背著小米，環繞祭場吟唱，族人們神情嚴肅莊重，這裡正在舉行布農族的進倉祭 。
 
@@ -1844,7 +1890,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 全國語文競賽原住民族語個人賽，來自各地的選手齊聚基隆。其中，屏東縣20位學生搭車北上參賽，家長也自費組成親友團陪伴，只為了在孩子上場時給他們支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff_HawCJYJ5w%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/f_HawCJYJ5w/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 休息室裡，家長們對著鏡頭大聲替孩子加油，他們是從屏東北上的親友團，為了陪孩子站上全國賽舞臺，家長不惜自掏腰包、長途搭車前來，有家長坦言孩子還沒比賽就緊張得不得了 。
 
@@ -1872,7 +1918,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 臺灣今年已經正式啟動碳費制度，首波針對年碳排2.5萬噸以上的大廠開徵，原民會也開始實施碳匯示範場域計畫，而碳匯市場和部落又有什麼關係，部落是否能一步步走向碳權交易，我們請Iku用淺顯易懂的方式，來告訴族人朋友。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJNu1Lq-198w%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/JNu1Lq-198w/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 全球暖化造成極端氣候，這幾年大家一定都很有感覺，颱風一來雨就下得特別急，常常一夕之間，部落的路就斷掉，農作物也跟著泡湯了。這背後最大的原因，正是平均氣溫持續上升，也就是地球發燒了，空氣裡累積了太多的二氧化碳，而現在全世界都在想辦法要幫地球退燒，光是靠著工廠減碳已經不夠，還得把空氣裡多出來的二氧化碳「吸回來」，這時候關鍵的做法就是「碳匯」。但碳匯到底是什麼？簡單來說，它就是大自然的「吸碳倉庫」，像是部落周邊樹林、竹子、泥土，只要能把二氧化碳「吸進去鎖起來」的，通通都是碳匯，族人朋友們所居的原鄉地區，就是臺灣最大的吸碳倉庫。
 
@@ -1898,7 +1944,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 全國語文競賽決賽12/12開始在基隆登場，12/13上午在仁愛國小舉行原住民族語朗讀、演說及情境式演說等項目，現場聚集各族學生及社會組的參賽者，大家把握上場前的時間反覆練習，準備在全國賽的舞臺中一較高下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fad9i-bHp8Vg%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/ad9i-bHp8Vg/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 手拿講稿、一句一句練習族語，選手們神情專注，老師也在旁陪著練習、提醒 。
 
@@ -1922,7 +1968,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 台鐵南迴線12/13發生電力故障，造成列車一度受困在隧道內，影響南迴沿線部落族人與旅客行程，所幸人員全數平安，目前已恢復通車。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F8Ygnf5Lxk1k%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/8Ygnf5Lxk1k/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 大批旅客提著行李在月臺和剪票口焦急等待，台鐵428次列車12/13晚間7點多行經台東瀧溪到大武路段時，因電車線斷電，導致列車一度受困在大竹一號隧道內。
 
@@ -1946,7 +1992,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 宜蘭縣政府12/11舉辦文健站成果交流活動，邀集全縣22處文健站的長者、志工及照服員齊聚一堂，透過展演、成果展示及表揚活動，分享各站服務成果，也讓不同部落的長者有機會相聚交流，展現原鄉長者的活力與文化特色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FO3fXUP9u4Uk%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/O3fXUP9u4Uk/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 來自宜蘭全縣22處文健站的長者、志工及照服員齊聚一堂，首先透過隊呼喊出活力，展現各站的精神。
 
@@ -1976,7 +2022,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 時間飛逝，很快又到一年的尾聲，歲末節慶活動頻繁，民眾熬夜、飲酒或用藥不規律，再加上冬季氣溫變化大，都可能增加腦中風風險。醫師提醒，尤其原鄉及偏遠地區民眾，受到交通距離及醫療資源限制，更要提高警覺，掌握中風徵兆，及早送醫，把握黃金治療時間。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FqYW_leP8vwA%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/qYW_leP8vwA/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 歲末將至，聖誕節、跨年等節慶活動接連登場，民眾作息也可能隨之改變。台灣腦中風學會舉辦歲末衛教記者會，提醒民眾，冬季氣溫變化大，若加上熬夜、飲酒及用藥不規律，都可能增加心血管負擔，提高腦中風風險。
 
@@ -1998,7 +2044,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 隨著高齡化社會來臨，越來越多中高齡勞工朋友持續在職場打拚。不過根據統計，從112年開始，「跌倒」已經躍升為職災傷病給付案件的第一名。為了守護東部勞工的職場安全，財團法人職業災害預防及重建中心，12/11特別在台東加開安全衛生宣導活動，不僅請來專科醫師傳授防跌祕訣，現場還提供心率變異分析檢測，保障勞工身心健康狀況。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FDK7fvLXADwo%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/DK7fvLXADwo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 隨著台灣邁入高齡化，45歲以上中高齡工作者比例逐年提高，而為了宣導職場安全，財團法人職業災害預防及重建中心，特別跟原民會台東就業服務辦公室合作舉辦「安全衛生宣導活動」，吸引許多中高齡勞工參與。
 
@@ -2022,7 +2068,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 隨著時代變遷，民眾獲取資訊的方式逐漸從傳統紙本報紙轉向手機、電腦等3C產品，臺東縣大武鄉公所也調整過去提供鄰長訂閱報紙的補助方式，從今年起改為發放「鄰長為民服務作業費」，每位鄰長每月可領取300元，全年任職可領取3600元，希望讓經費運用更符合現今基層服務需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB_-RUBNixsQ%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/B_-RUBNixsQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 協助政令宣導、傳遞村內各項訊息，以及反映居民需求，鄰長是地方基層行政重要的一環 。過去臺東縣大武鄉公所提供鄰長訂閱報紙的費用補助，不過隨著科技發展，民眾閱讀報紙的習慣逐漸改變，獲取資訊也多以手機、電腦等3C產品為主，因此公所從今年起將原有的報紙補助費用改為發放鄰長為民服務作業費 。
 
@@ -2046,7 +2092,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 台東太麻里地區農會近期傳出放貸與財務操作質疑，不少會員擔心存款受影響，12/11一早就趕到農會辦理解約；不僅如此，南迴線的達仁、金峰及太麻里鄉公所，明(116)年起也將把存放在農會的公庫資金轉存其他銀行，總金額超過4億元。對此，太麻里農會強調內部營運一切正常，公庫移轉是因為5年合約期滿，現階段不再代理相關公庫業務。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fs_ONHqU2kdk%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/s_ONHqU2kdk/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 一大早，就有存戶趕往台東太麻里地區農會信用部辦理解約，櫃臺前氣氛明顯緊繃，因為近期地方傳出，農會放貸流向不透明、財務操作爆出質疑聲浪，就怕畢生積蓄受到影響，部分農民會員，急著將存款轉出、提前解約，深怕風波擴大、血汗錢受到波及。
 
@@ -2074,7 +2120,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 12月正值臺東鬼頭刀漁期，但富岡漁市的拍賣臺上卻只見一尾，有魚販因為進不到貨，只能暫時停售。根據成功漁會統計，今年冬季漁獲截至目前約380公噸，低於前年的500多公噸。專家研判，海溫變化可能影響魚群洄游。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F3RhWs9lw26E%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/3RhWs9lw26E/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 拍賣還在進行，富岡漁市的臺面上，鬼頭刀卻只見到一尾 。12月正是臺東鬼頭刀的漁期，但劉姓船長說，早在今年清明前後，出海就已經捕不到多少鬼頭刀，而漁獲少，魚販進貨也跟著受影響 。
 
@@ -2100,7 +2146,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 烏尼囊關懷盃傳統射箭全國邀請賽12/12在桃園復興登場，今年首度增設幼幼組，一早與兒童組一起率先拉弓競技，讓幼兒園和國小低年級孩子從比賽中認識傳統文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FAFGdvIOoHoc%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AFGdvIOoHoc/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 開心射中靶紙，家人給予滿滿的情緒價值 ！115年尼囊關懷盃傳統射箭賽，一早就由幼幼組與兒童組開賽，不少小選手是第一次上場，也有人只練了短短幾天就來挑戰 。
 
@@ -2134,7 +2180,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 烏尼囊關懷盃原住民族少年文化推廣傳統射箭全國邀請賽今（12）天在桃園復興登場，匯聚全台近37支隊伍同場競技，透過大型賽事串聯各部落與學校進行傳統弓箭技藝交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FkxY1zW1aLm4%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/kxY1zW1aLm4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 115年烏尼囊關懷盃傳統射箭全國邀請賽12日在桃園市復興區三民里活動中心射箭場登場，吸引全台近37支隊伍齊聚，從幼兒園到國小高年級都有選手參與，展現各地推動傳統射箭的培訓成果 。
 
@@ -2160,7 +2206,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 離開部落到臺北求學，兩個泰雅年輕人相識相戀，二十多年後回到宜蘭南澳成家。新郎嵬浪・斗力和新娘倚惋・侯並12日在東岳籃球場舉辦婚宴，還安排族服走秀、文化見習和部落演出，邀請親友一起分享喜悅，也認識原住民族文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FiYekYJmn-TQ%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/iYekYJmn-TQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 穿上各族族服，親友們走上《原潮星光大道》，擺出Pose、秀出傳統舞蹈，臺下掌聲、歡呼聲不斷 。
 
@@ -2194,7 +2240,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 為了讓平埔原住民族群的需求獲得重視，臺南市政府12日辦理《臺南平埔族群聚落生活狀況及需求調查》說明座談會，公布問卷調查蒐集的族人意見，將作為政策規劃及資源投入參考。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUs3jjmj4pWI%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Us3jjmj4pWI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 隨著平埔原住民族群身分法施行，臺南市府為了解族人生活、文化傳承及實際需求，12日在臺南新化教會辦理《臺南平埔族群聚落生活狀況及需求調查》說明座談會，透過問卷及意見交流，蒐集族人對生活環境、文化傳承及福利政策看法，作為後續政策規劃與資源配置的參考。
 
@@ -2218,7 +2264,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 花蓮縣長選舉重新計票程序在11日正式完成，包括全縣344個投開票所，近17萬多張選票展開檢驗。但是在驗票後發現雙方差距僅有2百多票，爭議選票超過2000票，嚴重影響選舉公平性，張峻團隊呼籲檢調機關積極介入偵辦所有涉嫌違法情事，同時預計在12/19前正式跟花蓮地方法院提起訴訟。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FayLFEWnZBRg%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/ayLFEWnZBRg/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 高舉手板，質疑選舉結果的訴求，花蓮縣長重新計票程序在11日正式結束，但是卻出現非常多令人質疑的重大瑕疵。包含選票封袋破損拆封、選舉人名冊塗改及簽章異常、指印領票未加蓋證明印章以及選務人員擅自更換且未配戴識別證等4項違法事證。此外在驗票過程中還出現空白選票遺落校園抽屜、有效票混入空白用餘票袋還有縣長票袋錯裝鄉長選票等，種種荒腔走板的現象，顯示花蓮選務工程出現嚴重問題。
 
@@ -2242,7 +2288,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 原鄉網路建設逐步普及，但族人的數位應用能力仍有落差。立委伍麗華指出，原鄉上網普及率已接近一般地區，但行動支付、網路銀行及數位創作的使用率仍偏低，要求教育部整合資源，強化部落數位教育，讓族人真正具備運用數位工具的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E5%8E%9F%E9%84%89%E7%B6%B2%E8%B7%AF%E6%99%AE%E5%8F%8A%E6%87%89%E7%94%A8%E4%BD%8E-%E4%BC%8D%E9%BA%97%E8%8F%AF%E4%BF%83%E5%BC%B7%E5%8C%96%E6%95%B8%E4%BD%8D%E6%95%99%E8%82%B2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/titv-images.tellustek.com/2026/12/%E5%8E%9F%E9%84%89%E7%B6%B2%E8%B7%AF%E6%99%AE%E5%8F%8A%E6%87%89%E7%94%A8%E4%BD%8E-%E4%BC%8D%E9%BA%97%E8%8F%AF%E4%BF%83%E5%BC%B7%E5%8C%96%E6%95%B8%E4%BD%8D%E6%95%99%E8%82%B2.jpg?w=1200&ssl=1&quality=75"></div>
 
 原鄉網路建設逐步普及，但族人的數位使用能力仍存在落差。立法委員伍麗華10日在立法院教育及文化委員會審查預算時指出，原鄉上網普及率已接近一般地區，但在行動支付、網路銀行及數位創作等應用上，仍有明顯差距，顯示數位政策不能只著重網路建設，更應協助族人將網路資源落實在日常生活中。
 
@@ -2264,7 +2310,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 苗栗縣南庄鄉蓬萊國小12/11迎來創校105周年，校方舉辦村校聯合運動會，除了邀請同鄉的田美國小，今年更有遠從馬來西亞的師生一同參與。三校學生不僅透過競賽互動，也分享彼此的文化與校園生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F869oU5_zva8%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/869oU5_zva8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 小選手一字排開，向在場的嘉賓舉手宣誓。這裡是苗栗南庄的蓬萊國小12/11舉辦的村校聯合運動會。除了有村里的鄉親參加外，還有來自田美國小和馬來西亞新華小學的師生，三校齊聚一堂，慶祝蓬萊國小創校105周年。
 
@@ -2294,7 +2340,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 台中首度舉辦國際U18排球邀請賽，集結台灣、日本及韓國共8支高中男女排球隊伍，展開為期三天的競技交流。台中在地的豐原高商及龍津高中也參與男子組賽事，選手把握機會跟國際隊伍切磋球技，累積實戰經驗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FLvfmV71snJI%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/LvfmV71snJI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 賽前積極暖身、反覆練習，選手為即將到來的賽事做好準備。首屆2026台中國際U18排球邀請賽，10日在台中東山高中登場，集結台灣、日本及韓國共8支高中男女排球隊伍，透過國際賽事交流，提供青年選手國際交流、切磋球技的機會。
 
@@ -2326,7 +2372,7 @@ G-EIGHT遊戲展共同創辦人 Tomas：「我們從五年前辦這個展，最�
 
 臺灣文化在法國巴黎發光發熱！在教育部青年百億海外圓夢基金計畫的支持下，這群來自臺灣的14位青年，將巴黎三個月的學習與見聞，轉化為一系列文化展演。透過母語、歌謠、影像、戲劇與手作，讓法國民眾遇見臺灣多元面貌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrvGciYq4-TU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/rvGciYq4-TU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 位在巴黎的臺灣餐廳 Ameia（阿妹仔），這兩天12/4、5日，成為臺灣文化交流的現場。14位青年將三個月來在巴黎的學習與見聞，轉化為一系列文化活動，從文學、影像到不同族群的語言與手作體驗，讓法國在地民眾走進台灣、遇見台灣。
 
@@ -2358,7 +2404,7 @@ Inalco法語教師 Laura Kana：「他們在法國經歷這段困難的時刻，
 
 原民會12/11舉行「原住民族語言推廣人員專案培訓」結業及分發典禮，24名學員歷經近8個月訓練後正式結業，即將投入第一線族語推廣行列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FebaEi4rewAQ%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/ebaEi4rewAQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 原民會12/11在臺灣師範大學舉辦首期「115年度原住民族語言推廣人員專案培訓」結業及分發典禮，歷經近8個月的密集培訓，隨著課程結束，24名學員也做好準備返鄉投入第一線語推工作。
 
@@ -2386,7 +2432,7 @@ Inalco法語教師 Laura Kana：「他們在法國經歷這段困難的時刻，
 
 集結55位作者，書寫與太魯閣交織的生命故事。《我們的太魯閣》正式出版，太魯閣國家公園管理處舉辦新書發表會，邀請作者分享與山林、土地的生命連結，同時揭幕太魯閣40周年特展，透過文字、影像及歷史紀錄，回顧國家公園40年來的發展歷程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FoUHsoLWZpTc%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/oUHsoLWZpTc/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 太管處今年適逢成立40周年，4月發起徵稿及邀稿活動，以第一人稱邀請各界寫下與太魯閣的故事，總計收到150多件投稿，最後選出並集結55位作者的作品出版成書。
 
@@ -2410,7 +2456,7 @@ Inalco法語教師 Laura Kana：「他們在法國經歷這段困難的時刻，
 
 *2026-12-11 11:24｜更新：2026-12-11 11:46｜Nxy/數位編輯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZ_F6D10D8XI%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Z_F6D10D8XI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒），是連接族人、祖靈與神明的重要橋樑，更被視為「部落行動圖書館」 。
 
@@ -2440,7 +2486,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 原民會重新開放原住民自製獵槍安全使用訓練報名，除了課程安全及槍彈準備，報名流程也將進一步檢討優化。原民會表示，訓練將常態性辦理，明年上半年前預計完成40場次，並持續依照族人需求調整後續課程安排。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FWowx2ufQ_Ic%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/Wowx2ufQ_Ic/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 中華民國射擊活動暨射擊器材權益促進會理事長 陳同心：「（壓下去、折，子彈就會跳出來，對、放上去，完了以後，瞄準目標，教官說射擊的時候，開始射擊，考試再把手（指伸進去），這個很重要。」
 
@@ -2470,7 +2516,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 台東縣金峰鄉第23屆鄉民代表第二選區，因現任代表許政輝在11月14日因病離世，依法停止選舉。隨著12月10日重行選舉登記截止，共有6人完成登記，讓原本同額競選的局面，轉為6人角逐2席代表席次，而重行選舉將於明年1月9日舉行投開票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F6AwMSB89B9Y%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/6AwMSB89B9Y/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 台東縣金峰鄉民代表許政輝，11月14日因病離世，而他所參選的第二選區，涵蓋新興及正興兩村，原本2人參選、應選2席，屬於同額競選，卻因許政輝離世，導致候選人數不足，台東縣選委會依法公告停止選舉，並辦理重行選舉。
 
@@ -2492,7 +2538,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 今年12月10日，是原住民族委員會成立滿30周年的日子。細數過去30年，原民會從身分、土地權利再到文化保存陸續制定多項保障族人權益的法案。不過，至今仍有部分尚未落實。加上，隨著族人生活型態不斷改變，現有的原民政策也面臨新的挑戰。今天就讓Fuyan帶大家一起回顧原民會這30年的發展，以及未來可能面對的課。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrFc1IuaeZ4E%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/rFc1IuaeZ4E/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 馬上帶您來關心原民會成立30周年。今年12月10日除了是國際人權日，同時也是原住民族委員會成立滿30周年的日子。不過，大家知不知道當初為什麼要成立原民會？而原民會成立後這30年來，又為台灣原住民族帶來哪些改變？
 
@@ -2528,7 +2574,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 平埔原住民族群身分認定持續推進，台中市的巴布拉族人也積極整理族群歷史、凝聚認同，從族名統整到族人身分認定，都希望建立符合自身歷史與文化脈絡的認定基準。近日也召開討論身分認定基準草案會議，邀集族人及相關單位交換意見，針對認定要件、歷史資料查證及後續申請程序進行討論，為推動正名做好準備。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjbdhXHx12QU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/jbdhXHx12QU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 台中市沙鹿區的巴布拉族人，長期推動族群身分認定，過去在歷史文獻中，族名曾出現多種不同的譯寫方式。這次身分認定基準草案會議，會也從族名使用出發，討論如何統整族群名稱，讓原有發音與文化記憶能夠延續。
 
@@ -2564,7 +2610,7 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 
 原住民自製獵槍安全使用訓練，歷經課程調整跟槍彈採購，終於重新開放報名。不過，原住民自製獵槍安全使用訓練，其實早在去年就有開辦過，究竟是遇到什麼問題，中間暫緩，今年底才又再度開放報名呢？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKihM1lsVE7o%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/KihM1lsVE7o/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 這禮拜族人最關心的，莫過於12月9日，也就是這個禮拜三中午12點，開放報名的「原住民自製獵槍安全使用訓練課程」。不過，這項訓練其實已經推動一段時間，原民會早在去年就陸續辦理過第一、第二梯次訓練，為什麼中間經過一段時間，直到今年底才再度開放報名？這就要從獵槍管理制度的調整，以及實彈訓練的推動進度說起。
 
@@ -2577,59 +2623,3 @@ pulingaw以傳統儀式為成果發表會祈福 。排灣族的pulingaw（靈媒
 除了場地問題，這次開放報名後，也有族人反映，事前宣導不夠清楚，導致報名過程遇到困難。因為報名時除了要提供身分證正反面，還需要另外檢附原住民身分證明文件，但不少族人平時不會隨身攜帶戶口名簿或戶籍謄本，臨時準備也比較不方便。對此，原民會表示，這次總共規劃40場次，先公告10場，剩下30場預計明年1月公布，並希望在明年上半年完成訓練。至於族人反映的報名問題，也會檢討簡章內容及報名程序，讓相關資訊更加清楚，並簡化作業流程。從訓練方式、槍彈採購，到東部場地不足及報名程序，原住民自製獵槍安全訓練還有不少問題需要解決，後續原民會如何改善，讓有需求的獵人都能順利參訓，原視新聞將持續追蹤報導。
 
 標籤：社會
-
-
----
-### 璀璨燈光點亮台東縣議會 「星願飛羊」迎聖誕
-
-*2026-12-11 04:34｜更新：2026-12-11 04:48｜Nxy/數位編輯*
-
-隨著聖誕腳步接近，臺東市街頭充滿濃濃節慶氛圍，包括縣議會舉辦的《星願飛羊》點燈活動，巨型白羊燈飾和繽紛聖誕樹，吸引大批親子拍照；另外由宜蘭全福會主辦的聖誕燈車環島活動，第一站也從臺東出發，車隊載著宜蘭監獄學員親手打造的聖經主題花燈遊行，提前把聖誕祝福送到臺東。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ffma8Um7fsFY%2Fhqdefault.jpg&q=75"></div>
-
-倒數聲中，五彩燈光瞬間點亮臺東縣議會廣場，現場還飄起浪漫的泡泡雪花，大小朋友紛紛拿起手機搶拍 。聖誕節就快到了，臺東縣議會特別舉辦2026聖誕點燈活動，今年以《星願飛羊》為主題，打造大型白羊燈飾與高達10公尺的繽紛聖誕樹，成為夜裡最吸睛的打卡焦點 。
-
-小朋友 alaliket：「很多的燈，超亮，還有糖果。」
-
-民眾 張先生：「帶小孩子過節，有過節的氣氛這樣，還不錯啊！希望接下來還會有這種活動 。」
-
-臺東縣議會議長 吳秀華：「那當然雖然在歡樂的氣氛當中，但今年也是我最後一次在議會點燈，還是有淡淡的哀傷 。」
-
-談起任內最後一次在議會主持點燈，吳秀華語氣中難免帶著不捨，但也期盼未來有機會持續舉辦歡樂聖誕活動，讓大小朋友一起參與 。而同樣在臺東掀起聖誕熱潮的，還有這群超吸睛的「聖誕燈車」 ！
-
-耶穌像、十字架，還有約拿、大魚跟諾亞方舟，一輛輛掛滿璀璨燈飾的花車開進臺東市區，沿途吸引大批民眾圍觀拍照 。由宜蘭全福會主辦的聖誕燈車環島大遊行，今年特地把臺東當作第一站，吸引不少家長帶著孩子走出家門，提前感受過節氣氛 。
-
-小朋友 kenge：「剛才有看到耶穌，然後他在十字架上面，然後一直閃光。喜歡。」
-
-值得一提的是，這些造型各異的聖誕花燈，全都是由宜蘭監獄學員親手設計打造，透過創意把聖經故事變成藝術作品 。從議會點燈到跨越縣市的環島燈車，兩場活動接力登場，也提前為臺東街頭點亮滿滿的聖誕溫暖與祝福 。
-
-標籤：祭典活動
-
-
----
-### 花蓮文健站健康操賽 千名長者齊聚尬活力
-
-*2026-12-11 04:32｜更新：2026-12-11 04:47｜Nxy/數位編輯*
-
-為了促進原住民族長者健康老化，花蓮縣59個文化健康站12/10齊聚一堂，舉辦活力健康操競賽，集結11個鄉鎮、超過1500名長者及照顧服務人員，透過音樂律動與團隊合作，展現長者健康活力，也融入原住民族文化特色，讓大家看見部落長者樂活老化的生命力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfUV5oUvpTEw%2Fhqdefault.jpg&q=75"></div>
-
-隨著音樂節奏，長者們整齊劃一地舞動身體，搭配活潑的肢體動作，展現平時練習的成果。花蓮縣政府舉辦115年度原住民族長期照顧文化健康站活力健康操活動，邀集全縣11個鄉鎮、59個文化健康站共同參與這場年度健康盛會，超過1500名長者及照顧服務人員熱情投入，現場氣氛相當熱鬧 。
-
-花蓮縣政府原住民行政處長 Malay Boya（馬呈豪）：「活力健康操最重要的一個部分，就是讓老人家我們的長者，在每一年的年末的時候來試試自己的四肢。我們今天就是做了一個總體的回顧，我們也期盼在這個健康操的推展過程當中，我們也讓我們的長者能夠在臺上跳出舞蹈的時候，表現出自己對文健站的一個向心力，還有一個自信度。」
-
-對長者來說，健康操不只是運動，更是維持身體機能、促進人際互動的重要方式。透過一年來的上肢、下肢訓練，以及規律的團體活動，讓長者從日常生活中培養運動習慣，也藉由舞臺展演展現自信與活力 。
-
-文健站長者 林碧月：「我們長者就是活力有活力，開心、健康這個是最重要的，因為這樣子會增加他們的頭腦的記憶力，就不會有失智的狀況。」
-
-花蓮縣議員 Sayin Taji（程美蓮）：「那也希望在未來秀林鄉公所能夠挹注更多這些老人健康也好，就是文化健康站的這些資源，包括業務費也好補助也好，我想老人家在我們的部落是我們的寶貝。」
-
-除了花蓮，原民會也在全台規劃六區活力健康操初賽，各區將選出4至5支特優隊伍參加明年全國決賽。另外，目前全國已有535個文化健康站，但都會區據點仍不到100個，原民會也將持續與衛福部協調，擴大都會區文健站布建，讓移居都市的原住民族長者同樣享有文化照顧服務 。
-
-原民會副主委 Qucung Qalavangan（谷縱‧喀勒芳安）：「都會區的文健站目前設置還沒超過100站，那我們原住民的人口遷往都市也越來越多，那我們跟衛福部有做協調，我們未來在都會區能夠廣設文健站，我們希望遷移到都會區生活的長者，也能夠受到如部落這樣有文化健康站的設置，讓他們能夠在都會區也得到健康的照顧。」
-
-從部落到都市，文化健康站持續陪伴原住民族長者，透過健康促進、文化傳承與日常關懷，讓長者不只延緩失能，更能活得健康、快樂，實踐在地安老的目標 。
-
-標籤：生活

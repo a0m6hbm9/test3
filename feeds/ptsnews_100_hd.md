@@ -1,8 +1,162 @@
+### 美商務部公布最新出口管制名單 台灣12個實體入列
+
+*2026-12-19 12:26｜更新：2026-12-19 12:50｜郭俊麟*
+
+防堵先進晶片走私中國，美國商務部公布最新出口管制名單，除了中國，包括日本、南韓和台灣都在名單上，其中台灣有10家企業和2名個人上榜，有2家台灣企業，更被加註適用「更嚴格」的管制範圍。依照美國規定，被點名的實體出口或境內移轉，受到美國出口管制的產品，都得事先取得許可，但原則上也會不予核准。
+
+輝達AI晶片疑似走私風波持續延燒，美國商務部再度公布最新出口管制名單，包含日本、南韓和台灣都上榜。其中，在台灣的部分，包含德晉科技、優必達台灣、台灣天虎國際物流、飛虎智能和華運國際物流，總共10家台灣企業和2名個人都在名單上。
+
+知識力科技執行長曲建仲指出，「坦白說這個防不勝防這些廠商，你今天封了它，那過2天它換個名字，再開始做同樣的事，那是不是又要再封它，因為這些公司都是轉手的貿易商或個人，我認為這個對台灣，整個人工智慧伺服器的供應鏈影響有限。」
+
+美國商務部表示，針對入列的黑名單，未來在實體出口或境內移轉，只要是受到美國出口管理條例管制的產品，都得事先取得許可，原則上會採取推定拒絕的審查原則、不予核准。
+
+專家認為，美國全力防堵先進晶片走私到中國，如果針對是大型公司，在機房、伺服器、用途和客戶，相較比較好監管；但如果是個人或小公司，則因拿不到公開財報，要查核難度高。
+
+專家分析，萬一未來台灣企業，踩到美國晶片管制地雷，可能會引發美國政府，再擴大往上游進行管制。以大型科技公司來說，未來很可能連客戶端以及公司資金來源，或是主要董監事背景，都會成為關注焦點。
+
+雲報政經產業研究院副社長柴煥欣分析，「如果說這次是小廠商的話，意思也就代表說，其實相關的伺服器的相關的銷售大廠，也全部都已經在美國的監控的雷達之上。」
+
+專家指出，這次遭美國商務部列入黑名單的，主要以做伺服器買賣為主的小公司，而非大廠，預期對台灣的人工智慧伺服器和組裝廠商影響不大。不過，未來台灣企業恐怕得更嚴謹，才能避免踩到美國晶片管制紅線。
+
+
+---
+### 核二換照申請與再運轉計畫 台電18日已送核安會
+
+*2026-12-19 12:35｜更新：2026-12-19 12:49｜謝政霖*
+
+行政院會上週通過將重啟核電三原則入法，引發環團批評棄守非核家園。而核電重啟的程序，則持續推進，繼核三廠之後，台電昨（18）日將核二廠運轉執照換發申請案與再運轉計畫，送至核安會，不過核二已經停機3到5年，相關人力還能銜接得上嗎？
+
+記者問，「環團說公投不是法律複決，為什麼一定要修法？」
+
+環境部長彭啓明回應，「那個我們要尊重行政院的決定好不好，就是說這個已經行政院通過了。」
+
+政院回應民意，刪除非核家園文字，引發環團抗議，環境部長彭啓明16日到立法院時表態，修法是遵從上意，而重啓核電進度，再邁出一步，台電18日將核二廠換照申請與再運轉計畫，送達核安會。
+
+台電發言人黃美蓮指出，「我們是依法辦理送審的程序，提送這個計畫也不代表說已經獲得重啟。」
+
+相較核三去（2025）年機組才停，人力都在，核二過去因用過燃料無多餘空間貯存、提前停機，2機組已停3到5年不等，人力銜接沒問題嗎？台電表示，燃料棒都在爐心，近年還是以「運轉時」規模維持，員工仍有471人，平均年資15.5年，平均43.4歲。
+
+黃美蓮回應，「台電公司現有的核電的人力，其實是它的年資跟經驗，都可以因應核二再運轉的一個計畫所需要。」
+
+最受關切的人才之一，就是被視為飛機機長與副機長，負責操作反應器的「高級運轉員」與「運轉員」，儘管有照人數高於規定，但未來隱憂是人才退休，核安會表示，專業資格認定嚴謹，而人力配置也需長遠規劃。
+
+核安會核管組副組長何恭旻指出，「新進人員經過再訓練，跟我們來申請執照考試通過才可以，它要盤點未來這幾年，它可能會離退，它就預先去安排，目前的盤點至少5年為期，一直滾動的。」
+
+台電提核二再運轉計畫，是核電重啟的初步階段，尚未涉及電廠本身的安全與老化評估檢查，重在機組現況與計畫排程、人力配置及訓練等五大面向，而上一份核三廠再運轉計畫經半年審查核定。
+
+
+---
+### 民代籲納管神農商圈騎樓攤販 宜縣府：保障行人通行前提修法
+
+*2026-12-19 13:20｜更新：2026-12-19 13:43｜林敬倫*
+
+宜蘭縣神農商圈是宜蘭市核心區域，知名店家林立，但部分店家選擇在騎樓擺攤，近期更頻繁被檢舉。有民代就建議縣府，應透過修法及制定相關法規，將騎樓攤販納管；縣政府則回應，會在保障行人通行權益的前提下，完成修法。
+
+冬天到了，販賣熱騰騰的燒仙草、紅豆湯，這家攤販位在宜蘭市神農商圈，是在地知名店家，不過，在商圈騎樓擺攤，也被不少民眾認為佔用人行通道，頻繁去檢舉。
+
+即便騎樓擺攤已留行人通道，攤位也非固定式，但根據《道交條例》規定，違規在騎樓擺攤，可罰1200元到2400元罰鍰，燒仙草店家無奈說，只要被開單，等於當天要多賣70碗才回本，收入大受影響。
+
+店家許先生說：「人民之間互相猜忌，可能是他、可能是他，可能是他檢舉。」；店家羅小姐則認為，「我們在這邊做生意快30年，常常有時候警察一來的時候，其實我們很緊張。」
+
+神農商圈是宜蘭市核心區域，知名店家林立，騎樓擺攤的情況已行之有年，但長期沒有納管，都是違法攤販，數量龐大，導致警方積極執法已有困難，只能被動等待檢舉案再處理，有民代就建議縣府，應透過修法及制定相關法規，將騎樓攤販納管。
+
+宜蘭縣議會議長張勝德指出，「因為某些學校在那邊、坐落在那邊，所以導致有很多攤販的林立，那這些攤販，我們也希望說用一個正常的一個方式來去做管理。」
+
+依現行的《宜蘭縣攤販管理自治條例》，僅納管集中場式攤販，縣政府表示，如要納管騎樓攤販，需在法規中，加入一般性攤販文字，如此騎樓攤販就可以申請經營許可，便於公部門管理環境、食品衛生，且要避免騎樓擺攤被開罰，也需制訂《宜蘭縣騎樓管理使用自治條例》，管理攤販擺放位置，保障行人通行需求。
+
+宜蘭縣工商旅遊處長李東儒表示，「修訂宜蘭縣攤販管理自治條例，以及新訂宜蘭縣騎樓管理使用自治條例草案，來達成既定的目標。」
+
+經過和地方會議研商，縣政府承諾，會積極整合府內權責單位，凝聚府內外共識，在保障行人通行權益的前提下，修訂《宜蘭縣攤販管理自治條例》，並制定《宜蘭縣騎樓管理使用自治條例》，並以明（2027）年5月定期會前，送議會審議為目標。
+
+
+---
+### 事後避孕藥將採「雙軌制」 估明年第一季公布試辦內容
+
+*2026-12-19 12:55｜更新：2026-12-19 13:42｜方雋淮*
+
+事後避孕藥必須要有醫師處方才能領藥，不過考量用藥即時性和便利性，最快明（2027）年起，女性到試辦的指定藥局就能自費購買，食藥署公布緊急事後避孕藥試辦計畫，將採「雙軌制」，除了維持原處方藥的許可證，也另行核發附帶條件的「指示藥」許可證，民眾透過線上系統初步評估，符合資格者，持QR CODE就可到指定的試辦藥局買藥，預計明年第一季公布試辦內容和執行細節。
+
+女性若發生無防護性行為又不想懷孕，可在一定時效內服用事後避孕藥，降低懷孕機率，不過現行法律規定，事後避孕藥必須要有醫師處方才可取得，不過最快明年起，女性到試辦指定藥局就可自費買到事後避孕藥。
+
+台北市江小姐認為，「因為緊急的狀況可以直接到藥局，我覺得會方便很多。」；連小姐則說：「如果真的發生了，那我也不可能說，等到週一的時候再去找醫生，然後請他開藥給我。」
+
+衛福部食藥署18日晚間公布緊急事後避孕藥試辦計畫，未來將採雙軌制，除了維持原處方藥及管理方式，另行核發附帶限制條件的「指示藥」許可證，僅提供符合試辦計畫的藥局販售，未來民眾可透過線上系統進行初步評估，符合條件者持QR CODE到指定藥局，經藥師評估後就能取得藥品。
+
+食藥署藥品組副組長吳孟修指出，「由藥師透過問卷，以及面對面諮詢進行用藥評估，還有在藥師面前服用藥物，與設置適當遮蔽的諮詢空間等配套措施，以兼顧民眾用藥需求與安全。」
+
+藥師公會全聯會榮譽理事長黃金舜表示，「事後避孕丸它有一個時效性，第一天它效果可以達到8成、第二天可以達到6成多，第三天剩下4成多，先進國家都可以讓它變成指示用藥，台灣沒有道理一直成為處方藥。」
+
+藥師公會全聯會指出，緊急事後避孕藥越早使用越有效，全台社區藥局數量遠多於婦產科診所，遇到假日或偏鄉就醫不便時，藥局能降低延誤或轉向非法網購的風險；而食藥署則強調，正積極研議相關法制作業及配套措施，預計明年第一季公布試辦內容和執行細節。
+
+
+---
+### 義大利外海橡皮艇翻船15死 地中海路線今年已逾千難民遇難
+
+*2026-12-19 13:17｜更新：2026-12-19 13:41｜鄭惟仁*
+
+地中海移民路線再傳重大船難，一艘載了約49名移民的橡皮艇，18日在義大利南端蘭佩杜薩島外海，疑似因為觸礁翻覆，目前已造成至少15人死亡，而當中有將近一半是孩童，雖然有32人被救起，不過仍有失蹤者等待搜救。根據統計，這條路線今（2026）年以來，累計死亡或失蹤人數已達1186人，義大利外長也沉痛呼籲，不能讓地中海繼續成為移民墳場。
+
+救難人員跳入海裡，在黑夜中奮力游向落海者展開救援。這艘船從非洲利比亞出發後，在義大利南端的蘭佩杜薩島外海發生船難，生還者獲救送往收容中心安置，但也尋獲多具罹難者遺體。
+
+救難單位指出，生還者多來自衣索比亞、迦納、奈及利亞、蘇丹與索馬利亞等地，岸邊與海上也持續搜救失蹤人員。
+
+義大利紅十字會蘭佩杜薩島中心主任達利爾表示，「我們立即救起32人，並將他們送往因布里亞科拉區的救援中心，我們的醫療團隊為他們提供初步照護。」
+
+這起事件成為蘭佩杜薩島今年4月以來最慘重的船難，也讓地中海中部路線的偷渡風險再度浮上檯面。義大利外長塔加尼，在德國柏林出席外長會議時表示，必須從源頭著手打擊人蛇集團，並透過協議與訓練擴大正規移民。
+
+義大利外交部長塔加尼指出，「我們需要與移民的來源國達成協議，並透過為所有希望來義大利和歐洲工作的人員，提供培訓和語言教學，增加來自這些國家的正規移民。」
+
+國際移民組織（IMO）在18日國際移民日的記者會上指出，面對跨海偷渡悲劇一再上演，各國不能只靠事後救援，更要正視背後原因。
+
+國際移民組織秘書長波普表示，「首先應檢視導致移民的成因，並採取全面、戰略性的政策和措施，來解決這些問題。」
+
+隨著今年以來，地中海路線累計死亡與失蹤人數至少有1186人；如何在邊境控管、人道救援與合法移居機制之間取得平衡，仍是歐洲與國際社會難解的課題。
+
+
+---
+### 囚犯鋸斷欄杆翻牆成功逃獄 比利時本月已兩起越獄
+
+*2026-12-19 13:11｜更新：2026-12-19 13:41｜張淑芬*
+
+比利時接連發生離奇的越獄事件，西南部城市蒙斯一所監獄的2名男性囚犯，18日凌晨鋸斷牢房的鐵窗欄杆，再利用床單攀越圍牆，成功脫逃。這已經是比利時本（12）月第二起越獄事件，月初的時候，布魯塞爾附近監獄的一名女性囚犯，竟然是與前來探視的15歲女兒交換衣物，成功逃脫。目前3名囚犯都尚未落網，2起事件也再度暴露比利時監獄的安全管理漏洞。
+
+在比利時西南部城市蒙斯的這所監獄外，由好幾條床單綑綁成的繩索垂掛在外牆，監獄牆上的帶刺鐵絲網還掛著塑膠墊，可能是囚犯用來翻牆的工具。18日這所監獄2名囚犯，就是利用這些工具成功越獄。
+
+2名逃犯分別犯下竊盜及毒品相關罪行遭到判刑入獄。監獄工會代表指出，監獄長期超額收容、設備老舊，加上人力嚴重短缺，讓監管工作難以落實。
+
+監獄員工暨工會代表布勒海德指出，「設備狀況不佳，導致我們無法隨時掌握所有情況，而且這次逃獄顯然是經過事先策畫的，可以說這是一場組織周密的越獄行動。」
+
+這已經是比利時本月第二起越獄事件。布魯塞爾附近的哈倫監獄，6日傳出犯下殺夫案而被判刑30年徒刑的44歲女囚蘭奇尼，竟然和前來探視的15歲女兒交換衣物，喬裝成女兒後和伴侶帶著另一名女兒離開監獄。
+
+當時穿著母親衣服留在監獄的女兒，事後遭到逮捕。女孩的祖父母對於孫女被捲入越獄事件感到相當震驚。
+
+遭殺害前夫母親勒費弗說：「我無法想像一個母親竟然會換上衣服，帶著其中一個女兒離開，卻把另一個女兒留在原地，代替自己回到監獄，甚至不知道她接下來會和誰一起生活。」
+
+犯案的蘭奇尼曾是精神科醫師，而前夫的父母認定孫女遭到母親心理操控，才糊塗犯案。蘭奇尼的辯護律師表示，蘭奇尼過去一直遵守法院裁決，但對2日法院駁回她針對30年徒刑提出的上訴，感到非常失望。目前警方已經將蘭奇尼列入比利時及歐洲的頭號通緝犯名單，律師則呼籲她盡快出面投案。
+
+
+---
+### 蘇澳宜陽艦維修期間失火 釀1死2傷
+
+*2026-12-19 11:22｜更新：2026-12-19 11:39｜鍾建剛*
+
+海軍宜陽軍艦，昨（18）日下午在蘇澳軍港，執行廠級維修與燒焊作業時發生火警。一名張姓上士在救火期間受困，救出送醫搶救不治，全案造成1死2傷。總統賴清德也在社群發文表達哀悼與不捨，指示國防部與海軍全力協助治喪撫卹，並要求查明原因、檢討工安。
+
+救護車與消防人車趕赴現場，宜蘭縣蘇澳乾塢營區18日下午接近5時傳出火警，停泊在蘇澳乾塢待修的宜陽軍艦，疑似因為焊接作業引發船艙濃煙，警消與軍方獲報後緊急搜救，現場濃煙密布，就連遠在數公里外也能清楚看見船體竄出濃濃灰煙。
+
+宜蘭縣消防局調派第四大隊及10個分隊，港務消防與義消也到場支援，只是39歲的張姓上士，晚間6時15分被救出時，疑似吸入過多濃煙，已無呼吸心跳，送往蘇澳榮民醫院急救，在晚間7時宣告不治。
+
+海軍艦隊指揮部政戰主任李明倫表示，「本部所屬宜陽軍艦，廠級維修執行燒焊作業時發生火警，張姓士官救火期間受困，經消防人員救出後，緊急送醫搶救不治，另有2位同仁輕微嗆傷。」
+
+海軍艦隊指揮部指出，軍方已聯繫家屬並派專人陪伴照撫，全力協助後續撫卹及治喪，將配合憲檢調查釐清肇因。針對這起憾事，總統賴清德在社群發文，向殉職士官家屬致上深切哀悼與慰問，盼受傷同袍早日康復，並要求國防部與海軍落實工安檢討，避免類似意外再次發生。
+
+
+---
 ### 北海道東部外海 昨晚規模7.4淺層地震
 
 *2026-12-19 11:06｜更新：2026-12-19 11:06｜蘇聖文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305395%2Fconversions%2FwwVikKDvAr6Pzg1qivC5cIy02lipGk9ix0DhDEHB-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305395/conversions/wwVikKDvAr6Pzg1qivC5cIy02lipGk9ix0DhDEHB-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 日本北海道東部外海，當地時間昨（18）日晚上9時55分，發生強烈地震，初報規模達7.2，深度40公里，屬於一起淺層地震。包括北海道、青森、岩手等縣都有明顯震感，最大震度達到5強。日本氣象廳第一時間發布緊急地震速報，表示日本沿岸可能會略有海面波動，但預計不會造成損失，也不會引發海嘯。
 
@@ -1911,143 +2065,3 @@ Isu AI yang diangkat Xi pada agenda hari kedua turut menanggapi pernyataan Trump
 ==Donald Trump//Presiden Amerika Serikat== Menurut saya, semua orang bersikap sangat positif terhadap kecerdasan super Dan sikap ini akan semakin positif
 
 Terkait konten negosiasi, AS berharap Tiongkok memperbaiki pasokan logam tanah jarang (LTJ) dan mineral penting serta menambah pembelian produk pertanian, peralatan medis, dan obat-obatan dari AS. Kedua pihak juga mengusulkan pengaturan keringanan tarif untuk produk senilai sekitar US$30 miliar. Namun, dalam isu perdagangan, teknologi, dan energi, masih ada perbedaan pendapat antara AS dan Tiongkok. Apakah penghentian perang perdagangan dapat diperpanjang, dan apakah kerja sama dapat diwujudkan, masih perlu diamati.
-
-
----
-### TSMC perluas investasi di AS, akan bangun pabrik di Texas dengan teknologi 2 nm
-
-*2026-12-17 17:42｜Maidin Hindrawan*
-
-Perusahaan semikonduktor Taiwan, TSMC akan memperluas investasinya di Amerika Serikat. Selain fasilitas pabrik di negara bagian Arizona, kini TSMC dipastikan akan membangun kompleks manufaktur semikonduktor baru di Texas, yang akan mengadopsi teknologi proses 2 nanometer atau bahkan teknologi yang lebih canggih lainnya.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305216%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Baru awal bulan ini TSMC menggelar upacara peletakan batu pertama pembangunan pabrik wafer tahap kelima di Arizona. Kini, Gubernur Texas, Greg Abbott pada tanggal 15 waktu setempat mengumumkan bahwa TSMC telah menetapkan Brazos County, Texas, sebagai lokasi pembangunan kompleks manufaktur semikonduktor baru. Kompleks ini diperkirakan dibangun di lahan seluas lebih dari 3.200 acre. Untuk tahap awal, direncanakan mencakup sedikitnya satu pabrik wafer semikonduktor yang akan mengadopsi teknologi proses 2 nanometer atau lebih canggih, dan dijadwalkan mulai beroperasi pada 2031. Sementara menghadapi kekhawatiran perihal kemungkinan relokasi industri semikonduktor Taiwan ke luar negeri, Kementerian Perekonomian menegaskan bahwa produksi cip dengan teknologi 1,6 nanometer maupun 1,4 nanometer akan tetap dipertahankan di Taiwan setidaknya hingga sebelum 2030.
-
-
----
-### Gambar "selamat pagi" yang dikirim lansia jadi penyelamat di saat genting
-
-*2026-12-17 17:42｜Diana Lee*
-
-Seorang lansia 74 tahun yang tinggal sendirian di Taichung setiap hari rutin mengirimkan gambar ucapan selamat pagi melalui LINE untuk memberitahu keluarga dan kerabat bahwa dirinya dalam keadaan baik. Namun beberapa hari lalu, pihak keluarga menemukan ia tidak mengirimkan pesan selama dua hari berturut-turut, pesan yang diterima juga tidak dibaca maupun dibalas, dan ia sudah beberapa hari tidak menghadiri aktivitas olahraga komunitas. Khawatir, polisi segera dihubungi untuk membuka pintu, hanya untuk menemukan sang lansia tergeletak di lantai dan diduga mengalami stroke. Untungnya, kondisinya telah membaik setelah dilarikan ke rumah sakit.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305215%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Polisi bersama pengurus gedung dan anggota keluarga masuk ke rumah Bapak Wang berusia 74 tahun yang hidup sendirian. Ia ditemukan tergeletak di lantai dan diduga terkena stroke, namun masih bernapas dengan lemah.
-
-Bapak Wang sudah bertahun-tahun hidup sendirian dan setiap hari rutin mengirim gambar "selamat pagi" kepada kerabat. Namun selama dua hari berturut-turut dia tidak mengirim gambar dan tidak bisa dihubungi oleh keponakan. Lembaga kesejahteraan sosial juga menemukan bahwa ia sudah beberapa hari tidak ikut olahraga, sehingga segera melapor ke perusahaan pengelola properti dan polisi.
-
-==Hsieh Wei-kang//Wakil Kepala Polsek Lifen, Cabang Wuri, Kota Taichung== Saat berkomunikasi dengan kerabat, kita yang lebih muda mengirim (gambar) (Lalu) mendapati pesan tidak dibaca, hati pasti cemas Dalam kasus ini (ditemukan anomali) Dia (pihak keluarga) melapor kepada kami Barulah bisa dalam waktu sesingkat ini Memberitahu perusahaan pengelola properti dan pihak kepolisian
-
-Biro Urusan Sosial Kota Taichung menyatakan, Bapak Wang adalah lansia yang tinggal sendirian dan terdaftar dalam program pemantauan. Pemkot menyediakan mekanisme layanan bagi setiap kasus yang terdaftar, sehingga meskipun lansia tidak sempat menekan tombol darurat, sistem akan otomatis melapor dan mengaktifkan penyelamatan jika tidak mendeteksi aktivitas dalam jangka waktu tertentu.
-
-==Zhou Hong-jun//Supervisor Pekerja Sosial, Bagian Kesejahteraan Lansia, Biro Urusan Sosial, Kota Taichung== (Saat mendeteksi anomali,) staf di pusat perawatan Akan secara proaktif menghubungi lansia untuk memastikan keselamatan mereka Jika tidak bisa dihubungi, kontak darurat akan diberitahu jika diperlukan Atau meminta polisi dan petugas damkar langsung mendatangi lokasi
-
-Mulai tahun ini, unit kesejahteraan sosial bekerja sama dengan pemerintah pusat dalam memperluas program pemantauan lansia yang tinggal sendirian. Selain melakukan pendataan komprehensif dan kunjungan lewat telepon, juga memanfaatkan layanan antar makanan setiap hari untuk memastikan kondisi lansia secara langsung. Warga di sekitar dan anggota keluarga juga diminta untuk memerhatikan kondisi lansia agar jaringan perlindungan sosial semakin optimal.
-
-
----
-### Telur ayam bebas sangkar ditemukan mengandung residu obat melebihi batas
-
-*2026-12-17 17:41｜Maidin Hindrawan*
-
-Telur ayam yang diproduksi dengan sistem bebas sangkar dikenal sebagai produk peternakan ramah hewan, namun saat melakukan pemeriksaan acak baru-baru ini, Departemen Kesehatan Kota Taipei menemukan satu item telur yang dijual di jaringan supermarket mengandung residu obat hewan, yaitu lincomycin, melebihi batas standar. Produk tersebut telah diperintahkan untuk ditarik dari peredaran.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305214%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Sejumlah jaringan supermarket dan toko ritel besar secara bertahap beralih menjual telur ayam bebas sangkar sebagai bentuk kepedulian terhadap kesejahteraan hewan. Namun hasil pemeriksaan sampel tanggal 16 dari Departemen Kesehatan Kota Taipei menunjukkan, satu item telur bebas sangkar yang diproduksi di Guantian, Tainan, mengandung lincomycin sebesar 0,08 ppm, melampaui batas standar 0,05 ppm. Menurut Kementerian Pertanian, lincomycin adalah antibiotik yang umumnya digunakan untuk mengobati infeksi saluran pernapasan dan infeksi bakteri pada unggas, namun tidak boleh digunakan selama masa produksi telur. Pihak produsen menyatakan telah menghentikan peredaran dan menurunkan produk dari rak penjualan usai menerima hasil pemeriksaan, dan akan menyediakan layanan pengembalian atau penukaran bagi konsumen.
-
-
----
-### Taksi tanpa pengemudi pertama Korea Selatan memulai uji coba operasional
-
-*2026-12-17 17:41｜Diana Lee*
-
-Taksi tanpa pengemudi pertama di Korea Selatan resmi memulai uji coba operasional di Seoul pada tanggal 15. Untuk tahap awal, petugas keselamatan masih akan ikut berada di dalam kendaraan. Pemerintah Kota Seoul berencana menambah taksi swakemudi menjadi 3 unit pada kuartal pertama tahun depan, dan memperluaskan jangkauannya ke pusat kota, termasuk Distrik Gangnam, pada 2028.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305213%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Kursi pengemudi kosong, sementara petugas keselamatan duduk di kursi penumpang depan untuk mengantisipasi situasi darurat. Pada tanggal 15, taksi nirawak pertama Korea Selatan memulai uji coba operasional di Seoul. Dalam kondisi tertentu, taksi ini dapat melaju sendiri tanpa campur tangan manusia. Program ini dipromosikan oleh Pemerintah Kota Seoul menggunakan sistem swakemudi yang dikembangkan oleh perusahaan lokal dan diuji di jalan raya dengan mobil Hyundai.
-
-Saat melaju, pusat kendali jarak jauh memantau kondisi taksi swakemudi secara langsung. Selama masa uji coba, warga dapat memesan lewat ponsel dan menikmati layanan gratis di kawasan Digital Media City, Sangam, Seoul, pada hari kerja pukul 10.00 hingga 17.00. Pemkot berencana menambah taksi swakemudi menjadi 3 unit pada kuartal pertama tahun depan, dan memperluaskannya ke Distrik Gangnam dan pusat kota pada 2028. Namun, kehadiran taksi nirawak juga membuat sebagian sopir taksi khawatir mata pencaharian mereka akan terdampak.
-
-==Shin Hyung-ho (transliterasi)//Sopir taksi Korea Selatan== Sekarang, meskipun bekerja seharian penuh Kami tidak menghasilkan banyak uang Setelah mobil nirawak beroperasi di jalan Pendapatan sopir taksi mungkin akan berkurang Semua aspek akan semakin sulit
-
-Perusahaan swakemudi anak usaha produsen otomotif Korea Selatan telah meluncurkan layanan komersial taksi nirawak di Las Vegas pada bulan ini. Pemkot Seoul berharap dapat mengumpulkan data uji jalan 100 juta kilometer sebelum tahun 2030 guna meningkatkan daya saing industri Korea Selatan.
-
-
----
-### 國民年金、老農津貼調增估318萬人受惠 發放日期追溯至今年7月
-
-*2026-12-17 15:16｜更新：2026-12-17 15:16｜洪詩宸*
-
-行政院今（17）日表示，為合理反映物價與生活成本變動，調增老農津貼、國民年金及6項社福津貼金額，其中老農津貼增加為每月1萬元、弱勢兒少的社福補貼也增至每月至少5000元起，並追溯至今（2026）年7月1日實施。調增金額預計於12月28日至31日匯入原領款帳戶，民眾無須另外申請，估計全台將有318萬人受惠。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305198%2Fconversions%2Fsj8cbXV965fddgvo0p0VO93zz79Vi4ayxu6UhkrV-cover_lg.webp&q=75" alt="行政院宣布調增老農津貼、國民年金及6項社福津貼金額。（圖／YT@行政院開麥啦-2）"></div><p align="center"><em>行政院宣布調增老農津貼、國民年金及6項社福津貼金額。（圖／YT@行政院開麥啦-2）</em></p>
-
-行政院17日宣布，調增老農津貼、國民年金，以及身心障礙者生活補助、中低收入老人生活津貼、弱勢兒童及少年生活扶助、低收入戶家庭生活補助、低收入戶兒童生活補助與低收入戶就學生活補助等6項社福津貼金額，以反映物價與生活成本變動，並強化弱勢族群與老農經濟保障。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305199%2Fconversions%2F01MA1DR1TYWAZWFYBBTJRT7SQK-webp.webp&q=75" alt="社福津貼調增金額。（圖／衛福部）"></div><p align="center"><em>社福津貼調增金額。（圖／衛福部）</em></p>
-
-在國民年金方面，包含老年、遺屬年金及原住民給付基本保障，均由每月4049元提高至5000元，身心障礙年金基本保障則由每月5437元提高至6715元，合計約176萬人受惠；老農津貼則由每月8110元提高提高至1萬元，估計約有53萬人受惠。
-
-至於6項社福津貼金額調整，衛生福利部社會救助及社工司司長楊雅嵐說明，6項津貼全面調增23.5%，為歷年來最大調幅，估計約有89萬人受惠；此外為加強兒少扶助，包含低收入戶兒童生活補助、弱勢兒童及少年生活扶助等相關補貼，將再提高至每人每月至少5000元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305200%2Fconversions%2F01MA1DR222KP8Y29XCM44FG39T-webp.webp&q=75" alt="社福津貼補發入帳時程。（圖／衛福部）"></div><p align="center"><em>社福津貼補發入帳時程。（圖／衛福部）</em></p>
-
-楊雅嵐補充，相關規定會追溯至今年7月1日實施，其中國民年金7至10月的調增金額，預計於12月28日至31日入帳至民眾原領款帳戶；11月與12月的國民年金給付，則分別預計於今年12月31日、明（2027）年1月29日前發放；老農津貼7至11月的調增金額，則預計於12月28日至30日入帳，12月津貼預計明年1月20日發放。
-
-此外，衛福部今年1月至明年1月期間辦理的「關懷弱勢民眾加發生活補助」，民眾已領取的加發生活補助，也將納入本次調增金額計算，今年7月至12月期間應補發的差額，預計會於12月28日至31日直接匯入民眾原領款帳戶。
-
-
----
-### 2輛載運輝達晶片貨車遭竊 美警方追回總價逾66億元貨物
-
-*2026-12-17 13:03｜更新：2026-12-17 13:03｜吳思嬋*
-
-美國加州警方於當地時間16日公布偵破一起貨車竊盜案，並追回價值逾2億美元的輝達晶片，同時逮捕2名涉案嫌犯。美國ABC News報導指出，近期載送高價值科技設備的貨車竊盜案越加頻繁，由於涉及國家安全，FBI已介入展開調查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305166%2Fconversions%2FQwHGfwIONk1DZSJwWa5KoKoJIEAwT73pKjm9ncVB-cover_lg.webp&q=75" alt="美國加州警方追回遭竊裝載輝達晶片的貨車，估計價值約2億美元。（圖／資料照）"></div><p align="center"><em>美國加州警方追回遭竊裝載輝達晶片的貨車，估計價值約2億美元。（圖／資料照）</em></p>
-
-美國加州豐塔納警方16日宣布，偵破一起貨車（tractor-trailer）竊盜案，並追回遭竊的輝達晶片，總價值估計逾2億美元（約台幣66億元），同時逮捕2名涉嫌重大的男子。
-
-警方表示， 整起事件可能涉及精密策畫犯罪集團， 正在追查是否還有其他共犯。美國廣播公司新聞網ABC News則報導， 輝達已取回這批失竊的晶片 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305167%2Fconversions%2F01MA1645Q95MQEZFTQMCG12XXM-webp.webp&q=75"></div>
-
-根據警方公布資訊，這起發生於加州南部的竊案，該輛裝載輝達晶片的貨車是在卡車停車場（truck yard）遭竊，安大略市警察局（Ontario Police Department）的巡邏警員在高速公路上發現該遭竊車輛後，成功追回貨車及車上的輝達晶片等貨物，並逮捕當時駕車的25歲嫌犯。
-
-警方後續也在內陸帝國貨物竊盜專案小組（Inland Empire Cargo Theft Task Force）協助下，循線找到第2輛遭竊貨車，同時逮捕另一名36歲嫌犯，不過警方並未進一步解釋2輛貨車最初如何遭竊。
-
-Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen Cargo. On December 9, 2026, Ontario Police Department patrol officers responded to a report of a stolen tractor-trailer. Officers located the vehicle as it fled on the freeway. After the vehicle pulled over, officers identified Amrinder Singh, 25, and recovered the stolen tractor, trailer, and cargo. With assistance from the Inland Empire Cargo Theft Task Force, officers developed investigative leads involving two vehicles suspected of following the stolen tractor-trailer. Investigators also identified a second stolen trailer, which was subsequently recovered in Palmdale. Through further investigation, officers located both suspected vehicles and arrested a second individual, Partap Rana Bhanu, 36. Officers booked Bhanu and Singh at West Valley Detention Center. The recovered cargo consisted of NVIDIA chips with an estimated total retail value exceeding $200 million. The investigation remains ongoing as detectives work to identify additional individuals who may have been involved. @RialtoPolice @sbcountysheriff @FontanaPD @chinopolicedept @OntarioPD
-
-衛報指出， 美國的組織貨物竊盜正成為貨運業日益嚴重的一大難題 ，犯罪集團經常以停駛或緩慢行駛的貨車為目標，並鎖定貨運場、加油站和卡車休息站等地，趁司機離開車輛時伺機犯案，某些犯罪集團甚至會透過剪斷煞車線方式，迫使車輛停下來。
-
-美國運輸研究所2023年的資料顯示，全 美國約有三分之二的汽車運輸公司都曾遭竊 ，且大多數失竊貨物都無法追回。
-
-加州豐塔納（Fontana）警方表示，專案小組先前已追回多批失竊的高價值貨物，但規模都無法與此次輝達晶片竊案相提並論。
-
-美國媒體ABC7報導指出 ，電腦晶片在美國境外的黑市價格遠高於美國國內，因此已成為犯罪分子鎖定的熱門目標，洛杉磯警察局（LAPD）近期也發現，竊賊專門鎖定用於資料中心（data centers）的高價值科技設備下手。ABC News報導則提及， 聯邦調查局（FBI）已在調查該起事件 ，認為可能涉及國家安全問題。
-
-
----
-### 中信金宣布收購安泰銀 資產規模將達8.1兆成國銀第一
-
-*2026-12-17 12:34｜更新：2026-12-17 14:02｜陳昌維*
-
-中信金昨（16）日召開臨時董事會，宣布將以310億元收購安泰銀行所有股權。不過，由於安泰銀行最大股東是私募基金隆力集團，因此這次併購將分2階段，隆力集團持有的39.2%股份，以每股現金8.43812元出售，其餘股權以每股現金20.6元出售，溢價約20%。
-
-金融圈併購案有望再一樁，16日中信金召開臨時董事會，決議通過將以310億元收購安泰銀行所有股權，若成功併購，安泰銀行將成為中信金100%子公司，中信銀行分行數也可能從160個、納入安泰的50個，達到總數210個，全台第2多。以合併基礎計算，資產規模也將達8.1兆元，成為本國銀行第一。
-
-中信金控財務長徐敏清16日表示，「首先隆力集團將以每股現金8.43812元，出售所持有的39.2%的私募股份給中國信託；再者，中信金控將以每股現金20.6元，取得安泰銀行剩餘60.8%的股權。」
-
-不過，由於安泰銀行2007年出現鉅額虧損，引進私募基金隆力集團及日本歐力士，隆力集團也成為安泰最大股東。這回將採兩階段收購架構，隆力集團持有的39.2%私募股份，將以每股現金8.43812元出售，其餘股權以每股現金20.6元出售，溢價約20%，更是史上首見「同股不同價」交易模式。
-
-安泰商業銀行企業工會理事長吳國清表示，「留任的獎勵辦法或者是優惠離職或優惠退休的方案部分的話，我們也是會把它訂清楚，中信這一邊都還沒有跟我們有任何的接洽。」
-
-併購案也引發勞方擔憂，安泰銀行工會喊話資方應立即建立對等溝通管道，也強調依法在完成員工安置計畫協商簽署前，資方不得逕行向金管會遞交合併申請書件。中信金對此則表示，原則上比照過往併購案例，會有36個月不裁員保證。
-
-政大金融系兼任教授殷乃平指出，「金融財團變大了以後，它的政治影響力相對的也變大，所以未來要管理金融就更困難，主管機關必須要考慮到這個問題。」
-
-近年包含交易價值最大的台新金併新光金、首樁敵意收購成功的富邦金併日盛金，金融體系併購成為常態，儘管可望解決金融機構過多造成的過度削價競爭問題，不過學者提醒，主管機關仍需要適度出手監管。目前中信與安泰併購案，預計明（2027）年3月12日股東會後，再送主管機關核准，等待最終結果。

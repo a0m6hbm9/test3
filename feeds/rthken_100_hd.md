@@ -1,3 +1,63 @@
+### Kai Tak transit 'may stop during extreme weather'
+
+*2026-12-19 13:13*
+
+added by RTHK
+
+Kai Tak transit 'may stop during extreme weather'
+
+2026-12-19 HKT 13:13
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882142_1_20261219121448.jpg?w=1200&ssl=1&quality=75" alt="An artist's impression of the Kai Tak Smart and Green Mass Transit System. Image courtesy of Information Services Dept"></div>
+
+An artist's impression of the Kai Tak Smart and Green Mass Transit System. Image courtesy of Information Services Dept
+
+Operations at the planned Kai Tak Smart and Green Mass Transit System may be suspended during extreme weather to ensure passenger safety. That's according to a project manager at the government department overseeing the project. The 3.5-kilometre system will feature six elevated stops linking the cruise terminal and Kai Tak MTR station, with operations expected to begin in 2031. Speaking on a television programme, Michael Leung of the Civil Engineering and Development Department said that while the system is designed to withstand severe weather, safety considerations will dictate whether services run. "The structural design has no issue running during a Black Rainstorm Warning or a No. 10 Typhoon Signal," he said. "But we have to consider the safety of passengers. "Usually, when a No. 8 typhoon signal or higher is hoisted, viaduct sections have to suspend services. "The arrangement is similar to that of the MTR. Services will be suspended about two to three hours after a No. 8 signal is raised." The operator of the system, Smart and Green Transit, has set the estimated cost of a single journey at around HK$6, regardless of how far a traveller goes. Leung said it's reasonable not to have sectional fares since the full trip takes only 10 minutes, though he stressed that future fares will follow arrangements similar to the MTR's fare adjustment mechanism. He added that there will also be discounts for the elderly and schoolchildren.
+
+Edited by Robert Kemp
+
+
+---
+### John Lee to head to Beijing on Sunday for duty visit
+
+*2026-12-19 12:25*
+
+added by RTHK
+
+John Lee to head to Beijing on Sunday for duty visit
+
+2026-12-19 HKT 12:25
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882138_1_20261219111554.jpg?w=1200&ssl=1&quality=75" alt="The Chief Executive will spend three days in the capital. File photo: RTHK"></div>
+
+The Chief Executive will spend three days in the capital. File photo: RTHK
+
+Chief Executive John Lee will travel to Beijing on Sunday for his annual duty visit to meet senior officials. During his three-day stay in the capital, Lee will "brief state leaders on the latest developments in various aspects of Hong Kong", the government said in a statement on Saturday. The Director of the Chief Executive's Office Carol Yip will also join the visit. Chief Secretary Eric Chan will be acting chief executive during Lee's absence.
+
+Edited by Robert Kemp
+
+
+---
+### Trump makes pullout threat as he flags Kim meeting
+
+*2026-12-19 12:11*
+
+added by RTHK
+
+Trump makes pullout threat as he flags Kim meeting
+
+2026-12-19 HKT 12:11
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882124_1_20261219100144.jpg?w=1200&ssl=1&quality=75" alt="South Korean President Lee Jae-myung sits alongside US President Donald Trump as he warns of a US troop pullout. Photo: Reuters"></div>
+
+South Korean President Lee Jae-myung sits alongside US President Donald Trump as he warns of a US troop pullout. Photo: Reuters
+
+US President Donald Trump said he expected to meet Democratic People's Republic of Korea leader Kim Jong-un next year even as he warned South Korea's visiting leader about a possible US troop pullout. Trump made the comments as he sat alongside South Korean President Lee Jae-myung during talks at the US leader's Mar-a-Lago home in Florida. "I have a very good relationship with Kim Jong-un, and it's a very good thing. It's a very positive thing, and I guess a meeting is going to be scheduled sometime next year, myself and Kim Jong-un," he said. Trump said "I don't know" where the meeting with Kim would be held. In November, Trump said he expected to meet Kim at the Apec summit in Shenzhen but no meeting took place. Kim visited China for talks with President Xi Jinping shortly afterwards. He then doubled down on his repeated threats to reduce the American military presence in South Korea, a US ally since the 1950-53 Korean War that split the peninsula. "I mean, the Korean War goes, and 10 years, 15, 20 years later, at some point they should have been paying for their own military," Trump said as Lee sat quietly beside him. "We can't allow them to have a US$90 billion trade deficit, and in addition to that, we pay for their military. And hopefully, we can work something out. And if we can't, we'll have to leave." Trump said the United States had "45,000 troops that they get for nothing" in South Korea, but he has repeatedly falsely inflated the figure in the past. The actual number is 28,500, the Congressional Research Service said in September. One of Trump's core policies in both terms in office has been to threaten to reduce the US military presence on the territory of key allies, even as he reaches out to Russia and China. (AFP)
+
+Edited by Robert Kemp
+
+
+---
 ### Man arrested over Yau Ma Tei stabbing
 
 *2026-12-19 10:10*
@@ -8,7 +68,7 @@ Man arrested over Yau Ma Tei stabbing
 
 2026-12-19 HKT 10:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882121_1_20261219094751.jpg&q=75" alt="Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882121_1_20261219094751.jpg?w=1200&ssl=1&quality=75" alt="Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK"></div>
 
 Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK
 
@@ -28,7 +88,7 @@ Hundreds turn out in New York for Jacky Liang funeral
 
 2026-12-19 HKT 09:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882119_1_20261219090725.jpg&q=75" alt="Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882119_1_20261219090725.jpg?w=1200&ssl=1&quality=75" alt="Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters"></div>
 
 Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters
 
@@ -48,7 +108,7 @@ Luigi Mangione sentenced to 35 years in jail
 
 2026-12-19 HKT 08:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882117_1_20261219082042.jpg&q=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882117_1_20261219082042.jpg?w=1200&ssl=1&quality=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
 
 A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters
 
@@ -68,7 +128,7 @@ US stock markets leap on hopes of higher profits
 
 2026-12-19 HKT 08:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882116_1_20261219081512.jpg&q=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882116_1_20261219081512.jpg?w=1200&ssl=1&quality=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
 
 Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters
 
@@ -90,7 +150,7 @@ Cuban economy comes under pressure
 
 2026-12-19 HKT 05:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882106_1_20261219053642.jpg&q=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882106_1_20261219053642.jpg?w=1200&ssl=1&quality=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
 
 Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters
 
@@ -1947,63 +2007,3 @@ The death toll from an explosion in a coal mine that trapped at least 50 miners 
 Last updated: 2026-12-16 HKT 11:34
 
 Edited by Tony Sabine
-
-
----
-### US Border Patrol agent charged over protester's death
-
-*2026-12-16 07:09*
-
-added by RTHK
-
-US Border Patrol agent charged over protester's death
-
-2026-12-16 HKT 07:09
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881691_1_20261216045625.jpg&q=75" alt="Intensive care nurse Alex Pretti was shot in January while protesting against the Trump administration's immigration crackdown. File photo: Reuters"></div>
-
-Intensive care nurse Alex Pretti was shot in January while protesting against the Trump administration's immigration crackdown. File photo: Reuters
-
-A US Border Patrol agent was charged with murder on Tuesday over the shooting death in Minnesota of an American man who was protesting the Trump administration's immigration crackdown. Jesus Ochoa, 44, is facing two second-degree murder charges for the January 24 death of Alex Pretti, an intensive care nurse, each of which carry a maximum of 40 years in prison. A second federal agent allegedly involved in Pretti's shooting in Minneapolis has not been charged, but Hennepin County attorney Mary Moriarty did not rule out bringing charges against him in the future. Pretti, 37, was one of two American citizens killed by federal agents during the aggressive immigration crackdown in Minnesota in January. The charges against Ochoa, who lives in Texas, were brought by Minnesota state prosecutors and a state judge has issued a nationwide warrant for his arrest. It is unclear, however, if the case will ever come to trial because federal agents enjoy broad immunity from state charges and the Justice Department is traditionally responsible for prosecuting them, not state authorities. "Our hope is that he will turn himself in," Moriarty said of Ochoa. "If he does not turn himself in, he will be arrested and extradited back here to Minnesota." Pretti's parents, Michael and Susan, issued a statement in response to the charges, saying "the path to justice for Alex has been torturous and cruel for our family." "But the evidence put forward today confirms what our eyes saw in January: the execution of our son, whose last act was to help a fellow Minnesotan," they added. Another American 37-year-old, Renee Good, was killed in Minneapolis on January 7 when an Immigration and Customs Enforcement (ICE) agent fired three shots into her car. No charges have been filed in Good's case, and her family has filed lawsuits in federal court alleging wrongful death, negligence and other misconduct. Moriarty said an investigation into Good's death is ongoing. Pretti was armed with a legally owned handgun in a holster at the time of the street confrontation with federal agents but in videos he did not appear to have reached for the weapon at any point. According to the charging documents, Pretti was already disarmed and restrained when Ochoa, a Border Patrol agent since 2018, fired eight shots and the other agent fired two. Minnesota Attorney General Keith Ellison said the federal government has been obstructing the investigation into Pretti's death and lashed out at US President Donald Trump. "But for the president sending thousands of masked agents into our state with little care or concern for the rule of law or for the people of Minnesota, Alex would be here," Ellison said at a press conference. "Unfortunately, the federal government didn't cooperate in the investigation," he said. "In fact, they did the opposite." Pretti's parents echoed that concern, calling on the federal government to turn over "all evidence." "It is difficult to face the haunting reality that one of Alex's shooters still walks free because the federal government continues to shield him by withholding evidence. American justice was built on the ideals of accountability and the rule of law," Pretti's parents said. Ochoa is not the first federal agent to face charges from the Minnesota authorities. An ICE agent was charged in May in connection with the January shooting of a Venezuelan migrant. Campaigning against illegal immigration helped Trump get elected in 2024, but the killings of the two Americans in Minneapolis, videos of masked agents snatching people off the streets, and reports of people being targeted on flimsy evidence, have contributed to a steep drop in his approval ratings. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Canada, Brazil, Mexico to deepen trade ties after G20
-
-*2026-12-16 07:03*
-
-added by RTHK
-
-Canada, Brazil, Mexico to deepen trade ties after G20
-
-2026-12-16 HKT 07:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881685_2_20261216070346.jpg&q=75" alt="The three countries are to enhance cooperation on trade and critical minerals, though Mexican President Claudia Sheinbaum says the pact is not meant to oppose the US. File photo: Reuters"></div>
-
-The three countries are to enhance cooperation on trade and critical minerals, though Mexican President Claudia Sheinbaum says the pact is not meant to oppose the US. File photo: Reuters
-
-Brazil, Canada and Mexico agreed on Tuesday to deepen trade and investment ties and cooperate on critical minerals, as the three countries seek to diversify their economic relationships amid US President Donald Trump's sweeping tariffs. The three nations, all hit by Trump's trade measures, announced a new framework for cooperation following talks between Brazilian President Luiz Inacio Lula da Silva, Canadian Prime Minister Mark Carney and Mexican President Claudia Sheinbaum on the sidelines of a G20 summit hosted by the United States. In a joint statement, the leaders pledged to strengthen supply chains, expand investment and cooperate on food security, climate change and combating organised crime. The agreement underscores efforts by three of the Americas' largest economies to strengthen regional ties as Trump's tariffs and trade policies disrupt longstanding commercial relationships. "We will seek to expand trade and investment among us," Lula wrote on X, adding that the leaders planned to meet again in 2027. Sheinbaum told reporters the agreement was not intended to oppose Washington, stressing that Mexico's trade negotiations with the United States were continuing. "We are continuing the negotiation work," she said. US Trade Representative Jamieson Greer said Washington and Mexico had held constructive talks and he hoped to reach an agreement before year-end. Mexico is seeking relief from US tariffs on automobiles, steel and aluminium. Sheinbaum said on Monday that no interim agreement would be signed during the summit. Canada is also negotiating separately with Washington. Carney said ahead of the trilateral meeting that Ottawa would not accept a bad trade deal simply to help US automakers. Critical minerals emerged as a key area for cooperation, with the three countries pledging to develop more secure and diversified supply chains. "Brazil, Canada, and Mexico possess strengths that can contribute to secure, sustainable, and diversified critical mineral value chains throughout the Americas," the leaders said. They also pledged to expand domestic processing and industrial capacity, seeking to capture more of the economic benefits of mining rather than simply exporting raw materials. The initiative could provide another avenue for the three countries to develop mineral supply chains. The leaders also reaffirmed their support for a rules-based international trading system and stronger multilateral cooperation, without directly criticising the United States. "Together, Brazil, Canada, and Mexico will work to build a more resilient, competitive, sustainable, and prosperous inter-American region," they said. The leaders also confirmed that Mexico would hold the rotating G20 presidency in 2029, following Britain in 2027 and South Korea in 2028. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### Wall Street closes lower as rally fizzles out
-
-*2026-12-16 06:46*
-
-added by RTHK
-
-Wall Street closes lower as rally fizzles out
-
-2026-12-16 HKT 06:46
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881694_1_20261216052118.jpg&q=75" alt="Oracle surged nearly 10 percent after reporting better-than-expected sales, but shares of Nvidia plunged 3.6 percent. File photo: Reuters"></div>
-
-Oracle surged nearly 10 percent after reporting better-than-expected sales, but shares of Nvidia plunged 3.6 percent. File photo: Reuters
-
-Wall Street stocks endured another ugly day on Tuesday after an early rally fizzled as uncertainty over the artificial intelligence buildout and interest rates led to more hefty losses. Major US indices had retreated more than one percent on Monday, part of a December pull-back that has prompted hopes that bargain hunting could lead the way to an end-of-year rally. The tech-heavy Nasdaq opened up nearly one percent but quickly gave up the gains, finishing down 0.9 percent after repeat efforts at a rally failed to take hold. Investors "can look at any number of indices, stocks, sectors, industries, and say that they're oversold and due for a bounce, but you're still not seeing it," said Briefing.com analyst Patrick O'Hare. "There's definitely a lack of buying interest here, there's just not a lot of conviction," O'Hare said. Shares of Nvidia plunged 3.6 percent, pushing the stock to less than half its peak level in early October. The company has lost nearly US$2.9 trillion in market value. But Tuesday's losses went well beyond tech and AI. All 30 companies in the Dow finished in the red along with each of the 11 sectors in the S&P 500. An exception was Oracle, which surged nearly 10 percent after reporting better than expected sales, with revenue from cloud infrastructure more than doubling. But the report did not dispel growing concerns about profitability and the rising costs of financing for data centres and other crucial AI infrastructure hounded stocks last week. The Dow Jones Industrial Average fell 786.04 points, or 1.6 percent, to 47,713.51, the S&P 500 lost 91.12 points, or 1.3 percent, to 6,893.46 and the Nasdaq Composite gave up 202.32 points, or 0.9 percent, to 23,106.43. The Dow recorded its fifth consecutive decline and closed down on a year-to-date basis for the first time in 2026. Monthly US producer prices eased in November, but an increase in the cost of services suggested inflation could stay elevated for a while, as consumer inflation data last week also indicated. In the 12 months through November, the PPI advanced 5.7 percent after rising 6.3 percent in October. New York Federal Reserve President John Williams said higher borrowing costs will likely be needed next year to get inflation back to desired levels. Expectations for a Fed hike of at least 25 basis points at its January meeting stand at 82.7 percent, according to CME FedWatch, up from roughly 67 percent a week ago. Some brokerages have recently turned cautious in their outlooks. JP Morgan lowered its S&P 500 target to 7,700, while Jefferies cut its target to 8,200 from 9,000 late on Monday, warning tighter financial conditions and AI investment uncertainty could pressure stocks. (Agencies)
-
-Edited by Cecil Wong

@@ -1,3 +1,63 @@
+### Giddey breaks Aussie NBA record as Bulls tame Wemby's Spurs
+
+*2026-12-19 05:36*
+
+Josh Giddey plays his part in the Chicago Bulls' 111-107 victory over Victor Wembanyama and his San Antonio Spurs.
+
+標籤：Basketball、Sport
+
+
+---
+### Two die in Barton Highway crash a day after renewed calls for upgrades
+
+*2026-12-19 05:24｜Emmy Groves*
+
+Two people have died at a site known for fatal crashes, a day after a local council called for authorities to prioritise expanding the Barton highway to improve safety.
+
+標籤：Road Accidents and Incidents
+
+
+---
+### Premier defends response to allegations against new Liberal MP, as accuser speaks
+
+*2026-12-19 05:08*
+
+Newly elected Bayswater MP David Kitchen is on leave while police investigate historical allegations he groomed a teenager, which he denies.
+
+標籤：State and Territory Government
+
+
+---
+### After 700 years, UK House of Lords faces the axe
+
+*2026-12-19 04:37｜Rex Siu*
+
+If British PM Andy Burnham has his way, the House of Lords, considered either a pillar of parliamentary democracy or a relic of a feudal past, will be replaced by an elected senate by the end of the decade.
+
+標籤：World Politics
+
+
+---
+### Afghan women finding creative ways to earn a living
+
+*2026-12-19 04:06｜Libby Hogan*
+
+Under an increasingly repressive Taliban regime, women are finding creative ways to earn a living.
+
+標籤：Women’s Rights、Women、Unrest, Conflict and War、Foreign Aid、Human Interest
+
+
+---
+### NT books win some of 2026's major literary awards
+
+*2026-12-19 04:00｜Kylie Stevenson*
+
+Northern Territory books have brought home some of Australia's biggest literary awards in 2026, with authors saying it's unsurprising audiences are falling under the spell of the NT's wild and unique stories.
+
+標籤：Books、Authors、Awards and Prizes、Indigenous Culture、History、Rural and Remote Communities
+
+
+---
 ### Two-year-old dies after being struck by bus in Perth
 
 *2026-12-19 03:40*
@@ -128,11 +188,11 @@ Northern Territory police wanted the driver of a truck that struck and killed a 
 
 
 ---
-### Live: Travis Head pushing on after notching yet another hometown ton
+### Live: Starc falls shortly after tea with Aussies teetering after Head's ton
 
 *2026-12-19 00:07｜Chris De Silva, Dean Bilton, and Henry Hanson*
 
-Local boy Travis Head passes three figures for the fifth Adelaide Oval Test in a row, but Australia loses both Steve Smith and Cam Green as New Zealand fights hard on day three. Follow live.
+Travis Head receives a hometown ovation after another Adelaide Oval masterclass, but New Zealand appears headed to a first-innings lead in the second Test. Follow live.
 
 標籤：Cricket、Sport
 
@@ -185,63 +245,3 @@ Rose Davies and Cameron Myers add major Australian Athletics awards to cap off t
 They are two simple ingredients but they come together to make one of the world's greatest desserts, mango sticky rice.
 
 標籤：Fruit Growing、Food and Drink
-
-
----
-### Kmart, Officeworks latest to reveal customer data breach via third party
-
-*2026-12-18 22:35｜Brianna Morris-Grant*
-
-Retail giants Kmart and Officeworks issue a notice to customers confirming their data has been accessed following cybersecurity breaches at third-party providers.
-
-標籤：Cyber Security、Business, Economics and Finance、Consumer Protection
-
-
----
-### 'Megaquake' advisory in Japan after magnitude-7.2 tremor off Hokkaido
-
-*2026-12-18 22:34*
-
-Officials say the chance of a magnitude-8 tremor occurring within one week has risen to 1 per cent following Friday's earthquake.
-
-標籤：Earthquakes
-
-
----
-### 'Backbreaking work': Sydney underground train network celebrates 100 years
-
-*2026-12-18 22:04｜Shannon Corvo*
-
-The "massive engineering feat" constructed with horse and carts opened to low fanfare, but is now part of everyday life.
-
-標籤：History、Public Transport、Rail Transport Industry、Industrial Design、Human Interest
-
-
----
-### Rex Wallman wants to know what happened to his sister 54 years ago
-
-*2026-12-18 22:03｜Bryn Wakefield*
-
-From builder to court advocate, a scared boy grew up and now he's the one asking questions about what happened to his sister.
-
-標籤：Courts、Missing Person
-
-
----
-### Students pull thousands of invasive starfish from local waterway
-
-*2026-12-18 21:51｜Bec Pridham*
-
-The Taroona High School students have pulled more than 3,000 northern Pacific seastars from the Derwent Estuary, as they learn about environmental issues and invasive species.
-
-標籤：Invasive Species、Fishing and Aquaculture Industry、Marine Biology、Secondary Education、Environment
-
-
----
-### Bendigo obstetrician suspended amid health regulator investigation
-
-*2026-12-18 21:44｜Nate Woodall*
-
-A long-serving Bendigo obstetrician and gynaecologist has been suspended from practising medicine, prompting a call from a central Victorian hospital for concerned patients to come forward.
-
-標籤：Doctors and Medical Professionals、Women's Health

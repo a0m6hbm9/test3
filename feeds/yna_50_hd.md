@@ -714,6 +714,8 @@ zhanglili456@yna.co.kr
 
 资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 快讯：韩联参称朝鲜向西部海域发射不明飞行器
 
 
@@ -733,6 +735,8 @@ zhanglili456@yna.co.kr
 左起依次是康锦实、任雄淳和洪翼杓。 韩联社
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 李在明再次要求国会提交外长等三名人选听证报告
 
@@ -780,6 +784,8 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 朝鲜时隔五年举行金正日去世15周年追悼大会
@@ -804,6 +810,8 @@ lizhengyun@yna.co.kr
 
 据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。图为朝鲜居民鞠躬默哀。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 详讯：韩11月同比新增就业9.4万人 失业率2%
@@ -824,6 +832,8 @@ lizhengyun@yna.co.kr
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 股市开盘:KOSPI▼8.09
@@ -832,6 +842,8 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲4.10
@@ -839,6 +851,8 @@ KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
 *2026-12-18 09:01｜中文新闻组*
 
 KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -866,6 +880,8 @@ KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 韩贸易委建议对中国乙酸乙酯征最高16.22%临时反倾销税
@@ -884,6 +900,8 @@ lizhengyun@yna.co.kr
 
 韩拟对自华进口PVC悬浮树脂征收最高26%反倾销税
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 韩贸易委建议对中国乙酸乙酯征最高16.22%临时反倾销税
 
 
@@ -894,6 +912,8 @@ lizhengyun@yna.co.kr
 
 KOSPI收盘报5153.66点，较前一交易日上升113.97点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 股市收盘:KOSDAQ▲10.94
@@ -902,6 +922,8 @@ KOSPI收盘报5153.66点，较前一交易日上升113.97点。
 
 KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1344.8韩元
@@ -909,6 +931,8 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 *2026-12-17 15:30｜中文新闻组*
 
 韩元对美元汇率报1344.8，较前一交易日上升5.2韩元。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 15：30外汇汇率:1美元=1344.8韩元
 
@@ -930,6 +954,8 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 股市开盘:KOSPI▲152.61
@@ -938,6 +964,8 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报5192.30点，较前一交易日上升152.61点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲9.39
@@ -945,6 +973,8 @@ KOSPI开盘报5192.30点，较前一交易日上升152.61点。
 *2026-12-17 09:01｜中文新闻组*
 
 KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -976,6 +1006,8 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 股市收盘:KOSDAQ▼8.00
@@ -984,6 +1016,8 @@ zhanglili456@yna.co.kr
 
 KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▲29.65
@@ -991,6 +1025,8 @@ KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 *2026-12-16 15:31｜中文新闻组*
 
 KOSPI收盘报5039.69点，较前一交易日上升29.65点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -1021,6 +1057,8 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 2026年12月14日韩国主要报纸头条新闻
 
 2026年12月11日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 2026年12月18日韩国主要报纸头条新闻
 
@@ -1075,3 +1113,5 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 2023年 朝鲜向韩半岛东部海域发射一枚洲际弹道导弹（ICBM）。朝鲜次日通过媒体报道主张前一日进行使用固体燃料的“火星-18”型洲际导弹发射训练。
 
 2025年 韩国宪法裁判所（宪法法院）裁定罢免警察厅厅长赵志浩。赵志浩以参与内乱相关违宪行动遭弹劾，成为韩国宪政史上第一位被罢免的警察厅长。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>

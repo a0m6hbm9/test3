@@ -1,8 +1,52 @@
+### 犯嫌曼吉昂因纽约医保CEO命案遭判逾35年联邦徒刑
+
+*2026-12-19 03:05｜更新：2026-12-19 03:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570615.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社纽约18日电） 美国联合健康保险公司（UnitedHealthcare）执行长汤普森（Brian Thompson）2024年在纽约曼哈顿遭当街枪杀，犯嫌曼吉昂（Luigi Mangione）今天因2项跟踪致死罪名遭判处425个月联邦徒刑。这起命案凸显美国民众对医疗保险制度的深层不满。
+
+曼吉昂犯案后意外成为部分美国民众眼中的英雄，这些民众不满医疗体系重视获利胜过病患权益。然而，曼吉昂在今天的量刑庭讯上表达悔意，并驳斥外界将他视为英雄、汤普森则是恶人的说法。
+
+曼吉昂今年8月承认在汤普森赴纽约参加投资人会议期间开枪将其杀害，并承认2项意图杀人跟踪罪名。
+
+长达5个多小时的庭讯中，汤普森的妻子、兄弟及母亲主张曼吉昂不应将他当成整个保险业弊病的代罪羔羊。他们对于判决未能充分反映罪行严重程度深感失望。曼吉昂仍可提出上诉。
+
+曼吉昂当庭表示，他认为美国医疗体系确实需要改革，但了解暴力并非正当手段。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 美法官裁定川普政府不得在关达那摩湾拘留移民
+
+*2026-12-19 03:05｜更新：2026-12-19 03:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570629.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿18日电） 美国联邦法官今天裁定，川普政府不得在古巴关达那摩湾（Guantanamo Bay）美国海军基地，拘留等待遣返的无证移民。
+
+法官苏克纳南（Sparkle Sooknanan）在长达80页的裁决书中指出，川普政府主张「移民与国籍法」（Immigration and Nationality Act，INA）授权行政部门，可在全球任何地点设立拘留设施，收容已接获遣返令的移民，但这项主张并不成立。她表示，移民与国籍法并未授权政府在美国境外拘留等待遣返的移民。
+
+苏克纳南指出，移民与国籍法对美国的定义包括美国本土、阿拉斯加、夏威夷及法律明列的特定领土。
+
+国土安全部（Department of Homeland Security）首席法律顾问柏希瓦尔（James Percival）在社群媒体X发文抨击这项裁决。国土安全部旗下设有移民暨海关执法局（Immigration and Customs Enforcement, ICE）。
+
+川普去年1月重返白宫后，宣布计划在关达那摩湾收容最多3万名等待遣返的移民，但实际收容人数从未接近这个规模。
+
+根据近期提交国会的报告，自2025年1月以来，共有849名移民被送往关达那摩湾，其中632人已遣返回母国，209人被转送至美国境内其他地点，截至2026年9月30日，仍有8人留在当地。
+
+关达那摩监狱在2001年的911事件后设立，用来关押后续军事行动中逮捕的犯嫌。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 美民主党新国会锁定AI监管　与川普科技政策分歧浮现
 
 *2026-12-18 21:50｜更新：2026-12-18 22:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570410.jpg%3Fver%3D29d7e6e7&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570410.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿18日电） 美国联邦参议院民主党领袖舒默（Chuck Schumer）今天承诺，民主党将致力于降低一般美国民众的生活成本、遏止普遍不受欢迎的伊朗战争，并对人工智慧（AI）设下限制，同时公布新一届国会的施政优先事项。
 
@@ -28,7 +72,7 @@
 
 *2026-12-18 18:35｜更新：2026-12-18 19:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570167.jpg%3Fver%3Da117a816&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570167.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿18日电） 美国联邦参议院今天以压倒性票数通过一项跨党派农业法案，将农业相关计画延长5年，并将食品补助制度部分改革延后2年实施，以减轻低收入家庭负担。这项法案已送交总统川普签署。
 
@@ -616,7 +660,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 01:05｜更新：2026-12-18 01:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564232.jpg%3Fver%3Dd91f9440&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564232.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 美国联邦众议院今天最终通过一项禁止进口中国车的法案，在获得跨党派压倒性支持后，法案将送交总统川普签署。
 
@@ -650,7 +694,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 00:50｜更新：2026-12-18 01:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564187.jpg%3Fver%3Ddcff8a99&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564187.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社迈阿密17日电） 美国总统川普今天表态支持副总统范斯（JD Vance）和国务卿卢比欧（Marco Rubio）搭档角逐2028年总统大选，但未表明两人应由谁领军。
 
@@ -680,7 +724,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-17 22:05｜更新：2026-12-17 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564046.jpg%3Fver%3Dc752b863&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564046.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 美国国会议员今天以压倒性票数推翻总统川普对一项法案的否决，要求公开更多艾普斯坦相关档案；共和党议员加入民主党阵营，联手对政治声势受挫的川普提出强烈谴责。
 
@@ -726,7 +770,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-17 22:05｜更新：2026-12-17 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564060.jpg%3Fver%3D3de7a4c1&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564060.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦17日电） 英国首相柏南（Andy Burnham）今天公布「重塑」英国10年计画，包括废除现行未经选举产生的上议院、将经营不善的自来水公司收归国有，以及全面改革住宅政策。
 
@@ -792,13 +836,13 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 瑞士 联邦最高法院近日裁定，将一名五岁儿童送回意大利，涉及父母分居后的跨境子女监护权争议。判决再次引发对跨境家庭纠纷中父母监护权、儿童最大利益及亲子关系保护的关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fd1baf84c1bd3e12c133c0bce867adec44c1fb7a9-92546346.jpg%3Fver%3Da6ed3a7c&q=75" alt="联邦法院下令将一名儿童送回意大利"></div><p align="center"><em>联邦法院下令将一名儿童送回意大利</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/d1baf84c1bd3e12c133c0bce867adec44c1fb7a9-92546346.jpg?w=1200&ssl=1&quality=75" alt="联邦法院下令将一名儿童送回意大利"></div><p align="center"><em>联邦法院下令将一名儿童送回意大利</em></p>
 
 瑞士联邦最高法院裁定将一名儿童送回意大利。 Keystone-SDA
 
 这对未婚父母此前一直在意大利共同生活，直至双方分开。分居后，母亲获得了孩子的监护权，但此后曾多次未经父亲同意，带着孩子迁居国外。父亲随后在相关国家启动子女返还程序，并得到各国法院的支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2018%2F08%2F3925a109db3208b10097fd0f0e6aa9dd-arguing-1296392_1280-data.png%3Fver%3D266069ec&q=75" alt="silhoutte couple arguint"></div><p align="center"><em>silhoutte couple arguint</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2018/08/3925a109db3208b10097fd0f0e6aa9dd-arguing-1296392_1280-data.png?w=1200&ssl=1&quality=75" alt="silhoutte couple arguint"></div><p align="center"><em>silhoutte couple arguint</em></p>
 
 此内容发布于 2018年08月29日 虽然瑞士的跨国婚姻数量不断上升，但它们并没有因此对离婚“免疫”。跨国夫妻的失败可能性会不会更大？瑞士资讯swissinfo.ch向读者与专家提出了这个问题。
 
@@ -820,7 +864,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-17 12:50｜更新：2026-12-17 13:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92560725.jpg%3Fver%3D71ab5703&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92560725.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦17日电） 英国近来能源价格下跌缓解通膨升温疑虑后，英国央行英格兰银行（BOE）今天宣布维持基准利率在4%不变，出乎外界预料。若通膨压力加剧，央行可能在明年2月政策会议决议升息。
 
@@ -842,7 +886,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 印度东部煤矿爆炸增至33死 数十名矿工仍受困地下坑道
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92560709.jpg%3Fver%3D206b334d&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92560709.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社阿散索尔17日电） 印度东部一处煤矿近日发生爆炸，救难人员今天在煤矿地底发现更多遗体后，相关当局官员表示，截至目前的死亡总数已经攀升至33人，还有数十位矿工受困地下。 法新社报导，印度东部西孟加拉邦（West Bengal）奇纳库里（Chinakuri）煤矿13日晚间在开采过程中，甲烷气体累积引发爆炸，造成58名工人受困地底深处。
 
@@ -860,7 +904,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 *2026-12-17 11:20｜更新：2026-12-17 11:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92559901.jpg%3Fver%3Dca096f74&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92559901.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社马尼拉17日电） 菲律宾参议院今天表决通过，判定副总统萨拉．杜特蒂拥有来源不明财富的指控成立，将她免职，并永久禁止她担任公职，对她角逐2028年总统大位的抱负造成致命打击。
 
@@ -884,7 +928,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 巴基斯坦南部汽车坠入运河 一家10人死亡
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92559929.jpg%3Fver%3D54fdee39&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92559929.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伊斯兰马巴德17日电） 巴基斯坦警方今天表示，国内南部发生汽车坠入运河事故，造成来自同一家庭的7名孩童和3位成年人溺毙。
 

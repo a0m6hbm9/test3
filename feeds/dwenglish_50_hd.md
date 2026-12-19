@@ -2,17 +2,17 @@
 
 *2026-12-19 03:22*
 
-Hundreds of mourners, including New York Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.
+Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.
 
 標籤：News
 
 
 ---
-### US soldier convicted of fraud over Polymarket bets on Maduro's capture
+### US soldier convicted of fraud for Polymarket bets on Maduro's capture
 
 *2026-12-19 01:54*
 
-A US soldier was accused of using his knowledge of plans to capture former Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.
+A US soldier was accused of using his knowledge of plans to capture Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.
 
 標籤：News
 
@@ -28,11 +28,11 @@ In a surprising departure from the long-standing US position of supporting Taiwa
 
 
 ---
-### Luigi Mangione sentenced to 35 years over healthcare CEO killing
+### Luigi Mangione sentenced to 35 years for health care CEO's killing
 
 *2026-12-18 21:30*
 
-Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US healthcare system.
+Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US health care system.
 
 標籤：News
 
@@ -132,7 +132,7 @@ The US has approved the first blood test that screens for dozens of cancers at o
 
 *2026-12-18 13:05*
 
-Germany's governing coalition showed signs of division over a possible ban on the far-right AfD. The party itself accused its political opponents of trying to sideline it.
+The governing coalition showed signs of division on a possible ban for the far-right Alternative for Germany party. The AfD accused political opponents of trying to sideline it.
 
 標籤：News
 

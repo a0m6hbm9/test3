@@ -238,6 +238,30 @@ Senate Democratic Leaders preview the vision of the new Democratic majority on C
 
 
 ---
+### 美法官裁定川普政府不得在关达那摩湾拘留移民
+
+*2026-12-19 03:33｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社华盛顿18日电） 美国联邦法官今天裁定，川普政府不得在古巴关达那摩湾（Guantanamo Bay）美国海军基地，拘留等待遣返的无证移民。
+
+发表时间： 19/12/2026 - 04:33
+
+法官苏克纳南（Sparkle Sooknanan）在长达80页的裁决书中指出，川普政府主张「移民与国籍法」（Immigration and Nationality Act，INA）授权行政部门，可在全球任何地点设立拘留设施，收容已接获遣返令的移民，但这项主张并不成立。她表示，移民与国籍法并未授权政府在美国境外拘留等待遣返的移民。
+
+苏克纳南指出，移民与国籍法对美国的定义包括美国本土、阿拉斯加、夏威夷及法律明列的特定领土。
+
+国土安全部（Department of Homeland Security）首席法律顾问柏希瓦尔（James Percival）在社群媒体X发文抨击这项裁决。国土安全部旗下设有移民暨海关执法局（Immigration and Customs Enforcement, ICE）。
+
+川普去年1月重返白宫后，宣布计划在关达那摩湾收容最多3万名等待遣返的移民，但实际收容人数从未接近这个规模。
+
+根据近期提交国会的报告，自2025年1月以来，共有849名移民被送往关达那摩湾，其中632人已遣返回母国，209人被转送至美国境内其他地点，截至2026年9月30日，仍有8人留在当地。
+
+关达那摩监狱在2001年的911事件后设立，用来关押后续军事行动中逮捕的犯嫌。
+
+
+---
 ### 美民主党新国会锁定AI监管　与川普科技政策分歧浮现
 
 *2026-12-18 22:02｜RFI - 法国国际广播电台*
@@ -331,28 +355,6 @@ Senate Democratic Leaders preview the vision of the new Democratic majority on C
 法新社报导，艾森科特视察加萨边境附近时指出：「这项部署将持续非常长的时间；我认为在可预见的未来不会结束，原因很简单：我们在战争第一周订定的战争目标，也就是瓦解伊斯兰圣战组织和哈玛斯的军事及治理力量，至今仍未实现。」
 
 艾森科特曾任以色列国防军参谋总长，于本月10日就任以色列总理，取代前总理尼坦雅胡（Benjamin Netanyahu）。
-
-
----
-### 以色列总理与乌克兰总统通话　同意近期会面
-
-*2026-12-18 11:31｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-以色列总理与乌克兰总统通话 同意近期会面
-
-（法新社耶路撒冷17日电） 以色列总理办公室表示，总理艾森科特（Gadi Eisenkot）今天与乌克兰总统泽伦斯基（Volodymyr Zelenskyy）通话，双方同意近期会面。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-法新社报导，以色列总理办公室在通话声明中指出，艾森科特提及，他期待以色列与乌克兰的关系持续发展，并推动两国合作。双方领袖同意近期会面。
-
-俄罗斯2022年入侵乌克兰后，以色列维持中立立场，拒绝制裁莫斯科当局，与其他西方国家的做法不同。
-
-然而，俄罗斯与伊朗结盟，伊朗据报导曾向俄国提供攻击无人机，加上俄方谴责加萨战争，以色列与俄国紧张关系随之升高。
 
 
 ---

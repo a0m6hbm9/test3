@@ -1,8 +1,22 @@
+### 越南全国已搜寻并归集烈士遗骸 5100 多具
+
+*2026-12-19 07:30｜Vietnam+ (VietnamPlus)*
+
+截至2026年11月30日，越南全国已搜索、归集烈士遗骸5,135具，完成“500个昼夜行动”既定目标的73.36%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-YUHRW3UVzSo-b0lfFdm5ENcErq9M46M0vRQF7oZYp1Q%2Fava-logo-apec.jpg.avif&q=75" alt="2027年越南APEC年标志与识别系统"></div><p align="center"><em>2027年越南APEC年标志与识别系统</em></p>
+
+2027年越南APEC年标志与识别系统紧扣“共建自立自强、创新创意与共同繁荣的新纪元”主题，以越南莲花形象为灵感，是民族文化认同、APEC合作精神与地区发展愿景的和谐结合，传达APEC年主题。该标志设计深刻体现APEC合作精神，即推动亚太地区团结、自强、经济联通与共同繁荣；同时完整反映一个文化底蕴深厚、创新进取、奋发崛起的越南形象。
+
+標籤：500个昼夜、烈士遗骸
+
+
+---
 ### 越南国会主席陈青敏会见柬埔寨驻越南大使
 
 *2026-12-18 21:08｜更新：2026-12-18 21:25｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jmd4Shx5HeAMPG2OvWPxkFZQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_man.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jmd4Shx5HeAMPG2OvWPxkFZQeJ2AXtlXJmG29AFarFa8A/vnanet_man.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——12月18日下午，越南国会主席陈青敏在国会大厦会见了柬埔寨王国驻越南特命全权大使索帕拉特（Touch Sopharat）。 会见中，国会主席陈青敏祝贺索帕拉特获得柬埔寨国王诺罗敦·西哈莫尼和柬埔寨政府的信任，担任柬埔寨王国驻越南特命全权大使。 陈青敏高兴地看到越柬睦邻友好和传统友谊继续强劲发展，政治互信不断增强，防务安全合作继续作为两国关系的支柱。经贸合作成为亮点，2026年前11个月，双边贸易额达114亿美元，同比增长9.7%。教育培训、文化、旅游和民间交流合作持续得到加强。 索帕拉特对担任柬埔寨驻越南大使深感荣幸和自豪。她强调，将竭尽全力履行好职责使命，为进一步巩固和加强两国立法机构乃至两国之间的友好、团结与良好合作关系作出贡献。 值此机会，索帕拉特表达了柬埔寨人民对越南党、国家和人民，特别是当年为帮助柬埔寨摆脱波尔布特种族灭绝制度、赢得和平与独立而牺牲的越南志愿军的深切感激之情，并感谢越南对柬埔寨当今国家发展事业给予的大力支持。 陈青敏赞同索帕拉特提出关于继续培育两国和两国人民日益紧密、持久传统友谊的建议，并强调，越南国会及相关机构将为索帕拉特顺利履职创造便利条件。双方将重视议会合作，配合办好2027年越柬建交60周年纪念活动，向两国人民特别是年轻一代宣传双方团结互助的优良传统和越柬友谊的宝贵价值。 值此机会，陈青敏向柬埔寨国王诺罗敦·西哈莫尼、柬埔寨人民党主席兼参议院主席洪森、国会主席昆·索达莉、首相洪玛奈及其他领导人转达诚挚问候。（完）
 
@@ -26,15 +40,67 @@
 
 
 ---
-### 越南国会主席陈青敏会见韩国驻越南大使
+### 红瑶族坚持守护与传承传统手工艺
 
-*2026-12-18 20:33｜更新：2026-12-18 20:51｜Vietnam+ (VietnamPlus)*
+*2026-12-19 12:00｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGXIOgRcfXjV6vmuZU0It6LcqoXUenDr7BkCMnN3QJsMBAecK9-8qV32Ymcpi1Ug2IMntmFsTKxnL_oDNgEtEiv-4ew3lj075BGpfcpyzGzyuXdolvwNpvvzaXKRLs5_Es%2Fvnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dai-su-han-quoc-9231373.jpg.webp&q=75"></div>
+越通社高平省——银雕手工艺品是红瑶族同胞文化和信仰生活中不可或缺的组成部分。目前，高平省原平乡那昆（Nà Gọn）村的红瑶族同胞依然坚持守护与传承着这一独具特色的文化瑰宝——传统银雕技艺。
 
-越通社河内——12月18日下午，越南国会主席陈青敏在国会大厦会见韩国驻越南特命全权大使李美妍，双方就深化越韩全面战略伙伴关系、加强议会合作、扩大经贸投资及人文交流等问题交换意见。 会见中，陈青敏表示，近35年来，特别是两国关系提升为全面战略伙伴关系近5年来，越韩合作不断深化。韩国继续保持越南最大外资来源国地位，累计投资额达1055亿美元；是越南第二大旅游客源市场，游客人数达370万人次；也是越南第三大贸易伙伴，2026年前11个月双边贸易额达1170亿美元。 陈青敏强调，越南高度重视对韩关系，将继续完善透明、便利的法律环境，为包括韩国企业在内的外国投资者在越南长期、稳定投资创造有利条件，同时为在越生活和工作的韩国公民提供便利。 陈青敏建议李美妍发挥桥梁作用，推动巩固两国政治互信，加强议会合作，促进两国高层领导人以及各部门、地方达成的承诺和协议得到有效落实。 双方应共同努力，实现到2030年双边贸易额达到1500亿美元的目标，推动贸易平衡、可持续发展；加强文化、旅游、劳务和地方间合作，并在共同关心的国际和地区问题上继续保持协调与相互支持。 李美妍表示，韩国政府和国会高度重视越韩全面战略伙伴关系，将继续推动两国深化各领域的合作。她高度评价越南国会在完善法律框架、为外国企业在越南投资经营创造有利条件方面发挥的作用，并表示将加强与越南国会各机关及有关合作伙伴的协调。 双方将重点筹备2027年越韩建交35周年系列纪念活动。韩国将积极支持越南成功举办2027亚太经合组织（APEC）“越南年”各项活动。（完）
+银子在高平省红瑶族同胞生活中占有重要地位。在他们的观念里，衡量富裕的标准并非拥有多少水牛、黄牛和田地，而是拥有多少白银。银饰不仅是服饰上的装饰与点睛之笔，他们认为，身着镶有较多银饰的服装能够带来好运和财富，使生活富足、平安。
 
-標籤：越南韩国关系、越韩全面战略伙伴关系、陈青敏、李美妍、韩国驻越南大使、越韩经贸合作、韩国对越投资、双边贸易额、1500亿美元贸易目标、越韩建交35周年
+白银始终伴随红瑶族每个人生命中的重要时刻——从婚嫁、祭祀到丧葬，处处可见银制工艺品的身影。特别是对于红瑶族女性而言，银饰与传统服饰密不可分，既是父母为出嫁女儿准备的嫁妆之一，也是公婆赠送给儿媳的礼物之一。因此，白银承载着代代相传的独特文化价值。
+
+那昆村村民盘美莱（Bàn Mùi Lai）分享道：“我出嫁那天，母亲送给我几枚白银作嫁妆。后来，我用这些银币制作项链、手镯和耳环，并将其用于装饰帽子和传统服饰，使服饰更具特色，也衬托出女性之美。”
+
+在发展过程中，原平乡红瑶族的银雕产品日趋精致、品类丰富，包括项链、手镯、耳环、戒指、菊花胸针，或者串成排缀于传统衣襟上的小银币、银花、银纽扣等。
+
+在融合与发展的时代浪潮中，红瑶族银雕技艺技艺曾一度面临失传的风险，但凭借现代科技无法替代的独特韵味，它始终在文化与精神血脉中静静流淌，成就了红瑶族的传统之美。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tPpPahGB9jst6zQk7uuWi2WrjVPVcyk_RBQxW2orI1EhNQPolnupGBqEUqo9S5lU-HuxLvGLx2md1s2n-etV6XF2dOeMFssoSH9VYXBuepkjOgWITTMlqpVu4A1LJKBmTCc7_7Abrkb6SCKi6-R6mP8/nhung-hoa-van-tren-trang-suc-bang-bac-cua-nguoi-dao-do-duoc-lam-thu-cong-bang-tay-nguon-nhandanvn.jpg.avif?w=1200&ssl=1&quality=75" alt="nhung-hoa-van-tren-trang-suc-bang-bac-cua-nguoi-dao-do-duoc-lam-thu-cong-bang-tay-nguon-nhandanvn.jpg"></div><p align="center"><em>nhung-hoa-van-tren-trang-suc-bang-bac-cua-nguoi-dao-do-duoc-lam-thu-cong-bang-tay-nguon-nhandanvn.jpg</em></p>
+
+红瑶族银饰上的图案均为手工制作。图片来源：nhandan.vn
+
+如今，红瑶族同胞在重要节庆日依然偏爱手工打造的银饰。
+
+出身三代银雕技艺世家、自幼耳濡目染的盘文平（Bản Văn Bình）表示，怀着对先辈留下的民族文化的热爱、热血与责任感，他所制作的银饰作品至今仍吸引众多顾客前来定制，也有不少人专程前来考察与了解这门技艺。
+
+银雕技艺完全依赖纯手工完成，每一道工序都考验着工匠的灵巧与细致。除了娴熟的技艺外，匠人还需在作品中融入自己的创造力。
+
+精致的银雕花纹在红蓝靛青相间的传统服饰映衬下熠熠生辉，使红瑶族少女在山寨中宛如明珠般动人。这正是红瑶族姑娘的美丽象征与标准。当地银雕技艺的绵延传承，令传统银雕的艺术价值得以升华。每一件银饰品不仅是一件装饰品，更是自然与人文的结晶，自古以来便与同胞们的生活紧密相连。
+
+正因如此，每一件银雕作品不仅是匠心巧手的结晶，更是这一传统技艺顽强生命力的生动见证。在熊熊炉火与灵巧双手的默契配合下，民族文化精髓正代代相传，生生不息。（完）
+
+標籤：银雕手工艺品、红瑶族、文化、信仰生活、高平省、文化瑰宝、传统银雕技艺、文化产业、第80号决议
+
+
+---
+### 老街省山区瑶族同胞团结一心 守护民族文化特色
+
+*2026-11-16 14:50｜更新：2026-11-16 15:19｜Vietnam+ (VietnamPlus)*
+
+越通社老街——在老街省武牢乡，瑶族同胞正弘扬团结精神，密切社区联系，积极保护传统文化特色，并互帮互助发展经济。 武牢乡由3个乡合并组建而成。合并后，瑶族同胞约占全乡总人口的30%。当地居民主要依靠林业发展经济，从事农林生产及其他地方生计活动。 11月15日，在热闹喜庆的全民大团结日活动氛围中，瑶族传统服饰、富有民族特色的文艺节目以及广大群众的积极参与，共同营造了温馨的社区活动氛围。这是当地居民相聚交流、共同回顾团结传统、分享经济发展和文化生活建设成果的良好契机。 武牢乡居民黄氏辛表示，能够参加此次活动，她感到十分高兴和振奋。如今，各村经过调整和合并后，乡亲们能够在同一个节日活动中欢聚一堂，更显得意义非凡。这是大家交流、互相问候、增进感情和加深了解的机会。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbakgNzNDACa2Z_KIUbhwvjpDolRT57pcEVnw9wcccrAh2/dsc08477.jpg.avif?w=1200&ssl=1&quality=75" alt="dsc08477.jpg"></div><p align="center"><em>dsc08477.jpg</em></p>
+
+众多民众参加全民族大团结日活动。图自baotintuc.vn
+
+老街省武牢乡人民委员会副主席阮英德表示，今年的全民大团结日具有特殊意义，因为活动与响应越南文化日的各项活动相结合。老街省已指示各地方联合举办相关活动，以此为群众创造更多交流空间，弘扬传统文化价值，巩固全民大团结。 按照地方党委和政府的计划，武牢乡已进行任务分工，制定具体方案，在各村寨组织开展节日活动。截至11月15日，全乡16个村寨中已有13个完成活动组织工作。 据武牢乡人民委员会副主席介绍，通过此次活动，群众有机会聚在一起交流，并向党委和政府反映地方在经济、文化和社会生活发展领导与指导工作中存在的问题。这也为政府了解群众的思想和愿望、评估社区团结状况提供了依据，从而根据实际情况调整和补充重点任务。 2026年是根据第80-NQ/TW号决议首次将11月24日确定为越南文化日的一年。为纪念1946年11月24日举行的首届全国文化大会，2026年11月18日至24日，全国将举办“文化周暨全民大团结周”，旨在激发民族自豪感，弘扬团结传统，传播社区中的优秀文化价值。（完）
+
+標籤：老街省、瑶族、团结精神、传统文化特色、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+
+---
+### 越南瑶族青年依托山区特产闯出致富路
+
+*2026-08-02 08:30｜Vietnam+ (VietnamPlus)*
+
+通过掌握数字技术和开展线上营销，母山山区瑶族青年打造的绿色经济模式不仅将产品销路拓展至全国，也彰显了创新创业精神，激励更多越南青年依托家乡资源探索致富新路径。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc%2Fvnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程"></div>
+
+全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
+
+標籤：致富、山区、私营经济、少数民族
 
 
 ---
@@ -50,7 +116,7 @@
 
 在占地近1.9万公顷的岘港市大象物种及栖息地保护区内，想要目击野象并非易事。岘港市防护林与特用林管理委员会下属桂林森林保护站负责人黎文严透露，追踪象群的行踪，通常要从泥地上的脚印、被折断的树枝以及林间新出现的小径等线索入手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVBM0cnSw-Lh4RG4ot3rTnqH_IxGz2PTPsM0wsZFB8l2FLSVX8ABwCb11R5YIiNAnN2L6n7cT0hYG8WZdSv35yE3rR9U6RdbHhrXAdvs8B_ZsbvsPYeLoFYJinlrb_jtw0UHidgF7ZVyZhtvQBWqxWvA%2Fmot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg.avif&q=75" alt="mot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg"></div><p align="center"><em>mot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVBM0cnSw-Lh4RG4ot3rTnqH_IxGz2PTPsM0wsZFB8l2FLSVX8ABwCb11R5YIiNAnN2L6n7cT0hYG8WZdSv35yE3rR9U6RdbHhrXAdvs8B_ZsbvsPYeLoFYJinlrb_jtw0UHidgF7ZVyZhtvQBWqxWvA/mot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg.avif?w=1200&ssl=1&quality=75" alt="mot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg"></div><p align="center"><em>mot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg</em></p>
 
 通过红外相机发现的大象。图自《青年报》
 
@@ -61,34 +127,6 @@
 黎文严还表示，就目前象群数量而言，保护区内的天然食物来源基本能够满足其生存需求。然而，广袤的林区、复杂的地形、艰难的巡护条件以及严格管控人类活动的要求，都使护林工作始终需要持久的坚守，以守护野象群安全稳定的栖息家园。（完）
 
 標籤：大象保护区、深野生象群、岘港市
-
-
----
-### 嘉莱省举行国际锣钲之夜 科多锣钲套组获评国家宝物
-
-*2026-11-10 05:00｜Vietnam+ (VietnamPlus)*
-
-越通社嘉莱省——在2026年锣钲节—野生向日葵花周—诸登亚（Chư Đăng Ya）火山节系列活动框架内，11月7日晚，嘉莱省在波来古坊大团结广场举办国际锣钲晚会艺术活动，吸引数千名国内外游客和民众参加。 在活动中，各艺术团表演了多场锣钲、舞蹈和联曲节目，如：“锣钲呼唤稻熟季”、“迎水回村”，歌颂和平国家、温饱生活，同时在广袤西原地区营造交流、社区连接空间。 值此机会，嘉莱省公布，嘉莱族科多（Ko Đơ）锣钲套组获政府总理承认为国宝。该套锣钲年代约在19世纪末至20世纪初，共8面，其中5面平锣和3面带乳突锣，手工制作，形成低沉、回响、和谐的声音系统。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D29Nmxppd1UGdWEq5fRO4DSCiveJ2IRoS4_7qFLCePT368cjU-NG98LRzs2_kIA_mOUpp10O9Ut1M7sJVH2u42d5RgpZ5uOzQAWrtY6nl2IaKfQFJQ4tat2ZkSFD-HT8TdwPACkm8upl1OuJ2tXGlx2E%2Fvnanet_potal-gia-lai-dac-sac-chuong-trinh-nghe-thuat-dem-hoi-cong-chieng-quoc-te-9139270-1.jpg.avif&q=75" alt="vnanet_potal-gia-lai-dac-sac-chuong-trinh-nghe-thuat-dem-hoi-cong-chieng-quoc-te-9139270-1.jpg"></div><p align="center"><em>vnanet_potal-gia-lai-dac-sac-chuong-trinh-nghe-thuat-dem-hoi-cong-chieng-quoc-te-9139270-1.jpg</em></p>
-
-嘉莱省举行国际锣钲之夜 科多锣钲套组获评国家宝物。图自越通社
-
-历经一个多世纪，科多锣钲套组由嘉莱族家庭世代守护，与社区传统仪式和重要事件紧密相连。该套锣钲的价值不仅在于实物，还体现在民间知识、锣钲调音技术、演奏艺术和代代相传的文化记忆中。 嘉莱省人民委员会主席范英俊在晚会上发言时肯定，锣钲长期以来与西原各民族的精生活、信仰和社区活动紧密相连；是心灵的声音，是连接人与自然、祖先和社区的纽带。这些价值共同造就了西原锣钲文化空间，2005年被联合国教科文组织列入人类口头与非物质文化遗产杰作。 据范英俊表示，科多锣钲套组获承认为国宝是自豪，同时也提出了为后代守护文化价值、知识和社区记忆的责任。 2026年锣钲节—野生向日葵花周—诸登亚火山节于10月30日至11月8日举行，包括各民族音乐、乐器交流演出等活动；复原嘉莱族新公房庆祝节以及“嘉莱锣钲文化空间”展览等活动。（完）
-
-標籤：嘉莱省、国际锣钲之夜、科多锣钲、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
-
-
----
-### 2026年锣钲节—野生向日葵花周—诸登亚火山节精彩亮相
-
-*2026-10-30 16:23｜更新：2026-10-30 16:26｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt1T9PEeMJTxGvL1EaoU0Li84vf5PJGd32wGI6Xyrd5LS1El86Owv0nBGPqL5nlT2ghi3qa5wRNngh1HkDpQCLabQC6ebQiLSUVDQe79gMNTpQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-the-he-tre-gia-lai-giu-lua-cong-chieng-8520003.jpg.webp&q=75"></div>
-
-越通社嘉莱省——10月30日，嘉莱省人民委员会在海湖乡亚格理（Ia Gri）村传统高脚屋空间举行响应2026年锣钲节—野生向日葵花周—诸登亚（Chư Đăng Ya）火山节的系列文化、艺术、体育和旅游活动开幕式。 系列活动的亮点为锣钲、民族音乐与乐器表演，文艺团队、艺人和乐队交流，重现嘉莱族新建传统高脚屋祭祀仪式，“一乡一品”（OCOP）产品、土特产及传统美食展销集市，民族传统体育和旅游体验活动，亚农（Ia Nueng）村社区旅游产品发布仪式等。 海湖乡人民委员会主席郑文创表示，当地拥有众多独特的自然景观，如海湖风景名胜区、诸登亚火山、郁郁葱葱的茶山、百年松树林，以及多个富有文化特色的传统村落。这里还保留着嘉莱族众多珍贵的文化价值。 通过举办系列活动，海湖乡希望推广当地传统文化价值、自然景观及特色产品，加强艺人、居民、企业与游客之间的联系，为西原地区旅游业可持续发展作出贡献。 2026年锣钲节—野生向日葵花周—诸登亚火山节于10月30日至11月8日在波来古坊海湖乡及周边地方举行，期间将举行丰富多彩活动，为游客带来难忘的体验。 2026年，嘉莱省力争接待游客量1500万人次，实现旅游收入3.5万亿越盾，加快开通飞往扶吉机场的国际不定期航班，打造新旅游产品，加强海滨—高原—边境旅游联动等。（完）
-
-標籤：2026年、锣钲节、野生向日葵花周、诸登亚火山节、嘉莱省、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
 
 
 ---
@@ -103,20 +141,6 @@
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
 標籤：越南革命、国家发展、全国抗战
-
-
----
-### 越南全国已搜寻并归集烈士遗骸 5100 多具
-
-*2026-12-19 07:30｜Vietnam+ (VietnamPlus)*
-
-截至2026年11月30日，越南全国已搜索、归集烈士遗骸5,135具，完成“500个昼夜行动”既定目标的73.36%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-YUHRW3UVzSo-b0lfFdm5ENcErq9M46M0vRQF7oZYp1Q%2Fava-logo-apec.jpg.avif&q=75" alt="2027年越南APEC年标志与识别系统"></div><p align="center"><em>2027年越南APEC年标志与识别系统</em></p>
-
-2027年越南APEC年标志与识别系统紧扣“共建自立自强、创新创意与共同繁荣的新纪元”主题，以越南莲花形象为灵感，是民族文化认同、APEC合作精神与地区发展愿景的和谐结合，传达APEC年主题。该标志设计深刻体现APEC合作精神，即推动亚太地区团结、自强、经济联通与共同繁荣；同时完整反映一个文化底蕴深厚、创新进取、奋发崛起的越南形象。
-
-標籤：500个昼夜、烈士遗骸
 
 
 ---
@@ -406,25 +430,11 @@
 
 
 ---
-### 苏林总书记、国家主席出席2026年APEC领导人非正式会议并接任2027年东道主职责
-
-*2026-11-19 11:38｜更新：2026-11-19 13:08｜Vietnam+ (VietnamPlus)*
-
-2026年11月19日，越共中央总书记、国家主席苏林出席2026年亚太经合组织第33次领导人非正式会议并接任2027年东道主职责。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc%2Fvnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程"></div>
-
-全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
-
-標籤：APEC 2027、越南APEC、圣彼得堡国际经济论坛、黎氏秋姮、亚太经合组织、数字化转型、供应链韧性、自由开放贸易、绿色增长、多边贸易体系
-
-
----
 ### 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
 *2026-12-15 06:18｜更新：2026-12-15 06:27｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGll0Z0YKwb0umd2hnA3F8ChF066XrFl3bEf9mQIBDk-64ybevV7tfV-7nHzLC7SI2cpKFQCvRoKo1QGWq_aDsSwqPW_HBbHNC8_Gfc2as235kRUfJ6oUcBwxasN6386o1sCVmaRQlM-k7sIp9iq0oa%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGll0Z0YKwb0umd2hnA3F8ChF066XrFl3bEf9mQIBDk-64ybevV7tfV-7nHzLC7SI2cpKFQCvRoKo1QGWq_aDsSwqPW_HBbHNC8_Gfc2as235kRUfJ6oUcBwxasN6386o1sCVmaRQlM-k7sIp9iq0oa/vnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。 在签署仪式上发表讲话时，特朗普总统高度评价苏林总书记、国家主席的领导力，并强调两国领导人之间的相互理解。特朗普指出，越南是美国第七大贸易伙伴，两国经贸合作给双方人民带来了巨大福祉。 特朗普表示，该协定具有历史性和突破性意义，有助于解决双边贸易关系中的结构性问题，推动建立更加稳固、可持续的经济伙伴关系。他说，这是一项对越南和美国而言均堪称“黄金标准”的贸易协议，标志着两国关系开启新的篇章。 他还强调，双方已就市场开放、消除贸易壁垒和加强知识产权保护等达成共识，并介绍了双边合作取得的具体成果，包括越南企业采购美国农产品和波音飞机以及双方在越南开展飞机发动机维修合作等。此外，两国在民用核能和超级智能领域的合作也取得新进展。特朗普表示，双方将加快完成剩余工作，推动协定尽早正式签署，并相信这将成为两国友好合作关系迈向新发展阶段的重要起点。 苏林总书记、国家主席指出，联合声明的签署是越美关系发展进程中的重要历史里程碑，不仅为双方拓展合作空间创造了新的机遇，也为推动两国经贸关系稳定、务实、高效和可持续发展奠定了基础，将为两国人民和企业带来切实利益，并助力落实越美全面战略伙伴关系框架。此次签署恰逢《越美双边贸易协定》（BTA）生效25周年，更具特殊意义。 苏林表示，越南拥有超过1亿人口的市场，对美国投资以及高科技、高附加值产品有着巨大需求。目前，越南企业已与美国合作伙伴签署总额近1400亿美元的商业合同，其中采购和租赁波音飞机的合同总额近1000亿美元。 苏林总书记、国家主席强调，越南将继续为美国企业在越南长期投资经营创造有利条件，并与美国密切合作，推动双边贸易朝着平衡、协调、互利共赢的方向发展。 值此机会，苏林总书记、国家主席诚挚邀请特朗普总统对越南进行国事访问并出席2027年亚太经合组织（APEC）领导人会议，同时欢迎美国企业赴越考察，积极寻找投资经营合作机遇。（完）
 
@@ -442,7 +452,7 @@
 
 苏林总书记、国家主席强调，越南始终相信APEC所选择的价值和道路，并坚信凭借政治决心和21个成员经济体携手同心，APEC将不断壮大，克服新时代一切挑战，继续引领地区进入更加突破和辉煌的新纪元。本着这一精神和愿望，苏林总书记、国家主席介绍了2027年APEC会议主题“共建自立自强、创新创意与共同繁荣的新纪元”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaQJom-5jNsJbr5mWAdiAuMCIg330png4n6B6ZKYyoF35%2Fvnanet-logo-apec.png.avif&q=75" alt="vnanet-logo-apec.png"></div><p align="center"><em>vnanet-logo-apec.png</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaQJom-5jNsJbr5mWAdiAuMCIg330png4n6B6ZKYyoF35/vnanet-logo-apec.png.avif?w=1200&ssl=1&quality=75" alt="vnanet-logo-apec.png"></div><p align="center"><em>vnanet-logo-apec.png</em></p>
 
 苏林总书记、国家主席强调，越南以巨大荣誉和对地区共同未来的深刻责任意识，承接2027年APEC东道主重任。越南将与各成员密切配合，使2027年APEC会议既继承、发扬论坛价值和成果，又开辟新方向，帮助各经济体保持快速可持续发展，巩固自强能力，激发经济中所有主体的潜力和创造力。 为落实2027年APEC会议主题，在密切磋商并获得各成员经济体广泛共识基础上，越南提出2027年APEC会议三大优先，即提高经济生产率、推动地区贸易和投资、提高经济韧性和活跃度以及民众生活质量。 苏林总书记、国家主席强调，第三次担任APEC东道主标志着越南一体化进程迈出的重要一步。越南承诺做用心倾听以巩固共识、促进对接以扩大合作的东道主，与各成员共同创造具有长远价值的成果。2027年APEC之旅将走过越南各地方，有各企业和各阶层人民的参与，并汇聚在珍珠岛富国——2027年APEC领导人会议周举办地。 苏林总书记、国家主席郑重邀请各位领导人、代表、企业界和国际友人2027年来到越南参与会议周，共同交流战略方向，为地区未来作出重要决策，同时探索一个美丽、富有特色、活跃、创新、开放和好客的越南。 2027 APEC越南年开启论坛合作新征程，各成员经济体和国际社会高度关注并期待越南为亚太地区共同发展和繁荣未来作出贡献。（完）
 
@@ -454,11 +464,23 @@
 
 *2026-11-26 18:00｜更新：2026-11-26 18:17｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtzndN6E03s-Sm2ohRmjhHemDA5C66mlulvwBbcai0gBAMJTK63GZucH8_pg_BAqSiQpKk5VKv9PlizOdXANAu1gHx4farrFsrBfDO0J8eO_a898KR_pn4IofEgn9FuF5Pw%2Fvnanet_potal-bo-ngoai-giao-hop-bao-thuong-ky-thang-112026-9180543.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtzndN6E03s-Sm2ohRmjhHemDA5C66mlulvwBbcai0gBAMJTK63GZucH8_pg_BAqSiQpKk5VKv9PlizOdXANAu1gHx4farrFsrBfDO0J8eO_a898KR_pn4IofEgn9FuF5Pw/vnanet_potal-bo-ngoai-giao-hop-bao-thuong-ky-thang-112026-9180543.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——越南建议美国客观、平衡评价越南在贸易和知识产权保护等领域所作出的努力及取得的成果，并表示将继续本着诚意与美方开展直接磋商，通过加强信息分享、政策沟通，妥善解决双方存在的分歧。这是越南外交部发言人范秋恒11月26日在例行记者会上针对美国拟对越南加征新关税及延长相关贸易调查期限所作出的表态。 针对美国贸易代表办公室（USTR）拟对包括越南在内的16个经济体加征新进口关税，并建议对越南进口商品加征最高35%的关税，外交部发言人表示，越南工贸部已掌握相关信息。 发言人指出，美方公布初步调查结论并提出最高关税税率是其依法开展相关程序的一部分。目前，这仅是一项提议，尚未生效或正式实施。美方将在作出最终决定前听取各方意见并开展磋商，进一步确定适用税率、征税机制、与其他关税措施的关系及免税商品范围。根据美方规定和惯例，最终决定预计最迟于2027年3月11日作出。 发言人强调，近期，越南在与美国就互惠、公平和平衡贸易协定开展谈判过程中作出多项承诺，并主动实施一系列重要改革措施，积极回应美方关切，包括美国《1974年贸易法》第301条款项下调查涉及的问题。双方已基本完成几乎所有谈判内容，目前仅剩少数技术性问题有待进一步沟通和澄清，正努力推动谈判全面完成。 关于美国贸易代表办公室将涉及越南知识产权保护的贸易调查延期至2027年2月，外交部发言人表示，这是美方内部程序，并不反映调查本身的性质或程度。越南已多次明确阐述此问题的立场，再次建议美方客观、平衡地评价越南在相关领域，特别是近期所作出的努力和取得的成果。 越南将继续本着诚意与美方开展直接磋商，愿意向包括美国在内的国际伙伴分享信息，进一步阐明越南相关政策、规定及其实际执行情况，妥善解决双方分歧，为营造透明、健康的投资营商环境作出贡献。(完)
 
 標籤：越南、美国、越南外交部、贸易关税、美国贸易代表办公室、知识产权保护、贸易调查、越美贸易谈判、互惠贸易、投资营商环境
+
+
+---
+### 越南建议加强东盟—中国人工智能合作
+
+*2026-11-24 14:32｜更新：2026-11-24 15:25｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtzndN6E03s-Sm2ohRmjhHemz38a0ATBqDr1JR_e1KC1L/asean-tr.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+越通社河内—— 据越通社驻中国记者报道，由东盟—中国中心与重庆市人民政府共同主办的2026年东盟—中国周23日在重庆市开幕。本届活动以“深化战略合作、联通共享繁荣”为主题，聚焦经贸投资、通道物流、科技创新和文化旅游四大领域。 中共中央政治局委员、重庆市委书记袁家军，重庆市委副书记、市长陈新武以及越共中央委员、外交部党委常务副书记、外交部副部长阮孟强等东盟国家官员、驻华使节及各界代表350余人出席开幕式。 东盟—中国中心秘书长张利忠表示，今年是东盟与中国建立全面战略伙伴关系5周年、建立对话伙伴关系35周年，双方合作不断深化。他希望以本届活动为契机，加强战略对接、互联互通、科技创新和人文交流，推动双方关系持续发展。 陈新武表示，重庆将依托西部陆海新通道，进一步深化与东盟国家在产业协作、基础设施互联互通、科技和人文领域的合作。 在题为“把握经济合作新机遇——人工智能助力数字化和绿色转型”的高级别对话会上，阮孟强指出，人工智能、数字化转型和绿色转型正深刻影响全球经济发展。中国在人工智能领域的领先优势为双方合作带来新机遇。对越南而言，人工智能驱动的转型既是战略机遇，也是推动经济增长、提高生产率和竞争力的重要动力。 他建议东盟与中国重点加强三方面合作：将人工智能应用于物流和互联互通，提高货物运输效率；推动人工智能在绿色生产和农业领域的应用，提高能源利用效率和应对气候变化的能力；加强政府、高校、科研机构和企业合作，促进各行业对接，充分释放人工智能潜力。 阮孟强表示，相信通过共同努力和密切协调，双方能够将科技潜力转化为务实合作成果，推动东盟—中国全面战略伙伴关系不断迈上新台阶。 开幕式期间，组委会发布了加强东盟—中国人工智能驱动能源转型合作倡议、《东盟—中国媒体合作研究报告（2021—2026）》等成果，并举行中国（重庆）—东盟医疗交流合作中心揭牌仪式。（完）
+
+標籤：越南、东盟—中国、人工智能、阮孟强、数字化转型、绿色转型、科技创新、重庆、陆海新通道、Nghị quyết 57
 
 
 ---
@@ -539,6 +561,18 @@
 值得注意的是，115人民医院将接收、管理和运营昆岛115卫星急救站，安排充足人力、车辆、医疗设备，组织24小时院前急救值班，及时满足昆岛特区民众和游客的急救和院外患者转运需求。 此前，自2025年9月2日以来，卫生局派出了多批终端医院医生轮流支援昆岛特区。自从有轮换医生以来，昆岛诊疗质量明显提高，许多手术和危险急救病例直接在岛上实施，无需像以前那样转往大陆。 值得注意的是，得益于这一支持，昆岛军民医学中心成立了人工肾单位，民众不再需要回大陆透析，同时服务游客需求。（完）
 
 標籤：昆岛特区、昆岛军民医学中心、115人民医院、biển đảo Việt Nam、BĐVN
+
+
+---
+### 越南国会主席陈青敏会见韩国驻越南大使
+
+*2026-12-18 20:33｜更新：2026-12-18 20:51｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGXIOgRcfXjV6vmuZU0It6LcqoXUenDr7BkCMnN3QJsMBAecK9-8qV32Ymcpi1Ug2IMntmFsTKxnL_oDNgEtEiv-4ew3lj075BGpfcpyzGzyuXdolvwNpvvzaXKRLs5_Es%2Fvnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dai-su-han-quoc-9231373.jpg.webp&q=75"></div>
+
+越通社河内——12月18日下午，越南国会主席陈青敏在国会大厦会见韩国驻越南特命全权大使李美妍，双方就深化越韩全面战略伙伴关系、加强议会合作、扩大经贸投资及人文交流等问题交换意见。 会见中，陈青敏表示，近35年来，特别是两国关系提升为全面战略伙伴关系近5年来，越韩合作不断深化。韩国继续保持越南最大外资来源国地位，累计投资额达1055亿美元；是越南第二大旅游客源市场，游客人数达370万人次；也是越南第三大贸易伙伴，2026年前11个月双边贸易额达1170亿美元。 陈青敏强调，越南高度重视对韩关系，将继续完善透明、便利的法律环境，为包括韩国企业在内的外国投资者在越南长期、稳定投资创造有利条件，同时为在越生活和工作的韩国公民提供便利。 陈青敏建议李美妍发挥桥梁作用，推动巩固两国政治互信，加强议会合作，促进两国高层领导人以及各部门、地方达成的承诺和协议得到有效落实。 双方应共同努力，实现到2030年双边贸易额达到1500亿美元的目标，推动贸易平衡、可持续发展；加强文化、旅游、劳务和地方间合作，并在共同关心的国际和地区问题上继续保持协调与相互支持。 李美妍表示，韩国政府和国会高度重视越韩全面战略伙伴关系，将继续推动两国深化各领域的合作。她高度评价越南国会在完善法律框架、为外国企业在越南投资经营创造有利条件方面发挥的作用，并表示将加强与越南国会各机关及有关合作伙伴的协调。 双方将重点筹备2027年越韩建交35周年系列纪念活动。韩国将积极支持越南成功举办2027亚太经合组织（APEC）“越南年”各项活动。（完）
+
+標籤：越南韩国关系、越韩全面战略伙伴关系、陈青敏、李美妍、韩国驻越南大使、越韩经贸合作、韩国对越投资、双边贸易额、1500亿美元贸易目标、越韩建交35周年
 
 
 ---
@@ -667,18 +701,6 @@
 就国际机票预订总量而言，东京（日本）、首尔（韩国）和曼谷（泰国）是2027年第一季度游客选择最多的3个目的地。日本继续彰显吸引力，有3座城市进入前10，包括东京、大阪和札幌。 除目的地选择转移外，携程集团注意到全球旅游行为的显著变化。游客不再只集中于著名景点，而日益希望按自己的节奏探索，寻找真实且带有本土印记的体验。 在携程旅行社区Trip Moments上，2026年记录了近1万篇与慢旅游和探索少为人知目的地两大主题有关的帖子。 尽管短途和中途航班仍占计划行程大部分，2027年第一季度长途机票预订量同比增长35%，表明探索更远目的地的需求正在增加。 Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50岁以上游客组录得最高增速，特别是在东南亚，增幅超过世界平均水平。 家庭旅游也被预测为2027年突出趋势之一，第一季度机票预订量增长38%。印度尼西亚是家庭组团订票趋势突出的市场，而意大利、西班牙、中国香港、韩国和马来西亚也录得积极增长信号。（完）
 
 標籤：携程、2027年旅游需求、海滨城市、旅游、海滨旅游、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
-### 越南共同主持2026年防范流行病国际日专题讨论会
-
-*2026-12-18 16:51｜更新：2026-12-18 16:58｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-IE6-zh_epy2Xfaeu2lO-tmxUF9peZ353hxsgfSOYmX%2Flogo.jpg.webp&q=75"></div>
-
-越通社纽约——越南常驻联合国代表团与亚美尼亚、文莱、马来西亚常驻联合国代表团以及世界卫生组织（WHO）和联合国基金会日前在美国纽约共同举办专题讨论会，纪念防范流行病国际日（12月27日）。出席讨论会的有各国大使及代表团代表、联合国经社部主管政策协调的助理秘书长比约格·桑德谢尔（Bjørg Sandkjær）、大流行防范和应对独立小组成员迈克尔·卡扎奇金（Michel Kazatchkine）以及联合国部分机构代表。 据越通社驻纽约记者报道，越南常驻联合国代表团团长杜雄越大使在开幕致辞中表示，COVID-19疫情带来的教训表明，疾病预防工作至关重要，特别是提前做好准备、整个政治体系积极参与以及弘扬国际团结精神，这些经验至今仍具有重要价值，尤其是在多种传染病仍在世界各地持续蔓延的背景下。大使高度评价联合国过去一年取得的成果，其中包括联合国大会于2026年10月通过关于预防、准备和应对流行病的政治宣言，确认将加强卫生体系、加大疾病预防投入以及开展协调合作以确保紧急援助资源作为优先事项。 与会代表高度评价越南提出设立国际防范流行病日的倡议，认为尽管已有有效疫苗，但世界许多地区仍有传染病肆虐，因此今年的纪念活动具有切实意义。多国代表和卫生领域专家强调，应将疾病预防支出视为对人民健康和经济稳定的长期投资。COVID-19疫情的经验表明，紧急状态结束后，各方的关注度和资金支持往往会减少。一些代表建议，应将疾病预防工作纳入年度计划和预算，以维持疫苗接种、疾病监测，并为民众从预防阶段开始参与创造条件。 各国强调国际团结精神以及多边合作在分享经验、动员资源和支持发展中国家方面的作用。从长远来看，一些代表赞成预先就资金来源和拨款条件达成一致，以便各国在疫情暴发时能够立即获得援助；同时建议研究全球公共投资模式，即各国根据自身能力作出贡献，并根据实际需求获取资源。 2020年12月，在COVID-19疫情期间，联合国大会协商一致通过第75/27号决议，确定每年12月27日为国际防范流行病日，旨在提高认识、分享经验并推动该领域的国际合作。这一倡议由越南与加拿大、尼日尔、圣文森特和格林纳丁斯、塞内加尔和西班牙共同提出，共有114个国家共同发起该决议草案。（完）
-
-標籤：防范流行病国际日、专题讨论会、杜雄越、联合国大会、COVID-19、国际团结、Nghị quyết 72、Sức khỏe、NQ 72
 
 
 ---

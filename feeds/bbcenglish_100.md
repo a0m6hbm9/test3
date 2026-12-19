@@ -22,19 +22,19 @@ Luigi Mangione was sentenced to more than 35 years in prison after admitting to 
 
 
 ---
+### Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'
+
+*2026-12-19 04:28*
+
+The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.
+
+
+---
 ### Married at First Sight UK cast members urge Ofcom to investigate show
 
 *2026-12-19 00:27*
 
 The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
-
-
----
-### Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'
-
-*2026-12-18 20:19*
-
-Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.
 
 
 ---
@@ -54,14 +54,6 @@ Police Scotland say a 21-year-old woman and and a nine-year-old girl were also t
 
 
 ---
-### Government publishes data on foreign national convictions after legal challenge
-
-*2026-12-18 19:55*
-
-The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.
-
-
----
 ### Grooming gangs made victims 'dig their own graves', inquiry told
 
 *2026-12-18 22:46*
@@ -70,9 +62,17 @@ Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives ev
 
 
 ---
+### Release of new Epstein files face uncertain path even with new law, legal experts say
+
+*2026-12-19 03:33*
+
+The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
+
+
+---
 ### Ukraine strikes Russian bridge to Crimea, Russia says
 
-*2026-12-18 21:45*
+*2026-12-19 05:13*
 
 Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
 
@@ -86,19 +86,27 @@ The newly unsealed court records also detail the suspect's possible motive and e
 
 
 ---
-### The best albums and songs of 2026
+### Churchill's last surviving female spy tells how she smuggled secrets past the Nazis
 
-*2026-12-19*
+*2026-12-19 05:57*
 
-We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.
+Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
 
 
 ---
 ### The Papers: 'Museum state' and 'In the bleak Mid-Windsor'
 
-*2026-12-19 01:28*
+*2026-12-19 05:20*
 
 The government's House of Lords plan and the Royals feature prominently in Saturday's papers.
+
+
+---
+### The best albums and songs of 2026
+
+*2026-12-19*
+
+We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.
 
 
 ---
@@ -126,14 +134,6 @@ Millennials flocked to the Mexican vacation spot during Covid, but locals say a 
 
 
 ---
-### This year's whimsical Christmas trend is easy to create at home - here's how
-
-*2026-12-18 11:35*
-
-Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.
-
-
----
 ### How one AI tool is supercharging hacking
 
 *2026-12-18 16:25*
@@ -147,6 +147,14 @@ There has been an explosion in hacking in the last two months, hitting services 
 *2026-12-18 12:28*
 
 Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.
+
+
+---
+### Government publishes data on foreign national convictions after legal challenge
+
+*2026-12-18 19:55*
+
+The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.
 
 
 ---
@@ -171,14 +179,6 @@ The plan said China was Japan's "greatest strategic challenge", prompting Beijin
 *2026-12-19 01:13*
 
 Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.
-
-
----
-### 'Cult' priest who abused congregation members jailed
-
-*2026-12-18 13:55*
-
-Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.
 
 
 ---
@@ -246,16 +246,16 @@ Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own 
 
 
 ---
-### The future is now? Breaking down Netflix's £3.1bn World Cup swoop
-
-*2026-12-18 20:14*
-
-BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.
-
-
----
 ### Van Gerwen through and Coates beats Wright
 
 *2026-12-18 21:14*
 
 Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.
+
+
+---
+### The future is now? Breaking down Netflix's £3.1bn World Cup swoop
+
+*2026-12-18 20:14*
+
+BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T03:10:23+00:00</updated>
+  <updated>2026-12-19T05:57:02+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -41,6 +41,16 @@
     <published>2026-12-19T00:16:22+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'</title>
+    <updated>2026-12-19T04:28:08+00:00</updated>
+    <content type="html"><![CDATA[<p>The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.</summary>
+    <published>2026-12-19T04:28:08+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Married at First Sight UK cast members urge Ofcom to investigate show</title>
     <updated>2026-12-19T00:27:37+00:00</updated>
@@ -49,16 +59,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.</summary>
     <published>2026-12-19T00:27:37+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'</title>
-    <updated>2026-12-18T20:19:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.</summary>
-    <published>2026-12-18T20:19:17+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss]]></id>
@@ -81,16 +81,6 @@
     <published>2026-12-18T21:12:38+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Government publishes data on foreign national convictions after legal challenge</title>
-    <updated>2026-12-18T19:55:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.</summary>
-    <published>2026-12-18T19:55:04+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Grooming gangs made victims 'dig their own graves', inquiry told</title>
     <updated>2026-12-18T22:46:45+00:00</updated>
@@ -101,14 +91,24 @@
     <published>2026-12-18T22:46:45+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Release of new Epstein files face uncertain path even with new law, legal experts say</title>
+    <updated>2026-12-19T03:33:24+00:00</updated>
+    <content type="html"><![CDATA[<p>The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.</summary>
+    <published>2026-12-19T03:33:24+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss]]></id>
     <title>Ukraine strikes Russian bridge to Crimea, Russia says</title>
-    <updated>2026-12-18T21:45:15+00:00</updated>
+    <updated>2026-12-19T05:13:33+00:00</updated>
     <content type="html"><![CDATA[<p>Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.</summary>
-    <published>2026-12-18T21:45:15+00:00</published>
+    <published>2026-12-19T05:13:33+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss]]></id>
@@ -121,6 +121,26 @@
     <published>2026-12-19T00:33:50+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Churchill's last surviving female spy tells how she smuggled secrets past the Nazis</title>
+    <updated>2026-12-19T05:57:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.</summary>
+    <published>2026-12-19T05:57:02+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>The Papers: 'Museum state' and 'In the bleak Mid-Windsor'</title>
+    <updated>2026-12-19T05:20:25+00:00</updated>
+    <content type="html"><![CDATA[<p>The government's House of Lords plan and the Royals feature prominently in Saturday's papers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The government's House of Lords plan and the Royals feature prominently in Saturday's papers.</summary>
+    <published>2026-12-19T05:20:25+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss]]></id>
     <title>The best albums and songs of 2026</title>
     <updated>2026-12-19T00:00:00+00:00</updated>
@@ -129,16 +149,6 @@
     <link href="https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.</summary>
     <published>2026-12-19T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>The Papers: 'Museum state' and 'In the bleak Mid-Windsor'</title>
-    <updated>2026-12-19T01:28:59+00:00</updated>
-    <content type="html"><![CDATA[<p>The government's House of Lords plan and the Royals feature prominently in Saturday's papers.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The government's House of Lords plan and the Royals feature prominently in Saturday's papers.</summary>
-    <published>2026-12-19T01:28:59+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss]]></id>
@@ -171,16 +181,6 @@
     <published>2026-12-19T01:58:10+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cjdx1py4dx2go?at_medium=RSS&at_campaign=rss]]></id>
-    <title>This year's whimsical Christmas trend is easy to create at home - here's how</title>
-    <updated>2026-12-18T11:35:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjdx1py4dx2go?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.</summary>
-    <published>2026-12-18T11:35:17+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss]]></id>
     <title>How one AI tool is supercharging hacking</title>
     <updated>2026-12-18T16:25:48+00:00</updated>
@@ -199,6 +199,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.</summary>
     <published>2026-12-18T12:28:24+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Government publishes data on foreign national convictions after legal challenge</title>
+    <updated>2026-12-18T19:55:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.</summary>
+    <published>2026-12-18T19:55:04+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cm702pred2k3o?at_medium=RSS&at_campaign=rss]]></id>
@@ -229,16 +239,6 @@
     <link href="https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.</summary>
     <published>2026-12-19T01:13:58+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cx4gnn7re64go?at_medium=RSS&at_campaign=rss]]></id>
-    <title>'Cult' priest who abused congregation members jailed</title>
-    <updated>2026-12-18T13:55:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cx4gnn7re64go?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.</summary>
-    <published>2026-12-18T13:55:05+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss]]></id>
@@ -321,16 +321,6 @@
     <published>2026-12-18T17:19:03+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss]]></id>
-    <title>The future is now? Breaking down Netflix's £3.1bn World Cup swoop</title>
-    <updated>2026-12-18T20:14:31+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.</summary>
-    <published>2026-12-18T20:14:31+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Van Gerwen through and Coates beats Wright</title>
     <updated>2026-12-18T21:14:45+00:00</updated>
@@ -339,5 +329,15 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.</summary>
     <published>2026-12-18T21:14:45+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss]]></id>
+    <title>The future is now? Breaking down Netflix's £3.1bn World Cup swoop</title>
+    <updated>2026-12-18T20:14:31+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.</summary>
+    <published>2026-12-18T20:14:31+00:00</published>
   </entry>
 </feed>

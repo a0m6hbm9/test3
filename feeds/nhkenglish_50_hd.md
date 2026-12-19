@@ -1,6 +1,6 @@
 ### Large earthquake advisory issued in Japan
 
-*2026-12-18 22:16*
+*2026-12-18 13:10*
 
 <div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de94028_E0000291790_L.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -20,7 +20,7 @@ Friday's quake measured upper 5 on the Japanese intensity scale of 0 to 7 in the
 
 *2026-12-19 01:38*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94106_E0000291620_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94106_E0000292129_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Japan Meteorological Agency has issued an advisory for a possible large earthquake off the coast of Hokkaido and Sanriku. The announcement came after a strong quake struck Hokkaido on Friday evening.
 
@@ -68,6 +68,100 @@ The government says subsequent earthquake advisories will likely be issued once 
 
 
 ---
+### Trump hopes for US-N.Korea meeting next year
+
+*2026-12-19 11:59*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94211_E0000292136_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+US President Donald Trump says he may hold a meeting with North Korean leader Kim Jong Un in 2027.
+
+Trump made the remark when hosting South Korean President Lee Jae Myung at his Mar-a-Lago estate in Florida on Friday.
+
+The US president said he has a "very good relationship" with Kim.
+
+Trump added, "I guess a meeting is going to be scheduled sometime next year with a meeting, myself and Kim Jong Un."
+
+But when asked by a reporter where the meeting will take place, he responded, "I don't know."
+
+Trump also mentioned Tuesday's talks with Chinese President Xi Jinping.
+
+He said: "I've spoken to President Xi about Kim Jong Un, and there's a very good mix right there. Very good mix. We're going to get along."
+
+Trump then asked South Korean President Lee whether he had spoken with Kim at any point.
+
+When Lee answered "not at all," Trump said, "No dialogue, that's always dangerous, in my opinion."
+
+Trump has frequently expressed a willingness to meet with Kim. The last time the two leaders met was in 2019.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Trump threatens troop withdrawal from S.Korea over trade
+
+*2026-12-19 13:56*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94243_E0000291939_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+US President Donald Trump has threatened a possible withdrawal of US forces from South Korea after complaining about the United States' trade deficit with the country.
+
+Trump and South Korean President Lee Jae Myung held a meeting at Trump's Mar-a-Lago estate in Florida on Friday.
+
+Trump commented that the US pays for South Korea's military. He said, "Over the years, they ended up getting essentially free military and massive deficits for the United States."
+
+He went on to say that South Korea should have started paying for its military within 10 to 20 years after the Korean War.
+
+He added: "Hopefully, we can work something out. And if we can't, we'll have to leave."
+
+Lee responded that every country should be responsible for its own defense. He said that his country aims to raise its defense spending to 3.5 percent of gross domestic product over time, as requested by President Trump.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### UN Security Council to select caretaker secretary-general
+
+*2026-12-19 10:47*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94186_E0000003549_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The United Nations Security Council has decided it will not elect the successor of UN Secretary-General Antonio Guterres before his tenure ends at the end of the year. It will instead choose an interim caretaker.
+
+The Security Council held a closed-door meeting on Friday.
+
+Panama's UN ambassador, Eloy Alfaro de Alba, said the decision was made to appoint a caretaker whose term will likely be for two months starting on January 1.
+
+The Security Council failed to choose the next UN chief after 11 rounds of straw polls. All seven candidates were voted against by veto-wielding permanent members.
+
+The ambassador noted that candidates for the caretaker role have been named. He said that after review by each country, the Security Council aims to adopt a resolution at a meeting on Monday. An official appointment is expected if agreed upon by the UN General Assembly.
+
+Alfaro said there are many concerns.
+
+As for the mandate of the caretaker, he said it "would have to be to carry on the administrative aspects and do whatever the person feels needs to be done from the standpoint of being secretary-general. because even though it's interim, the person will be secretary-general."
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Nvidia chips reportedly stolen in Taiwan, sold to China
+
+*2026-12-19 09:34*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94170_E0000183488_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+About 100 advanced chips made by US semiconductor giant Nvidia have reportedly been stolen in Taiwan. Media say they were possibly sold to China.
+
+The chips were reportedly stolen from a subsidiary of Hon Hai Technology Group, also known as Foxconn, in Hsinchu County. Local media say authorities have been investigating since November and believe at least 10 employees were involved.
+
+The chips are said to be worth about 600,000 dollars. Authorities in Taiwan told NHK they are investigating, but did not provide any other details.
+
+An Nvidia Taiwan employee and several others were indicted in August for allegedly diverting servers equipped with Nvidia's high-end chips to China, despite US restrictions.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### Japan cabinet approves revisions of security documents
 
 *2026-12-18 21:39*
@@ -95,76 +189,6 @@ The Japan Innovation Party backs the idea. But some members within the LDP have 
 After the revisions were approved, Prime Minister Takaichi Sanae addressed reporters.
 
 Takaichi said: "The Takaichi Cabinet will implement the new strategy with strong determination and a sense of responsibility to strengthen Japan's comprehensive national power and protect the lives and livelihoods of its people. Since the end of World War Two, Japan has consistently adhered to its exclusively defense-oriented policy and contributed to peace and prosperity in the international community as a peace-loving nation. I would like to emphasize once again that this fundamental stance will remain absolutely unchanged."
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Expert: BOJ likely to keep raising rates into next year
-
-*2026-12-18 20:27*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93790_E0000289405_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-Former Bank of Japan Executive Director Momma Kazuo said he expects the BOJ to raise interest rates again in March 2027, and then in June or July the same year.
-
-Momma, who is currently executive economist at the Mizuho Research Institute, was speaking to NHK about the impact of the BOJ's rate increase on Friday on businesses and households.
-
-Momma said rate increases in the first half of next year would bring the policy rate to around 2 percent, and these moves could build up pressure on the economy.
-
-"The BOJ's quarterly Tankan survey published earlier this week shows that the impact of past rate hikes on corporate and household financing have been so far limited. I believe that the additional hike decided today will not have a material impact on financing. Having said that, the BOJ will be increasingly attentive to the cumulative impact on financial conditions going forward." He added that after the expected rate hikes in the first half of next year, "the BOJ will be more carefully assessing the cumulative impact of financial conditions on the broader economy, particularly at a time when many people think that consumer spending has been relatively weak, and the consumers are still facing an uphill battle from higher inflation going forward."
-
-Momma says several factors could push the policy rate up even higher. These include stronger-than-expected inflation in the United States, and Japanese wage increases above 5 percent next spring.
-
-He says these might cause the BOJ to keep raising rates before they eventually reach a peak.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Nvidia chips reportedly stolen in Taiwan, sold to China
-
-*2026-12-19 09:34*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94170_E0000183488_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-About 100 advanced chips made by US semiconductor giant Nvidia have reportedly been stolen in Taiwan. Media say they were possibly sold to China.
-
-The chips were reportedly stolen from a subsidiary of Hon Hai Technology Group, also known as Foxconn, in Hsinchu County. Local media say authorities have been investigating since November and believe at least 10 employees were involved.
-
-The chips are said to be worth about 600,000 dollars. Authorities in Taiwan told NHK they are investigating, but did not provide any other details.
-
-An Nvidia Taiwan employee and several others were indicted in August for allegedly diverting servers equipped with Nvidia's high-end chips to China, despite US restrictions.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Zelenskyy pushes for longer holiday truce
-
-*2026-12-19 09:13*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94168_E0000291850_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-Ukraine and Russia have already agreed to three temporary ceasefires over Christmas and the New Year. Now, Ukrainian President Volodymyr Zelenskyy says he wants to combine them into one continuous truce and extend it even further.
-
-The three 48-hour ceasefires start on December 24, December 31 and January 6.
-
-Zelenskyy told reporters on Friday that a new proposal would extend them through January 8. He said the ceasefire would cover all areas, including the Black Sea.
-
-He said Ukraine supports the idea and that it has conveyed it to officials in Washington, including special envoy Steve Witkoff. However, he said Moscow has not yet shown any "positive signals."
-
-Zelenskyy added that he has urged US President Donald Trump to seek an extension of the ceasefire even beyond January 8.
-
-Meanwhile, Russia is pressing ahead with plans to expand its military.
-
-President Vladimir Putin signed a decree on Friday raising Russia's authorized troop strength by 2,200, bringing the total to more than 1.55 million.
-
-He put the blame on NATO's expansion, pointing to Finland and Sweden joining the alliance since Russia invaded Ukraine in 2022.
-
-He spoke to military officials in Moscow on Thursday, saying: "New NATO members have joined, and we are forced to respond to this in some way. We are forced to deploy the necessary troops to the areas where we face threats."
-
-This marks Russia's fifth such increase in military manpower this year alone.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -412,7 +436,7 @@ As social media plays an increasingly important role in how voters obtain inform
 
 Thailand, a major rice-producing country, has a long tradition of making a fermented rice wine known as sato. Once part of everyday rural life, sato nearly disappeared due to tighter regulations. Recent reforms have helped a new generation of brewers revive the centuries-old drink, reintroducing it to the country and bringing it around the world.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92153_E0000280722_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000280722_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 In one of Bangkok's trendiest neighborhoods, the Michelin-listed restaurant Electric Sheep is introducing diners to the fermented sticky rice wine that was once rare on urban menus. Some customers come specifically to try sato. Others, who are unaware of it, give it a try. One remarked, "It's a locally made drink that I am really not familiar with, but it tasted very delicious."
 
@@ -448,7 +472,7 @@ Mitsui Shoko NHK World Correspondent
 
 Sudan faces one of the worst humanitarian crises in modern times. Fighting has displaced millions of people, but they now suffer from a severe lack of international aid. The president of Doctors Without Borders Japan recently spoke to NHK World about the "unimaginable" conditions at three refugee camps she visited in Chad.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91593_E0000276461_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91593_E0000276461_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The armed conflict erupted in April 2023 between Sudan's military and the paramilitary Rapid Support Forces. The United Nations Refugee Agency says more than 11 million people have since fled their homes. The figure includes four million who escaped across the border.
 
@@ -594,7 +618,7 @@ Miyuki Omori NHK World Producer
 
 A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261202de84791_E0000232974_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000232974_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 A post on X from someone claiming to be a Japanese taxi driver relating their experience with a foreign passenger went viral in November. It said the passenger complained about payment, leading to a dispute, and was viewed nearly two million times.
 
