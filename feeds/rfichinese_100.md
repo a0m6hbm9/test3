@@ -1,3 +1,33 @@
+### 马克龙第二个总统任期内收入近97.5万欧元
+
+*2026-12-19 15:24｜左依*
+
+根据周六(12月19日)刊登在法国《官方公报》(Journal officiel)上的财产申报文件，法国总统马克龙在第二个总统任期内，即2022年5月至2026年11月30日期间，共获得近97.5万欧元收入。
+
+发表时间： 19/12/2026 - 16:24
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75" alt="资料图片"></div><p align="center"><em>资料图片</em></p>
+
+资料图片 via REUTERS - Thomas Samson
+
+马克龙的收入主要来自总统薪酬。根据法国相关法令，其薪酬与国家高级公务员的特殊级别薪酬标准挂钩。除此之外，马克龙还获得了少量金融资产收益和资本利得。其中，动产及不动产转让所得资本利得在上述期间共计13,317欧元。
+
+《官方公报》还披露了马克龙所持人寿保险合同的详细情况。马克龙在法国互助信贷银行（Crédit Mutuel）持有两份人寿保险合同。其中一份于2011年4月签订，估计退保价值为153,119欧元；另一份于2023年3月签订，价值319,259欧元。
+
+此外，他还持有多个活期银行账户及储蓄产品，包括法国A类储蓄账户（Livret A）、可持续发展储蓄账户、住房储蓄计划（PEL）和股票储蓄计划（PEA）等。
+
+2025年5月，马克龙偿还了在法国互助信贷银行的一笔贷款，通过出售一处房产筹集资金，使其债务减少了32,877欧元。
+
+马克龙还通过一家民事房地产公司持有一栋面积为420平方米的住宅，购入价格为230万欧元。他申报称，已为该房产投入超过100万欧元进行装修。
+
+法国公共生活透明度高级管理局（HATVP）预计将在2027年1月前公布评估意见，审查马克龙第二个总统任期内的财产变动情况。
+
+五年前，马克龙曾申报，从其首个总统任期开始至2021年12月31日，共获得107万欧元收入，主要来自总统薪酬。法国公共生活透明度高级管理局当时认定，其财产变动“不存在异常情况”。
+
+標籤：法国、政治
+
+
+---
 ### 美国参议院将调查特朗普如何将美国拖入伊朗战争
 
 *2026-12-19 15:08｜左依*
@@ -122,7 +152,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 10:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3d1bab5e-ef65-11f1-a851-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T173906Z-1813827766-RC2H0PA2KOTY-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg&q=75" alt="2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。"></div><p align="center"><em>2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3d1bab5e-ef65-11f1-a851-7347ce762d59/w:1024/p:16x9/2026-12-03T173906Z-1813827766-RC2H0PA2KOTY-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg?w=800&ssl=1&quality=75" alt="2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。"></div><p align="center"><em>2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。</em></p>
 
 2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。 © Nathan Howard, Reuters
 
@@ -181,32 +211,6 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 报道最后提及，不过，截至目前，《沙丘3》的正式上映计划尚未被取消。下周举行的首映场次，以及12月31日正式上映当天的电影场次，也仍然在售票。
 
 標籤：中国、电影、达赖喇嘛、法国报纸摘要
-
-
----
-### 圣诞前的大游行：法国担忧重演10月17日骚乱，当局部署7万警力严阵以待
-
-*2026-12-19 09:55｜左依*
-
-本周六（12月19日）也是圣诞节前的最后一个周末，法国民众再次举行抗议活动。由于担忧10月17日的骚乱重演，法国当局计划部署大规模安保力量，应对这次抗议生活成本高涨运动的第十轮行动。当局将此次行动定性为“煽动骚乱日”，但目前尚不清楚其规模。此前，10月17日，法国多地发生大量暴力事件和商店遭洗劫事件。根据法国工商会网络的数据，当天共有2488家商铺遭到破坏。
-
-发表时间： 19/12/2026 - 10:55
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/bd3f0c8a-eb01-11f1-8131-1991d4929b54/w:1024/p:16x9/AP26325572482749.jpg?w=800&ssl=1&quality=75" alt="2026年11月21日星期六，在巴黎，抗议者举行游行示威，要求提高公共部门薪资，采取措施应对生活成本问题，并改善学校条件。"></div><p align="center"><em>2026年11月21日星期六，在巴黎，抗议者举行游行示威，要求提高公共部门薪资，采取措施应对生活成本问题，并改善学校条件。</em></p>
-
-2026年11月21日星期六，在巴黎，抗议者举行游行示威，要求提高公共部门薪资，采取措施应对生活成本问题，并改善学校条件。 © Thibault Camus / AP Photo
-
-法国内政部长洛朗·努内兹周五上午语气严肃地警告说：“这是一个煽动骚乱的日子。有人发出号召，试图营造一种暴动、革命的氛围，煽动抢劫、打砸以及袭击国内安全部队。”他指出，这些在社交媒体上传播的号召，据其所说，来自“极左翼和激进左翼团体”。努内兹表示，目前已有“超过500条煽动暴动和革命的信息”被删除。
-
-为避免10月17日的骚乱重演，努内兹公布了一套被他形容为“极其严厉”的安保方案，包括在全国部署7万名警察和宪兵，在火车站、公共交通等场所“全面实施检查”，并提前在重点地点部署警力。
-
-随着周六这一学校假期首日临近，社交媒体上呼吁民众走上街头的帖子不断增加。一名驻巴黎警察在要求匿名的情况下坦言：“我们现在也不知道该怎么看待局势。”预计巴黎将有1.5万至3万人参加示威。他接着说：“问题不在于示威者，而在于打砸分子。我们无法估计打砸分子会有多少人。”
-
-根据内政部长禁止在市中心举行示威的指示，巴黎警察局长否决了从共和国广场游行至民族广场的传统路线，转而建议示威者在巴黎城郊的文森大道举行定点集会。包括法国全国大学生联合会（Unef）和法国总工会巴黎分会（CGT-Paris）在内的组织者向法院提出申诉，但巴黎行政法院周五驳回了他们的请求。
-
-里尔、卡昂、图卢兹等多个城市也实施了禁止在市中心举行游行的措施。在雷恩，当地省政府禁止在市中心举行任何集会，并禁止夜间聚众。在里昂，省政府禁止当天5时至22时在市内部分地区举行任何集会。在巴黎大区的公共交通方面，周六将有约20座地铁站和大区快铁（RER）车站全天或部分时段关闭，其中包括位于巴黎市中心的沙特莱站。
-
-標籤：法国、政治
 
 
 ---
@@ -334,6 +338,32 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 
 ---
+### 圣诞前的大游行：法国担忧重演10月17日骚乱，当局部署7万警力严阵以待
+
+*2026-12-19 09:55｜左依*
+
+本周六（12月19日）也是圣诞节前的最后一个周末，法国民众再次举行抗议活动。由于担忧10月17日的骚乱重演，法国当局计划部署大规模安保力量，应对这次抗议生活成本高涨运动的第十轮行动。当局将此次行动定性为“煽动骚乱日”，但目前尚不清楚其规模。此前，10月17日，法国多地发生大量暴力事件和商店遭洗劫事件。根据法国工商会网络的数据，当天共有2488家商铺遭到破坏。
+
+发表时间： 19/12/2026 - 10:55
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/bd3f0c8a-eb01-11f1-8131-1991d4929b54/w:1024/p:16x9/AP26325572482749.jpg?w=800&ssl=1&quality=75" alt="2026年11月21日星期六，在巴黎，抗议者举行游行示威，要求提高公共部门薪资，采取措施应对生活成本问题，并改善学校条件。"></div><p align="center"><em>2026年11月21日星期六，在巴黎，抗议者举行游行示威，要求提高公共部门薪资，采取措施应对生活成本问题，并改善学校条件。</em></p>
+
+2026年11月21日星期六，在巴黎，抗议者举行游行示威，要求提高公共部门薪资，采取措施应对生活成本问题，并改善学校条件。 © Thibault Camus / AP Photo
+
+法国内政部长洛朗·努内兹周五上午语气严肃地警告说：“这是一个煽动骚乱的日子。有人发出号召，试图营造一种暴动、革命的氛围，煽动抢劫、打砸以及袭击国内安全部队。”他指出，这些在社交媒体上传播的号召，据其所说，来自“极左翼和激进左翼团体”。努内兹表示，目前已有“超过500条煽动暴动和革命的信息”被删除。
+
+为避免10月17日的骚乱重演，努内兹公布了一套被他形容为“极其严厉”的安保方案，包括在全国部署7万名警察和宪兵，在火车站、公共交通等场所“全面实施检查”，并提前在重点地点部署警力。
+
+随着周六这一学校假期首日临近，社交媒体上呼吁民众走上街头的帖子不断增加。一名驻巴黎警察在要求匿名的情况下坦言：“我们现在也不知道该怎么看待局势。”预计巴黎将有1.5万至3万人参加示威。他接着说：“问题不在于示威者，而在于打砸分子。我们无法估计打砸分子会有多少人。”
+
+根据内政部长禁止在市中心举行示威的指示，巴黎警察局长否决了从共和国广场游行至民族广场的传统路线，转而建议示威者在巴黎城郊的文森大道举行定点集会。包括法国全国大学生联合会（Unef）和法国总工会巴黎分会（CGT-Paris）在内的组织者向法院提出申诉，但巴黎行政法院周五驳回了他们的请求。
+
+里尔、卡昂、图卢兹等多个城市也实施了禁止在市中心举行游行的措施。在雷恩，当地省政府禁止在市中心举行任何集会，并禁止夜间聚众。在里昂，省政府禁止当天5时至22时在市内部分地区举行任何集会。在巴黎大区的公共交通方面，周六将有约20座地铁站和大区快铁（RER）车站全天或部分时段关闭，其中包括位于巴黎市中心的沙特莱站。
+
+標籤：法国、政治
+
+
+---
 ### 病猪肉事件后续：四部门约谈哈尔滨有关负责人，大面积删稿引发民众不满
 
 *2026-12-19 09:18*
@@ -342,7 +372,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 10:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1e0b5f64-fb8d-11f1-87eb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP19138369123392.jpg&q=75" alt="In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen"></div><p align="center"><em>In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1e0b5f64-fb8d-11f1-87eb-dda51d11c6f2/w:1024/p:16x9/AP19138369123392.jpg?w=800&ssl=1&quality=75" alt="In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen"></div><p align="center"><em>In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen</em></p>
 
 在这张拍摄于2019年5月8日的照片中，猪群待在中国北方河北省庞各庄村一家养猪场的圈舍内。由于中国在庞大的生猪养殖群体中努力扑灭非洲猪瘟，导致猪肉价格飙升了多达40%，这让全球各地的猪肉爱好者感到苦不堪言，也给全球肉类市场带来了巨大冲击。（美联社照片/Mark Schiefelbein） AP - Mark Schiefelbein
 
@@ -368,7 +398,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 10:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe03028ae-f94e-11f1-b74c-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026."></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e03028ae-f94e-11f1-b74c-216aed18483f/w:1024/p:16x9/2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026."></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
 
 美国财政部长贝森特与美国总统特朗普。美国佛罗里达州，2026年12月15日 © Brian Snyder / Reuters
 
@@ -394,7 +424,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 10:21 更改时间： 19/12/2026 - 11:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F00adae56-9ead-11f0-9808-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FAP21118738727960.jpg&q=75" alt="2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。"></div><p align="center"><em>2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/00adae56-9ead-11f0-9808-005056a97e36/w:1024/p:16x9/AP21118738727960.jpg?w=800&ssl=1&quality=75" alt="2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。"></div><p align="center"><em>2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。</em></p>
 
 2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。 AP - John Minchillo
 
@@ -422,7 +452,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 10:14 更改时间： 19/12/2026 - 11:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F62dfd140-f5dc-11f0-b4ca-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FCapture-3289.jpg&q=75" alt="民众党籍立委黄国昌资料图片"></div><p align="center"><em>民众党籍立委黄国昌资料图片</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/62dfd140-f5dc-11f0-b4ca-005056a97e36/w:1024/p:16x9/Capture-3289.jpg?w=800&ssl=1&quality=75" alt="民众党籍立委黄国昌资料图片"></div><p align="center"><em>民众党籍立委黄国昌资料图片</em></p>
 
 民众党籍立委黄国昌资料图片 © 网络图片
 
@@ -452,7 +482,7 @@ G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS
 
 发表时间： 19/12/2026 - 09:04 更改时间： 19/12/2026 - 13:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F904b7bce-6f89-11ee-b37a-005056a90321%2Fw%3A1024%2Fp%3A16x9%2Fccdfc64_1688459905732-semi-conducteur.png&q=75" alt="Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/904b7bce-6f89-11ee-b37a-005056a90321/w:1024/p:16x9/ccdfc64_1688459905732-semi-conducteur.png?w=800&ssl=1&quality=75" alt="Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
 
 Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023 © STR / AFP
 
@@ -546,7 +576,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 18/12/2026 - 23:53 更改时间： 19/12/2026 - 00:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcefec8f4-fb35-11f1-9821-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg&q=75" alt="2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cefec8f4-fb35-11f1-9821-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg?w=800&ssl=1&quality=75" alt="2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
 
 2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。 via REUTERS - RIE KIKUCHI
 
@@ -622,7 +652,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 19/12/2026 - 09:38
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2a84cce4-c4fb-11f1-adcc-53993c5f1f18/w:1024/p:16x9/000-C6VH7ZR.jpg?w=800&ssl=1&quality=75" alt="资料图片：2026年8月25日，在日本东京霞关地区。"></div><p align="center"><em>资料图片：2026年8月25日，在日本东京霞关地区。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2a84cce4-c4fb-11f1-adcc-53993c5f1f18%2Fw%3A1024%2Fp%3A16x9%2F000-C6VH7ZR.jpg&q=75" alt="资料图片：2026年8月25日，在日本东京霞关地区。"></div><p align="center"><em>资料图片：2026年8月25日，在日本东京霞关地区。</em></p>
 
 资料图片：2026年8月25日，在日本东京霞关地区。 AFP - PHILIP FONG
 
@@ -648,7 +678,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 18/12/2026 - 23:32
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/eb10a0a6-fb32-11f1-9c4d-93f4f5b28d02/w:1024/p:16x9/HZxokI0WwAAezUF.jpg?w=800&ssl=1&quality=75" alt="好莱坞科幻影片『沙丘3』剧照"></div><p align="center"><em>好莱坞科幻影片『沙丘3』剧照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Feb10a0a6-fb32-11f1-9c4d-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FHZxokI0WwAAezUF.jpg&q=75" alt="好莱坞科幻影片『沙丘3』剧照"></div><p align="center"><em>好莱坞科幻影片『沙丘3』剧照</em></p>
 
 好莱坞科幻影片『沙丘3』剧照 © Twitter
 
@@ -669,40 +699,6 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 2021年，『沙丘』第一部在中国获得了3950万美元的票房，2024年，『沙丘2』在中国的票房则增长了近25%，达到4900万美元。中国电影院经营者一直指望『沙丘3』公映有助于帮助他们挽救本土越来越惨淡的票房市场。
 
 標籤：中国、美国、电影、达赖喇嘛
-
-
----
-### 数百人周五聚集纽约，为梁杰财送葬
-
-*2026-12-18 23:39｜更新：2026-12-18 23:40｜阿曼亭*
-
-周四，数百人聚集纽约，为在地铁袭击事件中遇害的华裔厨师梁杰财举行葬礼。
-
-发表时间： 19/12/2026 - 00:39 更改时间： 19/12/2026 - 00:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F58d31744-faf3-11f1-9fcc-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26352488071899.jpg&q=75" alt="A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I"></div><p align="center"><em>A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I</em></p>
-
-2026年12月18日星期五，在纽约布鲁克林区的一家殡仪馆外，有人前来将一个花圈摆放在中餐厨师梁杰财的照片前。（美联社照片/Yuki Iwamura） AP Photo/Yuki Iwamura - Yuki Iwamura
-
-法新社报道，周五，数百人聚集在纽约，为华裔厨师梁杰财（昵称“Jacky”）举行葬礼。
-
-当地时间周五上午8时刚过（格林尼治标准时间13时），梁杰财生前居住的纽约布鲁克林区一家殡仪馆的门前，已经排起了长长的队伍。现场部署了大量警力，以维持秩序。
-
-殡仪馆外摆放着多束鲜花，其中一束很大的白色花篮放在梁杰财的遗像下方。
-
-31岁的工程师乔纳森·孙（Jonathan Sun）接受法新社采访时表示：“我觉得自己必须来到这里，为梁杰财送行，为了他的家人，也为了我们华人社区。”
-
-乔纳森·孙还介绍说，殡仪馆内部融合了中美两种葬礼仪式。他说，“到处都摆满了鲜花。一些人坐在那里，还有僧侣正在举行宗教仪式。人们走进去，鞠躬，向逝者表达哀悼。”
-
-参加梁杰财葬礼的有多位政府官员，其中包括纽约市市长马姆达尼（Zohran Mamdani）。此前，纽约部分亚裔社区人士批评马姆达尼对此事的反应不够及时。
-
-随后，送葬队伍在军乐队的陪同下前往纽约市史泰登岛（Staten Island），为梁杰财举行安葬仪式。
-
-生前，梁杰财在一家中餐馆工作。梁杰才去世后，从华盛顿到伦敦，多个城市都有数千人举行集会和示威活动。他们要求为死者伸张正义，同时谴责针对亚裔群体的歧视行为。
-
-梁杰财11月25日晚在纽约地铁遭到几名青少年的殴打，并于12月4日因伤势过重而去世。警方逮捕了三名嫌疑人，包括两名分别为17岁和13岁的男孩，以及一名15岁的女孩。这起事件引发了全球舆论的愤怒和谴责，案发现场的监控录像被广泛传播，并引发大量讨论。
-
-標籤：社会、美国、美洲
 
 
 ---
@@ -823,6 +819,40 @@ Podcast © FMM
 第二次播音 2026年12月12日 北京时间19点-20点
 
 標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
+
+
+---
+### 数百人周五聚集纽约，为梁杰财送葬
+
+*2026-12-18 23:39｜更新：2026-12-18 23:40｜阿曼亭*
+
+周四，数百人聚集纽约，为在地铁袭击事件中遇害的华裔厨师梁杰财举行葬礼。
+
+发表时间： 19/12/2026 - 00:39 更改时间： 19/12/2026 - 00:40
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F58d31744-faf3-11f1-9fcc-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26352488071899.jpg&q=75" alt="A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I"></div><p align="center"><em>A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I</em></p>
+
+2026年12月18日星期五，在纽约布鲁克林区的一家殡仪馆外，有人前来将一个花圈摆放在中餐厨师梁杰财的照片前。（美联社照片/Yuki Iwamura） AP Photo/Yuki Iwamura - Yuki Iwamura
+
+法新社报道，周五，数百人聚集在纽约，为华裔厨师梁杰财（昵称“Jacky”）举行葬礼。
+
+当地时间周五上午8时刚过（格林尼治标准时间13时），梁杰财生前居住的纽约布鲁克林区一家殡仪馆的门前，已经排起了长长的队伍。现场部署了大量警力，以维持秩序。
+
+殡仪馆外摆放着多束鲜花，其中一束很大的白色花篮放在梁杰财的遗像下方。
+
+31岁的工程师乔纳森·孙（Jonathan Sun）接受法新社采访时表示：“我觉得自己必须来到这里，为梁杰财送行，为了他的家人，也为了我们华人社区。”
+
+乔纳森·孙还介绍说，殡仪馆内部融合了中美两种葬礼仪式。他说，“到处都摆满了鲜花。一些人坐在那里，还有僧侣正在举行宗教仪式。人们走进去，鞠躬，向逝者表达哀悼。”
+
+参加梁杰财葬礼的有多位政府官员，其中包括纽约市市长马姆达尼（Zohran Mamdani）。此前，纽约部分亚裔社区人士批评马姆达尼对此事的反应不够及时。
+
+随后，送葬队伍在军乐队的陪同下前往纽约市史泰登岛（Staten Island），为梁杰财举行安葬仪式。
+
+生前，梁杰财在一家中餐馆工作。梁杰才去世后，从华盛顿到伦敦，多个城市都有数千人举行集会和示威活动。他们要求为死者伸张正义，同时谴责针对亚裔群体的歧视行为。
+
+梁杰财11月25日晚在纽约地铁遭到几名青少年的殴打，并于12月4日因伤势过重而去世。警方逮捕了三名嫌疑人，包括两名分别为17岁和13岁的男孩，以及一名15岁的女孩。这起事件引发了全球舆论的愤怒和谴责，案发现场的监控录像被广泛传播，并引发大量讨论。
+
+標籤：社会、美国、美洲
 
 
 ---
@@ -1004,46 +1034,6 @@ Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba Reut
 
 
 ---
-### 圣诞停火前夕克里米亚大桥再遭袭 泽连斯基称永久停火迎来良机
-
-*2026-12-18 21:35｜安娜*
-
-俄罗斯任命的克里米亚地区负责人周五(12月18日）表示，乌克兰当天再次袭击连接俄罗斯本土与克里米亚半岛的大桥，导致交通一度中断。与此同时，乌克兰总统泽连斯基表示，即将实施的三次节日停火为实现永久停火提供了“非常好的机会”，前提是俄罗斯也有这一意愿。
-
-发表时间： 18/12/2026 - 22:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9b055e78-e794-11f1-aba5-13439ca2fe89%2Fw%3A1024%2Fp%3A16x9%2Fcau-14.jpg&q=75" alt="A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones"></div><p align="center"><em>A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones</em></p>
-
-A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones via REUTERS - VANTOR
-
-俄罗斯任命的克里米亚地区负责人阿克肖诺夫表示，此次袭击造成的损失程度暂不清楚，应急救援人员正在现场开展工作。目前铁路交通已恢复。
-
-一个月前，乌克兰曾摧毁克里米亚大桥中央桥跨的一部分。这座横跨刻赤海峡的大桥，连接2014年被俄罗斯吞并的克里米亚半岛与俄罗斯南部边疆地区。
-
-据俄罗斯国际文传电讯社报道，克里姆林宫表示，将尽快完成大桥修复工作。
-
-俄罗斯塔斯社援引克里姆林宫发言人佩斯科夫的话说，向克里米亚供应燃料和食品的替代运输线路目前运转正常。
-
-全长19公里的克里米亚大桥于2018年正式通车，被视为俄罗斯总统普京任内标志性的基础设施工程之一，也是俄罗斯向乌克兰南部和东部战场运送物资的重要通道。
-
-此前，克里米亚大桥遭乌方袭击后，普京曾警告将予以强力反击。
-
-乌克兰方面暂未就周五的袭击发表评论，俄乌双方也均未说明此次袭击是否会影响即将实施的停火安排。
-
-在美国总统特朗普上周宣布有关停火安排后，俄罗斯和乌克兰本周均已确认，两国军队将在12月24日至明年1月8日期间，分别在西方圣诞节、元旦和东正教圣诞节之际实施三次为期48小时的停火。
-
-泽连斯基周五在发给记者的消息中表示：“现在有三次机会实现停火，并将停火持续下去。我认为这是一个非常好的机会。”他称：“只要俄罗斯有这一意愿，这完全可以实现。”
-
-俄罗斯周四宣布，将把商定的三次停火范围扩大至黑海海域。在双方达成上述停火协议之前，乌克兰就曾提议停止在黑海的袭击行动，以保障食品出口。
-
-近几个月来，俄军在乌克兰东部的攻势明显放缓，乌军甚至在部分地区收复了一些失地。
-
-然而，俄罗斯几乎每天都对乌克兰远离前线的地区发动空袭，民用基础设施也成为袭击目标，首都基辅尤为突出。与此同时，乌克兰军队今年也加大了对俄罗斯境内目标的远程打击力度。
-
-標籤：俄罗斯、乌克兰、乌克兰战争、欧洲
-
-
----
 ### 今日经济 - 2027年展望：法国经济在总统选举前继续下滑
 
 *2026-12-18 14:28｜艾米*
@@ -1142,7 +1132,7 @@ A satellite image shows bridge linking Russia and Crimea that was hit by Ukraini
 
 *2026-12-18 11:38｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1c43e8a-7000-11ed-9256-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25BE%258E%25E5%259B%25BD%25E4%25B8%2593%25E6%25A0%258F-actualiteamericaine.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d1c43e8a-7000-11ed-9256-005056a97e36/w:480/p:1x1/carre-3000-%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F-actualiteamericaine.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 12:38
 
@@ -1472,6 +1462,46 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 
 ---
+### 圣诞停火前夕克里米亚大桥再遭袭 泽连斯基称永久停火迎来良机
+
+*2026-12-18 21:35｜安娜*
+
+俄罗斯任命的克里米亚地区负责人周五(12月18日）表示，乌克兰当天再次袭击连接俄罗斯本土与克里米亚半岛的大桥，导致交通一度中断。与此同时，乌克兰总统泽连斯基表示，即将实施的三次节日停火为实现永久停火提供了“非常好的机会”，前提是俄罗斯也有这一意愿。
+
+发表时间： 18/12/2026 - 22:35
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9b055e78-e794-11f1-aba5-13439ca2fe89%2Fw%3A1024%2Fp%3A16x9%2Fcau-14.jpg&q=75" alt="A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones"></div><p align="center"><em>A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones</em></p>
+
+A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones via REUTERS - VANTOR
+
+俄罗斯任命的克里米亚地区负责人阿克肖诺夫表示，此次袭击造成的损失程度暂不清楚，应急救援人员正在现场开展工作。目前铁路交通已恢复。
+
+一个月前，乌克兰曾摧毁克里米亚大桥中央桥跨的一部分。这座横跨刻赤海峡的大桥，连接2014年被俄罗斯吞并的克里米亚半岛与俄罗斯南部边疆地区。
+
+据俄罗斯国际文传电讯社报道，克里姆林宫表示，将尽快完成大桥修复工作。
+
+俄罗斯塔斯社援引克里姆林宫发言人佩斯科夫的话说，向克里米亚供应燃料和食品的替代运输线路目前运转正常。
+
+全长19公里的克里米亚大桥于2018年正式通车，被视为俄罗斯总统普京任内标志性的基础设施工程之一，也是俄罗斯向乌克兰南部和东部战场运送物资的重要通道。
+
+此前，克里米亚大桥遭乌方袭击后，普京曾警告将予以强力反击。
+
+乌克兰方面暂未就周五的袭击发表评论，俄乌双方也均未说明此次袭击是否会影响即将实施的停火安排。
+
+在美国总统特朗普上周宣布有关停火安排后，俄罗斯和乌克兰本周均已确认，两国军队将在12月24日至明年1月8日期间，分别在西方圣诞节、元旦和东正教圣诞节之际实施三次为期48小时的停火。
+
+泽连斯基周五在发给记者的消息中表示：“现在有三次机会实现停火，并将停火持续下去。我认为这是一个非常好的机会。”他称：“只要俄罗斯有这一意愿，这完全可以实现。”
+
+俄罗斯周四宣布，将把商定的三次停火范围扩大至黑海海域。在双方达成上述停火协议之前，乌克兰就曾提议停止在黑海的袭击行动，以保障食品出口。
+
+近几个月来，俄军在乌克兰东部的攻势明显放缓，乌军甚至在部分地区收复了一些失地。
+
+然而，俄罗斯几乎每天都对乌克兰远离前线的地区发动空袭，民用基础设施也成为袭击目标，首都基辅尤为突出。与此同时，乌克兰军队今年也加大了对俄罗斯境内目标的远程打击力度。
+
+標籤：俄罗斯、乌克兰、乌克兰战争、欧洲
+
+
+---
 ### 华盛顿称中国有关特朗普涉台言论的引用不准确
 
 *2026-12-18 11:43｜艾娃*
@@ -1585,36 +1615,6 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 这起袭击事件被监控摄像头和现场目击者拍摄下来，并在亚裔社区引发抗议。梁杰财遇害事件可能成为公共安全、移民尊严和族群团结的象征。袭击事件发生后，纽约市增加了国民警卫队和警察在地铁系统中的部署。与此同时，美国联邦政府曾提出向纽约增派执法人员的设想，但纽约州和纽约市官员对此持反对态度。
 
 標籤：美国、社会
-
-
----
-### 日本推进战后最大规模军事扩张，动员工业界和民众为持久冲突做准备，中国表示坚决反对
-
-*2026-12-18 15:30｜左依*
-
-路透社报导，日本政府周五（12月18日）表示，将推动军队、工业界及整个社会为持久冲突做好准备。日本正从俄罗斯对乌克兰的战争中汲取教训，加快推进第二次世界大战以来最大规模的军事扩张，以应对中国日益增强的实力。
-
-发表时间： 18/12/2026 - 16:30
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0208141a-fac0-11f1-90ad-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26345366612419.jpg&q=75" alt="2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。"></div><p align="center"><em>2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。</em></p>
-
-2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。 RIE KIKUCHI/Pool AFP via AP - RIE KIKUCHI
-
-日本首相高市早苗领导的政府在新公布的国家安全战略中提出多项措施 ，包括在战时将民用生产线转为军用、储备弹药，以及大规模生产无人机，以补充或替代成本更高的有人驾驶军事装备。日本上一次安全战略评估是在2022年，当时的重点是获得在遭受攻击后实施反击的武器装备。最新战略标志着日本进一步偏离战后的和平主义路线，更加重视持续作战能力。
-
-中国外交部周五对此表示“强烈不满和坚决反对”，并称已就日本修订国家安全战略向日方提出严正交涉。中国外交部发言人称：“日本政府修订“安保三文件”，将防卫费增幅提到战后最高，强化进攻性军事力量，以“安保”为幌子扩军备武，严重背离日方承诺的“专守防卫”原则，严重违背日方应遵守的国际义务，严重挑战战后国际秩序，严重威胁地区和平稳定。相关文件还罔顾事实，炒作所谓“中国威胁”，妄称中国为“最大战略挑战”，在台湾问题上粗暴干涉中国内政，在东海、南海等问题上大放厥词。中方对此强烈不满、坚决反对，已向日方提出严正交涉。”
-
-核问题上，日本表示，将采购配备垂直导弹发射装置的潜艇，并考虑采用核反应堆作为动力来源。这可能使日本获得一种隐蔽性较强、能够实施远程打击的作战平台。一些资深议员对此表示反对，认为这一举措不仅成本高昂、政治风险较大，还可能背离日本长期坚持的核能仅用于和平目的的政策。
-
-日本政府计划在2028年前就潜艇动力系统作出决定。尽管为采用核动力推进系统打开了大门，高市早苗政府仍重申日本坚持数十年的承诺，即不拥有、不制造、不允许核武器进入日本领土。
-
-俄罗斯入侵乌克兰的战争表明，军队可能在短时间内耗尽弹药库存，而工厂要跟上战场需求的增长也十分困难。日本政府警告称，一旦发生危机，盟友的军事援助可能需要一段时间才能抵达。如果不在和平时期提前做好准备，日本国内制造商将难以迅速扩大产能。
-
-第二次世界大战结束后，美国拆除了日本的军工产业。尽管华盛顿在不到十年后允许日本恢复武器生产，但长期实施的武器出口禁令阻碍了日本军工产业的复苏，也使其产业结构长期处于分散状态。日本还提出了促进武器出口、建立由私营企业运营的国有武器工厂，以及向制造商提供贷款和补贴以鼓励企业合并等计划。
-
-据共同社报导，日本的军费已连续11年增长，今年则以以同比增长9.7%至622亿美元的规模位列全球第10位，占国内GDP的比重为1.4%。这依然远低于美国总统特朗普要求美国盟友将核心防务支出提高至GDP的3.5%的目标。日本政府表示，如果计入对国防制造商的支持以及民用基础设施建设等更广泛的安全相关支出，到2031财年，相关开支将达到相当于本财年GDP约3%的水平。
-
-標籤：日本、政治
 
 
 ---
@@ -1826,13 +1826,13 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 发表时间： 17/12/2026 - 09:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c83c5c0-f9f6-11f1-87db-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F17-12-%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3%25E4%25B8%258E%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE%25E5%25B9%25B4%25E5%2586%2585%25E7%259A%2584%25E7%25AC%25AC%25E5%259B%259B%25E6%25AC%25A1%25E4%25BC%259A%25E6%2599%25A4-%25E6%259C%25AA%25E8%2583%25BD%25E4%25B8%25BA%25E4%25B8%25A4%25E5%259B%25BD%25E7%2583%25AD%25E7%2582%25B9%25E9%2597%25AE%25E9%25A2%2598%25E5%25B8%25A6%25E6%259D%25A5%25E7%25AA%2581%25E7%258E%25BB-%25E8%25B7%25AF%25E9%2580%258F%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75" alt="习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。"></div><p align="center"><em>习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6c83c5c0-f9f6-11f1-87db-93f4f5b28d02/w:1024/p:16x9/17-12-%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B4%E5%86%85%E7%9A%84%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%BC%9A%E6%99%A4-%E6%9C%AA%E8%83%BD%E4%B8%BA%E4%B8%A4%E5%9B%BD%E7%83%AD%E7%82%B9%E9%97%AE%E9%A2%98%E5%B8%A6%E6%9D%A5%E7%AA%81%E7%8E%BB-%E8%B7%AF%E9%80%8F%E7%A4%BE%E5%9B%BE%E7%89%87.jpg?w=800&ssl=1&quality=75" alt="习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。"></div><p align="center"><em>习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。</em></p>
 
 习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。 © 路透社供图
 
 美方直至今(17日)天中午仍未就特朗普与习近平今次以晚宴方式进行的年内第四次会晤发表公告，但从双方的媒体报道中，均未见提及将於下月10日到期的贸易休战协议可获延长，人工智能(AI)管制亦未有共识，「习特四会」成果显然不彰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcd0d0b90-f9f6-11f1-95ab-dda51d11c6f2%2Fw%3A1024%2F17-12-%25E7%25BE%258E%25E5%259B%25BD%25E6%2580%25BB%25E7%25BB%259F%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE-%25E5%258F%25B3-%25E5%259C%25A8%25E5%25B3%25B0%25E4%25BC%259A%25E6%259C%259F%25E9%2597%25B4%25E4%25B8%258E%25E4%25B8%25AD%25E5%259B%25BD%25E5%259B%25BD%25E5%25AE%25B6%25E4%25B8%25BB%25E5%25B8%25AD%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3-%25E5%25B7%25A6-%25E7%2583%25AD%25E6%2583%2585%25E6%258F%25A1%25E6%2589%258B-%25E4%25BD%2586%25E5%25A4%2596%25E7%2595%258C%25E7%259C%258B%25E6%259D%25A5%25E4%25BC%25BC-%25E6%258B%2597%25E6%2589%258B%25E7%2593%259C-%25E8%25B0%2581%25E8%2583%259C%25E8%25B0%2581%25E8%25B4%259F-%25E8%25A8%2580%25E4%25BA%25BA%25E4%25BA%25BA%25E6%25AE%258A-%25E6%25B3%2595%25E6%2596%25B0%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75" alt="美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。"></div><p align="center"><em>美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cd0d0b90-f9f6-11f1-95ab-dda51d11c6f2/w:1024/17-12-%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%B3-%E5%9C%A8%E5%B3%B0%E4%BC%9A%E6%9C%9F%E9%97%B4%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3-%E5%B7%A6-%E7%83%AD%E6%83%85%E6%8F%A1%E6%89%8B-%E4%BD%86%E5%A4%96%E7%95%8C%E7%9C%8B%E6%9D%A5%E4%BC%BC-%E6%8B%97%E6%89%8B%E7%93%9C-%E8%B0%81%E8%83%9C%E8%B0%81%E8%B4%9F-%E8%A8%80%E4%BA%BA%E4%BA%BA%E6%AE%8A-%E6%B3%95%E6%96%B0%E7%A4%BE%E5%9B%BE%E7%89%87.jpg?w=800&ssl=1&quality=75" alt="美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。"></div><p align="center"><em>美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。</em></p>
 
 美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。 © 法新社图
 
@@ -2150,7 +2150,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 发表时间： 15/12/2026 - 11:30
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f057b4d8-d6d9-11f0-b73f-005056bfb2b6/w:1024/p:16x9/Une-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png?w=800&ssl=1&quality=70" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f057b4d8-d6d9-11f0-b73f-005056bfb2b6/w:1024/p:16x9/Une-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png?w=800&ssl=1&quality=75" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
 
 欧洲议会议员支持“欧洲制造”等相关规定 © REUTERS - POOL
 
@@ -2668,7 +2668,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2026-12-14 14:32｜艾米*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=70" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=75" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
 
 发表时间： 14/12/2026 - 15:32
 
@@ -2818,7 +2818,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 21:32 更改时间： 11/12/2026 - 21:33
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75" alt="2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75" alt="2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
 
 2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。 © Thomas Samson, via Reuters
 
@@ -2946,7 +2946,7 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 发表时间： 10/12/2026 - 22:44
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75" alt="French President Macron attends Ecole de Guerre anniversary in Paris"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75" alt="French President Macron attends Ecole de Guerre anniversary in Paris"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 

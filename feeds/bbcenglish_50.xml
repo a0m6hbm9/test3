@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T14:49:15+00:00</updated>
+  <updated>2026-12-19T15:05:05+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Romania accuses Russia of attacking three cargo ships in Nato country's waters</title>
+    <updated>2026-12-19T15:05:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.</summary>
+    <published>2026-12-19T15:05:05+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss]]></id>
     <title>Cambridge chancellor denies misconduct towards students after university investigation</title>
@@ -19,16 +29,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.</summary>
     <published>2026-12-19T14:49:15+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Romania accuses Russia of attacking three cargo ships in Nato country's waters</title>
-    <updated>2026-12-19T14:42:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Romania's President Nicușor Dan says the drones' flight paths show the attacks were launched from Russian-occupied Crimea.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Romania's President Nicușor Dan says the drones' flight paths show the attacks were launched from Russian-occupied Crimea.</summary>
-    <published>2026-12-19T14:42:32+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss]]></id>
@@ -132,13 +132,13 @@
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>'Viable' device was intended for local station, police say</title>
-    <updated>2026-12-19T14:32:38+00:00</updated>
+    <title>Letter bomb seized in NI was intended for police station</title>
+    <updated>2026-12-19T14:57:30+00:00</updated>
     <content type="html"><![CDATA[<p>Police believe the device was intended to be delivered to the police station in Strabane and is "highly likely to be linked" to a series of previous recent incidents.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Police believe the device was intended to be delivered to the police station in Strabane and is "highly likely to be linked" to a series of previous recent incidents.</summary>
-    <published>2026-12-19T14:32:38+00:00</published>
+    <published>2026-12-19T14:57:30+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss]]></id>

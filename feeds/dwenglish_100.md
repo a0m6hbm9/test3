@@ -1,3 +1,13 @@
+### Thomas Müller wins 36th career trophy with MLS Cup victory
+
+*2026-12-19 15:14*
+
+Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whitecaps beat the New England Revolution 1-0 to claim their first MLS Cup. It was also a first for Müller, who lost out last year.
+
+標籤：News
+
+
+---
 ### Niger: Expulsion of Mahamid Arabs leaves future uncertain for all
 
 *2026-12-19 12:34*
@@ -183,16 +193,6 @@ How has Germany's security situation evolved in the decade since the terror atta
 *2026-12-18 14:51*
 
 China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.
-
-標籤：World
-
-
----
-### What Sara Duterte's ouster means for Philippine politics
-
-*2026-12-18 13:35*
-
-The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But "Dutertismo," the political movement her family has inspired, is far from over. Ana P. Santos reports.
 
 標籤：World
 

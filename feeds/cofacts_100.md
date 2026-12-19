@@ -1,3 +1,19 @@
+### https://share.google/H3ss463rbvBsSBtBS
+
+*2026-12-19 15:10｜Cofacts 真的假的（社群查核資料）*
+
+https://share.google/H3ss463rbvBsSBtBS
+
+
+---
+### 彭博：黃仁勳之女黃敏珊展現親和力　助黃家重拾公司影響力 | 國際 | 中央社 CNA https://share.google/hNDOKjxXEcfzBisK…
+
+*2026-12-19 15:05｜Cofacts 真的假的（社群查核資料）*
+
+彭博：黃仁勳之女黃敏珊展現親和力 助黃家重拾公司影響力 | 國際 | 中央社 CNA https://share.google/hNDOKjxXEcfzBisKJ
+
+
+---
 ### https://youtube.com/shorts/2UQhiWJqKMQ?si=aOhA7s1Nblhx0QIj
 
 *2026-12-19 14:13｜Cofacts 真的假的（社群查核資料）*
@@ -1321,19 +1337,3 @@ https://www.facebook.com/share/r/19tjo1TePk/
 *2026-12-18 14:00｜Cofacts 真的假的（社群查核資料）*
 
 https://vt.tiktok.com/ZSGCwWNpJ/
-
-
----
-### 所有審核通過後
-
-*2026-12-18 13:26｜Cofacts 真的假的（社群查核資料）*
-
-所有審核通過後
-
-我們還款是通過連線銀行網銀自動扣款的方式還款
-
-設定還款方式時需要你提供一下連線銀行臨時網銀代號密碼
-
-設定完成後您可以隨時在進行更改密碼
-
-設定生效後你可在網銀內查看每期還款金額、剩餘金額以及期數等

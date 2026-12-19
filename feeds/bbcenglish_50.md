@@ -1,16 +1,16 @@
+### Romania accuses Russia of attacking three cargo ships in Nato country's waters
+
+*2026-12-19 15:05*
+
+Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.
+
+
+---
 ### Cambridge chancellor denies misconduct towards students after university investigation
 
 *2026-12-19 14:49*
 
 The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
-
-
----
-### Romania accuses Russia of attacking three cargo ships in Nato country's waters
-
-*2026-12-19 14:42*
-
-Romania's President Nicușor Dan says the drones' flight paths show the attacks were launched from Russian-occupied Crimea.
 
 
 ---
@@ -94,9 +94,9 @@ The hit Channel 4 show was cancelled after the BBC revealed rape allegations, wh
 
 
 ---
-### 'Viable' device was intended for local station, police say
+### Letter bomb seized in NI was intended for police station
 
-*2026-12-19 14:32*
+*2026-12-19 14:57*
 
 Police believe the device was intended to be delivered to the police station in Strabane and is "highly likely to be linked" to a series of previous recent incidents.
 

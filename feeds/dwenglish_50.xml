@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-19T12:34:00+00:00</updated>
+  <updated>2026-12-19T15:14:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-all-1573-rdf</id>
+    <title>Thomas Müller wins 36th career trophy with MLS Cup victory</title>
+    <updated>2026-12-19T15:14:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whitecaps beat the New England Revolution 1-0 to claim their first MLS Cup. It was also a first for Müller, who lost out last year.
+</p>]]></content>
+    <link href="https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whitecaps beat the New England Revolution 1-0 to claim their first MLS Cup. It was also a first for Müller, who lost out last year.</summary>
+    <category term="News"/>
+    <published>2026-12-19T15:14:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-all-1573-rdf</id>
     <title>Niger: Expulsion of Mahamid Arabs leaves future uncertain for all</title>
@@ -218,17 +229,6 @@
     <summary>China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.</summary>
     <category term="World"/>
     <published>2026-12-18T14:51:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf</id>
-    <title>What Sara Duterte's ouster means for Philippine politics</title>
-    <updated>2026-12-18T13:35:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But "Dutertismo," the political movement her family has inspired, is far from over. Ana P. Santos reports.
-</p>]]></content>
-    <link href="https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But "Dutertismo," the political movement her family has inspired, is far from over. Ana P. Santos reports.</summary>
-    <category term="World"/>
-    <published>2026-12-18T13:35:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-all-1573-rdf</id>

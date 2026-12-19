@@ -162,6 +162,8 @@
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 哈萨克斯坦制造业加速发展 产业链不断完善
@@ -259,6 +261,8 @@ GamePreneurs项目旨在打造专业的电子游戏开发者社区，并为哈�
 至此，哈萨克斯坦正式进入以穆斯林人口为主的经济体前十行列。需要说明的是，名义国内生产总值是指一定时期内一国境内按当期价格计算的最终商品和服务总价值。该指标主要反映经济总量规模，但并不直接等同于民众的富裕程度或实际购买力。
 
 达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -458,6 +462,8 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 哈萨克斯坦跻身全球劳动力市场效率前20强
@@ -598,6 +604,8 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 
 木合塔尔 哈力木拉 编译
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+
 
 ---
 ### 国家元首向卡塔尔埃米尔致贺电
@@ -661,6 +669,8 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 最后，国家元首作出多项指示，旨在加强该基金运作的透明度与问责制，提升其被投企业的运营效率，并确保对国家具有战略意义的项目能够及时、高质量地得到落实。
 
 木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -731,6 +741,8 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 专家分析，哈萨克斯坦的“多方位外交”政策不仅限于与各大力量中心保持关系，还涵盖了在这些力量中心之间培育共同经济利益的能力。
 
 木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2332,6 +2344,38 @@ Photo credit: Akimat of the Mangistau region
 
 
 ---
+### 哈萨克斯坦修订武器管理规则：取消民用武器持有者“五年一复考”规定
+
+*2026-12-18 14:55*
+
+中文
+
+* 分析
+
+14:55, 18 12月 2026
+
+（哈萨克国际通讯社讯）自12月18日起，哈萨克斯坦正式调整武器安全使用规则知识考核制度。根据哈萨克斯坦内务部颁布的新命令，民用武器持有者今后无需再每五年进行一次知识复考；而公务用枪持有者及使用者的五年考核周期维持不变。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/867916a6-b6f3-4860-8ecc-1d5707630d98.avif?w=1200&ssl=1&quality=75" alt="Image 6: Казахстанцам больше не придется каждые пять лет сдавать экзамен на знание правил обращения с оружием"></div><p align="center"><em>Image 6: Казахстанцам больше не придется каждые пять лет сдавать экзамен на знание правил обращения с оружием</em></p>
+
+Фото: Kazinform/ИИ
+
+此次修订涉及2019年7月1日哈内务部长第602号命令批准的《民用和公务武器及其弹药流通规则》。此前，民用与公务武器持有者执行统一标准：根据原规则第64条，公民在购买武器前须在居住地的专门中心通过武器安全使用知识考核，且此后每五年均须重新参加考核。
+
+新规对这一程序作出调整。根据修订后的第64条规定，只有首次购买特定类型民用武器的人员，才需要参加相应的安全使用知识考核；已持有该类型武器存放或存放及携带许可证的公民可予豁免。这意味着民用武器持有者不仅免除了每五年定期复考的义务，在增购同类型武器时也无需再次证明相关知识。不过，公务用枪管理要求保持不变，其持有者和使用者仍须每五年在专门中心接受一次安全使用知识考核。
+
+许可证续期流程有何变化？
+
+取消定期知识考核并不意味着免除武器许可证件的续期手续。每五年办理一次武器存放或存放及携带许可证延期的程序依然保留，但新规实施后，持有者在办理相关手续时，不再需要重复提交民用武器安全使用知识考核合格证明。法律法规对武器持有者规定的其他各项要求同样继续有效。
+
+本次修订由哈萨克斯坦内务部长于2026年11月30日签署的第908号命令《关于修改哈萨克斯坦共和国内务部长部分命令》批准，新规已于今日（12月18日）正式生效。此举将在维持现行许可审批与续期制度的基础上，有效减少民用武器持有者的强制性办事环节及相关费用支出。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
 ### 联合国通过哈萨克斯坦关于恢复塞梅地区的又一项决议
 
 *2026-12-18 14:13*
@@ -2650,11 +2694,17 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 美国连续第九晚对伊朗发动打击
 
-*2026-07-20 07:45｜达娜 努尔巴克提*
+*2026-07-20 07:45*
+
+中文
+
+* 分析
+
+07:45, 20 7月 2026
 
 （哈萨克国际通讯社讯）美国军方已开始对伊朗境内目标实施新一轮打击。美国中央司令部7月19日发布了相关消息。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007171016im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-13/c9e22b4e-470d-4be2-8e9f-08d8f3ea2e6a.webp?w=1200&quality=75" alt="США и Иран обменялись новыми ударами"></div><p align="center"><em>США и Иран обменялись новыми ударами</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-13/c9e22b4e-470d-4be2-8e9f-08d8f3ea2e6a.webp?w=1200&ssl=1&quality=75" alt="Image 7: США и Иран обменялись новыми ударами"></div><p align="center"><em>Image 7: США и Иран обменялись новыми ударами</em></p>
 
 Фото: CENTCOM
 
@@ -2662,7 +2712,9 @@ Legacy multi-author rendering via news.Authors removed
 
 声明称，美方希望通过此次行动进一步削弱伊朗用于袭击霍尔木兹海峡商船的军事能力。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2964,6 +3016,8 @@ Bereke Pack工厂位于“TURAN”特别经济区下辖的奥朗盖工业分区�
 
 木合塔尔 木拉提 编译
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
 
 ---
 ### 托卡耶夫会见美国总统南亚和中亚事务特使塞尔吉奥·戈尔
@@ -3118,17 +3172,25 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 ---
 ### 国家元首将赴鄂木斯克出席第二十二届哈俄地区间合作论坛
 
-*2026-07-25 09:07｜更新：2026-07-25 09:11｜木合塔尔 木拉提*
+*2026-07-25 09:07*
 
-国家元首将赴鄂木斯克出席第二十二届哈俄地区间合作论坛
+中文
+
+* 分析
+
+09:07, 25 7月 2026
 
 （哈萨克国际通讯社讯）据哈萨克斯坦总统府新闻局消息，应俄罗斯总统弗拉基米尔·普京邀请，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫将于7月25日赴俄罗斯鄂木斯克市，出席第二十二届哈萨克斯坦—俄罗斯地区间合作论坛。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261010033045im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-25/088544bb-a49f-4515-ac07-9e48daf0f9e0.webp?w=1200&quality=75" alt="Ақорда"></div><p align="center"><em>Ақорда</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-25/088544bb-a49f-4515-ac07-9e48daf0f9e0.webp?w=1200&ssl=1&quality=75" alt="Image 6: Ақорда"></div><p align="center"><em>Image 6: Ақорда</em></p>
 
 Фото: Kazinform
 
-Legacy multi-author rendering via news.Authors removed
+据悉，论坛期间，两国元首还将举行会晤。
+
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---

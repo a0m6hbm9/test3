@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-19T14:13:56.929000+00:00</updated>
+  <updated>2026-12-19T15:10:16.480000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2tehenh3aax71</id>
+    <title>https://share.google/H3ss463rbvBsSBtBS</title>
+    <updated>2026-12-19T15:10:16.480000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://share.google/H3ss463rbvBsSBtBS
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2tehenh3aax71"/>
+    <summary>https://share.google/H3ss463rbvBsSBtBS</summary>
+    <published>2026-12-19T15:10:16.480000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/2kno9pqimjrok</id>
+    <title>彭博：黃仁勳之女黃敏珊展現親和力　助黃家重拾公司影響力 | 國際 | 中央社 CNA https://share.google/hNDOKjxXEcfzBisK…</title>
+    <updated>2026-12-19T15:05:23.704000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>彭博：黃仁勳之女黃敏珊展現親和力　助黃家重拾公司影響力 | 國際 | 中央社 CNA https://share.google/hNDOKjxXEcfzBisKJ
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2kno9pqimjrok"/>
+    <summary>彭博：黃仁勳之女黃敏珊展現親和力　助黃家重拾公司影響力 | 國際 | 中央社 CNA https://share.google/hNDOKjxXEcfzBisKJ</summary>
+    <published>2026-12-19T15:05:23.704000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/12xpctw4stea0</id>
     <title>https://youtube.com/shorts/2UQhiWJqKMQ?si=aOhA7s1Nblhx0QIj</title>
@@ -1733,26 +1759,5 @@
     <link href="https://cofacts.tw/article/286acranyuami"/>
     <summary>https://vt.tiktok.com/ZSGCwWNpJ/</summary>
     <published>2026-12-18T14:00:30.943000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/q9d5eoq0b9by</id>
-    <title>所有審核通過後</title>
-    <updated>2026-12-18T13:26:26.155000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>所有審核通過後
-</p>
-<p>我們還款是通過連線銀行網銀自動扣款的方式還款
-</p>
-<p>設定還款方式時需要你提供一下連線銀行臨時網銀代號密碼
-</p>
-<p>設定完成後您可以隨時在進行更改密碼
-</p>
-<p>設定生效後你可在網銀內查看每期還款金額、剩餘金額以及期數等
-</p>]]></content>
-    <link href="https://cofacts.tw/article/q9d5eoq0b9by"/>
-    <summary>所有審核通過後</summary>
-    <published>2026-12-18T13:26:26.155000+00:00</published>
   </entry>
 </feed>
