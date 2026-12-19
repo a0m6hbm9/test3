@@ -140,34 +140,6 @@
 
 
 ---
-### Ruai FACA 2026 perkasa potensi keusahawanan mahasiswa UNIMAS
-
-*2026-12-18 14:45｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-18T221057.052.png&q=75"></div>
-
-KOTA SAMARAHAN, 18 Dis: Penganjuran Ruai FACA 2026 menjadi platform kepada mahasiswa Fakulti Seni Gunaan dan Kreatif (FSGK), Universiti Malaysia Sarawak (UNIMAS), untuk meneroka peluang keusahawanan dalam industri seni kreatif menerusi pengalaman mengurus dan melaksanakan acara secara praktikal.
-
-Timbalan Naib Canselor (Hal Ehwal Pelajar dan Alumni) UNIMAS, Profesor Ir. Ts. Dr. Al Khalid Othman berkata, pengalaman mengendalikan program dengan penglibatan pihak industri bukan sahaja memberi pendedahan kepada mahasiswa mengenai pengurusan acara, malah membuka peluang untuk mereka membina potensi sebagai usahawan dalam bidang seni.
-
-Menurutnya, mahasiswa perlu memanfaatkan pengalaman sepanjang penganjuran program bagi mencipta peluang baharu serta membina keyakinan untuk menceburi industri kreatif secara profesional.
-
-“Kalau boleh, jadikanlah peluang pengalaman ini sebagai satu wadah yang terbaik untuk anak-anak atau pelajar-pelajar membina atau mencipta satu peluang baharu dalam anda menjadi usahawan-usahawan dalam industri seni. Inilah peluang untuk anda mencipta peluang kerjaya, ”
-
-Teks ucapannya dibacakan oleh Pengarah Pusat Pembangunan Pelajar UNIMAS, Dr Edris Aden ketika berucap pada Majlis Penutupan Ruai FACA 2026 yang berlangsung di laman FSGK pada malam Jumaat.
-
-Ujar Al Khalid, kerjasama strategik antara institusi pengajian tinggi dengan pemain industri turut memainkan peranan penting dalam memperkayakan pengalaman pembelajaran mahasiswa, khususnya menerusi pendedahan kepada amalan profesional dalam industri kreatif.
-
-Katanya, penglibatan pihak industri dan alumni dalam program seumpama itu dapat membantu mahasiswa memperluas jaringan profesional serta memahami keperluan sebenar pengurusan acara dan persembahan seni.
-
-Tambahnya, pengalaman tersebut juga selari dengan usaha melahirkan graduan yang berdaya saing serta memiliki kemahiran menyesuaikan diri dengan cabaran semasa, khususnya dalam mendepani perkembangan ekonomi kreatif.
-
-Beliau berharap mahasiswa terus memanfaatkan peluang yang tersedia untuk mengembangkan kreativiti, berinovasi dan mencipta impak bermakna kepada industri seni serta masyarakat.
-
-Ruai FACA 2026 berlangsung selama lima hari bermula Isnin lalu dan dilaksanakan oleh mahasiswa tahun dua Program Pengurusan Seni, FSGK, sebagai sebahagian daripada proses pembelajaran bagi kursus Pengurusan Acara Seni Lanjutan-TVS
-
-
----
 ### Lebih 115,000 kandungan berunsur penipuan diturunkan daripada TikTok
 
 *2026-12-18 14:59｜更新：2026-12-18 15:13｜TVS*
@@ -193,36 +165,6 @@ Bagaimanapun, beliau menegaskan usaha membanteras penipuan dalam talian tidak bo
 Sehubungan itu, beliau menggesa orang ramai supaya meningkatkan literasi digital, sentiasa berwaspada dan tidak sewenang-wenangnya berkongsi maklumat yang meragukan.
 
 “Pengguna perlu bijak dan sentiasa berwaspada. Memandangkan semakin banyak urusan dilakukan secara dalam talian, kita juga perlu memastikan keselamatan diri ketika menggunakan internet,” katanya. – TVS
-
-
----
-### Tahap ancaman keselamatan siber negara naik kepada Waspada mulai 24 Dis - MKN
-
-*2026-12-18 13:54｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-ENVATO-CYBER-SIBER.jpg&q=75"></div>
-
-PUTRAJAYA, 18 Dis: Tahap Ancaman Keselamatan Siber Negara (NCTL) dinaikkan daripada Sederhana kepada Waspada berkuat kuasa 24 Dis ini bagi melindungi perkhidmatan kritikal negara daripada kemungkinan gangguan.
-
-Majlis Keselamatan Negara (MKN) dalam kenyataan hari ini memaklumkan perkara itu diputuskan pada Sidang Khas MKN yang dipengerusikan Perdana Menteri Datuk Seri Anwar Ibrahim hari ini.
-
-Agensi itu memaklumkan walaupun situasi keselamatan siber negara ketika ini kekal terkawal, keputusan tersebut diambil susulan insiden keselamatan sıber yang dilaporkan di Amerika Syarikat dan Eropah, serta insiden terkini melibatkan Changi Airport Group di Singapura.
-
-“Susulan keputusan ini, Agensi Keselamatan Siber Negara (NACSA) akan mengeluarkan arahan kepada entiti Infrastruktur Maklumat Kritikal Negara (NCII) untuk meningkatkan kesiapsiagaan, selain mengadakan sesi taklimat kepada semua ketua sektor dan entiti NCII pada 21 Dis ini,” menurut kenyataan itu.
-
-MKN memaklumkan Pusat Penyelarasan dan Kawalan Siber Negara (NC4) juga akan mempertingkat pemantauan keselamatan siber, pengesanan dan penilaian ancaman selain pengeluaran amaran serta nasihat keselamatan menerusi operasi 24 jam.
-
-Dalam pada itu, sidang berkenaan turut bersetuju agar NACSA memperkukuh keupayaan ketahanan siber negara berasaskan kecerdasan buatan (Al) yang berdaulat termasuk menerusi pembangunan Makmal Al berkaitan keselamatan siber dengan kerjasama Cyber Security and Cryptology Development Centre Bhd dan Suruhanjaya Komunikasi dan Multimedia Malaysia.
-
-“Keupayaan keselamatan siber Angkatan Tentera Malaysia dan Polis Diraja Malaysia juga akan diperkukuh bagi meningkatkan kesiapsiagaan negara dalam mendepani ancaman AI,” menurut kenyataan itu.
-
-Menurut MKN, kerajaan telah menyediakan peruntukan awal sebanyak RM20.7 juta kepada NACSA bagi melaksanakan penilaian kerentanan dan ujian penembusan melibatkan 207 agensi Perkhidmatan Awam Persekutuan.
-
-Terdahulu, Perdana Menteri berkata ancaman serangan siber terhadap negara semakin serius dan memerlukan peningkatan keupayaan pasukan keselamatan serta sistem pertahanan siber bagi menanganinya.
-
-Beliau berkata Ukraine dikesan sebagai antara negara yang menjadi lokasi pangkalan serangan siber terhadap Malaysia kebelakangan ini.
-
-Bagaimanapun, katanya lokasi serangan siber itu sentiasa berubah sekali gus menyukarkan usaha mengenal pasti punca sebenar serangan berkenaan dan beliau tidak menolak kemungkinan serangan itu menyebabkan kebocoran maklumat kerajaan. – TVS
 
 
 ---
@@ -254,29 +196,85 @@ Beliau turut merakamkan penghargaan kepada keluarga, pihak TVS yang memberikan r
 
 
 ---
-### MACP gesa kerajaan gubal dasar AI lindungi hak cipta pengkarya tempatan
+### Jalan Ling Kai Cheng Fasa 2 siap 16 hari lebih awal
 
-*2026-12-18 14:41｜Amirah Shawel*
+*2026-12-19 02:40｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-KUHCING-AMIRAHSHAWEL-MACP.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-23-1.jpg&q=75"></div>
 
-KUCHING, 18 Dis: Pihak Music Authors’ Copyright Protection (MACP) menggesa Kerajaan Persekutuan supaya menggubal dasar khusus berkaitan kecerdasan buatan (AI) dalam industri muzik bagi melindungi hak serta kepentingan pengkarya tempatan.
+SIBU, 19 Dis: Projek menaik taraf Jalan Ling Kai Cheng Fasa 2 di sini berjaya disiapkan 16 hari lebih awal daripada tarikh siap yang dijadualkan selepas lebih tiga bulan kerja pembinaan dilaksanakan.
 
-Ketua Pegawai Eksekutifnya, Mary Yap berkata, organisasi pengurusan kolektif (CMO) termasuk MACP dan badan berkaitan sedang bekerjasama menyuarakan pendirian industri kepada kerajaan.
+Ahli Dewan Undangan Negeri (ADUN) Pelawan Datuk Michael Tiang Ming Tee berkata, pemeriksaan akhir tapak projek berkenaan telah dilaksanakan pada 17 Disember lalu.
 
-Menurutnya, antara perkara yang diperjuangkan adalah supaya aktiviti perlombongan teks dan data terhadap karya muzik tidak dibenarkan tanpa kebenaran pemilik hak cipta.
+Menurutnya, jalan berkenaan kini dilebarkan kepada empat lorong, merangkumi dua lorong laluan terus, satu lorong membelok ke kanan serta satu lorong untuk membelok ke kanan dan membuat pusingan U.
 
-“Perlombongan teks dan data bermaksud karya anda akan digunakan dalam sistem AI mereka, atau digunakan untuk melatih sistem AI tersebut.,
+Katanya, penyusunan lorong yang lebih sistematik itu dapat mengurangkan gangguan kenderaan yang membelok terhadap aliran trafik laluan terus, sekali gus membantu mengurangkan kesesakan terutama pada waktu puncak.
 
-“Sekiranya undang-undang yang digubal memberikan pengecualian bagi aktiviti perlombongan teks dan data ini, maka platform-platform AI tidak lagi memerlukan kebenaran daripada CMO untuk menggunakan karya-karya yang menjadi rujukan mereka” katanya.
+“Sepanjang tempoh lebih tiga bulan pembinaan, saya bersama pasukan beberapa kali turun padang bagi memantau kemajuan serta memastikan kualiti kerja pembinaan.
 
-Beliau berkata demikian ketika sesi soal jawab sempena Jelajah Malaysia Timur MACP di Muzium Budaya Borneo (BCM) di sini, hari ini.
+“Kerja menaik taraf jalan tidak boleh dipandang ringan kerana jalan ini merupakan laluan harian ramai penduduk yang berulang-alik ke tempat kerja serta anak-anak ke sekolah.
 
-Menurutnya, setakat ini belum ada dasar khusus yang mengawal penggunaan AI dalam industri muzik.
+“Justeru, setiap aspek daripada kualiti pembinaan hingga keselamatan jalan raya perlu diberikan perhatian serius,” katanya selepas melawat projek naik taraf jalan tersebut, semalam.
 
-Mary berkata Pejabat AI Kebangsaan (NAIO), dengan kerjasama pelbagai agensi kerajaan, sedang dalam proses merangka undang-undang berkaitan AI.
+Tiang turut menzahirkan rasa syukur atas kejayaan menyiapkan projek berkenaan 16 hari lebih awal daripada jadual asal.
 
-“Kami berharap pihak kerajaan akan mendengar pandangan kami dan mengambil kira perkara ini semasa merangka undang-undang AI tersebut,” katanya. – TVS
+Beliau turut merakamkan penghargaan kepada penduduk atas kesabaran dan kerjasama sepanjang tempoh pembinaan serta Majlis Perbandaran Sibu (MPS) dan pasukan pelaksana projek atas usaha bersama menjayakan projek tersebut.
+
+Katanya, usaha memastikan setiap projek dilaksanakan dengan baik akan diteruskan demi meningkatkan kelancaran trafik, keselamatan serta keselesaan pengguna jalan raya.-TVS
+
+
+---
+### Bahasa pribumi dicadang diajar enam tahun di sekolah rendah - Baru Bian
+
+*2026-12-18 23:41｜Muqri Aziz*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-19-2.jpg&q=75"></div>
+
+MIRI, 19 Dis: Pendidikan bahasa ibunda secara berstruktur selama enam tahun di sekolah rendah dicadangkan diperkenalkan di Sarawak bagi memperluas peluang masyarakat pribumi mempelajari dan mewarisi bahasa masing-masing.
+
+Cadangan itu dikemukakan Ahli Dewan Undangan Negeri (ADUN) Ba’kelalan, Baru Bian yang menggesa Kerajaan Sarawak mempertimbangkan pelaksanaannya dengan mengambil kira pembangunan kurikulum, ketersediaan tenaga pengajar serta rundingan bersama masyarakat terlibat.
+
+Menurutnya, walaupun bahasa Iban sudah diajar di sekolah-sekolah di Sarawak, peluang sama perlu diperluas kepada masyarakat pribumi lain termasuk Lun Bawang, Bidayuh, Kayan, Kenyah, Kelabit, Penan dan Melanau.
+
+“Saya mencadangkan supaya Kerajaan Sarawak mempertimbangkan secara serius pelaksanaan program pembelajaran bahasa ibunda secara berstruktur di sekolah rendah, meliputi tempoh enam tahun pendidikan, tertakluk kepada pembangunan kurikulum yang sesuai, ketersediaan tenaga pengajar dan rundingan bersama masyarakat terlibat.
+
+“Kita boleh memulakannya menerusi program rintis di sekolah-sekolah yang mempunyai minat dan sokongan mencukupi daripada masyarakat setempat, selain ketersediaan penutur yang berkemahiran,” katanya ketika berucap merasmikan Persidangan Bahasa Pribumi Borneo Ke-2 2026 di sini, semalam.
+
+Baru Bian turut mencadangkan Kerajaan Sarawak menyediakan peruntukan tahunan khusus bagi pemeliharaan dan pembangunan bahasa pribumi termasuk pendokumentasian, pembangunan kurikulum, latihan tenaga pengajar serta penyediaan bahan pembelajaran bercetak dan digital.
+
+Selain itu, beliau mengesyorkan penubuhan atau pengukuhan Majlis Bahasa Pribumi sebagai badan penyelaras yang menghimpunkan wakil masyarakat, ahli linguistik, pendidik, universiti dan jabatan kerajaan berkaitan.
+
+“Kita perlu mengenal pasti penutur fasih, bekas guru dan golongan tua yang mempunyai pengetahuan mendalam, memberikan latihan bersesuaian kepada mereka serta mengiktiraf dan menyediakan imbuhan atas sumbangan mereka,” katanya.
+
+Beliau berkata usaha itu turut memerlukan sokongan kepada pertubuhan komuniti dan institusi kebudayaan menerusi pemberian geran bagi melaksanakan kelas bahasa serta aktiviti yang menggalakkan pewarisan bahasa antara generasi.
+
+“Saya ingin menegaskan bahawa tanpa peruntukan belanjawan kerajaan yang khusus dan mampan, banyak idea yang baik mungkin hanya tinggal sebagai cadangan,” katanya lagi. – TVS
+
+
+---
+### 诗巫林开臻路完成提升 工程提前16天竣工
+
+*2026-12-19 04:01｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-23-1.jpg&q=75"></div>
+
+（诗巫19日讯）历经逾3个月的施工，诗巫林开臻路第二期道路提升工程顺利竣工，比原定完工日期提前16天。
+
+柏拉旺区候任议员拿督程明智表示，有关工程已于本月17日完成最终现场检查。
+
+他指出，有关路段目前已拓宽至4条车道，包括两条直行车道、一条右转车道，以及一条供右转及掉头使用的车道。
+
+他说，更有系统的车道规划，有助于减少转弯车辆对直行车流造成的干扰，进而缓解交通拥堵问题，尤其是在交通高峰时段。
+
+“在逾3个月的施工期间，我与团队多次亲临现场，监督工程进度，确保施工质量。”
+
+“道路提升工程不容轻视，因为这条道路是许多居民日常上下班及孩童上下学的重要通道。因此，从施工质量到道路安全，每个环节都必须受到重视。”
+
+程明智是于昨日巡视有关道路提升工程后，如是表示。
+
+他对工程能够比原定日期提前16天竣工感到欣慰，同时感谢当地居民在施工期间给予的耐心与配合，以及诗巫市议会（MPS）和工程执行团队的共同努力，促成工程顺利完成。
+
+他表示，将继续致力于确保各项工程妥善落实，进一步改善交通流畅度，提升道路使用者的安全与舒适度。
 
 
 ---

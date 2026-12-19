@@ -122,7 +122,7 @@ Aliff Haiqal Mohamed
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0be5952a2ba09e27e8c3d3cef1b8a845.jpg?w=800&ssl=1&quality=75" alt="黄瑞林：拟引入新技术防洪 强化甘榜斯里圣淘沙防潮堤耐力"></div><p align="center"><em>黄瑞林：拟引入新技术防洪 强化甘榜斯里圣淘沙防潮堤耐力</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa68d65880edf499c36cc59ece0e5ed7d.jpg&q=75" alt="黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰"></div><p align="center"><em>黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a68d65880edf499c36cc59ece0e5ed7d.jpg?w=800&ssl=1&quality=75" alt="黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰"></div><p align="center"><em>黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰</em></p>
 
 標籤：黄瑞林、住宿永续费、雪州旅游局
 
@@ -824,7 +824,7 @@ NACSA:大马深化与中国在AI网安合作
 
 *2026-12-19 06:58｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/02/f1e5f4eaf1f4273cd725e89014b9b9b8.jpg?w=800&ssl=1&quality=75" alt="大马银行业加强网络防御 DuitNow及即时转账暂限1万令吉"></div><p align="center"><em>大马银行业加强网络防御 DuitNow及即时转账暂限1万令吉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F02%2Ff1e5f4eaf1f4273cd725e89014b9b9b8.jpg&q=75" alt="大马银行业加强网络防御 DuitNow及即时转账暂限1万令吉"></div><p align="center"><em>大马银行业加强网络防御 DuitNow及即时转账暂限1万令吉</em></p>
 
 （吉隆坡19日讯）随着金融领域面对的 网络威胁 日益增加，大马银行及支付服务业即日起对部分数码支付服务实施临时交易限制，每笔交易上限为1万令吉，直至另行通知。
 
@@ -842,9 +842,9 @@ NACSA:大马深化与中国在AI网安合作
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/01/f902f67cff84ed502c58cd78914bce9e.png?w=800&ssl=1&quality=75" alt="国行：金融机构提升网安戒备 部分系统暂停服务"></div><p align="center"><em>国行：金融机构提升网安戒备 部分系统暂停服务</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/c32e969dfc933b5e484adfda63f15bb0.jpg?w=800&ssl=1&quality=75" alt="运钞车险遭打抢案 司机在录供时猝死"></div><p align="center"><em>运钞车险遭打抢案 司机在录供时猝死</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fc32e969dfc933b5e484adfda63f15bb0.jpg&q=75" alt="运钞车险遭打抢案 司机在录供时猝死"></div><p align="center"><em>运钞车险遭打抢案 司机在录供时猝死</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/e304688701b47ec447106cb0fa0e2496.jpg?w=800&ssl=1&quality=75" alt="银行业取消跨行提款费 7月1日起无需再给RM1"></div><p align="center"><em>银行业取消跨行提款费 7月1日起无需再给RM1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Fe304688701b47ec447106cb0fa0e2496.jpg&q=75" alt="银行业取消跨行提款费 7月1日起无需再给RM1"></div><p align="center"><em>银行业取消跨行提款费 7月1日起无需再给RM1</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2Ff4d069012dcf8fedc4a4b97bd690a8ca.jpg&q=75" alt="企合部携手银行扶持中小企 10行动计划提升韧性竞争力"></div><p align="center"><em>企合部携手银行扶持中小企 10行动计划提升韧性竞争力</em></p>
 
@@ -1042,7 +1042,7 @@ WCE 控股公司大道运营主管赛莫哈末在文告中指出，当局已加�
 
 “我也借此呼吁民众善用免费健康筛查服务，抽出时间关注自身健康，及早发现疾病并采取适当行动；花一小时照顾自己的健康，也是对所爱之人的一份关怀。”
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/335f535cfa612a55672597d2ef7055bb.jpg?w=800&ssl=1&quality=65" alt="雪州免费全民体检活动 本周日来到无拉港州选区"></div><p align="center"><em>雪州免费全民体检活动 本周日来到无拉港州选区</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/335f535cfa612a55672597d2ef7055bb.jpg?w=800&ssl=1&quality=60" alt="雪州免费全民体检活动 本周日来到无拉港州选区"></div><p align="center"><em>雪州免费全民体检活动 本周日来到无拉港州选区</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/05/af215829c44c122925f7b07fc38ea5c4.webp?w=800&ssl=1&quality=75" alt="RS-1五年成果回顾 雪州迈向精明、宜居、繁荣新篇章"></div><p align="center"><em>RS-1五年成果回顾 雪州迈向精明、宜居、繁荣新篇章</em></p>
 
@@ -1128,7 +1128,7 @@ MTOS主席丹尼尔指出，3项优先事项分别是残障人士友善住房、
 
 *2026-12-19 06:00｜蔡琦淮*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa68d65880edf499c36cc59ece0e5ed7d.jpg&q=75" alt="黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰"></div><p align="center"><em>黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a68d65880edf499c36cc59ece0e5ed7d.jpg?w=800&ssl=1&quality=75" alt="黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰"></div><p align="center"><em>黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d2ddc987a5b5700792049f8b5427c46a.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -2346,7 +2346,7 @@ Sidec也将探讨把表现最佳的原型部署至Sidec AI Factory。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F8f542438bde79a10131c1038ee4eecf8.jpg&q=75" alt="太子园第三期草场焕然一新 安邦市会拨5万提升设施"></div><p align="center"><em>太子园第三期草场焕然一新 安邦市会拨5万提升设施</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/6740b94cb1f2052b49d26eee49399a12.jpg?w=800&ssl=1&quality=75" alt="MPAJ辖区内取缔废车 发14罚单·5次充公"></div><p align="center"><em>MPAJ辖区内取缔废车 发14罚单·5次充公</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F6740b94cb1f2052b49d26eee49399a12.jpg&q=75" alt="MPAJ辖区内取缔废车 发14罚单·5次充公"></div><p align="center"><em>MPAJ辖区内取缔废车 发14罚单·5次充公</em></p>
 
 標籤：废车、黄瑞林、执法、权限、报废程序
 
@@ -2476,7 +2476,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F8f542438bde79a10131c1038ee4eecf8.jpg&q=75" alt="太子园第三期草场焕然一新 安邦市会拨5万提升设施"></div><p align="center"><em>太子园第三期草场焕然一新 安邦市会拨5万提升设施</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/6740b94cb1f2052b49d26eee49399a12.jpg?w=800&ssl=1&quality=75" alt="MPAJ辖区内取缔废车 发14罚单·5次充公"></div><p align="center"><em>MPAJ辖区内取缔废车 发14罚单·5次充公</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F6740b94cb1f2052b49d26eee49399a12.jpg&q=75" alt="MPAJ辖区内取缔废车 发14罚单·5次充公"></div><p align="center"><em>MPAJ辖区内取缔废车 发14罚单·5次充公</em></p>
 
 標籤：废车、环保、CarMedic、回收厂、汽车处理设施
 
@@ -3592,7 +3592,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 （摄影：FIKRI YUSOF/SELANGORKINI）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -3716,7 +3716,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 📍 643-C,Tkt Bawah,Jalan Merdeka,Kg.Baru Ampang 68000,Selangor.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -3762,7 +3762,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 2025雪州旅游年预计推出60多个项目，重点聚焦生态旅游、农业旅游、艺术和文化等领域，目标吸引800万国内外游客，以创造117亿令吉的经济收益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -3846,7 +3846,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 双溪威新村历史文物馆是雪兰莪州首个设立历史文物馆的新村（摄影：Remy Ariffin/Media Selangor）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -3908,7 +3908,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 2025雪州旅游年的项目和活动多达60多个，并特别推广与注重生态旅游、农业、艺术和文化等几个领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -4262,7 +4262,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=800&ssl=1&quality=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F9e9e4e2bd8ee20397dfc53c346dc6c9b.jpg&q=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div><p align="center"><em>鼓浪屿号停靠巴生港口 雪州旅游业迎新契机</em></p>
 
@@ -4306,7 +4306,7 @@ klang_tourism_19&20：
 
 仁嘉隆万寿宫于2025年1月18日举行庙会活动，现场也有挥春送福活动。（摄影：NUR ADIBAH AHMAD IZAM/MEDIASELANGOR）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -4348,7 +4348,7 @@ klang_tourism_19&20：
 
 新春庆典与游行怎能少得了舞龙呢！（摄影：NUR ADIBAH AHMAD IZAM/MEDIASELANGOR）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -4392,7 +4392,7 @@ klang_tourism_19&20：
 
 游客2024年12月14日在适耕庄的蝴蝶公园内欣赏各种花卉。（摄影MOHD KHAIRUL HELMY MOHD DIN/MEDIASELANGOR）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -4710,7 +4710,7 @@ klang_tourism_19&20：
 
 雪州旅游局将推出多达60项活动，重点推广州内的生态、农业、艺术和文化等多个领域的旅游。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fb1391f63cfe2853cf72cdc56720d2ed9.jpg&q=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
@@ -4772,9 +4772,9 @@ klang_tourism_19&20：
 
 雪州有许多宝藏景点等待大家挖掘。（雪州旅游局照片）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F3b9c4b9fcd1b708cd800f8160ee87ebb.jpg&q=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b9c4b9fcd1b708cd800f8160ee87ebb.jpg?w=800&ssl=1&quality=75" alt="【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建"></div><p align="center"><em>【RMK13】大臣：雪州与中央步伐一致 盼加速加厘岛港与西港扩建</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F9e9e4e2bd8ee20397dfc53c346dc6c9b.jpg&q=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div><p align="center"><em>鼓浪屿号停靠巴生港口 雪州旅游业迎新契机</em></p>
 
@@ -4810,7 +4810,7 @@ klang_tourism_19&20：
 
 雪州旅游展惊喜连连 民众游客争相探索隐藏景点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F87c5c26ab0795d1994069f4bedc426ac.jpg&q=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/87c5c26ab0795d1994069f4bedc426ac.jpg?w=800&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div>
 
 鼓浪屿号停靠巴生港口 雪州旅游业迎新契机
 
@@ -4980,7 +4980,7 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 
 可惜戏院在1984年大火后，只能成为村民们回忆的一部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa68d65880edf499c36cc59ece0e5ed7d.jpg&q=75" alt="黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰"></div><p align="center"><em>黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a68d65880edf499c36cc59ece0e5ed7d.jpg?w=800&ssl=1&quality=75" alt="黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰"></div><p align="center"><em>黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2F24a9d52b4cc9877247da9b5f4294ae49.jpg&q=75" alt="倪可敏：新村振兴四大方向 让年轻人回流创业安居乐业"></div><p align="center"><em>倪可敏：新村振兴四大方向 让年轻人回流创业安居乐业</em></p>
 

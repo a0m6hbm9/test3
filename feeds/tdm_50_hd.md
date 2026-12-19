@@ -352,6 +352,34 @@
 
 
 ---
+### 粵受冷空氣影響 廣州跌至最低5.6℃
+
+*2026-12-19 22:25｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc92c73f2c5fc5dd48bc6b166ea3f94f4.jpg&q=75"></div>
+
+(澳門電台消息) 廣東受強冷空氣影響，全省氣溫明顯下降，當地氣象部門表示，廣州下午錄得最低溫跌至 5.6℃，截至傍晚全省有 102個寒冷信號正生效。國鐵廣州局今日 (19日)有 20對高鐵列車停運。
+
+內地傳媒報道，北方強冷空氣今日起擴散影響廣東的中北部地區，全省氣溫持續下降，其中，清遠北部、韶關北部和河源北部市縣氣溫為 4℃至 7℃。氣象專家預計，今次強冷空氣對廣東的影響將持續至下週一 (21日)，氣溫將下降 7℃至 9℃，廣東中北部明日起將有大範圍 5℃以下低溫天氣，粵北部分市縣將有 0℃以下低溫、冰凍和霜凍。 (梁婉琦 李美琪)
+
+
+---
+### 西灣橋往氹“雙線入主橋” 通行量改善續優化
+
+*2026-12-19 22:01｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fffa8525614587774555c61a484e00766.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5d97c79104d1ee37ba9e32a74f4b7242.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb5dc105deb623ff12fdb0f0a970ba6c1.jpg&q=75"></div>
+
+(澳門電台消息) 西灣大橋旅遊塔引橋端逢工作日傍晚設置“雙線入主橋”臨時交通措施，治安警認為，措施實施後，澳門往氹仔方向車輛整體通行量明顯改善，將持續監察措施運作，優化行車動線規劃，並主動與相關交通部門協調跟進，檢視及完善疏導方案。
+
+措施於工作日傍晚約 6至 7時實施，旅遊塔往西灣大橋引橋臨時左車道毋需變道直入主橋，而右車道則與媽閣方向入口車道交替放行車輛，藉此提升通行效率。治安警稱，措施有效舒緩車流壓力，同時降低因交通擠塞導致交通事故的風險，並提醒駕駛者途經有關路段時，留意現場臨時交通標誌及遵守警員指揮，保持安全車距。 (譚偉浩 梁婉琦)
+
+
+---
 ### 至晚上9時逾68.4萬人次出入境
 
 *2026-12-19 21:21｜澳廣視 TDM（澳門廣播電視）*
@@ -885,37 +913,3 @@
 (澳門電台消息) 厄瓜多爾國家風險管理秘書處發布的報告稱，厄瓜多爾沿海馬納維省當地週五(18日) 發生強降雨引發洪水、泥石流、山泥傾瀉等災害，導致11人死亡。
 
 厄瓜多爾政府已派遣警察、消防人員和武裝部隊前往災區，轉移受災民眾、搶修道路橋樑、設立臨時避難所等。 報告稱，8月底至今厄瓜多爾降雨相關災害死亡人數增至74人。當局已在8月底宣布，受厄爾尼諾現象影響，全國進入紅色警報狀態。 (黃彩嬋 黃翠婷)
-
-
----
-### 德甲拜仁2:0擊敗不萊梅重回勝軌
-
-*2026-12-19 14:06｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0df1bd7f66f2922ffbcd645b86cf870e.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F099c4eb22ffbbe9b2d1d48fd066c5495.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F65dbd7422996870f2a6ce7e4f9c434a7.jpg&q=75"></div>
-
-(澳門電台消息) 德甲歇冬前最後一戰，拜仁慕尼黑主場 2:0擊敗雲達不萊梅，結束各項賽事兩連敗，賽後 14戰積 29分升上次席，落後踢少 1場的榜首多蒙特 1分。
-
-意甲，榜首拉素憑路維拿梅開二度，作客 6:2大勝費辛隆尼；國際米蘭作客 5:1擊敗萊切，巴里拿連入 2球。拉素 16戰未嘗敗仗，以 42分繼續在積分榜領放，國米落後 5分居次席。
-
-蘇格蘭桌球公開賽，中國球手吳宜澤、周躍龍和龐俊旭晉級 4強。吳宜澤將對主場球手、蘇格蘭名將希堅斯。 (何嘉敏 歐婉姍)
-
-
----
-### 琴澳青少年足球訓練基地招募首批球員
-
-*2026-12-19 13:56｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F624030dba2c96c015c667021e2ea0080.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8ea87a209c60f4d5c6b837c7e19f9e9b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F00cd144f9dfa723dfa5f6efaee01fac3.jpg&q=75"></div>
-
-(澳門電台消息) 琴澳青少年足球訓練基地擬定明年(2027年) 1月10日正式啟幕，首批球員報名及選拔工作即日起啟動，開放 14歲或以下的琴澳青少年球員登記，報名時間至明年1月15日。
-
-琴澳青少年足球訓練基地是橫琴粵澳深合區民生事務局自主建設的足球青訓項目。深合區民生事務局稱，招募對象為 2012年 1月 1日以後出生的橫琴戶籍球員、橫琴學籍球員、澳門籍球員，入選球員可接受免費常規專業訓練，包括每週2次訓練以及週末1場比賽。基地引入源自西班牙巴塞羅那的愛科諾教學方法，並配備西班牙常駐外教，從受訓球員中擇優推薦參加西班牙國際青少年賽事及西班牙俱樂部梯隊試訓。(郭錦冰 黃翠婷)

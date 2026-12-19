@@ -30,7 +30,7 @@
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/06/8eb77c98749473b21a75ad32ebac692f.jpg?w=1200&ssl=1&quality=75" alt="雪州住宿永续费提早达标 11个月创3000万收入"></div><p align="center"><em>雪州住宿永续费提早达标 11个月创3000万收入</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a68d65880edf499c36cc59ece0e5ed7d.jpg?w=1200&ssl=1&quality=75" alt="黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰"></div><p align="center"><em>黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa68d65880edf499c36cc59ece0e5ed7d.jpg&q=75" alt="黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰"></div><p align="center"><em>黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/9558ab17cdc41140c0bb5c9b8187caea.webp?w=1200&ssl=1&quality=75" alt="雪州加强跨机构协调 迅速解决公共设施维护问题"></div><p align="center"><em>雪州加强跨机构协调 迅速解决公共设施维护问题</em></p>
 
@@ -1128,7 +1128,7 @@ MTOS主席丹尼尔指出，3项优先事项分别是残障人士友善住房、
 
 *2026-12-19 06:00｜蔡琦淮*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a68d65880edf499c36cc59ece0e5ed7d.jpg?w=1200&ssl=1&quality=75" alt="黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰"></div><p align="center"><em>黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa68d65880edf499c36cc59ece0e5ed7d.jpg&q=75" alt="黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰"></div><p align="center"><em>黄瑞林促村委活跃社媒勤汇报 勿固步自封遭淘汰</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd2ddc987a5b5700792049f8b5427c46a.jpg&q=75"></div>
 

@@ -1,8 +1,24 @@
 ### Cambridge chancellor denies misconduct towards students after university investigation
 
-*2026-12-19 10:25*
+*2026-12-19 14:49*
 
 The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
+
+
+---
+### Romania accuses Russia of attacking three cargo ships in Nato country's waters
+
+*2026-12-19 14:42*
+
+Romania's President Nicușor Dan says the drones' flight paths show the attacks were launched from Russian-occupied Crimea.
+
+
+---
+### Glasgow carnival ride accident 'was like watching a car crash'
+
+*2026-12-19 12:59*
+
+A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.
 
 
 ---
@@ -14,27 +30,11 @@ The explorer's stepson tells the BBC that he expected any reunion to be "emotion
 
 
 ---
-### Married at First Sight UK cast members urge Ofcom to investigate show
-
-*2026-12-19 00:27*
-
-The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
-
-
----
-### Dune apologises for costume designer's comments after China premiere cancelled
+### Dune distributor apologises for costume designer's comments after China premiere cancelled
 
 *2026-12-19 12:37*
 
 Cinemas in several Chinese cities have also pulled advance screenings.
-
-
----
-### Sydney to host William's environmental Earthshot Prize in 2027
-
-*2026-12-19 13:01*
-
-The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
 
 
 ---
@@ -46,7 +46,7 @@ The presenter held back tears while paying tribute to her co-presenter Charlie S
 
 
 ---
-### The best albums and songs of 2026
+### Your ultimate guide to 2026's best albums and songs - plus the stories behind them
 
 *2026-12-19*
 
@@ -62,11 +62,11 @@ Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being fo
 
 
 ---
-### Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him
+### I make unsettling, spiky outfits out of the tools I used as a child labourer
 
-*2026-12-18 23:01*
+*2026-12-19 01:13*
 
-Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
+Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.
 
 
 ---
@@ -78,19 +78,43 @@ From alternating between families to going separate ways - couples tell us how t
 
 
 ---
-### I make unsettling, spiky outfits out of the tools I used as a child labourer
+### Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him
 
-*2026-12-19 01:13*
+*2026-12-18 23:01*
 
-Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.
+Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
 
 
 ---
-### Glasgow carnival ride horror 'was like a car crash'
+### Married at First Sight UK cast members urge Ofcom to investigate show
 
-*2026-12-19 12:59*
+*2026-12-19 00:27*
 
-A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.
+The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
+
+
+---
+### 'Viable' device was intended for local station, police say
+
+*2026-12-19 14:32*
+
+Police believe the device was intended to be delivered to the police station in Strabane and is "highly likely to be linked" to a series of previous recent incidents.
+
+
+---
+### Sydney to host William's environmental Earthshot Prize in 2027
+
+*2026-12-19 13:01*
+
+The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
+
+
+---
+### Nandy's business class flights to World Cup cost £25,000, BBC learns
+
+*2026-12-19 11:30*
+
+The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
 
 
 ---
@@ -107,30 +131,6 @@ Police said three adults died at the scene, with two more taken to hospital for 
 *2026-12-19 09:38*
 
 It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.
-
-
----
-### Nandy's business class flights to World Cup cost £25,000, BBC learns
-
-*2026-12-19 11:30*
-
-The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
-
-
----
-### Release of new Epstein files faces uncertain path even with new law, legal experts say
-
-*2026-12-19 03:33*
-
-The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
-
-
----
-### Church gave 'cult' priest licence to abuse, says victim
-
-*2026-12-19 08:24*
-
-Women who were part of the Nine O'Clock Service "cult" say Chris Brain could have been stopped sooner.
 
 
 ---
@@ -195,11 +195,3 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 *2026-12-19 13:30*
 
 American funeral home worker Adam Sevada says "anyone can be beaten on the day" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.
-
-
----
-### Door 'even more closed' on Endrick exit - Mourinho
-
-*2026-12-19 11:42*
-
-Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.

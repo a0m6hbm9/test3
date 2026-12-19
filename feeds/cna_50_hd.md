@@ -356,6 +356,40 @@
 
 
 ---
+### 今彩539第115306期　頭獎4注中獎
+
+*2026-12-19 22:03*
+
+今彩539第115306期 頭獎4注中獎
+
+（中央社台北19日電）今彩539第115306期開獎，中獎號碼11、28、39、35、20；派彩結果，頭獎4注中獎，每注獎金新台幣600萬元。
+
+3星彩中獎號碼807，壹獎87注中獎，每注獎金5000元。
+
+4星彩中獎號碼9721，壹獎13注中獎，每注獎金5萬元。
+
+實際中獎獎號及派彩內容，以台彩公司公布為準。1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台彩公司、今彩539、4星彩、3星彩
+
+
+---
 ### 中國倡議成立　世界人工智慧合作組織投入運作
 
 *2026-12-19 21:40｜廖文綺*
@@ -430,11 +464,11 @@
 ---
 ### 李四川延攬新北副市長 周榆修：落實地方聯合治理
 
-*2026-12-19 21:36｜更新：2026-12-19 21:46｜黃旭昇*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x2475_wmkn_42322886555259_202612190119000000.jpg&q=75" alt="新北市長當選人李四川19日公布未來市府小內閣名單，延攬台灣民眾黨秘書長周榆修（圖）出任副市長。（李四川辦公室提供）中央社記者黃旭昇傳真 115年12月19日"></div><p align="center"><em>新北市長當選人李四川19日公布未來市府小內閣名單，延攬台灣民眾黨秘書長周榆修（圖）出任副市長。（李四川辦公室提供）中央社記者黃旭昇傳真 115年12月19日</em></p>
+*2026-12-19 21:36｜更新：2026-12-19 22:25｜黃旭昇*
 
 （中央社記者 黃旭昇 新北19日電）新北市長當選人李四川今天公布小內閣名單，延攬台灣民眾黨秘書長周榆修擔任副市長。周榆修晚間表示，藍白兩黨落實地方聯合治理從新北開始；綠營議員則批評，新團隊換湯不換藥。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x2475_wmkn_42322886555259_202612190119000000.jpg&q=75" alt="新北市長當選人李四川19日公布未來市府小內閣名單，延攬台灣民眾黨秘書長周榆修（圖）出任副市長。（李四川辦公室提供）中央社記者黃旭昇傳真 115年12月19日"></div><p align="center"><em>新北市長當選人李四川19日公布未來市府小內閣名單，延攬台灣民眾黨秘書長周榆修（圖）出任副市長。（李四川辦公室提供）中央社記者黃旭昇傳真 115年12月19日</em></p>
 
 周榆修晚間透過媒體群組錄影表示，徵詢過程中，他曾與民眾黨主席黃國昌及李四川交換意見，感謝李四川肯定。未來將與新市府團隊研商，具體落實李四川的競選承諾，以及李四川所採納的黃國昌所提政見。
 
@@ -583,46 +617,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-
----
-### 分析：荷莫茲船隻遇襲　主因為無人機與飛彈而非觸雷
-
-*2026-12-19 20:51｜洪培英*
-
-（中央社倫敦19日綜合外電報導）根據航運業消息人士、專家及法新社分析，伊朗一再聲稱船隻在荷莫茲海峽觸及水雷，這樣的說法似乎缺乏事實根據；相關證據反而顯示，船隻是遭到無人機及飛彈攻擊。
-
-法新社報導，自2月28日中東戰爭爆發以來，伊朗一直試圖透過攻擊未依照德黑蘭核准航線航行的船隻，掌控對波斯灣能源運輸至關重要的荷莫茲海峽（Strait of Hormuz）。不過近幾個月來，伊朗經常宣稱船隻受損是水雷所致。
-
-法新社檢視了約200起攻擊事件的通報紀錄，但沒有任何一份提到船隻觸及水雷。
-
-海事安全專家表示，這些攻擊造成的損害也與水雷爆炸的情況不符。他們認為，德黑蘭聲稱海面下潛藏危險，可能是為了讓航運公司產生疑慮，擔憂在美國保護下改走其他航線通過海峽的安全性。
-
-自10月以來，隨著船隻開始改走沿著阿曼海岸的南部航線，海峽內的船舶交通量增加，攻擊事件也攀升至平均每天1起；先前的頻率約為每3天1起。
-
-法新社分析伊朗伊斯蘭革命衛隊（IRGC）的聲明發現，過去3個月來，革命衛隊超過40次將船舶受損事件歸咎於水雷，而非承認發動攻擊。
-
-然而，航運業消息人士及專家指出，船隻觸雷的情況根本沒有發生。
-
-國際獨立油輪船東協會（Intertanko）、勞合社市場協會（Lloyd's Market Association）及印度海員前進工會（FSUI）均向法新社表示，曾有船隻通報遭飛彈和無人機攻擊，但未提及水雷。（編譯： 洪培英 ）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美伊戰爭、伊朗伊斯蘭革命衛隊、荷莫茲海峽、無人機、飛彈、伊朗
 
 
 ---
@@ -961,6 +955,46 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：鄭麗君、立法院、檔案局、國家發展委員會檔案管理局
+
+
+---
+### 分析：荷莫茲船隻遇襲　主因為無人機與飛彈而非觸雷
+
+*2026-12-19 20:51｜洪培英*
+
+（中央社倫敦19日綜合外電報導）根據航運業消息人士、專家及法新社分析，伊朗一再聲稱船隻在荷莫茲海峽觸及水雷，這樣的說法似乎缺乏事實根據；相關證據反而顯示，船隻是遭到無人機及飛彈攻擊。
+
+法新社報導，自2月28日中東戰爭爆發以來，伊朗一直試圖透過攻擊未依照德黑蘭核准航線航行的船隻，掌控對波斯灣能源運輸至關重要的荷莫茲海峽（Strait of Hormuz）。不過近幾個月來，伊朗經常宣稱船隻受損是水雷所致。
+
+法新社檢視了約200起攻擊事件的通報紀錄，但沒有任何一份提到船隻觸及水雷。
+
+海事安全專家表示，這些攻擊造成的損害也與水雷爆炸的情況不符。他們認為，德黑蘭聲稱海面下潛藏危險，可能是為了讓航運公司產生疑慮，擔憂在美國保護下改走其他航線通過海峽的安全性。
+
+自10月以來，隨著船隻開始改走沿著阿曼海岸的南部航線，海峽內的船舶交通量增加，攻擊事件也攀升至平均每天1起；先前的頻率約為每3天1起。
+
+法新社分析伊朗伊斯蘭革命衛隊（IRGC）的聲明發現，過去3個月來，革命衛隊超過40次將船舶受損事件歸咎於水雷，而非承認發動攻擊。
+
+然而，航運業消息人士及專家指出，船隻觸雷的情況根本沒有發生。
+
+國際獨立油輪船東協會（Intertanko）、勞合社市場協會（Lloyd's Market Association）及印度海員前進工會（FSUI）均向法新社表示，曾有船隻通報遭飛彈和無人機攻擊，但未提及水雷。（編譯： 洪培英 ）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美伊戰爭、伊朗伊斯蘭革命衛隊、荷莫茲海峽、無人機、飛彈、伊朗
 
 
 ---
@@ -2081,33 +2115,3 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：竣邦-KY、越南、Ltd.
-
-
----
-### 東協財經／金居通過馬來西亞銅箔廠投資計畫　上限130億元
-
-*2026-12-18 20:25*
-
-掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
-
-（中央社台北18日電）銅箔廠金居今天表示，董事會決議通過馬來西亞銅箔廠投資計畫，預計投資金額約新台幣130億元內，投資日期為2027年第1季至2029年第4季。
-
-金居指出，因應全球人工智慧產業蓬勃發展、高速運算及高速傳輸相關應用產品對高階低粗糙度銅箔（HVLP）需求持續成長，將擴充生產規模、完善全球產能布局及提升國際市場競爭力，擬於馬來西亞吉打州居林工業區籌建銅箔廠。
-
-金居說明，資金來源為自有資金及外部籌資。1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：馬來西亞、金居

@@ -356,6 +356,40 @@
 
 
 ---
+### 今彩539第115306期　頭獎4注中獎
+
+*2026-12-19 22:03*
+
+今彩539第115306期 頭獎4注中獎
+
+（中央社台北19日電）今彩539第115306期開獎，中獎號碼11、28、39、35、20；派彩結果，頭獎4注中獎，每注獎金新台幣600萬元。
+
+3星彩中獎號碼807，壹獎87注中獎，每注獎金5000元。
+
+4星彩中獎號碼9721，壹獎13注中獎，每注獎金5萬元。
+
+實際中獎獎號及派彩內容，以台彩公司公布為準。1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台彩公司、今彩539、4星彩、3星彩
+
+
+---
 ### 中國倡議成立　世界人工智慧合作組織投入運作
 
 *2026-12-19 21:40｜廖文綺*
@@ -430,11 +464,11 @@
 ---
 ### 李四川延攬新北副市長 周榆修：落實地方聯合治理
 
-*2026-12-19 21:36｜更新：2026-12-19 21:46｜黃旭昇*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x2475_wmkn_42322886555259_202612190119000000.jpg&q=75" alt="新北市長當選人李四川19日公布未來市府小內閣名單，延攬台灣民眾黨秘書長周榆修（圖）出任副市長。（李四川辦公室提供）中央社記者黃旭昇傳真 115年12月19日"></div><p align="center"><em>新北市長當選人李四川19日公布未來市府小內閣名單，延攬台灣民眾黨秘書長周榆修（圖）出任副市長。（李四川辦公室提供）中央社記者黃旭昇傳真 115年12月19日</em></p>
+*2026-12-19 21:36｜更新：2026-12-19 22:25｜黃旭昇*
 
 （中央社記者 黃旭昇 新北19日電）新北市長當選人李四川今天公布小內閣名單，延攬台灣民眾黨秘書長周榆修擔任副市長。周榆修晚間表示，藍白兩黨落實地方聯合治理從新北開始；綠營議員則批評，新團隊換湯不換藥。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x2475_wmkn_42322886555259_202612190119000000.jpg&q=75" alt="新北市長當選人李四川19日公布未來市府小內閣名單，延攬台灣民眾黨秘書長周榆修（圖）出任副市長。（李四川辦公室提供）中央社記者黃旭昇傳真 115年12月19日"></div><p align="center"><em>新北市長當選人李四川19日公布未來市府小內閣名單，延攬台灣民眾黨秘書長周榆修（圖）出任副市長。（李四川辦公室提供）中央社記者黃旭昇傳真 115年12月19日</em></p>
 
 周榆修晚間透過媒體群組錄影表示，徵詢過程中，他曾與民眾黨主席黃國昌及李四川交換意見，感謝李四川肯定。未來將與新市府團隊研商，具體落實李四川的競選承諾，以及李四川所採納的黃國昌所提政見。
 
@@ -583,46 +617,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-
----
-### 分析：荷莫茲船隻遇襲　主因為無人機與飛彈而非觸雷
-
-*2026-12-19 20:51｜洪培英*
-
-（中央社倫敦19日綜合外電報導）根據航運業消息人士、專家及法新社分析，伊朗一再聲稱船隻在荷莫茲海峽觸及水雷，這樣的說法似乎缺乏事實根據；相關證據反而顯示，船隻是遭到無人機及飛彈攻擊。
-
-法新社報導，自2月28日中東戰爭爆發以來，伊朗一直試圖透過攻擊未依照德黑蘭核准航線航行的船隻，掌控對波斯灣能源運輸至關重要的荷莫茲海峽（Strait of Hormuz）。不過近幾個月來，伊朗經常宣稱船隻受損是水雷所致。
-
-法新社檢視了約200起攻擊事件的通報紀錄，但沒有任何一份提到船隻觸及水雷。
-
-海事安全專家表示，這些攻擊造成的損害也與水雷爆炸的情況不符。他們認為，德黑蘭聲稱海面下潛藏危險，可能是為了讓航運公司產生疑慮，擔憂在美國保護下改走其他航線通過海峽的安全性。
-
-自10月以來，隨著船隻開始改走沿著阿曼海岸的南部航線，海峽內的船舶交通量增加，攻擊事件也攀升至平均每天1起；先前的頻率約為每3天1起。
-
-法新社分析伊朗伊斯蘭革命衛隊（IRGC）的聲明發現，過去3個月來，革命衛隊超過40次將船舶受損事件歸咎於水雷，而非承認發動攻擊。
-
-然而，航運業消息人士及專家指出，船隻觸雷的情況根本沒有發生。
-
-國際獨立油輪船東協會（Intertanko）、勞合社市場協會（Lloyd's Market Association）及印度海員前進工會（FSUI）均向法新社表示，曾有船隻通報遭飛彈和無人機攻擊，但未提及水雷。（編譯： 洪培英 ）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美伊戰爭、伊朗伊斯蘭革命衛隊、荷莫茲海峽、無人機、飛彈、伊朗
 
 
 ---
@@ -961,6 +955,46 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：鄭麗君、立法院、檔案局、國家發展委員會檔案管理局
+
+
+---
+### 分析：荷莫茲船隻遇襲　主因為無人機與飛彈而非觸雷
+
+*2026-12-19 20:51｜洪培英*
+
+（中央社倫敦19日綜合外電報導）根據航運業消息人士、專家及法新社分析，伊朗一再聲稱船隻在荷莫茲海峽觸及水雷，這樣的說法似乎缺乏事實根據；相關證據反而顯示，船隻是遭到無人機及飛彈攻擊。
+
+法新社報導，自2月28日中東戰爭爆發以來，伊朗一直試圖透過攻擊未依照德黑蘭核准航線航行的船隻，掌控對波斯灣能源運輸至關重要的荷莫茲海峽（Strait of Hormuz）。不過近幾個月來，伊朗經常宣稱船隻受損是水雷所致。
+
+法新社檢視了約200起攻擊事件的通報紀錄，但沒有任何一份提到船隻觸及水雷。
+
+海事安全專家表示，這些攻擊造成的損害也與水雷爆炸的情況不符。他們認為，德黑蘭聲稱海面下潛藏危險，可能是為了讓航運公司產生疑慮，擔憂在美國保護下改走其他航線通過海峽的安全性。
+
+自10月以來，隨著船隻開始改走沿著阿曼海岸的南部航線，海峽內的船舶交通量增加，攻擊事件也攀升至平均每天1起；先前的頻率約為每3天1起。
+
+法新社分析伊朗伊斯蘭革命衛隊（IRGC）的聲明發現，過去3個月來，革命衛隊超過40次將船舶受損事件歸咎於水雷，而非承認發動攻擊。
+
+然而，航運業消息人士及專家指出，船隻觸雷的情況根本沒有發生。
+
+國際獨立油輪船東協會（Intertanko）、勞合社市場協會（Lloyd's Market Association）及印度海員前進工會（FSUI）均向法新社表示，曾有船隻通報遭飛彈和無人機攻擊，但未提及水雷。（編譯： 洪培英 ）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美伊戰爭、伊朗伊斯蘭革命衛隊、荷莫茲海峽、無人機、飛彈、伊朗
 
 
 ---
@@ -3023,50 +3057,6 @@ AI開發商近來與各大出版業者陸續達成一系列協議，Google今年
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-
----
-### 朝野爭普發現金　台大校長籲挹注長期人才培育
-
-*2026-12-19 14:03｜更新：2026-12-19 20:56｜陳至中*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000058.jpg&q=75" alt="朝野政黨熱議普發現金。台灣大學校長陳文章（圖）19日再度公開表示，各界應思考「是不是每年紅利都要一次用掉」，呼籲將部分經費挹注高等教育。中央社記者陳至中攝 115年12月19日"></div><p align="center"><em>朝野政黨熱議普發現金。台灣大學校長陳文章（圖）19日再度公開表示，各界應思考「是不是每年紅利都要一次用掉」，呼籲將部分經費挹注高等教育。中央社記者陳至中攝 115年12月19日</em></p>
-
-（中央社記者 陳至中 台北19日電）朝野政黨熱議普發現金，台灣大學校長陳文章今天再度表示，各界應思考「是不是每年紅利都要一次用掉」，呼籲將部分經費挹注高等教育，人才培育才是國家永續發展的關鍵。
-
-政府預計明年春節前普發現金新台幣1萬元，在野黨則爭取提高到2萬元。台灣大學今天召開校務會議，陳文章會後接受媒體聯訪時再次呼籲，在普發現金1萬、2萬元之間，應思考挹注部分經費於高等教育。
-
-陳文章表示，政府今年稅收不錯，但近來股市震盪，很多公司的市值也受到很大的波動，從長遠來看，應思考「是不是每年紅利都要一次用掉。」
-
-政府於114到116年度在「因應國際情勢強化經濟社會及民生國安韌性特別條例」編列200億元特別預算，用於強化高教人才培育。陳文章說，這項經費用於補充基礎設施、攬才、特色研究等，已經用得差不多。他估算後，希望政府額外再撥給教育部5年1000億元協助大學。
-
-陳文章表示，近年因應公務人員調薪，大學校聘人員必須自籌經費因應，導致各校的財務都面臨沉重壓力。台灣缺乏資源，最重要的資源就是人才，唯有持續投入人才培育，國家發展才能永續。
-
-另外，陳文章即將進入第2任校長任期，他希望成立智庫性質的高等研究院，連結諾貝爾獎得主、世界各國院士等，在漢學、金融科技、能源、永續、量子、半導體、AI（人工智慧）等領域，讓台大成為相關領域的重鎮。
-
-陳文章說，目前預算和地點都已有規劃，希望在他的第2個任期能推動，未來也希望邀請到國際重量級學者主持。不過，他幽默地說，研究院的名字還要「再想一下」，他原本想叫「亞洲高等研究院」，但教育部正在推動「台灣高等研究院」，兩者的性質雖然不一樣，但可能會混淆。
-
-媒體另問及清華大學校長高為元的續任爭議，陳文章說，清大學風自由，相信師生能夠找出妥適的作法。
-
-陳文章也提到，教育部已針對國立大學校長遴選及續任相關資訊揭露訂定規範，國內學者的問題不大，但如果是要延攬海外頂尖學者來擔任校長，遴選階段就要揭露是否有同時爭取其他工作等資訊，即便是以密件方式，也會有資訊外流的風險，恐影響人才來台的意願。（編輯：吳素柔）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：高等教育、普發現金、陳文章、清華大學、教育部、高為元、台灣大學、人工智慧
 
 
 ---

@@ -1,3 +1,23 @@
+### Despite parts delays, carnival will open as scheduled
+
+*2026-12-19 22:21*
+
+added by RTHK
+
+Despite parts delays, carnival will open as scheduled
+
+2026-12-19 HKT 22:21
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882168_1_20261219222123.jpg&q=75" alt="Carnival organisers say the rides will only be open for public use after all safety checks are completed and the required operating permits are obtained. File photo: RTHK"></div>
+
+Carnival organisers say the rides will only be open for public use after all safety checks are completed and the required operating permits are obtained. File photo: RTHK
+
+Organisers of the AIA Carnival said it will open at the Central harbourfront on Tuesday as scheduled, even though the amusement rides won't be ready. Shipping delays had pushed back the arrival of some ride components, and the Electrical and Mechanical Services Department announced on Friday that it would not be technically feasible to complete the approval work before the carnival's opening. In a statement, the organisers said extra technicians from around the world have been flown in to finish assembling and testing work, adding that they're working closely with the department. Organisers made it clear the rides will only be open for public use after all safety checks are completed and the required operating permits are obtained. They also said holders of tickets for the first three days of the carnival can get them automatically extended.
+
+Edited by Edmond Fong
+
+
+---
 ### Toll rises in Mediterranean migrant shipwreck
 
 *2026-12-19 21:31*
@@ -1961,23 +1981,3 @@ Noel Tai speaks to Hailey Yip
 The government will conduct a one-off emergency alert system (EAS) test in the vicinity of Lai Chi Chong in Sai Kung at 1pm on January 6. During the test, people in Lai Chi Chong, Sham Chung, Nam Shan Tung, Tai Mei Tuk and surrounding areas will receive a text message on their mobile phones, accompanied by a 10-second alarm and vibration. The EAS, launched in 2020, allows government departments to disseminate important real-time messages to mobile phone users during emergencies such as extreme weather events, major public safety incidents or large-scale public health emergencies. Noel Tai, assistant secretary of the Security Bureau, said the system was enhanced in February to support alerts on either a territory-wide or regional basis, covering one or more of Hong Kong’s 18 districts. She added that the administrative processing time needed to issue an alert had been shortened from an hour to about 15 minutes. Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. According to Tai, members of the Civil Aid Service, care teams and other relevant personnel have already begun contacting residents and villagers in the area to explain the test in advance, and notices have been posted nearby for potential hikers. “Many countries or places will conduct this type of test for the emergency alert system, or [an] equivalent type of system, and under these circumstances they will conduct it whether on an annual basis or on an irregular basis based on [necessity]," she said. "They will also clearly mention that it is for testing purposes only. So Hong Kong’s practice [for] the coming test is consistent with the practice [seen] worldwide.” Asked whether the test would be regularised, Tai said the government had been conducting ongoing internal tests on a regular basis and would review the results of the upcoming test. "If it is required and we consider there is a necessity, we will definitely consider holding this type of test at another location," she said. "The running of this test for this time is concerned many collaboration in between different departments and also it will cause some effect to the citizens as well." She added that feedback and materials collected from the test, including public response, would be used for future publicity.
 
 Edited by Tony Sabine
-
-
----
-### Maintain strategic stability in US-China ties: Xi
-
-*2026-12-16 12:57｜Tony Sabine*
-
-added by RTHK
-
-Maintain strategic stability in US-China ties: Xi
-
-2026-12-16 HKT 12:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881740_1_20261216124849.jpg&q=75" alt="President Xi Jinping and US President Donald Trump pose for photos as they arrive for a dinner at the conclusion of the G20 summit. Photo: Reuters"></div>
-
-President Xi Jinping and US President Donald Trump pose for photos as they arrive for a dinner at the conclusion of the G20 summit. Photo: Reuters
-
-President Xi Jinping said China and the United States should remain committed to their constructive relationship of strategic stability. "The two should respect each others' core interests and major concerns," Xinhua cited Xi as saying. Xi made the remarks at the dinner hosted by US President Donald Trump in Miami, which was held on Tuesday evening at the end of the G20 leaders' summit. Additionally, China and the United States agreed to "cooperate in the chip sector to achieve mutual benefit and win-win outcomes," Xinhua said after talks between Xi and Trump. Trump added that the US was willing to export more chips to China. In his meeting with Trump, Xi also discussed Japan and the Korean peninsula. Trump also called Xi a "great leader" as he addressed his G20 guest, according to state media. (Xinhua/agencies)
-
-Edited by Altis Wong

@@ -1,3 +1,11 @@
+### https://youtube.com/shorts/2UQhiWJqKMQ?si=aOhA7s1Nblhx0QIj
+
+*2026-12-19 14:13｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/2UQhiWJqKMQ?si=aOhA7s1Nblhx0QIj
+
+
+---
 ### https://youtu.be/kGeP-DzD4gM?si=u9wqXpcdhSBHxKWL
 
 *2026-12-19 14:01｜Cofacts 真的假的（社群查核資料）*
@@ -1329,11 +1337,3 @@ https://vt.tiktok.com/ZSGCwWNpJ/
 設定完成後您可以隨時在進行更改密碼
 
 設定生效後你可在網銀內查看每期還款金額、剩餘金額以及期數等
-
-
----
-### https://youtube.com/shorts/WSMtFNLq30o?si=GibCmC83TGpajdJb
-
-*2026-12-18 13:03｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/WSMtFNLq30o?si=GibCmC83TGpajdJb

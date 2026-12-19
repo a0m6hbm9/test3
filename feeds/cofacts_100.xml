@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-19T14:01:03.016000+00:00</updated>
+  <updated>2026-12-19T14:13:56.929000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/12xpctw4stea0</id>
+    <title>https://youtube.com/shorts/2UQhiWJqKMQ?si=aOhA7s1Nblhx0QIj</title>
+    <updated>2026-12-19T14:13:56.929000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtube.com/shorts/2UQhiWJqKMQ?si=aOhA7s1Nblhx0QIj
+</p>]]></content>
+    <link href="https://cofacts.tw/article/12xpctw4stea0"/>
+    <summary>https://youtube.com/shorts/2UQhiWJqKMQ?si=aOhA7s1Nblhx0QIj</summary>
+    <published>2026-12-19T14:13:56.929000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/shiwjv3m08li</id>
     <title>https://youtu.be/kGeP-DzD4gM?si=u9wqXpcdhSBHxKWL</title>
@@ -1741,18 +1754,5 @@
     <link href="https://cofacts.tw/article/q9d5eoq0b9by"/>
     <summary>所有審核通過後</summary>
     <published>2026-12-18T13:26:26.155000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/5rolwgosfesx</id>
-    <title>https://youtube.com/shorts/WSMtFNLq30o?si=GibCmC83TGpajdJb</title>
-    <updated>2026-12-18T13:03:26.624000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtube.com/shorts/WSMtFNLq30o?si=GibCmC83TGpajdJb
-</p>]]></content>
-    <link href="https://cofacts.tw/article/5rolwgosfesx"/>
-    <summary>https://youtube.com/shorts/WSMtFNLq30o?si=GibCmC83TGpajdJb</summary>
-    <published>2026-12-18T13:03:26.624000+00:00</published>
   </entry>
 </feed>

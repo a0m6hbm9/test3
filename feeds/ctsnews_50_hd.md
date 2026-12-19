@@ -20,11 +20,11 @@
 
 國內的分裂一時難以彌合，以色列新政府希望與納坦雅胡和極右派切割，還要改善國外的觀感，但以色列軍隊仍持續空襲加薩，造成平民嚴重傷亡，恐怕難以讓國際社會信服。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112740.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112740.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113099649.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611113099649.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113836.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113836.jpg&q=75"></div>
 
 標籤：抗議、軍隊、以色列、空襲、加薩、納坦雅胡
 
@@ -102,7 +102,7 @@ FRANCE24記者說：「它們起初用於偵察但也可用於攻擊，只要把
 
 哥倫比亞武裝組織，還利用社群媒體，尤其是年輕人愛用的TikTok，製作影片以吸引年輕人加入。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612123111220.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612123111220.jpg&q=1"></div>
 
 標籤：哥倫比亞、攻擊、無人機、打開世界之門
 
@@ -154,11 +154,11 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 聘僱前靠口碑人氣，聘僱後靠盯監視器，雖然到府保母讓家長少了接送的奔波，也擔心衍生其他風波。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113812.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113812.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113810.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113810.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113811.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113811.jpg&q=75"></div>
 
 標籤：保母、家長、管控、擔憂
 
@@ -192,15 +192,15 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 全台急凍！明晚鋒面通過+冷氣團報到 氣象署曝「10度以下低溫」地區
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113810.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113810.jpg&q=1"></div>
 
 義大世界高空驚魂！「極限挑戰」突停 12遊客受困
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113811.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113811.jpg&q=75"></div>
 
 「吊機.落葉飄」吸睛 無人機嘉年華玩家「秀實力」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113804.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113804.jpg&q=1"></div>
 
 台中街角藏粉紅花瀑！ 洋紅風鈴木怒放掀搶拍
 
@@ -228,11 +228,11 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 無人機用途廣泛大家齊聚嘉年華，玩家炫技瑕不掩瑜，也讓參與民眾印象深刻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113810.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113810.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113804.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113804.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113802.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113802.jpg&q=1"></div>
 
 標籤：玩家、嘉年華、無人機、炫技
 
@@ -258,9 +258,9 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 沒想到狀況又再度上演，好在都無人受傷，義大園方還是得重新審視設備，避免類似事件一再發生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113804.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113804.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113802.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113802.jpg&q=1"></div>
 
 標籤：世界、高空、義大、驚魂
 
@@ -286,11 +286,11 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 浪漫花景吸引大批人潮，里長提醒民眾，拍照時注意音量，別伸手觸碰攀折花朵，同時要注意別站在車道擋住車輛通行，開心拍照之餘更要注意安全。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/e4/76/59/07/e47659079bb5776c82b906b2b17a9e7a.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe4%2F76%2F59%2F07%2Fe47659079bb5776c82b906b2b17a9e7a.webp&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611023096551.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611023096551.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/42/9a/67/56429a67a469d5c515ef49c59bf068b6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2F42%2F9a%2F67%2F56429a67a469d5c515ef49c59bf068b6.webp&q=1"></div>
 
 標籤：景點、台中、民眾、庭院、打卡、洋紅風鈴木
 
@@ -324,11 +324,11 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 三名新首長分別來自藍綠白背景，北市府也喊話不分黨派唯才是用。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113750.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113750.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612153112060.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612153112060.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111504.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111504.jpg&q=75"></div>
 
 標籤：名單、姚淑文、蔣萬安、公布、小內閣
 
@@ -354,11 +354,11 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 今年因為暖冬影響，落羽松轉黃的速度也慢了下來，儘管即將進入12月下旬，氣溫還是相當溫暖，如果想要欣賞，更具有秋冬氛圍的橘紅落羽松，可能還要再等等。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113795.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113795.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113794.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113794.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113791.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113791.jpg&q=75"></div>
 
 標籤：生態、溼地、大溪、落羽松、仙境
 
@@ -386,9 +386,9 @@ YouBike電輔車「置物籃載童」 最高可罰600元
 
 其實YouBike前方置物籃，並沒有明確標示承重量，不過一般自行車置物籃的承重大約5公斤，YouBike提供民眾短程交通選擇，但方便不代表可以忽略安全，更不能拿孩子的生命冒險。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113815.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113815.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113816.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113816.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113814.jpg&q=75"></div>
 
@@ -418,11 +418,11 @@ YouBike電輔車「置物籃載童」 最高可罰600元
 
 基隆市議員(民)施偉政VS.小包商說：「拯救弱勢勞工。」工程進度一再延宕，連帶影響下游廠商生計，眼看年關將近，小包商只盼辛苦錢能盡快追回。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113801.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113801.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113795.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113795.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113791.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113791.jpg&q=75"></div>
 
 標籤：控訴、停擺、工程、承包商、生命典藏館
 
@@ -446,9 +446,9 @@ YouBike電輔車「置物籃載童」 最高可罰600元
 
 這位保母目前已經被媽媽解聘，社會局說，保母雖然過去沒有違規紀錄，但這次接下照護工作，沒有跟雇主簽約也沒有回報給居托中心，後續將開立限期改善處分。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611123100182.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611123100182.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610113088543.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610113088543.jpg&q=75"></div>
 
 標籤：保母、社會局、女嬰、解聘、搖晃
 
@@ -562,7 +562,7 @@ YouBike電輔車「置物籃載童」 最高可罰600元
 
 陳亞蘭（右3）揪《女俠俱樂部》五星學徒陪260位長者歡喜大圍爐，左起莊凱勛、白雲、郭子乾、王彩樺、Dora謝雨芝。（圖片提供：尊鵬國際股份有限公司）
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/96/a2/e7/56/96a2e7561de47ab0a20c91cf0c6dd636.webp" alt="陳亞蘭（右3）揪《女俠俱樂部》五星學徒陪260位長者歡喜大圍爐，左起莊凱勛、白雲、郭子乾、王彩樺、Dora謝雨芝。（圖片提供：尊鵬國際股份有限公司）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F96%2Fa2%2Fe7%2F56%2F96a2e7561de47ab0a20c91cf0c6dd636.webp&q=75" alt="陳亞蘭（右3）揪《女俠俱樂部》五星學徒陪260位長者歡喜大圍爐，左起莊凱勛、白雲、郭子乾、王彩樺、Dora謝雨芝。（圖片提供：尊鵬國際股份有限公司）"></div>
 
 其中，曾是歌仔戲野台花旦的來春阿嬤，讓陳亞蘭至今難忘。兩人透過公益節目《笑臉攏底家》結識，當陳亞蘭唱起〈身騎白馬〉，阿嬤隨即接唱，熟悉的唱腔與身段，讓她彷彿又回到當年站上戲台的時光。後來陳亞蘭邀請阿嬤參加公益辦桌，沒想到約兩個月後，阿嬤便離開人世，那次一起看戲、對唱的畫面，也成了珍貴回憶。另一位她曾親自登門探訪、邀來辦桌的陳奶奶，則因疫情打亂隔年相聚的約定，之後在疫情期間離世，再也沒能赴約。一次次來不及再見的遺憾，也讓陳亞蘭更堅持，要把握還能相聚的時候，好好陪伴長輩。
 
@@ -578,7 +578,7 @@ YouBike電輔車「置物籃載童」 最高可罰600元
 
 《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb2%2F7b%2F26%2F7c%2Fb27b267ca969b8e956c38421635766dc.webp&q=1" alt="《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb2%2F7b%2F26%2F7c%2Fb27b267ca969b8e956c38421635766dc.webp&q=75" alt="《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司"></div>
 
 陳亞蘭今受訪透露，母親今年已 88 歲，卻仍以為自己 82 或 85 歲，有時才隔幾分鐘，就又問她：「妳什麼時候回來的？」但只要提起歌仔戲，媽媽就特別開心，當年演過的唱詞至今仍能朗朗上口。王彩樺也感動分享，阿月阿姨會拿出以前的照片，介紹自己演過哪些角色，「她的活力跟動力都是來自歌仔戲，看得出來亞蘭姐的熱情是傳承自媽媽。」陳亞蘭表示，母親因視力不佳、擔心跌倒，生活已無法自理，目前由家人及外籍看護共同照顧，幸好有哥哥、嫂嫂與孫子陪伴。她也分享家中運用長照系統的到府看診、體能訓練及喘息服務等照顧資源，讓長輩獲得協助，也讓照顧者有機會休息，直言：「真的很幸運。」
 
@@ -590,11 +590,11 @@ YouBike電輔車「置物籃載童」 最高可罰600元
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F47%2F84%2Ffd%2Fc0%2F4784fdc0b83e71414e6fcb431eb2d398.webp&q=75" alt="《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f5/f6/00/a1/f5f600a14c14519dd8b872e2505e1fb4.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff5%2Ff6%2F00%2Fa1%2Ff5f600a14c14519dd8b872e2505e1fb4.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/14/9f/94/92/149f94920c8c25a0ab2423e96b3d7638.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F14%2F9f%2F94%2F92%2F149f94920c8c25a0ab2423e96b3d7638.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F9a%2F40%2Fb8%2Fc69a40b8042150c3c89fb35699c5f6a3.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F9a%2F40%2Fb8%2Fc69a40b8042150c3c89fb35699c5f6a3.webp&q=75"></div>
 
 標籤：王彩樺、白雲、郭子乾、陳亞蘭、莊凱勛、女俠俱樂部、謝雨芝
 
@@ -614,7 +614,7 @@ YouBike電輔車「置物籃載童」 最高可罰600元
 
 不過農業局也提醒民眾不要自行捕捉，如果發現綠鬣蜥，可以撥打1999專線通報，會有專業團隊前往現場。其實過去綠鬣蜥大多出現在農田一帶，如今連高雄市區都能看到牠們的身影，甚至出現在人來人往的人行道旁，出沒範圍越來越廣，也讓外來種入侵的防治問題，再度受到關注。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612103110661.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612103110661.jpg&q=1"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611123100197.jpg"></div>
 
@@ -660,7 +660,7 @@ CNA特派記者說：「我也想特別指出，明年對中國是重要的政�
 
 分析師預期中國出口動能，到了2027年就會面臨降溫考驗，也別忘了貿易順差擴大，更容易引爆貿易摩擦，一旦美國或歐洲真硬起來圍堵，將是大打擊。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113817.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113817.jpg&q=75"></div>
 
 標籤：經濟、中國、打開世界之門
 
@@ -690,7 +690,7 @@ CNA特派記者說：「我也想特別指出，明年對中國是重要的政�
 
 新團隊即將走馬上任，未來4年府會生態，帶來什麼新氣象？外界高度關注。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111485.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111485.jpg&q=1"></div>
 
 標籤：周榆修、李四川、副市長、小內閣、藍白合
 
@@ -742,11 +742,11 @@ CNA特派記者說：「我也想特別指出，明年對中國是重要的政�
 
 今年三月才開心，去了趟中國的提摩西夏勒梅，沒想到短短9個月過去，甜茶還是那杯甜茶，中國影迷如今卻可能喝不到了。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9f/14/03/65/9f140365d7aca445234b4419b61730de.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9f%2F14%2F03%2F65%2F9f140365d7aca445234b4419b61730de.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/57/19/07/085719077f889a1b60efc2ed47606ff1.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F57%2F19%2F07%2F085719077f889a1b60efc2ed47606ff1.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/d5/53/c7/79/d553c7795644077a6aa8bbb272bb704d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd5%2F53%2Fc7%2F79%2Fd553c7795644077a6aa8bbb272bb704d.webp&q=75"></div>
 
 標籤：沙丘、電影、中國、暫停、試映
 
@@ -776,9 +776,9 @@ CNA特派記者說：「我也想特別指出，明年對中國是重要的政�
 
 為了防堵亂象，明年雪管處也將加派人力，在登山口山屋及營地加強查核，畢竟山屋名額有限，別為了賞櫻，占著床位卻不登山，犧牲其他山友的登山權益。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113817.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113817.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113816.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113816.jpg&q=75"></div>
 
 標籤：違規、處分、武陵、櫻花季
 
@@ -814,7 +814,7 @@ CNA特派記者說：「我也想特別指出，明年對中國是重要的政�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113791.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113792.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113792.jpg&q=75"></div>
 
 標籤：公益、國票證券
 
@@ -840,11 +840,11 @@ CNA特派記者說：「我也想特別指出，明年對中國是重要的政�
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113604.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113836.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113603.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113832.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113601.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113817.jpg&q=75"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -886,11 +886,11 @@ MLB封館後首次談判 「薪資上限」未達成共識
 
 大谷場上貢獻估值逾24億台幣 新人卡拍出2383萬
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611193102962.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102962.jpg&q=75"></div>
 
 MLB封館？ 新勞資協議持續卡關 主席現身說法
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094334.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094334.jpg&q=75"></div>
 
 隊史首冠聽牌！ 單局灌8分 釀酒人10：1勝光芒
 
@@ -902,23 +902,23 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113619.jpg&q=75"></div>
 
@@ -1002,13 +1002,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 台灣之光！大墩國中舞蹈啦啦隊 熱血奪冠｜華視新聞雜誌
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/be/6a/22/c6/be6a22c6595e8a99e68790c061a55ca6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
 
 深耕在地母語教育 翁章梁：要讓孩子們聽懂台語俗諺
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098709.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098708.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098708.jpg&q=75"></div>
 
 標籤：配音、教育、文化、華視新聞雜誌、台語、影片、水電、訊息
 
@@ -1028,7 +1028,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113619.jpg&q=75"></div>
 
@@ -1066,9 +1066,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113814.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113813.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113813.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113812.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113812.jpg&q=75"></div>
 
 標籤：美國、名單、封殺、輝達
 
@@ -1142,8 +1142,8 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113734.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113734.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113731.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113731.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

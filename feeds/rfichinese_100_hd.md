@@ -1,14 +1,44 @@
+### 美国参议院将调查特朗普如何将美国拖入伊朗战争
+
+*2026-12-19 15:08｜左依*
+
+美国参议院外交关系委员会主席周五（12月18日）向路透社表示，他计划就总统特朗普如何将美国拖入对伊朗战争展开调查。
+
+发表时间： 19/12/2026 - 16:08
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/7b3f0fa4-f93b-11f1-89f9-216aed18483f/w:1024/p:16x9/2026-12-15T232859Z-1483467581-RC2G8PA5VGUL-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="G20东道主特朗普举行了新闻发布会，为峰会画上句号。"></div><p align="center"><em>G20东道主特朗普举行了新闻发布会，为峰会画上句号。</em></p>
+
+G20东道主特朗普举行了新闻发布会，为峰会画上句号。 REUTERS - Yves Herman
+
+民主党参议员克里斯·孔斯（Chris Coons）刚刚获得任命，将在连任特拉华州参议员后出任参议院外交关系委员会主席。他表示，与他交谈过的所有家庭都提到了汽油和食品价格上涨的问题，并将其归咎于战争以及特朗普政府实施的关税政策。
+
+民主党在11月的中期选举中取得压倒性胜利，在参众两院均赢得较大多数席位。选民对共和党予以惩罚，部分原因是对伊朗战争推高了通胀。因此，民主党将从1月3日起主持国会两院的各个委员会，掌握听证会、调查以及提交表决的立法议案的主导权。
+
+谈及外交关系委员会的初步工作计划时，孔斯表示，他预计将就伊朗战争的起因举行听证会。他认为，这场冲突体现了特朗普政府未能与美国长期盟友有效合作的问题。
+
+“我们的北约盟友和海湾地区伙伴，怎么可能在一场彻底改变海湾战略格局的战争爆发前，既没有得到任何征询，也没有收到任何通知？这场战争造成的影响如此之大，以至于数百万美国人不断为此抱怨。”他质问道。“他怎么会犯下如此严重的错误？我认为，这完全是一个值得调查的问题。究竟是谁参与向他提供建议？我们又该如何摆脱当前的困境？”这位特拉华州参议员表示。
+
+不过，孔斯淡化了立即启动调查或弹劾程序的讨论。他承认，一些议员对弹劾国防部长皮特·赫格塞思（Pete Hegseth）等提议表现得“十分积极”，但他表示：“我希望事情不至于走到那一步。”
+
+尽管特朗普仍然可以签署或否决送交其审议的法案，但民主党已承诺采取比过去两年共和党议员更强硬的方式制衡特朗普。其中包括利用国会对政府支出的控制权，影响特朗普在伊朗问题上的决策，并纠正民主党认为特朗普在乌克兰抵抗俄罗斯入侵之际对其支持不足的问题。
+
+標籤：美国、政治
+
+
+---
 ### 万斯成保守派大会焦点，酝酿竞选总统
 
-*2026-12-19 14:17｜左依*
+*2026-12-19 14:17｜更新：2026-12-19 15:07｜左依*
 
-美联社报导，美国副总统万斯将于周六（12月19日）在保守派组织“美国转折点”（Turning Point USA）的年度大会上发表讲话。这是他近期密集公开露面的最新一次。在这些活动中，万斯似乎正提前展示自己如果参加总统选举，将向选民传递怎样的政治主张。自共和党在11月中期选举中遭遇惨败以来，万斯一直呼吁共和党调整路线，回应美国民众对经济问题的担忧，同时努力表明自己仍与总统特朗普保持一致。
+美联社报导，美国副总统万斯将于周六（12月19日）在保守派组织“美国转折点”（Turning Point USA）的年度大会上发表讲话。这是他近期密集公开露面的最新一次。在这些活动中，万斯似乎正提前为总统选举造势。金融时报则称，万斯的解决方案是迎合帮助特朗普上台的经济民粹主义，而选民们认为总统已经背离了这种民粹主义。该媒体观察到，近几周来，万斯继续与伊朗冲突保持距离，并抨击那些希望冲突持续下去的“新保守主义者”。他还警告美国企业界，应与工人分享利润，以消除不平等现象。
 
-发表时间： 19/12/2026 - 15:17
+发表时间： 19/12/2026 - 15:17 更改时间： 19/12/2026 - 16:07
 
 <div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/22b187d4-e1dc-11f1-9b2c-29048b396e03/w:1024/p:16x9/AP2-Mark-Schiefelbein-1.jpg?w=1200&ssl=1&quality=75" alt="2026年11月11日星期三，在弗吉尼亚州阿灵顿的阿灵顿国家公墓，唐纳德·特朗普总统与副总统J.D.万斯出席了在无名战士墓举行的全国退伍军人日纪念仪式。（美联社照片/马克·希菲尔拜因）"></div><p align="center"><em>2026年11月11日星期三，在弗吉尼亚州阿灵顿的阿灵顿国家公墓，唐纳德·特朗普总统与副总统J.D.万斯出席了在无名战士墓举行的全国退伍军人日纪念仪式。（美联社照片/马克·希菲尔拜因）</em></p>
 
 2026年11月11日星期三，在弗吉尼亚州阿灵顿的阿灵顿国家公墓，唐纳德·特朗普总统与副总统J.D.万斯出席了在无名战士墓举行的全国退伍军人日纪念仪式。（美联社照片/马克·希菲尔拜因） © AP Photo/Mark Schiefelbein - Mark Schiefelbein
+
+自共和党在11月中期选举中遭遇惨败以来，万斯一直呼吁共和党调整路线，回应美国民众对经济问题的担忧，同时努力表明自己仍与总统特朗普保持一致。
 
 万斯表示，将于明年决定是否竞选总统。近期，他先后在阿拉巴马州一所基督教大学、迈阿密的一场企业高管活动上发表演讲，还通过《华尔街日报》的署名文章和专访，以及福克斯新闻频道的黄金时段专访，阐述自己的政治主张。
 
@@ -21,6 +51,10 @@
 有分析认为，万斯在“美国转折点”大会上的讲话中，需要回应伊朗战争问题，以及其他几个对该组织以年轻人为主的支持群体尤为重要的议题，特别是高昂的生活成本如何让刚步入社会的年轻人难以站稳脚跟。中期选举结果凸显了选民对特朗普政府的不满程度。此后，一些共和党人开始看到新的政治机会，不再认为万斯是毫无争议的总统候选人提名领跑者。
 
 不过，曾参与鲁比奥2016年总统竞选活动的共和党顾问亚历克斯·科南特认为，万斯仍然是明显领先的潜在候选人。只要他愿意参选，2028年共和党总统候选人提名很可能就是他的。科南特说：“从他过去几周的种种举动来看，他似乎确实越来越倾向于参选。”
+
+而至于鲁比奥，金融时报称，作为美国最高外交官，鲁比奥公开与特朗普政府试图结束伊朗和乌克兰战争的努力保持距离，尽管他坚称自己仍在幕后深度参与其中。虽然他忠于特朗普，但他通常不会公开支持总统在格陵兰岛、俄罗斯和西方盟友问题上的挑衅性言论。
+
+特朗普周四则表示：“如果他们俩参选，那就太好了，”他补充道：“坦白说，我认为这个组合无人能敌。”
 
 標籤：美国、政治
 
@@ -88,7 +122,7 @@
 
 发表时间： 19/12/2026 - 10:39
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3d1bab5e-ef65-11f1-a851-7347ce762d59/w:1024/p:16x9/2026-12-03T173906Z-1813827766-RC2H0PA2KOTY-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg?w=1200&ssl=1&quality=75" alt="2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。"></div><p align="center"><em>2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3d1bab5e-ef65-11f1-a851-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T173906Z-1813827766-RC2H0PA2KOTY-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg&q=75" alt="2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。"></div><p align="center"><em>2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。</em></p>
 
 2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。 © Nathan Howard, Reuters
 
@@ -173,32 +207,6 @@
 里尔、卡昂、图卢兹等多个城市也实施了禁止在市中心举行游行的措施。在雷恩，当地省政府禁止在市中心举行任何集会，并禁止夜间聚众。在里昂，省政府禁止当天5时至22时在市内部分地区举行任何集会。在巴黎大区的公共交通方面，周六将有约20座地铁站和大区快铁（RER）车站全天或部分时段关闭，其中包括位于巴黎市中心的沙特莱站。
 
 標籤：法国、政治
-
-
----
-### 病猪肉事件后续：四部门约谈哈尔滨有关负责人，大面积删稿引发民众不满
-
-*2026-12-19 09:18*
-
-周六（12月19日），中国有关部门就哈尔滨市涉嫌非法屠宰和销售病猪肉事件约谈当地政府负责人，并要求展开调查。这起事件再次引发中国民众对食品安全的担忧。
-
-发表时间： 19/12/2026 - 10:18
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1e0b5f64-fb8d-11f1-87eb-dda51d11c6f2/w:1024/p:16x9/AP19138369123392.jpg?w=1200&ssl=1&quality=75" alt="In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen"></div><p align="center"><em>In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen</em></p>
-
-在这张拍摄于2019年5月8日的照片中，猪群待在中国北方河北省庞各庄村一家养猪场的圈舍内。由于中国在庞大的生猪养殖群体中努力扑灭非洲猪瘟，导致猪肉价格飙升了多达40%，这让全球各地的猪肉爱好者感到苦不堪言，也给全球肉类市场带来了巨大冲击。（美联社照片/Mark Schiefelbein） AP - Mark Schiefelbein
-
-中国国家市场监督管理总局周六表示，该部门会同国务院食品安全委员会办公室、公安部和农业农村部，要求哈尔滨市及时回应社会关切，依法严惩相关责任人。
-
-这起事件最初由《澎湃新闻》的调查报道披露，据悉，澎湃新闻“影子调查队”记者经过三个多月暗访，于2026年12月11日发布报道《追踪濒死病猪宰销产业链》以及视频。报道揭露黑龙江省哈尔滨市的猪贩子低价采购濒死病猪，通过佩戴假耳标将其冒充检疫合格生猪，然后运往当地两家生猪定点屠宰企业，再将部分猪肉销往吉林省、山东省。据悉，有些猪通体发红，有的长满斑疹，有的猪腹部长有巨大肉瘤。12月12日，哈尔滨、山东临沂等地政府发布情况通报。12月17日，国务院食安办对此事件挂牌督办。
-
-该报道原文现已被删除，但其中提到，涉事猪肉总重量至少达917.4吨，目前也尚未公布这些猪肉的具体流向，公众担忧是否流入学校食堂。此外，新华社发布的《“四问“濒死病猪宰销”事件》也遭删除，这篇文章特别追问：“监管为何总在媒体曝光后连夜行动 ？”，以及“早就有人曝光，为什么没有查出问题？” 事实上，调查新闻在中国越来越严格的审查体系中日渐式微，这次官方删稿的行为也引发了公众的不满，有人因此写文章称：哈尔滨“猪”事件，结局不该是媒体的稿子打不开。文章提到：“早在几年前就已经有人曝光了病死猪在此次事件中的某个食品厂内发生过，当地的官方也回应去调查，但悲哀的是，几年前的曝光无疾而终，调查也至今没有结果。可以预见的是，此次哈尔滨事件如果最终的落脚点也是如此，社会信誉的毁害将是巨大的，因为人们不会再选择相信公平公正。”
-
-中国官方媒体《人民日报》周四发表评论指出，食品安全监管漏洞会侵蚀公众信任。评论称：“食品安全是民生工程、民心工程，更是底线工程，容不得半点侥幸与松懈。”周六，关于此次约谈的话题登上中国社交媒体平台微博热搜榜第四位，阅读量超过1400万次。
-
-中国国内食品安全问题频发。2013年底，媒体曾曝光湖南、广西、广东、河南等11个省区的病死猪肉供应链，系列案件被公安部作为2014年打击食品犯罪深化年一号案件挂牌督办。今年8月，河北省曝光部分收购商在装车外运前给大白菜蘸取甲醛溶液以延长保鲜期的食品安全事件。
-
-標籤：中国、社会
 
 
 ---
@@ -326,6 +334,32 @@
 
 
 ---
+### 病猪肉事件后续：四部门约谈哈尔滨有关负责人，大面积删稿引发民众不满
+
+*2026-12-19 09:18*
+
+周六（12月19日），中国有关部门就哈尔滨市涉嫌非法屠宰和销售病猪肉事件约谈当地政府负责人，并要求展开调查。这起事件再次引发中国民众对食品安全的担忧。
+
+发表时间： 19/12/2026 - 10:18
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1e0b5f64-fb8d-11f1-87eb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP19138369123392.jpg&q=75" alt="In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen"></div><p align="center"><em>In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen</em></p>
+
+在这张拍摄于2019年5月8日的照片中，猪群待在中国北方河北省庞各庄村一家养猪场的圈舍内。由于中国在庞大的生猪养殖群体中努力扑灭非洲猪瘟，导致猪肉价格飙升了多达40%，这让全球各地的猪肉爱好者感到苦不堪言，也给全球肉类市场带来了巨大冲击。（美联社照片/Mark Schiefelbein） AP - Mark Schiefelbein
+
+中国国家市场监督管理总局周六表示，该部门会同国务院食品安全委员会办公室、公安部和农业农村部，要求哈尔滨市及时回应社会关切，依法严惩相关责任人。
+
+这起事件最初由《澎湃新闻》的调查报道披露，据悉，澎湃新闻“影子调查队”记者经过三个多月暗访，于2026年12月11日发布报道《追踪濒死病猪宰销产业链》以及视频。报道揭露黑龙江省哈尔滨市的猪贩子低价采购濒死病猪，通过佩戴假耳标将其冒充检疫合格生猪，然后运往当地两家生猪定点屠宰企业，再将部分猪肉销往吉林省、山东省。据悉，有些猪通体发红，有的长满斑疹，有的猪腹部长有巨大肉瘤。12月12日，哈尔滨、山东临沂等地政府发布情况通报。12月17日，国务院食安办对此事件挂牌督办。
+
+该报道原文现已被删除，但其中提到，涉事猪肉总重量至少达917.4吨，目前也尚未公布这些猪肉的具体流向，公众担忧是否流入学校食堂。此外，新华社发布的《“四问“濒死病猪宰销”事件》也遭删除，这篇文章特别追问：“监管为何总在媒体曝光后连夜行动 ？”，以及“早就有人曝光，为什么没有查出问题？” 事实上，调查新闻在中国越来越严格的审查体系中日渐式微，这次官方删稿的行为也引发了公众的不满，有人因此写文章称：哈尔滨“猪”事件，结局不该是媒体的稿子打不开。文章提到：“早在几年前就已经有人曝光了病死猪在此次事件中的某个食品厂内发生过，当地的官方也回应去调查，但悲哀的是，几年前的曝光无疾而终，调查也至今没有结果。可以预见的是，此次哈尔滨事件如果最终的落脚点也是如此，社会信誉的毁害将是巨大的，因为人们不会再选择相信公平公正。”
+
+中国官方媒体《人民日报》周四发表评论指出，食品安全监管漏洞会侵蚀公众信任。评论称：“食品安全是民生工程、民心工程，更是底线工程，容不得半点侥幸与松懈。”周六，关于此次约谈的话题登上中国社交媒体平台微博热搜榜第四位，阅读量超过1400万次。
+
+中国国内食品安全问题频发。2013年底，媒体曾曝光湖南、广西、广东、河南等11个省区的病死猪肉供应链，系列案件被公安部作为2014年打击食品犯罪深化年一号案件挂牌督办。今年8月，河北省曝光部分收购商在装车外运前给大白菜蘸取甲醛溶液以延长保鲜期的食品安全事件。
+
+標籤：中国、社会
+
+
+---
 ### 贝森特与卢特尼克因对华芯片出口问题起争执，特朗普回应已达成一致
 
 *2026-12-19 09:26｜左依*
@@ -334,7 +368,7 @@
 
 发表时间： 19/12/2026 - 10:26
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e03028ae-f94e-11f1-b74c-216aed18483f/w:1024/p:16x9/2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026."></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe03028ae-f94e-11f1-b74c-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026."></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
 
 美国财政部长贝森特与美国总统特朗普。美国佛罗里达州，2026年12月15日 © Brian Snyder / Reuters
 
@@ -360,7 +394,7 @@
 
 发表时间： 19/12/2026 - 10:21 更改时间： 19/12/2026 - 11:42
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/00adae56-9ead-11f0-9808-005056a97e36/w:1024/p:16x9/AP21118738727960.jpg?w=1200&ssl=1&quality=75" alt="2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。"></div><p align="center"><em>2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F00adae56-9ead-11f0-9808-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FAP21118738727960.jpg&q=75" alt="2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。"></div><p align="center"><em>2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。</em></p>
 
 2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。 AP - John Minchillo
 
@@ -388,7 +422,7 @@
 
 发表时间： 19/12/2026 - 10:14 更改时间： 19/12/2026 - 11:41
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/62dfd140-f5dc-11f0-b4ca-005056a97e36/w:1024/p:16x9/Capture-3289.jpg?w=1200&ssl=1&quality=75" alt="民众党籍立委黄国昌资料图片"></div><p align="center"><em>民众党籍立委黄国昌资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F62dfd140-f5dc-11f0-b4ca-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FCapture-3289.jpg&q=75" alt="民众党籍立委黄国昌资料图片"></div><p align="center"><em>民众党籍立委黄国昌资料图片</em></p>
 
 民众党籍立委黄国昌资料图片 © 网络图片
 
@@ -418,7 +452,7 @@
 
 发表时间： 19/12/2026 - 09:04 更改时间： 19/12/2026 - 13:25
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/904b7bce-6f89-11ee-b37a-005056a90321/w:1024/p:16x9/ccdfc64_1688459905732-semi-conducteur.png?w=1200&ssl=1&quality=75" alt="Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F904b7bce-6f89-11ee-b37a-005056a90321%2Fw%3A1024%2Fp%3A16x9%2Fccdfc64_1688459905732-semi-conducteur.png&q=75" alt="Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
 
 Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023 © STR / AFP
 
@@ -446,7 +480,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 *2026-12-19 10:49｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1931358e-6ff2-11ed-95fe-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%25BE%25AE%25E8%25A8%2580%25E5%25BE%25AE%25E8%25AF%25AD-microconversations.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1931358e-6ff2-11ed-95fe-005056bfb2b6/w:480/p:1x1/carre-3000-%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD-microconversations.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 19/12/2026 - 11:49
 
@@ -614,7 +648,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 18/12/2026 - 23:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Feb10a0a6-fb32-11f1-9c4d-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FHZxokI0WwAAezUF.jpg&q=75" alt="好莱坞科幻影片『沙丘3』剧照"></div><p align="center"><em>好莱坞科幻影片『沙丘3』剧照</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/eb10a0a6-fb32-11f1-9c4d-93f4f5b28d02/w:1024/p:16x9/HZxokI0WwAAezUF.jpg?w=1200&ssl=1&quality=75" alt="好莱坞科幻影片『沙丘3』剧照"></div><p align="center"><em>好莱坞科幻影片『沙丘3』剧照</em></p>
 
 好莱坞科幻影片『沙丘3』剧照 © Twitter
 
@@ -669,38 +703,6 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 梁杰财11月25日晚在纽约地铁遭到几名青少年的殴打，并于12月4日因伤势过重而去世。警方逮捕了三名嫌疑人，包括两名分别为17岁和13岁的男孩，以及一名15岁的女孩。这起事件引发了全球舆论的愤怒和谴责，案发现场的监控录像被广泛传播，并引发大量讨论。
 
 標籤：社会、美国、美洲
-
-
----
-### 英伟达芯片转运风波：美国将Megaspeed印尼子公司列入黑名单
-
-*2026-12-18 21:24｜安娜*
-
-美国政府周五（12月18日）将一批企业列入黑名单，其中包括新加坡Megaspeed International公司的印度尼西亚子公司。这家新加坡企业被指违反美国出口禁令，将英伟达芯片违规转运至中国。
-
-发表时间： 18/12/2026 - 22:24
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/710ed0ce-fb29-11f1-83c6-93f4f5b28d02/w:1024/p:16x9/2026-12-10T202633Z-1077299773-RC2SKOAUPROP-RTRMADP-3-MEGASPEED-NVIDIA-SHAO.jpg?w=1200&ssl=1&quality=75" alt="The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore"></div><p align="center"><em>The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore</em></p>
-
-The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore REUTERS - SUHAIMI ABDULLAH
-
-美国商务部在一份文件中表示，之所以将Megaspeed International印尼公司列入黑名单，是因为该公司涉嫌或极有可能参与先进计算产品的违规转运活动，尤其是向“引发关切的用户”转运此类产品。
-
-就在数周前，美国已将Megaspeed 位于新加坡、马来西亚和泰国的子公司列入黑名单。
-
-美国政府作出上述决定的前一天，美国商务部长卢特尼克就英伟达事件出席国会听证会，并强烈反驳有关他在国家安全问题上监管不力的批评。
-
-卢特尼克被指无视有关英伟达与Megaspeed 之间关系的警告。英伟达是美国芯片巨头，其生产的芯片对人工智能（AI）发展至关重要。
-
-美国以国家安全为由限制向中国出口高端芯片。这一措施同时也使美国人工智能企业得以保持其在全球的领先地位。
-
-自英伟达首席执行官黄仁勋与Megaspeed 前高管黄乐（Alice Huang）的婚外情曝光以来，英伟达一直处于舆论关注的焦点。部分美国官员指控黄乐为北京从事间谍活动。
-
-卢特尼克表示，他预计这名女商人“很快”就会受到美国当局的刑事起诉。
-
-美国商务部周五共将47个实体列入黑名单，其中包括来自中国、法国、日本、马来西亚、新加坡、韩国、台湾、泰国的企业。
-
-標籤：美国、司法、中国、科技、人工智能、美洲
 
 
 ---
@@ -824,6 +826,38 @@ Podcast © FMM
 
 
 ---
+### 英伟达芯片转运风波：美国将Megaspeed印尼子公司列入黑名单
+
+*2026-12-18 21:24｜安娜*
+
+美国政府周五（12月18日）将一批企业列入黑名单，其中包括新加坡Megaspeed International公司的印度尼西亚子公司。这家新加坡企业被指违反美国出口禁令，将英伟达芯片违规转运至中国。
+
+发表时间： 18/12/2026 - 22:24
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F710ed0ce-fb29-11f1-83c6-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T202633Z-1077299773-RC2SKOAUPROP-RTRMADP-3-MEGASPEED-NVIDIA-SHAO.jpg&q=75" alt="The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore"></div><p align="center"><em>The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore</em></p>
+
+The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore REUTERS - SUHAIMI ABDULLAH
+
+美国商务部在一份文件中表示，之所以将Megaspeed International印尼公司列入黑名单，是因为该公司涉嫌或极有可能参与先进计算产品的违规转运活动，尤其是向“引发关切的用户”转运此类产品。
+
+就在数周前，美国已将Megaspeed 位于新加坡、马来西亚和泰国的子公司列入黑名单。
+
+美国政府作出上述决定的前一天，美国商务部长卢特尼克就英伟达事件出席国会听证会，并强烈反驳有关他在国家安全问题上监管不力的批评。
+
+卢特尼克被指无视有关英伟达与Megaspeed 之间关系的警告。英伟达是美国芯片巨头，其生产的芯片对人工智能（AI）发展至关重要。
+
+美国以国家安全为由限制向中国出口高端芯片。这一措施同时也使美国人工智能企业得以保持其在全球的领先地位。
+
+自英伟达首席执行官黄仁勋与Megaspeed 前高管黄乐（Alice Huang）的婚外情曝光以来，英伟达一直处于舆论关注的焦点。部分美国官员指控黄乐为北京从事间谍活动。
+
+卢特尼克表示，他预计这名女商人“很快”就会受到美国当局的刑事起诉。
+
+美国商务部周五共将47个实体列入黑名单，其中包括来自中国、法国、日本、马来西亚、新加坡、韩国、台湾、泰国的企业。
+
+標籤：美国、司法、中国、科技、人工智能、美洲
+
+
+---
 ### 拥有170年历史的巴黎巴诗威BHV百货即将破产清算
 
 *2026-12-18 21:39｜安娜*
@@ -832,7 +866,7 @@ Podcast © FMM
 
 发表时间： 18/12/2026 - 22:39
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg?w=1200&ssl=1&quality=75" alt="France"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75" alt="France"></div><p align="center"><em>France</em></p>
 
 France © 网络
 
@@ -1007,38 +1041,6 @@ A satellite image shows bridge linking Russia and Crimea that was hit by Ukraini
 然而，俄罗斯几乎每天都对乌克兰远离前线的地区发动空袭，民用基础设施也成为袭击目标，首都基辅尤为突出。与此同时，乌克兰军队今年也加大了对俄罗斯境内目标的远程打击力度。
 
 標籤：俄罗斯、乌克兰、乌克兰战争、欧洲
-
-
----
-### 华盛顿称中国有关特朗普涉台言论的引用不准确
-
-*2026-12-18 11:43｜艾娃*
-
-美国国务院周五表示，中国外交部在转述美国总统特朗普（Donald Trump）与中国国家主席习近平会晤期间的言论时，有关台湾地区领导人的表述并不准确。并重申，美国对台政策并未改变。
-
-发表时间： 18/12/2026 - 12:43
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ba6ca9a-f9f5-11f1-a88d-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26349852655325.jpg&q=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
-
-2026年12月15日星期二，在二十国集团（G20）峰会后举行的晚宴前，美国总统特朗普与中国国家主席习近平会面。（美联社照片/Julia Demaree Nikhinson） AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
-
-在二十国集团（G20）峰会期间，特朗普与习近平本周二在佛罗里达州共进晚餐。峰会结束后，中国外交部称，特朗普表示美国“不支持台湾地区领导人的观点和行动”。
-
-路透社的报道指出，中国经常指责台湾总统赖清德为“分裂分子”，并多次拒绝了他提出的对话呼吁。
-
-周五，美国国务院的一位官员在声明中表示：“我们无意披露总统的私下谈话，但中国外交部的这一引用是不准确的”。但相关的具体细节，这位官员未作进一步说明。只是称：美国的“对台政策没有改变，并将继续与印太地区的伙伴和盟友站在一起，共同促进繁荣、安全与价值观——这其中也包括台湾。”
-
-本周三，在接受路透社采访时，特朗普表示，在与习近平会晤时，并未过多讨论台湾议题。同一天，当被问及中方所称特朗普发表的涉台言论时，中国外交部表示已发布相关声明，但没有其他信息可以补充。
-
-周五，中国外交部发言人郭嘉昆在北京重申，中方已发布会晤情况概述，“大家可以参考该概述”。
-
-对此，台湾方面称中方歪曲美方言论.在台北，负责处理两岸事务的台湾“陆委会”副主委沈有忠周五表示，这并非北京首次试图通过“不精确、翻译不严谨或被歪曲”的言论来“代为”表述美方立场。他说：“我们应高度关注美国政府随后正式表达的观点。其中之一是，美国的对台政策保持不变。另一点是，美国将继续与印太地区的盟友合作，以维护繁荣、发展与和平。”
-
-中国声称实行民主治理的台湾为其领土，并多次要求停止美国对台军售以及任何形式的官方往来。赖清德拒绝接受北京的主权主张，表示台湾的未来只能由台湾人民自己决定。今年5月，特朗普在北京与习近平会晤后曾暗示，他不久后可能会与赖清德通话，但迄今并未发生此类通话。
-
-自1979年美国将外交承认从台北转向北京以来，美国总统与台湾领导人之间就再也没有直接通话。此外，台湾方面也在等待特朗普批准一项价值140亿美元的新军售案；特朗普曾在5月份表示，他尚未就此事做出决定。
-
-標籤：美国、中国、台湾、国际
 
 
 ---
@@ -1470,6 +1472,38 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 
 ---
+### 华盛顿称中国有关特朗普涉台言论的引用不准确
+
+*2026-12-18 11:43｜艾娃*
+
+美国国务院周五表示，中国外交部在转述美国总统特朗普（Donald Trump）与中国国家主席习近平会晤期间的言论时，有关台湾地区领导人的表述并不准确。并重申，美国对台政策并未改变。
+
+发表时间： 18/12/2026 - 12:43
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ba6ca9a-f9f5-11f1-a88d-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26349852655325.jpg&q=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
+
+2026年12月15日星期二，在二十国集团（G20）峰会后举行的晚宴前，美国总统特朗普与中国国家主席习近平会面。（美联社照片/Julia Demaree Nikhinson） AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
+
+在二十国集团（G20）峰会期间，特朗普与习近平本周二在佛罗里达州共进晚餐。峰会结束后，中国外交部称，特朗普表示美国“不支持台湾地区领导人的观点和行动”。
+
+路透社的报道指出，中国经常指责台湾总统赖清德为“分裂分子”，并多次拒绝了他提出的对话呼吁。
+
+周五，美国国务院的一位官员在声明中表示：“我们无意披露总统的私下谈话，但中国外交部的这一引用是不准确的”。但相关的具体细节，这位官员未作进一步说明。只是称：美国的“对台政策没有改变，并将继续与印太地区的伙伴和盟友站在一起，共同促进繁荣、安全与价值观——这其中也包括台湾。”
+
+本周三，在接受路透社采访时，特朗普表示，在与习近平会晤时，并未过多讨论台湾议题。同一天，当被问及中方所称特朗普发表的涉台言论时，中国外交部表示已发布相关声明，但没有其他信息可以补充。
+
+周五，中国外交部发言人郭嘉昆在北京重申，中方已发布会晤情况概述，“大家可以参考该概述”。
+
+对此，台湾方面称中方歪曲美方言论.在台北，负责处理两岸事务的台湾“陆委会”副主委沈有忠周五表示，这并非北京首次试图通过“不精确、翻译不严谨或被歪曲”的言论来“代为”表述美方立场。他说：“我们应高度关注美国政府随后正式表达的观点。其中之一是，美国的对台政策保持不变。另一点是，美国将继续与印太地区的盟友合作，以维护繁荣、发展与和平。”
+
+中国声称实行民主治理的台湾为其领土，并多次要求停止美国对台军售以及任何形式的官方往来。赖清德拒绝接受北京的主权主张，表示台湾的未来只能由台湾人民自己决定。今年5月，特朗普在北京与习近平会晤后曾暗示，他不久后可能会与赖清德通话，但迄今并未发生此类通话。
+
+自1979年美国将外交承认从台北转向北京以来，美国总统与台湾领导人之间就再也没有直接通话。此外，台湾方面也在等待特朗普批准一项价值140亿美元的新军售案；特朗普曾在5月份表示，他尚未就此事做出决定。
+
+標籤：美国、中国、台湾、国际
+
+
+---
 ### 中东呼吸综合征（MERS）2015年以来首现中国 致1人死亡
 
 *2026-12-18 15:56｜艾米*
@@ -1508,7 +1542,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 周五（12月18日）法国各主要报纸头版主题各有侧重。左翼《解放报》聚焦法国周四为二战纳粹大屠杀最后的幸存者吉内特·科林卡（Ginette Kolinka）举行国家悼念仪式，这位101岁老人在生前长期致力于讲述集中营苦难、抵制历史遗忘。而极右翼国民联盟不顾其家属反对，坚持出席纪念活动引发争议。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4896de6e-e9dd-11f1-a83c-f9cf020caef6/w:1024/p:16x9/images-325.jpg?w=1200&ssl=1&quality=75" alt="L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes."></div><p align="center"><em>L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4896de6e-e9dd-11f1-a83c-f9cf020caef6%2Fw%3A1024%2Fp%3A16x9%2Fimages-325.jpg&q=75" alt="L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes."></div><p align="center"><em>L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes.</em></p>
 
 L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes. © Getty Images / NICOLAS TUCAT
 
@@ -1581,42 +1615,6 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 据共同社报导，日本的军费已连续11年增长，今年则以以同比增长9.7%至622亿美元的规模位列全球第10位，占国内GDP的比重为1.4%。这依然远低于美国总统特朗普要求美国盟友将核心防务支出提高至GDP的3.5%的目标。日本政府表示，如果计入对国防制造商的支持以及民用基础设施建设等更广泛的安全相关支出，到2031财年，相关开支将达到相当于本财年GDP约3%的水平。
 
 標籤：日本、政治
-
-
----
-### 要闻解说 - 俄军费开支超原计划54％，升至GDP8%，普京依旧要求实现对乌军事目标
-
-*2026-12-18 12:48｜呢喃*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
-
-发表时间： 18/12/2026 - 13:48
-
-俄罗斯2026年的军事开支进一步攀升。根据俄罗斯国防部长安德烈·别洛乌索夫12月17日在年度高级军事将领会议上公布的数据，路透社做了计算，指出俄罗斯今年军费开支预计达到18.6万亿卢布，约合2080亿欧元，占俄罗斯国内生产总值的8%。这一数字明显高于年初预算，超出原定计划约的54%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F45ef0cba-fade-11f1-880f-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26351564535748.jpg&q=75" alt="2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。"></div><p align="center"><em>2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。</em></p>
-
-2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。 © Gavriil Grigorov/Pool Sputnik Kr - Gavriil Grigorov摄影
-
-别洛乌索夫17日出席了由俄罗斯总统弗拉基米尔·普京参加的年度军事会议。期间，普京和国防部长分别谈及俄罗斯在乌克兰的军事行动、国防预算、核力量建设、防空体系以及新兴军事技术的发展方向。
-
-从整体财政支出情况来看，俄罗斯2026年的军费开支占联邦预算总支出的约38%。相比之下，2025年的军费开支占国内生产总值的7.4%。俄政府预计，2026年国内生产总值将达到232.3万亿卢布，约合2.79万亿美元。
-
-按照这一经济规模计算 ， 今年的俄军军费支出相当于俄罗斯国内生产总值的大约8%。其实自从2022年俄乌战争全面爆发以来，俄罗斯每年的实际军事开支都超过此前制定的预算。持续增加的军费也成为推动俄罗斯财政赤字扩大的重要因素。那么预计2026年俄罗斯财政赤字将达到国内生产总值的大概3%。
-
-虽然军费规模持续处于高位，俄罗斯国防部承诺， 2027年将继续把军费开支控制在与今年相同的水平。
-
-俄军接下来的军事目标和国防支出重点方向：在军事部署方面，俄国防部将维持武装部队人员配备、加强无人机防御，以及为应对北约可能发动的袭击做好准备，列为国防支出的重点方向，尤其是加强在波罗的海沿岸加里宁格勒飞地以及北极地区的军事能力。
-
-普京则表示，实现俄罗斯在乌克兰的军事目标，在近五年的战斗之后仍然是俄军的首要任务。他宣布，当前战略主动权完全掌握在俄罗斯手中，并表示俄军的进攻速度正在加快。不过，路透社指出，俄军在战场上的推进速度实际上较为缓慢。西方普遍将目前1200公里的前线局势描述为一个僵局。
-
-核武器也是普京此次讲话中强调的另一项重点。他将俄罗斯核力量的现代化列为优先事项。俄军今年已经正式列装新型的萨尔马特重型核弹头洲际弹道导弹。
-
-另外，俄国防部指出，2026年乌克兰无人机袭击俄罗斯境内目标的强度增加了五倍，每天的数量从年初的平均约150架上升至目前的600架。这一趋势，逼迫俄军对现有防空体系进行调整，增加机动防空部队的数量，建立统一的无人机防御与监控系统。目前，俄军无人机部队已经从俄军中独立出来，成为单独的军种。目前俄军总人数约为150万人，其中无人机部队15万人。
-
-除此之外，俄军也将整合人工智能、扩大低轨宽带卫星网络“黎明”列为战略重点，预计“黎明”卫星增至数百颗。目前该网络仅有数十颗卫星，而“星链”则拥有一万多颗卫星。
-
-標籤：乌克兰战争、俄罗斯、国际、要闻解说
 
 
 ---

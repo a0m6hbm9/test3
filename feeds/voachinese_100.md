@@ -4,25 +4,23 @@
 
 2026年12月19日 07:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_w1023_r0.jpg&q=75" alt="Image 12: 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼"></div><p align="center"><em>Image 12: 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_w1023_r0.jpg&q=75" alt="Image 11: 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼"></div><p align="center"><em>Image 11: 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼</em></p>
 
 华人厨师梁杰财的葬礼周五(12月18日)在纽约布鲁克林举行。现场聚集大批亲友与社区民众送他最后一程。纽约州长霍楚尔与市长马姆达尼双双出席悼念，而针对这起案件涉案青少年的最新裁决，也再度引发社区对司法正义的强烈关注。请看美国之音记者王愉贺从现场发回的报导。
 
 * 2026年12月18日 菲律宾副总统萨拉·杜特尔特遭弹劾免职 * 2026年12月16日 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间 * 2026年12月16日 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦 * 2026年12月16日 G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目 * 2026年12月16日 G20峰会落幕 美中能源竞争，谁掌握未来？ * 2026年12月16日 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75" alt="Image 14: 菲律宾副总统萨拉·杜特尔特遭弹劾免职"></div><p align="center"><em>Image 14: 菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75" alt="Image 13: 菲律宾副总统萨拉·杜特尔特遭弹劾免职"></div><p align="center"><em>Image 13: 菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75" alt="Image 16: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div><p align="center"><em>Image 16: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75" alt="Image 15: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div><p align="center"><em>Image 15: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 18: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦"></div><p align="center"><em>Image 18: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 17: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦"></div><p align="center"><em>Image 17: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75" alt="Image 20: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 20: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75" alt="Image 19: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 19: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 22: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 22: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 21: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 21: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 24: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会"></div><p align="center"><em>Image 24: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会</em></p>
-
-Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.voachinese.com%2Fa%2Fjacky-laing-20261218%2F8237716.html&tw_engaged_ms=1&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797680564313-278116061&tw_session_start=1&twpid=tw.1797680564313.409067047102028707&txn_id=o9g5u&type=javascript&version=2.4.14)Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.voachinese.com%2Fa%2Fjacky-laing-20261218%2F8237716.html&tw_engaged_ms=1&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797680564313-278116061&tw_session_start=1&twpid=tw.1797680564313.409067047102028707&txn_id=o9g5u&type=javascript&version=2.4.14)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 23: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会"></div><p align="center"><em>Image 23: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会</em></p>
 
 
 ---
@@ -40,7 +38,7 @@ Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.v
 
 2026年12月19日 04:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F045875de-dc0f-4f4d-a8d9-cc4cbc34dfe0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：唐纳德·特朗普总统抵达亚利桑那州卢克空军基地。在走向车队准备登车时，他竖起了大拇指。(2026年12月4日)"></div><p align="center"><em>Image 9: 资料照片：唐纳德·特朗普总统抵达亚利桑那州卢克空军基地。在走向车队准备登车时，他竖起了大拇指。(2026年12月4日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F045875de-dc0f-4f4d-a8d9-cc4cbc34dfe0_w1023_r1_s.jpg&q=75" alt="Image 8: 资料照片：唐纳德·特朗普总统抵达亚利桑那州卢克空军基地。在走向车队准备登车时，他竖起了大拇指。(2026年12月4日)"></div><p align="center"><em>Image 8: 资料照片：唐纳德·特朗普总统抵达亚利桑那州卢克空军基地。在走向车队准备登车时，他竖起了大拇指。(2026年12月4日)</em></p>
 
 资料照片：唐纳德·特朗普总统抵达亚利桑那州卢克空军基地。在走向车队准备登车时，他竖起了大拇指。(2026年12月4日)
 
@@ -127,6 +125,20 @@ Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.v
 ### 富士康配合调查英伟达芯片遭窃并走私至香港和中国大陆案，涉案人员已遭开除
 
 *2026-12-18 17:58*
+
+下一页
+
+关闭 上一页 下一页
+
+富士康配合调查英伟达芯片遭窃并走私至香港和中国大陆案，涉案人员已遭开除
+
+* 美国之音
+
+2026年12月19日 01:58
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F90130dbf-13dd-4670-93e2-ba063f5799cc_w1023_r1_s.jpg&q=75" alt="Image 8: 资料照片：富士康(Foxconn)的标志出现在台湾台北该公司一处园区的顶部。(2026年1月27日)"></div><p align="center"><em>Image 8: 资料照片：富士康(Foxconn)的标志出现在台湾台北该公司一处园区的顶部。(2026年1月27日)</em></p>
+
+资料照片：富士康(Foxconn)的标志出现在台湾台北该公司一处园区的顶部。(2026年1月27日)
 
 台湾科技巨头富士康(Foxconn)星期四(12月17日)表示，公司目前正在配合有关部门针对一起英伟达(Nvidia)先进芯片遭内部员工盗窃并非法转运至香港和中国大陆的案子进行调查，而且涉案员工已经全部被公司开除。
 
@@ -225,6 +237,44 @@ TVBS的报道说，涉案人员至少有10人，而且包括管理人员和普�
 吴继明表示，因为每一笔捐款都是一份信任，他“绝对不敢辜负”这份信任所带来的责任。他表示，将“根据捐赠人的意愿，依法透明的管理这笔资金，保障家属权益，并接受专业监督 ”。
 
 他还发出倡议，成立一个“We Are Jacky”的非盈利公益机构，为遭遇暴力和陷入困境的个人与家庭提供法律与医疗、语言、心理沟通以及必要的经济援助。他承诺将用毕生的精力推动这项事业，以“让善意不断延续”。
+
+
+---
+### 特朗普总统将接待韩国总统李在明，就安全与贸易议题展开会谈
+
+*2026-12-18 16:51*
+
+下一页
+
+关闭 上一页 下一页
+
+特朗普总统将接待韩国总统李在明，就安全与贸易议题展开会谈
+
+* 美国之音
+
+2026年12月19日 00:51
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd7b7c189-4afb-4a81-0b7f-08ddd970a5c6_cx0_cy10_cw0_w1023_r1_s.jpeg&q=75" alt="Image 9: 资料照片：美国总统唐纳德·特朗普在华盛顿白宫椭圆形办公室会见了韩国总统李在明。(2025年8月25日)"></div><p align="center"><em>Image 9: 资料照片：美国总统唐纳德·特朗普在华盛顿白宫椭圆形办公室会见了韩国总统李在明。(2025年8月25日)</em></p>
+
+资料照片：美国总统唐纳德·特朗普在华盛顿白宫椭圆形办公室会见了韩国总统李在明。(2025年8月25日)
+
+美国总统唐纳德·特朗普(Donald Trump)定星期五在佛罗里达州会晤韩国总统李在明。双方预计将讨论首尔寻求建造核动力潜艇的相关事宜，以及美国与朝鲜重启对话的可能性。
+
+韩国总统府表示，双方领导人将在特朗普位于棕榈滩的海湖庄园(Mar-a-Lago)讨论经济与安全合作。会晤定于美东时间下午4点进行。
+
+星期六，当被问及是否会与李在明会面时，特朗普在白宫对记者表示：“我会见他。我很喜欢他，我们之间的关系很好。”
+
+一位韩国高级官员向路透社表示，韩国正寻求加快潜艇项目的谈判进程。这位官员说：“我们需要加快进度，因为此前已经出现了相当严重的延误。”
+
+这名官员表示，美韩领导人还可能讨论特朗普能否与朝鲜领导人金正恩重启对话。
+
+“谈到对话，总统并不将其视为一种让步，”美国国务院发言人汤米·皮戈特(Tommy Pigott)星期四对美国之音(VOA)表示。“总统认为对话是达成目标的必要手段。我们在世界各地都能看到他采取这种方式，而且我们与韩国之间也保持着良好的沟通。”
+
+这将是自2025年6月李在明就职以来的第四次美韩双边峰会。
+
+美国在1949年与韩国建立外交关系。1953年，在朝鲜战争停战协定使战争平息后，两国签署了共同防御条约。美军至今仍驻扎在韩国，以协助遏制朝鲜的侵略行为。
+
+一项双边自由贸易协定于2012年生效；此外，2025年达成的一项协议还包含韩国向美国造船业投入1500亿美元的承诺。本星期，韩国三星电子宣布计划在德克萨斯州泰勒市(Taylor)再建三座芯片厂，使其在该州的计划投资总额高达1330亿美元。其在泰勒市的首座工厂目前已投入运营，目标是在2027年实现大规模生产。
 
 
 ---
@@ -579,6 +629,68 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 具体建议如下：
 
 * 将人权置于美国对华政策的核心地位。将人权、宗教自由、信息获取权及法治纳入外交接触、对外援助、任务规划和公共外交之中。 * 打击海产品供应链中的强迫劳动和非法捕捞行为。停止从中国进口海产品，禁止中国海产品进入美国国会餐饮供应合同，并加强对涉嫌此类违规行为的船只和供应商的执法力度。 * 应对跨国镇压。加强美国对恐吓和威胁行为的应对，支持受影响的群体，并改善联邦机构、州政府机构及国际伙伴之间的协调。 * 应对不公正拘留和出境禁令。强化美国的外交努力和问责措施，促使被不公正拘留的美国公民回国，并解决出境禁令问题。 * 打击强迫摘取器官行为。通过制裁、签证限制、资金限制以及研究保障措施，应对为摘取器官而进行的人口贩运，并遏制“移植旅游”。
+
+
+---
+### 美国国会投票推翻特朗普对爱泼斯坦文件法案的否决
+
+*2026-12-17 21:12*
+
+下一页
+
+关闭 上一页 下一页
+
+美国国会投票推翻特朗普对爱泼斯坦文件法案的否决
+
+* 美国之音
+
+2026年12月18日 05:12
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7afb91c4-28ac-4b71-b779-c0f964ce85d0_cx0_cy7_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 在国会山，美国参议院以压倒性票数否决了特朗普总统对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权。(2026年12月17日)"></div><p align="center"><em>Image 9: 在国会山，美国参议院以压倒性票数否决了特朗普总统对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权。(2026年12月17日)</em></p>
+
+在国会山，美国参议院以压倒性票数否决了特朗普总统对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权。(2026年12月17日)
+
+美国国会星期四(12月17日)以压倒性多数推翻了唐纳德·特朗普(Donald Trump)总统此前对一项要求公开更多已故性犯罪者杰弗里·爱泼斯坦(Jeffrey Epstein)相关记录法案的否决。此举让法案正式生效，也构成了一次罕见的、跨党派对总统的挑战。
+
+众议院以415票对5票推翻否决的几小时后，由共和党控制的参议院也以98票对1票投票推翻了这个否决。
+
+在众议院，投票反对推翻总统否决的五名议员均为共和党人，另有12名议员未参与投票。在参议院，阿拉巴马州的共和党人汤米·塔伯维尔(Tommy Tuberville)是唯一反对推翻总统否决的参议员。
+
+两院均达到了所需的三分之二多数。
+
+此次投票是特朗普第二任期内国会首次成功推翻总统的否决，也是2021年1月以来的首次。
+
+当时，国会还推翻了特朗普总统对《国防授权法案》这个年度国防开支与政策法案的否决。
+
+特朗普总统星期三晚间否决了《爱泼斯坦档案透明度法案II》，此时距法案即将正式生效仅剩几分钟。他认为，这项立法会侵犯受害者的隐私，并损害行政部门的权力。
+
+白宫发布的一份否决声明中，他将这个措施形容为“显然违宪”。
+
+“我不能允许受害者沦为政治棋子，这违背了他们所享有的宪法权利和法定权利，”他写道，“如果国会向我提交一份符合宪法的法案，规定那些清白的检察官、执法人员以及与爱泼斯坦毫无关联，甚至根本不知道他是谁的人不承担法律责任，并确保他们能够继续保护受害者和证人的敏感信息，我就很乐意签署此法案。”
+
+议员反应
+
+两党议员谴责了否决，并要求提高透明度和问责制。
+
+参议院民主党领袖查克·舒默(Chuck Schumer)称其为“史上最可悲的总统否决之一”。
+
+舒默在X上写道，“爱泼斯坦卑劣罪行中那些勇敢、英勇的幸存者理应获得正义。”舒默在投票前说，“美国人民理应享有透明度。我们将推翻特朗普的否决，让美国人得到他们应得的正义。”
+
+此前，阿肯色州的共和党参议员汤姆·科顿(Tom Cotton)也批评了总统的决定，并敦促众议院“立即推翻总统的否决，以便参议院也能采取同样行动，使法案正式成为法律。”
+
+这项由肯塔基州的共和党众议员托马斯·马西(Thomas Massie)提出的法案，将允许受害者、各州总检察长以及国会议员对司法部不予披露记录的决定提出异议。
+
+司法部坚称已遵守了此前有关信息披露的法律规定，公开了350多万页的记录。
+
+爱泼斯坦是一位与政商界显要人物有往来的富裕金融家；他2019年在狱中等待性贩运罪名审判期间死亡。
+
+罕见的国会推翻
+
+在美国历史上，推翻总统否决权的情况十分罕见；这体现了国会在宪法所设“制衡”体制下对自身权力的一次重大行使。
+
+在特朗普星期三晚间行使否决权之前发布的美国参议院的历史记录显示，自1789年以来，国会推翻总统否决权的比例约为4.3%；在美国历史上总计2599次总统否决中，仅有112次被国会推翻。
+
+在特朗普的首个任期内，国会仅推翻了他行使的10次否决中的一次，即在2021年1月不顾其反对，通过了一项国防授权法案。前总统乔·拜登(Joe Biden)任内行使的13次否决权，则无一被国会成功推翻。
 
 
 ---
@@ -1742,7 +1854,7 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 2026年12月8日 04:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff65bbaf4-482c-41bf-829a-25759b4f0b50_w1023_r1_s.jpg&q=75" alt="Image 9: 2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。"></div><p align="center"><em>Image 9: 2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff65bbaf4-482c-41bf-829a-25759b4f0b50_w1023_r1_s.jpg&q=75" alt="Image 8: 2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。"></div><p align="center"><em>Image 8: 2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。</em></p>
 
 2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。
 
