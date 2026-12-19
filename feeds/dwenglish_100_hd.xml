@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-19T16:54:00+00:00</updated>
+  <updated>2026-12-19T18:57:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf</id>
+    <title>Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina</title>
+    <updated>2026-12-19T18:57:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.
+</p>]]></content>
+    <link href="https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.</summary>
+    <category term="News"/>
+    <published>2026-12-19T18:57:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf</id>
+    <title>France: Hundreds arrested in cost-of-living protests before Christmas</title>
+    <updated>2026-12-19T18:44:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Some 70,000 officers were deployed across France due to fears of a repeat of the violence and looting seen during cost-of-living protests in October.
+</p>]]></content>
+    <link href="https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Some 70,000 officers were deployed across France due to fears of a repeat of the violence and looting seen during cost-of-living protests in October.</summary>
+    <category term="News"/>
+    <published>2026-12-19T18:44:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf</id>
     <title>Doctors, police urge ban on New Year's Eve fireworks in Germany</title>
@@ -97,17 +119,6 @@
     <summary>The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.</summary>
     <category term="World"/>
     <published>2026-12-19T12:34:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/france-faces-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf</id>
-    <title>France faces fresh cost-of-living protests before Christmas</title>
-    <updated>2026-12-19T12:16:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Businesses from Paris to Marseille have boarded up windows amid fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October.
-</p>]]></content>
-    <link href="https://www.dw.com/en/france-faces-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Businesses from Paris to Marseille have boarded up windows amid fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October.</summary>
-    <category term="News"/>
-    <published>2026-12-19T12:16:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf</id>
@@ -218,17 +229,6 @@
     <summary>Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US health care system.</summary>
     <category term="News"/>
     <published>2026-12-18T21:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-rdf</id>
-    <title>Canada Supreme Court rules random traffic stops 'racial profiling'</title>
-    <updated>2026-12-18T20:39:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The Supreme Court said that random traffic stops in Quebec impose "significant harms" on Black people. The challenge was filed by Joseph-Christopher Luamba, who was stopped nearly a dozen times within 18 months.
-</p>]]></content>
-    <link href="https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The Supreme Court said that random traffic stops in Quebec impose "significant harms" on Black people. The challenge was filed by Joseph-Christopher Luamba, who was stopped nearly a dozen times within 18 months.</summary>
-    <category term="News"/>
-    <published>2026-12-18T20:39:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf</id>

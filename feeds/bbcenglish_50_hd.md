@@ -96,7 +96,7 @@ Cinemas in several Chinese cities have also pulled advance screenings.
 ---
 ### Three dead in Londonderry house fire
 
-*2026-12-19 16:46*
+*2026-12-19 18:27*
 
 Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
 
@@ -182,11 +182,11 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### Emotional Root leads England before Ackerman ton
+### Brook defended after ugly dismissal in first Test
 
-*2026-12-19 15:53*
+*2026-12-19 18:09*
 
-Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.
+Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.
 
 
 ---

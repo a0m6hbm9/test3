@@ -356,6 +356,44 @@
 
 
 ---
+### 黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱
+
+*2026-12-20 02:02｜徐崇哲*
+
+（中央社布加勒斯特19日綜合外電報導）羅馬尼亞總統達恩今天表示，3艘商船昨天在黑海羅馬尼亞領海內或附近遭無人機攻擊，俄羅斯「無疑」是幕後黑手。歐洲聯盟理事會主席柯斯塔對俄國此舉嚴厲譴責。
+
+路透社報導，其中兩艘船在羅馬尼亞領海內遇襲，船上火勢已撲滅，船員均安。第3艘船在領海外1海里處遭擊中，船長失蹤，另有一名船員受傷。
+
+達恩（Nicusor Dan）今天聽取安全簡報後表示：「昨天擊中商船的無人機，無疑來自俄羅斯，是從克里米亞半島（Crimean Peninsula）朝這些船隻發射。」
+
+「無人機的飛行路徑就能證實這一點。此外，針對過去在黑海發生的事件，檢驗無人機殘骸後也取得了科學證據。自今夏以來，這類事件明顯增加。」
+
+達恩指出，這些都是莫斯科對全歐洲發動混合戰的一環。
+
+聯盟理事會主席柯斯塔（Antonio Costa）在社群平台X表示：「這些魯莽行徑嚴重威脅黑海的海上安全與航行自由。」他強調，歐盟領袖已「明確表明，俄羅斯必須同意讓民用船隻安全通行黑海」。
+
+自10月以來，已有18艘船在北大西洋公約組織（NATO）成員國羅馬尼亞及保加利亞外海遇襲。俄烏海上衝突持續升高，引發外界對北約東翼安全的憂慮。（編譯： 徐崇哲 ）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：達恩、羅馬尼亞、北大西洋公約組織、黑海、柯斯塔、俄羅斯
+
+
+---
 ### 氣象署發布大雨特報　範圍涵蓋北台灣8縣市
 
 *2026-12-19 23:47*
@@ -569,42 +607,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：聯合國難民署、查德
-
-
----
-### PLG勇士擊敗領航猿 開季6連勝平隊史紀錄
-
-*2026-12-19 21:35｜更新：2026-12-19 21:47｜陳容琛*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x1398_wmky_9734121190899_202612190147000000.jpg&q=75" alt="台灣職籃P.LEAGUE+ 台北富邦勇士隊19日在台北和平籃球館以86比78擊敗桃園璞園領航猿隊，收下開季6連勝，勇士球員車侑城（白衣者）攻下17分外帶4籃板、4助攻。中央社記者鄭清元攝 115年12月19日"></div><p align="center"><em>台灣職籃P.LEAGUE+ 台北富邦勇士隊19日在台北和平籃球館以86比78擊敗桃園璞園領航猿隊，收下開季6連勝，勇士球員車侑城（白衣者）攻下17分外帶4籃板、4助攻。中央社記者鄭清元攝 115年12月19日</em></p>
-
-（中央社記者 陳容琛 台北19日電）台灣職籃P.LEAGUE+ 台北富邦勇士今天靠著台裔球星車侑城攻下17分，搭配洋將克羅馬挹注20分，終場以86比78擊敗桃園璞園領航猿，勇奪開季6連勝追平隊史紀錄。
-
-開季狀態勢不可擋的勇士今天在主場迎戰衛冕軍領航猿，首節團隊攻勢多點開花，其中本土球員李啓瑋單節貢獻2記三分球，幫助勇士手握雙位數領先，並帶著14分領先進入中場休息，就算決勝第4節遭遇對手強勢反撲，所幸車侑城終場前拋投得手，讓勇士順利守住開季「不敗金身」。
-
-此役台裔球星車侑城從替補出發，全場攻下17分，另有4籃板、4助攻、2抄截，而洋將克羅馬（Lasannah Kromah）繳出20分、8籃板、6助攻的全能成績單，禁區悍將霍力飛（Michael Holyfield）則貢獻13分、17籃板、6阻攻。
-
-車侑城賽後接受媒體聯訪時表示，對自身表現感到沮喪，因為決勝節跟前面比感覺過於自私，不過可能是近期賽程密集，他認為過程中整個團隊應該帶出更好的能量，「明天維持一樣心態，比賽中想辦法控制自己情緒。」
-
-勇士開季6連勝追平隊史紀錄，當時仍是球員身分的執行教練蔡文誠則提到，連勝就是1場接著1場，並表示最大功勞是球員，畢竟打球比較辛苦的是他們，「以前我當球員連勝是因為氣氛很好，現在轉換角色，期許他們把氣勢延續下去，能走多遠算多遠。」（編輯：李亨山）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：克羅馬、桃園璞園領航猿、P.LEAGUE+、台北富邦勇士、蔡文誠、PLG
 
 
 ---
@@ -1181,44 +1183,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、史丹佛大學、皮尤研究中心、馬克宏、Salesforce、ChatGPT
-
-
----
-### 聯合國新任秘書長難產　可能推出看守人選
-
-*2026-12-19 18:34｜更新：2026-12-19 18:42｜陳彥鈞*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F960x646_wmkn_84976386721_0.jpg&q=75" alt="現任聯合國秘書長古特瑞斯將於31日卸任。（路透社）"></div><p align="center"><em>現任聯合國秘書長古特瑞斯將於31日卸任。（路透社）</em></p>
-
-（中央社紐約聯合國總部18日綜合外電報導）一位資深外交官今天表示，聯合國安全理事會（UN Security Council）成員國未能就新任聯合國秘書長人選達成共識，但決定尋求挑選一名看守秘書長來負責組織運作。
-
-路透社報導，巴拿馬駐聯合國大使阿法羅．迪艾爾巴（Eloy Alfaro de Alba）說道，各成員國將於21日再度會面，以了解是否能就任命看守秘書長一事達成共識。
-
-阿法羅．迪艾爾巴是在聯合國安理會成員國開會後發表上述談話，各方正做最後努力尋找接任者，現任秘書長古特瑞斯（Antonio Guterres）任期將於12月31日結束。
-
-聯合國憲章（UN Charter）並未說明如何處理秘書長職位出缺問題，而過往從未有秘書長在任期屆滿時仍然沒有繼任人選的情況。
-
-有3名知情人士指出，在會議期間，來自蓋亞那的聯合國資深官員波拉德（Catherine Pollard）被提出擔任這個看守職務。
-
-其中一位知情人士透露，波拉德若獲任命，初步任期將為2個月。（編譯： 陳彥鈞 ）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：聯合國安全理事會、古特瑞斯
 
 
 ---
@@ -2103,3 +2067,33 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：竣邦-KY、越南、Ltd.
+
+
+---
+### 東協財經／金居通過馬來西亞銅箔廠投資計畫　上限130億元
+
+*2026-12-18 20:25*
+
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+
+（中央社台北18日電）銅箔廠金居今天表示，董事會決議通過馬來西亞銅箔廠投資計畫，預計投資金額約新台幣130億元內，投資日期為2027年第1季至2029年第4季。
+
+金居指出，因應全球人工智慧產業蓬勃發展、高速運算及高速傳輸相關應用產品對高階低粗糙度銅箔（HVLP）需求持續成長，將擴充生產規模、完善全球產能布局及提升國際市場競爭力，擬於馬來西亞吉打州居林工業區籌建銅箔廠。
+
+金居說明，資金來源為自有資金及外部籌資。1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：馬來西亞、金居

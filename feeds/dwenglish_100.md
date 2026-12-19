@@ -1,3 +1,23 @@
+### Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina
+
+*2026-12-19 18:57*
+
+The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.
+
+標籤：News
+
+
+---
+### France: Hundreds arrested in cost-of-living protests before Christmas
+
+*2026-12-19 18:44*
+
+Some 70,000 officers were deployed across France due to fears of a repeat of the violence and looting seen during cost-of-living protests in October.
+
+標籤：News
+
+
+---
 ### Doctors, police urge ban on New Year's Eve fireworks in Germany
 
 *2026-12-19 16:54*
@@ -75,16 +95,6 @@ Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whit
 The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.
 
 標籤：World
-
-
----
-### France faces fresh cost-of-living protests before Christmas
-
-*2026-12-19 12:16*
-
-Businesses from Paris to Marseille have boarded up windows amid fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October.
-
-標籤：News
 
 
 ---
@@ -183,16 +193,6 @@ In a surprising departure from the long-standing US position of supporting Taiwa
 *2026-12-18 21:30*
 
 Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US health care system.
-
-標籤：News
-
-
----
-### Canada Supreme Court rules random traffic stops 'racial profiling'
-
-*2026-12-18 20:39*
-
-The Supreme Court said that random traffic stops in Quebec impose "significant harms" on Black people. The challenge was filed by Joseph-Christopher Luamba, who was stopped nearly a dozen times within 18 months.
 
 標籤：News
 

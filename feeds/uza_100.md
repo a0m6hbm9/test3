@@ -328,18 +328,6 @@
 
 
 ---
-### 截肢者足球：今天开赛的世界锦标赛上乌兹别克斯坦队参赛
-
-*2026-11-15 10:51｜Sherzod Isayev*
-
-今天，11月15日，在墨西哥圣胡安-德洛斯拉戈斯市，有24个国家队伍参加的截肢者足球世界锦标赛开赛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F10%2F29%2F12%2F05%2FbalZw6hA0QL4YNzEsPjc48p1KFYKDQZk_low.jpg&q=75" alt="乌兹别克斯坦运动员参加2025年世界射击残疾人运动会世界杯"></div>
-
-乌兹别克斯坦运动员参加2025年世界射击残疾人运动会世界杯
-
-
----
 ### 俄罗斯空军基地遭到大规模袭击
 
 *2025-06-02 08:30｜Sherzod Isayev*
@@ -359,6 +347,18 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2F20346279fd5499da90afafdde567d6eb_low.jpg&q=75" alt="乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题"></div>
 
 乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题
+
+
+---
+### 截肢者足球：今天开赛的世界锦标赛上乌兹别克斯坦队参赛
+
+*2026-11-15 10:51｜Sherzod Isayev*
+
+今天，11月15日，在墨西哥圣胡安-德洛斯拉戈斯市，有24个国家队伍参加的截肢者足球世界锦标赛开赛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F10%2F29%2F12%2F05%2FbalZw6hA0QL4YNzEsPjc48p1KFYKDQZk_low.jpg&q=75" alt="乌兹别克斯坦运动员参加2025年世界射击残疾人运动会世界杯"></div>
+
+乌兹别克斯坦运动员参加2025年世界射击残疾人运动会世界杯
 
 
 ---

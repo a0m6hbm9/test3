@@ -1,3 +1,63 @@
+### Romania blames Russia for Black Sea drone strikes on ships
+
+*2026-12-19 18:51*
+
+Romania's president accuses Russia of launching drone attacks on three commercial ships in the Black Sea.
+
+標籤：Unrest, Conflict and War
+
+
+---
+### As New York mourns a chef, an 'invisible' community rises up
+
+*2026-12-19 18:45｜Phoebe Hosier, Echo Hui, and Lia Walsh*
+
+Jacky Liang has become a symbol of the violence many Asian Americans have endured in silence for generations, and a flashpoint for the anger of a community long ignored.
+
+標籤：Juvenile Crime、Race Relations、Immigration
+
+
+---
+### Why Matthew Dellavedova had trains on the brain while in a tennis final
+
+*2026-12-19 18:43｜Jon Healy*
+
+Matthew Dellavedova may not be the most famous athlete with his name, but when it comes to work ethic and success, he's in the same league as the all-time greats.
+
+標籤：Sport、Tennis
+
+
+---
+### Couple raised millions in funding for their cosy solarpunk game
+
+*2026-12-19 18:30｜Francisco Dominguez*
+
+New Australian game Loftia was built on naive ambitions and a vibrant social media community.
+
+標籤：Entertainment、Video Games
+
+
+---
+### Staying true to 'what you need' key when spending Christmas alone, experts say
+
+*2026-12-19 18:30｜Jordan Bissell*
+
+The holiday period is often considered a time to spend with family and friends, but if you're spending the holidays solo, here's how you can make the most of it.
+
+標籤：Christmas
+
+
+---
+### I'm back! Are you ready to play, HARD?
+
+*2026-12-19 18:30*
+
+Did you miss me? Kidding, I don't care either way. Time to put your trivia knowledge to the test.
+
+標籤：TV Comedy、Human Interest、Comedy
+
+
+---
 ### Lab-grown duck could appear on menus but consumer appetite is uncertain
 
 *2026-12-19 18:00｜Mary Tran*
@@ -5,16 +65,6 @@
 Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.
 
 標籤：Science and Technology、Food and Beverage Processing Industry、Animals、Livestock Farming
-
-
----
-### The developer built apartments, but the people have made a village
-
-*2026-12-19 18:00｜Margaret Burin, Teresa Tan, Ashley Kyd, and Cristen Tilley*
-
-While social isolation is on the rise, neighbours in this apartment complex have created a village.
-
-標籤：Mental Wellbeing、Community Organisations
 
 
 ---
@@ -35,6 +85,16 @@ As cyber attacks lead to empty supermarket shelves, does Australia need to rethi
 New documents shed light on the costs associated with Australia's opaque offshore detention program with Naoero.
 
 標籤：Federal Government、Government and Politics、Federal Parliament
+
+
+---
+### The developer built apartments, but the people have made a village
+
+*2026-12-19 18:00｜Margaret Burin, Teresa Tan, Ashley Kyd, and Cristen Tilley*
+
+While social isolation is on the rise, neighbours in this apartment complex have created a village.
+
+標籤：Mental Wellbeing、Community Organisations
 
 
 ---
@@ -183,63 +243,3 @@ Under an increasingly repressive Taliban regime, women are finding creative ways
 Northern Territory books have brought home some of Australia's biggest literary awards in 2026, with authors saying it's unsurprising audiences are falling under the spell of the NT's wild and unique stories.
 
 標籤：Books、Authors、Awards and Prizes、Indigenous Culture、History、Rural and Remote Communities
-
-
----
-### Two-year-old dies after being struck by bus in Perth
-
-*2026-12-19 03:40*
-
-The girl's death, and a separate fatal crash in Perth's south-east, take the state's road toll above the highest annual figure for at least 10 years.
-
-標籤：Accidents and Emergency Incidents、Public Transport、Transport
-
-
----
-### New hooded plover chicks prompt call for protection
-
-*2026-12-19 03:01｜Anthony Pancia*
-
-Rare hooded plover chicks begin to find their feet as their hotspots are inundated with tens of thousands of tourists.
-
-標籤：Birds、Animals
-
-
----
-### Three people dead on NSW roads as police issue holiday warning
-
-*2026-12-19 02:48｜Nakita Jager*
-
-Three people die in two crashes in the Hunter and Southern Tablelands regions as police warn against "impatience" on the road.
-
-標籤：Transport Accidents and Incidents
-
-
----
-### End of an era as David Jones stores begin to close
-
-*2026-12-19 02:41｜Blake Kagi, Andrea Mayes, and Madeleine Rojahn*
-
-David Jones begins to close its stores around Australia in the lead-up to Christmas, as bargain hunters snap up remaining stock at its Garden City and Woden stores.
-
-標籤：Retail Industry、Economic Trends and Indicators、Cost of Living
-
-
----
-### Onshore fuel requirements to be lifted from next year
-
-*2026-12-19 02:05｜Jake Evans*
-
-Onshore fuel requirements for importers and refiners will return to normal in February, and be lifted by two to three days in July, the energy minister has announced, as he expresses confidence fuel will be secure for Christmas.
-
-標籤：Oil and Gas、Federal Government、Government and Politics、Federal Parliament
-
-
----
-### Two die in fiery collision on Victoria's notorious Western Highway
-
-*2026-12-19 02:04｜Jean Bell*
-
-Emergency services were called to the collision at Deep Lead on Saturday morning.
-
-標籤：Road Accidents and Incidents

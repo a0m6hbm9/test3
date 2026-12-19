@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T17:35:14+00:00</updated>
+  <updated>2026-12-19T18:27:37+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -133,12 +133,12 @@
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Three dead in Londonderry house fire</title>
-    <updated>2026-12-19T16:46:33+00:00</updated>
+    <updated>2026-12-19T18:27:37+00:00</updated>
     <content type="html"><![CDATA[<p>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.</summary>
-    <published>2026-12-19T16:46:33+00:00</published>
+    <published>2026-12-19T18:27:37+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&at_campaign=rss]]></id>
@@ -241,14 +241,14 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Emotional Root leads England before Ackerman ton</title>
-    <updated>2026-12-19T15:53:14+00:00</updated>
-    <content type="html"><![CDATA[<p>Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.
+    <id><![CDATA[https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Brook defended after ugly dismissal in first Test</title>
+    <updated>2026-12-19T18:09:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.</summary>
-    <published>2026-12-19T15:53:14+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.</summary>
+    <published>2026-12-19T18:09:04+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss]]></id>
