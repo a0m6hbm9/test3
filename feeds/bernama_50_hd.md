@@ -590,13 +590,31 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 ---
 ### 安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁
 
-*2026-12-17 14:44*
+*2026-12-17 14:44｜BERNAMA*
 
-|
+安华：年拨10亿仍不足应付债务 · 联
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21edde5231f35db2a111cfd253b88854649baaf0c92ce&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+（莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
+
+首相拿督斯里安华说，昨日提呈内阁特委会初步报告显示，政府每年拨款近10亿令吉，仍不足以应付联土局的债务。
+
+“我们每年批准近10亿令吉的拨款，但联土局管理层和特工队却告知，10亿令吉还不足够。如果不拨款，联土局就会垮掉。
+
+“这就是我所说的治理、管理和廉正问题。”
+
+安华今日在配合2026年全国公共服务改革大会举行的“安华与公务员交流会”上这么说。
+
+尽管如此，他说，他昨天向内阁提呈特委会初步报告，还不是完整报告，完整报告将在明年初提呈。
+
+“昨天，我在内阁会议上先概述初步框架，完整报告将在之后提呈。”
+
+首相坦言，我国公共服务体系并不完善，因此，自他执政4年以来，政府已检讨多项服务制度，以完善整体架构，包括退休制度，以及调整护士等特定群体的津贴。
+
+不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
+
+標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
 
 
 ---
@@ -651,28 +669,6 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 投资者联系人 Kristen Kelleher investors@parabilismed.com
 
 SOURCE: Parabilis Medicines, Inc.
-
-標籤：news malaysia
-
-
----
-### YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无人机外立面清洗服务
-
-*2026-12-18 17:53｜BERNAMA*
-
-YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
-
-旗下子公司 FacadeVision AI 完成首个商业项目落地，无需屋顶锚点即可将作业时间缩短 33%–50%
-
-新加坡, Dec 18 (Bernama) -- YYForce Inc. (NASDAQ：YFOR，以下简称“YYForce”或“公司”) 是一家总部位于新加坡的 AI 赋能型一线劳动力、机器人及设施解决方案提供商。公司今日宣布，其于新加坡注册成立的子公司 FacadeVision AI Pte. Ltd. (以下简称“FacadeVision AI”) 已成功完成在新加坡的首个商业无人机清洗项目——为一处有地住宅物业清洗太阳能电池板。
-
-依托传统绳索作业领域约六年的运营经验，FacadeVision AI 合资团队 (由 YYForce 与 Integral Cleaning 按 70:30 比例组建) 部署了专业高空清洗无人机，以解决传统建筑外墙维护在安全性、基础设施及效率方面的局限。
-
-在首个有地住宅太阳能电池板清洗项目中，FacadeVision AI 无人机系统在 1 小时内完成了全部实际清洗工作。包含运输、进场调动与设备架设在内的全流程端到端作业，耗时约 2 小时。相比之下，同类范围的传统绳索作业通常需要 3 至 4 小时 (其中绳索架设约 1 小时、清洗 1 至 2 小时、撤收约 1 小时)，总作业时间缩短了 33% 至 50%。
-
-当拓展至规模更大的商业物业时，FacadeVision AI 预估，传统绳索作业需要 10 个工作日的幕墙或太阳能清洗项目，采用无人机技术有望在 4 至 5 个工作日内完成（含进场调动及雨天等天气缓冲），项目工期预计可缩短 50% 至 60%。
-
-FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
 
 標籤：news malaysia
 
@@ -1481,6 +1477,28 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 沙巴警察总监拿督维克多桑乔斯说，上述7名菲律宾公民被延扣4天至本星期日，警方援引1960年军火法令第8（a）条文，即在没有合法军火执照或准证的情况下，持有、保管、控制、携带或使用军火或弹药罪行，调查此案。
 
 標籤：7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制、news malaysia
+
+
+---
+### YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无人机外立面清洗服务
+
+*2026-12-18 17:53｜BERNAMA*
+
+YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
+
+旗下子公司 FacadeVision AI 完成首个商业项目落地，无需屋顶锚点即可将作业时间缩短 33%–50%
+
+新加坡, Dec 18 (Bernama) -- YYForce Inc. (NASDAQ：YFOR，以下简称“YYForce”或“公司”) 是一家总部位于新加坡的 AI 赋能型一线劳动力、机器人及设施解决方案提供商。公司今日宣布，其于新加坡注册成立的子公司 FacadeVision AI Pte. Ltd. (以下简称“FacadeVision AI”) 已成功完成在新加坡的首个商业无人机清洗项目——为一处有地住宅物业清洗太阳能电池板。
+
+依托传统绳索作业领域约六年的运营经验，FacadeVision AI 合资团队 (由 YYForce 与 Integral Cleaning 按 70:30 比例组建) 部署了专业高空清洗无人机，以解决传统建筑外墙维护在安全性、基础设施及效率方面的局限。
+
+在首个有地住宅太阳能电池板清洗项目中，FacadeVision AI 无人机系统在 1 小时内完成了全部实际清洗工作。包含运输、进场调动与设备架设在内的全流程端到端作业，耗时约 2 小时。相比之下，同类范围的传统绳索作业通常需要 3 至 4 小时 (其中绳索架设约 1 小时、清洗 1 至 2 小时、撤收约 1 小时)，总作业时间缩短了 33% 至 50%。
+
+当拓展至规模更大的商业物业时，FacadeVision AI 预估，传统绳索作业需要 10 个工作日的幕墙或太阳能清洗项目，采用无人机技术有望在 4 至 5 个工作日内完成（含进场调动及雨天等天气缓冲），项目工期预计可缩短 50% 至 60%。
+
+FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
+
+標籤：news malaysia
 
 
 ---

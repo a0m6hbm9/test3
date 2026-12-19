@@ -1,3 +1,61 @@
+### https://youtube.com/shorts/hQW-jQ2odIA?si=vpUjLK4enPFjk8XY
+
+*2026-12-19 09:32｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/hQW-jQ2odIA?si=vpUjLK4enPFjk8XY
+
+
+---
+### 5:30
+
+*2026-12-19 09:31｜Cofacts 真的假的（社群查核資料）*
+
+ily.bocaya.5@icloud.com》
+
+iMessage
+
+今天 下午 3:51
+
+立即聯繫 Apple 支援中心客
+
+服,以避免帳號被暫時凍結。
+
+請於2026/12/19 23:59 前
+
+處理。
+
+【Apple 安全中心】通知:系
+
+統在檢查你的Apple ID 時,
+
+發現一筆與平常購物習慣截然
+
+不同的可疑帳款。由於登入裝
+
+置紀錄異常,且交易的品項、
+
+數量及模式有明顯差異,系統
+
+已加強監控。
+
+請確認以下交易詳情:
+
+日期:2026/12/19
+
+商品:Apple Gift Card
+
+NT$3,000×30張(總計
+
+NT$90,000)
+
+狀態:扣款失敗,目前顯示為
+
+「等待付款」,款項尚未支付。
+
++ iMessage
+
+
+---
 ### https://x.com/i/status/2133899465937260849
 
 *2026-12-19 08:45｜Cofacts 真的假的（社群查核資料）*
@@ -1449,47 +1507,3 @@ NT30,000
 ¡Message
 
 2026-12-18
-
-
----
-### https://youtube.com/shorts/lOoCb7nLeCk?si=EVFTCOEc3SwrX-VB
-
-*2026-12-18 06:33｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/lOoCb7nLeCk?si=EVFTCOEc3SwrX-VB
-
-
----
-### 您的 Apple ID 似乎遇到了小麻煩。系統發現一筆不尋常的購買嘗試，因為這與您的消費習慣不符且裝置登入異常，我們已先行攔截這筆交易以保護您的帳號安全。
-
-*2026-12-18 06:07｜Cofacts 真的假的（社群查核資料）*
-
-您的 Apple ID 似乎遇到了小麻煩。系統發現一筆不尋常的購買嘗試，因為這與您的消費習慣不符且裝置登入異常，我們已先行攔截這筆交易以保護您的帳號安全。
-
-這次被攔截的訂單細節為：
-
-日期：2026/12/18
-
-項目：Nintendo eShop 禮物卡 3000 元（30 張）
-
-金額：NT$ 90,000
-
-狀態：待確認
-
-為了確保您的 ID 不會被鎖定，請在 2026/12/18 23:59 前聯繫 Apple 支援中心。
-
-如果您確實操作了此筆購買，請不要再手動嘗試付款，系統會自動從您綁定的信用卡或簽帳金融卡扣款並寄出禮物卡。
-
-但如果您並未授權此操作，這意味著您的帳號密碼可能已經外洩，請立即透過以下方式聯繫 Apple 支援中心：
-
-Line：https://line.me/ti/p/~@464nfcbx
-
-支援中心Line ID：@464nfcbx
-
-
----
-### https://www.facebook.com/share/v/1AQKt1t8qz/
-
-*2026-12-18 05:58｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1AQKt1t8qz/

@@ -1,3 +1,73 @@
+### 網傳「黑人母親在節目上為梁傑財案疑犯辯護」片段挪用無關舊影片
+
+*2026-12-19 09:24｜kayue*
+
+網上流傳一段被指是「黑人母親在節目上為梁傑財案疑犯辯護，被質問後語塞」的影片，實際上是2025年發佈的諷刺影片，該影片使用另一對談節目的片段，加入質問及對方語塞的內容。
+
+2026年11月25日，中國廚師梁傑財在紐約地鐵站遭三名未成年少年襲擊，留醫9天後傷重不治。 [1] 美執法當局未有公佈三名少年的種族背景，《美聯社》（AP）報導指至少一名被起訴者為非裔。有美籍亞裔倡議者要求當局調查時，考慮種族為其中一項可能成因。 [2-5]
+
+12月11日，Facebook專頁「曹長青」發佈帖文，宣稱在美國廣播公司（ABC）旗下節目《觀點》上「一個黑人母親為殺害華人廚師的3名黑人青少年辯護時，抱怨她和兒子住在白人社區遭到歧視」；又指一位男嘉賓質問她為何不住在黑人社區時，該母親語塞、主持立即暫停節目。
+
+帖文附上一段影片，影片女子表示，她11歲的黑人兒子曾被誤認為偷車賊，由於兒子要在所住的白人社區中跑步訓練，她不得不帶兒子去警局備案，以防孩子再懷疑及截查。一名男子打斷該女子發言，問她為何不住在黑人社區，是否覺得黑人社區不安全。隨後，另一位戴眼鏡，年齡稍長的黑人女性主持切入廣告，終止對話。帖文獲得超過2,800個讚好、201則留言、389次分享以及逾10.8 萬次觀看。 [6]
+
+12月12日，Facebook用戶「Fidel CC」在群組「我的祖國 · 中國」及「平台一文」發佈了相似的影片，並發文宣稱有黑人母親在訪談節目中被質問「你反種族歧視，為啥住全白人社區？」兩則帖文合計獲得281個讚好、39則留言、21次分享以及約6,200次觀看。 [7,8]
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---1-1.png&q=75" alt="圖1-3：Facebook專頁「曹長青」、Facebook用戶「Fidel CC」在群組「我的祖國 · 中國」及「平台一文」的帖文截圖。"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---2-1.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---3-1.png&q=75"></div>
+
+圖1-3：Facebook專頁「曹長青」、Facebook用戶「Fidel CC」在群組「我的祖國 · 中國」及「平台一文」的帖文截圖。
+
+「Fidel CC」發佈的影片畫面右上角及畫面下方有微博視頻號「@只加盐」的水印。在微博搜尋「只加盐」可找到同名用戶12月10日發佈的帖文及影片。 [9] 該帖文並未提供影片及資訊來源。有其他微博用戶在帖文下留言指影片為AI製作，另一用戶回覆、贊同該留言，並提及「Damon Imani」沒有上過《The View》的相關環節，也沒有當面質問過「Sunny Hostin」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---4-1.png&q=75" alt="圖4及5：微博用戶「只加盐」帖文及帖文下留言截圖。"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---5-2.png&q=75"></div>
+
+圖4及5：微博用戶「只加盐」帖文及帖文下留言截圖。
+
+「曹長青」的帖文聲稱片段截取自《ABC》旗下節目《觀點》，而微博用戶提及節目《The View》，可推斷指同一節目。在Google搜尋「ABC the view」，可找到節目的官方網頁。 [10] 點擊網頁底部的關聯連結，可跳轉至《ABC》的YouTube頻道。 [11,12] 點擊網頁底部的連結可跳轉至《The View》節目頻道。 [13] 描述顯示，《The View》是ABC旗下的名人、政客對談節目，由霍斯汀（Sunny Hostin）等人主持。 [14,15] 翻查該頻道發佈的影片，可找到一條發佈於2025年10月23日的節目片段。根據標題及簡介，節目中主持人們討論了Netflix新紀錄片《完美鄰居》（The Perfect Neighbor）。 [16,17]
+
+在Google搜尋「Netflix The Perfect Neighbor」，可找到《BBC新聞》的相關報導。報導提到，《完美鄰居》探討一宗2023年6月發生在美國佛羅里達州的槍殺案，當時白人女子洛林茨（Susan Lorincz）與其黑人鄰居歐文（Ajike Owens）發生爭執，然後隔著門射殺後者。 [18]
+
+上述《The View》的YouTube影片第3分10秒至3分40秒出現的黑人女性穿著、髮型都與網傳影片中的一致；其講述的兒子被誤認為是偷車賊的故事也相同（見圖6）。根據影片第2分28秒出現的人名字卡，該女性即為霍斯汀（見圖7）。但是在影片中，節目現場的主持人和嘉賓均為女性，並沒有網傳影片中的男子（見圖8）。霍斯汀發言結束後，節目也沒有立刻切入廣告。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---6-1.png&q=75" alt="圖6：網傳影片（上）及《The View》YouTube頻道影片（下）截圖對比，由Factcheck Lab合併。"></div><p align="center"><em>圖6：網傳影片（上）及《The View》YouTube頻道影片（下）截圖對比，由Factcheck Lab合併。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---7-1.png&q=75" alt="圖7及8：《The View》YouTube頻道影片截圖。"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---8.png&q=75"></div>
+
+圖7及8：《The View》YouTube頻道影片截圖。
+
+上文提到有微博用戶留言時提及「Damon Imani」，在Google搜尋該名字可找到有頻道驗證徽章的YouTube頻道「Damon Imani Clips」。 [19,20] 根據簡介，該頻道談論政治及社會時事議題，並包含原創的諷刺內容。 [21] 翻查該頻道發佈內容，可找到發佈於2025年10月24日的影片。 [22] 該影片與網傳影片內容一致，包括出現了打斷霍斯汀發言的男子，以及在霍斯汀語塞後，另一黑人女主持立刻切入廣告。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---9.jpg&q=75" alt="圖9：網傳影片（上）及YouTube影片（下）截圖，由Factcheck Lab合併。"></div><p align="center"><em>圖9：網傳影片（上）及YouTube影片（下）截圖，由Factcheck Lab合併。</em></p>
+
+該影片標記為AI生成，標題寫明「諷刺」（Satire），簡介亦提及內容為經編輯的諷刺影片。在Google逆向搜尋影片截圖，並未發現早於該YouTube頻道的影片發佈者。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---10.png&q=75" alt="圖10：YouTube影片截圖。"></div><p align="center"><em>圖10：YouTube影片截圖。</em></p>
+
+綜合以上判斷，網傳影片是2025年YouTube頻道「Damon Imani Clips」發佈的諷刺影片，與2026年發生的梁傑財遇害案無關。影片本身修改了節目《The View》的內容，片中女子被質問後語塞為經後製的內容，並非真實片段。
+
+另外，在Google搜尋「Damon Imani satire」可見《路透社》（Reuters）及事實查核機構Full Fact的查核報告，顯示該YouTube頻道的諷刺影片曾多次被挪用作錯誤宣稱。[23,24]
+
+2026年11月25日，中國廚師梁傑財在紐約地鐵站遭三名未成年少年襲擊後傷重不治。
+
+2026年12月網絡流傳影片，相關帖文宣稱「一個黑人母親為殺害華人廚師的3名黑人青少年辯護時，抱怨她和兒子住在白人社區遭到歧視」。
+
+經查核，網傳影片為2025年於YouTube發佈的諷刺影片，與2026年發生的梁傑財遇害案無關。
+
+該段黑人母親提到遭歧視的內容源自節目《The View》，其後被質問、語塞等內容均為後製，並非真實片段。
+
+綜合以上資料判斷，網傳「黑人母親在節目上為梁傑財案疑犯辯護」片段實為一年前舊影片，與梁傑財遇害案無關，而且並非真實節目片段。
+
+標籤：事實查核報告
+
+
+---
 ### 網傳「東京推人落軌案」韓文圖片實為AI生成
 
 *2026-12-12 05:25｜更新：2026-12-12 05:41｜kayue*
@@ -5899,81 +5969,5 @@ Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了�
 經查證，影片中兩段火箭墜毀片段均於2026年1月前已在網絡傳播，分別為俄羅斯及美國過去火箭發射失敗的片段。
 
 網傳影片挪用其他國家的舊片段，並非中國發射火箭失敗影片。
-
-標籤：事實查核報告
-
-
----
-### 帖文稱《CBC》描述馬杜羅為「民眾擁戴的人」說法源於譯文，並與報導內容不符
-
-*2026-01-30 15:22｜更新：2026-04-02 11:49｜kayue*
-
-社交媒體流傳帖文指《CBC》稱委內瑞拉總統馬杜羅為「民眾擁戴的人」，有關報導實際上來自《法新社》，內文亦沒有指馬杜羅是「民眾擁戴的人」。
-
-2026年1月3日，美軍空襲委內瑞拉首都卡拉卡斯（Caracas），並迅速捉走該國總統馬杜羅（Nicolás Maduro）及其妻子弗洛雷斯（Cilia Flores）。 [1,2]
-
-2026年1月12日，Threads用戶「Wai Kuen Gary Wong」發文宣稱《加拿大廣播公司》（CBC）指「委內瑞拉獨裁者馬杜羅是『民眾擁戴的人』！」。帖文獲得1,144個讚好、87個留言、70次分享及超過2.3萬次瀏覽。 [3] 同日Facebook用戶「Philip Ma」亦發佈相同帖文，帖文獲得263個表情反應、17個留言及38次分享。 [4]
-
-上述兩則帖文均無提供資料來源。在Google搜尋「CBC 馬杜羅 民眾擁戴的人」，可發現Facebook專頁「雪行者2」於2026年1月5日發佈以粵語書寫的類似帖文，同樣指《CBC》稱馬杜羅是「民眾擁戴的人」，並附上一張截圖。帖文獲得431個表情反應（以「哈哈」為主）、72個留言及17次分享。 [5]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FThreads-waikuengary.png&q=75" alt="圖1-3：Threads用戶「Wai Kuen Gary Wong」、Facebook用戶「Philip Ma」及專頁「雪行者2」帖文截圖。"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FFacebook-Philip-Ma.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FFacebook----2.png&q=75"></div>
-
-圖1-3：Threads用戶「Wai Kuen Gary Wong」、Facebook用戶「Philip Ma」及專頁「雪行者2」帖文截圖。
-
-上述三則帖文中，僅「雪行者2」提供截圖作為資料來源。該圖片顯示為一則X（前稱Twitter）帖文截圖，來自《加拿大國際廣播電臺》（Radio-Canada，即《CBC》法語部門）的帳戶「Radio-Canda Info」。 [6] 在該帳戶搜尋「Nicolas Maduro」並把結果限制在2026年1月3日至5日期間，可找到該截圖顯示的帖文。 [7]
-
-該則《Radio-Canada》的X帖文於1月4日發佈，原文使用法語，而X提供的英語翻譯與「雪行者2」提供的截圖相同。 [8]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FX-Radio-Canada-Info-original.png&q=75" alt="圖4-5：X帳戶「Radio-Canada Info」帖文截圖。"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FX-Radio-Canada-Info-translated.png&q=75"></div>
-
-圖4-5：X帳戶「Radio-Canada Info」帖文截圖。
-
-該帖文原文為「Nicolas Maduro, l’homme du peuple à la poigne de fer」，X翻譯成英語為「Nicolas Maduro, the man of the people with an iron grip」。該帖文亦附上一條連結，點擊可見為《Radio-Canada》網站上的法語報導，帖文內容為該報導之標題。 [9]
-
-文章來自《法新社》（Agence France-Presse, AFP），搜尋文章首段，可找到不同媒體均有使用同一報導，惟其標題較長。 [10-12] 以下為《Radio-Canada》所用之法語標題，及以Google翻譯成英語和中文的版文： [13]
-
-以下則為另外三個媒體所用標題及相應翻譯： [14]
-
-比較兩種語言的譯本可見，兩個標題接近，前者較短及把焦點放在馬杜羅身上，後者則強調其倒台。兩者對馬杜羅的描述均為「鐵腕統治」及「人民領袖」，其中「鐵腕統治」（原文為「à la poigne de fer」，X翻譯為「iron grip」，見圖5） 與「民眾擁戴的人」的正面意思有衝突。
-
-上述翻譯中「人民領袖」一詞原文為「homme du peuple」一詞，英譯則為「man of the people」，在英語中有「（看似）了解一般人並受其喜歡的人」的意思 [15,16] ，為網傳帖文指馬杜羅被描述為「民眾擁戴的人」的原因。
-
-在上述《Radio-Canada》的文章中搜尋「homme du peuple」一詞，可見內文僅出現一次，在第三段，該句為：
-
-以Google翻譯成英語及中文分別為[17]：
-
-「這位63歲的前公車司機身材高大，自豪地留著小鬍子，他經常回憶自己的出身，並喜歡塑造自己平易近人、樸實無華的形象。」
-
-使用另一翻譯網站DeepL譯為英語及中文則分別為： [18]
-
-結合兩個網站的中英文翻譯判斷，「homme du peuple」出現的脈絡為指馬杜羅希望塑造自己「與一般人相似」的形象，並以「simple et terre-à-terre」（英譯為「simple and down-to-earth」）描述這個形象。
-
-撰寫上述《法新社》報導之記者為霍特（Patrick Fort），搜尋其名字及相關字眼並把結果限制在2026年1月4日前 [19] ，可找到他同日為《法新社》撰寫之英語報導。 [20]
-
-該報導中「man of the people」一詞出現兩次。第一句稱馬杜羅以鐵腕統治（ruled with an iron fist）同時希望塑造自己為一個謙虛、「屬於人民的人」之形象（portray himself as a humble man of the people）。 [21] 第二句則指馬杜羅努力建立他「貼近一般人、屬於人民的人」（earthy man of the people）的形象，例如公開對棒球及薩爾薩舞（salsa）的熱愛等。 [22]
-
-整篇報導亦沒有任何內容顯示馬杜羅受民眾擁戴，反而有多處對他的批評，包括：
-
-透過Google翻譯理解上述《法新社》法語報導，當中亦提到2018及2024年兩次具爭議的選舉引起示威，並受到馬杜羅以他控制的警察及司法機構嚴厲打壓。 [26]
-
-從《法新社》法語報導相關譯文及同一記者英文報導的脈絡判斷，有關標題並非稱馬杜羅為「民眾擁戴的人」。若根據《Radio-Canada》X帖文英語翻譯中的「man of the people」一詞宣稱《CBC》描述馬杜羅是「民眾擁戴的人」，說法與相關報導內容不符，亦跟標題提及的「鐵腕統治」意思有衝突，說法並不準確。
-
-2026年1月初，委內瑞拉總統馬杜羅被美軍捉走後，社交媒體流傳帖文指加拿大《CBC》稱其為「民眾擁戴的人」。
-
-經搜尋，說法源自《CBC》法語部門《Radio-Canada》一則X帖文，原文相關法語報導之標題，英譯以「man of the people」一詞描述馬杜羅。
-
-該報導為《法新社》供稿，有其他使用該稿件之媒體用上類似標題，並同樣描述馬杜羅採取「鐵腕統治」，與「民眾擁戴的人」的正面意思有衝突。
-
-檢視文章內容，涉及的法語詞「homme du peuple」僅在內文出現一次。透過Google及DeepL分別翻譯成中文及英語理解，該詞出現的脈絡為指馬杜羅希望塑造自己與一般人相似的形象，而非指他是「民眾擁戴的人」。
-
-另外，該《法新社》記者同日亦有撰寫英語報導，提及馬杜羅打壓反對聲音、選舉被指舞弊等，並無宣稱他受民眾擁戴。
-
-有關帖文指《CBC》描述馬杜羅為「民眾擁戴的人」，說法並不準確。
 
 標籤：事實查核報告

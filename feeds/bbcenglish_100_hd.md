@@ -30,11 +30,11 @@ The hit Channel 4 show was cancelled after the BBC revealed rape allegations, wh
 
 
 ---
-### Grooming gangs made victims 'dig their own graves', inquiry told
+### Release of new Epstein files faces uncertain path even with new law, legal experts say
 
-*2026-12-18 22:46*
+*2026-12-19 03:33*
 
-Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.
+The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
 
 
 ---
@@ -62,14 +62,6 @@ Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being fo
 
 
 ---
-### Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?
-
-*2026-12-18 16:36*
-
-Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
-
-
----
 ### You love your partner, but who wins the fight over where to spend Christmas?
 
 *2026-12-19 01:09*
@@ -86,11 +78,19 @@ Millennials flocked to the Mexican vacation spot during Covid, but locals say a 
 
 
 ---
-### Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride
+### Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?
 
-*2026-12-18 21:12*
+*2026-12-18 16:36*
 
-Police Scotland say a 21-year-old woman and a nine-year-old girl were also taken to hospital by ambulance.
+Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
+
+
+---
+### Grooming gangs made victims 'dig their own graves', inquiry told
+
+*2026-12-18 22:46*
+
+Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.
 
 
 ---
@@ -110,19 +110,19 @@ Hong Kong activist Joshua Wong’s letters to friends have become a way to hold 
 
 
 ---
+### Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride
+
+*2026-12-18 21:12*
+
+Police Scotland say a 21-year-old woman and a nine-year-old girl were also taken to hospital by ambulance.
+
+
+---
 ### Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
 
 *2026-12-19 00:16*
 
 Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
-
-
----
-### Release of new Epstein files face uncertain path even with new law, legal experts say
-
-*2026-12-19 03:33*
-
-The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
 
 
 ---
@@ -222,11 +222,11 @@ Finn Russell scores two tries and enjoys a 100% success rate with the boot as Ba
 
 
 ---
-### Fernandez v Cherki - Man City's revolving door at number 10
+### The future is now? Breaking down Netflix's £3.1bn World Cup swoop
 
-*2026-12-19 07:39*
+*2026-12-18 20:14*
 
-BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.
+BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.
 
 
 ---

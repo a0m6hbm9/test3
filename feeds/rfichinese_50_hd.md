@@ -6,7 +6,7 @@
 
 发表时间： 19/12/2026 - 10:18
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1e0b5f64-fb8d-11f1-87eb-dda51d11c6f2/w:1024/p:16x9/AP19138369123392.jpg?w=1200&ssl=1&quality=75" alt="In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen"></div><p align="center"><em>In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1e0b5f64-fb8d-11f1-87eb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP19138369123392.jpg&q=75" alt="In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen"></div><p align="center"><em>In this May 8, 2019, photo, pigs sit in a barn at a pig farm in Panggezhuang village in northern China's Hebei province. Pork lovers worldwide are wincing at prices that have jumped by up to 40 percen</em></p>
 
 在这张拍摄于2019年5月8日的照片中，猪群待在中国北方河北省庞各庄村一家养猪场的圈舍内。由于中国在庞大的生猪养殖群体中努力扑灭非洲猪瘟，导致猪肉价格飙升了多达40%，这让全球各地的猪肉爱好者感到苦不堪言，也给全球肉类市场带来了巨大冲击。（美联社照片/Mark Schiefelbein） AP - Mark Schiefelbein
 
@@ -58,7 +58,7 @@
 
 发表时间： 19/12/2026 - 10:21
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/00adae56-9ead-11f0-9808-005056a97e36/w:1024/p:16x9/AP21118738727960.jpg?w=1200&ssl=1&quality=75" alt="2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。"></div><p align="center"><em>2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F00adae56-9ead-11f0-9808-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FAP21118738727960.jpg&q=75" alt="2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。"></div><p align="center"><em>2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。</em></p>
 
 2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。 AP - John Minchillo
 
@@ -86,7 +86,7 @@
 
 发表时间： 19/12/2026 - 10:14
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/62dfd140-f5dc-11f0-b4ca-005056a97e36/w:1024/p:16x9/Capture-3289.jpg?w=1200&ssl=1&quality=75" alt="民众党籍立委黄国昌资料图片"></div><p align="center"><em>民众党籍立委黄国昌资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F62dfd140-f5dc-11f0-b4ca-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FCapture-3289.jpg&q=75" alt="民众党籍立委黄国昌资料图片"></div><p align="center"><em>民众党籍立委黄国昌资料图片</em></p>
 
 民众党籍立委黄国昌资料图片 © 网络图片
 
@@ -148,7 +148,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 19/12/2026 - 09:38
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2a84cce4-c4fb-11f1-adcc-53993c5f1f18/w:1024/p:16x9/000-C6VH7ZR.jpg?w=1200&ssl=1&quality=75" alt="资料图片：2026年8月25日，在日本东京霞关地区。"></div><p align="center"><em>资料图片：2026年8月25日，在日本东京霞关地区。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2a84cce4-c4fb-11f1-adcc-53993c5f1f18%2Fw%3A1024%2Fp%3A16x9%2F000-C6VH7ZR.jpg&q=75" alt="资料图片：2026年8月25日，在日本东京霞关地区。"></div><p align="center"><em>资料图片：2026年8月25日，在日本东京霞关地区。</em></p>
 
 资料图片：2026年8月25日，在日本东京霞关地区。 AFP - PHILIP FONG
 
@@ -174,7 +174,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 18/12/2026 - 23:53 更改时间： 19/12/2026 - 00:40
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cefec8f4-fb35-11f1-9821-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg?w=1200&ssl=1&quality=75" alt="2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcefec8f4-fb35-11f1-9821-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg&q=75" alt="2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
 
 2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。 via REUTERS - RIE KIKUCHI
 
@@ -374,7 +374,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 19/12/2026 - 00:39 更改时间： 19/12/2026 - 00:40
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/58d31744-faf3-11f1-9fcc-dda51d11c6f2/w:1024/p:16x9/AP26352488071899.jpg?w=1200&ssl=1&quality=75" alt="A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I"></div><p align="center"><em>A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F58d31744-faf3-11f1-9fcc-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26352488071899.jpg&q=75" alt="A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I"></div><p align="center"><em>A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I</em></p>
 
 2026年12月18日星期五，在纽约布鲁克林区的一家殡仪馆外，有人前来将一个花圈摆放在中餐厨师梁杰财的照片前。（美联社照片/Yuki Iwamura） AP Photo/Yuki Iwamura - Yuki Iwamura
 
@@ -408,7 +408,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 18/12/2026 - 23:32
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/eb10a0a6-fb32-11f1-9c4d-93f4f5b28d02/w:1024/p:16x9/HZxokI0WwAAezUF.jpg?w=1200&ssl=1&quality=75" alt="好莱坞科幻影片『沙丘3』剧照"></div><p align="center"><em>好莱坞科幻影片『沙丘3』剧照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Feb10a0a6-fb32-11f1-9c4d-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FHZxokI0WwAAezUF.jpg&q=75" alt="好莱坞科幻影片『沙丘3』剧照"></div><p align="center"><em>好莱坞科幻影片『沙丘3』剧照</em></p>
 
 好莱坞科幻影片『沙丘3』剧照 © Twitter
 
@@ -440,7 +440,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 18/12/2026 - 22:24
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/710ed0ce-fb29-11f1-83c6-93f4f5b28d02/w:1024/p:16x9/2026-12-10T202633Z-1077299773-RC2SKOAUPROP-RTRMADP-3-MEGASPEED-NVIDIA-SHAO.jpg?w=1200&ssl=1&quality=75" alt="The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore"></div><p align="center"><em>The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F710ed0ce-fb29-11f1-83c6-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T202633Z-1077299773-RC2SKOAUPROP-RTRMADP-3-MEGASPEED-NVIDIA-SHAO.jpg&q=75" alt="The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore"></div><p align="center"><em>The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore</em></p>
 
 The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore REUTERS - SUHAIMI ABDULLAH
 
@@ -472,7 +472,7 @@ The Ocean Financial Centre building, where the registered office address of Sing
 
 发表时间： 18/12/2026 - 22:39
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg?w=1200&ssl=1&quality=75" alt="France"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75" alt="France"></div><p align="center"><em>France</em></p>
 
 France © 网络
 
@@ -504,7 +504,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 18/12/2026 - 22:31
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02/w:1024/p:16x9/2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg?w=1200&ssl=1&quality=75" alt="Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington"></div><p align="center"><em>Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg&q=75" alt="Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington"></div><p align="center"><em>Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington</em></p>
 
 Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington REUTERS - Evelyn Hockstein
 
@@ -538,7 +538,7 @@ Senate Democratic Leaders preview the vision of the new Democratic majority on C
 
 发表时间： 18/12/2026 - 22:28
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e5ec1a78-fb29-11f1-ad06-93f4f5b28d02/w:1024/p:16x9/2026-12-18T155439Z-1178617322-RC2WYOAE8S6P-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg?w=1200&ssl=1&quality=75" alt="Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba"></div><p align="center"><em>Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe5ec1a78-fb29-11f1-ad06-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T155439Z-1178617322-RC2WYOAE8S6P-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg&q=75" alt="Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba"></div><p align="center"><em>Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba</em></p>
 
 Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba Reuters - Emilie Madi
 
@@ -582,7 +582,7 @@ Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba Reut
 
 发表时间： 18/12/2026 - 22:35
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/9b055e78-e794-11f1-aba5-13439ca2fe89/w:1024/p:16x9/cau-14.jpg?w=1200&ssl=1&quality=75" alt="A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones"></div><p align="center"><em>A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9b055e78-e794-11f1-aba5-13439ca2fe89%2Fw%3A1024%2Fp%3A16x9%2Fcau-14.jpg&q=75" alt="A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones"></div><p align="center"><em>A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones</em></p>
 
 A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones via REUTERS - VANTOR
 
@@ -678,7 +678,7 @@ A satellite image shows bridge linking Russia and Crimea that was hit by Ukraini
 
 *2026-12-18 15:21｜林兰*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 16:21
 
@@ -936,7 +936,7 @@ Podcast © FMM
 
 发表时间： 18/12/2026 - 16:03 更改时间： 18/12/2026 - 16:04
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/58d31744-faf3-11f1-9fcc-dda51d11c6f2/w:1024/p:16x9/AP26352488071899.jpg?w=1200&ssl=1&quality=75" alt="A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I"></div><p align="center"><em>A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F58d31744-faf3-11f1-9fcc-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26352488071899.jpg&q=75" alt="A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I"></div><p align="center"><em>A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I</em></p>
 
 2026年12月18日星期五，在纽约布鲁克林区的一家殡仪馆外，有人前来将一个花圈摆放在中餐厨师梁杰财的照片前。（美联社照片/Yuki Iwamura） AP Photo/Yuki Iwamura - Yuki Iwamura
 
@@ -962,7 +962,7 @@ Podcast © FMM
 
 千呼万唤始出来! 胡雪杨导演与作家严歌苓合作的电影『武汉2020—天边』，即将在文革六十周年岁末推出。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/fb2edd06-f428-11f1-8758-af8654021c81/w:1024/p:16x9/5cc81833-901b-4e43-b075-f9de45dcc744.jpg?w=1200&ssl=1&quality=75" alt="影片『武汉2000——天边』剧照。"></div><p align="center"><em>影片『武汉2000——天边』剧照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffb2edd06-f428-11f1-8758-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F5cc81833-901b-4e43-b075-f9de45dcc744.jpg&q=75" alt="影片『武汉2000——天边』剧照。"></div><p align="center"><em>影片『武汉2000——天边』剧照。</em></p>
 
 影片『武汉2000——天边』剧照。 © 胡雪杨提供
 
@@ -972,7 +972,7 @@ Podcast © FMM
 
 胡雪杨用了整整十八年时间拍摄了『童年往事』、『牵牛花』和『上海一九七六』文革三部曲。第一部《童年往事》获1990年奥斯卡大学生电影节最佳故事片，但从未公映，最后一部纪念文革爆发四十周年、文革结束三十周年而作，送审至今20年，到今年2026年，文革爆发五十周年、文革结束六十周年……继续被封杀 !
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/97fb71f4-f428-11f1-b53e-af8654021c81/w:1024/34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg?w=1200&ssl=1&quality=75" alt="影片『上海1976』女主角之一。图中场景为中学教学楼过道。"></div><p align="center"><em>影片『上海1976』女主角之一。图中场景为中学教学楼过道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F97fb71f4-f428-11f1-b53e-af8654021c81%2Fw%3A1024%2F34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg&q=75" alt="影片『上海1976』女主角之一。图中场景为中学教学楼过道。"></div><p align="center"><em>影片『上海1976』女主角之一。图中场景为中学教学楼过道。</em></p>
 
 影片『上海1976』女主角之一。图中场景为中学教学楼过道。 © 胡雪杨提供
 
@@ -982,7 +982,7 @@ Podcast © FMM
 
 而同时推出的重头大戏，就是他与严歌苓合作的四十二集系列电影『武汉2020—天边』，这是一部近六小时，每集8—10分钟的非纪录片、非故事片的全新电影! 先在流媒体上线，最终将剪辑合成一部两小时或上下集的三小时电影。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/63f86402-f423-11f1-8834-f11af202405b/w:1024/fbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg?w=1200&ssl=1&quality=75" alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F63f86402-f423-11f1-8834-f11af202405b%2Fw%3A1024%2Ffbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg&q=75" alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
 
 2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。 © 胡雪杨提供
 
@@ -998,7 +998,7 @@ Podcast © FMM
 
 电影《交错》有八个故事，漂泊者、自杀者、小偷、恋人、异乡人……，来自不同族裔和不同阶层，命运却在巴黎的某个公共交通的时空间鬼使神差般交错。导演说：这其实是“人在多维时空与神的相遇”。难怪在诸神的故乡、爱神的发源地引起强烈共鸣！
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/701db7e0-f424-11f1-bb82-efe0e62d6892/w:1024/501943d2-1266-4c0a-a542-e71031dfdc85.jpg?w=1200&ssl=1&quality=75" alt="胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。"></div><p align="center"><em>胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F701db7e0-f424-11f1-bb82-efe0e62d6892%2Fw%3A1024%2F501943d2-1266-4c0a-a542-e71031dfdc85.jpg&q=75" alt="胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。"></div><p align="center"><em>胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。</em></p>
 
 胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。 © 胡雪杨提供
 
@@ -1022,7 +1022,7 @@ Podcast © FMM
 
 当时他还在想：“既然我回到中国，我不如在中国悄悄地拍，反而拍得更好。但是我是一个多么天真和愚蠢的人，既然不让我在国外拍，怎么会让我在中国拍？”
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6f1fb9e4-f42c-11f1-8d85-efe0e62d6892/w:1024/df16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg?w=1200&ssl=1&quality=75" alt="『武汉2020——天边』剧照。"></div><p align="center"><em>『武汉2020——天边』剧照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6f1fb9e4-f42c-11f1-8d85-efe0e62d6892%2Fw%3A1024%2Fdf16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg&q=75" alt="『武汉2020——天边』剧照。"></div><p align="center"><em>『武汉2020——天边』剧照。</em></p>
 
 『武汉2020——天边』剧照。 © 胡雪杨提供
 
@@ -1046,7 +1046,7 @@ Podcast © FMM
 
 导演本人大疫之年的监控历险与剧本中五个故事穿插交错……被跟踪被隔离被告密被监视，在导演亲述的历险片断和影片魔幻般的悲怆故事中穿梭起伏挣扎沉沦执拗坚守……
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b5abc872-f42b-11f1-bb17-f11af202405b/w:1024/f6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5abc872-f42b-11f1-bb17-f11af202405b%2Fw%3A1024%2Ff6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg&q=75"></div>
 
 『武汉2020——天边』剧照。 © 胡雪杨提供
 
@@ -1062,7 +1062,7 @@ Podcast © FMM
 
 胡雪扬、严歌苓的个人命运也因这场始于武汉的新冠疫情发生巨大变异。胡雪杨，一个第六代导演的宣言者，以执导多部大片闻名，也因手笔不凡的『上海1976』遭至冷遇，原准备在海外拍摄『武汉2020—手机日记』，记录这场悲剧，却被骗回去“管理起来”。而常年与国内知名导演合作的著名作家严歌苓，痛心于吹哨人李文亮医生之死，愤笔写下『瞒瞒瞒』：“坏事瞒着瞒着就化了的，大事瞒着瞒着就变小的，再瞒一瞒吧。可这病毒只有三微米，什么样的遮天手掌能捂得住？”……严歌苓自此不能自由进出她的故乡。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/129e4a14-f42c-11f1-a414-af8654021c81/w:1024/fa8240a7-2806-4118-a846-8c257b18115d.jpg?w=1200&ssl=1&quality=75" alt="胡雪杨导演工作照。"></div><p align="center"><em>胡雪杨导演工作照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F129e4a14-f42c-11f1-a414-af8654021c81%2Fw%3A1024%2Ffa8240a7-2806-4118-a846-8c257b18115d.jpg&q=75" alt="胡雪杨导演工作照。"></div><p align="center"><em>胡雪杨导演工作照。</em></p>
 
 胡雪杨导演工作照。 © 胡雪杨提供
 
@@ -1714,7 +1714,7 @@ G20峰会成员国首脑合影。 © REUTERS - Jonathan Ernst摄影
 
 发表时间： 17/12/2026 - 22:37
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d43e6342-fa22-11f1-b938-216aed18483f/w:1024/p:16x9/2026-12-17T122852Z-1975656410-RC2MKHAKRUYY-RTRMADP-3-EU-TIKTOK-TECH.jpg?w=1200&ssl=1&quality=75" alt="图为智能手机上的TikTok应用图标。"></div><p align="center"><em>图为智能手机上的TikTok应用图标。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd43e6342-fa22-11f1-b938-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T122852Z-1975656410-RC2MKHAKRUYY-RTRMADP-3-EU-TIKTOK-TECH.jpg&q=75" alt="图为智能手机上的TikTok应用图标。"></div><p align="center"><em>图为智能手机上的TikTok应用图标。</em></p>
 
 图为智能手机上的TikTok应用图标。 REUTERS - Dado Ruvic
 
@@ -1750,7 +1750,7 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 发表时间： 17/12/2026 - 22:32
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5b0c2a7e-fa61-11f1-96ec-216aed18483f/w:1024/p:16x9/2026-12-14T154625Z-687684427-RC2Q7PA1B6VM-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5b0c2a7e-fa61-11f1-96ec-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T154625Z-687684427-RC2Q7PA1B6VM-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。</em></p>
 
 2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。 REUTERS - Marco Bello
 
@@ -1790,13 +1790,13 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 发表时间： 17/12/2026 - 09:50
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6c83c5c0-f9f6-11f1-87db-93f4f5b28d02/w:1024/p:16x9/17-12-%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B4%E5%86%85%E7%9A%84%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%BC%9A%E6%99%A4-%E6%9C%AA%E8%83%BD%E4%B8%BA%E4%B8%A4%E5%9B%BD%E7%83%AD%E7%82%B9%E9%97%AE%E9%A2%98%E5%B8%A6%E6%9D%A5%E7%AA%81%E7%8E%BB-%E8%B7%AF%E9%80%8F%E7%A4%BE%E5%9B%BE%E7%89%87.jpg?w=1200&ssl=1&quality=75" alt="习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。"></div><p align="center"><em>习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c83c5c0-f9f6-11f1-87db-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F17-12-%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3%25E4%25B8%258E%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE%25E5%25B9%25B4%25E5%2586%2585%25E7%259A%2584%25E7%25AC%25AC%25E5%259B%259B%25E6%25AC%25A1%25E4%25BC%259A%25E6%2599%25A4-%25E6%259C%25AA%25E8%2583%25BD%25E4%25B8%25BA%25E4%25B8%25A4%25E5%259B%25BD%25E7%2583%25AD%25E7%2582%25B9%25E9%2597%25AE%25E9%25A2%2598%25E5%25B8%25A6%25E6%259D%25A5%25E7%25AA%2581%25E7%258E%25BB-%25E8%25B7%25AF%25E9%2580%258F%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75" alt="习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。"></div><p align="center"><em>习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。</em></p>
 
 习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。 © 路透社供图
 
 美方直至今(17日)天中午仍未就特朗普与习近平今次以晚宴方式进行的年内第四次会晤发表公告，但从双方的媒体报道中，均未见提及将於下月10日到期的贸易休战协议可获延长，人工智能(AI)管制亦未有共识，「习特四会」成果显然不彰。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cd0d0b90-f9f6-11f1-95ab-dda51d11c6f2/w:1024/17-12-%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%B3-%E5%9C%A8%E5%B3%B0%E4%BC%9A%E6%9C%9F%E9%97%B4%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3-%E5%B7%A6-%E7%83%AD%E6%83%85%E6%8F%A1%E6%89%8B-%E4%BD%86%E5%A4%96%E7%95%8C%E7%9C%8B%E6%9D%A5%E4%BC%BC-%E6%8B%97%E6%89%8B%E7%93%9C-%E8%B0%81%E8%83%9C%E8%B0%81%E8%B4%9F-%E8%A8%80%E4%BA%BA%E4%BA%BA%E6%AE%8A-%E6%B3%95%E6%96%B0%E7%A4%BE%E5%9B%BE%E7%89%87.jpg?w=1200&ssl=1&quality=75" alt="美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。"></div><p align="center"><em>美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcd0d0b90-f9f6-11f1-95ab-dda51d11c6f2%2Fw%3A1024%2F17-12-%25E7%25BE%258E%25E5%259B%25BD%25E6%2580%25BB%25E7%25BB%259F%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE-%25E5%258F%25B3-%25E5%259C%25A8%25E5%25B3%25B0%25E4%25BC%259A%25E6%259C%259F%25E9%2597%25B4%25E4%25B8%258E%25E4%25B8%25AD%25E5%259B%25BD%25E5%259B%25BD%25E5%25AE%25B6%25E4%25B8%25BB%25E5%25B8%25AD%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3-%25E5%25B7%25A6-%25E7%2583%25AD%25E6%2583%2585%25E6%258F%25A1%25E6%2589%258B-%25E4%25BD%2586%25E5%25A4%2596%25E7%2595%258C%25E7%259C%258B%25E6%259D%25A5%25E4%25BC%25BC-%25E6%258B%2597%25E6%2589%258B%25E7%2593%259C-%25E8%25B0%2581%25E8%2583%259C%25E8%25B0%2581%25E8%25B4%259F-%25E8%25A8%2580%25E4%25BA%25BA%25E4%25BA%25BA%25E6%25AE%258A-%25E6%25B3%2595%25E6%2596%25B0%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75" alt="美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。"></div><p align="center"><em>美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。</em></p>
 
 美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。 © 法新社图
 
@@ -1834,7 +1834,7 @@ G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国�
 
 发表时间： 16/12/2026 - 23:39 更改时间： 16/12/2026 - 23:43
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/95d09ca0-f9a1-11f1-84b9-c96e65c7c051/w:1024/p:16x9/2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg?w=1200&ssl=1&quality=75" alt="2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F95d09ca0-f9a1-11f1-84b9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg&q=75" alt="2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em></p>
 
 2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。 REUTERS - Jonathan Ernst
 
@@ -1888,7 +1888,7 @@ G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国�
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0af85c4c-f999-11f1-bc29-c96e65c7c051/w:1024/p:16x9/171678525665594.jpg?w=1200&ssl=1&quality=75" alt="Chine"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0af85c4c-f999-11f1-bc29-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F171678525665594.jpg&q=75" alt="Chine"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 

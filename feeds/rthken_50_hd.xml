@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-19T16:33:00+08:00</updated>
+  <updated>2026-12-19T17:27:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882141-20261219.htm</id>
+    <title>Anthropic moves to rein in AI advances</title>
+    <updated>2026-12-19T17:27:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>Anthropic moves to rein in AI advances
+</p>
+<p>2026-12-19 HKT 17:27
+</p>
+<p align="center"><img alt="Anthropic is limiting Claude's AI research capabilities to tackle the spread of 'compute multipliers'. File photo: Reuters" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882141_1_20261219120859.jpg&q=75"/>
+</p>
+<p>Anthropic is limiting Claude's AI research capabilities to tackle the spread of 'compute multipliers'. File photo: Reuters
+</p>
+<p>Anthropic is expanding safeguards on the use of Claude for AI research and will block pretraining research in its next Opus model for large language models, a move aimed at preventing rapid, hard-to-control advances in AI. Under the new policy announced on Friday, Claude will refuse requests related to pretraining, the first stage of building large language models. The blocked areas include training data, tokenisers, model architectures, optimisers and scaling at all model sizes. Anthropic said it will also change how it trains its publicly released models so that they improve more slowly at this kind of work. The company aims to keep new models from moving far beyond the capabilities of Claude Opus 5.5 in this area. Anthropic is limiting Claude's AI research capabilities to tackle the issue of "compute multipliers", which are algorithmic improvements that let developers train a model with less computing power. It believes that chips are produced in a small number of specialised factories and it is relatively easy to control their dissemination, but compute multipliers are ideas that can spread through published papers, leaked material, shared code, or by researchers changing jobs. They cannot be recalled once they are public. The company also warned that AI is getting better at finding these shortcuts, so work that once took experts more than a year could soon take a model only a few hours. Anthropic said it would not block all AI research and claimed that coding and machine-learning work on models other than LLMs, including financial models, recommendation systems, or fraud prevention tools are not targeted. Anthropic has also delayed its next major pretraining run by at least six weeks and is testing a 14-day wait before using any new advanced model to help build its successors, a step aimed at recursive self-improvement. (Reuters)
+</p>
+<p>Edited by Edmond Fong
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882141-20261219.htm"/>
+    <summary>Anthropic is expanding safeguards on the use of Claude for AI research and will block pretraining research in its next O...</summary>
+    <published>2026-12-19T17:27:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882131-20261219.htm</id>
     <title>Gradual resumption of eClass services days after hack</title>
@@ -57,16 +79,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882148-20261219.htm</id>
     <title>Cold weather warning in force</title>
-    <updated>2026-12-19T09:29:10.143428+00:00</updated>
+    <updated>2026-12-19T09:55:24.077101+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p><a href="#" </a> <a href="#" </a>
 </p>
 <p>Cold weather warning in force
 </p>
 <p>2026-12-19 HKT 16:22
-</p>
-<p align="center"><img alt="Temperatures are expected to fall to 10 to 11 degrees Celsius over the next two days in urban ares. Photo: RTHK" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882148_1_20261219162231.jpg&q=75"/>
-</p>
-<p>Temperatures are expected to fall to 10 to 11 degrees Celsius over the next two days in urban ares. Photo: RTHK
 </p>
 <p>The Hong Kong Observatory issued the cold weather warning at 11.45am on Saturday. Rain is expected as a cold front moves across the coast of Guangdong with temperatures forecast to drop further later in the day. Urban temperatures are expected to fall to around 10 to 11 degrees Celsius on Sunday and Monday. "Temperatures over high ground may even be close to the freezing point," the observatory said. The Social Welfare Department is reminding the elderly to take precautions during the cold spell and urging residents to check on neighbours who live alone. The Department of Health has also urged people with chronic illnesses, especially those with untreated hypothyroidism, to take extra care to stay warm in the cold weather. The observatory forecasts temperature to go up above 20 degrees by next week.
 </p>
@@ -1115,27 +1135,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1881949-20261217.htm"/>
     <summary>The European Central Bank (ECB) raised interest rates on Thursday to combat an energy price-induced inflation surge and...</summary>
     <published>2026-12-17T22:34:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1881946-20261217.htm</id>
-    <title><![CDATA[Kenneth Fok elected as new SF&OC president]]></title>
-    <updated>2026-12-18T20:55:30.045328+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>Kenneth Fok elected as new SF&OC president
-</p>
-<p>2026-12-17 HKT 21:45
-</p>
-<p align="center"><img alt="Kenneth Fok succeeds his father as head of the Sports Federation & Olympic Committee of Hong Kong, China. Photo courtesy of SF&OC" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881946_1_20261217213010.jpg&q=75"/>
-</p>
-<p>Kenneth Fok succeeds his father as head of the Sports Federation & Olympic Committee of Hong Kong, China. Photo courtesy of SF&OC
-</p>
-<p>Lawmaker Kenneth Fok was elected as the new president of the Sports Federation & Olympic Committee of Hong Kong, China (SF&OC) on Thursday. He succeeded his father Timothy Fok, who stepped down from the position after 28 years. Kenneth Fok said the organisation will serve as a bridge between sports associations, athletes, the government and the international community. It'll also facilitate the development of athletes, he said. Kenneth Fok represents the sports, performing arts, culture and publication constituency in Legco.
-</p>
-<p>Edited by Edmond Fong
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1881946-20261217.htm"/>
-    <summary><![CDATA[Lawmaker Kenneth Fok was elected as the new president of the Sports Federation & Olympic Committee of Hong Kong, Chi...]]></summary>
-    <published>2026-12-17T21:45:00+08:00</published>
   </entry>
 </feed>

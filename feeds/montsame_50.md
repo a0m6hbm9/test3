@@ -80,6 +80,24 @@
 
 
 ---
+### 图格里克储蓄存款增加5.5万亿图格里克
+
+*2026-12-19 06:42｜lkhavgadulam*
+
+蒙通社乌兰巴托12月19日电，根据初步统计，截至今年11月底，图格里克储蓄存款总额达到30.2万亿图格里克，同比增长22.4%，增加5.5万亿图格里克；环比增长0.8%，增加2344亿图格里克。 ...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.mn%2Fcn%2Fimages%2Fog-default.jpg&q=75"></div>
+
+根据初步统计，截至今年11月底，图格里克储蓄存款总额达到30.2万亿图格里克，同比增长22.4%，增加5.5万亿图格里克；环比增长0.8%，增加2344亿图格里克。
+
+据国家统计局公布的数据显示，在图格里克储蓄存款中，个人储蓄占79.9%，为24.1万亿图格里克；企业及机构储蓄占20.1%，为6.1万亿图格里克。
+
+另一方面，外币储蓄存款总额为5.1万亿图格里克，同比下降5%，减少2711亿图格里克，但环比增加15亿图格里克。
+
+同期，根据初步统计，流通中的现金总额达到1.3万亿图格里克，同比增长5.2%，增加624亿图格里克；环比下降0.3%，减少36亿图格里克。
+
+
+---
 ### 英泰斯事务所年度专属客户会议圆满举行
 
 *2026-12-18 10:39｜Ariuka Ariunbold*
@@ -306,26 +324,6 @@
 
 
 ---
-### 蒙古球手特别款球衣以720万图格里克拍卖成交
-
-*2026-12-17 02:47｜Munkhtuul Banzragch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FRrVNofE2HmAiKFLHLddq8%E6%B2%99%E6%8B%89.png&q=75"></div>
-
-蒙通社乌兰巴托12月17日电 ，蒙古国国家男子篮球队队长、功勋运动员沙·恩和奥德目前效力于美国NBA发展联盟（NBA G League）的奥西奥拉魔术队（Osceola Magic）。近日，该球队将特别设计款比赛球衣公开拍卖。
-
-沙·恩和奥德在球队身披55号球衣，参加2026—2027赛季的比赛。此次拍卖的球衣是为庆祝球队吉祥物SWISH生日而特别设计的纪念款，除沙·恩和奥德的球衣外，还包括球队另外12名球员的球衣。
-
-此次拍卖通过线上平台进行，公众可以在线竞价。其中，沙·恩和奥德的球衣最终拍出2000美元，约合720万图格里克。与此同时，球队另外7名球员的球衣成交价均为100美元。
-
-值得一提的是，他的父亲、蒙古国功勋运动员策伦扎姆茨·沙拉夫扎姆茨在职业运动生涯中一直身披5号和55号球衣。沙·恩和奥德继承了父亲的球衣号码，以此表达对父亲的敬意，因此也选择了5号和55号作为自己的比赛号码。
-
-在美国大学篮球联赛期间，沙·恩和奥德曾先后效力于代顿大学飞人队（Dayton Flyers）和南卡罗来纳大学斗鸡队（South Carolina Gamecocks），均身披55号球衣；效力于旧金山大学唐斯队（San Francisco Dons）期间，则身披5号球衣。
-
-目前，他同时代表蒙古国家篮球队和NBA发展联盟（G League）的奥西奥拉魔术队参赛，继续身披55号球衣。
-
-
----
 ### 蒙古国迎来第100万名外国游客
 
 *2026-12-09 07:20｜Myagmardulam S*
@@ -457,6 +455,26 @@
 中国驻蒙古国大使馆参赞、乌兰巴托中国文化中心主任李峙在致辞中表示，中国烹饪技艺源远流长，植根于中华文明深厚的文化底蕴。中国饮食文化讲究顺应自然规律和时令变化，注重五味调和、保持食材本味以及精准掌握烹饪火候。同时，也强调人与自然和谐共生，以及人们通过饮食表达敬意、共享美食、增进彼此情谊。
 
 据了解，12月1日，联合国教科文组织保护非物质文化遗产政府间委员会第21届常会在中国福建省厦门市举行。会议审议并通过了中国申报的“中餐：中国人民烹饪与享用食物的相关知识和实践”，将其列入联合国教科文组织人类非物质文化遗产代表作名录。
+
+
+---
+### 蒙古球手特别款球衣以720万图格里克拍卖成交
+
+*2026-12-17 02:47｜Munkhtuul Banzragch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjCHgPWejDiHb1wms888g939740160_122249868908108374_7469585666467002814_n.jpg&q=75"></div>
+
+蒙通社乌兰巴托12月17日电 ，蒙古国国家男子篮球队队长、功勋运动员沙·恩和奥德目前效力于美国NBA发展联盟（NBA G League）的奥西奥拉魔术队（Osceola Magic）。近日，该球队将特别设计款比赛球衣公开拍卖。
+
+沙·恩和奥德在球队身披55号球衣，参加2026—2027赛季的比赛。此次拍卖的球衣是为庆祝球队吉祥物SWISH生日而特别设计的纪念款，除沙·恩和奥德的球衣外，还包括球队另外12名球员的球衣。
+
+此次拍卖通过线上平台进行，公众可以在线竞价。其中，沙·恩和奥德的球衣最终拍出2000美元，约合720万图格里克。与此同时，球队另外7名球员的球衣成交价均为100美元。
+
+值得一提的是，他的父亲、蒙古国功勋运动员策伦扎姆茨·沙拉夫扎姆茨在职业运动生涯中一直身披5号和55号球衣。沙·恩和奥德继承了父亲的球衣号码，以此表达对父亲的敬意，因此也选择了5号和55号作为自己的比赛号码。
+
+在美国大学篮球联赛期间，沙·恩和奥德曾先后效力于代顿大学飞人队（Dayton Flyers）和南卡罗来纳大学斗鸡队（South Carolina Gamecocks），均身披55号球衣；效力于旧金山大学唐斯队（San Francisco Dons）期间，则身披5号球衣。
+
+目前，他同时代表蒙古国家篮球队和NBA发展联盟（G League）的奥西奥拉魔术队参赛，继续身披55号球衣。
 
 
 ---
@@ -1157,33 +1175,3 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fd2c691600bdf28f1d181c72988eadb8f.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F375b48c9240a3b2fce52680b4d768825.png&q=75"></div>
-
-
----
-### 来自各国的牧民在蒙古国欢聚一堂
-
-*2026-08-17 19:26*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a82efe8bf985.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ffa1baedc4f4a690f75edd108d595b3cc.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F80fb885019b2d839c09bc4eb3064f982.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F1f66ad2cf2b7e720aaba7776137f8c23.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F0f2fbc795b070d088805e4291cff603a.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fcb6a6d1479aa4380227ad4071b89ff1b.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F33967a89774aaf4b49a116ab72138b6b.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ffc4aab6f3c0afa7fbfc1663e748b68a3.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fe8302f72ca7a666895fd42ab96f1f736.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fcef969e1616e9591ab6dbb26ee807f43.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F3283594701b734dc39e5b99dd1438551.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Ffd472a3e12b646a158c89e7270ab49a2.png&q=75"></div>

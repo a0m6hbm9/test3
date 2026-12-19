@@ -1,3 +1,61 @@
+### https://youtube.com/shorts/hQW-jQ2odIA?si=vpUjLK4enPFjk8XY
+
+*2026-12-19 09:32｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/hQW-jQ2odIA?si=vpUjLK4enPFjk8XY
+
+
+---
+### 5:30
+
+*2026-12-19 09:31｜Cofacts 真的假的（社群查核資料）*
+
+ily.bocaya.5@icloud.com》
+
+iMessage
+
+今天 下午 3:51
+
+立即聯繫 Apple 支援中心客
+
+服,以避免帳號被暫時凍結。
+
+請於2026/12/19 23:59 前
+
+處理。
+
+【Apple 安全中心】通知:系
+
+統在檢查你的Apple ID 時,
+
+發現一筆與平常購物習慣截然
+
+不同的可疑帳款。由於登入裝
+
+置紀錄異常,且交易的品項、
+
+數量及模式有明顯差異,系統
+
+已加強監控。
+
+請確認以下交易詳情:
+
+日期:2026/12/19
+
+商品:Apple Gift Card
+
+NT$3,000×30張(總計
+
+NT$90,000)
+
+狀態:扣款失敗,目前顯示為
+
+「等待付款」,款項尚未支付。
+
++ iMessage
+
+
+---
 ### https://x.com/i/status/2133899465937260849
 
 *2026-12-19 08:45｜Cofacts 真的假的（社群查核資料）*
@@ -801,19 +859,3 @@ https://youtube.com/shorts/FnpmtNmNCaQ?is=P47nNkACu0I7b8DN
 *2026-12-18 15:46｜Cofacts 真的假的（社群查核資料）*
 
 https://www.storm.mg/lifestyle/11192013?utm_source=threads&utm_medium=stormmedia_post&utm_campaign=261218
-
-
----
-### https://youtu.be/fZ2p8zACv2A
-
-*2026-12-18 15:26｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/fZ2p8zACv2A
-
-
----
-### https://torffa.com.tw/products/16077636821501222612571755
-
-*2026-12-18 15:22｜Cofacts 真的假的（社群查核資料）*
-
-https://torffa.com.tw/products/16077636821501222612571755

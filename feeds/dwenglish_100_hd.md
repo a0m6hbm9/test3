@@ -2,7 +2,7 @@
 
 *2026-12-19 09:22*
 
-While hosting South Korea's president, US President Donald Trump said he expected to meet Kim Jong Un. He also threatened to withdraw US troops from the allied country unless the two sides reached a deal over costs.
+While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.
 
 標籤：News
 

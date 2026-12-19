@@ -320,6 +320,188 @@
 
 
 ---
+### 埃及IMF融資計畫到期 分析：債務沉重與改革遲緩仍未解
+
+*2026-12-19 17:34｜更新：2026-12-19 17:46｜施婉清*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1244x900_wmky_0_C20261219000112.jpg&q=75" alt="埃及在2016年啟動IMF第一項EFF貸款計畫，並因應計畫條件，在當年11月開始實施浮動匯率。圖為開羅市中心某銀行大樓。中央社記者施婉清開羅攝 115年12月19日"></div><p align="center"><em>埃及在2016年啟動IMF第一項EFF貸款計畫，並因應計畫條件，在當年11月開始實施浮動匯率。圖為開羅市中心某銀行大樓。中央社記者施婉清開羅攝 115年12月19日</em></p>
+
+（中央社記者 施婉清 開羅19日專電）國際貨幣基金（IMF）近日完成埃及兩項貸款機制審查，並釋出最後一筆資金，使埃及正式結束長達10年的IMF融資週期。外媒與專家分析，埃及雖已度過外匯危機，但沉重債務與國企改革遲緩仍是未解難題。
+
+埃及媒體「金字塔報」（Al Ahram）報導，國際貨幣基金發布最新審查公告，12月11日已對埃及完成「中期貸款機制」（Extended Fund Facility, EFF）第8次暨最終審查，及「韌性與永續機制」（Resilience and Sustainability Facility, RSF）第3次審查，並批准共約23億美元資金；埃及2016年啟動的一系列IMF融資計畫至此告一段落，並進入還款階段。
+
+報導指出，EFF計畫為埃及的經濟與結構性改革提供資金支持，協助埃及應對嚴重的外匯短缺與通膨飆升問題。埃及在2016年至2019年執行第一項EFF計畫；再於2022年12月啟動第二項EFF計畫。
+
+報導進一步解釋，為因應EFF貸款計畫條件，埃及從2016年11月開始實施浮動匯率。至今10年期間內，埃鎊兌美元匯率貶值超過83%；外債規模成長近3倍，國內燃料補貼也逐步取消，油價在此期間也頻繁調漲。
+
+報導說明，在計畫推動期間，埃及國內生產毛額（GDP）成長率從2023至2024會計年度的2.4%，在2024年至2025會計年度升至4.4%；2025至2026會計年度更進一步達到5.1%。通貨膨脹率則從2023年超過35%的高峰，在2026年11月回落至14.3%。
+
+然而，埃及官媒金字塔報18日報導指出，埃及進入「後IMF時代」的宏觀經濟雖穩定，但仍面臨三大考驗。首先是沉重的債務利息嚴重擠壓財政空間。根據IMF評估，埃及政府利息支出約占財政收入73%，導致教育、醫療與社會保護等民生領域的可用資源極度受限。
+
+此外，埃及債務結構偏向短期，再融資風險相當顯著；且國家權力退出經濟結構的步伐落後。IMF早在2026年2月提出警告，埃及縮減國有經濟實體的進展慢於預期。IMF副總裁克拉克（Nigel Clarke）在最終審查完成後也直言，埃及經濟結構改革進展「不均衡」。
+
+第三難題則是外部環境尚未完全解除脆弱性。惠譽旗下研究機構BMI中東北非資深國別風險分析師沙列（Abdalla Saleh）預測，受美伊衝突推升能源進口成本影響，埃及經常帳赤字將從2025至2026會計年度的220億美元，在2026至2027會計年度擴大至259億美元。
+
+針對「埃及後IMF時代」的挑戰，埃及當地有多位財經專家也提出建言。投資銀行Al Ahly Pharos研究主管吉尼納（Hany Genena）指出，埃及已進入還款階段，因此，加速推動國有資產出售計畫應是融資方案的核心部分，建議將約50%的出售收益直接用於償還債務。
+
+吉尼納另外也警告，持續的地緣政治不確定性將使外資證券投資流入維持波動，加上國際借貸成本走高，已使政府的對外融資計畫更加複雜。
+
+經濟學者哈馬基（Yomn El-Hamaki）則從產業面分析，埃及龐大貿易逆差反映出工業規劃結構性失調，重啟閒置產能並開放給民營企業，是比等待新一輪外部融資更快的增產路徑，同時必須擴大中小型產業規模、推動生產投入本地化並加強勞動力培訓。
+
+埃及經濟學家沙菲（Khaled El-Shafei）則指出，計畫結束雖不會自動調升主權信用評級，但埃及已有條件達到升級。他提到，信評機構穆迪（Moody's）已於2026年10月，將埃及評級上調至B3（展望正面），標普（S&P）則維持B/B評級（展望穩定）。
+
+沙菲強調，埃及政府雖已宣示不再尋求新一輪IMF融資，轉向致力發展「2027至2030年國家經濟轉型計畫」，但最終成敗仍取決於各項經濟指標能否持續改善。（編輯：陳慧萍）1151219
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1471x900_wmky_0_C20261219000113.jpg&q=75" alt="因應IMF貸款條件，埃及國內燃料補貼逐步取消，加上受美伊衝突推升能源進口成本影響，油價也頻繁調漲。圖為開羅市中心某加油站。中央社記者施婉清開羅攝 115年12月19日"></div><p align="center"><em>因應IMF貸款條件，埃及國內燃料補貼逐步取消，加上受美伊衝突推升能源進口成本影響，油價也頻繁調漲。圖為開羅市中心某加油站。中央社記者施婉清開羅攝 115年12月19日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：金字塔報、國際貨幣基金、埃及
+
+
+---
+### 地方公職人員25日宣誓就職　13議員、3鄉鎮長仍在押
+
+*2026-12-19 17:30｜更新：2026-12-19 17:37｜魯鋼駿*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1350x900_wmky_0_C20261217000155.jpg&q=75" alt="內政部人員17日於內政部部務會報後記者會，示範正確的宣誓手勢。（中央社檔案照片）"></div><p align="center"><em>內政部人員17日於內政部部務會報後記者會，示範正確的宣誓手勢。（中央社檔案照片）</em></p>
+
+（中央社台北19日綜合報導）地方公職人員當選人25日宣誓就職，檢方選前到選後持續查賄，目前至少11縣市的13名縣市議員當選人與3名鄉鎮長當選人遭羈押；法務部今天表示，檢察機關不分黨派、客觀中立執法。
+
+法務部告訴中央社記者，今年選舉各檢察機關依選舉查察工作綱領，不分政黨、候選人或相關人員身分，依法律要件及證據標準，循正當法律程序，客觀中立執法，兼顧人權保障及選舉公平，維護司法公信。
+
+新竹市議會人員表示，根據宣誓條例及內政部函釋，議員當選人如果未能如期宣誓就職視同未就職，應由各議會另定日期辦理，最遲須於議會成立大會後第2個定期會結束前完成宣誓，如果仍無法完成，視同缺額。
+
+新竹縣政府民政處說，鄉鎮市長當選人如果未能如期宣誓就職，應於3個月內另定日期辦理，期間由縣政府派員代理；屆期仍未完成宣誓視同缺額，應依法於出缺後3個月內完成補選。
+
+截至目前，16名當選人由於涉賄選案、詐領助理費案與光電案遭羈押。
+
+成功連任的中國國民黨籍台北市議員汪志冰被控涉詐領助理費犯貪污等罪，台灣士林地方法院16日裁准羈押禁見，而獲國民黨提名的宜蘭縣議員當選人黃士駿涉現金賄選，涉違反公職人員選舉罷免法遭羈押。
+
+無黨籍苗栗縣議員楊恭林選舉期間涉現金賄選案，18日遭台灣苗栗地方法院裁准羈押禁見，而國民黨籍彰化縣議會議長謝典霖涉餐敘賄選案遭羈押，羈押期間雖順利連任彰化縣議員，但能否再任議長充滿懸念，國民黨籍彰化縣議員白玉如也涉詐領助理費，18日遭羈押禁見。
+
+連任的無黨籍南投縣議員石慶龍涉賄選遭羈押禁見，而無黨籍雲林縣議員當選人蔡嘉峻（Pisaw Hakaw）也涉賄選案被收押。
+
+國民黨台南市議員當選人翁語含涉違反選罷法及反滲透法等罪嫌遭羈押禁見，而屏東縣議員當選人林國順涉賄選15日被台灣屏東地方法院裁定羈押禁見。
+
+金門縣議員當選人莊勝騏涉賄選遭羈押禁見，國民黨金門縣議員當選人王國代與董家瑋都涉賄選遭羈押禁見，而成功連任的澎湖縣議員陳海山涉賄選等也遭羈押。
+
+鄉鎮長部分，國民黨籍彰化縣線西鄉長當選人黃漢皇與無黨籍屏東縣滿州鄉長當選人古榮福涉賄選遭羈押，而國民黨花蓮縣鳳林鎮長當選人蕭文龍由於光電案遭羈押。（編輯：李明宗）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：謝典霖、詐領助理費、法務部、汪志冰、蕭文龍、公職人員選舉罷免法
+
+
+---
+### 桃機一航廈吸菸室滲漏水　機場公司：已通知業者修繕
+
+*2026-12-19 17:30｜葉臻*
+
+桃機一航廈吸菸室滲漏水 機場公司：已通知業者修繕
+
+（中央社記者桃園機場19日電）桃園國際機場股份有限公司今天表示，桃機第一航廈出境3樓A9吸菸室天花板發生滲漏，該區域屬昇恆昌維修管理範圍，已立即通知業者架設圍籬清理積水，並儘速查明原因完成修繕。
+
+機場公司表示，據現場人員研判，漏水原因可能為屋頂防水填縫處老化，加上近期降雨所致；業者已規劃第一航廈A、B兩區吸菸室的設施改善工程，並經審查核可，為避免影響旅客使用，採分區、分階段施工，B區已優先施作，A區預計於本月30日進場。
+
+機場公司表示，已要求業者於改善工程中全面檢視並強化防水設施，避免類似情形再次發生，對於此次造成旅客不便深表歉意，後續也將持續督促業者落實設備巡檢及維護管理。（編輯：李亨山）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：第一航廈、機場公司、桃園國際機場股份有限公司、昇恆昌
+
+
+---
+### 陳偉殷出書談挫折與堅持　全力支持自己的孩子打球
+
+*2026-12-19 17:28｜更新：2026-12-19 17:41｜邱祖胤*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000095.jpg&q=75" alt="台灣退役旅外名投陳偉殷（右）19日在台北舉行新書分享會，現場並舉辦簽名活動，感謝球迷購書支持。中央社記者王騰毅攝 115年12月19日"></div><p align="center"><em>台灣退役旅外名投陳偉殷（右）19日在台北舉行新書分享會，現場並舉辦簽名活動，感謝球迷購書支持。中央社記者王騰毅攝 115年12月19日</em></p>
+
+（中央社記者 邱祖胤 台北19日電）已退役的旅美職棒球星陳偉殷今天在台北「博客來書店」舉行個人新書發表會，他並暢談職業生涯中的無助與堅持，也談到支持孩子打球的心路歷程。
+
+由陳偉殷和方祖涵共同著作的「陳偉殷：18.44公尺的堅持,滿身刻痕的生存格調」，這本書不僅是他21年職業生涯的回憶錄，也揭開他在投手丘外的人生歷程。
+
+陳偉殷今天在活動特別提到家人的陪伴很重要，因為一開始父親反對他打球，主要是哥哥曾因打球導致鼻樑斷掉，父親認為這麼危險的運動不該繼續，「爸爸不是真的反對，而是不希望小孩冒險。」但陳偉殷說自己很白目，還是堅持要打棒球。
+
+陳偉殷直到高中才發現，父親其實一直默默在背後關注，「只是爸爸沒打過棒球、不知道怎麼幫忙，只能默默從棒球以外的事情協助。」
+
+陳偉殷說，過去看到同學、學弟們打球，背後都有父親及家人參與，曾讓他感到失落，有了孩子後，覺得自己應該要花更多的時間來陪伴他們，目前小孩在美國社區球隊打球，他都盡量陪伴，「等孩子上高中或大學，再視需要提供不同面向的協助。」
+
+陳偉殷也提到另一半對他的幫助，尤其進入職業比賽後，老婆曾建議他「要多看書、多思考，在球場上或許會有用」，陳偉殷說，讀書的確讓他有更多想法，所以他會告訴孩子，除了打球，「學業也很重要。」
+
+共同作者方祖涵致詞表示，這本書從2016年開始構思，當初設定是陳偉殷的「百勝紀念書」，後來變成「退休紀念書」，但他認為整個過程非常勵志。
+
+方祖涵說，他在陳偉殷身上看到3項成功關鍵，一是對身邊人的感謝，「他有一個讓別人願意幫助他的特質」，就是陳偉殷知道感謝；其次是生活非常規律，有恆心、毅力，知道自己該做什麼；第3是，知道自己不能夠控制的事情就不要去控制，但在自己能夠控制的範圍裡，他要做到最好。
+
+資深球評曾文誠表示，書中最讓他感動是陳偉殷對家庭的情感，畢竟棒球這個行業，不論是球員或周邊相關從業人員，「對家庭都有一份滿滿的愧疚」，但書中提到，陳偉殷某段期間曾創下4連勝，陳偉殷說這4連勝是他跟他太太一起達成的，「那句話我真的超級感動。」
+
+曾文誠也意外發現，陳偉殷在書中談到教練的部分，總會反思「假如自己當總教練會怎麼做？」這也讓曾文誠多了一分期待，「讓我們期待陳總教練。」（編輯：龍柏安）1151219
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000082.jpg&q=75" alt="「陳偉殷：18.44公尺的堅持，滿身刻痕的生存格調」新書分享會19日在台北舉行，退役旅外名將陳偉殷（圖）出席，分享這本集結自身21年職業生涯的回憶錄，也揭開投手丘外的人生歷程。中央社記者王騰毅攝 115年12月19日"></div><p align="center"><em>「陳偉殷：18.44公尺的堅持，滿身刻痕的生存格調」新書分享會19日在台北舉行，退役旅外名將陳偉殷（圖）出席，分享這本集結自身21年職業生涯的回憶錄，也揭開投手丘外的人生歷程。中央社記者王騰毅攝 115年12月19日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000081.jpg&q=75" alt="退役旅外棒球名投陳偉殷（圖）19日在台北舉行新書分享會，向球迷介紹集結了自身21年職業生涯的回憶錄。中央社記者王騰毅攝 115年12月19日"></div><p align="center"><em>退役旅外棒球名投陳偉殷（圖）19日在台北舉行新書分享會，向球迷介紹集結了自身21年職業生涯的回憶錄。中央社記者王騰毅攝 115年12月19日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：曾文誠、陳偉殷、棒球
+
+
+---
 ### 冷氣團南下　21日清晨低溫下探11度
 
 *2026-12-19 17:12｜更新：2026-12-19 17:25｜黃巧雯*
@@ -470,152 +652,6 @@ AKIRA補充說：「武道館對我而言是一切開始的地方，希望這場
 
 
 ---
-### 轉型正義8件教案獲獎　教育部與9大學商討推在地課程
-
-*2026-12-19 17:02｜吳書緯*
-
-（中央社記者 吳書緯 台北19日電）辜寬敏基金會今天舉辦「2026轉型正義教案徵選」頒獎典禮，8件教案作品獲獎。教育部常務次長朱俊彰表示，「國家轉型正義教育行動綱領」明年進入第2期，盼結合在地脈絡增進學習動機，目前與9所大學討論推出在地課程。
-
-2026轉型正義教案徵選頒獎典禮今天下午在二二八國家紀念館舉行，國小、國中與高中組共8件教案作品得獎。辜寬敏基金會表示，接下來將辦理工作坊把得獎教案繼續優化，透過交流分享給大眾，讓歷史意識融入到公共意識。
-
-辜寬敏基金會董事長王美琇表示，台灣的民主沒有想像中穩固，面對中共不斷加快對台灣滲透的速度與力道，透過小紅書與抖音等方式，加大危害台灣的下一代，台灣是在跟時間賽跑。
-
-王美琇說，需要透過歷史記憶與歷史教育，讓台灣孩子在成長過程接受台灣歷史的教育，知道自己是誰，以及作為台灣人的意義與存在價值，讓新世代知道自己的身分認同、土地認同，乃至於國家認同，這是民主鞏固的最重要基礎。
-
-朱俊彰致詞表示，老師在學校推動轉型正義教育需要勇敢，因為涉及到學生是否有動機、家長是否接受，以及學校是否支持，因此支持老師的勇敢是教育部責任，感謝辜寬敏基金會提供這個平台，讓參賽的老師投入心力。
-
-朱俊彰說明，明年就是第2期的「國家轉型正義教育行動綱領」，從第1期的「扎根與理解」，第2期將強調「深化與支持」，以今天得獎教案為例，教育部要探討如何將教案擴大，讓更多師生可以參與，以及結合在地脈絡增加學生學習的動機；因此，教育部正與9所大學討論，製作在地的課程、走讀地圖等。
-
-民進黨立委陳培瑜致詞表示，很多重要的事情，都不是在教學時能夠得到成果，教育的影響是淵遠流長，只要每一個人都願意做一點事情，相信改變就會慢慢發生，民進黨立法院黨團一定支持教育部在轉型正義教育的相關預算。（編輯：林克倫、楊凱翔）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：二二八國家紀念館、辜寬敏基金會、小紅書、王美琇、陳培瑜、朱俊彰、立法院、教育部、抖音
-
-
----
-### 曾與澤倫斯基有分歧　烏軍前總司令辭駐英大使職務
-
-*2026-12-19 16:56｜更新：2026-12-19 17:04｜洪培英*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1200x800_wmkn_419539559334_0.jpg&q=75" alt="烏克蘭駐英國大使扎盧茲尼。（路透社）"></div><p align="center"><em>烏克蘭駐英國大使扎盧茲尼。（路透社）</em></p>
-
-（中央社基輔19日綜合外電報導）一名烏克蘭高層官員表示，烏克蘭武裝部隊前總司令扎盧茲尼已辭去駐英國大使職務。扎盧茲尼先前因與總統澤倫斯基意見不合，於2024年被解除總司令一職。
-
-路透社報導，扎盧茲尼（Valeriy Zaluzhnyi）於2021年7月至2024年2月期間，擔任烏克蘭武裝部隊總司令。
-
-2022年2月俄羅斯全面入侵烏克蘭後，烏軍成功阻止俄軍最初向基輔推進的攻勢。扎盧茲尼因他在這場戰事的領導表現，獲得烏克蘭民眾廣泛支持。
-
-然而，扎盧茲尼與澤倫斯基（Volodymyr Zelenskyy）多次發生意見分歧後遭到撤職，由瑟爾斯基（Oleksandr Syrskyi）接任總司令，不過瑟爾斯基後來也遭解職。扎盧茲尼隨後獲任命為駐英國大使。
-
-烏克蘭2023年備受期待的反攻以失利告終，扎盧茲尼曾歸咎於澤倫斯基，指他未能為這場行動投入足夠資源。（編譯： 洪培英 ）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：澤倫斯基、英國、瑟爾斯基、烏克蘭、扎盧茲尼
-
-
----
-### 新聞盃軟式棒球賽王建民「投打二刀」　直呼體力有落差
-
-*2026-12-19 16:56｜謝靜雯*
-
-（中央社記者 謝靜雯 新北19日電）新聞盃軟式棒球賽今天開打，「沉默王牌」王建民驚喜現身，第2次參戰的他展現「投打二刀流」，用3分力投2局吞敗投，3打席無安打僅靠著保送上壘，笑稱體力有點落差。
-
-由台灣棒球記者作家協會主辦的第9屆新聞盃軟式棒球賽今天在社子島棒球場熱鬧開打，今年共有中信兄弟、富邦悍將、樂天桃猿、統一7-ELEVEn獅隊、味全龍、台鋼雄鷹6支中華職棒球團工作人員，以及中華職棒聯盟、中華民國棒球協會、原棒協、DAZN、展逸國際以及棒球記者，共12隊參戰。
-
-王建民上一次參戰已是2018年，當時還是富邦悍將客座教練，今年受經紀公司展逸國際邀請參戰，穿上寫著「Flight」的藍色球衣帥氣登板，場邊各隊球員、球迷紛紛拿起手機錄影，就連裁判也找空檔與他合照。
-
-再次參加新聞盃，王建民表示：「有些朋友很久沒有看到，就來這邊看看朋友，也跟大家一起玩。」只不過2次參加相比，他也笑說：「體力好像有差了一點。」
-
-王建民今天在對戰台鋼雄鷹隊之戰擔任先發第1棒、投手，投2局被敲4支安打、包含2支二壘安打，第2局遇到亂流加上隊友發生失誤，丟掉3分都是非責失分，球隊2比5輸球，王建民吞下敗投，他表示，今天大概出3分力在投，「軟式沒辦法用力扣球。」
-
-特別的是，今天兼任打者的王建民留下3打席無安打、1次保送上壘的成績，談到難得上場打擊，王建民笑說：「表現當然不好啊。一個高飛、一個滾地出局，然後保送。軟式好像太出力打，球就會旋走。」
-
-而王建民下一次登板將是明年西武獅台灣系列賽OB傳奇對決，將代表台灣OB出賽，他表示，預計1月才會開始準備，投球局數還沒確定，總教練郭泰源只跟他說，「能丟多少就算多少。」
-
-由台灣棒球記者作家協會主辦的新聞盃賽事，透過軟式棒球賽聯繫感情，今年協辦單位包含中華職棒大聯盟、中信育樂、富邦育樂、挺悍運動行銷以及勝優國際。（編輯：龍柏安）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：郭泰源、味全龍、台鋼雄鷹、樂天桃猿、富邦悍將、王建民、中信兄弟
-
-
----
-### 振興骨科醫師涉助詐保　院方暫停職務、強化內控
-
-*2026-12-19 16:52｜沈佩瑤*
-
-（中央社記者 沈佩瑤 台北19日電）振興醫院朱姓醫師涉詐保案，院方發布4點聲明指出，已第一時間啟動內部調查，並暫停該名醫師看診、手術及行政職務，患者全面安排資深醫師接手照護，另將強化內控與檢討機制。
-
-王姓與陳姓情侶檔涉找親友組詐保集團，佯裝疾病就診，向保險公司詐領保險金，總計詐得超過新台幣9000萬元，振興醫院朱姓醫師涉案；遭拘提的12人昨天移送檢方複訊後，諭令朱姓醫師50萬元交保。
-
-振興醫院今天發布4點聲明，首先是全力配合司法調查；第二，啟動內部行政調查與處置，即日起已暫停該名醫師臨床看診、手術及相關行政職務；第三，為保障病患就醫權益不受影響，該名醫師負責的門診、住院及手術病患，全面安排同科資深主治醫師接手照護。
-
-第四為強化內控與檢討機制。院方強調，高度重視醫療倫理與內控管理，針對此次個別醫師行為，將全面檢視並強化相關醫療作業與診斷證明開立審核機制，防杜類似情事再度發生，以不負社會大眾對醫院的信賴。（編輯：吳素柔）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：振興醫院、保險公司
-
-
----
 ### 賴總統：推AI新十大建設　智慧醫院提升智慧國力
 
 *2026-12-19 16:06｜更新：2026-12-19 16:48｜沈佩瑤*
@@ -655,6 +691,44 @@ AKIRA補充說：「武道館對我而言是一切開始的地方，希望這場
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：健康台灣深耕計畫、AI新十大建設、賴清德、新聞週刊
+
+
+---
+### 轉型正義8件教案獲獎　教育部與9大學商討推在地課程
+
+*2026-12-19 17:02｜吳書緯*
+
+（中央社記者 吳書緯 台北19日電）辜寬敏基金會今天舉辦「2026轉型正義教案徵選」頒獎典禮，8件教案作品獲獎。教育部常務次長朱俊彰表示，「國家轉型正義教育行動綱領」明年進入第2期，盼結合在地脈絡增進學習動機，目前與9所大學討論推出在地課程。
+
+2026轉型正義教案徵選頒獎典禮今天下午在二二八國家紀念館舉行，國小、國中與高中組共8件教案作品得獎。辜寬敏基金會表示，接下來將辦理工作坊把得獎教案繼續優化，透過交流分享給大眾，讓歷史意識融入到公共意識。
+
+辜寬敏基金會董事長王美琇表示，台灣的民主沒有想像中穩固，面對中共不斷加快對台灣滲透的速度與力道，透過小紅書與抖音等方式，加大危害台灣的下一代，台灣是在跟時間賽跑。
+
+王美琇說，需要透過歷史記憶與歷史教育，讓台灣孩子在成長過程接受台灣歷史的教育，知道自己是誰，以及作為台灣人的意義與存在價值，讓新世代知道自己的身分認同、土地認同，乃至於國家認同，這是民主鞏固的最重要基礎。
+
+朱俊彰致詞表示，老師在學校推動轉型正義教育需要勇敢，因為涉及到學生是否有動機、家長是否接受，以及學校是否支持，因此支持老師的勇敢是教育部責任，感謝辜寬敏基金會提供這個平台，讓參賽的老師投入心力。
+
+朱俊彰說明，明年就是第2期的「國家轉型正義教育行動綱領」，從第1期的「扎根與理解」，第2期將強調「深化與支持」，以今天得獎教案為例，教育部要探討如何將教案擴大，讓更多師生可以參與，以及結合在地脈絡增加學生學習的動機；因此，教育部正與9所大學討論，製作在地的課程、走讀地圖等。
+
+民進黨立委陳培瑜致詞表示，很多重要的事情，都不是在教學時能夠得到成果，教育的影響是淵遠流長，只要每一個人都願意做一點事情，相信改變就會慢慢發生，民進黨立法院黨團一定支持教育部在轉型正義教育的相關預算。（編輯：林克倫、楊凱翔）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：二二八國家紀念館、辜寬敏基金會、小紅書、王美琇、陳培瑜、朱俊彰、立法院、教育部、抖音
 
 
 ---
@@ -928,9 +1002,47 @@ AKIRA補充說：「武道館對我而言是一切開始的地方，希望這場
 
 
 ---
+### 曾與澤倫斯基有分歧　烏軍前總司令辭駐英大使職務
+
+*2026-12-19 16:56｜更新：2026-12-19 17:04｜洪培英*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1200x800_wmkn_419539559334_0.jpg&q=75" alt="烏克蘭駐英國大使扎盧茲尼。（路透社）"></div><p align="center"><em>烏克蘭駐英國大使扎盧茲尼。（路透社）</em></p>
+
+（中央社基輔19日綜合外電報導）一名烏克蘭高層官員表示，烏克蘭武裝部隊前總司令扎盧茲尼已辭去駐英國大使職務。扎盧茲尼先前因與總統澤倫斯基意見不合，於2024年被解除總司令一職。
+
+路透社報導，扎盧茲尼（Valeriy Zaluzhnyi）於2021年7月至2024年2月期間，擔任烏克蘭武裝部隊總司令。
+
+2022年2月俄羅斯全面入侵烏克蘭後，烏軍成功阻止俄軍最初向基輔推進的攻勢。扎盧茲尼因他在這場戰事的領導表現，獲得烏克蘭民眾廣泛支持。
+
+然而，扎盧茲尼與澤倫斯基（Volodymyr Zelenskyy）多次發生意見分歧後遭到撤職，由瑟爾斯基（Oleksandr Syrskyi）接任總司令，不過瑟爾斯基後來也遭解職。扎盧茲尼隨後獲任命為駐英國大使。
+
+烏克蘭2023年備受期待的反攻以失利告終，扎盧茲尼曾歸咎於澤倫斯基，指他未能為這場行動投入足夠資源。（編譯： 洪培英 ）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：澤倫斯基、英國、瑟爾斯基、烏克蘭、扎盧茲尼
+
+
+---
 ### 台積電帶動效應　德國薩克森邦21機構打造台灣樞紐
 
-*2026-12-19 16:47｜林尚縈*
+*2026-12-19 16:47｜更新：2026-12-19 17:48｜林尚縈*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1351x900_wmkn_0_C20261219003002.jpg&q=75" alt="德國薩克森邦「台灣事務窗口」（Taiwan Desk）11月2日在德勒斯登舉行啟動會議，約35名來自政府、產業、學術及民間團體的代表與會，共商深化對台合作。（薩克森邦經濟部提供）中央社記者林尚縈柏林傳真 115年12月19日"></div><p align="center"><em>德國薩克森邦「台灣事務窗口」（Taiwan Desk）11月2日在德勒斯登舉行啟動會議，約35名來自政府、產業、學術及民間團體的代表與會，共商深化對台合作。（薩克森邦經濟部提供）中央社記者林尚縈柏林傳真 115年12月19日</em></p>
 
 （中央社記者 林尚縈 柏林19日專電）台積電赴德設廠帶動台德交流升溫，德國薩克森邦政府昨天公布由21家機構共同簽署的合作意向書，盼以半導體產業為基礎，將對台合作拓展至人才培育、學術研究及文化交流等領域，攜手打造德國「台灣樞紐」（Taiwan-Hub）。
 
@@ -1236,52 +1348,6 @@ Google未立即回覆置評請求。（編譯： 劉淑琴 ）1151219
 
 
 ---
-### 美政府准遣返無綠卡索馬利亞難民　恐影響逾4440人
-
-*2026-12-19 14:32｜盧映孜*
-
-（中央社華盛頓18日綜合外電報導）美國國務院今天表示，住在美國但未取得永久居留權（俗稱綠卡）的索馬利亞難民可能遭到遣返，因為他們「對外交政策造成嚴重不利後果」。
-
-法新社報導，主管全球公共事務助理國務卿強生（Dylan Johnson）在聲明中表示，國務卿盧比歐（Marco Rubio）判定他們對外交政策造成嚴重不利後果，此舉將讓國土安全部得以開始遣返數以千計未融入美國社會的索馬利亞人。
-
-白宮在聲明中表示，這項認定影響「超過4440名以難民身分入境但未能取得合法永久居留身分的索馬利亞人」。
-
-這是川普政府打擊美國索馬利亞移民社群的最新舉措。
-
-國土安全部先前已撤銷索馬利亞人的「臨時保護身分」（TPS）。這項身分可保障持有者免遭遣返，適用對象是因戰爭、自然災害或其他特殊情況返回原籍國後可能面臨危險的人士。
-
-強生聲明說，索馬利亞持續存在恐怖主義威脅，恐怖分子將索馬利亞部分地區當作避風港，從中策劃、協助及執行行動。
-
-強生也表示，這項舉措意在打擊福利詐領。他在聲明中說，索馬利亞難民領取聯邦福利「不成比例地高」，而且「在美索馬利亞人詐領公共福利所得的大筆款項被匯往索馬利亞」。
-
-路透社報導，根據移民權益倡議人士說法，自2022年10月以來已有約8600名索馬利亞難民在美國重新安置，這些人將不受影響。
-
-為難民發聲的非營利組織「全球庇護所」（Global Refuge）譴責盧比歐的決定「殘酷」，並表示每個受影響者都是在「完成聯邦政府對所有旅客實施的最全面安全審查」後才進入美國。
-
-這個組織表示，聯邦法律要求難民在美國居住一年後申請綠卡，但美國國籍暨移民局（USCIS）「多已凍結對近期抵美難民綠卡申請案的核定」。
-
-全球庇護所總裁維納拉賈（Krish O'Mara Vignarajah）在聲明中表示：「我們的政府審查這些家庭、歡迎他們並請他們在這裡建立新生活。他們遵守法律，也做到了所有被要求的事。許多人已等待數月盼望綠卡申請獲得處理，但聯邦機關卻拒絕處理，如今這個政府卻因自身延誤而想把他們逐出家園。」（編譯： 盧映孜 ）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國國籍暨移民局、盧比歐、美國國務院、國土安全部、川普政府、川普
-
-
----
 ### 哈爾濱瀕死病豬流入市場　中國國務院約談地方政府
 
 *2026-12-19 14:17｜李雅雯*
@@ -1536,9 +1602,11 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 ---
 ### 沙丘3電影服裝靈感來自達賴喇嘛　中國試映場取消
 
-*2026-12-18 23:20｜更新：2026-12-19 17:25｜廖文綺*
+*2026-12-18 23:20｜更新：2026-12-19 17:31｜廖文綺*
 
 （中央社台北18日電）科幻史詩電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。外界認為，與電影劇組日前在海外採訪中透露男主角「甜茶」片中服裝造型靈感來自達賴喇嘛有關。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1638x2048_wmkn_420218979220_0.jpg&q=75" alt="電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。（圖取自facebook.com/WarnerBrosTW）"></div><p align="center"><em>電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。（圖取自facebook.com/WarnerBrosTW）</em></p>
 
 「沙丘：第三部」原訂19、20日在北京、上海和深圳等地試映，今天中國社群媒體微博有多名網友討論試映場遭取消，包括北京、上海、深圳都有網友貼出被平台退票的通知。
 
@@ -2085,41 +2153,3 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Anthropic、人工智慧、蘋果、輝達、三星電子
-
-
----
-### 美光財測未滿足市場期待　早盤重挫逾10%
-
-*2026-12-19｜更新：2026-12-19 08:16｜陳正健*
-
-美光財測未滿足市場期待 早盤重挫逾10%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F800x600_wmky_220416203735_0.jpg&q=75" alt="美光科技企業標誌。（中央社檔案照片）"></div><p align="center"><em>美光科技企業標誌。（中央社檔案照片）</em></p>
-
-（中央社紐約18日綜合外電報導）美股今天早盤走高，主要指數在經歷幾個交易日的劇烈波動後，可望週線收紅，但美國記憶體晶片大廠美光科技財測未滿足市場期待，股價重挫逾10%。
-
-美國財經媒體CNBC報導，道瓊工業指數上漲215點，漲幅0.4%；標準普爾500指數上揚0.2%，那斯達克指數也上揚0.2%。三大指數連續第3個交易日走高。
-
-美光科技（Micron Technology）股價今天早盤重挫逾10%。該公司預測本季營收雖高於華爾街預期，但超出幅度有限。
-
-其他半導體股也同步走跌，英特爾（Intel）下跌逾4%，輝達（Nvidia）則下跌2%。（編譯：）1151219
-
-美股延續反彈走勢 道瓊漲逾千點、那指收高4.1%
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美光科技、那斯達克指數、英特爾、輝達、道瓊工業指數、美股、早盤
