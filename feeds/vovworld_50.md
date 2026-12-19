@@ -492,42 +492,6 @@ Thứ năm, 17/12/2026, 22:10
 
 
 ---
-### 全球经济努力应对各种冲击
-
-*2026-12-11 07:12*
-
-星期五, 11/12/2026, 14:12
-
-[VOVWORLD] - 中东冲突引发的能源冲击，以及人工智能（AI）技术投资浪潮是2026年主导全球经济的主要因素，与此同时，主要经济体之间的贸易冲突和关税问题得到了一定程度的控制。
-
-在2026年全球经济展望年终报告中，主要经济和金融机构预测2026年全球经济增长率为3.1%至3.2%，低于2025年，但可以避免衰退风险。
-
-韧性非凡
-
-经济合作与发展组织（OECD）于12月4日发布了最新的经济展望报告，预测今年全球经济将增长3.2%，高于今年9月预测的2.9%。此前，在泰国曼谷举行的国际货币基金组织（IMF）和世界银行（WB）秋季会议上，IMF预测今年全球经济增长率为3.1%。尽管OECD和IMF的预测数据均低于2025年3.5%的增长，但在全球地缘政治局势持续动荡的背景下，维持目前的增长率已被视为一项重大成就。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/11.12%20tsqt%20am%20anh%202.jpg" alt="Image 32: 战略要道霍尔木兹海峡被封锁对许多经济体造成了重大影响，尤其是亚太地区 <br> 图自: Reuters/Dado Ruvic"></div><p align="center"><em>Image 32: 战略要道霍尔木兹海峡被封锁对许多经济体造成了重大影响，尤其是亚太地区 &lt;br> 图自: Reuters/Dado Ruvic</em></p>
-
-战略要道霍尔木兹海峡被封锁对许多经济体造成了重大影响，尤其是亚太地区 图自: Reuters/Dado Ruvic
-
-2026年2月底，美国、以色列和伊朗之间爆发的冲突造成了历史上最大的能源冲击。战略要道霍尔木兹海峡被封锁，该海峡是全球约20%原油和液化天然气出口的通道，此次冲突对许多经济体造成了重大影响，尤其是亚太地区。
-
-国际货币基金组织总裁克里斯塔利娜·格奥尔基耶娃警告称，能源供应冲击、地缘政治不稳定以及人工智能投资浪潮带来的短期通胀压力，在中短期内仍然是全球经济面临的重大风险因素。
-
-人工智能变数
-
-与2025年类似，2026年全球经济增长的最大驱动力之一是许多经济体对人工智能应用的投资激增和推广。尽管中东冲突延宕，但今年人工智能领域的巨额投资浪潮仍在持续，这股浪潮是支撑发达经济体（尤其是美国）保持增长势头的最大支柱。经合组织的数据也显示，人工智能每年可为经合组织成员国的多要素生产率增长贡献0.2至0.6个百分点。然而，在带来积极影响的同时，人工智能也发出了日益令人担忧的信号。国际货币基金组织和经合组织都承认，科技股过度集中的风险正以惊人的速度增加，经合组织认为，人工智能股票的剧烈回调是目前威胁全球金融稳定的最危险因素。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75" alt="Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
-
-在带来积极影响的同时，人工智能也发出了日益令人担忧的信号
-
-除了“人工智能变数”之外，其他一些传统因素也可能对2027年全球经济增长前景产生重大影响，其中包括创纪录的公共债务水平。世界银行的研究表明，新兴和发展中经济体（EMDEs）的借贷成本正呈指数级增长，严重削弱了它们应对新风险的能力。此外，尽管波动性低于2025年，但贸易碎片化和关税对抗的风险依然很高，因为美国、中国和欧盟等主要经济体之间的经贸关系仍不稳固。（完）
-
-标签:VOV / VOVWORLD / 全球 / 经济 / 努力 / 应对 / 各种 / 冲击
-
-
----
 ### 美国将延长美中贸易休战协议
 
 *2026-12-11 03:50*
@@ -640,82 +604,6 @@ Thứ năm, 10/12/2026, 10:43
 
 
 ---
-### 2026年越南国际防务展开幕
-
-*2026-12-10 13:50*
-
-Thứ năm, 10/12/2026, 20:50
-
-叶草、志方
-
-[VOVWORLD] - 2026年越南国际防务展于12月10日至14日在河内嘉林机场举行，主题为“和平·友好·合作共促发展”。
-
-今年，越南国际防务展规模大于前两届，吸引44个国家的约80个国际代表团前来参观。
-
-这不仅是展示现代国防工业成就和产品的平台，更为越南与各国、国际伙伴交流、对接和推动合作提供机会。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh1.jpg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
-
-12月10日上午在防务展开幕式上，越共中央总书记、国家主席苏林和政府副总理、国防部长潘文江大将检阅仪仗队。图片来源：VOV，摄影：叶草。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh2.jpg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-开幕式上，各位代表和各种力量出席升旗仪式。摄影：志方。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh3.jpg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-越共中央总书记、国家主席苏林、各国代表和41个受邀代表团代表出席防务展。图片来源：VOV，摄影：叶草。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh4.jpg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh5.jpg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-防空空军部队直升机编队悬挂国旗飞越河内天空。摄影：志方。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh6.jpg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-悬挂国旗的无人机（UAV）在2026年越南国际防务展上进行飞行表演。摄影：志方。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh7.jpg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-越南人民军各种力量，其中包括维和力量官兵。摄影：志方。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh8.jpg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
-
-特种部队武术表演。摄影：志方。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh9.jpg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
-
-开幕式的亮点是“越南高飞”艺术演出及其中扶董天王乘铁马升天的形象。节目主要表现扶董天王传说和越南民族建国卫国历史。摄影：志方。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh10.jpg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-5V27-VT防空导弹，这是S-125 Pechora防空系统导弹的现代升级版。摄影：志方。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh11.jpg" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-多种现代化军事装备、器材在展览上展示。摄影：志方。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh12.jpg" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-展览介绍越南48种新器材，并首次为参观者设置国防、军事游戏体验区。摄影：志方。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_psa_qp_anh13.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-总面积约12万3800平方米，是三届中最大的一届，2026年越南国际防务展是介绍越南和世界国防工业成就的平台……
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh14.jpg" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
-
-……也是国际伙伴与越南会面、交流之地。摄影：志方。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_psa_qp_anh15.1.png" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
-
-参展各国国旗在风中飘扬。摄影：志方。
-
-标签:VOV / VOVWORLD / 2026年 / 越南 / 国际 / 防务展 / 开幕 / 国防
-
-
----
 ### 美国众议院通过法案，禁止进口中国汽车直至2042年
 
 *2026-12-10 09:17*
@@ -764,70 +652,6 @@ Thứ năm, 10/12/2026, 16:17
 
 
 ---
-### 越南与哈萨克斯坦加强在知识与技术领域的机制化合作
-
-*2026-12-09 12:03*
-
-星期三, 09/12/2026, 19:03
-
-[VOVWORLD] - 越南与哈萨克斯坦加强在知识与技术领域的机制化合作
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_09.12_amc_23_anh_1.jpeg" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
-
-正对哈萨克斯坦进行正式访问的越南国会主席陈青敏12月9日在哈萨克斯坦首都阿斯塔纳的古米廖夫欧亚国立大学发表了政策演讲。
-
-陈青敏指出，越南正在经历立法理念的重大转型，从侧重管理与管控转向创新发展，积极为新的增长模式与动力创造条件。在此基础上，他提出多个合作方向，包括加强立法经验交流、完善体制框架，特别是在人工智能等新兴领域开展合作。
-
-陈青敏表示坚信，两国年轻一代定能传承前辈培育的友谊，通过知识、科学、技术以及富有意义的务实贡献，进一步丰富越哈两国关系内涵。
-
-标签:VOV / VOVWORLD / 越南 / 哈萨克斯坦 / 加强 / 知识 / 技术 / 领域 / 机制化 / 合作
-
-在线收听 VOV5
-
-1. 庆和省保护海洋动物免受近海捕鱼活动伤害 2. 岘港港投资4.87亿美元建设莲沼港 3. 广宁力争在2027年第一季度完成海域划拨工作 4. 推动中越关系走实 5. 弘扬抗战精神，释放一切资源，推动国家发展 6. 确保2027年APEC高级别会议周的绝对安全 7. 从抗战之冬到和平之春的80年 8. 全国抗战日80周年纪念活动在河内举行 9. 陈青敏会见柬埔寨和韩国驻越南大使 10. 2026年越南广宁—中国广西的精彩艺术交流活动
-
-
----
-### 欧盟提出紧急贸易防御工具
-
-*2026-12-10 03:54*
-
-Thứ năm, 10/12/2026, 10:54
-
-[VOVWORLD] - 欧盟提出紧急贸易防御工具
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_fms_6.jpg?w=800&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
-
-12月9日，欧盟提出一套新的工具，其中包括紧急进口限制措施，旨在应对可能发生的贸易战。若该机制获批，欧盟将能够比现有手段更迅速地采取行动，阻止来自欧盟以外国家的进口，或对其加征额外关税。 此外，欧盟还计划推出相关举措，鼓励欧洲企业实现供应链多元化，以防在进口原材料和电子元件供应突然中断的情况下，欧洲制造业陷入瘫痪。 欧盟是在与中国进行旨在避免双方爆发贸易战的谈判的背景下提出上述措施的。此间，针对欧盟的这一举动，中国外交部发言人毛宁当天表示，中方希望欧盟不要出台更多歧视性措施。中方将密切关注欧盟关于贸易工具的动向，并将坚定维护自身的合法权益。
-
-标签:VOV / VOVWORLD / 欧盟 / 提出 / 紧急 / 贸易 / 防御 / 工具
-
-在线收听 VOV5
-
-1. 岘港港投资4.87亿美元建设莲沼港 2. 广宁力争在2027年第一季度完成海域划拨工作 3. 推动中越关系走实 4. 弘扬抗战精神，释放一切资源，推动国家发展 5. 确保2027年APEC高级别会议周的绝对安全 6. 从抗战之冬到和平之春的80年 7. 全国抗战日80周年纪念活动在河内举行 8. 陈青敏会见柬埔寨和韩国驻越南大使 9. 2026年越南广宁—中国广西的精彩艺术交流活动 10. 胡志明市加快大数据发展，迈向全球智慧城市50强
-
-
----
-### 黎明兴：从“在越南投资”转向“与越南共同投资”
-
-*2026-12-09 11:59*
-
-星期三, 09/12/2026, 18:59
-
-[VOVWORLD] - 黎明兴：从“在越南投资”转向“与越南共同投资”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_09.12_amc_15_anh_1.jpg" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
-
-越南政府总理黎明兴12月9日在河内举行的以“创造型政府——突破型企业——高效联动——可持续增长”为主题的2026年越南企业论坛上强调，要从“在越南投资”转向“与越南共同投资”。 在论坛上，黎明兴表示，越南将把引资重点从单纯追求数量转向优先考虑质量、技术及附加值贡献。他强调了从“在越南投资”向“与越南共同投资”的转变，以在人工智能、半导体、先进材料和新能源等领域培育新的价值链。 黎明兴呼吁外资继续扩大投资规模，促进技术转让，并分享本土化路线图，助力越南企业更深入融入全球供应链。秉持“共同倾听、共同理解、共同行动、共同发展、共享成功果实”的原则，他鼓励国际投资者不仅将越南视为一个投资目的地，更视为一个值得长期投入的所在，以及共创未来的合作伙伴。
-
-标签:VOV / VOVWORLD / 黎明兴 / 越南 / 投资 / 转向 / 越南 / 共同 / 投资
-
-在线收听 VOV5
-
-1. 庆和省保护海洋动物免受近海捕鱼活动伤害 2. 岘港港投资4.87亿美元建设莲沼港 3. 广宁力争在2027年第一季度完成海域划拨工作 4. 推动中越关系走实 5. 弘扬抗战精神，释放一切资源，推动国家发展 6. 确保2027年APEC高级别会议周的绝对安全 7. 从抗战之冬到和平之春的80年 8. 全国抗战日80周年纪念活动在河内举行 9. 陈青敏会见柬埔寨和韩国驻越南大使 10. 2026年越南广宁—中国广西的精彩艺术交流活动
-
-
----
 ### 从G20出发，为越南拓展合作与发展空间
 
 *2026-12-12 05:44*
@@ -836,7 +660,7 @@ Thứ năm, 10/12/2026, 10:54
 
 [VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12%20tsct%20am%20anh%201.jpg?w=800&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
 
 这是越南自2010年以来第七次受邀出席二十国集团峰会，表明国际社会对越南发展成就、信誉以及日益积极贡献的认可。
 
@@ -870,7 +694,29 @@ Thứ năm, 10/12/2026, 10:54
 
 在线收听 VOV5
 
-1. 2026/12/18 2. 越南继续为联合国共同事业作出实质贡献 3. 2027年优先调动充足资源并有效分配资源 4. 越南审查2026年《安全、有序和正常移民全球契约》落实情况 5. 河内举办系列活动纪念全国抗战80周年 6. 全国抗战80周年——越南民族捍卫独立、自由意志的象征 7. 沉洞——发出《全国抗战号召书》之地 8. 党和国家领导人在全国抗战日80周年之际缅怀胡志明主席 9. 越南承诺为构建国际贸易法律框架作出负责任贡献 10. 2026年：美中俄峰会与全球地缘政治格局
+1. 全国抗战日80周年纪念仪式在河内隆重举行 2. 2026/12/18 3. 越南继续为联合国共同事业作出实质贡献 4. 2027年优先调动充足资源并有效分配资源 5. 越南审查2026年《安全、有序和正常移民全球契约》落实情况 6. 河内举办系列活动纪念全国抗战日80周年 7. 全国抗战日80周年——越南民族捍卫独立、自由意志的象征 8. 沉洞——发出《全国抗战号召书》之地 9. 党和国家领导人在全国抗战日80周年之际缅怀胡志明主席 10. 越南承诺为构建国际贸易法律框架作出负责任贡献
+
+
+---
+### 越南加强国际协调，保障海上安全
+
+*2026-12-11 03:10*
+
+星期五, 11/12/2026, 10:10
+
+[VOVWORLD] - 越南主张在国际法基础上，尊重各国独立、主权和正当利益，以和平方式解决分歧、争端。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_11.12_fms_5.jpg" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+
+越南人民军总参谋长、国防部副部长阮新疆大将与来越出席2026年第三届“越南海警与朋友们”交流活动的十国代表团团长12月10日下午在河内举行会晤。
+
+面对日益复杂的海上安全挑战，加强各国海上执法力量协调是重要要求。这是越南人民军总参谋长、国防部副部长阮新疆大将与来越出席2026年第三届“越南海警与朋友们”交流活动的十国代表团团长12月10日下午在河内举行会晤时所强调的内容。
+
+阮新疆在会晤中表示，希望各方继续扩大巡逻、搜救、打击犯罪和处理海上违法行为等方面的合作。越南主张在国际法基础上，尊重各国独立、主权和正当利益，以和平方式解决分歧、争端。
+
+代表各国代表团发言时，中国海警局南海分局副局长詹达东大校高度评价越南的交流倡议；同时表示，相信各场会面、交流活动将有助于增进互相了解和信任，同时扩大各力量之间的协调。从而有助于推动务实合作，共同建设和平、稳定、安全的海洋环境。
+
+标签:VOV / VOVWORLD / 越南 / 加强 / 国际 / 协调 / 保障 / 海上 / 安全
 
 
 ---
@@ -1170,6 +1016,78 @@ VOV5、丽芝
 
 
 ---
+### 与鼓行画对话：让遗产更贴近年轻人
+
+*2026-11-21 10:00*
+
+图集和视频 与鼓行画对话：让遗产更贴近年轻人
+
+星期六, 21/11/2026, 17:00
+
+VOV5、何芳
+
+[VOVWORLD] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-dinh_nam_huong_1.jpg?w=800&ssl=1&quality=65" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+
+在河内古街空间，南香亭成为传统艺术与当代创意的握手之地。“与鼓行画对话”展览是由艺术家阮世山开发的“街亭故事”项目的一项活动。该项目是2026年河内创意设计节“街道行业故事”系列活动的亮点。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_2.jpg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+展览空间设在南香亭院内，距还剑湖及黎太祖皇帝雕像不远。这处遗产的背景在悠久文化价值与当代艺术创作之间创造了特殊的连接。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_3.jpg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+鼓行画——昔日升龙独特民间画派——通过历史、形象和艺术特色向公众介绍。从熟悉的线条、色彩，公众有机会更多了解“河内人”文化记忆的一部分。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_4.jpg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+青年画家春蓝以喷绘、CNC切割、木上裱纸等材料创作的《五虎图》，灵感来自鼓行画派的同名原作。这是作者在民间画与影像浮雕上的尝试，结合纸上铅笔画和现代广告业常用的喷绘材料。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_5.jpg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+游客对已故画家武民新1984年在报纸材料上创作的6幅虎画颇感兴趣。通过“虎翁”形象，武民新40多年前对鼓行画的造型价值有自己的解读。如今，这些作品与同样挖掘鼓行画派材料、色彩和形象的新作并置。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_6.jpg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+多种不同材料的作品带来对传统艺术的另一种切入方式。柔软材料和当代造型语言有助于扩展民间文化中早已熟悉形象的表现力。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_7.jpg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+作品的共同点是挖掘民间元素，但每位艺术家都有自己的解读，表明遗产总能唤起新灵感。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_8.jpg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+不仅仅是熟悉的材料，艺术家阮世山、范水仙、怀江、裴草眉、邓美玲和裴金贤还将鼓行画的“精神”带入漆画、摄影、丝绸、浮雕和木刻等新材料。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_9.jpg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+每件作品都是与遗产对话的一种方式：有的保留特色线条，也有的改变表现形式、材料和构图。由此，鼓行画不仅作为过去的文化价值，让人回望，还成为当代创作的灵感来源。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_10.jpg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+展览另一个值得注意之处是通过亲身体验让公众更接近传统艺术。参与者不仅观看作品，还可以了解材料、技术和创作民间画的过程。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_11.jpeg" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+从古老形象到现代表现方式，“与鼓行画对话”启发了一种新的遗产守护方式：不仅通过保存原件，更通过创新和延续。当年轻人有机会观看、理解并亲身实践时，民间画不再是“过去的故事”，还成为当今文化生活灵感的一部分。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-Dinh%20Nam%20Huong%2012.jpg" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+来自河内市西湖坊的青年阮庆芳表示：“以前，我主要通过书报了解鼓行画。来到展览，虎、鲤鱼、孔雀等熟悉形象在不同材料上呈现，让我惊讶。这让我想更深入了解这一民间画派。我喜欢画家们将传统元素与当代创意结合的方式。作品仍保留鼓行画特色，但有新颖的表现方式。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-Dinh%20Nam%20Huong%2013.jpg" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+南香亭每个小角落都有自己的故事，保存昔日京城文化印记和记忆。随着时间的推移，南香亭成为有生命力的空间，帮助传统价值继续得到后代守护和延续。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-Dinh%20Nam%20Huong%2014.jpg" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+时间在流逝，人群在流动，街坊在流变，但南香亭仍静静地守护在河内中心的一角，保存升龙这片土地的传统文化和独特之美。
+
+标签:VOV / VOVWORLD / 鼓行画 / 对话 / 遗产 / 贴近 / 年轻人
+
+
+---
 ### 到谅山感受侬潘斯岭族传统服饰精华
 
 *2026-11-18 05:14*
@@ -1191,6 +1109,68 @@ VOV5、志芳
 在线收听 VOV5
 
 1. 全国抗战日80周年纪念仪式在河内隆重举行 2. 2026/12/18 3. 越南继续为联合国共同事业作出实质贡献 4. 2027年优先调动充足资源并有效分配资源 5. 越南审查2026年《安全、有序和正常移民全球契约》落实情况 6. 河内举办系列活动纪念全国抗战日80周年 7. 全国抗战日80周年——越南民族捍卫独立、自由意志的象征 8. 沉洞——发出《全国抗战号召书》之地 9. 党和国家领导人在全国抗战日80周年之际缅怀胡志明主席 10. 越南承诺为构建国际贸易法律框架作出负责任贡献
+
+
+---
+### 文庙—国子监950年：继承越南民族好学传统
+
+*2026-11-15 12:54*
+
+星期日, 15/11/2026, 19:54
+
+VOV5、丽芝
+
+[VOVWORLD] - 文庙—国子监保存着独特的文化、建筑和传统价值，也是越南人精神生活中核心价值的典型代表，即：好学传统、尊师重道和重视人才。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/van_mieu_1.jpg" alt="Image 1: 在11月8日至15日举行的文庙—国子监成立950周年（1076—2026）纪念周框架内，11月11日上午，文庙—国子监文化科学活动中心举办“奎星明哲”艺术表演。图片来源：文庙—国子监遗迹区。"></div><p align="center"><em>Image 1: 在11月8日至15日举行的文庙—国子监成立950周年（1076—2026）纪念周框架内，11月11日上午，文庙—国子监文化科学活动中心举办“奎星明哲”艺术表演。图片来源：文庙—国子监遗迹区。</em></p>
+
+在11月8日至15日举行的文庙—国子监成立950周年（1076—2026）纪念周框架内，11月11日上午，文庙—国子监文化科学活动中心举办“奎星明哲”艺术表演。图片来源：文庙—国子监遗迹区。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/van_mieu_2.jpg" alt="Image 2: 1070年，李圣宗皇帝下旨建造文庙。六年后的1076年，李仁宗皇帝时期，国子监建成，成为首个正规教育中心，在越南历史中具有特殊地位。图片来源：文庙—国子监遗迹区。"></div><p align="center"><em>Image 2: 1070年，李圣宗皇帝下旨建造文庙。六年后的1076年，李仁宗皇帝时期，国子监建成，成为首个正规教育中心，在越南历史中具有特殊地位。图片来源：文庙—国子监遗迹区。</em></p>
+
+1070年，李圣宗皇帝下旨建造文庙。六年后的1076年，李仁宗皇帝时期，国子监建成，成为首个正规教育中心，在越南历史中具有特殊地位。图片来源：文庙—国子监遗迹区。
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/van_mieu_3.jpg?w=800&ssl=1&quality=70" alt="Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。"></div><p align="center"><em>Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。</em></p>
+
+历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/van_mieu_4.jpg" alt="Image 4: 历经950年，文庙—国子监已成为好学传统、尊师重道和重用贤才的象征。这些价值通过遗迹、历史资料，特别是2011年被UNESCO列入世界记忆名录的82座进士碑，得到保存。碑文内容强调贤才对国家兴盛的作用。图片来源：文庙—国子监遗迹区。"></div><p align="center"><em>Image 4: 历经950年，文庙—国子监已成为好学传统、尊师重道和重用贤才的象征。这些价值通过遗迹、历史资料，特别是2011年被UNESCO列入世界记忆名录的82座进士碑，得到保存。碑文内容强调贤才对国家兴盛的作用。图片来源：文庙—国子监遗迹区。</em></p>
+
+历经950年，文庙—国子监已成为好学传统、尊师重道和重用贤才的象征。这些价值通过遗迹、历史资料，特别是2011年被UNESCO列入世界记忆名录的82座进士碑，得到保存。碑文内容强调贤才对国家兴盛的作用。图片来源：文庙—国子监遗迹区。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/van_mieu_5.jpg" alt="Image 5: 在漫长历史中，教育始终被视为建设强盛国家的基础。图片来源：文庙—国子监遗迹区。"></div><p align="center"><em>Image 5: 在漫长历史中，教育始终被视为建设强盛国家的基础。图片来源：文庙—国子监遗迹区。</em></p>
+
+在漫长历史中，教育始终被视为建设强盛国家的基础。图片来源：文庙—国子监遗迹区。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/van_mieu_6.jpg" alt="Image 6: 太学殿是文庙—国子监遗迹群体中具有特殊意义的建筑。这里是保存儒学教育传统价值之地，也是通过文化活动连接历史与现在、唤起当今年轻一代好学精神之地。图片来源：文庙—国子监遗迹区。"></div><p align="center"><em>Image 6: 太学殿是文庙—国子监遗迹群体中具有特殊意义的建筑。这里是保存儒学教育传统价值之地，也是通过文化活动连接历史与现在、唤起当今年轻一代好学精神之地。图片来源：文庙—国子监遗迹区。</em></p>
+
+太学殿是文庙—国子监遗迹群体中具有特殊意义的建筑。这里是保存儒学教育传统价值之地，也是通过文化活动连接历史与现在、唤起当今年轻一代好学精神之地。图片来源：文庙—国子监遗迹区。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/van%20mieu%207.jpg" alt="Image 7: 如今，关于国学的故事继续通过展示空间和遗产探索活动向公众介绍。图片来源：文庙—国子监遗迹区。"></div><p align="center"><em>Image 7: 如今，关于国学的故事继续通过展示空间和遗产探索活动向公众介绍。图片来源：文庙—国子监遗迹区。</em></p>
+
+如今，关于国学的故事继续通过展示空间和遗产探索活动向公众介绍。图片来源：文庙—国子监遗迹区。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/van%20mieu%208_0.jpg" alt="Image 8: 学生观看“国子监—首个国学学校”展览，了解古代学习用品。图片来源：文庙—国子监遗迹区。"></div><p align="center"><em>Image 8: 学生观看“国子监—首个国学学校”展览，了解古代学习用品。图片来源：文庙—国子监遗迹区。</em></p>
+
+学生观看“国子监—首个国学学校”展览，了解古代学习用品。图片来源：文庙—国子监遗迹区。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/van_mieu_9.jpg" alt="Image 9: 对许多学生而言，参观文庙—国子监是了解民族教育历史的机会。图片来源：人民军队报。"></div><p align="center"><em>Image 9: 对许多学生而言，参观文庙—国子监是了解民族教育历史的机会。图片来源：人民军队报。</em></p>
+
+对许多学生而言，参观文庙—国子监是了解民族教育历史的机会。图片来源：人民军队报。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/van_mieu_10.jpg" alt="Image 10: 关于文庙—国子监和越南历代儒士的专题展览增添了对教育、文化历史和人的视角。图片来源：越通社，摄影：庆和。"></div><p align="center"><em>Image 10: 关于文庙—国子监和越南历代儒士的专题展览增添了对教育、文化历史和人的视角。图片来源：越通社，摄影：庆和。</em></p>
+
+关于文庙—国子监和越南历代儒士的专题展览增添了对教育、文化历史和人的视角。图片来源：越通社，摄影：庆和。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/van_mieu_11.jpg" alt="Image 11: 在这里，游客还可以通过体验活动探索遗产，如在文庙—国子监写书法。图片来源：越通社，摄影：庆和。"></div><p align="center"><em>Image 11: 在这里，游客还可以通过体验活动探索遗产，如在文庙—国子监写书法。图片来源：越通社，摄影：庆和。</em></p>
+
+在这里，游客还可以通过体验活动探索遗产，如在文庙—国子监写书法。图片来源：越通社，摄影：庆和。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/van_mieu_12.jpg" alt="Image 12: 历经950年，文庙—国子监国家级特殊遗迹区仍在首都河内文化生活中保持特殊地位。这里保存着越南文化记忆和特色文化的重要部分。图片来源：越通社，摄影：庆和。"></div><p align="center"><em>Image 12: 历经950年，文庙—国子监国家级特殊遗迹区仍在首都河内文化生活中保持特殊地位。这里保存着越南文化记忆和特色文化的重要部分。图片来源：越通社，摄影：庆和。</em></p>
+
+历经950年，文庙—国子监国家级特殊遗迹区仍在首都河内文化生活中保持特殊地位。这里保存着越南文化记忆和特色文化的重要部分。图片来源：越通社，摄影：庆和。
+
+标签:VOV / VOVWORLD / 文庙 / 国子监 / 950年 / 继承 / 越南 / 民族 / 好学 / 传统
 
 
 ---
@@ -1788,6 +1768,56 @@ Thứ năm, 10/09/2026, 14:57
 
 
 ---
+### 广宁省重塑工业空间，提升产业水平
+
+*2026-12-01 07:54*
+
+星期二, 01/12/2026, 14:54
+
+[VOVWORLD] - 广宁省近期启动了一系列总投资达数万亿越盾的工业园区和产业集群基础设施项目。值得注意的是，这些项目不仅投资额巨大，更着眼于构建一个全新的产业生态系统——绿色高科技产业，以此作为推动广宁省迈向新发展阶段的驱动力。
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/qn1.jpg?w=800&ssl=1&quality=75" alt="Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求"></div><p align="center"><em>Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求</em></p>
+
+广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求
+
+2026年8月底，位于广安沿海经济区的白藤二期工业园区基础设施投资商业项目正式开工建设。该项目占地420多公顷，总投资达4.8万亿越盾（约合1.85亿美元）。
+
+白藤二期工业园区股份公司总经理阮氏花表示：“我们决心将白藤二期工业园打造成为广安沿海经济区的模范工业园，重点瞄准可持续发展，智能解决方案，为新广宁市注入新的活力。”
+
+同样位于广安沿海经济区的VB广安工业园基础设施建设及商业投资项目也已动工兴建，其53%的面积用于开发和仓储；超过21%的面积用于港口运营、港口服务和物流。这在目前的工业园中实属罕见，可停靠3万吨级船舶。这将形成从工厂到仓库、港口和市场的闭环运营链。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/qn2.jpg" alt="Image 34: 新形成的工业区可以在生产、物流、贸易和城市化生态系统中创造“联系”"></div><p align="center"><em>Image 34: 新形成的工业区可以在生产、物流、贸易和城市化生态系统中创造“联系”</em></p>
+
+新形成的工业区可以在生产、物流、贸易和城市化生态系统中创造“联系”
+
+项目投资方VB控股股份公司首席执行官杜文平表示：“这是我们首次在广宁省投资。鉴于目前越南全国正迎来投资热潮，而广宁省热度尤其高，作为投资者，我们也希望充分利用这一契机，加快项目实施。我们的项目实施期为48个月。”
+
+近期启动和落成的一系列工业园区和产业集群基础设施项目，符合调整后的广宁市2021-2030年规划和2050年愿景的方向。该规划旨在推动产业结构向现代化转型，优先发展基础产业、新兴产业、绿色清洁加工制造和高科技产业；目标是到2030年，加工制造产业占地区生产总值（GRDP）的比重达到18%左右。
+
+在广宁市西南部，毗邻海防市，一个以汽车零部件、电动汽车和可再生能源设备为核心的产业生态系统正在形成。越兴配套产业集群已经启动，重点发展汽车零部件和精密机械，以支持已在越兴工业园运营的成功集团汽车工厂。
+
+在东北地区，银光棉纺厂和花茂纺织厂项目相继落成，进一步完善了泰鸿海河工业园的纺织服装产业生态系统。这些项目按照功能空间安排，在现有生产链中构建了更多环节，而非建设独立的工业园区。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/qn3.jpg" alt="Image 35: 加工制造行业的多个项目已获得批准、启动和落成"></div><p align="center"><em>Image 35: 加工制造行业的多个项目已获得批准、启动和落成</em></p>
+
+加工制造行业的多个项目已获得批准、启动和落成
+
+升格为市后，广宁市进入了对经济空间组织和区域间联系要求更高的发展阶段。当地的解决方案是从基于行政边界的发展模式转向基于功能空间的发展模式，根据各区域的特色产业进行定位，从而形成与各区域优势相衔接的生产、物流、贸易和服务链。
+
+2020年，广宁市发布了关于发展加工制造业的第01号决议。过去五年，该行业年均增长率达22.6%，吸引了超过346万亿越盾（约合133亿美元）的投资。 2026年前八个月，加工制造业继续发挥主导作用，增长近32%。随着规模的扩大，对工业项目的要求也随之提高。
+
+广宁市经济区管理委员会副主任张孟雄表示：“今后，广宁省所有工业园区在招商时，必须是数字工业园区、绿色工业、生态工业，符合环保标准，循环利用自然资源，特别是要求使用一定比例的可再生能源。”
+
+因此，一系列新项目不仅扩大了工业用地储备，还为广宁省的生产、物流和供应链创造了额外的联系。这是当地发展模式从粗放型工业转向现代、绿色、高科技产业的基础。（完）
+
+标签:VOV / VOVWORLD / 广宁省 / 重塑 / 工业 / 空间 / 提升 / 产业 / 水平
+
+在线收听 VOV5
+
+1. 庆和省保护海洋动物免受近海捕鱼活动伤害 2. 岘港港投资4.87亿美元建设莲沼港 3. 广宁力争在2027年第一季度完成海域划拨工作 4. 推动中越关系走实 5. 弘扬抗战精神，释放一切资源，推动国家发展 6. 确保2027年APEC高级别会议周的绝对安全 7. 从抗战之冬到和平之春的80年 8. 全国抗战日80周年纪念活动在河内举行 9. 陈青敏会见柬埔寨和韩国驻越南大使 10. 2026年越南广宁—中国广西的精彩艺术交流活动
+
+
+---
 ### 兴安省向海洋拓展经济发展空间
 
 *2026-11-27 04:30*
@@ -1867,3 +1897,25 @@ Thứ năm, 10/09/2026, 14:57
 在线收听 VOV5
 
 1. 全国抗战日80周年纪念仪式在河内隆重举行 2. 2026/12/18 3. 越南继续为联合国共同事业作出实质贡献 4. 2027年优先调动充足资源并有效分配资源 5. 越南审查2026年《安全、有序和正常移民全球契约》落实情况 6. 河内举办系列活动纪念全国抗战日80周年 7. 全国抗战日80周年——越南民族捍卫独立、自由意志的象征 8. 沉洞——发出《全国抗战号召书》之地 9. 党和国家领导人在全国抗战日80周年之际缅怀胡志明主席 10. 越南承诺为构建国际贸易法律框架作出负责任贡献
+
+
+---
+### 声入人心•唱响中越情
+
+*2026-12-09 03:43*
+
+星期三, 09/12/2026, 10:43
+
+[VOVWORLD] - 越南音乐家协会与河内中国文化中心12月8日晚在河内妪姬剧院联合举办“声入人心•唱响中越情”的2026年中文歌曲大赛越南全国总决赛暨颁奖典礼。
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/09.12_fms_7.jpg?w=800&ssl=1&quality=75" alt="Image 31: 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。"></div><p align="center"><em>Image 31: 越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。</em></p>
+
+越南文学艺术联合会主席杜红军、中国驻越南大使馆公使衔参赞刘云伟颁发二等奖。
+
+越南文学艺术联合会主席杜红军在决赛致辞中强调，越中两国是“山连山，水连水”的近邻，拥有悠久的传统文化。两国在历史和文化上的深度相似有利于两国人民、青年和学生的交流与相互了解。
+
+中国驻越南大使何炜表示，近年来，许多越南流行歌曲在中国社交媒体上引起轰动，越南歌手，如芝芙、庄法，也通过中国电视节目吸引了大量粉丝。
+
+2026年中文歌曲大赛吸引350多名选手参加。评委们从中选出17名选手进入总决赛。2026年比赛圆满落幕，为两国文化交流搭建了平台。从这个舞台脱颖而出的选手将继续成为“文化大使”，用歌声进一步加强越中友谊。
+
+标签:VOV / VOVWORLD / 声入人心 / 唱响 / 中越情” / 中文 / 歌曲 / 大赛 / 越南 / 全国 / 总决赛 / 颁奖 / 典礼

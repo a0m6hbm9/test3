@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T11:42:40+00:00</updated>
+  <updated>2026-12-19T13:01:23+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,16 +31,6 @@
     <published>2026-12-19T10:21:20+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</title>
-    <updated>2026-12-18T23:54:54+00:00</updated>
-    <content type="html"><![CDATA[<p>Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.</summary>
-    <published>2026-12-18T23:54:54+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Married at First Sight UK cast members urge Ofcom to investigate show</title>
     <updated>2026-12-19T00:27:37+00:00</updated>
@@ -51,34 +41,34 @@
     <published>2026-12-19T00:27:37+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Three dead in house fire in Londonderry</title>
-    <updated>2026-12-19T11:35:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.</summary>
-    <published>2026-12-19T11:35:15+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Nandy's business class flights to World Cup cost £25,000, BBC learns</title>
-    <updated>2026-12-19T11:30:36+00:00</updated>
-    <content type="html"><![CDATA[<p>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.</summary>
-    <published>2026-12-19T11:30:36+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Chinese premiere of Dune: Part Three cancelled</title>
-    <updated>2026-12-19T08:04:25+00:00</updated>
+    <title>Dune apologises for costume designer's comments after China premiere cancelled</title>
+    <updated>2026-12-19T12:37:58+00:00</updated>
     <content type="html"><![CDATA[<p>Cinemas in several Chinese cities have also pulled advance screenings.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Cinemas in several Chinese cities have also pulled advance screenings.</summary>
-    <published>2026-12-19T08:04:25+00:00</published>
+    <published>2026-12-19T12:37:58+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Three dead in Londonderry house fire</title>
+    <updated>2026-12-19T12:24:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.</summary>
+    <published>2026-12-19T12:24:05+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Sydney to host William's environmental Earthshot Prize in 2027</title>
+    <updated>2026-12-19T13:01:23+00:00</updated>
+    <content type="html"><![CDATA[<p>The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".</summary>
+    <published>2026-12-19T13:01:23+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss]]></id>
@@ -102,7 +92,7 @@
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Our activist friend got 10 more years in jail and now he's scared we'll forget him</title>
+    <title>Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him</title>
     <updated>2026-12-18T23:01:59+00:00</updated>
     <content type="html"><![CDATA[<p>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
 </p>]]></content>
@@ -121,16 +111,6 @@
     <published>2026-12-19T01:09:04+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Sunshine and rain for UK this weekend as Storm Diane batters western Europe</title>
-    <updated>2026-12-19T09:38:37+00:00</updated>
-    <content type="html"><![CDATA[<p>It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.</summary>
-    <published>2026-12-19T09:38:37+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss]]></id>
     <title>How the 'barefoot-luxury' tourism boom in Mexico's Tulum went bust</title>
     <updated>2026-12-19T01:58:10+00:00</updated>
@@ -141,6 +121,26 @@
     <published>2026-12-19T01:58:10+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Sunshine and rain for UK this weekend as Storm Diane batters western Europe</title>
+    <updated>2026-12-19T09:38:37+00:00</updated>
+    <content type="html"><![CDATA[<p>It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.</summary>
+    <published>2026-12-19T09:38:37+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</title>
+    <updated>2026-12-18T23:54:54+00:00</updated>
+    <content type="html"><![CDATA[<p>Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.</summary>
+    <published>2026-12-18T23:54:54+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Release of new Epstein files faces uncertain path even with new law, legal experts say</title>
     <updated>2026-12-19T03:33:24+00:00</updated>
@@ -149,6 +149,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.</summary>
     <published>2026-12-19T03:33:24+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Nandy's business class flights to World Cup cost £25,000, BBC learns</title>
+    <updated>2026-12-19T11:30:36+00:00</updated>
+    <content type="html"><![CDATA[<p>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.</summary>
+    <published>2026-12-19T11:30:36+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss]]></id>
@@ -169,26 +179,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckr5gg0g2zj1o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Women who were part of the Nine O'Clock Service "cult" say Chris Brain could have been stopped sooner.</summary>
     <published>2026-12-19T08:24:04+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Emotional testimony and an apology: Inside Luigi Mangione’s sentencing</title>
-    <updated>2026-12-19T00:16:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.</summary>
-    <published>2026-12-19T00:16:22+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>US says thousands of Somali refugees could be deported</title>
-    <updated>2026-12-19T07:27:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The State Department claims Somali refugees present a "persistent terrorist threat" to the US.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The State Department claims Somali refugees present a "persistent terrorist threat" to the US.</summary>
-    <published>2026-12-19T07:27:23+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cmx277dj3nd0o?at_medium=RSS&at_campaign=rss]]></id>
@@ -261,16 +251,6 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss]]></id>
-    <title>New Zealand lead despite another Head century</title>
-    <updated>2026-12-19T10:21:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.</summary>
-    <published>2026-12-19T10:21:17+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss]]></id>
     <title>Door 'even more closed' on Endrick exit - Mourinho</title>
     <updated>2026-12-19T11:42:40+00:00</updated>
@@ -281,33 +261,23 @@
     <published>2026-12-19T11:42:40+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Muller and Gauld help Vancouver win first MLS Cup</title>
-    <updated>2026-12-19T10:38:08+00:00</updated>
-    <content type="html"><![CDATA[<p>Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.
+    <id><![CDATA[https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss]]></id>
+    <title>New Zealand lead despite another Head century</title>
+    <updated>2026-12-19T10:21:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.</summary>
-    <published>2026-12-19T10:38:08+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.</summary>
+    <published>2026-12-19T10:21:17+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss]]></id>
-    <title>The future is now? Breaking down Netflix's £3.1bn World Cup swoop</title>
-    <updated>2026-12-18T20:14:31+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.
+    <id><![CDATA[https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Beauden who? Russell shows off Prem star quality</title>
+    <updated>2026-12-19T10:54:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Finn Russell scores 32 points in Bath's 77-17 win at Newcastle Red Bulls in a "world class" performance.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.</summary>
-    <published>2026-12-18T20:14:31+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Van Gerwen through and Coates beats Wright</title>
-    <updated>2026-12-18T21:14:45+00:00</updated>
-    <content type="html"><![CDATA[<p>Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.</summary>
-    <published>2026-12-18T21:14:45+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Finn Russell scores 32 points in Bath's 77-17 win at Newcastle Red Bulls in a "world class" performance.</summary>
+    <published>2026-12-19T10:54:13+00:00</published>
   </entry>
 </feed>

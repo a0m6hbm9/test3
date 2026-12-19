@@ -1,3 +1,57 @@
+### 法国政府绕过议会投票通过2027年预算案，深层政策分歧留待总统大选
+
+*2026-12-19 12:08｜更新：2026-12-19 12:08｜左依*
+
+周五晚（12月17日），法国总理勒科尔尼援引宪法条款，绕过国民议会投票程序，成功推动2027年预算案获得通过，将重大政策问题的辩论留待总统大选期间展开。
+
+发表时间： 19/12/2026 - 13:08 更改时间： 19/12/2026 - 13:08
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1caf7c6a-fb22-11f1-b451-c96e65c7c051/w:1024/p:16x9/AFP-20261218-HL-XBOUZAS-3425147-v1-HighRes-FrancePoliticsNationalAssemblyNoConf.jpg?w=800&ssl=1&quality=75" alt="2026年12月18日，法国巴黎，波旁宫（Palais Bourbon）——法国国民议会（Assemblée nationale）议事厅内。在针对《2027年社会保障融资法案》（PLFSS 2027）最终审议阶段启动宪法第49条第3款（Article 49.3）程序后，根据该条款规定，两项不信任动议被正式提出。在国民议会举行的一场公开会议上，法兰西共和国总理塞巴斯蒂安·勒科尔尼（Sébastien Lecornu）在议会讲坛发表了讲话，此次会议旨在对上述两项不信任动议进行辩论并付诸表决。"></div><p align="center"><em>2026年12月18日，法国巴黎，波旁宫（Palais Bourbon）——法国国民议会（Assemblée nationale）议事厅内。在针对《2027年社会保障融资法案》（PLFSS 2027）最终审议阶段启动宪法第49条第3款（Article 49.3）程序后，根据该条款规定，两项不信任动议被正式提出。在国民议会举行的一场公开会议上，法兰西共和国总理塞巴斯蒂安·勒科尔尼（Sébastien Lecornu）在议会讲坛发表了讲话，此次会议旨在对上述两项不信任动议进行辩论并付诸表决。</em></p>
+
+2026年12月18日，法国巴黎，波旁宫（Palais Bourbon）——法国国民议会（Assemblée nationale）议事厅内。在针对《2027年社会保障融资法案》（PLFSS 2027）最终审议阶段启动宪法第49条第3款（Article 49.3）程序后，根据该条款规定，两项不信任动议被正式提出。在国民议会举行的一场公开会议上，法兰西共和国总理塞巴斯蒂安·勒科尔尼（Sébastien Lecornu）在议会讲坛发表了讲话，此次会议旨在对上述两项不信任动议进行辩论并付诸表决。 Hans Lucas via AFP - XOSE BOUZAS
+
+勒科尔尼动用宪法赋予的权力，将政府的存续与预算案挂钩，以推动少数派政府的预算案通过。此举引发左翼反对党提出多项不信任动议，但由于极右翼政党国民联盟没有投票支持，这些动议均未获得通过，国家预算案和社会保障预算案因此最终获准通过。
+
+通过这两份预算案，法国政府计划将社会保障体系赤字从2026年的223亿欧元降至2027年的137亿欧元，并将2027年公共财政赤字控制在GDP的5%。为实现这一财政目标，法国政府计划新增约470亿欧元的财政节支措施。不过，无论如何，明年的总统大选都将对这一财政规划产生影响。
+
+政府在预算审议过程中不得不重新评估节支力度，因为最初的预算草案以经济增长1%为基础，而目前的增长预期已下调至0.5%。
+
+此外，政府还必须将应对社会抗议运动，特别是高中生抗议活动和农民诉求的措施纳入预算。左翼议员再次猛烈抨击最终版预算案。极右翼阵营则选择今年不通过不信任动议推翻政府。
+
+法国议会接下来将暂停议事，预计于1月4日复会，并将在2月底再次休会，以避免议会工作与总统大选最后冲刺阶段发生冲突。不过，议会仍有几项重要法案需要审议，包括禁止15岁以下未成年人使用社交媒体的新法案，以及重新提交审议的全面打击性别歧视和性暴力法案。
+
+標籤：法国、政治
+
+
+---
+### 朝鲜劳动党九届三中全会开幕 是否促成新一轮美朝峰会引人关注
+
+*2026-12-19 12:02｜瑞迪*
+
+朝鲜劳动党第九届中央委员会第三次扩大全会18日在平壤开幕。朝鲜官方通讯社朝中社指出，“会议期间将审议和确定2027年党和国家的工作方向”。这次会议开幕当天，美国总统特朗普在佛罗里达州会见来访的韩国总统李在明时再次提及与朝鲜领导人见面的可能性。这次劳动党中央大会是否会为朝美关系未来发展定调引人关注。
+
+发表时间： 19/12/2026 - 13:02
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d1b93f6c-fba2-11f1-8bd4-93f4f5b28d02/w:1024/p:16x9/2026-12-18T213746Z-595471024-RC2LAPAQ63S2-RTRMADP-3-NORTHKOREA-POLITICS.jpg?w=800&ssl=1&quality=75" alt="朝鲜官方通讯社朝中社2026年12月19日发布图片称，朝鲜劳动党九届三中扩大全会18日在平壤开幕。金正恩（中）主持会议。"></div><p align="center"><em>朝鲜官方通讯社朝中社2026年12月19日发布图片称，朝鲜劳动党九届三中扩大全会18日在平壤开幕。金正恩（中）主持会议。</em></p>
+
+朝鲜官方通讯社朝中社2026年12月19日发布图片称，朝鲜劳动党九届三中扩大全会18日在平壤开幕。金正恩（中）主持会议。 via REUTERS - KCNA
+
+美朝关系近年来一直因为平壤当局无视联合国安理会各项决议，坚持发展弹道导弹和核武器而难有突破。特朗普第一个总统任期内曾三次与朝鲜领导人金正恩会面，但并未能在美国期望的朝鲜半岛无核化议题上取得任何共识。如今朝鲜已经将朝鲜是拥核国家写入宪法。 法新社19日发自韩国首都首尔的报道指出，朝鲜核武能力是这次劳动党中央会议的议题之一。
+
+上周，金正恩的胞妹金与正曾再次重申，朝鲜永远不会放弃核武器。预计，在金正恩政权中地位举足轻重的金与正未来几天也会在这次劳动党大会上发言。外界或许能从中看到一些平壤当局对新一轮美朝峰会可能性的立场。
+
+特朗普自2025年1月重返白宫以来，已经多次流露希望与金正恩再次会谈的心愿，但平壤当局反应冷淡。18日，特朗普在与韩国总统李在明会谈时表示，他计划在明年与金正恩见面。
+
+法新社19日发自首尔的报道称，李在明承诺支持特朗普为朝鲜半岛实现永久和平所作的努力。
+
+韩国国家安保室长魏圣洛（Wi Sung-lac）19日在首尔表示，美韩两国同意就可能的美朝峰会保持沟通和协调。
+
+法新社19日引述韩国庆南大学远东问题研究所教授林乙出（Lim Eul-chul)指出，鉴于特朗普希望促成新一轮峰会的迫切心情，平壤当局可能会利用机会，以最少的让步，争取利益最大化，尤其是在承认朝鲜是事实上的拥核国家地位问题上。
+
+標籤：朝鲜、美国、亚洲
+
+
+---
 ### 黄仁勋复职内幕：英伟达曾获特朗普政府官员保证，复职不构成国安风险
 
 *2026-12-19 09:39｜左依*
@@ -6,7 +60,7 @@
 
 发表时间： 19/12/2026 - 10:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3d1bab5e-ef65-11f1-a851-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T173906Z-1813827766-RC2H0PA2KOTY-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg&q=75" alt="2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。"></div><p align="center"><em>2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3d1bab5e-ef65-11f1-a851-7347ce762d59/w:1024/p:16x9/2026-12-03T173906Z-1813827766-RC2H0PA2KOTY-RTRMADP-3-NVIDIA-CEO-CONGRESS.jpg?w=800&ssl=1&quality=75" alt="2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。"></div><p align="center"><em>2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。</em></p>
 
 2026年12月3日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋在参议院银行委员会听证会上作证。 © Nathan Howard, Reuters
 
@@ -28,17 +82,17 @@
 
 *2026-12-19 11:13｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 19/12/2026 - 12:13
 
-大家好，欢迎收听法国报纸摘要。12月19日圣诞佳节前的最后周末，法国又将迎来严峻考验！《解放报》头版引述内政部长洛朗·努涅斯警告称，面对新一轮抗议活动，本周末将有7万名警察和宪兵部署在全国各地街头，他们将“绝不手软”…… 与此同时《费加罗报》关注法国预算马拉松，指出周五政府被迫援引宪法第49.3条，强制就国家预算和社会保障法案进行信任投票，并以2027年大幅增税告终！据《世界报》援用美媒《好莱坞报道》杂志消息表示，许多中国影院宣布取消原定于12月31日上映的美国大片《沙丘3》的官方首映礼，理由是“红线”已被突破。
+大家好，欢迎收听法国报纸摘要。12月19日圣诞佳节前的最后周末，法国又将迎来严峻考验！《解放报》头版引述内政部长洛朗·努涅斯警告称，面对新一轮抗议活动，本周末将有7万名警察和宪兵部署在全国各地街头，他们将“绝不手软”……《费加罗报》则关注法国预算马拉松，指出周五政府被迫援引宪法第49.3条，强制就国家预算和社会保障法案进行信任投票，并以2027年大幅增税告终！与此同时，据《世界报》援用美媒《好莱坞报道》杂志消息表示，许多中国影院宣布取消原定于12月31日上映的美国大片《沙丘3》的官方首映礼，理由是“红线”已被突破。
 
 <div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1a54c1a4-fb9b-11f1-9df1-c96e65c7c051/w:1024/p:16x9/DUNE.jpg?w=800&ssl=1&quality=75" alt="服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
 
 服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性 © 图片截自华语青年挺藏会 Lhasa Spring X
 
-周六与中国相关的报道，见于《世界报》文化电子版。这篇报道称，据美国《好莱坞报道》（The Hollywood Reporter）杂志报道，许多中国电影院此前已经宣布取消这部美国大片的首映活动，理由是影片触碰了所谓的“红线”。该片原定于12月31日上映。
+今天周六（12月19日）与中国相关的报道，见于《世界报》文化电子版。这篇报道称，据美国《好莱坞报道》（The Hollywood Reporter）杂志报道，许多中国电影院此前已经宣布取消这部美国大片的首映活动，理由是影片触碰了所谓的“红线”。该片原定于12月31日上映。
 
 《世界报》报道续指，12月19日，《沙丘3》电影官方账号宣布，中国的官方首映礼已经取消。此前，媒体曾报道，影片中一套以达赖喇嘛为灵感设计的服装引发了争议。
 
@@ -143,64 +197,6 @@
 卢特尼克周四在国会作证时则表示，实际上，负责黑名单事宜的是贝森特和格里尔。此外，他始终否认自己在国家安全问题上存在“监管不力”的情况。周四在国会就英伟达丑闻接受听证时，卢特尼克态度强硬，他还宣布黄乐预计将“很快、很快”受到刑事起诉。与此同时，路特尼克还透露， 商务部正在起草一项新规 ，要求芯片制造商在产品中安装位置追踪软件。如果芯片流入中国，相关企业将被要求“停用”这些产品。
 
 標籤：美国、政治
-
-
----
-### 日本3企业被美国列入贸易黑名单 严格限制进口美国技术与制品
-
-*2026-12-19 09:21｜更新：2026-12-19 10:42｜东京特约记者 楚良一*
-
-美国商务部18日宣布，将包括3家日本企业在内的共47家经营实体列入出口管制名单，实施事实上相当于禁运的出口限制。理由是这些企业涉嫌参与先进半导体外流等活动。它们将被加入被视为对美国国家安全构成威胁的企业名单——“实体清单”（Entity List）。此举被认为是美国加强对华出口管制措施的一部分，背景是围绕美国半导体巨头英伟达（NVIDIA）发生的相关问题。
-
-发表时间： 19/12/2026 - 10:21 更改时间： 19/12/2026 - 11:42
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/00adae56-9ead-11f0-9808-005056a97e36/w:1024/p:16x9/AP21118738727960.jpg?w=800&ssl=1&quality=75" alt="2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。"></div><p align="center"><em>2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。</em></p>
-
-2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。 AP - John Minchillo
-
-实体清单（EL）是被认定存在国家安全风险的企业和机构名单。一旦被列入，相关企业事实上将无法进口美国的技术和产品。
-
-此次被列入名单的企业中，还包括一家新加坡企业“Megaspeed” 的印度尼西亚分公司等
-
-该企业涉嫌将先进半导体通过迂回方式转口至中国。美国方面认为，该企业“存在令人担忧的向偏远地区大规模提供计算能力的行为”，并且在先进计算产品外流方面存在重大风险。Megaspeed总部及其关联企业等此前已于11月下旬被列入管制名单。
-
-根据计划刊登于《联邦公报》的文件，此次出口禁令的对象主要集中在台湾和东南亚企业。日本的3家企业分别是：经营面向人工智能（AI）数据中心（DC）服务器等业务的“NHP Solution”（东京）；从事数据中心业务的“Ubitus”（东京）；以及提供人工智能相关服务等业务的“Visual Technology”（东京）。
-
-文件指出，这3家日本企业与台湾的10家经营实体一道，“参与了将面向人工智能的先进半导体及服务器转移给未经授权的最终用户的活动”。
-
-围绕英伟达高性能半导体通过英伟达首席执行官（CEO）黄仁勋的婚外情对象曾经经营的企业向中国迂回流入美国先进半导体等的相关疑云，美国国会等方面要求进一步加强半导体出口管制的动向正在增强。
-
-標籤：日本、美国、贸易、半导体、亚洲
-
-
----
-### 黄国昌提2028总统大选蓝白合 民众党候选人做副手也愿意
-
-*2026-12-19 09:14｜更新：2026-12-19 10:41｜台北特约记者 陈筱涵*
-
-民众党主席黄国昌近期动作频频，先是宣布要把民众党的总统提名门票「捐给社会」，向公民社会广征总统人选。再提将于明年3月中旬前提出总统参选人，且民众党最终推出的人，必须要能够接受担任蓝营副手。
-
-发表时间： 19/12/2026 - 10:14 更改时间： 19/12/2026 - 11:41
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/62dfd140-f5dc-11f0-b4ca-005056a97e36/w:1024/p:16x9/Capture-3289.jpg?w=800&ssl=1&quality=75" alt="民众党籍立委黄国昌资料图片"></div><p align="center"><em>民众党籍立委黄国昌资料图片</em></p>
-
-民众党籍立委黄国昌资料图片 © 网络图片
-
-民众党主席黄国昌近期动作频频，一再抛出2028总统大选蓝白合作构想。黄国昌17日宣布，要把民众党的总统提名门票「捐给社会」，邀集各界具公信力人士组成遴选委员会，由前台大校长管中闵担任召集人，向公民社会广征总统人选。
-
-另外，民众党内也有支持者喊话要管中闵加入民众党，代表民众党参选总统。至于创党主席柯文哲胞妹柯美兰参选党代表并预告2027年离开医疗跑道投入政治工作，黄国昌称若投身公共事务将是2028年重要战力。
-
-黄国昌向《天下杂志》表示，他自己出线机会趋近于零，若有人选会全力抬轿，但如果没有人愿意扛，黄国昌硬着头皮也只能自己上。
-
-民众党将在明年1月中旬召开的全国党代表大会提出「2028年总统、副总统提名特别条例」，通过后立即启动遴选，希望最迟3月完成。国民党立法院党团日前也发表声明，主张党中央应于明年3月中旬前提出总统参选人。
-
-黄国昌18日表示，民众党最终推出的人，必须要能够接受担任蓝营副手，作为副总统候选人。且民众党提名时程与国民党一致，只是凑巧并没有跟国民党串通。黄国昌强调，民众党对国民党的诚意与善意没有改变，在蓝白合议题上，只要确认两党的目标与政策大方向相同，即便有部分不同也没关系。
-
-不过，蓝白在九合一地方大选后虽重启协商谈判，但双方在过去已有多次协议破局，陷入「信任赤字」，黄国昌选后祭出「总统绑国会」策略提前喊价2028。不过，接下来蓝白还得面临4场压力测试，包含议长选举、立委补选、联合治理，以及总统、立委提名，涉及两党如何分配中央权力及国会版图。
-
-民众党19日举行第三届党主席暨第四届党员代表选举，现任党主席黄国昌为唯一登记参选人，确定同额竞选连任。
-
-標籤：台湾、政治、选举、港台
 
 
 ---
@@ -328,15 +324,73 @@
 
 
 ---
+### 日本3企业被美国列入贸易黑名单 严格限制进口美国技术与制品
+
+*2026-12-19 09:21｜更新：2026-12-19 10:42｜东京特约记者 楚良一*
+
+美国商务部18日宣布，将包括3家日本企业在内的共47家经营实体列入出口管制名单，实施事实上相当于禁运的出口限制。理由是这些企业涉嫌参与先进半导体外流等活动。它们将被加入被视为对美国国家安全构成威胁的企业名单——“实体清单”（Entity List）。此举被认为是美国加强对华出口管制措施的一部分，背景是围绕美国半导体巨头英伟达（NVIDIA）发生的相关问题。
+
+发表时间： 19/12/2026 - 10:21 更改时间： 19/12/2026 - 11:42
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/00adae56-9ead-11f0-9808-005056a97e36/w:1024/p:16x9/AP21118738727960.jpg?w=800&ssl=1&quality=75" alt="2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。"></div><p align="center"><em>2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。</em></p>
+
+2021年4月28日星期三，在纽约布鲁克林区的布鲁克林海军船坞，为庆祝Nanotronics制造中心开业而举行的剪彩仪式开始前，工作人员正在工作台上组装和排列半导体芯片。 AP - John Minchillo
+
+实体清单（EL）是被认定存在国家安全风险的企业和机构名单。一旦被列入，相关企业事实上将无法进口美国的技术和产品。
+
+此次被列入名单的企业中，还包括一家新加坡企业“Megaspeed” 的印度尼西亚分公司等
+
+该企业涉嫌将先进半导体通过迂回方式转口至中国。美国方面认为，该企业“存在令人担忧的向偏远地区大规模提供计算能力的行为”，并且在先进计算产品外流方面存在重大风险。Megaspeed总部及其关联企业等此前已于11月下旬被列入管制名单。
+
+根据计划刊登于《联邦公报》的文件，此次出口禁令的对象主要集中在台湾和东南亚企业。日本的3家企业分别是：经营面向人工智能（AI）数据中心（DC）服务器等业务的“NHP Solution”（东京）；从事数据中心业务的“Ubitus”（东京）；以及提供人工智能相关服务等业务的“Visual Technology”（东京）。
+
+文件指出，这3家日本企业与台湾的10家经营实体一道，“参与了将面向人工智能的先进半导体及服务器转移给未经授权的最终用户的活动”。
+
+围绕英伟达高性能半导体通过英伟达首席执行官（CEO）黄仁勋的婚外情对象曾经经营的企业向中国迂回流入美国先进半导体等的相关疑云，美国国会等方面要求进一步加强半导体出口管制的动向正在增强。
+
+標籤：日本、美国、贸易、半导体、亚洲
+
+
+---
+### 黄国昌提2028总统大选蓝白合 民众党候选人做副手也愿意
+
+*2026-12-19 09:14｜更新：2026-12-19 10:41｜台北特约记者 陈筱涵*
+
+民众党主席黄国昌近期动作频频，先是宣布要把民众党的总统提名门票「捐给社会」，向公民社会广征总统人选。再提将于明年3月中旬前提出总统参选人，且民众党最终推出的人，必须要能够接受担任蓝营副手。
+
+发表时间： 19/12/2026 - 10:14 更改时间： 19/12/2026 - 11:41
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/62dfd140-f5dc-11f0-b4ca-005056a97e36/w:1024/p:16x9/Capture-3289.jpg?w=800&ssl=1&quality=75" alt="民众党籍立委黄国昌资料图片"></div><p align="center"><em>民众党籍立委黄国昌资料图片</em></p>
+
+民众党籍立委黄国昌资料图片 © 网络图片
+
+民众党主席黄国昌近期动作频频，一再抛出2028总统大选蓝白合作构想。黄国昌17日宣布，要把民众党的总统提名门票「捐给社会」，邀集各界具公信力人士组成遴选委员会，由前台大校长管中闵担任召集人，向公民社会广征总统人选。
+
+另外，民众党内也有支持者喊话要管中闵加入民众党，代表民众党参选总统。至于创党主席柯文哲胞妹柯美兰参选党代表并预告2027年离开医疗跑道投入政治工作，黄国昌称若投身公共事务将是2028年重要战力。
+
+黄国昌向《天下杂志》表示，他自己出线机会趋近于零，若有人选会全力抬轿，但如果没有人愿意扛，黄国昌硬着头皮也只能自己上。
+
+民众党将在明年1月中旬召开的全国党代表大会提出「2028年总统、副总统提名特别条例」，通过后立即启动遴选，希望最迟3月完成。国民党立法院党团日前也发表声明，主张党中央应于明年3月中旬前提出总统参选人。
+
+黄国昌18日表示，民众党最终推出的人，必须要能够接受担任蓝营副手，作为副总统候选人。且民众党提名时程与国民党一致，只是凑巧并没有跟国民党串通。黄国昌强调，民众党对国民党的诚意与善意没有改变，在蓝白合议题上，只要确认两党的目标与政策大方向相同，即便有部分不同也没关系。
+
+不过，蓝白在九合一地方大选后虽重启协商谈判，但双方在过去已有多次协议破局，陷入「信任赤字」，黄国昌选后祭出「总统绑国会」策略提前喊价2028。不过，接下来蓝白还得面临4场压力测试，包含议长选举、立委补选、联合治理，以及总统、立委提名，涉及两党如何分配中央权力及国会版图。
+
+民众党19日举行第三届党主席暨第四届党员代表选举，现任党主席黄国昌为唯一登记参选人，确定同额竞选连任。
+
+標籤：台湾、政治、选举、港台
+
+
+---
 ### 特朗普：台湾制造的芯片是“中国制造” 对台立场出现转变？
 
-*2026-12-19 08:04｜更新：2026-12-19 08:15｜夏榕*
+*2026-12-19 08:04｜更新：2026-12-19 12:25｜夏榕*
 
 美国总统特朗普周五在谈到半导体时表示，台湾制造的芯片是“中国制造”。对此，法新社与《费加罗报》报道指出，似乎没有区分在台湾（北京声称拥有其主权）境内进行的生产和在中国大陆进行的生产。随后，一名美国官员在回答中央社的相关提问时表示，美国的芯片或半导体出口政策没有改变，对台政策也没有改变。
 
-发表时间： 19/12/2026 - 09:04 更改时间： 19/12/2026 - 09:15
+发表时间： 19/12/2026 - 09:04 更改时间： 19/12/2026 - 13:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F904b7bce-6f89-11ee-b37a-005056a90321%2Fw%3A1024%2Fp%3A16x9%2Fccdfc64_1688459905732-semi-conducteur.png&q=75" alt="Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/904b7bce-6f89-11ee-b37a-005056a90321/w:1024/p:16x9/ccdfc64_1688459905732-semi-conducteur.png?w=800&ssl=1&quality=75" alt="Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
 
 Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023 © STR / AFP
 
@@ -368,7 +422,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 19/12/2026 - 09:38
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2a84cce4-c4fb-11f1-adcc-53993c5f1f18%2Fw%3A1024%2Fp%3A16x9%2F000-C6VH7ZR.jpg&q=75" alt="资料图片：2026年8月25日，在日本东京霞关地区。"></div><p align="center"><em>资料图片：2026年8月25日，在日本东京霞关地区。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2a84cce4-c4fb-11f1-adcc-53993c5f1f18/w:1024/p:16x9/000-C6VH7ZR.jpg?w=800&ssl=1&quality=75" alt="资料图片：2026年8月25日，在日本东京霞关地区。"></div><p align="center"><em>资料图片：2026年8月25日，在日本东京霞关地区。</em></p>
 
 资料图片：2026年8月25日，在日本东京霞关地区。 AFP - PHILIP FONG
 
@@ -390,7 +444,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 *2026-12-19 10:49｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1931358e-6ff2-11ed-95fe-005056bfb2b6/w:480/p:1x1/carre-3000-%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD-microconversations.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1931358e-6ff2-11ed-95fe-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%25BE%25AE%25E8%25A8%2580%25E5%25BE%25AE%25E8%25AF%25AD-microconversations.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 19/12/2026 - 11:49
 
@@ -456,7 +510,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 18/12/2026 - 23:53 更改时间： 19/12/2026 - 00:40
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cefec8f4-fb35-11f1-9821-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg?w=800&ssl=1&quality=75" alt="2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcefec8f4-fb35-11f1-9821-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg&q=75" alt="2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
 
 2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。 via REUTERS - RIE KIKUCHI
 
@@ -654,84 +708,6 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 
 ---
-### 美国民主党将人工智能监管列为新一届国会首要任务
-
-*2026-12-18 21:31｜安娜*
-
-即将出任美国参议院多数党领袖的民主党人舒默周五（12月18日）表示，加强人工智能（AI）监管将成为民主党明年1月掌控国会后的“首要任务”。民主党计划在新一届国会履职后的头六个月内推动相关立法，这意味着美国人工智能政策可能发生重大转变，并预示着民主党与总统特朗普之间将展开一场较量。
-
-发表时间： 18/12/2026 - 22:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg&q=75" alt="Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington"></div><p align="center"><em>Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington</em></p>
-
-Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington REUTERS - Evelyn Hockstein
-
-路透社报道，舒默当天与多名民主党参议员共同举行记者会，阐述新一届国会的施政纲领。他表示，“美国民众要求我们采取行动。他们对人工智能及其给自身和整个世界带来的影响深感担忧，而且这种担忧是有道理的。我们打算在新一届国会任期伊始就采取行动。”
-
-舒默称，民主党各委员会主席已着手研究相关立法方案，计划在头六个月内为人工智能制定严格的监管规则、遏制数据中心扩张并降低电力成本。
-
-民主党正准备推出一系列人工智能监管法案，这将明显有别于此前共和党主导的国会所奉行的政策。共和党此前主要着眼于推动人工智能技术发展，未出台限制这一技术的法律。
-
-不过，任何新的人工智能监管法案要成为法律，可能仍需获得特朗普的批准。特朗普此前多次拒绝加强人工智能监管的呼吁，认为现行法律已足以规范这一技术。
-
-今年9月，特朗普与Anthropic、谷歌和OpenAI等多家人工智能领军企业达成一项自愿性协议，由外部审计机构评估这些企业采取的人工智能安全防护措施能否达到预期效果。特朗普称，这项协议具有“道义上的约束力”。
-
-在中期选举中取得重大胜利后，民主党将于明年1月3日正式掌控国会参众两院，并已明确表示将在一系列重大政策问题上与共和党籍总统特朗普展开较量。
-
-舒默并承诺，新一届国会将从提出“简单而有效”的法案入手，力争使这些法案迅速获得参众两院通过，向美国民众证明民主党能够在短时间内取得切实成果。
-
-除加强人工智能监管外，民主党的优先议程还包括降低生活成本、打击腐败、结束对伊朗的战争，以及遏制被指过于粗暴的美国移民与海关执法局（ICE）的执法行为。
-
-不过，特朗普仍掌握总统否决权。他坚决支持对伊朗的战争，并反对对人工智能施加新的限制，这预示着白宫与民主党主导的国会将在这些问题上面临激烈交锋。
-
-標籤：美国、人工智能、科技、美洲
-
-
----
-### 联合国安理会授权联黎部队2027年继续执行部分任务
-
-*2026-12-18 21:28｜安娜*
-
-联合国安理会周五(12月18日）通过一项决议，授权联合国驻黎巴嫩临时部队（联黎部队）在2027年底完成撤离和清算之前继续执行部分任务，并将明年3月31日定为就未来向黎巴嫩提供支持的具体方式作出决定的最后期限。法国总统马克龙则承诺，法国将继续致力于捍卫黎巴嫩的国家主权。
-
-发表时间： 18/12/2026 - 22:28
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe5ec1a78-fb29-11f1-ad06-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T155439Z-1178617322-RC2WYOAE8S6P-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg&q=75" alt="Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba"></div><p align="center"><em>Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba</em></p>
-
-Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba Reuters - Emilie Madi
-
-联黎部队自1978年起部署在黎巴嫩，负责监督黎以之间的敌对行动，目前拥有来自近50个国家的约7500名人员。其任期将于今年12月31日届满，届时将开始逐步撤离。
-
-黎巴嫩总理萨拉姆对这项决议表示欢迎，认为此举“有助于避免黎巴嫩南部出现安全真空”。目前，黎巴嫩军队在该地区的部署面临重重障碍。自今年3月以色列与黎巴嫩真主党爆发最近一轮战争以来，以军一直占据黎巴嫩南部一片边境地带。
-
-受到伊朗支持的黎巴嫩真主党则认为，这项决议标志着“一个极其危险的转折”，因为它“回避了危机的根源，即以色列持续占领黎巴嫩部分领土”。
-
-根据决议，联黎部队获准继续执行四项任务：协助黎巴嫩军队开展排雷工作、向黎巴嫩海军提供支持、向安理会通报情况，以及维持黎以两国军队之间的联系，以确保联黎部队自身行动的安全。
-
-决议还要求联合国秘书长加强联合国黎巴嫩问题特别协调员办公室的力量。
-
-代表决议起草国法国发言的法国常驻联合国代表博纳丰表示，这项决议旨在推动“解除所有武装组织的武装、重新部署黎巴嫩武装部队，以及以色列撤至标示黎以边界的‘蓝线’以南”。
-
-联合国安理会还决定，最迟于2027年3月31日就未来向黎巴嫩提供多边支持的问题作出决定。
-
-博纳丰表示，一支欧洲援助团预计将于2027年初部署，以协助黎巴嫩武装部队改善装备并开展军事训练。他补充说，有关方面正在推动组建一支专门的多国军事特派团。
-
-法国总统马克龙则承诺，法国将继续致力于捍卫黎巴嫩的国家主权。
-
-这项决议以13票赞成获得通过，中国和俄罗斯投弃权票。
-
-根据协议，以色列军队将逐步撤离，前提是真主党解除武装。然而，协议的落实陷入停滞。以色列已明确表示，只要其安全仍受到威胁，以军就不会撤离。
-
-在美国的压力下，联合国安理会去年通过决议，决定于2026年12月31日结束联黎部队的任期。
-
-美国常驻联合国代表沃尔茨周五强调，联黎部队的任期确将如期结束，新决议仅仅是应黎巴嫩政府的要求作出一些“实际安排”。
-
-以色列常驻联合国代表达农则“感谢美国在结束联黎部队任务以及推动以色列与黎巴嫩直接对话方面发挥的主导作用”，并呼吁黎巴嫩当局解除真主党的武装。
-
-標籤：联合国、黎巴嫩、军事、国际
-
-
----
 ### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月19日第一次播音北京时间6点至7点
 
 *2026-12-18 23:33｜RFI - 法国国际广播电台*
@@ -828,7 +804,7 @@ Podcast © FMM
 
 *2026-12-18 15:21｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 16:21
 
@@ -853,6 +829,84 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 报道强调此次创纪录的罚款对其他平台的警示，欧盟强调这是全球首次针对社交平台本身的成瘾性设计确立监管标准，其影响可能进一步延伸至Instagram、Facebook等其他大型平台。而TikTok则已提出强烈反对，称欧盟的决定带有政治考量，表示将向欧洲法院提起上诉。
 
 標籤：欧洲、TIKTOK、法国报纸摘要
+
+
+---
+### 美国民主党将人工智能监管列为新一届国会首要任务
+
+*2026-12-18 21:31｜安娜*
+
+即将出任美国参议院多数党领袖的民主党人舒默周五（12月18日）表示，加强人工智能（AI）监管将成为民主党明年1月掌控国会后的“首要任务”。民主党计划在新一届国会履职后的头六个月内推动相关立法，这意味着美国人工智能政策可能发生重大转变，并预示着民主党与总统特朗普之间将展开一场较量。
+
+发表时间： 18/12/2026 - 22:31
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02/w:1024/p:16x9/2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg?w=800&ssl=1&quality=75" alt="Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington"></div><p align="center"><em>Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington</em></p>
+
+Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington REUTERS - Evelyn Hockstein
+
+路透社报道，舒默当天与多名民主党参议员共同举行记者会，阐述新一届国会的施政纲领。他表示，“美国民众要求我们采取行动。他们对人工智能及其给自身和整个世界带来的影响深感担忧，而且这种担忧是有道理的。我们打算在新一届国会任期伊始就采取行动。”
+
+舒默称，民主党各委员会主席已着手研究相关立法方案，计划在头六个月内为人工智能制定严格的监管规则、遏制数据中心扩张并降低电力成本。
+
+民主党正准备推出一系列人工智能监管法案，这将明显有别于此前共和党主导的国会所奉行的政策。共和党此前主要着眼于推动人工智能技术发展，未出台限制这一技术的法律。
+
+不过，任何新的人工智能监管法案要成为法律，可能仍需获得特朗普的批准。特朗普此前多次拒绝加强人工智能监管的呼吁，认为现行法律已足以规范这一技术。
+
+今年9月，特朗普与Anthropic、谷歌和OpenAI等多家人工智能领军企业达成一项自愿性协议，由外部审计机构评估这些企业采取的人工智能安全防护措施能否达到预期效果。特朗普称，这项协议具有“道义上的约束力”。
+
+在中期选举中取得重大胜利后，民主党将于明年1月3日正式掌控国会参众两院，并已明确表示将在一系列重大政策问题上与共和党籍总统特朗普展开较量。
+
+舒默并承诺，新一届国会将从提出“简单而有效”的法案入手，力争使这些法案迅速获得参众两院通过，向美国民众证明民主党能够在短时间内取得切实成果。
+
+除加强人工智能监管外，民主党的优先议程还包括降低生活成本、打击腐败、结束对伊朗的战争，以及遏制被指过于粗暴的美国移民与海关执法局（ICE）的执法行为。
+
+不过，特朗普仍掌握总统否决权。他坚决支持对伊朗的战争，并反对对人工智能施加新的限制，这预示着白宫与民主党主导的国会将在这些问题上面临激烈交锋。
+
+標籤：美国、人工智能、科技、美洲
+
+
+---
+### 联合国安理会授权联黎部队2027年继续执行部分任务
+
+*2026-12-18 21:28｜安娜*
+
+联合国安理会周五(12月18日）通过一项决议，授权联合国驻黎巴嫩临时部队（联黎部队）在2027年底完成撤离和清算之前继续执行部分任务，并将明年3月31日定为就未来向黎巴嫩提供支持的具体方式作出决定的最后期限。法国总统马克龙则承诺，法国将继续致力于捍卫黎巴嫩的国家主权。
+
+发表时间： 18/12/2026 - 22:28
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe5ec1a78-fb29-11f1-ad06-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T155439Z-1178617322-RC2WYOAE8S6P-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg&q=75" alt="Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba"></div><p align="center"><em>Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba</em></p>
+
+Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba Reuters - Emilie Madi
+
+联黎部队自1978年起部署在黎巴嫩，负责监督黎以之间的敌对行动，目前拥有来自近50个国家的约7500名人员。其任期将于今年12月31日届满，届时将开始逐步撤离。
+
+黎巴嫩总理萨拉姆对这项决议表示欢迎，认为此举“有助于避免黎巴嫩南部出现安全真空”。目前，黎巴嫩军队在该地区的部署面临重重障碍。自今年3月以色列与黎巴嫩真主党爆发最近一轮战争以来，以军一直占据黎巴嫩南部一片边境地带。
+
+受到伊朗支持的黎巴嫩真主党则认为，这项决议标志着“一个极其危险的转折”，因为它“回避了危机的根源，即以色列持续占领黎巴嫩部分领土”。
+
+根据决议，联黎部队获准继续执行四项任务：协助黎巴嫩军队开展排雷工作、向黎巴嫩海军提供支持、向安理会通报情况，以及维持黎以两国军队之间的联系，以确保联黎部队自身行动的安全。
+
+决议还要求联合国秘书长加强联合国黎巴嫩问题特别协调员办公室的力量。
+
+代表决议起草国法国发言的法国常驻联合国代表博纳丰表示，这项决议旨在推动“解除所有武装组织的武装、重新部署黎巴嫩武装部队，以及以色列撤至标示黎以边界的‘蓝线’以南”。
+
+联合国安理会还决定，最迟于2027年3月31日就未来向黎巴嫩提供多边支持的问题作出决定。
+
+博纳丰表示，一支欧洲援助团预计将于2027年初部署，以协助黎巴嫩武装部队改善装备并开展军事训练。他补充说，有关方面正在推动组建一支专门的多国军事特派团。
+
+法国总统马克龙则承诺，法国将继续致力于捍卫黎巴嫩的国家主权。
+
+这项决议以13票赞成获得通过，中国和俄罗斯投弃权票。
+
+根据协议，以色列军队将逐步撤离，前提是真主党解除武装。然而，协议的落实陷入停滞。以色列已明确表示，只要其安全仍受到威胁，以军就不会撤离。
+
+在美国的压力下，联合国安理会去年通过决议，决定于2026年12月31日结束联黎部队的任期。
+
+美国常驻联合国代表沃尔茨周五强调，联黎部队的任期确将如期结束，新决议仅仅是应黎巴嫩政府的要求作出一些“实际安排”。
+
+以色列常驻联合国代表达农则“感谢美国在结束联黎部队任务以及推动以色列与黎巴嫩直接对话方面发挥的主导作用”，并呼吁黎巴嫩当局解除真主党的武装。
+
+標籤：联合国、黎巴嫩、军事、国际
 
 
 ---
@@ -960,13 +1014,13 @@ A satellite image shows bridge linking Russia and Crimea that was hit by Ukraini
 
 *2026-12-18 14:28｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcbf8333e-e753-11f1-a540-1bac47ab2f5d%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25BB%258A%25E6%2597%25A5%25E7%25BB%258F%25E6%25B5%258E-economie.jpg&q=75" alt="今日经济"></div><p align="center"><em>今日经济</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cbf8333e-e753-11f1-a540-1bac47ab2f5d/w:480/p:1x1/carre-3000-%E4%BB%8A%E6%97%A5%E7%BB%8F%E6%B5%8E-economie.jpg?w=800&ssl=1&quality=75" alt="今日经济"></div><p align="center"><em>今日经济</em></p>
 
 发表时间： 18/12/2026 - 15:28
 
 在2027年总统选举年到来之际，年底不断出炉的一系列数据暗示法国经济前景不容乐观，各种因素或导致未来几个月经济复苏乏力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7103c136-151f-11ea-98a3-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F000_Par8177795_0.jpg&q=75" alt="法国国家统计与经济研究所（INSEE）"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/7103c136-151f-11ea-98a3-005056a99247/w:1024/p:16x9/000_Par8177795_0.jpg?w=800&ssl=1&quality=75" alt="法国国家统计与经济研究所（INSEE）"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
 
 法国国家统计与经济研究所（INSEE） THOMAS SAMSON/AFP
 
@@ -1004,13 +1058,13 @@ A satellite image shows bridge linking Russia and Crimea that was hit by Ukraini
 
 *2026-12-18 11:49｜艾娃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F161493b2-10d4-11ea-9c80-005056a99247%2Fw%3A480%2Fp%3A1x1%2Fdrapeau-francophonie_0.jpg&q=75" alt="RFI Archive / Drapeau de la francophonie. 法语世界"></div><p align="center"><em>RFI Archive / Drapeau de la francophonie. 法语世界</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/161493b2-10d4-11ea-9c80-005056a99247/w:480/p:1x1/drapeau-francophonie_0.jpg?w=800&ssl=1&quality=75" alt="RFI Archive / Drapeau de la francophonie. 法语世界"></div><p align="center"><em>RFI Archive / Drapeau de la francophonie. 法语世界</em></p>
 
 发表时间： 18/12/2026 - 12:49
 
 热门的电子游戏产业正在成为法语国家加强国际经济合作的新领域。十天前（2026年12月8日），来自法国、加拿大、比利时和瑞士的七个电子游戏行业协会的代表齐聚加拿大蒙特利尔，正式宣布，成立法语电子游戏协会联盟（AJVF）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F83f8c334-e396-11f1-a581-ff16da94d1fe%2Fw%3A1024%2Fp%3A16x9%2F000-D6ZV23C.jpg&q=75" alt="2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。"></div><p align="center"><em>2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/83f8c334-e396-11f1-a581-ff16da94d1fe/w:1024/p:16x9/000-D6ZV23C.jpg?w=800&ssl=1&quality=75" alt="2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。"></div><p align="center"><em>2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。</em></p>
 
 2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。 AFP - DIMITAR DILKOFF
 
@@ -1054,7 +1108,7 @@ A satellite image shows bridge linking Russia and Crimea that was hit by Ukraini
 
 *2026-12-18 11:38｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1c43e8a-7000-11ed-9256-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25BE%258E%25E5%259B%25BD%25E4%25B8%2593%25E6%25A0%258F-actualiteamericaine.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d1c43e8a-7000-11ed-9256-005056a97e36/w:480/p:1x1/carre-3000-%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F-actualiteamericaine.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 12:38
 
@@ -1136,13 +1190,13 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 *2026-12-17 23:25｜安德烈*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb393878-6fff-11ed-bdaa-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%2589%25B9%25E5%2588%25AB%25E8%258A%2582%25E7%259B%25AE-programmespecial.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cb393878-6fff-11ed-bdaa-005056bfb2b6/w:480/p:1x1/carre-3000-%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE-programmespecial.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 00:25
 
 千呼万唤始出来! 胡雪杨导演与作家严歌苓合作的电影『武汉2020—天边』，即将在文革六十周年岁末推出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffb2edd06-f428-11f1-8758-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F5cc81833-901b-4e43-b075-f9de45dcc744.jpg&q=75" alt="影片『武汉2000——天边』剧照。"></div><p align="center"><em>影片『武汉2000——天边』剧照。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/fb2edd06-f428-11f1-8758-af8654021c81/w:1024/p:16x9/5cc81833-901b-4e43-b075-f9de45dcc744.jpg?w=800&ssl=1&quality=75" alt="影片『武汉2000——天边』剧照。"></div><p align="center"><em>影片『武汉2000——天边』剧照。</em></p>
 
 影片『武汉2000——天边』剧照。 © 胡雪杨提供
 
@@ -1152,7 +1206,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 胡雪杨用了整整十八年时间拍摄了『童年往事』、『牵牛花』和『上海一九七六』文革三部曲。第一部《童年往事》获1990年奥斯卡大学生电影节最佳故事片，但从未公映，最后一部纪念文革爆发四十周年、文革结束三十周年而作，送审至今20年，到今年2026年，文革爆发五十周年、文革结束六十周年……继续被封杀 !
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F97fb71f4-f428-11f1-b53e-af8654021c81%2Fw%3A1024%2F34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg&q=75" alt="影片『上海1976』女主角之一。图中场景为中学教学楼过道。"></div><p align="center"><em>影片『上海1976』女主角之一。图中场景为中学教学楼过道。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/97fb71f4-f428-11f1-b53e-af8654021c81/w:1024/34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg?w=800&ssl=1&quality=75" alt="影片『上海1976』女主角之一。图中场景为中学教学楼过道。"></div><p align="center"><em>影片『上海1976』女主角之一。图中场景为中学教学楼过道。</em></p>
 
 影片『上海1976』女主角之一。图中场景为中学教学楼过道。 © 胡雪杨提供
 
@@ -1162,7 +1216,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 而同时推出的重头大戏，就是他与严歌苓合作的四十二集系列电影『武汉2020—天边』，这是一部近六小时，每集8—10分钟的非纪录片、非故事片的全新电影! 先在流媒体上线，最终将剪辑合成一部两小时或上下集的三小时电影。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F63f86402-f423-11f1-8834-f11af202405b%2Fw%3A1024%2Ffbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg&q=75" alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/63f86402-f423-11f1-8834-f11af202405b/w:1024/fbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg?w=800&ssl=1&quality=75" alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
 
 2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。 © 胡雪杨提供
 
@@ -1178,7 +1232,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 电影《交错》有八个故事，漂泊者、自杀者、小偷、恋人、异乡人……，来自不同族裔和不同阶层，命运却在巴黎的某个公共交通的时空间鬼使神差般交错。导演说：这其实是“人在多维时空与神的相遇”。难怪在诸神的故乡、爱神的发源地引起强烈共鸣！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F701db7e0-f424-11f1-bb82-efe0e62d6892%2Fw%3A1024%2F501943d2-1266-4c0a-a542-e71031dfdc85.jpg&q=75" alt="胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。"></div><p align="center"><em>胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/701db7e0-f424-11f1-bb82-efe0e62d6892/w:1024/501943d2-1266-4c0a-a542-e71031dfdc85.jpg?w=800&ssl=1&quality=75" alt="胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。"></div><p align="center"><em>胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。</em></p>
 
 胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。 © 胡雪杨提供
 
@@ -1202,7 +1256,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 当时他还在想：“既然我回到中国，我不如在中国悄悄地拍，反而拍得更好。但是我是一个多么天真和愚蠢的人，既然不让我在国外拍，怎么会让我在中国拍？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6f1fb9e4-f42c-11f1-8d85-efe0e62d6892%2Fw%3A1024%2Fdf16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg&q=75" alt="『武汉2020——天边』剧照。"></div><p align="center"><em>『武汉2020——天边』剧照。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6f1fb9e4-f42c-11f1-8d85-efe0e62d6892/w:1024/df16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg?w=800&ssl=1&quality=75" alt="『武汉2020——天边』剧照。"></div><p align="center"><em>『武汉2020——天边』剧照。</em></p>
 
 『武汉2020——天边』剧照。 © 胡雪杨提供
 
@@ -1226,7 +1280,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 导演本人大疫之年的监控历险与剧本中五个故事穿插交错……被跟踪被隔离被告密被监视，在导演亲述的历险片断和影片魔幻般的悲怆故事中穿梭起伏挣扎沉沦执拗坚守……
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5abc872-f42b-11f1-bb17-f11af202405b%2Fw%3A1024%2Ff6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b5abc872-f42b-11f1-bb17-f11af202405b/w:1024/f6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg?w=800&ssl=1&quality=75"></div>
 
 『武汉2020——天边』剧照。 © 胡雪杨提供
 
@@ -1242,7 +1296,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 胡雪扬、严歌苓的个人命运也因这场始于武汉的新冠疫情发生巨大变异。胡雪杨，一个第六代导演的宣言者，以执导多部大片闻名，也因手笔不凡的『上海1976』遭至冷遇，原准备在海外拍摄『武汉2020—手机日记』，记录这场悲剧，却被骗回去“管理起来”。而常年与国内知名导演合作的著名作家严歌苓，痛心于吹哨人李文亮医生之死，愤笔写下『瞒瞒瞒』：“坏事瞒着瞒着就化了的，大事瞒着瞒着就变小的，再瞒一瞒吧。可这病毒只有三微米，什么样的遮天手掌能捂得住？”……严歌苓自此不能自由进出她的故乡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F129e4a14-f42c-11f1-a414-af8654021c81%2Fw%3A1024%2Ffa8240a7-2806-4118-a846-8c257b18115d.jpg&q=75" alt="胡雪杨导演工作照。"></div><p align="center"><em>胡雪杨导演工作照。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/129e4a14-f42c-11f1-a414-af8654021c81/w:1024/fa8240a7-2806-4118-a846-8c257b18115d.jpg?w=800&ssl=1&quality=75" alt="胡雪杨导演工作照。"></div><p align="center"><em>胡雪杨导演工作照。</em></p>
 
 胡雪杨导演工作照。 © 胡雪杨提供
 
@@ -1416,7 +1470,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 18/12/2026 - 16:30
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0208141a-fac0-11f1-90ad-dda51d11c6f2/w:1024/p:16x9/AP26345366612419.jpg?w=800&ssl=1&quality=75" alt="2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。"></div><p align="center"><em>2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0208141a-fac0-11f1-90ad-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26345366612419.jpg&q=75" alt="2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。"></div><p align="center"><em>2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。</em></p>
 
 2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。 RIE KIKUCHI/Pool AFP via AP - RIE KIKUCHI
 
@@ -1442,13 +1496,13 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 *2026-12-18 12:48｜呢喃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 13:48
 
 俄罗斯2026年的军事开支进一步攀升。根据俄罗斯国防部长安德烈·别洛乌索夫12月17日在年度高级军事将领会议上公布的数据，路透社做了计算，指出俄罗斯今年军费开支预计达到18.6万亿卢布，约合2080亿欧元，占俄罗斯国内生产总值的8%。这一数字明显高于年初预算，超出原定计划约的54%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F45ef0cba-fade-11f1-880f-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26351564535748.jpg&q=75" alt="2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。"></div><p align="center"><em>2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/45ef0cba-fade-11f1-880f-216aed18483f/w:1024/p:16x9/AP26351564535748.jpg?w=800&ssl=1&quality=75" alt="2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。"></div><p align="center"><em>2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。</em></p>
 
 2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。 © Gavriil Grigorov/Pool Sputnik Kr - Gavriil Grigorov摄影
 
@@ -1482,7 +1536,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 18/12/2026 - 13:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffc3b48fc-edbf-11f1-9ebc-2196f73d5710%2Fw%3A1024%2Fp%3A16x9%2F2026-12-01T144023Z-682052827-RC22ZOARBBEC-RTRMADP-3-FRANCE-PROTEST.jpg&q=75" alt="12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。"></div><p align="center"><em>12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/fc3b48fc-edbf-11f1-9ebc-2196f73d5710/w:1024/p:16x9/2026-12-01T144023Z-682052827-RC22ZOARBBEC-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75" alt="12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。"></div><p align="center"><em>12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。</em></p>
 
 12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。 REUTERS - Abdul Saboor
 
@@ -1510,7 +1564,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 18/12/2026 - 12:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8416f676-fad2-11f1-b285-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T105916Z-1834212462-RC2AAPAJ852O-RTRMADP-3-JAPAN-DEFENCE.jpg&q=75" alt="2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8416f676-fad2-11f1-b285-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105916Z-1834212462-RC2AAPAJ852O-RTRMADP-3-JAPAN-DEFENCE.jpg?w=800&ssl=1&quality=75" alt="2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。</em></p>
 
 2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。 via REUTERS - RIE KIKUCHI
 
@@ -1563,62 +1617,6 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 对于无人机等构成的“无人装备防卫能力”，未来五年的预算定为约4万亿日元。
 
 標籤：日本、军事、国际
-
-
----
-### 美国净移民数字数十年来首次转负，离境人数首超入境人数
-
-*2026-12-18 10:04｜呢喃*
-
-根据美国人口普查局12月17日公布的最新数据，2025年7月至2026年6月期间，离开美国的人数，首次超过了迁入美国的人数。这是美国数十年来首次出现这一情况。
-
-发表时间： 18/12/2026 - 11:04
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F24ec5352-f7b3-11f1-a3bc-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FTrump-3.jpg&q=75" alt="特朗普近照。"></div><p align="center"><em>特朗普近照。</em></p>
-
-特朗普近照。 © AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson摄影
-
-数据显示，在这一年当中，美国的净移民人数约为负2.8万人。相比之下，此前两个年度的净移民人数分别为正130万人和正270万人，变化可谓十分明显。
-
-尽管国际移民人数出现下降，美国总人口仍有所增长。受出生人口增加的影响，美国人口在这一年增加了约50万人，总人口达到3.42亿。美国人口普查局在公告中表示，在国际移民没有为人口增长作出贡献的情况下，自然增长，也就是出生人数超过死亡人数，成为了过去一年间，美国人口增长的唯一动力。
-
-美国人口普查局负责人劳伦·鲍尔斯指出，最新估算结果标志着美国人口发展历程中的一个“历史性的转折点”。白宫在社交媒体上转发了这一报告，但没有明确将这一变化归功于特朗普政府。
-
-重返白宫以来，特朗普及其政府持续推行严格的移民限制政策。在相关政策实施期间，从墨西哥非法进入美国的人数大幅下降。与此同时，美国联邦移民与海关执法局也增加了极具争议的驱逐行动。
-
-美国的人口普查局本次公布的数据还显示，2025年至2026年期间，美国有17个州以及首府华盛顿人口减少。国际移民人数下降是其中的原因之一。该机构指出，2026年人口出现下降的州的数量，达到1945年以来的最高数字。
-
-標籤：特朗普、美国、移民、国际
-
-
----
-### 菲前副总统杜特尔特接受罢免裁决，并呼吁支持者勿上街抗议
-
-*2026-12-18 10:01｜左依*
-
-菲律宾前副总统莎拉·杜特尔特（Sara Duterte）周五表示，她将遵守弹劾法庭作出的罢免裁决，并呼吁支持者不要举行抗议活动，以免发生暴力事件，损害国家利益。不过，杜特尔特仍认为，自己是在政治攻击中被剥夺了副总统职位。她表示，将等到新年，听取律师团队关于之后如何行动的建议。
-
-发表时间： 18/12/2026 - 11:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fce9e0148-fac9-11f1-ae0e-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26352170261956.jpg&q=75" alt="2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem）"></div><p align="center"><em>2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem）</em></p>
-
-2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem） AP Photo/Jeoffrey Maitem - Jeoffrey Maitem
-
-菲律宾参议院作为弹劾法庭，周四裁定杜特尔特非法积累来源不明的财富罪名成立，决定将其免职，并永久禁止她担任任何公职。她由此成为菲律宾历史上因弹劾而失去职位的最高级别官员。今年5月，由小马科斯盟友主导的菲律宾众议院通过了针对杜特尔特的弹劾案。弹劾指控包括拥有来源不明的巨额财富、滥用政府机密资金、受贿，以及公开威胁称，如果自己遭到杀害，就要让人刺杀总统马科斯、其妻子及一名前众议院议长。杜特尔特否认存在任何不当行为。
-
-现年48岁的杜特尔特是一名律师，也是菲律宾前总统罗德里戈·杜特尔特（Rodrigo Duterte）的女儿。当被问及未来打算时，她表示，将把重点放在打击政界腐败问题上。在回答记者提问时，她表示，自己不会“鼓励民众举行抗议，因为如果仅仅因为弹劾裁决就引发骚乱，将会对国家造成伤害”。
-
-这一裁决对杜特尔特此前宣布的2028年总统竞选计划造成沉重打击。届时，现任总统小马科斯的任期将结束。此前，杜特尔特一直被视为接替小马科斯的热门人选。2022年总统选举期间，两人曾搭档参选，但此后政治联盟破裂，演变为菲律宾两个最具影响力的政治家族之间的激烈对抗。
-
-当被问及是否会在2028年总统选举中支持某位候选人时，杜特尔特表示，自己目前无暇考虑选举，因为“2027年将面临非常严重的问题”。她提到了国会议员及政府官员中持续存在的腐败现象。
-
-总统小马科斯周四晚间发表视频声明称，他将很快提名接替杜特尔特出任副总统的人选。他同时呼吁民众尊重弹劾法庭的裁决，维护社会和平。
-
-杜特尔特此前指责小马科斯政府迫害她在参议院的盟友，以确保弹劾案最终作出对她不利的裁决。四名与杜特尔特结盟或关系友好的参议员，已因各自涉嫌腐败而被捕，或为躲避调查而藏匿。
-
-尽管杜特尔特的父亲罗德里戈·杜特尔特去年被捕，并被移交国际刑事法院（ICC），父女二人仍拥有强大的民众支持基础。他的父亲因担任总统期间推行血腥的禁毒行动，涉嫌犯下危害人类罪，目前正在荷兰海牙接受国际刑事法院审判。
-
-標籤：菲律宾、政治
 
 
 ---
@@ -1978,7 +1976,7 @@ G20峰会期间，特朗普明显亲俄，让普京通过视频方式在大会�
 
 *2026-12-16 10:55｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 16/12/2026 - 11:55
 
@@ -2054,7 +2052,7 @@ Le président américain Donald Trump tient une conférence de presse aux côté
 
 *2026-12-15 14:43｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 15/12/2026 - 15:43
 
@@ -2238,7 +2236,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 *2026-12-14 12:11｜罗拉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 13:11
 
@@ -3398,7 +3396,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 *2026-12-04 12:37｜瑞迪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 04/12/2026 - 13:37
 

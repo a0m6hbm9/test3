@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www3.nhk.or.jp/nhkworld/</id>
   <title>NHK World Radio Japan News（English）</title>
-  <updated>2026-12-19T18:53:00+09:00</updated>
+  <updated>2026-12-19T21:22:29+09:00</updated>
   <author>
     <name>NHK World Radio Japan News（English）</name>
   </author>
@@ -10,6 +10,46 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www3.nhk.or.jp.ico</icon>
   <subtitle>NHK World Radio Japan News（English） 自動轉載 ─ 授權：版權屬日本放送協會（NHK）及公眾</subtitle>
+  <entry>
+    <id>https://www3.nhk.or.jp/nhkworld/news/20261219de94389/</id>
+    <title>Snow forecast for Tokyo's 23 wards</title>
+    <updated>2026-12-19T21:22:29+09:00</updated>
+    <content type="html"><![CDATA[<p>Weather forecasters say people in Japan's Kanto-Koshin region, which includes Tokyo's 23 wards, and Shizuoka Prefecture can expect snow from Sunday afternoon through Monday.
+</p>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94389_E0000293019_L.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>The Japan Meteorological Agency says a low pressure system south of Japan's main island of Honshu is expected to bring rain and snow to Kanto-Koshin and Shizuoka. Heavy snow is forecast mainly in mountainous areas.
+</p>
+<p>The agency says snow may accumulate even on level areas of southern Kanto, including Tokyo's 23 wards.
+</p>
+<p>Up to 20 centimeters of snow is expected to fall in the 24 hours through Monday evening in mountainous areas of northern Kanto and the areas of Hakone, Tama and Chichibu in Kanto, as well as in the Koshin region. Up to 15 centimeters is expected in mountainous areas of Shizuoka.
+</p>
+<p>Level areas of northern and southern Kanto could see up to 7 centimeters, while Tokyo's 23 wards could see up to 5 centimeters.
+</p>
+<p>The agency warns if temperatures fall lower than expected, there could be alert-level, heavy snowfall.
+</p>
+<p>It is calling on people to be vigilant for traffic disruptions caused by accumulated snow or icy roads. People are also being advised to watch out for snow building up on power lines and trees.
+</p>
+<p>If 1 centimeter or more of snow accumulates in central Tokyo, it will be the first such event for December since 2004.
+</p>
+<p>Drivers are being advised to make sure they have winter tires installed and to carry a set of tire chains.
+</p>
+<p>Traffic could be disrupted Sunday afternoon and during Monday's peak commuting times. People are being urged to check the latest weather and traffic information.
+</p>]]></content>
+    <link href="https://www3.nhk.or.jp/nhkworld/news/20261219de94389/"/>
+    <summary>Weather forecasters say people in Japan's Kanto-Koshin region, which includes Tokyo's 23 wards, and Shizuoka Prefecture can expect snow from Sunday afternoon through Monday.</summary>
+    <category term="News"/>
+    <category term="Japan"/>
+    <category term="Asia"/>
+    <category term="World"/>
+    <category term="Nuclear"/>
+    <category term="Biz"/>
+    <category term="Tech"/>
+    <category term="NHK"/>
+    <category term="Japan Broadcasting Corporation"/>
+    <category term="Public Broadcaster"/>
+    <published>2026-12-19T21:22:29+09:00</published>
+  </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/news/20261218de94028/</id>
     <title>JMA issues advisory for possible large quake</title>
@@ -227,38 +267,6 @@
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
     <published>2026-12-19T16:15:00+09:00</published>
-  </entry>
-  <entry>
-    <id>https://www3.nhk.or.jp/nhkworld/news/20261219de94243/</id>
-    <title>Trump threatens troop withdrawal from S.Korea over trade</title>
-    <updated>2026-12-19T15:40:00+09:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94243_E0000292189_L.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p>US President Donald Trump has threatened a possible withdrawal of US forces from South Korea after complaining about the United States' trade deficit with the country.
-</p>
-<p>Trump and South Korean President Lee Jae Myung held a meeting at Trump's Mar-a-Lago estate in Florida on Friday.
-</p>
-<p>Trump commented that the US pays for South Korea's military. He said, "Over the years, they ended up getting essentially free military and massive deficits for the United States."
-</p>
-<p>He went on to say that South Korea should have started paying for its military within 10 to 20 years after the Korean War.
-</p>
-<p>He added: "Hopefully, we can work something out. And if we can't, we'll have to leave."
-</p>
-<p>Lee responded that every country should be responsible for its own defense. He said that his country aims to raise its defense spending to 3.5 percent of gross domestic product over time, as requested by President Trump.
-</p>]]></content>
-    <link href="https://www3.nhk.or.jp/nhkworld/news/20261219de94243/"/>
-    <summary>US President Donald Trump has threatened a possible withdrawal of US forces from South Korea after complaining about the United States' trade deficit with the country.</summary>
-    <category term="News"/>
-    <category term="Japan"/>
-    <category term="Asia"/>
-    <category term="World"/>
-    <category term="Nuclear"/>
-    <category term="Biz"/>
-    <category term="Tech"/>
-    <category term="NHK"/>
-    <category term="Japan Broadcasting Corporation"/>
-    <category term="Public Broadcaster"/>
-    <published>2026-12-19T15:40:00+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/news/20261218de93469/</id>

@@ -1,3 +1,57 @@
+### https://www.facebook.com/share/r/1JYzHVv9kM/?mibextid=wwXIfr
+
+*2026-12-19 12:39｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1JYzHVv9kM/?mibextid=wwXIfr
+
+
+---
+### 傳言：嵌入式"GIF"程序圖，可竊取個資⋯。說法為真？
+
+*2026-12-19 12:15｜Cofacts 真的假的（社群查核資料）*
+
+傳言：嵌入式"GIF"程序圖，可竊取個資⋯。說法為真？
+
+
+---
+### https://line.me/ti/g2/WsDV9UlK13h7XAO_e05iO3xIaYC8AmxViqNydg?utm_source=invitati…
+
+*2026-12-19 12:08｜Cofacts 真的假的（社群查核資料）*
+
+https://line.me/ti/g2/WsDV9UlK13h7XAO_e05iO3xIaYC8AmxViqNydg?utm_source=invitation&utm_medium=link_copy&utm_campaign=default
+
+
+---
+### 入群簡易操作說明
+
+*2026-12-19 12:08｜Cofacts 真的假的（社群查核資料）*
+
+入群簡易操作說明
+
+❤️加入社群步驟👨‍👩‍👧‍👦：
+
+第一題請填【ASC487+暱稱】
+
+第二題請填學員編號【ASC487+暱稱】
+
+
+---
+### 在安排的同時，由於課程學員較多，這邊麻煩同學您加入我們課程交流群等待，在群組裡可以接收任何課程通知與安排，稍會再跟詳細說明課程時間及報到方式
+
+*2026-12-19 12:08｜Cofacts 真的假的（社群查核資料）*
+
+在安排的同時，由於課程學員較多，這邊麻煩同學您加入我們課程交流群等待，在群組裡可以接收任何課程通知與安排，稍會再跟詳細說明課程時間及報到方式
+
+
+---
+### https://www.facebook.com/share/v/18o2kuVGLQ/
+
+*2026-12-19 11:58｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/18o2kuVGLQ/
+
+
+---
 ### 昌哥
 
 *2026-12-19 11:35｜Cofacts 真的假的（社群查核資料）*
@@ -785,109 +839,3 @@ John您好！
 此官方帳號將定期發放最新資訊給您(love letter)
 
 敬請期待(gift)(stars)
-
-
----
-### 圖片來源:Getty Creative,圖片僅為示意
-
-*2026-12-19 01:58｜Cofacts 真的假的（社群查核資料）*
-
-圖片來源:Getty Creative,圖片僅為示意
-
-2 詳細內容請見留言
-
-凸
-
-1天·
-
-\#抽獎 免費送20...查看更多
-
-\#抽獎
-
-1/2
-
-Angel ThreadⓇ
-
-銀纖維
-
-抗菌消臭襪
-
-免費送20組!
-
-襪子+鞋墊一起換!
-
-Angel ThreadⓇ
-
-銀纖維
-
-加厚支撐
-
-鞋墊
-
-銀纖維
-
-抗菌消臭
-
-ANGEL
-
-足弓支撐
-
-THREAD O
-
-舒適減壓
-
-參加方式
-
-加入粉絲團 | @
-
-標註1位同袍
-
-並留言回答活動問題
-
-每組價值$730 | 直接抽20名!
-
-R.O.C. ARMY EXCHANGE
-
-陸軍服裝供售站 藝術企業
-
-
----
-### https://www.facebook.com/share/r/1DPoakhhNe/
-
-*2026-12-19 01:33｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1DPoakhhNe/
-
-
----
-### https://www.facebook.com/share/v/1ARAEFcpwM/?mibextid=wwXIfr
-
-*2026-12-19 01:19｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1ARAEFcpwM/?mibextid=wwXIfr
-
-
----
-### https://youtube.com/shorts/3MDO_jsGprc?si=6M5ZyGAHYVBI3fPp
-
-*2026-12-19 01:06｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/3MDO_jsGprc?si=6M5ZyGAHYVBI3fPp
-
-
----
-### 這一屆的立法院，從來沒有正常的在正確的年度完成預算審核。
-
-*2026-12-19 00:56｜Cofacts 真的假的（社群查核資料）*
-
-這一屆的立法院，從來沒有正常的在正確的年度完成預算審核。
-
-無論哪個黨執政，每年都還是可以討論完明年預算，但這一屆的，完全不是，這就是上次公民發動罷免的原因之一。
-
-
----
-### https://youtu.be/onhg2C6eRZY?si=5Y3OkhcJvHHbBYdX
-
-*2026-12-19 00:42｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/onhg2C6eRZY?si=5Y3OkhcJvHHbBYdX

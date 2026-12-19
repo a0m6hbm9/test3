@@ -134,36 +134,6 @@
 
 
 ---
-### 李四川小內閣「藍白合」！　周榆修任副市長 - 政治
-
-*2026-12-19 19:20｜華視新聞網*
-
-李四川小內閣「藍白合」！ 周榆修任副市長
-
-新北市長當選人李四川今(19)日公布小內閣名單，有不少亮點，除了副市長將延攬民眾黨現任祕書長周榆修，展現藍白合態勢之外，在一級機關當中，目前發布的25位局處首長，總共有10位女性，比例高達4成，其中還有3人是八年級生青年世代，包含30歲的國民黨前發言人、也是準青年局長楊智伃、以及33歲的準新聞局長吳亮賢。
-
-準新北市副市長周榆修說：「(恭喜周榆修副市長)。」還在政論節目上、針砭時事，但下一秒，突然有了新身分，民眾黨祕書長周榆修，被準新北市長李四川延攬，出任副市長，現場跨黨派民代、主持人，全都送上熱情的掌聲祝賀。
-
-見證這一刻的，台北市議員「徐弘庭」，隨即在社群上發文，恭喜老友，成為史上第一位在錄影中，就被新聞佈達的副市長！
-
-準新北市副市長周榆修說：「不管如何就是捲起袖子打拚，因為我們要具體落實，這個李四川市長在選舉期間，對新北市民的許諾，快一年從兩黨的初選一直到大選當中，李四川市長也非常大肚的接納，許多黃國昌主席在初選期間的政見，這部分我們未來也會持續落實。」
-
-新北市議員(民)戴瑋姍說：「新北市的民眾黨其實是有3席，是一個黨團的狀況，那如果拉一位就是進去做副市長，那有機會，可以讓這個黨團可以比較能夠，來做一個府會和諧，那相對來說這個監督力量就會變弱的一個狀況。」
-
-攤開看，李四川「小內閣」名單，由副祕書長「朱惕之」擔任副市長，確保跟「侯市府」業務、無縫接軌，也向民眾黨借將延攬周榆修，另外、這回25名局處首長中，有10位女性，比例高達4成，還有3名「8年級生」出任局長，包含前國民黨發言人「楊智伃」等，集結青年世代戰力。
-
-至於副市長劉和然，則轉任捷運公司董事長，還有日前放棄競選議員的江怡臻，也接下市長辦公室主任一職。
-
-準新北市新聞局長吳亮賢說：「李四川也延攬新北市府多位現任政務首長加入小內閣，將延續優質的市政成果，一棒接一棒為新北打拚。」
-
-新團隊即將走馬上任，未來4年府會生態，帶來什麼新氣象？外界高度關注。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111485.jpg"></div>
-
-標籤：周榆修、李四川、副市長、小內閣、藍白合
-
-
----
 ### 擁證仍難心安！　家長靠口碑.監視器確保保母品質 - 綜合
 
 *2026-12-19 19:15｜華視新聞網*
@@ -180,11 +150,11 @@
 
 聘僱前靠口碑人氣，聘僱後靠盯監視器，雖然到府保母讓家長少了接送的奔波，也擔心衍生其他風波。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113812.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113812.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113810.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113810.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113811.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113811.jpg"></div>
 
 標籤：保母、家長、管控、擔憂
 
@@ -226,7 +196,7 @@
 
 「吊機.落葉飄」吸睛 無人機嘉年華玩家「秀實力」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113804.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113804.jpg"></div>
 
 台中街角藏粉紅花瀑！ 洋紅風鈴木怒放掀搶拍
 
@@ -314,9 +284,9 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/e4/76/59/07/e47659079bb5776c82b906b2b17a9e7a.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611023096551.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611023096551.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2F42%2F9a%2F67%2F56429a67a469d5c515ef49c59bf068b6.webp&q=70"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/42/9a/67/56429a67a469d5c515ef49c59bf068b6.webp"></div>
 
 標籤：景點、台中、民眾、庭院、打卡、洋紅風鈴木
 
@@ -350,11 +320,11 @@
 
 三名新首長分別來自藍綠白背景，北市府也喊話不分黨派唯才是用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113750.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113750.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612153112060.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612153112060.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111504.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111504.jpg"></div>
 
 標籤：名單、姚淑文、蔣萬安、公布、小內閣
 
@@ -380,9 +350,9 @@
 
 今年因為暖冬影響，落羽松轉黃的速度也慢了下來，儘管即將進入12月下旬，氣溫還是相當溫暖，如果想要欣賞，更具有秋冬氛圍的橘紅落羽松，可能還要再等等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113795.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113795.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113794.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113794.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113791.jpg&q=1"></div>
 
@@ -412,7 +382,7 @@ YouBike電輔車「置物籃載童」 最高可罰600元
 
 其實YouBike前方置物籃，並沒有明確標示承重量，不過一般自行車置物籃的承重大約5公斤，YouBike提供民眾短程交通選擇，但方便不代表可以忽略安全，更不能拿孩子的生命冒險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113815.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113815.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113816.jpg"></div>
 
@@ -444,9 +414,9 @@ YouBike電輔車「置物籃載童」 最高可罰600元
 
 基隆市議員(民)施偉政VS.小包商說：「拯救弱勢勞工。」工程進度一再延宕，連帶影響下游廠商生計，眼看年關將近，小包商只盼辛苦錢能盡快追回。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113801.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113801.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113795.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113795.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113791.jpg&q=1"></div>
 
@@ -472,9 +442,9 @@ YouBike電輔車「置物籃載童」 最高可罰600元
 
 這位保母目前已經被媽媽解聘，社會局說，保母雖然過去沒有違規紀錄，但這次接下照護工作，沒有跟雇主簽約也沒有回報給居托中心，後續將開立限期改善處分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611123100182.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611123100182.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610113088543.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610113088543.jpg"></div>
 
 標籤：保母、社會局、女嬰、解聘、搖晃
 
@@ -652,6 +622,36 @@ YouBike電輔車「置物籃載童」 最高可罰600元
 
 
 ---
+### 李四川小內閣「藍白合」！　周榆修任副市長 - 政治
+
+*2026-12-19 19:20｜華視新聞網*
+
+李四川小內閣「藍白合」！ 周榆修任副市長
+
+新北市長當選人李四川今(19)日公布小內閣名單，有不少亮點，除了副市長將延攬民眾黨現任祕書長周榆修，展現藍白合態勢之外，在一級機關當中，目前發布的25位局處首長，總共有10位女性，比例高達4成，其中還有3人是八年級生青年世代，包含30歲的國民黨前發言人、也是準青年局長楊智伃、以及33歲的準新聞局長吳亮賢。
+
+準新北市副市長周榆修說：「(恭喜周榆修副市長)。」還在政論節目上、針砭時事，但下一秒，突然有了新身分，民眾黨祕書長周榆修，被準新北市長李四川延攬，出任副市長，現場跨黨派民代、主持人，全都送上熱情的掌聲祝賀。
+
+見證這一刻的，台北市議員「徐弘庭」，隨即在社群上發文，恭喜老友，成為史上第一位在錄影中，就被新聞佈達的副市長！
+
+準新北市副市長周榆修說：「不管如何就是捲起袖子打拚，因為我們要具體落實，這個李四川市長在選舉期間，對新北市民的許諾，快一年從兩黨的初選一直到大選當中，李四川市長也非常大肚的接納，許多黃國昌主席在初選期間的政見，這部分我們未來也會持續落實。」
+
+新北市議員(民)戴瑋姍說：「新北市的民眾黨其實是有3席，是一個黨團的狀況，那如果拉一位就是進去做副市長，那有機會，可以讓這個黨團可以比較能夠，來做一個府會和諧，那相對來說這個監督力量就會變弱的一個狀況。」
+
+攤開看，李四川「小內閣」名單，由副祕書長「朱惕之」擔任副市長，確保跟「侯市府」業務、無縫接軌，也向民眾黨借將延攬周榆修，另外、這回25名局處首長中，有10位女性，比例高達4成，還有3名「8年級生」出任局長，包含前國民黨發言人「楊智伃」等，集結青年世代戰力。
+
+至於副市長劉和然，則轉任捷運公司董事長，還有日前放棄競選議員的江怡臻，也接下市長辦公室主任一職。
+
+準新北市新聞局長吳亮賢說：「李四川也延攬新北市府多位現任政務首長加入小內閣，將延續優質的市政成果，一棒接一棒為新北打拚。」
+
+新團隊即將走馬上任，未來4年府會生態，帶來什麼新氣象？外界高度關注。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111485.jpg"></div>
+
+標籤：周榆修、李四川、副市長、小內閣、藍白合
+
+
+---
 ### 輝達走私風波擴大　10台企.2台灣人遭美封殺 - 財經
 
 *2026-12-19 12:50｜華視新聞網*
@@ -671,32 +671,6 @@ YouBike電輔車「置物籃載童」 最高可罰600元
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113705.jpg&q=75"></div>
 
 標籤：企業、封殺、台企、輝達
-
-
----
-### 陳亞蘭公益辦桌！　陪獨居長輩.弱勢家庭聽戲 - 娛樂
-
-*2026-12-19 09:05｜華視新聞網*
-
-陳亞蘭公益辦桌！ 陪獨居長輩.弱勢家庭聽戲
-
-演員陳亞蘭推出歌仔戲節目，18日帶領著團隊，陪同超過兩百位長者、邊圍爐、邊聽歌仔戲，她也透露自己88歲的母親，雖然罹患失智症，但因為實在太熱愛聽戲了，所以至今聽到唱詞，依舊能夠朗朗上口，她也強調，過年圍爐最珍貴的，就是還能跟長輩再見一面。
-
-歌仔戲、熱鬧開演，同時台下、熱騰騰的佳餚上桌，長輩們大啖美食、一邊聽戲，這是由演員「陳亞蘭」，每一年固定舉辦的「公益圍爐」，讓獨居長者、以及弱勢家庭，可以在歲末年終、吃上團圓飯。歌手王彩樺說：「你們要看誰的(歌仔戲)，楊麗花歌仔戲，現在沒有辦法看，現在要看誰，陳亞蘭。{長者說：「高興到差點睡不著，很感恩啦，有辦法這樣表演給長輩們看，覺得很感恩。」
-
-提前感受年味，台上炒熱氣氛，長者們也暖胃又暖心。而陳亞蘭也透露，他過去曾邀請一位阿嬤來參加「公益辦桌」，沒想到兩個月後，對方卻離開人世，那一次一同看戲的畫面，也成了珍貴回憶，這讓陳亞蘭更堅持要把握還能相聚的時候，好好陪伴長輩。
-
-演員陳亞蘭說：「(媽媽)她一直覺得她是82歲還是85歲，你一提到歌仔戲她就很開心啦，那其他的，她可能就會忘，常常會忘記，她每次3分鐘就問我說，妳什麼時候回來的。」起88歲母親的近況，陳亞蘭說、儘管媽媽的記憶力大不如前，但有哥哥嫂嫂用心照顧，現在一聽到歌仔戲、依然會露出笑容，自己也將這份愛化為行動，溫暖更多需要陪伴的長輩。
-
-演員陳亞蘭說：「我做這個節目的初衷就是希望把，台灣的文化台語文化歌仔戲文化，然後還有一些民間的藝術家，然後在這個節目當中讓大家看到，會覺得說，原來歌仔戲是可以這麼潮。」一年一度的公益圍爐，讓長輩們在表演中、提前迎接新年。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113642.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113641.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113646.jpg&q=75"></div>
-
-標籤：辦桌、弱勢家庭、陳亞蘭、獨居長輩
 
 
 ---
@@ -726,11 +700,11 @@ YouBike電輔車「置物籃載童」 最高可罰600元
 
 未來，國票證券將持續結合企業與各分公司的在地資源，深化對不同族群的關懷與支持，讓「全台愛心列車」不只傳遞年末的溫暖，更逐步累積企業與地區之間互助的關係，實踐國票證券與在地共好的永續價值！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113794.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113794.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113791.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113792.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113792.jpg"></div>
 
 標籤：公益、國票證券
 
@@ -1022,8 +996,8 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113734.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113734.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113731.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113731.jpg"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

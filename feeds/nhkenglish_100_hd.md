@@ -1,3 +1,33 @@
+### Snow forecast for Tokyo's 23 wards
+
+*2026-12-19 21:22*
+
+Weather forecasters say people in Japan's Kanto-Koshin region, which includes Tokyo's 23 wards, and Shizuoka Prefecture can expect snow from Sunday afternoon through Monday.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94389_E0000293019_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The Japan Meteorological Agency says a low pressure system south of Japan's main island of Honshu is expected to bring rain and snow to Kanto-Koshin and Shizuoka. Heavy snow is forecast mainly in mountainous areas.
+
+The agency says snow may accumulate even on level areas of southern Kanto, including Tokyo's 23 wards.
+
+Up to 20 centimeters of snow is expected to fall in the 24 hours through Monday evening in mountainous areas of northern Kanto and the areas of Hakone, Tama and Chichibu in Kanto, as well as in the Koshin region. Up to 15 centimeters is expected in mountainous areas of Shizuoka.
+
+Level areas of northern and southern Kanto could see up to 7 centimeters, while Tokyo's 23 wards could see up to 5 centimeters.
+
+The agency warns if temperatures fall lower than expected, there could be alert-level, heavy snowfall.
+
+It is calling on people to be vigilant for traffic disruptions caused by accumulated snow or icy roads. People are also being advised to watch out for snow building up on power lines and trees.
+
+If 1 centimeter or more of snow accumulates in central Tokyo, it will be the first such event for December since 2004.
+
+Drivers are being advised to make sure they have winter tires installed and to carry a set of tire chains.
+
+Traffic could be disrupted Sunday afternoon and during Monday's peak commuting times. People are being urged to check the latest weather and traffic information.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### JMA issues advisory for possible large quake
 
 *2026-12-19 17:10*
@@ -149,28 +179,6 @@ Trump then asked South Korean President Lee whether he had spoken with Kim at an
 When Lee answered "not at all," Trump said, "No dialogue, that's always dangerous, in my opinion."
 
 Trump has frequently expressed a willingness to meet with Kim. The last time the two leaders met was in 2019.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Trump threatens troop withdrawal from S.Korea over trade
-
-*2026-12-19 15:40*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94243_E0000292189_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-US President Donald Trump has threatened a possible withdrawal of US forces from South Korea after complaining about the United States' trade deficit with the country.
-
-Trump and South Korean President Lee Jae Myung held a meeting at Trump's Mar-a-Lago estate in Florida on Friday.
-
-Trump commented that the US pays for South Korea's military. He said, "Over the years, they ended up getting essentially free military and massive deficits for the United States."
-
-He went on to say that South Korea should have started paying for its military within 10 to 20 years after the Korean War.
-
-He added: "Hopefully, we can work something out. And if we can't, we'll have to leave."
-
-Lee responded that every country should be responsible for its own defense. He said that his country aims to raise its defense spending to 3.5 percent of gross domestic product over time, as requested by President Trump.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 

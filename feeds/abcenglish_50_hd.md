@@ -1,3 +1,23 @@
+### Royals could visit Australia for Prince William's environmental prize
+
+*2026-12-19 13:01｜Bridget Rollason*
+
+The Earthshot Prize will be held in Sydney next year, with the prince enlisting Australian entertainment and environmental royalty to help announce the move.
+
+標籤：Environment、Awards and Prizes、Royalty
+
+
+---
+### Cambridge chancellor denies misconduct allegations over kiss with student
+
+*2026-12-19 11:55*
+
+Cambridge chancellor Chris Smith has stepped back from some official duties following allegations of serious misconduct, which he denies.
+
+標籤：Universities
+
+
+---
 ### China cancels Dune screenings after Dalai Lama cited as costume inspiration
 
 *2026-12-19 11:37*
@@ -225,23 +245,3 @@ Gabby was severely emaciated but has found a new home via the RSPCA, with the ch
 A tribunal has upheld the Queensland child safety department's decision to keep a teenage boy in "restrictive" confinement in his care home because of concerns that he would commit sexual assaults, run onto train tracks or be shot by police.
 
 標籤：Courts、Children、Child Abuse、Child Sexual Abuse
-
-
----
-### US soldier who won bet on Nicolás Maduro removal found guilty of wire fraud
-
-*2026-12-19 00:42*
-
-The special forces soldier was acquitted on additional charges, including allegations he used insider knowledge to win $560,000 by betting on the Venezuelan leader's capture.
-
-標籤：Courts、Crime
-
-
----
-### Police disappointed truck driver wasn't charged for fatal 'hit-and-run'
-
-*2026-12-19 00:31｜James Elton*
-
-Northern Territory police wanted the driver of a truck that struck and killed a 23-year-old Aboriginal man on the Stuart Highway in 2024 prosecuted for a hit-and-run, a coronial inquest has heard.
-
-標籤：Courts、Road Accidents and Incidents、Rural and Remote Communities

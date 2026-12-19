@@ -14,14 +14,6 @@ The explorer's stepson tells the BBC that he expected any reunion to be "emotion
 
 
 ---
-### Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
-
-*2026-12-18 23:54*
-
-Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
-
-
----
 ### Married at First Sight UK cast members urge Ofcom to investigate show
 
 *2026-12-19 00:27*
@@ -30,27 +22,27 @@ The hit Channel 4 show was cancelled after the BBC revealed rape allegations, wh
 
 
 ---
-### Three dead in house fire in Londonderry
+### Dune apologises for costume designer's comments after China premiere cancelled
 
-*2026-12-19 11:35*
+*2026-12-19 12:37*
+
+Cinemas in several Chinese cities have also pulled advance screenings.
+
+
+---
+### Three dead in Londonderry house fire
+
+*2026-12-19 12:24*
 
 Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
 
 
 ---
-### Nandy's business class flights to World Cup cost £25,000, BBC learns
+### Sydney to host William's environmental Earthshot Prize in 2027
 
-*2026-12-19 11:30*
+*2026-12-19 13:01*
 
-The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
-
-
----
-### Chinese premiere of Dune: Part Three cancelled
-
-*2026-12-19 08:04*
-
-Cinemas in several Chinese cities have also pulled advance screenings.
+The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
 
 
 ---
@@ -70,7 +62,7 @@ Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being fo
 
 
 ---
-### Our activist friend got 10 more years in jail and now he's scared we'll forget him
+### Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him
 
 *2026-12-18 23:01*
 
@@ -86,14 +78,6 @@ From alternating between families to going separate ways - couples tell us how t
 
 
 ---
-### Sunshine and rain for UK this weekend as Storm Diane batters western Europe
-
-*2026-12-19 09:38*
-
-It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.
-
-
----
 ### How the 'barefoot-luxury' tourism boom in Mexico's Tulum went bust
 
 *2026-12-19 01:58*
@@ -102,11 +86,35 @@ Millennials flocked to the Mexican vacation spot during Covid, but locals say a 
 
 
 ---
+### Sunshine and rain for UK this weekend as Storm Diane batters western Europe
+
+*2026-12-19 09:38*
+
+It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.
+
+
+---
+### Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
+
+*2026-12-18 23:54*
+
+Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
+
+
+---
 ### Release of new Epstein files faces uncertain path even with new law, legal experts say
 
 *2026-12-19 03:33*
 
 The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
+
+
+---
+### Nandy's business class flights to World Cup cost £25,000, BBC learns
+
+*2026-12-19 11:30*
+
+The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
 
 
 ---
@@ -123,22 +131,6 @@ Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives ev
 *2026-12-19 08:24*
 
 Women who were part of the Nine O'Clock Service "cult" say Chris Brain could have been stopped sooner.
-
-
----
-### Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
-
-*2026-12-19 00:16*
-
-Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
-
-
----
-### US says thousands of Somali refugees could be deported
-
-*2026-12-19 07:27*
-
-The State Department claims Somali refugees present a "persistent terrorist threat" to the US.
 
 
 ---
@@ -198,14 +190,6 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### New Zealand lead despite another Head century
-
-*2026-12-19 10:21*
-
-Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.
-
-
----
 ### Door 'even more closed' on Endrick exit - Mourinho
 
 *2026-12-19 11:42*
@@ -214,24 +198,16 @@ Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club hav
 
 
 ---
-### Muller and Gauld help Vancouver win first MLS Cup
+### New Zealand lead despite another Head century
 
-*2026-12-19 10:38*
+*2026-12-19 10:21*
 
-Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.
-
-
----
-### The future is now? Breaking down Netflix's £3.1bn World Cup swoop
-
-*2026-12-18 20:14*
-
-BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.
+Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.
 
 
 ---
-### Van Gerwen through and Coates beats Wright
+### Beauden who? Russell shows off Prem star quality
 
-*2026-12-18 21:14*
+*2026-12-19 10:54*
 
-Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.
+Finn Russell scores 32 points in Bath's 77-17 win at Newcastle Red Bulls in a "world class" performance.

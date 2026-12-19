@@ -1,12 +1,8 @@
 ### 洗发店秒变产房　特殊地点出生的宝宝会不会更有“福”？
 
-*2026-03-27 12:07｜陈慧婷*
+*2026-03-27 12:07*
 
-“护理+生产”一条龙服务 点击阅读全文。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3f762c10570989a6c7b88e852416dd10d292e7be260b23447ec320768de70b73&q=75" alt="画面中，刚生产后的女子躺在担架上被抬出店，准备送往医院；一位身穿黑衣的男士则抱着裹得严严实实的宝宝紧随其后，脸上尽是笑意。"></div>
-
-画面中，刚生产后的女子躺在担架上被抬出店，准备送往医院；一位身穿黑衣的男士则抱着裹得严严实实的宝宝紧随其后，脸上尽是笑意。（视频截图）
+进店时还是一个人，离开时却成了两个人！
 
 一位即将临盆的准妈妈在洗发店进行护理时，顺利产下宝宝。
 
@@ -21,6 +17,16 @@
 画面中，刚生产后的女子躺在担架上被抬出店，准备送往医院；一位身穿黑衣的男士则抱着裹得严严实实的宝宝紧随其后，脸上尽是笑意。
 
 视频下的评论也是一片喜气洋洋，网友纷纷送上祝福：
+
+“哇，生产过程好顺利，恭喜这对父母！”
+
+“真高兴看到这样的好消息！”
+
+“店主买彩票一定会中！”
+
+“这家店的生意想必会越来越红火。”
+
+还有不少网友打趣问道：
 
 “宝宝在你的店没有终身免费剪头发？😂😂😂”
 
@@ -38,15 +44,13 @@
 
 这对夫妇事后对司机杨先生表达谢意。Grab也为宝宝安排了满月庆祝会，送上8000新元Grab礼券以及一件连身衣。那名司机也获得800新元的添油礼券。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1665b90b174e4fed1a852f2b74f46a5dbd599bc460cb0bf4aebf7755ff2eefff&q=75" alt="杨时兴（右一）一家昨天在Grab的安排下，与杨姓私召车司机（左一）见面，一同庆祝宝宝满月。"></div><p align="center"><em>杨时兴（右一）一家昨天在Grab的安排下，与杨姓私召车司机（左一）见面，一同庆祝宝宝满月。</em></p>
-
 杨时兴（右一）一家昨天在Grab的安排下，与杨姓私召车司机（左一）见面，一同庆祝宝宝满月。（Grab提供）
 
 相比之下，这次在洗发店“报到”的小宝宝，感觉应该不会享有类似大手笔的“福利”。但店主已经放话，过后会为母子准备一份特别的小礼物，目前先让母子安心休息。
 
 至于网友打趣的“终身免费剪发”会否落实还未可知，不过这名宝宝的“诞生地”的招牌显示，它不仅仅是理发店也是洗发店，给宝宝和妈妈颁个“终身VIP会员”应该不过分吧？毕竟这些“福宝宝”，不仅特别有福气，还将福气分给了“诞生地”，带旺对方的生意。
 
-標籤：宝宝、孕妇、新生儿
+宝宝 孕妇 新生儿
 
 
 ---
@@ -326,11 +330,7 @@
 ---
 ### 粥多僧少？　新加坡数码与科技人才紧缺却频频招不到人
 
-*2026-03-25 11:55｜陈慧婷*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F805501dd96a352296403c4acf9b811c8f89aea794696db420ba1f69b76c0908b&q=75" alt="我国劳动市场急缺大量数码和科技人才。"></div><p align="center"><em>我国劳动市场急缺大量数码和科技人才。</em></p>
-
-我国劳动市场急缺大量数码和科技人才。（联合早报）
+*2026-03-25 11:55*
 
 无论是职场新手，还是深耕多年的从业者，大家或多或少都曾感叹过“经济不景气，找不到工作做”，尤其是像目前这样的外部局势。
 
@@ -348,8 +348,6 @@
 
 不过，实际数据显示，仍有31.5%的职位面向应届毕业生，无需经验；另有20.2%的职位要求一年工作经验，其余岗位则需两年以上相关经验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F550337349303db1b71e74d1a0a0627281236470242695a6822b9b324339d5bc0&q=75" alt="在2025年职缺要求工作经验中，31.5%的职位无需经验；另有20.2%的职位要求一年工作经验，其余岗位则需两年以上相关经验。"></div><p align="center"><em>在2025年职缺要求工作经验中，31.5%的职位无需经验；另有20.2%的职位要求一年工作经验，其余岗位则需两年以上相关经验。</em></p>
-
 在2025年职缺要求工作经验中，31.5%的职位无需经验；另有20.2%的职位要求一年工作经验，其余岗位则需两年以上相关经验。（联合早报）
 
 过去两年，月薪2300新元至5000新元的入门级PMET职位保持在3万个以上，同时护理、社工、审计等岗位也在积极招聘新人。
@@ -360,7 +358,7 @@
 
 许多职位长期空缺， 原因在于求职者技能与雇主要求不匹配，而且评估求职者能力也需要时间。
 
-“技术变革速度已经超过传统培训路径，而求职者安于现状，雇主要求过高，造成僵局。”
+仁立国际执行董事梁昌国博士说：
 
 近年来，企业越来越看重技能而非学历。去年，本地79.6%的职位空缺并不把学历作为首要条件，而更关注求职者是否具备相关技能。
 
@@ -372,17 +370,13 @@
 
 而雇主则更偏向通过正式指导和督导来支持员工发展软技能，培训课程不在首选范围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fae27bef1a7ce2c163e305b47cee5bde43c09fdd4e6982d50df22920271d31cb3&q=75" alt="人工智能时代，雇主最看重员工解决问题的能力。图为内政团队人形机器人中心。"></div><p align="center"><em>人工智能时代，雇主最看重员工解决问题的能力。图为内政团队人形机器人中心。</em></p>
-
 人工智能时代，雇主最看重员工解决问题的能力。图为内政团队人形机器人中心。（联合早报）
 
 除了雇佣双方的期望不匹配，企业在招聘时也采取“宁缺毋滥”的态度。
 
 人力部去年12月的调查显示，有意招聘的企业比例降到近两年新低，仅为43.3%；计划加薪的企业只有26.4%，仍低于过去两年的水平。
 
-中东冲突升级和美国贸易政策不确定等地缘政治因素，可能让企业信心受影响，从而减少招聘和加薪。同时，全球能源价格上涨也增加了企业成本，如果冲突持续，利润空间将进一步压缩，企业在用人和薪酬上会更加谨慎。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fa9cb02f29e67d639d1356365da79334557b90c2fe682fba4b5d31d8fa62c23c6&q=75" alt="全球能源因霍尔木兹海峡的局势而价格上涨，增加了企业成本。"></div><p align="center"><em>全球能源因霍尔木兹海峡的局势而价格上涨，增加了企业成本。</em></p>
+星展银行高级经济师蔡汉廷分析：
 
 全球能源因霍尔木兹海峡的局势而价格上涨，增加了企业成本。（路透社）
 
@@ -396,17 +390,29 @@
 
 对于求职者而言，学历已不再是唯一筹码，技术能力与解决问题的能力才是职场核心能力。因此，持续学习、积累实战经验并展示不可替代的能力，才是适应未来职场的有效策略。
 
-標籤：职业、数码
+职业 数码
 
 
 ---
 ### 区域领袖忙煲电话粥？　谁叫中东局势让大家开火煮饭都可能成问题
 
-*2026-03-24 14:24｜许耀泉*
+*2026-03-24 14:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb84ff47371ce2234a97c8fb7fc593c06c67f6484b8a6dc9e967adde2e7bec653&q=75" alt="（左起）新加坡总理黄循财、澳大利亚总理阿尔巴尼斯和新西兰总理拉克森近几天都忙着打电话。"></div><p align="center"><em>（左起）新加坡总理黄循财、澳大利亚总理阿尔巴尼斯和新西兰总理拉克森近几天都忙着打电话。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=1200&ssl=1&quality=75" alt="Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+新闻 区域领袖忙煲电话粥？ 谁叫中东局势让大家开火煮饭都可能成问题
+
+许耀泉
+
+发布:2026年03月24日 07:24
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb84ff47371ce2234a97c8fb7fc593c06c67f6484b8a6dc9e967adde2e7bec653&q=75" alt="Image 14: （左起）新加坡总理黄循财、澳大利亚总理阿尔巴尼斯和新西兰总理拉克森近几天都忙着打电话。"></div><p align="center"><em>Image 14: （左起）新加坡总理黄循财、澳大利亚总理阿尔巴尼斯和新西兰总理拉克森近几天都忙着打电话。</em></p>
 
 （左起）新加坡总理黄循财、澳大利亚总理阿尔巴尼斯和新西兰总理拉克森近几天都忙着打电话。（取自黄循财脸书、阿尔巴尼斯X、拉克森脸书）
+
+不是要“倾计”
+
+_“陪你熬夜 聊天到爆肝也没关系~~”_
 
 台湾乐团五月天的金曲《恋爱ing》，第一句歌词就精准描绘出一对热恋情侣抱着听筒，对着彼此说个不停的情况，也就是粤语的“煲电话粥”。
 
@@ -420,7 +426,7 @@
 
 黄循财和阿尔巴尼斯也在同一天发表联合声明指出，双方将携手提升能源供应韧性，包括深化区域合作、加速向可再生能源转型、解决不合理的进出口限制，并且保持贸易开放流通。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8b9c5f5697861e4e2a8e14057e9ceac67eb9f2f71c4319e71d13857ebaa34c3a&q=75" alt="黄循财和阿尔巴尼斯在联合声明中指出，新澳两国密切关注中东局势，以及对本区域能源供应链和价格的影响。"></div><p align="center"><em>黄循财和阿尔巴尼斯在联合声明中指出，新澳两国密切关注中东局势，以及对本区域能源供应链和价格的影响。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8b9c5f5697861e4e2a8e14057e9ceac67eb9f2f71c4319e71d13857ebaa34c3a&q=75" alt="Image 15: 黄循财和阿尔巴尼斯在联合声明中指出，新澳两国密切关注中东局势，以及对本区域能源供应链和价格的影响。"></div><p align="center"><em>Image 15: 黄循财和阿尔巴尼斯在联合声明中指出，新澳两国密切关注中东局势，以及对本区域能源供应链和价格的影响。</em></p>
 
 黄循财和阿尔巴尼斯在联合声明中指出，新澳两国密切关注中东局势，以及对本区域能源供应链和价格的影响。（截图）
 
@@ -440,7 +446,9 @@
 
 都说无事不登三宝殿，平时已经忙得不可开交的各国领袖不约而同跟彼此煲起电话粥，自然不是为了“倾计”，更可能是整体局势显得不太乐观，你我大概也只得希望各国携手合作，让每家每户都能顺利开火煮饭吧。
 
-標籤：能源危机、石油、伊朗、新加坡、黄循财、澳大利亚、新西兰、电话
+能源危机 石油 伊朗 新加坡 黄循财 澳大利亚 新西兰 电话
+
+想分享你的文章？
 
 
 ---
@@ -590,11 +598,7 @@
 ---
 ### 新电信、星展相继“沦陷”　是否该有个“没科技日子照过”的备案？
 
-*2026-03-19 13:57｜李国豪*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F253b1d1d5ca85780d023a17a994cdca72eb4ecf5657bddfc79252f2f6c641391&q=75" alt="本地电信及金融两大业者相继发生服务中断事故。"></div><p align="center"><em>本地电信及金融两大业者相继发生服务中断事故。</em></p>
-
-本地电信及金融两大业者相继发生服务中断事故。（红蚂蚁制图）
+*2026-03-19 13:57*
 
 过去三天，新电信用户可谓吃尽苦头，服务中断的折磨一波接一波。
 
@@ -602,13 +606,17 @@
 
 然而，直到昨日（18日），仍有部分新电信客户面临服务中断问题。
 
-套句网民的玩笑话，或许不忍心“兄弟企业”独自承担炮火 （星展银行和新电信的大股东皆为淡马锡控股） ，星展银行决定“出面”，帮忙转移了部分焦点。
+套句网民的玩笑话，或许不忍心“兄弟企业”独自承担炮火 _（星展银行和新电信的大股东皆为淡马锡控股）_，星展银行决定“出面”，帮忙转移了部分焦点。
 
 今天（19日）中午，星展银行和储蓄银行的数码服务一度出现异常，部分用户反映手机应用和网上银行无法登录，也有人申诉电子支付应用PayLah!没法使用。
+
+这并非星展银行首次出现大规模服务中断。
 
 2023年，星展银行和花旗银行一次发生在周末的线上线下中断事故，使本地不少民众既无法刷卡，又不能电子支付，甚至无法提款，变相过上了 身无分文 的一天。
 
 2024年和2025年，星展银行也分别发生了程度不一的服务中断事故。
+
+新电信同样“不遑多让”。
 
 去年11月，新电信的通话服务也曾发生故障，导致客户手机出现间歇性连接问题。
 
@@ -616,31 +624,25 @@
 
 新电信的澳洲子公司澳都斯去年亦因服务中断，导致澳洲部分地区用户无法拨通紧急电话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fdeceb9c1248011586912daad29e4b5db42244243162c2d01beb4142a50f25c6f&q=75" alt="新电信近年来中断事故频传。"></div><p align="center"><em>新电信近年来中断事故频传。</em></p>
-
 新电信近年来中断事故频传。（海峡时报）
 
 雪上加霜的是，新电信的公关团队在应对中断事故时，敏感程度仍有改善的空间。
 
 周一传出“灾情”后，尽管新电信用户群情汹涌，争相在其社媒账号底下留言投诉，但新电信竟非常不合时宜地在脸书贴出一则宣传广告，事后相信受到舆论压力，该宣传广告已经移除。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8174b8b2b367fec9a36c1236da0eb8bbb84e22edd788f7dafacad4d17d168d19&q=75" alt="新电信在服务中断之际，却仍在脸书刊登宣传广告。"></div><p align="center"><em>新电信在服务中断之际，却仍在脸书刊登宣传广告。</em></p>
-
 新电信在服务中断之际，却仍在脸书刊登宣传广告。（脸书截图）
+
+星展银行则不幸遭受非战之罪。
 
 星展集团总裁陈淑珊在2025财年领取高达964万3944新元薪酬的消息，刚在上周一（9日）见报，自然也逃不过被网民拿来冷嘲热讽一番。毕竟，其前任高博德过去就曾因大规模服务中断事故而遭“减薪”。
 
 持平而论，这些提供关键基础服务的业者时不时出包掉链子，被外界放大检视和口诛笔伐，在情理之中。
-
-但在社会追求数码化的过程中，人们或许也是时候反思，每当这类故障一发生便手足无措的我们，是否过于依赖科技，而忽略了让自己保有服务“断线”时，仍尽可能正常过生活的转圜余地。
 
 在这里，红蚂蚁必须自首，自己平日也是科技重度依赖者。
 
 出门往往只是一机在手，了不起再多带几张拿来赚取现金回扣的信用卡，至于现金，当然是越少越好。
 
 有的时候，一时兴起想喝只能付现的饮料，就连几块钱，也还得硬着头皮请小伙伴江湖救急。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F67a607a91935a94cf684cc226f8959c212935c111063f9cce553cce6794fbbf3&q=75" alt="无现金重度爱好者最怕的便是电子支付系统故障，“钱到用时方恨少”。"></div><p align="center"><em>无现金重度爱好者最怕的便是电子支付系统故障，“钱到用时方恨少”。</em></p>
 
 无现金重度爱好者最怕的便是电子支付系统故障，“钱到用时方恨少”。（联合早报）
 
@@ -654,25 +656,19 @@
 
 除了线上交流，不妨继续维持与人面对面交流的习惯，使用电子支付之余，口袋钱包最好还是塞点钞票硬币，这都是帮助自己在科技发达的时代，找回一些主动权。
 
-纵使哪天科技辜负了我们，我们也不必过于焦虑，至少，我们还有备案，还能如常生活。
-
-標籤：新电信、星展银行、服务中断、科技、电子支付
+新电信 星展银行 服务中断 科技 电子支付
 
 
 ---
 ### 买不停手　中国和印度大妈撑起全球黄金市场半边天？
 
-*2026-03-18 12:47｜李国豪*
+*2026-03-18 12:47*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8dbfd34115f14a80e8dc40c644a136b14eafc03b12cfda02776332690ffc6624&q=75" alt="中国及印度的中年妇女被视为全球黄金市场的重要散户。"></div><p align="center"><em>中国及印度的中年妇女被视为全球黄金市场的重要散户。</em></p>
-
-中国及印度的中年妇女被视为全球黄金市场的重要散户。（路透社）
+黄金是近年来涨势最凌厉的避险资产之一。
 
 其价格虽一度波动，但在中东冲突等地缘政治风险刺激下，今年初至今， 黄金价格已大涨约16%。
 
 手持黄金的投资人自然赚得盆满钵满，但借此大赚一笔，可不仅仅只是那些西装笔挺、紧盯荧幕数据交易的专业人士。
-
-中国和印度的中年妇女，凭借她们对黄金的疯狂买气，撑起了全球黄金市场的半边天。
 
 瑞士宝盛集团（Julius Baer）的一份报告指出，中国妇女在2025年合共买下432吨的金条及金币，较2024年增加了28%。
 
@@ -681,8 +677,6 @@
 中国妇女对黄金的胃口变得如此巨大，主要还是和中国经济状况脱不了干系。
 
 近年来，中国房市不景气、股票市场大起大落，银行存款利率偏低，为让财产保值，许多人因此转而购买黄金。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fed1cc07a2131c2c44988689e471179c2db98383f34f1232870a719562c96372d&q=75" alt="黄金价格近年来持续攀升。"></div><p align="center"><em>黄金价格近年来持续攀升。</em></p>
 
 黄金价格近年来持续攀升。（路透社）
 
@@ -699,8 +693,6 @@
 整体而言，世界黄金协会的《全球黄金需求趋势》报告显示，在2025年，全球金条与金币的需求达到了1374吨。
 
 其中， 光是中国和印度就合计占了这类需求的一半以上， 两国买气之强劲，可见一斑。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F539823870cd547426f0bb6292779b9615300a3684b88c16160e755c3eae933b9&q=75" alt="黄金在印度文化中具有非常崇高的地位。"></div><p align="center"><em>黄金在印度文化中具有非常崇高的地位。</em></p>
 
 黄金在印度文化中具有非常崇高的地位。（路透社）
 
@@ -720,15 +712,15 @@
 
 无论如何，这并不意味着黄金在年轻群体不再显得“俗气”，他们之所以热烈拥抱黄金，更像是把黄金视为生财工具。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fc5336bc1cd93110305eaf891fe0cdbe8aa120374b0155977e28a94c3520b9fcc&q=75" alt="伊朗和美国及以色列的冲突目前仍无降温迹象。"></div><p align="center"><em>伊朗和美国及以色列的冲突目前仍无降温迹象。</em></p>
-
 伊朗和美国及以色列的冲突目前仍无降温迹象。（路透社）
+
+但这股风气或许不令人意外。
 
 摊开数据，黄金价格过去一年大涨了超过60%。相比之下，美国标普500指数的涨幅只有约18%，新加坡海峡时报指数上涨约28%，绩效明显逊色不少。
 
 不论是中国大妈还是印度大妈，虽然从外界眼光来看，从来不是什么投资高手，但无心插柳柳成荫，作为全球黄金大主顾的她们，倒是在投资回报率这一块，意外吊打众多专业投资人，成为名副其实的“千金”买家。
 
-標籤：黄金、中国、印度、妇女、投资
+黄金 中国 印度 妇女 投资
 
 
 ---
@@ -904,11 +896,7 @@ Photo: Prime Minister Benjamin Netanyahu ordering the elimination of senior Iran
 ---
 ### 离乡求生却步步惊心　某些缅甸客工被骗来新加坡从事灰色行业
 
-*2026-03-17 11:18｜陈慧婷*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ff92488f97d5598a7dffa7cbcb6c38abb0412b1d84846b5878a602319dd094107&q=75" alt="每逢星期天，海滨公园一路往东，总能看见来自缅甸的帮佣和客工聚会联络感情，或在草地聚餐畅谈，或摆造型拍照留念。"></div><p align="center"><em>每逢星期天，海滨公园一路往东，总能看见来自缅甸的帮佣和客工聚会联络感情，或在草地聚餐畅谈，或摆造型拍照留念。</em></p>
-
-每逢星期天，海滨公园一路往东，总能看见来自缅甸的帮佣和客工聚会联络感情，或在草地聚餐畅谈，或摆造型拍照留念。（ 联合早报）
+*2026-03-17 11:18*
 
 对许多客工来说，前往新加坡工作原本是摆脱贫困、寻求稳定生活的一份希望一条出路。然而现实往往比他们想象的更加残酷……
 
@@ -916,13 +904,11 @@ Photo: Prime Minister Benjamin Netanyahu ordering the elimination of senior Iran
 
 其中一名受害者是28岁的Diana。她为了逃离缅甸战乱来到新加坡，原以为会在美容院工作，抵达后却被安排到按摩院上班。
 
-“老板教我怎么帮顾客按摩，但只教了我一个小时。之后有顾客来，她就叫我去帮他按摩。后来那名男顾客还要求我摸他的……”
+Diana回忆道：
 
 类似情况并非个例，另一名缅甸女子Mary也遭遇同样的陷阱。
 
 她支付了5800新元中介费来新加坡的美容院工作，实际上却被送入阴暗的按摩院。雇主强迫她提供非法性服务，并在她拒绝后克扣60%的薪水。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3f05b258a424a0ca115c5a913705fcd533b8890b28312f31e55c562e8c320ec7&q=75" alt="Mary在拒绝提供非法性服务后，被雇主克扣60%的薪水。"></div><p align="center"><em>Mary在拒绝提供非法性服务后，被雇主克扣60%的薪水。</em></p>
 
 Mary在拒绝提供非法性服务后，被雇主克扣60%的薪水。（亚洲新闻台视频截图）
 
@@ -930,17 +916,15 @@ Mary在拒绝提供非法性服务后，被雇主克扣60%的薪水。（亚洲�
 
 他们原本以为会来新加坡当厨房助理，但上岗后才发现，原本承诺的两年工作合约是假的，工作准证上注明的职位为“表演艺人”，有效期仅六个月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F40d26a08f1a8fd38f0a81f98fe15291ac4ec199c12254d4c9520fdf136d01cfd&q=75" alt="Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000新元的费用。后来发现，原本承诺的两年厨房助理合同竟然是假的。"></div><p align="center"><em>Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000新元的费用。后来发现，原本承诺的两年厨房助理合同竟然是假的。</em></p>
-
 Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000新元的费用。后来发现，原本承诺的两年厨房助理合同竟然是假的。（亚洲新闻台）
 
 自2021年缅甸政变以来，内战、经济崩溃和强制服兵役迫使大量缅甸人离开家园赴海外谋生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3a2e3208c41ed11b4f33bf995d7e2290cd20a297af2bd752637a89bfc1172b6c&q=75" alt="2022年1月底，在缅甸2021年发生政变并爆发内战一周年纪念期间，当地民众上街示威游行。"></div><p align="center"><em>2022年1月底，在缅甸2021年发生政变并爆发内战一周年纪念期间，当地民众上街示威游行。</em></p>
-
 2022年1月底，在缅甸2021年发生政变并爆发内战一周年纪念期间，当地民众上街示威游行。（欧新社）
 
 新加坡因地理邻近且收入相对较高，成为主要目的地之一，目前约有20万缅甸客工在此工作。
+
+然而，他们在新加坡面临诸多挑战。
 
 本地客工援助组织的数据显示，协助陷入困境的缅甸工人的个案从2022年的1起，增长至去年超过130起，而实际情况可能更严重。
 
@@ -958,9 +942,7 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 非营利组织“客工亦重”（TWC2）总经理郭超明指出：
 
-“缅甸客工的特殊之处在于，他们负担不起回国费用，也承受不起被遣返或失业的后果。因此，他们往往会竭尽全力保住手中的工作。”
-
-为了来新加坡工作，年轻缅甸男子支付了高额中介费，却在短时间内被解雇。无力承担再次寻找工作的费用，他只能接受部分退款后回国。然而，这点退款远不足以偿还债务，使他回国后陷入更深的经济困境。
+一个相当典型的案例是：
 
 因此，对许多缅甸客工来说，回国不是一个明智选择。缅甸国内战火不断，就业机会稀少，甚至可能面临被征召入伍的风险。即便在新加坡遭受不公待遇，他们仍不得不“咬牙留下”。
 
@@ -970,27 +952,19 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 这对雇主和客工而言固然是喜讯，但要如何保障这些外籍员工的权益，防止他们一再跌入陷阱卷入上述“死循环”，仍是一道迫在眉睫的考题。
 
-標籤：客工、缅甸
+客工 缅甸
 
 
 ---
 ### 女子抱怨多次申购BTO组屋不果　现有制度非完美但已是最合理？
 
-*2026-03-16 13:11｜李国豪*
-
-马票没中怎能怪博彩公司？ 点击阅读全文。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fbe985486921815ffadbdbfa13aa93c35dbda6729e00af26295242b82ff47154a&q=75" alt="热门地段预购组屋的申购率通常比非热门地段踊跃。"></div><p align="center"><em>热门地段预购组屋的申购率通常比非热门地段踊跃。</em></p>
-
-热门地段预购组屋的申购率通常比非热门地段踊跃。（联合早报）
+*2026-03-16 13:11*
 
 早前，一名女子声称13次申购预购组屋未果的视频，一度在社交媒体引起激烈讨论，红蚂蚁上周已帮蚁粉整理出 事情经过 。
 
 随着话题持续发酵，新加坡建屋局周六（14日）在脸书贴文直球对决。
 
 建屋局先是澄清，该名TikTok账号“xinandxuan”的蔡女士实际上共通过预购组屋和剩余组屋销售活动， 申请了11次四房式单位，而非她在视频中所称的13次， 蔡女士后来在TikTok承认自己算错次数。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F6a189f2ff8d6bb1958ac89706c0b0ae1d177d0d44d5817e080a57771a32e8dfc&q=75" alt="位于红山的Bukit Merah Ridge是其中一个蔡女士申购未果的预购组屋项目。"></div><p align="center"><em>位于红山的Bukit Merah Ridge是其中一个蔡女士申购未果的预购组屋项目。</em></p>
 
 位于红山的Bukit Merah Ridge是其中一个蔡女士申购未果的预购组屋项目。（建屋局）
 
@@ -1002,7 +976,7 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 她也强调，自己后来购买的转售组屋单位也位于黄金地段，因此自己并非如部分网民所称，是为了“翻身”（flipping）。
 
-（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞一笔，实现阶级翻转）。
+_（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞一笔，实现阶级翻转）。_
 
 这些细节并没有在第一个爆红的视频中出现，而是在与当局直球对决后才一一浮现。
 
@@ -1012,7 +986,7 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 建屋局在回应时，也解释了剩余组屋为何不直接由下一顺位者递补选购：
 
-“这些组屋通过剩余组屋销售活动推出，而不只是提供给原本申购项目的申请者，这是为了让所有国人都有机会通过公平及透明的程序申请。”
+英国前首相丘吉尔曾说过一句名言：
 
 民主是最坏的制度，但所有被尝试过的其他制度更糟。
 
@@ -1036,13 +1010,9 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 再者，若给予本就有家人住在黄金地段的申购者“优先权”，让他们更容易抽到更靠前的排队号码，恐怕便是社会流动进一步僵化的开始。
 
-试想想，出身热门地段者，后代更有机会申购热门地段的预购组屋；而出身非热门地段者，却大概率只能申购“边疆地带”的组屋， 那无疑是变相的富者越富，贫者越贫， 自然也就丧失了“居者有其屋”的初衷。
-
 因此，让组屋申请结果回归随机概率，已是现实中最公平的做法。
 
 抽到的排队号码是否靠前，全凭运气，所有人的起跑点皆一致。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fbcd5e33b5cd120ca6115b6e1b324916d343a782519e17662214250e968e5967e&q=75" alt="一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。"></div><p align="center"><em>一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。</em></p>
 
 一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。（海峡时报）
 
@@ -1057,8 +1027,6 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 这项安排，显然是为了避免更多人持续在热门地段“碰运气”。
 
 否则，若每抽一次，“中奖”机率便增加一些，岂非变相鼓励大家集中申请热门地段，导致非热门地段更乏人问津？
-
-简而言之，标准地段，不怕抽不到，只怕你不抽。 相较之下，黄金地段及优选地段，每次抽签皆从零开始，就如购买多多彩票，虽说有买有希望，但不会因为买得多了，中奖机会便跟着提高。
 
 除了借助随机概率，设法实现最大程度的公平，政府也针对现有组屋制度作出了部分修正，以降低不同黄金及优选地段附带的“彩票效应”。
 
@@ -1080,7 +1048,7 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 运气太背，屡次尝试屡次碰壁，也不好责怪制度，否则，这跟买了多多没中奖，还跑去跟博彩公司投诉有何不同？
 
-標籤：新加坡、组屋、预购组屋、黄金地段、运气
+新加坡 组屋 预购组屋 黄金地段 运气
 
 
 ---
@@ -1246,23 +1214,13 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 ---
 ### 伊朗战事推高全球油价　新加坡人已经开始感到切肤之痛
 
-*2026-03-11 12:30｜张丽苹*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F69feaf3132a767aaf45679f270bfa03fac0715aab8605a1f7baeeb340e938b3d&q=75" alt="受中东局势影响，新加坡汽油零售价连续上涨，其中四家业者把车主常用的95辛烷值（Octane 95）汽油售价，上调至每公升3元以上。图为2026年3月10日早上，在蚬壳（Shell）加油站的95辛烷值汽油售价，已上调至每公升3.31元。"></div><p align="center"><em>受中东局势影响，新加坡汽油零售价连续上涨，其中四家业者把车主常用的95辛烷值（Octane 95）汽油售价，上调至每公升3元以上。图为2026年3月10日早上，在蚬壳（Shell）加油站的95辛烷值汽油售价，已上调至每公升3.31元。</em></p>
-
-受中东局势影响，新加坡汽油零售价连续上涨，其中四家业者把车主常用的95辛烷值（Octane 95）汽油售价，上调至每公升3元以上。图为2026年3月10日早上，在蚬壳（Shell）加油站的95辛烷值汽油售价，已上调至每公升3.31元。（联合早报）
-
-“你有没有注意到，这几天路上的车少了很多？”
+*2026-03-11 12:30*
 
 问红蚂蚁这句话的，是正开着车的一名新加坡德士司机。
-
-“你们可能没有留意，但车子真的少了很多。我们天天在路上跑，一看就很明显。油价大涨，很多人可以不开车的就尽量不开车。我们是没办法，车租交了不开就没钱赚。”
 
 红蚂蚁9日至11日这三天遇到的德士司机都先后抱怨： 油价太贵了！
 
 美国和以色列2月28日开始攻打伊朗后，布伦特原油价格在3月9日飙升至每桶119美元，创四年来新高。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F492523965bed8cdc6e5eb0697bf920c820d96383f47f35a6063cfc78a28381f2&q=75" alt="伊朗首都德黑兰的一些建筑物在战争中遭袭击。"></div><p align="center"><em>伊朗首都德黑兰的一些建筑物在战争中遭袭击。</em></p>
 
 伊朗首都德黑兰的一些建筑物在战争中遭袭击。（路透社）
 
@@ -1278,15 +1236,11 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 一名康福德高的年长司机私下告诉红蚂蚁，现在津贴油的价格约为2新元，如果价格持续飙升至每公升超过3.5新元，他就要考虑退还执照暂时不开德士了，因为实在吃不消。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd9445aede6c870316d21e1bb1c27632544479063ef8f4e262ff09aeebaeee987&q=75" alt="康福德高德士。"></div><p align="center"><em>康福德高德士。</em></p>
-
 康福德高德士。（联合早报）
 
 新加坡各大油站的油价截至3月11日，平均为每升3.26新元，涨了20%，受影响的包括柴油在内的多个燃油品类。壳牌公司在3月10日甚至两度上调油站售价，其特级（premium）汽油如今已突破4新元，达每公升4.09新元。
 
 国际油价飙升，首当其冲的另一群新加坡人，就是那些想来一个“说走就走”旅行的人，以及那些还未在来临6月学校假期购买机票出国旅行的人。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fc0bca73635117df6c8961d7474ee24bcff3108429227d9fd250b4487c23ec3f2&q=75" alt="樟宜机场第一搭客大厦的离境大厅。"></div><p align="center"><em>樟宜机场第一搭客大厦的离境大厅。</em></p>
 
 樟宜机场第一搭客大厦的离境大厅。（海峡时报）
 
@@ -1298,13 +1252,9 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 新航手机应用的实时价格显示，往返新加坡和韩国首尔的最便宜经济舱机票需要1652新元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F14618a59863f7cb2de81f23228530146aa10b94bb66e2090b941227159577079&q=75" alt="近期搭乘新航从新加坡飞韩国首尔的机票价格。"></div><p align="center"><em>近期搭乘新航从新加坡飞韩国首尔的机票价格。</em></p>
-
 近期搭乘新航从新加坡飞韩国首尔的机票价格。（新航应用价格查询截图）
 
 而往返新加坡和日本东京的最便宜经济舱机票，也要1834新元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fa841cece80130a648f2d4eac208792b1c501c6bc05f4739984ad132082dcf561&q=75" alt="近期搭乘新航从新加坡飞日本东京的机票价格。"></div><p align="center"><em>近期搭乘新航从新加坡飞日本东京的机票价格。</em></p>
 
 近期搭乘新航从新加坡飞日本东京的机票价格。（新航应用价格查询截图）
 
@@ -1314,13 +1264,17 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 亚太区多家航空公司已经制定出应急计划，包括停飞部分航班、调整机票价格、航线网络以及航班时间表，来应对石油危机带来的风险。新航对外宣称，不会调高票价和燃油费，而是让供需来定价。
 
-印度航空公司已将长途航线票价上调15%，并考虑进一步涨价。
+综合各媒体报道，最新消息如下：
 
-新西兰航空的长途航线，机票价格上调90新西兰元。
+* 印度航空公司已将长途航线票价上调15%，并考虑进一步涨价。
 
-越南航空的机票价格有可能上涨高达70%。
+* 香港航空宣布调高燃油附加费35.2%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fda495a5397a4f205987baecf74e8ac3b75b4f32bb6647588a5ad1dfa6b4190ec&q=75" alt="开战后，霍尔木兹海峡被伊朗革命卫队控制，目前所有船只皆无法通行。"></div><p align="center"><em>开战后，霍尔木兹海峡被伊朗革命卫队控制，目前所有船只皆无法通行。</em></p>
+* 泰国航空机票价格将上调10至15%。
+
+* 新西兰航空的长途航线，机票价格上调90新西兰元。
+
+* 越南航空的机票价格有可能上涨高达70%。
 
 开战后，霍尔木兹海峡被伊朗革命卫队控制，目前所有船只皆无法通行。（法新社）
 
@@ -1328,13 +1282,9 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 自战事开打后，伊朗革命卫队就第一时间控制住霍尔木兹海峡的通行，阻碍全球能源的航运，导致每天2000万桶石油运不出去。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F90147555bcf550c7f0a58a2699645926dd63863126d73411f81315fa0bea67e4&q=75" alt="鸟瞰霍尔木兹海峡。"></div><p align="center"><em>鸟瞰霍尔木兹海峡。</em></p>
-
 鸟瞰霍尔木兹海峡。（路透社）
 
 华侨银行首席经济师林秀心指出，对新加坡驾车者而言，油价波动很可能会持续到今年年中。
-
-“假设这场战役只持续短时间，经济增长率会从我们原先预测的3%，下修至2%。如果今年原油的平均价在每桶92美元，我国的通货膨胀率可能升至1.8%。”
 
 若油价进一步大幅上涨，除了对交通价格造成冲击，新加坡的物流、运输及化工以及食品等供应链的成本也会产生连锁反应，推高通胀突破2%。
 
@@ -1344,17 +1294,13 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 今年初好不容易才从物价上涨的压力稍微缓过来的新加坡民众，看来又得开始勒紧裤腰带过日子了。
 
-標籤：中东、伊朗、原油价格、原油、机票价格、油价
+中东 伊朗 原油价格 原油 机票价格 油价
 
 
 ---
 ### 健身房多几间，肚腩就少几寸？　马国健身房执照费骤减80%对抗肥胖
 
-*2026-03-10 10:23｜陈慧婷*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F28bd721a99941dedda71297c452ed2135bedf1eeb911873d1de9ff8ccb8fda3e&q=75" alt="不上健身房的理由千百种：生活忙碌、下班太累、会员费昂贵等。"></div><p align="center"><em>不上健身房的理由千百种：生活忙碌、下班太累、会员费昂贵等。</em></p>
-
-不上健身房的理由千百种：生活忙碌、下班太累、会员费昂贵等。（网络截图）
+*2026-03-10 10:23*
 
 如果有一天医生告诉你：体重超标，需要减肥，你大概会听到这条最经典的建议——管住嘴，迈开腿。
 
@@ -1376,8 +1322,6 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 马来西亚健身房企业家协会主席K. Krishnakumar表示，执照费通常只占总运营成本的10%至20%，而最大的支出仍然是：租金、电费和水费、员工工资和器材维护等。
 
-“这次减费确实能带来一些‘喘息空间’，但不会导致健身房数量突然激增。”
-
 毕竟，人们不去健身房，理由千百种，未必只是因为健身房不够多。
 
 有些人是因为下班太累，有些人是因为懒，还有些人则担心自己办了会员却只去三次。最常见的情况是： 办卡时雄心壮志，三个月后卡片却依然安静地躺在钱包里。
@@ -1394,21 +1338,15 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 不少使用者的食量明显变小，一些餐厅甚至开始推出“迷你餐”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5895f2d48d584c07321e48627f93fc5b5add2a60a99563635cef3b74c3d15dfd&q=75" alt="美国餐饮业者纷纷为因使用减肥药而食欲大减的顾客推出小份餐点，图为纽约餐馆Clinton Hall售卖的正常版与迷你版汉堡套餐。"></div><p align="center"><em>美国餐饮业者纷纷为因使用减肥药而食欲大减的顾客推出小份餐点，图为纽约餐馆Clinton Hall售卖的正常版与迷你版汉堡套餐。</em></p>
-
 美国餐饮业者纷纷为因使用减肥药而食欲大减的顾客推出小份餐点，图为纽约餐馆Clinton Hall售卖的正常版与迷你版汉堡套餐。（clintonhallny IG）
 
 在东南亚，马国的肥胖问题排名第二，新加坡在这个排行榜上也仍然紧邻马国，排在第三。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1a9a3e140224b2cf8f0bedfdf14928a6ce0f05f0b3d5ed79a860a5a5ab522dca&q=75" alt="Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡是东南亚人口超重第三多的国家。"></div><p align="center"><em>Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡是东南亚人口超重第三多的国家。</em></p>
 
 Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡是东南亚人口超重第三多的国家。（seasia.news IG）
 
 根据2024年全国人口健康调查，新加坡成年人的肥胖率约为12.7%，超重比例达到27.4%。如果把两者加起来，超过四成的人体重已经高于理想水平。
 
 更值得注意的是，大约43.6%的成年人存在腹部肥胖，也就是俗称的“大肚腩”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F26fcf3bbef6f511cccaa27cdb208e735193eb8356c8e4db6b7ad34b26ddf7b27&q=75" alt="本地男性的肥胖率13.1%，略高于女性的12.3%；30岁至39岁人口的肥胖率最高，达14.9%。"></div><p align="center"><em>本地男性的肥胖率13.1%，略高于女性的12.3%；30岁至39岁人口的肥胖率最高，达14.9%。</em></p>
 
 本地男性的肥胖率13.1%，略高于女性的12.3%；30岁至39岁人口的肥胖率最高，达14.9%。（联合早报）
 
@@ -1418,7 +1356,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 不过，即使政策再多，变瘦与否最终还是取决于自己的意志力——看你是否愿意放下手中的炸鸡和奶茶，去跑步、举铁，或者骑上单车。
 
-標籤：肥胖、肥胖率、运动、健身房
+肥胖 肥胖率 运动 健身房
 
 
 ---
@@ -1560,9 +1498,9 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 ---
 ### 美以空袭伊朗既快且狠　“东升西降”论调有破功之虞？
 
-*2026-03-05 15:18｜李国豪*
+*2026-03-05 15:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F2a75cdd94118dce13e045a087d69e6cb0cc3c052130c167509b300644c5faef0&q=75" alt="美以联军持续对伊朗境内的军事目标展开打击。"></div><p align="center"><em>美以联军持续对伊朗境内的军事目标展开打击。</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260905091349im_/https://cassette.sphdigital.com.sg/image/redants/2a75cdd94118dce13e045a087d69e6cb0cc3c052130c167509b300644c5faef0?w=960&q=80&dpr=2&f=webp" alt="美以联军持续对伊朗境内的军事目标展开打击。"></div><p align="center"><em>美以联军持续对伊朗境内的军事目标展开打击。</em></p>
 
 美以联军持续对伊朗境内的军事目标展开打击。（法新社）
 
@@ -1582,7 +1520,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 香港中文大学（深圳）公共政策学院院长郑永年则称，尽管中国国内有声音指美国正在衰退，但美军一系列军事行动显示， 美国仍保持强大的经济能力，并在全球拥有无可匹敌的军事力量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F4314b1711d8da5a57a061048b562a430ce2d9757f85a4df2829451f14e5f654d&q=75" alt="美以联军持续对伊朗境内军事目标进行打击。"></div><p align="center"><em>美以联军持续对伊朗境内军事目标进行打击。</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260905091349im_/https://cassette.sphdigital.com.sg/image/redants/4314b1711d8da5a57a061048b562a430ce2d9757f85a4df2829451f14e5f654d?w=960&q=80&dpr=2&f=webp" alt="美以联军持续对伊朗境内军事目标进行打击。"></div><p align="center"><em>美以联军持续对伊朗境内军事目标进行打击。</em></p>
 
 美以联军持续对伊朗境内军事目标进行打击。（路透社）
 
@@ -1598,7 +1536,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 伊朗及委内瑞拉长期遭国际制裁，中国往往能以折扣价从这两个国家购买原油。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1559f96aedf933203ed8a11ea702b6b882ea44e9a25698d9323072c7018e28a5&q=75" alt="霍尔木兹海峡遭封锁，将对中国的能源供应造成冲击。"></div><p align="center"><em>霍尔木兹海峡遭封锁，将对中国的能源供应造成冲击。</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260905091349im_/https://cassette.sphdigital.com.sg/image/redants/1559f96aedf933203ed8a11ea702b6b882ea44e9a25698d9323072c7018e28a5?w=960&q=80&dpr=2&f=webp" alt="霍尔木兹海峡遭封锁，将对中国的能源供应造成冲击。"></div><p align="center"><em>霍尔木兹海峡遭封锁，将对中国的能源供应造成冲击。</em></p>
 
 霍尔木兹海峡遭封锁，将对中国的能源供应造成冲击。（路透社）
 
@@ -1616,7 +1554,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 特朗普及中国国家主席习近平将于本月底会晤，有分析指出，针对伊朗及委内瑞拉的军事行动取得成功，将增加美国的谈判筹码。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8e7549e9fe70805f476e67f04c4cae14d7980035900a83144e22671ba0be1a16&q=75" alt="习特会预计将于本月底登场。"></div><p align="center"><em>习特会预计将于本月底登场。</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260905091349im_/https://cassette.sphdigital.com.sg/image/redants/8e7549e9fe70805f476e67f04c4cae14d7980035900a83144e22671ba0be1a16?w=960&q=80&dpr=2&f=webp" alt="习特会预计将于本月底登场。"></div><p align="center"><em>习特会预计将于本月底登场。</em></p>
 
 习特会预计将于本月底登场。（路透社）
 
@@ -1634,21 +1572,11 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 ---
 ### 做到老OK？　新加坡退休年龄再上调，年长者多选择重新雇佣
 
-*2026-03-04 10:36｜陈慧婷*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3186a9aaa2661da212d968e41de9335d72954a8958807c5eb59ca80c7f833962&q=75" alt="从2026年7月1日起，法定退休年龄将从63岁提高到64岁，重新雇佣年龄从68岁升至69岁。"></div><p align="center"><em>从2026年7月1日起，法定退休年龄将从63岁提高到64岁，重新雇佣年龄从68岁升至69岁。</em></p>
-
-从2026年7月1日起，法定退休年龄将从63岁提高到64岁，重新雇佣年龄从68岁升至69岁。（联合早报）
+*2026-03-04 10:36*
 
 新加坡人力部长陈诗龙3月3日在国会拨款委员会讨论部门开支预算重申，从2026年7月1日起，法定退休年龄将从63岁提高到64岁，重新雇佣年龄从68岁升至69岁，并计划在2030年前分别提高到65岁和70岁。
 
 虽然这项政策修改几年前已宣布，算不上“新”闻，但如今距离实施只剩几个月，难免又掀起一波舆论：“政府是不是要人民做到老、做到死、做到最后一口气？”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fa5bc92101e592f8c368266ea6dea4e60cad9e62ca784589efcfa9de290820318&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F4174cc397eb64516e9bc7ef62cdb4b0540192a70afb087631423291e12995267&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fc663c441beda9138475eba412e08cf22363176c1b01315b26a9bd61b8b965f28&q=75"></div>
 
 其实，这项政策并不是要强迫年长员工继续工作，而是为他们提供更多选择。到达退休年龄时，雇主不能仅以“年龄大”为由要求员工离职，是否继续工作完全取决于个人意愿。
 
@@ -1662,11 +1590,11 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 企业若为重新受雇员工提供兼职工作机会、灵活工作安排和结构化的职业规划，每聘请一名满60岁的居民雇员，可获得2500新元津贴。
 
+● 调高年长员工的公积金缴交率：
+
 从2027年1月起，55岁以上到60岁的员工须额外缴1个百分点的公积金，总缴交率为35.5%；60岁以上至65岁者则须额外缴交0.5个百分点的公积金，总缴交率是26%。
 
 55岁以上到65岁的员工，他们的雇主必须多支付0.5个百分点的公积金缴交率，帮助年长员工积累退休储蓄。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd6626ccaf39761de941ccd67d3d229dc77bb8f2a52411533f2575995fc9302c5&q=75" alt="为减轻雇主负担，在过渡性公积金抵消计划（CPF Transition Offset）下，政府承担一半的费用后，雇主只须多支付0.25个百分点的缴交率，为期一年。"></div><p align="center"><em>为减轻雇主负担，在过渡性公积金抵消计划（CPF Transition Offset）下，政府承担一半的费用后，雇主只须多支付0.25个百分点的缴交率，为期一年。</em></p>
 
 为减轻雇主负担，在过渡性公积金抵消计划（CPF Transition Offset）下，政府承担一半的费用后，雇主只须多支付0.25个百分点的缴交率，为期一年。（海峡时报）
 
@@ -1674,15 +1602,9 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 “提高退休年龄并非坏事，关键在于你如何看待它。如今许多年长者更健康，而且确实希望继续工作，因为这能让他们保持活跃并维持社交联系。退休年龄并不意味着强迫人们工作，它只是为那些有能力、也愿意继续工作的人提供一个选择。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd67b2b7f977532d8bb9c525515705151364963a483aecd29af04ecd38ef94556&q=75"></div>
-
 “我欢迎提高退休年龄的想法，并希望有关部门能够为65岁以上、愿意继续工作的年长者创造更多灵活的就业机会。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fa955bb5a9948c3088404d330e669db07012ead5ed8d6ff6ab57eee733feececf&q=75"></div>
-
 “这是一个非常有远见、深思熟虑的举措。提高退休年龄，让希望继续贡献的年长者有机会这样做，同时也增强了退休保障。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fc390f15bab43730a4575a95b48fc35b671febb652a1201f482d41df0e88f1fee&q=75"></div>
 
 综合多项调查的结果，年长者确实有意愿继续工作。
 
@@ -1698,23 +1620,17 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 这不仅反映了年长员工保持经济活跃的强烈意愿，也显示市场上支持年长者就业的机会正在增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fa4e7a2458f7cc106f252658b0db1d36c3a36a5c8b1db650ad2d8c96c03ad64ee&q=75" alt="随着年龄增长，年长员工更想延迟退休。"></div><p align="center"><em>随着年龄增长，年长员工更想延迟退休。</em></p>
-
 随着年龄增长，年长员工更想延迟退休。（海峡时报）
 
 职工总会的调查显示，受访者选择继续工作的首要原因，是希望通过维持工作状态来保持身心健康；其次才是赚取收入，以应付日常生活开销。
 
 去年5月发布的《AIA优质生活调查》也得出类似结论：
 
-大部分新加坡居民计划在退休后继续工作，当中有不到三分之一的人将经济因素视为唯一动机。
-
 在那些表示退休后有意继续工作的55%受访者中，仅28%纯粹出于经济考量；27%希望从工作中寻找人生意义；26%想借此排解无聊；另有18%希望尝试新事物。
 
 早在2022年，当新加坡把法定退休年龄从62岁提高至63岁，并将重新受聘年龄从67岁延至68岁时，《海峡时报》曾就此进行一项调查。当时，在受访的172人中，有四分之三的60岁及以上员工不打算在65岁前退休。
 
 受访者延迟退休的三大原因依次为：工作能让人保持活跃、让生活更有意义，以及维持活跃的社交圈。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1264b9d5cbcf75618009186fe50ee2e7128be4a91b19c45321b93e5b396dc664&q=75" alt="相比之下，与金钱相关的因素，如为偿还房贷、车贷及其他生活开支等，反而不是年长者持续工作的主要动力。"></div><p align="center"><em>相比之下，与金钱相关的因素，如为偿还房贷、车贷及其他生活开支等，反而不是年长者持续工作的主要动力。</em></p>
 
 相比之下，与金钱相关的因素，如为偿还房贷、车贷及其他生活开支等，反而不是年长者持续工作的主要动力。（海峡时报）
 
@@ -1728,7 +1644,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 若能提前规划，年老时便能拥有更多选择权，决定何时退休、如何退休，以及退休后想过什么样的生活。
 
-標籤：退休、年长者
+退休 年长者
 
 
 ---
@@ -1878,9 +1794,9 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 ---
 ### Deliveroo退出新加坡市场　网民掀起“可惜不是你”的哀悼？
 
-*2026-02-26 14:36｜李国豪*
+*2026-02-26 14:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1fc3aaded0d10dacd46628919ddbcf94d7a37a00e0dd96da54bacdc8ab901706&q=75" alt="送餐平台Deliveroo将在3月初退出本地市场。"></div><p align="center"><em>送餐平台Deliveroo将在3月初退出本地市场。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260712001530im_/https:/cassette.sphdigital.com.sg/image/redants/1fc3aaded0d10dacd46628919ddbcf94d7a37a00e0dd96da54bacdc8ab901706?w=1200&quality=75" alt="送餐平台Deliveroo将在3月初退出本地市场。"></div><p align="center"><em>送餐平台Deliveroo将在3月初退出本地市场。</em></p>
 
 送餐平台Deliveroo将在3月初退出本地市场。（联合早报）
 
@@ -1894,7 +1810,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 消费者支付的送餐费，以及餐厅付给平台的佣金会不会攀高？送餐员的收入会不会遭进一步压缩？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F836117487612575f4ff219a4123a2c7ef9c589d8b31279b5dd0652b645f793dc&q=75" alt="随着Deliveroo退场，新加坡送餐市场接下来将只剩下Grab及Foodpanda两家主要业者。"></div><p align="center"><em>随着Deliveroo退场，新加坡送餐市场接下来将只剩下Grab及Foodpanda两家主要业者。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260712001530im_/https:/cassette.sphdigital.com.sg/image/redants/836117487612575f4ff219a4123a2c7ef9c589d8b31279b5dd0652b645f793dc?w=1200&quality=75" alt="随着Deliveroo退场，新加坡送餐市场接下来将只剩下Grab及Foodpanda两家主要业者。"></div><p align="center"><em>随着Deliveroo退场，新加坡送餐市场接下来将只剩下Grab及Foodpanda两家主要业者。</em></p>
 
 随着Deliveroo退场，新加坡送餐市场接下来将只剩下Grab及Foodpanda两家主要业者。（联合早报）
 
@@ -1914,7 +1830,7 @@ Deliveroo叫好不叫座，凸显了一个不中听的现实： 做生意不是�
 
 但转亏为盈的过程，势必少不了商业模式的合理化，用白话文来说，便是降低成本，提高售价，对公司旗下员工及顾客而言，自然并非好消息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1a2e11e345e6cf94b9b10c7c27f541b1712596867415467a30a86423ead67490&q=75" alt="Grab去年首度转亏为盈。"></div><p align="center"><em>Grab去年首度转亏为盈。</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260712001530im_/https://cassette.sphdigital.com.sg/image/redants/1a2e11e345e6cf94b9b10c7c27f541b1712596867415467a30a86423ead67490?w=960&q=80&dpr=2&f=webp" alt="Grab去年首度转亏为盈。"></div><p align="center"><em>Grab去年首度转亏为盈。</em></p>
 
 Grab去年首度转亏为盈。（联合早报）
 
@@ -1928,7 +1844,7 @@ Grab去年首度转亏为盈。（联合早报）
 
 竞争对手逐一被挤出市场，也导致餐饮业者和送餐员逐渐丧失面对送餐平台业者的议价能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Faa39c944a9628611d346fbd760d60005f9324175159b61624fc74a02ecc3839b&q=75" alt="本地送餐平台业者减少，除了冲击消费者，送餐员亦难幸免。"></div><p align="center"><em>本地送餐平台业者减少，除了冲击消费者，送餐员亦难幸免。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260712001530im_/https:/cassette.sphdigital.com.sg/image/redants/aa39c944a9628611d346fbd760d60005f9324175159b61624fc74a02ecc3839b?w=1200&quality=75" alt="本地送餐平台业者减少，除了冲击消费者，送餐员亦难幸免。"></div><p align="center"><em>本地送餐平台业者减少，除了冲击消费者，送餐员亦难幸免。</em></p>
 
 本地送餐平台业者减少，除了冲击消费者，送餐员亦难幸免。（联合早报）
 
@@ -1948,13 +1864,7 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 ---
 ### 冬奥场上的时间管理大师　同时教导13国选手的他有何过人之处？
 
-*2026-02-26 12:35｜陈慧婷*
-
-能在15分钟内“切换身份” 点击阅读全文。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0ca270f3dca2fac531388e71c83357c49701eb6a239a62776ea52f9fa32e691c&q=75" alt="里肖身穿法国（左起）、加拿大和美国队的外套，指导选手比赛。"></div><p align="center"><em>里肖身穿法国（左起）、加拿大和美国队的外套，指导选手比赛。</em></p>
-
-里肖身穿法国（左起）、加拿大和美国队的外套，指导选手比赛。 （电视截图/里肖Instagram）
+*2026-02-26 12:35*
 
 在上周落幕的米兰—科尔蒂纳冬奥会上，热门话题除了刘美贤和谷爱凌夺金之外，场边还有一个频频“抢镜”的身影——伯努瓦·里肖（Benoît Richaud）。
 
@@ -1978,6 +1888,8 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 短短15分钟内完成两次“身份切换”，成为社交媒体热议的“名场面”，也被网友调侃他其实是来参加“米兰时装周”的。
 
+这样的“闪电换装”是怎么做到的？
+
 由于每个代表队对教练着装都有要求，里肖会提前把每个队的外套放在相应选手的更衣室。若不被允许，则由领队或国家队经理代为保管，等到需要时第一时间递上。
 
 在接受媒体采访时，里肖坦言频繁更换外套的过程本身并不复杂，真正消耗人的，是情绪的高速切换。
@@ -1987,10 +1899,6 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 此外，里肖还要为每个人设计“专属交流方式”。
 
 美国选手 Maxim Naumov、加拿大选手 Stephen Gogolev、日本选手 Kao Miura……都有着不同文化背景、技术特点、心理状态等。这不仅是情绪管理，更是战术能力与文化理解的综合考验。
-
-“当我换上那件外套，就像变身成正在与我并肩作战的滑冰运动员。我会根据选手的国籍、性格，以及他们希望或需要我扮演的角色，呈现出不同的自己。有时是温柔的安慰，有时则是更直接的提醒。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcc63922ca9d207bd21e279203b7c11b0504db0b83a58c4198caac6fb4297633f&q=75" alt="里肖针对不同文化背景、技术特点和心理状态，与每一位弟子都有不同的沟通方式。"></div><p align="center"><em>里肖针对不同文化背景、技术特点和心理状态，与每一位弟子都有不同的沟通方式。</em></p>
 
 里肖针对不同文化背景、技术特点和心理状态，与每一位弟子都有不同的沟通方式。（网络截图）
 
@@ -2006,6 +1914,8 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 如今，他以创新且富有情绪张力的风格著称。他也懂得在技术和艺术上为不同选手量身定制表达方式，为他们塑造更完整的赛场形象。
 
+以下的舞蹈都出自里肖之手：
+
 2022年北京冬奥会上，法国选手 Adam Siao Him Fa 以“星球大战”主题曲登场，惊艳全场观众。
 
 2024年的世界花样滑冰锦标赛，里肖为日本女单选手坂本花织编排节目时，针对她“跳跃力量强、艺术表现力偏弱”的特点，打造出“大女主”风格的整体叙事，并选用电影《黑客帝国》配乐强化力量感，助她夺得金牌。
@@ -2018,7 +1928,7 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 为了增加夺冠概率，一些小国冰协甚至需要单独申请经费，以便邀请里肖成为选手的教练。
 
-標籤：冬奥会
+冬奥会
 
 
 ---
@@ -2194,9 +2104,9 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 ---
 ### 若RTS单程票价介于5至7新元　日后会成为越堤族的首选吗？
 
-*2026-02-24 10:06｜陈慧婷*
+*2026-02-24 10:06*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ff4ff0775cb200c7483cd5cffb527c901dee258a1c4b72432713fc7dff4e9fa6d&q=75" alt="新柔捷运系统（RTS）预计今年底竣工，并计划明年1月1日正式通车。"></div><p align="center"><em>新柔捷运系统（RTS）预计今年底竣工，并计划明年1月1日正式通车。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/f4ff0775cb200c7483cd5cffb527c901dee258a1c4b72432713fc7dff4e9fa6d?w=1200&quality=75" alt="新柔捷运系统（RTS）预计今年底竣工，并计划明年1月1日正式通车。"></div><p align="center"><em>新柔捷运系统（RTS）预计今年底竣工，并计划明年1月1日正式通车。</em></p>
 
 新柔捷运系统（RTS）预计今年底竣工，并计划明年1月1日正式通车。（新马联营公司脸书）
 
@@ -2212,17 +2122,17 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 一派认为，跨海高架工程成本高，加上长期运作、电费、维修与人力成本，票价合理；“时间就是金钱”，与其天天在长堤车龙里耗时间，不如多付一点换效率。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fad2a15e20b58ad1a6dd5822b391ce7f826c2871de01103b9afe607d2c490ad07&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/ad2a15e20b58ad1a6dd5822b391ce7f826c2871de01103b9afe607d2c490ad07?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F11f43076217a463bc970be7fcf17523c565995138a5a2fb28229b15a95c2ac2c&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/11f43076217a463bc970be7fcf17523c565995138a5a2fb28229b15a95c2ac2c?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F2809f859716ea90d6a928670ea96e89275455c7dc122284f9e89fa12b260db8d&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/2809f859716ea90d6a928670ea96e89275455c7dc122284f9e89fa12b260db8d?w=1200&quality=75"></div>
 
 另一派则觉得“太贵了”，或“只在假期或高峰时段才会考虑搭RTS，平时还是以巴士为主。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fc7b4345e61ce1918edfec0eba208f5f7930df70c1055b223bbaf50bfd0dc7eb1&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/c7b4345e61ce1918edfec0eba208f5f7930df70c1055b223bbaf50bfd0dc7eb1?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe735429958196926bb40880ac89564f26f88bbdc3ad1f59ae8f7173b0ab1d865&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/e735429958196926bb40880ac89564f26f88bbdc3ad1f59ae8f7173b0ab1d865?w=1200&quality=75"></div>
 
 对偶尔越堤消费或探亲的人来说，RTS或许只是多一个交通选项，但对 每天往返新柔上班的越堤族而言，这是一笔每月都要面对的固定开销。
 
@@ -2230,7 +2140,7 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 对比现有交通方式，尤其是相对廉价的巴士和火车，差距就更明显：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5b46e4ff7c38e785f65f836f5ee64c5e3851ef21e18988bac1a8199eb9c56c94&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/5b46e4ff7c38e785f65f836f5ee64c5e3851ef21e18988bac1a8199eb9c56c94?w=1200&quality=75"></div>
 
 有网友纳闷车资太贵，到最后会不会没有人要搭RTS？
 
@@ -2238,7 +2148,7 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 首先， 新加坡宣布2027年1月1日起，调高外国车辆入境准证（VEP）费用。汽车每日从35调到50新元，电单车从4新元调到7新元，而且取消原本每年10天免费入境和部分免收费时段。这意味着，以后骑摩托车或开车跨境成本将显著上升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F486154d17bacb77976d5613e0baaac4af09a36d4b939f091eee5a72dcf433f08&q=75" alt="明年1月1日起，外国注册车辆入境准证每日费用将调高，汽车从35元增至50元，电单车从4元增至7元。"></div><p align="center"><em>明年1月1日起，外国注册车辆入境准证每日费用将调高，汽车从35元增至50元，电单车从4元增至7元。</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260309152620im_/https://cassette.sphdigital.com.sg/image/redants/486154d17bacb77976d5613e0baaac4af09a36d4b939f091eee5a72dcf433f08?w=960&q=80&dpr=2&f=webp" alt="明年1月1日起，外国注册车辆入境准证每日费用将调高，汽车从35元增至50元，电单车从4元增至7元。"></div><p align="center"><em>明年1月1日起，外国注册车辆入境准证每日费用将调高，汽车从35元增至50元，电单车从4元增至7元。</em></p>
 
 明年1月1日起，外国注册车辆入境准证每日费用将调高，汽车从35元增至50元，电单车从4元增至7元。（联合早报）
 
@@ -2248,7 +2158,7 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 红蚂蚁本身也是每月抢票的火车族，说真的火车带来的舒适和便利，可能让很多火车族很难再回到排队搭巴士或步行通关的日子，因此转向RTS的可能性也会提高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F63886cb2c06c963d0366b23a3261a79396283540b449cf04dc96e92eba7e3bf6&q=75" alt="随着RTS明年投入服务，柔佛州政府正研究把新柔火车轨道，改造成更安全的人行道或摩托车专用道。"></div><p align="center"><em>随着RTS明年投入服务，柔佛州政府正研究把新柔火车轨道，改造成更安全的人行道或摩托车专用道。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/63886cb2c06c963d0366b23a3261a79396283540b449cf04dc96e92eba7e3bf6?w=1200&quality=75" alt="随着RTS明年投入服务，柔佛州政府正研究把新柔火车轨道，改造成更安全的人行道或摩托车专用道。"></div><p align="center"><em>随着RTS明年投入服务，柔佛州政府正研究把新柔火车轨道，改造成更安全的人行道或摩托车专用道。</em></p>
 
 随着RTS明年投入服务，柔佛州政府正研究把新柔火车轨道，改造成更安全的人行道或摩托车专用道。（海峡时报）
 
@@ -2260,17 +2170,21 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 究竟它今后只是“多一个出行选项”，还是会成为未来越堤族的主流通勤模式，得先看RTS会否赶在原定日期通车，答案到时或许就会呼之欲出。
 
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/cd3d289a3d9aeee34a3c5e0e2100164c3cbe9e77ccff75a69680c95d78e14d51?w=1200&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/de85611a39d93acf866f97772e8fcef2965b274a6e9e57e4e69e6c24bfea2a44?w=1200&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309152620im_/https:/cassette.sphdigital.com.sg/image/redants/0931d001cb64e8854e3918b9b9fcdd969df8e44918a167347d20eb926e337bb9?w=1200&quality=75"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20260309152620im_/https://cassette.sphdigital.com.sg/image/redants/6323d50a2f07074cbf679a39ecf5c9db16502442c146c7a23ca1c61e423426ca?w=960&q=80&dpr=2&f=webp"></div>
+
 標籤：新柔地铁、越堤族、车票、通勤、跨境
 
 
 ---
 ### 来新加坡“闯关失败”的人变多了　想闯关成功这些事就别做
 
-*2026-02-23 11:13｜李国豪*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd0f6072222960cc2eda316ac63304d19913bbfe5143e0d89fe729bf87dc7f751&q=75" alt="去年被拒绝入境新加坡的可疑旅客较前年增加近四成。"></div><p align="center"><em>去年被拒绝入境新加坡的可疑旅客较前年增加近四成。</em></p>
-
-去年被拒绝入境新加坡的可疑旅客较前年增加近四成。（联合早报）
+*2026-02-23 11:13*
 
 平日有在关注新闻的蚁粉，相信都有发现，“小黑屋”这一名词最近的见报次数颇多。
 
@@ -2278,13 +2192,19 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 这种似乎有越来越多人被带进“小黑屋”的印象其来有自。
 
-2025年在新加坡边境“闯关失败”，被拒绝入境的可疑旅客较前年剧增38.3%，达到4万5700人。
+新加坡移民与关卡局最新公布的数据显示：
+
+这些人“闯关失败”的主要原因包括：
+
+* 构成违反移民法规的风险；
+
+* 安全上存在隐患。
 
 其中，和违反移民法规风险相关的行为包括逾期逗留或非法工作（即俗称的“跳飞机”）的潜在可能性；安全隐患则意味着相关人士对新加坡治安构成潜在威胁。
 
-从过去几个受关注程度较高的案例，我们或许能进一步推敲，外国人士欲顺利入境新加坡，最好避免触碰一些“禁区”：
+这说法略显笼统？
 
-尤其是从事某些有违公序良俗的行业、无法合理解释来新加坡的目的究竟为何，以及在政治上具有争议性。
+从过去几个受关注程度较高的案例，我们或许能进一步推敲，外国人士欲顺利入境新加坡，最好避免触碰一些“禁区”：
 
 第一个案例，有“情色教主”称号的台湾女网红雪碧（原名方祺媛）日前自称，她去年入境新加坡时曾在樟宜机场遭带进“小黑屋”拘留。
 
@@ -2295,8 +2215,6 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 新加坡移民局随后回应，当局在雪碧去年9月29日抵达本地办理入境手续时，对她展开进一步检查，包括面谈及查验随身物品。
 
 执法人员评估后， 认为她不符合获发访问准证的条件 ，因此拒绝她入境新加坡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ffeead0e94144539305de0ecd6d9741893c321b67d1e51016e02c1288f71dac47&q=75" alt="原名方祺媛的台湾网红雪碧。"></div><p align="center"><em>原名方祺媛的台湾网红雪碧。</em></p>
 
 原名方祺媛的台湾网红雪碧。（互联网）
 
@@ -2312,8 +2230,6 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 执法人员也在检查其手机时， 发现有人指导她如何回答关卡人员可能提出的问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fbd35dabc88872d2ff8b5d61f5a10a86fdf6e35b7ec80db1750090038efd39c18&q=75" alt="“陈希希笑嘻嘻”因无法清楚解释来新目的而遭拒绝入境。"></div><p align="center"><em>“陈希希笑嘻嘻”因无法清楚解释来新目的而遭拒绝入境。</em></p>
-
 “陈希希笑嘻嘻”因无法清楚解释来新目的而遭拒绝入境。（抖音截图）
 
 第三个案例是香港民主派前立法会议员罗冠聪。
@@ -2323,8 +2239,6 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 罗冠聪是香港知名民主派人士，2020年，他在《香港国安法》生效前夕离开香港，流亡英国，香港警方后来以罗冠聪违反《香港国安法》为由，向他发出逮捕令
 
 针对罗冠聪被拒入境，新加坡内政部指出，让他入境及在新加坡停留， 不符合新加坡的国家利益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1bf0152449a1074d93bd2fda56d0a2ee3e116cc7cd1ae30a6f79987d540a50e2&q=75" alt="罗冠聪是香港雨伞运动、反送中运动的代表性人物之一。"></div><p align="center"><em>罗冠聪是香港雨伞运动、反送中运动的代表性人物之一。</em></p>
 
 罗冠聪是香港雨伞运动、反送中运动的代表性人物之一。（互联网）
 
@@ -2338,15 +2252,13 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 
 2024年启用的综合目标中心也发挥了更有效侦测可疑旅客的功能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd07dffc269c4e0367d78424982e78d8d9c21ac64f07ec22d9e9f8f5234773d51&q=75" alt="QR码等自动通关设施让当局能有更多人力辨识可疑旅客。"></div><p align="center"><em>QR码等自动通关设施让当局能有更多人力辨识可疑旅客。</em></p>
-
 QR码等自动通关设施让当局能有更多人力辨识可疑旅客。（联合早报）
 
 为了进一步从源头阻绝潜在威胁入境新加坡，新加坡移民局也从今年1月30日起，向在樟宜机场和实里达机场营运的航空公司实施新的“禁载令”（No-Boarding Directive）。
 
 在新措施下，移民局将针对被识别为被禁止或不受欢迎的旅客，提早向航空公司发出禁载令通知，避免让这些旅客登上飞来新加坡的飞机，从而加强新加坡的边境安全。
 
-標籤：新加坡、移民与关卡局、入境、旅客、风险
+新加坡 移民与关卡局 入境 旅客 风险
 
 
 ---
@@ -2494,9 +2406,9 @@ Elvin 一家会陪他庆祝屠妖节，也会到柔佛探访他的家人；他�
 ---
 ### 这些“大吉利是”的农历新年设计　不是年味满满而是恶意漫漫？
 
-*2026-02-16 06:00｜陈慧婷*
+*2026-02-16 06:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1ddc058721996945ca0f685d4f14141c95ca5cfee593c244aef365b8121086cc&q=75" alt="蚁粉能接受这些新年设计吗？"></div><p align="center"><em>蚁粉能接受这些新年设计吗？</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/1ddc058721996945ca0f685d4f14141c95ca5cfee593c244aef365b8121086cc?w=1200&quality=75" alt="蚁粉能接受这些新年设计吗？"></div><p align="center"><em>蚁粉能接受这些新年设计吗？</em></p>
 
 蚁粉能接受这些新年设计吗？（红蚂蚁制图）
 
@@ -2504,7 +2416,7 @@ Elvin 一家会陪他庆祝屠妖节，也会到柔佛探访他的家人；他�
 
 然而，今年金拱门（中国的麦当劳）推出的新春限定包装，以及马来西亚电信巨头——天地通数码网络（CelcomDigi）的红包封，在网络上也意外爆火，嗯，点燃了怒火，遭网友狂吐槽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F4bf92e9ba54d924b8d22692a01ad0dafb1b0137bf745ae3ba2d7fcabd9e23166&q=75" alt="实体包装在现实光线下色调偏暗，可能削弱了原本应有的喜庆感？"></div><p align="center"><em>实体包装在现实光线下色调偏暗，可能削弱了原本应有的喜庆感？</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/4bf92e9ba54d924b8d22692a01ad0dafb1b0137bf745ae3ba2d7fcabd9e23166?w=1200&quality=75" alt="实体包装在现实光线下色调偏暗，可能削弱了原本应有的喜庆感？"></div><p align="center"><em>实体包装在现实光线下色调偏暗，可能削弱了原本应有的喜庆感？</em></p>
 
 实体包装在现实光线下色调偏暗，可能削弱了原本应有的喜庆感？（小红书截图）
 
@@ -2512,9 +2424,9 @@ Elvin 一家会陪他庆祝屠妖节，也会到柔佛探访他的家人；他�
 
 也有人认为，某些特定图案容易让人联想到传统祭祀用品，甚至调侃：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F382746a0604ea21f3bef57505350a60bd9e2bf95dbcbf520592092a2b004bc19&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/382746a0604ea21f3bef57505350a60bd9e2bf95dbcbf520592092a2b004bc19?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F51c965e18436963bad10ba7c765d6636a3b3b9c44a66e87c4ea45ff1929b3a94&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/51c965e18436963bad10ba7c765d6636a3b3b9c44a66e87c4ea45ff1929b3a94?w=1200&quality=75"></div>
 
 部分传统祭祀器具，例如某些烛台、供品包装，常以红、金等庄重色调为主，并饰以繁复纹样。当类似设计被运用到包装上，若节庆符号不够明确，确实可能引发误读。
 
@@ -2522,49 +2434,49 @@ Elvin 一家会陪他庆祝屠妖节，也会到柔佛探访他的家人；他�
 
 “今年CelcomDigi很有创意，反正我是不敢派出去。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F2af91eeacedb787a06401e535f9d8c741e8b48f9f4c4f6cd1e71982ec336d9fd&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/2af91eeacedb787a06401e535f9d8c741e8b48f9f4c4f6cd1e71982ec336d9fd?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcf2c6dbcc574da9eccf40b8e8d117e4a45c8879f26e5baa78f4f9b39e6abf49d&q=75"></div>
+<div align="center"><img src="http://web.archive.org/web/20260309063802im_/https://cassette.sphdigital.com.sg/image/redants/cf2c6dbcc574da9eccf40b8e8d117e4a45c8879f26e5baa78f4f9b39e6abf49d?w=960&q=80&dpr=2&f=webp"></div>
 
 也有网友拿出祖先衣箱的图片，与CelcomDigi红包封进行比对。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F500f333a925bdbf301ec11088e36678d162e912045b4c833335167b1c34c8dea&q=75" alt="只能说，毫无违和感，没有对比就没有伤害。"></div><p align="center"><em>只能说，毫无违和感，没有对比就没有伤害。</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260309063802im_/https://cassette.sphdigital.com.sg/image/redants/500f333a925bdbf301ec11088e36678d162e912045b4c833335167b1c34c8dea?w=960&q=80&dpr=2&f=webp" alt="只能说，毫无违和感，没有对比就没有伤害。"></div><p align="center"><em>只能说，毫无违和感，没有对比就没有伤害。</em></p>
 
 只能说，毫无违和感，没有对比就没有伤害。（互联网截图）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7ddc2df7aeee5946bb2564e3688028266124a6ea6ffdd50c6e0890eb70cfab25&q=75"></div>
+<div align="center"><img src="http://web.archive.org/web/20260309063802im_/https://cassette.sphdigital.com.sg/image/redants/7ddc2df7aeee5946bb2564e3688028266124a6ea6ffdd50c6e0890eb70cfab25?w=960&q=80&dpr=2&f=webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe8f063b19a146663eafabf1181693cb58d7d0f161599ce1679dedca7cf0a91dc&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/e8f063b19a146663eafabf1181693cb58d7d0f161599ce1679dedca7cf0a91dc?w=1200&quality=75"></div>
 
 一些网友甚至调侃，这款“阴气重”的设计真的是很符合公司名称“天地通”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F4f7b3678157db94621608c1fbd90df741d41d476743f8d0f6e254219f0b17237&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/4f7b3678157db94621608c1fbd90df741d41d476743f8d0f6e254219f0b17237?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F2debdd33d9a1bdab9180f761fc176f67fcafcf51f6cb42a5129b1aa69709e5fc&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/2debdd33d9a1bdab9180f761fc176f67fcafcf51f6cb42a5129b1aa69709e5fc?w=1200&quality=75"></div>
 
 一些网友认为金拱门的新包装“设计感强”、“很有过节氛围”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F574daf99f7af015d6d686cfd1f6b5e20fc14ba320f47bb19b80dd55d14070836&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/574daf99f7af015d6d686cfd1f6b5e20fc14ba320f47bb19b80dd55d14070836?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0cc1322dd1ae500781ce7d4c344e5fa184f6e0a6962f8654a68c65656d1261c4&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/0cc1322dd1ae500781ce7d4c344e5fa184f6e0a6962f8654a68c65656d1261c4?w=1200&quality=75"></div>
 
 在他们看来，将国家级非物质文化遗产元素融入日常消费场景，是一次大胆而有诚意的创新尝试，让年轻群体在生活中接触传统文化，本身就值得肯定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F93829aed7c751ad4608f8d855a05367864dbac20c3204291ba577d240a80ba2d&q=75" alt="金拱门特别邀请4位非遗灯彩传承人参与创作，把北京宫灯、佛山彩灯、秦淮荷花灯、安徽鱼灯等传统灯彩元素融入包装设计。"></div><p align="center"><em>金拱门特别邀请4位非遗灯彩传承人参与创作，把北京宫灯、佛山彩灯、秦淮荷花灯、安徽鱼灯等传统灯彩元素融入包装设计。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/93829aed7c751ad4608f8d855a05367864dbac20c3204291ba577d240a80ba2d?w=1200&quality=75" alt="金拱门特别邀请4位非遗灯彩传承人参与创作，把北京宫灯、佛山彩灯、秦淮荷花灯、安徽鱼灯等传统灯彩元素融入包装设计。"></div><p align="center"><em>金拱门特别邀请4位非遗灯彩传承人参与创作，把北京宫灯、佛山彩灯、秦淮荷花灯、安徽鱼灯等传统灯彩元素融入包装设计。</em></p>
 
 金拱门特别邀请4位非遗灯彩传承人参与创作，把北京宫灯、佛山彩灯、秦淮荷花灯、安徽鱼灯等传统灯彩元素融入包装设计。（小红书截图）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fdbe027bab8efc1ea357fcc2d9f2d2cb8edab31e9d4958579249ec2dbf96974e2&q=75" alt="收据也升级为“一灯一愿”版本，主打边吃边许愿的节日仪式感。但也有一些网友觉得看起来像“符咒”。"></div><p align="center"><em>收据也升级为“一灯一愿”版本，主打边吃边许愿的节日仪式感。但也有一些网友觉得看起来像“符咒”。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/dbe027bab8efc1ea357fcc2d9f2d2cb8edab31e9d4958579249ec2dbf96974e2?w=1200&quality=75" alt="收据也升级为“一灯一愿”版本，主打边吃边许愿的节日仪式感。但也有一些网友觉得看起来像“符咒”。"></div><p align="center"><em>收据也升级为“一灯一愿”版本，主打边吃边许愿的节日仪式感。但也有一些网友觉得看起来像“符咒”。</em></p>
 
 收据也升级为“一灯一愿”版本，主打边吃边许愿的节日仪式感。但也有一些网友觉得看起来像“符咒”。（互联网）
 
 至于CelcomDigi的红包封，据了解一共有四款，这款“爆红”的版本出自一名马来设计师之手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F07a456f4b66a96360a55481a15925c3e7a603086b14262ba210e130175443b7d&q=75" alt="其他三款的设计，红蚂蚁觉得都挺可爱的。"></div><p align="center"><em>其他三款的设计，红蚂蚁觉得都挺可爱的。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/07a456f4b66a96360a55481a15925c3e7a603086b14262ba210e130175443b7d?w=1200&quality=75" alt="其他三款的设计，红蚂蚁觉得都挺可爱的。"></div><p align="center"><em>其他三款的设计，红蚂蚁觉得都挺可爱的。</em></p>
 
 其他三款的设计，红蚂蚁觉得都挺可爱的。（小红书截图）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ff07b4ca377a1e09515e230370731272b483a39b64446d5e70b62dadcd1a03d94&q=75" alt="设计师表示，红包中的两位孩童拿着新衣，代表了新希望的开始。"></div><p align="center"><em>设计师表示，红包中的两位孩童拿着新衣，代表了新希望的开始。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/f07b4ca377a1e09515e230370731272b483a39b64446d5e70b62dadcd1a03d94?w=1200&quality=75" alt="设计师表示，红包中的两位孩童拿着新衣，代表了新希望的开始。"></div><p align="center"><em>设计师表示，红包中的两位孩童拿着新衣，代表了新希望的开始。</em></p>
 
 设计师表示，红包中的两位孩童拿着新衣，代表了新希望的开始。（小红书截图）
 
@@ -2574,85 +2486,33 @@ Elvin 一家会陪他庆祝屠妖节，也会到柔佛探访他的家人；他�
 
 当然，也有少数华人网友认为完全没有问题，设计新颖、有突破，不必过度解读。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8df79c8e72786d96830f27dfaf4175903bed4d5e2fdaa8fa9ec0ff238a016a03&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/8df79c8e72786d96830f27dfaf4175903bed4d5e2fdaa8fa9ec0ff238a016a03?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb1aeb018467a3febf6fcedafb6074c89537b645592bf2f8ecb436a13bd58522e&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/b1aeb018467a3febf6fcedafb6074c89537b645592bf2f8ecb436a13bd58522e?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F09e5a2a94ee0690eab3562cde18d855273c7144bac1bffba10b317ba40e53bf6&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/09e5a2a94ee0690eab3562cde18d855273c7144bac1bffba10b317ba40e53bf6?w=1200&quality=75"></div>
 
 红蚂蚁觉得，如果希望日后避免引发争议，品牌在推出相关设计前，应该进行更充分的市场调研，深入了解不同种族的文化禁忌。
 
 至于金拱门和CelcomDigi这次是否达到预期的宣传效果，不得而知。但可以肯定的是，无论好评还是吐槽，它们确实都“红红火火”了一波。
 
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/cd3d289a3d9aeee34a3c5e0e2100164c3cbe9e77ccff75a69680c95d78e14d51?w=1200&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/de85611a39d93acf866f97772e8fcef2965b274a6e9e57e4e69e6c24bfea2a44?w=1200&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/0931d001cb64e8854e3918b9b9fcdd969df8e44918a167347d20eb926e337bb9?w=1200&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309063802im_/https:/cassette.sphdigital.com.sg/image/redants/6323d50a2f07074cbf679a39ecf5c9db16502442c146c7a23ca1c61e423426ca?w=1200&quality=75"></div>
+
 標籤：新年、清明节、麦当劳、红包
 
 
 ---
-### 朝鲜下一任领导是妹妹、女儿，还是另有其人？
+### Page not found
 
-*2026-02-13 15:00｜许耀泉*
+*2026-11-25 08:06*
 
-如果还有别人，怎么还没露面？ 点击阅读全文。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fad6421fff8fb65b2578ebb957a70222d8db01e83b0ed4c710d17c58b77995705&q=75" alt="1月27日，朝鲜最高领导人金正恩在女儿金珠爱（右一）的陪同下，观摩了朝鲜导弹总局更新型大口径火箭炮武器系统效力的试射。据学者统计，金珠爱自2022年11月以来，已公开亮相近30次，其中有好几次是在类似的军事场合。"></div><p align="center"><em>1月27日，朝鲜最高领导人金正恩在女儿金珠爱（右一）的陪同下，观摩了朝鲜导弹总局更新型大口径火箭炮武器系统效力的试射。据学者统计，金珠爱自2022年11月以来，已公开亮相近30次，其中有好几次是在类似的军事场合。</em></p>
-
-1月27日，朝鲜最高领导人金正恩在女儿金珠爱（右一）的陪同下，观摩了朝鲜导弹总局更新型大口径火箭炮武器系统效力的试射。据学者统计，金珠爱自2022年11月以来，已公开亮相近30次，其中有好几次是在类似的军事场合。（路透社）
-
-关注时事的蚁粉应该对金与正和金珠爱这两个名字不陌生，她们分别是朝鲜最高领导人金正恩的妹妹和女儿。
-
-外界只要一谈到金正恩的接班人，一般都离不开这两人。
-
-然而，这两人之间或许还分先后，据媒体报道，韩国议员2月12日聆听了韩国国家情报院的汇报后告诉记者：
-
-“过去，韩国国家情报院称金珠爱‘正在接受接班人培训’，但今天使用的说法是，她 ‘处于内部任命接班人的阶段’ 。”
-
-即便如此，朝鲜权力接班过程从来都不对外公开，有报道甚至声称，“真命天子”说不定现在都还没亮相呢。
-
-金珠爱第一次在朝鲜官方媒体上亮相是2022年11月18日，地点是“火星-17”型洲际弹道导弹的试射现场。
-
-随后，她在多个场合与父亲金正恩公开露面，但最引人注目的还是她去年9月随后者访华。据报道，金正恩此前在2018年至2019年间四度访华，都是由夫人李雪主陪同。
-
-今年元旦，金正恩还携妻子李雪主与金珠爱前往锦绣山太阳宫，向祖父金日成与父亲金正日致敬。那是金珠爱首次现身这一象征政权正统性的核心仪式，引发外界高度关注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F425e7c8eb23861bd128320016858a25ca266853e25bca895ba550d7d8fed5035&q=75" alt="1月1日，金正恩（前排右三）与夫人李雪主（前排左三）和金珠爱于锦绣山太阳宫向朝鲜已故最高领导人金日成和金正日致敬。"></div><p align="center"><em>1月1日，金正恩（前排右三）与夫人李雪主（前排左三）和金珠爱于锦绣山太阳宫向朝鲜已故最高领导人金日成和金正日致敬。</em></p>
-
-1月1日，金正恩（前排右三）与夫人李雪主（前排左三）和金珠爱于锦绣山太阳宫向朝鲜已故最高领导人金日成和金正日致敬。（路透社）
-
-韩国国家情报院认为，金珠爱在公共活动中所扮演的角色显示，她已开始提供政策意见，并被视为事实上的第二号领导人。
-
-英国广播公司在报道中也指出，从朝鲜官方媒体近几个月的照片来看，金珠爱是走在父亲金正恩身旁，而不是尾随其后，具有一定的象征意义，因为朝鲜官方的照片中，鲜少有人跟金正恩占据同样重要的位置。
-
-金珠爱实际年龄不详，但外界推测她应该是13岁左右。
-
-韩国世宗研究院学者李晟允去年10月接受亚洲新闻台访问时指出，金珠爱如果还没成年就当上朝鲜最高领导，并不符合金氏政权的利益，因此，金正恩如果在接下来的几年里卸任，金氏家族当中也只有金与正有能力接班。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ffabb3ea9b0086df4ee0d6af144dd8f071cbb5712fd8a7f2c2034a8bf46af3905&q=75" alt="现年38岁的金与正，摄于2018年6月在新加坡举行的特金会。"></div><p align="center"><em>现年38岁的金与正，摄于2018年6月在新加坡举行的特金会。</em></p>
-
-现年38岁的金与正，摄于2018年6月在新加坡举行的特金会。（海峡时报）
-
-朝鲜问题观察家迈克·马登（Michael Madden）接受英国《太阳报》访问时说，金与正被栽培成为金正恩的继任者，但最终会将权柄让给金珠爱。
-
-马登也称，金与正一旦上位，可能会“杀鸡儆猴”，铲除她眼中不忠诚或已经成为负累的人：
-
-“我可怜在金与正掌权时反抗她，或跟她顶嘴的傻子。”
-
-但还有另一种说法： 说不定金珠爱只是个幌子，真正的接班人另有其人？
-
-美国有线新闻电视台引述匿名专家的看法称，金氏家族选择接班人的过程从不对外公开，现在也没理由改变这个做法。
-
-他们认为，金正恩可能选择其他孩子作为继承人，现在只是隐藏他们的身份，让他们在接受或教育方面有更多选择。
-
-例如，金正恩本人就在瑞士接受教育，但金珠爱曝光率太高，未必能走上相似的道路。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F33728c516edc7c66607a1d7525107ea7076dbd5e054ea68a55db5ba3232fe4eb&q=75" alt="金珠爱（左）据信排行第二，还有哥哥和妹妹。图为金正恩与金珠爱父女于2025年6月出席元山葛麻海岸旅游区竣工仪式。"></div><p align="center"><em>金珠爱（左）据信排行第二，还有哥哥和妹妹。图为金正恩与金珠爱父女于2025年6月出席元山葛麻海岸旅游区竣工仪式。</em></p>
-
-金珠爱（左）据信排行第二，还有哥哥和妹妹。图为金正恩与金珠爱父女于2025年6月出席元山葛麻海岸旅游区竣工仪式。（路透社）
-
-无论如何，现在距离朝鲜权力交接可能还有好一段时间，还有很多事情可能发生，金珠爱最终是否继位也还是个未知数。
-
-韩国国家情报院表示，将密切关注金珠爱是否出席即将召开的朝鲜执政党劳动党会议，以及她如何被介绍，包括是否获得任何正式头衔。
-
-標籤：朝鲜、金正恩、金珠爱、金与正、领导人、接班、交接
+<div align="center"><img src="https://i3.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=1200&ssl=1&quality=75" alt="Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 
 ---
@@ -2804,21 +2664,31 @@ AI潜能无限，却须驾驭得当。（商业时报）
 ---
 ### 从Tikam tikam到Happy meal：新加坡一代人有一代人的“盲盒”
 
-*2026-02-11 06:19｜陈慧婷*
+*2026-02-11 06:19*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ff9ab89fe41718df01c32abffe6d3f339ee9cb5840ee78ceeafdc9b5322ff6919&q=75" alt="新加坡一代人有一代人的“盲盒”。"></div><p align="center"><em>新加坡一代人有一代人的“盲盒”。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=1200&ssl=1&quality=75" alt="Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+新闻 从Tikam tikam到Happy meal：新加坡一代人有一代人的“盲盒”
+
+陈慧婷
+
+发布:2026年02月10日 22:19
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ff9ab89fe41718df01c32abffe6d3f339ee9cb5840ee78ceeafdc9b5322ff6919&q=75" alt="Image 14: 新加坡一代人有一代人的“盲盒”。"></div><p align="center"><em>Image 14: 新加坡一代人有一代人的“盲盒”。</em></p>
 
 新加坡一代人有一代人的“盲盒”。（GBO Singapore/KFC Singapore）
 
+盲着买、忙着抽
+
 农历新年的脚步将近，商家也打铁趁热推出各式新春限定盲盒，从财神庙到快餐店，花样百出。 两周前，红蚂蚁发起了一项投票，问蚁粉们会不会入手新年盲盒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd3ee0afcd007d3e5334f3997748c39a7ad1e5d33294c86ea436e3487b61478c5&q=75" alt="这个盲盒和目前市面上深受欢迎的玩具盲盒一样，里面就只有一个可爱的摆件，它既不是容器，也没有装载或附带任何新年食品，老实说不容易与农历新年扯上关系。"></div><p align="center"><em>这个盲盒和目前市面上深受欢迎的玩具盲盒一样，里面就只有一个可爱的摆件，它既不是容器，也没有装载或附带任何新年食品，老实说不容易与农历新年扯上关系。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd3ee0afcd007d3e5334f3997748c39a7ad1e5d33294c86ea436e3487b61478c5&q=75" alt="Image 15: 这个盲盒和目前市面上深受欢迎的玩具盲盒一样，里面就只有一个可爱的摆件，它既不是容器，也没有装载或附带任何新年食品，老实说不容易与农历新年扯上关系。"></div><p align="center"><em>Image 15: 这个盲盒和目前市面上深受欢迎的玩具盲盒一样，里面就只有一个可爱的摆件，它既不是容器，也没有装载或附带任何新年食品，老实说不容易与农历新年扯上关系。</em></p>
 
 这个盲盒和目前市面上深受欢迎的玩具盲盒一样，里面就只有一个可爱的摆件，它既不是容器，也没有装载或附带任何新年食品，老实说不容易与农历新年扯上关系。（KFC Singapore）
 
 投票结果显示，高达77%表示不会，其中35%坦言对盲盒无感。看来，大多数蚁粉都属于理智消费派。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F705d9261f023f43a7b0ba3142554cf4b087915e1fcd3ed90a107b2fb4a2083a7&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F705d9261f023f43a7b0ba3142554cf4b087915e1fcd3ed90a107b2fb4a2083a7&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 不过，先别急着下定论。其实，盲盒的套路早在几十年前就悄悄出现在新加坡人的生活里了，相信蚁粉或多或少都经历过。
 
@@ -2830,7 +2700,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 抽到“大奖”的孩子立刻成了全场焦点，走路都像带着风；抽到“谢谢惠顾”的，只能默默安慰自己：下次一定会更好运。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcd7445cf1e4b7896fb1a94b8521778941a5aab50664930a21e7ce5e900a3ed83&q=75" alt="这些tikam tikam比红蚂蚁还要老～"></div><p align="center"><em>这些tikam tikam比红蚂蚁还要老～</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcd7445cf1e4b7896fb1a94b8521778941a5aab50664930a21e7ce5e900a3ed83&q=75" alt="Image 17: 这些tikam tikam比红蚂蚁还要老～"></div><p align="center"><em>Image 17: 这些tikam tikam比红蚂蚁还要老～</em></p>
 
 这些tikam tikam比红蚂蚁还要老～（取自Heritage SG Memories 脸书群组）
 
@@ -2838,7 +2708,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 他还记得自己曾和邻居小伙伴跑到附近组屋楼下“寻宝”，选择多得不得了，可惜零用钱有限，最多只能买几张，而且还是最便宜的那种。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1e9c4cfc4239b79fa801f88e7422ac84dfaae38cbd95537941ca36e1a813c0f2&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1e9c4cfc4239b79fa801f88e7422ac84dfaae38cbd95537941ca36e1a813c0f2&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 扭蛋机进驻商场的那几年，几乎成了80、90后放学路上的“必经之地”。不少人背着书包，嘴上说着回家做功课，脚步却不自觉地往商场拐去。
 
@@ -2846,13 +2716,15 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 投下一枚硬币，握住把手轻轻一转，“啪”地一声，小圆球掉落下来——里面可能是超人、机器人，也可能是你完全不想要的角色。惊喜与失落，总在那一瞬间揭晓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F4e4b224e13f35516f30e6e1643fc61b4d63558175a49e1b17671eb54c4699c6f&q=75" alt="等待扭蛋掉落的那一刻，往往是最令人兴奋的。"></div><p align="center"><em>等待扭蛋掉落的那一刻，往往是最令人兴奋的。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F4e4b224e13f35516f30e6e1643fc61b4d63558175a49e1b17671eb54c4699c6f&q=75" alt="Image 19: 等待扭蛋掉落的那一刻，往往是最令人兴奋的。"></div><p align="center"><em>Image 19: 等待扭蛋掉落的那一刻，往往是最令人兴奋的。</em></p>
 
 等待扭蛋掉落的那一刻，往往是最令人兴奋的。（取自GBO Singapore脸书粉丝专页）
 
+时至今日，扭蛋文化的魅力依旧不减。
+
 最具代表性的官方渠道之一，是位于新加坡的万代扭蛋官方商店（Gashapon Bandai Official Shop），持续引进最新的日本原装扭蛋产品。店铺多设在人流量密集的购物中心，让玩家随时都能重温那份拆开的期待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8c890da3c89fd9a9f0108541f2452c04fc15846db16715e66d3f84a789682cf3&q=75" alt="进去转一圈，本想着试试手气，结果几十块新币转眼就没了。"></div><p align="center"><em>进去转一圈，本想着试试手气，结果几十块新币转眼就没了。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8c890da3c89fd9a9f0108541f2452c04fc15846db16715e66d3f84a789682cf3&q=75" alt="Image 20: 进去转一圈，本想着试试手气，结果几十块新币转眼就没了。"></div><p align="center"><em>Image 20: 进去转一圈，本想着试试手气，结果几十块新币转眼就没了。</em></p>
 
 进去转一圈，本想着试试手气，结果几十块新币转眼就没了。（取自thewackyduo网站）
 
@@ -2864,13 +2736,13 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 健达奇趣蛋把牛奶可可酱配脆可可球、新奇小玩具，以及拆封时的惊喜感打包在一起，一次满足孩子吃零食、玩玩具和探索未知的需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8239336b6377d00974d6596ebb9b1603b2beba42a7257bb2cd7dd0e4db3b8c02&q=75" alt="对许多孩子来说，巧克力只是配角，真正刺激的是拆开蛋壳、倒出零件，再跟说明书一步步拼装的过程。"></div><p align="center"><em>对许多孩子来说，巧克力只是配角，真正刺激的是拆开蛋壳、倒出零件，再跟说明书一步步拼装的过程。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8239336b6377d00974d6596ebb9b1603b2beba42a7257bb2cd7dd0e4db3b8c02&q=75" alt="Image 21: 对许多孩子来说，巧克力只是配角，真正刺激的是拆开蛋壳、倒出零件，再跟说明书一步步拼装的过程。"></div><p align="center"><em>Image 21: 对许多孩子来说，巧克力只是配角，真正刺激的是拆开蛋壳、倒出零件，再跟说明书一步步拼装的过程。</em></p>
 
 对许多孩子来说，巧克力只是配角，真正刺激的是拆开蛋壳、倒出零件，再跟说明书一步步拼装的过程。（维基百科）
 
 自2015年起，健达奇趣蛋还贴心推出蓝色男童版与粉色女童版。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8fba4702c9beb64eb200ab1429c45a130baa92baf9a2ef8cb69479320ee03abc&q=75" alt="蓝色版的玩具多为车子、英雄等；粉色版的玩具多为美人鱼、迪士尼公主等。"></div><p align="center"><em>蓝色版的玩具多为车子、英雄等；粉色版的玩具多为美人鱼、迪士尼公主等。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8fba4702c9beb64eb200ab1429c45a130baa92baf9a2ef8cb69479320ee03abc&q=75" alt="Image 22: 蓝色版的玩具多为车子、英雄等；粉色版的玩具多为美人鱼、迪士尼公主等。"></div><p align="center"><em>Image 22: 蓝色版的玩具多为车子、英雄等；粉色版的玩具多为美人鱼、迪士尼公主等。</em></p>
 
 蓝色版的玩具多为车子、英雄等；粉色版的玩具多为美人鱼、迪士尼公主等。（Kinder Singapore官网）
 
@@ -2878,33 +2750,31 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 2000年1月，麦当劳推出Hello Kitty玩偶，引发全城抢购。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe3e3ce259d1c720f1c6288848a996ed772c9f404d721c21f7815c7d869fcdfcc&q=75" alt="有人摸黑为了一个玩偶排队，就像抢演唱会门票，这段疯狂至今仍是许多人的集体记忆。"></div><p align="center"><em>有人摸黑为了一个玩偶排队，就像抢演唱会门票，这段疯狂至今仍是许多人的集体记忆。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe3e3ce259d1c720f1c6288848a996ed772c9f404d721c21f7815c7d869fcdfcc&q=75" alt="Image 23: 有人摸黑为了一个玩偶排队，就像抢演唱会门票，这段疯狂至今仍是许多人的集体记忆。"></div><p align="center"><em>Image 23: 有人摸黑为了一个玩偶排队，就像抢演唱会门票，这段疯狂至今仍是许多人的集体记忆。</em></p>
 
 有人摸黑为了一个玩偶排队，就像抢演唱会门票，这段疯狂至今仍是许多人的集体记忆。（国家博物馆）
 
 除了引爆抢购的太空婚嫁主题吉蒂与丹尼尔猫娃娃，还有变形汉堡包、薯条、麦香鸡玩具；怀旧风麦当劳叔叔与朋友公仔；以及2021年疫情期间，随外卖附赠的Jenga叠叠木益智游戏，让居家防疫的日子多了些乐趣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F6dee9c5ac50da400d627535f7a08a72998c0efc43c6ba23efbb8d3737cebf536&q=75" alt="麦当劳变形玩具系列是多少人吃开心餐的回忆？"></div><p align="center"><em>麦当劳变形玩具系列是多少人吃开心餐的回忆？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F6dee9c5ac50da400d627535f7a08a72998c0efc43c6ba23efbb8d3737cebf536&q=75" alt="Image 24: 麦当劳变形玩具系列是多少人吃开心餐的回忆？"></div><p align="center"><em>Image 24: 麦当劳变形玩具系列是多少人吃开心餐的回忆？</em></p>
 
 麦当劳变形玩具系列是多少人吃开心餐的回忆？（林方伟摄）
 
 或许，一代人有一代人的“盲盒”，但那份对未知的好奇，却从未改变过。
 
-標籤：盲盒、新年、童年
+盲盒 新年 童年
+
+想分享你的文章？
 
 
 ---
 ### 温故而知新　尚穆根此次访问中国也去了陕西延安“学习”
 
-*2026-02-10 14:00｜张丽苹*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcb0a38acc24f6d3c405db011c0aadba4994778efc38e7236cfd171e522ceeb9b&q=75" alt="新加坡国家安全统筹部长兼内政部长尚穆根（右一）1月31日至2月3日正式访问中国期间，参观了多处对中国近现代发展意义重大的地方，包括图中的延安革命纪念馆。"></div><p align="center"><em>新加坡国家安全统筹部长兼内政部长尚穆根（右一）1月31日至2月3日正式访问中国期间，参观了多处对中国近现代发展意义重大的地方，包括图中的延安革命纪念馆。</em></p>
-
-新加坡国家安全统筹部长兼内政部长尚穆根（右一）1月31日至2月3日正式访问中国期间，参观了多处对中国近现代发展意义重大的地方，包括图中的延安革命纪念馆。（尚穆根脸书截图）
+*2026-02-10 14:00*
 
 新中两国政府层面的交流与互访频率，过去几个月有显著增加。
 
-黄循财总理在新一届新加坡政府上任后， 去年6月正式访华，与中国国家主席习近平会面 进一步巩固两国关系。在那之后，不少新加坡部长相继率团出访中国，包括副总理兼贸工部长颜金勇、国防部长陈振声、国家发展部长徐芳达等人。
+黄循财总理在新一届新加坡政府上任后，去年6月正式访华，与中国国家主席习近平会面 进一步巩固两国关系。在那之后，不少新加坡部长相继率团出访中国，包括副总理兼贸工部长颜金勇、国防部长陈振声、国家发展部长徐芳达等人。
 
 中共中央对外联络部部长刘建超去年7月带领中国共产党12人代表团访问新加坡。中国国务院总理 李强则在去年10月来新正式访问两天，庆祝新中建交35周年 。那是李强首次以总理身份访问新加坡，也是中国总理七年来首次访新。
 
@@ -2916,21 +2786,23 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 他此次去了陕西省延安市，参观中国近代发展史上具有重要意义的几个地点：
 
+* 延川县梁家河村
+
+* 延安革命纪念馆
+
+* 杨家岭革命旧址
+
 尚穆根写道，延安市延川县梁家河村是中共总书记、中国国家主席习近平在1969年至1975年间，作为知识青年上山下乡、参与劳动，之后担任党支部书记的地方。
 
 红军长征后，延安在1935年至1948年间成为中国共产党的总部，时常被誉为“中共革命的摇篮”，也是中共组织基础发展和许多治国理念孕育的地方。
 
 尚穆根还说，他在北京期间也参观了2021年为庆祝中共建党百年开设的中国共产党历史展览馆，以及中国人民抗日战争纪念馆。
 
-“后者以沉痛的史实提醒我们：第二次世界大战期间，亚洲各国人民付出了极其巨大的牺牲——包括新加坡在内。每年二月，新加坡都会举行全面防卫日纪念活动，以铭记本国在日据时期的苦难历史。”
-
 这组照片中最吸引眼球的，是尚穆根在“杨家岭毛泽东旧居”前的个人照。他身上的外套款式与颜色有没有让你联想到什么？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ff7e026d47c8b7e8103628243b288613be9b32236387970d0045784548b09d58d&q=75" alt="尚穆根的这件外套很“吸睛”。"></div><p align="center"><em>尚穆根的这件外套很“吸睛”。</em></p>
 
 尚穆根的这件外套很“吸睛”。（尚穆根脸书）
 
-“理解历史有助我们思虑更周全地与伙伴互动，并提醒人们和平绝非理所当然。”
+尚穆根贴文中最关键的信息是最后那句：
 
 新加坡人口虽有74%是华族，但新加坡华人的文化历史与成长环境皆与中国不同，必得作出一番努力，尤其是对非华族的新加坡人而言。知己知彼，方能开展有意义有深度高质量的互通往来。
 
@@ -2938,13 +2810,9 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 新加坡建国总理李光耀在1976年5月10日至23日首次访问中国时，不但会见了高龄83岁的中国领袖毛泽东，也参观了延安毛泽东枣园旧居。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F72a67a8a1ac31d5c99a3560c3d84d1ef3d74b157b4ddeed1b243c6f85d3ef372&q=75" alt="1976年5月，建国总理李光耀（右二）首次访问中国时与毛泽东会面。右一是外交部长拉惹勒南。"></div><p align="center"><em>1976年5月，建国总理李光耀（右二）首次访问中国时与毛泽东会面。右一是外交部长拉惹勒南。</em></p>
-
 1976年5月，建国总理李光耀（右二）首次访问中国时与毛泽东会面。右一是外交部长拉惹勒南。（联合早报）
 
 2019年4月，时任副总理兼国家安全统筹部长的张志贤访问中国时，也走访了陕西延安梁家河村并参观了当地的村史馆。当时随行的还有时任贸工部长陈振声等人。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ff735628712d9a5a24f0b3324a9ccce91931097219f976c67d6e130c6f0893ce3&q=75" alt="2019年4月，时任副总理兼国家安全统筹部长的张志贤（右一）、贸工部长陈振声（右四）等新加坡政治职务担任者，在延安梁家河村参观中共总书记习近平1969年到1975下乡期间住过的一个窑洞，一名女村民（右二）向张志贤介绍洞里的设施和生活情况。"></div><p align="center"><em>2019年4月，时任副总理兼国家安全统筹部长的张志贤（右一）、贸工部长陈振声（右四）等新加坡政治职务担任者，在延安梁家河村参观中共总书记习近平1969年到1975下乡期间住过的一个窑洞，一名女村民（右二）向张志贤介绍洞里的设施和生活情况。</em></p>
 
 2019年4月，时任副总理兼国家安全统筹部长的张志贤（右一）、贸工部长陈振声（右四）等新加坡政治职务担任者，在延安梁家河村参观中共总书记习近平1969年到1975下乡期间住过的一个窑洞，一名女村民（右二）向张志贤介绍洞里的设施和生活情况。（联合早报）
 
@@ -2952,15 +2820,13 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 这是行动党代表团时隔50年再次到访延安。普杰立医生则是第二次到访延安，第一次是在2019年陪同张志贤出访。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F295a3982276e61823b280d0f7da88695a2364cbac70f6c6ae8e0d7dabff4b6be&q=75" alt="普杰立医生（左六），带领部分人民行动党中委及成员，在零度以下的气温参观延安梁家河村知青旧居。"></div><p align="center"><em>普杰立医生（左六），带领部分人民行动党中委及成员，在零度以下的气温参观延安梁家河村知青旧居。</em></p>
-
 普杰立医生（左六），带领部分人民行动党中委及成员，在零度以下的气温参观延安梁家河村知青旧居。（沈颖脸书）
 
 据《陕西日报》报道，普杰立一行人在窑洞聆听了老一辈中国共产党人在延安自力更生、艰苦奋斗的故事，随后还参观了枣园革命旧址和杨家岭。
 
-“中国共产党人深谙先辈们的奋斗征程，明晰中国共产党人精神谱系的形成脉络。这些不仅指导着他们当下的工作，也为未来提供了指引。我们作为执政党，也需要思考和借鉴如何从历史中汲取力量。同时，我们还希望加强和中国共产党在干部培训和理论研讨等方面的交流合作。”
+普杰立当时赞叹：
 
-“在新加坡就听说延安在中国共产党建设和发展中的重要地位。这次我来到延安，实地了解了中国共产党早期奋斗的历史。这样的活动对增进两党理解互信有积极作用。”
+沈颖则告诉《陕西日报》：
 
 《联合早报》也访问了在场的“老”议员陈佩玲，以及“新”议员符策翔和吕思憓。
 
@@ -2972,7 +2838,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 新中两国关系如何，看的不是说了些什么，而是双方愿意为对方做什么，会主动去了解对方什么。你不懂我时，我就更要懂你，这样关系才能稳扎稳打、长长久久、与时俱进。
 
-標籤：新加坡、新中关系、尚穆根、中国共产党、习近平
+新加坡 新中关系 尚穆根 中国共产党 习近平
 
 
 ---
@@ -3136,11 +3002,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 ---
 ### 不是“真急了”就是“玩完了”　把新加坡说得如此不堪的视频你看过几个？
 
-*2026-02-07 04:03｜许耀泉*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F965645372add7724ccc77f73fc6030ea0ef124232e3e765d68944c9987b9992c&q=75" alt="这种虚假视频，只能以“不知所谓”形容。"></div><p align="center"><em>这种虚假视频，只能以“不知所谓”形容。</em></p>
-
-这种虚假视频，只能以“不知所谓”形容。（新明日报）
+*2026-02-07 04:03*
 
 农历新年即将来临，我们很快又会听到“恭喜发财”、“财源广进”、“一本万利”这些贺词。
 
@@ -3150,9 +3012,17 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 1. 用AI编写一套视频文案，文案必须有以下元素：
 
-一些“惊人”的数据，来源不重要，甚至不需要
+* 以危机感开头，最好是骇人听闻那种
+
+* 一些“惊人”的数据，来源不重要，甚至不需要
+
+* 各种含沙射影的比喻
+
+* 结尾再来个警告，气焰要嚣张些，别太温和
 
 2. 利用文字转语音和自动配图功能，生成视频
+
+3. 在串流平台上开设频道，上载视频
 
 4. 前三步重复N次，频道累积足够关注度之后，再把它卖掉。兴、旺、发啊！
 
@@ -3160,13 +3030,9 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 而且，就算你想多投入一点资源，花钱订购更高级的AI工具，也可以轻易把每条视频的成本控制在几块钱的区间。
 
-不过，你是不是已经隐约觉得，第一步提到的视频架构很熟悉？
-
 没错，因为这一类视频还真不少。有的言之凿凿地说“新加坡走向没落”、“富豪大量撤离”，不然就是新加坡还是新加坡的某位领导“急了”、“慌了”，能在这些形容词前面加个“真的”就更加分。
 
 近几个月来更常见的，是一些以“逼宫”、“下台”为主题的耸动视频，声称我国政坛风起云涌，黄循财总理被人“拉下台”或“架空”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd8d37ee5af34641dcd533ca9e05a3e6801e8467a00b49eeb9c71f6d6dae9f50d&q=75" alt="这个视频的封面，可信度近乎于零，“可笑度”倒是满分。"></div><p align="center"><em>这个视频的封面，可信度近乎于零，“可笑度”倒是满分。</em></p>
 
 这个视频的封面，可信度近乎于零，“可笑度”倒是满分。（截图）
 
@@ -3178,51 +3044,47 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 况且，这些视频的话题客观来说虽然显得离谱，却符合一些人的政治取向，令他们更愿意观看，并且转发。
 
-结果三人成虎，再荒唐的说法，看多了也难保不会信以为真。
-
 蚁粉接下来的两道问题可能是： 这些视频是谁制作的，为什么要制作这一类视频？
 
 蹭流量赚钱当然是个原因。以YouTube为例，频道只需在过去12个月内达到1000名订户，或其有效视频累积4000小时的观看时间，便能赚取收益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F84f9ed78ed838c15f934941532489b0540c635856aea9c0f8032926d212cf1ea&q=75" alt="YouTube用户的视频一旦累积一定的观看量，便能赚取收益。"></div><p align="center"><em>YouTube用户的视频一旦累积一定的观看量，便能赚取收益。</em></p>
 
 YouTube用户的视频一旦累积一定的观看量，便能赚取收益。（截图）
 
 其他原因可能不那么明显，但一旦发现这类耸动视频，不妨留意一下近期的新闻报道。
 
-例如， 是不是有人说了什么容易被他人曲解的话？还是哪个新港口、机场开张了？
+例如，_ 是不是有人说了什么容易被他人曲解的话？还是哪个新港口、机场开张了？ _
 
 但必须说明的是，即使这些视频以某种语言制作，或是看似源自某个国家，实际上都不重要，因为这些视频既然是AI的产物，只要使用全球主要语言的任何一个，大概率是难不倒AI的。
 
 即使人在西伯利亚，只要能使用AI工具，要制作英语、华语、法语、阿拉伯语的视频应该都不是问题。
 
+既然如此，要如何不让自己上当？
+
 新加坡国立大学计算机学院计算机科学系邓锦浩教授接受《联合早报》访问时提出了一个相当有趣的方案： “以毒攻毒”，用AI检测视频的真伪。
 
-抓取关键镜头：如果画面跟主题对不上，人工智能痕迹明显、逻辑不合理，先别急着相信。
+《联合早报》也建议：
 
-对照前后讲话内容：找原版完整视频，查看内容是否被断章取义。很多时候，画面虽然是真的，但原画面说的跟视频内容可能风马牛不相及。
+1. 抓取关键镜头：如果画面跟主题对不上，人工智能痕迹明显、逻辑不合理，先别急着相信。
 
-回到权威来源：检视是否有官方声明、主流媒体报道等。如果缺乏权威佐证的内容，别急着点赞或转发。
+2. 对照前后讲话内容：找原版完整视频，查看内容是否被断章取义。很多时候，画面虽然是真的，但原画面说的跟视频内容可能风马牛不相及。
+
+3. 回到权威来源：检视是否有官方声明、主流媒体报道等。如果缺乏权威佐证的内容，别急着点赞或转发。
 
 谣言止于智者，红蚂蚁更相信，大家的智慧不会被这些低成本的AI制作蒙蔽，成为别人发财或达到其他目的的工具。
 
-標籤：AI、假视频、黄循财、新加坡
+AI 假视频 黄循财 新加坡
 
 
 ---
 ### 马国考虑不养猪　对曾闹“鸡荒”“蛋荒”的新加坡有何影响？
 
-*2026-02-05 11:18｜陈慧婷*
-
-新鲜、冷藏或冷冻猪肉，都是好猪肉？ 点击阅读全文。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fdfc3c359ae8962d7c3caa920506916f5d098bff7eb93f915f13764e2bfc79e39&q=75" alt="从东马运来的活猪一经屠宰，必须马上加工处理，然后送往超市门市。"></div><p align="center"><em>从东马运来的活猪一经屠宰，必须马上加工处理，然后送往超市门市。</em></p>
-
-从东马运来的活猪一经屠宰，必须马上加工处理，然后送往超市门市。（联合早报）
+*2026-02-05 11:18*
 
 农历新年将至，华人家庭的餐桌上，自然少不了几道猪肉料理。
 
 为应付春节需求高峰，本地唯一进口活猪、提供马来西亚鲜猪肉的平价超市集团，今年从马国的进口量将比往常多约两成，好让大家买得上鲜猪肉，不必担心年夜饭“缺猪”。
+
+平价超市总裁吴惠龙告诉《联合早报》：
 
 “过去两三年的农历新年期间，猪肉需求都持续增加。其中鲜猪肉仍是本地人的偏好，而马国鲜猪肉最受顾客欢迎。”
 
@@ -3242,8 +3104,6 @@ YouTube用户的视频一旦累积一定的观看量，便能赚取收益。（�
 
 从鸡肉到鸡蛋短缺，追根究底，原因相似：饲料成本高涨、价格管制压缩利润、津贴跟不上成本，农户减产，市场随之吃紧，最终限制出口。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F423c7c39f970cad4f0da15a82de04b5306f89485626f57e60833baa190291ca2&q=75" alt="2022年，马国一度闹“鸡荒”及“蛋荒”。"></div><p align="center"><em>2022年，马国一度闹“鸡荒”及“蛋荒”。</em></p>
-
 2022年，马国一度闹“鸡荒”及“蛋荒”。（联合早报）
 
 但事后回看，当年闹“鸡荒”与“蛋荒”，大家真正紧张的，并非本地的鸡肉总量，而是消费者偏好的“新鲜度”会不会锐减。
@@ -3258,13 +3118,13 @@ YouTube用户的视频一旦累积一定的观看量，便能赚取收益。（�
 
 虽然新加坡猪肉100%依赖进口，但来源结构相当多元：
 
+● 活猪 主要来自马来西亚砂拉越
+
 ● 冷藏猪肉 来自澳大利亚、加拿大和马来西亚
 
 ● 冷冻猪肉 则来自巴西、西班牙、美国、加拿大、中国等
 
 除了以上供应来源，新加坡从2025年11月起开始进口韩国济州岛的冷藏及冷冻猪肉；食品局今年1月29日还批准了中国湖南三家企业向本地出口冰鲜猪肉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1f3f6505b0ace9a2b9eadd1e7aea30288c2c740a5352ba456f75c0a4b244c99e&q=75" alt="食品局批准中国三家企业冰鲜猪肉进口到本地市场。"></div><p align="center"><em>食品局批准中国三家企业冰鲜猪肉进口到本地市场。</em></p>
 
 食品局批准中国三家企业冰鲜猪肉进口到本地市场。（联合早报）
 
@@ -3274,25 +3134,23 @@ YouTube用户的视频一旦累积一定的观看量，便能赚取收益。（�
 
 这意味着，即便马国活猪供应可能受到影响，新加坡还不至于落入“无鲜猪可吃”的窘境，更多的调整是反映在价格与消费习惯上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ff750d1ef858b33e513d5d530f86c87a427a35ae64a4106acd7bf066d99e1b210&q=75" alt="2023年4月，印尼布兰岛活猪因为查出非洲猪瘟病毒，被全面禁止出口。"></div><p align="center"><em>2023年4月，印尼布兰岛活猪因为查出非洲猪瘟病毒，被全面禁止出口。</em></p>
-
 2023年4月，印尼布兰岛活猪因为查出非洲猪瘟病毒，被全面禁止出口。（联合早报）
 
 平价集团旗下子公司OJJ食品供应每周都会从东马进口3000头六个月大的活猪。其中约四成通过平价超市出售，剩余六成供应给湿巴刹、餐馆、酒店等其他业者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8987e153be43f20ac30a135a8f17af011cf502f60d9a7df8d06a12aa37172a2d&q=75" alt="平价超市是我国目前唯一进口活猪、也是本地唯一提供马来西亚鲜猪肉的超市，在全岛163家门市中，有53家设有猪肉档。"></div><p align="center"><em>平价超市是我国目前唯一进口活猪、也是本地唯一提供马来西亚鲜猪肉的超市，在全岛163家门市中，有53家设有猪肉档。</em></p>
-
-平价超市是我国目前唯一进口活猪、也是本地唯一提供马来西亚鲜猪肉的超市，在全岛163家门市中，有53家设有猪肉档。 （联合早报）
+平价超市是我国目前唯一进口活猪、也是本地唯一提供马来西亚鲜猪肉的超市，在全岛163家门市中，有53家设有猪肉档。（联合早报）
 
 当年闹“鸡荒”和“蛋荒”时，新加坡也面对同样的问题。
 
 根据新加坡统计局数据，2022年三月到四月的鲜鸡平均价，从约每公斤6.60新元涨到7.21新元，鸡翅也从每公斤8.75新元涨到9.45新元，很多鸡饭店和摊贩都无奈调高售价或转向冷冻鸡，成本压力明显上升。
 
+“蛋荒”亦如此。
+
 鸡蛋价格在2022年11月飙升至每10颗约3.25新元，较去年同期上涨约26%，创十多年来新高。
 
 若马国日后真的不出口活猪了，蚁粉会担心猪肉变贵，还是觉得影响不大呢？
 
-標籤：猪肉、鸡肉、鸡蛋、进口
+猪肉 鸡肉 鸡蛋 进口
 
 
 ---
@@ -3452,11 +3310,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 ---
 ### 陈之财不满五天刑罚提出上诉　合理维权还是“走个过场”？
 
-*2026-02-03 11:08｜陈慧婷*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F9c5324c188a6a79daf1563ac76d5810bcab3f1d183bb0066d5feb59657028aab&q=75" alt="陈之财2月2日针对刑罚提出上诉。"></div><p align="center"><em>陈之财2月2日针对刑罚提出上诉。</em></p>
-
-陈之财2月2日针对刑罚提出上诉。（mothership）
+*2026-02-03 11:08*
 
 前新加坡艺人陈之财因疏忽驾驶，导致一名21岁电单车骑士重伤，1月29日当庭认罪后被判坐牢五天，并吊销各级驾照五年。他当时通过律师以需处理工作及农历新年将至为由，获准延至3月9日才开始服刑。
 
@@ -3464,11 +3318,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 不少网民被“入狱五天也要上诉”的这波操作惊呆了，难道是觉得五天太短？他就不怕上诉后，刑罚有可能会被加重？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe8d93b0fd4792c9ae27756179c3d7ff08f1803b0e431bb8d4b4586461cfd9649&q=75"></div>
-
 有网民说：“起初挺敬佩他敢作敢当，且明显为自己的行为感到懊悔。现在，我只能说，演员始终是个演员。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7a1e57ceb3124eea9ea27590d82c7b39506d42bf53168bfd15255159274509de&q=75"></div>
 
 这起事件之所以引发热议，关键在于陈之财在判刑当天的表现—— 眼眶泛红、低头致歉，还一再强调尊重司法程序 。
 
@@ -3479,10 +3329,6 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 在不少人眼中，这等于是在向公众释放一个讯号： 他已经完全认错，也愿意承担任何后果。
 
 既然判刑时觉得刑罚不合理，为何还要表现得那么服从、那么懊悔？这不是自相矛盾吗？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fffb861b12d0a21a08a33adaf7d9514b91fb7d6808c168e35db617788c2f04e91&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F2551a27006b3da5209cf6e196fc015e5f53f8de8c4c1a28e7278cd58000a0a5e&q=75"></div>
 
 其实，从法律角度来看，认罪和上诉并没有冲突。
 
@@ -3502,6 +3348,10 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 根据 新加坡法庭官网 ， 被告在认罪后不能对定罪本身提出上诉，但可以针对刑罚提出异议。 如果上诉人认为刑罚“过于严厉”或与案件情节不符，可交由上级法院重新审理。
 
+也就是说，陈之财完全有权利提出上诉。
+
+但法律说得通，不代表公众一定买账。
+
 公众真正难以理解的是：上诉是因为担心留下案底，还是拉不下面子？又或者，只是不甘心真的要去坐牢？
 
 就案底而言，现实可能没有想象中严重，毕竟63岁的陈之财并非朝九晚五的上班族，而是以自由接案为主的公众人物。
@@ -3510,25 +3360,37 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 新加坡艺人李铭顺在2007年因鲁莽驾驶被判坐牢四个月，刑期更重。但他还是乖乖服刑了，也没有因此被演艺圈“判死刑”，后来照样拍戏、拿奖，甚至当上视帝，夺下金钟奖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd4c898fbaa3681e3ed322a93849d7639352ca74f273a04af580a0315a8637993&q=75" alt="2024年，李铭顺获得第59届金钟奖迷你剧集 / 电视电影男主角奖。"></div><p align="center"><em>2024年，李铭顺获得第59届金钟奖迷你剧集 / 电视电影男主角奖。</em></p>
-
 2024年，李铭顺获得第59届金钟奖迷你剧集 / 电视电影男主角奖。（取自金钟奖IG）
 
 随着上诉程序的启动，陈之财目前获准以1万新元保释在外，暂时无需入狱服刑。
 
+最终上诉结果如何，仍有待法院裁定。
+
 可以肯定的是，这场风波对陈之财而言，其背后的代价，不只是五天监禁或吊销驾照，还包括公众信任度的流失、演艺生涯潜在机会的消失，这才是公众人物在犯错后，无可避免必须承担的“隐形重罚”。
 
-標籤：上诉、名人
+上诉 名人
 
 
 ---
 ### “钞能力”变弱物价也相近？　新加坡人不再热衷去新山办年货
 
-*2026-02-02 11:33｜陈慧婷*
+*2026-02-02 11:33*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1797efd964796adaae156168de555013fd369c8dd6d7258747cc16755dc3f901&q=75" alt="柔佛再也年货城向来是新山人潮最旺的地点。"></div><p align="center"><em>柔佛再也年货城向来是新山人潮最旺的地点。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=1200&ssl=1&quality=75" alt="Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+新闻 “钞能力”变弱物价也相近？ 新加坡人不再热衷去新山办年货
+
+陈慧婷
+
+发布:2026年02月02日 19:33
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1797efd964796adaae156168de555013fd369c8dd6d7258747cc16755dc3f901&q=75" alt="Image 14: 柔佛再也年货城向来是新山人潮最旺的地点。"></div><p align="center"><em>Image 14: 柔佛再也年货城向来是新山人潮最旺的地点。</em></p>
 
 柔佛再也年货城向来是新山人潮最旺的地点。（视频截图）
+
+感受年味就好
+
+再过两个星期就过年了。
 
 往年这个时候，不少新加坡人都会越堤到柔佛新山办年货，图的是选择多、价格低，一趟下来能省下不少钱，非常划算。不过今年，情况似乎有点不一样。
 
@@ -3536,7 +3398,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 据本地媒体报道，新山东园食品厂（Tong Garden）一开门营业，一小时内便迎来约20辆旅游巴士，载的几乎都是新加坡人，但具体买多少就不得而知。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F38a5b983d59b33fbc2755923d785dfd99a2ed4f346203d67aae63c6c23693648&q=75" alt="有旅行社组团带新加坡人去新山办年货。"></div><p align="center"><em>有旅行社组团带新加坡人去新山办年货。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F38a5b983d59b33fbc2755923d785dfd99a2ed4f346203d67aae63c6c23693648&q=75" alt="Image 15: 有旅行社组团带新加坡人去新山办年货。"></div><p align="center"><em>Image 15: 有旅行社组团带新加坡人去新山办年货。</em></p>
 
 有旅行社组团带新加坡人去新山办年货。（8视界新闻网）
 
@@ -3548,23 +3410,29 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 其中，柔佛再也年货城向来是人潮最旺的地点，今年共有85个摊位，比去年的60个明显增加，规模历来最大。现场售卖年饼、糖果、烟花、年饰、芦柑、肉干、灯笼等，应有尽有。
 
+Loading embed...
+
 1月23日开跑当天，人潮不少，看起来相当热闹。但真正掏钱买的人多吗？
 
 一名新加坡消费者接受《8视界新闻网》采访时说，部分商品价格已逼近新加坡水平。
 
 “你从新加坡来这里要日晒雨淋、等通关，如果只是买一点点，我觉得不值得走一趟。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F580a3fadbc3ede1428294c8f4c1c7d19b035720af93fde828c37dabfd08bc74c&q=75"></div>
+也有新加坡网友在脸书吐槽：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1b7100b4a8c3f833272b325818de3d72785aaf197d368f454ad54d553d0b83b1&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F580a3fadbc3ede1428294c8f4c1c7d19b035720af93fde828c37dabfd08bc74c&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1b7100b4a8c3f833272b325818de3d72785aaf197d368f454ad54d553d0b83b1&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
 （温馨提醒： 在马国购买肉干，目前严禁带回新加坡 ）
 
 红蚂蚁上周末也逛了一下新加坡人常去的新山城中坊（City Square）。现场的年货摊位不少，人流不算冷清，但不少人只是“看看就走”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5a04bb6cd4b197b9f34839953967f14f45de4de494de4fc39ea4d6c92487786f&q=75" alt="新山城中坊现场的年货摊位不少，人流不算冷清。"></div><p align="center"><em>新山城中坊现场的年货摊位不少，人流不算冷清。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5a04bb6cd4b197b9f34839953967f14f45de4de494de4fc39ea4d6c92487786f&q=75" alt="Image 18: 新山城中坊现场的年货摊位不少，人流不算冷清。"></div><p align="center"><em>Image 18: 新山城中坊现场的年货摊位不少，人流不算冷清。</em></p>
 
 新山城中坊现场的年货摊位不少，人流不算冷清。（红蚂蚁摄）
+
+一名年饼推销员坦言：
 
 “看的人多，试吃的也多，但真正买的没有很多，可能要接近新年前几天才生意才比较好。”
 
@@ -3574,9 +3442,13 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 对那些年货买得不多的人来说，直接就能在组屋楼下搞定，去逛年货市场纯粹就只是感受过年氛围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fdd0c3a627441442cf8da81e030220328d78331337aedfbd3bc0e1b37c891e7cb&q=75"></div>
+难怪有网民在脸书留言：
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fdd0c3a627441442cf8da81e030220328d78331337aedfbd3bc0e1b37c891e7cb&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 又或许，现代过年的方式不同了，年轻人已不再像老一辈那般大肆张罗，一些人甚至已经很久没有“大阵仗”办年货了，所以整体来说买气不高？
+
+有蚁粉就办年货一事向红蚂蚁反馈说：
 
 “平时什么都买得到，过年反而想简单一点。”
 
@@ -3588,7 +3460,9 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 蚁粉呢？今年开始办年货了吗？又会选择在哪里办年货呢？
 
-標籤：新年、年货、马币
+新年 年货 马币
+
+想分享你的文章？
 
 
 ---
@@ -3730,19 +3604,13 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 ---
 ### 实践经验与技能越来越吃香　理工学院终于甩开“二等”标签？
 
-*2026-01-28 10:36｜陈慧婷*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3b61c064a93fb065f896fe813413722bb2327aac8b7f578ded871690ceaf593b&q=75" alt="数据显示，90%毕业生去年毕业后或完成全职国民服役后半年内找到工作，比2024年的90.4%略减。2023年的比率为95.8%。"></div><p align="center"><em>数据显示，90%毕业生去年毕业后或完成全职国民服役后半年内找到工作，比2024年的90.4%略减。2023年的比率为95.8%。</em></p>
-
-数据显示，90%毕业生去年毕业后或完成全职国民服役后半年内找到工作，比2024年的90.4%略减。2023年的比率为95.8%。 （联合早报）
+*2026-01-28 10:36*
 
 十几年前，多数新加坡人会将理工学院视为“进不了初院的学生才去的地方”，但这种看法近几年已逐渐改变。
 
 2025年理工学院毕业生就业调查显示，毕业生起薪中位数已经升到3000新元，比前一年高了100元。人文与社会科学系的起薪中位数达3200元，排在所有科系前列。人文与社会科学系包括社会工作、学前教育、心理学、体育管理等方向。
 
 去年起薪第二高的是卫生科学系，月薪中位数为3011元；其次为信息与数码科技系、建筑系，以及工程系，皆为3000元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcfbc08df467d4584ec622f9bdfced72b75e6c79a8bd6e6c7bb74dbe22d4ab128&q=75" alt="2025年理工学院毕业生就业调查显示，多数科系毕业生起薪都有所增加。"></div><p align="center"><em>2025年理工学院毕业生就业调查显示，多数科系毕业生起薪都有所增加。</em></p>
 
 2025年理工学院毕业生就业调查显示，多数科系毕业生起薪都有所增加。 （联合早报）
 
@@ -3756,15 +3624,11 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 人工智能科技日益成熟，陈志强推测这也促使一些雇主更倾向聘请理工院毕业生。
 
-“一些雇主或许认为，对比大学毕业生，聘请理工院毕业生来给人工智能发指令，或许更为廉宜。”
-
 与此同时，AI的发展也让技术型岗位的价值重新被认识。
 
 英伟达首席执行官黄仁勋在瑞士达沃斯世界经济论坛上指出，水管工、电工和建筑工人未来有望能拿到“六位数薪资”。
 
 人工智能云端服务供应商CoreWeave的首席执行官因特拉托同样提到，在AI热潮下，实体建设的属性将提高对水管工、电工和木工的需求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fab09fc7c2e74e08d00353b0b08b154026c784fc502270c07078944de24472f3a&q=75" alt="黄仁勋等AI相关企业家认为，掌握熟练技能的水电工将是未来颇有“钱途”的工作。"></div><p align="center"><em>黄仁勋等AI相关企业家认为，掌握熟练技能的水电工将是未来颇有“钱途”的工作。</em></p>
 
 黄仁勋等AI相关企业家认为，掌握熟练技能的水电工将是未来颇有“钱途”的工作。（联合早报）
 
@@ -3786,57 +3650,47 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 人工智能教育协会会长蔡志礼博士，在《 狮城有约》的访谈中，针对中学生的升学路指出：
 
-文凭是入职门槛，但面对技术问题时，真正关键的是技能和实战能力。工艺教育学院和理工学院课程越来越多样化，从旅店管理、生物科技到商务都有，师资水平提升，部分老师拥有博士学位。毕业生就业率和起薪中位数都接近2700元，颠覆了过去“蓝领工人”的刻板印象。
-
 理工学院通过实习、项目实践和丰富的课外活动，让学生在学习阶段就接触真实职场情境，边学边做；相比之下，初级学院更侧重扎实的学术基础和跨学科训练，为科研或升读大学打下理论根基。
 
 两条路径各有侧重，关键在于学生是否清楚自己的兴趣与长期职业规划。不过，随着就业市场对实务能力的重视，越来越多家长和学生开始接受提早学习技能、累积实践经验的价值。
 
 理工学院也因此不再是“退求其次”的选择，而是一条被更认真考虑、也愈发被看好的发展道路。
 
-標籤：理工学院、毕业、就业率、升学
+理工学院 毕业 就业率 升学
 
 
 ---
 ### 新加坡扩大承认海外医学院　本地医生究竟有多缺？
 
-*2026-01-27 15:09｜李国豪*
-
-必须为人口老龄化未雨绸缪 点击阅读全文。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd5ccf6fd391141b21cc707f11f3ba346d2edabd67205e470d555873b24b8f934&q=75" alt="随着我国人口持续老龄化，医疗需求预计将不断提高。"></div><p align="center"><em>随着我国人口持续老龄化，医疗需求预计将不断提高。</em></p>
-
-随着我国人口持续老龄化，医疗需求预计将不断提高。（联合早报）
+*2026-01-27 15:09*
 
 新加坡卫生部及医药理事会今天（27日）宣布，我国将从2月起，扩大承认位于澳大利亚、印度及马来西亚等地的8所海外医学院。
 
 届时，受承认的海外医学院将增至120所，毕业自相关医学院的学生获准在本地行医。
 
-澳大利亚阿德莱德卫生学院（Adelaide University, College of Health）
+八所新入列的海外医学院包括：
 
-印度马尼帕尔高等教育学院附属卡斯图巴医学院（Manipal Academy of Higher Education, Kasturba Medical College）
+* 澳大利亚阿德莱德卫生学院（Adelaide University, College of Health）
 
-爱尔兰戈尔韦大学医学院（ University of Galway, School of Medicine）
+* 印度马尼帕尔高等教育学院附属卡斯图巴医学院（Manipal Academy of Higher Education, Kasturba Medical College）
 
-马来西亚理科大学医药科学学院（Universiti Sains Malaysia, School of Medical Sciences）
+* 爱尔兰戈尔韦大学医学院（ University of Galway, School of Medicine）
 
-巴基斯坦阿迦汗大学医学院（The Aga Khan University Medical College）
+* 马来西亚理科大学医药科学学院（Universiti Sains Malaysia, School of Medical Sciences）
 
-英国伦敦大学城市圣乔治健康与医药科学学院（City St George’s, University of London, School of Health & Medical Sciences）
+* 巴基斯坦阿迦汗大学医学院（The Aga Khan University Medical College）
 
-英国埃克塞特大学健康与生命科学学院（University of Exeter, Faculty of Health and Life Science）
+* 中国清华大学医学院
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7affa6edd9aef072b0752a1ffaecec73142fdd7b7994e5be5ca8df8be96aba6f&q=75" alt="马国理科大学是当地第三所受新加坡医理会承认的海外医学院。"></div><p align="center"><em>马国理科大学是当地第三所受新加坡医理会承认的海外医学院。</em></p>
+* 英国伦敦大学城市圣乔治健康与医药科学学院（City St George’s, University of London, School of Health & Medical Sciences）
+
+* 英国埃克塞特大学健康与生命科学学院（University of Exeter, Faculty of Health and Life Science）
 
 马国理科大学是当地第三所受新加坡医理会承认的海外医学院。（互联网）
 
 随着新加坡社会迈向老龄化，年长者使用医疗服务的需求提高，本地医生数量是否仍足以应付老龄化社会带来的考验，一直是舆论关注焦点。
 
 根据卫生部数据，2024年新加坡共有1万7582名注册医生，换算成医生人口比例，是每1000人有2.9名医生。
-
-这一医生人口比例在亚洲位于前列，与同样面临老龄化情况的日本、韩国、台湾不相上下。 但和经济合作与发展组织（OECD）平均每1000人中有3.9名医生（2023年数据）相比，则相差一截，尤其显著低于德国（4.7）、澳洲（4.0）等西方发达经济体。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F865396fd3d459ef7841740183b6a21a51cb05886528d9a149f3da3a1db01fcde&q=75" alt="人口老龄化势必推高本地的医疗需求。"></div><p align="center"><em>人口老龄化势必推高本地的医疗需求。</em></p>
 
 人口老龄化势必推高本地的医疗需求。（联合早报）
 
@@ -3856,11 +3710,9 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 因此，新加坡医疗机构向外招人的努力几乎不曾停歇。
 
-去年，一则面向马来西亚医生及医学院毕业生的招聘广告，就因提供相对于马国医院优渥许多的待遇， 引起热议 ，也在马国引发医疗人才外流的讨论。
+去年，一则面向马来西亚医生及医学院毕业生的招聘广告，就因提供相对于马国医院优渥许多的待遇，引起热议，也在马国引发医疗人才外流的讨论。
 
 王乙康当时接受马国媒体专访时，还特别澄清指该起争议应是某家人力中介表现得过于积极所致。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3b8ffb4734532f1a691cfc51fa06a538713c5d9758a83dcfdedf4b3abadc3db0&q=75" alt="更多和老龄化趋势相关的医疗领域如老年医学、康复医学等尤其缺人。"></div><p align="center"><em>更多和老龄化趋势相关的医疗领域如老年医学、康复医学等尤其缺人。</em></p>
 
 更多和老龄化趋势相关的医疗领域如老年医学、康复医学等尤其缺人。（联合早报）
 
@@ -3874,6 +3726,8 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 目前，新加坡共有三所医学院——国大杨潞龄医学院、杜克－国大医学院及南大李光前医学院。
 
+这三所医学院每年可培养出550名医生。
+
 政府再度扩大受承认的海外医学院名单，或许从侧面显示出医疗需求的增加，可能已不足以仅仅依靠本土培养的医生支撑。
 
 不难想象，部分国人会担忧毕业自海外医学院的医生，是否能无缝接轨，融入本地的医疗体系。
@@ -3882,7 +3736,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 同时，质疑者也不该忘记，海外医学生毕业的医生，不尽然是外国人，受承认的海外医学院数量增加，也能确保本地有志从医的年轻人能有更多深造的选择，毕业后返乡为本地医疗体系尽一份力。
 
-標籤：新加坡、医疗体系、医生、海外、医学院、老龄化
+新加坡 医疗体系 医生 海外 医学院 老龄化
 
 
 ---
@@ -4032,13 +3886,21 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 ---
 ### 越来越多人为情绪价值买单　“反差萌”潮玩如何火出圈？
 
-*2026-01-21 11:17｜陈慧婷*
+*2026-01-21 11:17*
 
-消费的不是物品，而是情绪 点击阅读全文。
+<div align="center"><img src="https://i3.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=1200&ssl=1&quality=75" alt="Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F029d06d73b8aa9c31599886afabf65ca2f4ea37ba59fbfb448381990d2f51161&q=75" alt="最近的网红：“加班哭哭”马（左和中）和“下班开心”马（右）。"></div><p align="center"><em>最近的网红：“加班哭哭”马（左和中）和“下班开心”马（右）。</em></p>
+新闻 越来越多人为情绪价值买单 “反差萌”潮玩如何火出圈？
+
+陈慧婷
+
+发布:2026年01月21日 19:17
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F029d06d73b8aa9c31599886afabf65ca2f4ea37ba59fbfb448381990d2f51161&q=75" alt="Image 14: 最近的网红：“加班哭哭”马（左和中）和“下班开心”马（右）。"></div><p align="center"><em>Image 14: 最近的网红：“加班哭哭”马（左和中）和“下班开心”马（右）。</em></p>
 
 最近的网红：“加班哭哭”马（左和中）和“下班开心”马（右）。（VCG via Reuters Connect）
+
+消费的不是物品，而是情绪
 
 2026年是六十年一遇的丙午年，也就是传说中的“火马年”。距离农历新年不到一个月，“哭哭马”意外地“火”了起来。
 
@@ -4052,7 +3914,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 商家甚至专门为这张“哭脸”申请了专利，以防被仿冒。海外网友看到后也忍不住留言询问：“这是限量特别版吧？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F00a92252746ce7d92b5bd2fa7a8660709904b5a7592a7cb7d60928d2aae0ba97&q=75" alt="“哭哭马”一哭成名，让商家赚得盆满钵满，老板娘笑得乐呵呵，也算是“马倒成功”了。"></div><p align="center"><em>“哭哭马”一哭成名，让商家赚得盆满钵满，老板娘笑得乐呵呵，也算是“马倒成功”了。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F00a92252746ce7d92b5bd2fa7a8660709904b5a7592a7cb7d60928d2aae0ba97&q=75" alt="Image 15: “哭哭马”一哭成名，让商家赚得盆满钵满，老板娘笑得乐呵呵，也算是“马倒成功”了。"></div><p align="center"><em>Image 15: “哭哭马”一哭成名，让商家赚得盆满钵满，老板娘笑得乐呵呵，也算是“马倒成功”了。</em></p>
 
 “哭哭马”一哭成名，让商家赚得盆满钵满，老板娘笑得乐呵呵，也算是“马倒成功”了。（VCG via Reuters Connect）
 
@@ -4062,15 +3924,15 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 近几年，一些“反差萌”潮玩也频频出圈。一口假牙和水肿眼的牙齿怪兽Fuggler、翻着死鱼眼的“比奇堡居民”、不知道在烦什么的烦人鸭……
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb19f315ca7d9c0c82be9ef8851bf5ef1a5b6466898a333ba89a982d31f80dc7f&q=75" alt="看起来可怕又可爱的牙齿怪兽，充满着“恶趣味”，主打“不完美也很可爱”。"></div><p align="center"><em>看起来可怕又可爱的牙齿怪兽，充满着“恶趣味”，主打“不完美也很可爱”。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb19f315ca7d9c0c82be9ef8851bf5ef1a5b6466898a333ba89a982d31f80dc7f&q=75" alt="Image 16: 看起来可怕又可爱的牙齿怪兽，充满着“恶趣味”，主打“不完美也很可爱”。"></div><p align="center"><em>Image 16: 看起来可怕又可爱的牙齿怪兽，充满着“恶趣味”，主打“不完美也很可爱”。</em></p>
 
 看起来可怕又可爱的牙齿怪兽，充满着“恶趣味”，主打“不完美也很可爱”。（toysrus官网）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5c14ef9dee29431faed8af31475f7a8a9f6785ae99a7c38f69c7357d48444dac&q=75" alt="上班时的你像毫无动力的“躺平鱼”还是只想放空的“瘫瘫鱼”？"></div><p align="center"><em>上班时的你像毫无动力的“躺平鱼”还是只想放空的“瘫瘫鱼”？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5c14ef9dee29431faed8af31475f7a8a9f6785ae99a7c38f69c7357d48444dac&q=75" alt="Image 17: 上班时的你像毫无动力的“躺平鱼”还是只想放空的“瘫瘫鱼”？"></div><p align="center"><em>Image 17: 上班时的你像毫无动力的“躺平鱼”还是只想放空的“瘫瘫鱼”？</em></p>
 
 上班时的你像毫无动力的“躺平鱼”还是只想放空的“瘫瘫鱼”？（泡泡玛特官网）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F55132351fd528c50a3d0fb6db08ce974e29db959a36331f2b239fa72407a9886&q=75" alt="适合打工人收集的“上班好烦鸭”系列：踩点上班鸭、别再画饼鸭、一起摸鱼鸭、钱去哪了鸭……"></div><p align="center"><em>适合打工人收集的“上班好烦鸭”系列：踩点上班鸭、别再画饼鸭、一起摸鱼鸭、钱去哪了鸭……</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F55132351fd528c50a3d0fb6db08ce974e29db959a36331f2b239fa72407a9886&q=75" alt="Image 18: 适合打工人收集的“上班好烦鸭”系列：踩点上班鸭、别再画饼鸭、一起摸鱼鸭、钱去哪了鸭……"></div><p align="center"><em>Image 18: 适合打工人收集的“上班好烦鸭”系列：踩点上班鸭、别再画饼鸭、一起摸鱼鸭、钱去哪了鸭……</em></p>
 
 适合打工人收集的“上班好烦鸭”系列：踩点上班鸭、别再画饼鸭、一起摸鱼鸭、钱去哪了鸭……（互联网）
 
@@ -4090,17 +3952,15 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 写到这里，最近天天加班写稿的红蚂蚁，也忍不住想上网抢购“哭哭马”一起过年了。
 
-標籤：消费模式
+消费模式
+
+想分享你的文章？
 
 
 ---
 ### 毕丹星不再是LO之后　这组“继续前行”的照片有张熟面孔经常出现
 
-*2026-01-20 14:43｜许耀泉*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fac525a372b43333f3aace52d30941e5f939552a0bead14156125ebe38f0d030a&q=75" alt="一众蓝衣人当中，谁最吸引你的眼球？"></div><p align="center"><em>一众蓝衣人当中，谁最吸引你的眼球？</em></p>
-
-一众蓝衣人当中，谁最吸引你的眼球？（取自工人党脸书）
+*2026-01-20 14:43*
 
 毕丹星被撤除反对党领袖职务的几天后，工人党打着“继续前行（#WeContinue）”的口号，如常地走访选民、售卖党报《铁锤报》，网上的评论毫不出奇地同样继续着。
 
@@ -4110,6 +3970,8 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 另一名前工人党候选人也在脸书发文声称，工人党内部分成至少四个派系，远不止两个那么简单。
 
+更有甚者，直接抛出一个问题：
+
 提出这个疑问的博主指出，刘程强在毕丹星做伪证的审讯中，“给了毕丹星的抗辩致命的一击”，因为他供证道，2021年10月11日当天，毕丹星、林瑞莲和费沙三人咨询他对前盛港集选区议员辣玉莎在国会上撒谎的看法时，林瑞莲仍在设想，警察局那么多，政府未必能够揭穿辣玉莎的谎言，而且刘程强的供证也未曾被林瑞莲、毕丹星或其辩护律师质疑过。
 
 然而，以上说法纯属讨论，带大家看工人党脸书上最近贴出的几张照片，可能还更耐人寻味。
@@ -4118,19 +3980,11 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 其中不乏工人党议员和一两位上届大选候选人的照片，但眼尖的蚁粉可能已经留意到一个熟悉的身影，在多张照片中出现，例如：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fc0bf7d933c1ebd71801963ca757a6041a20a32ca288e0aae2b325b839e4edf81&q=75" alt="工人党前党魁刘程强（左）与现任后港区议员陈立峰一同与民众交流。"></div><p align="center"><em>工人党前党魁刘程强（左）与现任后港区议员陈立峰一同与民众交流。</em></p>
-
 工人党前党魁刘程强（左）与现任后港区议员陈立峰一同与民众交流。（取自工人党脸书）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fefe176472408a6a9b922241ad1ffbecef7d18fea2c920608f1871503b09f4754&q=75" alt="设计对白：“我还在指点江山。”"></div><p align="center"><em>设计对白：“我还在指点江山。”</em></p>
 
 设计对白：“我还在指点江山。”（取自工人党脸书）
 
-这些照片发出的讯息，只是前党魁与后辈并肩作战这么简单，还是“潮州怒汉重出江湖”的前奏？
-
 必须提醒大家的是，在2025年全国大选之前，同样的问题也在很多人心上盘旋，直到工人党2024年底在社交媒体上发布一条视频，视频中刘程强在售卖《铁锤报》时，遇到居民问他会否参加来届大选时说：
-
-“我已经退休了。我不会再参选。我们有年轻一代，可以带领工人党前进。他们能做得比我更好。”
 
 只是，时隔一年余，工人党的处境已经大不相同。
 
@@ -4142,8 +3996,6 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 假设毕丹星仍担任秘书长，提名任何一人出任反对党领袖都可能造成“谁说了算”的问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7c67e4ce2494a16109bdca96b93b9ac5b87d6ffe69e42cf8e234fcc0a0612ecb&q=75" alt="黑暗尽处有曙光？"></div><p align="center"><em>黑暗尽处有曙光？</em></p>
-
 黑暗尽处有曙光？（取自工人党脸书）
 
 工人党目前声望高于毕丹星的，恐怕只有刘程强一人。
@@ -4154,7 +4006,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 刘程强最终会不会出面，其中两个关键因素大概就是纪律委员会最终的裁决，以及他个人的意愿了。
 
-標籤：工人党、毕丹星、反对党领袖、刘程强、林瑞莲、费沙
+工人党 毕丹星 反对党领袖 刘程强 林瑞莲 费沙
 
 
 ---
@@ -4292,15 +4144,15 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 ---
 ### 低生育率“元凶”之一？　近七成新加坡人不认为下一代会过得更好
 
-*2026-01-19 12:53｜李国豪*
+*2026-01-19 12:53*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Faf039b532442b6e8d341e58fbf1ce750736bbe84e3231c3890527c4ca3b77854&q=75" alt="一项调查发现，只有约三成新加坡人认为下一代的生活会比这一代更好。"></div><p align="center"><em>一项调查发现，只有约三成新加坡人认为下一代的生活会比这一代更好。</em></p>
+新加坡人为何不想生？
 
-一项调查发现，只有约三成新加坡人认为下一代的生活会比这一代更好。（联合早报）
-
-育儿成本高 、工作生活难以平衡、两性在家庭中贡献程度的 落差 等……
+育儿成本高、工作生活难以平衡、两性在家庭中贡献程度的 落差 等……
 
 这些都已是本地社会有一定共识的低生育率原因。
+
+现在恐怕又要多加一个原因：
 
 国际咨询公司爱德曼近日公布的2026年全球信任度报告（Edelman Trust Barometer 2026）显示：
 
@@ -4320,7 +4172,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 英国（14%）、日本（14%）、加拿大（16%）和美国（21%）等发达国家，也都是凄凄惨惨戚戚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0c7ffde136a4bd2b936dc70bd042ca2c5d62d701ff1dbbe153e3c5ce2e6c2fe1&q=75" alt="（资料来源：爱德曼，红蚂蚁制图）"></div><p align="center"><em>（资料来源：爱德曼，红蚂蚁制图）</em></p>
+（资料来源：爱德曼，红蚂蚁制图）
 
 一方面，这归咎于发达国家的发展程度已达“天花板”程度，突破空间不大，变得更好的幅度受限。
 
@@ -4346,19 +4198,17 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 人们在经济前景不明朗的情况下，担忧“下一代不会更好”，情有可原。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F025899c1d348205b97ed036c8ed25f89d51a6d8ffad47c6e05fc569d4e7d2784&q=75" alt="经济前景不明朗，容易让人们产生下一代生活不会更好的想法。"></div><p align="center"><em>经济前景不明朗，容易让人们产生下一代生活不会更好的想法。</em></p>
-
 经济前景不明朗，容易让人们产生下一代生活不会更好的想法。（联合早报）
 
 但除了外部经济因素，我们也必须反思，本地社会是否是适合养儿育女的友善环境。
 
-生活费、学费等育儿成本是否过高？ 双薪家庭更普及的情况下，女性是否仍普遍被期待付出更多精力及时间（ 这会导致更多女性不愿意走入婚姻殿堂及生儿育女） ？ 抑或是从小在课业及才艺上不能落于人后的“军备竞赛”？
+这包括：
 
 上述情况都可能让处于生育年龄的男女思考再三：
 
 在调查中，新加坡如今仅剩下约三成民众认为下一代生活会更好，这无疑是个警讯。
 
-標籤：新加坡、生育率、调查、下一代、育儿
+新加坡 生育率 调查 下一代 育儿
 
 
 ---
@@ -4366,17 +4216,9 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 *2026-01-19 11:47*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F6b5cb3762ac6d544519379c953bf524cb8e6ba0c451b3ed3da36897d0b9e1042&q=75" alt="刘太格在新加坡城市规划中做出了伟大的贡献，为新加坡人带来福祉。"></div><p align="center"><em>刘太格在新加坡城市规划中做出了伟大的贡献，为新加坡人带来福祉。</em></p>
-
-刘太格在新加坡城市规划中做出了伟大的贡献，为新加坡人带来福祉。（联合早报）
-
 为新加坡的城市发展与规划做出巨大贡献的刘太格于1月18日逝世，享年87岁。
 
 尚达曼总统和黄循财总理先后在社交媒体发文悼念，同时感谢刘太格对新加坡的付出：
-
-“直到生命的最后，他始终坚信让城市变得更美好，能够提升人们的生活品质与精神面貌。这正是刘太格博士留给后世的馈赠。”
-
-“他常说，要兴建一个城市，需要人文主义的胸怀、科学家的思维以及艺术家的眼光，这些理念贯穿他毕生的工作。新加坡人每天在使用的建筑、住家和公共空间，默默地见证了他的奉献与远见。”
 
 年轻一代的新加坡人或许都不太熟悉刘太格是谁。
 
@@ -4394,7 +4236,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 新加坡在独立初期，人口迅速增长、住房严重短缺，城市环境的改善迫在眉睫。对此，刘太格认为城市规划的影响是长期而深远的。
 
-“如果规划做得好，受益的不是几个人，而是几十万、几百万人。”
+_“如果规划做得好，受益的不是几个人，而是几十万、几百万人。”_
 
 因此，他在规划新加坡时，并非只看眼前需求，而是以百年为单位进行思考。
 
@@ -4412,9 +4254,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 他强调，不同阶层与族群应当住在同一个社区，而不是被隔离开来。城市空间，本身就可以成为促进社会融合的工具。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F931430377031a447d6d00eacec655f24adc96fa35a237ee85cd818cdc978abb6&q=75" alt="刘太格为新加坡规划与设计了23个人口各约20万以上的卫星镇，并建成近50万户住宅及相关配套，是执行并推动建国总理李光耀“居者有其屋”愿景的一大功臣。"></div><p align="center"><em>刘太格为新加坡规划与设计了23个人口各约20万以上的卫星镇，并建成近50万户住宅及相关配套，是执行并推动建国总理李光耀“居者有其屋”愿景的一大功臣。</em></p>
-
-刘太格为新加坡规划与设计了23个人口各约20万以上的卫星镇，并建成近50万户住宅及相关配套，是执行并推动建国总理李光耀“居者有其屋”愿景的一大功臣。 （联合早报）
+刘太格为新加坡规划与设计了23个人口各约20万以上的卫星镇，并建成近50万户住宅及相关配套，是执行并推动建国总理李光耀“居者有其屋”愿景的一大功臣。（联合早报）
 
 刘太格常用一句话概括他的规划理念：要有“科学家的脑、艺术家的眼、人文家的心。”
 
@@ -4423,10 +4263,6 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 新加坡政府最初不赞成保留年久失修、又破又旧的老房子。但是，刘太格不遗余力地保留了牛车水、小印度、甘榜格南、如切加东等重要历史老区。
 
 刘太格曾经在一次中国的访谈中提到他与团队是用旅游业的利益说服政府：
-
-“正如一个人没有记忆就没有了生存的意义，历史街区是有独特性的，剩下多少都要想方设法保护下来。如果老建筑在今天的城市发展中不在了，那就等于它们从来没有存在过。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1fa379970167301d1211e7d3e0f8e3b61c1082ac6f47ae8c2bd67bcd1e3cf4e3&q=75" alt="甘榜格南结合了历史、文化、艺术和现代潮流，是游客探索新加坡的热门景点。"></div><p align="center"><em>甘榜格南结合了历史、文化、艺术和现代潮流，是游客探索新加坡的热门景点。</em></p>
 
 甘榜格南结合了历史、文化、艺术和现代潮流，是游客探索新加坡的热门景点。（联合早报）
 
@@ -4442,8 +4278,6 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 多年后，他多次提起这件事，坦言如果可以重来，希望能让脚踏车更早成为城市交通的一部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd514d7d1236544c4cda913cf0868e88962523fa8dcbcf17aaec72667463adfb3&q=75" alt="武吉班让新增的8.5公里脚踏车道于2023年2月18日正式启用，结合公园连道总长近16公里。陆交局与学校和机构合作，改建原属学校和机构的道路，让脚踏车道更宽，而且仍可有人行道。"></div><p align="center"><em>武吉班让新增的8.5公里脚踏车道于2023年2月18日正式启用，结合公园连道总长近16公里。陆交局与学校和机构合作，改建原属学校和机构的道路，让脚踏车道更宽，而且仍可有人行道。</em></p>
-
 武吉班让新增的8.5公里脚踏车道于2023年2月18日正式启用，结合公园连道总长近16公里。陆交局与学校和机构合作，改建原属学校和机构的道路，让脚踏车道更宽，而且仍可有人行道。（联合早报）
 
 另一个遗憾 ，也是最让他深感惋惜的，是在快速发展过程中未能保留任何一片亚答屋区。
@@ -4452,11 +4286,9 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 他认为，再多的照片和文字，都无法替代“亲眼所见”，唯有理解过去，才能发自内心地珍惜当下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F74e69d878926e20eb279f7640995e0f1867d3e82717df8f5e79240e72219a4e1&q=75" alt="1960年代，实马高岛的甘榜渔村，有一排排的亚答屋。"></div><p align="center"><em>1960年代，实马高岛的甘榜渔村，有一排排的亚答屋。</em></p>
-
 1960年代，实马高岛的甘榜渔村，有一排排的亚答屋。（联合早报）
 
-標籤：刘太格
+刘太格
 
 
 ---
@@ -4590,9 +4422,9 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 ---
 ### 水獭快要断子绝孙？　细数新加坡人与水獭的爱恨情仇
 
-*2026-01-16 02:23｜陈慧婷*
+*2026-01-16 02:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe41661bdfa4e3137244a93dda7ebaa389b4cb00aae4ff9359f7a64e88cdbb91e&q=75" alt="为减少人獭之间的摩擦，国家公园局正研究是否有必要推行绝育计划。（联合早报）"></div><p align="center"><em>为减少人獭之间的摩擦，国家公园局正研究是否有必要推行绝育计划。（联合早报）</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260714134152im_/https://cassette.sphdigital.com.sg/image/redants/e41661bdfa4e3137244a93dda7ebaa389b4cb00aae4ff9359f7a64e88cdbb91e?w=960&q=80&dpr=2&f=webp" alt="为减少人獭之间的摩擦，国家公园局正研究是否有必要推行绝育计划。（联合早报）"></div><p align="center"><em>为减少人獭之间的摩擦，国家公园局正研究是否有必要推行绝育计划。（联合早报）</em></p>
 
 在新加坡大受欢迎的水獭，未来可能要“断子绝孙”？
 
@@ -4608,7 +4440,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 “这并不是我第一次见到水獭，我把它们当成家人。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3e94c62ab374ee44651864dfe69707747ad2f9507fda65da8e211d77221ab3fe&q=75" alt="“水獭是我的家人！”（stomp）"></div><p align="center"><em>“水獭是我的家人！”（stomp）</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260714134152im_/https:/cassette.sphdigital.com.sg/image/redants/3e94c62ab374ee44651864dfe69707747ad2f9507fda65da8e211d77221ab3fe?w=1200&quality=75" alt="“水獭是我的家人！”（stomp）"></div><p align="center"><em>“水獭是我的家人！”（stomp）</em></p>
 
 2022年3月，总统府前上演了一幕罕见场景：
 
@@ -4618,7 +4450,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 本地水獭发烧友 Otter Kwek 凭借作品《跳芭蕾的水獭》，在 2023年度搞笑野生动物摄影大赛（Comedy Wildlife Photography Awards 2023）中，夺得海洋生物奖及亚军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcf75d7188f5d481dc356cba167be5fde2dbd848748ab26888a6031bd7c398c94&q=75" alt="这张照片拍摄于碧山公园。当时，其中一只水獭双手张开、单脚站立，尾巴高高翘起，试图抓住垂下的树枝，姿势宛如一名正在谢幕的芭蕾舞者。"></div><p align="center"><em>这张照片拍摄于碧山公园。当时，其中一只水獭双手张开、单脚站立，尾巴高高翘起，试图抓住垂下的树枝，姿势宛如一名正在谢幕的芭蕾舞者。</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260714134152im_/https://cassette.sphdigital.com.sg/image/redants/cf75d7188f5d481dc356cba167be5fde2dbd848748ab26888a6031bd7c398c94?w=960&q=80&dpr=2&f=webp" alt="这张照片拍摄于碧山公园。当时，其中一只水獭双手张开、单脚站立，尾巴高高翘起，试图抓住垂下的树枝，姿势宛如一名正在谢幕的芭蕾舞者。"></div><p align="center"><em>这张照片拍摄于碧山公园。当时，其中一只水獭双手张开、单脚站立，尾巴高高翘起，试图抓住垂下的树枝，姿势宛如一名正在谢幕的芭蕾舞者。</em></p>
 
 这张照片拍摄于碧山公园。当时，其中一只水獭双手张开、单脚站立，尾巴高高翘起，试图抓住垂下的树枝，姿势宛如一名正在谢幕的芭蕾舞者。（联合早报）
 
@@ -4626,35 +4458,35 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 它为原本冷冰冰的防疫应用程序添了一点温度。2022年4月政府宣布逐步停用该应用时，不少网民还不舍地向这只“数码水獭”道别。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5af69bfa8ff2075d93f78d5d2d5f6fd9fe139daa65a96c578a1ffa9826c41391&q=75" alt="这只水獭是大家在疫情期间的共同回忆。"></div><p align="center"><em>这只水獭是大家在疫情期间的共同回忆。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260714134152im_/https:/cassette.sphdigital.com.sg/image/redants/5af69bfa8ff2075d93f78d5d2d5f6fd9fe139daa65a96c578a1ffa9826c41391?w=1200&quality=75" alt="这只水獭是大家在疫情期间的共同回忆。"></div><p align="center"><em>这只水獭是大家在疫情期间的共同回忆。</em></p>
 
 这只水獭是大家在疫情期间的共同回忆。（互联网）
 
 此外，2025年新加坡世界游泳锦标赛的吉祥物是水獭 Ollie，象征活力与亲水特质。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F694036241ef540b3b0c19a9e5ce7528867957a2f36f2e61ab7ab8920b21ab92f&q=75" alt="水獭 Ollie（左） 是 2025年新加坡世界游泳锦标赛的吉祥物。"></div><p align="center"><em>水獭 Ollie（左） 是 2025年新加坡世界游泳锦标赛的吉祥物。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260714134152im_/https:/cassette.sphdigital.com.sg/image/redants/694036241ef540b3b0c19a9e5ce7528867957a2f36f2e61ab7ab8920b21ab92f?w=1200&quality=75" alt="水獭 Ollie（左） 是 2025年新加坡世界游泳锦标赛的吉祥物。"></div><p align="center"><em>水獭 Ollie（左） 是 2025年新加坡世界游泳锦标赛的吉祥物。</em></p>
 
 水獭 Ollie（左） 是 2025年新加坡世界游泳锦标赛的吉祥物。（联合早报）
 
 而早在2002年，食品安全吉祥物Oscar the Food Safety Otter就已在超市“出没”，提醒大家注意食品安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0a9f16013b375e5a40adee6b31fa9b5b4a01a0c28d108e1e2a74a5bd1d0324e1&q=75" alt="在超市偶遇Oscar，记得上前打声招呼！"></div><p align="center"><em>在超市偶遇Oscar，记得上前打声招呼！</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260714134152im_/https:/cassette.sphdigital.com.sg/image/redants/0a9f16013b375e5a40adee6b31fa9b5b4a01a0c28d108e1e2a74a5bd1d0324e1?w=1200&quality=75" alt="在超市偶遇Oscar，记得上前打声招呼！"></div><p align="center"><em>在超市偶遇Oscar，记得上前打声招呼！</em></p>
 
 在超市偶遇Oscar，记得上前打声招呼！（新加坡食品局脸书）
 
 本地关心水獭的组织Ottercity及OtterWatch，会不定期在脸书分享水獭的行踪、故事和科普资讯，让大家更了解这些河道小居民。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F38193b78b6a89d6d710470de8c717643ccbf01cbb907e0e857e71817836746ca&q=75" alt="本地关心水獭的组织Ottercity。"></div><p align="center"><em>本地关心水獭的组织Ottercity。</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260714134152im_/https://cassette.sphdigital.com.sg/image/redants/38193b78b6a89d6d710470de8c717643ccbf01cbb907e0e857e71817836746ca?w=960&q=80&dpr=2&f=webp" alt="本地关心水獭的组织Ottercity。"></div><p align="center"><em>本地关心水獭的组织Ottercity。</em></p>
 
 本地关心水獭的组织Ottercity。（截图）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F935002777949ecb8cf20feeb5b7fac5da2832fa531c7b3095e35c1136a1da1cd&q=75" alt="本地关心水獭的组织OtterＷatch。"></div><p align="center"><em>本地关心水獭的组织OtterＷatch。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260714134152im_/https:/cassette.sphdigital.com.sg/image/redants/935002777949ecb8cf20feeb5b7fac5da2832fa531c7b3095e35c1136a1da1cd?w=1200&quality=75" alt="本地关心水獭的组织OtterＷatch。"></div><p align="center"><em>本地关心水獭的组织OtterＷatch。</em></p>
 
 本地关心水獭的组织OtterＷatch。（截图）
 
 近几年，水獭频频闯入私人住宅区和公寓，在泳池里畅泳、把观赏鱼池当成“自助餐”的事件屡见不鲜，让不少居民抓狂。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ff823eeb60e1897f7bbefb4caa5d67f6aea8e154688af68c7af83f5616a933237&q=75" alt="惨遭水獭毒手的可怜鱼儿。"></div><p align="center"><em>惨遭水獭毒手的可怜鱼儿。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260714134152im_/https:/cassette.sphdigital.com.sg/image/redants/f823eeb60e1897f7bbefb4caa5d67f6aea8e154688af68c7af83f5616a933237?w=1200&quality=75" alt="惨遭水獭毒手的可怜鱼儿。"></div><p align="center"><em>惨遭水獭毒手的可怜鱼儿。</em></p>
 
 惨遭水獭毒手的可怜鱼儿。（新明日报）
 
@@ -4676,11 +4508,11 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 ---
 ### 总理直接把球踢给工人党　摆在他们眼前有三条路
 
-*2026-01-15 12:38｜李国豪*
+*2026-01-15 12:38*
 
 大破大立还是全党力挺一人？ 点击阅读全文。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb63f4c72e1395789cfe0a3f540e773b212bc6530c70431476e81326216e1cb06&q=75" alt="工人党接下来必须在国会反对党领袖人选上作出决定。"></div><p align="center"><em>工人党接下来必须在国会反对党领袖人选上作出决定。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260813001125im_/https:/cassette.sphdigital.com.sg/image/redants/b63f4c72e1395789cfe0a3f540e773b212bc6530c70431476e81326216e1cb06?w=1200&quality=75" alt="工人党接下来必须在国会反对党领袖人选上作出决定。"></div><p align="center"><em>工人党接下来必须在国会反对党领袖人选上作出决定。</em></p>
 
 工人党接下来必须在国会反对党领袖人选上作出决定。（联合早报）
 
@@ -4694,7 +4526,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 某种程度上，也是回应昨日工人党多名议员批评有关毕丹星适任性动议是政治操作的说法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8bf2d4d8951a00fd0036dc849ca416de2f8adfcdafc7fba39e23685e10740d0b&q=75" alt="黄循财（右）正式免去毕丹星（左）的国会反对党领袖职务。"></div><p align="center"><em>黄循财（右）正式免去毕丹星（左）的国会反对党领袖职务。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260813001125im_/https:/cassette.sphdigital.com.sg/image/redants/8bf2d4d8951a00fd0036dc849ca416de2f8adfcdafc7fba39e23685e10740d0b?w=1200&quality=75" alt="黄循财（右）正式免去毕丹星（左）的国会反对党领袖职务。"></div><p align="center"><em>黄循财（右）正式免去毕丹星（左）的国会反对党领袖职务。</em></p>
 
 黄循财（右）正式免去毕丹星（左）的国会反对党领袖职务。（国会视频截图）
 
@@ -4710,7 +4542,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 撇除毕丹星及林瑞莲，再减去两位非选区议员，工人党余下8位当选议员一字排开分别为：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe9bbe791ced44ab2f918219c3130b0fdc7919fd42a1ee137654a13d21ebb394b&q=75" alt="工人党12名议员合照。"></div><p align="center"><em>工人党12名议员合照。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260813001125im_/https:/cassette.sphdigital.com.sg/image/redants/e9bbe791ced44ab2f918219c3130b0fdc7919fd42a1ee137654a13d21ebb394b?w=1200&quality=75" alt="工人党12名议员合照。"></div><p align="center"><em>工人党12名议员合照。</em></p>
 
 工人党12名议员合照。（脸书）
 
@@ -4728,7 +4560,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 另外，新的国会反对党领袖又是否具备足够政治声望，扛起工人党的大旗，更是工人党必须作出的权衡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0de23ed4f5d23f61fb57d24e3ec5456259d087dcc00bb29632b2712e00ad0414&q=75" alt="在党内及民间仍有一定声势的毕丹星是否甘心从此退居二线？"></div><p align="center"><em>在党内及民间仍有一定声势的毕丹星是否甘心从此退居二线？</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260813001125im_/https:/cassette.sphdigital.com.sg/image/redants/0de23ed4f5d23f61fb57d24e3ec5456259d087dcc00bb29632b2712e00ad0414?w=1200&quality=75" alt="在党内及民间仍有一定声势的毕丹星是否甘心从此退居二线？"></div><p align="center"><em>在党内及民间仍有一定声势的毕丹星是否甘心从此退居二线？</em></p>
 
 在党内及民间仍有一定声势的毕丹星是否甘心从此退居二线？（联合早报）
 
@@ -4924,11 +4756,13 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 *2026-01-12 12:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1661b105f093d5b468538dfd8c01895bc487e7ccdba5372a9c6d1babd07aafc5&q=75" alt="新山关卡的自动通关系统故障，导致不少趁着周末前往新山度假的新加坡游客在入境大厅“罚站”。"></div><p align="center"><em>新山关卡的自动通关系统故障，导致不少趁着周末前往新山度假的新加坡游客在入境大厅“罚站”。</em></p>
-
-新山关卡的自动通关系统故障，导致不少趁着周末前往新山度假的新加坡游客在入境大厅“罚站”。（受访者提供）
-
 先来看看即将在今年年底通车的新柔地铁系统的官方账面数据。
+
+* 来往新柔只需五分钟
+
+* 每小时单向可接载1万人次
+
+* 从清晨6点运行至午夜
 
 按此推算， 一天最高运量超过10万人次不在话下。
 
@@ -4938,7 +4772,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 柔佛两个陆路关卡，新山的苏丹依斯干达大厦（BSI）关卡，以及位于马新第二通道的苏丹阿布峇卡综合大厦（KSAB）关卡上周六（10日）发生了大规模故障，直至11日晚上11时才恢复正常。
 
-故障导致大批乘搭巴士，持有外国护照的旅客 （用膝盖想也知道是新加坡人居多） 大受影响。
+故障导致大批乘搭巴士，持有外国护照的旅客 _（用膝盖想也知道是新加坡人居多）_ 大受影响。
 
 据马国《星报》报道，上周共有18万名外籍人士从新山关卡入境马国，从第二通道入境的则有大约5万名外籍人士。
 
@@ -4951,8 +4785,6 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 2024年底发生过一次，去年7月又发生一次，加上上周末的那一次，可谓“稳定维持”一年至少瘫痪一次的频率。
 
 新加坡关卡也曾在2023年发生过大型系统故障，当时兀兰及大士关卡因系统测试发生技术故障，一度出现长达4个半小时的阻滞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3d511eacee1216e1b28f562639a5eb3bd92de7e35a9b70ea0d8b41b03fe7de38&q=75" alt="新柔两地关卡已大幅采用自动化科技。"></div><p align="center"><em>新柔两地关卡已大幅采用自动化科技。</em></p>
 
 新柔两地关卡已大幅采用自动化科技。（联合早报）
 
@@ -4970,8 +4802,6 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 另一值得思考的问题是，类似的故障，是一次都嫌多，还是偶尔为之尚在人们的耐受范围以内？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5551efddc15837e34d72973cfffa99257cabba1fa78163386f7557434b505ec8&q=75" alt="新柔地铁预计将在今年底通车。"></div><p align="center"><em>新柔地铁预计将在今年底通车。</em></p>
-
 新柔地铁预计将在今年底通车。（RTSO脸书）
 
 新柔地铁的另一不确定性因素是新山武吉查卡站的交通疏通问题。
@@ -4984,15 +4814,15 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 被视为两地交通破局者的新柔地铁通车在即，虽令两地民众引颈期盼，但若通关系统、人流管控及交通疏导等关键软硬件配套未能同步到位，最终恐怕只会落得期望越高，失望越大的窘境。
 
-標籤：新柔地铁、新加坡、马来西亚、关卡、通关
+新柔地铁 新加坡 马来西亚 关卡 通关
 
 
 ---
 ### 不少马国人选择移民新加坡　原来是为了爱情？
 
-*2026-01-09 13:35｜李国豪*
+*2026-01-09 13:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3288457eed4a064d92bc04159e8ac948a24d63c124e34985da064311a9611193&q=75" alt="马国近期有官方数据显示，当地放弃国籍的公民当中，有超过九成选择成为新加坡人。"></div><p align="center"><em>马国近期有官方数据显示，当地放弃国籍的公民当中，有超过九成选择成为新加坡人。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260113145311im_/https:/cassette.sphdigital.com.sg/image/redants/3288457eed4a064d92bc04159e8ac948a24d63c124e34985da064311a9611193?w=1200&quality=75" alt="马国近期有官方数据显示，当地放弃国籍的公民当中，有超过九成选择成为新加坡人。"></div><p align="center"><em>马国近期有官方数据显示，当地放弃国籍的公民当中，有超过九成选择成为新加坡人。</em></p>
 
 马国近期有官方数据显示，当地放弃国籍的公民当中，有超过九成选择成为新加坡人。（联合早报）
 
@@ -5016,7 +4846,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 新马两地地缘及文化的相近，无疑造就了这种近水楼台先得月的现象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcc683947fc9d452ab942d6a065eb49ac9382541c8696c63546018a95909829e6&q=75" alt="解读新马两地的相关数据，可合理推断本地有相当大部分的新移民来自马国。"></div><p align="center"><em>解读新马两地的相关数据，可合理推断本地有相当大部分的新移民来自马国。</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260113145311im_/https://cassette.sphdigital.com.sg/image/redants/cc683947fc9d452ab942d6a065eb49ac9382541c8696c63546018a95909829e6?w=960&q=80&dpr=2&f=webp" alt="解读新马两地的相关数据，可合理推断本地有相当大部分的新移民来自马国。"></div><p align="center"><em>解读新马两地的相关数据，可合理推断本地有相当大部分的新移民来自马国。</em></p>
 
 解读新马两地的相关数据，可合理推断本地有相当大部分的新移民来自马国。（联合早报）
 
@@ -5038,11 +4868,11 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 该报告也指出，在（本地出生父亲+外国出生母亲）的跨国婚姻家庭中， 孩子的母亲主要来自马来西亚（25%）及中国（25%）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8ed93e3d147a7f0b09fa2f88e6343a0e5396de09955790b052bca3bdfff99360&q=75" alt="（资料来源：SG-LEADS，制图：李国豪）"></div><p align="center"><em>（资料来源：SG-LEADS，制图：李国豪）</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260113145311im_/https:/cassette.sphdigital.com.sg/image/redants/8ed93e3d147a7f0b09fa2f88e6343a0e5396de09955790b052bca3bdfff99360?w=1200&quality=75" alt="（资料来源：SG-LEADS，制图：李国豪）"></div><p align="center"><em>（资料来源：SG-LEADS，制图：李国豪）</em></p>
 
 至于父亲在海外出生的（本地出生母亲+外国出生父亲）的跨国婚姻家庭， 来自马国的父亲比例更高达43%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe1034f4e97c7c974e5b9325c074ec1519b6df1d492ce0ed628d3002ac6c036a0&q=75"></div>
+<div align="center"><img src="http://web.archive.org/web/20260113145311im_/https://cassette.sphdigital.com.sg/image/redants/e1034f4e97c7c974e5b9325c074ec1519b6df1d492ce0ed628d3002ac6c036a0?w=960&q=80&dpr=2&f=webp"></div>
 
 换句话说，与外国人结婚生子的新加坡男女，有相当大比例选择了来自长堤彼岸的爱情。
 
@@ -5050,7 +4880,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 除了新元汇率是令吉的三倍，除了新加坡政府治理能力较佳等因素，我们也可合理推断，不少人选择放弃马国国籍，入籍新加坡：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fc7c9c8b85cab2d0b492b9d201ae12f465e7d672c782128c489ac97ae21dec4d0&q=75" alt="不少原籍马国的男女最终为了家庭与爱情，选择入籍新加坡。"></div><p align="center"><em>不少原籍马国的男女最终为了家庭与爱情，选择入籍新加坡。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260113145311im_/https:/cassette.sphdigital.com.sg/image/redants/c7c9c8b85cab2d0b492b9d201ae12f465e7d672c782128c489ac97ae21dec4d0?w=1200&quality=75" alt="不少原籍马国的男女最终为了家庭与爱情，选择入籍新加坡。"></div><p align="center"><em>不少原籍马国的男女最终为了家庭与爱情，选择入籍新加坡。</em></p>
 
 不少原籍马国的男女最终为了家庭与爱情，选择入籍新加坡。（海峡时报）
 
@@ -5061,6 +4891,14 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 题外话，看到许多马国人为了家庭和爱情，选择在狮城落叶归根，或许也可换个角度想：
 
 如果你现在仍在追寻契合的另一半，莫急莫慌，说不定你的真命天子或真命天女，就在长堤彼岸呢！
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260113145311im_/https:/cassette.sphdigital.com.sg/image/redants/e86e5e3d3c9db15697322b732c323618b95821ab86be85b9f8984269399d1432?w=1200&quality=75"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20260113145311im_/https://cassette.sphdigital.com.sg/image/redants/f510456f536d72e2f13c36e85f1e70d07228c31ca9b8d74bda6543a7e8bbe1b3?w=960&q=80&dpr=2&f=webp"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20260113145311im_/https://cassette.sphdigital.com.sg/image/redants/b546978893854fb928883974ca02ec533a34097de654c96a2f120fe06609ca31?w=960&q=80&dpr=2&f=webp"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20260113145311im_/https://cassette.sphdigital.com.sg/image/redants/92b72ce0f2ab3e6ec71ad0819b60a60e80f32a0a887eb2d9d971a859520b3e1f?w=960&q=80&dpr=2&f=webp"></div>
 
 標籤：新加坡、马来西亚、新移民、婚姻、家庭、跨国婚姻
 
@@ -5228,29 +5066,23 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 ---
 ### 华中餐盒到底好不好吃？　来看具名和不具名的学生怎么说
 
-*2026-01-07 14:51｜许耀泉*
+*2026-01-07 14:51*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3209a8232a9f6d519b95d95adfb030c105d756fef50252e6a13ee77eec7765a8&q=75" alt="华侨中学一款新的预制餐盒遭网民狠批。"></div><p align="center"><em>华侨中学一款新的预制餐盒遭网民狠批。</em></p>
-
-华侨中学一款新的预制餐盒遭网民狠批。（取自Reddit论坛）
-
-学校食堂小贩难觅，迫使多所本地学校向新翔集团（SATS）等供应商订购餐盒，过去一两年已有不少相关 报道 。
+学校食堂小贩难觅，迫使多所本地学校向新翔集团（SATS）等供应商订购餐盒，过去一两年已有不少相关 报道。
 
 2026年新学年不过开始几天，就有这一类便当餐盒成为媒体焦点。
 
 新翔集团为华侨中学提供的餐盒，就因近日在网上流传的照片，成了网民调侃的对象：
 
-“我们是不是在中学时期就提前帮男生准备参加国民服役了？”
-
 较不客气的网民则把这个餐盒形容为“监狱餐食”，甚至“狗粮”。
 
-但是，当事人本身，也就是华中的学生，到底怎么想？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8b71969234c62d177483e1d65e7ee0ca9b319536c0c6d46e5e4c96347da3ae40&q=75" alt="华中从2026年起和新翔集团（SATS）合作，推出餐食预购系统，旨在减少用餐等候时间。图为2025年10月17日，学生在华中初中部食堂排队买食物。"></div><p align="center"><em>华中从2026年起和新翔集团（SATS）合作，推出餐食预购系统，旨在减少用餐等候时间。图为2025年10月17日，学生在华中初中部食堂排队买食物。</em></p>
+_但是，当事人本身，也就是华中的学生，到底怎么想？_
 
 华中从2026年起和新翔集团（SATS）合作，推出餐食预购系统，旨在减少用餐等候时间。图为2025年10月17日，学生在华中初中部食堂排队买食物。（海峡时报）
 
 红蚂蚁看了几家媒体的相关报道发现：嘿，受访的学生不愧是名校生，都挺机灵。
+
+《新明日报》访问到的华中生说：
 
 甘劲（16岁，中三生）：“价格算合理，毕竟食材比较健康，也包含较多蔬菜，之后可能会继续购买。”
 
@@ -5266,7 +5098,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 亚洲新闻台匿名访问的9名学生当中，有人直言餐盒的面条和米饭比起配菜显得太多，另一名学生则透露，许多开学第一天选择餐盒的同学隔天就放弃了，改到食堂档口排队，造成档口前大排长龙。
 
-看来，要华中生给差评，可得先让他们匿名发言？
+_看来，要华中生给差评，可得先让他们匿名发言？_
 
 但话说回来，还是有部分受访学生认为，同学们对餐盒的差评有些夸张，一名廖姓中二学生也告诉《联合早报》，他本来就不挑食，为了方便，仍会继续订购预制餐。
 
@@ -5274,17 +5106,11 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 华中也透露，校方在星期一（1月5日）邀请了家长支援小组及中学部学生会代表试吃。
 
-“反馈显示，餐食分量充足、温热供应，价格合理。参与者也对餐食口味较清淡、菜单轮换及食堂依旧设有摊位表示欢迎。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F928f40d2fecf2b8c24ded4ca9f54984894f41246cb99bb08121d069adf447633&q=75" alt="家长1月5日试吃的部分餐食。"></div><p align="center"><em>家长1月5日试吃的部分餐食。</em></p>
-
 家长1月5日试吃的部分餐食。（取自华侨中学脸书）
 
 但更有趣的是，《联合早报》在隔天的报道中刊登了一张家长当天试吃的餐盒照片，却提到有学生称，照片中的通心粉套餐虽然跟自己吃的类似，但酱料分量不同，蔬菜和肉也不同。
 
 事件在网上引起热议，有网民认为这些要价3元6角或4元8角的餐盒不应该比价格相等的小贩中心或咖啡店餐食差，不过也有好些网民跟前总统哈莉玛一样，认为这些餐盒已经比过去好得不知多少：
-
-“这些食物在我看来都不错。我应该是在回想以前念书的时候，当时我们的餐食远为简单，选择和分量都少，部分的原因也跟我家境拮据有关。”
 
 另外，除了餐盒的分量和营养价值，难道是餐盒的设计影响了人们对食物的评价？
 
@@ -5292,21 +5118,19 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 从不科学的角度来看，说不定是餐盒的设计跟以下这张图太像了，因此令新加坡人（尤其是服过兵役的男性）大倒胃口：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7f165513e84e3e38d941ed68b1914a5abf82ee7e2560d64d0c5c022cd141a639&q=75" alt="一代阿兵哥都用过的不锈钢餐盘和塑料水杯，有没有勾起你的回忆？"></div><p align="center"><em>一代阿兵哥都用过的不锈钢餐盘和塑料水杯，有没有勾起你的回忆？</em></p>
-
 一代阿兵哥都用过的不锈钢餐盘和塑料水杯，有没有勾起你的回忆？（取自脸书）
 
 蚁粉又如何看待华中的餐盒事件，是学生们的味蕾都被宠坏了，还是情有可原？欢迎到红蚂蚁社媒平台留言区分享看法。
 
-標籤：食堂、供应商、餐盒、华侨中学
+食堂 供应商 餐盒 华侨中学
 
 
 ---
 ### 新加坡股市“老人味”太重　新交所出招有用吗？
 
-*2026-01-07 12:49｜李国豪*
+*2026-01-07 12:49*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F92c4e6a288a5993b61f9ed344595919f13c52d5932acc4c1e600ef05b0305d5d&q=75" alt="新加坡股市似乎无法激起年轻投资人的热情。"></div><p align="center"><em>新加坡股市似乎无法激起年轻投资人的热情。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260516020051im_/https:/cassette.sphdigital.com.sg/image/redants/92c4e6a288a5993b61f9ed344595919f13c52d5932acc4c1e600ef05b0305d5d?w=1200&quality=75" alt="新加坡股市似乎无法激起年轻投资人的热情。"></div><p align="center"><em>新加坡股市似乎无法激起年轻投资人的热情。</em></p>
 
 新加坡股市似乎无法激起年轻投资人的热情。（联合早报）
 
@@ -5338,7 +5162,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 近几年兴起的加密货币等高风险资产，也获得不少想快速积累资本的年轻投资人追捧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7ee07566c99d60b0830af4df9087ccf5d970ff25a8488995cde68ad263118911&q=75" alt="有投资习惯的新加坡年轻一代对新加坡股市兴致缺缺。"></div><p align="center"><em>有投资习惯的新加坡年轻一代对新加坡股市兴致缺缺。</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260516020051im_/https://cassette.sphdigital.com.sg/image/redants/7ee07566c99d60b0830af4df9087ccf5d970ff25a8488995cde68ad263118911?w=960&q=80&dpr=2&f=webp" alt="有投资习惯的新加坡年轻一代对新加坡股市兴致缺缺。"></div><p align="center"><em>有投资习惯的新加坡年轻一代对新加坡股市兴致缺缺。</em></p>
 
 有投资习惯的新加坡年轻一代对新加坡股市兴致缺缺。（联合早报）
 
@@ -5354,7 +5178,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 在首次公开售股（IPO）方面，也有回暖迹象，去年全年筹资总额超过24亿新元，是2019年以来最高水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F74aa2e294c14fdb65255333cd0cbd714c105966ae60447a24094139051e09e23&q=75" alt="年轻散户普遍较倾向于投资美股。"></div><p align="center"><em>年轻散户普遍较倾向于投资美股。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260516020051im_/https:/cassette.sphdigital.com.sg/image/redants/74aa2e294c14fdb65255333cd0cbd714c105966ae60447a24094139051e09e23?w=1200&quality=75" alt="年轻散户普遍较倾向于投资美股。"></div><p align="center"><em>年轻散户普遍较倾向于投资美股。</em></p>
 
 年轻散户普遍较倾向于投资美股。（路透社）
 
@@ -5372,7 +5196,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 若降低最低交易整数的新措施落实，投资人则只须584新元，就能入场购买10股星展集团的股票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3e05f0b8248d782b66b1a47498c760dcf7bbf6b040691292b4963839b1c6b74b&q=75" alt="新交所拟推出新措施，降低散户入场的门槛。"></div><p align="center"><em>新交所拟推出新措施，降低散户入场的门槛。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260516020051im_/https:/cassette.sphdigital.com.sg/image/redants/3e05f0b8248d782b66b1a47498c760dcf7bbf6b040691292b4963839b1c6b74b?w=1200&quality=75" alt="新交所拟推出新措施，降低散户入场的门槛。"></div><p align="center"><em>新交所拟推出新措施，降低散户入场的门槛。</em></p>
 
 新交所拟推出新措施，降低散户入场的门槛。（海峡时报）
 
@@ -5554,9 +5378,9 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 ---
 ### 有泪不轻“谈”的男性　日益成为家暴的隐形受害者
 
-*2026-01-06 13:30｜陈慧婷*
+*2026-01-06 13:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8dc8a0c4f70b06bf87695726b0e4049a4c2cf1dc71b626fd8bc93514902299ea&q=75" alt="男性也可能成为家暴受害者。"></div><p align="center"><em>男性也可能成为家暴受害者。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260714130300im_/https:/cassette.sphdigital.com.sg/image/redants/8dc8a0c4f70b06bf87695726b0e4049a4c2cf1dc71b626fd8bc93514902299ea?w=1200&quality=75" alt="男性也可能成为家暴受害者。"></div><p align="center"><em>男性也可能成为家暴受害者。</em></p>
 
 男性也可能成为家暴受害者。（ALAMY）
 
@@ -5588,7 +5412,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 长期遭遇冷暴力和精神打压，会让受害者逐渐变得自卑、自责，甚至认为问题出在自己身上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F6369dabed36ae53be8954bd100a87387c30adad302ecfb0e4f71a09d8f0fe50f&q=75" alt="一名遭受家庭暴力的男性受害者正在与信义社区关怀服务的辅导员交谈。"></div><p align="center"><em>一名遭受家庭暴力的男性受害者正在与信义社区关怀服务的辅导员交谈。</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260714130300im_/https://cassette.sphdigital.com.sg/image/redants/6369dabed36ae53be8954bd100a87387c30adad302ecfb0e4f71a09d8f0fe50f?w=960&q=80&dpr=2&f=webp" alt="一名遭受家庭暴力的男性受害者正在与信义社区关怀服务的辅导员交谈。"></div><p align="center"><em>一名遭受家庭暴力的男性受害者正在与信义社区关怀服务的辅导员交谈。</em></p>
 
 一名遭受家庭暴力的男性受害者正在与信义社区关怀服务的辅导员交谈。（海峡时报）
 
@@ -5614,7 +5438,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 “很多男人会觉得没人关心，或者认为自己只要‘像个男人一样撑过去’就好。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fdcd64dc6257cc9be34fface03ad324c4f8611b1b4ee6feab82d4f1ce6c978809&q=75" alt="好莱坞影星约翰尼·德普（Johnny Depp）与前妻安柏·赫德（Amber Heard）"></div><p align="center"><em>好莱坞影星约翰尼·德普（Johnny Depp）与前妻安柏·赫德（Amber Heard）</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260714130300im_/https://cassette.sphdigital.com.sg/image/redants/dcd64dc6257cc9be34fface03ad324c4f8611b1b4ee6feab82d4f1ce6c978809?w=960&q=80&dpr=2&f=webp" alt="好莱坞影星约翰尼·德普（Johnny Depp）与前妻安柏·赫德（Amber Heard）"></div><p align="center"><em>好莱坞影星约翰尼·德普（Johnny Depp）与前妻安柏·赫德（Amber Heard）</em></p>
 
 好莱坞影星约翰尼·德普（Johnny Depp）与前妻安柏·赫德（Amber Heard）（档案照）
 
@@ -5638,9 +5462,9 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 ---
 ### PSLE为何需要“魔王级”试题？　因为获75分以上的考生其实有这么多！
 
-*2026-01-06 05:52｜许耀泉*
+*2026-01-06 05:52*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F54d0e77ab4d292cd14b360393864e58c29801fe78809d5976e5debe3d4acf479&q=75" alt="小六离校考试是新加坡学生的第一次大考。"></div><p align="center"><em>小六离校考试是新加坡学生的第一次大考。</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260611094559im_/https://cassette.sphdigital.com.sg/image/redants/54d0e77ab4d292cd14b360393864e58c29801fe78809d5976e5debe3d4acf479?w=960&q=80&dpr=2&f=webp" alt="小六离校考试是新加坡学生的第一次大考。"></div><p align="center"><em>小六离校考试是新加坡学生的第一次大考。</em></p>
 
 小六离校考试是新加坡学生的第一次大考。（联合早报）
 
@@ -5658,7 +5482,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 讲座由《海峡时报》资深教育线记者Sandra Davie主持，一共吸引了大约2000名家长线上出席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F2d3933aa5b8dff3c7f4a8f7326643b7b7042a2179c7d590b2da21f4c63085df1&q=75" alt="教育部副教育总司长（课程）孙振炜（左）在网络讲座上回答家长提问。讲座主持人是《海峡时报》教育专线记者Sandra Davie（右）。"></div><p align="center"><em>教育部副教育总司长（课程）孙振炜（左）在网络讲座上回答家长提问。讲座主持人是《海峡时报》教育专线记者Sandra Davie（右）。</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260611094559im_/https://cassette.sphdigital.com.sg/image/redants/2d3933aa5b8dff3c7f4a8f7326643b7b7042a2179c7d590b2da21f4c63085df1?w=960&q=80&dpr=2&f=webp" alt="教育部副教育总司长（课程）孙振炜（左）在网络讲座上回答家长提问。讲座主持人是《海峡时报》教育专线记者Sandra Davie（右）。"></div><p align="center"><em>教育部副教育总司长（课程）孙振炜（左）在网络讲座上回答家长提问。讲座主持人是《海峡时报》教育专线记者Sandra Davie（右）。</em></p>
 
 教育部副教育总司长（课程）孙振炜（左）在网络讲座上回答家长提问。讲座主持人是《海峡时报》教育专线记者Sandra Davie（右）。（视频截图）
 
@@ -5688,7 +5512,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 在这将近两万名考生当中再进行筛选，因此就显得必要了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fadd09919f81a8c4d0a4f399f2e9e68209832b1cd4911a353380cfd3c7d407006&q=75" alt="网民给这道数学题标上“IDK”（即不知道），挂上社交媒体求解。"></div><p align="center"><em>网民给这道数学题标上“IDK”（即不知道），挂上社交媒体求解。</em></p>
+<div align="center"><img src="http://web.archive.org/web/20260611094559im_/https://cassette.sphdigital.com.sg/image/redants/add09919f81a8c4d0a4f399f2e9e68209832b1cd4911a353380cfd3c7d407006?w=960&q=80&dpr=2&f=webp" alt="网民给这道数学题标上“IDK”（即不知道），挂上社交媒体求解。"></div><p align="center"><em>网民给这道数学题标上“IDK”（即不知道），挂上社交媒体求解。</em></p>
 
 网民给这道数学题标上“IDK”（即不知道），挂上社交媒体求解。（取自脸书）
 
@@ -5874,11 +5698,9 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 ---
 ### 猫山王神话不再　实现“榴梿自由”趁现在？
 
-*2025-12-31 10:43｜李国豪*
+*2025-12-31 10:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fa7763a2fe79eab2fd02dde051a1879b93d45c5a34984a5b80e190c56cad891b5&q=75" alt="马国榴梿价格跳水引起大批榴梿爱好者追捧。"></div><p align="center"><em>马国榴梿价格跳水引起大批榴梿爱好者追捧。</em></p>
-
-马国榴梿价格跳水引起大批榴梿爱好者追捧。（星洲日报）
+最近谈到榴梿，可谓有人欢喜有人愁。
 
 喜的是，猫山王价格大跳水—— 老饕们花少少钱，就能实现榴梿自由。
 
@@ -5890,9 +5712,9 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 据《新明日报》报道，有本地榴梿摊趁机推出超低价榴梿， 一个猫山王能卖到低至2新元。
 
-马国此次爆发“榴梿大海啸”的原因，或许能提供一些眉目。
+但饕客的这波“榴梿自由”还能维持多久？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fee5cf145baf337bb015e9abc8bf45cc8644eb23efea137b54b6c4a4166152420&q=75" alt="马国榴梿收购价跳水，新加坡榴梿商贩也趁机推出许多超低价榴梿。"></div><p align="center"><em>马国榴梿收购价跳水，新加坡榴梿商贩也趁机推出许多超低价榴梿。</em></p>
+马国此次爆发“榴梿大海啸”的原因，或许能提供一些眉目。
 
 马国榴梿收购价跳水，新加坡榴梿商贩也趁机推出许多超低价榴梿。（新明日报）
 
@@ -5906,11 +5728,13 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 在猫山王的盛产地彭亨，部分收购价甚至来到每公斤平均在10令吉以下，与过往荣景的80令吉一公斤不可同日而语。
 
+最后，是猫山王的“中国因素”。
+
 猫山王这几年身价大涨，和中国人追捧榴梿脱不了干系，尤其猫山王这一高档货，更犹如高级奢侈品的存在。
 
-中国近年来经济状况不佳，民间消费欲望不高，连带使当地人对榴梿需求减少，尤其对价格偏高的猫山王，更不再像过去那样轻易买单。
+但成也中国，败也中国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5667eca3a72f219dd6ce978712252a2e21fb24348b7ba690807dcd33ac98d084&q=75" alt="中国消费者对名种榴梿的需求不再如过往强劲。"></div><p align="center"><em>中国消费者对名种榴梿的需求不再如过往强劲。</em></p>
+中国近年来经济状况不佳，民间消费欲望不高，连带使当地人对榴梿需求减少，尤其对价格偏高的猫山王，更不再像过去那样轻易买单。
 
 中国消费者对名种榴梿的需求不再如过往强劲。（互联网）
 
@@ -5924,13 +5748,13 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 据分析，泰国和越南生产的猫山王虽是未熟先摘，和马国猫山王的风味有所差异，但由于价格更便宜，精打细算的中国消费者难免会想要尝试，进而冲击马国猫山王在中国的买气。
 
-物以稀为贵，如今猫山王多了，不再洛阳纸贵。
+综上，此次猫山王大跌价，大致可理解为：
 
 但这是否意味着新马一带热爱猫山王的老饕从此享有“榴梿自由”？
 
-据相关专家及业者估计，马国这一季的榴梿产季将在接下来一两周结束，随着产量减少，猫山王等榴梿品种的价格预料将回扬。
+那倒未必。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F6e80344cdfc73f1a1a570be20e4470c52b63e3b7840b50257de810c029af2497&q=75" alt="猫山王便宜卖的盛况还能维持多久？"></div><p align="center"><em>猫山王便宜卖的盛况还能维持多久？</em></p>
+据相关专家及业者估计，马国这一季的榴梿产季将在接下来一两周结束，随着产量减少，猫山王等榴梿品种的价格预料将回扬。
 
 猫山王便宜卖的盛况还能维持多久？（互联网）
 
@@ -5942,17 +5766,13 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 无论如何，就目前而言，无疑仍是轻松入手猫山王大快朵颐的最佳时机，老饕们及时行乐就要趁现在！
 
-標籤：榴梿、猫山王、价格、新加坡、马来西亚
+榴梿 猫山王 价格 新加坡 马来西亚
 
 
 ---
 ### 研究：两岁前过度使用屏幕的青少年决策力减弱，还变得更焦虑
 
-*2025-12-31 09:53｜侯佩瑜*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0d36e17acf73f808790e0f6d432b362c7cf7bf4c214164ae5e6e61f4eb65764d&q=75" alt="一面吃饭一面滑手机，似乎成了许多孩子的常态。"></div><p align="center"><em>一面吃饭一面滑手机，似乎成了许多孩子的常态。</em></p>
-
-一面吃饭一面滑手机，似乎成了许多孩子的常态。（海峡时报示意图）
+*2025-12-31 09:53*
 
 从校园到政府，各方都在加紧出手，遏制孩童过度使用手机与社交媒体的趋势。
 
@@ -5962,7 +5782,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 放眼海外，澳大利亚更是开创全球先例，自12月10日起强制社交媒体公司移除16岁以下青少年的账号，以保障他们拥有一个更健康、更完整的童年。邻国马来西亚也表明，计划从明年起推出类似限制措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fccc4a1fb1fedcf50344667bb54572f0284b226b37c04d24853824e543f9db6a4&q=75" alt="学生使用手机。"></div><p align="center"><em>学生使用手机。</em></p>
+孩童过度使用手机，其影响究竟有多深远？
 
 学生使用手机。（海峡时报）
 
@@ -5974,25 +5794,17 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 研究追踪了来自“新加坡健康成长追踪研究”（GUSTO）的168名儿童，对孩童在4岁半、6岁、7岁半三个年龄节点进行大脑核磁共振（MRI）扫描检查，勾勒出从婴儿期屏幕接触到青少年心理健康之间可能存在的反应路径。
 
-孩子如果在2岁前接触屏幕时间较长，受到屏幕带来的感官刺激可能较强烈，大脑中负责视觉处理和认知控制的神经网络，会表现出“加速成熟”的迹象。当孩子到了8岁半时，“加速成熟”会导致大脑神经网络得花更多时间做判断，认知效率和灵活性也会随之下降，以致他们到13岁时，会变得更焦躁
+研究发现：
 
-但情况并非无可挽回，若父母从孩子三岁起经常为他们阅读，婴儿期屏幕使用与大脑发育改变之间的关联会明显减弱
+* 孩子如果在2岁前接触屏幕时间较长，受到屏幕带来的感官刺激可能较强烈，大脑中负责视觉处理和认知控制的神经网络，会表现出“加速成熟”的迹象。当孩子到了8岁半时，“加速成熟”会导致大脑神经网络得花更多时间做判断，认知效率和灵活性也会随之下降，以致他们到13岁时，会变得更焦躁
+
+* 但情况并非无可挽回，若父母从孩子三岁起经常为他们阅读，婴儿期屏幕使用与大脑发育改变之间的关联会明显减弱
 
 研究聚焦婴儿期，也就是大脑发育最快、最容易受到环境影响的关键窗口。在这一阶段，孩子接触屏幕的时长与类型，很大程度上取决于父母与照护者的认知，以及他们的育儿方式和日常实践。
 
 项目负责人、新科研人类发展与潜能研究院首席科学家陈爱萍博士接受媒体采访时进一步解释说：
 
-“重点并不在于某一项特定活动，而在于与孩子做一些能引起他们兴趣的事情。比如，你喜欢搭乐高积木，就和孩子一起搭；喜欢户外跑步，就带孩子一起跑；喜欢游泳，就和孩子一起下水。做一些全家都享受的活动，这能够抵消屏幕使用带来的影响。”
-
-虽然许多人可能认为早熟或发育加速通常对大脑发育有益，但事实并非如此。 生命的最初几年是大脑开始学习真实世界经验的关键时期。孩子们需要接触各种类型的环境刺激，而不仅仅是像屏幕上那样的过度视觉刺激。 虽然屏幕上的视频吸引眼球、视觉效果丰富，但它们并不能提供触觉、面部表情或双向互动的良好组合。
-
-当孩子在这一敏感发展期接触过多屏幕时，大脑会在视觉刺激集中的区域加速发育。大量信息都集中到负责视觉处理的大脑部分，从而可能导致其他关键脑区的发育出现异常。
-
-这项研究从生物学层面解释了为何在生命最初两年限制屏幕使用至关重要，同时也凸显了家长陪伴的重要性，显示亲子活动例如一起阅读，确实能够带来实质性的改变。虽然屏幕上的视频吸引眼球、视觉效果丰富，但它们并不能提供触觉、面部表情或双向互动的良好组合。
-
-这项研究从生物学层面解释了为何在生命最初两年限制屏幕使用至关重要，同时也凸显了家长陪伴的重要性，显示亲子活动例如一起阅读，确实能够带来实质性的改变。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F20bf09cbd593947f14413935c5fafefbf0c52304eeeaa71f4032d48861e211a3&q=75" alt="大人手机不离手，孩子也难免跟着用？"></div><p align="center"><em>大人手机不离手，孩子也难免跟着用？</em></p>
+陈爱萍博士也指出，
 
 大人手机不离手，孩子也难免跟着用？（海峡时报）
 
@@ -6006,11 +5818,11 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 要完全避开数码世界无法办到，只能靠家长在实际生活中如何管理孩子的屏幕使用。
 
-“我们想传递的信息是：要负责任地使用屏幕时间，让孩子参与其中，而不是只是被动观看视频、被视觉刺激轰炸。我们希望孩子能在父母的陪伴下去理解和处理信息。我们不应把屏幕时间视为敌人。” “家长可以采取的一些小步骤包括：通过选择视觉刺激较少的节目来调控内容……或者在孩子使用屏幕时积极参与，让孩子不是单纯被动观看和处理节目信息。”
+该论文第一撰写人高级科学家黄沛博士说：
 
 当局建议，3岁至6岁孩童每天在校外使用电脑和手机等数码设备的屏幕时间不应超过一小时，7岁至12岁每天使用时长不超过两小时，除非与学习课业有关。
 
-標籤：孩童、手机、屏幕时间
+孩童 手机 屏幕时间
 
 
 ---
@@ -6176,13 +5988,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 ---
 ### 白宫历任总统铭牌沦为特朗普“复仇”工具　媒体立即打脸
 
-*2025-12-20 02:01｜许耀泉*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb114a24ae244a5f6c44e1ae86ae6b68cd495e64f1f8a4edab8470e7827fa08c8&q=75" alt="白宫总统星光大道的历任总统肖像之下，添加了一些铭牌，评论历任总统的功过。"></div><p align="center"><em>白宫总统星光大道的历任总统肖像之下，添加了一些铭牌，评论历任总统的功过。</em></p>
-
-白宫总统星光大道的历任总统肖像之下，添加了一些铭牌，评论历任总统的功过。（路透社）
-
-“我不认为他一起身就想着要报复，但只要有机会，他都不会放过。”
+*2025-12-20 02:01*
 
 白宫幕僚长怀尔斯（Susie Wiles）接受《名利场》（Vanity Fair）杂志采访时，这样形容其老板美国总统特朗普，访谈内容于12月16日刊登。
 
@@ -6192,11 +5998,9 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 据《纽约时报》观察，铭牌上形容历任总统功绩的文字“准确度参差不齐”，或褒或贬，取决于其所属党派和特朗普对他们的看法。
 
-“在特朗普总统历史性参选之前，里根就是特朗普总统的粉丝。特朗普总统也是同样是他的粉丝！”
+例如，里根的铭牌写着：
 
 奥巴马的简介可就没那么友善，除了称他为“美国史上最具争议的政治人物之一”，还包括了特朗普常用来称呼他的中间名“侯赛因”（Hussein）。值得一提的是，特朗普曾挑起奥巴马不在美国出生的阴谋论。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F429ffaa17ed134e42565ef7c94e061fe3090c3d6d58bf7de03d6c4ffa9c8e44e&q=75" alt="奥巴马肖像下的铭文称，美国经济在奥巴马任内“停滞不前”，奥巴马还“批准了差劲之极的伊朗核子协议，签署了单方面的巴黎气候协定，两者后来被特朗普总统终结”。"></div><p align="center"><em>奥巴马肖像下的铭文称，美国经济在奥巴马任内“停滞不前”，奥巴马还“批准了差劲之极的伊朗核子协议，签署了单方面的巴黎气候协定，两者后来被特朗普总统终结”。</em></p>
 
 奥巴马肖像下的铭文称，美国经济在奥巴马任内“停滞不前”，奥巴马还“批准了差劲之极的伊朗核子协议，签署了单方面的巴黎气候协定，两者后来被特朗普总统终结”。（路透社）
 
@@ -6204,13 +6008,9 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 此前，特朗普在原应放置拜登肖像的位置，挂上一支自动签名笔的照片，暗指今年1月卸任时已82岁的拜登，已年老体衰得搞不清自己签署的文件内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F4e69fcb9038fee35f27e6d96521cb4092fc048ec4352046750faef5128335c18&q=75" alt="拜登肖像被一支自动签名笔取代，下方的铭文也对他极尽嘲讽和抨击之能事。"></div><p align="center"><em>拜登肖像被一支自动签名笔取代，下方的铭文也对他极尽嘲讽和抨击之能事。</em></p>
-
 拜登肖像被一支自动签名笔取代，下方的铭文也对他极尽嘲讽和抨击之能事。（路透社）
 
 特朗普本人的铭牌则将其称赞得天上有、地下无，说他在八个月内结束了八场冲突，还吸引了数万亿美元的投资，甚至“击败”了通胀。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb7e7530f06929c1d2ed08f7102deef399efa69db5a344b1d8b923b8972b1850e&q=75" alt="特朗普铭牌满是褒扬、溢美之词。"></div><p align="center"><em>特朗普铭牌满是褒扬、溢美之词。</em></p>
 
 特朗普铭牌满是褒扬、溢美之词。（路透社）
 
@@ -6230,101 +6030,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 从这些铭牌来看，比较能确定的一点是怀尔斯对特朗普“一有机会（复仇）就不会放过”的评价，可说完全准确。
 
-標籤：美国总统、特朗普、拜登、奥巴马、白宫
-
-
----
-### 新加坡的信用卡逾期欠款破90亿新元创10年新高　趋势令人担忧
-
-*2025-12-18 08:30｜张丽苹*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F95173cd89441d57ef6930de60d121f173fd5da708e41fae91b890ab95ddd4588&q=75" alt="（示意图）拥有更多信用卡不等同于拥有更多钱，而是必须承担更多债务。"></div><p align="center"><em>（示意图）拥有更多信用卡不等同于拥有更多钱，而是必须承担更多债务。</em></p>
-
-（示意图）拥有更多信用卡不等同于拥有更多钱，而是必须承担更多债务。（海峡时报）
-
-新加坡的信用卡逾期欠款额在2025年的第三季度已突破90亿新元，创10年新高！
-
-这并非好现象，说明有不少新加坡信用卡用户，并非当月结清卡债，而是让卡债自动逾期，滚动至下个月甚至更长时间以后才结清。
-
-这类逾期卡债金额，从2021年第二季度的51.9亿新元攀升至如今的90多亿新元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F035695644a003125998bb098bb9a20e510953fb3076a9a95edee6691a5399a81&q=75" alt="逾期卡债金额，从2021年第二季度开始攀升。"></div><p align="center"><em>逾期卡债金额，从2021年第二季度开始攀升。</em></p>
-
-逾期卡债金额，从2021年第二季度开始攀升。（新加坡统计局官网截图）
-
-总刷卡额也从2025年第一季度的243亿新元，增至第三季度的258亿新元。与10年前的130亿新元相比翻了一倍。
-
-值得一提的是，今年7月融资服务平台ROSHI的另一项调查数据则显示，在东南亚和邻近市场中，新加坡信用卡负债水平最高，人均信用卡债务为5335新元，占平均月收入的86%，一度引发市场对“透支式生活”的关注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F4cf890e58749cef842110d41b2141b2d100a667c8ef4658d4c09cedcdb96358a&q=75" alt="（联合早报）"></div><p align="center"><em>（联合早报）</em></p>
-
-与新加坡收入水平相近的香港，平均卡债仅为2496新元，占收入比重的41%，相比之下更为谨慎。
-
-说回新加坡统计局的最新数据，目前的逾期卡债占总刷卡额的约34.8%，比例并不低。
-
-若将90多亿逾期欠款与609万5333名新加坡信用卡主卡用户平摊，每张主卡的逾期欠款约为人均1488新元。
-
-但实际上，大部分新加坡信用卡用户（约60%）都习惯当月结清卡债，以免支付高昂年利率和逾期付款费。
-
-这即意味着，那些背负逾期卡债的信用卡用户的平均欠债金额，实际上更接近人均3722新元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3faa4b1f2353be98d09bc558bd21f08cc7ef16b3e597d85e81827e7affc436d8&q=75" alt="（示意图）逾期支付卡债很快就会利滚利债台高筑。"></div><p align="center"><em>（示意图）逾期支付卡债很快就会利滚利债台高筑。</em></p>
-
-（示意图）逾期支付卡债很快就会利滚利债台高筑。（海峡时报）
-
-在新加坡，信用卡的偿还利率通常在25%至28%年利率（APR）之间。如果连每月最低付款额（一般是50新元）也未能偿还，那年利率一般会超过30%。
-
-以3000新元逾期拖欠卡债、25%APR为例，来计算一下。
-
-每日利率 = 0.25 / 365天 = 约 0.0006849
-
-总利率金额 = 3000 x 0.0006849 x 30 = 约 61.64 新元
-
-也就是说，拖欠一个月没还清卡债，下个月就得多付约62新元。
-
-如果30天后又再逾期欠款，那利率就会在3062元的基础上继续利滚利。
-
-红蚂蚁的小伙伴初踏入社会时，曾因忘了更改地址无法及时收到信用卡账单（当时信用卡账单只能邮寄）而拖欠三个月信用卡债。结果银行立即派人上门追债，搞到小伙伴差点名誉扫地。付完卡债后，赶紧取消了那家银行的所有信用卡。
-
-其实信用卡的性质与“高利贷”有些类似，只要有借有还（每月全额付清）就再借不难。一旦有借无还，就会利滚利债台高筑。
-
-截至2025年第二季度，新加坡的坏债（即难以偿还的债务）是1亿3190万新元。隐藏在这组数字背后是无数个宣告破产的个人与公司。
-
-新加坡国立大学李光耀公共政策学院政策研究所的张家绮博士告诉亚洲新闻台，无现金消费模式与追求高消费品的趋势，正在促进这类拖欠卡债的现象。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1fd5d59274ef2a19cdc526a0cf6e025da94498534568708f053f113c326e0a62&q=75" alt="在新加坡，拥有一辆名贵跑车就是身份地位的象征。"></div><p align="center"><em>在新加坡，拥有一辆名贵跑车就是身份地位的象征。</em></p>
-
-在新加坡，拥有一辆名贵跑车就是身份地位的象征。（海峡时报）
-
-“目前，新加坡社会确实强调，拥有某些高端物品，或拥有特定商品，才能彰显声望，赋予你某种地位象征。”
-
-这就造成了越来越多人认为，贷款购买昂贵物品是一种健康的财务行为。
-
-“人们一开始只是不断积累这些小额贷款和债务，最终当这些债务像滚雪球那样越滚越大时，他们才意识到自己已经无力偿还这笔开支。”
-
-无现金支付的普及，也导致很多人不会第一时间意识到自己到底刷掉了多少钱。
-
-张家绮博士说，因债台高筑不得不寻求帮助的新加坡人，年龄大多介于30岁至40岁。这群年轻人生活在一种“承担债务”是正常现象，而且每个月都会网购与订阅各种服务的年代，承担的债务不知不觉中不断扩大。
-
-“这促使他们花更多的钱，并利用信贷模式来享受他们想要的生活方式。这种趋势愈演愈烈，形成恶性循环。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1fbe730a91a21a928f836e5f245b34168ac01aa8f080bac2eb7636468e261540&q=75" alt="新加坡不同银行的信用卡。"></div><p align="center"><em>新加坡不同银行的信用卡。</em></p>
-
-新加坡不同银行的信用卡。（海峡时报）
-
-在新加坡，并非每张信用卡的年利率（APR）都介于25%至28%。
-
-有些信用卡的APR是0%，而且不同信用卡的年费、逾期款（Late Charge）及其他相关费用都不一样，不妨先做好市场调查再决定要申请或取消哪张信用卡。
-
-最好养成准时还款的习惯，每次都清还所有信用卡款项，而不只是支付最低款项，就能避免为余额支付利息。
-
-如果要一次过刷掉一大笔金额，先想一想有没有能力在下个月就付清整笔花费，若没有能力这么做，就应该选择分期付款，在几个月内付清，降低逾期欠款的风险。
-
-若觉得自我管理能力不强，可以要求银行给予较低的赊账限额（credit limit）来控制消费。总之量力而“刷”，避免过度消费，就是最佳防范。
-
-万一出现无法负担的拖欠卡债，可向新加坡信贷辅导服务寻求协助，启动债务管理计划、债务整合计划或者债务偿还计划，来解决债务问题。
-
-標籤：新加坡、信用卡、卡债、逾期偿还、欠债还钱
+美国总统 特朗普 拜登 奥巴马 白宫
 
 
 ---
@@ -6506,27 +6212,23 @@ YouGov的这项调查于今年10月20日至11月11日进行，一共有1006名�
 ---
 ### “收入低得离谱”　新加坡包裹快递员成了被压榨的一方？
 
-*2025-12-12 15:00｜张丽苹*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F69ddddd5b75c7f31797b1edafffe9c2edc6e542222da4ec35d7a8f114bddf7d6&q=75" alt="新加坡快递员在租屋楼下整理包裹。"></div><p align="center"><em>新加坡快递员在租屋楼下整理包裹。</em></p>
-
-新加坡快递员在租屋楼下整理包裹。（SPH Media Limited）
+*2025-12-12 15:00*
 
 12月12日（双12）是2025年最后一个“双日促销”购物狂欢节。在这样一个快递员忙着派送包裹的日子，亚洲新闻台却刊登了一则题为 “快捷低廉快递背后的隐形代价：新加坡包裹递送员为何纷纷不干了” 的新闻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F938172516a4b8745e41a976bf9cb7699c0bb20029c1af38bfe7d280ffd80aea6&q=75" alt="（亚洲新闻台截图）"></div><p align="center"><em>（亚洲新闻台截图）</em></p>
+（亚洲新闻台截图）
 
 从他们访问到的快递员口中，得以一窥这群在新加坡统称为平台员工（platform workers）鲜为人知的收入情况。
 
 综合受访快递员提供的详情，可以综合得出以下信息：
 
-疫情期间 ：递送一个包裹可赚1.8美元（约2.4新元），大概每天可赚取约400新元；
+* 疫情期间 ：递送一个包裹可赚1.8美元（约2.4新元），大概每天可赚取约400新元；
 
-2024年 ：每个包裹递送费降至1.6新元；
+* 2024年 ：每个包裹递送费降至1.6新元；
 
-2025年初 ：每个包裹递送费跌至0.8至1新元；
+* 2025年初 ：每个包裹递送费跌至0.8至1新元；
 
-2025年尾 ：每个包裹递送费约0.5新元；
+* 2025年尾 ：每个包裹递送费约0.5新元；
 
 在递送费骤跌的同时，快递公司还进一步强化了罚金制度。
 
@@ -6536,15 +6238,11 @@ YouGov的这项调查于今年10月20日至11月11日进行，一共有1006名�
 
 还有一家警告快递员在派送“特殊取件”（special handling parcels）时，一定要另外发短信通知顾客，一旦忘记就 必须支付1000新元罚金 ，而且是强制要求，没有商量的余地，也无法驳斥。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7255c95d03cbce4b8f3d69ce600c0b99b83f643bd5fb8ff732742bcab9e82255&q=75" alt="2025年11月9日，一名快递员在兀兰递送包裹。"></div><p align="center"><em>2025年11月9日，一名快递员在兀兰递送包裹。</em></p>
-
 2025年11月9日，一名快递员在兀兰递送包裹。（联合早报）
 
 受访的快递员说，一旦出现失误，别说一天的收入打水漂，可能一两个星期的收入全没了也说不定。
 
 22岁的Talya之前陪同母亲一起从事部分时间包裹派送工作。她说：
-
-“恕我直言，这类罚金要求超级荒谬，尤其是当我们派送一个包裹才赚取0.8新元的前提下。”
 
 正因如此，以往很多从事快递工作的本地退休人士都纷纷离开了这一行，因为那份收入已经不是微薄，而是“刻薄”了。
 
@@ -6554,21 +6252,11 @@ YouGov的这项调查于今年10月20日至11月11日进行，一共有1006名�
 
 南洋理工大学经济学助理教授蔡耀辉受访时说：
 
-“一旦顾客习惯了这种高水平的便捷，就很难会调低期望值。他们完全看不到这最后一程快递服务的真实成本。”
-
 新加坡快递行业目前陷入了一个恶性循环： 送货时间窗口越变越短、递送包裹量越变越多、顾客对延迟送货完全是零容忍态度。
 
 身为快递承包方的Lyn指出，这种又要马儿跑，又要马儿不吃草的苛刻条件根本请不到新加坡人来从事快递员。
 
-“顾客想少付钱、快收货，不愿支付高昂送货费，这点很正常。但将心比心，设想你是快递员，你去派送一个包裹，只赚取0.5新元，还得被顾客骂，谁想做？”
-
 Talya则希望新加坡人能够尽快改变“顾客为王”的观念，不要看轻或侮辱这些快递员。
-
-“好几次，我和母亲的尊严都被狠狠践踏，那些没有礼貌的顾客辱骂我们，我们完全无能为力，因为担心对方会向公司投诉我们。”
-
-“我觉得很不幸的是，有些顾客瞧不起快递员，认为他们的身份与工作低贱，完全没有意识到他们的重要性。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F65ae6bdb3ee202a74dec5a510a8d54d6dbd727366913b95e5937b1cf14d5eede&q=75" alt="政府组屋底层摆放一地，等着派送的包裹。"></div><p align="center"><em>政府组屋底层摆放一地，等着派送的包裹。</em></p>
 
 政府组屋底层摆放一地，等着派送的包裹。（STOMP）
 
@@ -6582,8 +6270,6 @@ Talya则希望新加坡人能够尽快改变“顾客为王”的观念，不要
 
 一旦有外籍客工被发现非法从事平台工作，他们将面对最高2万新元罚款，或最长2年监禁，或两者兼施，并可能被禁止入境新加坡。教唆怂恿他们这么做的新加坡人，也必须面对同样刑罚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fc26736eb9a4139601c6acfec266f45c8ad24988d4259427270c3d84478b72fdf&q=75" alt="有网民在脸书上传2025年农历新年期间，组屋楼下的“包裹山”。"></div><p align="center"><em>有网民在脸书上传2025年农历新年期间，组屋楼下的“包裹山”。</em></p>
-
 有网民在脸书上传2025年农历新年期间，组屋楼下的“包裹山”。（Andrews Xavier ）
 
 有快递公司已经意识到这些“隐形代价”的严重性，开始采取补救措施。
@@ -6594,25 +6280,19 @@ Talya则希望新加坡人能够尽快改变“顾客为王”的观念，不要
 
 只要收入和福利均到位，相信新加坡人回归快递服务行业的那天，应该能够到来。
 
-標籤：新加坡、平台人员法案、送货员、包裹、快递员、快递
+新加坡 平台人员法案 送货员 包裹 快递员 快递
 
 
 ---
 ### 动物热爱者协会陷入危机：做慈善要满腔热忱也要客观冷静
 
-*2025-12-12 01:47｜许耀泉*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8faf806b7c6a0baaff86b2f35e5c66678686bbc5763d00ad0d16ccda6e732ef6&q=75" alt="动物热爱者协会位于双溪登加动物之家的场地。"></div><p align="center"><em>动物热爱者协会位于双溪登加动物之家的场地。</em></p>
-
-动物热爱者协会位于双溪登加动物之家的场地。（联合早报）
+*2025-12-12 01:47*
 
 我们常以“好心做坏事”形容人们出自好心去做某件事，但效果适得其反的情况，动物热爱者协会（Animal Lovers League，简称ALL）最近陷入财务危机，还接受慈善总监调查的始末，不免令人想起这句话。
 
 ALL之所以近日成为媒体焦点，是因为无法妥善照料猫狗，以及拖欠当局超过50个月租金，因此被国家公园局属下的动物与兽医事务组（Animal and Veterinary Services，简称AVS）要求，尽快搬离位于双溪登加的动物之家（The Animal Lodge）。
 
 AVS在12月8日的记者会上透露，去年12月接获多名义工反馈，指ALL存在动物健康与福利问题，检查后发现多项令人担忧的情况，包括笼舍卫生不达标、生病动物未获充分治疗、部分动物须立刻接受兽医诊治等等。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ff03713489e4379d192bee91ea20691367cb97d3a83d0e9250cdaf0d837450b43&q=75" alt="当局检查ALL场地时，发现地板和水碗都有动物的排泄物未及时清理，一些生病或受伤的动物也没有及时得到救治。"></div><p align="center"><em>当局检查ALL场地时，发现地板和水碗都有动物的排泄物未及时清理，一些生病或受伤的动物也没有及时得到救治。</em></p>
 
 当局检查ALL场地时，发现地板和水碗都有动物的排泄物未及时清理，一些生病或受伤的动物也没有及时得到救治。（国家公园局提供）
 
@@ -6625,8 +6305,6 @@ ALL成立于2002年，在2015年1月起注册成为慈善机构，定期向公�
 ALL联合创办人兼财务主管莫罕（Mohan Div，60岁）与创办人兼主席凯茜（Cathy Lee Sai Lang Strong，78岁）12月10日接受媒体访问时说，除了高额成本（尤其是动物的医疗费用），加上冠病疫情后捐款锐减，越来越多人将年老病重的宠物遗弃在ALL在动物之家的单位，协会又秉持“不杀”概念，负担越来越重。
 
 协会目前还欠下总共约50万元的债务，希望能在明年1月6日前解决部分财务问题。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F38ce2fa0542e1f1362a2eddd0fa7f2ba0062168665a9c565ec20302bcb166ed4&q=75" alt="ALL创办人莫罕（左）与凯茜（右）12月10日在动物之家接受媒体访问。"></div><p align="center"><em>ALL创办人莫罕（左）与凯茜（右）12月10日在动物之家接受媒体访问。</em></p>
 
 ALL创办人莫罕（左）与凯茜（右）12月10日在动物之家接受媒体访问。（联合早报）
 
@@ -6646,21 +6324,11 @@ ALL创办人莫罕（左）与凯茜（右）12月10日在动物之家接受媒�
 
 红蚂蚁从中挑出几个关键句，大家不妨试试能否听出什么弦外之音：
 
-“他们问我，是否还能经营下去；我说AVS会要求他们提出一份 具体计划 ，显示它们能照顾好动物的福利，同时维持可持续的财务状况。”
-
-“如果他们没有信心能运营下去，就应该考虑与另一个非营利组织合并， 扮演支援的角色 。”
-
-“他们问我能不能帮他们筹款......我可以协助筹款，但他们必须先拟出 可持续的行动计划 ，慈善总监的调查也必须妥善完成，否则我也难以请人出手相助。”
-
-“莫罕， 筹钱不只是为了要偿还欠款，还必须应付未来的经费。 ”
-
-“我知道你们（指ALL团队）都是诚恳的人。问题是，（你们）可能没有好好规划财务， 你们需要一个情感上没那么投入的人来替你们处理财务 这个环节。你们的 目标必须跟能力相匹配 ，不然也无法做善事。”
-
 以上几句结合ALL的现状，问题就显而易见了。
 
 ALL目前除了停止收容动物，也正在缩小规模。当局也正在和其他动物福利团体和个人救助者合作，妥善安置ALL所照料的170只猫狗。
 
-標籤：动物、慈善机构、尚穆根、动物热爱者协会、国家公园局、流浪狗
+动物 慈善机构 尚穆根 动物热爱者协会 国家公园局 流浪狗
 
 
 ---
@@ -6814,11 +6482,7 @@ Daniel Tan没有对此表态，但刘温川表示，只要业主不涨租金，�
 ---
 ### 全球首例！澳洲禁止16岁以下使用社媒　各国包括新加坡都在观察成效
 
-*2025-12-10 15:14｜李国豪*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Faf79d77b7a44181e05862cbcf82f45222af8e3a1ab25d366e9d2d30dc02a6d76&q=75" alt="澳洲成为首个禁止16岁以下青少年使用社媒的国家，新加坡会跟进吗？"></div><p align="center"><em>澳洲成为首个禁止16岁以下青少年使用社媒的国家，新加坡会跟进吗？</em></p>
-
-澳洲成为首个禁止16岁以下青少年使用社媒的国家，新加坡会跟进吗？（联合早报）
+*2025-12-10 15:14*
 
 澳大利亚今日（10日）正式成为全球首个对16岁以下者实施社交媒体禁令的国家。
 
@@ -6832,8 +6496,6 @@ Daniel Tan没有对此表态，但刘温川表示，只要业主不涨租金，�
 
 值得一提的是，澳洲相关法律针对的是 服务提供者 ，而非服务使用者。
 
-社媒平台如Meta等公司必须采取合理的步骤，确保没有16岁以下孩童使用他们的服务，否则将面临高达4950万澳元（4258万新元）的罚款。
-
 反之，父母和未达年龄使用社媒的小孩不会因此而受罚。
 
 所谓的合理步骤，即各大平台必须在用户注册时进行年龄验证。
@@ -6846,8 +6508,6 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 此外，社媒平台也可能根据使用者浏览内容的习惯来“揪出”可能在当地未达合法使用社媒服务年龄的用户。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0196044feec500ae26d6e64a9799ce5752b00b085dfd97dd37dbc9ae21491014&q=75" alt="社媒平台必须在澳洲针对用户年龄以合理步骤进行验证。"></div><p align="center"><em>社媒平台必须在澳洲针对用户年龄以合理步骤进行验证。</em></p>
-
 社媒平台必须在澳洲针对用户年龄以合理步骤进行验证。（路透社）
 
 澳洲国会去年通过这项法律后，是否应该禁止16岁以下孩童使用社媒的辩论持续不断。
@@ -6857,8 +6517,6 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 但也有反对声音指出，这种一刀切的禁令可能适得其反，导致青少年在没有正常管道的情况下另辟蹊径，使用不受监管的其他平台，结果反而接触到更多有害内容。
 
 同时，反对者也指出，禁令或导致青少年被剥夺言论表达自由及社交渠道，进而陷入更深层的心理及社交压力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F2f58470213d919403a3416757ee3f82c30d7e5e250183cc27d20b5e24110fdd8&q=75" alt="关于禁止16岁以下青少年使用社媒的利弊，澳洲社会及全球各地目前仍未有较大共识。"></div><p align="center"><em>关于禁止16岁以下青少年使用社媒的利弊，澳洲社会及全球各地目前仍未有较大共识。</em></p>
 
 关于禁止16岁以下青少年使用社媒的利弊，澳洲社会及全球各地目前仍未有较大共识。（路透社）
 
@@ -6874,25 +6532,19 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 大多数本地家长都会尝试引导孩子使用电子设备，但只有37%的家长对自己引导孩子的能力有信心。因此，有超过半数的家长希望政府给予更多支持，以协助他们管理孩子的数码活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1070d1dd2fdf64ac96d0221e33a15dce540a49709f123446ae28e3bbacdfb982&q=75" alt="如何防止青少年被网络上的有害内容荼毒，是各国政府都很头痛的问题。"></div><p align="center"><em>如何防止青少年被网络上的有害内容荼毒，是各国政府都很头痛的问题。</em></p>
-
 如何防止青少年被网络上的有害内容荼毒，是各国政府都很头痛的问题。（海峡时报）
 
 无论如何，新加坡和其他国家在考虑是否跟进澳洲的社媒禁令前，势必也得慎重考虑可能随之而来的风险，尤其禁令是否可能适得其反，反倒迫使更多青少年转向其他不受监管的平台，并接触到更多有害内容。
 
 作为全球首个进行这场“大型社会实验”的国家，澳洲禁止16岁以下者使用社媒的政策成败，将为其他也有意保护青少年，免受社媒有害内容伤害的国家提供借鉴。
 
-標籤：澳洲、社交媒体、禁令、16岁、新加坡
+澳洲 社交媒体 禁令 16岁 新加坡
 
 
 ---
 ### 在东南亚遭遣返的10万名中国人　回国后重操旧业专骗外国人？
 
-*2025-12-09 11:30｜红蚂蚁团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb153b91ef3ef4afdecccd7eb3d74e42d1f207574aec445d6123fc96e38f23bff&q=75" alt="缅甸当局在今年11月的执法行动中缴获近一万个手机和电子设备。诈骗园区内的办公室墙上还贴有“拼搏上进、实现梦想”的激励标语。"></div><p align="center"><em>缅甸当局在今年11月的执法行动中缴获近一万个手机和电子设备。诈骗园区内的办公室墙上还贴有“拼搏上进、实现梦想”的激励标语。</em></p>
-
-缅甸当局在今年11月的执法行动中缴获近一万个手机和电子设备。诈骗园区内的办公室墙上还贴有“拼搏上进、实现梦想”的激励标语。（脸书截图）
+*2025-12-09 11:30*
 
 过去两年，预计有10万名在东南亚各地从事诈骗的中国籍人士被遣返回中国。
 
@@ -6900,15 +6552,9 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 杰森说，这一大批人返回中国后，因为有案底难以找到正当职业。但是在犯罪集团眼里，他们的案底却是最佳“简历”，双方皆有所求，一拍即合，于是多数都重操旧业。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8fb5f6a67b411ba4adb122cf640243f7c3daea08530703a5907f52933e805cf7&q=75" alt="“全球打击跨国有组织犯罪倡议”（Global Initiative Against Transnational Organized Crime，简称GIATOC）高级专家杰森·托尔（Jason Tower）。"></div><p align="center"><em>“全球打击跨国有组织犯罪倡议”（Global Initiative Against Transnational Organized Crime，简称GIATOC）高级专家杰森·托尔（Jason Tower）。</em></p>
-
 “全球打击跨国有组织犯罪倡议”（Global Initiative Against Transnational Organized Crime，简称GIATOC）高级专家杰森·托尔（Jason Tower）。（美国之声）
 
-“越来越多称为‘杀洋盘’的犯罪集团窝点，在一个个中国城市里出现。”
-
 无独有偶，中国公安部12月8日也在 其微信公众号上发布消息 称，自12月1日起，又有1178名缅甸妙瓦底地区的中国籍涉电诈犯罪嫌疑人，分批次被中国公安机关经泰国押解回国。
-
-“据统计，自今年2月20日中缅泰联合开展缅甸妙瓦底地区涉电诈犯罪嫌疑人遣返押解工作以来，已有6600余名中国籍涉电诈犯罪嫌疑人被押解回国，对境外电诈犯罪集团形成强大震慑。”
 
 这个数字虽看似与杰森·托尔所说的两年内10万人有不小的差距，但毕竟6600人只涵盖缅甸一国。杰森的数据包括整个东南亚，范围更广、时间也更长。
 
@@ -6916,15 +6562,11 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 公安部强调，这些犯罪嫌疑人 在境外势力庇护下 ，组织招募人员， 长期实施针对中国公民 的电信网络诈骗犯罪活动，诈骗数额巨大，性质极其恶劣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fc870fb764a2a0999035579c42907ea9dab7519fa32912588bf526f04dd4b4e27&q=75" alt="（微信公众号：公安部）"></div><p align="center"><em>（微信公众号：公安部）</em></p>
+（微信公众号：公安部）
 
 联合国报告的数据显示，2023年在东南亚和东亚地区被诈骗的受害者，受骗金额高达到370亿美元。
 
 今年2月，央视一档节目拉队去山东曹县追踪当地公安如何捣毁一个“杀洋盘”窝点。当时被警方“一锅端”的犯罪集团内的一名董姓嫌疑人，说了一段颇有意思的话。
-
-“我当时也是鬼迷心窍了， 以为中国人不骗中国人，只骗外国人就没人管 ，然后就想试试，没想到这么快就被警察抓住了，现在也是非常后悔。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb182cbe355d63b6254f0adf8d8d05c7cce28e23fae518785167e6f060cf19d38&q=75" alt="《缅甸环球新光报》称，持柬埔寨护照的中国公民佘智江名下的“亚太新城”，是运营水沟谷地区诈骗园区的“涉案公司”。图为缅军政府11月18日到水沟谷的诈骗园区展开突袭行动后，现场一片狼藉。"></div><p align="center"><em>《缅甸环球新光报》称，持柬埔寨护照的中国公民佘智江名下的“亚太新城”，是运营水沟谷地区诈骗园区的“涉案公司”。图为缅军政府11月18日到水沟谷的诈骗园区展开突袭行动后，现场一片狼藉。</em></p>
 
 《缅甸环球新光报》称，持柬埔寨护照的中国公民佘智江名下的“亚太新城”，是运营水沟谷地区诈骗园区的“涉案公司”。图为缅军政府11月18日到水沟谷的诈骗园区展开突袭行动后，现场一片狼藉。（脸书截图）
 
@@ -6940,21 +6582,19 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 美国官员预测，美国人在2024年被诈骗了约100亿美元，金额比2023年增加了66%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5cf224070077eb930226039ef6825cf06c6ad492aab9f8557797710b704c2698&q=75" alt="今年5月在新加坡被冒充“中国官员”的人骗走4万新元的男子受访时透露，对方告诉他，他的银行卡涉嫌洗钱，必须提交7万新元的保释费，情急之下他就转了4万元给骗子。"></div><p align="center"><em>今年5月在新加坡被冒充“中国官员”的人骗走4万新元的男子受访时透露，对方告诉他，他的银行卡涉嫌洗钱，必须提交7万新元的保释费，情急之下他就转了4万元给骗子。</em></p>
-
 今年5月在新加坡被冒充“中国官员”的人骗走4万新元的男子受访时透露，对方告诉他，他的银行卡涉嫌洗钱，必须提交7万新元的保释费，情急之下他就转了4万元给骗子。（海峡时报）
 
 杰森·托尔说，如今中国境内的诈骗集团正在改变策略，大肆宣传“骗外国人就是爱国”的行为，名正言顺打着爱国口号来诈骗。
-
-“你应该有看过一些网红发布这类内容的视频……大谈特谈爱国诈骗。有些犯罪集团还声称‘骗外国人不算犯罪’，只要集中以外国人为目标就不会被逮捕起诉。”
 
 该现象已严重恶化至中国公安部不得不定期开展公众教育， 强调：骗外国人依然是犯罪 ，并在2021年和2023年展开大规模逮捕行动，瓦解这些“杀洋盘”犯罪窝点。
 
 以前是“老乡见老乡，两眼泪汪汪”，后来演变成“老乡见老乡，骗你没商量”，如今又发展成“老乡骗老外，爱国宰杀洋”，可见诈骗者也在不断 upgrade 自己，一旦卸下防备，就只能等着被宰。
 
+红蚂蚁不免想到这句脑筋急转弯：
+
 只要不相信对方，他就算再真心也骗不到你。但现实中，往往道高一尺魔高一丈。
 
-標籤：诈骗、中国、缅甸
+诈骗 中国 缅甸
 
 
 ---
@@ -7118,11 +6758,21 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 ---
 ### 香港宏福苑大火后续：民众欲言又止自嘲“不好多讲”
 
-*2025-12-05 15:45｜李国豪*
+*2025-12-05 15:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fdea51db9ee4a98f448385239d4d2976cb7df55f4a2f93d71fd20761c4b52da54&q=75" alt="香港日前发生数十年来最严重的火患。"></div><p align="center"><em>香港日前发生数十年来最严重的火患。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=1200&ssl=1&quality=75" alt="Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+新闻 香港宏福苑大火后续：民众欲言又止自嘲“不好多讲”
+
+李国豪
+
+发布:2025年12月05日 23:45
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fdea51db9ee4a98f448385239d4d2976cb7df55f4a2f93d71fd20761c4b52da54&q=75" alt="Image 14: 香港日前发生数十年来最严重的火患。"></div><p align="center"><em>Image 14: 香港日前发生数十年来最严重的火患。</em></p>
 
 香港日前发生数十年来最严重的火患。（路透社）
+
+维稳大于一切
 
 香港新界大埔宏福苑大火至今已造成159人死亡。
 
@@ -7136,7 +6786,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 针对民间要求究责、追查真相、检讨制度缺失的声音，港府的回应，是以国安为由，逮捕追责人士、打击质疑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb7b59858e26aab36c8ccce3cee45cb78f0c675465e2f18947bf12175d74d36a1&q=75" alt="宏福苑大火引发香港社会对建筑安全及监管缺失的担忧。"></div><p align="center"><em>宏福苑大火引发香港社会对建筑安全及监管缺失的担忧。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb7b59858e26aab36c8ccce3cee45cb78f0c675465e2f18947bf12175d74d36a1&q=75" alt="Image 15: 宏福苑大火引发香港社会对建筑安全及监管缺失的担忧。"></div><p align="center"><em>Image 15: 宏福苑大火引发香港社会对建筑安全及监管缺失的担忧。</em></p>
 
 宏福苑大火引发香港社会对建筑安全及监管缺失的担忧。（路透社）
 
@@ -7154,7 +6804,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 浸大校方更于昨日（4日）宣布无限期暂停学生会运作，并接管学生会管理的设施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F15de0bf750471a74c46a830557da3280e02c2f9d16d31fdfa39859ba6828c495&q=75" alt="浸会大学学生会悼念死者及要求伸张公义标语的告示板已被校方使用俗称“水马”的路障封堵。"></div><p align="center"><em>浸会大学学生会悼念死者及要求伸张公义标语的告示板已被校方使用俗称“水马”的路障封堵。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F15de0bf750471a74c46a830557da3280e02c2f9d16d31fdfa39859ba6828c495&q=75" alt="Image 16: 浸会大学学生会悼念死者及要求伸张公义标语的告示板已被校方使用俗称“水马”的路障封堵。"></div><p align="center"><em>Image 16: 浸会大学学生会悼念死者及要求伸张公义标语的告示板已被校方使用俗称“水马”的路障封堵。</em></p>
 
 浸会大学学生会悼念死者及要求伸张公义标语的告示板已被校方使用俗称“水马”的路障封堵。（法新社）
 
@@ -7168,7 +6818,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 一些评论指出，这处处是中国大陆式灾情管理的斧凿痕迹，“稳定压倒一切”的意味不言而喻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0b8297328c6c2ad1773d16b255977c4695f39ef9ec4f20dc5f4d7ec3b1e35145&q=75" alt="香港当局火速压制民间诉求，显示其维稳大于一切的思路。"></div><p align="center"><em>香港当局火速压制民间诉求，显示其维稳大于一切的思路。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0b8297328c6c2ad1773d16b255977c4695f39ef9ec4f20dc5f4d7ec3b1e35145&q=75" alt="Image 17: 香港当局火速压制民间诉求，显示其维稳大于一切的思路。"></div><p align="center"><em>Image 17: 香港当局火速压制民间诉求，显示其维稳大于一切的思路。</em></p>
 
 香港当局火速压制民间诉求，显示其维稳大于一切的思路。（路透社）
 
@@ -7180,21 +6830,17 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 但在维稳大于一切的氛围下，“不好多讲”恐怕是大多数港人此刻唯一能做的事。
 
-標籤：香港、宏福苑、火灾、维稳、究责、真相
+香港 宏福苑 火灾 维稳 究责 真相
+
+想分享你的文章？
 
 
 ---
 ### 印度航空再爆离谱操作　新航这项投资是否踩到雷？
 
-*2025-12-04 11:41｜李国豪*
+*2025-12-04 11:41*
 
-会坚持到底还是及早抽离？ 点击阅读全文。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F4de5c604dfae72aca3b215dd9a1a8876a624b2c8bb073c09e04bf9a13c48514a&q=75" alt="印度航空日前发现旗下一架货机“被遗忘”了长达13年。"></div><p align="center"><em>印度航空日前发现旗下一架货机“被遗忘”了长达13年。</em></p>
-
-印度航空日前发现旗下一架货机“被遗忘”了长达13年。（互联网）
-
-今年第二季度净利同比暴跌82.1%，降至5200万新元。 延续了第一个季度净利同比锐减58.8%至1亿8610万新元的颓势。
+新航近两个季度的成绩单令市场大失所望：
 
 罪魁祸首，是目前新航持有25.1%股份的印度航空（以下简称印航）。
 
@@ -7202,11 +6848,11 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 雪上加霜的是，印航何时能转亏为盈，目前看来仍是遥遥无期。
 
-面对印航这个“拖油瓶”，新航是要死撑，还是及早止损，认赔杀出？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3de896e7634b0213f5539d5200dc88c254eaea4474c74a4be8294651799d2326&q=75" alt="新航过去两个季度的财报表现深受印度航空拖累。"></div><p align="center"><em>新航过去两个季度的财报表现深受印度航空拖累。</em></p>
+因此，已有一些质疑指出，
 
 新航过去两个季度的财报表现深受印度航空拖累。（海峡时报）
+
+先回顾印航近日劣迹斑斑的记录。
 
 今年6月才曾发生260人丧生致命空难的印航，近日再因一宗离谱事件，登上新闻版面。
 
@@ -7222,8 +6868,6 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 连自家资产都能“遗忘”，显示印航的公司内部管理问题不小。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5348196c616e8d5c5af46b2ed17e19e9a776020b2a79900010ab781694576f51&q=75" alt="遭遗忘的印度航空货机。"></div><p align="center"><em>遭遗忘的印度航空货机。</em></p>
-
 遭遗忘的印度航空货机。（互联网）
 
 与此同时，据路透社周二（12月2日）报道，印度航空监管机构正对印航展开调查，原因是该公司曾在没有适航证的情况下，执飞一架飞机多达八次。
@@ -7232,9 +6876,9 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 一连串问题，加上今年6月客机失事的负面冲击仍未消散，使印航前景依然不容乐观。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1ddc2d1ca4b822bb7ad3045dfde888013b3bb2c2762b93275563ed8550976b9c&q=75" alt="今年6月印度航空一架从印度西部城市艾哈迈达巴德飞往英国伦敦的班机失事坠毁，造成机上241人及地面19人身亡。"></div><p align="center"><em>今年6月印度航空一架从印度西部城市艾哈迈达巴德飞往英国伦敦的班机失事坠毁，造成机上241人及地面19人身亡。</em></p>
-
 今年6月印度航空一架从印度西部城市艾哈迈达巴德飞往英国伦敦的班机失事坠毁，造成机上241人及地面19人身亡。（路透社）
+
+新航于2024年底正式成为印航股东。
 
 在这之前，新航在与印度塔塔集团（Tata Sons）合资的联营公司塔新航空（Vistara）持有49%股权，随着塔新航空和印航完成合并，新航在合并后的印航持有25.1%股权。
 
@@ -7252,11 +6896,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 新航总裁吴俊鹏今年11月在业绩说明会上还强调，对印航的增长潜力仍有信心。
 
-“这对我们来说是一项长期投资。我们也清楚在过程中会面临挑战。”
-
 但他并未正面回应新航对印航注资的金额是否设有上限。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F92d47ba8db8ba95a916e9fdfb69229e229b864ad2195342c0814edd9ba10e09a&q=75" alt="新航总裁吴俊鹏。"></div><p align="center"><em>新航总裁吴俊鹏。</em></p>
 
 新航总裁吴俊鹏。（联合早报）
 
@@ -7272,11 +6912,11 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 自从新航把印航业绩纳入自家财报后，交出的成绩单皆不甚理想，股价明显承压。
 
-如果当初买入的理由已经消失，那就应该考虑及时止损。
+有个股票投资心法是这么说的：
 
 若印度航空的转型计划迟迟无法收效，新航会否果断地壮士断腕，势必是未来外界关注的焦点。
 
-標籤：新航、印度航空、亏损、投资
+新航 印度航空 亏损 投资
 
 
 ---
@@ -7422,11 +7062,21 @@ SMRT脸书等官方渠道若“无声无息”，乘客就只有在抵达地铁�
 ---
 ### 又到新加坡“游客比国人多”的季节　这国游客会是最佳助攻手？
 
-*2025-12-02 14:49｜李国豪*
+*2025-12-02 14:49*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F751c66a8b368d2675b1486a45e057f9d97617751a73176024681a289451dcfe5&q=75" alt="每年12月是新加坡的旅游旺季之一。"></div><p align="center"><em>每年12月是新加坡的旅游旺季之一。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=1200&ssl=1&quality=75" alt="Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+
+新闻 又到新加坡“游客比国人多”的季节 这国游客会是最佳助攻手？
+
+李国豪
+
+发布:2025年12月02日 22:49
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F751c66a8b368d2675b1486a45e057f9d97617751a73176024681a289451dcfe5&q=75" alt="Image 14: 每年12月是新加坡的旅游旺季之一。"></div><p align="center"><em>Image 14: 每年12月是新加坡的旅游旺季之一。</em></p>
 
 每年12月是新加坡的旅游旺季之一。（联合早报）
+
+只要有素质都无任欢迎
 
 由于适逢学校假期等因素，每年的12月，一直都是新加坡人出国旅游的旺季。
 
@@ -7440,19 +7090,19 @@ SMRT脸书等官方渠道若“无声无息”，乘客就只有在抵达地铁�
 
 此消彼长，“外国游客比本地人还多”虽是夸张比喻，却也非无的放矢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Febdecc0b588efcbc204b081cac77029bfc114702c3ca4bbb1d8e48599b0cfe9c&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Febdecc0b588efcbc204b081cac77029bfc114702c3ca4bbb1d8e48599b0cfe9c&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
 一年将尽，作为传统旅游旺季，12月的游客人数将决定新加坡旅游业的全年成绩单是否足够亮眼。
 
 本地旅游相关产业，包括酒店、零售及餐饮业者也都已摩拳擦掌，希望在12月上演业绩大爆发的“传统好戏”，好好冲刺一番。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0133020cd2e34769e938659bc7a05558e5029c75c5cc46e879149b88558c296a&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0133020cd2e34769e938659bc7a05558e5029c75c5cc46e879149b88558c296a&q=75" alt="Image 16: 每年12月是新加坡的旅游旺季之一。"></div><p align="center"><em>Image 16: 每年12月是新加坡的旅游旺季之一。</em></p>
 
 每年12月是新加坡的旅游旺季之一。（海峡时报）
 
 目前对新加坡旅游业最后冲刺较不利的因素，莫过于新元“太强”。
 
-新加坡汇率走势强劲，可能导致外国游客因担心消费过高，而不来新加坡 （但对出国的新加坡人而言，则无疑是好消息） 。
+新加坡汇率走势强劲，可能导致外国游客因担心消费过高，而不来新加坡 _（但对出国的新加坡人而言，则无疑是好消息）_。
 
 然而，尽管面临新元强势这一劣势，本地旅游业却也迎来意外的刺激因子—— 中日交恶。
 
@@ -7462,27 +7112,33 @@ SMRT脸书等官方渠道若“无声无息”，乘客就只有在抵达地铁�
 
 根据中国一些旅游网站的数据，韩国是最受中国游客欢迎的替代旅游目的地，泰国、马来西亚、香港等地也纷纷入列。
 
+值得一提的是，新加坡也榜上有名。
+
 星展集团上周发布的一份分析报告就指出，新加坡或将渔翁得利，不去日本的部分中国游客，可能转而前来本地旅游。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7a2877e64c63322297494248c1415e5734dc2872c6b43616fc4539a568e17c89&q=75" alt="中国日前对日本祭出旅游警告。"></div><p align="center"><em>中国日前对日本祭出旅游警告。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7a2877e64c63322297494248c1415e5734dc2872c6b43616fc4539a568e17c89&q=75" alt="Image 17: 中国日前对日本祭出旅游警告。"></div><p align="center"><em>Image 17: 中国日前对日本祭出旅游警告。</em></p>
 
 中国日前对日本祭出旅游警告。（路透社）
+
+中国本就是新加坡最大的游客来源。
 
 今年1月至10月，共有270万人次的中国游客到访我国。
 
 但观察舆论反应，针对可能会有更多中国游客到访新加坡，坊间的反应却似乎五味杂陈。
 
-早前中国政府的旅游警告一出，不少日本民众就难掩因祸得福的 兴奋之情 ，“庆幸”前往当地的中国游客减少。
+毕竟，少数中国游客的素质“声名在外”。
+
+早前中国政府的旅游警告一出，不少日本民众就难掩因祸得福的 兴奋之情，“庆幸”前往当地的中国游客减少。
 
 有本地网民笑言，中国人不去日本来新加坡，刚好和新加坡人蜂拥出游形成黄金交叉：
 
 “新加坡人赚到了，现在我们去日本可以享受难得清静了哈哈！”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe8931ba6331cdc12c545cdc1359ebc21d7aefcb4b0b34d7df5f819757dfccf6e&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe8931ba6331cdc12c545cdc1359ebc21d7aefcb4b0b34d7df5f819757dfccf6e&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 还有网民建议中国游客不妨考虑去马国，旅游花费低，性价比高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7cd7322f110fef48447b8e04d12bf80223ef6ecf21d0ee9c0e0758d382f3f244&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7cd7322f110fef48447b8e04d12bf80223ef6ecf21d0ee9c0e0758d382f3f244&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
 无论如何，调侃归调侃，相信大多数人反感的都是各别旅客的不文明行为，而非国籍本身。
 
@@ -7490,31 +7146,49 @@ SMRT脸书等官方渠道若“无声无息”，乘客就只有在抵达地铁�
 
 反之，若是素质低下，不尊重本地文化及法规，无论来自哪个国家，最好还是少来为妙。
 
-值得点出的是，近年来新加坡的旅游策略也渐渐转向 “贵精不贵多” 的路线，虽然游客人数仍无法与疫情前2019年的历史峰值相提并论，但旅游收入却比当年多，原因是前来本地旅游的游客，越来越多是属于“舍得花钱”的高消费群体。
+值得点出的是，近年来新加坡的旅游策略也渐渐转向“贵精不贵多”的路线，虽然游客人数仍无法与疫情前2019年的历史峰值相提并论，但旅游收入却比当年多，原因是前来本地旅游的游客，越来越多是属于“舍得花钱”的高消费群体。
 
 换句话说，游客人数多不多固然重要，但旅游收入在未来应该会是新加坡旅游成绩单更关键的考核指标。
 
-標籤：新加坡、旅游、中国、游客、日本
+新加坡 旅游 中国 游客 日本
+
+想分享你的文章？
 
 
 ---
 ### 全球最“不干净”20大城市：印度竟然缺席，新山榜上有名？
 
-*2025-12-02 09:52｜侯佩瑜*
-
-最干净城市榜新加坡排第三 点击阅读全文。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F89a682a93f06871a52461b953ad78888af2be4dc5adf8d9f9fc952ed3db95ba1&q=75" alt="布达佩斯夫的塞切尼链桥。"></div><p align="center"><em>布达佩斯夫的塞切尼链桥。</em></p>
-
-布达佩斯夫的塞切尼链桥。（彭博社）
+*2025-12-02 09:52*
 
 近期，行李寄放公司Radical Storage发布了该网站统计的《全球最干净城市》和《全球最脏城市》。
 
-匈牙利的布达佩斯（ 37.9% 的清洁度相关评论为负面）
+全球最“不干净”的十大城市如下：
+
+1. 匈牙利的布达佩斯（ 37.9% 的清洁度相关评论为负面）
+
+2. 意大利的罗马 （ 35.7%）
+
+3. 美国的拉斯维加斯（35.7%）
+
+4. 意大利的佛罗伦萨（ 29.6%）
+
+5. 法国巴黎（ 28.2%）
+
+6. 意大利的米兰（ 26.8%）
+
+7. 意大利的维罗纳（ 26.2%
+
+8. 德国的法兰克福（ 24.6%）
+
+9. 比利时的布鲁塞尔（24.4%）
+
+10. 埃及的开罗（ 23.6%）
 
 一名来自美国南卡罗来纳（South Carolina）的游客2021年在 TripAdvisor网上 毫不留情地留言批评拉斯维加斯简直就是一个“垃圾场”，称那里“到处都是粪便和尿骚味，几乎每栋建筑、每条街都有人在吸毒”，还有露宿者不断向游客讨钱。 除了美国的拉斯维加斯和埃及的开罗，其他上榜的“脏乱”地方都是欧洲城市，光是意大利就有多达四个城市上榜。
 
 虽说匈牙利首都布达佩斯在游客心中稳坐“最脏乱城市”榜首，但若论整体国家形象，意大利似乎才是最常被游客嫌脏的国家。
+
+连垃圾清运公司都“嫌弃”
 
 无独有偶，垃圾清运公司Eagle Dumpster Rental的团队今年也分析了全球热门旅游景点，从垃圾管理措施、公共清洁度到人均垃圾产量等多项指标进行评估。
 
@@ -7524,11 +7198,7 @@ SMRT脸书等官方渠道若“无声无息”，乘客就只有在抵达地铁�
 
 Eagle Dumpster Rental 的环境专家 Brian McDaid也说：
 
-“罗马这座历史悠久的城市，如今正面临一场现代垃圾危机。古城的基础设施从来不是为了处理现代规模的垃圾而设计的，这也让当地居民和游客都面临不少困扰。”
-
 旅游压力、人口密集、历史城区老旧、日常垃圾处理与公共设施维护不足等问题，在一些热门旅游城市中更容易被放大。对于游客而言，这些特点可能让“脏乱”印象更深。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe40c3fe6ada7db792d44279eb96a14c5820d502a49eca0552a1695b77d25aa67&q=75" alt="2024年奥运会前巴黎展开大规模清洁行动后，在改善城市卫生方面投入了大量资源，包括让塞纳河重新达到可供公众游泳的水质标准，以及整体提升公共卫生环境等重要举措。虽然如此，巴黎还无法脱离最脏乱榜。"></div><p align="center"><em>2024年奥运会前巴黎展开大规模清洁行动后，在改善城市卫生方面投入了大量资源，包括让塞纳河重新达到可供公众游泳的水质标准，以及整体提升公共卫生环境等重要举措。虽然如此，巴黎还无法脱离最脏乱榜。</em></p>
 
 2024年奥运会前巴黎展开大规模清洁行动后，在改善城市卫生方面投入了大量资源，包括让塞纳河重新达到可供公众游泳的水质标准，以及整体提升公共卫生环境等重要举措。虽然如此，巴黎还无法脱离最脏乱榜。（路透社）
 
@@ -7548,6 +7218,8 @@ Eagle Dumpster Rental 的环境专家 Brian McDaid也说：
 
 整体来看，这份排行榜虽不完美，但方法透明、样本量充足，还是具有一定参考价值的。
 
+印度“完美躲避”？
+
 你是不是也和红蚂蚁一样，心里冒出一个疑问：为什么榜上几乎半数都是欧洲城市，偏偏在亚洲看似“脏乱”还常被点名的印度城市，竟然一个都没有上榜？
 
 欧睿国际发布的《2024年全球百大城市旅游目的地指数》报告，公布在旅游、可持续和经济表现等方面，表现最优秀的城市，其实印度的德里（Delhi）是在榜上的。
@@ -7556,15 +7228,29 @@ Eagle Dumpster Rental 的环境专家 Brian McDaid也说：
 
 印度其他城市，如班加罗尔（Bengaluru）和钦奈（Chennai），都未能入选《2024年全球百大城市旅游目的地指数》，否则按理也可能会出现在Radical Storage的《全球最脏城市》榜单上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F20580898a1d18ea48374a23bf958496ade2b90dbd1f220e5b3a2b3dc8ec099cc&q=75" alt="新山陈旭年街。"></div><p align="center"><em>新山陈旭年街。</em></p>
-
 新山陈旭年街。（海峡时报）
 
-波兰克拉科夫（Krakow，98.5%与清洁相关的评论为正面评价）
+全球十大最干净城市
 
-沙特阿拉伯利雅得（Riyadh，96.9%）
+1. 波兰克拉科夫（Krakow，98.5%与清洁相关的评论为正面评价）
 
-阿曼马斯喀特（Muscat，96.4%）
+2. 阿联酋沙迦（Sharjah，98%）
+
+3. 新加坡（97.9%）
+
+4. 波兰华沙（97.8%）
+
+5. 卡塔尔多哈（97.4%）
+
+6. 沙特阿拉伯利雅得（Riyadh，96.9%）
+
+7. 捷克布拉格（96.4%）
+
+8. 阿曼马斯喀特（Muscat，96.4%）
+
+9. 阿联酋迪拜（96.3%）
+
+10. 日本福冈（96.3%）
 
 新加坡跻身全球最干净城市榜单，毫不令人意外。
 
@@ -7582,4 +7268,4 @@ Eagle Dumpster Rental 的环境专家 Brian McDaid也说：
 
 排行榜会改变，但城市需要解决的问题不会自动消失。愿更多城市在“脏乱”与“整洁”之间，找到属于自己的答案。
 
-標籤：干净、城市、肮脏
+干净 城市 肮脏

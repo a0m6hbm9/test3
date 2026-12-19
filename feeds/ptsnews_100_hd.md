@@ -1,10 +1,58 @@
+### 第26屆兒少優質節目評選 公視水果奶奶等逾十節目入圍【涉己新聞】
+
+*2026-12-19 18:47｜更新：2026-12-19 19:51｜謝政霖*
+
+媒體觀察基金會連續舉辦26屆台灣兒童及少年優質節目評選，今（2026）年123件作品參賽，這次也新增學齡前獎，持續邀請兒少參加，基金會希望不管傳播技術與環境如何演變，都要守護兒少傳播權益。
+
+不想讓家中寶貝死背ㄅㄆㄇ，宋美瑤做起Podcast節目，化身瑤姊姊，說起「水蜜桃太郎大戰垃圾魔王」的故事，
+
+除了教育小小孩要愛護環境、不能浪費食物，同時教了注音的結合韻。
+
+已為人母的瑤姊姊，將注音學習、品德教育等融入有趣故事中，讓學齡前兒童潛移默化。
+
+瑤姊姊說故事主持人宋美瑤說：「我編一個故事然後讓他潛移默化的、無壓力的學到注音，他其實是在聽故事，所以他在聽故事的時候，就不小心學到了一些東西。」
+
+瑤姊姊說故事獲選第26屆兒少年優質節目推薦，此次公廣集團《新聞超小號》、《水果奶奶》也有共十多個節目入圍，主辦的媒觀基金會再次邀請兒少擔任評審，延續兒少共評。
+
+兒少評審代表黃子儇說：「好的兒童節目就是讓兒少的聲音被聽見、想法被看見，要讓更多人了解我們兒少在幹嘛，就是要從兒少的角度去觀看每一件事情。」
+
+媒觀基金會認為好節目不只帶來娛樂與知識，也可能成為孩子理解社會的起點，因此多年來持續鼓勵台灣原創的內容。
+
+台灣媒觀基金會董事長洪貞玲指出，「回到文化或傳播這個事情，本來就應該是根植在我們所生長的土地，跟我們周遭的人。」
+
+「數位信任」是本屆主題，由於兒少現今更容易接觸到各種訊息與影音，基金會也認為，教育孩子辨識資訊來源、尊重隱私，在數位環境建立安全互動關係等，是重要課題。
+
+
+---
+### 民團倡議建置校園空品防護網 監測空氣品質減低對兒少影響
+
+*2026-12-19 18:45｜更新：2026-12-19 19:51｜蔡明孝*
+
+2025年6月，在地球公民基金會的倡議下，環境部針對校園週邊，建置了「兒少校園空品防護網」。工研院現在還運用光學監測，結合大數據與統計資料，要更精準掌握污染來源。
+
+校園周邊汽機車排放的廢氣，是校園附近的移動污染源，也可能影響學生的健康。地球公民基金會因此呼籲政府建立「有害空氣污染監測年報」及警示機制，並增設空污監測站，讓全台空污資訊更為完整。
+
+地球公民基金會執行長王敏玲指出，「高污染的產業其實是在我們高雄市的很多的社區跟校園附近，這10年來PM2.5的濃度，大概有降到3成到4成，但是事實上臭氧的問題還是滿嚴重。」
+
+環境部大氣環境司司長黃偉鳴則表示，「全國的PM2.5平均降到12.8微克，那當然高雄地圈區的確是高了一點，高雄大概在14跟15左右。」
+
+環境部統計，截至2025年，「校園空品防護網」推動後，揮發性有機物（VOC）的年減量已達396公噸。目前工研院運用光學監測設備，結合大數據分析與統計資料，能更精準掌握污染來源，並透過污染通報、民眾陳情追蹤等機制，協助地方政府及學校即時掌握空氣品質變化。
+
+工研院綠能與環境研究所經理張寶額表示，「哪個地方會有一些比較嚴重的異味，我們會把光學儀器放在那一邊，就可以知道大致上是那個工廠來的。」
+
+孩子一天約有三分之一的時間在校園度過，空氣品質攸關學習成效，是家長關心的議題。從監測到改善，才能打造更安全安心的學習環境。
+
+高雄市河濱國小家長劉先生說：「平常都會有空氣監測車在這邊執行公務，學校也會公告每天的空氣品質。」
+
+環境部在2025年已完成28處重點工業區空污體檢，2026年進一步擴大至66處加強控管工業區，涵蓋高密度產業聚落，透過常態性監測與任務型監測雙軌並行，希望將監測數據轉化為實際減污，持續改善校園及周邊空氣品質。
+
+
+---
 ### 苗栗家長疑逼男童喝酒 縣府：提供兒少酒類可罰十萬
 
-*2026-12-19 18:44｜更新：2026-12-19 19:22｜王龍韜*
+*2026-12-19 18:44｜更新：2026-12-19 19:51｜王龍韜*
 
 有民眾目擊，昨（18）日晚間在苗栗一家薑母鴨店，有大人疑似強逼小孩喝酒，警方獲報介入調查，家長卻供稱給孩子喝的是一般飲料，不過，警方持保留態度，並通報社會處；社會處將依法進行調查、家訪，釐清相關案情。醫師也提醒，發育期兒童接觸酒精，恐怕會造成腦部發育遲緩、肝臟受損，甚至因為呼吸抑制引發猝死，連料理用米酒也不建議。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305422%2Fconversions%2F7MotMCHiukRxl396uY3rjFzn9PkBHZrwwVxIEZPR-cover_lg.webp&q=75"></div>
 
 灰衣男子疑似是男童的父親，他催促看似才3、4歲的男童喝下杯子中飲料，男童拿起杯子一口喝下，喝完就連連搖頭，不過男童喝的疑似是高粱酒，整個過程都被一旁的民眾拍下。
 
@@ -22,11 +70,9 @@
 ---
 ### 美保險CEO遭槍殺案 被告遭判35年5月徒刑
 
-*2026-12-19 18:42｜更新：2026-12-19 19:18｜張淑芬*
+*2026-12-19 18:42｜更新：2026-12-19 19:52｜張淑芬*
 
 2年前美國一間保險公司執行長遭人跟蹤、槍殺，起因是嫌犯不滿醫療保險理賠問題憤而行兇。紐約聯邦法院18日宣判，被告男子被判處35年又5個月的徒刑。儘管被告在庭上表達悔意，受害者家屬仍堅持應判處終身監禁。這起案件凸顯美國民眾對醫療保健制度根深蒂固的不滿，社會也反應兩極。有人肯定被告反抗醫療保險產業的勇氣，也有人譴責他使用暴力手段的訴求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305421%2Fconversions%2Fiw1MJKJHVY0508sWH50wU6QP342u9Gl5kNRVUVYn-cover_lg.webp&q=75"></div>
 
 這場震驚美國社會的保險公司執行長當街遭槍殺的案件，18日的宣判庭訊歷時超過5個小時，被告曼吉昂父母與被害者湯普森家屬都到場旁聽。根據法庭素描記錄，曼吉昂在法庭發表陳述時一度情緒激動，也向被害家屬表達歉意。
 
@@ -50,7 +96,7 @@
 
 中國新疆傳出有3人確診「中東呼吸症候群冠狀病毒感染症（MERS）」，其中有1人死亡，由於目前感染來源及個案間流行病學關聯尚未釐清，疾管署今（19）日宣布，即日起，將中國新疆的旅遊疫情建議等級提升至第一級「注意」。醫師則提醒，若前往新疆或中東等疫情地區，也要避免接觸駱駝以及他的分泌物，降低感染風險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305420%2Fconversions%2F40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305420/conversions/40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 睽違11年，中國新疆再度傳出「中東呼吸症候群冠狀病毒感染症」病例，新疆烏魯木齊市日前公布資料，11月30日起陸續發現3例不明原因肺炎個案，經實驗室檢驗後，確診為MERS病例，其中有1人死亡，我國疾管署經風險評估後，19日宣布，即日起將中國新疆之MERS國際旅遊疫情建議等級，提升到第一級「注意」，提醒前往當地旅遊的民眾，遵守一般預防措施，加強個人防護。
 
@@ -72,7 +118,7 @@
 
 入冬以來第一波大陸冷氣團將在明（20）日報到，今（19）日晚間開始各地會越晚越冷，中部以北的低溫，有可能會下滑到12℃到14℃，而最冷的時間點，將落在週一（21日）的清晨，預計週二白天開始，氣溫才會一天天回升。而緊接著第二波大陸冷氣團接力報到，影響時間在下週五（25日）和下週六，全台將再次有感氣溫下滑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305419%2Fconversions%2F4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305419/conversions/4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 週六（20日）下午開始，北台灣已經出現局部大雨，雖然雨勢將在週日上午逐漸趨緩，不過，入冬以來第一波大陸冷氣團週日報到，全台將明顯感受到降溫。
 
@@ -92,11 +138,9 @@
 ---
 ### 宜陽艦大修燒焊失火1死2傷 近20年海軍7起軍艦火警
 
-*2026-12-19 18:39｜更新：2026-12-19 19:31｜林敬倫*
+*2026-12-19 18:39｜更新：2026-12-19 19:53｜林敬倫*
 
 海軍「宜陽軍艦」昨（18）日發生火警，造成1死2傷，總統賴清德發文表達哀悼與不捨，指示國軍全力協助治喪撫卹，並要求查明原因、檢討工安。而根據公開資料統計，海軍近20年來，一共發生7起軍艦火警事故，有4成是「大修燒焊」的時候引發，前海軍中權軍艦艦長張競表示，燒焊的熱能傳導快速，官兵第一時間難以察覺，建議增加盯哨人力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305418%2Fconversions%2FASJ46630IqgRO5jnVs4XaCk77AFLoabi9Af9rSkO-cover_lg.webp&q=75"></div>
 
 停泊在蘇澳軍港的海軍宜陽軍艦，執行廠級大修，18日在乾塢營區發生火警事故，疑似因為焊接作業引發船艙濃煙，警消獲報後救出3人，其中一名39歲的張姓上士無呼吸心跳，緊急送醫仍宣告不治，最終釀成1死2傷，總統賴清德在社群發文，向殉職士官家屬致上深切哀悼與慰問，並要求國防部與海軍落實工安檢討。
 
@@ -124,7 +168,7 @@
 
 烏魯木齊市昨（18）日通報3例中東呼吸症候群冠狀病毒感染症（MERS），其中1名患者死亡。台灣疾管署考量感染來源尚未釐清，將中國新疆旅遊疫情建議提升至第一級「注意」，提醒民眾若前往應避免接觸駱駝及其分泌物，不飲用未經處理的動物奶，並留意返國後健康狀況。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305417%2Fconversions%2FvtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp&q=75" alt="單峰駱駝為MERS的主要宿主（圖／AFP）"></div><p align="center"><em>單峰駱駝為MERS的主要宿主（圖／AFP）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305417/conversions/vtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp?w=1200&ssl=1&quality=75" alt="單峰駱駝為MERS的主要宿主（圖／AFP）"></div><p align="center"><em>單峰駱駝為MERS的主要宿主（圖／AFP）</em></p>
 
 中國新疆烏 魯木齊市疾病預防控制中心 18日發布中東呼吸症候群冠狀病毒感染症（MERS）通報，自11月30日起，烏魯木齊先後發現3名原因不明肺炎患者，經檢測在17日確診為MERS。
 
@@ -146,7 +190,7 @@ MERS潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，�
 ---
 ### 美商務部公布最新出口管制名單 台灣12個實體入列
 
-*2026-12-19 12:26｜更新：2026-12-19 17:28｜郭俊麟*
+*2026-12-19 12:26｜更新：2026-12-19 19:50｜郭俊麟*
 
 為了防堵先進晶片走私中國，美國商務部公布最新出口管制名單，台灣有10家企業和2名個人上榜，有2家台灣企業，更被加註適用「更嚴格」的管制措施。經濟部表示，將主動了解業者是否有違反我國貿易法規，也會持續與美方合作打擊不法行為。另外，美國總統川普，週五（18日）接受媒體訪問時，多次將台灣生產的晶片說成中國製造。我外交部強調，台灣和中華人民共和國，互不隸屬，台灣製造就是台灣製造。
 
@@ -174,7 +218,7 @@ MERS潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，�
 ---
 ### 藍營內部疑對藍白合意見不一 柯文哲：不要在能合作時對抗
 
-*2026-12-19 13:28｜更新：2026-12-19 17:33｜張國樑*
+*2026-12-19 13:28｜更新：2026-12-19 19:53｜張國樑*
 
 九合一選後，身兼民進黨主席的總統賴清德，今（19）日透過策勵營邀集10名黨籍縣市首長當選人進行交流，賴清德、行政院長卓榮泰、高雄市長陳其邁等人也分享實務經驗；同時間，民眾黨也舉辦民代培訓共識營，對於國民黨爆出逼宮風波，甚至藍營對於「藍白合」意見不一，民眾黨創黨主席柯文哲喊話，不要在可以合作的時候搞對抗。
 
@@ -2036,7 +2080,7 @@ Google沒有承認相關指控，但同意讓全球中小學自行選擇是否�
 
 廈門翔安機場距金門僅10公里 民航局：已與中方達航管協議
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305230%2Fconversions%2F2tZ82VluwFiqyoASb5SnBmuvDFZ7xvAYLQ4utFfE-cover_lg.webp&q=75" alt="中國廈門翔安機場與金門尚義機場距離僅10公里。（圖／法新社）"></div><p align="center"><em>中國廈門翔安機場與金門尚義機場距離僅10公里。（圖／法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305230/conversions/2tZ82VluwFiqyoASb5SnBmuvDFZ7xvAYLQ4utFfE-cover_lg.webp?w=1200&ssl=1&quality=75" alt="中國廈門翔安機場與金門尚義機場距離僅10公里。（圖／法新社）"></div><p align="center"><em>中國廈門翔安機場與金門尚義機場距離僅10公里。（圖／法新社）</em></p>
 
 ?xml encoding="utf-8" ?
 
@@ -2046,7 +2090,7 @@ Google沒有承認相關指控，但同意讓全球中小學自行選擇是否�
 
 民航局表示，今年4月航管技術人員赴翔安機場實地考察，後續雙方在9月至11月間展開密集技術性協商，並於11月6日簽署「金門與廈門機場空中運行協調工作機制」協議，內容包含兩地機場航管協調作業，例如航空器異常、緊急事件及其他可能影響飛航安全事項聯繫、通報及協調方式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305231%2Fconversions%2F01MA1R8AT4HHGXAG7FZR9Q1P9S-webp.webp&q=75" alt="翔安機場航班穿越金門終端空域路徑示意圖。（圖／民航局提供）"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305231/conversions/01MA1R8AT4HHGXAG7FZR9Q1P9S-webp.webp?w=1200&ssl=1&quality=75" alt="翔安機場航班穿越金門終端空域路徑示意圖。（圖／民航局提供）"></div>
 
 翔安機場航班穿越金門終端空域路徑示意圖。（圖／民航局提供）
 
@@ -2062,7 +2106,7 @@ Google沒有承認相關指控，但同意讓全球中小學自行選擇是否�
 
 林保署宜蘭分署歷經10個月架設紅外線自動相機追蹤，成功記錄3隻台灣寬尾鳳蝶幼蟲結蛹、羽化並飛向林間的過程，並於16日首度公開完整影像紀錄。宜蘭分署指出，台灣寬尾鳳蝶是瀕臨絕種的台灣特有種蝴蝶，此次紀錄到羽化影像的太平山，即為過去10年長期推動復育有成的重要棲息地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305229%2Fconversions%2FqUkouGDYNs9AaSw0bZTnAOKrnhWAYbxjRYH91Llh-cover_lg.webp&q=75" alt="宜蘭太平山是台灣特有且瀕臨絕種的保育類「寬尾鳳蝶」的重要棲地。（圖／宜蘭分署提供）"></div><p align="center"><em>宜蘭太平山是台灣特有且瀕臨絕種的保育類「寬尾鳳蝶」的重要棲地。（圖／宜蘭分署提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305229/conversions/qUkouGDYNs9AaSw0bZTnAOKrnhWAYbxjRYH91Llh-cover_lg.webp?w=1200&ssl=1&quality=75" alt="宜蘭太平山是台灣特有且瀕臨絕種的保育類「寬尾鳳蝶」的重要棲地。（圖／宜蘭分署提供）"></div><p align="center"><em>宜蘭太平山是台灣特有且瀕臨絕種的保育類「寬尾鳳蝶」的重要棲地。（圖／宜蘭分署提供）</em></p>
 
 林保署宜蘭分署透過架設紅外線自動相機方式，16日首度公開歷經10個月追蹤拍攝，捕捉到3隻台灣寬尾鳳蝶幼蟲結蛹及羽化的完整過程，也是全台首筆野外完整影像紀錄。
 
@@ -2082,52 +2126,18 @@ Google沒有承認相關指控，但同意讓全球中小學自行選擇是否�
 
 台灣央行今（17）日宣布，為因應國內通膨壓力上升，加上預期明（2027）年經濟活動持續強勁，可能擴大需求面通膨壓力，決議自明（18）日起調升政策利率半碼，以防範成本上漲壓力擴散及通膨預期攀升，可能引發的第二輪通膨效應，達成促進物價穩定。這也是央行自2024年3月以來再度升息，終結先前連續10季凍結紀錄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305223%2Fconversions%2FsLUxbacYl9jLLLFqNjAgzFd3z7k7EjjAdPihWmZI-cover_lg.webp&q=75" alt="台灣央行17日宣布調整利率， 升息半碼。（圖／資料照）"></div><p align="center"><em>台灣央行17日宣布調整利率， 升息半碼。（圖／資料照）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305223/conversions/sLUxbacYl9jLLLFqNjAgzFd3z7k7EjjAdPihWmZI-cover_lg.webp?w=1200&ssl=1&quality=75" alt="台灣央行17日宣布調整利率， 升息半碼。（圖／資料照）"></div><p align="center"><em>台灣央行17日宣布調整利率， 升息半碼。（圖／資料照）</em></p>
 
 台灣央行今 (17) 日召開第四季理監事會議表示 ，因今（2026）年9月以來 美國聯邦準備體系(Fed) 、歐洲央行（ECB）以及日本央行（BoJ）等主要央行進一步升息，因此決定跟進升息半碼（0.125個百分點），是央行自 2024年3月以來首次升息 ，終結先前「連10凍」維持利率不變紀錄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305232%2Fconversions%2F01MA1RMN1T3794NKBJGEKDTGJ6-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305232/conversions/01MA1RMN1T3794NKBJGEKDTGJ6-webp.webp?w=1200&ssl=1&quality=75"></div>
 
 根據央行公布最新利率，重貼現率、擔保放款融通利率及短期融通利率均各調升0.125個百分點，分別由現行年息2%、2.375%及4.25%調整為2.125%、2.5%及4.375%，並自明日起開始實施。
 
 央行表示，綜合國內外經濟金融情勢，以及考量近月國內通膨壓力上升且逐漸擴及更多商品及服務類項目，加上預期明年經濟活動持續強勁，可能擴大需求面通膨壓力，為防範成本上漲壓力擴散及通膨預期攀升，可能引發第二輪通膨效應，理事會同意透過調升利率，達成促進物價穩定，協助整體經濟金融穩健發展之政策目標。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F295415%2Fconversions%2F01M2QKDA9P2AX367HQ4WR3P6MX-cover_lg.webp&q=75" alt="Fed升息我央行不跟進 宣布利率連十凍 ｜ 公視新聞 PNN"></div><p align="center"><em>Fed升息我央行不跟進 宣布利率連十凍 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/295415/conversions/01M2QKDA9P2AX367HQ4WR3P6MX-cover_lg.webp?w=1200&ssl=1&quality=75" alt="Fed升息我央行不跟進 宣布利率連十凍 ｜ 公視新聞 PNN"></div><p align="center"><em>Fed升息我央行不跟進 宣布利率連十凍 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
 此外，央行理事會也一致同意，調整選擇性信用管制措施，修正重點包含刪除自然人第2戶購屋貸款之貸款成數上限規定、調整4類購宅貸款成數上限、調升高價住宅認定標準，以及刪除工業區閒置土地抵押貸款等規定。
-
-
----
-### 20 người Việt vượt biên trái phép vào Anh, có 6 trẻ vị thành niên
-
-*2026-12-17 18:08｜Tường Vy*
-
-Ngày 15/12, Cơ quan Tội phạm Quốc gia Anh (NCA) thông báo Lực lượng Biên phòng nước này vừa phát hiện 20 người Việt Nam, trong đó có 6 trẻ vị thành niên, trốn trong hai xe chở hàng cập cảng Portsmouth từ Pháp. Đây là vụ phát hiện nhóm người Việt nhập cư trái phép có quy mô lớn kể từ sau thảm kịch 39 người Việt tử vong trong container vào năm 2019.
-
-Hình ảnh được công bố cho thấy nhiều người phải chen chúc dưới các thùng bắp cải trong không gian vô cùng chật hẹp. Nhóm người vượt biên bị phát hiện vào ngày 12/12 ngay khi phương tiện cập cảng bến phà Portsmouth từ Pháp, với tổng cộng 20 người trong 2 xe, trong đó có 6 trẻ vị thành niên, hai tài xế người Romania hiện đã bị bắt giữ.
-
-Ký ức đau lòng về 39 công dân Việt Nam thiệt mạng trong thùng xe container tại Anh năm 2019 đến nay vẫn chưa nguôi ngoai. Mặc dù triển vọng kinh tế Việt Nam được đánh giá khả quan, nhưng nhiều người vẫn chọn con đường vượt biên mạo hiểm. Cái giá phải trả không chỉ là nguy cơ mất mạng trên đường vượt biên bất thành, mà còn là cạm bẫy bị cưỡng bức vào đường dây mại dâm hoặc ép tham gia các hoạt động phi pháp như trồng cần sa tại Anh.
-
-
----
-### Bế mạc G20, ông Trump và ông Tập có cuộc gặp kéo dài 2,5 giờ
-
-*2026-12-17 18:07｜Tố Nga*
-
-Hội nghị thượng đỉnh G20 đã chính thức khép lại, trong khuôn khổ hội nghị, Tổng thống Mỹ Donald Trump và Chủ tịch Trung Quốc Tập Cận Bình đã có cuộc gặp lần thứ tư trong năm nay, với hình thức tổ chức tiệc tối riêng, kết hợp trao đổi các vấn đề cấp cao. Hai bên bày tỏ mong muốn hợp tác về an toàn AI, nhưng sau cuộc gặp vẫn chưa có kết quả đột phá nào được công bố.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305227%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Trong khuôn khổ Hội nghị Thượng đỉnh G20 do Mỹ tổ chức, Tổng thống Donald Trump và Chủ tịch Trung Quốc Tập Cận Bình đã có cuộc hội đàm lần thứ tư trong năm nay. Tối ngày 15, ông Trump đích thân đón ông Tập Cận Bình tại câu lạc bộ golf và tổ chức bữa tiệc tối riêng tư. Nhà Trắng cho biết hai bên trao đổi khoảng 2 giờ 30 phút, song không công bố chi tiết nội dung.
-
-Tổng hợp từ truyền thông quốc tế cho thấy, sau cuộc gặp, ông Trump cho biết Mỹ sẵn sàng tăng xuất khẩu chip sang Trung Quốc và hai bên nhất trí hợp tác trong lĩnh vực bán dẫn. Ông Trump nhận định nếu Mỹ đơn phương kiềm chế sự phát triển của AI, điều này có thể tạo lợi thế cạnh tranh cho Trung Quốc, song cũng không loại trừ triển vọng hai bên cùng xây dựng các quy chuẩn an toàn.
-
-Sang ngày nghị trình thứ hai, chủ đề AI được ông Tập Cận Bình đề cập cũng có nét tương đồng với phát biểu của ông Trump. Đồng thời, ông tuyên bố trong 3 năm tới sẽ triển khai 100 dự án giao lưu nhân tài khoa học công nghệ, nhằm mở rộng hợp tác quốc tế ở các lĩnh vực công nghệ mới nổi.
-
-==Chủ tịch Trung Quốc Tập Cận Bình== Hai nước Trung - Mỹ đã thiết lập cơ chế đối thoại về trí tuệ nhân tạo. Trung Quốc cũng sẵn sàng triển khai đối thoại và hợp tác với các quốc gia khác.
-
-==Tổng thống Mỹ Donald Trump== Tôi cho rằng mọi người đang giữ thái độ rất tích cực đối với siêu trí tuệ và thái độ đó ngày càng trở nên tích cực hơn.
-
-Về nội dung đàm phán, Mỹ mong muốn Trung Quốc cải thiện nguồn cung đất hiếm và khoáng sản thiết yếu, đồng thời tăng mua nông sản, thiết bị y tế và dược phẩm của Mỹ. Hai bên cũng đề xuất ưu đãi thuế quan cho khoảng 30 tỷ USD hàng hóa ở mỗi chiều. Tuy nhiên, Mỹ và Trung Quốc vẫn bất đồng về thương mại, công nghệ và năng lượng; thỏa thuận đình chiến thương mại có duy trì được lâu dài và các cam kết có đi vào thực chất hay không vẫn cần thời gian kiểm chứng.

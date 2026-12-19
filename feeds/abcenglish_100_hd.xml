@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T11:37:12+00:00</updated>
+  <updated>2026-12-19T13:01:16+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576</id>
+    <title>Royals could visit Australia for Prince William's environmental prize</title>
+    <updated>2026-12-19T13:01:16+00:00</updated>
+    <author>
+      <name>Bridget Rollason</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Earthshot Prize will be held in Sydney next year, with the prince enlisting Australian entertainment and environmental royalty to help announce the move.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576"/>
+    <summary>The Earthshot Prize will be held in Sydney next year, with the prince enlisting Australian entertainment and environmental royalty to help announce the move.</summary>
+    <category term="Environment"/>
+    <category term="Awards and Prizes"/>
+    <category term="Royalty"/>
+    <published>2026-12-19T13:01:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/cambridge-chancellor-contests-allegations/107520492</id>
+    <title>Cambridge chancellor denies misconduct allegations over kiss with student</title>
+    <updated>2026-12-19T11:55:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Cambridge chancellor Chris Smith has stepped back from some official duties following allegations of serious misconduct, which he denies.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/cambridge-chancellor-contests-allegations/107520492"/>
+    <summary>Cambridge chancellor Chris Smith has stepped back from some official duties following allegations of serious misconduct, which he denies.</summary>
+    <category term="Universities"/>
+    <published>2026-12-19T11:55:17+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502</id>
     <title>China cancels Dune screenings after Dalai Lama cited as costume inspiration</title>
@@ -359,33 +386,5 @@
     <category term="Child Abuse"/>
     <category term="Child Sexual Abuse"/>
     <published>2026-12-19T00:58:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/us-soldier-guilty-of-wire-fraud-after-nicolas-maduro-bet/107519678</id>
-    <title>US soldier who won bet on Nicolás Maduro removal found guilty of wire fraud</title>
-    <updated>2026-12-19T00:42:52+00:00</updated>
-    <content type="html"><![CDATA[<p>The special forces soldier was acquitted on additional charges, including allegations he used insider knowledge to win $560,000 by betting on the Venezuelan leader's capture.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/us-soldier-guilty-of-wire-fraud-after-nicolas-maduro-bet/107519678"/>
-    <summary>The special forces soldier was acquitted on additional charges, including allegations he used insider knowledge to win $560,000 by betting on the Venezuelan leader's capture.</summary>
-    <category term="Courts"/>
-    <category term="Crime"/>
-    <published>2026-12-19T00:42:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/inquest-truck-driver-fatal-pedestrian-strike-stuart-highway-nt/107509130</id>
-    <title>Police disappointed truck driver wasn't charged for fatal 'hit-and-run'</title>
-    <updated>2026-12-19T00:31:42+00:00</updated>
-    <author>
-      <name>James Elton</name>
-    </author>
-    <content type="html"><![CDATA[<p>Northern Territory police wanted the driver of a truck that struck and killed a 23-year-old Aboriginal man on the Stuart Highway in 2024 prosecuted for a hit-and-run, a coronial inquest has heard.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/inquest-truck-driver-fatal-pedestrian-strike-stuart-highway-nt/107509130"/>
-    <summary>Northern Territory police wanted the driver of a truck that struck and killed a 23-year-old Aboriginal man on the Stuart Highway in 2024 prosecuted for a hit-and-run, a coronial inquest has heard.</summary>
-    <category term="Courts"/>
-    <category term="Road Accidents and Incidents"/>
-    <category term="Rural and Remote Communities"/>
-    <published>2026-12-19T00:31:42+00:00</published>
   </entry>
 </feed>

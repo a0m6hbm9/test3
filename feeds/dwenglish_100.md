@@ -1,3 +1,23 @@
+### Niger: Expulsion of Mahamid Arabs leaves future uncertain for all
+
+*2026-12-19 12:34*
+
+The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.
+
+標籤：World
+
+
+---
+### France braces for fresh cost-of-living protests before Christmas
+
+*2026-12-19 12:16*
+
+Businesses from Paris to Marseille have boarded up windows ahead of fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October.
+
+標籤：News
+
+
+---
 ### Germany news: Berlin marks 10 years since Christmas market attack
 
 *2026-12-19 10:48*
@@ -18,7 +38,7 @@ While hosting South Korea's president, US President Donald Trump said he expecte
 
 
 ---
-### China 'Dune' premiere canceled amid rumored costume furore
+### China 'Dune' premiere canceled amid rumored costume furor
 
 *2026-12-19 08:53*
 
@@ -175,26 +195,6 @@ China and Japan have been trading barbs since November 2025, when Japanese PM Sa
 The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But "Dutertismo," the political movement her family has inspired, is far from over. Ana P. Santos reports.
 
 標籤：World
-
-
----
-### FDA clears cancer blood test, but does it save lives?
-
-*2026-12-18 13:26*
-
-The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren't routinely screened for, but it misses about two in three. Do experts consider it a breakthrough?
-
-標籤：Health
-
-
----
-### Germany news: Coalition divided over approach to AfD ban
-
-*2026-12-18 13:05*
-
-The governing coalition showed signs of division on a possible ban for the far-right Alternative for Germany party. The AfD accused political opponents of trying to sideline it.
-
-標籤：News
 
 
 ---

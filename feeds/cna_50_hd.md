@@ -320,11 +320,227 @@
 
 
 ---
+### 連任民眾黨主席　黃國昌：吹響迎向2028集結號角
+
+*2026-12-19 20:11｜更新：2026-12-19 20:29｜王承中*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/2000x1500_wmky_70193830745267_202612170064000000.jpg?w=1200&ssl=1&quality=75" alt="台灣民眾黨19日舉行第3屆黨主席投票，現任黨主席黃國昌（圖）勝出。（中央社檔案照片）"></div><p align="center"><em>台灣民眾黨19日舉行第3屆黨主席投票，現任黨主席黃國昌（圖）勝出。（中央社檔案照片）</em></p>
+
+（中央社記者 王承中 台北19日電）民眾黨今天舉行第3屆黨主席選舉投票，現任黨主席黃國昌勝出。黃國昌表示，今天的選舉結果，是台灣民眾黨正式吹響迎向2028、開創新局的集結號角；他會延續創黨主席柯文哲教導的科學、理性、務實精神，帶領戰鬥團隊向光前行、實現目標。
+
+台灣民眾黨今天舉行第3屆黨主席、第4屆黨員代表選舉投票，民眾黨發布新聞稿指出，投票於上午9時至下午4時，以黨員直選線上投票方式舉行，下午4時投票結束後，經選舉委員會委員李偉華與律師賴苡安見證之下進行開票作業。
+
+民眾黨指出，本屆黨主席選舉投票總選舉人數為1人，總投票人數為6141人。1號黨主席候選人黃國昌得票數為6141票，投票結果由1號黨主席候選人黃國昌勝出。本屆黨員代表選舉結果將另公告於官網及社群平台。
+
+李偉華表示，本次黨主席、黨員代表選舉，依照公開、公平、公正的黨內民主程序進行，是一次深化黨內民主、落實黨員參與的重要展現，期盼黨主席、黨員代表當選人承載黨員託付，凝聚共識共同團結向前，感謝黨員參與，黨主席、黨員代表選舉順利圓滿落幕。
+
+黃國昌則在臉書發文指出，感謝每位投票的黨員，謝謝大家再次將信任託付給他，他深感榮幸，更明白肩上的重任。今天的選舉結果，是台灣民眾黨正式吹響迎向2028、開創新局的集結號角。
+
+黃國昌表示，真正的挑戰現在才開始，他會延續柯文哲教導大家科學、理性、務實的精神，並以最謙卑的態度，聆聽人民的聲音、傾聽基層的需要，帶領這個戰鬥的團隊向光前行、實現目標，大家一起努力。（編輯：林克倫、楊凱翔）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：李偉華、柯文哲、台灣民眾黨、黃國昌
+
+
+---
+### 分析：荷莫茲船隻遇襲　主因為無人機與飛彈而非觸雷
+
+*2026-12-19 20:51｜洪培英*
+
+（中央社倫敦19日綜合外電報導）根據航運業消息人士、專家及法新社分析，伊朗一再聲稱船隻在荷莫茲海峽觸及水雷，這樣的說法似乎缺乏事實根據；相關證據反而顯示，船隻是遭到無人機及飛彈攻擊。
+
+法新社報導，自2月28日中東戰爭爆發以來，伊朗一直試圖透過攻擊未依照德黑蘭核准航線航行的船隻，掌控對波斯灣能源運輸至關重要的荷莫茲海峽（Strait of Hormuz）。不過近幾個月來，伊朗經常宣稱船隻受損是水雷所致。
+
+法新社檢視了約200起攻擊事件的通報紀錄，但沒有任何一份提到船隻觸及水雷。
+
+海事安全專家表示，這些攻擊造成的損害也與水雷爆炸的情況不符。他們認為，德黑蘭聲稱海面下潛藏危險，可能是為了讓航運公司產生疑慮，擔憂在美國保護下改走其他航線通過海峽的安全性。
+
+自10月以來，隨著船隻開始改走沿著阿曼海岸的南部航線，海峽內的船舶交通量增加，攻擊事件也攀升至平均每天1起；先前的頻率約為每3天1起。
+
+法新社分析伊朗伊斯蘭革命衛隊（IRGC）的聲明發現，過去3個月來，革命衛隊超過40次將船舶受損事件歸咎於水雷，而非承認發動攻擊。
+
+然而，航運業消息人士及專家指出，船隻觸雷的情況根本沒有發生。
+
+國際獨立油輪船東協會（Intertanko）、勞合社市場協會（Lloyd's Market Association）及印度海員前進工會（FSUI）均向法新社表示，曾有船隻通報遭飛彈和無人機攻擊，但未提及水雷。（編譯： 洪培英 ）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美伊戰爭、伊朗伊斯蘭革命衛隊、荷莫茲海峽、無人機、飛彈、伊朗
+
+
+---
+### 今彩539第115306期開獎
+
+*2026-12-19 20:42*
+
+（中央社台北19日電）今彩539第115306期開獎，中獎號碼11、28、39、35、20。3星彩中獎號碼807，4星彩中獎號碼9721。
+
+實際中獎獎號以台彩公布為準。1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台彩、今彩539、4星彩、3星彩
+
+
+---
+### 德國高速列車與汽車平交道相撞　造成2人死亡
+
+*2026-12-19 20:39｜高照芬*
+
+德國高速列車與汽車平交道相撞 造成2人死亡
+
+（中央社柏林19日綜合外電報導）德國警方今天表示，一列高速列車在首都柏林附近的波茨坦市（Potsdam）一處平交道與一輛汽車相撞，造成2人死亡。
+
+警方表示，2名死者均為汽車乘客，列車上所有乘客均未受傷。
+
+法新社報導，德國東西交通動脈、連接柏林與漢諾威（Hanover）的繁忙鐵路主幹線正在進行整修，列車因此改道行駛，事故就發生在改道路線上。事故原因尚待釐清。
+
+警方發言人表示，改道路線已封閉，預估需要「幾天」才能恢復通車。
+
+耶誕假期將至，許多德國人搭乘列車返鄉與家人團聚；這條途經漢諾威、連接柏林與德國西部的鐵路線是熱門交通路線。（譯者：/核稿：劉淑琴）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：柏林
+
+
+---
+### 塞爾維亞大爆炸增至16死　調查未排除人為破壞可能
+
+*2026-12-19 19:52｜高照芬*
+
+塞爾維亞大爆炸增至16死 調查未排除人為破壞可能
+
+（中央社貝爾格勒19日綜合外電報導）塞爾維亞一座炸藥工廠12日發生原因不明的連環爆炸，死亡數已經增加到16人。緊急救援當局昨天表示，消防人員撲滅了殘餘火勢，以利展開調查作業。
+
+路透社報導，這座國營炸藥工廠位於塞爾維亞首都貝爾格勒西南方20公里的巴瑞克（Baric），廠區被12次連環爆炸徹底摧毀。
+
+這座工廠設立於1938年，生產軍用和民用等級的炸藥，供應塞爾維亞國防工業及國際市場。
+
+塞爾維亞緊急應變部門指出，這場災難造成16人喪生、超過1700人受傷，另有48人從瓦礫堆中獲救，總計1000名救難人員參與救援。
+
+塞爾維亞相關當局將調查釐清爆炸原因，且尚未排除人為破壞的可能。（譯者：/核稿：陳彥鈞）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：巴瑞克
+
+
+---
+### 空軍學官：擾台共機「量減質變」　東部空域活動增
+
+*2026-12-19 19:45｜吳書緯*
+
+（中央社記者 吳書緯 台北19日電）針對中共軍機今年在台海周邊活動情況，國防院學官陳冠豪空軍中校分析，擾台共機的日常總量下降，施壓集中在少數特定日期，聯合戰備警巡的編組日趨多元，在台灣東部空域活動也明顯增加，呈現「量減質變」態樣。
+
+根據國防部今天所發布的「中共解放軍台海周邊海、空域動態」，自昨天上午6時至今天上午6時，偵獲共機2架次，其中進入西南空域1架，偵獲5艘共艦及1艘公務船，持續在台海周邊活動，國軍嚴密監控與應處。
+
+國軍駐研在國防安全研究院的學官陳冠豪日前以「量減質變：2026年共機台海周邊活動的新樣貌」為題，撰寫即時評析刊登於國防院官網。
+
+依據國防部所公告的共機動態，陳冠豪表示，今年1至11月共機累計架次為2558架次，較去年同期4963架次減少約48%，台灣防空識別區0架次的天數，也由32天增為81天，可見整體出動規模確已縮減，但各月的高低架次並不平均，而是隨著聯合戰備警巡的次數而有增減。
+
+陳冠豪指出，共機擾台的架次高低也與重要政治事件相互呼應，例如今年11月14至20日深圳舉行亞太經合會（APEC）期間，共機擾台日均僅約4架次；11月27日台灣九合一選舉前一天，共軍實施戰備警巡，當天國防部偵獲共機30架次，而投票當天則未偵獲任何共機。
+
+陳冠豪分析，若以進入台灣防空識別區的架次觀察，壓力集中於共軍聯合戰備警巡當天的情形更為明顯，共軍今年1至11月僅36天實施聯合戰備警巡，約占全部天數11%；但這些天數的總架次卻占同期進入防空識別區架次的1/3以上、達37%。所以，今年共機擾台總量雖然下降，但可以看出施壓重心就落在聯合戰備警巡。
+
+此外，陳冠豪指出，共軍參與聯合戰備警巡的機型也有變化，2025年的機型多半只有戰機及預警機，僅3天出現轟炸機；但今年36次聯合戰備警巡，有21天出現轟炸機及加油機，另伴隨預警機、戰機一起出動，已接近聯合作戰的兵力編組模式。
+
+從共機活動空間觀察，陳冠豪提到，與2025年相比，共機活動向台灣東部延伸，今年1至11月進入台灣東部空域的共機有119架次，高於去年同期的87架次，顯示共機活動範圍由海峽一帶延伸至台灣東側；從參與機型到活動空域的變化，即為「質變」，研判這一模式在未來可能延續。（編輯：林克倫、楊凱翔）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：聯合戰備警巡、陳冠豪、國軍、台海、國防安全研究院、共機、中共解放軍
+
+
+---
 ### 紐時：黃仁勳曾施壓拜登政府　要求放寬晶片出口管制
 
 *2026-12-19 19:24｜更新：2026-12-19 19:37｜洪培英*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x1333_wmky_29043468485185_202606020015000000.jpg&q=75" alt="紐約時報報導稱，輝達執行長黃仁勳（圖）在美國前總統拜登執政時前，就已強烈反對晶片出口管制。（中央社檔案照片）"></div><p align="center"><em>紐約時報報導稱，輝達執行長黃仁勳（圖）在美國前總統拜登執政時前，就已強烈反對晶片出口管制。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/2000x1333_wmky_29043468485185_202606020015000000.jpg?w=1200&ssl=1&quality=75" alt="紐約時報報導稱，輝達執行長黃仁勳（圖）在美國前總統拜登執政時前，就已強烈反對晶片出口管制。（中央社檔案照片）"></div><p align="center"><em>紐約時報報導稱，輝達執行長黃仁勳（圖）在美國前總統拜登執政時前，就已強烈反對晶片出口管制。（中央社檔案照片）</em></p>
 
 （中央社華盛頓19日綜合外電報導）「紐約時報」引述知情人士報導，美國前總統拜登執政時期，輝達執行長黃仁勳就已強烈反對實施晶片出口管制，並在與華府官員討論相關國安疑慮時，展現相當強硬的態度。
 
@@ -404,7 +620,7 @@
 
 *2026-12-19 19:22｜更新：2026-12-19 19:28｜劉淑琴*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x1333_wmky_87225260347389_202511250168000000.jpg&q=75" alt="圖為台北市中山區上班族。（中央社檔案照片）"></div><p align="center"><em>圖為台北市中山區上班族。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/2000x1333_wmky_87225260347389_202511250168000000.jpg?w=1200&ssl=1&quality=75" alt="圖為台北市中山區上班族。（中央社檔案照片）"></div><p align="center"><em>圖為台北市中山區上班族。（中央社檔案照片）</em></p>
 
 （中央社班加羅爾/倫敦/巴黎19日綜合外電報導）人工智慧（AI）快速發展，正改變全球就業市場，其中印度資訊科技業首當其衝，年輕世代就業機會受到影響，初階白領職缺縮減。
 
@@ -446,249 +662,9 @@
 
 
 ---
-### 智邦：非屬美列管實體　與華運無股權關係將申請BIS更正
-
-*2026-12-19 19:15｜鍾榮峰*
-
-（中央社記者 鍾榮峰 台北19日電）美國今天新增實體出口管制名單，台灣10家企業入列，其中在華運國際物流項目，美方將與網通廠智邦科技英文名稱相同的Accton Technology Corporation，列為華運項目別名之一。智邦晚間發布4點聲明指出，智邦科技非屬列管實體，與華運雙方無任何股權與控制關係。
-
-遭列名的德晉科技表示，純屬前員工個人外部行徑，與公司無涉。德晉自始恪遵國際出口管制法規，目前各項合法本業營運一切正常，AI業務僅專注於機房廠房基礎設施租賃與維運，業務運作及租金收益不受美方出口管制影響，公司財務、業務無重大影響。
-
-美國商務部工業暨安全局（BIS）公布新一波出口管制措施，將47個實體列入出口管制清單，其中台灣名下有10家企業及2個人入列，包括德晉科技（Skardin Industrial Corporation）、華運國際物流（Fortune Global Logistics Co.）等。
-
-根據美國聯邦公報（Federal Register）公開文件，在華運國際物流項目，美方將智邦英文名稱相同的Accton Technology Corporation，列為華運項目別名之一。
-
-智邦晚間公告，智邦科技非屬列管實體，與華運國際物流雙方無任何股權與控制關係。智邦是獨立運作台灣上市公司，並非Fortune Global Logistics Co別名、子公司或關係企業，雙方之間並無任何股權投資、所有權、經營管理或實質控制關係。
-
-智邦指出，與華運國際物流商業往來僅限於倉庫租賃及報關運輸兩項合約，其中倉庫租賃合約交易已在2025年12月完成公開資訊公告揭露；報關及運輸承攬合約，由華運為智邦提供國內貨櫃運輸及進出口報關服務，屬一般營業活動範圍內委外服務。
-
-智邦表示，為維護最高標準合規與供應鏈穩定，即刻已暫停所有涉及Fortune Global Logistics Co.倉儲、報關及運輸作業，並由其他符合法規標準物流業者無縫接替，智邦整體營運不受影響。
-
-智邦指出，正尋求委任美國出口管制專業法律顧問，將向BIS最終用戶審查委員會（End-User Review Committee, ERC）申請更正，將智邦名稱從實體清單中Fortune Global Logistics Co.條目別名欄位移除。
-
-智邦重申，持續落實嚴格的出口管制與合規作業，全面遵守美國出口管理條例（EAR）、最終用戶與最終用途管制規定，以及各國相關進出口與貿易法規；未來將持續深化全球貿易合規管理體系，秉持相同標準合作夥伴攜手並進，確保供應鏈安全、透明與穩定，保障全球客戶與所有利害關係人權益。
-
-根據公開資訊，智邦於2025年12月公告向華運國際物流租賃在桃園遠雄自貿港倉庫，交易金額約新台幣4.53億元；智邦當時表示，主要目的為因應營運規劃。
-
-熟知物流報關作業的產業人士接受記者電訪分析，這次美方公布的台灣實體出口管制黑名單，不少屬於物流公司，研判華運只是智邦的「報關行」，智邦與華運的業務往來，僅於承租自貿港倉儲空間，「華運僅是租給智邦的房東」，雙方業務僅限於報關流程，智邦英文名稱被列入華運項目別名之一，「可能是一場意外的無妄之災」。
-
-德晉科技下午發布重大訊息指出，經初步查證，媒體報導所涉美方管制事由，純是王姓前員工個人外部所為的私人行為所致，王姓員工於今年7月已因違反內部規範遭公司免職，個人及其外部關聯事業一切行徑，自始與德晉毫無關聯，公司也無所悉。
-
-德晉表示，長期恪遵國內外貿易與出口管制法令，從未從事任何未經授權受管制晶片或伺服器出口與轉運業務，此次遭美方列入實體清單，實屬受前員工個人不良行徑牽連無端波及。
-
-德晉指出，擬評估委任國際專業法律團隊，向BIS正式提出查證與移出清單（Delisting）程序，捍衛公司及全體股東合法權益。
-
-根據資料，德晉主要布局AI資料中心（AIDC）自有案場建置和營運，以及韌性通訊等事業，位於中和自有AIDC 1.5MW已完成建置並投入營運。（編輯：林克倫、楊凱翔）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國商務部工業暨安全局、華運、智邦科技
-
-
----
-### 連江縣府小內閣　王忠銘：就職後公布
-
-*2026-12-19 18:52｜更新：2026-12-19 19:39｜潘欣彤*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1202x900_wmky_0_C20261219000127.jpg&q=75" alt="連江縣長王忠銘（中）19日晚間出席鐵板社區發展協會年終團圓餐會，針對新任期小內閣人選，他受訪時指出目前還在研擬，將於就職後對外公布，最快2027年1月上任。中央社記者潘欣彤攝 115年12月19日"></div><p align="center"><em>連江縣長王忠銘（中）19日晚間出席鐵板社區發展協會年終團圓餐會，針對新任期小內閣人選，他受訪時指出目前還在研擬，將於就職後對外公布，最快2027年1月上任。中央社記者潘欣彤攝 115年12月19日</em></p>
-
-（中央社記者 潘欣彤 連江縣19日電）連江縣長王忠銘今天出席鐵板社區發展協會年終團圓餐會，針對新任期小內閣人選，他說還在研擬中，將於就職後對外公布，最快明年元月起上任。
-
-王忠銘今天出席鐵板社區發展協會年終團圓餐會，回應中央社記者訪問指出，連江縣政府組織自治條例11月獲連江縣議會3讀通過，並於日前生效，除現有副縣長1人與秘書長1人外，將增設副縣長1人與副秘書長1人。
-
-至於外界關心的新任縣府小內閣何時公布，王忠銘說，一定會有變動，但如何安排還在研擬中。由於是連任，預計在第2任就職後對外公布，並於明年元月起走馬上任。
-
-位於南竿鄉仁愛村的鐵板社區發展協會今天舉行會員代表大會與年終團圓餐會。家住仁愛村的王忠銘以成員身分出席，並順利當選理事。他致詞時指出，鐵板社區發展有聲有色，更感謝鄰里鄉親的關愛，讓他有機會繼續為縣民服務。
-
-鐵板社區發展協會則指出，今年獲得志工服務等多個評鑑獎項，並持續辦理長青食堂、長青學苑等，促進協會成員、村內長者的多元學習與交流機會，還透過宣導活動聯絡村民感情。即將卸任的理事長李金梅則說，盼新任理事長能繼續接棒，累積社協努力成果。（編輯：李亨山）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：連江縣議會、李金梅、連江縣政府、連江縣府、王忠銘
-
-
----
-### 首例本土茲卡 查獲4陽性孳生源、10白線斑蚊成蚊待驗
-
-*2026-12-19 18:50｜沈佩瑤*
-
-（中央社記者 沈佩瑤 台北19日電）台灣史上首例本土茲卡病毒感染症，疾管署今天表示，於居住地及活動地發現4個陽性孳生源，幼蟲經鑑定皆為白線斑蚊，另捕獲10隻白線斑蚊成蚊，將檢驗是否感染茲卡病毒。
-
-衛生福利部疾病管制署自2003年起例行對有登革熱、屈公病等疑似症狀個案，經醫院通報採檢送驗時，同時檢驗茲卡病毒，每年篩檢個案數約6000例。
-
-監測23年來，疾管署17日公布史上首例本土茲卡病毒感染症確定病例，台中60多歲男性全身痠痛、發燒、咳嗽等，三度就醫確診、仍住院中；個案潛伏期足跡遍及台中大里區、太平區、東區及咬人狗坑步道。
-
-疾管署今天新聞稿說明最新進度，副署長林明誠18、19日前往台中，除率領機動防疫隊出席市府防治會議，了解現況並研商應變策略，後續前往個案居住地大里區評估當地環境風險，另外也到社區擴大篩檢站、太平區咬人狗坑步道及周邊區域，實地視察環境整頓與防治作為。
-
-在專業防治技術支援方面，疾管署表示，蚊媒中心分別於居住地及活動地發現4個陽性孳生源，幼蟲經鑑定皆為白線斑蚊。另捕獲10隻白線斑蚊成蚊，後續將檢驗是否感染茲卡病毒。
-
-疾管署表示，蚊媒中心同時於個案居住地及活動地佈設20個誘卵桶，監測病媒蚊密度及評估防治成效，規劃於個案居住地評估採集廢水，檢驗是否含茲卡病毒，以進一步評估環境風險。
-
-此外，環境部環境管理署派員至個案活動地附近巡檢，共巡檢260戶，清除積水容器13件，透過跨部會資源整合，徹底強化高風險場域的環境整頓。
-
-疾管署呼籲，時序雖已入冬，惟近期氣溫仍適合病媒蚊活動及生長，請民眾落實「巡、倒、清、刷」，主動清除家戶內外孳生源；近期非必要請避免前往咬人狗坑步道（疫情風險區），進行戶外活動時應穿著淺色長袖衣褲，並使用政府機關核可有效成分，如敵避（DEET）、派卡瑞丁（Picaridin）或伊默克（IR-3535）等之防蚊藥劑。
-
-如出現發燒、紅疹、關節炎及關節痛等疑似症狀，疾管署提醒，應儘速就醫並告知旅遊活動史；也請醫療院所加強詢問旅遊史、職業別、接觸史及群聚情形（TOCC）及早通報。相關資訊可至疾管署全球資訊網查閱，或撥打免付費防疫專線1922（0800-001922）洽詢。（編輯：龍柏安）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：茲卡病毒感染症、衛生福利部疾病管制署、林明誠、環境部環境管理署、台中、登革熱、疾管署
-
-
----
-### 國3北上轉國1車禍　電動車翻落邊坡冒煙2傷
-
-*2026-12-19 18:39｜更新：2026-12-19 19:11｜魯鋼駿*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1416x900_wmkn_0_C20261219000130.jpg&q=75" alt="國道3號北上轉國道1號新竹系統交流道口19日發生追撞事故，一輛電動車翻落護欄外邊坡並冒出白煙，駕駛受傷送醫。（新竹市消防局提供）中央社記者魯鋼駿傳真 115年12月19日"></div><p align="center"><em>國道3號北上轉國道1號新竹系統交流道口19日發生追撞事故，一輛電動車翻落護欄外邊坡並冒出白煙，駕駛受傷送醫。（新竹市消防局提供）中央社記者魯鋼駿傳真 115年12月19日</em></p>
-
-（中央社記者 魯鋼駿 新竹市19日電）國道3號北上轉國道1號新竹系統交流道口今天下午發生追撞事故，造成1輛電動車翻落護欄外邊坡並冒煙，駕駛受傷送醫，另輛車駕駛手部受傷未送醫。
-
-新竹市消防局透過文字通報指出，今天下午3時27分接獲車禍通報，出動3車、6名消防人員前往救援，到場發現現場為汽車追撞導致電動車翻覆至護欄外，無人員受困。
-
-竹市消防局表示，事故造成電動車男駕駛肢體擦傷，意識清楚，由救護車送醫治療；另輛汽車的男駕駛因破窗協助脫困，造成雙手手指割傷，經消防人員包紮止血後表示不需就醫。
-
-消防局指出，由於電動車冒煙，加派車組到場進行安全警戒，並在拖吊車將電動車吊起時出水降溫，下午5時許完成事故車輛斷電處理，後續交由國道警方調查事故原因。（編輯：龍柏安）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：電動車、國道警方、新竹市消防局、國道3號
-
-
----
-### 亞青暨亞青少射箭賽　風佑築劉泰宇反曲弓U21混雙摘金
-
-*2026-12-19 18:37｜更新：2026-12-19 19:20｜陳容琛*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmkn_0_C20261219000126.jpg&q=75" alt="2026亞洲青年射箭錦標賽在阿拉伯聯合大公國舉行，名古屋亞運國手風佑築（右）19日與搭檔劉泰宇（左）在反曲弓U21混雙金牌戰順利搶勝奪金。（中華民國射箭協會提供）中央社記者陳容琛傳真 115年12月19日"></div><p align="center"><em>2026亞洲青年射箭錦標賽在阿拉伯聯合大公國舉行，名古屋亞運國手風佑築（右）19日與搭檔劉泰宇（左）在反曲弓U21混雙金牌戰順利搶勝奪金。（中華民國射箭協會提供）中央社記者陳容琛傳真 115年12月19日</em></p>
-
-（中央社記者 陳容琛 台北19日電）在阿拉伯聯合大公國舉行的亞洲青年暨青少年射箭錦標賽，名古屋亞運國手風佑築今天與搭檔劉泰宇挺過加射考驗，如願摘下反曲弓U21混雙金牌，更締造連兩屆混雙奪金紀錄。
-
-2026亞洲青年暨青少年射箭錦標賽，台灣代表隊共有2組混雙挺進金牌戰，其中名古屋亞運國手風佑築今天與搭檔劉泰宇面對強敵印度隊，雙方前4回合戰成4比4平手，所幸進入關鍵的加射階段，風佑築、劉泰宇以19比16技壓對手奪勝，順利進帳台灣代表隊本屆首面金牌。
-
-指導教練林芳瑜接受中央社採訪時表示，今天比賽場的風勢方向與前幾天相反，而且相當明顯，導致選手一開始執行射箭動作與判斷會比較猶豫一點，不過在落後時有特別提醒相信自己當下判斷，即便最後加射有點緊張，但兩人仍穩定發揮平常實力，「這是很好的經驗。」
-
-年僅20歲的女將風佑築具備十足潛力，尤其歷經名古屋亞運洗禮後，這次締造連兩屆亞青混雙摘金的紀錄，接下來還要拚U21女子團體的金牌戰，林芳瑜透露，返國後兩天就要馬上進行國家培訓隊選拔賽，期許愛徒能夠選上世錦賽代表隊，持續累積國際經驗，放眼2028洛杉磯奧運。
-
-另外，名古屋亞運國手陳芳翊與搭檔林翰霆攜手拚複合弓U21混雙金牌戰，可惜終場以154比156不敵印度隊，獲得1面銀牌，而新生代女將高卉唐則與李潘嘉偉進帳反曲弓U18混雙銅牌。（編輯：李亨山）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：名古屋亞運、林芳瑜、風佑築、印度隊、洛杉磯奧運、阿拉伯聯合大公國、金牌、台灣代表隊
-
-
----
-### 宇宙人Live House演唱貼近粉絲 嚴藝文解鎖登台打鼓
-
-*2026-12-19 18:36｜更新：2026-12-19 19:11｜洪素津*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1349x900_wmkn_0_C20261219000128.jpg&q=75" alt="樂團宇宙人18日在Legacy TERA舉辦Dear You Live Tour演唱會，驚喜邀請戲劇「欠妳的那場婚禮」編導嚴藝文（左2）登台、打鼓演出。（相信音樂提供）中央社記者洪素津傳真 115年12月19日"></div><p align="center"><em>樂團宇宙人18日在Legacy TERA舉辦Dear You Live Tour演唱會，驚喜邀請戲劇「欠妳的那場婚禮」編導嚴藝文（左2）登台、打鼓演出。（相信音樂提供）中央社記者洪素津傳真 115年12月19日</em></p>
-
-（中央社記者 洪素津 台北19日電）樂團宇宙人舉辦Live House演唱會，與歌迷近距離互動，更邀導演嚴藝文登台互動，嚴藝文解鎖人生首次公開打鼓演出，笑說，平時拍戲很少能直接跟觀眾互動，真的有點承受不住。
-
-宇宙人「Dear You」Live Tour演唱會17、18日在台北Legacy TERA開唱，首場演出恰巧碰上團員「方Q」生日，大夥精心準備驚喜，讓這場巡演化身生日派對；第2晚則邀來戲劇「欠妳的那場婚禮」導演嚴藝文登台打鼓。
-
-宇宙人久違回到Live House舞台很興奮，透過新聞稿表示，這次巡演選在Live House就是希望能與歌迷有最直接、最近距離的接觸。
-
-演唱會第一天適逢方Q生日，他一打招呼便感受到歌迷滿滿熱情與尖叫聲，更現場制定「宇宙人演唱會守則」，「如果你旁邊唱得很大聲，你要唱得比他大聲；如果他跳起來，你就要跳得比他還高！」號召全場一起將氣氛推向最高點。
-
-第2晚演出驚喜再升級，嚴藝文化身「一日音樂人」，與宇宙人同台合作，她笑說：「我覺得你們膽子很大欸。」小玉則幽默回應：「我覺得妳膽子比較大。」正式登場前，嚴藝文坦言自己「手很抖」，但仍鼓起勇氣坐上鼓椅。
-
-宇宙人「Dear You」Live Tour將於2027年1月1日、2日唱進高雄LIVE WAREHOUSE，並於2月13日、14日來到台中Legacy Taichung；接下來將於3月13、14日唱進香港Portal；4月2日登上東京Zepp Haneda Tokyo；4月9日、11日、17日分別唱進北京、上海、廣州。（編輯：龍柏安）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：嚴藝文、宇宙人
-
-
----
 ### 轉型正義8件教案獲獎　教育部與9大學商討推在地課程
 
-*2026-12-19 17:02｜更新：2026-12-19 18:36｜吳書緯*
+*2026-12-19 17:02｜更新：2026-12-19 20:55｜吳書緯*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1232x900_wmky_0_C20261219000116.jpg&q=75" alt="「2026轉型正義教案徵選」頒獎典禮19日舉行，白色恐怖受難者、作家陳列（右2）頒獎給3位得獎者江伊薇（右1）、劉致萱（左2）與賴靖玟（左1）。中央社記者吳書緯攝 115年12月19日"></div><p align="center"><em>「2026轉型正義教案徵選」頒獎典禮19日舉行，白色恐怖受難者、作家陳列（右2）頒獎給3位得獎者江伊薇（右1）、劉致萱（左2）與賴靖玟（左1）。中央社記者吳書緯攝 115年12月19日</em></p>
 
@@ -944,109 +920,11 @@
 
 
 ---
-### 美國會通過法案納台美太空合作　外交部：持續關注緊密溝通
-
-*2026-12-19 14:17｜更新：2026-12-19 14:24｜賴于榛*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20240502%2F2000x1336_wmky_546251577333_0.jpg&q=75" alt="圖為中華民國和美國國旗。（中央社檔案照片）"></div><p align="center"><em>圖為中華民國和美國國旗。（中央社檔案照片）</em></p>
-
-（中央社記者 賴于榛 台北19日電）美國聯邦眾、參兩院院會近日先後通過2026年美國國家航空暨太空總署授權法案，外交部今天表示，將密切關注法案後續進展，持續與美國國會及行政部門保持緊密溝通，進一步拓展台美在太空科技及其他領域的實質合作。
-
-外交部長林佳龍今天透過新聞稿指出，高度歡迎也誠摯感謝美國國會兩院跨黨派議員持續透過具體立法作為，支持深化台美在太空科技領域的交流與合作。
-
-外交部表示，此法案納入台美太空援助法案（TASA Act）相關內容，要求美國國家航空暨太空總署（NASA）於法案生效後90天內，與美國國家海洋暨大氣總署（NOAA）及國務院協調，尋求與台灣擴大民用太空領域合作。
-
-至於合作項目部分，外交部說，包括大氣研究、衛星計畫、科學教育及互惠的太空研究與應用活動等，且上述3機關須定期共同向國會簡報執行情形。
-
-外交部指出，台美長期在太空科技領域合作密切，並透過福爾摩沙衛星三號及七號等合作計畫累積豐碩成果，為全球氣象預報及大氣科學研究作出貢獻，後續外交部將密切關注法案後續進展，持續與美國國會及行政部門保持緊密溝通，在既有良好基礎上，進一步拓展台美在太空科技及其他領域的實質合作，攜手增進國際社會福祉。
-
-美國聯邦眾院在美東時間12月16日以413票贊成、10票反對的壓倒性票數通過「2026年美國國家航空暨太空總署授權法案」（NASA Authorization Act of 2026, H.R. 7273），聯邦參院接續於18日通過該法案。此法案將送交白宮，待美國總統川普簽署後生效。（編輯：翟思嘉）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國國家航空暨太空總署、林佳龍、外交部、美國國家海洋暨大氣總署
-
-
----
-### 賴清德授新科縣市長治理5心法　贈絕版書傳承經驗
-
-*2026-12-19 13:09｜更新：2026-12-19 13:26｜葉素萍*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmkn_0_C20261219000050.jpg&q=75" alt="民進黨19日舉辦縣市首長當選人策勵營，兼任黨主席的總統賴清德（中）分享地方治理5大心法。（民進黨提供）中央社記者葉素萍傳真 115年12月19日"></div><p align="center"><em>民進黨19日舉辦縣市首長當選人策勵營，兼任黨主席的總統賴清德（中）分享地方治理5大心法。（民進黨提供）中央社記者葉素萍傳真 115年12月19日</em></p>
-
-（中央社記者 葉素萍 台北19日電）民進黨今天舉辦縣市首長當選人策勵營，兼任黨主席的總統賴清德分享地方治理5大心法，勉勵黨籍縣市長視民如親、不分黨派用人唯才；他還特地從自己的書櫃找出絕版著作「看見未來：賴清德的新政實踐」，逐一親筆題字贈送縣市長當選人，傳承市政經驗。
-
-九合一選舉落幕，民進黨地方執政版圖擴增至10縣市。民進黨今天上午在黨中央舉辦為期3小時的策勵營，邀集黨籍縣市長當選人交流，並安排行政院長卓榮泰、高雄市長陳其邁、嘉義縣長翁章梁、國安會諮詢委員黃重諺及順利連任的屏東縣長周春米分享經驗。
-
-民進黨發言人李坤城會後轉述，賴清德花了約20分鐘分享過去擔任台南市長的經驗，除了恭喜縣市長當選人、強調未來中央與地方的合作關係，也提出5大施政原則。
-
-第一，秉持民進黨「清廉、勤政、愛鄉土」的創黨精神。賴清德提到，從擔任監督者的立委，到成為被監督的縣市長，儘管角色不同，仍應秉持創黨精神，從制度面落實。
-
-第二，視民如親。賴清德引用民進黨前主席黃信介曾說的「政治家要比醫生更仁慈，那才是真正的政治家」，並以自己從醫及擔任市長的經驗，勉勵縣市長當選人要有同理心，把人民的問題當成自己的問題。
-
-第三，傳承與創新。賴清德期盼縣市長當選人延續前任首長的良好政策，也鼓勵發揮創新精神；第四，除弊興利，希望縣市長解決過去遺留、尚未處理的施政老問題，並在當選後實現競選政見。
-
-第五，用人唯才。賴清德指出，政策推動需要各領域人才共同參與，期盼縣市長當選人未來不分黨派、用人唯才。
-
-李坤城說，賴清德致詞結束後，贈送縣市長當選人2015年出版的著作「看見未來：賴清德的新政實踐」。賴清德提到，這本書似乎已絕版，他特地從自己的書櫃找出來，雖然各地方政府情況不同，但過去的市政經驗可供大家參考。
-
-賴清德也逐一親筆題字，以贈送新竹縣長當選人鄭朝方的書為例，賴清德寫下「鄭朝方縣長，恭喜高票當選，祝福縣政成功」，並簽名、署上2026年12月16日的日期。
-
-李坤城轉述，卓榮泰著重財政議題，分享財劃法修正後地方統籌分配款的運用，也強調區域共治，希望縣市首長擬定執政百日計畫，盤點需要中央協助的事項。
-
-陳其邁提醒新任首長，應親自參與治安、道安、食安及公安等相關會報，這些不只是數字，更攸關人民生活；規劃捷運、社會住宅等重大工程時，應掌握時程與經費，首長最終必須做決策、負責任。
-
-黃重諺則分享戰略溝通經驗，建議縣市首長針對上任百日、上任一年的重要政策及建設擬定時間管控表，預判可能遭遇的問題，及早處理、排除。
-
-李坤城說，縣市長當選人多半聆聽經驗分享，大家都很認真做筆記。
-
-新竹縣長當選人鄭朝方會後受訪表示，今天獲益良多，「取消出國行程來上課非常值得」。彰化縣長當選人陳素月表示，今天課程收穫滿滿，有助新任首長上任後迅速進入狀況。
-
-對於媒體關切的立委補選議題，陳素月說，還在尋覓人才，盡量徵詢。媒體追問是否會找剛當選的議員參加立委補選，陳素月說，「主席的意思是盡量不要，我們就盡量朝社會賢達人士方向」。（編輯：翟思嘉）1151219
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmkn_0_C20261219000051.jpg&q=75" alt="兼任黨主席的總統賴清德19日在策勵營分享地方治理5大心法，他還特地從自己的書櫃找出絕版著作「看見未來：賴清德的新政實踐」，逐一親筆題字贈送縣市長當選人，傳承市政經驗。（民進黨提供）中央社記者葉素萍傳真 115年12月19日"></div><p align="center"><em>兼任黨主席的總統賴清德19日在策勵營分享地方治理5大心法，他還特地從自己的書櫃找出絕版著作「看見未來：賴清德的新政實踐」，逐一親筆題字贈送縣市長當選人，傳承市政經驗。（民進黨提供）中央社記者葉素萍傳真 115年12月19日</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1200x900_wmky_0_C20261219000052.jpg&q=75" alt="民進黨發言人李坤城（圖）19日在策勵營會後轉述，兼任黨主席的總統賴清德找出絕版著作「看見未來：賴清德的新政實踐」贈送縣市長當選人。中央社記者葉素萍攝 115年12月19日"></div><p align="center"><em>民進黨發言人李坤城（圖）19日在策勵營會後轉述，兼任黨主席的總統賴清德找出絕版著作「看見未來：賴清德的新政實踐」贈送縣市長當選人。中央社記者葉素萍攝 115年12月19日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：陳其邁、社會住宅、周春米、卓榮泰、李坤城、民進黨、賴清德、陳素月、翁章梁
-
-
----
 ### 聯合國新任秘書長難產　可能推出看守人選
 
 *2026-12-19 18:34｜更新：2026-12-19 18:42｜陳彥鈞*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F960x646_wmkn_84976386721_0.jpg&q=75" alt="現任聯合國秘書長古特瑞斯將於31日卸任。（路透社）"></div><p align="center"><em>現任聯合國秘書長古特瑞斯將於31日卸任。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/960x646_wmkn_84976386721_0.jpg?w=1200&ssl=1&quality=75" alt="現任聯合國秘書長古特瑞斯將於31日卸任。（路透社）"></div><p align="center"><em>現任聯合國秘書長古特瑞斯將於31日卸任。（路透社）</em></p>
 
 （中央社紐約聯合國總部18日綜合外電報導）一位資深外交官今天表示，聯合國安全理事會（UN Security Council）成員國未能就新任聯合國秘書長人選達成共識，但決定尋求挑選一名看守秘書長來負責組織運作。
 
@@ -1080,11 +958,11 @@
 
 
 ---
-### 埃及IMF融資計畫到期 分析：債務沉重與改革遲緩仍未解
+### 埃及IMF融資計畫到期　分析：債務沉重與改革遲緩仍未解
 
-*2026-12-19 17:34｜更新：2026-12-19 17:46｜施婉清*
+*2026-12-19 17:34｜更新：2026-12-19 20:53｜施婉清*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1244x900_wmky_0_C20261219000112.jpg&q=75" alt="埃及在2016年啟動IMF第一項EFF貸款計畫，並因應計畫條件，在當年11月開始實施浮動匯率。圖為開羅市中心某銀行大樓。中央社記者施婉清開羅攝 115年12月19日"></div><p align="center"><em>埃及在2016年啟動IMF第一項EFF貸款計畫，並因應計畫條件，在當年11月開始實施浮動匯率。圖為開羅市中心某銀行大樓。中央社記者施婉清開羅攝 115年12月19日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1244x900_wmky_0_C20261219000112.jpg?w=1200&ssl=1&quality=75" alt="埃及在2016年啟動IMF第一項EFF貸款計畫，並因應計畫條件，在當年11月開始實施浮動匯率。圖為開羅市中心某銀行大樓。中央社記者施婉清開羅攝 115年12月19日"></div><p align="center"><em>埃及在2016年啟動IMF第一項EFF貸款計畫，並因應計畫條件，在當年11月開始實施浮動匯率。圖為開羅市中心某銀行大樓。中央社記者施婉清開羅攝 115年12月19日</em></p>
 
 （中央社記者 施婉清 開羅19日專電）國際貨幣基金（IMF）近日完成埃及兩項貸款機制審查，並釋出最後一筆資金，使埃及正式結束長達10年的IMF融資週期。外媒與專家分析，埃及雖已度過外匯危機，但沉重債務與國企改革遲緩仍是未解難題。
 
@@ -1112,7 +990,7 @@
 
 沙菲強調，埃及政府雖已宣示不再尋求新一輪IMF融資，轉向致力發展「2027至2030年國家經濟轉型計畫」，但最終成敗仍取決於各項經濟指標能否持續改善。（編輯：陳慧萍）1151219
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1471x900_wmky_0_C20261219000113.jpg&q=75" alt="因應IMF貸款條件，埃及國內燃料補貼逐步取消，加上受美伊衝突推升能源進口成本影響，油價也頻繁調漲。圖為開羅市中心某加油站。中央社記者施婉清開羅攝 115年12月19日"></div><p align="center"><em>因應IMF貸款條件，埃及國內燃料補貼逐步取消，加上受美伊衝突推升能源進口成本影響，油價也頻繁調漲。圖為開羅市中心某加油站。中央社記者施婉清開羅攝 115年12月19日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1471x900_wmky_0_C20261219000113.jpg?w=1200&ssl=1&quality=75" alt="因應IMF貸款條件，埃及國內燃料補貼逐步取消，加上受美伊衝突推升能源進口成本影響，油價也頻繁調漲。圖為開羅市中心某加油站。中央社記者施婉清開羅攝 115年12月19日"></div><p align="center"><em>因應IMF貸款條件，埃及國內燃料補貼逐步取消，加上受美伊衝突推升能源進口成本影響，油價也頻繁調漲。圖為開羅市中心某加油站。中央社記者施婉清開羅攝 115年12月19日</em></p>
 
 ---
 
@@ -1213,134 +1091,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：德勒斯登、台積電、薩克森邦、德國
-
-
----
-### 微軟加速導入後量子加密技術　因應AI威脅
-
-*2026-12-19 16:40｜更新：2026-12-19 16:53｜劉淑琴*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261110%2F1080x720_wmkn_870648659062_0.jpg&q=75" alt="微軟Logo。（路透社）"></div><p align="center"><em>微軟Logo。（路透社）</em></p>
-
-（中央社華盛頓18日綜合外電報導）美國國家安全局（NSA）警告，人工智慧（AI）技術突破對密碼學構成重大威脅後，微軟（Microsoft）今天表示，將加速在關鍵產品與服務中導入更強大的後量子密碼技術。
-
-路透社報導，此舉反映外界日益擔憂，AI技術進展可能削弱現行廣泛使用的加密方式，促使科技公司加快轉向後量子密碼學，以因應強大量子電腦可能發動的攻擊。
-
-微軟表示，已將關鍵產品與服務轉換為混合式密碼技術的目標時程，從2029年提前至2027年底。
-
-混合式密碼技術結合傳統加密方式與後量子密碼演算法。
-
-本月稍早，Alphabet旗下Google與Mozilla表示，旗下瀏覽器將逐步停止使用廣泛採用的P-256橢圓曲線密碼學標準。
-
-微軟今天也加入Linux基金會旗下的「後量子密碼學聯盟」（Post-Quantum Cryptography Alliance），共同制定相關標準，讓企業無須重新撰寫應用程式，就能替換加密演算法。
-
-微軟表示，將於2027年初推出新的資安工具，協助企業辨識過時的加密技術、評估安全漏洞，並排定升級優先順序。
-
-微軟補充，相關措施包括Microsoft Security Exposure Management與Microsoft Perception旗下的計畫，以及用於辨識原始碼中密碼學風險的自動化工具。
-
-微軟計畫於2027年1月底公布加密技術轉型藍圖的進一步細節。（編譯： 劉淑琴 ）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國國家安全局、人工智慧、微軟、Google
-
-
----
-### 中東戰爭爆發以來　荷莫茲海峽周邊發生逾200起商船遇襲事件
-
-*2026-12-19 15:53｜更新：2026-12-19 16:10｜施施*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1200x711_wmkn_278833029963_0.jpg&q=75" alt="法新社統計自中東戰爭爆發以來，荷莫茲海峽及周邊海域已發生至少200起商船遇襲事件。圖為船隻6月15日航行於荷莫茲海峽。（路透社）"></div><p align="center"><em>法新社統計自中東戰爭爆發以來，荷莫茲海峽及周邊海域已發生至少200起商船遇襲事件。圖為船隻6月15日航行於荷莫茲海峽。（路透社）</em></p>
-
-（中央社巴黎18日綜合外電報導）法新社彙整的事故通報資料顯示，自中東戰爭爆發以來，荷莫茲海峽（Strait of Hormuz）及周邊海域已發生至少200起經確認的商船遇襲事件。
-
-這條能源運輸要道已成為美伊戰爭的重要戰場之一。近月來，伊朗加強攻擊在美國協助下穿越海峽的船隻；美國也曾攻擊部分船舶，並試圖透過實施海上封鎖，在經濟上扼殺伊朗。
-
-國際海事組織（International Maritime Organization，IMO）指出，這些攻擊至少造成27名海員死亡、5人失蹤，另有超過60人受傷。
-
-船舶遇襲事件引發航運業及各界廣泛批評，各方呼籲交戰雙方勿將商船捲入衝突。
-
-根據國際海事組織及由西方國家海軍聯盟運作的聯合海事資訊中心（JMIC）事故通報，已確認的遇襲事件中，約有2/3以油輪為目標。
-
-海事數據供應商Kpler指出，近300天的衝突期間，至少有6艘船舶沉沒，其中2艘是在美軍攻擊後沉沒，另有2艘船舶受損嚴重，已無法修復。
-
-專家表示，這些統計數字可能低估了攻擊的實際規模。
-
-英國海事安全公司Orbital Risk Intelligence的凱利（Martin Kelly）告訴法新社，許多船東擔心通報事故會「影響保險費用、企業聲譽或與伊朗的關係」，因此不願通報。
-
-此外，部分通報不符合國際機構的嚴格查證標準，因此未納入已確認的遇襲事件統計。
-
-根據Kpler數據，12月10日至16日，經由這條戰略水道運輸的石油平均每日達990萬桶，約為戰前水準的58%。在承平時期，全球約1/5的海運石油及20%的液化天然氣（LNG）都經由荷莫茲海峽運輸。（編譯： 施施 ）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美伊戰爭、Kpler、荷莫茲海峽、美國、伊朗、國際海事組織
-
-
----
-### 洪水襲厄瓜多釀11死12失蹤　聖嬰現象持續發威
-
-*2026-12-19 15:31｜更新：2026-12-19 15:46｜洪培英*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1200x800_wmkn_786828460341_0.jpg&q=75" alt="南美洲國家厄瓜多總統13日宣布，全國因強降雨與洪水進入緊急狀態。圖為西部城鎮聖維森特民眾乘車穿越積淹水的路段。（路透社）"></div><p align="center"><em>南美洲國家厄瓜多總統13日宣布，全國因強降雨與洪水進入緊急狀態。圖為西部城鎮聖維森特民眾乘車穿越積淹水的路段。（路透社）</em></p>
-
-（中央社基多18日綜合外電報導）南美洲國家厄瓜多持續受到聖嬰現象影響，當地緊急救援單位表示，西部城鎮聖維森特及曼塔今天遭受強烈洪水侵襲，至少造成11人死亡，另有12人失蹤。
-
-法新社報導，厄瓜多總統諾波亞（Daniel Noboa）政府本月13日宣布，為因應與聖嬰現象（El Nino）有關的強降雨及洪水，全國進入緊急狀態。
-
-聖維森特（San Vicente）消防隊長李昂尼斯（Abad Leones）今天指出：「我們今天一整天尋獲了9人，但所有人都已死亡。目前仍有12人失蹤。」聖維森特是一座約有1萬人口的城鎮。
-
-根據厄瓜多國家風險管理秘書處（National Risk Management Secretariat）發布的最新消息，鄰近港口城市曼塔（Manta）也另外通報了兩起與洪災有關的死亡案例。
-
-聯合國世界氣象組織（WMO）表示，今年的聖嬰現象是自1950年現代氣象紀錄開始以來最強烈的一次。
-
-根據國家風險管理秘書處，自8月29日以來，厄瓜多已記錄到74起與聖嬰現象有關的死亡案例。（編譯： 洪培英 ）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：聖嬰現象、世界氣象組織、厄瓜多
 
 
 ---
@@ -1642,7 +1392,7 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 
 （中央社台北18日電）科幻史詩電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。外界認為，與電影劇組日前在海外採訪中透露男主角「甜茶」片中服裝造型靈感來自達賴喇嘛有關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1920x1080_wmkn_514924170313_0.jpg&q=75" alt="「沙丘：第三部」原訂31日在中國上映，多場試映卻突傳取消。外界認為與電影劇組日前在海外採訪中透露男主角提摩西夏勒梅（前）片中服裝造型靈感來自達賴喇嘛有關。（圖取自facebook.com/WarnerBrosTW）"></div><p align="center"><em>「沙丘：第三部」原訂31日在中國上映，多場試映卻突傳取消。外界認為與電影劇組日前在海外採訪中透露男主角提摩西夏勒梅（前）片中服裝造型靈感來自達賴喇嘛有關。（圖取自facebook.com/WarnerBrosTW）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1920x1080_wmkn_514924170313_0.jpg?w=1200&ssl=1&quality=75" alt="「沙丘：第三部」原訂31日在中國上映，多場試映卻突傳取消。外界認為與電影劇組日前在海外採訪中透露男主角提摩西夏勒梅（前）片中服裝造型靈感來自達賴喇嘛有關。（圖取自facebook.com/WarnerBrosTW）"></div><p align="center"><em>「沙丘：第三部」原訂31日在中國上映，多場試映卻突傳取消。外界認為與電影劇組日前在海外採訪中透露男主角提摩西夏勒梅（前）片中服裝造型靈感來自達賴喇嘛有關。（圖取自facebook.com/WarnerBrosTW）</em></p>
 
 「沙丘：第三部」原訂19、20日在北京、上海和深圳等地試映，今天中國社群媒體微博有多名網友討論試映場遭取消，包括北京、上海、深圳都有網友貼出被平台退票的通知。
 
@@ -1658,7 +1408,7 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 
 她還說，「（提摩西）非常喜歡這件衣服。他說，當他穿上這件衣服時，整個人就像苦行僧一樣，沉沉地坐到地板上，擺出瑜伽姿勢」。（編輯： 廖文綺 /馮昭）1151218
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1638x2048_wmkn_420218979220_0.jpg&q=75" alt="電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。（圖取自facebook.com/WarnerBrosTW）"></div><p align="center"><em>電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。（圖取自facebook.com/WarnerBrosTW）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1638x2048_wmkn_420218979220_0.jpg?w=1200&ssl=1&quality=75" alt="電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。（圖取自facebook.com/WarnerBrosTW）"></div><p align="center"><em>電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。（圖取自facebook.com/WarnerBrosTW）</em></p>
 
 ---
 
@@ -1677,6 +1427,62 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：達賴喇嘛、微博、中國大陸
+
+
+---
+### 智邦：非屬美列管實體　與華運無股權關係將申請BIS更正
+
+*2026-12-19 19:15｜更新：2026-12-19 19:56｜鍾榮峰*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/2000x1330_wmkn_89335798880650_202606110181000000.jpg?w=1200&ssl=1&quality=75" alt="網通廠智邦科技19日晚間發布聲明，強調並未被列入美國實體出口管制名單中。（智邦提供）"></div><p align="center"><em>網通廠智邦科技19日晚間發布聲明，強調並未被列入美國實體出口管制名單中。（智邦提供）</em></p>
+
+（中央社記者 鍾榮峰 台北19日電）美國今天新增實體出口管制名單，台灣10家企業入列，其中在華運國際物流項目，美方將與網通廠智邦科技英文名稱相同的Accton Technology Corporation，列為華運項目別名之一。智邦晚間發布4點聲明指出，智邦科技非屬列管實體，與華運雙方無任何股權與控制關係。
+
+遭列名的德晉科技表示，純屬前員工個人外部行徑，與公司無涉。德晉自始恪遵國際出口管制法規，目前各項合法本業營運一切正常，AI業務僅專注於機房廠房基礎設施租賃與維運，業務運作及租金收益不受美方出口管制影響，公司財務、業務無重大影響。
+
+美國商務部工業暨安全局（BIS）公布新一波出口管制措施，將47個實體列入出口管制清單，其中台灣名下有10家企業及2個人入列，包括德晉科技（Skardin Industrial Corporation）、華運國際物流（Fortune Global Logistics Co.）等。
+
+根據美國聯邦公報（Federal Register）公開文件，在華運國際物流項目，美方將智邦英文名稱相同的Accton Technology Corporation，列為華運項目別名之一。
+
+智邦晚間公告，智邦科技非屬列管實體，與華運國際物流雙方無任何股權與控制關係。智邦是獨立運作台灣上市公司，並非Fortune Global Logistics Co別名、子公司或關係企業，雙方之間並無任何股權投資、所有權、經營管理或實質控制關係。
+
+智邦指出，與華運國際物流商業往來僅限於倉庫租賃及報關運輸兩項合約，其中倉庫租賃合約交易已在2025年12月完成公開資訊公告揭露；報關及運輸承攬合約，由華運為智邦提供國內貨櫃運輸及進出口報關服務，屬一般營業活動範圍內委外服務。
+
+智邦表示，為維護最高標準合規與供應鏈穩定，即刻已暫停所有涉及Fortune Global Logistics Co.倉儲、報關及運輸作業，並由其他符合法規標準物流業者無縫接替，智邦整體營運不受影響。
+
+智邦指出，正尋求委任美國出口管制專業法律顧問，將向BIS最終用戶審查委員會（End-User Review Committee, ERC）申請更正，將智邦名稱從實體清單中Fortune Global Logistics Co.條目別名欄位移除。
+
+智邦重申，持續落實嚴格的出口管制與合規作業，全面遵守美國出口管理條例（EAR）、最終用戶與最終用途管制規定，以及各國相關進出口與貿易法規；未來將持續深化全球貿易合規管理體系，秉持相同標準合作夥伴攜手並進，確保供應鏈安全、透明與穩定，保障全球客戶與所有利害關係人權益。
+
+根據公開資訊，智邦於2025年12月公告向華運國際物流租賃在桃園遠雄自貿港倉庫，交易金額約新台幣4.53億元；智邦當時表示，主要目的為因應營運規劃。
+
+熟知物流報關作業的產業人士接受記者電訪分析，這次美方公布的台灣實體出口管制黑名單，不少屬於物流公司，研判華運只是智邦的「報關行」，智邦與華運的業務往來，僅於承租自貿港倉儲空間，「華運僅是租給智邦的房東」，雙方業務僅限於報關流程，智邦英文名稱被列入華運項目別名之一，「可能是一場意外的無妄之災」。
+
+德晉科技下午發布重大訊息指出，經初步查證，媒體報導所涉美方管制事由，純是王姓前員工個人外部所為的私人行為所致，王姓員工於今年7月已因違反內部規範遭公司免職，個人及其外部關聯事業一切行徑，自始與德晉毫無關聯，公司也無所悉。
+
+德晉表示，長期恪遵國內外貿易與出口管制法令，從未從事任何未經授權受管制晶片或伺服器出口與轉運業務，此次遭美方列入實體清單，實屬受前員工個人不良行徑牽連無端波及。
+
+德晉指出，擬評估委任國際專業法律團隊，向BIS正式提出查證與移出清單（Delisting）程序，捍衛公司及全體股東合法權益。
+
+根據資料，德晉主要布局AI資料中心（AIDC）自有案場建置和營運，以及韌性通訊等事業，位於中和自有AIDC 1.5MW已完成建置並投入營運。（編輯：林克倫、楊凱翔）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國商務部工業暨安全局、華運、智邦科技
 
 
 ---
@@ -1764,7 +1570,7 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 ---
 ### 台企遭列美國出口管制清單　經部：部分已被地檢署起訴
 
-*2026-12-19 14:52｜更新：2026-12-19 15:12｜梁家柔*
+*2026-12-19 14:52｜更新：2026-12-19 20:00｜梁家柔*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x1333_wmky_23295101218407_202605220161000000.jpg&q=75" alt="美國發布最新出口管制清單，經濟部回應，被納入的10家企業與2名個人部分已遭台灣地檢署起訴。圖為經濟部外觀。（中央社檔案照片）"></div><p align="center"><em>美國發布最新出口管制清單，經濟部回應，被納入的10家企業與2名個人部分已遭台灣地檢署起訴。圖為經濟部外觀。（中央社檔案照片）</em></p>
 
@@ -1928,7 +1734,7 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 ---
 ### 美新增47實體出口管制黑名單　台灣10企業2人入列
 
-*2026-12-19 10:04｜更新：2026-12-19 16:11｜張欣瑜*
+*2026-12-19 10:04｜更新：2026-12-19 20:00｜張欣瑜*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260916%2F2000x1266_wmkn_56703040682306_0.jpg&q=75" alt="進出口示意圖。（圖取自Pixabay圖庫）"></div><p align="center"><em>進出口示意圖。（圖取自Pixabay圖庫）</em></p>
 
@@ -2181,3 +1987,137 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美光科技、那斯達克指數、英特爾、輝達、道瓊工業指數、美股、早盤
+
+
+---
+### 東協財經／竣邦-KY增資越南1.15億元　擬建廠購置設備
+
+*2026-12-18 20:27*
+
+機能布料廠竣邦-KY今天代子公司J&B Vietnam Holding Ltd.公告董事會決議現金增資越南子公司J&B Textile Vietnam Co., Ltd.，總金額350萬美元（約新台幣1.15億元）。
+
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+
+（中央社台北18日電）機能布料廠竣邦-KY今天代子公司J&B Vietnam Holding Ltd.公告董事會決議現金增資越南子公司J&B Textile Vietnam Co., Ltd.，總金額350萬美元（約新台幣1.15億元）。
+
+竣邦-KY表示，此次交易目的為興建廠房及設備購置所需資金。
+
+竣邦-KY持續推進越南布局，越南織染2廠今年7月動工後，目前工程進度順利，預計2027年3月完成廠房建置，目標2027年第4季投產；已提前展開品牌合作與訂單洽談，產能建置與市場開發同步進行中。1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：竣邦-KY、越南、Ltd.
+
+
+---
+### 東協財經／金居通過馬來西亞銅箔廠投資計畫　上限130億元
+
+*2026-12-18 20:25*
+
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+
+（中央社台北18日電）銅箔廠金居今天表示，董事會決議通過馬來西亞銅箔廠投資計畫，預計投資金額約新台幣130億元內，投資日期為2027年第1季至2029年第4季。
+
+金居指出，因應全球人工智慧產業蓬勃發展、高速運算及高速傳輸相關應用產品對高階低粗糙度銅箔（HVLP）需求持續成長，將擴充生產規模、完善全球產能布局及提升國際市場競爭力，擬於馬來西亞吉打州居林工業區籌建銅箔廠。
+
+金居說明，資金來源為自有資金及外部籌資。1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：馬來西亞、金居
+
+
+---
+### 東協財經／金像電泰國子公司擬斥資4.2億元購地
+
+*2026-12-18 20:24*
+
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+
+（中央社台北18日電）印刷電路板（PCB）廠金像電今天代子公司GCE（Thailand）Co., Ltd.公告董事會決議取得土地，交易金額約4.35億泰銖（約新台幣4.22億元）。
+
+金像電表示，標的物坐落於泰國巴真府568地號，土地面積約121.65675萊（約19.46萬平方公尺），每萊358萬泰銖，總金額約4.35億泰銖。交易相對人為304 INDUSTRIAL PARK 7 COMPANY LIMITED。
+
+此外，金像電代子公司Gold Circuit Electronics （Thailand）Co.,Ltd.公告取得廠務工程，累計交易總金額約新台幣5.29億元，目的為供生產及營運用，交易相對人為AIRNETT ENVIRONMENTAL TECHNOLOGY（THAILAND）CO., LTD.。
+
+金像電主要經營業務為雙層、多層印刷電路板製造加工及買賣業務，生產據點分布於台灣、中國大陸及泰國。1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：金像電
+
+
+---
+### 006208富邦台50分割案過關擬1拆6　每張價格估降到3萬多元
+
+*2026-12-18 18:59｜更新：2026-12-18 21:24｜曾仁凱*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_749340457382_202611260091000000.jpg&q=75" alt="圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）"></div><p align="center"><em>圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）</em></p>
+
+（中央社記者 曾仁凱 台北18日電）熱門市值型ETF富邦台50（006208）今天召開受益人會議，正式通過分割案，預計採取「1拆6」分割，以今天收盤價202.55元來看，每張價格由約20.2萬元降到約3.37萬元，可大幅降低投資門檻。
+
+006208與台灣ETF龍頭元大台灣50（0050）同樣追蹤「台灣50指數」，成分股主要鎖定台灣市值前50大企業，為熱門市值型ETF。根據台灣證券交易所統計資料，006208最新資產規模3991億元，排名台股ETF規模榜第5位。
+
+富邦投信董事長黃昭棠今天表示，006208最新受益人數76.56萬人，居台股ETF排行榜第8名，這麼多投資人，要通知投票、且最後通過分割案，是非常大的工程。分割案今天順利通過後，可大幅降低投資門檻，讓更多投資人有機會一起參與。
+
+富邦投信說明，006208成立於2012年6月22日，初次發行價格為30元，此次分割案設定，以受益人會議通過當日基金淨值為基準，採回到發行價30元以上之最大整數倍作為分割倍數。依最新淨值推算，分割倍數為6倍。
+
+按目前規劃，006208預計2027年2月16日為分割前最後交易日。富邦投信特別提醒，006208預計自2027年2月17日起暫停申贖、交易，並於2027年2月23日恢復交易，投資人應留意分割期間相關交易限制，實際分割比例及各項作業時程，
+
+富邦投信強調，ETF分割不影響投資人原有的基金資產總價值，分割後持有的受益權單位數將依分割比例增加，每單位淨值則按相同比例調降，基金投資策略、追蹤指數及投資組合不因分割而改變。投資人無須額外辦理申請，原持有的受益權單位將依相關作業程序完成轉換。（編輯：張良知）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台灣50指數、黃昭棠、元大台灣50、富邦投信
