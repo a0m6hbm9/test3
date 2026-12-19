@@ -1,3 +1,23 @@
+### Viktor Orban weaved a repressive web of state surveillance in Hungary
+
+*2026-12-19 07:24*
+
+According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.
+
+標籤：World
+
+
+---
+### Trump administration moves to deport 4,400 Somali refugees
+
+*2026-12-19 07:00*
+
+The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities "have refused to process."
+
+標籤：News
+
+
+---
 ### NYC subway killing: Jacky Liang's family demands tougher juvenile laws
 
 *2026-12-19 03:22*
@@ -173,26 +193,6 @@ The European Union has pledged support and financial assistance to Serbia and ur
 *2026-12-18 10:53*
 
 After a rare public statement from the office of King Charles III, Burnham said he would work closely with Buckingham Palace and other political parties to see through the changes.
-
-標籤：News
-
-
----
-### Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia
-
-*2026-12-18 10:39*
-
-The Kerch Bridge is a key supply road between Russia and the peninsula, which it illegally annexed in 2014.
-
-標籤：News
-
-
----
-### Mudslide in Peruvian Andes causes death and destruction
-
-*2026-12-18 08:47*
-
-Search and rescue operations are underway after a mudslide killed at least 19 people. Almost two dozen homes have been destroyed.
 
 標籤：News
 

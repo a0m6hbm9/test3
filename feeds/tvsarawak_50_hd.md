@@ -2,7 +2,7 @@
 
 *2026-12-19 04:14｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-IPOH-TVS-KERTASSPM-GURU.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-IPOH-TVS-KERTASSPM-GURU.jpg&q=75"></div>
 
 （怡保19日讯）怡保高庭周五择定本月21日，聆审控辩双方正对3名涉及大马教育文凭（SPM）泄题男教师所提交的保释申请。
 
@@ -28,7 +28,7 @@
 
 *2026-12-19 04:10｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-17-3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-17-3.jpg&q=75"></div>
 
 （诗巫19日讯）2026年“跨越界限的关怀”活动，为本地11个非政府组织提供交流与展示平台，同时凝聚社会力量，进一步支持各组织的慈善工作，帮助有需要的群体。柏拉旺区候任议员拿督程明智表示，圣诞节不只是亲友欢聚的日子，更是分享爱心、伸出援手照顾有需要群体的美好时刻。
 
@@ -52,7 +52,7 @@
 
 *2026-12-19 04:08｜Mui Chin Tay*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-21-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-21-2.jpg&q=75"></div>
 
 （古晋19日讯）砂土地保管发展局（LCDA）自1981年成立以来，通过推行土著习俗地（NCR）发展计划、人民园丘及幸福园丘计划，累计向2万7993名参与者派发9亿2800万令吉的奖励金及股息。
 
@@ -68,7 +68,7 @@
 
 *2026-12-19 04:06｜Mui Chin Tay*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-22-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-22-1.jpg&q=75"></div>
 
 （古晋19日讯）砂持续推动公共服务数码化，通过推介砂土地保管发展局（LCDA）手机应用程式，提升生产力、透明度及为民服务的效率。
 
@@ -116,7 +116,7 @@
 
 新加坡大唐文化传播越剧团将于12月19日及20日，在古晋呈献两晚越剧《烽火姻缘》及《秦香莲》演出。有关活动也获得砂驻新加坡贸易与旅游办事处的支持，并由筹委会成员、属下成员公会、古晋中华第一中学师生及各界人士协助推动。
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-22.15.14.jpeg?w=1200&ssl=1&quality=75" alt="新加坡大唐文化传播越剧团莅临古晋，将呈现两场演出。"></div><p align="center"><em>新加坡大唐文化传播越剧团莅临古晋，将呈现两场演出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-22.15.14.jpeg&q=75" alt="新加坡大唐文化传播越剧团莅临古晋，将呈现两场演出。"></div><p align="center"><em>新加坡大唐文化传播越剧团莅临古晋，将呈现两场演出。</em></p>
 
 
 ---
@@ -172,28 +172,6 @@ FKJ 2026 yang berlangsung selama 12 hari bermula 17 hingga 28 Disember di Padang
 
 
 ---
-### Enam termasuk wanita ditahan dalam Ops Tapis Khas di Limbang
-
-*2026-12-18 06:27｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_1272.jpeg&q=75"></div>
-
-LIMBANG, 18 Dis: Seorang wanita antara enam individu ditahan dalam Ops Tapis Khas yang dijalankan Jabatan Siasatan Jenayah Narkotik (JSJN) Sarawak di daerah ini selama tiga hari, bermula Selasa lalu.
-
-Ketua Polis Daerah Limbang, Superintenden Parum Niot, berkata operasi itu dijalankan bagi membanteras kegiatan pengedaran dan penyalahgunaan dadah di sekitar daerah berkenaan.
-
-“Dalam operasi sama, polis turut merampas 0.75 gram dadah jenis methamphetamine. Rampasan itu dipercayai boleh digunakan oleh kira-kira 15 individu yang terlibat dengan penyalahgunaan dadah,” katanya dalam kenyataan, hari ini.
-
-Beliau berkata, dua lelaki tempatan ditahan mengikut Seksyen 12(2) Akta Dadah Berbahaya 1952, manakala tiga lelaki dan seorang wanita tempatan ditahan mengikut Seksyen 15(1)(a) akta sama.
-
-Katanya, kejayaan operasi itu hasil risikan berterusan polis serta kerjasama orang awam dalam menyalurkan maklumat berkaitan kegiatan dadah.
-
-Beliau menegaskan polis tidak akan berkompromi dengan mana-mana pihak yang terbabit dalam kegiatan pengedaran dan pemilikan dadah, termasuk mereka yang melindungi kegiatan berkenaan.
-
-Orang ramai yang mempunyai maklumat berkaitan kegiatan dadah diminta menghubungi Ibu Pejabat Polis Daerah (IPD) Limbang di talian 085-211466 atau talian hotline 24 jam JSJN Sarawak di 017-5929211, selain menyalurkan maklumat kepada balai polis berhampiran.
-
-
----
 ### 济兴善社周日施医赠药 免费中医义诊惠及社区
 
 *2026-12-18 08:52｜Siaw Yan*
@@ -246,11 +224,29 @@ Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan 
 
 
 ---
+### Nelayan Santubong terima bantuan peralatan perikanan
+
+*2026-12-18 07:30｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-18T151637.198.png&q=75"></div>
+
+SANTUBONG, 18 Dis: Seorang nelayan menerima bantuan peralatan menangkap ikan bernilai RM28,617 menerusi Geran Agropreneur NextGen (GAN) Start-Up.
+
+Bantuan kepada Abdul Wazan Jamel itu disalurkan Jabatan Perikanan Laut Sarawak (JPLS) di bawah Program Agropreneur NextGen (PAN), Kementerian Pertanian dan Keterjaminan Makanan (KPKM).
+
+Menurut kenyataan JPLS, bantuan itu membabitkan sebuah enjin sangkut berkuasa 40 kuasa kuda, peti ikan, alat GPS, pelampung, pemberat timah, pukat tangsi dan tali.
+
+“Penyaluran peralatan itu bertujuan meningkatkan keupayaan operasi perikanan selain membantu peserta meningkatkan produktiviti menerusi penggunaan peralatan yang bersesuaian dengan keperluan aktiviti menangkap ikan,” kata kenyataan itu.
+
+JPLS akan meneruskan pemberian bantuan kepada golongan nelayan bagi meningkatkan produktiviti dan daya saing mereka.
+
+
+---
 ### 诗巫林开臻路完成提升 工程提前16天竣工
 
 *2026-12-19 04:01｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-23-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-23-1.jpg&q=75"></div>
 
 （诗巫19日讯）历经逾3个月的施工，诗巫林开臻路第二期道路提升工程顺利竣工，比原定完工日期提前16天。
 
@@ -276,7 +272,7 @@ Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan 
 
 *2026-12-19 03:55｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-KULAI-TVS-TEONIECHING.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-KULAI-TVS-TEONIECHING.jpg&q=75"></div>
 
 （古来19日讯）通讯部副部长张念群表示，截至今年12月，TikTok平台共下架11万5856则涉及诈骗的内容，数量位居各大网络平台之首，相比之下，脸书同期则下架8万6250则类似内容。
 
@@ -300,7 +296,7 @@ Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan 
 
 *2026-12-19 03:52｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-19-114934.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-19-114934.jpg&q=75"></div>
 
 （古晋19日讯）古晋南市市长拿督黄鸿圣指出，针对第13届砂选举竞选期间，有人声称联邦政府将所征收的所得税全数回拨给砂总理拿督巴丁宜丹斯里阿邦佐哈里，有关说法并不属实，且容易误导民众，因此有必要作出澄清。
 
@@ -324,7 +320,7 @@ Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan 
 
 *2026-12-19 03:45｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-ENVATO-CYBER-SIBER.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-ENVATO-CYBER-SIBER.jpg&q=75"></div>
 
 （布城19日讯）为防范国家关键服务系统受到潜在网络攻击，我国网络安全威胁等级（NCTL）将从本月24日起，由“中度”上调至“警戒”级别。
 
@@ -354,7 +350,7 @@ Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan 
 
 *2026-12-18 10:40｜Mui Chin Tay*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2021/05/Jail-Prison-Stock-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2021%2F05%2FJail-Prison-Stock-1.jpg&q=75"></div>
 
 （巴达旺18日讯）配合2026年圣诞节，砂共有118名囚犯，获准通过“昌明信徒获释囚犯许可证计划”，有条件提前出狱。
 
@@ -384,11 +380,43 @@ Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan 
 
 
 ---
+### MBM cari penyelesaian isu Bazar Gong Xi Miri, nasib peniaga jadi keutamaan - Adam Yii
+
+*2026-12-18 09:13｜Muqri Aziz*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-MIRI-ADAMYII-01.jpg&q=75"></div>
+
+MIRI, 18 Dis: Majlis Bandaraya Miri (MBM) sedang mencari penyelesaian bagi memastikan Bazar Gong Xi Miri dapat diteruskan susulan keputusan Dewan Perniagaan dan Perindustrian Cina Miri (MCCCI) untuk tidak meneruskan penganjuran acara tahunan itu dengan kebajikan peniaga yang telah membayar deposit menjadi keutamaan.
+
+Datuk Bandar Miri, Adam Yii Siew Sang berkata MBM telah mengatur pertemuan dengan pihak penganjur bazar Tahun Baharu Cina di Times Square bagi membincangkan kemungkinan kerjasama dan penyelarasan bagi menangani situasi berkenaan.
+
+Menurutnya, keutamaan segera MBM adalah menangani kebimbangan peniaga yang terjejas serta meneroka segala penyelesaian bersesuaian supaya masyarakat Miri masih dapat menikmati kemeriahan bazar berkenaan sempena Tahun Baharu Cina.
+
+“Keutamaan segera kami adalah menangani kebimbangan peniaga yang terjejas dan meneroka segala aturan yang boleh dilaksanakan bagi memastikan masyarakat Miri, termasuk mereka yang pulang ke kampung halaman sempena Tahun Baharu Cina, dapat terus menikmati suasana perayaan serta kenangan bermakna yang sinonim dengan Bazar Gong Xi Miri,” katanya dalam kenyataan hari ini.
+
+Adam berkata MBM turut memahami cabaran yang dihadapi MCCCI termasuk peningkatan kos operasi, penyertaan peniaga yang terhad serta pertambahan bazar perayaan seumpamanya yang dianjurkan di lokasi berbeza.
+
+Justeru, beliau berharap kerjasama lebih erat antara pihak berkepentingan dapat diwujudkan bagi mengelakkan sumber dan penyertaan berpecah, sekali gus membentuk model penganjuran lebih mampan yang memberi manfaat kepada peniaga serta orang ramai.
+
+Dalam pada itu, beliau berharap Ahli Parlimen Miri, Chiew Choon Man bersama tiga Ahli Dewan Undangan Negeri (ADUN) di kawasan ini dapat bekerjasama mendapatkan peruntukan kewangan secara berkala daripada Kerajaan Persekutuan dan Kerajaan Sarawak bagi menyokong penganjuran bazar berkenaan pada masa hadapan.
+
+Menurutnya, peruntukan itu juga berpotensi menyokong pembangunan industri pelancongan Miri serta usaha menghidupkan semula kawasan pusat bandar bersejarah.
+
+Beliau berkata, kawasan Jalan High Street dan sekitar Times Square mempunyai kedudukan strategik, selain kemudahan akses dan tempat letak kereta yang berpotensi menampung penganjuran bazar berskala besar.
+
+Bazar Gong Xi Miri yang telah berlangsung lebih dua dekad bukan sekadar acara perdagangan, malah menjadi sebahagian daripada identiti budaya bandar raya itu dan tradisi sambutan Tahun Baharu Cina masyarakat setempat.
+
+“Bazar Gong Xi Miri bukan milik penganjur atau peniaga semata-mata, sebaliknya turut menjadi milik masyarakat Miri. Tradisi ini wajar dipelihara, kenangannya perlu dilindungi dan legasinya harus diwariskan kepada generasi akan datang,” katanya.
+
+MBM akan terus berusaha mencari penyelesaian terbaik dan memaklumkan perkembangan lanjut kepada orang ramai. – TVS
+
+
+---
 ### 大马11月贸易额劲增63.6%
 
 *2026-12-18 10:35｜更新：2026-12-18 10:37｜Mui Chin Tay*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/a-lot-of-oil-crude-gas-tanker-ship-cargo-containe-2026-03-17-05-08-03-utc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2Fa-lot-of-oil-crude-gas-tanker-ship-cargo-containe-2026-03-17-05-08-03-utc.jpg&q=75"></div>
 
 （吉隆坡18日讯）我国今年11月贸易表现亮眼，贸易总额按年增长63.6%，达4318亿令吉，进出口双双录得增长，并连续79个月取得贸易顺差。
 
@@ -410,7 +438,7 @@ Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan 
 
 *2026-12-18 10:21｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-18-182004.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-18-182004.png&q=75"></div>
 
 （圣艾尼昂18日讯）2021年在法国博瓦勒动物园出生的双胞胎大熊猫“圆嘟嘟”和“欢黎黎”，于周四（17日）启程返回中国。法国预计将于明年1月迎来一对新的大熊猫。
 
@@ -434,7 +462,7 @@ Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan 
 
 *2026-12-18 10:16｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-12-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-12-2.jpg&q=75"></div>
 
 （古晋18日讯）砂副总理拿督阿玛阿旺登雅承诺，将继续辅佐砂总理拿督巴丁宜丹斯里阿邦佐哈里，确保砂政府各项发展议程按照规划落实。
 
@@ -454,7 +482,7 @@ Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan 
 
 *2026-12-18 09:12｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-KL-BERNAMA-ANWARIBRAHIM-01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-KL-BERNAMA-ANWARIBRAHIM-01.jpg&q=75"></div>
 
 （吉隆坡18日讯）首相拿督斯里安华透露，乌克兰被侦测为近期针对大马发动网络攻击的据点之一。
 

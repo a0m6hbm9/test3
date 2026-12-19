@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-19T03:22:00+00:00</updated>
+  <updated>2026-12-19T07:24:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf</id>
+    <title>Viktor Orban weaved a repressive web of state surveillance in Hungary</title>
+    <updated>2026-12-19T07:24:00+00:00</updated>
+    <content type="html"><![CDATA[<p>According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.
+</p>]]></content>
+    <link href="https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf"/>
+    <summary>According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.</summary>
+    <category term="World"/>
+    <published>2026-12-19T07:24:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf</id>
+    <title>Trump administration moves to deport 4,400 Somali refugees</title>
+    <updated>2026-12-19T07:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities "have refused to process."
+</p>]]></content>
+    <link href="https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities "have refused to process."</summary>
+    <category term="News"/>
+    <published>2026-12-19T07:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf</id>
     <title>NYC subway killing: Jacky Liang's family demands tougher juvenile laws</title>
@@ -207,28 +229,6 @@
     <summary>After a rare public statement from the office of King Charles III, Burnham said he would work closely with Buckingham Palace and other political parties to see through the changes.</summary>
     <category term="News"/>
     <published>2026-12-18T10:53:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf</id>
-    <title>Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia</title>
-    <updated>2026-12-18T10:39:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The Kerch Bridge is a key supply road between Russia and the peninsula, which it illegally annexed in 2014.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The Kerch Bridge is a key supply road between Russia and the peninsula, which it illegally annexed in 2014.</summary>
-    <category term="News"/>
-    <published>2026-12-18T10:39:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655?maca=en-rss-en-all-1573-rdf</id>
-    <title>Mudslide in Peruvian Andes causes death and destruction</title>
-    <updated>2026-12-18T08:47:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Search and rescue operations are underway after a mudslide killed at least 19 people. Almost two dozen homes have been destroyed.
-</p>]]></content>
-    <link href="https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Search and rescue operations are underway after a mudslide killed at least 19 people. Almost two dozen homes have been destroyed.</summary>
-    <category term="News"/>
-    <published>2026-12-18T08:47:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-rdf</id>

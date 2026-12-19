@@ -6,33 +6,33 @@
 
 纪念仪式由越南共产党中央执委会、国会、国家主席、越南社会主义共和国政府、越南祖国阵线中央委员会及河内市联合举办。党中央总书记、国家主席苏林出席仪式。
 
-<div align="center"><img src="https://i3.wp.com/media3.baotintuc.vn/images/tYYp8p8SxCuok8RWrMYJnXUGIfldDgCmSjjQAsBmooWLt9jHdQCZEEBTmSQhAzMf/vna_tqkc-2913.jpg.avif?w=800&ssl=1&quality=75" alt="党中央总书记、国家主席苏林在纪念仪式上发表讲话。图：统一／越通社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia3.baotintuc.vn%2Fimages%2FtYYp8p8SxCuok8RWrMYJnXUGIfldDgCmSjjQAsBmooWLt9jHdQCZEEBTmSQhAzMf%2Fvna_tqkc-2913.jpg.avif&q=75" alt="党中央总书记、国家主席苏林在纪念仪式上发表讲话。图：统一／越通社"></div>
 
 党中央总书记、国家主席苏林在纪念仪式上发表讲话。图：统一／越通社
 
-<div align="center"><img src="https://i3.wp.com/media3.baotintuc.vn/images/tYYp8p8SxCuok8RWrMYJnXUGIfldDgCmSjjQAsBmooUA3vFSMUXgH0YBLQcrdZ3P/vna_tqkc-8546.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia3.baotintuc.vn%2Fimages%2FtYYp8p8SxCuok8RWrMYJnXUGIfldDgCmSjjQAsBmooUA3vFSMUXgH0YBLQcrdZ3P%2Fvna_tqkc-8546.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media3.baotintuc.vn/images/tYYp8p8SxCuok8RWrMYJnQMj59g3DuKaMnDsg_R33g9N8jD9v-Y2Ij_NvDK2QvYDfsWRznvdT0WcJ1qCOZP0IQ/vna_potal-le-ky-niem-tqkc.jpg.avif?w=800&ssl=1&quality=75" alt="党中央总书记、国家主席苏林与党和国家现任及原任领导人、各位代表出席纪念仪式。图：统一／越通社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia3.baotintuc.vn%2Fimages%2FtYYp8p8SxCuok8RWrMYJnQMj59g3DuKaMnDsg_R33g9N8jD9v-Y2Ij_NvDK2QvYDfsWRznvdT0WcJ1qCOZP0IQ%2Fvna_potal-le-ky-niem-tqkc.jpg.avif&q=75" alt="党中央总书记、国家主席苏林与党和国家现任及原任领导人、各位代表出席纪念仪式。图：统一／越通社"></div>
 
 党中央总书记、国家主席苏林与党和国家现任及原任领导人、各位代表出席纪念仪式。图：统一／越通社
 
-<div align="center"><img src="https://i3.wp.com/media3.baotintuc.vn/images/tYYp8p8SxCuok8RWrMYJnXUGIfldDgCmSjjQAsBmooVDXHFB-a4-5QIgNkfx6C70/vna_tqkc.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia3.baotintuc.vn%2Fimages%2FtYYp8p8SxCuok8RWrMYJnXUGIfldDgCmSjjQAsBmooVDXHFB-a4-5QIgNkfx6C70%2Fvna_tqkc.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media3.baotintuc.vn/images/tYYp8p8SxCuok8RWrMYJnXUGIfldDgCmSjjQAsBmooVUqE3PHRHg5wgjXBGImDwj/vna_tqkc-1576.jpg.avif?w=800&ssl=1&quality=65" alt="党和国家现任及原任领导人出席纪念仪式。图：统一／越通社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia3.baotintuc.vn%2Fimages%2FtYYp8p8SxCuok8RWrMYJnXUGIfldDgCmSjjQAsBmooVUqE3PHRHg5wgjXBGImDwj%2Fvna_tqkc-1576.jpg.avif&q=75" alt="党和国家现任及原任领导人出席纪念仪式。图：统一／越通社"></div>
 
 党和国家现任及原任领导人出席纪念仪式。图：统一／越通社
 
-<div align="center"><img src="https://i3.wp.com/media3.baotintuc.vn/images/tYYp8p8SxCuok8RWrMYJnXUGIfldDgCmSjjQAsBmooXa-Moi7lNYBjcd4IqHu14p/vna_tqkc-5050.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia3.baotintuc.vn%2Fimages%2FtYYp8p8SxCuok8RWrMYJnXUGIfldDgCmSjjQAsBmooXa-Moi7lNYBjcd4IqHu14p%2Fvna_tqkc-5050.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media3.baotintuc.vn/images/tYYp8p8SxCuok8RWrMYJnXUGIfldDgCmSjjQAsBmooW3l6WrnwlBIIK0cyljOOJf/vna_tqkc-2402.jpg.avif?w=800&ssl=1&quality=75" alt="各位代表出席纪念仪式。图：统一／越通社"></div><p align="center"><em>各位代表出席纪念仪式。图：统一／越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia3.baotintuc.vn%2Fimages%2FtYYp8p8SxCuok8RWrMYJnXUGIfldDgCmSjjQAsBmooW3l6WrnwlBIIK0cyljOOJf%2Fvna_tqkc-2402.jpg.avif&q=75" alt="各位代表出席纪念仪式。图：统一／越通社"></div><p align="center"><em>各位代表出席纪念仪式。图：统一／越通社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media3.baotintuc.vn/images/Sgms05n93tY2J3INk0bOIrxtj8x2xDc2tuGuVEqwNGAf4-mmQAvkMgsBbk_NTFyhnlR7dYCpqq0FxiSzeFAmENnXKNXFf-KIuaCQUAiX5YYQYJvDBn8HRLAYU62U2SZW756_--cEJGPu5TuFM60whQ/vna_potal-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-9232383.jpg.avif?w=800&ssl=1&quality=75" alt="纪念活动现场文艺节目表演。图：庆和／越通社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia3.baotintuc.vn%2Fimages%2FSgms05n93tY2J3INk0bOIrxtj8x2xDc2tuGuVEqwNGAf4-mmQAvkMgsBbk_NTFyhnlR7dYCpqq0FxiSzeFAmENnXKNXFf-KIuaCQUAiX5YYQYJvDBn8HRLAYU62U2SZW756_--cEJGPu5TuFM60whQ%2Fvna_potal-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-9232383.jpg.avif&q=75" alt="纪念活动现场文艺节目表演。图：庆和／越通社"></div>
 
 纪念活动现场文艺节目表演。图：庆和／越通社
 
-<div align="center"><img src="https://i3.wp.com/media3.baotintuc.vn/images/Sgms05n93tY2J3INk0bOIrxtj8x2xDc2tuGuVEqwNGAf4-mmQAvkMgsBbk_NTFyhnlR7dYCpqq0FxiSzeFAmENnXKNXFf-KIuaCQUAiX5YYQYJvDBn8HRLAYU62U2SZWJu0NWVM9OIEZg1mFD9EW_g/vna_potal-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-9232380.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia3.baotintuc.vn%2Fimages%2FSgms05n93tY2J3INk0bOIrxtj8x2xDc2tuGuVEqwNGAf4-mmQAvkMgsBbk_NTFyhnlR7dYCpqq0FxiSzeFAmENnXKNXFf-KIuaCQUAiX5YYQYJvDBn8HRLAYU62U2SZWJu0NWVM9OIEZg1mFD9EW_g%2Fvna_potal-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-9232380.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media3.baotintuc.vn/images/Sgms05n93tY2J3INk0bOIrxtj8x2xDc2tuGuVEqwNGAf4-mmQAvkMgsBbk_NTFyhnlR7dYCpqq0FxiSzeFAmENnXKNXFf-KIuaCQUAiX5YYQYJvDBn8HRLAYU62U2SZWu9Wnx8SxUxD1eI00AiAu4w/vna_potal-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-9232386.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia3.baotintuc.vn%2Fimages%2FSgms05n93tY2J3INk0bOIrxtj8x2xDc2tuGuVEqwNGAf4-mmQAvkMgsBbk_NTFyhnlR7dYCpqq0FxiSzeFAmENnXKNXFf-KIuaCQUAiX5YYQYJvDBn8HRLAYU62U2SZWu9Wnx8SxUxD1eI00AiAu4w%2Fvna_potal-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-9232386.jpg.avif&q=75"></div>
 
 標籤：全国抗战80周年、国家级纪念仪式、河内国家会议中心、党中央总书记、国家主席、苏林、党中央执委会、国会、政府、越南祖国阵线中央委员会
 
@@ -44,7 +44,7 @@
 
 中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_18/potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-5226-7074.jpg?w=800&ssl=1&quality=75" alt="越南政府总理黎明兴会见联合国驻越南协调员宝琳·塔梅西斯。图自越通社"></div><p align="center"><em>越南政府总理黎明兴会见联合国驻越南协调员宝琳·塔梅西斯。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-5226-7074.jpg&q=75" alt="越南政府总理黎明兴会见联合国驻越南协调员宝琳·塔梅西斯。图自越通社"></div><p align="center"><em>越南政府总理黎明兴会见联合国驻越南协调员宝琳·塔梅西斯。图自越通社</em></p>
 
 政府总理黎明兴高度评价联合国驻越南协调员为促进双方关系所作贡献
 
@@ -58,7 +58,7 @@
 
 对越南和美国都是“历史”、“具有突破性”、“黄金标准”。在党中央总书记、国家主席苏林与美国总统唐纳德·特朗普于越南时间12月15日凌晨在迈阿密签署关于结束越南—美国对等、公平和平衡贸易协定（ART）谈判的联合声明后，特朗普总统如此强调。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_16/to-lam-trump1-3833-7282-5362-7338.jpg?w=800&ssl=1&quality=75" alt="党中央总书记、国家主席苏林与美国总统唐纳德·特朗普。图：越通社"></div><p align="center"><em>党中央总书记、国家主席苏林与美国总统唐纳德·特朗普。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_16%2Fto-lam-trump1-3833-7282-5362-7338.jpg&q=75" alt="党中央总书记、国家主席苏林与美国总统唐纳德·特朗普。图：越通社"></div><p align="center"><em>党中央总书记、国家主席苏林与美国总统唐纳德·特朗普。图：越通社</em></p>
 
 犹记2000年底访越期间，美国总统比尔·克林顿在国家主席陈德良的隆重招待会上，用两句《翘》诗作答：“莲残菊又开花，愁长日短，冬尽春始。”
 
@@ -86,7 +86,7 @@
 
 越南时间12月15日凌晨（美国当地时间12月14日下午），越南党中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署关于完成互惠、公平和平衡贸易协定（ART）谈判的联合声明。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_15/1000044245-8867-5994.jpg?w=800&ssl=1&quality=75" alt="越南共产党中央总书记、国家主席苏林与美国总统特朗普。图：越通社"></div><p align="center"><em>越南共产党中央总书记、国家主席苏林与美国总统特朗普。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_15%2F1000044245-8867-5994.jpg&q=75" alt="越南共产党中央总书记、国家主席苏林与美国总统特朗普。图：越通社"></div><p align="center"><em>越南共产党中央总书记、国家主席苏林与美国总统特朗普。图：越通社</em></p>
 
 据越通社报导，越南时间12月15日凌晨（美国当地时间12月14日下午），越南共产党中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署关于完成互惠、公平和平衡贸易协定（ART）谈判的联合声明。
 
@@ -114,7 +114,7 @@
 
 12月14日上午，党中央政治局委员、胡志明市市委书记陈留光会见老挝驻胡志明市总领事丰西·本米赛（Phonesy Bounmixay），欢送其任满归国。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_14/img-8729-1696-3425.jpeg?w=800&ssl=1&quality=75" alt="胡志明市市委书记陈留光会见老挝总领事丰西·本米赛。图片：越勇"></div><p align="center"><em>胡志明市市委书记陈留光会见老挝总领事丰西·本米赛。图片：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_14%2Fimg-8729-1696-3425.jpeg&q=75" alt="胡志明市市委书记陈留光会见老挝总领事丰西·本米赛。图片：越勇"></div><p align="center"><em>胡志明市市委书记陈留光会见老挝总领事丰西·本米赛。图片：越勇</em></p>
 
 市委书记陈留光高度评价越老两国特殊团结、传统友谊、全面合作和战略联结关系不断得到巩固与发展。
 
@@ -122,7 +122,7 @@
 
 市委书记陈留光表示，胡志明市与老挝各地方在多个领域仍有广阔合作空间，尤其是旅游业。双方可开发特色旅游产品，吸引彼此的游客。市领导正责成相关部门研究推动这类合作。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_14/img-8730-5085-7927.jpeg?w=800&ssl=1&quality=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_14%2Fimg-8730-5085-7927.jpeg&q=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
 
 市委书记陈留光向老挝总领事丰西·本米赛赠送纪念礼品。图片：越勇
 
@@ -130,7 +130,7 @@
 
 市委书记陈留光表示，胡志明市领导将继续关心、支持并创造有利条件，协助新任老挝总领事顺利履职。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_14/img-8731-2722-880.jpeg?w=800&ssl=1&quality=75" alt="Ctrj"></div><p align="center"><em>Ctrj</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_14%2Fimg-8731-2722-880.jpeg&q=75" alt="Ctrj"></div><p align="center"><em>Ctrj</em></p>
 
 胡志明市领导、丰西·本米赛总领事及老挝驻胡志明市总领事馆工作人员合影留念。图片：越勇
 
@@ -146,7 +146,7 @@
 
 据越通社报道，当地时间12月13日中午，出席二十国集团（G20）峰会并对美国开展双边活动期间，越南党中央总书记、国家主席苏林在2026年全球技术论坛上发表重要讲话。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_14/img-8723-3219-5282.jpeg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在2026年全球技术论坛上讲话。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在2026年全球技术论坛上讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_14%2Fimg-8723-3219-5282.jpeg&q=75" alt="越南党中央总书记、国家主席苏林在2026年全球技术论坛上讲话。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在2026年全球技术论坛上讲话。图自越通社</em></p>
 
 本报谨向读者介绍越南党中央总书记、国家主席苏林讲话全文：
 
@@ -170,7 +170,7 @@
 
 与此同时，越南高度重视发展现代金融体系，并在胡志明市和岘港市两地布局建设越南国际金融中心，为将长期资本与科技、基础设施及绿色增长项目有效对接创造便利条件。在金融科技与数字资产领域，我们主张在加强风险治理、确保安全与维护市场信心的基础上鼓励创新发展。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_14/img-8724-7983-1820.jpeg?w=800&ssl=1&quality=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_14%2Fimg-8724-7983-1820.jpeg&q=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
 
 与会代表。图自越通社
 
@@ -216,7 +216,7 @@
 
 每个地点都承载着一段历史里程碑或故事，展现全国军民在抗战中的战斗精神、团结力量与坚定信念。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/poster-niem-tin-chien-thang-2009-3898.jpg?w=800&ssl=1&quality=75" alt="poster-niem-tin-chien-thang.jpg"></div><p align="center"><em>poster-niem-tin-chien-thang.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fposter-niem-tin-chien-thang-2009-3898.jpg&q=75" alt="poster-niem-tin-chien-thang.jpg"></div><p align="center"><em>poster-niem-tin-chien-thang.jpg</em></p>
 
 参加《胜利的信念》节目的艺人。图：VTV电视台提供
 
@@ -238,7 +238,7 @@
 
 12月15日，武潘黎阮成为胡志明市首批3名获司法厅颁发律师执业证书的人士之一。此次颁证依据国会关于试点实施公职律师制度的2026年第24号《决议》。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/3-luat-su-cong-6595-1003-8838-5661.jpg?w=800&ssl=1&quality=75" alt="胡志明市司法厅厅长阮氏红幸（右三）于12月15日下午向胡志明市首批3名公职律师颁发执业证书。图：陈明"></div><p align="center"><em>胡志明市司法厅厅长阮氏红幸（右三）于12月15日下午向胡志明市首批3名公职律师颁发执业证书。图：陈明</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2F3-luat-su-cong-6595-1003-8838-5661.jpg&q=75" alt="胡志明市司法厅厅长阮氏红幸（右三）于12月15日下午向胡志明市首批3名公职律师颁发执业证书。图：陈明"></div><p align="center"><em>胡志明市司法厅厅长阮氏红幸（右三）于12月15日下午向胡志明市首批3名公职律师颁发执业证书。图：陈明</em></p>
 
 与武潘黎阮一同获颁证书的还有胡志明市西贡大学法学系主任武氏红燕副教授、博士，以及西贡大学法学系行政法与刑法科主任丁氏清娥博士。
 
@@ -266,7 +266,7 @@
 
 据《韩国时报》报道，当地时间12月18日，美国总统唐纳德·特朗普警告称，如果首尔不缩减对美900亿美元贸易顺差，美国将从韩国撤出驻军。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/my-han-5507-410.jpg?w=800&ssl=1&quality=75" alt="韩国总统李在明与美国总统唐纳德·特朗普在美国海湖庄园举行首脑会晤。图：韩联社"></div><p align="center"><em>韩国总统李在明与美国总统唐纳德·特朗普在美国海湖庄园举行首脑会晤。图：韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fmy-han-5507-410.jpg&q=75" alt="韩国总统李在明与美国总统唐纳德·特朗普在美国海湖庄园举行首脑会晤。图：韩联社"></div><p align="center"><em>韩国总统李在明与美国总统唐纳德·特朗普在美国海湖庄园举行首脑会晤。图：韩联社</em></p>
 
 美国总统唐纳德·特朗普在美国佛罗里达州海湖庄园与韩国总统李在明举行首脑会晤时作出上述表态。
 
@@ -288,7 +288,7 @@
 
 *2026-12-19 08:10*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/img-9792-3385-9405.jpeg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏会见柬埔寨驻越南大使索帕拉特。图自越通社"></div><p align="center"><em>越南国会主席陈青敏会见柬埔寨驻越南大使索帕拉特。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fimg-9792-3385-9405.jpeg&q=75" alt="越南国会主席陈青敏会见柬埔寨驻越南大使索帕拉特。图自越通社"></div><p align="center"><em>越南国会主席陈青敏会见柬埔寨驻越南大使索帕拉特。图自越通社</em></p>
 
 据越通社报道，12月18日下午，越南国会主席陈青敏在国会大厦会见了柬埔寨王国驻越南特命全权大使索帕拉特（Touch Sopharat）。
 
@@ -316,7 +316,7 @@
 
 释慧功和尚慈悲为怀，常与龙华寺护法会和善信积极护持佛寺、修缮寺院。他一向心系弱势群体，每逢盂蘭及岁暮，都会组织关怀活动，向残疾人士、病患、视障人士及孤寡长者送上慰问与援助；同时为贫困家庭捐建温情屋，每当各地发生天灾人祸，他也总是积极发动寺庙、护法会、各善信及企业单位及时伸出援手。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_17/img-6033-4720-4655.jpeg?w=800&ssl=1&quality=75" alt="胡志明市民族与宗教厅厅长林廷胜向释慧功和尚颁发二等劳动勋章。龙华寺供图"></div><p align="center"><em>胡志明市民族与宗教厅厅长林廷胜向释慧功和尚颁发二等劳动勋章。龙华寺供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_17%2Fimg-6033-4720-4655.jpeg&q=75" alt="胡志明市民族与宗教厅厅长林廷胜向释慧功和尚颁发二等劳动勋章。龙华寺供图"></div><p align="center"><em>胡志明市民族与宗教厅厅长林廷胜向释慧功和尚颁发二等劳动勋章。龙华寺供图</em></p>
 
 尤其令人敬佩的是，2020年新冠肺炎疫情肆虐期间，面对严峻的防疫形势，他仍与各界携手投入抗疫工作，积极筹集口罩、医疗器材、防护服、检测试剂及粮食等防疫和生活物资，总值高达38亿元。更难能可贵的是，他不顾个人安危，亲自前往各地派发物资，为受困民众送去及时的关怀与温暖。
 
@@ -328,13 +328,97 @@
 
 
 ---
+### 芹苴市6间连栋房发生火灾，造成5人身亡
+
+*2026-12-19 14:15｜嘉惠—周浩*
+
+直至12月19日下午，职能力量在当天凌晨发生于盛利区域的一场严重火灾现场，又找到3具遇难者遗体。这场火灾烧毁6间房屋，造成5人身亡。
+
+据初步消息，火灾于凌晨0时25分发生，起火的6间房屋彼此相连，均为兼作生产、经营场所的住宅。
+
+接获火警通报后，芹苴市公安第7区消防与救援队及中一坊公安迅速调派人员赶赴现场，展开灭火行动。当天凌晨约3时，火势得到控制。
+
+当地居民表示，火灾发生时，6间相连房屋内共有16人成功逃出。随后，职能力量找到2具遇难者遗体。初步估计，财产损失超过70亿元。职能部门正紧急调查此事。
+
+火灾发生后，芹苴市人委会主席张景宣立即赶赴现场，直接指挥搜救工作，同时慰问并向受灾家庭提供支持。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fchay-nha-can-tho-5191-8201.jpeg&q=75" alt="chay-nha-can-tho.jpeg"></div><p align="center"><em>chay-nha-can-tho.jpeg</em></p>
+
+芹苴市人委会主席张景宣看望并慰问受火灾影响的民户。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzagtba%2F2026_12_19%2Fimg-3900-9724-6904.jpeg.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzagtba%2F2026_12_19%2F1ka69t1jh-315phc-6861-5011.jpeg.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzagtba%2F2026_12_19%2F1ka69t1jt-315phc-9262-4664.jpeg.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzagtba%2F2026_12_19%2Fimg-3898-9170-6668.jpeg.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzagtba%2F2026_12_19%2Fimg-3899-7594-8412.jpeg.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzagtba%2F2026_12_19%2Fimg-3901-5042-4744.jpeg.webp&q=75"></div>
+
+標籤：芹苴、火灾、盛利、严重火灾事故、芹苴市公安、第7区消防与救援队、中一坊公安、火警事故
+
+
+---
+### 党中央部署2027年丁未春节工作
+
+*2026-12-19 13:39*
+
+越南党中央政治局委员、党中央书记处常务书记陈锦秀近日签署第21号指示，就做好2027年丁未春节期间各项工作作出部署，要求各级党委、党组织、政府、越南祖国阵线及各政治社会组织密切配合，切实保障人民群众欢度一个欢乐、健康、安全、节俭的春节。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fpotal-khong-khi-du-xuan-tai-khu-vuc-ho-hoan-kiem-chieu-28-tet-8594185-6526-4455.jpg&q=75" alt="丙午年腊月二十八日下午，众多民众和游客选择在还剑湖周边区域游玩。图： 越通社"></div><p align="center"><em>丙午年腊月二十八日下午，众多民众和游客选择在还剑湖周边区域游玩。图： 越通社</em></p>
+
+据越通社报道，党中央政治局委员、党中央书记处常务书记陈锦秀近日签署第21号指示，就做好2027年丁未春节期间各项工作作出部署，要求各级党委、党组织、政府、越南祖国阵线及各政治社会组织密切配合，切实保障人民群众欢度一个欢乐、健康、安全、节俭的春节。
+
+指示强调，要将保障民生、做好社会救助作为春节期间的重要工作，全面落实各项社会保障政策，及时解决就业问题，切实保障劳动者工资、奖金和社会保险等合法权益，帮助生活困难的劳动者返乡或留在工作地过年。各地要广泛动员社会力量，关心关爱贫困群众、困难家庭、孤寡老人、残疾人、孤儿以及偏远地区、受灾地区、边境和海岛地区群众，确保人人都能过上温暖、欢乐的春节。
+
+与此同时，要做好市场保供稳价工作，保障电力、成品油、清洁用水等基本生活物资供应，满足群众出行需求；加强市场监管，严厉打击囤积居奇、商业欺诈以及制售假冒伪劣商品等行为。各地还须加强食品安全、环境卫生和疾病防控工作，保障医疗服务和急救工作正常开展。
+
+在文化活动方面，指示要求组织好越南共产党成立97周年（1930年2月3日—2027年2月3日）纪念活动及迎春庆祝活动，宣传国家革新事业取得的成就和党十四大决议实施第一年的成果。各地应结合实际，开展丰富多彩的文化、艺术、体育和节庆活动，弘扬传统春节文化和各民族文化特色，营造健康文明的节日氛围，坚决防止铺张浪费、形式主义以及节庆活动商业化。各地可根据实际情况决定是否举行新年烟花活动，但必须坚持节俭、安全原则。
+
+指示还要求加强国防、安全和对外工作，严格落实值班和战备制度，维护国家独立、主权、统一和领土完整，确保国家安全和社会秩序。有关部门要加强犯罪预防和打击力度，重点防范春节期间走私、高科技犯罪、网络诈骗、“黑贷”、毒品犯罪及其他社会弊端；做好交通安全、消防、救援等工作，及时处理复杂的群众投诉和举报，防止发生影响社会治安的突发事件。
+
+在对外工作方面，要积极开展对外交往，推动边境地区贸易和民间交流，丰富海外越南人的精神文化生活，办好2027年“家乡之春”活动，为海外越南人返乡过年和外国游客来访创造便利、安全的条件。
+
+指示强调，各级党委和党组织，特别是主要负责人，要带头遵守党纪国法，弘扬廉洁奉公、勤俭节约的优良作风，践行为人民服务的宗旨，坚决反对铺张浪费和不正之风。
+
+严禁利用工作时间参加个人节庆、春游及娱乐活动；严禁组织或参与走访、拜年、慰问上级领导等活动，严禁以任何名义和形式动用公款向各级领导赠送春节礼品。
+
+春节期间的走访慰问和礼品发放，必须严格按照规定的对象、标准和额度执行，确保全过程公开透明。
+
+指示要求各级党委和党组织确保各机关、单位在春节前后正常运转，合理安排人员值班，及时处理组织、个人和企业的各项事务。春节假期结束后，干部、公职人员须及时返岗，迅速投入工作，不得因欢度春节影响工作进度和质量。
+
+2027年伊始，整个政治体系要以高度的决心和有力举措推进各项任务，主动破解困难和障碍，释放资源潜力，促进生产经营，增加就业和收入，努力实现国内生产总值（GDP）增长10%以上，同时保持宏观经济稳定、控制通胀、保障社会民生，推动文化、社会和人的全面发展，加强国防安全，提升对外工作和国际融入成效。
+
+指示明确了政府党委、中央军事委员会、中央公安党委、外交部党委以及各级地方党委等单位的具体职责，要求加强协作，做好春节各项保障工作，并及时检查、督促和汇报指示落实情况。
+
+標籤：第21号指示、2027年丁未春节工作部署、欢乐健康安全、社会民生、工资奖金、社保权益、食品安全、市场保供稳价、疾病防控、社会治安
+
+
+---
+### 越南全国已搜寻并归集烈士遗骸 5100 多具
+
+*2026-12-19 13:13*
+
+截至2026年11月30日，越南全国已搜索、归集烈士遗骸5135具，完成“500个昼夜行动”既定目标的73.36%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-5226-7074.jpg&q=75" alt="越南政府总理黎明兴会见联合国驻越南协调员宝琳·塔梅西斯。图自越通社"></div><p align="center"><em>越南政府总理黎明兴会见联合国驻越南协调员宝琳·塔梅西斯。图自越通社</em></p>
+
+政府总理黎明兴高度评价联合国驻越南协调员为促进双方关系所作贡献
+
+標籤：烈士遗骸、搜寻与归集、越南、500个昼夜行、全国数据、信息征集、专项研究小组、老挝、柬埔寨
+
+
+---
 ### 高龄人免费医保：减轻晚年医疗费用负担
 
 *2026-12-19 11:44｜明南*
 
 在有效落实为65岁至未满75岁人群提供100%医保缴费补助政策后，胡志明市将从2027年1月1日起，进一步扩大补助范围，惠及60岁至未满65岁人群。这项政策有助于减轻高龄人的诊病就医费用负担，体现本市对民众切实的关怀与照护。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/khamsuckhoe-nguoi-cao-tuoi-8943-3141.jpg?w=800&ssl=1&quality=75" alt="胡志明市医药大学医院医生正在为高龄患者诊疗。图：阮智"></div><p align="center"><em>胡志明市医药大学医院医生正在为高龄患者诊疗。图：阮智</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fkhamsuckhoe-nguoi-cao-tuoi-8943-3141.jpg&q=75" alt="胡志明市医药大学医院医生正在为高龄患者诊疗。图：阮智"></div><p align="center"><em>胡志明市医药大学医院医生正在为高龄患者诊疗。图：阮智</em></p>
 
 据胡志明市卫生厅统计，2026年前10个月，全市60岁至未满65岁人群产生约130万次医保诊疗，医保基金支付的总费用超过1万2210亿元。患者大多接受高血压、心血管疾病、糖尿病及血脂异常等慢性疾病治疗。
 
@@ -356,7 +440,7 @@
 
 据中新社12月18日报道，欧盟12月18日宣布向世界卫生组织追加340万欧元援助，应对正在非洲刚果(金)等国肆虐的埃博拉疫情。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_19/logo-2911-299.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Flogo-2911-299.jpg&q=75"></div>
 
 据欧盟委员会当日发布的公告，欧盟将通过世卫组织直接支持刚果(金)埃博拉疫情防控工作，还将通过设立“区域认证中心”等方式加强国际协作，确保能够诊断检测引发埃博拉疫情的病原体。
 
@@ -376,7 +460,7 @@
 
 12月19日上午开盘，受国际市场走势影响，越南国内金价全线转跌。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/gia-vang-7364-4871.jpg?w=800&ssl=1&quality=75" alt="12月19日上午：金价全线下跌，SJC金条售价每两1.355亿元"></div><p align="center"><em>12月19日上午：金价全线下跌，SJC金条售价每两1.355亿元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fgia-vang-7364-4871.jpg&q=75" alt="12月19日上午：金价全线下跌，SJC金条售价每两1.355亿元"></div><p align="center"><em>12月19日上午：金价全线下跌，SJC金条售价每两1.355亿元</em></p>
 
 据此，SJC金条买入价和卖出价较上一交易时段均下跌50万元，目前报价为每两1.315亿至1.355亿元。国际金价也大幅下跌，跌至每盎司3660美元以下。
 
@@ -474,37 +558,19 @@
 
 
 ---
-### 欧盟增加越南钢铁专属配额11.55%
-
-*2026-12-19 08:26*
-
-据越通社驻欧洲记者报道，自2027年1月1日起，欧盟（EU）将越南原产6类钢铁产品的专属关税配额从每季度约27万6006吨提高至30万7889吨，增幅为11.55%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_19%2Fimg-9075-2247-1366.png&q=75"></div>
-
-欧盟委员会（EC）于12月17日在比利时布鲁塞尔通过钢铁进口配额分配第2026/2819号《实施条例》，并于12月18日刊登在《欧盟官方公报》上。该条例自12月19日起生效，并于2027年初实施，取代今年6月颁布的临时规定。
-
-根据两份文件附件的计算结果，越南专属配额每季度增加近3万1883吨。新增配额全部来自欧盟分配给自贸协定（FTA）伙伴的配额，按最惠国原则分配的配额则维持不变。镀金属钢板和热轧板材、带钢两类产品占新增配额总量的78.4%。这两类产品每季度配额分别增加约1万3493吨和1万1503吨，增至13万990吨和11万5246吨。其余4类产品包括电工钢板、有机涂层钢板、冷轧不锈钢板材和带钢，以及盘条。
-
-对于全部6类产品，欧盟还将越南列入可申请额外配额的自贸协定伙伴名单。越南某类产品的专属配额用完后，进口商可按先登记、先审核的原则，申请使用该类产品的共同配额。名单中首个伙伴用完某类产品的专属配额后，须经过10个工作日的等待期，额外配额才会开放。每个配额期内，每类产品的等待期仅适用一次。
-
-標籤：欧盟、欧盟委员会、越南钢铁、钢铁出口、钢铁配额、进口配额、关税配额、自由贸易协定、最惠国待遇、镀金属钢板
-
-
----
 ### 进出口总额突破1万亿美元大关 越南巩固贸易地位
 
-*2026-12-19 08:00*
+*2026-12-19 08:00｜更新：2026-12-19 14:29*
 
 据越通社报道，越南货物进出口总额历史上首次突破1万亿美元大关，标志着贸易规模与经济一体化水平迈上新台阶。在全球贸易动荡加剧、关税政策多变、各市场对进口商品要求不断提高的背景下，所面临的挑战不仅在于保持增长势头，还在于拓展市场、提升竞争力，巩固越南货在全球供应链中的地位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9041-4981-7988.jpeg&q=75" alt="海防市沥县港。图自越通社"></div><p align="center"><em>海防市沥县港。图自越通社</em></p>
 
 据工商部报告，2026年10月，货物进出口总额即突破1万亿美元。今年前11个月，进出口总额约达1万1372亿美元，同比增长35.2%。其中，出口额为5647亿美元，增长31%；进口额为5725亿美元，增长39.5%。值得注意的是，出口增速接近政府设定的全年15%至16%目标的两倍。
 
 这一成果体现了国内生产能力的拓展、外商直接投资（FDI）企业的作用、自由贸易协定（FTA）的利用成效以及企业界的适应努力。出口结构继续朝着提高加工制造业比重的方向转型，前11个月，该类商品占出口总额的89.3%。其中，计算机、电子产品及零部件出口额达1784亿2000万美元，同比增长83.9%，成为重要增长动力之一。
 
 1万亿美元这一里程碑也彰显了越南在全球货物贸易中日益提升的地位。从一个出口规模尚显有限的经济体，越南已跃升至全球货物出口排名前20位的国家行列，逐步确立其在国际生产与供应网络中的地位。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9041-4981-7988.jpeg&q=75" alt="海防市沥县港。图自越通社"></div><p align="center"><em>海防市沥县港。图自越通社</em></p>
 
 工商部进出口厅厅长阮英山表示，1万亿美元里程碑是国内生产能力、外商直接投资（FDI）领域、自由贸易协定（FTA）的利用，以及企业拓展和多元化市场努力共同取得的成果。在新的发展阶段，面临的要求不仅是扩大规模，还包括提升质量、增加国产货价值、降低对外部供应的依赖，并提升越南企业在全球价值链中的地位。
 
@@ -519,44 +585,6 @@
 专家认为，突破1万亿美元大关是一个重要里程碑，但巩固成果、提升增长质量才是长期要求。当市场拓展政策与生产能力、原材料自主保障能力及提高国内附加值协同推进时，越南进出口将拥有更加坚实的基础，继续为经济增长作出贡献，并进一步巩固越南在全球贸易中的地位。
 
 標籤：进出口、贸易额、出口额、进口额、1万亿美元、工商部、进出口厅、自由贸易、贸易协定、外商投资
-
-
----
-### 数字化转型将通关时间缩短至2分钟
-
-*2026-12-19 07:37*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8078-1762.jpg&q=75" alt="企业和货主在友谊国际口岸海关办理货物进出口手续。图自越通社"></div><p align="center"><em>企业和货主在友谊国际口岸海关办理货物进出口手续。图自越通社</em></p>
-
-据越通社报道，在谅山省各口岸，货物进出口活动日益活跃，同时对快速、准确、透明办理通关手续也提出了更高要求。为贯彻落实越南党中央政治局关于推动科技、创新和国家数字化转型实现突破的第57号决议，推进数字海关系统建设，试点实施与海关单证资料数字化相结合的集中通关模式，越南第六区海关分局已将数字化转型确立为核心举措，旨在提升管理能力，同时为增加财政收入拓展更多空间。
-
-2026年，第六区海关分局继续升级软件系统，开发服务管理与业务工作的应用程序。其中最为突出的是出入境公路运输车辆管理软件，实现了与谅山省数字口岸平台及智慧口岸系统的数据互联共享，为自2027年1月1日起实施口岸基础设施使用费自动征收奠定了基础。
-
-得益于该软件，每辆车的通关手续办理时间从约10分钟缩短至2分钟；一线直接办理业务的海关工作人员从25人减少至5人，精简80%。2026年，该系统累计协助办理出入境车辆超过63.4万辆次，接收电子舱单超过63.4万份。
-
-自2026年9月起，该分局在所有公路口岸推行多份报关单通过同一个二维码进行非现金支付模式。将电子申报、电子货物清单的接收与确认以及在线支付整合起来，有效减少了线下交易和等待时间，进一步提升了公开透明度。
-
-河内阳东发展进出口有限责任公司代表裴林平表示，电子申报和二维码支付帮助企业更加主动地办理手续、调配车辆和安排货物交接计划。经常经由友谊国际口岸通行的宁平省司机阮文安也评价称，电子化手续有助于司机灵活掌握行程，降低额外费用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1-1746-8996.jpg&q=75" alt="potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1.jpg"></div><p align="center"><em>potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1.jpg</em></p>
-
-整机进口机械设备接受友谊国际口岸海关力量对车架号、发动机号及原产地证明的仔细检查。图自越通社
-
-目前，第六区海关分局正在完善一款人工智能应用软件，以辅助查询档案编号和办理海关手续。该软件按照“人工智能辅助人类”的方向开发，可帮助海关工作人员快速查询海关手续相关规定，参考商品归类建议并确定档案编号，预计于2027年第一季度投入运行。第六区海关分局局长阮文环表示，数字化转型必须为企业带来直接实惠，助力缩短通关时间、降低成本、减少纸质单证并提升管理效能。
-
-在推进数字化转型的同时，面对企业、报关单和运输车辆数量不断增加的形势，该分局同步落实财政收入调控、防止税款流失及进出口活动监管等措施。
-
-2026年，该分局管辖的谅山地区进出口总额达1260.7亿美元，同比增长40%。其中，出口额达385.7亿美元，增长28.7%；进口额达875亿美元，增长45.7%。国家财政收入约达23.2万亿越盾，创历史新高。
-
-该分局严格落实越南海关局于2026年1月16日签发的第3366号指示精神推进收入调控，成立财政收入指导委员会，将任务指标细化分解至各单位，跟踪进度并及时纾困解难。同时，切实加强风险管理、放行后稽查、单证复核及在线监控工作，严厉查处违规行为，防止税款流失。
-
-友谊国际口岸海关队副队长吴蓝山介绍，预计截至2026年12月底，该单位财政收入将超过10.93万亿越盾，同比增长167%。该单位积极吸引企业进口电子元器件、机械设备、运输车辆等高税率商品，同时加大检查力度，及时发现违规行为并依法追征、核定税款。
-
-据海关部门分析，目前财政收入仍较大程度依赖汽车及机械设备，而部分商品的进口需求因投资需求趋于饱和而有所收缩；同时，对华农产品出口也受到检疫和溯源规定日益严格的影响。为此，第六区海关分局正制定贴合实际的财政收入调控方案，在巩固现有税源的同时积极发掘新的潜在税源。
-
-2027年，该分局承担的国家财政收入预算目标为18.6万亿越盾。该单位将继续把行政审批制度改革与数字化转型紧密结合，大力推进人工智能应用；同时充分依托正在投资完善的友谊—芝陵、同登—茶岭高速公路及物流体系优势，积极吸引外资企业，全力保障重点投资项目所需机械设备和物资的进口。
-
-標籤：谅山省第六区海关分局、海关数字化转型、第57号决议、集中通关模式、通关时间缩短、智慧口岸数据互联共享、二维码非现金支付、进出口活动、友谊国际口岸、海关业务
 
 
 ---
@@ -606,7 +634,7 @@
 
 而国家在构建生态系统、连接各类资源、激发企业主动投资、创新与发展动力方面发挥创新作用。这也是此次立法思维的根本转变。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/potal-tang-3000-ve-xe-cho-cong-nhan-dong-nai-ve-que-don-tet-nguyen-dan-2504-9851.jpg?w=800&ssl=1&quality=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fpotal-tang-3000-ve-xe-cho-cong-nhan-dong-nai-ve-que-don-tet-nguyen-dan-2504-9851.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
 
 裴英俊同志指出，《中小企业发展法》的创新内容是将企业的成长与发展水平作为衡量政策效能的标尺。
 
@@ -640,11 +668,11 @@
 
 党中央书记、政府副总理、烈士遗骸搜寻归集与身份确认国家指委会（515指委会）主任范氏清茶，国防部副部长阮文熊上将，各部委代表、安江省代表及当地群众出席仪式。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9044-5086-9569.jpeg?w=800&ssl=1&quality=75" alt="越南政府副总理范氏清茶出席安江省237具烈士遗骸追悼安葬仪式。图自越通社"></div><p align="center"><em>越南政府副总理范氏清茶出席安江省237具烈士遗骸追悼安葬仪式。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9044-5086-9569.jpeg&q=75" alt="越南政府副总理范氏清茶出席安江省237具烈士遗骸追悼安葬仪式。图自越通社"></div><p align="center"><em>越南政府副总理范氏清茶出席安江省237具烈士遗骸追悼安葬仪式。图自越通社</em></p>
 
 仪式上，范氏清茶副总理与各位代表敬献花圈、上香，深切缅怀为祖国独立自由及履行崇高国际义务而英勇牺牲的烈士。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9045-944-8447.jpeg?w=800&ssl=1&quality=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9045-944-8447.jpeg&q=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
 
 自2026—2027年旱季第26期开始至2026年12月10日，搜寻归集队已搜寻237具烈士遗骸，其中1具烈士遗骸已确认身份。图自越通社
 
@@ -764,37 +792,59 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 
 ---
-### 起诉涉嫌买卖虚假发票、涉案金额逾6650亿元的6名嫌疑人
+### 欧盟增加越南钢铁专属配额11.55%
 
-*2026-12-17 16:37｜更新：2026-12-17 19:44*
+*2026-12-19 08:26*
 
-胡志明市公安机关起诉6名嫌疑人，涉及买卖201张虚开的增值税发票，总金额逾6656亿元。
+据越通社驻欧洲记者报道，自2027年1月1日起，欧盟（EU）将越南原产6类钢铁产品的专属关税配额从每季度约27万6006吨提高至30万7889吨，增幅为11.55%。
 
-12月17日，胡志明市公安厅调查警察机关表示，已对发生于权灵艺人有限责任公司（现为Amity生产贸易服务有限责任公司）的案件立案，并以非法买卖发票罪起诉6名嫌疑人。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_19%2Fimg-9075-2247-1366.png&q=75"></div>
 
-他们包括高文荣（46岁，实际负责公司经营管理）、丁文俊、范氏蓉、刘文成、刘明通和陈文强。其中，高文荣已被暂时羁押，其余5人被禁止离开居住地。
+欧盟委员会（EC）于12月17日在比利时布鲁塞尔通过钢铁进口配额分配第2026/2819号《实施条例》，并于12月18日刊登在《欧盟官方公报》上。该条例自12月19日起生效，并于2027年初实施，取代今年6月颁布的临时规定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fkhoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong-6359-7278.jpg&q=75" alt="khoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong.jpg"></div><p align="center"><em>khoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong.jpg</em></p>
+根据两份文件附件的计算结果，越南专属配额每季度增加近3万1883吨。新增配额全部来自欧盟分配给自贸协定（FTA）伙伴的配额，按最惠国原则分配的配额则维持不变。镀金属钢板和热轧板材、带钢两类产品占新增配额总量的78.4%。这两类产品每季度配额分别增加约1万3493吨和1万1503吨，增至13万990吨和11万5246吨。其余4类产品包括电工钢板、有机涂层钢板、冷轧不锈钢板材和带钢，以及盘条。
 
-胡志明市公安机关起诉并羁押高文荣。图：胡志明市公安
+对于全部6类产品，欧盟还将越南列入可申请额外配额的自贸协定伙伴名单。越南某类产品的专属配额用完后，进口商可按先登记、先审核的原则，申请使用该类产品的共同配额。名单中首个伙伴用完某类产品的专属配额后，须经过10个工作日的等待期，额外配额才会开放。每个配额期内，每类产品的等待期仅适用一次。
 
-此前，胡志明市公安厅调查警察机关办公室在核查一起涉及房地产交易纠纷的犯罪举报线索时，对位于平征坊的权灵艺人有限责任公司的信贷卷宗进行检查。
+標籤：欧盟、欧盟委员会、越南钢铁、钢铁出口、钢铁配额、进口配额、关税配额、自由贸易协定、最惠国待遇、镀金属钢板
 
-初步调查结果显示，由于经营亏损，贷款到期时资金周转不足，高文荣便向外部借取高利贷，以偿还旧债。随后，高文荣指使会计长丁文俊及会计范氏蓉购买虚开的增值税发票，以使银行贷款拨款卷宗合法化。
 
-按照高文荣的指示，丁文俊联系刘文成，提出购买虚开发票。刘文成利用自己名下的企业法人资格，并雇用陈文强以名义负责人身份注册另外5家公司开具发票。
+---
+### 数字化转型将通关时间缩短至2分钟
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fkhoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong-1-5405-9032.jpg&q=75" alt="khoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong-1.jpg"></div><p align="center"><em>khoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong-1.jpg</em></p>
+*2026-12-19 07:37*
 
-公安力量查获的涉案物证。图：胡志明市公安
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8078-1762.jpg&q=75" alt="企业和货主在友谊国际口岸海关办理货物进出口手续。图自越通社"></div><p align="center"><em>企业和货主在友谊国际口岸海关办理货物进出口手续。图自越通社</em></p>
 
-约在2024年6月，刘文成交由亲生儿子刘明通继续协调陈文强与公司会计部门之间的中介工作，同时增补化学品经营业务，以符合权灵艺人公司的经营领域。
+据越通社报道，在谅山省各口岸，货物进出口活动日益活跃，同时对快速、准确、透明办理通关手续也提出了更高要求。为贯彻落实越南党中央政治局关于推动科技、创新和国家数字化转型实现突破的第57号决议，推进数字海关系统建设，试点实施与海关单证资料数字化相结合的集中通关模式，越南第六区海关分局已将数字化转型确立为核心举措，旨在提升管理能力，同时为增加财政收入拓展更多空间。
 
-涉案人员伪造合同，共开具201张虚开的增值税发票，发票总金额逾6656亿元。其中，92张发票被用于使贷款申请卷宗合法化，帮助该公司从银行获得总共逾3709亿元的贷款拨款。
+2026年，第六区海关分局继续升级软件系统，开发服务管理与业务工作的应用程序。其中最为突出的是出入境公路运输车辆管理软件，实现了与谅山省数字口岸平台及智慧口岸系统的数据互联共享，为自2027年1月1日起实施口岸基础设施使用费自动征收奠定了基础。
 
-贷款拨入卖方账户后，刘文成和刘明通扣留部分款项，用于抵扣高文荣的债务及支付陈文强的报酬。其余款项则被提取现金，或通过多个中间账户转账，随后返还给高文荣使用。之后，所有发票均被作废或调整，且未申报纳税。
+得益于该软件，每辆车的通关手续办理时间从约10分钟缩短至2分钟；一线直接办理业务的海关工作人员从25人减少至5人，精简80%。2026年，该系统累计协助办理出入境车辆超过63.4万辆次，接收电子舱单超过63.4万份。
 
-標籤：胡志明市、虚开发票案、权灵艺人有限责任公司、Amity生产贸易服务有限责任公司、伪造合同、逃税
+自2026年9月起，该分局在所有公路口岸推行多份报关单通过同一个二维码进行非现金支付模式。将电子申报、电子货物清单的接收与确认以及在线支付整合起来，有效减少了线下交易和等待时间，进一步提升了公开透明度。
+
+河内阳东发展进出口有限责任公司代表裴林平表示，电子申报和二维码支付帮助企业更加主动地办理手续、调配车辆和安排货物交接计划。经常经由友谊国际口岸通行的宁平省司机阮文安也评价称，电子化手续有助于司机灵活掌握行程，降低额外费用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1-1746-8996.jpg&q=75" alt="potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1.jpg"></div><p align="center"><em>potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1.jpg</em></p>
+
+整机进口机械设备接受友谊国际口岸海关力量对车架号、发动机号及原产地证明的仔细检查。图自越通社
+
+目前，第六区海关分局正在完善一款人工智能应用软件，以辅助查询档案编号和办理海关手续。该软件按照“人工智能辅助人类”的方向开发，可帮助海关工作人员快速查询海关手续相关规定，参考商品归类建议并确定档案编号，预计于2027年第一季度投入运行。第六区海关分局局长阮文环表示，数字化转型必须为企业带来直接实惠，助力缩短通关时间、降低成本、减少纸质单证并提升管理效能。
+
+在推进数字化转型的同时，面对企业、报关单和运输车辆数量不断增加的形势，该分局同步落实财政收入调控、防止税款流失及进出口活动监管等措施。
+
+2026年，该分局管辖的谅山地区进出口总额达1260.7亿美元，同比增长40%。其中，出口额达385.7亿美元，增长28.7%；进口额达875亿美元，增长45.7%。国家财政收入约达23.2万亿越盾，创历史新高。
+
+该分局严格落实越南海关局于2026年1月16日签发的第3366号指示精神推进收入调控，成立财政收入指导委员会，将任务指标细化分解至各单位，跟踪进度并及时纾困解难。同时，切实加强风险管理、放行后稽查、单证复核及在线监控工作，严厉查处违规行为，防止税款流失。
+
+友谊国际口岸海关队副队长吴蓝山介绍，预计截至2026年12月底，该单位财政收入将超过10.93万亿越盾，同比增长167%。该单位积极吸引企业进口电子元器件、机械设备、运输车辆等高税率商品，同时加大检查力度，及时发现违规行为并依法追征、核定税款。
+
+据海关部门分析，目前财政收入仍较大程度依赖汽车及机械设备，而部分商品的进口需求因投资需求趋于饱和而有所收缩；同时，对华农产品出口也受到检疫和溯源规定日益严格的影响。为此，第六区海关分局正制定贴合实际的财政收入调控方案，在巩固现有税源的同时积极发掘新的潜在税源。
+
+2027年，该分局承担的国家财政收入预算目标为18.6万亿越盾。该单位将继续把行政审批制度改革与数字化转型紧密结合，大力推进人工智能应用；同时充分依托正在投资完善的友谊—芝陵、同登—茶岭高速公路及物流体系优势，积极吸引外资企业，全力保障重点投资项目所需机械设备和物资的进口。
+
+標籤：谅山省第六区海关分局、海关数字化转型、第57号决议、集中通关模式、通关时间缩短、智慧口岸数据互联共享、二维码非现金支付、进出口活动、友谊国际口岸、海关业务
 
 
 ---
@@ -804,7 +854,7 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 据越通社报道，12月17日，联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式在奥地利首都维也纳联合国总部隆重举行。仪式由联合国副秘书长兼法律顾问埃莉诺·哈马舍尔德（Elinor Hammarskjöld）和UNCITRAL执行秘书安娜·茹班-布雷（Anna Joubin Bret）共同主持。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9042-2114-7122.jpeg?w=800&ssl=1&quality=75" alt="联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社"></div><p align="center"><em>联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9042-2114-7122.jpeg&q=75" alt="联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社"></div><p align="center"><em>联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社</em></p>
 
 UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统一、协调和现代化，致力于消除跨境贸易中的法律障碍，促进经济可持续发展。此次纪念仪式回顾了委员会过去60年取得的成就，并就国际贸易深刻变革背景下的未来发展方向进行了交流。
 
@@ -824,7 +874,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 据越通社报道，1946年12月19日，越南全国范围内爆发了抗击法国殖民侵略者的战争，开启了保卫民族独立的长期抗战。奋起保卫祖国的决心背后，不仅有党和政府的意志，还有广大人民群众团结起来的力量。这一力量是在越盟阵线、各救国会以及后来的越南国民联合会（简称越联会）动员、团结和组织爱国力量的过程中逐步形成并得到巩固的。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-tu-khat-vong-doc-lap-hoa-binh-den-khat-vong-phat-trien-9213840-8666-236.jpeg?w=800&ssl=1&quality=75" alt="1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。"></div><p align="center"><em>1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2F80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-tu-khat-vong-doc-lap-hoa-binh-den-khat-vong-phat-trien-9213840-8666-236.jpeg&q=75" alt="1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。"></div><p align="center"><em>1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。</em></p>
 
 在革命政权尚处于初创阶段、国家面临重重困难的背景下，各阵线组织在扩大全民团结、巩固革命政权的政治和社会基础、动员人民参与国家建设和保卫事业方面发挥了重要作用。
 
@@ -938,13 +988,13 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 18日上午，在昆岛特区开展工作期间，第十六届国会专职代表与胡志明市国会代表团联合前往杭胶陵园、杭阳陵园及昆岛祠堂，举行敬香仪式，缅怀英雄烈士。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9046-7221-8573.jpeg?w=800&ssl=1&quality=75" alt="各位代表在昆岛敬香，缅怀英雄烈士。"></div><p align="center"><em>各位代表在昆岛敬香，缅怀英雄烈士。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9046-7221-8573.jpeg&q=75" alt="各位代表在昆岛敬香，缅怀英雄烈士。"></div><p align="center"><em>各位代表在昆岛敬香，缅怀英雄烈士。</em></p>
 
 出席活动的有：国会代表工作委员会常务副主任谢氏安，胡志明市市委常务处委员、市国会代表团专职副团长武玉清竹。
 
 在庄严肃穆的气氛中，代表团前往杭胶陵园敬香，并默哀缅怀在昆岛战争岁月中英勇牺牲的英雄烈士和爱国同胞。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9047-8062-753.jpeg?w=800&ssl=1&quality=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9047-8062-753.jpeg&q=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
 
 各位代表瞻仰杭阳陵园。
 
@@ -954,7 +1004,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 在昆岛祠堂，代表团举行鸣钟仪式，并敬香缅怀胡志明主席、已故党中央总书记黎鸿峰及在昆岛牺牲的英雄烈士。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9048-1994-7153.jpeg?w=800&ssl=1&quality=50"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9048-1994-7153.jpeg&q=30"></div>
 
 瞻仰人民武装力量英雄烈士武氏六之墓。
 
@@ -970,7 +1020,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 2026年前10个月，电动摩托车销量超过107万辆，同比增长182%。然而，越南电动车市场仍面临充电基础设施、车辆安全以及核心技术自主能力等多方面挑战。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/thi-truong-xe-dien-443-3701.jpg?w=800&ssl=1&quality=75" alt="出席“电动车市场：迈向绿色交通生态体系”座谈会的代表。图：国雄"></div><p align="center"><em>出席“电动车市场：迈向绿色交通生态体系”座谈会的代表。图：国雄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fthi-truong-xe-dien-443-3701.jpg&q=75" alt="出席“电动车市场：迈向绿色交通生态体系”座谈会的代表。图：国雄"></div><p align="center"><em>出席“电动车市场：迈向绿色交通生态体系”座谈会的代表。图：国雄</em></p>
 
 12月18日上午，《一个世界》杂志在胡志明市举行“电动车市场：迈向绿色交通生态体系”座谈会，约300名代表出席，包括各部委、行业、协会代表、专家及企业代表。
 
@@ -980,7 +1030,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 然而，市场仍潜藏诸多安全风险。阮清平硕士警告，部分电动自行车存在违规改装现象，原本按照规定功率低于250瓦、最高时速低于25公里的车辆，被改装至功率超过600瓦、时速达到60至65公里。加装蓄电池、使用来源不明的电池，也进一步增加了起火、爆炸风险，并给车辆检验工作带来困难。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/thi-truong-xe-dien-1-5105-6560.jpg?w=800&ssl=1&quality=75" alt="thi-truong-xe-dien-1.jpg"></div><p align="center"><em>thi-truong-xe-dien-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fthi-truong-xe-dien-1-5105-6560.jpg&q=75" alt="thi-truong-xe-dien-1.jpg"></div><p align="center"><em>thi-truong-xe-dien-1.jpg</em></p>
 
 “电动车市场：迈向绿色交通生态体系”座谈会。图：国雄
 
@@ -993,114 +1043,6 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 发展电动车不能仅停留在车辆组装层面，还必须掌握设计、验证、改进及竞争能力。这是建设安全、优质并具备参与国际市场实力的越南电动车产业的基础。
 
 標籤：电动车市场、电动摩托车销量、绿色交通生态体系、充电基础设施、电动自行车违规改装、车辆安全管理、共用换电站、电池安全、核心技术自主研发、越南电动车产业发展
-
-
----
-### 胡志明市明确基层在实现增长目标方面的责任
-
-*2026-12-18 20:18｜吴平*
-
-12月18日下午，党中央委员、胡志明市市委副书记、市人委会主席黎国峰主持与41个坊的工作会议，讨论2026年社会经济发展形势、2027年重点任务及解决方案。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_18%2F2aoborknanf57bogxs2x1qfxdvf6sil44yd9kmam-3204-3562jpg-2630-1719.jpg&q=75" alt="胡志明市人委会主席黎国峰在工作会议上发言。图：越勇"></div><p align="center"><em>胡志明市人委会主席黎国峰在工作会议上发言。图：越勇</em></p>
-
-会上，黎国峰同志要求各部门、机构在12月31日前对地方提出的要求作出回应，并尽快调查和解决各具体项目遇到的障碍。各坊要努力完成2026年剩余任务，为2027年各项任务的实施做好充分准备，并发挥各区优势，为全市整体发展做出贡献。一项尤为重要的任务是落实《2025-2050年胡志明市总体规划及百年远景》。各坊人委会主席必须投入时间认真学习并积极参与规划的实施工作。
-
-各坊还必须从2027年1月起就集中精力拨付公共投资资金；制定具体计划以实现预算收入目标；并果断解决长期停滞的项目。同时，在实施重点项目，特别是地铁线路、环市路和主干线等项目时，应优先落实各坊职责范围内的任务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_18%2F2aoborklhjlvpkbg9e5cvpdrbbz5dfaprii0nogi-2237-8854jpg-811-4511.jpg&q=75" alt="2aoborklhjlvpkbg9e5cvpdrbbz5dfaprii0nogi-2237-8854.jpg.jpg"></div><p align="center"><em>2aoborklhjlvpkbg9e5cvpdrbbz5dfaprii0nogi-2237-8854.jpg.jpg</em></p>
-
-新山和坊人委会主席陈明武发表意见。图：越勇
-
-胡志明市人委会主席表示，本市将制定全年及各年度的发展规划，明确各部门、各行业及各坊的职责和贡献水平。黎国峰主席指出，《都市发展法》已通过胡志明市人民议会90余项决议和胡志明市人委会决议得以具体落实。各坊需认真研读各项决议，找出符合自身优势的机制和政策，积极落实执行，最大限度地发挥其效用。
-
-黎国峰同志要求各坊积极审查并改进辖区内的行政程序，缩短审批时间，更好地服务市民和企业，同时大力推进无毒城市建设。
-
-针对各坊提出的建议，胡志明市财政局代表表示，他们将重点完善2027年预算收支计划和公共投资计划，并从年初开始实施。投资分配将根据各地的人口规模、实际情况和执行能力进行研究，避免采用一刀切的做法。
-
-標籤：胡志明市、人委会、主席、黎国峰、社会经济发展形势、重点任务及解决方案、2025-2050年胡志明市总体规划及百年远景
-
-
----
-### 越南红十字会荣获古巴团结勋章
-
-*2026-12-18 19:59*
-
-12月18日下午，古巴驻越南大使馆在河内举行仪式，向越南红十字会移交古巴共和国团结勋章，并向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-nha-nuoc-cuba-trao-tang-huan-chuong-doan-ket-cho-hoi-chu-thap-do-viet-nam-9229833-8874-9055.jpg&q=75" alt="受古巴共和国主席委托，古巴驻越南大使馆在河内举行仪式，向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。"></div><p align="center"><em>受古巴共和国主席委托，古巴驻越南大使馆在河内举行仪式，向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。</em></p>
-
-据越通社报道，12月18日下午，受古巴共和国主席委托，古巴驻越南大使馆在河内举行仪式，向越南红十字会移交古巴共和国团结勋章，并向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。
-
-古巴驻越南大使罗赫略·波兰科·富恩特斯对越南人民给予古巴人民的深情厚谊和无私支持表示衷心感谢，并高度评价越南红十字会发起的援古募捐活动。2025年，为期65天的首轮募捐筹集善款逾6500亿越盾（约合2500万美元）；2026年，第二轮募捐再筹集1000亿越盾（约合380万美元），用于向古巴提供粮食援助。
-
-罗赫略·波兰科·富恩特斯强调，授予团结勋章和友谊勋章体现了古巴国家对越南红十字会及阮海英同志个人在支持古巴人民、培育两个民族特殊友谊方面所作贡献给予的高度认可与珍视。
-
-他重申，古巴人民将永远铭记越南人民的崇高义举，这必将进一步深化两国团结互助的优良传统。
-
-越南红十字会中央委员会副主席阮士长表示，这一荣誉既是对越南红十字会所作贡献的充分肯定，也彰显了越南人民崇尚人道、珍视国际团结的精神，体现了越南民族仁爱、始终如一的传统美德。
-
-由胡志明主席和菲德尔·卡斯特罗领袖亲手缔造，并经两国历代领导人和人民精心培育的越古两国传统特殊友好关系已成为纯洁和始终如一国际团结精神的光辉典范。越南红十字会始终将援古募捐和人道主义援助作为传承和深化两国友谊的实际行动，以切实援助表达越南人民对古巴人民的深厚情谊和坚定支持。
-
-阮士长同志表示，越南红十字会希望今后继续加强同古巴红十字会的合作关系，与古巴驻越南大使馆保持密切配合，开展交流、经验分享与务实人道主义活动，从而进一步发扬团结、互助、共享的传统，培育越古两国人民之间的特殊友谊与忠贞不渝情谊。
-
-在仪式上，阮海英同志对荣获古巴友谊勋章感到荣幸。他相信，越古两国关系将万古长青、世代相传。
-
-標籤：越南红十字会、古巴共和国团结勋章、原越南红十字会副主席阮海英获友谊勋章、越古传统特殊友好关系、越南援古募捐活动、粮食援助、援古人道主义、国际团结、越南古巴、人道主义援助
-
-
----
-### 越南与爱尔兰分享经济发展经验
-
-*2026-12-19 09:18*
-
-据越通社报道，12月18日下午，值此越南与爱尔兰建交30周年（1996—2026年）之际，胡志明国家政治学院同爱尔兰驻越南大使馆在河内联合举办“越爱关系30年：经济发展经验分享”国际学术研讨会。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_19/img-9079-614-3706.jpeg?w=800&ssl=1&quality=75" alt="越南党中央委员、胡志明国家政治学院常务副院长黎海平在会上发表讲话。图自越通社"></div><p align="center"><em>越南党中央委员、胡志明国家政治学院常务副院长黎海平在会上发表讲话。图自越通社</em></p>
-
-越南党中央委员、胡志明国家政治学院常务副院长黎海平与爱尔兰驻越大使迪尔德丽·尼·法鲁因（Deirdre Ní Fhallúin）共同主持研讨会。
-
-黎海平常务副院长致开幕辞时强调，越南与爱尔兰虽然地理相隔遥远，但在历史、文化、争取民族独立的斗争传统以及对和平、自主和发展的渴望等方面有着诸多相似之处，为两国友谊、互信与合作奠定了坚实基础。
-
-黎海平常务副院长指出，两国关系正发生质的转变，从发展合作转向共同发展伙伴关系，为双方迈向新的合作框架创造了基础。
-
-迪尔德丽·尼·法鲁因大使提及双方可加强合作的主要领域，包括支持偏远地区少数民族社区、适应气候变化、解决中部各省遗留炸弹地雷和爆炸物问题、粮食体系转型、高等教育、营养和治理等。
-
-胡志明国家政治学院代表在研讨会上围绕打造具有全球竞争力的经济产业、培育本土供应商、高效使用投资支持基金、以成效衡量政策以及爱尔兰在吸引外商直接投资（FDI）和技术转让方面的经验等议题进行讨论。
-
-爱尔兰驻越南大使馆发展合作处处长埃德尔·克里宾（Edel Cribbin）表示，两国关系拥有20年发展合作的坚实基础，爱尔兰将继续秉持团结原则，优先支持排雷工作、适应气候变化以及孕产妇和新生儿健康护理等领域。
-
-黎海平常务副院长发表总结讲话时强调，过去三十年为越爱两国扩大和提升合作水平奠定了牢固基础。
-
-黎海平常务副院长认为，知识、科技和人的发展应成为两国合作的重要支柱；在越南—欧盟关系已提升为全面战略伙伴关系、爱尔兰正担任欧洲联盟理事会轮值主席国的背景下，应充分发挥爱尔兰在越欧关系中的桥梁作用以及越南在爱尔兰—东盟关系中的桥梁作用。
-
-黎海平常务副院长建议胡志明国家政治学院各专业单位完善服务于政策参谋咨询的科研成果，加强同爱尔兰合作伙伴的学术交流与联合研究活动。
-
-標籤：越南、爱尔兰、胡志明国家政治学院、爱尔兰大使馆、建交30周年、经济发展、发展经验、国际研讨会、学术交流、双边关系
-
-
----
-### 越南建设部建议将隆城国际机场运营时间推迟至2027年10月
-
-*2026-12-18 19:32｜明维*
-
-据越南建设部表示，按照越南机场总公司（ACV）的建议，将隆城国际机场的投入运营时间调整至2027年10月，有助于同步完善基础设施和法律手续，确保运营安全及服务质量，并满足交通连接和各航空公司的准备工作要求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9070-993-6081.jpeg&q=75" alt="隆城国际机场正进入完善阶段。图片：MT"></div><p align="center"><em>隆城国际机场正进入完善阶段。图片：MT</em></p>
-
-按照新计划，国内航班预计从2027年10月起投入运营，与2027—2028年冬季航班时刻表衔接。国际航班方面，ACV将完成所有剩余项目，确保符合第一阶段验收条件，随后公布项目竣工。
-
-关于国际航班运营，建设部认为，投资建设完成后，邀请开通国际航线的航空公司前来考察、评估并提出运营计划，是合适的安排。这并非要求各航空公司立即转移，同时也为其办理必要手续预留了时间。
-
-2027年底开始运营，可确保胡志明市—隆城之间的交通连接及配套服务满足相关要求。
-
-关于将航班运营从新山一国际机场转移至隆城国际机场，建设部将指示越南航空局与ACV及有关单位，根据航空公司意见、两座机场的运营能力，以及获有权机关批准的可行性研究报告所确定的投资目标，继续评估并完善方案；超出权限的事项将提请有权机关审议。
-
-据建设部表示，将指示越南航空局与ACV继续征询各航空公司、服务供应企业及有关单位的意见，完善国际航班从新山一国际机场转移至隆城国际机场的运营计划，并评估价格政策的影响，以考虑调整或提请有权机关审议。
-
-ACV须尽快完善企业权限范围内的整体优惠计划，包括服务价格、协助开辟航线、增加航班频次、场地租赁、宣传推广、运营转移及发展货运，并公开相关标准、期限、优惠维持条件及成效评估机制。
-
-標籤：隆城机场、国际机场、建设部、越南航空局、机场运营、航班转移、新山一机场、隆城、胡志明市、航空公司
 
 
 ---
@@ -1134,7 +1076,7 @@ ACV须尽快完善企业权限范围内的整体优惠计划，包括服务价�
 
 据越通社报道，12月18日下午，越南工商部副部长梁黄泰在工商部驻地与由美国俄勒冈州众议院经济发展、小企业和贸易委员会主席丹尼尔·阮（Daniel Nguyễn）众议员率领的俄勒冈州贸易促进代表团举行工作会谈。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_19/img-9074-1720-9046.jpeg?w=800&ssl=1&quality=75" alt="会谈现场。图自工商部"></div><p align="center"><em>会谈现场。图自工商部</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_19%2Fimg-9074-1720-9046.jpeg&q=75" alt="会谈现场。图自工商部"></div><p align="center"><em>会谈现场。图自工商部</em></p>
 
 会见中，梁黄泰副部长强调，越美全面战略伙伴关系正呈现积极发展态势。特别是两国近期签署关于结束《互惠、公平和平衡贸易协定》（ART）内容谈判的联合声明，这是一个重要里程碑，为两国企业界和地方合作注入了新动力并开辟新机遇。
 
@@ -1158,17 +1100,17 @@ ACV须尽快完善企业权限范围内的整体优惠计划，包括服务价�
 
 2026年岁末，迎来节庆与年终聚餐的旺季，胡志明市西贡银庭餐厅以丰富多样的美食体系和私密典雅的VIP包间，成为值得考虑的用餐之选亦是年终聚餐一站式解决方案。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084555-4304-5909.png?w=800&ssl=1&quality=75" alt="西贡银庭——打造难忘的年终聚餐空间"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084555-4304-5909.png&q=75" alt="西贡银庭——打造难忘的年终聚餐空间"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
 
 岁末之际，市中心的年终聚餐、家庭聚会及旅游接待需求持续攀升。企业客户与三代同堂的家庭，往往希望寻觅交通便利、私密性好，且菜式丰富、老少皆宜的用餐空间。 西贡银庭座落于繁华的崛起街，空间层次分明。除融合古典与现代中式建筑风格的大堂外，餐厅还设有温馨雅致、隔音良好的 VIP包间，可灵活满足家庭聚会、中型公司宴请乃至隆重商务接待的不同需求。
 
 餐厅的亮点，在于同时兼具两大菜系：传统粤菜与潮州鲜牛肉火锅。粤菜方面，宴席菜单汇聚脆皮烧鸭、蚝油焖鲍鱼、手工点心及锅气十足的热炒等名菜。今年节庆季更推出"三味精华"系列，包括鸡油菌炒凤尾大虾、川味蒜泥火箭鱿鱼及黑松露荔浦香芋扣肉，为宴席增添新意。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084600-6745-8251.png?w=800&ssl=1&quality=75" alt="Screenshot 2026-12-17 084600.png"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084600-6745-8251.png&q=75" alt="Screenshot 2026-12-17 084600.png"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
 
 二楼现代风格的用餐空间，则是潮州鲜牛肉火锅爱好者的聚会之地，设有可为每位宾客提供独立锅具的 VIP包间。潮州火锅讲究食材的原味鲜美，牛肉按单现切，搭配以牛骨、甘蔗、白萝卜、胡萝卜及香草慢火熬煮八小时的清甜汤底。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084604-597-6556.png?w=800&ssl=1&quality=70" alt="Screenshot 2026-12-17 084604.png"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084604-597-6556.png&q=75" alt="Screenshot 2026-12-17 084604.png"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
 
 预订生日宴专享优惠: 通过热线或线上渠道预订生日宴，且人数达2位及以上，每位宾客均可获赠寿包寓意吉祥，祝愿健康平安。
 
@@ -1176,7 +1118,7 @@ ACV须尽快完善企业权限范围内的整体优惠计划，包括服务价�
 
 凭借空间、食材与服务的全面用心，西贡银庭将继续作为胡志明市中心中华美食的代表之选，陪伴宾客度过岁末佳节。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084558-8247-4909.png?w=800&ssl=1&quality=75" alt="Screenshot 2026-12-17 084558.png"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084558-8247-4909.png&q=75" alt="Screenshot 2026-12-17 084558.png"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
 
 西贡银庭是胡志明市中心历史悠久的中华餐厅，以传统粤菜、手工点心及潮州手切鲜牛肉火锅闻名。
 
@@ -1192,7 +1134,7 @@ ACV须尽快完善企业权限范围内的整体优惠计划，包括服务价�
 
 越捷航空（Vietjet）近日获全球权威品牌价值评估机构 Brand Finance 授予 “2026年全球增长最快的航空公司品牌”（Fastest-growing Airline Brand Globally 2026）称号。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvv2-8940-1190.jpg?w=800&ssl=1&quality=75" alt="越捷航空榮获“2026年全球增长最快的航空公司品牌”称号"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvv2-8940-1190.jpg&q=75" alt="越捷航空榮获“2026年全球增长最快的航空公司品牌”称号"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
 
 根据Brand Finance发布的《2026年全球航空品牌50强》（Airlines 50 2026）报告，越捷航空的品牌价值较去年同期实现翻倍以上增长，增幅高达117%，达到9.06亿美元。这一亮眼成绩使越捷航空跻身全球增速最快的航空品牌行列，并成功入围全球最具价值航空品牌50强。Brand Finance指出，越捷航空的强劲突破得益于其国际航线网络的持续拓展、旺盛的客运需求、多元化的辅助收入来源以及卓越的运营效率。此前在2025年，越捷航空也曾入选Brand Finance东盟最具价值航空品牌榜单，并蝉联越南最具价值航空品牌。
 
@@ -1200,13 +1142,13 @@ ACV须尽快完善企业权限范围内的整体优惠计划，包括服务价�
 
 目前，越捷航空正持续拓展国际航线版图，不断加大在运营能力、技术创新及多元化服务方面的投入。公司接连斩获多项国际权威大奖，包括世界旅游大奖（World Travel Awards）颁发的“2026年亚洲领先航空品牌”、亚太航空中心（CAPA）授予的“亚洲年度低成本/混合型航空公司”，以及《世界商业展望》（World Business Outlook）颁发的2026年投资者关系与企业财务战略双料全球大奖。此外，越捷航空还连续多年获评“全球最安全航空公司”之一。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv3-9401-1900.jpg?w=800&ssl=1&quality=75" alt="vvvvvv3.jpg"></div><p align="center"><em>vvvvvv3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv3-9401-1900.jpg&q=75" alt="vvvvvv3.jpg"></div><p align="center"><em>vvvvvv3.jpg</em></p>
 
 越捷航空的可持续发展战略再次获得国际认可，在台湾地区举办的 “ESG交通可持续发展奖” 评选中荣膺金奖
 
 谈及越捷航空在国际市场的发展战略及品牌价值提升路径，越捷航空首席执行官阮青山表示：“越捷航空正致力于转型成为一家全球化的混合型航空公司（Hybrid Airline），将高性价比优势与多元化、高品质的飞行体验有机结合。我们坚定推进国际航线网络拓展、现代化机队投资及数字化转型战略，并持续提升服务品质。这不仅是推动业务增长的坚实基础，更有助于构建可持续的品牌价值，赢得全球旅客及合作伙伴的信赖。凭借累计服务逾3亿人次旅客所积累的信任，越捷航空将继续在世界范围内连接各地目的地，承载机遇、梦想与未来。”
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv1-3921-9566.jpg?w=800&ssl=1&quality=75" alt="VVVVVV1.jpg"></div><p align="center"><em>VVVVVV1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv1-3921-9566.jpg&q=75" alt="VVVVVV1.jpg"></div><p align="center"><em>VVVVVV1.jpg</em></p>
 
 越捷航空现代化机队
 
@@ -1222,17 +1164,17 @@ ACV须尽快完善企业权限范围内的整体优惠计划，包括服务价�
 
 岁末佳节来临，位于 Union Square 三楼的 Noi 餐厅推出两款地中海风味节日菜单：Noël Set Menu圣诞套餐（2026年12月1日至23日）及 The Grand Festive Menu 节庆菜单（2026年12月24日至2027年1月3日）。餐厅环境优雅温馨，充满圣诞气息，适合商务会晤、庆祝特别时刻及亲友聚餐，皆是理想之选。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-03-094643-4826-6276.png?w=800&ssl=1&quality=70" alt="节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味"></div><p align="center"><em>节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-03-094643-4826-6276.png&q=75" alt="节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味"></div><p align="center"><em>节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味</em></p>
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-03-094654-5369-9361.png?w=800&ssl=1&quality=75" alt="Screenshot 2026-12-03 094654.png"></div><p align="center"><em>Screenshot 2026-12-03 094654.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-03-094654-5369-9361.png&q=75" alt="Screenshot 2026-12-03 094654.png"></div><p align="center"><em>Screenshot 2026-12-03 094654.png</em></p>
 
 Noël Set Menu 圣诞套餐 以圣诞鸡尾酒及两款餐前小点开启，包括 Hyogo 牡蛎配 Oscietra 鱼子酱、香槟冰沙和手指青柠，以及黑松露布拉塔奶酪佛卡夏。前菜为北海道扇贝，搭配柚子、青苹果和橄榄油；随后是加拿大龙虾卡布奇诺浓汤。主菜包括香煎巴塔哥尼亚鳕鱼配苏玳甜酒冻，以及干式熟成36天的 Shimo Wagyu MS4+ 牛肋眼肉，搭配鹅肝和红酒酱汁。最后以白巧克力慕斯及肉桂覆盆子果酱椰子开心果圣诞树造型甜点收尾。
 
 The Grand Festive Menu 节庆菜单专为新年晚宴设计，以鸡尾酒配无花果酱意大利醋鹅肝马卡龙开场。前菜包括北海道扇贝及香煎西班牙红虾，搭配蒜香黄油酱和藏红花酱，随后呈上慢煮鸭肉馅意式饺子汤。主菜为西葫芦卷大西洋比目鱼，搭配柠檬白黄油刺山柑酱；随后香槟雪葩，下一道为干式熟成36天的 Shimo Wagyu MS4+ 牛肋眼肉，搭配香煎鹅肝和红酒酱汁。最后的甜点为黑巧克力球形蛋糕，内含慕斯、覆盆子果酱及榛果糖。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-01-165422-7689-2733.png?w=800&ssl=1&quality=75" alt="Screenshot 2026-12-01 165422.png"></div><p align="center"><em>Screenshot 2026-12-01 165422.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-01-165422-7689-2733.png&q=75" alt="Screenshot 2026-12-01 165422.png"></div><p align="center"><em>Screenshot 2026-12-01 165422.png</em></p>
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/document2-page-0001-1964-1601.jpg?w=800&ssl=1&quality=75" alt="Document2_page-0001.jpg"></div><p align="center"><em>Document2_page-0001.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fdocument2-page-0001-1964-1601.jpg&q=75" alt="Document2_page-0001.jpg"></div><p align="center"><em>Document2_page-0001.jpg</em></p>
 
 Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适的节庆用餐环境，适合庆祝佳绩、接待合作伙伴，以及与家人朋友欢聚，共度岁末及新年时光。
 
@@ -1246,7 +1188,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 中新网12月19日电 据朝中社报道，朝鲜劳动党第九届中央委员会第三次扩大全会于12月18日在平壤召开。朝鲜劳动党总书记、国务委员长金正恩主持全会。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1356,7 +1298,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据市教育与培训厅介绍，2026年9月3日，教育与培训部颁布了关于2026—2027学年教育部门重点任务和措施的《决定》。其中，第三项任务是同步修订教育课程和教科书，以满足新要求。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9043-7377-404.jpeg?w=800&ssl=1&quality=75" alt="胡志明市教育与培训厅要求重复使用免费教科书，并准备课本，满足2027—2028学年学生免费借阅需求。"></div><p align="center"><em>胡志明市教育与培训厅要求重复使用免费教科书，并准备课本，满足2027—2028学年学生免费借阅需求。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9043-7377-404.jpeg&q=75" alt="胡志明市教育与培训厅要求重复使用免费教科书，并准备课本，满足2027—2028学年学生免费借阅需求。"></div><p align="center"><em>胡志明市教育与培训厅要求重复使用免费教科书，并准备课本，满足2027—2028学年学生免费借阅需求。</em></p>
 
 该厅认为，教育与培训部将在2026—2027学年同步修订教育课程和教科书，因此从2028—2029学年起，往年使用的教科书可能无法重复使用。因此，若本市在2027—2028学年继续落实市人委会第446号《计划》，在全市普通教育领域推行免费教科书政策，新购置的教科书将只能使用一个学年，造成国家财政预算浪费。
 
@@ -1503,3 +1445,87 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 当晚，联勇堂国术龙狮团向来宾表演了龙狮和国术精选节目，赢得了阵阵掌声和赏赐，气氛热闹。 与此同时，黄馆联勇堂国术龙狮团亦收到新届理事会成员纷纷赞助实物，计有：旅美李文德同门团服六十八套和醒狮一对；苏文光和谢安(中国)各醒狮一对；周慧贞与西施女士各醒狮一只；展通商务进出口有限公司金龙一条；吴伟铨同门彩龙一条；万山国际有限公司中国双面鼓一个和流动鼓架一座；冯细洪同门头牌对联一对；王时浩同门传统腰带六十八条。
 
 標籤：黄馆联勇堂、国术龙狮团、龙狮点睛开光、黄馆联勇堂国术龙狮团、联勇堂
+
+
+---
+### 纪念越南荣军烈士节：赓续民族“饮水思源、报恩答义”优良传统
+
+*2026-07-27 09:26*
+
+值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F1-7675-3629.jpg&q=75" alt="1.jpg"></div><p align="center"><em>1.jpg</em></p>
+
+在胡志明市黎氏莲文化公园开展烈士遗骸搜寻、发掘和迁葬工作。图：越通社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F2-3016-388.jpg&q=75" alt="2.jpg"></div><p align="center"><em>2.jpg</em></p>
+
+2026年7月17日，党中央总书记、国家主席苏林前往胡志明市黎氏莲文化公园，看望并检查执行烈士遗骸搜寻、迁葬任务的有关力量。图：越通社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F3-8604-6031.jpg&q=75" alt="3.jpg"></div><p align="center"><em>3.jpg</em></p>
+
+越南政府总理黎明兴与各有关力量在胡志明市和兴坊黎氏莲文化公园参加烈士遗骸迁葬工作。图：越通社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F4-5493-6719.jpg&q=75" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
+
+党中央书记处书记，政府副总理，国家烈士遗骸搜寻、归集和身份确认指委会主任范氏青茶查看现场初步发现的烈士遗物。图：越通社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F5-4403-4380.jpg&q=70" alt="5.jpg"></div><p align="center"><em>5.jpg</em></p>
+
+香溪乡烈士陵园安葬逾750位烈士，其中84座烈士墓尚未确认身份信息。图：越通社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F6-6894-3655.jpg&q=75" alt="6.jpg"></div><p align="center"><em>6.jpg</em></p>
+
+使用探测设备对烈士遗骸搜寻、归集区域内遗留的地雷、爆炸物等危险物进行探测和清除。图：越通社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F7-3600-4569.jpg&q=75" alt="7.jpg"></div><p align="center"><em>7.jpg</em></p>
+
+协助年迈、身体虚弱的烈士亲属前往DNA生物样本采集点采集样本。图：越通社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F8-800-9508.jpg&q=75" alt="8.jpg"></div><p align="center"><em>8.jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F9-348-6610.jpg&q=75" alt="9.jpg"></div><p align="center"><em>9.jpg</em></p>
+
+广治古城是越南重要的历史遗迹，也是缅怀为祖国英勇牺牲的英雄烈士的重要红色教育基地。图：越通社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F10-1106-6906.jpg&q=75" alt="10.jpg"></div><p align="center"><em>10.jpg</em></p>
+
+“500昼夜行动”是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”“报恩答义”优良传统的延续。图：越通社
+
+標籤：烈士亲属、DNA生物样本、广治古城、500昼夜行动、知恩图报、饮水思源、范氏青茶、香溪乡、胡志明市黎氏莲文化公园
+
+
+---
+### 为河涌换新颜
+
+*2026-07-12 10:00｜更新：2026-07-12 12:25*
+
+胡志明市正进入加快都市整饬的阶段，决心到2030年完成迁移逾4万间在河涌与沿涌住房的目标。
+
+这是都市发展战略中的核心任务，有助实现中央和党中央政治局关于建设文明、现代、情义城市的导向。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong2-7798-6928.jpg&q=75" alt="song2.jpg"></div><p align="center"><em>song2.jpg</em></p>
+
+在政兴坊阮维街沿线的双涌进行打桩、筑护堤（属于双涌北岸疏浚、基础设施建设、环境整饬项目，总投资超过7万3000亿元）。
+
+从曾经严重污染的河涌，至今穿心涌、双涌、环术河等整饬项目正加快进度，延续饶禄-氏艺涌的“重生”历程。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong3-930-6748.jpg&q=75" alt="song3.jpg"></div><p align="center"><em>song3.jpg</em></p>
+
+阮维街支线上的协恩桥正在完善中，连接政兴坊和富定坊（属于双涌北岸疏浚、基础设施建设及环境整饬项目）。
+
+未来，这些河涌将成为绿色空间、景观亮点，服务水路旅游、体育和社群活动。这些天工地上紧张的施工氛围，反映了政府的决心和民众在恢复河涌系统活力、迈向绿色、清洁、现代的胡志明市进程中的同行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong4-511-2188.jpg&q=75" alt="song4.jpg"></div><p align="center"><em>song4.jpg</em></p>
+
+在安仁坊穿心涌整饬项目中的桩基连接焊接。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong5-3597-3033.jpg&q=50" alt="song5.jpg"></div><p align="center"><em>song5.jpg</em></p>
+
+穿心涌改造项目投资总额约17万2290亿元，有望改善生活环境和胡志明市的容貌。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong6-8674-9893.jpg&q=70" alt="song6.jpg"></div><p align="center"><em>song6.jpg</em></p>
+
+整饬后，饶禄-氏艺涌不仅有助改善环境，还成为胡志明市文化、体育与旅游空间。
+
+標籤：都市整饬、河涌、迁移住房、穿心涌、双涌、环术河、饶禄-氏艺涌、绿色空间、胡志明市

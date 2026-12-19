@@ -6,6 +6,14 @@ The university says it has investigated Labour peer Lord Chris Smith over "inapp
 
 
 ---
+### Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'
+
+*2026-12-19 04:28*
+
+The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.
+
+
+---
 ### Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
 
 *2026-12-18 23:54*
@@ -22,14 +30,6 @@ Luigi Mangione was sentenced to more than 35 years in prison after admitting to 
 
 
 ---
-### Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'
-
-*2026-12-19 04:28*
-
-The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.
-
-
----
 ### Married at First Sight UK cast members urge Ofcom to investigate show
 
 *2026-12-19 00:27*
@@ -43,6 +43,14 @@ The hit Channel 4 show was cancelled after the BBC revealed rape allegations, wh
 *2026-12-18 16:36*
 
 Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
+
+
+---
+### Churchill's last surviving female spy tells how she smuggled secrets past the Nazis
+
+*2026-12-19 05:57*
+
+Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
 
 
 ---
@@ -86,11 +94,11 @@ The newly unsealed court records also detail the suspect's possible motive and e
 
 
 ---
-### Churchill's last surviving female spy tells how she smuggled secrets past the Nazis
+### The best albums and songs of 2026
 
-*2026-12-19 05:57*
+*2026-12-19*
 
-Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
+We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.
 
 
 ---
@@ -99,14 +107,6 @@ Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being fo
 *2026-12-19 05:20*
 
 The government's House of Lords plan and the Royals feature prominently in Saturday's papers.
-
-
----
-### The best albums and songs of 2026
-
-*2026-12-19*
-
-We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.
 
 
 ---
@@ -150,11 +150,11 @@ Polly Weitzman featured in a 1971 clip that has gone viral after the answers she
 
 
 ---
-### Government publishes data on foreign national convictions after legal challenge
+### US says thousands of Somali refugees could be deported
 
-*2026-12-18 19:55*
+*2026-12-19 07:27*
 
-The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.
+The State Department claims Somali refugees present a "persistent terrorist threat" to the US.
 
 
 ---
@@ -174,19 +174,19 @@ The plan said China was Japan's "greatest strategic challenge", prompting Beijin
 
 
 ---
+### Government publishes data on foreign national convictions after legal challenge
+
+*2026-12-18 19:55*
+
+The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.
+
+
+---
 ### I make unsettling, spiky outfits out of the tools I used as a child labourer
 
 *2026-12-19 01:13*
 
 Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.
-
-
----
-### US fans enjoy 'Dunesday' as blockbuster films released on same day
-
-*2026-12-18 14:21*
-
-The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.
 
 
 ---
@@ -238,19 +238,19 @@ Finn Russell scores two tries and enjoys a 100% success rate with the boot as Ba
 
 
 ---
-### Nyoni - the teenage midfielder who saved Liverpool a fortune
-
-*2026-12-18 17:19*
-
-Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the "perfect goal" and working under Andoni Iraola.
-
-
----
 ### Van Gerwen through and Coates beats Wright
 
 *2026-12-18 21:14*
 
 Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.
+
+
+---
+### Frank 'irritated and angry' as Palace face 14 matches in 45 days
+
+*2026-12-18 16:30*
+
+Thomas Frank says he is "irritated and angry" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.
 
 
 ---

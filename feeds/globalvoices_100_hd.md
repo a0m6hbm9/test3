@@ -3312,7 +3312,7 @@ Mahapatra 進一步說道：「相較之下，MSD 裝置其實不太需要保養
 
 西方國家正在嘗試擺脫對於俄羅斯天然氣的依賴。分析師認為，向非洲葡語系供應國購買天然氣，是可行的替代方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F05%2FFor-Stories.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/05/For-Stories.png?w=1200&ssl=1&quality=75"></div>
 
 由於俄烏戰爭的緣故，西方國家正在尋找替代方案，以期降低對於俄羅斯天然氣的依賴；轉向非洲天然氣供應國，似乎成了可行的新選項（圖片：Giovana Fleck／全球之聲）
 

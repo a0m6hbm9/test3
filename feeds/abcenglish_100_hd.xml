@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T05:36:23+00:00</updated>
+  <updated>2026-12-19T07:25:07+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,49 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688</id>
+    <title>Space sector disappointed by failure to launch Australian astronaut</title>
+    <updated>2026-12-19T07:25:07+00:00</updated>
+    <author>
+      <name>Matthew Ward Agius</name>
+    </author>
+    <content type="html"><![CDATA[<p>The federal government and European Space Agency were unable to agree on costs, with the proposal understood to carry a $100 million price tag.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688"/>
+    <summary>The federal government and European Space Agency were unable to agree on costs, with the proposal understood to carry a $100 million price tag.</summary>
+    <category term="Space Exploration"/>
+    <category term="Aerospace Industry"/>
+    <category term="Space"/>
+    <category term="Federal Government"/>
+    <category term="Industry"/>
+    <published>2026-12-19T07:25:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/police-extradite-43-year-old-man-perth-darwin-firearms-offences/107519978</id>
+    <title>Police extradite alleged Top End gun trafficker</title>
+    <updated>2026-12-19T06:37:52+00:00</updated>
+    <author>
+      <name>Courtney Barrett Peters</name>
+    </author>
+    <content type="html"><![CDATA[<p>The 43-year-old man arrived on a flight from Perth to Darwin on Saturday afternoon, where he was frogmarched off the plane.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/police-extradite-43-year-old-man-perth-darwin-firearms-offences/107519978"/>
+    <summary>The 43-year-old man arrived on a flight from Perth to Darwin on Saturday afternoon, where he was frogmarched off the plane.</summary>
+    <category term="Police"/>
+    <published>2026-12-19T06:37:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/road-safety-message-for-festive-season-two-deaths-in-sa-roads/107519970</id>
+    <title>Police issue Christmas road safety message after fatal crashes</title>
+    <updated>2026-12-19T06:10:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Authorities are urging drivers to take care on the state's roads during the festive season after two fatalities on Friday.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/road-safety-message-for-festive-season-two-deaths-in-sa-roads/107519970"/>
+    <summary>Authorities are urging drivers to take care on the state's roads during the festive season after two fatalities on Friday.</summary>
+    <category term="Road Accidents and Incidents"/>
+    <published>2026-12-19T06:10:55+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/nba-josh-giddey-bulls-wembanyama-spurs-australian-record/107520248</id>
     <title>Giddey breaks Aussie NBA record as Bulls tame Wemby's Spurs</title>
@@ -80,15 +123,15 @@
     <published>2026-12-19T04:06:56+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/nt-books-win-major-literary-awards-in-2026-nt-authors/107372354</id>
-    <title>NT books win some of 2026's major literary awards</title>
+    <id>https://www.abc.net.au/news/2026-12-19/nt-books-win-major-literary-awards-in-2026-authors/107372354</id>
+    <title>Powerful stories from the NT among major literary award winners for 2026</title>
     <updated>2026-12-19T04:00:00+00:00</updated>
     <author>
       <name>Kylie Stevenson</name>
     </author>
     <content type="html"><![CDATA[<p>Northern Territory books have brought home some of Australia's biggest literary awards in 2026, with authors saying it's unsurprising audiences are falling under the spell of the NT's wild and unique stories.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/nt-books-win-major-literary-awards-in-2026-nt-authors/107372354"/>
+    <link href="https://www.abc.net.au/news/2026-12-19/nt-books-win-major-literary-awards-in-2026-authors/107372354"/>
     <summary>Northern Territory books have brought home some of Australia's biggest literary awards in 2026, with authors saying it's unsurprising audiences are falling under the spell of the NT's wild and unique stories.</summary>
     <category term="Books"/>
     <category term="Authors"/>
@@ -145,7 +188,7 @@
     <title>End of an era as David Jones stores begin to close</title>
     <updated>2026-12-19T02:41:37+00:00</updated>
     <author>
-      <name>Andrea Mayes and Madeleine Rojahn</name>
+      <name>Blake Kagi, Andrea Mayes, and Madeleine Rojahn</name>
     </author>
     <content type="html"><![CDATA[<p>David Jones begins to close its stores around Australia in the lead-up to Christmas, as bargain hunters snap up remaining stock at its Garden City and Woden stores.
 </p>]]></content>
@@ -303,15 +346,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736</id>
-    <title>Live: Starc falls shortly after tea with Aussies teetering after Head's ton</title>
+    <title>Live: Kiwi openers looking to survive after Inglis's agonising 99</title>
     <updated>2026-12-19T00:07:50+00:00</updated>
     <author>
       <name>Chris De Silva, Dean Bilton, and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Travis Head receives a hometown ovation after another Adelaide Oval masterclass, but New Zealand appears headed to a first-innings lead in the second Test. Follow live.
+    <content type="html"><![CDATA[<p>Josh Inglis falls agonisingly short of a third Test century, with Australia all out and New Zealand taking a 21 lead into the second innings in Adelaide. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736"/>
-    <summary>Travis Head receives a hometown ovation after another Adelaide Oval masterclass, but New Zealand appears headed to a first-innings lead in the second Test. Follow live.</summary>
+    <summary>Josh Inglis falls agonisingly short of a third Test century, with Australia all out and New Zealand taking a 21 lead into the second innings in Adelaide. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-19T00:07:50+00:00</published>
@@ -341,48 +384,5 @@
     <summary>A young rider is dead and his 15-year-old female pillion passenger is in hospital after a motorcycle collided with a bus north of Hobart.</summary>
     <category term="Road Accidents and Incidents"/>
     <published>2026-12-18T23:37:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/australia-queensland-texas-data-centre-lessons/107516102</id>
-    <title>What a drought-prone US state wants Australians to know about data centres</title>
-    <updated>2026-12-18T23:31:44+00:00</updated>
-    <author>
-      <name>Grace Nakamura</name>
-    </author>
-    <content type="html"><![CDATA[<p>The deep south in the United States and rural Queensland have a lot in common, including becoming sought-after destinations for data centre developers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/australia-queensland-texas-data-centre-lessons/107516102"/>
-    <summary>The deep south in the United States and rural Queensland have a lot in common, including becoming sought-after destinations for data centre developers.</summary>
-    <category term="Data Centres"/>
-    <category term="Agriculture"/>
-    <category term="Regional Development and Planning"/>
-    <published>2026-12-18T23:31:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/rose-davies-cameron-myers-australian-athletics-2026-awards/107519660</id>
-    <title>Distance stars cap breakout seasons with Aus Athletics awards</title>
-    <updated>2026-12-18T23:09:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Rose Davies and Cameron Myers add major Australian Athletics awards to cap off their outstanding 2026 seasons.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/rose-davies-cameron-myers-australian-athletics-2026-awards/107519660"/>
-    <summary>Rose Davies and Cameron Myers add major Australian Athletics awards to cap off their outstanding 2026 seasons.</summary>
-    <category term="Athletics"/>
-    <category term="Sport"/>
-    <published>2026-12-18T23:09:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/mango-sticky-rice-season-fruits/107516180</id>
-    <title>It's mango sticky rice time as summer fruit, rice harvest line up</title>
-    <updated>2026-12-18T22:39:00+00:00</updated>
-    <author>
-      <name>Fiona Broom</name>
-    </author>
-    <content type="html"><![CDATA[<p>They are two simple ingredients but they come together to make one of the world's greatest desserts, mango sticky rice.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/mango-sticky-rice-season-fruits/107516180"/>
-    <summary>They are two simple ingredients but they come together to make one of the world's greatest desserts, mango sticky rice.</summary>
-    <category term="Fruit Growing"/>
-    <category term="Food and Drink"/>
-    <published>2026-12-18T22:39:00+00:00</published>
   </entry>
 </feed>

@@ -714,8 +714,6 @@ zhanglili456@yna.co.kr
 
 资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 快讯：韩联参称朝鲜向西部海域发射不明飞行器
 
 
@@ -735,8 +733,6 @@ zhanglili456@yna.co.kr
 左起依次是康锦实、任雄淳和洪翼杓。 韩联社
 
 lizhengyun@yna.co.kr
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 李在明再次要求国会提交外长等三名人选听证报告
 
@@ -784,8 +780,6 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 朝鲜时隔五年举行金正日去世15周年追悼大会
@@ -810,8 +804,6 @@ lizhengyun@yna.co.kr
 
 据朝鲜中央电视台12月17日报道，已故最高领导人金正日去世15周年中央追悼大会当天在锦绣山太阳宫广场举行。图为朝鲜居民鞠躬默哀。 韩联社/朝鲜央视报道画面截图（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 详讯：韩11月同比新增就业9.4万人 失业率2%
@@ -832,8 +824,6 @@ lizhengyun@yna.co.kr
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 股市开盘:KOSPI▼8.09
@@ -842,8 +832,6 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▲4.10
@@ -851,8 +839,6 @@ KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
 *2026-12-18 09:01｜中文新闻组*
 
 KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -880,8 +866,6 @@ KOSDAQ开盘报747.56点，较前一交易日上升4.10点。
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 韩贸易委建议对中国乙酸乙酯征最高16.22%临时反倾销税
@@ -900,8 +884,6 @@ lizhengyun@yna.co.kr
 
 韩拟对自华进口PVC悬浮树脂征收最高26%反倾销税
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 韩贸易委建议对中国乙酸乙酯征最高16.22%临时反倾销税
 
 
@@ -912,8 +894,6 @@ lizhengyun@yna.co.kr
 
 KOSPI收盘报5153.66点，较前一交易日上升113.97点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 股市收盘:KOSDAQ▲10.94
@@ -922,8 +902,6 @@ KOSPI收盘报5153.66点，较前一交易日上升113.97点。
 
 KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 15：30外汇汇率:1美元=1344.8韩元
@@ -931,8 +909,6 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 *2026-12-17 15:30｜中文新闻组*
 
 韩元对美元汇率报1344.8，较前一交易日上升5.2韩元。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 15：30外汇汇率:1美元=1344.8韩元
 
@@ -954,8 +930,6 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 股市开盘:KOSPI▲152.61
@@ -964,8 +938,6 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报5192.30点，较前一交易日上升152.61点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▲9.39
@@ -973,8 +945,6 @@ KOSPI开盘报5192.30点，较前一交易日上升152.61点。
 *2026-12-17 09:01｜中文新闻组*
 
 KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -1006,8 +976,6 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 股市收盘:KOSDAQ▼8.00
@@ -1016,8 +984,6 @@ zhanglili456@yna.co.kr
 
 KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 股市收盘:KOSPI▲29.65
@@ -1025,8 +991,6 @@ KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 *2026-12-16 15:31｜中文新闻组*
 
 KOSPI收盘报5039.69点，较前一交易日上升29.65点。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -1057,8 +1021,6 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 2026年12月14日韩国主要报纸头条新闻
 
 2026年12月11日韩国主要报纸头条新闻
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 2026年12月18日韩国主要报纸头条新闻
 
@@ -1114,8 +1076,6 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 2025年 韩国宪法裁判所（宪法法院）裁定罢免警察厅厅长赵志浩。赵志浩以参与内乱相关违宪行动遭弹劾，成为韩国宪政史上第一位被罢免的警察厅长。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 2026年12月17日韩联社要闻简报
@@ -1140,8 +1100,6 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 韩国友利银行和SC第一银行遭黑客攻击致信息外泄
@@ -1160,8 +1118,6 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 
 资料图片：友利银行（上）和渣打韩国第一银行标志 韩联社
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 韩今年高考6名智能设备作弊考生被禁考十年
@@ -1177,8 +1133,6 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111906440001300_P4.jpg&q=75" alt="资料图片：11月19日，在世宗市一高考考场，监考员收缴智能设备。本图片与新闻内容无关。 韩联社/联合采访团"></div>
 
 资料图片：11月19日，在世宗市一高考考场，监考员收缴智能设备。本图片与新闻内容无关。 韩联社/联合采访团
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -1201,8 +1155,6 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 韩宪院召开法官会议讨论最高法院长弹劾案审理
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -1233,8 +1185,6 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 2026年12月11日韩国主要报纸头条新闻
 
 2026年12月10日韩国主要报纸头条新闻
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 2026年12月17日韩国主要报纸头条新闻
 
@@ -1280,8 +1230,6 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 
 2020年 韩国水原地方法院刑庭对“华城连环杀人案”第8起案件进行重审，判决因该案蒙冤入狱20年的尹成汝无罪。华城连环杀人案的第8起案件发生于1988年9月16日，一名13岁女初中生在京畿道华城市台安邑遭奸杀。警方于次年抓获尹成汝，认定其为凶手，法院对其判处无期徒刑。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 2026年12月16日韩联社要闻简报
@@ -1305,8 +1253,6 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216003200881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -1336,8 +1282,6 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 韩政府计划到2040年淘汰燃煤发电 最多保留9台机组
@@ -1361,8 +1305,6 @@ zhanglili456@yna.co.kr
 资料图片：2025年12月31日停运的忠清南道泰安火电站1号机组（最靠右） 韩联社/韩国西部发电供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -1393,8 +1335,6 @@ zhanglili456@yna.co.kr
 2026年12月10日韩国主要报纸头条新闻
 
 2026年12月9日韩国主要报纸头条新闻
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 2026年12月16日韩国主要报纸头条新闻
 
@@ -1442,8 +1382,6 @@ zhanglili456@yna.co.kr
 
 2020年 韩国佛教庆典活动“燃灯会”（Lantern Lighting Festival in the Republic of Korea）被列入联合国教科文组织《人类非物质文化遗产代表作名录》。联合国教科文组织非物质文化遗产保护政府间委员会在线举行第15次会议，并通过了有关将“燃灯会”入遗的申请。委员会评价称，燃灯会文化传统代代相传并与时俱进，展现出以包容性超越国籍、种族、宗教、残疾界限的文化多元性，并在困难时期为团结社会、攻克难关发挥重要作用。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 尹锡悦涉嫌违法接受民调案下周终审宣判
@@ -1459,8 +1397,6 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F10%2F07%2F27%2FPCM20261007000127990_P4.jpg&q=75" alt="资料图片：尹锡悦（左二）和明泰均（右一） 韩联社"></div>
 
 资料图片：尹锡悦（左二）和明泰均（右一） 韩联社
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 
 ---
@@ -1490,8 +1426,6 @@ zhanglili456@yna.co.kr
 
 当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 旅德韩国青年勇救坠轨男子 获当地警方感谢信
@@ -1511,8 +1445,6 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215002900881_02_i_P4.jpg&q=75" alt="德国联邦警察局致函感谢崔龙贤。 崔龙贤社交平台截图（图片严禁转载复制）"></div>
 
 德国联邦警察局致函感谢崔龙贤。 崔龙贤社交平台截图（图片严禁转载复制）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
 
 旅德韩国青年勇救坠轨男子 获当地警方感谢信
 
@@ -1534,8 +1466,6 @@ zhanglili456@yna.co.kr
 
 资料图片：12月14日，韩国政企携手推出的全民人工智能（AI）服务平台——“大家的AI”上线庆祝活动在首尔广津区举行。 韩联社/联合采访团
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>
-
 
 ---
 ### 统计：韩国去年一人户家庭占比近四成创新高
@@ -1551,5 +1481,3 @@ zhanglili456@yna.co.kr
 按地区看，一人户家庭占比在首尔最高，为40.5%。其后依次为大田（40.3%）和江原道（40.1%）等。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215002000881_01_i_P4.jpg&q=75" alt="资料图片 韩联社/韩联社TV供图"></div><p align="center"><em>资料图片 韩联社/韩联社TV供图</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121903180088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美领导人会晤"></div><p align="center"><em>韩美领导人会晤</em></p>

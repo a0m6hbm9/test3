@@ -8,7 +8,7 @@ added by RTHK
 
 2026-12-19 HKT 12:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882144_1_20261219125904.jpg?w=800&ssl=1&quality=75" alt="特朗普與訪美的李在明談及韓朝對話和朝美對話。（路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882144_1_20261219125904.jpg&q=75" alt="特朗普與訪美的李在明談及韓朝對話和朝美對話。（路透社）"></div>
 
 特朗普與訪美的李在明談及韓朝對話和朝美對話。（路透社）
 
@@ -26,7 +26,7 @@ added by RTHK
 
 2026-12-19 HKT 12:27
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882143_1_20261219123225.jpg?w=800&ssl=1&quality=75" alt="陳健波表示，本地大學團隊一直有透過醫管局的數據實驗室，取得有用資料，用作醫療健康科研之用。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882143_1_20261219123225.jpg&q=75" alt="陳健波表示，本地大學團隊一直有透過醫管局的數據實驗室，取得有用資料，用作醫療健康科研之用。（港台圖片）"></div>
 
 陳健波表示，本地大學團隊一直有透過醫管局的數據實驗室，取得有用資料，用作醫療健康科研之用。（港台圖片）
 
@@ -44,7 +44,7 @@ added by RTHK
 
 2026-12-19 HKT 11:49
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882140_1_20261219120651.jpg?w=800&ssl=1&quality=75" alt="天文台提醒市民注意保暖，並關顧長者及慢性病患者。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882140_1_20261219120651.jpg&q=75" alt="天文台提醒市民注意保暖，並關顧長者及慢性病患者。（港台圖片）"></div>
 
 天文台提醒市民注意保暖，並關顧長者及慢性病患者。（港台圖片）
 
@@ -60,7 +60,7 @@ added by RTHK
 
 2026-12-19 HKT 11:37
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882139_1_20261219115924.jpg?w=800&ssl=1&quality=75" alt="屯門山景邨早上發生火警，100人疏散，無人受傷。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882139_1_20261219115924.jpg&q=75" alt="屯門山景邨早上發生火警，100人疏散，無人受傷。"></div>
 
 屯門山景邨早上發生火警，100人疏散，無人受傷。
 
@@ -76,7 +76,7 @@ added by RTHK
 
 2026-12-19 HKT 11:04
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882136_1_20261219111434.jpg?w=800&ssl=1&quality=75" alt="李家超將於明日至下星期二到北京述職。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882136_1_20261219111434.jpg&q=75" alt="李家超將於明日至下星期二到北京述職。（港台圖片）"></div>
 
 李家超將於明日至下星期二到北京述職。（港台圖片）
 
@@ -94,7 +94,7 @@ added by RTHK
 
 2026-12-19 HKT 10:59
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882135_1_20261219110621.jpg?w=800&ssl=1&quality=75" alt="港鐵今天起加強東鐵綫及港島綫班次。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882135_1_20261219110621.jpg&q=75" alt="港鐵今天起加強東鐵綫及港島綫班次。（港台圖片）"></div>
 
 港鐵今天起加強東鐵綫及港島綫班次。（港台圖片）
 
@@ -112,7 +112,7 @@ added by RTHK
 
 2026-12-19 HKT 10:49
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882134_1_20261219110703.jpg?w=800&ssl=1&quality=75" alt="院方確認事件中並無其他病人受影響，亦已即時督促前線醫護人員必須嚴格遵守派發配方奶的程序。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882134_1_20261219110703.jpg&q=75" alt="院方確認事件中並無其他病人受影響，亦已即時督促前線醫護人員必須嚴格遵守派發配方奶的程序。（港台圖片）"></div>
 
 院方確認事件中並無其他病人受影響，亦已即時督促前線醫護人員必須嚴格遵守派發配方奶的程序。（港台圖片）
 
@@ -130,7 +130,7 @@ Nvidia據報獲美國政府高層保證不涉國安才同意黃仁勳回巢
 
 2026-12-19 HKT 10:47
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882133_1_20261219113953.jpg?w=800&ssl=1&quality=75" alt="路透社取得一封信件，顯示Nvidia獲美國政府高層保證不涉國安才同意黃仁勳回巢出任行政總裁。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882133_1_20261219113953.jpg&q=75" alt="路透社取得一封信件，顯示Nvidia獲美國政府高層保證不涉國安才同意黃仁勳回巢出任行政總裁。（路透社資料圖片）"></div>
 
 路透社取得一封信件，顯示Nvidia獲美國政府高層保證不涉國安才同意黃仁勳回巢出任行政總裁。（路透社資料圖片）
 
@@ -148,7 +148,7 @@ added by RTHK
 
 2026-12-19 HKT 10:46
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882132_1_20261219111725.jpg?w=800&ssl=1&quality=75" alt="李慧琼說，某些政策推出前，議員沒有被政府「摸底」，例如較具爭議的公共醫療收費改革措施。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882132_1_20261219111725.jpg&q=75" alt="李慧琼說，某些政策推出前，議員沒有被政府「摸底」，例如較具爭議的公共醫療收費改革措施。（港台圖片）"></div>
 
 李慧琼說，某些政策推出前，議員沒有被政府「摸底」，例如較具爭議的公共醫療收費改革措施。（港台圖片）
 
@@ -166,7 +166,7 @@ eClass：昨早起分批恢復全港學校系統服務 今日仍持續進行
 
 2026-12-19 HKT 10:38
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882129_1_20261219105903.jpg?w=800&ssl=1&quality=75" alt="平台表示，自昨天早上9時起已開始陸續分批恢復全港學校eClass系統服務，相關工作今日仍持續進行。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882129_1_20261219105903.jpg&q=75" alt="平台表示，自昨天早上9時起已開始陸續分批恢復全港學校eClass系統服務，相關工作今日仍持續進行。（港台圖片）"></div>
 
 平台表示，自昨天早上9時起已開始陸續分批恢復全港學校eClass系統服務，相關工作今日仍持續進行。（港台圖片）
 
@@ -184,7 +184,7 @@ added by RTHK
 
 2026-12-19 HKT 10:36
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882128_1_20261219104956.jpg?w=800&ssl=1&quality=75" alt="政府建議修例，收緊狗隻管束措施及打擊殘酷對待動物，提高多項最高罰則。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882128_1_20261219104956.jpg&q=75" alt="政府建議修例，收緊狗隻管束措施及打擊殘酷對待動物，提高多項最高罰則。（港台圖片）"></div>
 
 政府建議修例，收緊狗隻管束措施及打擊殘酷對待動物，提高多項最高罰則。（港台圖片）
 
@@ -202,7 +202,7 @@ added by RTHK
 
 2026-12-19 HKT 10:23
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882127_1_20261219103203.jpg?w=800&ssl=1&quality=75" alt="陳美寶說，洪水橋現場已興建好低空經濟展示區，可謂「北都速度」的最佳示範。（運輸及物流局局長網誌）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882127_1_20261219103203.jpg&q=75" alt="陳美寶說，洪水橋現場已興建好低空經濟展示區，可謂「北都速度」的最佳示範。（運輸及物流局局長網誌）"></div>
 
 陳美寶說，洪水橋現場已興建好低空經濟展示區，可謂「北都速度」的最佳示範。（運輸及物流局局長網誌）
 
@@ -220,7 +220,7 @@ added by RTHK
 
 2026-12-19 HKT 10:04
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882125_1_20261219123806.jpg?w=800&ssl=1&quality=75" alt="艾森科特表示，以方計劃給哈馬斯4個月時間解除武裝，否則以軍將發起一場大規模軍事行動。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882125_1_20261219123806.jpg&q=75" alt="艾森科特表示，以方計劃給哈馬斯4個月時間解除武裝，否則以軍將發起一場大規模軍事行動。（路透社資料圖片）"></div>
 
 艾森科特表示，以方計劃給哈馬斯4個月時間解除武裝，否則以軍將發起一場大規模軍事行動。（路透社資料圖片）
 
@@ -238,7 +238,7 @@ added by RTHK
 
 2026-12-19 HKT 09:54
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882123_1_20261219114218.jpg?w=800&ssl=1&quality=75" alt="特朗普（右）表示，商務部長盧特尼克與財長貝森特已經會面，理順兩人之間就限制美國晶片商Nvidia，向中國出口高科技晶片而產生的分歧。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882123_1_20261219114218.jpg&q=75" alt="特朗普（右）表示，商務部長盧特尼克與財長貝森特已經會面，理順兩人之間就限制美國晶片商Nvidia，向中國出口高科技晶片而產生的分歧。（路透社資料圖片）"></div>
 
 特朗普（右）表示，商務部長盧特尼克與財長貝森特已經會面，理順兩人之間就限制美國晶片商Nvidia，向中國出口高科技晶片而產生的分歧。（路透社資料圖片）
 
@@ -270,7 +270,7 @@ added by RTHK
 
 2026-12-19 HKT 09:03
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882120_1_20261219095438.jpg?w=800&ssl=1&quality=75" alt="天文台預料冷鋒會在今日橫過沿岸地區，一道雲雨帶正覆蓋華南。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882120_1_20261219095438.jpg&q=75" alt="天文台預料冷鋒會在今日橫過沿岸地區，一道雲雨帶正覆蓋華南。（港台圖片）"></div>
 
 天文台預料冷鋒會在今日橫過沿岸地區，一道雲雨帶正覆蓋華南。（港台圖片）
 
@@ -288,7 +288,7 @@ added by RTHK
 
 2026-12-19 HKT 08:55
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882118_1_20261219091004.jpg?w=800&ssl=1&quality=75" alt="西貢東壩破邊洲段今年九月起，實施首階段預約制。（漁護署社交網頁圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882118_1_20261219091004.jpg&q=75" alt="西貢東壩破邊洲段今年九月起，實施首階段預約制。（漁護署社交網頁圖片）"></div>
 
 西貢東壩破邊洲段今年九月起，實施首階段預約制。（漁護署社交網頁圖片）
 
@@ -306,7 +306,7 @@ added by RTHK
 
 2026-12-19 HKT 07:24
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882115_1_20261219074044.jpg?w=800&ssl=1&quality=75" alt="莎拉被免去副總統職務。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882115_1_20261219074044.jpg&q=75" alt="莎拉被免去副總統職務。（路透社資料圖片）"></div>
 
 莎拉被免去副總統職務。（路透社資料圖片）
 
@@ -322,7 +322,7 @@ added by RTHK
 
 2026-12-19 HKT 06:58
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882114_1_20261219065537.jpg?w=800&ssl=1&quality=75" alt="港股ADR個別發展，滙控升逾0.2%，友邦跌逾0.5%。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882114_1_20261219065537.jpg&q=75" alt="港股ADR個別發展，滙控升逾0.2%，友邦跌逾0.5%。（港台圖片）"></div>
 
 港股ADR個別發展，滙控升逾0.2%，友邦跌逾0.5%。（港台圖片）
 
@@ -338,7 +338,7 @@ added by RTHK
 
 2026-12-19 HKT 06:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882113_1_20261219065724.jpg?w=800&ssl=1&quality=75" alt="國際米蘭球員慶祝入球。（路透社）"></div><p align="center"><em>國際米蘭球員慶祝入球。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882113_1_20261219065724.jpg&q=75" alt="國際米蘭球員慶祝入球。（路透社）"></div><p align="center"><em>國際米蘭球員慶祝入球。（路透社）</em></p>
 
 意大利甲組聯賽，國際米蘭作客5:1大勝萊切。客軍在15分鐘憑艾斯保薛圖，打破缺口。隊友巴列拿接力，先後在17分鐘及上半場尾段有進帳，協助國際米蘭帶住三球優勢返入更衣室。 主隊在55分鐘憑威廉基布斯追回一球，但9分鐘之後，馬古斯杜林接應艾斯保薛圖，右腳射成4:1。安治邦尼在83分埋齋，為國際米蘭鎖定5:1勝局。 德國甲組聯賽，拜仁慕尼黑兩球淨勝雲達不來梅。上半場13分鐘，路易斯迪亞斯右腳射入，為主隊先拔頭籌。到66分鐘， 烏柏美卡奴接應隊友傳送後，頭槌建功，拜仁最終贏2:0。 編輯：羅宇光
 
@@ -352,7 +352,7 @@ added by RTHK
 
 2026-12-19 HKT 06:51
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882112_1_20261219062255.jpg?w=800&ssl=1&quality=75" alt="日本央行一如市場預期加息，日圓兌美元一度上升，但隨後回落。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882112_1_20261219062255.jpg&q=75" alt="日本央行一如市場預期加息，日圓兌美元一度上升，但隨後回落。（港台圖片）"></div>
 
 日本央行一如市場預期加息，日圓兌美元一度上升，但隨後回落。（港台圖片）
 
@@ -370,7 +370,7 @@ added by RTHK
 
 2026-12-19 HKT 06:16
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882111_1_20261219061003.jpg?w=800&ssl=1&quality=75" alt="美股連升3交易日，道指升600點，納指升逾1.9%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882111_1_20261219061003.jpg&q=75" alt="美股連升3交易日，道指升600點，納指升逾1.9%。（法新社資料圖片）"></div>
 
 美股連升3交易日，道指升600點，納指升逾1.9%。（法新社資料圖片）
 
@@ -388,7 +388,7 @@ added by RTHK
 
 2026-12-19 HKT 06:15
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882110_1_20261219055520.jpg?w=800&ssl=1&quality=75" alt="中國駐法國使領館發布領事提醒。（中國駐法國大使館網頁）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882110_1_20261219055520.jpg&q=75" alt="中國駐法國使領館發布領事提醒。（中國駐法國大使館網頁）"></div>
 
 中國駐法國使領館發布領事提醒。（中國駐法國大使館網頁）
 
@@ -406,7 +406,7 @@ added by RTHK
 
 2026-12-19 HKT 05:54
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882109_1_20261219055022.jpg?w=800&ssl=1&quality=75" alt="美元及美國國債收益率上升，現貨金下跌逾1%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882109_1_20261219055022.jpg&q=75" alt="美元及美國國債收益率上升，現貨金下跌逾1%。（法新社資料圖片）"></div>
 
 美元及美國國債收益率上升，現貨金下跌逾1%。（法新社資料圖片）
 
@@ -422,7 +422,7 @@ added by RTHK
 
 2026-12-19 HKT 05:46
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882108_1_20261219054203.jpg?w=800&ssl=1&quality=75" alt="布蘭特期油全星期升逾6%，紐約期油升逾5%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882108_1_20261219054203.jpg&q=75" alt="布蘭特期油全星期升逾6%，紐約期油升逾5%。（法新社資料圖片）"></div>
 
 布蘭特期油全星期升逾6%，紐約期油升逾5%。（法新社資料圖片）
 
@@ -440,7 +440,7 @@ added by RTHK
 
 2026-12-19 HKT 05:45
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882107_1_20261219053444.jpg?w=800&ssl=1&quality=75" alt="德國DAX指數收報25464點，升289點，升幅1.15%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882107_1_20261219053444.jpg&q=75" alt="德國DAX指數收報25464點，升289點，升幅1.15%。（法新社資料圖片）"></div>
 
 德國DAX指數收報25464點，升289點，升幅1.15%。（法新社資料圖片）
 
@@ -458,7 +458,7 @@ added by RTHK
 
 2026-12-19 HKT 05:33
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882105_1_20261219055225.jpg?w=800&ssl=1&quality=75" alt="梁傑財的喪禮當地星期五舉行。（路透社）"></div><p align="center"><em>梁傑財的喪禮當地星期五舉行。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882105_1_20261219055225.jpg&q=75" alt="梁傑財的喪禮當地星期五舉行。（路透社）"></div><p align="center"><em>梁傑財的喪禮當地星期五舉行。（路透社）</em></p>
 
 在美國紐約地鐵遇襲重傷不治的華裔移民廚師梁傑財，當地星期五在布魯克林一間殯儀館舉殯，家人專程由內地赴美送別，大批市民及政界人士到場悼念，警察在現場維持秩序。 出席儀式的紐約市長馬姆達尼形容，梁傑財對紐約的付出換來殘酷對待，令人感到無比心碎，不少亞裔鄰居亦因為事件感到恐懼，他對此感到非常難過；州長霍楚爾就強調，努力工作及守法的人理應得到安全保障。 在公眾瞻仰和發言活動結束後，梁傑財的家屬舉行私人告別儀式，並進行封棺，靈柩移送到史丹頓島安葬。 編輯︰張萬燕
 
@@ -472,7 +472,7 @@ added by RTHK
 
 2026-12-19 HKT 04:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882104_1_20261219014114.jpg?w=800&ssl=1&quality=70" alt="居民修復因爆炸受損的房屋。（路透社）"></div><p align="center"><em>居民修復因爆炸受損的房屋。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882104_1_20261219014114.jpg&q=75" alt="居民修復因爆炸受損的房屋。（路透社）"></div><p align="center"><em>居民修復因爆炸受損的房屋。（路透社）</em></p>
 
 塞爾維亞內務部表示，首都貝爾格萊德附近巴里奇地區炸藥廠爆炸事故，增至最少16人死亡，遇難者包括一名消防救援人員和15名民眾。 位於貝爾格萊德西南郊巴里奇地區的炸藥廠，上星期六凌晨發生爆炸，現場明火在剛過去的星期三才撲滅。當局說，爆炸造成超過1700人受傷，周邊居民被迫疏散，累計投入979名人員參與救援。 有關部門正協調事故善後工作，包括評估受損建築安全狀況、安置受災居民及保障疏散居民安全回家等。歐盟委員會主席馮德萊恩日前到訪塞爾維亞，宣布歐盟將調動6000萬歐元資金，幫助塞爾維亞展開災後恢復工作。 編輯︰張萬燕
 
@@ -716,7 +716,7 @@ added by RTHK
 
 2026-12-18 HKT 21:38
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882088_1_20261219094431.jpg?w=800&ssl=1&quality=75" alt="李強主持召開國務院常務會議。會議指出，要加強國家重大戰略任務及基本民生財力保障，健全政府債務管理機制。（新華社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882088_1_20261219094431.jpg&q=75" alt="李強主持召開國務院常務會議。會議指出，要加強國家重大戰略任務及基本民生財力保障，健全政府債務管理機制。（新華社資料圖片）"></div>
 
 李強主持召開國務院常務會議。會議指出，要加強國家重大戰略任務及基本民生財力保障，健全政府債務管理機制。（新華社資料圖片）
 

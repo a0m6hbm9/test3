@@ -1,3 +1,33 @@
+### Space sector disappointed by failure to launch Australian astronaut
+
+*2026-12-19 07:25｜Matthew Ward Agius*
+
+The federal government and European Space Agency were unable to agree on costs, with the proposal understood to carry a $100 million price tag.
+
+標籤：Space Exploration、Aerospace Industry、Space、Federal Government、Industry
+
+
+---
+### Police extradite alleged Top End gun trafficker
+
+*2026-12-19 06:37｜Courtney Barrett Peters*
+
+The 43-year-old man arrived on a flight from Perth to Darwin on Saturday afternoon, where he was frogmarched off the plane.
+
+標籤：Police
+
+
+---
+### Police issue Christmas road safety message after fatal crashes
+
+*2026-12-19 06:10*
+
+Authorities are urging drivers to take care on the state's roads during the festive season after two fatalities on Friday.
+
+標籤：Road Accidents and Incidents
+
+
+---
 ### Giddey breaks Aussie NBA record as Bulls tame Wemby's Spurs
 
 *2026-12-19 05:36*
@@ -48,7 +78,7 @@ Under an increasingly repressive Taliban regime, women are finding creative ways
 
 
 ---
-### NT books win some of 2026's major literary awards
+### Powerful stories from the NT among major literary award winners for 2026
 
 *2026-12-19 04:00｜Kylie Stevenson*
 
@@ -90,7 +120,7 @@ Three people die in two crashes in the Hunter and Southern Tablelands regions as
 ---
 ### End of an era as David Jones stores begin to close
 
-*2026-12-19 02:41｜Andrea Mayes and Madeleine Rojahn*
+*2026-12-19 02:41｜Blake Kagi, Andrea Mayes, and Madeleine Rojahn*
 
 David Jones begins to close its stores around Australia in the lead-up to Christmas, as bargain hunters snap up remaining stock at its Garden City and Woden stores.
 
@@ -188,11 +218,11 @@ Northern Territory police wanted the driver of a truck that struck and killed a 
 
 
 ---
-### Live: Starc falls shortly after tea with Aussies teetering after Head's ton
+### Live: Kiwi openers looking to survive after Inglis's agonising 99
 
 *2026-12-19 00:07｜Chris De Silva, Dean Bilton, and Henry Hanson*
 
-Travis Head receives a hometown ovation after another Adelaide Oval masterclass, but New Zealand appears headed to a first-innings lead in the second Test. Follow live.
+Josh Inglis falls agonisingly short of a third Test century, with Australia all out and New Zealand taking a 21 lead into the second innings in Adelaide. Follow live.
 
 標籤：Cricket、Sport
 
@@ -215,33 +245,3 @@ A disabled WA man's care provider says his case highlights a lack of support wit
 A young rider is dead and his 15-year-old female pillion passenger is in hospital after a motorcycle collided with a bus north of Hobart.
 
 標籤：Road Accidents and Incidents
-
-
----
-### What a drought-prone US state wants Australians to know about data centres
-
-*2026-12-18 23:31｜Grace Nakamura*
-
-The deep south in the United States and rural Queensland have a lot in common, including becoming sought-after destinations for data centre developers.
-
-標籤：Data Centres、Agriculture、Regional Development and Planning
-
-
----
-### Distance stars cap breakout seasons with Aus Athletics awards
-
-*2026-12-18 23:09*
-
-Rose Davies and Cameron Myers add major Australian Athletics awards to cap off their outstanding 2026 seasons.
-
-標籤：Athletics、Sport
-
-
----
-### It's mango sticky rice time as summer fruit, rice harvest line up
-
-*2026-12-18 22:39｜Fiona Broom*
-
-They are two simple ingredients but they come together to make one of the world's greatest desserts, mango sticky rice.
-
-標籤：Fruit Growing、Food and Drink

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T05:57:02+00:00</updated>
+  <updated>2026-12-19T07:27:23+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -19,6 +19,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.</summary>
     <published>2026-12-19T03:02:12+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'</title>
+    <updated>2026-12-19T04:28:08+00:00</updated>
+    <content type="html"><![CDATA[<p>The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.</summary>
+    <published>2026-12-19T04:28:08+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss]]></id>
@@ -41,16 +51,6 @@
     <published>2026-12-19T00:16:22+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'</title>
-    <updated>2026-12-19T04:28:08+00:00</updated>
-    <content type="html"><![CDATA[<p>The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.</summary>
-    <published>2026-12-19T04:28:08+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Married at First Sight UK cast members urge Ofcom to investigate show</title>
     <updated>2026-12-19T00:27:37+00:00</updated>
@@ -69,6 +69,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.</summary>
     <published>2026-12-18T16:36:56+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Churchill's last surviving female spy tells how she smuggled secrets past the Nazis</title>
+    <updated>2026-12-19T05:57:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.</summary>
+    <published>2026-12-19T05:57:02+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss]]></id>
@@ -121,14 +131,14 @@
     <published>2026-12-19T00:33:50+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Churchill's last surviving female spy tells how she smuggled secrets past the Nazis</title>
-    <updated>2026-12-19T05:57:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
+    <id><![CDATA[https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss]]></id>
+    <title>The best albums and songs of 2026</title>
+    <updated>2026-12-19T00:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.</summary>
-    <published>2026-12-19T05:57:02+00:00</published>
+    <link href="https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.</summary>
+    <published>2026-12-19T00:00:00+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss]]></id>
@@ -139,16 +149,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The government's House of Lords plan and the Royals feature prominently in Saturday's papers.</summary>
     <published>2026-12-19T05:20:25+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss]]></id>
-    <title>The best albums and songs of 2026</title>
-    <updated>2026-12-19T00:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.</summary>
-    <published>2026-12-19T00:00:00+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss]]></id>
@@ -201,14 +201,14 @@
     <published>2026-12-18T12:28:24+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Government publishes data on foreign national convictions after legal challenge</title>
-    <updated>2026-12-18T19:55:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>US says thousands of Somali refugees could be deported</title>
+    <updated>2026-12-19T07:27:23+00:00</updated>
+    <content type="html"><![CDATA[<p>The State Department claims Somali refugees present a "persistent terrorist threat" to the US.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.</summary>
-    <published>2026-12-18T19:55:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The State Department claims Somali refugees present a "persistent terrorist threat" to the US.</summary>
+    <published>2026-12-19T07:27:23+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cm702pred2k3o?at_medium=RSS&at_campaign=rss]]></id>
@@ -231,6 +231,16 @@
     <published>2026-12-19T03:10:23+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Government publishes data on foreign national convictions after legal challenge</title>
+    <updated>2026-12-18T19:55:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.</summary>
+    <published>2026-12-18T19:55:04+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss]]></id>
     <title>I make unsettling, spiky outfits out of the tools I used as a child labourer</title>
     <updated>2026-12-19T01:13:58+00:00</updated>
@@ -239,16 +249,6 @@
     <link href="https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.</summary>
     <published>2026-12-19T01:13:58+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>US fans enjoy 'Dunesday' as blockbuster films released on same day</title>
-    <updated>2026-12-18T14:21:37+00:00</updated>
-    <content type="html"><![CDATA[<p>The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.</summary>
-    <published>2026-12-18T14:21:37+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&at_campaign=rss]]></id>
@@ -311,16 +311,6 @@
     <published>2026-12-18T23:07:20+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Nyoni - the teenage midfielder who saved Liverpool a fortune</title>
-    <updated>2026-12-18T17:19:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the "perfect goal" and working under Andoni Iraola.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the "perfect goal" and working under Andoni Iraola.</summary>
-    <published>2026-12-18T17:19:03+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Van Gerwen through and Coates beats Wright</title>
     <updated>2026-12-18T21:14:45+00:00</updated>
@@ -329,6 +319,16 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.</summary>
     <published>2026-12-18T21:14:45+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Frank 'irritated and angry' as Palace face 14 matches in 45 days</title>
+    <updated>2026-12-18T16:30:08+00:00</updated>
+    <content type="html"><![CDATA[<p>Thomas Frank says he is "irritated and angry" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Thomas Frank says he is "irritated and angry" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.</summary>
+    <published>2026-12-18T16:30:08+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss]]></id>

@@ -2,7 +2,7 @@
 
 *2026-12-19 13:10｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/b81f2b0662422e08bd88a0027277ee526b26119c4d55e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb81f2b0662422e08bd88a0027277ee526b26119c4d55e&q=75"></div>
 
 （吉隆坡19日马新社讯）副首相兼巫统主席拿督斯里阿末扎希强调，巫统将继续留在团结政府，直至本届国会任期届满，并形容通过“戳破屋顶”（tebuk atap）手段组建新政府的说法毫无根据。
 
@@ -26,7 +26,7 @@
 
 他说，最高理事会于12月15日举行的常月会议，主要讨论迎接来届全国大选的备战工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9688f6f5a1986657719330da5213c93a6836842e1170b-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F999b5c42684a2f64476e59e7636ca61a6b26001034094-medium&q=75"></div>
 
 標籤：巫统从未讨论“戳破屋顶”行动·扎希：留在团结政府至国会解散、news malaysia
 
@@ -36,7 +36,7 @@
 
 *2026-12-19 09:08｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/ff61296755cbf8be02dbd213411915c66b24eab752093?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fff61296755cbf8be02dbd213411915c66b24eab752093&q=75"></div>
 
 （吉隆坡18日马新社讯）首相拿督斯里安华指出，调查发现乌克兰是近期针对马来西亚发动网络攻击的据点所在国家之一，但由于攻击据点不断转移，以至于当局难以追查攻击的真正源头。
 
@@ -68,7 +68,7 @@
 
 *2026-12-19 09:07｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/88d23435de37a1194761090fb50d4a2f6b24dc930b7c9?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F88d23435de37a1194761090fb50d4a2f6b24dc930b7c9&q=75"></div>
 
 （吉隆坡18日马新社讯）财政部副部长刘镇东说，政府优先关注数码支付生态系统中的网络安全问题，无意干预数码支付服务供应商的商业决策。
 
@@ -104,7 +104,7 @@ TNG数码今日重申，将维持原有决定，从2027年1月1日起，对TNG�
 
 *2026-12-18 13:17｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/edf47e6bc9a2d697e0e885e09d60cf1167e0cdf1c5c00?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fedf47e6bc9a2d697e0e885e09d60cf1167e0cdf1c5c00&q=75"></div>
 
 （吉隆坡18日马新社讯）人力资源部长拿督斯里拉马南宣布，自2027年1月2日起，5个类别获得豁免义务向社险机构呈报职位空缺。
 
@@ -132,13 +132,61 @@ TNG数码今日重申，将维持原有决定，从2027年1月1日起，对TNG�
 
 
 ---
+### 14食材列圣诞节统制品·627场昌明促销减轻负担
+
+*2026-12-19 15:17｜BERNAMA*
+
+14食材列圣诞节统制品·627场昌明促销
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F571326f06d16b1f139fd39463695bc89677209380e27c&q=75"></div>
+
+（吧巴19日马新社讯）配合即临的圣诞节，国内贸易及生活成本部将14种食材列为佳节统制品，从12月23日至27日生效，为期5天。
+
+内贸部长拿督阿米占指出，5天期限涵盖圣诞节前两天、节日当天，以及节日后两天。
+
+被列为圣诞节统制品包括大红葱、大黄葱、红辣椒、进口带骨羊肉、青灯笼椒、中国胡萝卜及马铃薯，以及番茄。
+
+其他统制品包括供西马及砂拉越使用的印尼和中国进口圆白菜（不包括北京包菜）、砂拉越活老母鸡，以及在沙巴和砂拉越农场管制的生猪。
+
+另外3种商品仅涉及沙巴、砂拉越及纳闽，即鸡翅、猪上肉和五花肉。
+
+他今日出席大马公司委员会嘉年华后，向记者这么说。
+
+阿米占提到，在统制品实施期间，批发商及零售商不得以高于所规定的顶价售卖有关商品。
+
+“价格可以低，但不得高于今天公布的顶价，可浏览内贸部官网查询。”
+
+他说，根据去年与今年圣诞节统制品价格的对比分析，大部分统制品价格稳定，其中砂拉越有8种商品价格下跌，西马、沙巴及纳闽则各有6种商品价格下跌。
+
+在沙巴，价格下跌的商品包括鸡翅、胡萝卜、青灯笼椒、马铃薯、大红葱及大黄葱；番茄和红辣椒价格则保持不变。
+
+阿米占说，在制定统制品名单、顶价及生效期限，考量数项因素，包括供需情况、当前成本、天气及工资水平。
+
+他说，所有统制品必须使用粉红色价格标签，以方便消费者辨识受价格管制的商品。
+
+内贸部执法人员将在有关期间驻守公共巴刹、农民市集及购物中心等策略地点，确保商家遵守2011年价格管制及反暴利法令。
+
+此外，阿米占说，配合圣诞节推出的昌明慈悯促销活动从12月15日至24日，在全国展开627场，其中202场在沙巴举行。
+
+内贸部也与国油汽车维修与保养中心合作，推出昌明汽车保养服务计划，在12月11日至24日期间，民众可享有约60至70令吉的车辆保养服务折扣。
+
+这项开放给所有公民参与的计划，涉及全国124家PETRONAS AutoExpert服务中心，其中5家位于沙巴。
+
+他说，这3项措施，体现政府在圣诞节来临之际，为减轻人民的生活成本负担所作出的努力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F999b5c42684a2f64476e59e7636ca61a6b26001034094-medium&q=75"></div>
+
+標籤：14食材列圣诞节统制品·627场昌明促销减轻负担、news malaysia
+
+
+---
 ### 工程部病态工程降至2.97%· 81%归咎承包商管理弱点
 
 *2026-12-19 12:35｜BERNAMA*
 
 工程部病态工程降至2.97%· 81%归咎承包商管理弱点
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/5333a6c2fd0515ab6ec15e67c8f883ca6b2608329ae08?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5333a6c2fd0515ab6ec15e67c8f883ca6b2608329ae08&q=75"></div>
 
 （吉隆坡19日马新社讯）工程部副部长拿督斯里阿末马斯兰指出，该部成功将“病态工程”比率降低至2.97%，即目前880项施工中的工程，只有26项属于病态工程，低于此前的4.2%。
 
@@ -158,13 +206,13 @@ TNG数码今日重申，将维持原有决定，从2027年1月1日起，对TNG�
 
 RelatedNews Recommended
 
+14食材列圣诞节统制品·627场昌明促销减轻负担
+
 巫统从未讨论“戳破屋顶”行动·扎希：留在团结政府至国会解散
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F999b5c42684a2f64476e59e7636ca61a6b26001034094-medium&q=75"></div>
+
 网民称演唱会后确诊流感及新冠 卫生部：两种病毒全年社区传播
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9688f6f5a1986657719330da5213c93a6836842e1170b-medium&q=75"></div>
-
-大马AI准备度排名跃升12位· 数码部：须发展本土AI能力
 
 標籤：工程部病态工程降至2.97%· 81%归咎承包商管理弱点、news malaysia
 
@@ -174,7 +222,7 @@ RelatedNews Recommended
 
 *2026-12-19 11:55｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/999b5c42684a2f64476e59e7636ca61a6b26001034094?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F999b5c42684a2f64476e59e7636ca61a6b26001034094&q=75"></div>
 
 （布城19日马新社讯）卫生部强调，一些声称在出席12月12及13日举行的演唱会后确诊甲型流感或新冠病毒的人士，未必是在活动期间受到感染。
 
@@ -198,8 +246,6 @@ RelatedNews Recommended
 
 卫生部将继续通过现有监测系统监督呼吸道感染情况，并根据当前风险评估，采取适当的公共卫生措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9688f6f5a1986657719330da5213c93a6836842e1170b-medium&q=75"></div>
-
 標籤：网民称演唱会后确诊流感及新冠 卫生部：两种病毒全年社区传播、news malaysia
 
 
@@ -210,7 +256,7 @@ RelatedNews Recommended
 
 大马AI准备度排名跃升12位· 数码部：
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9688f6f5a1986657719330da5213c93a6836842e1170b?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9688f6f5a1986657719330da5213c93a6836842e1170b&q=75"></div>
 
 （布城19日马新社讯）在英国研究机构牛津洞察发布的《2026年政府人工智能（AI）准备度指数》中，马来西亚排名跃升12位，在196个国家中排名第26位，2025年排名为第38位。
 
@@ -252,7 +298,7 @@ RelatedNews Recommended
 
 通讯部：MySiren料明年中全面接入地方
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7&q=75"></div>
 
 （吉隆坡18日马新社讯）通讯部副秘书长（电讯基础设施）马诺维拉巴特兰预计，国家早期预警系统（MySiren）有望于明年中实现100%全国地方政府接入，向公众发送紧急警报。
 
@@ -282,7 +328,7 @@ MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发�
 
 巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192&q=75"></div>
 
 （吉隆坡18日马新社讯）巫统强调，该党早前召开的最高理事会议，从未讨论任何被指策动政变的“掀屋顶”行动，或撤换国家最高领导层。
 
@@ -296,11 +342,11 @@ MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发�
 
 RelatedNews Recommended
 
+14食材列圣诞节统制品·627场昌明促销减轻负担
+
 巫统从未讨论“戳破屋顶”行动·扎希：留在团结政府至国会解散
 
 工程部病态工程降至2.97%· 81%归咎承包商管理弱点
-
-网民称演唱会后确诊流感及新冠 卫生部：两种病毒全年社区传播
 
 標籤：巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战、news malaysia
 
@@ -312,7 +358,7 @@ RelatedNews Recommended
 
 MyNIISe二维码通关明年起扩至4海路关卡
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/a0792905adcbcf73246a8c2295ca06c06ae09b684498d?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa0792905adcbcf73246a8c2295ca06c06ae09b684498d&q=75"></div>
 
 （布城18日马新社讯）自明年1月1日起，国家移民整合系统（MyNIISe）二维码（QR）通关设施将扩展至我国4个主要海路关卡。
 
@@ -340,7 +386,7 @@ MyNIISe二维码通关明年起扩至4海路关卡
 
 圣诞元旦假期大道车流料增11% · PLUS吁
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/eec3a921db222c2ba051e72810c0b30368429f1b55024?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Feec3a921db222c2ba051e72810c0b30368429f1b55024&q=75"></div>
 
 （吉隆坡18日马新社讯）圣诞节及2027年元旦假期即将来临，南北大道公司（PLUS）预计，大道在高峰日的车流量将增至每天多达210万辆次。
 
@@ -409,46 +455,6 @@ PLUS说，这比平时每天190万辆次的车流量增加约11%，至于东海�
 上述两大全国性网络为公众和企业提供5G连接服务，而专属频谱的私人5G网络则为工业领域提供定制化解决方案，根据各行业的营运需求，满足对网络性能、安全性和监管能力的特定要求。
 
 標籤：网络营运商与企业受促加强合作 · MCMC：加快工业领域采用5G、news malaysia
-
-
----
-### 黄金投资案：查涉案“拿督”勋衔真伪 · 分阶传召更多网红助查
-
-*2026-12-18 16:15｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F581706a2ec07914e0a7af19cfc7586fa6b24eb89c1405&q=75"></div>
-
-（吉隆坡18日马新社讯）警方正调查连锁金店“斯里士曼丹”（Sri Semantan）涉嫌非法黄金投资案中，数名被指拥有“拿督”勋衔的涉案人士，并将分阶段传召另外数名网红协助调查。
-
-武吉阿曼警察总长秘书处反洗黑钱罪案调查组（AMLA）主任拿督法兹利山指出，警方正在核查他们的“拿督”勋衔真伪。
-
-“这几人被称为拿督，但‘拿督’勋衔是否属实，我们有必要先展开调查和查证，不排除他们以勋衔为幌子欺骗受害者。”
-
-他今日在吉隆坡敦拉萨路反洗黑钱办公室召开记者会时，这么说。
-
-关于网红被指涉案一事，法兹利山证实，继早前逮捕一名网红后，警方也已锁定另外数人，并将分阶段传召他们助查。
-
-他说，自本月10日以来被捕的27人当中，已有13人获准延扣，其余人士的延扣申请正在处理中，其中该名网红已于今日获准延扣。
-
-法兹利山指出，警方也已鉴定并传召涉案公司的数名领导层和高层管理人员，包括目前身在国外的人士，要求他们现身助查。
-
-“我们至今已收到他们的正面回应，进一步进展将适时公布。”
-
-他透露，警方已冻结涉案人士位于巴生谷以外的3块土地和一栋独立式洋房，总值估计达65万令吉。
-
-他说，若证实嫌犯在海外拥有的资产源自非法活动所得，警方也将毫不犹豫地援引反洗黑钱法令的域外管辖条文，采取冻结资产的行动。
-
-谈及行动最新起获的物品，法兹利山说，警方于本月16日下午2时30分，在首都一个场所展开进一步搜查，发现32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。
-
-“警方也起获168枚银戒指、5条金黄色手链、5枚戒指、2个吊坠和2只相信是黄金制成的金黄色耳环，还有数份该公司相关文件，以协助调查。”
-
-他说，根据武吉阿曼商业罪案调查部提供的资料，截至昨日，警方共接获135宗有关上述投资计划的投报。
-
-法兹利山也驳斥社媒流传警方拒绝受理受害者投报的说法，并强调任何人都有权按照程序规定，到任何一间警局报案。
-
-他也呼吁其他受害者挺身报案，以便警方展开全面调查，并说明此案涉及两项独立调查，即由商业罪案调查部负责调查诈骗罪行，以及由反洗黑钱办公室负责调查洗黑钱罪行，之后再将案件提交律政署。
-
-標籤：黄金投资案：查涉案“拿督”勋衔真伪 · 分阶传召更多网红助查、news malaysia
 
 
 ---
@@ -560,11 +566,11 @@ PLUS说，这比平时每天190万辆次的车流量增加约11%，至于东海�
 
 RelatedNews Recommended
 
+14食材列圣诞节统制品·627场昌明促销减轻负担
+
 巫统从未讨论“戳破屋顶”行动·扎希：留在团结政府至国会解散
 
 工程部病态工程降至2.97%· 81%归咎承包商管理弱点
-
-网民称演唱会后确诊流感及新冠 卫生部：两种病毒全年社区传播
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -976,11 +982,11 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 RelatedNews Recommended
 
+14食材列圣诞节统制品·627场昌明促销减轻负担
+
 巫统从未讨论“戳破屋顶”行动·扎希：留在团结政府至国会解散
 
 工程部病态工程降至2.97%· 81%归咎承包商管理弱点
-
-网民称演唱会后确诊流感及新冠 卫生部：两种病毒全年社区传播
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1162,11 +1168,11 @@ Multiverse Computing
 
 RelatedNews Recommended
 
+14食材列圣诞节统制品·627场昌明促销减轻负担
+
 巫统从未讨论“戳破屋顶”行动·扎希：留在团结政府至国会解散
 
 工程部病态工程降至2.97%· 81%归咎承包商管理弱点
-
-网民称演唱会后确诊流感及新冠 卫生部：两种病毒全年社区传播
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 

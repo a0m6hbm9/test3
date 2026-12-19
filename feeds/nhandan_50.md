@@ -10,7 +10,7 @@
 
 在占地近1.9万公顷的岘港市大象物种及栖息地保护区内，想要目击野象并非易事。岘港市防护林与特用林管理委员会下属桂林森林保护站负责人黎文严透露，追踪象群的行踪，通常要从泥地上的脚印、被折断的树枝以及林间新出现的小径等线索入手。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKiZfzpI1QjvdF1k_LCrxf4eFkEXI55KwZ4rnV8w5iI0pAU_Z6pCmI-kTXsuZ4U2wydKQYkNdJwCIHZPNwPkNB-IQSyYoGsbf4jVpkW6ql5xNKHdD_jZ9aUICkQCecHpKU/mot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg.avif?w=800&ssl=1&quality=55" alt="通过红外相机发现的大象。（图片来源：《青年报》）"></div><p align="center"><em>通过红外相机发现的大象。（图片来源：《青年报》）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKiZfzpI1QjvdF1k_LCrxf4eFkEXI55KwZ4rnV8w5iI0pAU_Z6pCmI-kTXsuZ4U2wydKQYkNdJwCIHZPNwPkNB-IQSyYoGsbf4jVpkW6ql5xNKHdD_jZ9aUICkQCecHpKU%2Fmot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg.avif&q=50" alt="通过红外相机发现的大象。（图片来源：《青年报》）"></div><p align="center"><em>通过红外相机发现的大象。（图片来源：《青年报》）</em></p>
 
 在一次巡护中，护林力量发现了疑似幼象留下的小脚印。意识到这可能是反映象群繁衍状况的重要迹象，该单位建议在合适点位增设红外相机进行监测。幼象的出现表明该象群在自然环境中仍具备繁殖能力，这对岘港市维持野生象种群的努力而言是一个积极信号。
 
@@ -28,25 +28,25 @@
 
 1946年12月19日是越南历史上的重要里程碑，标志着越南人民抗击法国殖民侵略、捍卫民族独立的长期抗战开始。响应胡志明主席发出的《全民抗战号召书》，全国军民团结一心，以“决死为祖国决生”的坚定信念，毅然投身抗战。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJI62iUaGkcuvw0GDnIkkp813GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT/vnanet-01-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75" alt="1946年12月19日晚，胡志明主席代表党中央和政府向全国同胞发出抗战号召。图为胡志明主席号召全国同胞奋起抗击法国侵略者。（资料图片：越通社）"></div><p align="center"><em>1946年12月19日晚，胡志明主席代表党中央和政府向全国同胞发出抗战号召。图为胡志明主席号召全国同胞奋起抗击法国侵略者。（资料图片：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBJI62iUaGkcuvw0GDnIkkp813GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-01-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="1946年12月19日晚，胡志明主席代表党中央和政府向全国同胞发出抗战号召。图为胡志明主席号召全国同胞奋起抗击法国侵略者。（资料图片：越通社）"></div><p align="center"><em>1946年12月19日晚，胡志明主席代表党中央和政府向全国同胞发出抗战号召。图为胡志明主席号召全国同胞奋起抗击法国侵略者。（资料图片：越通社）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLYGvTa9YUaTSTVm9XZkiWd13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT/vnanet-02-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75" alt="1950年秋冬边界战役的胜利，使越南抗法战争迎来重大转折。图为1950年9月16日清晨，胡志明主席来到报东 (Báo Đông) 山上的观察点，密切关注东溪敌军据点的战况。当天，边界战役正式打响。（资料图片：越通社）"></div><p align="center"><em>1950年秋冬边界战役的胜利，使越南抗法战争迎来重大转折。图为1950年9月16日清晨，胡志明主席来到报东 (Báo Đông) 山上的观察点，密切关注东溪敌军据点的战况。当天，边界战役正式打响。（资料图片：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLYGvTa9YUaTSTVm9XZkiWd13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-02-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="1950年秋冬边界战役的胜利，使越南抗法战争迎来重大转折。图为1950年9月16日清晨，胡志明主席来到报东 (Báo Đông) 山上的观察点，密切关注东溪敌军据点的战况。当天，边界战役正式打响。（资料图片：越通社）"></div><p align="center"><em>1950年秋冬边界战役的胜利，使越南抗法战争迎来重大转折。图为1950年9月16日清晨，胡志明主席来到报东 (Báo Đông) 山上的观察点，密切关注东溪敌军据点的战况。当天，边界战役正式打响。（资料图片：越通社）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKBUOri-BywRYhR3bCfAi3s13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT/vnanet-03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75" alt="1954年5月7日下午，越南人民军“决战决胜”旗帜在法国军队指挥官德卡斯特里（De Castries）将军的指挥部地堡顶上高高飘扬，标志着奠边府战役取得全面胜利。奠边府大捷以“煊赫五洲，震动地球”的辉煌战绩，成为越南民族抗击外来侵略历史上的光辉篇章和伟大壮举，也是世界各被压迫民族的共同胜利。（资料图片： 越通社）"></div><p align="center"><em>1954年5月7日下午，越南人民军“决战决胜”旗帜在法国军队指挥官德卡斯特里（De Castries）将军的指挥部地堡顶上高高飘扬，标志着奠边府战役取得全面胜利。奠边府大捷以“煊赫五洲，震动地球”的辉煌战绩，成为越南民族抗击外来侵略历史上的光辉篇章和伟大壮举，也是世界各被压迫民族的共同胜利。（资料图片： 越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKBUOri-BywRYhR3bCfAi3s13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="1954年5月7日下午，越南人民军“决战决胜”旗帜在法国军队指挥官德卡斯特里（De Castries）将军的指挥部地堡顶上高高飘扬，标志着奠边府战役取得全面胜利。奠边府大捷以“煊赫五洲，震动地球”的辉煌战绩，成为越南民族抗击外来侵略历史上的光辉篇章和伟大壮举，也是世界各被压迫民族的共同胜利。（资料图片： 越通社）"></div><p align="center"><em>1954年5月7日下午，越南人民军“决战决胜”旗帜在法国军队指挥官德卡斯特里（De Castries）将军的指挥部地堡顶上高高飘扬，标志着奠边府战役取得全面胜利。奠边府大捷以“煊赫五洲，震动地球”的辉煌战绩，成为越南民族抗击外来侵略历史上的光辉篇章和伟大壮举，也是世界各被压迫民族的共同胜利。（资料图片： 越通社）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKq_kLs003-YYD-1olWgwZT13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT/vnanet-04-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75" alt="1954年9月19日上午，在富寿省，胡志明主席会见即将进驻河内、接管首都的先锋师干部时，留下了一句流传后世的名言：“雄王有建国之功，我们有卫国之责”。 （资料图片：越通社）"></div><p align="center"><em>1954年9月19日上午，在富寿省，胡志明主席会见即将进驻河内、接管首都的先锋师干部时，留下了一句流传后世的名言：“雄王有建国之功，我们有卫国之责”。 （资料图片：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKq_kLs003-YYD-1olWgwZT13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-04-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="1954年9月19日上午，在富寿省，胡志明主席会见即将进驻河内、接管首都的先锋师干部时，留下了一句流传后世的名言：“雄王有建国之功，我们有卫国之责”。 （资料图片：越通社）"></div><p align="center"><em>1954年9月19日上午，在富寿省，胡志明主席会见即将进驻河内、接管首都的先锋师干部时，留下了一句流传后世的名言：“雄王有建国之功，我们有卫国之责”。 （资料图片：越通社）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLlETXcZ-ap3a02MIbvh8rF13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT/vnanet-05-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75" alt="1975年春季大捷，特别是具有历史意义的4月30日胜利，彻底解放了南方，实现了国家统一，在越南民族历史和越南共产党历史上写下了光辉篇章，开启了独立、自由、全国迈向社会主义的新时代。图为1975年4月30日，解放军坦克驶入独立宫。（资料图片： 越通社）"></div><p align="center"><em>1975年春季大捷，特别是具有历史意义的4月30日胜利，彻底解放了南方，实现了国家统一，在越南民族历史和越南共产党历史上写下了光辉篇章，开启了独立、自由、全国迈向社会主义的新时代。图为1975年4月30日，解放军坦克驶入独立宫。（资料图片： 越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLlETXcZ-ap3a02MIbvh8rF13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-05-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="1975年春季大捷，特别是具有历史意义的4月30日胜利，彻底解放了南方，实现了国家统一，在越南民族历史和越南共产党历史上写下了光辉篇章，开启了独立、自由、全国迈向社会主义的新时代。图为1975年4月30日，解放军坦克驶入独立宫。（资料图片： 越通社）"></div><p align="center"><em>1975年春季大捷，特别是具有历史意义的4月30日胜利，彻底解放了南方，实现了国家统一，在越南民族历史和越南共产党历史上写下了光辉篇章，开启了独立、自由、全国迈向社会主义的新时代。图为1975年4月30日，解放军坦克驶入独立宫。（资料图片： 越通社）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI04jasPoUDgQB7O1TUJuaL13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT/vnanet-06-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75" alt="越南积极主动融入国际社会，不断提升国际地位。图为2026年9月，越南第四工兵队圆满完成在联合国阿卜耶伊临时安全部队特派团（UNISFA）的维和任务后，抵达河内内排国际机场。（图片来源： 越通社）"></div><p align="center"><em>越南积极主动融入国际社会，不断提升国际地位。图为2026年9月，越南第四工兵队圆满完成在联合国阿卜耶伊临时安全部队特派团（UNISFA）的维和任务后，抵达河内内排国际机场。（图片来源： 越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI04jasPoUDgQB7O1TUJuaL13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-06-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="越南积极主动融入国际社会，不断提升国际地位。图为2026年9月，越南第四工兵队圆满完成在联合国阿卜耶伊临时安全部队特派团（UNISFA）的维和任务后，抵达河内内排国际机场。（图片来源： 越通社）"></div><p align="center"><em>越南积极主动融入国际社会，不断提升国际地位。图为2026年9月，越南第四工兵队圆满完成在联合国阿卜耶伊临时安全部队特派团（UNISFA）的维和任务后，抵达河内内排国际机场。（图片来源： 越通社）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLmY6kWG4-RmZRhfhEtDe5d13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT/vnanet-07-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75" alt="建设强大的国防力量，构筑坚实的人民战争阵势，是推动越南迈入新发展阶段的一项重要任务和基本举措。图为越南海军第四区军舰在越南海域执行任务。（图片来源： 越通社）"></div><p align="center"><em>建设强大的国防力量，构筑坚实的人民战争阵势，是推动越南迈入新发展阶段的一项重要任务和基本举措。图为越南海军第四区军舰在越南海域执行任务。（图片来源： 越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLmY6kWG4-RmZRhfhEtDe5d13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-07-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="建设强大的国防力量，构筑坚实的人民战争阵势，是推动越南迈入新发展阶段的一项重要任务和基本举措。图为越南海军第四区军舰在越南海域执行任务。（图片来源： 越通社）"></div><p align="center"><em>建设强大的国防力量，构筑坚实的人民战争阵势，是推动越南迈入新发展阶段的一项重要任务和基本举措。图为越南海军第四区军舰在越南海域执行任务。（图片来源： 越通社）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLKsl9ZUVbw5aiBmLgpQuQs13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT/vnanet-08-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75" alt="越南军队正朝着精干、精锐、强大的方向调整改革，并优先加大对部分军兵种和力量现代化建设的投入，以更好地满足新形势下保卫祖国的任务要求。（图片来源： 越通社）"></div><p align="center"><em>越南军队正朝着精干、精锐、强大的方向调整改革，并优先加大对部分军兵种和力量现代化建设的投入，以更好地满足新形势下保卫祖国的任务要求。（图片来源： 越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBLKsl9ZUVbw5aiBmLgpQuQs13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-08-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="越南军队正朝着精干、精锐、强大的方向调整改革，并优先加大对部分军兵种和力量现代化建设的投入，以更好地满足新形势下保卫祖国的任务要求。（图片来源： 越通社）"></div><p align="center"><em>越南军队正朝着精干、精锐、强大的方向调整改革，并优先加大对部分军兵种和力量现代化建设的投入，以更好地满足新形势下保卫祖国的任务要求。（图片来源： 越通社）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI8LQlykrJJkxVal232xpkG13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT/vnanet-09-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75" alt="今日越南——展现发展新貌，迈向美好未来。图为富国岛接吻桥，成为富国岛南部海岛风光与城市旅游综合体交相辉映的亮丽风景。（图片来源： 越通社）"></div><p align="center"><em>今日越南——展现发展新貌，迈向美好未来。图为富国岛接吻桥，成为富国岛南部海岛风光与城市旅游综合体交相辉映的亮丽风景。（图片来源： 越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBI8LQlykrJJkxVal232xpkG13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-09-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="今日越南——展现发展新貌，迈向美好未来。图为富国岛接吻桥，成为富国岛南部海岛风光与城市旅游综合体交相辉映的亮丽风景。（图片来源： 越通社）"></div><p align="center"><em>今日越南——展现发展新貌，迈向美好未来。图为富国岛接吻桥，成为富国岛南部海岛风光与城市旅游综合体交相辉映的亮丽风景。（图片来源： 越通社）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKUFVoCSf_TrrpPuxRn2S4d13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT/vnanet-10-80-nam-ngay-toan-quoc-khang-chien.jpg.avif?w=800&ssl=1&quality=75" alt="革新以来，越南经济实现跨越式发展，保持稳健增长，持续深化与区域及全球经济的融合。图为位于南云峰经济区的Hyundai—Vinashin船舶制造厂专用码头，主要服务于船舶制造和维修产业。（图片来源：越通社）"></div><p align="center"><em>革新以来，越南经济实现跨越式发展，保持稳健增长，持续深化与区域及全球经济的融合。图为位于南云峰经济区的Hyundai—Vinashin船舶制造厂专用码头，主要服务于船舶制造和维修产业。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWu-H8RAvQT_WwysJYaKIWBKUFVoCSf_TrrpPuxRn2S4d13GRiyed3U2UkWif5JrA30uaG-p0j_gT-ysQNej5ECDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-10-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75" alt="革新以来，越南经济实现跨越式发展，保持稳健增长，持续深化与区域及全球经济的融合。图为位于南云峰经济区的Hyundai—Vinashin船舶制造厂专用码头，主要服务于船舶制造和维修产业。（图片来源：越通社）"></div><p align="center"><em>革新以来，越南经济实现跨越式发展，保持稳健增长，持续深化与区域及全球经济的融合。图为位于南云峰经济区的Hyundai—Vinashin船舶制造厂专用码头，主要服务于船舶制造和维修产业。（图片来源：越通社）</em></p>
 
 標籤：越南革命、国家发展、全国抗战、'越南革命、全国抗战'
 
@@ -58,7 +58,7 @@
 
 1986年越共六⼤作出实⾏全⾯⾰新的历史性决策，是越南社会主义建设事业具有划时代意义的伟⼤创举，充分彰显了越南共产党的政治勇⽓、理论创新精神和卓越领导能⼒。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV3G4mN0eiy5AGkHndcjO10uMfTQjcIebFHOrIdf0X63HQ/261218-luu-anh.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV3G4mN0eiy5AGkHndcjO10uMfTQjcIebFHOrIdf0X63HQ%2F261218-luu-anh.jpg.webp&q=75"></div>
 
 这是中国人民大学重阳金融研究院研究员刘英就1986年越南共产党决定发起⾰新事业这⼀创举的意义和革新40年来的成就接受越南《人民报》驻华记者专访时所强调的。
 
@@ -100,13 +100,13 @@
 
 截至2026年11月30日，越南全国已搜索、归集烈士遗骸5,135具，完成“500个昼夜行动”既定目标的73.36%。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1PRE-srvwg-Mv6I_J1Rf7H_ZsdzXbjZ860VNwA98HXZg/hai-cot-liet-si.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1PRE-srvwg-Mv6I_J1Rf7H_ZsdzXbjZ860VNwA98HXZg%2Fhai-cot-liet-si.png.webp&q=75"></div>
 
-2026年12月09日星期三 09:02
+2026年12月09日星期三 15:37
 
-越南外汇和黄金市场的相关信息【图表新闻】
+12月9日越南证券市场数据一览 【图表新闻】
 
-2026年12月9日上午，越南国家银行所公布的越盾对美元的中心汇率为25694。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1671.98点和227.30点。
 
 標籤：500个昼夜、烈士遗骸、'500个昼夜、烈士遗骸'
 
@@ -172,7 +172,7 @@
 
 12月18日下午，值此越南与爱尔兰建交30周年（1996—2026年）之际，胡志明国家政治学院同爱尔兰驻越南大使馆在河内联合举办“越爱关系30年：经济发展经验分享”国际学术研讨会。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToDElt-RXdfMA-Spfivdeb5VoihSCzDHzFMb4G9QxZDgg/anh-2017.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToDElt-RXdfMA-Spfivdeb5VoihSCzDHzFMb4G9QxZDgg%2Fanh-2017.jpg.webp&q=75"></div>
 
 据越通社报道，越共中央委员、胡志明国家政治学院常务副院长黎海平与爱尔兰驻越大使迪尔德丽·尼·法鲁因共同主持研讨会。
 
@@ -202,7 +202,7 @@
 
 12月18日下午，越南国会主席陈青敏在国会大厦会见了柬埔寨王国驻越南大使索帕拉特。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTry6TnJ3G6Kvb3qqQ0jJnSMg5iRBx2CAkKGNr_5l3Ja1hAIWw93f_epDIEuFXQ8T5qW8vkKvkc6XfPUXx2RfGrL_GOahQYxLIl43d0_iNzmNw/c04fe15788797c73d02b1b97d5a181889f4e70c12ejpg-width3d780.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTry6TnJ3G6Kvb3qqQ0jJnSMg5iRBx2CAkKGNr_5l3Ja1hAIWw93f_epDIEuFXQ8T5qW8vkKvkc6XfPUXx2RfGrL_GOahQYxLIl43d0_iNzmNw%2Fc04fe15788797c73d02b1b97d5a181889f4e70c12ejpg-width3d780.jpg.webp&q=75"></div>
 
 会见中，国会主席陈青敏祝贺索帕拉特女士获得柬埔寨国王诺罗敦·西哈莫尼和柬埔寨政府的信任，担任柬埔寨王国驻越南大使。
 
@@ -226,7 +226,7 @@
 
 12月18日，越南政府总理黎明兴会见即将结束工作任期前来辞行拜会的联合国驻越南协调员宝琳·塔梅西斯。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrjWqp8mz2jxKZ87FlptFYdtOnkthGja6J58Os58SRArA/base64-6016.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrjWqp8mz2jxKZ87FlptFYdtOnkthGja6J58Os58SRArA%2Fbase64-6016.png.webp&q=75"></div>
 
 据越通社报道，黎明兴总理祝贺宝琳·塔梅西斯女士圆满完成在越任期，并高度评价她近年来在促进越南与联合国合作关系中所作出的努力和切实贡献。
 
@@ -252,7 +252,7 @@
 
 12月18日下午，越南国会主席陈青敏在国会大厦会见韩国驻越南特命全权大使李美研。双方就深化越韩全面战略伙伴关系、加强议会合作、扩大经贸投资及人文交流等问题交换意见。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFB1ybOmEMpcuz3D5k3CZ8RJ_qCQ0WvAxDacU64z4HPug/viethan.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFB1ybOmEMpcuz3D5k3CZ8RJ_qCQ0WvAxDacU64z4HPug%2Fviethan.jpg.webp&q=75"></div>
 
 12月18日下午，越南国会主席陈青敏在国会大厦会见韩国驻越南特命全权大使李美研（Lee Mi Yon）。双方就深化越韩全面战略伙伴关系、加强议会合作、扩大经贸投资及人文交流等问题交换意见。
 
@@ -278,7 +278,7 @@
 
 12月18日下午，越共中央政治局委员、政府党委书记、政府总理黎明兴主持召开2025—2030年任期政府党委第三次全体会议。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTppEqctTvT9OOuqbdHHE_akh6n5rPC5jQkXHxsq1gw79bQVwcG3w0SSnrlbv9ENeR7ZOoi3hXup4TsSRTHAS8i48J-EiPuD2kk4_qeYTS7rkw/4610184d59511e8e3dcf28e83f7dc16d44d86fe51cjpgavif.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTppEqctTvT9OOuqbdHHE_akh6n5rPC5jQkXHxsq1gw79bQVwcG3w0SSnrlbv9ENeR7ZOoi3hXup4TsSRTHAS8i48J-EiPuD2kk4_qeYTS7rkw%2F4610184d59511e8e3dcf28e83f7dc16d44d86fe51cjpgavif.jpg.webp&q=75"></div>
 
 会议通过了2026年工作总结、政府党委执行委员会年度领导指导工作及2027年重点任务、党委常务委员会年度自我检查等报告和会议决议草案，并审议通过2027年工作计划、2026年财务报告及党内检查监督工作报告。此外，会议履行了2025—2030年任期政府党委检查委员会增补委员的选举程序，并责成该委员会选举副主任。
 
@@ -304,13 +304,13 @@
 
 12月18日下午，越南国会主席陈青敏在国会大厦会见了韩国驻越南特命全权大使李美研（Lee Mi Yon）。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEe5JxIs2-Y6gjgfBtWVbOEsCS4hU6GvRJt7C_qDyYpAw/20261218-bnd.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEe5JxIs2-Y6gjgfBtWVbOEsCS4hU6GvRJt7C_qDyYpAw%2F20261218-bnd.jpg.webp&q=75"></div>
 
-2026年12月15日星期二 14:06
+2026年12月15日星期二 11:36
 
-越共中央总书记、国家主席苏林出席二十国集团领导人峰会【组图】
+越共中央总书记、国家主席苏林会见乌兹别克斯坦总统【组图】
 
-应美国总统唐纳德·特朗普邀请，12月14日，越共中央总书记、国家主席苏林率领越南高级代表团在美国迈阿密出席2026年二十国集团（G20）领导人峰会首日活动。
+在美国出席于佛罗里达州迈阿密市举行的2026年二十国集团（G20）领导人峰会并开展双边活动期间，当地时间2026年12月14日下午（河内时间12月15日上午），越共中央总书记、国家主席苏林会见乌兹别克斯坦总统沙夫卡特·米尔济约耶夫。
 
 標籤：韩国、陈青敏、大使馆、会见、'韩国、会见'
 
@@ -322,27 +322,27 @@
 
 适值纪念“全国抗战日”80周年之际，越共中央政治局委员、政府常务副总理范嘉足与越共中央书记处书记、国家副主席武氏映春率河内市领导代表团12月18日上午前往河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区敬香缅怀。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgCMh8AV8NexH-NJfSEfwQQ8zcH6nIBJDxudktqZpaztXfS_yX7oygQO_14OJJP6zsQqvPzACi2VL5kPA3VyAzQCLc6PUDyeEa-cQ35T-Pt0VA/vna-potal-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-tai-lang-lua-van-phuc.jpg.avif?w=800&ssl=1&quality=75" alt="政府常务副总理范嘉足、国家副主席武氏映春以及各位代表前往河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区。"></div><p align="center"><em>政府常务副总理范嘉足、国家副主席武氏映春以及各位代表前往河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgCMh8AV8NexH-NJfSEfwQQ8zcH6nIBJDxudktqZpaztXfS_yX7oygQO_14OJJP6zsQqvPzACi2VL5kPA3VyAzQCLc6PUDyeEa-cQ35T-Pt0VA%2Fvna-potal-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-tai-lang-lua-van-phuc.jpg.avif&q=75" alt="政府常务副总理范嘉足、国家副主席武氏映春以及各位代表前往河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区。"></div><p align="center"><em>政府常务副总理范嘉足、国家副主席武氏映春以及各位代表前往河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW_fFp6o7a1i8c9jxjHR2VFI/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-2656.jpg.avif?w=800&ssl=1&quality=75" alt="政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区敬香缅怀。"></div><p align="center"><em>政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区敬香缅怀。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW_fFp6o7a1i8c9jxjHR2VFI%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-2656.jpg.avif&q=75" alt="政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区敬香缅怀。"></div><p align="center"><em>政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在河内市万福丝绸村的“胡志明主席1946年12月居住和工作的故居”国家遗迹区敬香缅怀。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXWxnnEvicwvC3QqgehKFgMUI/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-2339.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXWxnnEvicwvC3QqgehKFgMUI%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-2339.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW7KgUfZNyBMQNXOSKfvUUy8/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW7KgUfZNyBMQNXOSKfvUUy8%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW4upatSXnKXD1vnh4J2YYQs/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-3430.jpg.avif?w=800&ssl=1&quality=75" alt="政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在参观“胡志明主席1946年12月居住和工作的故居”国家遗迹区。"></div><p align="center"><em>政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在参观“胡志明主席1946年12月居住和工作的故居”国家遗迹区。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW4upatSXnKXD1vnh4J2YYQs%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-3430.jpg.avif&q=75" alt="政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在参观“胡志明主席1946年12月居住和工作的故居”国家遗迹区。"></div><p align="center"><em>政府常务副总理范嘉足、国家副主席武氏映春以及各位代表在参观“胡志明主席1946年12月居住和工作的故居”国家遗迹区。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW9zdPYz68Q4JFT23MEJLnSc/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-9585.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW9zdPYz68Q4JFT23MEJLnSc%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-9585.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW6QUOP_Bcw_7MWFFQYzuZYc/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-8308.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW6QUOP_Bcw_7MWFFQYzuZYc%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-8308.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW152Ha0FJ542P3W8M1lEM7A/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-1348.jpg.avif?w=800&ssl=1&quality=75" alt="“胡志明主席1946年12月居住和工作的故居”国家遗迹区。"></div><p align="center"><em>“胡志明主席1946年12月居住和工作的故居”国家遗迹区。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW152Ha0FJ542P3W8M1lEM7A%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-1348.jpg.avif&q=75" alt="“胡志明主席1946年12月居住和工作的故居”国家遗迹区。"></div><p align="center"><em>“胡志明主席1946年12月居住和工作的故居”国家遗迹区。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgCMh8AV8NexH-NJfSEfwQQ8zcH6nIBJDxudktqZpaztXfS_yX7oygQO_14OJJP6zsQqvPzACi2VL5kPA3VyAzQCh47kTmcQr_al7aRX2n_puyf6gkNFrwMQ2nFOuM-Bz7o/vna-potal-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-tai-lang-lua-van-phuc-9127.jpg.avif?w=800&ssl=1&quality=75" alt="胡志明主席的《全国抗战号召书》副本正在万福村胡志明主席纪念馆内展出。"></div><p align="center"><em>胡志明主席的《全国抗战号召书》副本正在万福村胡志明主席纪念馆内展出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgCMh8AV8NexH-NJfSEfwQQ8zcH6nIBJDxudktqZpaztXfS_yX7oygQO_14OJJP6zsQqvPzACi2VL5kPA3VyAzQCh47kTmcQr_al7aRX2n_puyf6gkNFrwMQ2nFOuM-Bz7o%2Fvna-potal-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-tai-lang-lua-van-phuc-9127.jpg.avif&q=75" alt="胡志明主席的《全国抗战号召书》副本正在万福村胡志明主席纪念馆内展出。"></div><p align="center"><em>胡志明主席的《全国抗战号召书》副本正在万福村胡志明主席纪念馆内展出。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW7qfFIxrKekUAKZI8CNL0KM/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-1682.jpg.avif?w=800&ssl=1&quality=75" alt="政府常务副总理范嘉足在“胡志明主席1946年12月居住和工作的故居”国家遗迹区的留言簿上写下留言。"></div><p align="center"><em>政府常务副总理范嘉足在“胡志明主席1946年12月居住和工作的故居”国家遗迹区的留言簿上写下留言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXW7qfFIxrKekUAKZI8CNL0KM%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-1682.jpg.avif&q=75" alt="政府常务副总理范嘉足在“胡志明主席1946年12月居住和工作的故居”国家遗迹区的留言簿上写下留言。"></div><p align="center"><em>政府常务副总理范嘉足在“胡志明主席1946年12月居住和工作的故居”国家遗迹区的留言簿上写下留言。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXWxyUi6k_1xyILJ7VGziUQNo/vna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-3237.jpg.avif?w=800&ssl=1&quality=75" alt="各位代表合影留念。"></div><p align="center"><em>各位代表合影留念。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQSVA4AVRxujXVYZpXJ5jXgB6UqRLv0SfjdCQYIDzKvus9xRDNssxO7sWKV2qPQB2oiTi1v7xcVkaPqW2EZHgjnnCwedBJ7HQ5qKVPJxyrKO2Zt_ro27pnXstD7yDVfvn0UsHdsfAbstXaKdsXdqJ3Z7L_-_UK2pABLzDWEeeCCNXj5a3RLufevbz1lDqZerXWxyUi6k_1xyILJ7VGziUQNo%2Fvna-potal-pho-thu-tuong-thuong-truc-pham-gia-tuc-va-pho-chu-tich-nuoc-vo-thi-anh-xuan-dang-huong-tai-di-tich-quoc-gia-tai-lang-van-phuc-3237.jpg.avif&q=75" alt="各位代表合影留念。"></div><p align="center"><em>各位代表合影留念。</em></p>
 
 標籤：胡志明主席、万福丝绸村、全国抗战日、全国抗战日80周年、'胡志明主席、全国抗战日80周年'
 
@@ -354,7 +354,7 @@
 
 12月18日上午，安江省政府在泰山坊得婆坡（Dốc Bà Đắc）陵园隆重举行237具烈士遗骸瞻仰、追悼与安葬仪式。这批遗骸系2026—2027年旱季第26期搜寻归集、在柬埔寨及国内各战争时期牺牲的越南志愿军和专家烈士遗骸。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFL08vZsfJwFI6w7iwKJWk2HkO3i02eaoDnB-9VyY4dbg/thanhtra.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFL08vZsfJwFI6w7iwKJWk2HkO3i02eaoDnB-9VyY4dbg%2Fthanhtra.jpg.webp&q=75"></div>
 
 据越通社报道，越共中央书记处书记、政府副总理、烈士遗骸搜寻归集与身份确认国家指导委员会（515指导委员会）主任范氏清茶，国防部副部长、515指导委员会副主任阮文熊上将，各部委、安江省代表及当地群众出席仪式。
 
@@ -398,7 +398,7 @@
 
 *2026-12-19 00:00｜Nhan Dan Online*
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmrCnJHeKVNUjaLUpq4UiF/tet.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmrCnJHeKVNUjaLUpq4UiF%2Ftet.jpg.webp&q=75"></div>
 
 越共中央政治局委员、中央书记处常务书记陈锦秀近日签署第21-CT/TW号指示，就做好2027年丁未春节期间各项工作作出部署，要求各级党委、党组织、政府、越南祖国阵线及各政治社会组织密切配合，切实保障人民群众欢度一个欢乐、健康、安全、节俭的春节。
 
@@ -1282,7 +1282,7 @@ TNG投资与贸易股份公司常务副董事长阮文时表示：“今后，TN
 
 12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD02Y2Guy-uDE2r_v77gzksZzxb7yGh1L9XUVwQ9hIyEmg/1-1572.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD02Y2Guy-uDE2r_v77gzksZzxb7yGh1L9XUVwQ9hIyEmg%2F1-1572.jpg.webp&q=75"></div>
 
 系列赛事包括世界体育舞蹈联合会（WDSF）拉丁表演舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。
 
@@ -1304,7 +1304,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 2026年芽庄午夜马拉松赛12月12日晚在庆和省芽庄坊4月2日广场开幕。本次赛事由庆和省人民委员会主办，庆和报与广播电视台，文化、体育与旅游厅、省公安厅，芽庄坊人民委员会和北芽庄坊人民委员会协办。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Fk96FC9hbIa_59YT-Fc9XELMnZKKP4CYsGpDhhp9isw/2026-12.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6Fk96FC9hbIa_59YT-Fc9XELMnZKKP4CYsGpDhhp9isw%2F2026-12.png.webp&q=75"></div>
 
 庆和报与广播电视台经理、赛事组委会主任黎黄朝在致开幕辞时强调，本次赛事在芽庄坊和北芽庄坊沿海路线举行，设有5公里、10公里和21公里三个赛程。
 
@@ -1324,7 +1324,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 经过一个多月的激烈角逐，第十届全国运动会12月12日在胡志明市闭幕。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw7f1TWWvF4YSjFjuzx_MzjQAnM5iVnjmktZkS0Ju5JXTw/action-dung-30.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw7f1TWWvF4YSjFjuzx_MzjQAnM5iVnjmktZkS0Ju5JXTw%2Faction-dung-30.jpg.webp&q=75"></div>
 
 文化、体育与旅游部副部长黄道纲在闭幕式上发表总结讲话时表示，本届全运会的组织工作严肃、全面地展开。各部委、胡志明市及各承办地方之间协作紧密。本届全运会汇聚来自34个省市以及军队和人民公安单位的运动员、教练员、团部人员等14297名成员。
 
@@ -1344,7 +1344,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 2026年12月，联合国儿童基金会（UNICEF）迎来成立80周年。80年来，该基金会始终不懈努力，致力于实现为全球儿童创造更加美好生活的目标。迈入第九个十年之际，在冲突升级、气候变化、贫困以及数字时代带来的新风险的冲击下，这些成果正面临逆转的危险。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7g4AfnHISf8A7hJPuUOWlcmdg_0p1uFCM6ciNdNjkEgSw/1712nhidong.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7g4AfnHISf8A7hJPuUOWlcmdg_0p1uFCM6ciNdNjkEgSw%2F1712nhidong.jpg.webp&q=75"></div>
 
 自1946年12月联合国儿童基金会成立以来，儿童权利保护工作取得了历史性进展。得益于疫苗的普及和基本医疗卫生服务网络的建设，5岁以下儿童死亡率较1990年的降幅达60%。越来越多的儿童得以走进校园，摆脱多维贫困。这些进展充分体现了国际社会为让每个孩子都拥有公平的人生起点所作出的努力。
 

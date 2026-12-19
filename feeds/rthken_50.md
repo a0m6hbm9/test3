@@ -8,11 +8,11 @@ Kai Tak transit 'may stop during extreme weather'
 
 2026-12-19 HKT 13:13
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882142_1_20261219121448.jpg?w=800&ssl=1&quality=75" alt="An artist's impression of the Kai Tak Smart and Green Mass Transit System. Image courtesy of Information Services Dept"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882142_1_20261219121448.jpg&q=75" alt="An artist's impression of the Kai Tak Smart and Green Mass Transit System. Image courtesy of Information Services Dept"></div>
 
 An artist's impression of the Kai Tak Smart and Green Mass Transit System. Image courtesy of Information Services Dept
 
-Operations at the planned Kai Tak Smart and Green Mass Transit System may be suspended during extreme weather to ensure passenger safety. That's according to a project manager at the government department overseeing the project. The 3.5-kilometre system will feature six elevated stops linking the cruise terminal and Kai Tak MTR station, with operations expected to begin in 2031. Speaking on a television programme, Michael Leung of the Civil Engineering and Development Department said that while the system is designed to withstand severe weather, safety considerations will dictate whether services run. "The structural design has no issue running during a Black Rainstorm Warning or a No. 10 Typhoon Signal," he said. "But we have to consider the safety of passengers. "Usually, when a No. 8 typhoon signal or higher is hoisted, viaduct sections have to suspend services. "The arrangement is similar to that of the MTR. Services will be suspended about two to three hours after a No. 8 signal is raised." The operator of the system, Smart and Green Transit, has set the estimated cost of a single journey at around HK$6, regardless of how far a traveller goes. Leung said it's reasonable not to have sectional fares since the full trip takes only 10 minutes, though he stressed that future fares will follow arrangements similar to the MTR's fare adjustment mechanism. He added that there will also be discounts for the elderly and schoolchildren.
+Operations at the planned Kai Tak Smart and Green Mass Transit System may be suspended during extreme weather to ensure passenger safety. That's according to a project manager at the government department overseeing the project. The 3.5-kilometre system will feature six elevated stops linking the cruise terminal and Kai Tak MTR station, with operations expected to begin in 2031. Speaking on a television programme, Michael Leung of the Civil Engineering and Development Department said that while the system is designed to withstand severe weather, safety considerations will dictate whether services run. "The structural design has no issue running during a Black Rainstorm Warning or a No. 10 Typhoon Signal," he said. "But we have to consider the safety of passengers. "Usually, when a No. 8 typhoon signal or higher is in effect, viaduct sections have to suspend services. "The arrangement is similar to that of the MTR. Services will be suspended about two to three hours after a No. 8 signal is raised." The operator of the system, Smart and Green Transit, has set the estimated cost of a single journey at around HK$6, regardless of how far a traveller goes. Leung said it's reasonable not to have sectional fares since the full trip takes only 10 minutes, though he stressed that future fares will follow arrangements similar to the MTR's fare adjustment mechanism. He added that there will also be discounts for the elderly and schoolchildren.
 
 Edited by Robert Kemp
 
@@ -28,11 +28,11 @@ John Lee to head to Beijing on Sunday for duty visit
 
 2026-12-19 HKT 12:25
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882138_1_20261219111554.jpg?w=800&ssl=1&quality=75" alt="The Chief Executive will spend three days in the capital. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882138_1_20261219150703.jpg&q=75" alt="The chief executive will spend three days in the capital. File photo: RTHK"></div>
 
-The Chief Executive will spend three days in the capital. File photo: RTHK
+The chief executive will spend three days in the capital. File photo: RTHK
 
-Chief Executive John Lee will travel to Beijing on Sunday for his annual duty visit to meet senior officials. During his three-day stay in the capital, Lee will "brief state leaders on the latest developments in various aspects of Hong Kong", the government said in a statement on Saturday. The Director of the Chief Executive's Office Carol Yip will also join the visit. Chief Secretary Eric Chan will be acting chief executive during Lee's absence.
+Chief Executive John Lee will travel to Beijing on Sunday for his annual duty visit to meet senior officials. During his three-day stay in the capital, Lee will "brief state leaders on the latest developments in various aspects of Hong Kong", the government said in a statement on Saturday. The director of the Chief Executive's Office Carol Yip will also join the visit. Chief Secretary Eric Chan will be acting chief executive during Lee's absence.
 
 Edited by Robert Kemp
 
@@ -48,7 +48,7 @@ Trump makes pullout threat as he flags Kim meeting
 
 2026-12-19 HKT 12:11
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882124_1_20261219100144.jpg?w=800&ssl=1&quality=75" alt="South Korean President Lee Jae-myung sits alongside US President Donald Trump as he warns of a US troop pullout. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882124_1_20261219100144.jpg&q=75" alt="South Korean President Lee Jae-myung sits alongside US President Donald Trump as he warns of a US troop pullout. Photo: Reuters"></div>
 
 South Korean President Lee Jae-myung sits alongside US President Donald Trump as he warns of a US troop pullout. Photo: Reuters
 
@@ -68,7 +68,7 @@ Man arrested over Yau Ma Tei stabbing
 
 2026-12-19 HKT 10:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882121_1_20261219094751.jpg?w=800&ssl=1&quality=75" alt="Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882121_1_20261219150955.jpg&q=75" alt="Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK"></div>
 
 Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK
 
@@ -88,7 +88,7 @@ Hundreds turn out in New York for Jacky Liang funeral
 
 2026-12-19 HKT 09:07
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882119_1_20261219090725.jpg?w=800&ssl=1&quality=75" alt="Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882119_1_20261219090725.jpg&q=75" alt="Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters"></div>
 
 Pallbearers carry the coffin of immigrant Chinese chef Jacky Liang. Photo: Reuters
 
@@ -108,7 +108,7 @@ Luigi Mangione sentenced to 35 years in jail
 
 2026-12-19 HKT 08:20
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882117_1_20261219082042.jpg?w=800&ssl=1&quality=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882117_1_20261219082042.jpg&q=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
 
 A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters
 
@@ -128,7 +128,7 @@ US stock markets leap on hopes of higher profits
 
 2026-12-19 HKT 08:15
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882116_1_20261219081512.jpg?w=800&ssl=1&quality=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882116_1_20261219081512.jpg&q=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
 
 Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters
 
@@ -150,7 +150,7 @@ Cuban economy comes under pressure
 
 2026-12-19 HKT 05:36
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882106_1_20261219053642.jpg?w=800&ssl=1&quality=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882106_1_20261219053642.jpg&q=75" alt="Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters"></div>
 
 Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters
 
@@ -388,9 +388,11 @@ added by RTHK
 
 2026-12-18 HKT 16:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882044_1_20261218160235.jpg&q=75" alt="Hong Kong Productivity Council executive director Edmond Lai urged local businesses to strengthen their cybersecurity governance. Photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882044_1_20261218160235.jpg&q=75" alt="Hong Kong Productivity Council executive director Edmond Lai, left, urges local businesses to strengthen their cybersecurity governance. Photo: RTHK"></div>
 
-Hong Kong Productivity Council executive director Edmond Lai urged local businesses to strengthen their cybersecurity governance. Photo: RTHK
+Hong Kong Productivity Council executive director Edmond Lai, left, urges local businesses to strengthen their cybersecurity governance. Photo: RTHK
+
+Edmond Lai speaks to Marcus Lum
 
 Results of a recently conducted survey found that while nearly two-thirds of Hong Kong enterprises use at least two types of third-party IT and cloud services, only 20 percent meet basic security governance standards. The study, carried out by the Hong Kong Productivity Council and released on Friday, polled 574 local companies during the second half of the year. The council's executive director, Edmond Lai, said only a fifth of the surveyed firms reached a passing level, urging businesses to bolster their defences immediately. “We have seen recent cases that because one service provider are being used by many different clients of the same industry,” he said. “When they are being impacted, we see that multiple organisations in Hong Kong are facing the issue of their services being affected, or more importantly, or urgently, the privacy data being breached.” He noted that slow response times from service providers often leave clients unaware that their systems have been compromised. Lai urged businesses to collect only necessary personal data and delete it once used, warning that retaining redundant information adds both operational burdens and costs. He also welcomed the recent overhaul of the Personal Data (Privacy) Ordinance as a major step forward that would improve the city's overall cybersecurity landscape. “It can help the companies to really think about what kind of data they really need to collect, and how long do they really need to keep it,” he said, citing examples of companies keeping the information of people who had already deceased. “Hopefully with this enhancement of laws, it can force a lot of the organisations to really improve in this aspect,” he added. The ordinance amendments include mandatory reporting in the case of a breach within 48 hours, direct regulation of data processors and administrative fines of up to HK$8 million. Lai stressed that companies must adopt a new mindset and bear full responsibility for safeguarding the personal data entrusted to them by clients.
 

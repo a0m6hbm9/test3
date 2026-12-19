@@ -1,3 +1,107 @@
+### 马国男子癫痫发作酿车祸 被误认吸毒驾车遭围殴
+
+*2026-12-19 13:17｜8world*
+
+摘要：马来西亚槟城17日上午发生车祸，一名25岁男子疑开车时癫痫发作，失控撞上汉堡摊和两辆交通工具。
+
+男子清醒后遭民众误指吸毒并殴打；朋友介入制止，并召救护车送院。
+
+警方逮捕3名30至45岁男女助查，并以持武器或危险方式蓄意伤人方向调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_13.17.38.jpeg%3Fitok%3D4ebddhbh&q=75" alt="男子癫痫发作失去意识撞上摊位，民众却误以为他毒驾。（图：中国报）"></div>
+
+男子癫痫发作失去意识撞上摊位，民众却误以为他毒驾。（图：中国报）
+
+马来西亚一名25岁男子开车时癫痫发作，失控撞上汉堡摊及两辆交通工具，清醒后却遭民众误指吸毒并殴打，警方已逮捕三名涉案人士。 《中国报》报道，事件于星期四（17日）上午约11点40分，在槟城清洁海滨路（Jalan Pantai Bersih）一家洗衣店附近发生。 现场冲突被拍下并上传社交媒体，引起关注。 视频显示，男子被数名民众包围，有人指责他超速驾驶。 男子解释自己当时已经失去意识，但未获众人谅解。期间，数名男子斥责他若撞死人该怎么办，并要求他道歉，甚至有人出手打他的头，一名女子也掌掴他。 根据报案记录，来自新邦安拔的男子是一名太阳能技术员。他清醒后被人拉出车外，随即遭三人袭击，包括一名持对讲机的男子、一名女子及一名使用电缆的男子。 男子的朋友及时介入制止冲突，并召来救护车，将他送往诗布朗再也医院治疗。 威北警区主任安努亚证实警方已接获投报，并逮捕三名年龄介于30至45岁的男女协助调查。 警方将以持武器或以危险方式蓄意伤人调查此案，初步相信冲突是男子驾驶时癫痫发作所引起。
+
+標籤：癫痫、Epilepsy、毒驾、摊位、围殴、beaten up
+
+
+---
+### 樟宜机场第一至三搭客大厦过境区 新设饮料瓶罐回收机
+
+*2026-12-19 15:04｜8world*
+
+摘要：樟宜机场第一、第二和第三搭客大厦的过境区已设饮料瓶罐回收机，方便旅客登机前归还符合条件的饮料容器，取回押金。
+
+工人党盛港集选区议员蔡庆威昨天（18日）在Facebook发文分享这项消息，并打趣说，旅客不必再将饮料瓶罐带出国。
+
+樟宜机场和星耀樟宜目前共设有八台回收机，其中三台位于三个搭客大厦的过境区。一名网民早前分享父亲为取回押金而带着空矿泉水瓶出国旅游的经历，视频浏览量接近9万。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F957892699_3672718976228739_6901960161059391888_n.jpg%3Fitok%3DB0oforrB&q=75" alt="樟宜机场第一、第二和第三搭客大厦的过境区已设有饮料瓶罐回收机。（图：Facebook/Chua Kheng Wee 蔡庆威﻿）"></div>
+
+樟宜机场第一、第二和第三搭客大厦的过境区已设有饮料瓶罐回收机。（图：Facebook/Chua Kheng Wee 蔡庆威﻿）
+
+樟宜机场第一、第二和第三搭客大厦的过境区已设有饮料瓶罐回收机，方便旅客在登机前归还饮料瓶罐，取回押金。
+
+工人党盛港集选区议员蔡庆威昨天（18日）在Facebook发文指出，第一、第二和第三搭客大厦的过境区如今都设有回收机。
+
+他在贴文中还打趣写道：“旅客不必再将饮料瓶罐带出国了"。
+
+根据全国回收机分布位置图，樟宜机场和星耀樟宜目前共设有八台饮料瓶罐回收机，其中三台分别位于第一、第二和第三搭客大厦的过境区内。
+
+有网民上周还在TikTok分享一组照片，讲述父亲喝完在机场过境区购买的矿泉水后，为取回押金，一家人带瓶旅游的经历。
+
+这名网民幽默地记录下矿泉水瓶在这次旅程中相伴的点滴，赢得不少网友点赞，浏览量已接近9万。
+
+標籤：新加坡、Singapore、changi 樟宜机场、BCRS
+
+
+---
+### MyRepublic发生资料外泄事故 现有及过去客户均受影响
+
+*2026-12-19 14:02｜8world*
+
+摘要：宽频公司MyRepublic周一（14日）发生个人资料外泄，受影响者包括现有及过去客户。
+
+外泄资料包括姓名、身份证号码、电话和电邮；付款卡、财务、银行资料和密码未泄露。
+
+事故发生并当天受控；MyRepublic已通知个人资料保护委员会，委员会正调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F01%2Fmy-ezgif.com-avif-to-png-converter.png%3Fitok%3DOsCq4-JH&q=75" alt="MyRepublic店面。（图：MyRepublic）"></div>
+
+MyRepublic店面。（图：MyRepublic）
+
+本地再有公司传出网络安全事故。电信公司MyRepublic发生个人资料外泄事件，受影响的资料包括客户姓名、身份证号码、电话号码和电邮地址。另有少于20名客户上传的文件外泄。
+
+MyRepublic答复亚洲新闻台CNA询问时表示，事故发生在12月14日，公司立即采取行动，并在当天控制住资料外泄情况。
+
+受影响的包括现有及过去的客户，外泄的资料包括客户姓名、身份证号码、电话号码和电邮。付款卡资料、财务或银行资料，以及客户账户密码没有被泄露。另有少于20名客户上传的文件外泄。
+
+公司随后展开内部调查，以确定事故所造成的损害范围，并在12月17日通知个人资料保护委员会。公司也已开始通过电邮联系受影响的客户。
+
+MyRepublic表示，公司非常重视保障客户资料安全的责任，并正同有关当局及第三方专家密切合作，继续进行调查。
+
+个人资料保护委员会表示，已知悉这起事故，并正在展开调查。
+
+委员会严正看待机构违反个人资料保护法令的行为。如果机构在当局发布最新指导建议后，仍未采取相关措施，下来将面对更严厉的执法行动。
+
+委员会发言人指出，如果机构无法遵守相关规定，就应将含有个人资料的数据库下线，或限制所持有的个人资料。
+
+根据《个人资料保护法令》，机构只能基于适当的目的收集个人资料，并须采取合理的安全措施，包括及时更新系统安全补丁，以及通过多重身份验证保障账户存取安全。机构也必须在不再需要有关资料时，停止保留这些资料。
+
+网络安全局受询时提醒受影响公众应格外警惕网络钓鱼、冒充他人及各类诈骗行为。
+
+网安局也说遭遇网络安全事件的机构可拨打网络安全韧性中心（Cyber​​ Resilience Centre）经营的热线6890-9555。当局可提供初步建议与协助。
+
+机构及公众也可查阅电脑紧急反应组发布的公告，获取防范网络威胁的实用指导。
+
+標籤：网络安全事故、cybersecurity、个人资料、personal information、MyRepublic、个人资料保护委员会
+
+
+---
 ### 法新社：白宫绕过国会审批程序 批准向以色列出售60亿美元武器
 
 *2026-12-19 14:02｜8world*
@@ -14,7 +118,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/04/063_2303474600.jpg?w=800&ssl=1&quality=75" alt="美国白宫。（图：法新社）"></div><p align="center"><em>美国白宫。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F063_2303474600.jpg%3Fitok%3DIZDh9m27&q=75" alt="美国白宫。（图：法新社）"></div><p align="center"><em>美国白宫。（图：法新社）</em></p>
 
 据报道，美国白宫绕过国会审批程序，批准向以色列出售总值60亿美元的武器。
 
@@ -46,13 +150,13 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/whatsapp_image_2026-12-19_at_1.22.49_pm.jpeg?w=800&ssl=1&quality=75" alt="榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现。（图：Facebook/Simon Kwok）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_1.22.49_pm.jpeg%3Fitok%3DynOWfb8a&q=75" alt="榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现。（图：Facebook/Simon Kwok）"></div>
 
 榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现。（图：Facebook/Simon Kwok）
 
 榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现，让他身心俱疲。建屋发展局表示，已在今年9月完成维修工作，至今未再接获渗水通报。
 
-62岁的屋主日前在COMPLAINT SINGAPORE的Facebook群组发文说，他当初以超过56万元购买位于榜鹅北岸的预购组屋单位。然而，他在2021年7月领取钥匙后，却发现单位有漏水问题。尽管建屋局和承包商过去五年来多次上门检查和维修，问题仍反复出现。
+62岁的屋主郭志明日前在COMPLAINT SINGAPORE的Facebook群组发文说，他当初以超过56万元购买位于榜鹅北岸的预购组屋单位。然而，他在2021年7月领取钥匙后，却发现单位有漏水问题。尽管建屋局和承包商过去五年来多次上门检查和维修，问题仍反复出现。
 
 他在回应《8视界新闻网》询问时指出，靠近阳台入口的客厅天花板多次漏水，水也渗入装有电线的导管内，让他担心用电安全。
 
@@ -60,13 +164,13 @@
 
 “我还就以下问题提出了关切：水进入导管所带来的电气安全隐患、线路状况、导管内部发现的阻塞物，以及进行专业、独立的全面技术评估的必要性。”
 
-这名屋主透露，由于已离婚，他必须按照庭令在明年7月之前出售组屋，但他不愿将尚有疑虑的单位卖给其他家庭。
+郭志明透露，由于已离婚，他必须按照庭令在明年7月之前出售组屋，但他不愿将尚有疑虑的单位卖给其他家庭。
 
 他曾寻求两家律师事务所的协助，但考虑到诉讼费用和所需时间，加上出售组屋的期限逐渐逼近，让他倍感压力。
 
 他说，过去五年的经历让他身心俱疲，希望通过公开自己的经历，寻求法律专业人士和有类似经历的屋主提供意见和协助。
 
-建屋局答复《8视界新闻网》询问时指出，当局最早是在2022年1月接获这名屋主有关天花板漏水的反馈，但当时检查并未发现漏水迹象。
+建屋局答复《8视界新闻网》询问时指出，当局最早是在2022年1月接获郭志明有关天花板漏水的反馈，但当时检查并未发现漏水迹象。
 
 他随后在2022年底至2025年间多次反映漏水问题。承包商从2023年至2024年初展开调查，并进行多轮维修。屋主在2024年6月确认漏水情况已经停止，但问题在去年4月再次出现。
 
@@ -80,9 +184,9 @@
 
 建屋局表示，当局最后一次接获屋主反馈是在今年1月份。
 
-当局曾在2月至4月间多次尝试安排检查，但屋主不同意让人员进入单位，而且还向当局提出赔偿要求。为避免耽误调查进度，当局继续在楼上单位展开调查。
+当局曾在2月至4月间多次尝试安排检查，但郭志明不同意让人员进入单位，而且还向当局提出赔偿要求。为避免耽误调查进度，当局继续在楼上单位展开调查。
 
-屋主随后同意当局在今年5月上门检查。建屋局人员上门时没有观察到漏水的情况，但发现曾经有水通过楼上单位阳台推拉门轨道下方的裂缝，渗入单位天花板的电线导管。
+郭志明随后同意当局在今年5月上门检查。建屋局人员上门时没有观察到漏水的情况，但发现曾经有水通过楼上单位阳台推拉门轨道下方的裂缝，渗入单位天花板的电线导管。
 
 建屋局解释，这些裂缝在此前的检查中并未出现，可能是长期受天气影响，以及材料随着时间推移发生热胀冷缩所致。
 
@@ -94,7 +198,7 @@
 
 建屋局表示，当局在调查和维修期间一直同屋主沟通，并向他交代调查结果，至今所有维修工作均未向他收费。
 
-针对屋主提出超过20万元的赔偿要求，当局经评估后认为，要求并不合理，若由纳税人承担这笔费用，对纳税人也不公平，因此无法接受有关要求。
+针对郭志明提出超过20万元的赔偿要求，建屋局表示，根据国家发展部长徐芳达的指导，当局无法接受有关要求。这是因为当局经评估后认为，赔偿要求并不合理，若由纳税人承担这笔费用，对纳税人也不公平。
 
 建屋局也指出，所有新组屋均享有一年的缺陷责任期。此外，天花板漏水和外墙渗水享有五年保修期，混凝土剥落则享有十年保修期。
 
@@ -116,7 +220,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_at_1.02.44_pm.png?w=800&ssl=1&quality=75" alt="涉嫌组建犯罪团伙，招募印尼人作为俄罗斯充当战斗人员。（图： 印尼国家警察公共关系处）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_1.02.44_pm.png%3Fitok%3D3b2TE8vT&q=75" alt="涉嫌组建犯罪团伙，招募印尼人作为俄罗斯充当战斗人员。（图： 印尼国家警察公共关系处）"></div>
 
 涉嫌组建犯罪团伙，招募印尼人作为俄罗斯充当战斗人员。（图： 印尼国家警察公共关系处）
 
@@ -140,7 +244,7 @@ Seedly透露，星期二发现其系统遭未经授权访问，已在同一天�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/whatsapp_image_2026-12-19_at_11.57.33.jpeg?w=800&ssl=1&quality=75" alt="Seedly昨天发声明透露系统遭入侵。（图：Seedly网站）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_11.57.33.jpeg%3Fitok%3DAs_yMmhL&q=75" alt="Seedly昨天发声明透露系统遭入侵。（图：Seedly网站）"></div>
 
 Seedly昨天发声明透露系统遭入侵。（图：Seedly网站）
 
@@ -370,118 +474,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 
 ---
-### 一文看懂：亚洲医疗旅游竞争升温 马泰韩抢客 新加坡如何定位？
-
-*2026-12-19 08:25｜8world*
-
-摘要：新柔地铁和海外保健储蓄计划扩展在望，跨境求医或更便利；亚洲医疗旅游竞争持续升温。
-
-马来西亚、泰国和韩国分别以低价地缘、医疗养生配套及韩流医美吸引国际病患，并带动旅游消费。
-
-海外求医虽可能较便宜，但须评估医疗品质、额外费用、术后护理、保险和跨境纠纷风险。
-
-新加坡难以靠价格竞争，转向高端专科治疗；公共医疗仍优先照顾本地居民。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F15%2Fistock-155388326.jpg%3Fitok%3D7bsOb1eo&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-随着新柔地铁预计明年启用，加上我国计划扩大海外保健储蓄计划，让符合条件的国人在马来西亚指定医疗机构接受部分影像检查时使用保健储蓄，跨境求医有望更加便利。
-
-放眼亚洲，马来西亚、泰国和韩国也积极发展医疗旅游，凭借价格、专科技术和配套服务吸引国际病患。
-
-亚洲医疗旅游竞争有多激烈？海外求医有哪些风险？新加坡医疗业又如何定位？
-
-所谓医疗旅游（Medical Tourism），是指人们前往其他国家接受医疗服务，涵盖身体检查、牙科、整形美容、生育治疗，甚至癌症治疗和复杂手术等。医疗收费、等候时间和专科技术，都是病患选择出国求医的原因。
-
-马来西亚国家新闻社报道，马国今年上半年接待近89万名医疗旅客，带来17亿4000万令吉的医疗收入。
-
-韩国去年则接待超过201万名外国病患，按年增加约72%，创下历史新高。
-
-泰国也积极推广医疗和养生旅游，目标是在今年创造1250亿泰铢的相关收入。
-
-除了医疗收入，外国病患及陪同家属也能带动住宿、餐饮和交通等消费，为当地旅游业创造商机。
-
-马来西亚凭借相对低廉的医疗收费，以及语言、文化和地理优势，吸引周边国家的病患。除了身体检查，马国也积极推广生育治疗及回教友善医疗服务。
-
-马来西亚医疗旅游理事会指出，印尼是马国今年最大的国际病患来源国，其次是中国、孟加拉和柬埔寨。
-
-亚洲新闻台去年报道，一名44岁的新加坡女子到新山接受全面身体检查，花费约510新元，比在本地接受同类检查便宜近一半。
-
-马国也将今年定为医疗旅游年，进一步推广相关服务。
-
-马来西亚医疗旅游理事会今年11月底也与吉隆坡两家购物商场签署合作备忘录，为符合条件的国际医疗旅客提供购物优惠，希望通过结合医疗、零售及旅游服务吸引更多国际客源。
-
-泰国除了提供整形美容等医疗服务，也结合身体检查、康复护理和养生服务，凭借成熟的旅游业、国际认证医院和医疗签证等配套吸引外国病患。
-
-以曼谷康民国际医院（Bumrungrad International Hospital）为例，医院去年为来自180多个国家的外国患者提供超过60万4000次诊疗服务。
-
-当地也积极争取来自中东地区的高消费病患。泰国旅游局的数据显示，医疗旅客每趟行程平均消费超过10万泰铢，约是一般旅客的两倍。
-
-随着韩流文化风靡全球，韩国的皮肤科和整形美容服务也受到越来越多外国旅客青睐。
-
-韩国去年接待来自201个国家的外国病患，其中中国和日本病患占总人数超过六成。
-
-韩国卫生福利部数据显示，去年约131万名外国病患接受皮肤科诊疗，占外国病患总人数近63%，是最受欢迎的医疗专科，显示韩国皮肤科服务对国际病患具有吸引力。
-
-韩流文化、签证便利措施，以及当时针对整形美容服务实施的退税政策，都是推动外国病患人数增长的因素。
-
-海外医疗收费虽然可能较低，但病患也必须考虑医疗安全、额外开销和后续护理等问题。
-
-美国疾病控制与预防中心指出，各国医疗监管和感染控制标准不尽相同，海外求医主要涉及以下风险：
-
-医疗品质： 医生资质、医疗机构认证及感染控制标准可能存在差异。
-
-额外费用： 医疗配套未必涵盖所有费用，加上机票、住宿和后续治疗，实际开销可能比预期高。
-
-术后并发症： 手术后过早搭飞机可能增加血栓风险，病患回国后若出现并发症，也可能面对后续治疗问题。
-
-医疗纠纷： 各国法律和监管制度不同，跨境追责和索赔可能更加困难。
-
-有意出国求医的人应事先咨询医生、确认保险承保范围，并安排好回国后的复诊和护理。
-
-新加坡曾积极发展医疗旅游，并在2003年推出SingaporeMedicine计划，希望将我国打造为亚洲领先的医疗中心。
-
-不过，我国后来逐渐调整发展方向，新加坡旅游局自2015年起不再公布入境医疗旅客人数及相关医疗消费数据。
-
-亚洲新闻台去年报道，新元走强和医疗成本较高，使我国较难在价格方面同马来西亚和泰国竞争。部分医疗服务在邻国的收费甚至只有新加坡的三分之一。
-
-面对区域竞争，本地私人医疗机构逐渐将重点放在技术要求较高的专科治疗，包括脑神经外科、脊椎手术、心脏专科治疗和癌症质子治疗等。
-
-部分本地医疗集团也通过在海外设立医疗机构，拓展区域业务。
-
-与此同时，我国公共医疗机构仍须优先照顾本地居民的医疗需求。
-
-这意味着，新加坡与积极争取国际病患的马来西亚、泰国和韩国采取不同的发展策略。我国优先满足本地居民的医疗需求，私人医疗业则继续参与区域市场竞争。
-
-对消费者而言，海外求医不能只看价格，医疗品质、安全保障及后续护理同样重要。
-
-標籤：新柔地铁、医疗、medical tourism、马来西亚、泰国、韩国、医疗旅游业
-
-
----
-### 英伟达：获特朗普政府高层官员保证后 才重新委任黄仁勋为首席执行官
-
-*2026-12-19 09:52｜8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F2026-12-03t171414z_1592937089_rc2h0paddkjv_rtrmadp_3_nvidia-ceo-congress.jpg%3Fitok%3D6lJAWz9Y&q=75" alt="黄仁勋。（图：路透社）"></div><p align="center"><em>黄仁勋。（图：路透社）</em></p>
-
-美国晶片巨头英伟达董事会透露，公司是在获得特朗普政府高层官员保证，确认黄仁勋不会对国家安全构成威胁后，才重新委任他为首席执行官。
-
-《路透社》取得英伟达董事会这个月16日致民主党参议员布克的信函。信中透露，黄仁勋上个月12日离职后，董事会部分成员和代表曾同多名政府高官，包括财政部长贝森特，讨论国家和经济安全问题。
-
-到了上个月22日，副总统万斯的国家安全顾问西姆斯（Cliff Sims）告诉董事会代表，让黄仁勋复职不会对国家安全构成威胁。英伟达隔天就宣布黄仁勋复职。
-
-不过，美国参议院反垄断小组委员会首席民主党成员布克（Booker）指出，董事会的信函完全没有提到曾声称促成黄仁勋复职的总统特朗普。他要求同董事会主席会面，并要求英伟达在明年1月3日之前回答17道问题，包括政府官员是否曾暗示黄仁勋不会被追究刑事责任。
-
-另一方面，美国参议院银行委员会主席斯科特也要求中央情报局、司法部、财政部和国务院，保留所有同英伟达、超速国际（Megaspeed）及子公司有关的记录。
-
-標籤：黄仁勋婚外情、黄仁勋、Jensen Huang、Alice Huang、英伟达、NVIDIA
-
-
----
 ### 兀兰关卡出境车龙延伸至兀兰立交桥 预计延误逾两小时
 
 *2026-12-19 09:23｜8world*
@@ -496,7 +488,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/Screenshot%202026-12-19%20095025.png?w=800&ssl=1&quality=75" alt="兀兰关卡出境车龙上午9点半时延伸至兀兰立交桥一带。（图：陆交局OneMotoring网站）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2FScreenshot%25202026-12-19%2520095025.png%3Fitok%3DS9ANCSTc&q=75" alt="兀兰关卡出境车龙上午9点半时延伸至兀兰立交桥一带。（图：陆交局OneMotoring网站）"></div>
 
 兀兰关卡出境车龙上午9点半时延伸至兀兰立交桥一带。（图：陆交局OneMotoring网站）
 
@@ -528,7 +520,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/31/istock-2240286508.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F31%2Fistock-2240286508.jpg%3Fitok%3DNWGpKyV4&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 本地近期接连发生网络安全事故，多家机构的客户个人资料外泄。数码发展及新闻部兼保健卫生部高级政务部长陈杰豪指出，骗子可能利用外泄的个人资料，让诈骗手法更具说服力。
 
@@ -592,7 +584,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/scammers%20bts%20concert%20tickets.jpg?w=800&ssl=1&quality=75" alt="骗子利用视频通话的屏幕共享功能，盗取防弹少年团演唱会门票。（图：新加坡警察部队）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscammers%2520bts%2520concert%2520tickets.jpg%3Fitok%3DCtaAcXKD&q=75" alt="骗子利用视频通话的屏幕共享功能，盗取防弹少年团演唱会门票。（图：新加坡警察部队）"></div>
 
 骗子利用视频通话的屏幕共享功能，盗取防弹少年团演唱会门票。（图：新加坡警察部队）
 
@@ -606,7 +598,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 骗子利用屏幕共享功能 盗取BTS演唱会门票
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/scamshield_bts_concert_tickets.png?w=800&ssl=1&quality=75" alt="骗子利用屏幕共享功能 盗取BTS演唱会门票"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscamshield_bts_concert_tickets.png%3Fitok%3D2nx8XI9I&q=75" alt="骗子利用屏幕共享功能 盗取BTS演唱会门票"></div>
 
 標籤：警方、新加坡警察部队、防弹少年团、BTS、ticketmaster
 
@@ -626,7 +618,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/937799132_1623431393148818_5270156726800205620_n.jpg?w=800&ssl=1&quality=75" alt="少年旅过去两天在Facebook发文，表示目前仍需要更多人手，以确保食品礼包能及时送到有需要的家庭手中。（图：Facebook/The Boys' Brigade Share-a-Gift）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F937799132_1623431393148818_5270156726800205620_n.jpg%3Fitok%3D_6CsgZdv&q=75" alt="少年旅过去两天在Facebook发文，表示目前仍需要更多人手，以确保食品礼包能及时送到有需要的家庭手中。（图：Facebook/The Boys' Brigade Share-a-Gift）"></div>
 
 少年旅过去两天在Facebook发文，表示目前仍需要更多人手，以确保食品礼包能及时送到有需要的家庭手中。（图：Facebook/The Boys' Brigade Share-a-Gift）
 
@@ -656,7 +648,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/car_on_fire.jpeg?w=800&ssl=1&quality=75" alt="一辆汽车在快速公路上起火燃烧。（图：fb/Farizatul Firdaus）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcar_on_fire.jpeg%3Fitok%3DOvO7260d&q=75" alt="一辆汽车在快速公路上起火燃烧。（图：fb/Farizatul Firdaus）"></div>
 
 一辆汽车在快速公路上起火燃烧。（图：fb/Farizatul Firdaus）
 
@@ -680,7 +672,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/e0c16490-a11f-4161-be3f-5f27ab87fc12.jpg?w=800&ssl=1&quality=75" alt="兀兰关卡周五深夜的出境交通依然拥堵。（图：Checkpoint.sg手机应用程序）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fe0c16490-a11f-4161-be3f-5f27ab87fc12.jpg%3Fitok%3DPcdAn9E2&q=75" alt="兀兰关卡周五深夜的出境交通依然拥堵。（图：Checkpoint.sg手机应用程序）"></div>
 
 兀兰关卡周五深夜的出境交通依然拥堵。（图：Checkpoint.sg手机应用程序）
 
@@ -688,79 +680,9 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 圣诞节和元旦假期 兀兰和大士关卡料持续拥堵
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/05/screenshot-2026-11-05-163724.png?w=800&ssl=1&quality=70" alt="圣诞节和元旦假期 兀兰和大士关卡料持续拥堵"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2Fscreenshot-2026-11-05-163724.png%3Fitok%3DezbklNG4&q=75" alt="圣诞节和元旦假期 兀兰和大士关卡料持续拥堵"></div>
 
 標籤：兀兰关卡、大士关卡、通关时间、ica、Checkpoint
-
-
----
-### 武吉知马快速公路发生车祸 两人送院男司机助查
-
-*2026-12-18 22:36｜8world*
-
-摘要：武吉知马快速公路朝兀兰方向发生涉及两辆轿车的交通事故，两人送院。
-
-网传视频显示，一辆灰色轿车横在最右侧车道，车头冲上分界堤，车尾明显受损。
-
-民防部队证实，33岁男轿车司机和33岁女乘客在意识清醒的情况下被送往医院。男司机正在协助警方调查，案件仍在调查中。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_223414.png?w=800&ssl=1&quality=75" alt="武吉知马快速公路（BKE）朝兀兰方向今天(18日）晚上约7点25分发生一起交通事故。（图：Facebook/柔新关卡Both Checkpoint分享站）"></div>
-
-武吉知马快速公路（BKE）朝兀兰方向今天(18日）晚上约7点25分发生一起交通事故。（图：Facebook/柔新关卡Both Checkpoint分享站）
-
-武吉知马快速公路今天（18日）晚间发生涉及两辆轿车的交通事故，导致一男一女送院，33岁男轿车司机正在协助警方调查。
-
-警方答复《8视界新闻网》询问时表示，今晚约7点25分接获通报，指武吉知马快速公路（BKE）朝兀兰方向发生一起交通事故，涉及两辆轿车。
-
-警方说：“一名33岁男轿车司机和一名33岁女乘客在意识清醒的情况下被送往医院。”
-
-民防部队受询时也证实接获通报，并表示将两人送往兀兰医院。
-
-网民在Facebook群组“柔新关卡Both Checkpoint分享站”上传的视频显示，一辆灰色轿车横在最右侧车道，车头冲上道路中间的分界堤，车尾也明显受损，后保险杠变形。地面散落着不少玻璃和金属碎片。
-
-在灰色轿车前方不远处还停着一辆深蓝色轿车。
-
-警方表示，33岁的男轿车司机正在协助调查，调查工作仍在进行中。
-
-標籤：BKE、woodlands、accident、武吉知马快速公路、车祸、送院
-
-
----
-### 遇骗子就施“闪身步” 移民局借魔性舞步教公众防诈骗
-
-*2026-12-18 22:57｜8world*
-
-摘要：[x] 简体 繁体
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/whatsapp_image_2026-12-18_at_11.03.47_pm.jpeg?w=800&ssl=1&quality=75" alt="移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民与关卡局）"></div>
-
-移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民与关卡局）
-
-移民与关卡局借助网络爆红的魔性舞步，以轻松有趣的方式，教公众识别永久居民申请的骗局。
-
-公众若对自己的永久居民申请批准信的真伪存有疑虑，可通过移民局反馈表格求助，或拨打6391 6100联系当局核实内容。
-
-当局也强调，绝不会通过电话或信息，要求公众转账或提供银行户口的资料。
-
-遇到骗子，就来个“闪身步”！移民与关卡局借助网络爆红的魔性舞步，以轻松有趣的方式，教公众识别与永久居民申请有关的骗局。
-
-移民与关卡局（ICA）今天（18日）在Facebook上发布一个轻松视频，融入“闪身步”、“浪子踢球”和“狗熊哆嗦毛”等网络流行舞步，宣传防诈骗意识，特别是有关永久居民申请的诈骗。
-
-当局呼吁公众，若对自己的永久居民申请批准信的真伪存有疑虑，可通过移民局反馈表格求助，或拨打6391 6100联系当局核实。
-
-当局也强调，绝不会通过电话或信息，要求公众转账或提供银行户口资料。
-
-公众如果对所接获的信息是否涉及诈骗存有疑问，也可拨打ScamShield求助热线1799。
-
-標籤：移民与关卡局、Immigration & Checkpoints Authority
 
 
 ---
@@ -1034,45 +956,115 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 
 ---
-### 马国八岁马来男童游成都 当“小翻译”点餐问路还会砍价
+### 【一文看懂】亚洲医疗旅游竞争升温 马泰韩抢客 新加坡如何定位？
 
-*2026-12-18 16:05｜8world*
+*2026-12-19 08:25｜8world*
 
-摘要：马来西亚一名马来母亲送孩子读华小，8岁儿子到中国成都旅游时充当家人“小翻译”。
+摘要：新柔地铁和海外保健储蓄计划扩展在望，跨境求医或更便利；亚洲医疗旅游竞争持续升温。
 
-男童能用华语点餐、问路和与当地人交流，也成功把玩具枪从35元人民币杀价到20元人民币。
+马来西亚、泰国和韩国分别以低价地缘、医疗养生配套及韩流医美吸引国际病患，并带动旅游消费。
 
-母亲说原本只想让孩子学华语，如今见证孩子学以致用，觉得当初选择很值得。
+海外求医虽可能较便宜，但须评估医疗品质、额外费用、术后护理、保险和跨境纠纷风险。
+
+新加坡难以靠价格竞争，转向高端专科治疗；公共医疗仍优先照顾本地居民。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fcombined_16_9.jpg%3Fitok%3DZfV8IMwS&q=75" alt="马国八岁马来男童游成都，凭借华语能力帮家人点餐、问路及讨价还价。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F15%2Fistock-155388326.jpg%3Fitok%3D7bsOb1eo&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
-马国八岁马来男童游成都，凭借华语能力帮家人点餐、问路及讨价还价。（图：星洲日报）
+随着新柔地铁预计明年启用，加上我国计划扩大海外保健储蓄计划，让符合条件的国人在马来西亚指定医疗机构接受部分影像检查时使用保健储蓄，跨境求医有望更加便利。
 
-马来西亚一名马来妇女为让孩子多掌握一种语言，送孩子去华小就读。不久前，一家前往中国成都旅游，八岁儿子一路充当家人的“小翻译”，让她直呼当初的决定太值得了。
+放眼亚洲，马来西亚、泰国和韩国也积极发展医疗旅游，凭借价格、专科技术和配套服务吸引国际病患。
 
-马国媒体《星洲日报》报道，这名母亲“@afira_illya”日前通过社交媒体平台Threads分享一家人的成都旅游经历。
+亚洲医疗旅游竞争有多激烈？海外求医有哪些风险？新加坡医疗业又如何定位？
 
-她表示，就读华小的大儿子，不仅能用华语点餐、问路，还会讨价还价，让旅程更加顺畅。
+所谓医疗旅游（Medical Tourism），是指人们前往其他国家接受医疗服务，涵盖身体检查、牙科、整形美容、生育治疗，甚至癌症治疗和复杂手术等。医疗收费、等候时间和专科技术，都是病患选择出国求医的原因。
 
-更让她欣慰的是，孩子敢于主动与陌生人交流。
+马来西亚国家新闻社报道，马国今年上半年接待近89万名医疗旅客，带来17亿4000万令吉的医疗收入。
 
-在她上传的视频显示，男童在餐厅用餐时与一桌当地民众聊了起来，对方还好奇他是如何学会华语的。
+韩国去年则接待超过201万名外国病患，按年增加约72%，创下历史新高。
 
-旅途中也发生了一段有趣的插曲。男童在街上看中一把吹泡泡的玩具枪，随即用华语与摊贩讨价还价，成功将价格从35元人民币（约6新元）降至20元人民币（约4新元）。
+泰国也积极推广医疗和养生旅游，目标是在今年创造1250亿泰铢的相关收入。
 
-她形容，孩子就读华小最让她引以为傲的时刻，莫过于在中国旅游时，能够充当家人的翻译员。
+除了医疗收入，外国病患及陪同家属也能带动住宿、餐饮和交通等消费，为当地旅游业创造商机。
 
-这名母亲感叹，当初送孩子就读华小，只是希望他们学会华语，如今亲眼见证孩子学以致用，更觉得当初的选择十分值得。
+马来西亚凭借相对低廉的医疗收费，以及语言、文化和地理优势，吸引周边国家的病患。除了身体检查，马国也积极推广生育治疗及回教友善医疗服务。
 
-她透露，大儿子从幼儿园开始学习华语，两个女儿也在学习华语。
+马来西亚医疗旅游理事会指出，印尼是马国今年最大的国际病患来源国，其次是中国、孟加拉和柬埔寨。
 
-帖文引起不少网民关注，纷纷称赞男童不仅能听懂当地人的华语，还能在年纪小小的时候自信地与陌生人交流，令人欣慰。
+亚洲新闻台去年报道，一名44岁的新加坡女子到新山接受全面身体检查，花费约510新元，比在本地接受同类检查便宜近一半。
 
-標籤：马来西亚、马来人、男童、Chengdu、出国旅游
+马国也将今年定为医疗旅游年，进一步推广相关服务。
+
+马来西亚医疗旅游理事会今年11月底也与吉隆坡两家购物商场签署合作备忘录，为符合条件的国际医疗旅客提供购物优惠，希望通过结合医疗、零售及旅游服务吸引更多国际客源。
+
+泰国除了提供整形美容等医疗服务，也结合身体检查、康复护理和养生服务，凭借成熟的旅游业、国际认证医院和医疗签证等配套吸引外国病患。
+
+以曼谷康民国际医院（Bumrungrad International Hospital）为例，医院去年为来自180多个国家的外国患者提供超过60万4000次诊疗服务。
+
+当地也积极争取来自中东地区的高消费病患。泰国旅游局的数据显示，医疗旅客每趟行程平均消费超过10万泰铢，约是一般旅客的两倍。
+
+随着韩流文化风靡全球，韩国的皮肤科和整形美容服务也受到越来越多外国旅客青睐。
+
+韩国去年接待来自201个国家的外国病患，其中中国和日本病患占总人数超过六成。
+
+韩国卫生福利部数据显示，去年约131万名外国病患接受皮肤科诊疗，占外国病患总人数近63%，是最受欢迎的医疗专科，显示韩国皮肤科服务对国际病患具有吸引力。
+
+韩流文化、签证便利措施，以及当时针对整形美容服务实施的退税政策，都是推动外国病患人数增长的因素。
+
+海外医疗收费虽然可能较低，但病患也必须考虑医疗安全、额外开销和后续护理等问题。
+
+美国疾病控制与预防中心指出，各国医疗监管和感染控制标准不尽相同，海外求医主要涉及以下风险：
+
+医疗品质： 医生资质、医疗机构认证及感染控制标准可能存在差异。
+
+额外费用： 医疗配套未必涵盖所有费用，加上机票、住宿和后续治疗，实际开销可能比预期高。
+
+术后并发症： 手术后过早搭飞机可能增加血栓风险，病患回国后若出现并发症，也可能面对后续治疗问题。
+
+医疗纠纷： 各国法律和监管制度不同，跨境追责和索赔可能更加困难。
+
+有意出国求医的人应事先咨询医生、确认保险承保范围，并安排好回国后的复诊和护理。
+
+新加坡曾积极发展医疗旅游，并在2003年推出SingaporeMedicine计划，希望将我国打造为亚洲领先的医疗中心。
+
+不过，我国后来逐渐调整发展方向，新加坡旅游局自2015年起不再公布入境医疗旅客人数及相关医疗消费数据。
+
+亚洲新闻台去年报道，新元走强和医疗成本较高，使我国较难在价格方面同马来西亚和泰国竞争。部分医疗服务在邻国的收费甚至只有新加坡的三分之一。
+
+面对区域竞争，本地私人医疗机构逐渐将重点放在技术要求较高的专科治疗，包括脑神经外科、脊椎手术、心脏专科治疗和癌症质子治疗等。
+
+部分本地医疗集团也通过在海外设立医疗机构，拓展区域业务。
+
+与此同时，我国公共医疗机构仍须优先照顾本地居民的医疗需求。
+
+这意味着，新加坡与积极争取国际病患的马来西亚、泰国和韩国采取不同的发展策略。我国优先满足本地居民的医疗需求，私人医疗业则继续参与区域市场竞争。
+
+对消费者而言，海外求医不能只看价格，医疗品质、安全保障及后续护理同样重要。
+
+標籤：新柔地铁、医疗、medical tourism、马来西亚、泰国、韩国、医疗旅游业、一文看懂
+
+
+---
+### 英伟达：获特朗普政府高层官员保证后 才重新委任黄仁勋为首席执行官
+
+*2026-12-19 09:52｜8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F2026-12-03t171414z_1592937089_rc2h0paddkjv_rtrmadp_3_nvidia-ceo-congress.jpg%3Fitok%3D6lJAWz9Y&q=75" alt="黄仁勋。（图：路透社）"></div><p align="center"><em>黄仁勋。（图：路透社）</em></p>
+
+美国晶片巨头英伟达董事会透露，公司是在获得特朗普政府高层官员保证，确认黄仁勋不会对国家安全构成威胁后，才重新委任他为首席执行官。
+
+《路透社》取得英伟达董事会这个月16日致民主党参议员布克的信函。信中透露，黄仁勋上个月12日离职后，董事会部分成员和代表曾同多名政府高官，包括财政部长贝森特，讨论国家和经济安全问题。
+
+到了上个月22日，副总统万斯的国家安全顾问西姆斯（Cliff Sims）告诉董事会代表，让黄仁勋复职不会对国家安全构成威胁。英伟达隔天就宣布黄仁勋复职。
+
+不过，美国参议院反垄断小组委员会首席民主党成员布克（Booker）指出，董事会的信函完全没有提到曾声称促成黄仁勋复职的总统特朗普。他要求同董事会主席会面，并要求英伟达在明年1月3日之前回答17道问题，包括政府官员是否曾暗示黄仁勋不会被追究刑事责任。
+
+另一方面，美国参议院银行委员会主席斯科特也要求中央情报局、司法部、财政部和国务院，保留所有同英伟达、超速国际（Megaspeed）及子公司有关的记录。
+
+標籤：黄仁勋婚外情、黄仁勋、Jensen Huang、Alice Huang、英伟达、NVIDIA
 
 
 ---
@@ -1090,7 +1082,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012_0.png?w=800&ssl=1&quality=75" alt="美国纽约市布鲁克林区一条超过百年历史的地下水管爆裂。（图：美联社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_0.png%3Fitok%3DWHxWWmYb&q=75" alt="美国纽约市布鲁克林区一条超过百年历史的地下水管爆裂。（图：美联社）"></div>
 
 美国纽约市布鲁克林区一条超过百年历史的地下水管爆裂。（图：美联社）
 
@@ -2556,19 +2548,19 @@ Galaxy Z Fold8配备两颗5000万像素后置镜头，分别为广角及超广�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli6.jpg?w=800&ssl=1&quality=75" alt="（图：M Experience）"></div><p align="center"><em>（图：M Experience）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli6.jpg%3Fitok%3DGu8MpESb&q=75" alt="（图：M Experience）"></div><p align="center"><em>（图：M Experience）</em></p>
 
 想走进《千与千寻》的神隐世界，与龙猫在雨中等巴士，或是到《幽灵公主》的神秘森林寻找可爱的小精灵？吉卜力迷不用飞日本，在新加坡就能开启一场奇幻冒险！
 
 吉卜力沉浸式展览“The Story of Studio Ghibli”昨天（18日）起在滨海湾花园正式登场，展期持续至2027年7月4日。吉卜力工作室联合创办人兼制作人铃木敏夫也亲临新加坡出席开幕仪式。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli5.jpg%3Fitok%3Dx_8xe18Z&q=75"></div>
 
 占地近3500平方米的展览重现12个吉卜力动画电影世界，结合动态机械装置、多媒体投影及互动体验，让观众不再只是银幕前的旁观者，而是摇身一变，成为动画世界里的主角。
 
 从《千与千寻》、《龙猫》、《幽灵公主》，到《风之谷》、《魔女宅急便》、《哈尔的移动城堡》、《悬崖上的金鱼姬》及《苍鹭与少年》等经典作品，熟悉的角色与场景一一跃出银幕。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli.jpg%3Fitok%3DeyohOwRU&q=75"></div>
 
 还记得千寻误闯神灵世界时，那座气势磅礴的汤屋吗？
 
@@ -2584,7 +2576,7 @@ Galaxy Z Fold8配备两颗5000万像素后置镜头，分别为广角及超广�
 
 龙猫迷还可探索猫巴士、穿越以小梅邂逅两只小龙猫为灵感打造的森林隧道，以及欣赏细致还原小月和小梅住家的微缩模型，细细寻找电影里的熟悉元素。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli3.jpg%3Fitok%3Do3-Hn4-k&q=75"></div>
 
 走进《幽灵公主》的神秘杉树林，小心留意树木之间，说不定有一群小精灵正在偷偷观察你！
 
@@ -2592,7 +2584,7 @@ Galaxy Z Fold8配备两颗5000万像素后置镜头，分别为广角及超广�
 
 脚下也藏着小惊喜！随着观众迈开脚步，地面会泛起阵阵涟漪，配合大面积投影营造的森林景致，仿佛真的踏入一个万物皆有灵性的奇幻世界。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli4.jpg%3Fitok%3D143PAMLs&q=75"></div>
 
 这回见到无脸男，不必担心被他吞进肚子里，还能向他求个好彩头！
 
@@ -2602,7 +2594,7 @@ Galaxy Z Fold8配备两颗5000万像素后置镜头，分别为广角及超广�
 
 不妨把这份来自吉卜力世界的祝福带回家，作为迎接新一年的特别纪念！
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli2.jpg%3Fitok%3D1pnm4C3s&q=75"></div>
 
 吉卜力周边收藏控注意！配合展览开幕，主办方特别携手日本服饰品牌UNIQLO推出集章活动，让观众在探索动画世界之余，也能体验寻宝乐趣。
 
@@ -2612,13 +2604,13 @@ Galaxy Z Fold8配备两颗5000万像素后置镜头，分别为广角及超广�
 
 The Story of Studio Ghibli 日期： 12月18日 - 2027年7月4日 时间： 11am – 7pm 地点： West Lawn, Gardens by the Bay（18 Marina Gardens Drive, Singapore 018953） 票价： • 新加坡公民及永久居民：成人$39，优惠票$29 • 普通门票（非高峰时段）：成人$49，优惠票$43 • 普通门票（高峰时段）：成人$55，优惠票$49 优惠票适用于65岁及以上年长者，以及3岁至12岁儿童。 购票及详情： https://storyofstudioghibli.com
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/12/20260912_ls_travel_studio_ghibli_singapore.jpg?w=800&ssl=1&quality=75" alt="沉浸式展览“The Story of Studio Ghibli” 新加坡滨海湾花园全球首展"></div><p align="center"><em>沉浸式展览“The Story of Studio Ghibli” 新加坡滨海湾花园全球首展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F12%2F20260912_ls_travel_studio_ghibli_singapore.jpg%3Fitok%3DcnppXmcq&q=75" alt="沉浸式展览“The Story of Studio Ghibli” 新加坡滨海湾花园全球首展"></div><p align="center"><em>沉浸式展览“The Story of Studio Ghibli” 新加坡滨海湾花园全球首展</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/16/20260716_ls_japan_main.jpg?w=800&ssl=1&quality=75" alt="从PokéPark到Ghibli Park，日本10大人气景点抢票攻略"></div><p align="center"><em>从PokéPark到Ghibli Park，日本10大人气景点抢票攻略</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2F20260716_ls_japan_main.jpg%3Fitok%3D0RmNTrhD&q=75" alt="从PokéPark到Ghibli Park，日本10大人气景点抢票攻略"></div><p align="center"><em>从PokéPark到Ghibli Park，日本10大人气景点抢票攻略</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/25/20241025_ls_studio-ghibli-adventure-stamp-trail_03.jpg?w=800&ssl=1&quality=75" alt="到MBS探寻Studio Ghibli的踪迹！"></div><p align="center"><em>到MBS探寻Studio Ghibli的踪迹！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F25%2F20241025_ls_studio-ghibli-adventure-stamp-trail_03.jpg%3Fitok%3D_-Uz-xUB&q=75" alt="到MBS探寻Studio Ghibli的踪迹！"></div><p align="center"><em>到MBS探寻Studio Ghibli的踪迹！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/03/20241003_ls_the-world-of-studio-ghibli_01_0.jpg?w=800&ssl=1&quality=75" alt="走进Studio Ghibli的世界 现实与魔法交融"></div><p align="center"><em>走进Studio Ghibli的世界 现实与魔法交融</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F03%2F20241003_ls_the-world-of-studio-ghibli_01_0.jpg%3Fitok%3DL27cZpFM&q=75" alt="走进Studio Ghibli的世界 现实与魔法交融"></div><p align="center"><em>走进Studio Ghibli的世界 现实与魔法交融</em></p>
 
 ---
 
@@ -2712,39 +2704,39 @@ Natureland Plus也推出高压氧治疗、红光热石墨烯胶囊和生物能�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_1.jpg?w=800&ssl=1&quality=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_1.jpg%3Fitok%3D2-kFcdM-&q=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_2.jpg%3Fitok%3D49crr7Kd&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_3.jpg%3Fitok%3DW7eaDF3E&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_4.jpg%3Fitok%3DlvswMj2q&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_5.jpg%3Fitok%3DlBPL5_g3&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_6.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_6.jpg%3Fitok%3DjeoKTYN9&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_7.jpg%3Fitok%3Dos6r8o5K&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_8.jpg%3Fitok%3Dp8j-nnRn&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_9.jpg%3Fitok%3DHsQ2rzUT&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_10.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_10.jpg%3Fitok%3Dhb-yZWz1&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_11.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_11.jpg%3Fitok%3DsfwJCbn2&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_12.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_12.jpg%3Fitok%3D2oX1ZI3p&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_13.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_13.jpg%3Fitok%3D9GgmbRSS&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_14.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_14.jpg%3Fitok%3D5MDpYhrM&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_15.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_15.jpg%3Fitok%3Dt58NQjA-&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_16.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_16.jpg%3Fitok%3DNMmZ_4R9&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_17.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_natureland-plus-_17.jpg%3Fitok%3DP-wECHvi&q=75"></div>
 
 做SPA按摩也可以很“未来感”！Natureland在Paragon开设全新旗舰店Natureland Plus，占地超过4600 ft²，标榜为新加坡最大的AI机器人养生目的地，把AI机器人理疗、高压氧舱、红光热石墨烯胶囊等新科技，与品牌一向擅长的人手按摩结合在一起。
 
@@ -2774,6 +2766,162 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 
 ---
+### 息影27年屡传死讯！TVB前绿叶罗青浩移居泰国近况曝光
+
+*2026-12-19 15:14｜vibes by 8world*
+
+摘要：TVB前演员罗青浩自1999年淡出演艺圈并移居泰国后鲜少露面，近日与杨绍鸿在曼谷聚餐合照曝光，71岁的他精神不错，生活状态受关注。
+
+对于多年屡被误传死讯，罗青浩表示早已看开，笑称“无所谓”，更认为最重要的是身体健康、平安快乐，也感谢老友关心。
+
+曾演出《赌神》、《流氓大亨》等作品的罗青浩，离开演艺圈后做过出版社、纸盒厂等工作，近年在泰国转行送快递，过着自在低调的生活。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_law-ching-ho.jpg%3Fitok%3DH3etM57k&q=75"></div>
+
+（综合讯）TVB前绿叶罗青浩（原名罗清浩）曾参演《赌神》、《流氓大亨》等多部经典影视作品。自1999年淡出演艺圈并移居泰国后，他鲜少公开露面，多年来更屡被误传死讯。资深传媒人杨绍鸿日前到曼谷旅游，特地相约老友叙旧，并晒出两人的合照，让罗青浩的近况再度受到关注。
+
+杨绍鸿此行特地约罗青浩到当地的“阿一鲍鱼”餐厅聚餐。从合照可见，71岁的罗青浩精神奕奕，脸上不见太多岁月痕迹。他头戴浅灰色鸭舌帽，配上透明细框眼镜，身穿印有黄色笑脸图案的T恤，手腕还戴着智能手表，打扮年轻又时髦。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_law-ching-ho2.png%3Fitok%3DhX0fDXOp&q=75"></div>
+
+蓄着灰白胡子的他，比昔日更显壮硕，手臂线条结实，气色红润，整体状态相当不错。
+
+罗青浩息影后生活低调，2018年TVB重播经典剧集《流氓大亨》时，网上一度盛传他已经离世，好友吴启华及经纪人郑燕玲当时还特地出面澄清。
+
+杨绍鸿透露，两人聚餐时也聊起多次被误传死讯一事，罗青浩对此早已看开，更笑称“无所谓”。
+
+他并不在意外界如何议论，认为最重要的是自己身体健康、平安快乐，如今在泰国生活得舒心自在，也十分感激老朋友们一直以来的关心。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_law-ching-ho3.jpg%3Fitok%3DqNTwq8HJ&q=75"></div>
+
+罗青浩自1980年代起活跃于香港影视圈，曾参演《城市故事》、《流氓大亨》等剧集，也在周润发主演的经典电影《赌神》中饰演销魂别墅负责人“排骨”，是不少观众熟悉的荧幕面孔。
+
+1999年告别演艺圈后，罗青浩尝试过不同领域的工作，先后在出版社及纸盒厂任职，近年则受泰国老友邀约，转行从事快递工作。
+
+在他看来，人生不必一辈子从事同一份工作。他向来喜欢尝试新鲜事物，只要有合适的机会，便乐于体验不同的人生。
+
+谈及昔日的演艺生涯，罗青浩坦言已无留恋。他当年通过比赛踏入演艺圈，不像艺员训练班出身的演员，有前辈和导师从旁指点，自己也不习惯依靠人际关系谋求发展。
+
+如今远离娱乐圈的纷纷扰扰，罗青浩在泰国过着随遇而安的生活，少了名利场上的竞争，多了一份自在与从容。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：罗青浩、Law Ching-Ho
+
+
+---
+### 理想混蛋提前与狮城“小混蛋”欢庆圣诞、新年，鸡丁爆料建廷将推出写真集！
+
+*2026-12-19 10:50｜林家豪*
+
+摘要：台湾乐团理想混蛋19日在新传媒剧院举行“不是因为天气晴朗才见面”演唱会，带着新专辑《偶像包袱》回归狮城，并以多首作品掀起全场合唱。
+
+新加坡是理想混蛋2022年首次海外演出地，这次适逢成军9周年，也是2026年最后一场专场，乐团特别献唱新加坡限定《平衡木》圣诞版。
+
+理想混蛋全场妙语连珠，点歌、合唱、录视频样样配合，还提前带观众倒数迎接2027年；乐团也表示期待明年10周年再度来新开唱。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_01.jpg%3Fitok%3DIwx8A2tQ&q=75" alt="20261219 ent bestards 01"></div><p align="center"><em>20261219 ent bestards 01</em></p>
+
+（图：CK Star Entertainment ）
+
+（图：CK Star Entertainment ）
+
+台湾人气创作乐团理想混蛋再度来新开唱！他们带着全新专辑《偶像包袱》回归狮城，于昨天（18日）在新传媒剧院举行“不是因为天气晴朗才见面”演唱会。除了献上新加坡限定曲目，团员们妙语连珠、宠粉有求必应，让“小混蛋”（粉丝昵称）度过一个充满欢笑与惊喜的夜晚。
+
+演唱会一开场，主唱鸡丁、吉他手阿哲和建廷，以及鼓手可沛以一身全黑酷炫造型登场，率先带来节奏强劲的《天真世界的叛徒》，紧接着献唱《离开的一路上》，引发全场大合唱。
+
+4名成员随后轮流自我介绍，还不忘秀英文与狮城“小混蛋”互动。可沛更透露自己的英文名字其实是Patrick，艺名则是Look，还入乡随俗，用Singlish向台下歌迷喊话：“You guys are so sexy sia！”
+
+鸡丁感慨距离上一次在新加坡举办专场演唱会已有一段时间，直言团员们期待这一天已久。而理想混蛋也准备了新加坡站独有的惊喜，让“小混蛋”一起揭开这个有趣又好玩的夜晚。
+
+鸡丁也感性表示，理想混蛋的成员当初因学校吉他社而结缘，从未想过有一天能推出自己的专辑、举办演唱会，甚至一路唱到新加坡。
+
+他坦言，新加坡对理想混蛋有着特别的意义，因为2022年乐团首次到海外演出，就是来到新加坡，因此每次回来都有不一样的心情。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_08.jpg%3Fitok%3D9FeOVdRW&q=75" alt="（图：CK Star Entertainment ）"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_07.jpg%3Fitok%3D0-f1EwSo&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_06.jpg%3Fitok%3Ddp2fC1-S&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_10.jpg%3Fitok%3DhOGRzX9X&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_05.jpg%3Fitok%3DfE6N766d&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_04.jpg%3Fitok%3DxRiEhtau&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_09.jpg%3Fitok%3DA0gi8JUv&q=75"></div>
+
+适逢理想混蛋成军9周年，新加坡站也是乐团2026年最后一场专场演唱会，4名成员不仅邀请歌迷一起庆生，更特别带来新加坡限定的《平衡木》圣诞版，提前与狮城“小混蛋”欢庆佳节。
+
+团员还在台上化身爱情顾问，鼓励处于暧昧阶段的歌迷趁机告白，意外发现台下竟有一对当天刚结婚的新人，让鸡丁直呼感动。
+
+来到歌迷最期待的点歌环节，理想混蛋出题考验粉丝对乐团歌曲的熟悉程度，可沛还搞笑提醒大家不要点唱BTS的歌曲。
+
+鸡丁笑说：“谢谢你们来看Bestards，BTS！”更自称4人是“混蛋少年团”，逗得全场笑声不断。一名昵称“面包”的资深男歌迷成功获得点歌机会，不仅主动要求鸡丁清唱《被你讨厌也没关系》，还如愿与偶像合唱。
+
+理想混蛋在点歌环节更是对“小混蛋”有求必应，除了满足歌迷的点歌心愿，还应一名女粉丝要求录制视频，督促对方用功读书，展现宠粉的一面。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_03.jpg%3Fitok%3DT_QmRTrS&q=75"></div>
+
+（图：CK Star Entertainment ）
+
+来到encore环节，理想混蛋接连带来《在地球爆炸之前》、《一样会爱上你》、《什么什么》及《一定会的》。团员们与狮城“小混蛋”玩得意犹未尽，直呼现场有种提前跨年的感觉，更带领全场一起倒数，齐喊“Happy New Year”，提前迎接2027年。
+
+吉他手建廷曾在演唱会上破例裸着上身弹奏吉他，大秀健硕身材，鸡丁更在台上爆料，建廷已答应在理想混蛋成军10周年时推出写真集！
+
+鸡丁甚至搞笑地为本地歌迷出谋划策，笑称届时可以请台湾朋友帮忙代购写真集，或直接将写真集运来新加坡，逗乐全场。
+
+演唱会接近尾声，理想混蛋感谢歌迷一路以来的支持，并期待明年迎来成军10周年之际，再度来新开唱。虽然这次的歌单难免有遗珠之憾，但理想混蛋用音乐带来感动，以幽默互动带来欢笑，让这个夜晚格外难忘。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_02.jpg%3Fitok%3D8_EpnIt2&q=75"></div>
+
+（图：CK Star Entertainment ）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261216_ent_bestards.jpg%3Fitok%3DLX2MO2ha&q=75" alt="理想混蛋10年来相爱相杀，新加坡演出要拿榴梿当惩罚！"></div><p align="center"><em>理想混蛋10年来相爱相杀，新加坡演出要拿榴梿当惩罚！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F07%2F20261007_ent_bestards_01.jpg%3Fitok%3D97rWi3Wb&q=75" alt="“不是因为天气晴朗才见面”，台湾乐团理想混蛋12月来新开唱！"></div><p align="center"><em>“不是因为天气晴朗才见面”，台湾乐团理想混蛋12月来新开唱！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F16%2F20250716_ent_groovedriver_01.jpg%3Fitok%3DmuheiB99&q=75" alt="GrooveDriver音乐节回归，Henry Moodie、理想混蛋、Karencici等海内外歌手接力开唱！"></div><p align="center"><em>GrooveDriver音乐节回归，Henry Moodie、理想混蛋、Karencici等海内外歌手接力开唱！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F24%2F20250324_ent_bestards_01.jpg%3Fitok%3DVBeqmvii&q=75" alt="一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲"></div><p align="center"><em>一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：理想混蛋、bestards、可沛、鸡丁、建廷、阿哲
+
+
+---
 ### 误以为好友手机有问题还摔下楼梯，童爱玲患上眼疾动手术！
 
 *2026-12-19 14:01｜vibes by 8world*
@@ -2788,7 +2936,7 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_eileen-tung.jpg?w=800&ssl=1&quality=75" alt="（图：艺人社媒）"></div><p align="center"><em>（图：艺人社媒）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_eileen-tung.jpg%3Fitok%3DPYtuJHLw&q=75" alt="（图：艺人社媒）"></div><p align="center"><em>（图：艺人社媒）</em></p>
 
 （综合讯）港星童爱玲惊传眼睛出状况！她昨天（18日）深夜在IG发文透露，自己因右眼黄斑部出血及肿胀接受手术。起初不知视力出现异常的她，还误以为是朋友的手机保护膜有问题，甚至在拍照时不慎摔下楼梯。
 
@@ -2846,7 +2994,7 @@ GMMTV证实，Santa伤及头部、下巴及右侧胸部，现由医护人员照�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_santa.jpg?w=800&ssl=1&quality=75" alt="（图：艺人社媒）"></div><p align="center"><em>（图：艺人社媒）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_santa.jpg%3Fitok%3DOspA4bjW&q=75" alt="（图：艺人社媒）"></div><p align="center"><em>（图：艺人社媒）</em></p>
 
 （综合讯）泰国人气4人男团JASP.ER演唱会前一天，竟传出舞台意外！
 
@@ -2854,7 +3002,7 @@ JASP.ER原定昨天（18日）起在曼谷IMPACT Arena举行一连3场“JASP.ER
 
 所属经纪公司GMMTV昨天发声明证实，Santa于前天晚上彩排时意外受伤，伤势主要集中在头部、下巴及右侧胸部，目前正接受医护人员照料。考虑到艺人的健康状况，公司决定将3场演唱会延期，新的演出日期及退票安排将另行公布，并呼吁歌迷妥善保留门票及购票凭证。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_jasper.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_jasper.png%3Fitok%3DL-fsKvfg&q=75"></div>
 
 据泰媒报道，Santa疑似在准备踏入后台升降设备时，因设备出现状况而摔伤，导致下巴撕裂伤及头部受到撞击。所幸他并未失去意识，事发后仍能正常对话，并指出身体疼痛的部位，随后留院接受详细检查。
 
@@ -2864,7 +3012,7 @@ JASP.ER原定昨天（18日）起在曼谷IMPACT Arena举行一连3场“JASP.ER
 
 想到不少歌迷早已订好机票、酒店及演唱会门票，满心期待赴约却扑了个空，Santa坦言十分自责与遗憾。他不仅深深鞠躬向歌迷道歉，也承诺会乖乖养伤，待身体恢复后，再与大家相约舞台。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/02/20260902_ls_ralph-lauren-3.jpg?w=800&ssl=1&quality=75" alt="Ralph Lauren全新“Ralph's Club New York”香水登陆狮城！泰星Perth & Santa即将现身会粉丝"></div><p align="center"><em>Ralph Lauren全新“Ralph's Club New York”香水登陆狮城！泰星Perth & Santa即将现身会粉丝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F02%2F20260902_ls_ralph-lauren-3.jpg%3Fitok%3DtCmCuqUg&q=75" alt="Ralph Lauren全新“Ralph's Club New York”香水登陆狮城！泰星Perth & Santa即将现身会粉丝"></div><p align="center"><em>Ralph Lauren全新“Ralph's Club New York”香水登陆狮城！泰星Perth & Santa即将现身会粉丝</em></p>
 
 ---
 
@@ -2896,7 +3044,7 @@ JASP.ER原定昨天（18日）起在曼谷IMPACT Arena举行一连3场“JASP.ER
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_dune-part-3-paul.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_dune-part-3-paul.png%3Fitok%3D3eFvthCY&q=75"></div>
 
 （综合讯）好莱坞科幻大片 “Dune: Part Three” 原定12月31日在中国上映，不料北京、上海、广州等多地影院昨天（18日）突然取消试映场次，并安排退票。据悉，风波疑与服装设计师Jacqueline West谈及男主角戏服设计灵感时，提及达赖喇嘛有关。
 
@@ -2912,9 +3060,9 @@ JASP.ER原定昨天（18日）起在曼谷IMPACT Arena举行一连3场“JASP.ER
 
 消息传出后，大批中国大陆影迷涌入电影官方微博留言，要求片方尽快展开危机公关，甚至喊话开除服装设计师。还有上海影迷担心电影最终撤档，急忙更改行程，打算元旦飞往香港观影。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_01.jpg?w=800&ssl=1&quality=75" alt="20261216 ent dunepart3 01"></div><p align="center"><em>20261216 ent dunepart3 01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_01.jpg%3Fitok%3DIO9rr16w&q=75" alt="20261216 ent dunepart3 01"></div><p align="center"><em>20261216 ent dunepart3 01</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_ent_dune_01.jpg?w=800&ssl=1&quality=75" alt="“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头"></div><p align="center"><em>“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_01.jpg%3Fitok%3DIt_y4gZR&q=75" alt="“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头"></div><p align="center"><em>“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头</em></p>
 
 ---
 
@@ -2946,7 +3094,7 @@ JASP.ER原定昨天（18日）起在曼谷IMPACT Arena举行一连3场“JASP.ER
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_carina-lau.jpg?w=800&ssl=1&quality=75" alt="（图：艺人社媒）"></div><p align="center"><em>（图：艺人社媒）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_carina-lau.jpg%3Fitok%3D1BtriNCn&q=75" alt="（图：艺人社媒）"></div><p align="center"><em>（图：艺人社媒）</em></p>
 
 （综合讯） 刘嘉玲 12月8日迎来61岁生日，一向在演艺圈拥有好人缘的她，生日饭局一场接一场！继早前与老公梁朝伟、侄子刘兆恩及好友何超琼庆祝后，近日再获杨千嬅、丁子高夫妇悉心安排生日聚会，与一众好友欢聚。
 
@@ -2958,13 +3106,13 @@ JASP.ER原定昨天（18日）起在曼谷IMPACT Arena举行一连3场“JASP.ER
 
 虽然杨千嬅与刘嘉玲鲜少在幕前合作，但两人私下交情甚笃，近年来也经常出现在彼此的生日饭局及私人聚会上。今年2月，杨千嬅低调庆祝52岁生日，刘嘉玲也亲自到场送上祝福，并在社媒分享合照。丁子高与刘嘉玲同样交情不浅，除了不时相约聚会，还会一起跑步。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ent_carina-lau_01.jpg?w=800&ssl=1&quality=65" alt="被问王菲、谢霆锋悄悄返京行踪！刘嘉玲回应被赞超有分寸感"></div><p align="center"><em>被问王菲、谢霆锋悄悄返京行踪！刘嘉玲回应被赞超有分寸感</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_carina-lau_01.jpg%3Fitok%3D6W9Y5E19&q=65" alt="被问王菲、谢霆锋悄悄返京行踪！刘嘉玲回应被赞超有分寸感"></div><p align="center"><em>被问王菲、谢霆锋悄悄返京行踪！刘嘉玲回应被赞超有分寸感</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261212_ent_carina-lau-tony-leung_01.jpg?w=800&ssl=1&quality=75" alt="牵手梁朝伟放闪！刘嘉玲甜曝61岁生日收大礼：很感动"></div><p align="center"><em>牵手梁朝伟放闪！刘嘉玲甜曝61岁生日收大礼：很感动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261212_ent_carina-lau-tony-leung_01.jpg%3Fitok%3DPw45Kip0&q=75" alt="牵手梁朝伟放闪！刘嘉玲甜曝61岁生日收大礼：很感动"></div><p align="center"><em>牵手梁朝伟放闪！刘嘉玲甜曝61岁生日收大礼：很感动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/31/20260831_ent_carina-lau-1.jpg?w=800&ssl=1&quality=75" alt="刘嘉玲带建筑师侄子赴百亿豪门派对！与已故赌王傅老榕孙子傅厚民同框"></div><p align="center"><em>刘嘉玲带建筑师侄子赴百亿豪门派对！与已故赌王傅老榕孙子傅厚民同框</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F31%2F20260831_ent_carina-lau-1.jpg%3Fitok%3DJKprg6qD&q=75" alt="刘嘉玲带建筑师侄子赴百亿豪门派对！与已故赌王傅老榕孙子傅厚民同框"></div><p align="center"><em>刘嘉玲带建筑师侄子赴百亿豪门派对！与已故赌王傅老榕孙子傅厚民同框</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/18/20260818_ent_carina-lau-stephen-chow.jpg?w=800&ssl=1&quality=75" alt="刘嘉玲想牵线周星驰、梁朝伟合作拍片，星爷8字回应！"></div><p align="center"><em>刘嘉玲想牵线周星驰、梁朝伟合作拍片，星爷8字回应！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F18%2F20260818_ent_carina-lau-stephen-chow.jpg%3Fitok%3DI2OERNBO&q=75" alt="刘嘉玲想牵线周星驰、梁朝伟合作拍片，星爷8字回应！"></div><p align="center"><em>刘嘉玲想牵线周星驰、梁朝伟合作拍片，星爷8字回应！</em></p>
 
 ---
 
@@ -3035,58 +3183,6 @@ JASP.ER原定昨天（18日）起在曼谷IMPACT Arena举行一连3场“JASP.ER
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：王菲、Faye Wong
-
-
----
-### 汤唯高龄产二胎后首露面，状态大获赞！
-
-*2026-12-19 08:54｜vibes by 8world*
-
-摘要：汤唯今年7月诞下二胎儿子后鲜少公开现身，12月16日终于在上海以Burberry代言人身份出席活动，成为她产后首次公开亮相。
-
-汤唯以中短发、灰蓝色风衣和深棕色长靴现身，现场生图曝光后引发讨论，多数网民称赞她气色佳、状态稳。
-
-除了专注家庭，汤唯也未停下工作步伐；据传她有望于2027年初再与朴赞郁合作，出演惊悚片“The Brigands of Rattlecreek”。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_en_t_tang-wei.jpg%3Fitok%3DHuYeiSEZ&q=75"></div>
-
-（综合讯）中国女星 汤唯 2014年与韩国导演金泰勇结婚， 今年7月迎来二胎儿子后 ，便鲜少公开露面，专心陪伴家人。时隔5个月，46岁的汤唯于12月16日现身上海出席品牌活动，这也是她产后首度公开亮相，吸引媒体关注。现场未经修图的照片在网上曝光后掀起热议，不少网民大赞她气色红润、状态极佳，直呼完全看不出刚生完孩子！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_tang-wei3.png%3Fitok%3DWKc-27B8&q=75" alt="汤唯在现场未经修图的照片网上曝光。（图：微博）"></div>
-
-汤唯在现场未经修图的照片网上曝光。（图：微博）
-
-汤唯当天以品牌代言人身份出席Burberry开幕活动，一头利落的中短发，搭配灰蓝色风衣及深棕色长靴，尽显知性干练气质。面对镜头，她全程笑容灿烂，精神饱满，即使在未经修饰的镜头下，依旧魅力十足。虽然有少数网民认为她身形较以往丰腴，但更多人盛赞她状态在线，举手投足间散发自然大方的迷人气质。
-
-尽管再度升格当妈，汤唯似乎无意放慢演艺事业的步伐。据传，她有望于2027年初再度携手曾合作电影《分手的决心》的韩国名导朴赞郁，参演他执导的惊悚电影“The Brigands of Rattlecreek”。
-
-该片演员阵容相当亮眼，包括Matthew McConaughey、Austin Butler及Pedro Pascal等好莱坞男星。消息一出，也让不少影迷对汤唯重返大银幕充满期待。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F22%2F20260722_ent_tang-wei-cover.jpg%3Fitok%3DBm7UWMnl&q=75" alt="汤唯升格二宝妈，喜晒一家四口牵手照！"></div><p align="center"><em>汤唯升格二宝妈，喜晒一家四口牵手照！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F04%2F20260604_ent_tang-wei4.jpg%3Fitok%3DZurRRg58&q=75" alt="汤唯46岁怀二胎状态好好！暂停收粉丝来信原因曝光"></div><p align="center"><em>汤唯46岁怀二胎状态好好！暂停收粉丝来信原因曝光</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F29%2F20260429_ent_tangwei_01.jpg%3Fitok%3D55YEfQiB&q=75" alt="发文证实怀二胎，汤唯：家里要多匹小马驹了"></div><p align="center"><em>发文证实怀二胎，汤唯：家里要多匹小马驹了</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F27%2F20260427_ent_tang-wei.jpg%3Fitok%3D366-3abf&q=75" alt="被疯猜怀二胎，46岁汤唯大肚子藏不住了！"></div><p align="center"><em>被疯猜怀二胎，46岁汤唯大肚子藏不住了！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：汤唯、Tang Wei
 
 
 ---
@@ -3645,76 +3741,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：理想混蛋、bestards、可沛、鸡丁、建廷、阿哲
-
-
----
-### 三代歌神，都让我们遇上了！谁，才是王中之王？
-
-*2026-12-15 13:51｜高明*
-
-香港“歌神”，公认的只有3个名字：许冠杰、张学友、陈奕迅。虽然他们并非官方册封，却分别代表了香港乐坛3个无可替代的黄金时代。如果非要选出一位“王中之王”，究竟谁最有资格？
-
-摘要：文章以许冠杰、张学友、陈奕迅为香港3代“歌神”代表，梳理他们如何分别定义粤语流行乐的不同黄金时代。
-
-许冠杰打破粤语歌边缘地位，以本土题材和创新编曲开路，并率先登上红磡体育馆，奠定香港流行文化基础。
-
-张学友凭唱功、专辑《吻别》、音乐剧《雪狼湖》和世界巡演纪录，成为香港乐坛公认的实力与舞台标杆。
-
-陈奕迅则在数码时代以叙事感和共情力见长，兼具金曲奖认可与国际巡演号召力；文章认为3人各有时代意义，无需硬分高下。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_music_three-generations-of-cantopop-legends-who-reigns-supreme_01.jpeg%3Fitok%3DD-rS1IrY&q=75"></div>
-
-香港“歌神”，公认的只有3个名字：许冠杰、张学友、陈奕迅。
-
-虽然他们并非官方册封，却分别代表了香港乐坛3个无可替代的黄金时代。
-
-如果非要选出一位“王中之王”，究竟谁最有资格？
-
-1970年代以前，香港乐坛以英语歌和华语歌为主流，粤语歌往往被视为登不了大雅之堂的“俚曲”。身为香港大学高材生的许冠杰，却打破阶层壁垒，大胆以地道广东话创作，将西方摇滚与民谣编曲融入其中，把市井生活、社会百态与打工仔的辛酸写进旋律，彻底改写了香港音乐史。
-
-从《半斤八两》幽默道尽小人物心声，到《浪子心声》、《双星情歌》尽显人生哲理与古典诗意，他的作品不仅创下白金唱片销量奇迹，更在1983年成为首位踏上香港红磡体育馆举行个人演唱会的歌手，开启了香港“红馆时代”的序幕。他不是在顺应潮流，而是亲手开辟了粤语流行曲的新纪元，奠定了香港本土流行文化的根基，更在1985年获颁象征香港乐坛最高荣誉的“金针奖”。
-
-1990年代香港唱片工业鼎盛，“四大天王”叱咤风云，张学友则是公认的实力派巅峰。他音域宽广、气息稳如磐石，独特的“兰花指”与极具辨识度的颤音成为乐坛标志。无论是《吻别》、《祝福》、《每天爱你多一些》、《只想一生跟你走》等深情金曲，还是《饿狼传说》等狂野快歌，他都能用声音赋予极强的戏剧张力。
-
-在商业与舞台成就上，张学友更是创下多项惊世纪录：1993年发行的专辑《吻别》全球销量改写了华语唱片史；1995年夺得世界音乐大奖“全球销量最高亚洲歌手”及“最高销量华人歌手”殊荣；2010至2012年的《1/2世纪世界巡回演唱会》在12个月内吸引逾204万名观众，打破吉尼斯世界纪录。此外，他倾注心血创作并主演的华语原创音乐剧《雪狼湖》连演逾百场，为华语流行乐坛树立了难以逾越的艺术高度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_music_three-generations-of-cantopop-legends-who-reigns-supreme_02.jpeg%3Fitok%3DJxwL8ps0&q=75"></div>
-
-千禧年后，实体唱片式微、数码音乐兴起，陈奕迅在乐坛转型期脱颖而出。他不靠炫技或飙高音，而是凭对情绪的精准拿捏与叙事感极强的声线，把歌曲背后的故事直接唱进听众心坎里。《浮夸》唱出小人物渴望被看见的呐喊；《富士山下》道尽爱情里的释怀与遗憾；《好久不见》则在平淡中涌动着久别重逢的复杂心绪。
-
-与林夕、黄伟文等词人携手，他将流行歌的触角延伸至孤独、人性与现代都市焦虑，并大胆横跨摇滚、爵士与实验音乐。在奖项与影响力上，陈奕迅三度夺得台湾金曲奖“最佳国语男歌手奖”，也是首位获此殊荣的香港男歌手，更是至今唯一一位拿下金曲奖“年度专辑奖”的香港歌手；同时横扫香港各大颁奖礼大满贯，成为继前辈之后首位在英国伦敦O2体育馆开唱门票秒杀的华人歌手，用巡演足迹证明了新世代粤语乐坛的全球生命力。
-
-其实，3位歌神分属不同时代，各自回应了不同年代听众的灵魂需求，本就无需硬分高下。
-
-论开天辟地的历史功绩，非许冠杰莫属，没有他就没有后来的粤语歌盛世；论无懈可击的唱功、唱片销量与巡演纪录，张学友是难以逾越的教科书；论直击人心的共情力、金曲奖艺术认可与音乐广度，陈奕迅则唱尽了现代人的喜怒哀乐。
-
-从许冠杰到张学友，再到陈奕迅，他们串联起了几代人的集体记忆。 在你心中，谁又是那位真正的“王中之王”呢？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2F20260826_ent_e-news_about-super-stars01.jpeg%3Fitok%3D4_IVevA2&q=75" alt="“天皇巨星”听起来有点过时？还是“天王”、“天后”历久不衰！"></div><p align="center"><em>“天皇巨星”听起来有点过时？还是“天王”、“天后”历久不衰！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ent_e-news_the-best-time-of-the-four-heavenly-kings_01.jpeg%3Fitok%3DSfvBVNxp&q=75" alt="回到四大天王颜值巅峰期 张学友只需一支麦克风，其他3王各有“帅”伤力！"></div><p align="center"><em>回到四大天王颜值巅峰期 张学友只需一支麦克风，其他3王各有“帅”伤力！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_music_they-sing-perfectly-like-listenting-to-cd.jpeg%3Fitok%3DjRldQ67n&q=75" alt="单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？"></div><p align="center"><em>单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：歌神、华语乐坛、华人娱乐圈、许冠杰、sam hui、Jacky Cheung、张学友、陈奕迅、Eason Chan
 
 
 ---
