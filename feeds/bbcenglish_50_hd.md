@@ -214,8 +214,8 @@ Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woma
 
 
 ---
-### Steve McClaren takes interim charge of Rotherham after Bruce sacking
+### McClaren takes interim charge of Rotherham after Bruce sacking
 
 *2026-12-19 20:35*
 
-League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.
+League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.

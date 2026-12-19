@@ -390,7 +390,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：狄亞士-卡奈、馬杜洛、委內瑞拉、古巴、美國有線電視新聞網、川普
+標籤：馬杜洛、委內瑞拉、古巴、美國有線電視新聞網、川普
 
 
 ---

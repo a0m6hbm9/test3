@@ -82,7 +82,7 @@ Officials from ICC member states say they will immediately address the issue of 
 ---
 ### N.Korea's Workers' Party Central Committee meeting begins
 
-*2026-12-19 18:53*
+*2026-12-20 04:16*
 
 <div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94360_E0000292803_L.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -156,9 +156,9 @@ The government says subsequent earthquake advisories will likely be issued once 
 ---
 ### Ex-abductee seeks public support for other victims' return
 
-*2026-12-19 23:40*
+*2026-12-20 04:19*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94418_E0000292236_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94418_E0000293058_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 A Japanese national who was abducted by North Korea and returned to Japan years later has called for public support for the return of all the abductees.
 
@@ -328,221 +328,97 @@ The EU and India already trade over 190 billion dollars worth of goods and servi
 ---
 ### Japan issues guidelines on election disinformation, AI
 
-*2026-12-18 19:26*
+*2026-12-18 19:26｜NHK (Japan Broadcasting Corporation)*
 
 Election campaigns in Japan face a growing problem of slanderous or false information about candidates or political parties spreading on social media.
 
-Japan's Internal Affairs and Communications Ministry released a set of guidelines on Dec. 15 outlining recommended measures that social media platform operators can take to address the problem.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93463_E0000289188_L.jpg?w=1200&ssl=1&quality=75"></div>
 
-The guidelines will take effect on March 1, 2027, ahead of unified local elections in April.
+Japan's Internal Affairs and Communications Ministry released a set of guidelines on Dec. 15 outlining recommended measures that social media platform operators can take to address the problem. The guidelines will take effect on March 1, 2027, ahead of unified local elections in April.
 
 During the campaign for the Lower House election in February, AI-generated fake videos criticizing specific political parties spread widely on social media platforms like Facebook, YouTube and TikTok, which have become easy-to-use sources of information.
 
-What do the guidelines recommend?
+The ministry's guidelines are directed at the operators of these platforms. Social media platforms often have systems that pay people who post comments or videos. The financial reward is based on the number of views they receive. The new guidelines call for a rigorous screening of users eligible for payment. They also call for denying payments in cases where posted information could undermine the fairness of an election.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93463_E0000290133_L.jpg?w=1200&ssl=1&quality=75" alt="Image 1: Japan issues guidelines on election disinformation, AI"></div><p align="center"><em>Image 1: Japan issues guidelines on election disinformation, AI</em></p>
+The guidelines also say social media platforms should have systems that identify AI-generated content and label it as such to help users recognize it. They also recommend that platforms have a function that prominently displays links to relevant public institutions, candidates and political parties, so users can check information against these sources.
 
-The ministry's guidelines are directed at the operators of these platforms.
+The guidelines also recommend measures aimed at preventing the deliberate spread of information that could unfairly influence voters' decisions. They say platforms should have systems that automatically detect the spread of large volumes of information through unauthorized methods. Platform operators could then suspend the accounts of those found to be directly involved in such activities. However, the guidelines leave it up to each platform operator to decide what specific measures to take. They also do not require operators to delete problematic posts, based on respect for freedom of expression. The ministry drew up the guidelines following passage of a law in July that obliges social media platform operators to take measures to mitigate the negative effects that social media posts could have on the fairness of elections for public office.
 
-Social media platforms often have systems that pay people who post comments or videos. The financial reward is based on the number of views they receive.
-
-The new guidelines call for a rigorous screening of users eligible for payment.
-
-They also call for denying payments in cases where posted information could undermine the fairness of an election.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93463_E0000288310_L.jpg?w=1200&ssl=1&quality=75" alt="Image 2: Japan issues guidelines on election disinformation, AI"></div><p align="center"><em>Image 2: Japan issues guidelines on election disinformation, AI</em></p>
-
-The guidelines also say social media platforms should have systems that identify AI-generated content and label it as such to help users recognize it.
-
-They also recommend that platforms have a function that prominently displays links to relevant public institutions, candidates and political parties, so users can check information against these sources.
-
-The guidelines also recommend measures aimed at preventing the deliberate spread of information that could unfairly influence voters' decisions.
-
-They say platforms should have systems that automatically detect the spread of large volumes of information through unauthorized methods.
-
-Platform operators could then suspend the accounts of those found to be directly involved in such activities. However, the guidelines leave it up to each platform operator to decide what specific measures to take. They also do not require operators to delete problematic posts, based on respect for freedom of expression.
-
-The ministry drew up the guidelines following passage of a law in July that obliges social media platform operators to take measures to mitigate the negative effects that social media posts could have on the fairness of elections for public office.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93463_E0000288280_L.jpg?w=1200&ssl=1&quality=75" alt="Image 3: Internal Affairs and Communications Minister Fujii Hisayuki"></div><p align="center"><em>Image 3: Internal Affairs and Communications Minister Fujii Hisayuki</em></p>
-
-Internal Affairs and Communications Minister Fujii Hisayuki
-
-Internal Affairs and Communications Minister Fujii Hisayuki says he hopes a wide range of social media users, including those in the media, will refer to the guidelines when comparing how well each operator is addressing the problem. He says this will help improve the effectiveness of measures taken by operators.
-
-He also says the ministry will maintain close communication with platform operators and encourage them to implement appropriate measures.
+Internal Affairs and Communications Minister Fujii Hisayuki says he hopes a wide range of social media users, including those in the media, will refer to the guidelines when comparing how well each operator is addressing the problem. He says this will help improve the effectiveness of measures taken by operators. He also says the ministry will maintain close communication with platform operators and encourage them to implement appropriate measures.
 
 Some leading platform operators have commented on the guidelines.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93463_E0000288277_L.jpg?w=1200&ssl=1&quality=75" alt="Image 4: Japan issues guidelines on election disinformation, AI"></div><p align="center"><em>Image 4: Japan issues guidelines on election disinformation, AI</em></p>
+Meta, which operates Facebook and Instagram, says it has already put in place a robust system and a set of measures to ensure the fairness of elections. The company adds that it regularly reviews and updates its policies on this issue.
 
-Meta, which operates Facebook and Instagram, says it has already put in place a robust system and a set of measures to ensure the fairness of elections.
+ByteDance, which operates TikTok, says that during election campaigns it displays a banner within the app that allows users to search for information about the election. The company says it will consider and implement whatever measures are necessary to reduce the spread of disinformation that could undermine the fairness of elections.
 
-The company adds that it regularly reviews and updates its policies on this issue.
+LY Corporation, which operates LINE, a platform widely used in Japan, says that during national election campaigns it issues warnings against posting information that could be defamatory or false. The company says it will continue to consider any necessary measures.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93463_E0000288272_L.jpg?w=1200&ssl=1&quality=75" alt="Image 5: Japan issues guidelines on election disinformation, AI"></div><p align="center"><em>Image 5: Japan issues guidelines on election disinformation, AI</em></p>
+As social media plays an increasingly important role in how voters obtain information, the effectiveness of the new guidelines will depend largely on how platform operators put them into practice. The challenge will be to prevent the spread of disinformation while protecting freedom of expression.
 
-ByteDance, which operates TikTok, says that during election campaigns it displays a banner within the app that allows users to search for information about the election.
-
-The company says it will consider and implement whatever measures are necessary to reduce the spread of disinformation that could undermine the fairness of elections.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93463_E0000288271_L.jpg?w=1200&ssl=1&quality=75" alt="Image 6: Japan issues guidelines on election disinformation, AI"></div><p align="center"><em>Image 6: Japan issues guidelines on election disinformation, AI</em></p>
-
-LY Corporation, which operates LINE, a platform widely used in Japan, says that during national election campaigns it issues warnings against posting information that could be defamatory or false.
-
-The company says it will continue to consider any necessary measures.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93463_E0000288231_L.jpg?w=1200&ssl=1&quality=75" alt="Image 7: Japan issues guidelines on election disinformation, AI"></div><p align="center"><em>Image 7: Japan issues guidelines on election disinformation, AI</em></p>
-
-As social media plays an increasingly important role in how voters obtain information, the effectiveness of the new guidelines will depend largely on how platform operators put them into practice.
-
-The challenge will be to prevent the spread of disinformation while protecting freedom of expression.
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
 ### Reviving Thailand's traditional rice wine 'sato'
 
-*2026-12-16 19:14*
+*2026-12-16 19:14｜NHK (Japan Broadcasting Corporation)*
 
 Thailand, a major rice-producing country, has a long tradition of making a fermented rice wine known as sato. Once part of everyday rural life, sato nearly disappeared due to tighter regulations. Recent reforms have helped a new generation of brewers revive the centuries-old drink, reintroducing it to the country and bringing it around the world.
 
-In one of Bangkok's trendiest neighborhoods, the Michelin-listed restaurant Electric Sheep is introducing diners to the fermented sticky rice wine that was once rare on urban menus.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92153_E0000280722_L.jpg&q=75"></div>
 
-Some customers come specifically to try sato. Others, who are unaware of it, give it a try. One remarked, "It's a locally made drink that I am really not familiar with, but it tasted very delicious."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000280709_L.jpg?w=1200&ssl=1&quality=75" alt="Image 1: The traditional Thai rice wine sato is finding new fans at a popular restaurant in Talat Noi, Bangkok."></div><p align="center"><em>Image 1: The traditional Thai rice wine sato is finding new fans at a popular restaurant in Talat Noi, Bangkok.</em></p>
-
-The traditional Thai rice wine sato is finding new fans at a popular restaurant in Talat Noi, Bangkok.
+In one of Bangkok's trendiest neighborhoods, the Michelin-listed restaurant Electric Sheep is introducing diners to the fermented sticky rice wine that was once rare on urban menus. Some customers come specifically to try sato. Others, who are unaware of it, give it a try. One remarked, "It's a locally made drink that I am really not familiar with, but it tasted very delicious."
 
 Amerigo Tito Sesti, chef and co-founder of Electric Sheep, is among the food and beverage professionals that are embracing sato as part of Thailand's culinary heritage. He says, "Sato has been rediscovered, and I'm grateful that there are some artisans that are devoting their work."
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000279696_L.jpg?w=1200&ssl=1&quality=75" alt="Image 2: Amerigo Tito Sesti, chef and co-founder of Electric Sheep"></div><p align="center"><em>Image 2: Amerigo Tito Sesti, chef and co-founder of Electric Sheep</em></p>
-
-Amerigo Tito Sesti, chef and co-founder of Electric Sheep
-
 His restaurant takes pride in using only locally sourced ingredients and products, so serving sato was a natural choice. He adds, "It pairs particularly well with certain Thai food or with certain ingredients and flavors that we can produce with what we have here."
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000279704_L.jpg?w=1200&ssl=1&quality=75" alt="Image 3: Reviving Thailand's traditional rice wine 'sato'"></div><p align="center"><em>Image 3: Reviving Thailand's traditional rice wine 'sato'</em></p>
+Sato has been connected to Thai culture for a long time. Rural villages brewed their own sato to be shared communally. It was often served at festivals, ceremonies and gatherings during the rice harvest. People would sit in circles and chat about their daily lives while enjoying the drink. But after the Liquor Act in 1950 severely restricted small-scale alcohol production, sato vanished from public view.
 
-Sato has been connected to Thai culture for a long time. Rural villages brewed their own sato to be shared communally. It was often served at festivals, ceremonies and gatherings during the rice harvest. People would sit in circles and chat about their daily lives while enjoying the drink.
+As regulations have gradually been relaxed, sato has made a comeback. Nattachai Ungsriwong, founder and brewmaster of Devanom, started making sato five years ago at his brewery in Nonthaburi, just north of Bangkok. He started out as a craft beer brewer, but he says he always hoped to produce a drink that captured the essence of Thailand. He adds: "We want to honor Thai ingredients while bringing Thai culture and traditional techniques into our work. I saw great potential in Thai rice and wanted to turn it into beverages. So sato was a natural fit."
 
-But after the Liquor Act in 1950 severely restricted small-scale alcohol production, sato vanished from public view.
+But records of traditional sato-making were hard to find. Nattachai visited rural communities, gathering information and experimenting with different techniques. At the heart of sato brewing is "loog pang," a fermentation starter that contains yeasts and molds that turn rice into alcohol. However, he found that natural variations of loog pang make flavors inconsistent. So he took a more scientific approach. His team isolated microbes and developed their own method to bring out the unique characteristics of different rice varieties. Nattachai also uses modern equipment to control fermentation, temperature and aging, which resulted in a consistent, refined flavor.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000279700_L.jpg?w=1200&ssl=1&quality=75" alt="Image 4: Drinking sato is a Thai tradition that has existed for centuries."></div><p align="center"><em>Image 4: Drinking sato is a Thai tradition that has existed for centuries.</em></p>
+The rice undergoes fermentation for approximately 30 days, followed by maturation for three to six months. Today, the sato Nattachai's brewery produces can be found at top restaurants in Thailand and in the premium cabins of Thai Airways' international flights.
 
-Drinking sato is a Thai tradition that has existed for centuries.
+Sato's appeal is extending beyond Thailand. Nattachai traveled to Japan in November to launch exports. At a tasting event in Tokyo, about 40 guests, including those from the food and beverage industry, as well as media members, gathered to sample the alcohol which is unfamiliar to the Japanese. After listening to Nattachai's presentation on the features of sato, they tasted three types of the drink made from different varieties of rice -- jasmine rice, sticky rice and black sticky rice.
 
-As regulations have gradually been relaxed, sato has made a comeback.
+Some guests compared it to Japan's own traditional drink. An official at a high-end Thai restaurant in Tokyo said: "The aromas are quite unique, which is something you don't find in Japanese sake. I think our customers would enjoy that aspect." He added the flavor of sato can pair well with Thai dishes at his restaurant. An owner of a Tokyo sake bar said, "It has distinctive sweetness, and I think it would appeal to younger consumers as well." He also said the Thai rice wine would go well with Japanese dishes seasoned with soy sauce.
 
-Nattachai Ungsriwong, founder and brewmaster of Devanom, started making sato five years ago at his brewery in Nonthaburi, just north of Bangkok. He started out as a craft beer brewer, but he says he always hoped to produce a drink that captured the essence of Thailand.
-
-He adds: "We want to honor Thai ingredients while bringing Thai culture and traditional techniques into our work. I saw great potential in Thai rice and wanted to turn it into beverages. So sato was a natural fit."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000279719_L.jpg?w=1200&ssl=1&quality=75" alt="Image 5: Nattachai's brewery in Nonthaburi, Thailand"></div><p align="center"><em>Image 5: Nattachai's brewery in Nonthaburi, Thailand</em></p>
-
-Nattachai's brewery in Nonthaburi, Thailand
-
-But records of traditional sato-making were hard to find. Nattachai visited rural communities, gathering information and experimenting with different techniques.
-
-At the heart of sato brewing is "loog pang," a fermentation starter that contains yeasts and molds that turn rice into alcohol. However, he found that natural variations of loog pang make flavors inconsistent.
-
-So he took a more scientific approach. His team isolated microbes and developed their own method to bring out the unique characteristics of different rice varieties.
-
-Nattachai also uses modern equipment to control fermentation, temperature and aging, which resulted in a consistent, refined flavor.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000280802_L.jpg?w=1200&ssl=1&quality=75" alt="Image 6: Nattachai shows loog pang, which has the pure mold that his team selected."></div><p align="center"><em>Image 6: Nattachai shows loog pang, which has the pure mold that his team selected.</em></p>
-
-Nattachai shows loog pang, which has the pure mold that his team selected.
-
-The rice undergoes fermentation for approximately 30 days, followed by maturation for three to six months.
-
-Today, the sato Nattachai's brewery produces can be found at top restaurants in Thailand and in the premium cabins of Thai Airways' international flights.
-
-Exploring overseas markets
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000280369_L.jpg?w=1200&ssl=1&quality=75" alt="Image 7: Reviving Thailand's traditional rice wine 'sato'"></div><p align="center"><em>Image 7: Reviving Thailand's traditional rice wine 'sato'</em></p>
-
-Sato's appeal is extending beyond Thailand. Nattachai traveled to Japan in November to launch exports. At a tasting event in Tokyo, about 40 guests, including those from the food and beverage industry, as well as media members, gathered to sample the alcohol which is unfamiliar to the Japanese.
-
-After listening to Nattachai's presentation on the features of sato, they tasted three types of the drink made from different varieties of rice -- jasmine rice, sticky rice and black sticky rice.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000279731_L.jpg?w=1200&ssl=1&quality=75" alt="Image 8: A sato tasting event is held in Tokyo on November 24."></div><p align="center"><em>Image 8: A sato tasting event is held in Tokyo on November 24.</em></p>
-
-A sato tasting event is held in Tokyo on November 24.
-
-Some guests compared it to Japan's own traditional drink. An official at a high-end Thai restaurant in Tokyo said: "The aromas are quite unique, which is something you don't find in Japanese sake. I think our customers would enjoy that aspect." He added the flavor of sato can pair well with Thai dishes at his restaurant.
-
-An owner of a Tokyo sake bar said, "It has distinctive sweetness, and I think it would appeal to younger consumers as well." He also said the Thai rice wine would go well with Japanese dishes seasoned with soy sauce.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000279730_L.jpg?w=1200&ssl=1&quality=75" alt="Image 9: Reviving Thailand's traditional rice wine 'sato'"></div><p align="center"><em>Image 9: Reviving Thailand's traditional rice wine 'sato'</em></p>
-
-Nattachai says the positive response from Japanese consumers, who he notes are exposed to diverse cuisines and have sophisticated palates, has given him confidence. "I'm very happy to see Japanese people drinking sato and smiling, and they like the taste," he says. He adds the growing interest in Thailand's rice wine both at home and abroad makes him more determined to explore sato's potential.
-
-Nattachai stresses: "Our goal is to make sato Thailand's national drink. We want to keep innovating so that sato and its culture will live on for another 100 years and beyond."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-Broadcast on December 14
+Nattachai says the positive response from Japanese consumers, who he notes are exposed to diverse cuisines and have sophisticated palates, has given him confidence. "I'm very happy to see Japanese people drinking sato and smiling, and they like the taste," he says. He adds the growing interest in Thailand's rice wine both at home and abroad makes him more determined to explore sato's potential. Nattachai stresses: "Our goal is to make sato Thailand's national drink. We want to keep innovating so that sato and its culture will live on for another 100 years and beyond."
 
 Nakata Yoshiko NHK General Bureau for Asia Producer
 
 Mitsui Shoko NHK World Correspondent
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
 ### Aid crisis leaves Sudan's displaced staring into abyss
 
-*2026-12-15 17:55*
+*2026-12-15 17:55｜NHK (Japan Broadcasting Corporation)*
 
 Sudan faces one of the worst humanitarian crises in modern times. Fighting has displaced millions of people, but they now suffer from a severe lack of international aid. The president of Doctors Without Borders Japan recently spoke to NHK World about the "unimaginable" conditions at three refugee camps she visited in Chad.
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91593_E0000276461_L.jpg&q=75"></div>
+
 The armed conflict erupted in April 2023 between Sudan's military and the paramilitary Rapid Support Forces. The United Nations Refugee Agency says more than 11 million people have since fled their homes. The figure includes four million who escaped across the border.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91593_E0000276413_L.jpg?w=1200&ssl=1&quality=75" alt="Image 1: Doctors Without Borders Japan President Nakajima Yuko speaks with people living in a refugee camp."></div><p align="center"><em>Image 1: Doctors Without Borders Japan President Nakajima Yuko speaks with people living in a refugee camp.</em></p>
-
-Doctors Without Borders Japan President Nakajima Yuko speaks with people living in a refugee camp.
 
 Nakajima Yuko is the president of Medecins Sans Frontieres Japan, or Doctors Without Borders Japan. She recently visited Chad, which currently hosts about one million people displaced from neighboring Sudan.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91593_E0000276363_L.jpg?w=1200&ssl=1&quality=75" alt="Image 2: Dr. Nakajima speaks to NHK World in late November."></div><p align="center"><em>Image 2: Dr. Nakajima speaks to NHK World in late November.</em></p>
+"What struck me was how harsh the living conditions were," she says. "It was so hot and dry. It's unimaginable to think there are people forced to live like that for such a long time." Dr. Nakajima has witnessed firsthand the devastating impact of shrinking international support, not least from the United States, where President Donald Trump effectively dismantled the Agency for International Development last year. Other Western countries have also cut back on humanitarian relief.
 
-Dr. Nakajima speaks to NHK World in late November.
+Dr. Nakajima says the consequences have been devastating for Sudan's war-torn civilians. "They were already in a very dire situation, with limited access to water, food and medicine. So, it's now just one crisis on top of the other, compounded by cuts to international funding." A Doctors Without Borders survey shows one in five pregnant and breast-feeding women screened between January and June were acutely malnourished. The organization also says the number of children hospitalized with malnutrition between January and April surged by 30 percent compared to the year before.
 
-"What struck me was how harsh the living conditions were," she says. "It was so hot and dry. It's unimaginable to think there are people forced to live like that for such a long time."
+Water is even in critically short supply. In Metche, eastern Chad, availability in August was just 8 liters per person per day. The emergency minimum is considered 20 liters. "It really is unimaginable how much worse the situation could become, when they are already struggling just to survive," says Dr. Nakajima.
 
-Dr. Nakajima has witnessed firsthand the devastating impact of shrinking international support, not least from the United States, where President Donald Trump effectively dismantled the Agency for International Development last year. Other Western countries have also cut back on humanitarian relief.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91593_E0000276365_L.jpg?w=1200&ssl=1&quality=75" alt="Image 3: Conditions are extremely poor at refugee camps in Chad."></div><p align="center"><em>Image 3: Conditions are extremely poor at refugee camps in Chad.</em></p>
-
-Conditions are extremely poor at refugee camps in Chad.
-
-Dr. Nakajima says the consequences have been devastating for Sudan's war-torn civilians. "They were already in a very dire situation, with limited access to water, food and medicine. So, it's now just one crisis on top of the other, compounded by cuts to international funding."
-
-A Doctors Without Borders survey shows one in five pregnant and breast-feeding women screened between January and June were acutely malnourished. The organization also says the number of children hospitalized with malnutrition between January and April surged by 30 percent compared to the year before.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91593_E0000276393_L.jpg?w=1200&ssl=1&quality=75" alt="Image 4: Surveys show many displaced children are acutely malnourished."></div><p align="center"><em>Image 4: Surveys show many displaced children are acutely malnourished.</em></p>
-
-Surveys show many displaced children are acutely malnourished.
-
-Water is even in critically short supply. In Metche, eastern Chad, availability in August was just 8 liters per person per day. The emergency minimum is considered 20 liters.
-
-"It really is unimaginable how much worse the situation could become, when they are already struggling just to survive," says Dr. Nakajima.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91593_E0000276376_L.jpg?w=1200&ssl=1&quality=75" alt="Image 5: Access to water in some areas of Chad falls way below even the emergency bare minimum."></div><p align="center"><em>Image 5: Access to water in some areas of Chad falls way below even the emergency bare minimum.</em></p>
-
-Access to water in some areas of Chad falls way below even the emergency bare minimum.
-
-Medical assistance is hardly better. Dr. Nakajima recalls people traveling vast distances just to receive an X-ray. She believes Sudan's displaced civilians are bearing the brunt of a world mired in conflict and unrest.
-
-"The crisis in Sudan and Chad has not just been forgotten, but abandoned. I see an increase in conflicts and military attacks across the globe," she says. "It costs a lot of money in terms of national budgets. Why can't they use a little bit of that to help our fellow humans across the world who struggle to even eat?"
-
-Dr. Nakajima says Sudan's refugees simply want what all humans deserve: a safe environment with access to water, to sleep without fear, and to live without suffering extreme heat or cold.
-
-Their need for the basics is why she refuses to give up.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=1200&ssl=1&quality=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+Medical assistance is hardly better. Dr. Nakajima recalls people traveling vast distances just to receive an X-ray. She believes Sudan's displaced civilians are bearing the brunt of a world mired in conflict and unrest. "The crisis in Sudan and Chad has not just been forgotten, but abandoned. I see an increase in conflicts and military attacks across the globe," she says. "It costs a lot of money in terms of national budgets. Why can't they use a little bit of that to help our fellow humans across the world who struggle to even eat?" Dr. Nakajima says Sudan's refugees simply want what all humans deserve: a safe environment with access to water, to sleep without fear, and to live without suffering extreme heat or cold. Their need for the basics is why she refuses to give up.
 
 Takemura Tomomasa NHK World Correspondent
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -550,21 +426,7 @@ Takemura Tomomasa NHK World Correspondent
 
 *2026-12-18 14:03*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/x.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93629_E0000289087_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The European Central Bank has raised interest rates by a quarter of a percentage point to curb inflation.
 
@@ -580,35 +442,7 @@ The ECB says the rate hike will help prevent higher energy costs from spilling o
 
 Last week, the US Federal Reserve also raised borrowing costs to bring inflation under control.
 
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 17: NHK WORLD JAPAN"></div><p align="center"><em>Image 17: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 18: Podcast"></div><p align="center"><em>Image 18: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 24: NHK"></div><p align="center"><em>Image 24: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -616,25 +450,7 @@ Our site uses cookies and other technologies to give you the best possible exper
 
 *2026-12-18 11:45*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-Thursday, Dec. 17, 18:45
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/x.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93501_E0000288334_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Japan is set to overhaul the way electric and hybrid vehicles are taxed, starting from October 2028.
 
@@ -648,35 +464,7 @@ The new system will only apply to vehicles registered on or after October 1, 202
 
 The government and ruling parties plan to include the changes in their tax reform outline for the new fiscal year starting in April.
 
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -708,13 +496,29 @@ Arrivals from the mainland have declined for 12 consecutive months in the wake o
 
 
 ---
-### エラー｜NHKオンライン
+### Financial assets of individuals in Japan hit record high
 
-*2026-12-17*
+*2026-12-17 18:04*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/error3/img/footer.png?w=1200&ssl=1&quality=75" alt="Image 1: 日本放送協会"></div><p align="center"><em>Image 1: 日本放送協会</em></p>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93255_E0000284994_L.jpg?w=1200&ssl=1&quality=75"></div>
 
-Copyright NHK(Japan Broadcasting Corporation) All rights reserved. 許可なく転載することを禁じます。
+Bank of Japan data released on Thursday shows financial assets held by individuals in Japan hit a record high last quarter due to growth in their investment holdings.
+
+The BOJ conducts a quarterly survey covering individual assets including cash savings, securities and insurance.
+
+Total assets as of the end of September came to 2,522.19 trillion yen, or about 15.5 trillion dollars. That was up 8.8 percent from a year earlier.
+
+Equity holdings jumped 37.4 percent. Investment trusts rose 26.5 percent.
+
+Holdings of stocks and investment trusts have risen as more people make use of the government's tax-free investment program known as NISA.
+
+Higher interest rates also helped expand holdings of government and corporate bonds.
+
+Cash and deposits totaled about 1,122 trillion yen, accounting for just under 45 percent of individual assets and the lowest ratio on record.
+
+Liabilities also hit a new high, rising 4.1 percent to about 420 trillion yen. That was partly due to bigger mortgage loans as housing prices soar.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -724,7 +528,7 @@ Copyright NHK(Japan Broadcasting Corporation) All rights reserved. 許可なく�
 
 A new tech trend is capturing the imagination of young people, especially women. It involves making one-of-a-kind miniature computers customized to their creator’s tastes and needs.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217020532im_/https:/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000273654_L.jpg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89526_E0000273654_L.jpg&q=75"></div>
 
 A crowd of young women gathered in Manhattan, New York. They are focused on wiring up electronic components like microcontrollers, display screens and circuit boards.
 
@@ -768,11 +572,11 @@ Miyuki Omori NHK World Producer
 ---
 ### Foreign accounts posing as Japanese flood social media
 
-*2026-12-02 18:30｜NHK (Japan Broadcasting Corporation)*
+*2026-12-14 12:24｜NHK (Japan Broadcasting Corporation)*
 
 A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206095422im_/https:/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000232974_L.jpg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261202de84791_E0000232974_L.jpg&q=75"></div>
 
 A post on X from someone claiming to be a Japanese taxi driver relating their experience with a foreign passenger went viral in November. It said the passenger complained about payment, leading to a dispute, and was viewed nearly two million times.
 
@@ -800,7 +604,7 @@ Taira says posts about foreigners may spread more easily because many are design
 
 For some injured Ukrainian soldiers, leaving the battlefield means their struggles have just begun. Physical and psychological wounds from combat can be debilitating. But an effort to heal them is underway that gives these fighters a new mission: reaching the peak of Africa's highest mountain. The documentary "Second Wind" follows wounded warriors as they attempt to scale Mount Kilimanjaro. Their journey is part of a movement to help veterans rebuild their lives through the challenge and community of sport.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89817_E0000265811_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89817_E0000265811_L.jpg&q=75"></div>
 
 The documentary records five Ukrainian soldiers injured in the war as they climb Kilimanjaro, which reaches 5,895 meters above sea level. It's an arduous ascent even for experienced climbers in peak shape. Among the participants taking on the challenge are one soldier who was severely wounded in combat and four others with prosthetic legs.
 
@@ -844,7 +648,7 @@ Miyamoto Rikuya NHK World Correspondent
 
 "Shodo," the art of writing characters with a brush and ink is deeply linked to life in Japan. You can find it everywhere. People still use Shodo in letters and many, including kids at school, create the first calligraphy of the new year with it, called Kakizome. Earlier this month, UNESCO decided to add Shodo to its Representative List of the Intangible Cultural Heritage of Humanity. One Tokyo teacher was instrumental in helping the traditional art form grab UNESCO's attention.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261209de88766_E0000257444_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261209de88766_E0000257444_L.jpg&q=75"></div>
 
 Koike Kasumi has been teaching Shodo for 40 years. About 80 students, mostly neighborhood kids, currently attend Koike's class after school or on weekends. They come to learn the basic brushstrokes, appreciation for the tools, and to strive until practice makes perfect. It all happens in a classroom that's filled with the aroma of sumi, the Japanese word for the ink used in Shodo. A video featuring Koike's students promotes Shodo's values and how the art form is passed through generations. It was included in the application to UNESCO and made an impact on the nominations committee.
 
@@ -872,7 +676,7 @@ Tashiro Kyoko Anchor NHK World
 
 The vacant desks are a telltale sign. So are the morning rollcalls punctuated by silence. About 4 percent of children at elementary and junior high school age in Japan are absentees. The reasons they don't attend are often highly complex, but support is growing for these young stayaways and their parents.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261208de88187_E0000252982_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261208de88187_E0000252982_L.jpg&q=75"></div>
 
 "I think kids who are absent from school don't really like adults who act too much like grown-ups," says a 15-year-old boy in Tokyo who stopped attending school five years ago. He has struggled with sleep, and relies on medication to prevent him from waking up. But he has since returned to class, and even chosen a high school for next year.
 
@@ -946,7 +750,7 @@ Migita Chiyo NHK World Executive Producer
 
 The students at a school in Singapore have gone big and bold to celebrate 60 years of diplomatic ties with Japan. They've transformed a campus wall into a dazzling mural with the help of globe-trotting artist Miyazaki Kensuke.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228726_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261130de83980_E0000228726_L.jpg&q=75"></div>
 
 Miyazaki loves bringing people together through art. And at the Japanese School Singapore, he has done exactly that. In November, hundreds of brush-toting children let their imaginations run wild on an outdoor wall. The students painted the flowers of both countries -- cherry blossoms for Japan and orchids for Singapore -- as part of Miyazaki's long-running mural project titled "Over the Wall." The idea has taken him around the world. He has visited more than 10 countries including Kenya, Ukraine and Papua New Guinea.
 
@@ -974,7 +778,7 @@ Hirata Miyu NHK World Correspondent
 
 The Japanese government is planning to revise the country's three key national security documents by the end of 2026. The move has prompted discussions within the ruling coalition on a range of security issues, as well as pushback from some opposition parties. One of the major points of debate is the Three Non-Nuclear Principles, which state the country shall not possess, produce or permit the introduction of nuclear weapons.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261126de82127_E0000216915_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261126de82127_E0000216915_L.jpg&q=75"></div>
 
 The key national security documents are the National Security Strategy, the National Defense Strategy and the Defense Buildup Program, which outline the government's basic policies on national security and defense. The documents were adopted in 2022. The revision had originally been scheduled for 2027. But after Prime Minister Takaichi Sanae took office in October 2025, she brought the timetable forward. She said in her first policy speech at the Diet: "It is necessary for Japan to fundamentally strengthen its defense capabilities. We will begin deliberations with the aim of revising the three security documents by the end of next year."
 
@@ -1018,7 +822,7 @@ Oikawa Jun NHK World Senior Political Correspondent
 
 Character goods and sparkling toy accessories from Japan's Heisei era of the 1990s and 2000s are making a comeback. Leading the nostalgia-driven "Heisei Girl" trend are women buying products that bring back happy childhood memories. The phenomenon is driving sales, ranging from capsule toys costing just a few hundred yen to luxury jewelry worth thousands of dollars.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206074833im_/https:/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208481_L.jpg?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80329_E0000208481_L.jpg&q=75"></div>
 
 Pendant accessories sold in sets with chocolate came out at the end of the 1970s. The joy of opening the box and finding which design you got thrilled young girls across Japan. With a stone in the middle of plastic and sold for less than two dollars, these "candy store jewels" are charming women once again.
 
@@ -1052,7 +856,7 @@ Moritani Hinako NHK World Correspondent
 
 People are once again flocking to Okinawa Prefecture's most prized architectural gem. Seven years after a devastating fire, the main hall of Shuri Castle in Naha has been meticulously restored and reopened to the public.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80403_E0000204359_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80403_E0000204359_L.jpg&q=75"></div>
 
 Local officials held a ceremony on November 23 to mark the rebirth of what is not just a cultural landmark, but arguably Okinawa's spiritual heart. There was music and dance dating back to the Ryukyu Kingdom, which ruled the islands between the 15th and 19th centuries. The crowds had already gathered from the early morning, eager to get a glimpse of Shuri Castle's main hall, gleaming bright red in the autumn sun.
 
@@ -1082,7 +886,7 @@ Video: Shuri Castle: Rebuilding the symbol of Okinawa https://www3.nhk.or.jp/nhk
 
 Government officials held a ceremony in Okinawa Prefecture on Sunday to mark the reconstruction of Shuri Castle's main hall.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261122de79804_E0000200743_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261122de79804_E0000200743_L.jpg&q=75"></div>
 
 The castle is a centuries-old historic landmark that attracts many tourists throughout Japan and around the world. But in October 2019, a fire burned down the structure and other buildings. Efforts to rebuild it kicked off in November 2022. The main hall will open to the public at noon on Monday. To mark the completion of the restoration effort, the Cabinet Office's Okinawa General Bureau held the ceremony at the "Unaa," the plaza in front of the hall. Attendees included national and prefectural government officials, as well as those involved in the reconstruction effort. Japanese Chief Cabinet Secretary Kihara Minoru delivered remarks. He said, "Not only is Shuri Castle the pride of the people of Okinawa, it is also where people from Japan and overseas come to experience Okinawa's tradition and culture." He added, "This is therefore crucially important to the history and cultural heritage of Japan. With this latest restoration of the main hall, together with the people of Okinawa, we intend to further tourism and regional development." Okinawa Governor Koja Genta also spoke. He said: "The fire came as a tremendous shock to the people of Okinawa. Seven years later, as we mark this milestone in the restoration of the main hall, I am deeply moved and truly delighted. He added: "We would never have reached this day without the support of people in Okinawa and throughout Japan, as well as from around the world. We are also deeply grateful for the swift and extraordinary efforts made by the national government. I would like to express my heartfelt appreciation to everyone who made this day possible."
 
@@ -1106,7 +910,7 @@ Gold coins depicting the main hall of Shuri Castle went on sale on Sunday to mar
 
 The APEC summit in Shenzhen has drawn attention not for its formal agenda, but rather for a series of high-profile meetings between world leaders.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261120de78833_E0000196044_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261120de78833_E0000196044_L.jpg&q=75"></div>
 
 Japanese Prime Minister Takaichi Sanae held her first face-to-face talks with Russian President Vladimir Putin on Thursday. It was the first meeting between a Japanese prime minister and a Russian president since former Prime Minister Abe Shinzo met Putin in 2019.
 
@@ -1156,7 +960,7 @@ For Trump, Xi and Putin, the summit provided a chance to project strength abroad
 
 *2026-11-19 22:53｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78401_E0000192042_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78401_E0000192042_L.jpg&q=75"></div>
 
 The US, Chinese and Russian leaders have held a trilateral summit for the first time ever. The historic talks between Presidents Donald Trump, Xi Jinping and Vladimir Putin took place in Shenzhen, China.
 
@@ -1172,7 +976,7 @@ President Trump said: "The historic summit offers us the chance to seek out new 
 
 The summit between the leaders of the US, China and Russia is drawing close attention in Japan as well. Foreign policy experts here say that although Japan is not a superpower, it has significant influence in the region, and it is an important time for Japan's diplomatic efforts. NHK World spoke with Ishii Masafumi, a former Japanese Ambassador to Indonesia, on the implications of the summit.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000191859_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78298_E0000191859_L.jpg&q=75"></div>
 
 Ishii says, "From a wider perspective, my sense is, you should not, you should neither, overestimate nor underestimate the meaning of this meeting." To understand the significance of the US-China-Russia talks, former Ambassador Ishii referred to the Yalta Conference, which was held near the end of World War Two. The meeting brought together British Prime Minister Winston Churchill, US President Franklin Roosevelt, and Soviet leader Joseph Stalin. Their talks helped determine the shape of the international order in the postwar era.
 
@@ -1196,7 +1000,7 @@ Endo Yuka NHK World Correspondent
 
 Asia-Pacific Economic Cooperation summit is underway in the Chinese tech hub of Shenzhen, and China warmly welcomed world leaders. But it gave a different reception to the Japanese Prime Minister Takaichi Sanae.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78158_E0000190937_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78158_E0000190937_L.jpg&q=75"></div>
 
 Chinese President Xi Jinping personally greeted his US counterpart Donald Trump at the airport on Wednesday, where he received the red carpet treatment. It is rare for Xi to welcome a leader in this way. Other leaders were also greeted with pageantry and cheering crowds, but Takaichi did not receive the same treatment when she arrived. The Chinese leader hosted a banquet in the evening. He and his wife Peng Liyuan welcomed Takaichi and shook hands. Takaichi appeared to say a few words, but Xi apparently did not reply. It was her first contact with the Chinese leader since she commented last year on a possible contingency over Taiwan. Ties between Tokyo and Beijing have been strained since then. Global attention is focused on the first ever trilateral meeting between the United States, China and Russia set for Thursday. At an earlier photo session, Xi and his wife stood in between Trump and Russian President Vladimir Putin. Putin says that he expects significant, potentially far-reaching benefits from the meeting. A spokesperson for China's Foreign Ministry says they are expected to discuss important issues related to global peace. But he did not mention an agenda or expected outcomes.
 
@@ -1210,7 +1014,7 @@ Chinese President Xi Jinping personally greeted his US counterpart Donald Trump 
 
 A summit scheduled for Thursday between the leaders of the US, China and Russia has drawn a response from officials in Ukraine. They say no decision about the conflict in their country can be made without them.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78156_E0000191004_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78156_E0000191004_L.jpg&q=75"></div>
 
 The talks are expected to take place on the sidelines of the APEC forum in Shenzhen, China. US President Donald Trump, Russian President Vladimir Putin and Chinese President Xi Jinping will attend. On Wednesday, Ukrainian Foreign Minister Andrii Sybiha expressed concern about any security guarantees that may be decided. He said, "Whatever topics are discussed at this meeting, all sides must understand that no decisions can be made without Ukraine." Sybiha also urged Trump and Xi to use their influence on Putin. He said: "The tone should be different: pressure. Pressure on Putin. And they have the leverage to apply this pressure so that this war ends. Because that is in the global interest and in the interest of these countries: restoring stability, restoring a just and lasting peace on the European continent." He added that Trump and Xi should make sure Putin is not left with the "false impression" that major powers are once again dividing the world into "spheres of influence."
 
@@ -1224,7 +1028,7 @@ The talks are expected to take place on the sidelines of the APEC forum in Shenz
 
 More than a year after a ceasefire agreement was reached in Gaza, little has changed. The mass human suffering has not stopped, and the death toll since the conflict began now exceeds 74,000. Moreover, the flow of aid is still being severely restricted. However, many doctors around the world refuse to give up. Some have traveled to Gaza to provide medical care on the ground, while others support those efforts from wherever they are based.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000187846_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261116de76592_E0000187846_L.jpg&q=75"></div>
 
 Nearly 10,000 kilometers from Gaza, people in Japan are quietly continuing their support efforts. Tamaki Kazuyoshi, a surgeon specializing in emergency and critical care at a key regional hospital in southern Tokyo, is among them. After finishing his regular duties, he starts a second shift at 9 p.m., dedicating himself to supporting Gaza.
 
@@ -1258,7 +1062,7 @@ Omuro Natsumi NHK World Correspondent
 
 The world's eyes are laser focused on southeastern China for a meeting between President Xi Jinping and his US counterpart Donald Trump. The talks take place on the sidelines of the Asia-Pacific Economic Cooperation leaders' summit in Shenzhen, and they come at a crucial time for bilateral ties.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000183368_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261117de76922_E0000183368_L.jpg&q=75"></div>
 
 Xi and Trump will meet on Thursday. Doi Kenichi, a senior research fellow at the Institute of Geoeconomics in Tokyo, says trade and economic friction will be high on the agenda.
 

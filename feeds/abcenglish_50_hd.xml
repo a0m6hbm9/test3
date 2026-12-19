@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T20:54:14+00:00</updated>
+  <updated>2026-12-19T21:13:55+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,66 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814</id>
+    <title>'End of an era' as suburban David Jones stores begin to empty</title>
+    <updated>2026-12-19T21:13:55+00:00</updated>
+    <author>
+      <name>Candice Prosser</name>
+    </author>
+    <content type="html"><![CDATA[<p>While South Australians are still reeling from the announcement that David Jones will close its flagship Rundle Mall store, Adelaide's other two suburban stores have begun clearing out.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814"/>
+    <summary>While South Australians are still reeling from the announcement that David Jones will close its flagship Rundle Mall store, Adelaide's other two suburban stores have begun clearing out.</summary>
+    <category term="Retail Industry"/>
+    <category term="Small Businesses"/>
+    <category term="Community and Society"/>
+    <category term="Shopping"/>
+    <published>2026-12-19T21:13:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/brisbane-story-bridge-three-week-closure/107508978</id>
+    <title>Three-week closure of Brisbane's iconic Story Bridge 'short-sighted'</title>
+    <updated>2026-12-19T21:06:19+00:00</updated>
+    <author>
+      <name>Claudia Williams</name>
+    </author>
+    <content type="html"><![CDATA[<p>The three-week closure of Brisbane's Story Bridge has been labelled "short-sighted" by a local business owner, while others have raised concerns about having to pay tolls.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/brisbane-story-bridge-three-week-closure/107508978"/>
+    <summary>The three-week closure of Brisbane's Story Bridge has been labelled "short-sighted" by a local business owner, while others have raised concerns about having to pay tolls.</summary>
+    <category term="Urban Development and Planning"/>
+    <category term="Local Government"/>
+    <published>2026-12-19T21:06:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/night-patrol-amoonguna-nt-communities-children-wandering-streets/107344456</id>
+    <title>Parenting, poverty, boredom behind kids roaming the streets at night</title>
+    <updated>2026-12-19T21:04:49+00:00</updated>
+    <author>
+      <name>Victoria Ellis</name>
+    </author>
+    <content type="html"><![CDATA[<p>When night falls and baking summer temperatures drop to a bearable level in the Indigenous community of Amoonguna, south of Alice Springs, groups of children wander the streets.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/night-patrol-amoonguna-nt-communities-children-wandering-streets/107344456"/>
+    <summary>When night falls and baking summer temperatures drop to a bearable level in the Indigenous community of Amoonguna, south of Alice Springs, groups of children wander the streets.</summary>
+    <category term="Young People"/>
+    <category term="Rural and Remote Communities"/>
+    <category term="Indigenous Australians"/>
+    <published>2026-12-19T21:04:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/ambulance-response-times-tasmania-get-worse-paramedic-story/107507362</id>
+    <title>Paramedic told to 'dump' patient at Launceston hospital</title>
+    <updated>2026-12-19T20:59:35+00:00</updated>
+    <content type="html"><![CDATA[<p>A paramedic has detailed the "traumatic experience" of being told to "dump" a patient in the Launceston General Hospital's emergency department and "run" without a full handover.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/ambulance-response-times-tasmania-get-worse-paramedic-story/107507362"/>
+    <summary>A paramedic has detailed the "traumatic experience" of being told to "dump" a patient in the Launceston General Hospital's emergency department and "run" without a full handover.</summary>
+    <category term="Health"/>
+    <category term="Public Health"/>
+    <published>2026-12-19T20:59:35+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942</id>
     <title>Joe Root surpasses Ricky Ponting with another Test century in South Africa</title>
@@ -47,6 +107,21 @@
     <summary>The bottles of Brown Brothers prosecco were labelled as not containing alcohol when they had an alcohol content of 11.5 per cent.</summary>
     <category term="Alcoholic Drinks"/>
     <published>2026-12-19T20:16:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/how-much-work-protecting-online-data-after-breach-cybersecurity/107518338</id>
+    <title>How much work is it to protect your data after a breach? A lot</title>
+    <updated>2026-12-19T19:59:39+00:00</updated>
+    <author>
+      <name>Ellen-Maree Elliot</name>
+    </author>
+    <content type="html"><![CDATA[<p>After starting as one of the first teenage guinea pigs on social media, is there any way a previously carefree "digital native" can claw back her data security as the breaches pile up?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/how-much-work-protecting-online-data-after-breach-cybersecurity/107518338"/>
+    <summary>After starting as one of the first teenage guinea pigs on social media, is there any way a previously carefree "digital native" can claw back her data security as the breaches pile up?</summary>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <published>2026-12-19T19:59:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/annie-kemp-murder-marked-after-163-years/107467582</id>
@@ -221,6 +296,23 @@
     <published>2026-12-19T18:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304</id>
+    <title>Lab-grown meat finds promise and problems with scaling in Asia</title>
+    <updated>2026-12-19T18:00:00+00:00</updated>
+    <author>
+      <name>Mary Tran</name>
+    </author>
+    <content type="html"><![CDATA[<p>Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304"/>
+    <summary>Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.</summary>
+    <category term="Science and Technology"/>
+    <category term="Food and Beverage Processing Industry"/>
+    <category term="Animals"/>
+    <category term="Livestock Farming"/>
+    <published>2026-12-19T18:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778</id>
     <title>The developer built apartments, but the people have made a village</title>
     <updated>2026-12-19T18:00:00+00:00</updated>
@@ -255,23 +347,6 @@
     <published>2026-12-19T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304</id>
-    <title>Lab-grown meat finds promise and problems with scaling in Asia</title>
-    <updated>2026-12-19T18:00:00+00:00</updated>
-    <author>
-      <name>Mary Tran</name>
-    </author>
-    <content type="html"><![CDATA[<p>Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304"/>
-    <summary>Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.</summary>
-    <category term="Science and Technology"/>
-    <category term="Food and Beverage Processing Industry"/>
-    <category term="Animals"/>
-    <category term="Livestock Farming"/>
-    <published>2026-12-19T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-20/ukraine-strike-russian-oil-refinery/107520618</id>
     <title>Ukrainian authorities charge man over car bombing that killed four people</title>
     <updated>2026-12-19T15:31:49+00:00</updated>
@@ -297,78 +372,5 @@
     <category term="Awards and Prizes"/>
     <category term="Royalty"/>
     <published>2026-12-19T13:01:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/cambridge-chancellor-contests-allegations/107520492</id>
-    <title>Cambridge chancellor denies misconduct allegations over kiss with student</title>
-    <updated>2026-12-19T11:55:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Cambridge chancellor Chris Smith has stepped back from some official duties following allegations of serious misconduct, which he denies.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/cambridge-chancellor-contests-allegations/107520492"/>
-    <summary>Cambridge chancellor Chris Smith has stepped back from some official duties following allegations of serious misconduct, which he denies.</summary>
-    <category term="Universities"/>
-    <published>2026-12-19T11:55:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502</id>
-    <title>China cancels Dune screenings after Dalai Lama cited as costume inspiration</title>
-    <updated>2026-12-19T11:37:12+00:00</updated>
-    <content type="html"><![CDATA[<p>The sci-fi blockbuster's costume designer told a fashion magazine that a monk-like robe worn by actor Timothée Chalamet's character was inspired by the Dalai Lama.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502"/>
-    <summary>The sci-fi blockbuster's costume designer told a fashion magazine that a monk-like robe worn by actor Timothée Chalamet's character was inspired by the Dalai Lama.</summary>
-    <category term="Movies"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Buddhism"/>
-    <category term="Religion"/>
-    <published>2026-12-19T11:37:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-3/107519834</id>
-    <title>Quick hits: Terrific Trav's heartfelt message and Inglis's agonising end</title>
-    <updated>2026-12-19T08:50:09+00:00</updated>
-    <author>
-      <name>Henry Hanson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Travis Head sends a special message after another Adelaide Oval masterclass and Josh Inglis drops to his haunches after a heartbreaking end to a fantastic knock. Here are the quick hits from day three of the second Test.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-3/107519834"/>
-    <summary>Travis Head sends a special message after another Adelaide Oval masterclass and Josh Inglis drops to his haunches after a heartbreaking end to a fantastic knock. Here are the quick hits from day three of the second Test.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-19T08:50:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/australia-new-zealand-second-test-day-three-analysis/107519868</id>
-    <title>Head's annual Adelaide ton and Inglis's resilience rescue Australia</title>
-    <updated>2026-12-19T08:40:46+00:00</updated>
-    <author>
-      <name>Russell Jackson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Test centuries are expected of Travis Head in Adelaide, and yet again the hometown hero delivered, but Josh Inglis's patient and resilient 99 might prove just as important.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/australia-new-zealand-second-test-day-three-analysis/107519868"/>
-    <summary>Test centuries are expected of Travis Head in Adelaide, and yet again the hometown hero delivered, but Josh Inglis's patient and resilient 99 might prove just as important.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-19T08:40:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688</id>
-    <title>Space sector disappointed by failure to launch Australian astronaut</title>
-    <updated>2026-12-19T07:25:07+00:00</updated>
-    <author>
-      <name>Matthew Ward Agius</name>
-    </author>
-    <content type="html"><![CDATA[<p>The federal government and European Space Agency were unable to agree on costs, with the proposal understood to carry a $100 million price tag.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688"/>
-    <summary>The federal government and European Space Agency were unable to agree on costs, with the proposal understood to carry a $100 million price tag.</summary>
-    <category term="Space Exploration"/>
-    <category term="Aerospace Industry"/>
-    <category term="Space"/>
-    <category term="Federal Government"/>
-    <category term="Industry"/>
-    <published>2026-12-19T07:25:07+00:00</published>
   </entry>
 </feed>

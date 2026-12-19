@@ -620,7 +620,7 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -690,7 +690,7 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -924,7 +924,7 @@ Photo credit: dimashnews.com
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -961,6 +961,8 @@ Photo credit: dimashnews.com
 据悉，联合国脱离接触观察员部队成立于1974年，负责监督叙利亚与以色列在戈兰高地履行脱离接触协议，成员包括哈萨克斯坦在内的多国军人。截至发稿时，观察员部队在回复哈通社询问时，尚未明确伤员中是否包含哈萨克斯坦军人。
 
 达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1698,7 +1700,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2030,7 +2032,7 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2594,6 +2596,42 @@ Photo credit: Akimat of the Mangistau region
 
 
 ---
+### 多国领导人致电祝贺哈萨克斯坦共和国独立35周年
+
+*2026-12-18 15:14*
+
+中文
+
+* 分析
+
+15:14, 18 12月 2026
+
+（ 哈萨克国际通讯社讯 ）据总统府新闻局消息，哈萨克斯坦共和国独立35周年之际，多国元首和国际组织领导人向哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫发来贺信表示祝贺。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/ca4fc724-a84c-4c30-a06f-979e5bd79b05.avif?w=800&ssl=1&quality=75" alt="Image 6: 多国领导人致电祝贺哈萨克斯坦共和国独立35周年"></div><p align="center"><em>Image 6: 多国领导人致电祝贺哈萨克斯坦共和国独立35周年</em></p>
+
+Фото: Ақорда
+
+乌兹别克斯坦总统沙夫卡特·米尔济约耶夫在电文中强调了我国所开展的大规模、深入改革所取得的切实成果。
+
+> - 哈萨克斯坦在各领域都取得了显著成就。贵国在国际舞台上的地位日益提升，所提出的全球倡议也获得了广泛支持。我们对此感到由衷高兴。-米尔济约耶夫说。
+
+吉尔吉斯斯坦总统萨德尔·扎帕罗夫指出，自获得独立以来，哈萨克斯坦在巩固国家体制及社会经济发展方面取得了显著成就。此外，他还高度评价了两国之间基于信任的关系以及建设性的对话。
+
+> - 我坚信，通过共同努力，我们将切实落实各项协议，并不断拓展经贸及文化人文领域的合作，从而造福两国。-他说。
+
+土库曼斯坦总统谢尔达尔·别尔德穆哈梅多夫强调了哈萨克斯坦在加强地区和平、稳定与安全方面所作出的重要贡献。
+
+> - 我们衷心为哈萨克斯坦兄弟人民所取得的成就感到高兴。我坚信，我们两国之间的纽带——植根于深厚的友谊、相互尊重以及共同的精神与文化价值观——必将持续巩固，内涵也将愈发丰富。-土库曼斯坦总统说。
+
+对托卡耶夫总统致贺的有：阿联酋总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬，阿联酋副总统兼总理、迪拜酋长谢赫·穆罕默德·本·拉希德·阿勒马克图姆，沙特阿拉伯国王兼两圣地监护人萨勒曼·本·阿卜杜勒阿齐兹·阿勒沙特，沙特阿拉伯王储兼首相穆罕默德·本·萨勒曼·本·阿卜杜勒阿齐兹·阿勒沙特，巴基斯坦总统阿西夫·阿里·扎尔达里及总理夏巴兹·谢里夫，黑山总统雅科夫·米拉托维奇，巴勒斯坦总统马哈茂德·阿巴斯，以及其他国家元首和政府首脑、国际组织领导人。
+
+木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+
+
+---
 ### 哈萨克斯坦修订武器管理规则：取消民用武器持有者“五年一复考”规定
 
 *2026-12-18 14:55*
@@ -3070,6 +3108,44 @@ Photo credit: Anadolu Agency
 
 
 ---
+### 突厥斯坦州两家制造企业投产 总投资达74亿坚戈
+
+*2026-12-18 10:05*
+
+中文
+
+* 分析
+
+10:05, 18 12月 2026
+
+（哈萨克国际通讯社讯）据《主权哈萨克斯坦报》报道，突厥斯坦州近日迎来两家制造企业正式投产，分别从事塑料包装及一次性餐具生产和纸制品生产。两个项目总投资达74亿坚戈，目前已创造105个就业岗位。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/efbabff1-caaf-4bb2-b8dd-fcf482a668cb.avif?w=800&ssl=1&quality=75" alt="Image 6: Отандық өнім өндірушілер"></div><p align="center"><em>Image 6: Отандық өнім өндірушілер</em></p>
+
+Фото: Түркістан облысы
+
+位于突厥斯坦州萨乌兰区的Bereke Pack工厂正式投入运营。该项目投资额达44亿坚戈，已创造65个就业岗位。
+
+突厥斯坦州州长努拉勒汗·科舍罗夫（Нұралхан Көшеров）在工厂投产仪式上指出，该项目是各方共同努力、开展战略合作以及实施长远发展规划的具体成果。
+
+> “根据托卡耶夫总统关于加大对本土生产企业支持力度的指示，突厥斯坦州正在系统推进相关工作。下一阶段，我们的目标是提高制造业占比，实施新的投资项目，推动本地原材料深加工，增强出口潜力，并为居民提供稳定的就业岗位。我相信，这家企业将成为推动本州工业发展的重要力量。”科舍罗夫说。
+
+Bereke Pack工厂位于“TURAN”特别经济区下辖的奥朗盖工业分区，占地6.5公顷。项目投资资金中，61%来自企业自有资金，39%通过贷款筹集。
+
+该企业主要利用聚丙烯、聚乙烯、聚苯乙烯、环保纸张及铝箔等原材料生产一次性餐具和包装制品，同时生产用于医疗样本采集的专用容器。
+
+产品涵盖塑料杯、酱料盒、塑料桶、勺子、叉子、餐盘、纸杯、铝箔餐盒及其他包装制品。项目全面实施后，预计将创造300至350个就业岗位。
+
+此外，在哈萨克斯坦独立35周年前夕，位于突厥斯坦市的Nurqagaz-X（Нұрқағаз-Х）纸制品生产工厂也正式投入运营。
+
+该项目投资额达30亿坚戈，占地3.5公顷，位于突厥斯坦市工业园区。目前，工厂建设及安装工程已全部完成，主要生产设备已安装到位。
+
+新工厂设计年产能为3万吨纸制品，项目全部由私人投资建设，已创造40个就业岗位。企业投产将进一步提升当地工业生产能力，促进本土制造业发展，并满足国内市场对纸制品的需求。
+
+木合塔尔 木拉提 编译
+
+
+---
 ### 2026年前11个月库雷克港货物吞吐量达170万吨
 
 *2026-12-18 09:36*
@@ -3172,7 +3248,7 @@ Photo credit: Anadolu Agency
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
 
 
 ---

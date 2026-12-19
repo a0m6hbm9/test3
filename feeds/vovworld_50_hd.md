@@ -736,7 +736,7 @@ Thứ năm, 17/12/2026, 22:10
 
 与2025年类似，2026年全球经济增长的最大驱动力之一是许多经济体对人工智能应用的投资激增和推广。尽管中东冲突延宕，但今年人工智能领域的巨额投资浪潮仍在持续，这股浪潮是支撑发达经济体（尤其是美国）保持增长势头的最大支柱。经合组织的数据也显示，人工智能每年可为经合组织成员国的多要素生产率增长贡献0.2至0.6个百分点。然而，在带来积极影响的同时，人工智能也发出了日益令人担忧的信号。国际货币基金组织和经合组织都承认，科技股过度集中的风险正以惊人的速度增加，经合组织认为，人工智能股票的剧烈回调是目前威胁全球金融稳定的最危险因素。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75" alt="Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/11.12%20tsqt%20am%20anh%201.JPG?w=1200&ssl=1&quality=75" alt="Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
 
 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号
 
@@ -944,26 +944,6 @@ Thứ năm, 10/12/2026, 16:17
 
 
 ---
-### 欧盟提出紧急贸易防御工具
-
-*2026-12-10 03:54*
-
-Thứ năm, 10/12/2026, 10:54
-
-[VOVWORLD] - 欧盟提出紧急贸易防御工具
-
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_fms_6.jpg?w=1200&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
-
-12月9日，欧盟提出一套新的工具，其中包括紧急进口限制措施，旨在应对可能发生的贸易战。若该机制获批，欧盟将能够比现有手段更迅速地采取行动，阻止来自欧盟以外国家的进口，或对其加征额外关税。 此外，欧盟还计划推出相关举措，鼓励欧洲企业实现供应链多元化，以防在进口原材料和电子元件供应突然中断的情况下，欧洲制造业陷入瘫痪。 欧盟是在与中国进行旨在避免双方爆发贸易战的谈判的背景下提出上述措施的。此间，针对欧盟的这一举动，中国外交部发言人毛宁当天表示，中方希望欧盟不要出台更多歧视性措施。中方将密切关注欧盟关于贸易工具的动向，并将坚定维护自身的合法权益。
-
-标签:VOV / VOVWORLD / 欧盟 / 提出 / 紧急 / 贸易 / 防御 / 工具
-
-在线收听 VOV5
-
-1. 岘港港投资4.87亿美元建设莲沼港 2. 广宁力争在2027年第一季度完成海域划拨工作 3. 推动中越关系走实 4. 弘扬抗战精神，释放一切资源，推动国家发展 5. 确保2027年APEC高级别会议周的绝对安全 6. 从抗战之冬到和平之春的80年 7. 全国抗战日80周年纪念活动在河内举行 8. 陈青敏会见柬埔寨和韩国驻越南大使 9. 2026年越南广宁—中国广西的精彩艺术交流活动 10. 胡志明市加快大数据发展，迈向全球智慧城市50强
-
-
----
 ### 超级厄尔尼诺现象即将达到顶峰，其影响将持续到2027年
 
 *2026-12-11 07:35*
@@ -994,6 +974,26 @@ Thứ năm, 10/12/2026, 10:54
 
 
 ---
+### 欧盟提出紧急贸易防御工具
+
+*2026-12-10 03:54*
+
+Thứ năm, 10/12/2026, 10:54
+
+[VOVWORLD] - 欧盟提出紧急贸易防御工具
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_fms_6.jpg?w=1200&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+
+12月9日，欧盟提出一套新的工具，其中包括紧急进口限制措施，旨在应对可能发生的贸易战。若该机制获批，欧盟将能够比现有手段更迅速地采取行动，阻止来自欧盟以外国家的进口，或对其加征额外关税。 此外，欧盟还计划推出相关举措，鼓励欧洲企业实现供应链多元化，以防在进口原材料和电子元件供应突然中断的情况下，欧洲制造业陷入瘫痪。 欧盟是在与中国进行旨在避免双方爆发贸易战的谈判的背景下提出上述措施的。此间，针对欧盟的这一举动，中国外交部发言人毛宁当天表示，中方希望欧盟不要出台更多歧视性措施。中方将密切关注欧盟关于贸易工具的动向，并将坚定维护自身的合法权益。
+
+标签:VOV / VOVWORLD / 欧盟 / 提出 / 紧急 / 贸易 / 防御 / 工具
+
+在线收听 VOV5
+
+1. 陈青敏在岘港市国家级特别遗迹区奠海城上香 2. 苏林参观纪念画家苏玉云的专题陈列空间 3. 越共十四届中央委员会候补委员知识更新培训班开班 4. 2026/12/19 5. 庆和省保护海洋动物免受近海捕鱼活动伤害 6. 岘港港投资4.87亿美元建设莲沼港 7. 广宁力争在2027年第一季度完成海域划拨工作 8. 推动中越关系走实 9. 弘扬抗战精神，释放一切资源，推动国家发展 10. 确保2027年APEC高级别会议周的绝对安全
+
+
+---
 ### 越方领导人就甘肃地震灾害向中方致慰问电
 
 *2026-12-14 12:23*
@@ -1011,6 +1011,32 @@ Thứ năm, 10/12/2026, 10:54
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_17.jpg" alt="Image 30: 中国甘肃地震：死亡人数升至61人"></div><p align="center"><em>Image 30: 中国甘肃地震：死亡人数升至61人</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/14.12_am_12_0.jpg?w=1200&ssl=1&quality=75" alt="Image 31: 中国甘肃地震造成至少39人死亡"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
+
+在线收听 VOV5
+
+1. 陈青敏在岘港市国家级特别遗迹区奠海城上香 2. 苏林参观纪念画家苏玉云的专题陈列空间 3. 越共十四届中央委员会候补委员知识更新培训班开班 4. 2026/12/19 5. 庆和省保护海洋动物免受近海捕鱼活动伤害 6. 岘港港投资4.87亿美元建设莲沼港 7. 广宁力争在2027年第一季度完成海域划拨工作 8. 推动中越关系走实 9. 弘扬抗战精神，释放一切资源，推动国家发展 10. 确保2027年APEC高级别会议周的绝对安全
+
+
+---
+### 塔吉克斯坦总统拉赫蒙圆满结束对越南的正式访问
+
+*2026-12-10 11:16*
+
+Thứ năm, 10/12/2026, 18:16
+
+[VOVWORLD] - 塔吉克斯坦总统拉赫蒙（Emomali Rahmon）12月10日下午圆满结束了应越共中央总书记、国家主席苏林的邀请，于12月8日至10日对越南进行的正式访问。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_10.12_am_11_0.jpg" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+
+塔吉克斯坦总统拉赫蒙（左）与越共中央总书记、国家主席苏林。
+
+访问期间，苏林总书记、国家主席主持仪式，欢迎拉赫蒙总统对越南进行正式访问。随后，两国领导人举行会谈；签署越南社会主义共和国和塔吉克斯坦共和国关于在新时代继续发展友好关系和全面互利合作的联合声明；出席两国合作文件的交换仪式；并会见记者。
+
+越南政府总理黎明兴也与塔吉克斯坦总统拉赫蒙举行了会晤。
+
+塔吉克斯坦总统拉赫蒙访问越南期间，在胡志明主席陵敬献花圈；在烈士纪念碑敬献花圈；与越南主要企业代表举行圆桌会议；并参观了越南军事历史博物馆。
+
+标签:VOV / VOVWORLD / 塔吉克斯坦 / 总统 / 拉赫蒙 / 圆满 / 结束 / 越南 / 正式 / 访问
 
 在线收听 VOV5
 
@@ -1048,7 +1074,7 @@ Thứ năm, 10/12/2026, 10:54
 
 [VOVWORLD] - 应美国总统特朗普邀请，越共中央总书记、国家主席苏林将于本月12日至15日出席2026年二十国集团（G20）峰会并在美国开展双边活动。此访不仅体现越南在国际舞台上日益提升的作用和地位，也为越南参与全球议题、加强与主要伙伴关系、争取服务国家发展的资源开辟机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F12.12%2520tsct%2520am%2520anh%25201.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/12.12%20tsct%20am%20anh%201.jpg?w=1200&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
 
 这是越南自2010年以来第七次受邀出席二十国集团峰会，表明国际社会对越南发展成就、信誉以及日益积极贡献的认可。
 
@@ -1354,7 +1380,7 @@ Thứ năm, 17/12/2026, 15:16
 
 在线收听 VOV5
 
-1. 2026/12/18 2. 越南继续为联合国共同事业作出实质贡献 3. 2027年优先调动充足资源并有效分配资源 4. 越南审查2026年《安全、有序和正常移民全球契约》落实情况 5. 河内举办系列活动纪念全国抗战80周年 6. 全国抗战80周年——越南民族捍卫独立、自由意志的象征 7. 沉洞——发出《全国抗战号召书》之地 8. 党和国家领导人在全国抗战日80周年之际缅怀胡志明主席 9. 越南承诺为构建国际贸易法律框架作出负责任贡献 10. 2026年：美中俄峰会与全球地缘政治格局
+1. 陈青敏在岘港市国家级特别遗迹区奠海城上香 2. 苏林参观纪念画家苏玉云的专题陈列空间 3. 越共十四届中央委员会候补委员知识更新培训班开班 4. 2026/12/19 5. 庆和省保护海洋动物免受近海捕鱼活动伤害 6. 岘港港投资4.87亿美元建设莲沼港 7. 广宁力争在2027年第一季度完成海域划拨工作 8. 推动中越关系走实 9. 弘扬抗战精神，释放一切资源，推动国家发展 10. 确保2027年APEC高级别会议周的绝对安全
 
 
 ---
@@ -1400,7 +1426,7 @@ VOV5、黎辉
 
 越共中央委员会委员、中央宣教部副部长、越南之声广播电台台长杜进士，外交部副部长黎氏秋姮，越南之声广播电台副台长吴明贤，对外部（VOV5）主任傅锦华与对外部获奖作者合影。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-thong_tin_doi_ngoai_7.png&q=75" alt="Image 43"></div><p align="center"><em>Image 43</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq-thong_tin_doi_ngoai_7.png?w=1200&ssl=1&quality=75" alt="Image 43"></div><p align="center"><em>Image 43</em></p>
 
 对外部领导和广播类别一等奖及倡议类别鼓励奖获奖作者合影。
 
@@ -1471,6 +1497,78 @@ VOV5、丽芝
 从世代传承的遗产到当代生活中的新创意，越南文化一直生生不息。越南文化日不仅弘扬历史中沉淀的价值，还唤起每个人、每个社区对守护和发扬民族特色的责任。图为：安子文化价值通过每个民众，得到守护和传播。图片来源：VOV东北记者站，摄影：长江。
 
 标签:VOV / VOVWORLD / 越南 / 文化日 / 文化 / 活在当代
+
+
+---
+### 与鼓行画对话：让遗产更贴近年轻人
+
+*2026-11-21 10:00*
+
+图集和视频 与鼓行画对话：让遗产更贴近年轻人
+
+星期六, 21/11/2026, 17:00
+
+VOV5、何芳
+
+[VOVWORLD] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+
+在河内古街空间，南香亭成为传统艺术与当代创意的握手之地。“与鼓行画对话”展览是由艺术家阮世山开发的“街亭故事”项目的一项活动。该项目是2026年河内创意设计节“街道行业故事”系列活动的亮点。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_2.jpg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+展览空间设在南香亭院内，距还剑湖及黎太祖皇帝雕像不远。这处遗产的背景在悠久文化价值与当代艺术创作之间创造了特殊的连接。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_3.jpg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+鼓行画——昔日升龙独特民间画派——通过历史、形象和艺术特色向公众介绍。从熟悉的线条、色彩，公众有机会更多了解“河内人”文化记忆的一部分。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_4.jpg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+青年画家春蓝以喷绘、CNC切割、木上裱纸等材料创作的《五虎图》，灵感来自鼓行画派的同名原作。这是作者在民间画与影像浮雕上的尝试，结合纸上铅笔画和现代广告业常用的喷绘材料。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_5.jpg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+游客对已故画家武民新1984年在报纸材料上创作的6幅虎画颇感兴趣。通过“虎翁”形象，武民新40多年前对鼓行画的造型价值有自己的解读。如今，这些作品与同样挖掘鼓行画派材料、色彩和形象的新作并置。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_6.jpg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+多种不同材料的作品带来对传统艺术的另一种切入方式。柔软材料和当代造型语言有助于扩展民间文化中早已熟悉形象的表现力。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_7.jpg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+作品的共同点是挖掘民间元素，但每位艺术家都有自己的解读，表明遗产总能唤起新灵感。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_8.jpg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+不仅仅是熟悉的材料，艺术家阮世山、范水仙、怀江、裴草眉、邓美玲和裴金贤还将鼓行画的“精神”带入漆画、摄影、丝绸、浮雕和木刻等新材料。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_9.jpg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+每件作品都是与遗产对话的一种方式：有的保留特色线条，也有的改变表现形式、材料和构图。由此，鼓行画不仅作为过去的文化价值，让人回望，还成为当代创作的灵感来源。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_10.jpg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+展览另一个值得注意之处是通过亲身体验让公众更接近传统艺术。参与者不仅观看作品，还可以了解材料、技术和创作民间画的过程。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-dinh_nam_huong_11.jpeg" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+从古老形象到现代表现方式，“与鼓行画对话”启发了一种新的遗产守护方式：不仅通过保存原件，更通过创新和延续。当年轻人有机会观看、理解并亲身实践时，民间画不再是“过去的故事”，还成为当今文化生活灵感的一部分。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-Dinh%20Nam%20Huong%2012.jpg" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+来自河内市西湖坊的青年阮庆芳表示：“以前，我主要通过书报了解鼓行画。来到展览，虎、鲤鱼、孔雀等熟悉形象在不同材料上呈现，让我惊讶。这让我想更深入了解这一民间画派。我喜欢画家们将传统元素与当代创意结合的方式。作品仍保留鼓行画特色，但有新颖的表现方式。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-Dinh%20Nam%20Huong%2013.jpg" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+南香亭每个小角落都有自己的故事，保存昔日京城文化印记和记忆。随着时间的推移，南香亭成为有生命力的空间，帮助传统价值继续得到后代守护和延续。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-11/bq-Dinh%20Nam%20Huong%2014.jpg" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+时间在流逝，人群在流动，街坊在流变，但南香亭仍静静地守护在河内中心的一角，保存升龙这片土地的传统文化和独特之美。
+
+标签:VOV / VOVWORLD / 鼓行画 / 对话 / 遗产 / 贴近 / 年轻人
 
 
 ---
@@ -1635,133 +1733,3 @@ VTCNEWS
 在线收听 VOV5
 
 1. 2026/12/18 2. 越南继续为联合国共同事业作出实质贡献 3. 2027年优先调动充足资源并有效分配资源 4. 越南审查2026年《安全、有序和正常移民全球契约》落实情况 5. 河内举办系列活动纪念全国抗战80周年 6. 全国抗战80周年——越南民族捍卫独立、自由意志的象征 7. 沉洞——发出《全国抗战号召书》之地 8. 党和国家领导人在全国抗战日80周年之际缅怀胡志明主席 9. 越南承诺为构建国际贸易法律框架作出负责任贡献 10. 2026年：美中俄峰会与全球地缘政治格局
-
-
----
-### 紫薇盛放，为嘉莱沿海山坡披上新装
-
-*2026-11-01 04:00*
-
-星期日, 01/11/2026, 11:00
-
-VTCNEWS
-
-[VOVWORLD] - 9月底的雨过后，嘉莱省吉进乡数千棵野生大花紫薇同时绽放，把一片沿海山坡染成紫色。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bang_lang_1.jpg" alt="Image 32: 这些天，民众和游客如果行经穿过吉进乡吉海南村地区的沿海公路639号省道，会被山坡上盛放的野生紫薇织成的紫色花毯所吸引。"></div><p align="center"><em>Image 32: 这些天，民众和游客如果行经穿过吉进乡吉海南村地区的沿海公路639号省道，会被山坡上盛放的野生紫薇织成的紫色花毯所吸引。</em></p>
-
-这些天，民众和游客如果行经穿过吉进乡吉海南村地区的沿海公路639号省道，会被山坡上盛放的野生紫薇织成的紫色花毯所吸引。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bang_lang_2.jpg" alt="Image 33: 9月底，几场阵雨后，在天然岩壁上生长的野生紫薇同时抽出嫩绿新芽并绽放紫花，织成一幅绝美的风景画。"></div><p align="center"><em>Image 33: 9月底，几场阵雨后，在天然岩壁上生长的野生紫薇同时抽出嫩绿新芽并绽放紫花，织成一幅绝美的风景画。</em></p>
-
-9月底，几场阵雨后，在天然岩壁上生长的野生紫薇同时抽出嫩绿新芽并绽放紫花，织成一幅绝美的风景画。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=75" alt="Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。"></div><p align="center"><em>Image 34: 从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。</em></p>
-
-从吉海沿海渔村、居民区仰望山坡，会以为这些紫薇花丛很小，但靠近或走进才知道，有些紫薇树大至一人合抱，花冠成大片绚烂花簇。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bang_lang_4.jpg" alt="Image 35: 与常见的街道上或校园里整齐种植的紫薇不同，沿海山坡上的紫薇花尺寸更小，带着野性之美。它们完全自然生长在陡峭山坡、长满青苔的石块上，与灌木丛和原始森林交织。"></div><p align="center"><em>Image 35: 与常见的街道上或校园里整齐种植的紫薇不同，沿海山坡上的紫薇花尺寸更小，带着野性之美。它们完全自然生长在陡峭山坡、长满青苔的石块上，与灌木丛和原始森林交织。</em></p>
-
-与常见的街道上或校园里整齐种植的紫薇不同，沿海山坡上的紫薇花尺寸更小，带着野性之美。它们完全自然生长在陡峭山坡、长满青苔的石块上，与灌木丛和原始森林交织。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bang_lang_5.jpg" alt="Image 36: 许多紫薇树树干粗大、树冠宽展高耸，一簇簇厚实花瓣密密排列成片，深紫混白的花色覆盖满层树叶。"></div><p align="center"><em>Image 36: 许多紫薇树树干粗大、树冠宽展高耸，一簇簇厚实花瓣密密排列成片，深紫混白的花色覆盖满层树叶。</em></p>
-
-许多紫薇树树干粗大、树冠宽展高耸，一簇簇厚实花瓣密密排列成片，深紫混白的花色覆盖满层树叶。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bang_lang_6.jpg" alt="Image 37: 在清澈金黄的阳光下，紫色更加绚烂；而有深绿植被衬托，紫色更加突出；原本熟悉的山坡景观因此变得诗意、迷人。"></div><p align="center"><em>Image 37: 在清澈金黄的阳光下，紫色更加绚烂；而有深绿植被衬托，紫色更加突出；原本熟悉的山坡景观因此变得诗意、迷人。</em></p>
-
-在清澈金黄的阳光下，紫色更加绚烂；而有深绿植被衬托，紫色更加突出；原本熟悉的山坡景观因此变得诗意、迷人。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bang_lang_7.jpg" alt="Image 38: 据记录，紫薇生长最多的地方是在民族英雄阮忠直祠后的山坡和石姆山上。这里有一些多年老树，树干高、树冠宽达数十米。"></div><p align="center"><em>Image 38: 据记录，紫薇生长最多的地方是在民族英雄阮忠直祠后的山坡和石姆山上。这里有一些多年老树，树干高、树冠宽达数十米。</em></p>
-
-据记录，紫薇生长最多的地方是在民族英雄阮忠直祠后的山坡和石姆山上。这里有一些多年老树，树干高、树冠宽达数十米。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bang_lang_8.jpg" alt="Image 39: 据住在吉海山脚下的武计十大爷说，紫薇通常每年只开一次花，但这里的野生紫薇每年开两次。近期的阵雨让树木良好生长并完整绽放，花色也非常多样：深紫、粉紫、白紫都有。"></div><p align="center"><em>Image 39: 据住在吉海山脚下的武计十大爷说，紫薇通常每年只开一次花，但这里的野生紫薇每年开两次。近期的阵雨让树木良好生长并完整绽放，花色也非常多样：深紫、粉紫、白紫都有。</em></p>
-
-据住在吉海山脚下的武计十大爷说，紫薇通常每年只开一次花，但这里的野生紫薇每年开两次。近期的阵雨让树木良好生长并完整绽放，花色也非常多样：深紫、粉紫、白紫都有。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bang_lang_9.jpg" alt="Image 40: 吉进乡盆景爱好者陈和先生表示，目前有很多盆景艺人来到这里取吉海野生紫薇花胚，回去嫁接到古紫薇树桩上。据他说，这里的野生紫薇花胚颜色美、生命力强，嫁接到古树树干后，花不会受各类病虫害影响。"></div><p align="center"><em>Image 40: 吉进乡盆景爱好者陈和先生表示，目前有很多盆景艺人来到这里取吉海野生紫薇花胚，回去嫁接到古紫薇树桩上。据他说，这里的野生紫薇花胚颜色美、生命力强，嫁接到古树树干后，花不会受各类病虫害影响。</em></p>
-
-吉进乡盆景爱好者陈和先生表示，目前有很多盆景艺人来到这里取吉海野生紫薇花胚，回去嫁接到古紫薇树桩上。据他说，这里的野生紫薇花胚颜色美、生命力强，嫁接到古树树干后，花不会受各类病虫害影响。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bang_lang_10.jpg" alt="Image 41: “如今，地方政府和护林力量管理得很好，大多数紫薇树都保持原状。正是这一点造就了吉海紫薇花季独特的景色。紫薇的紫色、山石的灰色、树木的绿色及和海洋的蓝色和谐交织，使这里景色绚烂，保留完整原始韵味。” - 陈和说。"></div><p align="center"><em>Image 41: “如今，地方政府和护林力量管理得很好，大多数紫薇树都保持原状。正是这一点造就了吉海紫薇花季独特的景色。紫薇的紫色、山石的灰色、树木的绿色及和海洋的蓝色和谐交织，使这里景色绚烂，保留完整原始韵味。” - 陈和说。</em></p>
-
-“如今，地方政府和护林力量管理得很好，大多数紫薇树都保持原状。正是这一点造就了吉海紫薇花季独特的景色。紫薇的紫色、山石的灰色、树木的绿色及和海洋的蓝色和谐交织，使这里景色绚烂，保留完整原始韵味。” - 陈和说。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/bang_lang_11.jpg" alt="Image 42: 在苍茫山林间，一大片绚烂的紫色花毯，为嘉莱沿海地区增添了美丽。"></div><p align="center"><em>Image 42: 在苍茫山林间，一大片绚烂的紫色花毯，为嘉莱沿海地区增添了美丽。</em></p>
-
-在苍茫山林间，一大片绚烂的紫色花毯，为嘉莱沿海地区增添了美丽。
-
-标签:VOV / VOVWORLD / 紫薇 / 盛放 / 嘉莱 / 沿海 / 山坡 / 新装
-
-
----
-### VOV Sonata - FM89：拓展高质量音乐欣赏空间
-
-*2026-10-24 14:21*
-
-星期六, 24/10/2026, 21:21
-
-VOV5、德英
-
-[VOVWORLD] - 致力于传播“精英音乐连接情感”的音乐频道VOV Sonata - FM89被期待拓展生活中高质量音乐欣赏空间。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/20.10_psa_10.jpg" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/20.10_psa_01.jpg" alt="Image 33: 10月20日上午在河内，越南之声广播电台举行交响乐音乐频道VOV Sonata - FM89试播启动仪式。"></div><p align="center"><em>Image 33: 10月20日上午在河内，越南之声广播电台举行交响乐音乐频道VOV Sonata - FM89试播启动仪式。</em></p>
-
-10月20日上午在河内，越南之声广播电台举行交响乐音乐频道VOV Sonata - FM89试播启动仪式。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/20.10_psa_03.jpg" alt="Image 34: 越南之声广播电台副台长范孟雄在仪式上发言时认为，VOV Sonata - FM89的诞生不仅是增加一个广播频道，还体现国家媒体机构的发展方向和文化责任。"></div><p align="center"><em>Image 34: 越南之声广播电台副台长范孟雄在仪式上发言时认为，VOV Sonata - FM89的诞生不仅是增加一个广播频道，还体现国家媒体机构的发展方向和文化责任。</em></p>
-
-越南之声广播电台副台长范孟雄在仪式上发言时认为，VOV Sonata - FM89的诞生不仅是增加一个广播频道，还体现国家媒体机构的发展方向和文化责任。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/20.10_psa_04.jpg" alt="Image 35: 范孟雄表示，该频道旨在扩大公众接触艺术的机会，培养音乐鉴赏能力。"></div><p align="center"><em>Image 35: 范孟雄表示，该频道旨在扩大公众接触艺术的机会，培养音乐鉴赏能力。</em></p>
-
-范孟雄表示，该频道旨在扩大公众接触艺术的机会，培养音乐鉴赏能力。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/20.10_psa_05.jpg" alt="Image 36: 今后，VOV Sonata - FM89将继续完善内容、扩大版权合作、发展数字平台并提高技术基础设施质量。此外，VOV Sonata - FM89也将向加强与国内外乐团、剧院、艺术家和文化组织连接的方向发展。"></div><p align="center"><em>Image 36: 今后，VOV Sonata - FM89将继续完善内容、扩大版权合作、发展数字平台并提高技术基础设施质量。此外，VOV Sonata - FM89也将向加强与国内外乐团、剧院、艺术家和文化组织连接的方向发展。</em></p>
-
-今后，VOV Sonata - FM89将继续完善内容、扩大版权合作、发展数字平台并提高技术基础设施质量。此外，VOV Sonata - FM89也将向加强与国内外乐团、剧院、艺术家和文化组织连接的方向发展。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/20.10_psa_06.jpg" alt="Image 37: 越南之声广播电台台长杜进士参观录音室并与节目制作人员、技术人员交流。"></div><p align="center"><em>Image 37: 越南之声广播电台台长杜进士参观录音室并与节目制作人员、技术人员交流。</em></p>
-
-越南之声广播电台台长杜进士参观录音室并与节目制作人员、技术人员交流。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/20.10_psa_08.jpg" alt="Image 38: VOV Sonata - FM89频道播出的节目由文学—艺术—音乐部（VOV3）干部、编辑团队制作。编辑秋菊介绍VOV Sonata - FM89节目框架建设过程时称，节目框架按24小时情感流设计，从早晨轻快的旋律到深夜爵士和古典空间。目的是创造一个规范但也贴近公众收听习惯的音乐空间。"></div><p align="center"><em>Image 38: VOV Sonata - FM89频道播出的节目由文学—艺术—音乐部（VOV3）干部、编辑团队制作。编辑秋菊介绍VOV Sonata - FM89节目框架建设过程时称，节目框架按24小时情感流设计，从早晨轻快的旋律到深夜爵士和古典空间。目的是创造一个规范但也贴近公众收听习惯的音乐空间。</em></p>
-
-VOV Sonata - FM89频道播出的节目由文学—艺术—音乐部（VOV3）干部、编辑团队制作。编辑秋菊介绍VOV Sonata - FM89节目框架建设过程时称，节目框架按24小时情感流设计，从早晨轻快的旋律到深夜爵士和古典空间。目的是创造一个规范但也贴近公众收听习惯的音乐空间。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/23.10_psa_08.jpg" alt="Image 39: 中央宣教部副部长裴怀山副教授、博士高度评价VOV Sonata - FM89的普及意义。他认为VOV Sonata - FM89为文化生态增添了一个重要选项：“问题不是听众没有需求，而是他们还没有条件、时间或适当的接触方式。当音乐作品可以通过收音机、手机或联网设备触达受众时，音乐厅舞台与日常生活之间的距离将被缩短。这是接触机会的扩大，而不是艺术价值的简化。”"></div><p align="center"><em>Image 39: 中央宣教部副部长裴怀山副教授、博士高度评价VOV Sonata - FM89的普及意义。他认为VOV Sonata - FM89为文化生态增添了一个重要选项：“问题不是听众没有需求，而是他们还没有条件、时间或适当的接触方式。当音乐作品可以通过收音机、手机或联网设备触达受众时，音乐厅舞台与日常生活之间的距离将被缩短。这是接触机会的扩大，而不是艺术价值的简化。”</em></p>
-
-中央宣教部副部长裴怀山副教授、博士高度评价VOV Sonata - FM89的普及意义。他认为VOV Sonata - FM89为文化生态增添了一个重要选项：“问题不是听众没有需求，而是他们还没有条件、时间或适当的接触方式。当音乐作品可以通过收音机、手机或联网设备触达受众时，音乐厅舞台与日常生活之间的距离将被缩短。这是接触机会的扩大，而不是艺术价值的简化。”
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/20.10_psa_09.jpg" alt="Image 40: “音乐不仅满足娱乐需求，还有助于滋养情感、审美能力、创造力和精神生活。如果得到系统投资，VOV Sonata - FM89可以成为广播上的文化机构，同时成为连接公众与剧院、乐团、培训机构、艺术家和有价值越南音乐作品的纽带。因此，频道的成功不仅要看听众数量，还要看其对培养懂得欣赏和珍视艺术的公众的长期贡献，”- 裴怀山副教授、博士表示。"></div><p align="center"><em>Image 40: “音乐不仅满足娱乐需求，还有助于滋养情感、审美能力、创造力和精神生活。如果得到系统投资，VOV Sonata - FM89可以成为广播上的文化机构，同时成为连接公众与剧院、乐团、培训机构、艺术家和有价值越南音乐作品的纽带。因此，频道的成功不仅要看听众数量，还要看其对培养懂得欣赏和珍视艺术的公众的长期贡献，”- 裴怀山副教授、博士表示。</em></p>
-
-“音乐不仅满足娱乐需求，还有助于滋养情感、审美能力、创造力和精神生活。如果得到系统投资，VOV Sonata - FM89可以成为广播上的文化机构，同时成为连接公众与剧院、乐团、培训机构、艺术家和有价值越南音乐作品的纽带。因此，频道的成功不仅要看听众数量，还要看其对培养懂得欣赏和珍视艺术的公众的长期贡献，”- 裴怀山副教授、博士表示。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/23.10_psa_10.jpg" alt="Image 41: 越南音乐家协会副主席、人民艺术家范玉魁也认为，随着社会生活的发展，民众接触文化艺术的条件也发生了变化。如果说以前现场聆听或了解交响乐的机会还有限，那么今天，除剧院和演出节目外，互联网和数字平台已经提供了更多途径。"></div><p align="center"><em>Image 41: 越南音乐家协会副主席、人民艺术家范玉魁也认为，随着社会生活的发展，民众接触文化艺术的条件也发生了变化。如果说以前现场聆听或了解交响乐的机会还有限，那么今天，除剧院和演出节目外，互联网和数字平台已经提供了更多途径。</em></p>
-
-越南音乐家协会副主席、人民艺术家范玉魁也认为，随着社会生活的发展，民众接触文化艺术的条件也发生了变化。如果说以前现场聆听或了解交响乐的机会还有限，那么今天，除剧院和演出节目外，互联网和数字平台已经提供了更多途径。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/20.10_psa_11.jpg" alt="Image 42: 越南之声广播电台台长杜进士与新歌乐团、文学—艺术—音乐部（VOV3）艺术家交流。"></div><p align="center"><em>Image 42: 越南之声广播电台台长杜进士与新歌乐团、文学—艺术—音乐部（VOV3）艺术家交流。</em></p>
-
-越南之声广播电台台长杜进士与新歌乐团、文学—艺术—音乐部（VOV3）艺术家交流。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/20.10_psa_13.jpg" alt="Image 43: 以“精英音乐连接情感”为信息，VOV Sonata - FM89被期待成为广播和数字平台上的高质量音乐空间；同时为向公众介绍越南作品、艺术家增添空间。"></div><p align="center"><em>Image 43: 以“精英音乐连接情感”为信息，VOV Sonata - FM89被期待成为广播和数字平台上的高质量音乐空间；同时为向公众介绍越南作品、艺术家增添空间。</em></p>
-
-以“精英音乐连接情感”为信息，VOV Sonata - FM89被期待成为广播和数字平台上的高质量音乐空间；同时为向公众介绍越南作品、艺术家增添空间。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/20.10_psa_14.jpg" alt="Image 44: VOV Sonata - FM89频道建设项目将分两个阶段。第一阶段，从现在到2026年底，越南之声审视、利用现有基础设施，安排和调配设备，在河内、胡志明市、岘港、芹苴、芽庄、海防、广宁、兴安、北宁和富国等10个重点地区通过FM信号播出。从2027年起，越南之声投资新设备和发射机，同时制定向城市、政治经济文化中心和旅游地扩大播出的路线图，进而完善全国同步广播网络。除FM信号外，VOV Sonata - FM89也将向数字平台发展。"></div><p align="center"><em>Image 44: VOV Sonata - FM89频道建设项目将分两个阶段。第一阶段，从现在到2026年底，越南之声审视、利用现有基础设施，安排和调配设备，在河内、胡志明市、岘港、芹苴、芽庄、海防、广宁、兴安、北宁和富国等10个重点地区通过FM信号播出。从2027年起，越南之声投资新设备和发射机，同时制定向城市、政治经济文化中心和旅游地扩大播出的路线图，进而完善全国同步广播网络。除FM信号外，VOV Sonata - FM89也将向数字平台发展。</em></p>
-
-VOV Sonata - FM89频道建设项目将分两个阶段。第一阶段，从现在到2026年底，越南之声审视、利用现有基础设施，安排和调配设备，在河内、胡志明市、岘港、芹苴、芽庄、海防、广宁、兴安、北宁和富国等10个重点地区通过FM信号播出。从2027年起，越南之声投资新设备和发射机，同时制定向城市、政治经济文化中心和旅游地扩大播出的路线图，进而完善全国同步广播网络。除FM信号外，VOV Sonata - FM89也将向数字平台发展。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/23.10_psa_14.jpg" alt="Image 45: VOV Sonata - FM89不仅播出交响乐和古典作品，还为爵士和具有艺术价值的器乐类型留出空间。"></div><p align="center"><em>Image 45: VOV Sonata - FM89不仅播出交响乐和古典作品，还为爵士和具有艺术价值的器乐类型留出空间。</em></p>
-
-VOV Sonata - FM89不仅播出交响乐和古典作品，还为爵士和具有艺术价值的器乐类型留出空间。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-10/20.10_psa_15.jpg" alt="Image 46: VOV Sonata - FM89旨在服务熟悉严肃音乐的听众和新公众。长期目标是使精英音乐价值更加贴近日常生活。"></div><p align="center"><em>Image 46: VOV Sonata - FM89旨在服务熟悉严肃音乐的听众和新公众。长期目标是使精英音乐价值更加贴近日常生活。</em></p>
-
-VOV Sonata - FM89旨在服务熟悉严肃音乐的听众和新公众。长期目标是使精英音乐价值更加贴近日常生活。
-
-标签:VOV / VOVWORLD / VOV Sonata / FM89 / 拓展 / 质量 / 音乐 / 欣赏 / 空间

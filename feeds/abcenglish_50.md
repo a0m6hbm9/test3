@@ -1,3 +1,43 @@
+### 'End of an era' as suburban David Jones stores begin to empty
+
+*2026-12-19 21:13｜Candice Prosser*
+
+While South Australians are still reeling from the announcement that David Jones will close its flagship Rundle Mall store, Adelaide's other two suburban stores have begun clearing out.
+
+標籤：Retail Industry、Small Businesses、Community and Society、Shopping
+
+
+---
+### Three-week closure of Brisbane's iconic Story Bridge 'short-sighted'
+
+*2026-12-19 21:06｜Claudia Williams*
+
+The three-week closure of Brisbane's Story Bridge has been labelled "short-sighted" by a local business owner, while others have raised concerns about having to pay tolls.
+
+標籤：Urban Development and Planning、Local Government
+
+
+---
+### Parenting, poverty, boredom behind kids roaming the streets at night
+
+*2026-12-19 21:04｜Victoria Ellis*
+
+When night falls and baking summer temperatures drop to a bearable level in the Indigenous community of Amoonguna, south of Alice Springs, groups of children wander the streets.
+
+標籤：Young People、Rural and Remote Communities、Indigenous Australians
+
+
+---
+### Paramedic told to 'dump' patient at Launceston hospital
+
+*2026-12-19 20:59*
+
+A paramedic has detailed the "traumatic experience" of being told to "dump" a patient in the Launceston General Hospital's emergency department and "run" without a full handover.
+
+標籤：Health、Public Health
+
+
+---
 ### Joe Root surpasses Ricky Ponting with another Test century in South Africa
 
 *2026-12-19 20:54*
@@ -25,6 +65,16 @@ A Sydney diver goes to unusual lengths under the sea in a bid to improve his fav
 The bottles of Brown Brothers prosecco were labelled as not containing alcohol when they had an alcohol content of 11.5 per cent.
 
 標籤：Alcoholic Drinks
+
+
+---
+### How much work is it to protect your data after a breach? A lot
+
+*2026-12-19 19:59｜Ellen-Maree Elliot*
+
+After starting as one of the first teenage guinea pigs on social media, is there any way a previously carefree "digital native" can claw back her data security as the breaches pile up?
+
+標籤：Cyber Security、Cyber Crime
 
 
 ---
@@ -148,6 +198,16 @@ New documents shed light on the costs associated with Australia's opaque offshor
 
 
 ---
+### Lab-grown meat finds promise and problems with scaling in Asia
+
+*2026-12-19 18:00｜Mary Tran*
+
+Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.
+
+標籤：Science and Technology、Food and Beverage Processing Industry、Animals、Livestock Farming
+
+
+---
 ### The developer built apartments, but the people have made a village
 
 *2026-12-19 18:00｜Margaret Burin, Teresa Tan, Ashley Kyd, and Cristen Tilley*
@@ -168,16 +228,6 @@ As cyber attacks lead to empty supermarket shelves, does Australia need to rethi
 
 
 ---
-### Lab-grown meat finds promise and problems with scaling in Asia
-
-*2026-12-19 18:00｜Mary Tran*
-
-Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.
-
-標籤：Science and Technology、Food and Beverage Processing Industry、Animals、Livestock Farming
-
-
----
 ### Ukrainian authorities charge man over car bombing that killed four people
 
 *2026-12-19 15:31*
@@ -195,53 +245,3 @@ Ukrainian authorities have charged a 66-year-old man suspected of planting a car
 The Earthshot Prize will be held in Sydney next year, with the prince enlisting Australian entertainment and environmental royalty to help announce the move.
 
 標籤：Environment、Awards and Prizes、Royalty
-
-
----
-### Cambridge chancellor denies misconduct allegations over kiss with student
-
-*2026-12-19 11:55*
-
-Cambridge chancellor Chris Smith has stepped back from some official duties following allegations of serious misconduct, which he denies.
-
-標籤：Universities
-
-
----
-### China cancels Dune screenings after Dalai Lama cited as costume inspiration
-
-*2026-12-19 11:37*
-
-The sci-fi blockbuster's costume designer told a fashion magazine that a monk-like robe worn by actor Timothée Chalamet's character was inspired by the Dalai Lama.
-
-標籤：Movies、Arts, Culture and Entertainment、Buddhism、Religion
-
-
----
-### Quick hits: Terrific Trav's heartfelt message and Inglis's agonising end
-
-*2026-12-19 08:50｜Henry Hanson*
-
-Travis Head sends a special message after another Adelaide Oval masterclass and Josh Inglis drops to his haunches after a heartbreaking end to a fantastic knock. Here are the quick hits from day three of the second Test.
-
-標籤：Cricket、Sport
-
-
----
-### Head's annual Adelaide ton and Inglis's resilience rescue Australia
-
-*2026-12-19 08:40｜Russell Jackson*
-
-Test centuries are expected of Travis Head in Adelaide, and yet again the hometown hero delivered, but Josh Inglis's patient and resilient 99 might prove just as important.
-
-標籤：Cricket、Sport
-
-
----
-### Space sector disappointed by failure to launch Australian astronaut
-
-*2026-12-19 07:25｜Matthew Ward Agius*
-
-The federal government and European Space Agency were unable to agree on costs, with the proposal understood to carry a $100 million price tag.
-
-標籤：Space Exploration、Aerospace Industry、Space、Federal Government、Industry
