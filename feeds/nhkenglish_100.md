@@ -190,6 +190,28 @@ A Chiba prefectural police officer said that the authorities want to prevent hum
 
 
 ---
+### BOJ raises key interest rate to 1.5%
+
+*2026-12-18 15:36*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93640_E0000289041_L.jpg?w=800&ssl=1&quality=75"></div>
+
+Bank of Japan policymakers have raised the benchmark rate from around 1.25 percent to about 1.5 percent. It's the third rate hike by the central bank this year, following increases in June and September.
+
+The last time the BOJ raised rates three times in a single year was in 1989.
+
+The central bank says underlying inflation has reached a level consistent with its price stability target of 2 percent. The rate hike, announced at the end of a two-day policy board meeting on Friday, is believed to stem from concerns that inflation could rise well above that level.
+
+The bank believes financial conditions remain accommodative, putting upward pressure on prices, a trend reflected in the rising cost of food and oil-related products across Japan. The producer price index, which measures the prices of goods traded between companies, remains high, and businesses are expected to continue passing on that burden to consumers.
+
+The weak yen is another factor in higher prices. The Japanese currency is trading above 160 yen to the dollar in foreign exchange markets, driving up the cost of imported goods.
+
+Policymakers are believed to have decided that more rate hikes will be necessary to address the risk of inflationary pressure.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### Japan sees record number of foreign visitors for November
 
 *2026-12-17 21:17*
@@ -213,28 +235,6 @@ The figure for Hong Kong exceeded 218,000, climbing 5 percent.
 In contrast, inbound traffic from mainland China was about 340,000, a drop of just under 40 percent.
 
 Arrivals from the mainland have declined for 12 consecutive months in the wake of worsening relations between Tokyo and Beijing.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### BOJ raises key interest rate to 1.5%
-
-*2026-12-18 15:36*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93640_E0000289041_L.jpg?w=800&ssl=1&quality=75"></div>
-
-Bank of Japan policymakers have raised the benchmark rate from around 1.25 percent to about 1.5 percent. It's the third rate hike by the central bank this year, following increases in June and September.
-
-The last time the BOJ raised rates three times in a single year was in 1989.
-
-The central bank says underlying inflation has reached a level consistent with its price stability target of 2 percent. The rate hike, announced at the end of a two-day policy board meeting on Friday, is believed to stem from concerns that inflation could rise well above that level.
-
-The bank believes financial conditions remain accommodative, putting upward pressure on prices, a trend reflected in the rising cost of food and oil-related products across Japan. The producer price index, which measures the prices of goods traded between companies, remains high, and businesses are expected to continue passing on that burden to consumers.
-
-The weak yen is another factor in higher prices. The Japanese currency is trading above 160 yen to the dollar in foreign exchange markets, driving up the cost of imported goods.
-
-Policymakers are believed to have decided that more rate hikes will be necessary to address the risk of inflationary pressure.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -768,7 +768,7 @@ Migita Chiyo NHK World Executive Producer
 
 The students at a school in Singapore have gone big and bold to celebrate 60 years of diplomatic ties with Japan. They've transformed a campus wall into a dazzling mural with the help of globe-trotting artist Miyazaki Kensuke.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228726_L.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228726_L.jpg?w=800&ssl=1&quality=65"></div>
 
 Miyazaki loves bringing people together through art. And at the Japanese School Singapore, he has done exactly that. In November, hundreds of brush-toting children let their imaginations run wild on an outdoor wall. The students painted the flowers of both countries -- cherry blossoms for Japan and orchids for Singapore -- as part of Miyazaki's long-running mural project titled "Over the Wall." The idea has taken him around the world. He has visited more than 10 countries including Kenya, Ukraine and Papua New Guinea.
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T01:58:10+00:00</updated>
+  <updated>2026-12-19T03:02:12+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Cambridge chancellor denies misconduct towards students after university investigation</title>
+    <updated>2026-12-19T03:02:12+00:00</updated>
+    <content type="html"><![CDATA[<p>The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.</summary>
+    <published>2026-12-19T03:02:12+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</title>
@@ -41,16 +51,6 @@
     <published>2026-12-19T00:27:37+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?</title>
-    <updated>2026-12-18T16:36:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.</summary>
-    <published>2026-12-18T16:36:56+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'</title>
     <updated>2026-12-18T20:19:17+00:00</updated>
@@ -59,6 +59,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.</summary>
     <published>2026-12-18T20:19:17+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?</title>
+    <updated>2026-12-18T16:36:56+00:00</updated>
+    <content type="html"><![CDATA[<p>Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.</summary>
+    <published>2026-12-18T16:36:56+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss]]></id>
@@ -79,16 +89,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.</summary>
     <published>2026-12-18T19:55:04+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Schoolgirl from viral BBC clip now senior lawyer with an OBE</title>
-    <updated>2026-12-18T12:28:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.</summary>
-    <published>2026-12-18T12:28:24+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss]]></id>
@@ -191,6 +191,16 @@
     <published>2026-12-18T16:25:48+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Schoolgirl from viral BBC clip now senior lawyer with an OBE</title>
+    <updated>2026-12-18T12:28:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.</summary>
+    <published>2026-12-18T12:28:24+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cm702pred2k3o?at_medium=RSS&at_campaign=rss]]></id>
     <title>'Check on your mates' - the parents calling for change after their son died on a night out</title>
     <updated>2026-12-19T01:46:42+00:00</updated>
@@ -249,16 +259,6 @@
     <link href="https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.</summary>
     <published>2026-12-18T18:04:32+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss]]></id>
-    <title>US man who faced nine execution dates told by judge he can walk free from court</title>
-    <updated>2026-12-18T14:43:54+00:00</updated>
-    <content type="html"><![CDATA[<p>Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.</summary>
-    <published>2026-12-18T14:43:54+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss]]></id>

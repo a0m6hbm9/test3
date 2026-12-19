@@ -1,3 +1,33 @@
+### New hooded plover chicks prompt call for protection
+
+*2026-12-19 03:01｜Anthony Pancia*
+
+Rare hooded plover chicks begin to find their feet as their hotspots are inundated with tens of thousands of tourists.
+
+標籤：Birds、Animals
+
+
+---
+### Three people dead on NSW roads as police issue holiday warning
+
+*2026-12-19 02:48｜Nakita Jager*
+
+Three people die in two crashes in the Hunter and Southern Tablelands regions as police warn against "impatience" on the road.
+
+標籤：Transport Accidents and Incidents
+
+
+---
+### End of an era as David Jones stores begin to close
+
+*2026-12-19 02:41｜Andrea Mayes and Madeleine Rojahn*
+
+David Jones begins to close its stores around Australia in the lead-up to Christmas, as bargain hunters snap up remaining stock at its Garden City and Woden stores.
+
+標籤：Retail Industry、Economic Trends and Indicators、Cost of Living
+
+
+---
 ### Onshore fuel requirements to be lifted from next year
 
 *2026-12-19 02:05｜Jake Evans*
@@ -215,33 +245,3 @@ A long-serving Bendigo obstetrician and gynaecologist has been suspended from pr
 Fresh food that otherwise would go to waste because it cannot get to Woolworths stores is being diverted to grateful food charities.
 
 標籤：Charities、Local Food Systems、Agricultural Crops
-
-
----
-### Luigi Mangione jailed for 35 years for stalking CEO before killing
-
-*2026-12-18 21:32｜Lauren Day*
-
-Luigi Mangione, who rose to global infamy after he killed a health insurance executive on a New York footpath, is jailed for federal stalking offences but still faces a state murder trial next year.
-
-標籤：Homicide、Courts
-
-
----
-### Former billionaire Nathan Tinkler's coal comeback rejected
-
-*2026-12-18 21:15｜Alex Turner-Cohen*
-
-Nathan Tinkler's plans to buy back in to a Hunter Valley mining project have been thwarted, but another potential buyer is circling.
-
-標籤：Coal
-
-
----
-### Qld health minister accused of being 'tricky' on voluntary assisted dying review
-
-*2026-12-18 21:09｜Janelle Miles*
-
-The minister is accused of consulting only himself after releasing a two-page letter to the Clerk of Parliament on his review of the legislation.
-
-標籤：Euthanasia、State and Territory Government

@@ -1,3 +1,11 @@
+### Cambridge chancellor denies misconduct towards students after university investigation
+
+*2026-12-19 03:02*
+
+The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
+
+
+---
 ### Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
 
 *2026-12-18 23:54*
@@ -22,19 +30,19 @@ The hit Channel 4 show was cancelled after the BBC revealed rape allegations, wh
 
 
 ---
-### Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?
-
-*2026-12-18 16:36*
-
-Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
-
-
----
 ### Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'
 
 *2026-12-18 20:19*
 
 Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.
+
+
+---
+### Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?
+
+*2026-12-18 16:36*
+
+Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
 
 
 ---
@@ -51,14 +59,6 @@ Police Scotland say a 21-year-old woman and and a nine-year-old girl were also t
 *2026-12-18 19:55*
 
 The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.
-
-
----
-### Schoolgirl from viral BBC clip now senior lawyer with an OBE
-
-*2026-12-18 12:28*
-
-Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.
 
 
 ---
@@ -142,6 +142,14 @@ There has been an explosion in hacking in the last two months, hitting services 
 
 
 ---
+### Schoolgirl from viral BBC clip now senior lawyer with an OBE
+
+*2026-12-18 12:28*
+
+Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.
+
+
+---
 ### 'Check on your mates' - the parents calling for change after their son died on a night out
 
 *2026-12-19 01:46*
@@ -187,14 +195,6 @@ Officials from the UK and Mauritius met this week as they seek to find a "diplom
 *2026-12-18 18:04*
 
 Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.
-
-
----
-### US man who faced nine execution dates told by judge he can walk free from court
-
-*2026-12-18 14:43*
-
-Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.
 
 
 ---

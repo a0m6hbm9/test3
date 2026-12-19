@@ -1,3 +1,111 @@
+### 我国首架F35B战机正式亮相 明年展开飞行员训练
+
+*2026-12-19 10:36｜8world*
+
+摘要：我国空军首架F35B型战斗机在美国正式亮相，标志着我国F35战斗机计划迎来重要里程碑。
+
+F35B型战斗机配备先进的隐形技术和传感器系统，将同F15SG和F35A型战斗机组成我国空军未来的战斗机机队。
+
+我国空军明年将在美国艾宾空军国民警卫队基地展开F35战斗机机组人员的训练，首批飞行员将由美国空军的F35战斗机教官指导。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/rsaf_first_f-35b_fighter_aircraft.jpg?w=1200&ssl=1&quality=75" alt="我国空军首架F-35B型战斗机正式亮相。（图：国防部）"></div>
+
+我国空军首架F-35B型战斗机正式亮相。（图：国防部）
+
+我国空军首架F35B型战斗机正式亮相。这标志着我国F35战斗机计划迎来重要里程碑，也是组建未来战斗机机队的重要一步。
+
+国防部今天（19日）发文告表示，首架F35B型战斗机的亮相仪式，在美国得克萨斯州沃思堡（Fort Worth）的洛克希德·马丁公司生产设施举行，由我国空军部队总长范瑞祥少将主持。
+
+F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环境中执行任务，协助提高飞行员的情景意识。
+
+国防部说，F35B型战斗机将同F15SG和F35A型战斗机组成我国空军未来的战斗机机队，以应对我国不断变化的国防需求。这些战斗机的作战能力相辅相成，确保我国空军保持先进水平和战备状态，保卫我国领空。
+
+我国空军将从明年起，在美国艾宾空军国民警卫队基地（Ebbing Air National Guard Base）展开F35战斗机机组人员的训练。首批飞行员将由具备资格的美国空军F35战斗机教官指导。
+
+我国空军也将有机会同其他使用F35战斗机的国家进行交流和联合训练，促进专业交流和相互学习。
+
+国防部表示，我国F35战斗机计划稳步推进，体现了新加坡和美国长期且互惠互利的防务伙伴关系。
+
+標籤：国防部、新加坡空军部队、战斗机、F-35B、F-35B型战斗机、F-35
+
+
+---
+### 法国周末预计将举行新一轮大规模示威活动
+
+*2026-12-19 10:57｜8world*
+
+摘要：法国本周末预计再现大规模示威，当局将在全国部署七万名执法人员防止骚乱重演。
+
+因适逢圣诞节前最后购物周末，内政部长宣布禁止在市中心和购物商场附近示威。
+
+巴黎行政法院18日维持市中心禁令；黄背心运动批评禁令可能适得其反。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012_3.png?w=1200&ssl=1&quality=75" alt="法国这个周末预计将举行新一轮大规模示威活动。（图：法新社）"></div>
+
+法国这个周末预计将举行新一轮大规模示威活动。（图：法新社）
+
+法国这个周末预计将举行新一轮大规模示威活动，当局将在全国部署七万名执法人员维持秩序，防止两个月前的骚乱和抢掠事件重演。
+
+《法新社》报道，由于这个周末是圣诞节前的最后一个购物周末，商家担心生意受到影响。法国内政部长努内兹宣布，禁止在各城市的市中心和购物商场附近举行示威活动。
+
+巴黎一家行政法院昨天（18日）维持禁止在市中心示威的决定。黄背心运动谴责当局的做法无异于宣战，并警告禁令可能适得其反。巴黎当局已建议示威者改在市区东部举行游行。
+
+报道说，法国明年将举行总统选举，国内民怨日益升温，学生、工会和黄背心运动成员纷纷举行示威活动，抗议生活费高涨。
+
+虽然大部分示威以和平方式进行，但10月17日的示威演变成骚乱，多个城市的市政厅遭到攻击、商店遭掠夺，汽车也被纵火焚烧。警方也因为涉嫌使用过度武力镇压示威者，展开数十项内部调查。
+
+標籤：法国、示威活动、france protest、骚乱、圣诞节
+
+
+---
+### 泰国轿车横越铁轨遭火车撞飞 33岁女司机重伤
+
+*2026-12-19 10:48｜8world*
+
+摘要：泰国宋卡府17日发生火车撞轿车事故，33岁女司机重伤，轿车车头严重损毁。
+
+事故发生在沙道县一处无栏杆铁路道口；警方初步认为女司机可能未停车查看便横越铁轨。
+
+这是宋卡府三天内第二起类似事故；15日一辆学生接送车与火车相撞，造成1死3伤。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012_2.png?w=1200&ssl=1&quality=75" alt="泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞。（图：Khaosod English）"></div>
+
+泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞。（图：Khaosod English）
+
+泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞，车头严重损毁，33岁女司机身受重伤。这是当地三天内发生的第二起火车与汽车相撞事故。
+
+泰国媒体Khaosod English报道，事故发生于星期四（17日）早上8点半左右，地点位于宋卡府沙道县巴东勿刹一处铁路道口。事发地点设有停车警示牌，但没有栏杆。
+
+一列从曼谷开往巴东勿刹的45号列车撞上一辆轿车，导致轿车被撞飞至铁轨旁的草地，车头严重损毁。
+
+女司机脸部和身体其他部位也受伤，随后被救援人员送院治疗。
+
+据报道，火车并未严重受损，之后继续驶往巴东勿刹车站。
+
+警方正在调查事故原因，初步认为女司机可能未停车查看是否有火车驶近，便横越铁轨。
+
+据悉，女司机向亲戚借用轿车，事发时正准备归还车辆，事故地点距离车主住家仅约100米。
+
+宋卡府星期二（15日）也发生一起火车与学生接送客货车相撞的事故，造成一人死亡、三人受伤。
+
+事发铁路道口设有自动栏杆，但闭路电视画面显示，客货车当时绕过栏杆驶入铁轨。
+
+標籤：泰国、宋卡府、铁路道口、火车事故、railway accident
+
+
+---
 ### 北海道外海7.4级地震 国人在机场及札幌感受到震动
 
 *2026-12-19 09:22｜8world*
@@ -12,7 +120,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_10.25.05_am.png%3Fitok%3DUYPCREai&q=75" alt="日本多地感受到晃动。（图：日本气象厅）"></div><p align="center"><em>日本多地感受到晃动。（图：日本气象厅）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_at_10.25.05_am.png?w=1200&ssl=1&quality=75" alt="日本多地感受到晃动。（图：日本气象厅）"></div><p align="center"><em>日本多地感受到晃动。（图：日本气象厅）</em></p>
 
 日本北海道外海发生7.4级地震后，当地民众形容摇晃时间长、感觉异样。身在日本的新加坡人也分享亲身经历，指在机场、札幌及函馆均感受到震动，有人甚至误以为是电影音效。社交平台Threads上有台湾网民分享照片，显示不少人坐在疑似酒店大厅的地方。日本网民也在TikTok留言形容，地震持续时间比预期长，摇晃的感觉相当奇怪。有人说自己因害怕而整晚睡不着，也有人形容震动仿佛一直没有停止。在Facebook群组“Singaporeans in Hokkaido”中，多名新加坡人也绘述亲身经历。有人说在新千岁机场明显感受到震动，也有人在札幌感觉床铺摇晃，身在函馆的网民则说，当地时间晚上10点10分左右感受到震动。还有新加坡网民开玩笑说，当时正在电影院观看《复仇者联盟：末日》（Avengers: Doomsday），起初还以为是电影音效特别逼真。日本气象厅警告再发生大地震风险升高日本气象厅警告，当地未来约一周内再发生大地震的风险升高，呼吁民众提高警惕，做好防灾准备。我国驻东京大使馆也提醒身在日本的新加坡人保持警惕，密切留意最新消息。
 
@@ -34,7 +142,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_1.png%3Fitok%3Dn4lhO1Vu&q=75" alt="现任秘书长古特雷斯。（图：路透社）"></div><p align="center"><em>现任秘书长古特雷斯。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012_1.png?w=1200&ssl=1&quality=75" alt="现任秘书长古特雷斯。（图：路透社）"></div><p align="center"><em>现任秘书长古特雷斯。（图：路透社）</em></p>
 
 联合国安全理事会成员国未能就新任联合国秘书长的人选达成共识，因而决定推选一名代理秘书长，暂时领导联合国。
 
@@ -66,7 +174,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fmoneymax.png%3Fitok%3DA4qZQLO9&q=75" alt="银丰金融当店（截图：银丰金融网站）"></div><p align="center"><em>银丰金融当店（截图：银丰金融网站）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/moneymax.png?w=1200&ssl=1&quality=75" alt="银丰金融当店（截图：银丰金融网站）"></div><p align="center"><em>银丰金融当店（截图：银丰金融网站）</em></p>
 
 本地金融服务集团银丰金融（MoneyMax Financial Services）发生网络安全事故，部分服务器遭未经授权访问。集团正调查是否有个人资料外泄。
 
@@ -84,7 +192,7 @@
 
 
 ---
-### 【一文看懂】亚洲医疗旅游竞争升温 马泰韩抢客 新加坡如何定位？
+### 一文看懂：亚洲医疗旅游竞争升温 马泰韩抢客 新加坡如何定位？
 
 *2026-12-19 08:25｜8world*
 
@@ -100,7 +208,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F15%2Fistock-155388326.jpg%3Fitok%3D7bsOb1eo&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/15/istock-155388326.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 随着新柔地铁预计明年启用，加上我国计划扩大海外保健储蓄计划，让符合条件的国人在马来西亚指定医疗机构接受部分影像检查时使用保健储蓄，跨境求医有望更加便利。
 
@@ -180,7 +288,7 @@
 
 *2026-12-19 09:52｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F2026-12-03t171414z_1592937089_rc2h0paddkjv_rtrmadp_3_nvidia-ceo-congress.jpg%3Fitok%3D6lJAWz9Y&q=75" alt="黄仁勋。（图：路透社）"></div><p align="center"><em>黄仁勋。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-03t171414z_1592937089_rc2h0paddkjv_rtrmadp_3_nvidia-ceo-congress.jpg?w=1200&ssl=1&quality=75" alt="黄仁勋。（图：路透社）"></div><p align="center"><em>黄仁勋。（图：路透社）</em></p>
 
 美国晶片巨头英伟达董事会透露，公司是在获得特朗普政府高层官员保证，确认黄仁勋不会对国家安全构成威胁后，才重新委任他为首席执行官。
 
@@ -210,7 +318,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_0.png%3Fitok%3DWHxWWmYb&q=75" alt="美国纽约市布鲁克林区一条超过百年历史的地下水管爆裂。（图：美联社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012_0.png?w=1200&ssl=1&quality=75" alt="美国纽约市布鲁克林区一条超过百年历史的地下水管爆裂。（图：美联社）"></div>
 
 美国纽约市布鲁克林区一条超过百年历史的地下水管爆裂。（图：美联社）
 
@@ -244,7 +352,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2FScreenshot%25202026-12-19%2520095025.png%3Fitok%3DS9ANCSTc&q=75" alt="兀兰关卡出境车龙上午9点半时延伸至兀兰立交桥一带。（图：陆交局OneMotoring网站）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/Screenshot%202026-12-19%20095025.png?w=1200&ssl=1&quality=75" alt="兀兰关卡出境车龙上午9点半时延伸至兀兰立交桥一带。（图：陆交局OneMotoring网站）"></div>
 
 兀兰关卡出境车龙上午9点半时延伸至兀兰立交桥一带。（图：陆交局OneMotoring网站）
 
@@ -276,7 +384,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F31%2Fistock-2240286508.jpg%3Fitok%3DNWGpKyV4&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/31/istock-2240286508.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 本地近期接连发生网络安全事故，多家机构的客户个人资料外泄。数码发展及新闻部兼保健卫生部高级政务部长陈杰豪指出，骗子可能利用外泄的个人资料，让诈骗手法更具说服力。
 
@@ -340,7 +448,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2Fscreenshot_2026-11-22_064049.png%3Fitok%3DZ3iarZZe&q=75" alt="美国总统特朗普。（图：路透社）"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/22/screenshot_2026-11-22_064049.png?w=1200&ssl=1&quality=75" alt="美国总统特朗普。（图：路透社）"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
 
 美国总统特朗普警告，如果美国和韩国无法就解决美国对韩国的贸易逆差问题达成协议，美国将从韩国撤军。
 
@@ -353,112 +461,6 @@
 贸易方面，美国上个月提议对韩国产品征收15%的关税，并以韩国制造业涉嫌产能过剩为由，可能将税率提高到25%，引起韩方反对。
 
 標籤：特朗普、美韩、贸易逆差、撤军、trade deficit
-
-
----
-### 美媒：美军高层正制定古巴军事打击方案
-
-*2026-12-19 08:48｜8world*
-
-摘要：据CNN报道，美国军方高层本周讨论可能对古巴采取军事行动，但目标和时间仍不明确。
-
-方案目前主要涉及特种部队；美国战争部以行动安全为由拒绝评论。
-
-CNN称，美军运输机飞抵关塔那摩湾基地次数近几周增至近三倍；古巴誓言若遭军事行动将反击。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F18%2F2026-05-14t172654z_162330770_rc229lauheir_rtrmadp_3_cuba-crisis-blackouts.jpg%3Fitok%3DLkrbP-Dy&q=75" alt="古巴。（图：路透社）"></div><p align="center"><em>古巴。（图：路透社）</em></p>
-
-据报道，美国军方高层正在为美国可能对古巴采取军事行动制定方案，但行动的目标和时间仍不明确。
-
-《美国有线电视新闻网CNN》引述三名现任和一名前任美国官员的话说，美国战争部高层这个星期同美军南方司令部和联合特种作战司令部的负责人举行会议，讨论可能对古巴采取的军事行动。
-
-有关讨论高度保密，目前的方案主要涉及动用特种部队，但可能随着行动目标的改变而调整。
-
-美国战争部针对询问作出回应时，以行动安全为由，拒绝评论假设性情况或未来的军事行动。
-
-CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基地的次数，近几个星期增加到原来的近三倍。
-
-特朗普政府过去一年不断加大对古巴的经济和能源制裁力度，也多次提出采取军事行动的可能性，试图迫使古巴政府作出改变。
-
-古巴国民议会前天（17日）发表声明，誓言一旦美国发动军事行动，古巴将全力反击。
-
-標籤：美国军方、古巴、军事行动、Cuba
-
-
----
-### 日本北海道东部外海发生7.4级地震 再发生强震风险升高
-
-*2026-12-19 08:35｜8world*
-
-摘要：日本北海道东部外海18日晚发生7.4级地震，震源深度52公里，无海啸风险。
-
-日本气象厅警告，北海道根室外海至东北部三陆外海一带再发生大地震风险升高。
-
-当局吁北海道至千叶县七个都道县民众未来一周提高警惕；新加坡驻东京大使馆提醒在日国人留意消息。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012.png%3Fitok%3D2SwSnkNd&q=75" alt="日本北海道东部外海发生地震.（图：共同网）"></div>
-
-日本北海道东部外海发生地震.（图：共同网）
-
-日本北海道东部外海发生7.4级地震，我国驻东京大使馆呼吁在日本的新加坡人密切留意最新消息。日本气象厅也警告，当地再发生大地震的风险升高。
-
-我国驻东京大使馆在社交网站Facebook发文，提醒在日本有需要寻求领事援助的国人，同大使馆联系。
-
-日本《共同社》报道，日本气象厅今天（19日）凌晨将当地时间昨晚9点55分发生的地震震级，从原本的7.2级上调到7.4级，震源深度也从40公里修正为52公里。地震没有引发海啸的危险。
-
-气象厅也发布后续地震警报，指从北海道根室外海到日本东北部三陆外海一带，发生大地震的风险升高。
-
-当局呼吁从北海道到千叶县的七个都道县的民众，在未来一个星期提高警惕，做好随时撤离的准备。
-
-气象厅估计，当地未来七天发生8级或以上地震的概率，已从平时的千分之一提高到百分之一。
-
-北海道警方表示，截至昨晚，没有接到任何伤亡报告。
-
-標籤：日本北海道、大地震、日本气象厅、Japan earthquake、Hokkaido
-
-
----
-### 特朗普：预计明年安排同金正恩举行会晤
-
-*2026-12-19 08:14｜8world*
-
-美国总统特朗普表示，预计明年将安排同朝鲜领导人金正恩举行会晤。《路透社》报道，特朗普昨天（18日）同韩国总统李在明举行会晤时告诉记者，他同金正恩的关系非常好，预计双方会在明年某个时候举行会晤。他也希望韩朝双方能够展开对话。朝鲜驻联合国代表团还未回应特朗普的言论。特朗普一直寻求恢复同金正恩的对话。他在首个总统任期内，曾在2018年和2019年三次同金正恩会晤，但双方最终因为美国要求朝鲜放弃核武器，导致谈判破裂。报道指出，金正恩在特朗普首个任期时，寻求美国放宽制裁；然而，近年来，朝鲜同中国和俄罗斯的关系日益密切，贸易往来的扩大也带动了朝鲜的经济发展，因此，金正恩如今对会晤的意愿可能较低。
-
-摘要：特朗普表示，预计明年将同朝鲜领导人金正恩会晤。
-
-特朗普18日会见韩国总统李在明时说，他同金正恩关系良好，并希望韩朝展开对话。
-
-朝鲜未回应；报道指朝鲜近年同中俄关系更密切，金正恩会晤意愿可能较低。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F63736.PNG%3Fitok%3D5YaDOULP&q=75" alt="资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis"></div><p align="center"><em>资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis</em></p>
-
-资料照片：美国总统特朗普和朝鲜领袖金正恩
-
-图: REUTERS/Leah Millis
-
-美国总统特朗普表示，预计明年将安排同朝鲜领导人金正恩举行会晤。
-
-《路透社》报道，特朗普昨天（18日）同韩国总统李在明举行会晤时告诉记者，他同金正恩的关系非常好，预计双方会在明年某个时候举行会晤。
-
-朝鲜驻联合国代表团还未回应特朗普的言论。
-
-特朗普一直寻求恢复同金正恩的对话。他在首个总统任期内，曾在2018年和2019年三次同金正恩会晤，但双方最终因为美国要求朝鲜放弃核武器，导致谈判破裂。
-
-报道指出，金正恩在特朗普首个任期时，寻求美国放宽制裁；然而，近年来，朝鲜同中国和俄罗斯的关系日益密切，贸易往来的扩大也带动了朝鲜的经济发展，因此，金正恩如今对会晤的意愿可能较低。
-
-標籤：特朗普、金正恩、会晤、kim jung un
 
 
 ---
@@ -618,6 +620,12 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 
 *2026-12-18 22:57｜8world*
 
+摘要：[x] 简体 繁体
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fwhatsapp_image_2026-12-18_at_11.03.47_pm.jpeg%3Fitok%3DL2qfZpAi&q=75" alt="移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民与关卡局）"></div>
 
 移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民与关卡局）
@@ -725,54 +733,6 @@ CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3DftMPXWV7&q=75" alt="女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
 
 標籤：新捷运、SBS、巴士车长、bus driver
-
-
----
-### 翻墙闯明才园民宅图行窃 本地男子当场被警方逮捕
-
-*2026-12-18 22:14｜8world*
-
-一名45岁新加坡籍男子涉嫌翻墙闯入民宅，企图破门行窃，被警方当场逮捕。警方今天（18日）发文告说，昨晚8点30分左右接获通报，指明才园（Binjai Park）一带的一间民宅发生企图破门行窃案。裕廊警署警员来到现场后，将涉案嫌犯逮捕。初步调查显示，男子翻墙进入民宅范围，但随后决定离开，没有偷走任何物品。“事发时屋主不在家，随后接获警方通知。”与武吉知马近期窃案无关警方说，案件与武吉知马近期发生的破门行窃案没有关联。警方已加强在这一带的巡逻，并部署流动闭路摄录系统（Mobicam）。男子将在明天上庭面对一项企图破门行窃的罪名。一旦罪成，可被判坐牢最长十年及罚款。警方提醒公众，即使只是短暂离家，也应确保门窗及其他出入口上锁，并避免在家中存放大量现金及贵重物品。警方也呼吁居民提高警惕，留意在住宅区徘徊的可疑人士，如有发现，应拨打999报警。也是荷兰-武吉知马集选区议员的外交部兼内政部第二部长沈颖，也针对事件在社交媒体Facebook发文，提醒屋主保持警惕。她傍晚同义工、警员及人民协会工作人员走访明才园一带，并向屋主讲解破门行窃的风险及防范措施。
-
-摘要：一名45岁新加坡男子涉嫌翻墙闯入明才园一带的民宅，被警方当场逮捕，没有偷走任何物品。
-
-警方证实案件与武吉知马近期发生的破门行窃案无关，并已加强巡逻及部署流动闭路摄录系统。
-
-男子将被控企图破门行窃，一旦罪成，可被判坐牢最长十年及罚款。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_221411.png%3Fitok%3D2TNHcrRL&q=75" alt="明才园位于武吉知马一带。（图：谷歌地图）"></div>
-
-明才园位于武吉知马一带。（图：谷歌地图）
-
-一名45岁新加坡籍男子涉嫌翻墙闯入民宅，企图破门行窃，被警方当场逮捕。
-
-警方今天（18日）发文告说，昨晚8点30分左右接获通报，指明才园（Binjai Park）一带的一间民宅发生企图破门行窃案。
-
-裕廊警署警员来到现场后，将涉案嫌犯逮捕。
-
-初步调查显示，男子翻墙进入民宅范围，但随后决定离开，没有偷走任何物品。
-
-“事发时屋主不在家，随后接获警方通知。”
-
-警方说，案件与武吉知马近期发生的破门行窃案没有关联。
-
-警方已加强在这一带的巡逻，并部署流动闭路摄录系统（Mobicam）。
-
-男子将在明天上庭面对一项企图破门行窃的罪名。一旦罪成，可被判坐牢最长十年及罚款。
-
-警方提醒公众，即使只是短暂离家，也应确保门窗及其他出入口上锁，并避免在家中存放大量现金及贵重物品。
-
-警方也呼吁居民提高警惕，留意在住宅区徘徊的可疑人士，如有发现，应拨打999报警。
-
-也是荷兰-武吉知马集选区议员的外交部兼内政部第二部长沈颖，也针对事件在社交媒体Facebook发文，提醒屋主保持警惕。
-
-她傍晚同义工、警员及人民协会工作人员走访明才园一带，并向屋主讲解破门行窃的风险及防范措施。
-
-標籤：破门行窃、housebreaking、明才园、Binjai Park、新加坡警察部队、singapore police force
 
 
 ---
@@ -1132,37 +1092,109 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 
 ---
-### 泰国拟允许15岁及以上未成年人 自行开账户投资股票
+### 美媒：美军高层正制定古巴军事打击方案
 
-*2026-12-18 15:11｜8world*
+*2026-12-19 08:48｜8world*
 
-摘要：泰国考虑允许15岁及以上未成年人无需家长同意，自行开设证券交易账户投资股票。
+摘要：据CNN报道，美国军方高层本周讨论可能对古巴采取军事行动，但目标和时间仍不明确。
 
-提案旨在吸引年轻投资者、培养储蓄投资习惯，并扩大长期投资者群体。
+方案目前主要涉及特种部队；美国战争部以行动安全为由拒绝评论。
 
-未成年人投资证券种类和年投资额将受限，每年不超过12万泰铢；开户前须通过风险评估和投资知识测试。
+CNN称，美军运输机飞抵关塔那摩湾基地次数近几周增至近三倍；古巴誓言若遭军事行动将反击。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_151404.png%3Fitok%3DFzH4Oe3F&q=75" alt="泰国政府考虑让未成年人开账户投资股票。（图：彭博社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/18/2026-05-14t172654z_162330770_rc229lauheir_rtrmadp_3_cuba-crisis-blackouts.jpg?w=1200&ssl=1&quality=75" alt="古巴。（图：路透社）"></div><p align="center"><em>古巴。（图：路透社）</em></p>
 
-泰国政府考虑让未成年人开账户投资股票。（图：彭博社）
+据报道，美国军方高层正在为美国可能对古巴采取军事行动制定方案，但行动的目标和时间仍不明确。
 
-泰国考虑放宽规定，允许15岁及以上的未成年人，无须家长同意，就能自行开设证券交易账户，进行股票投资。
+《美国有线电视新闻网CNN》引述三名现任和一名前任美国官员的话说，美国战争部高层这个星期同美军南方司令部和联合特种作战司令部的负责人举行会议，讨论可能对古巴采取的军事行动。
 
-泰国《民族报》报道，这项建议是泰国资本市场法律改革的一部分，目的是吸引年轻投资者，鼓励他们及早培养储蓄和投资习惯，同时扩大当地的长期投资者群体。
+有关讨论高度保密，目前的方案主要涉及动用特种部队，但可能随着行动目标的改变而调整。
 
-根据提案，青少年可投资的证券种类将受到限制，以降低投资风险，每年的投资额也不能超过12万泰铢、约等于4500多新元。
+美国战争部针对询问作出回应时，以行动安全为由，拒绝评论假设性情况或未来的军事行动。
 
-年轻投资者在开户或开始投资前，也必须接受投资风险评估和投资知识测试。
+CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基地的次数，近几个星期增加到原来的近三倍。
 
-除了吸引年轻投资者，当局也希望简化企业重组程序，鼓励科技和新经济企业通过股市筹集资金。
+特朗普政府过去一年不断加大对古巴的经济和能源制裁力度，也多次提出采取军事行动的可能性，试图迫使古巴政府作出改变。
 
-securities trading accounts
+古巴国民议会前天（17日）发表声明，誓言一旦美国发动军事行动，古巴将全力反击。
 
-標籤：投资交易、securities trading accounts、投资理财、泰国
+標籤：美国军方、古巴、军事行动、Cuba
+
+
+---
+### 日本北海道东部外海发生7.4级地震 再发生强震风险升高
+
+*2026-12-19 08:35｜8world*
+
+摘要：日本北海道东部外海18日晚发生7.4级地震，震源深度52公里，无海啸风险。
+
+日本气象厅警告，北海道根室外海至东北部三陆外海一带再发生大地震风险升高。
+
+当局吁北海道至千叶县七个都道县民众未来一周提高警惕；新加坡驻东京大使馆提醒在日国人留意消息。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012.png?w=1200&ssl=1&quality=75" alt="日本北海道东部外海发生地震.（图：共同网）"></div>
+
+日本北海道东部外海发生地震.（图：共同网）
+
+日本北海道东部外海发生7.4级地震，我国驻东京大使馆呼吁在日本的新加坡人密切留意最新消息。日本气象厅也警告，当地再发生大地震的风险升高。
+
+我国驻东京大使馆在社交网站Facebook发文，提醒在日本有需要寻求领事援助的国人，同大使馆联系。
+
+日本《共同社》报道，日本气象厅今天（19日）凌晨将当地时间昨晚9点55分发生的地震震级，从原本的7.2级上调到7.4级，震源深度也从40公里修正为52公里。地震没有引发海啸的危险。
+
+气象厅也发布后续地震警报，指从北海道根室外海到日本东北部三陆外海一带，发生大地震的风险升高。
+
+当局呼吁从北海道到千叶县的七个都道县的民众，在未来一个星期提高警惕，做好随时撤离的准备。
+
+气象厅估计，当地未来七天发生8级或以上地震的概率，已从平时的千分之一提高到百分之一。
+
+北海道警方表示，截至昨晚，没有接到任何伤亡报告。
+
+標籤：日本北海道、大地震、日本气象厅、Japan earthquake、Hokkaido
+
+
+---
+### 特朗普：预计明年安排同金正恩举行会晤
+
+*2026-12-19 08:14｜8world*
+
+美国总统特朗普表示，预计明年将安排同朝鲜领导人金正恩举行会晤。《路透社》报道，特朗普昨天（18日）同韩国总统李在明举行会晤时告诉记者，他同金正恩的关系非常好，预计双方会在明年某个时候举行会晤。他也希望韩朝双方能够展开对话。朝鲜驻联合国代表团还未回应特朗普的言论。特朗普一直寻求恢复同金正恩的对话。他在首个总统任期内，曾在2018年和2019年三次同金正恩会晤，但双方最终因为美国要求朝鲜放弃核武器，导致谈判破裂。报道指出，金正恩在特朗普首个任期时，寻求美国放宽制裁；然而，近年来，朝鲜同中国和俄罗斯的关系日益密切，贸易往来的扩大也带动了朝鲜的经济发展，因此，金正恩如今对会晤的意愿可能较低。
+
+摘要：特朗普表示，预计明年将同朝鲜领导人金正恩会晤。
+
+特朗普18日会见韩国总统李在明时说，他同金正恩关系良好，并希望韩朝展开对话。
+
+朝鲜未回应；报道指朝鲜近年同中俄关系更密切，金正恩会晤意愿可能较低。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/63736.PNG?w=1200&ssl=1&quality=75" alt="资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis"></div><p align="center"><em>资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis</em></p>
+
+资料照片：美国总统特朗普和朝鲜领袖金正恩
+
+图: REUTERS/Leah Millis
+
+美国总统特朗普表示，预计明年将安排同朝鲜领导人金正恩举行会晤。
+
+《路透社》报道，特朗普昨天（18日）同韩国总统李在明举行会晤时告诉记者，他同金正恩的关系非常好，预计双方会在明年某个时候举行会晤。
+
+朝鲜驻联合国代表团还未回应特朗普的言论。
+
+特朗普一直寻求恢复同金正恩的对话。他在首个总统任期内，曾在2018年和2019年三次同金正恩会晤，但双方最终因为美国要求朝鲜放弃核武器，导致谈判破裂。
+
+报道指出，金正恩在特朗普首个任期时，寻求美国放宽制裁；然而，近年来，朝鲜同中国和俄罗斯的关系日益密切，贸易往来的扩大也带动了朝鲜的经济发展，因此，金正恩如今对会晤的意愿可能较低。
+
+標籤：特朗普、金正恩、会晤、kim jung un
 
 
 ---
@@ -1180,7 +1212,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F11%2Ft4iycqsoivldjjeylmbvdy2sbu-ezgif.com-avif-to-png-converter.png%3Fitok%3DDVaKAFGn&q=75" alt="美国商务部。（图：路透社）"></div><p align="center"><em>美国商务部。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/11/t4iycqsoivldjjeylmbvdy2sbu-ezgif.com-avif-to-png-converter.png?w=1200&ssl=1&quality=75" alt="美国商务部。（图：路透社）"></div><p align="center"><em>美国商务部。（图：路透社）</em></p>
 
 美国商务部将全球47个实体列入出口管制名单，包括卷入晶片巨头英伟达风波的云端计算服务供应商超速国际Megaspeed的印度尼西亚分公司。
 
@@ -1210,7 +1242,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2FScreenshot%25202026-12-05%2520073011_0.png%3Fitok%3DZd0n3QTw&q=75" alt="以色列军队。（图：美联社）"></div><p align="center"><em>以色列军队。（图：美联社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/Screenshot%202026-12-05%20073011_0.png?w=1200&ssl=1&quality=75" alt="以色列军队。（图：美联社）"></div><p align="center"><em>以色列军队。（图：美联社）</em></p>
 
 以色列新任总理艾森科特表示，以军将在卡萨地带驻扎很长一段时间，因为持续超过三年的战事，至今仍未达到瓦解巴勒斯坦武装组织哈马斯的目标。
 
@@ -1223,40 +1255,6 @@ securities trading accounts
 另一方面，卡萨民防部门说，以军昨天（18日）在卡萨市东部发动袭击，造成两名儿童死亡，多人受伤。以军则表示，袭击是为了消除可疑人员构成的威胁。
 
 標籤：以巴冲突、以色列、巴勒斯坦、哈马斯、Israel、Palestinian、Hamas
-
-
----
-### 美国民众出席梁杰财葬礼 要求当局修改青少年暴力犯罪量刑法律
-
-*2026-12-19 07:46｜8world*
-
-摘要：大批民众出席中国籍厨师梁杰财在纽约的葬礼，要求修改青少年暴力犯罪量刑法律。
-
-两名涉案少年已被控谋杀；其中一人案发时12岁，若罪成初步拘留期可能只有18个月，当局可申请延长。
-
-案件引起国际关注，洛杉矶、伦敦等地已有数千人集会；纽约市长、州长及特朗普也表态关注或要求修法。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2FScreenshot%25202026-12-05%2520073011.png%3Fitok%3Dh8orwUKB&q=75" alt="大批民众出席梁杰财的葬礼。（图：法新社）"></div>
-
-大批民众出席梁杰财的葬礼。（图：法新社）
-
-在美国，大批民众出席在纽约地铁站遇袭身亡的中国籍厨师梁杰财的葬礼，并要求当局修改有关青少年暴力犯罪的量刑法律。
-
-涉案的两名少年已被控谋杀罪。其中一人案发时只有12岁，即使罪名成立，初步拘留期也可能只有18个月，不过，当局可以申请延长拘留期。这名嫌犯已通过律师否认控罪。
-
-死者家属的代表律师表示，家属无意寻求报复，而是希望社会团结，并推动修改有关青少年暴力犯罪的法律。现场民众也高喊修改法律的口号。
-
-纽约市长马姆达尼和纽约州州长霍楚尔也出席悼念活动。美国总统特朗普早前也强烈谴责嫌犯，并要求修改相关量刑准则。
-
-这起案件也引起国际关注。从美国洛杉矶到英国伦敦等城市，已有数千人参加集会，要求为死者讨回公道。
-
-Chinese chef subway murder
-
-標籤：华裔厨师遇袭、Chinese chef subway murder、梁杰财、Jacky Liang Jie Cai、地铁袭击、Subway Attack
 
 
 ---
@@ -2820,8 +2818,6 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F27%2F20260427_ent_tang-wei.jpg%3Fitok%3D366-3abf&q=75" alt="被疯猜怀二胎，46岁汤唯大肚子藏不住了！"></div><p align="center"><em>被疯猜怀二胎，46岁汤唯大肚子藏不住了！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1797561916-image.jpg%3Fitok%3Db-TBFVnM&q=75" alt="20261218_ent_BTS-ARIRANG-Singlish"></div><p align="center"><em>20261218_ent_BTS-ARIRANG-Singlish</em></p>
-
 ---
 
 ---
@@ -3072,9 +3068,9 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3D4csXVvlf&q=75" alt="BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手"></div><p align="center"><em>BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/20261019_ent_bts_01.jpg?w=1200&ssl=1&quality=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_03.jpg?w=1200&ssl=1&quality=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
@@ -3126,9 +3122,9 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_pandamart.png%3Fitok%3Dw5YQ-qyS&q=75" alt="（图：foodpanda）"></div><p align="center"><em>（图：foodpanda）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/20261019_ent_bts_01.jpg?w=1200&ssl=1&quality=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_03.jpg?w=1200&ssl=1&quality=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 

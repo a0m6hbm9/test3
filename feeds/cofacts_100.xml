@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-19T01:58:05.617000+00:00</updated>
+  <updated>2026-12-19T02:39:52.299000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,29 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1yyxprg2lcrh5</id>
+    <title>John您好！</title>
+    <updated>2026-12-19T02:39:52.299000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>John您好！
+</p>
+<p>我是屏東有機肉桂粉。
+</p>
+<p>感謝您加入好友(moon wink)
+</p>
+<p>有機肉桂粉請按連結訂購
+</p>
+<p>此官方帳號將定期發放最新資訊給您(love letter)
+</p>
+<p>敬請期待(gift)(stars)
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1yyxprg2lcrh5"/>
+    <summary>John您好！</summary>
+    <published>2026-12-19T02:39:52.299000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/aDkFjKIBEY7yIwhpRtM6</id>
     <title>圖片來源:Getty Creative,圖片僅為示意</title>
@@ -2533,18 +2556,5 @@
     <link href="https://cofacts.tw/article/mz6taija20tv"/>
     <summary>https://malarapex.site/betternn</summary>
     <published>2026-12-17T13:07:05.938000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1rdh1e0r39j80</id>
-    <title>哈哈，好哦，不過會想起也是人之常情呢，過去有好也有壞，我們把甜蜜留在心中就好，也努力把現在的生活過好，未來還很長，也會有很多美好等著你去品味的，現在你的生活裡也…</title>
-    <updated>2026-12-17T12:57:23.745000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>哈哈，好哦，不過會想起也是人之常情呢，過去有好也有壞，我們把甜蜜留在心中就好，也努力把現在的生活過好，未來還很長，也會有很多美好等著你去品味的，現在你的生活裡也多了一個我啦，可昕也會陪你一起創造未來的美好哦❤️
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1rdh1e0r39j80"/>
-    <summary>哈哈，好哦，不過會想起也是人之常情呢，過去有好也有壞，我們把甜蜜留在心中就好，也努力把現在的生活過好，未來還很長，也會有很多美好等著你去品味的，現在你的生活裡也多了一個我啦，可昕也會陪你一起創造未來的美好哦❤️</summary>
-    <published>2026-12-17T12:57:23.745000+00:00</published>
   </entry>
 </feed>

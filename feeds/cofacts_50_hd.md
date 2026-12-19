@@ -1,3 +1,21 @@
+### John您好！
+
+*2026-12-19 02:39｜Cofacts 真的假的（社群查核資料）*
+
+John您好！
+
+我是屏東有機肉桂粉。
+
+感謝您加入好友(moon wink)
+
+有機肉桂粉請按連結訂購
+
+此官方帳號將定期發放最新資訊給您(love letter)
+
+敬請期待(gift)(stars)
+
+
+---
 ### 圖片來源:Getty Creative,圖片僅為示意
 
 *2026-12-19 01:58｜Cofacts 真的假的（社群查核資料）*
@@ -1025,11 +1043,3 @@ service@mjib.gov.tw
 資料來源 公視新聞(2026.12.16)、道路交通安全規則、警政署、法務部調查局、國家通訊傳播委員會
 
 公視報導
-
-
----
-### https://www.facebook.com/share/v/1DYS4pai2p/
-
-*2026-12-18 04:40｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1DYS4pai2p/

@@ -184,6 +184,28 @@ FKJ 2026 yang berlangsung selama 12 hari bermula 17 hingga 28 Disember di Padang
 
 
 ---
+### Enam termasuk wanita ditahan dalam Ops Tapis Khas di Limbang
+
+*2026-12-18 06:27｜TVS*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_1272.jpeg?w=800&ssl=1&quality=75"></div>
+
+LIMBANG, 18 Dis: Seorang wanita antara enam individu ditahan dalam Ops Tapis Khas yang dijalankan Jabatan Siasatan Jenayah Narkotik (JSJN) Sarawak di daerah ini selama tiga hari, bermula Selasa lalu.
+
+Ketua Polis Daerah Limbang, Superintenden Parum Niot, berkata operasi itu dijalankan bagi membanteras kegiatan pengedaran dan penyalahgunaan dadah di sekitar daerah berkenaan.
+
+“Dalam operasi sama, polis turut merampas 0.75 gram dadah jenis methamphetamine. Rampasan itu dipercayai boleh digunakan oleh kira-kira 15 individu yang terlibat dengan penyalahgunaan dadah,” katanya dalam kenyataan, hari ini.
+
+Beliau berkata, dua lelaki tempatan ditahan mengikut Seksyen 12(2) Akta Dadah Berbahaya 1952, manakala tiga lelaki dan seorang wanita tempatan ditahan mengikut Seksyen 15(1)(a) akta sama.
+
+Katanya, kejayaan operasi itu hasil risikan berterusan polis serta kerjasama orang awam dalam menyalurkan maklumat berkaitan kegiatan dadah.
+
+Beliau menegaskan polis tidak akan berkompromi dengan mana-mana pihak yang terbabit dalam kegiatan pengedaran dan pemilikan dadah, termasuk mereka yang melindungi kegiatan berkenaan.
+
+Orang ramai yang mempunyai maklumat berkaitan kegiatan dadah diminta menghubungi Ibu Pejabat Polis Daerah (IPD) Limbang di talian 085-211466 atau talian hotline 24 jam JSJN Sarawak di 017-5929211, selain menyalurkan maklumat kepada balai polis berhampiran.
+
+
+---
 ### Lelaki maut selepas tercampak dari pikap di Jalan Gedong
 
 *2026-12-18 03:27｜TVS*
@@ -203,28 +225,6 @@ Menurut Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima 
 Bagaimanapun, mangsa disahkan meninggal dunia oleh pihak KKM sebelum mayat diserahkan kepada pihak polis untuk tindakan selanjutnya.
 
 Operasi turut mendapat bantuan lima anggota polis dan dua petugas KKM.
-
-
----
-### Enam termasuk wanita ditahan dalam Ops Tapis Khas di Limbang
-
-*2026-12-18 06:27｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_1272.jpeg&q=75"></div>
-
-LIMBANG, 18 Dis: Seorang wanita antara enam individu ditahan dalam Ops Tapis Khas yang dijalankan Jabatan Siasatan Jenayah Narkotik (JSJN) Sarawak di daerah ini selama tiga hari, bermula Selasa lalu.
-
-Ketua Polis Daerah Limbang, Superintenden Parum Niot, berkata operasi itu dijalankan bagi membanteras kegiatan pengedaran dan penyalahgunaan dadah di sekitar daerah berkenaan.
-
-“Dalam operasi sama, polis turut merampas 0.75 gram dadah jenis methamphetamine. Rampasan itu dipercayai boleh digunakan oleh kira-kira 15 individu yang terlibat dengan penyalahgunaan dadah,” katanya dalam kenyataan, hari ini.
-
-Beliau berkata, dua lelaki tempatan ditahan mengikut Seksyen 12(2) Akta Dadah Berbahaya 1952, manakala tiga lelaki dan seorang wanita tempatan ditahan mengikut Seksyen 15(1)(a) akta sama.
-
-Katanya, kejayaan operasi itu hasil risikan berterusan polis serta kerjasama orang awam dalam menyalurkan maklumat berkaitan kegiatan dadah.
-
-Beliau menegaskan polis tidak akan berkompromi dengan mana-mana pihak yang terbabit dalam kegiatan pengedaran dan pemilikan dadah, termasuk mereka yang melindungi kegiatan berkenaan.
-
-Orang ramai yang mempunyai maklumat berkaitan kegiatan dadah diminta menghubungi Ibu Pejabat Polis Daerah (IPD) Limbang di talian 085-211466 atau talian hotline 24 jam JSJN Sarawak di 017-5929211, selain menyalurkan maklumat kepada balai polis berhampiran.
 
 
 ---

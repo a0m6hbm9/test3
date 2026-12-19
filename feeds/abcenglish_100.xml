@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T02:05:52+00:00</updated>
+  <updated>2026-12-19T03:01:53+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,51 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/arrival-of-hooded-plover-prompts-call-for-protection/107515952</id>
+    <title>New hooded plover chicks prompt call for protection</title>
+    <updated>2026-12-19T03:01:53+00:00</updated>
+    <author>
+      <name>Anthony Pancia</name>
+    </author>
+    <content type="html"><![CDATA[<p>Rare hooded plover chicks begin to find their feet as their hotspots are inundated with tens of thousands of tourists.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/arrival-of-hooded-plover-prompts-call-for-protection/107515952"/>
+    <summary>Rare hooded plover chicks begin to find their feet as their hotspots are inundated with tens of thousands of tourists.</summary>
+    <category term="Birds"/>
+    <category term="Animals"/>
+    <published>2026-12-19T03:01:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/three-people-dead-nsw-roads-holiday-warning/107519746</id>
+    <title>Three people dead on NSW roads as police issue holiday warning</title>
+    <updated>2026-12-19T02:48:31+00:00</updated>
+    <author>
+      <name>Nakita Jager</name>
+    </author>
+    <content type="html"><![CDATA[<p>Three people die in two crashes in the Hunter and Southern Tablelands regions as police warn against "impatience" on the road.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/three-people-dead-nsw-roads-holiday-warning/107519746"/>
+    <summary>Three people die in two crashes in the Hunter and Southern Tablelands regions as police warn against "impatience" on the road.</summary>
+    <category term="Transport Accidents and Incidents"/>
+    <published>2026-12-19T02:48:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932</id>
+    <title>End of an era as David Jones stores begin to close</title>
+    <updated>2026-12-19T02:41:37+00:00</updated>
+    <author>
+      <name>Andrea Mayes and Madeleine Rojahn</name>
+    </author>
+    <content type="html"><![CDATA[<p>David Jones begins to close its stores around Australia in the lead-up to Christmas, as bargain hunters snap up remaining stock at its Garden City and Woden stores.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932"/>
+    <summary>David Jones begins to close its stores around Australia in the lead-up to Christmas, as bargain hunters snap up remaining stock at its Garden City and Woden stores.</summary>
+    <category term="Retail Industry"/>
+    <category term="Economic Trends and Indicators"/>
+    <category term="Cost of Living"/>
+    <published>2026-12-19T02:41:37+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/fuel-secure-christmas-mso-lift-july/107519866</id>
     <title>Onshore fuel requirements to be lifted from next year</title>
@@ -347,49 +392,5 @@
     <category term="Local Food Systems"/>
     <category term="Agricultural Crops"/>
     <published>2026-12-18T21:34:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/luigi-mangione-sentenced-stalking-intent-to-kill-brian-thompson/107509682</id>
-    <title>Luigi Mangione jailed for 35 years for stalking CEO before killing</title>
-    <updated>2026-12-18T21:32:48+00:00</updated>
-    <author>
-      <name>Lauren Day</name>
-    </author>
-    <content type="html"><![CDATA[<p>Luigi Mangione, who rose to global infamy after he killed a health insurance executive on a New York footpath, is jailed for federal stalking offences but still faces a state murder trial next year.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/luigi-mangione-sentenced-stalking-intent-to-kill-brian-thompson/107509682"/>
-    <summary>Luigi Mangione, who rose to global infamy after he killed a health insurance executive on a New York footpath, is jailed for federal stalking offences but still faces a state murder trial next year.</summary>
-    <category term="Homicide"/>
-    <category term="Courts"/>
-    <published>2026-12-18T21:32:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/dartbrook-mine-liquidated-creditors-reject-tinkler-rescue-bid/107500878</id>
-    <title>Former billionaire Nathan Tinkler's coal comeback rejected</title>
-    <updated>2026-12-18T21:15:31+00:00</updated>
-    <author>
-      <name>Alex Turner-Cohen</name>
-    </author>
-    <content type="html"><![CDATA[<p>Nathan Tinkler's plans to buy back in to a Hunter Valley mining project have been thwarted, but another potential buyer is circling.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/dartbrook-mine-liquidated-creditors-reject-tinkler-rescue-bid/107500878"/>
-    <summary>Nathan Tinkler's plans to buy back in to a Hunter Valley mining project have been thwarted, but another potential buyer is circling.</summary>
-    <category term="Coal"/>
-    <published>2026-12-18T21:15:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/qld-voluntary-assisted-dying-review/107517824</id>
-    <title>Qld health minister accused of being 'tricky' on voluntary assisted dying review</title>
-    <updated>2026-12-18T21:09:53+00:00</updated>
-    <author>
-      <name>Janelle Miles</name>
-    </author>
-    <content type="html"><![CDATA[<p>The minister is accused of consulting only himself after releasing a two-page letter to the Clerk of Parliament on his review of the legislation.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/qld-voluntary-assisted-dying-review/107517824"/>
-    <summary>The minister is accused of consulting only himself after releasing a two-page letter to the Clerk of Parliament on his review of the legislation.</summary>
-    <category term="Euthanasia"/>
-    <category term="State and Territory Government"/>
-    <published>2026-12-18T21:09:53+00:00</published>
   </entry>
 </feed>
