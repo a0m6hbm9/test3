@@ -1502,9 +1502,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F26%2Fwww26-12-41-19.jpg&q=75" alt="烟火气里的无界课堂"></div><p align="center"><em>烟火气里的无界课堂</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/24/tbt24-15-39-53.jpg?w=800&ssl=1&quality=75" alt="越南文化日：构筑越南价值"></div><p align="center"><em>越南文化日：构筑越南价值</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F24%2Ftbt24-15-39-53.jpg&q=75" alt="越南文化日：构筑越南价值"></div><p align="center"><em>越南文化日：构筑越南价值</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/29/1429-15-29-13.jpg?w=800&ssl=1&quality=75" alt="南部高棉族的史诗舞蹈与神话面具"></div><p align="center"><em>南部高棉族的史诗舞蹈与神话面具</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F29%2F1429-15-29-13.jpg&q=75" alt="南部高棉族的史诗舞蹈与神话面具"></div><p align="center"><em>南部高棉族的史诗舞蹈与神话面具</em></p>
 
 標籤：培育新动能推动九龙江三角洲 可持续发展
 
@@ -1956,7 +1956,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F516-7-54-15.png&q=75" alt="《至2035年、展望2045年文化外交战略》获批"></div><p align="center"><em>《至2035年、展望2045年文化外交战略》获批</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/12/512-8-38-1.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊"></div><p align="center"><em>越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F12%2F512-8-38-1.jpg&q=75" alt="越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊"></div><p align="center"><em>越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F911-7-50-57.png&q=75" alt="让越南语在多元文化背景下薪火相传"></div><p align="center"><em>让越南语在多元文化背景下薪火相传</em></p>
 
@@ -2532,7 +2532,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 2027年，越南将第三次举办亚太经合组织（APEC）会议，主题为“携手开创更具韧性、创新和共同繁荣的新时代”。在华越南青年知识分子期待发挥自身专长和优势，为APEC 2027年各项活动的顺利开展贡献力量。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/813-22-25-20.png?w=800&ssl=1&quality=1" alt="越南留华青年知识分子网络正式成立"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-22-25-20.png&q=75" alt="越南留华青年知识分子网络正式成立"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F11-7-41-6.jpg&q=75" alt="越中鲜果供应链对接论坛为双方企业创造洽谈平台"></div>
 

@@ -1,3 +1,125 @@
+### 神童耀眼天赋的背后 孩子和家庭需付多少代价？
+
+*2026-12-19 23:37｜8world*
+
+摘要：资优教育专家指出，神童往往在十岁之前便能在特定领域达到成年专业人士的水平，并普遍具备三大特质，即出色的工作记忆能力、持久的专注力及自我提升的渴望。
+
+栽培神童往往涉及整个家庭在事业、经济及生活安排方面作出取舍，其他兄弟姐妹的需求也可能在无形中被忽略，而神童本身也可能面对社交及心理压力。
+
+家指出，要让神童的天赋得到长远发展，必须给予他们自由选择人生道路的空间，社会在欣赏他们过人天赋的同时，也不应忽略他们的成长需求及脆弱的一面。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Funtitled_design.jpg%3Fitok%3DH6GcjpkG&q=75" alt="亚洲新闻台CNA通过六集纪录片《Call Us Wunderkind》，访问了多名来自我国及其他亚洲国家的神童和他们的家长。（图：亚洲新闻台）"></div>
+
+亚洲新闻台CNA通过六集纪录片《Call Us Wunderkind》，访问了多名来自我国及其他亚洲国家的神童和他们的家长。（图：亚洲新闻台）
+
+九岁便登上滨海艺术中心舞台演奏高难度钢琴曲、八岁击败国际象棋特级大师、十岁在国际中学普通教育考试中考获A等成绩……
+
+这些年纪轻轻便崭露头角的孩子，凭借过人的天赋及能力，取得不少成年人望尘莫及的成就。
+
+然而，在耀眼的成绩背后，不仅有孩子日复一日的努力，也涉及整个家庭在教育、事业、经济及生活安排方面作出的种种取舍。
+
+随着孩子在各自领域越走越远，另一个问题也随之浮现：这些被誉为“神童”的孩子，究竟有多少自由选择自己的人生道路？
+
+亚洲新闻台CNA通过六集纪录片《Call Us Wunderkind》，访问了多名来自我国及其他亚洲国家的神童和他们的家长，让他们分享栽培孩子天赋背后的挑战与心路历程。
+
+不过，资优教育专家Inderbir Kaur Sandhu指出，资优儿童与神童之间存在一定区别。
+
+资优儿童通常学习能力较强，并能在多个学科中表现出色。神童则往往在十岁之前，就能在某一个特定领域达到成年专业人士的水平。
+
+专家也归纳出神童普遍具备的三大特质，即出色的工作记忆能力、持久的专注力，以及精益求精的强烈渴望。
+
+本地14岁钢琴少年李研恺（Mikkel Lee）九岁时便登上滨海艺术中心的舞台，演奏肖邦的24首前奏曲。如今，他正挑战在三年内完成贝多芬全部32首钢琴奏鸣曲的演出。
+
+为了达到理想的演奏效果，他甚至可以花上一整天反复练习两、三个音符，父母反而经常劝他早点休息。
+
+不过，拥有过人天赋，并不意味着孩子在各方面都能表现出色。
+
+本地少年Mohamed Mikail Mohamed Shahrom十岁时便在国际普通中等教育证书综合科学考试中考获A等成绩，却在拼写和书写方面面对困难。
+
+Mikail的母亲回忆道，儿子曾问她:“我是不是一个很奇怪的人？”
+
+如今14岁的他接受居家教育，得以按照自己的学习能力，探索课程大纲以外的知识。
+
+栽培天才儿童，往往意味着整个家庭必须重新调整生活步伐。
+
+专家指出，一些家庭可能为了栽培神童的天赋，重新安排日程、调整财务开支，甚至为了寻找合适的导师而搬迁，部分家长也会重新规划自己的事业。
+
+本地国际象棋少年Ashwath Kaushik的家庭便是一个例子。
+
+Ashwath八岁时便成为了击败国际象棋特级大师的最年轻棋手。
+
+为了尽心栽培他，母亲辞去工作，成为全职妈妈。夫妻俩也须轮流陪伴儿子出国参赛及照顾年幼的二儿子。
+
+专家还指出，当家庭的大部分时间、金钱及关注都集中在一名孩子身上，其他兄弟姐妹的需求可能在无形中被忽略。
+
+Ashwath并非家中唯一具有过人天赋的孩子。他七岁的弟弟Atharv也在奥林匹克数学竞赛中表现出色，展现出远超同龄人水平的数学能力。然而，母亲坦言，一家人的生活大多围绕国际象棋及相关赛事展开。
+
+虽然母亲陪Ashwath出国参赛期间，Atharv也能享受和父亲相处的时光，但母亲回国后，Atharv有时会变得更加黏人，渴望得到母亲更多的关注。
+
+Ashwath在学校与朋友关系融洽，不过，他的父亲透露，为了更好地融入同龄人的圈子，儿子在学校鲜少谈及国际象棋。
+
+Ashwath说：“有时候，我觉得自己和他们不太一样，因为他们喜欢的东西，我不感兴趣；而我喜欢的东西，他们也不喜欢。”
+
+专家指出，一些神童为了融入同龄人的社交圈，会刻意隐藏自己的能力，而导师和教练也无法取代同龄伙伴的陪伴。
+
+现年48岁的本地前体操运动员Eileen Chai，七岁时已成为代表我国参加东南亚运动会最年轻的运动员。
+
+她九岁时在中国接受每天长达八小时的训练。训练期间，她有时甚至整整一个星期都不必开口说话。
+
+童年的孤独感也延续至成年，让她一度难以适应社交场合。
+
+神童面对的压力，并不一定来自父母或教练，有时也源于自身。
+
+专家指出，从小因表现出众而备受赞扬的孩子，可能因害怕变得平凡而不断追求完美。他们一旦遭遇重大挫折，便可能更容易质疑自身价值。
+
+随着年龄增长，这些孩子的兴趣和人生目标也可能发生变化。
+
+Ashwath的终极梦想是成为国际象棋世界冠军，但他也坦言，未来的兴趣可能会改变。
+
+钢琴少年李研恺则相信，自己会一直弹奏钢琴。不过，他的母亲表示，即使儿子有一天决定不再弹钢琴，她也会尊重他的选择。
+
+专家还指出，如果要让神童的天赋得到长远发展，就必须给予他们自由选择人生道路的空间。
+
+“每个天赋过人的孩子，终究还是一个需要成长的孩子。”
+
+社会在欣赏他们过人天赋的同时，也不应忽略他们的成长需求及脆弱的一面。
+
+標籤：神童、prodigy、孩子、天赋异秉、raising children
+
+
+---
+### 世界人工智能合作组织在上海正式运作 中国倡议缩小全球AI发展差距
+
+*2026-12-19 22:48｜8world*
+
+摘要：世界人工智能合作组织正式在上海实体化运行，目前有38个成员国。
+
+中国提出多项合作倡议，旨在缩小全球人工智能发展差距，推动更包容的全球AI治理。
+
+中国外长王毅说，倡议将帮助成员提升技术能力、应对AI安全风险，并加强国际交流合作。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+世界人工智能合作组织，正式在中国上海投入实体化运行。中国提出多项合作倡议，希望能缩小全球人工智能的发展差距，推动建立更具包容性的全球人工智能治理体系。
+
+世界人工智能合作组织，理事会全体会议在上海举行。中国外交部长王毅在致词时，提出多项举措，希望帮助成员发展自身技术能力的同时，也协助应对人工智能带来的安全风险，并提供支持。
+
+中国外交部长王毅说：“我们首倡人工智能加国际合作，呼吁各国加强交流合作，分享最佳实践，共同推动人工智能与经济社会发展深度融合，赋能千行百业，惠及千家百户。”
+
+在今年7月成立的世界人工智能合作组织，目前有38个成员国。
+
+artificial intelligence
+
+標籤：世界人工智能合作组织、中国上海、王毅、artificial intelligence
+
+
+---
 ### 妈祖搭飞机赴泰国巡安 登机牌姓名写着“LIN MO”
 
 *2026-12-19 22:44｜8world*
@@ -386,7 +508,7 @@ Aldi称部分内部和供应商系统受影响，但客户资料与供应链未�
 
 总理在“随你问”视频中回答网民的提问。他说，如果有机会尝试截然不同的工作，他想追寻自己的音乐梦想。他也和网民分享自己的座右铭，就是“永不停止学习，凡事精益求精”。
 
-总理黄循财今天（19日）在Facebook发布了一个“随你问”（Ask Me Anything）视频，回答六道网民留下的问题。
+总理黄循财今天（19日）在 Facebook 发布了一个“随你问”（Ask Me Anything）视频，回答六道网民留下的问题。
 
 其中有网民询问总理如果不当总理的话，他会想从事什么工作。总理回答，如果他在2011年没有踏入政坛，他会继续留在公共服务部门，从事公共政策相关工作。
 
@@ -410,7 +532,7 @@ Aldi称部分内部和供应商系统受影响，但客户资料与供应链未�
 
 当被问及自己奉行的人生座右铭时，总理回答：“永不停止学习，不断进步，并在所做的每一件事情上精益求精。”
 
-標籤：黄循财、黄循财总理、Lawrence Wong、Ask Me Anything
+標籤：黄循财、黄循财总理、Prime Minister、Lawrence Wong、Ask Me Anything
 
 
 ---
@@ -1321,34 +1443,6 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 根据厄瓜多尔国家风险管理部门的数据，自8月29日以来，厄尔尼诺现象引发的相关灾害已在全国造成74人死亡。
 
 標籤：厄瓜多尔、洪灾、floods、紧急状态
-
-
----
-### 世界人工智能合作组织在上海正式运作 中国倡议缩小全球AI发展差距
-
-*2026-12-19 22:48｜8world*
-
-摘要：世界人工智能合作组织正式在上海实体化运行，目前有38个成员国。
-
-中国提出多项合作倡议，旨在缩小全球人工智能发展差距，推动更包容的全球AI治理。
-
-中国外长王毅说，倡议将帮助成员提升技术能力、应对AI安全风险，并加强国际交流合作。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-世界人工智能合作组织，正式在中国上海投入实体化运行。中国提出多项合作倡议，希望能缩小全球人工智能的发展差距，推动建立更具包容性的全球人工智能治理体系。
-
-世界人工智能合作组织，理事会全体会议在上海举行。中国外交部长王毅在致词时，提出多项举措，希望帮助成员发展自身技术能力的同时，也协助应对人工智能带来的安全风险，并提供支持。
-
-中国外交部长王毅说：“我们首倡人工智能加国际合作，呼吁各国加强交流合作，分享最佳实践，共同推动人工智能与经济社会发展深度融合，赋能千行百业，惠及千家百户。”
-
-在今年7月成立的世界人工智能合作组织，目前有38个成员国。
-
-artificial intelligence
-
-標籤：世界人工智能合作组织、中国上海、王毅、artificial intelligence
 
 
 ---
@@ -2756,6 +2850,100 @@ The Story of Studio Ghibli 日期： 12月18日 - 2027年7月4日 时间： 11am
 
 
 ---
+### 【微博文化交流之夜2026】李南星、洪慧芳、林湘萍齐获殊荣 孙政：中国也成为我第2个家
+
+*2026-12-19 23:32｜吴淑慧*
+
+摘要：“微博文化交流之夜2026”12月19日在滨海湾金沙举行，汇聚海内外艺人和体育名将，现场星光熠熠。
+
+本地艺人成绩亮眼，李南星、洪慧芳、李国煌、林湘萍、孙政，以及李伟菘、李偲菘兄弟分别摘下7项奖。
+
+洪慧芳分享对表演的热爱，强调演戏是能做一辈子的事业；孙政回顾赴中国发展近3年，称中国已成为他的第2个家。
+
+孙政还与162年历史的老赛桃园潮剧团同台，把潮剧融入《月下煮茶》演出；罗志祥、刘雨昕、尤长靖等也轮番献唱。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_weibo-gala-night-2.jpeg%3Fitok%3DAKfXrDBI&q=75" alt="（摄影：李俊磊、吴淑慧）"></div><p align="center"><em>（摄影：李俊磊、吴淑慧）</em></p>
+
+本地艺人扬威“微博文化交流之夜”！洪慧芳获奖感性谈演艺初心，孙政回顾赴中国发展的历程，直言中国已成为他的第2个家，李国煌虽缺席盛会，也获颁“年度杰出喜剧人”殊荣。
+
+继2025年首次登陆新加坡后，“ 微博文化交流之夜 ”今年再度重返狮城，今天（19日） 在滨海湾金沙盛大举行 ，集结罗志祥、刘雨昕、许魏洲、张榕容、何超仪、陈子聪、尤长靖等海内外艺人，中国乒乓球名将邓亚萍也受邀出席， 星光熠熠 。
+
+本地演艺圈今晚收获颇丰！除了洪慧芳、孙政及李国煌，“阿哥”李南星和林湘萍也分别获颁“年度影视杰出成就艺人”及“年度荧屏经典演员”。音乐人李伟菘、李偲菘兄弟则分别凭多年来在华语乐坛的贡献，拿下“年度华语音乐传承制作人”及“年度华语原创音乐标杆制作人”。
+
+获颁“年度影视杰出成就艺人”的李南星，上台领奖时直言感到非常荣幸，也不忘感谢多年来支持自己的观众及粉丝。
+
+“感谢这些年我所拍过的角色，让我有机会走进更多的人生。”
+
+在演艺圈打滚多年的“阿哥”，也表示接下来会继续努力。
+
+同样出道数十年的洪慧芳，演了大半辈子的戏，依然乐在其中！
+
+获颁“年度资深实力女演员”的她，在台上分享自己对演艺事业的热爱：“出道几十年，演过无数的角色。对我来说，演戏是一个可以做一辈子的工作。”
+
+对洪慧芳而言，每个角色背后都有不同的故事，也让她不断体验人生、学习和成长，能够透过戏剧与观众结缘，更是她的一大收获。
+
+她不忘感谢一路上给予她照顾与支持的导演、制作团队、演员伙伴及观众，并表示这份肯定对自己而言是莫大的鼓励。
+
+“我会继续努力，用心地演好每一个角色。”
+
+获颁“年度荧屏经典演员”的林湘萍，视这份肯定为珍贵的荣耀。对她而言，身为演员，最开心的莫过于自己演绎的角色能在观众心中留下印记。
+
+“对演员来说，最开心的就是自己的角色能够被观众记住，成为大家心目中美好的回忆。”
+
+她感性表示这些年来透过不同的角色和作品陪伴大家，自己也累积了许多难忘的回忆。
+
+林湘萍也感谢一路爱护她的观众，直言大家的支持与鼓励，让她更有动力继续努力，并期待未来能带来更多、更好的作品。
+
+获颁“年度影视交流实力演员”的孙政，则有感而发地回顾自己赴中国发展的点滴。
+
+“记得2024年1月，我满怀欢喜地去到中国拍了第1部戏，这一眨眼3年就过去了，中国也成为我第2个家。”
+
+孙政庆幸这几年来参演的作品，让更多人认识到一个来自新加坡、热爱演戏的自己。他也向一路支持自己的粉丝喊话：“演戏这条路是非常漫长的，我也希望能够继续和喜欢我、支持我的人一起一路同行。”
+
+除了以演员身份获奖，孙政今晚还以歌声推广本地传统文化，特别邀请拥有162年历史的老赛桃园潮剧团同台献艺。
+
+3名表演者原来都是新加坡潮州人！他们此次将传统潮剧融入电影《 给阿嬷的情书 》主题曲《月下煮茶》，让流行音乐与传统戏曲碰撞出不一样的火花。孙政也希望借这个舞台，让更多海外朋友认识新加坡的华族文化。
+
+凭BL短剧《回信》走红的“霖嵩CP”刘翰霖与方屿崧，分别拿下“年度新锐青年演员”及“年度新锐突破演员”，两人双双获得肯定。
+
+香港艺人何超仪与老公陈子聪也各有斩获，一个获颁“年度广受瞩目女演员”，一个拿下“年度杰出影视制作人”，何超仪旗下新人演员Iman（二蚊）也获颁“年度潜力影视新人”。
+
+亚太影后张榕容获颁“年度华语银幕魅力演员”，张睿、秦霄贤、罗一舟、雷嘉汭及朱美吉等演员也榜上有名。资深演员王刚及乒乓球名将邓亚萍，则分别获颁“年度经典荧幕文化传承艺术家”及“年度体育传奇人物”。
+
+除了见证众星捧奖，今晚的盛典也不乏音乐看点。
+
+获颁“年度亚洲唱跳实力艺人”的“小猪”罗志祥带来《有点爱》，拿下“年度国际影响力歌手”的刘雨昕则献唱《看着月亮想你》。
+
+两名马来西亚歌手尤长靖及张与辰也各有收获，分别获颁“年度华语唱作歌手”及“年度跨域唱作音乐人”，并带来《是你想成为的大人吗》及“Novara”。
+
+从张睿的《花非花，雾非雾》、井胧的《不删》，到罗一舟的“Rooftop”、秦霄贤的《卿卿》及吕思曈的《勋章》，不同世代的艺人轮番献唱，为这场星光熠熠的文化交流盛会增添音乐色彩。
+
+年度影视杰出成就艺人：李南星 年度资深实力女演员：洪慧芳 年度杰出喜剧人：李国煌 年度荧屏经典演员：林湘萍 年度影视交流实力演员：孙政 年度华语音乐传承制作人：李伟菘 年度华语原创音乐标杆制作人：李偲菘
+
+年度跨域流行艺人：吕晶 年度突破表现力演员：朱美吉 年度新锐青年演员：刘翰霖 年度新锐突破演员：方屿崧 年度华语流行交流艺人：闫睿豪 年度新锐影视演员：雷嘉汭 年度潜力影视新人：Iman（二蚊） 年度国际影坛潜力新人：吕思曈 年度新生代全能艺人：黄朔 年度影视与音乐双栖艺人：张睿 年度全能跨界音乐人：陈凯琳 年度华语银幕魅力演员：张榕容 年度跨域唱作音乐人：张与辰 年度品质歌手：井胧 年度新锐演员：罗一舟 年度亚洲唱跳实力艺人：罗志祥 年度杰出影视制作人：陈子聪 年度广受瞩目女演员：何超仪 年度多元银幕表演者：秦霄贤 年度国际文化交流音乐人：许魏洲 年度青年原创音乐人：张子墨 年度人气舞台新星：童禹坤 年度人气新声歌手：邓佳鑫 年度华语唱作歌手：尤长靖 年度最受瞩目华语出海剧目：音乐剧《风声》 年度国际影响力歌手：刘雨昕 年度经典荧幕文化传承艺术家：王刚 年度体育传奇人物：邓亚萍
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：微博文化交流之夜、Weibo Cultural Communication Night 2026、李国煌、洪慧芳、孙政、林湘萍、李南星、李伟菘、李偲菘
+
+
+---
 ### 梁杰财举殡，BTS全员齐发声！RM哀悼：愿你安息
 
 *2026-12-19 17:00｜vibes by 8world*
@@ -4089,131 +4277,3 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：海南会馆、新加坡海南会馆、Singapore Hainan Hwee Kuan
-
-
----
-### 新加坡缆车2027年3月变Hogwarts “Harry Potter”主题车厢、打卡装置一路玩到2028
-
-*2026-12-18 10:21｜吴淑慧*
-
-摘要：新加坡缆车宣布，2027年3月1日起推出“Singapore Cable Car x Harry Potter: Celebrate Hogwarts”主题企划，把魔法体验带到花柏山，活动持续至2028年1月。
-
-花柏山线车厢将换上Hogwarts四大学院配色，乘客可在高空欣赏港景；山顶也会设置“Harry Potter”拍照装置，营造沉浸式主题氛围。
-
-新加坡缆车礼品店将售卖“Harry Potter”相关商品。票价方面，花柏山线往返成人$33、4至12岁儿童$22，3岁以下免费。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_1.jpg%3Fitok%3DJLStNkLA&q=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_2.jpg%3Fitok%3DfbnPd4JL&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_3.jpg%3Fitok%3DKEv2Hm0x&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_4.jpg%3Fitok%3DB-FBRxF2&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_5.jpg%3Fitok%3D5wJkA-4k&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_6.jpg%3Fitok%3DPiV2yiJn&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_7.jpg%3Fitok%3D5sOTfhUS&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_8.jpg%3Fitok%3Dxjz_fVkx&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_9.jpg%3Fitok%3DJPWIr_W3&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_10.jpg%3Fitok%3DMVtcvAWQ&q=75"></div>
-
-麻瓜们，注意啦！新加坡缆车（Singapore Cable Car）宣布，从2027年3月1日起推出“Singapore Cable Car x Harry Potter: Celebrate Hogwarts”主题企划，把Hogwarts的魔法世界带上花柏山和缆车，活动一路持续到2028年1月。
-
-这次企划最吸睛的，是新加坡缆车花柏山线（Mount Faber Line）的车厢将换上Hogwarts四个学院的颜色，Gryffindor、Slytherin、Hufflepuff和Ravenclaw，让乘客在海拔100m的高空，一边看新加坡港景，一边感受魔法氛围。
-
-除了主题车厢，花柏山山顶从大厅到登车处还会设置一系列“Harry Potter”主题拍照装置，新加坡缆车礼品店也会售卖“Harry Potter”相关商品，让你把这段魔法旅程带回家。更多细节会在临近开幕时公布。
-
-票价方面，花柏山线往返成人$33、4至12岁儿童$22，3岁以下免费。活动从2027年3月1日持续到2028年1月，横跨近1年，你可以慢慢安排朝圣时间。
-
-花柏山 Leisure 集团旗下还有SkyHelix Sentosa、圣淘沙岛巴士游、Arbora @ Mount Faber Peak、Dusk @ Mount Faber Peak等设施，配合这次“Harry Potter”主题，从山顶到缆车都能沉浸在魔法氛围里。2027年3月，记得穿上学院袍，去花柏山搭一趟开往Hogwarts的缆车吧。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F20%2F20251121_ls_mountfaber_pokemon.jpg%3Fitok%3DGCI1uyJt&q=75" alt="Pokémon空降新加坡缆车，let's catch them all！"></div><p align="center"><em>Pokémon空降新加坡缆车，let's catch them all！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F28%2F20250728_ls_cable-car-sky-dining-5.jpg%3Fitok%3Dn75KzkSJ&q=75" alt="高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴"></div><p align="center"><em>高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：新加坡缆车、singapore cable car、Harry Potter
-
-
----
-### 新加坡最大街头文化盛事Wicked Culture 2027 1月15至17日滨海湾登场
-
-*2026-12-18 08:25｜吴淑慧*
-
-摘要：Culture Cartel与The Wicked Wallop将于2027年1月15日至17日，在滨海湾金沙会议中心及Bayfront Event Space合办Wicked Culture 2027；活动面积达34000㎡，设逾200个室内摊位和近20000㎡户外体验区，预计吸引超过3万名访客。
-
-户外主打汽车与摩托文化，涵盖Show & Shine、Loud & Proud、FMX Australia特技秀、FPV迷你赛车场等，并有MOONEYES、BMW Motorrad、Triumph Motorcycles等品牌亮相，幸运抽奖可赢取Triumph摩托车。
-
-音乐、舞蹈与艺术阵容丰富：Yung Raja担任音乐总监，联手ALYPH、Hanumankind等演出；Brotherhood成员主持舞蹈活动；GucciGhost、JURA和Sheng Sheng也将带来展览与现场创作，另有逾300名纹身师参与比赛。
-
-现场还集合艺术玩具、街头时尚与餐饮品牌；门票一日票$30、三日票$75，可通行室内外区域，部分工作坊需另购票。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_wicked-culture-2027-1.jpg%3Fitok%3DIV0dRszO&q=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
-
-街头文化迷注意啦！Culture Cartel和The Wicked Wallop首次联手，将于2027年1月15日至17日，在滨海湾金沙会议中心及Bayfront Event Space举办Wicked Culture 2027，这也是历来规模最大的一届。整个活动横跨34000㎡，室内超过200个摊位，户外近20000㎡的动作体验区，预计吸引超过3万名访客，把音乐、舞蹈、艺术、纹身、时尚、汽车和收藏品全部汇集在一起。
-
-户外由The Wicked Wallop坐镇，超过150辆摩托车和汽车将在Show & Shine争夺奖项，来自澳大利亚、中国、印度尼西亚、马来西亚和泰国的改装车同场较劲，还有摩托车音响比赛Loud & Proud。FMX Australia的骑手每天两场表演空中飞跃和后空翻，小朋友也可以参加push bike比赛。日本横滨的MOONEYES、BMW Motorrad、Triumph Motorcycles和Wearnes Harley-Davidson都会亮相，幸运抽奖还有机会把一辆Triumph摩托车骑回家。想体验速度感的话，东南亚首个FPV迷你赛车场Mini Me Racing让你坐进全尺寸模拟器，用第一视角操控迷你车跑赛道。
-
-音乐和舞蹈方面，本地嘻哈歌手Yung Raja首次担任音乐总监，在Soundstage带来“Yung Raja & Friends”，阵容包括ALYPH、韩国嘻哈圈冒起的Double Down、印度嘻哈红人Hanumankind、KOALA、omarKENOBI、Shazza、SHIGGA SHAY和YHB Sleepsalot，为活动首尾两晚压轴。户外还有10岁韩日混血DJ Unikorn（Mini Aoki），7岁就开始打碟，带来bass house、drum and bass和trap。1月16日晚间澳大利亚音乐团体SYBER接管舞台，从8pm一直玩到1am。舞蹈方面，世界嘻哈舞蹈锦标赛两届金牌得主Brotherhood的Adrian Vendiola和Alo Galedo将主持工作坊和见面会，新加坡首个LED篮球场则有K-pop Random Dance Play、1对1嘻哈和Open Styles对决。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_1_1.jpg%3Fitok%3DrZ_tKGdG&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_2.jpg%3Fitok%3DMw6Pksx3&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_1.jpg%3Fitok%3DCBsrCisQ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_2_1.jpg%3Fitok%3Dmk56LTOE&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_3.jpg%3Fitok%3D4YbmWDoy&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_sheng-sheng-_4.jpg%3Fitok%3DnPuiqYo7&q=75"></div>
-
-艺术与纹身部分，GucciGhost（Trevor Andrew）带来新加坡首展“Can't Kill a Ghost”，用沉浸式LED屏幕和档案作品重现他当年在布鲁克林的创作空间。在京都二年坂练就手艺、画过超过3万张脸的JURA会现场画 caricature，约10分钟就能完成。12岁上海摄影师Sheng Sheng带来首个新加坡展览“The World Through Her Eyes”，她4岁拿起胶片相机，已拍近1000卷底片，社交平台粉丝超过460万，3天都会在现场拍宝丽来。纹身比赛则有超过300名纹身师参与，涵盖写实、水彩等风格。
-
-收藏品和时尚同样精彩。韩国艺术玩具先驱Coolrain带来MONSTERZ CREW等作品，印尼设计师玩具协会IDS集合10位独立艺术家，马来西亚的LAOWANG1102带来Sneakerhead系列，印尼SKILLO把摩托车文化和街头服饰融合成树脂骷髅头盔角色。时尚方面，Skechers首次把run club带进活动，每天100个名额，有DJ带跑、冰饮和按摩；韩国24HOUR PARTY PEOPLE、马来西亚Anything JB和TNTCO、本地ARKIVE、Aston Abode、ICHA、Inglorious Union、MOONANDBEAM、RVNTARCHIVE，以及日本Mizuno Sportstyle、MR. BROTHERS CUT CLUB和SIGNPOST都会参与。Buffalo Trace也携手Pharaoh's Horses推出联名服饰。
-
-吃的喝的也不少，A Bar Called Bar、Taufik Batisah创办的CHIX HOT CHICK'N、DirtyPasta、Handlebar、ODEM精品马格利酒、京都咖啡Kurasu Singapore、Yung Raja的MAHA CO及RÖSTii和The Smok Hous都会在场。
-
-Wicked Culture 2027一日票$30，三日票$75，一张票可通行室内外区域，部分工作坊需另购票。开放时间为1月15日12pm至10pm、16日11am至1am、17日11am至10pm。这个1月，约上朋友去滨海湾感受街头文化的火力吧。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Wicked Culture 2027

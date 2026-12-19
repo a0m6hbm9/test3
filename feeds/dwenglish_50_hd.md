@@ -1,3 +1,23 @@
+### Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon
+
+*2026-12-19 15:37*
+
+Local authorities said boxes of cigarettes carried by balloons that came from Belarus hit a parked plane at Kaunas airport. Ryanair said the plane was not damaged.
+
+標籤：News
+
+
+---
+### FDA clears cancer blood test, but does it save lives?
+
+*2026-12-19 15:36*
+
+The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren't routinely screened for, but it misses about two in three. Do experts consider it a breakthrough?
+
+標籤：Health
+
+
+---
 ### Thomas Müller wins 36th career trophy with MLS Cup victory
 
 *2026-12-19 15:14*
@@ -152,7 +172,7 @@ In a historic vote, the US Congress has overturned the president's veto of the E
 
 *2026-12-18 17:33*
 
-German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.
+German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.
 
 標籤：News
 
@@ -185,16 +205,6 @@ The victims were on a boat carrying about 50 people when it left Libya on Wednes
 How has Germany's security situation evolved in the decade since the terror attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016?
 
 標籤：Germany
-
-
----
-### China warns Japan to 'stop crossing the line' on Taiwan
-
-*2026-12-18 14:51*
-
-China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.
-
-標籤：World
 
 
 ---
@@ -485,13 +495,3 @@ Manuela Schwesig is expected to take over as leader of the center-left Social De
 As ever more satellites and debris clutter outer space, calls for stricter rules and regulations are growing. So what are companies and governments permitted to do in space? And what is forbidden?
 
 標籤：Science
-
-
----
-### How Germany's strict organ donation rules leave patients waiting
-
-*2026-12-14 05:25*
-
-Why does Germany prohibit organ donation after circulatory death? Countries like the UK, Italy, France and Spain allow it, resulting in higher organ donation rates.
-
-標籤：World

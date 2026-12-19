@@ -190,6 +190,14 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
+### Emotional Root leads England before Ackerman ton
+
+*2026-12-19 15:44*
+
+Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.
+
+
+---
 ### Funeral home worker Sevada aiming to shock Littler
 
 *2026-12-19 13:30*

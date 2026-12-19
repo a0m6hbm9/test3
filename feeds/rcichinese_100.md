@@ -266,11 +266,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Ffuneral-jiecai-liang-new-york.JPG&q=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
-
 委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
-
-加拿大安全情報局表示，今年與伙伴共同瓦解了中國解放軍招募前加拿大及北約（NATO）軍事人員的行動。
 
 
 ---

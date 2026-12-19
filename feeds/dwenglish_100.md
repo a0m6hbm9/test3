@@ -1,3 +1,23 @@
+### Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon
+
+*2026-12-19 15:37*
+
+Local authorities said boxes of cigarettes carried by balloons that came from Belarus hit a parked plane at Kaunas airport. Ryanair said the plane was not damaged.
+
+標籤：News
+
+
+---
+### FDA clears cancer blood test, but does it save lives?
+
+*2026-12-19 15:36*
+
+The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren't routinely screened for, but it misses about two in three. Do experts consider it a breakthrough?
+
+標籤：Health
+
+
+---
 ### Thomas Müller wins 36th career trophy with MLS Cup victory
 
 *2026-12-19 15:14*
@@ -152,7 +172,7 @@ In a historic vote, the US Congress has overturned the president's veto of the E
 
 *2026-12-18 17:33*
 
-German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.
+German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.
 
 標籤：News
 
@@ -185,16 +205,6 @@ The victims were on a boat carrying about 50 people when it left Libya on Wednes
 How has Germany's security situation evolved in the decade since the terror attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016?
 
 標籤：Germany
-
-
----
-### China warns Japan to 'stop crossing the line' on Taiwan
-
-*2026-12-18 14:51*
-
-China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.
-
-標籤：World
 
 
 ---
@@ -795,16 +805,6 @@ As trade disputes and geopolitical tensions deepen, experts say the G20 remains 
 The AfD has become the first far-right party to lead a German state since WWII. Their cultural program targets, among others, Bauhaus, Holocaust remembrance culture and diversity in theater.
 
 標籤：Culture
-
-
----
-### President Steinmeier's Middle East farewell tour: A focus on diplomacy
-
-*2026-12-08 18:16*
-
-As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust-building and rule of law must be pursued.
-
-標籤：Germany
 
 
 ---

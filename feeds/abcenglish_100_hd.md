@@ -1,3 +1,11 @@
+### Ukrainian authorities charge man over car bombing that killed four people
+
+*2026-12-19 15:31*
+
+Ukrainian authorities have charged a 66-year-old man suspected of planting a car bomb that killed four people, including a decorated Ukrainian commander.
+
+
+---
 ### Royals could visit Australia for Prince William's environmental prize
 
 *2026-12-19 13:01｜Bridget Rollason*
@@ -235,13 +243,3 @@ Labor MPs urge their political rivals not to play politics with the findings of 
 Gabby was severely emaciated but has found a new home via the RSPCA, with the charity predicting a rise in animals being surrendered due to cost-of-living pressures.
 
 標籤：Animal Cruelty、Dogs、Pets
-
-
----
-### Tribunal rules 13-year-old's confinement justified over safety concerns
-
-*2026-12-19 00:58｜Christopher Testa*
-
-A tribunal has upheld the Queensland child safety department's decision to keep a teenage boy in "restrictive" confinement in his care home because of concerns that he would commit sexual assaults, run onto train tracks or be shot by police.
-
-標籤：Courts、Children、Child Abuse、Child Sexual Abuse

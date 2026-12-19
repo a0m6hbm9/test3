@@ -4,8 +4,6 @@
 
 发展中国家外债激增至9.4万亿美元再创新高
 
-<div align="center"><img src="https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
-
 私人债权人强势回归，债券市场重新开放，但最贫困国家借贷成本达数年来最高点
 
 2026年11月5日，华盛顿： 世界银行集团 2026年《国际债务报告》 显示，2025年发展中国家的外债激增5.5%，达到创纪录的9.4万亿美元，增速为2021年以来最快，约为2022至2024年平均增速的四倍。虽然国际融资的可获得性有所改善，但融资价格并未下降，而最贫困国家的债务高企，可能会挤占必要的人力投资。
@@ -32,8 +30,6 @@
 
 *2026-10-28 09:30*
 
-<div align="center"><img src="https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
-
 2026年10月28日，华盛顿： 世界银行集团今天发布的最新《大宗商品市场展望》显示，由于全球冲击加剧，预计2026年大宗商品价格将上涨23%。中东地区的冲突导致石油库存量减少，或将把能源价格推至四年来的最高水平。与此同时，粮食航运受阻，厄尔尼诺现象威胁农业收成和粮食可负担性。由于石油库存枯竭，全球面对进一步供应冲击的暴露度上升。在各国应对这些挑战的过程中，世界银行集团正通过现有工具提供融资与支持，与此同时采取拓展动员私营资本的能力与充分利用自身资源双措并举。
 
 预计能源价格2026年将上涨32%，逆转三年来的下降趋势，然后在2027年放缓。预计布伦特原油价格2026年平均每桶91美元，高于2025年的69美元，到2027年降至79美元。由于冲突阻碍了粮食航运、厄尔尼诺威胁农作物收成、燃料和化肥价格上涨增加了农业成本，预计食品类大宗商品价格2026年将上涨10%左右，2027年再涨7%，累计涨幅达到18%。预计大宗商品总体价格今年将上涨23%，然后在2027年下降7%。
@@ -57,8 +53,6 @@
 ### 世界银行集团行长彭安杰在世界银行集团和国际货币基金组织2026年年会全体会上的讲话
 
 *2026-10-16 23:06*
-
-<div align="center"><img src="https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
 
 世界银行集团行长彭安杰在世界银行集团和国际货币基金组织2026年年会全体会上的讲话
 
@@ -214,8 +208,6 @@
 
 Press release regarding the launch of the World Bank World Development Report 2026: The Promise of Artifical Intelligence.
 
-<div align="center"><img src="https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
-
 增长乏力时代人工智能为发展中经济体提供生命线
 
 如果各国现在采取行动，人工智能可助其十年成就百年之功
@@ -247,8 +239,6 @@ Press release regarding the launch of the World Bank World Development Report 20
 ### 世界银行集团启动慈善中心，为发展解锁资本、知识和网络资源
 
 *2026-10-12 18:13*
-
-<div align="center"><img src="https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
 
 世界银行集团启动慈善中心，为发展解锁资本、知识和网络资源
 
@@ -300,8 +290,6 @@ Press release regarding the launch of the World Bank World Development Report 20
 
 十个国家宣布达成新契约，加强医疗卫生体系。世界银行集团医疗卫生项目已覆盖7.42亿人，接近到2030年覆盖15亿人目标的一半。
 
-<div align="center"><img src="https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
-
 世界银行集团医疗卫生项目已覆盖7.42亿人，接近到2030年覆盖15亿人目标的一半
 
 东京，2026年12月12日 — 在16个国家启动国家健康契约一年后，其加强医疗卫生体系的改革正取得成效。在日本政府、世界银行集团（WBG）和世界卫生组织（WHO）共同主办的东京第二届全民健康覆盖（UHC）高级别论坛上，十个国家政府宣布达成新的国家健康契约，为加强医疗卫生体系的势头进一步添力。
@@ -321,8 +309,6 @@ Press release regarding the launch of the World Bank World Development Report 20
 ### 世界银行集团发布首个数字战略，推动数字利用与就业增长
 
 *2026-10-20 08:00*
-
-<div align="center"><img src="https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
 
 世界银行集团发布首个数字战略，推动数字利用与就业增长
 
@@ -350,8 +336,6 @@ Press release regarding the launch of the World Bank World Development Report 20
 
 *2026-10-17 07:17*
 
-<div align="center"><img src="https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
-
 蒙古国成为世界银行集团国际开发协会捐款国
 
 2026年10月17日，曼谷： 蒙古国成为世界银行集团国际开发协会（IDA）捐款国，蒙古国议会批准捐款48亿蒙古图格里克（约合130万美元），标志着蒙古国发展历程中的一个里程碑。
@@ -374,8 +358,6 @@ Press release regarding the launch of the World Bank World Development Report 20
 
 东亚与太平洋地区在全球不确定性中保持稳定增长
 
-<div align="center"><img src="https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
-
 保持增长和将人工智能潜力转化为就业机会需要在基础设施、技能和政策方面进行大胆改革
 
 2026年10月6日，华盛顿 – 预计东亚与太平洋地区（EAP）2026年增速为4.5%，面对全球逆风展现出韧性。根据该地区最新一期经济半年报，各经济体和各行业的增长仍不均衡，而人工智能（AI）应用的日益普及正催生新的机遇。报告审视了该地区的短期经济前景，并探讨了AI在塑造未来劳动力和经济中所起的转型作用，即便AI技术分布仍不均衡。
@@ -397,8 +379,6 @@ AI尚未显著影响可自动化的工作，但已经在重新塑造技能需求
 ### 世界银行集团动员创纪录的私人资本投资发展中国家促进就业
 
 *2026-09-17 22:08*
-
-<div align="center"><img src="https://i3.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
 
 世界银行集团动员创纪录的私人资本投资发展中国家促进就业
 

@@ -140,62 +140,6 @@
 
 
 ---
-### Lebih 115,000 kandungan berunsur penipuan diturunkan daripada TikTok
-
-*2026-12-18 14:59｜更新：2026-12-18 15:13｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-18T225742.765.png&q=75"></div>
-
-KULAI, 18 Dis: Sebanyak 115,856 kandungan berunsur penipuan diturunkan daripada platform TikTok setakat Disember tahun ini, kata Teo Nie Ching.
-
-Timbalan Menteri Komunikasi itu berkata, jumlah tersebut lebih tinggi berbanding Facebook yang merekodkan 86,250 kandungan seumpama itu diturunkan dalam tempoh sama.
-
-“Dahulu, lebih banyak kandungan penipuan dikenal pasti di Facebook, tetapi tahun ini kita melihat perubahan apabila jumlah kandungan yang diturunkan daripada TikTok lebih tinggi,” katanya kepada TVS selepas menghadiri tayangan khas filem Takluk 2 di GSC IOI Mall Kulai, hari ini.
-
-Mengulas lanjut, Nie Ching berkata, Suruhanjaya Komunikasi dan Multimedia Malaysia (MCMC) menerima peningkatan ketara permohonan penurunan kandungan berunsur penipuan daripada platform dalam talian, dengan jumlahnya mencecah 234,027 setakat 30 November tahun ini.
-
-Perkembangan itu katanya memperlihatkan keperluan pemantauan secara berterusan bagi memastikan kandungan berkenaan diturunkan sepantas mungkin.
-
-“MCMC akan terus memantau kandungan dalam talian berdasarkan aduan yang diterima daripada orang ramai.
-
-“Sebaik sahaja kandungan berunsur penipuan dikenal pasti, MCMC akan mengemukakan permohonan kepada penyedia platform untuk menurunkan kandungan berkenaan,” katanya lagi.
-
-Bagaimanapun, beliau menegaskan usaha membanteras penipuan dalam talian tidak boleh bergantung sepenuhnya kepada tindakan pihak berkuasa, sebaliknya memerlukan kerjasama pengguna.
-
-Sehubungan itu, beliau menggesa orang ramai supaya meningkatkan literasi digital, sentiasa berwaspada dan tidak sewenang-wenangnya berkongsi maklumat yang meragukan.
-
-“Pengguna perlu bijak dan sentiasa berwaspada. Memandangkan semakin banyak urusan dilakukan secara dalam talian, kita juga perlu memastikan keselamatan diri ketika menggunakan internet,” katanya. – TVS
-
-
----
-### TVS raih tempat kedua Anugerah Media Pembinaan CIDB 2026
-
-*2026-12-18 15:07｜更新：2026-12-19 00:01｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F90EV8LzCRxQ%2Fhqdefault.jpg&q=75"></div>
-
-KUALA LUMPUR, 18 Dis: TVS meraih pengiktirafan pada Malam Media Kementerian Kerja Raya (KKR) dan Anugerah Media Pembinaan CIDB 2026 apabila berjaya merangkul tempat kedua bagi kategori Anugerah Media Penyiaran Televisyen dan Video Dalam Talian (Laporan Khas dan Dokumentari).
-
-Pengiktirafan itu diraih menerusi hasil kerja wartawan TVS, Febbright Ansie James bersama jurukamera, Abdul Aziz Soleh menerusi tiga siri laporan khas mengenai cabaran pembinaan jalan raya di kawasan tanah gambut di Sarawak.
-
-Tiga laporan khas itu ialah “Bina Jalan Raya Atas Tanah Gambut, Apakah Cabaran Sebenar?”, “Beg Air: Menakluk Cabaran Pembinaan Jalan di Tanah Gambut” dan “Beg Air: Membina Jalan, Memelihara Alam”.
-
-Menurut Febright, ketiga-tiga laporan itu dihasilkan secara bersiri bagi menjelaskan cabaran pembinaan jalan di tanah gambut, diikuti inisiatif Jabatan Kerja Raya (JKR) Sarawak menggunakan inovasi beg air serta kesannya terhadap industri pembinaan dan alam sekitar.
-
-“Kekuatan laporan khas ini terletak pada pendekatan penceritaan yang bukan hanya melihat aspek pembinaan semata-mata, sebaliknya mengupas isu berkenaan secara menyeluruh menerusi tiga siri yang saling berkaitan.
-
-“Siri pertama mengetengahkan cabaran pembinaan jalan raya di kawasan tanah gambut. Siri kedua pula mengupas inisiatif Jabatan Kerja Raya (JKR) Sarawak menerusi inovasi ‘ water bank’ bagi menangani cabaran berkenaan, manakala siri terakhir memberi tumpuan kepada impak inovasi itu terhadap sektor pembinaan,” katanya selepas majlis penyampaian anugerah itu di sini, hari ini.
-
-Anugerah berkenaan disampaikan oleh Timbalan Menteri Kerja Raya, Datuk Seri Dr Ahmad Maslan.
-
-Febbright menyifatkan pengiktirafan itu sebagai penghargaan bermakna terhadap usaha mereka menghasilkan laporan khas berkenaan, selain menjadi pencapaian yang membanggakan dalam perjalanan kerjaya kewartawanan mereka sepanjang tahun ini.
-
-Beliau turut merakamkan penghargaan kepada keluarga, pihak TVS yang memberikan ruang untuk berkarya serta JKR Sarawak, khususnya Pengarah JKR Negeri, Datuk Dr Cassidy Morris, atas perkongsian maklumat bagi menjayakan penghasilan laporan khas itu.
-
-“Terima kasih juga kepada Dr Fauzan dari Universiti Malaysia Sarawak (UNIMAS) atas perkongsian kepakaran dan pengetahuan beliau sehingga menjadikan laporan ini lebih lengkap, selain penonton TVS yang sentiasa menyokong hasil kerja kami,” katanya.- TVS
-
-
----
 ### Jalan Ling Kai Cheng Fasa 2 siap 16 hari lebih awal
 
 *2026-12-19 02:40｜TVS*
@@ -275,6 +219,64 @@ Beliau berkata usaha itu turut memerlukan sokongan kepada pertubuhan komuniti da
 他对工程能够比原定日期提前16天竣工感到欣慰，同时感谢当地居民在施工期间给予的耐心与配合，以及诗巫市议会（MPS）和工程执行团队的共同努力，促成工程顺利完成。
 
 他表示，将继续致力于确保各项工程妥善落实，进一步改善交通流畅度，提升道路使用者的安全与舒适度。
+
+
+---
+### Perparitan Kampung Buntal dipantau, tindakan susulan diteliti
+
+*2026-12-19 03:25｜Mahathir Haroun*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-19T112514.220.jpg&q=75"></div>
+
+KUCHING, 19 Dis: Usaha memastikan sistem perparitan berada dalam keadaan baik dan berfungsi dengan sempurna terus diberi perhatian apabila Timbalan Menteri di Jabatan Premier Sarawak (Penyelaras Projek untuk Agensi Pembangunan Wilayah, DBKU dan Hal Ehwal Islam), Datuk Dr Abdul Rahman Junaidi turun padang meninjau keadaan saliran di beberapa lorong di Kampung Buntal, pada Jumaat.
+
+Tinjauan itu dilakukan bersama Pengarah Jabatan Pengairan dan Saliran (DID) Sarawak dan Timbalan Pengarah Dewan Bandaraya Kuching Utara (DBKU).
+
+Lawatan berkenaan bertujuan melihat sendiri keadaan sistem perparitan di kawasan terbabit, selain mengenal pasti sebarang permasalahan yang memerlukan perhatian dan tindakan lanjut daripada agensi berkaitan.
+
+Pendekatan turun padang itu juga membolehkan pihak bertanggungjawab menilai keadaan sebenar infrastruktur saliran, khususnya dari segi keupayaan sistem perparitan menampung aliran air ketika hujan lebat.
+
+Menurut Dr Abdul Rahman, pemantauan secara langsung di lapangan penting bagi memastikan setiap isu yang dibangkitkan penduduk dapat diteliti dengan lebih menyeluruh sebelum tindakan penambahbaikan dirancang.
+
+“Perkara berkaitan sistem perparitan perlu diberi perhatian kerana ia mempunyai kaitan secara langsung dengan keselesaan dan keselamatan penduduk, khususnya ketika berdepan keadaan cuaca tidak menentu,” katanya.
+
+Beliau yang juga Ahli Dewan Undangan Negeri (ADUN) Pantai Damai berkata, kerjasama erat antara DID dan DBKU penting bagi memastikan penyelarasan tindakan dapat dilaksanakan dengan lebih berkesan, sekali gus mengelakkan masalah saliran di kawasan berkenaan daripada berlarutan.
+
+Katanya, hasil tinjauan di lapangan akan membantu agensi berkaitan mengenal pasti keperluan penyelenggaraan atau penambahbaikan yang bersesuaian mengikut keadaan dan keutamaan kawasan.
+
+Dalam pada itu, penglibatan agensi teknikal dalam lawatan berkenaan mencerminkan pendekatan bersepadu kerajaan dalam menangani isu infrastruktur setempat melalui pemantauan dan penilaian secara langsung.
+
+Usaha berkenaan diharap dapat memastikan sistem perparitan di Kampung Buntal terus berada pada tahap baik, sekali gus memberikan persekitaran yang lebih selesa dan selamat kepada masyarakat setempat.-TVS
+
+
+---
+### 国家网络安全等级上调 24日起进入警戒状态
+
+*2026-12-19 03:45｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-ENVATO-CYBER-SIBER.jpg&q=75"></div>
+
+（布城19日讯）为防范国家关键服务系统受到潜在网络攻击，我国网络安全威胁等级（NCTL）将从本月24日起，由“中度”上调至“警戒”级别。
+
+国家安全理事会（MKN）发文告指出，这项决定是在首相拿督斯里安华于星期五主持的国家安全理事会特别会议上作出。
+
+文告指出，尽管我国目前的网络安全形势仍受控，但鉴于美国、欧洲以及近期新加坡樟宜机场集团相继发生网络安全事件，政府决定进一步提高警戒水平。
+
+国家网络安全机构（NACSA）将向国家关键信息基础设施（NCII）相关单位发出指示，要求加强应对网络威胁的准备工作，并于本月21日召开汇报会。
+
+与此同时，国家网络协调与控制中心（NC4）也将通过24小时运作机制，加强网络安全监测、威胁侦测及风险评估，并及时发布安全警报与防范建议。
+
+会议也同意加强我国自主人工智能（AI）网络安全防御能力，包括与相关机构合作设立网络安全人工智能实验室。
+
+此外，大马武装部队及皇家警察部队的网络安全防御能力也将进一步提升，以应对人工智能带来的潜在威胁。
+
+国家安全理事会指出，政府已向国家网络安全机构提供2070万令吉的初步拨款，为207个联邦公共服务机构展开安全漏洞评估及渗透测试。
+
+较早前，首相安华表示，我国面临的网络攻击威胁日益严峻，有必要加强安全部队及网络防御系统的应对能力。
+
+他说，乌克兰是近期被侦测到针对我国发动网络攻击的据点所在地之一。
+
+不过，由于网络攻击的据点不断转移，导致追查真正攻击源头的工作更具挑战。他也不排除相关攻击可能造成政府信息外泄。
 
 
 ---

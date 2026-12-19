@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-19T15:14:00+00:00</updated>
+  <updated>2026-12-19T15:37:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-all-1573-rdf</id>
+    <title>Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon</title>
+    <updated>2026-12-19T15:37:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Local authorities said boxes of cigarettes carried by balloons that came from Belarus hit a parked plane at Kaunas airport. Ryanair said the plane was not damaged.
+</p>]]></content>
+    <link href="https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Local authorities said boxes of cigarettes carried by balloons that came from Belarus hit a parked plane at Kaunas airport. Ryanair said the plane was not damaged.</summary>
+    <category term="News"/>
+    <published>2026-12-19T15:37:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf</id>
+    <title>FDA clears cancer blood test, but does it save lives?</title>
+    <updated>2026-12-19T15:36:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren't routinely screened for, but it misses about two in three. Do experts consider it a breakthrough?
+</p>]]></content>
+    <link href="https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren't routinely screened for, but it misses about two in three. Do experts consider it a breakthrough?</summary>
+    <category term="Health"/>
+    <published>2026-12-19T15:36:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-all-1573-rdf</id>
     <title>Thomas Müller wins 36th career trophy with MLS Cup victory</title>
@@ -179,10 +201,10 @@
     <id>https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf</id>
     <title>Germany calls for 'safe sea routes' amid Ukraine, Iran wars</title>
     <updated>2026-12-18T17:33:00+00:00</updated>
-    <content type="html"><![CDATA[<p>German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.
+    <content type="html"><![CDATA[<p>German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.
 </p>]]></content>
     <link href="https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf"/>
-    <summary>German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.</summary>
+    <summary>German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.</summary>
     <category term="News"/>
     <published>2026-12-18T17:33:00+00:00</published>
   </entry>
@@ -218,17 +240,6 @@
     <summary>How has Germany's security situation evolved in the decade since the terror attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016?</summary>
     <category term="Germany"/>
     <published>2026-12-18T14:59:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-all-1573-rdf</id>
-    <title>China warns Japan to 'stop crossing the line' on Taiwan</title>
-    <updated>2026-12-18T14:51:00+00:00</updated>
-    <content type="html"><![CDATA[<p>China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.
-</p>]]></content>
-    <link href="https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-all-1573-rdf"/>
-    <summary>China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.</summary>
-    <category term="World"/>
-    <published>2026-12-18T14:51:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-all-1573-rdf</id>
@@ -889,17 +900,6 @@
     <summary>The AfD has become the first far-right party to lead a German state since WWII. Their cultural program targets, among others, Bauhaus, Holocaust remembrance culture and diversity in theater.</summary>
     <category term="Culture"/>
     <published>2026-12-09T09:22:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-rdf</id>
-    <title>President Steinmeier's Middle East farewell tour: A focus on diplomacy</title>
-    <updated>2026-12-08T18:16:00+00:00</updated>
-    <content type="html"><![CDATA[<p>As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust-building and rule of law must be pursued.
-</p>]]></content>
-    <link href="https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-rdf"/>
-    <summary>As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust-building and rule of law must be pursued.</summary>
-    <category term="Germany"/>
-    <published>2026-12-08T18:16:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-all-1573-rdf</id>

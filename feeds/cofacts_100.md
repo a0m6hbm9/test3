@@ -1329,11 +1329,3 @@ https://vt.tiktok.com/ZSGYd3Lpm/
 *2026-12-18 14:11｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/r/19tjo1TePk/
-
-
----
-### https://vt.tiktok.com/ZSGCwWNpJ/
-
-*2026-12-18 14:00｜Cofacts 真的假的（社群查核資料）*
-
-https://vt.tiktok.com/ZSGCwWNpJ/

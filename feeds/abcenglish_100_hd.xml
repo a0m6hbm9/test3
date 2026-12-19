@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T13:01:16+00:00</updated>
+  <updated>2026-12-19T15:31:49+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/ukraine-strike-russian-oil-refinery/107520618</id>
+    <title>Ukrainian authorities charge man over car bombing that killed four people</title>
+    <updated>2026-12-19T15:31:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Ukrainian authorities have charged a 66-year-old man suspected of planting a car bomb that killed four people, including a decorated Ukrainian commander.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/ukraine-strike-russian-oil-refinery/107520618"/>
+    <summary>Ukrainian authorities have charged a 66-year-old man suspected of planting a car bomb that killed four people, including a decorated Ukrainian commander.</summary>
+    <published>2026-12-19T15:31:49+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576</id>
     <title>Royals could visit Australia for Prince William's environmental prize</title>
@@ -369,22 +379,5 @@
     <category term="Dogs"/>
     <category term="Pets"/>
     <published>2026-12-19T01:02:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/queensland-boy-13-confined-sexual-assualt-public-safety-concerns/107503976</id>
-    <title>Tribunal rules 13-year-old's confinement justified over safety concerns</title>
-    <updated>2026-12-19T00:58:17+00:00</updated>
-    <author>
-      <name>Christopher Testa</name>
-    </author>
-    <content type="html"><![CDATA[<p>A tribunal has upheld the Queensland child safety department's decision to keep a teenage boy in "restrictive" confinement in his care home because of concerns that he would commit sexual assaults, run onto train tracks or be shot by police.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/queensland-boy-13-confined-sexual-assualt-public-safety-concerns/107503976"/>
-    <summary>A tribunal has upheld the Queensland child safety department's decision to keep a teenage boy in "restrictive" confinement in his care home because of concerns that he would commit sexual assaults, run onto train tracks or be shot by police.</summary>
-    <category term="Courts"/>
-    <category term="Children"/>
-    <category term="Child Abuse"/>
-    <category term="Child Sexual Abuse"/>
-    <published>2026-12-19T00:58:17+00:00</published>
   </entry>
 </feed>
