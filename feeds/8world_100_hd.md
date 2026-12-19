@@ -2890,6 +2890,8 @@ The Story of Studio Ghibli 日期： 12月18日 - 2027年7月4日 时间： 11am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F03%2F20241003_ls_the-world-of-studio-ghibli_01_0.jpg%3Fitok%3DL27cZpFM&q=75" alt="走进Studio Ghibli的世界 现实与魔法交融"></div><p align="center"><em>走进Studio Ghibli的世界 现实与魔法交融</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
+
 ---
 
 ---
@@ -2953,6 +2955,8 @@ The Story of Studio Ghibli 日期： 12月18日 - 2027年7月4日 时间： 11am
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F16%2F20260916_ent_dylan_wang_01.jpg%3Fitok%3D9iH4fUhC&q=75" alt="王鹤棣遭恶意诋毁！造谣者公开道歉，工作室已报警"></div><p align="center"><em>王鹤棣遭恶意诋毁！造谣者公开道歉，工作室已报警</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F11%2F20260211_ls_dylan-wang-1.jpg%3Fitok%3D1LmWpJwQ&q=75" alt="王鹤棣把D.DESIRABLE海外首站献给了新加坡"></div><p align="center"><em>王鹤棣把D.DESIRABLE海外首站献给了新加坡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
 
 ---
 
@@ -3128,6 +3132,8 @@ RM并非首次为梁杰财发声。据韩联社及《韩国先驱报》报道，
 
 如今远离娱乐圈的纷纷扰扰，罗青浩在泰国过着随遇而安的生活，少了名利场上的竞争，多了一份自在与从容。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
+
 ---
 
 ---
@@ -3226,6 +3232,8 @@ RM并非首次为梁杰财发声。据韩联社及《韩国先驱报》报道，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F24%2F20250324_ent_bestards_01.jpg%3Fitok%3DVBeqmvii&q=75" alt="一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲"></div><p align="center"><em>一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
+
 ---
 
 ---
@@ -3282,6 +3290,8 @@ RM并非首次为梁杰财发声。据韩联社及《韩国先驱报》报道，
 
 童爱玲近年较受瞩目的幕前演出，是2022年参演电影《喜欢你是你》及ViuTV剧集《季前赛》，但并未传出全面复出的计划。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
+
 ---
 
 ---
@@ -3335,6 +3345,8 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
 
 ---
 
@@ -3395,6 +3407,8 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
 
 ---
 
@@ -3477,6 +3491,8 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
 
 ---
 
@@ -3594,6 +3610,8 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg%3Fitok%3D8qvIxhby&q=75" alt="时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲"></div><p align="center"><em>时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
+
 ---
 
 ---
@@ -3656,6 +3674,8 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 12月26日，星期六，Disney+上线。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
+
 ---
 
 ---
@@ -3713,6 +3733,8 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2F20250611_ent_harrypotter.jpg%3Fitok%3DuXRDKSuy&q=75" alt="“Harry Potter”原创剧集再公开9位角色演员名单！"></div><p align="center"><em>“Harry Potter”原创剧集再公开9位角色演员名单！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F31%2F20250531_ent_harrypotter.jpg%3Fitok%3Dwergqyoy&q=75" alt="“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
 
 ---
 
@@ -3774,6 +3796,8 @@ BTS的知名度，早已不限于K-pop圈。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
+
 ---
 
 ---
@@ -3826,6 +3850,8 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F02%2F20251202_ent_huayi2026.jpg%3Fitok%3DBAfLqHty&q=75" alt="华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！"></div><p align="center"><em>华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
+
 ---
 
 ---
@@ -3865,6 +3891,8 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg%3Fitok%3DGIrjlJ8B&q=75" alt="食谱：海底椰龙眼雪耳莲子"></div><p align="center"><em>食谱：海底椰龙眼雪耳莲子</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
 
 ---
 
@@ -3964,6 +3992,8 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F30%2F0260730_ls_food_british-hainan-moving-out-in-october_01.jpeg%3Fitok%3D4s4_PG57&q=75" alt="复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点"></div><p align="center"><em>复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
+
 ---
 
 ---
@@ -4019,6 +4049,8 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F27%2F20260827_ent_mat_yeung_01.jpg%3Fitok%3Dn04pcEgi&q=75" alt="已解封重新营业！杨明马来西亚烧腊店被查封原因是……"></div><p align="center"><em>已解封重新营业！杨明马来西亚烧腊店被查封原因是……</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2F20260829_ent_matyeung.jpg%3Fitok%3Dw0QbbgPE&q=75" alt="新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！"></div><p align="center"><em>新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
 
 ---
 
@@ -4100,6 +4132,8 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png%3Fitok%3DhEs1G4Jv&q=75" alt="买单时，你会看一眼总额就付钱，还是仔细核对明细？"></div>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
+
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
 圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
@@ -4171,6 +4205,8 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_bodysos_knowing-it-is-unhealthy-yet-chefs-still-use-so-much_01_0.jpg%3Fitok%3D4occDblL&q=75" alt="明知道不健康，厨师为何还要下重手？"></div><p align="center"><em>明知道不健康，厨师为何还要下重手？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_bodysos_how-much-healthier-could-you-be-if-you-gave-up-chilli_01_0.png%3Fitok%3DasZL7SXu&q=75" alt="戒掉辣椒，能还你多少健康？"></div><p align="center"><em>戒掉辣椒，能还你多少健康？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
 
 ---
 
@@ -4246,6 +4282,8 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2F20260522_ls_bodysos_when-my-idols-cannot-sing-anymore_01.jpg%3Fitok%3D7sUWjBfL&q=75" alt="我的偶像“不能唱了”……"></div><p align="center"><em>我的偶像“不能唱了”……</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
+
 ---
 
 ---
@@ -4289,6 +4327,8 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 《健康快乐星期天》以健康、音乐和交流为主题，让大家在轻松愉快的氛围中结识朋友、联络情谊。无论是想活动筋骨、欣赏现场演唱，还是与家人朋友共度温馨时光，都欢迎前来参与。
 
 日期： 12月20日（星期日） 时间： 11am-1pm（10.30am开始健身操） 地点： 新加坡海南会馆（47 Beach Rd, #06 01 Kheng Chiu Building, Singapore 189683） 入场免费
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
 
 ---
 
@@ -4355,6 +4395,8 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F20%2F20251121_ls_mountfaber_pokemon.jpg%3Fitok%3DGCI1uyJt&q=75" alt="Pokémon空降新加坡缆车，let's catch them all！"></div><p align="center"><em>Pokémon空降新加坡缆车，let's catch them all！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F28%2F20250728_ls_cable-car-sky-dining-5.jpg%3Fitok%3Dn75KzkSJ&q=75" alt="高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴"></div><p align="center"><em>高空美食盛宴、没有冷气的浪漫：名厨梁程前打造缆车云端飨宴</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797695747-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
 
 ---
 

@@ -1,3 +1,131 @@
+### Snow forecast for Tokyo's 23 wards
+
+*2026-12-19 23:31*
+
+Weather forecasters say people in Japan's Kanto-Koshin region, which includes Tokyo's 23 wards, and Shizuoka Prefecture can expect snow from Sunday afternoon through Monday.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94389_E0000293019_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The Japan Meteorological Agency says a low pressure system south of Japan's main island of Honshu is expected to bring rain and snow to Kanto-Koshin and Shizuoka. Heavy snow is forecast mainly in mountainous areas.
+
+The agency says snow may accumulate even on level areas of southern Kanto, including Tokyo's 23 wards.
+
+Up to 20 centimeters of snow is expected to fall in the 24 hours through Monday evening in mountainous areas of northern Kanto and the areas of Hakone, Tama and Chichibu in Kanto, as well as in the Koshin region. Up to 15 centimeters is expected in mountainous areas of Shizuoka.
+
+Level areas of northern and southern Kanto could see up to 7 centimeters, while Tokyo's 23 wards could see up to 5 centimeters.
+
+The agency warns if temperatures fall lower than expected, there could be alert-level, heavy snowfall.
+
+It is calling on people to be vigilant for traffic disruptions caused by accumulated snow or icy roads. People are also being advised to watch out for snow building up on power lines and trees.
+
+If 1 centimeter or more of snow accumulates in central Tokyo, it will be the first such event for December since 2004.
+
+Drivers are being advised to make sure they have winter tires installed and to carry a set of tire chains.
+
+Traffic could be disrupted Sunday afternoon and during Monday's peak commuting times. People are being urged to check the latest weather and traffic information.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### JMA issues advisory for possible large quake
+
+*2026-12-19 17:10*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de94028_E0000292229_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+Japanese officials say there is a chance of another large earthquake hitting northern and eastern Japan. This comes after a magnitude 7.4 quake struck Hokkaido on Friday night.
+
+The Japan Meteorological Agency says the probability of a quake with a magnitude of 8 or higher occurring within the next week has risen from 0.1 percent to 1 percent based on past data.
+
+Friday's quake measured upper 5 on the Japanese intensity scale of 0 to 7 in Betsukai Town in eastern Hokkaido. Tremors were recorded across a wide area, mainly in northern Japan.
+
+There are reports of damage to buildings and household fixtures, but officials say no one was reportedly injured.
+
+The JMA is urging people in the affected areas to be on alert for possible falling rocks and landslides, taking rain and snow into account.
+
+The officials are also calling on residents in seven prefectures in northern and eastern Japan to take precautionary measures.
+
+They should have emergency evacuation kits on hand, secure home furniture, and confirm they have backup food and water supplies as well as portable toilets.
+
+People should recheck their evacuation routes and reassess what they should do in the event of snowy or icy weather.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Japan is expected to join ICC contact group
+
+*2026-12-19 23:21*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94289_E0000293035_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+NHK has learned Japan is expected to join a contact group to be established under the Assembly of States Parties to the Rome Statute of the International Criminal Court. The group aims to facilitate dialogue with the United States.
+
+Diplomatic sources say Japan and South Korea have been nominated through an informal written procedure to become members representing the Asia-Pacific region.
+
+Nominations of representatives from other regions are underway. The President of the ICC's Assembly of States Parties is expected to appoint up to 11 members to the group.
+
+The ICC's 125 member states agreed to establish the contact group to engage in dialogue with the US at the Assembly of States Parties held earlier this month in The Hague, Netherlands.
+
+The Japanese government has consistently stressed the importance of engaging in dialogue with non-States Parties, such as the US.
+
+The move comes as US President Donald Trump's administration has imposed sanctions on the ICC.
+
+By joining the group, Japan may play a role in resolving issues.
+
+Officials from ICC member states say they will immediately address the issue of lifting sanctions with the US after the contact group is set up.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### N.Korea's Workers' Party Central Committee meeting begins
+
+*2026-12-19 18:53*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94360_E0000292803_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+A plenary meeting of the Central Committee of North Korea's ruling Workers' Party began on Friday in Pyongyang.
+
+Saturday's edition of the party's newspaper, Rodong Sinmun, reported that the meeting convened with leader Kim Jong Un in attendance.
+
+This is the Central Committee's first plenary meeting since June. It was expected to continue on Saturday.
+
+The agenda reportedly includes discussing additional measures to bolster the country's nuclear arsenal, examining the implementation of this year's policies, and deciding on policy directions for the coming year.
+
+Attention is focused on what military and diplomatic policies will be announced at the Central Committee meeting. This comes as US President Donald Trump said on Friday that a US-North Korea summit may be held next year.
+
+Committee members may take up the deployment of long-range missiles at a Ground Self-Defense Force camp in Japan's northern prefecture of Hokkaido. North Korea previously indicated that it would decide to designate locations hosting long-range missiles as major targets at an important meeting to be held this year.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Explainer: Japan's latest earthquake advisory
+
+*2026-12-19 01:38*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94106_E0000292129_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The Japan Meteorological Agency has issued an advisory for a possible large earthquake off the coast of Hokkaido and Sanriku. The announcement came after a strong quake struck Hokkaido on Friday evening.
+
+The measure translates into English as "Off the Coast of Hokkaido and Sanriku Subsequent Earthquake Advisory." Authorities issue it after a quake of at least magnitude 7 in the Chishima Trench and the Japan Trench off Japan's northeastern coast and surrounding areas.
+
+People are urged to check evacuation routes and the locations of shelters, and have emergency supplies ready in bags. They are also advised to secure their furniture and stockpile essentials such as food, water and toilet kits.
+
+The government says the advisory does not mean a large quake will definitely occur, nor are people required to evacuate. Officials say the measure will likely last one week. It covers 182 municipalities in Hokkaido, Aomori, Iwate, Miyagi, Fukushima, Ibaraki and Chiba prefectures.
+
+Officials say those areas could see tsunami of 3 meters or more if a large quake occurred, and tremors measuring lower 6 or higher on the Japanese intensity scale of 0 to 7.
+
+Worldwide, there is said to be a 1-in-100 chance of a magnitude 8 earthquake coming after a magnitude 7 quake. The possibility of a magnitude 9 quake is even slimmer.
+
+The government says subsequent earthquake advisories will likely be issued once every two years on average, based on past records.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### Earthquake, tsunami, evacuation: Keys to preparing
 
 *2026-12-19 01:42｜NHK (Japan Broadcasting Corporation)*
@@ -21,6 +149,178 @@
 1. Earthquake reinforcements. 2. Shatterproof glass. 3. Fixing furniture etc. in place.
 
 1. Place your furniture so it won't tip over onto the bed. 2. Make sure it won't block the entrance if it falls over.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Ex-abductee seeks public support for other victims' return
+
+*2026-12-19 23:40*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94418_E0000292236_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+A Japanese national who was abducted by North Korea and returned to Japan years later has called for public support for the return of all the abductees.
+
+Hasuike Kaoru gave a lecture in the town of Daisen in Tottori Prefecture, western Japan, on Saturday.
+
+He was abducted by North Korea while on a beach in Niigata Prefecture in central Japan in 1978, only to return to Japan in 2002.
+
+In his lecture, Hasuike said 24 years have passed since he returned to Japan, which is equivalent to the number of years he spent in North Korea. He said the North has yet to acknowledge some of the abductees.
+
+He spoke of Matsumoto Kyoko, who was abducted near her home in Tottori in October 1977 when she was 29 years old. North Korea denies that Matsumoto ever entered the country.
+
+Hasuike pointed out that the purpose of the abductions is thought to have included turning the abductees into spies for North Korea. He said the abduction of Matsumoto does not appear to have been premeditated but rather a haphazard act.
+
+Referring to the current situation in North Korea, he said the country faces security and economic issues over the long term, and that he thinks the country will make moves to improve relations with Japan and the United States.
+
+Hasuike said that when such moves finally begin, Japan should propose a resolution of the abduction issue while showing a firm stance through continued economic sanctions and other means.
+
+He said North Korea appears to be aiming to drag out the abduction issue amid the aging of the abductees' families. He asked members of the audience to share the determination that Japan will never let the issue fade from memory.
+
+The Japanese government says at least 17 Japanese citizens were abducted by North Korea in the 1970s and 1980s. Five returned to Japan after a bilateral summit in 2002. The other 12 remain unaccounted for.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Police at Narita caution against forced prostitution
+
+*2026-12-18 12:57*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93469_E0000289022_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+Japanese police have handed out leaflets at Narita Airport, near Tokyo, warning foreign visitors against schemes that lure women with promises of high pay to trap them into human trafficking.
+
+Heightened vigilance began at the airport on Thursday for the year-end and New Year holiday season, when the number of international travelers rises.
+
+Police say there has been a series of cases in which the passports of foreign women visiting Japan were taken away and the individuals were forced to provide sexual services. The authorities add that many of the victims were lured by advertisements on social media promising lucrative wages without disclosing the nature of the work.
+
+The chief of the Narita International Airport Police Station, Sato Kiyotaka, said officers want to create a safe and secure environment that makes travelers from around the world glad to visit Japan, noting that the number of visitors is growing.
+
+A Chiba prefectural police officer said that the authorities want to prevent human trafficking by raising awareness among people from abroad who have chosen Japan as a place to work for various reasons.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Japan cabinet approves revisions of security documents
+
+*2026-12-18 21:39*
+
+Japan's government has approved revisions to three national security documents. They outline plans to spend about 66.3 trillion yen or roughly 410 billion dollars on defense over five years starting in fiscal 2027.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93467_E0000288368_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The government also aims to raise total security-related spending to around 3 percent of GDP in fiscal 2031.
+
+The three documents were revised one year ahead of schedule. The government says the changes are aimed at protecting Japan's national interests.
+
+The texts say the government will continue to adhere to Japan's non-nuclear principles as a set of policy guidelines.
+
+The long-standing principles state that Japan will not possess, produce or permit the entry of nuclear weapons into the country.
+
+The government initially considered clarifying its stance on the non-entry aspect of the policy, but officials agreed to shelve that plan.
+
+The documents also address a section on the Japan-US alliance. They say studies will be done on measures to enhance the effectiveness of extended deterrence involving US nuclear capabilities.
+
+Another issue is whether Japan will introduce nuclear-powered submarines.
+
+The Japan Innovation Party backs the idea. But some members within the LDP have shown reluctance.
+
+After the revisions were approved, Prime Minister Takaichi Sanae addressed reporters.
+
+Takaichi said: "The Takaichi Cabinet will implement the new strategy with strong determination and a sense of responsibility to strengthen Japan's comprehensive national power and protect the lives and livelihoods of its people. Since the end of World War Two, Japan has consistently adhered to its exclusively defense-oriented policy and contributed to peace and prosperity in the international community as a peace-loving nation. I would like to emphasize once again that this fundamental stance will remain absolutely unchanged."
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Nvidia chips reportedly stolen in Taiwan, sold to China
+
+*2026-12-19 09:34*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94170_E0000183488_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+About 100 advanced chips made by US semiconductor giant Nvidia have reportedly been stolen in Taiwan. Media say they were possibly sold to China.
+
+The chips were reportedly stolen from a subsidiary of Hon Hai Technology Group, also known as Foxconn, in Hsinchu County. Local media say authorities have been investigating since November and believe at least 10 employees were involved.
+
+The chips are said to be worth about 600,000 dollars. Authorities in Taiwan told NHK they are investigating, but did not provide any other details.
+
+An Nvidia Taiwan employee and several others were indicted in August for allegedly diverting servers equipped with Nvidia's high-end chips to China, despite US restrictions.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### India coal mine blast: Death toll climbs to 42
+
+*2026-12-18 21:42*
+
+The death toll from Sunday's coal mine explosion in eastern India has risen to 42. Rescuers are racing to reach workers still stranded underground.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de94019_E0000291501_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The blast at the mine in West Bengal state killed one worker instantly and left about 50 others trapped, local authorities said.
+
+Officials say a buildup of toxic gases is hampering rescue efforts. They fear further explosions.
+
+Families have gathered near the site, desperate for news of their loved ones.
+
+"I don't know what the authorities are doing," the mother of a trapped miner said on Thursday, crying. She said she had been there since the blast occurred. She added her son has a wife and two young children.
+
+India has seen repeated deadly accidents at coal mines over the past few decades, prompting calls for improved safety measures.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### A 'white Christmas' in Bangkok
+
+*2026-12-17 21:09*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93345_E0000287421_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+In tropical Bangkok, a white Christmas is usually a far-off fantasy. But at one spot in the capital, locals are getting a flurry of festive cheer.
+
+The shopping complex draws large crowds every day with its lavish Christmas decorations. The biggest reaction comes when snow-like foam starts to fall from overhead, giving visitors a small taste of winter even as the temperature hovers around 30 degrees Celsius.
+
+The centerpiece of the display is a 40-meter Christmas tree, fitted with more than 100,000 lights.
+
+Most of Thailand's population is Buddhist. Even so, in December, city malls and resorts go all out with elaborate Christmas trees and colorful lights. It's also a time for people to look ahead to the new year.
+
+A 5-year-old boy visiting with his grandmother described the experience as really fun.
+
+And a young girl said: "My wish is that next year, I can go back to my hometown more often and spend more time with family."
+
+The display will stay up until January 3.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### India, EU sign 'mother of all deals' on trade
+
+*2026-12-17 21:06*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93344_E0000287236_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+India and the European Union have signed a free trade agreement that's been called "the mother of all deals." The pact will create a trade zone of about 2 billion people -- roughly a quarter of the world's population.
+
+Indian Prime Minister Narendra Modi met with EU leaders in Brussels on Wednesday to ink the deal, which is the culmination of nearly 20 years of talks.
+
+Modi said history would remember that at a time when new barriers are going up across the world, India and the EU are building new bridges. He called the agreement the beginning of a new golden chapter in relations.
+
+European Commission President Ursula von der Leyen also hailed the significance of cooperation between the sides in an era of growing global uncertainty and tensions.
+
+She said: "This is the mother of all deals ... In times like these, partners need to stand together, and that's why the momentum of our new cooperations matters so much."
+
+The pact will liberalize trade for over 96 percent of EU exports to India. It will slash tariffs on European vehicles from 110 percent to 10 percent for up to 250,000 units, and cut levies on wine from 150 percent to as low as 20 percent.
+
+Going the other way, the agreement will cover 99 percent of Indian exports to the EU.
+
+The EU and India already trade over 190 billion dollars worth of goods and services annually. The agreement is expected to deliver a strong boost to both economies.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -246,13 +546,185 @@ Takemura Tomomasa NHK World Correspondent
 
 
 ---
+### ECB hikes key interest rate to 2.75%
+
+*2026-12-18 14:03*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/x.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+
+The European Central Bank has raised interest rates by a quarter of a percentage point to curb inflation.
+
+It is the bank's first rate hike since September and its third this year.
+
+The ECB decided on Thursday to raise its key deposit rate to 2.75 percent.
+
+The bank said, "the energy shock that started in March has proved more persistent over recent months." It said that would create stronger inflationary pressures in the near term.
+
+Eurozone annual inflation was 3.7 percent in November, well above the ECB's 2 percent target.
+
+The ECB says the rate hike will help prevent higher energy costs from spilling over into broader price increases.
+
+Last week, the US Federal Reserve also raised borrowing costs to bring inflation under control.
+
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 17: NHK WORLD JAPAN"></div><p align="center"><em>Image 17: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 18: Podcast"></div><p align="center"><em>Image 18: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 24: NHK"></div><p align="center"><em>Image 24: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+
+
+---
+### Japan planning new vehicle tax for EVs, hybrids
+
+*2026-12-18 11:45*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+Thursday, Dec. 17, 18:45
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/x.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+
+Japan is set to overhaul the way electric and hybrid vehicles are taxed, starting from October 2028.
+
+The new system will tax them based on their weight and environmental performance. Currently, automobile taxes are based on engine displacement.
+
+EVs are subject to a flat tax of 25,000 yen, or about 155 dollars a year. This is considered by some as too low compared with gasoline-powered vehicles.
+
+The new system will introduce nine weight categories for privately-owned vehicles. Annual taxes will range from roughly 170 to 540 dollars. The amount will then be adjusted for environmental performance measured against Japan's fuel efficiency standards.
+
+The new system will only apply to vehicles registered on or after October 1, 2028.
+
+The government and ruling parties plan to include the changes in their tax reform outline for the new fiscal year starting in April.
+
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+
+
+---
+### Japan sees record number of foreign visitors for November
+
+*2026-12-17 21:17*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93356_E0000287565_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The number of foreign visitors to Japan hit a record high for the month of November, as the autumn foliage helped to push up tourism demand.
+
+The Japan National Tourism Organization released preliminary data on Wednesday.
+
+They show more than 3.62 million people entered the country last month.
+
+That is up 3 percent from a year earlier, and the second straight month of year-on-year increase.
+
+Travelers from South Korea topped the list with nearly 970,000, up 17.4 percent.
+
+Taiwan came in second with more than 600,000. This is a rise of almost 11 percent.
+
+The figure for Hong Kong exceeded 218,000, climbing 5 percent.
+
+In contrast, inbound traffic from mainland China was about 340,000, a drop of just under 40 percent.
+
+Arrivals from the mainland have declined for 12 consecutive months in the wake of worsening relations between Tokyo and Beijing.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### エラー｜NHKオンライン
+
+*2026-12-17*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/error3/img/footer.png?w=1200&ssl=1&quality=75" alt="Image 1: 日本放送協会"></div><p align="center"><em>Image 1: 日本放送協会</em></p>
+
+Copyright NHK(Japan Broadcasting Corporation) All rights reserved. 許可なく転載することを禁じます。
+
+
+---
 ### All hands on cyberdeck!
 
 *2026-12-14 19:32｜NHK (Japan Broadcasting Corporation)*
 
 A new tech trend is capturing the imagination of young people, especially women. It involves making one-of-a-kind miniature computers customized to their creator’s tastes and needs.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000273654_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217020532im_/https:/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000273654_L.jpg?w=1200&quality=75"></div>
 
 A crowd of young women gathered in Manhattan, New York. They are focused on wiring up electronic components like microcontrollers, display screens and circuit boards.
 
@@ -296,11 +768,11 @@ Miyuki Omori NHK World Producer
 ---
 ### Foreign accounts posing as Japanese flood social media
 
-*2026-12-14 12:24｜NHK (Japan Broadcasting Corporation)*
+*2026-12-02 18:30｜NHK (Japan Broadcasting Corporation)*
 
 A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000232974_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206095422im_/https:/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000232974_L.jpg?w=1200&quality=75"></div>
 
 A post on X from someone claiming to be a Japanese taxi driver relating their experience with a foreign passenger went viral in November. It said the passenger complained about payment, leading to a dispute, and was viewed nearly two million times.
 
@@ -546,7 +1018,7 @@ Oikawa Jun NHK World Senior Political Correspondent
 
 Character goods and sparkling toy accessories from Japan's Heisei era of the 1990s and 2000s are making a comeback. Leading the nostalgia-driven "Heisei Girl" trend are women buying products that bring back happy childhood memories. The phenomenon is driving sales, ranging from capsule toys costing just a few hundred yen to luxury jewelry worth thousands of dollars.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208481_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206074833im_/https:/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208481_L.jpg?w=1200&quality=75"></div>
 
 Pendant accessories sold in sets with chocolate came out at the end of the 1970s. The joy of opening the box and finding which design you got thrilled young girls across Japan. With a stone in the middle of plastic and sold for less than two dollars, these "candy store jewels" are charming women once again.
 
@@ -682,340 +1154,130 @@ For Trump, Xi and Putin, the summit provided a chance to project strength abroad
 ---
 ### Trump, Xi, Putin hold historic summit
 
-*2026-11-19 22:53*
+*2026-11-19 22:53｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 2: NHK WORLD-JAPAN"></div><p align="center"><em>Image 2: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=1200&ssl=1&quality=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-Thursday Nov. 19, 2026
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/x.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78401_E0000192042_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The US, Chinese and Russian leaders have held a trilateral summit for the first time ever. The historic talks between Presidents Donald Trump, Xi Jinping and Vladimir Putin took place in Shenzhen, China.
 
-President Trump said: "The historic summit offers us the chance to seek out new opportunities and approaches on a range of very important issues, most of them everybody in this room knows, and hopefully to create a better future for all of us, a very much better future, and safer future. As the world's three largest nuclear powers by far, the United States, Russia and China are uniquely positioned to discuss how to reduce the number of nuclear weapons on earth, and also to lessen the risk that those weapons will ever be used."
+President Trump said: "The historic summit offers us the chance to seek out new opportunities and approaches on a range of very important issues, most of them everybody in this room knows, and hopefully to create a better future for all of us, a very much better future, and safer future. As the world's three largest nuclear powers by far, the United States, Russia and China are uniquely positioned to discuss how to reduce the number of nuclear weapons on earth, and also to lessen the risk that those weapons will ever be used." President Xi said: "The first gathering of the three countries' top leaders is of groundbreaking significance. If major powers cooperate, the world will be stable. If they clash, the world will be in chaos." President Putin said: "I would like to thank China for arranging the meeting. We three countries are victors of World War Two." Putin also said they share the responsibility of maintaining world peace and security. China's state media says the three leaders have adopted a "peace declaration". They reportedly say the International Criminal Court and other institutions should not abuse their jurisdiction. The meeting took place on the sidelines of the Asia-Pacific Economic Cooperation summit.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78401_E0000192315_L.jpg?w=1200&ssl=1&quality=75" alt="Image 16: Trump, Xi, Putin hold historic summit"></div><p align="center"><em>Image 16: Trump, Xi, Putin hold historic summit</em></p>
-
-President Xi said: "The first gathering of the three countries' top leaders is of groundbreaking significance. If major powers cooperate, the world will be stable. If they clash, the world will be in chaos."
-
-President Putin said: "I would like to thank China for arranging the meeting. We three countries are victors of World War Two." Putin also said they share the responsibility of maintaining world peace and security.
-
-China's state media says the three leaders have adopted a "peace declaration". They reportedly say the International Criminal Court and other institutions should not abuse their jurisdiction.
-
-The meeting took place on the sidelines of the Asia-Pacific Economic Cooperation summit.
-
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 26: NHK WORLD JAPAN"></div><p align="center"><em>Image 26: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 27: Podcast"></div><p align="center"><em>Image 27: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 33: NHK"></div><p align="center"><em>Image 33: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
 ### Former Japanese diplomat on US-China-Russia talks
 
-*2026-11-19 19:28*
+*2026-11-19 19:28｜NHK (Japan Broadcasting Corporation)*
 
-The summit between the leaders of the US, China and Russia is drawing close attention in Japan as well. Foreign policy experts here say that although Japan is not a superpower, it has significant influence in the region, and it is an important time for Japan's diplomatic efforts.
+The summit between the leaders of the US, China and Russia is drawing close attention in Japan as well. Foreign policy experts here say that although Japan is not a superpower, it has significant influence in the region, and it is an important time for Japan's diplomatic efforts. NHK World spoke with Ishii Masafumi, a former Japanese Ambassador to Indonesia, on the implications of the summit.
 
-NHK World spoke with Ishii Masafumi, a former Japanese Ambassador to Indonesia, on the implications of the summit.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000191859_L.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000191705_L.jpg?w=1200&ssl=1&quality=75" alt="Image 1: Ishii Masafumi was a Japanese Ambassador to Indonesia."></div><p align="center"><em>Image 1: Ishii Masafumi was a Japanese Ambassador to Indonesia.</em></p>
+Ishii says, "From a wider perspective, my sense is, you should not, you should neither, overestimate nor underestimate the meaning of this meeting." To understand the significance of the US-China-Russia talks, former Ambassador Ishii referred to the Yalta Conference, which was held near the end of World War Two. The meeting brought together British Prime Minister Winston Churchill, US President Franklin Roosevelt, and Soviet leader Joseph Stalin. Their talks helped determine the shape of the international order in the postwar era.
 
-Ishii Masafumi was a Japanese Ambassador to Indonesia.
+Ishii says: "This is called Yalta 2.0. But Yalta 1.0 had a common agenda, which is to decide how to finish the war, and then how to construct the structure of the sort of order after the Second World War." But to Ishii, this time, there is "no common agenda." Ishii does not think there will be any meaningful agreement, which he says means this meeting is without a common basis. He says: "This meeting is not sustainable. This may be the one-shot meeting, so you should not overestimate it." Ishii went on to say that on the other hand, the summit should not be underestimated, because it may be the beginning of a more radical United States. He added that this comes in the wake of President Trump's defeat in the midterm election because he does not have to worry about the election result, particularly in foreign policy.
 
-Ishii says, "From a wider perspective, my sense is, you should not, you should neither, overestimate nor underestimate the meaning of this meeting."
+The former diplomat points out that international relations may become "more unpredictable." He says it raises concerns about major powers discussing regional issues without the direct participation of countries most affected by them. Ishii warns: "It's bad news for alliance partners because the US is ready to make decisions on things which have an impact on alliance partners in the region, not only Japan, but also Korea, the Philippines, Taiwan maybe. So as I said, this is a sign of the beginning of President Trump becoming, more aggressive, more radical." Ishii pointed to how the possible outcome of the talks could impact Japan: "I think best scenario for us is for all three of them to agree on some sort of, nuclear disarmament in China. Or at least to start a regular dialogue about the nuclear management, nuclear weapon management for China's nuclear arsenal. If that happens, that is the best-case scenario. Worst agenda is consensus to be built by three leaders on the future over North Korea, which would perhaps go against our interests or our wishes, like accepting North Korea as a nuclear weapon state."
 
-To understand the significance of the US-China-Russia talks, former Ambassador Ishii referred to the Yalta Conference, which was held near the end of World War Two. The meeting brought together British Prime Minister Winston Churchill, US President Franklin Roosevelt, and Soviet leader Joseph Stalin. Their talks helped determine the shape of the international order in the postwar era.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000192088_L.jpg?w=1200&ssl=1&quality=75" alt="Image 2: The Yalta Conference was held in 1945."></div><p align="center"><em>Image 2: The Yalta Conference was held in 1945.</em></p>
-
-The Yalta Conference was held in 1945.
-
-Ishii says: "This is called Yalta 2.0. But Yalta 1.0 had a common agenda, which is to decide how to finish the war, and then how to construct the structure of the sort of order after the Second World War." But to Ishii, this time, there is "no common agenda." Ishii does not think there will be any meaningful agreement, which he says means this meeting is without a common basis. He says: "This meeting is not sustainable. This may be the one-shot meeting, so you should not overestimate it."
-
-Ishii went on to say that on the other hand, the summit should not be underestimated, because it may be the beginning of a more radical United States. He added that this comes in the wake of President Trump's defeat in the midterm election because he does not have to worry about the election result, particularly in foreign policy.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000192089_L.jpg?w=1200&ssl=1&quality=75" alt="Image 3: US President Donald Trump, Chinese President Xi Jinping, Russian President Vladimir Putin"></div><p align="center"><em>Image 3: US President Donald Trump, Chinese President Xi Jinping, Russian President Vladimir Putin</em></p>
-
-US President Donald Trump, Chinese President Xi Jinping, Russian President Vladimir Putin
-
-The former diplomat points out that international relations may become "more unpredictable." He says it raises concerns about major powers discussing regional issues without the direct participation of countries most affected by them.
-
-Ishii warns: "It's bad news for alliance partners because the US is ready to make decisions on things which have an impact on alliance partners in the region, not only Japan, but also Korea, the Philippines, Taiwan maybe. So as I said, this is a sign of the beginning of President Trump becoming, more aggressive, more radical."
-
-Ishii pointed to how the possible outcome of the talks could impact Japan: "I think best scenario for us is for all three of them to agree on some sort of, nuclear disarmament in China. Or at least to start a regular dialogue about the nuclear management, nuclear weapon management for China's nuclear arsenal. If that happens, that is the best-case scenario. Worst agenda is consensus to be built by three leaders on the future over North Korea, which would perhaps go against our interests or our wishes, like accepting North Korea as a nuclear weapon state."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000192090_L.jpg?w=1200&ssl=1&quality=75" alt="Image 4: Japanese Prime Minister Takaichi Sanae"></div><p align="center"><em>Image 4: Japanese Prime Minister Takaichi Sanae</em></p>
-
-Japanese Prime Minister Takaichi Sanae
-
-The former ambassador explains Japan's influence will ultimately depend on how actively it chooses to engage: "Japan is not a superpower. Japan is not a global power. But Japan is a very important, significant regional power which has the global reach. But Japan does have a global impact. So I think Japan still has the chance to, put it in this way, sort of punching above the weight. And then, it's up to how Japan behaves, what Japan is going to do."
-
-Ishii says Japan's role in the region will be determined not by its size, but by the choices it makes and in order for Japan to stay influential, it should be more proactive in the international community.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=1200&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-Broadcast on November 18
+The former ambassador explains Japan's influence will ultimately depend on how actively it chooses to engage: "Japan is not a superpower. Japan is not a global power. But Japan is a very important, significant regional power which has the global reach. But Japan does have a global impact. So I think Japan still has the chance to, put it in this way, sort of punching above the weight. And then, it's up to how Japan behaves, what Japan is going to do." Ishii says Japan's role in the region will be determined not by its size, but by the choices it makes and in order for Japan to stay influential, it should be more proactive in the international community.
 
 Igarashi Jun NHK World Correspondent
 
 Endo Yuka NHK World Correspondent
 
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
 
 ---
-### エラー｜NHKオンライン
+### Takaichi gets different welcome at APEC in China
 
-*2026-11-19*
+*2026-11-19 10:08｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/error3/img/footer.png?w=1200&ssl=1&quality=75" alt="Image 1: 日本放送協会"></div><p align="center"><em>Image 1: 日本放送協会</em></p>
+Asia-Pacific Economic Cooperation summit is underway in the Chinese tech hub of Shenzhen, and China warmly welcomed world leaders. But it gave a different reception to the Japanese Prime Minister Takaichi Sanae.
 
-Copyright NHK(Japan Broadcasting Corporation) All rights reserved. 許可なく転載することを禁じます。
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78158_E0000190937_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+Chinese President Xi Jinping personally greeted his US counterpart Donald Trump at the airport on Wednesday, where he received the red carpet treatment. It is rare for Xi to welcome a leader in this way. Other leaders were also greeted with pageantry and cheering crowds, but Takaichi did not receive the same treatment when she arrived. The Chinese leader hosted a banquet in the evening. He and his wife Peng Liyuan welcomed Takaichi and shook hands. Takaichi appeared to say a few words, but Xi apparently did not reply. It was her first contact with the Chinese leader since she commented last year on a possible contingency over Taiwan. Ties between Tokyo and Beijing have been strained since then. Global attention is focused on the first ever trilateral meeting between the United States, China and Russia set for Thursday. At an earlier photo session, Xi and his wife stood in between Trump and Russian President Vladimir Putin. Putin says that he expects significant, potentially far-reaching benefits from the meeting. A spokesperson for China's Foreign Ministry says they are expected to discuss important issues related to global peace. But he did not mention an agenda or expected outcomes.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
 ### Ukrainian minister issues warning ahead of 3-way summit
 
-*2026-11-19 10:05*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-Wednesday Nov. 18, 2026
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/x.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+*2026-11-19 10:05｜NHK (Japan Broadcasting Corporation)*
 
 A summit scheduled for Thursday between the leaders of the US, China and Russia has drawn a response from officials in Ukraine. They say no decision about the conflict in their country can be made without them.
 
-The talks are expected to take place on the sidelines of the APEC forum in Shenzhen, China. US President Donald Trump, Russian President Vladimir Putin and Chinese President Xi Jinping will attend.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78156_E0000191004_L.jpg?w=1200&ssl=1&quality=75"></div>
 
-On Wednesday, Ukrainian Foreign Minister Andrii Sybiha expressed concern about any security guarantees that may be decided.
+The talks are expected to take place on the sidelines of the APEC forum in Shenzhen, China. US President Donald Trump, Russian President Vladimir Putin and Chinese President Xi Jinping will attend. On Wednesday, Ukrainian Foreign Minister Andrii Sybiha expressed concern about any security guarantees that may be decided. He said, "Whatever topics are discussed at this meeting, all sides must understand that no decisions can be made without Ukraine." Sybiha also urged Trump and Xi to use their influence on Putin. He said: "The tone should be different: pressure. Pressure on Putin. And they have the leverage to apply this pressure so that this war ends. Because that is in the global interest and in the interest of these countries: restoring stability, restoring a just and lasting peace on the European continent." He added that Trump and Xi should make sure Putin is not left with the "false impression" that major powers are once again dividing the world into "spheres of influence."
 
-He said, "Whatever topics are discussed at this meeting, all sides must understand that no decisions can be made without Ukraine."
-
-Sybiha also urged Trump and Xi to use their influence on Putin.
-
-He said: "The tone should be different: pressure. Pressure on Putin. And they have the leverage to apply this pressure so that this war ends. Because that is in the global interest and in the interest of these countries: restoring stability, restoring a just and lasting peace on the European continent."
-
-He added that Trump and Xi should make sure Putin is not left with the "false impression" that major powers are once again dividing the world into "spheres of influence."
-
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
 ### Tokyo doctor helping Gaza track its health crisis
 
-*2026-11-18 18:58*
+*2026-11-18 18:58｜NHK (Japan Broadcasting Corporation)*
 
-More than a year after a ceasefire agreement was reached in Gaza, little has changed. The mass human suffering has not stopped, and the death toll since the conflict began now exceeds 74,000. Moreover, the flow of aid is still being severely restricted.
+More than a year after a ceasefire agreement was reached in Gaza, little has changed. The mass human suffering has not stopped, and the death toll since the conflict began now exceeds 74,000. Moreover, the flow of aid is still being severely restricted. However, many doctors around the world refuse to give up. Some have traveled to Gaza to provide medical care on the ground, while others support those efforts from wherever they are based.
 
-However, many doctors around the world refuse to give up. Some have traveled to Gaza to provide medical care on the ground, while others support those efforts from wherever they are based.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000187846_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Nearly 10,000 kilometers from Gaza, people in Japan are quietly continuing their support efforts. Tamaki Kazuyoshi, a surgeon specializing in emergency and critical care at a key regional hospital in southern Tokyo, is among them. After finishing his regular duties, he starts a second shift at 9 p.m., dedicating himself to supporting Gaza.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000186644_L.jpg?w=1200&ssl=1&quality=75" alt="Image 1: Tamaki Kazuyoshi at Toho University Omori Medical Center"></div><p align="center"><em>Image 1: Tamaki Kazuyoshi at Toho University Omori Medical Center</em></p>
+Tamaki belongs to a project run by the Japan International Cooperation Agency, or JICA. It was set up at the request of the World Health Organization soon after the conflict between Hamas and Israel began in 2023. Tamaki reviews patient records sent by NGOs offering medical care across Gaza. They come from more than 20 teams on the ground in about 50 hospitals and tents. He and his colleagues compile patient information, such as age, gender, injuries and illnesses, so that the WHO can use the database to monitor healthcare needs across the enclave.
 
-Tamaki Kazuyoshi at Toho University Omori Medical Center
-
-Tamaki belongs to a project run by the Japan International Cooperation Agency, or JICA. It was set up at the request of the World Health Organization soon after the conflict between Hamas and Israel began in 2023.
-
-Tamaki reviews patient records sent by NGOs offering medical care across Gaza. They come from more than 20 teams on the ground in about 50 hospitals and tents.
-
-He and his colleagues compile patient information, such as age, gender, injuries and illnesses, so that the WHO can use the database to monitor healthcare needs across the enclave.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000186639_L.jpg?w=1200&ssl=1&quality=75" alt="Image 2: A daily report from Gaza"></div><p align="center"><em>Image 2: A daily report from Gaza</em></p>
-
-A daily report from Gaza
-
-For nearly three years now, Tamaki has been reviewing this data every two to three days. Based on that experience, he says a growing number of people seem to be suffering health problems related to the prolonged conflict and the worsening humanitarian conditions they face.
-
-"We're seeing more patients with chronic illnesses that are getting worse, and problems caused by poor sanitation and a lack of medication," he says. "I hope the information we're compiling helps identify where support is needed most, and how resources should be allocated."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000186642_L.jpg?w=1200&ssl=1&quality=75" alt="Image 3: Tamaki gets to work on incoming data."></div><p align="center"><em>Image 3: Tamaki gets to work on incoming data.</em></p>
-
-Tamaki gets to work on incoming data.
+For nearly three years now, Tamaki has been reviewing this data every two to three days. Based on that experience, he says a growing number of people seem to be suffering health problems related to the prolonged conflict and the worsening humanitarian conditions they face. "We're seeing more patients with chronic illnesses that are getting worse, and problems caused by poor sanitation and a lack of medication," he says. "I hope the information we're compiling helps identify where support is needed most, and how resources should be allocated."
 
 Renee Van de Weerdt, the WHO Representative in the occupied Palestinian territory, says the healthcare situation in Gaza is dire. "None of the hospitals is fully functional," she says. "Many of the hospitals have completely collapsed, with health facilities now operating out of tents and very precarious settings. One of our biggest problems is being able to bring in the medical supplies to make sure that people get the treatment they need and deserve."
 
-In addition, she says it's vital to understand the situation in Gaza ahead of winter.
-
-"We are extremely concerned with the winter around the corner, with flooding around the corner," she says. "So, in addition to people having difficulties accessing the healthcare, we are also concerned about outbreaks such as diarrhea, acute malnutrition or other conditions."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000187754_L.jpg?w=1200&ssl=1&quality=75" alt="Image 4: Prolonged torrential rain caused 70,000 tents to flood in early November."></div><p align="center"><em>Image 4: Prolonged torrential rain caused 70,000 tents to flood in early November.</em></p>
-
-Prolonged torrential rain caused 70,000 tents to flood in early November.
+In addition, she says it's vital to understand the situation in Gaza ahead of winter. "We are extremely concerned with the winter around the corner, with flooding around the corner," she says. "So, in addition to people having difficulties accessing the healthcare, we are also concerned about outbreaks such as diarrhea, acute malnutrition or other conditions."
 
 Tamaki works on the database with about 20 others across Japan. They meet online twice a week to share information to ensure the work goes as smoothly as possible. All have experience of providing aid in disaster-affected areas.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000186660_L.jpg?w=1200&ssl=1&quality=75" alt="Image 5: Members of the project include doctors, nurses, professors and engineers."></div><p align="center"><em>Image 5: Members of the project include doctors, nurses, professors and engineers.</em></p>
-
-Members of the project include doctors, nurses, professors and engineers.
-
 Tamaki also belongs to a team that provides critical medical care during major disasters in Japan. He has worked overseas too and knows what is required in a crisis.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000186706_L.jpg?w=1200&ssl=1&quality=75" alt="Image 6: Tamaki in Sri Lanka in 2025 with a Japan Disaster Relief team"></div><p align="center"><em>Image 6: Tamaki in Sri Lanka in 2025 with a Japan Disaster Relief team</em></p>
-
-Tamaki in Sri Lanka in 2025 with a Japan Disaster Relief team
 
 "The medical teams collecting this data face considerable risks. In some cases, their own lives may be in danger," he says. "The least we can do is make sure their work is processed accurately, so organizations like the WHO can make informed decisions. I just hope we can provide at least some support."
 
-Heba Al Najjar, Emergency Medical Team coordinator with the WHO in Palestine, has high praise for the work being done in Japan.
+Heba Al Najjar, Emergency Medical Team coordinator with the WHO in Palestine, has high praise for the work being done in Japan. "They are providing this core component of our support on the ground," she says. "They share a clean vision of information with us where we can do our analysis and our discussions with them, transform it to knowledge and transform it to a decision-making process."
 
-"They are providing this core component of our support on the ground," she says. "They share a clean vision of information with us where we can do our analysis and our discussions with them, transform it to knowledge and transform it to a decision-making process."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000186749_L.jpg?w=1200&ssl=1&quality=75" alt="Image 7: Heba Al Najjar allocates supplies to medical teams."></div><p align="center"><em>Image 7: Heba Al Najjar allocates supplies to medical teams.</em></p>
-
-Heba Al Najjar allocates supplies to medical teams.
-
-Heba added that while international support remains essential and greatly valued, it should also contribute to strengthening local capacity and creating a more resilient healthcare system.
-
-"Our main message that rebuilding Gaza goes beyond only structure to the people of Gaza, who are the future of this place," she says. "The current international support is very important and we appreciate it. But also it should be contributing more toward having local capacity in place and building capacity that would protect the healthcare system in the future. We hope in the future we will be able to protect lives, not only save them."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=1200&ssl=1&quality=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
-
-Broadcast on October 28
+Heba added that while international support remains essential and greatly valued, it should also contribute to strengthening local capacity and creating a more resilient healthcare system. "Our main message that rebuilding Gaza goes beyond only structure to the people of Gaza, who are the future of this place," she says. "The current international support is very important and we appreciate it. But also it should be contributing more toward having local capacity in place and building capacity that would protect the healthcare system in the future. We hope in the future we will be able to protect lives, not only save them."
 
 Omuro Natsumi NHK World Correspondent
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
 ### All eyes on Xi-Trump talks at APEC summit
 
-*2026-11-17 17:28*
+*2026-11-17 17:28｜NHK (Japan Broadcasting Corporation)*
 
 The world's eyes are laser focused on southeastern China for a meeting between President Xi Jinping and his US counterpart Donald Trump. The talks take place on the sidelines of the Asia-Pacific Economic Cooperation leaders' summit in Shenzhen, and they come at a crucial time for bilateral ties.
 
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000183368_L.jpg?w=1200&ssl=1&quality=75"></div>
+
 Xi and Trump will meet on Thursday. Doi Kenichi, a senior research fellow at the Institute of Geoeconomics in Tokyo, says trade and economic friction will be high on the agenda.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000182383_L.jpg?w=1200&ssl=1&quality=75" alt="Image 1: Institute of Geoeconomics Senior Research Fellow Doi Kenichi speaks to NHK World."></div><p align="center"><em>Image 1: Institute of Geoeconomics Senior Research Fellow Doi Kenichi speaks to NHK World.</em></p>
-
-Institute of Geoeconomics Senior Research Fellow Doi Kenichi speaks to NHK World.
 
 "The two leaders agreed to extend a trade truce at their previous summit in Washington in September," he says. "But it was shorter than expected. China had hoped for a longer arrangement that would provide greater stability for its economy, and help manage relations with the United States."
 
-At the same time, the United States appears to believe previous agreements have not produced sufficient results.
+At the same time, the United States appears to believe previous agreements have not produced sufficient results. Doi says Washington remains dissatisfied with progress on issues such as China's imports of US agricultural products and exports of rare earth materials. "The relatively short extension to the truce was likely intended to maintain pressure on Beijing and keep negotiations moving," he says.
 
-Doi says Washington remains dissatisfied with progress on issues such as China's imports of US agricultural products and exports of rare earth materials.
+Xi and Trump have cultivated a strong personal relationship in recent years, but Doi says the results of the US midterm elections earlier this month could be a worry for Beijing. "The Republican losses could embolden those in Washington who seek a tougher approach toward China." Doi says both sides have recently described their ties as constructive and strategically stable, and Beijing would worry about that being undermined by any hardliners in the United States. "One of China's goals at the summit will be to prevent any such momentum from gaining further ground."
 
-"The relatively short extension to the truce was likely intended to maintain pressure on Beijing and keep negotiations moving," he says.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000183457_L.jpg?w=1200&ssl=1&quality=75" alt="Image 2: US President Donald Trump brandishes a list of reciprocal tariffs in April 2025."></div><p align="center"><em>Image 2: US President Donald Trump brandishes a list of reciprocal tariffs in April 2025.</em></p>
-
-US President Donald Trump brandishes a list of reciprocal tariffs in April 2025.
-
-Xi and Trump have cultivated a strong personal relationship in recent years, but Doi says the results of the US midterm elections earlier this month could be a worry for Beijing.
-
-"The Republican losses could embolden those in Washington who seek a tougher approach toward China."
-
-Doi says both sides have recently described their ties as constructive and strategically stable, and Beijing would worry about that being undermined by any hardliners in the United States.
-
-"One of China's goals at the summit will be to prevent any such momentum from gaining further ground."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000182381_L.jpg?w=1200&ssl=1&quality=75" alt="Image 3: Chinese President Xi Jinping and US President Donald Trump met in September in Washington."></div><p align="center"><em>Image 3: Chinese President Xi Jinping and US President Donald Trump met in September in Washington.</em></p>
-
-Chinese President Xi Jinping and US President Donald Trump met in September in Washington.
-
-Doi says China appears more focused on preserving stability than pursuing new diplomatic gains at this stage.
-
-He also expects Xi to reiterate that Taiwan remains a core interest for Beijing, and a "red line that should not be crossed."
+Doi says China appears more focused on preserving stability than pursuing new diplomatic gains at this stage. He also expects Xi to reiterate that Taiwan remains a core interest for Beijing, and a "red line that should not be crossed."
 
 "After the midterms, leaders in China are increasingly concerned that stronger support for Taiwan in Washington could lead to changes in US policy," he says. "That includes potential weapons sales."
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000183428_L.jpg?w=1200&ssl=1&quality=75" alt="Image 4: US arms sales to Taiwan are a concern for China."></div><p align="center"><em>Image 4: US arms sales to Taiwan are a concern for China.</em></p>
-
-US arms sales to Taiwan are a concern for China.
-
-The issue has arguably taken on extra importance ahead of local elections in Taiwan on November 28.
-
-"A strong showing by members of the ruling Democratic Progressive Party could enhance their prospects in future presidential elections and extend their grip on power," says Doi.
-
-And if Beijing ever grew more anxious, he suggests Taiwan could face more heat.
-
-"China could put more pressure on Taiwan, including gray-zone activities aimed at undermining the current balance in the Taiwan Strait."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=1200&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+The issue has arguably taken on extra importance ahead of local elections in Taiwan on November 28. "A strong showing by members of the ruling Democratic Progressive Party could enhance their prospects in future presidential elections and extend their grip on power," says Doi. And if Beijing ever grew more anxious, he suggests Taiwan could face more heat. "China could put more pressure on Taiwan, including gray-zone activities aimed at undermining the current balance in the Taiwan Strait."
 
 Nishiumi Naoko NHK World Interviewer
 
 Sekiya Satoshi NHK World Correspondent
 
 Fujie Risa NHK World Correspondent
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster

@@ -528,8 +528,6 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
-
 
 ---
 ### 哈通社12月19日简报：哈萨克斯坦历史上的今天
@@ -724,8 +722,6 @@ Photo source: gov.kz
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
-
 
 ---
 ### 迪玛希意大利歌迷举办慈善音乐会 支持自闭症儿童
@@ -794,7 +790,7 @@ Photo credit: dimashnews.com
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---

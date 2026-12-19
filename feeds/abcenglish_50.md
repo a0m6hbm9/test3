@@ -1,3 +1,23 @@
+### Joe Root surpasses Ricky Ponting with another Test century in South Africa
+
+*2026-12-19 20:54*
+
+With his 42nd Test century, England captain Joe Root moves one ahead of Australian great Ricky Ponting for third on the all-time list.
+
+標籤：Cricket、Sport
+
+
+---
+### Diver leaves wine bottles to age offshore in DIY project
+
+*2026-12-19 20:42｜Declan Bowring*
+
+A Sydney diver goes to unusual lengths under the sea in a bid to improve his favourite drop.
+
+標籤：Human Interest、Outdoor Recreational Activities
+
+
+---
 ### Prosecco recalled after it was wrongly labelled alcohol-free
 
 *2026-12-19 20:16*
@@ -18,7 +38,7 @@ A "terrible injustice" in the 19th century is finally exposed in a cemetery in c
 
 
 ---
-### Antisemitic terror attack fears persist after royal commission findings
+### Antisemitism royal commission 'vindicates' fears over online hate
 
 *2026-12-19 19:33｜Phoebe Pin and Gavin Coote*
 
@@ -88,16 +108,6 @@ Matthew Dellavedova may not be the most famous athlete with his name, but when i
 
 
 ---
-### Couple raised millions in funding for their cosy solarpunk game
-
-*2026-12-19 18:30｜Francisco Dominguez*
-
-New Australian game Loftia was built on naive ambitions and a vibrant social media community.
-
-標籤：Entertainment、Video Games
-
-
----
 ### Staying true to 'what you need' key when spending Christmas alone, experts say
 
 *2026-12-19 18:30｜Jordan Bissell*
@@ -118,13 +128,13 @@ Did you miss me? Kidding, I don't care either way. Time to put your trivia knowl
 
 
 ---
-### Lab-grown duck could appear on menus but consumer appetite is uncertain
+### Husband and wife quit their jobs to build the game they wanted to play
 
-*2026-12-19 18:00｜Mary Tran*
+*2026-12-19 18:30｜Francisco Dominguez*
 
-Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.
+New Australian game Loftia was built on naive ambitions and a vibrant social media community.
 
-標籤：Science and Technology、Food and Beverage Processing Industry、Animals、Livestock Farming
+標籤：Entertainment、Video Games
 
 
 ---
@@ -155,6 +165,16 @@ While social isolation is on the rise, neighbours in this apartment complex have
 As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.
 
 標籤：Cyber Security、Disaster Preparedness、Supermarkets、Cyber Crime、Fires、Climate Change
+
+
+---
+### Lab-grown meat finds promise and problems with scaling in Asia
+
+*2026-12-19 18:00｜Mary Tran*
+
+Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.
+
+標籤：Science and Technology、Food and Beverage Processing Industry、Animals、Livestock Farming
 
 
 ---
@@ -225,23 +245,3 @@ Test centuries are expected of Travis Head in Adelaide, and yet again the hometo
 The federal government and European Space Agency were unable to agree on costs, with the proposal understood to carry a $100 million price tag.
 
 標籤：Space Exploration、Aerospace Industry、Space、Federal Government、Industry
-
-
----
-### Police extradite alleged Top End gun trafficker
-
-*2026-12-19 06:37｜Courtney Barrett Peters*
-
-The 43-year-old man arrived on a flight from Perth to Darwin on Saturday afternoon, where he was frogmarched off the plane.
-
-標籤：Police
-
-
----
-### Police issue Christmas road safety message after fatal crashes
-
-*2026-12-19 06:10*
-
-Authorities are urging drivers to take care on the state's roads during the festive season after two fatalities on Friday.
-
-標籤：Road Accidents and Incidents

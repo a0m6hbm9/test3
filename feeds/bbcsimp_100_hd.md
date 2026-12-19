@@ -22,7 +22,7 @@
 
 傳奇東方週六（12月19日）發聲明表示，對電影的服裝設計師受訪時的個人表述可能引發誤解感到遺憾，而該表述「並不代表片方立場⋯⋯影片本身不涉及任何與現實政治相關的議題」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff07c%2Flive%2F83e4a600-fae9-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="清晨時分，紐約布魯克林萬壽殯儀館外，一位女士舉起手機拍下遇害華人梁傑財遺照（18/12/2026）"></div><p align="center"><em>清晨時分，紐約布魯克林萬壽殯儀館外，一位女士舉起手機拍下遇害華人梁傑財遺照（18/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 聲明指：「我們始終尊重中國的法律法規、文化傳統與觀眾情感，高度重視中國市場」。
 

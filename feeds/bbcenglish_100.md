@@ -6,11 +6,11 @@ Concern has been growing across Europe over Russian moves against countries back
 
 
 ---
-### Cambridge chancellor denies misconduct towards students after university investigation
+### First Lady Melania Trump calls Republican's Epstein allegations 'lies'
 
-*2026-12-19 14:49*
+*2026-12-19 20:38*
 
-The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
+Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.
 
 
 ---
@@ -30,19 +30,19 @@ Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening
 
 
 ---
-### Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years
-
-*2026-12-19 13:17*
-
-The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
-
-
----
 ### Your ultimate guide to 2026's best albums and songs - plus the stories behind them
 
 *2026-12-19*
 
 From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.
+
+
+---
+### Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years
+
+*2026-12-19 13:17*
+
+The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
 
 
 ---
@@ -91,6 +91,14 @@ Cinemas in several Chinese cities have also pulled advance screenings.
 *2026-12-19 15:59*
 
 Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.
+
+
+---
+### Cambridge chancellor denies misconduct towards students after university investigation
+
+*2026-12-19 14:49*
+
+The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
 
 
 ---

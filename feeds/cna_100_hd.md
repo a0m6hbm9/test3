@@ -356,6 +356,44 @@
 
 
 ---
+### 古巴總統：不願與美交戰　侵略者將面臨人間煉獄
+
+*2026-12-20 04:33｜徐崇哲*
+
+（中央社哈瓦那19日綜合外電報導）古巴總統狄亞士－卡奈（Miguel Diaz-Canel）今天表示，他不希望與美國發生任何軍事衝突，但警告，任何人若攻擊古巴，都將面臨「人間煉獄」。
+
+法新社報導，狄亞士－卡奈在古巴國會會期最後一天向議員發表上述談話。就在前一天，美國總統川普（Donald Trump）預測，古巴未來兩年將發生「非常重大且正面的事」。
+
+川普昨天在佛羅里達州接受記者詢問，提及推翻古巴領導階層的可能性時說：「也可能更快發生。」
+
+狄亞士－卡奈強調，「古巴不希望與美國對抗」，而且仍「真誠願意透過嚴肅且負責任的對話，尋求化解雙方部分歧見的辦法」。
+
+不過，他強調，古巴已加強準備，因應美國可能發動的攻擊，並已做好「戰場」整備，要讓這裡「成為任何侵略者的人間煉獄」。
+
+美國有線電視新聞網（CNN）先前報導，根據消息人士說法，美國戰爭部長赫格塞斯（Pete Hegseth）的幕僚長布里亞（Ricky Buria）本週主持一場會議，討論對古巴採取軍事行動相關事宜，與會者包括美軍南方司令部（US Southern Command）司令杜諾文（Frank Donovan）和美國聯合特種作戰司令部（Joint Special Operations Command）司令布拉加（Jonathan Braga）。
+
+美國於今年初推翻委內瑞拉總統馬杜洛（Nicolas Maduro）後，加強對古巴施壓。馬杜洛是古巴的重要盟友。（編譯： 徐崇哲 ）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：狄亞士-卡奈、馬杜洛、委內瑞拉、古巴、美國有線電視新聞網、川普
+
+
+---
 ### 紐時稱AI擬接手部分航管工作　美FAA駁斥
 
 *2026-12-20 03:57｜徐崇哲*
@@ -583,38 +621,6 @@ SMART於11月10日在全美部署，是一套向航管員提供改道建議的AI
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：聯合國、中國外交部、王毅、上海、人工智慧、AI
-
-
----
-### 俄羅斯南部軍醫院火警　造成7名軍人喪命
-
-*2026-12-19 21:39｜陳彥鈞*
-
-（中央社莫斯科19日綜合外電報導）俄羅斯軍方發言人今天告訴官方媒體，俄國南部城市伏爾加格勒（Volgograd）一所軍方醫院發生火災，導致7位軍人死亡。
-
-俄羅斯塔斯社（TASS）報導，俄國南部軍區透過聲明表示，一間供結核病患者使用的木造隔離病房於夜間發生火災，原因是「電線短路」。
-
-聲明還指出，當時有7名在隔離病房內的軍人因此喪生。
-
-伏爾加格勒是俄羅斯南部的主要城市，距離烏克蘭東部前線大約450公里。（編譯：）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：俄羅斯塔斯社、俄羅斯、火災
 
 
 ---
@@ -956,6 +962,38 @@ SMART於11月10日在全美部署，是一套向航管員提供改道建議的AI
 
 
 ---
+### 俄羅斯南部軍醫院火警　造成7名軍人喪命
+
+*2026-12-19 21:39｜陳彥鈞*
+
+（中央社莫斯科19日綜合外電報導）俄羅斯軍方發言人今天告訴官方媒體，俄國南部城市伏爾加格勒（Volgograd）一所軍方醫院發生火災，導致7位軍人死亡。
+
+俄羅斯塔斯社（TASS）報導，俄國南部軍區透過聲明表示，一間供結核病患者使用的木造隔離病房於夜間發生火災，原因是「電線短路」。
+
+聲明還指出，當時有7名在隔離病房內的軍人因此喪生。
+
+伏爾加格勒是俄羅斯南部的主要城市，距離烏克蘭東部前線大約450公里。（編譯：）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：俄羅斯塔斯社、俄羅斯、火災
+
+
+---
 ### 聯合國難民署：今年逾9萬名蘇丹難民逃往查德
 
 *2026-12-19 21:36｜高照芬*
@@ -1065,42 +1103,6 @@ SMART於11月10日在全美部署，是一套向航管員提供改道建議的AI
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：柏林
-
-
----
-### 塞爾維亞大爆炸增至16死　調查未排除人為破壞可能
-
-*2026-12-19 19:52｜高照芬*
-
-塞爾維亞大爆炸增至16死 調查未排除人為破壞可能
-
-（中央社貝爾格勒19日綜合外電報導）塞爾維亞一座炸藥工廠12日發生原因不明的連環爆炸，死亡數已經增加到16人。緊急救援當局昨天表示，消防人員撲滅了殘餘火勢，以利展開調查作業。
-
-路透社報導，這座國營炸藥工廠位於塞爾維亞首都貝爾格勒西南方20公里的巴瑞克（Baric），廠區被12次連環爆炸徹底摧毀。
-
-這座工廠設立於1938年，生產軍用和民用等級的炸藥，供應塞爾維亞國防工業及國際市場。
-
-塞爾維亞緊急應變部門指出，這場災難造成16人喪生、超過1700人受傷，另有48人從瓦礫堆中獲救，總計1000名救難人員參與救援。
-
-塞爾維亞相關當局將調查釐清爆炸原因，且尚未排除人為破壞的可能。（譯者：/核稿：陳彥鈞）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：巴瑞克
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T20:16:17+00:00</updated>
+  <updated>2026-12-19T20:54:14+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942</id>
+    <title>Joe Root surpasses Ricky Ponting with another Test century in South Africa</title>
+    <updated>2026-12-19T20:54:14+00:00</updated>
+    <content type="html"><![CDATA[<p>With his 42nd Test century, England captain Joe Root moves one ahead of Australian great Ricky Ponting for third on the all-time list.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942"/>
+    <summary>With his 42nd Test century, England captain Joe Root moves one ahead of Australian great Ricky Ponting for third on the all-time list.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-19T20:54:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/sydney-diver-leaves-wine-offshore-for-16-months/107510374</id>
+    <title>Diver leaves wine bottles to age offshore in DIY project</title>
+    <updated>2026-12-19T20:42:04+00:00</updated>
+    <author>
+      <name>Declan Bowring</name>
+    </author>
+    <content type="html"><![CDATA[<p>A Sydney diver goes to unusual lengths under the sea in a bid to improve his favourite drop.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/sydney-diver-leaves-wine-offshore-for-16-months/107510374"/>
+    <summary>A Sydney diver goes to unusual lengths under the sea in a bid to improve his favourite drop.</summary>
+    <category term="Human Interest"/>
+    <category term="Outdoor Recreational Activities"/>
+    <published>2026-12-19T20:42:04+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/brown-brothers-recall-prosecco-wrongly-labelled-alcohol-free/107520930</id>
     <title>Prosecco recalled after it was wrongly labelled alcohol-free</title>
@@ -40,7 +67,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/antisemitic-attack-fears-despite-royal-commission-report/107519820</id>
-    <title>Antisemitic terror attack fears persist after royal commission findings</title>
+    <title>Antisemitism royal commission 'vindicates' fears over online hate</title>
     <updated>2026-12-19T19:33:35+00:00</updated>
     <author>
       <name>Phoebe Pin and Gavin Coote</name>
@@ -136,21 +163,6 @@
     <published>2026-12-19T18:43:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354</id>
-    <title>Couple raised millions in funding for their cosy solarpunk game</title>
-    <updated>2026-12-19T18:30:00+00:00</updated>
-    <author>
-      <name>Francisco Dominguez</name>
-    </author>
-    <content type="html"><![CDATA[<p>New Australian game Loftia was built on naive ambitions and a vibrant social media community.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354"/>
-    <summary>New Australian game Loftia was built on naive ambitions and a vibrant social media community.</summary>
-    <category term="Entertainment"/>
-    <category term="Video Games"/>
-    <published>2026-12-19T18:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-20/qld-how-to-spend-christmas-alone/107506756</id>
     <title>Staying true to 'what you need' key when spending Christmas alone, experts say</title>
     <updated>2026-12-19T18:30:00+00:00</updated>
@@ -178,21 +190,19 @@
     <published>2026-12-19T18:30:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304</id>
-    <title>Lab-grown duck could appear on menus but consumer appetite is uncertain</title>
-    <updated>2026-12-19T18:00:00+00:00</updated>
+    <id>https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354</id>
+    <title>Husband and wife quit their jobs to build the game they wanted to play</title>
+    <updated>2026-12-19T18:30:00+00:00</updated>
     <author>
-      <name>Mary Tran</name>
+      <name>Francisco Dominguez</name>
     </author>
-    <content type="html"><![CDATA[<p>Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.
+    <content type="html"><![CDATA[<p>New Australian game Loftia was built on naive ambitions and a vibrant social media community.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304"/>
-    <summary>Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.</summary>
-    <category term="Science and Technology"/>
-    <category term="Food and Beverage Processing Industry"/>
-    <category term="Animals"/>
-    <category term="Livestock Farming"/>
-    <published>2026-12-19T18:00:00+00:00</published>
+    <link href="https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354"/>
+    <summary>New Australian game Loftia was built on naive ambitions and a vibrant social media community.</summary>
+    <category term="Entertainment"/>
+    <category term="Video Games"/>
+    <published>2026-12-19T18:30:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892</id>
@@ -242,6 +252,23 @@
     <category term="Cyber Crime"/>
     <category term="Fires"/>
     <category term="Climate Change"/>
+    <published>2026-12-19T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304</id>
+    <title>Lab-grown meat finds promise and problems with scaling in Asia</title>
+    <updated>2026-12-19T18:00:00+00:00</updated>
+    <author>
+      <name>Mary Tran</name>
+    </author>
+    <content type="html"><![CDATA[<p>Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304"/>
+    <summary>Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.</summary>
+    <category term="Science and Technology"/>
+    <category term="Food and Beverage Processing Industry"/>
+    <category term="Animals"/>
+    <category term="Livestock Farming"/>
     <published>2026-12-19T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -343,30 +370,5 @@
     <category term="Federal Government"/>
     <category term="Industry"/>
     <published>2026-12-19T07:25:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/police-extradite-43-year-old-man-perth-darwin-firearms-offences/107519978</id>
-    <title>Police extradite alleged Top End gun trafficker</title>
-    <updated>2026-12-19T06:37:52+00:00</updated>
-    <author>
-      <name>Courtney Barrett Peters</name>
-    </author>
-    <content type="html"><![CDATA[<p>The 43-year-old man arrived on a flight from Perth to Darwin on Saturday afternoon, where he was frogmarched off the plane.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/police-extradite-43-year-old-man-perth-darwin-firearms-offences/107519978"/>
-    <summary>The 43-year-old man arrived on a flight from Perth to Darwin on Saturday afternoon, where he was frogmarched off the plane.</summary>
-    <category term="Police"/>
-    <published>2026-12-19T06:37:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/road-safety-message-for-festive-season-two-deaths-in-sa-roads/107519970</id>
-    <title>Police issue Christmas road safety message after fatal crashes</title>
-    <updated>2026-12-19T06:10:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Authorities are urging drivers to take care on the state's roads during the festive season after two fatalities on Friday.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/road-safety-message-for-festive-season-two-deaths-in-sa-roads/107519970"/>
-    <summary>Authorities are urging drivers to take care on the state's roads during the festive season after two fatalities on Friday.</summary>
-    <category term="Road Accidents and Incidents"/>
-    <published>2026-12-19T06:10:55+00:00</published>
   </entry>
 </feed>

@@ -1090,7 +1090,7 @@ by 美國之音
 
 *2025-03-12 16:04｜魏之*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260413015721im_%2Fhttps%3A%2Fgdb.voanews.com%2F093e0000-0a00-0242-9699-08da1332356a_w250_r1_s.jpg&q=75" alt="北京的中國商務部大樓。 (2019年1月9日）"></div><p align="center"><em>北京的中國商務部大樓。 (2019年1月9日）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260413015721im_%2Fhttps%3A%2Fgdb.voanews.com%2F093e0000-0a00-0242-9699-08da1332356a_w250_r1_s.jpg&q=75" alt="北京的中國商務部大樓。 (2019年1月9日）"></div><p align="center"><em>北京的中國商務部大樓。 (2019年1月9日）</em></p>
 
 在美國總統唐納德·特朗普(Donald Trump)3月4日宣布對中國商品徵收10%的額外關稅當天，中國宣布禁止進口美國的醫療設備製造商因美納(Illumina)的基因測序儀。此前，它已被北京列入“不可靠實體”清單。美國相關專家認為，除了報復美國對中國實施的關稅外，中國此舉是為了保護中國生技公司，以加速該產業的成長。
 
@@ -1186,13 +1186,13 @@ by 美國之音
 
 *2025-03-12 10:21｜美國之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260509162948im_%2Fhttps%3A%2Fgdb.voanews.com%2Fd4540171-dd20-4f9b-0661-08dd5c8b1668_tv_w250_r1.jpg&q=75" alt="路透社：台積電向英偉達、超微和博通提議合資運營英特爾的代工部門"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260509162948im_/https:/gdb.voanews.com/d4540171-dd20-4f9b-0661-08dd5c8b1668_tv_w250_r1.jpg?w=1200&quality=75" alt="路透社：台積電向英偉達、超微和博通提議合資運營英特爾的代工部門"></div>
 
 路透社：台積電向英偉達、超微和博通提議合資運營英特爾的代工部門
 
 路透社星期三(3月12日)報導，台灣芯片公司台積電(TSMC)已向美國芯片設計公司英偉達(Nvidia)、超微(AMD)、博通(Broadcom)和高通(Qualcomm)提議，入股一家合資企業，該企業將運營英特爾的晶圓代工部門。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260509162948im_%2Fhttps%3A%2Fgdb.voanews.com%2F3268bee5-f177-431b-8b28-45b1f92c6c57_w250_r1.jpg&q=75" alt="路透社：台積電向英偉達、超微和博通提議合資營運英特爾的代工部門"></div><p align="center"><em>路透社：台積電向英偉達、超微和博通提議合資營運英特爾的代工部門</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260509162948im_%2Fhttps%3A%2Fgdb.voanews.com%2F3268bee5-f177-431b-8b28-45b1f92c6c57_w250_r1.jpg&q=75" alt="路透社：台積電向英偉達、超微和博通提議合資營運英特爾的代工部門"></div><p align="center"><em>路透社：台積電向英偉達、超微和博通提議合資營運英特爾的代工部門</em></p>
 
 據報導，消息人士表示，根據該提議，台積電將負責英特爾晶圓代工部門的運營，但其持股比例不會超過50%。然而，這些談判尚處於早期階段。 消息人士說，美國政府先前曾要求全球芯片代工龍頭台積電協助美國工業公司英特爾扭轉困境。 消息人士指出，由於華盛頓不希望英特爾公司或其代工部門完全由外國持股所有，任何最終協議都需要獲得特朗普政府的同意。受囿於談判並未公開，消息人士不願透露姓名。 英特爾、台積電、英偉達、超微和高通均拒絕置評。白宮和博通尚未回應路透社置評請求。 英特爾近年來業績欠佳，其股價去年已損失超過一半的價值。 英特爾的財務報告顯示2024年淨虧損188億美元，為1986年以來首見，主要由於其資產大規模減損。公司申報文件顯示，截至去年12月31日，英特爾晶圓代工部門的地產及廠房設備帳面價值為1,080億美元。 據指出，美國總統特朗普(Donald Trump)在推動美國先進製造業的發展之際，極希望能重振英特爾的命運。 消息人士表示，台積電在3月3日與特朗普一起宣佈未來美國投資千億美元與建造五座新晶圓廠之前，就已向潛在投資者推薦了該合資企業的計劃。 據指出，此後有關英特爾晶圓代工部門合資企業的談判持續進行，台積電希望找到不只一家晶片設計公司作為合作夥伴。 儘管多家公司表示有意收購英特爾的部份業務，但報道引述兩位消息人士表示，英特爾已拒絕將其芯片設計與代工部門分開出售的討論。 消息人士表示，高通早先已退出收購英特爾全部或部份股權的談判。 據指出，英特爾董事會成員曾支持一項交易，並與台積電進行了談判，但一些英特爾高層對此堅決反對。 英特爾的晶圓代工部門是前行政總裁帕特·基辛格(Pat Gelsinger)拯救公司努力的關鍵部分。去年12月，英特爾董事會迫使基辛格離職，任命兩位臨時聯席首席執行官，擱置即將推出的人工智能(AI)芯片。 台積電和英特爾這兩家歷史競爭對手之間的任何交易都將面臨重大挑戰，不僅成本高昂，也耗時費力。報告引述這兩家公司的消息人士透露，台積電和英特爾目前在其工廠中使用的製程、化學品和芯片製造工具的體制截然不同。 英特爾先前曾與台灣聯華電子(UMC)和以色列高塔半導體(Tower Semiconductor)建立製造合作關係，可能為台積電和英特爾合作提供先例。然而，在不洩漏製造的商業機密情況下，這種合作關係將如何運作？目前尚不清楚。 報導引述一位消息人士表示，台積電希望合資企業的潛在投資者也能成為英特爾先進製造領域的客戶。 據路透社上週報導，消息人士表示，英偉達和博通正與英特爾合作進行製造測試，採用英特爾最先進的生產技術18A。超微也在評估英特爾的18A過程是否符合其需求。 據指出，18A一直是英特爾與台積電談判的爭論焦點；在2月的談判中，英特爾高層曾向台積電錶示，其先進的18A製造技術優於台積電的2奈米製程製程。 (本文依據了路透社的報導。)
 
@@ -1514,7 +1514,7 @@ by 美國之音
 
 ?????????????????????????????????????????????????????????????
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260719101533im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa7a06ffc-4727-4fb2-8677-652ce78a6912_w250_r1_s.jpg&q=75" alt="??????2024???????????(????????)"></div><p align="center"><em>??????2024???????????(????????)</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260719101533im_/https:/gdb.voanews.com/a7a06ffc-4727-4fb2-8677-652ce78a6912_w250_r1_s.jpg?w=1200&quality=75" alt="??????2024???????????(????????)"></div><p align="center"><em>??????2024???????????(????????)</em></p>
 
 俄羅斯與中國2024年舉行聯合軍演的地點。(美國之音資料圖片)
 
@@ -1530,7 +1530,7 @@ by 美國之音
 
 *2025-03-14 10:21｜鍾辰芳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260516210251im_%2Fhttps%3A%2Fgdb.voanews.com%2Fb6bc9ee5-2b08-4385-0882-08dd5c8b1668_w250_r1_s.jpg&q=75" alt="駐美國台北經濟文化代表處。 (2018年3月4日，美國之音鍾辰芳拍攝)"></div><p align="center"><em>駐美國台北經濟文化代表處。 (2018年3月4日，美國之音鍾辰芳拍攝)</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260516210251im_/https:/gdb.voanews.com/b6bc9ee5-2b08-4385-0882-08dd5c8b1668_w250_r1_s.jpg?w=1200&quality=75" alt="駐美國台北經濟文化代表處。 (2018年3月4日，美國之音鍾辰芳拍攝)"></div><p align="center"><em>駐美國台北經濟文化代表處。 (2018年3月4日，美國之音鍾辰芳拍攝)</em></p>
 
 一項旨在確認美國對台灣民主治理和國際參與承諾的國會立法本週由兩位美國聯邦參議員共同提出。該法案要求美國國務卿與“實際上是台灣駐美國大使館”的台灣駐美代表處協商，將其正式名稱“駐美國台北經濟文化代表處”更改為“台灣代表處”。
 
@@ -1576,7 +1576,7 @@ by 美國之音
 
 *2025-03-14 09:54｜美國之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251210005439im_/https:/gdb.voanews.com/6914beaa-7531-4d80-af24-818445725097_cx0_cy5_cw84_w250_r1_s.png?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251210005439im_%2Fhttps%3A%2Fgdb.voanews.com%2F6914beaa-7531-4d80-af24-818445725097_cx0_cy5_cw84_w250_r1_s.png&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251210005439im_/https:/gdb.voanews.com/6914beaa-7531-4d80-af24-818445725097_w250_r1.png?w=1200&quality=75" alt="特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談"></div><p align="center"><em>特朗普實施“極限施壓”後中國與俄羅斯、伊朗進行三方會談</em></p>
 

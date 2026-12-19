@@ -908,6 +908,24 @@ Thứ năm, 10/12/2026, 10:43
 
 
 ---
+### 美国众议院通过法案，禁止进口中国汽车直至2042年
+
+*2026-12-10 09:17*
+
+Thứ năm, 10/12/2026, 16:17
+
+[VOVWORLD] - 美国众议院通过法案，禁止进口中国汽车直至2042年
+
+12月9日，美国众议院一致通过法案，禁止中国制造的汽车进入美国市场，禁令至少持续至2042年。该法案通过口头表决获得批准，被视为数十年来涉及美国汽车工业最重要的立法之一。美国议员警告称，中国汽车制造商可能会占据美国市场相当大的份额，从而对美国本土企业施加巨大的竞争压力，甚至可能导致部分美国汽车制造工厂被迫关闭。 这项名为《2026年联网汽车安全法案》的立法由美国议员推动，力争2027年1月1日，即新一届国会任期开始之前生效。根据该法案，无论联网车辆在何处制造，只要其所属公司中中国实体持股比例超过20%，美国就将禁止其在国内销售。
+
+标签:VOV / VOVWORLD / 美国 / 众议院 / 通过 / 法案 / 禁止 / 进口 / 中国 / 汽车 / 直至 / 2042年
+
+在线收听 VOV5
+
+1. 陈青敏在岘港市国家级特别遗迹区奠海城上香 2. 苏林参观纪念画家苏玉云的专题陈列空间 3. 越共十四届中央委员会候补委员知识更新培训班开班 4. 2026/12/19 5. 庆和省保护海洋动物免受近海捕鱼活动伤害 6. 岘港港投资4.87亿美元建设莲沼港 7. 广宁力争在2027年第一季度完成海域划拨工作 8. 推动中越关系走实 9. 弘扬抗战精神，释放一切资源，推动国家发展 10. 确保2027年APEC高级别会议周的绝对安全
+
+
+---
 ### 2026/12/16
 
 *2026-12-16 13:54*
@@ -956,7 +974,7 @@ Thứ năm, 10/12/2026, 10:54
 
 即使在厄尔尼诺现象达到顶峰之后，其对气温、降雨和海洋生态系统的影响仍将持续。世界气象组织敦促各国积极做好准备并采取措施保护民众。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/8.12_tsqt_fm_anh_1.jpg" alt="Image 32: 2026 年 11 月 19 日，巴西亚马逊州马瑙斯，亚马逊河流域长期干旱导致普拉克夸拉湖干涸，这是厄尔尼诺现象造成的后果 图自: REUTERS/Bruno Kelly"></div><p align="center"><em>Image 32: 2026 年 11 月 19 日，巴西亚马逊州马瑙斯，亚马逊河流域长期干旱导致普拉克夸拉湖干涸，这是厄尔尼诺现象造成的后果 图自: REUTERS/Bruno Kelly</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/8.12_tsqt_fm_anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 32: 2026 年 11 月 19 日，巴西亚马逊州马瑙斯，亚马逊河流域长期干旱导致普拉克夸拉湖干涸，这是厄尔尼诺现象造成的后果 图自: REUTERS/Bruno Kelly"></div><p align="center"><em>Image 32: 2026 年 11 月 19 日，巴西亚马逊州马瑙斯，亚马逊河流域长期干旱导致普拉克夸拉湖干涸，这是厄尔尼诺现象造成的后果 图自: REUTERS/Bruno Kelly</em></p>
 
 2026 年 11 月 19 日，巴西亚马逊州马瑙斯，亚马逊河流域长期干旱导致普拉克夸拉湖干涸，这是厄尔尼诺现象造成的后果 图自: REUTERS/Bruno Kelly
 
@@ -992,7 +1010,7 @@ Thứ năm, 10/12/2026, 10:54
 
 <div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_17.jpg" alt="Image 30: 中国甘肃地震：死亡人数升至61人"></div><p align="center"><em>Image 30: 中国甘肃地震：死亡人数升至61人</em></p>
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/14.12_am_12_0.jpg" alt="Image 31: 中国甘肃地震造成至少39人死亡"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/14.12_am_12_0.jpg?w=800&ssl=1&quality=75" alt="Image 31: 中国甘肃地震造成至少39人死亡"></div><p align="center"><em>Image 31: 中国甘肃地震造成至少39人死亡</em></p>
 
 在线收听 VOV5
 
@@ -1264,7 +1282,7 @@ Thứ năm, 17/12/2026, 15:16
 
 在线收听 VOV5
 
-1. 全国抗战日80周年纪念活动在河内举行 2. 陈青敏会见柬埔寨和韩国驻越南大使 3. 2026年越南广宁—中国广西的精彩艺术交流活动 4. 胡志明市加快大数据发展，迈向全球智慧城市50强 5. 谷歌、英伟达、高通人才加入越南全球AI专家网络 6. 1946年历史性冬季：通过实物看越南胆略 7. 全国抗战日80周年纪念仪式在河内隆重举行 8. 2026/12/18 9. 越南继续为联合国共同事业作出实质贡献 10. 2027年优先调动充足资源并有效分配资源
+1. 陈青敏在岘港市国家级特别遗迹区奠海城上香 2. 苏林参观纪念画家苏玉云的专题陈列空间 3. 越共十四届中央委员会候补委员知识更新培训班开班 4. 2026/12/19 5. 庆和省保护海洋动物免受近海捕鱼活动伤害 6. 岘港港投资4.87亿美元建设莲沼港 7. 广宁力争在2027年第一季度完成海域划拨工作 8. 推动中越关系走实 9. 弘扬抗战精神，释放一切资源，推动国家发展 10. 确保2027年APEC高级别会议周的绝对安全
 
 
 ---
@@ -1472,7 +1490,7 @@ VOV5、志芳
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75" alt="Image 33: 嘉莱省诸登亚火山进入金色花季"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=15" alt="Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/bang_lang_3.jpg?w=800&ssl=1&quality=40" alt="Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
 
 在线收听 VOV5
 
@@ -1747,27 +1765,3 @@ VOV Sonata - FM89不仅播出交响乐和古典作品，还为爵士和具有艺
 VOV Sonata - FM89旨在服务熟悉严肃音乐的听众和新公众。长期目标是使精英音乐价值更加贴近日常生活。
 
 标签:VOV / VOVWORLD / VOV Sonata / FM89 / 拓展 / 质量 / 音乐 / 欣赏 / 空间
-
-
----
-### 有一段青春化作了祖国
-
-*2026-10-21 03:05*
-
-星期三, 21/10/2026, 10:05
-
-VOV5、志芳
-
-[VOVWORLD] - 提起战争，人们便联想到残酷、血与火。但在战火之中，那些富有人情味的故事、那些承载着前线与后方情感的书信，也成为了历史的一部分。那是十八、十九、二十来岁的青年离开校园，搁置青春，奔赴战场的故事；是后方的姑娘们，以一封封信、一条条手帕、一句句约定寄托思念，而有些约定再无可能实现。
-
-标签:VOV / VOVWORLD / 青春 / 约定 / 恋人 / 入伍 / 战斗 / 抗战 / 解放 / 斗争 / 祖国 / 独立 / 自由 / 牺牲 / 烈士
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-07/27.07_chtrinh_dacbiet_11.jpg" alt="Image 30: 在渭川云雾中、岩石间寻找战友"></div><p align="center"><em>Image 30: 在渭川云雾中、岩石间寻找战友</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F15.10_psa_09.jpg&q=75" alt="Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式"></div><p align="center"><em>Image 31: 各地隆重举行烈士吊唁、追悼和遗骸安葬仪式</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-09/28.9-tsct_am-anh_3.jpg" alt="Image 32: 携手共创民族未来"></div><p align="center"><em>Image 32: 携手共创民族未来</em></p>
-
-在线收听 VOV5
-
-1. 2026/12/18 2. 越南继续为联合国共同事业作出实质贡献 3. 2027年优先调动充足资源并有效分配资源 4. 越南审查2026年《安全、有序和正常移民全球契约》落实情况 5. 河内举办系列活动纪念全国抗战80周年 6. 全国抗战80周年——越南民族捍卫独立、自由意志的象征 7. 沉洞——发出《全国抗战号召书》之地 8. 党和国家领导人在全国抗战日80周年之际缅怀胡志明主席 9. 越南承诺为构建国际贸易法律框架作出负责任贡献 10. 2026年：美中俄峰会与全球地缘政治格局

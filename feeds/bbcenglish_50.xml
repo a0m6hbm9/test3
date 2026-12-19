@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T20:35:02+00:00</updated>
+  <updated>2026-12-19T20:38:17+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,14 +21,14 @@
     <published>2026-12-19T17:22:40+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Cambridge chancellor denies misconduct towards students after university investigation</title>
-    <updated>2026-12-19T14:49:15+00:00</updated>
-    <content type="html"><![CDATA[<p>The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>First Lady Melania Trump calls Republican's Epstein allegations 'lies'</title>
+    <updated>2026-12-19T20:38:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.</summary>
-    <published>2026-12-19T14:49:15+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.</summary>
+    <published>2026-12-19T20:38:17+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss]]></id>
@@ -51,16 +51,6 @@
     <published>2026-12-19T17:16:57+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years</title>
-    <updated>2026-12-19T13:17:05+00:00</updated>
-    <content type="html"><![CDATA[<p>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.</summary>
-    <published>2026-12-19T13:17:05+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss]]></id>
     <title>Your ultimate guide to 2026's best albums and songs - plus the stories behind them</title>
     <updated>2026-12-19T00:00:00+00:00</updated>
@@ -69,6 +59,16 @@
     <link href="https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.</summary>
     <published>2026-12-19T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years</title>
+    <updated>2026-12-19T13:17:05+00:00</updated>
+    <content type="html"><![CDATA[<p>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.</summary>
+    <published>2026-12-19T13:17:05+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss]]></id>
@@ -129,6 +129,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.</summary>
     <published>2026-12-19T15:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Cambridge chancellor denies misconduct towards students after university investigation</title>
+    <updated>2026-12-19T14:49:15+00:00</updated>
+    <content type="html"><![CDATA[<p>The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.</summary>
+    <published>2026-12-19T14:49:15+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss]]></id>

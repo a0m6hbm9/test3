@@ -528,8 +528,6 @@ Photo credit: The Ministry of Labor and Social Protection of the Population
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
-
 
 ---
 ### 哈通社12月19日简报：哈萨克斯坦历史上的今天
@@ -724,8 +722,6 @@ Photo source: gov.kz
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
-
 
 ---
 ### 迪玛希意大利歌迷举办慈善音乐会 支持自闭症儿童
@@ -794,7 +790,7 @@ Photo credit: dimashnews.com
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2854,6 +2850,28 @@ Legacy multi-author rendering via news.Authors removed
 
 
 ---
+### 委内瑞拉发生3例汉坦病毒死亡病例
+
+*2026-07-22 14:44｜达娜 努尔巴克提*
+
+（哈萨克国际通讯社讯）委内瑞拉卫生部21日证实，该国东北部安索阿特吉州已有3人因感染汉坦病毒死亡，目前相关部门已就事件展开全面调查。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261010023527im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-22/fb54241b-abec-4337-b5b7-9b731eaaf5d8.webp?w=1200&quality=75" alt="委内瑞拉发生3例汉坦病毒死亡病例"></div><p align="center"><em>委内瑞拉发生3例汉坦病毒死亡病例</em></p>
+
+Фото: Anadolu
+
+据委内瑞拉卫生部发布的声明，3名死者均被确诊感染汉坦病毒，但官方未公布其身份及年龄等信息。卫生部门表示，正在对事件具体情况进行深入调查，并将在调查结束后公布结果。
+
+此外，委内瑞拉西部巴里纳斯州近日还有两名医务人员死亡。目前，两起死亡病例的具体原因仍在调查中。
+
+委内瑞拉卫生部强调，巴里纳斯州两名医务人员死亡事件与安索阿特吉州已确认的汉坦病毒感染病例没有关联，属于两起独立事件。目前，没有证据表明该病毒在委内瑞拉存在人际传播。
+
+卫生部门指出，汉坦病毒主要通过接触受感染啮齿动物的尿液、粪便或唾液传播，尤其多见于农村和农业地区。
+
+Legacy multi-author rendering via news.Authors removed
+
+
+---
 ### 伊朗称美军在巴林和科威特的军事设施被摧毁
 
 *2026-07-21 08:52*
@@ -2888,11 +2906,19 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 委内瑞拉地震死亡人数升至5208人
 
-*2026-07-20 15:21｜达娜 努尔巴克提*
+*2026-07-20 15:21*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260810141912im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-17/2a374dbc-db4f-412f-8fc8-20db9089dde8.webp?w=1200&quality=75"></div>
+中文
+
+* 分析
+
+15:21, 20 7月 2026
 
 （哈萨克国际通讯社讯）据塔斯社报道，委内瑞拉国民议会议长豪尔赫·罗德里格斯表示，该国强烈地震造成的死亡人数已升至5208人。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-17/74a55e62-7ca3-41a9-8b2a-de92def4aaad.webp?w=1200&ssl=1&quality=75" alt="Image 6: Venezuela earthquake death toll climbs to 5,069"></div><p align="center"><em>Image 6: Venezuela earthquake death toll climbs to 5,069</em></p>
+
+Photo credit: Anadolu Agency
 
 罗德里格斯在社交平台Telegram发布声明称，地震还造成16740人受伤，17907人无家可归。
 
@@ -2900,7 +2926,9 @@ Legacy multi-author rendering via news.Authors removed
 
 目前，政府已向128324个家庭提供援助，并将23820人安置在107处临时避难所。受灾地区已累计发放10964.97吨食品。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---

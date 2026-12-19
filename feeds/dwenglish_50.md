@@ -1,3 +1,13 @@
+### Christmas in Ukraine: Bombarded by Russia and hoping for a miracle
+
+*2026-12-19 20:47*
+
+In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.
+
+標籤：World
+
+
+---
 ### Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina
 
 *2026-12-19 18:57*
@@ -183,16 +193,6 @@ A US soldier was accused of using his knowledge of plans to capture Venezuelan P
 *2026-12-19 00:08*
 
 In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as "made in China."
-
-標籤：News
-
-
----
-### Luigi Mangione sentenced to 35 years for health care CEO's killing
-
-*2026-12-18 21:30*
-
-Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US health care system.
 
 標籤：News
 

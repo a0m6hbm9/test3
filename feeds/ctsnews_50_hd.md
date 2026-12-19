@@ -578,50 +578,6 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 
 ---
-### 中國經濟喪事喜辦！　喊擴內需卻爆多地欠薪欠款 - 國際
-
-*2026-12-19 21:35｜華視新聞網*
-
-中國經濟喪事喜辦！ 喊擴內需卻爆多地欠薪欠款
-
-中共中央經濟工作會議12/10日在北京落幕，會中定調2027年經濟重點工作，要擴大內需穩定就業、適度寬鬆的貨幣政策，但是看在專家眼裡，不過是「喪事喜辦」，沒辦法解決中國的經濟困頓。官方始終認為，低價傾銷賺到的貿易順差，再去補貼高科技產業是好事，但是中國外熱內冷的失衡經濟結構，只會愈來愈嚴重，根本無法真正改變百姓的生活。而隨著年關將至，中國多地工廠都出現了倒閉潮，大批工人追討薪水，爆發衝突。
-
-廠房內大批工人追討薪水，一度失控爆衝突，警方急忙維持秩序，浙江寧波的服裝廠，疑似因老闆跑路拖欠工資，廣東玩具廠也有相同情況，四川成都還有群工人，向飯店討施工費，專揭發中國社會問題的，李老師不是你老師帳號指出，多地接連爆發工人討薪。
-
-廣東服裝廠老闆說：「服裝廠很多同行，資不抵債的太多太多了，開不下去了倒閉了，環境不好。」
-
-浙江紡織廠老闆說：「一些服裝廠都已經開始跑路了，今年跑的比較早一點，據我所知，湖州織里有幾個已經跑路了。」
-
-浙江義烏工廠老闆說：「中美貿易戰這麼凶險，我們幾乎都活不下去了，中東又打仗發不了貨，大量的收納箱企業倒閉。」
-
-這顯示中國經濟和官方認知，存在極大落差，剛在北京結束的，中共中央經濟工作會議，指出2027年經濟工作主軸，擴大內需就業，推動經濟轉型，並實施更積極有效的財政政策，要加強民生保障促進共同富裕。
-
-中國央視新聞片段：「促進投資止跌回穩，制定實施以高質量發展，促進居民增收的政策措施，優化財政金融協同促內需政策。」
-
-CNA特派記者說：「但他們沒提具體說明政策措施，目前也不清楚細節，簡單來說這代表北京政府，已準備好增加支出，和降低借貸成本，以支持經濟成長，從宏觀角度來看，北京當局試圖在短期支撐經濟成長，與長期經濟轉型間取得平衡。」
-
-中經院副研究員王國臣認為，今年又提共同富裕，可能是因為比較容易達成，因就業與經濟困境難解，所以藉增加富人稅收增加收入，王國臣同時形容，中國現在對經濟就是喪事喜辦，比如過度競爭明明有問題，卻說成商品價格低廉，可出口賺到超額貿易順差，再拿順差獲利去補貼產業。
-
-WION新聞片段：「(中國)供需之間日益失衡，及傳統產業利潤空間，持續受到壓縮的情況仍令人擔憂。」
-
-分析指出中國現在求穩，對美國的態度將轉向拖延，因為2027很重要。
-
-CNA特派記者說：「我也想特別指出，明年對中國是重要的政治年份，將召開中共21大，這場大會每5年一次，共產黨將確立未來施政方向，同時公布領導階層人事安排，大會召開之前，維持經濟與社會穩定非常重要。」
-
-受到AI需求帶動，中國出口成績亮眼，貿易順差已擴大至1.16兆美元，創下歷年同期新高，按照目前情況評估，2026全年順差，有望打破去年的1.19兆美元紀錄，仍難掩國內經濟深層的困頓，社群平台現在還有，不少以日常生活為題材的內容，紀錄收入有限極簡開銷過活。
-
-廣西這一家庭，早餐打蛋配白粥，中午又是粥只搭一盤菜，晚餐更慘白飯加醬油，河南有人自給自足，種菜砍柴燒飯，一段段影片內容，都反映收入壓力得精算過日，影片引發討論，試問錢都不夠用了，官方還高喊消費升級。
-
-美國經濟學者黃大衛說：「中國)終極目標，不是改善什麼居民消費水平，也不是改善什麼經濟，它主要是通過全產業鏈的絕對優勢，建立中國或者是北京主導，全球供應鏈與產業標準的話語權，先鎖定全球製造業的底層依賴，再從政治規則逐步滲透，最終改變全球的政治運行軌跡。」
-
-分析師預期中國出口動能，到了2027年就會面臨降溫考驗，也別忘了貿易順差擴大，更容易引爆貿易摩擦，一旦美國或歐洲真硬起來圍堵，將是大打擊。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113817.jpg&q=75"></div>
-
-標籤：經濟、中國、打開世界之門
-
-
----
 ### 輝達走私風波擴大　10台企.2台灣人遭美封殺 - 財經
 
 *2026-12-19 12:50｜華視新聞網*
@@ -638,7 +594,7 @@ CNA特派記者說：「我也想特別指出，明年對中國是重要的政�
 
 雲報政經產業研究院副社長柴煥欣說：「台灣就占了12家，這個數字其實是非常高的一個比例占了1/4，在台灣的整個有關於人工智慧伺服器以及晶片的相關的交易，其實無論大廠或小廠，都已經在美國政府的嚴格管控之下，一個都跑不掉，只不過就是說這些廠商，他們目前應該是有做些什麼事情，讓美國政府開始進行長臂管轄。」輝達晶片走私風波，像是滾雪球般愈擴愈大，美中科技持續對峙，台廠勢必得避免踩到紅線。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113705.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113705.jpg"></div>
 
 標籤：企業、封殺、台企、輝達
 
@@ -702,7 +658,7 @@ CNA特派記者說：「我也想特別指出，明年對中國是重要的政�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113836.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113832.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113832.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113817.jpg&q=75"></div>
 
@@ -746,11 +702,11 @@ MLB封館後首次談判 「薪資上限」未達成共識
 
 大谷場上貢獻估值逾24億台幣 新人卡拍出2383萬
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102962.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611193102962.jpg"></div>
 
 MLB封館？ 新勞資協議持續卡關 主席現身說法
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094334.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094334.jpg"></div>
 
 隊史首冠聽牌！ 單局灌8分 釀酒人10：1勝光芒
 
@@ -762,23 +718,23 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113836.jpg&q=75"></div>
 
@@ -862,13 +818,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 台灣之光！大墩國中舞蹈啦啦隊 熱血奪冠｜華視新聞雜誌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/be/6a/22/c6/be6a22c6595e8a99e68790c061a55ca6.webp"></div>
 
 深耕在地母語教育 翁章梁：要讓孩子們聽懂台語俗諺
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098709.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098708.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098708.jpg&q=75"></div>
 
 標籤：配音、教育、文化、華視新聞雜誌、台語、影片、水電、訊息
 
@@ -888,11 +844,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113836.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113832.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113832.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -968,6 +924,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113734.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113731.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113731.jpg&q=1"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

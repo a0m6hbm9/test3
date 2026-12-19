@@ -22,7 +22,7 @@
 
 傳奇東方週六（12月19日）發聲明表示，對電影的服裝設計師受訪時的個人表述可能引發誤解感到遺憾，而該表述「並不代表片方立場⋯⋯影片本身不涉及任何與現實政治相關的議題」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4094%2Flive%2Fa5bb9e90-0031-11f1-9713-f92c5182d77b.jpg.webp&q=75" alt="達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手"></div><p align="center"><em>達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 聲明指：「我們始終尊重中國的法律法規、文化傳統與觀眾情感，高度重視中國市場」。
 
@@ -81,8 +81,6 @@
 紐約市長馬姆達尼（Zohran Mamdani）談及梁傑財在紐約的生活，憶述他儘管每週工作六天，仍會為朋友準備十道菜的盛宴，而且喜歡唱卡拉OK。
 
 馬姆達尼說：「他在紐約度過的歲月充滿了愛，卻在人生最後一刻遭到如此殘酷的對待，這將永遠令我深感悲痛。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4094%2Flive%2Fa5bb9e90-0031-11f1-9713-f92c5182d77b.jpg.webp&q=75" alt="達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手"></div><p align="center"><em>達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手</em></p>
 
 「但願他曾知道自己為這座城市帶來了多大的影響。但願我們曾讓他知道，我們有多愛他。」
 
@@ -212,7 +210,7 @@
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4094%2Flive%2Fa5bb9e90-0031-11f1-9713-f92c5182d77b.jpg.webp&q=75" alt="達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手"></div><p align="center"><em>達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75" alt="一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
@@ -362,7 +360,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4094%2Flive%2Fa5bb9e90-0031-11f1-9713-f92c5182d77b.jpg.webp&q=75" alt="達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手"></div><p align="center"><em>達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
@@ -513,8 +511,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 這名未成年少女的律師星期一（14日）辯稱，她面臨的指控相對輕微，而且不應對梁傑財的死亡負上任何責任，因為她從未離開列車，而致命襲擊發生在月台上。
 
 少女案件的下一次聆訊定於1月11日舉行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4094%2Flive%2Fa5bb9e90-0031-11f1-9713-f92c5182d77b.jpg.webp&q=75" alt="達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手"></div><p align="center"><em>達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手</em></p>
 
 另外兩名涉嫌施襲者分別是17歲和13歲的少年，兩人均被控謀殺罪。
 
@@ -675,8 +671,6 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 其他一些國家也採用牌照費制度，規定擁有電視機或收音機的家庭必須繳費。
 
 牌照費金額可以由獨立機構制定，也可以由政府直接決定。在英國，文化大臣會在與BBC協商後決定收費金額。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4094%2Flive%2Fa5bb9e90-0031-11f1-9713-f92c5182d77b.jpg.webp&q=75" alt="達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手"></div><p align="center"><em>達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手</em></p>
 
 為因應逃避繳交牌照費的情況日益增加，部分國家已改革收費方式。
 
@@ -911,8 +905,6 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 過去兩星期的事態發展，至少讓我們明白了一件事：政府一度提出將電視牌照費擴展至串流平台訂戶，卻在遭到強烈反對後擱置方案。這反映不滿聲音並非只來自少數一向反對BBC、但敢於高聲表達意見的人。
 
 還有不少人原本未必特別關注這個問題，但如今被要求認真思考時，也開始懷疑，在娛樂和資訊選擇近乎無限的今天，BBC究竟還有多大價值，以及自己所付的錢是否物有所值。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4094%2Flive%2Fa5bb9e90-0031-11f1-9713-f92c5182d77b.jpg.webp&q=75" alt="達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手"></div><p align="center"><em>達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手</em></p>
 
 這些反對聲音相當響亮。到目前為止，除了政府官員，許多支持BBC的人士卻未有積極站出來，宣揚BBC的價值和重要性。
 
@@ -2883,8 +2875,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 當莉迪雅還是胎兒時，她在母親的子宮內發育時吸收了另一枚受精卵的細胞，也就是所謂的「消失雙胞胎」。
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4094%2Flive%2Fa5bb9e90-0031-11f1-9713-f92c5182d77b.jpg.webp&q=75" alt="達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手"></div><p align="center"><em>達賴喇嘛坐在一座以花卉環繞裝飾的寶座上。他剃著光頭，戴著眼鏡，身穿酒紅與金色相間的僧袍，低頭看著自己的雙手</em></p>
 
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 
