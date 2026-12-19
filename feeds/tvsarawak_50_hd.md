@@ -230,7 +230,7 @@ Orang ramai yang mempunyai maklumat berkaitan kegiatan dadah diminta menghubungi
 ---
 ### Sarawak tambah zon waktu solat kepada 12 mulai 1 Januari
 
-*2026-12-18 07:48｜更新：2026-12-18 07:57｜Connie Grace*
+*2026-12-18 07:48｜更新：2026-12-19 00:16｜Connie Grace*
 
 KUCHING, 18 Dis: Sarawak akan melaksanakan pembahagian 12 zon waktu solat berkuat kuasa 1 Januari 2027, berbanding sembilan zon ketika ini, bagi memastikan ketepatan waktu solat berdasarkan kedudukan geografi dan ketinggian sesuatu kawasan.
 

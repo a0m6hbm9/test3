@@ -1,3 +1,23 @@
+### Live: Head eyeing another Adelaide Oval ton as Aussies resume on day three
+
+*2026-12-19 00:07｜Chris De Silva, Dean Bilton, and Henry Hanson*
+
+Travis Head and Steve Smith resume on day three, hoping to push Australia towards New Zealand's first-innings score of 384. Follow live.
+
+標籤：Cricket、Sport
+
+
+---
+### Man with disability homeless after prison release
+
+*2026-12-19 00:02｜Ruby Littler*
+
+A disabled WA man's care provider says his case highlights a lack of support within the justice system.
+
+標籤：Disabilities、Homelessness
+
+
+---
 ### Rider dies, 15yo passenger injured in motorbike and bus collision
 
 *2026-12-18 23:37*
@@ -158,7 +178,7 @@ A stalled gun buyback scheme introduced in the wake of last year's terror attack
 
 
 ---
-### LNP's 'code' to One Nation voters dressed up as community consultation
+### Proposed renaming of island in One Nation 'epicentre' turns heads
 
 *2026-12-18 21:06｜Alex Brewster*
 
@@ -225,23 +245,3 @@ The Bureau of Meteorology says to rethink your beach plans this weekend as most 
 Christmas might be the season to eat, drink and be merry, but wine lovers are taking a more sober approach to their festive drinking.
 
 標籤：Food and Beverage Processing Industry、Agriculture
-
-
----
-### The questions Australian football's leaders don't want to answer
-
-*2026-12-18 19:26｜Myles Houlbrook-Walk*
-
-Australia's football administrators are facing questions over their silence after a report delivered damning findings about one of the sport's most influential local figures.
-
-標籤：Australia Soccer、Soccer、Sport
-
-
----
-### Filipino political dynasty on its knees after impeachment trial
-
-*2026-12-18 19:13｜Tim Swanston*
-
-The conviction of outspoken Vice-President Sara Duterte will have big consequences for the Philippines and the region.
-
-標籤：World Politics

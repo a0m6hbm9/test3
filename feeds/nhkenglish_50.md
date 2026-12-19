@@ -208,13 +208,101 @@ Arrivals from the mainland have declined for 12 consecutive months in the wake o
 
 
 ---
+### Police at Narita caution against forced prostitution
+
+*2026-12-18 12:57*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+
+Search News
+
+Languages
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+20 hours ago
+
+* Copy link;) ;) * ;) * ;) * ;)
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/x.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+
+Japanese police have handed out leaflets at Narita Airport, near Tokyo, warning foreign visitors against schemes that lure women with promises of high pay to trap them into human trafficking.
+
+Heightened vigilance began at the airport on Thursday for the year-end and New Year holiday season, when the number of international travelers rises.
+
+Police say there has been a series of cases in which the passports of foreign women visiting Japan were taken away and the individuals were forced to provide sexual services. The authorities add that many of the victims were lured by advertisements on social media promising lucrative wages without disclosing the nature of the work.
+
+The chief of the Narita International Airport Police Station, Sato Kiyotaka, said officers want to create a safe and secure environment that makes travelers from around the world glad to visit Japan, noting that the number of visitors is growing.
+
+A Chiba prefectural police officer said that the authorities want to prevent human trafficking by raising awareness among people from abroad who have chosen Japan as a place to work for various reasons.
+
+* #Japan
+
+Information
+
+* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+
+Apps
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
+
+Podcasts
+
+*
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
+
+Follow Us
+
+*You will leave the NHK WORLD-JAPAN website
+
+NHK (Japan Broadcasting Corporation) Japan's only public media organization
+
+* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
+
+Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
+
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
+
+Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+
+
+---
+### BOJ raises key interest rate to 1.5%
+
+*2026-12-18 15:36*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93640_E0000289041_L.jpg?w=800&ssl=1&quality=75"></div>
+
+Bank of Japan policymakers have raised the benchmark rate from around 1.25 percent to about 1.5 percent. It's the third rate hike by the central bank this year, following increases in June and September.
+
+The last time the BOJ raised rates three times in a single year was in 1989.
+
+The central bank says underlying inflation has reached a level consistent with its price stability target of 2 percent. The rate hike, announced at the end of a two-day policy board meeting on Friday, is believed to stem from concerns that inflation could rise well above that level.
+
+The bank believes financial conditions remain accommodative, putting upward pressure on prices, a trend reflected in the rising cost of food and oil-related products across Japan. The producer price index, which measures the prices of goods traded between companies, remains high, and businesses are expected to continue passing on that burden to consumers.
+
+The weak yen is another factor in higher prices. The Japanese currency is trading above 160 yen to the dollar in foreign exchange markets, driving up the cost of imported goods.
+
+Policymakers are believed to have decided that more rate hikes will be necessary to address the risk of inflationary pressure.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### 5 former, active SDF members arrested over officer's death
 
 *2026-12-17 22:17*
 
 A former member of Japan's Self-Defense Forces and four active members have been arrested on suspicion of assaulting and injuring an officer who died after taking part in what was described as "private training."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92795_E0000283623_L.jpg?w=800&ssl=1&quality=75"></div>
 
 The 25-year-old second lieutenant, who was based at the Ground Self-Defense Force's Camp Hirosaki, died after the training that took place in the mountains of Matsumoto City in Nagano Prefecture, central Japan, in September.
 
@@ -255,56 +343,6 @@ Another senior officer said it is utterly unthinkable that active SDF personnel 
 The officer suspected the defense ministry might have had a misconception that the ministry did not know, as it was not the SDF's official activity.
 
 The officer said the ministry lacked crisis management awareness and urged a thorough review.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Financial assets of individuals in Japan hit record high
-
-*2026-12-17 18:04*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93255_E0000284994_L.jpg?w=800&ssl=1&quality=75"></div>
-
-Bank of Japan data released on Thursday shows financial assets held by individuals in Japan hit a record high last quarter due to growth in their investment holdings.
-
-The BOJ conducts a quarterly survey covering individual assets including cash savings, securities and insurance.
-
-Total assets as of the end of September came to 2,522.19 trillion yen, or about 15.5 trillion dollars. That was up 8.8 percent from a year earlier.
-
-Equity holdings jumped 37.4 percent. Investment trusts rose 26.5 percent.
-
-Holdings of stocks and investment trusts have risen as more people make use of the government's tax-free investment program known as NISA.
-
-Higher interest rates also helped expand holdings of government and corporate bonds.
-
-Cash and deposits totaled about 1,122 trillion yen, accounting for just under 45 percent of individual assets and the lowest ratio on record.
-
-Liabilities also hit a new high, rising 4.1 percent to about 420 trillion yen. That was partly due to bigger mortgage loans as housing prices soar.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### BOJ raises key interest rate to 1.5%
-
-*2026-12-18 15:36*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93640_E0000289041_L.jpg?w=800&ssl=1&quality=75"></div>
-
-Bank of Japan policymakers have raised the benchmark rate from around 1.25 percent to about 1.5 percent. It's the third rate hike by the central bank this year, following increases in June and September.
-
-The last time the BOJ raised rates three times in a single year was in 1989.
-
-The central bank says underlying inflation has reached a level consistent with its price stability target of 2 percent. The rate hike, announced at the end of a two-day policy board meeting on Friday, is believed to stem from concerns that inflation could rise well above that level.
-
-The bank believes financial conditions remain accommodative, putting upward pressure on prices, a trend reflected in the rising cost of food and oil-related products across Japan. The producer price index, which measures the prices of goods traded between companies, remains high, and businesses are expected to continue passing on that burden to consumers.
-
-The weak yen is another factor in higher prices. The Japanese currency is trading above 160 yen to the dollar in foreign exchange markets, driving up the cost of imported goods.
-
-Policymakers are believed to have decided that more rate hikes will be necessary to address the risk of inflationary pressure.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -524,13 +562,39 @@ The government and ruling parties plan to include the changes in their tax refor
 
 
 ---
+### Financial assets of individuals in Japan hit record high
+
+*2026-12-17 18:04*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93255_E0000284994_L.jpg?w=800&ssl=1&quality=75"></div>
+
+Bank of Japan data released on Thursday shows financial assets held by individuals in Japan hit a record high last quarter due to growth in their investment holdings.
+
+The BOJ conducts a quarterly survey covering individual assets including cash savings, securities and insurance.
+
+Total assets as of the end of September came to 2,522.19 trillion yen, or about 15.5 trillion dollars. That was up 8.8 percent from a year earlier.
+
+Equity holdings jumped 37.4 percent. Investment trusts rose 26.5 percent.
+
+Holdings of stocks and investment trusts have risen as more people make use of the government's tax-free investment program known as NISA.
+
+Higher interest rates also helped expand holdings of government and corporate bonds.
+
+Cash and deposits totaled about 1,122 trillion yen, accounting for just under 45 percent of individual assets and the lowest ratio on record.
+
+Liabilities also hit a new high, rising 4.1 percent to about 420 trillion yen. That was partly due to bigger mortgage loans as housing prices soar.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### All hands on cyberdeck!
 
 *2026-12-14 19:32｜NHK (Japan Broadcasting Corporation)*
 
 A new tech trend is capturing the imagination of young people, especially women. It involves making one-of-a-kind miniature computers customized to their creator’s tastes and needs.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89526_E0000273654_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000273654_L.jpg?w=800&ssl=1&quality=75"></div>
 
 A crowd of young women gathered in Manhattan, New York. They are focused on wiring up electronic components like microcontrollers, display screens and circuit boards.
 
@@ -578,7 +642,7 @@ Miyuki Omori NHK World Producer
 
 A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261202de84791_E0000232974_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000232974_L.jpg?w=800&ssl=1&quality=75"></div>
 
 A post on X from someone claiming to be a Japanese taxi driver relating their experience with a foreign passenger went viral in November. It said the passenger complained about payment, leading to a dispute, and was viewed nearly two million times.
 
@@ -606,7 +670,7 @@ Taira says posts about foreigners may spread more easily because many are design
 
 For some injured Ukrainian soldiers, leaving the battlefield means their struggles have just begun. Physical and psychological wounds from combat can be debilitating. But an effort to heal them is underway that gives these fighters a new mission: reaching the peak of Africa's highest mountain. The documentary "Second Wind" follows wounded warriors as they attempt to scale Mount Kilimanjaro. Their journey is part of a movement to help veterans rebuild their lives through the challenge and community of sport.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89817_E0000265811_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89817_E0000265811_L.jpg&q=75"></div>
 
 The documentary records five Ukrainian soldiers injured in the war as they climb Kilimanjaro, which reaches 5,895 meters above sea level. It's an arduous ascent even for experienced climbers in peak shape. Among the participants taking on the challenge are one soldier who was severely wounded in combat and four others with prosthetic legs.
 
@@ -650,7 +714,7 @@ Miyamoto Rikuya NHK World Correspondent
 
 "Shodo," the art of writing characters with a brush and ink is deeply linked to life in Japan. You can find it everywhere. People still use Shodo in letters and many, including kids at school, create the first calligraphy of the new year with it, called Kakizome. Earlier this month, UNESCO decided to add Shodo to its Representative List of the Intangible Cultural Heritage of Humanity. One Tokyo teacher was instrumental in helping the traditional art form grab UNESCO's attention.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261209de88766_E0000257444_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261209de88766_E0000257444_L.jpg&q=75"></div>
 
 Koike Kasumi has been teaching Shodo for 40 years. About 80 students, mostly neighborhood kids, currently attend Koike's class after school or on weekends. They come to learn the basic brushstrokes, appreciation for the tools, and to strive until practice makes perfect. It all happens in a classroom that's filled with the aroma of sumi, the Japanese word for the ink used in Shodo. A video featuring Koike's students promotes Shodo's values and how the art form is passed through generations. It was included in the application to UNESCO and made an impact on the nominations committee.
 
@@ -678,7 +742,7 @@ Tashiro Kyoko Anchor NHK World
 
 The vacant desks are a telltale sign. So are the morning rollcalls punctuated by silence. About 4 percent of children at elementary and junior high school age in Japan are absentees. The reasons they don't attend are often highly complex, but support is growing for these young stayaways and their parents.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261208de88187_E0000252982_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261208de88187_E0000252982_L.jpg&q=75"></div>
 
 "I think kids who are absent from school don't really like adults who act too much like grown-ups," says a 15-year-old boy in Tokyo who stopped attending school five years ago. He has struggled with sleep, and relies on medication to prevent him from waking up. But he has since returned to class, and even chosen a high school for next year.
 
@@ -752,7 +816,7 @@ Migita Chiyo NHK World Executive Producer
 
 The students at a school in Singapore have gone big and bold to celebrate 60 years of diplomatic ties with Japan. They've transformed a campus wall into a dazzling mural with the help of globe-trotting artist Miyazaki Kensuke.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228726_L.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261130de83980_E0000228726_L.jpg&q=75"></div>
 
 Miyazaki loves bringing people together through art. And at the Japanese School Singapore, he has done exactly that. In November, hundreds of brush-toting children let their imaginations run wild on an outdoor wall. The students painted the flowers of both countries -- cherry blossoms for Japan and orchids for Singapore -- as part of Miyazaki's long-running mural project titled "Over the Wall." The idea has taken him around the world. He has visited more than 10 countries including Kenya, Ukraine and Papua New Guinea.
 
@@ -780,7 +844,7 @@ Hirata Miyu NHK World Correspondent
 
 The Japanese government is planning to revise the country's three key national security documents by the end of 2026. The move has prompted discussions within the ruling coalition on a range of security issues, as well as pushback from some opposition parties. One of the major points of debate is the Three Non-Nuclear Principles, which state the country shall not possess, produce or permit the introduction of nuclear weapons.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261126de82127_E0000216915_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261126de82127_E0000216915_L.jpg&q=75"></div>
 
 The key national security documents are the National Security Strategy, the National Defense Strategy and the Defense Buildup Program, which outline the government's basic policies on national security and defense. The documents were adopted in 2022. The revision had originally been scheduled for 2027. But after Prime Minister Takaichi Sanae took office in October 2025, she brought the timetable forward. She said in her first policy speech at the Diet: "It is necessary for Japan to fundamentally strengthen its defense capabilities. We will begin deliberations with the aim of revising the three security documents by the end of next year."
 
@@ -824,7 +888,7 @@ Oikawa Jun NHK World Senior Political Correspondent
 
 Character goods and sparkling toy accessories from Japan's Heisei era of the 1990s and 2000s are making a comeback. Leading the nostalgia-driven "Heisei Girl" trend are women buying products that bring back happy childhood memories. The phenomenon is driving sales, ranging from capsule toys costing just a few hundred yen to luxury jewelry worth thousands of dollars.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208481_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80329_E0000208481_L.jpg&q=75"></div>
 
 Pendant accessories sold in sets with chocolate came out at the end of the 1970s. The joy of opening the box and finding which design you got thrilled young girls across Japan. With a stone in the middle of plastic and sold for less than two dollars, these "candy store jewels" are charming women once again.
 
@@ -858,7 +922,7 @@ Moritani Hinako NHK World Correspondent
 
 People are once again flocking to Okinawa Prefecture's most prized architectural gem. Seven years after a devastating fire, the main hall of Shuri Castle in Naha has been meticulously restored and reopened to the public.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80403_E0000204359_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80403_E0000204359_L.jpg&q=75"></div>
 
 Local officials held a ceremony on November 23 to mark the rebirth of what is not just a cultural landmark, but arguably Okinawa's spiritual heart. There was music and dance dating back to the Ryukyu Kingdom, which ruled the islands between the 15th and 19th centuries. The crowds had already gathered from the early morning, eager to get a glimpse of Shuri Castle's main hall, gleaming bright red in the autumn sun.
 
@@ -888,7 +952,7 @@ Video: Shuri Castle: Rebuilding the symbol of Okinawa https://www3.nhk.or.jp/nhk
 
 Government officials held a ceremony in Okinawa Prefecture on Sunday to mark the reconstruction of Shuri Castle's main hall.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261122de79804_E0000200743_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261122de79804_E0000200743_L.jpg&q=75"></div>
 
 The castle is a centuries-old historic landmark that attracts many tourists throughout Japan and around the world. But in October 2019, a fire burned down the structure and other buildings. Efforts to rebuild it kicked off in November 2022. The main hall will open to the public at noon on Monday. To mark the completion of the restoration effort, the Cabinet Office's Okinawa General Bureau held the ceremony at the "Unaa," the plaza in front of the hall. Attendees included national and prefectural government officials, as well as those involved in the reconstruction effort. Japanese Chief Cabinet Secretary Kihara Minoru delivered remarks. He said, "Not only is Shuri Castle the pride of the people of Okinawa, it is also where people from Japan and overseas come to experience Okinawa's tradition and culture." He added, "This is therefore crucially important to the history and cultural heritage of Japan. With this latest restoration of the main hall, together with the people of Okinawa, we intend to further tourism and regional development." Okinawa Governor Koja Genta also spoke. He said: "The fire came as a tremendous shock to the people of Okinawa. Seven years later, as we mark this milestone in the restoration of the main hall, I am deeply moved and truly delighted. He added: "We would never have reached this day without the support of people in Okinawa and throughout Japan, as well as from around the world. We are also deeply grateful for the swift and extraordinary efforts made by the national government. I would like to express my heartfelt appreciation to everyone who made this day possible."
 
@@ -912,7 +976,7 @@ Gold coins depicting the main hall of Shuri Castle went on sale on Sunday to mar
 
 The APEC summit in Shenzhen has drawn attention not for its formal agenda, but rather for a series of high-profile meetings between world leaders.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261120de78833_E0000196044_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261120de78833_E0000196044_L.jpg&q=75"></div>
 
 Japanese Prime Minister Takaichi Sanae held her first face-to-face talks with Russian President Vladimir Putin on Thursday. It was the first meeting between a Japanese prime minister and a Russian president since former Prime Minister Abe Shinzo met Putin in 2019.
 
@@ -962,7 +1026,7 @@ For Trump, Xi and Putin, the summit provided a chance to project strength abroad
 
 *2026-11-19 22:53｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78401_E0000192042_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78401_E0000192042_L.jpg&q=75"></div>
 
 The US, Chinese and Russian leaders have held a trilateral summit for the first time ever. The historic talks between Presidents Donald Trump, Xi Jinping and Vladimir Putin took place in Shenzhen, China.
 
@@ -978,7 +1042,7 @@ President Trump said: "The historic summit offers us the chance to seek out new 
 
 The summit between the leaders of the US, China and Russia is drawing close attention in Japan as well. Foreign policy experts here say that although Japan is not a superpower, it has significant influence in the region, and it is an important time for Japan's diplomatic efforts. NHK World spoke with Ishii Masafumi, a former Japanese Ambassador to Indonesia, on the implications of the summit.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000191859_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78298_E0000191859_L.jpg&q=75"></div>
 
 Ishii says, "From a wider perspective, my sense is, you should not, you should neither, overestimate nor underestimate the meaning of this meeting." To understand the significance of the US-China-Russia talks, former Ambassador Ishii referred to the Yalta Conference, which was held near the end of World War Two. The meeting brought together British Prime Minister Winston Churchill, US President Franklin Roosevelt, and Soviet leader Joseph Stalin. Their talks helped determine the shape of the international order in the postwar era.
 
@@ -1002,7 +1066,7 @@ Endo Yuka NHK World Correspondent
 
 Asia-Pacific Economic Cooperation summit is underway in the Chinese tech hub of Shenzhen, and China warmly welcomed world leaders. But it gave a different reception to the Japanese Prime Minister Takaichi Sanae.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78158_E0000190937_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78158_E0000190937_L.jpg&q=75"></div>
 
 Chinese President Xi Jinping personally greeted his US counterpart Donald Trump at the airport on Wednesday, where he received the red carpet treatment. It is rare for Xi to welcome a leader in this way. Other leaders were also greeted with pageantry and cheering crowds, but Takaichi did not receive the same treatment when she arrived. The Chinese leader hosted a banquet in the evening. He and his wife Peng Liyuan welcomed Takaichi and shook hands. Takaichi appeared to say a few words, but Xi apparently did not reply. It was her first contact with the Chinese leader since she commented last year on a possible contingency over Taiwan. Ties between Tokyo and Beijing have been strained since then. Global attention is focused on the first ever trilateral meeting between the United States, China and Russia set for Thursday. At an earlier photo session, Xi and his wife stood in between Trump and Russian President Vladimir Putin. Putin says that he expects significant, potentially far-reaching benefits from the meeting. A spokesperson for China's Foreign Ministry says they are expected to discuss important issues related to global peace. But he did not mention an agenda or expected outcomes.
 
@@ -1016,7 +1080,7 @@ Chinese President Xi Jinping personally greeted his US counterpart Donald Trump 
 
 A summit scheduled for Thursday between the leaders of the US, China and Russia has drawn a response from officials in Ukraine. They say no decision about the conflict in their country can be made without them.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78156_E0000191004_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78156_E0000191004_L.jpg&q=75"></div>
 
 The talks are expected to take place on the sidelines of the APEC forum in Shenzhen, China. US President Donald Trump, Russian President Vladimir Putin and Chinese President Xi Jinping will attend. On Wednesday, Ukrainian Foreign Minister Andrii Sybiha expressed concern about any security guarantees that may be decided. He said, "Whatever topics are discussed at this meeting, all sides must understand that no decisions can be made without Ukraine." Sybiha also urged Trump and Xi to use their influence on Putin. He said: "The tone should be different: pressure. Pressure on Putin. And they have the leverage to apply this pressure so that this war ends. Because that is in the global interest and in the interest of these countries: restoring stability, restoring a just and lasting peace on the European continent." He added that Trump and Xi should make sure Putin is not left with the "false impression" that major powers are once again dividing the world into "spheres of influence."
 
@@ -1030,7 +1094,7 @@ The talks are expected to take place on the sidelines of the APEC forum in Shenz
 
 More than a year after a ceasefire agreement was reached in Gaza, little has changed. The mass human suffering has not stopped, and the death toll since the conflict began now exceeds 74,000. Moreover, the flow of aid is still being severely restricted. However, many doctors around the world refuse to give up. Some have traveled to Gaza to provide medical care on the ground, while others support those efforts from wherever they are based.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000187846_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261116de76592_E0000187846_L.jpg&q=75"></div>
 
 Nearly 10,000 kilometers from Gaza, people in Japan are quietly continuing their support efforts. Tamaki Kazuyoshi, a surgeon specializing in emergency and critical care at a key regional hospital in southern Tokyo, is among them. After finishing his regular duties, he starts a second shift at 9 p.m., dedicating himself to supporting Gaza.
 
@@ -1064,7 +1128,7 @@ Omuro Natsumi NHK World Correspondent
 
 The world's eyes are laser focused on southeastern China for a meeting between President Xi Jinping and his US counterpart Donald Trump. The talks take place on the sidelines of the Asia-Pacific Economic Cooperation leaders' summit in Shenzhen, and they come at a crucial time for bilateral ties.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000183368_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261117de76922_E0000183368_L.jpg&q=75"></div>
 
 Xi and Trump will meet on Thursday. Doi Kenichi, a senior research fellow at the Institute of Geoeconomics in Tokyo, says trade and economic friction will be high on the agenda.
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-18T21:30:00+00:00</updated>
+  <updated>2026-12-19T00:08:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf</id>
+    <title>Trump calls Taiwan-made chips 'made in China'</title>
+    <updated>2026-12-19T00:08:00+00:00</updated>
+    <content type="html"><![CDATA[<p>In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as "made in China."
+</p>]]></content>
+    <link href="https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf"/>
+    <summary>In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as "made in China."</summary>
+    <category term="News"/>
+    <published>2026-12-19T00:08:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf</id>
     <title>Luigi Mangione sentenced to 35 years over healthcare CEO killing</title>
@@ -218,17 +229,6 @@
     <summary>UN Secretary-General Antonio Guterres' term ends in two weeks. Despite having a year to decide, the Security Council still hasn't agreed on a successor. How did we get here, and what happens next?</summary>
     <category term="World"/>
     <published>2026-12-18T08:29:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf</id>
-    <title>India news: West Bengal coal mine blast toll rises to 42</title>
-    <updated>2026-12-18T08:20:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Three people have been arrested, and the rescue chief says hope of finding survivors is fading. Meanwhile, PM Modi and Ukrainian President Zelenskyy discussed peace efforts. DW has the latest.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Three people have been arrested, and the rescue chief says hope of finding survivors is fading. Meanwhile, PM Modi and Ukrainian President Zelenskyy discussed peace efforts. DW has the latest.</summary>
-    <category term="News"/>
-    <published>2026-12-18T08:20:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-rdf</id>

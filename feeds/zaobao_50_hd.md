@@ -626,6 +626,50 @@
 
 
 ---
+### 法国政府2027年社保和国家预算案获国会通过
+
+*2026-12-19 08:15｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/57af39e3f2133c6fac24cd6db312e954ebe5dca66c76c181672cb9cac4a00c3f?w=1200&ssl=1&quality=75" alt="法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）"></div><p align="center"><em>法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）</em></p>
+
+法国国会在总统大选逼近之际通过2027年国家预算案，这是总统马克龙任期内的最后一份国家预算。
+
+综合法新社和新华社报道，法国国会星期五（12月18日）晚间宣布，否决部分议员就社会保障预算和国家预算问题提出的四项不信任动议，2027年社保和国家预算案在国会层面最终获得通过。
+
+这也意味着，总理勒科尔尼领导的少数派政府会在大选前继续履职。
+
+政府此前利用宪法中一项特殊条款，未经辩论就强行通过这份预算，随之引发极左政党提出不信任动议。
+
+不过，由于其他反对党决定不推翻政府，并强制举行新的选举，四项不信任动议所获支持均未达到法定多数。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e7f32a1e7acfb2cd7c30d48669aeb66394f22860e0e57f65dd078b5861c26e6?w=1200&ssl=1&quality=75" alt="法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑"></div><p align="center"><em>法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3347c74396366500b74f303b679b8938e7794264b76cae2e97d93cf96b4484b9?w=1200&ssl=1&quality=75" alt="法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定"></div><p align="center"><em>法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定</em></p>
+
+自12月8日起，勒科尔尼政府共七次援引法国宪法相关条款，绕过国会表决，分批通过两项预算案相关文本。
+
+每次启动宪法机制，都招致极左派和社会党提出不信任动议，使政府共经受14次不信任动议考验。
+
+马克龙曾在2024年决定提前举行立法选举，原本想以此阻止极右翼势力的扩张，但最终适得其反，导致出现悬浮议会，少数派政府因此受极右翼政党国民联盟摆布。
+
+不过，国民联盟认为自己已在预算谈判中取得多项成果，因此无须弹劾政府，也就没有继续在国会中施压。
+
+据法国媒体报道，为换取国民联盟在不信任投票中放行，勒科尔尼政府在编制预算时对国民联盟作出养老金等方面的让步。
+
+国民联盟领导人、法国极右翼领袖勒庞早前称：“一项糟糕的预算胜过没有预算。”
+
+据法媒报道，2027年社会保障预算案和国家预算案最终通过后，会提交宪法委员会审查，可能在12月31日前正式颁布。
+
+法国是欧元区第二大经济体，但近年来面临日益严峻的公共财政压力，亟须削减财政赤字。
+
+法国公共债务目前已占国内生产总值（GDP）的 120%左右，位于欧元区最高水平之列，且远高于欧盟60%的上限。
+
+近几个月，法国还爆发全国范围抗议活动，示威者抗议生活费飙升，要求政府增加教育支出。
+
+標籤：法国、法国总统大选、预算案
+
+
+---
 ### 特朗普：若韩方不承担更多费用 美军就撤出韩国
 
 *2026-12-19 07:23｜联合早报*
@@ -762,7 +806,7 @@
 
 *2026-12-18 23:34｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab197643fa09fd5043802913da0e770bb6668d23f87ad2a5d522b56dbbb15a82%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）"></div><p align="center"><em>10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab197643fa09fd5043802913da0e770bb6668d23f87ad2a5d522b56dbbb15a82?w=1200&ssl=1&quality=75" alt="10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）"></div><p align="center"><em>10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）</em></p>
 
 法国 社会动荡导致不少富裕游客取消行程，巴黎高档酒店纷纷在圣诞佳节降价揽客，也使原本面对销售疲软困境的奢侈品业雪上加霜。
 
@@ -774,9 +818,9 @@
 
 法国10月爆发数十年来最严重的城市骚乱 ，相关画面传遍全球，多家酒店自那以来陆续接到取消预订的通知。法国酒店业协会指出，取消行程的游客主要来自美国、巴西及亚洲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe91872f6446bbb37ac17610dd3eabe5d97f811ebe662140e7bb72c22a499b3aa&q=75" alt="法国考虑提前举行明年总统选举"></div><p align="center"><em>法国考虑提前举行明年总统选举</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e91872f6446bbb37ac17610dd3eabe5d97f811ebe662140e7bb72c22a499b3aa?w=1200&ssl=1&quality=75" alt="法国考虑提前举行明年总统选举"></div><p align="center"><em>法国考虑提前举行明年总统选举</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7db52b3a9c9cf98608e8b438345d7889d65d95b28f0ad11f538c906ffb0fc0bf&q=75" alt="被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会"></div><p align="center"><em>被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7db52b3a9c9cf98608e8b438345d7889d65d95b28f0ad11f538c906ffb0fc0bf?w=1200&ssl=1&quality=75" alt="被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会"></div><p align="center"><em>被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会</em></p>
 
 巴黎一家高端旅游公司的负责人说：“有客户10月17日抵达机场后，从手机上看到当地发生的情况，随即掉头离开。”
 
@@ -790,7 +834,7 @@
 
 *2026-12-18 23:24｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F69604f15bc87b457f04d3f8c5ae432666f3bbd875cc72c11bf67a493fa4eed16%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）"></div><p align="center"><em>一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/69604f15bc87b457f04d3f8c5ae432666f3bbd875cc72c11bf67a493fa4eed16?w=1200&ssl=1&quality=75" alt="一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）"></div><p align="center"><em>一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）</em></p>
 
 一艘载有49名非洲移民的橡皮艇在 意大利 南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙、两人失踪，另有32人生还。
 
@@ -802,9 +846,9 @@
 
 海岸警卫队说，部分移民在橡皮艇触礁后自行上岸，警方于当地时间星期五凌晨零时50分左右发现他们。据幸存者透露，其中一名移民在渡海途中落水。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8197cc74603117216cb258f8badc021fb1b9366359780a5be1ebaa0940c83116&q=75" alt="美科技巨头大举发债 意大利忧AI泡沫波及欧洲"></div><p align="center"><em>美科技巨头大举发债 意大利忧AI泡沫波及欧洲</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8197cc74603117216cb258f8badc021fb1b9366359780a5be1ebaa0940c83116?w=1200&ssl=1&quality=75" alt="美科技巨头大举发债 意大利忧AI泡沫波及欧洲"></div><p align="center"><em>美科技巨头大举发债 意大利忧AI泡沫波及欧洲</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3&q=75" alt="意大利通过新法 禁13岁以下儿童用社媒"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3?w=1200&ssl=1&quality=75" alt="意大利通过新法 禁13岁以下儿童用社媒"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
 
 兰佩杜萨岛市长曼尼诺说：“我在海滩上看到了遗体。他们差一点就成功抵达了。汹涌的海浪想必将他们冲向礁石。”
 
@@ -822,7 +866,7 @@
 
 *2026-12-18 22:41｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36c8f6275ab2d730a7f444b6b79270867f9cbc26882f04dfc58c1160b8e09d98%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）"></div><p align="center"><em>12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/36c8f6275ab2d730a7f444b6b79270867f9cbc26882f04dfc58c1160b8e09d98?w=1200&ssl=1&quality=75" alt="12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）"></div><p align="center"><em>12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）</em></p>
 
 以色列新任总理 艾森科特 说，经过三年激烈战争，以色列仍未实现瓦解哈马斯的目标，以军将在加沙地带驻扎很长一段时间，在可预见的未来不会撤军。
 
@@ -834,9 +878,9 @@
 
 艾森科特政府主张加强与美国合作，落实美国总统特朗普去年9月提出的加沙和平计划。根据这项计划，以色列将随着哈马斯解除武装而逐步撤军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe732925b80e4b37d8c6ad3454fa3df6717b0363031e32af45e0bdf5b7e863676&q=75" alt="艾森科特上任首日誓言加强以色列军队建设"></div><p align="center"><em>艾森科特上任首日誓言加强以色列军队建设</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e732925b80e4b37d8c6ad3454fa3df6717b0363031e32af45e0bdf5b7e863676?w=1200&ssl=1&quality=75" alt="艾森科特上任首日誓言加强以色列军队建设"></div><p align="center"><em>艾森科特上任首日誓言加强以色列军队建设</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62b6ca8a20eee2a0040f6cd8115ac4b290e429c6ac311e4f25ba17b72852f86a&q=75" alt="以色列新总理艾森科特下周赴美会晤特朗普"></div><p align="center"><em>以色列新总理艾森科特下周赴美会晤特朗普</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/62b6ca8a20eee2a0040f6cd8115ac4b290e429c6ac311e4f25ba17b72852f86a?w=1200&ssl=1&quality=75" alt="以色列新总理艾森科特下周赴美会晤特朗普"></div><p align="center"><em>以色列新总理艾森科特下周赴美会晤特朗普</em></p>
 
 艾森科特强调，他对哈马斯“不抱任何幻想”，并重申在18个月内彻底瓦解哈马斯实力的目标。
 
@@ -850,7 +894,7 @@
 
 *2026-12-18 22:18｜符祝慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6785446bb330c667cb6ad0827fbaf70522e567ec896f707a37deabb62e17d59d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）"></div><p align="center"><em>日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6785446bb330c667cb6ad0827fbaf70522e567ec896f707a37deabb62e17d59d?w=1200&ssl=1&quality=75" alt="日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）"></div><p align="center"><em>日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）</em></p>
 
 日本 政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件，未来五年军事总支出将提高至66.3万亿日元（约5300亿新元），较2022年的计划增加54%。这是为了推动尖端军事技术研发和更新军备，全面提升防卫能力。文件也提出研究引进核动力潜艇，争取在2027财政年内得出结论。
 
@@ -868,7 +912,7 @@
 
 *2026-12-18 22:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5e72ca87c7dbcdd429c961f9e703cb6b780df90c4070a78e664b1aa85ca6a834%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）"></div><p align="center"><em>欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5e72ca87c7dbcdd429c961f9e703cb6b780df90c4070a78e664b1aa85ca6a834?w=1200&ssl=1&quality=75" alt="欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）"></div><p align="center"><em>欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）</em></p>
 
 欧盟扩大事务专员科斯强调， 乌克兰 必须在法治改革方面取得进展，才能推进其加入 欧盟 的谈判。
 
@@ -895,38 +939,6 @@
 他说：“我们认真看待欧洲农民的关切，并愿意共同寻求各方都能接受的解决方案。”
 
 標籤：欧盟、乌克兰、改革、谈判、农业
-
-
----
-### 为防晶片私运中国 英伟达拟改用租赁模式保留服务器所有权
-
-*2026-12-18 21:51｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英伟达计划使用的租赁模式，可能给整个晶片行业带来重大冲击，使英伟达成为全球人工智能算力的把控者。它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。 （路透社）"></div><p align="center"><em>英伟达计划使用的租赁模式，可能给整个晶片行业带来重大冲击，使英伟达成为全球人工智能算力的把控者。它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。 （路透社）</em></p>
-
-（旧金山彭博电） 英伟达 向海外云计算服务商提出新的合作模式，它将保留美国境外数据中心服务器的所有权，并与云服务商分享收入。
-
-彭博社引述知情者报道，英伟达正寻求与云服务商签订多年期协议，要按新模式使用英伟达最新的Vera Rubin 200晶片。双方的营收分成将取决于云服务商向客户收取的费用，一般是按GPU的每小时租赁费用计算。
-
-知情者说，英伟达的建议是，GPU每小时租金收入的首大约5美元（约6.52新元）归它所有，5美元以上至约8美元的部分归云服务商，再往上则由双方共享；具体分成比例有待披露。
-
-英伟达首席执行长 黄仁勋 上周曾透露准备转用新商业模式，并说此举有助于防止晶片被私运到中国。这个转变可能给整个行业带来重大冲击，使英伟达成为全球 人工智能 （AI） 算力的把控者。
-
-据知情者，英伟达这一新商业模式主要针对Vera Rubin晶片的境外发货，不过英伟达也在探索将新模式应用于美国境内的部分项目。此外，英伟达保留权利，在某些情况下，当数据中心服务器处于闲置状态时，它可以从云服务商手中回租这些服务器。知情者说，新的商业模式仍在商议当中，后续还可能有调整。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f5fc4c9a951fa07aedda2bb57610d0ef706f06c1fed7fd6b23c125f05f007f0&q=75" alt="卢特尼克出席国会听证会 两党议员追问英伟达晶片流入中国"></div><p align="center"><em>卢特尼克出席国会听证会 两党议员追问英伟达晶片流入中国</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8030b185316e9bcc2a09ba9c65b1a48dc16b2bd93f5b18abf56ed369c35e82f1&q=75" alt="鸿海子公司涉走私英伟达高阶晶片到陆港 至少11人被收押"></div><p align="center"><em>鸿海子公司涉走私英伟达高阶晶片到陆港 至少11人被收押</em></p>
-
-这些新举措将彻底改变英伟达在AI供应链中的角色，它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。
-
-英伟达目前还在设法化解当前危机，这场危机源自黄仁勋承认与新加坡云计算服务公司超速国际（Megaspeed）前高管黄乐 发生婚外情 ，而黄乐被美国当局怀疑违规将受管制AI晶片转运至中国，并且涉及间谍活动。
-
-黄仁勋上周在提交美国众议院情报委员会的书面声明中宣布，为防止AI晶片被违规转售或转运，英伟达计划针对区域性云服务商采用新的商业模式。
-
-英伟达的GPU晶片是训练和运行AI模型的主流技术，因此成为立法者和监管机构重点关注的对象。美国以维护国家安全为由，实施出口管制以限制向中国销售先进晶片和半导体制造设备。
-
-標籤：英伟达、晶片、走私、中国、云计算、黄仁勋
 
 
 ---

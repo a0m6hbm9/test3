@@ -28,6 +28,22 @@
 
 
 ---
+### 梁傑財舉殯 多名紐約官員及民眾到場悼念
+
+*2026-12-19 07:59｜澳廣視 TDM（澳門廣播電視）*
+
+美國華裔廚師梁傑財喪禮在紐約舉行，紐約州長、市長以及不少民眾到場悼念。
+
+梁傑財的喪禮當地周五在他生前居住的紐約布魯克林區內，一間殯儀館舉行，館外擺放梁傑財遺像，紐約州長霍楚爾、市長曼達尼及州總檢察長詹姆斯亦分別到場，並在靈堂內向梁傑財的遺照鞠躬致敬。不少民眾攜帶鮮花到殯儀館弔唁，有警員在場維持秩序。
+
+梁傑財多名親屬包括11歲的兒子，早前獲美國發簽證已抵達當地並出席喪禮，梁傑財的表弟吳繼明感謝各地民眾透過捐款、遊行、守夜及公開發聲支持家屬，又呼籲社會以實際行動彰顯公義，並宣布成立非牟利組織，援助暴力案件受害者。霍楚爾表示，將會支持梁傑財的家人，曼達尼則承諾將為他伸張正義。
+
+在公眾瞻仰和室外公開悼念及致辭結束後，梁傑財的家屬舉行私人告別儀式，其後梁傑財的靈柩送到斯塔滕島的海濱墓園安葬。
+
+42歲的梁傑財11月底在紐約地鐵站，遭三名青少年圍毆導致重傷，延至今月初不治，事件引起廣泛關注，華人等社群敦促嚴懲兇徒，17歲被告早前否認謀殺等控罪，另外兩名未成年被告由家事法庭審理，其中涉案15歲少女有條件獲釋候審。
+
+
+---
 ### 梁杰財舉殯  紐約州長等逾百人悼念
 
 *2026-12-19 07:47｜澳廣視 TDM（澳門廣播電視）*
@@ -184,13 +200,13 @@
 
 *2026-12-18 23:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3239846d3b0bafd2238500960c496b72.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3239846d3b0bafd2238500960c496b72.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e94df3fd90144b81c1e9112657d578ee.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe94df3fd90144b81c1e9112657d578ee.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b8d3bbebca5fc8039f0bebbd3b8862fc.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb8d3bbebca5fc8039f0bebbd3b8862fc.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/31855f40f698eef3c12d5dc7beafdf25.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F31855f40f698eef3c12d5dc7beafdf25.jpg&q=75"></div>
 
 (澳門電台消息) 澳門原創劇場 《崗頂望角》舉行開幕儀式及專場首演。
 
@@ -472,15 +488,15 @@
 
 *2026-12-18 19:01｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F282dd4366f4666ca5c801e749c8098b6.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/282dd4366f4666ca5c801e749c8098b6.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F43d14bce48b85a561c2df3425df5ef4d.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/43d14bce48b85a561c2df3425df5ef4d.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9fa362cdfd91eda035259713c1ae42f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9fa362cdfd91eda035259713c1ae42f.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8dd4c2760d0360d4847d414634b0a5c3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8dd4c2760d0360d4847d414634b0a5c3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1fc33b09122e649a209547b4916a108f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1fc33b09122e649a209547b4916a108f.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 琴澳建築業技能培訓基地合作框架協議簽約暨聯合掛牌儀式在橫琴舉行，雙方將推進“一體化培訓、一次考核、結果互認”，為兩地建築從業人員跨境就業提供資質支撐。
 
@@ -718,7 +734,7 @@
 
 *2026-12-18 17:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2894823e727c657828bd9b250f0e5ee7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2894823e727c657828bd9b250f0e5ee7.jpg&q=75"></div>
 
 (澳門電台消息) 初級法院表示，關於嫌犯區錦新被起訴觸犯國安法等犯罪的案件，初級法院刑事法庭已於 11月 6日作出一審有罪裁判。檢察院及嫌犯區錦新分別就相關裁決向初級法院提起上訴。
 
@@ -733,13 +749,3 @@
 經濟及科技發展局與內地科技企業簽署備忘錄，期望推動具身智能在旅遊、醫療等場景落地應用。
 
 有內地科技企業來澳舉辦合作伙伴大會，並舉行澳門科學館智能科技廳具身智能體驗發布儀式。經科局表示，政府會持續完善政策與服務配套，營造開放包容、與國際接軌的科創生態。主辦的科企表示，澳門有成熟的文旅應用場景，加上澳琴聯動優勢，為具身智能的落地發展提供基礎，將推出適合本地需要的產品方案。
-
-
----
-### 奧林匹克停車場運動空間改建料明年開展
-
-*2026-12-18 17:00｜澳廣視 TDM（澳門廣播電視）*
-
-奧林匹克體育中心臨時停車場改建為多用途運動空間相關工作，預計明年開展。
-
-文化體育局回覆議員李靜儀書面質詢時指，相關運動空間計劃設置籃球場、五人足球場、匹克球場等，同時兼顧不同年齡層的需求，打造多元化的運動環境。又引述交通事務局表示，現時有多條巴士線及輕軌途經該區，並會針對大型活動加密班次，周邊已有黑橋街及松樹尾公共停車場，便利居民出行。

@@ -1,3 +1,13 @@
+### Trump calls Taiwan-made chips 'made in China'
+
+*2026-12-19 00:08*
+
+In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as "made in China."
+
+標籤：News
+
+
+---
 ### Luigi Mangione sentenced to 35 years over healthcare CEO killing
 
 *2026-12-18 21:30*
@@ -185,16 +195,6 @@ The US House of Representatives and Senate have approved a bill to keep Chinese 
 UN Secretary-General Antonio Guterres' term ends in two weeks. Despite having a year to decide, the Security Council still hasn't agreed on a successor. How did we get here, and what happens next?
 
 標籤：World
-
-
----
-### India news: West Bengal coal mine blast toll rises to 42
-
-*2026-12-18 08:20*
-
-Three people have been arrested, and the rescue chief says hope of finding survivors is fading. Meanwhile, PM Modi and Ukrainian President Zelenskyy discussed peace efforts. DW has the latest.
-
-標籤：News
 
 
 ---

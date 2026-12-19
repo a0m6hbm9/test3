@@ -1,8 +1,8 @@
 ### Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
 
-*2026-12-18 22:41*
+*2026-12-18 23:54*
 
-The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.
+Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
 
 
 ---
@@ -78,11 +78,11 @@ Train services were temporarily suspended, Russia's transport ministry said, but
 
 
 ---
-### Rihanna says her 'spirit just fell out of my body' during shooting at her house
+### 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony
 
-*2026-12-18 20:23*
+*2026-12-18 23:55*
 
-In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.
+The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.
 
 
 ---

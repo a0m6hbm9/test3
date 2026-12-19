@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-18T23:07:20+00:00</updated>
+  <updated>2026-12-18T23:55:21+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</title>
-    <updated>2026-12-18T22:41:40+00:00</updated>
-    <content type="html"><![CDATA[<p>The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.
+    <updated>2026-12-18T23:54:54+00:00</updated>
+    <content type="html"><![CDATA[<p>Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.</summary>
-    <published>2026-12-18T22:41:40+00:00</published>
+    <summary>Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.</summary>
+    <published>2026-12-18T23:54:54+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss]]></id>
@@ -112,13 +112,13 @@
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Rihanna says her 'spirit just fell out of my body' during shooting at her house</title>
-    <updated>2026-12-18T20:23:54+00:00</updated>
-    <content type="html"><![CDATA[<p>In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.
+    <title>'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony</title>
+    <updated>2026-12-18T23:55:21+00:00</updated>
+    <content type="html"><![CDATA[<p>The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.</summary>
-    <published>2026-12-18T20:23:54+00:00</published>
+    <summary>The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.</summary>
+    <published>2026-12-18T23:55:21+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss]]></id>

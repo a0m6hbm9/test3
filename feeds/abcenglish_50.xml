@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T23:37:41+00:00</updated>
+  <updated>2026-12-19T00:07:50+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736</id>
+    <title>Live: Head eyeing another Adelaide Oval ton as Aussies resume on day three</title>
+    <updated>2026-12-19T00:07:50+00:00</updated>
+    <author>
+      <name>Chris De Silva, Dean Bilton, and Henry Hanson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Travis Head and Steve Smith resume on day three, hoping to push Australia towards New Zealand's first-innings score of 384. Follow live.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736"/>
+    <summary>Travis Head and Steve Smith resume on day three, hoping to push Australia towards New Zealand's first-innings score of 384. Follow live.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-19T00:07:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/man-with-disability-homeless-broome-wa/107516238</id>
+    <title>Man with disability homeless after prison release</title>
+    <updated>2026-12-19T00:02:35+00:00</updated>
+    <author>
+      <name>Ruby Littler</name>
+    </author>
+    <content type="html"><![CDATA[<p>A disabled WA man's care provider says his case highlights a lack of support within the justice system.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/man-with-disability-homeless-broome-wa/107516238"/>
+    <summary>A disabled WA man's care provider says his case highlights a lack of support within the justice system.</summary>
+    <category term="Disabilities"/>
+    <category term="Homelessness"/>
+    <published>2026-12-19T00:02:35+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/teenager-injured-21yo-dead-fatal-motorbike-crash-herdsmans-cove/107519696</id>
     <title>Rider dies, 15yo passenger injured in motorbike and bus collision</title>
@@ -251,7 +281,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/kgari-fraser-island-naming-lnp-one-nation-voters/107512052</id>
-    <title>LNP's 'code' to One Nation voters dressed up as community consultation</title>
+    <title>Proposed renaming of island in One Nation 'epicentre' turns heads</title>
     <updated>2026-12-18T21:06:55+00:00</updated>
     <author>
       <name>Alex Brewster</name>
@@ -351,35 +381,5 @@
     <category term="Food and Beverage Processing Industry"/>
     <category term="Agriculture"/>
     <published>2026-12-18T19:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/simon-pearce-city-football-group-football-australia/107513822</id>
-    <title>The questions Australian football's leaders don't want to answer</title>
-    <updated>2026-12-18T19:26:44+00:00</updated>
-    <author>
-      <name>Myles Houlbrook-Walk</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australia's football administrators are facing questions over their silence after a report delivered damning findings about one of the sport's most influential local figures.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/simon-pearce-city-football-group-football-australia/107513822"/>
-    <summary>Australia's football administrators are facing questions over their silence after a report delivered damning findings about one of the sport's most influential local figures.</summary>
-    <category term="Australia Soccer"/>
-    <category term="Soccer"/>
-    <category term="Sport"/>
-    <published>2026-12-18T19:26:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/sara-duterte-impeachment-explained/107519054</id>
-    <title>Filipino political dynasty on its knees after impeachment trial</title>
-    <updated>2026-12-18T19:13:57+00:00</updated>
-    <author>
-      <name>Tim Swanston</name>
-    </author>
-    <content type="html"><![CDATA[<p>The conviction of outspoken Vice-President Sara Duterte will have big consequences for the Philippines and the region.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/sara-duterte-impeachment-explained/107519054"/>
-    <summary>The conviction of outspoken Vice-President Sara Duterte will have big consequences for the Philippines and the region.</summary>
-    <category term="World Politics"/>
-    <published>2026-12-18T19:13:57+00:00</published>
   </entry>
 </feed>
