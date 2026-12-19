@@ -1,3 +1,77 @@
+### https://youtu.be/kGeP-DzD4gM?si=u9wqXpcdhSBHxKWL
+
+*2026-12-19 14:01｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/kGeP-DzD4gM?si=u9wqXpcdhSBHxKWL
+
+
+---
+### @All 封鎖再加入領咖啡！
+
+*2026-12-19 13:55｜Cofacts 真的假的（社群查核資料）*
+
+@All 封鎖再加入領咖啡！
+
+🎄❤️愛．Sharing聖誕好禮分享❤️🎄
+
+🔗https://i-sharing-holiday-2026-part4.prod.linebot-tech.com/line-auth?from=line-pm1217
+
+先封鎖官方Line，再點第2個連結，第2個連結會叫你解除封鎖，解除以後秒領到拿鐵
+
+
+---
+### iSharing
+
+*2026-12-19 13:53｜Cofacts 真的假的（社群查核資料）*
+
+iSharing
+
+愛·Sharing
+
+2026
+
+贊助・最近瀏覽過.
+
+愛·Sharing 限時限量15萬杯咖· 查看更多
+
+愛·Sharing
+
+2026
+
+加入 愛·Sharing
+
+LINE官方帳號
+
+**CITY CAFE
+
+中杯熱拿鐵
+
+PRAGUE
+
+前往加入 ▶
+
+愛·Sharing 2026
+
+瞭解詳情
+
+
+---
+### https://youtu.be/tUtg3YmcXaU?si=-ChjbRVZI4o01hfN
+
+*2026-12-19 13:48｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/tUtg3YmcXaU?si=-ChjbRVZI4o01hfN
+
+
+---
+### https://www.storm.mg/lifestyle/11192104
+
+*2026-12-19 13:44｜Cofacts 真的假的（社群查核資料）*
+
+https://www.storm.mg/lifestyle/11192104
+
+
+---
 ### 確保您的帳號不受限，請立即確認近期活動。
 
 *2026-12-19 13:25｜Cofacts 真的假的（社群查核資料）*
@@ -873,51 +947,3 @@ Xuan：請再問你是這跟公司跟銀行不一樣對不對？
 幫你和銀行代辦。
 
 好。
-
-
----
-### https://www.facebook.com/share/v/1CgZn17YCn/?mibextid=wwXIfr
-
-*2026-12-19 04:21｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1CgZn17YCn/?mibextid=wwXIfr
-
-
----
-### 因為一個人只能申請一次免息 你這邊填寫下送件需要的資料   我幫你整理送件審核下援助貸款額度   看下你自己這邊最高可以申請多少喔
-
-*2026-12-19 04:04｜Cofacts 真的假的（社群查核資料）*
-
-因為一個人只能申請一次免息 你這邊填寫下送件需要的資料 我幫你整理送件審核下援助貸款額度 看下你自己這邊最高可以申請多少喔
-
-
----
-### 1.姓名
-
-*2026-12-19 04:04｜Cofacts 真的假的（社群查核資料）*
-
-1.姓名：
-
-2.出生年月日：
-
-3.身分證件字號：
-
-4.電話號碼：
-
-5.信箱：
-
-
----
-### 好的可以接受的話 我先幫你做一個初步評估 大概抓一下看看額度有多少 如果審核下來有額度 我這邊才能去幫你申請撥款
-
-*2026-12-19 04:04｜Cofacts 真的假的（社群查核資料）*
-
-好的可以接受的話 我先幫你做一個初步評估 大概抓一下看看額度有多少 如果審核下來有額度 我這邊才能去幫你申請撥款
-
-
----
-### https://youtube.com/shorts/vzaAgiphnR0?si=yiuDX0b1tquDgfsi
-
-*2026-12-19 04:03｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/vzaAgiphnR0?si=yiuDX0b1tquDgfsi

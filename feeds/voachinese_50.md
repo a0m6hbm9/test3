@@ -12,13 +12,13 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75" alt="Image 14: 菲律宾副总统萨拉·杜特尔特遭弹劾免职"></div><p align="center"><em>Image 14: 菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 16: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div><p align="center"><em>Image 16: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75" alt="Image 16: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div><p align="center"><em>Image 16: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/c708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 18: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦"></div><p align="center"><em>Image 18: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 18: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦"></div><p align="center"><em>Image 18: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 20: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 20: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75" alt="Image 20: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 20: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 22: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 22: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 22: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 22: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 24: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会"></div><p align="center"><em>Image 24: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会</em></p>
 
@@ -702,7 +702,7 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 2026年12月18日 02:46
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b4e1027b-84a6-47c7-10ea-08df3f223b28_cx0_cy3_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：美国华盛顿特区国会大厦外景。(2026年9月1日)"></div><p align="center"><em>Image 9: 资料照片：美国华盛顿特区国会大厦外景。(2026年9月1日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb4e1027b-84a6-47c7-10ea-08df3f223b28_cx0_cy3_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：美国华盛顿特区国会大厦外景。(2026年9月1日)"></div><p align="center"><em>Image 9: 资料照片：美国华盛顿特区国会大厦外景。(2026年9月1日)</em></p>
 
 资料照片：美国华盛顿特区国会大厦外景。(2026年9月1日)
 
@@ -1406,7 +1406,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 2026年12月17日 02:32
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/eb415ef9-5270-47fb-9433-5b283f13712c_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 在美国佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团(G20)领导人峰会期间，美国总统唐纳德·特朗普在第二次全体会议上与日本首相高市早苗握手。(2026年12月15日)"></div><p align="center"><em>Image 9: 在美国佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团(G20)领导人峰会期间，美国总统唐纳德·特朗普在第二次全体会议上与日本首相高市早苗握手。(2026年12月15日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Feb415ef9-5270-47fb-9433-5b283f13712c_w1023_r1_s.jpg&q=75" alt="Image 9: 在美国佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团(G20)领导人峰会期间，美国总统唐纳德·特朗普在第二次全体会议上与日本首相高市早苗握手。(2026年12月15日)"></div><p align="center"><em>Image 9: 在美国佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团(G20)领导人峰会期间，美国总统唐纳德·特朗普在第二次全体会议上与日本首相高市早苗握手。(2026年12月15日)</em></p>
 
 在美国佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团(G20)领导人峰会期间，美国总统唐纳德·特朗普在第二次全体会议上与日本首相高市早苗握手。(2026年12月15日)
 
@@ -1480,7 +1480,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 2026年12月16日 04:05
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F84400f2e-998d-47b7-e6f8-08df3f2283ee_cx0_cy8_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 美国总统唐纳德·特朗普与越南国家主席苏林在佛罗里达州多拉尔市的特朗普国家多拉尔度假村（Trump National Doral resort）举行双边签署仪式，期间两人共同展示了一份已签署的文件。（2026年12月14日）"></div><p align="center"><em>Image 9: 美国总统唐纳德·特朗普与越南国家主席苏林在佛罗里达州多拉尔市的特朗普国家多拉尔度假村（Trump National Doral resort）举行双边签署仪式，期间两人共同展示了一份已签署的文件。（2026年12月14日）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F84400f2e-998d-47b7-e6f8-08df3f2283ee_cx0_cy8_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 美国总统唐纳德·特朗普与越南国家主席苏林在佛罗里达州多拉尔市的特朗普国家多拉尔度假村（Trump National Doral resort）举行双边签署仪式，期间两人共同展示了一份已签署的文件。（2026年12月14日）"></div><p align="center"><em>Image 8: 美国总统唐纳德·特朗普与越南国家主席苏林在佛罗里达州多拉尔市的特朗普国家多拉尔度假村（Trump National Doral resort）举行双边签署仪式，期间两人共同展示了一份已签署的文件。（2026年12月14日）</em></p>
 
 美国总统唐纳德·特朗普与越南国家主席苏林在佛罗里达州多拉尔市的特朗普国家多拉尔度假村（Trump National Doral resort）举行双边签署仪式，期间两人共同展示了一份已签署的文件。（2026年12月14日）
 
@@ -1590,7 +1590,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-12-11 21:18｜锺辰芳*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261214030331im_/https:/gdb.voanews.com/1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg?w=800&quality=75" alt="台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261214030331im_%2Fhttps%3A%2Fgdb.voanews.com%2F1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg&q=75" alt="台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
 
 由美国国务院组织的一个太空产业考察团本星期访问了台湾，与台湾政府和产业界领袖会晤，探讨如何强化美台商业太空领域的合作。台湾副总统萧美琴在会晤代表团时表示，太空领域对台湾安全至关重要，尤其是台湾对外连结的海底电缆经常遭到“蓄意破坏”，太空通讯对台湾强化韧性通讯与备援能力更是关键一环。
 
@@ -1632,7 +1632,7 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 2026年12月12日 05:02
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4091ff75-a976-4003-c387-08df3efe370f_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)"></div><p align="center"><em>Image 9: 资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4091ff75-a976-4003-c387-08df3efe370f_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)"></div><p align="center"><em>Image 9: 资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)</em></p>
 
 资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)
 
@@ -2416,7 +2416,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 2026年12月16日 07:16
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2751c197-97c5-447e-ba0a-6d7ecbdad006_cx0_cy8_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密特朗普多拉尔国家度假中心举行。(2026年12月15日）"></div><p align="center"><em>Image 9: 二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密特朗普多拉尔国家度假中心举行。(2026年12月15日）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2751c197-97c5-447e-ba0a-6d7ecbdad006_cx0_cy8_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密特朗普多拉尔国家度假中心举行。(2026年12月15日）"></div><p align="center"><em>Image 9: 二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密特朗普多拉尔国家度假中心举行。(2026年12月15日）</em></p>
 
 二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密特朗普多拉尔国家度假中心举行。(2026年12月15日）
 

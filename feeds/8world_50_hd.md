@@ -1,3 +1,93 @@
+### 疑用AI生成脚踏车骑士举牌抗议图 警方接报展开调查
+
+*2026-12-19 21:36｜8world*
+
+摘要：社交媒体流传疑似利用AI生成的图片，画面中多名脚踏车骑士在丹那美拉海岸路举牌抗议，有网民担心图片误导公众而报警。
+
+警方回复《8视界新闻网》询问时证实接获报案，调查工作正在进行中。
+
+涉事贴文一度更换图片，如今已撤下所有图片，仅保留文字，并出现人工智能内容标签。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Ftanah_merah.png%3Fitok%3Dy31RRLFB&q=75" alt="疑用AI生成脚踏车骑士举牌抗议图（左图），原贴文一度更换图片，如今仅剩文字（右图）。（图：Facebook）"></div>
+
+疑用AI生成脚踏车骑士举牌抗议图（左图），原贴文一度更换图片，如今仅剩文字（右图）。（图：Facebook）
+
+社交媒体近日流传一则贴文，附上疑似利用人工智能（AI）生成的图片，画面中多名脚踏车骑士在丹那美拉海岸路举牌抗议。有民众担心图片误导公众而报警。涉事贴文如今已撤下所有图片，并出现人工智能内容标签。
+
+社交媒体Facebook专页Anywherenewsupdate星期一（14日）发布一则有关丹那美拉海岸路脚踏车骑士安全问题的贴文，并附上一张图片，显示十多名脚踏车骑士聚集在路旁，其中一些人手持标语牌。
+
+有标语牌要求当局拓宽脚踏车道，而不是增设护栏，也有标语牌要求脚踏车骑士为脚踏车注册、购买保险及缴付路税。
+
+一名自称是Zhivko Girginov的公众看到贴文后，怀疑图片是利用人工智能生成的，于星期二（15日）报警，
+
+他担心有关图片误导公众，让人误以为本地脚踏车骑士曾参与未经批准的示威活动。
+
+他认为，这也可能损害脚踏车骑士群体的形象，加剧不同公路使用者之间的对立。他也联系涉事专页的管理员，要求对方撤下贴文。
+
+涉事贴文随后更换图片，原本聚集在路旁举牌的人群不见了，取而代之的是一张显示十多辆脚踏车的图片，疑似也是利用人工智能生成的。
+
+《8视界新闻网》今天（19日）查看有关贴文时，发现图片已被撤下，只剩下文字内容，贴文也出现了“AI content”（人工智能内容）的标签。
+
+丹那美拉海岸路的脚踏车骑士安全问题近期备受关注。
+
+《8视界新闻网》曾经报道 ，一名24岁男骑士在这条道路同一辆倾斗罗厘发生车祸后身亡，死者后来 证实是24岁的铁人三项国手 。
+
+標籤：人工智能、抗议、脚踏车骑士、AI Content、protest、cyclists、Tanah Merah
+
+
+---
+### 19岁马国女子疑被骗赴台后失联 陌生人向家属索讨近2.5万元
+
+*2026-12-19 21:36｜8world*
+
+摘要：马来西亚19岁华裔女子黄鑫汇6日称赴吉隆坡受训后离家，疑转赴台湾工作，并自15日起失联。
+
+父亲称，有陌生人指她拿走8万令吉并要求家属赔偿；女儿曾称赴台工作后怀疑涉及诈骗，离开时未带护照。
+
+家属已报警并要求查出境记录，警方要求21日跟进；父亲不排除赴台湾报警寻人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3D_k2OA0qz&q=75" alt="马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。（图：社交媒体）"></div>
+
+马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。（图：社交媒体）
+
+马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。有人联系家属，声称被她拿走8万令吉（约2万4888新元），要求家属赔偿。父亲担心女儿可能遭诈骗集团控制，已向警方报案求助。
+
+综合马国媒体《星洲日报》和《东方日报》报道，失联女子黄鑫汇于本月6日告诉家人要到吉隆坡受训，随后离家，但没有交代受训详情。
+
+她的父亲黄进华透露，自己于本月8日接获陌生来电，对方声称女儿拿走8万令吉（约2万4888新元）后失联，要求家人设法找到她，以处理相关事宜。
+
+他说：“当时，女儿声称WhatsApp无法使用，因此我们改用Instagram与她联络，而她也否认涉及相关事件。”
+
+黄进华察觉情况不对劲，告诉女儿要到吉隆坡接她回家，女儿这才透露自己已前往台湾工作。
+
+据女儿所述，她通过网络找到一份在台湾的工作，却在抵达当地隔天察觉情况有异，怀疑工作涉及诈骗活动，于是与朋友一同离开。
+
+由于离开工作场所时没有带走护照，她声称需要补办证件，并承诺于前天（17日）返回马国。然而，家人自周二（15日）已完全无法联系上她，她也没有如期返马。
+
+黄进华透露，父女俩平时多通过视讯通话联系，但女儿这次大多只通过文字讯息和电话与家人沟通，即使接通视讯，也在短短数秒后中断。此外，女儿传来的讯息还出现繁体字，与她平时的书写习惯不同。
+
+黄进华表示，女儿平时与家人关系良好，外出或转换工作都会告知家人。女儿失联前一周，父女俩还曾一起吃饭和打球，因此这次突然失去联系，令他十分担忧。
+
+家人也曾再次联系声称女儿拿走8万令吉的人，但对方无法出示相关证据，家属也无法确认对方是否别有所图。
+
+黄进华目前已报警，并要求查询女儿的出境记录，希望尽快确认她是否已离开马国，以及是否身在台湾。
+
+警方要求家属下周一（21日）再到警局跟进案件。黄进华也不排除亲自前往台湾报警及寻找女儿。
+
+黄进华希望台湾民众协助留意女儿的下落，并透露女儿身高约162公分，身材微胖，且有一颗虎牙。
+
+標籤：失联、求职骗局、马来西亚、台湾
+
+
+---
 ### 调查：泰国逾七成警员负债 人均欠债约4万2000新元
 
 *2026-12-19 21:07｜8world*
@@ -12,7 +102,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_210714.png?w=1200&ssl=1&quality=75" alt="泰国警察。（图：路透社）"></div><p align="center"><em>泰国警察。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_210714.png%3Fitok%3DdsQh6RrJ&q=75" alt="泰国警察。（图：路透社）"></div><p align="center"><em>泰国警察。（图：路透社）</em></p>
 
 调查显示，泰国超过七成的警务人员负债，平均每名负债人员欠债近110万泰铢，约相等于4万2000新元。
 
@@ -29,10 +119,6 @@
 当局探讨的措施包括争取低息资金，以降低储蓄合作社的借贷成本、提高警务人员的理财知识，以及培养良好的理财习惯。
 
 泰国基层警员的基本起薪为8610泰铢，约相等于327新元；初级警官的基本起薪则为1万2530泰铢，约相等于476新元。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：泰国警察、负债、debts、警务人员
 
@@ -54,7 +140,7 @@ Aldi称部分内部和供应商系统受影响，但客户资料与供应链未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/06/screenshot_2026-11-06_093725.png?w=1200&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2Fscreenshot_2026-11-06_093725.png%3Fitok%3Dt6ezqDZd&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 澳大利亚又有两家连锁零售商遭遇网络攻击。
 
@@ -88,7 +174,7 @@ Aldi称部分内部和供应商系统受影响，但客户资料与供应链未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_205803.png?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_205803.png%3Fitok%3DTtXebqze&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 香港儿童医院一名在加护病房留医的三岁女童被误喂另一名病童的配方奶。医护人员约两小时后才发现失误，随即抽走女童胃内的残余奶液。女童目前情况稳定。
 
@@ -97,10 +183,6 @@ Aldi称部分内部和供应商系统受影响，但客户资料与供应链未�
 院方指出，误用的配方奶脂肪含量较高，但不会对女童的身体造成即时或长远影响。女童接受详细检查和验血后，结果未见异常，也没有出现任何不良症状。
 
 院方调查发现，病房人员没有按照既定程序核对配方奶容器标签上的病人资料。医疗团队已同女童家长会面，解释事发经过并道歉。院方也已要求前线医护人员严格遵守派发配方奶的程序。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：加护病房、女童、formula milk、配方奶粉
 
@@ -120,7 +202,7 @@ Aldi称部分内部和供应商系统受影响，但客户资料与供应链未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/update%20PM%20Wong.png?w=1200&ssl=1&quality=75" alt="总理“随你问”：不当总理的话 我会做音乐人。（图：Facebook/总理）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fupdate%2520PM%2520Wong.png%3Fitok%3D9RNq_CUY&q=75" alt="总理“随你问”：不当总理的话 我会做音乐人。（图：Facebook/总理）"></div>
 
 总理“随你问”：不当总理的话 我会做音乐人。（图：Facebook/总理）
 
@@ -150,10 +232,6 @@ Aldi称部分内部和供应商系统受影响，但客户资料与供应链未�
 
 当被问及自己奉行的人生座右铭时，总理回答：“永不停止学习，不断进步，并在所做的每一件事情上精益求精。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：黄循财、黄循财总理、Lawrence Wong、Ask Me Anything
 
 
@@ -172,7 +250,7 @@ Aldi称部分内部和供应商系统受影响，但客户资料与供应链未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/tampines_mall_1.jpg?w=1200&ssl=1&quality=75" alt="不少公众赶在圣诞前的最后一个周末完成购物清单。（图：淡滨尼广场）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Ftampines_mall_1.jpg%3Fitok%3DSm6CDyom&q=75" alt="不少公众赶在圣诞前的最后一个周末完成购物清单。（图：淡滨尼广场）"></div>
 
 不少公众赶在圣诞前的最后一个周末完成购物清单。（图：淡滨尼广场）
 
@@ -206,10 +284,6 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 
 陈美娘说：“我们持续优化和调整商场的商户组合，以迎合消费者不断变化的需求，保持商场的吸引力，并在满足日常生活需求与提升生活品质的消费选择之间取得平衡。这包括引进首次进驻本地市场的品牌、多元化的餐饮概念，以及鼓励顾客探索新事物的特色零售体验。“
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：圣诞节购物、圣诞节、直播带货、零售业
 
 
@@ -228,25 +302,29 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/tangyuan_unclesam_all.jpg?w=1200&ssl=1&quality=75" alt="裹上黑芝麻粉或紫薯椰丝（左下），或用姜汤撞燕麦奶（左上），居家业者汤圆玩出新花样。（图：黄秋怡）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Ftangyuan_unclesam_all.jpg%3Fitok%3DkRlt51k5&q=75" alt="裹上黑芝麻粉或紫薯椰丝（左下），或用姜汤撞燕麦奶（左上），居家业者汤圆玩出新花样。（图：黄秋怡）"></div>
 
 裹上黑芝麻粉或紫薯椰丝（左下），或用姜汤撞燕麦奶（左上），居家业者汤圆玩出新花样。（图：黄秋怡）
 
 冬至将至，汤圆不只能煮甜汤，还能裹上陈皮或椰丝干吃，或搭配燕麦奶享用。有居家食品业者凭创新吃法打开销路，订单已排到本月25日。牛车水商联会也趁着周末，首次举办较大规模的汤圆工作坊，吸引更多年轻人参与，参与者约三分之一是年轻人。 晶莹剔透的夹心小汤圆，裹上黑芝麻和陈皮，或是紫薯和烘烤过的椰丝，一口一颗刚刚好。除了三种口味的干汤圆，经营居家甜品生意的“森姆叔叔（Uncle Sam）”，今年也推出创新汤底，包括桃胶燕麦姜奶、黑芝麻燕麦奶、冬瓜姜汤和桂花糖水。 “森姆叔叔”陈泗铭说，冬至限定汤圆推出后，顾客预定需求超出他接单能力两到三成，冬至当天更是超出四到五成，但他只能接下约200份汤圆的订单。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/tangyuan_unclesam.jpg?w=1200&ssl=1&quality=75" alt="陈泗铭指居家生意受空间和人手限制，只能接下一定数量的订单。（图：黄秋怡）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Ftangyuan_unclesam.jpg%3Fitok%3DaLmHqD2z&q=75" alt="陈泗铭指居家生意受空间和人手限制，只能接下一定数量的订单。（图：黄秋怡）"></div>
 
 陈泗铭指居家生意受空间和人手限制，只能接下一定数量的订单。（图：黄秋怡）
 
 陈泗铭说：“去年还有类似中央厨房的制作空间，今年则改在家中制作，但居家厨房很小，我没有很大的位子，所以我今年做的就是预订，每天限定可以制作多少，目前到12月25日的订单都满了。” 除了订购汤圆，也有家庭邀请业者开班授课，希望尝试制作不同的汤底和使用不同的馅料，重温小时候一家大小一起搓汤圆的乐趣。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/tangyuan_chinatown_kid.jpeg?w=1200&ssl=1&quality=75" alt="看着亲手制作的汤圆在斑斓叶姜汤中翻滚，小朋友们迫不及待地想品尝自己的“劳动成果”。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Ftangyuan_chinatown_kid.jpeg%3Fitok%3D1BrVbvcf&q=75" alt="看着亲手制作的汤圆在斑斓叶姜汤中翻滚，小朋友们迫不及待地想品尝自己的“劳动成果”。"></div>
 
 看着亲手制作的汤圆在斑斓叶姜汤中翻滚，小朋友们迫不及待地想品尝自己的“劳动成果”。
 
 这份亲手搓汤圆的乐趣，星期六（19日）也在牛车水史密斯街上演。不少家庭特意前来参加冬至庆祝活动，围在一起，将糯米面团搓成一颗颗圆滚滚的汤圆。 有小朋友展示自己的成果，直言迫不及待想吃亲手制作的汤圆；也有年轻男子趁着冬至前来学艺，希望学会后做给妻子吃。 牛车水商联会表示，今天上午和下午举行的两场汤圆制作工作坊，共吸引约80人报名，参加者年龄介于5岁到75岁，也有外籍人士前来体验冬至习俗。 工作坊参加者当中约三分之一是年轻人。一名带妻子前来搓汤圆的男子笑着说：“下周冬至要吃汤圆，所以特意来学，学会之后做给老婆吃。” 刚退休的郭慧玲（60岁）平时都在超市购买冷冻汤圆，这是她首次尝试亲手揉面团、搓汤圆。她受访时说：“心情很愉快，大家都玩得很开心。” 来自日本的範子（55岁）则是同在本地工作的丈夫结伴参加工作坊。两人首次品尝搭配斑斓叶姜汤的汤圆，範子大赞汤底香气浓郁，还打算日后在家尝试制作。 牛车水商联会今年在史密斯街举办冬至庆祝活动，除了搓汤圆，也安排冬至主题猜谜活动、传统手工布袋制作工作坊，以及京剧和粤剧表演。
 
 为了让传统节庆更贴近年轻一代，牛车水商联会上周（12日）也尝试将时下流行的抹茶元素融入汤圆工作坊，制作红豆夹心抹茶汤圆。 牛车水商联会执行董事林玉璇表示，灵感来自家中喜爱抹茶的晚辈。她指出，近年来观察到有更多年轻人和青少年前来牛车水，也有年轻人穿上卡峇雅拍照，并分享到社交媒体。 林玉璇说：“圆形的汤圆象征圆满，希望通过节庆活动，让亲朋好友有机会相聚，在体验传统文化的同时，也为牛车水留下更多美好回忆。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Ftangyuan_chinatown_75yoparents.jpg%3Fitok%3D2m8cak3Q&q=75" alt="林先生（右二）带着两位75岁的父母来参加工作坊，一家人均首次亲手制作汤圆。（图：黄秋怡）"></div>
+
+林先生（右二）带着两位75岁的父母来参加工作坊，一家人均首次亲手制作汤圆。（图：黄秋怡）
 
 標籤：汤圆、冬至、tangyuan、牛车水、居家业者、创新
 
@@ -266,7 +344,7 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/JRL%20rail%20final.png?w=1200&ssl=1&quality=75" alt="裕廊区域线列车首次在轨道上自行行驶测试。（截图：Facebook/陆路交通管理局）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2FJRL%2520rail%2520final.png%3Fitok%3DoCBZ5S0Z&q=75" alt="裕廊区域线列车首次在轨道上自行行驶测试。（截图：Facebook/陆路交通管理局）"></div>
 
 裕廊区域线列车首次在轨道上自行行驶测试。（截图：Facebook/陆路交通管理局）
 
@@ -281,10 +359,6 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 陆交局也在社媒帖文中说：“每一次微小的进展，都让我们离迎接大家乘车又近了一步！”
 
 裕廊区域线是我国第七条地铁线，全长24公里，将设有25个地铁站，服务西部现有地区及未来的发展区，并加强裕廊工业区、裕廊创新区（Jurong Innovation District）以及南洋理工大学等地的交通衔接。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：裕廊区域线、Jurong Region Line
 
@@ -304,7 +378,7 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/10/11/000_33xn2hh.jpg?w=1200&ssl=1&quality=75" alt="美国参议院民主党领袖舒默。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F10%2F11%2F000_33xn2hh.jpg%3Fitok%3DIEQE2lYB&q=75" alt="美国参议院民主党领袖舒默。（图：法新社）"></div>
 
 美国参议院民主党领袖舒默。（图：法新社）
 
@@ -317,10 +391,6 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 其他初步议程也包括如何应对数据中心日益增长的电力需求、限制总统特朗普在伊朗的军事行动、调整移民执法措施、禁止国会议员和总统买卖股票，以及扩大医疗保健服务的覆盖范围。
 
 民主党也计划遏制特殊利益集团通过资金影响选举，并致力修复美国和盟友的关系。舒默指特朗普政府导致美国和盟友的关系疏远。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：民主党、参议院、舒默、Chuck Schumer
 
@@ -351,10 +421,6 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 “每次使用10到15分钟，大约可以用100次。使用后让桑拿室休息半小时，打开门,关掉炉子，它就会重新冻结。”
 
 酒店每年从12月中旬营业到隔年3月底。当春回大地,冰雪渐渐消融，酒店也将随之消失，静待下一个冬季，以崭新的面貌再度呈现。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：冰雪、酒店、芬兰、Hotel
 
@@ -390,91 +456,7 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 
 事故正值圣诞节假期出行高峰，不少德国民众乘搭火车返乡同家人团聚，而这条经汉诺威连接柏林和德国西部的铁路路线，是许多民众出行的主要通道之一。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：高速列车、相撞、德国柏林、high-speed trains
-
-
----
-### BTS马国演唱会后有人染流感冠病 马国卫生部：未必在现场感染
-
-*2026-12-19 17:12｜8world*
-
-摘要：BTS本月12日和13日在吉隆坡办两场演唱会后，有观众确诊流感或冠病。
-
-马国卫生部说，病例不能直接归因于演唱会，患者可能在演唱会前后的其他时间感染。
-
-卫生部指流感和冠病未达警戒水平；有症状者应留家、避开人群，高风险群体应尽早求医。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_171353.png%3Fitok%3DYceZ4U9A&q=75" alt="韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）"></div>
-
-韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）
-
-韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会，有民众在观赏演出后确诊流感或冠病。马国卫生部指出，这些病例不能直接归因于演唱会，患者也有可能是在演唱会之前或之后感染病毒。
-
-马国媒体《星报》报道，马国卫生部今天（19日）发表文告指出，流感和冠病病毒全年都在传播，在人群密集及人与人近距离接触的环境下更容易传播。
-
-BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场大型演唱会，共吸引超过18万人到场。
-
-卫生部呼吁民众保持冷静，并指出本月6日至12日的监测数据显示，流感和冠病疫情均未达到警戒水平。
-
-其中，流感样病例及严重急性呼吸道感染病例的检测样本中，流感检测呈阳性的比率从24.86%降至18.48%。冠病检测呈阳性的比率虽然从前一周的1.08%略升至1.12%，但仍维持在较低水平。
-
-卫生部表示，出席演唱会后没有出现症状的民众，可照常生活，但应留意自身健康状况。
-
-出现发烧、咳嗽、喉咙痛或流鼻涕等症状的人，则应尽量留在家中，避免前往人多的场所及接触高风险群体，同时保持良好的个人卫生习惯，外出时佩戴口罩。
-
-年长者、幼童、孕妇及慢性疾病患者等高风险群体若出现症状，应尽早求医。任何人若出现呼吸困难或症状恶化，都应立即就医。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
-標籤：流感病毒、2019 冠状病毒、防弹少年团、BTS、马来西亚
-
-
----
-### 中东战事以来 霍尔木兹海峡周边商船已遭至少200起袭击
-
-*2026-12-19 17:25｜8world*
-
-摘要：中东战争爆发以来，霍尔木兹海峡及周边水域商船遭至少200起经证实袭击。
-
-袭击造成至少27名海员死亡、5人失踪、逾60人受伤；三分之二目标为油轮。
-
-专家认为实际规模或被低估；12月10日至16日，经霍尔木兹海峡运输的石油量降至战前约58%。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F12%2F2026-10-12t053630z_900757617_rc2e1oa5dwny_rtrmadp_3_iran-crisis-oman-hormuz.jpg%3Fitok%3DPe5q3_Mx&q=75" alt="霍尔木兹海峡。（图：路透社）"></div><p align="center"><em>霍尔木兹海峡。（图：路透社）</em></p>
-
-据统计，自中东战争爆发以来，霍尔木兹海峡和周边水域的商船，已遭遇至少200起经证实的袭击事件。
-
-《法新社》报道，国际海事组织（IMO）的数据显示，这些袭击事件已造成至少27名海员死亡、五人失踪，另有超过60人受伤。
-
-根据国际海事组织和联合海事信息中心（JMIC）发布的报告指出，在已获证实的袭击事件中，三分之二以油轮为目标。
-
-海事数据供应商Kpler的数据显示，在持续近300天的冲突中，至少六艘船只沉没，其中两艘是在遭到美军袭击后沉没。
-
-专家指出，这些数据可能低估了袭击事件的实际规模。许多船东担心事件影响保险费用、声誉或同伊朗的关系，因此选择不通报遇袭事件。
-
-Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输的石油平均每天达990万桶，相当于战前水平的约58%。
-
-在和平时期，全球约五分之一的海运石油和20%的液化天然气经由霍尔木兹海峡运输。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
-標籤：伊朗遇袭、Attack on Iran、伊朗、以色列、Strait of Hormuz、霍尔木兹海峡
 
 
 ---
@@ -502,10 +484,6 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 为了吸引消费者在年底和农历新年前购车，车商也从售价、贷款配套等方面着手刺激买气，有车商推出多项促销优惠，包括车价折扣、汽车贷款利率优惠，以及赠送汽车配件等。 陈侠发指出，汽车城在整个12月都推出促销活动，希望通过贷款配套和其他购车优惠吸引消费者。 至于明年的汽车市场走势，陈侠发认为，电动车售价除了受到回扣调整影响，也将取决于拥车证成价走势和市场供需情况。 他解释，即使电动车购车回扣减少，如果拥车证成价回落，仍有可能抵消部分购车成本，吸引消费者进场。反之，如果市场需求增加，而供应未能跟上，车价也可能进一步上涨。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：车辆销量、电动车、年底
 
 
@@ -524,7 +502,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_selected_respiratory_samples_that_test_positive_for_respiratory_viruses_are_then_prepared_for_whole_genome_sequencing.jpg?w=1200&ssl=1&quality=75" alt="部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_selected_respiratory_samples_that_test_positive_for_respiratory_viruses_are_then_prepared_for_whole_genome_sequencing.jpg%3Fitok%3DkulPtlca&q=75" alt="部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）"></div>
 
 部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）
 
@@ -534,23 +512,19 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 记者走访位于直落布兰雅的钟伊诊所，家庭医生透露，这个月平均每天接诊30到50名急性上呼吸道感染病患，比上个月多约三成。 医生每天会从出现高烧、肌肉酸痛等较严重症状的病患中，在征得他们同意后，采集一至五份样本，送往传染病管理局的国家公共卫生实验室检测。 钟荣康医生说：“通过检测，诊所能够了解周边社区有哪些病毒正在流行，以及哪些病毒的感染情况有上升趋势，从而提前做好防范措施，包括确保药物供应充足。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_collecting_sample.jpg?w=1200&ssl=1&quality=75" alt="国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_collecting_sample.jpg%3Fitok%3DzrfAydct&q=75" alt="国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）"></div>
 
 国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）
 
 全国急性呼吸道感染监测计划的前身，是冠病疫情暴发前在指定综合诊疗所和全科诊所推行的类流感病例哨点监测计划。计划在2022年5月扩大监测范围，将出现不同呼吸道症状的病患纳入计划。 目前，全岛有超过260家综合诊疗所和全科诊所参与这项计划，过去两年平均每周采集300份样本。 到参与计划的诊所求医、符合条件的急性呼吸道感染病患，可能被随机选中接受聚合酶链式反应检测（PCR）。病患可自行决定是否参与，病患和诊所都无须承担检测费用。 计划涵盖各年龄层，包括新加坡公民、永久居民，以及工作准证和就业准证持有者。检测的主要目的是进行公共卫生监测，而非为个别病患提供诊断或治疗。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_multiplex_molecular_testing.jpg?w=1200&ssl=1&quality=75" alt="通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_multiplex_molecular_testing.jpg%3Fitok%3D4VKdOOkd&q=75" alt="通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）"></div>
 
 通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）
 
 诊所采集的样本送抵国家公共卫生实验室后，研究员会利用多重分子检测技术，检测22种呼吸道病原体，包括冠病病毒和流感病毒。 这有助当局更全面地掌握社区内有哪些呼吸道病原体正在流行，以及它们的流行程度。 部分流感或冠病病毒检测结果呈阳性的样本，也会接受全基因组测序，以识别具有公共卫生意义的新变异株及基因突变，并在必要时协助当局展开疫情调查。 以流感为例，基因测序有助当局追踪流感病毒的演变，为评估现有疫苗及选择未来疫苗所针对的病毒株提供参考。 传染病管理局会综合实验室检测结果、求医人数、住院人数和病情严重程度等数据，评估呼吸道疾病对本地人口的整体影响。 这些数据也有助当局判断是否有必要加强监测、发布公共卫生建议，或同诊所及医院合作，为潜在病患激增情况做好准备。
 
 除了监测当前的疾病流行情况，传染病管理局也通过 传染病预测平台 （Disease Forecasting Hub），每周预测未来四周的冠病和流感走势，包括疾病活动是否可能增加，以及何时可能达到高峰或消退。 为了提高预测的准确性和可靠性，平台结合统计模型，以及机器学习、深度学习和时间序列基础模型等人工智能模型，发挥不同预测方法的优势，得出综合预测结果。 根据所预测的疾病和指标，模型会分析发病率、确诊率和住院人数等监测数据，来推算接下来几周的病情走势。 不过，当局强调，疾病预测和天气预报一样，存在一定程度的不确定性，尤其是当疾病流行规律出现意料之外的变化时，预测的准确度也可能受到影响。 因此，当局不会单凭预测结果作出决定，而是结合其他监测数据及公共卫生风险评估作出判断。 随着年底佳节到来，当局也鼓励公众，尤其是年长者和患有潜在疾病的人士，按时接种疫苗，以降低感染流感或冠病后出现重症的风险。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：流感、冠病疫情、传染病管理局、全国急性呼吸道感染监测计划、influenza、covid、CDA
 
@@ -592,6 +566,8 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 根据checkpoint.sg手机应用程序，截至下午6点11分，从兀兰关卡出境到马来西亚预计车程为140分钟。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2Fscreenshot-2026-11-05-163724.png%3Fitok%3DezbklNG4&q=75" alt="圣诞节和元旦假期 兀兰和大士关卡料持续拥堵"></div><p align="center"><em>圣诞节和元旦假期 兀兰和大士关卡料持续拥堵</em></p>
+
 標籤：兀兰关卡、交通拥堵、Immigration and Checkpoint Authority、移民与关卡局、Woodlands checkpoint
 
 
@@ -610,7 +586,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/957892699_3672718976228739_6901960161059391888_n.jpg?w=1200&ssl=1&quality=75" alt="樟宜机场第一、第二和第三搭客大厦的过境区已设有饮料瓶罐回收机。（图：Facebook/Chua Kheng Wee 蔡庆威﻿）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F957892699_3672718976228739_6901960161059391888_n.jpg%3Fitok%3DB0oforrB&q=75" alt="樟宜机场第一、第二和第三搭客大厦的过境区已设有饮料瓶罐回收机。（图：Facebook/Chua Kheng Wee 蔡庆威﻿）"></div>
 
 樟宜机场第一、第二和第三搭客大厦的过境区已设有饮料瓶罐回收机。（图：Facebook/Chua Kheng Wee 蔡庆威﻿）
 
@@ -625,6 +601,10 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 有网民上周还在 TikTok 分享一组照片，讲述父亲喝完在机场过境区购买的矿泉水后，因为找不到瓶罐回收机，一家人带瓶出国的经历。
 
 这名网民幽默地记录下矿泉水瓶在这次旅程中相伴的点滴，赢得不少网友点赞，浏览量已接近9万。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_16.14.42.jpeg%3Fitok%3DoaI4jvG9&q=75" alt="网民记录携带空瓶出国的经历。（图：Tiktok/cchloelow）"></div>
+
+网民记录携带空瓶出国的经历。（图：Tiktok/cchloelow）
 
 標籤：新加坡、Singapore、changi 樟宜机场、BCRS
 
@@ -668,10 +648,6 @@ MyRepublic表示，公司非常重视保障客户资料安全的责任，并正�
 
 机构及公众也可查阅电脑紧急反应组发布的公告，获取防范网络威胁的实用指导。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：网络安全事故、cybersecurity、个人资料、personal information、MyRepublic、个人资料保护委员会
 
 
@@ -690,7 +666,7 @@ MyRepublic表示，公司非常重视保障客户资料安全的责任，并正�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/whatsapp_image_2026-12-19_at_1.22.49_pm.jpeg?w=1200&ssl=1&quality=75" alt="榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现。（图：Facebook/Simon Kwok）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_1.22.49_pm.jpeg%3Fitok%3DynOWfb8a&q=75" alt="榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现。（图：Facebook/Simon Kwok）"></div>
 
 榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现。（图：Facebook/Simon Kwok）
 
@@ -742,10 +718,6 @@ MyRepublic表示，公司非常重视保障客户资料安全的责任，并正�
 
 建屋局也指出，所有新组屋均享有一年的缺陷责任期。此外，天花板漏水和外墙渗水享有五年保修期，混凝土剥落则享有十年保修期。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：榜鹅、榜鹅北岸、punggol、Punggol Northshore、漏水、leaking
 
 
@@ -780,99 +752,45 @@ Seedly也已向个人资料保护委员会通报这起网安事故，并促请�
 
 公司也呼吁用户对可疑来电、邮件和简讯保持警惕，并就事故向用户致歉。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：网络安全事故、Seedly、个人资料
 
 
 ---
-### 我国首架F35B战机正式亮相 明年展开飞行员训练
+### BTS马国演唱会后有人染流感冠病 马国卫生部：未必在现场感染
 
-*2026-12-19 10:36｜8world*
+*2026-12-19 17:12｜8world*
 
-摘要：我国空军首架F35B型战斗机在美国正式亮相，标志着我国F35战斗机计划迎来重要里程碑。
+摘要：BTS本月12日和13日在吉隆坡办两场演唱会后，有观众确诊流感或冠病。
 
-F35B型战斗机配备先进的隐形技术和传感器系统，将同F15SG和F35A型战斗机组成我国空军未来的战斗机机队。
+马国卫生部说，病例不能直接归因于演唱会，患者可能在演唱会前后的其他时间感染。
 
-我国空军明年将在美国艾宾空军国民警卫队基地展开F35战斗机机组人员的训练，首批飞行员将由美国空军的F35战斗机教官指导。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-我国空军首架F35B型战斗机正式亮相。这标志着我国F35战斗机计划迎来重要里程碑，也是组建未来战斗机机队的重要一步。
-
-国防部今天（19日）发文告表示，首架F35B型战斗机的亮相仪式，在美国得克萨斯州沃思堡（Fort Worth）的洛克希德·马丁公司生产设施举行，由我国空军部队总长范瑞祥少将主持。
-
-F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环境中执行任务，协助提高飞行员的态势感知能力。
-
-国防部说，F35B型战斗机将同F15SG和F35A型战斗机组成我国空军未来的战斗机机队，以应对我国不断变化的国防需求。这些战斗机的作战能力相辅相成，确保我国空军保持先进水平和战备状态，保卫我国领空。
-
-我国空军将从明年起，在美国艾宾空军国民警卫队基地（Ebbing Air National Guard Base）展开F35战斗机机组人员的训练。首批飞行员将由具备资格的美国空军F35战斗机教官指导。
-
-我国空军也将有机会同其他使用F35战斗机的国家进行交流和联合训练，促进专业交流和相互学习。
-
-国防部表示，我国F35战斗机计划稳步推进，体现了新加坡和美国长期且互惠互利的防务伙伴关系。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
-標籤：国防部、新加坡空军部队、战斗机、F-35B、F-35B型战斗机、F-35
-
-
----
-### 19岁马国女子疑被骗赴台后失联 陌生人向家属索讨近2.5万元
-
-*2026-12-19 21:36｜8world*
-
-摘要：马来西亚19岁华裔女子黄鑫汇6日称赴吉隆坡受训后离家，疑转赴台湾工作，并自15日起失联。
-
-父亲称，有陌生人指她拿走8万令吉并要求家属赔偿；女儿曾称赴台工作后怀疑涉及诈骗，离开时未带护照。
-
-家属已报警并要求查出境记录，警方要求21日跟进；父亲不排除赴台湾报警寻人。
+卫生部指流感和冠病未达警戒水平；有症状者应留家、避开人群，高风险群体应尽早求医。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_213611.png?w=1200&ssl=1&quality=75" alt="马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。（图：社交媒体）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_171353.png%3Fitok%3DYceZ4U9A&q=75" alt="韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）"></div>
 
-马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。（图：社交媒体）
+韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）
 
-马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。有人联系家属，声称被她拿走8万令吉（约2万4888新元），要求家属赔偿。父亲担心女儿可能遭诈骗集团控制，已向警方报案求助。
+韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会，有民众在观赏演出后确诊流感或冠病。马国卫生部指出，这些病例不能直接归因于演唱会，患者也有可能是在演唱会之前或之后感染病毒。
 
-综合马国媒体《星洲日报》和《东方日报》报道，失联女子黄鑫汇于本月6日告诉家人要到吉隆坡受训，随后离家，但没有交代受训详情。
+马国媒体《星报》报道，马国卫生部今天（19日）发表文告指出，流感和冠病病毒全年都在传播，在人群密集及人与人近距离接触的环境下更容易传播。
 
-她的父亲黄进华透露，自己于本月8日接获陌生来电，对方声称女儿拿走8万令吉（约2万4888新元）后失联，要求家人设法找到她，以处理相关事宜。
+BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场大型演唱会，共吸引超过18万人到场。
 
-他说：“当时，女儿声称WhatsApp无法使用，因此我们改用Instagram与她联络，而她也否认涉及相关事件。”
+卫生部呼吁民众保持冷静，并指出本月6日至12日的监测数据显示，流感和冠病疫情均未达到警戒水平。
 
-黄进华察觉情况不对劲，告诉女儿要到吉隆坡接她回家，女儿这才透露自己已前往台湾工作。
+其中，流感样病例及严重急性呼吸道感染病例的检测样本中，流感检测呈阳性的比率从24.86%降至18.48%。冠病检测呈阳性的比率虽然从前一周的1.08%略升至1.12%，但仍维持在较低水平。
 
-据女儿所述，她通过网络找到一份在台湾的工作，却在抵达当地隔天察觉情况有异，怀疑工作涉及诈骗活动，于是与朋友一同离开。
+卫生部表示，出席演唱会后没有出现症状的民众，可照常生活，但应留意自身健康状况。
 
-由于离开工作场所时没有带走护照，她声称需要补办证件，并承诺于前天（17日）返回马国。然而，家人自周二（15日）已完全无法联系上她，她也没有如期返马。
+出现发烧、咳嗽、喉咙痛或流鼻涕等症状的人，则应尽量留在家中，避免前往人多的场所及接触高风险群体，同时保持良好的个人卫生习惯，外出时佩戴口罩。
 
-黄进华透露，父女俩平时多通过视讯通话联系，但女儿这次大多只通过文字讯息和电话与家人沟通，即使接通视讯，也在短短数秒后中断。此外，女儿传来的讯息还出现繁体字，与她平时的书写习惯不同。
+年长者、幼童、孕妇及慢性疾病患者等高风险群体若出现症状，应尽早求医。任何人若出现呼吸困难或症状恶化，都应立即就医。
 
-黄进华表示，女儿平时与家人关系良好，外出或转换工作都会告知家人。女儿失联前一周，父女俩还曾一起吃饭和打球，因此这次突然失去联系，令他十分担忧。
-
-家人也曾再次联系声称女儿拿走8万令吉的人，但对方无法出示相关证据，家属也无法确认对方是否别有所图。
-
-黄进华目前已报警，并要求查询女儿的出境记录，希望尽快确认她是否已离开马国，以及是否身在台湾。
-
-警方要求家属下周一（21日）再到警局跟进案件。黄进华也不排除亲自前往台湾报警及寻找女儿。
-
-黄进华希望台湾民众协助留意女儿的下落，并透露女儿身高约162公分，身材微胖，且有一颗虎牙。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
-標籤：失联、求职骗局、马来西亚、台湾
+標籤：流感病毒、2019 冠状病毒、防弹少年团、BTS、马来西亚
 
 
 ---
@@ -895,10 +813,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 男子饮酒后吃榴莲在度假村死亡，死因仍在调查中。（图：泰国头条新闻）
 
 泰国一名49岁男子被发现陈尸度假村房间，警方怀疑他生前曾饮酒并吃下朋友送来的榴梿，但切确死因仍待法医确认。 《泰国头条新闻》报道，泰国洛坤府一处度假村昨天（18日）上午发现一名男子死亡。死者49岁，来自那空沙旺府，生前参与当地机场跑道扩建工程，已在度假村居住约四个月。 警方接获通报后到场调查，发现男子上半身赤裸、仅穿短裤，仰躺在床边。法医初步检查没有发现明显外伤或遭袭迹象，推测他死亡时间不超过12小时。 据死者朋友透露，男子前一晚下班后曾在房间外喝酒，朋友期间买了两盒榴莲送给他，之后便各自回房休息。 隔天早上，朋友发现男子没有如常上班，拨打电话也无人接听，于是找上度假村负责人协助开门，没想到发现他已经身亡。 警方向家属了解后得知，死者生前并无疾病。由于房内仍有榴梿气味，但朋友送来的榴梿已经不见，警方初步推测男子可能在喝酒后吃了榴梿，随后身体出现异常。 不过，这一推测尚未获得证实，警方仍在等待进一步法医检查，以确定确切死因。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：榴莲、durian、饮酒、drinking、alcohol、死亡
 
@@ -933,10 +847,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 较早前，马国首相安华表示，近期有人试图以“走后门”的方式推翻政府，因未获得多数支持，最终未能得逞。
 
 安华说，任何企图策动政变的行动都应到此为止，让政府能在余下约一年的任期内，继续履行人民赋予的使命。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：阿末扎希、Ahmad Zahid、推翻政府、巫统、UMNO
 
@@ -974,10 +884,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 马来西亚国家安全理事会早前宣布，将从这个月24日起，把国家网络安全威胁级别从“中等”调高到“警戒”。当局是在美国和欧洲发生网络安全事件，以及新加坡樟宜机场近日发生网络安全事件后，作出这项决定。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：数码支付、cyber threats、duitnow、网络安全
 
 
@@ -1002,10 +908,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 马来西亚一名25岁男子开车时癫痫发作，失控撞上汉堡摊及两辆交通工具，清醒后却遭民众误指吸毒并殴打，警方已逮捕三名涉案人士。 《中国报》报道，事件于星期四（17日）上午约11点40分，在槟城清洁海滨路（Jalan Pantai Bersih）一家洗衣店附近发生。 现场冲突被拍下并上传社交媒体，引起关注。 视频显示，男子被数名民众包围，有人指责他超速驾驶。 男子解释自己当时已经失去意识，但未获众人谅解。期间，数名男子斥责他若撞死人该怎么办，并要求他道歉，甚至有人出手打他的头，一名女子也掌掴他。 根据报案记录，来自新邦安拔的男子是一名太阳能技术员。他清醒后被人拉出车外，随即遭三人袭击，包括一名持对讲机的男子、一名女子及一名使用电缆的男子。 男子的朋友及时介入制止冲突，并召来救护车，将他送往诗布朗再也医院治疗。 威北警区主任安努亚证实警方已接获投报，并逮捕三名年龄介于30至45岁的男女协助调查。 警方将以持武器或以危险方式蓄意伤人调查此案，初步相信冲突是男子驾驶时癫痫发作所引起。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：癫痫、Epilepsy、毒驾、摊位、围殴、beaten up
 
 
@@ -1029,10 +931,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 涉嫌组建犯罪团伙，招募印尼人作为俄罗斯充当战斗人员。（图： 印尼国家警察公共关系处）
 
 一名30多岁的印尼男子原以为获得俄罗斯政府机构或大型企业的工作机会，没想到赴俄后竟被派往俄乌战争前线。 亚洲新闻台CNA报道，男子摩西（化名）表示，他今年5月透过社交平台接触招募人员，对方承诺提供月薪4000万印尼盾（约2827新元），条件是须接受一个月的军事训练。 他6月抵俄后，却在没有翻译的情况下签下一份俄文军方合约，随后被送往训练营。 摩西说，直到被送进军营，他才发现自己已成为俄罗斯军人。 他说，他当时已无法退出，为了自身安全，只能一边服从安排，一边尝试联系印尼大使馆。他11月受访时身在乌克兰东部，过去两个月主要负责运输物资及挖掘掩体等非作战任务，但仍面临无人机袭击的风险。 印尼警方正在调查涉嫌招募国民赴俄参战的人口贩运网络，已处理五起案件，涉及58名受害者，并确认13名嫌犯。 警方指出，招募者通常透过社交媒体及招聘广告，以高薪、奖金及后勤、保安等民间职位诱骗求职者，部分人仅接受约一个月训练便被送往战区。 类似情况也出现在菲律宾、巴西、斯里兰卡及尼泊尔等国，引发外界关注外国公民被诱骗参战及相关法律问题。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：俄罗斯、Russia、印尼、Indonesia、菲律宾、巴西、斯里兰卡、尼泊尔
 
@@ -1073,10 +971,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 宋卡府星期二（15日）也发生一起火车与学生接送客货车相撞的事故，造成一人死亡、三人受伤。
 
 事发铁路道口设有自动栏杆，但闭路电视画面显示，客货车当时绕过栏杆驶入铁轨。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：泰国、宋卡府、铁路道口、火车事故、railway accident
 
@@ -1120,10 +1014,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 一名 52 岁邻居说，案发当晚凌晨约 1 点，曾先后听见两声尖叫，相隔约两三分钟。当时他曾外出查看，但未发现异常便以为自己听错，如今怀疑尖叫声可能与命案有关。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：谋杀、murder、虐杀、勒颈、砸破头、strangled、hit in the head、death、少女、20岁
 
 
@@ -1154,10 +1044,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 除了国内政治局势，菲律宾的政治变化也受到美国及中国关注，尤其是马尼拉在南中国海问题上的立场。 菲律宾宪法规定，总统只能担任一届即六年任期。报道指出，小马可斯可能希望下一任总统是政治盟友，以避免自己日后遭到政治报复。 杜特尔特执政期间，菲律宾外交政策倾向中国。不过，小马可斯2022年上台后，政府对中国在争议海域的主张采取更强硬立场，同时加强与美国及其盟友的防务关系；美国与菲律宾是共同防御条约伙伴。 这项外交路线也影响菲律宾民众对中国的看法。近年来，菲律宾民众对中国的不信任日益加深，但这种情绪并未削弱杜特尔特家族在部分民众中的支持度。 孔特雷拉斯指出，民调一再显示菲律宾民众不信任中国，但在评估政治候选人时，外交立场未必是他们考虑的主要因素。 他说，菲律宾选民投票时往往更看重政治人物本身，而非政策议题。 贝莱诺则认为，菲律宾在美国与中国之间反复调整外交立场，导致政策缺乏延续性，部分发展计划被搁置，国家发展及外交政策也因此缺乏明确方向。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：杜特尔特、莎拉、Sara Duterte、菲律宾、政局、一文看懂
 
 
@@ -1174,11 +1060,41 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 印尼气象、气候和地球物理局表示，地震发生在雅加达时间下午2点06分，也就是新加坡时间下午3点06分，震中位于东努沙登加拉省外海，震源深度为104公里。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：地震、earthquake、峇厘岛
+
+
+---
+### 中东战事以来 霍尔木兹海峡周边商船已遭至少200起袭击
+
+*2026-12-19 17:25｜8world*
+
+摘要：中东战争爆发以来，霍尔木兹海峡及周边水域商船遭至少200起经证实袭击。
+
+袭击造成至少27名海员死亡、5人失踪、逾60人受伤；三分之二目标为油轮。
+
+专家认为实际规模或被低估；12月10日至16日，经霍尔木兹海峡运输的石油量降至战前约58%。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F12%2F2026-10-12t053630z_900757617_rc2e1oa5dwny_rtrmadp_3_iran-crisis-oman-hormuz.jpg%3Fitok%3DPe5q3_Mx&q=75" alt="霍尔木兹海峡。（图：路透社）"></div><p align="center"><em>霍尔木兹海峡。（图：路透社）</em></p>
+
+据统计，自中东战争爆发以来，霍尔木兹海峡和周边水域的商船，已遭遇至少200起经证实的袭击事件。
+
+《法新社》报道，国际海事组织（IMO）的数据显示，这些袭击事件已造成至少27名海员死亡、五人失踪，另有超过60人受伤。
+
+根据国际海事组织和联合海事信息中心（JMIC）发布的报告指出，在已获证实的袭击事件中，三分之二以油轮为目标。
+
+海事数据供应商Kpler的数据显示，在持续近300天的冲突中，至少六艘船只沉没，其中两艘是在遭到美军袭击后沉没。
+
+专家指出，这些数据可能低估了袭击事件的实际规模。许多船东担心事件影响保险费用、声誉或同伊朗的关系，因此选择不通报遇袭事件。
+
+Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输的石油平均每天达990万桶，相当于战前水平的约58%。
+
+在和平时期，全球约五分之一的海运石油和20%的液化天然气经由霍尔木兹海峡运输。
+
+標籤：伊朗遇袭、Attack on Iran、伊朗、以色列、Strait of Hormuz、霍尔木兹海峡
 
 
 ---
@@ -1196,7 +1112,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/s--gMx5ZG5M--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/10/24/w_3.jpg?w=1200&ssl=1&quality=75" alt="美国麻疹检测中心。（图：路透社）"></div><p align="center"><em>美国麻疹检测中心。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gMx5ZG5M--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F24%2Fw_3.jpg%3Fitok%3DdK5wg2LQ&q=75" alt="美国麻疹检测中心。（图：路透社）"></div><p align="center"><em>美国麻疹检测中心。（图：路透社）</em></p>
 
 美国正面对35年来最严重的麻疹疫情，当地今年通报的麻疹病例超过9000起，麻疹相关死亡人数达22人。
 
@@ -1213,10 +1129,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 麻疹死亡人数增加之际，美国疫苗接种率下降，民众对接种疫苗的疑虑也日益加深。这种趋势在小罗伯特·肯尼迪（Robert F. Kennedy Jr.）担任卫生部长期间进一步加剧。
 
 麻疹病毒通过呼吸道飞沫和空气中的微粒传播。患者通常在接触病毒后的7到14天内出现症状，包括发烧、咳嗽、流鼻涕、眼睛发红和斑状皮疹。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：麻疹、measles、死亡人数
 
@@ -1236,15 +1148,11 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_at_3.31.37_pm.png?w=1200&ssl=1&quality=75" alt="智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_3.31.37_pm.png%3Fitok%3DVqSDkkhG&q=75" alt="智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）"></div>
 
 智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）
 
 智利法院星期五（18日）裁定七名前消防员及林业官员纵火罪名成立，分别判处20年至38年监禁。七人涉及2024年2月造成138人死亡的严重森林大火。 英国广播公司（BBC）报道，这场火灾是智利史上死亡人数最多的森林大火，重创中部沿海城市维尼亚德尔马、瓦尔帕莱索及附近的基尔普埃，造成超过两万人无家可归。 经过长达45天的审讯，瓦尔帕莱索法院裁定七名被告蓄意纵火导致他人死亡，并参与犯罪组织。检方原本要求判处终身监禁，但法院没有采纳，另外两名被告则获判无罪。 目前尚不清楚七人是否会上诉。 调查人员早前怀疑，部分被告纵火是为了赚取更多加班费；检察官奥索尔丹则指出，另一些人似乎对纵火着迷，甚至将放火视为生活方式。 检方表示，案发时有多处火点几乎同时出现，强风和高温令火势迅速蔓延。调查人员也曾在其中一名嫌犯家中发现疑似用于纵火的材料。 这场大火是本世纪全球第二严重的森林火灾，仅次于2009年澳大利亚维多利亚州造成超过170人死亡的林火。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：消防员、firefighter、蓄意纵火、set fire、智利、chile
 
@@ -1280,10 +1188,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 冲绳县警方也在当地道路设卡检查，涉事美军士兵就是在接受检查时被捕的。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：美军士兵、酒驾、冲绳、Okinawa
 
 
@@ -1317,10 +1221,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 美国国土安全部早前已撤销索马里公民的临时保护身份。
 
 美国总统特朗普也曾多次公开抨击索马里裔民主党籍联邦众议员奥马尔（Ilhan Omar），并贬低索马里移民为“低智商人士”。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：索马里移民、Somali refugees、驱逐出境、外交政策
 
@@ -1362,10 +1262,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 根据厄瓜多尔国家风险管理部门的数据，自8月29日以来，厄尔尼诺现象引发的相关灾害已在全国造成74人死亡。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：厄瓜多尔、洪灾、floods、紧急状态
 
 
@@ -1400,10 +1296,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 以色列新任总理艾森科特将在下星期二（22日），到美国佛罗里达州海湖庄园同总统特朗普举行会晤。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：以巴冲突、以色列、巴勒斯坦、哈马斯、Israel、Palestinian、Hamas、美国白宫、arms sales
 
 
@@ -1431,10 +1323,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 报道说，法国明年将举行总统选举，国内民怨日益升温，学生、工会和黄背心运动成员纷纷举行示威活动，抗议生活费高涨。
 
 虽然大部分示威以和平方式进行，但10月17日的示威演变成骚乱，多个城市的市政厅遭到攻击、商店遭掠夺，汽车也被纵火焚烧。警方也因为涉嫌使用过度武力镇压示威者，展开数十项内部调查。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：法国、示威活动、france protest、骚乱、圣诞节
 
@@ -1470,10 +1358,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 事件曝光后，哈尔滨市政府成立联合调查组，并控制相关责任人、查封涉事场所。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：哈尔滨、非法屠宰、food safety、猪肉
 
 
@@ -1489,10 +1373,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。 路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。 当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。
 
 乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。 另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。 当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。 据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。 根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。 中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。 世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。 不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：中东呼吸综合征、MERS、新疆、死亡
 
@@ -1525,10 +1405,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 不过贸易增长还未带动海南经济结构出现根本性转变。今年首九个月，海南经济仅增长1.2%。
 
 经济学家指出，房地产投资和消费疲弱，仍是拖累当地经济的主要因素。未来五年海南力争实现经济年均增长超过6%，并在2035年成为中国对外开放的标杆。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：中国海南、免税、free trade、经济转型
 
@@ -1572,10 +1448,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 这起事件引起不少网民批评男子行为失礼，表示“好丢人”“搭飞机最害怕遇到这种人”。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：香港快运航空、闹事、付费、廉价航空
 
 
@@ -1607,10 +1479,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 鸿海表示，因这起案件已进入司法程序，现阶段不便进一步说明，但目前营运一切正常，并未受此事件影响。
 
 据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币万元（约万新元）。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：台湾、Taiwan、鸿海集团、鸿佰科技、英伟达、晶片、中国、China、香港、Hong Kong
 
@@ -1668,10 +1536,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 目前，武汉儿童医院的专科护理团队也通过远程指导，为当地医护人员提供技术支援，持续跟进男婴的康复情况。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：中国、wuhan、早产儿、先天性疾病、手术
 
 
@@ -1708,10 +1572,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：个资外泄、personal information、information leaking、网络攻击、香港
 
 
@@ -1737,10 +1597,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
 
 外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：华春莹、新闻发言人、外交部、中国
 
@@ -1822,10 +1678,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 她坦言，三姐妹过去过于关注自己的生活和家庭，忽略了母亲的处境。她们不禁反思，如果当年能更坚决地劝母亲转行，并为她提供更稳定的经济支持，这场悲剧是否就有可能避免。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：性工作、卖淫、勒毙、单亲妈妈、中国
 
 
@@ -1863,10 +1715,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 检方指，广州华多通过上述方式控制欢聚集团，再通过新加坡的 JOYY 公司辗转投资 6 家公司，最终由注册在英属维京群岛的 TF 公司入主 SHOPLINE 。
 
 检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：台湾、Taiwan、起诉、中国、china investor
 
@@ -1908,10 +1756,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
-
 標籤：河北、中国、China、Hebei
 
 
@@ -1939,10 +1783,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 美光科技在星期四（17日）闭市后公布的季度业绩虽然好过市场预期，但公司警告，美国出口管制措施、中国市场需求疲弱以及数据中心监管措施收紧，都可能影响晶片需求。
 
 这导致公司股价昨天闭市下跌6.2%，费城半导体指数只微升0.1%，远低于前两个交易日累计的15.2%涨幅。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：华尔街股市
 
@@ -1987,9 +1827,5 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 华侨银行表示，绝大部分数据中心相关风险敞口涉及美国超大规模云服务供应商。星展银行则预计，正在筹备的融资项目不会受到显著影响。
 
 不过，摩根大通认为，随着股息收益率提高，风险与回报的关系也变得更具吸引力，这轮抛售带来了投资机会。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797684048-image.jpg?w=1200&ssl=1&quality=75" alt="20261219ica__scam_video"></div><p align="center"><em>20261219ica__scam_video</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/1797682520-image.jpg?w=1200&ssl=1&quality=75" alt="20261219_jrl_test"></div><p align="center"><em>20261219_jrl_test</em></p>
 
 標籤：星展银行、DBS、大华银行、UOB、华侨银行、OCBC、市值蒸发

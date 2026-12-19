@@ -102,7 +102,7 @@
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>You love your partner, but who wins the fight over where to spend Christmas?</title>
+    <title>You love your partner, but whose family gets you for Christmas?</title>
     <updated>2026-12-19T01:09:04+00:00</updated>
     <content type="html"><![CDATA[<p>From alternating between families to going separate ways - couples tell us how they're spending it.
 </p>]]></content>
@@ -111,14 +111,14 @@
     <published>2026-12-19T01:09:04+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>How the 'barefoot-luxury' tourism boom in Mexico's Tulum went bust</title>
-    <updated>2026-12-19T01:58:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>I make unsettling, spiky outfits out of the tools I used as a child labourer</title>
+    <updated>2026-12-19T01:13:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.</summary>
-    <published>2026-12-19T01:58:10+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.</summary>
+    <published>2026-12-19T01:13:58+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss]]></id>
@@ -251,26 +251,6 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Door 'even more closed' on Endrick exit - Mourinho</title>
-    <updated>2026-12-19T11:42:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.</summary>
-    <published>2026-12-19T11:42:40+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss]]></id>
-    <title>New Zealand lead despite another Head century</title>
-    <updated>2026-12-19T10:21:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.</summary>
-    <published>2026-12-19T10:21:17+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Funeral home worker Sevada aiming to shock Littler</title>
     <updated>2026-12-19T13:30:33+00:00</updated>
@@ -279,5 +259,15 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>American funeral home worker Adam Sevada says "anyone can be beaten on the day" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.</summary>
     <published>2026-12-19T13:30:33+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Door 'even more closed' on Endrick exit - Mourinho</title>
+    <updated>2026-12-19T11:42:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.</summary>
+    <published>2026-12-19T11:42:40+00:00</published>
   </entry>
 </feed>

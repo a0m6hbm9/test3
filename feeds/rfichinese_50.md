@@ -1,3 +1,31 @@
+### 万斯成保守派大会焦点，酝酿竞选总统
+
+*2026-12-19 14:17｜左依*
+
+美联社报导，美国副总统万斯将于周六（12月19日）在保守派组织“美国转折点”（Turning Point USA）的年度大会上发表讲话。这是他近期密集公开露面的最新一次。在这些活动中，万斯似乎正提前展示自己如果参加总统选举，将向选民传递怎样的政治主张。自共和党在11月中期选举中遭遇惨败以来，万斯一直呼吁共和党调整路线，回应美国民众对经济问题的担忧，同时努力表明自己仍与总统特朗普保持一致。
+
+发表时间： 19/12/2026 - 15:17
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/22b187d4-e1dc-11f1-9b2c-29048b396e03/w:1024/p:16x9/AP2-Mark-Schiefelbein-1.jpg?w=800&ssl=1&quality=75" alt="2026年11月11日星期三，在弗吉尼亚州阿灵顿的阿灵顿国家公墓，唐纳德·特朗普总统与副总统J.D.万斯出席了在无名战士墓举行的全国退伍军人日纪念仪式。（美联社照片/马克·希菲尔拜因）"></div><p align="center"><em>2026年11月11日星期三，在弗吉尼亚州阿灵顿的阿灵顿国家公墓，唐纳德·特朗普总统与副总统J.D.万斯出席了在无名战士墓举行的全国退伍军人日纪念仪式。（美联社照片/马克·希菲尔拜因）</em></p>
+
+2026年11月11日星期三，在弗吉尼亚州阿灵顿的阿灵顿国家公墓，唐纳德·特朗普总统与副总统J.D.万斯出席了在无名战士墓举行的全国退伍军人日纪念仪式。（美联社照片/马克·希菲尔拜因） © AP Photo/Mark Schiefelbein - Mark Schiefelbein
+
+万斯表示，将于明年决定是否竞选总统。近期，他先后在阿拉巴马州一所基督教大学、迈阿密的一场企业高管活动上发表演讲，还通过《华尔街日报》的署名文章和专访，以及福克斯新闻频道的黄金时段专访，阐述自己的政治主张。
+
+与此同时，外界越来越多地猜测，万斯可能在下一届共和党总统候选人初选中与国务卿鲁比奥展开竞争。鲁比奥一直拒绝谈论2028年总统选举，也不愿排除参选的可能性。
+
+与所有有志于问鼎白宫的副总统一样，万斯面临一项艰巨任务：既要展现自己能够带来新气象，又要证明对现任总统的忠诚。但对万斯而言，这一挑战尤为严峻。特朗普行事风格反复无常，长期以来在共和党内拥有决定候选人政治前途的巨大影响力，但他在今年的中期选举中遭到选民广泛否定。
+
+亚利桑那州共和党策略师巴雷特·马森表示：“这是一场政治平衡术，我不知道有谁能够真正掌握。”马森说，他并不羡慕万斯目前的处境，因为万斯既要努力走出特朗普的阴影，建立自己的政治形象，又要表明自己是“让美国再次伟大”（MAGA）运动的继承者。
+
+有分析认为，万斯在“美国转折点”大会上的讲话中，需要回应伊朗战争问题，以及其他几个对该组织以年轻人为主的支持群体尤为重要的议题，特别是高昂的生活成本如何让刚步入社会的年轻人难以站稳脚跟。中期选举结果凸显了选民对特朗普政府的不满程度。此后，一些共和党人开始看到新的政治机会，不再认为万斯是毫无争议的总统候选人提名领跑者。
+
+不过，曾参与鲁比奥2016年总统竞选活动的共和党顾问亚历克斯·科南特认为，万斯仍然是明显领先的潜在候选人。只要他愿意参选，2028年共和党总统候选人提名很可能就是他的。科南特说：“从他过去几周的种种举动来看，他似乎确实越来越倾向于参选。”
+
+標籤：美国、政治
+
+
+---
 ### 法国政府绕过议会投票通过2027年预算案，深层政策分歧留待总统大选
 
 *2026-12-19 12:08｜更新：2026-12-19 12:08｜左依*
@@ -82,7 +110,7 @@
 
 *2026-12-19 11:13｜夏榕*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 19/12/2026 - 12:13
 
@@ -174,29 +202,49 @@
 
 
 ---
-### 贝森特与卢特尼克因对华芯片出口问题起争执，特朗普回应已达成一致
+### 德国高速列车与汽车平交道相撞　造成2人死亡
 
-*2026-12-19 09:26｜左依*
+*2026-12-19 13:34｜RFI - 法国国际广播电台*
 
-美国总统特朗普周五（12月18日）表示，商务部长卢特尼克与财政部长贝森特已举行会谈，并“解决了”双方在限制英伟达高端芯片出口中国问题上的分歧。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-发表时间： 19/12/2026 - 10:26
+德国高速列车与汽车平交道相撞 造成2人死亡
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e03028ae-f94e-11f1-b74c-216aed18483f/w:1024/p:16x9/2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026."></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
+（法新社柏林19日电） 德国警方今天表示，一列高速列车在首都柏林附近的波茨坦市（Potsdam）一处平交道与一辆汽车相撞，造成2人死亡。
 
-美国财政部长贝森特与美国总统特朗普。美国佛罗里达州，2026年12月15日 © Brian Snyder / Reuters
+将 RFI 添加到 Google 收藏夹中
 
-特朗普在佛罗里达州海湖庄园向记者发表上述言论。此前，这两名特朗普政府的高级官员就如何处理这一敏感的国家安全问题公开发生争执，这种情况颇为罕见。
+以便在搜索结果中优先显示 RFI 的内容。
 
-特朗普在接待到访的韩国总统李在明期间表示：“他们说的其实差不多，只是措辞可能不同，或者彼此的理解存在差异。但我认为，这个问题基本上已经解决了。”
+警方表示，2名死者均为汽车乘客，列车上所有乘客均未受伤。
 
-特朗普表示，他周五也参加了卢特尼克、贝森特和白宫办公厅主任斯蒂芬·米勒之间的会谈。就在前一天，卢特尼克曾将引发争议的对华芯片出口决定归咎于贝森特和美国贸易代表贾米森·格里尔。特朗普称，贝森特和卢特尼克是“风格截然不同的两类人”，但双方在会谈结束后达成了“一致”。
+德国东西交通动脉、连接柏林与汉诺威（Hanover）的繁忙铁路主干线正在进行整修，列车因此改道行驶，事故就发生在改道路线上。事故原因尚待厘清。
 
-英伟达风波发生后，美国国会议员一直要求特朗普政府解释，为何总部位于新加坡的Megaspeed公司未被列入美国商务部的贸易黑名单，尽管美国官员怀疑该公司曾协助向中国走私英伟达先进芯片。贝森特此前表示，财政部及美国政府其他部门数月来一直支持将Megaspeed列入黑名单，但卢特尼克领导的商务部阻碍了这一进程。
+警方发言人表示，改道路线已封闭，预估需要「几天」才能恢复通车。
 
-卢特尼克周四在国会作证时则表示，实际上，负责黑名单事宜的是贝森特和格里尔。此外，他始终否认自己在国家安全问题上存在“监管不力”的情况。周四在国会就英伟达丑闻接受听证时，卢特尼克态度强硬，他还宣布黄乐预计将“很快、很快”受到刑事起诉。与此同时，路特尼克还透露， 商务部正在起草一项新规 ，要求芯片制造商在产品中安装位置追踪软件。如果芯片流入中国，相关企业将被要求“停用”这些产品。
+耶诞假期将至，许多德国人搭乘列车返乡与家人团聚；这条途经汉诺威、连接柏林与德国西部的铁路线是热门交通路线。
 
-標籤：美国、政治
+
+---
+### 联合国难民署：今年逾9万名苏丹难民逃往查德
+
+*2026-12-19 13:34｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社加彭自由市18日电） 联合国难民署（UNHCR）今天表示，今年已有超过9万人逃离战火蹂躏的苏丹，前往邻国查德。该署并赞扬查德当局持续开放边境。
+
+发表时间： 19/12/2026 - 14:34
+
+自2023年以来，苏丹政府军与准军事组织「快速支援部队」（Rapid Support Forces，RSF）之间的内战，已造成超过20万人死亡，并迫使数百万人流离失所。
+
+联合国难民署负责救援行动的助理高级专员贾西亚（Anton Leis Garcia）在声明中表示：「查德仍处于全球最大规模流离失所危机的最前线。」
+
+他补充说：「仅今年一年，就有超过9万名难民越境进入查德，其中大多是妇女和女孩。」
+
+贾西亚刚走访查德与苏丹边境。他赞扬「查德政府与人民，尽管公共服务承受压力、资源有限，仍持续开放边境，维护难民寻求庇护的权利」。
+
+他并表示，查德的包容性政策正协助难民融入当地并提供公共服务。目前近3000名难民教师在教室任教，另有超过300名难民医疗工作者协助提供医疗照护。
 
 
 ---
@@ -278,45 +326,29 @@
 
 
 ---
-### 洪水侵袭厄瓜多酿11死　另有12人失踪
+### 贝森特与卢特尼克因对华芯片出口问题起争执，特朗普回应已达成一致
 
-*2026-12-19 08:02｜RFI - 法国国际广播电台*
+*2026-12-19 09:26｜左依*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+美国总统特朗普周五（12月18日）表示，商务部长卢特尼克与财政部长贝森特已举行会谈，并“解决了”双方在限制英伟达高端芯片出口中国问题上的分歧。
 
-（法新社基多18日电） 南美洲国家厄瓜多持续受到圣婴现象影响，当地紧急救援单位表示，西部城镇圣维森特及曼塔今天遭受强烈洪水侵袭，至少造成11人死亡，另有12人失踪。
+发表时间： 19/12/2026 - 10:26
 
-发表时间： 19/12/2026 - 09:02
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e03028ae-f94e-11f1-b74c-216aed18483f/w:1024/p:16x9/2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026."></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
 
-厄瓜多总统诺波亚（Daniel Noboa）政府本月13日宣布，为因应与圣婴现象（El Nino）有关的强降雨及洪水，全国进入紧急状态。
+美国财政部长贝森特与美国总统特朗普。美国佛罗里达州，2026年12月15日 © Brian Snyder / Reuters
 
-圣维森特（San Vicente）消防队长李昂尼斯（Abad Leones）今天指出：「我们今天一整天寻获了9人，但所有人都已死亡。目前仍有12人失踪。」圣维森特是一座约有1万人口的城镇。
+特朗普在佛罗里达州海湖庄园向记者发表上述言论。此前，这两名特朗普政府的高级官员就如何处理这一敏感的国家安全问题公开发生争执，这种情况颇为罕见。
 
-根据厄瓜多国家风险管理秘书处（National Risk Management Secretariat）发布的最新消息，邻近港口城市曼塔（Manta）也另外通报了两起与洪灾有关的死亡案例。
+特朗普在接待到访的韩国总统李在明期间表示：“他们说的其实差不多，只是措辞可能不同，或者彼此的理解存在差异。但我认为，这个问题基本上已经解决了。”
 
-联合国世界气象组织（WMO）表示，今年的圣婴现象是自1950年现代气象纪录开始以来最强烈的一次。
+特朗普表示，他周五也参加了卢特尼克、贝森特和白宫办公厅主任斯蒂芬·米勒之间的会谈。就在前一天，卢特尼克曾将引发争议的对华芯片出口决定归咎于贝森特和美国贸易代表贾米森·格里尔。特朗普称，贝森特和卢特尼克是“风格截然不同的两类人”，但双方在会谈结束后达成了“一致”。
 
-根据国家风险管理秘书处，自8月29日以来，厄瓜多已记录到74起与圣婴现象有关的死亡案例。
+英伟达风波发生后，美国国会议员一直要求特朗普政府解释，为何总部位于新加坡的Megaspeed公司未被列入美国商务部的贸易黑名单，尽管美国官员怀疑该公司曾协助向中国走私英伟达先进芯片。贝森特此前表示，财政部及美国政府其他部门数月来一直支持将Megaspeed列入黑名单，但卢特尼克领导的商务部阻碍了这一进程。
 
+卢特尼克周四在国会作证时则表示，实际上，负责黑名单事宜的是贝森特和格里尔。此外，他始终否认自己在国家安全问题上存在“监管不力”的情况。周四在国会就英伟达丑闻接受听证时，卢特尼克态度强硬，他还宣布黄乐预计将“很快、很快”受到刑事起诉。与此同时，路特尼克还透露， 商务部正在起草一项新规 ，要求芯片制造商在产品中安装位置追踪软件。如果芯片流入中国，相关企业将被要求“停用”这些产品。
 
----
-### 美军士兵Polymarket押注马杜洛遭捕获利　陪审团裁定有罪
-
-*2026-12-19 07:31｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社纽约18日电） 美国检方表示，一名美军士兵因押注委内瑞拉前总统马杜洛（Nicolas Maduro）在今年一场军事突袭中遭推翻，获利40万美元，今天经陪审团裁定有罪。这名士兵也参与执行这场行动。 范戴克（Gannon Ken van Dyke）是美军特种部队的资深士兵，参与策划及执行1月那场震撼各界的行动，将马杜洛（Nicolas Maduro）及其妻子带往美国受审。
-
-发表时间： 19/12/2026 - 08:31
-
-预测市场日益热门，这起案件是迄今利用预测市场进行内线交易而遭定罪的最受瞩目案件之一。
-
-联邦检察官巴克利（Sean Buckley）证实裁决结果时表示：「今天陪审团的裁决清楚表明，政府雇员若滥用敏感及机密资讯谋取私利，将被追究刑事责任。」
-
-检方表示，范戴克在2026年1月3日行动展开前，曾在预测市场平台Polymarket分别下注13次。
-
-他遭控5项罪名，包括内线交易及窃取非公开政府资讯。 「纽约时报」报导，范戴克亲自出庭为自己辩护，最终其中4项罪名获判无罪，仅一项电信诈欺罪名成立，将择期量刑。
+標籤：美国、政治
 
 
 ---
@@ -648,7 +680,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 18/12/2026 - 22:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F710ed0ce-fb29-11f1-83c6-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T202633Z-1077299773-RC2SKOAUPROP-RTRMADP-3-MEGASPEED-NVIDIA-SHAO.jpg&q=75" alt="The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore"></div><p align="center"><em>The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/710ed0ce-fb29-11f1-83c6-93f4f5b28d02/w:1024/p:16x9/2026-12-10T202633Z-1077299773-RC2SKOAUPROP-RTRMADP-3-MEGASPEED-NVIDIA-SHAO.jpg?w=800&ssl=1&quality=75" alt="The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore"></div><p align="center"><em>The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore</em></p>
 
 The Ocean Financial Centre building, where the registered office address of Singapore-based company Megaspeed is located, in Singapore REUTERS - SUHAIMI ABDULLAH
 
@@ -669,38 +701,6 @@ The Ocean Financial Centre building, where the registered office address of Sing
 美国商务部周五共将47个实体列入黑名单，其中包括来自中国、法国、日本、马来西亚、新加坡、韩国、台湾、泰国的企业。
 
 標籤：美国、司法、中国、科技、人工智能、美洲
-
-
----
-### 拥有170年历史的巴黎巴诗威BHV百货即将破产清算
-
-*2026-12-18 21:39｜安娜*
-
-拥有170年历史的巴黎标志性百货商场巴诗威（BHV）即将进入司法清算程序。商场管理层周五(12月18日）晚间确认，由于没有任何收购方案能够满足维持商场继续经营的全部条件，破产清算已成定局。
-
-发表时间： 18/12/2026 - 22:39
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75" alt="France"></div><p align="center"><em>France</em></p>
-
-France © 网络
-
-BHV董事长科唐丹对法新社表示：“这是一个巨大的损失，令人深感失望。我们原本制定了一项重振商场、保留700名员工的计划。我们一直努力到最后一刻。”他表示，商场将继续营业至明年1月11日，届时巴黎经济活动法院将正式作出裁决。
-
-巴黎经济活动法院周五开庭审议这家百货商场的命运。科唐丹表示：“与加拿大投资基布鲁克菲尔德的谈判破裂，最终导致BHV走向司法清算。”加拿大投资基金布鲁克菲尔德是商场物业的所有者。
-
-BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市政厅仅几步之遥的地方。这家百货商场数月来陷入经营困境。据一名知情人士透露，商场此前收到三份收购报价和一份收购意向书，其中一份报价已于本周暂停推进。
-
-不过，据法新社周五采访的工会人士透露，最终仅剩企业家梅斯通提出的收购方案仍在考虑之中。该方案计划在约650名员工中保留106人，并将商场业务重心转向家居用品和DIY家装领域。
-
-然而，员工代表的律师在庭审结束后表示，该收购方案的实施有赖于Tomé控股公司与布鲁克菲尔德就租金金额达成协议，但双方最终未能谈拢。
-
-周五下午早些时候，应BHV各工会联合组织号召，约百名员工聚集在法院门前。
-
-多年来，这家百货商场经营风波不断。2025年底，BHV与亚洲超快时尚巨头希音（Shein）建立合作关系，引发强烈争议，使商场的危机达到顶点。与此同时，众多供应商纷纷指责商场拖欠货款。其结果是，各大品牌和顾客逐渐流失。
-
-除了财务困境，BHV还面临法律诉讼。法国女装成衣联合会以及时装、家居装饰和美妆行业的29家企业周二宣布，已以涉嫌“背信罪”为由对BHV百货商场的运营方提起刑事控告，指责其拖欠总计290万欧元的款项。
-
-標籤：法国、贸易、经济
 
 
 ---
@@ -824,6 +824,38 @@ Podcast © FMM
 
 
 ---
+### 拥有170年历史的巴黎巴诗威BHV百货即将破产清算
+
+*2026-12-18 21:39｜安娜*
+
+拥有170年历史的巴黎标志性百货商场巴诗威（BHV）即将进入司法清算程序。商场管理层周五(12月18日）晚间确认，由于没有任何收购方案能够满足维持商场继续经营的全部条件，破产清算已成定局。
+
+发表时间： 18/12/2026 - 22:39
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg?w=800&ssl=1&quality=75" alt="France"></div><p align="center"><em>France</em></p>
+
+France © 网络
+
+BHV董事长科唐丹对法新社表示：“这是一个巨大的损失，令人深感失望。我们原本制定了一项重振商场、保留700名员工的计划。我们一直努力到最后一刻。”他表示，商场将继续营业至明年1月11日，届时巴黎经济活动法院将正式作出裁决。
+
+巴黎经济活动法院周五开庭审议这家百货商场的命运。科唐丹表示：“与加拿大投资基布鲁克菲尔德的谈判破裂，最终导致BHV走向司法清算。”加拿大投资基金布鲁克菲尔德是商场物业的所有者。
+
+BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市政厅仅几步之遥的地方。这家百货商场数月来陷入经营困境。据一名知情人士透露，商场此前收到三份收购报价和一份收购意向书，其中一份报价已于本周暂停推进。
+
+不过，据法新社周五采访的工会人士透露，最终仅剩企业家梅斯通提出的收购方案仍在考虑之中。该方案计划在约650名员工中保留106人，并将商场业务重心转向家居用品和DIY家装领域。
+
+然而，员工代表的律师在庭审结束后表示，该收购方案的实施有赖于Tomé控股公司与布鲁克菲尔德就租金金额达成协议，但双方最终未能谈拢。
+
+周五下午早些时候，应BHV各工会联合组织号召，约百名员工聚集在法院门前。
+
+多年来，这家百货商场经营风波不断。2025年底，BHV与亚洲超快时尚巨头希音（Shein）建立合作关系，引发强烈争议，使商场的危机达到顶点。与此同时，众多供应商纷纷指责商场拖欠货款。其结果是，各大品牌和顾客逐渐流失。
+
+除了财务困境，BHV还面临法律诉讼。法国女装成衣联合会以及时装、家居装饰和美妆行业的29家企业周二宣布，已以涉嫌“背信罪”为由对BHV百货商场的运营方提起刑事控告，指责其拖欠总计290万欧元的款项。
+
+標籤：法国、贸易、经济
+
+
+---
 ### 美国民主党将人工智能监管列为新一届国会首要任务
 
 *2026-12-18 21:31｜安娜*
@@ -832,7 +864,7 @@ Podcast © FMM
 
 发表时间： 18/12/2026 - 22:31
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02/w:1024/p:16x9/2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg?w=800&ssl=1&quality=75" alt="Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington"></div><p align="center"><em>Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg&q=75" alt="Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington"></div><p align="center"><em>Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington</em></p>
 
 Senate Democratic Leaders preview the vision of the new Democratic majority on Capitol Hill in Washington REUTERS - Evelyn Hockstein
 
@@ -1007,34 +1039,6 @@ A satellite image shows bridge linking Russia and Crimea that was hit by Ukraini
 自1979年美国将外交承认从台北转向北京以来，美国总统与台湾领导人之间就再也没有直接通话。此外，台湾方面也在等待特朗普批准一项价值140亿美元的新军售案；特朗普曾在5月份表示，他尚未就此事做出决定。
 
 標籤：美国、中国、台湾、国际
-
-
----
-### 中东呼吸综合征（MERS）2015年以来首现中国 致1人死亡
-
-*2026-12-18 15:56｜艾米*
-
-中国周五（12月18号）确认新疆地区出现三例中东呼吸综合征（MERS）病例，其中一例导致一名79岁妇女死亡。这是自2015年以来中国首次报告MERS病例。
-
-发表时间： 18/12/2026 - 16:56
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6698af76-173c-11ea-8e4a-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2Fmers.jpg&q=75" alt="中东呼吸综合征（MERS）病毒 资料配图"></div><p align="center"><em>中东呼吸综合征（MERS）病毒 资料配图</em></p>
-
-中东呼吸综合征（MERS）病毒 资料配图 © DR
-
-新疆维吾尔自治区首府乌鲁木齐市疾病预防控制中心周四发表声明称，三名自11月30日起被诊断为肺炎的患者，经确诊感染中东呼吸综合征。该病毒可引起发热、咳嗽和呼吸困难，常导致肺炎，并可能致命。这名79岁女性患有严重的基础疾病，最终因多种严重并发症去世。另外两名患者分别为一名54岁男性和一名83岁女性，两人情况据报分别为已康复和病情好转。
-
-乌鲁木齐市疾病预防控制中心声明指出：“截至目前，未报告新增病例，密切接触者健康监测也未发现异常。” 据该声明，自11月30日以来，乌鲁木齐市已就此开展全面分析，并加强了风险监测和评估。
-
-路透社就患者感染途径或这些病例是否为输入性病例向中国国家疾病预防控制中心发出置评请求，当尚未有回应。
-
-报道称，在本周病例出现之前，中国上一次报告中东呼吸综合征病例是在2015年，当时一名韩国公民在韩国疫情爆发期间从韩国输入中国。据中国疾病预防控制中心网站显示，该病例发生在广东省。
-
-中东呼吸综合征于2012年首次在沙特阿拉伯和约旦被发现。据世界卫生组织统计，目前已报告超过2600例实验室确诊的人类感染病例。
-
-世卫组织指出，在这些报告的病例中，约37%导致死亡，但同时指出，这一数字可能被高估，因为一些轻症或无症状感染者可能未被发现。
-
-標籤：中国、医疗卫生
 
 
 ---
@@ -1466,17 +1470,45 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 
 ---
+### 中东呼吸综合征（MERS）2015年以来首现中国 致1人死亡
+
+*2026-12-18 15:56｜艾米*
+
+中国周五（12月18号）确认新疆地区出现三例中东呼吸综合征（MERS）病例，其中一例导致一名79岁妇女死亡。这是自2015年以来中国首次报告MERS病例。
+
+发表时间： 18/12/2026 - 16:56
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6698af76-173c-11ea-8e4a-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2Fmers.jpg&q=75" alt="中东呼吸综合征（MERS）病毒 资料配图"></div><p align="center"><em>中东呼吸综合征（MERS）病毒 资料配图</em></p>
+
+中东呼吸综合征（MERS）病毒 资料配图 © DR
+
+新疆维吾尔自治区首府乌鲁木齐市疾病预防控制中心周四发表声明称，三名自11月30日起被诊断为肺炎的患者，经确诊感染中东呼吸综合征。该病毒可引起发热、咳嗽和呼吸困难，常导致肺炎，并可能致命。这名79岁女性患有严重的基础疾病，最终因多种严重并发症去世。另外两名患者分别为一名54岁男性和一名83岁女性，两人情况据报分别为已康复和病情好转。
+
+乌鲁木齐市疾病预防控制中心声明指出：“截至目前，未报告新增病例，密切接触者健康监测也未发现异常。” 据该声明，自11月30日以来，乌鲁木齐市已就此开展全面分析，并加强了风险监测和评估。
+
+路透社就患者感染途径或这些病例是否为输入性病例向中国国家疾病预防控制中心发出置评请求，当尚未有回应。
+
+报道称，在本周病例出现之前，中国上一次报告中东呼吸综合征病例是在2015年，当时一名韩国公民在韩国疫情爆发期间从韩国输入中国。据中国疾病预防控制中心网站显示，该病例发生在广东省。
+
+中东呼吸综合征于2012年首次在沙特阿拉伯和约旦被发现。据世界卫生组织统计，目前已报告超过2600例实验室确诊的人类感染病例。
+
+世卫组织指出，在这些报告的病例中，约37%导致死亡，但同时指出，这一数字可能被高估，因为一些轻症或无症状感染者可能未被发现。
+
+標籤：中国、医疗卫生
+
+
+---
 ### 法国报纸摘要 - 首度针对平台成瘾性设计 欧盟重罚TikTok19.1亿欧元
 
 *2026-12-18 15:21｜林兰*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 16:21
 
 周五（12月18日）法国各主要报纸头版主题各有侧重。左翼《解放报》聚焦法国周四为二战纳粹大屠杀最后的幸存者吉内特·科林卡（Ginette Kolinka）举行国家悼念仪式，这位101岁老人在生前长期致力于讲述集中营苦难、抵制历史遗忘。而极右翼国民联盟不顾其家属反对，坚持出席纪念活动引发争议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4896de6e-e9dd-11f1-a83c-f9cf020caef6%2Fw%3A1024%2Fp%3A16x9%2Fimages-325.jpg&q=75" alt="L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes."></div><p align="center"><em>L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4896de6e-e9dd-11f1-a83c-f9cf020caef6/w:1024/p:16x9/images-325.jpg?w=800&ssl=1&quality=75" alt="L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes."></div><p align="center"><em>L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes.</em></p>
 
 L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes. © Getty Images / NICOLAS TUCAT
 
@@ -1530,7 +1562,7 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 发表时间： 18/12/2026 - 16:30
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0208141a-fac0-11f1-90ad-dda51d11c6f2/w:1024/p:16x9/AP26345366612419.jpg?w=800&ssl=1&quality=75" alt="2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。"></div><p align="center"><em>2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0208141a-fac0-11f1-90ad-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26345366612419.jpg&q=75" alt="2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。"></div><p align="center"><em>2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。</em></p>
 
 2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。 RIE KIKUCHI/Pool AFP via AP - RIE KIKUCHI
 
@@ -1585,34 +1617,6 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 除此之外，俄军也将整合人工智能、扩大低轨宽带卫星网络“黎明”列为战略重点，预计“黎明”卫星增至数百颗。目前该网络仅有数十颗卫星，而“星链”则拥有一万多颗卫星。
 
 標籤：乌克兰战争、俄罗斯、国际、要闻解说
-
-
----
-### 圣诞前的大游行：法国周六将再次迎来全国示威活动，已被当局列为“高风险”事件
-
-*2026-12-18 12:35｜左依*
-
-周六（12月19日），法国将再次迎来新一轮的全国示威活动，这次活动被当局列为“高风险”事件。法国总统府向法新社表示，马克龙就此事于周五（12月18日）上午10时在爱丽舍宫主持召开国防与国家安全会议。法国政府担忧，10月17日示威游行期间发生的大规模城市暴力事件可能重演。据悉，周六，法国全国将再次部署约7万名警察和宪兵维持秩序。
-
-发表时间： 18/12/2026 - 13:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffc3b48fc-edbf-11f1-9ebc-2196f73d5710%2Fw%3A1024%2Fp%3A16x9%2F2026-12-01T144023Z-682052827-RC22ZOARBBEC-RTRMADP-3-FRANCE-PROTEST.jpg&q=75" alt="12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。"></div><p align="center"><em>12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。</em></p>
-
-12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。 REUTERS - Abdul Saboor
-
-法国内政部长努内兹周四表示，社交媒体上出现了一些“令人担忧”、带有“暴动色彩”的动员呼吁。他强调，面对可能发生的暴力行为，执法部门将采取“毫不妥协”的态度。
-
-由于本周末是圣诞节前的最后一个周末，当局将禁止在市中心及“购物中心附近”举行示威活动，相关安保措施还将延续至周日。
-
-在巴黎，警察局禁止示威队伍沿共和国广场至民族广场的传统路线游行，转而建议在靠近巴黎市区边缘的文森大道举行定点集会。这一安排引发示威组织者的不满。
-
-法国全国大学生联合会（Unef）的律师希琳·阿尔达卡尼（Chirinne Ardakani）表示，组织者已就此提出行政诉讼，行政法院预计将于周五中午前后审理。“黄背心”运动协调组织希望将周六的示威打造为抗议“生活成本高昂”的第十轮行动，口号为“人民的圣诞节！”。青年组织、法国团结工会联盟（Solidaires）以及法国总工会（CGT）巴黎分会也将参与此次动员。不过，法国民主工联（CFDT）、工人力量总工会（FO）和统一工会联合会（FSU）等其他工会组织并未响应示威号召。
-
-法新社查阅的一份法国内政部发给各省省长的电报指出，近几周的示威活动“无论在动员强度还是参与人数方面，均已显现疲态”。
-
-10月17日，持续数周的社会抗议活动达到高潮。当时，法国全国有56.5万至80万人参加示威。然而，游行队伍周边爆发了严重的城市暴力事件。根据法国保险业联合会11月公布的估算，当周末的暴力事件可能造成高达2.07亿欧元的财产损失。六天后的10月23日，马克龙曾主持召开国防会议，决定加强安全部署。尽管次日的示威活动仍发生了零星冲突和抢劫事件，但整体局势比预期平静。
-
-標籤：法国、政治
 
 
 ---

@@ -70,7 +70,7 @@ Hong Kong activist Joshua Wong’s letters to friends have become a way to hold 
 
 
 ---
-### You love your partner, but who wins the fight over where to spend Christmas?
+### You love your partner, but whose family gets you for Christmas?
 
 *2026-12-19 01:09*
 
@@ -78,11 +78,11 @@ From alternating between families to going separate ways - couples tell us how t
 
 
 ---
-### How the 'barefoot-luxury' tourism boom in Mexico's Tulum went bust
+### I make unsettling, spiky outfits out of the tools I used as a child labourer
 
-*2026-12-19 01:58*
+*2026-12-19 01:13*
 
-Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.
+Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.
 
 
 ---
@@ -190,24 +190,16 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### Door 'even more closed' on Endrick exit - Mourinho
-
-*2026-12-19 11:42*
-
-Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.
-
-
----
-### New Zealand lead despite another Head century
-
-*2026-12-19 10:21*
-
-Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.
-
-
----
 ### Funeral home worker Sevada aiming to shock Littler
 
 *2026-12-19 13:30*
 
 American funeral home worker Adam Sevada says "anyone can be beaten on the day" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.
+
+
+---
+### Door 'even more closed' on Endrick exit - Mourinho
+
+*2026-12-19 11:42*
+
+Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.

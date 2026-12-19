@@ -38,46 +38,6 @@
 
 
 ---
-### 污染我国领水的行为是不可接受的，我们依据国际法坚定维护自身权利
-
-*2026-12-17*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fed32531b158430969885174e4efbeec9.webp&q=75"></div>
-
-污染我国领水的行为是不可接受的，我们依据国际法坚定维护自身权利
-
-2026年十二月17日 周四 11:34
-
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生强调，“污染我国领水的行为是不可接受的”，阿尔及利亚依据国际法坚定维护自身权利。
-
-
----
-### 打击毒品犯罪：阿尔及利亚拥有正当自卫权
-
-*2026-12-17*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fc34516686ce0f394e6ac5ab898d510e4.webp&q=75"></div>
-
-2026年十二月17日 周四 09:58
-
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生强调，面对有组织犯罪网络在“混合战”框架下每天企图向境内走私大量毒品和精神类药片的行为，阿尔及利亚拥有正当的自卫权，并有权打击这些犯罪网络的源头。
-
-
----
-### 共和国总统宣布将于下周与各政党举行对话，并于2027年第一季度与地方民选代表举行会晤
-
-*2026-12-17*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2bf2c8b5a98a96b221573e333cf59625.webp&q=75"></div>
-
-共和国总统宣布将于下周与各政党举行对话，并于2027年第一季度与地方民选代表举行会晤
-
-2026年十二月17日 周四 11:25
-
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生宣布，将于下周与议会中有代表席位的各政党举行对话，并于2027年第一季度举办一场全国性会议，在此框架下与地方民选代表及各省省长会晤，旨在加强制度建设并改善市镇治理。
-
-
----
 ### 记忆档案是“整个民族的斗争”
 
 *2026-12-17*
@@ -87,20 +47,6 @@
 2026年十二月17日 周四 11:47
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生表示，历史记忆档案是“整个民族的斗争”，阿尔及利亚将继续坚持其旨在揭开历史真相、推动殖民罪行获得承认的诉求。
-
-
----
-### 共和国总统关于重组民间社会的号召，是推动社团活动发展的一个质的飞跃
-
-*2026-12-18*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F15c653e6aecfaec9d8e2d6e3d893faab.webp&q=75"></div>
-
-共和国总统关于重组民间社会的号召，是推动社团活动发展的一个质的飞跃
-
-2026年十二月18日 周五 16:34
-
-阿尔及尔——民间社会的多位代表对共和国总统阿卜杜勒马吉德·特本提出的重组和规范民间社会的号召表示欢迎。他们认为，这一举措是推动社团活动发展、扩大社团对地方发展和预防社会弊病贡献的一次质的飞跃。
 
 
 ---
@@ -118,6 +64,30 @@
 
 
 ---
+### 共和国总统获表彰以感谢其在推动阿拉伯语发展方面作出的努力
+
+*2026-12-19*
+
+共和国总统获表彰以感谢其在推动阿拉伯语发展方面作出的努力
+
+2026年十二月19日 周六 15:10
+
+阿尔及尔——阿拉伯语最高委员会（HCLA）周六授予共和国总统阿卜杜勒马吉德·特本荣誉表彰，以感谢他在推动阿拉伯语发展方面作出的持续努力。
+
+
+---
+### 总理主持第二届“共和国总统文学与阿拉伯语奖”颁奖仪式
+
+*2026-12-19*
+
+总理主持第二届“共和国总统文学与阿拉伯语奖”颁奖仪式
+
+2026年十二月19日 周六 14:51
+
+阿尔及尔——受共和国总统阿卜杜勒马吉德·特本委托，总理赛菲·格里布周六在阿尔及尔贝尼梅苏斯（Beni Messous）的军队国家俱乐部主持了第二届“共和国总统文学与阿拉伯语奖”颁奖仪式。此次活动恰逢世界阿拉伯语日庆祝活动，主题口号为：“阿拉伯语与文化多样性……礼赞对话与理解”。
+
+
+---
 ### 阿塔夫先生在布鲁塞尔与欧盟委员会贸易、经济安全、机构间关系及透明度事务委员举行会谈
 
 *2026-12-17*
@@ -132,11 +102,35 @@
 
 
 ---
+### 加强海关协调以打击陆路走私与商业欺诈
+
+*2026-12-19*
+
+2026年十二月19日 周六 15:03
+
+阿尔及尔——海关总署（DGD）周六发布公报称，在突尼斯举行的打击陆路走私与商业欺诈混合委员会会议上，阿尔及利亚海关与突尼斯海关探讨了加强双方业务合作、加大实地协调力度的途径，以应对各类跨境经济犯罪。
+
+
+---
+### 共和国总统关于重组民间社会的号召，是推动社团活动发展的一个质的飞跃
+
+*2026-12-18*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F15c653e6aecfaec9d8e2d6e3d893faab.webp&q=75"></div>
+
+共和国总统关于重组民间社会的号召，是推动社团活动发展的一个质的飞跃
+
+2026年十二月18日 周五 16:34
+
+阿尔及尔——民间社会的多位代表对共和国总统阿卜杜勒马吉德·特本提出的重组和规范民间社会的号召表示欢迎。他们认为，这一举措是推动社团活动发展、扩大社团对地方发展和预防社会弊病贡献的一次质的飞跃。
+
+
+---
 ### 共和国总统为第34届阿尔及利亚国家产品博览会举行开幕仪式
 
 *2026-12-17*
 
-<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/eb1c85aba87c9365b1cc4da257410356.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Feb1c85aba87c9365b1cc4da257410356.webp&q=75"></div>
 
 共和国总统为第34届阿尔及利亚国家产品博览会举行开幕仪式
 
@@ -150,7 +144,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/3595826112d5661c1076b15eb1a53d3f.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3595826112d5661c1076b15eb1a53d3f.webp&q=75"></div>
 
 共和国总统抵达展览宫，出席并为第34届阿尔及利亚国家产品博览会举行开幕仪式
 
@@ -164,7 +158,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/39863786f17be2ec8fe81da6c87158e0.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F39863786f17be2ec8fe81da6c87158e0.webp&q=75"></div>
 
 2027年：阿尔及利亚经济转型进程中的关键之年
 
@@ -178,7 +172,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/e1e60c5b497940b262311d5401803534.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fe1e60c5b497940b262311d5401803534.webp&q=75"></div>
 
 共和国总统强调青年在国家革新与管理现代化进程中的作用
 
@@ -188,11 +182,39 @@
 
 
 ---
+### 污染我国领水的行为是不可接受的，我们依据国际法坚定维护自身权利
+
+*2026-12-17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fed32531b158430969885174e4efbeec9.webp&q=75"></div>
+
+污染我国领水的行为是不可接受的，我们依据国际法坚定维护自身权利
+
+2026年十二月17日 周四 11:34
+
+阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生强调，“污染我国领水的行为是不可接受的”，阿尔及利亚依据国际法坚定维护自身权利。
+
+
+---
+### 共和国总统宣布将于下周与各政党举行对话，并于2027年第一季度与地方民选代表举行会晤
+
+*2026-12-17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2bf2c8b5a98a96b221573e333cf59625.webp&q=75"></div>
+
+共和国总统宣布将于下周与各政党举行对话，并于2027年第一季度与地方民选代表举行会晤
+
+2026年十二月17日 周四 11:25
+
+阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生宣布，将于下周与议会中有代表席位的各政党举行对话，并于2027年第一季度举办一场全国性会议，在此框架下与地方民选代表及各省省长会晤，旨在加强制度建设并改善市镇治理。
+
+
+---
 ### 阿尔及利亚将不承办2027年和2028年非洲国家杯足球赛
 
 *2026-12-17*
 
-<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/0cd72fdce7e2595aad75141940a22c0e.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0cd72fdce7e2595aad75141940a22c0e.webp&q=75"></div>
 
 阿尔及利亚将不承办2027年和2028年非洲国家杯足球赛
 
@@ -206,7 +228,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/b990eb1e119abbf675871b75542c0bb0.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb990eb1e119abbf675871b75542c0bb0.webp&q=75"></div>
 
 共和国总统强调发挥旅居海外的阿尔及利亚人才优势的重要性
 

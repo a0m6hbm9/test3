@@ -2814,7 +2814,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-17-5-1.webp&q=75" alt="仔細觀看巨人腳底支撐的鋼筋外露、生鏽，並拉起警戒線。朱愷元攝"></div><p align="center"><em>仔細觀看巨人腳底支撐的鋼筋外露、生鏽，並拉起警戒線。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-24-2026-1-1.webp?w=1200&ssl=1&quality=75" alt="首度！《客新聞》校園特派員招募中 超狂夢幻導師親授、最高月領萬元稿費"></div><p align="center"><em>首度！《客新聞》校園特派員招募中 超狂夢幻導師親授、最高月領萬元稿費</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-24-2026-1-1.webp&q=75" alt="首度！《客新聞》校園特派員招募中 超狂夢幻導師親授、最高月領萬元稿費"></div><p align="center"><em>首度！《客新聞》校園特派員招募中 超狂夢幻導師親授、最高月領萬元稿費</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-17-20264-1.webp&q=75" alt="倒數4天！《客新聞》校園特派培訓台北場將額滿 高雄、台中、新竹仍有名額"></div><p align="center"><em>倒數4天！《客新聞》校園特派培訓台北場將額滿 高雄、台中、新竹仍有名額</em></p>
 
@@ -3490,7 +3490,7 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 花木蘭、家庭輕喜劇搬上舞台 北市客家藝文巡演8月開跑
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-24-2026-1-1.webp?w=1200&ssl=1&quality=75" alt="首度！《客新聞》校園特派員招募中 超狂夢幻導師親授、最高月領萬元稿費"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-24-2026-1-1.webp&q=75" alt="首度！《客新聞》校園特派員招募中 超狂夢幻導師親授、最高月領萬元稿費"></div>
 
 首度！《客新聞》校園特派員招募中 超狂夢幻導師親授、最高月領萬元稿費
 

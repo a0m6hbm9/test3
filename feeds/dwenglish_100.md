@@ -22,7 +22,7 @@ Businesses from Paris to Marseille have boarded up windows ahead of fresh cost-o
 
 *2026-12-19 10:48*
 
-Germany is honoring the victims of a terror attack on Christmas revelers 10 years ago. Chancellor Friedrich Merz says it "left deep wounds." Berlin has also secured part ownership of Franco-German tank manufacturer KNDS.
+Germany is honoring the victims of a terror attack on Christmas revelers 10 years ago. Chancellor Friedrich Merz says it "left deep wounds." DW has more.
 
 標籤：News
 

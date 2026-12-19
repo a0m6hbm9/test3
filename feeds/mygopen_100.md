@@ -3118,7 +3118,7 @@ Looted French goods are popping up on resale site Vinted
 
 環球時報新媒體 2026 年 10 月 13 日快評
 
-<div align="center"><img src="https://i3.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizWiBhOT8cVNRhra1T_97vh3qy3jkJ951pLIEJ-KZCzEectMayVgCu5oBZn1_yYv1hQb-zVTqAv1DwGSmFzxQ6zISR5CtmzDt4iZGPMDxAWx-ZI2aeQNUh_8eGHl9HqEsCoV1qgYprqINnZZ-vbsV2xc6G_WWGicG00H0UxOLIctEmv34a1evLQYfVkVA/s1600/%E6%88%AA%E5%9C%96%202026-10-14%20%E4%B8%AD%E5%8D%8812.02.21.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEizWiBhOT8cVNRhra1T_97vh3qy3jkJ951pLIEJ-KZCzEectMayVgCu5oBZn1_yYv1hQb-zVTqAv1DwGSmFzxQ6zISR5CtmzDt4iZGPMDxAWx-ZI2aeQNUh_8eGHl9HqEsCoV1qgYprqINnZZ-vbsV2xc6G_WWGicG00H0UxOLIctEmv34a1evLQYfVkVA%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-14%2520%25E4%25B8%25AD%25E5%258D%258812.02.21.png&q=75"></div>
 
 但這是多選項結果的歸納，不是單獨一道贊成／反對題的反對票比例
 

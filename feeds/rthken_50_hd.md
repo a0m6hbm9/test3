@@ -1,3 +1,23 @@
+### Toll rises in Mediterranean migrant shipwreck
+
+*2026-12-19 21:31*
+
+added by RTHK
+
+Toll rises in Mediterranean migrant shipwreck
+
+2026-12-19 HKT 21:31
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882166_1_20261219213351.jpg&q=75" alt="Search and rescue staff look for survivors off Lampedusa. Photo: AFP"></div>
+
+Search and rescue staff look for survivors off Lampedusa. Photo: AFP
+
+The death toll from a migrant shipwreck off the Italian island of Lampedusa rose to 19, including nine children, after rescuers recovered four more bodies on Saturday, the Italian coast guard said. The latest victims were a woman, a man and two children. Rescuers were working to determine whether any other migrants remain missing. The dinghy apparently struck rocks along Lampedusa’s southeastern coast after leaving Zuwara, Libya, on Wednesday, according to the coast guard. Police found a group of survivors near Cala Maluk early on Friday, while a woman was rescued from the sea. Thirty-two people survived, including four who were hospitalised, the coast guard said. Survivors initially reported 49 people aboard, but that estimate may be revised after the recovery of more bodies brought the combined number of dead and survivors to 51. Lampedusa, a small Italian island closer to North Africa than to mainland Italy, is a major arrival point for migrants attempting the dangerous Mediterranean crossing to Europe. Italian Premier Giorgia Meloni expressed condolences to the victims’ families and said the tragedy underscored the need to combat human smuggling. Humanitarian rescue groups criticised Italy’s migration policies following the shipwreck. Giorgia Linardi, a spokesperson for Sea-Watch, described it as another tragedy in what she said was a particularly deadly year in the Mediterranean. Meloni’s government has sought to curb migrant arrivals through tighter border controls and agreements with North African countries, while humanitarian groups have criticised restrictions on rescue operations. (AP)
+
+Edited by Edmond Fong
+
+
+---
 ### Evening News on TV32 - Dec 19
 
 *2026-12-19 20:26*
@@ -26,7 +46,7 @@ US says Somali non-residents can be deported
 
 2026-12-19 HKT 19:35
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882137_1_20261219111306.jpg?w=1200&ssl=1&quality=75" alt="People gather for a funeral in Minneapolis for a Somali-American Uber driver who was killed by a passenger in November. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882137_1_20261219111306.jpg&q=75" alt="People gather for a funeral in Minneapolis for a Somali-American Uber driver who was killed by a passenger in November. File photo: Reuters"></div>
 
 People gather for a funeral in Minneapolis for a Somali-American Uber driver who was killed by a passenger in November. File photo: Reuters
 
@@ -46,7 +66,7 @@ Anthropic moves to rein in AI advances
 
 2026-12-19 HKT 17:27
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882141_1_20261219120859.jpg?w=1200&ssl=1&quality=75" alt="Anthropic is limiting Claude's AI research capabilities to tackle the spread of 'compute multipliers'. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882141_1_20261219120859.jpg&q=75" alt="Anthropic is limiting Claude's AI research capabilities to tackle the spread of 'compute multipliers'. File photo: Reuters"></div>
 
 Anthropic is limiting Claude's AI research capabilities to tackle the spread of 'compute multipliers'. File photo: Reuters
 
@@ -66,7 +86,7 @@ Gradual resumption of eClass services days after hack
 
 2026-12-19 HKT 16:33
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882131_1_20261219104158.jpg?w=1200&ssl=1&quality=75" alt="eClass says it has filed a report with the police. Image courtesy of eClass website"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882131_1_20261219104158.jpg&q=75" alt="eClass says it has filed a report with the police. Image courtesy of eClass website"></div>
 
 eClass says it has filed a report with the police. Image courtesy of eClass website
 
@@ -86,7 +106,7 @@ Cost, war, AI curbs top plans for Dems in new Congress
 
 2026-12-19 HKT 16:27
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882126_1_20261219101729.jpg?w=1200&ssl=1&quality=75" alt="Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882126_1_20261219101729.jpg&q=75" alt="Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters"></div>
 
 Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters
 
@@ -122,7 +142,7 @@ AFCD set for start on Po Pin Chau bans, dog controls
 
 2026-12-19 HKT 15:23
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882145_2_20261219152356.jpg?w=1200&ssl=1&quality=75" alt="The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882145_2_20261219152356.jpg&q=75" alt="The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK"></div>
 
 The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK
 
@@ -142,7 +162,7 @@ Kai Tak transit 'may stop during extreme weather'
 
 2026-12-19 HKT 13:13
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882142_1_20261219121448.jpg?w=1200&ssl=1&quality=75" alt="An artist's impression of the Kai Tak Smart and Green Mass Transit System. Image courtesy of Information Services Dept"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882142_1_20261219121448.jpg&q=75" alt="An artist's impression of the Kai Tak Smart and Green Mass Transit System. Image courtesy of Information Services Dept"></div>
 
 An artist's impression of the Kai Tak Smart and Green Mass Transit System. Image courtesy of Information Services Dept
 
@@ -162,7 +182,7 @@ John Lee to head to Beijing on Sunday for duty visit
 
 2026-12-19 HKT 12:25
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882138_1_20261219150703.jpg?w=1200&ssl=1&quality=75" alt="The chief executive will spend three days in the capital. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882138_1_20261219150703.jpg&q=75" alt="The chief executive will spend three days in the capital. File photo: RTHK"></div>
 
 The chief executive will spend three days in the capital. File photo: RTHK
 
@@ -182,7 +202,7 @@ Trump makes pullout threat as he flags Kim meeting
 
 2026-12-19 HKT 12:11
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882124_1_20261219100144.jpg?w=1200&ssl=1&quality=75" alt="South Korean President Lee Jae-myung sits alongside US President Donald Trump as he warns of a US troop pullout. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882124_1_20261219100144.jpg&q=75" alt="South Korean President Lee Jae-myung sits alongside US President Donald Trump as he warns of a US troop pullout. Photo: Reuters"></div>
 
 South Korean President Lee Jae-myung sits alongside US President Donald Trump as he warns of a US troop pullout. Photo: Reuters
 
@@ -202,7 +222,7 @@ Man arrested over Yau Ma Tei stabbing
 
 2026-12-19 HKT 10:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882121_1_20261219150955.jpg?w=1200&ssl=1&quality=75" alt="Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882121_1_20261219150955.jpg&q=75" alt="Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK"></div>
 
 Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK
 
@@ -973,25 +993,5 @@ US commerce chief shifts blame over Nvidia chip sales
 US Commerce Secretary Howard Lutnick pushed back against senators who accused him of being lax on national security. Photo: Reuters
 
 US Commerce Secretary Howard Lutnick insisted in combative testimony on Thursday that it was not his job to block Singapore-based Megaspeed from buying Nvidia's advanced artificial intelligence chips, defending himself before the Senate Banking Committee in a widening national security probe. A defiant Lutnick stood by his department's handling of Nvidia's exports and fought with senators questioning whether his family has profited from the lucrative chip sales. Under sharp questioning from Republican and Democratic senators, he repeatedly refused to take responsibility for the US Commerce Department's lag in restricting sales to Megaspeed, which was under scrutiny for allegedly diverting chips to China. A former Megaspeed executive, Alice Huang, is alleged to have ties to Chinese intelligence by some US officials and was having an affair with Nvidia CEO Jensen Huang. Beijing denies the allegations that Huang is an intelligence asset. "It’s not the secretary of commerce's job,” Lutnick said. Lutnick dismissed senators' concerns over his family's finances as “fake news” and shifted blame for the delay in blocking Megaspeed to a process that involved multiple government agencies. Pressed about US Treasury Secretary Scott Bessent’s suggestion that it was Lutnick who was stalling the Megaspeed ban, the commerce secretary denied he was the one slow-walking it. “Completely wrong," he said. "I was not the holdup.” Frustrated senators, Republicans and Democrats, appeared floored by the secretary's testimony during more than three hours of blistering questioning. Some questioned why he was still in the job. Lutnick did seem to win over one key viewer. “I thought he comported himself from what I’m hearing,” Trump said during a call-in interview with Maria Bartiromo at the America Business Forum. “He did very well today," Trump said. "And, you know, he knew his business.” Lutnick told the senators that he expected Alice Huang and an associate, Kang Wei, will be indicted “very soon” by the US Department of Justice. Attorney General Todd Blanche said later he had no knowledge of any imminent indictment. Alice Huang has not publicly commented on the matter, and Megaspeed has said she left the company last year. Beijing has rebutted claims that she was a spy, calling the allegation “unsubstantiated” and “nothing but smears against China.” The hearing was the latest in swiftly unfolding congressional probes into shipments of advanced US chips that are fuelling the AI race. The committee on Thursday requested public testimony from several members of the Nvidia board of directors, including Chairman Harvey C Jones, and transcribed interviews with others. Lutnick, a close Trump ally who was appearing under oath and threat of subpoena from the committee, drew on his past as the head of investment firm Cantor Fitzgerald. “I will not sit quietly while I’m called soft on national security. I won’t do it now. I won’t do it ever,” he said. Lutnick denies delaying a chip rule to benefit his family When Senator Elizabeth Warren, the top Democrat on the panel, asked if Lutnick had delayed a Commerce Department rule restricting China’s ability to access US chips to protect his “family’s ability to get rich” off Nvidia’s sales, Lutnick shot back. “No, no, no. Stop quoting fake news,” he said. Lutnick insisted he isn’t discussing the Commerce Department with his sons, who now run Cantor Fitzgerald, the investment bank that is central to financing the chip business. “I’ve talked no Commerce business with my sons since I was confirmed,” Lutnick said. The committee's Republican chairman, Senator Tim Scott of South Carolina, opened the hearing by demanding that Trump's administration turn over all documents related to the department’s handling of Nvidia. “This committee has a keen interest in finding out what you learned, when you learned it,” he told Lutnick. “Documents, emails and texts – they all have good memories.” He closed by saying the panel wants to hear next from Bessent and US Trade Representative Jamieson Greer. (AP)
-
-Edited by Cecil Wong
-
-
----
-### Nvidia supercharges Wall Street surge
-
-*2026-12-18 06:31*
-
-added by RTHK
-
-Nvidia supercharges Wall Street surge
-
-2026-12-18 HKT 06:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881969_1_20261218055259.jpg&q=75" alt="The tech-rich Nasdaq surged more than four percent on Thursday, with Nvidia shares jumping nearly 12 percent. File photo: Reuters"></div>
-
-The tech-rich Nasdaq surged more than four percent on Thursday, with Nvidia shares jumping nearly 12 percent. File photo: Reuters
-
-US stocks rallied sharply on Thursday, with technology stocks extending gains for a second straight session, and investors snapped up stocks that were pummeled during a two-month selloff. Nvidia shares surged 11.9 percent for their biggest daily percentage gain since November 23, when Jensen Huang was reinstated as the company's CEO. Analysts said the share rise was not related to US Commerce Secretary Howard Lutnick's appearance before the Senate Banking Committee to answer questions about his role in the chipmaker's national security woes. Lutnick defended US chip-export controls during a contentious hearing over suspected smuggling of advanced chips to China. Nvidia's board chair and other executives will also be asked to testify. Shares of the chipmaker have shot 15.7 percent higher over the past two days after it ended Tuesday's trading down 50 percent from its October record closing high. The company has drawn heightened export-control scrutiny following revelations about Huang's affairs. The S&P 500 technology index climbed 5.5 percent and was the biggest gainer of the 11 major S&P sectors. The sector is up 8.2 percent for the past two days, its biggest two-day gain since April 9-10, 2025. "This has been the area that has been most damaged by the change in investor sentiment, and so the deterioration around the AI narrative over the last month or so has obviously caused major averages to go down, but it's really taken a lot of the wind out of investor sails," said Anthony Saglimbene, chief market strategist at Ameriprise Financial in Troy, Michigan. "And because we've been so oversold, investors have just kind of... looked to some of these stocks that have been down, and decided to kind of push them higher." The Dow Jones Industrial Average rose 1,057.37 points, or 2.2 percent, to 48,973.79, the S&P 500 gained 222.52 points, or 3.2 percent, to 7,196.60 and the Nasdaq Composite gained 971.68 points, or 4.1 percent, to 24,420.18. Each of the major S&P 500 sectors was higher on the day. Uncertainty over US chip exports to China remained, however, as Treasury Secretary Scott Bessent ruled out sales of AI chips more advanced than Nvidia's H200. On Wednesday, reports indicated US leader Donald Trump told President Xi Jinping the US was willing to export more chips to China. Micron Technology closed up 7.2 percent but fell 5 percent in extended trade after reporting its quarterly results. The company unveiled a US$25 billion investment in a New York chip packaging facility, boosting its US manufacturing as memory chip demand surges and Washington pushes to reshore semiconductor production. The CBOE Volatility Index, also known as Wall Street's "fear gauge," fell 3.39 points to close at 20.38, its lowest close in two weeks. Moderna soared 9.6 percent after its experimental cancer vaccine, used with Merck's Keytruda, improved disease-free survival in a mid-stage bladder cancer trial. The stock is now up 721 percent on the year. Meanwhile, data showed the US labour market remains on stable footing as the number of Americans filing new claims for unemployment benefits dropped last week to its lowest in more than 57 years. A separate report from the US Labor Department showed US import prices unexpectedly increased in November. Comments by Fed officials this week showed the policymakers broadly agree on the need to curb high inflation, but are weighing how much to raise rates. (Reuters)
 
 Edited by Cecil Wong

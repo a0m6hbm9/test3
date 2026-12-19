@@ -172,7 +172,7 @@ Ruai FACA 2026 berlangsung selama lima hari bermula Isnin lalu dan dilaksanakan 
 
 *2026-12-18 14:59｜更新：2026-12-18 15:13｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-18T225742.765.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-18T225742.765.png&q=75"></div>
 
 KULAI, 18 Dis: Sebanyak 115,856 kandungan berunsur penipuan diturunkan daripada platform TikTok setakat Disember tahun ini, kata Teo Nie Ching.
 
@@ -200,7 +200,7 @@ Sehubungan itu, beliau menggesa orang ramai supaya meningkatkan literasi digital
 
 *2026-12-18 13:54｜Bernama*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-ENVATO-CYBER-SIBER.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-ENVATO-CYBER-SIBER.jpg&q=75"></div>
 
 PUTRAJAYA, 18 Dis: Tahap Ancaman Keselamatan Siber Negara (NCTL) dinaikkan daripada Sederhana kepada Waspada berkuat kuasa 24 Dis ini bagi melindungi perkhidmatan kritikal negara daripada kemungkinan gangguan.
 
@@ -230,7 +230,7 @@ Bagaimanapun, katanya lokasi serangan siber itu sentiasa berubah sekali gus meny
 
 *2026-12-18 15:07｜更新：2026-12-19 00:01｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/90EV8LzCRxQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F90EV8LzCRxQ%2Fhqdefault.jpg&q=75"></div>
 
 KUALA LUMPUR, 18 Dis: TVS meraih pengiktirafan pada Malam Media Kementerian Kerja Raya (KKR) dan Anugerah Media Pembinaan CIDB 2026 apabila berjaya merangkul tempat kedua bagi kategori Anugerah Media Penyiaran Televisyen dan Video Dalam Talian (Laporan Khas dan Dokumentari).
 
@@ -258,7 +258,7 @@ Beliau turut merakamkan penghargaan kepada keluarga, pihak TVS yang memberikan r
 
 *2026-12-18 14:41｜Amirah Shawel*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-KUHCING-AMIRAHSHAWEL-MACP.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-KUHCING-AMIRAHSHAWEL-MACP.jpg&q=75"></div>
 
 KUCHING, 18 Dis: Pihak Music Authors’ Copyright Protection (MACP) menggesa Kerajaan Persekutuan supaya menggubal dasar khusus berkaitan kecerdasan buatan (AI) dalam industri muzik bagi melindungi hak serta kepentingan pengkarya tempatan.
 

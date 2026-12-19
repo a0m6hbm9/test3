@@ -96,7 +96,7 @@
 
 中國新疆傳出有3人確診「中東呼吸症候群冠狀病毒感染症（MERS）」，其中有1人死亡，由於目前感染來源及個案間流行病學關聯尚未釐清，疾管署今（19）日宣布，即日起，將中國新疆的旅遊疫情建議等級提升至第一級「注意」。醫師則提醒，若前往新疆或中東等疫情地區，也要避免接觸駱駝以及他的分泌物，降低感染風險。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305420/conversions/40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305420%2Fconversions%2F40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp&q=75"></div>
 
 睽違11年，中國新疆再度傳出「中東呼吸症候群冠狀病毒感染症」病例，新疆烏魯木齊市日前公布資料，11月30日起陸續發現3例不明原因肺炎個案，經實驗室檢驗後，確診為MERS病例，其中有1人死亡，我國疾管署經風險評估後，19日宣布，即日起將中國新疆之MERS國際旅遊疫情建議等級，提升到第一級「注意」，提醒前往當地旅遊的民眾，遵守一般預防措施，加強個人防護。
 
@@ -118,7 +118,7 @@
 
 入冬以來第一波大陸冷氣團將在明（20）日報到，今（19）日晚間開始各地會越晚越冷，中部以北的低溫，有可能會下滑到12℃到14℃，而最冷的時間點，將落在週一（21日）的清晨，預計週二白天開始，氣溫才會一天天回升。而緊接著第二波大陸冷氣團接力報到，影響時間在下週五（25日）和下週六，全台將再次有感氣溫下滑。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305419/conversions/4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305419%2Fconversions%2F4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp&q=75"></div>
 
 週六（20日）下午開始，北台灣已經出現局部大雨，雖然雨勢將在週日上午逐漸趨緩，不過，入冬以來第一波大陸冷氣團週日報到，全台將明顯感受到降溫。
 
@@ -168,7 +168,7 @@
 
 烏魯木齊市昨（18）日通報3例中東呼吸症候群冠狀病毒感染症（MERS），其中1名患者死亡。台灣疾管署考量感染來源尚未釐清，將中國新疆旅遊疫情建議提升至第一級「注意」，提醒民眾若前往應避免接觸駱駝及其分泌物，不飲用未經處理的動物奶，並留意返國後健康狀況。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305417/conversions/vtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp?w=800&ssl=1&quality=75" alt="單峰駱駝為MERS的主要宿主（圖／AFP）"></div><p align="center"><em>單峰駱駝為MERS的主要宿主（圖／AFP）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305417%2Fconversions%2FvtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp&q=75" alt="單峰駱駝為MERS的主要宿主（圖／AFP）"></div><p align="center"><em>單峰駱駝為MERS的主要宿主（圖／AFP）</em></p>
 
 中國新疆烏 魯木齊市疾病預防控制中心 18日發布中東呼吸症候群冠狀病毒感染症（MERS）通報，自11月30日起，烏魯木齊先後發現3名原因不明肺炎患者，經檢測在17日確診為MERS。
 

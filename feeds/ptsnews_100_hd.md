@@ -96,7 +96,7 @@
 
 中國新疆傳出有3人確診「中東呼吸症候群冠狀病毒感染症（MERS）」，其中有1人死亡，由於目前感染來源及個案間流行病學關聯尚未釐清，疾管署今（19）日宣布，即日起，將中國新疆的旅遊疫情建議等級提升至第一級「注意」。醫師則提醒，若前往新疆或中東等疫情地區，也要避免接觸駱駝以及他的分泌物，降低感染風險。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305420/conversions/40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305420%2Fconversions%2F40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp&q=75"></div>
 
 睽違11年，中國新疆再度傳出「中東呼吸症候群冠狀病毒感染症」病例，新疆烏魯木齊市日前公布資料，11月30日起陸續發現3例不明原因肺炎個案，經實驗室檢驗後，確診為MERS病例，其中有1人死亡，我國疾管署經風險評估後，19日宣布，即日起將中國新疆之MERS國際旅遊疫情建議等級，提升到第一級「注意」，提醒前往當地旅遊的民眾，遵守一般預防措施，加強個人防護。
 
@@ -118,7 +118,7 @@
 
 入冬以來第一波大陸冷氣團將在明（20）日報到，今（19）日晚間開始各地會越晚越冷，中部以北的低溫，有可能會下滑到12℃到14℃，而最冷的時間點，將落在週一（21日）的清晨，預計週二白天開始，氣溫才會一天天回升。而緊接著第二波大陸冷氣團接力報到，影響時間在下週五（25日）和下週六，全台將再次有感氣溫下滑。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305419/conversions/4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305419%2Fconversions%2F4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp&q=75"></div>
 
 週六（20日）下午開始，北台灣已經出現局部大雨，雖然雨勢將在週日上午逐漸趨緩，不過，入冬以來第一波大陸冷氣團週日報到，全台將明顯感受到降溫。
 
@@ -168,7 +168,7 @@
 
 烏魯木齊市昨（18）日通報3例中東呼吸症候群冠狀病毒感染症（MERS），其中1名患者死亡。台灣疾管署考量感染來源尚未釐清，將中國新疆旅遊疫情建議提升至第一級「注意」，提醒民眾若前往應避免接觸駱駝及其分泌物，不飲用未經處理的動物奶，並留意返國後健康狀況。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305417/conversions/vtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp?w=1200&ssl=1&quality=75" alt="單峰駱駝為MERS的主要宿主（圖／AFP）"></div><p align="center"><em>單峰駱駝為MERS的主要宿主（圖／AFP）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305417%2Fconversions%2FvtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp&q=75" alt="單峰駱駝為MERS的主要宿主（圖／AFP）"></div><p align="center"><em>單峰駱駝為MERS的主要宿主（圖／AFP）</em></p>
 
 中國新疆烏 魯木齊市疾病預防控制中心 18日發布中東呼吸症候群冠狀病毒感染症（MERS）通報，自11月30日起，烏魯木齊先後發現3名原因不明肺炎患者，經檢測在17日確診為MERS。
 
@@ -2080,7 +2080,7 @@ Google沒有承認相關指控，但同意讓全球中小學自行選擇是否�
 
 廈門翔安機場距金門僅10公里 民航局：已與中方達航管協議
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305230/conversions/2tZ82VluwFiqyoASb5SnBmuvDFZ7xvAYLQ4utFfE-cover_lg.webp?w=1200&ssl=1&quality=75" alt="中國廈門翔安機場與金門尚義機場距離僅10公里。（圖／法新社）"></div><p align="center"><em>中國廈門翔安機場與金門尚義機場距離僅10公里。（圖／法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305230%2Fconversions%2F2tZ82VluwFiqyoASb5SnBmuvDFZ7xvAYLQ4utFfE-cover_lg.webp&q=75" alt="中國廈門翔安機場與金門尚義機場距離僅10公里。（圖／法新社）"></div><p align="center"><em>中國廈門翔安機場與金門尚義機場距離僅10公里。（圖／法新社）</em></p>
 
 ?xml encoding="utf-8" ?
 
@@ -2090,7 +2090,7 @@ Google沒有承認相關指控，但同意讓全球中小學自行選擇是否�
 
 民航局表示，今年4月航管技術人員赴翔安機場實地考察，後續雙方在9月至11月間展開密集技術性協商，並於11月6日簽署「金門與廈門機場空中運行協調工作機制」協議，內容包含兩地機場航管協調作業，例如航空器異常、緊急事件及其他可能影響飛航安全事項聯繫、通報及協調方式。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305231/conversions/01MA1R8AT4HHGXAG7FZR9Q1P9S-webp.webp?w=1200&ssl=1&quality=75" alt="翔安機場航班穿越金門終端空域路徑示意圖。（圖／民航局提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305231%2Fconversions%2F01MA1R8AT4HHGXAG7FZR9Q1P9S-webp.webp&q=75" alt="翔安機場航班穿越金門終端空域路徑示意圖。（圖／民航局提供）"></div>
 
 翔安機場航班穿越金門終端空域路徑示意圖。（圖／民航局提供）
 
@@ -2106,7 +2106,7 @@ Google沒有承認相關指控，但同意讓全球中小學自行選擇是否�
 
 林保署宜蘭分署歷經10個月架設紅外線自動相機追蹤，成功記錄3隻台灣寬尾鳳蝶幼蟲結蛹、羽化並飛向林間的過程，並於16日首度公開完整影像紀錄。宜蘭分署指出，台灣寬尾鳳蝶是瀕臨絕種的台灣特有種蝴蝶，此次紀錄到羽化影像的太平山，即為過去10年長期推動復育有成的重要棲息地。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305229/conversions/qUkouGDYNs9AaSw0bZTnAOKrnhWAYbxjRYH91Llh-cover_lg.webp?w=1200&ssl=1&quality=75" alt="宜蘭太平山是台灣特有且瀕臨絕種的保育類「寬尾鳳蝶」的重要棲地。（圖／宜蘭分署提供）"></div><p align="center"><em>宜蘭太平山是台灣特有且瀕臨絕種的保育類「寬尾鳳蝶」的重要棲地。（圖／宜蘭分署提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305229%2Fconversions%2FqUkouGDYNs9AaSw0bZTnAOKrnhWAYbxjRYH91Llh-cover_lg.webp&q=75" alt="宜蘭太平山是台灣特有且瀕臨絕種的保育類「寬尾鳳蝶」的重要棲地。（圖／宜蘭分署提供）"></div><p align="center"><em>宜蘭太平山是台灣特有且瀕臨絕種的保育類「寬尾鳳蝶」的重要棲地。（圖／宜蘭分署提供）</em></p>
 
 林保署宜蘭分署透過架設紅外線自動相機方式，16日首度公開歷經10個月追蹤拍攝，捕捉到3隻台灣寬尾鳳蝶幼蟲結蛹及羽化的完整過程，也是全台首筆野外完整影像紀錄。
 
@@ -2126,17 +2126,17 @@ Google沒有承認相關指控，但同意讓全球中小學自行選擇是否�
 
 台灣央行今（17）日宣布，為因應國內通膨壓力上升，加上預期明（2027）年經濟活動持續強勁，可能擴大需求面通膨壓力，決議自明（18）日起調升政策利率半碼，以防範成本上漲壓力擴散及通膨預期攀升，可能引發的第二輪通膨效應，達成促進物價穩定。這也是央行自2024年3月以來再度升息，終結先前連續10季凍結紀錄。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305223/conversions/sLUxbacYl9jLLLFqNjAgzFd3z7k7EjjAdPihWmZI-cover_lg.webp?w=1200&ssl=1&quality=75" alt="台灣央行17日宣布調整利率， 升息半碼。（圖／資料照）"></div><p align="center"><em>台灣央行17日宣布調整利率， 升息半碼。（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305223%2Fconversions%2FsLUxbacYl9jLLLFqNjAgzFd3z7k7EjjAdPihWmZI-cover_lg.webp&q=75" alt="台灣央行17日宣布調整利率， 升息半碼。（圖／資料照）"></div><p align="center"><em>台灣央行17日宣布調整利率， 升息半碼。（圖／資料照）</em></p>
 
 台灣央行今 (17) 日召開第四季理監事會議表示 ，因今（2026）年9月以來 美國聯邦準備體系(Fed) 、歐洲央行（ECB）以及日本央行（BoJ）等主要央行進一步升息，因此決定跟進升息半碼（0.125個百分點），是央行自 2024年3月以來首次升息 ，終結先前「連10凍」維持利率不變紀錄。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305232/conversions/01MA1RMN1T3794NKBJGEKDTGJ6-webp.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305232%2Fconversions%2F01MA1RMN1T3794NKBJGEKDTGJ6-webp.webp&q=75"></div>
 
 根據央行公布最新利率，重貼現率、擔保放款融通利率及短期融通利率均各調升0.125個百分點，分別由現行年息2%、2.375%及4.25%調整為2.125%、2.5%及4.375%，並自明日起開始實施。
 
 央行表示，綜合國內外經濟金融情勢，以及考量近月國內通膨壓力上升且逐漸擴及更多商品及服務類項目，加上預期明年經濟活動持續強勁，可能擴大需求面通膨壓力，為防範成本上漲壓力擴散及通膨預期攀升，可能引發第二輪通膨效應，理事會同意透過調升利率，達成促進物價穩定，協助整體經濟金融穩健發展之政策目標。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/295415/conversions/01M2QKDA9P2AX367HQ4WR3P6MX-cover_lg.webp?w=1200&ssl=1&quality=75" alt="Fed升息我央行不跟進 宣布利率連十凍 ｜ 公視新聞 PNN"></div><p align="center"><em>Fed升息我央行不跟進 宣布利率連十凍 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F295415%2Fconversions%2F01M2QKDA9P2AX367HQ4WR3P6MX-cover_lg.webp&q=75" alt="Fed升息我央行不跟進 宣布利率連十凍 ｜ 公視新聞 PNN"></div><p align="center"><em>Fed升息我央行不跟進 宣布利率連十凍 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 

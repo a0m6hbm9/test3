@@ -124,7 +124,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 在公眾對食安問題普遍表示擔憂後，中國四個部門約談哈爾濱市人民政府相關官員，要求調查涉嫌非法屠宰和銷售瀕死病豬事件。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/76906982_605.jpg?w=1200&ssl=1&quality=75" alt="中國一家肉聯廠的車間"></div><p align="center"><em>中國一家肉聯廠的車間</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76906982_605.jpg&q=75" alt="中國一家肉聯廠的車間"></div><p align="center"><em>中國一家肉聯廠的車間</em></p>
 
 《人民日報》發文稱「食品安全直接關係群眾身體健康與生命安全」（圖為資料照片） 圖片來源： CFOTO/picture alliance
 
@@ -164,7 +164,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 美國總統川普12月18日表示，預計明年會和北韓領導人金正恩會晤；同時，他還警告正在美國訪問的韓國總統李在明，要求縮小貿易逆差，並聲稱美軍可能會撤出韓國。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/71429666_605.jpg?w=1200&ssl=1&quality=75" alt="川普曾在2019年和金正恩會晤"></div><p align="center"><em>川普曾在2019年和金正恩會晤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71429666_605.jpg&q=75" alt="川普曾在2019年和金正恩會晤"></div><p align="center"><em>川普曾在2019年和金正恩會晤</em></p>
 
 川普曾在2019年和金正恩會晤（資料圖，攝於河內） 圖片來源： Evan Vucci/AP Photo/picture alliance
 
@@ -202,7 +202,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 美國國會及行政當局中國委員會周四（12月17日）發布了年度報告，這是該委員會成立以來的第25份報告。它尤其對中國言論自由、宗教自由、新疆以及西藏和港澳政策、強迫勞動以及跨國鎮壓等領域進行了詳細敘述。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/50468696_605.jpg?w=1200&ssl=1&quality=75" alt="很肅穆的大廳裡，坐了一排人"></div><p align="center"><em>很肅穆的大廳裡，坐了一排人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F50468696_605.jpg&q=75" alt="很肅穆的大廳裡，坐了一排人"></div><p align="center"><em>很肅穆的大廳裡，坐了一排人</em></p>
 
 2019年9月黃之鋒等在CECC做聽證 圖片來源： Reuters/J. Roberts
 
@@ -222,37 +222,73 @@ CECC關注了中國政府對海外公民因參與政治活動而對他們施壓�
 
 
 ---
-### 近百顆英偉達晶片不翼而飛？鴻海爆晶片失竊案 近百顆英偉達晶片疑流向中國
+### 戲服靈感來自達賴喇嘛，《沙丘3》中國首映禮及點映全部取消
 
-*2026-12-18 13:59｜德聞*
+*2026-12-19 13:46｜德聞*
 
-台灣科技巨頭鴻海科技集團表示，正配合有關部門調查旗下工廠發生的一起晶片疑似失竊案。據台灣媒體報導，近百顆英偉達高階晶片疑遭內部人員盜取，並可能流向香港及中國大陸。
+據報導，《沙丘3》服裝設計師稱主角的一件長袍靈感來自達賴喇嘛著裝，中國監管部門認為影片越過「紅線」。片方周六宣佈取消中國首映禮及相關觀影活動，此前多地點映已被撤。影片仍定於12月31日在中國公映。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79940241_605.jpg&q=75" alt="一台搭載了英偉達GPU的伺服器"></div><p align="center"><em>一台搭載了英偉達GPU的伺服器</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266325_605.jpg&q=75" alt="2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
 
-鴻海是蘋果等科技巨頭的重要代工製造商，也是英偉達AI伺服器的主要製造商之一。英偉達的大量AI晶片在台灣生產，隨後被整合進伺服器，供應全球數據中心使用。 圖片來源： Ann Wang/REUTERS
+2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。服裝設計師賈桂林‧韋斯特（Jacqueline West）稱戲裝靈感來自達賴喇嘛著裝。 圖片來源： Warner Bros/Everett Collection/picture alliance
 
-（德國之聲中文網）台灣媒體TVBS周四（12月17日）報導，過去數個月，鴻海旗下「鴻佰科技」在新竹的工廠，有近百顆 英偉達 生產的晶片遭竊，疑似被轉售至香港及中國。
+（德國之聲中文網）據新片《沙丘3》官方微博消息，該片的中國首映禮周六（12月19日）被取消。此前有報導稱，主演提莫西‧查拉梅（Timothée Chalamet）的一套戲服以達賴喇嘛著裝為靈感來源，引發軒然大波。
 
-報導指出，遭竊的近100顆英偉達晶片，價值估計超過新台幣2000萬元，當中至少有10名鴻佰科技的主管及員工涉案。 TVBS指出，台灣主管機關上個月已掌握這起事件。
+達賴喇嘛 是藏傳佛教精神領袖、諾貝爾和平獎得主，北京稱他為分裂分子，並譴責外國政府與這位91歲的僧人的任何接觸。
 
-新竹地檢署證實，已於11月中旬獲報後介入調查，目前有超過10人遭聲押（「聲押」指檢方向法院申請羈押）。檢方依「偵查不公開」原則，未透露案件細節。
+美國《好萊塢報導者》此前報導說，北京的監管部門已告知國內影院，《沙丘3》越過了「紅線」。該片原定12月31日在中國正式公映。
 
-鴻海17日晚間發布聲明表示，涉案人員均已遭解僱。聲明並強調，該公司對任何違法行為采「零容忍」立場，當時在發現有異常狀況後便立即向警方通報、配合調查。
+據該刊援引不具名消息人士的話，問題出在影片服裝設計師對查拉梅所穿一件「華美」長袍的評論上。查拉梅在片中飾演主角保羅‧厄崔迪。
 
-此外，鴻海表示，已加強內部管理及安全管控措施，公司的正常營運未受事件影響。
+服裝設計師賈桂林‧韋斯特（Jacqueline West）在12月11日刊出的《W》雜誌專訪中說：「它的靈感來自我看到 達賴喇嘛穿過的一款服裝 的設計，但它是在義大利手工織造的。」
 
-鴻海是蘋果等科技巨頭的重要代工廠。而英偉達有大量人工智慧在台灣製造，被組裝成伺服器，供應全球數據中心使用。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266318_605.jpeg&q=75" alt="2026年電影《沙丘：第三部》（Dune: Part Three）劇照，左起：安雅‧泰勒-喬伊（Anya Taylor-Joy）、蒂莫西‧查拉梅（Timothee Chalamet）。"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，左起：安雅‧泰勒-喬伊（Anya Taylor-Joy）、蒂莫西‧查拉梅（Timothee Chalamet）。</em></p>
 
-目前尚不清楚這起涉嫌竊盜案，是否與英偉達上周披露的另一項消息有關。英偉達當時表示，正檢視交付台灣客戶的受管制產品，以確認相關交易符合美國出口規定。
+2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）。 圖片來源： Niko Tavernise/Warner Bros/Everett Collection/picture alliance
 
-台灣今年已發生多起晶片走私案。 8月，在其中一起案件中，檢方起訴9人，指控他們涉嫌非法將高階人工智慧（AI）伺服器出口至中國，案件涉及英偉達及美國科技公司美超微（Super Micro）。
+據報導，韋斯特說查拉梅「非常喜歡」這件厚重、類似僧袍的棕色長袍。「他說他一穿上，就像個苦行僧一樣，以瑜伽姿勢沉坐在地上。」
 
-上月，英偉達執行長 黃仁勳承認婚外情 後，美國進一步收緊晶片出口管制。美國當局懷疑，與黃仁勳有婚外情關係的中國商人、資料中心高階主管Alice Huang可能是中國間諜。 英偉達的晶片流向、是否遭走私至中國也成為焦點。
+北京和深圳多家影院發布聲明說，原定本周末舉行的超前點映已經取消，但未說明原因。
 
-另一方面，美國商務部長盧特尼克（Howard Lutnick）周四在國會聽證會上，遭美國參議員嚴厲質詢， 內容涉及美商務部如何執行對中國出口相關晶片的限制。
+《沙丘3》官方微博隨後宣佈，原定於12月21日（周一）及22日（周二）舉辦的中國首映禮及相關觀影活動，「因活動安排調整，現決定全部取消」。
 
-盧特尼克表示，他預計 Alice Huang 將因涉嫌參與晶片走私活動而「很快」遭到起訴。
+該帳號此前曾說，導演丹尼斯‧維倫紐瓦（Denis Villeneuve）將出席在北京舉行的首映禮。
+
+網上仍可購買12月31日在全國正式上映之後場次的電影票。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68416113_605.jpg&q=75" alt="電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
+
+2024年電影《沙丘：第二部》（Dune: Part Two）劇照，男主角提莫西‧查拉梅（Timothee Chalamet）造型。 圖片來源： picture alliance/dpa/Warner Bros.
+
+維倫紐瓦根據美國作家弗蘭克‧赫伯特（Frank Herbert）科幻小說改編的前兩部《沙丘》電影，在中國斬獲了數千萬美元票房。
+
+周五，影迷湧入美國影院觀看《沙丘3》首映，以及漫威多元宇宙系列最新作品《復仇者聯盟：毀滅日》（Avengers: Doomsday）。後者已在中國上映。
+
+兩部影片口碑褒貶不一，但據票房公司Boxoffice Company估算，僅在北美，兩片合計票房就將達到5億美元。
+
+一些微博用戶表達了失望，但也支持中國當局明顯的強硬立場。
+
+一名用戶說：「無辜的主創、影迷和參與製作的工作人員付出的努力——所有人的心血——就要這樣被浪費掉嗎？」
+
+另一名用戶說：「拍一部全球上映的電影確實挺難的，每個國家都有自己的紅線。不過，我還是支持電影局的決定。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73999535_605.jpg&q=75" alt="紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
+
+2025年的德國紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。 圖片來源： Looks Film
+
+外國電影在中國獲准上院線放映，有時過程艱難。
+
+迪士尼旗下的漫威系列大受歡迎，但直到2023年才在時隔四年後重返利潤豐厚的中國電影市場。
+
+隸屬於中共中央宣傳部的國家電影局，沒有說明漫威電影缺席中國的原因。
+
+但在此期間，迪士尼拒絕刪除漫威電影中涉及同性關係的內容，包括2021年的《永恆族》（Eternals）和次年的《奇異博士2：瘋狂多元宇宙》。
+
+除了 達賴喇嘛 和電影， 其他政治和歷史題材在中國也很敏感 。
+
+今年10月，皇家馬德里球員姆巴佩（Kylian Mbappe）發表涉及已故中國領導人毛澤東的言論後，中國國家電視台停播西班牙足球甲級聯賽。
+
+在多個中國品牌取消與姆巴佩的贊助合同後，這位法國球星為自己「考慮不周」的言論道歉，西甲聯盟也表示「深感遺憾」。
 
 ---
 
@@ -534,7 +570,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 華裔廚師梁傑財在美國紐約遭毆打致死，引發全美與歐洲國多地展開聲援亞裔、反對仇恨犯罪的遊行。在訴求聲援亞裔安全、悼念受害者的集會中，也因不同身份認同的表態而出現立場分歧。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80210522_605.jpg?w=1200&ssl=1&quality=75" alt="圖為12月12日在紐約的遊行"></div><p align="center"><em>圖為12月12日在紐約的遊行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210522_605.jpg&q=75" alt="圖為12月12日在紐約的遊行"></div><p align="center"><em>圖為12月12日在紐約的遊行</em></p>
 
 週末，全美各地舉行遊行，悼念在紐約遇害的華裔廚師梁傑財，並聲援亞裔安全。 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -566,7 +602,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 2025年以來，美國持續收緊高技能移民政策，H-1B簽證規則接連調整。移民法專家對德國之聲表示，最新調整可能使應屆畢業生和職場新人處於更加不利的地位。面對就業機會減少和留美門檻提高，有受訪者表示，部分留學生已選擇前往加拿大或返回中國尋找機會。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/74110028_605.jpg?w=1200&ssl=1&quality=75" alt="圖為護照和H-1B簽證申請表"></div><p align="center"><em>圖為護照和H-1B簽證申請表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74110028_605.jpg&q=75" alt="圖為護照和H-1B簽證申請表"></div><p align="center"><em>圖為護照和H-1B簽證申請表</em></p>
 
 面對就業機會減少和留美門檻提高，華人留學生和科技人才將如何規劃自己的職業發展和身份路徑？ 圖片來源： Dado Ruvic/Reuters
 
@@ -586,7 +622,7 @@ García Hernández 認為， 川普政府 修改H-1B簽證的獲取與使用規�
 
 「持有H-1B簽證的人群通常受過良好教育、足智多謀且具備很強的就業競爭力。他們中的大多數人之所以來到美國，是因為這裡提供了促進其職業發展和改善生活的良好機遇。如果這一前提不再成立，許多人很可能會另尋他處，去往那些既能接納他們作為個體，又高度重視他們作為勞動者價值的地方。」 García Hernández 說。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/78537990_605.jpg?w=1200&ssl=1&quality=75" alt="圖為川普在簽署行政命令"></div><p align="center"><em>圖為川普在簽署行政命令</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78537990_605.jpg&q=75" alt="圖為川普在簽署行政命令"></div><p align="center"><em>圖為川普在簽署行政命令</em></p>
 
 移民法專家指出，川普政府修改H-1B簽證的規則、向高薪人才傾斜，使得希望赴美從事薪資較低工作的人，無論其技能、學歷或能力如何，都處於不利地位。 圖片來源： Jim Watson/AFP
 
@@ -632,7 +668,7 @@ DW中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖�
 
 德國漢堡中央火車站剛迎來啟用120周年，卻遭遇一場意想不到的鴿糞危機。數十年來堆積的鴿糞竟讓車站天花板面臨坍塌風險。如何在兼顧動物保護的同時有效控制鴿群數量，也是德國許多城市面臨的難題。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80196580_605.jpg?w=1200&ssl=1&quality=75" alt="漢堡火車站一處夾層天花板因大量鴿糞重壓受損"></div><p align="center"><em>漢堡火車站一處夾層天花板因大量鴿糞重壓受損</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80196580_605.jpg&q=75" alt="漢堡火車站一處夾層天花板因大量鴿糞重壓受損"></div><p align="center"><em>漢堡火車站一處夾層天花板因大量鴿糞重壓受損</em></p>
 
 漢堡火車站一處夾層天花板因大量鴿子糞便而面臨坍塌風險 圖片來源： Christian Charisius/dpa/picture alliance
 
@@ -646,7 +682,7 @@ DW中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖�
 
 德鐵表示，此次修繕是改善車站清潔及旅客使用環境的措施之一，未來將加強清潔，並採取符合動物保護原則的驅鳥措施，盡可能避免類似情況再次發生。相關工程預計於2027年春季完工。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80196594_605.jpg?w=1200&ssl=1&quality=75" alt="漢堡火車站內的鴿子"></div><p align="center"><em>漢堡火車站內的鴿子</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80196594_605.jpg&q=75" alt="漢堡火車站內的鴿子"></div><p align="center"><em>漢堡火車站內的鴿子</em></p>
 
 漢堡火車站曾採取架設防鳥網、鋼絲及防鳥刺等措施，但未能有效阻止鴿子筑巢 圖片來源： Christian Charisius/dpa/picture alliance
 
@@ -668,7 +704,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《新蘇黎世報》評論稱，剛剛結束的G20峰會，未能就當今世界的各類緊要問題找到任何解決方案，而中美兩大國應為此承擔主要責任。《商報》評論，一些中國企業被迫以「白菜價」戰略在海外市場尋求生路，只會加劇了各國同中國的貿易摩擦。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80238149_605.jpg?w=1200&ssl=1&quality=75" alt="G20峰會上，正在閉目養神的美國總統川普。"></div><p align="center"><em>G20峰會上，正在閉目養神的美國總統川普。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80238149_605.jpg&q=75" alt="G20峰會上，正在閉目養神的美國總統川普。"></div><p align="center"><em>G20峰會上，正在閉目養神的美國總統川普。</em></p>
 
 德語媒體：川普错失良機 圖片來源： Kay Nietfeld/dpa/picture alliance
 
@@ -680,7 +716,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 現在，歐盟內部主張採取貿易保護主義措施的呼聲也越來越高。歐洲越來越擔心遭到中國現代化工業實力的碾壓。布魯塞爾希望今後能夠動用關稅和配額等手段，應對單方面依賴的問題。此外，歐盟委員會還希望能夠迅速採取行動，應對外國低價傾銷和補貼所帶來的市場扭曲。」
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/77752911_605.png?w=1200&ssl=1&quality=75" alt="歐盟是中國商品的最大買家。"></div><p align="center"><em>歐盟是中國商品的最大買家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77752911_605.png&q=75" alt="歐盟是中國商品的最大買家。"></div><p align="center"><em>歐盟是中國商品的最大買家。</em></p>
 
 新蘇黎世報：一旦使用貿易工具，就會引發一場曠日持久、代價高昂的貿易衝突。 圖片來源： DW
 
@@ -948,7 +984,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 因緊抱紅毛猩猩玩偶而萌翻全球的日本小獼猴Punch，12月11日不幸病逝，年僅1歲多。從出生後遭母猴遺棄，到逐漸融入猴群，Punchi的成長故事牽動著無數網友的心。如今，曾給予它溫暖與安全感的玩偶「媽媽」，也陪伴它走完了生命的最後一程。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80199086_605.jpg?w=1200&ssl=1&quality=75" alt="日本小獼猴Punch與猩猩玩偶"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199086_605.jpg&q=75" alt="日本小獼猴Punch與猩猩玩偶"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
 
 日本小獼猴Punch被母親遺棄後抱著玩偶長大，虜獲了全球粉絲的心 圖片來源： JIJI PRESS/AFP
 
@@ -960,7 +996,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 田中甲表示：「那個一直扮演Punch母親角色的絨毛玩偶，被輕輕地放在它的遺體旁。」
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80199219_605.jpg?w=1200&ssl=1&quality=75" alt="飼育員與Punch"></div><p align="center"><em>飼育員與Punch</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199219_605.jpg&q=75" alt="飼育員與Punch"></div><p align="center"><em>飼育員與Punch</em></p>
 
 Punch出生後遭到母猴遺棄，由飼育員以人工方式喂養 圖片來源： Kim Kyung-Hoon/REUTERS
 
@@ -968,7 +1004,7 @@ Punch於2025年7月出生後遭母親遺棄，由園方人工照料。為了訓�
 
 今年2月，園方開始在社群網站發布Punchi努力融入猴群的影片。它緊抱玩偶的模樣及成長故事打動全球無數網友，也吸引大批海內外遊客前往動物園。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80199100_605.jpg?w=1200&ssl=1&quality=75" alt="大批遊客參觀動物園"></div><p align="center"><em>大批遊客參觀動物園</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199100_605.jpg&q=75" alt="大批遊客參觀動物園"></div><p align="center"><em>大批遊客參觀動物園</em></p>
 
 Punch的故事打動許多民眾，吸引大批遊客前往動物園 圖片來源： Hiro Komae/AP Photo/dpa/picture alliance
 
@@ -1206,7 +1242,7 @@ Kurt-Schumacher-Str. 3 53113 Bonn Germany T +49.228.429 - 0
 
 上海報業旗下的澎湃新聞12月11日發布題為《追蹤瀕死病豬宰銷產業鏈》的調查報導和影片，揭露哈爾濱豬販收購的病豬在官方認定的屠宰企業拿到「合格證」後被做成加工肉類流向市場。哈爾濱市稱連夜開展調查，但上述報導和影片在平台上下架。江蘇《新華日報》15日就監管問題提出"四問"的文章發表後，也在網上被刪除。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/16596502_605.jpg?w=1200&ssl=1&quality=75" alt="豬肉和砍刀"></div><p align="center"><em>豬肉和砍刀</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F16596502_605.jpg&q=75" alt="豬肉和砍刀"></div><p align="center"><em>豬肉和砍刀</em></p>
 
 中國的食安問題屢屢靠媒體曝光 圖片來源： picture-alliance/dpa
 
@@ -1214,7 +1250,7 @@ Kurt-Schumacher-Str. 3 53113 Bonn Germany T +49.228.429 - 0
 
 12月12日，哈爾濱市聯合調查組發布情況通報稱，已針對相關報導成立聯合調查組，連夜開展調查並控制了相關責任人，查封了有關現場，案件正在深入調查中。截至12月17日，哈爾濱官方尚未公佈最終流向名單。哈爾濱福潤食品今年3月被當地列為農業產業化重點龍頭企業。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/50444267_605.jpg?w=1200&ssl=1&quality=75" alt="豬肉攤"></div><p align="center"><em>豬肉攤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F50444267_605.jpg&q=75" alt="豬肉攤"></div><p align="center"><em>豬肉攤</em></p>
 
 消費者能否吃上「放心肉」 圖片來源： picture-alliance/AP Photo/F. Ting
 
@@ -1456,7 +1492,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 華人廚師梁傑財在紐約地鐵遇襲身亡。川普称為此給習近平打了電話，中方不予確認；他罵少年嫌疑人是「禽獸」，北京則操弄此類案件的輿論宣傳。時事評論作家長平指出，兩種反應都是對移民尊嚴的又一次冒犯，同在紐約遇害的按摩女工黃少玲則幾乎無人提起。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80152330_605.jpg?w=1200&ssl=1&quality=75" alt="2026年12月5日，示威者在紐約布魯克林卡德曼廣場（Cadman Plaza）集會，隨後遊行穿過布魯克林大橋前往市政廳，聲援在該市街頭和地鐵中遭受暴力侵害的受害者。"></div><p align="center"><em>2026年12月5日，示威者在紐約布魯克林卡德曼廣場（Cadman Plaza）集會，隨後遊行穿過布魯克林大橋前往市政廳，聲援在該市街頭和地鐵中遭受暴力侵害的受害者。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80152330_605.jpg&q=75" alt="2026年12月5日，示威者在紐約布魯克林卡德曼廣場（Cadman Plaza）集會，隨後遊行穿過布魯克林大橋前往市政廳，聲援在該市街頭和地鐵中遭受暴力侵害的受害者。"></div><p align="center"><em>2026年12月5日，示威者在紐約布魯克林卡德曼廣場（Cadman Plaza）集會，隨後遊行穿過布魯克林大橋前往市政廳，聲援在該市街頭和地鐵中遭受暴力侵害的受害者。</em></p>
 
 上周六（12月5日），約一萬人遊行走過布魯克林大橋。梁傑財的表弟吳吉明（Jimmy Wu）在集會上說：「我們不要仇恨。我們要愛。我們要正義。」 圖片來源： Xavier Diaz/AdMedia/picture alliance
 
@@ -1512,7 +1548,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 11月30日， 一名20歲的中國留學生在東京JR馬喰町站把一名素不相識的19歲女大學生推下站台 ，致其被列車撞死。日本檢方考慮作精神鑑定。東京都知事小池百合子表示，「那個國家從早到晚都在播放抗日電影」。12月7日，外交部發言人毛寧回應：日方個別人「以偏概全、操弄輿論、挑動仇恨」。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80125254_605.jpg?w=1200&ssl=1&quality=75" alt="11月30日晚7時前不久，東京中央區JR馬喰町站站台上，一名女子被站在身後的男子推下軌道。警視廳以涉嫌殺人未遂為由，當場逮捕了一名就讀於日本語言學校的20歲中國籍男子。"></div><p align="center"><em>11月30日晚7時前不久，東京中央區JR馬喰町站站台上，一名女子被站在身後的男子推下軌道。警視廳以涉嫌殺人未遂為由，當場逮捕了一名就讀於日本語言學校的20歲中國籍男子。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80125254_605.jpg&q=75" alt="11月30日晚7時前不久，東京中央區JR馬喰町站站台上，一名女子被站在身後的男子推下軌道。警視廳以涉嫌殺人未遂為由，當場逮捕了一名就讀於日本語言學校的20歲中國籍男子。"></div><p align="center"><em>11月30日晚7時前不久，東京中央區JR馬喰町站站台上，一名女子被站在身後的男子推下軌道。警視廳以涉嫌殺人未遂為由，當場逮捕了一名就讀於日本語言學校的20歲中國籍男子。</em></p>
 
 2026年12月2日，東京中央區JR馬喰町站（Bakurocho）入口附近擺放著許多悼念花束。 圖片來源： Tetsu Joko/AP Photo/picture alliance
 
@@ -1552,7 +1588,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 韓國國會請願網站上的一項呼籲終止對中國人免簽政策的倡議，已徵集到超過5萬人聯署。請願者提出這一要求的理由是保障韓國社會的安全。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/65288237_605.jpg?w=1200&ssl=1&quality=75" alt="首爾仁川機場大廳"></div><p align="center"><em>首爾仁川機場大廳</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65288237_605.jpg&q=75" alt="首爾仁川機場大廳"></div><p align="center"><em>首爾仁川機場大廳</em></p>
 
 請願者認為，韓國外國人數量增加導致民眾對治安的擔憂升高 圖片來源： Kim Jae-Hwan/ZUMA Wire/imago images
 
@@ -1574,7 +1610,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 相關請願認為，韓國有必要重新評估中國團體遊客免簽政策，並加強外國人在入境前的身份及犯罪風險審查，並進一步加強國際犯罪訊息共享合作。對於有犯罪記錄的外國人，應進一步收緊入境管理措施。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/74223300_605.jpg?w=1200&ssl=1&quality=75" alt="掛有中文招牌的店鋪"></div><p align="center"><em>掛有中文招牌的店鋪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74223300_605.jpg&q=75" alt="掛有中文招牌的店鋪"></div><p align="center"><em>掛有中文招牌的店鋪</em></p>
 
 在濟州隨處可見專為中國遊客開設的商鋪 圖片來源： Don Huh/DW
 
@@ -1602,7 +1638,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 知名藝術家艾未未在中國曾被秘密拘押81天。但在德國電視一台一檔時政脫口秀節目中，他表示，自己希望回到中國生活。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/66843606_605.jpg?w=1200&ssl=1&quality=75" alt="艾未未"></div><p align="center"><em>艾未未</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F66843606_605.jpg&q=75" alt="艾未未"></div><p align="center"><em>艾未未</em></p>
 
 （資料圖片）艾未未：「是的，我想念中國，即使我在那裡受到如此糟糕的對待。」 圖片來源： :Justin Ng/Avalon/Photoshot/picture alliance / Photoshot
 
@@ -1630,7 +1666,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 以為在拍電影，沒想到是親身上戰場！煙火連天、紅旗漫卷，法新社記者在貴州婁山關體驗一次「沉浸式」長征戰役，到底有多震撼？
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/78255431_605.jpg?w=1200&ssl=1&quality=75" alt="中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。"></div><p align="center"><em>中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78255431_605.jpg&q=75" alt="中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。"></div><p align="center"><em>中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。</em></p>
 
 中國西南部貴州省的婁山關「紅色旅遊景點」再現昔日戰場 圖片來源： Jade Gao/AFP
 
@@ -1654,13 +1690,53 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 
 ---
+### 近百顆英偉達晶片不翼而飛？鴻海爆晶片失竊案 近百顆英偉達晶片疑流向中國
+
+*2026-12-18 13:59｜德聞*
+
+台灣科技巨頭鴻海科技集團表示，正配合有關部門調查旗下工廠發生的一起晶片疑似失竊案。據台灣媒體報導，近百顆英偉達高階晶片疑遭內部人員盜取，並可能流向香港及中國大陸。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79940241_605.jpg&q=75" alt="一台搭載了英偉達GPU的伺服器"></div><p align="center"><em>一台搭載了英偉達GPU的伺服器</em></p>
+
+鴻海是蘋果等科技巨頭的重要代工製造商，也是英偉達AI伺服器的主要製造商之一。英偉達的大量AI晶片在台灣生產，隨後被整合進伺服器，供應全球數據中心使用。 圖片來源： Ann Wang/REUTERS
+
+（德國之聲中文網）台灣媒體TVBS周四（12月17日）報導，過去數個月，鴻海旗下「鴻佰科技」在新竹的工廠，有近百顆 英偉達 生產的晶片遭竊，疑似被轉售至香港及中國。
+
+報導指出，遭竊的近100顆英偉達晶片，價值估計超過新台幣2000萬元，當中至少有10名鴻佰科技的主管及員工涉案。 TVBS指出，台灣主管機關上個月已掌握這起事件。
+
+新竹地檢署證實，已於11月中旬獲報後介入調查，目前有超過10人遭聲押（「聲押」指檢方向法院申請羈押）。檢方依「偵查不公開」原則，未透露案件細節。
+
+鴻海17日晚間發布聲明表示，涉案人員均已遭解僱。聲明並強調，該公司對任何違法行為采「零容忍」立場，當時在發現有異常狀況後便立即向警方通報、配合調查。
+
+此外，鴻海表示，已加強內部管理及安全管控措施，公司的正常營運未受事件影響。
+
+鴻海是蘋果等科技巨頭的重要代工廠。而英偉達有大量人工智慧在台灣製造，被組裝成伺服器，供應全球數據中心使用。
+
+目前尚不清楚這起涉嫌竊盜案，是否與英偉達上周披露的另一項消息有關。英偉達當時表示，正檢視交付台灣客戶的受管制產品，以確認相關交易符合美國出口規定。
+
+台灣今年已發生多起晶片走私案。 8月，在其中一起案件中，檢方起訴9人，指控他們涉嫌非法將高階人工智慧（AI）伺服器出口至中國，案件涉及英偉達及美國科技公司美超微（Super Micro）。
+
+上月，英偉達執行長 黃仁勳承認婚外情 後，美國進一步收緊晶片出口管制。美國當局懷疑，與黃仁勳有婚外情關係的中國商人、資料中心高階主管Alice Huang可能是中國間諜。 英偉達的晶片流向、是否遭走私至中國也成為焦點。
+
+另一方面，美國商務部長盧特尼克（Howard Lutnick）周四在國會聽證會上，遭美國參議員嚴厲質詢， 內容涉及美商務部如何執行對中國出口相關晶片的限制。
+
+盧特尼克表示，他預計 Alice Huang 將因涉嫌參與晶片走私活動而「很快」遭到起訴。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
+
+---
 ### 英偉達暫停向中國交付四款合規AI晶片，取消新款晶片12月出貨
 
 *2026-12-15 14:24｜德正*
 
 知情人士稱，英偉達已通知中國客戶，暫停交付四款符合美國出口管制的人工智慧晶片，並取消原定12月小批量出貨的新款RTX Pro 5500。這標誌著英偉達對華戰略大逆轉。英偉達及黃仁勳正面臨美國兩黨的嚴格審查。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/73594974_605.jpg?w=1200&ssl=1&quality=75" alt="圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73594974_605.jpg&q=75" alt="圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
 
 騰訊總裁劉熾平說，美國限制中國企業使用海外先進算力的新規「讓中國所有人都倒退了」。圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。 圖片來源： Imaginechina/Sipa USA/picture alliance
 
@@ -1674,7 +1750,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 知情人士還說，英偉達也已告知客戶，取消原定12月對新開發的RTX Pro 5500進行的小批量出貨。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79933740_605.jpg?w=1200&ssl=1&quality=75" alt="有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79933740_605.jpg&q=75" alt="有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
 
 有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。美國當局已就Megaspeed可能違反出口管制展開調查。 資料圖片 圖片來源： TVBS/dpa/picture alliance
 
@@ -1712,7 +1788,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 *2026-12-13 07:55｜德才*
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/76919021_605.jpg?w=1200&ssl=1&quality=75" alt="DeepSeek 資料圖片"></div><p align="center"><em>DeepSeek 資料圖片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76919021_605.jpg&q=75" alt="DeepSeek 資料圖片"></div><p align="center"><em>DeepSeek 資料圖片</em></p>
 
 知情人士稱，DeepSeek在IPO中尋求約2500億美元估值，接近10月融資時的三倍。 資料圖片 圖片來源： CFOTO/IMAGO
 
@@ -1756,7 +1832,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 美國科技巨頭英偉達表示，計畫將保留提供給海外的部分AI系統的所有權，以便追蹤誰在使用這些系統。美國國會議員則表示，必須先查清該公司先進晶片如何已經被轉運到中國。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80148184_605.jpg?w=1200&ssl=1&quality=75" alt="圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢"></div><p align="center"><em>圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80148184_605.jpg&q=75" alt="圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢"></div><p align="center"><em>圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢</em></p>
 
 黃仁勳：英偉達將保留供應海外的部分系統的所有權 圖片來源： Mark Schiefelbein/AP Photo/dpa/picture alliance
 
@@ -1802,7 +1878,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 歐盟委員會周三推出一攬子新措施，包括可更快限制第三國進口的快速反應工具，以及資助企業擺脫單一供應國依賴的多元化工具。提案不點名，但實際針對中國。中國外交部同日表示，將堅決維護自身正當權益。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79673645_605.jpg?w=1200&ssl=1&quality=75" alt="圖為歐盟委員會主席馮德萊恩與歐洲理事會主席科斯塔"></div><p align="center"><em>圖為歐盟委員會主席馮德萊恩與歐洲理事會主席科斯塔</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79673645_605.jpg&q=75" alt="圖為歐盟委員會主席馮德萊恩與歐洲理事會主席科斯塔"></div><p align="center"><em>圖為歐盟委員會主席馮德萊恩與歐洲理事會主席科斯塔</em></p>
 
 歐盟委員會主席馮德萊恩警告，歐中貿易逆差的問題可能「進一步惡化」。她表示，歐盟委員會將提議採取更多針對中國進口商品的限制措施。圖為馮德萊恩與歐洲理事會主席科斯塔 圖片來源： Geert Vanden Wijngaert/AP Photo/picture alliance
 
@@ -1848,7 +1924,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 25年前中國加入世貿組織時，西方曾期待開放的貿易會帶來這個共產國家的自由化。然而，中國其後的發展卻重塑世界格局。這25年來，讓中國加入世貿是否是個戰略錯誤，也引起正反兩方的辯論。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/76885019_605.jpg?w=1200&ssl=1&quality=75" alt="圖為青島一個港口。據外交關係委員會數據，中國實體在全球範圍內130多個運作中的港口項目擁有股份"></div><p align="center"><em>圖為青島一個港口。據外交關係委員會數據，中國實體在全球範圍內130多個運作中的港口項目擁有股份</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76885019_605.jpg&q=75" alt="圖為青島一個港口。據外交關係委員會數據，中國實體在全球範圍內130多個運作中的港口項目擁有股份"></div><p align="center"><em>圖為青島一個港口。據外交關係委員會數據，中國實體在全球範圍內130多個運作中的港口項目擁有股份</em></p>
 
 據外交關係委員會數據，中國實體在世界範圍內130多個運作中的港口項目擁有股份 圖片來源： Imaginechina/Sipa USA/picture alliance
 
@@ -1904,7 +1980,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 川普大力扶持化石燃料、削減對風能和太陽能的支持，但美國今年創紀錄的新增發電裝機中，約93%來自可再生能源。稅收抵免到期前的搶建潮、人工智慧數據中心的用電需求和伊朗衝突引發的石油危機，共同推高了這股熱潮。不過分析人士警告，化石能源可能捲土重來。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/72532268_605.jpg?w=1200&ssl=1&quality=75" alt="（組合圖）左圖：2025年3月26日，美國總統川普在白宮橢圓形辦公室簽署行政令前，宣佈對所有進口汽車加徵關稅。右圖：2023年11月27日，加利福尼亞州北棕櫚泉（North Palm Springs）的太陽能電池板和風力發電機。"></div><p align="center"><em>（組合圖）左圖：2025年3月26日，美國總統川普在白宮橢圓形辦公室簽署行政令前，宣佈對所有進口汽車加徵關稅。右圖：2023年11月27日，加利福尼亞州北棕櫚泉（North Palm Springs）的太陽能電池板和風力發電機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F72532268_605.jpg&q=75" alt="（組合圖）左圖：2025年3月26日，美國總統川普在白宮橢圓形辦公室簽署行政令前，宣佈對所有進口汽車加徵關稅。右圖：2023年11月27日，加利福尼亞州北棕櫚泉（North Palm Springs）的太陽能電池板和風力發電機。"></div><p align="center"><em>（組合圖）左圖：2025年3月26日，美國總統川普在白宮橢圓形辦公室簽署行政令前，宣佈對所有進口汽車加徵關稅。右圖：2023年11月27日，加利福尼亞州北棕櫚泉（North Palm Springs）的太陽能電池板和風力發電機。</em></p>
 
 組合圖。左圖：2025年3月26日，美國總統川普在白宮橢圓形辦公室簽署行政令。右圖：2023年11月27日，加利福尼亞州北棕櫚泉（North Palm Springs）的太陽能電池板和風力發電機。 圖片來源： IMAGO/ZUMA Press Wire; Ian L. Sitren/ZUMA Press Wire/IMAGO
 
@@ -1918,7 +1994,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 但是，隨著能源需求增加（部分原因是耗電巨大的人工智慧數據中心大量興建），而聯邦政府又繼續扶持化石燃料，這股清潔電力熱潮能否持續下去？
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79626408_605.jpg?w=1200&ssl=1&quality=75" alt="2026年9月22日，加利福尼亞州卡森（Carson）馬拉松石油公司（Marathon Petroleum）洛杉磯煉油廠外，一處殼牌加油站的價格牌與一面美國國旗相對。牌上顯示，普通汽油每加侖超過6美元，柴油每加侖8美元。"></div><p align="center"><em>2026年9月22日，加利福尼亞州卡森（Carson）馬拉松石油公司（Marathon Petroleum）洛杉磯煉油廠外，一處殼牌加油站的價格牌與一面美國國旗相對。牌上顯示，普通汽油每加侖超過6美元，柴油每加侖8美元。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79626408_605.jpg&q=75" alt="2026年9月22日，加利福尼亞州卡森（Carson）馬拉松石油公司（Marathon Petroleum）洛杉磯煉油廠外，一處殼牌加油站的價格牌與一面美國國旗相對。牌上顯示，普通汽油每加侖超過6美元，柴油每加侖8美元。"></div><p align="center"><em>2026年9月22日，加利福尼亞州卡森（Carson）馬拉松石油公司（Marathon Petroleum）洛杉磯煉油廠外，一處殼牌加油站的價格牌與一面美國國旗相對。牌上顯示，普通汽油每加侖超過6美元，柴油每加侖8美元。</em></p>
 
 美國與伊朗的衝突引發了石油危機，再次引起人們對全球化石燃料供應鏈脆弱性和價格衝擊的擔憂。圖為2026年9月22日，加利福尼亞州卡森（Carson）馬拉松石油公司（Marathon Petroleum）洛杉磯煉油廠外，一處殼牌加油站的價格牌與一面美國國旗相對。牌上顯示，普通汽油每加侖超過6美元，柴油每加侖8美元。 圖片來源： Patrick T. Fallon/AFP
 
@@ -1930,7 +2006,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 2026年2月，川普签署行政命令，指示美軍向燃煤電廠購電。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/62216443_605.jpg?w=1200&ssl=1&quality=75" alt="2013年3月29日，在科羅拉多州西部賴夫爾（Rifle）郊外的一處油氣水力壓裂作業現場，工人們正在維護井口。"></div><p align="center"><em>2013年3月29日，在科羅拉多州西部賴夫爾（Rifle）郊外的一處油氣水力壓裂作業現場，工人們正在維護井口。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F62216443_605.jpg&q=75" alt="2013年3月29日，在科羅拉多州西部賴夫爾（Rifle）郊外的一處油氣水力壓裂作業現場，工人們正在維護井口。"></div><p align="center"><em>2013年3月29日，在科羅拉多州西部賴夫爾（Rifle）郊外的一處油氣水力壓裂作業現場，工人們正在維護井口。</em></p>
 
 在可再生能源裝機激增之際，美國政府正在取消清潔能源項目，或者動用數十億美元公帑補償能源公司，讓它們放棄這些項目，其中包括十幾座原本可為約900萬戶家庭供電的海上風電設施。 資料圖片 圖片來源： Brennan Linsley/AP Photo/picture alliance
 
@@ -1986,7 +2062,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 路透社引述據兩位知情人士的消息稱，大眾汽車高層在是否將中國開發的低成本軟體引入歐洲的問題上存在分歧。這凸顯了該公司在竭力削減成本之際，其技術戰略在內部所出現的裂痕。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/65368230_605.jpg?w=1200&ssl=1&quality=75" alt="大眾上海"></div><p align="center"><em>大眾上海</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65368230_605.jpg&q=75" alt="大眾上海"></div><p align="center"><em>大眾上海</em></p>
 
 大眾汽車董事會內部引發了一場「權力鬥爭」。 圖片來源： Aly Song/REUTERS
 
@@ -2000,7 +2076,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 這場爭論發生之際，這家全球第二大汽車製造商正競相追趕以技術見長的中國競爭對手，同時還在歐洲推進大規模裁員及其他削減成本的措施。軟體是大眾汽車降低下一代電動汽車成本的關鍵所在。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79775093_605.jpg?w=1200&ssl=1&quality=75" alt="施泰因邁爾訪華"></div><p align="center"><em>施泰因邁爾訪華</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79775093_605.jpg&q=75" alt="施泰因邁爾訪華"></div><p align="center"><em>施泰因邁爾訪華</em></p>
 
 2026年10月，德國聯邦總統施泰因邁爾（右二）訪問了大眾汽車集團中國的一處設施，並在那裡參觀了中國電子架構實驗室中的各項技術。 圖片來源： Katharina Kausche/dpa/picture alliance
 
@@ -2034,7 +2110,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 對在華德企而言，在中國的意義早已遠超那裡的市場份額。德企希望從中國的科技創新中受益，以便保持國際競爭力。德國在華商會發布了一份最新商業氛圍調查。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/70936866_605.jpg?w=1200&ssl=1&quality=75" alt="圖為德國在華商會的標誌"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70936866_605.jpg&q=75" alt="圖為德國在華商會的標誌"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
 
 德國在華商會調查：64%的受訪企業稱價格壓力為最大的問題，53%的德企則稱需求疲弱是最大的問題 圖片來源： Johannes Neudecker/dpa/picture alliance
 
@@ -2068,7 +2144,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告並致歉，但中國網民並不買賬。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/65717377_605.jpg?w=1200&ssl=1&quality=75" alt="Swatch商店"></div><p align="center"><em>Swatch商店</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65717377_605.jpg&q=75" alt="Swatch商店"></div><p align="center"><em>Swatch商店</em></p>
 
 中國是 Swatch 集團的主要市場之一 圖片來源： ingimage/IMAGO
 
@@ -2088,89 +2164,13 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 
 ---
-### 戲服靈感來自達賴喇嘛，《沙丘3》中國首映禮及點映全部取消
-
-*2026-12-19 13:46｜德聞*
-
-據報導，《沙丘3》服裝設計師稱主角的一件長袍靈感來自達賴喇嘛著裝，中國監管部門認為影片越過「紅線」。片方周六宣佈取消中國首映禮及相關觀影活動，此前多地點映已被撤。影片仍定於12月31日在中國公映。
-
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80266325_605.jpg?w=1200&ssl=1&quality=75" alt="2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
-
-2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。服裝設計師賈桂林‧韋斯特（Jacqueline West）稱戲裝靈感來自達賴喇嘛著裝。 圖片來源： Warner Bros/Everett Collection/picture alliance
-
-（德國之聲中文網）據新片《沙丘3》官方微博消息，該片的中國首映禮周六（12月19日）被取消。此前有報導稱，主演提莫西‧查拉梅（Timothée Chalamet）的一套戲服以達賴喇嘛著裝為靈感來源，引發軒然大波。
-
-達賴喇嘛 是藏傳佛教精神領袖、諾貝爾和平獎得主，北京稱他為分裂分子，並譴責外國政府與這位91歲的僧人的任何接觸。
-
-美國《好萊塢報導者》此前報導說，北京的監管部門已告知國內影院，《沙丘3》越過了「紅線」。該片原定12月31日在中國正式公映。
-
-據該刊援引不具名消息人士的話，問題出在影片服裝設計師對查拉梅所穿一件「華美」長袍的評論上。查拉梅在片中飾演主角保羅‧厄崔迪。
-
-服裝設計師賈桂林‧韋斯特（Jacqueline West）在12月11日刊出的《W》雜誌專訪中說：「它的靈感來自我看到 達賴喇嘛穿過的一款服裝 的設計，但它是在義大利手工織造的。」
-
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80266318_605.jpeg?w=1200&ssl=1&quality=75" alt="2026年電影《沙丘：第三部》（Dune: Part Three）劇照，左起：安雅‧泰勒-喬伊（Anya Taylor-Joy）、蒂莫西‧查拉梅（Timothee Chalamet）。"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，左起：安雅‧泰勒-喬伊（Anya Taylor-Joy）、蒂莫西‧查拉梅（Timothee Chalamet）。</em></p>
-
-2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）。 圖片來源： Niko Tavernise/Warner Bros/Everett Collection/picture alliance
-
-據報導，韋斯特說查拉梅「非常喜歡」這件厚重、類似僧袍的棕色長袍。「他說他一穿上，就像個苦行僧一樣，以瑜伽姿勢沉坐在地上。」
-
-北京和深圳多家影院發布聲明說，原定本周末舉行的超前點映已經取消，但未說明原因。
-
-《沙丘3》官方微博隨後宣佈，原定於12月21日（周一）及22日（周二）舉辦的中國首映禮及相關觀影活動，「因活動安排調整，現決定全部取消」。
-
-該帳號此前曾說，導演丹尼斯‧維倫紐瓦（Denis Villeneuve）將出席在北京舉行的首映禮。
-
-網上仍可購買12月31日在全國正式上映之後場次的電影票。
-
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/68416113_605.jpg?w=1200&ssl=1&quality=75" alt="電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
-
-2024年電影《沙丘：第二部》（Dune: Part Two）劇照，男主角提莫西‧查拉梅（Timothee Chalamet）造型。 圖片來源： picture alliance/dpa/Warner Bros.
-
-維倫紐瓦根據美國作家弗蘭克‧赫伯特（Frank Herbert）科幻小說改編的前兩部《沙丘》電影，在中國斬獲了數千萬美元票房。
-
-周五，影迷湧入美國影院觀看《沙丘3》首映，以及漫威多元宇宙系列最新作品《復仇者聯盟：毀滅日》（Avengers: Doomsday）。後者已在中國上映。
-
-兩部影片口碑褒貶不一，但據票房公司Boxoffice Company估算，僅在北美，兩片合計票房就將達到5億美元。
-
-一些微博用戶表達了失望，但也支持中國當局明顯的強硬立場。
-
-一名用戶說：「無辜的主創、影迷和參與製作的工作人員付出的努力——所有人的心血——就要這樣被浪費掉嗎？」
-
-另一名用戶說：「拍一部全球上映的電影確實挺難的，每個國家都有自己的紅線。不過，我還是支持電影局的決定。」
-
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/73999535_605.jpg?w=1200&ssl=1&quality=75" alt="紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
-
-2025年的德國紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。 圖片來源： Looks Film
-
-外國電影在中國獲准上院線放映，有時過程艱難。
-
-迪士尼旗下的漫威系列大受歡迎，但直到2023年才在時隔四年後重返利潤豐厚的中國電影市場。
-
-隸屬於中共中央宣傳部的國家電影局，沒有說明漫威電影缺席中國的原因。
-
-但在此期間，迪士尼拒絕刪除漫威電影中涉及同性關係的內容，包括2021年的《永恆族》（Eternals）和次年的《奇異博士2：瘋狂多元宇宙》。
-
-除了 達賴喇嘛 和電影， 其他政治和歷史題材在中國也很敏感 。
-
-今年10月，皇家馬德里球員姆巴佩（Kylian Mbappe）發表涉及已故中國領導人毛澤東的言論後，中國國家電視台停播西班牙足球甲級聯賽。
-
-在多個中國品牌取消與姆巴佩的贊助合同後，這位法國球星為自己「考慮不周」的言論道歉，西甲聯盟也表示「深感遺憾」。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-
----
 ### 柏林牆倒塌37年：我們還有多分裂？
 
 *2026-11-09 12:27｜Katharina Abel*
 
 37年前，象徵東西德分裂的柏林牆倒塌。親歷這一時代變遷、分別來自東部和西部的三位作家、藝術家講述了他們的記憶，分享了他們對於統一的看法，以及對未來的希望。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79506876_605.jpg?w=1200&ssl=1&quality=75" alt="Deutschland Berlin 1989 | Menschen auf der Mauer am Brandenburger Tor"></div><p align="center"><em>Deutschland Berlin 1989 | Menschen auf der Mauer am Brandenburger Tor</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79506876_605.jpg&q=75" alt="Deutschland Berlin 1989 | Menschen auf der Mauer am Brandenburger Tor"></div><p align="center"><em>Deutschland Berlin 1989 | Menschen auf der Mauer am Brandenburger Tor</em></p>
 
 圖片來源： Norbert Michalke/imageBROKER/picture alliance
 
@@ -2180,7 +2180,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 1979年出生的作家莉婭‧史翠珊（Lea Streisan）童年時在東柏林親身經歷了柏林牆的倒塌。她在書籍和文章中反復提及並思考自己在東德的經歷。在2019年出版的小說《赫夫蘭‧埃克‧伯佐夫》（Hufeland Ecke Bötzow，烏爾斯坦出版社）中，她以孩子的視角講述了統一時期的故事。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79861710_605.jpg?w=1200&ssl=1&quality=75" alt="作家莉婭‧史翠珊（Lea Streisan）"></div><p align="center"><em>作家莉婭‧史翠珊（Lea Streisan）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79861710_605.jpg&q=75" alt="作家莉婭‧史翠珊（Lea Streisan）"></div><p align="center"><em>作家莉婭‧史翠珊（Lea Streisan）</em></p>
 
 作家莉婭‧史翠珊（Lea Streisan） 圖片來源： Marlene Gawrisch
 
@@ -2190,7 +2190,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 東德人民通過民權運動和無數次示威遊行，最終促成了這場變革。然而，對許多人來說，他們的目標並非直接解散國家，而是對其進行改革。安克‧福伊希滕貝格（Anke Feuchtenberger）就是其中之一。她1963年出生於東柏林，並在那裡以及前東德的前波莫瑞州長大。如今，她又回到前波莫瑞州生活，但在漢堡應用科學大學任教，因此往返於兩地間。福伊希滕貝格常被譽為德國最具影響力的漫畫家，在國際上也享有盛譽。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79865296_605.jpg?w=1200&ssl=1&quality=75" alt="安克‧福伊希滕貝格（Anke Feuchtenberger）"></div><p align="center"><em>安克‧福伊希滕貝格（Anke Feuchtenberger）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79865296_605.jpg&q=75" alt="安克‧福伊希滕貝格（Anke Feuchtenberger）"></div><p align="center"><em>安克‧福伊希滕貝格（Anke Feuchtenberger）</em></p>
 
 漫畫家安克‧福伊希滕貝格（Anke Feuchtenberger） 圖片來源： Nik Pitton
 
@@ -2198,13 +2198,13 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 對於1978年出生於巴登-符騰堡州埃門丁根（Emmendingen）的攝影家西蒙‧門納（Simon Menner）來說，柏林牆的倒塌對孩時的他「很抽象」。柏林當時離他很遠——如今他住在柏林。他說，關於兩德統一時期的電影和紀錄片所展現的東德形象非常黯淡，「但八十年代的西方其實也同樣黯淡而沉悶。」
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79866211_605.jpg?w=1200&ssl=1&quality=75" alt="攝影家西蒙‧門納（Simon Menner）"></div><p align="center"><em>攝影家西蒙‧門納（Simon Menner）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79866211_605.jpg&q=75" alt="攝影家西蒙‧門納（Simon Menner）"></div><p align="center"><em>攝影家西蒙‧門納（Simon Menner）</em></p>
 
 攝影家西蒙‧門納（Simon Menner） 圖片來源： Simon Menner
 
 這種失衡令他深感憂慮——部分原因是他自己也曾無意中促成了這種失衡。門納的作品主要關注國家監視及其運作方式。在 東德國安部（史塔西）的檔案 中（現為聯邦檔案館的一部分，可免費查閱），他發現了一批數量龐大的照片，這些照片既令他著迷又令他感到恐懼。他希望能讓更多人對此有所瞭解。他的攝影集《絕密》（2012年，Hatje Cantz出版社）收錄了一系列照片，為人們提供了一個窺見史塔西運作的獨特視角。這些照片有時令人毛骨悚然，有時讓人好奇，有時甚至荒誕不經。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79861199_605.jpg?w=1200&ssl=1&quality=75" alt="一張鋪著被縟的床"></div><p align="center"><em>一張鋪著被縟的床</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79861199_605.jpg&q=75" alt="一張鋪著被縟的床"></div><p align="center"><em>一張鋪著被縟的床</em></p>
 
 史塔西在秘密搜查公民住所時會先拍照，以便搜查後恢復原狀 圖片來源： Simon Menner/BStU 2013
 
@@ -2214,7 +2214,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 人們對這類故事的興趣依然濃厚。2023年，安克‧福伊希滕貝格出版了近500頁的插畫小說《布穀鳥同志》（由Reprodukt出版社出版）。這是第一部獲得萊比錫書展小說類提名的插畫小說。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79865413_605.jpg?w=1200&ssl=1&quality=75" alt="《布穀鳥同志》中的一幅插畫"></div><p align="center"><em>《布穀鳥同志》中的一幅插畫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79865413_605.jpg&q=75" alt="《布穀鳥同志》中的一幅插畫"></div><p align="center"><em>《布穀鳥同志》中的一幅插畫</em></p>
 
 《布穀鳥同志》中的一幅插畫 圖片來源： Anke Feuchtenberger
 

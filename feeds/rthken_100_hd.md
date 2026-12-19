@@ -1,3 +1,23 @@
+### Toll rises in Mediterranean migrant shipwreck
+
+*2026-12-19 21:31*
+
+added by RTHK
+
+Toll rises in Mediterranean migrant shipwreck
+
+2026-12-19 HKT 21:31
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882166_1_20261219213351.jpg&q=75" alt="Search and rescue staff look for survivors off Lampedusa. Photo: AFP"></div>
+
+Search and rescue staff look for survivors off Lampedusa. Photo: AFP
+
+The death toll from a migrant shipwreck off the Italian island of Lampedusa rose to 19, including nine children, after rescuers recovered four more bodies on Saturday, the Italian coast guard said. The latest victims were a woman, a man and two children. Rescuers were working to determine whether any other migrants remain missing. The dinghy apparently struck rocks along Lampedusa’s southeastern coast after leaving Zuwara, Libya, on Wednesday, according to the coast guard. Police found a group of survivors near Cala Maluk early on Friday, while a woman was rescued from the sea. Thirty-two people survived, including four who were hospitalised, the coast guard said. Survivors initially reported 49 people aboard, but that estimate may be revised after the recovery of more bodies brought the combined number of dead and survivors to 51. Lampedusa, a small Italian island closer to North Africa than to mainland Italy, is a major arrival point for migrants attempting the dangerous Mediterranean crossing to Europe. Italian Premier Giorgia Meloni expressed condolences to the victims’ families and said the tragedy underscored the need to combat human smuggling. Humanitarian rescue groups criticised Italy’s migration policies following the shipwreck. Giorgia Linardi, a spokesperson for Sea-Watch, described it as another tragedy in what she said was a particularly deadly year in the Mediterranean. Meloni’s government has sought to curb migrant arrivals through tighter border controls and agreements with North African countries, while humanitarian groups have criticised restrictions on rescue operations. (AP)
+
+Edited by Edmond Fong
+
+
+---
 ### Evening News on TV32 - Dec 19
 
 *2026-12-19 20:26*
@@ -26,7 +46,7 @@ US says Somali non-residents can be deported
 
 2026-12-19 HKT 19:35
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882137_1_20261219111306.jpg?w=1200&ssl=1&quality=75" alt="People gather for a funeral in Minneapolis for a Somali-American Uber driver who was killed by a passenger in November. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882137_1_20261219111306.jpg&q=75" alt="People gather for a funeral in Minneapolis for a Somali-American Uber driver who was killed by a passenger in November. File photo: Reuters"></div>
 
 People gather for a funeral in Minneapolis for a Somali-American Uber driver who was killed by a passenger in November. File photo: Reuters
 
@@ -46,7 +66,7 @@ Anthropic moves to rein in AI advances
 
 2026-12-19 HKT 17:27
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882141_1_20261219120859.jpg?w=1200&ssl=1&quality=75" alt="Anthropic is limiting Claude's AI research capabilities to tackle the spread of 'compute multipliers'. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882141_1_20261219120859.jpg&q=75" alt="Anthropic is limiting Claude's AI research capabilities to tackle the spread of 'compute multipliers'. File photo: Reuters"></div>
 
 Anthropic is limiting Claude's AI research capabilities to tackle the spread of 'compute multipliers'. File photo: Reuters
 
@@ -66,7 +86,7 @@ Gradual resumption of eClass services days after hack
 
 2026-12-19 HKT 16:33
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882131_1_20261219104158.jpg?w=1200&ssl=1&quality=75" alt="eClass says it has filed a report with the police. Image courtesy of eClass website"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882131_1_20261219104158.jpg&q=75" alt="eClass says it has filed a report with the police. Image courtesy of eClass website"></div>
 
 eClass says it has filed a report with the police. Image courtesy of eClass website
 
@@ -86,7 +106,7 @@ Cost, war, AI curbs top plans for Dems in new Congress
 
 2026-12-19 HKT 16:27
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882126_1_20261219101729.jpg?w=1200&ssl=1&quality=75" alt="Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882126_1_20261219101729.jpg&q=75" alt="Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters"></div>
 
 Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters
 
@@ -122,7 +142,7 @@ AFCD set for start on Po Pin Chau bans, dog controls
 
 2026-12-19 HKT 15:23
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882145_2_20261219152356.jpg?w=1200&ssl=1&quality=75" alt="The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882145_2_20261219152356.jpg&q=75" alt="The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK"></div>
 
 The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK
 
@@ -142,7 +162,7 @@ Kai Tak transit 'may stop during extreme weather'
 
 2026-12-19 HKT 13:13
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882142_1_20261219121448.jpg?w=1200&ssl=1&quality=75" alt="An artist's impression of the Kai Tak Smart and Green Mass Transit System. Image courtesy of Information Services Dept"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882142_1_20261219121448.jpg&q=75" alt="An artist's impression of the Kai Tak Smart and Green Mass Transit System. Image courtesy of Information Services Dept"></div>
 
 An artist's impression of the Kai Tak Smart and Green Mass Transit System. Image courtesy of Information Services Dept
 
@@ -162,7 +182,7 @@ John Lee to head to Beijing on Sunday for duty visit
 
 2026-12-19 HKT 12:25
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882138_1_20261219150703.jpg?w=1200&ssl=1&quality=75" alt="The chief executive will spend three days in the capital. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882138_1_20261219150703.jpg&q=75" alt="The chief executive will spend three days in the capital. File photo: RTHK"></div>
 
 The chief executive will spend three days in the capital. File photo: RTHK
 
@@ -182,7 +202,7 @@ Trump makes pullout threat as he flags Kim meeting
 
 2026-12-19 HKT 12:11
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882124_1_20261219100144.jpg?w=1200&ssl=1&quality=75" alt="South Korean President Lee Jae-myung sits alongside US President Donald Trump as he warns of a US troop pullout. Photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882124_1_20261219100144.jpg&q=75" alt="South Korean President Lee Jae-myung sits alongside US President Donald Trump as he warns of a US troop pullout. Photo: Reuters"></div>
 
 South Korean President Lee Jae-myung sits alongside US President Donald Trump as he warns of a US troop pullout. Photo: Reuters
 
@@ -202,7 +222,7 @@ Man arrested over Yau Ma Tei stabbing
 
 2026-12-19 HKT 10:10
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882121_1_20261219150955.jpg?w=1200&ssl=1&quality=75" alt="Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882121_1_20261219150955.jpg&q=75" alt="Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK"></div>
 
 Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK
 
@@ -1961,23 +1981,3 @@ President Xi Jinping and US President Donald Trump pose for photos as they arriv
 President Xi Jinping said China and the United States should remain committed to their constructive relationship of strategic stability. "The two should respect each others' core interests and major concerns," Xinhua cited Xi as saying. Xi made the remarks at the dinner hosted by US President Donald Trump in Miami, which was held on Tuesday evening at the end of the G20 leaders' summit. Additionally, China and the United States agreed to "cooperate in the chip sector to achieve mutual benefit and win-win outcomes," Xinhua said after talks between Xi and Trump. Trump added that the US was willing to export more chips to China. In his meeting with Trump, Xi also discussed Japan and the Korean peninsula. Trump also called Xi a "great leader" as he addressed his G20 guest, according to state media. (Xinhua/agencies)
 
 Edited by Altis Wong
-
-
----
-### Thailand bids grand farewell to late queen mother
-
-*2026-12-16 11:52*
-
-added by RTHK
-
-Thailand bids grand farewell to late queen mother
-
-2026-12-16 HKT 11:52
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881736_1_20261216115213.jpg&q=75" alt="The Great Victory Chariot during the Royal Cremation Ceremony for Thailand’s Queen Sirikit, The Queen Mother, in Bangkok. Photo: Reuters"></div>
-
-The Great Victory Chariot during the Royal Cremation Ceremony for Thailand’s Queen Sirikit, The Queen Mother, in Bangkok. Photo: Reuters
-
-Thousands of Thais wearing black amassed in Bangkok on Wednesday for the late Queen Mother Sirikit's cremation, an elaborate, centuries-old ceremony in a country where the royals are widely revered. King Vajiralongkorn lit candles in a ritual with Buddhist monks at the Grand Palace, leading mourners for his mother — the wife of Thailand's longest-reigning monarch — who died in October 2025 at the age of 93. Near the palace, a sea of black-clad Thais lined streets along the procession route, many holding photographs of the former queen, while traditional music played and ceremonial cannons sounded. "I have to be here to send her to heaven," said Sureepich Krutniyom, a 66-year-old housewife from southern Yala province who uses a wheelchair. "I cannot miss it no matter how difficult, how hard it is to come here," she told AFP, adding that she had travelled for two days with more than 40 friends to pay their respects. Many gathered from Tuesday afternoon to secure a spot to witness the hours-long royal procession on Wednesday, a public holiday. It began around 9.30 am, with several dozen bearers in traditional costume carrying the 700-kilo gilded palanquin, which holds Sirikit's symbolic royal urn. The march will culminate with the cremation inside a shimmering, custom-made crematorium at Sanam Luang, the traditional royal cremation ground next to the palace, where the queen mother's body has lain in state for a year-long funeral. Members of the royal family are traditionally regarded as semi-divine figures in Thailand, with portraits of the monarchs found in government buildings, shops and homes. "Nation, religion and monarchy are the pillars of this country," retired sailor Anan Inhom, 65, told AFP on Tuesday. "As a citizen, I feel it is my duty to be here." Many more are watching the ceremony live across Thailand's television networks. Thousands of people are taking part in the procession, including soldiers, students, a military marching band and a senior Buddhist monk sitting atop a glimmering carriage. Throughout the ceremony, the royal urn will be transferred from the palanquin, to the "Great Victory Chariot" and then to the royal gun carriage. Upon the urn's arrival, a gun salute will fire every minute until the vessel is placed in the crematorium, with the cremation itself due to take place later Wednesday. Hundreds of workers spent months constructing the intricately carved crematorium, which is decorated with gold-crepe paper, and has tiered roofs and a central spire reaching more than 40 metres (131 feet) into the sky. Throughout her 66-year marriage to King Bhumibol Adulyadej, Sirikit carved a reputation as a glamorous fashionista and the nation's caring mother figure. Jirayu Khanklai, a 21-year-old university student, said the former queen had "dedicated herself tirelessly to the Thai people", travelling to remote, poor areas of the nation's northeast to promote local arts and handicrafts, and helping Thai silk gain global recognition. "Her kindness will stay in our hearts forever," said Janthima Boonpairoj, 60, who arrived in the capital before dawn. Thailand's last royal cremation, of King Bhumibol who reigned for seven decades, was a spectacular and emotional affair. The 2017 ceremony, the year after his death, cost US$90 million. The cost of Wednesday's cremation has not been officially disclosed. Sirikit's remains will be kept in the same final resting places as her husband — the Grand Palace and two royal temples. The king and queen of Bhutan and Japan's crown prince and princess are among dignitaries from 15 nations due to attend. Roads in the area were blocked to traffic and mourners had to pass through security checks before entering the procession zone. Authorities passed out free plastic tubs of noodles, water bottles and umbrellas, to protect against the Bangkok heat, to crowds seated on mats along the route. The meticulously planned ceremony also comes with a strict dress code for attendees in a country where all things related to the monarchy are tightly restricted. The royal family is shielded from criticism by a strict lese-majeste law, which critics say is used to muzzle dissent. Sirikit's crematorium will be reused for Princess Bajrakitiyabha — the current king's eldest daughter who died in June at age 47 — before being dismantled and some of it transferred to a museum. (AFP)
-
-Edited by Tony Sabine

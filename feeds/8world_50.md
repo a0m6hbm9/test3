@@ -1,3 +1,93 @@
+### 疑用AI生成脚踏车骑士举牌抗议图 警方接报展开调查
+
+*2026-12-19 21:36｜8world*
+
+摘要：社交媒体流传疑似利用AI生成的图片，画面中多名脚踏车骑士在丹那美拉海岸路举牌抗议，有网民担心图片误导公众而报警。
+
+警方回复《8视界新闻网》询问时证实接获报案，调查工作正在进行中。
+
+涉事贴文一度更换图片，如今已撤下所有图片，仅保留文字，并出现人工智能内容标签。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Ftanah_merah.png%3Fitok%3Dy31RRLFB&q=75" alt="疑用AI生成脚踏车骑士举牌抗议图（左图），原贴文一度更换图片，如今仅剩文字（右图）。（图：Facebook）"></div>
+
+疑用AI生成脚踏车骑士举牌抗议图（左图），原贴文一度更换图片，如今仅剩文字（右图）。（图：Facebook）
+
+社交媒体近日流传一则贴文，附上疑似利用人工智能（AI）生成的图片，画面中多名脚踏车骑士在丹那美拉海岸路举牌抗议。有民众担心图片误导公众而报警。涉事贴文如今已撤下所有图片，并出现人工智能内容标签。
+
+社交媒体Facebook专页Anywherenewsupdate星期一（14日）发布一则有关丹那美拉海岸路脚踏车骑士安全问题的贴文，并附上一张图片，显示十多名脚踏车骑士聚集在路旁，其中一些人手持标语牌。
+
+有标语牌要求当局拓宽脚踏车道，而不是增设护栏，也有标语牌要求脚踏车骑士为脚踏车注册、购买保险及缴付路税。
+
+一名自称是Zhivko Girginov的公众看到贴文后，怀疑图片是利用人工智能生成的，于星期二（15日）报警，
+
+他担心有关图片误导公众，让人误以为本地脚踏车骑士曾参与未经批准的示威活动。
+
+他认为，这也可能损害脚踏车骑士群体的形象，加剧不同公路使用者之间的对立。他也联系涉事专页的管理员，要求对方撤下贴文。
+
+涉事贴文随后更换图片，原本聚集在路旁举牌的人群不见了，取而代之的是一张显示十多辆脚踏车的图片，疑似也是利用人工智能生成的。
+
+《8视界新闻网》今天（19日）查看有关贴文时，发现图片已被撤下，只剩下文字内容，贴文也出现了“AI content”（人工智能内容）的标签。
+
+丹那美拉海岸路的脚踏车骑士安全问题近期备受关注。
+
+《8视界新闻网》曾经报道 ，一名24岁男骑士在这条道路同一辆倾斗罗厘发生车祸后身亡，死者后来 证实是24岁的铁人三项国手 。
+
+標籤：人工智能、抗议、脚踏车骑士、AI Content、protest、cyclists、Tanah Merah
+
+
+---
+### 19岁马国女子疑被骗赴台后失联 陌生人向家属索讨近2.5万元
+
+*2026-12-19 21:36｜8world*
+
+摘要：马来西亚19岁华裔女子黄鑫汇6日称赴吉隆坡受训后离家，疑转赴台湾工作，并自15日起失联。
+
+父亲称，有陌生人指她拿走8万令吉并要求家属赔偿；女儿曾称赴台工作后怀疑涉及诈骗，离开时未带护照。
+
+家属已报警并要求查出境记录，警方要求21日跟进；父亲不排除赴台湾报警寻人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3D_k2OA0qz&q=75" alt="马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。（图：社交媒体）"></div>
+
+马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。（图：社交媒体）
+
+马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。有人联系家属，声称被她拿走8万令吉（约2万4888新元），要求家属赔偿。父亲担心女儿可能遭诈骗集团控制，已向警方报案求助。
+
+综合马国媒体《星洲日报》和《东方日报》报道，失联女子黄鑫汇于本月6日告诉家人要到吉隆坡受训，随后离家，但没有交代受训详情。
+
+她的父亲黄进华透露，自己于本月8日接获陌生来电，对方声称女儿拿走8万令吉（约2万4888新元）后失联，要求家人设法找到她，以处理相关事宜。
+
+他说：“当时，女儿声称WhatsApp无法使用，因此我们改用Instagram与她联络，而她也否认涉及相关事件。”
+
+黄进华察觉情况不对劲，告诉女儿要到吉隆坡接她回家，女儿这才透露自己已前往台湾工作。
+
+据女儿所述，她通过网络找到一份在台湾的工作，却在抵达当地隔天察觉情况有异，怀疑工作涉及诈骗活动，于是与朋友一同离开。
+
+由于离开工作场所时没有带走护照，她声称需要补办证件，并承诺于前天（17日）返回马国。然而，家人自周二（15日）已完全无法联系上她，她也没有如期返马。
+
+黄进华透露，父女俩平时多通过视讯通话联系，但女儿这次大多只通过文字讯息和电话与家人沟通，即使接通视讯，也在短短数秒后中断。此外，女儿传来的讯息还出现繁体字，与她平时的书写习惯不同。
+
+黄进华表示，女儿平时与家人关系良好，外出或转换工作都会告知家人。女儿失联前一周，父女俩还曾一起吃饭和打球，因此这次突然失去联系，令他十分担忧。
+
+家人也曾再次联系声称女儿拿走8万令吉的人，但对方无法出示相关证据，家属也无法确认对方是否别有所图。
+
+黄进华目前已报警，并要求查询女儿的出境记录，希望尽快确认她是否已离开马国，以及是否身在台湾。
+
+警方要求家属下周一（21日）再到警局跟进案件。黄进华也不排除亲自前往台湾报警及寻找女儿。
+
+黄进华希望台湾民众协助留意女儿的下落，并透露女儿身高约162公分，身材微胖，且有一颗虎牙。
+
+標籤：失联、求职骗局、马来西亚、台湾
+
+
+---
 ### 调查：泰国逾七成警员负债 人均欠债约4万2000新元
 
 *2026-12-19 21:07｜8world*
@@ -12,7 +102,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_210714.png?w=800&ssl=1&quality=75" alt="泰国警察。（图：路透社）"></div><p align="center"><em>泰国警察。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_210714.png%3Fitok%3DdsQh6RrJ&q=75" alt="泰国警察。（图：路透社）"></div><p align="center"><em>泰国警察。（图：路透社）</em></p>
 
 调查显示，泰国超过七成的警务人员负债，平均每名负债人员欠债近110万泰铢，约相等于4万2000新元。
 
@@ -50,7 +140,7 @@ Aldi称部分内部和供应商系统受影响，但客户资料与供应链未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/06/screenshot_2026-11-06_093725.png?w=800&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2Fscreenshot_2026-11-06_093725.png%3Fitok%3Dt6ezqDZd&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 澳大利亚又有两家连锁零售商遭遇网络攻击。
 
@@ -84,7 +174,7 @@ Aldi称部分内部和供应商系统受影响，但客户资料与供应链未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_205803.png?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_205803.png%3Fitok%3DTtXebqze&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 香港儿童医院一名在加护病房留医的三岁女童被误喂另一名病童的配方奶。医护人员约两小时后才发现失误，随即抽走女童胃内的残余奶液。女童目前情况稳定。
 
@@ -112,7 +202,7 @@ Aldi称部分内部和供应商系统受影响，但客户资料与供应链未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/update%20PM%20Wong.png?w=800&ssl=1&quality=75" alt="总理“随你问”：不当总理的话 我会做音乐人。（图：Facebook/总理）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fupdate%2520PM%2520Wong.png%3Fitok%3D9RNq_CUY&q=75" alt="总理“随你问”：不当总理的话 我会做音乐人。（图：Facebook/总理）"></div>
 
 总理“随你问”：不当总理的话 我会做音乐人。（图：Facebook/总理）
 
@@ -160,7 +250,7 @@ Aldi称部分内部和供应商系统受影响，但客户资料与供应链未�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/tampines_mall_1.jpg?w=800&ssl=1&quality=75" alt="不少公众赶在圣诞前的最后一个周末完成购物清单。（图：淡滨尼广场）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Ftampines_mall_1.jpg%3Fitok%3DSm6CDyom&q=75" alt="不少公众赶在圣诞前的最后一个周末完成购物清单。（图：淡滨尼广场）"></div>
 
 不少公众赶在圣诞前的最后一个周末完成购物清单。（图：淡滨尼广场）
 
@@ -212,19 +302,19 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/tangyuan_unclesam_all.jpg?w=800&ssl=1&quality=75" alt="裹上黑芝麻粉或紫薯椰丝（左下），或用姜汤撞燕麦奶（左上），居家业者汤圆玩出新花样。（图：黄秋怡）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Ftangyuan_unclesam_all.jpg%3Fitok%3DkRlt51k5&q=75" alt="裹上黑芝麻粉或紫薯椰丝（左下），或用姜汤撞燕麦奶（左上），居家业者汤圆玩出新花样。（图：黄秋怡）"></div>
 
 裹上黑芝麻粉或紫薯椰丝（左下），或用姜汤撞燕麦奶（左上），居家业者汤圆玩出新花样。（图：黄秋怡）
 
 冬至将至，汤圆不只能煮甜汤，还能裹上陈皮或椰丝干吃，或搭配燕麦奶享用。有居家食品业者凭创新吃法打开销路，订单已排到本月25日。牛车水商联会也趁着周末，首次举办较大规模的汤圆工作坊，吸引更多年轻人参与，参与者约三分之一是年轻人。 晶莹剔透的夹心小汤圆，裹上黑芝麻和陈皮，或是紫薯和烘烤过的椰丝，一口一颗刚刚好。除了三种口味的干汤圆，经营居家甜品生意的“森姆叔叔（Uncle Sam）”，今年也推出创新汤底，包括桃胶燕麦姜奶、黑芝麻燕麦奶、冬瓜姜汤和桂花糖水。 “森姆叔叔”陈泗铭说，冬至限定汤圆推出后，顾客预定需求超出他接单能力两到三成，冬至当天更是超出四到五成，但他只能接下约200份汤圆的订单。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/tangyuan_unclesam.jpg?w=800&ssl=1&quality=75" alt="陈泗铭指居家生意受空间和人手限制，只能接下一定数量的订单。（图：黄秋怡）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Ftangyuan_unclesam.jpg%3Fitok%3DaLmHqD2z&q=75" alt="陈泗铭指居家生意受空间和人手限制，只能接下一定数量的订单。（图：黄秋怡）"></div>
 
 陈泗铭指居家生意受空间和人手限制，只能接下一定数量的订单。（图：黄秋怡）
 
 陈泗铭说：“去年还有类似中央厨房的制作空间，今年则改在家中制作，但居家厨房很小，我没有很大的位子，所以我今年做的就是预订，每天限定可以制作多少，目前到12月25日的订单都满了。” 除了订购汤圆，也有家庭邀请业者开班授课，希望尝试制作不同的汤底和使用不同的馅料，重温小时候一家大小一起搓汤圆的乐趣。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/tangyuan_chinatown_kid.jpeg?w=800&ssl=1&quality=75" alt="看着亲手制作的汤圆在斑斓叶姜汤中翻滚，小朋友们迫不及待地想品尝自己的“劳动成果”。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Ftangyuan_chinatown_kid.jpeg%3Fitok%3D1BrVbvcf&q=75" alt="看着亲手制作的汤圆在斑斓叶姜汤中翻滚，小朋友们迫不及待地想品尝自己的“劳动成果”。"></div>
 
 看着亲手制作的汤圆在斑斓叶姜汤中翻滚，小朋友们迫不及待地想品尝自己的“劳动成果”。
 
@@ -232,7 +322,7 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 
 为了让传统节庆更贴近年轻一代，牛车水商联会上周（12日）也尝试将时下流行的抹茶元素融入汤圆工作坊，制作红豆夹心抹茶汤圆。 牛车水商联会执行董事林玉璇表示，灵感来自家中喜爱抹茶的晚辈。她指出，近年来观察到有更多年轻人和青少年前来牛车水，也有年轻人穿上卡峇雅拍照，并分享到社交媒体。 林玉璇说：“圆形的汤圆象征圆满，希望通过节庆活动，让亲朋好友有机会相聚，在体验传统文化的同时，也为牛车水留下更多美好回忆。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/tangyuan_chinatown_75yoparents.jpg?w=800&ssl=1&quality=75" alt="林先生（右二）带着两位75岁的父母来参加工作坊，一家人均首次亲手制作汤圆。（图：黄秋怡）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Ftangyuan_chinatown_75yoparents.jpg%3Fitok%3D2m8cak3Q&q=75" alt="林先生（右二）带着两位75岁的父母来参加工作坊，一家人均首次亲手制作汤圆。（图：黄秋怡）"></div>
 
 林先生（右二）带着两位75岁的父母来参加工作坊，一家人均首次亲手制作汤圆。（图：黄秋怡）
 
@@ -254,7 +344,7 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/JRL%20rail%20final.png?w=800&ssl=1&quality=75" alt="裕廊区域线列车首次在轨道上自行行驶测试。（截图：Facebook/陆路交通管理局）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2FJRL%2520rail%2520final.png%3Fitok%3DoCBZ5S0Z&q=75" alt="裕廊区域线列车首次在轨道上自行行驶测试。（截图：Facebook/陆路交通管理局）"></div>
 
 裕廊区域线列车首次在轨道上自行行驶测试。（截图：Facebook/陆路交通管理局）
 
@@ -288,7 +378,7 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/10/11/000_33xn2hh.jpg?w=800&ssl=1&quality=75" alt="美国参议院民主党领袖舒默。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F10%2F11%2F000_33xn2hh.jpg%3Fitok%3DIEQE2lYB&q=75" alt="美国参议院民主党领袖舒默。（图：法新社）"></div>
 
 美国参议院民主党领袖舒默。（图：法新社）
 
@@ -370,78 +460,6 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 
 
 ---
-### BTS马国演唱会后有人染流感冠病 马国卫生部：未必在现场感染
-
-*2026-12-19 17:12｜8world*
-
-摘要：BTS本月12日和13日在吉隆坡办两场演唱会后，有观众确诊流感或冠病。
-
-马国卫生部说，病例不能直接归因于演唱会，患者可能在演唱会前后的其他时间感染。
-
-卫生部指流感和冠病未达警戒水平；有症状者应留家、避开人群，高风险群体应尽早求医。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_171353.png%3Fitok%3DYceZ4U9A&q=75" alt="韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）"></div>
-
-韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）
-
-韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会，有民众在观赏演出后确诊流感或冠病。马国卫生部指出，这些病例不能直接归因于演唱会，患者也有可能是在演唱会之前或之后感染病毒。
-
-马国媒体《星报》报道，马国卫生部今天（19日）发表文告指出，流感和冠病病毒全年都在传播，在人群密集及人与人近距离接触的环境下更容易传播。
-
-BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场大型演唱会，共吸引超过18万人到场。
-
-卫生部呼吁民众保持冷静，并指出本月6日至12日的监测数据显示，流感和冠病疫情均未达到警戒水平。
-
-其中，流感样病例及严重急性呼吸道感染病例的检测样本中，流感检测呈阳性的比率从24.86%降至18.48%。冠病检测呈阳性的比率虽然从前一周的1.08%略升至1.12%，但仍维持在较低水平。
-
-卫生部表示，出席演唱会后没有出现症状的民众，可照常生活，但应留意自身健康状况。
-
-出现发烧、咳嗽、喉咙痛或流鼻涕等症状的人，则应尽量留在家中，避免前往人多的场所及接触高风险群体，同时保持良好的个人卫生习惯，外出时佩戴口罩。
-
-年长者、幼童、孕妇及慢性疾病患者等高风险群体若出现症状，应尽早求医。任何人若出现呼吸困难或症状恶化，都应立即就医。
-
-標籤：流感病毒、2019 冠状病毒、防弹少年团、BTS、马来西亚
-
-
----
-### 中东战事以来 霍尔木兹海峡周边商船已遭至少200起袭击
-
-*2026-12-19 17:25｜8world*
-
-摘要：中东战争爆发以来，霍尔木兹海峡及周边水域商船遭至少200起经证实袭击。
-
-袭击造成至少27名海员死亡、5人失踪、逾60人受伤；三分之二目标为油轮。
-
-专家认为实际规模或被低估；12月10日至16日，经霍尔木兹海峡运输的石油量降至战前约58%。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F12%2F2026-10-12t053630z_900757617_rc2e1oa5dwny_rtrmadp_3_iran-crisis-oman-hormuz.jpg%3Fitok%3DPe5q3_Mx&q=75" alt="霍尔木兹海峡。（图：路透社）"></div><p align="center"><em>霍尔木兹海峡。（图：路透社）</em></p>
-
-据统计，自中东战争爆发以来，霍尔木兹海峡和周边水域的商船，已遭遇至少200起经证实的袭击事件。
-
-《法新社》报道，国际海事组织（IMO）的数据显示，这些袭击事件已造成至少27名海员死亡、五人失踪，另有超过60人受伤。
-
-根据国际海事组织和联合海事信息中心（JMIC）发布的报告指出，在已获证实的袭击事件中，三分之二以油轮为目标。
-
-海事数据供应商Kpler的数据显示，在持续近300天的冲突中，至少六艘船只沉没，其中两艘是在遭到美军袭击后沉没。
-
-专家指出，这些数据可能低估了袭击事件的实际规模。许多船东担心事件影响保险费用、声誉或同伊朗的关系，因此选择不通报遇袭事件。
-
-Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输的石油平均每天达990万桶，相当于战前水平的约58%。
-
-在和平时期，全球约五分之一的海运石油和20%的液化天然气经由霍尔木兹海峡运输。
-
-標籤：伊朗遇袭、Attack on Iran、伊朗、以色列、Strait of Hormuz、霍尔木兹海峡
-
-
----
 ### 年底车市旺季买气不一 电动车回扣将减少带动购车需求
 
 *2026-12-19 17:20｜曾琬瑜*
@@ -484,7 +502,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_selected_respiratory_samples_that_test_positive_for_respiratory_viruses_are_then_prepared_for_whole_genome_sequencing.jpg?w=800&ssl=1&quality=75" alt="部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_selected_respiratory_samples_that_test_positive_for_respiratory_viruses_are_then_prepared_for_whole_genome_sequencing.jpg%3Fitok%3DkulPtlca&q=75" alt="部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）"></div>
 
 部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）
 
@@ -494,13 +512,13 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 记者走访位于直落布兰雅的钟伊诊所，家庭医生透露，这个月平均每天接诊30到50名急性上呼吸道感染病患，比上个月多约三成。 医生每天会从出现高烧、肌肉酸痛等较严重症状的病患中，在征得他们同意后，采集一至五份样本，送往传染病管理局的国家公共卫生实验室检测。 钟荣康医生说：“通过检测，诊所能够了解周边社区有哪些病毒正在流行，以及哪些病毒的感染情况有上升趋势，从而提前做好防范措施，包括确保药物供应充足。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_collecting_sample.jpg?w=800&ssl=1&quality=75" alt="国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_collecting_sample.jpg%3Fitok%3DzrfAydct&q=75" alt="国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）"></div>
 
 国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）
 
 全国急性呼吸道感染监测计划的前身，是冠病疫情暴发前在指定综合诊疗所和全科诊所推行的类流感病例哨点监测计划。计划在2022年5月扩大监测范围，将出现不同呼吸道症状的病患纳入计划。 目前，全岛有超过260家综合诊疗所和全科诊所参与这项计划，过去两年平均每周采集300份样本。 到参与计划的诊所求医、符合条件的急性呼吸道感染病患，可能被随机选中接受聚合酶链式反应检测（PCR）。病患可自行决定是否参与，病患和诊所都无须承担检测费用。 计划涵盖各年龄层，包括新加坡公民、永久居民，以及工作准证和就业准证持有者。检测的主要目的是进行公共卫生监测，而非为个别病患提供诊断或治疗。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_multiplex_molecular_testing.jpg?w=800&ssl=1&quality=75" alt="通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_multiplex_molecular_testing.jpg%3Fitok%3D4VKdOOkd&q=75" alt="通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）"></div>
 
 通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）
 
@@ -568,7 +586,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/957892699_3672718976228739_6901960161059391888_n.jpg?w=800&ssl=1&quality=75" alt="樟宜机场第一、第二和第三搭客大厦的过境区已设有饮料瓶罐回收机。（图：Facebook/Chua Kheng Wee 蔡庆威﻿）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F957892699_3672718976228739_6901960161059391888_n.jpg%3Fitok%3DB0oforrB&q=75" alt="樟宜机场第一、第二和第三搭客大厦的过境区已设有饮料瓶罐回收机。（图：Facebook/Chua Kheng Wee 蔡庆威﻿）"></div>
 
 樟宜机场第一、第二和第三搭客大厦的过境区已设有饮料瓶罐回收机。（图：Facebook/Chua Kheng Wee 蔡庆威﻿）
 
@@ -584,7 +602,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 这名网民幽默地记录下矿泉水瓶在这次旅程中相伴的点滴，赢得不少网友点赞，浏览量已接近9万。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/whatsapp_image_2026-12-19_at_16.14.42.jpeg?w=800&ssl=1&quality=75" alt="网民记录携带空瓶出国的经历。（图：Tiktok/cchloelow）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_16.14.42.jpeg%3Fitok%3DoaI4jvG9&q=75" alt="网民记录携带空瓶出国的经历。（图：Tiktok/cchloelow）"></div>
 
 网民记录携带空瓶出国的经历。（图：Tiktok/cchloelow）
 
@@ -648,7 +666,7 @@ MyRepublic表示，公司非常重视保障客户资料安全的责任，并正�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/whatsapp_image_2026-12-19_at_1.22.49_pm.jpeg?w=800&ssl=1&quality=75" alt="榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现。（图：Facebook/Simon Kwok）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_1.22.49_pm.jpeg%3Fitok%3DynOWfb8a&q=75" alt="榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现。（图：Facebook/Simon Kwok）"></div>
 
 榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现。（图：Facebook/Simon Kwok）
 
@@ -738,83 +756,41 @@ Seedly也已向个人资料保护委员会通报这起网安事故，并促请�
 
 
 ---
-### 我国首架F35B战机正式亮相 明年展开飞行员训练
+### BTS马国演唱会后有人染流感冠病 马国卫生部：未必在现场感染
 
-*2026-12-19 10:36｜8world*
+*2026-12-19 17:12｜8world*
 
-摘要：我国空军首架F35B型战斗机在美国正式亮相，标志着我国F35战斗机计划迎来重要里程碑。
+摘要：BTS本月12日和13日在吉隆坡办两场演唱会后，有观众确诊流感或冠病。
 
-F35B型战斗机配备先进的隐形技术和传感器系统，将同F15SG和F35A型战斗机组成我国空军未来的战斗机机队。
+马国卫生部说，病例不能直接归因于演唱会，患者可能在演唱会前后的其他时间感染。
 
-我国空军明年将在美国艾宾空军国民警卫队基地展开F35战斗机机组人员的训练，首批飞行员将由美国空军的F35战斗机教官指导。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-我国空军首架F35B型战斗机正式亮相。这标志着我国F35战斗机计划迎来重要里程碑，也是组建未来战斗机机队的重要一步。
-
-国防部今天（19日）发文告表示，首架F35B型战斗机的亮相仪式，在美国得克萨斯州沃思堡（Fort Worth）的洛克希德·马丁公司生产设施举行，由我国空军部队总长范瑞祥少将主持。
-
-F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环境中执行任务，协助提高飞行员的态势感知能力。
-
-国防部说，F35B型战斗机将同F15SG和F35A型战斗机组成我国空军未来的战斗机机队，以应对我国不断变化的国防需求。这些战斗机的作战能力相辅相成，确保我国空军保持先进水平和战备状态，保卫我国领空。
-
-我国空军将从明年起，在美国艾宾空军国民警卫队基地（Ebbing Air National Guard Base）展开F35战斗机机组人员的训练。首批飞行员将由具备资格的美国空军F35战斗机教官指导。
-
-我国空军也将有机会同其他使用F35战斗机的国家进行交流和联合训练，促进专业交流和相互学习。
-
-国防部表示，我国F35战斗机计划稳步推进，体现了新加坡和美国长期且互惠互利的防务伙伴关系。
-
-標籤：国防部、新加坡空军部队、战斗机、F-35B、F-35B型战斗机、F-35
-
-
----
-### 19岁马国女子疑被骗赴台后失联 陌生人向家属索讨近2.5万元
-
-*2026-12-19 21:36｜8world*
-
-摘要：马来西亚19岁华裔女子黄鑫汇6日称赴吉隆坡受训后离家，疑转赴台湾工作，并自15日起失联。
-
-父亲称，有陌生人指她拿走8万令吉并要求家属赔偿；女儿曾称赴台工作后怀疑涉及诈骗，离开时未带护照。
-
-家属已报警并要求查出境记录，警方要求21日跟进；父亲不排除赴台湾报警寻人。
+卫生部指流感和冠病未达警戒水平；有症状者应留家、避开人群，高风险群体应尽早求医。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_213611.png?w=800&ssl=1&quality=75" alt="马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。（图：社交媒体）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_171353.png%3Fitok%3DYceZ4U9A&q=75" alt="韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）"></div>
 
-马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。（图：社交媒体）
+韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）
 
-马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。有人联系家属，声称被她拿走8万令吉（约2万4888新元），要求家属赔偿。父亲担心女儿可能遭诈骗集团控制，已向警方报案求助。
+韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会，有民众在观赏演出后确诊流感或冠病。马国卫生部指出，这些病例不能直接归因于演唱会，患者也有可能是在演唱会之前或之后感染病毒。
 
-综合马国媒体《星洲日报》和《东方日报》报道，失联女子黄鑫汇于本月6日告诉家人要到吉隆坡受训，随后离家，但没有交代受训详情。
+马国媒体《星报》报道，马国卫生部今天（19日）发表文告指出，流感和冠病病毒全年都在传播，在人群密集及人与人近距离接触的环境下更容易传播。
 
-她的父亲黄进华透露，自己于本月8日接获陌生来电，对方声称女儿拿走8万令吉（约2万4888新元）后失联，要求家人设法找到她，以处理相关事宜。
+BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场大型演唱会，共吸引超过18万人到场。
 
-他说：“当时，女儿声称WhatsApp无法使用，因此我们改用Instagram与她联络，而她也否认涉及相关事件。”
+卫生部呼吁民众保持冷静，并指出本月6日至12日的监测数据显示，流感和冠病疫情均未达到警戒水平。
 
-黄进华察觉情况不对劲，告诉女儿要到吉隆坡接她回家，女儿这才透露自己已前往台湾工作。
+其中，流感样病例及严重急性呼吸道感染病例的检测样本中，流感检测呈阳性的比率从24.86%降至18.48%。冠病检测呈阳性的比率虽然从前一周的1.08%略升至1.12%，但仍维持在较低水平。
 
-据女儿所述，她通过网络找到一份在台湾的工作，却在抵达当地隔天察觉情况有异，怀疑工作涉及诈骗活动，于是与朋友一同离开。
+卫生部表示，出席演唱会后没有出现症状的民众，可照常生活，但应留意自身健康状况。
 
-由于离开工作场所时没有带走护照，她声称需要补办证件，并承诺于前天（17日）返回马国。然而，家人自周二（15日）已完全无法联系上她，她也没有如期返马。
+出现发烧、咳嗽、喉咙痛或流鼻涕等症状的人，则应尽量留在家中，避免前往人多的场所及接触高风险群体，同时保持良好的个人卫生习惯，外出时佩戴口罩。
 
-黄进华透露，父女俩平时多通过视讯通话联系，但女儿这次大多只通过文字讯息和电话与家人沟通，即使接通视讯，也在短短数秒后中断。此外，女儿传来的讯息还出现繁体字，与她平时的书写习惯不同。
+年长者、幼童、孕妇及慢性疾病患者等高风险群体若出现症状，应尽早求医。任何人若出现呼吸困难或症状恶化，都应立即就医。
 
-黄进华表示，女儿平时与家人关系良好，外出或转换工作都会告知家人。女儿失联前一周，父女俩还曾一起吃饭和打球，因此这次突然失去联系，令他十分担忧。
-
-家人也曾再次联系声称女儿拿走8万令吉的人，但对方无法出示相关证据，家属也无法确认对方是否别有所图。
-
-黄进华目前已报警，并要求查询女儿的出境记录，希望尽快确认她是否已离开马国，以及是否身在台湾。
-
-警方要求家属下周一（21日）再到警局跟进案件。黄进华也不排除亲自前往台湾报警及寻找女儿。
-
-黄进华希望台湾民众协助留意女儿的下落，并透露女儿身高约162公分，身材微胖，且有一颗虎牙。
-
-標籤：失联、求职骗局、马来西亚、台湾
+標籤：流感病毒、2019 冠状病毒、防弹少年团、BTS、马来西亚
 
 
 ---
@@ -1088,6 +1064,40 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 
 ---
+### 中东战事以来 霍尔木兹海峡周边商船已遭至少200起袭击
+
+*2026-12-19 17:25｜8world*
+
+摘要：中东战争爆发以来，霍尔木兹海峡及周边水域商船遭至少200起经证实袭击。
+
+袭击造成至少27名海员死亡、5人失踪、逾60人受伤；三分之二目标为油轮。
+
+专家认为实际规模或被低估；12月10日至16日，经霍尔木兹海峡运输的石油量降至战前约58%。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F12%2F2026-10-12t053630z_900757617_rc2e1oa5dwny_rtrmadp_3_iran-crisis-oman-hormuz.jpg%3Fitok%3DPe5q3_Mx&q=75" alt="霍尔木兹海峡。（图：路透社）"></div><p align="center"><em>霍尔木兹海峡。（图：路透社）</em></p>
+
+据统计，自中东战争爆发以来，霍尔木兹海峡和周边水域的商船，已遭遇至少200起经证实的袭击事件。
+
+《法新社》报道，国际海事组织（IMO）的数据显示，这些袭击事件已造成至少27名海员死亡、五人失踪，另有超过60人受伤。
+
+根据国际海事组织和联合海事信息中心（JMIC）发布的报告指出，在已获证实的袭击事件中，三分之二以油轮为目标。
+
+海事数据供应商Kpler的数据显示，在持续近300天的冲突中，至少六艘船只沉没，其中两艘是在遭到美军袭击后沉没。
+
+专家指出，这些数据可能低估了袭击事件的实际规模。许多船东担心事件影响保险费用、声誉或同伊朗的关系，因此选择不通报遇袭事件。
+
+Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输的石油平均每天达990万桶，相当于战前水平的约58%。
+
+在和平时期，全球约五分之一的海运石油和20%的液化天然气经由霍尔木兹海峡运输。
+
+標籤：伊朗遇袭、Attack on Iran、伊朗、以色列、Strait of Hormuz、霍尔木兹海峡
+
+
+---
 ### 美国麻疹疫情创35年来最严重 今年逾9000人染病22人死亡
 
 *2026-12-19 16:55｜8world*
@@ -1102,7 +1112,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/s--gMx5ZG5M--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/10/24/w_3.jpg?w=800&ssl=1&quality=75" alt="美国麻疹检测中心。（图：路透社）"></div><p align="center"><em>美国麻疹检测中心。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gMx5ZG5M--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F24%2Fw_3.jpg%3Fitok%3DdK5wg2LQ&q=75" alt="美国麻疹检测中心。（图：路透社）"></div><p align="center"><em>美国麻疹检测中心。（图：路透社）</em></p>
 
 美国正面对35年来最严重的麻疹疫情，当地今年通报的麻疹病例超过9000起，麻疹相关死亡人数达22人。
 
@@ -1138,7 +1148,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_at_3.31.37_pm.png?w=800&ssl=1&quality=75" alt="智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_3.31.37_pm.png%3Fitok%3DVqSDkkhG&q=75" alt="智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）"></div>
 
 智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）
 

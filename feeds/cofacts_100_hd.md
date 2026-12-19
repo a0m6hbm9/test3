@@ -1,3 +1,77 @@
+### https://youtu.be/kGeP-DzD4gM?si=u9wqXpcdhSBHxKWL
+
+*2026-12-19 14:01｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/kGeP-DzD4gM?si=u9wqXpcdhSBHxKWL
+
+
+---
+### @All 封鎖再加入領咖啡！
+
+*2026-12-19 13:55｜Cofacts 真的假的（社群查核資料）*
+
+@All 封鎖再加入領咖啡！
+
+🎄❤️愛．Sharing聖誕好禮分享❤️🎄
+
+🔗https://i-sharing-holiday-2026-part4.prod.linebot-tech.com/line-auth?from=line-pm1217
+
+先封鎖官方Line，再點第2個連結，第2個連結會叫你解除封鎖，解除以後秒領到拿鐵
+
+
+---
+### iSharing
+
+*2026-12-19 13:53｜Cofacts 真的假的（社群查核資料）*
+
+iSharing
+
+愛·Sharing
+
+2026
+
+贊助・最近瀏覽過.
+
+愛·Sharing 限時限量15萬杯咖· 查看更多
+
+愛·Sharing
+
+2026
+
+加入 愛·Sharing
+
+LINE官方帳號
+
+**CITY CAFE
+
+中杯熱拿鐵
+
+PRAGUE
+
+前往加入 ▶
+
+愛·Sharing 2026
+
+瞭解詳情
+
+
+---
+### https://youtu.be/tUtg3YmcXaU?si=-ChjbRVZI4o01hfN
+
+*2026-12-19 13:48｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/tUtg3YmcXaU?si=-ChjbRVZI4o01hfN
+
+
+---
+### https://www.storm.mg/lifestyle/11192104
+
+*2026-12-19 13:44｜Cofacts 真的假的（社群查核資料）*
+
+https://www.storm.mg/lifestyle/11192104
+
+
+---
 ### 確保您的帳號不受限，請立即確認近期活動。
 
 *2026-12-19 13:25｜Cofacts 真的假的（社群查核資料）*
@@ -1263,91 +1337,3 @@ https://vt.tiktok.com/ZSGCwWNpJ/
 *2026-12-18 13:03｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/WSMtFNLq30o?si=GibCmC83TGpajdJb
-
-
----
-### 我為你準備了一份聖誕驚喜 🎄
-
-*2026-12-18 12:46｜Cofacts 真的假的（社群查核資料）*
-
-我為你準備了一份聖誕驚喜 🎄
-
-點一下星星吧 👇
-
-
----
-### ⚠️ 請家中長輩特別注意！
-
-*2026-12-18 12:29｜Cofacts 真的假的（社群查核資料）*
-
-⚠️ 請家中長輩特別注意！
-
-現在看 YouTube、Facebook 或瀏覽網頁時，可能會突然
-
-跳出以下訊息：
-
-❌ 您的手機已中毒
-
-❌ 手機記憶體已滿
-
-❌ 請立即清理手機
-
-❌ 請下載 PDF 閱讀器
-
-❌ 請立即更新程式
-
-❌ 免費領取獎品
-
-這些都有可能
-
-是假警告或誘騙下載的廣告！
-
-一旦亂按、安裝不明程式，
-
-可能造成
-
-個人資料外洩、
-
-銀行帳號遭盜用，
-
-甚至財產損失。
-
-請牢記：
-
-🔴 不亂按
-
-🔴 不亂下載
-
-🔴 不亂安裝
-
-🔴 不輸入密碼及驗證碼
-
-遇到看不懂的畫面，先關掉，不確定是否安全的app 不要隨便下載。
-
-看到誘人的產品廣告先不要心急購買，到蝦皮或MOMO等知名購物網站購買，萬一後悔被騙要退貨，透過知名購物網站退貨才不會受騙。
-
-現代人人手一機，商業活動裡充斥著誘買詐騙的勾當，千萬要小心。
-
-
----
-### https://www.facebook.com/share/v/1By2Myiu24/
-
-*2026-12-18 12:24｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1By2Myiu24/
-
-
----
-### https://www.facebook.com/share/v/1FgfotHueS/?mibextid=wwXIfr
-
-*2026-12-18 12:22｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1FgfotHueS/?mibextid=wwXIfr
-
-
----
-### https://vivatok.com/x22a/%E9%99%B3%E7%B4%A0%E9%9B%B2
-
-*2026-12-18 12:06｜Cofacts 真的假的（社群查核資料）*
-
-https://vivatok.com/x22a/%E9%99%B3%E7%B4%A0%E9%9B%B2
