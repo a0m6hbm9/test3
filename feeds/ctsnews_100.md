@@ -20,7 +20,7 @@
 
 國內的分裂一時難以彌合，以色列新政府希望與納坦雅胡和極右派切割，還要改善國外的觀感，但以色列軍隊仍持續空襲加薩，造成平民嚴重傷亡，恐怕難以讓國際社會信服。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112740.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112740.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611113099649.jpg&q=1"></div>
 
@@ -102,7 +102,7 @@ FRANCE24記者說：「它們起初用於偵察但也可用於攻擊，只要把
 
 哥倫比亞武裝組織，還利用社群媒體，尤其是年輕人愛用的TikTok，製作影片以吸引年輕人加入。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612123111220.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612123111220.jpg&q=75"></div>
 
 標籤：哥倫比亞、攻擊、無人機、打開世界之門
 
@@ -268,7 +268,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113813.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113812.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113812.jpg&q=75"></div>
 
 標籤：美國、名單、封殺、輝達
 
@@ -320,7 +320,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 聘僱前靠口碑人氣，聘僱後靠盯監視器，雖然到府保母讓家長少了接送的奔波，也擔心衍生其他風波。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113812.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113812.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113810.jpg&q=1"></div>
 
@@ -556,7 +556,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb2%2F7b%2F26%2F7c%2Fb27b267ca969b8e956c38421635766dc.webp&q=1" alt="《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb2%2F7b%2F26%2F7c%2Fb27b267ca969b8e956c38421635766dc.webp&q=75" alt="《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司"></div>
 
 陳亞蘭今受訪透露，母親今年已 88 歲，卻仍以為自己 82 或 85 歲，有時才隔幾分鐘，就又問她：「妳什麼時候回來的？」但只要提起歌仔戲，媽媽就特別開心，當年演過的唱詞至今仍能朗朗上口。王彩樺也感動分享，阿月阿姨會拿出以前的照片，介紹自己演過哪些角色，「她的活力跟動力都是來自歌仔戲，看得出來亞蘭姐的熱情是傳承自媽媽。」陳亞蘭表示，母親因視力不佳、擔心跌倒，生活已無法自理，目前由家人及外籍看護共同照顧，幸好有哥哥、嫂嫂與孫子陪伴。她也分享家中運用長照系統的到府看診、體能訓練及喘息服務等照顧資源，讓長輩獲得協助，也讓照顧者有機會休息，直言：「真的很幸運。」
 
@@ -592,7 +592,7 @@ YTN記者說：「華爾街日報發現，喬治城大學安全與新興技術�
 
 不過農業局也提醒民眾不要自行捕捉，如果發現綠鬣蜥，可以撥打1999專線通報，會有專業團隊前往現場。其實過去綠鬣蜥大多出現在農田一帶，如今連高雄市區都能看到牠們的身影，甚至出現在人來人往的人行道旁，出沒範圍越來越廣，也讓外來種入侵的防治問題，再度受到關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612103110661.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612103110661.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611123100197.jpg&q=75"></div>
 
@@ -912,9 +912,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113619.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113836.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113603.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113832.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 

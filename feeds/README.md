@@ -151,7 +151,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬香港電台（RTHK）所有及公眾
 - 轉載條件 Reuse terms：香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-20 00:22 UTC
+- 最新文章時間 Latest article：2026-12-20 01:24 UTC
 - 訂閱 Subscribe：[XML 50篇](rthkch_50.xml)｜[MD 50篇](rthkch_50.md)｜[XML 50篇高清 HD](rthkch_50_hd.xml)｜[MD 50篇高清 HD](rthkch_50_hd.md)｜[XML 100篇](rthkch_100.xml)｜[MD 100篇](rthkch_100.md)｜[XML 100篇高清 HD](rthkch_100_hd.xml)｜[MD 100篇高清 HD](rthkch_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico" width="20" height="20"> RTHK English News (Hong Kong public broadcaster)
@@ -295,7 +295,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬德國之聲（Deutsche Welle）及公眾
 - 轉載條件 Reuse terms：DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 16:49 UTC
+- 最新文章時間 Latest article：2026-12-19 16:54 UTC
 - 訂閱 Subscribe：[XML 50篇](dwenglish_50.xml)｜[MD 50篇](dwenglish_50.md)｜[XML 50篇高清 HD](dwenglish_50_hd.xml)｜[MD 50篇高清 HD](dwenglish_50_hd.md)｜[XML 100篇](dwenglish_100.xml)｜[MD 100篇](dwenglish_100.md)｜[XML 100篇高清 HD](dwenglish_100_hd.xml)｜[MD 100篇高清 HD](dwenglish_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.bbc.com.ico" width="20" height="20"> BBC News English（英國廣播公司英文）
@@ -304,7 +304,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件 Reuse terms：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 16:46 UTC
+- 最新文章時間 Latest article：2026-12-19 17:22 UTC
 - 訂閱 Subscribe：[XML 50篇](bbcenglish_50.xml)｜[MD 50篇](bbcenglish_50.md)｜[XML 50篇高清 HD](bbcenglish_50_hd.xml)｜[MD 50篇高清 HD](bbcenglish_50_hd.md)｜[XML 100篇](bbcenglish_100.xml)｜[MD 100篇](bbcenglish_100.md)｜[XML 100篇高清 HD](bbcenglish_100_hd.xml)｜[MD 100篇高清 HD](bbcenglish_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico" width="20" height="20"> ABC News English（澳洲廣播公司英文）
@@ -502,7 +502,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬世界銀行集團（World Bank Group）所有；一般允許註明出處嘅非商業轉載
 - 轉載條件 Reuse terms：世界銀行內容受版權保護，須註明出處 世界銀行並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：世界銀行由成員國政府出資（跨國政府組織）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-11 17:23 UTC
+- 最新文章時間 Latest article：2026-11-05 14:30 UTC
 - 訂閱 Subscribe：[XML 50篇](shihang_50.xml)｜[MD 50篇](shihang_50.md)｜[XML 50篇高清 HD](shihang_50_hd.xml)｜[MD 50篇高清 HD](shihang_50_hd.md)｜[XML 100篇](shihang_100.xml)｜[MD 100篇](shihang_100.md)｜[XML 100篇高清 HD](shihang_100_hd.xml)｜[MD 100篇高清 HD](shihang_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.rri.ro.ico" width="20" height="20"> 羅馬尼亞國際廣播電台中文 RRI（Radio România Internațional）
@@ -691,7 +691,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬法國國際廣播電台（RFI）及公眾
 - 轉載條件 Reuse terms：RFI 華語屬法國國有公共廣播集團 France Médias Monde；須註明出處 法廣 RFI 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：RFI 由法國政府公帑（國有公共廣播集團）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-19 16:04 UTC
+- 最新文章時間 Latest article：2026-12-19 17:33 UTC
 - 訂閱 Subscribe：[XML 50篇](rfichinese_50.xml)｜[MD 50篇](rfichinese_50.md)｜[XML 50篇高清 HD](rfichinese_50_hd.xml)｜[MD 50篇高清 HD](rfichinese_50_hd.md)｜[XML 100篇](rfichinese_100.xml)｜[MD 100篇](rfichinese_100.md)｜[XML 100篇高清 HD](rfichinese_100_hd.xml)｜[MD 100篇高清 HD](rfichinese_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/ici.radio-canada.ca.ico" width="20" height="20"> 加拿大國際廣播電臺 RCI 中文（CBC/Radio-Canada）

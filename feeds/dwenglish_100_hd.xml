@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-19T16:49:00+00:00</updated>
+  <updated>2026-12-19T16:54:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf</id>
+    <title>Doctors, police urge ban on New Year's Eve fireworks in Germany</title>
+    <updated>2026-12-19T16:54:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A Swiss referendum in favor of banning firecrackers is driving calls for a ban on private fireworks displays in Germany. But some Germans, along with the pyrotechnics industry association, remain firmly opposed.
+</p>]]></content>
+    <link href="https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A Swiss referendum in favor of banning firecrackers is driving calls for a ban on private fireworks displays in Germany. But some Germans, along with the pyrotechnics industry association, remain firmly opposed.</summary>
+    <category term="Germany"/>
+    <published>2026-12-19T16:54:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf</id>
     <title>Sudan war still world's largest humanitarian crisis</title>
@@ -88,13 +99,13 @@
     <published>2026-12-19T12:34:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf</id>
-    <title>France braces for fresh cost-of-living protests before Christmas</title>
+    <id>https://www.dw.com/en/france-faces-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf</id>
+    <title>France faces fresh cost-of-living protests before Christmas</title>
     <updated>2026-12-19T12:16:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Businesses from Paris to Marseille have boarded up windows ahead of fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October.
+    <content type="html"><![CDATA[<p>Businesses from Paris to Marseille have boarded up windows amid fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October.
 </p>]]></content>
-    <link href="https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Businesses from Paris to Marseille have boarded up windows ahead of fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October.</summary>
+    <link href="https://www.dw.com/en/france-faces-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Businesses from Paris to Marseille have boarded up windows amid fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October.</summary>
     <category term="News"/>
     <published>2026-12-19T12:16:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>The Supreme Court said that random traffic stops in Quebec impose "significant harms" on Black people. The challenge was filed by Joseph-Christopher Luamba, who was stopped nearly a dozen times within 18 months.</summary>
     <category term="News"/>
     <published>2026-12-18T20:39:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf</id>
-    <title>What will happen to Epstein files after Congress overrides Trump veto?</title>
-    <updated>2026-12-18T19:17:00+00:00</updated>
-    <content type="html"><![CDATA[<p>In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?
-</p>]]></content>
-    <link href="https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf"/>
-    <summary>In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?</summary>
-    <category term="World"/>
-    <published>2026-12-18T19:17:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf</id>

@@ -1,6 +1,6 @@
 ### Romania accuses Russia of attacking three cargo ships in Nato country's waters
 
-*2026-12-19 16:20*
+*2026-12-19 17:22*
 
 Concern has been growing across Europe over Russian moves against countries backing Ukraine.
 
@@ -14,14 +14,6 @@ The university says it has investigated Labour peer Lord Chris Smith over "inapp
 
 
 ---
-### Glasgow carnival ride accident 'was like watching a car crash'
-
-*2026-12-19 16:21*
-
-A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.
-
-
----
 ### Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
 
 *2026-12-19 10:21*
@@ -30,11 +22,11 @@ The explorer's stepson tells the BBC that he expected any reunion to be "emotion
 
 
 ---
-### Dune distributor apologises for costume designer's comments after China premiere cancelled
+### Glasgow carnival ride accident 'was like watching a car crash'
 
-*2026-12-19 12:37*
+*2026-12-19 17:16*
 
-Cinemas in several Chinese cities have also pulled advance screenings.
+Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.
 
 
 ---
@@ -94,19 +86,19 @@ Ukrainian officials have not released the name of the man they want to charge in
 
 
 ---
-### Letter bomb seized in NI was intended for police station
+### Dune distributor apologises for costume designer's comments after China premiere cancelled
 
-*2026-12-19 14:57*
+*2026-12-19 12:37*
 
-Police believe the device was intended to be delivered to the police station in Strabane and is "highly likely to be linked" to a series of previous recent incidents.
+Cinemas in several Chinese cities have also pulled advance screenings.
 
 
 ---
-### Nandy's business class flights to World Cup cost £25,000, BBC learns
+### Three dead in Londonderry house fire
 
-*2026-12-19 11:30*
+*2026-12-19 16:46*
 
-The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
+Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
 
 
 ---
@@ -118,6 +110,14 @@ Kerry Ellis says attempts were made to gain entry to her room while she was slee
 
 
 ---
+### Nandy's business class flights to World Cup cost £25,000, BBC learns
+
+*2026-12-19 11:30*
+
+The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
+
+
+---
 ### Sydney to host William's environmental Earthshot Prize in 2027
 
 *2026-12-19 13:01*
@@ -126,11 +126,11 @@ The Prince of Wales says the region "is on the frontline of so many of the chall
 
 
 ---
-### Three dead in Londonderry house fire
+### Letter bomb seized in NI was intended for police station
 
-*2026-12-19 16:46*
+*2026-12-19 14:57*
 
-Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
+Police believe the device was intended to be delivered to the police station in Strabane and is "highly likely to be linked" to a series of previous recent incidents.
 
 
 ---
@@ -198,8 +198,8 @@ Joe Root’s emotional century pushes his England team closer to a significant w
 
 
 ---
-### Funeral home worker Sevada aiming to shock Littler
+### Greaves last woman standing as Chisnall beats Ashton
 
-*2026-12-19 13:30*
+*2026-12-19 16:55*
 
-American funeral home worker Adam Sevada says "anyone can be beaten on the day" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.
+Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.

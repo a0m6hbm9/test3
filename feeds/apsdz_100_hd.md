@@ -2,6 +2,8 @@
 
 *2026-12-19*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F98835caf6b221ce468189a90e205ef04.webp&q=75"></div>
+
 共和国总统赞赏阿尔及利亚在各工业领域及技术创新方面取得的水平
 
 2026年十二月19日 周六 14:38
@@ -50,23 +52,23 @@
 
 
 ---
-### 非洲专家赞赏共和国总统致力于加强萨赫勒地区的稳定与发展
+### 阿尔及利亚：弘扬中庸与适度价值观、打击恐怖主义与极端主义的灯塔
 
-*2026-12-18*
+*2026-12-19*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3e1b751c13eb1e809730ae34a6061557.webp&q=75"></div>
+阿尔及利亚：弘扬中庸与适度价值观、打击恐怖主义与极端主义的灯塔
 
-非洲专家赞赏共和国总统致力于加强萨赫勒地区的稳定与发展
+2026年十二月19日 周六 18:22
 
-2026年十二月18日 周五 16:12
-
-阿尔及尔——周四，非洲多位专家对阿尔及利亚共和国总统阿卜杜勒马吉德·特本高度重视加强萨赫勒地区的稳定与发展，以及他对邻国安全提供的切实支持表示赞赏。
+阿尔及尔——萨赫勒伊玛目、宣教士与学者联盟（LOPIS）主席阿布卡尔·瓦拉尔·马杜（Abkar Oualar Madou）高度赞赏阿尔及利亚在弘扬中庸与适度价值观以及打击恐怖主义和极端主义方面的先锋经验，并肯定其在共和国总统阿卜杜勒马吉德·特本远见卓识政策的引领下，为维护非洲大陆稳定与发展所发挥的作用。
 
 
 ---
 ### 共和国总统获表彰以感谢其在推动阿拉伯语发展方面作出的努力
 
 *2026-12-19*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F1d83d77b797385818b9e05e3d5753332.webp&q=75"></div>
 
 共和国总统获表彰以感谢其在推动阿拉伯语发展方面作出的努力
 
@@ -80,6 +82,8 @@
 
 *2026-12-19*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F35f2f722ce532857b98bc0074afe679a.webp&q=75"></div>
+
 总理主持第二届“共和国总统阿拉伯语与文学奖”颁奖仪式
 
 2026年十二月19日 周六 15:36
@@ -92,6 +96,8 @@
 
 *2026-12-19*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0ac83326226e3a23039de1b1592d9dfb.webp&q=75"></div>
+
 2026年十二月19日 周六 17:18
 
 阿尔及尔——外交部发布公报称，国务部长兼外交、海外侨民和非洲事务部长艾哈迈德·阿塔夫（Ahmed Attaf）周六会见了正在阿尔及利亚进行工作访问的美国负责近东事务的助理国务卿唐纳德·布洛姆（Donald Blome）。
@@ -101,6 +107,8 @@
 ### 阿拉伯语最高委员会主席高度赞赏共和国总统对阿拉伯语的关怀
 
 *2026-12-19*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ffac9a5497d63f0563f34ee407a32c36e.webp&q=75"></div>
 
 阿拉伯语最高委员会主席高度赞赏共和国总统对阿拉伯语的关怀
 
@@ -113,6 +121,8 @@
 ### 加强海关协调以打击陆路走私与商业欺诈
 
 *2026-12-19*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6cf223e273f41e1e435006ee8d2b4939.webp&q=75"></div>
 
 2026年十二月19日 周六 15:03
 

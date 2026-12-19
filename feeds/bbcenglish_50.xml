@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T16:46:33+00:00</updated>
+  <updated>2026-12-19T17:22:40+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Romania accuses Russia of attacking three cargo ships in Nato country's waters</title>
-    <updated>2026-12-19T16:20:25+00:00</updated>
+    <updated>2026-12-19T17:22:40+00:00</updated>
     <content type="html"><![CDATA[<p>Concern has been growing across Europe over Russian moves against countries backing Ukraine.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Concern has been growing across Europe over Russian moves against countries backing Ukraine.</summary>
-    <published>2026-12-19T16:20:25+00:00</published>
+    <published>2026-12-19T17:22:40+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss]]></id>
@@ -31,16 +31,6 @@
     <published>2026-12-19T14:49:15+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Glasgow carnival ride accident 'was like watching a car crash'</title>
-    <updated>2026-12-19T16:21:38+00:00</updated>
-    <content type="html"><![CDATA[<p>A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.</summary>
-    <published>2026-12-19T16:21:38+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling</title>
     <updated>2026-12-19T10:21:20+00:00</updated>
@@ -51,14 +41,14 @@
     <published>2026-12-19T10:21:20+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Dune distributor apologises for costume designer's comments after China premiere cancelled</title>
-    <updated>2026-12-19T12:37:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Cinemas in several Chinese cities have also pulled advance screenings.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Glasgow carnival ride accident 'was like watching a car crash'</title>
+    <updated>2026-12-19T17:16:57+00:00</updated>
+    <content type="html"><![CDATA[<p>Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Cinemas in several Chinese cities have also pulled advance screenings.</summary>
-    <published>2026-12-19T12:37:58+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.</summary>
+    <published>2026-12-19T17:16:57+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss]]></id>
@@ -131,24 +121,24 @@
     <published>2026-12-19T15:59:59+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Letter bomb seized in NI was intended for police station</title>
-    <updated>2026-12-19T14:57:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Police believe the device was intended to be delivered to the police station in Strabane and is "highly likely to be linked" to a series of previous recent incidents.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Dune distributor apologises for costume designer's comments after China premiere cancelled</title>
+    <updated>2026-12-19T12:37:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Cinemas in several Chinese cities have also pulled advance screenings.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Police believe the device was intended to be delivered to the police station in Strabane and is "highly likely to be linked" to a series of previous recent incidents.</summary>
-    <published>2026-12-19T14:57:30+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Cinemas in several Chinese cities have also pulled advance screenings.</summary>
+    <published>2026-12-19T12:37:58+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Nandy's business class flights to World Cup cost £25,000, BBC learns</title>
-    <updated>2026-12-19T11:30:36+00:00</updated>
-    <content type="html"><![CDATA[<p>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Three dead in Londonderry house fire</title>
+    <updated>2026-12-19T16:46:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.</summary>
-    <published>2026-12-19T11:30:36+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.</summary>
+    <published>2026-12-19T16:46:33+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&at_campaign=rss]]></id>
@@ -161,6 +151,16 @@
     <published>2026-12-19T13:45:40+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Nandy's business class flights to World Cup cost £25,000, BBC learns</title>
+    <updated>2026-12-19T11:30:36+00:00</updated>
+    <content type="html"><![CDATA[<p>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.</summary>
+    <published>2026-12-19T11:30:36+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss]]></id>
     <title>Sydney to host William's environmental Earthshot Prize in 2027</title>
     <updated>2026-12-19T13:01:23+00:00</updated>
@@ -171,14 +171,14 @@
     <published>2026-12-19T13:01:23+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Three dead in Londonderry house fire</title>
-    <updated>2026-12-19T16:46:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Letter bomb seized in NI was intended for police station</title>
+    <updated>2026-12-19T14:57:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Police believe the device was intended to be delivered to the police station in Strabane and is "highly likely to be linked" to a series of previous recent incidents.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.</summary>
-    <published>2026-12-19T16:46:33+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Police believe the device was intended to be delivered to the police station in Strabane and is "highly likely to be linked" to a series of previous recent incidents.</summary>
+    <published>2026-12-19T14:57:30+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqy0er9xd207o?at_medium=RSS&at_campaign=rss]]></id>
@@ -261,13 +261,13 @@
     <published>2026-12-19T15:53:14+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Funeral home worker Sevada aiming to shock Littler</title>
-    <updated>2026-12-19T13:30:33+00:00</updated>
-    <content type="html"><![CDATA[<p>American funeral home worker Adam Sevada says "anyone can be beaten on the day" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.
+    <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Greaves last woman standing as Chisnall beats Ashton</title>
+    <updated>2026-12-19T16:55:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>American funeral home worker Adam Sevada says "anyone can be beaten on the day" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.</summary>
-    <published>2026-12-19T13:30:33+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.</summary>
+    <published>2026-12-19T16:55:25+00:00</published>
   </entry>
 </feed>

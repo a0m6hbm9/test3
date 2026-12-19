@@ -1,3 +1,13 @@
+### Doctors, police urge ban on New Year's Eve fireworks in Germany
+
+*2026-12-19 16:54*
+
+A Swiss referendum in favor of banning firecrackers is driving calls for a ban on private fireworks displays in Germany. But some Germans, along with the pyrotechnics industry association, remain firmly opposed.
+
+標籤：Germany
+
+
+---
 ### Sudan war still world's largest humanitarian crisis
 
 *2026-12-19 16:49*
@@ -68,11 +78,11 @@ The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacem
 
 
 ---
-### France braces for fresh cost-of-living protests before Christmas
+### France faces fresh cost-of-living protests before Christmas
 
 *2026-12-19 12:16*
 
-Businesses from Paris to Marseille have boarded up windows ahead of fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October.
+Businesses from Paris to Marseille have boarded up windows amid fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October.
 
 標籤：News
 
@@ -185,16 +195,6 @@ Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive B
 The Supreme Court said that random traffic stops in Quebec impose "significant harms" on Black people. The challenge was filed by Joseph-Christopher Luamba, who was stopped nearly a dozen times within 18 months.
 
 標籤：News
-
-
----
-### What will happen to Epstein files after Congress overrides Trump veto?
-
-*2026-12-18 19:17*
-
-In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?
-
-標籤：World
 
 
 ---
