@@ -1,3 +1,43 @@
+### Lab-grown duck could appear on menus but consumer appetite is uncertain
+
+*2026-12-19 18:00｜Mary Tran*
+
+Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.
+
+標籤：Science and Technology、Food and Beverage Processing Industry、Animals、Livestock Farming
+
+
+---
+### The developer built apartments, but the people have made a village
+
+*2026-12-19 18:00｜Margaret Burin, Teresa Tan, Ashley Kyd, and Cristen Tilley*
+
+While social isolation is on the rise, neighbours in this apartment complex have created a village.
+
+標籤：Mental Wellbeing、Community Organisations
+
+
+---
+### How to prepare for a crisis when cyber attacks clear supermarket shelves
+
+*2026-12-19 18:00｜Jeremy Story Carter*
+
+As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.
+
+標籤：Cyber Security、Disaster Preparedness、Supermarkets、Cyber Crime、Fires、Climate Change
+
+
+---
+### Australia spent over $500m on Naoero detention programs in 12 months
+
+*2026-12-19 18:00｜Ewa Staszewska*
+
+New documents shed light on the costs associated with Australia's opaque offshore detention program with Naoero.
+
+標籤：Federal Government、Government and Politics、Federal Parliament
+
+
+---
 ### Ukrainian authorities charge man over car bombing that killed four people
 
 *2026-12-19 15:31*
@@ -203,43 +243,3 @@ Onshore fuel requirements for importers and refiners will return to normal in Fe
 Emergency services were called to the collision at Deep Lead on Saturday morning.
 
 標籤：Road Accidents and Incidents
-
-
----
-### Six friends bought a whole apartment block to hack the housing market
-
-*2026-12-19 02:00｜Annabelle Kablean*
-
-Six friends disenchanted with the housing market bought a whole apartment block to hack the system. Five years on, here's how it all panned out.
-
-標籤：Community and Society、Home、Rental Housing
-
-
----
-### Building the railway that linked WA to the nation
-
-*2026-12-19 01:33｜Emma Wynne*
-
-An archival exhibition tells the story of how a landmark infrastructure project built with the aid of camels brought Australia together after federation.
-
-標籤：History、Regional Communities、Trains
-
-
----
-### Labor MPs urge rivals not to play politics with antisemitism royal commission
-
-*2026-12-19 01:09｜Jake Evans*
-
-Labor MPs urge their political rivals not to play politics with the findings of the Royal Commission on Antisemitism and Social Cohesion after it endorsed several policies previously opposed by the Coalition and state governments.
-
-標籤：Royal Commissions、Federal Government、Government and Politics、Federal Parliament、Terrorism、Security Intelligence、Gun Control、Social Media
-
-
----
-### Saving Gabby 'the most rewarding thing' for new owner
-
-*2026-12-19 01:02｜Briana Fiore*
-
-Gabby was severely emaciated but has found a new home via the RSPCA, with the charity predicting a rise in animals being surrendered due to cost-of-living pressures.
-
-標籤：Animal Cruelty、Dogs、Pets

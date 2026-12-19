@@ -30,14 +30,6 @@ Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening
 
 
 ---
-### Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years
-
-*2026-12-19 13:17*
-
-The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
-
-
----
 ### Your ultimate guide to 2026's best albums and songs - plus the stories behind them
 
 *2026-12-19*
@@ -75,6 +67,14 @@ From alternating between families to going separate ways - couples tell us how t
 *2026-12-18 23:01*
 
 Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
+
+
+---
+### Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years
+
+*2026-12-19 13:17*
+
+The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
 
 
 ---
@@ -123,14 +123,6 @@ The Freedom of Information disclosure follows a row over similar flights by Scot
 *2026-12-19 13:01*
 
 The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
-
-
----
-### Letter bomb seized in NI was intended for police station
-
-*2026-12-19 14:57*
-
-Police believe the device was intended to be delivered to the police station in Strabane and is "highly likely to be linked" to a series of previous recent incidents.
 
 
 ---
@@ -203,3 +195,11 @@ Joe Root’s emotional century pushes his England team closer to a significant w
 *2026-12-19 16:55*
 
 Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.
+
+
+---
+### Jaissle's improving Newcastle are Premier League's best away team
+
+*2026-12-19 17:35*
+
+Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.

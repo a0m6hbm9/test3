@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T17:22:40+00:00</updated>
+  <updated>2026-12-19T17:35:14+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -49,16 +49,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.</summary>
     <published>2026-12-19T17:16:57+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years</title>
-    <updated>2026-12-19T13:17:05+00:00</updated>
-    <content type="html"><![CDATA[<p>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.</summary>
-    <published>2026-12-19T13:17:05+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss]]></id>
@@ -109,6 +99,16 @@
     <link href="https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.</summary>
     <published>2026-12-18T23:01:59+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years</title>
+    <updated>2026-12-19T13:17:05+00:00</updated>
+    <content type="html"><![CDATA[<p>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.</summary>
+    <published>2026-12-19T13:17:05+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss]]></id>
@@ -169,16 +169,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".</summary>
     <published>2026-12-19T13:01:23+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Letter bomb seized in NI was intended for police station</title>
-    <updated>2026-12-19T14:57:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Police believe the device was intended to be delivered to the police station in Strabane and is "highly likely to be linked" to a series of previous recent incidents.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Police believe the device was intended to be delivered to the police station in Strabane and is "highly likely to be linked" to a series of previous recent incidents.</summary>
-    <published>2026-12-19T14:57:30+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqy0er9xd207o?at_medium=RSS&at_campaign=rss]]></id>
@@ -269,5 +259,15 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.</summary>
     <published>2026-12-19T16:55:25+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Jaissle's improving Newcastle are Premier League's best away team</title>
+    <updated>2026-12-19T17:35:14+00:00</updated>
+    <content type="html"><![CDATA[<p>Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.</summary>
+    <published>2026-12-19T17:35:14+00:00</published>
   </entry>
 </feed>

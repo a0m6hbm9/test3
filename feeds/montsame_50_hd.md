@@ -102,7 +102,7 @@
 
 *2026-12-18 10:39｜Ariuka Ariunbold*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FF0ggdLPZ9Uo%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FL20Cl6Vp1x0%2Fhqdefault.jpg&q=75"></div>
 
 
 ---
@@ -132,7 +132,7 @@
 
 *2026-12-18 08:43｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F94uOk051oJzPXFOwyJzDrgemtel.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F2kHBNJRt5kkfMOknmaRHFimage-8fd4a4ae-fb3e-4c55-8d78-be7248596ec6.jpeg&q=75"></div>
 
 蒙通社乌兰巴托12月18日电， 蒙古国国家创伤与骨科中心领导人和专家代表近日赴中国天津市，到访天津医院和天津彭瑞利医院，并与两家医院签署了国际医疗服务合作备忘录。
 
@@ -198,7 +198,7 @@
 
 蒙通社乌兰巴托12月18日电，12月16日，蒙古国与俄罗斯政府间经贸科技合作委员会第28次会议在莫斯科举行。 期间，蒙俄政府间委员会蒙方主席扎·恩赫巴亚尔与俄方主席阿·科兹洛夫共同签署了蒙俄政府间经...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMOyHSg9Abt3fwOKIcAtzX%E6%81%A9%E8%B5%AB.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F2kHBNJRt5kkfMOknmaRHFimage-8fd4a4ae-fb3e-4c55-8d78-be7248596ec6.jpeg&q=75"></div>
 
 ，12月16日，蒙古国与俄罗斯政府间经贸科技合作委员会第28次会议在莫斯科举行。
 
@@ -232,7 +232,7 @@
 
 *2026-12-17 08:27｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FS2aDoQEJAN5EymxZtwtoanew_36590cde8c6c3b4da7288606e5957d71fb728702.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F2kHBNJRt5kkfMOknmaRHFimage-8fd4a4ae-fb3e-4c55-8d78-be7248596ec6.jpeg&q=75"></div>
 
 蒙通社乌兰巴托12月17日电 ，值此蒙古国电力系统与俄罗斯联邦电力系统并网运行50周年之际，俄罗斯联邦能源部长谢·叶·齐维廖夫率代表团正在访问蒙古国。
 
@@ -276,7 +276,7 @@
 
 蒙通社乌兰巴托12月17日电，据蒙通社驻东方省记者报道，由东方省省长沙·余勒率领的代表团在乌兰巴托出席“大图们倡议”东北亚地方合作委员会第13次会议暨物流分委员会第11次会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F0pGI6TUg5hOQByvykIQdq%D0%98%D0%BD%D1%84%D0%BB%D1%8F%D1%86%2B14%2B%D1%85%D1%83%D0%B2%D1%8C%2B%D0%B1%D0%BE%D0%BB%D0%B6%2B%D1%81%D2%AF%D2%AF%D0%BB%D0%B8%D0%B9%D0%BD%2B%D0%B4%D3%A9%D1%80%D0%B2%D3%A9%D0%BD%2B%D0%B6%D0%B8%D0%BB%D0%B8%D0%B9%D0%BD%2B%D0%B4%D1%8D%D1%8D%D0%B4%2B%D1%82%D2%AF%D0%B2%D1%88%D0%B8%D0%BD%D0%B4%2B%D1%85%D2%AF%D1%80%D1%8D%D0%B2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F3sanEYrynNAVrJJ4FgzL9Untitled.png&q=75"></div>
 
 据蒙通社驻东方省记者报道，由东方省省长沙·余勒率领的代表团在乌兰巴托出席“大图们倡议”东北亚地方合作委员会第13次会议暨物流分委员会第11次会议。
 
@@ -328,7 +328,7 @@
 
 *2026-12-09 07:20｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FqjTtckz4KoOiBwZEPxZKFmedia%2B%281%29.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjCHgPWejDiHb1wms888g939740160_122249868908108374_7469585666467002814_n.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月9日电， 蒙古国首次实现了一年内接待100万名外国游客的目标。12月8日，蒙古国迎来了来自韩国的金苏众（音译），他成为蒙古国2026年度第100万名外国游客。
 

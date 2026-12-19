@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T15:31:49+00:00</updated>
+  <updated>2026-12-19T18:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,73 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304</id>
+    <title>Lab-grown duck could appear on menus but consumer appetite is uncertain</title>
+    <updated>2026-12-19T18:00:00+00:00</updated>
+    <author>
+      <name>Mary Tran</name>
+    </author>
+    <content type="html"><![CDATA[<p>Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304"/>
+    <summary>Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.</summary>
+    <category term="Science and Technology"/>
+    <category term="Food and Beverage Processing Industry"/>
+    <category term="Animals"/>
+    <category term="Livestock Farming"/>
+    <published>2026-12-19T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778</id>
+    <title>The developer built apartments, but the people have made a village</title>
+    <updated>2026-12-19T18:00:00+00:00</updated>
+    <author>
+      <name>Margaret Burin, Teresa Tan, Ashley Kyd, and Cristen Tilley</name>
+    </author>
+    <content type="html"><![CDATA[<p>While social isolation is on the rise, neighbours in this apartment complex have created a village.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778"/>
+    <summary>While social isolation is on the rise, neighbours in this apartment complex have created a village.</summary>
+    <category term="Mental Wellbeing"/>
+    <category term="Community Organisations"/>
+    <published>2026-12-19T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258</id>
+    <title>How to prepare for a crisis when cyber attacks clear supermarket shelves</title>
+    <updated>2026-12-19T18:00:00+00:00</updated>
+    <author>
+      <name>Jeremy Story Carter</name>
+    </author>
+    <content type="html"><![CDATA[<p>As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258"/>
+    <summary>As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.</summary>
+    <category term="Cyber Security"/>
+    <category term="Disaster Preparedness"/>
+    <category term="Supermarkets"/>
+    <category term="Cyber Crime"/>
+    <category term="Fires"/>
+    <category term="Climate Change"/>
+    <published>2026-12-19T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892</id>
+    <title>Australia spent over $500m on Naoero detention programs in 12 months</title>
+    <updated>2026-12-19T18:00:00+00:00</updated>
+    <author>
+      <name>Ewa Staszewska</name>
+    </author>
+    <content type="html"><![CDATA[<p>New documents shed light on the costs associated with Australia's opaque offshore detention program with Naoero.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892"/>
+    <summary>New documents shed light on the costs associated with Australia's opaque offshore detention program with Naoero.</summary>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="Federal Parliament"/>
+    <published>2026-12-19T18:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-20/ukraine-strike-russian-oil-refinery/107520618</id>
     <title>Ukrainian authorities charge man over car bombing that killed four people</title>
@@ -310,74 +377,5 @@
     <summary>Emergency services were called to the collision at Deep Lead on Saturday morning.</summary>
     <category term="Road Accidents and Incidents"/>
     <published>2026-12-19T02:04:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/housing-co-op-friends-apartment-block-co-owners/107489904</id>
-    <title>Six friends bought a whole apartment block to hack the housing market</title>
-    <updated>2026-12-19T02:00:00+00:00</updated>
-    <author>
-      <name>Annabelle Kablean</name>
-    </author>
-    <content type="html"><![CDATA[<p>Six friends disenchanted with the housing market bought a whole apartment block to hack the system. Five years on, here's how it all panned out.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/housing-co-op-friends-apartment-block-co-owners/107489904"/>
-    <summary>Six friends disenchanted with the housing market bought a whole apartment block to hack the system. Five years on, here's how it all panned out.</summary>
-    <category term="Community and Society"/>
-    <category term="Home"/>
-    <category term="Rental Housing"/>
-    <published>2026-12-19T02:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/exhibition-tells-story-of-the-trans-australian-railway/107511606</id>
-    <title>Building the railway that linked WA to the nation</title>
-    <updated>2026-12-19T01:33:51+00:00</updated>
-    <author>
-      <name>Emma Wynne</name>
-    </author>
-    <content type="html"><![CDATA[<p>An archival exhibition tells the story of how a landmark infrastructure project built with the aid of camels brought Australia together after federation.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/exhibition-tells-story-of-the-trans-australian-railway/107511606"/>
-    <summary>An archival exhibition tells the story of how a landmark infrastructure project built with the aid of camels brought Australia together after federation.</summary>
-    <category term="History"/>
-    <category term="Regional Communities"/>
-    <category term="Trains"/>
-    <published>2026-12-19T01:33:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/coalition-states-urged-not-play-politics-antisemitism/107519742</id>
-    <title>Labor MPs urge rivals not to play politics with antisemitism royal commission</title>
-    <updated>2026-12-19T01:09:22+00:00</updated>
-    <author>
-      <name>Jake Evans</name>
-    </author>
-    <content type="html"><![CDATA[<p>Labor MPs urge their political rivals not to play politics with the findings of the Royal Commission on Antisemitism and Social Cohesion after it endorsed several policies previously opposed by the Coalition and state governments.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/coalition-states-urged-not-play-politics-antisemitism/107519742"/>
-    <summary>Labor MPs urge their political rivals not to play politics with the findings of the Royal Commission on Antisemitism and Social Cohesion after it endorsed several policies previously opposed by the Coalition and state governments.</summary>
-    <category term="Royal Commissions"/>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <category term="Terrorism"/>
-    <category term="Security Intelligence"/>
-    <category term="Gun Control"/>
-    <category term="Social Media"/>
-    <published>2026-12-19T01:09:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/neglected-dog-gabby-recovers-after-rspca-finds-loving-family/107502818</id>
-    <title>Saving Gabby 'the most rewarding thing' for new owner</title>
-    <updated>2026-12-19T01:02:05+00:00</updated>
-    <author>
-      <name>Briana Fiore</name>
-    </author>
-    <content type="html"><![CDATA[<p>Gabby was severely emaciated but has found a new home via the RSPCA, with the charity predicting a rise in animals being surrendered due to cost-of-living pressures.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/neglected-dog-gabby-recovers-after-rspca-finds-loving-family/107502818"/>
-    <summary>Gabby was severely emaciated but has found a new home via the RSPCA, with the charity predicting a rise in animals being surrendered due to cost-of-living pressures.</summary>
-    <category term="Animal Cruelty"/>
-    <category term="Dogs"/>
-    <category term="Pets"/>
-    <published>2026-12-19T01:02:05+00:00</published>
   </entry>
 </feed>

@@ -252,34 +252,6 @@ Beliau berkata usaha itu turut memerlukan sokongan kepada pertubuhan komuniti da
 
 
 ---
-### Perparitan Kampung Buntal dipantau, tindakan susulan diteliti
-
-*2026-12-19 03:25｜Mahathir Haroun*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-19T112514.220.jpg&q=75"></div>
-
-KUCHING, 19 Dis: Usaha memastikan sistem perparitan berada dalam keadaan baik dan berfungsi dengan sempurna terus diberi perhatian apabila Timbalan Menteri di Jabatan Premier Sarawak (Penyelaras Projek untuk Agensi Pembangunan Wilayah, DBKU dan Hal Ehwal Islam), Datuk Dr Abdul Rahman Junaidi turun padang meninjau keadaan saliran di beberapa lorong di Kampung Buntal, pada Jumaat.
-
-Tinjauan itu dilakukan bersama Pengarah Jabatan Pengairan dan Saliran (DID) Sarawak dan Timbalan Pengarah Dewan Bandaraya Kuching Utara (DBKU).
-
-Lawatan berkenaan bertujuan melihat sendiri keadaan sistem perparitan di kawasan terbabit, selain mengenal pasti sebarang permasalahan yang memerlukan perhatian dan tindakan lanjut daripada agensi berkaitan.
-
-Pendekatan turun padang itu juga membolehkan pihak bertanggungjawab menilai keadaan sebenar infrastruktur saliran, khususnya dari segi keupayaan sistem perparitan menampung aliran air ketika hujan lebat.
-
-Menurut Dr Abdul Rahman, pemantauan secara langsung di lapangan penting bagi memastikan setiap isu yang dibangkitkan penduduk dapat diteliti dengan lebih menyeluruh sebelum tindakan penambahbaikan dirancang.
-
-“Perkara berkaitan sistem perparitan perlu diberi perhatian kerana ia mempunyai kaitan secara langsung dengan keselesaan dan keselamatan penduduk, khususnya ketika berdepan keadaan cuaca tidak menentu,” katanya.
-
-Beliau yang juga Ahli Dewan Undangan Negeri (ADUN) Pantai Damai berkata, kerjasama erat antara DID dan DBKU penting bagi memastikan penyelarasan tindakan dapat dilaksanakan dengan lebih berkesan, sekali gus mengelakkan masalah saliran di kawasan berkenaan daripada berlarutan.
-
-Katanya, hasil tinjauan di lapangan akan membantu agensi berkaitan mengenal pasti keperluan penyelenggaraan atau penambahbaikan yang bersesuaian mengikut keadaan dan keutamaan kawasan.
-
-Dalam pada itu, penglibatan agensi teknikal dalam lawatan berkenaan mencerminkan pendekatan bersepadu kerajaan dalam menangani isu infrastruktur setempat melalui pemantauan dan penilaian secara langsung.
-
-Usaha berkenaan diharap dapat memastikan sistem perparitan di Kampung Buntal terus berada pada tahap baik, sekali gus memberikan persekitaran yang lebih selesa dan selamat kepada masyarakat setempat.-TVS
-
-
----
 ### 砂舜祖公办冬至祭祖 冀青年传承中华传统
 
 *2026-12-19 09:46｜Siaw Yan*

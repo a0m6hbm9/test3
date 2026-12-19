@@ -1,3 +1,11 @@
+### https://youtube.com/shorts/gcCzwzXfHcI?si=1JPk3LWaHpBzuU0b
+
+*2026-12-19 17:39｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/gcCzwzXfHcI?si=1JPk3LWaHpBzuU0b
+
+
+---
 ### https://share.google/H3ss463rbvBsSBtBS
 
 *2026-12-19 15:10｜Cofacts 真的假的（社群查核資料）*
@@ -807,11 +815,3 @@ ID：@593pqjfi
 我為你準備了一份聖誕驚喜 🎄
 
 點一下星星吧 👇
-
-
----
-### https://youtube.com/shorts/tMOurmOY_C8?si=t1GPY5DyYgaxtO5b
-
-*2026-12-19 04:59｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/tMOurmOY_C8?si=t1GPY5DyYgaxtO5b
