@@ -36,14 +36,6 @@
 
 电话：+33 1 45 68 14 22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设"></div><p align="center"><em>联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75" alt="非遗即时尚：项目成果展览呈现非遗的当代设计新表达"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
@@ -94,14 +86,6 @@
 
 电话：+33 1 45 68 15 24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设"></div><p align="center"><em>联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75" alt="非遗即时尚：项目成果展览呈现非遗的当代设计新表达"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
@@ -137,14 +121,6 @@
 更多信息： https://www.unesco.org/zh
 
 电话：+33 1 45 68 17 29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设"></div><p align="center"><em>联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75" alt="非遗即时尚：项目成果展览呈现非遗的当代设计新表达"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
@@ -198,14 +174,6 @@
 
 电话：+33 1 45 68 15 24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设"></div><p align="center"><em>联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75" alt="非遗即时尚：项目成果展览呈现非遗的当代设计新表达"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
@@ -245,14 +213,6 @@
 更多信息： www.unesco.org /zh
 
 电话：+33 1 45 68 17 29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设"></div><p align="center"><em>联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75" alt="非遗即时尚：项目成果展览呈现非遗的当代设计新表达"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
@@ -294,14 +254,6 @@
 
 电话：+33 1 45 68 17 29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设"></div><p align="center"><em>联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75" alt="非遗即时尚：项目成果展览呈现非遗的当代设计新表达"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
@@ -337,14 +289,6 @@
 拉苏瓦—博特科西洪灾发生后，尼泊尔记者联合会（FNJ）确定了灾区一线记者和当地媒体的紧迫需求。为此，教科文组织提供了一批安全防护和业务保障物资，包括移动电源、防水包、雨衣、雨靴、安全头盔，并与该联合会合作分发给有需要的记者。这些物资帮助记者加强自身防护，在灾害造成的困难中保持联络，继续向受灾社区传递可靠信息。这一行动的意义超乎物资援助本身，守护着更为重要的东西：让经过核实、关乎公共利益的信息持续抵达受灾社区。
 
 保障记者安全，增强其抗灾韧性，就是帮助他们在社区最需要的时刻，持续提供及时、经核实的信息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设"></div><p align="center"><em>联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75" alt="非遗即时尚：项目成果展览呈现非遗的当代设计新表达"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
@@ -400,14 +344,6 @@
 
 全球各地项目和倡议顺利开展，得益于日本文部科学省（ MEXT ）通过日本信托基金提供的慷慨支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设"></div><p align="center"><em>联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75" alt="非遗即时尚：项目成果展览呈现非遗的当代设计新表达"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
@@ -420,1676 +356,1412 @@
 
 
 ---
-### 从理念到影响：为非洲青年变革高等技术教育
+### 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设
 
-*2026-05-13 12:50*
+*2026-12-17 15:40*
 
-这些各不相同的抱负，在 联合国教科文组织—中国信托基金项目第三期（CFIT III） 的支持下得以实现，这充分表明：在高等技术教育的针对性投入可以在全非洲释放青年潜能。
+2026年12月7日至8日，联合国教科文组织在北京召开残障包容国际专家会议，围绕拟建设的全球残障包容知识枢纽展开深入研讨。来自不同国家和地区的约25位专家齐聚一堂，就如何通过知识共享、多方合作和实用资源，推动更加包容的政策与实践交流意见。
 
-该项目于2021-2025年实施，2026年5月11-12日在巴黎教科文组织总部举行 闭幕活动 ，各利益相关方汇聚一堂，回顾已取得的成就，并规划未来方向。
+会议由联合国教科文组织科学部门与东亚地区办事处共同主办。会议召开之际，正值12月3日国际残障人士日之后，同时也是联合国《残疾人权利公约》通过二十周年。
 
-每年有1100万非洲青年进入劳动力市场，其中超过40%缺乏相关技能——因此，弥合教育与就业之间的差距仍然十分迫切。为应对这一挑战，教科文组织与6个国家（科特迪瓦、埃塞俄比亚、加蓬、塞内加尔、坦桑尼亚联合共和国和乌干达）的12所高等教育机构建立了伙伴关系。
+此次会议旨在推动落实教科文组织首个《残障包容战略（2026—2029年) 》。该战略致力于在教育、科学、文化以及传播与信息等职权领域全面加强残障包容。
 
-迄今为止，CFIT第三期项目已惠及超过2.5万名学生，并培训了1600多名教师。
+联合国教科文组织东亚地区办事处主任夏泽瀚教授在开幕致辞中强调，应充分利用各国和各社区已有的知识与实践经验。
 
-融合数字、绿色和创业技能的新课程现已纳入各合作院校的教学体系，同时还建立了毕业生追踪系统和就业服务。在这6个国家中，这个项目正在推动制度性转变。
+他表示：“在不同国家和社区，已经积累了许多宝贵知识和创新实践。将这些经验连接起来，让更多人能够便捷获取，有助于凝聚各方力量，共同推进残障包容。”
 
-项目内各高校的需求与所在国一样多样，因此相应的战略举措也针对具体的挑战量身定制。这些举措包括：劳动力市场分析、课程改革、实施基于能力的评估、面向工作岗位培训的产学研合作，以及面向青年的创业倡议。
+联合国教科文组织东亚地区办事处曾庆怡介绍了过去十年来教科文组织在中国推动残障包容的实践经验，重点分享了与残障人士组织、高校及其他机构建立伙伴关系，推动知识成果转化为政策影响和专业实践改变的相关工作。
 
-这些努力得到了基于能力的教育 开源工具包 的支持。该工具包是CFIT项目的一部分，它将课程改革与就业能力和就业中心建设相结合。另一个关键资源是 联合国教科文组织 国际职业 技术 教育 与培训中心 全球技能追踪器 。这是一个数据驱动型工具，可实时洞察劳动力市场趋势和技能需求。这些工具使各院校能够更新课程，更好地使培训适应不断变化的经济需求。
+她结合博物馆无障碍建设、包容性媒体报道、数字化学习等项目，以及中国早期残障资源平台建设的经验教训，强调残障人士组织的实质性参与、知识成果的实际应用以及长期可持续运营的重要性。
 
-在院校层面，毕业生追踪工具、就业平台、咨询委员会和就业中心正在铺平通往工作岗位的道路。
+联合国教科文组织科学部琳达·蒂尼奥（Linda Tinio）介绍了教科文组织《残障包容战略（2026—2029年）》及其三大支柱：加强组织内部残障包容能力建设、提升项目工作中的残障包容水平，以及推动残障包容主流化与成果整合。她指出，拟建设的知识枢纽是落实战略第三大支柱的重要举措，将通过整合现有知识、专业经验和资源，为会员国及合作伙伴推进残障包容提供支持。
 
-这些活动极为有益……尤其是在学生融入、性别平等以及改善与企业的关系方面。
+在为期一天半的会议中，与会专家一致认为，未来的知识枢纽不应仅仅是收集和发布信息的资料库，而应成为连接政府、实践工作者、研究人员和社区的协作平台，为各方提供可靠的知识、专业支持和切实可用的工具。
 
-CFIT第三期项目让学生能够从概念走向产业，同时加强院校生态建设。
+来自菲律宾的青年残障权利倡导者Rhay Janssen Guban Ocay强调，知识枢纽应超越传统的信息储存功能。
 
-在乌干达，库马尔瓦开发了一种生物有机肥料，并在参加CFIT第三期支持的微学习培训后将其推向市场。
+他表示：“它应当成为一种连接机制，将知识与人连接起来，将人与机构连接起来，再将机构与资源和行动建议连接起来。”
 
-我们年轻人有想法，但我们的想法都停留在脑袋里。教科文组织-CFIT项目赋予了我们能力……将概念付诸实施并把它推向市场。
+专家们提出，知识枢纽应重点提供以证据为基础的优秀实践案例、政策指导、无障碍学习资源，以及对项目实施中挑战与失败经验的总结。同时，平台还应促进不同国家和领域之间的同行交流与合作。
 
-该项目还通过诸如 联合国教科文组织 国际职业 技术 教育 与培训中心 绿色技能培训和技能竞赛 等倡议，促进可持续性和应用型学习。这些活动使学生和教师能够将循环经济原则融入现实世界的解决方案中。获胜团队开发了诸如农业、废物管理和环境可持续性等方面的创新方法。
+来自私营部门的上海迪士尼度假区公共事务及传讯副总裁王凯（Murray King）分享了度假区的“奇·享”（MagicALL）无障碍项目，介绍如何将无障碍理念融入游客体验和员工就业实践，并通过残障员工参与政策制定，推动更加包容的工作环境。他强调：“企业同样可以在推动无障碍方面发挥重要作用。”
 
-补充举措——包括改进教学过程，以及通过赴中国考察学习来扩大行业伙伴关系——进一步强化了创新生态，并促进了院校之间以及国家之间的合作。
+会议的一项核心共识是，残障人士及其代表性组织不应仅仅是知识枢纽的受益者，更应成为参与平台建设、管理和长期运营的重要合作伙伴。
 
-尽管总体入学率有所改善，但女性在STEM领域的代表性仍然不足。性别平等是所有合作院校的共同优先事项，CFIT第三期项目支持它们为此采取行动。在坦桑尼亚，达累斯萨拉姆大学设立了性别研究中心，将促进性别平等的政策制度化。在埃塞俄比亚，创业培训将女生与业界的女性领导者联系起来。
+中国残障人士自组织奇途无障碍创始人纪寻结合其参与教科文组织在华博物馆无障碍建设项目的经验，强调残障人士组织在知识枢纽建设中的主体作用。
 
-对于像科特迪瓦的阿奈斯这样的学生来说，这些努力正在带来改变。
+她表示：“我们应当让残障人士及其代表性组织处于知识枢纽的核心位置。”她同时呼吁，为残障人士组织参与平台开发和运营创造更多机会。
 
-我提出了一个想法，设计一种医疗监测套件以连接农村地区的患者和医生。CFIT第三期项目让我能够将想法变成原型样机。
+与会专家进一步指出，残障人士的亲身经验与专业知识应充分融入知识资源的筛选、验证和应用全过程。知识枢纽还应从设计之初就考虑无障碍和多语言需求，关注不同残障群体以及数字资源获取受限人群的实际需要。
 
-CFIT项目引发的变革与教科文组织的 《转变高等教育：全球愿景与行动协作》 精神高度一致，该文件呼吁基于公平、相关性和伙伴关系，建立新的教育社会契约。
+爱尔兰芒斯特理工大学联合国教科文组织教席负责人凯瑟琳·卡蒂（Catherine Carty）进一步强调，“从一开始，我们就应当将这一项目视为共同创建的过程”，并确保整个过程以人权为基础。
 
-鉴于非洲青年人口到2030年预计将达到5.4亿，扩大这些努力至关重要。CFIT第三期所建立的体系、伙伴关系和创新为更广泛的改革提供了坚实基础。
+会议第二天的讨论重点聚焦知识枢纽的治理架构、伙伴关系以及长期运营所需的资源保障。
 
-通过诸如 “非洲校园” 等倡议以及与会员国、政府、私营部门和发展伙伴的持续合作，教科文组织致力于维持和扩大这些成果——确保高等教育体系能够为青年提供技能、机会和自主能力，以塑造他们自己的未来。
+专家们探讨了教科文组织、会员国、残障人士组织、高校、专业网络及私营部门共同参与的可能模式，提出了设立多利益攸关方指导委员会、建立知识质量与无障碍保障机制，以及探索可持续资金来源等建议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260517011125im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-05%2FEDPHOTO%2520998996%2520UCA48%2520EXT%2520%2520%252812%2529.jpg.webp&q=75" alt="高校学生数20年间翻番有余，但不平等问题仍在"></div><p align="center"><em>高校学生数20年间翻番有余，但不平等问题仍在</em></p>
+与会者还强调，知识枢纽应充分利用现有知识平台和专业网络，避免重复建设，同时发挥教科文组织跨领域的职权优势与国际合作网络的作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260517011125im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-04%2FDSC01322.jpg.webp&q=75" alt="五千年与二十岁的相遇——联合国教科文组织青年文化遗产大使走进马家窑"></div><p align="center"><em>五千年与二十岁的相遇——联合国教科文组织青年文化遗产大使走进马家窑</em></p>
+在会议总结中，琳达·蒂尼奥提出，未来知识枢纽可重点围绕四个方面展开建设：政策与法律框架；研究、工具与数据；倡导与公众宣传；以及能力建设。她强调，知识枢纽应建立在集体知识与共同参与的基础之上，确保残障人士及其代表性组织持续参与平台建设和长期发展。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260517011125im_/https://www.unesco.org/sites/default/files/styles/thumb_pub_cover_large/article/unesdoc_medias/0000397771.png.webp?w=800&quality=75" alt="Publication"></div><p align="center"><em>Publication</em></p>
+在北京会议成果的基础上，教科文组织计划进一步征求会员国和合作伙伴的意见，并预计于2027年1月开展相关问卷调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260517011125im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fthumb_pub_cover_large%2Farticle%2Funesdoc_medias%2F0000397891.png.webp&q=75"></div>
+与此同时，教科文组织将继续梳理现有知识资源与专业力量，探索知识枢纽的治理和伙伴合作机制，并结合《残障包容战略》的实施进展，向教科文组织执行局报告有关工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260517011125im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-02%2Fshutterstock_2561706441.jpg.webp&q=75" alt="推动理工科教育中的性别平等：激励女孩追求科学"></div><p align="center"><em>推动理工科教育中的性别平等：激励女孩追求科学</em></p>
+此次北京国际专家会议为建设一个无障碍、开放协作、可持续发展的全球残障包容知识枢纽奠定了初步基础。未来，知识枢纽将致力于促进知识共享和实践交流，推动各国和社区将残障包容承诺转化为切实行动，为改善残障人士的生活和促进其平等参与发挥积极作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260517011125im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-02%2Fshutterstock_2477767253.png.webp&q=75" alt="赋能青年参与教育决策"></div><p align="center"><em>赋能青年参与教育决策</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F41_0.jpg.webp%3Fitok%3DMIE-7zdb%26width%3D289%26height%3D192&q=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260517011125im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-11%2FWeChat%2520Cover.jpg.webp&q=75" alt="联合国教科文组织利用东亚活态遗产开展教学项目促进和平与可持续未来"></div><p align="center"><em>联合国教科文组织利用东亚活态遗产开展教学项目促进和平与可持续未来</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260517011125im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-11%2FIMG_6943.jpg.webp&q=75" alt="教科文组织培训肯尼亚教师，激励未来科学家"></div><p align="center"><em>教科文组织培训肯尼亚教师，激励未来科学家</em></p>
-
-
----
-### HIST-UNESCO名录遗产可持续发展奖优秀案例征集通知
-
-*2026-05-04 08:30*
-
-HIST-UNESCO名录遗产可持续发展奖优秀案例征集通知
-
-HIST-UNESCO名录遗产可持续发展奖由联合国教科文组织国际自然与文化遗产空间技术中心（HIST）发起，旨在征集并表彰全球有关机构利用数字技术服务UNESCO名录遗产可持续发展的优秀案例，推动名录遗产的可持续发展，助力全球文明倡议、《世界遗产公约》和联合国2030年可持续议程的落实，持续守护人类的共同遗产。
-
-Promote Inclusion ＆ Mutual Understanding
-
-Respond to Current Global Challenges (AI, Climate Change Biodiversity…)
-
-Region: Asia and the Pacific
-
-UNESCO Office in Beijing
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260515003625im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-04/COU_2_26_GA_INDE_WEB.jpg.webp?w=800&quality=75" alt="印度：利用人工智能提示词辅助育儿"></div><p align="center"><em>印度：利用人工智能提示词辅助育儿</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260515003625im_%2Fhttps%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2FCOU_2_26_GA_CHINE_WEB.jpg.webp&q=75" alt="启迪中国乡村青少年的智能解决方案"></div><p align="center"><em>启迪中国乡村青少年的智能解决方案</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260515003625im_%2Fhttps%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-04%2FCOU_2_26_GA_ARGENTINA_WEB.jpg.webp&q=75" alt="阿根廷教师对人工智能看法不一"></div><p align="center"><em>阿根廷教师对人工智能看法不一</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260515003625im_%2Fhttps%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-04%2FCOU_2_26_GA_UAE_WEB.jpg.webp&q=75" alt="人工智能走进阿联酋校园"></div><p align="center"><em>人工智能走进阿联酋校园</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260515003625im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-04%2FDSC01322.jpg.webp&q=75" alt="五千年与二十岁的相遇——联合国教科文组织青年文化遗产大使走进马家窑"></div>
-
-五千年与二十岁的相遇——联合国教科文组织青年文化遗产大使走进马家窑
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260515003625im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-04%2Fimage001.jpg.webp&q=75" alt="从古老彩陶到全球对话：联合国教科文组织论坛聚焦五千年马家窑文化"></div>
-
-从古老彩陶到全球对话：联合国教科文组织论坛聚焦五千年马家窑文化
-
-2026中关村论坛年会——国际科技组织发展与全球科技治理论坛
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260515003625im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-04%2Fcqphoto0402.JPG&q=75" alt="陈群教授获任教科文组织教育助理总干事"></div><p align="center"><em>陈群教授获任教科文组织教育助理总干事</em></p>
-
-
----
-### 图书馆的延伸
-
-*2026-04-26 22:21*
-
-文字： 卡特琳娜·马尔可洛娃（Katerina Markelova） ，联合国教科文组织
-
-在墨西哥城，巴斯孔塞洛斯图书馆（Vasconcelos Library）宛如一座由光影筑成的艺术品拔地而起。玻璃幕墙、钢架线条、裸露的混凝土——处处流露着通透之美。馆内，悬空走廊在空间中蜿蜒延伸。书架层层叠起，相互交错，循环往复，令人目眩神迷。
-
-此情此景，不禁令人想起博尔赫斯（Borges）。这位阿根廷作家在《巴别图书馆》（ The Library of Babel ）中曾构想过无数完全相同的回廊，其中收藏着所有已然写就或尚待问世的书：那是对“全知”的承诺。曾任阿根廷国家图书馆馆长的博尔赫斯感叹地说：“我一直在暗自设想，天堂应该是图书馆的模样。”在巴斯孔塞洛斯图书馆，这一设想变为现实；每一条走廊都暗示着某处正有一本“人生之书”在静候它的读者。
-
-这种对包罗万象的追求，可以追溯到遥远的古代。建立于公元前3世纪的亚历山大图书馆，是人类历史上首次对“普遍知识”理想的追求。虽一度毁于火灾与战乱，但在联合国教科文组织协调的全球共同努力下，这座图书馆于2002年重获新生。
-
-如今，图书馆更像是坚固的堡垒。它们顽强地抵御着数字化浪潮的冲击，耐心地保存、修复并传承着那平凡却无价之物——书籍。每年4月23日的“世界图书和版权日”，全球都会向它致敬。
-
-在这个屏幕攫取注意力、将时间切割成碎片的时代，图书馆却在邀请我们让时光驻足。从葡萄牙科英布拉大学若昂尼纳图书馆（Joanina Library）的巴洛克式华美，到瑞典马尔默图书馆（Malmö Library）的简洁现代，我们总能与那些全神贯注的学生、沉浸其中的学者、若有所思的读者，以及翻开人生第一篇故事的孩子们不期而遇。
-
-这里或许是我们最后能够“迷失”自我的地方之一，而“迷失”，恰是为了更好地找回自我。意大利作家翁贝托·埃科（Umberto Eco）曾说道：“图书馆的根本使命，是引领读者发现那些他们从未察觉其存在却对自身至关重要的书籍。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260428181035im_%2Fhttps%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp&q=75" alt="以孩童之视角审视流亡现象"></div><p align="center"><em>以孩童之视角审视流亡现象</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260428181035im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/COU_3_25_ZOOM_WEB_01_0.jpg.webp?itok=CdnvJwRp&width=289&height=192" alt="走进艺术家韩枫的内心世界，看四季流转"></div><p align="center"><em>走进艺术家韩枫的内心世界，看四季流转</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260428181035im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/COU_3_25_GA_ALULA_WEB.jpg.webp?itok=tbUmeS7w&width=289&height=192" alt="埃尔奥拉，沙特的沙漠明珠"></div><p align="center"><em>埃尔奥拉，沙特的沙漠明珠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260428181035im_%2Fhttps%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-12%2FCOU_1_25_ZOOM_OPENING_WEBSITE.jpg.webp&q=75" alt="杰西·马洛——意想不到的事即将呈现"></div><p align="center"><em>杰西·马洛——意想不到的事即将呈现</em></p>
-
-
----
-### 人与自然：教科文组织守护生命和遗产
-
-*2026-04-21 17:55*
-
-教科文组织认定地是公认对人类具有卓越价值的区域，涵盖多样环境和治理路径，包括守护突出普遍价值的 世界遗产地 、推动保护和可持续发展平衡的 生物圈保护区 ，以及将地质遗产保护与教育和地方发展相结合的 世界地质公园 。
-
-这些区域在保护自然之美及其文化与科学价值的同时，也促进可持续发展并惠及当地社区。
-
-在《教科文组织认定区域的人类与自然：全球和地方贡献》报告中，教科文组织指出，全球超过2260处认定地是充满生机的活态环境，数百年来，社区与自然在此共同生长、适应并繁荣发展。
-
-区域总面积逾1300万平方公里，超过印度与中国国土面积总和，支撑着约9亿人口的生计。它们保护着非凡的生物多样性，庇护全球超过60%已绘制分布图的动物物种，其森林吸碳量约占全球森林的15%。然而，近90%的区域正面临气候变化、土地利用压力及其他人为影响带来的日益严峻风险。
-
-位于喀麦隆的德贾动物保护区既是世界遗产地，也是生物圈保护区，同时是非洲最大的完整热带森林之一。该地区由一代代土著和当地社区塑造，体现了人与自然之间微妙的平衡。如今，这一平衡正受到非法采伐、农业扩张及气候变化的考验。
-
-德贾也是重生之地。由社区主导的管理措施正在恢复生态系统与信任，而扎根于观察、尊重与适应的当地知识，也正被视作保护工作不可或缺的一部分。在这里，人类并非自然之外的存在，而是其守护者、伙伴和未来。
-
-在全球其他教科文组织认定区域中，类似的故事不断上演。在尼日尔，图阿雷格牧民沿着由水源、季节与生存塑造的古老路线，穿行于阿德尔和泰内雷自然保护区；在日本洞爷湖有珠山地区，阿伊努社区维系着对河流、森林与山岳的尊重与互惠传统；在格陵兰边缘，库亚塔见证了北欧人与因纽特社区数百年的适应历程；在所罗门群岛东伦内尔，土著管理继续引导着特加诺湖周边的生活。
-
-一条共同的主线贯穿这些多元经验：人类文化与自然系统深度交织。保护其中一方，离不开对另一方的守护。
-
-气候变化正在加剧几乎所有教科文组织认定区域所面临的风险。许多生态系统正逼近临界转折点。若缺乏更有力且协调一致的行动，这些环境为生物多样性、气候稳定和人类福祉所提供的益处将可能大幅削弱。
-
-报告表明，地方行动可以产生全球影响。加强社区治理、融入土著知识，并推动保护与可持续发展协同推进，为应对气候变化与生物多样性丧失这两大相互交织的危机提供了切实可行的路径。
-
-在德甲，森林复苏不仅是地方性的成功，更是全球叙事的一部分。这一故事提醒我们：守护这些活态环境，就是在守护我们自身。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260511081844im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-05/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260504114035.jpg.webp?w=800&quality=75" alt="HIST-UNESCO名录遗产可持续发展奖优秀案例征集通知"></div><p align="center"><em>HIST-UNESCO名录遗产可持续发展奖优秀案例征集通知</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260511081844im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/COU_2_26_IDEE_WEB.jpg.webp?w=800&quality=75" alt="我们何时可以判定一个物种已经灭绝？"></div><p align="center"><em>我们何时可以判定一个物种已经灭绝？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260511081844im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-04/COU_2_26_GA_INDE_WEB.jpg.webp?w=800&quality=75" alt="印度：利用人工智能提示词辅助育儿"></div><p align="center"><em>印度：利用人工智能提示词辅助育儿</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260511081844im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/COU_2_26_GA_CHINE_WEB.jpg.webp?w=800&quality=75" alt="启迪中国乡村青少年的智能解决方案"></div><p align="center"><em>启迪中国乡村青少年的智能解决方案</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260511081844im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/08-af9bb9ee-67ac-4f8d-b002-49193d022ba4.jpg.webp?w=800&quality=75" alt="水数据助力性别平等"></div><p align="center"><em>水数据助力性别平等</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260511081844im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/story_womens-day_ai.png.webp?w=800&quality=75" alt="非洲女性驱动创新：从壁垒到突破"></div><p align="center"><em>非洲女性驱动创新：从壁垒到突破</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260511081844im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/MAN04741.JPG?w=800&quality=75" alt="教科文组织项目助当地社区，守护干城章嘉峰生物多样性"></div><p align="center"><em>教科文组织项目助当地社区，守护干城章嘉峰生物多样性</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260511081844im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/shutterstock_1158133369.jpg.webp?w=800&quality=75" alt="教科文组织助力维姆比生物圈保护区，南非河流成社区早期预警系统"></div><p align="center"><em>教科文组织助力维姆比生物圈保护区，南非河流成社区早期预警系统</em></p>
-
-標籤：教科文组织世界地质公园
-
-
----
-### 从古老彩陶到全球对话：联合国教科文组织论坛聚焦五千年马家窑文化
-
-*2026-04-21 05:34*
-
-北京， 2026 年 4 月 18 日 ——2026 年马家窑文化遗产保护国际圆桌对话在甘肃省定西市临洮县隆重举行。来自 9 个国家的 30 余位遗产专家齐聚一堂，共同探讨如何更好的保护东亚最著名的新石器时代文化之一的马家窑文化。本次论坛由联合国教科文组织东亚地区办事处与甘肃省文化和旅游厅共同主办，旨在将马家窑文化推向全球视野，不仅彰显其考古价值，也凸显其在当下创新、可持续发展与文明交流互鉴等议题中的重要意义。
-
-本次会议以 " 丝路彩陶流韵 · 文明互鉴共兴 " 为主题，汇聚了来自考古学、遗产管理、数字科技及创意产业等多元领域的视角。本活动在世行贷款甘肃丝绸之路经济带文化传承与创新项目框架下举办。 该项目由联合国教科文组织、世界银行与甘肃省政府三方合作实施，践行通过国际合作与知识交流加强遗产保护的共同承诺。
-
-马家窑文化发源于五千多年前的黄河上游地区，以精美绝伦的彩陶而闻名。这些陶器上绘有流动的旋纹、几何图案与生动的人物纹饰，代表了中国史前艺术成就的巅峰。然而，超越其审美价值，马家窑彩陶更揭示了早期技术创新以及欧亚大陆远距离文化交流的雏形 —— 而这一切都远远早于丝绸之路正式开辟之前。
-
-甘肃省文化和旅游厅、定西市人民政府、联合国教科文组织以及青年代表分别在开幕式上致辞，强调提升马家窑文化国际知名度、完善保护与可持续利用体系的重要性。代表们指出应更好地将遗产保护与区域发展战略相结合，推动跨境合作，并确保遗产对当代社会既富有意义又易于亲近。
-
-在此共识基础上，本次论坛聚焦马家窑文化的历史意义的同时也探讨了其保护与活化利用的现实路径。论坛设四个主题单元和两场沙发对话。
-
-主题单元一将马家窑文化置于全球新石器时代文明的大背景下，凸显其在欧亚大陆早期跨文化交流中的作用。近期的考古发现与科学分析，正在不断加深人们对马家窑文化技术复杂性与区域影响力的认识。
-
-主题二聚焦考古遗址的治理与可持续管理。通过借鉴从东南亚到欧洲的国际经验，与会专家探讨了如何平衡研究、保护、旅游与社区参与之间的关系。讨论中重点指出了世界遗产申报与管理、跨区域协调、以及有效开展遗址展示等方面面临的挑战。相关案例研究进一步表明，通过灵活应变的治理框架，遗产保护朝着整合性文化景观与社区参与模式转型。
-
-主题三围绕公众参与展开，展示了将当代受众与考古遗产相连接的创新方式。案例研究涵盖埃及与韩国的博物馆及遗产教育项目、土耳其的可持续游客设施建设，以及中国的数字遗产探索实践。通过沉浸式复原与互动平台等新技术，即便是脆弱或不可见的考古遗存，也能以易于理解且富有意义的方式呈现给公众。
-
-展望未来，最后一个主题单元探讨了史前遗产如何启迪创意产业与未来发展。专家们指出，数字媒体、设计以及跨学科教育有助于将遗产转化为充满活力的创新资源。论坛期间还举行了 " 临洮文化旅游传播大使 " 聘任仪式，进一步彰显了公共传播在推动考古走近大众过程中的重要性。
-
-两场沙发对话为论坛增添了互动与活力。第一场对话中，专家们围绕新石器时代文明的内涵、如何在保护与旅游之间取得平衡等议题展开讨论，指出马家窑文化具有广泛的文化联系，而数字技术在活化隐没遗产方面正发挥着日益重要的作用。第二场对话则聚焦于如何让考古更贴近公众，强调创意、叙事与社区参与在确保遗产对当今世界保持相关性方面的关键作用。
-
-本次论坛在新落成的马家窑研究与展览中心举行，该中心由世界银行贷款项目资助建设，将于 2026 年 5 月向公众开放。 活动期间，会场内同步举办了定西市非物质文化遗产与文创产品展览，让与会者得以亲身感受该地区丰厚历史所滋养出的非物质文化传统。
-
-4 月 19 日，与会代表实地考察了马家窑史前文化遗址公园与甘肃马家窑彩陶文化博物馆，将论坛的理论探讨与现场保护实践紧密结合起来。
-
-2026 马家窑文化遗产保护国际圆桌对话汇聚全球智慧与本地经验，彰显了史前遗产在当今世界的恒久价值。这也再次印证了联合国教科文组织致力于保护作为人类共同遗产的文化遗产的坚定承诺 —— 我们期待文化继续跨越文化与代际，启迪对话、激发创造、促进合作。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260421154127im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-04/East%20Rennell%2C%20Solomon%20Islands%20-%2029_DSC5202-%20%C2%A9%20UNESCO%20Joan%20de%20la%20Malla.jpg.webp?w=800&quality=75" alt="新报告：教科文组织认定区域是生物多样性的生命线"></div><p align="center"><em>新报告：教科文组织认定区域是生物多样性的生命线</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260421154127im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-04/cqphoto0402.JPG?w=800&quality=75" alt="陈群教授获任教科文组织教育助理总干事"></div><p align="center"><em>陈群教授获任教科文组织教育助理总干事</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260421154127im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-04/1_0.jpg.webp?w=800&quality=75" alt="联合国教科文组织与国际创意与可持续发展中心共同推动人工智能与文化领域的全球对话—第五届“创意2030”国际论坛"></div><p align="center"><em>联合国教科文组织与国际创意与可持续发展中心共同推动人工智能与文化领域的全球对话—第五届“创意2030”国际论坛</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260421154127im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-04/Group%20Photo.JPG?w=800&quality=75" alt="联合国中国残障主题组举办2026年世界提高孤独症意识日庆祝活动 “对话与迷你特奥融合运动会”推动包容理念落地实践"></div><p align="center"><em>联合国中国残障主题组举办2026年世界提高孤独症意识日庆祝活动 “对话与迷你特奥融合运动会”推动包容理念落地实践</em></p>
-
-
----
-### 2026中关村论坛年会——国际科技组织发展与全球科技治理论坛
-
-*2026-04-15 11:41*
-
-2026 年 3 月 28 日，北京市朝阳区人民政府、北京市海淀区人民政府、联合国教科文组织驻华代表处、北京市科学技术委员会、中关村科技园区管理委员会、北京市科学技术协会联合主办 “2026 中关村论坛年会 —— 国际科技组织发展与全球科技治理论坛 ” 。论坛以 “ 共商、共建、共享 ” 为主题，聚焦全球科技治理体系创新、国际科技组织变革与中国角色、科技与规则协同三大重点方向，设置主旨演讲、成果发布、签约启动、学术研讨等环节，着力搭建国际科技组织领域高水平交流对话平台，为进一步集聚国际科技资源、促进北京国际交往中心和科技创新中心建设注入强劲动力。
-
-联合国教科文组织东亚地区办事处主任兼代表夏泽翰在致辞中表示，当前技术变革飞速发展，全球性挑战凸显，国际科技组织是全球治理的重要基石，承担着联通知识、推动合作的重要使命。本次论坛围绕科技治理体系创新、国际科技组织改革等议题展开探讨，有助于推动开放科学与知识共享、推进科技创新与可持续发展目标相融。联合国教科文组织长期秉持 “ 科学是全球公共产品 ” 的理念，愿与各方携手深化全球科技合作与治理，打造更加开放包容、可持续的全球科技生态体系。
-
-北京市朝阳区人民政府区长聂杰英在致辞中表示，目前，朝阳区国际科技组织总量达 30 余家，累计举办百余场高水平国际交流活动，国际科技组织还通过 “ 雨燕行动 ” 助力上百家企业出海拓展市场，走出了一条集聚发展、双向赋能的 “ 朝阳路径 ” 。朝阳区始终立足资源禀赋，以经济压舱石托举、以全球会客厅聚力、以科技创新场赋能、以营商软环境护航，为国际科技组织落地集聚、长远发展提供全方位服务保障。未来，朝阳区将继续邀请全球科技组织、科创企业、领军人才走进朝阳、深耕朝阳，为北京（京津冀）国际科技创新中心建设注入动能，为完善全球科技治理体系增添中国智慧、贡献新质力量。
-
-论坛上，朝阳区政府党组成员、副区长、朝阳园党工委副书记、管委会主任娄毅翔发布国际科技组织总部集聚区建设情况及服务体系。 2023 年，国内首个国际科技组织总部集聚区在朝阳区挂牌成立，目前，已吸引 15 家国际科技组织入驻发展。围绕国际科技组织在发起设立、日常运行、业务拓展、人才引育和创新生态等方面的实际需求，聚集区初步探索形成了全过程、一站式服务体系。会上，中关村朝阳园管委会、朝阳区科学技术协会与新进的国际科技组织进行入驻签约。
-
-此外，朝阳区启动国际科技组织总部集聚区功能拓展区建设，将通过扩容承载空间、优化配套功能，推动国际科技组织集群化发展。中关村国际科技组织发展研究院（筹）启动建设，旨在通过前瞻性的战略研判、专业化的人才培养、定制化的解决方案开发以及数字化平台的建设，赋能国际科技组织的发起、运营与影响力拓展。
-
-此次论坛的成功举办，不仅为国际科技组织发展与全球科技治理搭建了高水平交流合作平台，也进一步展示了朝阳区在推动国际科技组织集聚发展、深化科技开放合作方面的积极探索和阶段性成效。下一步，朝阳区将结合 “ 科技百园 ” 工作，拓展应用场景和发展空间，提供更加丰富的合作机会，持续吸引全球科技组织、科创企业和领军人才走进朝阳、深耕朝阳，为北京（京津冀）国际科技创新中心建设注入动能，为完善全球科技治理体系增添中国智慧、贡献新质力量。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260415170451im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-04/1_0.jpg.webp?w=800&quality=75" alt="联合国教科文组织与国际创意与可持续发展中心共同推动人工智能与文化领域的全球对话—第五届“创意2030”国际论坛"></div><p align="center"><em>联合国教科文组织与国际创意与可持续发展中心共同推动人工智能与文化领域的全球对话—第五届“创意2030”国际论坛</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260415170451im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2Fimage001.jpg.webp&q=75" alt="2026年世界水日开放日暨River Dialogue主题活动在北京成功举办"></div><p align="center"><em>2026年世界水日开放日暨River Dialogue主题活动在北京成功举办</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260415170451im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2F08-af9bb9ee-67ac-4f8d-b002-49193d022ba4.jpg.webp&q=75" alt="水数据助力性别平等"></div><p align="center"><em>水数据助力性别平等</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260415170451im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-11%2FUNESCO%2520Statement.png.webp&q=75" alt="中东和其他地区敌对行动升级，教科文组织重申对教育、文化、媒体、环境保护问题的严重关切"></div><p align="center"><em>中东和其他地区敌对行动升级，教科文组织重申对教育、文化、媒体、环境保护问题的严重关切</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260415170451im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FWeb%2520banner%25202024_4th%2520edition.png.webp&q=75" alt="提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖"></div><p align="center"><em>提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖</em></p>
-
-
----
-### 参加2026年丝绸之路青年之眼摄影大赛
-
-*2026-04-07 18:15*
-
-联合国教科文组织丝绸之路青年之眼摄影大赛 是在教科文组织丝绸之路项目框架下举办的。 该摄影大赛旨在以摄影作为 一种有力的媒介，推动文化交流、增进互相理解，并 促进丝绸之路沿线地区人民之间的和平。
-
-2026年摄影大赛的主题是 “丝绸之路沿线的活态遗产” 。我们邀请青年摄影师们通过镜头捕捉传统、文化表达和仪式实践如何反映丝路沿线地区人民之间相互关联的历史。
-
-参赛的摄影师可从以下的示例中获得灵感（包括但不限于）：
-
-2026年6月30日星期二, 巴黎时间23:59:59前 (GMT +2)
-
-- 第一名获奖者将获得专业相机 - 第二名获奖者将获得半专业相机 - 第三名获奖者将获得标准型数码相机。
-
-该比赛选出的大约 60 张最佳作品将被收录到专业影集 《青少年镜头下的丝绸之路》 中，并将有机会在世界各地的摄影展览中展出。
-
-几千年来，丝绸之路广阔的贸易路线网络连接了不同的文化，让不同民族的人们可以互相沟通接触。除了货物和珍贵的商品的交换，丝绸之路沿线人口的不断流动和混合带来了思想、烹饪、语言和时尚等元素之间的交流，塑造了当代世界的文化与身份认同。丝绸之路是一个广阔的区域，起源于东亚、南亚和东南亚，穿越中亚、俄罗斯草原、印度次大陆、伊朗和安纳托利亚高原以及阿拉伯半岛，延伸到北非和东北非、从坦桑尼亚到摩洛哥，穿过东欧和南欧，然后到达法国和伊比利亚半岛。
-
-在这个快速变化的世界中，新的挑战和变革正在塑造社会以及其教育和文化机构。该摄影比赛为年轻人提供了一个机会，让他们能够分享创意以及对一个更加包容的世界的愿景，这个新世界中，包容和跨文化对话促进着人们的互相理解与和平共处。秉持这一精神，联合国教科文组织通过其众多倡议，致力于促进知识获取，加强教育普及，支持学习并鼓励全球青年的参与。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260408191135im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/1st_Farbod%20Bavehie_Iran_LR.jpg.webp?w=800&quality=75" alt="第七届联合国教科文组织“丝绸之路青年之眼” 摄影大赛结果揭晓"></div><p align="center"><em>第七届联合国教科文组织“丝绸之路青年之眼” 摄影大赛结果揭晓</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260408191135im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-07/SEAFLOWER%20JPG%20ALTA-028.jpg.webp?w=800&quality=75" alt="教科文组织助力哥伦比亚社区重建生态和生计系统"></div><p align="center"><em>教科文组织助力哥伦比亚社区重建生态和生计系统</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260408191135im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-05/Aung%20Khant%20Kyaw_Myanmar.jpg.webp?w=800&quality=75" alt="参赛截止日期延长——参加2025年丝绸之路青年之眼摄影大赛"></div><p align="center"><em>参赛截止日期延长——参加2025年丝绸之路青年之眼摄影大赛</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260408191135im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-01/SEVENTEEN%27S%20NOMINATION%20CEREMONY%20AT%20UNESCO_PHOTO%20CALL.jpg.webp?w=800&quality=75" alt="教科文组织携手SEVENTEEN资助全球100个青年主导项目"></div><p align="center"><em>教科文组织携手SEVENTEEN资助全球100个青年主导项目</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260408191135im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2024-10/Picture1%202024%E4%B8%80%E5%B8%A6%E4%B8%80%E8%B7%AF%E9%9D%92%E5%B9%B4%E5%88%9B%E6%84%8F%E4%B8%8E%E9%81%97%E4%BA%A7%E8%AE%BA%E5%9D%9B%E9%97%AD%E5%B9%95%E5%BC%8F%20%C2%A9%20%E5%8D%97%E4%BA%AC%E5%B8%82%E6%96%87%E5%AD%A6%E4%B9%8B%E9%83%BD%E4%BF%83%E8%BF%9B%E4%BC%9A.png.webp?w=800&quality=75" alt="2024“一带一路”青年创意与遗产论坛成功举办"></div><p align="center"><em>2024“一带一路”青年创意与遗产论坛成功举办</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260408191135im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2024-09/1st_Armaan%20Ahmad_India_LR.jpg.webp?w=800&quality=75" alt="第六届联合国教科文组织“丝绸之路青年之眼” 摄影大赛结果揭晓"></div><p align="center"><em>第六届联合国教科文组织“丝绸之路青年之眼” 摄影大赛结果揭晓</em></p>
-
-
----
-### 陈群教授获任教科文组织教育助理总干事
-
-*2026-04-04 10:46*
-
-陈教授的职业生涯始于华东师范大学，这是一所拥有2500余名教师和超过4.5万学生的高水平研究型学府，其中包括来自100多个国家的5000多名国际学生。他在很年轻时即获聘为教授，随后出任该校高级领导职务，于2003-2012年任副校长，2012-2018年任校长。任职期间，他领导了国际教育园区的建设，加强了与世界各地高校的合作，园区每年接收600余名国际交换生。
-
-他曾于2012-2017年担任设立在华东师范大学的联合国教科文组织教师教育教席主持人，并自2021年起就任教科文组织教师教育中心理事会主席，致力于促进国际学术合作，并为培养大批国际教师做出贡献。
-
-2017-2023年，陈教授先后任中国上海市副市长、市政协副主席。在这些岗位上，他分管教育、社会与法治等多个关键领域，推动了上海教育体系的发展，并在联合国教科文组织国际STEM教育研究所的成立过程中发挥了重要作用。陈群教授拥有物理学博士学位，在科学研究和跨学科科学领域的贡献获得广泛认可。
-
-陈群教授将加入联合国教科文组织的新一届高级管理团队，协助总干事推动教育体系转型，落实公平包容优质的教育，同时帮助全球学习者掌握最先进的技能，以造福人类、促进世界和平。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260407164956im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-04/1_0.jpg.webp?w=800&quality=75" alt="联合国教科文组织与国际创意与可持续发展中心共同推动人工智能与文化领域的全球对话—第五届“创意2030”国际论坛"></div><p align="center"><em>联合国教科文组织与国际创意与可持续发展中心共同推动人工智能与文化领域的全球对话—第五届“创意2030”国际论坛</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260407164956im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-04/Group%20Photo.JPG?w=800&quality=75" alt="联合国中国残障主题组举办2026年世界提高孤独症意识日庆祝活动 “对话与迷你特奥融合运动会”推动包容理念落地实践"></div><p align="center"><em>联合国中国残障主题组举办2026年世界提高孤独症意识日庆祝活动 “对话与迷你特奥融合运动会”推动包容理念落地实践</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260407164956im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/image001.jpg.webp?w=800&quality=1" alt="2026年世界水日开放日暨River Dialogue主题活动在北京成功举办"></div><p align="center"><em>2026年世界水日开放日暨River Dialogue主题活动在北京成功举办</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260407164956im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/credit%20-%20UNESCO%20GEM%20Report%20-%20Rooftop.jpg.webp?w=800&quality=75" alt="失学儿童数量连续7年攀升，达2.73亿"></div><p align="center"><em>失学儿童数量连续7年攀升，达2.73亿</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260407164956im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-11/UNESCO%20Statement.png.webp?w=800&quality=1" alt="中东和其他地区敌对行动升级，教科文组织重申对教育、文化、媒体、环境保护问题的严重关切"></div><p align="center"><em>中东和其他地区敌对行动升级，教科文组织重申对教育、文化、媒体、环境保护问题的严重关切</em></p>
-
-
----
-### 联合国教科文组织与国际创意与可持续发展中心共同推动人工智能与文化领域的全球对话—第五届“创意2030”国际论坛
-
-*2026-04-06 04:51*
-
-北京， 2026 年 3 月 27 日 —— 联合国教科文组织东亚地区办事处与联合国教科文组织二类中心 —— 国际创意与可持续发展中心（ ICCSD ）联合主办第五届 “ 创意 2030” 国际论坛。本届论坛以 “ 人工智能与文化：赋能可持续发展 ” 为主题，汇聚相关领域的专家、政策制定者、文化从业者及创新实践者等多方代表，围绕人工智能（ AI ）如何促进文化多样性、推动文化遗产保护、赋能创意产业及助力可持续发展展开深入探讨。 “ 创意 2030” 国际论坛是 ICCSD 重要国际交流平台，本次论坛也持续发挥了重要平台作用。
-
-在开幕致辞中，联合国教科文组织东亚地区办事处主任兼代表夏泽翰教授指出，续接 2025 年“世界文化政策与可持续发展会议”（ MONDIACULT 2025 ），本次论坛议题具有重要现实意义。他表示，全球发展进程再次确认文化在发展中的核心地位，同时也凸显出人工智能与数字化转型在文化领域日益突出的重要性。他强调，在把握机遇的同时也必须承担相应责任，推动创新始终坚持以人为本、符合伦理并具包容性，切实保障文化权利、创作者权益、公平报酬以及文化表现形式多样性。他指出： “ 随着人工智能不断重塑社会，我们必须确保其能够增强—而不是削弱—文化表达的多样性与活力。 ” 并强调， “ 这需要各方共同努力，将人类创造力、权利与价值置于技术创新的核心位置。 ”
-
-论坛期间正式启动了 “TechCul Dialogues” 这项新的联合国教科文组织区域倡议，旨在推动东亚和东南亚地区围绕人工智能与文化的对话、合作与政策创新。该倡议聚焦弥合文化与技术领域之间长期存在的结构性鸿沟，强化区域视角，推动形成基于证据、契合本地语境的发展路径。围绕艺术创作、文化权利、创意经济、文化遗产保护及治理框架等重点议题，该倡议面向公共机构、文化界与科技界等多方主体，促进协同合作，共同探索包容且具有文化根基的人工智能发展路径。
-
-论坛还发布了由 ICCSD 主办、依据联合国教科文组织《保护和促进文化表现形式多样性公约》（ 2005 年）遴选出的 2025 数字环境中保护与促进文化表现形式多样性示范案例。此次案例征集共收到来自 13 个国家的 146 份申报，经多轮评审，最终遴选出 40 个案例。
-
-入选案例展示了数字技术在实践中如何不断重塑文化表达与文化表现形式保护手段。经调研分析， 35% 的案例涉及生成式人工智能（ AIGC ）技术， 70% 的案例融合了多种前沿技术工具。同时，案例也反映出跨领域协作的不断深化以及国际合作的持续加强，为创新、创意如何在强化文化生态系统的同时助力实现 2030 年可持续发展议程提供了有力的实践参考。
-
-本届论坛议程实现了从政策愿景向实践应用的有效转化。围绕人工智能驱动文化发展的路径与挑战，论坛通过主旨演讲与专题发言展开深入探讨，并在题为 “ 人工智能 + 文化：对社会可持续发展的影响 ” 的圆桌对话中，就新兴趋势、现实挑战及合作模式进行了富有成效的交流。
-
-论坛研讨方向与 2025 年“世界文化政策与可持续发展会议”（ MONDIACULT 2025 ）所推动的国际议程保持一致，将人工智能与文化确立为重要优先议题之一。同时，论坛研讨还体现了联合国教科文组织在人工智能与文化领域工作的持续深入，包括推动构建在快速技术变革背景下兼顾文化多样性与公平获取的治理框架。
-
-通过汇聚公共部门、文化领域与科技领域的多元主体，本届论坛再次强调，人工智能与文化之间的关系应通过协同合作加以塑造。联合国教科文组织与 ICCSD 将继续携手各方合作伙伴，推动对话，深化合作，促进务实行动，确保技术创新更好服务于包容且可持续的文化未来。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260407140308im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-04%2Fcqphoto0402.JPG&q=75" alt="陈群教授获任教科文组织教育助理总干事"></div><p align="center"><em>陈群教授获任教科文组织教育助理总干事</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260407140308im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-04%2FGroup%2520Photo.JPG&q=75" alt="联合国中国残障主题组举办2026年世界提高孤独症意识日庆祝活动 “对话与迷你特奥融合运动会”推动包容理念落地实践"></div><p align="center"><em>联合国中国残障主题组举办2026年世界提高孤独症意识日庆祝活动 “对话与迷你特奥融合运动会”推动包容理念落地实践</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260407140308im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2Fimage001.jpg.webp&q=75" alt="2026年世界水日开放日暨River Dialogue主题活动在北京成功举办"></div><p align="center"><em>2026年世界水日开放日暨River Dialogue主题活动在北京成功举办</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260407140308im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2F08-af9bb9ee-67ac-4f8d-b002-49193d022ba4.jpg.webp&q=75" alt="水数据助力性别平等"></div><p align="center"><em>水数据助力性别平等</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260407140308im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-11%2FUNESCO%2520Statement.png.webp&q=75" alt="中东和其他地区敌对行动升级，教科文组织重申对教育、文化、媒体、环境保护问题的严重关切"></div><p align="center"><em>中东和其他地区敌对行动升级，教科文组织重申对教育、文化、媒体、环境保护问题的严重关切</em></p>
-
-
----
-### 联合国中国残障主题组举办2026年世界提高孤独症意识日庆祝活动 “对话与迷你特奥融合运动会”推动包容理念落地实践
-
-*2026-04-04 10:43*
-
-北京， 2026 年 4 月 1 日 — 为纪念世界提高孤独症意识日，由联合国教科文组织担任主席的联合国中国残障主题组携手特殊奥林匹克组织（即国际特奥会东亚区）及合作伙伴，在北京联合国大楼举办 “2026 年世界提高孤独症意识日庆祝活动 — 对话与迷你特奥融合运动会 ” 。活动将政策对话与参与式融合体育相结合，汇聚来自联合国系统、政府部门、残障社群、私营部门、学术界及媒体的约 80 名代表，共同推动孤独症融合与社会包容。
-
-2026 年世界提高孤独症意识日的全球主题为 “ 孤独症与人类 – 每一个生命都弥足珍贵 ” ，中国国家主题聚焦 “ 提质全生涯服务供给，聚焦孤独症家庭支持与成年服务 ” 。活动旨在增进公众对孤独症群体的理解与尊重，推动构建高质量、全生命周期支持体系，促进孤独症人士平等、有尊严地参与社会生活。
-
-活动的一大亮点是由北京市朝阳区实验小学新源里分校师生共同参与的 “ 迷你特奥融合运动会 ” 。在融合游戏类体育项目中，包含孤独症在内的智力与发展障碍与非智力与发展障碍参与者组成队伍协作完成挑战。通过互动与实践，参与者不仅加深了对孤独症的认知，也切身体验到接纳、协作与包容的重要意义，进一步促进了相互理解与社会凝聚力的提升。
-
-活动在联合国驻华机构、英国驻华大使馆及特奥运动员代表的致辞中拉开帷幕。发言嘉宾一致强调，推动神经多样性理念、保障孤独症人士的权利与尊严，并促进其充分参与社会，是实现可持续发展的重要基础。同时，各方呼吁采取更加务实的行动，营造更加包容与公平的社会环境。
-
-“ 当我们将神经多样性视为人类共同特质的一部分时，就能够推动构建更加包容、公平和有韧性的社会。这与健康、教育、平等、减少不平等以及制度建设等多个可持续发展目标密切相关。 ” — 艾莎雯女士 ，联合国驻华协调员办公室主任
-
-“ 然而，认知与意识仅仅是一个起点。衡量任何社会是否成熟的真正标准，在于它是否能够以制度性设计而非事后补救的方式，将所有人纳入其中。我们的任务，是建设这样的社区、机构与体系，使孤独症人士不仅被看见与承认，更能够被全面接纳、充分尊重，并被赋予能力与机会，平等参与生活的各个层面。 ”
-
-— 夏泽翰教授， 联合国教科文组织东亚地区办事处主任兼代表；联合国中国残障主题组主席
-
-“ 包容从来不是偶然的结果，而是源于有意识的选择与行动。我呼吁我们每一个人都付诸切实而有意义的努力：打破刻板印象，以同理心倾听，营造包容而非排斥的环境，支持家庭与照护者，并积极推动包容性的教育与就业。 ”
-
-— 马洁茹女士， 英国驻华大使馆临时代办
-
-“ 孤独症不是错误，也不是缺陷，它只是我们感知世界的一种不同方式。我们和所有人一样，有梦想，有力量，有权利去上学、去工作、去交朋友、去爱。我们不需要怜悯，我们需要的是机会；我们不需要被特殊对待，我们需要的是被平等看见。 ”
-
-— 田铮先生， 特奥运动员代表，天津市宁河区特殊教育学校
-
-活动设置两场主题对话，分别为 “ 超越误解：理解孤独症，拥抱神经多样性 ” 和 “ 建设包容性体系：促进孤独症融合的跨部门合作 ” ，共 11 位嘉宾参与讨论。
-
-结合孤独症青年的生活经历、家庭视角及国际专长，与会嘉宾围绕如何超越误解、建立对神经多样性的真正理解展开交流；并重点探讨中国孤独症支持体系面临的关键议题，包括全生涯服务、家庭支持、成年过渡及校企衔接等。对话还分享了借鉴国际经验和企业包容实践推进就业与社会参与的创新路径，并强调政府、国际组织、教育机构与企业开展跨部门协作，对于为孤独症人士及其家庭创造真正包容的社会环境至关重要。
-
-对话结束后，所有与会者参与 “ 迷你特奥融合运动会 ” 环节。通过协作与互动，活动进一步打破隔阂、传递积极情感，生动诠释了 “ 以运动促进融合 ” 的理念。
-
-在闭幕环节中，国际特奥会东亚区及国际劳工组织中国和蒙古局的代表发言，对各方的积极参与与支持表示感谢，并重申持续推动孤独症融合与包容发展的承诺。
-
-“孤独症不是需要解决的‘问题’。它是人类经验非凡多样性的一部分。像所有智力与发展障碍人士一样，孤独症群体带来的创造力、才能、视角和能量，丰富着他们所在的每一个社区。然而，仍有太多人在学习、就医、工作和公共生活中面临障碍。消除这些障碍不是慈善，而是权利、尊严和平等机会的问题。”
-
-— 冯美孙女士， 国际特奥会东亚区区域总裁兼总经理
-
-“就业对于包括神经多样性人群在内的残障人士至关重要，因为工作能赋予人尊严、独立、人生目标以及充分参与社会生活的机会。而要获得有意义的就业，就需要建立相应的体系，支持技能发展、提供职业指导，并落实工作场所的合理便利。”
-
-— 李昌徽先生， 国际劳工组织中国和蒙古局局长
-
-贵阳市慧灵社会工作服务中心与山西枫慧心智障碍关爱中心为本次活动提供特别支持，进一步促进了公众对残障议题的关注与理解。
-
-4 月 2 日，联合国中国残障主题组还将联动国际特奥会东亚区、中国精神残疾人及亲友协会（中国精协）及香港自闭症卓越中心，在中国大陆与香港特别行政区同步开展 “ 点亮蓝灯 ” （ Light It Up Blue ） 全球倡导活动，通过点亮地标性建筑提升公众认知。香港特别行政区亦将举办专题活动，持续传递对孤独症群体的关注与支持，倡导全社会以包容与尊重，共同建设平等、可及、友好的社会环境。
-
-建设包容社会是共同责任。联合国教科文组织将继续携手各方，放大残障群体声音，推动《残疾人权利公约》落实，并通过教育、文化与科技等多领域合作，促进更加包容的社会发展。
-
-世界提高孤独症意识日定于每年 4 月 2 日，由联合国设立，旨在提升公众对孤独症群体的认识、理解与包容。该纪念日为重申孤独症人士的尊严、权利和社会贡献提供了重要契机，并鼓励社会各界通过对话与行动，共同推动建设更加包容的社会。
-
-媒体垂询： 联合国教科文组织东亚地区办事处、联合国中国残障主题组秘书处 联系人：曾庆怡，国家项目官员 邮箱： q.zeng@unesco.org
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260407160843im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-04%2Fcqphoto0402.JPG&q=75" alt="陈群教授获任教科文组织教育助理总干事"></div><p align="center"><em>陈群教授获任教科文组织教育助理总干事</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260407160843im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-04%2F1_0.jpg.webp&q=75" alt="联合国教科文组织与国际创意与可持续发展中心共同推动人工智能与文化领域的全球对话—第五届“创意2030”国际论坛"></div><p align="center"><em>联合国教科文组织与国际创意与可持续发展中心共同推动人工智能与文化领域的全球对话—第五届“创意2030”国际论坛</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260407160843im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2Fimage001.jpg.webp&q=75" alt="2026年世界水日开放日暨River Dialogue主题活动在北京成功举办"></div><p align="center"><em>2026年世界水日开放日暨River Dialogue主题活动在北京成功举办</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260407160843im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2F1_0.jpg.webp&q=75" alt='2026国际妇女节｜"权利、公正、行动：为所有妇女和女童"高级别对话在京举办'></div><p align="center"><em>2026国际妇女节｜"权利、公正、行动：为所有妇女和女童"高级别对话在京举办</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FMembers%2520of%2520LeYi%2520Troupe%2520after%2520a%2520performance%2520at%2520the%2520China%2520Braille%2520Library%252C%2520Beijing.%2520%25C2%25A9%2520Sun%2520Yaoyao_0.png.webp%3Fitok%3DuH70b6kH%26width%3D289%26height%3D192&q=75"></div>
 
 標籤：信息与传播
 
 
 ---
-### 2026年世界水日开放日暨River Dialogue主题活动在北京成功举办
+### 非遗即时尚：项目成果展览呈现非遗的当代设计新表达
 
-*2026-03-27 10:06*
+*2026-12-17 15:39*
 
-3 月 22 日， 2026 年世界水日开放日暨 River Dialogue 主题活动在北京召开。本次活动由联合国教科文组织东亚地区办事处与中国水科院、 River 期刊编辑部牵头主办，国际水利与环境工程学会（ IAHR ）、国际灌溉排水委员会（ ICID ）联合主办，北京师范大学环境学院承办，围绕 “建设国家水网工程——保障水安全的中国方案” 主题，开展中国国家水网工程政策体系、关键技术和实践经验交流。
+2026 年 11 月 28 日，杭州 — 传统工艺如何在当代生活中焕发新的活力？ 11 月 28 日， “ 非遗即时尚 —— 将非遗融入当代时尚两年期能力建设项目成果展 ” 在中国丝绸博物馆正式开幕。展览由联合国教科文组织东亚地区办事处主办、中国丝绸博物馆承办，集中呈现了这一为期两年的项目成果，汇聚了非遗传承人、时尚专业学生、新兴设计师及行业伙伴，共同探索传统工艺与当代时尚相结合的多元路径。
 
-联合国教科文组织东亚地区办事处主任兼代表夏泽翰，中国水科院副院长、 River 期刊执行主编蒋云钟，英国格拉斯哥大学教授、 River 期刊主编阿西特 · 比斯瓦斯，北京师范大学环境学院院长沈珍瑶出席开幕式并致辞。来自国内外科研机构、高等院校、国际组织等 100 余名代表参加会议。
+本次展览集中展出来自中国 9 个省、自治区、直辖市的 19 项非遗代表性项目及 1 项民间技艺的 100 余件创意作品，由 40 余名项目参与者组成的 15 个团队共同创作完成。作品涵盖服装、配饰、珠宝、箱包及其他设计产品，展现了传统工艺、材料与文化元素在当代设计中的多样化应用。
 
-夏泽翰在开幕致辞中表示，实现水安全和 可持续发展目标 6—— 确保人人享有水与环境卫生并实现其可持续管理， 离不开包容性治理、科学合作与创新解决方案。今年世界水日以 “ 水与性别 ” 为主题，凸显了性别平等在水资源获取与决策中的关键作用。他高度评价中国国家水网建设理念，认为其通过统筹规划、完善基础设施建设和优化管理体系，为应对气候变化和水资源需求增长提供了有益经验与重要借鉴。他同时表示，联合国教科文组织将继续依托政府间水文计划（ IHP ）等平台，持续推动国际合作与知识共享，呼吁各方强化科学决策与协同应对气候变化、城市化等全球性挑战，共同推动水成为促进韧性、公平与共同繁荣的重要力量。
+展览涉及南京云锦织造技艺、蜀锦织造技艺、京绣、绒花、东阳竹编、瓯绣、土家族西兰卡普织锦、缂丝、彝族毛纺织及擀制技艺、北海贝雕、甘肃临洮皮雕等多种传统技艺。通过非遗传承人与设计师的合作，参与团队围绕材料实验、纹样开发和设计创新展开探索。一些作品尝试融合不同地区的传统技艺，例如将贝雕与织锦技艺融为一体；另一些作品则通过当代服装廓形与可穿戴设计，对传统纹样和工艺进行重新诠释。
 
-蒋云钟表示， “ 十五五 ” 规划时期，中国将进一步提升水资源优化配置能力和国家水安全保障水平。中国水科院也将围绕安全水网、智慧水网、绿色水网、融合水网的发展理念，开展重大问题的科研攻关，利用 River 期刊等学术平台进一步开展水利科技的国际合作与交流，为保障水安全、促进可持续发展贡献 “ 中国智慧 ” 与 “ 中国方案 ” 。
+本次展览作为“非遗即时尚”项目的阶段性成果总结，参展作品不仅呈现了最终的创作成果，也展现了背后的设计思考与实践过程。在探索如何将传统技艺及其承载的文化知识融入设计的同时，关注非遗传承人在创作中的主体作用、文化来源的标注，以及对相关传统和社区的尊重。
 
-阿西特 · 比斯瓦斯表示，当前全球可持续发展水目标实现进展滞后，水安全问题尚未在全球政治议程中得到应有重视，应推动水治理从工程建设向综合型社会治理转型。他提出，应该在推动水利基础设施建设的同时，进一步控制社会经济用水需求。他赞赏中国的水利基础设施建设成就，并指出各国国情水情差异显著，水治理模式和路径不存在统一范式，应因地制宜，以开放包容的态度加强国际交流与思想碰撞，探索应对水问题的解决方案。
+展览也体现了跨领域、跨机构合作对于推动非遗当代传承的重要意义。通过为非遗传承人与新一代设计人才创造交流、学习和协作的机会，项目致力于支持传统工艺的持续实践与传承，同时探索其在当代创意领域中的更多可能性。
 
-沈珍瑶表示，北京师范大学长期致力于水资源管理、水环境保护与水生态修复等领域研究，形成了应对复杂水问题的跨学科优势，学校科研团队近年来积极承担国内外重大科研任务，深度参与水利工程生态影响评估与政策研究，为国家水网建设等重大战略提供有力支撑。学校将继续发挥科研与人才培养优势，将研究成果应用于服务国家战略需求。
+展望未来，联合国教科文组织东亚地区办事处希望进一步拓展与文化遗产、时尚、教育及创意产业等领域潜在合作伙伴的联系，并继续深化与中国丝绸博物馆的合作。通过持续交流与联合行动，联合国教科文组织期待推动更多负责任且富有创新性的实践，让非遗在当代创意实践中延续生命力。
 
-中国工程院院士、中国水科院正高、 River 期刊主编王浩，国际水利与环境工程学会主席、 River 期刊常务副主编菲利普 · 顾博维尔，国际灌排委员会主席、 River 期刊副主编马可 · 阿西里，北京师范大学教授、 River 期刊副主编易雨君，武汉大学教授李志威，南洋理工大学客座高级研究员、 River 期刊副主编塞西莉亚 · 托塔哈达分别作《国家水网与数字孪生》、《水务领域创新：需求、优先事项与阻碍》、《中国国家水网建设中的粮食安全》、《国家水网与美丽河湖》、《亚洲高山区辫状河流的不同演变路径》和《大规模调水工程：国际实践》等主题报告，介绍国家水网建设在应对水危机、保障国家乃至区域水安全方面的积极作用和有益借鉴。
+展览将持续面向公众开放至 2027 年 2 月 21 日。诚邀公众走进展厅，欣赏创意作品，了解其背后的文化故事与传统技艺，在当代设计的多元表达中感受非物质文化遗产的丰富内涵与独特魅力。
 
-在沙龙讨论环节，来自科研机构、高等院校、国际组织的多位中外代表对中国建设国家水网工程的创新治水政策和实践措施表示赞赏和支持，从国际视角分享了保障水安全的不同经验与实践，并呼吁加快推进河流伦理。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F41_0.jpg.webp%3Fitok%3DMIE-7zdb%26width%3D289%26height%3D192&q=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
 
-夏泽翰教授在沙龙讨论环节强调，青年专业人才是塑造全球水安全与可持续发展未来的关键力量。他指出，青年既是运用数字技术推动创新的引领者，也是连接科学与社会的重要桥梁，更是倡导可持续发展、公平与生态保护的积极践行者。青年群体具备跨学科思维和全球视野，能够为应对复杂水问题提供新的思路，并通过联合国教科文组织政府间水文计划（ IHP ）等平台促进国际合作与知识共享。他同时呼吁各方加大对青年能力建设、导师支持和实践机会的投入，将青年更广泛地纳入决策进程，充分激发其潜力，并指出，赋能青年不仅是守护水资源未来的关键举措，更将推动全球水治理格局的创新与变革。
-
-会后，中外嘉宾还共同参观了北京郭守敬纪念馆，考察了以后海为代表的古代京城水系，感受中国水利科技与水文化的深厚底蕴，探讨中国古代治水智慧对当今国家水网建设的启迪与借鉴。
-
-世界水日开放日活动是由联合国教科文组织与中国水科院共同倡议并主办的学术交流品牌活动，自 2024 年启动以来已连续举办三年。本年度开放日活动与中国水科院 River 期刊旗舰活动 River Dialogue 相结合，进一步汇聚国内外跨学科智慧与经验，为深化水利科技国际合作、保障全球水安全搭建交流平台。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260328002309im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2F08-af9bb9ee-67ac-4f8d-b002-49193d022ba4.jpg.webp&q=75" alt="水数据助力性别平等"></div><p align="center"><em>水数据助力性别平等</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260328002309im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/1_0.jpg.webp?w=800&quality=75" alt='2026国际妇女节｜"权利、公正、行动：为所有妇女和女童"高级别对话在京举办'></div><p align="center"><em>2026国际妇女节｜"权利、公正、行动：为所有妇女和女童"高级别对话在京举办</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260328002309im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/story_womens-day_ai.png.webp?w=800&quality=75" alt="非洲女性驱动创新：从壁垒到突破"></div><p align="center"><em>非洲女性驱动创新：从壁垒到突破</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260328002309im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-02%2Fshutterstock_2561706441.jpg.webp&q=75" alt="推动理工科教育中的性别平等：激励女孩追求科学"></div><p align="center"><em>推动理工科教育中的性别平等：激励女孩追求科学</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260328002309im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2Fpldogeykjdwzbv4.png.webp&q=75" alt="案例征集 | 世界遗产贡献可持续发展目标：2026年主题“知识与技能”"></div><p align="center"><em>案例征集 | 世界遗产贡献可持续发展目标：2026年主题“知识与技能”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260328002309im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FWeb%2520banner%25202024_4th%2520edition.png.webp&q=75" alt="提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖"></div><p align="center"><em>提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260328002309im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2F2025%2520IYF%2520photos_1.png.webp&q=75" alt="2025 IYF | 青年之声：多彩心声，共享热爱"></div><p align="center"><em>2025 IYF | 青年之声：多彩心声，共享热爱</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FMembers%2520of%2520LeYi%2520Troupe%2520after%2520a%2520performance%2520at%2520the%2520China%2520Braille%2520Library%252C%2520Beijing.%2520%25C2%25A9%2520Sun%2520Yaoyao_0.png.webp%3Fitok%3DuH70b6kH%26width%3D289%26height%3D192&q=75"></div>
 
 
 ---
-### 中东和其他地区敌对行动升级，教科文组织重申对教育、文化、媒体、环境保护问题的严重关切
+### 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容
 
-*2026-03-09 13:07*
+*2026-12-10 11:47*
 
-自2月28日敌对行动爆发以来，多处具有重要文化意义的遗址据报受到影响并遭到破坏，其中包括列入教科文组织《世界遗产名录》的古列斯坦宫（伊朗）、特拉维夫白城（以色列）、提尔城（黎巴嫩）。同时，局势的持续升级已在该地区造成巨大的人道主义苦难、大规模流离失所和大量人员伤亡。
+2026 年 12 月 3 日国际残障日之际，联合国教科文组织公布中国和蒙古国残障包容小额资助计划的遴选结果。教科文组织东亚地区办事处共收到 35 份项目提案，最终遴选出十个项目予以支持，其中中国六个、蒙古国四个。
 
-该地区及其周边其他国家的多处遗址也正面临威胁，尤其在亚美尼亚、阿塞拜疆、巴林、塞浦路斯、伊拉克、约旦、科威特、阿曼、巴勒斯坦、卡塔尔、沙特阿拉伯、叙利亚、土耳其、阿拉伯联合酋长国、也门。
+今年国际残障日的主题是 “ 《残疾人权利公约》通过二十周年：巩固成果，开创未来 ” 。值此《公约》通过二十周年之际，本次小额资助计划支持残障人士组织自主确定优先事项、主导本地行动，推动《公约》的原则转化为保障残障人士权利、改善无障碍条件和促进平等参与的具体行动。
 
-该地区部分区域安全局势的恶化，使教育工作者、学生、教育基础设施及媒体和科学设施日益受到其后果的影响。敌对行动的持续，引发对教育体系运转、学习环境安全、信息获取渠道，及用于知识交流和科学合作空间保护状况的严重关切。随着紧张局势和军事活动加剧，重要自然区域和脆弱生态系统也面临更高风险。
+本计划助力落实《联合国教科文组织残障包容战略（ 2026—2029 年）》，以联合国《残疾人权利公约》为指导，支持残障人士组织（ OPDs ）自主设计和主导促进权利、平等及有意义参与的项目。
 
-教科文组织呼吁各方保持最大克制，并采取一切必要措施，保护作为社会根基的教育、文化、媒体、科学、环境。
+在中国，入选项目将促进残障人士平等参与法律程序，支持智力残障成年人参与有关未来照护与支持的政策讨论，并通过研究、社区艺术、戏剧和体育拓展发挥领导力的机会。在蒙古国，入选项目将支持残障青年参与有关自主生活的公共决策，通过体育活动反对歧视，并探索如何让灾害预警更有效地触达视障人士。
 
-教科文组织已向所有相关方通报，并将继续通报入选《世界遗产名录》、《预备名单》、《重点保护文化财产名录》遗产的地理坐标，以便采取一切可行预防措施，避免造成破坏。
+本次小额资助计划助力落实《联合国教科文组织残障包容战略（ 2026—2029 年）》。该战略以联合国《残疾人权利公约》为基础，推动在教育、科学、文化以及传播与信息等领域保障残障人士的权利，促进其有意义的参与。
 
-教科文组织重申所有各方遵守国际法的义务，特别是《关于在武装冲突情况下保护文化财产的海牙公约》（1954年）和《保护世界文化和自然遗产公约》（1972年）。
+在中国，教科文组织持续牵头推动联合国系统的残障包容工作。作为联合国残障主题组主席机构，教科文组织东亚地区办事处于 2024 年至 2026 年与联合国人口基金和国际劳工组织合作，实施联合国中国残障包容发展联合项目。该项目由全球残障基金资助，推动文化参与、数字可及、性与生殖健康及权利、就业等领域的包容发展。作为项目的一部分，教科文组织与中国博物馆协会共同制定了实用指南，帮助博物馆提升空间与服务的无障碍水平。项目还支持开发面向残障人士的无障碍数字学习平台和人工智能学习助手。
 
-根据其职责和联合国安全理事会第1738号（2006年）、第2222号（2015年）、第2601号（2021年）决议，教科文组织进一步重申各方保护学校、学生、教育人员，及记者、媒体专业人员和相关人员的义务。
+在蒙古国，教科文组织与蒙古国媒体理事会合作，改善媒体内容的无障碍水平，推动新闻报道更加平等、准确地呈现残障人士。本次小额资助计划在这些区域工作的基础上，支持残障人士组织主导本地行动、分享实践经验，为未来的项目、公共服务和政策对话提供参考。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260516181709im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-04%2F1_3.jpg.webp&q=75" alt="1/3科研人员无缘量子研究设施，制约量子潜能释放"></div><p align="center"><em>1/3科研人员无缘量子研究设施，制约量子潜能释放</em></p>
+2026 年 12 月 7 日至 8 日，教科文组织将在北京召开国际专家磋商会，为拟设立的 “ 联合国教科文组织全球残障知识库 ” 提供建议。会议将探讨知识库如何帮助残障人士组织、政策制定者和实践工作者分享研究证据与实践经验，推动政策和公共服务的改善。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260516181709im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-05%2F%25E5%25BE%25AE%25E4%25BF%25A1%25E5%259B%25BE%25E7%2589%2587_20260504114035.jpg.webp&q=75" alt="HIST-UNESCO名录遗产可持续发展奖优秀案例征集通知"></div><p align="center"><em>HIST-UNESCO名录遗产可持续发展奖优秀案例征集通知</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F41_0.jpg.webp%3Fitok%3DMIE-7zdb%26width%3D289%26height%3D192&q=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260516181709im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-04%2FSudanese%2520journalists%2520reporting%2520from%2520several%2520regions%2520across%2520Sudan..jpg.webp&q=75" alt="2026年度教科文组织－吉列尔莫·卡诺世界新闻自由奖 授予苏丹记者联合会"></div><p align="center"><em>2026年度教科文组织－吉列尔莫·卡诺世界新闻自由奖 授予苏丹记者联合会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FMembers%2520of%2520LeYi%2520Troupe%2520after%2520a%2520performance%2520at%2520the%2520China%2520Braille%2520Library%252C%2520Beijing.%2520%25C2%25A9%2520Sun%2520Yaoyao_0.png.webp%3Fitok%3DuH70b6kH%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260516181709im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-04%2Fshutterstock_2693358703.jpg.webp&q=75" alt="2026年国际爵士日：芝加哥举办全明星全球音乐会，庆祝15周年"></div><p align="center"><em>2026年国际爵士日：芝加哥举办全明星全球音乐会，庆祝15周年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260516181709im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-04%2Fimage001.jpg.webp&q=75" alt="从古老彩陶到全球对话：联合国教科文组织论坛聚焦五千年马家窑文化"></div><p align="center"><em>从古老彩陶到全球对话：联合国教科文组织论坛聚焦五千年马家窑文化</em></p>
+---
+### 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260516181709im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-04/cqphoto0402.JPG?w=800&quality=75" alt="陈群教授获任教科文组织教育助理总干事"></div><p align="center"><em>陈群教授获任教科文组织教育助理总干事</em></p>
+*2026-12-08 17:12*
+
+人工智能重塑了知识的创造、共享与保存方式。然而，不同群体在参与和影响人工智能发展和政策方面的能力与机会方面存在很大差距。我们今天就人工智能发展作出的政策选择，将决定信息能否真正服务于所有人。因此，在全民信息计划成立 25 周年之际，其构建包容性知识社会的使命也比以往任何时候都更加重要。
+
+本次杭州对话探讨了如何通过国际合作，扩大信息与知识的获取机会、保护人权，并让更多人参与技术发展的决策。此次活动汇聚了政府、国际组织、高校和研究机构的代表，以及全民信息计划社群，包括政府间理事会、主席团、国家委员会、工作组和合作伙伴等成员。
+
+联合国教科文组织传播与信息助理总干事玛丽亚 · 加布里埃尔（ Mariya Gabriel ）女士为活动致辞。她回顾了 25 年前教科文组织设立全民信息计划的初衷。她指出，人工智能正在改变知识的生产与传播方式。在此背景下，全民信息计划应以成立 25 周年为契机，重新审视自身定位，进一步发挥作为智库、政策制定者、数字能力建设者及数字合作推动者的作用。
+
+25年前，联合国教科文组织成员国怀着一个朴素而坚定的信念，设立了全民信息计划：每个人都应有机会获取和分享信息与知识，并从中受益。时至今日，这一信念依然至关重要。
+
+会议期间，全民信息计划与浙江大学传媒与国际文化学院正式启动合作，为其广泛的合作网络增添了新的重要伙伴。
+
+联合国教科文组织数字包容、政策和数字化转型司司长兼全民信息计划秘书长吉列尔梅·卡内拉（ Guilherme Canela ）先生在主旨发言中强调了教科文组织在推动多边、多利益相关方参与包容数据治理和确保互联网和人工智能惠及所有人方面的作用。
+
+在有关开源人工智能的讨论中，卡内拉先生指出，开放的互联网和公共研究为当今的大预言模型发展奠定了基础。知识共享让世界各地的研究人员、创业者和机构都有机会参与创新。他呼吁进一步开放研究和技术资源，尤其要改善残障人士及服务覆盖不足群体获取这些资源的条件，并推动政府、业界、学术界和民间社会共同参与人工智能治理。
+
+关键在于我们能否引导自己创造的智能，使其惠及每一个人。
+
+在 “ 全民信息与人工智能可持续发展圆桌对话 ” 上，全民信息计划工作组成员牵头讨论了如何帮助公众辨别和评估人工智能生成的信息，以及如何在人工智能系统开发初期就纳入无障碍要求和伦理保障。全民信息计划为政策制定者、研究人员和各类社群提供了交流平台，帮助各方分享经验，发现人工智能服务在实际应用中的不足。
+
+哪些数据能够被收集、被访问以及如何共享这些数据，这些问题关系到个人隐私，以及公众赖以生活的公共服务。随着越来越多的机构拓展数字服务、引入人工智能，明确责任分工和完善保障措施对于确保数据服务公共利益、保护公众权利至关重要。
+
+在全民信息计划中国国家委员会和全民信息计划主席团副主席赵伟的支持下，联合国教科文组织发布了 《数据治理工具包：在数字时代驾驭数据》 中文版。该工具包帮助政策制定者和实务工作者将公平、问责和人权原则应用于日常决策。使用这一工具包有助于明确数据全生命周期各环节的责任，审视数据访问和共享规则，并找出需要加强保障的环节。
+
+联合国教科文组织全民信息计划项目官胡献红博士介绍了 全民信息计划专题简报系列 ，以及由全民信息计划支持的 “ 推进数字时代语言多样性 “ 系列出版物 。专题简报系列涵盖量子技术、信息无障碍和图书馆网络等主题，并针对不同利益相关方提出建议，以推进全民信息计划的优先事项。 《数字时代多语种使用全球路线图》 。基于 威尔士语数字服务实践编写的实用工具包 ，则为促进多语种使用、推动语言社群参与相关决策提供了指导。
+
+联合国教科文组织与互联网名称与数字地址分配机构（ ICANN ）共同编写了 《推进所有域名和电子邮件地址实现普遍适用性以打造多语言互联网》 政策简报。该简报中文版在活动期间发布。中文版的推出让更多中文读者能够获取相关政策与实践指导，帮助政策制定者、开发人员和服务提供者理解“普遍适用性“的重要性，并了解如何让数字服务兼容不同语言和文字的域名及电子邮件地址。
+
+随着全民信息计划进入新时代，杭州对话表明，包容的数字未来有赖于实用工具、知识共享与伙伴合作，让每个社群都能在塑造影响自身生活的技术方面拥有发言权。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F41_0.jpg.webp%3Fitok%3DMIE-7zdb%26width%3D289%26height%3D192&q=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FMembers%2520of%2520LeYi%2520Troupe%2520after%2520a%2520performance%2520at%2520the%2520China%2520Braille%2520Library%252C%2520Beijing.%2520%25C2%25A9%2520Sun%2520Yaoyao_0.png.webp%3Fitok%3DuH70b6kH%26width%3D289%26height%3D192&q=75"></div>
 
 標籤：信息与传播
 
 
 ---
-### 2026国际妇女节｜"权利、公正、行动：为所有妇女和女童"高级别对话在京举办
+### 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容
 
-*2026-03-09 11:31*
+*2026-12-02 03:56*
 
-2026年3月6日，国际妇女节纪念活动—— “权利、公正、行动：为所有妇女和女童”高级别对话 在北京联合国大楼成功举办。本次活动由联合国妇女署、联合国教科文组织、国际劳工组织、联合国难民署、联合国人口基金联联合主办，并由联合国驻华系统性别主题小组协调组织。
+2026 年 12 月 3 日国际残障日之际，联合国教科文组织公布中国和蒙古国残障包容小额资助计划的遴选结果。联合国教科文组织东亚地区办事处与联合国教科文组织科学部门合作，共收到 35 份项目提案，最终遴选出十个项目予以支持，其中中国六个、蒙古国四个。
 
-活动汇聚了来自政府部门、司法机构、社会组织、高校、企业及多家联合国机构的百余位代表和嘉宾。与会者围绕 妇女获得司法救济的权利及相关判决执行的有效性 ，以及 妇女平等参与经济活动的权利与机会 两大核心议题展开深入交流。在技术快速发展的背景下，嘉宾们就如何加强制度建设、完善法律框架、健全支持体系进行了富有建设性的讨论，共同推动性别平等与妇女赋权，加速落实《2030年可持续发展议程》。
+今年国际残障日的主题是 “ 《残疾人权利公约》通过二十周年：巩固成果，开创未来 ” 。值此《公约》通过二十周年之际，本次小额资助计划支持残障人士组织自主确定优先事项、主导本地行动，推动《公约》的原则转化为保障残障人士权利、改善无障碍条件和促进平等参与的具体行动。
 
-活动在中华全国妇女联合会副主席、书记处书记冯玲女士和联合国驻华协调员(临时代办）夏泽翰教授的开幕致辞中拉开帷幕。两位致辞嘉宾强调，保障妇女权益、促进社会公平正义是实现可持续发展的关键基础，并呼吁各方采取切实行动，为所有妇女和女童营造更加包容、公平的发展环境。
+本计划助力落实《联合国教科文组织残障包容战略（ 2026—2029 年）》，以联合国《残疾人权利公约》为指导，支持残障人士组织（ OPDs ）自主设计和主导促进权利、平等及有意义参与的项目。
 
-今天，我们以“权利、公正、行动”为主题开展纪念活动，正是深入贯彻落实2025年北京全球妇女峰会丰硕成果、持续深化“北京+30”后续行动的务实举措，充分体现了国际社会为加速全球妇女事业发展凝聚广泛共识、开辟广阔道路的坚定信念与行动力量。
+在中国，入选项目将促进残障人士平等参与法律程序，支持智力残障成年人参与有关未来照护与支持的政策讨论，并通过研究、社区艺术、戏剧和体育拓展发挥领导力的机会。在蒙古国，入选项目将支持残障青年参与有关自主生活的公共决策，通过体育活动反对歧视，并探索如何让灾害预警更有效地触达视障人士。
 
-历史已经证明，进步是可能的。法律改革为全球数亿女性打开了通向经济机会的大门。这些成果并非偶然得来，而是源于法律的持续改革、对既有制度的不断挑战，以及女性声音被真正带入并置于决策核心。
+本次小额资助计划助力落实《联合国教科文组织残障包容战略（ 2026—2029 年）》。该战略以联合国《残疾人权利公约》为基础，推动在教育、科学、文化以及传播与信息等领域保障残障人士的权利，促进其有意义的参与。
 
-最高人民法院民事审判第一庭副庭长吴景丽女士和最高人民检察院公益诉讼检察厅厅长徐向春先生分别发表主旨演讲， 分享了中国司法系统在保障妇女权益方面的最新进展与实践成果。发言强调，建设性别响应型司法机制对于提升司法公正、增强妇女获得公平救济的能力具有关键意义。
+在中国，教科文组织持续牵头推动联合国系统的残障包容工作。作为联合国残障主题组主席机构，教科文组织东亚地区办事处于 2024 年至 2026 年与联合国人口基金和国际劳工组织合作，实施联合国中国残障包容发展联合项目。该项目由全球残障基金资助，推动文化参与、数字可及、性与生殖健康及权利、就业等领域的包容发展。作为项目的一部分，教科文组织与中国博物馆协会共同制定了实用指南，帮助博物馆提升空间与服务的无障碍水平。项目还支持开发面向残障人士的无障碍数字学习平台和人工智能学习助手。
 
-保障妇女儿童权益，是一项需要持之以恒、久久为功的事业。中国法院将继续积极履职尽责，履行司法维护社会公平正义“最后一道防线”的职责使命，深化与联合国妇女署等国际机构的合作，不断探索和创新妇女儿童权益的司法保障机制。
+在蒙古国，教科文组织与蒙古国媒体理事会合作，改善媒体内容的无障碍水平，推动新闻报道更加平等、准确地呈现残障人士。本次小额资助计划在这些区域工作的基础上，支持残障人士组织主导本地行动、分享实践经验，为未来的项目、公共服务和政策对话提供参考。
 
-要强化检察担当，以法治力量积极践行2025年全球妇女峰会重要倡议；聚焦司法实践，以检察公益诉讼助力保障妇女平等享有各项权利；注重协作共赢，为推动全球妇女事业高质量发展贡献中国检察智慧。
-
-作为本次活动的亮点，联合国妇女署中国办公室与最高人民检察院公益诉讼检察厅联合发布了国际妇女节主题视频：“也可以”≠“她可以”。视频展现了四位推动性别平等与妇女权益保障的行动者，讲述她们以自身之力推动改变的经历，呼吁让权利照进现实、公正落地生根，行动引领变革，让每一个“她”都能勇敢选择、自由生长。
-
-第一场小组讨论汇聚了来自司法机关、社会组织和学术界的代表，重点探讨如何通过性别响应型司法制度和创新实践，将系统性障碍转化为包容性发展路径。讨论特别关注在技术变革背景下面临“掉队”风险的弱势妇女和女童群体，探索更具针对性和可持续性的解决方案。
-
-来自长沙市开福区鑫晨婚姻家庭综合服务中心的社工徐晶晶女士分享了在维护妇女权益、提供法律援助过程中的真实案例和实践经验，生动展现了一线工作者在推动性别平等进程中的重要作用与持续努力。
-
-第二场小组讨论聚焦法律、政策与行业实践在促进和保障妇女平等参与经济活动方面的作用，议题涵盖就业与创业机会、同工同酬、财产权与劳动权益保障，以及防范职场性别歧视和性骚扰的制度建设。同时，本场讨论也将特别关注残障女性在性别与残障交织的结构性不平等背景下面临的多重挑战。
-
-围绕“北京+30”行动议程中“免于贫困”的优先行动，与会嘉宾分享了推动妇女经济参与的成功经验、现实挑战与未来机遇。讨论一致认为，实现妇女平等、充分和有效的经济参与，是推动中国高质量发展的重要动力。
-
-联合国人口基金驻华代表兼蒙古国别主任那迪娅致闭幕辞。她在发言中感谢各位与会者的贡献，并重申追求性别平等是我们共同的责任。
-
-正义并非终点，而是一个不断打破壁垒、构建支持体系保护和赋能妇女和女童的持续进程。
-
-国际妇女节（3月8日）是庆祝妇女在社会、经济、文化和政治领域成就的重要全球性纪念日，也是呼吁加快实现性别平等的关键行动时刻。2026年国际妇女节主题为“权利、公正、行动：为所有妇女和女童”，呼吁各方采取切实行动，切实保障妇女和女童权利，推动更加公平、公正和包容的社会发展。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309181711im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-11/UNESCO%20Statement.png.webp?w=800&quality=75" alt="中东和其他地区敌对行动升级，教科文组织重申对教育、文化、媒体、环境保护问题的严重关切"></div><p align="center"><em>中东和其他地区敌对行动升级，教科文组织重申对教育、文化、媒体、环境保护问题的严重关切</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309181711im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/story_womens-day_ai.png.webp?w=800&quality=1" alt="非洲女性驱动创新：从壁垒到突破"></div><p align="center"><em>非洲女性驱动创新：从壁垒到突破</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260309181711im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/UNESCO%20Statement_CH.png.webp?itok=BqXkO2Id&width=289&height=192" alt="伊朗——教科文组织呼吁避免冲突波及学校"></div><p align="center"><em>伊朗——教科文组织呼吁避免冲突波及学校</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260309181711im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-02/shutterstock_2561706441.jpg.webp?w=800&quality=75" alt="推动理工科教育中的性别平等：激励女孩追求科学"></div><p align="center"><em>推动理工科教育中的性别平等：激励女孩追求科学</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260309181711im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2Fpldogeykjdwzbv4.png.webp&q=75" alt="案例征集 | 世界遗产贡献可持续发展目标：2026年主题“知识与技能”"></div><p align="center"><em>案例征集 | 世界遗产贡献可持续发展目标：2026年主题“知识与技能”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260309181711im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FWeb%2520banner%25202024_4th%2520edition.png.webp&q=75" alt="提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖"></div><p align="center"><em>提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖</em></p>
+2026 年 12 月 7 日至 8 日，教科文组织将在北京召开国际专家磋商会，为拟设立的 “ 联合国教科文组织全球残障知识库 ” 提供建议。会议将探讨知识库如何帮助残障人士组织、政策制定者和实践工作者分享研究证据与实践经验，推动政策和公共服务的改善。
 
 標籤：信息与传播
 
 
 ---
-### 国际妇女节：新闻机构加强性别敏感的安全政策
+### 推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办
 
-*2026-03-06 15:42*
+*2026-11-19 04:11*
 
-联合国教科文组织《表达自由和媒体发展的世界趋势报告》 证实，在提升女性在媒体领域的领导地位方面已取得一定进展。然而，女性记者仍持续面临性别特定的威胁，尤其是在网络空间。 由信息完整性倡议（ Information Integrity Initiative ， III ）为联合国妇女署开展、并与联合国教科文组织合作的新全球调查 显示，网络暴力正日益蔓延至现实世界。
+一道美食的传承，从来不只是照着食谱做菜。 2026 年 10 月 31 日至 11 月 4 日， “ 忘不了的味道 ” 青年烹饪技艺传承人能力建设训练营在福建泉州举行。来自不同国家和地区的 30 名学员齐聚泉州。他们的专业背景各不相同，既有厨师、研究人员，也有从事饮食及烹饪文化遗产相关工作的专业人士。五天里，学员们走进泉州的厨房、街巷和传统技艺传习现场，与当地匠人交流、亲手学艺、合作烹饪。学员们寻味泉州，也探寻食物背后的技艺如何代代相传。
 
-2020 年， 20% 的受访女记者认为网络攻击与线下侵害、骚扰或攻击行为有关；而到 2025 年，这一比例在受访者中 翻了一番多，达到 42% ，表明数字暴力正日益引发现实世界的伤害 。为确保女记者能够继续从事职业工作，联合国教科文组织与国际妇女媒体基金会正提供符合具体情境且关注性别差异的支持。
+“ 忘不了的味道 ” 项目由联合国教科文组织东亚地区办事处与李锦记于 2026 年 1 月携手发起。此次训练营由双方与泉州市人民政府共同举办，是 2026 泉州国际美食月的主要活动之一。本次活动由泉州市世界美食之都建设办公室、泉州市商务局和泉州文旅集团联合承办。
 
-值此国际妇女节之际，五家参与项目的新闻机构分享了他们面临的挑战，并阐述了此类项目为何能带来改变。
+开幕式上，来自意大利的学员、汉学家及发酵与饮食文化研究员芳菲（ Stefania De Leo ）分享了她在中国西南地区田野研究中的观察： “ 让我印象深刻的，不仅是当地丰富多样的食物，更是制作这些食物所需要的深厚实践知识。 ”
 
-根据 Fojo 媒体研究所（ Fojo Media Institute ）与非洲女性媒体人组织 African Women in Media （ AWiM ）的研究报告 ，尽管撒哈拉以南非洲地区的新闻机构已取得进展，但女性平等参与媒体行业的领导层仍面临诸多障碍。坦桑尼亚 Orkonerei FM 广播电台对此类挑战进行了阐述。
+这些知识与经验，也是训练营里反复被谈起的话题。在与当地匠人的交流中，学员们了解到，火候、时机和口感的把握，不仅依靠配方，更离不开对食材细微变化的观察、对自然条件的感知，以及在长期实践中形成的手感。学员们还亲手试做了泉州传统面线、麦芽红糕仔和润饼菜，在一拉、一压、一摊之间，体会传统饮食技艺的分寸与讲究。
 
-该项目对我们的新闻机构至关重要，它有助于确保女性的声音能够安全地被倾听。通过这项举措，我们希望解决与骚扰及资源获取不平等相关的挑战，同时保护一线女记者的安全。保障女性安全是我们的使命核心，因为多元且安全的新闻机构才能催生更强大、更具影响力的报道。
+走进古城威远楼的 “ 忘不了的味道 ” 主题展，学员们从 “ 忘不了的味道 · 档案计划 ” 征集来的故事里，看到一道菜如何连着一个人的记忆、一个家庭的传统。在晋江、石狮，学员们了解了与婚嫁、节庆等有关的传统饮食习俗。他们还走访了历史街区和当地市场，进一步认识地方食材、沿海人家的营生与社群习俗如何共同塑造泉州的饮食传统。
 
-根据联合国教科文组织与国际记者中心（ ICFJ ）联合开展的《 不寒而栗：针对女性记者的网络暴力全球趋势 》研究，阿拉伯女性遭受与网络攻击相关的线下暴力侵害的风险远高于其他群体。与此同时，在受冲突影响的国家，女性记者面临着特定的威胁。
+在安溪，学员们一边看师傅示范，一边亲手体验安溪铁观音的传统制作技艺，也见识了茶既能入杯，也能入菜的多种用法。到了德化，他们循着当地制瓷的历史，了解德化瓷器与海上贸易、文化交流的联系，也切身体会到餐具在一道菜的呈现与品尝中的作用。
 
-对于媒体平台Silat Wassel而言，该项目对于加强专业性的、合乎道德的和性别敏感的新闻报道至关重要，尤其是在黎巴嫩南部等受冲突影响和高风险地区。女性安全是我们工作的优先事项，因为安全的记者才能创作出更有力、更准确、更具影响力的报道。因此，保护女性发声权与捍卫真相权密不可分。
+与泉州传统美食匠人的交流，也引发了学员们对自身饮食传统与传承的思考。来自澳门的学员、土生葡菜厨师杜乐曦（ Otilia Rodrigues Novo ）分享道： “ 泉州的文化、饮食以及艺术等元素和匠人们坚守的传承给了我很大的启发，让我重新思考土生葡菜如何做得更好。 ”
 
-根据 全球媒体监测项目（ Global Media Monitoring Project ） 的数据，女性在媒体报道中的呈现仍严重不足，仅占新闻中出现或被提及的人物的 26% 。同样，女性在领导层中的缺口依然显著存在，东南亚地区亦不例外。正因如此，来自印度尼西亚的新闻机构 Bincang Perempuan 正积极参与该项目。
+11 月 4 日，训练营在福建经贸学校举行泉州饮食遗产主题烹饪挑战赛。 30 名学员分成五组，用泉州本地食材创作菜品。五天来的所见所学，连同各自的文化背景与专业经验，都融入了当天的菜品创作。泉州本地学员黄加兴是献水阿牛馆主理人，也是泉州市风味小吃同业公会秘书长。他介绍，团队创作的菜品名叫 “ 海上繁花 ” ， “ 灵感来源于本地的食材融合外地食材的辣味咸鲜 ” 。
 
-我们坚信，女性安全不仅是优先事项，更是进行合乎道德的且有影响力的新闻报道的基础。通过加入该项目，我们希望增强自身能力，更全面地讲述反映女性声音与经历的故事。
-
-根据 联合国教科文组织《表达自由和媒体发展的世界趋势报告》 ，法律体系正日益被武器化以打击记者，包括 报道性别问题的女性记者 。这只是女性媒体工作者持续面临的诸多挑战之一。
-
-参与‘守护女性之声’项目对我们的新闻机构至关重要，因为本地区女性记者持续面临着显性与隐性的安全挑战。
-
-根据联合国教科文组织国际传播发展计划（ IPDC ）支持的一项调查显示，在拉丁美洲近 100 家受访媒体机构中， 57% 缺乏处理性别暴力事件的规程。仅有 18.5% 的机构设有专门部门应对此类情况。正因如此，联合国教科文组织 - 国际妇女媒体基金会项目填补了这一重大空白。
-
-该项目对我们的新闻机构至关重要，它将帮助我们加强团队建设，并为我们应对风险或危险提供必要工具。女性记者持续遭受攻击，因此保障她们的安全并让她们能够继续报道新闻始终是我们的首要任务。
-
-表达自由和媒体发展的世界趋势： 2022-2025 年全球报告
-
-针对女性记者的网络暴力全球趋势；研究讨论文件
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260313010918im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/story_womens-day_ai.png.webp?w=800&quality=75" alt="非洲女性驱动创新：从壁垒到突破"></div><p align="center"><em>非洲女性驱动创新：从壁垒到突破</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260313010918im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/Web%20banner%202024_4th%20edition.png.webp?w=800&quality=75" alt="提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖"></div><p align="center"><em>提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260313010918im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-03/banner_story_afghan_women.png.webp?itok=nzoQKDnw&width=289&height=192" alt="教科文组织为阿富汗女性发声，呼吁恢复其权利"></div><p align="center"><em>教科文组织为阿富汗女性发声，呼吁恢复其权利</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260313010918im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2023-02/girl%20education.jpg.webp?w=800&quality=75" alt="2023年度联合国教科文组织女童和妇女教育奖开放提名"></div><p align="center"><em>2023年度联合国教科文组织女童和妇女教育奖开放提名</em></p>
-
-標籤：信息与传播
+五天里，学员们向资深传承人学手艺，也彼此分享经验、分工合作。来自不同代际、不同文化背景的人们在交流中相互学习。正如联合国教科文组织 2003 年《保护非物质文化遗产公约》所指出的，非物质文化遗产 “ 世代相传 ” ，并在社区和群体与自然、历史的互动中 “ 被不断地再创造 ” 。对 “ 忘不了的味道 ” 项目而言，这次训练营将饮食记忆的记录与分享延伸到了传统技艺的学习与实践。饮食故事所承载的记忆，也由此与延续这些传统的人、知识和技艺联系起来。人们在日常生活中不断实践、传授这些技艺，让饮食传统得以延续，也让它随着一代代人的生活不断丰富和发展。
 
 
 ---
-### 中东地区暴力局势升级，教科文组织对文化遗产地的保护表示关切
+### 第三届让文化遗产“活”起来微视频征集公告
 
-*2026-03-04 10:52*
+*2026-11-10 04:33*
 
-中东地区暴力局势升级，教科文组织对文化遗产地的保护表示关切
+2014年，习近平主席在联合国教科文组织总部发表重要演讲，倡导“让收藏在博物馆里的文物、陈列在广阔大地上的遗产、书写在古籍里的文字都活起来”。根据《文化遗产保护传承“十五五”规划》要求，构建文化遗产大保护格局、提升保护利用水平、强化教育科技人才支撑、深化国际交流合作等重点任务，要深入推动文化遗产活态传承与数智化保护。
 
-联合国教科文组织对文化遗产地的保护状况表示关切。
+联合国教科文组织《2030年可持续发展议程》提出“保护和捍卫世界文化与自然遗产”目标，指出文化遗产的传承与创新是实现文化可持续发展的核心动力。联合国大会宣布2027—2036年为“文化促进可持续发展国际十年”，由联合国教科文组织牵头落实，为通过国际合作、知识共享与伙伴关系强化文化对可持续发展的贡献提供了重要契机。在数字化转型与生成式人工智能技术快速发展的时代背景下，文化遗产的保护、保存与传播迎来了前所未有的机遇与挑战。
 
-据报道，在3月2日（星期一）阿拉格广场遭空袭后，位于伊朗首都德黑兰的联合国教科文组织世界遗产地“古列斯坦宫”受到爆炸冲击波及碎片波及而受损。
+在前两届征集活动成功举办的基础上，第三届“让文化遗产‘活’起来”微视频征集活动正式启动。本届活动设置“青年与传承”“社区与生活”“数智与焕新”“丝路青年说”四大主题赛道，鼓励人工智能生成（AIGC）微视频创作，旨在以更开放、更专业、更包容的姿态，汇聚全球各界力量，加强文化遗产的保护、保存与传承，彰显其与当代生活的持续关联，助力文化多样性发展与文明交流互鉴，使其成为新时代文化自信的鲜活载体。
 
-教科文组织正持续密切关注该国及整个地区文化遗产的状况，以确保它们得到有效保护。为此，本组织已向有关各方通报《世界遗产名录》所列遗产地以及具有国家级重要意义遗址的地理坐标，以避免任何潜在损害。
+联合国教科文组织亚太地区世界遗产培训与研究中心苏州分中心
 
-教科文组织重申，文化财产受国际法保护，尤其是及其强化保护机制，以及保护世界文化和自然遗产公约1972年）。
+本次活动面向全社会开放，全球文化遗产地、文保单位、文博机构、学校、媒体、影视制作公司等机构及个人创作者均可参与。
 
-《关于武装冲突情况下保护文化财产的海牙公约》（1954年）
+作品围绕“让文化遗产‘活’起来”核心主题，从以下4个方向任选其一创作：
 
-Respond to Crises (Emergency, Post Conflict…)
+1、青年与传承： 聚焦青年群体在文化遗产保护、保存与传承中的作用，展现青年视角与实践，通过校园遗产社团、代际学习、传统技艺传习、青年修复师与从业者故事等内容，呈现青年向先辈学习、以自身创意参与助力遗产延续传承的鲜活面貌，诠释匠心传承的时代内涵。
 
-Country page: 伊朗（伊斯兰共和国）
+2、社区与生活： 聚焦文化遗产在社区日常中的实践、体验与延续，通过传统节日复原、社区文化实践、遗产地在地参与等场景，展现文化遗产如何联结大众、增强人们的身份认同与归属感，同时助力民生发展，推动遗产真正走进大众生活。
 
-Region: Asia and the Pacific
+3、数智与焕新： 鼓励以科技创新、数字技术与人工智能手段，支撑文化遗产的保护、保存、阐释与传承。申报范围包括：
 
-<div align="center"><img src="http://web.archive.org/web/20260305063702im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/UNESCO%20Statement_CH.png.webp?itok=BqXkO2Id&width=289&height=192" alt="伊朗——教科文组织呼吁避免冲突波及学校"></div><p align="center"><em>伊朗——教科文组织呼吁避免冲突波及学校</em></p>
+4、特别命题——丝路青年说： 聚焦以敦煌为代表的丝绸之路沿线石窟、古城、关隘、遗址、非遗等多元遗产，以青年视角讲述文明相遇与交融的故事，展现思想、知识与技艺的流动，以及这份共同历史在当代社区中的持续回响。鼓励创作者挖掘丝路文明互鉴内涵，捕捉当代丝路遗产活态传承的新鲜瞬间；欢迎跨地域、跨国别的合作拍摄，汇聚多元声音，促进对话与相互理解，以微视频影像编织流动的文明纽带。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260305063702im_%2Fhttps%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-10%2FCOU_4_25_GA_CHINE_WEB.jpg.webp&q=75" alt="中国：复建永定门，与世界遗产价值的阐释"></div><p align="center"><em>中国：复建永定门，与世界遗产价值的阐释</em></p>
+1、作品征集： 2026年10月–2027年1月15日
 
-<div align="center"><img src="http://web.archive.org/web/20260305063702im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-10/COU_4_25_GA_GUATEMALA_WEB.jpg.webp?itok=6taoJ_Na&width=289&height=192" alt="幸免湮没的危地马拉玛雅古城"></div><p align="center"><em>幸免湮没的危地马拉玛雅古城</em></p>
+2、初审： 2027年1月16日–1月31日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260305063702im_%2Fhttps%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-10%2FCOU_4_25_GA_VARSOVIE_WEB.jpg.webp&q=75" alt="华沙：两者兼顾，齐头并进"></div><p align="center"><em>华沙：两者兼顾，齐头并进</em></p>
+3、专家评审： 2027年2月1日–2月28日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260305063702im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-02%2Fglacierjournalism_0_3.jpg.webp&q=75" alt="Special session on Glaciers for journalists"></div>
+4、结果公示： 2027年3月5日（亚太世界遗产网公示：https://www.sinowh.org.cn/）
 
-Special session on Glaciers for journalists
+1、内容规范： 紧扣主题，内容积极健康，深度体现文化遗产保护理念，实现真实性、创新性、思想性与艺术性统一。
 
-<div align="center"><img src="http://web.archive.org/web/20260305063702im_/https://www.un-glaciers.org/sites/default/files/styles/small_fixed/article/2025-02/glacierjournalism_0_3.jpg.webp?itok=KmpWw3aD&width=289&height=192"></div>
+格式：MP4（不低于1920×1080分辨率）；
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260305063702im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-09%2Fshutterstock_2663673341.jpg.webp&q=75" alt="新闻稿：联合国教科文组织与世界气象组织正式启动2025“国际冰川保护年”"></div>
+文件大小：不超过1GB，入围后需提交无压缩高清视频文件；
 
-新闻稿：联合国教科文组织与世界气象组织正式启动2025“国际冰川保护年”
+无角标、台标、水印或商业标识，无花屏、卡顿和黑边，不得出现广告，音画清晰流畅。
+
+3、版权声明： 作品应为投稿单位或个人原创，参与者应具备提交作品所需的全部权利与许可。作品不得抄袭、拷贝、仿冒、翻拍，不得侵犯第三方包括著作权、肖像权、名誉权、隐私权在内的任何权利。作品中涉及的第三方素材均须合法使用，需授权的内容应取得相应许可并标注来源。如有侵权纠纷，由投稿者自行处理并承担全部法律责任，与主办方无关，主办方有权在核实后取消相关作品的评选资格。
+
+4、提交限制： 每个团队/个人/单位限报1部作品；前两届活动入围作品不得再次提交。
+
+参赛作品可运用AI探索叙事与创意表达的新形式，包括AI辅助动画、虚拟角色讲述遗产故事、基于历史艺术作品的动画创作、基于史料的历史场景视觉还原等。AI生成内容必须清晰标识，明确区分纪实信息与创意演绎，尊重相关遗产的文化内涵与历史语境；对活态实践与传统技艺的呈现，应参考相关社区与从业者的专业认知。
+
+根据国家相关法律法规及行业规定，所有涉及AI技术的作品均需遵守以下要求：
+
+必须归入“数智与焕新”赛道的情形：使用AI技术生成核心内容画面时长占比≧60%的，必须归入数智与焕新赛道。
+
+AI技术包括但不限于：文生视频、图生视频、AI数字人生成、AI音乐生成、AI脚本生成、AI动画生成、AI图像修复与动态化等，以及其他前沿人工智能创作技术；核心内容包括但不限于：视频主画面、人物形象、故事情节、背景音乐、关键动画效果等。
+
+可归入其他赛道的情形：AI生成画面时长占比<40%，或者仅使用AI进行语音合成（配音/旁白）、使用非生成式AI辅助后期技术处理的作品，可根据作品主题归入“青年与传承”“社区与生活”或“丝路青年说”赛道。
+
+非生成式AI辅助工具包括但不限于：AI自动字幕生成、AI音频降噪、AI色彩校正、AI画面锐化、AI格式转换、传统剪辑软件中的AI辅助剪辑（如自动卡点、素材整理）等。
+
+严格遵守相关法律法规，不得生成危害国家安全、损害国家形象、煽动仇恨、涉暴力色情等违法违规内容；对经典文化作品、历史题材、革命题材及文化遗产本体的呈现，须尊重文化内涵与历史语境；不得利用AI技术制作传播文化遗产相关虚假信息，不得将虚构的场景、实践或事件伪装成真实史料影像，误导公众认知。
+
+严格执行《人工智能生成合成内容标识办法》，在视频起始画面左上角添加显著的白色黑体“本作品含AI生成内容”文字标识，字号不小于24号，标识时长不少于3秒，且确保标识在文件中永久保留；
+
+在视频片尾字幕中明确标注所使用的AI工具名称、版本号及AI生成内容占比；
+
+提供下载、复制功能时，确保文件中永久保留上述标识信息。
+
+作品必须体现创作者的主导性智力投入，包括主题构思、脚本创作、提示词设计、参数设置、生成结果筛选、后期剪辑与调整等核心环节；
+
+创作者须依法依规并按照工具使用条款使用AI工具，用于AI训练或内容生成的数据与素材须具备合法来源，作品不得侵害第三方知识产权；
+
+作品中使用可识别的真人肖像、声音（含AI生成的相似形象与声音），均须获得权利人明确授权；文化遗产素材的使用须按规定取得相关权利方授权，并注明来源。
+
+建议以百度网盘、谷歌网盘（仅限海外参赛选手）链接形式提交，链接有效期设置为永久，也可选择邮箱压缩包形式提交。
+
+网盘提交：将作品视频、《作品申报表》统一存入同一网盘文件夹，设置“所有人可查看、可下载”权限，分享永久链接。
+
+压缩包提交：将作品视频、《作品申报表》统一打包为ZIP/RAR格式压缩包，压缩包命名格式：赛道名称-作品名称-作者名称；单份作品文件大小不超过1GB，若超出普通邮箱附件上限，请使用邮箱的超大附件功能发送。
+
+材料发送至活动专用邮箱： living_heritage@126.com （邮件主题格式：[微视频投稿]赛道名称-作品名称-作者名称）。
+
+《作品申报表》（见附件，需完整填写并签字/盖章）
+
+5、作品提交截止日期： 2027年1月15日
+
+由主办单位邀请遗产保护、影视媒体、人工智能技术、文化传播等领域资深专家组成专业评审委员会，分赛道、分主题开展评审工作。
+
+1、遗产“活”性（25%）： 考察作品对文化遗产保护、保存、传承与活化利用的呈现效果，以及遗产与社区生活的持续关联度。重点考量社区参与度、代际传承效果、对社区发展与福祉的助益，以及尊重遗产本体的创新实践方式。
+
+2、主题与立意（20%）： 考察作品对 “让文化遗产‘活’起来” 核心主题及所选赛道的契合度，以及概念表达的清晰度与原创性。作品应体现对文化多样性的尊重，契合 1972 年《世界遗产公约》与 2003 年《保护非物质文化遗产公约》的核心精神。
+
+3、叙事与内容完整性（25%）： 考察作品叙事的清晰度、完整度与连贯度。作品应围绕核心主线展开，内容结构清晰，具备受众感染力，能够有效传递核心信息。
+
+4、画面美感（15%）： 考察画面的艺术性与视觉表现力，包括构图、光影运用，以及视频风格对故事与主题的支撑效果。
+
+5、制作与剪辑技巧（15%）： 考察拍摄、音效、字幕、配音、剪辑等制作环节的技术完成度。鼓励运用创新的拍摄与剪辑手法，强化作品叙事能力与传播可及性。
+
+由评审委员会根据评审标准从参赛作品中评选出优秀作品与入围作品，入选名额由评审委员会根据投稿作品数量、质量综合评定。
+
+1、荣誉证书： 优秀作品、入围作品由主办方颁发国际荣誉证书；
+
+2、传播推广： 在教科文组织相关平台及“让文化遗产‘活’起来”抖音、小红书、微信视频号、哔哩哔哩等海内外主流媒体平台官方账号进行展播，标注创作者信息，助力优质内容扩大影响力；
+
+3、奖项申报： 优秀作品由主办方推荐报送相关电视电影节奖项；
+
+4、合作发展： 主办方举办优秀、入围作品线下展映及交流活动，与优秀创作者建立长期官方创意合作渠道，邀请参与文化遗产保护领域国际活动。
+
+1、由主办单位成立活动组委会，负责活动重大事项决策、程序审定、评审细则制定及异议处置。
+
+2、若发现提交作品存在抄袭、侵权等违规行为，组委会有权取消其参评资格；
+
+3、主办方有权对投稿作品进行公益性使用，使用方式包括但不限于在主办方授权的官方媒体平台、官网、线下活动、宣传合辑中进行展播、展览、转载、二次剪辑、后期技术处理、翻译及宣传推广（不改变作品核心内容），无需征得作者本人和提交单位的同意，作品署名权归创作者所有，主办方展播时标注创作者信息；
+
+4、AI创作类作品未按要求进行标识或提交相关材料的，视为无效投稿；
+
+5、本次活动最终解释权归活动组委会所有。
+
+3、邮箱： living_heritage@126.com
 
 
 ---
-### 伊朗——教科文组织呼吁避免冲突波及学校
+### 科技赋能生态保护，青年共创可持续未来 ——联合国教科文组织—比亚迪“追光者计划第三季”首站活动在黑龙江成功举办
 
-*2026-03-02 17:36*
+*2026-11-09 07:42*
 
-联合国教科文组织对中东地区持续军事升级对教育机构、学生、教育工作者造成的影响深感担忧。
+2026 年 10 月 23 日至 25 日，联合国教科文组织 — 比亚迪 “ 追光者计划第三季 —— 科技赋能可持续未来 ” 首站活动 ——“ 虎啸山林 · 东北虎豹国家公园生态修复与科学守护 ” 在中国黑龙江省成功举办。
 
-教科文组织对中东地区持续军事升级对教育机构、学生、教育工作者造成的影响深感担忧。
+本次活动由联合国教科文组织东亚地区办事处和比亚迪共同主办，联合黑龙江省林业和草原局、东北林业大学、中国（哈尔滨）森林博物馆、黑龙江省生态文明建设与绿色发展智库、东北虎豹国家公园管理局、扎龙国家级自然保护区管理局、东北虎林园、森林植物生态学教育部重点实验室等共同开展。
 
-初步报告显示，伊朗南部米纳布一所女子小学遭受袭击，已造成包括众多学生在内的100余人死亡。在本应用于学习的场所杀害学童，严重侵犯国际人道主义法赋予学校的受保护地位。
+活动汇聚了来自东北林业大学、哈尔滨工业大学、哈尔滨师范大学、哈尔滨商业大学的大学生、硕士、博士研究生以及一些社区青年。 通过为期三天的科学研学、专家交流、生态观察和团队实践，青年参与者深入了解东北森林与湿地生态系统，探索人工智能、数字监测等现代科技在生物多样性保护中的应用，并思考青年如何将科学知识转化为推动可持续发展的实际行动。
 
-针对教育机构的袭击不仅危及师生安全，更侵害了受教育权。根据其职责及联合国安理会第2601号决议（2021年），教科文组织重申各方对学校、学生、教育工作者的保护义务。
+本次活动以东北虎和丹顶鹤两类旗舰物种为切入点，将科学教育、技术创新、生态保护与青年参与有机结合，体现了联合国教科文组织通过可持续发展教育、科学知识共享和多方伙伴关系促进人与自然和谐共生的使命。
 
-Mobilize Education to Transform Lives
+10 月 23 日，活动开幕式在东北林业大学举行。联合国教科文组织东亚地区办事处主任兼代表夏泽翰教授、东北林业大学校长宋文龙、黑龙江省林业和草原局总经济师初晓波、比亚迪集团品牌及公关处品牌副总监 鞠飞，以及政府部门、科研机构、高等院校和合作单位代表出席开幕式。东北林业大学党委常委、副校长孙龙主持开幕式。
 
-Promote Inclusion ＆ Mutual Understanding
+夏泽翰教授在致辞中强调，生物多样性是健康生态系统和人类福祉的重要基础。面对气候变化、栖息地退化和生物多样性丧失等全球性挑战，保护东北虎、东北豹等旗舰物种，不仅是保护珍稀野生动物，更意味着保护森林生态系统、恢复自然栖息地、维护生态廊道及促进人与自然和谐共生。他介绍了联合国教科文组织“人与生物圈计划（ MAB ）”及世界生物圈保护区网络在促进生物多样性保护、科学研究、环境教育、社区参与和国际知识交流方面的重要作用，并强调生态保护需要科学技术、教育、地方知识和社会各界的共同支持。围绕可持续发展教育（ Education for Sustainable Development, ESD ），夏泽翰教授特别指出，青年不仅应成为生态保护的观察者，更应成为积极的参与者、创新者和未来的引领者。他鼓励青年将研学中获得的知识与经验带回学校和社区，以实际行动促进生物多样性保护与可持续发展。
 
-Respond to Crises (Emergency, Post Conflict…)
+东北林业大学校长宋文龙 在致辞中介绍了学校在森林生态系统保护、生物多样性研究、生态文明教育及国际合作等领域的科研优势与实践成果。他指出，作为中国最早建立的以林业为特色的高等院校之一，东北林业大学依托帽儿山和凉水两大实验林场约 3.3 万公顷的实践基地，以及多个国家级重点实验室和野外科学观测研究站，在森林碳汇、濒危物种保护、湿地生态修复和自然教育等领域取得了显著成果，为中国生态文明建设和全球生物多样性保护作出了积极贡献。他回顾了东北林业大学与联合国教科文组织东亚地区办事处的合作基础，特别是双方于 2025 年 4 月签署合作意向书，在可持续发展科普实践基地建设、生态保护与修复、自然教育推广等领域建立了合作共识。他表示，东北林业大学将继续发挥学科、科研和实践基地优势，深化与联合国教科文组织及各合作伙伴的交流合作，共同促进生物多样性保护、生态文明建设和可持续发展。
 
-Country page: 伊朗（伊斯兰共和国）
+黑龙江省林业和草原局总经济师初晓波 在致辞中介绍了黑龙江省在东北虎豹保护、森林与湿地生态系统保护修复及生物多样性保护方面取得的积极进展。他指出，黑龙江省作为中国北方重要的生态安全屏障，拥有丰富的森林、湿地和野生动植物资源，为东北虎、东北豹等珍稀物种提供了重要栖息地。近年来，黑龙江省持续推进东北虎豹国家公园建设、湿地生态保护与修复以及野生动物栖息地质量提升，努力维护生态系统的完整性和连通性。他强调，生态保护成果离不开科学研究、技术创新、一线保护工作者的长期努力以及社会公众的广泛参与。本次 “ 虎啸山林 ” 活动为青年走进自然保护一线、了解生态保护实践和学习科学监测方法提供了宝贵机会，也为推动政府部门、国际组织、高等院校和企业之间的合作搭建了交流平台。
 
-Region: Asia and the Pacific
+比亚迪集团品牌及公关处品牌副总监鞠飞 在致辞中回顾了 “ 追光者计划 ” 自 2023 年启动以来的发展历程及其在科技探索、生态保护和公众参与方面取得的积极成果。他指出，生态保护不仅需要专业科研力量和先进技术的支持，更需要社会公众特别是青年群体的广泛参与。基于前两季项目积累的经验，比亚迪与联合国教科文组织建立合作伙伴关系，共同推进 “ 追光者计划第三季 —— 科技赋能可持续未来 ” ，致力于搭建连接科技创新、生态保护与公众参与的实践平台。他强调，作为第三季的首站活动，黑龙江 “ 虎啸山林 ” 不仅是一次走进自然的生态研学之旅，更是一次将科学知识、技术应用与生态保护实践相结合的学习体验，旨在帮助青年深入理解生物多样性保护的重要意义，探索科技创新赋能生态保护的具体路径，并将绿色可持续发展理念转化为实际行动。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260302220833im_/https://www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2026-02/Copy%20of%202026%20Save%20the%20date%20%E2%80%93%20Square%20Post.png.webp?w=800&quality=75" alt="2026全球教育监测报告《教育机会与公平》高级别发布会"></div>
+东北林业大学党委常委、副校长孙龙 主持开幕式，并介绍了本次专项活动的背景、总体目标和主要安排。他指出，活动以 “ 科技赋能生态保护、青年共创可持续未来 ” 为核心理念，聚焦东北森林与湿地两大典型生态系统，以东北虎和丹顶鹤等旗舰物种为主要学习对象，通过专家专题报告、生态实地观察、科学技术应用和青年互动实践，将课堂知识与自然保护实践有机结合。他强调，本次活动旨在帮助青年深化对生物多样性保护和生态系统整体保护的认识，提升科学素养、创新意识和实践能力，并鼓励青年积极参与生态保护和可持续发展行动。孙龙副校长感谢联合国教科文组织、政府主管部门、科研机构、企业合作伙伴及各参与单位的支持，并在开幕式最后宣布黑龙江站活动正式启动。
 
-2026全球教育监测报告《教育机会与公平》高级别发布会
+随后， 联合国教科文组织东亚地区办事处主任兼代表夏泽翰教授 以《推进科学技术伦理治理：融合联合国教科文组织关于人工智能、开放科学、神经技术及其他领域的伦理治理框架》为题作专题报告，介绍了联合国教科文组织在人工智能伦理、开放科学和新兴技术伦理治理等领域的相关框架与工作重点，强调科技创新应坚持以人为本、负责任和可持续发展的原则，促进科学技术进步与人类福祉、社会公平和环境保护协调发展。报告结束后，来自中国、巴基斯坦和坦桑尼亚的青年学生围绕人工智能及其应用等议题踊跃提问，与夏泽翰教授进行了深入交流，进一步深化了青年对负责任科技创新及其在可持续发展中重要作用的认识。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260302220833im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-02%2Fshutterstock_2561706441.jpg.webp&q=75" alt="推动理工科教育中的性别平等：激励女孩追求科学"></div>
+开幕式后，学员们参观了中国（哈尔滨）森林博物馆，通过森林标本、生态模型、森林演替及生物多样性展示，学习东北森林生态系统的结构与功能，理解森林保护与气候变化、生物多样性和旗舰物种保护之间的关系。
 
-推动理工科教育中的性别平等：激励女孩追求科学
+科技创新是本次 “ 追光者计划第三季 ” 的重要主题。在东北林业大学举行的专题报告环节中，联合国教科文组织东亚地区办事处协调和特别项目官穆建新教授主持了专题报告会。来自东北林业大学及相关科研平台的四位专家，分别围绕生态文明建设与绿色发展、自然保护地碳汇治理、自然教育以及旗舰物种智慧监测与精准保护等主题作了专题报告，为青年学员提供了多学科交叉融合的科学知识与实践经验。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260302220833im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/Web%20banner%202024_4th%20edition.png.webp?w=800&quality=75" alt="提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖"></div>
+东北林业大学马克思主义学院教授、黑龙江省生态文明建设与绿色发展智库首席专家李爱琴教授 以《 “ 两山 ” 理念龙江实践 —— 林下经济与新质生产力》为题作专题报告，围绕 “ 绿水青山就是金山银山 ” 理念，介绍了黑龙江省依托森林资源优势发展林下经济、促进生态产品价值实现和绿色产业转型的实践经验。她重点阐述了科技创新、数字技术和新质生产力在推动森林资源可持续利用、生态保护与地方经济协同发展中的重要作用，帮助青年进一步理解生态保护与绿色发展相互促进的关系。
 
-提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖
+东北林业大学经济管理学院教授、黑龙江省生态文明建设与绿色发展智库首席专家高玉娟教授 以《碳汇治理框架与实践 —— 对自然保护地建设的思考》为题作专题报告，系统介绍了自然保护地在碳储存、气候变化应对和生物多样性保护方面的重要作用，并结合联合国教科文组织人与生物圈计划（ MAB ）及国际碳市场相关机制，探讨了自然保护地碳汇监测、管理制度和生态价值实现面临的机遇与挑战。她强调，应充分利用遥感、人工智能等现代技术提高碳汇管理效率，并通过科学治理和合理的利益共享机制，促进生态保护、气候行动与社区可持续发展协同推进。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260302220833im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-02/shutterstock_2477767253.png.webp?w=800&quality=75" alt="赋能青年参与教育决策"></div><p align="center"><em>赋能青年参与教育决策</em></p>
+东北林业大学食品与健康学院教授、黑龙江省生态文明建设与绿色发展智库专家郭晓瑞教授 以《构建自然教育共同体 —— 赋能生态文明建设》为题作专题报告，介绍了东北林业大学在自然教育课程体系、生态文明教育实践基地建设及跨学科人才培养方面的探索与成果。她重点分享了依托帽儿山、凉水实验林场等自然教育平台，将森林生态、生物多样性保护和生态资源可持续利用融入教学实践的经验，并强调高校、政府部门、科研机构和社区共同参与自然教育的重要性，为推动可持续发展教育从课堂走向自然、从知识学习走向实践行动提供了有益启示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260302220833im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2F2025%2520IYF%2520photos_1.png.webp&q=75" alt="2025 IYF | 青年之声：多彩心声，共享热爱"></div>
+东北林业大学野生动物与自然保护地学院博士后、国家林业和草原局猫科动物研究中心专家佘雯博士后 以《北方森林旗舰物种智慧监测与精准保护研究》为题作专题报告，介绍了红外自动相机、卫星追踪、无人机热成像、人工智能及大数据分析等现代技术在东北虎、东北豹等北方森林旗舰物种监测与保护中的创新应用。她结合长期野外监测和科研实践，分享了旗舰物种个体识别、种群动态评估、栖息地连通性研究及人兽冲突预警等方面的研究成果，展示了科技创新在提升野生动物保护效率、支持生态系统科学管理和促进生物多样性保护方面的重要价值。
 
-2025 IYF | 青年之声：多彩心声，共享热爱
+主旨报告和四场专题报告从科技伦理治理、生态价值转化、气候变化应对、自然教育创新及智慧生态监测等不同维度，为青年学员构建了跨学科的生态保护知识体系，也为随后开展的湿地科学观察和东北虎保护实践奠定了科学基础，充分体现了联合国教科文组织以科学与教育赋能青年、促进生物多样性保护和可持续发展的核心理念。
 
-<div align="center"><img src="http://web.archive.org/web/20260302220833im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/Pic%201.JPG?itok=ZPcUCZuD&width=289&height=192" alt="2025年国际残障人日特别活动：“包容咖啡体验”走进北京联合国大楼"></div>
+当日还安排参访黑龙江森林食物 “ 九珍十八品 ” 品牌综合体，帮助参与者了解森林生态资源、林下经济及生态产品价值转化之间的联系。
 
-2025年国际残障人日特别活动：“包容咖啡体验”走进北京联合国大楼
+10 月 24 日，青年学员走进黑龙江扎龙国家级自然保护区，围绕丹顶鹤保护、湿地生态系统功能及生物多样性保护开展实地研学与科学观察。作为重要的自然生态系统，湿地在维持生物多样性、调节水循环、储存碳及增强气候韧性等方面发挥着重要作用。通过专业讲解、现场观察和互动交流，学员深入了解丹顶鹤的生物学特征、生态习性、栖息地需求及保护措施，进一步认识湿地生态系统的完整性与珍稀濒危物种长期生存之间的密切联系。
 
-<div align="center"><img src="http://web.archive.org/web/20260302220833im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-11/image001.jpg.webp?itok=6rpPGtnD&width=289&height=192" alt="联合国驻华系统通过里程碑式能力建设工作坊加强系统层面的残障包容工作"></div>
+活动特别邀请扎龙国家级自然保护区工作人员、长期从事丹顶鹤科研监测与保护工作的徐卓，为青年学员介绍丹顶鹤保护的实践经验，分享自然保护区在野生动物监测、栖息地管理和公众生态教育方面的工作。徐卓作为徐家第三代护鹤人，结合自身工作经历，帮助学员更加直观地理解科学研究、长期监测和一线保护实践在维护湿地生物多样性方面的重要作用。
 
-联合国驻华系统通过里程碑式能力建设工作坊加强系统层面的残障包容工作
+此次扎龙湿地研学活动将生态科学教育、非干扰式自然观察与青年互动实践有机结合，深化了青年对湿地生态系统服务功能、丹顶鹤保护及生态系统整体保护理念的认识，也提升了青年运用科学方法观察自然、理解生态问题和传播保护知识的能力。 活动体现了联合国教科文组织倡导的可持续发展教育理念，为推动青年从生态知识学习走向科学实践、公众参与和积极行动提供了生动案例。
 
-標籤：信息与传播
+10 月 25 日，青年学员走进东北虎林园，围绕东北虎的生态习性、人工繁育、野化训练、野生种群保护及现代科学监测技术开展实地研学。通过现场观察、专家讲解和互动交流，学员深入了解东北虎作为东北森林生态系统重要旗舰物种和伞护物种的生态价值，认识到保护东北虎不仅意味着维护这一珍稀濒危物种的长期生存，更需要保护其赖以生存的森林生态系统、恢复猎物种群、维护栖息地连通性，并促进人与野生动物和谐共生。
 
+东北林业大学食品与健康学院张莹副教授 以《从东北虎林园到国家公园，如何让东北虎真正回归自然？》为题开展专题讲解，系统介绍了东北虎就地保护与迁地保护的协同作用，以及人工繁育、遗传资源保存、野化训练和栖息地修复等关键保护措施。她以东北虎豹国家公园和东北虎林园为例，阐述了国家公园在野生种群保护、生态廊道建设和栖息地恢复方面的重要作用，以及迁地保护基地在种群保存、科学研究和野化训练中的补充功能。
 
----
-### 案例征集 | 世界遗产贡献可持续发展目标：2026年主题“知识与技能”
+东北林业大学野生动物与自然保护地学院刘保庄博士研究生 以《红外相机监测技术在野生东北虎豹保护中的应用》为题，重点介绍了红外相机的工作原理、野外布设与维护方法、东北虎豹影像个体识别技术，以及监测数据在野生动物保护中的实际应用。他通过具体技术讲解，帮助青年学员了解如何利用非干扰式影像监测记录野生动物活动信息，开展个体识别、种群数量与分布研究、行为规律分析和栖息地利用评估，并将科学监测数据应用于自然保护地管理和生态保护决策。
 
-*2026-01-30 03:51*
+通过两场相互补充的专题讲解与现场观察，青年学员从物种生态特征、保护管理模式、栖息地修复到智慧监测技术应用等不同维度，深化了对东北虎保护的系统认识，也进一步增强了他们运用科学方法理解生态问题、关注自然保护和参与公众传播的意识与能力。
 
-从2023年开始，联合国教科文组织亚太地区世界遗产培训与研究中心上海分中心，（以下简称WHITR-AP Shanghai）以“亚太遗产实践者联盟”(HeritAP)作为平台，开展为期六年的 “世界遗产贡献可持续发展目标”项目(HeritAP Initiative on World Heritage Contribution to Sustainable Development Goals) ，现向遗产实践者征集遗产保护与管理贡献可持续发展的优秀案例。
+青年赋能是本次活动的另一项核心目标。项目不仅安排专家授课和实地观察，还通过科学学习任务、小组讨论和成果展示，鼓励青年主动思考生态保护问题，并探索可持续的行动路径。
 
-亚太遗产实践者联盟（HeritAP） 由联合国教科文组织亚太地区世界遗产培训与研究中心上海分中心（WHITR-AP Shanghai）发起，秉持 “实践出真知” 的理念，致力于在个人、团体和机构之间建立多元联系，推动亚太地区的 遗产实践者在遗产保护与管理方面的知识与经验共享 。
+在 10 月 25 日举行的结营仪式上，三个青年小组分别展示了三天研学的学习成果。
 
-面对日益严峻的全球挑战和日益减少的资源，将可持续发展观纳入落实1972年《世界遗产公约》工作的必要性逐渐凸显。联合国可持续发展目标（Sustainable Development Goals）是指导2015-2030全球发展工作的核心准则。2015年联合国教科文组织通过了《将可持续发展观纳入〈世界遗产公约〉进程的政策文件》（Policy on the Integration of a Sustainable Development Perspective into the Process of the World Heritage Convention）用于指导世界遗产保护与管理工作。《亚太地区第三轮定期报告行动计划框架（2023-2030）》（Regional Framework Action Plan for Asia and the Pacific of the 3rd Periodic Reporting 2023-2030）将可持续发展优秀案例作为绩效指标之一。
+第一小组围绕森林、湿地与旗舰物种之间的联系，提出了 “ 守护旗舰物种，就是守护整个家园 ” 的认识，体现了青年从关注单一物种向理解生态系统整体保护的转变。
 
-此外， 联合国教科文组织提出的《文化专题指标》（Culture | 2030 Indicators） 为衡量和监测文化在推动可持续发展目标中的作用提供了概念框架，该框架设定了四个专题：1. 环境与韧性；2. 繁荣与生计；3. 知识与技能；4. 包容与参与。
+第二小组总结了从生态认知到科学方法学习、再到青年责任意识提升的过程，强调通过科学观察、数字技术和团队协作，实现从 “ 看见 ” 到 “ 理解 ” ，再到 “ 行动 ” 的转变。
 
-2023年，根据联合国教科文组织要求，WHITR-AP Shanghai在亚太地区启动“世界遗产贡献可持续发展目标”项目（2023-2028），与联合国教科文组织世界遗产中心、世界遗产咨询机构、东南亚教育部长组织考古与艺术区域中心（SEAMEO SPAFA）、联合国教科文组织国际自然与文化遗产空间技术中心（HIST）等机构代表成立专家组，在亚太地区征集并遴选优秀案例。
+第三小组则提出，青年应成为生态保护的 “ 学习者、践行者、传播者和担当者 ” ，将科学知识与绿色生活方式相结合，并通过知识分享和公众传播，带动更多人关注和参与生物多样性保护。
 
-· 推动各方对2015年《将可持续发展观纳入〈世界遗产公约〉进程的政策文件》的理解，助力落实《亚太地区第三轮定期报告行动计划框架（2023-2030）》；
+在结营仪式的成果交流与总结环节，联合国教科文组织东亚地区办事处协调和特别项目官穆建新教授、黑龙江省林业和草原局自然教育办公室主任王久伟、东北林业大学郭晓瑞教授以及比亚迪集团品牌及公关处品牌副总监鞠飞分别从可持续发展教育、生物多样性保护、自然教育实践和社会公众参与等角度，对三个青年小组的学习成果进行了点评与交流，充分肯定了学员在生态科学知识学习、现代保护技术认知、团队协作及青年行动倡议等方面的积极表现。随后，四位点评专家分别为各青年小组学员颁发了活动参与证书，以表彰他们在三天生态研学中的积极参与和学习成果，并鼓励青年将此次研学收获转化为持续关注自然、传播科学知识和参与生态保护的实际行动。
 
-· 为遗产实践者设计有针对性的指南工具，充分发挥遗产作为可持续发展驱动力的作用；
-
-· 总结与传播世界遗产在助力实现可持续发展目标过程中形成的优秀实践经验与教训；
-
-· 促进遗产实践者的能力提升与经验交流。
-
-2026年案例征集的主题是“知识与技能” 。这一主题旨在衡量遗产在知识与技能发展中的作用，尤其关注 传统知识与文化多样性 。它强调遗产在传承地方价值、知识与技能方面的贡献，以及通过教育、培训、制度、政策及教材实现赋能。核心任务是将遗产知识融入基础教育、中等教育和高等教育及职业培训，同时检视政府与公共机构如何运用遗产资源，增进文化多样性尊重、深化可持续发展的理念、传承核心价值。此外，本主题优先考虑文化与自然培训，包括遗产保护高阶研修，并着力培育创意领域的技能与能力。
-
-该主题还直接支持 联合国教科文组织 在亚太地区名录遗产开展的“ 促进物质与非物质文化遗产协同创新 ”项目，通过构建并共享整合型知识体系，把建筑、景观与活态实践视为彼此增益的资源。通过在教育、培训与政策工具中 融入物质与非物质要素 ，帮助实践者更全面地记录、解读与保护遗产地；推动将工艺技术与保护科学相结合的联合课程；并增强当地管理遗产地作为动态的 文化生态系统 的能力。
-
-申报主体 ：案例面向所有直接参与遗产保护和管理的遗产实践者征集，申报者可以是个人、机构，也可以是个人与机构的组合。
-
-项目所在的遗产地是指已列入《世界遗产名录》和《预备名单》的遗产地。
-
-申报项目位置或范围 不局限于遗产区与缓冲区 。
-
-遗产保护与管理工作将获得有国际影响力的官方认可。由联合国教科文组织二类机构 WHITR-AP Shanghai 颁发证书，这一举措不仅是对过往努力的肯定，更是对未来工作的有力推动。同时，优秀案例还将被报送至联合国教科文组织世界遗产中心（UNESCO WHC），让遗产地在国际遗产保护领域崭露头角，收获广泛关注，进一步彰显自身价值。
-
-拥有与国内外联合国教科文组织遗产保护专家以及其他优秀实践者交流探讨的难得机会。大家可以共同分享本遗产地的可持续发展路径，并一同研究优化策略，在交流碰撞中丰富世界遗产贡献可持续发展的本土思路。尤其是年会主办遗产地，能够直接获取国内外专家针对自身可持续发展路径的建议，还可与专家共同策划年会活动，为遗产地发展注入新的活力。
-
-借助 WHC、ICCROM、ICOMOS、WHITR-AP 等国内外专业平台，对遗产地进行宣传推广。项目负责人也将受邀参加 “亚太遗产实践者联盟” 年会，借此机会展示项目成果，逐步扩大项目影响力，让更多遗产实践者了解遗产地的独特魅力与保护成效。
-
-6-7月，案例信息增补、年会主办地实地考察
-
-请填写项目申请表（中文和英文）发至邮箱HeritAP@whitr-ap.org。
-
-（2）每个遗产地可申报一个或若干项目，若干项目需体现可持续发展的内在关系；
-
-（3）一个或若干项目可满足一个或多个专题（“环境与韧性”、“繁荣与生计”、“知识与技能”、“包容与参与”），2026年征集的是“知识与技能”案例。
-
-邮箱：HeritAP@whitr-ap.org
-
-电话：+86 21 65987687 转8010
-
-官方网站：heritap.whitr-ap.org
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260301171619im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/COU-1-26-GA-CHINE-WEB.jpg.webp?w=800&quality=75" alt="中国：传统傣医焕发的璀璨活力"></div><p align="center"><em>中国：传统傣医焕发的璀璨活力</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260301171619im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/2025%20IYF%20photos_1.png.webp?w=800&quality=75" alt="2025 IYF | 青年之声：多彩心声，共享热爱"></div><p align="center"><em>2025 IYF | 青年之声：多彩心声，共享热爱</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260301171619im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/Picture1_2.jpg.webp?itok=2HtbqYMg&width=289&height=192" alt="农村社区学习中心能力建设项目（第四期）总结会成功召开"></div><p align="center"><em>农村社区学习中心能力建设项目（第四期）总结会成功召开</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260301171619im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20251209173609.jpg.webp?w=800&quality=75" alt="2035科技智库讲堂：从国际组织视角看中国科技创新发展"></div><p align="center"><em>2035科技智库讲堂：从国际组织视角看中国科技创新发展</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260301171619im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/Pic%201.JPG?itok=ZPcUCZuD&width=289&height=192" alt="2025年国际残障人日特别活动：“包容咖啡体验”走进北京联合国大楼"></div><p align="center"><em>2025年国际残障人日特别活动：“包容咖啡体验”走进北京联合国大楼</em></p>
+展望未来，联合国教科文组织将继续携手各方合作伙伴，充分发挥科学、教育与技术创新的协同作用，促进生态保护知识传播与青年能力建设，鼓励更多青年从科学认知走向实际行动，共同推动生物多样性保护与人与自然和谐共生。让科技成为守护自然的力量，让青年成为可持续未来的创造者。
 
 
 ---
-### 以孩童之视角审视流亡现象
+### 教科文组织—赤道几内亚国际生命科学研究奖授予中国、西班牙、摩洛哥3位科学家
 
-*2026-01-28 14:33*
+*2026-11-03 13:44*
 
-文字： 卡特琳娜·马尔可洛娃（Katerina Markelova） ，联合国教科文组织
+2026年的3位获奖者分别是叶玉如博士（中国）、马丁·蒙塔涅斯教授（Carlos Martín Montañés，西班牙）、雷马尔教授（Adnane Remmal，摩洛哥）。他们的创新研究使人类在应对全球最紧迫的健康挑战方面取得重大突破，有助于提升疾病诊断、预防和治疗能力，也为增进民众健康与福祉开辟了新路径。
 
-在土耳其东南部马尔丁的一条小巷深处，距离叙利亚边境仅数公里，可见“摄影之家暗房”（Fotohane DARKROOM）的简朴房舍，“Fotohane”在阿拉伯语、库尔德语、波斯语和土耳其语中意为“摄影之家”。在幽暗的光影中，年轻人注视着相纸上逐渐显现的朦胧影像：友人侧影、街角景象，以及他们从叙利亚或伊拉克辗转至此后，日常生活的零散片段。
+香港科技大学校长叶玉如博士是享誉国际的神经科学家，因其在神经科学领域的杰出贡献而获表彰。她的研究深化人们对大脑功能和阿尔茨海默病的认识，发现新的生物标志物，识别出相关遗传风险因素，并开发了创新性血液检测方法，有助于更早诊断阿尔茨海默病并改善病情监测。她在基因治疗领域的开创性研究也为神经退行性疾病的预防和治疗开辟了新途径。
 
-“摄影之家暗房”由叙利亚摄影师塞尔贝斯特·萨利赫（Serbest Salih）和土耳其摄影师阿马尔·克勒奇（Amar Kılıç）于2024年创立，是一个非营利项目，旨在向8—15岁曾经历战争与流亡的儿童和青少年传授摄影技艺。在为期6—8周的工作坊中，他们学习装填胶卷、构图取景以及冲洗照片。最为重要的是，他们借此学会讲述自己的故事，用影像表达难以言说的感受，并与他人分享自己的经历。
+萨拉戈萨大学蒙塔涅斯教授因其在生命科学领域卓越的科研领导力，以及在首款以结核分枝杆菌为基础研发的结核病减毒活疫苗临床开发方面作出的重大贡献而获奖。相关研究已进入Ⅲ期临床试验阶段，标志着与世界卫生组织《终止结核病战略》目标相契合的结核病疫苗研发取得历史性进展。他长期致力于提升国际科研能力、促进全球卫生公平，为结核病预防（尤其非洲）取得重大突破开辟道路，并为全球根除结核病贡献力量。
 
-一年来，已有126名儿童加入这场探索之旅。他们的作品已在伦敦、多伦多、雅典、金奈展出。无论在何处，这些影像都展现出同样的活力——一种源自儿童视角的生活新貌。“摄影之家”的力量在于它的简单朴素：一间暗房、几台相机，以及坚信艺术能够修复暴力所破坏的一切的信念。塞尔贝斯特·萨利赫坦言，每当看到孩子们在显影盘中看到图像如魔法般显现时所流露出的惊叹之情，他总是深受触动。这种魔法虽然转瞬即逝，却不可或缺。
+摩洛哥非斯西迪·穆罕默德·本·阿卜杜拉大学雷马尔教授因其在应对抗微生物药物耐药性方面的开创性研究而获奖。这是当今最严峻的公共卫生挑战之一。他的创新研究促成抗生素OLIPEN®的开发，该药物结合精油成分，已获准用于临床，为摩洛哥众多面临多重耐药性感染的患者带来了新的治疗希望。雷马尔教授还致力于推动统筹人类与动物健康的综合方法，研发了可用于畜牧业的天然抗生素替代品，有助于减少抗生素使用，促进更安全、更可持续的食品生产。他的创新成果已得到广泛应用，是全球应对抗微生物药物耐药性的一项重大进展，也展现科学研究为全球健康挑战提供切实解决方案的潜力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260226085618im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-02%2Fshutterstock_2477767253.png.webp&q=75" alt="赋能青年参与教育决策"></div><p align="center"><em>赋能青年参与教育决策</em></p>
+3位获奖者将分享总额30万美元的奖金，并在2026年11月6日于法国巴黎教科文组织总部举行的颁奖典礼上，分别获颁由赤道几内亚艺术家恩苏（Leandro Mbomio Nsue）创作的《部族融合》（Integración Tribal）雕塑。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260226085618im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/MAN04741.JPG?w=800&quality=75" alt="教科文组织项目助当地社区，守护干城章嘉峰生物多样性"></div><p align="center"><em>教科文组织项目助当地社区，守护干城章嘉峰生物多样性</em></p>
+本届活动还将首次在教科文组织总部举行第2届非洲青年女科学家奖学金计划颁奖仪式。该倡议于2024年启动，体现教科文组织持续推动科学发展更加包容、创新、公平的承诺，同时再次强调女性在推动科学知识进步和可持续发展方面不可或缺的作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260226085618im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-10%2F16812%2520%25281%2529.jpg.webp&q=75" alt='最后的"60条纹披肩”织工：巴拉圭活态遗产'></div><p align="center"><em>最后的"60条纹披肩”织工：巴拉圭活态遗产</em></p>
+卡埃博士（Aude Christelle Ka’e，喀麦隆）和穆西利乌博士（Azizath Moussiliou，贝宁）获得总额5万美元的奖学金，这2位优秀的非洲青年女科学家因其在2项非洲重大公共卫生挑战——儿童艾滋病毒感染和疟疾方面取得的卓越成果及其影响而获表彰。她们通过创新性科学方法，增进对治疗耐药机制的认识，加强疾病预防和监测策略，并为制定卫生政策提供重要数据。其研究为采取更有效的干预措施、改善最脆弱群体的健康状况开辟了新途径。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260226085618im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-11%2FWeChat%2520Cover.jpg.webp&q=75" alt="联合国教科文组织利用东亚活态遗产开展教学项目促进和平与可持续未来"></div><p align="center"><em>联合国教科文组织利用东亚活态遗产开展教学项目促进和平与可持续未来</em></p>
+尚塔尔·比亚国际参考中心病毒学实验室的卡埃博士因其在艾滋病毒病毒学和儿童艾滋病毒感染者诊疗方面开展的重要研究，以及开发出超越传统病毒检测的创新策略而获表彰。她提出的方法能够从多个分子层面开展综合评估，在非洲独树一帜。目前，西非和中非的相关检测主要依赖于对血浆中活跃病毒RNA的分析，而她的研究项目则引入前病毒DNA基因分型和定量分析，以识别留存于体内的既往治疗耐药信息。这一方法有助于更精准地制定治疗方案，确保只有在新方案确实具有潜在生物学疗效时才予以采用。她的研究为持续改善艾滋病毒感染儿童和青年的生活质量带来了新的希望。
 
+贝宁临床研究所的穆西利乌博士因其在贝宁开展的卓越疟疾研究，以及为深入了解预防策略对恶性疟原虫感染影响而采用的创新方法获表彰。她的研究不仅评估各项干预措施的单独效果，还考察多种预防措施的综合作用对疟原虫遗传多样性、感染多重性、抗疟药耐药性标志物选择的影响。通过这一综合研究方法，她的项目为加强疟疾监测、追踪治疗耐药性和制定循证公共卫生政策提供了重要数据。她的研究也为持续改进贝宁及整个西非地区的疟疾防治工作带来了新的希望。
 
----
-### 提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖
+获奖者由国际评审委员会遴选产生。委员会由5位杰出科学家组成：谢尔卡维·穆尔斯利教授（Rajaâ Cherkaoui El Moursli，摩洛哥）、阿罗约·韦拉斯特吉博士（Rossana Arroyo Verastegui，墨西哥）、埃甘别尔季耶娃博士（Dilfuza Egamberdieva，乌兹别克斯坦）、贾金教授（Appolinaire Djikeng，美国）、阿格博苏教授（Kodjo Agbossou，多哥）。
 
-*2026-02-03 15:06*
-
-“联合国教科文组织—俄罗斯门捷列夫国际基础科学奖” 旨在促进并表彰基础科学领域的卓越成就，涵盖化学、物理学、数学及生物学等关键学科，以推动创新与 可持续 发展。
-
-联合国教科文组织邀请其成员国 （经与本国全国委员会协商 ）、 与教科文组织保持正式伙伴关系且在奖项所涉相关领域积极开展工作的非政府组织、教科文组织教席、第2类中心、国际科学联合会和大学，提交第四届教科文组织—俄罗斯门捷列夫国际基础科学奖个人候选人提名。
-
-此奖项每年颁发给两名个人获奖者，其宗旨是表彰科学家在基础科学领域的发展、传播和国际合作方面取得并在地区或全球层面产生深刻变革影响的重大成就。两名个人获奖者每人将获得25万美元奖金以及一枚金质奖章和一份证书。
-
-所有申请必须在 202 6 年3月15日 之前 通过 申请程序网页 上的专用模板 以英文或法文在线填写和提交 。自荐将不予考虑。
-
-欲了解更多信息 ，请访问 奖项网页 或联系奖项秘书处克里斯汀·伊斯坎达尔博士（电话： +33(0)1 45 68 10 61 ； 电子邮箱 ： mendeleevprize@unesco.org ）。
-
-<div align="center"><img src="http://web.archive.org/web/20260304051941im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/UNESCO%20Statement_CH.png.webp?itok=BqXkO2Id&width=289&height=192" alt="中东地区暴力局势升级，教科文组织对文化遗产地的保护表示关切"></div><p align="center"><em>中东地区暴力局势升级，教科文组织对文化遗产地的保护表示关切</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260304051941im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-02%2Fshutterstock_2561706441.jpg.webp&q=75" alt="推动理工科教育中的性别平等：激励女孩追求科学"></div><p align="center"><em>推动理工科教育中的性别平等：激励女孩追求科学</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260304051941im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-02%2F%25C2%25A9Kogia-Karim-Iliya.jpg.webp&q=75" alt="教科文组织报告：海洋碳研究重大盲点或影响全球气候预测"></div><p align="center"><em>教科文组织报告：海洋碳研究重大盲点或影响全球气候预测</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260304051941im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2F2025%2520IYF%2520photos_1.png.webp&q=75" alt="2025 IYF | 青年之声：多彩心声，共享热爱"></div><p align="center"><em>2025 IYF | 青年之声：多彩心声，共享热爱</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260304051941im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/Pic%201.JPG?itok=ZPcUCZuD&width=289&height=192" alt="2025年国际残障人日特别活动：“包容咖啡体验”走进北京联合国大楼"></div><p align="center"><em>2025年国际残障人日特别活动：“包容咖啡体验”走进北京联合国大楼</em></p>
-
-標籤：信息与传播、联合国生态系统恢复十年、妇女与科学、减少灾害风险、政府间水文计划、国际地球科学计划
-
-
----
-### 教科文组织项目助当地社区，守护干城章嘉峰生物多样性
-
-*2026-01-06 12:29*
-
-几个世纪以来，尼泊尔境内雄伟的干城章嘉峰周边森林孕育着令人惊叹的生物多样性，涵盖雪豹和小熊猫等珍稀物种。当地社区利用世代相传的土著知识——如植树和火灾管理技术——帮助维系着这一微妙平衡。
-
-1997年，干城章嘉峰保护区成立，旨在为生物多样性保护工作注入新动力。而如今，气候变化、猖獗的偷猎活动以及缺乏管理的基础设施等一系列挑战，已经开始扰乱人与自然的和谐。
-
-其中一项威胁来自区域性水电项目，它们深刻地改变了当地环境。据当地居民林布（Purna Kumar Limbu）描述：“一天内频繁爆破多次的炸药正将野生动物逼走。”
-
-为应对这些压力，由昆明生物多样性基金资助的教科文组织 “强化干城章嘉峰保护区生物多样性保护中的社区参与” 项目于2025年实施。该项目致力于让国际社会认识到干城章嘉峰保护区不仅是重要的生物多样性热点，也是当地社区身份认同不可分割的一部分。
-
-我们因自然而存在。如果没有自然，就没有我们。我们所有人都必须保护自然，我也将为此全力以赴。
-
-在具体实践层面，该项目通过赋予当地社区主导权，让他们在弥补生物多样性记录关键知识空白的工作中发挥核心作用。为此，项目培训社区居民使用全球定位系统和70台野外监测相机等现代科学工具，对物种进行监测，并编制调查成果清单。对林布而言，这次培训改变了他的人生：
-
-过去如果有人报告该区域有野生动物出现，我们很难相信。但现在，相机提供了证据，帮助我们核实信息的真实性。
-
-除培训外，项目还通过重构地方管理体系，在治理层面推动变革，使其更加高效、透明、公平。该方法的核心是一种包容性治理模式，将妇女、母亲群体和边缘化社区积极纳入领导与决策角色。
-
-这种综合性方法不仅加强了保护成效和生物多样性记录工作，还为干城章嘉峰保护区赢得更广泛的全球认可奠定基础。
-
-项目为该区域纳入世界自然保护联盟（IUCN）绿色名录所需的严格标准进行了试点，同时与教科文组织“人与生物圈计划”（MAB）框架保持一致——从而助力其未来被指定为“教科文组织生物圈保护区”。
-
-这些举措共同推动尼泊尔朝着实现《昆明-蒙特利尔全球生物多样性框架》目标迈进，尤其是 到2030年 保护30%的陆地、内陆水域、海洋和沿海区域 的承诺。
-
-世世代代的人们为我们守护了干城章嘉。如今，延续这项事业是我们这一代人的责任。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260215043815im_%2Fhttps%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-IDEE-WEB.jpg.webp&q=75" alt="欢迎步入第二次量子革命时代"></div><p align="center"><em>欢迎步入第二次量子革命时代</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260215043815im_%2Fhttps%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-GA-ORA-WEB.jpg.webp&q=75" alt="奥拉·马雷克-马丁内斯：“我们的知识长期以来一直被当作民间传说”"></div><p align="center"><em>奥拉·马雷克-马丁内斯：“我们的知识长期以来一直被当作民间传说”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260215043815im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/COU-1-26-GA-SAMI-WEB.jpg.webp?w=800&quality=75" alt="萨米人：不可或缺的气候变化守护者"></div><p align="center"><em>萨米人：不可或缺的气候变化守护者</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260215043815im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/COU-1-26-GA-NAMIBIE-WEB.jpg.webp?itok=Wmo0wi-T&width=289&height=192" alt="卡拉哈里的神秘苍穹"></div><p align="center"><em>卡拉哈里的神秘苍穹</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260215043815im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/shutterstock_1158133369.jpg.webp?w=800&quality=75" alt="教科文组织助力维姆比生物圈保护区，南非河流成社区早期预警系统"></div><p align="center"><em>教科文组织助力维姆比生物圈保护区，南非河流成社区早期预警系统</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260215043815im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-08%2FTeachersCannotBeCoded%2520%25E2%2580%2593%25C2%25A0WEB%2520%25281920%2520x%2520800%2520px%2529.jpg.webp&q=75" alt="教师非代码可及"></div><p align="center"><em>教师非代码可及</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260215043815im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-08%2FJackline%2520Ossman.jpg.webp&q=75" alt="教科文组织培训追踪员助力土著知识保护"></div><p align="center"><em>教科文组织培训追踪员助力土著知识保护</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260215043815im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-07%2FSEAFLOWER%2520JPG%2520ALTA-028.jpg.webp&q=75" alt="教科文组织助力哥伦比亚社区重建生态和生计系统"></div><p align="center"><em>教科文组织助力哥伦比亚社区重建生态和生计系统</em></p>
-
-
----
-### 农村社区学习中心能力建设项目（第四期）总结会成功召开
-
-*2025-12-15 09:17*
-
-2025 年 12 月 3 日， 农村社区学习中心 （ CLC ）能力建设项目 （第四期）总结会在北京师范大学成功召开。会议由联合国教科文组织东亚地区办事处、中国成人教育协会、国家开放大学和联合国教科文组织国际农村教育研究与培训中心（以下简称 “ 农教中心 ” ）主办。来自全国近 20 个省（市、自治区）的项目点代表、专家学者与政策制定者线下参会，线上参会逾千人。
-
-开幕式上，中国成人教育协会副会长林金安高度肯定了 农村社区学习中心（ CLC ）能力建设项目（第四期）三年来的成效。他表示，该项目推动成人教育与职业培训从广泛覆盖走向精准赋能，有效促进了乡村特色产业发展。面对农村变革带来的新需求，他希望各方能在重点领域加强支持和投入，优化资源配置，深化技能培训与产业融合，并将项目经验转化为务实行动，持续激发乡村内生动力，为推进乡村振兴和教育强国建设做出更大贡献。
-
-国家开放大学原副校长、中国教育国际交流协会终身教育分会理事长杨孝堂指出，第四期 CLC 项目紧扣乡村振兴与技能型社会建设需求，通过行动研究和创新实践提升农村居民的数字素养与可持续发展能力，为学习型社区建设提供了重要支撑。他表示，国家开放大学依托覆盖全国的办学体系和数字化技术平台持续推进开放教育、继续教育、社区教育和老年教育等领域的改革。未来，国家开放大学将继续推动人工智能与终身教育深度融合，加强社区学习中心建设，助力乡村振兴与学习型社会发展。
-
-北京师范大学校务委员会副主任、农教中心主任周作宇表示，第四期农村 CLC 项目扎根地方需求，在扩大学习机会、文化传承和社区治理方面取得积极进展，并通过数字资源和跨区域合作形成了互学共进的网络。他提出，该项目未来应更好回应农村学习者的多样化需求，推广灵活包容的学习模式，将绿色技能和气候适应内容融入课程以增强社区韧性，同时加强跨部门协同，使社区学习中心成为服务乡村振兴和基层治理的重要平台，并强调需持续凝聚共识、深化合作，为建设学习型农村贡献力量。
-
-联合国教科文组织东亚地区办事处主任夏泽翰在视频致辞中高度肯定中国与联合国教科文组织在成人教育与终身学习领域二十余年的合作成果。他表示，农村 CLC 项目已带动数百个社区焕发活力，形成创业培训、数字素养与民生服务相结合的创新实践，有效赋能妇女、青年与农民，推动乡村产业发展，既契合可持续发展目标，也符合中国乡村振兴与数字化战略。面向未来，他建议进一步强化数字化学习、绿色技能与创业教育，深化跨部门协作，确保不让任何学习者掉队，并表示教科文组织将继续与中方伙伴携手推进全民终身学习的高质量发展。
-
-在主旨演讲环节，泰国皇室基金会外事部主任 Suleeporn Choopavang 介绍了基金会在农村创业教育和可持续发展领域的实践经验。她指出，基金会自 1988 年成立以来始终致力于提升农村贫困人口生活质量，通过“ PatPat ”品牌帮助小农户拓展市场、提升产品附加值，并依托示范中心、技术培训等支持农民开展农业加工、工艺改良和社区创业。她强调，创业教育是促进乡村可持续发展的关键力量，基金会将继续推动产业、环境与民生的协同发展，携手各方促进农村社区持续繁荣。
-
-国家开放大学培训学院院长汪启富介绍了家政 “ 技能学历双提升 ” 人才培养模式。他指出，国家开放大学自 2017 年起开展大规模家政技能培训，通过课程融通、专业重构和产教融合推动从业人员实现技能与学历“双提升”，并向社会免费开放课程，纳入全国家政信用信息管理平台。他表示，国家开放大学将进一步完善治理架构和学分银行体系，以“岗位需求 + 技能培训 + 技能评价 + 就业服务”的模式支持家政人员职业发展，并与农村 CLC 深化合作，为乡村劳动力技能提升、稳定就业和家政兴农提供有力支撑。
-
-农教中心项目协调员吴云菲全面回顾了第四期农村社区学习中心（ CLC ）能力建设项目的实施情况。本期项目覆盖全国 21 个省、市、自治区，围绕非遗传承、技能培训、数字素养、老年教育和创新创业等主题，探索了自组织学习小组、在线学习社群和代际学习等多样化学习形式，并通过全国农村 CLC 年会、能力建设培训、案例研究、省级互学互鉴及线上校长沙龙等活动，提升 CLC 管理者和骨干教师的能力、促进跨区域经验共享。未来，项目组将继续加强数字化建设和区域网络合作，推动 CLC 在乡村振兴与可持续发展中发挥更大作用。
-
-实践案例分享环节由国家开放大学终身教育研究院院长杜若主持。
-
-在案例分享环节，天津市宝坻区林亭口镇成人文化技术学校校长王卫东分享了通过培训赋能推动非遗大蒜产业焕发乡村振兴新活力的探索；河北省巨鹿县职教学校校长姚会秒介绍了“金银花课堂”在培育农村新动能方面的成效；浙江省杭州市西湖区双浦镇王亚萍老师展示了以培训赋能和创客引领提升“浦韵”农民新质生产力的创新实践；江苏省盐城市建湖县沿河镇社区教育中心校长成晔分享了“建湖淮剧”在传承推广过程中的经验；广西龙胜各族自治县民族社区教育学院院长杨杰军展示了学院促进“龙胜风味油茶”和“龙胜主编”非遗传承的生动案例；山东济南幼儿师范高等专科学校韦娜老师则介绍了老年人智慧生活科普工作室在提升社区数字素养与治理能力方面的探索。这些多元的案例展示了农村社区学习中心在乡村产业发展、文化传承与社区治理中的价值。
-
-国家开放大学胡立峰教授在案例分享环节总结中指出，各地农村 CLC 形成了丰富而接地气的实践成果，其中两点成效最为突出：一是课程设置贴近农民需求；二是项目覆盖面广，关注青壮年农民、老年群体、妇女、残障人士和留守儿童等多元群体。他鼓励各地进一步提炼经验、加强交流、不断提升项目成效。
-
-此次农村 CLC 能力建设项目总结会的举办为农村 CLC 从业者提供了交流互学的平台，深化了项目点之间的合作，提升了管理者的专业能力，为 CLC 在乡村可持续发展中发挥更大作用奠定了基础。未来，农村 CLC 将继续激发内生动力、加强多方协同，为乡村振兴和农村可持续发展贡献更坚实力量。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260217020512im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/pldogeykjdwzbv4.png.webp?w=800&quality=75" alt="案例征集 | 世界遗产贡献可持续发展目标：2026年主题“知识与技能”"></div><p align="center"><em>案例征集 | 世界遗产贡献可持续发展目标：2026年主题“知识与技能”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260217020512im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/COU-1-26-GA-CHINE-WEB.jpg.webp?w=800&quality=75" alt="中国：传统傣医焕发的璀璨活力"></div><p align="center"><em>中国：传统傣医焕发的璀璨活力</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260217020512im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/2025%20IYF%20photos_1.png.webp?w=800&quality=75" alt="2025 IYF | 青年之声：多彩心声，共享热爱"></div><p align="center"><em>2025 IYF | 青年之声：多彩心声，共享热爱</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260217020512im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20251209173609.jpg.webp?w=800&quality=75" alt="2035科技智库讲堂：从国际组织视角看中国科技创新发展"></div><p align="center"><em>2035科技智库讲堂：从国际组织视角看中国科技创新发展</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260217020512im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/Pic%201.JPG?itok=ZPcUCZuD&width=289&height=192" alt="2025年国际残障人日特别活动：“包容咖啡体验”走进北京联合国大楼"></div><p align="center"><em>2025年国际残障人日特别活动：“包容咖啡体验”走进北京联合国大楼</em></p>
-
-
----
-### 2035科技智库讲堂：从国际组织视角看中国科技创新发展
-
-*2025-12-10 06:38*
-
-12月8日，中国科学技术发展战略研究院与中国科学技术交流中心联合组织开展“2035科技智库讲堂”活动，邀请联合国教科文组织（UNESCO）东亚地区办事处主任、2019年中国政府友谊奖获得者夏泽翰（Shahbaz Khan）以“从国际组织视角看中国科技创新发展”为主题作专题学术讲座。科技部国际合作司、战略研究院、交流中心、国际科技合作中心、科技日报社人员在现场参加学习交流，河北省科技创新战略研究院人员在线上参加活动。
-
-夏泽翰教授以UNESCO的使命与2030年可持续发展目标作为切入点，从国际组织的视角，讲述了中国在推动全球科技创新合作、形成科技创新共识和搭建多边科学框架等方面的积极贡献，以及依托UNESCO一类中心和二类中心等合作平台，与UNESCO在人工智能、开放科学、科学外交等方面开展的务实合作。夏泽翰表示，中国“以人为本”“共同富裕”的发展理念与UNESCO“不丢下任何一个”的主张本质上是相通的，UNESCO和中国在科技创新领域有着共同的目标。今后双方在支持绿色发展理念、推动科技伦理研究、促进南南科技合作方面拥有广泛合作空间。此外，夏泽翰还就推动实现可持续发展目标、建设更加包容可持续的全球创新生态提出了观点建议。
-
-在交流讨论环节，与会人员就中国参与开放科学的实践、UNESCO在国际科技合作中发挥的作用及UNESCO未来与中国的合作进行了讨论。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260209070901im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2Fpldogeykjdwzbv4.png.webp&q=75" alt="案例征集 | 世界遗产贡献可持续发展目标：2026年主题“知识与技能”"></div><p align="center"><em>案例征集 | 世界遗产贡献可持续发展目标：2026年主题“知识与技能”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260209070901im_%2Fhttps%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-GA-CHINE-WEB.jpg.webp&q=75" alt="中国：传统傣医焕发的璀璨活力"></div><p align="center"><em>中国：传统傣医焕发的璀璨活力</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260209070901im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2F2025%2520IYF%2520photos_1.png.webp&q=75" alt="2025 IYF | 青年之声：多彩心声，共享热爱"></div><p align="center"><em>2025 IYF | 青年之声：多彩心声，共享热爱</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260209070901im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/Picture1_2.jpg.webp?itok=2HtbqYMg&width=289&height=192" alt="农村社区学习中心能力建设项目（第四期）总结会成功召开"></div><p align="center"><em>农村社区学习中心能力建设项目（第四期）总结会成功召开</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260209070901im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/Pic%201.JPG?itok=ZPcUCZuD&width=289&height=192" alt="2025年国际残障人日特别活动：“包容咖啡体验”走进北京联合国大楼"></div><p align="center"><em>2025年国际残障人日特别活动：“包容咖啡体验”走进北京联合国大楼</em></p>
-
-
----
-### 教科文组织开启塑造媒体行业灾害应对能力新篇章
-
-*2025-12-04 12:04*
-
-这份 《媒体机构备灾与应灾计划（范本）》 适用于不同规模和类型的媒体机构。作为该领域首份全球蓝图，它提供了可适应多样化背景的可操作框架。
-
-源于加强全球媒体韧性的承诺，创建这一新资源的工作于 2024 年启动，并与亚太广播联盟合作推进。
-
-通过与媒体组织、灾害管理专家、地区广播联盟以及联合国姊妹机构 —— 包括联合国减少灾害风险办公室和国际电信联盟 —— 开展研究和磋商，《计划（范本）》反映了全球灾害多发地区新闻机构所面对的现实情况，并对 此过程中发现的差距与需求 做出回应。
-
-《计划（范本）》为在不同运营和采编领域创建全面的机构框架提供了分步指导。从标准操作程序，到支持准确且符合伦理的灾害报道的采编政策，其设计可根据国家和地方的具体情况予以调整。
-
-作为可扩展解决方案，《计划（范本）》适用于大型广播公司以及小型地方媒体，无论是广播、印刷还是数字媒体。文件附带一套可定制的附件（如模板和工作表），以支持实际实施。
-
-《计划（范本）》于 2025 年 11 月 26 日在斯里兰卡科伦坡举行的第九届亚太广播联盟气候行动与灾害防治媒体峰会上向全球发布。
-
-联合国教科文组织的《媒体机构备灾与应灾计划（范本）》为媒体行业提供了一个从被动反应转向主动防备、从脆弱走向坚韧的框架。
-
-此次发布将这一新资源接入各地区媒体代表的真实经验。与会者通过案例研究深入剖析全球媒体防备能力的现状。
-
-一个由媒体、灾害管理当局、民间社会、联合国减灾办和教科文组织代表组成的专家小组展开探讨，议题包括：在灾害管理中如何满足媒体对专门支持的日益增长的需求，以及可以建立何种类型的合作伙伴关系。
-
-随后，参与者进入实践环节，测试《计划（范本）》。通过模拟灾害场景的演练，他们将理论转化为具体的行动要点。
-
-此次发布标志着提升媒体机构灾害防备能力的更广泛努力业已开始。在未来数月及数年中，联合国教科文组织将继续支持各媒体机构应用《计划（范本）》，并制定其自身的灾害防备与响应计划。
-
-能力发展倡议将进一步强化采编能力，以开展有效的灾害与气候报道，并促进媒体与其他部门之间的合作。
-
-请访问 专题网页 ，获取多语种《计划（范本）》文件，并探索来自不同地区新闻编辑室的案例研究，了解他们的经验与教训。
-
-我们鼓励世界各地的媒体机构和支持组织在其自身背景下应用此工具，并与联合国教科文组织分享自身的成功经验。
-
-媒体是灾害防备、响应及降低风险的关键贡献者。 《 媒体机构备灾与应灾计划（范本） 》 是联合国教科文组织致力强化其角色的努力的一部分。其他举措包括：在众多灾害多发地区开展媒体能力建设，以及开发 《 媒体机构灾后需求快速评估调查 》 等全球性工具与资源。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260208012506im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2Fdiyathma2.jpg.webp&q=75" alt="女童与妇女教育奖得主帮助斯里兰卡女生学习编程，增强自信"></div><p align="center"><em>女童与妇女教育奖得主帮助斯里兰卡女生学习编程，增强自信</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260208012506im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/pldogeykjdwzbv4.png.webp?w=800&quality=75" alt="案例征集 | 世界遗产贡献可持续发展目标：2026年主题“知识与技能”"></div><p align="center"><em>案例征集 | 世界遗产贡献可持续发展目标：2026年主题“知识与技能”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260208012506im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/Web%20banner%202024_4th%20edition.png.webp?w=800&quality=75" alt="提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖"></div><p align="center"><em>提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260208012506im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2F2025%2520IYF%2520photos_1.png.webp&q=75" alt="2025 IYF | 青年之声：多彩心声，共享热爱"></div><p align="center"><em>2025 IYF | 青年之声：多彩心声，共享热爱</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260208012506im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/Picture1_2.jpg.webp?itok=2HtbqYMg&width=289&height=192" alt="农村社区学习中心能力建设项目（第四期）总结会成功召开"></div><p align="center"><em>农村社区学习中心能力建设项目（第四期）总结会成功召开</em></p>
-
-標籤：信息与传播
-
-
----
-### 2025“一带一路”青年创意与遗产论坛·南京篇
-
-*2025-12-09 08:41*
-
-11 月 17 日至 19 日，“ 2025 ‘一带一路’青年创意与遗产论坛”（ 2025 IYF ）南京部分成功举办。作为论坛的重要开篇，南京站聚焦 “ 数字创新与创业：青年助力遗产保护与传承 ” ，汇聚全球青年代表、专家学者，通过主旨演讲、青年分享会、实地考察等多元形式，搭建跨文化交流平台，为文化遗产保护注入青春活力。
-
-开幕式上，联合国教科文组织社会人文科学部代理助理总干事莉迪亚 · 布里托（ Lidia Brito ）通过视频致辞强调：“这场论坛不只是一场活动。它体现了教科文组织对‘青年群体优先’这一理念的认可，也践行着我们助力青年成为发展核心驱动力的承诺。” 中国教育部副部长任友群亦通过视频寄语青年，期望他们成为丝路精神的弘扬者、世界发展的贡献者与技术创新的开拓者。江苏省委宣传部副部长徐宁，南京市常委、宣传部部长季铁军以及联合 国教科文组织协会世界联合会秘书长杜越分别在开幕式致欢迎辞。
-
-在南京部分的活动中，青年代表们通过一系列形式多样的互动环节，深入参与到文化遗产保护的理论学习与实践探索中。主旨演讲环节，联合国教科文组织地区教育办公室教育主管崔美英女士系统阐释了联合国及教科文组织的任务与愿景；联合国教科文组织乡村创意与可持续发展教席主持人、北京大学文化产业研究院院长向勇教授则结合前沿案例，分享了数字技术与遗产保护融合的创新路径，为青年构建起兼具理论高度与实践导向的知识体系。另外，联合国教科文组织非洲优先与对外关系部门协会和俱乐部联络官兼协调员阿塞尔·尤特盖诺娃（ Assel Utegenova ）女士，泰国联合国教科文组织全国委员会秘书长威拉 · 肯卡西堪（ Wira Khaengkasikarn ）先生，以及中国世界遗产青少年教育中心主任袁爱俊女士分别就主题“文化科技融合创新的青年力量”发表讲话。
-
-活动期间，青年代表们不仅积极参与青年分享会，围绕遗产保护与科技融合等议题展开热烈交流，还走进南京大学，与专家学者面对面座谈，探讨遗产保护的前沿趋势与实践案例。在明城墙、金陵小城等文化遗产地的实地研学中，青年们亲身体验了南京在遗产保护中的技术应用与创新实践，深化了对文化遗产活化利用的理解。
-
-为进一步激发青年创意，论坛还设置了成果分享会，参会青年代表结合南京之行的观察与思考，从科技赋能与创新创业角度进行小组讨论并分享讨论成果。同时， 2025 “家乡之美”征集活动以“来自家乡的民俗故事”为主题，收集了 30 名参会青年的影像、文字与设计等多种形式的投稿作品，呈现了家乡文化的多样魅力，展现了青年一代在文化传承中的创造力与行动力。
-
-IYF 南京以“理论 + 实践 + 成果 ” 的活动设计，为全球青年搭建了文化交流与创新实践的平台，既强化了跨文化理解，也为文化遗产保护与传承凝聚了青春力量。
-
-<div align="center"><img src="http://web.archive.org/web/20260107213202im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/Picture1_2.jpg.webp?itok=2HtbqYMg&width=289&height=192" alt="农村社区学习中心能力建设项目（第四期）总结会成功召开"></div><p align="center"><em>农村社区学习中心能力建设项目（第四期）总结会成功召开</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260107213202im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-12%2F%25E5%25BE%25AE%25E4%25BF%25A1%25E5%259B%25BE%25E7%2589%2587_20251209173609.jpg.webp&q=75" alt="2035科技智库讲堂：从国际组织视角看中国科技创新发展"></div><p align="center"><em>2035科技智库讲堂：从国际组织视角看中国科技创新发展</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260107213202im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/Pic%201.JPG?itok=ZPcUCZuD&width=289&height=192" alt="2025年国际残障人日特别活动：“包容咖啡体验”走进北京联合国大楼"></div><p align="center"><em>2025年国际残障人日特别活动：“包容咖啡体验”走进北京联合国大楼</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260107213202im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fthumb_pub_cover_large%2Fpublic%2Funesdoc_medias%2F0000396474.png.webp&q=75" alt="Publication"></div><p align="center"><em>Publication</em></p>
-
-
----
-### 最后的"60条纹披肩”织工：巴拉圭活态遗产
-
-*2025-12-08 17:03*
-
-在殖民时代前的巴拉圭，土著民族沿用世代相传的独特技艺，用天然材料手工编织披肩。19世纪60年代的三国同盟战争期间，一种名为"60条纹披肩"的服饰成为坚韧不屈的象征。在皮里韦维——最早发生城市战役的地区之一，战士们依靠这种披肩取暖、防护甚至伪装。
-
-战后，这种披肩继续伴随人们的日常生活和仪式传统。1901年，“巴拉圭手工业展览会”认可国产披肩，标志着其文化重要性获得官方承认。
-
-2023年，编织“60条纹披肩”的祖传及传统工艺 被教科文组织认定为非物质文化遗产 ，并于同年列入《急需保护的非物质文化遗产名录》。
-
-披肩仍面临多重挑战，从织工数量的稀少，到原材料价格的高昂。2024年，从秘鲁进口的高价纱线迫使工匠们放慢生产节奏，使得每件成品更为稀有珍贵。随着这类纱线日益稀缺，要保持披肩特有的捻度、韧性、光泽等工艺美学品质，仍需付出大量心力。
-
-目前，由于原料短缺，我们已经停工，等待从秘鲁运来的纱线。可悲的是，如果收不到纱线，我们只能收起工具。
-
-如今，为确保这项技艺得以保存并世代延续，凭借专业造诣和奉献精神被誉为"人间国宝"的塞戈维亚（Rosa Segovia）等女性工艺大师肩负起传承使命。
-
-2019年，她在家中创办了"60条纹披肩保护学校"，向女性传授披肩3大组成部分——主体、流苏和护边（fajita）的独特编织技法。
-
-继续传授技艺是我的责任，我不想把我的知识带入坟墓。
-
-教科文组织的认定为披肩保护开启了资金通道。2025年，在巴拉圭国家文化秘书处与巴拉圭手工艺研究所联合实施的《紧急保护计划》支持下，工匠们得以从秘鲁采购优质丝光棉纱。当前巴拉圭正在研发符合大师标准的本土纱线，以保障这项工艺的长期存续。
-
-但愿上帝保佑，我们能找到解决方案，让所有女性获得资金支持来学习和传承这项传统，使其永不消亡。为什么要这么做？因为这种披肩仅存在于美洲巴拉圭的皮里韦维城，为何不推向世界？
-
-该案例表明， 教科文组织《急需保护的非物质文化遗产名录》 不仅是警示牌，更是强有力的保护工具。通过识别濒危传统、技艺与文化表达形式，它向世界发出行动号召。
-
-列入名录的项目不仅能获得技术援助和紧急资金，国际能见度的提升更能强化动员力量，确保文化遗产在社区中的传承和生机。
-
-12月8-13日于印度新德里召开的 保护非物质文化遗产政府间委员会第20届常会 上，11项实践将接受审议，有望列入《急需保护名录》。
-
-从乌兹别克斯坦的“库布孜的制作和演奏艺术”，到肯尼亚“达伊达社区姆瓦津迪卡精神之舞”，这些提名昭示着：遗产不仅关乎古迹与景观，更蕴含塑造日常生活、赋予生命意义的实践、叙事与技艺。
-
-除审议《急需保护名录》提名外，委员会还将评估53项申报教科文组织《人类非物质文化遗产代表作名录》的遗产项目。该代表作名录目前已收录来自150多个国家的780余项活态遗产实践。
-
-<div align="center"><img src="http://web.archive.org/web/20260304122425im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/UNESCO%20Statement_CH.png.webp?itok=BqXkO2Id&width=289&height=192" alt="伊朗——教科文组织呼吁避免冲突波及学校"></div><p align="center"><em>伊朗——教科文组织呼吁避免冲突波及学校</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260304122425im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-02/shutterstock_2561706441.jpg.webp?w=800&quality=75" alt="推动理工科教育中的性别平等：激励女孩追求科学"></div><p align="center"><em>推动理工科教育中的性别平等：激励女孩追求科学</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260304122425im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/Web%20banner%202024_4th%20edition.png.webp?w=800&quality=75" alt="提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖"></div><p align="center"><em>提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260304122425im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/2025%20IYF%20photos_1.png.webp?w=800&quality=75" alt="2025 IYF | 青年之声：多彩心声，共享热爱"></div><p align="center"><em>2025 IYF | 青年之声：多彩心声，共享热爱</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260304122425im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-10/cover%20vol%209%201.jpg.webp?itok=wtoKodgR&width=289&height=192" alt="教科文组织发布《非洲通史》3卷新作"></div><p align="center"><em>教科文组织发布《非洲通史》3卷新作</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260304122425im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/MONDIACULT%202025%20%281%29_0.png.webp?w=800&quality=75" alt="2025年世界文化政策与可持续发展会议：教科文组织呼吁强化文化政策和艺术家保障"></div><p align="center"><em>2025年世界文化政策与可持续发展会议：教科文组织呼吁强化文化政策和艺术家保障</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260304122425im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/Jackline%20Ossman.jpg.webp?w=800&quality=75" alt="教科文组织培训追踪员助力土著知识保护"></div><p align="center"><em>教科文组织培训追踪员助力土著知识保护</em></p>
-
-
----
-### 国际生命科学研究奖授予来自中国、沙特、喀麦隆的获奖者
-
-*2025-11-25 11:19*
-
-在不断变化的世界中，科学对于应对全球最紧迫的挑战至关重要——诸如流行病、生物多样性丧失、粮食安全问题等。生命科学尤其突出，它在帮助社会提升生活质量、构建更具韧性和公平的未来方面发挥着关键作用。
-
-来自中国、沙特阿拉伯、喀麦隆的３位研究人员因在医学和公共卫生领域的卓越贡献受到表彰。他们的研究成果涵盖中暑、疟疾，以及新发传染病预防等方向。
-
-该奖项由赤道几内亚共和国政府资助，自2008年开始颁发，每年３个名额，总奖金30万美元。颁奖仪式将在赤道几内亚首都马拉博举行，获奖者还将获颁赤道几内亚艺术家恩苏（Leandro Mbomio Nsue）创作的“部族融合”（Integración Tribal）雕塑及获奖证书。
-
-一项新的非洲青年女科学家支持计划也在本届正式启动，奖学金总额5万美元，将授予科研严谨、研究议题契合非洲重大挑战的女性研究者。此举再次体现了教科文组织对包容性与创新性科学，以及女性在科学中的重要作用的重视。
-
-奖项国际评委会由５位知名科学家组成，成员包括： 贾金 教授（Appolinaire Djikeng 美国）、埃尔·穆尔斯利 教授（Rajaâ Cherkaoui El Moursli 摩洛哥）、阿罗约·韦拉斯特吉 博士（Rossana Arroyo Verastegui 墨西哥）、埃甘别尔季耶娃 博士（Dilfuza Egamberdieva 乌兹别克斯坦）、阿格博苏 教授（Kodjo Agbossou 多哥）。
-
-2025年联合国教科文组织—赤道几内亚国际生命科学研究奖的３位获奖者是：
-
-利雅得国王沙特·本·阿卜杜勒阿齐兹医学院
-
-布沙马教授因在中暑研究方面的开创性工作而获奖，这些成果彻底改变了人们对中暑的科学认知及临床处理方式。他首次建立起中暑、全身炎症以及热应激反应之间的关键联系，这些机制如今已成为应对气候变化公共卫生挑战的核心。他利用狒狒建立的实验模型推动了重大突破，包括“人工下丘脑”等专利技术以及首个中暑快速诊断测试的出现。 这些创新成果不仅在医学上具有里程碑意义，也影响了全球公共卫生政策，并重塑了极端热浪背景下的预防策略。
-
-莱克 教授因在寄生虫感染免疫学，特别是疟疾方向的深入且创新性研究而获奖。近年来，她的研究在妊娠期疟疾、胎盘疟疾，以及流行区人群免疫形成机制等方面取得重大进展。她的成果对世界卫生组织制定孕期疟疾预防建议发挥了重要作用，为全球抗击疟疾行动作出了突出贡献。
-
-高福教授因在病毒学及全球公共卫生领域的重要贡献获奖。他共同发现了SARS-CoV-2病毒，并在２项重要医学突破中发挥关键作用：全球首个获批的中和抗体药物Etesivimab以及首个获批的重组蛋白亚单位疫苗ZF2001。作为创新“RBD二聚体”疫苗策略的开创者，他推动的疫苗已在多个国家为超过3亿人接种。这一策略也为研制可覆盖包括MERS和SARS在内的广谱冠状病毒疫苗奠定了基础。
-
-阿布博士研发出富含蛋白质和维生素A原、并能耐受非生物胁迫的玉米品种，适用于非洲氮素贫瘠土壤及巫根草侵染地区，为可持续粮食安全作出贡献。她还推动建立了加纳首个玉米双单倍体育种平台，大幅加速优良品种的培育。
-
-孔帕奥雷博士因在非洲语境下开展的精准诊断策略研究而获奖，其研究重点为与病毒性肝炎（HBV、HCV）及幽门螺杆菌相关的肝胆肿瘤。她的工作使患者可根据肝细胞癌风险等级进行细致诊断，为靶向性、有效性的治疗策略铺平道路。
-
-在快速变化的世界中，科学至关重要，因为它能帮助人类社会应对新发疾病、流行病、大流行病、生物多样性丧失、自然资源减少、粮食安全、气候变化以及自然灾害等最紧迫挑战。
-
-<div align="center"><img src="http://web.archive.org/web/20260907095524im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?itok=I4J686fY&width=289&height=192" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260907095524im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-08/PR%20PHOTO.jpeg.webp?itok=clzq_riF&width=289&height=192" alt="教科文组织总干事重申对黎巴嫩的承诺"></div><p align="center"><em>教科文组织总干事重申对黎巴嫩的承诺</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260907095524im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-08/PHOTO-2026-08-15-13-28-46.jpg.webp?itok=zZpI4CpJ&width=289&height=192" alt="教科文组织总干事重申对乌克兰的承诺"></div><p align="center"><em>教科文组织总干事重申对乌克兰的承诺</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260907095524im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2024-11/school-violence-bullying.jpg.webp?itok=qIRkL3l5&width=289&height=192" alt="关于终止教育中的暴力及通过教育终止暴力，您需要了解这些"></div><p align="center"><em>关于终止教育中的暴力及通过教育终止暴力，您需要了解这些</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260907095524im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-08/statement_ch.png.webp?itok=MpYck68V&width=289&height=192" alt="5年：教科文组织呼吁全面恢复阿富汗女童和妇女受教育权"></div><p align="center"><em>5年：教科文组织呼吁全面恢复阿富汗女童和妇女受教育权</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260907095524im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-08/8f703793-9e7f-46ee-b599-5d2cf68b6a68.png.webp?itok=pvXr5b3P&width=289&height=192" alt="北京被指定为2029年教科文组织-国际建协世界建筑之都"></div><p align="center"><em>北京被指定为2029年教科文组织-国际建协世界建筑之都</em></p>
+联合国教科文组织—赤道几内亚国际生命科学研究奖由教科文组织执行局于2008年设立，在推动科学知识进步、加强可持续发展能力建设方面发挥着重要作用。该奖项与《2030年可持续发展议程》的目标高度契合，尤其致力于改善人类生活质量，不让任何人掉队。
 
 標籤：科学、技术、工程、数学、妇女与科学
 
 
 ---
-### 全民信息计划发布最新专题简报：赋能图书馆，共建包容性数字未来
+### 古典园林的活态保护——2026亚太地区世界遗产青年营造师国际交流活动侧记
 
-*2025-11-18 19:23*
+*2026-10-27 09:16*
 
-在 “ 互联网治理论坛（ IGF ）数字包容性动态联盟 ” 的框架下，联合国教科文组织信息全民获取计划（ IFAP ）发布了其第三份议题简报《 图书馆全球网络与地方影响：共建包容性数字未来的政策路线图》 。该简报由全民信息计划和国际图书馆协会联合会（ IFLA ）合作编制完成。
+古典园林在不断养护和利用的过程中也不断生长、变化并获得新的意义。 10 月 11 日至 13 日在中国苏州举行的“ 2026 亚太地区世界遗产青年营造师 ” 国际交流活动，其中主要议题就是讨论如何平衡维系这种人与遗产之间的关系。本届研讨会围绕 “ 古典园林：活态保护与公众参与 ” 主题开展深度交流，与会青年专业人士围绕 “ 保护如何使历史场所与其赖以形成的知识、生态过程和社区生活相协调 ” 展开了深入探讨。与会青年专家们探讨了保护工作如何能够在维护遗产地的同时更好的让相关的知识、生态过程和社区生活延续。
 
-全球仍有数十亿人尚未接入互联网，无法享受信息获取的潜在益处。与此同时，还有数十亿人虽已具备连接条件，却无法充分利用网络资源。图书馆能够触达不同群体，并具有将“连接”转化为“有意义的数字包容”的独特能力，是弥合数字鸿沟的重要力量。
+本次研讨会是联合国教科文组织东亚地区办事处、苏州市园林和绿化管理局与联合国教科文组织亚太地区世界遗产培训与研究中心（ WHITRAP ）苏州中心共同发起的三年行动计划中的一个活动，旨在表彰青年专业人士的贡献并推进国际交流。今年，组委会从来自 27 个国家的 68 个申报案例中，遴选出来自 10 个国家的 19 个案例。研讨会通过案例研讨、展览和实地考察将国际经验与地方实践有效联结。
 
-该专题简报已于第 43 届联合国教科文组织大会信息与传播委员会会议（ CI Commission ） 及 2025 年 11 月 5 日 在尼日利亚举办的电子政务理论与实践国际会议（ ICEGOV 2025 ）上发布。 IFAP 临时主席萨利赫 · 阿卜杜拉大使（ H.E. Ambassador Salih Abdullah ） 赞扬该成果具有前瞻性，能够应对新兴技术带来的挑战，并为会员国和利益相关方提供了促进包容与可持续知识社会的实用工具。
+开幕式上，苏州市副市长单杰强调了苏州在保护古典园林、传承传统技艺以及支持国际合作方面的承诺，并鼓励青年人积极交流技能、探索遗产保护的新路径。联合国教科文组织东亚地区办事处主任兼代表夏泽翰教授强调了青年人在塑造遗产可持续未来中的作用，并鼓励各方继续加强协作，以应对气候变化和城市化等挑战。
 
-在当今数字化挑战日益严峻的背景下，联合国教科文组织致力于推动多方利益相关者的合作，赋能图书馆，保障信息获取作为公共产品，以实现全民受益。
+研讨会主张将保护对象从单体的建筑与树木，拓展至更广阔的园林整体景观及其生态过程、文化实践和日常利用。公众参与则促使社区、专业人士和管理机构共同识别遗产价值，并为其保护与传承贡献力量。
 
-为助力《全球数字契约（ GDC ）》的落实及 WSIS+20 回顾进程，该简报提出了六大核心政策领域，包括：有意义的接入（ Meaningful Access ），性别鸿沟（ Gender Divide ），数字素养（ Digital Literacy ），多方参与（ Multi-stakeholder Participation ），数字信任与信息完整性（ Digital Trust and Information Integrity ），人工智能与新兴技术（ AI and Emerging Technologies ）。简报共提出 56 条针对会员国与利益相关方的政策建议与行动方案，并对来自南非与突尼斯的两个案例进行研究。
+尽管大家分享的案例背景各异，但都面临着相似的挑战：环境变迁、城市空间紧张、利用越来越少，以及传统技艺传承困难。研讨会分设 “ 景观韧性与创新传播 ” 和 “ 技艺传承与街区活化 ” 两个平行会场，中外青年代表在深度研讨中互学互鉴。
 
-该议题简报探讨了如何在多个层面充分利用全球图书馆网络，以推动数字包容目标的实现，包括促进数字公共产品（如开放教育资源 OER 和开放获取学术交流）的传播。它为政策制定者及政府、机构和社区等其他相关方提供了实用参考，帮助他们将图书馆置于数字政策的重要地位，确保数字化转型的成果普惠且以人为本。
+历史场所的保护，离不开维系其保护、修缮所需的知识与技能。比如在苏州留园，古建筑修缮中使用的传统髹漆工艺首先需要确定材料与工艺，而这又取决于匠人对木材状况、湿度的理解和把握，很大程度上要凭借匠人个人的丰富实践经验。
 
-<div align="center"><img src="http://web.archive.org/web/20251121025619im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/ifap_ethical_ai.png.webp?itok=AJZv8N0K&width=289&height=192" alt="全民信息计划研讨会探索人工智能伦理和包容性数据治理"></div><p align="center"><em>全民信息计划研讨会探索人工智能伦理和包容性数据治理</em></p>
+让青年从业者在实践中参与问题诊断与决策，由资深专家带领他们在实践中学习，这样更利于实现物质遗产保护与非物质文化遗产协同保护。要让从业者获得认可，并且让他们可以凭借技艺获得体面收入，这样传统技艺才可以持续传承下去。
 
-<div align="center"><img src="http://web.archive.org/web/20251121025619im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/ifap_wsis_news.jpg.webp?itok=B2vxgthr&width=289&height=192" alt="推进信息作为公共产品：全民信息计划助力WSIS+20回顾和2025互联网治理论坛"></div><p align="center"><em>推进信息作为公共产品：全民信息计划助力WSIS+20回顾和2025互联网治理论坛</em></p>
+社群参与是实现长效保护的另一项条件。在河内古街区，植栽遗产花园将庭院与当地的植物史、手工艺史和社会生活史关联起来。在哈维公屋（ Ha Vi Communal House ），他们积极与当地的匠人合作，梳理从漆树到艺术作品的历程，将遗产阐释与当代艺术、实践学习相结合。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251121025619im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-10/ifap_issue_brief.jpg.webp?w=800&quality=75" alt="促进信息无障碍：全民信息计划专题简报在2025普遍获取信息国际日会议上发布"></div><p align="center"><em>促进信息无障碍：全民信息计划专题简报在2025普遍获取信息国际日会议上发布</em></p>
+在中国上海宝山区青龙街，一位居民希望保留自己亲手栽种的那棵桂花树，为了满足这位居民的心愿，当地调整了修缮方案。这个细节说明，当居民的情感依恋能够真正影响保护决策时，公众参与才具有实质意义。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251121025619im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/ethical_AI_IFAP.jpg.webp?w=800&quality=75" alt="联合国教科文组织全民信息计划增强合作： 提升人工智能伦理和促进数字包容"></div><p align="center"><em>联合国教科文组织全民信息计划增强合作： 提升人工智能伦理和促进数字包容</em></p>
+景观知识与韧性之间的关系，在巴基斯坦瓦镇莫卧儿花园（ Mughal Garden Wah ）得到生动呈现：天然泉水、重力引水渠、植物配置与遮荫空间共同构成一个相辅相成的系统。要复原其水基础设施，就必须理解历史设计如何做到因地制宜，以及如何让这个系统在当代继续运作。
+
+在坦桑尼亚奔巴岛的案例，定期监测、海岸植被恢复和社区积极参与，有效缓解了考古遗址面临的各类风险。这些案例凸显了遗产面对环境压力时的脆弱性，以及地方传统知识对适应气候变化的潜在贡献；同时也强调，我们在推行传统实践的过程中也应该依据科学证据和不断变化的条件及时进行调整。
+
+来自法国卢瓦尔河畔肖蒙庄园（ Domaine de Chaumont-sur-Loire ）的多米尼克 · 若藏克（ Dominique Jauzenque ）先生介绍了肖蒙庄园的做法：通过将遗产、当代艺术与景观营造相结合加强遗产保护。肖蒙庄园举办国际花园节为探索未来景观设计提供了平台。研讨会期间，联合国教科文组织亚太世界遗产培训与研究中心苏州中心（ WHITRAP Suzhou ）与肖蒙庄园签署谅解备忘录，旨在加强双方在文化交流、联合展览、学术对话和园林遗产推广等方面的合作。
+
+遗产知识传播和如何触达新的受众也是本次研讨会的重要议题。苏州香山帮营造传统的数字档案，通过记录传统香山帮技艺、口述历史并结合园林三维立体呈现让观众更好地理解相关的知识和内容。该数字档案的教育价值在于匠人的充分参与以及将数字化学习与动手实践的无缝衔接。法国卢浮宫朗斯分馆的中国园林，则提供了一个互补案例，展示相关园林理论如何启迪当代设计并促进跨文化对话。
+
+本活动旨在推动跨学科、跨国界、跨代际的持续合作， 其意义和价值，将随着与会青年回到各自家乡并投入工作而渐渐凸显出来。我们希望这些青年专家能够带着实用的知识和更坚定的信心回到各自国家，为当地和社区发展持续做出贡献。
+
+
+---
+### 艺术走向行动：教科文组织在2026年香港文化与可持续发展会议上推动气候创意与文化遗产交流
+
+*2026-10-26 08:20*
+
+中国香港， 2026 年 10 月 16 日 —— 联合国教科文组织东亚地区办事处携两位韩国青年艺术家参加 2026 年香港文化与可持续发展会议（ CU:SU 2026 ），展示视觉艺术如何连接气候行动、社群参与与文化遗产。此次参会进一步提升了联合国教科文组织与韩国济州特别自治道 “ 济创：文化与创新共创可持续未来 ” （ Je Create: Culture and Innovation for a Sustainable Future ）项目框架下 “ 地球艺术：气候创意实验室 ” （ Art for Earth: Climate Creativity Lab ）这一区域性倡议的影响力。
+
+2026 年香港文化与可持续发展会议于 10 月 12 日至 13 日举行，以 “ 聚力成盟·实践以行 ” （ Alliance for Action ）为主题，探讨如何通过国际联盟与跨学科合作，将文化领域的理念转化为实际行动。会议由香港文化与可持续发展中心与香港演艺学院共同呈献，汇聚多地区的艺术家与文化工作者，交流文化如何促进可持续社区建设、加强社会联系并推动公众参与。
+
+联合国教科文组织的参与了会议专题讨论 7 ：视觉艺术实践（ Panel 7 – Visual Arts Practices ），着眼艺术博物馆、艺术博览会及画廊如何回应日益受到关注的可持续发展议题，以及来自香港和其他地区的实践经验如何为视觉艺术领域的未来发展提供启示。联合国教科文组织从艺术家创作实践与区域交流的角度出发，深讨创意实践如何直接回应环境挑战与社会议题。
+
+此次参会组成了 “ 济创 ” 项目下跨文化交流的一项重要环节，以期进一步加强文化与创意在应对可持续发展挑战中的影响力。项目下的 “ 地球艺术：气候创意实验室 ” ，旨在支持亚太地区以艺术创作回应气候变化的青年艺术家。通过区域公开征集与遴选，项目下设的艺术家交流系列活动（ Artist Exchange Series ）促进跨文化交流、同侪学习与合作，助力青年艺术家接触新的受众、业界同行及不同的文化语境。
+
+10 月 13 日，两位入选的韩国艺术家参加了主题为 “ 从海洋到城市：艺术如何重新构想气候行动 ” （ From Ocean to City: How Art Reimagines Climate Action ）的海报展示环节，介绍各自的艺术创作。他们的作品展示了视觉艺术如何将环境议题转化为更具象的体验，引发公众对日常行为的反思，并创造社区参与的机会。环节亦探讨了文化与艺术在推动实现可持续发展目标（ SDGs ）方面的潜力。
+
+李浩京（ Lee Ho Gyeong ）的作品《城市消费的再生痕迹》（ Upcycled Traces of Urban Consumption ）将收据、包装、纸张、木材及织物等日常废弃材料转化为视觉档案。通过升级再造与视觉叙事，作品呈现城市消费留下的物质痕迹，引导观众重新审视日常消费习惯及其对环境的影响。
+
+金河敏（ Kim Hamin ）的作品《希望的潮汐》（ Tides of Hope ）聚焦于在济州海岸清洁行动中收集的海洋垃圾，将废弃塑料与漂流木转化为家具，将环境行动与社区参与、社会包容相结合。作品通过海岸清洁活动、集体制作及公共展览，推动公众参与，并将社会关怀融入创作实践，向尤其是有学龄儿童的难民家庭，捐赠家具。
+
+两件作品共同呈现了一段从城市生活的 “ 消费前端 ” 到海洋污染的 “ 环境后端 ” 的旅程，串联起废弃物的产生与潜在解决方案。两位艺术家的创作路径各具特色却相辅相成：李浩京的作品着重引发个人反思并通过视觉表达带来冲击，金河敏则更加注重集体参与与社会关怀。两者均展示了艺术实践如何将环境议题与日常生活经验相联系，并启发公众以新的视角思考可持续发展。
+
+艺术展示亦引发了现场观众的积极交流。不少与会者主动走近两位青年艺术家，进一步了解他们的作品、创作过程及其对可持续发展的思考。这些面对面的交流为他们提供了直接分享创作理念的机会，也促进了文化工作者与参会者围绕视觉艺术如何回应环境挑战、启发可持续生活方式展开对话。
+
+除参与会议外，两位艺术家还参加了香港联合国教科文组织世界地质公园吉澳岛的实地考察，妾身领略当地的自然与文化环境，并与香港艺术家进行交流。此次考察恰逢岛上每十年举办一次的 “ 安龙太平清醮 ” 传统节庆，为艺术家了解非遗与社群文化实践提供了宝贵机会。
+
+此次交流将艺术家以当代创作回应环境议题的实践，与塑造当地居民对地方认同及人与自然关系的文化传统、地方知识和社群身份联系起来。来自韩国的青年艺术家与香港艺术家的相互交流，也将同侪学习延伸至会议场地之外，为围绕艺术实践、文化遗产与可持续发展开展跨文化对话创造了空间。
+
+这一交流体现了 “ 济创 ” 项目的核心愿景：推动创意与地方文化及社群相连接，同时鼓励跨文化、跨界别的知识交流。活动亦展现了文化遗产与当代艺术实践相互启发的潜力，为探索更加可持续的未来提供新思路。
+
+通过组织艺术家参与 CU:SU 2026 及吉澳岛的实地考察，联合国教科文组织进一步提升了 “ 济创 ” 项目在香港文化与可持续发展领域的能见度。相关艺术家交流活动展示了如何将以气候行动为主题的艺术创意作品与当地文化社群相连接，并为相互学习与未来合作创造机会。
+
+展望未来，联合国教科文组织期待与香港及亚太地区的艺术家、博物馆与画廊、文化机构、学术与研究界、民间社会、政策制定者及其他潜在合作伙伴继续开展交流。通过经验分享、共同创作与跨领域合作，持续推动区域合作网络建设，探索文化与创意如何为气候行动及可持续发展目标的实现作出贡献。
+
+
+---
+### 教科文组织非遗大会：审议64项提名，多国携手守护跨境活态遗产
+
+*2026-10-22 11:40*
+
+非物质文化遗产是指社区视为其共同文化遗产的实践、表现形式、知识和技能。这些活态传统涵盖口头表达、表演艺术、社会实践、仪式和节庆活动，代代相传，并随着社会环境的变化不断演变。在技术进步和社会变革正在重塑社会的当下，非物质文化遗产有助于社区保持身份认同和归属感，增强社会融合，并促进对文化多样性的尊重和文化间对话。
+
+第 21 届会议将审议全球 82 个国家提交的 64 项非遗申报。大会以“和谐福祉”为总主题，体现了非物质文化遗产在提升生活质量——涵盖身心健康以及人与自然环境的和谐关系——方面的推动作用。
+
+本届会议还将突显 全球非物质文化遗产认定和保护领域的重要趋势：
+
+根据暂定日程，委员会将于 12 月 1-3 日审议：
+
+以下是部分拟审议的申遗项目（点击查看完整 待审议提名清单 ）：
+
+点击 此处 加入 WhatsApp 媒体群组（如希望加入微信群，请发送电子邮件至 pressoffice@unesco.org 。）
+
+教科文组织不持有各项非遗提名材料中所含照片 / 视频的相关权利。如需使用素材，请向相应申遗文件中注明的联系人申请授权。
+
+电话：+33 1 45 68 14 22
+
+
+---
+### 联合国教科文组织“创意城市”设计论坛在上海探讨以人为本的人工智能与设计实践
+
+*2026-10-19 08:41*
+
+上海， 2026 年 9 月 28 日 —— 以 “ 设计向新，驭智行远 ” 为主题的联合国教科文组织 “ 创意城市 ” 设计论坛于世界设计之都大会（ WDCC ）期间举行。论坛由联合国教科文组织东亚地区办事处与上海市经济和信息化委员会共同主办，汇聚来自 11 个国家、 30 座城市的 17 位发言嘉宾，围绕人工智能与设计如何推动文化创意、教育和产业发展，并助力城市可持续发展等议题交流经验。
+
+本届论坛重点呈现多年期 “AI+ 设计 ” 优秀实践案例征集活动的首轮成果。该征集由联合国教科文组织东亚地区办事处联合上海合作伙伴共同发起，于 2026 年 5 月启动，旨在通过征集具体实践案例，展示人工智能与设计方法相结合，如何支持文化与创意发展、促进学习、推动可持续发展并增进社会包容。入选案例来自 15 个国家、 40 座城市，涵盖文化遗产、访客体验、创意产业和设计教育等领域。
+
+论坛伊始，联合国教科文组织东亚地区办事处主任兼代表夏泽翰教授作开幕致辞并强调，随着人工智能日益影响人们创作、接触和分享文化的方式，技术发展必须坚持以人为本、遵循伦理原则，并体现包容性。他指出： “ 因此，重要的问题不只是人工智能能做什么，更在于它如何被设计、治理，以及如何应用于具体的文化情境之中。 ” 他同时强调了设计在连接技术创新与人的需求、文化意义和社会发展重点方面的作用。
+
+联合国教科文组织东亚地区办事处自然科学部门负责人、项目专家杉浦爱博士也在论坛上作主旨演讲。她从科学、文化和城市发展的角度出发，阐述了在人工智能时代保持开放、增进公众理解、建立信任及推进负责任治理的重要性。她还介绍了办事处在区域层面持续开展的人工智能与文化工作，并指出相关工作致力于推动基于证据、立足文化语境的对话，探讨人工智能如何重塑文化创作、文化遗产及更广泛的文化与创意领域。
+
+当天的交流中，联合国教科文组织创意城市网络成员城市的代表，以及来自文化和设计机构、高校及企业界的人士分享了人工智能赋能设计的实践经验，并探讨负责任创新面临的新挑战。交流也强调，讨论人工智能不应只着眼于技术能力，还应关注其与文化语境、创意过程、教育、社区及公共生活之间的相互作用。
+
+入选的优秀实践案例也在论坛上展示，为实践者、创意城市及其他合作伙伴进一步交流提供了基础。此次征集并非竞赛，而是为发掘、记录和借鉴已经付诸实践的案例提供平台。通过推动实践者与创意城市及其他合作伙伴开展对话，论坛为各方比较不同经验、识别共同挑战提供了机会，并促进不同文化和机构背景之间的知识交流。
+
+上海自 2010 年以 “ 设计之都 ” 身份加入联合国教科文组织创意城市网络以来，持续推动设计驱动的创新与国际合作。通过世界设计之都大会（ WDCC ）和联合国教科文组织 “ 创意城市 ” 设计论坛，上海为各城市、机构和实践者提供了重要的交流平台，并持续加强设计、创意与城市可持续发展之间的联系。
+
+2026 年是这项多年期案例征集活动的第一年，相关征集活动也由此开启了长期的知识积累和国际合作进程。在今年交流成果的基础上，联合国教科文组织及其合作伙伴将继续记录新兴实践、扩大参与范围，并推动形成日益壮大的实践社群，共同探索负责任、包容且立足文化语境的人工智能与设计路径。
+
+
+---
+### 以社区为中心的AI创新助力非遗保护与传承
+
+*2026-10-19 08:12*
+
+2026 年 10 月 15 日，联合国教科文组织 “TechCul Dialogues” 网络研讨会系列第二期 “ 非物质文化遗产 ” 通过 Zoom 线上举行。研讨会汇聚多位文化产业研究人员及非遗从业者，共同深讨人工智能如何在尊重、传承社群权利与主体性的前提下，赋能非遗的保护与传承。 研讨会基于联合国教科文组织 2003 年《保护非物质文化遗产公约》的核心原则指出，非遗不仅是档案记录或数字资产的集合，更需通过人、技能、故事及代际关系得以延续，并在社群的传习与代际传递中不断演进。尽管 AI 为非遗的记录、学习和创新性参与带来了全新机遇，但其应用也引发了有关文化语境、数据所有权、知情同意、知识产权，以及可能将活态传统误读或简化为静态数字内容的风险等一系列讨论。
+
+来自英国赫尔大学、中国东南大学、新加坡 Project Broken Barges 、中国传媒大学非物质文化遗产传播研究中心以及西安航空职业技术学院的讲者分享了 AI 辅助传承的具体案例，涵盖了传统工艺记录、沉浸式技能培训体验开发，以及利用 AI 辅助叙事提升遗产知识的可普及性等。这些实践展示了技术在促进遗产传播和公众参与方面的巨大潜力，同时也强调了 AI 无法替代传承人身体力行的知识、文化判断力，以及遗产传承所依托的人际纽带 。
+
+讨论强调，负责任的 AI 应用必须由相关社群主导塑造。在设计与治理中的深度参与、恰当的知情同意与数据保护措施、透明的监管机制以及公平的利益共享，对于防止文化不当占有、确保技术服务于社群需求至关重要。讲者们还强调了因地制宜、持续测试评估以及长期能力建设的重要性，而非假设某一种技术方案能够通用于所有遗产领域。
+
+本次研讨会再次重申了一个核心信息： 人工智能应当协助社区按照自身的意愿让遗产保持生机，而不是取代作为遗产核心的人、知识与社会关系 。推动这一路径需要遗产实践者、传承社区、研究人员、技术开发人员以及公共机构之间的紧密合作，以确保科技创新能够为活态遗产的保护作出积极而有意义的贡献。
+
+
+---
+### 教科文组织携手编程猫开展“青少年AI中国行”，深化亚非人工智能教育合作
+
+*2026-10-16 19:42*
+
+本次活动集高级别政策论坛、科技主题实地研学、为期 3 天的学生培训与项目共创于一体，汇聚了来自中国、科特迪瓦、肯尼亚、纳米比亚、刚果共和国、泰国 6 个国家的联合国教科文组织官员、政府代表、教育工作者及学生。各方围绕人工智能教育合作、数字技能发展等共同优先议题，探讨调动教育资源、搭建伙伴关系、拓展跨区域学习机会的路径，兼顾本土实际需求与国际互联互通。
+
+该活动于 7 月 20 日召开了“重塑教育未来：亚非青少年人工智能教育与创新生态论坛”，由教科文组织教育信息技术研究所前所长展涛主持。论坛汇聚 6 国政府教育部门代表、教科文组织总部、地区、国家办公室及教育信息技术研究所官员、学术研究者、教育从业者与行业相关方，围绕人工智能教育区域协同、课堂落地实施策略、联合共建创新生态等议题展开交流。
+
+本次论坛、本次研学，以及教科文组织非洲优先协调处与编程猫依托青少年编程倡议建立的伙伴关系，正是南南合作取得成功的绝佳范例。这项事业不是已然兑现、留在身后的承诺；也不是遥不可及、尚待追寻的远景。它就在这个会场之中，由我们共同践行。每一名接受培训的教师、每一位学习编程的学生，从布拉柴维尔到曼谷、从内罗毕到深圳之间的每一次交流，都是正在发生的南南合作。
+
+论坛专门设置主题为“青年之声”的青少年分享环节。参会国家学生代表讲述自身学习经历、跨文化协作体验以及参与人工智能与编程教育的过程，同时阐述对未来的展望。学习者的观点被纳入正式研讨，使人工智能教育相关讨论立足于青少年真实体验、诉求与发展需求。
+
+本次活动搭建起覆盖课程开发、教师能力建设、学生交流互访、项目式学习的长期合作框架，成为衔接多边国际对话与本地化持续落地的务实纽带。
+
+论坛现场共计 68 所学校获得“亚非青少年 AI 教育交流友好试点学校”认定。本次扩容进一步拓宽该倡议的覆盖范围，提升示范效应。
+
+7 月 23-25 日，在编程猫专业课程团队的全程教学支持与技术指导下，各国学生团队参与为期三天的编程与人工智能项目共创营。学生们通过小组协作、联合开发、项目路演与成果发布，完整经历学习、实践探索、团队合作与公开展示全流程。经评审委员会评定，优秀参与者获教科文组织与编程猫联合颁发的证书与奖杯。
+
+政策论坛、实地研学与学生共创培训共同构成一套完整、多层次的活动体系。论坛搭建高级别国际对话平台，系列活动深化亚非青年之间的人文交流。展望未来，教科文组织将继续携手编程猫，在教师培训、校际交流与青年创新项目方面开展合作，持续推动亚非地区数字教育长效普惠发展。
 
 標籤：信息与传播
 
 
 ---
-### 联合国教科文组织利用东亚活态遗产开展教学项目促进和平与可持续未来
+### 第二十一届联合国教科文组织孔子教育奖颁奖仪式举行
 
-*2025-11-17 09:39*
+*2026-10-09 06:20*
 
-为开创和搭建遗产保护与教育创新的桥梁，联合国教科文组织东亚地区办事处牵头实施了一项多年期活动 —“利用东亚共有遗产开展教学”，并在中国、日本、蒙古国和韩国取得了变革性成果。该倡议与可持续发展目标 4 优质教育，“联合国教科文组织文化与艺术教育框架”，以及教科文组织保护非物质文化遗产的全球战略相契合，通过与两家教科文组织二类中心即亚太地区非物质文化遗产国际培训中心（ CRIHAP ）、亚太地区非物质文化遗产国际信息和网络中心（ ICHCAP ）协作实施。该项目展示了活态遗产如何丰富教育内容，同时增强文化多样性、促进和平以及推动代际沟通。
+9 月 28 日， 2026 中国国际孔子文化节暨第二十一届联合国教科文组织孔子教育奖颁奖仪式在山东曲阜举行。来自教育领域的相关人士齐聚孔子故里，共同见证和分享推动全民读写能力发展、促进教育公平的创新实践。
 
-该倡议始于 2024 年，首先邀请了东亚各地师范大学的教师们参与了当年举办的能力建设活动，为他们赋能将活态遗产融入教学的创新理念和教学法。这些教师，连同他们的学生（未来的教育工作者）以及合作学校网络，成为了将活态遗产引入课堂的本地区先驱力量。
+中国教育部副部长王嘉毅出席开幕式，并为 2026 年三项获奖项目代表颁奖。王嘉毅在致辞中表示，中国坚持优先发展教育，是全球教育发展的重要贡献者，也是国际教育合作的积极促进者。中国愿进一步深化同联合国教科文组织及世界各国的交流合作，为推动世界教育事业发展、构建人类命运共同体作出更大贡献。
 
-结合在线课程、网络会议和实地研讨会的混合学习模式，教科文组织对 30 名教育者进行了教学法相关培训。教师们探索了传统文化内容和实践如何激发教育创新、加深文化理解、使学习内容更贴近学生生活。
+2026 年联合国教科文组织孔子教育奖授予来自 黎巴嫩、墨西哥和泰国 的三个项目，以表彰其在拓展读写能力学习机会、帮助面临教育障碍的学习者等方面作出的贡献。
 
-随后， 2024 年的教师学员们开发了 10 个相关课程方案，其中融入了多样的东亚活态遗产元素，如茶文化、传统造纸技艺、蒙古包和木板印刷技术。在此基础上，教科文组织东亚地区办事处组织了一场本地区课程方案比赛，活动吸引了超过 130 份投稿，其中 15 份优秀案例脱颖而出，丰富了本地区利用非遗开展教学资源库。
+在黎巴嫩，“天空项目” 面向失学流离失所青年提供加速教育项目，为黎巴嫩和叙利亚各地难民营及低收入社区中缺乏或仅具有限读写能力的失学流离失所青年提供受教育机会。该项目采用密集型、结合当地实际情况的课程，将读写、计算、语言和生活技能相结合，并通过面对面教学和数字学习，确保学习者在危机环境下能够持续接受教育。
 
-这些入选教案的教师们，与 2024 年的教师学员们共同参加了一场于 2025 年 10 月 28 日至 31 日在江苏常州举办的创新教学法研讨会。研讨会期间，大家不仅分享了各自的创新教学实践，也增进了彼此间合作与思考。对教师们而言，这方面经历重塑了他们对于利用遗产开展教学的看法。正如来自中国澳门的教师李凱慈所言，能力建设活动“激发了教学创新，提升了教学体验，并为围绕文化多样性和文化互鉴的国际交流搭建了平台”。
+墨西哥恰帕斯州政府实施的 “ 恰帕斯州扫盲项目 ” ，针对成人文盲问题采取广泛覆盖、系统性应对措施，通过人文主义和跨文化方法促进社会正义、包容和减贫。该项目优先关注长期处于边缘地位的社区，尤其是妇女和原住民族群体。项目通过动员教育工作者、志愿者和社区学习小组，为教育服务不足的人群提供支持。
 
-教师们还在课堂上观察到了显著成果。据韩国老师 Bora Lim 称，将共有遗产融入教学不仅提高了学生对课程的兴趣，还价升了他们对多元文化的理解。
+泰国合艾市政府牵头实施的 “ 语言让生活更美好：合艾学习城市灾害沟通与社区韧性多语扫盲项目 ” ，将扫盲教育与日常生活中的韧性建设和沟通需求直接相结合，运用泰语、英语、马来语和中文多语扫盲教育，提升社区沟通、学习和韧性，将语言学习与灾害沟通、环境意识和经济活动等现实生活需求相结合。
 
-过去两年间，该项目在将活态遗产融入东亚地区正规教育方面取得了显著成果。该项目覆盖 14 所试点学校，使超过 320 名学生直接参与到了基于遗产的实践性学习中。
+三个获奖项目体现了读写能力教育如何回应流离失所、语言多样性、社会不平等和社区韧性等不同挑战，也彰显了将读写能力学习与人们的日常生活、社会参与和终身学习相结合的重要性。
 
-试点活动取得了显著成效： 95% 的参与学生通过活态遗产体验式学习，表现出了更强的文化意识和欣赏。来自试点阶段的 18 名教师报告称，学生的课堂参与度明显提高，特别是在将遗产与全球公民教育（ GCED ）和教育促进可持续发展（ ESD ）相结合的跨学科项目中。教师们观察到，课程中借鉴本地和区域性传统文化激发了学生的好奇心，并提升了他们在历史、环境、科学等各学科的学习成果。
+联合国教科文组织孔子教育奖于 2005 年在中华人民共和国政府支持下设立，旨在表彰在促进读写能力发展方面作出突出贡献的项目，包括推动功能性读写能力发展，以及利用技术支持农村成人和失学青年学习的创新实践。每个获奖项目均获得奖章、证书及 3 万美元奖金。
 
-这些作用在课堂上清晰可见。日本教师 Kei 和 Yuno 分享称，学生在跨学科课程中表现出极高的参与度，包括语言、生物、化学、历史、地理和家政学等课程。在使用这种创新教学法授课时，学生们展现出了“笑容、兴趣和好奇心”。
+2026 年联合国教科文组织孔子教育奖在曲阜举行颁奖，也体现了国际社会在促进读写能力发展方面持续开展合作，以及加强不同国家和社区之间经验分享的重要性。 2026 年是联合国教科文组织国际扫盲日设立 60 周年，三项获奖项目为如何通过创新实践应对流离失所、语言多样性、社会不平等和社区韧性等挑战提供了具体案例。
 
-跨境合作也成为该项目的一大亮点。来自中国、日本、蒙古国和韩国的教育者通过区域协作平台交流思想、优化教学材料、共同设计教案。这一合作过程不仅加强了教师间的职业联系，还促进了同行学习和创新方法的跨国分享。
-
-合作模式的意义在蒙古国尤为明显。当地教师 Lkhagvasuren Urgamal 和 Tumengerel Purev 表示，合作的过程帮助他们实现了教学目标：学生在了解蒙古包结构、象征意义和文化价值的同时，还将遗产与可持续发展结合了起来。他们补充说，动手创意实践增强了学生对传统文化的欣赏。
-
-该项目的影响远远超出了课堂范围，促进了东亚地区遗产保护和优质教育。通过在金坛刻纸艺术中心、木板印刷装订中心和茅山茶厂等地的实地考察，学员们与活态遗产大师工匠一起实践操作，亲身体验了塑造社区身份和地方可持续发展的活态传统。这些经历加深了他们对遗产背后人物的欣赏，也帮助建立了学校与周边社区之间的更紧密的联系。
-
-同样重要的是，该项目强调联结东亚文化的共有遗产元素。教师们在教案中融入了民间绘画、传统水利、仪式舞蹈、印刷和染色技艺等传统文化，展示了该地区相互交织的文化遗产如何激发跨国对话、相互尊重和共同的归属感。通过强调团结而非分歧，该项目凸显了活态遗产在促进和平与地区理解方面的桥梁作用。
-
-基于这些成果，合作学校计划将基于活态遗产的教学方法纳入教师培训课程，确保未来的教育者继续在课堂上培养文化多样性和创造力。在下一阶段，教科文组织将推出一本实用出版物，收录来自东亚地区的资源，包括有关建议、推荐和教学案例，以帮助该地区的教师们将活态遗产融入 教学活动，共创可持续未来。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260312142218im_/https://www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2026-02/Copy%20of%202026%20Save%20the%20date%20%E2%80%93%20Square%20Post.png.webp?w=800&quality=75" alt="2026全球教育监测报告《教育机会与公平》高级别发布会"></div><p align="center"><em>2026全球教育监测报告《教育机会与公平》高级别发布会</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260312142218im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/1_0.jpg.webp?w=800&quality=75" alt='2026国际妇女节｜"权利、公正、行动：为所有妇女和女童"高级别对话在京举办'></div><p align="center"><em>2026国际妇女节｜"权利、公正、行动：为所有妇女和女童"高级别对话在京举办</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260312142218im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/UNESCO%20Statement_CH.png.webp?itok=BqXkO2Id&width=289&height=192" alt="伊朗——教科文组织呼吁避免冲突波及学校"></div><p align="center"><em>伊朗——教科文组织呼吁避免冲突波及学校</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260312142218im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-02/shutterstock_2561706441.jpg.webp?w=800&quality=75" alt="推动理工科教育中的性别平等：激励女孩追求科学"></div><p align="center"><em>推动理工科教育中的性别平等：激励女孩追求科学</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260312142218im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-02/shutterstock_2477767253.png.webp?w=800&quality=75" alt="赋能青年参与教育决策"></div><p align="center"><em>赋能青年参与教育决策</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260312142218im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-11/IMG_6943.jpg.webp?w=800&quality=75" alt="教科文组织培训肯尼亚教师，激励未来科学家"></div><p align="center"><em>教科文组织培训肯尼亚教师，激励未来科学家</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260312142218im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/TeachersCannotBeCoded%20%E2%80%93%C2%A0WEB%20%281920%20x%20800%20px%29.jpg.webp?w=800&quality=75" alt="教师非代码可及"></div><p align="center"><em>教师非代码可及</em></p>
+联合国教科文组织孔子教育奖将来自世界不同地区的创新实践带入国际视野，为促进知识分享和国际合作、推动全民读写能力发展以及为所有人创造终身学习机会作出贡献。
 
 
 ---
-### 2025“一带一路”青年创意与遗产论坛 (2025 IYF)
+### 教科文组织：全新联合国数据平台创始合作伙伴
 
-*2025-11-13 03:19*
+*2026-10-05 16:55*
 
-2025 年 11 月 17 日至 22 日，联合国教科文组织将联合中华人民共和国联合国教科文组织全国委员会、南京市政府、长沙市政府及联合国教科文组织协会世界联合会，共同举办 2025 年“一带一路”青年创意与遗产论坛（下称 “IYF ”）。
+已有26个联合国实体承诺在这一共同平台上分享公共数据，其中17个实体已完成接入，教科文组织位列其中。该项目是联合国80周年倡议的一部分，这项由联合国秘书长发起的改革旨在推动联合国运作方式现代化，其中，数据被列为优先工作流之一（第16个工作包）。
 
-IYF 始终致力于鼓舞世界青年积极参与文化遗产传承与创新性发展。自 2017 年发起以来， IYF 已经吸引来自全球 138 个国家、超 700 名杰出青年代表前来交流学习，为“一带一路”倡议下的文化遗产保护与交流互鉴贡献了重要力量。
+该平台旨在为整个联合国系统可靠且具有可比性的数据提供统一入口，并支持自然语言搜索。目前分散在各机构、基金会、计划网站上的数据将汇集于同一平台，按照统一标准进行协调和呈现。
 
-今年， IYF 将聚焦“数字创新创业——青年促进遗产保护与传承”这一主题，引导各国青年运用现代化方式传承文化遗产，鼓励各国青年主动学习与分享经验，促进各国文化交流。来自 39 个国家的 40 位国际招募青年代表，与来自 11 个国家的 36 位本地邀请的青年代表（共计 76 位来自 45 国家的中外青年代表），将踏上对南京及长沙文化遗产的探索之旅，深入学习相关技术与保护政策，并在研讨会上分享自己的经验、理解与思考。
+其目标在于使会员国、研究员、记者、公众能够更便捷地查找、比较和重复使用此前分散于不同平台、以不同格式呈现的数据。同时，该平台也将促进联合国内部数据的一致性，减少重复工作，并便利各机构之间的数据集中管理与共享。这一举措分2个阶段实施：自2026年起首先实现统一访问；随后开展长期工作，使数据完全可发现、可获取、可互操作、可重用（ FAIR ），并提升各联合国实体的人工智能准备情况。
 
-IYF 殷切期盼全球青年以数字创新为抓手，突破遗产保护的时空边界，成为跨文明对话的桥梁； IYF 将继续作为文化交流的纽带，凝聚全球遗产保护共识与合力，推动各国文化遗产在互鉴中永续传承，为世界和平与发展筑牢文化根基。
+该平台的启动是联合国系统各机构首席统计师多年共同努力的成果。此前，联合国经济和社会事务部于2022-2024年开展先期试点；此后，“联合国80周年倡议”将其列为优先工作流之一。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251124001943im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-11/WeChat%20Cover.jpg.webp?w=800&quality=75" alt="联合国教科文组织利用东亚活态遗产开展教学项目促进和平与可持续未来"></div><p align="center"><em>联合国教科文组织利用东亚活态遗产开展教学项目促进和平与可持续未来</em></p>
+对教科文组织而言，数据中心是其参与这一共同事业的重要支撑。目前，已有18项教科文组织指标在联合国系统数据共享平台上线。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251124001943im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-07/Untitled%20design%20%287%29.jpg.webp?w=800&quality=75" alt="比鲁尼奖：2025年获奖者揭晓"></div><p align="center"><em>比鲁尼奖：2025年获奖者揭晓</em></p>
+除服务于整个联合国系统，数据中心也在教科文组织内部发挥着同样的重要作用：它为规范的数据治理奠定基础，以单一、可靠的数据源——即“单一事实来源”——为核心，汇集本组织各部门和研究所的数据，向教科文组织工作人员、合作伙伴及所有利益攸关方开放使用。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251124001943im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-11/Image%20%281%29_1.jpg.webp?w=800&quality=75" alt="阿纳尼当选教科文组织总干事"></div><p align="center"><em>阿纳尼当选教科文组织总干事</em></p>
+教科文组织多个计划和研究所共同参与了这项工作，其中，教科文组织统计研究所（UIS）提供的各项指标常在数据中心受到查阅。平台还收录其他被广泛使用的数据集，如“全球教育领域性别平等地图集”（即“女童和妇女受教育权交互地图”），也常被记者和研究人员查阅和使用。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251124001943im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-11/shutterstock_1036798300.jpg.webp?w=800&quality=75" alt="神经技术伦理：教科文组织通过该前沿技术领域首个全球规范"></div><p align="center"><em>神经技术伦理：教科文组织通过该前沿技术领域首个全球规范</em></p>
+数据中心不仅是一个面向外部的数据展示平台。如今，以源头治理为基础的同一套基础设施，还为教科文组织多项内部人工智能工具及本组织若干网站提供数据支持。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251124001943im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/forum%20Group%20photo.jpg.webp?w=800&quality=75" alt="敦煌论坛推动知识交流：文化遗产与创意共塑可持续发展未来"></div><p align="center"><em>敦煌论坛推动知识交流：文化遗产与创意共塑可持续发展未来</em></p>
+数据只需在源头管理一次，即可在需要之处重复使用。这一原则自项目启动之初便贯穿始终，同时惠及教科文组织各团队，及本组织的外部合作伙伴和利益攸关方。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251124001943im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/Al%20Fozan%20Photo.jpg.webp?w=800&quality=75" alt="五人获教科文组织-阿勒福赞杰出青年科学家国际奖"></div><p align="center"><em>五人获教科文组织-阿勒福赞杰出青年科学家国际奖</em></p>
+如今，这项工作迈上新的台阶：作为联合国80周年倡议的一部分，其价值正在联合国秘书处层面得到认可和重视。对教科文组织而言，这也是一个重要契机，可向联合国其他机构和会员国展示本组织数据基础设施的实力，以及以可靠、可持续的方式共同事业作出贡献的能力。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251124001943im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/image1_0.jpeg.webp?w=800&quality=75" alt="中国-东南亚国家职业教育校长工作坊成功举办"></div><p align="center"><em>中国-东南亚国家职业教育校长工作坊成功举办</em></p>
-
-
----
-### 比鲁尼奖：2025年获奖者揭晓
-
-*2025-11-07 16:29*
-
-3位获奖者因其在人工智能伦理领域的科学研究、国际合作和实际应用方面做出的杰出贡献而受到表彰。
-
-阿尔梅达（Virgilio Augusto Fernandes de Almeida）教授是米纳斯吉拉斯联邦大学（UFMG）计算机科学荣誉退休教授。比鲁尼奖表彰其通过科学研究和公共政策，在推进符合伦理、包容和以人为本的人工智能发展范式方面做出的杰出贡献。
-
-作为巴西前国家信息技术政策秘书（2011-2015年）和巴西互联网指导委员会（CGI.br）主席，阿尔梅达教授帮助塑造了国家和全球的互联网治理与政策方向。他还主持了全球互联网治理未来多利益攸关方会议（NETmundial），并担任全球网络空间稳定委员会委员。凭借卓越领导才能和学术贡献，他当选巴西科学院、美国国家工程院和世界科学院院士。
-
-他目前的研究横跨人工智能、算法、伦理和治理，探讨算法系统如何影响民主，并产生可能加剧不平等的社会和经济影响。他的著作《数字世界的治理》（Governance for the Digital World，帕尔格雷夫·麦克米伦出版社，2020年）和《算法制度主义：社会和政治生活不断变化的规则》（Algorithmic Institutionalism: The Changing Rules of Social and Political Life，牛津大学出版社，2023年）倡导基于伦理原则的算法民主化，将数字治理与更广泛的社会变革连接。
-
-人权专家佩里（Susan Perry）教授和计算机科学家罗达（Claudia Roda）教授，因其在以青年为中心和前瞻性人工智能伦理方面所做的创新贡献共同获奖。她们的工作在研究、教育和社会包容间搭建桥梁。
-
-自2012年以来，她们跨越学科界限，通过人权视角审视数字技术。她们的合作涉及多个研究领域的关键问题，包括隐私和数据保护、监控、教育、数字通信和媒体素养，以及符合伦理的人工智能开发和使用。
-
-她们的工作通过整合多重视角——硬件与软件、科学研究与政策制定、创新与社会价值——挑战传统学科壁垒。她们通过研究、咨询、教学，探索技术如何深刻塑造社会和个人生活，并强调这些影响不能孤立理解。
-
-罗达教授和佩里教授将各自事业的卓著建树带入这一合作，为她们的跨学科方法注入深度和可信度。她们的研究鼓励寻求关键平衡：在推动技术创新的同时，保障公民的基本权利。这一整体性视角深刻影响了在技术与人类尊严复杂交汇处探索的学生、政策制定者和从业者。
-
-比鲁尼奖授予中国清华大学人工智能国际治理研究院，以表彰其结合卓越学术成果和切实政策影响，在推进人工智能伦理研究方面做出的杰出贡献。
-
-清华大学人工智能国际治理研究院（I-AIIG）成立于2020年，是中国人工智能伦理和治理领域学术研究和政策对话的前沿中心。研究院由薛澜教授领导，汇聚图灵奖得主姚期智等顶尖学者，整合多学科专业智慧，探讨在国家和国际层面塑造人工智能治理未来的关键议题。
-
-人工智能国际治理研究院积极投入人工智能治理领域的研究、能力建设和多利益相关方合作。其旗舰项目包括促进全球人工智能政策和伦理问题对话的“人工智能合作与治理国际论坛”，以及支持青年创新者利用人工智能促进可持续发展目标的"AI促进可持续发展青年创造营”。这些倡议吸引了来自联合国系统、各国政府、学术界和私营部门的多方合作伙伴。
-
-通过科研和国际伙伴关系，人工智能国际治理研究院致力推动包容、负责的人工智能治理模式，支持构建一个安全、公平、可持续的全球人工智能生态系统。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251224233609im_%2Fhttps%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-12%2FChihuahua_Chihuahua%2520City.jpg.webp&q=75" alt="46国的72城加入教科文组织全球学习型城市网络"></div><p align="center"><em>46国的72城加入教科文组织全球学习型城市网络</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251224233609im_/https://www.unesco.org/sites/default/files/styles/thumb_pub_cover_large/public/unesdoc_medias/0000396474.png.webp?w=800&quality=75" alt="Publication"></div><p align="center"><em>Publication</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251224233609im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-11/WeChat%20Cover.jpg.webp?w=800&quality=75" alt="联合国教科文组织利用东亚活态遗产开展教学项目促进和平与可持续未来"></div><p align="center"><em>联合国教科文组织利用东亚活态遗产开展教学项目促进和平与可持续未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251224233609im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-11/Picture1_1.jpg.webp?w=800&quality=75" alt="2025“一带一路”青年创意与遗产论坛 (2025 IYF)"></div><p align="center"><em>2025“一带一路”青年创意与遗产论坛 (2025 IYF)</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251224233609im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/Al%20Fozan%20Photo.jpg.webp?w=800&quality=75" alt="五人获教科文组织-阿勒福赞杰出青年科学家国际奖"></div><p align="center"><em>五人获教科文组织-阿勒福赞杰出青年科学家国际奖</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251224233609im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/image1_0.jpeg.webp?w=800&quality=75" alt="中国-东南亚国家职业教育校长工作坊成功举办"></div><p align="center"><em>中国-东南亚国家职业教育校长工作坊成功举办</em></p>
+已发布54个数据集 — 下载量达10.4万次 — API调用量达650万次（ API即应用程序编程接口，是一种技术接口，可供其他网站、应用程序或工具自动从数据中心获取数据）
 
 
 ---
-### 教科文组织培训肯尼亚教师，激励未来科学家
+### 2026中国－东南亚国家校长与教师能力建设工作坊顺利举办
 
-*2025-11-07 18:00*
+*2026-10-05 10:53*
 
-在位于内罗毕的非洲数学、科学和技术教育中心（CEMASTEA）实验室里，10名肯尼亚教师近日亲身体验了未来教育。两天中，他们学习了3D模型设计与打印、机器人组装编程，以及如何将编码和人工智能融入课堂教学。
+2026 年 8 月 17 日 -23 日，中国－东南亚国家校长与教师能力建设工作坊在北京师范大学昌平校区举办。本次活动以“ STEM 与人工智能赋能乡村教师数字化转型”为主题，设置多场研讨、参访与交流活动，聚焦教育数字化、乡村教师 AI 与 STEM 素养提升等议题。工作坊由联合国教科文组织国际农村教育研究与培训中心（以下简称“农教中心”）、东南亚教育部长组织科学与数学教育区域中心、北京师范大学联合国教科文组织人工智能与教育教席、深圳市福田区教育局联合主办，联合国教科文组织东亚地区办事处、经济合作与发展组织、亚太学习科学共同体合办。
 
-这场培训标志着推进肯尼亚 STEM 教育的重要里程碑。该举措是教科文组织加强非洲科学学习数字基施建设倡议的一部分，契合" 科学促进可持续发展国际十年（2024-2033年） "宗旨。
+开幕研讨：共商教育数字化转型与教师能力建设的区域合作新路径
 
-与需要手工绘制图形的传统教学方式相比，这些技术能让学生能够在最短时间内理解，从而更投入地学习。我最欣赏互动屏幕的操作方式：无粉尘、省时间、高互动。当学生操作3D打印机和机器人时，创造力、创新力和团队协作力都得以同步提升。
+8 月 18 日下午，工作坊开幕研讨会暨学习科学引领人工智能赋能教学变革研修活动开班仪式在北京师范大学（昌平校区）举办。来自中国、文莱、柬埔寨、印度尼西亚、马来西亚、菲律宾、泰国、东帝汶等国家的教育政策制定者、校长、教师及专家学者等 100 余位代表齐聚一堂，共话区域教育合作新图景。
 
-本次研讨会由教科文组织、京东方科技集团、中国科学技术协会、肯尼亚教育部和教师服务委员会联合举办，为教师们提供通过京东方最新3D打印机、机器人套件、交互显示屏和移动设备探索前沿技术的难得机会，"3D搭桥挑战"和机器人编程等活动，展示了亲身体验探究式学习如何让抽象科学概念变得生动可感。
+开幕致辞环节，北京师范大学校务委员会副主任、农教中心主任周作宇教授表示，技术虽为教学提供新工具，但理解、走近并引导学生成长的核心角色始终属于教师。他呼吁警惕技术可能加剧的城乡数字鸿沟，期待与会嘉宾共同探讨 AI 时代教师专业能力的新内涵，坚持公平与以人为本的数字化转型导向，深化中国与东南亚国家的务实合作。
 
-这些实操经历不仅赋予教师新技术能力，更增强了他们激发学生好奇心与创新力的信心。
+东南亚教育部长组织秘书长拿督·哈必芭·阿卜杜勒·拉希姆（ Datuk Dr Habibah Abdul Rahim ）提到，尽管东南亚地区数字化转型迅速，城乡数字鸿沟依然突出。她强调，技术是放大器，教师是催化剂；农村教师不应被动接受变化，而应成为积极的变革推动者，并重申东南亚教育部长组织致力于确保数字化进程惠及每一个地区与群体的承诺。
 
-这场培训是变革性的。它突破传统教学方法，使我能够将数字工具融入课堂。STEM概念对学生将变得更直观有趣，帮助他们培养批判性思维和解决问题的能力。
+联合国教科文组织东亚地区办事处主任夏泽翰教授以视频方式出席并致辞。他表示，开展以人为本、合乎伦理且包容普惠的人工智能教育，与联合国教科文组织使命高度契合。他期待本次会议促进经验分享与长效合作，并承诺教科文组织将继续携手各方，助力实现更公平、更高质量的 2030 年教育目标。
 
-另一位教师表示培训弥合了想象与应用间的鸿沟："我参加培训是为了将信息通信技术融入教学，让学生爱上数学和科学。最难忘的是操作机器人和3D打印的时刻，学习制造机器人和使用京东方互动屏幕也令人振奋。我还结识了新朋友。"
+教育部教师工作司教师发展处副处长刘扬提到，教师队伍数字化转型与智能化升级已成为全球共识，中国始终将教师队伍建设视为教育发展的“第一资源”。她肯定主办方搭建跨国教育对话桥梁的努力，并提出三点期望：深耕教学实践、深化区域合作、做好成果转化，推动长效赋能，助力各国教育高质量发展。
 
-尽管热情高涨，教师们坦言挑战仍然存在。资源有限、设备匮乏以及STEM教育在许多学校尚处起步阶段的现实，意味着需要更持续的支持。目前参与培训的5所学校中仅有1所活跃开展科学俱乐部活动。鉴于此，教科文组织及其合作伙伴计划将试点措施扩展为更广泛的能力建设项目，推动创建新的科学俱乐部以保持发展势头。
+深圳市福田区教育局副局长赵盟认为，人工智能正重新定义机器能力边界，教育应回归本质，思考“人应该成为什么”；未来教育方向不取决于技术演进速度，而取决于对学习规律与人的成长规律的认知深度。
 
-通过向教育工作者传授实用数字和科学技能，本次培训与肯尼亚“2030年愿景”（Vision 2030）、《国家信息通信技术政策（2019年）》及联合国可持续发展目标相契合，凸显了教师在弥合数字鸿沟、培养学生就业技能方面的关键作用。
+主旨演讲环节，四位嘉宾围绕教师赋能、区域战略与智慧教育生态建设，从多元视角分享了推动人工智能与教育深度融合的实践探索与前瞻思考。
 
-此次试点的成功为肯尼亚教育描绘出充满希望的未来——创新、创意与技术将共同赋能师生。随着教科文组织及其合作伙伴计划在肯尼亚全国乃至全非洲推广该倡议，愿景愈发清晰：通过能力建设激发好奇心，培养科学素养，引导年轻一代塑造可持续的科技驱动型世界。
+东南亚教育部长组织科学与数学教育区域中心主任阿兹曼·本·尤索夫（ Azman bin Jusoh ）表示，中心未来五年将聚焦“全球竞争力”与“人工智能”两大方向，改革教师培训项目。他提出将本地文化体验融入科学教学，应用文化响应式教学等方法，帮助农村学生将知识与生活经验相连，通过文化认同感创造更有意义的学习体验。
 
-培训聚焦探究式与实操性学习，使我能够培养学生批判性思维与解决问题能力，最终打造更具活力的以学生为中心的课堂。
+北京师范大学“强师工程”办公室主任隋璐璐系统介绍了北师大“强师工程”的有关实践。通过“优师计划”等六大计划，为中西部脱贫县定向培养并输送大批扎根基层的优秀教师。该工程构建了从招生、培养到职后支持的全链条闭环体系，其核心不仅是输送师资，更是在乡土间播撒教育火种，实现代际传承。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251129112112im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-11/WeChat%20Cover.jpg.webp?w=800&quality=75" alt="联合国教科文组织利用东亚活态遗产开展教学项目促进和平与可持续未来"></div><p align="center"><em>联合国教科文组织利用东亚活态遗产开展教学项目促进和平与可持续未来</em></p>
+马来西亚教育部教育资源与技术司司长阿尼扎·卡马鲁尔扎曼（ Aniza Kamarulzaman ）表示，马来西亚正通过“ DELIMa ”数字平台、教育电视及 AI 教室试点等举措，系统性弥合农村数字鸿沟。她强调，政策重点已从“提供硬件”转向“赋能于人”，须配合教师专业培训，确保偏远地区师生获得高质量数字学习资源与能力。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251129112112im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-07/Untitled%20design%20%287%29.jpg.webp?w=800&quality=75" alt="比鲁尼奖：2025年获奖者揭晓"></div><p align="center"><em>比鲁尼奖：2025年获奖者揭晓</em></p>
+北京师范大学智慧学习研究院国际交流与合作中心高级项目主管王珺怡介绍了研究院依托联合国教科文组织人工智能与教育教席、全球智慧教育合作联盟及世界数字教育联盟等平台推动全球智慧教育合作的有关工作，通过定制化培训和国际竞赛等项目，致力于赋能各层级教育者，向世界共享人工智能教育资源。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251129112112im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-10/11dg_copyright_unesco_christelle_alix.jpg.webp?w=800&quality=75" alt="阿祖莱任命4国际人士为教科文组织亲善大使"></div><p align="center"><em>阿祖莱任命4国际人士为教科文组织亲善大使</em></p>
+开幕致辞与主旨演讲由农教中心执行主任赵玉池主持。
 
-<div align="center"><img src="http://web.archive.org/web/20251129112112im_/https://www.unesco.org/sdg4education2030/sites/default/files/styles/small_fixed/article/2025-09/Huai%20Jinpeng%20blog.png.webp?itok=89syVKZW&width=289&height=192" alt="优先发展教育，服务支撑现代化发展"></div><p align="center"><em>优先发展教育，服务支撑现代化发展</em></p>
+政策框架与区域倡议环节，六位嘉宾围绕各自国家政策设计与实践探索，分享推动 STEM 教育与 AI 素养落地的多元路径。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251129112112im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/TeachersCannotBeCoded%20%E2%80%93%C2%A0WEB%20%281920%20x%20800%20px%29.jpg.webp?w=800&quality=75" alt="教师非代码可及"></div><p align="center"><em>教师非代码可及</em></p>
+文莱东南亚教育部长组织职业技术教育与培训区域中心项目官员哈利玛敦·萨阿迪娅·佩欣·拿督·苏莱曼（ Halimahtun Saadiah Pehin Dato Sulaiman ）表示，该国以“ 2035 愿景”为统领，将生成式 AI 指南与本国实际相结合，探索小国以教师赋能驱动教育创新的可行路径。陕西师范大学马红亮教授强调，应聚焦“ AI 素养教育”而非单纯的应用教学，并分享了国家智慧教育平台服务乡村教师、以及面向哈萨克斯坦和国内农村地区开展“课例研究 + 专家支持”培训项目的经验。印度尼西亚东南亚教育部长组织区域开放学习中心副主任普拉伊特诺（ Prayitno ）表示，技术若无基础可及性则失去意义，并介绍了该中心以“培训培训师”模式和大规模开放在线课程，在东南亚已培训超万名教育工作者的实践，同时呼吁弥合政策与课堂之间的转化断层。马来西亚教育部助理司长尼提亚南蒂尼·库马拉韦尔（ Nithiananthini Kumarawel ）认为，数字转型必须抵达“最后一公里”，并从可及性、能力、实施与公平四大差距出发，分享了将数字政策转化为偏远岛屿学校差异化干预措施的经验。菲律宾大学迪利曼分校主任谢丽尔·琳·蒙特罗拉（ Sheryl Lyn Monterola ）介绍了本国从国家 AI 技能路线图到基础教育 AI 框架的三层体系，并特别分享了与麻省理工合作开发“情境化 AI 素养课程”的成果，强调要培养学生成为负责任的 AI 共创者。泰国教育部督导奥拉恩·卡扬卡纳维（ Olarn Kayankarnnavy ）聚焦 AI 时代的福祉与批判性思维，介绍了泰国以“渗透生活、人机共创、管理 AI 与负责任系统”为支柱的 AI 素养框架，并表示教师是变革的引擎。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251129112112im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-05/hero_banner_heritage-afrique.jpg.webp?w=800&quality=75" alt="教科文组织加强非洲世界遗产保护"></div><p align="center"><em>教科文组织加强非洲世界遗产保护</em></p>
+政策框架与区域倡议环节由东南亚教育部长组织科学与数学教育区域中心高级传播与出版官员黄丽清（ Wong Lai Cheng ）主持。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251129112112im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-03/54381600817_3ea5feba75_o.jpg.webp?w=800&quality=75" alt="教科文组织支持社区管理乞力马扎罗山附近水资源"></div><p align="center"><em>教科文组织支持社区管理乞力马扎罗山附近水资源</em></p>
+地方创新与案例报告环节将视角下沉至学校和课堂，来自柬埔寨、中国、印度尼西亚、马来西亚和东帝汶的一线教育工作者带来了鲜活的实践故事。
 
-標籤：科学、技术、工程、数学
+柬埔寨安东高级中学副校长皮克迪·索斯（ Pheakdey Suos ）介绍所在农村学校通过建立 STEM 与 AI 委员会、增设课程学时及举办家长访校日等系统举措，将 STEM 和 AI 教育嵌入日常教学，并构建家校共育的支持网络。重庆巴蜀小学校副校长李永强分享了“ 131 ”实施系统，以顶层设计、三大机制激活教师和一个集成平台推动校本 STEM 课程与国际深度融合，并提出“越本土，越有国际范儿”，通过“玩数学”等课程实现从交流互访到课程共建的国际化升级。印尼东南亚教育部长组织科学教师与教育人员质量提升区域中心项目官员梅迪娜·里兹基塔（ Meidina Rizkita ）介绍，该国将编程与 AI 纳入初中选修课，并面向农村教师开展“做中学”培训项目，引导教师设计解决本地实际问题的项目。马来西亚巴都毛国民中学行政副校长诺尔·阿齐兹·本·阿卜杜拉·萨尼（ Nor Azizi Bin Abdullah Sani ）展示了学校作为教育部“ AI 赋能教室” 11 所试点之一的转型实践，在有关伙伴支持下建成一体化智能学习生态系统，为师生提供个性化学习路径。东帝汶多姆·鲍梅塔基础教育中心科学教师泽莉娅·阿尔维斯·达·克鲁斯（ Zelia Alves Da Cruz ）坦言，基层教师虽有热情与能力，却受限于 ICT 基础设施薄弱、电力不稳和设备短缺等“最后一公里”障碍，她同时介绍了学校已启动的“ AI 赋能教学”学生项目，展现了资源有限环境下教育工作者的能动性与创造力。
 
+地方创新与案例报告环节由农教中心项目协调员刘添伊主持。
 
----
-### 2025年世界城市日：教科文组织创意城市网络欢迎58新成员
+开幕研讨会汇聚了区域政策制定者与基层实践者的智慧，各方围绕教育数字化转型与教师能力建设展开了深入对话，在思想碰撞中进一步凝聚了“以人为本、教师为变革核心、技术旨在赋能”的广泛共识，为深化中国与东南亚国家教育合作筑牢了理念基础。
 
-*2025-10-31 14:22*
+主题论坛：以数字创新赋能乡村教育，共绘智慧乡村发展新图景
 
-2025年加入联合国教科文组织创意城市网络的城市：
+乡村教育创新与教师专业发展植根于乡村经济社会数字化转型与智慧教育蓬勃发展的时代浪潮。基于此，工作坊代表深度参与全球智慧教育大会开闭幕式及“智慧乡村与农村教育转型”平行论坛，共商数字技术赋能农村教育高质量发展的实践路径，感悟教育与产业、科技与社区发展协同联动的现实意义，进一步激发对未来农村教育生态变革的深层思考与行动自觉。
 
-至此，该网络已覆盖超过100个国家的408座城市。在原有7个创意领域（手工艺与民间艺术、媒体艺术、设计、电影、美食、文学、音乐）基础上，网络今年新增建筑这一全新领域，迎来首批“创意城市建筑之都”。
+互动工作坊：探索 AI 技术赋能的未来乡村课堂
 
-教科文组织创意城市证明，文化和创意产业能够切实推动城市发展。随着58座新城市的加入，我们正强化这一网络，让创意助力地方倡议，吸引投资，增加社会凝聚力。
+8 月 19 日，工作坊成员参加了由 OECD 教育与技能司等联合组织的“钻石还是冰块”互动工作坊，探索未来课堂可能形态。工作坊构建了“钻石”（人类原创作者身份愈发珍贵）与“冰块”（人机合著成为常态）两种皆有可能的未来学习场景，引导与会者从课程、评估、教师角色等维度进行分组推演。参与者还实操搭建 AI 智能体，体验人机协作写作。这一过程呼应了 OECD “教学与学习指南针 2040 ”所强调的“预判—行动—反思”循环，帮助教育系统在不确定性中主动锚定方向。
 
-自2004年启动以来，教科文组织创意城市始终积极推行以人为本的城市生活和治理模式，为市民提供丰富多彩的文化创意活动。从圣保罗的“肯定性电影和视听从业人员网络"到利雅得的"苗圃创意孵化基地"，2025年新晋创意城市已为网络使命作出重要贡献，标志着他们对网络长期承诺的起点。
+工作坊成员还参加了农村教师 AI 和 STEM 素养提升工作坊，深入探讨 AI 在乡村课堂的创新应用、教师的 STEM 与 AI 素养提升、乡村场景的文化回应性教学以及数字公平与数据隐私等话题，倡导在善用全球 AI 工具的同时，探索符合本地课程与文化情境的教育路径，使得 AI 成为缩小教育差距、激发本土创新的重要杠杆。
 
-文学之都阿布贾因其丰富的文学资源和基础设施、未来阶段的行动计划，以及在加强文化参与度、提升读写能力和鼓励阅读文化方面的坚定承诺而获选。诸如尼日利亚文学研究院为提升各体裁作家文艺技能组织的"创意作家赋能工作坊"，以及大众扫盲委员会的"广播扫盲"项目等举措，都是该市全方位投入的典型例证。
+8 月 19 日，代表参访北京师范大学昌平附属学校，深入课堂一线，实地观摩了脑科学特色课程、生物探究教学场景、设计思维课程建设、智慧书法及陶艺工作坊、智启未来学习空间站等学校特色学习实践，感受学校将前沿科技与课程创新深度融合，以数字赋能课堂，为学生学习方式的变革注入活力的创新探索。
 
-继 2025年世界文化政策与可持续发展会议 成功落幕，与会各国重申其对文化主导可持续发展的承诺后，创意城市将积极响应教科文组织号召，将文化确立为全球公共产品。
+企业参访：数字技术解决方案赋能农村教育与发展
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260211045431im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-10/shutterstock_1556614154.jpg.webp?w=800&quality=75" alt="58城加入教科文组织创意城市网络"></div><p align="center"><em>58城加入教科文组织创意城市网络</em></p>
+校园参访之外，工作坊的活动也向产业前沿延伸。代表团成员先后参访视源股份、阿里巴巴及超星集团创新园区，深入了解数字学习技术、在线教育、智慧校园及 AI 大模型等领域的最新发展态势。在视源股份北京产业园，代表们重点体验了覆盖“教学管评研”全链条的智慧教育产品矩阵，切身感受教育硬件智能化跃升及其与国家教育数字化转型政策的协同发展；在阿里巴巴朝阳科技园，代表们系统了解了阿里云近十年的发展历程，以及大模型与云计算赋能产业转型升级的前沿实践；在超星创新园区，工作坊成员深入考察了其在数字学习技术、在线教育与智慧校园建设方面的系统化解决方案。有关参访使各国教育工作者近距离观察 AI 与数字化转型如何深刻重塑教育、产业与未来工作形态，也为跨国经验互鉴与务实合作搭建了坚实桥梁。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260211045431im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2023-10/shutterstock_1431364919_1.jpg.webp?w=800&quality=75" alt="世界城市日，55城加入创意城市网络"></div><p align="center"><em>世界城市日，55城加入创意城市网络</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260211045431im_/https://www.unesco.org/sites/default/files/styles/small_fixed/public/hangzhou2_grand-canal-hangzhou-section_world-cultural-heritage_1600.jpg.webp?w=800&quality=75" alt="教科文组织创意城市杭州开设工艺美术云课堂"></div><p align="center"><em>教科文组织创意城市杭州开设工艺美术云课堂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260211045431im_/https://www.unesco.org/sites/default/files/styles/small_fixed/public/river_city_with_lights_on-1600.jpg.webp?w=800&quality=75" alt="武汉呼吁全球共同迎战新冠疫情"></div><p align="center"><em>武汉呼吁全球共同迎战新冠疫情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260211045431im_/https://www.unesco.org/sites/default/files/styles/small_fixed/public/white_angel_02.jpg.webp?w=800&quality=75" alt="创意城市成都以免费服务致敬白衣天使"></div><p align="center"><em>创意城市成都以免费服务致敬白衣天使</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260211045431im_/https://www.unesco.org/sites/default/files/styles/small_fixed/public/quito_habitat3_688px.jpg.webp?w=800&quality=75" alt="联合国教科文组织主张未来城市应建立在文化与科学之上"></div><p align="center"><em>联合国教科文组织主张未来城市应建立在文化与科学之上</em></p>
+为期五天的工作坊涵盖开幕研讨、主题论坛、互动工作坊及学校企业参访等多元环节，构建了政策对话、实践分享与人文交流深度融合的研修平台。代表们在课堂观摩与产业考察中真切感受了 AI 与数字化重塑教育生态的鲜活实践，也在跨文化互动中增进理解、深化互信。农教中心也将以此次工作坊为契机，通过教师互访、课程共建与知识共享，持续拓展区域教育合作网络，携手各方构建人工智能时代的跨国学习社区，为推动包容普惠的教育数字化转型、助力联合国 2030 年可持续发展目标贡献教育力量。
 
 
 ---
-### 教科文组织发布《非洲通史》3卷新作
+### 联合国教科文组织东亚地区办事处与中国水科院在吐鲁番成功举办第六届水文化国际研讨会
 
-*2025-10-17 12:15*
+*2026-10-02 10:05*
 
-“非洲的真实面貌长期以来被各种神话和偏见所遮蔽，”教科文组织时任总干事姆博于1979年写道，“《非洲通史》以崭新而独特的视角，为人们理解非洲作为一个整体的过去而照亮前路。”
+2026 年 9 月 15 — 18 日，第六届水文化国际研讨会在 新疆维吾尔自治区 吐鲁番市召开。本次会议由中国水利水电科学研究院、联合国教科文组织东亚地区办事处、新疆维吾尔自治区坎儿井研究会联合主办，新疆维吾尔自治区水利厅、吐鲁番市人民政府指导，流域水循环与水安全全国重点实验室、中国国家灌溉排水委员会、国际泥沙研究培训中心、吐鲁番市水利局、吐鲁番市水利科学研究所协办，以 “ 丝路水脉 惠泽古今 —— 干旱地区节水智慧传承与创新 ” 为主题，围绕干旱地区水文化、水智慧保护传承与利用等国际社会普遍关注的热点问题展开交流讨论。
 
-1964年，非洲多国相继独立之际，教科文组织启动了开创性的《非洲通史》项目，目的十分明确：从非洲视角讲述非洲历史。
+联合国教科文组织东亚地区办事处主任和代表夏泽翰，中国水利水电科学研究院院长王建华，中国水利部办公厅一级巡视员李晓琳，联合国粮农组织驻华助理代表徐明，新疆维吾尔自治区水利厅党组书记张强，新疆维吾尔自治区吐鲁番市委书记文天平致开幕辞，农村水利水电司司长倪文进，国际合作与科技司副司长徐静，水利部宣传教育中心副主任孟辉出席开幕式，中国水利水电科学研究院副院长蒋云钟主持开幕式。来自欧洲、美洲、大洋洲、非洲、亚洲近 30 个国家的政府部门、科研机构、高校及国际组织的学者代表参会。
 
-此后30年间，教科文组织集结尼亚尼（Djibril Tamsir Niane）、迪奥普（Cheikh Anta Diop）、奥本加（Théophile Obenga）、马兹鲁伊（Ali Mazrui）、穆赫塔尔（Gamal Mokhtar）等非洲和全球顶尖学者，创作出一部独具特色的史学巨著。
+夏泽翰表示，吐鲁番独特的绿洲文明和绵延千年的水利实践，生动诠释了水工程、文化遗产与社区生活相互交融的历史智慧。未来，联合国教科文组织东亚地区办事处将进一步深化与中国水利领域科研机构及相关国际组织的交流合作，推动水科学、水文化与遗产保护协同发展，加强亚太区域水文化议题的国际交流与合作，共同探索更加可持续、更具韧性的水未来。
 
-在主要由非洲学者组成的科学委员会指导下，550位专家合力完成了 《非洲通史》 前8卷，内容涵盖非洲的古代文明及近现代史。
+王建华表示，水文化作为中华优秀传统文化的重要组成部分，是水利高质量发展的精神动力。全球气候变化导致水安全风险加剧，国际社会比以往任何时候都更加需要携手合作，共同探寻干旱地区水资源可持续发展路径，提炼各具地域特色、值得全球共享共鉴的水文化成果。作为水文化国际研讨会的发起单位，中国水利水电科学研究院数十年深耕水利史与水文化研究，愿同国际社会一道促进水文化繁荣发展、水文明交流互鉴。
 
-该通史打破传统史学范式，融汇口述传统、书面文献、科学研究与考古发现，以13种语言出版，包括富拉语、豪萨语、斯瓦希里语。
+李晓琳表示，水利部坚持把水文化建设与水安全、水资源、水生态、水环境统筹谋划、一体推进，正在加快推进构建水文化保护、传承、弘扬三大体系。她倡议，既要守护好大运河、灵渠、都江堰等蜚声中外的水利瑰宝，也要高度重视坎儿井这类干旱地区特色水利遗产，完整保护其工程体系、传统技艺、民俗文化与绿洲生态，守护好弥足珍贵的治水历史记忆。
 
-2009年，非洲联盟呼吁启动《非洲通史》新阶段，以延续非洲历史叙述并将其与当代世界相连。教科文组织据此规划3卷新作，记载全球非洲侨民历史，探讨当代非洲所面临的挑战与机遇。
+徐明表示，近年来，联合国粮食及农业组织与中国水利、农业等部门及科研机构积极开展合作，在水资源可持续利用、生态保护和气候智慧型农业等领域取得积极进展。希望以本次研讨会为契机，进一步加强各方在水文化传承、水资源治理与创新实践方面的交流合作，推动传统水智慧与现代科学技术相融合，共同促进更加高效、包容、韧性和可持续的农业粮食系统发展。
 
-在总干事阿祖莱领导下，项目得以重启并焕发新生，与教科文组织 非洲优先战略 和 “非洲人后裔国际十年”（2015-2024） 框架目标一致。
+张强表示，新时代新疆治水，正是以习近平总书记十六字治水思路为根本遵循，把古人的智慧，转化为水资源集中统一管理、刚性约束、精准配置的现代治理实践，实现从千年水脉到现代水网的传承和跨越。坚守新疆水文化的根与魂，创新应用新时代坎儿井，奋力打造全国乃至世界一流农业节水增效新高地。期待与全球干旱地区开展交流合作，为全球干旱区可持续发展提供可复制的新疆方案，贡献中国智慧。
 
-2025年发布的新卷讲述近代非洲故事——从奴隶贸易，到哈莱姆文艺复兴，再到黑人特性（negritude），凸显非洲人民持续塑造着当今世界的思想力与创造力。
+文天平表示，吐鲁番作为中国的热极、旱极和内陆最低之极，极致独特的地理气候，造就了吐鲁番独树一帜、古今辉映的干旱治水智慧与文化底蕴。坎儿井就是中原井渠技术西传、中西亚水利经验东渐，并在吐鲁番融合再造的伟大工程。期待国际同行成为吐鲁番水文化的传播者、水治理的智囊团、水事业的同行者，共同书写全球水文化传承发展新篇章。
 
-这一先驱性的史学成果，配以丰富地图、解释图表、启发性照片，用非洲视角取代殖民叙事，从而以多元、跨学科的史学方法论，纠正普遍存在的无知和歧视。
+主旨报告由吐鲁番市人民政府副市长聂艳主持，新疆维吾尔自治区水利厅副厅长李江，联合国教科文组织前自然科学助理总干事、可持续发展大数据国际研究中心特别顾问柯瑞卿，国际灌溉排水委员会主席马可·阿西里，中国水科院减灾中心综合办公室主任张诚分别围绕干旱区水资源高效利用、水文化国际合作、灌溉用水管理，以及水利史研究回顾与展望等议题作了精彩报告，从本土实践到国际经验、从历史智慧到现代挑战，为与会者呈现了一场跨学科、跨领域的水文化思想盛宴。
 
-如今，教科文组织正全力推动这一开创性著作变革世界对非洲大陆的认知。首要举措便是将《非洲通史》纳入教学体系——尤其是在拥有全球最年轻人口的非洲本土。
+本次会议设置 5 个学术议题、组织 2 场专题特邀会议和 5 场议题分会，其中包括联合国教科文组织政府间水文计划亚太地区指导委员会（ IHP-RSCAP ）第 33 次会议，共汇聚了来自 20 多个 IHP 国家委员会、联合国教科文组织二类中心和联合国教科文组织教席的代表。会议共安排了 66 场高水平学术报告，并组织中外代表调研坎儿井博物馆、世界遗产地汉唐时期交河城水利历史遗存和农业智慧节水示范点。通过多维度的交流研讨和实地调研，进一步推动了干旱区水文化研究成果的共享，深化了各国对水文化在水资源治理、水安全保障中重要价值的共识，为全球干旱地区应对气候变化与水资源挑战、实现可持续发展汇聚了更多智慧与力量。
 
-为支持非洲大陆及其他地区课程开发人员，教科文组织将于10月17日发布全新“课程路径工具”（Curriculum Pathway Tool）。教师指南正在编撰中，内含最新非洲历史教学资源及便于使用的教学方案，将广泛提供给教师与教育工作者使用。
-
-教科文组织还进军游戏领域，探索新教育形式。例如， 《非洲英雄》 （African Heroes）作为一款免费下载的电子游戏，赋予多斯帕尔马雷斯（Zumbi dos Palmares）、恩津加女王、杜桑·卢维图尔（Toussaint Louverture）等10位非洲传奇人物生命。游戏跨越非洲5大次区域与多个历史时期，通过互动性强、引人入胜的体验，让玩家与非洲丰富多彩的文化遗产深度联结。
-
-The Brazil–Africa: Crossed Histories Programme , led by Brazil’s Ministry of Education, began in 2003 following a national law mandating the teaching of African and Afro-Brazilian history and culture at all educational levels. Its first step was translating UNESCO’s eight-volume General History of Africa (GHA) into Portuguese to address the lack of references to Africa in Brazilian education. Since then, the programme has inspired the creation of numerous educational materials in Portuguese, strengthening understanding and appreciation of Africa’s legacy in Brazil.
-
-In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-week celebration across Salvador, Cachoeira, São Paulo, and Belo Horizonte, bringing together African and Brazilian experts, students, and local authorities. The initiative deepened awareness of Africa’s contribution to Brazil’s identity and became one of UNESCO’s most successful and influential educational projects.
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260211004726im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/Web%20banner%202024_4th%20edition.png.webp?w=800&quality=75" alt="提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖"></div><p align="center"><em>提名征集：第4届 - 教科文组织—俄罗斯门捷列夫国际基础科学奖</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260211004726im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/2025%20IYF%20photos_1.png.webp?w=800&quality=75" alt="2025 IYF | 青年之声：多彩心声，共享热爱"></div><p align="center"><em>2025 IYF | 青年之声：多彩心声，共享热爱</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260211004726im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/Pic%201.JPG?itok=ZPcUCZuD&width=289&height=192" alt="2025年国际残障人日特别活动：“包容咖啡体验”走进北京联合国大楼"></div><p align="center"><em>2025年国际残障人日特别活动：“包容咖啡体验”走进北京联合国大楼</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260211004726im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-10/16812%20%281%29.jpg.webp?w=800&quality=75" alt='最后的"60条纹披肩”织工：巴拉圭活态遗产'></div><p align="center"><em>最后的"60条纹披肩”织工：巴拉圭活态遗产</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260211004726im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/MONDIACULT%202025%20%281%29_0.png.webp?w=800&quality=75" alt="2025年世界文化政策与可持续发展会议：教科文组织呼吁强化文化政策和艺术家保障"></div><p align="center"><em>2025年世界文化政策与可持续发展会议：教科文组织呼吁强化文化政策和艺术家保障</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260211004726im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/Jackline%20Ossman.jpg.webp?w=800&quality=75" alt="教科文组织培训追踪员助力土著知识保护"></div><p align="center"><em>教科文组织培训追踪员助力土著知识保护</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260211004726im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/story_african-book-industry_1.png.webp?w=800&quality=75" alt="教科文组织启动新倡议促进创造力"></div><p align="center"><em>教科文组织启动新倡议促进创造力</em></p>
+“水文化国际研讨会”是中国水利水电科学研究院倡议并与联合国教科文组织东亚地区办事处联合主办的水文化领域学术交流活动， 2021 年至今已连续举办六届，成为具有全球影响力的水文化学术交流品牌活动。会议的成功举办是贯彻落实习近平文化思想以及关于治水重要论述的具体实践，是积极推动构建人类命运共同体的务实举措。会议将进一步推动全球水文化交流与合作，展现新时代中国水利事业以文化塑魂、以文明立基的战略担当，为推进全球水文化共建共享、促进人水和谐共生注入新动能。
 
 
 ---
-### 促进信息无障碍：全民信息计划专题简报在2025普遍获取信息国际日会议上发布
+### 从釜山到安溪—加强物质和非物质遗产协同
 
-*2025-10-17 11:48*
+*2026-09-30 09:46*
 
-2025 年 9 月 29 日至 30 日， 2025 年国际普遍获取信息日（ IDUAI ）全球会议在马尼拉召开。为促进实现包容性知识社会，联合国教科文组织全民信息计划（ IFAP ）在会议上发布了专题简报 《信息无障碍的全球挑战：数字时代的关键原则和良好实践》 。该简报由全民信息计划信息无障碍工作组撰写，是继第一期系列简报《 以人权为中心的量子技术全球治理》 之后的又一成果。
+2026 年 7 月和 8 月，两场区域性的活动相继在韩国釜山和中国安溪举办，推进了联合国教科文组织 1972 年《保护世界文化和自然遗产公约》和 2003 年《保护非物质文化遗产公约》的协同合作，同时推动政策对话在东亚及更广泛亚太地区落地，并促进其与能力建设实践相结合。
 
-在人工智能时代，数据本身并不足够。它必须被转化为有意义的信息，并最终应用为知识，以推动包容性。 本期简报为这一全球性使命提供了及时且具有战略意义的贡献。信息可及性并非边缘性议题——它是可持续发展的基础，无论对于国家、企业还是个人皆如此。通过倡导 通用设计、有意义的连接、信息完整性、透明度、包容性和性别平等 ，本简报为政策制定者提供了指导，帮助他们为所有人构建有韧性且公平的信息生态系统。
+联合国教科文组织及其合作伙伴致力于加强物质遗产管理与活态遗产保护之间的协同。在韩国釜山举行的第 48 届世界遗产大会边会，以及在中国安溪举办的为期一周的能力建设工作坊，汇聚了机构的专家和从业者，共同探讨更实用、更综合的可行路径。
 
-新的专题简报重申了教科文组织和全民信息计划的使命，强调信息无障碍是数字公共产品的关键，推动全球数字契约和信息社会世界峰会的落实。简报致力于消除障碍，赋能个人及群体，并为政策制定者提供明确原则，促进公平获取、社会信任和包容性知识社会，不让任何一个人掉队。
+上述活动均在“联合守护与提升框架”（ FUSE ）下开展。该框架由联合国教科文组织东亚地区办事处牵头，与二类中心及其他合作伙伴共同推进，旨在把对物质与非物质遗产相互依存关系的认识，转化为政策、管理和保护等方面的实践方法。
 
-本期简报与 信息计划 2023-2029 年战略规划 相契合，重点阐述了通用设计、有意义的连接、包容性、透明度、信息完整性、法律合规性、效率和灵活性这八项关键原则的相互关联。简报响应了 联合国教科文组织互联网普遍性 ROAM-X 框架 的原则和指标，通过借鉴五大洲的案例研究，展示国家和地区层面的实践经验，为推动信息无障碍的全球使命做出贡献，并为政策制定者应对数字时代的复杂局面提供了指导。
+第 48 届世界遗产大会边会 “ 物质与非物质遗产的协同保护：东亚遗产综合管理路径 ” 由联合国教科文组织二类中心——世界遗产阐释与展示国际中心（ WHIPIC ）与亚太地区非物质文化遗产国际信息和网络中心（ ICHCAP ）联合主办，并得到联合国教科文组织东亚地区办事处的支持。
 
-全民信息计划秘书处项目专家胡献红对互联网治理论坛 数字包容性动态联盟 成员的宝贵贡献表示感谢。新的专题简报还将在全球对话中发挥作用，在 第六届信息无障碍人工智能大会（ AI4IA ） 、 2025 年国际电子政务理论与实践交流会 （ ICEGOV 2025 ）、 全球媒体和信息素养周 （ MIL Week ）、 互联网治理论坛有意义访问政策网络（ PNMA ） 等会议上扩大其影响力 。
+通过对东亚地区各国的相关政策、世界遗产管理规划、非物质文化遗产保护规划及区域案例的研究，初步揭示出各国共同面临的问题：尽管遗产地与活态遗产紧密关联，但在实践中，二者往往由各自独立的机构、专业术语和规划流程分别管理。
 
-全民信息计划系列专题简报以前瞻性为导向，旨在追踪前沿技术的发展及其在构建包容性知识社会方面的影响，探索利用数字公共产品促进可持续发展。其目的是提高会员国和其他利益相关方的认识和能力，使其把握新兴技术带来的机遇，同时应对相关风险。
+蒙古国大不儿罕合勒敦山及其周围神圣景观、韩国济州海女文化的案例研究表明，信仰、知识、实践和生计发展，既维系遗产地价值，也支撑其守护。大会讨论围绕如何加强两项公约协同作用，实现更具包容性的阐释与管理，以及更协调的遗产治理。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251019102711im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/ifap_ethical_ai.png.jpg?w=800&quality=75" alt="全民信息计划研讨会探索人工智能伦理和包容性数据治理"></div><p align="center"><em>全民信息计划研讨会探索人工智能伦理和包容性数据治理</em></p>
+2026 年 8 月 9 日至 15 日，“世界遗产管理中的物质与非物质协同”亚太地区能力建设工作坊在泉州安溪举办。安溪拥有 “ 泉州：宋元中国的世界海洋商贸中心 ” 的遗产构成要素、中国传统制茶技艺及相关习俗，以及安溪铁观音茶文化系统等资源，为学习提供了高度契合的环境。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251019102711im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/ifap_wsis_news.jpg?w=800&quality=75" alt="推进信息作为公共产品：全民信息计划助力WSIS+20回顾和2025互联网治理论坛"></div><p align="center"><em>推进信息作为公共产品：全民信息计划助力WSIS+20回顾和2025互联网治理论坛</em></p>
+工作坊汇聚了来自孟加拉国、中国、印度尼西亚、马来西亚、塔吉克斯坦和坦桑尼亚联合共和国的 19 名学员，以及来自亚太各地的专家顾问。通过讲座、展示、实地考察和协作任务，学员考察了物质属性、文化空间、传统知识、社区守护与地方生计之间的关系。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251019102711im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/ethical_AI_IFAP.jpg?w=800&quality=75" alt="联合国教科文组织全民信息计划增强合作： 提升人工智能伦理和促进数字包容"></div><p align="center"><em>联合国教科文组织全民信息计划增强合作： 提升人工智能伦理和促进数字包容</em></p>
+对赤石村、下草埔冶铁遗址和泉州古城遗产点的实地考察，使学员得以在不同场景中应用综合方法。随后，多学科小组评估了物质与非物质遗产之间现有及缺失的关联，并提出了加强社区参与、改进活态遗产记录、负责任旅游、支持知识传承以及更综合的遗产阐释等实践策略。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251019102711im_/http://www.unesco.org/sites/default/files/styles/small_fixed/article/2024-04/WomenigDitalLiteracy_1.jpg?w=800&quality=75" alt="全民信息计划支持数字包容：通过提升信息素养促进数字时代性别平等"></div><p align="center"><em>全民信息计划支持数字包容：通过提升信息素养促进数字时代性别平等</em></p>
+本次工作坊由二类中心亚太地区世界遗产培训与研究中心（北京）、中国古迹遗址保护协会、北京大学考古文博学院和泉州市文化广电和旅游局主办，安溪县人民政府、北京大学考古文博学院安溪教学研究基地、泉州遗产机构、联合国教科文组织东亚地区办事处和福建省文物局参与并提供支持。
 
-
----
-### 教科文组织助力维姆比生物圈保护区，南非河流成社区早期预警系统
-
-*2025-09-18 17:36*
-
-维姆比（Vhembe）生物圈保护区 是南非东北部最大的生物圈保护区之一。这里的气候涵盖热带气候至稀树草原气候。与所有教科文组织生物圈保护区一样，该保护区加强了人与自然的关系。生活在这里成千上万以务农为生的居民，正由于气候变化的影响而面临生计威胁。卢武夫（Luvuvhu）河为林波波省近70%的家庭提供饮用水和灌溉用水。该地区干旱意味着一些村庄不得不忍受长达14天的断水。季节性洪水也迫使农民推迟种植。
-
-为此，社区采取行动，研究如何将传统知识和科学相结合，以理解气候变化。社区中的长者拥有关于自然世界的丰富知识。例如，在教科文组织和非洲研究所土著知识系统（AIIKS）组织的一次研讨会上，长者和科学家们聚集在一起，发现树蛙在洪水来临前会发出更响亮的叫声。
-
-当地参与者将洪水和干旱的传统指标与科学测量数据进行了比较。公民科学家们配备测速板、酸碱测计、大肠杆菌测试等工具，学习了如何收集有关流速、酸碱度、细菌存在情况和整体水质的数据。
-
-塑造韧性 项目还在流域关键位置建立了实时监测站，实时追踪天气和水位，支持水灾监测和预警。
-
-对来自查库玛（Tshakhuma）的农民阿道夫（Madzivhandila Adolf）来说，这些新工具将成为他日常生活中不可或缺的一部分，使他能够提高果园和产品的质量。
-
-作为农民，我们将开始收集数据，并获得可靠的天气预警。我们意识到，气候变化导致天气模式已发生变化，我们需要这样的设施来改善耕作方式。
-
-阿道夫及其社区成员收集的这些数据构成了塑造韧性项目的一部分，该项目隶属教科文组织“政府间水文计划”和“人与生物圈计划”框架。
-
-社区成员还携手合作，利用教科文组织的 气候风险知情决策分析 （CRIDA）方法，讨论并确定卢武夫河流域有效的气候变化适应计划。
-
-通过塑造韧性等项目，生物圈保护区正在成为社区驱动的气候变化监测和适应实验室。
-
-维姆比保护区的范例展示了当地社区和自然如何共同繁荣，保护独特生物多样性，同时支持生计。这诠释了 教科文组织生物圈保护区网络 背后的理念，并展示了它们如何支持可持续发展。
-
-第5届世界生物圈保护区大会 期间，新生物圈保护区将获提名，为全球环境目标做出贡献。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260308161716im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/story_womens-day_ai.png.webp?w=800&quality=75" alt="非洲女性驱动创新：从壁垒到突破"></div><p align="center"><em>非洲女性驱动创新：从壁垒到突破</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260308161716im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-02/%C2%A9Kogia-Karim-Iliya.jpg.webp?w=800&quality=75" alt="教科文组织报告：海洋碳研究重大盲点或影响全球气候预测"></div><p align="center"><em>教科文组织报告：海洋碳研究重大盲点或影响全球气候预测</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260308161716im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/COU-1-26-GA-ORA-WEB.jpg.webp?w=800&quality=75" alt="奥拉·马雷克-马丁内斯：“我们的知识长期以来一直被当作民间传说”"></div><p align="center"><em>奥拉·马雷克-马丁内斯：“我们的知识长期以来一直被当作民间传说”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260308161716im_/https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/COU-1-26-GA-SAMI-WEB.jpg.webp?w=800&quality=75" alt="萨米人：不可或缺的气候变化守护者"></div><p align="center"><em>萨米人：不可或缺的气候变化守护者</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260308161716im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/MAN04741.JPG?w=800&quality=75" alt="教科文组织项目助当地社区，守护干城章嘉峰生物多样性"></div><p align="center"><em>教科文组织项目助当地社区，守护干城章嘉峰生物多样性</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260308161716im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/TeachersCannotBeCoded%20%E2%80%93%C2%A0WEB%20%281920%20x%20800%20px%29.jpg.webp?w=800&quality=75" alt="教师非代码可及"></div><p align="center"><em>教师非代码可及</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260308161716im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-07/SEAFLOWER%20JPG%20ALTA-028.jpg.webp?w=800&quality=75" alt="教科文组织助力哥伦比亚社区重建生态和生计系统"></div><p align="center"><em>教科文组织助力哥伦比亚社区重建生态和生计系统</em></p>
-
-標籤：政府间水文计划
+釜山和安溪的活动彰显了将区域研究、国际政策对话与在地学习衔接起来的价值。“联合守护与提升框架”（ FUSE ）在下一阶段实施中将继续把研究证据转化为实践指南。接下来，亚太地区世界遗产培训与研究中心上海分中心计划在中国周庄举办 2026 年亚太遗产实践者联盟（ HeritAP ）年会，并计划与中国金华的亚太地区非物质文化遗产国际培训中心（ CRIHAP ）合作举办专家工作坊。上述活动将延续这一对话，并协助制定用于综合识别、规划和守护的实践工具。这些经验将为更广泛的区域指南和未来试点活动提供参考，推动形成协同性更强的方法，以加强人、地与实践之间的关系。
 
 
 ---
-### 中国-东南亚国家职业教育校长工作坊成功举办
+### 第八届“丝绸之路青年之眼”摄影大赛获奖者揭晓
 
-*2025-09-01 16:37*
+*2026-09-21 10:36*
 
-8 月 17 日至 21 日，中国 - 东南亚国家职业教育校长工作坊在北京成功举办。本次工作坊由联合国教科文组织国际农村教育研究与培训中心（下称“农教中心”）、东南亚教育部长组织技术教育发展中心、中国—东盟中心、中国教育国际交流协会主办，联合国教科文组织东亚地区办事处、联合国教科文组织人工智能与教育教席联合主办，并得到北京师范大学中国教育与社会发展研究院、中国民办教育协会中国 - 东盟教育合作发展专业委员会、中国—东盟农业职业教育产教融合共同体的大力支持。来自中国以及东南亚 11 个国家的近 40 名职业教育政策制定者、职业院校校长、专家学者以及行业代表等参加此次工作坊，共商数字转型与智慧教育发展背景下职业教育应对与发展之策。
+大赛于2026年4月8日至7月28日举行，为世界各地的年轻人提供了分享他们对丝绸之路丰富多样遗产的见解的平台，共收到来自100个国家的7,000多份参赛作品。
 
-8 月 18 下午，中国 - 东南亚国家职业教育校长工作坊开幕式暨中国 - 东南亚职业技术教育数字化转型促进乡村可持续发展能力建设研讨会在北京师范大学京师学堂举行，吸引了两千五百余人线上线下共同参会。
+由知名专业人士组成的国际评选委员会对参赛作品进行了认真评审，并根据作品的原创性、独特性和视觉感染力评选出获奖者。在评选过程中，评委会还特别强调了新颖、独特且具有视觉冲击力的视角的重要性，优先选出了能够以全新而独特的方式诠释主题的摄影作品。
 
-中国 - 东盟中心秘书长史忠俊在致辞中指出，在中国—东盟全面战略伙伴关系持续深化的背景下，产业升级、数字化转型与乡村振兴对高素质技术技能人才的需求日益迫切。中国—东盟中心将继续为职业教育发展搭建深入交流及务实合作的平台，为职业教育数字化转型及区域一体化发展注入新动能。
+参赛者分为两个年龄组：14–17岁和18–25岁。每个年龄组选出三名获奖者和两名荣誉奖得主。
 
-东南亚教育部长组织秘书长 Datuk Dr Habibah Abdul Rahim 在致辞中表示，职业技术教育数字化转型对于推动乡村可持续发展至关重要，但数字鸿沟等障碍加剧了农村人口在技能转型与升级方面的挑战。她呼吁通过分享最佳实践，加强中国与东南亚国家的经验交流与合作，共同建设更具前瞻性和适切性的职业教育体系。
+一位来自哲帕拉的木雕工匠手工雕刻精美纹样，传承着世代相传的传统技艺。
 
-联合国教科文组织东亚地区办事处主任夏泽翰在视频致辞中指出，农村教育与可持续发展是实现包容和有质量的教育、落实 2030 年可持续发展议程的关键。应充分发挥职业技术教育在技能转型、产业发展与乡村振兴等方面的作用，以本次研讨会为契机，推动经验分享、区域合作与政策实验，助力共同目标的实现。
+在艾登省纳齐利，人们在7月和8月炽烈的夏日阳光下晾晒辣椒。当地家庭以辛勤劳作和耐心延续着这一传统，它不仅是重要的收入来源，也支撑着他们的生计。
 
-主旨演讲环节，北京市教育国际交流协会会长黄侃分享了职业教育国际合作的北京实践，指出可以通过技能培训与鲁班工坊、校企合作与产教融合、师生交流与能力建设、政府与机构支持平台、职业教育证书互认等方式，推动中国与东盟国家职业教育合作提质增效。
+《皮影戏》展现了孩子们探索皮影艺术的场景。他们站在灯光映照的幕布前，按照老师的指导，学习如何操纵皮影人物。通过亲身体验，孩子们得以感受这一丝绸之路传统民间艺术的独特魅力。 皮影戏曾沿着海上丝绸之路传播到海外，舞动的光影将中国古代的民间故事生动呈现在人们眼前。如今，孩子们再次接触并学习这项技艺，古代丝绸之路沿线的文明也在他们的探索中重新焕发生命力。
 
-东南亚教育部长组织技术教育发展区域中心副主任 Khat Prumsochetra 在报告中强调了职业技术教育在消除贫困、推动农村地区经济社会发展、促进社会公平等方面具有重要作用，期望通过加强职业教育机构的能力建设与推动跨部门合作等方式，扩大职业技术教育与终身学习机会，推动社区可持续发展。
+在传统染坊昏暗的灯光下，几代工匠守护着埃及最古老的纺织传统之一。工人们置身于等待染色的一绞绞棉线之间，遵循经过数十年不断完善的工艺，而长者则在一旁守望着这门技艺。
 
-开幕致辞及主旨演讲环节由农教中心执行主任赵玉池主持。
+“克孜库乌梅”（意为“追姑娘”）是吉尔吉斯斯坦一项与求爱和婚姻相关的传统马术游戏。它不仅考验骑手的技艺，也被视为女性独立与自由的一种表达。游戏中，一名骑马的年轻男子必须努力追上骑马前行的年轻女子。
 
-国别报告环节，文莱理工学院课程规划与发展部门主任 Pengiran Nor Jeffrieyah Binti Pengiran Mohamad 、柬埔寨劳动与职业培训部质量保证处副处长 Sem Bunthoun 、中国高等教育出版社智慧职教发展中心副主任周先海、老挝国家工商会副主席 Xaybandith Rasphone 、马来西亚高等教育部理工学院与社区学院教育司行业与社区合作处副处长 Wan Marina binti Wan Mohd Nowalid 、缅甸教育部副国务秘书 Min Maung Maung 分别作主题报告，介绍了各国在推动职业技术教育发展方面的探索与实践。代表们一致认为，数字化转型与绿色技能培养已成为推动职业教育高质量发展的重要方向，是应对产业升级和可持续发展需求的关键举措。在此基础上，各国正通过更新课程体系、加强公私合作、推广终身学习以及运用数字技术扩大教育覆盖和提升教育质量等方式开展实践，逐步形成区域层面的共识与合力。国别报告环节由东南亚教育部长组织技术教育发展区域中心伙伴关系部门副主任 Rien Chamrong 主持。
+一场传统的乡村捕鱼节庆活动，彰显着社区凝聚力与传统文化。阳光将湿地染成金色，众多渔民手持波罗捕鱼网齐聚一堂。
 
-案例报告环节，印度尼西亚毕克西·迦尼萨理工学院教务副院长Ai Susi Susanti、菲律宾山省立大学校长Edgar G. Cue和菲律宾莱西姆大学研究生院教授Silvia Catalan Ambag、新加坡技术教育学院电子及信息通信技术学院主任PEH Wee Leng、泰国暹罗大学数字商务与技术专业讲师Saranthon Maungmee、东帝汶工商学院特别项目主任Natalino Alarico Barreto Ximenes、越南胡志明市理工大学副校长Ly Thien Trang分别作案例分享，介绍了东南亚职业教育机构的前沿探索与创新案例。与会代表指出，职业教育是推动社会公平、实现减贫与乡村可持续发展的关键抓手，各机构正聚焦数字化转型，通过建设智慧学习平台、推广混合式教学与翻转课堂、应用AI和VR/AR技术等方式，缩小城乡数字鸿沟，扩大优质教育覆盖，助力乡村发展。与此同时，面对基础设施薄弱、资金短缺、课程与产业需求脱节等共性挑战，各机构积极推进产教融合，融入国际行业认证，推广终身学习和微证书等举措，以增强职业教育的适切性与韧性。案例报告环节由农教中心主任助理齐新建主持。
+在拉达克基亚加尔村有着400年历史的康约克斯帕宅邸内，尼玛长者坐在窗边纺羊毛，脸上洋溢着温暖的笑容。这座宅邸位于跨喜马拉雅贸易网络沿线，历史上曾是古代丝绸之路上一处重要的商队驿站。她积极传承这项技艺，助力守护当地社区的身份认同，也呼应了历史上沿着丝绸之路连接喜马拉雅地区与中亚的深厚社会纽带和跨文化交流。
 
-工作坊期间，与会代表参加了 2025 全球智慧教育大会“职业技术教育数字化转型”与“智慧乡村与农村教育转型”两场平行论坛，通过案例报告与圆桌讨论等形式进行互动交流，深入探讨了职业技术教育数字化转型以及智慧乡村建设与农村教育发展等方面的前沿理论与创新实践。此外，与会代表还实地参访了阿里云集团、中外语言交流合作中心、北京科技职业大学、中国高等教育出版社等机构，并与机构代表开展深入交流与对接，进一步加强了对行业发展趋势与教育实践路径的了解。
+在庆典之外，一位长者静静地为新娘梳妆准备。这一时刻展现了哈萨克传统之美，也体现了人们对传统的悉心守护。
 
-8 月 18 日上午，代表们走进阿里云集团，了解了阿里云在以数字技术创新方案赋能教育发展、推动数字素养与信息素养建设、助力乡村教育发展等方面的战略布局与创新实践。
+丝线穿过她的双手，正如传统跨越代际不断传承。这张照片展现了一位年轻女工匠正在织造地毯，她是丝绸之路文化遗产鲜活的体现。
 
-8 月 20 日下午，与会代表参访中外语言交流合作中心，参观体验中国语言文化，并系统了解了“中文 + 职业”“中文 + 专业”教育等项目合作模式，探讨培养服务于中国与东南亚各国合作需求的应用型中文人才。
+在腰岗村，每逢元宵节，村民们便齐聚村中祠堂，悬挂庆典花灯。这项延续数百年的习俗代代相传，至今仍是社区活态遗产的一部分，寄托着人们对孩子健康成长、共同福祉与繁荣昌盛的共同愿望。
 
-8 月 21 日上午，代表们参访北京科技职业大学，并参加了由该校承办，由北京市教育国际交流协会支持的中国 - 东盟职业教育国际合作与人才培养交流会。会上，北京职业院校和东南亚职业院校代表作交流汇报，十余所北京当地职业院校代表参会。双方围绕学术研究、人才培养、资源共享等方面开展务实对话，深入探讨合作可能。
+获奖摄影作品以及部分优秀参赛作品将收录于即将出版的摄影集中 《丝绸之路青年之眼》 ，并可能在未来的展览中展出。
 
-8 月 21 日下午，与会代表参访中国高等教育出版社，了解其在推动海外出版、数字教材出版、教师发展、智慧职教等方面的有关工作和数字化创新实践，深入对接合作需求。
+联合国教科文组织向获奖者表示热烈祝贺，并感谢所有参赛者为本届大赛付出的创意与努力！
 
-21 日晚上，代表们参加工作坊总结暨文化之夜，分享参会感悟，并以文化表演与小组合作等形式增进跨文化理解与交流。
-
-本次活动是全球智慧教育大会的主题活动之一。为期五天的工作坊全面深化了中国与东南亚各国在职业教育与乡村教育与发展领域的政策对话、学术研讨与实践交流。活动通过推动学习互鉴与能力建设，加强伙伴关系与网络协同，不仅为乡村可持续发展注入新动能，也为加快实现联合国 2030 年可持续发展目标贡献智慧与力量。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250904112941im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/image1_0.jpeg?w=800&quality=75" alt="中国-东南亚国家职业教育校长工作坊成功举办"></div><p align="center"><em>中国-东南亚国家职业教育校长工作坊成功举办</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20250904112941im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/TeachersCannotBeCoded%20%E2%80%93%C2%A0WEB%20%281920%20x%20800%20px%29.jpg?itok=JOMGksyk&width=289&height=192" alt="教师非代码可及"></div><p align="center"><em>教师非代码可及</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250904112941im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/Picture1_15.jpg?w=800&quality=75" alt="蒙古国代表对中国龙岩世界地质公园开展实地考察"></div><p align="center"><em>蒙古国代表对中国龙岩世界地质公园开展实地考察</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20250904112941im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/%E5%90%88%E5%BD%B1.jpg?itok=_ramQoaQ&width=289&height=192" alt="联合国教科文组织东亚地区办事处在北京举办总结研讨会 圆满完成“助力碳中和：可持续发展创新行动”项目一期"></div><p align="center"><em>联合国教科文组织东亚地区办事处在北京举办总结研讨会 圆满完成“助力碳中和：可持续发展创新行动”项目一期</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20250904112941im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/%E5%BC%80%E8%90%A5%E4%BB%AA%E5%BC%8F%E9%9B%86%E4%BD%93%E5%90%88%E5%BD%B1.jpg?itok=Djd_3sY7&width=289&height=192" alt="联合国教科文组织助力青少年研学实践 延庆地质公园见证生态守护承诺"></div><p align="center"><em>联合国教科文组织助力青少年研学实践 延庆地质公园见证生态守护承诺</em></p>
+联系方式：SilkRoadsPhotoContest@unesco.org
 
 
 ---
-### 教师非代码可及
+### 2026年“丝绸之路青年之眼”国际摄影大赛获奖者揭晓
 
-*2025-08-28 17:19*
+*2026-09-18 18:28*
 
-然而，全球各国仍难以培养、招聘、留任足够数量的合格教师。2025年“世界教师峰会”将聚焦教师短缺、提升教师职业地位、加大教师培养投资等紧迫议题。首份 教科文组织与教师问题特设工作组联合发布的《全球教师报告》 显示，2030年前仍需新增4400万中小学教师才能实现教育目标。
+9 月 21 日， 2026 年 “ 丝绸之路青年之眼 ” 国际摄影大赛 的获奖结果将在中国北京揭晓。此次活动是第十三届和平花园和平节的一部分，该节日与国际和平日同期举行。
 
-教师短缺危机之外，还有人工智能带来的冲击，后者也将是2025年“数字学习周”的核心议题。人工智能在教育领域的融入既带来变革性机遇，也伴随复杂挑战。它在重塑教学法、课程体系、教育治理的同时，引发关于公平、伦理与人类自主性的关键拷问。数字学习周是教科文组织在技术和学习领域的旗舰活动。
+本届和平节主题为 “ 新丝路，新思路。国际网络对话：化解分歧与冲突 ” ，由中国世界和平基金会（ CWPF ）和北京国际和平文化基金会（ BJIPCF ）共同合作举办。届时，来自不同领域的大使、联合国教科文组织代表及嘉宾将齐聚一堂，共同庆祝文化理解，推动和平事业发展。
 
-智利中南部康塞普西翁市的教师萨维德拉（Militza Saavedra Montero）认为，人工智能对她的课堂意味着巨大机遇。她参加了教科文组织在智利开展的 教师数字能力强化 培训，掌握了数字工具的各类标准与发展动态。人工智能帮助她节省了宝贵时间。
+自 2014 年首次举办以来，和平花园和平节一直由中国世界和平基金会和北京国际和平文化基金会共同发起，并持续得到联合国教科文组织驻北京办事处的支持。 2022 年，北京国际和平文化基金会正式与联合国教科文组织建立合作伙伴关系，标志着双方关系迈上了重要台阶。这一合作不断深化双方在促进和平建设和可持续发展方面的努力，并推动开展更具影响力、更富协作性的项目。
 
-人工智能让我们快速构思教学方案，激发创意和想法，生成教材并完成评估。它是我们课堂的得力伙伴。
+本届庆祝活动将以年度主题为核心，重点探讨如何在不同地区同时持续开展对话，以及如何通过交流而非分隔来化解分歧。与此同时，活动还将介绍联合国教科文组织 “ 丝绸之路 ” 项目正在开展的相关工作，突出促进共同价值观、加强跨文化合作的重要性。
 
-萨维德拉认为，教师在引导学生以批判性思维使用技术方面发挥着关键作用。当下的挑战，在于教会人们如何负责任地使用人工智能。对部分教师而言，人工智能带来不确定性，要求他们掌握新技能并重新定义职业角色；但对另一些教师来说，它则开启了创新、个性化教学和提升课堂效率的可能。
+活动的一大亮点将是揭晓 2026 年 “ 丝绸之路青年之眼 ” 国际摄影大赛的获奖者名单。本届大赛已进入第八届，以 “ 丝绸之路沿线的活态遗产 ” 为主题，共收到来自 100 个国家的 7,000 多幅摄影作品。届时，现场将展示部分优秀作品，同时推出一项面向年轻人的国际短视频比赛新项目。
 
-人工智能等数字工具可助力教师实现因材施教、减轻案头工作，并为学生拓展课外学习资源。但这些机遇也伴随严峻挑战。
+活动将于 2026 年 9 月 21 日（星期一） 14:30 （ GMT+8 ）开始。
 
-许多学生仍未能享有稳定的网络或设备，而这加剧了教育不平等；人工智能系统可能存在隐性偏见与错误风险，导致对学生的不公；此外，若使用不当，技术可能削弱人际互动，而这种互动正是教育深刻意义的核心。因此，教科文组织强调：人工智能只能辅助教育，教师必须居于核心地位，以机器无法替代的同理心、创造力、判断力引导学生前行。
-
-但全球教师正面临多重压力：资源不足、班级规模扩大、社会期望攀升，且职业的社会认可度普遍下降。以上种种，导致小学教师离职率从2015年的4.6%翻倍至2022年的9%以上。
-
-对教科文组织而言，未来之路并非在技术与教师间二选一，而是确保二者协同服务于学生利益。正如肯尼亚达拉贾（Daraja）中学教师艾达努（Caroline Aidanu）所言：“教师非代码可及的原因，在于他们为课堂注入生命，赋能学生，并让其感受到被看见。”
-
-" Teachers cannot be coded ", UNESCO’s global education campaign reaffirms the irreplaceable role of teachers in the future of education. This campaign gives voice to teachers and learners and underlines the importance of keeping teaching at the heart of education systems. It underscores the essential role teachers play in guiding societies through today’s global challenges, from adapting to the disruptions of AI, to equipping learners of all ages with evolving literacy skills and nurturing resilience and hope in times of crisis and conflict.
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260306115544im_/https://www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2026-02/Copy%20of%202026%20Save%20the%20date%20%E2%80%93%20Square%20Post.png.webp?w=800&quality=75" alt="2026全球教育监测报告《教育机会与公平》高级别发布会"></div><p align="center"><em>2026全球教育监测报告《教育机会与公平》高级别发布会</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20260306115544im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/UNESCO%20Statement_CH.png.webp?itok=BqXkO2Id&width=289&height=192" alt="伊朗——教科文组织呼吁避免冲突波及学校"></div><p align="center"><em>伊朗——教科文组织呼吁避免冲突波及学校</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260306115544im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-02/shutterstock_2561706441.jpg.webp?w=800&quality=75" alt="推动理工科教育中的性别平等：激励女孩追求科学"></div><p align="center"><em>推动理工科教育中的性别平等：激励女孩追求科学</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260306115544im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-02/%C2%A9Kogia-Karim-Iliya.jpg.webp?w=800&quality=75" alt="教科文组织报告：海洋碳研究重大盲点或影响全球气候预测"></div><p align="center"><em>教科文组织报告：海洋碳研究重大盲点或影响全球气候预测</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260306115544im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-02/shutterstock_2477767253.png.webp?w=800&quality=75" alt="赋能青年参与教育决策"></div><p align="center"><em>赋能青年参与教育决策</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260306115544im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-12/MAN04741.JPG?w=800&quality=75" alt="教科文组织项目助当地社区，守护干城章嘉峰生物多样性"></div><p align="center"><em>教科文组织项目助当地社区，守护干城章嘉峰生物多样性</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260306115544im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-11/WeChat%20Cover.jpg.webp?w=800&quality=75" alt="联合国教科文组织利用东亚活态遗产开展教学项目促进和平与可持续未来"></div><p align="center"><em>联合国教科文组织利用东亚活态遗产开展教学项目促进和平与可持续未来</em></p>
+中国北京和平花园博物馆 中国北京市朝阳区霄云路 18 号
 
 
 ---
-### 联合国教科文组织全民信息计划增强合作： 提升人工智能伦理和促进数字包容
+### 联合国教科文组织数字学习周，教育部长呼吁：人工智能时代仍须坚持将教育作为公共利益
 
-*2025-08-25 12:13*
+*2026-09-09 13:11*
 
-该会议由联合国教科文组织全民信息计划（ IFAP ）和浙江大学传媒与国际文化学院共同举办，由联合国教科文组织全民信息计划秘书处项目官胡献红女士主持。 该会是教科文组织公共部门人工智能和数字化转型能力建设会议的一部分，为跨部门对话提供了国际平台。
+这份部长级声明于 9 月 8 日在巴黎联合国教科文组织总部举行的 2026 年数字学习周 期间发布。声明阐明了共同优先事项，目的是确保人工智能融入教育的方式和条件能够通过协商治理、公共问责以及对师生权益的尊重来决定。
 
-全民信息计划致力于确保以人为本、以道德为基础和包容性的数字发展，其六个优先事项是对信息社会世界峰会（WSIS） 行动方针和全球数字契约(GDC)等全球倡议的充分体现。
+今年数字学习周的主题是 “ 人工智能时代的教育：真相｜冲突｜前沿 ” ，吸引了 1500 多名现场参会者以及数千名线上参与者，其中包括教育部长、高级别专家、科技行业代表、教育工作者和学生。
 
-会上，浙江大学传媒与国际文化学院发布了《数字鸿沟年度报告》（ 2025 年），并呼吁相关领域专家为即将发布的《数字平等手册》提供贡献。两项举措旨在为政策制定和利益攸关方提供可操作的工具和见解，以推进更具包容性的数字环境。
+部长级声明 指出，人工智能正在带来深刻变化，包括改变学习者的思维方式、教师行使专业判断的方式，以及学习评价方式。声明指出，尽管人工智能有潜力扩大教育机会、为学习者提供支持，但这些益处能否实现，取决于协商治理、人类支持以及充分准备。更为重要的是，声明确认：若人工智能取代人际关系和人类判断，这对学习毫无助益。
 
-浙江大学赵瑜佩教授介绍了《数字平等手册》，概述了融合全球知识和技术鸿沟的分析框架和行动支柱，并呼吁全球学术界参与其中。她强调了数字不平等概念的范式转变 —— 从获取信息的差距到结构性不公正，从个人同意到集体自主，从技术转让到知识的共同创造。
+这份部长级声明是维护公共利益、批判性理解、教师主体性以及团结协作的响亮号召。如何将人工智能融入教育，是一个需要由公众决断、并接受公共问责的问题。
 
-浙江大学章宏教授详细介绍了该学院的研究成果《 2025 年全球数字鸿沟报告》，对人工智能现有和潜在的差距进行了批判性审视。她指出，全球三分之一的人口仍然处于离线状态，地区之间和地区内部存在显着差异。人工智能及其部署和治理框架发挥着关键作用，会为实现开放、可持续和包容性的人工智能发展提供更广阔的途径。
+部长级声明提出 8 项行动重点，分别是：
 
-随后的圆桌讨论探讨了塑造包容性数字未来的关键问题，包括性别平等、虚假信息、教育和开放数据可访问性。
+声明敦促人工智能系统提供商在部署系统之前提供其教育效益证据，使其系统具有可解释性和可审计性，并能够对所造成的伤害承担责任。声明同时呼吁国际社会支持那些相关能力最为薄弱的教育系统，并邀请联合国教科文组织继续召集全球对话，监测人工智能如何重塑教育的公共使命，报告相关进展并为政策制定提供信息。
 
-全民信息计划信息伦理工作组主席 Viktoriia Romaniuk 博士强调了人工智能的伦理层面，鉴于虚假信息和媒体素养的迫切需求，特别是在受冲突影响的环境中。
+在数字学习周开幕首日，联合国教科文组织发布了第二次年度高等教育人工智能调查的结果。调查对象主要是 联合国教科文组织教席全球网络 。调查发现， 93% 的学术人员认为，学生正在使用生成式人工智能完成作业； 63% 则认为学生的认知能力有所下降。
 
-纽约大学 （ NYU ） 治理实验室 （ Gov Lab ） 的 Stefaan Verhulst 教授着眼于数据、信息和代理领域日益严重的不对称问题，并强调了包容性和透明的数据治理的必要性。他指出，随着相关机构越来越多地放弃开放数据实践，人类可能正在进入 “ 数据寒冬 ” ，从而造成新的数据获取障碍。
+大多数受访者预期学生在完成特定作业时会使用人工智能，或在使用人工智能时加以说明。不到 1% 的受访者支持完全禁用人工智能， 2% 建议不设限制。与此同时 2/3 的受访者认为，由其专业学会发布人工智能使用指南将会 “ 有用 ” 或 “ 非常有用 ” 。
 
-加拿大教科文组织委员会副主席兼 ORBICOM 秘书长 Magda Fusaro 强调了教育的必要性以及学习环境中不断发展的学生 - 教师 - 人工智能三角动态，她提倡将学生置于教育系统的中心。
+部长级声明建立在联合国教科文组织长期工作的基础之上。这些工作通过理念、规范、实践和伙伴关系，推动形成有关人工智能及教育未来的全球议程。
 
-记者、数字安全培训师和技术政策顾问 Elodie Vialle 在加入线上讨论时并引用了最近的调查结果，即 73% 的女记者面临数字虐待，强调了人工智能和网络暴力的性别影响，。
+联合国教科文组织在 2023 年发布首份《教育和研究领域生成式人工智能指南》，随后又在 2024 年发布面向学生和教师的人工智能能力框架，既关注人工智能的潜力，也关注其风险，以推动人工智能得到安全、合乎伦理、包容且负责任的使用。
 
-另一方面，教科文组织 ITEN 教席团队的 Matthieu Quiniou 介绍了文化和法律视角，警示在司法程序等敏感领域使用一刀切的人工智能系统的风险。
+自 2024 年以来，教科文组织举办了一系列研讨会，提高各界对其人工智能能力框架的认识。这些活动吸引了来自 100 多个国家的参与者，覆盖数千名教育工作者和政策制定者。教科文组织还直接支持 58 个国家，为其提供数字能力或人工智能能力方面的框架、课程以及质量可靠的培训项目。
 
-随后，线上及线下的学者、民间组织和国际组织代表加入了讨论，进一步探讨了开放科学、监管框架、数据获取、虚假信息以及可信赖的数字机构等关键问题。
+这项教育领域的工作与教科文组织在人工智能伦理治理方面更广泛的工作相辅相成，其中包括其 194 个会员国于 2021 年通过的首份关于人工智能伦理的国际规范性框架。
 
-必须将人工智能作为一种全球公共产品来对待，我们要采取具体行动解决数字鸿沟问题，从而推进数字包容进程。
+2026 年数字学习周在巴黎联合国教科文组织总部举行，汇聚全球关于人工智能与教育的 “ 真相、冲突与前沿 ” 的不同视角，议题包括人工智能安全与主权、人类学习、教师主体性、高等教育以及协商治理。
 
-会议以浙江大学传媒与国际文化学院常务副院长方兴东教授的闭幕致辞结束，他回顾了过去几十年数字格局的演变，强调了当今数字领域面临的持续挑战，并表示希望与教科文组织继续合作，推进数字包容性。
+联合国教科文组织还发布了一份工作文件 —— 《在人工智能时代维护教育这一共同利益：协商治理的必要性》，以及由专家撰写的 6 份背景文件，主题涵盖人工智能安全、年龄适宜性、采购和主权等。这些文件将在数字学习周期间及其后公开，供公众评论和参与咨询。所收到的意见将汇总形成一系列政策简报，并计划于 2027 年 3 月举行的下一届数字学习周期间发布。
 
-全民信息计划一直积极主动地开展了一系列关于人工智能伦理和数字包容性的政策讨论。本届特别会议延续了 “ 人工智能在科学研究中的应用 ” 网络研讨会的讨论。该研讨会由全民信息计划信息促进发展工作组和 查尔斯沃思 于 2025 年 5 月 20 日共同举办，由全民计划信息促进发展工作组主席赵伟女士主持。 该会召集了包括政策制定者、机构领导者和行业专家在内的约 90 名全球利益相关方，讨论人工智能在学术生态系统中的创新应用、伦理框架的发展和治理战略。研讨会呼吁在学术领域建立人工智能道德应用的国际合作机制，以促进以人为本、透明和可持续的人工智能应用。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251018070625im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-10/ifap_issue_brief.jpg?w=800&quality=75" alt="促进信息无障碍：全民信息计划专题简报在2025普遍获取信息国际日会议上发布"></div><p align="center"><em>促进信息无障碍：全民信息计划专题简报在2025普遍获取信息国际日会议上发布</em></p>
+---
+### 关于终止教育中的暴力及通过教育终止暴力，您需要了解这些
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251018070625im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/ifap_ethical_ai.png.jpg?w=800&quality=75" alt="全民信息计划研讨会探索人工智能伦理和包容性数据治理"></div><p align="center"><em>全民信息计划研讨会探索人工智能伦理和包容性数据治理</em></p>
+*2026-08-15 16:45*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251018070625im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/ifap_wsis_news.jpg?w=800&quality=75" alt="推进信息作为公共产品：全民信息计划助力WSIS+20回顾和2025互联网治理论坛"></div><p align="center"><em>推进信息作为公共产品：全民信息计划助力WSIS+20回顾和2025互联网治理论坛</em></p>
+教育中的暴力表现形式多种多样：身体暴力、心理暴力或性暴力。它可能包括基于性别的暴力、欺凌和网络欺凌，并且可能超出个体行为范畴，延伸至系统性和制度性暴力。
 
-<div align="center"><img src="http://web.archive.org/web/20251018070625im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/TeachersCannotBeCoded%20%E2%80%93%C2%A0WEB%20%281920%20x%20800%20px%29.jpg?itok=JOMGksyk&width=289&height=192" alt="教师非代码可及"></div><p align="center"><em>教师非代码可及</em></p>
+当教育体系内的歧视性政策或偏见性做法使特定群体处于不利地位时，就发生了制度性暴力。例如，在政策层面限制获得优质教育机会或基于性别、残疾或社会背景对学习者进行不成比例惩罚，这都助长了教育中的暴力。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251018070625im_/http://www.unesco.org/sites/default/files/styles/small_fixed/article/2024-04/WomenigDitalLiteracy_1.jpg?w=800&quality=75" alt="全民信息计划支持数字包容：通过提升信息素养促进数字时代性别平等"></div><p align="center"><em>全民信息计划支持数字包容：通过提升信息素养促进数字时代性别平等</em></p>
+理解教育中的暴力还需要承认有害社会规范的影响——这些规范可能使某些形式的暴力常态化；以及外部因素的影响，如蔓延至校园的社区或社会暴力。例如，帮派暴力或武装冲突可能破坏学习环境的安全，并加剧恐惧和不安全的恶性循环。这种复杂的相互作用凸显了制定全面策略的必要性，不仅要在学校层面解决暴力问题，还要在更广泛的教育框架内加以应对。
+
+教育中的暴力不仅扰乱学习，还会产生远远超出课堂范围的连锁反应。
+
+所有形式的教育中的暴力都会阻碍学习： 遭受任何形式暴力的儿童往往难以集中注意力和发展认知。这导致学业成绩下降、缺勤，乃至彻底辍学。研究表明，暴露于暴力的学生在识字和数学等关键领域的成绩往往较差，对其学业和职业成功的能力产生长期影响。
+
+遭受暴力会导致严重的心理和精神困扰： 面临暴力的儿童经常出现焦虑、抑郁和自卑，这些问题可能持续到成年。心理健康压力会严重阻碍他们建立健康关系和充分参与社会的能力。特别是遭受性暴力的人，可能患有创伤后应激障碍和其他严重的心理疾病，限制他们在日后生活中的潜力和机会。
+
+在许多情况下， 与学校相关的性暴力可能导致早孕和意外怀孕，迫使女孩辍学。 这会产生终身后果：中断教育、减少经济机会，并加剧贫困和不平等的恶性循环。在缺乏全面性教育和支持机制的地区，此类暴力的影响更为严重。
+
+教师的福祉和教学效果也深受校园暴力的影响： 约80%的教师报告经历过某种形式的暴力——从言语辱骂到人身攻击。这导致心理压力、职业倦怠和工作满意度下降，进而影响他们所能提供的教育质量。当教师缺乏动力或感到不安全时，整个学习环境都会受到影响。
+
+教育中的暴力还带来经济成本： 学习损失和学业成绩下降转化为个人终生收入潜力的降低。在更大范围内，它可能阻碍国家经济增长，因为劳动力的教育程度会影响生产力水平。教育中的暴力是实现教育投资长期效益的障碍，而教育投资对社会的发展和繁荣至关重要。
+
+教育中暴力的催生因素多样而复杂，受社会、制度和人际关系等因素的影响。
+
+在 社会层面 ，校园暴力往往反映更广泛的社会问题，如贫困、武装冲突和帮派暴力。在许多地区，来自社区的外部暴力可能蔓延至校园，破坏学习环境，助长恐惧和不安全的文化。例如，在拉丁美洲和加勒比地区，高达45%的学生经历过欺凌，这些行为往往与有组织犯罪和社区暴力等更广泛的问题相关。
+
+在 制度层面 ，暴力因有害的性别规范、歧视性政策和校园氛围欠缺而得以延续。学校可能未能解决基于性别的暴力，由于举报机制不完善或对受害者的支持不足，使暴力得以持续。例如，具有不同性取向和性别认同（LGBTIQ+）的学习者不成比例地成为欺凌和骚扰的目标，这通常是因为学校缺乏保护这些弱势群体的政策。
+
+在 人际关系层面 ，暴力的驱动因素包括权力失衡、有害的社会和性别规范以及学校内部冲突解决机制不足。在家中或社区中遭受暴力的儿童更有可能在学校表现出攻击性行为，从而延续暴力循环。
+
+教育不仅有预防暴力的力量，还能通过营造安全、包容和支持性的环境来改变社会。这一点在2024年终止暴力侵害儿童部长级会议上得到认可，44个国家做出了培育安全学习环境的积极承诺。
+
+要真正发挥这一变革潜力，需要采取整体性方法，将暴力预防和应对纳入学校教育的各个方面——从政策和教师培训到课程设计和举报机制。在联合国教科文组织，我们认为营造 安全的学习环境 对于学生在学业、情感和社交方面茁壮成长至关重要。
+
+推动这一变革的关键框架是联合国教科文组织的《 关于教育促进和平、人权与可持续发展的建议书 》。它强调教育系统必须积极促进和平与人权，认识到安全、包容的校园环境不仅是一个目标，更是学习体验的基本组成部分。为实现这一目标，教育系统必须：
+
+教育系统内外的每个人都在终止暴力中扮演着角色，包括学生、教师、学校、政策制定者、社区，甚至商业部门，尤其是科技公司。
+
+学生 可以成为变革的有力倡导者。他们可以在同伴主导的项目中发挥积极作用，促进积极行为、旁观者干预和反欺凌工作。通过学生会、倡导团体和反暴力运动，学生可以推动建设更安全、更具包容性和性别平等的校园。他们还可以参与政策制定过程，就如何创造让每个人都感到安全和受尊重的环境分享自己的观点。
+
+教师和其他教育工作者 在识别暴力早期迹象和采取预防措施方面至关重要。通过积极纪律和暴力预防方面的培训，教师可以开展早期干预，以保护学生并创造支持性学习环境。除了预防，教师还能在课堂中促进性别平等和包容，帮助挑战助长暴力的有害规范。
+
+学校和政策制定者 需要实施明确的反暴力政策和举报机制，这些机制应便于所有学习者使用并得到他们的信任。学校应培养这样的校园文化：举报暴力是安全的、并且会采取行动予以解决。他们还必须为学习者提供安全的空间来表达关切，并积极参与影响他们的决策。政策制定者必须确保国家法律和政策——如禁止体罚——得以制定并持续执行，为无暴力的校园奠定坚实基础。
+
+社区，包括家长和照护者 ，是在家庭中强化积极价值观并支持学校创建非暴力学习环境的重要伙伴。社区应倡导有效的暴力预防项目，并让学校对保障学习者安全负责。
+
+私营部门公司 在预防和应对网络暴力方面发挥着重要作用。随着数字平台在学习中的使用日益增多，科技公司必须承担起创建更安全在线空间的责任。这包括开发预防和应对网络欺凌的工具、促进数字素养，以及创建学习者可以在不受骚扰或暴力恐惧的情况下学习和互动的平台。公司还应与教育工作者合作，在数字学习环境中落实保障措施，确保学习者能够参与安全、支持和包容的在线空间。
+
+通过学习者和教师、政策制定者、社区、科技公司和私营部门携手合作，每个人都可以帮助打造让所有人感到安全、受尊重，并有能力学习和茁壮成长的校园和数字学习空间。
+
+標籤：暴力
+
+
+---
+### 5年：教科文组织呼吁全面恢复阿富汗女童和妇女受教育权
+
+*2026-08-11 15:47*
+
+阿富汗是世界上唯一正式禁止女童和妇女接受小学以上阶段教育的国家。截至 2026 年，估计仍有 240 万女童无法接受中学教育。这些限制正在逆转过去 20 年来在扩大教育机会方面所取得的进展： 2001 年，女童入学机会还极为有限；到 2021 年，已有近 100 万女童在接受中学教育。
+
+持续将女童和妇女排除在教育之外，这严重侵犯了其受教育权这一基本人权，并可能导致阿富汗在未来数十年丧失发展潜力、贫困加剧，造成不可逆转的损害。当前，近一半阿富汗民众生活在贫困线以下。剥夺女童和妇女的教育机会并限制其就业，进一步削弱了她们维持家庭生计和参与国家经济发展的能力。
+
+这种排斥还对女童和妇女的福祉及身心健康造成不利影响，并增加早婚风险。事实当局禁止女教师为男童授课的决定进一步加剧师资短缺，损害所有学生的教育质量。
+
+联合国教科文组织始终坚定支持阿富汗女童和妇女，通过以社区为基础的教育、扫盲、技能发展计划及心理社会支持，为其提供替代学习途径。相关举措虽不能替代正规学校教育，但在限制仍未解除的情况下，提供了重要的持续学习机会。教科文组织及全球教育伙伴关系、欧盟、加拿大等合作伙伴，不仅致力于提供教育机会，也致力于提供安全学习空间，使学习者能够建立自信、提升韧性并为未来做好准备。目前，已有近 7 万名学习者受益于教科文组织计划，其中 73% 为女性。
+
+计划已产生切实成效。近期一项研究显示了令人鼓舞的结果，证实此类扫盲和技能发展项目有助于提高家庭收入并改善生计。除经济效益外，学习者的经历表明，教育不仅意味着获取知识，也是尊严和韧性的源泉，使妇女及其家庭能够更好地应对不确定性，并保持对未来的希望。
+
+阿富汗女童和妇女有权学习、工作、自由出行，并决定自己的未来。在其人权得到恢复之前，国际社会必须持续予以关注。性别平等是教科文组织的战略优先事项。教科文组织再次谴责针对女童和妇女的歧视，呼吁立即、无条件恢复其受教育权。我们将继续与社区和可信赖的合作伙伴一道，为所有人守护一切可能通往学习、尊严、机会的途径。
+
+电话：+33 1 45 68 15 24
+
+
+---
+### 印度尼西亚布朗阿韦村教师阿齐扎的一天
+
+*2026-08-06 11:32*
+
+文字： 卡特琳娜·马尔可洛娃 （ Katerina Markelova ） ，联合国教科文组织
+
+在印度尼西亚苏门答腊岛西部的亚齐省塞农村，天刚蒙蒙亮。 43 岁的 阿齐扎（ Azizah ）早已在自家小屋静谧的晨曦中，开始了一天里的第一班“工作”。 8 点钟，她将站在布朗阿韦村小学的讲台上，为 19 名学生授课。而在骑摩托车前往这个七公里外的村庄之前，她已经去过公共浴室，做完了家务，还打点好女儿们上学的事宜。
+
+中午放学后，阿齐扎回到塞农村，随即投入第二班“工作”。作为独自抚养两个孩子的单亲母亲，她的时间被一分为二：一半留给课堂，一半用于贴补家用的额外劳作。她每月薪水约 50 万印尼盾（约合 30 美元），仅够维持基本开销。
+
+于是，合上练习册之后，她便去打理自家附近那一小块地里种的辣椒。夜幕降临，万籁俱寂，她又重新变回教师，批改学生的作业。频繁的停电有时会让这项工作一直拖到凌晨，她只得伴着摇曳的烛光继续批改。新的一天又在等待着她：黑板、菜地、洗衣房、灶台，还有那一摞待批改的作业。
+
+透过印度尼西亚摄影师里斯卡·穆纳瓦拉（ Riska Munawarah ）专为联合国教科文组织《信使》杂志拍摄的这组纪实摄影作品，我们得以窥见像阿齐扎这样的教育工作者在日常生活中所展现出的坚韧 —— 他们毕生致力于教书育人、倾听他人，并助人成长。每年 10 月 5 日的“世界教师日”，正是为了致敬这些不可或缺的引路人而设立的。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201.png.webp%3Fitok%3DQqTxKwQb%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织：一个大家庭"></div><p align="center"><em>联合国教科文组织：一个大家庭</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201%25284%2529.png.webp%3Fitok%3D_521sSND%26width%3D289%26height%3D192&q=75" alt="保护脑力，不容他人觊觎"></div><p align="center"><em>保护脑力，不容他人觊觎</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F3_5.png.webp%3Fitok%3DpLWtQCOH%26width%3D289%26height%3D192&q=75" alt="的里雅斯特：理论物理正开拓新领域"></div><p align="center"><em>的里雅斯特：理论物理正开拓新领域</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F9_1.png.webp%3Fitok%3D5q_P8DG0%26width%3D289%26height%3D192&q=75" alt="打破沉默的记者：迈·阿尔-阿尼"></div><p align="center"><em>打破沉默的记者：迈·阿尔-阿尼</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_01.jpg.webp%3Fitok%3DAkqivZ9Q%26width%3D289%26height%3D192&q=75" alt="图书馆的延伸"></div><p align="center"><em>图书馆的延伸</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp%3Fitok%3DSjt33foP%26width%3D289%26height%3D192&q=75" alt="以孩童之视角审视流亡现象"></div><p align="center"><em>以孩童之视角审视流亡现象</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_ZOOM_WEB_01_0.jpg.webp%3Fitok%3DCdnvJwRp%26width%3D289%26height%3D192&q=75" alt="走进艺术家韩枫的内心世界，看四季流转"></div><p align="center"><em>走进艺术家韩枫的内心世界，看四季流转</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_GA_ALULA_WEB.jpg.webp%3Fitok%3DtbUmeS7w%26width%3D289%26height%3D192&q=75" alt="埃尔奥拉，沙特的沙漠明珠"></div><p align="center"><em>埃尔奥拉，沙特的沙漠明珠</em></p>
+
+
+---
+### 科学十年在行动：教科文组织如何弥合全球科学差距
+
+*2026-08-05 17:48*
+
+7月15-17日，来自世界各地的千余名科学家、决策者、创新人才齐聚教科文组织巴黎总部，出席首届 科学促进可持续发展国际十年（2024—2033年） 全球大会 。经过3天的深入对话与伙伴关系建设，大会发布标志性报告 《处于转折点的科学》 ，对科学十年迄今成果进行首次全球评估。
+
+报告指出，强劲发展势头与不平衡共存。报告梳理了79个国家的397项科学倡议，这些倡议支持全部17项可持续发展目标，动员共5千万美元资源。然而，占全球人口的17.5%的非洲，倡议数量却不足总数的10%。报告呼吁会员国和合作伙伴携手弥合这一差距。
+
+这正是教科文组织着手推进的工作。得益于 “远程访问实验室设备”（UNESRALE） 倡议，资源不足地区的科学家不必离开自己的国家，也不必中断职业发展，便可使用世界一流的先进仪器。该倡议连接研究人员与境外领先机构的尖端设备、计算资源、数字平台，并为他们提供实操培训。
+
+对于苏丹核科学研究员阿卜敦（Nessreen Abdoun）博士而言，这一倡议带来了关键转机。苏丹境内冲突导致其研究工作受阻，而 远程使用 法国洛林大学的单晶X射线衍射仪，为她继续开展晶体结构分析研究提供了重要帮助。正如她所说，这项倡议帮助非洲青年研究人员无须踏上远行的航班，便能获得发展所需的技术、培训、国际合作。
+
+设备只是问题的其中一环，人才同样不可或缺。通过 “全球科学参与网络”（GENS） ，教科文组织将各地科学社群连接成全球学习共同体，并培训教师将实践型科学、技术、工程、数学（STEM）技术带入课堂。在 纳米比亚 ，来自9个国家、210个科学俱乐部的教育工作者参加了专题研修。一些此前从未接触过机器人技术或3D打印的教师，在培训结束后已能够将这些技术带进课堂教学。在 北京 ，来自亚太地区13个国家的57名教育工作者（多数为女性）共同探索从创客教育到人工智能等创新型STEM教学方法，并围绕共同面临的挑战设计解决方案。
+
+资金、基础设施和专业知识不足，大概是在我们地区推广STEM教育所面临的最大困难。但我相信，这一网络将赋予我们许多解决这些挑战的机会。
+
+对于准备迈出下一步的青年创新者，教科文组织 “科学和工程创业训练营” （Science-Engineering Entrepreneurship Bootcamps）为其提供启动平台。安哥拉一支名为 HEXTECH 的非洲青年工程师团队便通过培训设计出一款智能适配器，用于应对非洲大陆能源获取这一重大挑战。
+
+训练营让我看到了我所说的“非洲英雄”——他们来自非洲，已经投身实践并成为企业家。这让我明白，只要有非洲人能够做到，我也一定能够做到。
+
+教科文组织也在量子科学等前沿领域开辟类似机遇。在这些领域，全球南方女性占比尤为不足。来自非洲15个国家的40名女性科学家参加了由 9场课程 组成的量子计算基础培训。她们提出的见解如今正在为教科文组织“ 全球量子倡议 ”的制定提供参考。
+
+纵然世界停摆，科学也不能止步。教科文组织还在危机后支持开展快速评估，查明科学家面临的安全威胁，以及实验室、数据和设备遭受的损害。这些评估有助于会员国确定恢复工作的优先事项并协调援助，使科研活动以及科研工作者能够尽快重振旗鼓。
+
+除教科文组织自身实施的项目外，科学十年的另一项核心机制，是对世界各地的科学倡议给予正式认可。科学十年每年2次公开征集倡议，邀请会员国、机构、科学家、各类组织提交其计划、项目和活动。每项提案均须经过 严格审查 ：首先由秘书处审核，再根据其规模提交咨询委员会和执行委员会审议。通过审议后，倡议可获得正式认可，并以科学十年的名义开展活动。目前，已有70个国家的283项倡议获得认可，支持着全部17项可持续发展目标。科学十年开发了 在线平台 ，对这一日益壮大的社区进行可视化呈现，提高其关注度，并促进倡议之间及倡议与公众之间的交流合作。
+
+正如首届全球大会所展现的那样，科学十年正在将共同愿景转化为集体行动，建立伙伴关系、促进对话，并推动各方作出切实承诺。从巴黎传递出的信息十分明确：推动科学进步，并确保科学成果惠及所有人，是迈向更可持续未来的必由之路。
+
+我们面临的挑战，是确保科学包容、开放、值得信赖，并转化为造福全人类和地球的切实行动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
+
+標籤：科学、技术、工程、数学、年国际量子科技年 2025
+
+
+---
+### 北京被指定为2029年教科文组织-国际建协世界建筑之都
+
+*2026-08-03 11:36*
+
+展望2029年的北京，我们相信，其卓尔不群的建筑遗产、蓬勃推进的城市转型、面向未来的发展愿景，必将激发新一轮国际对话，深入探讨建筑在提升人民生活品质、以及为子孙后代守护人类共同遗产方面所发挥的重要力量。
+
+“ 联合国教科文组织 — 国际建筑师协会世界建筑之都 ” 计划由教科文组织和国际建协共同发起，以强调建筑、城市规划、文化、遗产在塑造城市特性和可持续城市发展方面的关键作用。每 3 年，教科文组织指定世界建筑师大会的主办城市为世界建筑之都。
+
+北京拥有极其丰富的建筑遗产，与面向未来的城市可持续发展愿景，并凭借将二者有机结合的杰出能力而获此称号。其历史悠久的城市肌理、成效显著的焕新项目和充满活力的建筑文化表明，遗产、创新、社区生活能够相互促进，共筑韧性宜居城市。
+
+2029 年北京世界建筑师大会以 “ 回归均衡 ” 为主题，推动建筑发挥连接文化、人与自然的桥梁作用。通过展览、会议、教育计划、公众活动，北京将促进国际社会探讨建成环境如何塑造更加包容、可持续、以人为本的城市未来风貌。
+
+此次宣布重申教科文组织和国际建协将建筑、文化、城市可持续发展置于国际合作核心的共同承诺。此前不久， 2026 年世界建筑师大会在本届世界建筑之都巴塞罗那闭幕。
+
+大会汇聚了来自世界各地的建筑师、规划师、研究员、学生、政府官员、国际组织代表，共同探讨建筑如何回应当今最紧迫的全球性挑战，包括气候变化、城市化、遗产保护和社会包容等。
+
+在里约热内卢（ 2020 年）、哥本哈根（ 2023 年）、巴塞罗那（ 2026 年）所取得成果的基础上，北京将继续加强政府、建筑师、高等院校、文化机构和地方社区之间的合作，诠释建筑如何将国际承诺转化为人们生活、学习、工作、发展的空间。
+
+“联合国教科文组织 — 国际建筑师协会世界建筑之都”项目由 2 个组织共同设立，表彰通过建筑、文化、城市规划发挥变革性作用、推动可持续发展的城市。
+
+每 3 年，指定城市在举办世界建筑师大会的同时，开展为期一年的文化、教育和专业活动，推动公众参与建筑事务，促进国际合作，支持建设更包容、更具韧性、更可持续的城市。
+
+
+---
+### 技能引领我们：技术培训如何点亮青年人生
+
+*2026-07-28 13:15*
+
+格邦多（Mohamed Preecious Gbondo）是塞拉利昂的一名农产品加工企业家。在教科文组织的支持下，他参加了职业技术教育与培训（TVET）并辅以创业课程。该项目旨在让毕业生不仅为就业做好准备，更能开创属于自己的事业。完成培训后，他实现了创业。
+
+“正因为接受了职业技术培训，我现在才能负担得起房租，甚至还能养活我的家人——不仅是身边陪伴我的家人，还有仍留在村里的亲人。”
+
+在塞拉利昂，木薯这种富含淀粉的块茎作物已成为重要的就业来源。它经过研磨和加工，可以制成面粉或其他食品。从种植、研磨、捣碎到销售，每一个环节都能让年轻人（尤其女性）实现经济自立，创造自我就业机会，并赋能整个社区。
+
+法特玛塔（Fatmata）的经历便是如此。她上过大学，但最终通过技术培训找到了工作。如今，她在市场上售卖木薯制品。“我凭借农业技能有了收入。而且我现在也是雇主了。”她说。
+
+在科特迪瓦，职业技术教育与培训项目帮助众多女性掌握了从美甲到美发等技能，并创办自己的美容事业。一位如今经营着自己美容院的女士言简意赅地表示：“我坚持下来，是因为我相信自己和自己的愿景，这帮助了我。但最重要的是，培训成就了我，对此我深怀感激。”
+
+在科特迪瓦、加纳、尼日利亚、塞拉利昂，像格邦多和法特玛这样的年轻人正受益于 教科文组织的“更好的教育促进非洲崛起”（BEAR） 项目。该项目由韩国资助，自2011年起持续运行，旨在加强非洲选定国家的国家职业技术教育与培训体系。在整个过程中，教科文组织负责协调公私部门合作，推动项目落地，支持年轻人获得体面就业机会。
+
+此次的独特之处在于方法革新。除提供行业实践机会外，项目还根据劳动力市场需求调整学习流程，着力使职业培训在各国更具针对性。教师和学校领导是高质量职业培训的核心，他们在这场变革中扮演着关键角色，帮助成千上万的学习者通向更美好的未来。
+
+“技能引领我们”不仅是一句口号，而是一条从培训到就业、从就业到收入的完整链条。随着科特迪瓦、加纳、尼日利亚、塞拉利昂境内越来越多的教育机构加入这一行列，更多年轻人将掌握实用技能，不仅为自己创造事业，也能惠及家人和社区。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
+
+
+---
+### 联合国教科文组织与特殊奥林匹克组织深化合作，共同推进残障包容与青年领导力发展
+
+*2026-07-28 10:31*
+
+2026 年 7 月 28 日，联合国教科文组织与特殊奥林匹克组织（以下简称 “ 特奥东亚区 ” ）在北京正式签署谅解备忘录，进一步深化双方伙伴关系。备忘录由联合国教科文组织东亚地区办事处主任兼代表夏泽翰教授与国际特奥会东亚区区域总裁兼总经理冯美孙女士分别代表双方签署。
+
+该谅解备忘录彰显了双方在保障残障青年权利与尊严、提升其领导力并促进其有意义参与方面的共同承诺，尤其关注智力与发展障碍青年。此次合作将充分发挥联合国教科文组织在教育、科学、文化、传播与信息领域的专业优势，并结合特奥东亚区在通过融合体育、青年融合领导力培养和社区参与推动社会包容方面的丰富经验，携手建设更加包容的社会。
+
+双方将重点发挥体育在青年赋能方面的作用，提升残障青年的领导力和自主行动能力，促进其充分参与城市和社区生活，包括平等参与公共、社会和文化活动。双方还将探索在城市和社区层面开展相关倡议，以务实举措推进无障碍环境建设和包容性设计。
+
+数字包容、媒体参与和青年发声也将成为此次伙伴关系的重要合作领域。双方计划共同提升残障青年的无障碍数字技能、安全上网能力以及媒体与信息素养。有智力与发展障碍的特奥运动员可作为测试人员和意见反馈者，参与包容性数字工具的开发与试点，包括基于人工智能的应用。双方将支持由青年主导的数字故事讲述活动，展现残障青年的真实经历与领导力，传播有关残障包容的积极叙事。
+
+双方还将共同开展倡导和公众意识提升活动，交流知识和良好实践，并参与重要国际纪念活动。联合国教科文组织东亚地区办事处担任联合国中国残障主题组主席，双方将依托这一机制，进一步促进联合国系统内以及与其他相关利益攸关方之间的对话与知识交流。
 
 標籤：信息与传播
 
 
 ---
-### 全民信息计划支持数字包容：通过提升信息素养促进数字时代性别平等
+### 预告｜亚太地区“世界遗产管理：从理论到实践”能力建设活动
 
-*2025-08-25 11:57*
+*2026-07-27 10:37*
 
-与其 战略计划（ 2023-2029 ） 的路线相符，联合国教科文组织全民信息计划（ IFAP ）正通过支持本土项目迎接挑战，努力缩小数字素养差距。自 2021 年以来，通过征集提案和中国的财政支持，全民信息计划在格鲁吉亚、印度和伊朗支持实施了三个数字素养项目，推进了全民信息计划的多项战略目标，即加强公众获取信息、促进创建信息素养社会、为数字包容奠定基础以及提高服务不足地区女性群体的数字获取，共惠及 2000 多人。
+时间：2026年12月6日至15日（共10天）
 
-针对各地区间的不同需求，全民信息计划与当地机构和大学合作，制定了适应地区需求的项目战略和目标。
+联合国教科文组织亚太地区世界遗产培训与研究中心上海分中心（WHITR-AP Shanghai）
 
-在印度，全民信息计划着眼于农村地区需求，与印度查谟中央大学等合作机构组织了以经济赋权和数字素养为重点的定制研讨会，旨在解决农村社区女性的数字鸿沟和创业机会短缺问题。
+全球各类世界遗产地正面临多重挑战，包括城市化进程加快、开发建设压力增大、自然灾害频发，以及管理体系存在结构性短板。据世界遗产中心分析，当前全球 86% 的世界遗产地正受到不同程度的管理问题困扰。在这一背景下，为回应全球遗产保护的新形势，并落实《亚太地区第三轮定期报告行动计划框架（2023-2030）》与《世界遗产能力建设战略（2025-2035）》提出的各项战略要求，联合国教科文组织亚太地区世界遗产培训与研究中心上海分中心联合澳门特别行政区文化事务局，共同举办主题为“世界遗产管理：从理论到实践”的能力建设活动。
 
-格鲁吉亚项目着眼于改变社会规范和性别偏见，以扫清培养女性信息素养的社会障碍。在伊朗，教育的性别差距亟待解决，为了满足这一需要，阿拉梅 · 塔巴塔拜大学组织了专门的讲习班和调研，以提高女性的信息素养及数字技能，并促进将性别包容纳入国家战略。
+本次活动紧跟遗产领域的最新发展态势，致力于为学员系统传授世界遗产管理所需的理论知识与实操技能，帮助其全面掌握世界遗产管理体系的整体框架。课程设计兼顾宏观与微观两大层面：宏观上，系统介绍世界遗产工作流程、规范要求、治理体系及相关政策；微观上，聚焦遗产地在现实中面临的具体挑战，尤其是保护与可持续发展之间的复杂关系。本次活动采用线下集中、深度研修的形式，融合理论授课、互动学习、同行交流与实操演练多元教学模式，具体包括理论宣讲、实操训练、小组研讨、总结复盘、专题引导座谈等环节，助力学员深度研判复杂的遗产管理问题，灵活运用专业理论于实际工作场景。课程设置涵盖多个专题模块，系统讲授世界遗产保护与管理的核心知识体系，包含历史性城镇景观（HUL）、遗产影响评估等关键管理工具，同时引入《世界遗产资源手册系列》中最新工作方法，旨在全面提升亚太地区世界遗产保护的整体管理水平。
 
-为了弥合印度的城乡技术差距，全民信息计划资助的项目引进了基于移动电话的数字工具，并编写了《农村妇女创业发展计划手册》（ Swawlamban ）。这提高了农村地区 265 名妇女和女孩的数字技能，并帮助她们在数字世界中有效地表达自己。在格鲁吉亚，商业与技术大学为 60 多名女性开展了数字技术培训，包括格鲁吉亚公民和乌克兰难民。在伊朗，通过参加讲习班学习，更多女性能够更熟练地使用数字工具。
+1. 构建系统认知。 系统掌握世界遗产管理体系的核心概念与基本构成，深入理解其理论内涵与实践应用。重点厘清突出普遍价值（OUV）及其三大支撑维度——评定标准、真实性与完整性、保护与管理，并培养从宏观制度框架到微观操作细节逐层剖析遗产管理体系的综合能力。
 
-得益于合作伙伴及利益攸关方的有力支持，全民信息计划的项目蓬勃发展，并将持续惠及更多服务不足群体。作为教科文组织一项独特的政府间计划，全民信息计划正通过全球及地区性的全方位合作，推动性别包容在线上和线下得到充分实现。
+2. 掌握关键工具。 熟练掌握各类遗产管理方法与工具的实操运用能力，包括历史性城镇景观（HUL）、遗产影响评估（HIA）以及管理有效性评估，切实提高在遗产保护、日常管护与可持续发展中协调矛盾的专业技术能力。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251018162911im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-10/ifap_issue_brief.jpg?w=800&quality=75" alt="促进信息无障碍：全民信息计划专题简报在2025普遍获取信息国际日会议上发布"></div><p align="center"><em>促进信息无障碍：全民信息计划专题简报在2025普遍获取信息国际日会议上发布</em></p>
+3. 提升实践能力。 结合澳门遗产案例及学员自身负责的遗产项目，开展针对性实操演练，推动理论与方法的有效落地。课程系统讲解遗产管理方案编制全流程，涵盖档案梳理、现状诊断、应对策略制定等关键环节，并融入适应性管理理念与变革理论框架，提升学员应对复杂现实问题的综合实操水平。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251018162911im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/ifap_ethical_ai.png.jpg?w=800&quality=75" alt="全民信息计划研讨会探索人工智能伦理和包容性数据治理"></div><p align="center"><em>全民信息计划研讨会探索人工智能伦理和包容性数据治理</em></p>
+4. 推动区域发展。 促进亚太地区世界遗产领域的区域协同发展，加强从业人员之间的同行交流、知识互通与经验共享；支持参训学员提升所在遗产地的保护与管理水平，统筹协调遗产保护与可持续发展工作。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251018162911im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/ifap_wsis_news.jpg?w=800&quality=75" alt="推进信息作为公共产品：全民信息计划助力WSIS+20回顾和2025互联网治理论坛"></div><p align="center"><em>推进信息作为公共产品：全民信息计划助力WSIS+20回顾和2025互联网治理论坛</em></p>
+本期能力建设活动计划招收学员共25名。优先录取符合以下条件的报名人员：
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251018162911im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/ethical_AI_IFAP.jpg?w=800&quality=75" alt="联合国教科文组织全民信息计划增强合作： 提升人工智能伦理和促进数字包容"></div><p align="center"><em>联合国教科文组织全民信息计划增强合作： 提升人工智能伦理和促进数字包容</em></p>
+1. 具备 5 年及以上遗产领域相关工作经验；
 
+2. 所在世界遗产地需依据世界遗产委员会大会决议，推进管理体系或管理规划的整改完善工作，且本人为该项工作的在岗负责人或核心执行人员；
 
----
-### 联合国教科文组织新报告指出：随着东亚教育数字化进程加速，学校领导者角色日益凸显
+完成全部课程并达到相关学习要求的学员，将获得由联合国教科文组织亚太地区世界遗产培训与研究中心上海分中心和澳门特别行政区政府文化局联合颁发的结业证书。
 
-*2025-08-18 08:33*
+学费全免。 活动期间将为学员统一提供住宿及午餐，学员需自行承担国际差旅、晚餐、保险、签证及其他个人费用。
 
-联合国教科⽂组织全球教育监测报告（ GEM 报告）负责⼈马诺斯 · 安东尼尼斯（ Manos Antoninis ）表⽰： “ 数字教育技术的变革速度令⼈不暇接。我们需要在改革中注⼊ ‘ ⼈本关怀 ’ ，以确保始终以学⽣的需求为核心。学校及教育体系领导层在这⼀过程中发挥着至关重要的作⽤，但他们的重要性或许尚未被充分认识。支持这些领导层，是确保各国教育科技政策取得真正学生导向成果的关键。 ”
+完整填写 申请表 APPLICATION FORM ；
 
-本报告题为《引领教育技术发展》，由联合国教科⽂组织全球教育监测报告团队、北京师范⼤学、⽇本上智⼤学以及韩国教育发展研究院联合发布。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.whitr-ap.org%2Fkindeditor%2Fskins%2Fdefault%2Fdoc.gif&q=75"></div>
 
-北京师范大学课题组表⽰： “ 中国将教育数字化作为教育现代化的重要战略⽅向，与日本、韩国等东亚邻国发展目标⼀致。 2025 全球智慧教育⼤会，正是希望共同探讨数字时代所面临的挑战，并推进包容、公平、优质教育目标的实现。本届⼤会聚焦 ‘ ⼈机协同 ’ ，其中教育从业者和教师的数字领导力建设被视为核心议题之⼀。 ”
+专题报告：提交一份 不超过2000字的简要报告 ，介绍所在国家世界遗产管理体系现状，内容应包括该国世界遗产相关法律体系、治理框架，以及国家层面和遗产地层面的资源配置情况。
 
-近年来，疫情期间的远程教育以及人工智能的快速发展进⼀步加速了教育数字化进程。中国的 “ 数字中国 ” 战略、日本的 “ 超智能社会 5.0” 以及韩国的 “ 数字新政 ” 均强调社会各领域（尤其是教育）的数字化转型。中国提出到 2030 年在全国中⼩学全⾯引入人工智能教育；⽇本公立学校使用至少⼀种数字教科书的比例已从 2020 年的 8% 跃升⾄ 2024 年的 88% ；韩国也将于 2028 年前全⾯推广 AI 赋能教科书。
+请将全部申请材料以电子邮件形式提交，邮件主题请注明“2026 MWH”。
 
-《引领教育技术发展》报告指出，要有效推进此类教育改革，必须赋予学校及教育体系的领导层足够的自主权，并辅以清晰⼀致的政策指导和能力培训。教育领导岗位的选拔机制应与技术发展相适应；同时，应配备专⻔的技术⼈员，为学校和地方教育局提供支持，减轻其技术负担。
+中国上海四平路1239号同济大学文远楼3楼
 
-此外，报告强调，这些支持举措必须建⽴在领导者的真实经验和关切之上，确保改革步伐与方向切合实际、适度可控。例如，韩国 2024 年发布的《数字教育行为准则》，便是在广泛征求⼀线教师意见的基础上制定，旨在保障学校数字设备的安全与负责任使用。
+联合国教科文组织亚太地区世界遗产培训与研究中心上海分中心
 
-鼓励学校领导层之间及地⽅教育管理层之间的协作交流，对于共同应对改革挑战具有重要意义。在中国，青海省与上海、江苏、浙江等数字化较为先进的地区建⽴合作机制，推动知识共享与经验互通。
+电话：+86 21 65987687 转 8010
 
-报告还特别指出，教育数据的使⽤与整合能⼒亟需加强，用于支持监测与诊 断，并提升政策效率。当前，各国正尝试不同路径减少系统碎⽚化与资源浪费。中国已将 32 个省级平台整合为统⼀的国家智慧教育公共服务平台，并按照学段与课程进行系统分类；韩国则通过征求地方教育部门意⻅，正推进地方平台与国家平台的合并工作。
-
-数据的互操作性与系统兼容性也被列为改革重点。日本于 2023 年推出了教育数据标准 4.0 （ Education Data Standard 4.0 ），以实现地方与学校之间数据的无缝对接。不过，报告同时提醒，过度依赖数据进⾏监测，可能会使具备良好技术基础的区域更易获得资源与政策试点机会，从⽽加剧教育不平等。
-
-全球教育监测报告（ GEM Report ） ：成⽴于 2002 年，由联合国教科文组织主办并出版，具有独⽴编辑权。在 2015 年世界教育论坛上， 160 个国家政府共同赋予该报告团队监督各国可持续发展目标教育部分（ SDG 4 ）的落实情况，负责追踪全球教育进展，并监测相关国家及国际政策的实施情况，强化各方在实现教育承诺中的责任机 制。
-
-周世峯，联合国教科⽂组织电话： +33 766 62 38 52
-
-邮箱： s.zhou@unesco.org
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251019031136im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-10/cover%20vol%209%201.jpg?w=800&quality=75" alt="教科文组织发布《非洲通史》3卷新作"></div><p align="center"><em>教科文组织发布《非洲通史》3卷新作</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20251019031136im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-10/New%20DG%20picture%20EXB.jpeg?itok=0e7K4YxZ&width=289&height=192" alt="教科文组织执行局提名阿纳尼任总干事"></div><p align="center"><em>教科文组织执行局提名阿纳尼任总干事</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20251019031136im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/MONDIACULT%202025%20%281%29_0.png.jpg?itok=2F9MM7pB&width=289&height=192" alt="2025年世界文化政策与可持续发展会议：教科文组织呼吁强化文化政策和艺术家保障"></div><p align="center"><em>2025年世界文化政策与可持续发展会议：教科文组织呼吁强化文化政策和艺术家保障</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20251019031136im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/forum%20Group%20photo.jpg?itok=DAtAlbrn&width=289&height=192" alt="敦煌论坛推动知识交流：文化遗产与创意共塑可持续发展未来"></div><p align="center"><em>敦煌论坛推动知识交流：文化遗产与创意共塑可持续发展未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251019031136im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-09/image1_0.jpeg?w=800&quality=75" alt="中国-东南亚国家职业教育校长工作坊成功举办"></div><p align="center"><em>中国-东南亚国家职业教育校长工作坊成功举办</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251019031136im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/Picture1_15.jpg?w=800&quality=75" alt="蒙古国代表对中国龙岩世界地质公园开展实地考察"></div><p align="center"><em>蒙古国代表对中国龙岩世界地质公园开展实地考察</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20251019031136im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/%E5%90%88%E5%BD%B1.jpg?itok=_ramQoaQ&width=289&height=192" alt="联合国教科文组织东亚地区办事处在北京举办总结研讨会 圆满完成“助力碳中和：可持续发展创新行动”项目一期"></div><p align="center"><em>联合国教科文组织东亚地区办事处在北京举办总结研讨会 圆满完成“助力碳中和：可持续发展创新行动”项目一期</em></p>
+电子邮箱：training@whitr-ap.org
 
 
 ---
-### 大熊猫国家公园青少年进森林自然教育活动圆满结营
+### 让共有遗产走进课堂：东亚三年行动在南京圆满收官
 
-*2025-08-08 10:30*
+*2026-07-17 09:29*
 
-来自全国各地的 45 名 12—16 岁青少年齐聚熊大熊猫国家公园，在为期 5 天 4 晚的沉浸式体验中，走进森林、探访社区、参与科学调查，用实际行动践行绿色和可持续发展理念。
+2026 年 7 月 6 日至 9 日， “ 利用东亚共有遗产开展教学 ” 第三期工作坊在中国江苏省南京市成功举办。本次工作坊由联合国教科文组织东亚地区办事处与亚太地区非物质文化遗产国际培训中心（ CRIHAP ）联合主办，标志着 2024-2026 三年期项目圆满收官。来自东亚地区的 17 名教育工作者、私营部门及文化机构代表（包括中国港口博物馆、大阪科学博物馆、成吉思汗国家博物馆等）齐聚一堂，深化跨部门协作，推动非物质文化遗产以多元形式融入正规与非正规教育。
 
-在大熊猫国家公园青少年森林自然教育活动开幕式上，联合国教科文组织东亚地区办事处主任夏泽翰教授表示，本次活动是该项目首次在大熊猫国家公园举办，旨在通过沉浸式、跨学科的学习体验，激发青少年的环保意识、系统性思维和全球公民责任感。他向营员们寄语，希望青年一代用好奇心、探究力和行动力去理解自然、守护环境，并将可持续发展理念带回社区与校园，影响更多人。
+围绕 “ 利用遗产开展教学 ” 这一主题，为期四天的工作坊聚焦非遗教育的理论基础、文化机构与学校的伙伴关系建设、沟通与推介策略，以及人工智能技术在相关教育活动中的运用等核心议题。通过讲座、分组讨论、角色扮演和田野考察等多种形式，参会者深入探讨了将共有遗产元素融入课堂教学的良好做法与策略。 “ 伙伴关系问诊 ” 与 “ 跨部门合作模拟推介 ” 等创新环节，帮助参会者识别合作中的障碍与路径，探索可行的伙伴关系模式。
 
-在这片中国最重要的大熊猫栖息地，营员们完成了多元而深入的学习与实践：
+作为成功的合作案例之一，中国宁波一所课程研究机构与中国港口博物馆围绕非遗教育展开合作，通过共同挖掘地方遗产价值与开展教学实践，将竹、茶、瓷、丝绸、桥、船、米、盐、港口等本地遗产元素转化为面向青少年的通识教育课程。通过具身体验、批判性思辨、跨学科项目探究与真实社会化实践，让学生在学习过程中感受非遗的当代价值。
 
-社区调研 ：走进公园南入口附近社区，与村民、社区书记面对面交流，了解当地生态保护与经济发展的平衡，并提出切实可行的发展建议，精准呼应多个 SDG 目标。
+来自中国的参会教师、课程设计者林良徵表示： “ 这次研讨会让我认识到，非物质文化遗产不是历史的遗存，而是激发课程创新的活态力量，它能够走进课堂，唤醒学生的文化认同。 ”
 
-巡护与探访 ：沿着护林员的巡护路线，寻找并记录熊猫的粪便、足迹等生态痕迹，学习野生动物监测与栖息地保护的方法.
-
-夜探与观鸟 ：在夜间探索昆虫世界，清晨举起望远镜识别多种鸟类物种，感受森林昼夜更替下的生命律动。
-
-成果展示 ：在成果汇报中，各小组呈现了以社区发展、物种保护、生态旅游等为主题的提案，内容既有科学性，又具创新性与可行性。把来自熊猫森林的故事带向更广阔的舞台。
-
-联合国教科文组织东亚地区办事处高级顾问穆建新教授代表联合国教科文组织东亚地区办事处在结营仪式上总结发言。她强调这不是一段普通的旅程，而是一场用双脚丈量土地、用眼睛发现生态、用心灵思考未来的深度学习。她强调，可持续发展的未来，离不开青少年的声音和行动。世界不只属于科学家、政策制定者，也属于每一个拥有责任感、具备行动力的年轻人。他们今天在森林中播下的种子，将在未来的日子里生根发芽，成为推动地球可持续发展的力量。
-
-作为学生代表，来自北京师范大学附属实验中学的学生代表石以清同学在发言中指出，当前，联合国与中国正携手推进气候适应、绿色创新和南南合作，助力实现包容、绿色、公正的可持续发展。在这一伟大的历史进程中，中国青年有责任、有担当、有力量！并提议做 " 无痕山林 " 的践行者；当 " 低碳转型 " 的推动者；成为 " 共生经济 " 的创新者。我们的每一个行动，都决定着家园明天的模样。期待与各位再会山水之间，共建人类命运共同体、地球生命共同体！
-
-活动最后，所有营员获得了由联合国教科文组织东亚地区办事处颁发的结营证书，这不仅是一份纪念，更是他们与自然、与未来的一份 “ 责任契约 ” 。
-
-随着本次活动的圆满落幕，这群年轻的可持续行动者将把他们在森林里获得的知识、情感和行动力带回各自的学习和生活中，让更多人听到他们的声音、参与到守护地球的行动中。
-
-<div align="center"><img src="http://web.archive.org/web/20250822205453im_/https://www.unesco.org/sites/default/files/styles/thumb_pub_cover_large/public/unesdoc_medias/0000394981.png.jpg?itok=h53m9RYD&width=214&height=290" alt="Publication"></div><p align="center"><em>Publication</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250822205453im_/https:/www.unesco.org/gem-report/sites/default/files/2025-08/shutterstock_2607314053_0.jpg?w=800&quality=75" alt="全球教育监测报告东亚区域版《引领教育技术发展》正式发布"></div><p align="center"><em>全球教育监测报告东亚区域版《引领教育技术发展》正式发布</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20250822205453im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/%E5%BC%80%E8%90%A5%E4%BB%AA%E5%BC%8F%E9%9B%86%E4%BD%93%E5%90%88%E5%BD%B1.jpg?itok=Djd_3sY7&width=289&height=192" alt="联合国教科文组织助力青少年研学实践 延庆地质公园见证生态守护承诺"></div><p align="center"><em>联合国教科文组织助力青少年研学实践 延庆地质公园见证生态守护承诺</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250822205453im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/Picture3%20CN.jpg?w=800&quality=75" alt="联合国教科文组织新报告指出：随着东亚教育数字化进程加速，学校领导者角色日益凸显"></div><p align="center"><em>联合国教科文组织新报告指出：随着东亚教育数字化进程加速，学校领导者角色日益凸显</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250822205453im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-08/Picture1_0.jpg?w=800&quality=75" alt="联合国教科文组织与中国政法大学在WAIC 2025联合主办 “人工智能规则全球对话与协同发展”论坛"></div><p align="center"><em>联合国教科文组织与中国政法大学在WAIC 2025联合主办 “人工智能规则全球对话与协同发展”论坛</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250822205453im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-07/Opening%20Ceremony_0.png.jpg?w=800&quality=75" alt="青少年进森林自然教育研学活动在海南热带雨林国家公园成功举办"></div><p align="center"><em>青少年进森林自然教育研学活动在海南热带雨林国家公园成功举办</em></p>
+自 2024 年项目启动以来，该项目在中国、日本、蒙古国和韩国开展了系统性的能力建设活动，覆盖 20 余所学校，超过 300 名学生参与了基于遗产的实践性学习。反馈表明，通过非遗体验式学习，学生展现出更强的文化意识，教学质量亦有所提升。作为该项目的重要成果之一，《 非遗进课堂：教师指南 》为教师提供了将非遗融入日常教学的实用指导和参考资料。
 
 
 ---
-### 走进艺术家韩枫的内心世界，看四季流转
+### 第三届联合国教科文组织—俄罗斯门捷列夫国际基础科学奖颁奖典礼
 
-*2025-07-28 17:06*
+*2026-07-09 18:01*
 
-图片： 韩枫 文字： 陈晓蓉 ，联合国教科文组织
+科学在联合国教科文组织备受瞩目。两位杰出科学家将因对基础科学发展的贡献而受到表彰。潘建伟教授（中国）和谢尔盖 · 谢伊科（ Sergei S. Sheiko ）教授（美国和俄罗斯）是第三届联合国教科文组织 — 俄罗斯门捷列夫国际基础科学奖的获奖者。
 
-“给予关注，是最稀有、最纯粹的慷慨。”用法国哲学家西蒙娜·韦伊（Simone Weil）的这句话来形容艺术家韩枫的静物摄影系列作品《礼物》（ The Gift ），或许再贴切不过了。疫情期间，韩枫在纽约的家中避开一切纷扰，创作出了这些贴近观众的摄影作品。她将水果、蔬菜、石头、陶瓷，以及她从世界各地搜集来的宝贝物件放在一起，摆在一张古色古香的中式木桌上。
+“ 我要向两位获奖者潘教授和谢伊科教授表示最热烈的祝贺。基础科学是我们一切知识的基石，它是一种共同语言，能够促进跨学科、跨国家的国际科研合作与对话。在分裂或动荡的时期，基础科学带来团结感，并为人们创造更多新发现的机会， ” 联合国教科文组织总干事哈立德 · 阿纳尼（ Khaled El-Enany ）表示。
 
-在韩枫的镜头下，日常物件不再平淡无奇。摇摇晃晃的南瓜、有了缺口的瓷碗、看似静止但实际却在游动的带鱼、正在凋谢的花朵——所有这些物件不仅是作品的主题，更是一种姿态，是悬停在记忆与游戏之间的某个瞬间。在这些作品里，由美食、器皿和灯光构成的语言汇聚成了一本极富个性又具有普遍性的视觉日记。
+潘建伟教授 是中国科学技术大学的量子光学、量子通信和量子计算领域的世界顶尖专家。他因在大型安全量子通信和可扩展量子计算方面做出的开创性贡献而受认可。他的团队研制了 “ 墨子号 ” 卫星，实现了数千公里范围内的量子密钥分发和量子隐形传态，并验证了量子计算优势，将全球量子网络的愿景从理论变为现实。
 
-这里不需要壮阔的景观。韩枫将家庭作为创作舞台，对光线的运用既朴拙又严谨。照片上的影像似乎是能够呼吸的，它们低声私语，讲述着四季流转和厨房里的故事，通过纹理和不完美展现出愉悦。在静谧的光影游戏中，静与动、艺术与仪式、外部世界与内部世界的界限变得模糊起来。
+谢伊科教授 是美国北卡罗来纳大学教堂山分校化学系 George A. Bush Jr. 杰出化学教授。因其在聚合物基础物理学和材料科学领域的杰出贡献而获此殊荣。他提出一个统一理论框架，阐明了分子结构如何决定材料的宏观性能，从而揭示了在分层结构的大分子中如何整合看似矛盾的性质（如柔软性和刚性），彻底革新了软材料的理性设计。
 
-《礼物》系列摄影作品在波士顿、上海等多个城市展出，它在提醒我们，美或许不限于宏大的姿态，在看似微不足道、不事声张的外表下，同样有着美的存在。
+颁奖典礼将于 2026 年 7 月 17 日 在巴黎联合国教科文组织总部一号厅举行。
 
-韩枫在南京和杭州长大，故乡深厚的文化底蕴成为她取之不尽的灵感来源。1985年，韩枫移居纽约。她以精致的纹理和精湛的工艺，在时尚、设计和摄影界确立了自己独树一帜的艺术风格。韩枫的作品多次在国际上展出，包括在伦敦维多利亚与阿尔伯特博物馆以及纽约新画廊。
+“ 联合国教科文组织 — 俄罗斯门捷列夫国际基础科学奖 ” 于 2019 年根据 联合国教科文组织执行局的一项决定设立 ，旨在延续 “ 化学元素周期表国际年 ” 的成果，致力于促进科学进步、科学普及和国际合作。该奖项旨在纪念 “ 元素周期表之父 ” 德米特里 · 伊万诺维奇 · 门捷列夫的卓越贡献，他的研究成果为现代化学、物理学及其他学科奠定了基础。该奖项每年授予两人，以表彰其具有变革性社会经济影响的突破性发现或杰出创新。获奖者由七位杰出科学家组成的国际评审团提名。
 
-<div align="center"><img src="http://web.archive.org/web/20250801122442im_/https://courier.unesco.org/sites/default/files/styles/thumb_pub_cover_large/public/unesdoc_medias/0000394612.png.jpg?itok=LG84pcTm&width=205&height=290" alt="Publication"></div><p align="center"><em>Publication</em></p>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250801122442im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-07/Opening%20Ceremony_0.png.jpg?w=800&quality=75" alt="青少年进森林自然教育研学活动在海南热带雨林国家公园成功举办"></div><p align="center"><em>青少年进森林自然教育研学活动在海南热带雨林国家公园成功举办</em></p>
+---
+### 中国-东南亚职业技术教育管理者能力建设研讨会顺利举办
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250801122442im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-07/Picture1_3.jpg?w=800&quality=75" alt="青年气候先锋走进校园传播气候变化知识助力可持续发展"></div><p align="center"><em>青年气候先锋走进校园传播气候变化知识助力可持续发展</em></p>
+*2026-07-03 12:30*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250801122442im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-07/%40MCOP-GBA%202025.png.jpg?w=800&quality=75" alt="2025模拟联合国气候变化大会·湾区大会在深圳顺利举行"></div><p align="center"><em>2025模拟联合国气候变化大会·湾区大会在深圳顺利举行</em></p>
+6 月 23-24 日，以“推动数字时代职业技术教育变革，建立技能生态体系”为主题的中国 - 东南亚职业技术教育管理者能力建设研讨会在北京顺利举办。本次活动由联合国教科文组织国际农村教育研究与培训中心（以下简称“农教中心）、中国—东盟中心、东南亚教育部长组织技术教育发展区域中心主办，联合国教科文组织东亚地区办事处、中国保信集团、中国民办教育协会中国—东盟教育合作发展专业委员会合办，成都全球技能学院、中国匠谷·北京曹妃甸国际职教城提供支持。来自柬埔寨、印尼、马来西亚、菲律宾、泰国、越南六国的 29 名职教管理者，与国内近百名院校、企业及科研机构代表，以及赞比亚等国代表参会，围绕职教创新、能力建设、数字转型、产教融合等议题开展深度研讨，共商数字时代与教育数字化转型背景下职业技术教育应对与发展之策。
 
-<div align="center"><img src="http://web.archive.org/web/20250801122442im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-03/%E5%9C%A8%E5%8D%97%E4%BA%AC%E5%A4%A7%E6%8A%A5%E6%81%A9%E5%AF%BA%E7%9A%84%E7%BA%BF%E4%B8%8B%E6%B4%BB%E5%8A%A8-resize.PNG?itok=L2J0yPDJ&width=289&height=192" alt="国际妇女节 | 影响力故事：残障女性运用数字技术促进包容，开创未来"></div><p align="center"><em>国际妇女节 | 影响力故事：残障女性运用数字技术促进包容，开创未来</em></p>
+开幕式上，北京师范大学校务委员会副主任、农教中心主任周作宇，中国—东盟中心教育文化旅游部副主任刘晓，东南亚教育部长组织技术教育与培训区域中心主任 Songheang Ai 及联合国教科文组织东亚地区办事处主任夏泽翰致辞。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250801122442im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-03/%E5%AD%99%E5%A5%B3%E5%A3%AB%EF%BC%88%E7%AC%AC%E4%B8%80%E6%8E%92%E5%B7%A6%EF%BC%89%E4%B8%8E%E4%B9%90%E6%84%8F%E5%89%A7%E5%9B%A2%E7%9A%84%E5%9B%A2%E5%91%98%E4%BB%AC%E5%9C%A8%E4%B8%AD%E5%9B%BD%E7%9B%B2%E6%96%87%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%BC%94%E5%87%BA%E5%90%8E%E5%90%88%E5%BD%B1_0.jpg?w=800&quality=75" alt="2025 国际妇女节影响力故事：残障女性以艺术赋能， 以自信跨越障碍"></div><p align="center"><em>2025 国际妇女节影响力故事：残障女性以艺术赋能， 以自信跨越障碍</em></p>
+周作宇指出，数字时代背景下的职业技术教育要致力于搭建开放协同、共建共享的技能生态体系，培育学习者应变变革、精进提升、创新创造的综合素养。他表示，此次研讨会将深入探讨数字时代职教发展方向与变革路径，深化产教融合、推动资源共享，对接数字经济、绿色经济发展需求，助力区域协同繁荣。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250801122442im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-02/%E5%BD%93%E5%9C%B0%E4%BA%BA%E7%BE%A4%E8%A1%A8%E6%BC%94%E6%B0%91%E6%97%8F%E6%AD%8C%E8%88%9E%EF%BC%88Local%20people%20performing%20folk%20song%20and%20dance%29.jpg?w=800&quality=75" alt="中国石林：联合国教科文组织保护遗产，改变生活"></div><p align="center"><em>中国石林：联合国教科文组织保护遗产，改变生活</em></p>
+刘晓表示，当前职业技术教育已成为区域人文互通、产业赋能、普惠发展的重要支撑。中国—东盟中心将持续发挥桥梁纽带作用，顺应数字教育发展趋势，联动政府、院校、企业等多方主体，深化中国与东盟国家在职教领域务实合作，以教育交流赋能中国—东盟全面战略伙伴关系高质量发展。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250801122442im_/https://www.unesco.org/sites/default/files/styles/small_fixed/article/2024-11/Cover-Youth%20participants%20are%20listening%20attentively%20in%20the%20High-level%20Forum.jpg?w=800&quality=75" alt="活动回顾：青年眼中的 2024 IYF"></div><p align="center"><em>活动回顾：青年眼中的 2024 IYF</em></p>
+Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳动者更新职业技能。东南亚教育部长组织技术教育与培训区域中心将联动东南亚各国，深化职教与产业供需对接、推动校企务实合作，依托数字技术及人工智能，加快破解区域岗位技能错配、专业人才短缺等发展难题。
+
+夏泽翰在视频致辞中指出，为应对全球技能体系转型升级挑战，联合国教科文组织明确将职业技术教育培训视为区域经济复苏与产业转型的关键抓手。职业教育发展不仅要适配技术变革，更要立足人的全面发展。期待各方依托本次研讨会深化合作，共同建设具有韧性、包容性、创新性且适配未来发展需要的职业技术教育培训体系。
+
+在主旨报告环节，原国务院参事、中国民办教育协会中国—东盟教育合作发展专业委员会理事长汤敏围绕中国 - 东盟职教协同布局、跨境数字人才培育、区域合作长效机制等主题作交流分享。东南亚教育部长组织前秘书长、通往东盟协会（ P2A ）东盟人工智能理事会咨询委员会主席 Ethel Agnes Valenzuela 指出，人工智能、微证书与终身学习正成为区域职教改革的核心趋势，各国应统筹推进数字基础设施建设、产业导向课程升级、师资专业培育与普惠包容校园建设，携手构建适配区域发展的技能生态体系。联合国教科文组织世界联合会产教融合委员会主席、中国保信集团董事长姚义纯表示，数字时代的职业教育变革，要重建职业教育与产业发展之间的深层连接，构建资源共享、标准共建、项目共研的国际产教融合生态圈。开幕致辞及主旨演讲环节由农教中心执行主任赵玉池主持。
+
+会上，《中国—东南亚国际数字技能和人才联合培养合作倡议》正式发布。该倡议由联合国教科文组织国际农村教育研究与培训中心、东南亚教育部长组织技术教育发展区域中心、中国保信集团、成都全球技能学院及中国民办教育协会中国—东盟教育合作发展专业委员会共同发起，提出共建联合培养平台、优先开展师资能力提升与青年交流互鉴及微证书体系建设、开放产教实训平台等合作方向，致力于打造区域数字人才培养的示范样板。
+
+在政策倡议与区域报告环节，柬埔寨旅游部旅游专业培训司司长 Chuob Ratana 介绍面向百万弱势青年免费职教举措与东盟 MRA-TP 统一技能认证体系建设规划；中国教育科学职业教育与继续教育研究所所长张布和介绍国内三级贯通职教体系、年度动态更新机制、职教数字资源平台及鲁班工坊等对外合作成果；印度尼西亚外南梦国立理工学院学术事务部副主任 Adetiya Prananda Putra 围绕本国职教改革方案，分享混合线上课堂等数字化教学改革落地实践；泰国萨卡辛大学跨学科科学与创业学院副教授 Rungraweejipakdee 阐述依托跨境研学、跨国联合实训培育青年创新创业人才的配套职教政策；马来西亚高等教育部理工与社区学院教育司课程处副处长 Noor Rosmawati Binti Yusuf 讲解本国多路径灵活学制、分层微证书运行体系及 2030 职教顶层规划；菲律宾理工大学校长 Manuel M. Muhi 介绍全国统一职教资格框架、学分互通机制与产教融合实训工厂建设方案；越南胡志明市技术教育大学教育学系主任 Dang Thi Dieu Hien 结合本土经验，介绍覆盖全体职教教师数字素养标准化培训的实施政策。该环节由东南亚教育部长组织技术教育与培训区域中心公共关系与合作伙伴关系副主任 Rien Chamrong 主持。
+
+地方创新与案例分享环节，柬埔寨国家技术培训学院讲师 Eng Vanna 介绍机器人、绿色建筑实训项目及适配农村生源的预科补差教学方案。成都农业科技职业学院校长严吉明围绕“天府农坊”，讲述农业职教标准输出、东南亚境外产业学院建设实践。印度尼西亚加德士廖内理工学院合作伙伴、市场推广与学生事务副主任 Zainal Arifin Renaldo 带来本土绿色社区的相关办学实践。唐山海运职业学院水产学院院长李飞展示学院 AI 水质检测、盐碱地水产繁育等校企合作成果。菲律宾南甘马雷斯理工学院校长 Amado A.Oliva 分享院校质量认证与产学研平台建设经验。马来西亚威省理工学院讲师 Leila Adja Radjeman 详细介绍终身微证书运行体系。百年职校校长文博介绍面向困难青少年的公益职教办学模式。该环节由农教中心主任助理齐新建主持。
+
+联合国儿童基金会南南职教合作顾问、教育部职业教育发展中心研究员刘育锋对嘉宾分享作总结分享，梳理各国职业技术教育数字化转型共性实践，指出基础设施建设、师资发展、技能错配等区域共同挑战，强调应通过多方协同搭建区域技能生态。
+
+会后，东南亚参会代表参访北京师范大学在线教育资源中心，体验思维教研与可视化智能体和动态学科建设平台，观摩前沿教育技术在课堂中的落地实践。
+
+6 月 25 日上午，研讨会代表参访北京第二外国语学院中瑞酒店管理学院，观摩学校面向高端餐饮服务与管理专业学生开设的葡萄酒文化与品鉴、中国茶艺鉴赏与服务等课程，深入了解学校在应用型人才培养、产教融合创新、国际化办学模式等有关经验。
+
+下午，代表参访中外语言交流合作中心及中文联盟，体验中国文化，交流“中文 + 职业教育”中文教学项目、中文在线学习平台等合作可能。
+
+本次研讨会致力于搭建中国与东南亚职业技术教育管理者常态化对话和国际合作平台，以政策互通、案例互鉴、合作倡议落地为抓手，持续深化数字技能培育、产教融合、终身学习、乡村发展等主题领域区域协同，为落实联合国 2030 可持续发展目标，构建中国—东盟职业教育共同体提供坚实支撑。
+
+
+---
+### 学习型城市建设背景下社区善治研讨暨城市社区学习中心（CLC）能力建设第三期项目推进会在巴中顺利举行
+
+*2026-07-01 10:34*
+
+6 月 26 日至 27 日，“学习型城市建设背景下社区善治研讨暨城市社区学习中心（ CLC ）能力建设第三期项目推进会”在四川省巴中市顺利举行，由中国成人教育协会和联合国教科文组织东亚区域办公室共同主办，巴中开放大学承办。中国成人教育协会会长高文兵，教育部职成司城乡社会教育处副处长、一级调研员王立，中国联合国教科文组织全委会秘书处教育处副处长郭志军，中国成人教育协会副会长、城市 CLC 总项目组组长林金安，中国成人教育协会原副会长、城市 CLC 总项目组名誉组长包华影，中国成人教育协会副秘书长、城市 CLC 总项目组执行副组长周延军，江苏省成人教育协会常务副会长林伟，四川开放大学党委委员、副校长欧雪松，巴中市委常委、宣传部部长赵建仁出席会议。来自城市 CLC 总项目组、专家组成员， 50 余个实验点代表及四川省各市（州）开放大学、巴中市委办局有关负责人，共 140 余人参加了会议。林金安主持开幕式。
+
+中国成人教育协会会长高文兵指出，城市 CLC 项目自 2018 年启动以来取得了丰硕成果，不仅有效满足了居民多元化学习需求，提升了社区综合服务能力，还形成了一大批可复制、可推广的实践模式与研究成果。学习型城市倡导全民、全程、终身学习，而社区是学习型城市建设的最小单元与关键阵地，社区学习中心则是串联城市、社区、居民的核心支点。城市 CLC 项目覆盖老年教育、家庭教育、非遗传承、教育数字化、社区治理、乡村振兴等多个领域，以社区学习阵地夯实学习型城市根基，以终身学习赋能基层治理，实现三者同频共振、协同发展。高文兵要求，各实验点要把项目全面融入学习型城市建设大局，积极探索学习型城市善治新路径，不断推动项目实现内涵式提质，持续放大品牌示范效应，为加快建设教育强国、学习型大国，推进中国式现代化贡献更大力量。
+
+联合国教科文东亚区域办公室主任夏泽翰（ Shahbaz Khan ）教授发表视频致辞。他指出，本次会议的主题与联合国教科文组织关于建设学习型社会的愿景高度一致，也与中国致力于建设学习型社区和学习型城市、推动高质量发展、提升社区治理水平的努力高度契合。他强调，联合国教科文组织将继续全力支持我们的合作伙伴，在中国加强社区学习生态系统建设、推动创新、分享成功实践。通过携手努力，我们一定能够培育出更加博学、更具参与感的社区，为所有人创造更加光明的未来。
+
+教育部职成司城乡社会教育处副处长、一级调研员王立在致辞中充分肯定了城市 CLC 项目所取得的显著成效，并对今后城市 CLC 项目的开展提出了建议。中国联合国教科文全委会秘书处教育处副处长郭志军介绍了我国当前加入全球学习型城市网络、城市获奖情况和实施 CLC 项目的重要意义。他指出本次会议是城市社区学习中心能力建设第三期项目的重要事件，具有反思现有经验、更好谋划下一步工作的重要意义，为第三期项目高质量落地提供更加坚实的保障。四川开放大学党委委员、副校长欧雪松介绍了四川推进学习型城市建设、数字赋能终身教育发展情况以及四川开放大学系统在品牌建设、资源供给、数字赋能、川渝协同作等方面积极探索和工作实践，不断开创全省终身教育发展新局面。巴中市委常委、宣传部长赵建仁在致辞中对出席会议的各位领导和代表表示欢迎和感谢，向与会人员介绍了巴中历史渊源、文旅资源以及近年来在学习型城市建设、社区教育和全民终身学习方面取得的工作成效。
+
+中国社区发展协会会长、民政部基层政权建设与社区治理司原司长陈越良，华东师范大学教授、上海终身教育研究院执行副院长李家成分别以“把终身教育作为筑牢社区治理共同体的一篇大文章”“ SDG4 对于终身教育发展的知道价值及上海探索”为题作主旨报告。
+
+中国成人教育协会副秘书长、城市 CLC 项目执行副组长周延军介绍了第三期项目实施方案要点，并提出工作要求。巴中开放大学、广州开放大学、宁波开放大学、天津城市职业学院、上海崇明社区学院、常州开放大学、湖北大学文化科技融合创新研究中心、重庆九龙坡区教师进修学院、苏州吴中区木渎镇成人教育中心校等 9 个实验点代表作交流发言。巴中开放大学推介了“巴中云上大学城”。中国成人教育协会发布了新书《中国城市社区学习中心能力建设的探索与实践》。
+
+会议期间，全体与会人员前往川陕苏区将帅碑林、恩阳科普大视界开展项目点研学，实地考察巴中红色教育资源与社区科普阵地建设，探索红色文化赋能社区终身教育新路径。
+
+
+---
+### 联合国教科文组织在济州论坛上倡导非遗与艺术赋能可持续发展
+
+*2026-07-01 05:43*
+
+第二十一届济州和平与繁荣论坛 期间，联合国教科文组织通过两场平行会议，重申了将文化置于可持续发展工作核心的承诺，会议聚焦促进非遗教育和艺术合作的潜力。本届论坛于 6 月 24 日至 26 日在韩国济州特别自治道举行，主题为 “ 在分裂的世界中重塑合作 ” ，汇聚了多国政界领导人以及来自国际组织、学术界和工商界的代表。本届论坛议题涵盖政治、经济、文化、教育等多个领域。
+
+6 月 25 日，联合国教科文组织东亚地区办事处（教科文组织北京办）参与了一场由亚太地区非物质文化遗产国际信息与网络中心（ ICHCAP ）主办的平行论坛，主题为 “ 活态遗产，可持续未来：基于非遗的教育与全球合作 ” 。教科文组织北京办文化主管杨碧幸就 “ 通过活态遗产开展学习 ” 作了专题发言。她强调，将非遗融入教育有助于培育全球公民意识与文化理解，从而帮助青年人群掌握应对快速变化的环境所需的技能和价值观。嘉宾们分享了将非遗融入教学实践中的案例与经验，认为遗产教育对推动优质教育目标实现以及促进跨文化交流与理解具有重要意义。
+
+6 月 26 日，教科文组织北京办与济州特别自治道共同主办了一场平行论坛，主题为 “ 全球共创：艺术应对气候危机 ” 。本场会议是 “Je Create ：文化与创新赋能可持续未来 ” 项目下的首场国际活动，该项目由济州特别自治道与教科文组织共同发起，旨在推动文化在可持续发展议程中发挥更大作用。会议由教科文组织北京办曾蕴衡主持，包括来自澳大利亚“ Creative Climate ”、印度“ Dhara ”、泰国“ Bangkok 1899 ”、韩国“ JusPeace Foundation ”等致力于推动艺术参与气候行动的组织代表，以及来自韩国的视觉艺术家参加会议。通过分享各自的实践案例，嘉宾们展示了艺术创作与实践如何超越表达层面，成为推动社区参与气候行动的重要力量。
+
+在专题讨论环节，围绕艺术创作与实践的情感力量，创意空间与项目可持续性面临的挑战，以及促进公平的国际合作与艺术家交流的迫切需求等话题，嘉宾们展开讨论并发表了各自的见解。
+
+通过开展上述活动，教科文组织继续将文化置于推动可持续发展议程的核心 ，通过促进非遗教育和艺术实践应对气候变化，赋能青年人群共创可持续未来。
+
+
+---
+### 联合国中国残障包容发展联合项目举行结项与前瞻对话，呼吁持续推进残障包容发展
+
+*2026-06-23 14:30*
+
+北京，2026年6月23日 —— 联合国机构和中国合作伙伴今日共同呼吁采取持续、系统性的行动，进一步推进残障人士权利保障与平等参与。当天，联合国中国残障包容发展联合项目在北京举行结项与前瞻对话，为期三年的联合项目也由此画上阶段性句号。
+
+“ 联合国中国残障包容发展联合项目结项与前瞻对话 ” 汇聚了来自政府、民间社会、学术界、私营部门和残障者自组织等约 80 位利益相关方，共同回顾项目三年来取得的成果与经验，并探讨未来推进残障包容发展的优先方向。
+
+该项目由联合国教科文组织、联合国人口基金和国际劳工组织共同实施，在联合国驻华协调员办公室支持下，由全球残障基金提供资助。项目于 2024 年至 2026 年实施，围绕无障碍博物馆与文化参与、数字素养与包容、性与生殖健康及权利以及融合就业四大领域开展工作，通过跨部门合作和创新实践推动残障包容发展。
+
+在开幕环节，来自联合国和中国残疾人联合会的代表指出，残障包容并非单一领域或部门的议题，而是一项贯穿经济、社会和文化发展的跨领域任务。它既是落实《残疾人权利公约》承诺的重要体现，也是建设人人享有平等机会、能够充分参与社会的发展环境的重要基础。与会嘉宾强调，要推动残障包容发展取得持久成效，必须超越单个项目和零散行动，持续推进以权利为基础的系统性变革。
+
+“ 对联合国而言，残障包容并不是一个孤立议题。它是人权、可持续发展和社会进步的重要组成部分。 ” —— 联合国驻华协调员杰思衡先生
+
+“ 通过这一项目形成的框架、工具、专业人才和伙伴关系，都是能够在 ‘ 十五五 ’ 时期及以后继续服务中国残障包容发展的宝贵资产。摆在我们面前的问题，是如何确保这些成果真正持续下去 —— 如何从个别举措走向更系统性的变革。 ” —— 联合国教科文组织东亚地区办事处主任兼代表、联合国中国残障主题组主席夏泽翰教授
+
+“ 中国愿与相关联合国机构进一步深化合作，携手推动全方位包容发展，让更多残疾人过上幸福而有尊严的生活。 ” —— 中国残疾人联合会国际部一级巡视员牟芳廷先生
+
+随后，联合国人口基金驻华代表兼蒙古国别主任那迪娅女士介绍了项目的主要成果、创新实践和经验。她表示，项目不仅致力于开展具体活动，更着眼于推动系统性变革，通过搭建合作平台，将政府部门、残障者自组织、学术机构、用人单位、文化机构、卫生专业人员以及联合国机构联结起来，共同推进残障包容发展。
+
+“ 残障包容不仅仅是消除障碍。它还意味着释放潜能、拓展机会，并确保每个人都能充分而平等地参与社会。 ” —— 联合国人口基金驻华代表兼蒙古国别主任那迪娅女士
+
+活动期间还举行了四场专题对话，来自政府部门、学术机构、残障者自组织、社会组织和私营部门的 19 位专家参与讨论。
+
+贯穿四场讨论的共同主题十分明确：包容不仅是 “ 能够进入 ” ，更是 “ 真正参与 ” 。无论是在博物馆、数字平台、健康服务还是工作场所，与会者一致认为，残障包容的目标不应是让残障人士适应既有体系，而是围绕他们的实际需求、权利诉求和生活经验，不断完善和重塑相关制度与服务。
+
+与会代表反复强调，残障人士不仅是发展成果的受益者，更是权利主体、知识贡献者和变革推动者；他们的有意义参与，对于塑造影响其生活的政策、服务和制度至关重要。
+
+今年恰逢《残疾人权利公约》通过二十周年。本次对话也为各方提供了契机，共同思考如何在新的发展阶段进一步推动《公约》精神落地见效，将以权利为基础的承诺转化为更加具体、可持续的行动。
+
+对话最后，各方共同承诺，将继续深化合作，推动项目形成的工具、框架和伙伴关系发挥更大作用，促进更广泛、更持久的系统性变革。
+
+“ 这标志着一个重要的转变 —— 从 ‘ 为残障人士实现包容 ’ ，走向 ‘ 与残障人士一起、与残障人士共同推动包容 ’ 。 ” —— 国际劳工组织中国和蒙古局局长李昌徽先生
+
+四个工作领域的成果、创新和经验，已收录于出版物《迈向中国残障包容发展：联合国中国残障包容发展联合项目成果、创新与经验（ 2024–2026 ）》。
+
+在中国《无障碍环境建设法》于 2023 年正式施行的背景下，项目通过全国性对话和务实行动，推动无障碍理念进一步融入博物馆发展实践。主要成果包括：中国首份系统性的《中国博物馆无障碍建设指南》、全国优秀实践案例征集《博物馆无障碍优秀案例集》，以及面向博物馆工作人员的专业培训。项目推动 14 家博物馆加入 “ 无障碍博物馆 ” 倡议，从全国 60 家博物馆征集并遴选 75 个优秀实践案例，并通过无障碍与包容性服务设计专项培训，帮助 40 余名博物馆专业人员提升相关知识和实践能力，进一步促进文化机构提升无障碍服务水平和公众参与体验。
+
+项目围绕残障大学生和残障女性开展需求评估，开发了基于大语言模型的学习智能体和无障碍数字学习平台，并开展数字无障碍和人工智能素养能力建设。共有 450 余名参与者参与需求评估，推动形成了一个包含 600 多项资源的人工智能学习生态系统。线上培训工作坊覆盖了 100 余名残障人士、残障服务提供者和社区利益相关方。
+
+项目通过社区外展、本土化培训和 “ 不再 ‘橙’ 默 ” 无障碍小程序，扩大了残障女性和青年获取信息、支持服务和转介路径的机会。参与者不仅是服务的受益者，也积极作为同伴教育者、培训者和倡导者参与项目实施与推广。依托同伴支持网络和社区宣传活动，项目成果覆盖全国六个省份，惠及 900 余名残障女性和青年。
+
+在就业领域，项目与杭州残联和温州残联开展合作，推动融合就业。在实施项目期间，杭州残联出台《杭州市融合就业指导意见》，在中国社会保障和劳动科学研究院指导下开发并发布融合就业指数，发起 “ 潮未来 ” 融合就业联盟， 吸引 70 多家企业加入了联盟，项目开展的培训和外展活动覆盖 1000 余人。
+
+联合国中国残障包容发展联合项目由联合国教科文组织、联合国人口基金和国际劳工组织共同实施，在联合国驻华协调员办公室支持下，由全球残障基金提供资助。项目于 2024 年至 2026 年实施，聚焦无障碍博物馆与文化参与、数字素养与包容、性与生殖健康及权利以及融合就业四大领域，通过协调行动、创新实践和跨部门伙伴合作，促进残障人士平等参与社会生活，推动更加包容、公平和可持续的发展。
+
+联合国教科文组织东亚地区办事处 曾庆怡，信息与传播处国家项目官员 q.zeng@unesco.org
+
+联合国人口基金驻华代表处 刘书君，传播官员
+
+国际劳工组织中国和蒙古局 郑传琦，新闻传播官员 zhengg@ilo.org
+
+標籤：信息与传播
+
+
+---
+### 庆祝首个“植物园教育国际日”，东亚植物园与树木园研讨会圆满落幕
+
+*2026-06-22 09:24*
+
+本次研讨会以“通过植物园教育践行气候行动”为主题，深入探讨了应对气候变化教育的多样化途径，包括气候情绪、公众科学（公民科学）、生物多样性保护以及碳汇教育。通过一系列主题演讲与讨论，与会者强调了植物园和树木园作为动态教育平台的核心作用——它们能够有效提升公众的环保意识，并激励人们针对气候危机采取切实的行动。联合国教科文组织代表主持了有 8 位地区专家参与的小组讨论。该专家组达成共识，将共同致力于推进“东亚公众科学平台”的建设，以加强跨境合作、推动开放科学的实施，并提升公众在环境知识共同创造中的参与度（包括在该地区的联合国教科文组织指定场地）。
+
+本次研讨会吸引了来自中国、日本、韩国和蒙古的约 140 名代表参与，其中包括教育工作者、研究人员、政策制定者以及高校学生。在研讨会结束后，与会者在韩国国立树木园开展了实践学习活动，不仅亲手制作了教学材料，还体验了导览式森林解读项目。这些体验式活动进一步展现了植物园和树木园在拉近人与自然距离方面所具备的教育价值。
+
+注：“植物园教育国际日”是在 2025 年于首尔举行的国际植物园教育大会（ ICEBG ）上，由韩国国立树木园与国际植物园保护联盟（ BGCI ）共同发起设立的。该纪念日旨在确认植物园教育在全球范围内的核心重要性，并推动其在全球范围内提升环保意识与促成环保行动。
+
+
+---
+### 联合国教科文组织启动儿童艺术倡议及展览：“时间的笔触——孩子们眼中的美丽中国”
+
+*2026-06-17 10:54*
+
+2026 年 6 月 11 日，北京 —— 联合国教科文组织东亚地区办事处在北京 798CUBE 正式启动“时间的笔触——孩子们眼中的美丽中国”儿童艺术倡议及主题绘画展。本次活动作为联合国教科文组织 “ 文化与艺术教育周 ” （主题为 “ 文化与艺术教育促进持久和平 ” ）的组成部分，其开幕式汇聚了 100 多位嘉宾，包括来自政府机构、文化机构、基金会、艺术家、教育工作者、学生及家庭的代表。活动旨在强调文化与艺术教育在支持创造力、文化理解、环境意识和可持续发展方面日益提升的重要作用。
+
+该倡议体现了各方的协同努力，由联合国教科文组织东亚地区办事处主办，中国绿色碳汇基金会与中金公益基金会联合主办，北京七九八文化科技有限公司承办。
+
+在开幕式致辞中，联合国教科文组织及合作伙伴机构代表强调了文化和艺术教育在培养青少年创造力、环境意识、文化理解和积极社会参与方面的重要作用。他们指出，艺术表达为儿童提供了探索自身与自然、文化和社会关系的机会，使他们能够分享对可持续发展与和平未来的思考与愿景。与会嘉宾还肯定了儿童通过创造力和积极参与，在提升生态意识、传承文化以及推动积极社会变革方面发挥的重要作用。
+
+本次展览共展出来自全国各地 6 至 15 岁儿童创作的 120 幅艺术作品，所有作品均通过全国公开征集选拔而出。展览分为三个主题板块： “ 自然印记 ”“ 家园记忆 ” 和 “ 未来家园 ” 。这些作品共同探索了自然景观、文化传统以及对可持续发展的愿景，呈现了青少年对于人、文化与环境之间关系的独特视角。
+
+开幕式上，来自联合国教科文组织及合作机构的代表向参展儿童颁发了证书，以表彰其创造力与对该倡议的积极参与。通过艺术创作，青年参与者分享了关于环境保护、文化传承和和平未来的思考，展现了艺术和文化参与在赋能下一代成为文化生活积极贡献者方面的作用。
+
+作为 2026 北京艺术季活动之一，同时也是联合国教科文组织文化与艺术教育周的重要组成部分，本次展览为儿童与青年提供了展示创造力与艺术表达的平台，也体现了联合国教科文组织通过文化与艺术教育促进可持续发展与持久和平的承诺。通过支持儿童参与艺术创作与文化表达，活动进一步加强教育、文化与可持续发展之间的联系。
+
+展览于 2026 年 6 月 12 日至 28 日在北京 798CUBE 免费向公众开放。
+
+
+---
+### 教科文组织开辟人与自然和谐共生新路径
+
+*2026-06-05 16:44*
+
+大多数保护策略都始于划定一片森林并将人排除在外，而教科文组织生物圈保护区的出发点则恰恰相反：生活在世界上最具生态重要性景观中的社区不是问题所在，而是解决方案的一部分。
+
+分布在142个国家的700多个认定生物圈保护区覆盖面积超过750万平方公里，它们充当着教科文组织所称的"活态实验室"，在这里，生物多样性保护、科学研究和当地社区需求被统筹兼顾，而非彼此取舍。
+
+在气候和生物多样性危机加速恶化的当下，教科文组织人与生物圈计划推动科学、社区和可持续发展相结合的解决方案，这比以往任何时候都更具现实意义。理事会时隔10年重返拉丁美洲和加勒比地区，也体现了该地区在制定全球环境挑战应对方案方面日益增强的领导力。
+
+正是这项工作，吸引了250名参与者————来自34个国家的科学家、政府、联合国机构和非政府组织代表——本周齐聚巴拉圭，参加 人与生物圈计划国际协调理事会第38届会议 ，这是该计划在新《2026-2035年战略规划》框架下举办的首次重要治理会议。
+
+主办地本身就是该模式成效的例证。巴拉圭伊泰普生物圈保护区横跨该国东部近100万公顷土地，约25万人生活于此，其中包括土著社区和小农户，他们的知识和生计方式已融入保护区的管理之中。其生态核心是上巴拉那大西洋森林——地球上生物多样性最丰富、但也最受威胁的生态系统之一。这里栖息着美洲狮、貘、貒和数百种植物物种，其中许多是当地特有物种，仅分布于此。
+
+选择伊泰普作为会议举办地并非偶然。它彰显了国际合作、可再生能源和区域一体化的价值，以及巴拉圭对可持续发展、气候行动和生物多样性保护的承诺。
+
+但伊泰普不仅仅是保护区，更象征着生态恢复的故事。几个世纪以来，农业扩张将南美洲的大西洋森林变得支离破碎。由伊泰普双边水电站（ITAIPU Binacional）共同管理的保护区，包含巴拉圭现存最大的上巴拉那大西洋森林斑块，并形成绵延1524公里、横跨全国的连续野生动物走廊。
+
+"伊泰普保护项目"（Itaipu Preserva Project）更进一步，积极重建失去的森林。该项目覆盖近3000公顷，是巴拉圭规模最大的本土森林恢复工程。已种植400万株树木，涵盖约100种本土和果树物种，其中许多是受威胁物种。树苗主要来自伊泰普双边水电站自有苗圃——该地区最大的同类设施，每年培育120万株本地植物，并供应给全国各地的土著社区和环境教育项目。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
+
+標籤：生物多样性
+
+
+---
+### “忘不了的味道”：关于美食、记忆与非遗的故事
+
+*2026-06-01 10:15*
+
+食物不止于果腹，更是承载着记忆、身份与情感的非物质文化遗产。通过味道、技艺与围桌共食，饮食传统连接代际，讲述着关于地域、社群与创造力的故事。
+
+由联合国教科文组织与李锦记共同发起的 “ 忘不了的味道 · 档案计划 ” ，于 2026 年 1 月 21 日至 3 月 15 日期间发起故事征集活动，邀请公众分享塑造社群饮食记忆的味道、技艺与情感，以期收集跨地域与世代 “ 饮食传统即非遗 ” 的记忆档案。
+
+截至征集结束，共收到 1076 份通过项目网站、小红书、 Instagram 及电子邮件提交的投稿，提交者覆盖自中国、法国、日本、荷兰、新加坡、马来西亚、美国、加拿大、巴基斯坦、印度等多个国家和地区。其中， 88 篇故事被纳入项目档案， 67 篇精选故事已发布于项目网站及社交媒体平台，线上互动量超过 250 万次。
+
+这些故事的共同之处在于食物不仅存在于菜谱，更存在于日复一日的烹饪、分享与记忆之中。有的投稿以近乎 “ 技术档案 ” 的方式细致记录了烹饪方法；有的则像个人回忆录，承载着迁移、离别、团聚与坚韧的人生经验。
+
+“ 食物作为爱的语言 ” 是诸多投稿中反复出现的一个主题。它们提到，家庭成员或许很少直接表达情感，却会通过细心准备彼此喜爱的菜肴传递关怀。一位长期远离在家乡甘肃生活的提交者写道，母亲跨越 1500 多公里寄来冻排骨。提交者写道： “ 她从不问我过得好不好。只会问： ‘ 排骨吃了吗？ ’”
+
+饮食传统也成为远离故土之人的情感锚点。许多故事来自海外留学生、异乡工作的年轻人，或分散于不同国家的家庭。在不断流动的人生中，食物成为维系连续性与归属感的方式。来自福州、后旅居荷兰和美国的 Ivy 写道，红糟让她重新理解了 “ 家 ” 的意义： “ 世界上只要有福州人的地方，就会有红糟。 ”
+
+还有不少故事聚焦于饮食知识与技艺如何在代际之间传承。旅居法国布列塔尼的南京人沙春燕表示： “ 所谓传承，从来不是复制味道，而是延续那份认真。 ” 而对于分享祖父煲仔饭故事的 Jess 而言，这种传承同样意味着对身份认同的重新连接： “ 我感觉自己终于拥有了这些知识，它让我重新与自己的文化根源建立联系。 ”
+
+但这些故事并不仅仅关于 “ 保存过去 ” ；它们同样展现出饮食遗产的流动性、创造性与持续演变。菜谱随着迁移与时代变化不断调整，在保留情感与文化意义的同时，也吸收新的食材、烹饪技艺与生活语境。
+
+在荷兰，留学生 Oliver 为当地环境，将麻婆豆腐改良为素食版本，用炸红葱头和花生替代牛肉末。在香港，沈然则将奶奶的蟹粉蒸蛋重新演绎，使其融入本地海鲜市场与都市生活经验。他写道： “ 食谱在迁移过程中会不断变化，它成为一种载体，反映着我们这代人的变化。 ”
+
+许多故事都将日常食物赋予了深厚情感。相比盛宴与节庆食品，人们更频繁地写到那些普通却熟悉的味道：路边和父亲一起吃的热干面、苏州河边的小馄饨、蒸蛋、剁椒，或是出国前匆匆吃下的一盘豌豆尖。一位回到重庆的提交者说： “ 这些让我脑海里瞬间 ‘ 燃起烟火气 ’ 的味道。在别人看来也许再普通不过，但对我而言，它们是家乡通过味觉写给我的确认信。 ”
+
+不少故事还映射了食物与自然环境和季节之间的深刻关联：秋天山林里采摘的栗子、陶罐中发酵的辣椒、从家中菜园现摘的蔬菜，或依循地方传统保存的海产。这些叙述体现了食物不仅是一种文化表达，更是长久以来由地理环境、气候、时令与地方生活方式共同塑造的知识体系。
+
+这些也呼应了联合国教科文组织《 2003 年保护非物质文化遗产公约》的核心理念。饮食传统不仅仅是菜谱，更是通过家庭、厨房、市场与社群不断维系和传承的活态实践。它们持续演变，却始终保有文化意义。
+
+征集活动得到的广泛参与也显示出，饮食遗产对于年轻一代依然具有强烈的吸引力。许多提交者提到，这是他们第一次主动记录家庭传统。他们逐渐意识到，如果这些记忆与技艺不再被讲述或重拾，将面临消失。
+
+所有征集而来的故事将为项目进入下一阶段的青年厨师能力建设与交流活动提供灵感来源。遗产保护不仅关乎保存，更关乎传承、创造与延续，让过去的味道为未来持续塑造想象力。
+
+饮食遗产从来不是静止不变的，而是每天在世界各地的厨房和餐厅里通过一道菜、一个故事、一张共享的餐桌被不断创造与重塑。
+
+
+---
+### 教科文组织支持女性养蜂，守护生物多样性未来
+
+*2026-05-28 12:26*
+
+在卢旺达的日出时分，曾经被排除在养蜂行业之外的女性，如今在靠近受保护森林的地方照料着蜂箱。在中国西双版纳生物圈保护区，于凤（音译，Yu Feng）小心翼翼地采收着蜂蜜，而此前，她从未想过自己有一天能够亲自售卖这些产品。
+
+她们的工作在这一关键时刻意义非凡。全球近75%的粮食作物依赖传粉昆虫，然而栖息地丧失、农药使用和气候变化持续威胁着它们的生存。在已有《红色名录》的地方，通常有超过40%的蜜蜂物种可能面临威胁。
+
+5月22日 生物多样性国际日 之际，教科文组织正通过科学、保护和社区主导的行动积极应对。
+
+教科文组织生物圈保护区遍布全球，覆盖数百万平方公里，是平衡生物多样性保护和可持续发展的鲜活范例。正如 《联合国教科文组织认定区域的人类与自然》 报告所示，尽管全球野生动物种群数量自1970年以来已下降73%，但这些保护区内野生动物种群仍保持相对稳定。然而，到2050年前，超过1/4的生物圈保护区可能面临生态临界点。
+
+蜜蜂是这些生态系统的核心。它们为滋养社区并支撑整个食物链的植物授粉，守护着维系人与自然微妙平衡的生命之网。
+
+2020年，教科文组织 人与生物圈计划（MAB） 和娇兰共同发起“ 女性为蜜蜂 ”项目，肯定女性对当地生态系统的深刻认知及其在生物多样性保护中的作用。
+
+5年来，该项目在多国培训了女性养蜂人，并建立了不断壮大的参与者网络。通过可持续养蜂，参与者获得了技术技能、收入机会，并在社区中拥有了更强的话语权。
+
+在保加利亚，管理着85个蜂箱的养蜂人卡内娃（Veselinka Kaneva）道出了许多参与者的共同责任：“养蜂人肩负着保持自然生机活力的特殊使命。”
+
+在法国南摩泽尔生物圈保护区，辛格（Dorothée Singer）——一位完成“女性为蜜蜂”项目的学员，在保护区获得教科文组织认定后不久，便安装了项目提供的蜂箱。如今，她致力于在自己的农田上恢复生物多样性，并计划将至少100公顷土地再造成传粉昆虫及其他物种的庇护所。
+
+对我来说，社区意味着分享，这正是我热爱这个项目的地方。学员们在年龄和个人经历上都相当多元。我们的生活各不相同，但拥有同样的价值观和目标：为生物多样性积极行动起来。
+
+该项目通过不断壮大的女性养蜂人网络，将培训、研究和女性赋权融为一体。迄今为止，已培训了237名女性，并在9个国家建立了一个由300多名养蜂人组成的更广泛社区。项目还鼓励转变仅关注西方蜜蜂的单一做法，推广更多样化、更可持续的实践，如无刺蜂养殖以及对更多本土蜜蜂物种的保护。
+
+随着传粉昆虫在全球范围内减少，生物圈保护区内当地社区女性所保护的，远不止蜜蜂本身。她们守护着粮食系统、森林、传统知识以及依赖这些资源的社区长期韧性，同时通过每一个蜂箱，恢复着脆弱的生态系统。
+
+2026年5月27日，教科文组织总干事阿纳尼和娇兰首席执行官圣热尼（Gabrielle Saint-Genis）女士在教科文组织巴黎总部签署了“女性为蜜蜂”合作伙伴关系的3年续约协议。签约仪式同期还举办了一场摄影展，展出来自印度、中国、卢旺达生物圈保护区参与者的肖像。此次续约重申了双方在更广泛的路威酩轩集团 — 教科文组织合作框架下，对生物多样性保护和女性赋权的共同承诺。
+
+推动“女性养蜂人”社群之间的协作，并将农业生态理念融入当地养蜂实践，是该项目重点应对的挑战之一。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
+
+標籤：生物多样性

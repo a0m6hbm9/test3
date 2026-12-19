@@ -1,16 +1,24 @@
-### Large earthquake advisory issued in Japan
+### JMA issues advisory for possible large quake
 
-*2026-12-18 13:10*
+*2026-12-19 17:10*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de94028_E0000291790_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de94028_E0000292229_L.jpg?w=800&ssl=1&quality=75"></div>
 
-Authorities say the possibility of a large earthquake has risen in northern and eastern Japan. They have issued an advisory following a magnitude 7.4 quake in Hokkaido on Friday night. People are urged to be alert in the coming days.
+Japanese officials say there is a chance of another large earthquake hitting northern and eastern Japan. This comes after a magnitude 7.4 quake struck Hokkaido on Friday night.
 
-This is the third time such an advisory has been issued, following others this April and December last year.
+The Japan Meteorological Agency says the probability of a quake with a magnitude of 8 or higher occurring within the next week has risen from 0.1 percent to 1 percent based on past data.
 
-The Japan Meteorological Agency says the chance of a large quake has increased along the Japan Trench and the Chishima Trench. Residents in seven prefectures across northern and eastern Japan are urged to prepare and stay alert.
+Friday's quake measured upper 5 on the Japanese intensity scale of 0 to 7 in Betsukai Town in eastern Hokkaido. Tremors were recorded across a wide area, mainly in northern Japan.
 
-Friday's quake measured upper 5 on the Japanese intensity scale of 0 to 7 in the hardest-hit areas, including Betsukai Town in eastern Hokkaido. Tremors were recorded across a wide area. Local police say there were no reports of damage.
+There are reports of damage to buildings and household fixtures, but officials say no one was reportedly injured.
+
+The JMA is urging people in the affected areas to be on alert for possible falling rocks and landslides, taking rain and snow into account.
+
+The officials are also calling on residents in seven prefectures in northern and eastern Japan to take precautionary measures.
+
+They should have emergency evacuation kits on hand, secure home furniture, and confirm they have backup food and water supplies as well as portable toilets.
+
+People should recheck their evacuation routes and reassess what they should do in the event of snowy or icy weather.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -20,25 +28,7 @@ Friday's quake measured upper 5 on the Japanese intensity scale of 0 to 7 in the
 
 *2026-12-19 15:48*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94289_E0000291642_L.jpg?w=800&ssl=1&quality=75" alt="Image 10: Japan is expected to join ICC contact group"></div><p align="center"><em>Image 10: Japan is expected to join ICC contact group</em></p>
-
-2 hours ago
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/x.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94289_E0000291642_L.jpg?w=800&ssl=1&quality=75"></div>
 
 NHK has learned Japan is expected to join a contact group to be established under the Assembly of States Parties to the Rome Statute of the International Criminal Court. The group aims to facilitate dialogue with the United States.
 
@@ -56,37 +46,29 @@ By joining the group, Japan may play a role in resolving issues.
 
 Officials from ICC member states say they will immediately address the issue of lifting sanctions with the US after the contact group is set up.
 
-* #World
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-Information
 
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
+---
+### N.Korea's Workers' Party Central Committee meeting begins
 
-Apps
+*2026-12-19 18:53*
 
-*
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94360_E0000292803_L.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
+A plenary meeting of the Central Committee of North Korea's ruling Workers' Party began on Friday in Pyongyang.
 
-Podcasts
+Saturday's edition of the party's newspaper, Rodong Sinmun, reported that the meeting convened with leader Kim Jong Un in attendance.
 
-*
+This is the Central Committee's first plenary meeting since June. It was expected to continue on Saturday.
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
+The agenda reportedly includes discussing additional measures to bolster the country's nuclear arsenal, examining the implementation of this year's policies, and deciding on policy directions for the coming year.
 
-Follow Us
+Attention is focused on what military and diplomatic policies will be announced at the Central Committee meeting. This comes as US President Donald Trump said on Friday that a US-North Korea summit may be held next year.
 
-*You will leave the NHK WORLD-JAPAN website
+Committee members may take up the deployment of long-range missiles at a Ground Self-Defense Force camp in Japan's northern prefecture of Hokkaido. North Korea previously indicated that it would decide to designate locations hosting long-range missiles as major targets at an important meeting to be held this year.
 
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -94,25 +76,7 @@ Our site uses cookies and other technologies to give you the best possible exper
 
 *2026-12-19 01:38*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94106_E0000292129_L.jpg?w=800&ssl=1&quality=75" alt="Image 10: Explainer: Japan's latest earthquake advisory"></div><p align="center"><em>Image 10: Explainer: Japan's latest earthquake advisory</em></p>
-
-16 hours ago
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/x.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94106_E0000292129_L.jpg?w=800&ssl=1&quality=75"></div>
 
 The Japan Meteorological Agency has issued an advisory for a possible large earthquake off the coast of Hokkaido and Sanriku. The announcement came after a strong quake struck Hokkaido on Friday evening.
 
@@ -128,85 +92,35 @@ Worldwide, there is said to be a 1-in-100 chance of a magnitude 8 earthquake com
 
 The government says subsequent earthquake advisories will likely be issued once every two years on average, based on past records.
 
-* #Japan
-
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
 ### Earthquake, tsunami, evacuation: Keys to preparing
 
-*2026-12-19 01:42*
+*2026-12-19 01:42｜NHK (Japan Broadcasting Corporation)*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20260831de47434_E0000020416_L.jpg?w=800&ssl=1&quality=75"></div>
 
 1. Shelter in a safe space, such as under a sturdy table. 2. Stay away from ceiling lights, etc. 3. Do not rush outside in a panic or try to put out fires.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20260831de47434_E0000020399_L.jpg?w=800&ssl=1&quality=75" alt="Image 1: Earthquake, tsunami, evacuation: Keys to preparing"></div><p align="center"><em>Image 1: Earthquake, tsunami, evacuation: Keys to preparing</em></p>
-
 1. Do not rush to the exit in crowded places. 2. Stop the elevator at the nearest floor and get off quickly. 3. Fires can spread, so evacuate early.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20260831de47434_E0000020400_L.jpg?w=800&ssl=1&quality=1" alt="Image 2: Earthquake, tsunami, evacuation: Keys to preparing"></div><p align="center"><em>Image 2: Earthquake, tsunami, evacuation: Keys to preparing</em></p>
 
 1. Secure furniture and appliances that pose a risk. 2. Protect your head and seek shelter away from furniture. 3. Stop the elevator at the nearest floor and get off quickly.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20260831de47434_E0000020401_L.jpg?w=800&ssl=1&quality=75" alt="Image 3: Earthquake, tsunami, evacuation: Keys to preparing"></div><p align="center"><em>Image 3: Earthquake, tsunami, evacuation: Keys to preparing</em></p>
-
 1. Beware of toppling walls and vending machines. 2. If you are near a solid building, take shelter inside. 3. Even after the shaking stops, be careful of objects falling from above.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20260831de47434_E0000020402_L.jpg?w=800&ssl=1&quality=75" alt="Image 4: Earthquake, tsunami, evacuation: Keys to preparing"></div><p align="center"><em>Image 4: Earthquake, tsunami, evacuation: Keys to preparing</em></p>
 
 1. Beware of falling rocks and collapsing cliff faces on mountains and slopes. Leave the area as far as possible. 2. Turn on hazard lights. Slow down gradually. When leaving the car, leave the keys inside. 3. There is a risk of liquefaction on reclaimed land and near rivers. Please be sure to check carefully before evacuating.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20260831de47434_E0000020403_L.jpg?w=800&ssl=1&quality=75" alt="Image 5: Earthquake, tsunami, evacuation: Keys to preparing"></div><p align="center"><em>Image 5: Earthquake, tsunami, evacuation: Keys to preparing</em></p>
-
 1. Pull over to the left and stop. 2. Listen to alerts on the radio or a smartphone. Decide whether to wait or evacuate. 3. When evacuating, leave the keys in the car with your contact information, but take your vehicle registration with you.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20260831de47434_E0000020404_L.jpg?w=800&ssl=1&quality=75" alt="Image 6: Earthquake, tsunami, evacuation: Keys to preparing"></div><p align="center"><em>Image 6: Earthquake, tsunami, evacuation: Keys to preparing</em></p>
 
 1. Once the shaking stops, begin evacuating right away. 2. Tsunamis move faster than you might expect. Your priority should be "higher," rather than "faster." 3. Discuss evacuation plans with people close to you in advance.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20260831de47434_E0000020405_L.jpg?w=800&ssl=1&quality=75" alt="Image 7: Earthquake, tsunami, evacuation: Keys to preparing"></div><p align="center"><em>Image 7: Earthquake, tsunami, evacuation: Keys to preparing</em></p>
-
 1. Earthquake reinforcements. 2. Shatterproof glass. 3. Fixing furniture etc. in place.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20260831de47434_E0000020406_L.jpg?w=800&ssl=1&quality=75" alt="Image 8: Earthquake, tsunami, evacuation: Keys to preparing"></div><p align="center"><em>Image 8: Earthquake, tsunami, evacuation: Keys to preparing</em></p>
 
 1. Place your furniture so it won't tip over onto the bed. 2. Make sure it won't block the entrance if it falls over.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20260831de47434_E0000020407_L.jpg?w=800&ssl=1&quality=75" alt="Image 9: Earthquake, tsunami, evacuation: Keys to preparing"></div><p align="center"><em>Image 9: Earthquake, tsunami, evacuation: Keys to preparing</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20260831de47434_E0000020409_L.jpg?w=800&ssl=1&quality=75" alt="Image 10: Earthquake, tsunami, evacuation: Keys to preparing"></div><p align="center"><em>Image 10: Earthquake, tsunami, evacuation: Keys to preparing</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20260831de47434_E0000020411_L.jpg?w=800&ssl=1&quality=75" alt="Image 11: Earthquake, tsunami, evacuation: Keys to preparing"></div><p align="center"><em>Image 11: Earthquake, tsunami, evacuation: Keys to preparing</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20260831de47434_E0000020413_L.jpg?w=800&ssl=1&quality=75" alt="Image 12: Earthquake, tsunami, evacuation: Keys to preparing"></div><p align="center"><em>Image 12: Earthquake, tsunami, evacuation: Keys to preparing</em></p>
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -214,25 +128,7 @@ Our site uses cookies and other technologies to give you the best possible exper
 
 *2026-12-19 16:15*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-1 hour ago
-
-* Copy link;) ;) * ;) * ;) * ;)
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/x.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94211_E0000292136_L.jpg?w=800&ssl=1&quality=75"></div>
 
 US President Donald Trump says he may hold a meeting with North Korean leader Kim Jong Un in 2027.
 
@@ -254,37 +150,7 @@ When Lee answered "not at all," Trump said, "No dialogue, that's always dangerou
 
 Trump has frequently expressed a willingness to meet with Kim. The last time the two leaders met was in 2019.
 
-* #World
-
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -292,11 +158,7 @@ Our site uses cookies and other technologies to give you the best possible exper
 
 *2026-12-19 15:40*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
-
-Search News
-
-Languages
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94243_E0000292189_L.jpg?w=800&ssl=1&quality=75"></div>
 
 US President Donald Trump has threatened a possible withdrawal of US forces from South Korea after complaining about the United States' trade deficit with the country.
 
@@ -310,107 +172,27 @@ He added: "Hopefully, we can work something out. And if we can't, we'll have to 
 
 Lee responded that every country should be responsible for its own defense. He said that his country aims to raise its defense spending to 3.5 percent of gross domestic product over time, as requested by President Trump.
 
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 10: NHK WORLD JAPAN"></div><p align="center"><em>Image 10: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 11: Podcast"></div><p align="center"><em>Image 11: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 17: NHK"></div><p align="center"><em>Image 17: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
-### UN Security Council to select caretaker secretary-general
+### Police at Narita caution against forced prostitution
 
-*2026-12-19 10:47*
+*2026-12-18 12:57*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo-world_rect.svg" alt="Image 1: NHK WORLD-JAPAN"></div><p align="center"><em>Image 1: NHK WORLD-JAPAN</em></p>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93469_E0000289022_L.jpg?w=800&ssl=1&quality=75"></div>
 
-Search News
+Japanese police have handed out leaflets at Narita Airport, near Tokyo, warning foreign visitors against schemes that lure women with promises of high pay to trap them into human trafficking.
 
-Languages
+Heightened vigilance began at the airport on Thursday for the year-end and New Year holiday season, when the number of international travelers rises.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/player_space_1280x720.png?w=800&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+Police say there has been a series of cases in which the passports of foreign women visiting Japan were taken away and the individuals were forced to provide sexual services. The authorities add that many of the victims were lured by advertisements on social media promising lucrative wages without disclosing the nature of the work.
 
-7 hours ago
+The chief of the Narita International Airport Police Station, Sato Kiyotaka, said officers want to create a safe and secure environment that makes travelers from around the world glad to visit Japan, noting that the number of visitors is growing.
 
-* Copy link;) ;) * ;) * ;) * ;)
+A Chiba prefectural police officer said that the authorities want to prevent human trafficking by raising awareness among people from abroad who have chosen Japan as a place to work for various reasons.
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_share.svg"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_facebook.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/common/images/x.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/svg/ic_line.svg"></div>
-
-The United Nations Security Council has decided it will not elect the successor of UN Secretary-General Antonio Guterres before his tenure ends at the end of the year. It will instead choose an interim caretaker.
-
-The Security Council held a closed-door meeting on Friday.
-
-Panama's UN ambassador, Eloy Alfaro de Alba, said the decision was made to appoint a caretaker whose term will likely be for two months starting on January 1.
-
-The Security Council failed to choose the next UN chief after 11 rounds of straw polls. All seven candidates were voted against by veto-wielding permanent members.
-
-The ambassador noted that candidates for the caretaker role have been named. He said that after review by each country, the Security Council aims to adopt a resolution at a meeting on Monday. An official appointment is expected if agreed upon by the UN General Assembly.
-
-Alfaro said there are many concerns.
-
-As for the mandate of the caretaker, he said it "would have to be to carry on the administrative aspects and do whatever the person feels needs to be done from the standpoint of being secretary-general. because even though it's interim, the person will be secretary-general."
-
-* #World
-
-Information
-
-* NHK WORLD-JAPAN Press Kit for FY 2026 released * [International Public Service Media Reaffirm Their Role at the Tokyo meeting, Hosted by NHK WORLD-JAPAN[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/20260424_dg8_tokyo_2026_press_release.pdf) * [Accessibility features on the NHK WORLD-JAPAN website[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/accessibility_features_on_the_nhk_world_japan_website_20251023.pdf) * [Termination of NHK WORLD-JAPAN Verification Cards[PDF]](https://www3.nhk.or.jp/nhkworld/upld/thumbnails/en/information/trmination_of_nhk_world_japan_verification_cards_20250217.pdf) * Japan Life Guide – Make Life in Japan More Enjoyable!
-
-Apps
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="Image 24: NHK WORLD JAPAN"></div><p align="center"><em>Image 24: NHK WORLD JAPAN</em></p>
-
-Podcasts
-
-*
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/icon-podcast.svg" alt="Image 25: Podcast"></div><p align="center"><em>Image 25: Podcast</em></p>
-
-Follow Us
-
-*You will leave the NHK WORLD-JAPAN website
-
-NHK (Japan Broadcasting Corporation) Japan's only public media organization
-
-* Use of our service is subject to the Terms of Use * Privacy (For Users outside EEA & UK) * Privacy (For Users in EEA & UK) * Cookie * About NHK WORLD-JAPAN * About NHK * Contact Us * FAQ * For Users Living in Japan
-
-Copyright NHK (Japan Broadcasting Corporation) All rights reserved.
-
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/gf_nhk_logo_gray.svg" alt="Image 31: NHK"></div><p align="center"><em>Image 31: NHK</em></p>
-
-Our site uses cookies and other technologies to give you the best possible experience. By using this site you are consenting to their use and accept our policies. Learn more...
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
@@ -441,26 +223,6 @@ The Japan Innovation Party backs the idea. But some members within the LDP have 
 After the revisions were approved, Prime Minister Takaichi Sanae addressed reporters.
 
 Takaichi said: "The Takaichi Cabinet will implement the new strategy with strong determination and a sense of responsibility to strengthen Japan's comprehensive national power and protect the lives and livelihoods of its people. Since the end of World War Two, Japan has consistently adhered to its exclusively defense-oriented policy and contributed to peace and prosperity in the international community as a peace-loving nation. I would like to emphasize once again that this fundamental stance will remain absolutely unchanged."
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Police at Narita caution against forced prostitution
-
-*2026-12-18 12:57*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de93469_E0000289022_L.jpg?w=800&ssl=1&quality=75"></div>
-
-Japanese police have handed out leaflets at Narita Airport, near Tokyo, warning foreign visitors against schemes that lure women with promises of high pay to trap them into human trafficking.
-
-Heightened vigilance began at the airport on Thursday for the year-end and New Year holiday season, when the number of international travelers rises.
-
-Police say there has been a series of cases in which the passports of foreign women visiting Japan were taken away and the individuals were forced to provide sexual services. The authorities add that many of the victims were lured by advertisements on social media promising lucrative wages without disclosing the nature of the work.
-
-The chief of the Narita International Airport Police Station, Sato Kiyotaka, said officers want to create a safe and secure environment that makes travelers from around the world glad to visit Japan, noting that the number of visitors is growing.
-
-A Chiba prefectural police officer said that the authorities want to prevent human trafficking by raising awareness among people from abroad who have chosen Japan as a place to work for various reasons.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -602,30 +364,6 @@ The EU and India already trade over 190 billion dollars worth of goods and servi
 
 
 ---
-### Philippine VP Sara Duterte convicted in impeachment trial
-
-*2026-12-17 20:56*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93342_E0000286928_L.jpg?w=800&ssl=1&quality=75"></div>
-
-The Philippine Senate sitting as an impeachment court has voted to convict Vice President Sara Duterte, the eldest daughter of former president Rodrigo Duterte. The guilty verdict ends a months-long trial over allegations of unexplained wealth, among other charges.
-
-Of the 20 senators present, 15 voted in favor of a conviction on Thursday. That number satisfied the two-thirds majority required to convict Duterte and remove her from office.
-
-The impeachment trial got underway in July, with Duterte facing a range of charges, including amassing unexplained wealth and failing to report assets as required by law.
-
-Prosecutors argued the vice president and her husband have more than 12 million dollars in assets that are either undeclared or of unexplained origin.
-
-Duterte's defense team countered that the figure is based on speculation and lacks supporting evidence.
-
-Protesters in the Philippines celebrated the news of the guilty verdict.
-
-Duterte's lawyer has reportedly said that she respects the court's decision, which has derailed her plans to run in the presidential election scheduled for 2028.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### Japan issues guidelines on election disinformation, AI
 
 *2026-12-18 19:26｜NHK (Japan Broadcasting Corporation)*
@@ -666,7 +404,7 @@ As social media plays an increasingly important role in how voters obtain inform
 
 Thailand, a major rice-producing country, has a long tradition of making a fermented rice wine known as sato. Once part of everyday rural life, sato nearly disappeared due to tighter regulations. Recent reforms have helped a new generation of brewers revive the centuries-old drink, reintroducing it to the country and bringing it around the world.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92153_E0000280722_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000280722_L.jpg?w=800&ssl=1&quality=75"></div>
 
 In one of Bangkok's trendiest neighborhoods, the Michelin-listed restaurant Electric Sheep is introducing diners to the fermented sticky rice wine that was once rare on urban menus. Some customers come specifically to try sato. Others, who are unaware of it, give it a try. One remarked, "It's a locally made drink that I am really not familiar with, but it tasted very delicious."
 
@@ -702,7 +440,7 @@ Mitsui Shoko NHK World Correspondent
 
 Sudan faces one of the worst humanitarian crises in modern times. Fighting has displaced millions of people, but they now suffer from a severe lack of international aid. The president of Doctors Without Borders Japan recently spoke to NHK World about the "unimaginable" conditions at three refugee camps she visited in Chad.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91593_E0000276461_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91593_E0000276461_L.jpg?w=800&ssl=1&quality=75"></div>
 
 The armed conflict erupted in April 2023 between Sudan's military and the paramilitary Rapid Support Forces. The United Nations Refugee Agency says more than 11 million people have since fled their homes. The figure includes four million who escaped across the border.
 
@@ -1022,7 +760,7 @@ Migita Chiyo NHK World Executive Producer
 
 The students at a school in Singapore have gone big and bold to celebrate 60 years of diplomatic ties with Japan. They've transformed a campus wall into a dazzling mural with the help of globe-trotting artist Miyazaki Kensuke.
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228726_L.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228726_L.jpg?w=800&ssl=1&quality=70"></div>
 
 Miyazaki loves bringing people together through art. And at the Japanese School Singapore, he has done exactly that. In November, hundreds of brush-toting children let their imaginations run wild on an outdoor wall. The students painted the flowers of both countries -- cherry blossoms for Japan and orchids for Singapore -- as part of Miyazaki's long-running mural project titled "Over the Wall." The idea has taken him around the world. He has visited more than 10 countries including Kenya, Ukraine and Papua New Guinea.
 

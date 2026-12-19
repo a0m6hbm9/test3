@@ -1,16 +1,16 @@
 ### Cambridge chancellor denies misconduct towards students after university investigation
 
-*2026-12-19 03:02*
+*2026-12-19 10:25*
 
 The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
 
 
 ---
-### Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'
+### Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
 
-*2026-12-19 04:28*
+*2026-12-19 10:21*
 
-The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.
+The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
 
 
 ---
@@ -88,7 +88,7 @@ Andy Burnham faces a huge challenge to get his Lords plan through - a row with t
 ---
 ### Grooming gangs made victims 'dig their own graves', inquiry told
 
-*2026-12-18 22:46*
+*2026-12-19 10:17*
 
 Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.
 
@@ -102,19 +102,19 @@ The government's House of Lords plan and the Royals feature prominently in Satur
 
 
 ---
+### Church gave 'cult' priest licence to abuse, says victim
+
+*2026-12-19 08:24*
+
+Women who were part of the Nine O'Clock Service "cult" say Chris Brain could have been stopped sooner.
+
+
+---
 ### Our activist friend got 10 more years in jail and now he's scared we'll forget him
 
 *2026-12-18 23:01*
 
 Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
-
-
----
-### Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride
-
-*2026-12-18 21:12*
-
-Police Scotland say a 21-year-old woman and a nine-year-old girl were also taken to hospital by ambulance.
 
 
 ---
@@ -126,11 +126,11 @@ Luigi Mangione was sentenced to more than 35 years in prison after admitting to 
 
 
 ---
-### 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony
+### Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride
 
-*2026-12-19 00:33*
+*2026-12-18 21:12*
 
-The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.
+Police Scotland say a 21-year-old woman and a nine-year-old girl were also taken to hospital by ambulance.
 
 
 ---
@@ -198,19 +198,19 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### Muller helps Vancouver Whitecaps win first MLS Cup
+### New Zealand lead despite another Head century
 
-*2026-12-19 07:34*
+*2026-12-19 10:21*
 
-Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.
+Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.
 
 
 ---
-### Second Test evenly poised after Head hits 151 - Australia v New Zealand scorecard
+### Muller and Gauld help Vancouver win first MLS Cup
 
-*2026-12-17*
+*2026-12-19 10:38*
 
-Latest scorecard as Australia face New Zealand in the second Test in Adelaide.
+Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.
 
 
 ---

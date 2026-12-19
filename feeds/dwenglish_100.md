@@ -8,7 +8,7 @@ While hosting South Korea's president, US President Donald Trump said he expecte
 
 
 ---
-### China 'Dune' premier canceled amid rumored costume furore
+### China 'Dune' premiere canceled amid rumored costume furore
 
 *2026-12-19 08:53*
 

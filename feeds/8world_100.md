@@ -1,3 +1,25 @@
+### 德国高速列车与汽车在平交道口相撞 造成两人死亡
+
+*2026-12-19 18:46｜8world*
+
+德国一列高速列车同一辆汽车在铁路平交道口相撞，造成两人死亡。《法新社》报道，事发地点是首都柏林附近的波茨坦市（Potsdam）一带。警方说，两名死者都是汽车上的乘客，列车上所有人员都安然无恙。连接柏林和汉诺威的铁路干线正在进行翻修工程，列车因此改道行驶，事故就发生在替代路线上。这条铁路干线是连接德国东西部的重要交通通道。事发原因仍有待调查。警方发言人表示，发生事故的铁路路段已关闭，预计需要几天才能恢复通车。事故正值圣诞节假期出行高峰，不少德国民众乘搭火车返乡同家人团聚，而这条经汉诺威连接柏林和德国西部的铁路路线，是许多民众出行的主要通道之一。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_184602.png?w=800&ssl=1&quality=75" alt="德国高速列车。（图：法新社）"></div><p align="center"><em>德国高速列车。（图：法新社）</em></p>
+
+德国一列高速列车同一辆汽车在铁路平交道口相撞，造成两人死亡。
+
+《法新社》报道，事发地点是首都柏林附近的波茨坦市（Potsdam）一带。
+
+警方说，两名死者都是汽车上的乘客，列车上所有人员都安然无恙。
+
+连接柏林和汉诺威的铁路干线正在进行翻修工程，列车因此改道行驶，事故就发生在替代路线上。这条铁路干线是连接德国东西部的重要交通通道。事发原因仍有待调查。
+
+警方发言人表示，发生事故的铁路路段已关闭，预计需要几天才能恢复通车。
+
+事故正值圣诞节假期出行高峰，不少德国民众乘搭火车返乡同家人团聚，而这条经汉诺威连接柏林和德国西部的铁路路线，是许多民众出行的主要通道之一。
+
+
+---
 ### BTS马国演唱会后有人染流感冠病 马国卫生部：未必在现场感染
 
 *2026-12-19 17:12｜8world*
@@ -12,7 +34,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_171353.png%3Fitok%3DYceZ4U9A&q=75" alt="韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_171353.png?w=800&ssl=1&quality=75" alt="韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）"></div>
 
 韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）
 
@@ -50,7 +72,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F12%2F2026-10-12t053630z_900757617_rc2e1oa5dwny_rtrmadp_3_iran-crisis-oman-hormuz.jpg%3Fitok%3DPe5q3_Mx&q=75" alt="霍尔木兹海峡。（图：路透社）"></div><p align="center"><em>霍尔木兹海峡。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/12/2026-10-12t053630z_900757617_rc2e1oa5dwny_rtrmadp_3_iran-crisis-oman-hormuz.jpg?w=800&ssl=1&quality=75" alt="霍尔木兹海峡。（图：路透社）"></div><p align="center"><em>霍尔木兹海峡。（图：路透社）</em></p>
 
 据统计，自中东战争爆发以来，霍尔木兹海峡和周边水域的商船，已遭遇至少200起经证实的袭击事件。
 
@@ -65,8 +87,6 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输的石油平均每天达990万桶，相当于战前水平的约58%。
 
 在和平时期，全球约五分之一的海运石油和20%的液化天然气经由霍尔木兹海峡运输。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F1797613816-image.jpg%3Fitok%3DHjXI-oiW&q=75" alt="20261218_Malay_boy_mandarin"></div><p align="center"><em>20261218_Malay_boy_mandarin</em></p>
 
 標籤：伊朗遇袭、Attack on Iran、伊朗、以色列、Strait of Hormuz、霍尔木兹海峡
 
@@ -86,7 +106,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage_-_2026-12-19t172118.945.jpeg%3Fitok%3DDPaCFn88&q=75" alt="永利盛汽车公司执行董事兼新加坡车业公会第一副会长陈侠发受访时指出，近年来，消费者的购车习惯有所改变，不再像过去一样，特意等到农历新年前购买新车或换车，因此佳节对汽车市场买气的带动作用已不如以往明显。（图：曾琬瑜）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/image_-_2026-12-19t172118.945.jpeg?w=800&ssl=1&quality=75" alt="永利盛汽车公司执行董事兼新加坡车业公会第一副会长陈侠发受访时指出，近年来，消费者的购车习惯有所改变，不再像过去一样，特意等到农历新年前购买新车或换车，因此佳节对汽车市场买气的带动作用已不如以往明显。（图：曾琬瑜）"></div>
 
 永利盛汽车公司执行董事兼新加坡车业公会第一副会长陈侠发受访时指出，近年来，消费者的购车习惯有所改变，不再像过去一样，特意等到农历新年前购买新车或换车，因此佳节对汽车市场买气的带动作用已不如以往明显。（图：曾琬瑜）
 
@@ -114,7 +134,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_3.35.05_pm.png%3Fitok%3DRMQOzWUx&q=75" alt="男子饮酒后吃榴莲在度假村死亡，死因仍在调查中。（图：泰国头条新闻）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_at_3.35.05_pm.png?w=800&ssl=1&quality=75" alt="男子饮酒后吃榴莲在度假村死亡，死因仍在调查中。（图：泰国头条新闻）"></div>
 
 男子饮酒后吃榴莲在度假村死亡，死因仍在调查中。（图：泰国头条新闻）
 
@@ -138,7 +158,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_selected_respiratory_samples_that_test_positive_for_respiratory_viruses_are_then_prepared_for_whole_genome_sequencing.jpg%3Fitok%3DkulPtlca&q=75" alt="部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_selected_respiratory_samples_that_test_positive_for_respiratory_viruses_are_then_prepared_for_whole_genome_sequencing.jpg?w=800&ssl=1&quality=75" alt="部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）"></div>
 
 部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）
 
@@ -148,13 +168,13 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 记者走访位于直落布兰雅的钟伊诊所，家庭医生透露，这个月平均每天接诊30到50名急性上呼吸道感染病患，比上个月多约三成。 医生每天会从出现高烧、肌肉酸痛等较严重症状的病患中，在征得他们同意后，采集一至五份样本，送往传染病管理局的国家公共卫生实验室检测。 钟荣康医生说：“通过检测，诊所能够了解周边社区有哪些病毒正在流行，以及哪些病毒的感染情况有上升趋势，从而提前做好防范措施，包括确保药物供应充足。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_collecting_sample.jpg%3Fitok%3DzrfAydct&q=75" alt="国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_collecting_sample.jpg?w=800&ssl=1&quality=75" alt="国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）"></div>
 
 国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）
 
 全国急性呼吸道感染监测计划的前身，是冠病疫情暴发前在指定综合诊疗所和全科诊所推行的类流感病例哨点监测计划。计划在2022年5月扩大监测范围，将出现不同呼吸道症状的病患纳入计划。 目前，全岛有超过260家综合诊疗所和全科诊所参与这项计划，过去两年平均每周采集300份样本。 到参与计划的诊所求医、符合条件的急性呼吸道感染病患，可能被随机选中接受聚合酶链式反应检测（PCR）。病患可自行决定是否参与，病患和诊所都无须承担检测费用。 计划涵盖各年龄层，包括新加坡公民、永久居民，以及工作准证和就业准证持有者。检测的主要目的是进行公共卫生监测，而非为个别病患提供诊断或治疗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_multiplex_molecular_testing.jpg%3Fitok%3D4VKdOOkd&q=75" alt="通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_multiplex_molecular_testing.jpg?w=800&ssl=1&quality=75" alt="通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）"></div>
 
 通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）
 
@@ -180,7 +200,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gMx5ZG5M--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F24%2Fw_3.jpg%3Fitok%3DdK5wg2LQ&q=75" alt="美国麻疹检测中心。（图：路透社）"></div><p align="center"><em>美国麻疹检测中心。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/s--gMx5ZG5M--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/10/24/w_3.jpg?w=800&ssl=1&quality=75" alt="美国麻疹检测中心。（图：路透社）"></div><p align="center"><em>美国麻疹检测中心。（图：路透社）</em></p>
 
 美国正面对35年来最严重的麻疹疫情，当地今年通报的麻疹病例超过9000起，麻疹相关死亡人数达22人。
 
@@ -216,7 +236,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_16.25.44.jpeg%3Fitok%3DYo85rf0s&q=75" alt="下午4点21分的兀兰关卡交通情况。（截图：Checkpoint.sg）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/whatsapp_image_2026-12-19_at_16.25.44.jpeg?w=800&ssl=1&quality=75" alt="下午4点21分的兀兰关卡交通情况。（截图：Checkpoint.sg）"></div>
 
 下午4点21分的兀兰关卡交通情况。（截图：Checkpoint.sg）
 
@@ -233,6 +253,10 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 由于圣诞节和元旦假期适逢年底学校假期，移民与关卡局预计从下个星期四（24日）到明年1月4日，兀兰和大士关卡将持续出现交通拥堵的情况。
 
 移民与关卡局建议旅客在出发前先查看交通状况，并关注当局的Facebook专页，以获取最新消息。
+
+移民与关卡局下午6点再度在Facebook发贴文说，受马来西亚方向车流回堵影响，兀兰关卡出境交通仍然繁忙。
+
+根据checkpoint.sg手机应用程序，截至下午6点11分，从兀兰关卡出境到马来西亚预计车程为140分钟。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2Fscreenshot-2026-11-05-163724.png%3Fitok%3DezbklNG4&q=75" alt="圣诞节和元旦假期 兀兰和大士关卡料持续拥堵"></div><p align="center"><em>圣诞节和元旦假期 兀兰和大士关卡料持续拥堵</em></p>
 
@@ -254,7 +278,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2Fscreenshot_2026-11-22_131402.png%3Fitok%3DYHHEw3rK&q=75" alt="马来西亚国民阵线主席阿末扎希。（图：CNA/Fadza Ishak）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/22/screenshot_2026-11-22_131402.png?w=800&ssl=1&quality=75" alt="马来西亚国民阵线主席阿末扎希。（图：CNA/Fadza Ishak）"></div>
 
 马来西亚国民阵线主席阿末扎希。（图：CNA/Fadza Ishak）
 
@@ -288,7 +312,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_163302.png%3Fitok%3Drq3HGCjo&q=75" alt="马国数码支付服务。（图：当今大马）"></div><p align="center"><em>马国数码支付服务。（图：当今大马）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_163302.png?w=800&ssl=1&quality=75" alt="马国数码支付服务。（图：当今大马）"></div><p align="center"><em>马国数码支付服务。（图：当今大马）</em></p>
 
 鉴于金融领域面临的网络安全威胁加剧，马来西亚银行和金融机构宣布，暂时将部分数码支付服务的单笔交易金额上限设为1万令吉（约3111新元）。
 
@@ -324,7 +348,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_161756.png%3Fitok%3DuWQxaFwe&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_161756.png?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国黑龙江省哈尔滨市发生濒死病猪遭非法屠宰和销售的事件，中国国务院食品安全委员会办公室等四个部门约谈哈尔滨市政府主要负责人，要求彻查事件，严惩违法犯罪行为。
 
@@ -358,47 +382,13 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_3.31.37_pm.png%3Fitok%3DVqSDkkhG&q=75" alt="智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_at_3.31.37_pm.png?w=800&ssl=1&quality=75" alt="智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）"></div>
 
 智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）
 
 智利法院星期五（18日）裁定七名前消防员及林业官员纵火罪名成立，分别判处20年至38年监禁。七人涉及2024年2月造成138人死亡的严重森林大火。 英国广播公司（BBC）报道，这场火灾是智利史上死亡人数最多的森林大火，重创中部沿海城市维尼亚德尔马、瓦尔帕莱索及附近的基尔普埃，造成超过两万人无家可归。 经过长达45天的审讯，瓦尔帕莱索法院裁定七名被告蓄意纵火导致他人死亡，并参与犯罪组织。检方原本要求判处终身监禁，但法院没有采纳，另外两名被告则获判无罪。 目前尚不清楚七人是否会上诉。 调查人员早前怀疑，部分被告纵火是为了赚取更多加班费；检察官奥索尔丹则指出，另一些人似乎对纵火着迷，甚至将放火视为生活方式。 检方表示，案发时有多处火点几乎同时出现，强风和高温令火势迅速蔓延。调查人员也曾在其中一名嫌犯家中发现疑似用于纵火的材料。 这场大火是本世纪全球第二严重的森林火灾，仅次于2009年澳大利亚维多利亚州造成超过170人死亡的林火。
 
 標籤：消防员、firefighter、蓄意纵火、set fire、智利、chile
-
-
----
-### 驻日美军再有士兵涉酒驾被捕 新措施成效受质疑
-
-*2026-12-19 16:04｜8world*
-
-摘要：一名29岁驻日美军士兵19日凌晨涉嫌在冲绳市酒驾，被当地警方当场逮捕。
-
-嫌疑人呼气酒精检测超标，但否认酒驾，称以为自己已酒醒；车上还有另一名美军士兵。
-
-驻日美军本月刚收紧非执勤时间行为准则，限制午夜至清晨基地外饮酒和低阶士兵外出，此案引发对新措施成效的质疑。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_160444.png%3Fitok%3DlJuRkUqv&q=75" alt="日美联合巡逻中。（图：共同社）"></div><p align="center"><em>日美联合巡逻中。（图：共同社）</em></p>
-
-又有一名驻日美军士兵涉嫌酒驾被捕。他可能违反驻日美军早前修订的非执勤时间行为准则，引发外界对新措施成效的质疑。
-
-《共同网》报道，这名29岁的美军士兵今天(19日）凌晨1点15分左右，涉嫌在冲绳市酒后驾驶，被当地警方当场逮捕。车上当时还有另一名美军士兵。
-
-警方表示，嫌疑人的呼气酒精检测结果超标。不过，他否认酒驾，声称当时以为自己已经酒醒。
-
-鉴于驻日美军人员接连涉及抢劫杀人和酒驾等案件，驻日美军这个月修订非执勤时间行为准则，以防止类似事件再次发生。
-
-根据新规定，所有驻日美军军人原则上不得在午夜12点到清晨5点之间在军事基地外饮酒，军阶较低的士兵也不得在这段时间外出。
-
-美军和冲绳市警方昨天（18日）深夜到今天（19日）凌晨，在当地街区展开新规定实施以来的首次日美联合巡逻。日本外交部副部长堀井岩也参与了巡逻。
-
-冲绳县警方也在当地道路设卡检查，涉事美军士兵就是在接受检查时被捕的。
-
-標籤：美军士兵、酒驾、冲绳、Okinawa
 
 
 ---
@@ -1018,6 +1008,40 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 
 ---
+### 驻日美军再有士兵涉酒驾被捕 新措施成效受质疑
+
+*2026-12-19 16:04｜8world*
+
+摘要：一名29岁驻日美军士兵19日凌晨涉嫌在冲绳市酒驾，被当地警方当场逮捕。
+
+嫌疑人呼气酒精检测超标，但否认酒驾，称以为自己已酒醒；车上还有另一名美军士兵。
+
+驻日美军本月刚收紧非执勤时间行为准则，限制午夜至清晨基地外饮酒和低阶士兵外出，此案引发对新措施成效的质疑。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_160444.png?w=800&ssl=1&quality=75" alt="日美联合巡逻中。（图：共同社）"></div><p align="center"><em>日美联合巡逻中。（图：共同社）</em></p>
+
+又有一名驻日美军士兵涉嫌酒驾被捕。他可能违反驻日美军早前修订的非执勤时间行为准则，引发外界对新措施成效的质疑。
+
+《共同网》报道，这名29岁的美军士兵今天(19日）凌晨1点15分左右，涉嫌在冲绳市酒后驾驶，被当地警方当场逮捕。车上当时还有另一名美军士兵。
+
+警方表示，嫌疑人的呼气酒精检测结果超标。不过，他否认酒驾，声称当时以为自己已经酒醒。
+
+鉴于驻日美军人员接连涉及抢劫杀人和酒驾等案件，驻日美军这个月修订非执勤时间行为准则，以防止类似事件再次发生。
+
+根据新规定，所有驻日美军军人原则上不得在午夜12点到清晨5点之间在军事基地外饮酒，军阶较低的士兵也不得在这段时间外出。
+
+美军和冲绳市警方昨天（18日）深夜到今天（19日）凌晨，在当地街区展开新规定实施以来的首次日美联合巡逻。日本外交部副部长堀井岩也参与了巡逻。
+
+冲绳县警方也在当地道路设卡检查，涉事美军士兵就是在接受检查时被捕的。
+
+標籤：美军士兵、酒驾、冲绳、Okinawa
+
+
+---
 ### 美国收紧索马里移民政策 逾4000名难民或被驱逐出境
 
 *2026-12-19 15:58｜8world*
@@ -1032,7 +1056,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F16%2Fezgif.com-webp-to-jpg-converter-7.jpg%3Fitok%3DRmJDSacl&q=75" alt="美国白宫。（图：路透社）"></div><p align="center"><em>美国白宫。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/16/ezgif.com-webp-to-jpg-converter-7.jpg?w=800&ssl=1&quality=75" alt="美国白宫。（图：路透社）"></div><p align="center"><em>美国白宫。（图：路透社）</em></p>
 
 美国进一步收紧针对索马里移民的政策，超过4000名尚未取得美国合法永久居民身份的索马里难民可能被驱逐出境。
 
@@ -1068,7 +1092,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_153212.png%3Fitok%3Dk9Pn4FiK&q=75" alt="南美洲国家厄瓜多尔发生严重洪灾。（图：法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_153212.png?w=800&ssl=1&quality=75" alt="南美洲国家厄瓜多尔发生严重洪灾。（图：法新社）"></div>
 
 南美洲国家厄瓜多尔发生严重洪灾。（图：法新社）
 
@@ -1108,7 +1132,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F063_2303474600.jpg%3Fitok%3DIZDh9m27&q=75" alt="美国白宫。（图：法新社）"></div><p align="center"><em>美国白宫。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/04/063_2303474600.jpg?w=800&ssl=1&quality=75" alt="美国白宫。（图：法新社）"></div><p align="center"><em>美国白宫。（图：法新社）</em></p>
 
 据报道，美国白宫绕过国会审批程序，批准向以色列出售总值60亿美元的武器。
 
@@ -2594,7 +2618,7 @@ English Premier League
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro1.jpg%3Fitok%3DUhSeyKUv&q=75" alt="（图：1910 Bistro）"></div><p align="center"><em>（图：1910 Bistro）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_1910-bistro1.jpg?w=800&ssl=1&quality=75" alt="（图：1910 Bistro）"></div><p align="center"><em>（图：1910 Bistro）</em></p>
 
 藏身新加坡植物园绿意深处的标志性黑白洋房E.J.H. Corner House迎来新篇章！曾是高级餐饮场所的百年建筑，如今化身休闲餐酒馆1910 Bistro，让食客在葱郁美景中轻松享受美酒佳肴。
 
@@ -2602,15 +2626,15 @@ English Premier League
 
 建于1910年的双层黑白洋房，原是植物园副园长的住所，以英国植物学家Edred John Henry Corner命名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro2.jpg%3Fitok%3DnxoEF3AD&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_1910-bistro2.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro4.jpg%3Fitok%3DOkZXhYam&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_1910-bistro4.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro3.jpg%3Fitok%3DRF0YcgXT&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_1910-bistro3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro5.jpg%3Fitok%3DWoEJnwjm&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_1910-bistro5.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro6.jpg%3Fitok%3DHbM97SDI&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_1910-bistro6.jpg?w=800&ssl=1&quality=75"></div>
 
 餐厅装潢以一对虚构的多元族裔情侣Rom和Jules为灵感，名字取自罗密欧与朱丽叶。复古藤椅、尼泊尔手工编织地毯及风格各异的艺术藏品，营造温馨居家氛围，还有两个浪漫情侣雅座，营造私密浪漫的用餐氛围。
 
@@ -2620,17 +2644,17 @@ English Premier League
 
 餐饮团队特地走访墨尔本和槟城研发菜单，将东南亚饮食特色、殖民时期饮食文化与澳式餐饮创意融为一体，主打适合多人分食的料理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro-lime-cured-kingfish.jpg%3Fitok%3DUy3JCtKV&q=75" alt="Lime Cured Kingfish（图：1910 Bistro）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_1910-bistro-lime-cured-kingfish.jpg?w=800&ssl=1&quality=75" alt="Lime Cured Kingfish（图：1910 Bistro）"></div>
 
 Lime Cured Kingfish（图：1910 Bistro）
 
 开胃小食有搭配秘制酱汁的鲜虾脆饼（Fresh Shrimp ‘Cracker’, $14）、仁当和牛粒（Rendang Steak Bites, $26），以及佐以椰子青柠酱汁、泰式酸辣酱和膨化米粒的青柠腌鰤鱼（Lime Cured Kingfish, $21）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro-steamed-murray-cod.jpg%3Fitok%3DuLiOBayv&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_1910-bistro-steamed-murray-cod.jpg?w=800&ssl=1&quality=75"></div>
 
 主菜包括搭配姜和怡保甜酱油的清蒸澳洲墨瑞鳕鱼（Steamed Murray Cod, $48）、佐以印度风味菠菜泥和薄荷酱的旁遮普式炭烤鸡（Punjabi Charcoal Poulet, $38），以及融入砂拉越胡椒、怡保酱油和蚝油的镬香牛柳炒粿条（Beef Tenderloin Wok Charred Rice Noodles, $35）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro-noodles.jpg%3Fitok%3DBJTWKd76&q=75" alt="Beef Tenderloin Wok Charred Rice Noodles（图：1910 Bistro）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_1910-bistro-noodles.jpg?w=800&ssl=1&quality=75" alt="Beef Tenderloin Wok Charred Rice Noodles（图：1910 Bistro）"></div>
 
 Beef Tenderloin Wok Charred Rice Noodles（图：1910 Bistro）
 
@@ -2638,7 +2662,7 @@ Beef Tenderloin Wok Charred Rice Noodles（图：1910 Bistro）
 
 甜品同样精彩，有酒香苏吉蛋糕Suzie’s Boozy Sugee Cake（$15）、焦糖炙烧香蕉配冰淇淋Pisang Brûlée À La Mode（$15），以及搭配太妃糖酱和法式香草冰淇淋的姜味椰枣布丁Ginger & Palm Date Pudding（$15）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_1910-bistro-the-1910-negroni.jpg%3Fitok%3DoX9gCp6V&q=75" alt="The 1910 Negroni（图：1910 Bistro）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_1910-bistro-the-1910-negroni.jpg?w=800&ssl=1&quality=75" alt="The 1910 Negroni（图：1910 Bistro）"></div>
 
 The 1910 Negroni（图：1910 Bistro）
 
@@ -2680,7 +2704,7 @@ Galaxy AI加入My FanCam与Photo Assist，可自动追踪指定偶像并快速�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_galaxyzfold8_03.jpg%3Fitok%3DNrHMTnQV&q=75" alt="（图：Samsung）"></div><p align="center"><em>（图：Samsung）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_galaxyzfold8_03.jpg?w=800&ssl=1&quality=75" alt="（图：Samsung）"></div><p align="center"><em>（图：Samsung）</em></p>
 
 折叠手机不再只是追求大屏幕，轻薄、便携与实用性同样重要。Samsung打造的Galaxy Z Fold8采用全新的宽幅折叠设计，除了改善机身比例与握持手感，更结合多任务处理及Galaxy AI功能，让工作、娱乐、内容创作甚至追星体验更加便利。
 
@@ -2696,7 +2720,7 @@ Galaxy Z Fold8配备5.5inch外屏及7.6inch内屏，双屏幕均采用Dynamic AM
 
 对追星族而言，不妨一边观看偶像的视频，一边浏览社交媒体上的最新动态，同时与朋友分享追星资讯，无须频繁切换应用程序。工作时也能同步阅读资料、修改文稿及回复讯息，提高效率。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261218_ent_galaxyzfold8_02.jpg%3Fitok%3DbQM6q3-E&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261218_ent_galaxyzfold8_02.jpg?w=800&ssl=1&quality=75"></div>
 
 追星族值得关注的另一项功能，是Galaxy AI的My FanCam。拍摄舞台表演时，可先将所有表演者收入镜头，之后在手机相册中选定自己喜欢的偶像，系统便能自动追踪指定人物、重新构图，并根据用户选择的画面比例生成以该人物为主角的视频，减少后期剪辑的繁琐步骤。
 
@@ -2714,13 +2738,13 @@ Galaxy Z Fold8配备两颗5000万像素后置镜头，分别为广角及超广�
 
 详情： www.samsung.com/sg/smartphones/galaxy-z-fold8/buy
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F22%2F20260722_ent_samsung_01.png%3Fitok%3DlQllNpAn&q=75" alt="Samsung折叠机玩出新花样，全新尺寸Galaxy Z Fold8登场！"></div><p align="center"><em>Samsung折叠机玩出新花样，全新尺寸Galaxy Z Fold8登场！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/22/20260722_ent_samsung_01.png?w=800&ssl=1&quality=75" alt="Samsung折叠机玩出新花样，全新尺寸Galaxy Z Fold8登场！"></div><p align="center"><em>Samsung折叠机玩出新花样，全新尺寸Galaxy Z Fold8登场！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F26%2F20260226_ls_samsung-galaxy-s26_01.jpg%3Fitok%3Dm_4gLhnZ&q=75" alt="20260226 ls samsung-galaxy-s26 01"></div><p align="center"><em>20260226 ls samsung-galaxy-s26 01</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/26/20260226_ls_samsung-galaxy-s26_01.jpg?w=800&ssl=1&quality=75" alt="20260226 ls samsung-galaxy-s26 01"></div><p align="center"><em>20260226 ls samsung-galaxy-s26 01</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F02%2F20251202_ent_samsung-galaxy-z_trifold_02_1.jpg%3Fitok%3D8DgCL5cr&q=75" alt="便携、超大屏幕两把抓！Samsung Galaxy Z TriFold将在本地上市"></div><p align="center"><em>便携、超大屏幕两把抓！Samsung Galaxy Z TriFold将在本地上市</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/02/20251202_ent_samsung-galaxy-z_trifold_02_1.jpg?w=800&ssl=1&quality=75" alt="便携、超大屏幕两把抓！Samsung Galaxy Z TriFold将在本地上市"></div><p align="center"><em>便携、超大屏幕两把抓！Samsung Galaxy Z TriFold将在本地上市</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F05%2F20250905_ls_samsung-galaxy-s25-fe_01.jpg%3Fitok%3Doz2hMI3j&q=75" alt="Samsung公布4新品，“亲民版”Galaxy S25 FE来了！"></div><p align="center"><em>Samsung公布4新品，“亲民版”Galaxy S25 FE来了！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/05/20250905_ls_samsung-galaxy-s25-fe_01.jpg?w=800&ssl=1&quality=75" alt="Samsung公布4新品，“亲民版”Galaxy S25 FE来了！"></div><p align="center"><em>Samsung公布4新品，“亲民版”Galaxy S25 FE来了！</em></p>
 
 ---
 
@@ -2754,19 +2778,19 @@ Galaxy Z Fold8配备两颗5000万像素后置镜头，分别为广角及超广�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli6.jpg%3Fitok%3DGu8MpESb&q=75" alt="（图：M Experience）"></div><p align="center"><em>（图：M Experience）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli6.jpg?w=800&ssl=1&quality=75" alt="（图：M Experience）"></div><p align="center"><em>（图：M Experience）</em></p>
 
 想走进《千与千寻》的神隐世界，与龙猫在雨中等巴士，或是到《幽灵公主》的神秘森林寻找可爱的小精灵？吉卜力迷不用飞日本，在新加坡就能开启一场奇幻冒险！
 
 吉卜力沉浸式展览“The Story of Studio Ghibli”昨天（18日）起在滨海湾花园正式登场，展期持续至2027年7月4日。吉卜力工作室联合创办人兼制作人铃木敏夫也亲临新加坡出席开幕仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli5.jpg%3Fitok%3Dx_8xe18Z&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli5.jpg?w=800&ssl=1&quality=75"></div>
 
 占地近3500平方米的展览重现12个吉卜力动画电影世界，结合动态机械装置、多媒体投影及互动体验，让观众不再只是银幕前的旁观者，而是摇身一变，成为动画世界里的主角。
 
 从《千与千寻》、《龙猫》、《幽灵公主》，到《风之谷》、《魔女宅急便》、《哈尔的移动城堡》、《悬崖上的金鱼姬》及《苍鹭与少年》等经典作品，熟悉的角色与场景一一跃出银幕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli.jpg%3Fitok%3DeyohOwRU&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli.jpg?w=800&ssl=1&quality=75"></div>
 
 还记得千寻误闯神灵世界时，那座气势磅礴的汤屋吗？
 
@@ -2782,7 +2806,7 @@ Galaxy Z Fold8配备两颗5000万像素后置镜头，分别为广角及超广�
 
 龙猫迷还可探索猫巴士、穿越以小梅邂逅两只小龙猫为灵感打造的森林隧道，以及欣赏细致还原小月和小梅住家的微缩模型，细细寻找电影里的熟悉元素。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli3.jpg%3Fitok%3Do3-Hn4-k&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli3.jpg?w=800&ssl=1&quality=75"></div>
 
 走进《幽灵公主》的神秘杉树林，小心留意树木之间，说不定有一群小精灵正在偷偷观察你！
 
@@ -2790,7 +2814,7 @@ Galaxy Z Fold8配备两颗5000万像素后置镜头，分别为广角及超广�
 
 脚下也藏着小惊喜！随着观众迈开脚步，地面会泛起阵阵涟漪，配合大面积投影营造的森林景致，仿佛真的踏入一个万物皆有灵性的奇幻世界。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli4.jpg%3Fitok%3D143PAMLs&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli4.jpg?w=800&ssl=1&quality=75"></div>
 
 这回见到无脸男，不必担心被他吞进肚子里，还能向他求个好彩头！
 
@@ -2800,7 +2824,7 @@ Galaxy Z Fold8配备两颗5000万像素后置镜头，分别为广角及超广�
 
 不妨把这份来自吉卜力世界的祝福带回家，作为迎接新一年的特别纪念！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ls_the-story-of-studio-ghibli2.jpg%3Fitok%3D1pnm4C3s&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ls_the-story-of-studio-ghibli2.jpg?w=800&ssl=1&quality=75"></div>
 
 吉卜力周边收藏控注意！配合展览开幕，主办方特别携手日本服饰品牌UNIQLO推出集章活动，让观众在探索动画世界之余，也能体验寻宝乐趣。
 
@@ -2810,13 +2834,13 @@ Galaxy Z Fold8配备两颗5000万像素后置镜头，分别为广角及超广�
 
 The Story of Studio Ghibli 日期： 12月18日 - 2027年7月4日 时间： 11am – 7pm 地点： West Lawn, Gardens by the Bay（18 Marina Gardens Drive, Singapore 018953） 票价： • 新加坡公民及永久居民：成人$39，优惠票$29 • 普通门票（非高峰时段）：成人$49，优惠票$43 • 普通门票（高峰时段）：成人$55，优惠票$49 优惠票适用于65岁及以上年长者，以及3岁至12岁儿童。 购票及详情： https://storyofstudioghibli.com
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F12%2F20260912_ls_travel_studio_ghibli_singapore.jpg%3Fitok%3DcnppXmcq&q=75" alt="沉浸式展览“The Story of Studio Ghibli” 新加坡滨海湾花园全球首展"></div><p align="center"><em>沉浸式展览“The Story of Studio Ghibli” 新加坡滨海湾花园全球首展</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/12/20260912_ls_travel_studio_ghibli_singapore.jpg?w=800&ssl=1&quality=75" alt="沉浸式展览“The Story of Studio Ghibli” 新加坡滨海湾花园全球首展"></div><p align="center"><em>沉浸式展览“The Story of Studio Ghibli” 新加坡滨海湾花园全球首展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2F20260716_ls_japan_main.jpg%3Fitok%3D0RmNTrhD&q=75" alt="从PokéPark到Ghibli Park，日本10大人气景点抢票攻略"></div><p align="center"><em>从PokéPark到Ghibli Park，日本10大人气景点抢票攻略</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/16/20260716_ls_japan_main.jpg?w=800&ssl=1&quality=75" alt="从PokéPark到Ghibli Park，日本10大人气景点抢票攻略"></div><p align="center"><em>从PokéPark到Ghibli Park，日本10大人气景点抢票攻略</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F25%2F20241025_ls_studio-ghibli-adventure-stamp-trail_03.jpg%3Fitok%3D_-Uz-xUB&q=75" alt="到MBS探寻Studio Ghibli的踪迹！"></div><p align="center"><em>到MBS探寻Studio Ghibli的踪迹！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/25/20241025_ls_studio-ghibli-adventure-stamp-trail_03.jpg?w=800&ssl=1&quality=75" alt="到MBS探寻Studio Ghibli的踪迹！"></div><p align="center"><em>到MBS探寻Studio Ghibli的踪迹！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F03%2F20241003_ls_the-world-of-studio-ghibli_01_0.jpg%3Fitok%3DL27cZpFM&q=75" alt="走进Studio Ghibli的世界 现实与魔法交融"></div><p align="center"><em>走进Studio Ghibli的世界 现实与魔法交融</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/03/20241003_ls_the-world-of-studio-ghibli_01_0.jpg?w=800&ssl=1&quality=75" alt="走进Studio Ghibli的世界 现实与魔法交融"></div><p align="center"><em>走进Studio Ghibli的世界 现实与魔法交融</em></p>
 
 ---
 
@@ -3572,7 +3596,7 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F26%2F20260326_ent_harry-potter3.jpg%3Fitok%3DMCDIAN0y&q=75" alt="“Harry Potter”电视剧预告片曝光，圣诞节就要开播！"></div><p align="center"><em>“Harry Potter”电视剧预告片曝光，圣诞节就要开播！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F09%2F20260909_ent_harrypotter.jpg%3Fitok%3DCYT4Ofv6&q=75" alt="剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！"></div><p align="center"><em>剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/09/20260909_ent_harrypotter.jpg?w=800&ssl=1&quality=75" alt="剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！"></div><p align="center"><em>剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F10%2F20260310_ent_harry-potter-series.jpg%3Fitok%3DppT7le9r&q=75" alt="“Harry Potter”电视剧开拍爆霸凌风波！童星互殴被高层赶出剧组"></div><p align="center"><em>“Harry Potter”电视剧开拍爆霸凌风波！童星互殴被高层赶出剧组</em></p>
 
@@ -3674,7 +3698,7 @@ J.Sheon自2017年凭《街巷》崭露头角，随后以《巷子内》《结果
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DpfnGlSF_&q=75" alt="（图：J.Sheon IG）"></div><p align="center"><em>（图：J.Sheon IG）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_jsheon_01.jpg?w=800&ssl=1&quality=75" alt="（图：J.Sheon IG）"></div><p align="center"><em>（图：J.Sheon IG）</em></p>
 
 由滨海艺术中心呈献的第25届华艺节，将于2027年2月19日至28日登场，以10天的精彩节目欢庆农历新年。适逢火羊年，华艺节2027汇聚多位堪称华人艺术界“历代翘楚”（Greatest Of All Time，简称G.O.A.T.）的艺术家，既有观众熟悉的老朋友，也有首次亮相的新面孔，带来戏剧、音乐、舞蹈及传统艺术等多元节目。
 
@@ -3690,9 +3714,9 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 日期：2027年2月24日（星期三） 时间：7.30pm 地点：滨海艺术中心音乐厅 演出时长：1小时30分钟，无中场休息 票价：$58、$78、$108、$138 购票： www.esplanade.com/huayi
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_chen-liping-mengfm.jpg%3Fitok%3DjVdNQBms&q=75" alt="华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点"></div><p align="center"><em>华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/20261125_ls_chen-liping-mengfm.jpg?w=800&ssl=1&quality=75" alt="华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点"></div><p align="center"><em>华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F02%2F20251202_ent_huayi2026.jpg%3Fitok%3DBAfLqHty&q=75" alt="华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！"></div><p align="center"><em>华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/02/20251202_ent_huayi2026.jpg?w=800&ssl=1&quality=75" alt="华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！"></div><p align="center"><em>华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！</em></p>
 
 ---
 
@@ -3726,9 +3750,9 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261216_ent_bestards.jpg%3Fitok%3DWubzGs9Q&q=75" alt="（图：理想混蛋FB）"></div><p align="center"><em>（图：理想混蛋FB）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261216_ent_bestards.jpg?w=800&ssl=1&quality=75" alt="（图：理想混蛋FB）"></div><p align="center"><em>（图：理想混蛋FB）</em></p>
 
 台湾人气创作乐团理想混蛋带着全新专辑《偶像包袱》回归，将于 12 月 18 日（星期五）在 The Theatre at Mediacorp 举行 “ 不是因为天气晴朗才见面 ” 演唱会。
 
@@ -4201,47 +4225,3 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：唱歌、声带、嗓音、身体退化、老化、老年人、养生
-
-
----
-### 歌声迎圣诞，汤圆庆冬至！海南会馆邀公众欢度温馨星期天
-
-*2026-12-18 12:22｜vibes by 8world*
-
-摘要：新加坡海南会馆将于12月20日（星期日）举办第3场《健康快乐星期天》，地点在新加坡海南会馆，11am-1pm进行，10.30am先带来健康操，入场免费。
-
-活动邀请“海南妹”李雨函和黄金年华冠军歌手韩欣元献唱，让公众在歌声中提前感受圣诞气氛，轻松欢聚。
-
-配合12月22日冬至临近，会馆当天也准备汤圆与出席者分享，借团圆寓意传递温暖，并鼓励公众以音乐、运动和交流共度周末。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_culture_singapore-hainan-hwee-kuan-healthy-happy-sunday.jpeg%3Fitok%3DAxSBo8KH&q=75" alt="（图：李雨函FB、互联网）"></div><p align="center"><em>（图：李雨函FB、互联网）</em></p>
-
-圣诞佳节将至，冬至也即将到来！想在欢快的歌声中感受节日气氛，再与大家一起品尝热腾腾、象征团圆的汤圆吗？新加坡海南会馆诚邀公众前来12月20日（星期天）举行的第3场《健康快乐星期天》歌唱聚会，以歌会友、动起来，在音乐与欢笑中共度充满活力与温情的美好一天。
-
-活动当天10.30am，将先以健康操为大家暖身，欢迎公众一起动起来，伸展筋骨、活络身体，以轻松愉快的运动迎接美好的一天。
-
-接着登场的是精彩歌唱表演，邀请”海南妹”李雨函，以及黄金年华冠军歌手韩欣元倾情献唱。两位歌手将以动听歌声为现场增添欢乐气氛，陪伴大家提前欢庆圣诞，在熟悉的旋律中享受音乐带来的喜悦。
-
-除了健康操和歌声相伴，今年冬至落在12月22日，会馆也特别准备了汤圆，与出席者分享这份节日暖意。汤圆象征团圆、幸福美满，也寄托着对亲友平安、家庭和乐的美好祝愿。
-
-《健康快乐星期天》以健康、音乐和交流为主题，让大家在轻松愉快的氛围中结识朋友、联络情谊。无论是想活动筋骨、欣赏现场演唱，还是与家人朋友共度温馨时光，都欢迎前来参与。
-
-日期： 12月20日（星期日） 时间： 11am-1pm（10.30am开始健身操） 地点： 新加坡海南会馆（47 Beach Rd, #06 01 Kheng Chiu Building, Singapore 189683） 入场免费
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：海南会馆、新加坡海南会馆、Singapore Hainan Hwee Kuan

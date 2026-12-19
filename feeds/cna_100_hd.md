@@ -320,11 +320,281 @@
 
 
 ---
+### 聯合國新任秘書長難產　可能推出看守人選
+
+*2026-12-19 18:34｜更新：2026-12-19 18:42｜陳彥鈞*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/960x646_wmkn_84976386721_0.jpg?w=1200&ssl=1&quality=75" alt="現任聯合國秘書長古特瑞斯將於31日卸任。（路透社）"></div><p align="center"><em>現任聯合國秘書長古特瑞斯將於31日卸任。（路透社）</em></p>
+
+（中央社紐約聯合國總部18日綜合外電報導）一位資深外交官今天表示，聯合國安全理事會（UN Security Council）成員國未能就新任聯合國秘書長人選達成共識，但決定尋求挑選一名看守秘書長來負責組織運作。
+
+路透社報導，巴拿馬駐聯合國大使阿法羅．迪艾爾巴（Eloy Alfaro de Alba）說道，各成員國將於21日再度會面，以了解是否能就任命看守秘書長一事達成共識。
+
+阿法羅．迪艾爾巴是在聯合國安理會成員國開會後發表上述談話，各方正做最後努力尋找接任者，現任秘書長古特瑞斯（Antonio Guterres）任期將於12月31日結束。
+
+聯合國憲章（UN Charter）並未說明如何處理秘書長職位出缺問題，而過往從未有秘書長在任期屆滿時仍然沒有繼任人選的情況。
+
+有3名知情人士指出，在會議期間，來自蓋亞那的聯合國資深官員波拉德（Catherine Pollard）被提出擔任這個看守職務。
+
+其中一位知情人士透露，波拉德若獲任命，初步任期將為2個月。（編譯： 陳彥鈞 ）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：聯合國安全理事會、古特瑞斯
+
+
+---
+### 台南玉井國小校慶　葉志仙返鄉指導社區棒球隊
+
+*2026-12-19 18:14｜更新：2026-12-19 18:21｜楊思瑞*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1350x900_wmky_0_C20261219000124.jpg?w=1200&ssl=1&quality=75" alt="台南市玉井國小19日舉辦122週年校慶活動，在棒壇有傑出成就的校友葉志仙（右2）親自到場指導社區棒球隊小將。中央社記者楊思瑞攝 115年12月19日"></div><p align="center"><em>台南市玉井國小19日舉辦122週年校慶活動，在棒壇有傑出成就的校友葉志仙（右2）親自到場指導社區棒球隊小將。中央社記者楊思瑞攝 115年12月19日</em></p>
+
+（中央社記者 楊思瑞 台南19日電）台南市玉井國小今天舉辦校慶活動，邀請優秀校友回娘家參與「棒球名人堂會客室」活動，葉志仙等「大前輩」現身，還親自指導玉井社區棒球隊小朋友，傳承棒球精神。
+
+活動邀請1969至1974年畢業的玉井國小校友，以及班導師、球隊教練等，還有1996年重新再組訓的棒球隊教練、球員，加上今年成立的「芒果小子」社區棒球隊成員，為校慶活動增加不少話題。
+
+校方指出，1971年台南巨人少棒隊拿到威廉波特世界少棒賽冠軍，出身玉井國小的葉志仙也是其中一員，1972年美和青少棒前往美國奪得世界青少棒賽冠軍，包括投手溫金明在內，有多名球員是玉井國小校友。
+
+葉志仙還曾是1984年洛杉磯奧運棒球銅牌國手，2006年再以總教練身分率領國家隊在杜哈奪下亞運金牌。
+
+現場安排老照片簡報，由球員們分享當年場內、外有趣回憶，葉志仙表示，當年曾經搭計程車前往外地比賽，班導師還四處募集球棒、手套等裝備。
+
+活動最後並由老、中、青三代棒球隊成員共同簽名留念，葉志仙還親自下場指導芒果小子社區棒球隊，小球員相當興奮。（編輯：李亨山）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：葉志仙、台南市
+
+
+---
+### 高雄忠孝國小黑潮巴士游進書海 校長扮耶誕老人同歡
+
+*2026-12-19 18:04｜更新：2026-12-19 18:21｜林巧璉*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1200x900_wmkn_0_C20261219000121.jpg?w=1200&ssl=1&quality=75" alt="高雄市鹽埕區忠孝國小結合海洋教育與節慶美感，18日舉辦「與作家有約」活動，邀請繪本文字創作者謝明芳（後立者）與學童共讀「黑潮旅行團」。（校方提供）中央社記者林巧璉傳真 115年12月19日"></div><p align="center"><em>高雄市鹽埕區忠孝國小結合海洋教育與節慶美感，18日舉辦「與作家有約」活動，邀請繪本文字創作者謝明芳（後立者）與學童共讀「黑潮旅行團」。（校方提供）中央社記者林巧璉傳真 115年12月19日</em></p>
+
+（中央社記者 林巧璉 高雄19日電）高雄市鹽埕區忠孝國小結合海洋教育與節慶美感，18日舉辦「與作家有約」活動，邀請繪本文字創作者謝明芳共讀「黑潮旅行團」，認識海洋生態；校長王上銘也化身耶誕老公公同歡。
+
+校方今天發布新聞稿表示，「黑潮旅行團」以海洋巴士為故事主軸，透過飛魚冒險旅程帶領孩子認識海洋生態，呼應聯合國永續發展目標（SDGs）保育海洋生態、優質教育及減少不平等精神。
+
+校方表示，為營造沉浸式閱讀環境，活動前夕，圖書志工及低年級導師帶領孩子彩繪「黑潮巴士小魚」，並打造色彩繽紛的海洋魚牆。校園中庭則由各班師生共同布置大小耶誕樹，讓海洋閱讀與耶誕美感融入校園生活。
+
+王上銘表示，學校長期推動閱讀及適性美感教育，閱讀結合海洋與美感教育，讓孩子透過故事、創作及互動，把知識轉化為生活體驗，感謝作家及圖書志工團隊投入。
+
+「黑潮旅行團」由財團法人瑞儀教育基金會「Sea you Again 愛海無限行動」、高雄市蒲公英故事閱讀推廣協會及洋洋本屋共同企劃出版，以「海洋巴士」為故事主軸，透過飛魚冒險旅程，帶領孩子認識黑潮與海洋生態。（編輯：李亨山）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：忠孝國小
+
+
+---
+### 公醫賺錢難分紅 陳志鴻：賴總統指示檢討鬆綁績效獎金
+
+*2026-12-19 18:00｜沈佩瑤*
+
+（中央社記者 沈佩瑤 台北19日電）北榮院長陳威明今天指出，北榮營收創新高，更有力量落實「不同工不同酬」；總統府健康台灣推動委員會副召集人陳志鴻補充，總統賴清德已指示將檢討公立醫院績效獎金辦法，研議鬆綁。
+
+中華民國公立醫院協會「從智慧醫院到智慧國力」研討會今天在台北榮民總醫院登場。身兼協會理事長的北榮院長陳威明會前接受媒體聯訪，被問到醫學中心明年將率先實施三班護病比表示，目前北榮沒問題，但不代表別人也沒問題，醫院之間都是一家人會互相協助度過難關，共同配合國家政策。
+
+陳威明指出，北榮不以營利為目的、不衝業績，但在健保點值穩定及「健康台灣深耕計畫」挹注下，今年醫院營收仍創歷史新高，讓院方更有力量落實「不同工不同酬」，照顧第一線醫事人員。
+
+陳志鴻隨後針對公立醫院財務制度補充說明，公立醫院即便營收增加，依法也不能比照私立醫院隨意分紅；公醫體系員工固定本俸由中央統一規定，院長雖能透過績效獎金獎勵同仁，但現行各公立體系的獎金制度均設有嚴格發放上限。
+
+「獎金辦法設有上限，卡死了院長發揮空間。」陳志鴻以過去擔任成大醫院院長的經驗直言，公立醫院依法營運，一旦獎金發放到法定上限，即使盈餘再多也無法再分給員工，這常導致基層同仁產生「醫院賺錢但員工無感」的無力感，不利於延攬並留住人才。
+
+陳志鴻透露，已向賴總統反映公立醫院績效獎金辦法的瓶頸，賴總統近期正式指示要求全盤檢討，研議鬆綁績效獎金的分配，讓院長有更大權限，將盈餘進行合理分配，讓基層員工有感。
+
+這次研討會首創「智慧醫療」政府跨領域治理新模式。陳志鴻以「健康台灣，智慧台灣」專題演講指出，台灣邁入超高齡社會，「智慧醫療」是「無圍牆醫院」最重要的支撐力，醫院等醫療體系不僅是各類智慧醫療創新雛形的臨床驗證場域，更是促進智慧醫療落地應用與產品化的最佳基地。
+
+陳威明演講「從智慧醫院到智慧國力，AI重塑臨床與台灣醫療競爭力」。他表示，台灣擁有世界級醫療體系，更具備半導體、資通訊與人工智慧優勢，下一階段任務，不只是讓醫院更智慧，而是要以智慧醫院帶動智慧醫療產業，結合臨床需求、醫療專業與產業研發，將醫療優勢轉化為產業成長動能。（編輯：龍柏安）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：陳威明、台北榮民總醫院、賴清德、陳志鴻、人工智慧
+
+
+---
+### 李四川公布小內閣名單　4成女性首長、3位八年級生
+
+*2026-12-19 17:51｜黃旭昇*
+
+（中央社記者 黃旭昇 新北19日電）新北市長當選人李四川今天公布小內閣名單，現任副市長劉和然轉任新北捷運公司董事長，延攬台灣民眾黨秘書長周榆修為副市長；女性局處長比例達4成；有3位局長為「八年級生」。
+
+李四川辦公室下午透過新聞稿表示，小內閣名單展現用人唯才、不分顏色、重視女力及青年的精神。已公布的25位局處長中共有10位女性；有3位局長為「八年級生」青年世代，包括青年局長楊智伃、新聞局長吳亮賢、法制局長楊薪頻；延攬市府多位現任政務首長加入小內閣，將延續市政成果，接棒推動新北發展。
+
+兩位副市長分別為前副市長朱惕之及現任台灣民眾黨秘書長周榆修，至於另外1位副市長與觀光旅遊局長人選，將待後續公布。
+
+依據公布的名單，新任市府首長包括：青年局長楊智伃為現任廣播節目主持人，曾任中國國民黨發言人。衛生局長顏鴻章為現任台北榮民總醫院急診部主治醫師，曾任衛生福利部金門醫院院長、彰濱秀傳紀念醫院院長。
+
+交通局長邱俊龍為現任立法院中南部服務中心主任，曾任高雄市府觀光局長。法制局長楊薪頻為現任建業法律事務所合夥律師。農業局長汪昭華為現任農業部林業及自然保育署處長，曾任新北市漁業及漁港事業管理處處長。捷運局長吳國濟為現任新北大眾捷運公司總經理，曾任新北市府交通局主任秘書。
+
+客家局長宋宏璋為現任新北市立插角森林實驗小學校長，曾任新北市林口區興福國小校長。新聞局長吳亮賢曾任報社記者、新北市府新聞局機要專員、國民黨籍立法委員黃建賓國會辦公室主任。
+
+此外，工務局長馮兆麟升任秘書長；3位副秘書長龔雅雯、張其強、林豐裕是現任或卸任者回鍋。
+
+現任副市長劉和然轉任新北捷運公司董事長。新北市議員江怡臻擔任市長辦公室主任。研考會主委錢震宇曾任新北市政府參議。教育局長紀淑娟由研考會主委轉任。社會局長由現任副局長許秀能升任。
+
+文化局長劉冠吟由客家局長轉任。民政局長朱思戎為新莊區公所區長升任。現任城鄉局長黃國峰與地政局長汪禮國，兩人職務對調。秘書處長張䕒育由文化局長轉任。水利局長楊宗珉是現任觀旅局長。工務局長王益翔由捷運局副局長升任。
+
+原職位留任者包括：原住民族行政局長林瑋茜Siku Yaway、財政局長陳榮貴、經濟發展局長盛筱蓉、體育局長洪玉玲、環保局長程大維、勞工局長陳瑞嘉、消防局長陳崇岳。
+
+對於新北市府新人事，現任新聞局長李利貞表示，市長侯友宜完全尊重，且不涉入李四川人事安排，外界不必過度揣測或解讀。
+
+另外，警察局長方仰寧、人事處長林正壹、主計處長吳建國及政風處長許家錦，屬中央、地方「一條鞭」人事，不受影響，將一起宣誓就職。（編輯：吳素柔）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：李利貞、楊宗珉、新北、黃建賓、程大維、陳瑞嘉、陳崇岳、侯友宜、李四川、台灣民眾黨
+
+
+---
+### 中油：21日起汽柴油價格不調整　累計吸收約383億元
+
+*2026-12-19 17:49｜更新：2026-12-19 18:38｜梁家柔*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/2000x1431_wmky_308059618294_0.jpg?w=1200&ssl=1&quality=75" alt="台灣中油公司宣布自21日凌晨零時起至12月27日晚上12時止，汽、柴油價格維持不調整。（中央社檔案照片）"></div><p align="center"><em>台灣中油公司宣布自21日凌晨零時起至12月27日晚上12時止，汽、柴油價格維持不調整。（中央社檔案照片）</em></p>
+
+（中央社記者 梁家柔 台北19日電）台灣中油公司今天宣布，自下週一（21日）凌晨零時起至12月27日晚上12時止，汽、柴油價格維持不調整，分別為92無鉛汽油每公升新台幣31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。
+
+中油表示，國際能源總署（IEA）12月中旬公布油市分析報告，調降明年全球石油預估過剩量，中東海域油輪遇襲事件增加，市場仍擔憂原油供應中斷，國際油價持續震盪。
+
+中油指出，為照顧國內民生與平穩物價，經整體評估，政府擴大貨物稅減徵，汽、柴油分別吸收3.7元及2.1元，且為維持亞鄰最低價並持續執行美伊戰爭專案平穩機制，12月21日至12月27日中油各再加碼吸收0.8元及2.1元，合計汽、柴油各共吸收4.5元及4.2元，國內汽、柴油價格維持不調整。
+
+中油2月28日至12月20日執行專案平穩各項措施，汽、柴油合計擴大吸收約383.2億元；至今國內油價已32度凍漲、6度緩漲。後續將持續掌握國際政經情勢及油品市場供需變化，同時配合政府穩定物價政策滾動檢討。（編輯：楊凱翔）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：物價、國際能源總署、台灣中油公司
+
+
+---
+### TPBL李愷諺致勝抄截　國王退海神奪5連勝登頂
+
+*2026-12-19 17:48｜陳容琛*
+
+（中央社記者 陳容琛 新北19日電）台灣職業籃球大聯盟TPBL新北國王今天靠著後衛李愷諺終場前完成致勝抄截，搭配洋將肯刀爾挹注33分、17籃板，最後以118比113擊敗高雄全家海神，豪取近期5連勝。
+
+國王今天在主場對戰狀況火燙的海神，即便對手上半場送出破聯盟紀錄22次團隊助攻，不過以雙洋將迎敵的國王仍緊咬比分，最後靠著球星李愷諺完成關鍵抄截鎖定戰果，不僅進帳5連勝，戰績更超車海神登上聯盟龍頭寶座。
+
+此役首節開打後，面對海神行雲流水的攻勢，國王在洋將肯刀爾（Kendall Lewis）、李愷諺聯手扛起攻勢情況下，手握6分領先進入中場休息，易籃後甚至擴大至17分差，沒想到決勝節差點被狀元郎賀丹（Adam Hinton）連續飆進三分球丟掉領先，所幸最後仍有驚無險守住勝利。
+
+完成關鍵抄截、並投進2記罰球鎖定戰果的李愷諺，此役攻下本土最高23分，外帶10籃板、4助攻、3抄截，而肯刀爾飆進全場最高33分，另有17籃板、7助攻，而砍將克雷格（Craig Sword）則進帳25分。
+
+國王總教練洪志善賽後接受媒體聯訪時表示，為了應對海神的快速球風，因此選擇以兩名小洋將上陣，而且不僅以勝利作收，還看到一些後面賽季能夠運用的元素，畢竟球隊本土後衛陣容堪稱頂級，「如何嘗試不同的陣容變化是我的課題，至少這場強調的東西有呈現出來。」
+
+致勝功臣李愷諺則提到，目前自身攻擊順位比較後面，角色定位以防守為主，進而帶動進攻，並特別點名替補上陣的新秀潘偉傑，就算僅上場10分鐘，仍展現十足加壓防守，做出很多不像新秀會做的事情，「鼓勵他持續努力。」（編輯：李亨山）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台灣職業籃球大聯盟TPBL、高雄全家海神、新北國王、洪志善、李愷諺
+
+
+---
 ### 埃及IMF融資計畫到期 分析：債務沉重與改革遲緩仍未解
 
 *2026-12-19 17:34｜更新：2026-12-19 17:46｜施婉清*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1244x900_wmky_0_C20261219000112.jpg&q=75" alt="埃及在2016年啟動IMF第一項EFF貸款計畫，並因應計畫條件，在當年11月開始實施浮動匯率。圖為開羅市中心某銀行大樓。中央社記者施婉清開羅攝 115年12月19日"></div><p align="center"><em>埃及在2016年啟動IMF第一項EFF貸款計畫，並因應計畫條件，在當年11月開始實施浮動匯率。圖為開羅市中心某銀行大樓。中央社記者施婉清開羅攝 115年12月19日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1244x900_wmky_0_C20261219000112.jpg?w=1200&ssl=1&quality=75" alt="埃及在2016年啟動IMF第一項EFF貸款計畫，並因應計畫條件，在當年11月開始實施浮動匯率。圖為開羅市中心某銀行大樓。中央社記者施婉清開羅攝 115年12月19日"></div><p align="center"><em>埃及在2016年啟動IMF第一項EFF貸款計畫，並因應計畫條件，在當年11月開始實施浮動匯率。圖為開羅市中心某銀行大樓。中央社記者施婉清開羅攝 115年12月19日</em></p>
 
 （中央社記者 施婉清 開羅19日專電）國際貨幣基金（IMF）近日完成埃及兩項貸款機制審查，並釋出最後一筆資金，使埃及正式結束長達10年的IMF融資週期。外媒與專家分析，埃及雖已度過外匯危機，但沉重債務與國企改革遲緩仍是未解難題。
 
@@ -352,7 +622,7 @@
 
 沙菲強調，埃及政府雖已宣示不再尋求新一輪IMF融資，轉向致力發展「2027至2030年國家經濟轉型計畫」，但最終成敗仍取決於各項經濟指標能否持續改善。（編輯：陳慧萍）1151219
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1471x900_wmky_0_C20261219000113.jpg&q=75" alt="因應IMF貸款條件，埃及國內燃料補貼逐步取消，加上受美伊衝突推升能源進口成本影響，油價也頻繁調漲。圖為開羅市中心某加油站。中央社記者施婉清開羅攝 115年12月19日"></div><p align="center"><em>因應IMF貸款條件，埃及國內燃料補貼逐步取消，加上受美伊衝突推升能源進口成本影響，油價也頻繁調漲。圖為開羅市中心某加油站。中央社記者施婉清開羅攝 115年12月19日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1471x900_wmky_0_C20261219000113.jpg?w=1200&ssl=1&quality=75" alt="因應IMF貸款條件，埃及國內燃料補貼逐步取消，加上受美伊衝突推升能源進口成本影響，油價也頻繁調漲。圖為開羅市中心某加油站。中央社記者施婉清開羅攝 115年12月19日"></div><p align="center"><em>因應IMF貸款條件，埃及國內燃料補貼逐步取消，加上受美伊衝突推升能源進口成本影響，油價也頻繁調漲。圖為開羅市中心某加油站。中央社記者施婉清開羅攝 115年12月19日</em></p>
 
 ---
 
@@ -374,329 +644,11 @@
 
 
 ---
-### 地方公職人員25日宣誓就職　13議員、3鄉鎮長仍在押
-
-*2026-12-19 17:30｜更新：2026-12-19 17:37｜魯鋼駿*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1350x900_wmky_0_C20261217000155.jpg&q=75" alt="內政部人員17日於內政部部務會報後記者會，示範正確的宣誓手勢。（中央社檔案照片）"></div><p align="center"><em>內政部人員17日於內政部部務會報後記者會，示範正確的宣誓手勢。（中央社檔案照片）</em></p>
-
-（中央社台北19日綜合報導）地方公職人員當選人25日宣誓就職，檢方選前到選後持續查賄，目前至少11縣市的13名縣市議員當選人與3名鄉鎮長當選人遭羈押；法務部今天表示，檢察機關不分黨派、客觀中立執法。
-
-法務部告訴中央社記者，今年選舉各檢察機關依選舉查察工作綱領，不分政黨、候選人或相關人員身分，依法律要件及證據標準，循正當法律程序，客觀中立執法，兼顧人權保障及選舉公平，維護司法公信。
-
-新竹市議會人員表示，根據宣誓條例及內政部函釋，議員當選人如果未能如期宣誓就職視同未就職，應由各議會另定日期辦理，最遲須於議會成立大會後第2個定期會結束前完成宣誓，如果仍無法完成，視同缺額。
-
-新竹縣政府民政處說，鄉鎮市長當選人如果未能如期宣誓就職，應於3個月內另定日期辦理，期間由縣政府派員代理；屆期仍未完成宣誓視同缺額，應依法於出缺後3個月內完成補選。
-
-截至目前，16名當選人由於涉賄選案、詐領助理費案與光電案遭羈押。
-
-成功連任的中國國民黨籍台北市議員汪志冰被控涉詐領助理費犯貪污等罪，台灣士林地方法院16日裁准羈押禁見，而獲國民黨提名的宜蘭縣議員當選人黃士駿涉現金賄選，涉違反公職人員選舉罷免法遭羈押。
-
-無黨籍苗栗縣議員楊恭林選舉期間涉現金賄選案，18日遭台灣苗栗地方法院裁准羈押禁見，而國民黨籍彰化縣議會議長謝典霖涉餐敘賄選案遭羈押，羈押期間雖順利連任彰化縣議員，但能否再任議長充滿懸念，國民黨籍彰化縣議員白玉如也涉詐領助理費，18日遭羈押禁見。
-
-連任的無黨籍南投縣議員石慶龍涉賄選遭羈押禁見，而無黨籍雲林縣議員當選人蔡嘉峻（Pisaw Hakaw）也涉賄選案被收押。
-
-國民黨台南市議員當選人翁語含涉違反選罷法及反滲透法等罪嫌遭羈押禁見，而屏東縣議員當選人林國順涉賄選15日被台灣屏東地方法院裁定羈押禁見。
-
-金門縣議員當選人莊勝騏涉賄選遭羈押禁見，國民黨金門縣議員當選人王國代與董家瑋都涉賄選遭羈押禁見，而成功連任的澎湖縣議員陳海山涉賄選等也遭羈押。
-
-鄉鎮長部分，國民黨籍彰化縣線西鄉長當選人黃漢皇與無黨籍屏東縣滿州鄉長當選人古榮福涉賄選遭羈押，而國民黨花蓮縣鳳林鎮長當選人蕭文龍由於光電案遭羈押。（編輯：李明宗）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：謝典霖、詐領助理費、法務部、汪志冰、蕭文龍、公職人員選舉罷免法
-
-
----
-### 桃機一航廈吸菸室滲漏水　機場公司：已通知業者修繕
-
-*2026-12-19 17:30｜葉臻*
-
-桃機一航廈吸菸室滲漏水 機場公司：已通知業者修繕
-
-（中央社記者桃園機場19日電）桃園國際機場股份有限公司今天表示，桃機第一航廈出境3樓A9吸菸室天花板發生滲漏，該區域屬昇恆昌維修管理範圍，已立即通知業者架設圍籬清理積水，並儘速查明原因完成修繕。
-
-機場公司表示，據現場人員研判，漏水原因可能為屋頂防水填縫處老化，加上近期降雨所致；業者已規劃第一航廈A、B兩區吸菸室的設施改善工程，並經審查核可，為避免影響旅客使用，採分區、分階段施工，B區已優先施作，A區預計於本月30日進場。
-
-機場公司表示，已要求業者於改善工程中全面檢視並強化防水設施，避免類似情形再次發生，對於此次造成旅客不便深表歉意，後續也將持續督促業者落實設備巡檢及維護管理。（編輯：李亨山）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：第一航廈、機場公司、桃園國際機場股份有限公司、昇恆昌
-
-
----
-### 陳偉殷出書談挫折與堅持　全力支持自己的孩子打球
-
-*2026-12-19 17:28｜更新：2026-12-19 17:41｜邱祖胤*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000095.jpg&q=75" alt="台灣退役旅外名投陳偉殷（右）19日在台北舉行新書分享會，現場並舉辦簽名活動，感謝球迷購書支持。中央社記者王騰毅攝 115年12月19日"></div><p align="center"><em>台灣退役旅外名投陳偉殷（右）19日在台北舉行新書分享會，現場並舉辦簽名活動，感謝球迷購書支持。中央社記者王騰毅攝 115年12月19日</em></p>
-
-（中央社記者 邱祖胤 台北19日電）已退役的旅美職棒球星陳偉殷今天在台北「博客來書店」舉行個人新書發表會，他並暢談職業生涯中的無助與堅持，也談到支持孩子打球的心路歷程。
-
-由陳偉殷和方祖涵共同著作的「陳偉殷：18.44公尺的堅持,滿身刻痕的生存格調」，這本書不僅是他21年職業生涯的回憶錄，也揭開他在投手丘外的人生歷程。
-
-陳偉殷今天在活動特別提到家人的陪伴很重要，因為一開始父親反對他打球，主要是哥哥曾因打球導致鼻樑斷掉，父親認為這麼危險的運動不該繼續，「爸爸不是真的反對，而是不希望小孩冒險。」但陳偉殷說自己很白目，還是堅持要打棒球。
-
-陳偉殷直到高中才發現，父親其實一直默默在背後關注，「只是爸爸沒打過棒球、不知道怎麼幫忙，只能默默從棒球以外的事情協助。」
-
-陳偉殷說，過去看到同學、學弟們打球，背後都有父親及家人參與，曾讓他感到失落，有了孩子後，覺得自己應該要花更多的時間來陪伴他們，目前小孩在美國社區球隊打球，他都盡量陪伴，「等孩子上高中或大學，再視需要提供不同面向的協助。」
-
-陳偉殷也提到另一半對他的幫助，尤其進入職業比賽後，老婆曾建議他「要多看書、多思考，在球場上或許會有用」，陳偉殷說，讀書的確讓他有更多想法，所以他會告訴孩子，除了打球，「學業也很重要。」
-
-共同作者方祖涵致詞表示，這本書從2016年開始構思，當初設定是陳偉殷的「百勝紀念書」，後來變成「退休紀念書」，但他認為整個過程非常勵志。
-
-方祖涵說，他在陳偉殷身上看到3項成功關鍵，一是對身邊人的感謝，「他有一個讓別人願意幫助他的特質」，就是陳偉殷知道感謝；其次是生活非常規律，有恆心、毅力，知道自己該做什麼；第3是，知道自己不能夠控制的事情就不要去控制，但在自己能夠控制的範圍裡，他要做到最好。
-
-資深球評曾文誠表示，書中最讓他感動是陳偉殷對家庭的情感，畢竟棒球這個行業，不論是球員或周邊相關從業人員，「對家庭都有一份滿滿的愧疚」，但書中提到，陳偉殷某段期間曾創下4連勝，陳偉殷說這4連勝是他跟他太太一起達成的，「那句話我真的超級感動。」
-
-曾文誠也意外發現，陳偉殷在書中談到教練的部分，總會反思「假如自己當總教練會怎麼做？」這也讓曾文誠多了一分期待，「讓我們期待陳總教練。」（編輯：龍柏安）1151219
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000082.jpg&q=75" alt="「陳偉殷：18.44公尺的堅持，滿身刻痕的生存格調」新書分享會19日在台北舉行，退役旅外名將陳偉殷（圖）出席，分享這本集結自身21年職業生涯的回憶錄，也揭開投手丘外的人生歷程。中央社記者王騰毅攝 115年12月19日"></div><p align="center"><em>「陳偉殷：18.44公尺的堅持，滿身刻痕的生存格調」新書分享會19日在台北舉行，退役旅外名將陳偉殷（圖）出席，分享這本集結自身21年職業生涯的回憶錄，也揭開投手丘外的人生歷程。中央社記者王騰毅攝 115年12月19日</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000081.jpg&q=75" alt="退役旅外棒球名投陳偉殷（圖）19日在台北舉行新書分享會，向球迷介紹集結了自身21年職業生涯的回憶錄。中央社記者王騰毅攝 115年12月19日"></div><p align="center"><em>退役旅外棒球名投陳偉殷（圖）19日在台北舉行新書分享會，向球迷介紹集結了自身21年職業生涯的回憶錄。中央社記者王騰毅攝 115年12月19日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：曾文誠、陳偉殷、棒球
-
-
----
-### 冷氣團南下　21日清晨低溫下探11度
-
-*2026-12-19 17:12｜更新：2026-12-19 17:25｜黃巧雯*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x1333_wmky_92016092299334_202612150125000000.jpg&q=75" alt="氣象署表示，這波大陸冷氣團最冷時間點將會是在21日清晨，預計台南以北與宜蘭低溫僅剩攝氏11至14度。圖為台北市信義商圈逛街人潮，民眾穿戴毛帽、圍巾等保暖配件外出。（中央社檔案照片）"></div><p align="center"><em>氣象署表示，這波大陸冷氣團最冷時間點將會是在21日清晨，預計台南以北與宜蘭低溫僅剩攝氏11至14度。圖為台北市信義商圈逛街人潮，民眾穿戴毛帽、圍巾等保暖配件外出。（中央社檔案照片）</em></p>
-
-（中央社記者 黃巧雯 台北19日電）氣象署表示，今晚至明天清晨鋒面通過，降雨明顯，北部留意局部大雨，而大陸冷氣團南下，各地氣溫將明顯下降，最冷時間點將出現在21日清晨，台南以北與宜蘭低溫下探攝氏11度。
-
-今天鋒面在台灣附近發展，交通部中央氣象署預報員張承傳告訴中央社記者，今晚至明天清晨鋒面通過，降雨將最明顯，各地都有雨，其中北部地區有陣雨，慎防局部大雨，中部也有短暫陣雨並留意較大雨勢，其他地區則以局部降雨為主。
-
-張承傳指出，明天白天鋒面逐漸遠離，雨勢漸趨緩，僅北部、東半部、恆春半島、中南部山區有局部短暫雨，中南部平地逐漸轉為多雲，他提到，明晚至21日雨區再縮小，僅桃園以北、東北部有局部短暫雨，花東、恆春半島零星雨，新竹以南則是多雲到晴。
-
-22日大陸冷氣團減弱，張承傳表示，22至24日降雨較少，風向逐漸轉偏東風，其中22日、23日基隆北海岸、東半部、恆春半島有局部降雨，大台北、南部山區也會有零星雨，其他地區多雲到晴；至於24日僅剩基隆北海岸、東半部、恆春半島有局部短暫雨，其他地區多雲到晴。
-
-張承傳指出，25日、26日另一波大陸冷氣團南下，各地天氣又會逐漸轉冷，北部、東半部與恆春半島有局部短暫雨，其他地區多雲到晴，預估屆時冷氣團強度與目前這波類似。
-
-氣溫部分，張承傳表示，明天中部以北、東北部凌晨氣溫17至20度，中午將進一步降到15至17度，入夜後僅剩12至14度，而南部、花東中午約20至23度，晚間也會降到15至17度；此外，預估明天3500公尺以上高山有零星降雪機會。
-
-張承傳指出，這波大陸冷氣團最冷時間點將會是在21日清晨，預計台南以北與宜蘭低溫僅剩11至14度，其他地區15至17度，他提到，21日白天北部、東北部仍持續偏冷，高溫僅15、16度，其他地區高溫將回升至20度左右。
-
-張承傳表示，22日清晨仍較寒冷，加上輻射冷卻作用影響，溫度與21日清晨類似，但白天起氣溫將明顯回升，北部、東北部高溫20至21度，中南部可達25度，而23、24日氣溫將逐日回升，各地低溫17至19度，北部、東半部高溫22至24度，中南部27、28度。（編輯：李亨山）1151219
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1587x1587_wmkn_325911384335_0.jpg&q=75" alt="（圖取自facebook.com/cwa.weather）"></div><p align="center"><em>（圖取自facebook.com/cwa.weather）</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：交通部中央氣象署、輻射冷卻、張承傳、花東、台南、鋒面、恆春半島、宜蘭、大陸冷氣團
-
-
----
-### 沙丘3中國首映取消　中共官媒：涉達賴喇嘛越過紅線
-
-*2026-12-19 17:11｜更新：2026-12-19 17:25｜廖文綺*
-
-（中央社台北19日電）科幻史詩電影「沙丘：第三部」因服裝參考達賴喇嘛在中國引發爭議持續延燒，今天官方微博宣布取消下週的首映禮及相關觀影活動，未公布原因。對此，中共官媒環球時報今天發文提到達賴喇嘛，還引述學者稱，任何涉及分裂勢力的內容都越過紅線，絕不容忍。
-
-「沙丘：第三部」（中國稱沙丘3）原定於31日在中國大陸上映，昨天傳出取消多場19日及20日的試映會。今天沙丘3官方在微博公告，原定於21日及22日舉辦的中國首映禮及相關觀影活動，因活動安排調整，現決定全部取消。
-
-據官方先前公告，沙丘3導演丹尼維勒納夫（Denis Villeneuve）原本將出席21日及22日的中國首映。
-
-沙丘3官方並未公布取消首映的具體原因。但外界猜測，可能是因為該片的服裝設計師韋斯特（Jacqueline West）在接受媒體訪問時透露，男主角「甜茶」提摩西夏勒梅（Timothée Chalamet）在電影中一套長袍「靈感來自她看到的達賴喇嘛的穿著」。
-
-韋斯特在接受美國娛樂週刊「綜藝」（Variety）訪談時還提到：「我想賦予他（男主角）一種憂鬱感，讓他看起來有點像達賴喇嘛——既充滿沉思的氣質，又彷彿肩負著整個世界的重擔。」
-
-對此，環球時報（Global Times）英文版今天報導指出，中國外交部發言人先前曾稱，「達賴喇嘛不是一個單純的宗教人士，而是一個披著宗教外衣從事反華分裂活動的政治流亡者」。
-
-報導引述南京師範大學文化研究員、副教授張鵬表示，所有在中國上映的電影，無論是試映還是正式發行，都必須符合中國的法律、法規和主流文化價值。電影中的元素以及演員的銀幕形象和幕後言論，都可能對電影產生影響。
-
-張鵬強調，「任何涉及分裂勢力、破壞國家統一和領土完整的內容都越過了紅線，絕不容忍」。（編輯： 廖文綺 /楊昇儒）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：環球時報、達賴喇嘛、微博、中國外交部
-
-
----
-### 余家昶紀念牌獻花遭移走　北捷：尊重紀念、已放回原處
-
-*2026-12-19 17:06｜更新：2026-12-19 17:10｜葉蓁芸*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1539x1063_wmkn_470717958036_202601130176000000.jpg&q=75" alt="位於台北車站往M8出口的通道牆面的余家昶紀念牌。（台北捷運公司提供）"></div><p align="center"><em>位於台北車站往M8出口的通道牆面的余家昶紀念牌。（台北捷運公司提供）</em></p>
-
-（中央社記者 葉蓁芸 台北19日電）北捷隨機攻擊案滿1年，有網友指民眾至捷運台北車站的余家昶紀念牌獻花，卻被北捷人員移走。台北捷運公司今天表示，已放回原處，尊重民眾紀念方式，並對余家昶事蹟表達敬佩。
-
-北捷台北車站、中山站周邊去年12月19日發生隨機攻擊事件，引發全國震撼，余家昶當時為阻擋犯嫌而傷重不治。北捷後續在捷運台北車站B1層通往M8出口的通道牆面，設置永久紀念牌。
-
-有網友今天在社群平台Threads發布貼文與照片表示，看見1名婦人到余家昶紀念牌獻花致意並在旁停留，但不久後花束就被北捷人員收走，引發討論。
-
-北捷對此回應，車站人員發現花束後，曾移至詢問處並回報，經請示討論處理情形後，立即依指示擺放回原處。北捷說，尊重民眾紀念表達方式，並對余家昶英勇事蹟表達敬佩之意。（編輯：李亨山）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：余家昶、台北捷運公司、台北車站、中山站
-
-
----
-### AKIRA兌現人生規劃 2027年6月唱進日本武道館
-
-*2026-12-19 17:05｜洪素津*
-
-（中央社記者 洪素津 台北19日電）日本天團EXILE放浪兄弟成員AKIRA迎來入團滿20週年，他宣布6月10日將首度以個人身分登上日本武道館，這恰好也是他20年前初登場的地方。
-
-AKIRA今年除推出首張個人EP「URBAN SAVAGE」，7月起更展開首次個人巡迴演唱會，據新聞稿，AKIRA於18日在東京個人巡演追加公演最終場的安可時段，驚喜宣布將登上日本武道館，他說：「當時就想著，展開個人活動後，有朝一日一定要站上武道館，很高興如今能夠說到做到。」
-
-AKIRA補充說：「武道館對我而言是一切開始的地方，希望這場演出能為20週年做個總結，同時也是另一個起點。」演出除回顧自己的音樂根源，也要超越過去20年的自己。
-
-「EXILE AKIRA LIVE 2027 in BUDOKAN "URBAN SAVAGE"-OCTOPIA-」將於2027年6月10日於東京的日本武道館演出。（編輯：龍柏安）1141219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：日本武道館、AKIRA
-
-
----
-### 賴總統：推AI新十大建設　智慧醫院提升智慧國力
-
-*2026-12-19 16:06｜更新：2026-12-19 16:48｜沈佩瑤*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000071.jpg&q=75" alt="中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（圖）出席並致詞。中央社記者裴禛攝 115年12月19日"></div><p align="center"><em>中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（圖）出席並致詞。中央社記者裴禛攝 115年12月19日</em></p>
-
-（中央社記者 沈佩瑤 台北19日電）總統賴清德今天出席公立醫院協會研討會時表示，台灣共19家醫院入選全球最佳智慧醫院，未來應擴大為國家級動能；政府正推動AI新十大建設，智慧醫院就是智慧國力的一環。
-
-賴總統今天下午出席「中華民國公立醫院協會－從智慧醫院到智慧國力研討會」，他致詞時笑說自己上任3年來每年都參加，若明年獲邀也會來拿個全勤，「如果大家願意更進一步的話，我希望能夠來8年」，讓健康台灣目標更完整落實，現場隨即響起一片熱烈掌聲。
-
-賴總統指出，今年美國「新聞週刊」（Newsweek）公布全球最佳智慧醫院評比，台灣共19家醫院入榜，入選家數居全球第5、亞洲第2，其中5家更躋身全球百大。
-
-「但台灣要成為智慧醫療領先國，不能僅靠少數醫院。」賴總統強調，而是要全國醫療體系共同升級，智慧醫療核心在於整合臨床需求、資訊系統與營運流程，落實實證評估，將單一醫院經驗擴大為國家級生醫產業動能、資料治理與全球健康影響力。
-
-為此，賴總統細數，政府自去年起推動、為期5年、經費新台幣489億元的「健康台灣深耕計畫」，導入生成式AI減輕醫護負擔，並建置次世代數位醫療平台；去年底已有3家機構完成FHIR跨院病歷互通示範，今年目標年底前實現全國醫學中心互通，使台灣成為國際率先落實的國家之一。
-
-賴總統表示，政府將在保障個人隱私及資訊安全的前提下，推動電子病歷標準化，減少民眾跨院就醫不必要的重複檢查，也期盼透過智慧醫療推動五大照護轉型，讓醫院照護延伸至居家社區，打造「無圍牆醫院」，實現以人為中心的全生命週期智慧健康照護。
-
-賴總統也談到「智慧國力」，政府正推動「AI新十大建設」與「智慧國家行動方案」，預計未來10年公私協力投入1000億美元（約新台幣3.3兆元）建置2GW算力，並打造基礎建設，同時落實「均衡台灣」，讓各區域公平獲得算力支持。他說，醫界發展智慧醫院就是建置智慧國力的一環，各行各業攜手合作，台灣在AI時代必能持續佔據領先地位。（編輯：李亨山）1151219
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000070.jpg&q=75" alt="中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（中）由總統府健康台灣推動委員會副召集人陳志鴻（左）等人陪同出席。中央社記者裴禛攝 115年12月19日"></div><p align="center"><em>中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（中）由總統府健康台灣推動委員會副召集人陳志鴻（左）等人陪同出席。中央社記者裴禛攝 115年12月19日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：健康台灣深耕計畫、AI新十大建設、賴清德、新聞週刊
-
-
----
 ### 轉型正義8件教案獲獎　教育部與9大學商討推在地課程
 
-*2026-12-19 17:02｜吳書緯*
+*2026-12-19 17:02｜更新：2026-12-19 18:36｜吳書緯*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1232x900_wmky_0_C20261219000116.jpg?w=1200&ssl=1&quality=75" alt="「2026轉型正義教案徵選」頒獎典禮19日舉行，白色恐怖受難者、作家陳列（右2）頒獎給3位得獎者江伊薇（右1）、劉致萱（左2）與賴靖玟（左1）。中央社記者吳書緯攝 115年12月19日"></div><p align="center"><em>「2026轉型正義教案徵選」頒獎典禮19日舉行，白色恐怖受難者、作家陳列（右2）頒獎給3位得獎者江伊薇（右1）、劉致萱（左2）與賴靖玟（左1）。中央社記者吳書緯攝 115年12月19日</em></p>
 
 （中央社記者 吳書緯 台北19日電）辜寬敏基金會今天舉辦「2026轉型正義教案徵選」頒獎典禮，8件教案作品獲獎。教育部常務次長朱俊彰表示，「國家轉型正義教育行動綱領」明年進入第2期，盼結合在地脈絡增進學習動機，目前與9所大學討論推出在地課程。
 
@@ -711,6 +663,10 @@ AKIRA補充說：「武道館對我而言是一切開始的地方，希望這場
 朱俊彰說明，明年就是第2期的「國家轉型正義教育行動綱領」，從第1期的「扎根與理解」，第2期將強調「深化與支持」，以今天得獎教案為例，教育部要探討如何將教案擴大，讓更多師生可以參與，以及結合在地脈絡增加學生學習的動機；因此，教育部正與9所大學討論，製作在地的課程、走讀地圖等。
 
 民進黨立委陳培瑜致詞表示，很多重要的事情，都不是在教學時能夠得到成果，教育的影響是淵遠流長，只要每一個人都願意做一點事情，相信改變就會慢慢發生，民進黨立法院黨團一定支持教育部在轉型正義教育的相關預算。（編輯：林克倫、楊凱翔）1151219
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1350x900_wmky_0_C20261219000114.jpg?w=1200&ssl=1&quality=75" alt="立法委員陳培瑜（圖）19日出席「2026轉型正義教案徵選」頒獎典禮時指出，教育的影響是淵遠流長，只要每一個人都願意做一點事情，相信改變就會慢慢發生。中央社記者吳書緯攝 115年12月19日"></div><p align="center"><em>立法委員陳培瑜（圖）19日出席「2026轉型正義教案徵選」頒獎典禮時指出，教育的影響是淵遠流長，只要每一個人都願意做一點事情，相信改變就會慢慢發生。中央社記者吳書緯攝 115年12月19日</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1350x900_wmky_0_C20261219000107.jpg?w=1200&ssl=1&quality=75" alt="教育部常務次長朱俊彰（圖）19日出席「2026轉型正義教案徵選」頒獎典禮致詞指出，「國家轉型正義教育行動綱領」明年進入第2期，盼結合在地脈絡增進學習動機。中央社記者吳書緯攝 115年12月19日"></div><p align="center"><em>教育部常務次長朱俊彰（圖）19日出席「2026轉型正義教案徵選」頒獎典禮致詞指出，「國家轉型正義教育行動綱領」明年進入第2期，盼結合在地脈絡增進學習動機。中央社記者吳書緯攝 115年12月19日</em></p>
 
 ---
 
@@ -729,6 +685,48 @@ AKIRA補充說：「武道館對我而言是一切開始的地方，希望這場
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：二二八國家紀念館、辜寬敏基金會、小紅書、王美琇、陳培瑜、朱俊彰、立法院、教育部、抖音
+
+
+---
+### 賴總統：推AI新十大建設　智慧醫院提升智慧國力
+
+*2026-12-19 16:06｜更新：2026-12-19 16:48｜沈佩瑤*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1350x900_wmky_0_C20261219000071.jpg?w=1200&ssl=1&quality=75" alt="中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（圖）出席並致詞。中央社記者裴禛攝 115年12月19日"></div><p align="center"><em>中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（圖）出席並致詞。中央社記者裴禛攝 115年12月19日</em></p>
+
+（中央社記者 沈佩瑤 台北19日電）總統賴清德今天出席公立醫院協會研討會時表示，台灣共19家醫院入選全球最佳智慧醫院，未來應擴大為國家級動能；政府正推動AI新十大建設，智慧醫院就是智慧國力的一環。
+
+賴總統今天下午出席「中華民國公立醫院協會－從智慧醫院到智慧國力研討會」，他致詞時笑說自己上任3年來每年都參加，若明年獲邀也會來拿個全勤，「如果大家願意更進一步的話，我希望能夠來8年」，讓健康台灣目標更完整落實，現場隨即響起一片熱烈掌聲。
+
+賴總統指出，今年美國「新聞週刊」（Newsweek）公布全球最佳智慧醫院評比，台灣共19家醫院入榜，入選家數居全球第5、亞洲第2，其中5家更躋身全球百大。
+
+「但台灣要成為智慧醫療領先國，不能僅靠少數醫院。」賴總統強調，而是要全國醫療體系共同升級，智慧醫療核心在於整合臨床需求、資訊系統與營運流程，落實實證評估，將單一醫院經驗擴大為國家級生醫產業動能、資料治理與全球健康影響力。
+
+為此，賴總統細數，政府自去年起推動、為期5年、經費新台幣489億元的「健康台灣深耕計畫」，導入生成式AI減輕醫護負擔，並建置次世代數位醫療平台；去年底已有3家機構完成FHIR跨院病歷互通示範，今年目標年底前實現全國醫學中心互通，使台灣成為國際率先落實的國家之一。
+
+賴總統表示，政府將在保障個人隱私及資訊安全的前提下，推動電子病歷標準化，減少民眾跨院就醫不必要的重複檢查，也期盼透過智慧醫療推動五大照護轉型，讓醫院照護延伸至居家社區，打造「無圍牆醫院」，實現以人為中心的全生命週期智慧健康照護。
+
+賴總統也談到「智慧國力」，政府正推動「AI新十大建設」與「智慧國家行動方案」，預計未來10年公私協力投入1000億美元（約新台幣3.3兆元）建置2GW算力，並打造基礎建設，同時落實「均衡台灣」，讓各區域公平獲得算力支持。他說，醫界發展智慧醫院就是建置智慧國力的一環，各行各業攜手合作，台灣在AI時代必能持續佔據領先地位。（編輯：李亨山）1151219
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1350x900_wmky_0_C20261219000070.jpg?w=1200&ssl=1&quality=75" alt="中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（中）由總統府健康台灣推動委員會副召集人陳志鴻（左）等人陪同出席。中央社記者裴禛攝 115年12月19日"></div><p align="center"><em>中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（中）由總統府健康台灣推動委員會副召集人陳志鴻（左）等人陪同出席。中央社記者裴禛攝 115年12月19日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：健康台灣深耕計畫、AI新十大建設、賴清德、新聞週刊
 
 
 ---
@@ -822,7 +820,7 @@ AKIRA補充說：「武道館對我而言是一切開始的地方，希望這場
 ---
 ### 美國建國250週年　學者：自由自決精神持續鼓舞各地人民
 
-*2026-12-19 14:45｜更新：2026-12-19 15:01｜謝怡璇*
+*2026-12-19 14:45｜更新：2026-12-19 18:26｜謝怡璇*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1400x900_wmky_0_C20261219000065.jpg&q=75" alt="台灣新世紀文教基金會19日舉辦座談會，由台大法律學院特聘教授張文貞（右2）主持，輔大法律學院助理教授姚孟昌（左2）發表專題演講，並邀請政大國家發展研究所兼任教授李酉潭（右1）、中央大學客家語文暨社會科學學系兼任副教授曾建元（左1）進行綜合座談。中央社記者謝怡璇攝 115年12月19日"></div><p align="center"><em>台灣新世紀文教基金會19日舉辦座談會，由台大法律學院特聘教授張文貞（右2）主持，輔大法律學院助理教授姚孟昌（左2）發表專題演講，並邀請政大國家發展研究所兼任教授李酉潭（右1）、中央大學客家語文暨社會科學學系兼任副教授曾建元（左1）進行綜合座談。中央社記者謝怡璇攝 115年12月19日</em></p>
 
@@ -1302,31 +1300,25 @@ Google未立即回覆置評請求。（編譯： 劉淑琴 ）1151219
 
 
 ---
-### 菲律賓中部海龜大量死亡　政府暫停流刺網作業
+### 沙丘3中國首映取消　中共官媒：涉達賴喇嘛越過紅線
 
-*2026-12-19 14:36｜更新：2026-12-19 14:43｜林行健*
+*2026-12-19 17:11｜更新：2026-12-19 17:25｜廖文綺*
 
-（中央社記者 林行健 馬尼拉19日專電）菲律賓中部羅布倫省海域近來通報大量海龜死亡，截至今天中午已達226隻。在海龜死因調查尚未完成之前，農業部下令暫時禁止在特定海域進行流刺網作業，作為預防更多海龜死亡的措施。
+（中央社台北19日電）科幻史詩電影「沙丘：第三部」因服裝參考達賴喇嘛在中國引發爭議持續延燒，今天官方微博宣布取消下週的首映禮及相關觀影活動，未公布原因。對此，中共官媒環球時報今天發文提到達賴喇嘛，還引述學者稱，任何涉及分裂勢力的內容都越過紅線，絕不容忍。
 
-根據羅布倫省（Romblon）省政府新聞處今天中午公布的統計數字，這226隻海龜的死亡地點分布在10座城鎮的轄區，其中以馬格迪旺鎮（Magdiwang）最多，達92隻，其次為省會羅布倫鎮的82隻。
+「沙丘：第三部」（中國稱沙丘3）原定於31日在中國大陸上映，昨天傳出取消多場19日及20日的試映會。今天沙丘3官方在微博公告，原定於21日及22日舉辦的中國首映禮及相關觀影活動，因活動安排調整，現決定全部取消。
 
-從物種分類來看，已辨識的死亡海龜以綠蠵龜（Green turtle）最多，另有玳瑁（Hawksbill）及欖蠵龜（Olive ridley），少數海龜尚無法辨識種類。
+據官方先前公告，沙丘3導演丹尼維勒納夫（Denis Villeneuve）原本將出席21日及22日的中國首映。
 
-這波海龜大量死亡事件是於11月下旬開始被關注，當時馬格迪旺鎮公所接獲漁民通報，發現有25隻海龜死在海灘上。
+沙丘3官方並未公布取消首映的具體原因。但外界猜測，可能是因為該片的服裝設計師韋斯特（Jacqueline West）在接受媒體訪問時透露，男主角「甜茶」提摩西夏勒梅（Timothée Chalamet）在電影中一套長袍「靈感來自她看到的達賴喇嘛的穿著」。
 
-羅布倫省長法比克（Trina Firmalo-Fabic）初步研判，當地漁民使用長度超過1公里進行流刺網作業，是造成海龜大量死亡的可能原因之一，但仍須等待相關證據、解剖報告及檢驗結果出爐。
+韋斯特在接受美國娛樂週刊「綜藝」（Variety）訪談時還提到：「我想賦予他（男主角）一種憂鬱感，讓他看起來有點像達賴喇嘛——既充滿沉思的氣質，又彷彿肩負著整個世界的重擔。」
 
-菲律賓環境部則表示，除了流刺網作業之外，聖嬰現象（El Niño）造成的海流轉向、傳染病或海洋毒素，也都是可能原因。
+對此，環球時報（Global Times）英文版今天報導指出，中國外交部發言人先前曾稱，「達賴喇嘛不是一個單純的宗教人士，而是一個披著宗教外衣從事反華分裂活動的政治流亡者」。
 
-另一方面，菲律賓農業部長勞瑞爾（Francisco Tiu Laurel Jr.）昨天下令暫時禁止在羅布倫省及鄰近瑪斯貝特省（Masbate）的特定海域使用流刺網（drift gill nets），初步實施30天。
+報導引述南京師範大學文化研究員、副教授張鵬表示，所有在中國上映的電影，無論是試映還是正式發行，都必須符合中國的法律、法規和主流文化價值。電影中的元素以及演員的銀幕形象和幕後言論，都可能對電影產生影響。
 
-當局將視調查結果，決定是否延長、修改或提前解除這項禁令。
-
-農業部通告同時指示漁業暨水產資源局（BFAR）與地方政府評估受影響漁民的生計，並在符合相關規定及經費許可的情況下，提供替代漁具及技術支援。
-
-負責調查事件的跨部會「海龜專案小組」強調，農業部的暫時禁令並非全面禁漁，漁民仍可使用其他合法漁具及方式作業，炸藥、毒物及電擊等非法捕魚方式仍全面禁止。
-
-漁業局與菲律賓海岸防衛隊（PCG）已加強在相關海域巡邏，監控是否存在非法漁業活動。（編輯：田瑞華）1151219
+張鵬強調，「任何涉及分裂勢力、破壞國家統一和領土完整的內容都越過了紅線，絕不容忍」。（編輯： 廖文綺 /楊昇儒）1151219
 
 ---
 
@@ -1334,7 +1326,7 @@ Google未立即回覆置評請求。（編譯： 劉淑琴 ）1151219
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1344,7 +1336,7 @@ Google未立即回覆置評請求。（編譯： 劉淑琴 ）1151219
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：海龜
+標籤：環球時報、達賴喇嘛、微博、中國外交部
 
 
 ---
@@ -1602,11 +1594,11 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 ---
 ### 沙丘3電影服裝靈感來自達賴喇嘛　中國試映場取消
 
-*2026-12-18 23:20｜更新：2026-12-19 17:31｜廖文綺*
+*2026-12-18 23:20｜更新：2026-12-19 18:37｜廖文綺*
 
 （中央社台北18日電）科幻史詩電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。外界認為，與電影劇組日前在海外採訪中透露男主角「甜茶」片中服裝造型靈感來自達賴喇嘛有關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1638x2048_wmkn_420218979220_0.jpg&q=75" alt="電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。（圖取自facebook.com/WarnerBrosTW）"></div><p align="center"><em>電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。（圖取自facebook.com/WarnerBrosTW）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1920x1080_wmkn_514924170313_0.jpg?w=1200&ssl=1&quality=75" alt="「沙丘：第三部」原訂31日在中國上映，多場試映卻突傳取消。外界認為與電影劇組日前在海外採訪中透露男主角提摩西夏勒梅（前）片中服裝造型靈感來自達賴喇嘛有關。（圖取自facebook.com/WarnerBrosTW）"></div><p align="center"><em>「沙丘：第三部」原訂31日在中國上映，多場試映卻突傳取消。外界認為與電影劇組日前在海外採訪中透露男主角提摩西夏勒梅（前）片中服裝造型靈感來自達賴喇嘛有關。（圖取自facebook.com/WarnerBrosTW）</em></p>
 
 「沙丘：第三部」原訂19、20日在北京、上海和深圳等地試映，今天中國社群媒體微博有多名網友討論試映場遭取消，包括北京、上海、深圳都有網友貼出被平台退票的通知。
 
@@ -1621,6 +1613,8 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 美國時尚媒體W magazine 10日刊出文章「達賴喇嘛與『魔女嘉莉』如何啟發『沙丘：第三部』的創作」。「沙丘：第三部」的服裝設計師韋斯特（Jacqueline West）在訪問中提及，電影中男主角身穿一件類似僧侶的長袍，靈感來自達賴喇嘛穿過的一套衣服。
 
 她還說，「（提摩西）非常喜歡這件衣服。他說，當他穿上這件衣服時，整個人就像苦行僧一樣，沉沉地坐到地板上，擺出瑜伽姿勢」。（編輯： 廖文綺 /馮昭）1151218
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1638x2048_wmkn_420218979220_0.jpg&q=75" alt="電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。（圖取自facebook.com/WarnerBrosTW）"></div><p align="center"><em>電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。（圖取自facebook.com/WarnerBrosTW）</em></p>
 
 ---
 
@@ -1778,7 +1772,7 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 ---
 ### 告別百年大旱惡夢　珍珠串挺進關鍵一哩拚2028年完工
 
-*2026-12-19 12:40｜更新：2026-12-19 13:46｜梁家柔*
+*2026-12-19 12:40｜更新：2026-12-19 18:14｜梁家柔*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000037.jpg&q=75" alt="珍珠串計畫之一的石門水庫至新竹聯通管，完工後每日最高可支援新竹地區30萬噸原水。圖為全長3.4公里的隧道，後續將於隧道內安裝輸水管線。中央社記者王騰毅桃園攝 115年12月19日"></div><p align="center"><em>珍珠串計畫之一的石門水庫至新竹聯通管，完工後每日最高可支援新竹地區30萬噸原水。圖為全長3.4公里的隧道，後續將於隧道內安裝輸水管線。中央社記者王騰毅桃園攝 115年12月19日</em></p>
 
@@ -1798,7 +1792,7 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 
 根據水利署資料，目前新竹地區民生及工業用的公共用水約每日71萬噸，石門水庫至新竹聯通管完工後，每日最高可增加30萬噸原水備援輸送能力，相當於目前新竹地區每日公共用水量約42%，為新竹地區用水提供的堅強的備援能力。
 
-王藝峰說明，新竹科學園區帶動新竹地區用水需求大幅成長，隨著人工智慧（AI）產業鏈的發展，預估新竹地區的用水還會再繼續增加，而寶山是供應新竹科學園區的主要的水庫，對未來竹科供水穩定，甚至新竹整體供水，都有直接的關係。
+水利署副署長王藝峰說明，新竹科學園區帶動新竹地區用水需求大幅成長，隨著人工智慧（AI）產業鏈的發展，預估新竹地區的用水還會再繼續增加，而寶山是供應新竹科學園區的主要的水庫，對未來竹科供水穩定，甚至新竹整體供水，都有直接的關係。
 
 北區水資源分署副分署長郭耀程補充，目前新竹科學園區用水量約每日22萬噸，預估至117年聯通管完成時，每日約再增加3萬噸，若以1座標準奧運泳池約2500噸水計算，相當於約12座標準奧運游泳池的水量。
 
@@ -2037,48 +2031,6 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：魏健宏、澎湖輪、澎湖、減碳、台航、高雄、中油
-
-
----
-### 台灣機器人聯盟啟動　胡書賓：逾300家會員打造供應鏈樞紐
-
-*2026-12-18 19:27｜更新：2026-12-18 21:01｜江明晏*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1598x900_wmky_0_C20261218000196.jpg&q=75" alt="台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日"></div><p align="center"><em>台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日</em></p>
-
-（中央社記者 江明晏 台北18日電）台灣智慧機器人應用聯盟（TIRAA）今天宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐；針對近期美國收緊晶片出口管制，胡書賓則強調華碩「合規合法」。
-
-台灣智慧機器人應用聯盟今天宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，目前已逾300家會員，是台灣規模最大的智慧機器人產業推動組織，今後將攜手產官學研各界力量，將攜手各界力量推動各種應用類型的智慧機器人關鍵功能模組，打造產業跨域合作平台，加快廠商開發實體AI產品的腳步。
-
-據了解，去年10月8日由工研院、台南市政府與台灣智慧城市產業聯盟（TSSA）三方合作在TSSA聯盟下成立的智慧機器人應用SIG（工作小組），由於活動頻繁且熱絡已形成產業匯聚效益，會員數從最初的數十家到目前已逾300家，廠商業務性質涵蓋關鍵零組件、系統整合、技術研發、安全驗證及場域應用等領域。
-
-經TSSA聯盟第60次例會決議，為擴大產業效益，同意該SIG升格為台灣智慧機器人應用聯盟。
-
-面對全球實體AI（Physical AI）快速發展，聯盟將由產業交流平台進一步升級為推動產業協作、國際資源與市場需求的媒合，未來一年將聚焦3大推動主軸。第一，強化國產供應鏈：整合關鍵零組件、感測、控制、運算及系統整合業者，推動模組化技術（Building Blocks）與共同規格發展，深化安全及資安驗證，提升國產零組件自主供應能力與技術可信度。
-
-第二、拓展國際鏈結：積極鏈結日本、歐洲、美國及東南亞等國際產業組織、公協會與企業，透過國際論壇、合作備忘錄（MOU）簽署及跨國合作專案，促進技術交流與市場拓展，協助台灣業者接軌全球產業生態系。
-
-第三、加速商用落地：聚焦醫療、餐飲、物流及巡檢等應用領域，串聯場域需求端、研發團隊及系統整合業者，透過需求諮詢、技術媒合與場域驗證，推動研發成果轉化為可複製、可商業化的解決方案。
-
-此外，針對近期美國收緊晶片出口管制，並傳出調查台廠等議題，胡書賓面對媒體提問時強調，「合規合法」，不管是輝達（NVIDIA）或是下游廠商，一定都要配合。（編輯：楊凱翔）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：輝達、華碩、胡書賓
 
 
 ---
@@ -2796,6 +2748,50 @@ SpaceX本月與私募資產管理集團阿波羅全球管理公司（Apollo Glob
 
 
 ---
+### 冷氣團南下　21日清晨低溫下探11度
+
+*2026-12-19 17:12｜更新：2026-12-19 17:25｜黃巧雯*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x1333_wmky_92016092299334_202612150125000000.jpg&q=75" alt="氣象署表示，這波大陸冷氣團最冷時間點將會是在21日清晨，預計台南以北與宜蘭低溫僅剩攝氏11至14度。圖為台北市信義商圈逛街人潮，民眾穿戴毛帽、圍巾等保暖配件外出。（中央社檔案照片）"></div><p align="center"><em>氣象署表示，這波大陸冷氣團最冷時間點將會是在21日清晨，預計台南以北與宜蘭低溫僅剩攝氏11至14度。圖為台北市信義商圈逛街人潮，民眾穿戴毛帽、圍巾等保暖配件外出。（中央社檔案照片）</em></p>
+
+（中央社記者 黃巧雯 台北19日電）氣象署表示，今晚至明天清晨鋒面通過，降雨明顯，北部留意局部大雨，而大陸冷氣團南下，各地氣溫將明顯下降，最冷時間點將出現在21日清晨，台南以北與宜蘭低溫下探攝氏11度。
+
+今天鋒面在台灣附近發展，交通部中央氣象署預報員張承傳告訴中央社記者，今晚至明天清晨鋒面通過，降雨將最明顯，各地都有雨，其中北部地區有陣雨，慎防局部大雨，中部也有短暫陣雨並留意較大雨勢，其他地區則以局部降雨為主。
+
+張承傳指出，明天白天鋒面逐漸遠離，雨勢漸趨緩，僅北部、東半部、恆春半島、中南部山區有局部短暫雨，中南部平地逐漸轉為多雲，他提到，明晚至21日雨區再縮小，僅桃園以北、東北部有局部短暫雨，花東、恆春半島零星雨，新竹以南則是多雲到晴。
+
+22日大陸冷氣團減弱，張承傳表示，22至24日降雨較少，風向逐漸轉偏東風，其中22日、23日基隆北海岸、東半部、恆春半島有局部降雨，大台北、南部山區也會有零星雨，其他地區多雲到晴；至於24日僅剩基隆北海岸、東半部、恆春半島有局部短暫雨，其他地區多雲到晴。
+
+張承傳指出，25日、26日另一波大陸冷氣團南下，各地天氣又會逐漸轉冷，北部、東半部與恆春半島有局部短暫雨，其他地區多雲到晴，預估屆時冷氣團強度與目前這波類似。
+
+氣溫部分，張承傳表示，明天中部以北、東北部凌晨氣溫17至20度，中午將進一步降到15至17度，入夜後僅剩12至14度，而南部、花東中午約20至23度，晚間也會降到15至17度；此外，預估明天3500公尺以上高山有零星降雪機會。
+
+張承傳指出，這波大陸冷氣團最冷時間點將會是在21日清晨，預計台南以北與宜蘭低溫僅剩11至14度，其他地區15至17度，他提到，21日白天北部、東北部仍持續偏冷，高溫僅15、16度，其他地區高溫將回升至20度左右。
+
+張承傳表示，22日清晨仍較寒冷，加上輻射冷卻作用影響，溫度與21日清晨類似，但白天起氣溫將明顯回升，北部、東北部高溫20至21度，中南部可達25度，而23、24日氣溫將逐日回升，各地低溫17至19度，北部、東半部高溫22至24度，中南部27、28度。（編輯：李亨山）1151219
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1587x1587_wmkn_325911384335_0.jpg&q=75" alt="（圖取自facebook.com/cwa.weather）"></div><p align="center"><em>（圖取自facebook.com/cwa.weather）</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：交通部中央氣象署、輻射冷卻、張承傳、花東、台南、鋒面、恆春半島、宜蘭、大陸冷氣團
+
+
+---
 ### 振興骨科醫師涉助詐保　院方暫停職務、強化內控
 
 *2026-12-19 16:52｜沈佩瑤*
@@ -3140,46 +3136,6 @@ AI開發商近來與各大出版業者陸續達成一系列協議，Google今年
 
 
 ---
-### 鄭英耀：台灣邁向福利國　更須重視兒少心理發展
-
-*2026-12-19 13:20｜更新：2026-12-19 13:36｜汪淑芬*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1894x900_wmky_0_C20261219000054.jpg&q=75" alt="教育部長鄭英耀19日在台北市出席「孩子別怕，我們看見你了！社會安全網2.0數據盲區中的隱形兒少」跨領域實務研討會表示，兒少照顧不只生理層面，更須重視心理發展。中央社記者汪淑芬攝 115年12月19日"></div><p align="center"><em>教育部長鄭英耀19日在台北市出席「孩子別怕，我們看見你了！社會安全網2.0數據盲區中的隱形兒少」跨領域實務研討會表示，兒少照顧不只生理層面，更須重視心理發展。中央社記者汪淑芬攝 115年12月19日</em></p>
-
-（中央社記者 汪淑芬 台北19日電）教育部長鄭英耀今天表示，台灣正朝福利國家邁進，兒少照顧不只生理層面，更須重視心理發展，須透過家庭、社區、學校、社政與警政等形成社會韌性網路，支持孩子生命發展。
-
-台灣兒童權益聯盟上午在政大公企中心辦「孩子別怕，我們看見你了！社會安全網2.0數據盲區中的隱形兒少」跨領域實務研討會，鄭英耀與會說，少子化趨勢下，年輕家庭生育子女數減少，家長承受照顧壓力卻更大。
-
-他說，以前經濟條件較差，對孩子的照顧沒那麼好，現在台灣國民所得與國內生產毛額（GDP）已達相當水準，須思考如何提供兒少權益與發展更健康且友善環境。
-
-鄭英耀表示，台灣產業與科技發展旺盛，但成人陪小孩時間相對減少，常見兒童過早接觸3C產品與網際網路，這不利於兒童心理發展，雖能快速學知識，但心理照顧上仍需成人多陪伴、聊天與玩耍。
-
-衛生福利部次長呂建德說，未來5年衛福部將投入約新台幣819億元推動「強化社會安全網計畫2.0」，涵蓋社政、教育、警政、衛生與司法等領域，2027年成立兒少及家庭支持署，整合兒少健康、兒少權利保護、家庭支持及育兒資源。
-
-民主進步黨籍立法委員林月琴表示，資料無法完全反映實際問題，未進入服務體系不代表孩子不需協助，過去過度關注通報人次、服務人數、訪視頻率、資源布建與成果，可能忽視未在系統內的族群。
-
-她說，社安網2.0重要任務應是主動接觸與了解尚未被看見的孩子，她建議打破資料孤島，建置兒少高風險辨識體系，參考芬蘭經驗，由衛政單位辨別孩子一出生狀態，社政提供補助，讓教育能順利接住孩子，避免政府各行其是而漏接。（編輯：李明宗）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台灣兒童權益聯盟、衛生福利部、鄭英耀、林月琴、呂建德
-
-
----
 ### 基隆地院天花板藏催淚瓦斯彈　初步排除人為報復
 
 *2026-12-19 14:23｜更新：2026-12-19 14:36｜沈如峰*
@@ -3506,6 +3462,122 @@ AI開發商近來與各大出版業者陸續達成一系列協議，Google今年
 
 
 ---
+### 地方公職人員25日宣誓就職　13議員、3鄉鎮長仍在押
+
+*2026-12-19 17:30｜更新：2026-12-19 18:20｜魯鋼駿*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1350x900_wmky_0_C20261217000155.jpg&q=75" alt="內政部人員17日於內政部部務會報後記者會，示範正確的宣誓手勢。（中央社檔案照片）"></div><p align="center"><em>內政部人員17日於內政部部務會報後記者會，示範正確的宣誓手勢。（中央社檔案照片）</em></p>
+
+（中央社台北19日綜合報導）地方公職人員當選人25日宣誓就職，檢方選前到選後持續查賄，目前至少11縣市的13名縣市議員當選人與3名鄉鎮長當選人遭羈押；法務部今天表示，檢察機關不分黨派、客觀中立執法。
+
+法務部告訴中央社記者，今年選舉各檢察機關依選舉查察工作綱領，不分政黨、候選人或相關人員身分，依法律要件及證據標準，循正當法律程序，客觀中立執法，兼顧人權保障及選舉公平，維護司法公信。
+
+新竹市議會人員表示，根據宣誓條例及內政部函釋，議員當選人如果未能如期宣誓就職視同未就職，應由各議會另定日期辦理，最遲須於議會成立大會後第2個定期會結束前完成宣誓，如果仍無法完成，視同缺額。
+
+新竹縣政府民政處說，鄉鎮市長當選人如果未能如期宣誓就職，應於3個月內另定日期辦理，期間由縣政府派員代理；屆期仍未完成宣誓視同缺額，應依法於出缺後3個月內完成補選。
+
+截至目前，16名當選人由於涉賄選案、詐領助理費案與光電案遭羈押。
+
+成功連任的中國國民黨籍台北市議員汪志冰被控涉詐領助理費犯貪污等罪，台灣士林地方法院16日裁准羈押禁見，而獲國民黨提名的宜蘭縣議員當選人黃士駿涉現金賄選，涉違反公職人員選舉罷免法遭羈押。
+
+無黨籍苗栗縣議員楊恭林選舉期間涉現金賄選案，18日遭台灣苗栗地方法院裁准羈押禁見，而國民黨籍彰化縣議會議長謝典霖涉餐敘賄選案遭羈押，羈押期間雖順利連任彰化縣議員，但能否再任議長充滿懸念，國民黨籍彰化縣議員白玉如也涉詐領助理費，18日遭羈押禁見。
+
+連任的無黨籍南投縣議員石慶龍涉賄選遭羈押禁見，而無黨籍雲林縣議員當選人蔡嘉峻（Pisaw Hakaw）也涉賄選案被收押。
+
+國民黨台南市議員當選人翁語含涉違反選罷法及反滲透法等罪嫌遭羈押禁見，而屏東縣議員當選人林國順涉賄選15日被台灣屏東地方法院裁定羈押禁見。
+
+金門縣議員當選人莊勝騏涉賄選遭羈押禁見，國民黨金門縣議員當選人王國代與董家瑋都涉賄選遭羈押禁見，而成功連任的澎湖縣議員陳海山涉賄選等也遭羈押。
+
+鄉鎮長部分，國民黨籍彰化縣線西鄉長當選人黃漢皇與無黨籍屏東縣滿州鄉長當選人古榮福涉賄選遭羈押，而國民黨花蓮縣鳳林鎮長當選人蕭文龍由於光電案遭羈押。（編輯：李明宗）1151219
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1008x2177_wmkn_029915292887_0.jpg?w=1200&ssl=1&quality=75" alt="（中央社製圖）"></div><p align="center"><em>（中央社製圖）</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：謝典霖、詐領助理費、法務部、汪志冰、蕭文龍、公職人員選舉罷免法
+
+
+---
+### 桃機一航廈吸菸室滲漏水　機場公司：已通知業者修繕
+
+*2026-12-19 17:30｜葉臻*
+
+桃機一航廈吸菸室滲漏水 機場公司：已通知業者修繕
+
+（中央社記者桃園機場19日電）桃園國際機場股份有限公司今天表示，桃機第一航廈出境3樓A9吸菸室天花板發生滲漏，該區域屬昇恆昌維修管理範圍，已立即通知業者架設圍籬清理積水，並儘速查明原因完成修繕。
+
+機場公司表示，據現場人員研判，漏水原因可能為屋頂防水填縫處老化，加上近期降雨所致；業者已規劃第一航廈A、B兩區吸菸室的設施改善工程，並經審查核可，為避免影響旅客使用，採分區、分階段施工，B區已優先施作，A區預計於本月30日進場。
+
+機場公司表示，已要求業者於改善工程中全面檢視並強化防水設施，避免類似情形再次發生，對於此次造成旅客不便深表歉意，後續也將持續督促業者落實設備巡檢及維護管理。（編輯：李亨山）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：第一航廈、機場公司、桃園國際機場股份有限公司、昇恆昌
+
+
+---
+### 余家昶紀念牌獻花遭移走　北捷：尊重紀念、已放回原處
+
+*2026-12-19 17:06｜更新：2026-12-19 18:32｜葉蓁芸*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1200x900_wmky_0_C20261219000123.jpg?w=1200&ssl=1&quality=75" alt="台北捷運台北車站、中山站周邊2025年12月19日發生隨機攻擊事件，民眾余家昶英勇阻擋犯嫌卻傷重不治，北捷為他設置永久紀念牌，19日有民眾前往獻花追悼致意。中央社記者葉蓁芸攝 115年12月19日"></div><p align="center"><em>台北捷運台北車站、中山站周邊2025年12月19日發生隨機攻擊事件，民眾余家昶英勇阻擋犯嫌卻傷重不治，北捷為他設置永久紀念牌，19日有民眾前往獻花追悼致意。中央社記者葉蓁芸攝 115年12月19日</em></p>
+
+（中央社記者 葉蓁芸 台北19日電）北捷隨機攻擊案滿1年，有網友指民眾至捷運台北車站的余家昶紀念牌獻花，卻被北捷人員移走。台北捷運公司今天表示，已放回原處，尊重民眾紀念方式，並對余家昶事蹟表達敬佩。
+
+北捷台北車站、中山站周邊去年12月19日發生隨機攻擊事件，引發全國震撼，余家昶當時為阻擋犯嫌而傷重不治。北捷後續在捷運台北車站B1層通往M8出口的通道牆面，設置永久紀念牌。
+
+有網友今天在社群平台Threads發布貼文與照片表示，看見1名婦人到余家昶紀念牌獻花致意並在旁停留，但不久後花束就被北捷人員收走，引發討論。
+
+北捷對此回應，車站人員發現花束後，曾移至詢問處並回報，經請示討論處理情形後，立即依指示擺放回原處。北捷說，尊重民眾紀念表達方式，並對余家昶英勇事蹟表達敬佩之意。（編輯：李亨山）1151219
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1200x900_wmky_0_C20261219000122.jpg?w=1200&ssl=1&quality=75" alt="台北捷運台北車站、中山站周邊2025年12月19日發生隨機攻擊事件，民眾余家昶為阻擋犯嫌受傷不治。有民眾19日前往余家昶紀念牌前獻上花束、手寫卡片致意。中央社記者葉蓁芸攝 115年12月19日"></div><p align="center"><em>台北捷運台北車站、中山站周邊2025年12月19日發生隨機攻擊事件，民眾余家昶為阻擋犯嫌受傷不治。有民眾19日前往余家昶紀念牌前獻上花束、手寫卡片致意。中央社記者葉蓁芸攝 115年12月19日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：余家昶、台北捷運公司、台北車站、中山站
+
+
+---
 ### 嘉義市國際管樂節踩街　雨水澆不熄圍觀民眾熱情
 
 *2026-12-19 16:20｜更新：2026-12-19 16:46｜黃國芳*
@@ -3638,93 +3710,35 @@ AI開發商近來與各大出版業者陸續達成一系列協議，Google今年
 
 
 ---
-### 李四川公布小內閣　民眾黨秘書長周榆修任新北副市長
+### 陳偉殷出書談挫折與堅持　全力支持自己的孩子打球
 
-*2026-12-19 15:18｜更新：2026-12-19 15:25｜黃旭昇*
+*2026-12-19 17:28｜更新：2026-12-19 18:23｜邱祖胤*
 
-李四川公布小內閣 民眾黨秘書長周榆修任新北副市長
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000095.jpg&q=75" alt="台灣退役旅外名投陳偉殷（右）19日在台北舉行新書分享會，現場並舉辦簽名活動，感謝球迷購書支持。中央社記者王騰毅攝 115年12月19日"></div><p align="center"><em>台灣退役旅外名投陳偉殷（右）19日在台北舉行新書分享會，現場並舉辦簽名活動，感謝球迷購書支持。中央社記者王騰毅攝 115年12月19日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x1465_wmky_1068562403386_202508170036000000.jpg&q=75" alt="新北市長當選人李四川19日公布小內閣名單，延攬台灣民眾黨秘書長周榆修（圖）出任副市長。（中央社檔案照片）"></div><p align="center"><em>新北市長當選人李四川19日公布小內閣名單，延攬台灣民眾黨秘書長周榆修（圖）出任副市長。（中央社檔案照片）</em></p>
+（中央社記者 邱祖胤 台北19日電）已退役的旅美職棒球星陳偉殷今天在台北「博客來書店」舉行個人新書發表會，他並暢談職業生涯中的無助與堅持，也談到支持孩子打球的心路歷程。
 
-（中央社記者新北19日電）新北市長當選人李四川今天公布新北市政府小內閣名單，延攬台灣民眾黨秘書長周榆修出任副市長。李四川辦公室表示，小內閣名單展現用人唯才、不分顏色、重視女力及青年精神。
+由陳偉殷和方祖涵共同著作的「陳偉殷：18.44公尺的堅持,滿身刻痕的生存格調」，這本書不僅是他21年職業生涯的回憶錄，也揭開他在投手丘外的人生歷程。
 
-李四川辦公室透過新聞稿說，另一名副市長由新北市府副秘書長朱惕之出任，至於還有一名副市長人選待後續公布。（編輯：李明宗）1151219
+陳偉殷今天在活動特別提到家人的陪伴很重要，因為一開始父親反對他打球，主要是哥哥曾因打球導致鼻樑斷掉，父親認為這麼危險的運動不該繼續，「爸爸不是真的反對，而是不希望小孩冒險。」但陳偉殷說自己很白目，還是堅持要打棒球。
 
-蔣萬安小內閣 延攬民眾黨北市議會黨團主任劉瀛仁
+陳偉殷直到高中才發現，父親其實一直默默在背後關注，「只是爸爸沒打過棒球、不知道怎麼幫忙，只能默默從棒球以外的事情協助。」
 
-婉拒接基隆兒少處長 林廷翰：為基隆付出初衷不變
+陳偉殷說，過去看到同學、學弟們打球，背後都有父親及家人參與，曾讓他感到失落，有了孩子後，覺得自己應該要花更多的時間來陪伴他們，目前小孩在美國社區球隊打球，他都盡量陪伴，「等孩子上高中或大學，再視需要提供不同面向的協助。」
 
-藍黨團決議明年3月中旬前提總統參選人 最大誠意推藍白合
+陳偉殷也提到另一半對他的幫助，尤其進入職業比賽後，老婆曾建議他「要多看書、多思考，在球場上或許會有用」，陳偉殷說，讀書的確讓他有更多想法，所以他會告訴孩子，除了打球，「學業也很重要。」
 
-北市藍白合牽動議會版圖 鍾小平認犧牲有代價、秦慧珠將檢討
+共同作者方祖涵致詞表示，這本書從2016年開始構思，當初設定是陳偉殷的「百勝紀念書」，後來變成「退休紀念書」，但他認為整個過程非常勵志。
 
----
+方祖涵說，他在陳偉殷身上看到3項成功關鍵，一是對身邊人的感謝，「他有一個讓別人願意幫助他的特質」，就是陳偉殷知道感謝；其次是生活非常規律，有恆心、毅力，知道自己該做什麼；第3是，知道自己不能夠控制的事情就不要去控制，但在自己能夠控制的範圍裡，他要做到最好。
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+資深球評曾文誠表示，書中最讓他感動是陳偉殷對家庭的情感，畢竟棒球這個行業，不論是球員或周邊相關從業人員，「對家庭都有一份滿滿的愧疚」，但書中提到，陳偉殷某段期間曾創下4連勝，陳偉殷說這4連勝是他跟他太太一起達成的，「那句話我真的超級感動。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+曾文誠也意外發現，陳偉殷在書中談到教練的部分，總會反思「假如自己當總教練會怎麼做？」這也讓曾文誠多了一分期待，「讓我們期待陳總教練。」（編輯：龍柏安）1151219
 
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000082.jpg&q=75" alt="「陳偉殷：18.44公尺的堅持，滿身刻痕的生存格調」新書分享會19日在台北舉行，退役旅外名將陳偉殷（圖）出席，分享這本集結自身21年職業生涯的回憶錄，也揭開投手丘外的人生歷程。中央社記者王騰毅攝 115年12月19日"></div><p align="center"><em>「陳偉殷：18.44公尺的堅持，滿身刻痕的生存格調」新書分享會19日在台北舉行，退役旅外名將陳偉殷（圖）出席，分享這本集結自身21年職業生涯的回憶錄，也揭開投手丘外的人生歷程。中央社記者王騰毅攝 115年12月19日</em></p>
 
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：李四川、台灣民眾黨、新北市政府、周榆修、朱惕之
-
-
----
-### 國際獅子會捐880萬元化學消防車　強化新北救災效率
-
-*2026-12-19 15:13｜更新：2026-12-19 15:26｜黃旭昇*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmkn_0_C20261219000072.jpg&q=75" alt="國際獅子會300B2區19日捐贈新北市政府消防局價值新台幣880萬元化學消防車1輛，將配置於中和區國光分隊，國際獅子會300B2區總監張素月（前左）代表捐贈，市長侯友宜（前左2）代表市府受贈。前左3為消防局長陳崇岳。（新北市政府新聞局提供）中央社記者黃旭昇傳真 115年12月19日"></div><p align="center"><em>國際獅子會300B2區19日捐贈新北市政府消防局價值新台幣880萬元化學消防車1輛，將配置於中和區國光分隊，國際獅子會300B2區總監張素月（前左）代表捐贈，市長侯友宜（前左2）代表市府受贈。前左3為消防局長陳崇岳。（新北市政府新聞局提供）中央社記者黃旭昇傳真 115年12月19日</em></p>
-
-（中央社記者 黃旭昇 新北19日電）國際獅子會300B2區今天捐贈新北市政府消防局價值新台幣880萬元化學消防車1輛，將配置於中和區國光分隊，投入化學災害搶救。市長侯友宜感謝獅友長期支持公益，作為消防後盾。
-
-捐贈典禮上午在中和區錦和高中舉行，由國際獅子會300B2區總監張素月代表捐贈，侯友宜代表市府受贈並頒發感謝狀。
-
-侯友宜致詞表示，中和地區人口密集、工商業活動興盛，特殊災害搶救需求增加，這輛化學消防車配置國光分隊後，將支援全市化學災害防救工作，協助第一線消防人員提升救災效率。
-
-他感謝國際獅子會300B2區長期投入公益，將獅友愛心轉化為實際救災資源，強化城市防災能力。獅友近2年捐贈消防救災車輛及裝備累計逾新台幣2500萬元，成為消防體系重要後盾。
-
-消防局表示，化學消防車可因應轄內多元建築型態及化學災害搶救需求，協助消防人員執行各類災害救援，提升整體應變量能。（編輯：李錫璋）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：侯友宜、新北市政府消防局
-
-
----
-### 留任北市府社會局長？姚淑文：在任何地方都可回饋社會
-
-*2026-12-19 14:51｜更新：2026-12-19 15:52｜葉蓁芸*
-
-（中央社記者 葉蓁芸 台北19日電）外界關注能否留任的台北市政府社會局長姚淑文今天說，「我想我們應該大概心裡面都知道」，社會福利工作在任何地方都可回饋社會，沒有問題，還是尊重北市府，由台北市長公布。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1200x900_wmky_0_C20261219000074.jpg&q=75" alt="台北市長蔣萬安連任後小內閣異動受矚目，台北市政府社會局長姚淑文（前中）19日表示，社會福利工作在任何地方都可回饋社會，沒有問題，還是尊重北市府，由台北市長公布。中央社記者葉蓁芸攝 115年12月19日"></div><p align="center"><em>台北市長蔣萬安連任後小內閣異動受矚目，台北市政府社會局長姚淑文（前中）19日表示，社會福利工作在任何地方都可回饋社會，沒有問題，還是尊重北市府，由台北市長公布。中央社記者葉蓁芸攝 115年12月19日</em></p>
-
-任內為兒少爭議案而屢遭質疑的姚淑文下午出席台北托育人員績優表揚典禮前，接受媒體聯訪說，讓台北市長公布最好，「我自己的話，這個當一天和尚敲一天鐘」，還是會做好這幾天工作。
-
-至於如果留任如何說服市民、改善過去爭議，姚淑文表示，未來大家可從統計數據或各項議題觀察，她當然希望台北越來越好。
-
-北市府稍早公布台北市長蔣萬安連任後首波小內閣人事，台灣民眾黨台北市議會黨團主任劉瀛仁任公務人員訓練處長，高雄市政府交通局副局長劉建邦出任交通局長，新北市政府教育局長張明文任教育局長。（編輯：李明宗）1151219
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000081.jpg&q=75" alt="退役旅外棒球名投陳偉殷（圖）19日在台北舉行新書分享會，向球迷介紹集結了自身21年職業生涯的回憶錄。中央社記者王騰毅攝 115年12月19日"></div><p align="center"><em>退役旅外棒球名投陳偉殷（圖）19日在台北舉行新書分享會，向球迷介紹集結了自身21年職業生涯的回憶錄。中央社記者王騰毅攝 115年12月19日</em></p>
 
 ---
 
@@ -3742,7 +3756,7 @@ AI開發商近來與各大出版業者陸續達成一系列協議，Google今年
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：姚淑文、台北市政府社會局、台北市政府、蔣萬安、張明文
+標籤：曾文誠、陳偉殷、棒球
 
 
 ---
@@ -4072,7 +4086,7 @@ AI開發商近來與各大出版業者陸續達成一系列協議，Google今年
 ---
 ### 新北U18楊曜丞扛起王牌責任　先發好投助藍隊奪冠
 
-*2026-12-19 16:52｜更新：2026-12-19 17:01｜謝靜雯*
+*2026-12-19 16:52｜更新：2026-12-19 18:25｜謝靜雯*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmky_0_C20261219000102.jpg&q=75" alt="2026年新北富邦國際城市U18棒球邀請賽冠軍戰19日舉行，新北藍隊先發投手楊曜丞（圖）投4.1局無責失分，助隊奪冠。中央社記者謝靜雯攝 115年12月19日"></div><p align="center"><em>2026年新北富邦國際城市U18棒球邀請賽冠軍戰19日舉行，新北藍隊先發投手楊曜丞（圖）投4.1局無責失分，助隊奪冠。中央社記者謝靜雯攝 115年12月19日</em></p>
 
