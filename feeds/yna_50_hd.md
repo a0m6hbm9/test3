@@ -172,7 +172,7 @@ zhanglili456@yna.co.kr
 
 国防部国际政策官代办柳润相（音）当天在国防部大楼召见驻韩防卫驻在官（航空自卫队自卫官）永吉健志，就日本在《国家安全保障战略》中将韩国固有领土独岛称为“两国之间的争端地区”一事表示抗议。国防部阐明，独岛在历史、地理和国际法上均为韩国固有领土，国防部今后也将坚决应对任何有损独岛主权的企图。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121816990050400_P4.jpg?w=1200&ssl=1&quality=75" alt="12月18日，因日本在新版“安保三文件”中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816990050400_P4.jpg&q=75" alt="12月18日，因日本在新版“安保三文件”中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社"></div>
 
 12月18日，因日本在新版“安保三文件”中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社
 
@@ -182,7 +182,7 @@ zhanglili456@yna.co.kr
 
 另外，新版文件还正式表明将讨论引进核动力潜艇，并决定将至2031年财年，把国防预算扩至国内生产总值（GDP）的3%，大力扩军备武。国防部就此表示，日本的防卫安全政策应坚持和平宪法精神，朝着有利于地区和平与稳定的方向推进。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121816970050400_P4.jpg?w=1200&ssl=1&quality=75" alt="12月18日，因日本在新版安保三文件中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816970050400_P4.jpg&q=75" alt="12月18日，因日本在新版安保三文件中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社"></div>
 
 12月18日，因日本在新版安保三文件中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社
 
@@ -262,7 +262,7 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 另值得一提的是，近10年来中国自韩重点进口品从成品转为材料和零部件。单看电池，成品进口额从10.62亿美元减少至4.08亿美元，但材料进口额从4.26亿美元增至33.58亿美元，增幅约为8倍。显示器成品进口额也减少，但相关材料及零部件进口额从11.08亿美元增至25.98亿美元。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002600881_02_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：京畿道平泽港 韩联社"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002600881_02_i_P4.jpg&q=75" alt="资料图片：京畿道平泽港 韩联社"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 

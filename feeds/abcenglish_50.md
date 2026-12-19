@@ -1,3 +1,23 @@
+### Rider dies, 15yo passenger injured in motorbike and bus collision
+
+*2026-12-18 23:37*
+
+A young rider is dead and his 15-year-old female pillion passenger is in hospital after a motorcycle collided with a bus north of Hobart.
+
+標籤：Road Accidents and Incidents
+
+
+---
+### What Texans can tell us about the data centre boom coming to country Australia
+
+*2026-12-18 23:31｜Grace Nakamura*
+
+The deep south in the United States and rural Queensland have a lot in common, including becoming sought-after destinations for data centre developers.
+
+標籤：Data Centres
+
+
+---
 ### Distance stars cap breakout seasons with Aus Athletics awards
 
 *2026-12-18 23:09*
@@ -58,7 +78,7 @@ From builder to court advocate, a scared boy grew up and now he's the one asking
 
 
 ---
-### Hobart students pull invasive starfish from local waterway
+### Students pull thousands of invasive starfish from local waterway
 
 *2026-12-18 21:51｜Bec Pridham*
 
@@ -225,23 +245,3 @@ Australia's football administrators are facing questions over their silence afte
 The conviction of outspoken Vice-President Sara Duterte will have big consequences for the Philippines and the region.
 
 標籤：World Politics
-
-
----
-### 'Unbearable' illness doubted for decades has new data to back its case
-
-*2026-12-18 19:09｜Evan Young*
-
-ME/CFS sufferers have fought disbelief for decades. Advocates hope a new study could be a turning point.
-
-標籤：Disabilities、Chronic Fatigue Syndrome、People With Disability、Health
-
-
----
-### Family shocked after regional Victorian hospital sent baby home with skull fracture
-
-*2026-12-18 19:08｜Antonia O'Flaherty*
-
-A five-month-old baby who was not given a CT scan at a regional Victorian hospital after falling off a coffee table later needed emergency brain surgery to relieve pressure from extensive bleeding from the injury.
-
-標籤：Healthcare Facilities、Infant Health、Health Administration

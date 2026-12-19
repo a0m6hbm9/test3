@@ -102,7 +102,7 @@ The US has approved the first blood test that screens for dozens of cancers at o
 
 *2026-12-18 13:05*
 
-Germany's governing coalition showed signs of division over a possible ban on the far-right AfD. The party itself accused its political opponents of trying to sideline it. Follow DW for the latest.
+Germany's governing coalition showed signs of division over a possible ban on the far-right AfD. The party itself accused its political opponents of trying to sideline it.
 
 標籤：News
 

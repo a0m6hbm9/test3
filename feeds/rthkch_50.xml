@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-19T06:58:00+08:00</updated>
+  <updated>2026-12-19T07:24:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,29 @@
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882115-20261219.htm</id>
+    <title>《環看天下》：菲國副總統彈劾案折射兩大政治家族鬥爭</title>
+    <updated>2026-12-19T07:24:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>《環看天下》：菲國副總統彈劾案折射兩大政治家族鬥爭
+</p>
+<p>2026-12-19 HKT 07:24
+</p>
+<p align="center"><img alt="莎拉被免去副總統職務。（路透社資料圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882115_1_20261219074044.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>莎拉被免去副總統職務。（路透社資料圖片）
+</p>
+<p>菲律賓參議院日前表決副總統彈劾案，莎拉被免去副總統職務。莎拉的團隊籲各方保持冷靜。莎拉的政敵、總統小馬可斯說，將提名一名新的副總統。 外界將莎拉彈劾案與她的爸爸杜特爾特在國際刑事法院受審，一併分析，指兩人的處境是菲律賓兩大政治家族鬥爭的結果。 分析又指家族政治在當地已構成結構性頑疾，滋生貪污腐敗，拖累經濟發展與政府治理。 編輯：羅宇光
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882115-20261219.htm"/>
+    <summary>菲律賓參議院日前表決副總統彈劾案，莎拉被免去副總統職務。莎拉的團隊籲各方保持冷靜。莎拉的政敵、總統小馬可斯說，將提名一名新的副總統。 外界將莎拉彈劾案與她的爸爸杜特爾特在國際刑事法院受審，一併分析，指兩人的處境是菲律賓兩大政治家族鬥爭的結果...</summary>
+    <published>2026-12-19T07:24:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882114-20261219.htm</id>
     <title>港股ADR個別發展</title>
-    <updated>2026-12-19T06:58:00+08:00</updated>
+    <updated>2026-12-18T22:58:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 06:58
@@ -31,7 +51,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882113-20261219.htm</id>
     <title>意甲國際米蘭作客5:1擊敗萊切</title>
-    <updated>2026-12-19T06:52:00+08:00</updated>
+    <updated>2026-12-18T22:52:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 06:52
@@ -49,7 +69,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882112-20261219.htm</id>
     <title>日本加息後日圓一度上升　其後偏軟</title>
-    <updated>2026-12-19T06:51:00+08:00</updated>
+    <updated>2026-12-18T22:51:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 06:51
@@ -165,14 +185,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882105-20261219.htm</id>
     <title>華裔廚師梁傑財葬禮在紐約舉行　大批市民及政界人士到場悼念</title>
-    <updated>2026-12-18T23:19:37.368827+00:00</updated>
+    <updated>2026-12-18T23:49:29.495372+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>華裔廚師梁傑財葬禮在紐約舉行 大批市民及政界人士到場悼念
 </p>
 <p>2026-12-19 HKT 05:33
 </p>
-<p align="center"><img alt="梁傑財的喪禮當地星期五舉行。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882105_1_20261219055225.jpg&q=75"/>
+<p align="center"><img alt="梁傑財的喪禮當地星期五舉行。（路透社）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882105_1_20261219055225.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>梁傑財的喪禮當地星期五舉行。（路透社）</em>
 </p>
@@ -185,12 +205,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882104-20261219.htm</id>
     <title>塞爾維亞軍工廠爆炸事故增至16人死亡</title>
-    <updated>2026-12-18T23:19:37.368827+00:00</updated>
+    <updated>2026-12-18T23:49:29.495372+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 04:52
 </p>
-<p align="center"><img alt="居民在修復因爆炸受損的房屋。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882104_1_20261219014114.jpg&q=75"/>
+<p align="center"><img alt="居民在修復因爆炸受損的房屋。（路透社）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882104_1_20261219014114.jpg?w=800&ssl=1&quality=70"/>
 </p>
 <p align="center"><em>居民在修復因爆炸受損的房屋。（路透社）</em>
 </p>
@@ -203,14 +223,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882103-20261219.htm</id>
     <title>王毅同塔吉克外長會談　稱願深化合作構建更緊密命運共同體</title>
-    <updated>2026-12-18T23:19:37.368827+00:00</updated>
+    <updated>2026-12-18T23:49:29.495372+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>王毅同塔吉克外長會談 稱願深化合作構建更緊密命運共同體
 </p>
 <p>2026-12-19 HKT 04:11
 </p>
-<p align="center"><img alt="王毅在北京同塔吉克外長穆赫里丁舉行會談。（新華社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882103_1_20261219014633.jpg&q=75"/>
+<p align="center"><img alt="王毅在北京同塔吉克外長穆赫里丁舉行會談。（新華社）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882103_1_20261219014633.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>王毅在北京同塔吉克外長穆赫里丁舉行會談。（新華社）
 </p>
@@ -223,12 +243,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882102-20261219.htm</id>
     <title>克里米亞大橋遇襲後部分恢復通行</title>
-    <updated>2026-12-18T23:19:37.368827+00:00</updated>
+    <updated>2026-12-18T23:49:29.495372+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 03:55
 </p>
-<p align="center"><img alt="在克里米亞黑海度假城市葉夫帕托里亞，一輛電車駛過一個車站。（路透社資料圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882102_1_20261219015153.jpg&q=75"/>
+<p align="center"><img alt="在克里米亞黑海度假城市葉夫帕托里亞，一輛電車駛過一個車站。（路透社資料圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882102_1_20261219015153.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>在克里米亞黑海度假城市葉夫帕托里亞，一輛電車駛過一個車站。（路透社資料圖片）
 </p>
@@ -241,14 +261,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882101-20261219.htm</id>
     <title>俄羅斯批評歐盟對俄實施非法單邊限制不可接受</title>
-    <updated>2026-12-18T23:19:37.368827+00:00</updated>
+    <updated>2026-12-18T23:49:29.495372+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>俄羅斯批評歐盟對俄實施非法單邊限制不可接受
 </p>
 <p>2026-12-19 HKT 01:55
 </p>
-<p align="center"><img alt="俄羅斯表示，歐盟對俄實施的非法單邊限制不可接受。（路透社資料圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882101_1_20261219015527.jpg&q=75"/>
+<p align="center"><img alt="俄羅斯表示，歐盟對俄實施的非法單邊限制不可接受。（路透社資料圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882101_1_20261219015527.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>俄羅斯表示，歐盟對俄實施的非法單邊限制不可接受。（路透社資料圖片）
 </p>
@@ -261,14 +281,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882096-20261219.htm</id>
     <title>美國消費者信心改善　惟憂經濟前景仍不確定</title>
-    <updated>2026-12-18T23:19:37.368827+00:00</updated>
+    <updated>2026-12-18T23:49:29.495372+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>美國消費者信心改善 惟憂經濟前景仍不確定
 </p>
 <p>2026-12-19 HKT 01:37
 </p>
-<p align="center"><img alt="數據顯示，美國消費者信心改善，但認為經濟前景存在很大不確定性。（新華社資料圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882096_1_20261218235838.jpg&q=75"/>
+<p align="center"><img alt="數據顯示，美國消費者信心改善，但認為經濟前景存在很大不確定性。（新華社資料圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882096_1_20261218235838.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>數據顯示，美國消費者信心改善，但認為經濟前景存在很大不確定性。（新華社資料圖片）
 </p>
@@ -281,14 +301,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882100-20261219.htm</id>
     <title>俄羅斯指日本正推進新一輪軍事化　稱會全面評估「安保三文件」</title>
-    <updated>2026-12-18T23:19:37.368827+00:00</updated>
+    <updated>2026-12-18T23:49:29.495372+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>俄羅斯指日本正推進新一輪軍事化 稱會全面評估「安保三文件」
 </p>
 <p>2026-12-19 HKT 01:28
 </p>
-<p align="center"><img alt="扎哈羅娃表示，俄方認為日本正在推進新一輪軍事化。（路透社資料圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882100_1_20261219015301.jpg&q=75"/>
+<p align="center"><img alt="扎哈羅娃表示，俄方認為日本正在推進新一輪軍事化。（路透社資料圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882100_1_20261219015301.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>扎哈羅娃表示，俄方認為日本正在推進新一輪軍事化。（路透社資料圖片）
 </p>
@@ -301,14 +321,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882095-20261219.htm</id>
     <title>美國第3季經常帳赤字增至3614億美元　AI帶動商品進口額</title>
-    <updated>2026-12-18T23:19:37.368827+00:00</updated>
+    <updated>2026-12-18T23:49:29.495372+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>美國第3季經常帳赤字增至3614億美元 AI帶動商品進口額
 </p>
 <p>2026-12-19 HKT 00:48
 </p>
-<p align="center"><img alt="美國第3季經常帳赤字擴大39%至3614億美元，創去年首季以來新高。（法新社資料圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882095_1_20261218225810.jpg&q=75"/>
+<p align="center"><img alt="美國第3季經常帳赤字擴大39%至3614億美元，創去年首季以來新高。（法新社資料圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882095_1_20261218225810.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>美國第3季經常帳赤字擴大39%至3614億美元，創去年首季以來新高。（法新社資料圖片）
 </p>
@@ -321,12 +341,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882099-20261219.htm</id>
     <title>哥倫比亞首都發生爆炸襲擊　1死4傷</title>
-    <updated>2026-12-18T23:19:37.368827+00:00</updated>
+    <updated>2026-12-18T23:49:29.495372+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 00:11
 </p>
-<p align="center"><img alt="執法人員在事發現場一帶處理。（法新社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882099_1_20261219004242.jpg&q=75"/>
+<p align="center"><img alt="執法人員在事發現場一帶處理。（法新社）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882099_1_20261219004242.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>執法人員在事發現場一帶處理。（法新社）</em>
 </p>
@@ -339,14 +359,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882098-20261219.htm</id>
     <title>入境處連日打擊非法勞工行動　突擊600多處地點拘逾百人</title>
-    <updated>2026-12-18T23:19:37.368827+00:00</updated>
+    <updated>2026-12-18T23:49:29.495372+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>入境處連日打擊非法勞工行動 突擊600多處地點拘逾百人
 </p>
 <p>2026-12-19 HKT 00:09
 </p>
-<p align="center"><img alt="入境處發現有社交平台以低收費作招徠，聲稱可跨境提供上門裝修和清潔服務，於是派員喬裝顧客預約，拘捕相關人士。(入境處提供)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882098_1_20261219010227.jpg&q=75"/>
+<p align="center"><img alt="入境處發現有社交平台以低收費作招徠，聲稱可跨境提供上門裝修和清潔服務，於是派員喬裝顧客預約，拘捕相關人士。(入境處提供)" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882098_1_20261219010227.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>入境處發現有社交平台以低收費作招徠，聲稱可跨境提供上門裝修和清潔服務，於是派員喬裝顧客預約，拘捕相關人士。(入境處提供)
 </p>
@@ -359,14 +379,14 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882097-20261218.htm</id>
     <title>發展局局長指示支援及服務局向交驗樓顧問預審名單公司發招標文件</title>
-    <updated>2026-12-18T23:19:37.368827+00:00</updated>
+    <updated>2026-12-18T23:49:29.495372+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>發展局局長指示支援及服務局向交驗樓顧問預審名單公司發招標文件
 </p>
 <p>2026-12-18 HKT 23:59
 </p>
-<p align="center"><img alt="發展局局長作為支援及服務局的首任董事，已指示支援及服務局向早前遞交驗樓顧問「預審名單」的公司發出招標文件。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882097_1_20261219000536.jpg&q=75"/>
+<p align="center"><img alt="發展局局長作為支援及服務局的首任董事，已指示支援及服務局向早前遞交驗樓顧問「預審名單」的公司發出招標文件。（港台圖片）" loading="lazy" src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882097_1_20261219000536.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>發展局局長作為支援及服務局的首任董事，已指示支援及服務局向早前遞交驗樓顧問「預審名單」的公司發出招標文件。（港台圖片）
 </p>
@@ -955,25 +975,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882059-20261218.htm"/>
     <summary>印度東部西孟加拉邦過去星期日晚發生的煤礦爆炸事故，遇難人數升至42人。 印度傳媒報道，專業礦山救援隊、陸軍人員和外國救援專家正參與救援，但由於井下存在大量有毒氣體，並存在二次爆炸風險，救援工作面臨困難。 總理莫迪主持召開高級別會議，聽取救援...</summary>
     <published>2026-12-18T17:14:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882056-20261218.htm</id>
-    <title>本港二手樓價按星期反彈逾0.5%　中原料樓價調整未結束</title>
-    <updated>2026-12-18T16:20:40.874222+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>本港二手樓價按星期反彈逾0.5% 中原料樓價調整未結束
-</p>
-<p>2026-12-18 HKT 16:56
-</p>
-<p align="center"><img alt="CCL按星期反彈0.52%，今年累計升約9.5%。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882056_1_20261218164659.jpg&q=75"/>
-</p>
-<p>CCL按星期反彈0.52%，今年累計升約9.5%。（港台圖片）
-</p>
-<p>反映本港二手樓價走勢的中原城市領先指數（CCL）最新報157.74，按星期升0.52%，自近7個月低位反彈；今年累計升約9.5%。 中原指，港股偏軟、內地收緊資金管制、加息陰霾，以及臨近聖誕節長假等因素影響，成交明顯減慢，認為樓價調整仍未結束。 大型屋苑樓價按星期升約0.6%，中小型單位升逾0.5%，大型單位升逾0.4%。分區樓價普遍上升，九龍及新界西升逾1%，港島近乎持平，新界東跌1%。 編輯：宋家樑
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882056-20261218.htm"/>
-    <summary>反映本港二手樓價走勢的中原城市領先指數（CCL）最新報157.74，按星期升0.52%，自近7個月低位反彈；今年累計升約9.5%。 中原指，港股偏軟、內地收緊資金管制、加息陰霾，以及臨近聖誕節長假等因素影響，成交明顯減慢，認為樓價調整仍未結...</summary>
-    <published>2026-12-18T16:56:00+08:00</published>
   </entry>
 </feed>

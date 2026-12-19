@@ -1,3 +1,21 @@
+### 《環看天下》：菲國副總統彈劾案折射兩大政治家族鬥爭
+
+*2026-12-19 07:24*
+
+added by RTHK
+
+《環看天下》：菲國副總統彈劾案折射兩大政治家族鬥爭
+
+2026-12-19 HKT 07:24
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882115_1_20261219074044.jpg?w=1200&ssl=1&quality=75" alt="莎拉被免去副總統職務。（路透社資料圖片）"></div>
+
+莎拉被免去副總統職務。（路透社資料圖片）
+
+菲律賓參議院日前表決副總統彈劾案，莎拉被免去副總統職務。莎拉的團隊籲各方保持冷靜。莎拉的政敵、總統小馬可斯說，將提名一名新的副總統。 外界將莎拉彈劾案與她的爸爸杜特爾特在國際刑事法院受審，一併分析，指兩人的處境是菲律賓兩大政治家族鬥爭的結果。 分析又指家族政治在當地已構成結構性頑疾，滋生貪污腐敗，拖累經濟發展與政府治理。 編輯：羅宇光
+
+
+---
 ### 港股ADR個別發展
 
 *2026-12-19 06:58*
@@ -142,7 +160,7 @@ added by RTHK
 
 2026-12-19 HKT 05:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882105_1_20261219055225.jpg&q=75" alt="梁傑財的喪禮當地星期五舉行。（路透社）"></div><p align="center"><em>梁傑財的喪禮當地星期五舉行。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882105_1_20261219055225.jpg?w=1200&ssl=1&quality=75" alt="梁傑財的喪禮當地星期五舉行。（路透社）"></div><p align="center"><em>梁傑財的喪禮當地星期五舉行。（路透社）</em></p>
 
 在美國紐約地鐵遇襲重傷不治的華裔移民廚師梁傑財，當地星期五在布魯克林一間殯儀館舉殯，家人專程由內地赴美送別，大批市民及政界人士到場悼念，警察在現場維持秩序。 出席儀式的紐約市長馬姆達尼形容，梁傑財對紐約的付出換來殘酷對待，令人感到無比心碎，唔少亞裔鄰居亦因為事件感到恐懼，他對此感到非常難過；州長霍楚爾就強調，努力工作及守法的人理應得到安全保障。 在公眾瞻仰和發言活動結束後，梁傑財的家屬舉行私人告別儀式，並進行封棺，靈杦移送到史丹頓島安葬。 編輯︰張萬燕
 
@@ -156,7 +174,7 @@ added by RTHK
 
 2026-12-19 HKT 04:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882104_1_20261219014114.jpg&q=75" alt="居民在修復因爆炸受損的房屋。（路透社）"></div><p align="center"><em>居民在修復因爆炸受損的房屋。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882104_1_20261219014114.jpg?w=1200&ssl=1&quality=75" alt="居民在修復因爆炸受損的房屋。（路透社）"></div><p align="center"><em>居民在修復因爆炸受損的房屋。（路透社）</em></p>
 
 塞爾維亞內務部表示，首都貝爾格萊德附近巴里奇地區軍工廠爆炸事故增至16人死亡，遇難者包括一名消防救援人員和15名民眾。 位於貝爾格萊德西南郊巴里奇地區的「第一火花」軍工廠上星期六凌晨發生爆炸，現場明火在剛過去的星期三撲滅。當局說，爆炸造成超過1700人受傷，周邊居民被迫疏散，累計投入979名人員參與救援。 有關部門正協調事故善後工作，包括評估受損建築安全狀況、安置受災居民及保障疏散居民安全回家等。歐盟委員會主席馮德萊恩日前到訪塞爾維亞，宣布歐盟將調動6000萬歐元資金，幫助塞爾維亞展開災後恢復工作。 編輯︰張萬燕
 
@@ -172,7 +190,7 @@ added by RTHK
 
 2026-12-19 HKT 04:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882103_1_20261219014633.jpg&q=75" alt="王毅在北京同塔吉克外長穆赫里丁舉行會談。（新華社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882103_1_20261219014633.jpg?w=1200&ssl=1&quality=75" alt="王毅在北京同塔吉克外長穆赫里丁舉行會談。（新華社）"></div>
 
 王毅在北京同塔吉克外長穆赫里丁舉行會談。（新華社）
 
@@ -188,7 +206,7 @@ added by RTHK
 
 2026-12-19 HKT 03:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882102_1_20261219015153.jpg&q=75" alt="在克里米亞黑海度假城市葉夫帕托里亞，一輛電車駛過一個車站。（路透社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882102_1_20261219015153.jpg?w=1200&ssl=1&quality=75" alt="在克里米亞黑海度假城市葉夫帕托里亞，一輛電車駛過一個車站。（路透社資料圖片）"></div>
 
 在克里米亞黑海度假城市葉夫帕托里亞，一輛電車駛過一個車站。（路透社資料圖片）
 
@@ -206,7 +224,7 @@ added by RTHK
 
 2026-12-19 HKT 01:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882101_1_20261219015527.jpg&q=75" alt="俄羅斯表示，歐盟對俄實施的非法單邊限制不可接受。（路透社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882101_1_20261219015527.jpg?w=1200&ssl=1&quality=75" alt="俄羅斯表示，歐盟對俄實施的非法單邊限制不可接受。（路透社資料圖片）"></div>
 
 俄羅斯表示，歐盟對俄實施的非法單邊限制不可接受。（路透社資料圖片）
 
@@ -224,7 +242,7 @@ added by RTHK
 
 2026-12-19 HKT 01:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882096_1_20261218235838.jpg&q=75" alt="數據顯示，美國消費者信心改善，但認為經濟前景存在很大不確定性。（新華社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882096_1_20261218235838.jpg?w=1200&ssl=1&quality=75" alt="數據顯示，美國消費者信心改善，但認為經濟前景存在很大不確定性。（新華社資料圖片）"></div>
 
 數據顯示，美國消費者信心改善，但認為經濟前景存在很大不確定性。（新華社資料圖片）
 
@@ -242,7 +260,7 @@ added by RTHK
 
 2026-12-19 HKT 01:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882100_1_20261219015301.jpg&q=75" alt="扎哈羅娃表示，俄方認為日本正在推進新一輪軍事化。（路透社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882100_1_20261219015301.jpg?w=1200&ssl=1&quality=75" alt="扎哈羅娃表示，俄方認為日本正在推進新一輪軍事化。（路透社資料圖片）"></div>
 
 扎哈羅娃表示，俄方認為日本正在推進新一輪軍事化。（路透社資料圖片）
 
@@ -260,7 +278,7 @@ added by RTHK
 
 2026-12-19 HKT 00:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882095_1_20261218225810.jpg&q=75" alt="美國第3季經常帳赤字擴大39%至3614億美元，創去年首季以來新高。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882095_1_20261218225810.jpg?w=1200&ssl=1&quality=75" alt="美國第3季經常帳赤字擴大39%至3614億美元，創去年首季以來新高。（法新社資料圖片）"></div>
 
 美國第3季經常帳赤字擴大39%至3614億美元，創去年首季以來新高。（法新社資料圖片）
 
@@ -276,7 +294,7 @@ added by RTHK
 
 2026-12-19 HKT 00:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882099_1_20261219004242.jpg&q=75" alt="執法人員在事發現場一帶處理。（法新社）"></div><p align="center"><em>執法人員在事發現場一帶處理。（法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882099_1_20261219004242.jpg?w=1200&ssl=1&quality=75" alt="執法人員在事發現場一帶處理。（法新社）"></div><p align="center"><em>執法人員在事發現場一帶處理。（法新社）</em></p>
 
 哥倫比亞首都波哥大市中心發生爆炸襲擊事件，造成1死4傷。 波哥大市長表示，事發在當地星期四晚，襲擊者騎摩托車向聚集在市內一處民宅前的人群投擲爆炸裝置。事發後，警方將5名傷者送院，其中1人經搶救無效死亡。市長說，襲擊可能與犯罪團夥之間的衝突有關。警方已成立專門調查組，追捕涉案人員。 當地傳媒報道，事發地點距離哥倫比亞總統府只是幾個街區。 編輯︰張萬燕
 
@@ -292,7 +310,7 @@ added by RTHK
 
 2026-12-19 HKT 00:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882098_1_20261219010227.jpg&q=75" alt="入境處發現有社交平台以低收費作招徠，聲稱可跨境提供上門裝修和清潔服務，於是派員喬裝顧客預約，拘捕相關人士。(入境處提供)"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882098_1_20261219010227.jpg?w=1200&ssl=1&quality=75" alt="入境處發現有社交平台以低收費作招徠，聲稱可跨境提供上門裝修和清潔服務，於是派員喬裝顧客預約，拘捕相關人士。(入境處提供)"></div>
 
 入境處發現有社交平台以低收費作招徠，聲稱可跨境提供上門裝修和清潔服務，於是派員喬裝顧客預約，拘捕相關人士。(入境處提供)
 
@@ -310,7 +328,7 @@ added by RTHK
 
 2026-12-18 HKT 23:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882097_1_20261219000536.jpg&q=75" alt="發展局局長作為支援及服務局的首任董事，已指示支援及服務局向早前遞交驗樓顧問「預審名單」的公司發出招標文件。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882097_1_20261219000536.jpg?w=1200&ssl=1&quality=75" alt="發展局局長作為支援及服務局的首任董事，已指示支援及服務局向早前遞交驗樓顧問「預審名單」的公司發出招標文件。（港台圖片）"></div>
 
 發展局局長作為支援及服務局的首任董事，已指示支援及服務局向早前遞交驗樓顧問「預審名單」的公司發出招標文件。（港台圖片）
 
@@ -1657,19 +1675,3 @@ added by RTHK
 人民幣中間價報6.706兌1美元，較上日中間價升27點子。（港台圖片）
 
 人民幣中間價報6.706兌1美元，較上日中間價升27點子。 編輯：張詩民
-
-
----
-### 台股初段升逾2%
-
-*2026-12-18 09:09*
-
-added by RTHK
-
-2026-12-18 HKT 09:09
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881991_1_20261218090815.jpg&q=75" alt="台灣加權指數較早時報39142點，升874點，升幅2.29%。（港台圖片）"></div>
-
-台灣加權指數較早時報39142點，升874點，升幅2.29%。（港台圖片）
-
-台灣股市初段上升。 加權指數較早時報39142點，升874點，升幅2.29%。 編輯：宋家樑

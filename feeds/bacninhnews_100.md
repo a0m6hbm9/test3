@@ -1786,63 +1786,13 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 总体来看，越南吸引外资的优势正从劳动力成本向工业配套、基础设施和综合运营能力延伸。本次论坛整合第一太平戴维斯的市场咨询、VSIP的工业园区体系、BW Industrial的厂房解决方案及Ascentium的企业咨询服务，为中国台湾制造企业在越南选择生产基地和投资模式提供参考。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/qp.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fqp.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/tt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Ftt.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct.jpg&q=75"></div>
 
 標籤：越南成为中国台湾企业拓展东南亚制造业的重要目的地
-
-
----
-### 中国台湾两大集团拟在北宁市投资项目
-
-*2026-12-11*
-
-（北宁报网）北宁市人民委员会主席、市委副书记范黄山日前主持会见并与赴当地了解投资机会的中国台湾企业代表团举行工作会谈。
-
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/chu-tich-pham-hoang-son-tiep-doanh-nghiep-dai-loan-4.jpg?w=800&ssl=1&quality=75"></div>
-
-北宁市人民委员会主席、市委副书记范黄山和北宁市人民委员会副主席范文盛等领导出席会议。
-
-中国台湾企业代表团成员包括：华新丽华（Walsin Lihwa）集团总经理焦子谦及其领导班子，允强实业股份有限公司（YC Ino）总经理张博凯及其领导班子。
-
-在会谈开场致辞中，北宁市人民委员会主席范黄山对代表团到访北宁表示欢迎。他介绍了北宁市的基本情况，并指出，北宁是工业发展较为发达的城市，招商引资工作始终位居全国前列。2026年，北宁市
-
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/lanh-dao-doanh-nghiep-phat-bieu.jpg?w=800&ssl=1&quality=75"></div>
-
-华新丽华集团总经理焦子谦介绍集团下一步在北宁市开展的投资计划。
-
-经济增长率位居全国第二，各项领导和管理指标始终处于全国前五，出口额则位居全国首位。
-
-截至目前，北宁市已吸引来自47个国家和地区的企业前来投资，注册投资总额超过52亿美元。其中，中国台湾企业在当地投资的还在生效期内项目约138个，投资总额达17亿美元，最具代表性企业包括富士康（Foxconn）、神达（Mitac）、福山（Fushan）等大型企业。
-
-在会谈中，华新丽华集团总经理焦子谦介绍了企业的整体实力。该集团业务涉及基础材料、特种材料、房地产、半导体、电子元器件及显示屏等多个领域，在全球拥有广泛的生产网络。华新丽华集团在为航空航天、汽车、医疗和能源等行业供应高标准材料方面拥有多年经验。
-
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/doanh-nghiep-dai-loan.jpg?w=800&ssl=1&quality=75"></div>
-
-允强实业股份有限公司总经理张博凯介绍企业情况，并就推动项目尽早在当地落地实施向北宁市提出了建议。
-
-下一步，华新丽华集团在北宁市开展投资时将与合作伙伴携手实施液冷技术系统项目。这视为集团投资布局的起点；待项目成功实施后，集团将继续扩大投资规模，并拓展至其他领域。
-
-在会谈中，允强实业股份有限公司总经理张博凯也介绍了该公司的业务领域及投资方向。允强实业股份有限公司成立于1973年，最初从事焊接钢管生产，如今已在世界多个国家设有工厂，主要产品为各类钢材，广泛应用于多个工业领域，其中包括半导体行业。
-
-两家企业领导人均表示，希望北宁市予以关注并提供便利条件，推动投资者尽早在当地启动项目。
-
-对于企业提出的建议，北宁市人民委员会主席范黄山和北宁市人民委员会副主席范文盛对两个项目的意义给予高度评价。
-
-北宁市领导承诺，将最大限度支持投资者提出的各项建议，不仅实行“绿色通道”机制，还将根据企业提出的要求和项目进度需求，以最快速度予以办理。
-
-值此机会，北宁市人民委员会主席范黄山向两大企业领导人代表赠送“北宁文化遗产盘”纪念品。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/dl.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/gd.jpg?w=800&ssl=1&quality=75"></div>
-
-標籤：中国台湾两大集团拟在北宁市投资项目
 
 
 ---
@@ -1852,7 +1802,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 （北宁报网）12月4日晚，由北宁市人民委员会主办的以“北宁水果——越南农产品的精华”为主题的2026年北宁水果节开幕式在朱坊中心广场举行。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt1.jpg&q=75"></div>
 
 国会副主席阮氏清和各位代表举行2026年北宁水果节开幕式。
 
@@ -1860,7 +1810,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 北宁市委常务委员会委员、市人民委员会副主席、水果节组委会主任范文盛致开幕词时表示，在前几届成功举办和广泛影响的基础上，2026年北宁水果节将以开放、体验性强、充满数字时代精神设计。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/le-hoi-trai-cay-bac-ninh-2026-bac-ninh-luc-ngan-chu-cam-buoi2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fle-hoi-trai-cay-bac-ninh-2026-bac-ninh-luc-ngan-chu-cam-buoi2.jpg&q=75"></div>
 
 国会副主席阮氏清和各位代表参观北宁水果节上的水果产品展位。
 
@@ -1872,7 +1822,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 为了提升北宁水果的品质，打造可持续发展的北宁水果品牌，市人民委员会副主席建议农民、合作社和企业继续研究和选择适合各地区土壤条件的高经济价值水果品种；同时，不断提高质量，改进包装，完善包装、保鲜方法。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/dau-gia2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdau-gia2.jpg&q=75"></div>
 
 北宁市人民委员会副主席范文盛向参加北宁水果节期间两场美丽果树拍卖会的企业家赠送鲜花。
 
@@ -1924,11 +1874,11 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 越南同交出口食品股份公司（DOVECO）董事长丁高奎认为，2026年越南果蔬出口额有望达95亿至100亿美元。为拓展未来增长空间，须重点破解品种培育、原料产区建设和加工技术方面的瓶颈。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/dl1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdl1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/ct3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/ct.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct.jpg&q=75"></div>
 
 標籤：越南果蔬出口提速 力争突破100亿美元
 
@@ -1942,7 +1892,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 (北宁报网）12月3日晚，越南农业与环境部同胡志明市人民委员会在胡志明市西贡坊阮惠步行街联合举行题为“从传统中创新—迈向未来突破”的2026年越南“一乡一品”节开幕式。这是该活动首次在越南南部地区举办，旨在推介各地特色产品、促进商贸对接并拓展国内外消费市场。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/04/xh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F04%2Fxh.jpg&q=75"></div>
 
 2026年越南“一乡一品”节各展位吸引消费者驻足观看购物。
 
@@ -1958,11 +1908,11 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 活动期间，越南农业与环境部领导向32个生产经营主体颁发了2026年国家级OCOP产品五星认证，同时公布2026年“越南最佳乡村旅游目的地”评选结果并颁发奖项。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/04/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F04%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/03/dl8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fdl8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/03/kt7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fkt7.jpg&q=75"></div>
 
 標籤：2026年越南“一乡一品”节：提升产品价值、拓展消费市场
 
@@ -1974,7 +1924,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 （北宁报网）2026年，北宁市农林水产业（按现行价格计算）全行业生产总值预计达到67.027万亿越盾，较2025年增长6.9%。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/03/kt6.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fkt6.jpg&q=55"></div>
 
 在种植业方面，农业主管部门和各地方政府重点指导农民合理调整种植季节，加强集约化种植，推广安全生产流程。全年一年生农作物播种总面积超过20.77万公顷；水稻产量超过85.66万吨，各类蔬菜产量超过68.6万吨。
 
@@ -1986,11 +1936,11 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 下一阶段，农业与环境部门将继续与各地方政府加强协作，充分发挥各区域生产优势，大力推动科学技术在农业生产中的应用，主动做好疫病和自然灾害防控工作。同时，加强农产品生产、加工和销售各环节的协作，提高农业生产附加值和经济效益，推动农业可持续增长。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/03/kt5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fkt5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/03/xh1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fxh1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/03/kt3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fkt3.jpg&q=75"></div>
 
 標籤：北宁：农业生产总值约达67万亿越盾
 
@@ -2002,7 +1952,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 (北宁报网）越南农业与环境部表示，2026年11月，越南农林水产品出口额预计达71.3亿美元，环比增长4.5%。前11个月，出口总额预计达701亿美元，同比增长9.5%，首次超过2025年全年700.9亿美元的历史纪录。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/03/kt3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fkt3.jpg&q=75"></div>
 
 越南农业与环境部表示，2026年11月，越南农林水产品出口额预计达71.3亿美元，环比增长4.5%。前11个月，出口总额预计达701亿美元，同比增长9.5%，首次超过2025年全年700.9亿美元的历史纪录。
 
@@ -2028,7 +1978,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 从国别市场看，中国、美国和日本继续位列越南农林水产品出口市场前三位，市场份额分别为25.2%、20%和7.4%，越南对这三个市场的出口额均有所增长。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/03/kt2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fkt2.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F02%2Fnguyen-thi-oanh-gianh-huy-chuong-vang-noi-dung-10000m.jpg&q=75"></div>
 
@@ -2046,7 +1996,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 （北宁报网）据北宁市农业与环境局消息，目前，北宁市橙子、柚子、青枣和番石榴种植面积约为1.165万公顷，占全市水果种植总面积的21.7%，预计产量达11.8525万吨。其中，按照越南良好农业操作规范（VietGAP）生产的种植面积达7660公顷，有助于提升农产品质量，保障食品安全，并满足市场要求。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/30/2-bac-ninh-cong-nhan-vuon-cay-an-qua-dep.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F30%2F2-bac-ninh-cong-nhan-vuon-cay-an-qua-dep.jpg&q=60"></div>
 
 具体来看，按照VietGAP标准生产的柚子种植面积达3660公顷，占柚子总种植面积的70.38%，预计产量为3.26万吨。主要品种包括演柚、绿皮柚、桃糖柚、丑柚和黄柚等。
 
@@ -2058,11 +2008,11 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 与此同时，该部门还将与各乡、坊人民委员会协调，核查橙子、柚子、青枣和番石榴的种植面积，指导符合条件和标准的组织及个人申请颁发种植区代码。从而，逐步推动种植区域标准化，为产品服务国内市场及出口创造条件。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/30/kt1-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F30%2Fkt1-copy-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/30/kt-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F30%2Fkt-copy-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/30/4-w7a6511-bo-truong-bo-cong-thuong-le-manh-hung-lam-viec-voi-thanh-pho-bac-ninh-bac-ninh-cong-thuong-thu-hut-dau-tu-ha-tang-dien.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F30%2F4-w7a6511-bo-truong-bo-cong-thuong-le-manh-hung-lam-viec-voi-thanh-pho-bac-ninh-bac-ninh-cong-thuong-thu-hut-dau-tu-ha-tang-dien.jpg&q=75"></div>
 
 標籤：北宁：7660公顷橙子、柚子、青枣和番石榴按照VietGAP标准生产
 
@@ -2086,7 +2036,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 越南Sinowin工业责任有限公司是一家投资超过2507亿越盾的企业，专门为多种科技产品提供磁性材料，如：智能手机、笔记本电脑、汽车零部件、线性电机，战略合作伙伴包括三星、富士康、歌尔等。公司目前有招聘需求，尤其是技术人才。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/gd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fgd.jpg&q=75"></div>
 
 北宁市融合航空业人力资源开发的培训与实践
 
@@ -2128,7 +2078,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 此外，代表团还参观了T1和T2航站楼的公共区域，了解机场的工作环境、运营活动和技术系统。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/doan-cong-tac-tham-quan-cang-noi-bai.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fdoan-cong-tac-tham-quan-cang-noi-bai.jpg&q=75"></div>
 
 北宁市教育培训厅与Kenan Foundation Asia组织工作组造访内排国际航空港。
 
@@ -2226,7 +2176,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 近年来，BCI致力于创新培训计划和方法，与企业的实际需求和现代工业发展趋势密切相连，是后端半导体集成电路设备研发、制造和培训领域的领先机构。众多具有高应用潜力的行业和职业满足了劳动力市场的需求，例如：自动化、智能工厂、半导体集成电路、机器人、智能制造、机电一体化、电动汽车维修、数控加工、人工智能、嵌入式系统和物联网（IoT）。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/gd1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fgd1.jpg&q=75"></div>
 
 北宁市人民委员会常务副主席梅山参观了北宁工业高等专科学校的培训模式。
 
@@ -2270,7 +2220,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fsk.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/kt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fkt.jpg&q=75"></div>
 
 標籤：2026年越南国家创新创业节圆满落幕
 
@@ -2282,7 +2232,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 （北宁报网）东胡民间画手工业已被联合国教科文组织列入亟需保护的非物质文化遗产名录，这使得遗产保护、修复和传承变得尤为迫切。列入名录一年后，北宁市正多措并举，例如发展工艺村旅游、扶持艺人、教授工艺业、文档化和数字化，以履行联合国教科文组织的承诺和建议。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/vh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fvh.jpg&q=75"></div>
 
 东胡画村艺人阮友道在河内推广和介绍东胡民间画。
 
@@ -2358,9 +2308,9 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 <div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/ct1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/12/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/12/ct3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fct3.jpg&q=75"></div>
 
 標籤：越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -2372,7 +2322,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 (北宁报网）在全球国际旅游业预计增长1%至2%的背景下，越南旅游业仍保持积极增长势头，2026年前11月接待国际游客达2160万人次。在此基础上，越南旅游业力争2027年实现新突破，着力提升旅游产品质量、行业竞争力和国际地位。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/dl.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdl.jpg&q=75"></div>
 
 古街区独具特色的美食、交流和休闲娱乐空间，不仅丰富了游客的体验，也进一步增强了河内对国际客源市场的吸引力。
 
@@ -2394,11 +2344,11 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 另一方面，优先打造多元化旅游产品，包括演艺与遗产、电影与旅游目的地、音乐与节庆活动相结合的产品，以及美食旅游、夜间旅游和会奖旅游（MICE）产品。旅游推广和宣传活动也将朝着专业化、重点化方向推进，加强市场研究和数据应用，为需求预测和政策制定提供依据等。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/gd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fgd.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/doan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdoan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt-copy-1.jpg&q=75"></div>
 
 標籤：越南旅游业力争在2027年实现新突破
 
@@ -2412,7 +2362,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 (北宁报网）12月9日上午，嘉莱省在瑶池站举行欢迎仪式，迎接乘坐越南南北包租旅游专列抵达的240名中国游客，并向游客献花、赠送礼品。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/dl1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fdl1.jpg&q=75"></div>
 
 乘坐越南南北包租旅游专列抵达嘉莱省的中国游客。
 
@@ -2444,7 +2394,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 (北宁报网）今年前11个月，越南国际游客接待量创下历史新高，彰显了越南旅游业的吸引力和强劲的突破性增长能力。当前面临的课题是如何充分利用年底旅游旺季，实现增长目标，保持市场发展势头，为下一阶段发展注入可持续动力。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/dl.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fdl.jpg&q=75"></div>
 
 据越南财政部统计局公布的数据，2026年11月，越南接待国际游客约202万人次，环比增长8.9%。2026年前11个月，越南累计接待国际游客近2160万人次，较2025年同期增长12.6%。这一成绩成为越南旅游发展史上的又一个里程碑，即在2026年尚未结束之际，国际游客接待量已超过2025年全年水平（2120万人次）。
 
@@ -2464,11 +2414,11 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 对于来自东北亚这一核心客源市场、以往青睐赴越旅游的游客而言，传统旅游线路和景点以及熟悉的旅游产品可能已失去新鲜感。越南旅游业必须推陈出新：不能仅仅“销售”自然美景，而应转向提供与康养旅游、高端美食、夜间经济以及高尔夫球赛事、音乐活动等相结合的深度旅游体验。与此同时，应优化二维码跨境支付、电子钱包等数字化便民服务，满足年轻自由行游客的需求；进一步增加连接该客源市场二、三线城市与越南新兴旅游目的地的直飞包机航班。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/xh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fxh.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct-copy-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/tt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Ftt.jpg&q=75"></div>
 
 標籤：从国际游客接待量创新高到保持市场发展势头
 
@@ -2480,7 +2430,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 （北宁报网）位于北宁市南阳乡苗村社区文化旅游景点在2026年“越南最佳乡村旅游目的地”评选活动中按照公众投票数排名第六。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/dl-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fdl-copy-1.jpg&q=75"></div>
 
 北宁市苗村在越南35个乡村旅游目的地中排名第六。
 
@@ -2494,11 +2444,11 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 12月4日至6日，苗村共接待来自河内、海防、谅山、兴安、太原等地的游客3000余人次。这一活动为当地提供了推介自然风光和少数民族文化特色的契机，尤其是将旅游活动与农产品推广、销售相结合，有助于增加当地居民收入。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fct-copy-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/gd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fgd.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/kt-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt-copy-1.jpg&q=75"></div>
 
 標籤：北宁市苗村在越南35个乡村旅游目的地中排名第六
 
@@ -2524,7 +2474,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 第三次官贺之乡足迹北宁遗产马拉松赛不仅是一场有益的体育活动，更是为连接社区、推广旅游潜力、传播遗产价值搭建重要平台，同时也向国内外友人展现北宁市充满活力、富有文化特色的形象。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/dl1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fdl1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt1.jpg&q=75"></div>
 
@@ -2556,11 +2506,11 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 由285名运动员和56名教练员组成的北宁市体育代表团在29个比赛项目参加角逐。北宁市体育代表团所制定的目标是夺得90多枚奖牌，其中起码摘下30枚金牌，跻身本届全运会奖牌榜上前十位。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/xh6.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/xh1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh1.jpg&q=75"></div>
 
 標籤：北宁市体育代表团12月8日夺得三枚全运会金牌
 
@@ -2582,9 +2532,9 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/02/vh-copy-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F02%2Fvh-copy-2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/02/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F02%2Fkt1.jpg&q=75"></div>
 
 標籤：阮氏莺选手包揽三枚全运动金牌
 
@@ -2598,7 +2548,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 (北宁报网）2026年VnExpress河内午夜马拉松赛于11月27日上午在河内正式开幕，吸引1.2万名跑者参赛，其中包括近1000名国际跑者和2500名儿童。本届赛事创办以来规模最大，再次彰显了首都河内体育赛事的吸引力。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/29/tt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F29%2Ftt.jpg&q=75"></div>
 
 赛事组委会副主任黎云英在开幕式上致辞时表示，经过六届赛事的举办，VnExpress河内午夜马拉松赛已成为国内外跑步爱好者熟悉的聚会平台。尤其值得珍视的是跑步爱好者群体对赛事的深厚感情，这也是赛事能够持续保持吸引力并不断发展的重要动力。此外，国际跑者的参与不仅有助于提升赛事的竞技水平，也为跑步爱好者提供了交流和互动的平台。
 
@@ -2606,11 +2556,11 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 根据赛程安排，2026年VnExpress河内午夜马拉松赛将于11月29日凌晨举行，设42公里全程马拉松、21公里半程马拉松、10公里跑和5公里跑四个组别。跑者将从零时15分起至凌晨2时陆续出发。值得注意的是，42公里全程马拉松的关门时间（COT）为6小时15分钟，而整个赛道预计于6时30分关闭。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/29/thu-tuong.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F29%2Fthu-tuong.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/27/dl1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F27%2Fdl1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/27/kt8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F27%2Fkt8.jpg&q=75"></div>
 
 標籤：2026年VnExpress河内午夜马拉松赛吸引1.2万名跑者参赛
 
@@ -2624,7 +2574,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 (北宁报网）11月26日晚，在卡塔尔多哈举行的2026年U17男足世界杯G组末轮比赛中，越南U17男足队迎战马里U17男足队。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/27/tt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F27%2Ftt.jpg&q=75"></div>
 
 开场后，马里队利用体型、体力和拼抢能力的优势场面上占据主动，前场施压并频频打出有威胁的进攻。越南队采用防守反击，队形保持得十分紧密。上半场结束，两队均无建树。
 
@@ -2640,11 +2590,11 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 G组小组赛结束，以三战皆胜的马里队和三战两胜一负的比利时队晋级淘汰赛。越南队和新西兰均以三战一平两负出局。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/26/quang-canh-buoi-lam-viec.gif?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F26%2Fquang-canh-buoi-lam-viec.gif&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/26/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F26%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/26/xh-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F26%2Fxh-copy-1.jpg&q=75"></div>
 
 標籤：2026年U17男足世界杯：越南队止步于小组赛
 
@@ -2658,7 +2608,7 @@ G组小组赛结束，以三战皆胜的马里队和三战两胜一负的比利�
 
 (北宁报网）东道主柬埔寨已完成各项筹备工作，并派出由54名运动员组成的强大阵容，参加即将在首都金边奥林匹克国家综合体育场举行的2026年第六届亚洲越武道锦标赛。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/26/tt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F26%2Ftt.jpg&q=75"></div>
 
 越南越武道队全力备战2026年第六届亚洲越武道（Vovinam）锦标赛。
 
@@ -2668,17 +2618,17 @@ G组小组赛结束，以三战皆胜的马里队和三战两胜一负的比利�
 
 柬埔寨希望通过举办这一洲际体育盛会，进一步确立国内越武道运动的地位与发展潜力，同时向国际友人宣传其和平的国家形象、独特的文化魅力以及丰富的旅游资源。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/25/vh1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F25%2Fvh1.jpg&q=75"></div>
 
 （北宁报网）值此越南文化日之际，北宁市武强坊与韩国庆尚北道龟尾市文化中心11月24日晚联合举办以“特色交融——奋起融入”为主题的艺术晚会。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/25/xh1-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F25%2Fxh1-copy-1.jpg&q=75"></div>
 
 越南约1150万个就业岗位可能受到生成式人工智能影响
 
 （北宁报网）据国际劳工组织（ILO）估算，越南约有1150万个就业岗位可能受到生成式人工智能（AI）的影响，占就业岗位总数的20.8%。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/25/ct.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F25%2Fct.jpg&q=75"></div>
 
 第12届CLMV合作峰会和第11届ACMECS峰会即将在越南举行
 
@@ -2698,7 +2648,7 @@ G组小组赛结束，以三战皆胜的马里队和三战两胜一负的比利�
 
 (北宁报网）2026年11月22日上午，越南体育局局长阮名黄越在胡志明市会见来越参加第十届全国体育运动会的中国三支体育代表团，就运动员培养、教练员和专家交流、体育赛事组织及地方体育合作等议题举行会谈。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/25/xh1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F25%2Fxh1.jpg&q=75"></div>
 
 会谈期间，越南体育局与云南省体育局签署了体育发展合作备忘录。
 
@@ -2716,10 +2666,10 @@ G组小组赛结束，以三战皆胜的马里队和三战两胜一负的比利�
 
 会谈期间，越南体育局与云南省体育局签署了体育发展合作备忘录。阮名黄越还提出，双方可联合举办马拉松、自行车赛以及摩托车、汽车交流展示活动，推动竞技体育与群众体育协同发展，促进边境地区交流，展示地方形象，增进两国人民友谊。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/25/kt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F25%2Fkt.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/25/pmi-zhi-su-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F25%2Fpmi-zhi-su-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/25/xh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F25%2Fxh.jpg&q=75"></div>
 
 標籤：越中加强体育合作 拓展人才培养与地方交流

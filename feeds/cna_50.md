@@ -316,6 +316,52 @@
 
 
 ---
+### 早安世界》普發現金1萬先行動支案通過　賴總統：行政團隊做好準備
+
+*2026-12-19 07:15｜更新：2026-12-19 07:17*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/2000x1533_wmky_94714283423473_202612070027000000.jpg?w=800&ssl=1&quality=75" alt="總統賴清德。（中央社檔案照片）"></div><p align="center"><em>總統賴清德。（中央社檔案照片）</em></p>
+
+立法院會18日下午經表決，在國民黨人數優勢下，45票贊成、民眾黨8票反對、民進黨40人棄權，二讀通過國民黨團所提「116年度中央政府總預算普發現金先予動支案」，同意先行動支 普發現金1萬元 預算共2357億1727萬元。總統賴清德表示，為讓民眾農曆年前領到紅包，已請 行政團隊 做好準備；總統與行政院長 卓榮泰 均強調，總預算涵蓋國防、科技、中小微企業轉型等完整規劃，期盼立法院儘速如期完成審議。（ 看完整報導 ）
+
+九合一選舉落幕後共有8席區域立委須補選，中選會18日決議於明年3月13日上午8時至下午4時投票。須補選的8位當選人包含台中市長何欣純、台南市長陳亭妃、高雄市長賴瑞隆、彰化縣長陳素月、雲林縣長劉建國、嘉義縣長蔡易餘、金門縣長陳玉珍及嘉義市長王美惠。12月29日發布選舉公告、明年1月4日至8日受理登記、2月3日抽籤號次、3月3日至12日辦政見會、3月19日公告當選人名單。另外，朝野協商決議，立法院下會期明年2月26日 開議 。（ 看完整報導 ）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fimages%2Fad%2Fad750x120.jpg&q=75" alt="加入好友"></div><p align="center"><em>加入好友</em></p>
+
+輝達擬對銷往美國境外的 Vera Rubin 200晶片改採「只租不賣」新模式，保留伺服器所有權並與雲端業者分潤。輝達提議，每小時先收約5美元，5至每小時約8美元歸雲端業者，逾8美元部分則由輝達與業者共同分潤；伺服器閒置時輝達可保留租回權利，並評估部分美國境內部署。此舉因應黃仁勳坦承與 Megaspeed 前高層黃樂婚外情及晶片走私疑雲，黃仁勳稱新制有助防堵轉運中國。消息激勵輝達17日盤中一度大漲12%，分析指此舉將讓輝達成為全球 AI算力守門人。（ 看完整報導 ）
+
+美國商務部長盧特尼克17日赴參院銀行委員會，就輝達晶片流入中國作證逾3小時，遭兩黨議員拷問，民主黨議員甚至呼籲其辭職。盧特尼克開場時，直指輝達晶片是由台積電在台製造，又稱若中國真的攻擊台灣就麻煩大了，藉此強調 晶片製造回流 美國的重要性。他也表示，政府將檢視 輝達 監管供應鏈的成效，如果美國政府發現輝達未能妥善審查客戶，輝達可能面臨重罰。盧特尼克預期涉案的 Megaspeed 前高層黃樂等人「很快」將被起訴，不過遭 司法部長 布蘭希駁斥未獲授權，他並將延遲把 Megaspeed 列入實體清單歸咎於財長貝森特等人。（ 看完整報導 ）
+
+日本銀行18日以7比2決議升息1碼至1.5%，創1995年以來新高，也是1989年以來首度一年升息3次，讓總裁 植田和男 以任內第7次升息創戰後紀錄。植田表示，日圓貶值、油價與AI需求推升成本，加上11月核心通膨升至2.6%、補貼縮減，存在逾2%目標風險；升息後日圓仍徘徊1美元兌161日圓附近，他未排除明年1月續升，並稱真正考驗在穩定維持2%。 市場預期 日銀明年可能持續升息，但國內消費疲弱及金融市場波動，也為後續貨幣政策增添變數。 日股 則受美股AI熱潮帶動，日經大漲716.39點收60482.35點。（ 看完整報導 ）
+
+韓國18日召開「韓美戰略投資營運委員會」，拍板撥付總經費223億美元的德州6.5GW AI資料中心燃氣複循環發電廠第2筆投資款76億美元，須於12月22日前匯入I-SPV帳戶；首筆24億美元已於9月30日匯出，計畫正進入開工準備階段，並將協助韓企參與設備供應。美國AI建設持續，台灣 央行 報告提醒，美國期中選舉後加強AI監管，資料中心建置估「趨緩、更貴但不致停擺」，2028年新增用電容量可能遞延至2029年。（ 看完整報導 ）
+
+美光17日宣布投資250億美元在紐約州馬西興建美國首座高頻寬記憶體（HBM）先進封裝廠，預計2031年投產，並與蘋果達成85億美元的美國製記憶體採購協議。美光也預估 第2季營收 達680億美元，優於市場預期的676.4億美元，且2027年HBM產能已近乎售罄，董事會亦批准擴增360億美元股票回購額度。不過，受 出口管制 、中國消費需求疲弱及資料中心監管影響，美光預估將影響2027至2028年需求，盤後股價下跌。（ 看完整報導 ）
+
+美國眾議院「美國與中國共產黨戰略競爭特別委員會」主席穆勒納爾17日公布報告，主張透過對台軍售常態化與制度化、高層與軍事交流常態化、建立美軍輪調部署及共同開發低成本防空系統等10項建議，強化台灣防衛與美方嚇阻力。實務面上，空軍斥資2472億2883萬元「鳳翔專案」對美採購的66架 F-16V （blk70）戰機，第3批3架於18日上午飛抵台東志航基地，其餘3架將配合美方安排接續飛返。（ 看完整報導 ）
+
+美國人口調查與統計局17日公布，在川普政府強硬打擊移民與縮減簽證政策影響下，截至今年7月1日的1年內，美國人口增加50萬7881人，成長率僅0.15%，創歷史新低，總人口達3億4230萬人；其中國際移民淨流失逾2萬8000人，為1954年以來、72年首度移出人數超越移入人數。此外，2026年共有17州及哥倫比亞特區人口減少，創二戰後新高。經濟學家警告，人口與勞動力成長趨緩恐導致新增就業與消費下降，拖累經濟成長。（ 看完整報導 ）
+
+中央社評選2026年台灣10大新聞，由11月28日九合一大選及廢除非核家園公投通過居首；台股9月市值一度躍升全球第四、10月盤中創49,968點新高居次；第3名為5月通車的淡江大橋。其餘依序為北市府與輝達簽訂北士科T17、T18地上權契約、台美對等關稅談判、京華城案柯文哲一審判刑17年、卓榮泰不副署10項法案、115年度總預算史上最晚通過、賴總統秘訪史瓦帝尼及中聯油脂苯駢芘超標事件。中央社另評選 國際 、 兩岸 10大新聞。（ 看完整報導 ）
+
+以下平台上午8時同時發布早安世界，給你最精華的新聞摘要！ 電子報 、 Facebook 、 Instagram限時動態 、 YouTube
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+
+---
 ### 中東石油運輸持續　油價互有漲跌
 
 *2026-12-19 06:35｜更新：2026-12-19 07:16｜徐睿承*
@@ -418,7 +464,9 @@
 ---
 ### 美民主黨新國會鎖定AI監管　與川普科技政策分歧浮現
 
-*2026-12-19 05:50｜徐睿承*
+*2026-12-19 05:50｜更新：2026-12-19 07:48｜徐睿承*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1024x682_wmkn_004635636771_0.jpg?w=800&ssl=1&quality=75" alt="美國聯邦參議院民主黨領袖舒默（前）18日與其他民主黨議員共同召開記者會，闡述新一屆國會優先要務。（美聯社）"></div><p align="center"><em>美國聯邦參議院民主黨領袖舒默（前）18日與其他民主黨議員共同召開記者會，闡述新一屆國會優先要務。（美聯社）</em></p>
 
 （中央社華盛頓18日綜合外電報導）美國聯邦參議院民主黨領袖舒默（Chuck Schumer）今天闡述新一屆國會優先要務時承諾，民主黨將致力減輕一般美國民眾的生活成本、遏止普遍不受歡迎的伊朗戰爭，並對人工智慧（AI）設限。
 
@@ -458,7 +506,9 @@
 ---
 ### 輝達晶片走私風波擴大　Megaspeed印尼分支遭美列黑名單
 
-*2026-12-19 04:10｜徐睿承*
+*2026-12-19 04:10｜更新：2026-12-19 07:33｜徐睿承*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1030x773_wmky_768634674946_202611120191000000.jpg?w=800&ssl=1&quality=75" alt="輝達執行長黃仁勳坦承婚外情，外界關注位於新加坡的資料中心業者Megaspeed是否涉及中企規避美國晶片出口管制。圖為Megaspeed位於新加坡中央商業區的辦公室。（中央社檔案照片）"></div><p align="center"><em>輝達執行長黃仁勳坦承婚外情，外界關注位於新加坡的資料中心業者Megaspeed是否涉及中企規避美國晶片出口管制。圖為Megaspeed位於新加坡中央商業區的辦公室。（中央社檔案照片）</em></p>
 
 （中央社華盛頓18日綜合外電報導）美國川普政府今天將數十家企業列入貿易黑名單，其中包括新加坡雲端服務公司Megaspeed的印尼子公司。這是美國在輝達（Nvidia）風波延燒之際，加強打擊先進晶片走私至中國的行動之一。
 
@@ -597,40 +647,6 @@ Megaspeed採購數十億美元輝達晶片並涉嫌將其走私至中國，遭�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：克羅布查、美國聯邦參議院、Snap
-
-
----
-### 科技大廠AI投資消息激勵　歐股隨全球股市回彈
-
-*2026-12-19 01:32｜徐睿承*
-
-科技大廠AI投資消息激勵 歐股隨全球股市回彈
-
-（中央社倫敦18日綜合外電報導）三星電子（Samsung）、Anthropic、輝達（Nvidia）及蘋果（Apple）等科技大廠紛傳對人工智慧（AI）領域的新投資消息，激勵華爾街在經歷數個交易日震盪後強勁反彈，歐洲股市今天隨全球股市走揚。
-
-倫敦FTSE 100指數上漲88.59點或0.84%，收在10684.84點。
-
-法蘭克福DAX指數上漲289.37點或1.15%，收在25464.88點。
-
-巴黎CAC 40指數上漲79.86點或0.99%，收在8154.31點。（編譯：）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Anthropic、人工智慧、蘋果、輝達、三星電子
 
 
 ---
@@ -1036,7 +1052,9 @@ Megaspeed採購數十億美元輝達晶片並涉嫌將其走私至中國，遭�
 ---
 ### 彭博：盧比歐傾向不參選2028總統　考量川普聲望及與范斯交情
 
-*2026-12-18 23:41*
+*2026-12-18 23:41｜更新：2026-12-19 07:23*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260508/800x600_wmky_646464447545_0.jpg?w=800&ssl=1&quality=75" alt="美國國務卿盧比歐。（中央社檔案照片）"></div><p align="center"><em>美國國務卿盧比歐。（中央社檔案照片）</em></p>
 
 （中央社華盛頓18日綜合外電報導）知情人士透露，美國國務卿盧比歐目前傾向不投入2028年總統大選，原因包括現任總統川普的任期接近尾聲時，共和黨候選人恐面臨艱困選情；以及顧慮到他和副總統范斯的交情。
 
@@ -1044,7 +1062,7 @@ Megaspeed採購數十億美元輝達晶片並涉嫌將其走私至中國，遭�
 
 此外根據消息人士說法，親以色列的美國政治捐獻金主因認為范斯對以色列的支持度不夠，而正在力勸盧比歐參選2028年總統。
 
-盧比歐最近也在社群媒體平台X發布1支影片，看起來偏向以美國民眾為受眾帶有競選風格的宣傳片。他之前的幾場演說，包括在希臘的1場，語氣都像是充滿抱負的國家元首。
+盧比歐最近也在社群媒體平台X發布一支影片，看起來偏向以美國民眾為受眾帶有競選風格的宣傳片。他之前的幾場演說，包括在希臘的一場，語氣都像是充滿抱負的國家元首。
 
 然而知情人士表示，盧比歐和幕僚仍在考慮他是否在2028年參選。令他可能打消念頭的原因之一，是擔心目前不受歡迎的川普（Donald Trump）在任期即將結束時的社會氣氛，恐令共和黨候選人選情艱困；若現年55歲的盧比歐等到2032年再參選，政治環境可能更有利。
 
@@ -1166,61 +1184,9 @@ Megaspeed採購數十億美元輝達晶片並涉嫌將其走私至中國，遭�
 
 
 ---
-### 赴港上市　台資企業：跟著海外客戶需求走
-
-*2026-12-18 19:53｜更新：2026-12-18 20:06｜李雅雯*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000176.jpg&q=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
-
-（中央社記者 李雅雯 昆山18日電）滬士電子、昆山瑪冀電子等在中國的台資企業規劃赴港上市。主要原因在於，海外客戶投資A股的難度較高，赴港上市有助於吸引海外資金，配合海外客戶投資需求走。
-
-中國全國台灣同胞投資企業聯誼會（台企聯）、中國國務院台灣事務辦公室（國台辦）、中國證券監督管理委員會（證監會）等單位今天在江蘇昆山舉辦「台資企業上市政策說明會」。
-
-昆山台資企業、印刷電路板（PCB）大廠滬士電子於2010年在深交所上市；去年11月向港交所遞件上市申請，規劃成為「A+H」。滬士電子股份有限公司副總經理李明貴對媒體表示，另外申請在港上市、發行H股的主要原因在於，抓緊主要客戶對於公司投資的契機。
-
-李明貴提到，公司在產業發展、技術迭代等部分「必須跟著客戶走」，尤其是跟著輝達（NVIDIA）這類主要客戶走。外資客戶投資A股較困難，目前有客戶表態要投資公司，希望能夠到香港上市，這對於公司整體發展來說只有好處，沒有什麼壞處。
-
-昆山台資企業、昆山瑪冀電子股份有限公司提供先進製程晶片用功率電感器解決方案，其在今年3月向港交所遞件上市申請。昆山瑪冀電子股份有限公司董事長趙宜泰對媒體指出，選擇赴港上市原因在於，海外客人投資A股「很難」，所以較好的選擇是港股。
-
-趙宜泰提到，目前公司布局以人工智慧（AI）市場為主，AI產業發展快速，必須增加固定資產投資。上市將讓公司融資更快速、成本更低，幫助公司在AI領域持續發展；上市也讓公司公開透明化，使客戶更具備信心。
-
-趙宜泰分享籌備上市經驗。他說，首要條件是各個項目必須合乎規範，對於未來的經營路徑、經營預期必須有較明確規劃，加強公司內控是很重要的。
-
-台企聯會長韓螢煥於致詞時提到，登陸中國市場是台資企業拓展融資的管道；不過可以看到一些台資企業在走向資本市場的道路上仍有困難，包括對於上市政策與審核規則了解不夠，在股權架構、關聯交易、財務規範、公司治理等方面，還存在需要逐步處理的問題。
-
-上海證券交易所（上交所）市場發展部副總監彭義剛在說明會上介紹，上交所為目前台資企業上市主要市場，以製造業為主。
-
-彭義剛強調，目前監管原則為嚴防財務造假情況，建議有意籌備上市的企業，除了強化本身技術、聚焦主業發展、合理加大研發投入外，尤其要嚴守財務真實的底線，強化內部控制和管理，確保企業誠信經營。
-
-公開資料顯示，目前在中國上市的台資企業計有67家。（編輯：廖文綺）1151218
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000177.jpg&q=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000178.jpg&q=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、證監會、港交所、國台辦、香港、台商、台企聯、中國國務院
-
-
----
 ### 沙丘3電影服裝靈感來自達賴喇嘛　中國試映場取消
 
-*2026-12-18 23:20｜廖文綺*
+*2026-12-18 23:20｜更新：2026-12-19 07:28｜廖文綺*
 
 （中央社台北18日電）科幻史詩電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。外界認為，與電影劇組日前在海外採訪中透露男主角「甜茶」片中服裝造型靈感來自達賴喇嘛有關。
 
@@ -1234,7 +1200,7 @@ Megaspeed採購數十億美元輝達晶片並涉嫌將其走私至中國，遭�
 
 有網友認為，考慮到這一話題的政治敏感性，該片在中國大陸地區的宣傳及上映或受影響。
 
-美國時尚媒體「W magazine」10日刊出文章「達賴喇嘛與『魔女嘉莉』如何啟發『沙丘：第三部』的創作」。「沙丘：第三部」的服裝設計師韋斯特（Jacqueline West）在訪問中提及，電影中男主角身穿一件類似僧侶的長袍，靈感來自達賴喇嘛穿過的一套衣服。
+美國時尚媒體W magazine 10日刊出文章「達賴喇嘛與『魔女嘉莉』如何啟發『沙丘：第三部』的創作」。「沙丘：第三部」的服裝設計師韋斯特（Jacqueline West）在訪問中提及，電影中男主角身穿一件類似僧侶的長袍，靈感來自達賴喇嘛穿過的一套衣服。
 
 她還說，「（提摩西）非常喜歡這件衣服。他說，當他穿上這件衣服時，整個人就像苦行僧一樣，沉沉地坐到地板上，擺出瑜伽姿勢」。（編輯： 廖文綺 /馮昭）1151218
 
@@ -1335,6 +1301,58 @@ Megaspeed採購數十億美元輝達晶片並涉嫌將其走私至中國，遭�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：日中關係、橫濱市、韓國、高市早苗、日本、中國
+
+
+---
+### 赴港上市　台資企業：跟著海外客戶需求走
+
+*2026-12-18 19:53｜更新：2026-12-18 20:06｜李雅雯*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000176.jpg&q=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+
+（中央社記者 李雅雯 昆山18日電）滬士電子、昆山瑪冀電子等在中國的台資企業規劃赴港上市。主要原因在於，海外客戶投資A股的難度較高，赴港上市有助於吸引海外資金，配合海外客戶投資需求走。
+
+中國全國台灣同胞投資企業聯誼會（台企聯）、中國國務院台灣事務辦公室（國台辦）、中國證券監督管理委員會（證監會）等單位今天在江蘇昆山舉辦「台資企業上市政策說明會」。
+
+昆山台資企業、印刷電路板（PCB）大廠滬士電子於2010年在深交所上市；去年11月向港交所遞件上市申請，規劃成為「A+H」。滬士電子股份有限公司副總經理李明貴對媒體表示，另外申請在港上市、發行H股的主要原因在於，抓緊主要客戶對於公司投資的契機。
+
+李明貴提到，公司在產業發展、技術迭代等部分「必須跟著客戶走」，尤其是跟著輝達（NVIDIA）這類主要客戶走。外資客戶投資A股較困難，目前有客戶表態要投資公司，希望能夠到香港上市，這對於公司整體發展來說只有好處，沒有什麼壞處。
+
+昆山台資企業、昆山瑪冀電子股份有限公司提供先進製程晶片用功率電感器解決方案，其在今年3月向港交所遞件上市申請。昆山瑪冀電子股份有限公司董事長趙宜泰對媒體指出，選擇赴港上市原因在於，海外客人投資A股「很難」，所以較好的選擇是港股。
+
+趙宜泰提到，目前公司布局以人工智慧（AI）市場為主，AI產業發展快速，必須增加固定資產投資。上市將讓公司融資更快速、成本更低，幫助公司在AI領域持續發展；上市也讓公司公開透明化，使客戶更具備信心。
+
+趙宜泰分享籌備上市經驗。他說，首要條件是各個項目必須合乎規範，對於未來的經營路徑、經營預期必須有較明確規劃，加強公司內控是很重要的。
+
+台企聯會長韓螢煥於致詞時提到，登陸中國市場是台資企業拓展融資的管道；不過可以看到一些台資企業在走向資本市場的道路上仍有困難，包括對於上市政策與審核規則了解不夠，在股權架構、關聯交易、財務規範、公司治理等方面，還存在需要逐步處理的問題。
+
+上海證券交易所（上交所）市場發展部副總監彭義剛在說明會上介紹，上交所為目前台資企業上市主要市場，以製造業為主。
+
+彭義剛強調，目前監管原則為嚴防財務造假情況，建議有意籌備上市的企業，除了強化本身技術、聚焦主業發展、合理加大研發投入外，尤其要嚴守財務真實的底線，強化內部控制和管理，確保企業誠信經營。
+
+公開資料顯示，目前在中國上市的台資企業計有67家。（編輯：廖文綺）1151218
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000177.jpg&q=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000178.jpg&q=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、證監會、港交所、國台辦、香港、台商、台企聯、中國國務院
 
 
 ---
@@ -1854,6 +1872,40 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 
 ---
+### 科技大廠AI投資消息激勵　歐股隨全球股市回彈
+
+*2026-12-19 01:32｜徐睿承*
+
+科技大廠AI投資消息激勵 歐股隨全球股市回彈
+
+（中央社倫敦18日綜合外電報導）三星電子（Samsung）、Anthropic、輝達（Nvidia）及蘋果（Apple）等科技大廠紛傳對人工智慧（AI）領域的新投資消息，激勵華爾街在經歷數個交易日震盪後強勁反彈，歐洲股市今天隨全球股市走揚。
+
+倫敦FTSE 100指數上漲88.59點或0.84%，收在10684.84點。
+
+法蘭克福DAX指數上漲289.37點或1.15%，收在25464.88點。
+
+巴黎CAC 40指數上漲79.86點或0.99%，收在8154.31點。（編譯：）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Anthropic、人工智慧、蘋果、輝達、三星電子
+
+
+---
 ### 美光財測未滿足市場期待　早盤重挫逾10%
 
 *2026-12-19｜陳正健*
@@ -1949,37 +2001,3 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：馬來西亞、金居
-
-
----
-### 東協財經／金像電泰國子公司擬斥資4.2億元購地
-
-*2026-12-18 20:24*
-
-掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
-
-（中央社台北18日電）印刷電路板（PCB）廠金像電今天代子公司GCE（Thailand）Co., Ltd.公告董事會決議取得土地，交易金額約4.35億泰銖（約新台幣4.22億元）。
-
-金像電表示，標的物坐落於泰國巴真府568地號，土地面積約121.65675萊（約19.46萬平方公尺），每萊358萬泰銖，總金額約4.35億泰銖。交易相對人為304 INDUSTRIAL PARK 7 COMPANY LIMITED。
-
-此外，金像電代子公司Gold Circuit Electronics （Thailand）Co.,Ltd.公告取得廠務工程，累計交易總金額約新台幣5.29億元，目的為供生產及營運用，交易相對人為AIRNETT ENVIRONMENTAL TECHNOLOGY（THAILAND）CO., LTD.。
-
-金像電主要經營業務為雙層、多層印刷電路板製造加工及買賣業務，生產據點分布於台灣、中國大陸及泰國。1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：金像電

@@ -1692,7 +1692,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 在此背景下，功能康复医疗已不再仅仅是治疗后的辅助性环节，而是成为全面医疗保健体系中不可或缺的重要组成部分，必须贯穿于患者诊疗与护理的全过程。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/2-pgs-ts-bs-phan-minh-hoang-giam-doc-benh-vien-phuc-hoi-chuc-nang-dieu-tri-benh-nghe-nghiep-phat-bieu-tai-hoi-nghi-4341-584.jpg" alt="2-PGS-TS-BS Phan Minh Hoàng, Giám đốc Bệnh viện Phục hồi chức năng - Điều trị bệnh nghề nghiệp phát biểu tại hội nghị.jpg"></div><p align="center"><em>2-PGS-TS-BS Phan Minh Hoàng, Giám đốc Bệnh viện Phục hồi chức năng - Điều trị bệnh nghề nghiệp phát biểu tại hội nghị.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/2-pgs-ts-bs-phan-minh-hoang-giam-doc-benh-vien-phuc-hoi-chuc-nang-dieu-tri-benh-nghe-nghiep-phat-bieu-tai-hoi-nghi-4341-584.jpg?w=1200&ssl=1&quality=75" alt="2-PGS-TS-BS Phan Minh Hoàng, Giám đốc Bệnh viện Phục hồi chức năng - Điều trị bệnh nghề nghiệp phát biểu tại hội nghị.jpg"></div><p align="center"><em>2-PGS-TS-BS Phan Minh Hoàng, Giám đốc Bệnh viện Phục hồi chức năng - Điều trị bệnh nghề nghiệp phát biểu tại hội nghị.jpg</em></p>
 
 ﻿胡志明市功能康复与职业病治疗医院院长潘明煌副教授、博士、医生在会上发言。
 
