@@ -1,3 +1,13 @@
+### China cancels Dune screenings after Dalai Lama cited as costume inspiration
+
+*2026-12-19 11:37*
+
+The sci-fi blockbuster's costume designer told a fashion magazine that a monk-like robe worn by actor Timothée Chalamet's character was inspired by the Dalai Lama.
+
+標籤：Movies、Arts, Culture and Entertainment、Buddhism、Religion
+
+
+---
 ### Quick hits: Terrific Trav's heartfelt message and Inglis's agonising end
 
 *2026-12-19 08:50｜Henry Hanson*
@@ -235,13 +245,3 @@ The special forces soldier was acquitted on additional charges, including allega
 Northern Territory police wanted the driver of a truck that struck and killed a 23-year-old Aboriginal man on the Stuart Highway in 2024 prosecuted for a hit-and-run, a coronial inquest has heard.
 
 標籤：Courts、Road Accidents and Incidents、Rural and Remote Communities
-
-
----
-### Black Caps reach stumps unscathed after Inglis falls for 99
-
-*2026-12-19 00:07｜Chris De Silva, Dean Bilton, and Henry Hanson*
-
-Kiwi openers Tom Latham and Devon Conway negotiate a tricky little period to reach stumps at 0-25 in their second innings to end day three of the second Test in Adelaide.
-
-標籤：Cricket、Sport

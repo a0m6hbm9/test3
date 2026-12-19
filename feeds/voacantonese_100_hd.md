@@ -6,7 +6,7 @@
 
 2025年3月15日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ac2973a-4180-4a3f-bdb7-a87072a16380_w250_r1_s.jpg&q=75" alt="Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)"></div><p align="center"><em>Image 8: G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)</em></p>
 
 G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除了過去聲明中 “一個中國”政策的言論。(路透社：2025年3月14日)
 
@@ -1872,6 +1872,66 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 
 ---
+### ?????????“??”?? ????????????
+
+*2025-03-14 10:49｜美國之音*
+
+???????????????????????????????????????????????????????????????????????????????????????????????????
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260717234721im_/https:/gdb.voanews.com/eeb6f387-d913-4309-0eab-08dd5c8d307c_w250_r1_s.jpg?w=1200&quality=75"></div>
+
+本週閉幕的中國全國「兩會」未能通過備受矚目的《民營經濟促進法》，引發外界廣泛猜測。分析家指出，在習近平近來釋放支持民營經濟訊號的背景下，相關法案仍未獲得通過，顯示中共內部在經濟政策方向上有嚴重分歧。
+
+3月11日結束的中國「兩會」審議並通過多項政策報告及法律草案，但未包括外界期待已久的《民營經濟促進法》，令人意外。
+
+台灣淡江大學中國大陸研究所助理教授曾偉峰對美國之音表示，法案未能獲通過出乎意料。
+
+曾偉峰說：「中共立法通常會先醞釀然後起草。像民營經濟促進法這種跟民生有關法案，當局會去蒐集意見甚至調查，提出意見。草案公開之後當局會向社會徵求意見。最後拿到人大討論。通常拿到人大討論的草案已經成形，有一定的共識。」
+
+被視為支持民營經濟風向標的民營經濟促進法草案號稱是中國首部專門關於民營經濟發展的基礎性法律。外界認為，相關立法工作與目前中國經濟下行，國內消費疲軟，通貨緊縮，房地產行業長期低迷，以及美中貿易緊張局勢加劇有關。
+
+2024年2月，官方啟動民營經濟促進法起草工作，同年10月公佈草案徵求意見稿，強調 “加強權益保護”，規範長期受詬病的異地執法及限制人身自由和查封、扣押、凍結財產的措施，禁止利用行政、刑事手段違法幹預經濟糾紛。但同時強調民營應擁護中共領導，又稱要發揮民營經濟組織中「黨組織政治引領作用」等等。
+
+「兩會」期間，中國總理李強的政府工作報告提及，將推出規範地方招商引資的措施，並提請全國人大常委會審議民營經濟促進法草案，以改善民營經濟發展環境。
+
+中國全國人大常委會工作報告也指出，2025年將圍繞健全社會主義市場經濟法律制度，制定民營經濟促進法。
+
+學術交流平台、中國企業資本聯盟首席經濟學家黃大衛接受美國之音採訪時表示，涉及重要經濟政策的法案未能在全國「兩會」通過十分罕見，反映了各方對於應否促進以及如何促進民營經濟，出現重大分歧。
+
+黃大衛說：「在黨對國家立法如此控制的情況下，民營經濟促進法草案沒有通過的確是非常耐人尋味的。在過去，一個法案要獲得通過，黨中央和兩會代表都會經過充分溝通。它們（官方）也會通過各種方式遊說、施壓。這次法案要獲得通過，黨中央和兩會代表都會經過充分溝通。它們（官方）也會透過各種方式遊說、施壓。這次衝突可能是出現了強烈的各界委員（人估計各大代表）的分歧。
+
+現在的立法思想存在根本矛盾：一方面試圖透過法律手段去提振民營企業的信心，但同時又非常堅持黨的領導，就是兩手都要抓，兩者之間存在非常大的意識形態衝突，民營企業需要的是在法治社會裡面的自由市場經濟，黨卻代表著計劃經濟。 」
+
+黃大衛估計，民商根據過往經驗已充分了解，貿然立法可能危及自身利益。
+
+黃大衛說：「北京很擔心民營企業家變成資產階級去挑戰中央權威，一直未能在政治安全和經濟發展中間找到好的平衡，都會由地方黨委甚至中央派一個專門的黨委去‘關注’它們的工作，但這些黨員幹部本身並不是做企業的，導致很多企業苦不堪，
+
+現在還要加強黨對這些市場經濟化的企業進行管理，對於這些企業來說，它們將需要花錢養一大幫根本不干活，瞎指揮亂指揮的黨員幹部，從而構成很大阻力，認為要是通過加強黨來管企業的方式，未來經濟可能崩潰。這算是盡力最後一搏。 」
+
+香港《南華早報》則引述北京中國企業研究院學者的話說，法案沒有在本屆「兩會」通過可能與其複雜性有關，考慮到該法的目的是要增強法律保障，不應把該法尚未通過視為拖延。該專家也推測，法案經吸收回饋意見並細化實施細節後，可能會在全國人大常委會4月或6月的會議上通過。
+
+《大公報》則引述北京清華大學金融研究院學者的話說，法律草案通常經過人大常委會三次審議後才表決，他預計今年能夠順利完成三審，屆時如果沒有其他問題應該就能交付表決通過，然後頒布實施。
+
+不過，經濟學者黃大衛對於法案能否在今年內通過態度審慎。 「過去對民營企業的支持經常是政治表態或文件精神，卻沒有法律層面上的嚴格規定。有法可依於中國民營企業做大做強應該是非常好的事情，但是目前不清楚雙方能否在政治博弈裡面減少政治控制。」他說。
+
+習近平執政以來，經濟路線被指“向左轉”，“反壟斷”、“國進民退”等政策影響了投資人對市場的看法，加上疫情後中國經濟持續不振、消費疲軟，導致民間投資增幅不斷下降。
+
+官方數據顯示，民間在全國固定資產投資的佔比從2018年的61%降到2024年的50%，其中2023、2024連續兩年民間固定投資出現負成長。
+
+習近平上月出席民營企業座談會時強調黨和國家對民營經濟發展的基本方針政策，已納入中國特色社會主義制度體系，將一以貫之堅持和落實。但旅居美國的獨立政治學者吳祚來對美國之音表示，被視為提振中國民企信心重要信號的民營經濟促進法，未能在「兩會」期間出台，令人懷疑習近平是否真心支持民企。
+
+吳祚來說：「（中國）國務院或一些智庫覺得，民營企業對中國的政治穩定非常重要，但是要從立法解決，體現黨和國家的意志，這個時候它就不用心了。從某種意義上來講，黨中央和全國人大一直都有分歧。理論上來講，全國人大是站在人民這邊的，會考慮到國家經濟、就業（等因素），而黨中央則認為政治高於一切。如果習近平非常重視，指示性的要求通過，國務院、黨中央都很重視，肯定都能通過。不通過就是習近平沒有把它當個事。 ’你們自己看著辦吧’。 」
+
+根據全國人大新聞發言人婁勤儉3月4日的說法，民營經濟促進法草案首次把堅持「兩個毫不動搖」寫入法律。所謂“兩個毫不動搖”指的是中共早在20多年前就已提出的口號：“毫不動搖地鞏固和發展公有製經濟”，以及“毫不動搖地鼓勵、支持和引導非公有製經濟發展”。
+
+吳祚來則表示，從長遠來說，中共的目標是要“消滅私有經濟”，對於民企中共也早有既定方針，所謂加強保障民營經濟只是權宜之計。
+
+「大家把民營企業當成是共產黨的家畜，那樣就清楚了。在共產黨眼裡，民營企業是沒有獨立人格的。國有企業是它的嫡生子，民企連廬生都不是，就是養了一個家畜。‘利用’，養豬你是不是利用它？‘控制’，你把它控制在豬圈裡。然後是把豬給‘改造’，更符合主人的胃口。共產黨改造私人企業還有其他手法。譬如‘公私合營’，黨組織進去後對企業直接指導、管控。這六子方針不只用於民營經濟，對大學、教育、媒體也是如此。 」他說。
+
+標籤：中國、中國經濟、編輯推薦、經濟、兩會、民營經濟促進法
+
+
+---
 ### 中國實施《反分裂法》20年趙樂際稱完善“以法懲獨” 制度體系
 
 *2025-03-14 10:16*
@@ -2212,11 +2272,9 @@ by 美國之音
 ---
 ### 台灣退役軍官再爆洩密案中共滲透觸角延伸至低階軍官
 
-*2025-03-13 10:11｜林乃絹*
+*2025-03-13 10:11*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260413121525im_/https:/gdb.voanews.com/bc838044-b764-4509-9f3f-c7cdefceeb43_cx0_cy7_cw0_w250_r1_s.jpg?w=1200&quality=75" alt="一名台灣軍人在金門古寧頭戰役75週年紀念儀式上為公共墓地的一座墳墓上香。 (2024年10月25日)"></div><p align="center"><em>一名台灣軍人在金門古寧頭戰役75週年紀念儀式上為公共墓地的一座墳墓上香。 (2024年10月25日)</em></p>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260413121525im_/https:/gdb.voanews.com/bc838044-b764-4509-9f3f-c7cdefceeb43_w250_r1.jpg?w=1200&quality=75" alt="台灣退役軍官再爆洩密案中共滲透觸角延伸至低階軍官"></div><p align="center"><em>台灣退役軍官再爆洩密案中共滲透觸角延伸至低階軍官</em></p>
+台北 —
 
 台灣退役軍官遭中共吸收、刺探軍事情報的案件頻傳。台灣國防部3月12日發布新聞稿指出，前空軍少校史浚程假借美智庫人員身份，接觸現役軍人蒐集機密情報，遭官兵檢舉後，台灣司法機關已依據《國家安全法》和《國家機密保護法》等相關法規將其起訴。
 
@@ -2228,6 +2286,8 @@ by 美國之音
 
 台灣《自由時報》3月12日也報道，調查顯示，史浚程試圖進一步吸收現役軍官，並提供高額報酬蒐集台灣軍事演習、戰術換裝等機密，每項機密將有最高300元美金報酬，但並未成功。史浚程已收受逾新台幣150萬元的報酬。
 
+中國目標滲透台灣低階軍官
+
 台北淡江大學整合科技與戰略研究中心研究員楊太源分析，中共過去主要鎖定台灣退役將領，但近年來目標已逐漸擴展至低階軍官和士官，這些人員雖職級不高，卻因負責操控武器系統、指揮作戰演練，掌握第一手戰術情資，同時保密意識較薄弱，容易遭到利誘。
 
 楊太源表示，中國滲透台灣手法通常利用退役軍官親友或軍隊的關係網，尤其今年發生共諜案大多是退伍學長吸收現役學弟，因為熟悉的人際網絡，即便滲透失敗，遭受檢舉的風險相對低，也因為了解親友經濟狀況，利誘成功機會更高。楊太源曾統計，以金錢利誘的共諜案比例佔超過一半。
@@ -2235,6 +2295,8 @@ by 美國之音
 台灣前國防大學政戰學院院長餘宗基也指出，中國吸收台灣軍事人員是“不擇手段”，透過女色引誘、地下錢莊設賭局、或鎖定經濟困難的官兵借貸，迫使其為中共進行情報徵搜，且目標不限於高階將領。
 
 余宗基對美國之音說：“中下階的軍官參與各種演習，其實他反而會有掌握到一些演習的或是直接使用的這一些武器裝備的這一些情報、參數資訊。他的警覺性低，也認為他能夠接觸的機密級別不是很高，中國他現在很明顯的要塑造一種台灣人。”
+
+中共滲透管道多元化偽裝合法金流規避查緝
 
 過去，中共對台灣軍方的滲透主要依賴現金交易，但近年來滲透手法更加多元，包括利用公司行號創造“合法金流”，降低暴露風險。
 
@@ -2251,8 +2313,6 @@ by 美國之音
 曾任台灣國防部政治作戰局文宣心戰處處長的餘宗基直言，去年共諜案“數量驚人”，他分析台灣軍官被滲透事件層出不窮的原因分為三層面。首先是台灣司法體系對情報竊取案件刑罰太輕，缺乏嚴刑峻法以產生嚇阻效果；第二是“敵人”有意為之，台灣軍方洩密事件會影響美國軍售台灣先進武器或尖端裝備的意願越趨保守，甚至隨著美台軍事合作越頻密的趨勢下，希望透過台灣軍方滲透人員獲得美方的情報和軍事人員外移的情報和軍事人員從屬外管制人員也應帶。
 
 余宗基表示，中國政府和民間企業全面性對台灣進行滲透，統戰組織龐大，投入大量人力資源和資金。相較於台灣軍事安全保防跟監察的人員編制不斷被裁撤，情報安全部署人力嚴重不足，弱化保護軍事情資能力，台灣應正視並積極整合防範內部情報竊取的工作單位。
-
-標籤：台灣、編輯推薦、中國、中共、台灣國防部、共諜、台灣退役軍官
 
 
 ---
@@ -2886,6 +2946,230 @@ _(本文依據了路透社的報導。)_
 
 
 ---
+### 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
+
+*2025-02-26*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+
+2025年2月26日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w250_r1.png&q=75" alt="Image 8: 流亡委內瑞拉年輕人權活動人士馬蒂諾(Daniel Di Martino)的個人簡介。"></div><p align="center"><em>Image 8: 流亡委內瑞拉年輕人權活動人士馬蒂諾(Daniel Di Martino)的個人簡介。</em></p>
+
+無獨有偶，原來“說好香港故事”這招客的伎倆，遠在16,356公里遠的南美洲委內瑞拉首都卡拉卡斯，同期間也出現了一個“說好委內瑞拉故事”的宣傳活動。
+
+* 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+
+---
+### 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
+
+*2025-02-26*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+
+2025年2月26日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w250_r1.jpg&q=75" alt="Image 8: 一名反馬杜羅政權的示威者在首都卡拉卡斯在一隊防暴警察前下跪。（資料圖片：2020年3月10日）"></div><p align="center"><em>Image 8: 一名反馬杜羅政權的示威者在首都卡拉卡斯在一隊防暴警察前下跪。（資料圖片：2020年3月10日）</em></p>
+
+正當北美地區一些網民本月期待幸運之神眷顧著他們能成功在香港政府舉辦的全球大抽獎中獲得免費來回機票，到香港一嚐美食，吃喝玩樂之際，一位目前在美國流亡來自委內瑞拉的年輕人權活動家，卻以自己家鄉的經驗為例訴說，不要做極權政府的幫兇，為他們唱讚歌，給予他們統治的合法性。這位二十來歲的小伙子說，你去了旅遊就是幫助他們說“復常”。
+
+* 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+
+---
+### 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
+
+*2025-01-05*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+
+2025年1月5日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w250_r1.png&q=75" alt="Image 8: 《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》研究報告。"></div><p align="center"><em>Image 8: 《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》研究報告。</em></p>
+
+鄧婉姍是一位在英國劍橋區任教的中學數學老師，來自香港的她能說一口流利粵語。在近年來大量香港父母選擇永久離開香港的背景下，英國全國各地接收了不少這些香港學生。這些學生在課堂學習與生活上的適應能力，也為各學校帶來挑戰。
+
+* 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+
+---
+### 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
+
+*2025-01-05*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+
+2025年1月5日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w250_r1.png&q=75" alt="Image 8: 歡迎香港人委員會 (Welcoming Committee for Hong Kongers) 發表的研究報告 《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》。"></div><p align="center"><em>Image 8: 歡迎香港人委員會 (Welcoming Committee for Hong Kongers) 發表的研究報告 《課堂新生：學校如何幫助香港兒童和家庭定居和融入社會》。</em></p>
+
+移英港人子女湧入英國學校這股洪流中，學生或有失落與迷惘的時候，但一位早已落地生根的香港人，守護在這些被連根拔起的幼苗中，適時提供協助，希望他們能在被移植的英倫新土壤中茁壯成長。鄧婉姍是一位在英國劍橋區任教的中學數學老師，來自香港的她能說一口流利粵語。
+
+* 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+
+---
+### 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
+
+*2025-01-05*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+
+2025年1月5日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w250_r1.png&q=75" alt="Image 8: 可有想過維港九龍一方有美麗的沙灘可以暢泳？(圖片來源：Surreal HK)"></div><p align="center"><em>Image 8: 可有想過維港九龍一方有美麗的沙灘可以暢泳？(圖片來源：Surreal HK)</em></p>
+
+林寶堅尼車身的士、維港對岸九龍佈滿長長的沙灘以及擁有飛機機翼的雙層巴士，這些景象確實光怪陸離，超出一般香港人的想像。但對於在網絡上火紅的改圖藝術家Tommy Fung來說，荒誕就是他創作生活的一部份，越是荒誕，越能引起受眾衝出固有思想枷鎖，讓思考看事物的角度更廣闊，有無窮無盡的空間。
+
+* 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+
+---
+### 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
+
+*2025-01-05*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+
+2025年1月5日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w250_r1.png&q=75" alt="Image 8: Tommy Fung 天馬行空坐在天星小輪上。(圖片來源：Surreal HK)"></div><p align="center"><em>Image 8: Tommy Fung 天馬行空坐在天星小輪上。(圖片來源：Surreal HK)</em></p>
+
+一位由南美洲委內瑞拉回流的港人藝術家近年卻以荒誕改圖的方式，用創作引起網民會心微笑。這位天馬行空的P圖專家以委國生活的自身經歷說，當地民眾縱使生活艱苦，政局社會不穩，但仍保存開朗說笑心情，正面地生活下去。
+
+* 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+
+
+---
+### 海外港人：移英港人推動粵語文化創新 (第二集)
+
+*2024-11-28 23:39*
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260119083304/https:/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png?w=1200&quality=75" alt="海外港人"></div><p align="center"><em>海外港人</em></p>
+
+海外港人：移英港人推動粵語文化創新 (第二集)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260119083304im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w250_r1.png&q=75" alt="海外港人：移英港人推動粵語文化創新 (第二集)"></div>
+
+“港講廣”正是一家在這幾年來有大量香港人移居海外背景下成立的粵語教育機構。他們集合了來自香港、英國、加拿大與澳洲的教育界人士，致力用廣東話教授四至十八歲的海外兒童及青少年，學習中文，並傳揚香港精神、中華文化與當地文化知識。
+
+海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
+
+海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
+
+海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
+
+海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
+
+海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
+
+海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
+
+標籤：海外港人
+
+
+---
+### 海外港人：流亡美國香港少年開始就讀大學 沒帶仇怨誓要活好每一天 (第二集)
+
+*2024-09-27 01:29*
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251217034951/https:/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png?w=1200&quality=75" alt="海外港人"></div><p align="center"><em>海外港人</em></p>
+
+海外港人：流亡美國香港少年開始就讀大學 沒帶仇怨誓要活好每一天 (第二集)
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251217034951im_/https:/gdb.voanews.com/071c5255-6736-4e91-8498-19669f818fb4_w250_r1.jpg?w=1200&quality=75" alt="易碎君在香港英皇書院時。（圖片來源：被訪者提供）"></div><p align="center"><em>易碎君在香港英皇書院時。（圖片來源：被訪者提供）</em></p>
+
+易碎君近日接受美國之音中文部的視頻訪問時，回顧了當時這種僥倖心態未免有點過於樂觀，同時也詳細談及了他被國安警察調查半年後來到美國，在美國公立高中學習，再到兩年後今天正式就讀大學，展開人生新一頁過程中的種種辛酸。
+
+海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集)
+
+海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集)
+
+海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集)
+
+海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集)
+
+海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集)
+
+海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集)
+
+標籤：海外港人
+
+
+---
 ### 伊朗暗殺美國之音主持人一案嫌犯將在紐約受審
 
 *2025-03-11 00:45*
@@ -2964,8 +3248,6 @@ _(本文依據了路透社的報導。)_
 
 大使館還貼出了兩張截圖，顯示其自2月28日以來曾兩次在微博上抱怨了這一審查行為，但大使館表示這兩條帖子都遭到了刪除。
 
-> (English below) 自2024年2月起，美国驻华大使馆官方微博账号上的所有评论都通过一个我们无法控制的不透明程序进行了“过滤”。只有经过审查人员批准的评论才会对公众显示。我们没有这样做。我们欢迎公开的公众讨论，支持言论自由。… pic.twitter.com/PCNwodfliR > > — 美国驻华使领馆 US MissionCN (@USA_China_Talk) March 4, 2025
-
 “在審查人員刪除之前，我們在微博上揭露這一審查制度的每一條抗議貼文在一天之內的瀏覽量就超過了一百萬。” 大使館在 X上說。
 
 使館微博評論區長期遭審查
@@ -3020,7 +3302,7 @@ _(本文依據了路透社的報導。)_
 
 中國外交部沒有立即回應美聯社的置評要求。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5b296638-d505-4739-bb70-cc75df36d962_w250_r0_s.jpg?w=1200&ssl=1&quality=75" alt="Image 1: 中國光明日報評論部副主任董鬱玉簡介。"></div><p align="center"><em>Image 1: 中國光明日報評論部副主任董鬱玉簡介。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5b296638-d505-4739-bb70-cc75df36d962_w250_r0_s.jpg&q=75" alt="Image 1: 中國光明日報評論部副主任董鬱玉簡介。"></div><p align="center"><em>Image 1: 中國光明日報評論部副主任董鬱玉簡介。</em></p>
 
 中國光明日報評論部副主任董鬱玉簡介。
 
@@ -3120,13 +3402,11 @@ _(本文依據了路透社的報導。)_
 
 *2025-02-21 23:37*
 
-美國之音台長人選萊克：VOA能傳播自由價值
-
 * 許湘筠
 
 2025年2月22日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/d6b143d4-7eee-4d37-bdd0-c350195fad21_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 特朗普總統提名的美國之音台長人選卡麗·萊克(Kari Lake)2月21日在保守派政治行動大會 (CPAC) 上發言。(法新社照片)"></div><p align="center"><em>Image 8: 特朗普總統提名的美國之音台長人選卡麗·萊克(Kari Lake)2月21日在保守派政治行動大會 (CPAC) 上發言。(法新社照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd6b143d4-7eee-4d37-bdd0-c350195fad21_w250_r1_s.jpg&q=75" alt="Image 8: 特朗普總統提名的美國之音台長人選卡麗·萊克(Kari Lake)2月21日在保守派政治行動大會 (CPAC) 上發言。(法新社照片)"></div><p align="center"><em>Image 8: 特朗普總統提名的美國之音台長人選卡麗·萊克(Kari Lake)2月21日在保守派政治行動大會 (CPAC) 上發言。(法新社照片)</em></p>
 
 特朗普總統提名的美國之音台長人選卡麗·萊克(Kari Lake)2月21日在保守派政治行動大會 (CPAC) 上發言。(法新社照片)
 
@@ -3148,13 +3428,13 @@ _(本文依據了路透社的報導。)_
 
 2025年2月5日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/376b6957-a298-446f-82b5-cee576fbe1db_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 中國國家廣播電視總局星期三(2月5日)表示，將對微短劇的播出要求落實“分類分層審核”。"></div><p align="center"><em>Image 8: 中國國家廣播電視總局星期三(2月5日)表示，將對微短劇的播出要求落實“分類分層審核”。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F376b6957-a298-446f-82b5-cee576fbe1db_w1023_r1_s.jpg&q=75" alt="Image 8: 中國國家廣播電視總局星期三(2月5日)表示，將對微短劇的播出要求落實“分類分層審核”。"></div><p align="center"><em>Image 8: 中國國家廣播電視總局星期三(2月5日)表示，將對微短劇的播出要求落實“分類分層審核”。</em></p>
 
 中國國家廣播電視總局星期三(2月5日)表示，將對微短劇的播出要求落實“分類分層審核”。
 
 中國國家廣播電視總局星期三(2月5日)表示，將對微短劇的播出要求落實“分類分層審核”的許可制度，促進該行業的“健康繁榮發展”。此舉是對網絡發表的內容進行更嚴格的控制。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/376b6957-a298-446f-82b5-cee576fbe1db_w250_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 中國加強網絡內容監管更嚴格控制“微短劇”發行"></div><p align="center"><em>Image 9: 中國加強網絡內容監管更嚴格控制“微短劇”發行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F376b6957-a298-446f-82b5-cee576fbe1db_w250_r1.jpg&q=75" alt="Image 9: 中國加強網絡內容監管更嚴格控制“微短劇”發行"></div><p align="center"><em>Image 9: 中國加強網絡內容監管更嚴格控制“微短劇”發行</em></p>
 
 by 美國之音
 
@@ -3196,7 +3476,7 @@ by 美國之音
 
 2025年1月29日
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b7aed9f6-157f-4a08-871d-1234a2a25e47_w250_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 白宮新聞秘書卡洛琳·萊維特在1月28日首次主持白宮簡報會。 (2025年1月28日)"></div><p align="center"><em>Image 8: 白宮新聞秘書卡洛琳·萊維特在1月28日首次主持白宮簡報會。 (2025年1月28日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb7aed9f6-157f-4a08-871d-1234a2a25e47_w250_r1_s.jpg&q=75" alt="Image 8: 白宮新聞秘書卡洛琳·萊維特在1月28日首次主持白宮簡報會。 (2025年1月28日)"></div><p align="center"><em>Image 8: 白宮新聞秘書卡洛琳·萊維特在1月28日首次主持白宮簡報會。 (2025年1月28日)</em></p>
 
 白宮新聞秘書卡洛琳·萊維特在1月28日首次主持白宮簡報會。 (2025年1月28日)
 
@@ -3284,7 +3564,7 @@ _(本文參考了美聯社的報道。_ _)_
 
 人權組織中國人權的執行長、人道中國的主席周鋒鎖說程凱是“非常令人尊敬的、有原則、有新聞素養”。他說：“他在六四屠殺後離開體制內高位，到美國作為普通人自由寫作，為灣區民運發聲。舊金山灣區的民主運動新聞，特別是人道中國的事情，主要是通過程凱先生多年的報道才為人所知的。”
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/7aeef270-717a-4502-893a-cc106ada69e8_w250_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 1: 2024年中國人權執行長周鋒鎖去探望病中的程凱。 （週鋒鎖提供）"></div><p align="center"><em>Image 1: 2024年中國人權執行長周鋒鎖去探望病中的程凱。 （週鋒鎖提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7aeef270-717a-4502-893a-cc106ada69e8_w250_r1_s.jpg&q=75" alt="Image 1: 2024年中國人權執行長周鋒鎖去探望病中的程凱。 （週鋒鎖提供）"></div><p align="center"><em>Image 1: 2024年中國人權執行長周鋒鎖去探望病中的程凱。 （週鋒鎖提供）</em></p>
 
 2024年中國人權執行長周鋒鎖去探望病中的程凱。 （週鋒鎖提供）
 
@@ -3432,27 +3712,17 @@ X上的一篇以難民的虛假影片為特色的貼文獲得了超過5.5萬次�
 ---
 ### 特朗普總統提名美國全球媒體總署負責人
 
-*2025-01-23 02:51*
+*2025-01-23 02:51｜美國之音*
 
-特朗普總統提名美國全球媒體總署負責人
-
-* 美國之音
-
-2025年1月23日
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2C5553D7-A847-4B69-B431-E9BEB3FFE944_cx0_cy4_cw0_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 9: 美國之音總部大樓。"></div><p align="center"><em>Image 9: 美國之音總部大樓。</em></p>
-
-美國之音總部大樓。
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260306114612im_/https:/gdb.voanews.com/2C5553D7-A847-4B69-B431-E9BEB3FFE944_cx0_cy4_cw0_w250_r1_s.jpg?w=1200&quality=75" alt="美國之音總部大樓。"></div><p align="center"><em>美國之音總部大樓。</em></p>
 
 特朗普(Donald Trump)總統提名保守派活動人士和作家L·布倫特·博澤爾三世(L. Brent Bozell III)為美國全球媒體總署(USAGM)的行政總裁，這家機構負責管理五家美國政府出資的國際傳媒，包括美國之音(VOA)。
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2C5553D7-A847-4B69-B431-E9BEB3FFE944_w250_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 10: 特朗普總統提名美國全球媒體總署負責人"></div><p align="center"><em>Image 10: 特朗普總統提名美國全球媒體總署負責人</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260306114612im_/https:/gdb.voanews.com/2C5553D7-A847-4B69-B431-E9BEB3FFE944_w250_r1.jpg?w=1200&quality=75" alt="特朗普總統提名美國全球媒體總署負責人"></div><p align="center"><em>特朗普總統提名美國全球媒體總署負責人</em></p>
 
-by 美國之音
+特朗普星期三晚間在他的社群媒體真相社群(Truth Social)上發表貼文說：“作為38年的媒體研究中心(Media Research Center)創辦人和主席，沒有幾個人比布倫特更了解印刷、電視和網路的全球媒體格局了。” 除了美國之音之外，美國全球媒體總署還負責管理中東廣播網(Middle East Broadcasting Networks)、自由歐洲電台/自由電台(RFE/RL)、自由亞洲電台(RFA)和古巴廣播辦公室(Office of Cuba Broadcasting)。這些機構加在一起每周向全球超過4.2億人提供新聞和資訊。
 
-特朗普星期三晚間在他的社群媒體真相社群(Truth Social)上發表貼文說：“作為38年的媒體研究中心(Media Research Center)創辦人和主席，沒有幾個人比布倫特更了解印刷、電視和網路的全球媒體格局了。”
-
-除了美國之音之外，美國全球媒體總署還負責管理中東廣播網(Middle East Broadcasting Networks)、自由歐洲電台/自由電台(RFE/RL)、自由亞洲電台(RFA)和古巴廣播辦公室(Office of Cuba Broadcasting)。這些機構加在一起每周向全球超過4.2億人提供新聞和資訊。
+標籤：國際、美國、新聞自由、編輯推薦
 
 
 ---

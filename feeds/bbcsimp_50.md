@@ -4,8 +4,6 @@
 
 中國多個城市的電影院也已取消該片的提前點映場次。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp&q=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
-
 圖像來源， AFP via Getty Images
 
 電影《沙丘3》（Dune: Part Three，港譯《沙丘瀚戰：第三章》、台譯《沙丘：第三部》）劇組宣佈，該片在中國的首映禮已取消。
@@ -84,7 +82,7 @@ BBC已聯絡傳奇影業（Legendary Entertainment）尋求回應。該公司旗
 
 「但願他曾知道自己為這座城市帶來了多大的影響。但願我們曾讓他知道，我們有多愛他。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pv4q78.jpg.webp?w=800&ssl=1&quality=50" alt="音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席"></div><p align="center"><em>音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv4q78.jpg.webp&q=75" alt="音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席"></div><p align="center"><em>音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席</em></p>
 
 梁傑財的部分家人，包括他11歲的兒子，從中國趕赴美國，出席週五的追悼會。
 
@@ -360,8 +358,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp&q=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
@@ -585,8 +581,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 對來自倫敦的尼克而言，今年聖誕節不再以食物或酒精為重心，令他鬆了一口氣。
 
 他說：「最重要的是與家人相聚，包括我的兄弟和他的伴侶、侄兒，以及表親。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp&q=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
 
 尼克表示，他會選擇喝健怡可樂，而在飲食方面，他只有一項原則：「我不會告訴自己甚麼都不能吃，因為這樣反而會令你更想吃。」
 
@@ -911,8 +905,6 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 過去兩星期的事態發展，至少讓我們明白了一件事：政府一度提出將電視牌照費擴展至串流平台訂戶，卻在遭到強烈反對後擱置方案。這反映不滿聲音並非只來自少數一向反對BBC、但敢於高聲表達意見的人。
 
 還有不少人原本未必特別關注這個問題，但如今被要求認真思考時，也開始懷疑，在娛樂和資訊選擇近乎無限的今天，BBC究竟還有多大價值，以及自己所付的錢是否物有所值。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp&q=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
 
 這些反對聲音相當響亮。到目前為止，除了政府官員，許多支持BBC的人士卻未有積極站出來，宣揚BBC的價值和重要性。
 

@@ -30,11 +30,19 @@ The hit Channel 4 show was cancelled after the BBC revealed rape allegations, wh
 
 
 ---
-### Release of new Epstein files faces uncertain path even with new law, legal experts say
+### Three dead in house fire in Londonderry
 
-*2026-12-19 03:33*
+*2026-12-19 11:35*
 
-The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
+Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
+
+
+---
+### Nandy's business class flights to World Cup cost £25,000, BBC learns
+
+*2026-12-19 11:30*
+
+The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
 
 
 ---
@@ -62,11 +70,27 @@ Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being fo
 
 
 ---
+### Our activist friend got 10 more years in jail and now he's scared we'll forget him
+
+*2026-12-18 23:01*
+
+Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
+
+
+---
 ### You love your partner, but who wins the fight over where to spend Christmas?
 
 *2026-12-19 01:09*
 
 From alternating between families to going separate ways - couples tell us how they're spending it.
+
+
+---
+### Sunshine and rain for UK this weekend as Storm Diane batters western Europe
+
+*2026-12-19 09:38*
+
+It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.
 
 
 ---
@@ -78,11 +102,11 @@ Millennials flocked to the Mexican vacation spot during Covid, but locals say a 
 
 
 ---
-### Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?
+### Release of new Epstein files faces uncertain path even with new law, legal experts say
 
-*2026-12-18 16:36*
+*2026-12-19 03:33*
 
-Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
+The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
 
 
 ---
@@ -94,14 +118,6 @@ Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives ev
 
 
 ---
-### The Papers: 'Museum state' and 'In the bleak Mid-Windsor'
-
-*2026-12-19 05:20*
-
-The government's House of Lords plan and the Royals feature prominently in Saturday's papers.
-
-
----
 ### Church gave 'cult' priest licence to abuse, says victim
 
 *2026-12-19 08:24*
@@ -110,27 +126,11 @@ Women who were part of the Nine O'Clock Service "cult" say Chris Brain could hav
 
 
 ---
-### Our activist friend got 10 more years in jail and now he's scared we'll forget him
-
-*2026-12-18 23:01*
-
-Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
-
-
----
 ### Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
 
 *2026-12-19 00:16*
 
 Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
-
-
----
-### Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride
-
-*2026-12-18 21:12*
-
-Police Scotland say a 21-year-old woman and a nine-year-old girl were also taken to hospital by ambulance.
 
 
 ---
@@ -206,19 +206,19 @@ Australia opener Travis Head hits another big hundred in Adelaide but New Zealan
 
 
 ---
+### Door 'even more closed' on Endrick exit - Mourinho
+
+*2026-12-19 11:42*
+
+Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.
+
+
+---
 ### Muller and Gauld help Vancouver win first MLS Cup
 
 *2026-12-19 10:38*
 
 Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.
-
-
----
-### Russell leads Bath to record away win at Newcastle
-
-*2026-12-18 23:07*
-
-Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.
 
 
 ---

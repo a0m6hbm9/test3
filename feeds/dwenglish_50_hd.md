@@ -1,3 +1,13 @@
+### Germany news: Berlin marks 10 years since Christmas market attack
+
+*2026-12-19 10:48*
+
+Germany is honoring the victims of a terror attack on Christmas revelers 10 years ago. Chancellor Friedrich Merz says it "left deep wounds." Berlin has also secured part ownership of Franco-German tank manufacturer KNDS.
+
+標籤：News
+
+
+---
 ### Trump eyes talks with North Korea's Kim Jong Un 'next year'
 
 *2026-12-19 09:22*
@@ -138,11 +148,11 @@ The victims were on a boat carrying about 50 people when it left Libya on Wednes
 
 
 ---
-### Berlin Christmas market attack reshaped how Germany tackles terror
+### Berlin Christmas market attack reshaped how Germany confronts terror
 
 *2026-12-18 14:59*
 
-What was the impact of the Islamist attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016, and how has the security situation evolved since then?
+How has Germany's security situation evolved in the decade since the terror attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016?
 
 標籤：Germany
 
@@ -183,16 +193,6 @@ The US has approved the first blood test that screens for dozens of cancers at o
 *2026-12-18 13:05*
 
 The governing coalition showed signs of division on a possible ban for the far-right Alternative for Germany party. The AfD accused political opponents of trying to sideline it.
-
-標籤：News
-
-
----
-### Japan embarks on largest postwar military buildup
-
-*2026-12-18 12:31*
-
-Japan has revamped its security strategy and hiked its defense budget with the government citing "a strong sense of crisis" as prompting the move. The shift will allow Japan to fight in a prolonged regional conflict.
 
 標籤：News
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T08:50:09+00:00</updated>
+  <updated>2026-12-19T11:37:12+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502</id>
+    <title>China cancels Dune screenings after Dalai Lama cited as costume inspiration</title>
+    <updated>2026-12-19T11:37:12+00:00</updated>
+    <content type="html"><![CDATA[<p>The sci-fi blockbuster's costume designer told a fashion magazine that a monk-like robe worn by actor Timothée Chalamet's character was inspired by the Dalai Lama.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502"/>
+    <summary>The sci-fi blockbuster's costume designer told a fashion magazine that a monk-like robe worn by actor Timothée Chalamet's character was inspired by the Dalai Lama.</summary>
+    <category term="Movies"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Buddhism"/>
+    <category term="Religion"/>
+    <published>2026-12-19T11:37:12+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-3/107519834</id>
     <title>Quick hits: Terrific Trav's heartfelt message and Inglis's agonising end</title>
@@ -373,20 +387,5 @@
     <category term="Road Accidents and Incidents"/>
     <category term="Rural and Remote Communities"/>
     <published>2026-12-19T00:31:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736</id>
-    <title>Black Caps reach stumps unscathed after Inglis falls for 99</title>
-    <updated>2026-12-19T00:07:50+00:00</updated>
-    <author>
-      <name>Chris De Silva, Dean Bilton, and Henry Hanson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Kiwi openers Tom Latham and Devon Conway negotiate a tricky little period to reach stumps at 0-25 in their second innings to end day three of the second Test in Adelaide.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736"/>
-    <summary>Kiwi openers Tom Latham and Devon Conway negotiate a tricky little period to reach stumps at 0-25 in their second innings to end day three of the second Test in Adelaide.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-19T00:07:50+00:00</published>
   </entry>
 </feed>

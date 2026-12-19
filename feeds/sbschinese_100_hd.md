@@ -90,7 +90,7 @@ The company apologised to customers affected by the breach. Source: AAP / Mick T
 
 Published 19 December 2026 11:38 am
 
-Updated 10 hrs ago, 11:43 am
+Updated 11 hrs ago, 11:43 am
 
 繼澳洲金融服務集團 AMP 旗下的 AMP Bank 周五（12 月 18 日）披露發生網絡安全事故，大型零售商 Kmart 周六（12 月 19 日）早上發電郵通知顧客，指因第三方平台 Yotpo 發生安全事故，部分顧客資料遭到未經授權存取。
 
@@ -354,7 +354,7 @@ The Sydney hearings to the Royal Commission on Antisemitism and Social Cohesion,
 
 Published 19 December 2026 9:32 am
 
-Updated 12 hrs ago, 9:44 am
+Updated 13 hrs ago, 9:44 am
 
 在听证会期间，委员会听取了一些犹太社区成员的意见。他们担心澳大利亚广播公司ABC和特别广播服务公司SBS在报道以色列与哈马斯之间的战争时存在偏见。
 
@@ -388,7 +388,7 @@ Two pretty women laughing while walking down the beach with a watermelon slices 
 
 Published 18 December 2026 6:00 pm
 
-Updated 9 hrs ago, 12:20 pm
+Updated 10 hrs ago, 12:20 pm
 
 《夏日特别系列之日常时刻》是一系列生动有趣、易于跟学的学习英语节目，帮助您在感受夏日氛围的同时学习日常英语。
 

@@ -1,8 +1,34 @@
+### 叶耀星：应对人口老龄化 鼓励青年多捐血 ‎‎
+
+*2026-12-19 10:28｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-39.jpg&q=75"></div>
+
+（古晋19日讯）哥打圣淘沙区候任议员叶耀星指出，随着砂拉越人口结构改变及迈入老龄化，鼓励更多年轻人加入捐血行列已显得更加重要。
+
+他希望年轻一代积极响应，成为新一批自愿捐血者，让捐血文化得以延续，同时确保社会拥有稳定的血液供应。
+
+他指出，社会应鼓励更多年轻人首次参与捐血。
+
+“随着砂拉越人口逐渐老龄化，更需要年轻一代挺身而出，带动捐血风气，因为这不仅是个人责任，更是社会各界共同肩负的使命。”
+
+‎叶耀星是今日于古晋出席捐血者表扬颁奖礼后，接受媒体访问时，这么表示。
+
+他强调，要提升民众对捐血重要性的醒觉，需要各造携手合作，包括政府机构、医护人员、商界、教育机构及人民代议士。
+
+另一方面，叶耀星也强调了砂政府所推行的社会包容性政策，是为了确保社会各阶层无论种族或宗教背景，都能享有同等的发展机会与福利。
+
+其中一项备受瞩目的举措，就是砂免费高等教育计划，让所有符合入学资格的学生，都能在制定的大专学府享有免费高等教育。
+
+同时，叶耀星也说到，社会包容性政策并不局限于教育领域，还涵盖了各类惠及全民的政府援助，确保不同背景的群体都能受惠。 ‎ 他希望砂人民继续发扬关怀、团结与互助精神，共同打造和谐繁荣的社会，确保在砂拉越的发展洪流中，没有任何群体被边缘化。
+
+
+---
 ### 14食材列圣诞统制品 价格管制为期5天
 
 *2026-12-19 10:23｜更新：2026-12-19 10:23｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-31.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-31.jpg&q=75"></div>
 
 （吧巴19日讯）配合圣诞节来临，国内贸易及生活成本部宣布，从本月23日起至27日，一连5天将14种食材列为佳节统制品。
 
@@ -30,7 +56,7 @@
 
 *2026-12-19 10:20｜更新：2026-12-19 10:22｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.24.24-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.24.24-PM.jpeg&q=75"></div>
 
 （古晋19日讯）为期12天的2026年“中华文化大乐园——砂拉越古晋假期营”今日圆满落幕，来自晋汉连省26所华小的逾300名学生，通过多元文化课程，深入认识中华传统文化，感受传统艺术的魅力。
 
@@ -62,7 +88,7 @@
 
 *2026-12-19 09:53｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.24.23-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.24.23-PM.jpeg&q=75"></div>
 
 （古晋19日讯）大马华校教师会总会（教总）第一副主席拿督黄天良指出，华校不仅是让学生通过母语获取知识的场所，更是传承中华文化及优良传统价值观的重要平台。
 
@@ -88,7 +114,7 @@
 
 *2026-12-19 09:48｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.24.30-PM-1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.24.30-PM-1.jpeg&q=75"></div>
 
 （古晋19日讯）砂政府持续重视教育发展，通过提供教育拨款、推动数码教育及落实免费高等教育计划，减轻家庭教育负担，同时培育具备专业知识、文化素养及国际视野的新一代人才。
 
@@ -114,111 +140,11 @@
 
 
 ---
-### 砂舜祖公办冬至祭祖 冀青年传承中华传统
-
-*2026-12-19 09:46｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-5.35.38-PM.jpeg?w=800&ssl=1&quality=75"></div>
-
-（古晋19日讯）砂舜祖公会会长孙守生指出，舜祖以仁孝立身，其倡导的父义、母慈、兄友、弟恭、子孝“五常之教”，是中华传统道德的重要根基，并期盼更多年轻一代加入公会，共同传承及推广中华传统美德。
-
-孙守生今日在该会实都东会所举行的丙午年冬至祭祖仪式上致辞时，如是表示。
-
-他指出，砂舜祖公会成立至今已有70年，会员怀着崇敬与感恩之心，通过祭祖仪式慎终追远，共同缅怀始祖舜帝及历代先贤的恩德。
-
-他说，该会由陈、田、孙、胡、袁、陆、姚及虞八大姓氏宗亲组成，在历届理事与会员的共同努力下，取得今日的成就。
-
-孙守生表示，公会始终致力于将舜祖的仁孝精神融入家庭及日常生活，常年举办敬老尊贤、关爱幼小等活动，同时颁发会员子女学业优良奖励金，并积极参与社会公益活动，延续先辈留下的优良家风。
-
-他强调，尽管时代不断变迁，宗亲情谊却不能淡化。
-
-他也呼吁会员在追思祖德的同时，积极鼓励年轻宗亲加入公会，认识自身文化根源，接棒传承尊贤育才的优良传统，让中华传统美德薪火相传。
-
-
----
-### 圣诞佳节重返社会 砂118囚犯获有条件释放
-
-*2026-12-18 10:40｜Mui Chin Tay*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2021/05/Jail-Prison-Stock-1.jpg?w=800&ssl=1&quality=75"></div>
-
-（巴达旺18日讯）配合2026年圣诞节，砂共有118名囚犯，获准通过“昌明信徒获释囚犯许可证计划”，有条件提前出狱。
-
-砂监狱局局长特云添益表示，这项计划进一步加强以社区为基础的更生措施，同时让获释囚犯有机会重返社会，为社会作出贡献。
-
-砂监狱局副局长哈玛瑟曼监狱高级助理总监今日在巴达旺婆罗洲高原监狱举行的, 昌明信徒获释囚犯许可证计划活动上，代读特云添益讲词时说，这次以“期盼已久的归来”为主题的释放计划，涉及全砂6所监狱及惩教机构。
-
-“其中，婆罗洲高原监狱获释人数最多，共有44人，其次是诗巫中央监狱39人、民都鲁惩教中心14人、斯里阿曼监狱11人、美里中央监狱8人，以及林梦中央监狱2人。”
-
-他称，选择“期盼已久的归来”作为主题，格外触动人心，尤其是下周就将迎来圣诞节。
-
-“圣诞节所蕴含的精神，正是关爱、宽恕、和平与家人团聚，对于身处铁窗内的人而言，没有什么礼物，比能回到挚爱的家人身边，与他们共度这个特别的节日，更有意义。”
-
-特云添益说，在婆罗洲高原监狱获释的44人当中，25人由家属接回，另外15人则将在指定雇主的安排下，开始工作。
-
-其余4人则被安置在“中途之家”，协助他们逐步适应生活，为全面重返社会做好准备。
-
-所有获准有条件释放的囚犯，都经过严格筛选，包括接受心理评估，并被评定具备良好的纪律，以及重新融入社会的决心。
-
-获释囚犯受促改过自新 珍惜家人关爱与付出
-
-特云添益也敦促获释囚犯改过自新，远离犯罪和毒品，切勿辜负家人的付出与等待。
-
-“大部分获释囚犯年龄介于20至40岁，未来的路还很长，应及早为将来做好打算。”
-
-他也提醒获释囚犯遵守释放条件，维护家人和雇主的声誉，珍惜重新出发的机会。
-
-
----
-### Hospital Sibu terima sumbangan troli pesakit bernilai RM102,000
-
-*2026-12-18 10:29｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-18T171053.906.png?w=800&ssl=1&quality=75"></div>
-
-SIBU, 18 Dis: Hospital Sibu menerima sumbangan enam unit troli pengangkutan pesakit bernilai keseluruhan RM102,000 daripada dua syarikat swasta bagi memperkukuh kemudahan perkhidmatan kesihatan di hospital berkenaan.
-
-Sumbangan daripada Tiasa Mesra Sdn Bhd dan SGTT Sdn Bhd itu diterima oleh Pengarah Hospital Sibu Dr Nanthakumar Thirunavukkarasu daripada wakil kedua-dua syarikat dalam satu sesi penyerahan.
-
-Hospital Sibu dalam kenyataan hari ini memaklumkan, Tiasa Mesra Sdn Bhd menyumbangkan empat unit troli bernilai RM68,000, manakala SGTT Sdn Bhd menyumbangkan dua unit bernilai RM34,000.
-
-Menurut kenyataan itu, setiap unit troli pengangkutan pesakit berkenaan bernilai RM17,000 dan akan digunakan di dewan bedah Hospital Sibu.
-
-Sumbangan peralatan perubatan itu dijangka membantu melancarkan proses pemindahan dan pengurusan pesakit, sekali gus meningkatkan kecekapan penyampaian perkhidmatan kesihatan.
-
-Selain itu, kemudahan berkenaan turut membantu meningkatkan tahap keselesaan dan keselamatan pesakit serta petugas kesihatan dalam menjalankan tugas harian.
-
-Inisiatif tanggungjawab sosial korporat (CSR) kedua-dua syarikat itu memperlihatkan komitmen sektor swasta dalam menyokong usaha memperkukuh kemudahan penjagaan kesihatan awam demi manfaat masyarakat setempat. -TVS
-
-
----
-### Sarawak - Indonesia perkukuh koordinasi pengurusan imigresen
-
-*2026-12-18 10:33｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-18T171216.983.png?w=800&ssl=1&quality=75"></div>
-
-KUCHING, 18 Dis:Jabatan Imigresen Malaysia Negeri Sarawak (JIM Sarawak) mengadakan kunjungan hormat ke Konsulat Republik Indonesia di Kuching bagi membincangkan penyelarasan pengurusan imigresen serta kerjasama dua hala antara kedua-dua negara.
-
-Delegasi JIM Sarawak diketuai Pengarah Imigresen Malaysia Negeri Sarawak, Datuk Abdul Halim Abang Naili, bersama beberapa pegawai kanan jabatan itu.
-
-Ketibaan delegasi berkenaan semalam disambut Konsul Jeneral Republik Indonesia di Kuching, Dr. Abdullah Zulkifli.
-
-Menurut kenyataan JIM Sarawak, antara perkara dibincangkan ialah pelaksanaan sistem Foreign Workers Transformation Approach (FWTA) serta cadangan penggunaan sistem Sri Mata Depot di Depot Imigresen Semuja dan Depot Imigresen Bekenu, Miri.
-
-“Perbincangan itu turut memberi tumpuan kepada penyelarasan keperluan pelaksanaan sistem serta prosedur berkaitan bagi memastikan pengurusan imigresen dilaksanakan dengan lebih teratur dan cekap.
-
-“Selain itu, kedua-dua pihak turut bertukar pandangan mengenai hal ehwal Community Learning Centre (CLC), khususnya perkara yang memerlukan penyelarasan dan kerjasama antara pihak berkaitan,” kata kenyataan itu.
-
-JIM Sarawak berharap kunjungan hormat itu dapat mengeratkan hubungan serta meningkatkan kerjasama antara Malaysia dan Indonesia, khususnya dalam aspek pengurusan imigresen, penyelarasan prosedur dan penyampaian perkhidmatan.-TVS
-
-
----
 ### Ruai FACA 2026 perkasa potensi keusahawanan mahasiswa UNIMAS
 
 *2026-12-18 14:45｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-18T221057.052.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-18T221057.052.png&q=75"></div>
 
 KOTA SAMARAHAN, 18 Dis: Penganjuran Ruai FACA 2026 menjadi platform kepada mahasiswa Fakulti Seni Gunaan dan Kreatif (FSGK), Universiti Malaysia Sarawak (UNIMAS), untuk meneroka peluang keusahawanan dalam industri seni kreatif menerusi pengalaman mengurus dan melaksanakan acara secara praktikal.
 
@@ -242,11 +168,33 @@ Ruai FACA 2026 berlangsung selama lima hari bermula Isnin lalu dan dilaksanakan 
 
 
 ---
+### PGA Sarawak perkukuh usaha banteras jenayah rentas sempadan
+
+*2026-12-18 13:38｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-PGA-TELOKMELANO.jpg&q=75"></div>
+
+KUCHING, 18 Dis: Komander Briged Sarawak Pasukan Gerakan Am (PGA), SAC Datuk Lim Bak Phai mengadakan tinjauan udara di kawasan sempadan dan pesisir pantai Teluk Melano hari ini bagi menilai tahap keselamatan serta kesiapsiagaan anggota yang bertugas di kawasan berkenaan.
+
+Tinjauan itu bertujuan mendapatkan gambaran menyeluruh mengenai situasi keselamatan di kawasan sempadan darat dan perairan pesisir pantai, khususnya berkaitan kawalan serta pemantauan aktiviti rentas sempadan.
+
+Operasi tinjauan udara itu dilaksanakan dengan bantuan Pasukan Gerakan Udara (PGU) menggunakan helikopter Leonardo AW139.
+
+Turut menyertai tinjauan itu ialah Timbalan Komander Briged Sarawak PGA, ACP Rosdi Ina; Pegawai Pemerintah Batalion 11 PGA Batu Kawa, Superintendan Ku Majidin Che Ku Jusoh; Penolong Pegawai Pemerintah batalion sama, DSP Abdul Razak Musa @ Musah; serta ASP Gerakan Briged Sarawak PGA, ASP Awg Rujhan Awg Ali @ Awg Ya’akob.
+
+Menurut kenyataan Briged Sarawak PGA, tinjauan itu membolehkan pihaknya menilai kedudukan strategik kawasan sempadan dan pesisir pantai Teluk Melano bagi membantu perancangan operasi serta meningkatkan keberkesanan kawalan keselamatan.
+
+“Langkah itu turut menjadi sebahagian daripada usaha mencegah kegiatan jenayah rentas sempadan, selain memastikan kawasan tanggungjawab PGA di Sarawak terus berada dalam keadaan terkawal,” kata kenyataan itu.
+
+Briged Sarawak PGA menegaskan komitmennya untuk terus memastikan kedaulatan dan keselamatan sempadan negara sentiasa terpelihara melalui pemantauan serta pelaksanaan operasi secara berterusan. – TVS
+
+
+---
 ### Lebih 115,000 kandungan berunsur penipuan diturunkan daripada TikTok
 
 *2026-12-18 14:59｜更新：2026-12-18 15:13｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-18T225742.765.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-18T225742.765.png&q=75"></div>
 
 KULAI, 18 Dis: Sebanyak 115,856 kandungan berunsur penipuan diturunkan daripada platform TikTok setakat Disember tahun ini, kata Teo Nie Ching.
 
@@ -267,6 +215,86 @@ Bagaimanapun, beliau menegaskan usaha membanteras penipuan dalam talian tidak bo
 Sehubungan itu, beliau menggesa orang ramai supaya meningkatkan literasi digital, sentiasa berwaspada dan tidak sewenang-wenangnya berkongsi maklumat yang meragukan.
 
 “Pengguna perlu bijak dan sentiasa berwaspada. Memandangkan semakin banyak urusan dilakukan secara dalam talian, kita juga perlu memastikan keselamatan diri ketika menggunakan internet,” katanya. – TVS
+
+
+---
+### Tahap ancaman keselamatan siber negara naik kepada Waspada mulai 24 Dis - MKN
+
+*2026-12-18 13:54｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-ENVATO-CYBER-SIBER.jpg&q=75"></div>
+
+PUTRAJAYA, 18 Dis: Tahap Ancaman Keselamatan Siber Negara (NCTL) dinaikkan daripada Sederhana kepada Waspada berkuat kuasa 24 Dis ini bagi melindungi perkhidmatan kritikal negara daripada kemungkinan gangguan.
+
+Majlis Keselamatan Negara (MKN) dalam kenyataan hari ini memaklumkan perkara itu diputuskan pada Sidang Khas MKN yang dipengerusikan Perdana Menteri Datuk Seri Anwar Ibrahim hari ini.
+
+Agensi itu memaklumkan walaupun situasi keselamatan siber negara ketika ini kekal terkawal, keputusan tersebut diambil susulan insiden keselamatan sıber yang dilaporkan di Amerika Syarikat dan Eropah, serta insiden terkini melibatkan Changi Airport Group di Singapura.
+
+“Susulan keputusan ini, Agensi Keselamatan Siber Negara (NACSA) akan mengeluarkan arahan kepada entiti Infrastruktur Maklumat Kritikal Negara (NCII) untuk meningkatkan kesiapsiagaan, selain mengadakan sesi taklimat kepada semua ketua sektor dan entiti NCII pada 21 Dis ini,” menurut kenyataan itu.
+
+MKN memaklumkan Pusat Penyelarasan dan Kawalan Siber Negara (NC4) juga akan mempertingkat pemantauan keselamatan siber, pengesanan dan penilaian ancaman selain pengeluaran amaran serta nasihat keselamatan menerusi operasi 24 jam.
+
+Dalam pada itu, sidang berkenaan turut bersetuju agar NACSA memperkukuh keupayaan ketahanan siber negara berasaskan kecerdasan buatan (Al) yang berdaulat termasuk menerusi pembangunan Makmal Al berkaitan keselamatan siber dengan kerjasama Cyber Security and Cryptology Development Centre Bhd dan Suruhanjaya Komunikasi dan Multimedia Malaysia.
+
+“Keupayaan keselamatan siber Angkatan Tentera Malaysia dan Polis Diraja Malaysia juga akan diperkukuh bagi meningkatkan kesiapsiagaan negara dalam mendepani ancaman AI,” menurut kenyataan itu.
+
+Menurut MKN, kerajaan telah menyediakan peruntukan awal sebanyak RM20.7 juta kepada NACSA bagi melaksanakan penilaian kerentanan dan ujian penembusan melibatkan 207 agensi Perkhidmatan Awam Persekutuan.
+
+Terdahulu, Perdana Menteri berkata ancaman serangan siber terhadap negara semakin serius dan memerlukan peningkatan keupayaan pasukan keselamatan serta sistem pertahanan siber bagi menanganinya.
+
+Beliau berkata Ukraine dikesan sebagai antara negara yang menjadi lokasi pangkalan serangan siber terhadap Malaysia kebelakangan ini.
+
+Bagaimanapun, katanya lokasi serangan siber itu sentiasa berubah sekali gus menyukarkan usaha mengenal pasti punca sebenar serangan berkenaan dan beliau tidak menolak kemungkinan serangan itu menyebabkan kebocoran maklumat kerajaan. – TVS
+
+
+---
+### TVS raih tempat kedua Anugerah Media Pembinaan CIDB 2026
+
+*2026-12-18 15:07｜更新：2026-12-19 00:01｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F90EV8LzCRxQ%2Fhqdefault.jpg&q=75"></div>
+
+KUALA LUMPUR, 18 Dis: TVS meraih pengiktirafan pada Malam Media Kementerian Kerja Raya (KKR) dan Anugerah Media Pembinaan CIDB 2026 apabila berjaya merangkul tempat kedua bagi kategori Anugerah Media Penyiaran Televisyen dan Video Dalam Talian (Laporan Khas dan Dokumentari).
+
+Pengiktirafan itu diraih menerusi hasil kerja wartawan TVS, Febbright Ansie James bersama jurukamera, Abdul Aziz Soleh menerusi tiga siri laporan khas mengenai cabaran pembinaan jalan raya di kawasan tanah gambut di Sarawak.
+
+Tiga laporan khas itu ialah “Bina Jalan Raya Atas Tanah Gambut, Apakah Cabaran Sebenar?”, “Beg Air: Menakluk Cabaran Pembinaan Jalan di Tanah Gambut” dan “Beg Air: Membina Jalan, Memelihara Alam”.
+
+Menurut Febright, ketiga-tiga laporan itu dihasilkan secara bersiri bagi menjelaskan cabaran pembinaan jalan di tanah gambut, diikuti inisiatif Jabatan Kerja Raya (JKR) Sarawak menggunakan inovasi beg air serta kesannya terhadap industri pembinaan dan alam sekitar.
+
+“Kekuatan laporan khas ini terletak pada pendekatan penceritaan yang bukan hanya melihat aspek pembinaan semata-mata, sebaliknya mengupas isu berkenaan secara menyeluruh menerusi tiga siri yang saling berkaitan.
+
+“Siri pertama mengetengahkan cabaran pembinaan jalan raya di kawasan tanah gambut. Siri kedua pula mengupas inisiatif Jabatan Kerja Raya (JKR) Sarawak menerusi inovasi ‘ water bank’ bagi menangani cabaran berkenaan, manakala siri terakhir memberi tumpuan kepada impak inovasi itu terhadap sektor pembinaan,” katanya selepas majlis penyampaian anugerah itu di sini, hari ini.
+
+Anugerah berkenaan disampaikan oleh Timbalan Menteri Kerja Raya, Datuk Seri Dr Ahmad Maslan.
+
+Febbright menyifatkan pengiktirafan itu sebagai penghargaan bermakna terhadap usaha mereka menghasilkan laporan khas berkenaan, selain menjadi pencapaian yang membanggakan dalam perjalanan kerjaya kewartawanan mereka sepanjang tahun ini.
+
+Beliau turut merakamkan penghargaan kepada keluarga, pihak TVS yang memberikan ruang untuk berkarya serta JKR Sarawak, khususnya Pengarah JKR Negeri, Datuk Dr Cassidy Morris, atas perkongsian maklumat bagi menjayakan penghasilan laporan khas itu.
+
+“Terima kasih juga kepada Dr Fauzan dari Universiti Malaysia Sarawak (UNIMAS) atas perkongsian kepakaran dan pengetahuan beliau sehingga menjadikan laporan ini lebih lengkap, selain penonton TVS yang sentiasa menyokong hasil kerja kami,” katanya.- TVS
+
+
+---
+### 砂舜祖公办冬至祭祖 冀青年传承中华传统
+
+*2026-12-19 09:46｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.35.38-PM.jpeg&q=75"></div>
+
+（古晋19日讯）砂舜祖公会会长孙守生指出，舜祖以仁孝立身，其倡导的父义、母慈、兄友、弟恭、子孝“五常之教”，是中华传统道德的重要根基，并期盼更多年轻一代加入公会，共同传承及推广中华传统美德。
+
+孙守生今日在该会实都东会所举行的丙午年冬至祭祖仪式上致辞时，如是表示。
+
+他指出，砂舜祖公会成立至今已有70年，会员怀着崇敬与感恩之心，通过祭祖仪式慎终追远，共同缅怀始祖舜帝及历代先贤的恩德。
+
+他说，该会由陈、田、孙、胡、袁、陆、姚及虞八大姓氏宗亲组成，在历届理事与会员的共同努力下，取得今日的成就。
+
+孙守生表示，公会始终致力于将舜祖的仁孝精神融入家庭及日常生活，常年举办敬老尊贤、关爱幼小等活动，同时颁发会员子女学业优良奖励金，并积极参与社会公益活动，延续先辈留下的优良家风。
+
+他强调，尽管时代不断变迁，宗亲情谊却不能淡化。
+
+他也呼吁会员在追思祖德的同时，积极鼓励年轻宗亲加入公会，认识自身文化根源，接棒传承尊贤育才的优良传统，让中华传统美德薪火相传。
 
 
 ---
@@ -352,7 +380,7 @@ Sehubungan itu, beliau menggesa orang ramai supaya meningkatkan literasi digital
 
 *2026-12-19 09:32｜Mui Chin Tay*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-LANGKAWI-BERNAMA-ANWARIBRAHIM-01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-LANGKAWI-BERNAMA-ANWARIBRAHIM-01.jpg&q=75"></div>
 
 （浮罗交怡19日讯）首相拿督斯里安华感谢团结政府各盟党，尤其是来自砂拉越和沙巴的盟友，一直以来坚定支持他所领导的政府。
 
@@ -368,91 +396,11 @@ Sehubungan itu, beliau menggesa orang ramai supaya meningkatkan literasi digital
 
 
 ---
-### PGA Sarawak perkukuh usaha banteras jenayah rentas sempadan
-
-*2026-12-18 13:38｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-PGA-TELOKMELANO.jpg?w=800&ssl=1&quality=75"></div>
-
-KUCHING, 18 Dis: Komander Briged Sarawak Pasukan Gerakan Am (PGA), SAC Datuk Lim Bak Phai mengadakan tinjauan udara di kawasan sempadan dan pesisir pantai Teluk Melano hari ini bagi menilai tahap keselamatan serta kesiapsiagaan anggota yang bertugas di kawasan berkenaan.
-
-Tinjauan itu bertujuan mendapatkan gambaran menyeluruh mengenai situasi keselamatan di kawasan sempadan darat dan perairan pesisir pantai, khususnya berkaitan kawalan serta pemantauan aktiviti rentas sempadan.
-
-Operasi tinjauan udara itu dilaksanakan dengan bantuan Pasukan Gerakan Udara (PGU) menggunakan helikopter Leonardo AW139.
-
-Turut menyertai tinjauan itu ialah Timbalan Komander Briged Sarawak PGA, ACP Rosdi Ina; Pegawai Pemerintah Batalion 11 PGA Batu Kawa, Superintendan Ku Majidin Che Ku Jusoh; Penolong Pegawai Pemerintah batalion sama, DSP Abdul Razak Musa @ Musah; serta ASP Gerakan Briged Sarawak PGA, ASP Awg Rujhan Awg Ali @ Awg Ya’akob.
-
-Menurut kenyataan Briged Sarawak PGA, tinjauan itu membolehkan pihaknya menilai kedudukan strategik kawasan sempadan dan pesisir pantai Teluk Melano bagi membantu perancangan operasi serta meningkatkan keberkesanan kawalan keselamatan.
-
-“Langkah itu turut menjadi sebahagian daripada usaha mencegah kegiatan jenayah rentas sempadan, selain memastikan kawasan tanggungjawab PGA di Sarawak terus berada dalam keadaan terkawal,” kata kenyataan itu.
-
-Briged Sarawak PGA menegaskan komitmennya untuk terus memastikan kedaulatan dan keselamatan sempadan negara sentiasa terpelihara melalui pemantauan serta pelaksanaan operasi secara berterusan. – TVS
-
-
----
-### Tahap ancaman keselamatan siber negara naik kepada Waspada mulai 24 Dis - MKN
-
-*2026-12-18 13:54｜Bernama*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-ENVATO-CYBER-SIBER.jpg?w=800&ssl=1&quality=75"></div>
-
-PUTRAJAYA, 18 Dis: Tahap Ancaman Keselamatan Siber Negara (NCTL) dinaikkan daripada Sederhana kepada Waspada berkuat kuasa 24 Dis ini bagi melindungi perkhidmatan kritikal negara daripada kemungkinan gangguan.
-
-Majlis Keselamatan Negara (MKN) dalam kenyataan hari ini memaklumkan perkara itu diputuskan pada Sidang Khas MKN yang dipengerusikan Perdana Menteri Datuk Seri Anwar Ibrahim hari ini.
-
-Agensi itu memaklumkan walaupun situasi keselamatan siber negara ketika ini kekal terkawal, keputusan tersebut diambil susulan insiden keselamatan sıber yang dilaporkan di Amerika Syarikat dan Eropah, serta insiden terkini melibatkan Changi Airport Group di Singapura.
-
-“Susulan keputusan ini, Agensi Keselamatan Siber Negara (NACSA) akan mengeluarkan arahan kepada entiti Infrastruktur Maklumat Kritikal Negara (NCII) untuk meningkatkan kesiapsiagaan, selain mengadakan sesi taklimat kepada semua ketua sektor dan entiti NCII pada 21 Dis ini,” menurut kenyataan itu.
-
-MKN memaklumkan Pusat Penyelarasan dan Kawalan Siber Negara (NC4) juga akan mempertingkat pemantauan keselamatan siber, pengesanan dan penilaian ancaman selain pengeluaran amaran serta nasihat keselamatan menerusi operasi 24 jam.
-
-Dalam pada itu, sidang berkenaan turut bersetuju agar NACSA memperkukuh keupayaan ketahanan siber negara berasaskan kecerdasan buatan (Al) yang berdaulat termasuk menerusi pembangunan Makmal Al berkaitan keselamatan siber dengan kerjasama Cyber Security and Cryptology Development Centre Bhd dan Suruhanjaya Komunikasi dan Multimedia Malaysia.
-
-“Keupayaan keselamatan siber Angkatan Tentera Malaysia dan Polis Diraja Malaysia juga akan diperkukuh bagi meningkatkan kesiapsiagaan negara dalam mendepani ancaman AI,” menurut kenyataan itu.
-
-Menurut MKN, kerajaan telah menyediakan peruntukan awal sebanyak RM20.7 juta kepada NACSA bagi melaksanakan penilaian kerentanan dan ujian penembusan melibatkan 207 agensi Perkhidmatan Awam Persekutuan.
-
-Terdahulu, Perdana Menteri berkata ancaman serangan siber terhadap negara semakin serius dan memerlukan peningkatan keupayaan pasukan keselamatan serta sistem pertahanan siber bagi menanganinya.
-
-Beliau berkata Ukraine dikesan sebagai antara negara yang menjadi lokasi pangkalan serangan siber terhadap Malaysia kebelakangan ini.
-
-Bagaimanapun, katanya lokasi serangan siber itu sentiasa berubah sekali gus menyukarkan usaha mengenal pasti punca sebenar serangan berkenaan dan beliau tidak menolak kemungkinan serangan itu menyebabkan kebocoran maklumat kerajaan. – TVS
-
-
----
-### TVS raih tempat kedua Anugerah Media Pembinaan CIDB 2026
-
-*2026-12-18 15:07｜更新：2026-12-19 00:01｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/90EV8LzCRxQ/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
-
-KUALA LUMPUR, 18 Dis: TVS meraih pengiktirafan pada Malam Media Kementerian Kerja Raya (KKR) dan Anugerah Media Pembinaan CIDB 2026 apabila berjaya merangkul tempat kedua bagi kategori Anugerah Media Penyiaran Televisyen dan Video Dalam Talian (Laporan Khas dan Dokumentari).
-
-Pengiktirafan itu diraih menerusi hasil kerja wartawan TVS, Febbright Ansie James bersama jurukamera, Abdul Aziz Soleh menerusi tiga siri laporan khas mengenai cabaran pembinaan jalan raya di kawasan tanah gambut di Sarawak.
-
-Tiga laporan khas itu ialah “Bina Jalan Raya Atas Tanah Gambut, Apakah Cabaran Sebenar?”, “Beg Air: Menakluk Cabaran Pembinaan Jalan di Tanah Gambut” dan “Beg Air: Membina Jalan, Memelihara Alam”.
-
-Menurut Febright, ketiga-tiga laporan itu dihasilkan secara bersiri bagi menjelaskan cabaran pembinaan jalan di tanah gambut, diikuti inisiatif Jabatan Kerja Raya (JKR) Sarawak menggunakan inovasi beg air serta kesannya terhadap industri pembinaan dan alam sekitar.
-
-“Kekuatan laporan khas ini terletak pada pendekatan penceritaan yang bukan hanya melihat aspek pembinaan semata-mata, sebaliknya mengupas isu berkenaan secara menyeluruh menerusi tiga siri yang saling berkaitan.
-
-“Siri pertama mengetengahkan cabaran pembinaan jalan raya di kawasan tanah gambut. Siri kedua pula mengupas inisiatif Jabatan Kerja Raya (JKR) Sarawak menerusi inovasi ‘ water bank’ bagi menangani cabaran berkenaan, manakala siri terakhir memberi tumpuan kepada impak inovasi itu terhadap sektor pembinaan,” katanya selepas majlis penyampaian anugerah itu di sini, hari ini.
-
-Anugerah berkenaan disampaikan oleh Timbalan Menteri Kerja Raya, Datuk Seri Dr Ahmad Maslan.
-
-Febbright menyifatkan pengiktirafan itu sebagai penghargaan bermakna terhadap usaha mereka menghasilkan laporan khas berkenaan, selain menjadi pencapaian yang membanggakan dalam perjalanan kerjaya kewartawanan mereka sepanjang tahun ini.
-
-Beliau turut merakamkan penghargaan kepada keluarga, pihak TVS yang memberikan ruang untuk berkarya serta JKR Sarawak, khususnya Pengarah JKR Negeri, Datuk Dr Cassidy Morris, atas perkongsian maklumat bagi menjayakan penghasilan laporan khas itu.
-
-“Terima kasih juga kepada Dr Fauzan dari Universiti Malaysia Sarawak (UNIMAS) atas perkongsian kepakaran dan pengetahuan beliau sehingga menjadikan laporan ini lebih lengkap, selain penonton TVS yang sentiasa menyokong hasil kerja kami,” katanya.- TVS
-
-
----
 ### PETRA落实5防洪工程 降低砂水灾风险
 
 *2026-12-19 09:30｜Mui Chin Tay*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2025/09/WATERMARK-TVS-DO-NOT-DELETE-66.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F09%2FWATERMARK-TVS-DO-NOT-DELETE-66.jpg&q=75"></div>
 
 （布城19日讯）能源及水务转型部持续加强砂的水利基础设施建设，通过落实多项策略性工程，降低水灾风险、应对海岸侵蚀问题，同时确保水供的永续性，保障人民福祉。
 
@@ -484,7 +432,7 @@ Beliau turut merakamkan penghargaan kepada keluarga, pihak TVS yang memberikan r
 
 *2026-12-19 09:23｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-19-172243.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-19-172243.jpg&q=75"></div>
 
 （古晋19日讯）古晋南市市政局将继续在辖区内举办“昌明慈悯促销活动”，让民众以更实惠的价格购买日常必需品，减轻生活开销负担。
 
@@ -510,7 +458,7 @@ Beliau turut merakamkan penghargaan kepada keluarga, pihak TVS yang memberikan r
 
 *2026-12-19 04:14｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-IPOH-TVS-KERTASSPM-GURU.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-IPOH-TVS-KERTASSPM-GURU.jpg&q=75"></div>
 
 （怡保19日讯）怡保高庭周五择定本月21日，聆审控辩双方正对3名涉及大马教育文凭（SPM）泄题男教师所提交的保释申请。
 
@@ -536,7 +484,7 @@ Beliau turut merakamkan penghargaan kepada keluarga, pihak TVS yang memberikan r
 
 *2026-12-19 04:10｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-17-3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-17-3.jpg&q=75"></div>
 
 （诗巫19日讯）2026年“跨越界限的关怀”活动，为本地11个非政府组织提供交流与展示平台，同时凝聚社会力量，进一步支持各组织的慈善工作，帮助有需要的群体。柏拉旺区候任议员拿督程明智表示，圣诞节不只是亲友欢聚的日子，更是分享爱心、伸出援手照顾有需要群体的美好时刻。
 
@@ -560,7 +508,7 @@ Beliau turut merakamkan penghargaan kepada keluarga, pihak TVS yang memberikan r
 
 *2026-12-19 04:08｜Mui Chin Tay*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-21-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-21-2.jpg&q=75"></div>
 
 （古晋19日讯）砂土地保管发展局（LCDA）自1981年成立以来，通过推行土著习俗地（NCR）发展计划、人民园丘及幸福园丘计划，累计向2万7993名参与者派发9亿2800万令吉的奖励金及股息。
 

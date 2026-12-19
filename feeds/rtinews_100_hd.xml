@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id><![CDATA[https://www.rti.org.tw/newslist?uid=3&cid=1]]></id>
   <title>中央廣播電臺 Rti（國家對外廣播）</title>
-  <updated>2026-12-19T18:08:32+08:00</updated>
+  <updated>2026-12-19T19:24:29+08:00</updated>
   <author>
     <name>中央廣播電臺 Rti（國家對外廣播）</name>
   </author>
@@ -11,191 +11,155 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.rti.org.tw.ico</icon>
   <subtitle>中央廣播電臺 Rti（國家對外廣播） 自動轉載 ─ 授權：版權屬中央廣播電臺及公眾</subtitle>
   <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1058536]]></id>
-    <title>微軟加速導入後量子加密技術 因應AI威脅</title>
-    <updated>2026-12-19T18:08:32+08:00</updated>
-    <author>
-      <name>沈鎮江</name>
-    </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國國家安全局(NSA)警告，人工智慧(AI)技術突破對密碼學構成重大威脅後，微軟(Microsoft)18日表示，將...
-</p>
-<p align="center"><img alt="微軟（Microsoft）18日表示，將加速在關鍵產品與服務中導入更強大的後量子密碼技術。" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c0825b62-2b21-4ff3-b0a8-ec3626c1aaeb.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>微軟（Microsoft）18日表示，將加速在關鍵產品與服務中導入更強大的後量子密碼技術。</em>
-</p>
-<p>美國國家安全局(NSA)警告，人工智慧(AI)技術突破對密碼學構成重大威脅後，微軟(Microsoft)18日表示，將加速在關鍵產品與服務中導入更強大的後量子密碼技術。
-</p>
-<p>路透社報導，此舉反映外界日益擔憂AI技術進展可能削弱現行廣泛使用的加密方式，促使科技公司加快轉向後量子密碼學，以因應強大量子電腦可能發動的攻擊。
-</p>
-<p>微軟表示，已將關鍵產品與服務轉換為混合式密碼技術的目標時程從2029年提前至2027年底。
-</p>
-<p>混合式密碼技術結合傳統加密方式與後量子密碼演算法。
-</p>
-<p>本月稍早，Alphabet旗下Google與Mozilla表示，旗下瀏覽器將逐步停止使用廣泛採用的P-256橢圓曲線密碼學標準。
-</p>
-<p>微軟18日也加入Linux基金會旗下的「後量子密碼學聯盟」(Post-Quantum Cryptography Alliance)，共同制定相關標準，讓企業無須重新撰寫應用程式，就能替換加密演算法。
-</p>
-<p>微軟表示，將於2027年初推出新的資安工具，協助企業辨識過時的加密技術、評估安全漏洞，並排定升級優先順序。
-</p>
-<p>微軟補充，相關措施包括Microsoft Security Exposure Management與Microsoft Perception旗下的計畫，以及用於辨識原始碼中密碼學風險的自動化工具。
-</p>
-<p>微軟計畫於2027年1月底公布加密技術轉型藍圖的進一步細節。
-</p>
-<p>微軟IIS漏洞遭利用 NASA等近80美國政府機關遭入侵
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
-</p>
-<p align="center"><em>《短波時代》410x260</em>
-</p>
-<p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
-</p>
-<p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
-</p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
-</p>
-<p align="center"><em>金牌神隊友410x260</em>
-</p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058536"/>
-    <summary>[Rti央廣新聞]  美國國家安全局(NSA)警告，人工智慧(AI)技術突破對密碼學構成重大威脅後，微軟(Microsoft)18日表示，將...</summary>
-    <category term="Rti"/>
-    <category term="中央廣播電臺"/>
-    <category term="Radio Taiwan International"/>
-    <category term="央廣"/>
-    <category term="中央電台"/>
-    <published>2026-12-19T18:08:32+08:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1058535]]></id>
-    <title>地方公職人員25日宣誓就職 13議員、3鄉鎮長仍在押</title>
-    <updated>2026-12-19T17:50:14+08:00</updated>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1058542]]></id>
+    <title>中油：21日起汽柴油價格不調整 累計吸收約383億元</title>
+    <updated>2026-12-19T19:24:29+08:00</updated>
     <author>
       <name>陳定杰</name>
     </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 地方公職人員當選人25日宣誓就職，檢方選前到選後持續查賄，目前至少11個縣市的13名縣市議員當選人與...
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 台灣中油公司今天(19日)宣布，自下週一(21日)凌晨零時起至12月27日晚上12時止，汽、柴油價格維持不調整...
 </p>
-<p align="center"><img alt="法務部表示，今年選舉各檢察機關依選舉查察工作綱領，不分政黨、候選人或相關人員身分，依法律要件及證據標準，循正當法律程序，客觀中立執法，兼顧人權保障及選舉公平，維護司法公信。(央廣資料照)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/60c6fdd2-6a63-4dd6-b8a0-e61115a692b4.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="台灣中油公司19日宣布，自21日凌晨零時起至12月27日晚上12時止，汽、柴油價格維持不調整。(圖：台灣中油臉書)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/45942b2c-b4e9-4c68-bcb8-5af44c303d21.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>法務部表示，今年選舉各檢察機關依選舉查察工作綱領，不分政黨、候選人或相關人員身分，依法律要件及證據標準，循正當法律程序，客觀中立執法，兼顧人權保障及選舉公平，維護司法公信。(央廣資料照)</em>
+<p align="center"><em>台灣中油公司19日宣布，自21日凌晨零時起至12月27日晚上12時止，汽、柴油價格維持不調整。(圖：台灣中油臉書)</em>
 </p>
-<p>地方公職人員當選人25日宣誓就職，檢方選前到選後持續查賄，目前至少11個縣市的13名縣市議員當選人與3名鄉鎮長當選人遭羈押；法務部今天(19日)表示，檢察機關不分黨派、客觀中立執法。
+<p>台灣中油公司今天(19日)宣布，自下週一(21日)凌晨零時起至12月27日晚上12時止，汽、柴油價格維持不調整，分別為92無鉛汽油每公升新台幣31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。
 </p>
-<p>法務部告訴中央社記者，今年(2026年)選舉各檢察機關依選舉查察工作綱領，不分政黨、候選人或相關人員身分，依法律要件及證據標準，循正當法律程序客觀中立執法，兼顧人權保障及選舉公平，維護司法公信。
+<p>中油表示，國際能源總署(IEA)12月中旬公布油市分析報告，調降明年全球石油預估過剩量，中東海域油輪遇襲事件增加，市場仍擔憂原油供應中斷，國際油價持續震盪。
 </p>
-<p>新竹市議會人員表示，根據宣誓條例及內政部函釋，議員當選人如果未能如期宣誓就職視同未就職，應由各議會另定日期辦理，最遲須於議會成立大會後第二個定期會結束前完成宣誓，如果仍無法完成，視同缺額。
+<p>中油指出，為照顧國內民生與平穩物價，經整體評估，政府擴大貨物稅減徵，汽、柴油分別吸收3.7元及2.1元，且為維持亞鄰最低價並持續執行美伊戰爭專案平穩機制，12月21日至12月27日中油各再加碼吸收0.8元及2.1元，合計汽、柴油各共吸收4.5元及4.2元，國內汽、柴油價格維持不調整。
 </p>
-<p>新竹縣政府民政處說，鄉鎮市長當選人如果未能如期宣誓就職，應於3個月內另定日期辦理，期間由縣政府派員代理；屆期仍未完成宣誓視同缺額，應依法於出缺後3個月內完成補選。
-</p>
-<p>截至目前，16名當選人由於涉賄選案、詐領助理費案與光電案遭羈押。
-</p>
-<p>成功連任的中國國民黨籍台北市議員汪志冰被控涉詐領助理費犯貪污等罪，台灣士林地方法院16日裁准羈押禁見，而獲國民黨提名的宜蘭縣議員當選人黃士駿涉現金賄選，涉違反公職人員選舉罷免法遭羈押。
-</p>
-<p>無黨籍苗栗縣議員楊恭林選舉期間涉現金賄選案，18日遭台灣苗栗地方法院裁准羈押禁見，而國民黨籍彰化縣議會議長謝典霖涉餐敘賄選案遭羈押，羈押期間雖順利連任彰化縣議員，但能否再任議長充滿懸念。國民黨籍彰化縣議員白玉如也涉詐領助理費，18日遭羈押禁見。
-</p>
-<p>連任的無黨籍南投縣議員石慶龍涉賄選遭羈押禁見，無黨籍雲林縣議員當選人蔡嘉峻(Pisaw Hakaw)也涉賄選案被收押。
-</p>
-<p>國民黨台南市議員當選人翁語含涉違反選罷法及反滲透法等罪嫌遭羈押禁見；屏東縣議員當選人林國順涉賄選，15日被台灣屏東地方法院裁定羈押禁見。
-</p>
-<p>金門縣議員當選人莊勝騏涉賄選遭羈押禁見，國民黨金門縣議員當選人王國代與董家瑋都涉賄選遭羈押禁見，而成功連任的澎湖縣議員陳海山涉賄選等也遭羈押。
-</p>
-<p>鄉鎮長部分，國民黨籍彰化縣線西鄉長當選人黃漢皇與無黨籍屏東縣滿州鄉長當選人古榮福涉賄選遭羈押，而國民黨花蓮縣鳳林鎮長當選人蕭文龍由於光電案遭羈押。
-</p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/46bd3130-f4e6-484d-a455-88837ef710b2.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/20261128000257.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/74f69db6-fdea-411a-8187-2c6241c8437c.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/e7831b7e-39d9-4a1d-af8b-2890ce1bd807.jpg?w=1200&ssl=1&quality=75"/>
+<p>中油2月28日至12月20日執行專案平穩各項措施，汽、柴油合計擴大吸收約383.2億元；至今國內油價已32度凍漲、6度緩漲。後續將持續掌握國際政經情勢及油品市場供需變化，同時配合政府穩定物價政策滾動檢討。
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058535"/>
-    <summary>[Rti央廣新聞]  地方公職人員當選人25日宣誓就職，檢方選前到選後持續查賄，目前至少11個縣市的13名縣市議員當選人與...</summary>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058542"/>
+    <summary>[Rti央廣新聞]  台灣中油公司今天(19日)宣布，自下週一(21日)凌晨零時起至12月27日晚上12時止，汽、柴油價格維持不調整...</summary>
     <category term="Rti"/>
     <category term="中央廣播電臺"/>
     <category term="Radio Taiwan International"/>
     <category term="央廣"/>
     <category term="中央電台"/>
-    <published>2026-12-19T17:50:14+08:00</published>
+    <published>2026-12-19T19:24:29+08:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1058534]]></id>
-    <title>曾與澤倫斯基有分歧 烏軍前總司令辭駐英大使職務</title>
-    <updated>2026-12-19T17:44:16+08:00</updated>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1058540]]></id>
+    <title>首例本土茲卡 查獲4陽性孳生源、10白線斑蚊成蚊待驗</title>
+    <updated>2026-12-19T19:18:17+08:00</updated>
     <author>
-      <name>戎建宇</name>
+      <name>陳定杰</name>
     </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 一名烏克蘭高層官員表示，烏克蘭武裝部隊前總司令扎盧茲尼(Valeriy Zaluzhnyi)已辭去駐英國大使職務。...
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 台灣出現史上首例本土茲卡病毒感染症，疾管署今天(19日)表示於個案居住地及活動地發現4個陽性孳生源，...
 </p>
-<p>曾與澤倫斯基有分歧 烏軍前總司令辭駐英大使職務
+<p align="center"><img alt="台中60多歲男性確診本土茲卡病毒感染症。台中市政府19、20日在咬人狗坑登山步道等處設立3處採檢 站。" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261219000032.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>2026-12-19 17:44(12-19 17:46更新)
+<p align="center"><em>台中60多歲男性確診本土茲卡病毒感染症。台中市政府19、20日在咬人狗坑登山步道等處設立3處採檢 站。</em>
 </p>
-<p align="center"><img alt="烏克蘭武裝部隊前總司令扎盧茲尼(Valeriy Zaluzhnyi)已辭去駐英國大使職務。(圖：維基百科)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e318b4e9-25f1-4a1b-928e-a8edb0f62369.jpg?w=1200&ssl=1&quality=75"/>
+<p>台灣出現史上首例本土茲卡病毒感染症，疾管署今天(19日)表示於個案居住地及活動地發現4個陽性孳生源，幼蟲經鑑定皆為白線斑蚊，另捕獲10隻白線斑蚊成蚊，將檢驗是否感染茲卡病毒。
 </p>
-<p>烏克蘭武裝部隊前總司令扎盧茲尼(Valeriy Zaluzhnyi)已辭去駐英國大使職務。(圖：維基百科)
+<p>衛生福利部疾病管制署自2003年起，例行對有登革熱、屈公病等疑似症狀個案經醫院通報採檢送驗時，同時檢驗茲卡病毒，每年篩檢個案數約6,000例。
 </p>
-<p>一名烏克蘭高層官員表示，烏克蘭武裝部隊前總司令扎盧茲尼(Valeriy Zaluzhnyi)已辭去駐英國大使職務。扎盧茲尼先前因與總統澤倫斯基意見不合，於2024年被解除總司令一職。
+<p>監測23年來，疾管署17日公布史上首例本土茲卡病毒感染症確定病例，台中60多歲男性全身痠痛、發燒、咳嗽等，3度就醫確診、仍住院中；個案潛伏期足跡遍及台中大里區、太平區、東區及咬人狗坑步道。
 </p>
-<p>路透社報導，扎盧茲尼於2021年7月至2024年2月期間擔任烏克蘭武裝部隊總司令。
+<p>疾管署今天以新聞稿說明最新進度，副署長林明誠18、19日前往台中，除率領機動防疫隊出席市府防治會議，了解現況並研商應變策略，後續也前往個案居住地大里區評估當地環境風險，另外到社區擴大篩檢站、太平區咬人狗坑步道及周邊區域實地視察環境整頓與防治作為。
 </p>
-<p>2022年2月俄羅斯全面入侵烏克蘭後，烏軍成功阻止俄軍最初向基輔推進的攻勢。扎盧茲尼因他在這場戰事的領導表現，獲得烏克蘭民眾廣泛支持。
+<p>在專業防治技術支援方面，疾管署表示，蚊媒中心分別於居住地及活動地發現4個陽性孳生源，幼蟲經鑑定皆為白線斑蚊。另捕獲10隻白線斑蚊成蚊，後續將檢驗是否感染茲卡病毒。
 </p>
-<p>然而，扎盧茲尼與澤倫斯基(Volodymyr Zelenskyy)多次發生意見分歧後遭到撤職，由瑟爾斯基(Oleksandr Syrskyi)接任總司令，不過瑟爾斯基後來也遭解職。扎盧茲尼隨後獲任命為駐英國大使。
+<p>疾管署表示，蚊媒中心同時於個案居住地及活動地布設20個誘卵桶，監測病媒蚊密度及評估防治成效，規劃於個案居住地評估採集廢水，檢驗是否含茲卡病毒，以進一步評估環境風險。
 </p>
-<p>烏克蘭2023年備受期待的反攻以失利告終，扎盧茲尼曾歸咎於澤倫斯基，指他未能為這場行動投入足夠資源。
+<p>此外，環境部環境管理署派員至個案活動地附近巡檢，共巡檢260戶，清除積水容器13件，透過跨部會資源整合，徹底強化高風險場域的環境整頓。
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/b037dfe5-ab0f-4253-9f0d-51c88b7dceb8.jpg?w=1200&ssl=1&quality=75"/>
+<p>疾管署呼籲，時序雖已入冬，惟近期氣溫仍適合病媒蚊活動及生長，請民眾落實「巡、倒、清、刷」，主動清除家戶內外孳生源；近期非必要請避免前往咬人狗坑步道(疫情風險區)，進行戶外活動時應穿著淺色長袖衣褲，並使用政府機關核可有效成分，如敵避(DEET)、派卡瑞丁(Picaridin)或伊默克(IR-3535)等之防蚊藥劑。
 </p>
-<p>俄官員稱克里米亞大橋再遭烏克蘭攻擊 交通中斷
+<p>如出現發燒、紅疹、關節炎及關節痛等疑似症狀，疾管署提醒應儘速就醫並告知旅遊活動史；也請醫療院所加強詢問旅遊史、職業別、接觸史及群聚情形(TOCC)及早通報。相關資訊可至疾管署全球資訊網查閱，或撥打免付費防疫專線1922(0800-001922)洽詢。
 </p>
-<p>俄羅斯任命的克里米亞(Crimea)地區首長阿克瑟諾夫(Sergei Aksyonov)今天(18日)表示，連接克里米亞半島與俄國的大橋再度遭到烏克蘭打擊擊中，導致橋上交通中斷。 法新社報導，俄羅斯斥資數十億美元興建的這座大橋，是其將原屬烏克蘭的克里米亞併吞的象徵。自俄烏戰爭爆發以來，克里米亞大橋一直是烏克蘭攻擊目標。 ...
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/20261219000032.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/333012e7-5131-4f3a-a93e-428c19320594.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F32c1b376-4123-4ad8-bc06-b80966114ce9.jpg&q=75"/>
 </p>
-<p>今年第2次 印度總理莫迪布魯塞爾會澤倫斯基
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F20261217000142.jpg&q=75"/>
 </p>
-<p>印度總理莫迪(Narendra Modi)今天(17日)在布魯塞爾會晤了烏克蘭總統澤倫斯基(Volodymyr Zelenskiy)，這是這兩位領導人今年第二次會晤。 澤倫斯基在Telegram上發佈的一份聲明中表示，莫迪向他說明了最近在美國佛羅里達州舉行的20國集團(G20)峰會上，與烏克蘭相關的討論內容。基輔方面並未受邀參加這場峰會。 印度...
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F20261217000104.jpg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/40e3b4f3-ebba-4f85-b630-f7fb0f0d2a8d.jpg?w=1200&ssl=1&quality=75"/>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p>克里姆林宮指控歐洲 長期對俄發動「混合戰」
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p>俄羅斯今天（17日）指控歐洲國家長期以來對俄發動「混合戰」（hybrid war）。此前，有媒體報導，北歐情報機構據稱針對俄羅斯基礎設施展開了網路破壞行動。 英國「每日電訊報」（The Telegraph）16日報導，「一群北歐國家已組成網路戰部隊，對俄羅斯發動攻擊」，並指出，這個祕密聯盟的成立是為了擾亂莫斯科的作戰體系...
+<p align="center"><em>《短波時代》410x260</em>
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/5e5feaa4-71b9-4a9b-9b8d-c92b8d8de1d2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
-<p>澤倫斯基指川普「站在俄羅斯一邊」 會晤歐盟高層盼2027迎和平
+<p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p>烏克蘭總統澤倫斯基(Volodymyr Zelensky)指控美國總統川普(Donald Trump)「站在俄羅斯那一邊」，並駁斥他不願結束俄烏戰爭的說法純屬「無稽之談」；他在與川普就俄烏戰爭爆發最新的隔空交鋒後，17日於布魯塞爾會晤歐盟高層時表示，期盼2027年迎來和平。 這場始於2022年俄羅斯全面入侵的戰爭如今已拖入第五年，重創烏...
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p>明晚變天 入冬首波冷氣團南下 最低溫下探10度
+<p align="center"><em>金牌神隊友410x260</em>
+</p>]]></content>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058540"/>
+    <summary>[Rti央廣新聞]  台灣出現史上首例本土茲卡病毒感染症，疾管署今天(19日)表示於個案居住地及活動地發現4個陽性孳生源，...</summary>
+    <category term="Rti"/>
+    <category term="中央廣播電臺"/>
+    <category term="Radio Taiwan International"/>
+    <category term="央廣"/>
+    <category term="中央電台"/>
+    <published>2026-12-19T19:18:17+08:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1058539]]></id>
+    <title>法國總統馬克宏第二任期 收入總額逾100萬美元</title>
+    <updated>2026-12-19T19:18:08+08:00</updated>
+    <author>
+      <name>余思瑩</name>
+    </author>
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 法國政府今天(19日)宣布總統馬克宏(Emmanuel Macron)自2022年5月開始他第二個、同時也是最後一個總統任...
 </p>
-<p>吳德榮：20日冷空氣南下 台北低溫探14度以下
+<p align="center"><img alt="法國總統馬克宏自2022年5月開始他第二個總統任期以來，已申報了超過100萬美元的收入。" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/69ce472b-3903-4a5b-8415-853f36f31801.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>企業導入AI不能直接裁員 國內已有2起官司勞工勝訴
+<p align="center"><em>法國總統馬克宏自2022年5月開始他第二個總統任期以來，已申報了超過100萬美元的收入。</em>
 </p>
-<p>天氣預報／鋒面通過各地有雨 晚起溫度明顯下降
+<p>法國政府今天(19日)宣布總統馬克宏(Emmanuel Macron)自2022年5月開始他第二個、同時也是最後一個總統任期以來，已申報了超過100萬美元的收入。
 </p>
-<p>灰色戰場／境外帳號持續炒作移工議題 煽動台灣社會對立
+<p>根據官方公報(Official Journal)公布的細節，這位將於明年5月卸任的48歲領導人，還斥資超過100萬歐元(105.6萬美元)裝修一間他以230萬歐元購入的房產。
 </p>
-<p>為提供您更好的網站服務，本網站使用cookies。 若您繼續瀏覽網頁即表示您同意我們的cookies政策，進一步了解隱私權政策。
+<p>在他申報的96萬8,202歐元的收入中，絕大部分來自於其總統薪資及開支費用。這些費用的標準，是依據針對高階政府官員所制定的特殊級距來核定。
+</p>
+<p>馬克宏2022年申報他擔任總統8個月期間薪水為13萬3,129歐元，2023年的薪水為20萬7,166歐元，2024年則為21萬325歐元，2025年為21萬807歐元。今年前11個月，他申報獲得薪水19萬3,448歐元。
+</p>
+<p>公報顯示，馬克宏另有1萬3,317歐元的收入來自資本利得及資產出售，但並未提供具體細節。
+</p>
+<p>不過，該公報列出了兩份馬克宏在「互助信貸銀行」(Crédit Mutuel)的共同基金合約(mutual fund contract)，其中一份價值15萬3,119歐元，另一份始於2023年，價值31萬9,259歐元。
+</p>
+<p>該公報還表示，馬克宏名下擁有多個銀行帳戶及儲蓄帳戶，儲蓄帳戶使他符合申請優惠房貸及享有稅務減免的資格。
+</p>
+<p>這位法國總統出售了部分房產，以便於在2025年5月償還一筆「互助信貸銀行」的貸款，這使其債務總額減少了3萬2,877歐元。
+</p>
+<p>官方公報記載，馬克宏擁有一棟面積420平方公尺(4,500平方英尺)的房產，即前述他以230萬歐元購入，並進行大規模翻修工作的房產。公報沒有說明該房產的具體地點。
+</p>
+<p>負責監督公共生活透明度的官方機構「公共生活透明度高級管理局」(HATVP)將於明年1月底針對馬克宏申報的收入估值做出裁定。
+</p>
+<p>馬克宏在第一個任期內申報了107萬歐元的收入，該筆申報受到了「公共生活透明度高級管理局」的核可。
+</p>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/e4cc783c-196e-44f8-b1fe-faba072fc126.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/1b57a8c7-10eb-441e-82d5-91ac0738706b.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/094e64f3-417d-4883-8768-afee4f184af1.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/e3e46f0c-1be5-4d97-9b97-0023e9bddb90.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
@@ -212,14 +176,73 @@
 </p>
 <p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058534"/>
-    <summary>[Rti央廣新聞]  一名烏克蘭高層官員表示，烏克蘭武裝部隊前總司令扎盧茲尼(Valeriy Zaluzhnyi)已辭去駐英國大使職務。...</summary>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058539"/>
+    <summary>[Rti央廣新聞]  法國政府今天(19日)宣布總統馬克宏(Emmanuel Macron)自2022年5月開始他第二個、同時也是最後一個總統任...</summary>
     <category term="Rti"/>
     <category term="中央廣播電臺"/>
     <category term="Radio Taiwan International"/>
     <category term="央廣"/>
     <category term="中央電台"/>
-    <published>2026-12-19T17:44:16+08:00</published>
+    <published>2026-12-19T19:18:08+08:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1058538]]></id>
+    <title>菲律賓中部海龜大量死亡 政府暫停流刺網作業</title>
+    <updated>2026-12-19T19:07:38+08:00</updated>
+    <author>
+      <name>沈鎮江</name>
+    </author>
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 菲律賓中部羅布倫省海域近來通報大量海龜死亡，截至今天(19日)中午已達226隻。在海龜死因調查尚未完成...
+</p>
+<p align="center"><img alt="菲律賓中部羅布倫省海域近來通報大量海龜死亡，截至19日中午已達226隻。(FB@DENR Mimaropa)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c95112c1-3829-4670-87a3-d5f415c26494.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>菲律賓中部羅布倫省海域近來通報大量海龜死亡，截至19日中午已達226隻。(FB@DENR Mimaropa)</em>
+</p>
+<p>菲律賓中部羅布倫省海域近來通報大量海龜死亡，截至今天(19日)中午已達226隻。在海龜死因調查尚未完成之前，農業部下令暫時禁止在特定海域進行流刺網作業，作為預防更多海龜死亡的措施。
+</p>
+<p>根據羅布倫省(Romblon)省政府新聞處今天中午公布的統計數字，這226隻海龜的死亡地點分布在10座城鎮的轄區，其中以馬格迪旺鎮(Magdiwang)最多，達92隻，其次為省會羅布倫鎮的82隻。
+</p>
+<p>從物種分類來看，已辨識的死亡海龜以綠蠵龜(Green turtle)最多，另有玳瑁(Hawksbill)及欖蠵龜(Olive ridley)，少數海龜尚無法辨識種類。
+</p>
+<p>這波海龜大量死亡事件是於11月下旬開始被關注，當時馬格迪旺鎮公所接獲漁民通報，發現有25隻海龜死在海灘上。
+</p>
+<p>羅布倫省長法比克(Trina Firmalo-Fabic)初步研判，當地漁民使用長度超過1公里進行流刺網作業，是造成海龜大量死亡的可能原因之一，但仍須等待相關證據、解剖報告及檢驗結果出爐。
+</p>
+<p>菲律賓環境部則表示，除了流刺網作業之外，聖嬰現象(El Niño)造成的海流轉向、傳染病或海洋毒素也都是可能原因。
+</p>
+<p>另一方面，菲律賓農業部長勞瑞爾(Francisco Tiu Laurel Jr.)昨天下令暫時禁止在羅布倫省及鄰近瑪斯貝特省(Masbate)的特定海域使用流刺網(drift gill nets)，初步實施30天。
+</p>
+<p>當局將視調查結果決定是否延長、修改或提前解除這項禁令。
+</p>
+<p>農業部通告同時指示漁業暨水產資源局(BFAR)與地方政府評估受影響漁民的生計，並在符合相關規定及經費許可的情況下，提供替代漁具及技術支援。
+</p>
+<p>負責調查事件的跨部會「海龜專案小組」強調，農業部的暫時禁令並非全面禁漁，漁民仍可使用其他合法漁具及方式作業，炸藥、毒物及電擊等非法捕魚方式仍全面禁止。
+</p>
+<p>漁業局與菲律賓海岸防衛隊(PCG)已加強在相關海域巡邏，監控是否存在非法漁業活動。
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+</p>
+<p align="center"><em>《短波時代》410x260</em>
+</p>
+<p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
+</p>
+<p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
+</p>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+</p>
+<p align="center"><em>金牌神隊友410x260</em>
+</p>]]></content>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058538"/>
+    <summary>[Rti央廣新聞]  菲律賓中部羅布倫省海域近來通報大量海龜死亡，截至今天(19日)中午已達226隻。在海龜死因調查尚未完成...</summary>
+    <category term="Rti"/>
+    <category term="中央廣播電臺"/>
+    <category term="Radio Taiwan International"/>
+    <category term="央廣"/>
+    <category term="中央電台"/>
+    <published>2026-12-19T19:07:38+08:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1058533]]></id>
@@ -230,7 +253,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 科幻史詩電影「沙丘：第三部」因服裝參考達賴喇嘛，在中國引發的爭議持續延燒，今天(19日)官方微博宣布...
 </p>
-<p align="center"><img alt="科幻史詩電影「沙丘：第三部」因服裝參考達賴喇嘛在中國引發爭議持續延燒，19日官方微博宣布取消下週的首映禮及相關觀影活動。 (圖：華納兄弟提供)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/291962e3-1904-4f12-9a38-74adf11fff90.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="科幻史詩電影「沙丘：第三部」因服裝參考達賴喇嘛在中國引發爭議持續延燒，19日官方微博宣布取消下週的首映禮及相關觀影活動。 (圖：華納兄弟提供)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F291962e3-1904-4f12-9a38-74adf11fff90.jpg&q=75"/>
 </p>
 <p align="center"><em>科幻史詩電影「沙丘：第三部」因服裝參考達賴喇嘛在中國引發爭議持續延燒，19日官方微博宣布取消下週的首映禮及相關觀影活動。 (圖：華納兄弟提供)</em>
 </p>
@@ -368,7 +391,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 中國甘肅會寧今天(14日)清晨發生規模5.8地震，已造成甘肅60人、寧夏2人罹難。為何這起中強地震的破壞力...
 </p>
-<p align="center"><img alt="中國甘肅會寧今天(14日)清晨發生規模5.8地震，救援人員正在疏散一名受困者。(AFP)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/1d81ee9c-7f50-4fa3-86fa-b423c33be5b8.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="中國甘肅會寧今天(14日)清晨發生規模5.8地震，救援人員正在疏散一名受困者。(AFP)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1d81ee9c-7f50-4fa3-86fa-b423c33be5b8.jpg&q=75"/>
 </p>
 <p align="center"><em>中國甘肅會寧今天(14日)清晨發生規模5.8地震，救援人員正在疏散一名受困者。(AFP)</em>
 </p>
@@ -376,28 +399,28 @@
 </p>
 <p>甘肅省新聞發布會上表示，經甘肅省地震局初步分析認為，會寧地震有3個特點： 一是屬淺層地震，同等地震規模(Magnitude，中國稱震級)下，破壞更明顯。二是震源機制(Focal Mechanism)為逆衝型，地殼縮短釋放能量，破壞力更大。三是地震發生時間在清晨5時餘，多數居民處熟睡中，難以及時避險，加重人員傷亡。 中國地震台網中心召集專家分析，此次地震位於青藏高原東北緣，距離最近的斷層是「會寧－義崗斷裂」，距離約28公里。震源機制解結果顯示，此次地震為一次逆衝型破裂，與區域構造特徵基本一致。 中國地震台網中心表示，會寧地震震央附近100公里內，1900年以來共發生規模5以上地震11次，多為孤立型或主震－餘震型地震。
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/f64595ca-66c3-40f3-bd9e-3cd6b540f81a.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Ff64595ca-66c3-40f3-bd9e-3cd6b540f81a.jpg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/1d81ee9c-7f50-4fa3-86fa-b423c33be5b8.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F1d81ee9c-7f50-4fa3-86fa-b423c33be5b8.jpg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/e285e68b-e12c-4caa-958f-3d01c7d8dd88.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fe285e68b-e12c-4caa-958f-3d01c7d8dd88.jpg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/a899d8a5-59cb-4272-822c-9176b5c3ab2b.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fa899d8a5-59cb-4272-822c-9176b5c3ab2b.jpg&q=75"/>
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1057476"/>
     <summary>[Rti央廣新聞]  中國甘肅會寧今天(14日)清晨發生規模5.8地震，已造成甘肅60人、寧夏2人罹難。為何這起中強地震的破壞力...</summary>
@@ -443,7 +466,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F34e6b8c9-b2c0-44b1-b346-b261728576eb.jpg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/66bd090a-d321-4127-bbb3-5d79e4653aaa.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F66bd090a-d321-4127-bbb3-5d79e4653aaa.jpg&q=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F20261217000153.jpg&q=75"/>
 </p>
@@ -480,7 +503,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 部署明年經濟工作的中共中央經濟工作會議昨天（10日）閉幕，中國學者指出，從通報來看，中國經濟穩健成...
 </p>
-<p align="center"><img alt="中國學者分析指出，中國經濟穩健成長，同時面臨多方面困難。示意圖。(Pixabay圖庫)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f2bb6aae-c2ce-459d-a209-5537901b1555.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="中國學者分析指出，中國經濟穩健成長，同時面臨多方面困難。示意圖。(Pixabay圖庫)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff2bb6aae-c2ce-459d-a209-5537901b1555.jpg&q=75"/>
 </p>
 <p align="center"><em>中國學者分析指出，中國經濟穩健成長，同時面臨多方面困難。示意圖。(Pixabay圖庫)</em>
 </p>
@@ -521,17 +544,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1057025"/>
     <summary>[Rti央廣新聞]  部署明年經濟工作的中共中央經濟工作會議昨天（10日）閉幕，中國學者指出，從通報來看，中國經濟穩健成...</summary>
@@ -606,7 +629,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 第一財經發自上海報導，新一輪雨雪冰凍天氣持續影響中國中、東部地區，長三角及華中地區多地交通受影響...
 </p>
-<p align="center"><img alt="中國中、東部地區，長三角及華中地區多地交通受暴雪影響，飛機航班及鐵路列車多取消或停運。(示意圖/unsplash)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d571e360-d1c3-452b-bf68-244a229ca379.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="中國中、東部地區，長三角及華中地區多地交通受暴雪影響，飛機航班及鐵路列車多取消或停運。(示意圖/unsplash)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd571e360-d1c3-452b-bf68-244a229ca379.jpg&q=75"/>
 </p>
 <p align="center"><em>中國中、東部地區，長三角及華中地區多地交通受暴雪影響，飛機航班及鐵路列車多取消或停運。(示意圖/unsplash)</em>
 </p>
@@ -625,17 +648,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058515"/>
     <summary>[Rti央廣新聞]  第一財經發自上海報導，新一輪雨雪冰凍天氣持續影響中國中、東部地區，長三角及華中地區多地交通受影響...</summary>
@@ -655,7 +678,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 香港明報引述天主教傳媒報導，溫州3名天主教神職等人員2024年因組織信徒赴歐洲朝聖而被起訴，罪名涉及...
 </p>
-<p align="center"><img alt="港媒報導指出，溫州3名天主教神職等人員2024年因組織信徒，赴歐洲朝聖而被起訴，罪名涉及「組織偷越國境」，本月被中國法院判刑2年到3年半不等刑期。(示意圖/Pexels)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fac1c244a-8c2f-4083-96c4-fb7a6e8ea635.jpg&q=75"/>
+<p align="center"><img alt="港媒報導指出，溫州3名天主教神職等人員2024年因組織信徒，赴歐洲朝聖而被起訴，罪名涉及「組織偷越國境」，本月被中國法院判刑2年到3年半不等刑期。(示意圖/Pexels)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ac1c244a-8c2f-4083-96c4-fb7a6e8ea635.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>港媒報導指出，溫州3名天主教神職等人員2024年因組織信徒，赴歐洲朝聖而被起訴，罪名涉及「組織偷越國境」，本月被中國法院判刑2年到3年半不等刑期。(示意圖/Pexels)</em>
 </p>
@@ -716,7 +739,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 中國黑龍江省哈爾濱市發生瀕死病豬遭非法屠宰、銷售流入市場事件，中國國務院食安辦、公安部、農業農村...
 </p>
-<p align="center"><img alt="中國黑龍江省哈爾濱市日前發生瀕死病豬遭非法屠宰、銷售流入市場事件。(示意圖/Pexels)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F626ec6d1-fa3c-4641-9f0a-d39e33c5f415.jpg&q=75"/>
+<p align="center"><img alt="中國黑龍江省哈爾濱市日前發生瀕死病豬遭非法屠宰、銷售流入市場事件。(示意圖/Pexels)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/626ec6d1-fa3c-4641-9f0a-d39e33c5f415.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>中國黑龍江省哈爾濱市日前發生瀕死病豬遭非法屠宰、銷售流入市場事件。(示意圖/Pexels)</em>
 </p>
@@ -741,17 +764,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058506"/>
     <summary>[Rti央廣新聞]  中國黑龍江省哈爾濱市發生瀕死病豬遭非法屠宰、銷售流入市場事件，中國國務院食安辦、公安部、農業農村...</summary>
@@ -771,7 +794,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美商高通(Qualcomm)正在縮減全球員工規模，集團未對外說明有多少職位會受到影響。根據消息人士透露，中...
 </p>
-<p align="center"><img alt="美商高通（Qualcomm）正在縮減全球員工規模。圖為高通在中國上海進博會的展位。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261219000043.jpg&q=75"/>
+<p align="center"><img alt="美商高通（Qualcomm）正在縮減全球員工規模。圖為高通在中國上海進博會的展位。" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261219000043.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>美商高通（Qualcomm）正在縮減全球員工規模。圖為高通在中國上海進博會的展位。</em>
 </p>
@@ -822,7 +845,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 科幻史詩電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消...
 </p>
-<p align="center"><img alt="科幻史詩電影「沙丘：第三部」劇組日前在海外採訪中透露，男主角「甜茶」片中服裝造型靈感來自達賴喇嘛。 (圖:華納兄弟提供)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/291962e3-1904-4f12-9a38-74adf11fff90.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="科幻史詩電影「沙丘：第三部」劇組日前在海外採訪中透露，男主角「甜茶」片中服裝造型靈感來自達賴喇嘛。 (圖:華納兄弟提供)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F291962e3-1904-4f12-9a38-74adf11fff90.jpg&q=75"/>
 </p>
 <p align="center"><em>科幻史詩電影「沙丘：第三部」劇組日前在海外採訪中透露，男主角「甜茶」片中服裝造型靈感來自達賴喇嘛。 (圖:華納兄弟提供)</em>
 </p>
@@ -833,17 +856,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058461"/>
     <summary>[Rti央廣新聞]  科幻史詩電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消...</summary>
@@ -863,7 +886,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 港媒揭露，11月在深圳舉行的美中俄三方會談，對二戰歷史表述出現爭論，美國建議使用各國當時的國名，即...
 </p>
-<p align="center"><img alt="美俄中元首11月在深圳舉行歷史性三方會談。美俄中示意圖。(AI生成)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9cd049a7-a400-4b7c-9a17-af354bfabec0.jpg&q=75"/>
+<p align="center"><img alt="美俄中元首11月在深圳舉行歷史性三方會談。美俄中示意圖。(AI生成)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9cd049a7-a400-4b7c-9a17-af354bfabec0.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>美俄中元首11月在深圳舉行歷史性三方會談。美俄中示意圖。(AI生成)</em>
 </p>
@@ -891,22 +914,22 @@
 </p>
 <p>知情人士說：「(美國國務院)了解北京試圖在東京方面採取的伎倆，以及北京與(日本首相)高市之間的爭端」。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fac4c22f6-2cfd-42db-8e5b-146b5c73c02d.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/ac4c22f6-2cfd-42db-8e5b-146b5c73c02d.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058447"/>
     <summary>[Rti央廣新聞]  港媒揭露，11月在深圳舉行的美中俄三方會談，對二戰歷史表述出現爭論，美國建議使用各國當時的國名，即...</summary>
@@ -926,7 +949,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 路透社報導，中國今天證實西北部新疆地區出現3例「中東呼吸症候群」(Middle East respiratory syndrom...
 </p>
-<p align="center"><img alt="中國證實西北部新疆地區出現3例「中東呼吸症候群」(MERS)病例。圖為疫苗注射示意圖。(Pexels)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3f18ad1e-07ff-45a4-85ee-514db7b8a64f.jpg&q=75"/>
+<p align="center"><img alt="中國證實西北部新疆地區出現3例「中東呼吸症候群」(MERS)病例。圖為疫苗注射示意圖。(Pexels)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3f18ad1e-07ff-45a4-85ee-514db7b8a64f.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>中國證實西北部新疆地區出現3例「中東呼吸症候群」(MERS)病例。圖為疫苗注射示意圖。(Pexels)</em>
 </p>
@@ -950,7 +973,7 @@
 </p>
 <p>世衛組織表示，在通報的病例中，約有37%死亡，但提醒稱此一數據可能遭到高估，因為部分症狀輕微或無症狀的MERS病例可能未被發現。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F471256db-a5fc-4d3f-850b-bfbe4dfc094d.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/471256db-a5fc-4d3f-850b-bfbe4dfc094d.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
@@ -1147,7 +1170,7 @@
 </p>
 <p>面對外界關注翔安機場簽署協議，是否代表沒有「九二共識」與「一中原則」雙方仍可坐下來談？沈有忠表示， 這次協議是既有基礎上，落實第12項後續協議的安排， 不需要特別上綱到九二共識。他強調，兩岸不可能完全沒有往來，也不可能所有的民生或細節事務，都要無限上綱到一定要有九二共識才能談，像飛航安全這類重要、且雙方都必須面對的議題，基本上都不應該受到所謂政治前提的干擾。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F384d6c67-7482-4a6e-835f-ddfc85457349.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/384d6c67-7482-4a6e-835f-ddfc85457349.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fbfe8f1ed-dc78-44cb-9fa2-47ab912b0eb4.jpg&q=75"/>
 </p>
@@ -1261,22 +1284,22 @@
 </p>
 <p>新華社報導，中國國家市場監督管理總局17日晚間通報，針對近日媒體反映的黑龍江省哈爾濱市屠宰銷售瀕死豬肉問題，國務院食安辦高度重視，已對該起事件查處掛牌督辦，責成黑龍江省徹查屠宰銷售瀕死豬肉違法違規行為，依法嚴懲重處，嚴肅追責問責。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F626ec6d1-fa3c-4641-9f0a-d39e33c5f415.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/626ec6d1-fa3c-4641-9f0a-d39e33c5f415.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058259"/>
     <summary>[Rti央廣新聞]  陸媒日前揭露黑龍江省哈爾濱市屠宰銷售瀕死豬肉，而且這些豬肉流入多省市，隨後這篇報導被撤。官方17日...</summary>
@@ -1443,17 +1466,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058174"/>
     <summary>[Rti央廣新聞]  中國與歐盟近期再因產業補貼問題出現經貿摩擦。中國商務部17日表示，近期已對3家歐盟企業在中國的實...</summary>
@@ -1549,17 +1572,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058148"/>
     <summary>[Rti央廣新聞]  中國廈門翔安機場即將於明年1月啟用，中國國台辦16日表示，已預留金門專用航廈的用地，金廈大橋也會...</summary>
@@ -1620,17 +1643,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058142"/>
     <summary>[Rti央廣新聞]  今年度中美元首4次會晤，明年度兩人也還有幾次見面機會。中國學者分析，川習會的邊際效用遞減，次數...</summary>
@@ -1732,17 +1755,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058124"/>
     <summary>[Rti央廣新聞]  近年港澳國安重案接連宣判、社會管控持續升級，學者指出，儘管港澳寒蟬效應日益嚴峻、司法獨立嚴重受損...</summary>
@@ -1905,17 +1928,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058063"/>
     <summary>[Rti央廣新聞]  2015年，香港獨立樂隊 my little airport（MLA）曾經站在香港電影金像獎的舞台上，演唱《金雞SSS》的主...</summary>
@@ -1959,7 +1982,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fcfc9ba8e-1523-4c67-806d-76442ea947bd.jpg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F03761d3c-b3cf-49ba-aff8-b04e9029a08a.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/03761d3c-b3cf-49ba-aff8-b04e9029a08a.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
@@ -2019,17 +2042,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058057"/>
     <summary>[Rti央廣新聞]  毛澤東時代與鄧小平時代之間的制度斷裂和連續，是研究1949年後中國政治經濟制度演變的重要問題。傅高義...</summary>
@@ -2141,17 +2164,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058034"/>
     <summary>[Rti央廣新聞]  政府近期釐清國人前往中國大陸團體旅遊規範，讓旅行社可在民眾自主組團的情況下提供協助。學者表示，雖...</summary>
@@ -2264,11 +2287,11 @@
 </p>
 <p>與大多數其他創始人一樣，這名創業者認為，美國的限制將推動中國更快、更大程度地實現晶片自主，但他不希望自己的公司在此之前不得不依賴性能較差的晶片。他表示，如果沒有政府補貼，他的公司不會碰國產晶片，「我們沒必要為了國產晶片的進步去當炮灰或墊腳石」。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F4978156e-0b12-4c62-ab2d-489c9c5449f3.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/4978156e-0b12-4c62-ab2d-489c9c5449f3.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fae756f60-810e-4358-ba4d-79c9e7ba49c8.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/ae756f60-810e-4358-ba4d-79c9e7ba49c8.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F384d6c67-7482-4a6e-835f-ddfc85457349.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/384d6c67-7482-4a6e-835f-ddfc85457349.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fdee6b863-3e2c-49b7-88bb-ea5443f63bce.jpg&q=75"/>
 </p>
@@ -2374,17 +2397,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058003"/>
     <summary>[Rti央廣新聞]  在納粹反猶與史達林鐵幕中誕生的東歐哲學家   在世人眼中，喬治·索羅斯（George Soros）是冷酷無情的金...</summary>
@@ -2426,7 +2449,7 @@
 </p>
 <p>最後，維護居住正義不是央行的法定責任，但是，央行也沒有義務繼續傷害居住正義。央行與金管會銀行局應該檢討的是，為何一直放任銀行未做好土建融授信管控，製造餘屋貸款的商機。行政院部會持續捍衛「餘屋貸款」的作法，只會傷害賴清德總統對居住正義的承諾，製造更多的「亂源」。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F788cbc72-d20a-4c4c-b8ac-c7ad2082d9dd.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/788cbc72-d20a-4c4c-b8ac-c7ad2082d9dd.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F20261217000142.jpg&q=75"/>
 </p>
@@ -2492,17 +2515,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1057654"/>
     <summary>[Rti央廣新聞]  人工智慧(AI)逐漸取代部分人力，企業能否因此解僱員工？勞動部今天(15日)發布職場AI指引，強調雇主不能...</summary>
@@ -2528,9 +2551,9 @@
 </p>
 <p>中央銀行今天(17日)決議升息半碼(0.125個百分點)，重貼現率升至2.125%；房市管制則有4大鬆綁，包含刪除自然人第2戶購屋貸款的貸款成數上限規定，調整高價住宅認定標準等。 房仲認為，這次放寬措施對市場的正面助益，預期將大於升息半碼所帶來的短期成本，房市交易有望逐步回溫。 央行今天舉行第4季理監事會議，決議升息半碼(0.125個百分點)，終止利率連10凍，重貼現率升至2.125%，為金融海嘯以來最高水準。同時，房市管制有4大鬆綁，自18日起實施。其中，刪除自然人第2戶購屋貸款的貸款成數上限規定；調整公司法人購置住宅貸款、自然人購置高價住宅貸款及第3戶以上購屋貸款、餘屋貸款的貸款成數上限，均由3成調升為4成。 此外，調整高價住宅認定標準，台北市由新台幣7千萬元以上調整為8千萬元以上，新北市由6千萬元以上調整為7千萬元以上，其他地區由4千萬元以上調整為5千萬元以上。另刪除工業區閒置土地抵押貸款規定。 台北市不動產仲介公會理事長蘇金城表示，升息半碼，調升幅度不算大，但仍會增加購屋者的利息負擔，尤其目前房價基期仍高，民眾購屋負擔沉重，銀行未來是否進一步調整房貸利率，值得持續觀察。不過，相較於過去信用管制造成部分購屋族貸款成數不足、資金調度困難，這次放寬措施對市場的正面助益，預期將大於半碼升息所帶來的短期成本。 台灣房屋集團趨勢中心執行長張旭嵐表示，升息半碼後，千萬房貸族每月還款負擔約增加600至700元，壓力略升，但對民眾購屋決策干擾不至於太大，搭配信用管制1年內第3度鬆綁的緩衝，房地產可望維持溫和回穩的步調，後續房市發展仍趨向審慎樂觀。 張旭嵐指出，豪宅限貸的總價帶上修，可讓青睞中坪數的換屋買家，不必擔心觸及限貸門檻導致成數大降，對換屋族是一大利多。 永慶房屋研展中心副理陳金萍表示，這次央行政策呈現「利率緊、信用鬆」，儘管升息將增加購屋及持有成本，但信用管制進一步鬆綁，有助降低購屋族自備款壓力。尤其過去兩年受限於貸款成數、延後購屋計畫的換屋族及中高總價住宅買方，可望獲得較明顯的正面助益。 信義房屋不動產企研室專案經理曾敬德表示，今年算是管制大幅放寬的一年，觀察對於換屋族最為有利，包括第2套房貸從5成慢慢放寬，到這季已經取消管制，有助於換屋族資金籌措，而高價住宅認定也拉高千萬元，可幫助換屋族群購置條件好一些的住宅。 展望後市，中信房屋研展室副理莊思敏認為，這次信用管制鬆綁有望逐步釋放過去受到抑制的購買需求，帶動市場買氣回流，房市交易也有機會逐步回溫。
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/0c8c5406-6963-4210-8d7b-2c95075a8c97.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F0c8c5406-6963-4210-8d7b-2c95075a8c97.jpg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F788cbc72-d20a-4c4c-b8ac-c7ad2082d9dd.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/788cbc72-d20a-4c4c-b8ac-c7ad2082d9dd.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F20261217000142.jpg&q=75"/>
 </p>
@@ -2539,17 +2562,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058180"/>
     <summary>[Rti央廣新聞]  中央銀行今天(17日)決議升息半碼(0.125個百分點)，重貼現率升至2.125%；房市管制則有4大鬆綁，包含刪除...</summary>
@@ -2590,17 +2613,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058123"/>
     <summary>[Rti央廣新聞]  中央銀行今天(17日)舉行今年最後一次理監事會議。央行表示，為防範成本上漲壓力擴散及通膨預期攀升，可...</summary>
@@ -2681,7 +2704,7 @@
 </p>
 <p>2026-12-15 09:38(12-15 09:39更新)
 </p>
-<p align="center"><img alt="費城半導體指數跌逾3%，台積電ADR跌逾2%，台股15日同步開低，早盤低點36256.66點，跌771.51點。(中央社)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261125000104.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="費城半導體指數跌逾3%，台積電ADR跌逾2%，台股15日同步開低，早盤低點36256.66點，跌771.51點。(中央社)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261125000104.jpg&q=75"/>
 </p>
 <p>費城半導體指數跌逾3%，台積電ADR跌逾2%，台股15日同步開低，早盤低點36256.66點，跌771.51點。(中央社)
 </p>
@@ -2697,7 +2720,7 @@
 </p>
 <p>受美股四大指數收紅激勵，台股加權指數今天(18日)開盤大漲逾千點，盤中最高曾站上39409點，無奈賣壓隨後湧現，指數一路震盪下探，甚至一度翻黑，終場以38437點作收，上漲170點，漲幅0.44%，週線收紅，本週反彈1622點。分析師認為，美光最新財報揭露消費性電子記憶體需求前景不佳，盤後股價下挫，影響台股後繼無力，後續...
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F788cbc72-d20a-4c4c-b8ac-c7ad2082d9dd.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/788cbc72-d20a-4c4c-b8ac-c7ad2082d9dd.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>美股大漲激勵，台股今天(18日)開高，早盤一度大漲1141點，來到39409點附近，隨後漲勢收斂；權值股方面，台積電上漲新台幣40元至2130元，台達電漲逾4%，聯發科漲逾2%，鴻海小漲。 央行鬆綁房市信用管制，包含刪除自然人第2戶購屋貸款的貸款成數上限規定，調整高價住宅認定標準等，營建股今天上演慶祝行情，興富發、華固...
 </p>
@@ -2825,7 +2848,7 @@
 </p>
 <p>楊宗斌指出，科技業無論是研發或產線工程師，都需具備理工相關背景，也要求碩士以上學歷，相較之下，作業員職缺對科系及學歷限制較少。至於文組人才，則較有機會進入從事產品經理(PM)、行銷、人資及財務等非技術職務。
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/08cd18ff-6dc8-4632-bc0a-4d24772c1e83.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F08cd18ff-6dc8-4632-bc0a-4d24772c1e83.jpg&q=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F20261218000002.jpg&q=75"/>
 </p>
@@ -2877,17 +2900,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058436"/>
     <summary>[Rti央廣新聞]  熱門市值型ETF富邦台50(006208)今天(18日)召開受益人會議，正式通過分割案，預計採取「1拆6」分割，...</summary>
@@ -2922,17 +2945,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058428"/>
     <summary>[Rti央廣新聞]  台灣智慧機器人應用聯盟(TIRAA)今天(18日)宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，...</summary>
@@ -2968,7 +2991,7 @@
 </p>
 <p>匯市部分，央行17日宣布升息半碼後，新台幣兌美元匯價18日以33.08元、升值4分開出，盤中維持區間整理格局，未有大幅震盪，終場收在33.105元，升值1.5分，本週貶值0.9分。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F788cbc72-d20a-4c4c-b8ac-c7ad2082d9dd.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/788cbc72-d20a-4c4c-b8ac-c7ad2082d9dd.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F20261217000013.jpg&q=75"/>
 </p>
@@ -3046,17 +3069,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058366"/>
     <summary>[Rti央廣新聞]  台電今天(18日)宣布已將核二廠再運轉計畫正式提送至核安全會審查，並強調會依法辦理送審程序，且提送計...</summary>
@@ -3107,17 +3130,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058362"/>
     <summary>[Rti央廣新聞]  為讓民眾在農曆春節前領到普發現金新台幣1萬元，立法院朝野黨團今天(18日)協商達成共識，將普發現金...</summary>
@@ -3156,17 +3179,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058323"/>
     <summary>[Rti央廣新聞]  台灣美國商會今天(18日)宣布，現任SEMI國際半導體產業協會全球行銷長暨台灣區總裁曹世綸當選商會2027年...</summary>
@@ -3225,17 +3248,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058322"/>
     <summary>[Rti央廣新聞]  美股大漲激勵，台股今天(18日)早盤漲逾千點，而後拉回一度翻黑，終場漲170點，收在38437點，39000點...</summary>
@@ -3369,7 +3392,7 @@
 </p>
 <p>投顧分析指出，央行升息符合市場預期，有助減緩資金外流壓力，搭配房市信用管制鬆綁，營建、金融股可望有慶祝行情，台股後續有望挑戰4萬點關卡。
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/0c8c5406-6963-4210-8d7b-2c95075a8c97.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F0c8c5406-6963-4210-8d7b-2c95075a8c97.jpg&q=75"/>
 </p>
 <p>蔡明芳專欄》央行放寬「餘屋貸款」減輕建商壓力 是在傷害選民對政府的期待
 </p>
@@ -3406,17 +3429,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058253"/>
     <summary>[Rti央廣新聞]  美股大漲激勵，台股今天(18日)開高，早盤一度大漲1141點，來到39409點附近，隨後漲勢收斂；權值股方...</summary>
@@ -3465,17 +3488,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058237"/>
     <summary>[Rti央廣新聞]  台灣高鐵17日在東京與日立東芝Supreme聯盟簽約，以約新台幣249億4100萬元增購12組N700ST新世代列車，預...</summary>
@@ -3522,17 +3545,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058193"/>
     <summary>[Rti央廣新聞]  中央銀行今天(17日)舉行今年最後一次理監事會議，在理事一致同意下，大幅鬆綁不動產選擇性信用管制措施...</summary>
@@ -3558,9 +3581,9 @@
 </p>
 <p>中央銀 行今天(17日)宣布升息半碼，牽動房貸族壓力增加，倘若足額反映，青安貸款前3年優惠利率將由現行1.775%，上升至1.9%。財政部表示，依例循中華郵政調整利率，同步修正青安貸款基準利率。 央行理監事聯席會議今天決議升息半碼(0.125個百分點)，終止利率連10凍，重貼現率由2%調升至2.125%，並自12月18日起實施。 央行升息牽動房貸利率上揚，若足額反映，現行青安貸款戶前3年享優惠後利率1.775%，將增加0.125個百分點至1.9%；補貼期滿後第1年利率增至2.025%、第2年增至2.150%、第3年增至2.275%、第4年起增至2.4%。 財政部說明，青安貸款利率是以中華郵政2年期定期儲金額度未達新台幣500萬元機動利率為基準利率，目前利率為1.72%；依例於中華郵政調整利率，財政部同步修正青安貸款基準利率。 財政部補充，另維持青安貸款利息補貼2碼，由公股銀行吸收半碼及政府補貼1.5碼，並於貸款滿3年起逐年回升半碼至原貸款利率，以降低一次性回升利率的衝擊。 根據試算，倘若青安貸款優惠後利率足額反映，前3年利率上調至1.9%，以貸款新台幣1000萬元、年限30年計，升息之前，前3年優惠期每月付款金額約3萬5847元，升息後增至約3萬6464元，換算每月多繳約617元，每年多繳約7404元。 另對其他非青安貸款戶的房貸族來說，以央行11月公布本國5大銀行(台銀、合庫銀、一銀、華銀及土銀)新承做購屋貸款平均利率2.312%為基準，假設房貸利率同步調升，貸款1000萬元、年限30年計，利率足額反映為2.437%，升息後每月應繳房貸將由3萬8542元增至3萬9185元，換算每月多繳643元，每年多繳7716元。
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/0c8c5406-6963-4210-8d7b-2c95075a8c97.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F0c8c5406-6963-4210-8d7b-2c95075a8c97.jpg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F788cbc72-d20a-4c4c-b8ac-c7ad2082d9dd.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/788cbc72-d20a-4c4c-b8ac-c7ad2082d9dd.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F20261217000142.jpg&q=75"/>
 </p>
@@ -3569,17 +3592,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058181"/>
     <summary>[Rti央廣新聞]  中央銀行今天(17日)宣布升息半碼，牽動房貸族壓力增加，倘若足額反映，青安貸款前3年優惠利率將由現行...</summary>
@@ -3775,7 +3798,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fae990e26-5333-4e06-91fb-eef160cae92c.jpg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F384d6c67-7482-4a6e-835f-ddfc85457349.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/384d6c67-7482-4a6e-835f-ddfc85457349.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Ff9748979-8b7d-40f1-9b0f-9b77f1569b85.jpg&q=75"/>
 </p>
@@ -3784,17 +3807,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058157"/>
     <summary>[Rti央廣新聞]  針對輝達(Nvidia)先進AI晶片流入中國疑雲，美國民主黨籍聯邦參議員華倫(Elizabeth Warren)致函美國商務...</summary>
@@ -3847,17 +3870,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058159"/>
     <summary>[Rti央廣新聞]  AI產業融資疑慮升溫，緯創董事長林憲銘17日表示，隨著資金壓力加劇，新興雲端服務業者(Neocloud)短線將...</summary>
@@ -3892,17 +3915,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058155"/>
     <summary>[Rti央廣新聞]  人工智慧(AI)產業相關利空淡化，美國科技股強勢反攻，激勵台北股市今天(17日)大漲，不過，美元指數衝上...</summary>
@@ -3940,9 +3963,9 @@
 </p>
 <p>楊金龍也表示，在當前國際金融環境下，即便微幅調升利率，也未必能改變外資基於全球資產配置所進行的資金移動，因此匯率走勢不宜過度簡化為單一的利差因素。至於升息半碼是否影響台北股市表現? 楊金龍也表示，「不會」。
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/0c8c5406-6963-4210-8d7b-2c95075a8c97.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F0c8c5406-6963-4210-8d7b-2c95075a8c97.jpg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F788cbc72-d20a-4c4c-b8ac-c7ad2082d9dd.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/788cbc72-d20a-4c4c-b8ac-c7ad2082d9dd.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F20261217000142.jpg&q=75"/>
 </p>
@@ -4049,17 +4072,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058092"/>
     <summary>[Rti央廣新聞]  國安基金於今年11月啟動第十次護盤台北股市的任務，至今仍在場內運作。操盤手、財政部次長阮清華今天(...</summary>
@@ -4097,7 +4120,7 @@
 </p>
 <p>針對增加保育用地是否壓縮產業用地，以及草鴞棲地集中在園區南側，是否影響施工順序，國科會南科管理局長鄭秀絨回應，園區確定將由北往南逐步開發，台積電也採取相同規劃，並無產業用地不足的問題。並且南科管理局也規劃將原「產1-2」區塊調整為草生地，進一步提升原有的生態保育規劃。
 </p>
-<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/08cd18ff-6dc8-4632-bc0a-4d24772c1e83.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F08cd18ff-6dc8-4632-bc0a-4d24772c1e83.jpg&q=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F1bfc4b47-4036-4e6f-92a6-be8055546a15.jpg&q=75"/>
 </p>
@@ -4234,17 +4257,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058032"/>
     <summary>[Rti央廣新聞]  資策會產業情報研究所(MIC)17日指出，大型雲端服務業者(CSP)對AI及通用型伺服器的採購力道未減，預估2...</summary>
@@ -4287,17 +4310,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058030"/>
     <summary>[Rti央廣新聞]  立法院財政委員會今天(17日)舉行「國家金融安定基金設置及管理條例修法」公聽會，邀請專家學者針對國安...</summary>
@@ -4346,17 +4369,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058021"/>
     <summary>[Rti央廣新聞]  在疾病確診前，能否透過血液中的蛋白質變化，提早發現健康警訊？中央研究院與台灣大學今天(17日)正式啟...</summary>
@@ -4417,17 +4440,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1055862"/>
     <summary>[Rti央廣新聞]  日本共同社(​Kyodo news agency)今天(6日)報導，日本銀行(Bank of Japan；中央銀行)已告知政府，計劃...</summary>
@@ -4472,17 +4495,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1057101"/>
     <summary>[Rti央廣新聞]  神韻藝術團的代表律師11日表示，美國聯邦當局已搜查了該團位於紐約的總部。神韻與反共的「法輪功」精神...</summary>
@@ -4523,17 +4546,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1056070"/>
     <summary>[Rti央廣新聞]  中國海警局6日公布驅離進入釣魚台主權爭議海域的日本漁船，並聲明將持續維權執法後，今天(7日)再公布中...</summary>
@@ -4626,13 +4649,70 @@
 </p>
 <p>他寫道：「我們在民主國家透過強而有力的法規掌控前沿發展。對晶片實施出口管制、打擊模型蒸餾（distillation）行為，以及迅速提升實驗室安全防護，足以讓中國放慢腳步，使民主國家得以承受放緩步調。」
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fc0825b62-2b21-4ff3-b0a8-ec3626c1aaeb.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/c0825b62-2b21-4ff3-b0a8-ec3626c1aaeb.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F908d0d19-e5ac-45ad-ba71-c083ce2d9633.jpg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fae756f60-810e-4358-ba4d-79c9e7ba49c8.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/ae756f60-810e-4358-ba4d-79c9e7ba49c8.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F1bae8e5e-8f86-422a-82fe-beb14a94d00b.jpg&q=75"/>
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+</p>
+<p align="center"><em>金牌神隊友410x260</em>
+</p>
+<p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
+</p>
+<p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
+</p>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+</p>
+<p align="center"><em>《短波時代》410x260</em>
+</p>]]></content>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1056023"/>
+    <summary>[Rti央廣新聞]  人工智慧（AI）新創公司Anthropic執行長阿莫戴（Dario Amodei）6日表示，如果中國也參與，全球應以推動...</summary>
+    <category term="Rti"/>
+    <category term="中央廣播電臺"/>
+    <category term="Radio Taiwan International"/>
+    <category term="央廣"/>
+    <category term="中央電台"/>
+    <published>2026-12-07T16:49:32+08:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1058536]]></id>
+    <title>微軟加速導入後量子加密技術 因應AI威脅</title>
+    <updated>2026-12-19T18:08:32+08:00</updated>
+    <author>
+      <name>沈鎮江</name>
+    </author>
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國國家安全局(NSA)警告，人工智慧(AI)技術突破對密碼學構成重大威脅後，微軟(Microsoft)18日表示，將...
+</p>
+<p align="center"><img alt="微軟（Microsoft）18日表示，將加速在關鍵產品與服務中導入更強大的後量子密碼技術。" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c0825b62-2b21-4ff3-b0a8-ec3626c1aaeb.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>微軟（Microsoft）18日表示，將加速在關鍵產品與服務中導入更強大的後量子密碼技術。</em>
+</p>
+<p>美國國家安全局(NSA)警告，人工智慧(AI)技術突破對密碼學構成重大威脅後，微軟(Microsoft)18日表示，將加速在關鍵產品與服務中導入更強大的後量子密碼技術。
+</p>
+<p>路透社報導，此舉反映外界日益擔憂AI技術進展可能削弱現行廣泛使用的加密方式，促使科技公司加快轉向後量子密碼學，以因應強大量子電腦可能發動的攻擊。
+</p>
+<p>微軟表示，已將關鍵產品與服務轉換為混合式密碼技術的目標時程從2029年提前至2027年底。
+</p>
+<p>混合式密碼技術結合傳統加密方式與後量子密碼演算法。
+</p>
+<p>本月稍早，Alphabet旗下Google與Mozilla表示，旗下瀏覽器將逐步停止使用廣泛採用的P-256橢圓曲線密碼學標準。
+</p>
+<p>微軟18日也加入Linux基金會旗下的「後量子密碼學聯盟」(Post-Quantum Cryptography Alliance)，共同制定相關標準，讓企業無須重新撰寫應用程式，就能替換加密演算法。
+</p>
+<p>微軟表示，將於2027年初推出新的資安工具，協助企業辨識過時的加密技術、評估安全漏洞，並排定升級優先順序。
+</p>
+<p>微軟補充，相關措施包括Microsoft Security Exposure Management與Microsoft Perception旗下的計畫，以及用於辨識原始碼中密碼學風險的自動化工具。
+</p>
+<p>微軟計畫於2027年1月底公布加密技術轉型藍圖的進一步細節。
+</p>
+<p>微軟IIS漏洞遭利用 NASA等近80美國政府機關遭入侵
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
@@ -4649,14 +4729,101 @@
 </p>
 <p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1056023"/>
-    <summary>[Rti央廣新聞]  人工智慧（AI）新創公司Anthropic執行長阿莫戴（Dario Amodei）6日表示，如果中國也參與，全球應以推動...</summary>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058536"/>
+    <summary>[Rti央廣新聞]  美國國家安全局(NSA)警告，人工智慧(AI)技術突破對密碼學構成重大威脅後，微軟(Microsoft)18日表示，將...</summary>
     <category term="Rti"/>
     <category term="中央廣播電臺"/>
     <category term="Radio Taiwan International"/>
     <category term="央廣"/>
     <category term="中央電台"/>
-    <published>2026-12-07T16:49:32+08:00</published>
+    <published>2026-12-19T18:08:32+08:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1058534]]></id>
+    <title>曾與澤倫斯基有分歧 烏軍前總司令辭駐英大使職務</title>
+    <updated>2026-12-19T17:44:16+08:00</updated>
+    <author>
+      <name>戎建宇</name>
+    </author>
+    <content type="html"><![CDATA[<p>[Rti央廣新聞] 一名烏克蘭高層官員表示，烏克蘭武裝部隊前總司令扎盧茲尼(Valeriy Zaluzhnyi)已辭去駐英國大使職務。...
+</p>
+<p>曾與澤倫斯基有分歧 烏軍前總司令辭駐英大使職務
+</p>
+<p>2026-12-19 17:44(12-19 17:46更新)
+</p>
+<p align="center"><img alt="烏克蘭武裝部隊前總司令扎盧茲尼(Valeriy Zaluzhnyi)已辭去駐英國大使職務。(圖：維基百科)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e318b4e9-25f1-4a1b-928e-a8edb0f62369.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>烏克蘭武裝部隊前總司令扎盧茲尼(Valeriy Zaluzhnyi)已辭去駐英國大使職務。(圖：維基百科)
+</p>
+<p>一名烏克蘭高層官員表示，烏克蘭武裝部隊前總司令扎盧茲尼(Valeriy Zaluzhnyi)已辭去駐英國大使職務。扎盧茲尼先前因與總統澤倫斯基意見不合，於2024年被解除總司令一職。
+</p>
+<p>路透社報導，扎盧茲尼於2021年7月至2024年2月期間擔任烏克蘭武裝部隊總司令。
+</p>
+<p>2022年2月俄羅斯全面入侵烏克蘭後，烏軍成功阻止俄軍最初向基輔推進的攻勢。扎盧茲尼因他在這場戰事的領導表現，獲得烏克蘭民眾廣泛支持。
+</p>
+<p>然而，扎盧茲尼與澤倫斯基(Volodymyr Zelenskyy)多次發生意見分歧後遭到撤職，由瑟爾斯基(Oleksandr Syrskyi)接任總司令，不過瑟爾斯基後來也遭解職。扎盧茲尼隨後獲任命為駐英國大使。
+</p>
+<p>烏克蘭2023年備受期待的反攻以失利告終，扎盧茲尼曾歸咎於澤倫斯基，指他未能為這場行動投入足夠資源。
+</p>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/b037dfe5-ab0f-4253-9f0d-51c88b7dceb8.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>俄官員稱克里米亞大橋再遭烏克蘭攻擊 交通中斷
+</p>
+<p>俄羅斯任命的克里米亞(Crimea)地區首長阿克瑟諾夫(Sergei Aksyonov)今天(18日)表示，連接克里米亞半島與俄國的大橋再度遭到烏克蘭打擊擊中，導致橋上交通中斷。 法新社報導，俄羅斯斥資數十億美元興建的這座大橋，是其將原屬烏克蘭的克里米亞併吞的象徵。自俄烏戰爭爆發以來，克里米亞大橋一直是烏克蘭攻擊目標。 ...
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F333012e7-5131-4f3a-a93e-428c19320594.jpg&q=75"/>
+</p>
+<p>今年第2次 印度總理莫迪布魯塞爾會澤倫斯基
+</p>
+<p>印度總理莫迪(Narendra Modi)今天(17日)在布魯塞爾會晤了烏克蘭總統澤倫斯基(Volodymyr Zelenskiy)，這是這兩位領導人今年第二次會晤。 澤倫斯基在Telegram上發佈的一份聲明中表示，莫迪向他說明了最近在美國佛羅里達州舉行的20國集團(G20)峰會上，與烏克蘭相關的討論內容。基輔方面並未受邀參加這場峰會。 印度...
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F40e3b4f3-ebba-4f85-b630-f7fb0f0d2a8d.jpg&q=75"/>
+</p>
+<p>克里姆林宮指控歐洲 長期對俄發動「混合戰」
+</p>
+<p>俄羅斯今天（17日）指控歐洲國家長期以來對俄發動「混合戰」（hybrid war）。此前，有媒體報導，北歐情報機構據稱針對俄羅斯基礎設施展開了網路破壞行動。 英國「每日電訊報」（The Telegraph）16日報導，「一群北歐國家已組成網路戰部隊，對俄羅斯發動攻擊」，並指出，這個祕密聯盟的成立是為了擾亂莫斯科的作戰體系...
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F5e5feaa4-71b9-4a9b-9b8d-c92b8d8de1d2.jpg&q=75"/>
+</p>
+<p>澤倫斯基指川普「站在俄羅斯一邊」 會晤歐盟高層盼2027迎和平
+</p>
+<p>烏克蘭總統澤倫斯基(Volodymyr Zelensky)指控美國總統川普(Donald Trump)「站在俄羅斯那一邊」，並駁斥他不願結束俄烏戰爭的說法純屬「無稽之談」；他在與川普就俄烏戰爭爆發最新的隔空交鋒後，17日於布魯塞爾會晤歐盟高層時表示，期盼2027年迎來和平。 這場始於2022年俄羅斯全面入侵的戰爭如今已拖入第五年，重創烏...
+</p>
+<p>明晚變天 入冬首波冷氣團南下 最低溫下探10度
+</p>
+<p>吳德榮：20日冷空氣南下 台北低溫探14度以下
+</p>
+<p>企業導入AI不能直接裁員 國內已有2起官司勞工勝訴
+</p>
+<p>天氣預報／鋒面通過各地有雨 晚起溫度明顯下降
+</p>
+<p>灰色戰場／境外帳號持續炒作移工議題 煽動台灣社會對立
+</p>
+<p>為提供您更好的網站服務，本網站使用cookies。 若您繼續瀏覽網頁即表示您同意我們的cookies政策，進一步了解隱私權政策。
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+</p>
+<p align="center"><em>《短波時代》410x260</em>
+</p>
+<p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
+</p>
+<p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
+</p>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+</p>
+<p align="center"><em>金牌神隊友410x260</em>
+</p>]]></content>
+    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058534"/>
+    <summary>[Rti央廣新聞]  一名烏克蘭高層官員表示，烏克蘭武裝部隊前總司令扎盧茲尼(Valeriy Zaluzhnyi)已辭去駐英國大使職務。...</summary>
+    <category term="Rti"/>
+    <category term="中央廣播電臺"/>
+    <category term="Radio Taiwan International"/>
+    <category term="央廣"/>
+    <category term="中央電台"/>
+    <published>2026-12-19T17:44:16+08:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1058531]]></id>
@@ -4759,17 +4926,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058528"/>
     <summary>[Rti央廣新聞]  全球當紅南韓流行音樂團體「防彈少年團」(BTS)今天(19日)發布聲明表達哀悼，內容似乎指向近期在紐約...</summary>
@@ -4788,6 +4955,10 @@
       <name>戎建宇</name>
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 聯合國安全理事會(Security Council)18日全票表決通過，將聯合國在剛果民主共和國(DR Congo，簡稱民...
+</p>
+<p align="center"><img alt="聯合國安理事會18日全票表決通過，將聯合國在剛果民主共和國的維和任務延長1年。" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6d1cc26e-60f3-4ec9-95da-40141b25e525.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>聯合國安理事會18日全票表決通過，將聯合國在剛果民主共和國的維和任務延長1年。</em>
 </p>
 <p>聯合國安全理事會(Security Council)18日全票表決通過，將聯合國在剛果民主共和國(DR Congo，簡稱民主剛果)的維和任務延長1年，強調其首要任務必須是保護深陷動盪東部戰火中的平民，並執行針對性的攻勢行動，以瓦解各武裝團體。
 </p>
@@ -4809,7 +4980,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/60ed5140-d093-4c1a-952c-1cd17fa52c2b.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fb9c10ee1-6daa-4d4d-8e2d-af2e32e0a433.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/b9c10ee1-6daa-4d4d-8e2d-af2e32e0a433.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
@@ -4936,17 +5107,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058524"/>
     <summary>[Rti央廣新聞]  一名資深外交官18日表示，聯合國安全理事會(United Nations Security Council)成員國未能就新任聯合...</summary>
@@ -5094,7 +5265,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 法國國會18日深夜完成2027年國家預算案的立法程序，在此之前，極左派提出的4項不信任動議未能獲得足...
 </p>
-<p align="center"><img alt="法國國會18日深夜完成2027年國家預算案的立法程序。(圖：維基百科)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e4cc783c-196e-44f8-b1fe-faba072fc126.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img alt="法國國會18日深夜完成2027年國家預算案的立法程序。(圖：維基百科)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe4cc783c-196e-44f8-b1fe-faba072fc126.jpg&q=75"/>
 </p>
 <p align="center"><em>法國國會18日深夜完成2027年國家預算案的立法程序。(圖：維基百科)</em>
 </p>
@@ -5120,26 +5291,28 @@
 </p>
 <p>部分預算條文因國會議員提出聲請，將交由憲法委員會(Constitutional Council)審查。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F1b57a8c7-10eb-441e-82d5-91ac0738706b.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/69ce472b-3903-4a5b-8415-853f36f31801.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F094e64f3-417d-4883-8768-afee4f184af1.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/1b57a8c7-10eb-441e-82d5-91ac0738706b.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/094e64f3-417d-4883-8768-afee4f184af1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/e3e46f0c-1be5-4d97-9b97-0023e9bddb90.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058518"/>
     <summary>[Rti央廣新聞]  法國國會18日深夜完成2027年國家預算案的立法程序，在此之前，極左派提出的4項不信任動議未能獲得足...</summary>
@@ -5198,17 +5371,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058505"/>
     <summary>[Rti央廣新聞]  泰國國家安全委員會(NSC)正研議調整境內緬甸籍人士及少數民族相關管理規範，並評估全面檢討對緬甸政...</summary>
@@ -5228,7 +5401,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 韓國總統李在明與美國總統川普(Donald Trump)於美東時間18日在佛羅里達進行會談，雙方重申造船合作意願...
 </p>
-<p align="center"><img alt="韓國總統李在明與美國總統川普(Donald Trump)美東時間18日在佛羅里達進行會談。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6439e004-3b68-4308-aac6-96f59794b4db.jpg&q=75"/>
+<p align="center"><img alt="韓國總統李在明與美國總統川普(Donald Trump)美東時間18日在佛羅里達進行會談。" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6439e004-3b68-4308-aac6-96f59794b4db.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>韓國總統李在明與美國總統川普(Donald Trump)美東時間18日在佛羅里達進行會談。</em>
 </p>
@@ -5252,26 +5425,26 @@
 </p>
 <p>另外，魏聖洛說明，兩國領袖在會談轉為非公開形式後，移至俱樂部內的「圖書館酒吧」，一邊享用簡單餐點及飲品，一邊繼續交談。魏聖洛指出，根據美方說明，圖書館酒吧是川普與非常親近的朋友共享餐點、飲品及交流的場所，在這裡安排領袖間的行程相當罕見。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F384d6c67-7482-4a6e-835f-ddfc85457349.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/384d6c67-7482-4a6e-835f-ddfc85457349.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F316aefb8-1e56-477f-8872-8d18d2b1a465.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/316aefb8-1e56-477f-8872-8d18d2b1a465.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F0797687f-ea55-4dac-a415-a7b258a301d9.jpg&q=75"/>
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058499"/>
     <summary>[Rti央廣新聞]  韓國總統李在明與美國總統川普(Donald Trump)於美東時間18日在佛羅里達進行會談，雙方重申造船合作意願...</summary>
@@ -5291,7 +5464,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 「紐約時報」18日引述美國國務院文件報導，儘管部分重量級民主黨國會議員反對，總統川普政府仍推動向以...
 </p>
-<p align="center"><img alt="紐時報到，儘管部分重量級民主黨國會議員反對，川普政府仍推動向以色列提供約70億美元武器。圖為以色列防空系統攔截飛彈。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1e7db621-da06-4919-b884-327e48f6d32d.jpg&q=75"/>
+<p align="center"><img alt="紐時報到，儘管部分重量級民主黨國會議員反對，川普政府仍推動向以色列提供約70億美元武器。圖為以色列防空系統攔截飛彈。" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/1e7db621-da06-4919-b884-327e48f6d32d.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>紐時報到，儘管部分重量級民主黨國會議員反對，川普政府仍推動向以色列提供約70億美元武器。圖為以色列防空系統攔截飛彈。</em>
 </p>
@@ -5309,7 +5482,7 @@
 </p>
 <p>川普預計下週在佛羅里達州會晤以色列新總理艾森科特(Gadi Eisenkot)。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F1b57a8c7-10eb-441e-82d5-91ac0738706b.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/1b57a8c7-10eb-441e-82d5-91ac0738706b.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F0c62fae7-c28c-4c55-9eb3-554f4190ab46.jpg&q=75"/>
 </p>
@@ -5320,17 +5493,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058492"/>
     <summary>[Rti央廣新聞]  「紐約時報」18日引述美國國務院文件報導，儘管部分重量級民主黨國會議員反對，總統川普政府仍推動向以...</summary>
@@ -5350,7 +5523,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 人工智慧(AI)公司Anthropic於18日表示，正擴大針對旗下模型Claude用於AI研究的安全防護措施，並將在下...
 </p>
-<p align="center"><img alt="人工智慧(AI)公司Anthropic於18日表示，正擴大針對旗下模型Claude用於AI研究的安全防護措施。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fae756f60-810e-4358-ba4d-79c9e7ba49c8.jpg&q=75"/>
+<p align="center"><img alt="人工智慧(AI)公司Anthropic於18日表示，正擴大針對旗下模型Claude用於AI研究的安全防護措施。" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ae756f60-810e-4358-ba4d-79c9e7ba49c8.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>人工智慧(AI)公司Anthropic於18日表示，正擴大針對旗下模型Claude用於AI研究的安全防護措施。</em>
 </p>
@@ -5376,22 +5549,22 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Ff3ea826a-24b4-4291-86f5-4ccc001866f1.jpg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F723087a1-7942-4165-b0e1-8b844b8ada14.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/723087a1-7942-4165-b0e1-8b844b8ada14.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058493"/>
     <summary>[Rti央廣新聞]  人工智慧(AI)公司Anthropic於18日表示，正擴大針對旗下模型Claude用於AI研究的安全防護措施，並將在下...</summary>
@@ -5411,7 +5584,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 北韓官媒中央通信社(KCNA)今天(19日)報導，在平壤持續推動核子計畫之際，北韓領導人金正恩(Kim Jong U...
 </p>
-<p align="center"><img alt="北韓勞動黨第九屆中央委員會第三次擴大會議18日在平壤召開，會中將討論並確認政黨與國家的2027年工作方向。 (圖:KCNA)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F828b8d0a-8f03-4c29-9b72-4b75dcb6441d.jpg&q=75"/>
+<p align="center"><img alt="北韓勞動黨第九屆中央委員會第三次擴大會議18日在平壤召開，會中將討論並確認政黨與國家的2027年工作方向。 (圖:KCNA)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/828b8d0a-8f03-4c29-9b72-4b75dcb6441d.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>北韓勞動黨第九屆中央委員會第三次擴大會議18日在平壤召開，會中將討論並確認政黨與國家的2027年工作方向。 (圖:KCNA)</em>
 </p>
@@ -5431,13 +5604,13 @@
 </p>
 <p>金正恩大權在握的胞妹金與正(Kim Yo Jong)上週表示，北韓擁核「不可逆轉，而且不論是任何情況或發生任何事都永不改變」。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F0a77288e-c572-4e22-bbb7-10474aa5a3fd.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/0a77288e-c572-4e22-bbb7-10474aa5a3fd.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fee4d239e-31ef-4401-b529-19264dbcf9ef.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/ee4d239e-31ef-4401-b529-19264dbcf9ef.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fad65d476-e804-4646-871d-7978d804f22f.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/ad65d476-e804-4646-871d-7978d804f22f.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fc118d422-e5a8-4beb-95c7-5568ac5e61b8.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/c118d422-e5a8-4beb-95c7-5568ac5e61b8.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
@@ -5472,7 +5645,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 網媒「IT之家」報導，中國電池製造商寧德時代於當地時間17日在美國華盛頓特區聯邦地區法院對美國戰爭部...
 </p>
-<p align="center"><img alt="中國電池製造商寧德時代17日對美國戰爭部提起訴訟，挑戰美國政府將其列入「中國軍事企業」名單的決定。 (圖:美國戰爭部)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3a53707f-da28-499e-a659-03d7962e4ccd.jpg&q=75"/>
+<p align="center"><img alt="中國電池製造商寧德時代17日對美國戰爭部提起訴訟，挑戰美國政府將其列入「中國軍事企業」名單的決定。 (圖:美國戰爭部)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3a53707f-da28-499e-a659-03d7962e4ccd.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>中國電池製造商寧德時代17日對美國戰爭部提起訴訟，挑戰美國政府將其列入「中國軍事企業」名單的決定。 (圖:美國戰爭部)</em>
 </p>
@@ -5499,17 +5672,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058489"/>
     <summary>[Rti央廣新聞]  網媒「IT之家」報導，中國電池製造商寧德時代於當地時間17日在美國華盛頓特區聯邦地區法院對美國戰爭部...</summary>
@@ -5529,7 +5702,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國法官18日裁定，川普政府將已被下令遣返的移民拘留在古巴關達那摩灣(Guantanamo Bay)美國海軍基地，...
 </p>
-<p align="center"><img alt="美國聯邦地方法官蘇克納南指出，美國移民法並未授權政府將關達那摩灣作為「一般移民拘留設施」。 (檔案照)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4270646d-ef20-4f06-a30a-8dcb3d639fd5.jpg&q=75"/>
+<p align="center"><img alt="美國聯邦地方法官蘇克納南指出，美國移民法並未授權政府將關達那摩灣作為「一般移民拘留設施」。 (檔案照)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4270646d-ef20-4f06-a30a-8dcb3d639fd5.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>美國聯邦地方法官蘇克納南指出，美國移民法並未授權政府將關達那摩灣作為「一般移民拘留設施」。 (檔案照)</em>
 </p>
@@ -5553,22 +5726,22 @@
 </p>
 <p>蘇克納南另指出，國土安全部未說明為何選擇關達那摩灣拘留移民，並質疑政府是否是因看中這處基地具爭議的名聲，才決定在當地拘留移民。她也指出，這項政策因拘留成本高昂，已耗費大筆公帑。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fd7b3538c-f0f9-48f5-a8d5-4911c8346a34.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/d7b3538c-f0f9-48f5-a8d5-4911c8346a34.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058485"/>
     <summary>[Rti央廣新聞]  美國法官18日裁定，川普政府將已被下令遣返的移民拘留在古巴關達那摩灣(Guantanamo Bay)美國海軍基地，...</summary>
@@ -5588,7 +5761,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國總統川普(Donald Trump)18日談及晶片出口管制議題時，多次表示「晶片是在中國製造的」，之後又說「...
 </p>
-<p align="center"><img alt="美國總統川普18日在位於佛羅里達州的海湖俱樂部(Mar-a-Lago)迎接來訪的韓國總統李在明。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F384d6c67-7482-4a6e-835f-ddfc85457349.jpg&q=75"/>
+<p align="center"><img alt="美國總統川普18日在位於佛羅里達州的海湖俱樂部(Mar-a-Lago)迎接來訪的韓國總統李在明。" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/384d6c67-7482-4a6e-835f-ddfc85457349.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>美國總統川普18日在位於佛羅里達州的海湖俱樂部(Mar-a-Lago)迎接來訪的韓國總統李在明。</em>
 </p>
@@ -5608,7 +5781,7 @@
 </p>
 <p>川普日前受訪時則說，願意允許美國向中國出售技術層級較低的晶片。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F52b17d68-cbf7-421d-92f9-91ddfbb3c9ac.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/52b17d68-cbf7-421d-92f9-91ddfbb3c9ac.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fdee6b863-3e2c-49b7-88bb-ea5443f63bce.jpg&q=75"/>
 </p>
@@ -5649,7 +5822,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 法新社報導，日本當局今天(19日)警告民眾，未來可能會發生更多大地震。日本北部沿海18日才剛發生規模...
 </p>
-<p align="center"><img alt="日本北部沿海18日晚間發生規模7.2地震，日本氣象廳召開記者會。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F52f40a19-38c0-44f0-a241-97fa4c4d3c9e.jpg&q=75"/>
+<p align="center"><img alt="日本北部沿海18日晚間發生規模7.2地震，日本氣象廳召開記者會。" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/52f40a19-38c0-44f0-a241-97fa4c4d3c9e.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>日本北部沿海18日晚間發生規模7.2地震，日本氣象廳召開記者會。</em>
 </p>
@@ -5674,17 +5847,17 @@
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
 </p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
+<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
 </p>
-<p align="center"><em>金牌神隊友410x260</em>
+<p align="center"><em>《短波時代》410x260</em>
 </p>
 <p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
 </p>
 <p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
 </p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
+<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
 </p>
-<p align="center"><em>《短波時代》410x260</em>
+<p align="center"><em>金牌神隊友410x260</em>
 </p>]]></content>
     <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058482"/>
     <summary>[Rti央廣新聞]  法新社報導，日本當局今天(19日)警告民眾，未來可能會發生更多大地震。日本北部沿海18日才剛發生規模...</summary>
@@ -5704,7 +5877,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 法新社報導，法國今天(19日)將部署大批警力來因應新一波抗議，憂心在耶誕購物季的最後一個週末，重演2...
 </p>
-<p align="center"><img alt="法國內政部長努涅斯表示，將針對新一波抗議在全國部署7萬名警力。(檔案照)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F766867a7-9d0b-44c2-8c68-f30facdf69b0.jpg&q=75"/>
+<p align="center"><img alt="法國內政部長努涅斯表示，將針對新一波抗議在全國部署7萬名警力。(檔案照)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/766867a7-9d0b-44c2-8c68-f30facdf69b0.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>法國內政部長努涅斯表示，將針對新一波抗議在全國部署7萬名警力。(檔案照)</em>
 </p>
@@ -5724,13 +5897,13 @@
 </p>
 <p>努涅斯17日告訴記者，警察和憲兵將會「毫不妥協地」維持公共秩序。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F20261218000098.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/20261218000098.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F20261218000009.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/20261218000009.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F20261218000007.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/20261218000007.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Febdff7b7-25a6-479f-a4c2-2caa8bb3f653.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/small/ebdff7b7-25a6-479f-a4c2-2caa8bb3f653.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <hr/>
 <p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
@@ -5765,7 +5938,7 @@
     </author>
     <content type="html"><![CDATA[<p>[Rti央廣新聞] 美國商務部工業暨安全局(BIS)18日公布新一波出口管制措施，將47個實體列入出口管制清單，其中，台灣名...
 </p>
-<p align="center"><img alt="美國商務部工業暨安全局(BIS)18日公布新一波出口管制措施，將47個實體列入出口管制清單。(AI生成圖)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff9748979-8b7d-40f1-9b0f-9b77f1569b85.jpg&q=75"/>
+<p align="center"><img alt="美國商務部工業暨安全局(BIS)18日公布新一波出口管制措施，將47個實體列入出口管制清單。(AI生成圖)" loading="lazy" src="https://i3.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f9748979-8b7d-40f1-9b0f-9b77f1569b85.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>美國商務部工業暨安全局(BIS)18日公布新一波出口管制措施，將47個實體列入出口管制清單。(AI生成圖)</em>
 </p>
@@ -5820,192 +5993,5 @@
     <category term="央廣"/>
     <category term="中央電台"/>
     <published>2026-12-19T10:33:46+08:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1058475]]></id>
-    <title>川普預告古巴「戲劇性發展」　2年內政權恐變天</title>
-    <updated>2026-12-19T10:25:29+08:00</updated>
-    <author>
-      <name>戎建宇</name>
-    </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 外界盛傳美國可能會對古巴採取軍事行動之際，美國總統川普18日表示，未來2年內古巴將發生「非常戲劇...
-</p>
-<p align="center"><img alt="美國總統川普18日表示，未來2年內古巴將發生「非常戲劇性且正面的事情」。 (示意圖／AI生成)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2d5b483a-5851-477d-bf21-1a928124b277.jpg&q=75"/>
-</p>
-<p align="center"><em>美國總統川普18日表示，未來2年內古巴將發生「非常戲劇性且正面的事情」。 (示意圖／AI生成)</em>
-</p>
-<p>外界盛傳美國可能會對古巴採取軍事行動之際，美國總統川普18日表示，未來2年內古巴將發生「非常戲劇性且正面的事情」。
-</p>
-<p>法新社報導，川普在佛羅里達州被記者問及推翻古巴領導階層的可能性時表示：「我認為在2年之內，古巴將會發生非常戲劇性且正面的事情。進展可能會更快。」
-</p>
-<p>他說：「我現在不想一直談論推翻政權或其他任何人，但有些政權即將垮台，它們別無選擇，只能垮台…但你們將會看到結果，而不是光說不練。」
-</p>
-<p>美國今年初推翻委內瑞拉社會主義總統馬杜洛(Nicolas Maduro)後，開始加大對古巴的施壓力道；委內瑞拉是這個由共產黨領導的島國的重要盟友。
-</p>
-<p>隨著媒體報導指出白宮與軍方正在制定行動計畫，外界日益揣測美國可能會對古巴發動類似行動。
-</p>
-<p>川普曾多次聲稱美國可以「拿下」古巴，結束當地60多年的共產統治。他15日在邁阿密舉行的20國集團(G20)峰會上也曾表示，「未來2年內古巴將會發生一些事情」。
-</p>
-<p>華府1月切斷委內瑞拉對古巴的燃料供應，聲稱古巴對美國國家安全構成「非同尋常的威脅」。
-</p>
-<p>幾個月後，華府制裁了與古巴政府有關的大多數交易，幾乎斷絕了古巴的所有收入來源。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F1867aeee-b1ac-4632-a479-c316766834ae.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fab2216cd-30f7-41c2-b89d-d1dd33d1ebb3.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F5e9d4f1c-bc6d-4167-bcba-8f87c919ebac.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fc6369d7d-efc8-4d24-a8cf-01eed0ef4287.jpg&q=75"/>
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
-</p>
-<p align="center"><em>金牌神隊友410x260</em>
-</p>
-<p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
-</p>
-<p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
-</p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
-</p>
-<p align="center"><em>《短波時代》410x260</em>
-</p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058475"/>
-    <summary>[Rti央廣新聞]  外界盛傳美國可能會對古巴採取軍事行動之際，美國總統川普18日表示，未來2年內古巴將發生「非常戲劇...</summary>
-    <category term="Rti"/>
-    <category term="中央廣播電臺"/>
-    <category term="Radio Taiwan International"/>
-    <category term="央廣"/>
-    <category term="中央電台"/>
-    <published>2026-12-19T10:25:29+08:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1058472]]></id>
-    <title>吳瑟致專欄》川習會當天美國國會通過《法輪功保護法》 為美中關係劃下底線</title>
-    <updated>2026-12-19T09:57:38+08:00</updated>
-    <author>
-      <name>歐陽夢萍</name>
-    </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 就在美國總統川普與中國國家主席習近平舉行今年第四度會晤之際，美國國會通過《法輪功及活摘器官受害者...
-</p>
-<p align="center"><img alt="川習會當天美國國會通過《法輪功保護法》。(示意圖)" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fbfe8f1ed-dc78-44cb-9fa2-47ab912b0eb4.jpg&q=75"/>
-</p>
-<p align="center"><em>川習會當天美國國會通過《法輪功保護法》。(示意圖)</em>
-</p>
-<p>就在美國總統川普與中國國家主席習近平舉行今年第四度會晤之際，美國國會通過《法輪功及活摘器官受害者保護法案》(以下簡稱《法輪功保護法》)，這個時間點頗具政治意涵，一方面，川普與習近平在談判桌上討論關稅、晶片及經貿合作；另一方面，美國國會卻透過立法，將中共涉及嚴重人權侵害的問題納入法律究責的範疇。這也凸顯，即便川習關係升溫，美中之間的結構性矛盾並未消失。
-</p>
-<p>北京試圖透過川習頻繁會晤，營造美中關係走向和解的氛圍，甚至企圖讓國際社會相信，美國正在逐步接受中國的政治主張；然而，美國國會的立法行動卻釋放出截然不同的政治訊號：川習可以談交易，但民主、人權及自由不能成為美中談判桌上的籌碼。
-</p>
-<p>從今年四次川習會的互動來看，北京不斷透過官媒宣傳兩國元首的友好關係，刻意放大川普對習近平的正面評價，藉此塑造美國對中政策轉向的印象；然而，川普的個人外交風格，並不能完全代表美國的國家戰略，更不能將川習之間的政治互動視為美中關係的全部。
-</p>
-<p>川普的對中政策具有強烈的交易色彩，在乎的是能否透過談判取得經濟利益，以及能否將外交成果轉化為國內政治資本；相較之下，美國國會對中國問題的關注，更著重於中共政治體制、軍事擴張、威權影響力及其對美國國家安全所構成的挑戰。
-</p>
-<p>尤其在期中選舉之後，川普面臨新的國會政治結構，未來能否將個人的外交承諾轉化為美國的國家政策，存在相當大的變數。北京若以為只要經營好與川普的個人關係，就能左右美國的對中政策，恐怕是低估了美國民主政治的權力制衡，也誤判了美國政界對中國威權擴張的疑慮。
-</p>
-<p>《法輪功保護法》的通過，正好戳破北京刻意營造的美中關係和解敘事，川普在外交場合給足習近平面子，但美國國會未必會因此放鬆對中共的政治警戒；換言之，美中經貿關係可以有談判空間，民主與威權之間的政治矛盾卻不會因為幾場晚宴而煙消雲散。
-</p>
-<p>更值得注意的是，美國對中國人權問題的處理方式，正在從政治譴責進一步走向法律究責，過去國際社會對中共迫害法輪功學員、宗教團體及政治異議人士，多半透過外交聲明、人權報告及國際組織表達關切，但這些政治壓力往往難以對實際參與迫害的行為者產生直接約束。
-</p>
-<p>《法輪功保護法》一旦經總統簽署生效，美國行政部門將依據法律規定，針對涉及強迫摘取器官等嚴重人權侵害行為的責任人員採取相關制裁措施，其政治意涵在於，美國不再只是要求北京改善人權，而是進一步要求相關行為者為其所作所為付出代價。
-</p>
-<p>長期以來，北京習慣以「中國內政」、「司法主權」及「西方干涉」來反駁國際社會對其人權問題的批評，甚至將國際人權關切扭曲為反中政治操作；然而，當民主國家透過國內立法建立究責機制，中共恐怕就很難單靠政治宣傳來化解壓力。
-</p>
-<p>更何況，中共的政治迫害早已不侷限於中國境內，近年來透過海外警察站、監控、威脅及法律恫嚇等方式，對海外異議人士及宗教團體施加壓力，所挑戰的已不只是普世人權，更涉及民主國家的司法主權及國家安全。
-</p>
-<p>台灣對此尤其有深刻感受。從中共公布「懲獨22條」，到針對特定台灣人士進行法律追訴、懸賞及經濟制裁，北京企圖將自身的政治管轄權延伸至台灣及海外。
-</p>
-<p>必須強調的是，倘若民主國家的人民在自己的國家行使言論自由，卻必須擔心遭受中共的法律追訴及政治報復，那麼受到侵害的就不只是個人的基本權利，而是整個民主國家的政治自主性。
-</p>
-<p>赫爾辛基協議2.0：防中藉全球化改變自由世界
-</p>
-<p>展望2027年，人權議題是否會在美中戰略競爭中扮演更重要的角色，值得持續觀察。過去西方國家期待透過經濟交流改變中國，認為市場開放及經濟發展終將促使中國走向政治自由化；然而，結果卻是中共利用全球化所取得的經濟資源，鞏固威權統治，甚至反過來影響民主國家的政治及社會運作。
-</p>
-<p>如今，隨著美中科技競爭、非紅供應鏈及經濟安全政策的發展，民主國家有必要重新思考人權與經貿利益之間的關係。近期受到關注的「赫爾辛基協議2.0」倡議，雖然仍處於政策倡議的層次，但其背後的思維值得重視，也就是重新將人權、基本自由及民主價值納入國際安全秩序，避免威權國家利用經濟利益削弱自由世界的政治原則。
-</p>
-<p>事實上，中共最樂見的國際政治格局，就是民主國家為了經濟利益而在人權問題上保持沉默，甚至接受北京所設定的政治框架。當經貿利益凌駕於民主價值之上，威權國家就有更多空間將政治控制向外延伸，這也是民主國家面對中共跨國鎮壓時不能迴避的問題。
-</p>
-<p>川習四會當天，美國國會通過《法輪功保護法》，其政治意義不僅在於對中共人權侵害的究責，更在於為美中關係劃下底線。也就是說，美中可以談關稅、談晶片、談市場利益，但不能因此犧牲民主、人權及自由；此外，交易性格的川普，當然可以與習近平做生意，但美國憲政體制的運作，展現出民主自由的核心價值不能交易的原則與決心。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F7f84a70d-3b65-4e61-aad0-92421c5bd0ac.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F3bde6ccc-7dcf-49be-89fc-01c3331b605d.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F99767cb5-025a-4d04-a2ca-2f1ad87150c7.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F87d8d73f-00d9-405c-abee-6d360b341711.jpg&q=75"/>
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
-</p>
-<p align="center"><em>金牌神隊友410x260</em>
-</p>
-<p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
-</p>
-<p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
-</p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
-</p>
-<p align="center"><em>《短波時代》410x260</em>
-</p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058472"/>
-    <summary>[Rti央廣新聞]  就在美國總統川普與中國國家主席習近平舉行今年第四度會晤之際，美國國會通過《法輪功及活摘器官受害者...</summary>
-    <category term="Rti"/>
-    <category term="中央廣播電臺"/>
-    <category term="Radio Taiwan International"/>
-    <category term="央廣"/>
-    <category term="中央電台"/>
-    <published>2026-12-19T09:57:38+08:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.rti.org.tw/news?uid=3&pid=1058466]]></id>
-    <title>CNBC：輝達要求雲端業者審查「客戶的客戶」</title>
-    <updated>2026-12-19T09:41:00+08:00</updated>
-    <author>
-      <name>吳寧康</name>
-    </author>
-    <content type="html"><![CDATA[<p>[Rti央廣新聞] 輝達（NVIDIA）已要求新興雲端服務供應商（neoclouds）擴大審查範圍，納入透過其直接客戶間接取得算力...
-</p>
-<p align="center"><img alt="美媒報導，輝達已要求新興雲端服務供應商擴大審查範圍，納入透過其直接客戶間接取得算力的企業。" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fdee6b863-3e2c-49b7-88bb-ea5443f63bce.jpg&q=75"/>
-</p>
-<p align="center"><em>美媒報導，輝達已要求新興雲端服務供應商擴大審查範圍，納入透過其直接客戶間接取得算力的企業。</em>
-</p>
-<p>輝達（NVIDIA）已要求新興雲端服務供應商（neoclouds）擴大審查範圍，納入透過其直接客戶間接取得算力的企業。2名知情人士告訴財經媒體CNBC，預期新增的法遵審查措施將導致輝達部分晶片延遲出貨。 輝達執行長黃仁勳12月3日在美國聯邦參議院銀行委員會聽證會上表示，對晶片製造商而言，要掌握供應鏈下游數個層級的晶片使用者身分，幾乎是不可能的事。 根據CNBC取得的文件，輝達正採取行動，要求「新興雲端服務商」直接向輝達通報已知或疑似違反美國新出口管制規定的情形。 一般來說，伺服器製造商向輝達購買晶片後，將其安裝於運算系統中，再出售給雲端服務供應商，由後者向客戶出租算力。 文件現在也要求雲端服務供應商審查透過直接客戶取得算力的下游企業，並在輝達要求時提供相關審查紀錄。 2名知情人士透露，由於新增的法遵要求，新興雲端服務商預期輝達部分晶片的出貨將出現延誤。 輝達11月30日宣布擴大出口管制合規計畫，CNBC取得文件報導先前未曾曝光的細節。輝達拒絕置評。 美國商務部工業暨安全局（BIS）則未回覆置評請求。 一名新興雲端服務商業者及一名資料中心開發商告訴CNBC，即使在美國商務部工業暨安全局於11月19日實施新規之前，輝達通常也會在晶片交付前，審查租用相關算力的企業。即使晶片透過伺服器製造商出售，輝達通常也會致電進行審查。 如今，隨著輝達落實新規定，新興雲端服務商也須承擔持續審查客戶的責任。 新加坡晶片經銷商SourceIT業務人員魏菲（Wei Fei，暫譯）表示，審查也將延伸至規模較小的交易。 即使是小規模晶片系統的銷售，也須遵守新的法遵要求。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F4978156e-0b12-4c62-ab2d-489c9c5449f3.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F384d6c67-7482-4a6e-835f-ddfc85457349.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2F90026fe4-7129-40c4-9e73-85d1be0bb373.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Fsmall%2Fdb23e220-d3f6-4cfc-85b7-ce101747a67a.jpg&q=75"/>
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img alt="《短波時代》410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F8%2Flarge%2Fe0bf9c84-fccb-436c-9c61-2af799014e4a.jpg&q=75"/>
-</p>
-<p align="center"><em>《短波時代》410x260</em>
-</p>
-<p align="center"><img alt="宇宙軒嘩道-島嶼音樂祭事410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2026%2F3%2Flarge%2F63240ebc-c361-4168-80b7-d50d6ee3d214.jpg&q=75"/>
-</p>
-<p align="center"><em>宇宙軒嘩道-島嶼音樂祭事410x260</em>
-</p>
-<p align="center"><img alt="金牌神隊友410x260" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Fbannersmallimg%2F2025%2F12%2Flarge%2F019a0eda-59fb-4814-9d2a-1fc6a094caeb.jpg&q=75"/>
-</p>
-<p align="center"><em>金牌神隊友410x260</em>
-</p>]]></content>
-    <link href="https://www.rti.org.tw/news?uid=3&amp;pid=1058466"/>
-    <summary>[Rti央廣新聞]  輝達（NVIDIA）已要求新興雲端服務供應商（neoclouds）擴大審查範圍，納入透過其直接客戶間接取得算力...</summary>
-    <category term="Rti"/>
-    <category term="中央廣播電臺"/>
-    <category term="Radio Taiwan International"/>
-    <category term="央廣"/>
-    <category term="中央電台"/>
-    <published>2026-12-19T09:41:00+08:00</published>
   </entry>
 </feed>

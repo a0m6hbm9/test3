@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-19T09:22:00+00:00</updated>
+  <updated>2026-12-19T10:48:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany news: Berlin marks 10 years since Christmas market attack</title>
+    <updated>2026-12-19T10:48:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Germany is honoring the victims of a terror attack on Christmas revelers 10 years ago. Chancellor Friedrich Merz says it "left deep wounds." Berlin has also secured part ownership of Franco-German tank manufacturer KNDS.
+</p>]]></content>
+    <link href="https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Germany is honoring the victims of a terror attack on Christmas revelers 10 years ago. Chancellor Friedrich Merz says it "left deep wounds." Berlin has also secured part ownership of Franco-German tank manufacturer KNDS.</summary>
+    <category term="News"/>
+    <published>2026-12-19T10:48:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf</id>
     <title>Trump eyes talks with North Korea's Kim Jong Un 'next year'</title>
@@ -165,13 +176,13 @@
     <published>2026-12-18T15:35:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-tackles-terror/a-80261988?maca=en-rss-en-all-1573-rdf</id>
-    <title>Berlin Christmas market attack reshaped how Germany tackles terror</title>
+    <id>https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988?maca=en-rss-en-all-1573-rdf</id>
+    <title>Berlin Christmas market attack reshaped how Germany confronts terror</title>
     <updated>2026-12-18T14:59:00+00:00</updated>
-    <content type="html"><![CDATA[<p>What was the impact of the Islamist attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016, and how has the security situation evolved since then?
+    <content type="html"><![CDATA[<p>How has Germany's security situation evolved in the decade since the terror attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016?
 </p>]]></content>
-    <link href="https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-tackles-terror/a-80261988?maca=en-rss-en-all-1573-rdf"/>
-    <summary>What was the impact of the Islamist attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016, and how has the security situation evolved since then?</summary>
+    <link href="https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988?maca=en-rss-en-all-1573-rdf"/>
+    <summary>How has Germany's security situation evolved in the decade since the terror attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016?</summary>
     <category term="Germany"/>
     <published>2026-12-18T14:59:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>The governing coalition showed signs of division on a possible ban for the far-right Alternative for Germany party. The AfD accused political opponents of trying to sideline it.</summary>
     <category term="News"/>
     <published>2026-12-18T13:05:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf</id>
-    <title>Japan embarks on largest postwar military buildup</title>
-    <updated>2026-12-18T12:31:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Japan has revamped its security strategy and hiked its defense budget with the government citing "a strong sense of crisis" as prompting the move. The shift will allow Japan to fight in a prolonged regional conflict.
-</p>]]></content>
-    <link href="https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Japan has revamped its security strategy and hiked its defense budget with the government citing "a strong sense of crisis" as prompting the move. The shift will allow Japan to fight in a prolonged regional conflict.</summary>
-    <category term="News"/>
-    <published>2026-12-18T12:31:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-all-1573-rdf</id>

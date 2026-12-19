@@ -20,8 +20,6 @@
 
 他也呼吁家长监督孩子使用互联网，限制上网时间，鼓励孩子与朋友去公园玩耍、踢球等，并提醒16岁以下儿童从2027年1月1日起不得开设社交媒体账号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99-medium&q=75"></div>
-
 標籤：明年斋戒月国人获100令吉援金·法米：扩大使用范围至FAMA市集、news malaysia
 
 
@@ -86,8 +84,6 @@
 
 他说，最高理事会于12月15日举行的常月会议，主要讨论迎接来届全国大选的备战工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99-medium&q=75"></div>
-
 標籤：巫统从未讨论“戳破屋顶”行动·扎希：留在团结政府至国会解散、news malaysia
 
 
@@ -119,8 +115,6 @@
 安华重申，政府迄今已成功抵挡每月侦测到数以万计网络攻击中的绝大部分，受攻击目标包括银行和金融机构、政府部门和机构，以及私人企业。
 
 首相也提醒民众，在进行任何可疑的线上交易之前，务必先向有关当局交叉核实相关资讯。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99-medium&q=75"></div>
 
 標籤：乌克兰成网络攻击据点之一 · 安华：不排除政府资料外泄【视频】、news malaysia
 
@@ -157,8 +151,6 @@
 较早前，也是古来国会议员的张念群指出，当地社区举办多项活动，包括由马来西亚印裔社会转型单位（MITRA）资助的免费健康检查和眼睛检查服务。
 
 她也通过古来国会议员选区拨款，移交1万令吉捐款予斯里玛哈沙拉斯瓦蒂兴都庙。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99-medium&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3d05ba58ca886e596e520d0403994db06785da5cc8d1c-medium&q=75"></div>
 
@@ -246,8 +238,6 @@
 
 他说，这3项措施，体现政府在圣诞节来临之际，为减轻人民的生活成本负担所作出的努力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99-medium&q=75"></div>
-
 標籤：14食材列圣诞节统制品·627场昌明促销减轻负担、news malaysia
 
 
@@ -281,8 +271,6 @@ RelatedNews Recommended
 隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
 
 Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99-medium&q=75"></div>
 
 標籤：工程部病态工程降至2.97%· 81%归咎承包商管理弱点、news malaysia
 
@@ -368,7 +356,7 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
 隆动漫展访客携违规品进场·警充公仿真枪角色扮演道具
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1&q=75"></div>
 
 （吉隆坡19日马新社讯）警方今日在吉隆坡会议中心（KLCC）举行的2026年Comic Fiesta动漫展上，从数名访客手中充公多件角色扮演（Cosplay）道具，包括仿真枪。
 
@@ -384,8 +372,6 @@ RelatedNews Recommended
 
 Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99-medium&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3d05ba58ca886e596e520d0403994db06785da5cc8d1c-medium&q=75"></div>
 
 明年斋戒月国人获100令吉援金·法米：扩大使用范围至FAMA市集
@@ -400,7 +386,7 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
 通讯部：MySiren料明年中全面接入地方
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8d90105ad55fe358b26e1d0c3f44e0476b2519006ecf7&q=75"></div>
 
 （吉隆坡18日马新社讯）通讯部副秘书长（电讯基础设施）马诺维拉巴特兰预计，国家早期预警系统（MySiren）有望于明年中实现100%全国地方政府接入，向公众发送紧急警报。
 
@@ -420,8 +406,6 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
 MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发送讯息的紧急预警系统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99-medium&q=75"></div>
-
 標籤：通讯部：MySiren料明年中全面接入地方政府、news malaysia
 
 
@@ -432,7 +416,7 @@ MySiren是利用电讯塔网络，向有关电讯塔覆盖范围内的用户发�
 
 巫统否认策动“掀屋顶”行动 · 总秘书指开会仅商大选备战
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff777c0c2de3c80d70c5b578c3e7ab4da6a30fd273c192&q=75"></div>
 
 （吉隆坡18日马新社讯）巫统强调，该党早前召开的最高理事会议，从未讨论任何被指策动政变的“掀屋顶”行动，或撤换国家最高领导层。
 
@@ -538,8 +522,6 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc3d55349eaeea31350a51f32deacbf5d6b263f7a63c99-medium&q=75"></div>
-
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
@@ -642,7 +624,7 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
 MIMOS研发转为市场导向 · 科技创新须
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236&q=75"></div>
 
 （吉隆坡17日马新社讯）大马微电子系统有限公司（MIMOS）正进行战略转型，从以科技为中心的研究与开发（R&D）模式，转向以市场为导向的模式，确保其创新成果能解决工业界及公众面对的实际问题。
 
@@ -686,7 +668,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 税收局：停用纸本CP55表格·明年7月起M
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/e2748acefd84951674bac42796e7fe045e7c3ef749e1b?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
 
 （布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
 
@@ -718,7 +700,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 KTMB明年放眼110趟专列包车·跨境路线
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78&q=75"></div>
 
 （吉隆坡15日马新社讯）马来亚铁道公司（KTMB）放眼明年提供110趟特别列车及包车服务，并计划将跨境路线延伸至泰国素叻他尼（Surat Thani）。
 
@@ -750,7 +732,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-14 17:38｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/85db4b63218ebbd80b600131d71ea4576b1f86010ed50?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F85db4b63218ebbd80b600131d71ea4576b1f86010ed50&q=75"></div>
 
 （哥打峇鲁14日马新社讯）经济部长阿克玛纳斯鲁拉说，东海岸铁路（ECRL）项目具备为吉兰丹中小企业家创造更多开拓州外市场机会的潜力，从而减少他们对当地市场的依赖。
 
@@ -788,7 +770,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-14 18:50｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c1ff602820694b91db0b6372e1d457e96b1f73db2a7f7?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc1ff602820694b91db0b6372e1d457e96b1f73db2a7f7&q=75"></div>
 
 （吉隆坡14日马新社讯）政府放眼通过“由马来西亚制造”（Made by Malaysia）议程推动工业转型，助力更多本地企业拥有自主知识产权（IP）、品牌和研发能力，以提升国家经济的附加值和多元化程度。
 
@@ -828,7 +810,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-11 12:54｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75"></div>
 
 （布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 
@@ -858,7 +840,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-11 10:28｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&q=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华今日在首相署，与塔吉克斯坦总统拉赫蒙举行四眼会谈。
 
@@ -890,7 +872,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -912,7 +894,7 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -942,7 +924,7 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -982,7 +964,7 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1008,7 +990,7 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
 *2026-12-11 12:47｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1044,7 +1026,7 @@ Ai制作极端冒犯色情内容·张念群：已触犯通讯法令
 
 *2026-12-10 15:20｜BERNAMA*
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2578b962d7b36fad8538a85ad6adda415e896ac15b01e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2578b962d7b36fad8538a85ad6adda415e896ac15b01e&q=75"></div>
 
 （峇株巴辖10日马新社讯）随着周二发生沙巴拿笃丹绒峇都（Tanjung Batu）沿海地区遭7名菲律宾籍持械分子闯入被捕事件，马来西亚武装部队已加强我国海域的巡逻和安全管制。
 

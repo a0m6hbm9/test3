@@ -1,10 +1,50 @@
-### 德国高速列车与汽车在平交道口相撞 造成两人死亡
+### 芬兰冰雪酒店迎客 每年冬季从零重建别具特色
+
+*2026-12-19 19:33｜8world*
+
+摘要：芬兰北部拉普兰冰雪酒店迎来新一季访客，整座酒店每年冬天以冰雪从零重建。
+
+酒店有20间客房、65张床、冰雪餐厅和酒吧，以及20多间雪地桑拿室；客房温度介于0至零下5摄氏度。
+
+酒店每年12月中旬营业至隔年3月底，春季融化后消失，待下个冬季重建。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+在芬兰北部的拉普兰地区，一座完全由冰雪打造的酒店迎来新一季的访客。从晶莹剔透的客房和餐厅，到冰雪打造的桑拿室，酒店每年冬天都从零重建，为游客带来别具一格的住宿体验。
+
+拉普兰地区银装素裹，茫茫雪地之中，坐落着一座用冰雪筑成的酒店。从餐厅的桌椅到客房的摆设，甚至连床架也是用冰块制成。客房温度介于摄氏零度到零下五度，住客得钻进特制的保暖睡袋过夜。
+
+冰雪酒店联合创办人哈维科说：“酒店共有20间客房，可容纳65张床，还有可容纳200人的冰雪餐厅，冰雪酒吧和20多间雪地桑拿室。所有设施都是用冰雪打造。”
+
+打造这座冰雪建筑并非易事，早在初春时节，工匠趁着湖面冰层最厚的时候，切割出一块块天然冰砖，冷藏保存数月，再雕琢成各式家具和装饰品。而酒店最令人称奇的，是冰冷与炽热并存的雪地桑拿室。两米厚的雪墙内，温度可高达摄氏85度。
+
+“每次使用10到15分钟，大约可以用100次。使用后让桑拿室休息半小时，打开门,关掉炉子，它就会重新冻结。”
+
+酒店每年从12月中旬营业到隔年3月底。当春回大地,冰雪渐渐消融，酒店也将随之消失，静待下一个冬季，以崭新的面貌再度呈现。
+
+標籤：冰雪、酒店、芬兰、Hotel
+
+
+---
+### 德国高速列车与汽车在铁路平交道口相撞 造成两人死亡
 
 *2026-12-19 18:46｜8world*
 
 德国一列高速列车同一辆汽车在铁路平交道口相撞，造成两人死亡。《法新社》报道，事发地点是首都柏林附近的波茨坦市（Potsdam）一带。警方说，两名死者都是汽车上的乘客，列车上所有人员都安然无恙。连接柏林和汉诺威的铁路干线正在进行翻修工程，列车因此改道行驶，事故就发生在替代路线上。这条铁路干线是连接德国东西部的重要交通通道。事发原因仍有待调查。警方发言人表示，发生事故的铁路路段已关闭，预计需要几天才能恢复通车。事故正值圣诞节假期出行高峰，不少德国民众乘搭火车返乡同家人团聚，而这条经汉诺威连接柏林和德国西部的铁路路线，是许多民众出行的主要通道之一。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_184602.png?w=1200&ssl=1&quality=75" alt="德国高速列车。（图：法新社）"></div><p align="center"><em>德国高速列车。（图：法新社）</em></p>
+摘要：德国一列高速列车在柏林附近波茨坦一带同汽车相撞，造成汽车上2人死亡。
+
+列车上人员安然无恙；事故发生在柏林至汉诺威铁路干线翻修期间的替代路线上，原因待查。
+
+涉事路段已关闭，预计数天后恢复通车；事故正值圣诞出行高峰，影响主要铁路通道。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_184602.png%3Fitok%3DByDc87LN&q=75" alt="德国高速列车。（图：法新社）"></div><p align="center"><em>德国高速列车。（图：法新社）</em></p>
 
 德国一列高速列车同一辆汽车在铁路平交道口相撞，造成两人死亡。
 
@@ -18,11 +58,7 @@
 
 事故正值圣诞节假期出行高峰，不少德国民众乘搭火车返乡同家人团聚，而这条经汉诺威连接柏林和德国西部的铁路路线，是许多民众出行的主要通道之一。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+標籤：高速列车、相撞、德国柏林、high-speed trains
 
 
 ---
@@ -40,7 +76,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_171353.png?w=1200&ssl=1&quality=75" alt="韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_171353.png%3Fitok%3DYceZ4U9A&q=75" alt="韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）"></div>
 
 韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）
 
@@ -60,12 +96,6 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 年长者、幼童、孕妇及慢性疾病患者等高风险群体若出现症状，应尽早求医。任何人若出现呼吸困难或症状恶化，都应立即就医。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：流感病毒、2019 冠状病毒、防弹少年团、BTS、马来西亚
 
 
@@ -84,7 +114,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/12/2026-10-12t053630z_900757617_rc2e1oa5dwny_rtrmadp_3_iran-crisis-oman-hormuz.jpg?w=1200&ssl=1&quality=75" alt="霍尔木兹海峡。（图：路透社）"></div><p align="center"><em>霍尔木兹海峡。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F12%2F2026-10-12t053630z_900757617_rc2e1oa5dwny_rtrmadp_3_iran-crisis-oman-hormuz.jpg%3Fitok%3DPe5q3_Mx&q=75" alt="霍尔木兹海峡。（图：路透社）"></div><p align="center"><em>霍尔木兹海峡。（图：路透社）</em></p>
 
 据统计，自中东战争爆发以来，霍尔木兹海峡和周边水域的商船，已遭遇至少200起经证实的袭击事件。
 
@@ -99,10 +129,6 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输的石油平均每天达990万桶，相当于战前水平的约58%。
 
 在和平时期，全球约五分之一的海运石油和20%的液化天然气经由霍尔木兹海峡运输。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 標籤：伊朗遇袭、Attack on Iran、伊朗、以色列、Strait of Hormuz、霍尔木兹海峡
 
@@ -122,7 +148,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/image_-_2026-12-19t172118.945.jpeg?w=1200&ssl=1&quality=75" alt="永利盛汽车公司执行董事兼新加坡车业公会第一副会长陈侠发受访时指出，近年来，消费者的购车习惯有所改变，不再像过去一样，特意等到农历新年前购买新车或换车，因此佳节对汽车市场买气的带动作用已不如以往明显。（图：曾琬瑜）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage_-_2026-12-19t172118.945.jpeg%3Fitok%3DDPaCFn88&q=75" alt="永利盛汽车公司执行董事兼新加坡车业公会第一副会长陈侠发受访时指出，近年来，消费者的购车习惯有所改变，不再像过去一样，特意等到农历新年前购买新车或换车，因此佳节对汽车市场买气的带动作用已不如以往明显。（图：曾琬瑜）"></div>
 
 永利盛汽车公司执行董事兼新加坡车业公会第一副会长陈侠发受访时指出，近年来，消费者的购车习惯有所改变，不再像过去一样，特意等到农历新年前购买新车或换车，因此佳节对汽车市场买气的带动作用已不如以往明显。（图：曾琬瑜）
 
@@ -131,12 +157,6 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 李东全也观察到，随着中小型汽车组和大型及豪华车组的拥车证成价差距缩小，选择购买新车的消费者也更倾向购买大型汽车。 他以公司销售的部分车款为例，中小型汽车的售价介于19万元至20万元，大型汽车的售价则介于22万元至24万元。 由于两组拥车证成价相近，一些消费者认为，多花几万元就能购买较大型的汽车，相对更为划算。
 
 为了吸引消费者在年底和农历新年前购车，车商也从售价、贷款配套等方面着手刺激买气，有车商推出多项促销优惠，包括车价折扣、汽车贷款利率优惠，以及赠送汽车配件等。 陈侠发指出，汽车城在整个12月都推出促销活动，希望通过贷款配套和其他购车优惠吸引消费者。 至于明年的汽车市场走势，陈侠发认为，电动车售价除了受到回扣调整影响，也将取决于拥车证成价走势和市场供需情况。 他解释，即使电动车购车回扣减少，如果拥车证成价回落，仍有可能抵消部分购车成本，吸引消费者进场。反之，如果市场需求增加，而供应未能跟上，车价也可能进一步上涨。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：车辆销量、电动车、年底
 
@@ -156,7 +176,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_at_3.35.05_pm.png?w=1200&ssl=1&quality=75" alt="男子饮酒后吃榴莲在度假村死亡，死因仍在调查中。（图：泰国头条新闻）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_3.35.05_pm.png%3Fitok%3DRMQOzWUx&q=75" alt="男子饮酒后吃榴莲在度假村死亡，死因仍在调查中。（图：泰国头条新闻）"></div>
 
 男子饮酒后吃榴莲在度假村死亡，死因仍在调查中。（图：泰国头条新闻）
 
@@ -180,7 +200,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_selected_respiratory_samples_that_test_positive_for_respiratory_viruses_are_then_prepared_for_whole_genome_sequencing.jpg?w=1200&ssl=1&quality=75" alt="部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_selected_respiratory_samples_that_test_positive_for_respiratory_viruses_are_then_prepared_for_whole_genome_sequencing.jpg%3Fitok%3DkulPtlca&q=75" alt="部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）"></div>
 
 部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）
 
@@ -190,19 +210,19 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 记者走访位于直落布兰雅的钟伊诊所，家庭医生透露，这个月平均每天接诊30到50名急性上呼吸道感染病患，比上个月多约三成。 医生每天会从出现高烧、肌肉酸痛等较严重症状的病患中，在征得他们同意后，采集一至五份样本，送往传染病管理局的国家公共卫生实验室检测。 钟荣康医生说：“通过检测，诊所能够了解周边社区有哪些病毒正在流行，以及哪些病毒的感染情况有上升趋势，从而提前做好防范措施，包括确保药物供应充足。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_collecting_sample.jpg?w=1200&ssl=1&quality=75" alt="国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_collecting_sample.jpg%3Fitok%3DzrfAydct&q=75" alt="国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）"></div>
 
 国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）
 
 全国急性呼吸道感染监测计划的前身，是冠病疫情暴发前在指定综合诊疗所和全科诊所推行的类流感病例哨点监测计划。计划在2022年5月扩大监测范围，将出现不同呼吸道症状的病患纳入计划。 目前，全岛有超过260家综合诊疗所和全科诊所参与这项计划，过去两年平均每周采集300份样本。 到参与计划的诊所求医、符合条件的急性呼吸道感染病患，可能被随机选中接受聚合酶链式反应检测（PCR）。病患可自行决定是否参与，病患和诊所都无须承担检测费用。 计划涵盖各年龄层，包括新加坡公民、永久居民，以及工作准证和就业准证持有者。检测的主要目的是进行公共卫生监测，而非为个别病患提供诊断或治疗。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_multiplex_molecular_testing.jpg?w=1200&ssl=1&quality=75" alt="通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_multiplex_molecular_testing.jpg%3Fitok%3D4VKdOOkd&q=75" alt="通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）"></div>
 
 通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）
 
 诊所采集的样本送抵国家公共卫生实验室后，研究员会利用多重分子检测技术，检测22种呼吸道病原体，包括冠病病毒和流感病毒。 这有助当局更全面地掌握社区内有哪些呼吸道病原体正在流行，以及它们的流行程度。 部分流感或冠病病毒检测结果呈阳性的样本，也会接受全基因组测序，以识别具有公共卫生意义的新变异株及基因突变，并在必要时协助当局展开疫情调查。 以流感为例，基因测序有助当局追踪流感病毒的演变，为评估现有疫苗及选择未来疫苗所针对的病毒株提供参考。 传染病管理局会综合实验室检测结果、求医人数、住院人数和病情严重程度等数据，评估呼吸道疾病对本地人口的整体影响。 这些数据也有助当局判断是否有必要加强监测、发布公共卫生建议，或同诊所及医院合作，为潜在病患激增情况做好准备。
 
-除了监测当前的疾病流行情况，传染病管理局也通过 传染病预测平台 （Disease Forecasting Hub），每周预测未来四周的冠病的冠病和流感走势，包括疾病活动是否可能增加，以及何时可能达到高峰或消退。 为了提高预测的准确性和可靠性，中心结合统计模型，以及机器学习、深度学习和时间序列基础模型等人工智能模型，发挥不同预测方法的优势，得出综合预测结果。 根据所预测的疾病和指标，模型会分析发病率、确诊率和住院人数等监测数据，来推算接下来几周的病情走势。 不过，当局强调，疾病预测和天气预报一样，存在一定程度的不确定性，尤其是当疾病流行规律出现意料之外的变化时，预测的准确度也可能受到影响。 因此，当局不会单凭预测结果作出决定，而是结合其他监测数据及公共卫生风险评估作出判断。 随着年底佳节到来，当局也鼓励公众，尤其是年长者和患有潜在疾病的人士，按时接种疫苗，以降低感染流感或冠病后出现重症的风险。
+除了监测当前的疾病流行情况，传染病管理局也通过 传染病预测平台 （Disease Forecasting Hub），每周预测未来四周的冠病和流感走势，包括疾病活动是否可能增加，以及何时可能达到高峰或消退。 为了提高预测的准确性和可靠性，平台结合统计模型，以及机器学习、深度学习和时间序列基础模型等人工智能模型，发挥不同预测方法的优势，得出综合预测结果。 根据所预测的疾病和指标，模型会分析发病率、确诊率和住院人数等监测数据，来推算接下来几周的病情走势。 不过，当局强调，疾病预测和天气预报一样，存在一定程度的不确定性，尤其是当疾病流行规律出现意料之外的变化时，预测的准确度也可能受到影响。 因此，当局不会单凭预测结果作出决定，而是结合其他监测数据及公共卫生风险评估作出判断。 随着年底佳节到来，当局也鼓励公众，尤其是年长者和患有潜在疾病的人士，按时接种疫苗，以降低感染流感或冠病后出现重症的风险。
 
 標籤：流感、冠病疫情、传染病管理局、全国急性呼吸道感染监测计划、influenza、covid、CDA
 
@@ -222,7 +242,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/s--gMx5ZG5M--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/10/24/w_3.jpg?w=1200&ssl=1&quality=75" alt="美国麻疹检测中心。（图：路透社）"></div><p align="center"><em>美国麻疹检测中心。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--gMx5ZG5M--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F24%2Fw_3.jpg%3Fitok%3DdK5wg2LQ&q=75" alt="美国麻疹检测中心。（图：路透社）"></div><p align="center"><em>美国麻疹检测中心。（图：路透社）</em></p>
 
 美国正面对35年来最严重的麻疹疫情，当地今年通报的麻疹病例超过9000起，麻疹相关死亡人数达22人。
 
@@ -239,12 +259,6 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 麻疹死亡人数增加之际，美国疫苗接种率下降，民众对接种疫苗的疑虑也日益加深。这种趋势在小罗伯特·肯尼迪（Robert F. Kennedy Jr.）担任卫生部长期间进一步加剧。
 
 麻疹病毒通过呼吸道飞沫和空气中的微粒传播。患者通常在接触病毒后的7到14天内出现症状，包括发烧、咳嗽、流鼻涕、眼睛发红和斑状皮疹。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：麻疹、measles、死亡人数
 
@@ -264,7 +278,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/whatsapp_image_2026-12-19_at_16.25.44.jpeg?w=1200&ssl=1&quality=75" alt="下午4点21分的兀兰关卡交通情况。（截图：Checkpoint.sg）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_16.25.44.jpeg%3Fitok%3DYo85rf0s&q=75" alt="下午4点21分的兀兰关卡交通情况。（截图：Checkpoint.sg）"></div>
 
 下午4点21分的兀兰关卡交通情况。（截图：Checkpoint.sg）
 
@@ -288,12 +302,6 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2Fscreenshot-2026-11-05-163724.png%3Fitok%3DezbklNG4&q=75" alt="圣诞节和元旦假期 兀兰和大士关卡料持续拥堵"></div><p align="center"><em>圣诞节和元旦假期 兀兰和大士关卡料持续拥堵</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：兀兰关卡、交通拥堵、Immigration and Checkpoint Authority、移民与关卡局、Woodlands checkpoint
 
 
@@ -312,7 +320,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/22/screenshot_2026-11-22_131402.png?w=1200&ssl=1&quality=75" alt="马来西亚国民阵线主席阿末扎希。（图：CNA/Fadza Ishak）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2Fscreenshot_2026-11-22_131402.png%3Fitok%3DYHHEw3rK&q=75" alt="马来西亚国民阵线主席阿末扎希。（图：CNA/Fadza Ishak）"></div>
 
 马来西亚国民阵线主席阿末扎希。（图：CNA/Fadza Ishak）
 
@@ -346,7 +354,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_163302.png?w=1200&ssl=1&quality=75" alt="马国数码支付服务。（图：当今大马）"></div><p align="center"><em>马国数码支付服务。（图：当今大马）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_163302.png%3Fitok%3Drq3HGCjo&q=75" alt="马国数码支付服务。（图：当今大马）"></div><p align="center"><em>马国数码支付服务。（图：当今大马）</em></p>
 
 鉴于金融领域面临的网络安全威胁加剧，马来西亚银行和金融机构宣布，暂时将部分数码支付服务的单笔交易金额上限设为1万令吉（约3111新元）。
 
@@ -363,8 +371,6 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 声明说，各银行和金融机构正同马来西亚国家银行和马来西亚支付网络公司密切合作，并将视事态发展，检讨相关措施。
 
 马来西亚国家安全理事会早前宣布，将从这个月24日起，把国家网络安全威胁级别从“中等”调高到“警戒”。当局是在美国和欧洲发生网络安全事件，以及新加坡樟宜机场近日发生网络安全事件后，作出这项决定。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 標籤：数码支付、cyber threats、duitnow、网络安全
 
@@ -384,7 +390,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_161756.png?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_161756.png%3Fitok%3DuWQxaFwe&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国黑龙江省哈尔滨市发生濒死病猪遭非法屠宰和销售的事件，中国国务院食品安全委员会办公室等四个部门约谈哈尔滨市政府主要负责人，要求彻查事件，严惩违法犯罪行为。
 
@@ -401,30 +407,6 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 事件曝光后，哈尔滨市政府成立联合调查组，并控制相关责任人、查封涉事场所。
 
 標籤：哈尔滨、非法屠宰、food safety、猪肉
-
-
----
-### 智利森林大火酿138死 前消防员等七人被判监至少20年
-
-*2026-12-19 15:31｜8world*
-
-摘要：智利法院18日裁定7名前消防员及林业官员涉2024年严重森林大火纵火罪成，判监20年至38年。
-
-这场智利史上死亡人数最多的森林大火造成138人死亡、逾2万人无家可归，重创多个中部沿海城市。
-
-法院认定被告蓄意纵火致死并参与犯罪组织；另2名被告无罪，7人是否上诉尚不清楚。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_at_3.31.37_pm.png?w=1200&ssl=1&quality=75" alt="智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）"></div>
-
-智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）
-
-智利法院星期五（18日）裁定七名前消防员及林业官员纵火罪名成立，分别判处20年至38年监禁。七人涉及2024年2月造成138人死亡的严重森林大火。 英国广播公司（BBC）报道，这场火灾是智利史上死亡人数最多的森林大火，重创中部沿海城市维尼亚德尔马、瓦尔帕莱索及附近的基尔普埃，造成超过两万人无家可归。 经过长达45天的审讯，瓦尔帕莱索法院裁定七名被告蓄意纵火导致他人死亡，并参与犯罪组织。检方原本要求判处终身监禁，但法院没有采纳，另外两名被告则获判无罪。 目前尚不清楚七人是否会上诉。 调查人员早前怀疑，部分被告纵火是为了赚取更多加班费；检察官奥索尔丹则指出，另一些人似乎对纵火着迷，甚至将放火视为生活方式。 检方表示，案发时有多处火点几乎同时出现，强风和高温令火势迅速蔓延。调查人员也曾在其中一名嫌犯家中发现疑似用于纵火的材料。 这场大火是本世纪全球第二严重的森林火灾，仅次于2009年澳大利亚维多利亚州造成超过170人死亡的林火。
-
-標籤：消防员、firefighter、蓄意纵火、set fire、智利、chile
 
 
 ---
@@ -480,10 +462,6 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F01%2Fmy-ezgif.com-avif-to-png-converter.png%3Fitok%3DOsCq4-JH&q=75" alt="MyRepublic店面。（图：MyRepublic）"></div>
-
-MyRepublic店面。（图：MyRepublic）
-
 本地再有公司传出网络安全事故。电信公司MyRepublic发生个人资料外泄事件，受影响的资料包括客户姓名、身份证号码、电话号码和电邮地址。另有少于20名客户上传的文件外泄。
 
 MyRepublic答复亚洲新闻台CNA询问时表示，事故发生在12月14日，公司立即采取行动，并在当天控制住资料外泄情况。
@@ -507,8 +485,6 @@ MyRepublic表示，公司非常重视保障客户资料安全的责任，并正�
 网安局也说遭遇网络安全事件的机构可拨打网络安全韧性中心（Cyber​​ Resilience Centre）经营的热线6890-9555。当局可提供初步建议与协助。
 
 机构及公众也可查阅电脑紧急反应组发布的公告，获取防范网络威胁的实用指导。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 標籤：网络安全事故、cybersecurity、个人资料、personal information、MyRepublic、个人资料保护委员会
 
@@ -598,10 +574,6 @@ Seedly透露，星期二发现其系统遭未经授权访问，已在同一天�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_11.57.33.jpeg%3Fitok%3DAs_yMmhL&q=75" alt="Seedly昨天发声明透露系统遭入侵。（图：Seedly网站）"></div>
-
-Seedly昨天发声明透露系统遭入侵。（图：Seedly网站）
-
 理财平台Seedly也传出网络安全事故。其系统遭入侵，包括用户姓名、电邮、银行和保险账号等个人资料可能外泄。
 
 Seedly昨天（18日）在网站上发声明说，星期二（15日）发现其系统遭未经授权访问，已在同一天采取措施控制事态。
@@ -636,10 +608,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，将同F15SG和F3
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Frsaf_first_f-35b_fighter_aircraft.jpg%3Fitok%3DztoNd_sQ&q=75" alt="我国空军首架F-35B型战斗机正式亮相。（图：国防部）"></div>
-
-我国空军首架F-35B型战斗机正式亮相。（图：国防部）
-
 我国空军首架F35B型战斗机正式亮相。这标志着我国F35战斗机计划迎来重要里程碑，也是组建未来战斗机机队的重要一步。
 
 国防部今天（19日）发文告表示，首架F35B型战斗机的亮相仪式，在美国得克萨斯州沃思堡（Fort Worth）的洛克希德·马丁公司生产设施举行，由我国空军部队总长范瑞祥少将主持。
@@ -653,12 +621,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 我国空军也将有机会同其他使用F35战斗机的国家进行交流和联合训练，促进专业交流和相互学习。
 
 国防部表示，我国F35战斗机计划稳步推进，体现了新加坡和美国长期且互惠互利的防务伙伴关系。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：国防部、新加坡空军部队、战斗机、F-35B、F-35B型战斗机、F-35
 
@@ -678,8 +640,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fmoneymax.png%3Fitok%3DA4qZQLO9&q=75" alt="银丰金融当店（截图：银丰金融网站）"></div><p align="center"><em>银丰金融当店（截图：银丰金融网站）</em></p>
-
 本地金融服务集团银丰金融（MoneyMax Financial Services）发生网络安全事故，部分服务器遭未经授权访问。集团正调查是否有个人资料外泄。
 
 银丰金融昨天（18日）表示，集团星期三（16日）得知发生网络安全事故后，立即采取应对措施，保护系统并防止系统进一步遭入侵。
@@ -691,12 +651,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 集团目前正调查储存在受影响服务器上的个人资料是否遭盗取。初步评估显示，事故并未对集团的业务和营运造成重大影响。
 
 集团也提醒所有利益相关者保持警惕，提防来历不明的电邮、简讯或电话，并谨慎回应任何索取个人或财务资料的要求。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：银丰金融、MoneyMax、网络安全事故、个人资料
 
@@ -729,12 +683,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 《8视界新闻网》早前报道，由于圣诞节和元旦假期适逢年底学校假期，移民与关卡局预计从下个星期四（24日）到明年1月4日，兀兰和大士关卡将持续出现交通拥堵的情况。
 
 移民与关卡局建议旅客在出发前先查看交通状况，并关注当局的Facebook专页，以获取最新消息。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：新加坡、Singapore、兀兰关卡、大士关卡、通关、ica
 
@@ -800,12 +748,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 陈杰豪也呼吁公众将这些防诈骗资讯分享给亲友，帮助他们识破原本可能信以为真的骗局。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：网络安全事故、cybersecurity、骗局、online scam、个人资料、personal data、一文看懂
 
 
@@ -824,10 +766,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscammers%2520bts%2520concert%2520tickets.jpg%3Fitok%3DCtaAcXKD&q=75" alt="骗子利用视频通话的屏幕共享功能，盗取防弹少年团演唱会门票。（图：新加坡警察部队）"></div>
-
-骗子利用视频通话的屏幕共享功能，盗取防弹少年团演唱会门票。（图：新加坡警察部队）
-
 有骗子假扮买家，利用视频通话的屏幕共享功能盗取防弹少年团（BTS）演唱会门票。警方表示，自上个星期一（7日）以来，已经接获至少五起相关案件的通报，损失金额至少达5000元。
 
 警方今天（19日）凌晨发文表示，骗子假扮有意购买门票的买家，说服受害者在视频通话时使用屏幕共享功能，以证明他们的Ticketmaster账户内确实有演唱会门票。
@@ -839,12 +777,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 骗子利用屏幕共享功能 盗取BTS演唱会门票
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscamshield_bts_concert_tickets.png%3Fitok%3D2nx8XI9I&q=75" alt="骗子利用屏幕共享功能 盗取BTS演唱会门票"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：警方、新加坡警察部队、防弹少年团、BTS、ticketmaster
 
@@ -870,12 +802,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 马来西亚一名25岁男子开车时癫痫发作，失控撞上汉堡摊及两辆交通工具，清醒后却遭民众误指吸毒并殴打，警方已逮捕三名涉案人士。 《中国报》报道，事件于星期四（17日）上午约11点40分，在槟城清洁海滨路（Jalan Pantai Bersih）一家洗衣店附近发生。 现场冲突被拍下并上传社交媒体，引起关注。 视频显示，男子被数名民众包围，有人指责他超速驾驶。 男子解释自己当时已经失去意识，但未获众人谅解。期间，数名男子斥责他若撞死人该怎么办，并要求他道歉，甚至有人出手打他的头，一名女子也掌掴他。 根据报案记录，来自新邦安拔的男子是一名太阳能技术员。他清醒后被人拉出车外，随即遭三人袭击，包括一名持对讲机的男子、一名女子及一名使用电缆的男子。 男子的朋友及时介入制止冲突，并召来救护车，将他送往诗布朗再也医院治疗。 威北警区主任安努亚证实警方已接获投报，并逮捕三名年龄介于30至45岁的男女协助调查。 警方将以持武器或以危险方式蓄意伤人调查此案，初步相信冲突是男子驾驶时癫痫发作所引起。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：癫痫、Epilepsy、毒驾、摊位、围殴、beaten up
 
 
@@ -899,12 +825,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 涉嫌组建犯罪团伙，招募印尼人作为俄罗斯充当战斗人员。（图： 印尼国家警察公共关系处）
 
 一名30多岁的印尼男子原以为获得俄罗斯政府机构或大型企业的工作机会，没想到赴俄后竟被派往俄乌战争前线。 亚洲新闻台CNA报道，男子摩西（化名）表示，他今年5月透过社交平台接触招募人员，对方承诺提供月薪4000万印尼盾（约2827新元），条件是须接受一个月的军事训练。 他6月抵俄后，却在没有翻译的情况下签下一份俄文军方合约，随后被送往训练营。 摩西说，直到被送进军营，他才发现自己已成为俄罗斯军人。 他说，他当时已无法退出，为了自身安全，只能一边服从安排，一边尝试联系印尼大使馆。他11月受访时身在乌克兰东部，过去两个月主要负责运输物资及挖掘掩体等非作战任务，但仍面临无人机袭击的风险。 印尼警方正在调查涉嫌招募国民赴俄参战的人口贩运网络，已处理五起案件，涉及58名受害者，并确认13名嫌犯。 警方指出，招募者通常透过社交媒体及招聘广告，以高薪、奖金及后勤、保安等民间职位诱骗求职者，部分人仅接受约一个月训练便被送往战区。 类似情况也出现在菲律宾、巴西、斯里兰卡及尼泊尔等国，引发外界关注外国公民被诱骗参战及相关法律问题。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：俄罗斯、Russia、印尼、Indonesia、菲律宾、巴西、斯里兰卡、尼泊尔
 
@@ -945,12 +865,6 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 宋卡府星期二（15日）也发生一起火车与学生接送客货车相撞的事故，造成一人死亡、三人受伤。
 
 事发铁路道口设有自动栏杆，但闭路电视画面显示，客货车当时绕过栏杆驶入铁轨。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：泰国、宋卡府、铁路道口、火车事故、railway accident
 
@@ -994,12 +908,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 一名 52 岁邻居说，案发当晚凌晨约 1 点，曾先后听见两声尖叫，相隔约两三分钟。当时他曾外出查看，但未发现异常便以为自己听错，如今怀疑尖叫声可能与命案有关。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：谋杀、murder、虐杀、勒颈、砸破头、strangled、hit in the head、death、少女、20岁
 
 
@@ -1030,12 +938,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 除了国内政治局势，菲律宾的政治变化也受到美国及中国关注，尤其是马尼拉在南中国海问题上的立场。 菲律宾宪法规定，总统只能担任一届即六年任期。报道指出，小马可斯可能希望下一任总统是政治盟友，以避免自己日后遭到政治报复。 杜特尔特执政期间，菲律宾外交政策倾向中国。不过，小马可斯2022年上台后，政府对中国在争议海域的主张采取更强硬立场，同时加强与美国及其盟友的防务关系；美国与菲律宾是共同防御条约伙伴。 这项外交路线也影响菲律宾民众对中国的看法。近年来，菲律宾民众对中国的不信任日益加深，但这种情绪并未削弱杜特尔特家族在部分民众中的支持度。 孔特雷拉斯指出，民调一再显示菲律宾民众不信任中国，但在评估政治候选人时，外交立场未必是他们考虑的主要因素。 他说，菲律宾选民投票时往往更看重政治人物本身，而非政策议题。 贝莱诺则认为，菲律宾在美国与中国之间反复调整外交立场，导致政策缺乏延续性，部分发展计划被搁置，国家发展及外交政策也因此缺乏明确方向。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：杜特尔特、莎拉、Sara Duterte、菲律宾、政局、一文看懂
 
 
@@ -1051,12 +953,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 地震没有引发海啸，当局也没有接到人命伤亡或建筑物损毁的报告。
 
 印尼气象、气候和地球物理局表示，地震发生在雅加达时间下午2点06分，也就是新加坡时间下午3点06分，震中位于东努沙登加拉省外海，震源深度为104公里。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：地震、earthquake、峇厘岛
 
@@ -1081,12 +977,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 马国当局检测到部分网络攻击源于乌克兰。（图：星报）
 
 马来西亚首相安华说，马国银行和金融机构、政府机构及私人企业每个月面对数万次网络攻击，这些攻击的来源地包括乌克兰。马国《星报》报道，安华今天（18日）在雪州一座回教徒完成祷告后，透露上述消息。他说，美国、欧洲多国以及新加坡近期也成为网络攻击的目标，但要追查这些攻击的真正来源并不容易。他表示，国家安全理事会早前已召集内政部、武装部队、军方网络安全部门及国家网络安全局等单位开会，商讨加强网络防御。安华透露，银行、金融机构、政府部门及私人企业每个月都面对数以万计的网络攻击，但大部分都被拦截。虽然不能排除数据外泄的可能性，但整体情况仍受到控制。他提醒民众提高警惕，勿轻信冒用国家领袖姓名或照片的诈骗信息，尤其在人工智能及社交媒体技术日益普及的情况下，更应先核实消息真伪。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：网络攻击、cyberattack、乌克兰、欧洲、美国、新加坡、马来西亚
 
@@ -1114,13 +1004,31 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 公司也转达男子家属的回应。家属表示，尽管男子有“神经多样性“（neurodivergence）的问题，但这并不能成为有关行为的理由，并为事件向受影响的乘客及所有因此感到不安的人士致以诚挚歉意。 金务大说，公司得知事件后，已与男子家属保持联系。公司接下来将会密切监督男子，并安排专业评估、辅导及行为支援。 作为雇主，公司非常重视工作场所安全，并会提供内部支援，确保妥善处理此事。 网上日前流传一段视频，马国一名男子在轻快铁列车上不断触摸邻座男乘客的腿部，甚至捏对方的大腿，被触碰的男子随后起身，换到其他座位。 视频曝光后引起热议，有网民指涉事男子疑似曾多次在轻快铁列车上骚扰其他乘客。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：Gamuda、金务大、特需员工、摸大腿、轻快铁、吉隆坡
+
+
+---
+### 智利森林大火酿138死 前消防员等七人被判监至少20年
+
+*2026-12-19 15:31｜8world*
+
+摘要：智利法院18日裁定7名前消防员及林业官员涉2024年严重森林大火纵火罪成，判监20年至38年。
+
+这场智利史上死亡人数最多的森林大火造成138人死亡、逾2万人无家可归，重创多个中部沿海城市。
+
+法院认定被告蓄意纵火致死并参与犯罪组织；另2名被告无罪，7人是否上诉尚不清楚。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_3.31.37_pm.png%3Fitok%3DVqSDkkhG&q=75" alt="智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）"></div>
+
+智利森林大火后，公园管理员清理道路。（图：法新社/Pablo Vera）
+
+智利法院星期五（18日）裁定七名前消防员及林业官员纵火罪名成立，分别判处20年至38年监禁。七人涉及2024年2月造成138人死亡的严重森林大火。 英国广播公司（BBC）报道，这场火灾是智利史上死亡人数最多的森林大火，重创中部沿海城市维尼亚德尔马、瓦尔帕莱索及附近的基尔普埃，造成超过两万人无家可归。 经过长达45天的审讯，瓦尔帕莱索法院裁定七名被告蓄意纵火导致他人死亡，并参与犯罪组织。检方原本要求判处终身监禁，但法院没有采纳，另外两名被告则获判无罪。 目前尚不清楚七人是否会上诉。 调查人员早前怀疑，部分被告纵火是为了赚取更多加班费；检察官奥索尔丹则指出，另一些人似乎对纵火着迷，甚至将放火视为生活方式。 检方表示，案发时有多处火点几乎同时出现，强风和高温令火势迅速蔓延。调查人员也曾在其中一名嫌犯家中发现疑似用于纵火的材料。 这场大火是本世纪全球第二严重的森林火灾，仅次于2009年澳大利亚维多利亚州造成超过170人死亡的林火。
+
+標籤：消防员、firefighter、蓄意纵火、set fire、智利、chile
 
 
 ---
@@ -1138,7 +1046,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_160444.png?w=1200&ssl=1&quality=75" alt="日美联合巡逻中。（图：共同社）"></div><p align="center"><em>日美联合巡逻中。（图：共同社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_160444.png%3Fitok%3DlJuRkUqv&q=75" alt="日美联合巡逻中。（图：共同社）"></div><p align="center"><em>日美联合巡逻中。（图：共同社）</em></p>
 
 又有一名驻日美军士兵涉嫌酒驾被捕。他可能违反驻日美军早前修订的非执勤时间行为准则，引发外界对新措施成效的质疑。
 
@@ -1153,12 +1061,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 美军和冲绳市警方昨天（18日）深夜到今天（19日）凌晨，在当地街区展开新规定实施以来的首次日美联合巡逻。日本外交部副部长堀井岩也参与了巡逻。
 
 冲绳县警方也在当地道路设卡检查，涉事美军士兵就是在接受检查时被捕的。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：美军士兵、酒驾、冲绳、Okinawa
 
@@ -1178,7 +1080,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/16/ezgif.com-webp-to-jpg-converter-7.jpg?w=1200&ssl=1&quality=75" alt="美国白宫。（图：路透社）"></div><p align="center"><em>美国白宫。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F16%2Fezgif.com-webp-to-jpg-converter-7.jpg%3Fitok%3DRmJDSacl&q=75" alt="美国白宫。（图：路透社）"></div><p align="center"><em>美国白宫。（图：路透社）</em></p>
 
 美国进一步收紧针对索马里移民的政策，超过4000名尚未取得美国合法永久居民身份的索马里难民可能被驱逐出境。
 
@@ -1193,12 +1095,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 美国国土安全部早前已撤销索马里公民的临时保护身份。
 
 美国总统特朗普也曾多次公开抨击索马里裔民主党籍联邦众议员奥马尔（Ilhan Omar），并贬低索马里移民为“低智商人士”。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：索马里移民、Somali refugees、驱逐出境、外交政策
 
@@ -1220,7 +1116,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_153212.png?w=1200&ssl=1&quality=75" alt="南美洲国家厄瓜多尔发生严重洪灾。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_153212.png%3Fitok%3Dk9Pn4FiK&q=75" alt="南美洲国家厄瓜多尔发生严重洪灾。（图：法新社）"></div>
 
 南美洲国家厄瓜多尔发生严重洪灾。（图：法新社）
 
@@ -1239,12 +1135,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 联合国世界气象组织指出，今年的厄尔尼诺现象是自1950年有现代记录以来最强的一次。
 
 根据厄瓜多尔国家风险管理部门的数据，自8月29日以来，厄尔尼诺现象引发的相关灾害已在全国造成74人死亡。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：厄瓜多尔、洪灾、floods、紧急状态
 
@@ -1266,7 +1156,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/04/063_2303474600.jpg?w=1200&ssl=1&quality=75" alt="美国白宫。（图：法新社）"></div><p align="center"><em>美国白宫。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F063_2303474600.jpg%3Fitok%3DIZDh9m27&q=75" alt="美国白宫。（图：法新社）"></div><p align="center"><em>美国白宫。（图：法新社）</em></p>
 
 据报道，美国白宫绕过国会审批程序，批准向以色列出售总值60亿美元的武器。
 
@@ -1279,12 +1169,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 国务院也重申，美国对以色列安全的承诺坚定不移，有关武器将用来补充以色列多年来在对抗哈马斯、黎巴嫩真主党及其他伊朗支持的势力时所消耗的武器库存。
 
 以色列新任总理艾森科特将在下星期二（22日），到美国佛罗里达州海湖庄园同总统特朗普举行会晤。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：以巴冲突、以色列、巴勒斯坦、哈马斯、Israel、Palestinian、Hamas、美国白宫、arms sales
 
@@ -1304,10 +1188,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_3.png%3Fitok%3DTEDwF12X&q=75" alt="法国这个周末预计将举行新一轮大规模示威活动。（图：法新社）"></div>
-
-法国这个周末预计将举行新一轮大规模示威活动。（图：法新社）
-
 法国这个周末预计将举行新一轮大规模示威活动，当局将在全国部署七万名执法人员维持秩序，防止两个月前的骚乱和抢掠事件重演。
 
 《法新社》报道，由于这个周末是圣诞节前的最后一个购物周末，商家担心生意受到影响。法国内政部长努内兹宣布，禁止在各城市的市中心和购物商场附近举行示威活动。
@@ -1317,12 +1197,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 报道说，法国明年将举行总统选举，国内民怨日益升温，学生、工会和黄背心运动成员纷纷举行示威活动，抗议生活费高涨。
 
 虽然大部分示威以和平方式进行，但10月17日的示威演变成骚乱，多个城市的市政厅遭到攻击、商店遭掠夺，汽车也被纵火焚烧。警方也因为涉嫌使用过度武力镇压示威者，展开数十项内部调查。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：法国、示威活动、france protest、骚乱、圣诞节
 
@@ -1358,12 +1232,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 我国驻东京大使馆也提醒身在日本的新加坡人保持警惕，密切留意最新消息。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：日本北海道、大地震、日本气象厅、Japan earthquake、hokkaido
 
 
@@ -1396,133 +1264,7 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 安理会成员国这个星期较早时举行第11轮非正式投票，两名热门人选——阿拉伯联合酋长国外交官努赛贝（Lana Nusseibeh）和哥斯达黎加前副总统格林斯潘（Rebeca Grynspan），都未能获得安理会五个常任理事国的一致支持。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：Antonio Guterres、联合国、安全理事会、联合国秘书长
-
-
----
-### 【一文看懂】亚洲医疗旅游竞争升温 马泰韩抢客 新加坡如何定位？
-
-*2026-12-19 08:25｜8world*
-
-摘要：新柔地铁和海外保健储蓄计划扩展在望，跨境求医或更便利；亚洲医疗旅游竞争持续升温。
-
-马来西亚、泰国和韩国分别以低价地缘、医疗养生配套及韩流医美吸引国际病患，并带动旅游消费。
-
-海外求医虽可能较便宜，但须评估医疗品质、额外费用、术后护理、保险和跨境纠纷风险。
-
-新加坡难以靠价格竞争，转向高端专科治疗；公共医疗仍优先照顾本地居民。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F15%2Fistock-155388326.jpg%3Fitok%3D7bsOb1eo&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-随着新柔地铁预计明年启用，加上我国计划扩大海外保健储蓄计划，让符合条件的国人在马来西亚指定医疗机构接受部分影像检查时使用保健储蓄，跨境求医有望更加便利。
-
-放眼亚洲，马来西亚、泰国和韩国也积极发展医疗旅游，凭借价格、专科技术和配套服务吸引国际病患。
-
-亚洲医疗旅游竞争有多激烈？海外求医有哪些风险？新加坡医疗业又如何定位？
-
-所谓医疗旅游（Medical Tourism），是指人们前往其他国家接受医疗服务，涵盖身体检查、牙科、整形美容、生育治疗，甚至癌症治疗和复杂手术等。医疗收费、等候时间和专科技术，都是病患选择出国求医的原因。
-
-马来西亚国家新闻社报道，马国今年上半年接待近89万名医疗旅客，带来17亿4000万令吉的医疗收入。
-
-韩国去年则接待超过201万名外国病患，按年增加约72%，创下历史新高。
-
-泰国也积极推广医疗和养生旅游，目标是在今年创造1250亿泰铢的相关收入。
-
-除了医疗收入，外国病患及陪同家属也能带动住宿、餐饮和交通等消费，为当地旅游业创造商机。
-
-马来西亚凭借相对低廉的医疗收费，以及语言、文化和地理优势，吸引周边国家的病患。除了身体检查，马国也积极推广生育治疗及回教友善医疗服务。
-
-马来西亚医疗旅游理事会指出，印尼是马国今年最大的国际病患来源国，其次是中国、孟加拉和柬埔寨。
-
-亚洲新闻台去年报道，一名44岁的新加坡女子到新山接受全面身体检查，花费约510新元，比在本地接受同类检查便宜近一半。
-
-马国也将今年定为医疗旅游年，进一步推广相关服务。
-
-马来西亚医疗旅游理事会今年11月底也与吉隆坡两家购物商场签署合作备忘录，为符合条件的国际医疗旅客提供购物优惠，希望通过结合医疗、零售及旅游服务吸引更多国际客源。
-
-泰国除了提供整形美容等医疗服务，也结合身体检查、康复护理和养生服务，凭借成熟的旅游业、国际认证医院和医疗签证等配套吸引外国病患。
-
-以曼谷康民国际医院（Bumrungrad International Hospital）为例，医院去年为来自180多个国家的外国患者提供超过60万4000次诊疗服务。
-
-当地也积极争取来自中东地区的高消费病患。泰国旅游局的数据显示，医疗旅客每趟行程平均消费超过10万泰铢，约是一般旅客的两倍。
-
-随着韩流文化风靡全球，韩国的皮肤科和整形美容服务也受到越来越多外国旅客青睐。
-
-韩国去年接待来自201个国家的外国病患，其中中国和日本病患占总人数超过六成。
-
-韩国卫生福利部数据显示，去年约131万名外国病患接受皮肤科诊疗，占外国病患总人数近63%，是最受欢迎的医疗专科，显示韩国皮肤科服务对国际病患具有吸引力。
-
-韩流文化、签证便利措施，以及当时针对整形美容服务实施的退税政策，都是推动外国病患人数增长的因素。
-
-海外医疗收费虽然可能较低，但病患也必须考虑医疗安全、额外开销和后续护理等问题。
-
-美国疾病控制与预防中心指出，各国医疗监管和感染控制标准不尽相同，海外求医主要涉及以下风险：
-
-医疗品质： 医生资质、医疗机构认证及感染控制标准可能存在差异。
-
-额外费用： 医疗配套未必涵盖所有费用，加上机票、住宿和后续治疗，实际开销可能比预期高。
-
-术后并发症： 手术后过早搭飞机可能增加血栓风险，病患回国后若出现并发症，也可能面对后续治疗问题。
-
-医疗纠纷： 各国法律和监管制度不同，跨境追责和索赔可能更加困难。
-
-有意出国求医的人应事先咨询医生、确认保险承保范围，并安排好回国后的复诊和护理。
-
-新加坡曾积极发展医疗旅游，并在2003年推出SingaporeMedicine计划，希望将我国打造为亚洲领先的医疗中心。
-
-不过，我国后来逐渐调整发展方向，新加坡旅游局自2015年起不再公布入境医疗旅客人数及相关医疗消费数据。
-
-亚洲新闻台去年报道，新元走强和医疗成本较高，使我国较难在价格方面同马来西亚和泰国竞争。部分医疗服务在邻国的收费甚至只有新加坡的三分之一。
-
-面对区域竞争，本地私人医疗机构逐渐将重点放在技术要求较高的专科治疗，包括脑神经外科、脊椎手术、心脏专科治疗和癌症质子治疗等。
-
-部分本地医疗集团也通过在海外设立医疗机构，拓展区域业务。
-
-与此同时，我国公共医疗机构仍须优先照顾本地居民的医疗需求。
-
-这意味着，新加坡与积极争取国际病患的马来西亚、泰国和韩国采取不同的发展策略。我国优先满足本地居民的医疗需求，私人医疗业则继续参与区域市场竞争。
-
-对消费者而言，海外求医不能只看价格，医疗品质、安全保障及后续护理同样重要。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：新柔地铁、医疗、medical tourism、马来西亚、泰国、韩国、医疗旅游业、一文看懂
-
-
----
-### 英伟达：获特朗普政府高层官员保证后 才重新委任黄仁勋为首席执行官
-
-*2026-12-19 09:52｜8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F2026-12-03t171414z_1592937089_rc2h0paddkjv_rtrmadp_3_nvidia-ceo-congress.jpg%3Fitok%3D6lJAWz9Y&q=75" alt="黄仁勋。（图：路透社）"></div><p align="center"><em>黄仁勋。（图：路透社）</em></p>
-
-美国晶片巨头英伟达董事会透露，公司是在获得特朗普政府高层官员保证，确认黄仁勋不会对国家安全构成威胁后，才重新委任他为首席执行官。
-
-《路透社》取得英伟达董事会这个月16日致民主党参议员布克的信函。信中透露，黄仁勋上个月12日离职后，董事会部分成员和代表曾同多名政府高官，包括财政部长贝森特，讨论国家和经济安全问题。
-
-到了上个月22日，副总统万斯的国家安全顾问西姆斯（Cliff Sims）告诉董事会代表，让黄仁勋复职不会对国家安全构成威胁。英伟达隔天就宣布黄仁勋复职。
-
-不过，美国参议院反垄断小组委员会首席民主党成员布克（Booker）指出，董事会的信函完全没有提到曾声称促成黄仁勋复职的总统特朗普。他要求同董事会主席会面，并要求英伟达在明年1月3日之前回答17道问题，包括政府官员是否曾暗示黄仁勋不会被追究刑事责任。
-
-另一方面，美国参议院银行委员会主席斯科特也要求中央情报局、司法部、财政部和国务院，保留所有同英伟达、超速国际（Megaspeed）及子公司有关的记录。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-標籤：黄仁勋婚外情、黄仁勋、Jensen Huang、Alice Huang、英伟达、NVIDIA
 
 
 ---
@@ -1537,12 +1279,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。 路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。 当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。
 
 乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。 另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。 当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。 据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。 根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。 中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。 世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。 不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：中东呼吸综合征、MERS、新疆、死亡
 
@@ -1575,12 +1311,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 不过贸易增长还未带动海南经济结构出现根本性转变。今年首九个月，海南经济仅增长1.2%。
 
 经济学家指出，房地产投资和消费疲弱，仍是拖累当地经济的主要因素。未来五年海南力争实现经济年均增长超过6%，并在2035年成为中国对外开放的标杆。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：中国海南、免税、free trade、经济转型
 
@@ -1624,12 +1354,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 这起事件引起不少网民批评男子行为失礼，表示“好丢人”“搭飞机最害怕遇到这种人”。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：香港快运航空、闹事、付费、廉价航空
 
 
@@ -1661,12 +1385,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 鸿海表示，因这起案件已进入司法程序，现阶段不便进一步说明，但目前营运一切正常，并未受此事件影响。
 
 据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币万元（约万新元）。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：台湾、Taiwan、鸿海集团、鸿佰科技、英伟达、晶片、中国、China、香港、Hong Kong
 
@@ -1724,12 +1442,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 目前，武汉儿童医院的专科护理团队也通过远程指导，为当地医护人员提供技术支援，持续跟进男婴的康复情况。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：中国、wuhan、早产儿、先天性疾病、手术
 
 
@@ -1766,12 +1478,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：个资外泄、personal information、information leaking、网络攻击、香港
 
 
@@ -1797,12 +1503,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
 
 外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：华春莹、新闻发言人、外交部、中国
 
@@ -1884,12 +1584,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 
 她坦言，三姐妹过去过于关注自己的生活和家庭，忽略了母亲的处境。她们不禁反思，如果当年能更坚决地劝母亲转行，并为她提供更稳定的经济支持，这场悲剧是否就有可能避免。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：性工作、卖淫、勒毙、单亲妈妈、中国
 
 
@@ -1927,12 +1621,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 检方指，广州华多通过上述方式控制欢聚集团，再通过新加坡的 JOYY 公司辗转投资 6 家公司，最终由注册在英属维京群岛的 TF 公司入主 SHOPLINE 。
 
 检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：台湾、Taiwan、起诉、中国、china investor
 
@@ -1974,12 +1662,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：河北、中国、China、Hebei
 
 
@@ -2010,12 +1692,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：黄金、Gold、Hong Kong、香港
 
 
@@ -2044,10 +1720,48 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 这导致公司股价昨天闭市下跌6.2%，费城半导体指数只微升0.1%，远低于前两个交易日累计的15.2%涨幅。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_mailing_graphic_1.png?w=1200&ssl=1&quality=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_app_graphic_1.png?w=1200&ssl=1&quality=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/news_telegram_graphic-1.png?w=1200&ssl=1&quality=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：华尔街股市
+
+
+---
+### 受美国限晶措施冲击 本地三大银行市值蒸发570亿元
+
+*2026-12-18 23:18｜8world*
+
+摘要：美国收紧晶片出口限制，引发市场对本地银行数据中心贷款风险的担忧，三大银行的市值自11月中旬以来共蒸发440亿美元（约570亿新元）。
+
+银行股大幅下挫，导致海峡时报指数濒临熊市，有分析师认为抛售压力可能持续到明年初。
+
+不过，也有分析师认为，相关贷款风险仍在可控范围内，银行股下跌反而带来投资机会。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F08%2Fscreenshot_2026-10-08_230848.png%3Fitok%3DWnWIlk-v&q=75" alt="本地三大银行 。（图：CNA/Jeremy Long）"></div>
+
+本地三大银行 。（图：CNA/Jeremy Long）
+
+美国收紧晶片出口限制，引发投资者的担心，特别是本地银行向东南亚数据中心开发商发放贷款的风险。三大银行市值自11月中旬以来，已蒸发超过570亿元。
+
+自11月18日以来，星展集团股价已下跌约11.41%、华侨银行下跌约11.17%、大华银行下跌约7.25%。
+
+三大银行股价齐齐下滑，这也导致海峡时报指数濒临熊市。
+
+今天（18日）闭市时，三大银行股价起落参半。星展集团下跌0.44%，报59.30元；华侨银行上涨0.66%，报24.34元；大华银行上涨0.78%，报33.51元。
+
+根据彭博社的报道，本地三大银行此前是东南亚数据中心蓬勃发展的主要受惠者，也是为数据中心相关企业牵头安排最多银团贷款的银行。
+
+花旗集团分析师指出，从2024年1月至2026年8月的高峰，本地银行股的市盈率上涨超过一倍。 如今银行股遭抛售，标志着过去的强劲走势出现逆转。
+
+分析师也认为，随着投资者重新评估银行的盈利前景，抛售压力可能持续到明年初。
+
+不过，摩根士丹利（Morgan Stanley）分析师认为，美国晶片出口限制对东南亚和香港银行构成的风险仍在可控范围内。
+
+数据显示，数据中心贷款占星展银行和大华银行贷款总额的比重不到2%，华侨银行则约为3%。
+
+华侨银行表示，绝大部分数据中心相关风险敞口涉及美国超大规模云服务供应商。星展银行则预计，正在筹备的融资项目不会受到显著影响。
+
+不过，摩根大通认为，随着股息收益率提高，风险与回报的关系也变得更具吸引力，这轮抛售带来了投资机会。
+
+標籤：星展银行、DBS、大华银行、UOB、华侨银行、OCBC、市值蒸发

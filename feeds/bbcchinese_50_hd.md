@@ -26,6 +26,8 @@
 
 北京的提前點映場次（即正式公映前在個別地方電影院放映）突然停止網上售票，目前全市已沒有任何點映場次可供購票。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
+
 北京、上海和深圳的多家電影院向BBC證實，這部原定於12月31日在中國正式上映的電影，本週末所有提前點映場次均已取消，票款也已退還。
 
 北京一家電影院表示，他們於週五晚上接獲取消放映的通知。所有受訪電影院均未透露取消的原因。
@@ -78,11 +80,9 @@ BBC已聯絡傳奇影業（Legendary Entertainment）尋求回應。該公司旗
 
 馬姆達尼說：「他在紐約度過的歲月充滿了愛，卻在人生最後一刻遭到如此殘酷的對待，這將永遠令我深感悲痛。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
-
 「但願他曾知道自己為這座城市帶來了多大的影響。但願我們曾讓他知道，我們有多愛他。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pv4q78.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席"></div><p align="center"><em>音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv4q78.jpg.webp&q=75" alt="音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席"></div><p align="center"><em>音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席</em></p>
 
 梁傑財的部分家人，包括他11歲的兒子，從中國趕赴美國，出席週五的追悼會。
 
@@ -96,7 +96,7 @@ BBC已聯絡傳奇影業（Legendary Entertainment）尋求回應。該公司旗
 
 紐約州總檢察長詹樂霞（Letitia James）和康涅狄格州總檢察長湯偉麟（William Tong）也在追悼會上發言。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps8brs.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
 
 兩名分別為17歲和13歲的少年因梁傑財之死被控謀殺罪，其中13歲的少年在案發時年僅12歲。
 
@@ -208,7 +208,7 @@ BBC已聯絡傳奇影業（Legendary Entertainment）尋求回應。該公司旗
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56d4%2Flive%2F16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75" alt="一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
@@ -358,6 +358,8 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
+
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
 共和黨參議員莫雷諾（Bernie Moreno）也認同稱，美國不能冒險讓其公司成為「掠奪性、並由中國國有企業大規模補貼、一心要摧毀我們經濟的對手」。
@@ -381,6 +383,8 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 *2026-12-18 07:45｜伊旺·薩默維爾（Ewan Somerville）*
 
 英國首相公布十年計劃：廢上議院改民選參議院、限制兒童手機、大舉興建社會住宅、免費巴士與能源公有化，誓言讓英國重拾方向。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 圖像加註文字， 首相在東倫敦發表講話，闡述了他的十年計劃，隨後向議會提交了一份聲明。
 
@@ -506,7 +510,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 少女案件的下一次聆訊定於1月11日舉行。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5f40%2Flive%2Fd0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg.webp&q=75" alt="倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）"></div><p align="center"><em>倫敦一場室內集會上，貝安德身穿黑色西裝和淺藍色敞領襯衫，在觀眾面前發表演說時，一邊做著手勢，一邊顯得精神抖擻（17/12/2026）</em></p>
 
 另外兩名涉嫌施襲者分別是17歲和13歲的少年，兩人均被控謀殺罪。
 
@@ -534,7 +538,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 圖像加註文字， 紐約市警察在梁傑財治喪處外部署警力。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps8brs.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」</em></p>
 
 梁傑財的表弟吳繼明（Jimmy Wu）形容這名中國移民是「一名勤奮工作的廚師、慈愛的父親、盡責的丈夫，以及有責任感的兒子」。
 
@@ -668,8 +672,6 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 
 牌照費金額可以由獨立機構制定，也可以由政府直接決定。在英國，文化大臣會在與BBC協商後決定收費金額。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
-
 為因應逃避繳交牌照費的情況日益增加，部分國家已改革收費方式。
 
 意大利自2016年起，透過家庭電費帳單徵收牌照費。只要該家庭有電力供應合約，當局便假設其擁有電視機，除非住戶自行聲明並無擁有。
@@ -779,8 +781,6 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 她寫道，布朗隨即對她連番爆粗。他說：「你叫我白癡？你才是白癡，你這個女人。」
 
 她說，當她告訴布朗，自己想跟他談談中國之行時，布朗邀請她到他的辦公室，並威脅要殺死她。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
 
 她寫道：「到了這個時候，我身上已經沾了不少市長的口水。」
 
@@ -1088,8 +1088,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
-
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
 值得注意的是，美中貿易休戰安排將於明年1月10日到期。目前雙方亦未宣布延長即將到期的貿易休戰安排。
@@ -1171,8 +1169,6 @@ Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製�
 Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
@@ -1292,8 +1288,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
-
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
@@ -1388,8 +1382,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
-
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
 
 新加坡國立大學政治學副教授莊嘉穎也認為，接機與否雖然具有象徵意義，但不應將其等同於實際外交成果。
@@ -1469,8 +1461,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1830,8 +1820,6 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
-
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
 在追尋答案的過程中，她提出的訴訟也帶出一系列更棘手的問題，涉及青少年精神健康、校園安全，以及父母未能履行對子女的照顧責任時，應承擔怎樣的法律責任。
@@ -2030,8 +2018,6 @@ Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長�
 
 競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
-
 不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
 
 克拉克的言論也受到其他人工智能專家的質疑。
@@ -2085,8 +2071,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 然而，他們走進的是一個灰色地帶：有些中介聲稱可以利用人脈關係，幫求職者進入國有企業（國企），並以此收取費用。事實上，如果中介確向國企支付費用以換取職位，這屬於違法行為。但對家長來說，這類服務看起來就像是花錢託人打通門路。小曬也以為自己找到了一條「捷徑」。在中國競爭激烈的就業市場中，求助人脈、花錢打通門路，是不少求職者和家庭會考慮的途徑。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -2276,8 +2260,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75" alt="音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
 Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶動綠營在全台灣的選情，也讓更多人認識她所支持的政治人物。
@@ -2443,8 +2425,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 「這有力地反映出全球機遇的版圖正在如何改變。」《非洲青年調查》的創辦人及委託人伊沃·伊奇科維茨（Ivor Ichikowitz）說。
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -2770,8 +2750,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
-
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75" alt="餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
@@ -3084,8 +3062,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
-
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5735%2Flive%2Faa1c48f0-ef18-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="一張合成圖片展示克柔伊接受生理年齡檢測的情況。左側是GlycanAge檢測結果，主要評估免疫系統指標。置中影像：克柔伊身穿黑色運動上衣及運動緊身褲，站在一部身體成分分析儀上，測量肌肉、骨骼及脂肪比例。旁邊有一名身穿白色襯衫及深色長褲的臨床醫護人員。右側顯示Whoop穿戴式追蹤裝置的檢測結果，估計她的生理年齡為41.4歲，比實際年齡年輕1.4歲。結果以黑色背景呈現，生理年齡數字外圍有一個綠色圓圈，螢幕底部顯示老化速度為1.0。"></div><p align="center"><em>一張合成圖片展示克柔伊接受生理年齡檢測的情況。左側是GlycanAge檢測結果，主要評估免疫系統指標。置中影像：克柔伊身穿黑色運動上衣及運動緊身褲，站在一部身體成分分析儀上，測量肌肉、骨骼及脂肪比例。旁邊有一名身穿白色襯衫及深色長褲的臨床醫護人員。右側顯示Whoop穿戴式追蹤裝置的檢測結果，估計她的生理年齡為41.4歲，比實際年齡年輕1.4歲。結果以黑色背景呈現，生理年齡數字外圍有一個綠色圓圈，螢幕底部顯示老化速度為1.0。</em></p>
@@ -3244,8 +3220,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
-
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
 
 斯科利表示，外出飲酒前較理想的餐點選擇是全麥意大利麵（意粉）。由於其纖維含量高、消化速度較慢，因此能減緩酒精的吸收。
@@ -3321,8 +3295,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 已有強力的證據顯示，重新定義人生事件可以有效地影響結果，就像我在我的作品《期望效應》（The Expectation Effect）一書中也探討過這一點。
 
 不妨參考有關探討人類對壓力態度的研究，「如果你將焦慮重新詮釋為興奮，你的表現會更好，你也會感到比較良好，」密西根大學研究員、即將就任耶魯大學心理學助理教授的米凱拉·羅德里格斯（Micaela Rodriguez）表示。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75" alt="在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
 
 重新評估壓力甚至能影響我們的生理：如果我們將焦慮視為一種能量的徵兆，在經歷壓力事件後，心臟將會恢復得更快。
 

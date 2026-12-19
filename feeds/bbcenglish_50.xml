@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T10:38:08+00:00</updated>
+  <updated>2026-12-19T11:42:40+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -51,14 +51,24 @@
     <published>2026-12-19T00:27:37+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Release of new Epstein files faces uncertain path even with new law, legal experts say</title>
-    <updated>2026-12-19T03:33:24+00:00</updated>
-    <content type="html"><![CDATA[<p>The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Three dead in house fire in Londonderry</title>
+    <updated>2026-12-19T11:35:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.</summary>
-    <published>2026-12-19T03:33:24+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.</summary>
+    <published>2026-12-19T11:35:15+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Nandy's business class flights to World Cup cost £25,000, BBC learns</title>
+    <updated>2026-12-19T11:30:36+00:00</updated>
+    <content type="html"><![CDATA[<p>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.</summary>
+    <published>2026-12-19T11:30:36+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss]]></id>
@@ -91,6 +101,16 @@
     <published>2026-12-19T05:57:02+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Our activist friend got 10 more years in jail and now he's scared we'll forget him</title>
+    <updated>2026-12-18T23:01:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.</summary>
+    <published>2026-12-18T23:01:59+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss]]></id>
     <title>You love your partner, but who wins the fight over where to spend Christmas?</title>
     <updated>2026-12-19T01:09:04+00:00</updated>
@@ -99,6 +119,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>From alternating between families to going separate ways - couples tell us how they're spending it.</summary>
     <published>2026-12-19T01:09:04+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Sunshine and rain for UK this weekend as Storm Diane batters western Europe</title>
+    <updated>2026-12-19T09:38:37+00:00</updated>
+    <content type="html"><![CDATA[<p>It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.</summary>
+    <published>2026-12-19T09:38:37+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss]]></id>
@@ -111,14 +141,14 @@
     <published>2026-12-19T01:58:10+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?</title>
-    <updated>2026-12-18T16:36:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Release of new Epstein files faces uncertain path even with new law, legal experts say</title>
+    <updated>2026-12-19T03:33:24+00:00</updated>
+    <content type="html"><![CDATA[<p>The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.</summary>
-    <published>2026-12-18T16:36:56+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.</summary>
+    <published>2026-12-19T03:33:24+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss]]></id>
@@ -131,16 +161,6 @@
     <published>2026-12-19T10:17:07+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>The Papers: 'Museum state' and 'In the bleak Mid-Windsor'</title>
-    <updated>2026-12-19T05:20:25+00:00</updated>
-    <content type="html"><![CDATA[<p>The government's House of Lords plan and the Royals feature prominently in Saturday's papers.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The government's House of Lords plan and the Royals feature prominently in Saturday's papers.</summary>
-    <published>2026-12-19T05:20:25+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/ckr5gg0g2zj1o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Church gave 'cult' priest licence to abuse, says victim</title>
     <updated>2026-12-19T08:24:04+00:00</updated>
@@ -151,16 +171,6 @@
     <published>2026-12-19T08:24:04+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Our activist friend got 10 more years in jail and now he's scared we'll forget him</title>
-    <updated>2026-12-18T23:01:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.</summary>
-    <published>2026-12-18T23:01:59+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Emotional testimony and an apology: Inside Luigi Mangione’s sentencing</title>
     <updated>2026-12-19T00:16:22+00:00</updated>
@@ -169,16 +179,6 @@
     <link href="https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.</summary>
     <published>2026-12-19T00:16:22+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride</title>
-    <updated>2026-12-18T21:12:38+00:00</updated>
-    <content type="html"><![CDATA[<p>Police Scotland say a 21-year-old woman and a nine-year-old girl were also taken to hospital by ambulance.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Police Scotland say a 21-year-old woman and a nine-year-old girl were also taken to hospital by ambulance.</summary>
-    <published>2026-12-18T21:12:38+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss]]></id>
@@ -271,6 +271,16 @@
     <published>2026-12-19T10:21:17+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Door 'even more closed' on Endrick exit - Mourinho</title>
+    <updated>2026-12-19T11:42:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.</summary>
+    <published>2026-12-19T11:42:40+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss]]></id>
     <title>Muller and Gauld help Vancouver win first MLS Cup</title>
     <updated>2026-12-19T10:38:08+00:00</updated>
@@ -279,16 +289,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.</summary>
     <published>2026-12-19T10:38:08+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Russell leads Bath to record away win at Newcastle</title>
-    <updated>2026-12-18T23:07:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.</summary>
-    <published>2026-12-18T23:07:20+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss]]></id>

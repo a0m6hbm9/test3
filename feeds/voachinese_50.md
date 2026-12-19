@@ -12,17 +12,17 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75" alt="Image 14: 菲律宾副总统萨拉·杜特尔特遭弹劾免职"></div><p align="center"><em>Image 14: 菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 16: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div><p align="center"><em>Image 16: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75" alt="Image 16: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div><p align="center"><em>Image 16: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/c708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 18: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦"></div><p align="center"><em>Image 18: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 18: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦"></div><p align="center"><em>Image 18: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75" alt="Image 20: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 20: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 22: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 22: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 22: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 22: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 24: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会"></div><p align="center"><em>Image 24: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 24: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会"></div><p align="center"><em>Image 24: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会</em></p>
 
-Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.voachinese.com%2Fa%2Fjacky-laing-20261218%2F8237716.html&tw_engaged_ms=2&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797672466193-359247816&tw_session_start=1&twpid=tw.1797672466193.610399561201693153&txn_id=o9g5u&type=javascript&version=2.4.14)Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.voachinese.com%2Fa%2Fjacky-laing-20261218%2F8237716.html&tw_engaged_ms=2&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797672466193-359247816&tw_session_start=1&twpid=tw.1797672466193.610399561201693153&txn_id=o9g5u&type=javascript&version=2.4.14)
+Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.voachinese.com%2Fa%2Fjacky-laing-20261218%2F8237716.html&tw_engaged_ms=1&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797680564313-278116061&tw_session_start=1&twpid=tw.1797680564313.409067047102028707&txn_id=o9g5u&type=javascript&version=2.4.14)Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.voachinese.com%2Fa%2Fjacky-laing-20261218%2F8237716.html&tw_engaged_ms=1&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797680564313-278116061&tw_session_start=1&twpid=tw.1797680564313.409067047102028707&txn_id=o9g5u&type=javascript&version=2.4.14)
 
 
 ---
@@ -174,8 +174,6 @@ TVBS的报道说，涉案人员至少有10人，而且包括管理人员和普�
 
 葬礼美国东部时间早上8点在位于布鲁克林的万寿殡仪馆举行，大批民众前来吊唁。美国之音记者从现场发来消息说，由于吊唁的人数众多，纽约市警局也派员维持秩序并实施道路封闭措施。
 
-> 华人厨师梁杰财的殡葬仪式于12月18日在纽约布鲁克林举行，并开放公众吊唁，不少民众到场表达哀思，送他最后一程。 https://t.co/No2uMiRLut > > — 美国之音中文网 (@VOAChinese) December 18, 2026
-
 在唐纳德·特朗普(Donald Trump)总统批准了马姆达尼提出的签证申请后，梁杰财来自中国的亲属也早就抵达纽约参加他的葬礼。
 
 42岁的梁杰财11月25日在布鲁克林一处地铁站惨遭三名未成年人殴打，于12月4日因伤势过重不治身亡。梁杰财的死亡在美国，特别是华人社区，引发广泛的愤怒。他们举行多场集会，抗议者高喊“我们都是梁杰财”（We are Jacky）的口号，要求改善公共安全、追究责任、加强对亚裔美国人的保护。
@@ -244,7 +242,7 @@ TVBS的报道说，涉案人员至少有10人，而且包括管理人员和普�
 
 2026年12月18日 23:57
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b66d4479-3947-4ea8-b2b4-af01ffa5e67a_cx0_cy6_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 在美国佛罗里达州多拉尔的特朗普多拉尔国家度假村举行的二十国集团(G20)领导人峰会双边晚宴开始前，美国总统唐纳德·特朗普与中国国家主席习近平合影。(2026年12月15日)"></div><p align="center"><em>Image 9: 在美国佛罗里达州多拉尔的特朗普多拉尔国家度假村举行的二十国集团(G20)领导人峰会双边晚宴开始前，美国总统唐纳德·特朗普与中国国家主席习近平合影。(2026年12月15日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb66d4479-3947-4ea8-b2b4-af01ffa5e67a_cx0_cy6_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 在美国佛罗里达州多拉尔的特朗普多拉尔国家度假村举行的二十国集团(G20)领导人峰会双边晚宴开始前，美国总统唐纳德·特朗普与中国国家主席习近平合影。(2026年12月15日)"></div><p align="center"><em>Image 9: 在美国佛罗里达州多拉尔的特朗普多拉尔国家度假村举行的二十国集团(G20)领导人峰会双边晚宴开始前，美国总统唐纳德·特朗普与中国国家主席习近平合影。(2026年12月15日)</em></p>
 
 在美国佛罗里达州多拉尔的特朗普多拉尔国家度假村举行的二十国集团(G20)领导人峰会双边晚宴开始前，美国总统唐纳德·特朗普与中国国家主席习近平合影。(2026年12月15日)
 
@@ -804,7 +802,7 @@ TikTok发言人表示，令人遗憾的是，委员会针对其提出的方案�
 
 美国众议院美国与中共战略竞争特设委员会星期四(12月17日)就如何加强台湾的自卫能力和威慑力量发布一份新的报告，并在报告中提出如何让台湾落实威慑的十项政策建议。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261218151311im_/https:/gdb.voanews.com/03990000-0aff-0242-b6b9-08daa52e6267_cx0_cy10_cw0_w250_r1_s.jpg?w=800&quality=75" alt="资料照片：台湾军队士兵站在F16V战机前，准备进行装载美制AGM-84鱼叉反舰导弹及AIM-120和AIM-9空空导弹的训练。(2022年9月16日)"></div><p align="center"><em>资料照片：台湾军队士兵站在F16V战机前，准备进行装载美制AGM-84鱼叉反舰导弹及AIM-120和AIM-9空空导弹的训练。(2022年9月16日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261218151311im_%2Fhttps%3A%2Fgdb.voanews.com%2F03990000-0aff-0242-b6b9-08daa52e6267_cx0_cy10_cw0_w250_r1_s.jpg&q=75" alt="资料照片：台湾军队士兵站在F16V战机前，准备进行装载美制AGM-84鱼叉反舰导弹及AIM-120和AIM-9空空导弹的训练。(2022年9月16日)"></div><p align="center"><em>资料照片：台湾军队士兵站在F16V战机前，准备进行装载美制AGM-84鱼叉反舰导弹及AIM-120和AIM-9空空导弹的训练。(2022年9月16日)</em></p>
 
 众议院美国与中国共产党战略竞争特设委员会星期四(12月17日)就如何加强台湾的自卫能力和威慑力量发布一份新的报告，报告中并提出如何让台湾落实威慑的十项政策建议。
 
@@ -864,7 +862,7 @@ TikTok发言人表示，令人遗憾的是，委员会针对其提出的方案�
 
 *2026-12-17 15:34｜美国之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217193315im_/https:/gdb.voanews.com/01000000-0a00-0242-2647-08db8d8b79e1_cx0_cy9_cw0_w250_r1_s.jpg?w=800&quality=75" alt="这张未注明日期的照片显示丹尼尔·杜根(右)和他的妻子萨弗林。"></div><p align="center"><em>这张未注明日期的照片显示丹尼尔·杜根(右)和他的妻子萨弗林。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261217193315im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0a00-0242-2647-08db8d8b79e1_cx0_cy9_cw0_w250_r1_s.jpg&q=75" alt="这张未注明日期的照片显示丹尼尔·杜根(右)和他的妻子萨弗林。"></div><p align="center"><em>这张未注明日期的照片显示丹尼尔·杜根(右)和他的妻子萨弗林。</em></p>
 
 一名被控违法为中国军方培训飞行员的前美国海军陆战队员丹尼尔·杜根(Daniel Duggan)经过在澳大利亚多年的司法程序和上诉拉锯之后，已经被引渡回美国受审。
 
@@ -1308,7 +1306,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe9829ffa-e24e-4a92-f299-08df3efe22be_w33_r1.jpg&q=75" alt="Image 16: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤"></div><p align="center"><em>Image 16: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/81494a9a-9cc8-41d7-999b-08df3efe2be5_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 18: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战"></div><p align="center"><em>Image 18: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F81494a9a-9cc8-41d7-999b-08df3efe2be5_w33_r1.jpg&q=75" alt="Image 18: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战"></div><p align="center"><em>Image 18: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战</em></p>
 
 
 ---
@@ -1344,9 +1342,21 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 ---
 ### 美太平洋司令部：朝鲜导弹发射未对美国人员、领土及盟友构成“迫在眉睫的威胁”
 
-*2026-12-16 21:41｜美国之音*
+*2026-12-16 21:41*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217151657im_/https:/gdb.voanews.com/9873a0a4-4e2f-4a14-a354-534ad050ea52_w250_r1_s.jpg?w=800&quality=75" alt="2026年12月16日，在韩国首尔火车站，电视屏幕中播放的新闻节目展示了朝鲜导弹发射的资料画面。"></div><p align="center"><em>2026年12月16日，在韩国首尔火车站，电视屏幕中播放的新闻节目展示了朝鲜导弹发射的资料画面。</em></p>
+下一页
+
+关闭 上一页 下一页
+
+美太平洋司令部：朝鲜导弹发射未对美国人员、领土及盟友构成“迫在眉睫的威胁”
+
+* 美国之音
+
+2026年12月17日 05:41
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F9873a0a4-4e2f-4a14-a354-534ad050ea52_w1023_r1_s.jpg&q=75" alt="Image 9: 2026年12月16日，在韩国首尔火车站，电视屏幕中播放的新闻节目展示了朝鲜导弹发射的资料画面。"></div><p align="center"><em>Image 9: 2026年12月16日，在韩国首尔火车站，电视屏幕中播放的新闻节目展示了朝鲜导弹发射的资料画面。</em></p>
+
+2026年12月16日，在韩国首尔火车站，电视屏幕中播放的新闻节目展示了朝鲜导弹发射的资料画面。
 
 美军太平洋司令部美国东部时间星期三(12月16日)下午发表声明说，获悉朝鲜当天的导弹发射，并正与盟友和伙伴保持密切磋商。声明还表示，根据目前的评估，此次事件不会对美国人员或领土，以及美国的盟友构成“迫在眉睫的威胁”。这是朝鲜一个星期以来第三次发射导弹。
 
@@ -1364,15 +1374,13 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 这是朝鲜一个星期多来的第三次发射活动。朝鲜在12月9日和10日连续两天自平壤一带向东部海域发射短程弹道导弹。当时，太平洋司令部也发出了类似的声明。
 
-標籤：印太、军事、每日要闻
-
 
 ---
 ### 特朗普与习近平会晤前，与高市早苗举行双边会晤，双方重申两国同盟坚定稳固
 
 *2026-12-16 18:32｜美国之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261218112100im_/https:/gdb.voanews.com/eb415ef9-5270-47fb-9433-5b283f13712c_w250_r1_s.jpg?w=800&quality=75" alt="在美国佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团(G20)领导人峰会期间，美国总统唐纳德·特朗普在第二次全体会议上与日本首相高市早苗握手。(2026年12月15日)"></div><p align="center"><em>在美国佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团(G20)领导人峰会期间，美国总统唐纳德·特朗普在第二次全体会议上与日本首相高市早苗握手。(2026年12月15日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261218112100im_%2Fhttps%3A%2Fgdb.voanews.com%2Feb415ef9-5270-47fb-9433-5b283f13712c_w250_r1_s.jpg&q=75" alt="在美国佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团(G20)领导人峰会期间，美国总统唐纳德·特朗普在第二次全体会议上与日本首相高市早苗握手。(2026年12月15日)"></div><p align="center"><em>在美国佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团(G20)领导人峰会期间，美国总统唐纳德·特朗普在第二次全体会议上与日本首相高市早苗握手。(2026年12月15日)</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)星期二(12月15日)在迈阿密与前来美国出席二十国集团(G20)峰会的日本首相高市早苗举行了一场事先并未列上日程的双边会晤。
 
@@ -1588,7 +1596,7 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 *2026-12-11 21:02｜吴心欣*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261212101319im_%2Fhttps%3A%2Fgdb.voanews.com%2F4091ff75-a976-4003-c387-08df3efe370f_w250_r1_s.jpg&q=75" alt="资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)"></div><p align="center"><em>资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261212101319im_%2Fhttps%3A%2Fgdb.voanews.com%2F4091ff75-a976-4003-c387-08df3efe370f_w250_r1_s.jpg&q=75" alt="资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)"></div><p align="center"><em>资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)</em></p>
 
 星期五(12月11日)，日本证实已在北海道部署远程导弹“25式高速滑翔弹”。中国和俄罗斯对此部署提出抗议。不过也有分析人士认为，此项部署是东北亚安全的里程碑事件，预计将对东北亚地区安全带来积极影响。
 
@@ -1786,11 +1794,13 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 关闭 上一页 下一页
 
+德外长访华前夕，德驻台代表强调德台关系不受中国左右
+
 * 郑裕文
 
 2026年12月4日 22:37
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/f0f6bdc1-d024-498f-f1e8-08df3efe22be_cx0_cy4_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 8: 资料照片：德国外交部长约翰·瓦德富尔在马德里与西班牙外长举行联合新闻发布会时发言。瓦德富尔将于12月7日访问中国。(2025年5月26日)"></div><p align="center"><em>Image 8: 资料照片：德国外交部长约翰·瓦德富尔在马德里与西班牙外长举行联合新闻发布会时发言。瓦德富尔将于12月7日访问中国。(2025年5月26日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff0f6bdc1-d024-498f-f1e8-08df3efe22be_cx0_cy4_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：德国外交部长约翰·瓦德富尔在马德里与西班牙外长举行联合新闻发布会时发言。瓦德富尔将于12月7日访问中国。(2025年5月26日)"></div><p align="center"><em>Image 9: 资料照片：德国外交部长约翰·瓦德富尔在马德里与西班牙外长举行联合新闻发布会时发言。瓦德富尔将于12月7日访问中国。(2025年5月26日)</em></p>
 
 资料照片：德国外交部长约翰·瓦德富尔在马德里与西班牙外长举行联合新闻发布会时发言。瓦德富尔将于12月7日访问中国。(2025年5月26日)
 
@@ -1832,13 +1842,27 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 ---
 ### 金正恩结束访华，中朝借此向美国传达什么信息？
 
-*2026-12-03 20:51｜吴心欣*
+*2026-12-03 20:51*
+
+下一页
+
+关闭 上一页 下一页
+
+金正恩结束访华，中朝借此向美国传达什么信息？
+
+2026年12月4日 04:51
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1f5ded46-b0d7-4bcd-98dd-08df3efe2be5_cx0_cy9_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 北京的一个报刊亭展示着一份报纸，头版刊登了中国国家主席习近平在人民大会堂会见朝鲜领导人金正恩的照片。(2026年12月2日)"></div><p align="center"><em>Image 9: 北京的一个报刊亭展示着一份报纸，头版刊登了中国国家主席习近平在人民大会堂会见朝鲜领导人金正恩的照片。(2026年12月2日)</em></p>
+
+北京的一个报刊亭展示着一份报纸，头版刊登了中国国家主席习近平在人民大会堂会见朝鲜领导人金正恩的照片。(2026年12月2日)
 
 朝鲜领导人金正恩星期四(12月3日)结束对中国的首次国事访问。中国外交部表示金正恩的访华之行“圆满成功”。金正恩此行究竟从中国得到了什么？中朝两国是否借此向美国传达了什么信息？
 
 中国外交部发言人毛宁星期四在例行记者会上表示，金正恩此行取得了“圆满成功”。毛宁说，习近平和金正恩“进行了长时间的深入交流，共同为中朝关系作出了顶层设计和战略指引”。
 
 这是金正恩上台以来第七次访华，也是首次对中国进行国事访问。自1982年金正恩的祖父金日成访华以来，这是朝鲜领导人首次以国宾身份访华。
+
+中国给予金正恩盛大待遇
 
 金正恩12月1日抵达北京时，中国最高领导人习近平用天安门广场上的21响礼炮、仪仗队、红地毯以及列队欢呼的儿童来迎接他。这种盛大的礼遇是中国通常用来欢迎国际大国领导人的。
 
@@ -1850,6 +1874,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 康达认为，中国希望借此表达对金正恩本人的尊重，并体现出金正恩以及作为邻国和伙伴的朝鲜在中国眼中的重要性。康达认为，这对金正恩来说意义非同寻常。
 
+金正恩显著提升了国际地位
+
 观察人士普遍认为，这次访华对金正恩来说是一次巨大成功，因为他的国际地位已经得到了显著提升。
 
 华盛顿智库哈德逊研究所(Hudson Institute)中国中心主任余茂春在X上发文指出，北京在一场重大全球峰会前夕给予金正恩隆重接待，“正好给了金正恩梦寐以求的国际地位”。
@@ -1859,6 +1885,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 美国印太事务专家康达认为，金正恩把手中的牌打得非常出色；在很多方面，金正恩堪称乌克兰战争的最大受益者，因为他利用这场战争，彻底打破了此前所面临的国际孤立局面。
 
 康达告诉美国之音：“对他而言，最重要的两个邻国中俄几乎是在竞相争取他的青睐，这意义非同小可。这一切的根源在于：普京决定发动对乌克兰的战争，且俄军准备严重不足；结果，普京不得不转而向金正恩低头求援，甚至开出了极其丰厚的条件，以换取军事物资乃至兵力支持，这彻底改变了整个博弈的格局。”
+
+中朝两国对华盛顿传递了什么信息？
 
 余茂春曾在唐纳德·特朗普(Donald Trump)总统的第一任期内担任国务卿迈克·蓬佩奥(Mike Pompeo)的中国政策规划首席顾问。余茂春在X上发帖指出，朝鲜的核威胁与俄罗斯对乌克兰的战争，是美国最关切的两大国际安全问题，而朝鲜在这两者中都扮演着关键角色。
 
@@ -1883,8 +1911,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 对此，中国问题资深顾问康达告诉美国之音，金正恩对于美国采取的是“欲擒故纵”的手段，美国应该报以反“欲擒故纵”的手法，让金正恩清楚了解，美国对于他和朝鲜，并不是他们想象的那么有兴趣，美国不会任他拿捏。
 
 曹恩净是美国之音华盛顿特区总部韩语组主播兼记者。她是韩语组每周电视节目“华盛顿谈话”的第一位主持人。
-
-標籤：印太、美国、中国、朝鲜半岛局势、每日要闻
 
 
 ---
