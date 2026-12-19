@@ -30,19 +30,19 @@ Cinemas in several Chinese cities have also pulled advance screenings.
 
 
 ---
-### Three dead in Londonderry house fire
-
-*2026-12-19 12:24*
-
-Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
-
-
----
 ### Sydney to host William's environmental Earthshot Prize in 2027
 
 *2026-12-19 13:01*
 
 The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
+
+
+---
+### Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years
+
+*2026-12-19 13:17*
+
+The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
 
 
 ---
@@ -86,27 +86,27 @@ Millennials flocked to the Mexican vacation spot during Covid, but locals say a 
 
 
 ---
+### Glasgow carnival ride horror 'was like a car crash'
+
+*2026-12-19 12:59*
+
+A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.
+
+
+---
+### Three dead in Londonderry house fire
+
+*2026-12-19 13:30*
+
+Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
+
+
+---
 ### Sunshine and rain for UK this weekend as Storm Diane batters western Europe
 
 *2026-12-19 09:38*
 
 It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.
-
-
----
-### Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
-
-*2026-12-18 23:54*
-
-Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
-
-
----
-### Release of new Epstein files faces uncertain path even with new law, legal experts say
-
-*2026-12-19 03:33*
-
-The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
 
 
 ---
@@ -118,11 +118,11 @@ The Freedom of Information disclosure follows a row over similar flights by Scot
 
 
 ---
-### Grooming gangs made victims 'dig their own graves', inquiry told
+### Release of new Epstein files faces uncertain path even with new law, legal experts say
 
-*2026-12-19 10:17*
+*2026-12-19 03:33*
 
-Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.
+The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
 
 
 ---
@@ -134,19 +134,27 @@ Women who were part of the Nine O'Clock Service "cult" say Chris Brain could hav
 
 
 ---
-### The 116-year-old Christmas tree that is still used every year
+### Meet the 103-year-old man mistaken for a toddler
 
-*2026-12-18 12:55*
+*2026-12-15 16:21*
 
-The Titanic was still being built when the tree was bought in 1910, and is still in the same family.
+The Somerset centenarian said the issue has caused a lot of frustration and annoyance
 
 
 ---
-### Busker's joy as friend tops charts with Babydoll
+### 'We got a £25 dessert for £2.87' - the discount food shoppers out on Christmas Eve
 
-*2026-12-14 13:09*
+*2026-12-15 15:14*
 
-Jason Allan speaks about the success of his friend and former busking partner Jamie Miller.
+As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+
+
+---
+### Friends win Christmas card competition with design inspired by their heart conditions
+
+*2026-12-17 05:58*
+
+Jack Sneddon, 10, and Charlie O'Brien, nine, were both born with hypoplastic left heart syndrome, a rare congenital condition which means the left side of the heart does not develop properly.
 
 
 ---
@@ -155,14 +163,6 @@ Jason Allan speaks about the success of his friend and former busking partner Ja
 *2026-12-17 13:32*
 
 Three-year-old Daisy, from Enfield in London, has been found in Tunbridge Wells by hotel staff.
-
-
----
-### Boy's 'normal Christmas' after life-saving op
-
-*2026-12-14 06:04*
-
-Ollie Roberts, from Gobowen, is back at home with his family after life-saving surgery to repair a heart defect.
 
 
 ---
@@ -206,8 +206,8 @@ Australia opener Travis Head hits another big hundred in Adelaide but New Zealan
 
 
 ---
-### Beauden who? Russell shows off Prem star quality
+### Funeral home worker Sevada aiming to shock Littler
 
-*2026-12-19 10:54*
+*2026-12-19 13:30*
 
-Finn Russell scores 32 points in Bath's 77-17 win at Newcastle Red Bulls in a "world class" performance.
+American funeral home worker Adam Sevada says "anyone can be beaten on the day" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.

@@ -1956,7 +1956,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F516-7-54-15.png&q=75" alt="《至2035年、展望2045年文化外交战略》获批"></div><p align="center"><em>《至2035年、展望2045年文化外交战略》获批</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/12/512-8-38-1.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊"></div><p align="center"><em>越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F12%2F512-8-38-1.jpg&q=75" alt="越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊"></div><p align="center"><em>越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F911-7-50-57.png&q=75" alt="让越南语在多元文化背景下薪火相传"></div><p align="center"><em>让越南语在多元文化背景下薪火相传</em></p>
 
@@ -2288,7 +2288,7 @@
 
 在不断完善政策体系的同时，还需注重开展线上经营技能培训，普及法律、税务、支付及消费者权益保护等相关知识。广大消费者也应逐步养成选择来源清晰商品、核实卖家信息并在信誉良好的正规平台上进行交易的消费习惯。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-22-55-0.png?w=800&ssl=1&quality=1" alt="2026年经济与2027年展望：越南汽车市场电动化车型渐成主流"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-22-55-0.png&q=75" alt="2026年经济与2027年展望：越南汽车市场电动化车型渐成主流"></div>
 
 2026年经济与2027年展望：越南汽车市场电动化车型渐成主流
 
@@ -2302,7 +2302,7 @@
 
 弘扬林海特色，向世界罗布斯塔咖啡之都目标迈进
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/113-13-8-18.png?w=800&ssl=1&quality=1" alt="越南年货礼品市场提前升温"></div><p align="center"><em>越南年货礼品市场提前升温</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-13-8-18.png&q=75" alt="越南年货礼品市场提前升温"></div><p align="center"><em>越南年货礼品市场提前升温</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F08%2F28-8-10-40.png&q=75" alt="2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾"></div>
 
@@ -3436,7 +3436,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F19%2F119-14-33-19.jpg&q=75" alt="越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议"></div><p align="center"><em>越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/115-23-28-28.jpg?w=800&ssl=1&quality=75" alt="越南数字经济发展令人惊叹"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F115-23-28-28.jpg&q=75" alt="越南数字经济发展令人惊叹"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75" alt="河内：将知识转化为首都发展动力"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 
@@ -3774,7 +3774,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F19%2F119-14-33-19.jpg&q=75" alt="越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议"></div><p align="center"><em>越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/115-23-28-28.jpg?w=800&ssl=1&quality=75" alt="越南数字经济发展令人惊叹"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F115-23-28-28.jpg&q=75" alt="越南数字经济发展令人惊叹"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75" alt="河内：将知识转化为首都发展动力"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 
@@ -3828,7 +3828,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 文/越南画报 图/越通社 译/何芳
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean3-lan-thu-29-915898217-11-48-42.jpg?w=800&ssl=1&quality=75" alt="越南政府总理黎明兴圆满结束出席第49届东盟峰会之行"></div><p align="center"><em>越南政府总理黎明兴圆满结束出席第49届东盟峰会之行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean3-lan-thu-29-915898217-11-48-42.jpg&q=75" alt="越南政府总理黎明兴圆满结束出席第49届东盟峰会之行"></div><p align="center"><em>越南政府总理黎明兴圆满结束出席第49届东盟峰会之行</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F2017-14-46-25.jpg&q=75" alt="第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来"></div><p align="center"><em>第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来</em></p>
 
@@ -4002,7 +4002,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 自开放与融入国际之初，越南就始终将东盟视为最直接、最重要、意义非凡的多边合作机制。本着新时代的外交方针路线，越南将继续为东盟新的发展征程竭尽全力，贡献力量。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean3-lan-thu-29-915898217-11-48-42.jpg?w=800&ssl=1&quality=75" alt="越南政府总理黎明兴圆满结束出席第49届东盟峰会之行"></div><p align="center"><em>越南政府总理黎明兴圆满结束出席第49届东盟峰会之行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean3-lan-thu-29-915898217-11-48-42.jpg&q=75" alt="越南政府总理黎明兴圆满结束出席第49届东盟峰会之行"></div><p align="center"><em>越南政府总理黎明兴圆满结束出席第49届东盟峰会之行</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F2017-14-46-25.jpg&q=75" alt="第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来"></div><p align="center"><em>第49届东盟峰会：携手开创东盟与日本发展与繁荣新未来</em></p>
 
@@ -4158,7 +4158,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/hoilim24-15-46-15.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/taynguyen24-15-46-12.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/taynguyen24-15-46-12.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/kate24-15-46-8.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -4276,7 +4276,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 据史书记载，1070年，李圣宗皇帝在升龙京城建立文庙，供奉孔子和各位先贤。六年后，即1076年，李朝在文庙旁建立国子监——国家第一所大学。从1076年到1779年，这里为国家培养了数千名人才，如李圣宗、李仁宗、黎圣宗等皇帝以及著名教育家朱文安。
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/29/vanmieu.jpg?w=800&ssl=1&quality=60" alt="vanmieu.jpg"></div><p align="center"><em>vanmieu.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/29/vanmieu.jpg?w=800&ssl=1&quality=65" alt="vanmieu.jpg"></div><p align="center"><em>vanmieu.jpg</em></p>
 
 文庙-国子监的奎文阁（1960年拍摄）。图自越通社
 
@@ -4378,7 +4378,7 @@ Học sinh khối 12 Trường THPT Lê Văn Thiêm - Hà Nội chọn Khu di t�
 
 Chương trình khám phá đêm Văn Miếu - Quốc Tử Giám mang tên “Âm sắc Việt” thu hút đông đảo người dân và du khách. Ảnh: TTXVN
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/31/vm-337.jpg?w=800&ssl=1&quality=70" alt="vm-337.jpg"></div><p align="center"><em>vm-337.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/31/vm-337.jpg?w=800&ssl=1&quality=75" alt="vm-337.jpg"></div><p align="center"><em>vm-337.jpg</em></p>
 
 Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, thêu, nặn tò he kết hợp hài hòa với cảnh quan kiến trúc và lịch sử của Văn Miếu - Quốc Tử Giám mang đến nhiều ấn tượng cho du khách. Ảnh: TTXVN
 
@@ -4390,7 +4390,7 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/lanhdaotham-vm.jpg?w=800&ssl=1&quality=70" alt="lanhdaotham-vm.jpg"></div><p align="center"><em>lanhdaotham-vm.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/lanhdaotham-van-mieu1.jpg?w=800&ssl=1&quality=65" alt="lanhdaotham-van-mieu1.jpg"></div><p align="center"><em>lanhdaotham-van-mieu1.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/lanhdaotham-van-mieu1.jpg?w=800&ssl=1&quality=70" alt="lanhdaotham-van-mieu1.jpg"></div><p align="center"><em>lanhdaotham-van-mieu1.jpg</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vnp.1cdn.vn/2026/10/30/thamvammieu.jpg?w=800&ssl=1&quality=75" alt="thamvammieu.jpg"></div><p align="center"><em>thamvammieu.jpg</em></p>
 
@@ -4810,7 +4810,7 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/27/potal-le-hoi-khinh-khi-cau-quoc-te-quang-tri-2026-dien-ra-tu-27-2911-916046827-17-32-34.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/19/219-9-59-37.png?w=800&ssl=1&quality=1" alt="保护濒临野外灭绝的越南仰鼻猴"></div><p align="center"><em>保护濒临野外灭绝的越南仰鼻猴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-9-59-37.png&q=75" alt="保护濒临野外灭绝的越南仰鼻猴"></div><p align="center"><em>保护濒临野外灭绝的越南仰鼻猴</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F02%2F9-32-15-19-13.jpg&q=75" alt="河内大力推进安全优质农产品供应网络建设"></div><p align="center"><em>河内大力推进安全优质农产品供应网络建设</em></p>
 
@@ -4900,7 +4900,7 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2024/04/03/173-18-45-28.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2024/04/03/073-18-38-32.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2024/04/03/073-18-38-32.jpg?w=800&ssl=1&quality=75"></div>
 
 启定帝驾崩后，保大帝对宫殿进行了重修，并安装了西方的设施。自此，建中殿就成了整个皇室的生活场所，成员包括：保大帝、南芳皇后、保隆皇子、芳梅、芳莲、芳蓉公主和保升皇子。
 
@@ -5228,7 +5228,7 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 《至2035年、展望2045年文化外交战略》获批
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/12/512-8-38-1.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F12%2F512-8-38-1.jpg&q=75" alt="越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊"></div>
 
 越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊
 
@@ -5274,7 +5274,7 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F516-7-54-15.png&q=75" alt="《至2035年、展望2045年文化外交战略》获批"></div><p align="center"><em>《至2035年、展望2045年文化外交战略》获批</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/12/512-8-38-1.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊"></div><p align="center"><em>越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F12%2F512-8-38-1.jpg&q=75" alt="越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊"></div><p align="center"><em>越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F911-7-50-57.png&q=75" alt="让越南语在多元文化背景下薪火相传"></div><p align="center"><em>让越南语在多元文化背景下薪火相传</em></p>
 

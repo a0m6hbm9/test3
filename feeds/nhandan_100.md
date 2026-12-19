@@ -2136,13 +2136,9 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1643.33点和239.75点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToCMdrpLQZ9gearWUkzNGoOnJJN6TZHDGJFtfbzr6bYEA%2Fchung-khoan.png.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/OgLxTpbmDf3udri1H4m_KusuzfmdVZRfdo72FCpJI0W0cPHVBgapiq38YAWmOxCIHVhRtu_9Lf7FUvN1yBVyn4JqGKRvOREZ_pujfkpCnC8/von-fdi-vao-viet-nam-van-tang-manh.jpg.avif?w=800&ssl=1&quality=75" alt="2026年前11个月越南吸引外资注册总额达 581.1 亿美元【图表新闻】"></div>
 
-2026年12月19日星期六 09:47
-
-越南全国已搜寻并归集烈士遗骸 5100 多具【图表新闻】
-
-截至2026年11月30日，越南全国已搜索、归集烈士遗骸5,135具，完成“500个昼夜行动”既定目标的73.36%。
+2026年前11个月越南吸引外资注册总额达 581.1 亿美元【图表新闻】
 
 標籤：越南证券市场、'越南证券市场'
 

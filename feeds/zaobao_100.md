@@ -414,6 +414,32 @@ ERA产业主要执行官林东荣受访时说，选购规定收紧促使人们�
 
 
 ---
+### 中国延长对美韩欧进口合成橡胶征收反倾销税五年
+
+*2026-12-19 21:30｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+中国官方公告，将延长对美国、韩国、欧盟进口合成橡胶征收反倾销税五年。
+
+中国商务部星期六（12月19日）在官网公告，对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定。
+
+商务部裁定，如果终止反倾销措施，原产于美国、韩国和欧盟的进口三元乙丙橡胶对中国的倾销可能继续或再度发生，对中国三元乙丙橡胶产业造成的损害可能继续或再度发生，因此建议国务院关税税则委员会继续实施反倾销措施。
+
+中国国务院关税税则委员会根据商务部建议作出决定，自星期天（12月20日）起，对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税，实施期限为五年。税率与2020年裁决保持一致。
+
+中国商务部2020年12月18日公告，自同年12月20日起，对原产于美国、韩国和欧盟的进口三元乙丙橡胶征收反倾销税五年，美国公司税率为214.9%至222.0%，韩国公司12.5%至24.5%，欧盟公司14.7%至31.7%。
+
+商务部去年12月19日公告，对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用的反倾销措施，发起期终复审调查。
+
+上述调查去年12月20日开始，应在今年12月20日前结束。在调查期间，商务部继续以上述税率对上述进口商品征收反倾销税。
+
+三元乙丙橡胶可广泛用于汽车部件、建筑用防水材料、电线电缆护套等领域。
+
+標籤：中国商务部、反倾销关税、韩国、美国、欧盟
+
+
+---
 ### 王毅：共筑保障人工智能安全技术护栏 避免无节制发展和竞争
 
 *2026-12-19 20:24｜联合早报*
@@ -612,7 +638,7 @@ ERA产业主要执行官林东荣受访时说，选购规定收紧促使人们�
 
 *2026-12-19 15:40｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e269ef70bb49ee5e3e8546c32a61c92d599b755eb7935a0402cfcc4387d9b21%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="北京一名男子星期六（12月19日）走过商场内展示的《沙丘3》电影宣传海报。 （法新社）"></div><p align="center"><em>北京一名男子星期六（12月19日）走过商场内展示的《沙丘3》电影宣传海报。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e269ef70bb49ee5e3e8546c32a61c92d599b755eb7935a0402cfcc4387d9b21?w=800&ssl=1&quality=75" alt="北京一名男子星期六（12月19日）走过商场内展示的《沙丘3》电影宣传海报。 （法新社）"></div><p align="center"><em>北京一名男子星期六（12月19日）走过商场内展示的《沙丘3》电影宣传海报。 （法新社）</em></p>
 
 （北京／香港综合讯）好莱坞科幻史诗电影《沙丘3》原定下周在北京举行的中国首映礼宣布取消，在华上映计划也陷入不确定性。该片服装设计师此前在访谈中提到片中男主角服饰的设计灵感来源与西藏精神领袖达赖喇嘛有关。
 
@@ -632,9 +658,9 @@ ERA产业主要执行官林东荣受访时说，选购规定收紧促使人们�
 
 中国官媒《环球时报》英文版星期六则发出报道指出，中国外交部发言人先前曾称，达赖喇嘛不是一个单纯的宗教人士，而是一个披着宗教外衣从事反华分裂活动的政治流亡者。
 
-报道引述南京师范大学文学院副教授张鹏说，所有在中国上映的电影，无论是试映还是正式发行，都必须符合中国的法律、法规和主流文化价值。电影中的元素以及演员的银幕形象和幕后言论，都可能对电影产成影响。
+报道引述南京师范大学文学院副教授张鹏说，所有在中国上映的电影，无论是试映还是正式发行，都必须符合中国的法律法规和主流文化价值。电影中的元素以及演员的银幕形象和幕后言论，都可能对电影产成影响。
 
-张鹏强调，任何涉及分裂势力、破坏国家统一和领土完整的内容都越过了红线，绝不容忍。
+张鹏强调，任何涉及分裂势力、破坏国家统一和领土完整的内容都越过了红线，绝不被容忍。
 
 標籤：达赖喇嘛、好莱坞电影、中国电影
 
@@ -662,27 +688,51 @@ ERA产业主要执行官林东荣受访时说，选购规定收紧促使人们�
 
 
 ---
-### 港澳特首明起赴北京述职
+### 特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军
 
-*2026-12-19 14:41｜联合早报*
+*2026-12-19 21:28｜姜贵瑛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a29d89e26807231ef76f831c9ed61cb894935bf3742bd7f09dd4777bbc68c932?w=800&ssl=1&quality=75" alt="美国总统特朗普（左五）星期五（12月18日）在佛罗里达州海湖庄园会见到访的韩国总统李在明（左四）。特朗普说，他预计明年某个时候将与朝鲜领导人金正恩会面。 （法新社）"></div><p align="center"><em>美国总统特朗普（左五）星期五（12月18日）在佛罗里达州海湖庄园会见到访的韩国总统李在明（左四）。特朗普说，他预计明年某个时候将与朝鲜领导人金正恩会面。 （法新社）</em></p>
 
-香港特首李家超和澳门特首岑浩辉将从星期天（12月20日）起到北京述职。这将是李家超上任以来，第五次赴京述职。
+美国总统 特朗普 与韩国总统 李在明 举行第四次峰会，首次将贸易逆差与驻韩美军问题挂钩，直言若无法解决贸易失衡问题，美国可能从韩国撤军。分析认为，特朗普意在以撤军为谈判筹码，迫使韩国在经贸和防务领域作出更多让步。
 
-根据港府新闻公报，李家超将于星期天至星期二（22日）到北京述职，向中国国家领导人汇报香港各方面的最新情况。行政长官办公室主任叶文娟将会随行。
+特朗普于美东时间星期五（12月18日）在佛罗里达州的海湖庄园接待李在明，并举行两人之间的第四次正式首脑会谈。
 
-在李家超离港期间，政务司司长陈国基将署理行政长官职务。《明报》报道，这将是李家超本届任期内最后一次述职。
+特朗普在会谈开始前便对媒体说，美国对韩国存在900亿美元（约1172亿新元）的贸易逆差，却长期为韩国提供免费军事保护，这使双边关系变得“不公平”。
 
-中国国家主席习近平去年12月16日在中南海瀛台，会见赴京述职的李家超时说，一年来李家超带领特别行政区政府，勇于担当、积极进取，坚定维护国家主权、安全、发展利益，成功举行香港立法会选举，实现经济稳步增长，香港由治及兴迈出新步伐。中央对李家超和特别行政区政府的工作是充分肯定的。
+记者追问，若无法就解决贸易逆差达成协议，美国是否会从韩国全面撤军。特朗普答说：“我们别无选择。”
 
-澳门行政长官岑浩辉也将于12月20日至22日前往北京述职，向国家领导人汇报澳门特区政府过去一年的施政工作和2027年的施政重点。
+他声称，美国免费为韩国提供4万5000名美军。实际上，驻韩美军规模约为2万8500人。
 
-中汽协吁行业企业坚持长期主义 也请消费者信任企业
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f7ee9a07a7c4471f7ae1eef64c5ad531a2370b38a9243108c1432b839d1ea31f?w=800&ssl=1&quality=75" alt="特朗普：明年或与朝鲜领导人金正恩会晤"></div><p align="center"><em>特朗普：明年或与朝鲜领导人金正恩会晤</em></p>
 
-中国发布中外联合军事训练条例 加强与外军联演全流程管理
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b5063e962ed6025a1a9aca80f5dc3822cc679cae5ae1804fe632975fe87d1519?w=800&ssl=1&quality=75" alt="李在明星期五会特朗普 料聚焦核潜艇与对美投资"></div><p align="center"><em>李在明星期五会特朗普 料聚焦核潜艇与对美投资</em></p>
 
-標籤：李家超、北京
+李在明委婉回应说，各国都应自行承担保卫国家的责任，韩国正持续增加国防预算，已将国防开支占国内生产总值（GDP）3.5%设为长期目标。
+
+韩国去年承诺向美国投资3500亿美元，换取美方降低对韩关税率。然而，受美国人工智能（AI）投资热潮带动，韩国半导体出口激增，美国对韩的商品贸易逆差今年首10个月已达817亿美元，同比增加73%。
+
+分析认为，特朗普第二个任期开始之前，就对韩国的防务承担以及对美贸易顺差表达不满；美伊战争今年初开打后，韩国多次拒绝美方在霍尔木兹海峡提供支援的请求，这可能是美韩关系趋紧的导火索。
+
+特朗普在此前的首脑会谈上表明不快，他此次直接将贸易与驻军挂钩，反映出双方之间的分歧已浮上台面。
+
+西方媒体形容特朗普的撤军言论是“威胁”，日本媒体称之为“最后通牒”。
+
+白宫在会谈前夕做了预先缓冲，强调美韩首脑会谈是落实“美国优先”政策的一环。各方分析，美国共和党在中期选举失利后，特朗普可能在较少受国会制约的外交与安全领域采取强硬政策，以扭转在国内的政治颓势。
+
+梨花女子大学朝鲜学系的朴元坤教授指出，特朗普此次不仅要通过将经济与安全议题挂钩以争取谈判优势，也要向美国国内传递政治信息。
+
+韩国国防研究院研究委员柳志勋则认为，驻韩美军在美国印太战略中扮演重要角色，美方很难单凭经济成本决定是否撤军。
+
+李在明为此次峰会特地调整回国行程，但双方最终未能发表联合声明，在韩国关注的战时作战指挥权移交以及核动力潜艇等议题上，也未公布具体进展。
+
+美韩现行防卫费分担协议的有效期持续到2030年。特朗普的表态是否预示美方将要求重新谈判，引发关注。
+
+特朗普和李在明一起面对媒体时还暗示，他明年可能与朝鲜领导人 金正恩 会晤，并表示希望李在明与金正恩展开对话。
+
+对此，庆南大学远东问题研究所李炳哲教授提醒，首尔须警惕，特朗普可能将美朝鲜首脑会谈当成与韩国谈判的筹码。
+
+標籤：韩美关系、特朗普、李在明、美国、韩国、贸易逆差
 
 
 ---
@@ -790,7 +840,7 @@ ERA产业主要执行官林东荣受访时说，选购规定收紧促使人们�
 
 *2026-12-19 19:45｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3c429e051b7096bbf55a83e76a4dcf9b6a3f9ecdf81e8915ee2be1777f56e7c6?w=800&ssl=1&quality=75" alt="黄敏珊2020年加入英伟达，目前是物理人工智能（AI）产品营销高级总监。 （路透社）"></div><p align="center"><em>黄敏珊2020年加入英伟达，目前是物理人工智能（AI）产品营销高级总监。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3c429e051b7096bbf55a83e76a4dcf9b6a3f9ecdf81e8915ee2be1777f56e7c6%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄敏珊2020年加入英伟达，目前是物理人工智能（AI）产品营销高级总监。 （路透社）"></div><p align="center"><em>黄敏珊2020年加入英伟达，目前是物理人工智能（AI）产品营销高级总监。 （路透社）</em></p>
 
 （华盛顿彭博电）美国晶片巨头 英伟达 首席执行 黄仁勋 经历婚外情风波重返公众视野后，他的女儿黄敏珊也一改昔日强硬作风，以亲和姿态频频露面，协助父亲重塑声望，向外界传递“黄氏家族回归”的信号。
 
@@ -802,9 +852,9 @@ ERA产业主要执行官林东荣受访时说，选购规定收紧促使人们�
 
 黄敏珊的快速晋升与强硬作风在公司颇具争议。支持者赞赏她的热情与营销敏锐度，批评者则质疑她的技术背景不足。知情人士称，她像黄仁勋一样要求员工全天候待命并召开周末会议，且经常在公开场合训斥基层员工与高管，甚至因此落得“霸凌者”的名声。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0dee280b3683415ff37f59b09d6b3ece552df0ca4a68463cdd366f2fed4803f8?w=800&ssl=1&quality=75" alt="晶片帝国陷接班危机 分析：黄仁勋就是英伟达"></div><p align="center"><em>晶片帝国陷接班危机 分析：黄仁勋就是英伟达</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dee280b3683415ff37f59b09d6b3ece552df0ca4a68463cdd366f2fed4803f8&q=75" alt="晶片帝国陷接班危机 分析：黄仁勋就是英伟达"></div><p align="center"><em>晶片帝国陷接班危机 分析：黄仁勋就是英伟达</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3eb4dda5f5c52b0d6362f807f4a4460d0b8f96bb5cf98b287d3ff929b0ec7f74?w=800&ssl=1&quality=75" alt="英伟达黄仁勋出轨风波前夕 长女黄敏珊突取消访韩活动"></div><p align="center"><em>英伟达黄仁勋出轨风波前夕 长女黄敏珊突取消访韩活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3eb4dda5f5c52b0d6362f807f4a4460d0b8f96bb5cf98b287d3ff929b0ec7f74&q=75" alt="英伟达黄仁勋出轨风波前夕 长女黄敏珊突取消访韩活动"></div><p align="center"><em>英伟达黄仁勋出轨风波前夕 长女黄敏珊突取消访韩活动</em></p>
 
 今年秋天， 黄仁勋被揭发与涉嫌为中国从事间谍活动的超速国际前高管黄乐传出婚外情 ，令黄氏家族面临前所未有的危机。在黄仁勋短暂离职的11天里，黄敏珊与同为英伟达高管的丈夫卡普雷兹（Nico Caprez）均保持低调。专注机器人技术工作的黄胜斌则向来远离镁光灯。
 
@@ -834,7 +884,7 @@ ERA产业主要执行官林东荣受访时说，选购规定收紧促使人们�
 
 *2026-12-19 18:53｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/58d1eb50a30770cf219c218aa5b87e41ddc4912f4f356302d69467334ddee108?w=800&ssl=1&quality=75" alt="图为此前遭遇网络袭击的澳洲零售商Woolworths，12月16日在一家超市内贴出的顾客通知。 （法新社档案照片）"></div><p align="center"><em>图为此前遭遇网络袭击的澳洲零售商Woolworths，12月16日在一家超市内贴出的顾客通知。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F58d1eb50a30770cf219c218aa5b87e41ddc4912f4f356302d69467334ddee108%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为此前遭遇网络袭击的澳洲零售商Woolworths，12月16日在一家超市内贴出的顾客通知。 （法新社档案照片）"></div><p align="center"><em>图为此前遭遇网络袭击的澳洲零售商Woolworths，12月16日在一家超市内贴出的顾客通知。 （法新社档案照片）</em></p>
 
 澳大利亚 企业近期遭遇的一连串网络事件又添新的受害者。两家零售商Kmart和Aldi在星期六（12月19日）分别通报遭遇网络袭击，Kmart因袭击者获取客户资料而致歉，Aldi则披露事件影响了部分内部应用程序和供应商系统。
 
@@ -846,9 +896,9 @@ ERA产业主要执行官林东荣受访时说，选购规定收紧促使人们�
 
 Yotpo则在声明中说，公司在12月10日获悉有第三方声称访问了数据，并在14日已控制了未授权访问的情况。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1c394924e1a79676577f6d2f1706befd7331a37da74efdf520d195c8e79e2d7?w=800&ssl=1&quality=75" alt="澳洲接连遭遇网络攻击 阿尔巴尼斯将与AI巨头商讨对策"></div><p align="center"><em>澳洲接连遭遇网络攻击 阿尔巴尼斯将与AI巨头商讨对策</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1c394924e1a79676577f6d2f1706befd7331a37da74efdf520d195c8e79e2d7&q=75" alt="澳洲接连遭遇网络攻击 阿尔巴尼斯将与AI巨头商讨对策"></div><p align="center"><em>澳洲接连遭遇网络攻击 阿尔巴尼斯将与AI巨头商讨对策</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fad5de1ef1b9317e0e172a7c4a3e0d2ae45e406128d45a139a4eef2472edf2c2?w=800&ssl=1&quality=75" alt="澳洲超市Woolworths网络攻击影响持续 线上购物暂停至2027年"></div><p align="center"><em>澳洲超市Woolworths网络攻击影响持续 线上购物暂停至2027年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffad5de1ef1b9317e0e172a7c4a3e0d2ae45e406128d45a139a4eef2472edf2c2&q=75" alt="澳洲超市Woolworths网络攻击影响持续 线上购物暂停至2027年"></div><p align="center"><em>澳洲超市Woolworths网络攻击影响持续 线上购物暂停至2027年</em></p>
 
 这两家零售商是澳洲企业近期遭遇一连串网络事件中的最新受害者，这些事件在关键的圣诞购物季期间，扰乱了企业运营。
 
@@ -862,7 +912,7 @@ Yotpo则在声明中说，公司在12月10日获悉有第三方声称访问了�
 
 *2026-12-19 18:21｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/aa6b2f5541fd0a705f341e0f77fc9c8c488829e50677d188f7359bbd6ff026b7?w=800&ssl=1&quality=75" alt="乌克兰总统新闻处拍摄并发布的照片显示，乌克兰总统泽连斯基（右）12月6日抵达英国卡特顿的皇家空军布莱兹诺顿基地时，与乌克兰驻英国大使扎卢日内（左三）握手。 （法新社档案照片）"></div><p align="center"><em>乌克兰总统新闻处拍摄并发布的照片显示，乌克兰总统泽连斯基（右）12月6日抵达英国卡特顿的皇家空军布莱兹诺顿基地时，与乌克兰驻英国大使扎卢日内（左三）握手。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faa6b2f5541fd0a705f341e0f77fc9c8c488829e50677d188f7359bbd6ff026b7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="乌克兰总统新闻处拍摄并发布的照片显示，乌克兰总统泽连斯基（右）12月6日抵达英国卡特顿的皇家空军布莱兹诺顿基地时，与乌克兰驻英国大使扎卢日内（左三）握手。 （法新社档案照片）"></div><p align="center"><em>乌克兰总统新闻处拍摄并发布的照片显示，乌克兰总统泽连斯基（右）12月6日抵达英国卡特顿的皇家空军布莱兹诺顿基地时，与乌克兰驻英国大使扎卢日内（左三）握手。 （法新社档案照片）</em></p>
 
 被视为能在未来选举中挑战乌克兰总统泽连斯基的扎卢日内（Valerii Zaluzhnyi），出人意料地辞去乌克兰驻英国大使职务，引发外界猜测他有意回国重振日渐下滑的民意支持率。
 
@@ -874,9 +924,9 @@ Yotpo则在声明中说，公司在12月10日获悉有第三方声称访问了�
 
 扎卢日内若返回基辅，可能会让泽连斯基感到头疼。尽管俄乌战争仍在持续，但美乌两国领导人的关系日益紧张，特朗普将泽连斯基视为和平的主要障碍，并持续施压要求他举行总统选举。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1261a6b31eb47c801a31404e5b6916f3f89e876fd670f91f89e2631d36335ef9?w=800&ssl=1&quality=75" alt="鲁比奥：俄乌战争有外溢风险 北约须予以应对"></div><p align="center"><em>鲁比奥：俄乌战争有外溢风险 北约须予以应对</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1261a6b31eb47c801a31404e5b6916f3f89e876fd670f91f89e2631d36335ef9&q=75" alt="鲁比奥：俄乌战争有外溢风险 北约须予以应对"></div><p align="center"><em>鲁比奥：俄乌战争有外溢风险 北约须予以应对</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a3b4a62b82bfa1554512f480f501d561519eb99fa6ca59a143a1322550597c6?w=800&ssl=1&quality=75" alt="泽连斯基：若能结束俄乌战争 愿随时下台不再参选"></div><p align="center"><em>泽连斯基：若能结束俄乌战争 愿随时下台不再参选</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a3b4a62b82bfa1554512f480f501d561519eb99fa6ca59a143a1322550597c6&q=75" alt="泽连斯基：若能结束俄乌战争 愿随时下台不再参选"></div><p align="center"><em>泽连斯基：若能结束俄乌战争 愿随时下台不再参选</em></p>
 
 乌克兰法律禁止在战时举行选举。不过，泽连斯基此前说，如果有助于结束俄乌战争，他愿意下台且不再参选。
 
@@ -894,7 +944,7 @@ Yotpo则在声明中说，公司在12月10日获悉有第三方声称访问了�
 
 *2026-12-19 18:08｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/22acd8a4d7d873f8c98218744bce2420322dbd2387d8c002423312c8a8ab40bb?w=800&ssl=1&quality=75" alt="消息指英伟达扩大出口管制范围，要求新兴云服务商加强客户审查并在必要时提供审查纪录。消息指出，由于合规要求增加，新兴云服务商预计英伟达晶片的交付会有所延迟。 （路透社）"></div><p align="center"><em>消息指英伟达扩大出口管制范围，要求新兴云服务商加强客户审查并在必要时提供审查纪录。消息指出，由于合规要求增加，新兴云服务商预计英伟达晶片的交付会有所延迟。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22acd8a4d7d873f8c98218744bce2420322dbd2387d8c002423312c8a8ab40bb%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="消息指英伟达扩大出口管制范围，要求新兴云服务商加强客户审查并在必要时提供审查纪录。消息指出，由于合规要求增加，新兴云服务商预计英伟达晶片的交付会有所延迟。 （路透社）"></div><p align="center"><em>消息指英伟达扩大出口管制范围，要求新兴云服务商加强客户审查并在必要时提供审查纪录。消息指出，由于合规要求增加，新兴云服务商预计英伟达晶片的交付会有所延迟。 （路透社）</em></p>
 
 （华盛顿综合电）人工智能（AI）晶片巨头 英伟达 正着手扩大出口管制合规计划的覆盖范围，要求新兴云服务商审查那些可以获取直接客户下游算力的企业，并在英伟达要求时提供审查纪录。
 
@@ -906,7 +956,7 @@ Yotpo则在声明中说，公司在12月10日获悉有第三方声称访问了�
 
 受访的新兴云服务商和数据中心开发商透露，早在商务部新规生效前，英伟达一般会在晶片交付前审查租用相关算力的企业，即使晶片是通过服务器制造商卖出也不例外。随着英伟达落实新规，新兴云服务商如今也有责任代英伟达持续开展审查。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b25119f9950297286c4b40f3ef737f86f65cb9843cad2a0724e91cfe938727e?w=800&ssl=1&quality=75" alt="受美国管制的英伟达先进晶片究竟如何走私到中国？"></div><p align="center"><em>受美国管制的英伟达先进晶片究竟如何走私到中国？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b25119f9950297286c4b40f3ef737f86f65cb9843cad2a0724e91cfe938727e&q=75" alt="受美国管制的英伟达先进晶片究竟如何走私到中国？"></div><p align="center"><em>受美国管制的英伟达先进晶片究竟如何走私到中国？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff1ba0c7b1a271f30318c9f95b5d19c98668a3fa1ea4bcc29e6038947e23e9755&q=75" alt="为防晶片私运中国 英伟达拟改用租赁模式保留服务器所有权"></div><p align="center"><em>为防晶片私运中国 英伟达拟改用租赁模式保留服务器所有权</em></p>
 
@@ -944,11 +994,11 @@ BIS说：“这些实体带来不可接受的风险，可能导致先进计算�
 
 美国财政部：无贸易伙伴操纵汇率 新加坡等10经济体续留观察名单
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/286f25e760bd7e249f6d2ac30e732063c49d210ab9c6838e42c3cc6b30d25d6c?w=800&ssl=1&quality=75" alt="美国财政部：无贸易伙伴操纵汇率 新加坡等10经济体续留观察名单"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F286f25e760bd7e249f6d2ac30e732063c49d210ab9c6838e42c3cc6b30d25d6c&q=75" alt="美国财政部：无贸易伙伴操纵汇率 新加坡等10经济体续留观察名单"></div>
 
 消息：美国财政部通知多家银行 拟干预日元汇市
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc9ff40330a55845e0b01491e513580980f41d29511a8cd61ec53e8693218e49?w=800&ssl=1&quality=75" alt="消息：美国财政部通知多家银行 拟干预日元汇市"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc9ff40330a55845e0b01491e513580980f41d29511a8cd61ec53e8693218e49&q=75" alt="消息：美国财政部通知多家银行 拟干预日元汇市"></div>
 
 被指“严重行为不当” 剑桥大学校监暂停部分职务
 
@@ -962,7 +1012,7 @@ BIS说：“这些实体带来不可接受的风险，可能导致先进计算�
 
 *2026-12-19 17:40｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4da5c94de498c3867a922327a63887ce1b6a8c9456e0849c2e2be85c1b51767c?w=800&ssl=1&quality=75" alt="英国剑桥大学校监史密斯因面临严重行为不当指控的调查，已卸下部分公务。 （示意图/Pixabay）"></div><p align="center"><em>英国剑桥大学校监史密斯因面临严重行为不当指控的调查，已卸下部分公务。 （示意图/Pixabay）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4da5c94de498c3867a922327a63887ce1b6a8c9456e0849c2e2be85c1b51767c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英国剑桥大学校监史密斯因面临严重行为不当指控的调查，已卸下部分公务。 （示意图/Pixabay）"></div><p align="center"><em>英国剑桥大学校监史密斯因面临严重行为不当指控的调查，已卸下部分公务。 （示意图/Pixabay）</em></p>
 
 英国 剑桥大学说，学校校监史密斯面临严重行为不当的指控，目前已暂时卸下部分公务。不过，校监本人否认有关指控。
 
@@ -974,9 +1024,9 @@ BIS说：“这些实体带来不可接受的风险，可能导致先进计算�
 
 史密斯向他经常撰写评论文章的《每日电讯报》透露，此事涉及约九年前他与一名25岁学生的一吻，并指校方的处理方式“极其不成比例”。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b7d06c77b44943ddd70a90417882862181488c89ac5ee7cfb5dc014eaf680c43?w=800&ssl=1&quality=75" alt="国际学生锐减 英格兰大学收入恐少23亿新元"></div><p align="center"><em>国际学生锐减 英格兰大学收入恐少23亿新元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb7d06c77b44943ddd70a90417882862181488c89ac5ee7cfb5dc014eaf680c43&q=75" alt="国际学生锐减 英格兰大学收入恐少23亿新元"></div><p align="center"><em>国际学生锐减 英格兰大学收入恐少23亿新元</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7974cc64e87d741fe76afe5cf750f02a1989072dac5c53f4efff7c9aab80e5b0?w=800&ssl=1&quality=75" alt="英国商学院留学生数量骤减 严重影响高校创收"></div><p align="center"><em>英国商学院留学生数量骤减 严重影响高校创收</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7974cc64e87d741fe76afe5cf750f02a1989072dac5c53f4efff7c9aab80e5b0&q=75" alt="英国商学院留学生数量骤减 严重影响高校创收"></div><p align="center"><em>英国商学院留学生数量骤减 严重影响高校创收</em></p>
 
 史密斯在给媒体的声明中说：“我以最严厉的措辞否认任何针对剑桥大学学生或其他任何人的行为不当指控。”
 
@@ -990,31 +1040,45 @@ BIS说：“这些实体带来不可接受的风险，可能导致先进计算�
 
 
 ---
-### 圣诞老人“飞檐走壁” 首尔鞍山上演节日攀岩
+### 美国扩大出口管制实体清单 Aolani等多13家新加坡公司列入
 
-*2026-12-19 16:58｜联合早报*
+*2026-12-19 21:26｜李涛*
 
-圣诞节将至，韩国首尔鞍山星期六（12月19日）出现一群“圣诞老人”攀岩的趣味画面。当地气温约零下1摄氏度，一个登山俱乐部的成员换上圣诞老人服装，戴上红帽、粘上白胡子，在鞍山的岩壁上举行圣诞主题攀岩活动，提前庆祝佳节。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/da1f1f6599be9d719fad1c78c02b4ad57f1ce168df6662433799ba51559ade03?w=800&ssl=1&quality=75" alt="最新被列入实体清单的，包括13家新加坡公司，以及超速国际（Megaspeed）在印度尼西亚的关联公司。图为超速国际印尼分公司。 （海峡时报）"></div><p align="center"><em>最新被列入实体清单的，包括13家新加坡公司，以及超速国际（Megaspeed）在印度尼西亚的关联公司。图为超速国际印尼分公司。 （海峡时报）</em></p>
 
-圣诞老人“飞檐走壁” 首尔鞍山上演节日攀岩
+美国进一步扩大出口管制实体清单（Entity List），将47个实体列入名单，其中包括13家新加坡公司，以及超速国际（Megaspeed）在印度尼西亚的关联公司。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a31ae32dcb094a0ee2e8c41763ec8d9d7181fa92c266c0a19946b27d987c2572?w=800&ssl=1&quality=75"></div>
+美国商务部工业与安全局（BIS）星期五（12月18日）公布的文件显示，新一轮限制措施涉及12个国家和地区，并于当天生效。
 
-圣诞节将至，首尔鞍山星期六（12月19日）出现一群“圣诞老人”攀岩的趣味画面。当地气温约零下1摄氏度，一个登山俱乐部的成员换上圣诞老人服装，戴上红帽、粘上白胡子，在鞍山的岩壁上举行圣诞主题攀岩活动，提前庆祝佳节。
+新一轮被列入名单的企业，包括今年9月才宣布与美国晶片巨头英伟达（Nvidia）扩大合作的新加坡 云计算公司Aolani ，以及早前卷入服务器虚假申报案件的Aperia International和A-Speed Infotech。
 
-参加者中不乏资深登山者，包括曾参与珠穆朗玛峰远征的队员。他们系上安全绳索，在陡峭的岩石间攀爬、横渡，红白相间的身影在冬日山林与首尔城市天际线的映衬下格外醒目。
+美国商务部指出，Aolani和ZData Cloud Technology这两家企业，存在将先进计算产品转移至美国关注的最终用途或使用者的重大风险，包括向美国关注的海外客户提供大量远程算力。
 
-首尔12月上旬异常温暖，平均气温比常年高出5.7摄氏度，近日冷空气南下才明显降温。天气预报显示，首尔圣诞节当天上午预计有阵雪，最高气温2摄氏度、最低气温零下8摄氏度，有望迎来白色圣诞。（法新社）
+Aolani于9月宣布与英伟达展开战略合作，扩大在东南亚的人工智能（AI）算力基础设施布局。公司当时计划于明年初在马来西亚和菲律宾的两座AI算力设施部署2万2000个图形处理器（GPU），使公司部署的GPU总数超过4万8000个。
 
-“最难做的面包”潘尼朵尼 糅进圣诞的温暖香甜
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2523ff52ae881c2d194c2872c79d3b2c2e37b0a9c98050237d160ceb462c8d1?w=800&ssl=1&quality=75" alt="美国收紧晶片出口 新加坡哪些企业承压 哪些较能抵御冲击？"></div><p align="center"><em>美国收紧晶片出口 新加坡哪些企业承压 哪些较能抵御冲击？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/422939996c66d10ca9779ce2a9584264dd25d811f8c84845b2185711fd87e269?w=800&ssl=1&quality=75" alt="“最难做的面包”潘尼朵尼 糅进圣诞的温暖香甜"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3604f09978d585efca93ce3a5dbd3bdf4362c2dd6dbb8aeada5f65c5d705b606?w=800&ssl=1&quality=75" alt="美国将超速国际等七企业列黑名单 马国吁数据中心切断有关业务往来"></div><p align="center"><em>美国将超速国际等七企业列黑名单 马国吁数据中心切断有关业务往来</em></p>
 
-强降雨致厄瓜多尔洪灾 至少11死12失踪
+不过，美国收紧先进晶片出口管制后，多家银行据报暂停推进一笔涉及这家公司、总值4亿8000万美元（约6亿2500万新元）的 贷款计划 。
 
-被指“严重行为不当” 剑桥大学校监暂停部分职务
+这笔贷款原本用于采购英伟达的先进晶片，并安装在马来西亚的数据中心，供中国短视频平台TikTok母公司字节跳动远程使用。星展集团是这笔贷款的牵头安排行及簿记行。
 
-標籤：圣诞节、首尔、韩国、圣诞老人
+Aolani当时回应说，公司正积极与监管机构和融资伙伴合作，确保项目符合新规定。公司总裁谢伟明此前也否认公司涉及任何晶片走私活动。
+
+另10家新加坡公司则被美国当局指存在将先进计算产品违规转运、供中国研发超级人工智能（superintelligence）的风险，以及在美国当局核查先进晶片及相关产品的最终用途时，采取拖延、回避或误导行为。
+
+这10家公司分别是Aperia International、A-Speed Infotech、Aurica、DSPA-Asia、Greaterheat、ICool、IP Management Service、Metacarbon、Pilot Cloud和Titan AI Tech。
+
+另一家新加坡公司Novagate Cloud及它在巴西、法国、印度尼西亚、马来西亚和泰国的关联公司，也被指存在将先进计算产品违规转移至美国关注的最终用途或使用者的重大风险，但报告没具体提及这些公司提供远程算力的活动。
+
+美国今年11月已收紧对新加坡、马来西亚、印尼、泰国和巴西五个经济体的先进晶片出口管制，并将超速国际等企业列入实体清单。
+
+与针对五个经济体增设的先进晶片采购准证要求相比，被列入实体清单的企业面对更严格的贸易限制，受管制产品的范围也更广。
+
+根据美国商务部的新规定，向清单里的公司出口、再出口或在当地转移任何受美国《出口管理条例》约束的物品，均须取得准证，而相关申请原则上将被拒绝。
+
+標籤：晶片、出口、美国商务部
 
 
 ---
@@ -1068,7 +1132,7 @@ BIS说：“这些实体带来不可接受的风险，可能导致先进计算�
 
 中东冲突 导致能源价格上涨，助推通货膨胀居高不下，促使各国央行收紧政策，削弱 黄金 相对于生息资产的吸引力。美联储今年已加息两次，日本和欧洲中央银行今年都已第三次加息。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f759f8aa363ffd844cde056e0099ddcb5c9ea1dabab69f54cd07de23ba36a62f?w=800&ssl=1&quality=75" alt="新加坡金条需求逐年增 大华：今年迄今销量已增两倍"></div><p align="center"><em>新加坡金条需求逐年增 大华：今年迄今销量已增两倍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff759f8aa363ffd844cde056e0099ddcb5c9ea1dabab69f54cd07de23ba36a62f&q=75" alt="新加坡金条需求逐年增 大华：今年迄今销量已增两倍"></div><p align="center"><em>新加坡金条需求逐年增 大华：今年迄今销量已增两倍</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0eeebe1036390ea0b2d693854978b176b29e3352effe39a0da3a19b78b22a83d?w=800&ssl=1&quality=75" alt="美联储加息虽挫金价 分析师大多预计来临一周金价回弹"></div><p align="center"><em>美联储加息虽挫金价 分析师大多预计来临一周金价回弹</em></p>
 
@@ -1156,7 +1220,7 @@ Forex.com高级市场策略师斯坦利（James Stanley）看涨金价。他说�
 
 *2026-12-18 23:49｜李娅宁*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7bece76d7248f8a9162e8968c1a7787e20ad7bcb48a757321772990763e24ebf%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="新加坡房地产投资公司8M房地产12月18日宣布，公司以超过5亿元收购丹戎巴葛保留区内约43间店屋的交易已完成。 （档案照片）"></div><p align="center"><em>新加坡房地产投资公司8M房地产12月18日宣布，公司以超过5亿元收购丹戎巴葛保留区内约43间店屋的交易已完成。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7bece76d7248f8a9162e8968c1a7787e20ad7bcb48a757321772990763e24ebf?w=800&ssl=1&quality=75" alt="新加坡房地产投资公司8M房地产12月18日宣布，公司以超过5亿元收购丹戎巴葛保留区内约43间店屋的交易已完成。 （档案照片）"></div><p align="center"><em>新加坡房地产投资公司8M房地产12月18日宣布，公司以超过5亿元收购丹戎巴葛保留区内约43间店屋的交易已完成。 （档案照片）</em></p>
 
 随着8M房地产收购丹戎巴葛保留区43间 店屋 的交易完成，这宗总值超过5亿元的大型组合交易有望为交投放缓的本地店屋市场注入动力，带动成交量回升。
 
@@ -1166,13 +1230,13 @@ Forex.com高级市场策略师斯坦利（James Stanley）看涨金价。他说�
 
 合登集团（Huttons）在报告中指出，店屋交易额自2021年高峰以来总体呈下行趋势。在8M此次交易完成前，今年全年预计有75间店屋成交，少于去年的92间；成交总额预计为6亿7500万元，较去年减少约18%。不过，随着最新43间店屋交易完成，店屋成交量有望回升至接近2023年水平，当年共交易131间店屋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2db31a81fd2044c13987a1f1ba9f47b959ab28dc350e9ea8fff2255bfa28b8c&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2db31a81fd2044c13987a1f1ba9f47b959ab28dc350e9ea8fff2255bfa28b8c?w=800&ssl=1&quality=75"></div>
 
 在上述大型组合交易未完成之前，新加坡店屋市场的交投有放缓的趋势。合登集团高级数据分析总监李思德接受《联合早报》访问时说，店屋供应有限，业主卖出后可能难以再买入另一间，因此不轻易出售。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F09f807d04fd68656ac48e50fe55549a8c5b0318699ea3992d31265709a3deb48&q=75" alt="8M房地产逾5亿元收购丹戎巴葛43间店屋 创最大宗受保留店屋交易"></div><p align="center"><em>8M房地产逾5亿元收购丹戎巴葛43间店屋 创最大宗受保留店屋交易</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/09f807d04fd68656ac48e50fe55549a8c5b0318699ea3992d31265709a3deb48?w=800&ssl=1&quality=75" alt="8M房地产逾5亿元收购丹戎巴葛43间店屋 创最大宗受保留店屋交易"></div><p align="center"><em>8M房地产逾5亿元收购丹戎巴葛43间店屋 创最大宗受保留店屋交易</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8e7bbe58f881e6dccd07ed57f8ea0c0091fcd6162d99a4be1e6e467f663de7a&q=75" alt="星狮地产以1.75亿元完成收购卡佩芝台17栋保留店屋"></div><p align="center"><em>星狮地产以1.75亿元完成收购卡佩芝台17栋保留店屋</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8e7bbe58f881e6dccd07ed57f8ea0c0091fcd6162d99a4be1e6e467f663de7a?w=800&ssl=1&quality=75" alt="星狮地产以1.75亿元完成收购卡佩芝台17栋保留店屋"></div><p align="center"><em>星狮地产以1.75亿元完成收购卡佩芝台17栋保留店屋</em></p>
 
 他说：“业主出售压力不大，除非买家愿意支付溢价。买卖双方的价格预期往往存在差距，导致交易陷入僵局。”
 
@@ -1206,7 +1270,7 @@ Forex.com高级市场策略师斯坦利（James Stanley）看涨金价。他说�
 
 *2026-12-18 23:07｜刘柳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe974ee15babec531ea4ca83a0e5c79f7c0231e30384482d54cd0cfc494c1771%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国科技巨头华为据报计划明年将人工智能晶片出货量提高一倍，增至200多万颗。 （法新社档案照片）"></div><p align="center"><em>中国科技巨头华为据报计划明年将人工智能晶片出货量提高一倍，增至200多万颗。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe974ee15babec531ea4ca83a0e5c79f7c0231e30384482d54cd0cfc494c1771?w=800&ssl=1&quality=75" alt="中国科技巨头华为据报计划明年将人工智能晶片出货量提高一倍，增至200多万颗。 （法新社档案照片）"></div><p align="center"><em>中国科技巨头华为据报计划明年将人工智能晶片出货量提高一倍，增至200多万颗。 （法新社档案照片）</em></p>
 
 中国科技巨头华为据报计划明年将人工智能（AI）晶片出货量提高一倍，增至200多万颗，以在美国竞争对手 英伟达受出口管制影响 之际，争取更多中国市场份额。分析认为，英伟达出口受限对华为是重大利好，但产能也是制约华为的关键瓶颈。
 
@@ -1218,9 +1282,9 @@ Forex.com高级市场策略师斯坦利（James Stanley）看涨金价。他说�
 
 路透社引述一名知情人士说，华为向供应商提出200多万颗晶片的目标，是作为生产规划的指导依据，并非对实际出货量的预测。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe08a0d20401c3379b25e9f9abe7715fb58c165a633a2e402ad30fb98929c585&q=75" alt="消息：华为明年拟出货逾200万颗AI晶片 内存短缺或添变数"></div><p align="center"><em>消息：华为明年拟出货逾200万颗AI晶片 内存短缺或添变数</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/be08a0d20401c3379b25e9f9abe7715fb58c165a633a2e402ad30fb98929c585?w=800&ssl=1&quality=75" alt="消息：华为明年拟出货逾200万颗AI晶片 内存短缺或添变数"></div><p align="center"><em>消息：华为明年拟出货逾200万颗AI晶片 内存短缺或添变数</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b954189119795a5eac665c2fa80b22f363b65ab539ad356017b077ac844d6d4&q=75" alt="深度求索通过英伟达和华为晶片为最先进模型进阶更新"></div><p align="center"><em>深度求索通过英伟达和华为晶片为最先进模型进阶更新</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b954189119795a5eac665c2fa80b22f363b65ab539ad356017b077ac844d6d4?w=800&ssl=1&quality=75" alt="深度求索通过英伟达和华为晶片为最先进模型进阶更新"></div><p align="center"><em>深度求索通过英伟达和华为晶片为最先进模型进阶更新</em></p>
 
 华为未必能够实现这一目标，因为中国先进晶片制造产能有限，同时还面临高带宽内存（HBM）供应短缺问题。知情人士透露，华为已要求部分客户自行采购HBM。
 
@@ -1250,7 +1314,7 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 *2026-12-18 22:13｜王阳发*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F91c3ac2128b0011fc8640e8c848182c7ff562243377be49ca9192eb3a52c0fc0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="新翔集团星期五（12月18日）闭市后发布消息说，澳门国际机场有限公司已委任它的独资子公司新翔澳门有限公司负责经营在澳门国际机场的货运站，为期10年。 （档案照片）"></div><p align="center"><em>新翔集团星期五（12月18日）闭市后发布消息说，澳门国际机场有限公司已委任它的独资子公司新翔澳门有限公司负责经营在澳门国际机场的货运站，为期10年。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/91c3ac2128b0011fc8640e8c848182c7ff562243377be49ca9192eb3a52c0fc0?w=800&ssl=1&quality=75" alt="新翔集团星期五（12月18日）闭市后发布消息说，澳门国际机场有限公司已委任它的独资子公司新翔澳门有限公司负责经营在澳门国际机场的货运站，为期10年。 （档案照片）"></div><p align="center"><em>新翔集团星期五（12月18日）闭市后发布消息说，澳门国际机场有限公司已委任它的独资子公司新翔澳门有限公司负责经营在澳门国际机场的货运站，为期10年。 （档案照片）</em></p>
 
 新翔集团 （SATS）获委任为澳门国际 机场 货运站运营商，有助公司强化在大中华粤港澳大湾区网络布局。
 
@@ -1262,9 +1326,9 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 澳门国际机场的货运吞吐量过去五年间增长了一倍以上。横琴货运站的建设预计将进一步提升这一地区的货物处理能力，这个设施投入运营后年货物处理能力可达30万公吨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8ff0d73b880365726d38415cd8360f6c7726ffc1422a363b1dc80d42e57a461&q=75" alt="新翔集团第二季净利增加2.8%至8110万元"></div><p align="center"><em>新翔集团第二季净利增加2.8%至8110万元</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8ff0d73b880365726d38415cd8360f6c7726ffc1422a363b1dc80d42e57a461?w=800&ssl=1&quality=75" alt="新翔集团第二季净利增加2.8%至8110万元"></div><p align="center"><em>新翔集团第二季净利增加2.8%至8110万元</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96eeb6140b34a572bebdda5e1d0fb4604f85702147b219f34663eaf30c3ed82b&q=75" alt="新翔股价星期二跌2.46% 此前传承包商涉违规调派外籍员工"></div><p align="center"><em>新翔股价星期二跌2.46% 此前传承包商涉违规调派外籍员工</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/96eeb6140b34a572bebdda5e1d0fb4604f85702147b219f34663eaf30c3ed82b?w=800&ssl=1&quality=75" alt="新翔股价星期二跌2.46% 此前传承包商涉违规调派外籍员工"></div><p align="center"><em>新翔股价星期二跌2.46% 此前传承包商涉违规调派外籍员工</em></p>
 
 新翔集团亚太区口岸服务（Gateway Services）首席执行官徐清木透露，对新翔集团而言，澳门是一个新市场。他感谢澳门国际机场的信任。
 
@@ -1280,7 +1344,7 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 *2026-12-18 21:45｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21fe60a188265700e5cf5a3d3e90b4fa92c41ba88c24aba2efe0aee373aaf359%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="路透社报道称，伊朗战争、美国施加全面贸易关税并将美元武器化的制裁，为中国推动人民币国际化带来新契机。 （档案照）"></div><p align="center"><em>路透社报道称，伊朗战争、美国施加全面贸易关税并将美元武器化的制裁，为中国推动人民币国际化带来新契机。 （档案照）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/21fe60a188265700e5cf5a3d3e90b4fa92c41ba88c24aba2efe0aee373aaf359?w=800&ssl=1&quality=75" alt="路透社报道称，伊朗战争、美国施加全面贸易关税并将美元武器化的制裁，为中国推动人民币国际化带来新契机。 （档案照）"></div><p align="center"><em>路透社报道称，伊朗战争、美国施加全面贸易关税并将美元武器化的制裁，为中国推动人民币国际化带来新契机。 （档案照）</em></p>
 
 （北京路透电）伊朗战争、美国实施的全面贸易关税，以及将美元武器化的制裁措施，为中国推动 人民币国际化 带来新契机。中国正采取一系列措施，试图借全球地缘政治动荡挑战美元的全球主导地位。
 
@@ -1292,9 +1356,9 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 一些知情者提到，中国还为国有企业设定新目标，要求它们用人民币开展更多业务。中国的支付网络也在加强海外拓展力度，扩大人民币在全球范围内的接受度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc4e9a94f10119932ee2b92c10e5469a3a8edf0e7479b2ac133aeda91f8c7d41c&q=75" alt="摩根资产管理：人民币国际化深化 长期有望升值至少10%"></div><p align="center"><em>摩根资产管理：人民币国际化深化 长期有望升值至少10%</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4e9a94f10119932ee2b92c10e5469a3a8edf0e7479b2ac133aeda91f8c7d41c?w=800&ssl=1&quality=75" alt="摩根资产管理：人民币国际化深化 长期有望升值至少10%"></div><p align="center"><em>摩根资产管理：人民币国际化深化 长期有望升值至少10%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F43e21fd775d528fc141985be4210bae54249eaee0997a201f8ddbb1fc332e1ff&q=75" alt="更多海外机构在华发人民币债券 “熊猫债”发行规模创新高"></div><p align="center"><em>更多海外机构在华发人民币债券 “熊猫债”发行规模创新高</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/43e21fd775d528fc141985be4210bae54249eaee0997a201f8ddbb1fc332e1ff?w=800&ssl=1&quality=75" alt="更多海外机构在华发人民币债券 “熊猫债”发行规模创新高"></div><p align="center"><em>更多海外机构在华发人民币债券 “熊猫债”发行规模创新高</em></p>
 
 路透社指出，上述会议和措施显示，北京对于建立一套以人民币借贷、支出和投资的框架有了更大的紧迫感，目标是打造一个对美元依赖较低的全球金融体系。
 
@@ -1318,7 +1382,7 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 *2026-12-18 21:38｜王阳发*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc444fabf5f3bffe65ecebe33d98f6886406e514bc6aeaf0b0133d861f46b72f2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄循财总理（左）12月15日在二十国集团（G20）领导人峰会举行的第二天，与英国首相伯纳姆（右）会面。两位领导人讨论了如何进一步深化双边伙伴关系，并就区域和国际局势交换意见。 （数码发展及新闻部提供）"></div><p align="center"><em>黄循财总理（左）12月15日在二十国集团（G20）领导人峰会举行的第二天，与英国首相伯纳姆（右）会面。两位领导人讨论了如何进一步深化双边伙伴关系，并就区域和国际局势交换意见。 （数码发展及新闻部提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c444fabf5f3bffe65ecebe33d98f6886406e514bc6aeaf0b0133d861f46b72f2?w=800&ssl=1&quality=75" alt="黄循财总理（左）12月15日在二十国集团（G20）领导人峰会举行的第二天，与英国首相伯纳姆（右）会面。两位领导人讨论了如何进一步深化双边伙伴关系，并就区域和国际局势交换意见。 （数码发展及新闻部提供）"></div><p align="center"><em>黄循财总理（左）12月15日在二十国集团（G20）领导人峰会举行的第二天，与英国首相伯纳姆（右）会面。两位领导人讨论了如何进一步深化双边伙伴关系，并就区域和国际局势交换意见。 （数码发展及新闻部提供）</em></p>
 
 新加坡与英国早前召开“贸易与可持续发展委员会”第二次会议，讨论了两国的贸易与环境事务以及劳工课题，双方欢迎在这些方面持续对话，并期待在共同关心领域继续合作。
 
@@ -1330,39 +1394,15 @@ HBM是一种能让AI处理器快速读取海量数据的专用内存。美国于
 
 在贸易与劳工方面，双方就职场公平、劳工权利和面向未来的工作，互相交流信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F834f3e6f3dfa0dc69f913e6c364e9a1c28a03bc185c9fed275c0744cb71307c5&q=75" alt="黄循财：希望新加坡和加拿大 成为推动改变的国家"></div><p align="center"><em>黄循财：希望新加坡和加拿大 成为推动改变的国家</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/834f3e6f3dfa0dc69f913e6c364e9a1c28a03bc185c9fed275c0744cb71307c5?w=800&ssl=1&quality=75" alt="黄循财：希望新加坡和加拿大 成为推动改变的国家"></div><p align="center"><em>黄循财：希望新加坡和加拿大 成为推动改变的国家</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F76c3731744d8dc77dd8580a804fc521564d284ce6fe3e042620bfdcd77b4fa27&q=75" alt="黄循财总理G20会见英德领导人 共同维护以规则为基础的国际贸易体系"></div><p align="center"><em>黄循财总理G20会见英德领导人 共同维护以规则为基础的国际贸易体系</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/76c3731744d8dc77dd8580a804fc521564d284ce6fe3e042620bfdcd77b4fa27?w=800&ssl=1&quality=75" alt="黄循财总理G20会见英德领导人 共同维护以规则为基础的国际贸易体系"></div><p align="center"><em>黄循财总理G20会见英德领导人 共同维护以规则为基础的国际贸易体系</em></p>
 
 文告说，双方对所开展的建设性交流表示欢迎，并认可在《英国—新加坡自由贸易协定》“贸易与可持续发展”章节框架下持续开展互动所具有的价值。双方期待在共同关心的贸易与可持续发展议题上，继续保持密切合作与交流。
 
 《英国—新加坡自由贸易协定》是在2021年生效，两国长期保持紧密的友好关系，在贸易与投资、国防与安全，以及科技与创新等多个领域保持密切合作。总理 黄循财 于星期二（15日），在 二十国集团（G20） 领导人峰会举行的第二天，与英国首相伯纳姆会面。两位领导人讨论了如何进一步深化双边伙伴关系，并就区域和国际局势交换意见。
 
 標籤：自由贸易协定、新加坡、英国
-
-
----
-### 经历股票发行与交易“丰收年”后 香港金融精英抢购豪宅
-
-*2026-12-18 21:35｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15092bcca12139e7f9d4d2b2c6b285a10c4fedeb938864da7e9640712d671add%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="香港股票发行及交易业务今年表现亮眼，金融业人士有望获得丰厚奖金，当地的金融高管们正掀起一波豪宅购买热潮。 （路透社档案照片）"></div><p align="center"><em>香港股票发行及交易业务今年表现亮眼，金融业人士有望获得丰厚奖金，当地的金融高管们正掀起一波豪宅购买热潮。 （路透社档案照片）</em></p>
-
-（香港彭博电）香港股票发行及交易业务今年表现亮眼，金融业人士有望获得丰厚奖金，当地的金融高管们正掀起一波豪宅购买热潮。
-
-香港今年早些时候上调了豪宅交易印花税，但成交量仍大幅攀升。美联物业的数据显示，截至11月底，售价超过1亿港元（1700万新元）的香港一手住宅今年共录得155宗成交，创逾10年新高。
-
-毕马威数据显示，香港今年首次公开募股募资额 有望创2010年以来新高 ，市场的剧烈波动推升了华尔街银行及其竞争对手的交易收入。香港许多银行家和交易员有望获得丰厚奖金，进一步提振了市场的乐观情绪。
-
-香港的资深银行家、对冲基金经理和企业创始人纷纷斥巨资购入高档公寓和豪宅。香港政府文件显示，在近期备受瞩目的豪宅交易中，摩根士丹利亚洲固定收益业务主管兼全球大宗商品业务联席主管Niall Almeida斥资约2.12亿港元，在香港半山购入一套复式公寓。
-
-交易平台微牛创始人王安全以1.08亿港元购入一栋豪宅。此外，中原地产发布声明称，一名投资银行家本月甚至在没有看房的情形下，便斥资4100万港元购入半山一套两房公寓。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F622adb4a4ce2b2c57f6b4af2937b03837b9fa6e75fc6257906158930a0aff43b&q=75" alt="年内港股IPO募资总额已突破4000亿港元"></div><p align="center"><em>年内港股IPO募资总额已突破4000亿港元</em></p>
-
-需求激增已明显推高房价。据仲量联行数据，香港豪宅价格今年迄今上涨了约3.3%，几乎收复2025年下跌4%的失地。
-
-標籤：香港、豪宅、金融业、香港楼市、财经看点
 
 
 ---
@@ -1812,7 +1852,7 @@ TNG数码强调，征收手续费是为了应付部分营运开销，包括交�
 
 *2026-12-19 20:25｜卓舒畅*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1a5fa60860e819f1466b514608da334750fa34235679683848464c46155a3912?w=800&ssl=1&quality=75" alt="在我国围棋协会会长李信强（右）的注视下，新加坡首名围棋职业棋手陈奕航（右下灰衣）战胜队友陈亦函（左前），成为冠军。 （周国威摄）"></div><p align="center"><em>在我国围棋协会会长李信强（右）的注视下，新加坡首名围棋职业棋手陈奕航（右下灰衣）战胜队友陈亦函（左前），成为冠军。 （周国威摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/41cbead8f3be3c1fc23c13cb49281cdb8ff82ab1719d4747204ef5ca0e8e75c9?w=800&ssl=1&quality=75" alt="末轮中，新加坡首名围棋职业棋手陈奕航（右）战胜队友陈亦函（左前），成为冠军。 （周国威摄）"></div><p align="center"><em>末轮中，新加坡首名围棋职业棋手陈奕航（右）战胜队友陈亦函（左前），成为冠军。 （周国威摄）</em></p>
 
 经过一日五轮的密集较量，16岁的新加坡首名围棋职业棋手陈奕航在“狮城内战”中战胜队友陈亦函，摘下首届“茅台杯”东南亚围棋锦标赛男子组冠军。
 
@@ -1835,6 +1875,8 @@ TNG数码强调，征收手续费是为了应付部分营运开销，包括交�
 首次出国参赛便一举摘金的阮玉珠金受访时坦言，她在关键对局中一度处于下风，原本以为败局已定，所幸抓住对手的失误才得以反败为胜。
 
 谈及首次来新参赛的感受，她表示现场参赛人数众多，让她有些紧张，但也非常珍惜能与东南亚各地棋手切磋的机会，并希望这项区域赛事能够每年举办下去。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1cfd5196c21bef0799381484419e0f1dcf444bcfbcad93555f16f8c382602a67?w=800&ssl=1&quality=75" alt="我国围棋协会会长李信强（右）也在比赛现场观赛，他期待围棋日后能成为东运会竞赛项目。（周国威摄）"></div><p align="center"><em>我国围棋协会会长李信强（右）也在比赛现场观赛，他期待围棋日后能成为东运会竞赛项目。（周国威摄）</em></p>
 
 新加坡围棋协会会长李信强在现场向《联合早报》透露，本届赛事受亚运会启发而办，希望能借此助力围棋跻身2029年在本地举行的 东运会 。
 
@@ -2164,11 +2206,11 @@ Statement: Scuderia Ferrari HP announces that Matteo Togninalli has ended his co
 
 
 ---
-### 三四米长竿路边“收割”芒果 兀兰男子引居民两极反应
+### 男子持长竿路边“收割”芒果 兀兰居民反应两极
 
 *2026-12-19 15:21｜姚进顺*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b86812eb2113f725a65245467baf6f7ee45171935c874836fd87216cdd2f469%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="记者星期五（12月18日）上午走访时，发现树上结出的芒果目前仍偏小，距离成熟期还有一段时间。 （取自Stomp、郑一鸣摄）"></div><p align="center"><em>记者星期五（12月18日）上午走访时，发现树上结出的芒果目前仍偏小，距离成熟期还有一段时间。 （取自Stomp、郑一鸣摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b86812eb2113f725a65245467baf6f7ee45171935c874836fd87216cdd2f469%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="记者12月18日上午走访时，发现树上结出的芒果目前仍偏小，距离成熟期还有一段时间。 （取自Stomp／郑一鸣摄）"></div><p align="center"><em>记者12月18日上午走访时，发现树上结出的芒果目前仍偏小，距离成熟期还有一段时间。 （取自Stomp／郑一鸣摄）</em></p>
 
 一根三四米长的自制金属长竿伸向路边芒果树，男子在兀兰“收割”树上芒果，引来居民两极反应：有人笑称帮路人除隐患，有人质疑“不许采为何种”。市镇理事会提醒，擅自采摘公共区域果实属违法，园艺团队会在果实成熟后采摘分发给居民。
 
@@ -2186,15 +2228,15 @@ Statement: Scuderia Ferrari HP announces that Matteo Togninalli has ended his co
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcfe5f05e59429d160aa6e472c964a2e5254cbf05833bb48d98411e8cd670b3b3&q=75" alt="罗弄榴梿落果成熟 居民树下静候望尝鲜"></div><p align="center"><em>罗弄榴梿落果成熟 居民树下静候望尝鲜</em></p>
 
-库马尔并不介意，也认为没什么好抱怨。“我觉得没关系，至少他也是做了件好事。人们在人行道上走动，万一芒果掉下来砸到头怎么办？”
+库马尔并不介意，也认为没什么好抱怨的。“我觉得没关系，至少他也是做了件好事。人们在人行道上走动，万一芒果掉下来砸到头怎么办？”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08d30e10cdb805effb63af07147b186a8d2fe2120d4f23d547d0d492cc99f1d9&q=60" alt="兀兰5道组屋区种了不少芒果树，树身约有四层楼高。由于绿色的芒果隐身在枝叶间，路人若不抬头，不易察觉。（郑一鸣摄）"></div><p align="center"><em>兀兰5道组屋区种了不少芒果树，树身约有四层楼高。由于绿色的芒果隐身在枝叶间，路人若不抬头，不易察觉。（郑一鸣摄）</em></p>
 
-不过，也有居民认为这种行为不可取。83岁居民侯女士说，若撞见有人摘芒果，她会提醒对方这不合法；但她也坦言，对方既然敢明目张胆地摘，想必不怕犯法，“谁敢讲他”。
+不过，也有居民认为，这种行为不可取。83岁居民侯女士说，若撞见有人摘芒果，她会提醒对方这不合法；但她也坦言，对方既然敢明目张胆地摘，想必不怕犯法，“谁敢讲他”。
 
 侯女士透露，约七年前曾见过两名男子在这一区采芒果，当时芒果树还较矮、结果也多，近几年已较少见到类似情况。她也不禁疑惑：“既然政府不允许居民采摘，那种芒果树做什么？感觉很矛盾。”
 
-马西岭—油池市镇理事会答复《联合早报》询问时说，当局知悉有公众在兀兰通道50第894C座组屋附近采摘芒果，并提醒公众切勿擅自采摘公共区域果实。
+马西岭—油池市镇理事会答复《联合早报》询问时说，当局知悉有公众在兀兰50通道第894C座组屋附近采摘芒果，并提醒公众切勿擅自采摘公共区域果实。
 
 市镇会发言人说，当局定期检查和养护区内树木及周边绿化设施，确保树木得到妥善照料、环境安全整洁；每逢芒果结果季节，园艺团队会待果实成熟后采摘，再分发给居民。
 
@@ -2202,7 +2244,7 @@ Statement: Scuderia Ferrari HP announces that Matteo Togninalli has ended his co
 
 市镇会也提醒公众，根据《公园与树木法令》，未经授权擅自采摘或移除公共区域内的植物或其任何部分，均属违法行为。
 
-根据我国法律，所有种植在国有土地上的树木（包括果实）均归国家所有，树木也多由国家公园局管理。
+根据我国法律，所有种植在国有土地上的树木（包括果实）均归国家所有，树木也多由 国家公园局 管理。
 
 未经许可在公共公园内采摘或收集果实者，最高可被罚款5000元；若在自然保护区或国家公园内犯法，最高可被罚款5万元，或监禁最长六个月，或两者兼施。
 
@@ -2664,6 +2706,30 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 
 ---
+### 港澳特首明起赴北京述职
+
+*2026-12-19 14:41｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+香港特首李家超和澳门特首岑浩辉将从星期天（12月20日）起到北京述职。这将是李家超上任以来，第五次赴京述职。
+
+根据港府新闻公报，李家超将于星期天至星期二（22日）到北京述职，向中国国家领导人汇报香港各方面的最新情况。行政长官办公室主任叶文娟将会随行。
+
+在李家超离港期间，政务司司长陈国基将署理行政长官职务。《明报》报道，这将是李家超本届任期内最后一次述职。
+
+中国国家主席习近平去年12月16日在中南海瀛台，会见赴京述职的李家超时说，一年来李家超带领特别行政区政府，勇于担当、积极进取，坚定维护国家主权、安全、发展利益，成功举行香港立法会选举，实现经济稳步增长，香港由治及兴迈出新步伐。中央对李家超和特别行政区政府的工作是充分肯定的。
+
+澳门行政长官岑浩辉也将于12月20日至22日前往北京述职，向国家领导人汇报澳门特区政府过去一年的施政工作和2027年的施政重点。
+
+中汽协吁行业企业坚持长期主义 也请消费者信任企业
+
+中国发布中外联合军事训练条例 加强与外军联演全流程管理
+
+標籤：李家超、北京
+
+
+---
 ### 中汽协吁行业企业坚持长期主义 也请消费者信任企业
 
 *2026-12-19 14:31｜联合早报*
@@ -2742,7 +2808,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 12:35｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9323fd1fb69b5f94e9f2c2ee596ec3cba4704c67cf7fcc254657c2fa84afa4cf?w=800&ssl=1&quality=75" alt="澎湃新闻曝光的哈尔滨市宰销濒死猪肉丑闻震惊中国。 （互联网）"></div><p align="center"><em>澎湃新闻曝光的哈尔滨市宰销濒死猪肉丑闻震惊中国。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9323fd1fb69b5f94e9f2c2ee596ec3cba4704c67cf7fcc254657c2fa84afa4cf%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="澎湃新闻曝光的哈尔滨市宰销濒死猪肉丑闻震惊中国。 （互联网）"></div><p align="center"><em>澎湃新闻曝光的哈尔滨市宰销濒死猪肉丑闻震惊中国。 （互联网）</em></p>
 
 针对黑龙江哈尔滨市濒死病猪非法屠宰销售事件，中国国务院食安办等四部门约谈哈尔滨政府主要负责人。黑龙江省委常委会会议也强调，要以最严格的监管、最严肃的问责，全面排查整治食品安全全链条各环节风险隐患。
 
@@ -2754,9 +2820,9 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 另据黑龙江日报报道，中共黑龙江省委书记许勤星期五（12月18日）主持召开省委常委会会议，传达贯彻中共总书记习近平在二十国集团领导人第二十一次峰会上的重要讲话、对法治宣传教育工作的重要指示和全国法治宣传教育大会精神等。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c4bf0481a77e334a71976bfc5488dce185872e337beb5a417e71b7d2ad12f93?w=800&ssl=1&quality=75" alt="哈尔滨濒死病猪再引中国食安担忧 报道被删加剧信任危机"></div><p align="center"><em>哈尔滨濒死病猪再引中国食安担忧 报道被删加剧信任危机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c4bf0481a77e334a71976bfc5488dce185872e337beb5a417e71b7d2ad12f93&q=75" alt="哈尔滨濒死病猪再引中国食安担忧 报道被删加剧信任危机"></div><p align="center"><em>哈尔滨濒死病猪再引中国食安担忧 报道被删加剧信任危机</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/351d0228ffa92c59f8acac1b4cb91faca85663db2ee4242a3fd2662205ab586f?w=800&ssl=1&quality=75" alt="下午察：病死猪肉与经济下行"></div><p align="center"><em>下午察：病死猪肉与经济下行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F351d0228ffa92c59f8acac1b4cb91faca85663db2ee4242a3fd2662205ab586f&q=75" alt="下午察：病死猪肉与经济下行"></div><p align="center"><em>下午察：病死猪肉与经济下行</em></p>
 
 会议对加强食品安全工作作出部署，要求各地各有关部门单位坚决贯彻落实习近平关于食品安全的重要论述，全面落实中共中央决策和国务院部署，把保障食品安全的政治责任扛在肩上、落实在行动上，以最严谨的标准、最严格的监管、最严厉的处罚、最严肃的问责，全面排查整治食品安全全链条各环节风险隐患，坚决查处违法违规行为，严格执行监管制度机制，切实筑牢食品安全防线。
 
@@ -2838,7 +2904,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 10:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e269ef70bb49ee5e3e8546c32a61c92d599b755eb7935a0402cfcc4387d9b21%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="电影《沙丘3》在中国的上映计划据报陷入不确定性。图为挂在中国北京商场外的《沙丘3》宣传海报，摄于星期六（12月19日）。 （法新社）"></div><p align="center"><em>电影《沙丘3》在中国的上映计划据报陷入不确定性。图为挂在中国北京商场外的《沙丘3》宣传海报，摄于星期六（12月19日）。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e269ef70bb49ee5e3e8546c32a61c92d599b755eb7935a0402cfcc4387d9b21?w=800&ssl=1&quality=75" alt="电影《沙丘3》在中国的上映计划据报陷入不确定性。图为挂在中国北京商场外的《沙丘3》宣传海报，摄于星期六（12月19日）。 （法新社）"></div><p align="center"><em>电影《沙丘3》在中国的上映计划据报陷入不确定性。图为挂在中国北京商场外的《沙丘3》宣传海报，摄于星期六（12月19日）。 （法新社）</em></p>
 
 原订12月31日在中国上映的科幻史诗电影《沙丘3》（Dune: Part Three），一些超前点映场次突传取消。有发行方称，上映计划陷入不确定性。此前，电影服装设计师在访谈中提到，男主角的服饰设计灵感来源与西藏精神领袖达赖喇嘛有关。
 
@@ -3026,35 +3092,31 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 
 ---
-### 中天前主播涉共谍案延烧 台法务部长与司法院秘书长爆激烈口角
+### 圣诞老人“飞檐走壁” 首尔鞍山上演节日攀岩
 
-*2026-12-18 22:09｜庄慧良*
+*2026-12-19 16:58｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a17a2869711bf4a4858284c1ff63a21d5504af2417503ea92e7eca9d281946f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中天电视台主播林宸佑今年1月因涉嫌收受中国大陆资金，制作播放反罢免节目并向六名军人行贿，遭检方声押禁见。 （互联网）"></div><p align="center"><em>中天电视台主播林宸佑今年1月因涉嫌收受中国大陆资金，制作播放反罢免节目并向六名军人行贿，遭检方声押禁见。 （互联网）</em></p>
+圣诞节将至，韩国首尔鞍山星期六（12月19日）出现一群“圣诞老人”攀岩的趣味画面。当地气温约零下1摄氏度，一个登山俱乐部的成员换上圣诞老人服装，戴上红帽、粘上白胡子，在鞍山的岩壁上举行圣诞主题攀岩活动，提前庆祝佳节。
 
-卷入共谍案的台湾中天新闻前主播林宸佑 （绰号马德），近日交保裁定两度遭撤销，最终被羁押禁见。这起案件意外引爆高雄桥头地方法院与桥头地检署连日隔空交锋，台湾法务部长郑铭谦与司法院秘书长高金枝也为该案是否应该交由国民法官审理，在立法院爆发口角。
+圣诞老人“飞檐走壁” 首尔鞍山上演节日攀岩
 
-林宸佑今年1月因涉嫌收受中国大陆资金，制作播放反罢免节目并向六名军人行贿，遭检方声押禁见。检方今年5月以涉嫌违反《反渗透法》《贪污治罪条例》及《洗钱防制法》等罪起诉， 求判处林宸佑12年监禁 。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa31ae32dcb094a0ee2e8c41763ec8d9d7181fa92c266c0a19946b27d987c2572%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-高雄桥头地方法院12月3日裁定，林宸佑可以50万元（新台币，下同，约2万新元）交保，但被限制住居、出境和出海。检方不服裁决提出抗告，高等法院高雄分院星期一（12月14日）撤销原裁决，将案件发回地方法院重新裁定。
+圣诞节将至，首尔鞍山星期六（12月19日）出现一群“圣诞老人”攀岩的趣味画面。当地气温约零下1摄氏度，一个登山俱乐部的成员换上圣诞老人服装，戴上红帽、粘上白胡子，在鞍山的岩壁上举行圣诞主题攀岩活动，提前庆祝佳节。
 
-地院星期二（15日）重新开庭，将保释金提高至70万元，并要求林宸佑佩戴电子脚环及定期报到。检方以林宸佑将形成国安破口为由二度抗告，高雄分院星期四（17日）再度撤销保释裁决，将案件发回地院。
+参加者中不乏资深登山者，包括曾参与珠穆朗玛峰远征的队员。他们系上安全绳索，在陡峭的岩石间攀爬、横渡，红白相间的身影在冬日山林与首尔城市天际线的映衬下格外醒目。
 
-桥头地院当天重新裁定延长羁押，但当晚罕见发布千字新闻稿，批评检方“侦查未达完备即起诉”，起诉书对于部分军人交付机密文件的时间、所获报酬，均以“略”字带过，之后又耗时近七个月才提出机密等级列表，几乎把一审九个月羁押上限耗尽。
+首尔12月上旬异常温暖，平均气温比常年高出5.7摄氏度，近日冷空气南下才明显降温。天气预报显示，首尔圣诞节当天上午预计有阵雪，最高气温2摄氏度、最低气温零下8摄氏度，有望迎来白色圣诞。（法新社）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba24b9332f7727149482983ad0edf9fde3c4c3acd1e443ade83bbd8f412e9ad9&q=75" alt="特稿：从基层官兵到媒体人 大陆对台渗透网络横跨军队社会"></div><p align="center"><em>特稿：从基层官兵到媒体人 大陆对台渗透网络横跨军队社会</em></p>
+“最难做的面包”潘尼朵尼 糅进圣诞的温暖香甜
 
-郑铭谦星期四在立法院答询时，对地院先前裁定林宸佑保释深表遗憾，指这会造成重大国安破口。在回应案件是否应该交由国民法官（指普通民众加入职业法官共同审判）审理时，郑铭谦指此案涉及机密，不适合让民众进入法庭旁听。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F422939996c66d10ca9779ce2a9584264dd25d811f8c84845b2185711fd87e269&q=75" alt="“最难做的面包”潘尼朵尼 糅进圣诞的温暖香甜"></div>
 
-不过，高金枝反驳，国民法官审不审此案与法官裁定羁押与否是两回事，检察官应该提供资料让法官了解，“不是在卷面上写国安，它就一定是国安”，“不能只有理由，没有证据”。
+强降雨致厄瓜多尔洪灾 至少11死12失踪
 
-郑铭谦则坚称，检方在5月19日申请该案不适用国民法官审理时已阐明理由，高金枝闻言欲再反驳，两人随后爆发激烈语言冲突，高金枝当场指责郑铭谦说谎。
+被指“严重行为不当” 剑桥大学校监暂停部分职务
 
-法务部当晚发声明，指高金枝混淆视听，对此甚表遗憾。
-
-民众党主席黄国昌星期五（18日）在脸书指，高金枝戳破郑铭谦的谎言后，引发后续一连串院检争执，撇开个案，争议的核心在于双方都站在各自立场、相互卸责，这也是为何台湾司法普遍不受到人民信任的关键原因之一。
-
-標籤：行贿、国安法、中天新闻、台湾、台湾政治
+標籤：圣诞节、首尔、韩国、圣诞老人
 
 
 ---
@@ -3062,7 +3124,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 16:39｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9566e9b4ceda2bfe89da7299cfd697fd33621352c025f8d5cff88861ad11c0f?w=800&ssl=1&quality=75" alt="12月18日，厄瓜多尔西部城镇曼塔市的居民在淹水的街道上行走。 （法新社）"></div><p align="center"><em>12月18日，厄瓜多尔西部城镇曼塔市的居民在淹水的街道上行走。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9566e9b4ceda2bfe89da7299cfd697fd33621352c025f8d5cff88861ad11c0f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月18日，厄瓜多尔西部城镇曼塔市的居民在淹水的街道上行走。 （法新社）"></div><p align="center"><em>12月18日，厄瓜多尔西部城镇曼塔市的居民在淹水的街道上行走。 （法新社）</em></p>
 
 厄瓜多尔 沿海地区连续 强降雨 导致发生洪水、泥石流等灾害，两座受灾城镇已有至少11人死亡，另有12人失踪。
 
@@ -3074,9 +3136,9 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 莱昂内斯说，由于当前的天气状况不允许，对失踪者的搜救工作将在星期六（19日）恢复。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a28dd92343d055cd20726ce4df9bfcb4f574eef35543ad1ba6f5271f13f6367d?w=800&ssl=1&quality=75" alt="美国西南部强降雨引发洪水 多地强制撤离"></div><p align="center"><em>美国西南部强降雨引发洪水 多地强制撤离</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa28dd92343d055cd20726ce4df9bfcb4f574eef35543ad1ba6f5271f13f6367d&q=75" alt="美国西南部强降雨引发洪水 多地强制撤离"></div><p align="center"><em>美国西南部强降雨引发洪水 多地强制撤离</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/98744ef1f138e5216438544229a0daa5c01a0dfba20f3d7f8cad4953d91d3250?w=800&ssl=1&quality=75" alt="加沙强降雨导致沙堤坍塌 六人受伤四人丧命"></div><p align="center"><em>加沙强降雨导致沙堤坍塌 六人受伤四人丧命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F98744ef1f138e5216438544229a0daa5c01a0dfba20f3d7f8cad4953d91d3250&q=75" alt="加沙强降雨导致沙堤坍塌 六人受伤四人丧命"></div><p align="center"><em>加沙强降雨导致沙堤坍塌 六人受伤四人丧命</em></p>
 
 厄瓜多尔政府8月29日宣布，受厄尔尼诺现象影响，全国进入红色警报状态。国家风险管理秘书处报告指出，自今年8月29日以来，厄瓜多尔因降雨相关灾害事件死亡的人数已升至74人。
 
@@ -3092,7 +3154,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 16:17｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa576c8c425064c8ffa220fefc08d38a6f693874046fb6d0771700a07782279c?w=800&ssl=1&quality=75" alt="目前澳洲已禁止16岁以下青少年使用社媒，英国也准备出台类似限制。图为今年2月23日，伦敦两名高中生使用手机。 （路透社档案照片）"></div><p align="center"><em>目前澳洲已禁止16岁以下青少年使用社媒，英国也准备出台类似限制。图为今年2月23日，伦敦两名高中生使用手机。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa576c8c425064c8ffa220fefc08d38a6f693874046fb6d0771700a07782279c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="目前澳洲已禁止16岁以下青少年使用社媒，英国也准备出台类似限制。图为今年2月23日，伦敦两名高中生使用手机。 （路透社档案照片）"></div><p align="center"><em>目前澳洲已禁止16岁以下青少年使用社媒，英国也准备出台类似限制。图为今年2月23日，伦敦两名高中生使用手机。 （路透社档案照片）</em></p>
 
 随着各国政府日益收紧对未成年人使用社交媒体的监管， 印度 儿童权利监督机构提议限制未成年人能够使用的社媒功能，包括对他们接触社交媒体算法和 人工智能 （AI） 聊天机器人实施全面限制。
 
@@ -3104,7 +3166,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 平台还必须防止陌生成年人联系儿童、限制定向广告，并禁用旨在鼓励过度游戏或消费的功能。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/337987a1faf9b91a07ad44eb7f203231c83381382ed189a1178488c7d74606b5?w=800&ssl=1&quality=75" alt="澳洲社媒禁令实施一年 仍有逾四成儿童持有社媒账号"></div><p align="center"><em>澳洲社媒禁令实施一年 仍有逾四成儿童持有社媒账号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F337987a1faf9b91a07ad44eb7f203231c83381382ed189a1178488c7d74606b5&q=75" alt="澳洲社媒禁令实施一年 仍有逾四成儿童持有社媒账号"></div><p align="center"><em>澳洲社媒禁令实施一年 仍有逾四成儿童持有社媒账号</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3&q=75" alt="意大利通过新法 禁13岁以下儿童用社媒"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
 
@@ -3126,7 +3188,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 15:40｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/514cc586a16c9b48e7598f29004702e321229c062461d04ba604c543b2d2a74a?w=800&ssl=1&quality=75" alt="12月17日，美国佛罗里达州劳德代尔堡-好莱坞国际机场在当地遭遇雷暴和突发性洪水袭击后，被下达了地面停飞令，多架飞机在地面等待。 （法新社）"></div><p align="center"><em>12月17日，美国佛罗里达州劳德代尔堡-好莱坞国际机场在当地遭遇雷暴和突发性洪水袭击后，被下达了地面停飞令，多架飞机在地面等待。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F514cc586a16c9b48e7598f29004702e321229c062461d04ba604c543b2d2a74a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月17日，美国佛罗里达州劳德代尔堡-好莱坞国际机场在当地遭遇雷暴和突发性洪水袭击后，被下达了地面停飞令，多架飞机在地面等待。 （法新社）"></div><p align="center"><em>12月17日，美国佛罗里达州劳德代尔堡-好莱坞国际机场在当地遭遇雷暴和突发性洪水袭击后，被下达了地面停飞令，多架飞机在地面等待。 （法新社）</em></p>
 
 美国媒体报道，美国联邦航空管理局正在推动由人工智能接管部分目前由人类空中交通管制员承担的职责。
 
@@ -3138,9 +3200,9 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 这套工具已于11月10日在全美范围内部署，但遭到了20多名众议院民主党人的反对，他们对系统的部署表示严重关切。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0b694007b8e85468f0d0fda53977866ae213e853c186ea11acb06c058c46b6e?w=800&ssl=1&quality=75" alt="数码出入境系统频故障 航空业者预警圣诞通关恐大排长龙"></div><p align="center"><em>数码出入境系统频故障 航空业者预警圣诞通关恐大排长龙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0b694007b8e85468f0d0fda53977866ae213e853c186ea11acb06c058c46b6e&q=75" alt="数码出入境系统频故障 航空业者预警圣诞通关恐大排长龙"></div><p align="center"><em>数码出入境系统频故障 航空业者预警圣诞通关恐大排长龙</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae6a0231a4dbd7b81a7676c2cc62bdcba4146bd98f6264fecfe3de13fc3ebaf8?w=800&ssl=1&quality=75" alt="美国纽约机场致命碰撞 两空管员提前下班遭解雇"></div><p align="center"><em>美国纽约机场致命碰撞 两空管员提前下班遭解雇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fae6a0231a4dbd7b81a7676c2cc62bdcba4146bd98f6264fecfe3de13fc3ebaf8&q=75" alt="美国纽约机场致命碰撞 两空管员提前下班遭解雇"></div><p align="center"><em>美国纽约机场致命碰撞 两空管员提前下班遭解雇</em></p>
 
 报道称，联邦航空局空中交通部门副主管威尔班克斯（Chris Wilbanks）在11月的一次会议上告诉员工，联邦航空局打算超越初步实验阶段，允许AI在高空指挥飞机，人类监督员则仅作为“例外控制”（control by exception）之用。
 
@@ -3158,7 +3220,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 14:51｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/392edaf0538026270436d301938245bd70cfdd52fc92c2128f85561b2135e84a?w=800&ssl=1&quality=75" alt="12月以来，已有至少两名驻冲绳美军因涉酒驾被捕，驻日美军已收紧夜间外出饮酒纪律。 （法新社档照片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F392edaf0538026270436d301938245bd70cfdd52fc92c2128f85561b2135e84a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月以来，已有至少两名驻冲绳美军因涉酒驾被捕，驻日美军已收紧夜间外出饮酒纪律。 （法新社档照片）"></div>
 
 12月以来，已有至少两名驻冲绳美军因涉酒驾被捕，驻日美军已收紧夜间外出饮酒纪律。 （法新社档照片）
 
@@ -3172,9 +3234,9 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 驻日美军设新规 更严格限制出入基地外饮酒场所
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3066e80d249d412a6d6cf6f3f41615b0d887e321c4802a291dee2d3f5a35e37?w=800&ssl=1&quality=75" alt="驻日美军设新规 更严格限制出入基地外饮酒场所"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3066e80d249d412a6d6cf6f3f41615b0d887e321c4802a291dee2d3f5a35e37&q=75" alt="驻日美军设新规 更严格限制出入基地外饮酒场所"></div>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b20d68edae5bb2528e4c0b63e48fa3512dd27b97aeb6389ce44c5ebb643abcd8?w=800&ssl=1&quality=75" alt="一驻日美军人员因涉嫌非法侵入住宅被捕"></div><p align="center"><em>一驻日美军人员因涉嫌非法侵入住宅被捕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb20d68edae5bb2528e4c0b63e48fa3512dd27b97aeb6389ce44c5ebb643abcd8&q=75" alt="一驻日美军人员因涉嫌非法侵入住宅被捕"></div><p align="center"><em>一驻日美军人员因涉嫌非法侵入住宅被捕</em></p>
 
 此后，原则上禁止所有驻日美军人员每日零时至凌晨5时，在基地外饮酒。这项新规已于12月7日生效。
 
@@ -3188,7 +3250,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 13:36｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2bc173de79bf328e91fd3d02a205430ee2be2cfb724b6ffe9a6545d4d85740c7?w=800&ssl=1&quality=75" alt="虽然美国总统特朗普促成以色列与哈马斯的停火协议，但以色列目前还在频繁打击加沙地带。图为加沙流离失所的巴勒斯坦人在加沙城扎营栖身。 （彭博社）"></div><p align="center"><em>虽然美国总统特朗普促成以色列与哈马斯的停火协议，但以色列目前还在频繁打击加沙地带。图为加沙流离失所的巴勒斯坦人在加沙城扎营栖身。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bc173de79bf328e91fd3d02a205430ee2be2cfb724b6ffe9a6545d4d85740c7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="虽然美国总统特朗普促成以色列与哈马斯的停火协议，但以色列目前还在频繁打击加沙地带。图为加沙流离失所的巴勒斯坦人在加沙城扎营栖身。 （彭博社）"></div><p align="center"><em>虽然美国总统特朗普促成以色列与哈马斯的停火协议，但以色列目前还在频繁打击加沙地带。图为加沙流离失所的巴勒斯坦人在加沙城扎营栖身。 （彭博社）</em></p>
 
 美国民主党参议员透露，白宫已绕过国会对军售的审查程序，批准向以色列出售价值60亿美元（约78亿新元）的武器。
 
@@ -3202,7 +3264,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62b6ca8a20eee2a0040f6cd8115ac4b290e429c6ac311e4f25ba17b72852f86a&q=75" alt="以色列新总理艾森科特下周赴美会晤特朗普"></div><p align="center"><em>以色列新总理艾森科特下周赴美会晤特朗普</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf37cf1eb3052f5b5fa1d4391c337d447062ee461a8d003119c55a2e38daadf4?w=800&ssl=1&quality=75" alt="艾森科特表明以军短期内不会撤出加沙"></div><p align="center"><em>艾森科特表明以军短期内不会撤出加沙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf37cf1eb3052f5b5fa1d4391c337d447062ee461a8d003119c55a2e38daadf4&q=75" alt="艾森科特表明以军短期内不会撤出加沙"></div><p align="center"><em>艾森科特表明以军短期内不会撤出加沙</em></p>
 
 美国国务院发言人在向法新社发表的声明中证实这笔军售，但未明确具体涉及哪些国家或具体的金额分配。
 
@@ -3222,7 +3284,7 @@ Seedly已采取措施确保受影响系统安全、修补漏洞，并关闭所�
 
 *2026-12-19 13:23｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/886e056fa66afb81a64cd9fe100fc8fa048b5fad623b0c062bad41c4d0a96b02?w=800&ssl=1&quality=75" alt="英伟达标准的GB300 NVL72服务器机架内置72枚Blackwell Ultra晶片和36枚Grace处理器，重逾1500公斤，体积如同一台大型冰箱。 （路透社示意图）"></div><p align="center"><em>英伟达标准的GB300 NVL72服务器机架内置72枚Blackwell Ultra晶片和36枚Grace处理器，重逾1500公斤，体积如同一台大型冰箱。 （路透社示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F886e056fa66afb81a64cd9fe100fc8fa048b5fad623b0c062bad41c4d0a96b02%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英伟达标准的GB300 NVL72服务器机架内置72枚Blackwell Ultra晶片和36枚Grace处理器，重逾1500公斤，体积如同一台大型冰箱。 （路透社示意图）"></div><p align="center"><em>英伟达标准的GB300 NVL72服务器机架内置72枚Blackwell Ultra晶片和36枚Grace处理器，重逾1500公斤，体积如同一台大型冰箱。 （路透社示意图）</em></p>
 
 面对越来越多证据显示中国企业绕过美国出口管制取得英伟达先进晶片，英伟达首席执行长黄仁勋终于不再否认。彭博社引述美国国会12月1日听证会的官方记录报道，多年来一直宣称晶片走私不存在、后来又淡化其重要性的黄仁勋，当天坦承这是一个“复杂的问题”。
 
@@ -3274,7 +3336,7 @@ BIS高层坦承人手不足。局长凯斯勒今年7月向国会申请增拨经�
 
 *2026-12-19 11:11｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/deef3ade0cef09a91996fec3176fccf3e93f966aeb093a1d2949d7cecc5f0ff4?w=800&ssl=1&quality=75" alt="Anthropic限制的研究范畴涵盖训练数据、分词器、模型架构、优化器，以及针对各种规模模型的扩展研究。 （路透社）"></div><p align="center"><em>Anthropic限制的研究范畴涵盖训练数据、分词器、模型架构、优化器，以及针对各种规模模型的扩展研究。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdeef3ade0cef09a91996fec3176fccf3e93f966aeb093a1d2949d7cecc5f0ff4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="Anthropic限制的研究范畴涵盖训练数据、分词器、模型架构、优化器，以及针对各种规模模型的扩展研究。 （路透社）"></div><p align="center"><em>Anthropic限制的研究范畴涵盖训练数据、分词器、模型架构、优化器，以及针对各种规模模型的扩展研究。 （路透社）</em></p>
 
 美国人工智能（AI）巨头Anthropic说，会加强对AI研究领域使用公司旗下AI助手Claude的各项保障措施；在公司下一代大语言模型Opus中，会禁止进行与“预训练”相关的研究，从而防止AI技术出现难以控制的快速演进。
 
@@ -3286,9 +3348,9 @@ BIS高层坦承人手不足。局长凯斯勒今年7月向国会申请增拨经�
 
 Anthropic还说，会调整公司旗下公开模型（如Claude Opus 5.5）的训练方式，以便放缓这些模型在相关领域的能力提升速度。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/498ce0f6482acc767110faff96ff58d6511ed4504b43cd2106c1c5bd8e65c1c7?w=800&ssl=1&quality=75" alt="舒默：AI监管须列为新国会首要任务"></div><p align="center"><em>舒默：AI监管须列为新国会首要任务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F498ce0f6482acc767110faff96ff58d6511ed4504b43cd2106c1c5bd8e65c1c7&q=75" alt="舒默：AI监管须列为新国会首要任务"></div><p align="center"><em>舒默：AI监管须列为新国会首要任务</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/27cd9f4f9b8c8d7ea781df68643383ad3071cb76733ab630218660caebfbceda?w=800&ssl=1&quality=75" alt="韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍"></div><p align="center"><em>韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27cd9f4f9b8c8d7ea781df68643383ad3071cb76733ab630218660caebfbceda&q=75" alt="韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍"></div><p align="center"><em>韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍</em></p>
 
 Anthropic希望能够确保，新模型在这些方面的能力不会大幅超越Claude Opus 5.5。
 
@@ -3302,7 +3364,7 @@ Claude Opus 5.5是Anthropic于今年9月底发布的 Claude 5.5系列首款旗�
 
 *2026-12-19 10:12｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5d8bea1b2ed751e9cd02cbf09c71511126045166ef808471ff6d085f79c737c?w=800&ssl=1&quality=75" alt="美国商务部长卢特尼克星期四（12月17日）在国会出席参议院银行委员会的听证会，将他对华晶片出口相关决策的责任，都归于贝森特和贸易代表格里尔等其他官员。 （彭博社）"></div><p align="center"><em>美国商务部长卢特尼克星期四（12月17日）在国会出席参议院银行委员会的听证会，将他对华晶片出口相关决策的责任，都归于贝森特和贸易代表格里尔等其他官员。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5d8bea1b2ed751e9cd02cbf09c71511126045166ef808471ff6d085f79c737c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国商务部长卢特尼克星期四（12月17日）在国会出席参议院银行委员会的听证会，将他对华晶片出口相关决策的责任，都归于贝森特和贸易代表格里尔等其他官员。 （彭博社）"></div><p align="center"><em>美国商务部长卢特尼克星期四（12月17日）在国会出席参议院银行委员会的听证会，将他对华晶片出口相关决策的责任，都归于贝森特和贸易代表格里尔等其他官员。 （彭博社）</em></p>
 
 （西棕榈滩综合电）美国总统 特朗普 说，商务部长 卢特尼克 和财长 贝森特 已会面，就限制 英伟达 先进晶片出口到中国的问题化解分歧。这两名内阁重臣此前因处理英伟达晶片的国家安全问题， 罕见地在公开场合互相指责。
 
@@ -3342,7 +3404,7 @@ Claude Opus 5.5是Anthropic于今年9月底发布的 Claude 5.5系列首款旗�
 
 *2026-12-19 10:09｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4c3ca3a9e2251198bf12c6fa03d6c8039bd4747ee7eb714d2549687bdc36d642?w=800&ssl=1&quality=75" alt="黄仁勋11月12日辞去英伟达首席执行长职务，后又于当月17日复职。图为黄仁勋6月2日在台北参加活动，他手中拿着英伟达的Blackwell平台。 （路透社档案照片）"></div><p align="center"><em>黄仁勋11月12日辞去英伟达首席执行长职务，后又于当月17日复职。图为黄仁勋6月2日在台北参加活动，他手中拿着英伟达的Blackwell平台。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c3ca3a9e2251198bf12c6fa03d6c8039bd4747ee7eb714d2549687bdc36d642%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄仁勋11月12日辞去英伟达首席执行长职务，后又于当月17日复职。图为黄仁勋6月2日在台北参加活动，他手中拿着英伟达的Blackwell平台。 （路透社档案照片）"></div><p align="center"><em>黄仁勋11月12日辞去英伟达首席执行长职务，后又于当月17日复职。图为黄仁勋6月2日在台北参加活动，他手中拿着英伟达的Blackwell平台。 （路透社档案照片）</em></p>
 
 英伟达董事会说，特朗普政府高层确认黄仁勋不构成国家安全风险后，英伟达才重新聘用他担任首席执行长。
 
@@ -3354,7 +3416,7 @@ Claude Opus 5.5是Anthropic于今年9月底发布的 Claude 5.5系列首款旗�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bc2f87dd3cf0a0dbe9addbfa9ca16019941383a46b6594816fde8325377c9ce&q=75" alt="美国拟强制晶片安装定位软件 一旦流入中国可触发停用"></div><p align="center"><em>美国拟强制晶片安装定位软件 一旦流入中国可触发停用</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/514e8c700156f9de324bbadacb3e4ab0aae8970583c45950c5e1a83270f07249?w=800&ssl=1&quality=75" alt="美商务部长预计黄乐很快就会被起诉"></div><p align="center"><em>美商务部长预计黄乐很快就会被起诉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F514e8c700156f9de324bbadacb3e4ab0aae8970583c45950c5e1a83270f07249&q=75" alt="美商务部长预计黄乐很快就会被起诉"></div><p align="center"><em>美商务部长预计黄乐很快就会被起诉</em></p>
 
 黄仁勋11月12日离任，英伟达董事会主席琼斯曾在11月17日表明，在独立调查尚未结束的情况下，公司无意让黄仁勋回归。
 
@@ -3386,7 +3448,7 @@ Claude Opus 5.5是Anthropic于今年9月底发布的 Claude 5.5系列首款旗�
 
 *2026-12-19 09:26｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/860dec35e150d63634751f297998f69f2e5fea5a47eb1d0cb70266750ab690b0?w=800&ssl=1&quality=75" alt="联合国现任秘书长古特雷斯（图）的任期即将于12月31日结束，但安理会目前仍未敲定他的继任者。 （路透社）"></div><p align="center"><em>联合国现任秘书长古特雷斯（图）的任期即将于12月31日结束，但安理会目前仍未敲定他的继任者。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F860dec35e150d63634751f297998f69f2e5fea5a47eb1d0cb70266750ab690b0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="联合国现任秘书长古特雷斯（图）的任期即将于12月31日结束，但安理会目前仍未敲定他的继任者。 （路透社）"></div><p align="center"><em>联合国现任秘书长古特雷斯（图）的任期即将于12月31日结束，但安理会目前仍未敲定他的继任者。 （路透社）</em></p>
 
 据资深外交官透露，联合国安全理事会成员国未能就新任联合国秘书长人选达成共识，现已决定推选一名“看守”秘书长来主持联合国工作。
 
@@ -3398,9 +3460,9 @@ Claude Opus 5.5是Anthropic于今年9月底发布的 Claude 5.5系列首款旗�
 
 《联合国宪章》并未就如何处理领导层空缺问题作出规定，且此前从未出现过秘书长任期届满时还未选出继任者的情况。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b26180258feccfca44c19df7e511150802c8d3aeaad536ef955b8c8a459d1fb4?w=800&ssl=1&quality=75" alt="美国批评联合国秘书长古特雷斯领导不力"></div><p align="center"><em>美国批评联合国秘书长古特雷斯领导不力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb26180258feccfca44c19df7e511150802c8d3aeaad536ef955b8c8a459d1fb4&q=75" alt="美国批评联合国秘书长古特雷斯领导不力"></div><p align="center"><em>美国批评联合国秘书长古特雷斯领导不力</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/92df5b4395070e513fc02babc21663d64f79ca11262bc587265b29fbc69fe33d?w=800&ssl=1&quality=75" alt="特朗普指伊万卡或任美常驻联合国代表 本人否认"></div><p align="center"><em>特朗普指伊万卡或任美常驻联合国代表 本人否认</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92df5b4395070e513fc02babc21663d64f79ca11262bc587265b29fbc69fe33d&q=75" alt="特朗普指伊万卡或任美常驻联合国代表 本人否认"></div><p align="center"><em>特朗普指伊万卡或任美常驻联合国代表 本人否认</em></p>
 
 三位知情人士称，在星期五安理会会议期间，来自圭亚那的联合国高级官员波拉德（Catherine Pollard）被提名为看守秘书长的人选。
 
@@ -3416,7 +3478,7 @@ Claude Opus 5.5是Anthropic于今年9月底发布的 Claude 5.5系列首款旗�
 
 *2026-12-19 08:53｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/505b3eecd7120a9eb92f3fde931fbc3f20663123f2ad9b81e8d2061264602394?w=800&ssl=1&quality=75" alt="长期担任参议院民主党领袖的舒默星期五（12月18日）在美国国会大厦召开记者会。 （路透社）"></div><p align="center"><em>长期担任参议院民主党领袖的舒默星期五（12月18日）在美国国会大厦召开记者会。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F505b3eecd7120a9eb92f3fde931fbc3f20663123f2ad9b81e8d2061264602394%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="长期担任参议院民主党领袖的舒默星期五（12月18日）在美国国会大厦召开记者会。 （路透社）"></div><p align="center"><em>长期担任参议院民主党领袖的舒默星期五（12月18日）在美国国会大厦召开记者会。 （路透社）</em></p>
 
 （华盛顿综合电）即将出任美国参议院多数党领袖的民主党人舒默说，为 人工智能 （AI） 设立监管防护措施，必须成为明年1月上台的新一届国会的首要任务。
 
@@ -3428,9 +3490,9 @@ Claude Opus 5.5是Anthropic于今年9月底发布的 Claude 5.5系列首款旗�
 
 他说：“各委员会主席已在探讨可解决问题的立法方案，例如在首六个月内为AI制定严格的监管防护措施、遏制数据中心扩张，以及降低电费。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c316feee89447971dbe380c6d92ac9ae1059fd6a617f30b8916a55d6ae0f8f75?w=800&ssl=1&quality=75" alt="美国众议院民主党支持加强AI监管 主张强制安全测试"></div><p align="center"><em>美国众议院民主党支持加强AI监管 主张强制安全测试</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc316feee89447971dbe380c6d92ac9ae1059fd6a617f30b8916a55d6ae0f8f75&q=75" alt="美国众议院民主党支持加强AI监管 主张强制安全测试"></div><p align="center"><em>美国众议院民主党支持加强AI监管 主张强制安全测试</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b59ad7832c561756418e1b2c8f3437c3973be916d71ced490cfc6188a9a0a633?w=800&ssl=1&quality=75" alt="贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币"></div><p align="center"><em>贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb59ad7832c561756418e1b2c8f3437c3973be916d71ced490cfc6188a9a0a633&q=75" alt="贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币"></div><p align="center"><em>贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币</em></p>
 
 不过，任何新法规可能都须获得总统特朗普的批准。特朗普此前多次反对制定新的AI监管规定，认为现有法律已足以监管这项技术。
 
@@ -3443,47 +3505,3 @@ Claude Opus 5.5是Anthropic于今年9月底发布的 Claude 5.5系列首款旗�
 他说，新平台可帮助科技公司发现各类干扰因素，例如集装箱船延误的情况。它将整合参与国家、私营企业和公开来源的数据，以识别瓶颈和经济胁迫风险。
 
 標籤：美国国会、美国参议院、民主党、人工智能、AI
-
-
----
-### 法国政府2027年社保和国家预算案获国会通过
-
-*2026-12-19 08:15｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/57af39e3f2133c6fac24cd6db312e954ebe5dca66c76c181672cb9cac4a00c3f?w=800&ssl=1&quality=75" alt="法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）"></div><p align="center"><em>法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）</em></p>
-
-法国国会在总统大选逼近之际通过2027年国家预算案，这是总统马克龙任期内的最后一份国家预算。
-
-综合法新社和新华社报道，法国国会星期五（12月18日）晚间宣布，否决部分议员就社会保障预算和国家预算问题提出的四项不信任动议，2027年社保和国家预算案在国会层面最终获得通过。
-
-这也意味着，总理勒科尔尼领导的少数派政府会在大选前继续履职。
-
-政府此前利用宪法中一项特殊条款，未经辩论就强行通过这份预算，随之引发极左政党提出不信任动议。
-
-不过，由于其他反对党决定不推翻政府，并强制举行新的选举，四项不信任动议所获支持均未达到法定多数。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e7f32a1e7acfb2cd7c30d48669aeb66394f22860e0e57f65dd078b5861c26e6&q=75" alt="法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑"></div><p align="center"><em>法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑</em></p>
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3347c74396366500b74f303b679b8938e7794264b76cae2e97d93cf96b4484b9?w=800&ssl=1&quality=75" alt="法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定"></div><p align="center"><em>法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定</em></p>
-
-自12月8日起，勒科尔尼政府共七次援引法国宪法相关条款，绕过国会表决，分批通过两项预算案相关文本。
-
-每次启动宪法机制，都招致极左派和社会党提出不信任动议，使政府共经受14次不信任动议考验。
-
-马克龙曾在2024年决定提前举行立法选举，原本想以此阻止极右翼势力的扩张，但最终适得其反，导致出现悬浮议会，少数派政府因此受极右翼政党国民联盟摆布。
-
-不过，国民联盟认为自己已在预算谈判中取得多项成果，因此无须弹劾政府，也就没有继续在国会中施压。
-
-据法国媒体报道，为换取国民联盟在不信任投票中放行，勒科尔尼政府在编制预算时对国民联盟作出养老金等方面的让步。
-
-国民联盟领导人、法国极右翼领袖勒庞早前称：“一项糟糕的预算胜过没有预算。”
-
-据法媒报道，2027年社会保障预算案和国家预算案最终通过后，会提交宪法委员会审查，可能在12月31日前正式颁布。
-
-法国是欧元区第二大经济体，但近年来面临日益严峻的公共财政压力，亟须削减财政赤字。
-
-法国公共债务目前已占国内生产总值（GDP）的 120%左右，位于欧元区最高水平之列，且远高于欧盟60%的上限。
-
-近几个月，法国还爆发全国范围抗议活动，示威者抗议生活费飙升，要求政府增加教育支出。
-
-標籤：法国、法国总统大选、预算案

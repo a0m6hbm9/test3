@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T13:01:23+00:00</updated>
+  <updated>2026-12-19T13:30:41+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -51,16 +51,6 @@
     <published>2026-12-19T12:37:58+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Three dead in Londonderry house fire</title>
-    <updated>2026-12-19T12:24:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.</summary>
-    <published>2026-12-19T12:24:05+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss]]></id>
     <title>Sydney to host William's environmental Earthshot Prize in 2027</title>
     <updated>2026-12-19T13:01:23+00:00</updated>
@@ -69,6 +59,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".</summary>
     <published>2026-12-19T13:01:23+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years</title>
+    <updated>2026-12-19T13:17:05+00:00</updated>
+    <content type="html"><![CDATA[<p>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.</summary>
+    <published>2026-12-19T13:17:05+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss]]></id>
@@ -121,6 +121,26 @@
     <published>2026-12-19T01:58:10+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Glasgow carnival ride horror 'was like a car crash'</title>
+    <updated>2026-12-19T12:59:24+00:00</updated>
+    <content type="html"><![CDATA[<p>A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.</summary>
+    <published>2026-12-19T12:59:24+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Three dead in Londonderry house fire</title>
+    <updated>2026-12-19T13:30:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.</summary>
+    <published>2026-12-19T13:30:41+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Sunshine and rain for UK this weekend as Storm Diane batters western Europe</title>
     <updated>2026-12-19T09:38:37+00:00</updated>
@@ -129,26 +149,6 @@
     <link href="https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.</summary>
     <published>2026-12-19T09:38:37+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</title>
-    <updated>2026-12-18T23:54:54+00:00</updated>
-    <content type="html"><![CDATA[<p>Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.</summary>
-    <published>2026-12-18T23:54:54+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Release of new Epstein files faces uncertain path even with new law, legal experts say</title>
-    <updated>2026-12-19T03:33:24+00:00</updated>
-    <content type="html"><![CDATA[<p>The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.</summary>
-    <published>2026-12-19T03:33:24+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss]]></id>
@@ -161,14 +161,14 @@
     <published>2026-12-19T11:30:36+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Grooming gangs made victims 'dig their own graves', inquiry told</title>
-    <updated>2026-12-19T10:17:07+00:00</updated>
-    <content type="html"><![CDATA[<p>Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Release of new Epstein files faces uncertain path even with new law, legal experts say</title>
+    <updated>2026-12-19T03:33:24+00:00</updated>
+    <content type="html"><![CDATA[<p>The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.</summary>
-    <published>2026-12-19T10:17:07+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.</summary>
+    <published>2026-12-19T03:33:24+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/ckr5gg0g2zj1o?at_medium=RSS&at_campaign=rss]]></id>
@@ -181,24 +181,34 @@
     <published>2026-12-19T08:24:04+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmx277dj3nd0o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>The 116-year-old Christmas tree that is still used every year</title>
-    <updated>2026-12-18T12:55:39+00:00</updated>
-    <content type="html"><![CDATA[<p>The Titanic was still being built when the tree was bought in 1910, and is still in the same family.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqy0er9xd207o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Meet the 103-year-old man mistaken for a toddler</title>
+    <updated>2026-12-15T16:21:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The Somerset centenarian said the issue has caused a lot of frustration and annoyance
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmx277dj3nd0o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The Titanic was still being built when the tree was bought in 1910, and is still in the same family.</summary>
-    <published>2026-12-18T12:55:39+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqy0er9xd207o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The Somerset centenarian said the issue has caused a lot of frustration and annoyance</summary>
+    <published>2026-12-15T16:21:00+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmj4rjl7yxlro?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Busker's joy as friend tops charts with Babydoll</title>
-    <updated>2026-12-14T13:09:18+00:00</updated>
-    <content type="html"><![CDATA[<p>Jason Allan speaks about the success of his friend and former busking partner Jamie Miller.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>'We got a £25 dessert for £2.87' - the discount food shoppers out on Christmas Eve</title>
+    <updated>2026-12-15T15:14:24+00:00</updated>
+    <content type="html"><![CDATA[<p>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmj4rjl7yxlro?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Jason Allan speaks about the success of his friend and former busking partner Jamie Miller.</summary>
-    <published>2026-12-14T13:09:18+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.</summary>
+    <published>2026-12-15T15:14:24+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm3rg55ge7jpo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Friends win Christmas card competition with design inspired by their heart conditions</title>
+    <updated>2026-12-17T05:58:51+00:00</updated>
+    <content type="html"><![CDATA[<p>Jack Sneddon, 10, and Charlie O'Brien, nine, were both born with hypoplastic left heart syndrome, a rare congenital condition which means the left side of the heart does not develop properly.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm3rg55ge7jpo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Jack Sneddon, 10, and Charlie O'Brien, nine, were both born with hypoplastic left heart syndrome, a rare congenital condition which means the left side of the heart does not develop properly.</summary>
+    <published>2026-12-17T05:58:51+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cq5y11l33d32o?at_medium=RSS&at_campaign=rss]]></id>
@@ -209,16 +219,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cq5y11l33d32o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Three-year-old Daisy, from Enfield in London, has been found in Tunbridge Wells by hotel staff.</summary>
     <published>2026-12-17T13:32:23+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c5n4erkkkxvxo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Boy's 'normal Christmas' after life-saving op</title>
-    <updated>2026-12-14T06:04:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Ollie Roberts, from Gobowen, is back at home with his family after life-saving surgery to repair a heart defect.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5n4erkkkxvxo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Ollie Roberts, from Gobowen, is back at home with his family after life-saving surgery to repair a heart defect.</summary>
-    <published>2026-12-14T06:04:12+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss]]></id>
@@ -271,13 +271,13 @@
     <published>2026-12-19T10:21:17+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Beauden who? Russell shows off Prem star quality</title>
-    <updated>2026-12-19T10:54:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Finn Russell scores 32 points in Bath's 77-17 win at Newcastle Red Bulls in a "world class" performance.
+    <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Funeral home worker Sevada aiming to shock Littler</title>
+    <updated>2026-12-19T13:30:33+00:00</updated>
+    <content type="html"><![CDATA[<p>American funeral home worker Adam Sevada says "anyone can be beaten on the day" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Finn Russell scores 32 points in Bath's 77-17 win at Newcastle Red Bulls in a "world class" performance.</summary>
-    <published>2026-12-19T10:54:13+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>American funeral home worker Adam Sevada says "anyone can be beaten on the day" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.</summary>
+    <published>2026-12-19T13:30:33+00:00</published>
   </entry>
 </feed>

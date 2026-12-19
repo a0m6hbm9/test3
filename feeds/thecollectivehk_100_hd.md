@@ -1,57 +1,3 @@
-### 調解之都｜拆解「一邦」財務報表揭「警號」　核數師四度質疑持續經營能力
-
-*2026-12-17 08:00｜集誌社記者*
-
-政府撥款 1.6 億元的「一邦國際網上仲調中心」 KPI 不達標 ， 調解員及仲裁學者質疑營運能力 。《集誌社》翻查一邦七年的財務報告，發現核數師曾四度發「預警」，表明一邦能否持續營運存「重大不確定性」，取決於政府是否撥款。 財務報表顯示一邦近年帳面有「盈餘」，實際是依賴公帑補貼，每年有 77％ 至98％ 「收入」都屬公帑；如撇除政府資助，其實際收入佔總收入，過去五年由 1.7% 增至 22％，仍屬情況嚴峻。有會計師及核數師認為，財報顯示一邦營運屬高風險，財政自給能力薄弱、或無法持續經營。
-
-財報四度「預警」 核數師：能否持續營運取決政府注資
-
-《集誌社》查閱一邦七年的財務報表，揭示一邦在 2018/2019 年度，至 2024/2025 年度財政表現。資料顯示，一邦在 2020 至 2023 年度、連續四年錄得高額淨流動負債，負責核帳的核數師四度就一邦營運發出「警號」，表明其持續經營存在「重大不確定性」(material uncertainty relating to the going concern basis)。一邦直至 2024 和 2025 年度，始由淨流動負債轉為淨流動資產，財政回復「健康」。
-
-一邦有四年出現龐大流動負債，應如何解讀？2020 年首次出現的財政危機，源於一邦帳面出現虧損，有逾 499 萬元淨流動負債。公司的核數師在報告表明，一邦持續營運存在重大不確定性，未必能在短期內還債。不過，一邦其實在該年已收到政府就疫情爭議、籌建網上平台等提供的資助，但因未實際使用、構成 6, 745 萬元的「未實現收入」；這筆款項在會計上納入流動負債，拉高了數額。
-
-2022 年帳面上的負債情況更嚴峻，錄得 681 萬元淨流動負債，是七年來最高。核數師在報告稱，一邦有 6,049 萬元未實現收入，對一邦能否持續經營有重大疑慮（significant doubt），直言一邦能否繼續經營，取決於政府的後續注資。直至過去兩年，政府未再就疫情爭議撥款，一邦的未實現收入自 2024 年起減銳，財報才不再響「警號」。
-
-有不願具名的核數師分析報表指，核數師將未使用的政府補貼列為負債，做法公允，報告正正揭示一邦能否營運取決於政府注資。他指即使一邦無明顯資金困境，但如果摒除補助，其營運能力薄弱，顯示其欠缺永續經營的能力。
-
-撥款佔「收入」77 至 98 ％ 核數師指風險高
-
-拆解一邦的財政情況，收入方面，立法會 2021 年向一邦批出一億元撥款、加上政府資助一邦處理疫情糾紛約 6000 萬元，公帑成為一邦重要收入來源。2019 年至 2025 年間，一邦只曾在 2020 年錄得 8000 多元虧損，近五個財政年度均有「盈餘」，由 2021 年的 32 萬元大幅增至去年的 677 萬元。不過「盈餘」背後其實靠公帑支撐，政府每年向一邦注資，最新一年的補助為 2,370 萬元。
-
-過去 6 年間，一邦有 77% 至 98% 的「收入」來自政府資助，其餘是雲端系統訂閱費、平台案件服務費等收入。有不具名的會計師表示，非牟利公司將政府資助列為「收入」符合審計標準，但一邦的收入逾七成靠公帑屬情況不理想，「如果冇公帑『包底』，你點樣 run 落去呢？」另一名不具名的核數師則指，一邦非常依賴政府資金。根據業界標準，若政府補助比例佔非牟利公司收入 75% 以上，意味相當高風險，佔收入一半以上則屬中度風險；即使一邦近年不再嚴重依賴補助，仍屬高風險個案。
-
-2021 年是一邦依賴公帑的高峰，補助佔總收入 98%，近兩個財政年度才回落至七成。
-
-如撇除政府補助，一邦近六年內其實面臨 980 萬至 2,262 萬元的巨額赤字、累計已逾一億元。以 2025 年為例，單靠一邦真正收入、扣除政府補貼，全年赤字高達 1,612 萬元，而非帳面上的 677 萬元盈餘，即平均每月虧蝕 134 萬元。核數師表示，有關赤字是一邦「資助結束後的資金缺口」（post-subsidy financial gap），而公司營運 6 年仍出現負數資金缺口，顯示一邦財政高度依賴公帑，令人憂慮。
-
-核數師亦提議計算「現金耗盡月份」，即一邦在不再獲得政府資助之下，現金儲備可以支撐多久。以 2025 年為例，一邦的銀行與現金結餘為 2,405 萬元；若一邦持續面對資金缺口，手上現金只夠支持營運多 18 個月。核數師認為反映公司現金具流動性，但無法財政自給自足。
-
-案件收費佔實際收入不足 3% 部分訂閱費來自政府
-
-依賴政府補貼，一邦透過提供服務獲取的實際收入佔總收入比例，從 2021 年的 1.7% 增至 2025 年的 22％，仍然不高。其中，理應為一邦「生招牌」的調解及仲裁服務案件收費，在 2023 年只有 6,900 元。案件服務費收入在 2025 年增至 18.5 萬元，但僅佔一邦其服務收入的 2.7%。拆解其實際收入，「訂閱費」由 2022 年的 88 萬元、增至 2025 年的 558 萬元，成為實際收入最大來源。
-
-《集誌社》向一邦查詢何謂訂閱費，一邦稱訂閱費主要來自「香港法律雲端服務」、交易促成平台及法律科技平台的訂閱費用。翻查資料， 律政司 2021 年選中一邦為供應商，為法律界提供雲端服務 ，當中包含約 100 GB 線上儲存空間，用戶可儲存法律文件，並在數據庫搜尋法律資料。律政司當時注資約 1,570 萬元，向供應商發放訂戶的訂閱費。換言之，這筆訂閱費收入，部分輾轉也是源自公帑。
-
-核數師指出，非牟利公司的自創收入佔總收入一半屬理想，佔 75% 或以上屬良好，一邦靠自身服務獲取收入的能力較低，屬情況嚴峻。
-
-立法會 2021 年通過向一邦撥款一億元，綜合資料，撥款尚餘 1,300 萬元便發放完畢，律政司回覆指目前無計劃向立法會申請新一輪撥款。面對資助即將耗盡，一邦會否加快改革「止血」，抑或如業界流傳要劃上句號、免成公帑「黑洞」？
-
-相關報道： 調解之都｜耗費 $1.6 億公帑調解平台「一邦」 KPI 不達標拒公開個案量 收入不如預期 調解之都｜拆解一邦「死因」 調解員批高不成低不就憂成「第二個郵局」 學者指營運不成功
-
-集誌社檔案：歷三任 CEO 期間招聘費曾暴增至百萬元 一邦每年花費近半開支在員工薪酬，2022 年以 1,458 萬元支付員工薪金，佔六成開支；2025 年減至 1,227 萬元，佔開支約五成。 據早期立法會文件 ，財委會撥款一億元涵蓋 15 名員工首年運作所需的薪酬開支，包括行政、市場推廣及資訊科技人員，員工數目會在運作第五年逐步增至全組 29 人。《集誌社》向一邦查詢編制，一邦稱目前員工少於 20 人，一直以精簡及高效的團隊架構營運，確保公帑運用妥善。 值得留意的是，一邦 2021 年招聘開支高達 157 萬元，是 2020 年的 189 倍，到 2022 年驟降至 28 萬元；有關費用為何暴增，財報未披露細節。有會計師表示，招聘開支過百萬不太尋常，不知道是否涉及管理層的「獵頭費」。翻查資料，一邦首任 CEO 林濬離任後，專長國際仲裁的謝珮琪 2021 年 9 月接任。 謝在任期間，一邦網上調解及仲裁平台開始投入運作，惟平台 2023 至 2024 年間僅接 9 宗調解和仲裁案。謝珮琪在任的第 3 年，立法會討論一邦營運表現欠佳， 律政司司長林定國表明一邦人事要「有大刀闊斧的新思維」 ；到 2025 年，具科技和工程界背景、原為一邦首席技術官的梁振聲出任署理 CEO。梁上任後，一邦未公布平台具體接案量，但開拓雲端訂閱費作為新的收入來源。
-
-集誌社檔案｜150 萬元購時任董事轄下平台 一邦：董事曾避席 財務報表透露，一邦 2020 年 5 月花費 150 萬元，購入物流及供應鏈多元技術研發中心（LSCM） 旗下的線上糾紛解決平台，LSCM 行政總裁黃廣揚正是一邦時任董事。LSCM 是港府創新及科技基金撥款資助成立的公營研發中心，和一邦同樣是非牟利擔保公司。黃廣揚曾為德昌電機管理層，有商界背景，現已離任一邦董事。 《集誌社》向一邦查詢，一邦購入 LSCM 平台是否涉利益衝突。一邦回覆指，為確保審批程序公平公正，黃廣揚就相關項目於董事局審議期間已按公司程序作申報，在議程討論及決策時避席，沒參與討論及表決。一邦指項目由董事局按既定程序集體審議及決定，款項全數支付予 LSCM 作為技術轉移對價，並無任何個人從交易中獲取私人利益。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217002258im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
-
-標籤：一邦、互動圖解、拆解財務報表、調解之都
-
-
----
 ### 奪命工傷｜船工疑遭船東自製工具擊碎頭骨亡　遺屬要求海事處查真相　工權會批事件匪而所思
 
 *2026-12-16 23:00｜更新：2026-12-16 23:01｜集誌社記者*
@@ -448,54 +394,6 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 
 
 ---
-### 新疆報告｜國際特赦組織指新疆各民族遭侵犯人權：民眾遭無孔不入壓迫
-
-*2026-12-15 16:26｜更新：2026-12-15 16:29｜集誌社記者*
-
-國際特赦組織今（15日） 發表報告 ，訪問了 40 多名在 2023 年至 2026 年間，曾居住或到訪新疆的不同種族公民，以及 90 多名被扣留新疆居民的家屬，指新疆的維吾爾族、哈薩克族及其他以穆斯林為主的民族群體，仍面對廣泛的人權侵犯，包括宗教信仰受限、民族語言被消失、面對監控和任意拘留等等。組織秘書長指中國當局對新疆各民族群體的鎮壓未有減弱，只是轉換成新的形式，形容「整個文化正被抹去」。 聯合國機構和多間國際人權組織，過去多次指當局在新疆任意拘留少數民族、侵犯人權，官方一直否認相關指控。今年 10 月， 外交部回應 美國會議員批評星巴克進駐新疆時，強調所謂新疆存在「種族滅絕」是「赤裸裸的謊言」，當前新疆社會穩定、經濟發展、民族團結、宗教和睦。
-
-報告在 2025 年 10 月至今年 10 月期間進行，國際特赦組織訪問了曾於 2023 至 2026 年間，在新疆不同地區居住或到訪的 44 人，包括哈薩克族、維吾爾族、漢族人士及外國公民；以及訪問了 93 名在 2023 年前被拘留的新疆居民家屬，指新疆維吾爾自治區的宗教信仰、語言和文化正面臨打壓，少數民族仍面對監控和任意拘留等等。
-
-國際特赦組織秘書長阿涅絲‧卡拉馬爾（Agnès Callamard）指，當局對各民族群體的鎮壓只是轉換了新形式，民眾面臨無孔不入的壓迫，因為恐懼「不敢說自己的語言，也不敢談論自己的歷史。整個文化正被抹去」，舉例指有受訪者因此改變說話方式和禮拜習慣、甚至不再聯絡親友或避免在公共場所交談。組織亦記錄了自 2023 年當地有 14 宗新的任意拘留個案，亦有數十名在 2023 年前被拘留人士至今仍被剝奪自由，曾面對酷刑和其他虐待。
-
-報告引述受訪者稱改變行為、自我審查避懲罰
-
-報告指當局自 2017 年起在新疆展開大規模拘禁行動，多名化名的受訪者稱民眾已逐漸改變行為、自我審查，以逃避審查和懲罰，包括避免公開談論政治議題，也不敢談論歷史、文化、宗教和海外生活。
-
-有身處海外的親屬指，與曾被拘留的家族親人失去聯絡，不知對方身處何地、是否仍在世、何時能獲釋；亦有受訪者指社區被安插線人，有家長則指子女就讀的幼稚園，有職員會打聽父母會否遮臉祈禱等等。有 11 名受訪者描述自己受到監控，例如曾在檢查站接受人臉識別掃描、被收集生物識別資料手機被檢查等；有人在離開中國後，仍接獲中國安全人員聯絡。
-
-報告亦引述受訪者提及宗教、語化和文化受壓情況，包括大部分清真寺被關閉、上鎖或拆除，即使有清真寺獲政府批准仍開放，前往禮拜人士要被登記個人資料。有曾在新疆北部任警察的受訪者稱，清真寺每個角落都裝有高清攝錄機，即使「有一隻老鼠走過，也會被拍下來」。部分受訪者稱因大多數人已停止祈禱，或只能關閉門窗、收起手機偷偷祈禱。
-
-公共場所的「清真」（halal）字樣和阿拉伯文遭到清除，維吾爾文標示被油漆覆蓋，有烏魯木齊書店因出售維吾爾語書籍被迫關閉。新法律如今年 7 月生效《民族團結進步促進法》規定，教育機構只能以普通話作為教學語言、學前教育要推行純普通話教育，亦要求父母及監護人「引導未成年人熱愛中國共產黨」。受訪者形容少數民族如維吾爾族、哈薩克族文字從公共生活消失，語言傳承出現斷層，少數民族的年輕人實際上已無法使用母語說話、閱讀或寫作。
-
-組織指過去三年最少有 14 宗任意拘留個案
-
-國際特赦組織又指，記錄到 2023 至 2026 年間，有 14 宗新的逮捕及任意拘留個案，相關人士因和平表達、數碼通訊、出國旅行，或持有被當局視為「極端主義」的維吾爾語書籍等而被拘留。其中一名曾被拘留的維吾爾族男士指，被警方指控他與境外人士有聯繫，被盤問其網上活動，要求他就違法行為認罪。
-
-組織指許多遭任意拘留的人士至今仍被拘禁，最早更可追溯至 2016 年被拘留的個案；而很多個案當局一直沒有提供資訊，家屬難以查明親人被關押地點、被拘留原因、是否已獲釋、是否在世。組織指記錄了在 2023 年至 2025 年間，五宗在拘留期間受酷刑的個案，包括遭遇肢體暴力、脅迫式盤問及心理虐待。
-
-報告引述受訪個案指，因在社交媒體發布維吾爾族和哈薩克族歷史帖文而被拘留 10 天，期間被迫坐「老虎凳」，遭掌摑毆打、嘴巴被電棍電擊；亦被迫戴腳鐐、遭剝奪睡眠，被餵不明藥物，獄警亦威脅要帶走他年幼的兒子，迫令孩子用漢族人身份生活。另有哈薩克族男士指拘留期間受虐待，包括被注射不知名藥物曾昏迷兩、三次。
-
-國際特赦組織要求當局立即釋放所有遭任意拘留的人士，停止鎮壓、騷擾和恐嚇新疆各民族群體；亦要求當局准許獨立的國際人權監察人員進入新疆，展開調查並發表報告。
-
-美聯社報道 294 宗死亡數據 指官方未回應提問
-
-德國之聲日前亦報道 ，名為「新疆受害者資料庫」的研究小組，向美聯社提供了對新疆地區羈押死亡人數的統計數據，有關死亡記錄涉及 2022 年外洩的當局和警方文件。報道引述根據組織統計，文件記錄了在 2017 年至 2018 年間，294 宗羈押期間的死亡事件，但大部分死因、死亡具體時間和地點情況仍不明確。美聯社指過去幾個月多次向新疆政府和外交部提問，但未獲回應。
-
-聯合國機構和多家國際人權組織，皆曾發表報告或調查，指當局在新疆大規模任意拘留少數民族，侵犯人權；官方一直否認相關指控，指有關政策旨在反恐、去極端化及促進民族團結與和諧。
-
-今年 9 月底美國連鎖咖啡店星巴克，首度在新疆烏魯木齊開設分店，被美國國會眾議院「美中戰略競爭特別委員會」議員批評是「道德淪喪」，要求公司關閉門市。10 月初中國外交部發言人郭嘉昆回應，形容指新疆存在「種族滅絕」是「赤裸裸的謊言」，批評有關機構慣於出於政治目的「無中生有、攻擊抹黑中國」，並強調「當前新疆社會穩定、經濟發展、民族團結、宗教和睦」。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215192612im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-標籤：國際特赦組織、新疆報告
-
-
----
 ### 廁所猝死｜男子死去三日無人知　康文署炒清潔工　署長：部門責無旁貸
 
 *2026-12-14 01:29｜更新：2026-12-15 14:52｜集誌社記者*
@@ -545,30 +443,6 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261215192617im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237-1.png%3Fv%3D1793237070&q=75"></div>
 
 標籤：康文署
-
-
----
-### 蔡天鳳案｜陪審團一致裁定謀殺罪成　鄺球提定罪上訴
-
-*2026-12-15 12:32｜集誌社記者*
-
-28 歲女模特兒、譚仔米線創辦人媳婦蔡天鳳 2023 年被殺害並碎屍案， 早前被裁定謀殺罪成的前家翁鄺球 昨（14日）就定罪提出上訴。司法機構網頁暫未顯示相關排期聆訊。
-
-陪審團月初一致裁定鄺球謀殺罪成，法官判囚終身。鄺球日前提定罪上訴。（資料相片）
-
-蔡天鳳的前夫鄺港智、前家翁鄺球及前大伯鄺港傑被控謀殺及阻止合法埋葬屍體，三人否認謀殺罪。鄺球則在起初否認兩罪，在審訊開始後改為承認阻止合法埋葬屍體罪。案件本月初在高等法院審結，陪審團裁定三人謀殺罪成，其中鄺球被陪審團一致裁定罪成，暫委法官祁彥輝依例判處三人終身監禁。司法機構資料顯示，鄺球昨已就定罪提出上訴，案件暫未排期聆訊。
-
-祁官在月初判刑時曾指，鄺球作為整個謀殺計劃背後的主要推手，聯同兩名兒子計劃殺死蔡天鳳，而兩人願意參與；又指鄺球非常討厭蔡，否則不會稱自己孫兒的母親為「臭閪」、「生仔機器」。官並指以鄺球的年齡，他很大機會死在獄中，「大部分人會說你罪有應得」。
-
-鄺球亦就阻止合法埋葬屍體罪被判七年監禁，為該控罪的最高刑罰，官指鄺球在審訊期間才認罪是因意識到證據確鑿，與悔意無關。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215192507im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-標籤：上訴、蔡天鳳案、鄺球
 
 
 ---
@@ -802,8 +676,6 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 荃灣荃威花園大維修工程顧問「樑建築顧問有限公司」早前被「打擊樓宇維修工程圍標聯合特遣隊」搜查，據了解特遺隊會列席荃威花園今（12 日）舉行特別業主大會。不過，業主出席人數未乎要求，最終流會。
 
-<div align="center"><img src="http://web.archive.org/web/20261215225616im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0299-1024x683.jpeg"></div>
-
 兩名身穿競委會風褸的人士到場，列席荃威花園的業主大會。
 
 據了解，反圍標聯合特遣隊總共派七人到場，包括最少三名警方代表、兩名競委會代表、兩名廉政公署代表。截至下午 2 時 50 分，記者目測超過 100 人參與會議。大會公布截至下午 3 時 01 分，有 5.71% 業權的業戶出席會議。不過，最終因未達法定人數而流會。
@@ -1010,7 +882,7 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211192525im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
 
 標籤：新聞聯、新聞自由、記協、鄭嘉如
 
@@ -1040,7 +912,7 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211192525im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
 
 標籤：東涌要站
 
@@ -1898,7 +1770,7 @@ Kent 續指，打從修例公布，家人已勸他不要再從事動物救援，
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211192525im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
 
 標籤：監警會
 
@@ -2506,93 +2378,93 @@ Kent 續指，打從修例公布，家人已勸他不要再從事動物救援，
 
 譚仔米線創辦人媳婦蔡天鳳被殺及碎屍案，陪審團裁定三人謀殺罪成，一致裁定蔡天鳳前大伯鄺港傑及前家翁鄺球罪成、前夫鄺港智則以 7:1 大比數裁定罪成。暫委法官祁彥輝指案件震驚香港社會，形容「不單是謀殺，是殘殺」，指刑罰只有終身監禁，又指以鄺球年紀，「非常可能在獄中死亡，大部分人會說你罪有應得。」 鄺港傑聞判決扁嘴、眼紅；鄺球、鄺港智則表情平靜。蔡的丈夫譚方駿及多名家屬聞判後激動落淚。蔡母張燕花在庭外表示女兒終沉冤得雪，感謝各界支持；譚方駿則稱鄺家罪有應得，會秉承蔡天鳳遺願，繼續照顧她的四名子女。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.47.37-2.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.47.37-2.jpeg?w=1200&quality=75"></div>
 
 鄺球、鄺港智及鄺港傑被控於 2023 年 2 月 21 日謀殺蔡天鳳，並於其後阻止合法埋葬其屍體。三人都否認謀殺，但先後承認阻止合法埋葬屍體。案件經歷 45 天審訊，陪審團星期四（3日）早上起退庭商議，經過兩日約 11 小時商議後今午約 12 時宣布裁決。陪審團一致裁定鄺港傑及鄺球謀殺罪成，另外以 7:1 大比數裁定鄺港智罪成。鄺港傑聞判決抿唇、眼紅並皺眉；鄺球、鄺港智則表情平靜。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/7%EF%BC%9A1-%E7%BD%AA%E6%88%90.png?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/7%EF%BC%9A1-%E7%BD%AA%E6%88%90.png?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.08.40.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.08.40.jpeg?w=1200&quality=75"></div>
 
 蔡父、譚方駿及多名名家屬聞判激動落淚。散庭後蔡父向陪審團雙手舉起姆指及作揖，又與主控郭莎樂擁抱。譚向郭莎樂道謝，郭稱「我只是做了自己的工作」，著其感謝警方。家屬離開法庭時，公眾席上傳出掌聲。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/12/C4-819x1024.jpg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https://thecollectivehk.com/wp-content/uploads/2026/12/C4-819x1024.jpg?w=1200&quality=75"></div>
 
 母親張燕花：女兒沉冤得雪 蔡天鳳母親張燕花離開法庭時表示，最想講感謝香港警方，這幾年不眠不休，為女兒搜集證據。她指女兒今日沉冤得雪，辛苦他們。她也感謝社會各界關心、支持及鼓勵。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.47.36.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.47.36.jpeg?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/C-3.jpg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/C-3.jpg?w=1200&quality=75"></div>
 
 丈夫譚方駿：鄺家罪有應得 蔡天鳳丈夫譚方駿離開法庭時表示，多謝香港警方捱更抵夜搜證，他指最後這結果，「我們大家想見到，他們罪有應得，鄺家罪有應得」。譚方駿表示，很滿意這裁決，認為公義追溯到回來，但永遠不會完整，因蔡天鳳已不在。他又說，願意繼續去相信，「人在情還在； 人不在，情還在」。他又指，會繼續秉承蔡天鳳遺願，繼續照顧四個小朋友，「繼續行我們要行的路」。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.08.58-2.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.08.58-2.jpeg?w=1200&quality=75"></div>
 
 暫委法官祁彥輝讀出裁決，指蔡天鳳被殺害令到四名小朋友失去媽媽，亦震驚香港社會，形容案件「不單係謀殺，係殘殺，Abby 性命被起碼兩個信任嘅人奪走，遺體遭褻瀆。」法官指，肯定鄺球是謀殺計劃的幕後黑手，認為鄺球對蔡的憎恨是根深蒂固，而「發燒事件」是臨界點，蔡在此事之後禁止鄺球回到加多利山單位、禁止鄺球見孫仔孫女，令鄺球非常憤怒。2023 年農曆新年，鄺球瞞著蔡與孫仔女見面，當時在外旅遊的蔡因而未能與孫仔女視像通訊。法官指這是「壓垮駱駝的最後一根稻草」。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-12.05.35.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-12.05.35.jpeg?w=1200&quality=75"></div>
 
 法官續指，鄺球是一個傲慢的男人，不能接受被一個比自己年輕 40 年的女子所侮辱，於是計劃殺害蔡，並拉攏兩名兒子參與其中，兩名兒子亦是願意參與的。控方案情指是動手殺人的是鄺港智，「不過喺法庭眼中，邊個落手殺害無分別，你哋全部都有份。」
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.47.37-5.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.47.37-5.jpeg?w=1200&quality=75"></div>
 
 法官隨即表示謀殺罪只有一個刑罰，就是終身監禁。法官宣判，判處三名被告終身監禁，「你哋幾時會被釋放，由長期監禁刑罰覆核委員會決定，但鄺球，以你年紀，你非常可能喺獄中死亡，大部分人會話你罪有應得。」
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21-4.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21-4.jpeg?w=1200&quality=75"></div>
 
 阻止合法葬埋屍體罪 官認為鄺球後期認罪無悔意
 
 至於阻止合法葬埋屍體罪，法官指出三人在裁決前均已認罪，監禁式刑罰無可避免，但因為三人已被判處終身監禁，所以此控罪的刑期長短不具意義。法官讀出判刑基礎，指鄺球買入絞肉機、電鋸、詢問碎骨機的事，肯定被告知道蔡被殺後會被肢解，而且有證人指出在蔡死後不久，就聽到鄺球龍尾村單位傳出電鋸聲。法官指，是鄺球計劃肢解、叫鄺港傑買工具，令到肢解計劃付諸實行。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-12.52.16-2.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-12.52.16-2.jpeg?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/C-1.jpg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/C-1.jpg?w=1200&quality=75"></div>
 
 法官表示，鄺港傑協助鄺球買不同物品，用於肢解或放置屍體，以及掩蓋殘肢被煮時的氣味、清理單位。法官不認為他有親身參與肢解、亦沒有提議肢解，但有做其父鄺球想他做的事，例如在肢解房間鋪帆布及清潔工作。
 
 鄺港智方面，法官認為較少證據顯示他知道蔡會被肢解，但認為無法相信其他兩名被告沒有告知怎樣處理屍體。法官又認為，鄺港智 2 月 11 日到龍尾村單位時一定已經見到某些用於肢解的工具，當蔡的屍體被載往龍尾村單位時，鄺港智亦在車上，搬運屍體期間又曾遮擋他人視線。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.08.58-1.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.08.58-1.jpeg?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/12/C-2-819x1024.jpg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https://thecollectivehk.com/wp-content/uploads/2026/12/C-2-819x1024.jpg?w=1200&quality=75"></div>
 
 法官不接納鄺球在審訊後期才承認控罪，形容：「同你有無悔意係無關，你認罪只係因為意識到證據強而有力，陪審團判你無罪嘅機會微乎其微。」判處鄺球監禁七年，亦即本控罪的最高刑罰。鄺港傑被判監 5 年半、鄺港智被判監 3 月 9 個月。所有刑罰與終身監禁同期執行。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-11.30.54-1.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-11.30.54-1.jpeg?w=1200&quality=75"></div>
 
 「非常災難性的悲劇」 官在判決後特別向蔡天鳳的家人致意，對蔡的遭遇表示哀悼，形容蔡天鳳被前夫一家殺害是「非常災難性的悲劇」，而眾被告必然曾明示或暗示其代表律師，讓其抹黑蔡天鳳、譚方駿以及蔡母的品格。官稱希望本案的結果至少可以向蔡的家人提供某程度的安慰，但亦明白他們失去蔡天鳳會令家人餘生的日子都受到無以名狀的影響。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21.jpeg?w=1200&quality=75"></div>
 
 陪審團昨日問到控方所指謀劃（plot）可否只涉及兩名被告，法官今早表示：「簡短答案是可以的」，因為謀劃的意思只是指兩人或以上達成的協議。法官舉例指，在考慮鄺港傑謀殺罪是否成立時，要先回答問題（一），確認謀劃的存在，這不涉及謀劃參與者人數的問題；問題（三）才是確認該被告是否參與在謀劃當中。法官又指，而在鄺港智的情況，則須考慮其他問題以裁定是否涉誤殺。
 
 法官並指，陪審團提問顯示或只有兩名被告參與謀劃，而控方案情指三名被告均參與其中，法官提醒陪審團可以考慮所有證據，不限於控方或辯方案情。陪審團繼續退庭商議。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21-2.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21-2.jpeg?w=1200&quality=75"></div>
 
 蔡天鳳的前家翁鄺球、前夫鄺港智及前大伯鄺港傑被控於 2023 年 2 月 21 日謀殺蔡，並於其後阻止合法埋葬其屍體。三人都否認謀殺，但先後承認阻止合法埋葬屍體。
 
 法官早前向陪審團提供指引，指陪審團應就每名被告考慮：（一）能否確認謀劃（plot）的存在；（二）能否確認該謀劃導致蔡的死亡；（三）能否確認被告是謀劃的一份子；（四）能否確認被告按謀劃做了一些事，導致蔡的死亡。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-11.30.55.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-11.30.55.jpeg?w=1200&quality=75"></div>
 
 控方結案陳詞時指，三被告各司其職，由鄺港傑駕駛七人車、鄺港智中途上車以鐵鎚襲擊蔡、再由鄺球與鄺港傑一同在龍尾村肢解並烹煮屍體。控方認為只有「鄺港智按計劃殺人」才能解釋他們為何事先購買工具、事前從未在單位留宿等。
 
 控方又指，蔡天鳳與鄺家因登記在鄺球名下、但實際由蔡天鳳出資的加多利山單位業權問題而生嫌隙，指一旦蔡失蹤或離世，作為登記業主的鄺球便可獲益。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-11.30.54.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-11.30.54.jpeg?w=1200&quality=75"></div>
 
 官指重點在於三人事前是否有殺人計劃，三被告均供稱事前沒有計劃殺害蔡。鄺球於當年2月2日租用龍尾村單位，其後購買電鋸、砧板、湯煲、牛肉刀、碎肉機等，鄺港傑則購買膠箱、清潔用品及鎚仔等。鄺球曾解釋大湯煲是打算用作花盆、碎肉機是替朋友購買；而鄺港傑則聲稱膠箱是為父親新居所買，鎚仔、繩索等則是為父親準備設立的圍欄所用。
 
 鄺港傑在 2022 年 11 月向蔡天鳳的前司機謊稱全家會旅行數月，要求他停薪留職，之後該司機辭職，鄺港傑接任。官昨提醒陪審團需考慮鄺港傑說謊的原因是如他所言，為了避免支付代通知金，或是為了在案發日成為蔡的司機。若為後者，即其在案發前四個月已有計劃。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.47.37-3.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.47.37-3.jpeg?w=1200&quality=75"></div>
 
 至於案發當日情況，鄺港傑、鄺球均聲稱是鄺港智殺害她。其中鄺港傑稱當日他駕車接載胞弟和蔡天鳳前往學校接長女放學，期間蔡在車上不斷責罵鄺港智，後發現蔡天鳳倒地，於是致電鄺球求助，並按其指示駕駛到大尾篤停車場，與鄺球會合；鄺球亦供稱當日接獲鄺港傑電話，並著其到停車場。
 
 鄺港智則供稱，當日自己在車上向蔡天鳳提及鄺球對不能與孫輩見面的不滿，並指鄺球以不配合出售加多利山物業為要脅。鄺港智指蔡天鳳十分憤怒，要求馬上與鄺球見面，於是著鄺港傑將車駛到大尾篤停車場，鄺球上車與蔡對話後，他便發現蔡倒地。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.47.37-6.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-13.47.37-6.jpeg?w=1200&quality=75"></div>
 
 辯方爭議鄺球作為有 30 年經驗的警務人員，不會愚蠢得在閉路電視拍攝下按計劃購物，又指若鄺球不願出售加多利山單位，他本可以隨時收回授權書，但他沒有這樣做。控方稱若鄺球所言屬實，即一系列事件有「驚人的多處巧合」，包括他在案發前購買了恰好可以作分屍的工具，認為唯一的解釋是他們有預謀犯案，而辯方認為巧合的確存在。
 
@@ -2602,7 +2474,7 @@ Kent 續指，打從修例公布，家人已勸他不要再從事動物救援，
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261206060205im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
 
 標籤：蔡天鳳案
 
@@ -3268,7 +3140,7 @@ Michael 亦指，這次眾多的文物正正呼應展覽主題，「由當時去
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/LMH_8513.jpeg?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_8674-1024x683.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/LMH_8674.jpeg?w=1200&quality=75"></div>
 
 曾廣權另一次司法覆核，是指 2014 年，立法會財委會就新界東北發展計劃的前期撥款會議，時任主席吳亮星未有理會工黨張超雄，就民建聯葉國謙涉利益衝突需避席的動議，違反立法會《議事規則》。高等法院駁回，指立法會有絕對權力處理內部事務，法院不會介入、裁斷內部程序合規程與否。
 
@@ -3303,6 +3175,38 @@ Michael 亦指，這次眾多的文物正正呼應展覽主題，「由當時去
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
 
 標籤：北都收地
+
+
+---
+### 宏福苑大火一年｜台灣港人寒風中悼念　唸 168 死者名字　冀遺屬知有人念記
+
+*2026-11-29 23:33｜更新：2026-12-01 01:03｜集誌社記者*
+
+身在異鄉，心繫香港。大埔宏福苑大火發生一年，海外港人組織今夜（29日）於台北自由廣場悼念，約 30 人冒冷風出席。主持讀出 168 名罹難者姓名，參加者默哀 168 秒獻花致意。有居台港人表示悼念是為了亡者也為生者，「通過呢個過程抒發一啲情緒」，亦冀讓遺屬與宏福苑居民知道有人念記。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208233923im_/https://thecollectivehk.com/wp-content/uploads/2026/11/IMG_3527-1024x768.jpeg?w=1200&quality=75"></div>
+
+全球多地在宏福苑大火一周年前後舉辦悼念活動，台北活動發起人赴湯表示，即使與大埔相隔萬里，但宏福苑奪命大火的傷口屬於每個香港人，因此聯合各地港人舉辦活動，不想讓人禍被遺忘。
+
+<div align="center"><img src="http://web.archive.org/web/20261208233923im_/https://thecollectivehk.com/wp-content/uploads/2026/11/IMG_3489-1024x768.jpeg"></div>
+
+他形容心情既傷痛又憤怒，悼念活動原本不應出現，但因政府失職而發生慘劇。他亦有感香港的悼念活動受到壓力，因此希望代居民發聲。
+
+<div align="center"><img src="http://web.archive.org/web/20261208233923im_/https://thecollectivehk.com/wp-content/uploads/2026/11/IMG_3536-1024x768.jpeg"></div>
+
+出席港人 CY 同樣認為，這場悼念活動本不應存在，因為宏福苑大火源於人為失誤，不同界別的相關人士早可阻止悲劇發生。「應做嘅嘢無做，導致咁多人離開，我覺得好離譜。」她續指，即使沒人發起活動，她亦會持續關注，用自己的方式為事件發聲。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208233923im_/https://thecollectivehk.com/wp-content/uploads/2026/11/IMG_3535-1024x768.jpeg?w=1200&quality=75"></div>
+
+居台港人夫婦 Keith 與阿毛，帶同孩子出席悼念。阿毛說，移居台灣數年，一直非常想念香港，港台兩地發生的事都會牽動她的情緒，尤其宏福苑大火令很多家庭破碎。Keith 坦言無法完全放低對香港的關心：「我成日叫自己唔好再睇呢啲嘢（香港消息），唉⋯⋯」他出席活動後心情抒緩了一些，「始終悼念係為死者，亦都為生者」。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208233923im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+
+標籤：宏福苑、宏福苑大火一年
 
 
 ---
@@ -3564,68 +3468,6 @@ NOW新聞部主管陳鐵彪周五（27日）一段內部會議錄音流出，引
 
 
 ---
-### 台灣九合一選舉．分析2｜地方政治版圖洗牌　22 縣市「國退民進」　藍營少三席　綠營增五席
-
-*2026-11-29 01:48｜更新：2026-11-29 13:05｜集誌社記者*
-
-台灣 2026 年九合一選舉周六（28日）登場，並在下午四時起陸續開票，迎來全台 22 個縣市的地方政治版圖重新洗牌。 今屆多個縣市長陸續自行宣布當選，截至晚上十時半點票計算，22 個縣市長席次中，國民黨拿下 11 席，比上屆選舉減少三席；民進黨則拿下 10 席，比上屆增長五席。 另外，無黨籍高虹安在新竹市拿下一席次，比上屆無黨籍總共拿下的兩席次為少；民眾黨在今屆則由一個席次減少為零席次。 撰文：Yuzhen Fan
-
-2026年九合一選舉：22縣市長當選名單
-
-2022年九合一選舉：22縣市長當選名單
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/IMG_1891-1.jpg?w=1200&quality=75"></div>
-
-今屆重點六都選情首先揭曉，熱門台北市長民進黨侯選人沈伯洋帶動「洋流效應」，選前直播號召上50萬人集氣，卻飲恨「逆流」而敗。據中選會 29 日凌晨發布的資料，沈伯洋獲 664,581票，得票率 45.69%；國民黨候選人蔣萬安則獲781,312票，得票率 53.72%。
-
-<div align="center"><img src="http://web.archive.org/web/20261211192525im_/https://thecollectivehk.com/wp-content/uploads/2026/11/0N5A1518-2-1024x768.jpeg"></div>
-
-沈伯洋以約九萬多票、約 8 %得票率之差距，敗給國民黨侯選人、政治世家後人蔣萬安。宣佈敗選後，沈伯洋以一異冷靜及的語氣道：「結果已經出來，我輸了，謝謝每一位小水滴，謝謝每一位投給他的市民朋友。」
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/25.jpeg?w=1200&quality=75"></div>
-
-蔣萬安抵達競選總部宣布勝選時，因支持者湧上前致意，花了近 15 分鐘才走上開票舞台。他感謝盧秀燕臨危受命接納他競選總部的主委一職，也提到民眾黨夥伴柯文哲、黃國昌等，以及恭喜高票當選新北市長的李四川。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-01.04.14-1-1024x682.jpeg?w=1200&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https://thecollectivehk.com/wp-content/uploads/2026/11/0N5A0600-2-1024x768.jpeg?w=1200&quality=75"></div>
-
-此外，作為全台人口最多的新北市，則由國民黨李四川及民進黨蘇巧慧爭持不下，票數一度追緊，最後由李四川獲112,555票，以得票率 51.21%，勝過1,055,630票的蘇巧慧（得票率 48.25%）。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/16a.jpeg?w=1200&quality=75"></div>
-
-合稱「雙北」的台北及新北市的地方選情，亦意味著國民黨守住北部版圖的一場勝仗；而綠營則守著南部版圖，「北藍南綠」格局在今屆大致維持。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/DSC_9918-2-Edited.jpeg?w=1200&quality=75"></div>
-
-但值得注意的是，民進黨在台中市扳回一城，何欣純以77萬6,310票、得票率50.68%當選，成功打入國民黨連續2屆執政的「藍營重鎮」，亦成為台中市合併升格後史上第2位民進黨籍市長。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-01.04.14-1024x682.jpeg?w=1200&quality=75"></div>
-
-至於民進黨台南市長侯選人陳亭妃，則以521,419票、52.49%，擊敗獲444,098票的謝龍介（得票率44.70%）；她成為台南第一位女市長，也成功為綠營延續連續33年的台南市長執政寶座。
-
-高雄市也是由綠營守勝，由民進黨的市長侯選人賴瑞隆獲得約774,882票、得票率52.9%，勝過獲67,728票柯志恩的 45.79%。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/DSC_0056-3-Edited.jpeg?w=1200&quality=75"></div>
-
-新竹縣、彰化縣、嘉義市、宜蘭縣 由綠翻藍
-
-地方選舉向來是國民黨的重點工程，過往擅長在縣市長選舉取得多數席次，不過，今屆民進黨的政勢亦非常激烈，分別在新竹縣、彰化縣、嘉義市及宜蘭縣取得突破，由綠翻藍。其中國民黨在結束新竹長達25年執政，由46 歲民進黨 80 後政治人物鄭朝方得勝，以174,384票（得票率57.35%）擊敗 54 歲的國民黨新竹縣長候選人徐欣瑩。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/0N5A0800.jpeg?w=1200&quality=75"></div>
-
-相關報道： 台灣九合一選舉．分析1｜「六都」藍綠牌圖 由上屆 4:2 變 3:3 台灣九合一選舉｜「追星」式選選工程 告別悲情牌談政策 港人首投族如何看「洋流」？ 台灣九合一選舉｜沈伯洋以約九萬票之差敗選 蔣萬安連任 台灣九合一選舉｜選前之夜 逾 50 萬人次睇沈伯洋直播 VS 逾 15 萬人出席晚會撐蔣萬安 台灣九合一選舉｜香港學者台灣教書25年 退休前參選金門縣長 盼跨越藍綠聚焦地緣危機 台灣九合一選舉｜國民黨台北「安可」保衛戰 台灣九合一選舉 台北市長之戰 「洋流」掃街 台灣九合一選舉2026・前瞻｜ 一文睇清選情重點 牽動藍綠白版圖 影響 2028 總統大選佈局
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211192525im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-標籤：台灣九合一選舉
-
-
----
 ### 台灣九合一選舉．分析1｜「六都」藍綠牌圖　由上屆 4:2 變  3:3
 
 *2026-11-29 01:35｜更新：2026-11-29 05:12｜集誌社記者*
@@ -3657,6 +3499,8 @@ NOW新聞部主管陳鐵彪周五（27日）一段內部會議錄音流出，引
 自稱是「佛系小水滴」的首投族芬芬直言，對選舉結果很失望。她表示，今日到沈伯洋競選總部等候選舉結果時，已知沈伯洋的票數落後於蔣萬安，但沒想到最終會以十多萬票之差落敗。當沈伯洋上台說：「我輸了」的時候，她和身旁的其他「小水滴」都忍不住流淚。但她說，不會因為敗選而對民主失去信心或感到氣餒，相信「洋流」不會因為選舉失敗而散去，她亦會學習關心台北市的政策，加深自己對所居住地方的了解。
 
 同樣是首投族的港人Maggie亦表示，對選舉結果感到失望，但由於參加了沈伯洋的監票員團隊，親身經歷整個開票過程，認為由打開票箱、唱票到劃票，均由不同的工作人員負責，在場人士所有人都能清楚看到選票上的選擇和點票結果，整個過程非常公開和嚴謹。她負責監票的票站亦是蔣萬安勝出，與最終的選舉結果相近。她表示，會尊重和接受選舉結果。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034109im_/https://thecollectivehk.com/wp-content/uploads/2026/11/2-6-1024x683.jpeg?w=1200&quality=75"></div>
 
 Maggie 自言在整個九合一選舉中都「跟得很貼」，她認為沈伯洋和蘇巧慧的施政理念都很好，曾抱有一絲希望，認為二人當中至少有一人能夠勝選，沒想到會有雙落敗的結果。她對此感到好奇多於質疑，在「問點解」之餘，亦意識到台灣選民決定如何投下手中一票的考量，與她從香港人角度出發的考量不同，令她希望進一步了解選民作出這些選擇背後的歷史因素。
 
@@ -3830,13 +3674,9 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 台北選民廖小姐支持蔣萬安。她表示，欣賞沈伯洋收養小孩，但不代表他是會做事的人。對於國民黨選情，她仍然感樂觀，覺得有8成勝算。
 
-<div align="center"><img src="http://web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/16-2-1-1024x683.jpeg"></div>
-
 身穿鮮紅風衣的蔣萬安在晚上 9 時 10 分進入會場，與夾道的支持者握手，集會民眾高呼「市長蔣萬安，台北五（有）夠讚」。
 
 蔣提起輝達進駐台北的政績：「這場選舉不是個人的得失，而是啟動的國際佈局，是不是能夠繼續往前走的選擇。今天台北已經大刀闊斧的發展，我們絕不能讓四年的努力歸零。」
-
-<div align="center"><img src="http://web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/19-2-1024x683.jpeg"></div>
 
 蔣萬安表示，四年來把台北打造成光榮的城市，他細數任內輝達落戶台北、大巨蛋啟用、生生喝鮮奶等政績。 他向中間選民喊話，呼籲他們思考未來想要怎樣的生活，是否要迎接政治表演、政治鬥爭的台北。
 
@@ -3992,63 +3832,47 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 
 ---
-### 聚焦．Podcast｜29 分鐘回顧宏福苑大火悼念　援助基金所餘無幾？　北京關注宏福苑因由
-
-*2026-11-28 00:48｜更新：2026-11-28 14:07｜集誌社記者*
-
-11 月 26 日是大埔宏福苑大火一周年，《集誌社》兵分多路採訪不同的悼念活動。阿妙整合，死難者家屬的深情分享，以及聖堂神父如何看被警方的多次關心；又跟進市民自發、悼念現場的情況，以及死難者家屬和市民，為何不滿警方及。政府在宏福苑大火周年前夕，突然宣布對，同時預計，去年各界捐助災民的援助基金，所餘已「七七八八」，阿妙訪問宏福苑災民，對政府動用基金的手法有何意見。此外，港澳辦和中聯辦在大火一周年前夕發稿，肯定特區政府的善後工作；外交公署則向駐港外媒溫馨提示，要正面報道宏福苑事件，阿妙訪問資助傳媒人楊健興，解構背後的因由。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033913im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
-
-標籤：宏福苑、宏福苑大火一年
-
-
----
 ### 台灣九合一選舉2026・前瞻｜ 一文睇清選情重點　牽動藍綠白版圖　影響 2028 總統大選佈局
 
-*2026-05-14 00:43｜更新：2026-05-17 01:39｜集誌社記者*
+*2026-05-14 00:43｜更新：2026-05-14 20:41｜集誌社記者*
 
 2026年台灣九合一選舉將於 11 月 28 日登場。隨著多名市議員候選人在台北及新北市拉起橫額，藍綠白陣營已提早進入備戰狀態。這場重大地方選舉不但緊扣去年甫落幕的大罷免運動，其六都直轄市長選舉結果，更將牽動藍、綠、白三大陣營的政治版圖，並直接影響各黨對 2028 年總統大選的戰略佈局，尤其關乎藍綠陣營勢力的消長。 《集誌社》整理台灣 2026 年九合一選舉的重要資訊，回顧往年該地方選舉的結果、藍綠白陣營的市長勢力分佈，並主要折解是次重要「六都」的民進黨、國民黨與民眾黨的三黨初選競爭及出線者對疊情況。值得注意的是，民眾黨前黨主席柯文哲因捲入京華城與政治獻金等案件，於 3 月 26 日經台北地方法院一審判處有期徒刑 17年，並褫奪公權六年。Yahoo 奇摩新聞在 3 月 27 日發起的網絡投票調查顯示，截至 29 日下午5時的投票結果顯示，逾5成網民對此判決表示「不同意」。同日，台灣民眾黨亦動員支持者集結凱達格蘭大道聲援柯文哲。 文：范語媜 攝：余沛義（Peiyi Yu）
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/T1.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https://thecollectivehk.com/wp-content/uploads/2026/05/T1-819x1024.jpeg?w=1200&quality=75"></div>
 
 ▌2026年8月20日（四）：發布選舉公告 ▌2026年10月23日（五）：候選人抽籤決定號次 ▌2026年11月12日（四）：公告直轄市長選舉候選人名單 ▌2026年11月17日（二）：公告直轄市議員、縣（市）長、縣（市）議員選舉候選人名單 ▌2026年11月24日（二）以前：公告選舉人人數 ▌2026年11月28日（六）：投票、開票日 ▌2026年12月4日（五）：公告當選人名單
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2024/01/IMG_0951.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https:/thecollectivehk.com/wp-content/uploads/2024/01/IMG_0951.jpeg?w=1200&quality=75"></div>
 
 「九合一選舉」是把九類地方公職在同一日合併選舉。選舉項目包括直轄市長、直轄市議員、縣（市）長、縣（市）議員、鄉（鎮、市）長、鄉（鎮、市）民代表、直轄市山地原住民區長、直轄市山地原住民區民代表及村（里）長，共九種選舉同日舉行投票。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.29-1.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.29-1.jpeg?w=1200&quality=75"></div>
 
 根據《 公職人員選舉罷免法第》三章 ，年滿 20 歲之中華民國國民，且在選舉區繼續居住四個月以上，才有投票資格。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2024/01/IMG_0950.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https:/thecollectivehk.com/wp-content/uploads/2024/01/IMG_0950.jpeg?w=1200&quality=75"></div>
 
 2025 年 9 月 3 日已成立 2026 選舉對策委員會，由總統府資政邱義仁、民進黨秘書長徐國勇擔任共同召集人。多數爭取連任的縣市（如嘉義縣、彰化縣、屏東縣等）已陸續完成「直接提名」或「徵召」，避免長期內耗；少數熱門選區如高雄、台南打過一對一或多人對決的初選民調，高雄由 賴瑞隆 、台南由 陳亭妃 出線。
 
-<div align="center"><img src="http://web.archive.org/web/20260519032827im_/https://thecollectivehk.com/wp-content/uploads/2024/01/10-2-1-1024x684.jpeg"></div>
+<div align="center"><img src="http://web.archive.org/web/20260514181304im_/https://thecollectivehk.com/wp-content/uploads/2024/01/10-2-1-1024x684.jpeg"></div>
 
 國民黨新主席鄭麗文在 2025 年 10 月上任後，在 11 月 27 日中常會正式通過《 115年直轄市長暨縣市長選舉候選人提名特別辦法 》，在12 月 25 日啟動第一波四縣市長提名，黨內徵召藍委謝龍介競選台南市長、柯志恩選高雄市長，蘇清泉出戰屏東縣長，台東縣則由現任議長吳秀華出線。 2026 年 4 月 1 日中常會則公佈徵召立法院副院長 江啟臣 競選台中市長、立委徐欣瑩征戰新竹縣長、湖西鄉長陳振中參選澎湖縣長。
 
 國民黨和台灣民眾黨在 2026 年 3 月18日宣佈，經民眾黨中央委員會、國民黨中常會拍板， 正式通過「2026年聯合治理暨地方選舉合作協議」， 確認兩黨在部分縣市聯合競選、聯合治理的方向，並已啟動新北市、嘉義市、宜蘭縣的兩黨協商工作小組工作，朝「全民調」的方向前進。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2024/01/all-2.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https:/thecollectivehk.com/wp-content/uploads/2024/01/all-2.jpeg?w=1200&quality=75"></div>
 
 2025 年 8 月 13 日成立 2026 選舉決策委員會，9 月10 日通過《 2026年公職人員選舉提名辦法 》。2025 年 12 月 3 日徵召宜蘭縣黨部主委陳琬惠代表參選 2026 宜蘭縣長；2025年12月24日徵召民眾黨不分區立委張啓楷參選嘉義市市長；2026年2月4日，徵召民眾黨主席黃國昌參選 2026 年新北市長。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.28.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https://thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.28-1024x683.jpeg?w=1200&quality=75"></div>
 
 全台灣目前共有 22 個一級行政區，包含六個直轄市、13個縣、三個市。這些地方自治團體直接由行政院或相關部會管轄，縣市首長皆為民選，其中六個直轄市又名為「六都」。
 
 作為地方選舉，外界最關注重點「六都」選情：台北、新北、桃園、台中、台南、高雄。歷年來，「首都」台北市長常被視為「總統預備班」，馬英九、陳水扁、柯文哲等人都在當過台北市長後參選總統或成為總統熱門人選。 台北市及新北市被統稱「雙北」地區，作為全台行政及經濟主力及副中心，市長施政方向或選舉主軸議題也有機會成為下一波、2028 年總統大選的熱門操作議題。 今年度新北市、台中市、台南市、高雄市等多個重要縣市首長皆屆滿兩任，接班人是否能順利承接地方樁腳，是政黨能否保著地方勢力的關鍵，也成為其他勢力政黨爭取輪替的搶攻點。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/T2.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https://thecollectivehk.com/wp-content/uploads/2026/05/T2-819x1024.jpeg?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.30.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.30.jpeg?w=1200&quality=75"></div>
 
 4月25日，蔣萬安出席松山慈惠堂「母娘文化季」活動，首度同台民進黨潛在熱門市長候選人沈伯洋，被視為兩人在台北市交戰、在宮廟同台亮相的場合。 據自由時報報導 ，副總統蕭美琴、蔣萬安、民進黨秘書長徐國勇、沈伯洋都是座上客。
 
@@ -4056,7 +3880,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 蔣萬安生於1978年，出身於政治世家，父親是蔣孝嚴，外界普遍也把他視為蔣家第四代後人。他的形象別具典型的政治菁英色彩，先後就讀台北市建國高中、國立政治大學法律系與外交系雙學士，之後赴美取得賓夕法尼亞大學法學碩士與法律博士學位。曾在美國任職律師，後來返台後成立事務所。 他在 2016 年首度當選第九屆立法委員，2020 年成功連任第 10 屆立委，並曾擔任國民黨立院黨團書記長等職務 。2022 年，他代表國民黨參選台北市長並當選，之後出任現任台北市長。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/TW3.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https://thecollectivehk.com/wp-content/uploads/2026/05/TW3-819x1024.jpeg?w=1200&quality=75"></div>
 
 民進黨在台北市人選則一度長達數月陷入疆局。黨內熱門人選最初為行政院副院長鄭麗君，其但鄭麗君因處理台美關稅、301調查等重大經貿議題，難以抽身投入選戰。其餘黨內潛在人選為壯闊台灣聯盟創辦人吳怡農、社民黨台北市議員苗博雅、立委王世堅、沈伯洋及吳思瑤等人。
 
@@ -4068,13 +3892,13 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 沈伯洋於4月1日接受訪問時表態願意參選，但指一切尊重民進黨選對會的結論。黨內人士分析，沈伯洋具備年輕、高學歷與邏輯清晰等特質，論述戰力強大，將吸引年輕選民票源。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2025/08/MG_5604.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https:/thecollectivehk.com/wp-content/uploads/2025/08/MG_5604.jpeg?w=1200&quality=75"></div>
 
 據新台灣國策智庫 於5月7日召開 「2026六都市長爭霸戰—首都市長參選人民調發布記者會」，以國民黨籍蔣萬安對戰民進黨籍沈伯洋做調查，蔣萬安支持度過半，有53.1%，沈伯洋支持度29.5%，雙方差距達兩成多。
 
 政黨交叉分析更顯示，民進黨支持者只有67.4%挺沈，17%支持蔣萬安。這反映沈伯洋維持黨內基本盤的功力不足，一般被視為他「訊息戰」的年輕學者形象太深，欠缺地方施政或體制內施政履歷，難以如早期聲勢強勁的鄭麗君對疊政治世家後人蔣萬安。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2024/01/%E4%BE%AF%E5%8F%8B%E5%AE%9C1-3.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https:/thecollectivehk.com/wp-content/uploads/2024/01/%E4%BE%AF%E5%8F%8B%E5%AE%9C1-3.jpeg?w=1200&quality=75"></div>
 
 新北市長侯友宜卸任，國民黨內部推舉人稱「川伯」的李四川出戰。從台北市的基層公務員一路做到台北市工務局長，後來開啟了他的副市長之路，分別擔任過台北縣副縣長、新北市副市長、行政院秘書長、國民黨秘書長、高雄市副市長，再到台北市副市長，行政資歷豐富。2026年2月底辭台北副市長，正式宣告轉戰新北市長。
 
@@ -4082,7 +3906,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 民調顯示，如果是新北「三腳督」（三方勢力對抗），蘇巧慧約 35.7%，李四川約 32.1%，黃國昌約 9.8% 。如果藍白合改推李四川，民調會變成李四川 39.1%、蘇巧慧 38.0%，差距非常小，代表藍白合確實有機會提升勝算 。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https://thecollectivehk.com/wp-content/uploads/2024/05/MG_5496-1-e1716901620255-1024x538.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https://thecollectivehk.com/wp-content/uploads/2024/05/MG_5496-1-e1716901620255-1024x538.jpeg?w=1200&quality=75"></div>
 
 4 月 28 日，國民黨及民眾黨舉行「藍白聯合治理新北市長民調結果發布」記者會，民調結果由李四川勝出，將對戰民進黨提名的蘇巧慧。李四川於 5 月 11 日 接受台灣在地媒體直播聯訪時透露 ，將會聯同提名參選新北市議員的參選人一起拍照掛看板，然而他直言黃國昌不會加入他的競選辦，但會參考其先前對新北市的政見。
 
@@ -4090,7 +3914,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 蘇巧慧另一身分是「親子網紅」，其 2020 年推出的 Podcast 頻道《水獺媽媽巧巧話》專門推廣優質本土故事繪本、推廣台語學習，獲一眾媽媽粉絲抬舉。李四川則於三月底開始參訪企業托兒所，力推容積獎勵、稅賦優惠等政策，提高企業參與附設托兒所的意願，旨在競奪年輕爸媽選票。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.29.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https://thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.29-1024x683.jpeg?w=1200&quality=75"></div>
 
 桃園市屬於搖擺城市，2018 由民進黨奪得首長之位，2022 年則由國民黨翻盤。國民黨方面，現任市長張善政已表態競選連任，屬於守勢但基礎穩固的一方 。作為六都最年輕的縣市，民進黨侯選人黃世杰則順勢拍攝一系列清新的定裝照，身穿便服、打藍球的運動形象，寓意要以清新的作風挑戰該區老將。 民進黨初期尋找人選，外界點名過何志偉、王義川、黃世杰、張惇涵被地方視為可能黑馬 。最後民進黨派黃世杰出戰。
 
@@ -4102,15 +3926,15 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 黃世杰也針對此表決指出，桃園是國防科技、航太維修、精密加工、電子材料與軍民兩用供應鏈的重要節點，批評指藍白的議案將重挫桃園相關工廠的訂單，威脅區內工人的生計及發展機會。 現有民調大致都顯示張善政優勢明顯。最新可見的 TVBS 民調顯示，若民進黨派黃世杰對上現任桃園市長張善政，張善政支持度為 59%，黃世杰為 24%，差距 35 個百分點；另有 17% 未決定。在年齡層交叉分析中，50 到 59 歲族群對張善政支持最高，達 69%，黃世杰為 22%。20 到 29 歲年輕族群的差距較小，48% 支持張善政、32% 支持黃世杰，也是黃世杰現在力爭的選票群。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https://thecollectivehk.com/wp-content/uploads/2025/07/MG_0284-1024x683.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https://thecollectivehk.com/wp-content/uploads/2025/07/MG_0284-1024x683.jpeg?w=1200&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.26-1.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.26-1.jpeg?w=1200&quality=75"></div>
 
 台中市長選戰的焦點，主要是台中市長盧秀燕不連任，國民黨內部初期由江啟臣與楊瓊瓔競逐出線，最後江啟臣在三月底的協調民調中勝出，成為藍營提名人；而民進黨則由何欣純出戰。 江啟臣於台中豐原，主打溫和派、國際政治經濟學者路線，之後在 2010 年進入政壇，先任行政院新聞局長，2012 年起當選立法委員，並在 2024 年出任立法院副院長 。曾在 2020 年 2021年擔任國民黨主席，算是黨內重要的中生代人物之一 。
 
 江啟臣獲現任市長盧秀燕力捧，曾在5月11日一同出席東勢區獨角仙公園剪綵活動，盧秀燕則在致詞時積極拉抬江啟臣，強調江長期關心地方發展，並在「中央」爭取許多建設經費，讓台中市發展更蓬勃。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2024/01/IMG_0973.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https:/thecollectivehk.com/wp-content/uploads/2024/01/IMG_0973.jpeg?w=1200&quality=75"></div>
 
 民進黨方面，何欣純擁有英國約克大學碩士學位，先從台中縣議員做起，之後當過台中市議員，2012 年起當選立法委員，並連任多屆。但何欣純過去的市議員與立委生涯，較專注於地方服務與經營，傾向實務型施政。
 
@@ -4118,15 +3942,15 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 換言之，本來台中是藍營重鎮，但猛將侯友宜不連任，國民黨內立委江啟臣與楊瓊瓔「姊弟之爭」僵持不下，內耗恐讓綠營有機可乘，具市議員及立委經驗的何欣純有望吸納地方中間派選票。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.28-1.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.28-1.jpeg?w=1200&quality=75"></div>
 
 民進黨高雄市長初選曾由邱議瑩、賴瑞隆、許智傑、林岱樺四人角逐，最後是賴瑞隆以些微差距勝出第二名邱議瑩，黨內也已進入正式提名程序 。1 月 21 日，民進黨正式提名賴瑞隆參選高雄市長。 南部一向是民進黨陣營勢力範圍，外界普遍把高雄看成「綠營守城、藍營挑戰」的格局 。 賴瑞隆畢業於東吳大學政治學系、台大國發所碩士；他早期從國會助理與行政幕僚做起現任立法委員、民主進步黨中央評議委員會主任委員，現任立法委員、民主進步黨中央評議委員會主任委員。 柯志恩是國民黨籍政治人物，2025 年底正式獲徵召出戰高雄市長。她出身屏東，但長期在南部政治與教育圈發展，曾任淡江大學教授，也曾任不分區立委 。她 2022 年已經代表國民黨選過高雄市長，雖然最後敗給陳其邁，具一定知名度。別具教育、公共政策與媒體辨識度的知識型侯選人背景，也被視為能挑戰綠營的關鍵。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/T4.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/T4.jpeg?w=1200&quality=75"></div>
 
 民進黨內部的「陳亭妃和林俊憲之爭」已經結束，最後 1 月 15 日對比式民調顯示由陳亭妃勝出，代表民進黨出戰台南市長 。台南市長選情目前是民進黨陳亭妃對上國民黨謝龍介，最新民調顯示，陳亭妃支持度約 53%，謝龍介約 30%，陳亭妃領先 23% 。整體來看綠營仍佔優勢。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2025/04/MG_3827.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https:/thecollectivehk.com/wp-content/uploads/2025/04/MG_3827.jpeg?w=1200&quality=75"></div>
 
 陳亭妃出生於台南，早年先當過台南市議員，之後從 2008 年起一路擔任立法委員至今，基層經營深、選票穩、在地方知名度高 。她曾任民進黨立法院黨團書記長，也在 2020 和 2024 年選舉中拿下台南全市最高票連任，顯示地方動員能力很強 。
 
@@ -4136,7 +3960,7 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260514181304im_/https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png?w=1200&quality=75"></div>
 
 標籤：台灣選舉
 
@@ -4234,110 +4058,6 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 
 
 ---
-### 台灣九合一選舉｜香港學者台灣教書25年　退休前參選金門縣長　盼跨越藍綠聚焦地緣危機
-
-*2026-11-27 16:11｜集誌社記者*
-
-25年前，學者梁文韜移居台灣，在大學任教。臨近退休之際，他自言做了一個「瘋狂」的決定——參選11月底舉行的金門縣長選舉。作為一個政治素人，他向大學申請半年休假全力參選，並搬到金門買樓長住，撰寫逾40萬字政策白皮書，預計選舉工程會花逾百萬台幣。 被問到為何要打一場勝算甚微選戰？他說，金門地理位置獨特，是兩岸軍事衝突必經的「跳板」，參選是想逼社會正視越發逼切的地緣政治危機，「好多人質疑我（勝算），只要大家關心 （金門），我就贏㗎啦！」
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208072618im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/IMG_8096.jpeg?w=1200&quality=75"></div>
-
-軍演引發參選念頭 梁文韜在香港土生土長，早年在香港大學修讀電子電機工程，1989年「六四事件」成為他的政治啟蒙，大學畢業後轉讀港大哲學系，其後赴英國牛津大學修讀政治學博士。2001年，他獲聘到台灣成功大學新成立的政治系任教，從此移居台灣，現職是成大政治系教授。 今年58歲的梁文韜11月初接受《集誌社》專訪，他表示參選金門縣長的契機源於去年12月中國在金門附近軍演，導致金門航班、船班停駛，一度對外交通斷絕，事件讓他更認真研究金門的地緣政治危機。 金門縣距離中國廈門最近僅1.8公里，面積接近香港的大嶼山。梁文韜指出，若兩岸發生軍事衝突，鄰近中國的金門必定首當其衝。他指出，雖然民進黨政府口頭強調「寸土不讓」，但金門僅有約 3000 名駐軍，實際很難守得住這個離島。他在參選政綱中提出，由金門與廈門簽訂和平協議，將兩地劃為非軍事區，即使日後兩岸發生軍事衝突，金門亦可免受戰火波及。 梁文韜承認，很多人認為該倡議是天真的想法，但他認為值得一試，「你傾係冇損失，傾咗佢唔守（協議），同你唔傾結果係一樣。」 他認為社會不正視當下的危機，到金門發生軍事衝突時就太遲，形容自己參選是揭開「國王的新衣」，「好多人問我，你唔使參選，主張就得啦。唔係，我要透過呢個（參選人）身份，連結一啲願意做嘢、有心嘅人，將金門搞好。」
-
-<div align="center"><img src="http://web.archive.org/web/20261208072618im_/https://thecollectivehk.com/wp-content/uploads/2026/11/leung-751x1024.jpeg"></div>
-
-斥資逾200萬台幣在金門買樓設籍 為了參選，他向大學申請半年休假。去年底又斥資200多萬新台幣（折合約48萬港幣）在金門買了一間套房長住，其後將戶籍遷到金門。 他預計另外再花費百多萬台幣在競選工程，包括租用辦事處、僱用兩位學生擔任競選團隊幹事、租宣傳車、訂購競選小物派發。 梁文韜說，這次參選先不論勝負，起碼已帶動改變當地的選舉風氣。他指出，以往金門縣長候選人主要爭取當地宗族支持，政綱很薄弱，自己在10月1日發表逾40萬字的政策白皮書後，其他參選人亦陸續跟進，發表各自的政策白皮書，「如果大家都認真起嚟（打選戰），金門係咪始終會好啲？大家未來會多啲睇你政策、政見係咩呀？以前唔問㗎。」 資料顯示，今屆金門縣長共7位參選人，包括國民黨參選人陳玉珍以現任立委身份轉攻縣長，她在 11 月 3 日發表政策白皮書。民進黨沒有派人參選，另外六位參選人均是無黨籍，包括前金門縣副縣長李文良。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208072618im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/IMG_8093.jpeg?w=1200&quality=75"></div>
-
-輸宗族支持、學歷成賣點 金門縣當地人口不足 14 萬人，以陳、李兩姓人口較多，本土宗族支持是勝選關鍵。作為香港背景的學者，梁文韜承認爭取「宗族票」很困難，拉票時常被當地長輩問出身，「好多時開宗明義問：你邊度人呀？佢先確定你係咪金門土生土長先。」 但他亦指出，金門有逾三成人口是外來遷入或新住民，是潛在可爭取的票源，香港人的多元背景，也可以成為優勢。例如，他在香港出生，同時擁有台灣身份，父母祖籍中國廣東番禺，這種背景有助跨越藍綠的政治劃分，選舉過程吸引台灣、香港和國際媒體紛紛邀約訪問。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208072618im_/https://thecollectivehk.com/wp-content/uploads/2026/11/IMG_8092-1024x994.jpeg?w=1200&quality=75"></div>
-
-談到拉票策略，他說會親自逐家逐戶派文宣，亦計算垃圾收集車行走時間和路線，找出最多人聚集「揼垃圾」的地點拉票。他意料之外的是，其牛津大學政治學博士的學歷，成為吸引選民的賣點，至少讓中、老年選民願意聽他分享。 選後仍會深耕金門 香港近年掀起移民潮，大部分人是想尋找更安穩的地方生活。梁文韜卻在退休前投身政治，一頭衝往最具火藥味的地方。他自嘲做法是「反其道而行」，形容把自己放在一個完全陌生的領域，是很有挑戰性和好玩的事，「老實講，我冇仔冇女冇老婆。我阿媽可以細妹、細佬照顧，我包袱少好多。」
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208072618im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/Leung6.jpeg?w=1200&quality=75"></div>
-
-11 月 28 日就是台灣「九合一」地方選舉投票日，被問到得票估算，梁文韜希望可取得 3000 至 500 0票，已可讓外界另眼相看，正視其倡議。 梁文韜表明，選舉過後仍會關注金門，例如考慮將辦事處改為書店，以後除了每周兩天在大學教書，其餘時間都會常住金門，認識當地 NGO、社團和宮廟，繼續推廣其倡議，「我係好理想，但係我越講，就可能越說服到越多人。」
-
-標籤：台灣九合一選舉
-
-
----
-### 蔡天鳳案．第46日｜控方結案陳詞　指三被告有預謀殺害、肢解：冷靜沉著互相配合
-
-*2026-11-27 12:43｜更新：2026-11-27 13:50｜集誌社記者*
-
-28 歲女模特兒、譚仔米線創辦人的媳婦蔡天鳳 2023 年遭殺害並碎屍，她的前夫鄺港智、前家翁鄺球及前大伯鄺港傑被控謀殺及阻止合法埋葬屍體罪。控方開始結案陳詞，指三名被告早有預謀殺害蔡並肢解，是共同朝著同一目標行事，「他們冷靜沉著地互相配合，這絕不可能是意外殺人或一時衝動殺人的表現。」 代表首被告鄺港傑的大律師 Trevor Beel 將於下周一作結案陳詞。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034109im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/DVS01515.jpeg?w=1200&quality=75"></div>
-
-律政司外聘的資深大律師郭莎樂今以 50 分鐘完成結案陳詞。（資料相片）
-
-控方指，2022 至 2023 年間鄺球與蔡天鳳之間的關係已經極度惡劣。當時蔡急欲賣出加多利山單位，要求鄺球簽署授權書；如果蔡身亡或失蹤，則賣樓所得全歸鄺球。鄺球與蔡之間就孫仔女的教育起爭執，鄺球非常溺愛孫仔女，蔡卻禁止他們見面。當蔡得知鄺球私下幾次與孫仔女見面，更為不滿。控方指，二人間的矛盾促使蔡遇害。
-
-鄺球在 2022 年中孫女的「發燒事件」一度襲擊蔡，控方指這有可能是積壓一段時間的怨恨所致，最終怒火爆發。庭上又曾披露蔡與其母的訊息，見到蔡用難聽的字眼辱罵鄺球夫妻，又形容鄺港傑狡猾，控方指出雙方互相厭惡。
-
-蔡母張燕花庭上作供談及鄺家的劣況，但大部分是從蔡的口中聽來，控方邀請陪審團只考慮以下證供：（一）鄺港智潛逃前，蔡與鄺家的關係；（二）2022 至 2023 年間，蔡對鄺家的想法；（三）張燕花曾於 2022 年底與鄺球電話聯絡，叫鄺簽署授權書。至於加多利山單位為何登記在鄺球名下，控方認為並不重要，重要的是 2023 年 2 月，蔡與鄺球的關係已經到達「臨界點」。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034109im_/https://thecollectivehk.com/wp-content/uploads/2026/09/defendants-1024x431.jpg?w=1200&quality=75"></div>
-
-控方指三名被告有預謀殺害、肢解蔡天鳳，冷靜行事互相配合，各人都有清晰任務。（資料相片）
-
-指蔡「養活」鄺港智 鄺港傑或奉鄺球命令行事
-
-控方續指，鄺球一家四口本身居於 300 呎公屋單位。蔡天鳳一家則較富裕、住黃埔花園，鄺港智 14 歲與蔡拍拖後並搬入同住，蔡母張燕花指鄺港智從無工作。鄺港智 2013 至 2015 年間透過網上「釣魚」（phishing）騙取超過 600 萬港元，潛逃內地後自稱成為成功商人。控方邀請陪審團判斷鄺港智的說法是否屬實，指控方認為是蔡繼續寄錢養活鄺、資助其所謂「生意」。
-
-鄺港傑作供時稱與蔡情同兄妹，不可能殺害蔡。控方指，鄺球是佔主導地位的人，鄺港傑可能只是奉命行事。控方提出，三人在 2022 年 10 月辭退司機阿信時已經有所圖謀。當時鄺港傑接任司機，令蔡與鄺有機會獨處。而阿信供稱，鄺港傑曾經設定車 cam 密碼，只有鄺能更改設定，在自己離開加多利山前車 cam 運作正常；但到 2 月 21 日，車 cam 卻被關上。控方邀請陪審團思考為何會被關上、是誰關上。
-
-由辭退司機到購入作案所需工具 屬早有預謀
-
-鄺球 2023 年 2 月 5 日取得龍尾村單位鑰匙；2 月 7 日以謊言借來車輛 VY 5197，而避免用 AA3383，因為後者與蔡的關係太密切。2 月 7 日，鄺港傑去 Ikea 買大型膠箱，然後第一時間將膠箱從 AA 搬上 VY，此後並一直留在車上、直到案發的 2 月 21 日。他後來買入第二個膠箱，控方認為是為了確保足夠承受蔡屍體的重量。
-
-2 月 8 日，鄺球與鄺港傑到上海街購買工具。控方指毫無疑問是為肢解作準備，形容被告編造的藉口可笑：「大家會相信鄺球打算在他的退休居所周圍搭建竹籬笆嗎？他甚至連一張床都沒有」、「鄺球買大湯煲是用來種花嗎？」、「買大篩是為了招待喜歡將肉片一齊擺入火鍋的內地朋友嗎？」、「相信他查詢碎骨機是代朋友問的嗎？」
-
-2 月 10 日，鄺港傑買了第二個大型膠箱、鄺球買了水鞋及電鋸。2 月 11 日，鄺球買了湯煲、買餸車、清潔用品。2 月 15 日，鄺港傑買了懷疑是兇器的鎚仔，又買了膠紙用於黐帆布並覆蓋龍尾村單位睡房的牆壁。2 月 17 日，鄺球買了後來發現蔡殘肢的二手雪櫃。2 月 18 日，鄺球與女友租用凱旋門單位。控方續指，鄺港傑確認蔡的丈夫譚方駿於 2 月 21 日須工作，即蔡會獨自出行去接女兒放學，於是定於 2 月 21 日行兇。
-
-控方認為，三人正共同朝著一個共同目標行事，在蔡遇害前搜羅所需物品。控方指：「當各被告抵達龍尾村時，他們冷靜沉著地互相配合，這絕不可能是意外殺人或一時衝動殺人的表現。現場沒有震驚、沒有意外、沒有恐懼，亦沒有混亂。一切都按他們各人預期般進行，每人各自知道自己的角色，並按照既定計劃及協議執行。」
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034109im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/20261005A.jpeg?w=1200&quality=75"></div>
-
-控方指被告由辭退司機、由鄺港傑接任開始已有預謀，以獲與蔡天鳳獨處機會。（圖為接載蔡父出庭七人車相片）
-
-名牌手袋破洞或由鎚仔施襲造成 手袋沾蔡血跡
-
-據專家報告，鎚仔手柄上有鄺港智 DNA，但鄺供稱從無碰過。控方引述專家指緊握物件，且物件與皮膚之間產生摩擦，例如使用鎚仔擊打時，便有可能留下 DNA。專家又指，鎚頭上有 DNA，但份量太少而無法辨認，而清洗鎚仔可以破壞 DNA；控方指，鎚頭有關 DNA 可以是蔡的。
-
-控方並呈堂蔡天鳳的粉紅色 Birkin 手袋，可見手袋有破洞，指這是蔡被鄺港智用鎚仔施襲時保護自己所造成的損毀，亦是手袋沾有蔡血跡的原因。辯方曾提出，蔡頭部傷勢有可能是被推向車門把手所致，控方引述法醫證供指更有可能是被鈍器重擊頭部造成，並指這與手袋損毀的情況吻合，邀請陪審團再次仔細觀察手袋。
-
-至於下手的人為何是鄺港智，控方認為計劃是要讓蔡獨留車上，所以開車的必須是鄺港傑、蔡絕不會上鄺球的車，而鄺港智自然是行兇者，繼而藏匿凱旋門，由鄺球與鄺港傑肢解及棄置屍體，各有分工。
-
-鄺港智一方提出行兇者是鄺球。控方反駁指如果屬實要有很多「巧合」。首先鄺港智要先剛好隨鄺港傑去接女兒放學；剛好因為要健身而備有一套乾淨衣物；DNA 剛好出現在鎚仔手柄上；鄺球剛好在蔡遇害當日替鄺港智買了新電話卡、有一個新電話號碼；鄺球剛好在事前幾日租下可讓鄺港智藏身的凱旋門單位。
-
-至於鄺球一方聲稱自己 2 月 21 日晚上什麼都沒有做、只是叫鄺港傑回來作伴，控方認為顯然是說謊，否則 2 月 22 日凌晨鄺港傑三度從車上扔到站圾站的是什麼。控方指，樓上鄰居在蔡遇害後一小時內已聞到處理屍體的動靜，鄺港傑則在安頓家人後返回協助，認為二人通宵合作，並在清晨棄置殘肢。
-
-控方又提到，難以相信鄺港傑 2 月 21 晚穿著雨衣及水鞋在浴室待了 8 小時、只是洗刀，形容：「這簡直荒謬絕倫。」控方續指，現場有兩把牛肉刀、兩把電鋸、兩件雨衣、兩對水鞋、兩個面罩，而肢解是相當費力的工作，可見鄺港傑有份協助肢解。
-
-指被告迅速毀屍滅跡 如非警方查案速度驚人或得逞
-
-控方指，鄺港傑、鄺球之所以迅速著手這項可怕的工作，正正是因為他們知道這是自己所需要、預期要做的工作。控方形容他們有備而來，知道要盡快處理殘肢，以降低被揭發的風險。控方又稱，若非警方查案速度驚人，被告或許能夠得逞。
-
-最後，控方提到案發後，被告泊車、將蔡屍體放入膠箱，其時神態輕鬆，顯示事情按他們原定計劃發生。控方指，閉路電視片段見到鄺港傑當時有伸懶腰、揈腳、致電母親，鄺港智則有揈右手。鄺港傑並曾舉出 6 字手勢，說「最緊要係……6」，控方早前提到加多利山單位價值 6000 萬。
-
-控方完成結案陳詞，辯方將於下周一開始陳詞。
-
-相關報道： 蔡天鳳案．第45日｜鄺港智作供完畢 周五結案陳詞
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034109im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
-
-標籤：結案陳詞、蔡天鳳案、郭莎樂
-
-
----
 ### 告別牛池灣鄉
 
 *2026-11-28 07:00｜集誌社記者*
@@ -4361,8 +4081,6 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 另一個喜慶的代表，非「搶花炮」莫屬。展覽中亦展出一座花炮台設置，鏡上刻著「第一聖炮」字眼，屬戰前產物，「好多活動有慶典，出嚟巡遊嘅時候都會拎住呢件嘢，每年都要搶嘅，一『砰』彈上去搶到條竹仔，就可以拎返條村擺一年」。
 
 鄉公所是以往村民的聯誼空間，更設有會員制度，曾有多達數百個會員。展品中其中一項，是余志偉先父、牛池灣村最後一任鄉長余運祺的會員證，「有會員制因為佢有好多功能，會費一次過交就 50 蚊，就永久會員，如果唔係呢就 10 蚊入會費，另外每個月供 1 蚊；如果有會員過身，大家都要做 3 蚊帛金，個會就做 300 蚊」，鄉公所亦會利用會員費在村內開設學校、改善衛生等公共服務。他亦展示鄉公所成立後的手寫會員冊，記錄會員資料、會費和帛金的繳交情況。
-
-<div align="center"><img src="http://web.archive.org/web/20261210192445im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261122-YIK_1235-1024x864.jpeg" alt="余志偉先父、牛池灣村最後一任鄉長余運祺的會員證。"></div><p align="center"><em>余志偉先父、牛池灣村最後一任鄉長余運祺的會員證。</em></p>
 
 余志偉形容，鄉公所是文化載體，希望通過是次展覽，讓村民回憶以往興盛的活動，除了體現國情和家情，鄰情和鄉情才是鄉村獨有的風景，「從而讓有參與過嘅人，或者無參與過嘅，都睇到呢啲嘢嘅來源、功用，同埋當時好開心嘅氣氛」。他指，鄉公所成立 70 年以來歷盡高低，由於二戰後大批人搬進村內居住，鄉公所活動參與人數激增；然而，熱鬧的日子不常，隨著七、八十年代經濟和工業起飛，鄉公所的作用陸續減弱。
 

@@ -540,7 +540,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 圖像加註文字， 紐約市警察在梁傑財治喪處外部署警力。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps8brs.jpg.webp?w=800&ssl=1&quality=75" alt="音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75" alt="音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」"></div><p align="center"><em>音頻加註文字， 梁傑財表弟吳繼明：「他的生活正開始變好」</em></p>
 
 梁傑財的表弟吳繼明（Jimmy Wu）形容這名中國移民是「一名勤奮工作的廚師、慈愛的父親、盡責的丈夫，以及有責任感的兒子」。
 

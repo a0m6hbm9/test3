@@ -168,33 +168,11 @@ Ruai FACA 2026 berlangsung selama lima hari bermula Isnin lalu dan dilaksanakan 
 
 
 ---
-### PGA Sarawak perkukuh usaha banteras jenayah rentas sempadan
-
-*2026-12-18 13:38｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-PGA-TELOKMELANO.jpg&q=75"></div>
-
-KUCHING, 18 Dis: Komander Briged Sarawak Pasukan Gerakan Am (PGA), SAC Datuk Lim Bak Phai mengadakan tinjauan udara di kawasan sempadan dan pesisir pantai Teluk Melano hari ini bagi menilai tahap keselamatan serta kesiapsiagaan anggota yang bertugas di kawasan berkenaan.
-
-Tinjauan itu bertujuan mendapatkan gambaran menyeluruh mengenai situasi keselamatan di kawasan sempadan darat dan perairan pesisir pantai, khususnya berkaitan kawalan serta pemantauan aktiviti rentas sempadan.
-
-Operasi tinjauan udara itu dilaksanakan dengan bantuan Pasukan Gerakan Udara (PGU) menggunakan helikopter Leonardo AW139.
-
-Turut menyertai tinjauan itu ialah Timbalan Komander Briged Sarawak PGA, ACP Rosdi Ina; Pegawai Pemerintah Batalion 11 PGA Batu Kawa, Superintendan Ku Majidin Che Ku Jusoh; Penolong Pegawai Pemerintah batalion sama, DSP Abdul Razak Musa @ Musah; serta ASP Gerakan Briged Sarawak PGA, ASP Awg Rujhan Awg Ali @ Awg Ya’akob.
-
-Menurut kenyataan Briged Sarawak PGA, tinjauan itu membolehkan pihaknya menilai kedudukan strategik kawasan sempadan dan pesisir pantai Teluk Melano bagi membantu perancangan operasi serta meningkatkan keberkesanan kawalan keselamatan.
-
-“Langkah itu turut menjadi sebahagian daripada usaha mencegah kegiatan jenayah rentas sempadan, selain memastikan kawasan tanggungjawab PGA di Sarawak terus berada dalam keadaan terkawal,” kata kenyataan itu.
-
-Briged Sarawak PGA menegaskan komitmennya untuk terus memastikan kedaulatan dan keselamatan sempadan negara sentiasa terpelihara melalui pemantauan serta pelaksanaan operasi secara berterusan. – TVS
-
-
----
 ### Lebih 115,000 kandungan berunsur penipuan diturunkan daripada TikTok
 
 *2026-12-18 14:59｜更新：2026-12-18 15:13｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-18T225742.765.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-18T225742.765.png?w=1200&ssl=1&quality=75"></div>
 
 KULAI, 18 Dis: Sebanyak 115,856 kandungan berunsur penipuan diturunkan daripada platform TikTok setakat Disember tahun ini, kata Teo Nie Ching.
 
@@ -222,7 +200,7 @@ Sehubungan itu, beliau menggesa orang ramai supaya meningkatkan literasi digital
 
 *2026-12-18 13:54｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-ENVATO-CYBER-SIBER.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-ENVATO-CYBER-SIBER.jpg?w=1200&ssl=1&quality=75"></div>
 
 PUTRAJAYA, 18 Dis: Tahap Ancaman Keselamatan Siber Negara (NCTL) dinaikkan daripada Sederhana kepada Waspada berkuat kuasa 24 Dis ini bagi melindungi perkhidmatan kritikal negara daripada kemungkinan gangguan.
 
@@ -252,7 +230,7 @@ Bagaimanapun, katanya lokasi serangan siber itu sentiasa berubah sekali gus meny
 
 *2026-12-18 15:07｜更新：2026-12-19 00:01｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F90EV8LzCRxQ%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/90EV8LzCRxQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 KUALA LUMPUR, 18 Dis: TVS meraih pengiktirafan pada Malam Media Kementerian Kerja Raya (KKR) dan Anugerah Media Pembinaan CIDB 2026 apabila berjaya merangkul tempat kedua bagi kategori Anugerah Media Penyiaran Televisyen dan Video Dalam Talian (Laporan Khas dan Dokumentari).
 
@@ -273,6 +251,32 @@ Febbright menyifatkan pengiktirafan itu sebagai penghargaan bermakna terhadap us
 Beliau turut merakamkan penghargaan kepada keluarga, pihak TVS yang memberikan ruang untuk berkarya serta JKR Sarawak, khususnya Pengarah JKR Negeri, Datuk Dr Cassidy Morris, atas perkongsian maklumat bagi menjayakan penghasilan laporan khas itu.
 
 “Terima kasih juga kepada Dr Fauzan dari Universiti Malaysia Sarawak (UNIMAS) atas perkongsian kepakaran dan pengetahuan beliau sehingga menjadikan laporan ini lebih lengkap, selain penonton TVS yang sentiasa menyokong hasil kerja kami,” katanya.- TVS
+
+
+---
+### MACP gesa kerajaan gubal dasar AI lindungi hak cipta pengkarya tempatan
+
+*2026-12-18 14:41｜Amirah Shawel*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-KUHCING-AMIRAHSHAWEL-MACP.jpg?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 18 Dis: Pihak Music Authors’ Copyright Protection (MACP) menggesa Kerajaan Persekutuan supaya menggubal dasar khusus berkaitan kecerdasan buatan (AI) dalam industri muzik bagi melindungi hak serta kepentingan pengkarya tempatan.
+
+Ketua Pegawai Eksekutifnya, Mary Yap berkata, organisasi pengurusan kolektif (CMO) termasuk MACP dan badan berkaitan sedang bekerjasama menyuarakan pendirian industri kepada kerajaan.
+
+Menurutnya, antara perkara yang diperjuangkan adalah supaya aktiviti perlombongan teks dan data terhadap karya muzik tidak dibenarkan tanpa kebenaran pemilik hak cipta.
+
+“Perlombongan teks dan data bermaksud karya anda akan digunakan dalam sistem AI mereka, atau digunakan untuk melatih sistem AI tersebut.,
+
+“Sekiranya undang-undang yang digubal memberikan pengecualian bagi aktiviti perlombongan teks dan data ini, maka platform-platform AI tidak lagi memerlukan kebenaran daripada CMO untuk menggunakan karya-karya yang menjadi rujukan mereka” katanya.
+
+Beliau berkata demikian ketika sesi soal jawab sempena Jelajah Malaysia Timur MACP di Muzium Budaya Borneo (BCM) di sini, hari ini.
+
+Menurutnya, setakat ini belum ada dasar khusus yang mengawal penggunaan AI dalam industri muzik.
+
+Mary berkata Pejabat AI Kebangsaan (NAIO), dengan kerjasama pelbagai agensi kerajaan, sedang dalam proses merangka undang-undang berkaitan AI.
+
+“Kami berharap pihak kerajaan akan mendengar pandangan kami dan mengambil kira perkara ini semasa merangka undang-undang AI tersebut,” katanya. – TVS
 
 
 ---

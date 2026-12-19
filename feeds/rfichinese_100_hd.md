@@ -200,6 +200,32 @@
 
 
 ---
+### 法新社分析：荷莫兹海峡船只遇袭非触雷所致
+
+*2026-12-19 13:04｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社伦敦19日电） 根据航运业消息人士、专家及法新社分析，伊朗一再声称船只在荷莫兹海峡触及水雷，这样的说法似乎缺乏事实根据；相关证据反而显示，船只是遭到无人机及飞弹攻击。
+
+发表时间： 19/12/2026 - 14:04
+
+自2月28日中东战争爆发以来，伊朗一直试图透过攻击未依照德黑兰核准航线航行的船只，掌控对波斯湾能源运输至关重要的荷莫兹海峡（Strait of Hormuz）。不过近几个月来，伊朗经常宣称船只受损是水雷所致。
+
+法新社检视了约200起攻击事件的通报纪录，但没有任何一份提到船只触及水雷。
+
+海事安全专家表示，这些攻击造成的损害也与水雷爆炸的情况不符。他们认为，德黑兰声称海面下潜藏危险，可能是为了让航运公司产生疑虑，担忧在美国保护下改走其他航线通过海峡的安全性。
+
+自10月以来，随着船只开始改走沿着阿曼海岸的南部航线，海峡内的船舶交通量增加，攻击事件也攀升至平均每天1起；先前的频率约为每3天1起。
+
+法新社分析伊朗伊斯兰革命卫队（IRGC）的声明发现，过去3个月来，革命卫队超过40次将船舶受损事件归咎于水雷，而非承认发动攻击。
+
+然而，航运业消息人士及专家指出，船只触雷的情况根本没有发生。
+
+国际独立油轮船东协会（Intertanko）、劳合社市场协会（Lloyd's Market Association）及印度海员前进工会（FSUI）均向法新社表示，曾有船只通报遭飞弹和无人机攻击，但未提及水雷。
+
+
+---
 ### 统计：中东战争爆发以来 荷莫兹海峡周边发生逾200起商船遇袭事件
 
 *2026-12-19 08:32｜RFI - 法国国际广播电台*
@@ -294,36 +320,6 @@
 
 
 ---
-### 法国会通过2027预算案 不信任案闯关失败
-
-*2026-12-19 07:31｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社巴黎18日电） 法国国会今天完成2027年国家预算案的立法程序。在此之前，极左派提出的4项不信任动议未能获得足够票数支持而闯关失败。
-
-发表时间： 19/12/2026 - 08:31
-
-法国少数政府动用宪法特殊条款，在未经表决的情况下强行推动预算案过关，因而引发这些不信任动议。
-
-然而，由于其他反对党决定不推翻政府以免引发新一轮选举，由极左派政党提出的这些动议，距离所需过半门槛仍差了100票。
-
-法国经济部长勒斯鸠（Roland Lescure）乐见预算案通过，并称赞这是「充满企图心且平衡」的预算案。他表示，这项预算将把法国赤字占经济产出的比率从2026年的5.4%缩小至5%，但仍是欧盟赤字最严重的国家之一。
-
-他在致法新社的声明中说：「我向展现责任感的国会议员致敬。」
-
-法国国家预算分成两大部分，国会今天傍晚先通过社会安全预算，随后再通过中央政府预算。
-
-总理勒克努（Sebastien Lecornu）本周稍早分批推动预算案时，法国政府也挺过一连串不信任投票。
-
-左派政党批评这项预算案增加军警支出，却同时裁减公务员职缺、并延长移民享有特定公共服务的等待期。
-
-勒克努今天在国会表示，这是一项「稳健且务实」的预算案。
-
-部分预算条文因国会议员提出声请，将交由宪法委员会（Constitutional Council）审查。
-
-
----
 ### 日本3企业被美国列入贸易黑名单 严格限制进口美国技术与制品
 
 *2026-12-19 09:21｜更新：2026-12-19 10:42｜东京特约记者 楚良一*
@@ -411,32 +407,6 @@ Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l�
 AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期焦点。美国国会正审议法案，拟进一步限制中国取得先进半导体与芯片制造设备。
 
 標籤：半导体、中国
-
-
----
-### 日本北海道附近海域发生7.4级地震后，当局警告未来一周可能发生强震
-
-*2026-12-19 08:38｜左依*
-
-日本气象厅表示，周五（12月18日），日本北部主要岛屿北海道附近海域发生7.4级强烈地震，但此次地震没有引发海啸的危险，并且周五的地震未造成重大损失或人员受伤。日本气象厅随后向北海道及日本东北沿岸另外六个县发布“大地震警报”，呼吁当地居民在未来一周左右提高警惕。
-
-发表时间： 19/12/2026 - 09:38
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2a84cce4-c4fb-11f1-adcc-53993c5f1f18/w:1024/p:16x9/000-C6VH7ZR.jpg?w=1200&ssl=1&quality=75" alt="资料图片：2026年8月25日，在日本东京霞关地区。"></div><p align="center"><em>资料图片：2026年8月25日，在日本东京霞关地区。</em></p>
-
-资料图片：2026年8月25日，在日本东京霞关地区。 AFP - PHILIP FONG
-
-此次警报覆盖日本东北沿岸182个市町村。官员表示，未来一周内发生8级地震的概率已从0.1%上升至1%，但强调，这一警报并不意味着预测将再次发生地震，也不代表建议居民撤离。
-
-日本防灾担当大臣细野豪志在一次紧急会议上表示，特大地震可能引发强烈震动和海啸，但目前尚不确定是否会发生。细野豪志说：“请大家保持冷静，在密切关注情况并采取预防措施的同时，继续正常生活和开展经营活动。”官员呼吁居民检查防震准备情况，包括瓶装饮用水和应急食品的储备。日本气象厅官员还敦促民众检查家具是否已牢固固定。
-
-日本当局上一次发布大地震警报是在今年4月，当时岩手县东部近海发生7.7级地震。一周后，由于未发生进一步灾情，警报被解除。
-
-周五地震发生后，日本原子能规制委员会表示，北海道及邻近的青森县境内的核电站和相关设施均未报告异常情况。
-
-日本是世界上地震最频繁的国家之一。2011年，日本东北部近海发生9.0级强震，随后引发海啸，给当地造成严重破坏，导致近2万人死亡，并引发福岛核事故。
-
-標籤：日本、政治
 
 
 ---
@@ -578,37 +548,29 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 
 ---
-### 数百人周五聚集纽约，为梁杰财送葬
+### 日本北海道附近海域发生7.4级地震后，当局警告未来一周可能发生强震
 
-*2026-12-18 23:39｜更新：2026-12-18 23:40｜阿曼亭*
+*2026-12-19 08:38｜左依*
 
-周四，数百人聚集纽约，为在地铁袭击事件中遇害的华裔厨师梁杰财举行葬礼。
+日本气象厅表示，周五（12月18日），日本北部主要岛屿北海道附近海域发生7.4级强烈地震，但此次地震没有引发海啸的危险，并且周五的地震未造成重大损失或人员受伤。日本气象厅随后向北海道及日本东北沿岸另外六个县发布“大地震警报”，呼吁当地居民在未来一周左右提高警惕。
 
-发表时间： 19/12/2026 - 00:39 更改时间： 19/12/2026 - 00:40
+发表时间： 19/12/2026 - 09:38
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F58d31744-faf3-11f1-9fcc-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26352488071899.jpg&q=75" alt="A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I"></div><p align="center"><em>A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2a84cce4-c4fb-11f1-adcc-53993c5f1f18/w:1024/p:16x9/000-C6VH7ZR.jpg?w=1200&ssl=1&quality=75" alt="资料图片：2026年8月25日，在日本东京霞关地区。"></div><p align="center"><em>资料图片：2026年8月25日，在日本东京霞关地区。</em></p>
 
-2026年12月18日星期五，在纽约布鲁克林区的一家殡仪馆外，有人前来将一个花圈摆放在中餐厨师梁杰财的照片前。（美联社照片/Yuki Iwamura） AP Photo/Yuki Iwamura - Yuki Iwamura
+资料图片：2026年8月25日，在日本东京霞关地区。 AFP - PHILIP FONG
 
-法新社报道，周五，数百人聚集在纽约，为华裔厨师梁杰财（昵称“Jacky”）举行葬礼。
+此次警报覆盖日本东北沿岸182个市町村。官员表示，未来一周内发生8级地震的概率已从0.1%上升至1%，但强调，这一警报并不意味着预测将再次发生地震，也不代表建议居民撤离。
 
-当地时间周五上午8时刚过（格林尼治标准时间13时），梁杰财生前居住的纽约布鲁克林区一家殡仪馆的门前，已经排起了长长的队伍。现场部署了大量警力，以维持秩序。
+日本防灾担当大臣细野豪志在一次紧急会议上表示，特大地震可能引发强烈震动和海啸，但目前尚不确定是否会发生。细野豪志说：“请大家保持冷静，在密切关注情况并采取预防措施的同时，继续正常生活和开展经营活动。”官员呼吁居民检查防震准备情况，包括瓶装饮用水和应急食品的储备。日本气象厅官员还敦促民众检查家具是否已牢固固定。
 
-殡仪馆外摆放着多束鲜花，其中一束很大的白色花篮放在梁杰财的遗像下方。
+日本当局上一次发布大地震警报是在今年4月，当时岩手县东部近海发生7.7级地震。一周后，由于未发生进一步灾情，警报被解除。
 
-31岁的工程师乔纳森·孙（Jonathan Sun）接受法新社采访时表示：“我觉得自己必须来到这里，为梁杰财送行，为了他的家人，也为了我们华人社区。”
+周五地震发生后，日本原子能规制委员会表示，北海道及邻近的青森县境内的核电站和相关设施均未报告异常情况。
 
-乔纳森·孙还介绍说，殡仪馆内部融合了中美两种葬礼仪式。他说，“到处都摆满了鲜花。一些人坐在那里，还有僧侣正在举行宗教仪式。人们走进去，鞠躬，向逝者表达哀悼。”
+日本是世界上地震最频繁的国家之一。2011年，日本东北部近海发生9.0级强震，随后引发海啸，给当地造成严重破坏，导致近2万人死亡，并引发福岛核事故。
 
-参加梁杰财葬礼的有多位政府官员，其中包括纽约市市长马姆达尼（Zohran Mamdani）。此前，纽约部分亚裔社区人士批评马姆达尼对此事的反应不够及时。
-
-随后，送葬队伍在军乐队的陪同下前往纽约市史泰登岛（Staten Island），为梁杰财举行安葬仪式。
-
-生前，梁杰财在一家中餐馆工作。梁杰才去世后，从华盛顿到伦敦，多个城市都有数千人举行集会和示威活动。他们要求为死者伸张正义，同时谴责针对亚裔群体的歧视行为。
-
-梁杰财11月25日晚在纽约地铁遭到几名青少年的殴打，并于12月4日因伤势过重而去世。警方逮捕了三名嫌疑人，包括两名分别为17岁和13岁的男孩，以及一名15岁的女孩。这起事件引发了全球舆论的愤怒和谴责，案发现场的监控录像被广泛传播，并引发大量讨论。
-
-標籤：社会、美国、美洲
+標籤：日本、政治
 
 
 ---
@@ -641,6 +603,40 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 2021年，『沙丘』第一部在中国获得了3950万美元的票房，2024年，『沙丘2』在中国的票房则增长了近25%，达到4900万美元。中国电影院经营者一直指望『沙丘3』公映有助于帮助他们挽救本土越来越惨淡的票房市场。
 
 標籤：中国、美国、电影、达赖喇嘛
+
+
+---
+### 数百人周五聚集纽约，为梁杰财送葬
+
+*2026-12-18 23:39｜更新：2026-12-18 23:40｜阿曼亭*
+
+周四，数百人聚集纽约，为在地铁袭击事件中遇害的华裔厨师梁杰财举行葬礼。
+
+发表时间： 19/12/2026 - 00:39 更改时间： 19/12/2026 - 00:40
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F58d31744-faf3-11f1-9fcc-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26352488071899.jpg&q=75" alt="A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I"></div><p align="center"><em>A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I</em></p>
+
+2026年12月18日星期五，在纽约布鲁克林区的一家殡仪馆外，有人前来将一个花圈摆放在中餐厨师梁杰财的照片前。（美联社照片/Yuki Iwamura） AP Photo/Yuki Iwamura - Yuki Iwamura
+
+法新社报道，周五，数百人聚集在纽约，为华裔厨师梁杰财（昵称“Jacky”）举行葬礼。
+
+当地时间周五上午8时刚过（格林尼治标准时间13时），梁杰财生前居住的纽约布鲁克林区一家殡仪馆的门前，已经排起了长长的队伍。现场部署了大量警力，以维持秩序。
+
+殡仪馆外摆放着多束鲜花，其中一束很大的白色花篮放在梁杰财的遗像下方。
+
+31岁的工程师乔纳森·孙（Jonathan Sun）接受法新社采访时表示：“我觉得自己必须来到这里，为梁杰财送行，为了他的家人，也为了我们华人社区。”
+
+乔纳森·孙还介绍说，殡仪馆内部融合了中美两种葬礼仪式。他说，“到处都摆满了鲜花。一些人坐在那里，还有僧侣正在举行宗教仪式。人们走进去，鞠躬，向逝者表达哀悼。”
+
+参加梁杰财葬礼的有多位政府官员，其中包括纽约市市长马姆达尼（Zohran Mamdani）。此前，纽约部分亚裔社区人士批评马姆达尼对此事的反应不够及时。
+
+随后，送葬队伍在军乐队的陪同下前往纽约市史泰登岛（Staten Island），为梁杰财举行安葬仪式。
+
+生前，梁杰财在一家中餐馆工作。梁杰才去世后，从华盛顿到伦敦，多个城市都有数千人举行集会和示威活动。他们要求为死者伸张正义，同时谴责针对亚裔群体的歧视行为。
+
+梁杰财11月25日晚在纽约地铁遭到几名青少年的殴打，并于12月4日因伤势过重而去世。警方逮捕了三名嫌疑人，包括两名分别为17岁和13岁的男孩，以及一名15岁的女孩。这起事件引发了全球舆论的愤怒和谴责，案发现场的监控录像被广泛传播，并引发大量讨论。
+
+標籤：社会、美国、美洲
 
 
 ---
@@ -708,17 +704,45 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 
 ---
+### 第二次播音 19:00 - 20:00（北京时间） - 法广2026年12月19日第二次播音 北京时间19-20点
+
+*2026-12-19 12:36｜更新：2026-12-19 12:36｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+
+第二次播音 19:00 - 20:00（北京时间）
+
+法广2026年12月19日第二次播音 北京时间19-20点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3b131bd0-0ee4-11ea-8a49-005056bfe576%2Fw%3A1024%2Fp%3A16x9%2Fdi_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg&q=75" alt="第二次播音 北京时间 19:00-20:00"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
+
+第二次播音 北京时间 19:00-20:00 RFI
+
+法广2026年12月17日第二次播音 北京时间19-20点
+
+法广2026年12月16日第二次播音 北京时间19至20点
+
+法广2026年12月15日第二次播音 北京时间19至20点
+
+法广2026年12月14日第二次播音 北京时间19至20点
+
+第二次播音 2026年12月12日 北京时间19点-20点
+
+標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
+
+
+---
 ### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月19日第一次播音北京时间6点至7点
 
 *2026-12-18 23:33｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 第一次播音 06:00 - 07:00（北京时间）
 
 法广2026年12月19日第一次播音北京时间6点至7点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F26293c24-61e4-11ea-a991-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2FWB161909-RFI-CN-20150122.png&q=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/26293c24-61e4-11ea-a991-005056a98db9/w:1024/p:16x9/WB161909-RFI-CN-20150122.png?w=1200&ssl=1&quality=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
 
 Podcast © FMM
 
@@ -740,7 +764,7 @@ Podcast © FMM
 
 *2026-12-18 23:15｜安德烈*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 19/12/2026 - 00:15
 
@@ -800,38 +824,6 @@ Podcast © FMM
 
 
 ---
-### 法国报纸摘要 - 首度针对平台成瘾性设计 欧盟重罚TikTok19.1亿欧元
-
-*2026-12-18 15:21｜林兰*
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
-
-发表时间： 18/12/2026 - 16:21
-
-周五（12月18日）法国各主要报纸头版主题各有侧重。左翼《解放报》聚焦法国周四为二战纳粹大屠杀最后的幸存者吉内特·科林卡（Ginette Kolinka）举行国家悼念仪式，这位101岁老人在生前长期致力于讲述集中营苦难、抵制历史遗忘。而极右翼国民联盟不顾其家属反对，坚持出席纪念活动引发争议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4896de6e-e9dd-11f1-a83c-f9cf020caef6%2Fw%3A1024%2Fp%3A16x9%2Fimages-325.jpg&q=75" alt="L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes."></div><p align="center"><em>L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes.</em></p>
-
-L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes. © Getty Images / NICOLAS TUCAT
-
-右翼《费加罗报》关注距离总统选举四个月之际，政治分歧如何渗透法国普通家庭。报道指梅朗雄领导的“不屈法国”要求支持者利用圣诞家庭聚会争取亲友支持，甚至鼓励年轻党员以断绝亲情往来相威胁，恐让圣诞夜的团聚变为政治争论。经济性《回声报》重点关注欧盟对TikTok开出创纪录罚单，以该平台功能的成瘾性、未充分考虑用户身心健康影响处以19亿欧元罚款。这是欧盟自《数字服务法》实施以来开出的最高罚单。另一方面，该报也关注法国电影市场强劲复苏，受《复仇者联盟》《沙丘》等大片带动，2026年前11个月观影人次达到1.65亿，同比增长22%，全年有望接近2亿人次，重回新冠疫情前水平。天主教《十字架报》则将目光投向加沙持续恶化的人道主义处境，历经三年多战争，这个巴勒斯坦飞地的居民仍在封锁、匮乏与安全威胁下自发互助艰难生活。
-
-“对抗遗忘“，报纸以此为头版标题，报道法国周四在巴黎荣军院为科林卡举行的国家悼念仪式。科林卡在1944年被押送到奥斯维辛集中营，她的父亲和兄弟都死在纳粹的毒气室，在走出集中营后早年“不打扰他人”的沉默之后, 科林卡在生命的最后几十年，走入学校、接受采访，致力于向年轻一代讲述历史，保存大屠杀记忆。报纸在社评中以反复出现“退场”（S’effacer）一词，点出勒庞政党出席仪式亵渎历史记忆。写道：荣军院仪式上科林卡优雅绽放的微笑画面渐渐淡出，那个不知疲倦、历史记忆的“传递者”离开了我们。然而科林卡家属明确反对的极右翼国民联盟却拒绝退出参加悼念仪式，即使引发争议。文章认为，勒庞拒绝退让，实际上是拒绝承认法国极右翼在犹太人遭驱逐历史中的责任，拒绝承认其政党与极右国民阵线的继承联系，拒绝承认科林卡及其他数以百万人的人生，并不是像他父亲所称的那样仅是 “历史的小细节”。强调，面对大屠杀幸存者及其承载的历史记忆，勒庞没有政治人物应有的谦卑与尊重，而是利用仪式推动极右翼政治形象的正常化
-
-TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实施以来最严厉的罚单？
-
-欧委会17日宣布对中国短视频平台TikTok处以19.1亿欧元罚款。理由是其通过无限滚动、视频自动播放、持续推送以及高度个性化直播推荐等设计，刻意延长用户使用时间，却未充分评估其对用户身心健康造成的负面影响。这是欧盟《数字服务法》（DSA）生效以来开出的最高罚单。《费加罗报》和《回声报》均将对此进行了重点报道。
-
-《回声报》报道说，欧盟委员会副主席维尔库宁形容TikTok有如一台老虎机，即使是未成年人也可以全天候使用。这个机制对于每个看视频的人来说都很熟悉，欧盟称，Tiktok的用户每天可以观看超过500个视频，约15%的未成年人每天在平台上停留超过四个小时，难以主动停止使用。而过长使用导致身心严重影响：睡眠不足、焦虑、自尊心丧失、抑郁症状。
-
-报道说，欧盟的决定基于《数字服务法》两大支柱条款。第34条：TikTok作为一个庞大的平台，必须认真评估自身设计的风险。及35条：平台应采取“合理、相称且有效”措施。在罚款数额的设定上，欧委会权衡了其行为的严重程度、持续时间、其包括未成年人在内的1.89亿欧洲用户，以及预期的威慑效果，在罚款的同时，欧盟要求平台从根本上改变产品设计。TikTok必须在明年5月底前提交整改方案，否则将面临进一步处罚。
-
-报道强调此次创纪录的罚款对其他平台的警示，欧盟强调这是全球首次针对社交平台本身的成瘾性设计确立监管标准，其影响可能进一步延伸至Instagram、Facebook等其他大型平台。而TikTok则已提出强烈反对，称欧盟的决定带有政治考量，表示将向欧洲法院提起上诉。
-
-標籤：欧洲、TIKTOK、法国报纸摘要
-
-
----
 ### 美国民主党将人工智能监管列为新一届国会首要任务
 
 *2026-12-18 21:31｜安娜*
@@ -863,6 +855,42 @@ Senate Democratic Leaders preview the vision of the new Democratic majority on C
 不过，特朗普仍掌握总统否决权。他坚决支持对伊朗的战争，并反对对人工智能施加新的限制，这预示着白宫与民主党主导的国会将在这些问题上面临激烈交锋。
 
 標籤：美国、人工智能、科技、美洲
+
+
+---
+### 流感疫情在大巴黎地区和上法兰西大区两地进入流行阶段 法国另有8地区处于警戒状态
+
+*2026-12-19 13:21｜珍妮特*
+
+流感病毒传播速度在法国加快，疫情地图也在不断变化。目前已有大巴黎地区和上法兰西大区的这两地进入流行爆发阶段，另有八个地区处于流行前期。随着冬季临近，需要密切监测疫情发展。
+
+发表时间： 19/12/2026 - 14:21
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6bbfdd90-5bbc-11ed-85df-005056a90284/w:1024/p:16x9/23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png?w=1200&ssl=1&quality=75" alt="一种基于mRNA的疫苗，可同时预防新冠肺炎和流感"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
+
+一种基于mRNA的疫苗，可同时预防新冠肺炎和流感 © AFP
+
+流感在法国蔓延。法国公共卫生署在12月上旬发布的最新公告中宣布，法兰西岛大区和上法兰西大区已出现流感疫情。另有八个大区仍处于疫情前期。虽然就诊人数的增长速度略低于前几周，但病毒仍在传播，尤其是在儿童群体中。
+
+局势正在迅速发展。第48周，大巴黎地区和上法兰西大区进入流行阶段。其他八个地区处于疫情前阶段：布列塔尼（ la Bretagne ）、诺曼底 （la Normandie ）、卢瓦尔河地区 （les Pays de la Loire ）、卢瓦尔河谷中部 （le Centre-Val de Loire ）、大东部 地区 （le Grand Est ）、勃艮第-弗朗什-孔泰 （la Bourgogne-Franche-Comté） 、奥弗涅-罗讷-阿尔卑斯 （l'Auvergne-Rhône-Alpes ）和新阿基坦大区 （la Nouvelle-Aquitaine ）。
+
+目前，科西嘉岛、奥克西塔尼大区 （l'Occitanie ）和普罗旺斯-阿尔卑斯-蓝色海岸大区尚未受到这两个阶段的影响。在法国海外领地中，马约特岛 Mayotte 自第42周以来一直处于疫情之中。然而，留尼汪岛的疫情已经结束：该岛目前处于疫情后阶段。
+
+但流行前期和大流行期有什么区别呢？在流行前期，病毒开始广泛传播，就诊人数增加，但尚未达到流行阈值。在大流行期，病毒传播超过阈值，流感病毒在该地区更活跃地传播。
+
+在法国各地，因流感或流感样症状就诊的人数略有上升。然而，增幅较前两周有所减弱。儿童受影响最大。
+
+分析显示，甲型流感病毒（A 型流感病毒）仍然是最流行的病毒，尤其是H1N1病毒。但另一种病毒也开始频繁出现：乙型（B 型）/维多利亚型流感病毒，其出现频率已连续数周上升。该病毒在社区和医院均有传播。
+
+新冠肺炎疫情也出现了一些反弹迹象。在第48周，疑似新冠肺炎的就诊人数略有增加，无论是在社区还是在医院。这一增长主要集中在65岁及以上的人群。诊所医生等的全科医生的阳性检测结果保持稳定，但在实验室和医院，阳性检测结果略有上升。
+
+另一个值得注意的数据是：自第44周以来，在废水中检测到病毒的次数越来越多。这或许令人惊讶，但这是一种识别病毒在人群中存在的途径，即使是在无症状感染者或未就医者中也存在病毒。目前，这种增长并未伴随医疗资源利用率的显著上升。
+
+另一个值得注意的数据是：自第44周以来，在废水中检测到病毒的次数越来越多。这或许令人惊讶，但这是一种识别病毒在人群中存在的途径，即使是在无症状感染者或未就医者中也存在病毒。目前，这种增多并未出现显著的医疗资源利用率的上升。
+
+法国公共卫生部门也指出，目前观察到的感染水平仍低于过去两年的峰值。然而，由于数据尚未完全汇总，因此应谨慎解读最新数据。目前正在进行分析，以更好地了解病毒传播的再次抬头。
+
+標籤：医疗卫生、法国
 
 
 ---
@@ -1014,13 +1042,13 @@ A satellite image shows bridge linking Russia and Crimea that was hit by Ukraini
 
 *2026-12-18 14:28｜艾米*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cbf8333e-e753-11f1-a540-1bac47ab2f5d/w:480/p:1x1/carre-3000-%E4%BB%8A%E6%97%A5%E7%BB%8F%E6%B5%8E-economie.jpg?w=1200&ssl=1&quality=75" alt="今日经济"></div><p align="center"><em>今日经济</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcbf8333e-e753-11f1-a540-1bac47ab2f5d%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25BB%258A%25E6%2597%25A5%25E7%25BB%258F%25E6%25B5%258E-economie.jpg&q=75" alt="今日经济"></div><p align="center"><em>今日经济</em></p>
 
 发表时间： 18/12/2026 - 15:28
 
 在2027年总统选举年到来之际，年底不断出炉的一系列数据暗示法国经济前景不容乐观，各种因素或导致未来几个月经济复苏乏力。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/7103c136-151f-11ea-98a3-005056a99247/w:1024/p:16x9/000_Par8177795_0.jpg?w=1200&ssl=1&quality=75" alt="法国国家统计与经济研究所（INSEE）"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7103c136-151f-11ea-98a3-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F000_Par8177795_0.jpg&q=75" alt="法国国家统计与经济研究所（INSEE）"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
 
 法国国家统计与经济研究所（INSEE） THOMAS SAMSON/AFP
 
@@ -1058,13 +1086,13 @@ A satellite image shows bridge linking Russia and Crimea that was hit by Ukraini
 
 *2026-12-18 11:49｜艾娃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/161493b2-10d4-11ea-9c80-005056a99247/w:480/p:1x1/drapeau-francophonie_0.jpg?w=1200&ssl=1&quality=75" alt="RFI Archive / Drapeau de la francophonie. 法语世界"></div><p align="center"><em>RFI Archive / Drapeau de la francophonie. 法语世界</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F161493b2-10d4-11ea-9c80-005056a99247%2Fw%3A480%2Fp%3A1x1%2Fdrapeau-francophonie_0.jpg&q=75" alt="RFI Archive / Drapeau de la francophonie. 法语世界"></div><p align="center"><em>RFI Archive / Drapeau de la francophonie. 法语世界</em></p>
 
 发表时间： 18/12/2026 - 12:49
 
 热门的电子游戏产业正在成为法语国家加强国际经济合作的新领域。十天前（2026年12月8日），来自法国、加拿大、比利时和瑞士的七个电子游戏行业协会的代表齐聚加拿大蒙特利尔，正式宣布，成立法语电子游戏协会联盟（AJVF）。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/83f8c334-e396-11f1-a581-ff16da94d1fe/w:1024/p:16x9/000-D6ZV23C.jpg?w=1200&ssl=1&quality=75" alt="2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。"></div><p align="center"><em>2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F83f8c334-e396-11f1-a581-ff16da94d1fe%2Fw%3A1024%2Fp%3A16x9%2F000-D6ZV23C.jpg&q=75" alt="2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。"></div><p align="center"><em>2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。</em></p>
 
 2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。 AFP - DIMITAR DILKOFF
 
@@ -1108,7 +1136,7 @@ A satellite image shows bridge linking Russia and Crimea that was hit by Ukraini
 
 *2026-12-18 11:38｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d1c43e8a-7000-11ed-9256-005056a97e36/w:480/p:1x1/carre-3000-%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F-actualiteamericaine.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1c43e8a-7000-11ed-9256-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25BE%258E%25E5%259B%25BD%25E4%25B8%2593%25E6%25A0%258F-actualiteamericaine.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 12:38
 
@@ -1196,7 +1224,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 千呼万唤始出来! 胡雪杨导演与作家严歌苓合作的电影『武汉2020—天边』，即将在文革六十周年岁末推出。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/fb2edd06-f428-11f1-8758-af8654021c81/w:1024/p:16x9/5cc81833-901b-4e43-b075-f9de45dcc744.jpg?w=1200&ssl=1&quality=75" alt="影片『武汉2000——天边』剧照。"></div><p align="center"><em>影片『武汉2000——天边』剧照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffb2edd06-f428-11f1-8758-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F5cc81833-901b-4e43-b075-f9de45dcc744.jpg&q=75" alt="影片『武汉2000——天边』剧照。"></div><p align="center"><em>影片『武汉2000——天边』剧照。</em></p>
 
 影片『武汉2000——天边』剧照。 © 胡雪杨提供
 
@@ -1206,7 +1234,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 胡雪杨用了整整十八年时间拍摄了『童年往事』、『牵牛花』和『上海一九七六』文革三部曲。第一部《童年往事》获1990年奥斯卡大学生电影节最佳故事片，但从未公映，最后一部纪念文革爆发四十周年、文革结束三十周年而作，送审至今20年，到今年2026年，文革爆发五十周年、文革结束六十周年……继续被封杀 !
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/97fb71f4-f428-11f1-b53e-af8654021c81/w:1024/34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg?w=1200&ssl=1&quality=75" alt="影片『上海1976』女主角之一。图中场景为中学教学楼过道。"></div><p align="center"><em>影片『上海1976』女主角之一。图中场景为中学教学楼过道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F97fb71f4-f428-11f1-b53e-af8654021c81%2Fw%3A1024%2F34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg&q=75" alt="影片『上海1976』女主角之一。图中场景为中学教学楼过道。"></div><p align="center"><em>影片『上海1976』女主角之一。图中场景为中学教学楼过道。</em></p>
 
 影片『上海1976』女主角之一。图中场景为中学教学楼过道。 © 胡雪杨提供
 
@@ -1216,7 +1244,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 而同时推出的重头大戏，就是他与严歌苓合作的四十二集系列电影『武汉2020—天边』，这是一部近六小时，每集8—10分钟的非纪录片、非故事片的全新电影! 先在流媒体上线，最终将剪辑合成一部两小时或上下集的三小时电影。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/63f86402-f423-11f1-8834-f11af202405b/w:1024/fbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg?w=1200&ssl=1&quality=75" alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F63f86402-f423-11f1-8834-f11af202405b%2Fw%3A1024%2Ffbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg&q=75" alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
 
 2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。 © 胡雪杨提供
 
@@ -1232,7 +1260,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 电影《交错》有八个故事，漂泊者、自杀者、小偷、恋人、异乡人……，来自不同族裔和不同阶层，命运却在巴黎的某个公共交通的时空间鬼使神差般交错。导演说：这其实是“人在多维时空与神的相遇”。难怪在诸神的故乡、爱神的发源地引起强烈共鸣！
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/701db7e0-f424-11f1-bb82-efe0e62d6892/w:1024/501943d2-1266-4c0a-a542-e71031dfdc85.jpg?w=1200&ssl=1&quality=75" alt="胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。"></div><p align="center"><em>胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F701db7e0-f424-11f1-bb82-efe0e62d6892%2Fw%3A1024%2F501943d2-1266-4c0a-a542-e71031dfdc85.jpg&q=75" alt="胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。"></div><p align="center"><em>胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。</em></p>
 
 胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。 © 胡雪杨提供
 
@@ -1256,7 +1284,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 当时他还在想：“既然我回到中国，我不如在中国悄悄地拍，反而拍得更好。但是我是一个多么天真和愚蠢的人，既然不让我在国外拍，怎么会让我在中国拍？”
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6f1fb9e4-f42c-11f1-8d85-efe0e62d6892/w:1024/df16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg?w=1200&ssl=1&quality=75" alt="『武汉2020——天边』剧照。"></div><p align="center"><em>『武汉2020——天边』剧照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6f1fb9e4-f42c-11f1-8d85-efe0e62d6892%2Fw%3A1024%2Fdf16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg&q=75" alt="『武汉2020——天边』剧照。"></div><p align="center"><em>『武汉2020——天边』剧照。</em></p>
 
 『武汉2020——天边』剧照。 © 胡雪杨提供
 
@@ -1280,7 +1308,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 导演本人大疫之年的监控历险与剧本中五个故事穿插交错……被跟踪被隔离被告密被监视，在导演亲述的历险片断和影片魔幻般的悲怆故事中穿梭起伏挣扎沉沦执拗坚守……
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b5abc872-f42b-11f1-bb17-f11af202405b/w:1024/f6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5abc872-f42b-11f1-bb17-f11af202405b%2Fw%3A1024%2Ff6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg&q=75"></div>
 
 『武汉2020——天边』剧照。 © 胡雪杨提供
 
@@ -1296,7 +1324,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 胡雪扬、严歌苓的个人命运也因这场始于武汉的新冠疫情发生巨大变异。胡雪杨，一个第六代导演的宣言者，以执导多部大片闻名，也因手笔不凡的『上海1976』遭至冷遇，原准备在海外拍摄『武汉2020—手机日记』，记录这场悲剧，却被骗回去“管理起来”。而常年与国内知名导演合作的著名作家严歌苓，痛心于吹哨人李文亮医生之死，愤笔写下『瞒瞒瞒』：“坏事瞒着瞒着就化了的，大事瞒着瞒着就变小的，再瞒一瞒吧。可这病毒只有三微米，什么样的遮天手掌能捂得住？”……严歌苓自此不能自由进出她的故乡。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/129e4a14-f42c-11f1-a414-af8654021c81/w:1024/fa8240a7-2806-4118-a846-8c257b18115d.jpg?w=1200&ssl=1&quality=75" alt="胡雪杨导演工作照。"></div><p align="center"><em>胡雪杨导演工作照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F129e4a14-f42c-11f1-a414-af8654021c81%2Fw%3A1024%2Ffa8240a7-2806-4118-a846-8c257b18115d.jpg&q=75" alt="胡雪杨导演工作照。"></div><p align="center"><em>胡雪杨导演工作照。</em></p>
 
 胡雪杨导演工作照。 © 胡雪杨提供
 
@@ -1438,6 +1466,38 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 
 ---
+### 法国报纸摘要 - 首度针对平台成瘾性设计 欧盟重罚TikTok19.1亿欧元
+
+*2026-12-18 15:21｜林兰*
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+
+发表时间： 18/12/2026 - 16:21
+
+周五（12月18日）法国各主要报纸头版主题各有侧重。左翼《解放报》聚焦法国周四为二战纳粹大屠杀最后的幸存者吉内特·科林卡（Ginette Kolinka）举行国家悼念仪式，这位101岁老人在生前长期致力于讲述集中营苦难、抵制历史遗忘。而极右翼国民联盟不顾其家属反对，坚持出席纪念活动引发争议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4896de6e-e9dd-11f1-a83c-f9cf020caef6%2Fw%3A1024%2Fp%3A16x9%2Fimages-325.jpg&q=75" alt="L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes."></div><p align="center"><em>L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes.</em></p>
+
+L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes. © Getty Images / NICOLAS TUCAT
+
+右翼《费加罗报》关注距离总统选举四个月之际，政治分歧如何渗透法国普通家庭。报道指梅朗雄领导的“不屈法国”要求支持者利用圣诞家庭聚会争取亲友支持，甚至鼓励年轻党员以断绝亲情往来相威胁，恐让圣诞夜的团聚变为政治争论。经济性《回声报》重点关注欧盟对TikTok开出创纪录罚单，以该平台功能的成瘾性、未充分考虑用户身心健康影响处以19亿欧元罚款。这是欧盟自《数字服务法》实施以来开出的最高罚单。另一方面，该报也关注法国电影市场强劲复苏，受《复仇者联盟》《沙丘》等大片带动，2026年前11个月观影人次达到1.65亿，同比增长22%，全年有望接近2亿人次，重回新冠疫情前水平。天主教《十字架报》则将目光投向加沙持续恶化的人道主义处境，历经三年多战争，这个巴勒斯坦飞地的居民仍在封锁、匮乏与安全威胁下自发互助艰难生活。
+
+“对抗遗忘“，报纸以此为头版标题，报道法国周四在巴黎荣军院为科林卡举行的国家悼念仪式。科林卡在1944年被押送到奥斯维辛集中营，她的父亲和兄弟都死在纳粹的毒气室，在走出集中营后早年“不打扰他人”的沉默之后, 科林卡在生命的最后几十年，走入学校、接受采访，致力于向年轻一代讲述历史，保存大屠杀记忆。报纸在社评中以反复出现“退场”（S’effacer）一词，点出勒庞政党出席仪式亵渎历史记忆。写道：荣军院仪式上科林卡优雅绽放的微笑画面渐渐淡出，那个不知疲倦、历史记忆的“传递者”离开了我们。然而科林卡家属明确反对的极右翼国民联盟却拒绝退出参加悼念仪式，即使引发争议。文章认为，勒庞拒绝退让，实际上是拒绝承认法国极右翼在犹太人遭驱逐历史中的责任，拒绝承认其政党与极右国民阵线的继承联系，拒绝承认科林卡及其他数以百万人的人生，并不是像他父亲所称的那样仅是 “历史的小细节”。强调，面对大屠杀幸存者及其承载的历史记忆，勒庞没有政治人物应有的谦卑与尊重，而是利用仪式推动极右翼政治形象的正常化
+
+TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实施以来最严厉的罚单？
+
+欧委会17日宣布对中国短视频平台TikTok处以19.1亿欧元罚款。理由是其通过无限滚动、视频自动播放、持续推送以及高度个性化直播推荐等设计，刻意延长用户使用时间，却未充分评估其对用户身心健康造成的负面影响。这是欧盟《数字服务法》（DSA）生效以来开出的最高罚单。《费加罗报》和《回声报》均将对此进行了重点报道。
+
+《回声报》报道说，欧盟委员会副主席维尔库宁形容TikTok有如一台老虎机，即使是未成年人也可以全天候使用。这个机制对于每个看视频的人来说都很熟悉，欧盟称，Tiktok的用户每天可以观看超过500个视频，约15%的未成年人每天在平台上停留超过四个小时，难以主动停止使用。而过长使用导致身心严重影响：睡眠不足、焦虑、自尊心丧失、抑郁症状。
+
+报道说，欧盟的决定基于《数字服务法》两大支柱条款。第34条：TikTok作为一个庞大的平台，必须认真评估自身设计的风险。及35条：平台应采取“合理、相称且有效”措施。在罚款数额的设定上，欧委会权衡了其行为的严重程度、持续时间、其包括未成年人在内的1.89亿欧洲用户，以及预期的威慑效果，在罚款的同时，欧盟要求平台从根本上改变产品设计。TikTok必须在明年5月底前提交整改方案，否则将面临进一步处罚。
+
+报道强调此次创纪录的罚款对其他平台的警示，欧盟强调这是全球首次针对社交平台本身的成瘾性设计确立监管标准，其影响可能进一步延伸至Instagram、Facebook等其他大型平台。而TikTok则已提出强烈反对，称欧盟的决定带有政治考量，表示将向欧洲法院提起上诉。
+
+標籤：欧洲、TIKTOK、法国报纸摘要
+
+
+---
 ### 遇害华裔厨师梁杰财葬礼在纽约举行，七旬母亲尚不知情
 
 *2026-12-18 15:03｜更新：2026-12-18 15:04｜左依*
@@ -1470,7 +1530,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 18/12/2026 - 16:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0208141a-fac0-11f1-90ad-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26345366612419.jpg&q=75" alt="2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。"></div><p align="center"><em>2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0208141a-fac0-11f1-90ad-dda51d11c6f2/w:1024/p:16x9/AP26345366612419.jpg?w=1200&ssl=1&quality=75" alt="2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。"></div><p align="center"><em>2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。</em></p>
 
 2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。 RIE KIKUCHI/Pool AFP via AP - RIE KIKUCHI
 
@@ -1496,13 +1556,13 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 *2026-12-18 12:48｜呢喃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 13:48
 
 俄罗斯2026年的军事开支进一步攀升。根据俄罗斯国防部长安德烈·别洛乌索夫12月17日在年度高级军事将领会议上公布的数据，路透社做了计算，指出俄罗斯今年军费开支预计达到18.6万亿卢布，约合2080亿欧元，占俄罗斯国内生产总值的8%。这一数字明显高于年初预算，超出原定计划约的54%。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/45ef0cba-fade-11f1-880f-216aed18483f/w:1024/p:16x9/AP26351564535748.jpg?w=1200&ssl=1&quality=75" alt="2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。"></div><p align="center"><em>2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F45ef0cba-fade-11f1-880f-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26351564535748.jpg&q=75" alt="2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。"></div><p align="center"><em>2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。</em></p>
 
 2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。 © Gavriil Grigorov/Pool Sputnik Kr - Gavriil Grigorov摄影
 
@@ -1536,7 +1596,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 18/12/2026 - 13:35
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/fc3b48fc-edbf-11f1-9ebc-2196f73d5710/w:1024/p:16x9/2026-12-01T144023Z-682052827-RC22ZOARBBEC-RTRMADP-3-FRANCE-PROTEST.jpg?w=1200&ssl=1&quality=75" alt="12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。"></div><p align="center"><em>12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffc3b48fc-edbf-11f1-9ebc-2196f73d5710%2Fw%3A1024%2Fp%3A16x9%2F2026-12-01T144023Z-682052827-RC22ZOARBBEC-RTRMADP-3-FRANCE-PROTEST.jpg&q=75" alt="12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。"></div><p align="center"><em>12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。</em></p>
 
 12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。 REUTERS - Abdul Saboor
 
@@ -1553,70 +1613,6 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 10月17日，持续数周的社会抗议活动达到高潮。当时，法国全国有56.5万至80万人参加示威。然而，游行队伍周边爆发了严重的城市暴力事件。根据法国保险业联合会11月公布的估算，当周末的暴力事件可能造成高达2.07亿欧元的财产损失。六天后的10月23日，马克龙曾主持召开国防会议，决定加强安全部署。尽管次日的示威活动仍发生了零星冲突和抢劫事件，但整体局势比预期平静。
 
 標籤：法国、政治
-
-
----
-### 日本政府决定新的安保三文件 中国是前所未有的最大战略挑战
-
-*2026-12-18 11:03｜东京特约记者 楚良一*
-
-日本政府于日本时间18日下午召开临时内阁会议，决定了新的三份安保相关文件。关于此次将三份文件的修订时间较原计划提前一年的原因，政府解释称，国际形势的不透明性和不确定性持续加剧，国际秩序面临严峻挑战，日本必须采取措施，坚决维护国家利益。此次修订的焦点之一——无核三原则，在文件中被表述为“作为政策方针予以坚持”。政府最初曾考虑重新阐述“不允许核武器进入日本”的原则，并加以修订，但最终决定不予写入。
-
-发表时间： 18/12/2026 - 12:03
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8416f676-fad2-11f1-b285-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105916Z-1834212462-RC2AAPAJ852O-RTRMADP-3-JAPAN-DEFENCE.jpg?w=1200&ssl=1&quality=75" alt="2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。</em></p>
-
-2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。 via REUTERS - RIE KIKUCHI
-
-在谈及各国动向时，文件指出，中国“仍然是日本及国际社会严重关切的问题”“继续构成前所未有的最大战略挑战”，认为日本应依靠自身的“综合国力”，并加强与盟国及志同道合国家的合作予以应对。
-
-文件强调：“日本作为一个和平国家，将始终坚持专守防卫，不会成为对其他国家构成威胁的军事大国，在积极和平主义以及维护和捍卫普世价值等基本立场上不会发生改变。”
-
-与此相关，在日美同盟部分，文件明确提出，对于依靠美国包括核力量在内的威慑力保护日本的“延伸威慑”，将“对提高其有效性的具体措施进行现实性研究”。
-
-文件还提出了“拒止”理念，即不允许对方通过武力或威胁单方面改变现状，从而达到侵略等目的。
-
-此外，关于是否拥有核动力潜艇，文件提出：“在研究引进以核能作为动力的潜艇之后，争取在下一财年内得出结论。”
-
-在防卫力量改革方面，文件还提出，要以紧迫感推进应对利用人工智能、无人机等实施的“新型作战方式”，并加强持续作战能力，确保即使日本遭受的攻击长期化，也能够坚持保卫国家。
-
-日本政府希望在确保必要财源的同时，推进构建能够应对国际形势变化和技术革新的防卫体制。
-
-三文件由《国家安全保障战略》、《国家防卫战略》、《防卫力量整备计划》组成。
-
-提出有关强化“综合国力”（外交力量、防卫力量、经济实力、技术实力、情报能力和人才力量）的战略方针。
-
-修订后的《国家安全保障战略》重申，日本“作为一个和平国家，将始终坚持专守防卫，不会成为对其他国家构成威胁的军事大国”，并维持了无核三原则“作为政策方针予以坚持”的立场。
-
-与此相关，文件提出，对于依靠美国核力量等威慑力保护日本的“延伸威慑”，将“对提高其有效性的具体措施进行现实性研究”。
-
-另一方面，为应对利用人工智能、无人机等实施的“新型作战方式”，日本将从情报收集到部队运用的所有环节，推进“高度化”“高速化”“人员精简化”和“无人化”。
-
-此外，为提高通过“反击能力”实现的威慑效果，文件提出引进配备VLS（垂直导弹发射系统）的潜艇，并明确写道：“在研究引进以核能作为动力的潜艇之后，争取在2027财年内得出结论。”
-
-确立防卫目标，并明确实现这些目标的方针和手段。
-
-关于今后防卫力量的发展方向，《国家防卫战略》提出，日本的防卫力量应具备能够着眼于长期战争、持续进行战斗的“持续作战能力”，以及所谓的“拒止能力”。文件还写明了加强防卫产业的方针。
-
-在防卫力量改革部分，文件提出，将重点发展能够从敌方武器射程范围之外发动攻击的“防区外防卫能力”，以及能够承受长期侵略、维持持续作战的“持续作战能力”等。
-
-明确应当具备的防卫力量水平，并制定为实现这一水平所需的中长期建设计划。
-
-- 记载为实现防卫力量转型而采取的各项举措
-
-- 明确5年期间经费总额及主要装备的采购数量等
-
-在《防卫力量整备计划》中，政府确定，2027财年至2031财年这五年间的防卫费，按照财政支出计算约为66.3万亿日元，按照合同金额计算约为70万亿日元。文件提出，研究在应对侵犯日本领空的行动中使用无人机，同时，为加强太平洋一侧的防卫能力，将在岛屿地区建设部署战斗机和可长时间滞空无人机的基地。
-
-日本还计划引进5万架以上无人机，包括与有人驾驶战斗机配合使用的机型。
-
-此外，考虑到人口减少将导致自卫队队员数量下降，陆上自卫队将对组织架构进行重组，包括合并东部方面队和东北方面队等，并计划在约10年内将编制员额削减1万人。
-
-政府为建造搭载VLS的大型潜艇等项目安排了约1.3万亿日元预算。其中，包括该项目在内的“防区外防卫能力”建设，预计未来五年将在导弹采购等方面投入8万亿日元以上、约8.5万亿日元。
-
-对于无人机等构成的“无人装备防卫能力”，未来五年的预算定为约4万亿日元。
-
-標籤：日本、军事、国际
 
 
 ---
@@ -1752,7 +1748,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 17/12/2026 - 22:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd43e6342-fa22-11f1-b938-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T122852Z-1975656410-RC2MKHAKRUYY-RTRMADP-3-EU-TIKTOK-TECH.jpg&q=75" alt="图为智能手机上的TikTok应用图标。"></div><p align="center"><em>图为智能手机上的TikTok应用图标。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d43e6342-fa22-11f1-b938-216aed18483f/w:1024/p:16x9/2026-12-17T122852Z-1975656410-RC2MKHAKRUYY-RTRMADP-3-EU-TIKTOK-TECH.jpg?w=1200&ssl=1&quality=75" alt="图为智能手机上的TikTok应用图标。"></div><p align="center"><em>图为智能手机上的TikTok应用图标。</em></p>
 
 图为智能手机上的TikTok应用图标。 REUTERS - Dado Ruvic
 
@@ -1872,7 +1868,7 @@ G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国�
 
 发表时间： 16/12/2026 - 23:39 更改时间： 16/12/2026 - 23:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F95d09ca0-f9a1-11f1-84b9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg&q=75" alt="2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/95d09ca0-f9a1-11f1-84b9-c96e65c7c051/w:1024/p:16x9/2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg?w=1200&ssl=1&quality=75" alt="2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em></p>
 
 2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。 REUTERS - Jonathan Ernst
 
@@ -1926,7 +1922,7 @@ G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国�
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0af85c4c-f999-11f1-bc29-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F171678525665594.jpg&q=75" alt="Chine"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0af85c4c-f999-11f1-bc29-c96e65c7c051/w:1024/p:16x9/171678525665594.jpg?w=1200&ssl=1&quality=75" alt="Chine"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -1948,7 +1944,7 @@ Chine © 网络
 
 发表时间： 16/12/2026 - 22:38 更改时间： 16/12/2026 - 22:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb668706a-f955-11f1-96f3-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26350478578191.jpg&q=75" alt="2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。"></div><p align="center"><em>2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b668706a-f955-11f1-96f3-93f4f5b28d02/w:1024/p:16x9/AP26350478578191.jpg?w=1200&ssl=1&quality=75" alt="2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。"></div><p align="center"><em>2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。</em></p>
 
 2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。 Yoan Valat/Pool EPA via AP - Yoan Valat
 
@@ -1982,7 +1978,7 @@ G20峰会期间，特朗普明显亲俄，让普京通过视频方式在大会�
 
 大家好，美国总统特朗普昨天（12月15日）在迈阿密举行记者会，为他主持的这场有35个国家参加的G20峰会画上句号，成为今天（12月16日）法国主流日报的头版和国际版的焦点，据《费加罗报》表示，在自己的主场上面对欧洲和中国，特朗普比以往任何时候都更加孤立。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99fe590a-f8d6-11f1-a375-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T222506Z-522690024-RC2F8PA9AXJL-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="Le président américain Donald Trump tient une conférence de presse aux côtés du secrétaire d'État américain Marco Rubio, lors du sommet du G20 au Trump National Doral Miami, à Doral, en Floride, aux États-Unis, le 15 décembre 2026."></div><p align="center"><em>Le président américain Donald Trump tient une conférence de presse aux côtés du secrétaire d'État américain Marco Rubio, lors du sommet du G20 au Trump National Doral Miami, à Doral, en Floride, aux États-Unis, le 15 décembre 2026.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/99fe590a-f8d6-11f1-a375-93f4f5b28d02/w:1024/p:16x9/2026-12-15T222506Z-522690024-RC2F8PA9AXJL-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="Le président américain Donald Trump tient une conférence de presse aux côtés du secrétaire d'État américain Marco Rubio, lors du sommet du G20 au Trump National Doral Miami, à Doral, en Floride, aux États-Unis, le 15 décembre 2026."></div><p align="center"><em>Le président américain Donald Trump tient une conférence de presse aux côtés du secrétaire d'État américain Marco Rubio, lors du sommet du G20 au Trump National Doral Miami, à Doral, en Floride, aux États-Unis, le 15 décembre 2026.</em></p>
 
 Le président américain Donald Trump tient une conférence de presse aux côtés du secrétaire d'État américain Marco Rubio, lors du sommet du G20 au Trump National Doral Miami, à Doral, en Floride, aux États-Unis, le 15 décembre 2026. REUTERS - Yves Herman
 
@@ -2032,7 +2028,7 @@ Le président américain Donald Trump tient une conférence de presse aux côté
 
 发表时间： 16/12/2026 - 10:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0aa56e00-d22b-11f1-9202-a7bbbeea0b20%2Fw%3A1024%2Fp%3A16x9%2FCHINE-FOOTBALL-MBAPPE-KYLIAN.jpg&q=75" alt="姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态"></div><p align="center"><em>姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0aa56e00-d22b-11f1-9202-a7bbbeea0b20/w:1024/p:16x9/CHINE-FOOTBALL-MBAPPE-KYLIAN.jpg?w=1200&ssl=1&quality=75" alt="姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态"></div><p align="center"><em>姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态</em></p>
 
 姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态 AP Photo/
 
@@ -2058,7 +2054,7 @@ Le président américain Donald Trump tient une conférence de presse aux côté
 
 周二12月15日出刊的法国主要日报头版关注国内新闻，例如《解放报》推出明年法国总统大选专题。与此同时，各报国际版面持续解析G20迈阿密峰会，《回声报》的迈阿密特派记者发回报道指出，G20峰会间隙，中国对欧盟态度忽冷忽热！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa68c990c-f87c-11f1-99fd-2f75c4d19738%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T032723Z-1661940229-RC228PA1PG2C-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026."></div><p align="center"><em>US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a68c990c-f87c-11f1-99fd-2f75c4d19738/w:1024/p:16x9/2026-12-15T032723Z-1661940229-RC228PA1PG2C-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026."></div><p align="center"><em>US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026.</em></p>
 
 US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026. REUTERS - Jonathan Ernst
 
@@ -2106,13 +2102,13 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 *2026-12-15 11:32｜更新：2026-12-15 13:22｜罗拉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fea0ba1e6-12d8-11ea-b111-005056a99247%2Fw%3A480%2Fp%3A1x1%2Fscience-2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ea0ba1e6-12d8-11ea-b111-005056a99247/w:480/p:1x1/science-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 15/12/2026 - 12:32
 
 法国国家信息与自动化研究院 (Inria)）和初创公司 Datacraft 最新发出的研究显示人工智能在企业中除了让生产力提升和收益增加之外，还会在企业中留下企业难以预测的副作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5bb29d52-d6a1-11f1-aa47-695cb59fade5%2Fw%3A1024%2Fp%3A16x9%2FAP26289259936992.jpg&q=75" alt="身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用"></div><p align="center"><em>身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5bb29d52-d6a1-11f1-aa47-695cb59fade5/w:1024/p:16x9/AP26289259936992.jpg?w=1200&ssl=1&quality=75" alt="身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用"></div><p align="center"><em>身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用</em></p>
 
 身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用 © Ahn Young-joon / AP Photo
 
@@ -2152,7 +2148,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 发表时间： 15/12/2026 - 11:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff057b4d8-d6d9-11f0-b73f-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2FUne-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png&q=75" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f057b4d8-d6d9-11f0-b73f-005056bfb2b6/w:1024/p:16x9/Une-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png?w=1200&ssl=1&quality=75" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
 
 欧洲议会议员支持“欧洲制造”等相关规定 © REUTERS - POOL
 
@@ -2176,7 +2172,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 发表时间： 15/12/2026 - 08:20 更改时间： 15/12/2026 - 09:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff9a0e0ca-f7dd-11f1-a5b2-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2FAP26348596603417.jpg&q=75" alt="12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。"></div><p align="center"><em>12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f9a0e0ca-f7dd-11f1-a5b2-af8654021c81/w:1024/p:16x9/AP26348596603417.jpg?w=1200&ssl=1&quality=75" alt="12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。"></div><p align="center"><em>12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。</em></p>
 
 12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。 © 美联社图片
 
@@ -2204,7 +2200,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 发表时间： 14/12/2026 - 23:45 更改时间： 15/12/2026 - 00:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0f68f040-f79e-11f1-9318-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26348146042603.jpg&q=75" alt="甘肃会宁县地震已造成6４人死亡。"></div><p align="center"><em>甘肃会宁县地震已造成6４人死亡。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0f68f040-f79e-11f1-9318-79671445f994/w:1024/p:16x9/AP26348146042603.jpg?w=1200&ssl=1&quality=75" alt="甘肃会宁县地震已造成6４人死亡。"></div><p align="center"><em>甘肃会宁县地震已造成6４人死亡。</em></p>
 
 甘肃会宁县地震已造成6４人死亡。 Anonymous/Xinhua via AP - Anonymous
 
@@ -2242,7 +2238,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 法国报纸头版关注国内新闻，《费加罗报》报道中右翼总统候选人利斯纳尔周日在里昂举行的2027年法国总统大选前的首次集会，他把自己定义为“自由之风”，支持者们对他够进入第二轮投票的想法兴奋。对此《解放报》报道利斯纳尔本次竞选集会上重申自己是应对极右翼勒庞和极左翼梅朗雄的最佳候选人，强调他如果进入第二轮决选也可以为法国人提供另一种选择。《回声报》头版报道经过数周的马拉松辩论，法国政府将推出新预算。关于中国方面的消息《费加罗报》报道在迈阿密举行的G20峰会，中美两国领袖努力维持脆弱的缓和关系。对此《回声报》的分析指出西方国家领袖分别与习近平会晤很难取得实质性进展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe78344b8-f789-11f1-8a1b-2733bb4eb9ba%2Fw%3A1024%2Fp%3A16x9%2FAP26348024381486.jpg&q=75" alt="Le président Donald Trump participe à une réunion avec le ministre saoudien de la Défense, Khalid bin Salman Al Saud, en amont du sommet du G20, au Trump National Doral Miami, le dimanche 13 décembre 2026, à Doral, en Floride."></div><p align="center"><em>Le président Donald Trump participe à une réunion avec le ministre saoudien de la Défense, Khalid bin Salman Al Saud, en amont du sommet du G20, au Trump National Doral Miami, le dimanche 13 décembre 2026, à Doral, en Floride.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e78344b8-f789-11f1-8a1b-2733bb4eb9ba/w:1024/p:16x9/AP26348024381486.jpg?w=1200&ssl=1&quality=75" alt="Le président Donald Trump participe à une réunion avec le ministre saoudien de la Défense, Khalid bin Salman Al Saud, en amont du sommet du G20, au Trump National Doral Miami, le dimanche 13 décembre 2026, à Doral, en Floride."></div><p align="center"><em>Le président Donald Trump participe à une réunion avec le ministre saoudien de la Défense, Khalid bin Salman Al Saud, en amont du sommet du G20, au Trump National Doral Miami, le dimanche 13 décembre 2026, à Doral, en Floride.</em></p>
 
 Le président Donald Trump participe à une réunion avec le ministre saoudien de la Défense, Khalid bin Salman Al Saud, en amont du sommet du G20, au Trump National Doral Miami, le dimanche 13 décembre 2026, à Doral, en Floride. © AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -2338,7 +2334,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 13/12/2026 - 21:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F40cace22-f732-11f1-aa34-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-13T032551Z-1124972183-RC2M6PAPH28I-RTRMADP-3-USA-CRIME-NEW-YORK-PROTESTS.jpg&q=75" alt="2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。"></div><p align="center"><em>2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/40cace22-f732-11f1-aa34-af8654021c81/w:1024/p:16x9/2026-12-13T032551Z-1124972183-RC2M6PAPH28I-RTRMADP-3-USA-CRIME-NEW-YORK-PROTESTS.jpg?w=1200&ssl=1&quality=75" alt="2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。"></div><p align="center"><em>2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。</em></p>
 
 2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。 REUTERS - Ed Ou
 
@@ -2372,13 +2368,13 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 *2026-12-12 23:36｜安东尼*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 13/12/2026 - 00:36
 
 美国白宫表示，美国总统特朗普将于周二在G20峰会结束后，于迈阿密设晚宴款待中国国家主席习近平，但预计这次会晤不会有重大声明发布。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c6066c4-4505-11ea-93b3-005056bf87d6%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0c6066c4-4505-11ea-93b3-005056bf87d6/w:1024/p:16x9/yao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg?w=1200&ssl=1&quality=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
 
 要闻分析 RFI
 
@@ -2432,7 +2428,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 12/12/2026 - 21:44 更改时间： 12/12/2026 - 22:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3b0c7798-f65a-11f1-a52d-79671445f994%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T171507Z-799514455-RC2H6PAP6E6R-RTRMADP-3-USA-CRIME-NEW-YORK.jpg&q=75" alt="2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。"></div><p align="center"><em>2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3b0c7798-f65a-11f1-a52d-79671445f994/w:1024/p:16x9/2026-12-12T171507Z-799514455-RC2H6PAP6E6R-RTRMADP-3-USA-CRIME-NEW-YORK.jpg?w=1200&ssl=1&quality=75" alt="2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。"></div><p align="center"><em>2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。</em></p>
 
 2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。 REUTERS - Eduardo Munoz
 
@@ -2480,59 +2476,35 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 
 ---
-### BHV Marais 资不抵债 申请破产保护
+### 法本土西尼罗河病毒（West Nile）感染病例创下新高
 
-*2026-10-27 21:04*
+*2026-12-02 20:26*
 
-法国 – 巴黎拥有百年历史的百货公司BHV Marais近几个月来遭遇诸多挫折，10月27日宣布申请破产管理，以“确保其复苏计划”并“保住业务和员工岗位”。其总裁卡尔-斯特凡·科滕丹(Karl-Stéphane Cottendin)指责房东拖欠补偿金，该补偿金是BHV Marais归还其一半物业的补偿。
+法国 – 2026年法国本土西尼罗河病毒（West Nile）感染病例创下新高，截至11月30日监测期结束，共报告237例本土确诊病例及7例死亡病例（因果关系仍在评估中）。据法国公共卫生局12月2日发布的本年度最后一期强化监测公报，随着冬季来临及蚊媒活动减弱，2026年传播季已告一段落，完整年度总结将于2027年发布。
 
-发表时间： 27/10/2026 - 22:04
+发表时间： 02/12/2026 - 21:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F092efefa-d24a-11f1-ab50-a7bbbeea0b20%2Fw%3A1024%2Fp%3A16x9%2FBHV-315.jpg&q=75" alt="Le BHV Marais a demandé ce mardi 27 octobre 2026 son placement en redressement judiciaire"></div><p align="center"><em>Le BHV Marais a demandé ce mardi 27 octobre 2026 son placement en redressement judiciaire</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/abc20468-ee8e-11f1-9c7d-abf6b28f8633/w:1024/p:16x9/sudouest-photo-1-22574748.jpg?w=1200&ssl=1&quality=75" alt="Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record"></div><p align="center"><em>Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record</em></p>
 
-Le BHV Marais a demandé ce mardi 27 octobre 2026 son placement en redressement judiciaire © LP/Delphine Goldsztejn
+Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record © illustration AFP
 
-根据一份新闻稿，管理层希望的复苏计划“基于一项投资计划，该计划的资金主要来自合同约定的补偿金，以换取今年春季将超过一半的物业归还给房东”，但该补偿金“尚未支付”。这家创立于1856年的百货公司将继续营业，公司管理层确认，根据9月份的数据，该公司拥有700名员工。科滕丹先生于今年6月接管了这家位于巴黎市中心的标志性百货公司，但根据同一份新闻稿，“这家百货公司目前缺乏的是应得的现金流”。
+长期以来主要集中在地中海地区的西尼罗河病毒，在气候变化和其他环境因素的推动下，正持续在法国境内蔓延。截至11月30日，在为期五个月的蚊媒疾病强化监测结束后，已发现237例本地感染的西尼罗河病毒病例。尽管秋季已至，但这一数字仍比前一周增加了4例。
 
-“原计划利用这笔资金在今年夏天启动重新开业项目：包括补货、重新布置现有空间以及重新与顾客建立联系，”但管理层强调，“如果没有这笔资金，这一切都无法实现。”
+这一总数几乎是2025年的四倍，2025年是法国本土西尼罗河病毒感染病例的最高纪录年份，共报告了62例本地感染病例。这些病例均由库蚊属的普通蚊子传播，这些蚊子此前曾吸食过受感染鸟类的血液。
 
-管理层还提到“过去几个周六发生在巴黎市中心的骚乱，最终导致商店一楼遭到洗劫”，这“进一步加剧了本已紧张的现金流”。因此，“有两个项目势在必行：首先是重新开​​业的投资，其次是解决未偿债务。”
+卫生部门表示：“由于症状出现到报告之间存在时间差，强化监测期结束后，可能还会发现其他病例。”
 
-这家百货公司坚称，这一流程“对BHV而言，是重新开业的框架，而非失败的标志”。“它冻结了之前的债务并责令其偿还，确保不遗漏任何人”，并且“保护了回归的品牌和供应商，他们将按时获得付款，并享有法律赋予的优先权。”
+截至11月30日，在法国本土感染的237名患者中，有201人出现了症状。据西班牙公共卫生基金会（SpF）称，其中89例出现严重的神经系统症状，包括6例死亡。SpF指出，目前的数据尚不足以将这些死亡病例明确归因于该病毒。
 
-此外，“它还赋予了执行房东签署的协议并将其纳入计划的权力和时间表，”管理层继续说道。劳动监察部门怀疑这家工厂——弗雷德里克·梅林旗下的SGM公司于6月亏本出售给其部分高管——已资不抵债，但管理层否认了这一说法。管理层向法新社证实了《费加罗报》的报道，并表示公司已向里昂商业法庭申请破产保护。
+SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的改变和蚊子活跃期的结束，病毒的传播期也即将结束。” 2026年的完整报告将于2027年发布。西尼罗河病毒通常无症状或仅引起类似流感的症状，但在约1%的病例中，尤其是在老年人或免疫功能低下的人群中，可能导致严重的、有时甚至是致命的神经系统并发症。
 
-標籤：贸易、法国
+目前尚无市售的人类疫苗，也没有预防性治疗方法。
 
+欧洲经历了创纪录的一年：据欧洲疾病预防控制中心的数据，自5月初以来，已有20个国家报告了超过2050例本地感染的人类病例，其中意大利（783例）和希腊（464例）病例最多。
 
----
-### 巴黎老牌百货BHV终止与希音合作 新管理层称其为“战略错误”
+在法国，2026年由虎蚊传播的基孔肯雅热和登革热本地感染病例数低于上一年，这实属罕见：分别为218例和8例，而上一年分别为809例和30例。此外，还有176例输入性基孔肯雅热病例、575例输入性登革热病例和20例输入性寨卡病毒病例。
 
-*2026-06-16 22:39｜安娜*
-
-中国快时尚电商平台希音（Shein）周二（6月16日）宣布，其与巴黎老牌百货公司BHV的合作即将结束，证实了法国媒体此前的报道。接手BHV的新管理团队将这项合作称为“战略错误”，并计划重新聚焦传统零售业务。
-
-发表时间： 17/06/2026 - 00:39
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F334694ac-69d4-11f1-9e08-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2F2026-06-16T160717Z-1068613122-RC2AQHAGNLVS-RTRMADP-3-SHEIN-FRANCE.jpg&q=75" alt="China's online retail giant Shein opens its first permanent shop at Paris department store"></div><p align="center"><em>China's online retail giant Shein opens its first permanent shop at Paris department store</em></p>
-
-China's online retail giant Shein opens its first permanent shop at Paris department store REUTERS - Sarah Meyssonnier
-
-路透社报道，Shein去年11月在位于巴黎市中心的BHV Marais百货开设其全球首家实体门店。当时，这一举措在法国引发广泛争议，批评者指责Shein依赖超低价模式经营，并质疑其商业模式对环境和社会造成影响。
-
-Shein发言人表示，这项合作从一开始就是一项具有期限的试验性项目，双方都清楚将在适当时机对合作成果进行评估。
-
-该公司在声明中对终止合作表示遗憾，称这项“试验性合作”是在BHV原本已面临诸多经营困难的背景下展开的。
-
-此前，Shein进驻这家巴黎百货公司曾引发舆论风波。媒体报道，Shein向第三方商家开放的线上销售平台曾出现涉嫌儿童色情性质的成人玩偶，以及法国法律禁止销售的A类武器等商品。
-
-据法国多家媒体报道，负责运营BHV Marais百货的法国大型百货集团（Société des grands magasins，简称SGM）已决定，将该百货公司的商业资产出售给现任管理团队。新管理层表示，未来将重新聚焦百货公司传统核心业务。
-
-据法国媒体报道，BHV新管理团队将与Shein的合作关系形容为一次“战略错误”。
-
-这一决定也反映出法国零售业对于超低价跨境电商模式的持续争议。近年来，Shein在法国屡遭政界和环保组织批评，相关争议涉及商品质量、环境影响、市场竞争以及平台监管等多个领域。
-
-標籤：中国、法国、贸易
+標籤：医疗卫生、法国
 
 
 ---
@@ -3158,7 +3130,7 @@ Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicol
 
 *2026-12-06 22:30｜更新：2026-12-07 00:47｜娜塔莎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 06/12/2026 - 23:30
 
@@ -3286,7 +3258,7 @@ Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 4
 
 *2026-12-04 22:30｜娜塔莎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 04/12/2026 - 23:30
 
@@ -3498,38 +3470,6 @@ Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições fran
 
 
 ---
-### 法本土西尼罗河病毒（West Nile）感染病例创下新高
-
-*2026-12-02 20:26*
-
-法国 – 2026年法国本土西尼罗河病毒（West Nile）感染病例创下新高，截至11月30日监测期结束，共报告237例本土确诊病例及7例死亡病例（因果关系仍在评估中）。据法国公共卫生局12月2日发布的本年度最后一期强化监测公报，随着冬季来临及蚊媒活动减弱，2026年传播季已告一段落，完整年度总结将于2027年发布。
-
-发表时间： 02/12/2026 - 21:26
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/abc20468-ee8e-11f1-9c7d-abf6b28f8633/w:1024/p:16x9/sudouest-photo-1-22574748.jpg?w=1200&ssl=1&quality=75" alt="Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record"></div><p align="center"><em>Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record</em></p>
-
-Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record © illustration AFP
-
-长期以来主要集中在地中海地区的西尼罗河病毒，在气候变化和其他环境因素的推动下，正持续在法国境内蔓延。截至11月30日，在为期五个月的蚊媒疾病强化监测结束后，已发现237例本地感染的西尼罗河病毒病例。尽管秋季已至，但这一数字仍比前一周增加了4例。
-
-这一总数几乎是2025年的四倍，2025年是法国本土西尼罗河病毒感染病例的最高纪录年份，共报告了62例本地感染病例。这些病例均由库蚊属的普通蚊子传播，这些蚊子此前曾吸食过受感染鸟类的血液。
-
-卫生部门表示：“由于症状出现到报告之间存在时间差，强化监测期结束后，可能还会发现其他病例。”
-
-截至11月30日，在法国本土感染的237名患者中，有201人出现了症状。据西班牙公共卫生基金会（SpF）称，其中89例出现严重的神经系统症状，包括6例死亡。SpF指出，目前的数据尚不足以将这些死亡病例明确归因于该病毒。
-
-SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的改变和蚊子活跃期的结束，病毒的传播期也即将结束。” 2026年的完整报告将于2027年发布。西尼罗河病毒通常无症状或仅引起类似流感的症状，但在约1%的病例中，尤其是在老年人或免疫功能低下的人群中，可能导致严重的、有时甚至是致命的神经系统并发症。
-
-目前尚无市售的人类疫苗，也没有预防性治疗方法。
-
-欧洲经历了创纪录的一年：据欧洲疾病预防控制中心的数据，自5月初以来，已有20个国家报告了超过2050例本地感染的人类病例，其中意大利（783例）和希腊（464例）病例最多。
-
-在法国，2026年由虎蚊传播的基孔肯雅热和登革热本地感染病例数低于上一年，这实属罕见：分别为218例和8例，而上一年分别为809例和30例。此外，还有176例输入性基孔肯雅热病例、575例输入性登革热病例和20例输入性寨卡病毒病例。
-
-標籤：医疗卫生、法国
-
-
----
 ### 不敌病魔 冰桶挑战共同发起人奎恩病逝 – 法国国际广播电台 - RFI
 
 *2020-11-23 07:50｜RFI - 法国国际广播电台*
@@ -3601,10 +3541,6 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 *2020-11-23 07:05｜RFI - 法国国际广播电台*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
 
 （法新社香港23日电） 前香港众志秘书长黄之锋、前主席林朗彦和成员周庭今天在法庭承认煽惑他人参加未经批准集结等罪，法官宣布12月2日判刑，各人还押监房看管。
 
@@ -3697,3 +3633,29 @@ WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月�
 阿比不顾来自非洲联盟（African Union）、美国、联合国（UN）等呼吁和平的声音。非洲联盟计划几天内派出3名非洲国家前总统作为特使；联合国也警告一场人道灾难即将降临。
 
 阿比把泰格瑞人民解放阵线视为罪犯，且似乎有意赢得军事战斗而非协商。
+
+
+---
+### 沙国高官：沙乌地相信能与拜登维系友好关系 – 法国国际广播电台 - RFI
+
+*2020-11-22 15:50｜RFI - 法国国际广播电台*
+
+沙国高官：沙乌地相信能与拜登维系友好关系
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+发表时间： 22/11/2020 - 16:50
+
+（法新社利雅德22日电） 尽管美国总统大选胜选人拜登竞选时扬言，上任后要让沙乌地阿拉伯在国际上陷于孤立；但一名沙乌地高官表示，他们仍预期拜登上台后，沙国与美国关系不会有重大改变。
+
+身为石油输出国家组织（OPEC）最大成员国的沙乌地阿拉伯，是现任美国总统川普的紧密盟友。反观拜登（Joe Biden）曾针对沙乌地的人权缺失，承诺会对沙国采取严格立场，使得利雅德似乎对拜登抱持戒慎态度。
+
+不过，沙乌地阿拉伯外交国务大臣朱贝尔（Adel al-Jubeir）在周末播出的一段访问中，试图消除外界这番揣测。他告诉美国有线电视新闻网（CNN）：「我们对待美国总统的方式像是对待一位朋友，无论他是共和党人或民主党人。」
+
+他还表示：「总统当选人拜登在（美国）联邦参议院待过35年，他有十分丰富的经验。…我预期美国外交政策部分将不会有重大改变。」
+
+沙乌地阿拉伯本周末成为首个主办20国集团（G20）领袖峰会的阿拉伯国家。全球运动人士试图藉这个场合让外界关注沙国的人权纪录。
+
+川普和女婿库许纳（Jared Kushner）都与沙乌地实际领导人王储穆罕默德．沙尔曼（Mohammed bin Salman）有私交。川普任内，沙国也大致未受美国制裁。但川普连任失败，可能导致沙国最亲密西方盟国美国对穆罕默德．沙尔曼加以重新检视。
+
+由于沙乌地正遭遇经济挑战，使得穆罕默德．沙尔曼的改革计画岌岌可危；加上沙国还卷入邻国叶门的战事，国内也有好几个反对他统治的势力，因此他若与美国关系不睦，可能因此陷入孤立。（译者：张正芊/核稿：林治平）

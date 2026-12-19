@@ -1,3 +1,51 @@
+### 《法庭線》焦點報道　2026.12.13-12.19
+
+*2026-12-19 13:00｜The Witness*
+
+蔡天鳳案 3被告全提上訴
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0269_01_link_01-copy.jpg&q=75" alt="蔡天鳳 鄺港傑 鄺港智 鄺球"></div><p align="center"><em>蔡天鳳 鄺港傑 鄺港智 鄺球</em></p>
+
+膳心小館被控無牌食品製造廠等4罪
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-07-06.png&q=75" alt="膳心小館"></div><p align="center"><em>膳心小館</em></p>
+
+721白衣人王志榮暴動等判囚7年 刑罰上訴得直減刑至6年半
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0359_03_link_01-copy.jpg&q=75" alt="721白衣人王志榮暴動等判囚7年 刑罰上訴得直 減刑至6年半"></div><p align="center"><em>721白衣人王志榮暴動等判囚7年 刑罰上訴得直 減刑至6年半</em></p>
+
+宏福苑大維修｜7棚工追逾53萬元欠薪 官裁宏業非直接僱主惟大判須代付工資
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-08-12-01.png&q=75" alt="宏福苑 棚網"></div><p align="center"><em>宏福苑 棚網</em></p>
+
+大律師蘇信恩否認非禮及襲擊開審
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0324_02_link_01-copy.jpg&q=75" alt="蘇信恩"></div><p align="center"><em>蘇信恩</em></p>
+
+警員涉隱瞞銀行將物業放租 認欺詐按揭貸款 判240小時社服令
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F03%2FDSC07504-2.jpg&q=75" alt="警察 男警 警員"></div><p align="center"><em>警察 男警 警員</em></p>
+
+民政總署工程督察與承建商東主職員共6人 被控小型工程合約賄賂 准保釋候訊
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0357_02_link_01-copy.jpg&q=75" alt="D1 廖錦昌、D2 劉灶培、D3 劉換晨、D4 田君妮、D5 陳律敦、D6 莊恭益"></div><p align="center"><em>D1 廖錦昌、D2 劉灶培、D3 劉換晨、D4 田君妮、D5 陳律敦、D6 莊恭益</em></p>
+
+陳朗昇阻差罪成申終極上訴許可 終院要求提出不應駁回原因
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-06-01.png&q=75" alt="陳朗昇"></div><p align="center"><em>陳朗昇</em></p>
+
+警長妻不滿樓上噪音 投訴警員處理失當不果 司法覆核要求推翻投訴課決定
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0359_05_link_01-copy.jpg&q=75" alt="警長妻不滿樓上噪音 投訴警員處理失當不果 司法覆核要求推翻投訴課決定"></div>
+
+Save Lily事件｜父母申司法覆核解除保護令 批保良局無新鮮食物對兒子構成酷刑
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0359_06_link_02-copy.jpg&q=75" alt="Save Lily事件｜父母申司法覆核解除保護令 批保良局無新鮮食物對兒子構成酷刑"></div>
+
+標籤：法庭、焦點、一周焦點、宏福苑、王志榮、膳心小館、蔡天鳳、蘇信恩、鄺港傑、鄺港智
+
+
+---
 ### 法律101｜店舖賣生病寵物，顧客有權追究嗎？
 
 *2026-12-18 16:34｜The Witness*
@@ -389,25 +437,3 @@ Y 不同意其口供「言過其實」，解釋在報案後，需要花時間回
 其餘 5 項控罪指，被告於 2025 年 1 月 16 日至 6 月 25 日，在區院民事訴訟 2023 年 4202 號、4465 號、2024 年 2277 號、1172 號、4948 號，5 度身為律政司政府律師，假冒高級入境事務主任凌凱書、鍾頴妍、林頴玲的簽署，並在上述民事訴訟中安排將該份屬實申述與被告人的狀書一併送交存檔。
 
 標籤：法庭、偽造文件、冒簽、政府律師、社會、藉公職作出不當⾏為
-
-
----
-### 蔡天鳳案｜被陪審團一致裁定謀殺罪成　鄺港傑提上訴　3被告全提上訴
-
-*2026-12-17 04:17｜The Witness*
-
-蔡天鳳遭殺害碎屍案，8 人陪審團經過 52 天審訊，一致裁定前家翁鄺球、前大伯鄺港傑謀殺罪成，7:1 大比數裁定前夫鄺港智罪成，3 人被判終身監禁。官判刑時指，本案不只是謀殺，而是殘殺，指蔡的遺體遭受極惡劣的褻瀆，令人難以想像。 繼鄺球、鄺港智提出定罪上訴，鄺港傑周三（16 日）亦提出定罪及／或刑罰上訴。根據司法機構網頁，案件暫未排期聆訊。
-
-暫委法官祁彥輝判刑時指，3 人殺害蔡天鳳令 4 名小孩失去母親、破壞整個家庭，震驚全港，「這不止是謀殺蔡天鳳，而是殘殺」，又指蔡被至少兩個她信任的人奪走性命，她的遺體遭受極為惡劣的褻瀆，令人難以想像，最終判 3 名被告終身監禁。
-
-至於鄺港傑承認的「阻止合法埋葬屍體」罪，官指不認為鄺港傑親自參與實際的肢解過程，亦不認為是他提出肢解屍體，但他確實執行了父親要求他做的事，包括在肢解屍體的房間張貼帆布。官就此罪判囚 5 年半，與謀殺罪同期執行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0323_01_sq_03-copy.jpg&q=75" alt="鄺港智 鄺港傑 鄺球（繪圖：@wongyukkkshan）"></div><p align="center"><em>鄺港智 鄺港傑 鄺球（繪圖：@wongyukkkshan）</em></p>
-
-被告依次為鄺港傑（31 歲，司機）、鄺球（65 歲，退休人士）及鄺港智（28 歲，無業）。鄺港傑由大狀 Trevor Beel、劉奕勤、李宣儀代表；鄺球由大狀戴偉奧（Oliver Davies）及羅天祺代表；鄺港智由大狀安華暉（Andrew J. Raffell）、劉皚淇及鄧樂齊代表。
-
-控方由外聘資深大狀郭莎樂（Charlotte Draycott）、高級助理刑事檢控專員梁育珩、高級檢控官林曉敏、吳希樂與檢控官尹培軒代表。案件由暫委法官祁彥輝（Brian Keith）審理。
-
-3 人承認阻止合法埋葬屍體罪，否認謀殺罪。阻止合法埋葬屍體罪指，3 人於 2 月 21 日至 23 日期間，在香港阻止蔡天鳳的屍體被合法埋葬；謀殺罪指，3 人在 2023 年 2 月 21 日，在大埔龍尾村 56B 地下謀殺蔡天鳳。
-
-標籤：法庭、編輯推介、上訴、社會、蔡天鳳、謀殺、鄺港傑

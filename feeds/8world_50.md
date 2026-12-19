@@ -1,3 +1,39 @@
+### 调查：泰国逾七成警员负债 人均欠债约4万2000新元
+
+*2026-12-19 21:07｜8world*
+
+摘要：泰国调查显示，全国逾七成警务人员负债，平均每名负债人员欠近110万泰铢。
+
+近19万8000名警务人员中，逾14万4000人负债；约四分之三债务来自储蓄合作社。
+
+超过1500名警务人员无法按期还债，近300人面临诉讼或强制执行；警方正研究低息资金和理财教育等措施。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_210714.png?w=800&ssl=1&quality=75" alt="泰国警察。（图：路透社）"></div><p align="center"><em>泰国警察。（图：路透社）</em></p>
+
+调查显示，泰国超过七成的警务人员负债，平均每名负债人员欠债近110万泰铢，约相等于4万2000新元。
+
+泰国警方正研究多项措施，以减轻警务人员的经济负担。
+
+《曼谷邮报》报道，今年3月进行的一项调查显示，泰国全国近19万8000名警务人员中，有超过14万4000人负债，占总人数的73%。
+
+其中，约四分之三的债务来自储蓄合作社，其余主要来自金融机构。
+
+调查也发现，超过1500名警务人员无法按期偿还债务，另有近300人面临诉讼或法律强制执行程序。
+
+对此，泰国全国警察总长萨姆兰（Samran Nualma）同多个机构召开会议，探讨如何解决警务人员的债务问题。
+
+当局探讨的措施包括争取低息资金，以降低储蓄合作社的借贷成本、提高警务人员的理财知识，以及培养良好的理财习惯。
+
+泰国基层警员的基本起薪为8610泰铢，约相等于327新元；初级警官的基本起薪则为1万2530泰铢，约相等于476新元。
+
+標籤：泰国警察、负债、debts、警务人员
+
+
+---
 ### 澳洲又有两家连锁零售商遭网络攻击 客户资料外泄
 
 *2026-12-19 21:01｜8world*
@@ -80,7 +116,7 @@ Aldi称部分内部和供应商系统受影响，但客户资料与供应链未�
 
 总理“随你问”：不当总理的话 我会做音乐人。（图：Facebook/总理）
 
-总理在“随你问”视频中回答网民的提问。他说，如果有机会尝试截然不同的工作，他想追寻自己的音乐梦想。他也和网民分享自己的座右铭，就是“永不停止学习，凡是精益求精”。
+总理在“随你问”视频中回答网民的提问。他说，如果有机会尝试截然不同的工作，他想追寻自己的音乐梦想。他也和网民分享自己的座右铭，就是“永不停止学习，凡事精益求精”。
 
 总理黄循财今天（19日）在Facebook发布了一个“随你问”（Ask Me Anything）视频，回答六道网民留下的问题。
 
@@ -316,7 +352,7 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_184602.png?w=800&ssl=1&quality=75" alt="德国高速列车。（图：法新社）"></div><p align="center"><em>德国高速列车。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_184602.png%3Fitok%3DByDc87LN&q=75" alt="德国高速列车。（图：法新社）"></div><p align="center"><em>德国高速列车。（图：法新社）</em></p>
 
 德国一列高速列车同一辆汽车在铁路平交道口相撞，造成两人死亡。
 
@@ -348,7 +384,7 @@ Braun Büffel 市场传播经理蓝露珊说：“我们预计在圣诞节前最
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_171353.png?w=800&ssl=1&quality=75" alt="韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_171353.png%3Fitok%3DYceZ4U9A&q=75" alt="韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）"></div>
 
 韩国男团防弹少年团（BTS）日前在马来西亚吉隆坡举行两场演唱会。（图：X）
 
@@ -386,7 +422,7 @@ BTS于本月12日和13日在吉隆坡武吉加里尔国家体育场举行两场�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/12/2026-10-12t053630z_900757617_rc2e1oa5dwny_rtrmadp_3_iran-crisis-oman-hormuz.jpg?w=800&ssl=1&quality=75" alt="霍尔木兹海峡。（图：路透社）"></div><p align="center"><em>霍尔木兹海峡。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F12%2F2026-10-12t053630z_900757617_rc2e1oa5dwny_rtrmadp_3_iran-crisis-oman-hormuz.jpg%3Fitok%3DPe5q3_Mx&q=75" alt="霍尔木兹海峡。（图：路透社）"></div><p align="center"><em>霍尔木兹海峡。（图：路透社）</em></p>
 
 据统计，自中东战争爆发以来，霍尔木兹海峡和周边水域的商船，已遭遇至少200起经证实的袭击事件。
 
@@ -420,7 +456,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/image_-_2026-12-19t172118.945.jpeg?w=800&ssl=1&quality=75" alt="永利盛汽车公司执行董事兼新加坡车业公会第一副会长陈侠发受访时指出，近年来，消费者的购车习惯有所改变，不再像过去一样，特意等到农历新年前购买新车或换车，因此佳节对汽车市场买气的带动作用已不如以往明显。（图：曾琬瑜）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage_-_2026-12-19t172118.945.jpeg%3Fitok%3DDPaCFn88&q=75" alt="永利盛汽车公司执行董事兼新加坡车业公会第一副会长陈侠发受访时指出，近年来，消费者的购车习惯有所改变，不再像过去一样，特意等到农历新年前购买新车或换车，因此佳节对汽车市场买气的带动作用已不如以往明显。（图：曾琬瑜）"></div>
 
 永利盛汽车公司执行董事兼新加坡车业公会第一副会长陈侠发受访时指出，近年来，消费者的购车习惯有所改变，不再像过去一样，特意等到农历新年前购买新车或换车，因此佳节对汽车市场买气的带动作用已不如以往明显。（图：曾琬瑜）
 
@@ -448,7 +484,7 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_selected_respiratory_samples_that_test_positive_for_respiratory_viruses_are_then_prepared_for_whole_genome_sequencing.jpg%3Fitok%3DkulPtlca&q=75" alt="部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_selected_respiratory_samples_that_test_positive_for_respiratory_viruses_are_then_prepared_for_whole_genome_sequencing.jpg?w=800&ssl=1&quality=75" alt="部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）"></div>
 
 部分流感或冠病病毒检测呈阳性的样本将接受全基因组测序，以识别新变异株和基因突变。（CNA/Syamil Sapari）
 
@@ -458,13 +494,13 @@ Kpler的数据显示，12月10日到16日期间，经由霍尔木兹海峡运输
 
 记者走访位于直落布兰雅的钟伊诊所，家庭医生透露，这个月平均每天接诊30到50名急性上呼吸道感染病患，比上个月多约三成。 医生每天会从出现高烧、肌肉酸痛等较严重症状的病患中，在征得他们同意后，采集一至五份样本，送往传染病管理局的国家公共卫生实验室检测。 钟荣康医生说：“通过检测，诊所能够了解周边社区有哪些病毒正在流行，以及哪些病毒的感染情况有上升趋势，从而提前做好防范措施，包括确保药物供应充足。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_collecting_sample.jpg%3Fitok%3DzrfAydct&q=75" alt="国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_collecting_sample.jpg?w=800&ssl=1&quality=75" alt="国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）"></div>
 
 国家公共卫生实验室人员接收诊所送检的样本。（CNA/Syamil Sapari）
 
 全国急性呼吸道感染监测计划的前身，是冠病疫情暴发前在指定综合诊疗所和全科诊所推行的类流感病例哨点监测计划。计划在2022年5月扩大监测范围，将出现不同呼吸道症状的病患纳入计划。 目前，全岛有超过260家综合诊疗所和全科诊所参与这项计划，过去两年平均每周采集300份样本。 到参与计划的诊所求医、符合条件的急性呼吸道感染病患，可能被随机选中接受聚合酶链式反应检测（PCR）。病患可自行决定是否参与，病患和诊所都无须承担检测费用。 计划涵盖各年龄层，包括新加坡公民、永久居民，以及工作准证和就业准证持有者。检测的主要目的是进行公共卫生监测，而非为个别病患提供诊断或治疗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcda_multiplex_molecular_testing.jpg%3Fitok%3D4VKdOOkd&q=75" alt="通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/cda_multiplex_molecular_testing.jpg?w=800&ssl=1&quality=75" alt="通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）"></div>
 
 通过多重分子检测技术，一份样本可检测22种呼吸道病原体。（CNA/Syamil Sapari）
 
@@ -612,7 +648,7 @@ MyRepublic表示，公司非常重视保障客户资料安全的责任，并正�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_1.22.49_pm.jpeg%3Fitok%3DynOWfb8a&q=75" alt="榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现。（图：Facebook/Simon Kwok）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/whatsapp_image_2026-12-19_at_1.22.49_pm.jpeg?w=800&ssl=1&quality=75" alt="榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现。（图：Facebook/Simon Kwok）"></div>
 
 榜鹅一名屋主申诉，五年前领取预购组屋钥匙时就发现单位有漏水问题，经过多次维修，问题仍反复出现。（图：Facebook/Simon Kwok）
 
@@ -734,6 +770,54 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 
 ---
+### 19岁马国女子疑被骗赴台后失联 陌生人向家属索讨近2.5万元
+
+*2026-12-19 21:36｜8world*
+
+摘要：马来西亚19岁华裔女子黄鑫汇6日称赴吉隆坡受训后离家，疑转赴台湾工作，并自15日起失联。
+
+父亲称，有陌生人指她拿走8万令吉并要求家属赔偿；女儿曾称赴台工作后怀疑涉及诈骗，离开时未带护照。
+
+家属已报警并要求查出境记录，警方要求21日跟进；父亲不排除赴台湾报警寻人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_213611.png?w=800&ssl=1&quality=75" alt="马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。（图：社交媒体）"></div>
+
+马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。（图：社交媒体）
+
+马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。有人联系家属，声称被她拿走8万令吉（约2万4888新元），要求家属赔偿。父亲担心女儿可能遭诈骗集团控制，已向警方报案求助。
+
+综合马国媒体《星洲日报》和《东方日报》报道，失联女子黄鑫汇于本月6日告诉家人要到吉隆坡受训，随后离家，但没有交代受训详情。
+
+她的父亲黄进华透露，自己于本月8日接获陌生来电，对方声称女儿拿走8万令吉（约2万4888新元）后失联，要求家人设法找到她，以处理相关事宜。
+
+他说：“当时，女儿声称WhatsApp无法使用，因此我们改用Instagram与她联络，而她也否认涉及相关事件。”
+
+黄进华察觉情况不对劲，告诉女儿要到吉隆坡接她回家，女儿这才透露自己已前往台湾工作。
+
+据女儿所述，她通过网络找到一份在台湾的工作，却在抵达当地隔天察觉情况有异，怀疑工作涉及诈骗活动，于是与朋友一同离开。
+
+由于离开工作场所时没有带走护照，她声称需要补办证件，并承诺于前天（17日）返回马国。然而，家人自周二（15日）已完全无法联系上她，她也没有如期返马。
+
+黄进华透露，父女俩平时多通过视讯通话联系，但女儿这次大多只通过文字讯息和电话与家人沟通，即使接通视讯，也在短短数秒后中断。此外，女儿传来的讯息还出现繁体字，与她平时的书写习惯不同。
+
+黄进华表示，女儿平时与家人关系良好，外出或转换工作都会告知家人。女儿失联前一周，父女俩还曾一起吃饭和打球，因此这次突然失去联系，令他十分担忧。
+
+家人也曾再次联系声称女儿拿走8万令吉的人，但对方无法出示相关证据，家属也无法确认对方是否别有所图。
+
+黄进华目前已报警，并要求查询女儿的出境记录，希望尽快确认她是否已离开马国，以及是否身在台湾。
+
+警方要求家属下周一（21日）再到警局跟进案件。黄进华也不排除亲自前往台湾报警及寻找女儿。
+
+黄进华希望台湾民众协助留意女儿的下落，并透露女儿身高约162公分，身材微胖，且有一颗虎牙。
+
+標籤：失联、求职骗局、马来西亚、台湾
+
+
+---
 ### 泰国男子度假村内身亡 生前疑喝酒吃榴梿
 
 *2026-12-19 15:35｜8world*
@@ -772,7 +856,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/22/screenshot_2026-11-22_131402.png?w=800&ssl=1&quality=75" alt="马来西亚国民阵线主席阿末扎希。（图：CNA/Fadza Ishak）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F22%2Fscreenshot_2026-11-22_131402.png%3Fitok%3DYHHEw3rK&q=75" alt="马来西亚国民阵线主席阿末扎希。（图：CNA/Fadza Ishak）"></div>
 
 马来西亚国民阵线主席阿末扎希。（图：CNA/Fadza Ishak）
 
@@ -806,7 +890,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_163302.png?w=800&ssl=1&quality=75" alt="马国数码支付服务。（图：当今大马）"></div><p align="center"><em>马国数码支付服务。（图：当今大马）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_163302.png%3Fitok%3Drq3HGCjo&q=75" alt="马国数码支付服务。（图：当今大马）"></div><p align="center"><em>马国数码支付服务。（图：当今大马）</em></p>
 
 鉴于金融领域面临的网络安全威胁加剧，马来西亚银行和金融机构宣布，暂时将部分数码支付服务的单笔交易金额上限设为1万令吉（约3111新元）。
 
@@ -842,7 +926,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/whatsapp_image_2026-12-19_at_13.17.38.jpeg?w=800&ssl=1&quality=75" alt="男子癫痫发作失去意识撞上摊位，民众却误以为他毒驾。（图：中国报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fwhatsapp_image_2026-12-19_at_13.17.38.jpeg%3Fitok%3D4ebddhbh&q=75" alt="男子癫痫发作失去意识撞上摊位，民众却误以为他毒驾。（图：中国报）"></div>
 
 男子癫痫发作失去意识撞上摊位，民众却误以为他毒驾。（图：中国报）
 
@@ -866,7 +950,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_at_1.02.44_pm.png?w=800&ssl=1&quality=75" alt="涉嫌组建犯罪团伙，招募印尼人作为俄罗斯充当战斗人员。（图： 印尼国家警察公共关系处）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_at_1.02.44_pm.png%3Fitok%3D3b2TE8vT&q=75" alt="涉嫌组建犯罪团伙，招募印尼人作为俄罗斯充当战斗人员。（图： 印尼国家警察公共关系处）"></div>
 
 涉嫌组建犯罪团伙，招募印尼人作为俄罗斯充当战斗人员。（图： 印尼国家警察公共关系处）
 
@@ -890,7 +974,7 @@ F35B型战斗机配备先进的隐形技术和传感器系统，能在敌对环�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073012_2.png?w=800&ssl=1&quality=75" alt="泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞。（图：Khaosod English）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012_2.png%3Fitok%3DAMDNyiBt&q=75" alt="泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞。（图：Khaosod English）"></div>
 
 泰国宋卡府一辆轿车在横越没有栏杆的铁路道口时，遭迎面驶来的火车撞飞。（图：Khaosod English）
 
@@ -1001,56 +1085,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 印尼气象、气候和地球物理局表示，地震发生在雅加达时间下午2点06分，也就是新加坡时间下午3点06分，震中位于东努沙登加拉省外海，震源深度为104公里。
 
 標籤：地震、earthquake、峇厘岛
-
-
----
-### 安华：马国每月遭数万次网络攻击 部分来自乌克兰
-
-*2026-12-18 17:55｜8world*
-
-摘要：马国首相安华说，马国银行、金融机构、政府机构和私人企业每月面对数万次网络攻击，来源地包括乌克兰。
-
-大部分攻击已被拦截；虽不排除数据外泄可能，安华称整体情况仍受控。
-
-国家安全理事会已召集相关部门商讨加强网络防御，安华也提醒民众核实冒用领袖名义的诈骗信息。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_5.55.01_pm.png%3Fitok%3DiZwiM6aQ&q=75" alt="马国当局检测到部分网络攻击源于乌克兰。（图：星报）"></div>
-
-马国当局检测到部分网络攻击源于乌克兰。（图：星报）
-
-马来西亚首相安华说，马国银行和金融机构、政府机构及私人企业每个月面对数万次网络攻击，这些攻击的来源地包括乌克兰。马国《星报》报道，安华今天（18日）在雪州一座回教徒完成祷告后，透露上述消息。他说，美国、欧洲多国以及新加坡近期也成为网络攻击的目标，但要追查这些攻击的真正来源并不容易。他表示，国家安全理事会早前已召集内政部、武装部队、军方网络安全部门及国家网络安全局等单位开会，商讨加强网络防御。安华透露，银行、金融机构、政府部门及私人企业每个月都面对数以万计的网络攻击，但大部分都被拦截。虽然不能排除数据外泄的可能性，但整体情况仍受到控制。他提醒民众提高警惕，勿轻信冒用国家领袖姓名或照片的诈骗信息，尤其在人工智能及社交媒体技术日益普及的情况下，更应先核实消息真伪。
-
-標籤：网络攻击、cyberattack、乌克兰、欧洲、美国、新加坡、马来西亚
-
-
----
-### 轻快铁内摸乘客大腿 马国基建集团证实男子为旗下特需员工
-
-*2026-12-18 19:15｜张惠婵*
-
-摘要：金务大证实，网传在马来西亚轻快铁列车上触摸男乘客大腿的男子，是旗下有特殊需要员工。
-
-男子家属致歉，称“神经多样性”不能成为行为理由。
-
-金务大将监督男子，并安排专业评估、辅导及行为支援。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1812lrt.jpeg%3Fitok%3DjhC6EurM&q=75" alt="涉事男子在地铁上不断触摸邻座男子的腿部，还捏他大腿。（图：中国报）"></div>
-
-涉事男子在地铁上不断触摸邻座男子的腿部，还捏他大腿。（图：中国报）
-
-马来西亚基建与建筑集团金务大（Gamuda）证实，日前在轻快铁（LRT）列车上 触摸男乘客大腿的男子 ，是公司旗下一名有特殊需要的员工。 金务大集团企业通讯部回复《8视界新闻网》询问时说，公司知悉网上流传的相关视频，并确认视频中的男子是旗下一名有特殊需要的员工。
-
-公司也转达男子家属的回应。家属表示，尽管男子有“神经多样性“（neurodivergence）的问题，但这并不能成为有关行为的理由，并为事件向受影响的乘客及所有因此感到不安的人士致以诚挚歉意。 金务大说，公司得知事件后，已与男子家属保持联系。公司接下来将会密切监督男子，并安排专业评估、辅导及行为支援。 作为雇主，公司非常重视工作场所安全，并会提供内部支援，确保妥善处理此事。 网上日前流传一段视频，马国一名男子在轻快铁列车上不断触摸邻座男乘客的腿部，甚至捏对方的大腿，被触碰的男子随后起身，换到其他座位。 视频曝光后引起热议，有网民指涉事男子疑似曾多次在轻快铁列车上骚扰其他乘客。
-
-標籤：Gamuda、金务大、特需员工、摸大腿、轻快铁、吉隆坡
 
 
 ---

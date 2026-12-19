@@ -1,57 +1,3 @@
-### 調解之都｜拆解「一邦」財務報表揭「警號」　核數師四度質疑持續經營能力
-
-*2026-12-17 08:00｜集誌社記者*
-
-政府撥款 1.6 億元的「一邦國際網上仲調中心」 KPI 不達標 ， 調解員及仲裁學者質疑營運能力 。《集誌社》翻查一邦七年的財務報告，發現核數師曾四度發「預警」，表明一邦能否持續營運存「重大不確定性」，取決於政府是否撥款。 財務報表顯示一邦近年帳面有「盈餘」，實際是依賴公帑補貼，每年有 77％ 至98％ 「收入」都屬公帑；如撇除政府資助，其實際收入佔總收入，過去五年由 1.7% 增至 22％，仍屬情況嚴峻。有會計師及核數師認為，財報顯示一邦營運屬高風險，財政自給能力薄弱、或無法持續經營。
-
-財報四度「預警」 核數師：能否持續營運取決政府注資
-
-《集誌社》查閱一邦七年的財務報表，揭示一邦在 2018/2019 年度，至 2024/2025 年度財政表現。資料顯示，一邦在 2020 至 2023 年度、連續四年錄得高額淨流動負債，負責核帳的核數師四度就一邦營運發出「警號」，表明其持續經營存在「重大不確定性」(material uncertainty relating to the going concern basis)。一邦直至 2024 和 2025 年度，始由淨流動負債轉為淨流動資產，財政回復「健康」。
-
-一邦有四年出現龐大流動負債，應如何解讀？2020 年首次出現的財政危機，源於一邦帳面出現虧損，有逾 499 萬元淨流動負債。公司的核數師在報告表明，一邦持續營運存在重大不確定性，未必能在短期內還債。不過，一邦其實在該年已收到政府就疫情爭議、籌建網上平台等提供的資助，但因未實際使用、構成 6, 745 萬元的「未實現收入」；這筆款項在會計上納入流動負債，拉高了數額。
-
-2022 年帳面上的負債情況更嚴峻，錄得 681 萬元淨流動負債，是七年來最高。核數師在報告稱，一邦有 6,049 萬元未實現收入，對一邦能否持續經營有重大疑慮（significant doubt），直言一邦能否繼續經營，取決於政府的後續注資。直至過去兩年，政府未再就疫情爭議撥款，一邦的未實現收入自 2024 年起減銳，財報才不再響「警號」。
-
-有不願具名的核數師分析報表指，核數師將未使用的政府補貼列為負債，做法公允，報告正正揭示一邦能否營運取決於政府注資。他指即使一邦無明顯資金困境，但如果摒除補助，其營運能力薄弱，顯示其欠缺永續經營的能力。
-
-撥款佔「收入」77 至 98 ％ 核數師指風險高
-
-拆解一邦的財政情況，收入方面，立法會 2021 年向一邦批出一億元撥款、加上政府資助一邦處理疫情糾紛約 6000 萬元，公帑成為一邦重要收入來源。2019 年至 2025 年間，一邦只曾在 2020 年錄得 8000 多元虧損，近五個財政年度均有「盈餘」，由 2021 年的 32 萬元大幅增至去年的 677 萬元。不過「盈餘」背後其實靠公帑支撐，政府每年向一邦注資，最新一年的補助為 2,370 萬元。
-
-過去 6 年間，一邦有 77% 至 98% 的「收入」來自政府資助，其餘是雲端系統訂閱費、平台案件服務費等收入。有不具名的會計師表示，非牟利公司將政府資助列為「收入」符合審計標準，但一邦的收入逾七成靠公帑屬情況不理想，「如果冇公帑『包底』，你點樣 run 落去呢？」另一名不具名的核數師則指，一邦非常依賴政府資金。根據業界標準，若政府補助比例佔非牟利公司收入 75% 以上，意味相當高風險，佔收入一半以上則屬中度風險；即使一邦近年不再嚴重依賴補助，仍屬高風險個案。
-
-2021 年是一邦依賴公帑的高峰，補助佔總收入 98%，近兩個財政年度才回落至七成。
-
-如撇除政府補助，一邦近六年內其實面臨 980 萬至 2,262 萬元的巨額赤字、累計已逾一億元。以 2025 年為例，單靠一邦真正收入、扣除政府補貼，全年赤字高達 1,612 萬元，而非帳面上的 677 萬元盈餘，即平均每月虧蝕 134 萬元。核數師表示，有關赤字是一邦「資助結束後的資金缺口」（post-subsidy financial gap），而公司營運 6 年仍出現負數資金缺口，顯示一邦財政高度依賴公帑，令人憂慮。
-
-核數師亦提議計算「現金耗盡月份」，即一邦在不再獲得政府資助之下，現金儲備可以支撐多久。以 2025 年為例，一邦的銀行與現金結餘為 2,405 萬元；若一邦持續面對資金缺口，手上現金只夠支持營運多 18 個月。核數師認為反映公司現金具流動性，但無法財政自給自足。
-
-案件收費佔實際收入不足 3% 部分訂閱費來自政府
-
-依賴政府補貼，一邦透過提供服務獲取的實際收入佔總收入比例，從 2021 年的 1.7% 增至 2025 年的 22％，仍然不高。其中，理應為一邦「生招牌」的調解及仲裁服務案件收費，在 2023 年只有 6,900 元。案件服務費收入在 2025 年增至 18.5 萬元，但僅佔一邦其服務收入的 2.7%。拆解其實際收入，「訂閱費」由 2022 年的 88 萬元、增至 2025 年的 558 萬元，成為實際收入最大來源。
-
-《集誌社》向一邦查詢何謂訂閱費，一邦稱訂閱費主要來自「香港法律雲端服務」、交易促成平台及法律科技平台的訂閱費用。翻查資料， 律政司 2021 年選中一邦為供應商，為法律界提供雲端服務 ，當中包含約 100 GB 線上儲存空間，用戶可儲存法律文件，並在數據庫搜尋法律資料。律政司當時注資約 1,570 萬元，向供應商發放訂戶的訂閱費。換言之，這筆訂閱費收入，部分輾轉也是源自公帑。
-
-核數師指出，非牟利公司的自創收入佔總收入一半屬理想，佔 75% 或以上屬良好，一邦靠自身服務獲取收入的能力較低，屬情況嚴峻。
-
-立法會 2021 年通過向一邦撥款一億元，綜合資料，撥款尚餘 1,300 萬元便發放完畢，律政司回覆指目前無計劃向立法會申請新一輪撥款。面對資助即將耗盡，一邦會否加快改革「止血」，抑或如業界流傳要劃上句號、免成公帑「黑洞」？
-
-相關報道： 調解之都｜耗費 $1.6 億公帑調解平台「一邦」 KPI 不達標拒公開個案量 收入不如預期 調解之都｜拆解一邦「死因」 調解員批高不成低不就憂成「第二個郵局」 學者指營運不成功
-
-集誌社檔案：歷三任 CEO 期間招聘費曾暴增至百萬元 一邦每年花費近半開支在員工薪酬，2022 年以 1,458 萬元支付員工薪金，佔六成開支；2025 年減至 1,227 萬元，佔開支約五成。 據早期立法會文件 ，財委會撥款一億元涵蓋 15 名員工首年運作所需的薪酬開支，包括行政、市場推廣及資訊科技人員，員工數目會在運作第五年逐步增至全組 29 人。《集誌社》向一邦查詢編制，一邦稱目前員工少於 20 人，一直以精簡及高效的團隊架構營運，確保公帑運用妥善。 值得留意的是，一邦 2021 年招聘開支高達 157 萬元，是 2020 年的 189 倍，到 2022 年驟降至 28 萬元；有關費用為何暴增，財報未披露細節。有會計師表示，招聘開支過百萬不太尋常，不知道是否涉及管理層的「獵頭費」。翻查資料，一邦首任 CEO 林濬離任後，專長國際仲裁的謝珮琪 2021 年 9 月接任。 謝在任期間，一邦網上調解及仲裁平台開始投入運作，惟平台 2023 至 2024 年間僅接 9 宗調解和仲裁案。謝珮琪在任的第 3 年，立法會討論一邦營運表現欠佳， 律政司司長林定國表明一邦人事要「有大刀闊斧的新思維」 ；到 2025 年，具科技和工程界背景、原為一邦首席技術官的梁振聲出任署理 CEO。梁上任後，一邦未公布平台具體接案量，但開拓雲端訂閱費作為新的收入來源。
-
-集誌社檔案｜150 萬元購時任董事轄下平台 一邦：董事曾避席 財務報表透露，一邦 2020 年 5 月花費 150 萬元，購入物流及供應鏈多元技術研發中心（LSCM） 旗下的線上糾紛解決平台，LSCM 行政總裁黃廣揚正是一邦時任董事。LSCM 是港府創新及科技基金撥款資助成立的公營研發中心，和一邦同樣是非牟利擔保公司。黃廣揚曾為德昌電機管理層，有商界背景，現已離任一邦董事。 《集誌社》向一邦查詢，一邦購入 LSCM 平台是否涉利益衝突。一邦回覆指，為確保審批程序公平公正，黃廣揚就相關項目於董事局審議期間已按公司程序作申報，在議程討論及決策時避席，沒參與討論及表決。一邦指項目由董事局按既定程序集體審議及決定，款項全數支付予 LSCM 作為技術轉移對價，並無任何個人從交易中獲取私人利益。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217002258im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
-
-標籤：一邦、互動圖解、拆解財務報表、調解之都
-
-
----
 ### 奪命工傷｜船工疑遭船東自製工具擊碎頭骨亡　遺屬要求海事處查真相　工權會批事件匪而所思
 
 *2026-12-16 23:00｜更新：2026-12-16 23:01｜集誌社記者*
@@ -408,7 +354,7 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 
 在元朗牛潭尾，政府擬發展大學城，逾百年歷史的攸潭美村面臨收地，多名村民反對， 轟與滅村無異 ；受洪水橋／廈村發展影響的亦園村民，也於 11 月 發起遊行要求妥善安置 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260424184043im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDSC03410.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260424184043im_/https:/thecollectivehk.com/wp-content/uploads/2024/12/DSC03410.jpeg?w=800&quality=75"></div>
 
 至於總發展面積 627 公頃、涉約 247 公頃濕地保育區及緩衝區的新田科技城，其環評被綠色和平、長春社等十個環保團體聯署批「史上最差」，今年 5 月被環保署有條件批准；城規會 7 月亦在九成申述反對下通過其圖則。守護大嶼聯盟召集人謝世傑入稟司法覆核，要求推翻環保署署長決定，獲批出許可，明年 6 月處理。
 
@@ -445,54 +391,6 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217192438im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：上訴、蔡天鳳案、鄺港智
-
-
----
-### 新疆報告｜國際特赦組織指新疆各民族遭侵犯人權：民眾遭無孔不入壓迫
-
-*2026-12-15 16:26｜更新：2026-12-15 16:29｜集誌社記者*
-
-國際特赦組織今（15日） 發表報告 ，訪問了 40 多名在 2023 年至 2026 年間，曾居住或到訪新疆的不同種族公民，以及 90 多名被扣留新疆居民的家屬，指新疆的維吾爾族、哈薩克族及其他以穆斯林為主的民族群體，仍面對廣泛的人權侵犯，包括宗教信仰受限、民族語言被消失、面對監控和任意拘留等等。組織秘書長指中國當局對新疆各民族群體的鎮壓未有減弱，只是轉換成新的形式，形容「整個文化正被抹去」。 聯合國機構和多間國際人權組織，過去多次指當局在新疆任意拘留少數民族、侵犯人權，官方一直否認相關指控。今年 10 月， 外交部回應 美國會議員批評星巴克進駐新疆時，強調所謂新疆存在「種族滅絕」是「赤裸裸的謊言」，當前新疆社會穩定、經濟發展、民族團結、宗教和睦。
-
-報告在 2025 年 10 月至今年 10 月期間進行，國際特赦組織訪問了曾於 2023 至 2026 年間，在新疆不同地區居住或到訪的 44 人，包括哈薩克族、維吾爾族、漢族人士及外國公民；以及訪問了 93 名在 2023 年前被拘留的新疆居民家屬，指新疆維吾爾自治區的宗教信仰、語言和文化正面臨打壓，少數民族仍面對監控和任意拘留等等。
-
-國際特赦組織秘書長阿涅絲‧卡拉馬爾（Agnès Callamard）指，當局對各民族群體的鎮壓只是轉換了新形式，民眾面臨無孔不入的壓迫，因為恐懼「不敢說自己的語言，也不敢談論自己的歷史。整個文化正被抹去」，舉例指有受訪者因此改變說話方式和禮拜習慣、甚至不再聯絡親友或避免在公共場所交談。組織亦記錄了自 2023 年當地有 14 宗新的任意拘留個案，亦有數十名在 2023 年前被拘留人士至今仍被剝奪自由，曾面對酷刑和其他虐待。
-
-報告引述受訪者稱改變行為、自我審查避懲罰
-
-報告指當局自 2017 年起在新疆展開大規模拘禁行動，多名化名的受訪者稱民眾已逐漸改變行為、自我審查，以逃避審查和懲罰，包括避免公開談論政治議題，也不敢談論歷史、文化、宗教和海外生活。
-
-有身處海外的親屬指，與曾被拘留的家族親人失去聯絡，不知對方身處何地、是否仍在世、何時能獲釋；亦有受訪者指社區被安插線人，有家長則指子女就讀的幼稚園，有職員會打聽父母會否遮臉祈禱等等。有 11 名受訪者描述自己受到監控，例如曾在檢查站接受人臉識別掃描、被收集生物識別資料手機被檢查等；有人在離開中國後，仍接獲中國安全人員聯絡。
-
-報告亦引述受訪者提及宗教、語化和文化受壓情況，包括大部分清真寺被關閉、上鎖或拆除，即使有清真寺獲政府批准仍開放，前往禮拜人士要被登記個人資料。有曾在新疆北部任警察的受訪者稱，清真寺每個角落都裝有高清攝錄機，即使「有一隻老鼠走過，也會被拍下來」。部分受訪者稱因大多數人已停止祈禱，或只能關閉門窗、收起手機偷偷祈禱。
-
-公共場所的「清真」（halal）字樣和阿拉伯文遭到清除，維吾爾文標示被油漆覆蓋，有烏魯木齊書店因出售維吾爾語書籍被迫關閉。新法律如今年 7 月生效《民族團結進步促進法》規定，教育機構只能以普通話作為教學語言、學前教育要推行純普通話教育，亦要求父母及監護人「引導未成年人熱愛中國共產黨」。受訪者形容少數民族如維吾爾族、哈薩克族文字從公共生活消失，語言傳承出現斷層，少數民族的年輕人實際上已無法使用母語說話、閱讀或寫作。
-
-組織指過去三年最少有 14 宗任意拘留個案
-
-國際特赦組織又指，記錄到 2023 至 2026 年間，有 14 宗新的逮捕及任意拘留個案，相關人士因和平表達、數碼通訊、出國旅行，或持有被當局視為「極端主義」的維吾爾語書籍等而被拘留。其中一名曾被拘留的維吾爾族男士指，被警方指控他與境外人士有聯繫，被盤問其網上活動，要求他就違法行為認罪。
-
-組織指許多遭任意拘留的人士至今仍被拘禁，最早更可追溯至 2016 年被拘留的個案；而很多個案當局一直沒有提供資訊，家屬難以查明親人被關押地點、被拘留原因、是否已獲釋、是否在世。組織指記錄了在 2023 年至 2025 年間，五宗在拘留期間受酷刑的個案，包括遭遇肢體暴力、脅迫式盤問及心理虐待。
-
-報告引述受訪個案指，因在社交媒體發布維吾爾族和哈薩克族歷史帖文而被拘留 10 天，期間被迫坐「老虎凳」，遭掌摑毆打、嘴巴被電棍電擊；亦被迫戴腳鐐、遭剝奪睡眠，被餵不明藥物，獄警亦威脅要帶走他年幼的兒子，迫令孩子用漢族人身份生活。另有哈薩克族男士指拘留期間受虐待，包括被注射不知名藥物曾昏迷兩、三次。
-
-國際特赦組織要求當局立即釋放所有遭任意拘留的人士，停止鎮壓、騷擾和恐嚇新疆各民族群體；亦要求當局准許獨立的國際人權監察人員進入新疆，展開調查並發表報告。
-
-美聯社報道 294 宗死亡數據 指官方未回應提問
-
-德國之聲日前亦報道 ，名為「新疆受害者資料庫」的研究小組，向美聯社提供了對新疆地區羈押死亡人數的統計數據，有關死亡記錄涉及 2022 年外洩的當局和警方文件。報道引述根據組織統計，文件記錄了在 2017 年至 2018 年間，294 宗羈押期間的死亡事件，但大部分死因、死亡具體時間和地點情況仍不明確。美聯社指過去幾個月多次向新疆政府和外交部提問，但未獲回應。
-
-聯合國機構和多家國際人權組織，皆曾發表報告或調查，指當局在新疆大規模任意拘留少數民族，侵犯人權；官方一直否認相關指控，指有關政策旨在反恐、去極端化及促進民族團結與和諧。
-
-今年 9 月底美國連鎖咖啡店星巴克，首度在新疆烏魯木齊開設分店，被美國國會眾議院「美中戰略競爭特別委員會」議員批評是「道德淪喪」，要求公司關閉門市。10 月初中國外交部發言人郭嘉昆回應，形容指新疆存在「種族滅絕」是「赤裸裸的謊言」，批評有關機構慣於出於政治目的「無中生有、攻擊抹黑中國」，並強調「當前新疆社會穩定、經濟發展、民族團結、宗教和睦」。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261215192612im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-標籤：國際特赦組織、新疆報告
 
 
 ---
@@ -545,30 +443,6 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261215192617im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme-500x237-1.png%3Fv%3D1793237070&q=75"></div>
 
 標籤：康文署
-
-
----
-### 蔡天鳳案｜陪審團一致裁定謀殺罪成　鄺球提定罪上訴
-
-*2026-12-15 12:32｜集誌社記者*
-
-28 歲女模特兒、譚仔米線創辦人媳婦蔡天鳳 2023 年被殺害並碎屍案， 早前被裁定謀殺罪成的前家翁鄺球 昨（14日）就定罪提出上訴。司法機構網頁暫未顯示相關排期聆訊。
-
-陪審團月初一致裁定鄺球謀殺罪成，法官判囚終身。鄺球日前提定罪上訴。（資料相片）
-
-蔡天鳳的前夫鄺港智、前家翁鄺球及前大伯鄺港傑被控謀殺及阻止合法埋葬屍體，三人否認謀殺罪。鄺球則在起初否認兩罪，在審訊開始後改為承認阻止合法埋葬屍體罪。案件本月初在高等法院審結，陪審團裁定三人謀殺罪成，其中鄺球被陪審團一致裁定罪成，暫委法官祁彥輝依例判處三人終身監禁。司法機構資料顯示，鄺球昨已就定罪提出上訴，案件暫未排期聆訊。
-
-祁官在月初判刑時曾指，鄺球作為整個謀殺計劃背後的主要推手，聯同兩名兒子計劃殺死蔡天鳳，而兩人願意參與；又指鄺球非常討厭蔡，否則不會稱自己孫兒的母親為「臭閪」、「生仔機器」。官並指以鄺球的年齡，他很大機會死在獄中，「大部分人會說你罪有應得」。
-
-鄺球亦就阻止合法埋葬屍體罪被判七年監禁，為該控罪的最高刑罰，官指鄺球在審訊期間才認罪是因意識到證據確鑿，與悔意無關。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261215192507im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-標籤：上訴、蔡天鳳案、鄺球
 
 
 ---
@@ -840,7 +714,7 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261210192522im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261210192522im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：宏福苑、宏福苑大火一年
 
@@ -852,23 +726,23 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 臺日電梯於十月被揭「假裝」升降機防火門框組件，機電工程署發現，涉及 338 幢大廈，署方先以「尊重私人業權」為由，不公開名單。《集誌社》 引用《公開資料守則》向署方索取涉事樓宇名單，等了 48 日後，機電署以「案件進入刑事調查及搜證階段」拒提資料。 一直有研究《公開資料守則》的香港大學未來媒體學院教授傅景華指出，受影響大廈不只住客使用，公開名單理應符合公共利益，「諗唔明公布會有咩（司法）影響？」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FWhatsApp-Image-2026-10-16-at-12.49.14.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211162619im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-16-at-12.49.14.jpeg?w=800&quality=75"></div>
 
 臺日電梯「假裝」事件，在 10 月 15 日「引爆」，先是機電署在晚上 10 時 36 分，出稿「開名」公布，兩租置屋邨–沙田博康邨、觀塘翠屏（北）邨，共 48 部升降機，未有安裝防火門框組件。房委會其後在 11 時 32 分再出稿指，會嚴肅跟進，追究臺日電梯責任。警方在 10 月 16 日拘捕臺日電梯三人。
 
 機電署其後檢驗由臺日及其他公司負責的樓宇升降機組件，陸續發現有由臺日負責的大廈升降機有「假裝」組件。《集誌社》曾向機電署索取涉事樓字名單，署方在 10 月 17 日，以「所有樓宇均為私人樓宇，尊重私人業權及業主意願」為由，拒公開涉及屋苑及樓宇名單。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F%E6%A9%9F%E9%9B%BB%E7%BD%B2%E6%96%BC%E6%9C%AC%E5%91%A8%E4%B8%80%E5%AE%8C%E6%88%90%E5%85%86%E5%BA%B7%E8%8B%91%E7%AC%AC%E4%B8%89%E3%80%81%E7%AC%AC%E5%9B%9B%E6%9C%9F%E5%B7%A1%E6%9F%A5%EF%BC%8C%E7%99%BC%E7%8F%BE-11-%E5%B9%A2%E6%A8%93%E5%AE%87%E3%80%81%E5%85%B133%E9%83%A8%E5%8D%87%E9%99%8D%E6%A9%9F%E5%85%A8%E6%95%B8%E6%9C%AA%E6%9C%89%E5%AE%89%E8%A3%9D%E9%98%B2%E7%81%AB%E9%96%80%E6%A1%86%E7%B5%84%E4%BB%B6%E3%80%82.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211162619im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/%E6%A9%9F%E9%9B%BB%E7%BD%B2%E6%96%BC%E6%9C%AC%E5%91%A8%E4%B8%80%E5%AE%8C%E6%88%90%E5%85%86%E5%BA%B7%E8%8B%91%E7%AC%AC%E4%B8%89%E3%80%81%E7%AC%AC%E5%9B%9B%E6%9C%9F%E5%B7%A1%E6%9F%A5%EF%BC%8C%E7%99%BC%E7%8F%BE-11-%E5%B9%A2%E6%A8%93%E5%AE%87%E3%80%81%E5%85%B133%E9%83%A8%E5%8D%87%E9%99%8D%E6%A9%9F%E5%85%A8%E6%95%B8%E6%9C%AA%E6%9C%89%E5%AE%89%E8%A3%9D%E9%98%B2%E7%81%AB%E9%96%80%E6%A1%86%E7%B5%84%E4%BB%B6%E3%80%82.jpeg?w=800&quality=75"></div>
 
 《集誌社》記者在 10 月 23 日，引用《公開資料守則》，向機電署索取漏裝升降機組件的大廈名單、各區分布。機電署在 17 日後，即 11 月 9 日回覆指，涉及兩租置屋邨及 338 幢私人樓宇共 720 部升降機。
 
 但署方不肯提供涉事大廈名單，表示「其他資料的公開事宜，本署正徵詢律政司的法律意見」。署長潘國英同日見記者，也只公布涉 338 幢大廈、720部升降機的數據。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203-YIK_0804.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211162619im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/20260203-YIK_0804.jpeg?w=800&quality=75"></div>
 
 對於機電署早前以「尊重私人業權及業主意願」為由拒公布名單，《集誌社》曾向個人資料私隱專員公署查詢，私隱專員公署在 11 月 13 日回覆指，不評論個別事件，但純粹大廈名稱「並不構成個人資料」，但若大廈名稱附加樓層、單位號碼及座號，則視乎情況可構成「個人資料」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F20261016-YIK_9292-1024x752.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211162619im_/https://thecollectivehk.com/wp-content/uploads/2026/10/20261016-YIK_9292-1024x752.jpeg?w=800&quality=75"></div>
 
 「擠牙膏」指大廈全在 1990 年前落成
 
@@ -886,15 +760,15 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 記者已向機電署要求覆檢結果，並要求署方解釋，為何「披露會令司法受到傷害」？正待署方回覆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2FDVS08956.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211162619im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/DVS08956.jpeg?w=800&quality=75"></div>
 
 集誌社檔案｜以「面對索償」拒披露瑪麗斜𨋢槽詳情 兩個月後調查報告卻公開 「尊重私人業權」、「披露會令司法受到傷害或損害」、「未來面對索償」⋯⋯臺日電梯「假裝」組件、瑪麗醫斜𨋢槽⋯⋯近期爆出涉政府部門監管的施工醜聞，官員第一時間總以上述理由，拒即時「開誠布公」。以「瑪麗醫斜𨋢槽」事件為例，發展局長甯漢豪起初「會索償」為由拒披露詳情，但兩個月後在「調查報告」卻又和盤托出。 翻查資料，今年八月，瑪麗醫院新臨床大樓，被爆出頻頻壞𨋢，𨋢槽傾斜，發展局局長甯漢豪在 9 月 8 日 首交代事件時，只提及醫院升降機「井道」，外牆結構尺寸有偏差，已找到解決方法，但她沒交代「解決方法」是什麼。她當時指，未來會面對索償，「可以能夠避免呢，都唔希望係呢個階段公開地有一個嘅討論」。曾有傳媒以《公開資料守則》索取資料無果。不過，發展局在 11 月 12 日提交 報告 時，羅列升降機安裝、監工問題，包括指明井道偏差達 62 至 82 毫米，以及原本應為「長方形」的𨋢槽，傾斜變成「平行四邊形」等詳情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F01%2FCW_6586.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211162619im_/https:/thecollectivehk.com/wp-content/uploads/2026/01/CW_6586.jpeg?w=800&quality=75"></div>
 
 集誌社檔案｜《資訊自由法》 林鄭「走數」 翻查資料，法律改革委員會在 2013 年成立委員會研究《公開資料守則》改革，官方網站顯示仍然為「進行中的研究」。 2014 年，時任申訴專員黎年公布主動調查守則結果時，曾批評守則落後，對部門拒絕披露資料欠缺有效處分、監管，並促請政府制定《資訊自由法》。 2017 年，林鄭月娥競選等首時，曾承諾推動《資訊自由法》。2018 年底，法改會就《公開資料》、《檔案法》作為期三個月的公眾諮詢， 黎年 亦提到，部門對於現行守則的詮釋過於保守，但「遲到好過無到」，然而兩條法例至今仍只停留在公眾諮詢階段。不過，《資訊自由法》的立法，至今仍未有下聞，成為林鄭其中一項「走數」記錄 。 香港大學未來媒體學院教授傅景華指出，圍繞《公開資料守則》改革討論多年，但法改會早已沒有進展，「亦都唔相信政府會想繼續 proceed⋯⋯我覺得唔好期望公眾對資訊、access to information 嘅權利會有咩大改變」。他認為，如官員覺得不能預計提供資料的後果，自然選擇拒絕公開，相比使用守則索取，依靠立法會質詢似乎更有效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F20260919_Funeral_Tung-38.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211162619im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/20260919_Funeral_Tung-38.jpeg?w=800&quality=75"></div>
 
 相關報道： 臺日電梯「假裝」｜臺日涉嫌 在 78 幢樓「假裝組件」 據報機電署要承辦商「自簽」證十年處理升降機有抗火效能
 
@@ -902,7 +776,7 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211162619im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211162619im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：臺日「假裝」
 
@@ -922,7 +796,7 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211181904im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261211181904im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=1"></div>
 
 標籤：47人案、宏福苑業主大會、張賢登、新聞自由指數、記協
 
@@ -1010,7 +884,7 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211192525im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：新聞聯、新聞自由、記協、鄭嘉如
 
@@ -1040,7 +914,7 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211192525im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：東涌要站
 
@@ -1238,7 +1112,7 @@ Vicky 的經歷，正好印證健康好，壞怎令人生翻天覆地。大約�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260424023604im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260424023604im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=75"></div>
 
 標籤：北部都會區、豬農
 
@@ -1898,7 +1772,7 @@ Kent 續指，打從修例公布，家人已勸他不要再從事動物救援，
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211192525im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：監警會
 
@@ -2214,7 +2088,7 @@ Kent 續指，打從修例公布，家人已勸他不要再從事動物救援，
 
 加拿大駐香港及澳門總領事館今（12月1日）在西灣國殤紀念墳場舉行第 77 屆加拿大陣亡將士追思儀式。加拿大駐香港及澳門總領事館表示，香港保衛戰及淪陷時期，加拿大、其他盟國和香港的軍人，為捍衛香港捐軀，每年都會為他們舉行追思儀式悼念。這個活動，自1947年（即香港重光兩年後開始），至今已是第 77 屆，由最初是一個以加拿大人為主的小型活動，發展成為一個重要的大型紀念活動。#集誌社圖輯 #加拿大 #行第77屆加拿大陣亡將士追思儀式。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261119074933im_/https:/thecollectivehk.com/wp-content/uploads/2024/12/DVS04290.jpeg?w=800&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261119074933im_/https:/thecollectivehk.com/wp-content/uploads/2024/12/DVS04290.jpeg?w=800&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261119074933im_/https:/thecollectivehk.com/wp-content/uploads/2024/12/DVS04931.jpeg?w=800&quality=70"></div>
 
@@ -2250,7 +2124,7 @@ Kent 續指，打從修例公布，家人已勸他不要再從事動物救援，
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261119074933im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261119074933im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=75"></div>
 
 標籤：圖輯、第 77 屆加拿大陣亡將士追思儀式、香港保衛戰
 
@@ -2312,6 +2186,102 @@ Kent 續指，打從修例公布，家人已勸他不要再從事動物救援，
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：圖輯、宏福苑、宏福苑大火一年
+
+
+---
+### 圖輯｜青山醫院開放日
+
+*2026-12-06 07:24｜集誌社記者*
+
+青山醫院周六（5日）再辦開放日，慶祝成立65周年，對上一次開放日，已是十年前。現場人頭湧湧，早上開門前，人龍一度排至附近的屯門醫院康復大樓，全日錄得 1.8萬人次「入院」參觀。青山醫院 1961年啟用，是本港歷史最悠久的精神科專科醫院，開放日以「抗逆．共融」為主題。院方開放四個區域共七項設施，包括成人復康病房及腦神經調節治療中心等，由醫護人員帶領導賞團講解醫院運作，並設五大遊戲區及合作機構攤位遊戲。精神健康體驗館設 VR 虛擬實境及互動裝置，讓市民體驗抑鬱症、精神分裂症的幻聽等徵狀，並展示約束衣的演變等，約束衣是醫院處理失控病人的「最後措施」，限制病人活動，防止他們干擾維生儀器及治療等，使用約束衣，必須經醫生處方，約束時間以最短為佳。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-1.jpeg?w=800&quality=70"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-2.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-3.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-4.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-5.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-7.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-8.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-9.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-10.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-12.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-13.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-17.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-18.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-20.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-21.jpeg?w=800&quality=55"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-22.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261205_CastlePeakHospital-2000-x-1333-%E5%83%8F%E7%B4%A0-23.jpeg?w=800&quality=75"></div>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040939im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+
+標籤：圖輯、青山醫院
+
+
+---
+### 突發．大埔困𨋢｜通往廣福休憩處天橋困𨋢　龍舟隊 12 大隻佬被困　獲救後多謝消防員
+
+*2026-12-04 23:28｜更新：2026-12-05 15:46｜集誌社記者*
+
+今日（4日）晚上約 9 時 40 分，通往廣福休憩處天橋，一部升降機發生故障，12 名龍舟隊成員，連人帶槳被困在頰窄的升降機內，或許剛扒完龍舟，被困𨋢內的大男人，部分赤膊相對。消防員到場後，曾打開升降機的操控版面，但未能成功「開𨋢」，後來召喚維修人員到場，終於成功「開鎖」，被困的人士安全返回地面，他們出來時，對消防員說多謝、辛苦了。升降機資料顯示，可負重 900 kg ，約載 12 人，每逢周四保養維修。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261204_TaiPoElevator-10-1024x683.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261204_TaiPoElevator-09-1024x683.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261204_TaiPoElevator-14-1024x683.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261204_TaiPoElevator-19-1024x683.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261204_TaiPoElevator-20-1024x683.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261204_TaiPoElevator-23-1024x683.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261204_TaiPoElevator-25-1024x683.jpeg?w=800&quality=75"></div>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="http://web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237-1-500x237.png?v=1793237070"></div>
+
+標籤：困𨋢、大埔
+
+
+---
+### 聚焦．Podcast｜35 分鐘回顧　悼宏福苑後續　食環蛇王　蔡天鳳案裁決　台灣九合一選舉
+
+*2026-12-05 01:00｜更新：2026-12-05 13:05｜集誌社記者*
+
+大批市民過去一個星期繼續到廣福休憩處獻花，悼念大埔宏福苑大火一年，災民、義工和政府，對鮮花放何處有不同的看法，阿妙綜合各方說法，了解為何意見有大不同。政府在宏福苑大火一年後，公布上樓新安排，但不是人人馬上有份，有居民希望政府可以公平對待。阿妙亦綜合不同居民對 Now新聞台抽走宏福苑專輯的看法。此外，阿妙歸納食環「13 蛇王」事件重點，訪問公務員工會代表，分析署方今次的處理，為何與以往不同。蔡天鳳案有裁決，阿妙綜合判刑重點，庭上庭外情況等多角度的消息。《集誌社》早前派人到台北，採訪九合一選舉，訪問在台港人，講述「洋流」的威力，以及他們對選舉結果的感受。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208021852im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+
+標籤：Podcast、九合一選舉、宏福苑、聚焦一周、食環蛇王

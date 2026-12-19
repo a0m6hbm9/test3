@@ -1,8 +1,80 @@
+### 联合国难民署：今年逾9万名苏丹难民逃往查德
+
+*2026-12-19 13:20｜更新：2026-12-19 13:40｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92571905.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社加彭自由市18日电） 联合国难民署（UNHCR）今天表示，今年已有超过9万人逃离战火蹂躏的苏丹，前往邻国查德。该署并赞扬查德当局持续开放边境。
+
+自2023年以来，苏丹政府军与准军事组织「快速支援部队」（Rapid Support Forces，RSF）之间的内战，已造成超过20万人死亡，并迫使数百万人流离失所。
+
+联合国难民署负责救援行动的助理高级专员贾西亚（Anton Leis Garcia）在声明中表示：「查德仍处于全球最大规模流离失所危机的最前线。」
+
+他补充说：「仅今年一年，就有超过9万名难民越境进入查德，其中大多是妇女和女孩。」
+
+贾西亚刚走访查德与苏丹边境。他赞扬「查德政府与人民，尽管公共服务承受压力、资源有限，仍持续开放边境，维护难民寻求庇护的权利」。
+
+他并表示，查德的包容性政策正协助难民融入当地并提供公共服务。目前近3000名难民教师在教室任教，另有超过300名难民医疗工作者协助提供医疗照护。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 德国高速列车与汽车平交道相撞　造成2人死亡
+
+*2026-12-19 13:05｜更新：2026-12-19 13:40｜SWI swissinfo.ch*
+
+德国高速列车与汽车平交道相撞 造成2人死亡
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92571919.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社柏林19日电） 德国警方今天表示，一列高速列车在首都柏林附近的波茨坦市（Potsdam）一处平交道与一辆汽车相撞，造成2人死亡。
+
+警方表示，2名死者均为汽车乘客，列车上所有乘客均未受伤。
+
+德国东西交通动脉、连接柏林与汉诺威（Hanover）的繁忙铁路主干线正在进行整修，列车因此改道行驶，事故就发生在改道路线上。事故原因尚待厘清。
+
+警方发言人表示，改道路线已封闭，预估需要「几天」才能恢复通车。
+
+耶诞假期将至，许多德国人搭乘列车返乡与家人团聚；这条途经汉诺威、连接柏林与德国西部的铁路线是热门交通路线。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 法新社分析：荷莫兹海峡船只遇袭非触雷所致
+
+*2026-12-19 12:50｜更新：2026-12-19 13:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92571787.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社伦敦19日电） 根据航运业消息人士、专家及法新社分析，伊朗一再声称船只在荷莫兹海峡触及水雷，这样的说法似乎缺乏事实根据；相关证据反而显示，船只是遭到无人机及飞弹攻击。
+
+自2月28日中东战争爆发以来，伊朗一直试图透过攻击未依照德黑兰核准航线航行的船只，掌控对波斯湾能源运输至关重要的荷莫兹海峡（Strait of Hormuz）。不过近几个月来，伊朗经常宣称船只受损是水雷所致。
+
+法新社检视了约200起攻击事件的通报纪录，但没有任何一份提到船只触及水雷。
+
+海事安全专家表示，这些攻击造成的损害也与水雷爆炸的情况不符。他们认为，德黑兰声称海面下潜藏危险，可能是为了让航运公司产生疑虑，担忧在美国保护下改走其他航线通过海峡的安全性。
+
+自10月以来，随着船只开始改走沿着阿曼海岸的南部航线，海峡内的船舶交通量增加，攻击事件也攀升至平均每天1起；先前的频率约为每3天1起。
+
+法新社分析伊朗伊斯兰革命卫队（IRGC）的声明发现，过去3个月来，革命卫队超过40次将船舶受损事件归咎于水雷，而非承认发动攻击。
+
+然而，航运业消息人士及专家指出，船只触雷的情况根本没有发生。
+
+国际独立油轮船东协会（Intertanko）、劳合社市场协会（Lloyd’s Market Association）及印度海员前进工会（FSUI）均向法新社表示，曾有船只通报遭飞弹和无人机攻击，但未提及水雷。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 统计：中东战争爆发以来 荷莫兹海峡周边发生逾200起商船遇袭事件
 
 *2026-12-19 08:05｜更新：2026-12-19 08:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92571109.jpg%3Fver%3Da44906e5&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92571109.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎18日电） 法新社汇整的事故通报资料显示，自中东战争爆发以来，荷莫兹海峡（Strait of Hormuz）及周边海域已发生至少200起经确认的商船遇袭事件。
 
@@ -34,7 +106,7 @@
 
 北海道规模7.2强震后 日本警告仍有地震风险
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92571095.jpg%3Fver%3D3c8558c6&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92571095.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京19日电） 日本北海道东方外海昨天发生规模7.2强震，虽未造成灾损，日本当局今天警告民众，仍有可能发生进一步的大规模地震。
 
@@ -54,7 +126,7 @@
 
 *2026-12-19 07:35｜更新：2026-12-19 08:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570977.jpg%3Fver%3Dc651e6f8&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570977.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基多18日电） 南美洲国家厄瓜多持续受到圣婴现象影响，当地紧急救援单位表示，西部城镇圣维森特及曼塔今天遭受强烈洪水侵袭，至少造成11人死亡，另有12人失踪。
 
@@ -76,7 +148,7 @@
 
 *2026-12-19 07:20｜更新：2026-12-19 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570889.jpg%3Fver%3D45ad1a1a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570889.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎18日电） 法国国会今天完成2027年国家预算案的立法程序。在此之前，极左派提出的4项不信任动议未能获得足够票数支持而闯关失败。
 
@@ -106,7 +178,7 @@
 
 *2026-12-19 07:05｜更新：2026-12-19 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570917.jpg%3Fver%3D87070e74&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570917.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约18日电） 美国检方表示，一名美军士兵因押注委内瑞拉前总统马杜洛（Nicolas Maduro）在今年一场军事突袭中遭推翻，获利40万美元，今天经陪审团裁定有罪。这名士兵也参与执行这场行动。 范戴克（Gannon Ken van Dyke）是美军特种部队的资深士兵，参与策划及执行1月那场震撼各界的行动，将马杜洛（Nicolas Maduro）及其妻子带往美国受审。
 
@@ -126,7 +198,7 @@
 
 *2026-12-19 07:05｜更新：2026-12-19 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570903.jpg%3Fver%3D05e59498&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570903.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州棕榈滩18日电） 外界盛传美国可能会对古巴采取军事行动，美国总统川普今天表示，未来2年内古巴将发生「非常戏剧性且正面的事情」。
 
@@ -152,7 +224,7 @@
 
 *2026-12-19 06:35｜更新：2026-12-19 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570774.jpg%3Fver%3Dbbf69413&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570774.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿18日电） 美国国务院今天表示，居住在美国但未取得永久居留权的索马利亚难民可能遭到遣返，因为他们「对外交政策造成严重不利后果」。
 
@@ -176,7 +248,7 @@
 
 *2026-12-19 06:35｜更新：2026-12-19 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570788.jpg%3Fver%3De9a1b02b&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570788.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎19日电） 法国今天部署大批维安人力，以因应新一波抗议活动，担忧在耶诞节采购潮的最后一个周末，两个月前震撼全法的暴动与抢劫事件恐将重演。
 
@@ -206,7 +278,7 @@
 
 *2026-12-19 05:35｜更新：2026-12-19 06:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570704.jpg%3Fver%3De82fe955&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570704.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约联合国总部18日电） 联合国安理会今天同意，驻黎巴嫩维和部队在2027年底前分阶段撤离完成之前，可继续执行部分任务。
 
@@ -252,7 +324,7 @@ UNIFIL长期扮演以色列与黎巴嫩之间的缓冲角色，但仍未能阻�
 
 *2026-12-19 05:35｜更新：2026-12-19 06:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570690.jpg%3Fver%3Dbfec1f7a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570690.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社柏林18日电） 德国今天表示，已签署协议收购主力战车制造商KNDS防务集团的50%股份，使德国政府在KNDS的持股比例与法国政府平起平坐。
 
@@ -280,7 +352,7 @@ KNDS成立于2015年，是由法国国营企业Nexter与德国企业克劳斯-�
 
 *2026-12-19 03:05｜更新：2026-12-19 03:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570615.jpg%3Fver%3D39e53cd3&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570615.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约18日电） 美国联合健康保险公司（UnitedHealthcare）执行长汤普森（Brian Thompson）2024年在纽约曼哈顿遭当街枪杀，犯嫌曼吉昂（Luigi Mangione）今天因2项跟踪致死罪名遭判处425个月联邦徒刑。这起命案凸显美国民众对医疗保险制度的深层不满。
 
@@ -300,7 +372,7 @@ KNDS成立于2015年，是由法国国营企业Nexter与德国企业克劳斯-�
 
 *2026-12-19 03:05｜更新：2026-12-19 03:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570629.jpg%3Fver%3D798e6dbc&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570629.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿18日电） 美国联邦法官今天裁定，川普政府不得在古巴关达那摩湾（Guantanamo Bay）美国海军基地，拘留等待遣返的无证移民。
 
@@ -324,7 +396,7 @@ KNDS成立于2015年，是由法国国营企业Nexter与德国企业克劳斯-�
 
 *2026-12-18 21:50｜更新：2026-12-18 22:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570410.jpg%3Fver%3D29d7e6e7&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570410.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿18日电） 美国联邦参议院民主党领袖舒默（Chuck Schumer）今天承诺，民主党将致力于降低一般美国民众的生活成本、遏止普遍不受欢迎的伊朗战争，并对人工智慧（AI）设下限制，同时公布新一届国会的施政优先事项。
 
@@ -1105,119 +1177,3 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 美国政府于今年11月下旬将Megaspeed列入贸易黑名单，禁止这家公司在未取得许可的情况下采购先进晶片。
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 瑞士联邦最高法院裁定一名儿童须从瑞士返回意大利
-
-*2026-12-17 13:00｜更新：2026-12-17 14:04｜SWI swissinfo.ch*
-
-瑞士 联邦最高法院近日裁定，将一名五岁儿童送回意大利，涉及父母分居后的跨境子女监护权争议。判决再次引发对跨境家庭纠纷中父母监护权、儿童最大利益及亲子关系保护的关注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fd1baf84c1bd3e12c133c0bce867adec44c1fb7a9-92546346.jpg%3Fver%3Da6ed3a7c&q=75" alt="联邦法院下令将一名儿童送回意大利"></div><p align="center"><em>联邦法院下令将一名儿童送回意大利</em></p>
-
-瑞士联邦最高法院裁定将一名儿童送回意大利。 Keystone-SDA
-
-这对未婚父母此前一直在意大利共同生活，直至双方分开。分居后，母亲获得了孩子的监护权，但此后曾多次未经父亲同意，带着孩子迁居国外。父亲随后在相关国家启动子女返还程序，并得到各国法院的支持。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2018%2F08%2F3925a109db3208b10097fd0f0e6aa9dd-arguing-1296392_1280-data.png%3Fver%3D266069ec&q=75" alt="silhoutte couple arguint"></div><p align="center"><em>silhoutte couple arguint</em></p>
-
-此内容发布于 2018年08月29日 虽然瑞士的跨国婚姻数量不断上升，但它们并没有因此对离婚“免疫”。跨国夫妻的失败可能性会不会更大？瑞士资讯swissinfo.ch向读者与专家提出了这个问题。
-
-在本次诉讼中，母亲向瑞士联邦最高法院提起上诉，使孩子返回意大利的程序暂时受阻。
-
-经过长时间审议，联邦最高法院最终驳回了母亲的上诉，维持下级法院的裁决，同时对判决的执行环节进行了明确和补充，完善了相关执行措施，以确保孩子在返回意大利时不会因为与母亲分离而受到伤害。值得注意的是，孩子已经有两年没有见过父亲。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
-
-相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
-
-您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
-
-请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
-
-
----
-### 英国央行维持利率不变　出乎外界预料
-
-*2026-12-17 12:50｜更新：2026-12-17 13:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92560725.jpg%3Fver%3D71ab5703&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社伦敦17日电） 英国近来能源价格下跌缓解通膨升温疑虑后，英国央行英格兰银行（BOE）今天宣布维持基准利率在4%不变，出乎外界预料。若通膨压力加剧，央行可能在明年2月政策会议决议升息。
-
-央行此举使市场大感意外，许多经济学家原先预期，央行继11月升息后，本月将再度调升基准利率1码（0.25个百分点）至4.25%。
-
-BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%不动，央行总裁贝里（Andrew Bailey）投票支持暂缓升息。 央行决策官员过去数月一直担心伊朗战事可能引发通膨升温。美国与以色列2月28日联手空袭伊朗，造成石油和天然气价格一度飙涨。
-
-不过，随着能源价格在过去几周回落，部分担忧情绪已缓解。央行指出，迹象显示中东战事推升能源价格上涨引发的连锁反应尚属有限。
-
-央行强调，若通膨压力加剧，明年2月召开决策会议时可能就会升息。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 印度东部煤矿爆炸增至33死　数十名矿工仍受困地下坑道
-
-*2026-12-17 12:50｜更新：2026-12-17 13:05｜SWI swissinfo.ch*
-
-印度东部煤矿爆炸增至33死 数十名矿工仍受困地下坑道
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92560709.jpg%3Fver%3D206b334d&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社阿散索尔17日电） 印度东部一处煤矿近日发生爆炸，救难人员今天在煤矿地底发现更多遗体后，相关当局官员表示，截至目前的死亡总数已经攀升至33人，还有数十位矿工受困地下。 法新社报导，印度东部西孟加拉邦（West Bengal）奇纳库里（Chinakuri）煤矿13日晚间在开采过程中，甲烷气体累积引发爆炸，造成58名工人受困地底深处。
-
-救难工作负责人巴纳吉（Keshab Banerjee）今天说，先前已从矿坑移出18具遗体、救出3名生还者，「搜救团队又发现15具遗体」。
-
-印度搜救团队今天在有毒气体与不断崩落碎石之中艰难救援，寻找幸存者的希望逐渐渺茫。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 菲律宾副总统萨拉．杜特蒂遭弹劾定罪　失去担任公职资格
-
-*2026-12-17 11:20｜更新：2026-12-17 11:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92559901.jpg%3Fver%3Dca096f74&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社马尼拉17日电） 菲律宾参议院今天表决通过，判定副总统萨拉．杜特蒂拥有来源不明财富的指控成立，将她免职，并永久禁止她担任公职，对她角逐2028年总统大位的抱负造成致命打击。
-
-法新社报导，参议院弹劾法庭针对萨拉．杜特蒂（Sara Duterte）财产来源不明的指控，达到认定有罪所需的14票门槛，让她从权力高峰骤然殒落。
-
-萨拉．杜特蒂也成为菲国历史上首位遭弹劾定罪的副总统。
-
-众议院今年5月表决通过弹劾前总统杜特蒂（Rodrigo Duterte）之女━萨拉．杜特蒂，指控她涉及贿赂、滥用资金、财产来源不明，以及密谋暗杀昔日盟友、总统小马可仕（Ferdinand Marcos），并将弹劾案送交参议院。
-
-这项案件在参议院审理期间，检方随后撤回其余所有指控，仅保留财产来源不明一项，并表示此举旨在加快审理进度。
-
-萨拉被控拥有至少8亿1700多万披索（约新台币4亿2193万元）来源不明财富。不过，她在宣誓作证时，否认这项指控。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 巴基斯坦南部汽车坠入运河　一家10人死亡
-
-*2026-12-17 11:20｜更新：2026-12-17 11:36｜SWI swissinfo.ch*
-
-巴基斯坦南部汽车坠入运河 一家10人死亡
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92559929.jpg%3Fver%3D54fdee39&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社伊斯兰马巴德17日电） 巴基斯坦警方今天表示，国内南部发生汽车坠入运河事故，造成来自同一家庭的7名孩童和3位成年人溺毙。
-
-巴基斯坦高速公路警方发言人告诉法新社，南部信德省（Sindh）昨天有一辆汽车在行驶时，驾驶失去对车辆的控制而冲入运河，导致2名男子、1位女子及7名孩童死亡。
-
-该发言人还说，警方与救援人员将车辆和车内乘客从水中救出，送到附近一处医疗院所后，医师宣告他们不治。
-
-死者遗体已经运往信德省大城海德拉巴（Hyderabad），丧礼预定于当地举行。
-
-交通法规执行不力、超速、道路安全标准低落及危险驾驶行为，使巴基斯坦交通事故时有所闻。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。

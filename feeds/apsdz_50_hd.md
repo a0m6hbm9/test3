@@ -1,14 +1,12 @@
-### 共和国总统为第34届阿尔及利亚国家产品博览会举行开幕仪式
+### 共和国总统赞赏阿尔及利亚在各工业领域及技术创新方面取得的水平
 
-*2026-12-17*
+*2026-12-19*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Feb1c85aba87c9365b1cc4da257410356.webp&q=75"></div>
+共和国总统赞赏阿尔及利亚在各工业领域及技术创新方面取得的水平
 
-共和国总统为第34届阿尔及利亚国家产品博览会举行开幕仪式
+2026年十二月19日 周六 14:38
 
-2026年十二月17日 周四 18:35
-
-阿尔及尔——阿尔及利亚共和国总统阿卜杜勒马吉德·特本于周四下午为第34届阿尔及利亚国家产品博览会举行开幕仪式。本届博览会以“今日生产，创造明日阿尔及利亚”为主题。
+阿尔及尔——阿尔及利亚共和国总统阿卜杜勒马吉德·特本（Abdelmadjid Tebboune）赞赏阿尔及利亚在各工业领域取得的显著进展，以及国家在工业化和创新——尤其是新技术——方面所具备的能力，并强调本国企业必须继续努力，以强化国内生产并提高本土化率。
 
 
 ---
@@ -134,11 +132,25 @@
 
 
 ---
+### 共和国总统为第34届阿尔及利亚国家产品博览会举行开幕仪式
+
+*2026-12-17*
+
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/eb1c85aba87c9365b1cc4da257410356.webp?w=1200&ssl=1&quality=75"></div>
+
+共和国总统为第34届阿尔及利亚国家产品博览会举行开幕仪式
+
+2026年十二月17日 周四 18:35
+
+阿尔及尔——阿尔及利亚共和国总统阿卜杜勒马吉德·特本于周四下午为第34届阿尔及利亚国家产品博览会举行开幕仪式。本届博览会以“今日生产，创造明日阿尔及利亚”为主题。
+
+
+---
 ### 共和国总统抵达展览宫，出席并为第34届阿尔及利亚国家产品博览会举行开幕仪式
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3595826112d5661c1076b15eb1a53d3f.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/3595826112d5661c1076b15eb1a53d3f.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统抵达展览宫，出席并为第34届阿尔及利亚国家产品博览会举行开幕仪式
 
@@ -152,7 +164,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F39863786f17be2ec8fe81da6c87158e0.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/39863786f17be2ec8fe81da6c87158e0.webp?w=1200&ssl=1&quality=75"></div>
 
 2027年：阿尔及利亚经济转型进程中的关键之年
 
@@ -166,7 +178,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fe1e60c5b497940b262311d5401803534.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/e1e60c5b497940b262311d5401803534.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统强调青年在国家革新与管理现代化进程中的作用
 
@@ -180,7 +192,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0cd72fdce7e2595aad75141940a22c0e.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/0cd72fdce7e2595aad75141940a22c0e.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及利亚将不承办2027年和2028年非洲国家杯足球赛
 
@@ -194,24 +206,10 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb990eb1e119abbf675871b75542c0bb0.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/b990eb1e119abbf675871b75542c0bb0.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统强调发挥旅居海外的阿尔及利亚人才优势的重要性
 
 2026年十二月17日 周四 11:04
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生强调，发挥旅居海外的阿尔及利亚科学人才优势，并充分利用他们的经验与专有技术服务于国家发展具有重要意义。
-
-
----
-### 国家矿业项目是构建生产型和多元化国民经济的基本支柱
-
-*2026-12-17*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ffff97027cd7e034cde6d809156356f07.webp&q=75"></div>
-
-国家矿业项目是构建生产型和多元化国民经济的基本支柱
-
-2026年十二月17日 周四 10:47
-
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生强调了阿尔及利亚启动的重大矿业项目的重要性，例如加拉·吉比拉特（Gara Djebilet）铁矿以及铁、磷酸盐和锂的加工转化项目，指出这些项目构成了构建生产型和多元化国民经济的基本支柱。
