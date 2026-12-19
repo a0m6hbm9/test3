@@ -2138,7 +2138,7 @@
 
 预计2027年越南汽车市场将继续扩大，并加速向节能车型转型。然而，实际增长空间仍将在很大程度上取决于市场购买力、利率水平、电动车配套基础设施以及各品牌的长期竞争力。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-53-51.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-7-53-51.png?w=800&ssl=1&quality=1" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div>
 
 越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
 
@@ -2490,7 +2490,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 她希望，大会提出的意见建议得到充分吸纳，并转化为切实可行的行动计划和合作机制。尽管长期在海外生活和工作，她始终希望与祖国保持紧密联系，发挥自身知识和经验，为国家发展作出贡献。(完)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F316-7-54-13.jpg&q=75" alt="2027 APEC 越南年 ：在华越南青年知识分子愿为会议成功举办贡献力量"></div><p align="center"><em>2027 APEC 越南年 ：在华越南青年知识分子愿为会议成功举办贡献力量</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-54-13.jpg?w=800&ssl=1&quality=75" alt="2027 APEC 越南年 ：在华越南青年知识分子愿为会议成功举办贡献力量"></div><p align="center"><em>2027 APEC 越南年 ：在华越南青年知识分子愿为会议成功举办贡献力量</em></p>
 
 2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
 
@@ -2498,15 +2498,15 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-22-25-20.png&q=75" alt="越南留华青年知识分子网络正式成立"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F11-7-41-6.jpg&q=75" alt="越中鲜果供应链对接论坛为双方企业创造洽谈平台"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/01/11-7-41-6.jpg?w=800&ssl=1&quality=75" alt="越中鲜果供应链对接论坛为双方企业创造洽谈平台"></div>
 
 越中鲜果供应链对接论坛为双方企业创造洽谈平台
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F27%2Fpotal-canh-sat-bien-viet-nam-va-trung-quoc-cung-xay-dung-mot-vung-bien-hoa-binh-on-dinh-ton-trong-phap-luat-918173827-21-5-56.png&q=75" alt="越中海警携手建设和平、稳定、尊重法律的海域"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/27/potal-canh-sat-bien-viet-nam-va-trung-quoc-cung-xay-dung-mot-vung-bien-hoa-binh-on-dinh-ton-trong-phap-luat-918173827-21-5-56.png?w=800&ssl=1&quality=1" alt="越中海警携手建设和平、稳定、尊重法律的海域"></div>
 
 越中海警携手建设和平、稳定、尊重法律的海域
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F18%2Fpotal-nam-bat-cac-co-hoi-lon-cho-hop-tac-trung-viet-nham-thuc-day-xay-dung-cong-dong-chau-a-thai-binh-duong-916167518-21-41-39.png&q=75" alt="抓住中越合作大机遇，促进亚太共同体建设"></div><p align="center"><em>抓住中越合作大机遇，促进亚太共同体建设</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/18/potal-nam-bat-cac-co-hoi-lon-cho-hop-tac-trung-viet-nham-thuc-day-xay-dung-cong-dong-chau-a-thai-binh-duong-916167518-21-41-39.png?w=800&ssl=1&quality=70" alt="抓住中越合作大机遇，促进亚太共同体建设"></div><p align="center"><em>抓住中越合作大机遇，促进亚太共同体建设</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F2aoborc6czosrykadcy8qw5aoyeom8npttfu7rzu17-13-21-15.jpg&q=75" alt="连接越中传媒的数字之桥"></div><p align="center"><em>连接越中传媒的数字之桥</em></p>
 

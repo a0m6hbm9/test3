@@ -474,45 +474,53 @@
 
 
 ---
-### 吉尔吉斯斯坦主枞树将于12月15日在阿拉套广场点亮
+### 吉尔吉斯斯坦猎杀一只狼奖励6000索姆，一只豺奖励2000索姆
 
-*2026-12-09 14:58*
+*2026-12-10 15:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__MrBl7hu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__jr5HhTd.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-吉尔吉斯斯坦主枞树将于12月15日在阿拉套广场点亮
+吉尔吉斯斯坦猎杀一只狼奖励6000索姆，一只豺奖励2000索姆
 
-据比什凯克市政府消息，12月15日18:30，比什凯克阿拉套广场将举行全国主枞树点灯仪式。
+据吉尔吉斯斯坦自然资源、生态和技术监督部消息，吉尔吉斯斯坦向猎人发放奖励，猎杀一只狼奖励6000索姆，猎杀一只豺奖励2000索姆。
 
-据市政府消息，节日活动将于17:30以“吉尔吉斯斯坦旋律”广播电台音乐会开始。
+（比什凯克，12月10日，卡巴尔通讯社）
 
-18:30，市民和首都宾客将迎来枞树点灯和由比什凯克市政府文化局组织的新年音乐会。国内流行明星、舞蹈团体和音乐组合将登台演出。
+据该部说明，为领取奖励，猎人需向自然资源部相关地区管理局提交证明猎杀动物事实的文件。所提交文件由地方国家行政当局专门委员会按既定程序审议。
 
-比什凯克如何点亮全国主新年枞树——卡巴尔通讯社图片报道
+该部每年从专项资金中安排600万索姆，用于向猎人发放猎杀狼和豺的奖励，以及开展调控其数量的措施。2026年，猎杀狼和豺的猎人奖励已在此项资金规定范围内全额发放。
 
-比什凯克12月15日因点亮新年枞树将封闭多条道路
+同时，猎人提交文件仍在继续。对按规定程序提交文件的奖励发放将于2027年初利用相应年度预算资金进行。
 
 
 ---
-### 吉尔吉斯斯坦将扩大与阿塞拜疆投资者合作项目
+### 吉总统签署关于在马纳斯市建立金融经济中心的命令
 
-*2026-12-09 14:50*
+*2026-12-17 15:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__qVDxK6t.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__0aTpBDD.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
-（比什凯克，12月9日，卡巴尔通讯社） 据吉尔吉斯斯坦总统下属国家投资署消息，吉尔吉斯斯坦与阿塞拜疆讨论了在工业、能源、医疗卫生和农业领域吸引新投资和实施联合项目的问题。
+（比什凯克，12月17日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，总统萨德尔·扎帕罗夫签署了《关于在马纳斯市建立“马纳斯经济中心”金融经济中心的命令》。
 
-12月9日，国家投资署署长拉夫尚别克·萨比罗夫与阿塞拜疆—吉尔吉斯斯坦发展基金董事会联合主席伊格巴尔·巴巴耶夫讨论了双边投资合作问题。
+根据命令，为将马纳斯市打造为吉尔吉斯共和国经济中心之一、发展其交通物流和投资潜力、为吸引国内外投资创造有利条件、发展金融和企业活动，依据吉尔吉斯共和国宪法第66条、第71条，决定：
 
-会谈中，萨比罗夫指出该基金支持吉尔吉斯斯坦一系列项目的成果，包括楚河州列宁村缝纫生产（创造约300个就业岗位）、“比什凯克”自由经济区地毯生产、奥什医疗诊所建设，以及伊塞克湖州9.5兆瓦和奥什州5.4兆瓦两座小型水电站。
+在现区域机场“贾拉拉巴德”（位于马纳斯市）机场业务搬迁至新机场后，在其区域内建立“马纳斯经济中心”金融经济中心（以下简称中心）。
 
-此外，该基金还支持伊塞克湖州沙棘种植和加工项目，产品有望出口欧洲市场。
+吉尔吉斯共和国总统特别任务特使负责总体协调国家机关在建立和发展“马纳斯经济中心”金融经济中心方面的工作，包括协调本命令第3条规定措施的执行，并向吉尔吉斯共和国总统报告执行进展。
 
-萨比罗夫表示：“支持的项目有助于创造就业岗位、发展各地区、增强国家生产和能源潜力。我相信，进一步扩大基金投资组合并吸引新的阿塞拜疆投资者，将能够实施更多互利倡议。”
+——对现区域机场“贾拉拉巴德”的地块、建筑物、构筑物及其他财产进行清查，确定相关对象的面积、边界、法律地位和归属；
 
-鉴于伊格巴尔·巴巴耶夫任期结束，萨比罗夫感谢其为发展吉阿合作和加强投资联系所作的贡献。
+——结合新机场建设完工和投运以及机场业务搬迁，就现区域机场“贾拉拉巴德”区域腾退程序和期限准备建议；
 
-双方确认有意继续对话并进一步扩大两国投资伙伴关系。
+——制定并批准中心建立和发展构想，规定其主要活动方向、构想实施阶段、中心管理程序、融资和吸引投资机制（包括考虑采用公私伙伴关系的可能性）以及预期成果；
+
+——确保编制中心区域综合开发建议，包括布局金融、商务、商业、住宅和社会设施，以及根据吉尔吉斯共和国土地和城市规划立法要求发展必要工程和交通基础设施；
+
+——研究为吸引投资、发展银行、投资、保险、交易所、咨询及其他金融经济活动创造有利条件的问题，包括建立和运营交易所平台的可能性，以及根据吉尔吉斯共和国立法设立特别法律制度并提供税收和其他优惠的适当性；
+
+3）在2027年12月31日前制定并批准马纳斯市至2050年社会经济发展构想，规定城市发展优先方向、实施阶段、目标指标以及将马纳斯市打造为吉尔吉斯共和国经济中心之一的措施；
+
+4）在现区域机场“贾拉拉巴德”机场业务终止后，确保按吉尔吉斯共和国立法规定程序解决相关地块和不动产对象移交及进一步用于建立中心的问题。
 
 
 ---
@@ -538,47 +546,25 @@
 
 
 ---
-### 吉尔吉斯斯坦将引入企业行政成本统一评估程序
+### 扎帕罗夫：吉尔吉斯斯坦电力短缺达40亿千瓦时
 
-*2026-12-15 13:59*
+*2026-12-14 15:33*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__eAwffGN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__YlWKx5q.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-（比什凯克，12月15日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫主持了监测总统《关于进一步落实旨在提高吉尔吉斯共和国国家治理体系效率和去官僚化改革》命令执行情况跨部门委员会例行会议。
+扎帕罗夫：吉尔吉斯斯坦电力短缺达40亿千瓦时
 
-与会者讨论了提高国家治理效率、减少行政壁垒和发展数字解决方案的进一步措施。
-
-关键倡议之一是引入企业行政成本统一评估程序，规定采用统一方法识别和估算企业家因执行国家监管强制性要求而产生的成本。
-
-该倡议规定，对企业的每项新强制性要求都应伴随取消或简化现有要求，同时应规定可比或更大程度的行政成本削减。
-
-落实这些机制将防止企业监管负担进一步增加，并成为“监管断头台”改革框架内的最后阶段。
-
-此外，会议展示了 debur.gov.kg 平台，用于收集公民、企业代表、社会团体和其他利益相关方关于去官僚化的建议、倡议和诉求。
-
-会议成果是作出一系列指示，包括启动跨部门协作和数据交换试点项目以加强反垄断监管局能力；研究建立“Data Ashar”国家平台以系统化和存储社会学及分析研究的匿名数据。
-
-落实所通过的决定旨在减少企业行政负担、改善国家机关与公民和企业家的互动并提高国家服务质量。
-
-
----
-### 扎帕罗夫：吉尔吉斯斯坦预算从2450亿增至1.25万亿索姆
-
-*2026-12-15 08:34*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__AlDBzx6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-扎帕罗夫：吉尔吉斯斯坦预算从2450亿增至1.25万亿索姆
-
-吉尔吉斯斯坦总统萨德尔·扎帕罗夫在会见纳伦州朱姆加尔区居民时表示，吉尔吉斯斯坦合并预算从2021年的2450亿索姆增至目前的1.25万亿索姆。
+吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月14日在卡拉-克钦热电厂建设奠基胶囊安放仪式上表示，2026年吉尔吉斯斯坦电力短缺达40亿千瓦时。
 
 （比什凯克，12月14日，卡巴尔通讯社）
 
-据国家元首介绍，预算增长使得公路、学校和幼儿园、国家按揭公司系统下的多层住宅建设以及居民点清洁饮用水保障项目得以加快推进。
+据他介绍，为弥补电力缺口，国家不得不从邻国购电。
 
-体育经费五年增长三倍 从8亿增至25亿索姆
+扎帕罗夫解释说：“但必须考虑，邻国也在发展：那里在建设新企业、人口增长、电力需求上升。它们冬季用电也达到峰值，给能源系统造成负荷。高峰时段它们不仅无法向我们供电，自己还在大城市实施限制。因此在我们电力需求特别高的时段，无法从邻国进口电力。因此能源部门不得不在用电高峰时段临时限制消费功率。”
 
-“多尔多伊”市场纳税额从4亿增至9.5亿索姆
+然而，他指出，靠进口电力和实施临时限制永远无法解决这个问题。
+
+国家元首强调：“因此我们竭尽全力并开展具体工作，消除短缺原因并增加额外发电。希望未来几年我们将从能源进口国转变为能源出口国，而且出口绿色能源。”
 
 
 ---
@@ -608,35 +594,29 @@
 
 
 ---
-### 塔兰特·马梅托夫：“阿拉套度假区”将全年吸引游客到吉尔吉斯斯坦
+### 吉尔吉斯斯坦议长马尔伦·马马塔利耶夫在莫斯科会见俄罗斯总统弗拉基米尔·普京
 
-*2026-12-02 15:17*
+*2026-12-03 12:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__qMMTZuU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ECs4war.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-塔兰特·马梅托夫：“阿拉套度假区”将全年吸引游客到吉尔吉斯斯坦
+（比什凯克，12月3日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会新闻处消息，12月2日，最高议会议长马尔伦·马马塔利耶夫在莫斯科会见了俄罗斯联邦总统弗拉基米尔·普京。集体安全条约组织（集安组织）成员国议会议长也参加了会见。
 
-吉尔吉斯斯坦最高议会议员塔兰特·马梅托夫在项目一期开业仪式上向卡巴尔通讯社表示，山地滑雪场“阿拉套度假区”将成为吸引外国游客、推广吉尔吉斯斯坦旅游潜力和发展国家经济的重要动力。
+双方讨论了双边和多边关系发展，包括扩大集安组织框架内合作。
 
-据他介绍，该综合体主要特点之一是规模大且能够四季运营。
+弗拉基米尔·普京指出，吉尔吉斯斯坦总统萨德尔·扎帕罗夫特别重视数字化问题以及国家在该方向开展的工作。
 
-该议员表示：“‘阿拉套度假区’这样的旅游中心开业，我们深感自豪。我们坚信，未来它将吸引大量游客到吉尔吉斯斯坦，并在全世界推广我国。”
+马尔伦·马马塔利耶夫则强调，最高层和高层接触为双边合作发展提供重要动力。
 
-他强调，综合体滑雪道总长将达到250公里。同时，度假区不仅面向冬季休闲，还将在春、夏、秋三季接待游客。
+他说：“按照两国元首设定的节奏，议会间关系已达到全新水平。我想强调，我作为议长的首次正式访问正是对俄罗斯联邦进行的。”
 
-马梅托夫认为，这将增加全年旅游客流，让外国宾客了解吉尔吉斯斯坦自然风光，并为旅游业发展创造额外机会。
+对此，议长指出俄罗斯联邦会议国家杜马主席维亚切斯拉夫·沃洛金为发展和加强两国议会间联系作出重大贡献。
 
-该议员还指出，旅游业是国家关键经济潜力之一，项目实施将对经济发展作出重要贡献。
+此外，马尔伦·马马塔利耶夫强调集安组织议会大会理事会会议框架内的工作富有成效，指出就现实问题和大会进一步发展前景交换意见十分重要。
 
-他最后说：“我相信，正在建设的‘阿拉套度假区’将达到国际标准和世界水平。祝贺大家这一盛事，祝愿项目取得成功！”
+他表示相信，讨论中提出的方法和建议将为加强组织成员国之间的伙伴关系和同盟关系提供动力。
 
-朱马别科夫：“阿拉套度假区”将为各地区旅游业发展开辟新机遇
-
-“阿拉套度假区”开业活动将由3000名内务部人员保障安全
-
-“阿拉套度假区”在日尔加兰举行盛大开业活动——图片报道
-
-比什凯克设立观看著名“阿拉套度假区”开业直播区
+会见结束时，马尔伦·马马塔利耶夫感谢弗拉基米尔·普京在传统友好和建设性氛围中进行的富有内容和成效的交谈。
 
 
 ---
@@ -722,7 +702,7 @@
 
 *2026-12-17 08:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ppC9LdH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__ppC9LdH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦选手在塔什干亚洲击剑杯赛上夺得历史性金牌
 
@@ -1136,7 +1116,7 @@
 
 *2026-11-30 19:59*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F27815.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/27815.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，11月30日，卡巴尔通讯社）中国知名博主陶陶爱马（Taotaoaima）近日抵达吉尔吉斯斯坦，准备参加伊塞克湖旅游综合体“阿拉套度假区”的开业活动。她在社交媒体上的账号拥有约300万粉丝。吉尔吉斯斯坦总统办公厅信息政策局局长戴尔别克·奥伦别科夫在社交媒体上发布了这一消息。 他表示，届时还将有多位知名外国嘉宾和博主前来参加开业活动，他们发布的内容在国际上具有较高关注度。 奥伦别科夫指出，陶陶爱马以拍摄骑马表演视频而闻名。此前，这位博主曾通过Instagram与他取得联系，并表示自己一直梦想着到吉尔吉斯斯坦旅行，在这里拍摄有趣的视频。 陶陶爱马本人表示，这是她第一次来到吉尔吉斯斯坦，她早就希望能够到访这个国家。她说，自己通过互联网了解了许多有关吉尔吉斯斯坦的信息，这里的自然风光和山脉一直令她十分向往。 她表示：“我在中国有很多吉尔吉斯斯坦朋友，我们相处得很好。这次我想拍摄吉尔吉斯斯坦的马匹、金雕和美丽的自然风光，然后将视频分享到社交媒体上，让更多人了解这个国家，并来到这里旅游。” 奥伦别科夫表示，预计将有数十名外国博主参加“阿拉套度假区”开业活动，并向各自的国际受众介绍这一旅游综合体。
 
@@ -1226,7 +1206,7 @@
 
 *2026-12-16 16:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__T6Nyj3b.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__T6Nyj3b.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 奥伦别科夫：吉尔吉斯斯坦不久将成为缆车之国
 
@@ -1252,7 +1232,7 @@
 
 *2026-12-12 15:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Lf0zJUm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__Lf0zJUm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦拟将“阿拉套度假区”纳入欧亚山地度假区联盟
 
@@ -1448,7 +1428,7 @@
 
 *2026-12-14 15:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__hkQHW17.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__hkQHW17.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 库卢巴耶夫称纳米比亚是吉尔吉斯斯坦在非洲的可靠伙伴
 
@@ -1470,7 +1450,7 @@
 
 *2026-12-11 13:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__beZ6YcR.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__beZ6YcR.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦与葡萄牙外长讨论联合国安理会合作
 
@@ -1496,7 +1476,7 @@
 
 *2026-12-08 10:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__0oUUWIT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__0oUUWIT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦与法国将于2027年庆祝建交35周年
 
@@ -1518,7 +1498,7 @@
 
 *2026-12-08 08:14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__J9kdcWU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__J9kdcWU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦批准与法国关于文化中心的协定
 
@@ -1536,7 +1516,7 @@
 
 *2026-12-02 15:25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Df3xz9B.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__Df3xz9B.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦外长将赴瑞士出席欧安组织会议
 
@@ -1564,7 +1544,7 @@
 
 *2026-11-30 19:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__7LCNz2M.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__7LCNz2M.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦与乌兹别克斯坦继续在贾拉拉巴德州进行边界标定
 
@@ -1588,7 +1568,7 @@
 
 *2026-11-25 16:33*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__IJJnI2W.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__IJJnI2W.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，11月25日，卡巴尔通讯社） 吉尔吉斯共和国总统萨德尔·扎帕罗夫11月25日接受了联合王国驻吉尔吉斯斯坦大使文森特·索莱尔·杜卡尔递交的国书。
 
@@ -1620,7 +1600,7 @@
 
 *2026-11-25 11:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Z3bV4AI.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__Z3bV4AI.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦内务部长与乌兹别克斯坦大使讨论合作问题
 
@@ -1648,7 +1628,7 @@
 
 *2026-11-19 16:28*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ZKBBN9t.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__ZKBBN9t.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦与哈萨克斯坦讨论口岸现代化改造
 
@@ -1668,7 +1648,7 @@
 
 *2026-11-19 16:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__lOefZh3.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__lOefZh3.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦内务部新闻处消息，内务部副部长苏云别克·尼亚兹别科夫会见了蒙古驻吉尔吉斯斯坦大使德姆奇格·特格什扎尔嘎勒。
 
@@ -1688,7 +1668,7 @@
 
 *2026-11-13 13:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__MV68ais.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__MV68ais.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦与匈牙利在两国建交35周年前夕讨论合作
 
@@ -1720,7 +1700,7 @@
 
 *2026-11-09 11:17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__fUhuB7w.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__fUhuB7w.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 总统责成解决托克马克市一名女居民的住房问题
 
@@ -1738,7 +1718,7 @@
 
 *2026-11-05 10:53*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__b06UAGF.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__b06UAGF.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦与联合国亚太经社会委员会讨论发展地区交通与贸易互联互通
 
@@ -1762,7 +1742,7 @@
 
 *2026-11-03 17:59*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__L2ivdMH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__L2ivdMH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，11月3日，卡巴尔通讯社） 吉尔吉斯斯坦和格鲁吉亚计划在经济、能源、物流、旅游和投资领域加强合作。这一消息是在国家议会议长马尔连·马马塔利耶夫与对吉尔吉斯斯坦进行正式访问的格鲁吉亚议会议长沙尔瓦·帕普阿什维利的会晤中透露的。
 
@@ -1782,7 +1762,7 @@
 
 *2026-10-28 12:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__SCvd416.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__SCvd416.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦总结上合组织轮值主席国工作及中国领导人访问成果
 
@@ -1816,7 +1796,7 @@
 
 *2026-10-23 14:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__BnbCF0Q.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__BnbCF0Q.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦与乌兹别克斯坦扩大社会领域合作
 
@@ -1834,7 +1814,7 @@
 
 *2026-10-23 14:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__FPDdWlX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__FPDdWlX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，10月23日，卡巴尔通讯社） 10月22日，吉尔吉斯斯坦外交部长热恩别克·库鲁巴耶夫在巴统会见了格鲁吉亚副总理兼外交部长玛卡·博乔里什维利。
 
@@ -1854,7 +1834,7 @@
 
 *2026-10-23 14:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__UKXExRP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__UKXExRP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 热恩别克·库鲁巴耶夫抵达巴统出席“中亚—格鲁吉亚”外长会议
 
@@ -1886,7 +1866,7 @@
 
 *2026-10-15 09:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__E1Jlk37.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__E1Jlk37.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦外交部第一副部长阿塞因·伊萨耶夫会见了奥地利联邦国防部秘书长阿诺尔德·卡梅尔。
 
@@ -1912,7 +1892,7 @@
 
 *2026-10-12 09:07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__7qBKnRL.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__7qBKnRL.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦外交部谴责针对利雅得机场的袭击
 
@@ -1934,7 +1914,7 @@
 
 *2026-10-08 12:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__J84v09e.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__J84v09e.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦代表团参加中亚国家及阿塞拜疆外长会议
 
@@ -1962,7 +1942,7 @@
 
 *2026-10-02 17:13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F23820.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/23820.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 阿亚兹·巴耶托夫向联合国秘书长安东尼奥·古特雷斯递交国书
 
@@ -1988,7 +1968,7 @@
 
 *2026-10-02 12:11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F23792.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/23792.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦与土库曼斯坦将扩大投资领域合作
 
@@ -2016,7 +1996,7 @@
 
 *2026-10-02 12:03*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__FuHgjtU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__FuHgjtU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 在对加纳进行正式访问期间，吉尔吉斯斯坦外交部长热恩别克·库鲁巴耶夫与加纳总统约翰·德拉马尼·马哈马举行会晤。
 
@@ -2036,7 +2016,7 @@
 
 *2026-12-11 14:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__mWWprqJ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__mWWprqJ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月11日，卡巴尔通讯社） 据俄罗斯国立赫尔岑师范大学新闻处消息，吉尔吉斯斯坦作家钦吉斯·艾特玛托夫中心在圣彼得堡俄罗斯国立赫尔岑师范大学揭幕。
 
@@ -2058,7 +2038,7 @@
 
 *2026-12-11 14:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__W3yAf5X.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__W3yAf5X.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月11日，卡巴尔通讯社） 据吉尔吉斯斯坦文化、信息和青年政策部消息，加帕尔·艾季耶夫吉尔吉斯国家造型艺术博物馆宣布举办“橱柜里的博物馆”在线展览竞赛，吉尔吉斯斯坦民众可借此讲述家中珍藏的独特物品。
 
@@ -2080,7 +2060,7 @@
 
 *2026-12-07 18:14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Oqn06ya.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__Oqn06ya.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦文化部消息，2026年12月5日，俄罗斯莫斯科全俄展览中心（ВДНХ）园区内的吉尔吉斯斯坦展馆举行了《玛纳斯》史诗日纪念活动。
 
@@ -2102,7 +2082,7 @@
 
 *2026-12-07 17:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__cMHCpuA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__cMHCpuA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦批准与法国关于设立文化中心的协议
 
@@ -2120,7 +2100,7 @@
 
 *2026-12-04 15:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__89YbBT9.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__89YbBT9.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月4日，卡巴尔通讯社） 吉尔吉斯共和国国务秘书阿尔斯兰·科伊奇耶夫在“玛纳斯史诗日”国家活动上表示，《玛纳斯》史诗反映了吉尔吉斯斯坦人民的历史记忆、精神价值观和争取维护独立的斗争。
 
@@ -2142,7 +2122,7 @@
 
 *2026-12-01 15:19*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__1tMbRGP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__1tMbRGP.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 比什凯克橡树公园40座雕塑可通过二维码了解
 
@@ -2164,7 +2144,7 @@
 
 *2026-11-30 19:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F27796.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/27796.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 新年前夕，阿·马尔德巴耶夫吉尔吉斯斯坦国家学术歌剧与芭蕾舞剧院将上演备受期待的彼得·柴可夫斯基经典芭蕾舞剧《胡桃夹子》。
 
@@ -2188,7 +2168,7 @@
 
 *2026-11-30 19:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F27793.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/27793.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，11月30日，卡巴尔通讯社） 12月13日和20日，比什凯克将面向儿童及家庭观众免费放映四部伊朗动画电影。影片将以俄语播放，放映地点为恰·艾特玛托夫电影之家。
 
@@ -2214,7 +2194,7 @@
 
 *2026-11-27 11:01*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Fho4hKt.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__Fho4hKt.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦文化、信息和青年政策部消息，吉尔吉斯斯坦拍摄了体育题材剧情喜剧剧集《顶级联队》（Топ Юнайтед），讲述足球和一支青少年球队的故事。
 
@@ -2258,7 +2238,7 @@
 
 *2026-11-24 11:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__fwzjxji.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__fwzjxji.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 “吉尔吉斯斯坦文化之家”民族展在伊斯坦布尔开幕
 
@@ -2284,7 +2264,7 @@
 
 *2026-11-23 11:51*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__QbFl7qp.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__QbFl7qp.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，11月23日，卡巴尔通讯社） 据吉尔吉斯斯坦文化、信息和青年政策部消息，由文化、信息和青年政策部副部长阿斯卡拉利·马丹米诺夫率领的吉尔吉斯斯坦代表团参加了11月20日至22日在新德里举行的首届上海合作组织“文明对话”论坛。
 
@@ -2304,7 +2284,7 @@
 
 *2026-11-19 16:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__qE8m5gM.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__qE8m5gM.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 比什凯克庆祝作家兼剧作家阿比比拉·帕济洛夫70寿辰
 
@@ -2324,7 +2304,7 @@
 
 *2026-11-19 15:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__IzPZ5ec.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__IzPZ5ec.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 “苏莱曼-托奥”博物馆展出居民捐赠的历史展品
 
@@ -2348,7 +2328,7 @@
 
 *2026-11-18 13:14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__L5Hpzve.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__L5Hpzve.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦民族演员萝扎·阿马诺娃荣获国际艺术奖
 
@@ -2374,7 +2354,7 @@
 
 *2026-11-17 13:01*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ygBFcfB.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__ygBFcfB.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，11月17日，卡巴尔通讯社） 据吉尔吉斯斯坦文化、信息和青年政策部新闻中心消息，吉尔吉斯民族电影事业迎来成立85周年。多年来，本国电影已成为民族文化的重要组成部分，并获得国际认可。
 
@@ -2400,7 +2380,7 @@
 
 *2026-11-16 17:47*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__2VcVJZA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__2VcVJZA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，11月16日，卡巴尔通讯社） 比什凯克国家历史博物馆隆重举行传统“莱列克地毯”节展销会开幕式。这一独特文化盛会汇聚了来自巴特肯州莱列克区的约140名能工巧匠，她们将300余条独特的手工地毯带到了首都。
 

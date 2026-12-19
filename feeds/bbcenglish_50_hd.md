@@ -22,14 +22,6 @@ Before the sentence, Brian Thompson's family offered tearful testimony and Mangi
 
 
 ---
-### Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
-
-*2026-12-19 00:16*
-
-Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
-
-
----
 ### Married at First Sight UK cast members urge Ofcom to investigate show
 
 *2026-12-19 00:27*
@@ -54,11 +46,19 @@ Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives ev
 
 
 ---
+### Chinese premiere of Dune: Part Three cancelled
+
+*2026-12-19 08:04*
+
+Cinemas in several Chinese cities have also pulled advance screenings.
+
+
+---
 ### The best albums and songs of 2026
 
 *2026-12-19*
 
-We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.
+From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.
 
 
 ---
@@ -78,7 +78,7 @@ From alternating between families to going separate ways - couples tell us how t
 
 
 ---
-### How Tulum's 'barefoot-luxury' tourism boom went bust
+### How the 'barefoot-luxury' tourism boom in Mexico's Tulum went bust
 
 *2026-12-19 01:58*
 
@@ -102,6 +102,22 @@ The government's House of Lords plan and the Royals feature prominently in Satur
 
 
 ---
+### Our activist friend got 10 more years in jail and now he's scared we'll forget him
+
+*2026-12-18 23:01*
+
+Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
+
+
+---
+### Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
+
+*2026-12-19 00:16*
+
+Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
+
+
+---
 ### Release of new Epstein files face uncertain path even with new law, legal experts say
 
 *2026-12-19 03:33*
@@ -118,27 +134,11 @@ The newly unsealed court records also detail the suspect's possible motive and e
 
 
 ---
-### Our activist friend got 10 more years in jail and now he's scared we'll forget him
-
-*2026-12-18 23:01*
-
-Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
-
-
----
 ### US says thousands of Somali refugees could be deported
 
 *2026-12-19 07:27*
 
 The State Department claims Somali refugees present a "persistent terrorist threat" to the US.
-
-
----
-### I make unsettling, spiky outfits out of the tools I used as a child labourer
-
-*2026-12-19 01:13*
-
-Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.
 
 
 ---
@@ -198,6 +198,14 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
+### Muller helps Vancouver Whitecaps win first MLS Cup
+
+*2026-12-19 07:34*
+
+Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.
+
+
+---
 ### Russell leads Bath to record away win at Newcastle
 
 *2026-12-18 23:07*
@@ -206,11 +214,11 @@ Finn Russell scores two tries and enjoys a 100% success rate with the boot as Ba
 
 
 ---
-### Muller helps Vancouver Whitecaps win first MLS Cup
+### Second Test evenly poised after Head hits 151 - Australia v New Zealand scorecard
 
-*2026-12-19 07:34*
+*2026-12-17*
 
-Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.
+Latest scorecard as Australia face New Zealand in the second Test in Adelaide.
 
 
 ---

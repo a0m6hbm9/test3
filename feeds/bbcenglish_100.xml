@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T07:39:44+00:00</updated>
+  <updated>2026-12-19T08:04:25+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -41,16 +41,6 @@
     <published>2026-12-18T23:54:54+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Emotional testimony and an apology: Inside Luigi Mangione’s sentencing</title>
-    <updated>2026-12-19T00:16:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.</summary>
-    <published>2026-12-19T00:16:22+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Married at First Sight UK cast members urge Ofcom to investigate show</title>
     <updated>2026-12-19T00:27:37+00:00</updated>
@@ -81,13 +71,23 @@
     <published>2026-12-18T22:46:45+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Chinese premiere of Dune: Part Three cancelled</title>
+    <updated>2026-12-19T08:04:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Cinemas in several Chinese cities have also pulled advance screenings.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Cinemas in several Chinese cities have also pulled advance screenings.</summary>
+    <published>2026-12-19T08:04:25+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss]]></id>
     <title>The best albums and songs of 2026</title>
     <updated>2026-12-19T00:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.
+    <content type="html"><![CDATA[<p>From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.</summary>
+    <summary>From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.</summary>
     <published>2026-12-19T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -112,7 +112,7 @@
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>How Tulum's 'barefoot-luxury' tourism boom went bust</title>
+    <title>How the 'barefoot-luxury' tourism boom in Mexico's Tulum went bust</title>
     <updated>2026-12-19T01:58:10+00:00</updated>
     <content type="html"><![CDATA[<p>Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.
 </p>]]></content>
@@ -141,6 +141,26 @@
     <published>2026-12-19T05:20:25+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Our activist friend got 10 more years in jail and now he's scared we'll forget him</title>
+    <updated>2026-12-18T23:01:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.</summary>
+    <published>2026-12-18T23:01:59+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Emotional testimony and an apology: Inside Luigi Mangione’s sentencing</title>
+    <updated>2026-12-19T00:16:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.</summary>
+    <published>2026-12-19T00:16:22+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Release of new Epstein files face uncertain path even with new law, legal experts say</title>
     <updated>2026-12-19T03:33:24+00:00</updated>
@@ -161,16 +181,6 @@
     <published>2026-12-19T00:33:50+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Our activist friend got 10 more years in jail and now he's scared we'll forget him</title>
-    <updated>2026-12-18T23:01:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.</summary>
-    <published>2026-12-18T23:01:59+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss]]></id>
     <title>US says thousands of Somali refugees could be deported</title>
     <updated>2026-12-19T07:27:23+00:00</updated>
@@ -179,16 +189,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The State Department claims Somali refugees present a "persistent terrorist threat" to the US.</summary>
     <published>2026-12-19T07:27:23+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>I make unsettling, spiky outfits out of the tools I used as a child labourer</title>
-    <updated>2026-12-19T01:13:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.</summary>
-    <published>2026-12-19T01:13:58+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cmx277dj3nd0o?at_medium=RSS&at_campaign=rss]]></id>
@@ -261,6 +261,16 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Muller helps Vancouver Whitecaps win first MLS Cup</title>
+    <updated>2026-12-19T07:34:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.</summary>
+    <published>2026-12-19T07:34:41+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Russell leads Bath to record away win at Newcastle</title>
     <updated>2026-12-18T23:07:20+00:00</updated>
@@ -271,14 +281,14 @@
     <published>2026-12-18T23:07:20+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Muller helps Vancouver Whitecaps win first MLS Cup</title>
-    <updated>2026-12-19T07:34:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.
+    <id><![CDATA[https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Second Test evenly poised after Head hits 151 - Australia v New Zealand scorecard</title>
+    <updated>2026-12-17T00:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Latest scorecard as Australia face New Zealand in the second Test in Adelaide.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.</summary>
-    <published>2026-12-19T07:34:41+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Latest scorecard as Australia face New Zealand in the second Test in Adelaide.</summary>
+    <published>2026-12-17T00:00:00+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss]]></id>

@@ -1,3 +1,23 @@
+### Quick hits: Terrific Trav's heartfelt message and Inglis's agonising end
+
+*2026-12-19 08:50｜Henry Hanson*
+
+Travis Head sends a special message after another Adelaide Oval masterclass and Josh Inglis drops to his haunches after a heartbreaking end to a fantastic knock. Here are the quick hits from day three of the second Test.
+
+標籤：Cricket、Sport
+
+
+---
+### Head's annual Adelaide ton and Inglis's resilience rescue Australia
+
+*2026-12-19 08:40｜Russell Jackson*
+
+Test centuries are expected of Travis Head in Adelaide, and yet again the hometown hero delivered, but Josh Inglis's patient and resilient 99 might prove just as important.
+
+標籤：Cricket、Sport
+
+
+---
 ### Space sector disappointed by failure to launch Australian astronaut
 
 *2026-12-19 07:25｜Matthew Ward Agius*
@@ -218,30 +238,10 @@ Northern Territory police wanted the driver of a truck that struck and killed a 
 
 
 ---
-### Live: Black Caps reach stumps unscathed after Inglis falls for 99
+### Black Caps reach stumps unscathed after Inglis falls for 99
 
 *2026-12-19 00:07｜Chris De Silva, Dean Bilton, and Henry Hanson*
 
-Kiwi openers Tom Latham and Devon Conway negotiate a tricky little period to reach stumps at 0-25 in their second innings. Follow live.
+Kiwi openers Tom Latham and Devon Conway negotiate a tricky little period to reach stumps at 0-25 in their second innings to end day three of the second Test in Adelaide.
 
 標籤：Cricket、Sport
-
-
----
-### Man with disability homeless after prison release
-
-*2026-12-19 00:02｜Ruby Littler*
-
-A disabled WA man's care provider says his case highlights a lack of support within the justice system.
-
-標籤：Disabilities、Homelessness
-
-
----
-### Rider dies, 15yo passenger injured in motorbike and bus collision
-
-*2026-12-18 23:37*
-
-A young rider is dead and his 15-year-old female pillion passenger is in hospital after a motorcycle collided with a bus north of Hobart.
-
-標籤：Road Accidents and Incidents

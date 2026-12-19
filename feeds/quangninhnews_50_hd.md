@@ -1,3 +1,33 @@
+### 争河三码头项目开工
+
+*2026-12-19 09:24｜新闻 - 广宁报纸*
+
+（本报讯）12月18日上午，由Hateco集团股份公司和北前锋工业园区股份公司组成的投资联合体在越南广宁市连和坊举行争河三码头项目开工仪式，并同步启动北前锋工业园区港口系统建设。这两个项目对完善港口和物流基础设施具有重要意义，将为广安沿海经济区发展注入新动力。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTLNT2S8iB4ihxb7KuJKKZir8uevnQyelDfLiR4yNsZpLKJ1UwZ51YRLbo8t0Pu2gw/1812-bam-nut-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="1812-bam-nut-11zon.jpg"></div><p align="center"><em>1812-bam-nut-11zon.jpg</em></p>
+
+与会代表共同按下项目开工启动按钮。
+
+争河三码头项目总投资约3.8228万亿越南盾，折合近1.5亿美元，规划总面积约124.65公顷。项目规划建设6个泊位，最大可接靠5万吨级船舶，设计年货物吞吐能力约为1200万吨。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTLNT2S8iB4ihxb7KuJKKZgyoo36ctnI_1bIIcLhvlaDFbLkUlqJWtnwglOm5CXwFA/1812-a-anh-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="1812-a-anh-11zon.jpg"></div><p align="center"><em>1812-a-anh-11zon.jpg</em></p>
+
+广宁市人民委员会副主席、广宁经济区管理委员会主任黎文映在开工仪式上致辞。
+
+项目分三期建设，预计分别于2028年第一季度、2030年第一季度和2035年第一季度建成并投入运营。项目将直接服务于南前锋、北前锋和沥斋码头工业园区，满足各工业园区乃至整个广安沿海经济区的货物进出口需求。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTLNT2S8iB4ihxb7KuJKKZi1feESy27H4DdFZgaRUT-sEyvaJdWS9TSfeM0ZZjM8hA/1812-dai-bieu-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="1812-dai-bieu-11zon.jpg"></div><p align="center"><em>1812-dai-bieu-11zon.jpg</em></p>
+
+代表们参加开工仪式
+
+与争河三码头项目同步推进的北前锋工业园区港口系统将建设综合性码头和集装箱码头，码头岸线总长约1.5公里，最大可接靠5万吨级船舶。
+
+两个项目全面投入运营后，将形成相互衔接的基础设施体系，实现工业生产、港口运输与货物供应链的紧密衔接，并加强与海防市沥县港区的联通，助力降低物流成本、提升企业竞争力，吸引更多二级投资者入驻，创造更多就业岗位，并为地方财政提供稳定、可持续的收入来源。
+
+標籤：争河
+
+
+---
 ### 越南广宁邮轮港和机场再获2026年世界旅游大奖殊荣
 
 *2026-12-18 15:50｜新闻 - 广宁报纸*
@@ -80,6 +110,120 @@
 
 
 ---
+### “广宁—广西：欢聚一堂 共绽光彩”文艺演出举行
+
+*2026-12-19 15:54｜新闻 - 广宁报纸*
+
+（本报讯）12月18日晚，以“广宁—广西：欢聚一堂 共绽光彩”为主题的2026年越南广宁与中国广西文艺演出在广宁市规划、展览与博览会宫举行。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugWcn-gnFUWoWTNFNJ0pKR-cecTiu4mFV4_cgITw3Q_IDw/1d0a1223-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="1d0a1223-11zon.jpg"></div><p align="center"><em>1d0a1223-11zon.jpg</em></p>
+
+广宁市委委员、市人民委员会副主席武氏梅英出席活动。广宁市有关部门、地方、机关、学校和武装力量单位的代表以及众多观众一同观看了演出。中方出席活动的有广西艺术团团长何晓平，以及随团前来的艺术家、歌手和演员。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZbIq4jPUdekZ_2YW9NDPcTNecTiu4mFV4_cgITw3Q_IDw/img-6128-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="img-6128-11zon.jpg"></div><p align="center"><em>img-6128-11zon.jpg</em></p>
+
+广宁市委委员、市人民委员会副主席武氏梅英致欢迎辞。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZa_H6a5yv2n_MSlyUwQkopbecTiu4mFV4_cgITw3Q_IDw/img-6098-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="img-6098-11zon.jpg"></div><p align="center"><em>img-6098-11zon.jpg</em></p>
+
+与会代表和众多观众观看演出。
+
+活动中，武氏梅英向来自中国广西壮族自治区的各位代表、艺术家和演员表示热烈欢迎。她表示，此次文艺演出是两地特色文化交相辉映、艺术家以艺会友、两地人民增进友谊的美好契机。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZbv5TNZC70I37RGxJtFLwVoecTiu4mFV4_cgITw3Q_IDw/img-6228-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="img-6228-11zon.jpg"></div><p align="center"><em>img-6228-11zon.jpg</em></p>
+
+广西艺术团表演舞蹈《春江水》。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugWK5lFiZLK37ImQAynmG_lDecTiu4mFV4_cgITw3Q_IDw/1d0a1282-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="1d0a1282-11zon.jpg"></div><p align="center"><em>1d0a1282-11zon.jpg</em></p>
+
+广西艺术团表演民族器乐合奏《火之舞》。
+
+演出将音乐、舞蹈与现代舞台技术相结合，通过精心编排的声乐、舞蹈和器乐节目，充分展现两地鲜明的文化特色。双方艺术家同台献艺，成为演出的一大亮点。《友谊之河》、独弦琴独奏、古筝合奏以及民族服饰展示等节目，生动展现了两地文化交融和人民之间的深厚情谊。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZZNGL89TAjZMumHmVhXszXuecTiu4mFV4_cgITw3Q_IDw/img-6172-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="img-6172-11zon.jpg"></div><p align="center"><em>img-6172-11zon.jpg</em></p>
+
+歌手郭梅诗演唱已故作曲家杜和安创作的歌曲《圣境》。
+
+此次演出是响应“2026—2027年越中旅游合作年”的活动之一，有助于加强两地文化艺术交流，巩固两地人民的友谊，增进相互了解，进一步拉近彼此的距离。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZYVNlRJBUpK7Xl2_oV5N_qSecTiu4mFV4_cgITw3Q_IDw/img-6215-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="img-6215-11zon.jpg"></div><p align="center"><em>img-6215-11zon.jpg</em></p>
+
+广宁市艺术剧院演员表演海上情歌歌舞节目。
+
+此次演出为展示广宁和广西独具特色的文化艺术、自然风光和人文风貌提供了契机，也为双方艺术家交流经验、共同创作和同台演出创造了条件。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugVoay9UKcwgTpoBRdBPAqLhWiflWO1AVanvzcdz6nnpIy4MyXiSpGwvjUxTGohxdUz5Sel_ETClcQNQiLE9gx_T2wNuZH-U1CnwLXDWh71nxv5gBUkKmnsubOw5yHH4S8c/1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg"></div><p align="center"><em>1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg</em></p>
+
+两地代表和艺术家共同高歌《广宁—广西友谊之歌》。
+
+此次演出也成为广宁2026年秋冬季旅游促消费活动的一大亮点，既有助于推广广宁旅游目的地形象，也为两地文化旅游合作和民间交流注入了新的活力。
+
+標籤：广西
+
+
+---
+### 下龙国际帆船赛正式开幕
+
+*2026-12-19 09:24｜新闻 - 广宁报纸*
+
+（本报讯）12月17日上午，下龙国际帆船赛（Halong Sailing Festival 2026）在越南广宁市巡洲坊正式开赛，来自多个国家和地区的帆船齐聚世界遗产下龙湾水域，展开精彩角逐。
+
+Halong Sailing Festival 2026
+
+）在越南广宁市巡洲坊正式开赛，来自多个国家和地区的帆船齐聚世界遗产下龙湾水域，展开精彩角逐。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXU7cBCI6nuwEfD4Sxte2NT0x6MT3905NvZBv1EmV_rnD/25.jpg.avif?w=1200&ssl=1&quality=75" alt="25.jpg"></div><p align="center"><em>25.jpg</em></p>
+
+12月18日上午，各支赛队准备在下龙湾赛道上展开角逐。
+
+本届赛事共有来自7个国家和地区的11支参赛队伍、47名运动员参加。国际参赛队伍的参与，使赛事呈现出不同经验与技能之间的多元较量。以“加速、突破、超越极限”为口号，本届赛事不仅为观众带来精彩的海上体育竞技，还将进一步宣传世界遗产下龙湾的秀美风光，打造特色旅游产品，逐步提升下龙在国际帆船运动版图中的地位。各赛段将于12月18日至19日继续举行。
+
+標籤：帆船
+
+
+---
+### 蒙阳队夺得2026年越南广宁少数民族女足锦标赛冠军
+
+*2026-12-19 09:24｜新闻 - 广宁报纸*
+
+（本报讯）12月18日上午，在陆魂乡，2026年广宁市少数民族女子足球锦标赛（公开赛）进行了最后两场比赛。蒙阳坊队以四战全胜的战绩夺得冠军。东道主陆魂队与平辽队之间的亚军之争同样激烈，比赛精彩纷呈。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVPIj4exDk1F7KSW45KEV9UU-Ow4zifSjMeQLQwN4Stx/000-11zon-1.jpg.avif?w=1200&ssl=1&quality=75" alt="000-11zon-1.jpg"></div><p align="center"><em>000-11zon-1.jpg</em></p>
+
+横模队球员（浅蓝色球衣）在对阵东五队的比赛中庆祝攻入制胜球。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUSwM6jOYJ1v1eTeXtLi8-onGMOPSAN92x6x2W3eU9iH/9999-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="9999-11zon.jpg"></div><p align="center"><em>9999-11zon.jpg</em></p>
+
+陆魂队球员（黑色球衣）与横模队球员（蓝色球衣）在比赛中展开拼抢。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQKubtZZBkoduvuY6LAYFJiniqLGDYCztOSc4OSQu_8y/hk-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="hk-11zon.jpg"></div><p align="center"><em>hk-11zon.jpg</em></p>
+
+组委会向陆魂队球员颁发“赛场佳丽”奖。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTLNT2S8iB4ihxb7KuJKKZiK5ZDDS2cIDc6Jlj96cFxtl_v_LT6c6aUlNLMybTRHez7PMn9rlHsBnK8siB3lP77cY5hLNvNz2VjifqgEEwj8IUeHRMymJs2am6cUQTymR0HtoGTQBCYJzPec6xqqo28/1797570369163-2291078904391949368-9078391044545906959-988c17404dfc951306f285b16b390d7e-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="1797570369163-2291078904391949368-9078391044545906959-988c17404dfc951306f285b16b390d7e-11zon.jpg"></div><p align="center"><em>1797570369163-2291078904391949368-9078391044545906959-988c17404dfc951306f285b16b390d7e-11zon.jpg</em></p>
+
+组委会向蒙阳队球员鸾氏专颁发最佳射手奖。
+
+本届赛事共有5支球队参赛，分别来自蒙阳、平辽、陆魂、东五和横模。比赛采用七人制足球规则，实行单循环积分制。12月14日至18日期间，5支球队共进行了10场比赛。
+
+赛后，组委会为获奖球队和球员举行颁奖仪式。蒙阳坊队、陆魂乡队和平辽队分获冠、亚、季军。此外，组委会还颁发了多项个人奖项。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRkdjWiiB4Aa_XhBBU66BiInGMOPSAN92x6x2W3eU9iH/8999-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="8999-11zon.jpg"></div><p align="center"><em>8999-11zon.jpg</em></p>
+
+东道主陆魂队表现出色，夺得亚军。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZlhbfxzQz9NN8T3LOWLxiUHIJ5eC0ozFWGI6Cq37NQT/vd1-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="vd1-11zon.jpg"></div><p align="center"><em>vd1-11zon.jpg</em></p>
+
+蒙阳坊队夺得本届赛事冠军。
+
+少数民族女球员身着传统民族服饰参赛，成为本届赛事的一大亮点。赛场上，激烈的拼抢、默契的配合以及观众的热情助威，共同营造出热烈的体育氛围，也展现出浓郁的高原民族文化特色。
+
+赛事带动了少数民族群众参与体育锻炼，为各地群众创造了交流机会，增进了团结与友谊，也让当地居民和游客领略到广宁山区独特的文化魅力和各族群众的风采。
+
+標籤：女子足球锦标赛
+
+
+---
 ### 广宁市代表团与越南驻俄罗斯大使馆举行工作会谈
 
 *2026-12-17 21:51｜新闻 - 广宁报纸*
@@ -102,111 +246,19 @@
 
 
 ---
-### 下龙国际帆船赛正式开幕
-
-*2026-12-19 09:24｜新闻 - 广宁报纸*
-
-（本报讯）12月17日上午，下龙国际帆船赛（Halong Sailing Festival 2026）在越南广宁市巡洲坊正式开赛，来自多个国家和地区的帆船齐聚世界遗产下龙湾水域，展开精彩角逐。
-
-Halong Sailing Festival 2026
-
-）在越南广宁市巡洲坊正式开赛，来自多个国家和地区的帆船齐聚世界遗产下龙湾水域，展开精彩角逐。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXU7cBCI6nuwEfD4Sxte2NT0x6MT3905NvZBv1EmV_rnD%2F25.jpg.avif&q=75" alt="25.jpg"></div><p align="center"><em>25.jpg</em></p>
-
-12月18日上午，各支赛队准备在下龙湾赛道上展开角逐。
-
-本届赛事共有来自7个国家和地区的11支参赛队伍、47名运动员参加。国际参赛队伍的参与，使赛事呈现出不同经验与技能之间的多元较量。以“加速、突破、超越极限”为口号，本届赛事不仅为观众带来精彩的海上体育竞技，还将进一步宣传世界遗产下龙湾的秀美风光，打造特色旅游产品，逐步提升下龙在国际帆船运动版图中的地位。各赛段将于12月18日至19日继续举行。
-
-標籤：帆船
-
-
----
-### 蒙阳队夺得2026年越南广宁少数民族女足锦标赛冠军
-
-*2026-12-19 09:24｜新闻 - 广宁报纸*
-
-（本报讯）12月18日上午，在陆魂乡，2026年广宁市少数民族女子足球锦标赛（公开赛）进行了最后两场比赛。蒙阳坊队以四战全胜的战绩夺得冠军。东道主陆魂队与平辽队之间的亚军之争同样激烈，比赛精彩纷呈。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVPIj4exDk1F7KSW45KEV9UU-Ow4zifSjMeQLQwN4Stx%2F000-11zon-1.jpg.avif&q=75" alt="000-11zon-1.jpg"></div><p align="center"><em>000-11zon-1.jpg</em></p>
-
-横模队球员（浅蓝色球衣）在对阵东五队的比赛中庆祝攻入制胜球。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXUSwM6jOYJ1v1eTeXtLi8-onGMOPSAN92x6x2W3eU9iH%2F9999-11zon.jpg.avif&q=75" alt="9999-11zon.jpg"></div><p align="center"><em>9999-11zon.jpg</em></p>
-
-陆魂队球员（黑色球衣）与横模队球员（蓝色球衣）在比赛中展开拼抢。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQKubtZZBkoduvuY6LAYFJiniqLGDYCztOSc4OSQu_8y%2Fhk-11zon.jpg.avif&q=75" alt="hk-11zon.jpg"></div><p align="center"><em>hk-11zon.jpg</em></p>
-
-组委会向陆魂队球员颁发“赛场佳丽”奖。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTLNT2S8iB4ihxb7KuJKKZiK5ZDDS2cIDc6Jlj96cFxtl_v_LT6c6aUlNLMybTRHez7PMn9rlHsBnK8siB3lP77cY5hLNvNz2VjifqgEEwj8IUeHRMymJs2am6cUQTymR0HtoGTQBCYJzPec6xqqo28%2F1797570369163-2291078904391949368-9078391044545906959-988c17404dfc951306f285b16b390d7e-11zon.jpg.avif&q=75" alt="1797570369163-2291078904391949368-9078391044545906959-988c17404dfc951306f285b16b390d7e-11zon.jpg"></div><p align="center"><em>1797570369163-2291078904391949368-9078391044545906959-988c17404dfc951306f285b16b390d7e-11zon.jpg</em></p>
-
-组委会向蒙阳队球员鸾氏专颁发最佳射手奖。
-
-本届赛事共有5支球队参赛，分别来自蒙阳、平辽、陆魂、东五和横模。比赛采用七人制足球规则，实行单循环积分制。12月14日至18日期间，5支球队共进行了10场比赛。
-
-赛后，组委会为获奖球队和球员举行颁奖仪式。蒙阳坊队、陆魂乡队和平辽队分获冠、亚、季军。此外，组委会还颁发了多项个人奖项。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXRkdjWiiB4Aa_XhBBU66BiInGMOPSAN92x6x2W3eU9iH%2F8999-11zon.jpg.avif&q=75" alt="8999-11zon.jpg"></div><p align="center"><em>8999-11zon.jpg</em></p>
-
-东道主陆魂队表现出色，夺得亚军。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZlhbfxzQz9NN8T3LOWLxiUHIJ5eC0ozFWGI6Cq37NQT%2Fvd1-11zon.jpg.avif&q=75" alt="vd1-11zon.jpg"></div><p align="center"><em>vd1-11zon.jpg</em></p>
-
-蒙阳坊队夺得本届赛事冠军。
-
-少数民族女球员身着传统民族服饰参赛，成为本届赛事的一大亮点。赛场上，激烈的拼抢、默契的配合以及观众的热情助威，共同营造出热烈的体育氛围，也展现出浓郁的高原民族文化特色。
-
-赛事带动了少数民族群众参与体育锻炼，为各地群众创造了交流机会，增进了团结与友谊，也让当地居民和游客领略到广宁山区独特的文化魅力和各族群众的风采。
-
-標籤：女子足球锦标赛
-
-
----
-### 争河三码头项目开工
-
-*2026-12-19 09:24｜新闻 - 广宁报纸*
-
-（本报讯）12月18日上午，由Hateco集团股份公司和北前锋工业园区股份公司组成的投资联合体在越南广宁市连和坊举行争河三码头项目开工仪式，并同步启动北前锋工业园区港口系统建设。这两个项目对完善港口和物流基础设施具有重要意义，将为广安沿海经济区发展注入新动力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTLNT2S8iB4ihxb7KuJKKZir8uevnQyelDfLiR4yNsZpLKJ1UwZ51YRLbo8t0Pu2gw%2F1812-bam-nut-11zon.jpg.avif&q=75" alt="1812-bam-nut-11zon.jpg"></div><p align="center"><em>1812-bam-nut-11zon.jpg</em></p>
-
-与会代表共同按下项目开工启动按钮。
-
-争河三码头项目总投资约3.8228万亿越南盾，折合近1.5亿美元，规划总面积约124.65公顷。项目规划建设6个泊位，最大可接靠5万吨级船舶，设计年货物吞吐能力约为1200万吨。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTLNT2S8iB4ihxb7KuJKKZgyoo36ctnI_1bIIcLhvlaDFbLkUlqJWtnwglOm5CXwFA%2F1812-a-anh-11zon.jpg.avif&q=75" alt="1812-a-anh-11zon.jpg"></div><p align="center"><em>1812-a-anh-11zon.jpg</em></p>
-
-广宁市人民委员会副主席、广宁经济区管理委员会主任黎文映在开工仪式上致辞。
-
-项目分三期建设，预计分别于2028年第一季度、2030年第一季度和2035年第一季度建成并投入运营。项目将直接服务于南前锋、北前锋和沥斋码头工业园区，满足各工业园区乃至整个广安沿海经济区的货物进出口需求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTLNT2S8iB4ihxb7KuJKKZi1feESy27H4DdFZgaRUT-sEyvaJdWS9TSfeM0ZZjM8hA%2F1812-dai-bieu-11zon.jpg.avif&q=75" alt="1812-dai-bieu-11zon.jpg"></div><p align="center"><em>1812-dai-bieu-11zon.jpg</em></p>
-
-代表们参加开工仪式
-
-与争河三码头项目同步推进的北前锋工业园区港口系统将建设综合性码头和集装箱码头，码头岸线总长约1.5公里，最大可接靠5万吨级船舶。
-
-两个项目全面投入运营后，将形成相互衔接的基础设施体系，实现工业生产、港口运输与货物供应链的紧密衔接，并加强与海防市沥县港区的联通，助力降低物流成本、提升企业竞争力，吸引更多二级投资者入驻，创造更多就业岗位，并为地方财政提供稳定、可持续的收入来源。
-
-標籤：争河
-
-
----
 ### 广宁市代表团考察德国西门子交通公司新一代高铁技术
 
 *2026-12-17 21:50｜新闻 - 广宁报纸*
 
 (本报讯）继续在德国开展工作访问期间，12月16日，越共中央委员、广宁市委书记、广宁市国会代表团团长管明强率领的工作代表团在克雷费尔德市与西门子交通公司（Siemens Mobility）代表举行会谈，了解高速列车制造技术，并就双方在越南高速铁路建设领域的合作前景交换意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXYPQ2rDP4KDQcNSYjW3ZKmfbZU25mRzDZhANwfEnVuKS%2Fbt.jpg.avif&q=75" alt="bt.jpg"></div><p align="center"><em>bt.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXYPQ2rDP4KDQcNSYjW3ZKmfbZU25mRzDZhANwfEnVuKS/bt.jpg.avif?w=1200&ssl=1&quality=75" alt="bt.jpg"></div><p align="center"><em>bt.jpg</em></p>
 
 越共中央委员、广宁市委书记、广宁市国会代表团团长管明强率领的工作代表团听取西门子交通公司代表关于法兰克福中央火车站（Frankfurt Hauptbahnhof）的介绍。
 
 西门子交通公司代表对广宁市2026年经济社会发展取得的成就表示祝贺，并介绍了公司历代高速列车的研发历程，以及在多个国家实施铁路项目的经验。据介绍，该公司已向全球客户交付1000多列高速列车，这些列车每日运行总里程约为100万公里。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXYPQ2rDP4KDQcNSYjW3ZKmc96TQuNc4xCDg7yxWC2B5e%2Fbt-1896.jpg.avif&q=75" alt="bt-1896.jpg"></div><p align="center"><em>bt-1896.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXYPQ2rDP4KDQcNSYjW3ZKmc96TQuNc4xCDg7yxWC2B5e/bt-1896.jpg.avif?w=1200&ssl=1&quality=75" alt="bt-1896.jpg"></div><p align="center"><em>bt-1896.jpg</em></p>
 
 越共中央委员、广宁市委书记、广宁市国会代表团团长管明强率领的工作代表团实地考察法兰克福中央火车站（Frankfurt Hauptbahnhof）。
 
@@ -224,13 +276,13 @@ Halong Sailing Festival 2026
 
 （本报讯）12月15日，越南广宁市边防部队同文边防哨所与中国防城边防部队会晤会谈站在北仑河开展联合巡逻执法活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJzXseyo5EixEQqWyqbLc3s%2Fa1.jpg.avif&q=75" alt="a1.jpg"></div><p align="center"><em>a1.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJzXseyo5EixEQqWyqbLc3s/a1.jpg.avif?w=1200&ssl=1&quality=75" alt="a1.jpg"></div><p align="center"><em>a1.jpg</em></p>
 
 双方巡逻人员在北仑河口水域开展检查。
 
 在实地巡逻中，双方执行了从1374号界碑至1377号界碑的巡逻任务，依法查处在北仑河口水域活动的“三无”船舶（无船名船号、无船舶证书、无船籍港）；严厉打击非法出入境、走私以及非法跨境运输货物等违法犯罪活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJ4ETEZxyrM05tEa3UBHews%2Fa3.jpg.avif&q=75" alt="a3.jpg"></div><p align="center"><em>a3.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJ4ETEZxyrM05tEa3UBHews/a3.jpg.avif?w=1200&ssl=1&quality=75" alt="a3.jpg"></div><p align="center"><em>a3.jpg</em></p>
 
 巡逻人员在1377号界碑处进行检查。
 
@@ -248,13 +300,13 @@ Halong Sailing Festival 2026
 
 (本报讯）12月15日下午，广宁市人民委员会副主席武氏梅英礼节性会见了由古巴《格拉玛报》副总编辑、古巴共和国全国人民政权代表大会代表莱迪丝·玛丽亚·拉布拉多·埃雷拉（Leidys Maria Labrador Herrera）同志率领的《格拉玛报》代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbdMuCFahbxhd9qKa7gNX3ttFQerLZMFbCb2Esa8Jh-H%2Fimg.jpg.avif&q=75" alt="img.jpg"></div><p align="center"><em>img.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbdMuCFahbxhd9qKa7gNX3ttFQerLZMFbCb2Esa8Jh-H/img.jpg.avif?w=1200&ssl=1&quality=75" alt="img.jpg"></div><p align="center"><em>img.jpg</em></p>
 
 越古传统友谊与特殊团结关系是由两国历代领导人和人民精心培育起来的。广宁省党委、政府和人民始终珍视这份深厚情谊，愿继续为维护、巩固和发展两国特殊友好关系贡献力量。
 
 武氏梅英还简要介绍了广宁的发展潜力、优势和今后发展方向，希望代表团成员借此访获得更多实地考察的机会，深入了解广宁的风土人情和发展成就。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbdMuCFahbxhd9qKa7gNX3syRR577T1PYVX3v3S9I-CG%2Fimg-7303.jpg.avif&q=75" alt="img-7303.jpg"></div><p align="center"><em>img-7303.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbdMuCFahbxhd9qKa7gNX3syRR577T1PYVX3v3S9I-CG/img-7303.jpg.avif?w=1200&ssl=1&quality=75" alt="img-7303.jpg"></div><p align="center"><em>img-7303.jpg</em></p>
 
 广宁市人民委员会副主席武氏梅英向莱迪丝·玛丽亚·拉布拉多·埃雷拉赠送纪念品。
 
@@ -270,19 +322,19 @@ Halong Sailing Festival 2026
 
 （本报讯）继续在德国开展工作访问期间，12月15日下午，越共中央委员、广宁市委书记、广宁市国会代表团团长管明强率领的工作代表团在黑森州政府办公厅与黑森州政府举行工作会谈，就两地发展经验及进一步拓展合作的机遇交换意见。黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒（Karin Müller）会见了代表团并出席会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIRwkWo7HDDePdEdFzWUEo3RbIX0PV2liqicwxCg4uAwA%2Fanh-hessen-6465.jpg.avif&q=75" alt="anh-hessen-6465.jpg"></div><p align="center"><em>anh-hessen-6465.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIRwkWo7HDDePdEdFzWUEo3RbIX0PV2liqicwxCg4uAwA/anh-hessen-6465.jpg.avif?w=1200&ssl=1&quality=75" alt="anh-hessen-6465.jpg"></div><p align="center"><em>anh-hessen-6465.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZCvd-HqyL3nCFbVfIaifXe6pkIDPtIwdNS4ONiuH9iu%2Fdc-bt.jpg.avif&q=75" alt="dc-bt.jpg"></div><p align="center"><em>dc-bt.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZCvd-HqyL3nCFbVfIaifXe6pkIDPtIwdNS4ONiuH9iu/dc-bt.jpg.avif?w=1200&ssl=1&quality=75" alt="dc-bt.jpg"></div><p align="center"><em>dc-bt.jpg</em></p>
 
 越共中央委员、广宁市委书记、广宁市国会代表团团长管明强在会谈中发言。
 
 越共中央委员、广宁市委书记、广宁市国会代表团团长管明强在会谈中感谢黑森州政府的热情接待和周到安排，并简要介绍了广宁的发展潜力、优势及未来发展方向。他表示，广宁地处对外开放和互联互通的重要门户，拥有多种运输方式相互衔接的交通基础设施，在工业、旅游、口岸经济、物流和海运等领域具有优势。这些条件为广宁加强与国外地方及国际合作伙伴的交流合作奠定了良好基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIKJYsQUI5UhafXWnsE0WGP%2Fanh-hessen.jpg.avif&q=75" alt="anh-hessen.jpg"></div><p align="center"><em>anh-hessen.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIKJYsQUI5UhafXWnsE0WGP/anh-hessen.jpg.avif?w=1200&ssl=1&quality=75" alt="anh-hessen.jpg"></div><p align="center"><em>anh-hessen.jpg</em></p>
 
 黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒在会谈中发言。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbsn0yD0hoPdHFwgmfS1rh57Ot-5LEbLa_z2HzMrdqygRbIX0PV2liqicwxCg4uAwA%2Ftang-qua-hessen.jpg.avif&q=75" alt="tang-qua-hessen.jpg"></div><p align="center"><em>tang-qua-hessen.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbsn0yD0hoPdHFwgmfS1rh57Ot-5LEbLa_z2HzMrdqygRbIX0PV2liqicwxCg4uAwA/tang-qua-hessen.jpg.avif?w=1200&ssl=1&quality=75" alt="tang-qua-hessen.jpg"></div><p align="center"><em>tang-qua-hessen.jpg</em></p>
 
 越共中央委员、广宁市委书记、广宁市国会代表团团长管明强向黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒赠送纪念品。
 
@@ -298,19 +350,19 @@ Halong Sailing Festival 2026
 
 (本报讯） 在访问德国期间，12月15日，由越共中央委员、广宁市委书记、市人民议会代表团团长管明强率领的广宁市工作代表团与法兰克福市交通运输与物流厅举行工作会谈，就都市交通网络规划、投资、管理和发展等方面交流经验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-7DEgPIbykAWDH97DycSXy%2Fchia-se.jpg.avif&q=75" alt="chia-se.jpg"></div><p align="center"><em>chia-se.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-7DEgPIbykAWDH97DycSXy/chia-se.jpg.avif?w=1200&ssl=1&quality=75" alt="chia-se.jpg"></div><p align="center"><em>chia-se.jpg</em></p>
 
 广宁市代表团与法兰克福市交通、运输与物流厅就都市交通网络规划、投资、管理和发展等方面交流经验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_9kjhnjKh7yftUjsR59e3c%2F2.jpg.avif&q=75" alt="2.jpg"></div><p align="center"><em>2.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_9kjhnjKh7yftUjsR59e3c/2.jpg.avif?w=1200&ssl=1&quality=75" alt="2.jpg"></div><p align="center"><em>2.jpg</em></p>
 
 越共中央委员、广宁市委书记、市人民议会代表团团长管明强在会谈中发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_ycm2BX5lXpAY9IqvVXxO7%2Fgd-so.jpg.avif&q=75" alt="gd-so.jpg"></div><p align="center"><em>gd-so.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_ycm2BX5lXpAY9IqvVXxO7/gd-so.jpg.avif?w=1200&ssl=1&quality=75" alt="gd-so.jpg"></div><p align="center"><em>gd-so.jpg</em></p>
 
 法兰克福市交通、运输与物流厅厅长Yannick Schwander在会谈中发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-rjfjD5HMc9Erlnmc9IP6d%2F4.jpg.avif&q=75" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-rjfjD5HMc9Erlnmc9IP6d/4.jpg.avif?w=1200&ssl=1&quality=75" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
 
 越共中央委员、广宁市委书记、市人民议会代表团团长管明强向法兰克福市交通、运输与物流厅领导赠送纪念品。
 
@@ -326,19 +378,19 @@ Halong Sailing Festival 2026
 
 （本报讯）背上行囊，远离城市的喧嚣，走进乡村和山区，闻一闻泥土的芬芳，体验农家的日常生活：种稻、摘八角、捕鱼……在越南广宁，这些新鲜而独特的体验正逐渐成为农业旅游的新风尚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLseY-qWFfNV3_GZ7BNvvSJ-9qOhe80KnFDCtAf9R4SmloUYWbDphP6fwJTMEHsmcmp_JwPrwglBeR2c4vIK_0W_J0_HXIs9lGwjY59C7DENTFcm-2-n9RbqI80YpyjRRg7s%2F1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg.avif&q=75" alt="1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg"></div><p align="center"><em>1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLseY-qWFfNV3_GZ7BNvvSJ-9qOhe80KnFDCtAf9R4SmloUYWbDphP6fwJTMEHsmcmp_JwPrwglBeR2c4vIK_0W_J0_HXIs9lGwjY59C7DENTFcm-2-n9RbqI80YpyjRRg7s/1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg.avif?w=1200&ssl=1&quality=75" alt="1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg"></div><p align="center"><em>1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg</em></p>
 
 先安乡梯田风光。
 
 横模旅游可以说是乡村旅游的典型代表。自11月以来，当地先后举办了金色丰收节和油茶花节。节庆过后，横模依然风光旖旎：层层梯田一片金黄，洁白的油茶花开遍山野，成片的野生芒草也染上了紫红色。游客可以体验割稻、舂米，用新收获的糯米制作糍粑，还可以采摘八角、观赏油茶花，亲眼见证油茶籽榨制成健康食用油的过程。置身辽阔的山野之间，游客还可以尽情欣赏大片芒草随风起伏的壮美景致。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXV-uAAZdl3ZNgHfULCTlc1FcS9m3WhuoSlEHUuja1QrC%2Fhoanh-mo.jpg.avif&q=75" alt="hoanh-mo.jpg"></div><p align="center"><em>hoanh-mo.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXV-uAAZdl3ZNgHfULCTlc1FcS9m3WhuoSlEHUuja1QrC/hoanh-mo.jpg.avif?w=1200&ssl=1&quality=75" alt="hoanh-mo.jpg"></div><p align="center"><em>hoanh-mo.jpg</em></p>
 
 广宁市农民协会与横模乡为黄山民宿授予“农业与乡村旅游点”牌匾。
 
 高山花园也为横模农业旅游增添了别样乐趣。园内数百种花卉四季次第绽放，游客可以赏花拍照、参加节庆活动，在海拔1000米的高地体验农事活动，还可以观赏巨型南瓜，其中有的重量超过200公斤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLse2xuyZaIMNE0m3R9qWs0QHAuqsedIVnJ3KNgpq9wysuiRMrBDTcDD4WgEkTk5b-odRLSTazdpvLRMC_AuSh7iHbCpFIjdQzucTDAfzssdxInnUDC3skUfXKXMYShN_Wpc%2F1797081727680-8472822373577017050-8472822373577017050-e0b1630cb4d4aada4a7de286368093bf.jpg.avif&q=75" alt="1797081727680-8472822373577017050-8472822373577017050-e0b1630cb4d4aada4a7de286368093bf.jpg"></div><p align="center"><em>1797081727680-8472822373577017050-8472822373577017050-e0b1630cb4d4aada4a7de286368093bf.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLse2xuyZaIMNE0m3R9qWs0QHAuqsedIVnJ3KNgpq9wysuiRMrBDTcDD4WgEkTk5b-odRLSTazdpvLRMC_AuSh7iHbCpFIjdQzucTDAfzssdxInnUDC3skUfXKXMYShN_Wpc/1797081727680-8472822373577017050-8472822373577017050-e0b1630cb4d4aada4a7de286368093bf.jpg.avif?w=1200&ssl=1&quality=75" alt="1797081727680-8472822373577017050-8472822373577017050-e0b1630cb4d4aada4a7de286368093bf.jpg"></div><p align="center"><em>1797081727680-8472822373577017050-8472822373577017050-e0b1630cb4d4aada4a7de286368093bf.jpg</em></p>
 
 游客在黄山李子园拍照留念。
 
@@ -354,13 +406,13 @@ Halong Sailing Festival 2026
 
 （本报讯）越南广宁市云屯特区将海洋经济作为战略支柱产业，把以海水养殖为重点的渔业列为主导产业。2026年，云屯将继续有效落实规划管理工作，并结合海域分配以发展水产养殖；同时减少近岸捕捞，合理发展近岸和远洋捕捞，并加强对鱼港渔获物产量的监管，力争全年水产品总产量达到17万吨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZRUJV1oN9Oj7bmOVyk_U2FLHzyTZk7gWa_8Yzm92M3YecTiu4mFV4_cgITw3Q_IDw%2Fimg-4187-11zon.jpg.avif&q=75" alt="云屯特区水产养殖面积预计达1.25万公顷。"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZRUJV1oN9Oj7bmOVyk_U2FLHzyTZk7gWa_8Yzm92M3YecTiu4mFV4_cgITw3Q_IDw/img-4187-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="云屯特区水产养殖面积预计达1.25万公顷。"></div>
 
 云屯特区水产养殖面积预计达1.25万公顷。
 
 云屯规划的91个养殖区已纳入全市总体规划，水面总面积达23821公顷。其中，贝类软体养殖区33个，海水鱼养殖区5个，贝类与海水鱼混养区37个，另有16个将综合养殖与旅游体验相结合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXb1pX8T4oxA0ETZYroUcqMATuH3nSgb91XrOOKVgjcT-6N3btQQeS8Hdyz9RWn_uWOEl2ZFgvpTBLwOCEmBWVG7eQ4uio1HvF3zLFu_3bUZLQKhN55kHvTFzr4QlmfzNtA%2Fhai-ha-ngay-13-thang-12-dien-ra-le-hoi-cam-van-don00-04-41-19still007-11zon.jpg.avif&q=75" alt="hai-ha-ngay-13-thang-12-dien-ra-le-hoi-cam-van-don00-04-41-19still007-11zon.jpg"></div><p align="center"><em>hai-ha-ngay-13-thang-12-dien-ra-le-hoi-cam-van-don00-04-41-19still007-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXb1pX8T4oxA0ETZYroUcqMATuH3nSgb91XrOOKVgjcT-6N3btQQeS8Hdyz9RWn_uWOEl2ZFgvpTBLwOCEmBWVG7eQ4uio1HvF3zLFu_3bUZLQKhN55kHvTFzr4QlmfzNtA/hai-ha-ngay-13-thang-12-dien-ra-le-hoi-cam-van-don00-04-41-19still007-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="hai-ha-ngay-13-thang-12-dien-ra-le-hoi-cam-van-don00-04-41-19still007-11zon.jpg"></div><p align="center"><em>hai-ha-ngay-13-thang-12-dien-ra-le-hoi-cam-van-don00-04-41-19still007-11zon.jpg</em></p>
 
 养殖户范文阳从事网箱养鱼，预计年底可收获鱼量共40至50吨。
 
@@ -376,13 +428,13 @@ Halong Sailing Festival 2026
 
 （本报讯）12月13日，越南广宁市云屯特区人民委员会将举办以“云屯橙香”为主题的2026年云屯橙子节。这项文化旅游活动旨在宣传推广云屯橙子，提升其品牌价值，向橙农致敬，同时推动农业生产与当地旅游业融合发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWsNWpDEFKY3Aa1vC08_xulQWpfEKgts2hjFTusUyRWi3i1lMVzAam65mHt46I6LIw%2F1000139634-1311-11zon.jpg.avif&q=75" alt="1000139634-1311-11zon.jpg"></div><p align="center"><em>1000139634-1311-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWsNWpDEFKY3Aa1vC08_xulQWpfEKgts2hjFTusUyRWi3i1lMVzAam65mHt46I6LIw/1000139634-1311-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="1000139634-1311-11zon.jpg"></div><p align="center"><em>1000139634-1311-11zon.jpg</em></p>
 
 游客在展位参观、品尝云屯橙子。
 
 本届橙子节将在万安二村文化馆举行，并结合万安地区各橙园的参观体验活动开展。今年的云屯橙子节以橙园、橙农、橙产品以及当地文化特色为主体，旨在搭建平台，让当地民众和游客参观、了解传统种橙技艺，亲身体验柑橘的管护、采摘过程，并在果园里品尝新鲜果实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWsNWpDEFKY3Aa1vC08_xun_vZPA1T8v5GsfBKw8QFQJ3i1lMVzAam65mHt46I6LIw%2F1000139638-3484-11zon.jpg.avif&q=75" alt="1000139638-3484-11zon.jpg"></div><p align="center"><em>1000139638-3484-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWsNWpDEFKY3Aa1vC08_xun_vZPA1T8v5GsfBKw8QFQJ3i1lMVzAam65mHt46I6LIw/1000139638-3484-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="1000139638-3484-11zon.jpg"></div><p align="center"><em>1000139638-3484-11zon.jpg</em></p>
 
 云屯橙进入收获季。
 
@@ -398,7 +450,7 @@ Halong Sailing Festival 2026
 
 自2026年4月起，广宁市对进口货运车辆实施口岸基础设施使用费“零收费”政策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFyLeCajhuW4f3sDdrnwi9vKggi79TsocPGOgVhIBp_ybaOoy7UVLUw2CUnOwLbtmO-pPMODQJL4xwFEGYojnZzijTxJphDQC6dduH5gSwLnzD_gw0GtPvU_I8KM6ycCzD1SdtoCfx0Q585YhgkzqgNOuA4nPOra_xE1Rsb1ivN5A%2F1796426236287-1796285361622-272023510162780068-623744950442968517-8f96e723929205c6938abab2dbae19d2-jpg-20261208.jpg.avif&q=75" alt="1796426236287-1796285361622-272023510162780068-623744950442968517-8f96e723929205c6938abab2dbae19d2-jpg-20261208.jpg"></div><p align="center"><em>1796426236287-1796285361622-272023510162780068-623744950442968517-8f96e723929205c6938abab2dbae19d2-jpg-20261208.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFyLeCajhuW4f3sDdrnwi9vKggi79TsocPGOgVhIBp_ybaOoy7UVLUw2CUnOwLbtmO-pPMODQJL4xwFEGYojnZzijTxJphDQC6dduH5gSwLnzD_gw0GtPvU_I8KM6ycCzD1SdtoCfx0Q585YhgkzqgNOuA4nPOra_xE1Rsb1ivN5A/1796426236287-1796285361622-272023510162780068-623744950442968517-8f96e723929205c6938abab2dbae19d2-jpg-20261208.jpg.avif?w=1200&ssl=1&quality=75" alt="1796426236287-1796285361622-272023510162780068-623744950442968517-8f96e723929205c6938abab2dbae19d2-jpg-20261208.jpg"></div><p align="center"><em>1796426236287-1796285361622-272023510162780068-623744950442968517-8f96e723929205c6938abab2dbae19d2-jpg-20261208.jpg</em></p>
 
 经芒街国际口岸北仑河二桥区域的进出口货物
 
@@ -414,19 +466,19 @@ Halong Sailing Festival 2026
 
 (本报讯）12月15日，在赴俄罗斯参加2026年全球会奖旅游大会（Meet Global MICE Congress 2026）期间，广宁市代表团在莫斯科与雅罗斯拉夫尔州政府代表举行会谈，就两地旅游合作的潜力和机遇交换意见。越南驻俄罗斯联邦特命全权大使邓明魁出席会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLsesJtYhNkgLRV1MpTLy6RiLCOBNuOkQj8vFeNLiP1A7Yzm1j-q82Uz9DrARR2D592YkzJXMi35pizrNgxx6Vt7e8d03ki8sAqsmXshN5LVLUBqJ0lkr4ly3vpLYT7cYCZQ%2F1797359042048-3681178362154901872-3681178362154901872-d3eba05478892013af5a41f8851c046d.jpg.avif&q=75" alt="1797359042048-3681178362154901872-3681178362154901872-d3eba05478892013af5a41f8851c046d.jpg"></div><p align="center"><em>1797359042048-3681178362154901872-3681178362154901872-d3eba05478892013af5a41f8851c046d.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLsesJtYhNkgLRV1MpTLy6RiLCOBNuOkQj8vFeNLiP1A7Yzm1j-q82Uz9DrARR2D592YkzJXMi35pizrNgxx6Vt7e8d03ki8sAqsmXshN5LVLUBqJ0lkr4ly3vpLYT7cYCZQ/1797359042048-3681178362154901872-3681178362154901872-d3eba05478892013af5a41f8851c046d.jpg.avif?w=1200&ssl=1&quality=75" alt="1797359042048-3681178362154901872-3681178362154901872-d3eba05478892013af5a41f8851c046d.jpg"></div><p align="center"><em>1797359042048-3681178362154901872-3681178362154901872-d3eba05478892013af5a41f8851c046d.jpg</em></p>
 
 双方就广宁市与俄罗斯雅罗斯拉夫尔州旅游合作的潜力和机遇进行交流。
 
 雅罗斯拉夫尔州副州长、州政府驻俄罗斯联邦政府代表处主任戈尔布诺夫·瓦西里·亚历山德罗维奇（Gorbunov Vasily Aleksandrovich）接待了广宁市代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLsdHXHSyOFSDrUDd8mfruGCiCOBNuOkQj8vFeNLiP1A7Yzm1j-q82Uz9DrARR2D592bsbxSPJoZJZ8V9RnswB4CjIGLCXwapFZh8n-MvI_Y5MznxPEbV9l2Ai2OwN8FB8ng%2F1797359042008-3681178362154901872-3681178362154901872-59b9f1f6ac4693cfaa50d159e2287907.jpg.avif&q=75" alt="1797359042008-3681178362154901872-3681178362154901872-59b9f1f6ac4693cfaa50d159e2287907.jpg"></div><p align="center"><em>1797359042008-3681178362154901872-3681178362154901872-59b9f1f6ac4693cfaa50d159e2287907.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLsdHXHSyOFSDrUDd8mfruGCiCOBNuOkQj8vFeNLiP1A7Yzm1j-q82Uz9DrARR2D592bsbxSPJoZJZ8V9RnswB4CjIGLCXwapFZh8n-MvI_Y5MznxPEbV9l2Ai2OwN8FB8ng/1797359042008-3681178362154901872-3681178362154901872-59b9f1f6ac4693cfaa50d159e2287907.jpg.avif?w=1200&ssl=1&quality=75" alt="1797359042008-3681178362154901872-3681178362154901872-59b9f1f6ac4693cfaa50d159e2287907.jpg"></div><p align="center"><em>1797359042008-3681178362154901872-3681178362154901872-59b9f1f6ac4693cfaa50d159e2287907.jpg</em></p>
 
 会谈上，广宁市代表团代表向雅罗斯拉夫尔州代表赠送纪念品。
 
 广宁市代表团介绍了可满足俄罗斯游客需求的旅游产品，包括海岛休闲度假、乘坐游船游览下龙湾，以及在安子山体验文化与遗产等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLsfKd9uABK8RWA9vvI4ayiruCOBNuOkQj8vFeNLiP1A7Yzm1j-q82Uz9DrARR2D592b3imncHjgwNn3KitSdpCV5HBX_eApZO4ZlSRdoHgyjtR7VqVOdTPIYDT4FBk3bfas%2F1797359042032-3681178362154901872-3681178362154901872-40cc610cd05bc9a0bd9532bb3d77797b.jpg.avif&q=75" alt="1797359042032-3681178362154901872-3681178362154901872-40cc610cd05bc9a0bd9532bb3d77797b.jpg"></div><p align="center"><em>1797359042032-3681178362154901872-3681178362154901872-40cc610cd05bc9a0bd9532bb3d77797b.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLsfKd9uABK8RWA9vvI4ayiruCOBNuOkQj8vFeNLiP1A7Yzm1j-q82Uz9DrARR2D592b3imncHjgwNn3KitSdpCV5HBX_eApZO4ZlSRdoHgyjtR7VqVOdTPIYDT4FBk3bfas/1797359042032-3681178362154901872-3681178362154901872-40cc610cd05bc9a0bd9532bb3d77797b.jpg.avif?w=1200&ssl=1&quality=75" alt="1797359042032-3681178362154901872-3681178362154901872-40cc610cd05bc9a0bd9532bb3d77797b.jpg"></div><p align="center"><em>1797359042032-3681178362154901872-3681178362154901872-40cc610cd05bc9a0bd9532bb3d77797b.jpg</em></p>
 
 与会代表合影留念。
 
@@ -442,7 +494,7 @@ Halong Sailing Festival 2026
 
 （本报讯）12月16日至19日，2026年下龙国际帆船赛将在巡洲国际邮轮港举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_n8UDtO40OY6V72uVnPq5G%2Fanh.jpg.avif&q=75" alt="anh.jpg"></div><p align="center"><em>anh.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_n8UDtO40OY6V72uVnPq5G/anh.jpg.avif?w=1200&ssl=1&quality=75" alt="anh.jpg"></div><p align="center"><em>anh.jpg</em></p>
 
 本届赛事吸引了来自8个国家和地区的11支参赛队伍、共44名运动员参加。
 
@@ -458,7 +510,7 @@ Halong Sailing Festival 2026
 
 （本报讯）12月14日，越南广宁市下龙国际邮轮港继续迎来“Luminara号”和“钻石公主号”两艘国际豪华邮轮，共搭载约3000名来自不同国家和地区的游客抵达广宁。游客主要来自美国、加拿大、英国、澳大利亚、日本以及部分欧洲和亚洲国家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9miSyILMgvP73S970wve5wNMzVvtGvftigJCA6hvyT2yNa8PZ6qF_Y2V_V0hqC6soVsuRSWola2fCCU6bkJfAU%2F2478749-wtm-fa2205c6ef57756ca442d9bbc87cf8a0.jpg.avif&q=75" alt="2478749-wtm-fa2205c6ef57756ca442d9bbc87cf8a0.jpg"></div><p align="center"><em>2478749-wtm-fa2205c6ef57756ca442d9bbc87cf8a0.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9miSyILMgvP73S970wve5wNMzVvtGvftigJCA6hvyT2yNa8PZ6qF_Y2V_V0hqC6soVsuRSWola2fCCU6bkJfAU/2478749-wtm-fa2205c6ef57756ca442d9bbc87cf8a0.jpg.avif?w=1200&ssl=1&quality=75" alt="2478749-wtm-fa2205c6ef57756ca442d9bbc87cf8a0.jpg"></div><p align="center"><em>2478749-wtm-fa2205c6ef57756ca442d9bbc87cf8a0.jpg</em></p>
 
 “Luminara号”邮轮
 
@@ -474,7 +526,7 @@ Halong Sailing Festival 2026
 
 （本报讯）谷歌近日发布的《2026年度搜索报告》（Year in Search 2026）显示，在越南搜索热度增长最快的十大旅游目的地中，广宁市的下龙位居第二。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXcZZNK4-ZvjGFhHLjn6GeSaqoFhDnDmTkPoK3uXRKie4djHE-ejkV9vjjXhd2x6W2il_NRGwUsEx5Z019bGM6Iqum0GVoo5Z_EBqGeBnXMp8zMH_btjTb035ENdHaE4qSq8XOUmuh1WYrqGomCjqGuqPQCN_oaij60VPIDFXU2ZNQrVp7Fqtl0DjRJ1yJs9X_GV2SM9Ac2i7yFpVL8m5-iI%2F2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif&q=75" alt="2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg"></div><p align="center"><em>2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXcZZNK4-ZvjGFhHLjn6GeSaqoFhDnDmTkPoK3uXRKie4djHE-ejkV9vjjXhd2x6W2il_NRGwUsEx5Z019bGM6Iqum0GVoo5Z_EBqGeBnXMp8zMH_btjTb035ENdHaE4qSq8XOUmuh1WYrqGomCjqGuqPQCN_oaij60VPIDFXU2ZNQrVp7Fqtl0DjRJ1yJs9X_GV2SM9Ac2i7yFpVL8m5-iI/2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif?w=1200&ssl=1&quality=75" alt="2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg"></div><p align="center"><em>2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg</em></p>
 
 下龙是深受国内外游客喜爱的旅游目的地。
 
@@ -492,7 +544,7 @@ Halong Sailing Festival 2026
 
 其中，最受游客欢迎的打卡点之一是位于万安二村陈文厚先生家的“68号橙园”。这片果园占地11公顷多，成片的橙树沿着山坡铺展开来，其间点缀着天然溪流和瀑布，非常适合游客周末与家人、朋友一同前来游玩散心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSmwGaDGTvb8pPc0sKn3HSFwRYWO5jFli7sIadO1ZtI3ecTiu4mFV4_cgITw3Q_IDw%2F888-5829-11zon.jpg.avif&q=75" alt="888-5829-11zon.jpg"></div><p align="center"><em>888-5829-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSmwGaDGTvb8pPc0sKn3HSFwRYWO5jFli7sIadO1ZtI3ecTiu4mFV4_cgITw3Q_IDw/888-5829-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="888-5829-11zon.jpg"></div><p align="center"><em>888-5829-11zon.jpg</em></p>
 
 68号橙园里，成片的老橙树硕果累累，枝头挂满了金黄色的成熟果实，格外悦目。
 
@@ -500,13 +552,13 @@ Halong Sailing Festival 2026
 
 要品尝这份独特的风味，最有趣的莫过于亲自挑选、采摘。穿行在一行行橙树之间，游客可以挑选饱满的果实，亲手摘下后直接在果园里品尝。对于带孩子出游的家庭来说，这也是一次亲近自然的好机会。孩子们既能观察橙树的生长特点，了解果农日常如何照料果树，也能亲身体验采摘的乐趣，感受丰收的喜悦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQR1YY2GK35-jfptAzEqLIy00FXX_aP9Pwim-XLaAXut%2F588-11zon.jpg.avif&q=75" alt="588-11zon.jpg"></div><p align="center"><em>588-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQR1YY2GK35-jfptAzEqLIy00FXX_aP9Pwim-XLaAXut/588-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="588-11zon.jpg"></div><p align="center"><em>588-11zon.jpg</em></p>
 
 游客一家人在橙园里露营，享受悠闲时光。
 
 对于想暂时放慢都市生活节奏的人来说，只需在园中悠闲漫步，聆听溪水潺潺，闻闻林间果香，便能让身心得到放松。游览完68号橙园后，游客还可以前往万安二村10-10片区的其他果园，继续探访万安橙产区。每到一处，都可以欣赏橙熟时节的美景，了解橙子的种植过程，与当地居民聊聊天，还可以挑选一些新鲜美味的橙子带回去馈赠亲友。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbi8P83P_DFuASC8nLheLphFkfACEcKfcbBcjjKFQP76%2F999-11zon-1.jpg.avif&q=75" alt="999-11zon-1.jpg"></div><p align="center"><em>999-11zon-1.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbi8P83P_DFuASC8nLheLphFkfACEcKfcbBcjjKFQP76/999-11zon-1.jpg.avif?w=1200&ssl=1&quality=75" alt="999-11zon-1.jpg"></div><p align="center"><em>999-11zon-1.jpg</em></p>
 
 探访橙园，体验采摘之乐
 
@@ -524,13 +576,13 @@ Halong Sailing Festival 2026
 
 芒街一坊区位优势突出，经芒街国际口岸和北仑河一桥、二桥可直达中国广西省东兴市。当地拥有7个市场和商贸中心、4家口岸免税店、132家住宿接待单位和15家旅行社。辖区内有15处旅游景点，包括茶古海滩、沙尾角、茶古红树林、茶古亭、南寿寺、芒街教堂和卡龙河沿岸风景区等。这些条件为开发串联城区、口岸和滨海地区的旅游线路创造了有利条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXa9VQSD9hh5ac74fpvGaYarV-oBrvb0cPZ0y6G-lZ_dKJJ_vyhERWDpwBnh4A4Bo1A%2Fimg20261029153747-1-11zon.jpg.avif&q=75" alt="img20261029153747-1-11zon.jpg"></div><p align="center"><em>img20261029153747-1-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXa9VQSD9hh5ac74fpvGaYarV-oBrvb0cPZ0y6G-lZ_dKJJ_vyhERWDpwBnh4A4Bo1A/img20261029153747-1-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="img20261029153747-1-11zon.jpg"></div><p align="center"><em>img20261029153747-1-11zon.jpg</em></p>
 
 中国游客经芒街国际口岸北仑河二桥通道入境越南。
 
 芒街一坊人民委员会将边境旅游和滨海旅游作为两大发展重点，持续深化跨境旅游合作，不断丰富旅游产品。当地依托芒街国际口岸，积极加强与国际旅行社的合作，定期联合组织旅游线路考察活动（Famtrip），大力推广“芒街一坊—东兴”旅游线路。针对一日游游客，当地重点开发边境风光游、宗教与民俗文化体验、市场及免税店购物、越中美食品鉴等特色旅游产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTvi95mqY6HfxbMwWVO7tRDS5OWE01CAEcMKs7nq1Rr_svVGB0e_z70unbhRqxKjQeLm6satTifyzJtxd9dny1nnxA6RbiiBCMsKP9ybeN-caF3gTvpPZq8RfCBlAuiYIABpv00iRqklkJ2aC5qUCvN5xOK7iYVXj9yAhPDdD8gP%2F1796375567534-7523521471170002645-7523521471170002645-067a311076ac6a262a3fe9e892d08c27-1-11zon.jpg.avif&q=75" alt="1796375567534-7523521471170002645-7523521471170002645-067a311076ac6a262a3fe9e892d08c27-1-11zon.jpg"></div><p align="center"><em>1796375567534-7523521471170002645-7523521471170002645-067a311076ac6a262a3fe9e892d08c27-1-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTvi95mqY6HfxbMwWVO7tRDS5OWE01CAEcMKs7nq1Rr_svVGB0e_z70unbhRqxKjQeLm6satTifyzJtxd9dny1nnxA6RbiiBCMsKP9ybeN-caF3gTvpPZq8RfCBlAuiYIABpv00iRqklkJ2aC5qUCvN5xOK7iYVXj9yAhPDdD8gP/1796375567534-7523521471170002645-7523521471170002645-067a311076ac6a262a3fe9e892d08c27-1-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="1796375567534-7523521471170002645-7523521471170002645-067a311076ac6a262a3fe9e892d08c27-1-11zon.jpg"></div><p align="center"><em>1796375567534-7523521471170002645-7523521471170002645-067a311076ac6a262a3fe9e892d08c27-1-11zon.jpg</em></p>
 
 游客参观芒街一坊沙尾边境宣传展示区。
 
@@ -554,29 +606,29 @@ Halong Sailing Festival 2026
 
 广宁博物馆2026年第100万名游客是老挝人民民主共和国琅勃拉邦省人民检察院检察长Khampasong Dithyavong。值此之际，广宁市文化体育和旅游厅领导代表向这位特别的游客赠送鲜花和纪念品，表示热烈欢迎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2cLlvCwJAkF1KZnWtpiX6bTecTiu4mFV4_cgITw3Q_IDw%2Fimg-9362-11zon.jpg.avif&q=75" alt="img-9362-11zon.jpg"></div><p align="center"><em>img-9362-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2cLlvCwJAkF1KZnWtpiX6bTecTiu4mFV4_cgITw3Q_IDw/img-9362-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="img-9362-11zon.jpg"></div><p align="center"><em>img-9362-11zon.jpg</em></p>
 
 广宁市文化体育和旅游厅领导向广宁博物馆2026年第100万名游客Khampasong Dithyavong赠送纪念品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVMhvQhmaWS5LlhvxVTL6Dmbn6BMG-m31qJXX6_sOT71tcWP83am_5Cy_J9PehFEKUXdJWqlGckLCIEKj3OmQD7QESRtV_KY57Vi0cp5TzYlaevbNk4h0JoK5DdcvWTIJxvbH2L8J0qdjD9QgLuyfJx5xOK7iYVXj9yAhPDdD8gP%2F1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg.avif&q=75" alt="1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg"></div><p align="center"><em>1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVMhvQhmaWS5LlhvxVTL6Dmbn6BMG-m31qJXX6_sOT71tcWP83am_5Cy_J9PehFEKUXdJWqlGckLCIEKj3OmQD7QESRtV_KY57Vi0cp5TzYlaevbNk4h0JoK5DdcvWTIJxvbH2L8J0qdjD9QgLuyfJx5xOK7iYVXj9yAhPDdD8gP/1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg"></div><p align="center"><em>1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg</em></p>
 
 广宁博物馆—图书馆馆长杜决进向游客赠送纪念品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2f663HTJ71MUFeM80AGTxrqecTiu4mFV4_cgITw3Q_IDw%2Fimg-9424-11zon.jpg.avif&q=75" alt="img-9424-11zon.jpg"></div><p align="center"><em>img-9424-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2f663HTJ71MUFeM80AGTxrqecTiu4mFV4_cgITw3Q_IDw/img-9424-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="img-9424-11zon.jpg"></div><p align="center"><em>img-9424-11zon.jpg</em></p>
 
 旅游团参观煤炭行业展区，了解露天采煤和井下采煤模型。
 
 广宁市博物馆—图书馆是广宁重要的公共文化设施，被越南文化体育和旅游部评定为一级博物馆。2026年，广宁博物馆接收了由各组织和个人捐赠的近300件珍贵实物和历史照片，并联合举办了11场专题陈列和展览。参观门票收入预计超过305亿越南盾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2fKfL-o52X-sKB_SqCPnxi7ecTiu4mFV4_cgITw3Q_IDw%2Fimg-9443-11zon.jpg.avif&q=75" alt="img-9443-11zon.jpg"></div><p align="center"><em>img-9443-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2fKfL-o52X-sKB_SqCPnxi7ecTiu4mFV4_cgITw3Q_IDw/img-9443-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="img-9443-11zon.jpg"></div><p align="center"><em>img-9443-11zon.jpg</em></p>
 
 旅游团参观广宁各民族文化展区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2fFfj0tA-atPO_ciD6LsayaecTiu4mFV4_cgITw3Q_IDw%2Fimg-9446-11zon.jpg.avif&q=75" alt="img-9446-11zon.jpg"></div><p align="center"><em>img-9446-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2fFfj0tA-atPO_ciD6LsayaecTiu4mFV4_cgITw3Q_IDw/img-9446-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="img-9446-11zon.jpg"></div><p align="center"><em>img-9446-11zon.jpg</em></p>
 
 旅游团参观“胡志明主席与广宁”专题展区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVL3RPoPJISfOySUZW2KGTTEBsB4AemjdPm-KtNbGHrbB26yLRMEtpl9k05SjMak8nwB9RbFQu0_N5UB12U3S9p2v5CBviVYdf1DDUHViore%2F939705345-1510919374476840-7625767678750942667-n-11zon.jpg.avif&q=75" alt="939705345-1510919374476840-7625767678750942667-n-11zon.jpg"></div><p align="center"><em>939705345-1510919374476840-7625767678750942667-n-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVL3RPoPJISfOySUZW2KGTTEBsB4AemjdPm-KtNbGHrbB26yLRMEtpl9k05SjMak8nwB9RbFQu0_N5UB12U3S9p2v5CBviVYdf1DDUHViore/939705345-1510919374476840-7625767678750942667-n-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="939705345-1510919374476840-7625767678750942667-n-11zon.jpg"></div><p align="center"><em>939705345-1510919374476840-7625767678750942667-n-11zon.jpg</em></p>
 
 广宁博物馆讲解员向2026年越南小姐大赛的佳丽们介绍馆内各展区。
 
@@ -590,7 +642,7 @@ Halong Sailing Festival 2026
 
 （本报讯）12月15日上午，下龙湾—安子山世界自然遗产管理委员会与世界最美海湾协会代表团举行工作会谈。代表团由协会主席布鲁诺·博达尔（Bruno Bodard）率领，双方就拟于2027年4月28日至5月2日在广宁下龙湾举行的协会成立30周年庆祝活动筹备工作交换了意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfelczfpGe-qf9lgVXU_Mfl1KZlTZ7adE-0BVge_-EAPecTiu4mFV4_cgITw3Q_IDw%2Fimg-9052-11zon.jpg.avif&q=75" alt="img-9052-11zon.jpg"></div><p align="center"><em>img-9052-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfelczfpGe-qf9lgVXU_Mfl1KZlTZ7adE-0BVge_-EAPecTiu4mFV4_cgITw3Q_IDw/img-9052-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="img-9052-11zon.jpg"></div><p align="center"><em>img-9052-11zon.jpg</em></p>
 
 会上，世界最美海湾协会、下龙湾—安子山世界自然遗产管理委员会以及有关部门和单位代表就加强下龙湾世界遗产的管理与保护、进一步发挥其遗产价值等内容进行了交流，并就双方今后的合作方向展开讨论。
 
@@ -610,13 +662,13 @@ Halong Sailing Festival 2026
 
 作为2026—2027年越中旅游合作年框架下的一项活动，本次演出是推动落实广宁与广西合作内容的具体举措。预计将有约1000名代表、艺术家和观众参加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVi9UXaV9wRL_yNdCu_HaTVKfG6g4dYevsQoLGV9Q0OPqJaZ2nOv5EntiL6xzX4_tw%2Fscreenshot-14-12-2026.jpg.avif&q=75" alt="screenshot-14-12-2026.jpg"></div><p align="center"><em>screenshot-14-12-2026.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVi9UXaV9wRL_yNdCu_HaTVKfG6g4dYevsQoLGV9Q0OPqJaZ2nOv5EntiL6xzX4_tw/screenshot-14-12-2026.jpg.avif?w=1200&ssl=1&quality=75" alt="screenshot-14-12-2026.jpg"></div><p align="center"><em>screenshot-14-12-2026.jpg</em></p>
 
 该活动在“2026—2027越中旅游合作年”框架内举办，旨在将越南广宁与中国广西壮族自治区之间的各项合作内容落到实处。
 
 整场演出时长约100分钟，分为“两地风韵”“友谊之桥”和“携手同行，共同发展”三个篇章。除参加文艺演出外，广西艺术团还将前往广宁博物馆、下龙湾和安子山，开展交流、参观和体验等活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVi9UXaV9wRL_yNdCu_HaTVKfG6g4dYevsQoLGV9Q0OPyJrJf7ddjvH1gOKk2f_rVw%2Fscreenshot-14-12-5252.jpg.avif&q=75" alt="screenshot-14-12-5252.jpg"></div><p align="center"><em>screenshot-14-12-5252.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVi9UXaV9wRL_yNdCu_HaTVKfG6g4dYevsQoLGV9Q0OPyJrJf7ddjvH1gOKk2f_rVw/screenshot-14-12-5252.jpg.avif?w=1200&ssl=1&quality=75" alt="screenshot-14-12-5252.jpg"></div><p align="center"><em>screenshot-14-12-5252.jpg</em></p>
 
 “广宁—广西：欢聚一堂，共放光彩”文艺演出将在广宁市规划会展宫举行。
 
@@ -632,13 +684,13 @@ Halong Sailing Festival 2026
 
 （本报讯）近日，越中海关第十二次“两国四方”会谈在中国广西钦州市举行。中国南宁海关与越南第六、第八和第十六区域海关就多项重要议题达成共识，重点推进芒街—东兴、友谊—友谊关两对口岸的智慧口岸建设，并研究将这一模式推广至茶岭—龙邦口岸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXRQdHajk88JMG3dd34S3ikHbPGwFO-eHFwx3IlPBZjhDEyvaJdWS9TSfeM0ZZjM8hA%2F261203-144150-11zon.jpg.avif&q=75" alt="261203-144150-11zon.jpg"></div><p align="center"><em>261203-144150-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRQdHajk88JMG3dd34S3ikHbPGwFO-eHFwx3IlPBZjhDEyvaJdWS9TSfeM0ZZjM8hA/261203-144150-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="261203-144150-11zon.jpg"></div><p align="center"><em>261203-144150-11zon.jpg</em></p>
 
 越中海关第十二次“两国四方”会谈现场。
 
 为适应进出口货运量持续增长的需要，各方同意加强协作，推进海关监管方式现代化，提升口岸通关能力，保障边境安全。各方将重点推进芒街—东兴、友谊—友谊关两对国际口岸的智慧口岸建设，同时研究在茶岭—龙邦口岸推广这一模式的可行性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXRQdHajk88JMG3dd34S3ikGeeuYywIzknOVtTXT-zSUdFbLkUlqJWtnwglOm5CXwFA%2F261203-861-11zon.jpg.avif&q=75" alt="261203-861-11zon.jpg"></div><p align="center"><em>261203-861-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRQdHajk88JMG3dd34S3ikGeeuYywIzknOVtTXT-zSUdFbLkUlqJWtnwglOm5CXwFA/261203-861-11zon.jpg.avif?w=1200&ssl=1&quality=75" alt="261203-861-11zon.jpg"></div><p align="center"><em>261203-861-11zon.jpg</em></p>
 
 南宁海关和越南第十六、第八、第六区域海关负责人在会谈期间签署合作纪要。
 
@@ -658,7 +710,7 @@ Halong Sailing Festival 2026
 
 Vào sáng sớm ngày mùng 5 tháng 5 âm lịch, trong dịp Tết Đoan Ngọ, người Việt múc một thìa rượu nếp, bày biện hoa quả theo mùa, rồi ra ngoài hái vài nắm lá thuốc. Những hành động tưởng chừng như bình thường ấy lại chính là cách mà Tết Đoan Ngọ ở Việt Nam được lưu truyền cho đến ngày nay. Ngày lễ có nguồn gốc từ Trung Quốc này, sau khi trải qua quá trình bản địa hóa ở Việt Nam, đã từ lâu hòa nhập vào nhịp sống nông nghiệp và sinh hoạt gia đình.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEN63-b6An15LOZEq4qerPz%2Fimg5175.jpg.avif&q=75" alt="img5175.jpg"></div><p align="center"><em>img5175.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEN63-b6An15LOZEq4qerPz/img5175.jpg.avif?w=1200&ssl=1&quality=75" alt="img5175.jpg"></div><p align="center"><em>img5175.jpg</em></p>
 
 与时令节律相伴的节日 Một ngày Tết gắn với nhịp mùa
 
@@ -666,7 +718,7 @@ Vào sáng sớm ngày mùng 5 tháng 5 âm lịch, trong dịp Tết Đoan Ng�
 
 Đoan Ngọ diễn ra vào thời điểm bắt đầu những ngày nắng nóng gay gắt của mùa hè. Với cư dân nông nghiệp, đây cũng là thời điểm cây trái vào mùa, đồng ruộng bước vào giai đoạn sinh trưởng mạnh và sâu bệnh có nguy cơ phát triển. Bởi vậy, người Việt gọi vui đây là Tết “giết sâu bọ”. Ngay từ sáng sớm, nhiều gia đình ăn cơm rượu nếp, hoa quả, bánh tro, bánh ú... với quan niệm dân gian rằng những món ăn này giúp “diệt sâu bọ” trong cơ thể, phòng bệnh khi thời tiết chuyển sang giai đoạn nóng bức.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGAEdRBjRCpsx_AGzj-ULq7Q3RShRlNXImMLX97sFRE4rduxi88HGzp0mhAaj6er6M%2Fvn-11134259-7r98o-lwwo79umgcm36e.jpg.avif&q=75" alt="vn-11134259-7r98o-lwwo79umgcm36e.jpg"></div><p align="center"><em>vn-11134259-7r98o-lwwo79umgcm36e.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGAEdRBjRCpsx_AGzj-ULq7Q3RShRlNXImMLX97sFRE4rduxi88HGzp0mhAaj6er6M/vn-11134259-7r98o-lwwo79umgcm36e.jpg.avif?w=1200&ssl=1&quality=75" alt="vn-11134259-7r98o-lwwo79umgcm36e.jpg"></div><p align="center"><em>vn-11134259-7r98o-lwwo79umgcm36e.jpg</em></p>
 
 糯米酒酿 ﻿Cơm rượu nếp
 
@@ -680,7 +732,7 @@ Ngày xưa, tục “khảo cây” từng tồn tại ở nhiều vùng quê c�
 
 Một trong những nét đặc sắc nhất của Tết Đoan Ngọ Việt Nam nằm ở các món ăn. Mâm lễ của nhiều gia đình không thể thiếu món cơm rượu nếp. Gạo nếp được đồ chín, để lên men, tạo thành những hạt cơm mềm, thơm, có vị ngọt và chút nồng của men rượu. Người Việt không chưng cất thành rượu màăn từng thìa cơm rượu vào buổi sáng mùng 5 tháng 5. Và cơm rượu Tết Đoan ngon từ lâu đã trở thành một phần ký ức gia đình.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGRlyH1zbprVOAFkzxkXy93nvsF3Dy3ILPOS482KqjlDA%2Fphoto-1782027694378.png.avif&q=75" alt="photo-1782027694378.png"></div><p align="center"><em>photo-1782027694378.png</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGRlyH1zbprVOAFkzxkXy93nvsF3Dy3ILPOS482KqjlDA/photo-1782027694378.png.avif?w=1200&ssl=1&quality=75" alt="photo-1782027694378.png"></div><p align="center"><em>photo-1782027694378.png</em></p>
 
 多所学校为学生组织端午节体验活动。 ﻿Nhiều trường học tổ chức cho học sinh trải nghiệm Tết Đoan ngọ.
 
@@ -696,7 +748,7 @@ Miền Bắc thường có rượu nếp, bánh tro và hoa quả. Miền Trung 
 
 Đặc biệt, tục ăn thịt vịt ở một số địa phương miền Trung và miền Bắc còn gắn với một phong tục rất thú vị: “Tết bố vợ”. Những người con rể chọn đôi vịt béo mang biếu bố mẹ vợ. Tập tục này vừa liên quan đến quan niệm dân gian về tính mát của thịt vịt sau khi đã ăn nhiều món “nóng” trong ngày, vừa hàm chứa lòng biết ơn và sự kính trọng của con rể đối với bố mẹ vợ.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcF6oup0klQGAJNlosaBmilC%2F7.jpg.avif&q=75" alt="7.jpg"></div><p align="center"><em>7.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcF6oup0klQGAJNlosaBmilC/7.jpg.avif?w=1200&ssl=1&quality=75" alt="7.jpg"></div><p align="center"><em>7.jpg</em></p>
 
 年轻人体验“黎朝升龙宫廷端午节”主题活动。 ﻿ Các bạn trẻ thích thú khám phá chủ đề “Tết Đoan ngọ trong cung đình Thăng Long thời Lê”.
 
@@ -704,7 +756,7 @@ Miền Bắc thường có rượu nếp, bánh tro và hoa quả. Miền Trung 
 
 Tết Đoan Ngọ của người Việt còn đặc biệt ở hệ thống phong tục liên quan đến cây thuốc. Ở một số nơi, người dân có tục hái lá vào đúng ngày mùng 5 tháng 5, nhất là vào giờ Ngọ, đem phơi khô để dùng dần. Người Cơ Tu ở miền Trung cũng có tập tục hái các loại lá trong ngày này, gọi là “lá mùng Năm”, sử dụng làm nước uống.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHE3DYg4wEbWNyNamYDEfuG%2F5.jpg.avif&q=75" alt="5.jpg"></div><p align="center"><em>5.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHE3DYg4wEbWNyNamYDEfuG/5.jpg.avif?w=1200&ssl=1&quality=75" alt="5.jpg"></div><p align="center"><em>5.jpg</em></p>
 
 端午节当天，胡志明市的小商贩售卖各式糕点。 ﻿Tiểu thương bán các loại bánh trong ngày Tết Đoan ngọ tại TP Hồ Chí Minh.
 
@@ -713,36 +765,6 @@ Tết Đoan Ngọ của người Việt còn đặc biệt ở hệ thống phon
 Tết Đoan Ngọ ngày nay của Việt Nam đã được truyền lại qua mâm cơm, sản vật và phong tục gia đình. Trong bát cơm rượu nếp, quả mận đầu mùa, chiếc bánh tro hay đôi vịt biếu bố mẹ vợ có cả câu chuyện về mùa hè, về lao động, về tri thức dân gian và trên hết là cách người Việt gìn giữ tình thân qua những phong tục tưởng như rất đỗi bình thường, đã tô thêm cho văn hóa Việt Nam một sắc màu ấm áp và bền lâu.
 
 標籤：越南端午节
-
-
----
-### 2026年第二次中越海警北部湾联合巡逻圆满结束
-
-*2026-11-30 16:22｜新闻 - 广宁报纸*
-
-11月24日至26日，为期三天的2026年第二次中越海警北部湾分界线附近海域联合巡逻圆满完成。在双方高度负责的精神下，本次联合巡逻取得圆满成功，为建设和平、稳定、法治的北部湾海域作出了积极贡献。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9KKc4MSTTmrU_splq1h9M8FStWO4TKSmUvkPKukH5_f4QJNxawH3NBCk1WHswAjyDsEgK58izPtjU_nObHDShiIR-pRIqVzqJB-O-qwOmtW3o_faEbnIXufHwOsxIBJFxnFtFY5SXw4T-M5ofKhfWb%2F1795752592801-1503526676895548339-9207461226020188841-d62a978e2d37d2ee3f2b8a7574bea681-20261128.jpg.avif&q=75" alt="1795752592801-1503526676895548339-9207461226020188841-d62a978e2d37d2ee3f2b8a7574bea681-20261128.jpg"></div><p align="center"><em>1795752592801-1503526676895548339-9207461226020188841-d62a978e2d37d2ee3f2b8a7574bea681-20261128.jpg</em></p>
-
-越南海警8002号舰编队参加此次联合巡逻。
-
-此次任务具有特殊重要意义，标志着中越两国海警在北部湾开展联合巡逻检查合作正式迈入20周年。
-
-自2006年至今，双方已累计组织开展31次联合巡逻检查。这一行动充分体现了中越两国海上执法力量在北部湾海域的密切协作，成为本地区海上执法合作的亮点，对两国在海上作业的渔民具有重要意义，进一步培育了双方传统友谊，共同将北部湾建设成为和平、稳定、法治的海域。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8M6N4998AnFz7j_m-GAqdpZsvmqBcqbuapGHhjuHG7RRkfxOh2WmThRCtlSI5dBH8%2F255-4385mxf08-29-34-02still001-20261128.jpg.avif&q=75" alt="255-4385mxf08-29-34-02still001-20261128.jpg"></div><p align="center"><em>255-4385mxf08-29-34-02still001-20261128.jpg</em></p>
-
-越南海警编队投放鱼苗、蟹苗，增殖养护水产资源。
-
-执行任务期间，两国海警力量举行了直接会谈，交流并核对海上行动计划；总结两国海上执法合作20周年成果；组织开展海上搜救演练；对在分界线附近海域从事渔业捕捞作业的两国渔船进行检查与监管；向两国渔民宣传普及海上作业法律法规；并通过通话对本次联合巡逻行动进行总结。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-83gFegM34JudAZ41BXErWSgWawXu7CtxP1561gbFp3vhkfxOh2WmThRCtlSI5dBH8%2F255-4446mxf08-37-33-24still001-20261128.jpg.avif&q=75" alt="255-4446mxf08-37-33-24still001-20261128.jpg"></div><p align="center"><em>255-4446mxf08-37-33-24still001-20261128.jpg</em></p>
-
-与会代表出席悼念在北部湾海域牺牲的烈士和遇难渔民仪式。
-
-2026年第二次越中北部湾分界线附近海域联合巡逻取得圆满成功，实现了全方位安全保障。双方密切配合，高质量完成了既定各项任务和计划。
-
-標籤：中越海警海域联合巡逻
 
 
 ---

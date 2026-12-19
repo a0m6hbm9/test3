@@ -1,3 +1,63 @@
+### Gradual resumption of eClass services days after hack
+
+*2026-12-19 16:33*
+
+added by RTHK
+
+Gradual resumption of eClass services days after hack
+
+2026-12-19 HKT 16:33
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882131_1_20261219104158.jpg?w=1200&ssl=1&quality=75" alt="eClass says it has filed a report with the police. Image courtesy of eClass website"></div>
+
+eClass says it has filed a report with the police. Image courtesy of eClass website
+
+Online school platform eClass said services had gradually resumed since 9am on Friday in the wake of a cyberattack that exposed data from about 50 schools. The platform said restoration times will vary among schools as it is working with third-party specialists to conduct security checks and ensure systems are stable and safe before fully reopening them. The gradual resumption came days after eClass informed schools on Monday that its system had come under a malicious cyberattack and that it had suspended all services to protect school systems and data. The company added that it had filed a report with the police over the incident.
+
+Edited by Edmond Fong
+
+
+---
+### Cost, war, AI curbs top plans for Dems in new Congress
+
+*2026-12-19 16:27*
+
+added by RTHK
+
+Cost, war, AI curbs top plans for Dems in new Congress
+
+2026-12-19 HKT 16:27
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882126_1_20261219101729.jpg?w=1200&ssl=1&quality=75" alt="Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters"></div>
+
+Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters
+
+Top US senator Chuck Schumer has vowed Democrats will work to cut costs for average Americans, curb the widely unpopular Iran war and put limits on AI, as he laid out the party's priorities for the new Congress. "In 16 days, folks, this Congress stops working for Donald Trump and starts working for the American people," he told a news conference alongside other Senate Democrats on Friday. "We'll open the Congress with simple, impactful bills that can pass both chambers quickly, to show Americans we can deliver and deliver fast," he said. "If it takes more than a sentence to explain what the bill does for a working family, it's not ready." Key goals include lowering costs, reining in corruption, restraining the war against Iran, working to demilitarise US Immigration and Customs Enforcement and putting guardrails on AI, which "must be our highest priority". Trump has staunchly defended the Iran war as necessary to keep Tehran from acquiring a nuclear bomb and has opposed restrictions on AI, setting up a showdown with Democrats over those and other issues. Democrats won sweeping majorities in both chambers of Congress in midterm elections last month in a stinging rebuke to Trump's Republican Party. Both Trump and Vice President JD Vance have blamed the election losses on the unpopularity of the war against Iran, which the United States and Israel launched in late February and which sharply increased prices in the US, especially of fuel. (AFP)
+
+Edited by Edmond Fong
+
+
+---
+### Cold weather warning in force
+
+*2026-12-19 16:22*
+
+added by RTHK
+
+Cold weather warning in force
+
+2026-12-19 HKT 16:22
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882148_1_20261219162231.jpg?w=1200&ssl=1&quality=75" alt="Temperatures are expected to fall to 10 to 11 degrees Celsius over the next two days in urban ares. Photo: RTHK"></div>
+
+Temperatures are expected to fall to 10 to 11 degrees Celsius over the next two days in urban ares. Photo: RTHK
+
+The Hong Kong Observatory issued the cold weather warning at 11.45am on Saturday. Rain is expected as a cold front moves across the coast of Guangdong with temperatures forecast to drop further later in the day. Urban temperatures are expected to fall to around 10 to 11 degrees Celsius on Sunday and Monday. "Temperatures over high ground may even be close to the freezing point," the observatory said. The Social Welfare Department is reminding the elderly to take precautions during the cold spell and urging residents to check on neighbours who live alone. The Department of Health has also urged people with chronic illnesses, especially those with untreated hypothyroidism, to take extra care to stay warm in the cold weather. The observatory forecasts temperature to go up above 20 degrees by next week.
+
+Edited by Edmond Fong
+
+
+---
 ### AFCD set for start on Po Pin Chau bans, dog controls
 
 *2026-12-19 15:23*
@@ -8,11 +68,11 @@ AFCD set for start on Po Pin Chau bans, dog controls
 
 2026-12-19 HKT 15:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882145_1_20261219141246.jpg&q=75" alt="People who reserve slots for Po Pin Chau trail walks but fail to turn up face six-month bans starting Christmas Day. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882145_1_20261219141246.jpg?w=1200&ssl=1&quality=75" alt="People who reserve slots for Po Pin Chau trail walks but fail to turn up face six-month bans starting Christmas Day. File photo: RTHK"></div>
 
 People who reserve slots for Po Pin Chau trail walks but fail to turn up face six-month bans starting Christmas Day. File photo: RTHK
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882145_2_20261219152356.jpg&q=75" alt="The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882145_2_20261219152356.jpg?w=1200&ssl=1&quality=75" alt="The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK"></div>
 
 The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK
 
@@ -951,63 +1011,5 @@ Kenneth Fok elected as new SF&OC president
 Kenneth Fok succeeds his father as head of the Sports Federation & Olympic Committee of Hong Kong, China. Photo courtesy of SF&OC
 
 Lawmaker Kenneth Fok was elected as the new president of the Sports Federation & Olympic Committee of Hong Kong, China (SF&OC) on Thursday. He succeeded his father Timothy Fok, who stepped down from the position after 28 years. Kenneth Fok said the organisation will serve as a bridge between sports associations, athletes, the government and the international community. It'll also facilitate the development of athletes, he said. Kenneth Fok represents the sports, performing arts, culture and publication constituency in Legco.
-
-Edited by Edmond Fong
-
-
----
-### 'New Asean HK centre will boost trade'
-
-*2026-12-17 21:25*
-
-added by RTHK
-
-'New Asean HK centre will boost trade'
-
-2026-12-17 HKT 21:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881939_1_20261217204631.jpg&q=75" alt="Kao Kim Hourn says Hong Kong can serve as a bridge between the Chinese mainland and Asean. File photo: RTHK"></div>
-
-Kao Kim Hourn says Hong Kong can serve as a bridge between the Chinese mainland and Asean. File photo: RTHK
-
-Members of the Association of Southeast Asian Nations (Asean) believe Hong Kong's accession to the Regional Comprehensive Economic Partnership (RCEP) benefit both sides, its secretary-general Kao Kim Hourn said. Speaking at the opening ceremony of the Asean Hong Kong Economic and Trade Centre on Thursday, Kao reiterated his support for Hong Kong to join the RCEP. Kao expressed his hope that the new centre would consolidate existing free trade and investment agreements, support small and medium enterprises, as well as promote trade, investment and exchanges. He also said the new platform could draw on the SAR's strengths in finance, trade, innovation and professional services to support Asean’s digital and green transformation. Kao went on to say that Hong Kong could serve as a bridge between the Chinese mainland and Asean to boost exchanges and cooperation in tourism, education and professional fields.
-
-Edited by Edmond Fong
-
-
----
-### Evening News on TV32 - Dec 17
-
-*2026-12-17 20:34*
-
-Top stories for Thursday, Dec 17, 2026 ...
-
-added by RTHK
-
-Evening News on TV32 - Dec 17
-
-2026-12-17 HKT 20:34
-
-- Two education institutions report data breaches as hundreds of SMEs apply for free AI-powered security scans. - Philippine senators find Vice President Sara Duterte guilty of holding unexplained wealth. - Experts say the majority of tropical coral reefs may suffer serious bleaching in the coming months.
-
-Top stories for Thursday, Dec 17, 2026
-
-
----
-### New QMH clinical block to begin services on Jan 11
-
-*2026-12-17 19:12*
-
-added by RTHK
-
-New QMH clinical block to begin services on Jan 11
-
-2026-12-17 HKT 19:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881919_1_20261217184838.jpg&q=75" alt="Libby Lee, left, and HA chairman Chan Kin-por meet the media. Photo: RTHK"></div>
-
-Libby Lee, left, and HA chairman Chan Kin-por meet the media. Photo: RTHK
-
-The Hospital Authority (HA) said clinical services at Queen Mary Hospital will be moved to its new clinical block starting from January 11. A new emergency room at the new facility is expected to open on January 20, while all services at the new building will come into operation by the Lunar New Year, which starts on February 6. Speaking to reporters on Thursday, HA chief executive Libby Lee said authorities have completed inspections of the 28 lifts at the building. Faulty lifts at the new block had delayed the launch of the hospital's clinical services. Lee added that the new facility would become a hub for acute and critical care services on Hong Kong Island. “Following the opening of the new clinical block, Queen Mary Hospital will become the largest public hospital on Hong Kong Island,” she said. “The new building features a rooftop helipad, which can enhance the city’s air rescue network for emergency and critically ill patients while strengthening support for patients on outlying islands. “It reinforces the role of the hospital as a trauma centre.” When there is a major disaster or an incident involving a large number of injured people, the helipad can be used as an emergency landing site for rescue operations, Lee said. She also said the new facility would improve treatment for patients who suffer a stroke or chest pain. The HA hopes to cut the time required for patients to receive treatment from 100 minutes to 50 minutes.
 
 Edited by Edmond Fong

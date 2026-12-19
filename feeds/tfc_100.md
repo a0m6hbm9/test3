@@ -100,7 +100,7 @@
 ---
 ### 移工政策傳言動態
 
-*2026-12-18 06:38｜更新：2026-12-18 10:43｜spring*
+*2026-12-18 06:38｜更新：2026-12-19 08:31｜spring*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157640_2.png&q=75"></div>
 
@@ -157,6 +157,10 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F2027migrantdomesticworker-1.jpg&q=75"></div>
 
 家事移工薪資不隨基本工資調漲，本外勞薪資制度有哪些差異？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4461-7.jpg&q=75"></div>
+
+網路謠言捏造勞動部針對移工失聯之回應。無論移工適不適用《勞基法》，移工曠職、行蹤不明時，雇主均可依相關法律或勞動契約約定，行使契約終止權
 
 網路流傳「移工工作10年領百萬退休金」是錯誤計算的誤導訊息
 

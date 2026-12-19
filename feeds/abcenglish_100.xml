@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T07:25:07+00:00</updated>
+  <updated>2026-12-19T08:50:09+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-3/107519834</id>
+    <title>Quick hits: Terrific Trav's heartfelt message and Inglis's agonising end</title>
+    <updated>2026-12-19T08:50:09+00:00</updated>
+    <author>
+      <name>Henry Hanson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Travis Head sends a special message after another Adelaide Oval masterclass and Josh Inglis drops to his haunches after a heartbreaking end to a fantastic knock. Here are the quick hits from day three of the second Test.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-3/107519834"/>
+    <summary>Travis Head sends a special message after another Adelaide Oval masterclass and Josh Inglis drops to his haunches after a heartbreaking end to a fantastic knock. Here are the quick hits from day three of the second Test.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-19T08:50:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/australia-new-zealand-second-test-day-three-analysis/107519868</id>
+    <title>Head's annual Adelaide ton and Inglis's resilience rescue Australia</title>
+    <updated>2026-12-19T08:40:46+00:00</updated>
+    <author>
+      <name>Russell Jackson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Test centuries are expected of Travis Head in Adelaide, and yet again the hometown hero delivered, but Josh Inglis's patient and resilient 99 might prove just as important.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/australia-new-zealand-second-test-day-three-analysis/107519868"/>
+    <summary>Test centuries are expected of Travis Head in Adelaide, and yet again the hometown hero delivered, but Josh Inglis's patient and resilient 99 might prove just as important.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-19T08:40:46+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688</id>
     <title>Space sector disappointed by failure to launch Australian astronaut</title>
@@ -346,43 +376,17 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736</id>
-    <title>Live: Black Caps reach stumps unscathed after Inglis falls for 99</title>
+    <title>Black Caps reach stumps unscathed after Inglis falls for 99</title>
     <updated>2026-12-19T00:07:50+00:00</updated>
     <author>
       <name>Chris De Silva, Dean Bilton, and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Kiwi openers Tom Latham and Devon Conway negotiate a tricky little period to reach stumps at 0-25 in their second innings. Follow live.
+    <content type="html"><![CDATA[<p>Kiwi openers Tom Latham and Devon Conway negotiate a tricky little period to reach stumps at 0-25 in their second innings to end day three of the second Test in Adelaide.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736"/>
-    <summary>Kiwi openers Tom Latham and Devon Conway negotiate a tricky little period to reach stumps at 0-25 in their second innings. Follow live.</summary>
+    <summary>Kiwi openers Tom Latham and Devon Conway negotiate a tricky little period to reach stumps at 0-25 in their second innings to end day three of the second Test in Adelaide.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-19T00:07:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/man-with-disability-homeless-broome-wa/107516238</id>
-    <title>Man with disability homeless after prison release</title>
-    <updated>2026-12-19T00:02:35+00:00</updated>
-    <author>
-      <name>Ruby Littler</name>
-    </author>
-    <content type="html"><![CDATA[<p>A disabled WA man's care provider says his case highlights a lack of support within the justice system.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/man-with-disability-homeless-broome-wa/107516238"/>
-    <summary>A disabled WA man's care provider says his case highlights a lack of support within the justice system.</summary>
-    <category term="Disabilities"/>
-    <category term="Homelessness"/>
-    <published>2026-12-19T00:02:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/teenager-injured-21yo-dead-fatal-motorbike-crash-herdsmans-cove/107519696</id>
-    <title>Rider dies, 15yo passenger injured in motorbike and bus collision</title>
-    <updated>2026-12-18T23:37:41+00:00</updated>
-    <content type="html"><![CDATA[<p>A young rider is dead and his 15-year-old female pillion passenger is in hospital after a motorcycle collided with a bus north of Hobart.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/teenager-injured-21yo-dead-fatal-motorbike-crash-herdsmans-cove/107519696"/>
-    <summary>A young rider is dead and his 15-year-old female pillion passenger is in hospital after a motorcycle collided with a bus north of Hobart.</summary>
-    <category term="Road Accidents and Incidents"/>
-    <published>2026-12-18T23:37:41+00:00</published>
   </entry>
 </feed>

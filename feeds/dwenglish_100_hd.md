@@ -1,3 +1,23 @@
+### China 'Dune' premier canceled amid rumored costume furore
+
+*2026-12-19 08:53*
+
+The Chinese premiere of the new "Dune" movie has been canceled, according to the film's Weibo account. This comes amid reported displeasure in Beijing over a costume modeled on robes worn by the Dalai Lama.
+
+標籤：News
+
+
+---
+### India news: Watchdog proposes social media curbs for children
+
+*2026-12-19 08:44*
+
+The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.
+
+標籤：News
+
+
+---
 ### Viktor Orban weaved a repressive web of state surveillance in Hungary
 
 *2026-12-19 07:24*
@@ -185,16 +205,6 @@ Germany's Bundesrat has voted to set up a working group to assess legal grounds 
 The European Union has pledged support and financial assistance to Serbia and urged a push for reforms. Amid a power change in Belgrade, is there a genuine shift in EU-Serbia relations?
 
 標籤：World
-
-
----
-### UK PM Burnham says half-size senate to replace House of Lords
-
-*2026-12-18 10:53*
-
-After a rare public statement from the office of King Charles III, Burnham said he would work closely with Buckingham Palace and other political parties to see through the changes.
-
-標籤：News
 
 
 ---
@@ -755,16 +765,6 @@ Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind 
 The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new state ministers have neo-Nazi backgrounds or stand accused of having had ties to far-right extremist groups in the past.
 
 標籤：Germany
-
-
----
-### Turkish Cypriot election result boosts federal camp ahead of UN talks
-
-*2026-12-09 15:04*
-
-What does Sunday's election victory for the Turkish Cypriot left mean for talks at the UN in New York on Thursday that seek to resume negotiations aimed at resolving the Cyprus issue and ending the island's division?
-
-標籤：World
 
 
 ---

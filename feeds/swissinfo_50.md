@@ -1,251 +1,3 @@
-### 法国会通过2027预算案 不信任案闯关失败
-
-*2026-12-19 07:20｜更新：2026-12-19 07:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570889.jpg%3Fver%3D45ad1a1a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社巴黎18日电） 法国国会今天完成2027年国家预算案的立法程序。在此之前，极左派提出的4项不信任动议未能获得足够票数支持而闯关失败。
-
-法国少数政府动用宪法特殊条款，在未经表决的情况下强行推动预算案过关，因而引发这些不信任动议。
-
-然而，由于其他反对党决定不推翻政府以免引发新一轮选举，由极左派政党提出的这些动议，距离所需过半门槛仍差了100票。
-
-法国经济部长勒斯鸠（Roland Lescure）乐见预算案通过，并称赞这是「充满企图心且平衡」的预算案。他表示，这项预算将把法国赤字占经济产出的比率从2026年的5.4%缩小至5%，但仍是欧盟赤字最严重的国家之一。
-
-他在致法新社的声明中说：「我向展现责任感的国会议员致敬。」
-
-法国国家预算分成两大部分，国会今天傍晚先通过社会安全预算，随后再通过中央政府预算。
-
-总理勒克努（Sebastien Lecornu）本周稍早分批推动预算案时，法国政府也挺过一连串不信任投票。
-
-左派政党批评这项预算案增加军警支出，却同时裁减公务员职缺、并延长移民享有特定公共服务的等待期。
-
-勒克努今天在国会表示，这是一项「稳健且务实」的预算案。
-
-部分预算条文因国会议员提出声请，将交由宪法委员会（Constitutional Council）审查。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 美军士兵Polymarket押注马杜洛遭捕获利　陪审团裁定有罪
-
-*2026-12-19 07:05｜更新：2026-12-19 07:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570917.jpg%3Fver%3D87070e74&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社纽约18日电） 美国检方表示，一名美军士兵因押注委内瑞拉前总统马杜洛（Nicolas Maduro）在今年一场军事突袭中遭推翻，获利40万美元，今天经陪审团裁定有罪。这名士兵也参与执行这场行动。 范戴克（Gannon Ken van Dyke）是美军特种部队的资深士兵，参与策划及执行1月那场震撼各界的行动，将马杜洛（Nicolas Maduro）及其妻子带往美国受审。
-
-预测市场日益热门，这起案件是迄今利用预测市场进行内线交易而遭定罪的最受瞩目案件之一。
-
-联邦检察官巴克利（Sean Buckley）证实裁决结果时表示：「今天陪审团的裁决清楚表明，政府雇员若滥用敏感及机密资讯谋取私利，将被追究刑事责任。」
-
-检方表示，范戴克在2026年1月3日行动展开前，曾在预测市场平台Polymarket分别下注13次。
-
-他遭控5项罪名，包括内线交易及窃取非公开政府资讯。 「纽约时报」报导，范戴克亲自出庭为自己辩护，最终其中4项罪名获判无罪，仅一项电信诈欺罪名成立，将择期量刑。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 川普预告古巴戏剧性发展 2年内政权恐变天
-
-*2026-12-19 07:05｜更新：2026-12-19 07:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570903.jpg%3Fver%3D05e59498&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社佛州棕榈滩18日电） 外界盛传美国可能会对古巴采取军事行动，美国总统川普今天表示，未来2年内古巴将发生「非常戏剧性且正面的事情」。
-
-川普在佛罗里达州被记者问及推翻古巴领导阶层的可能性时表示：「我认为在2年之内，古巴将会发生非常戏剧性且正面的事情。进展可能会更快。」川普表示他不愿讨论具体细节。
-
-他说：「我现在不想一直谈论推翻政权或其他任何人，但有些政权即将垮台，它们别无选择，只能垮台…但你们将会看到结果，而不是光说不练。」
-
-美国今年初推翻委内瑞拉社会主义总统马杜洛（Nicolas Maduro）后，开始加大对古巴的施压力道；委内瑞拉是这个由共产党领导的岛国的重要盟友。
-
-随着媒体报导指出白宫与军方正在制定行动计画，外界日益揣测美国可能会对古巴发动类似行动。
-
-川普曾多次声称美国可以「拿下」古巴，结束当地60多年的共产统治。他15日在迈阿密举行的20国集团（G20）峰会上也曾表示，「未来2年内古巴将会发生一些事情」。
-
-华府1月切断委内瑞拉对古巴的燃料供应，声称古巴对美国国家安全构成「非同寻常的威胁」。
-
-几个月后，华府制裁了与古巴政府有关的大多数交易，几乎断绝了古巴的所有收入来源。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 美国务院：索马利亚难民无永久居留权恐遭遣返
-
-*2026-12-19 06:35｜更新：2026-12-19 07:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570774.jpg%3Fver%3Dbbf69413&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿18日电） 美国国务院今天表示，居住在美国但未取得永久居留权的索马利亚难民可能遭到遣返，因为他们「对外交政策造成严重不利后果」。
-
-主管全球公共事务助理国务卿强生（Dylan Johnson）在声明中表示，这项认定将让国土安全部得以开始遣返数以千计未融入美国社会的索马利亚人。
-
-白宫在声明中表示，这项认定影响「超过4440名以难民身分入境但未能取得合法永久居留身分的索马利亚人」。
-
-这是川普政府打击美国索马利亚移民社群的最新举措。
-
-国土安全部先前已撤销索马利亚人的「临时保护身分」（TPS）。这项身分可保障持有者免遭遣返，适用对象是因战争、自然灾害或其他特殊情况返回原籍国后可能面临危险的人士。
-
-强生声明说，索马利亚持续存在恐怖主义威胁，恐怖分子将索马利亚部分地区当作避风港，从中策划、协助及执行行动。
-
-强生也表示，这项举措意在打击福利诈领。他在声明中说，索马利亚难民领取联邦福利「不成比例地高」，而且「在美索马利亚人诈领公共福利所得的大笔款项被汇往索马利亚」。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 法国耶诞前再迎示威　部署7万警力防暴
-
-*2026-12-19 06:35｜更新：2026-12-19 07:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570788.jpg%3Fver%3De9a1b02b&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社巴黎19日电） 法国今天部署大批维安人力，以因应新一波抗议活动，担忧在耶诞节采购潮的最后一个周末，两个月前震撼全法的暴动与抢劫事件恐将重演。
-
-10月17日，抗议生活成本高涨的示威演变为暴动，当局的处置方式至今仍受批评。内政部长努涅斯（Laurent Nunez）表示，为应对这波新的示威活动，将在全国部署7万名警力。他并批评，主办单位的言论带有「叛乱」意味。
-
-法国将于明年举行选举，选出接替即将卸任的中间派总统马克宏（Emmanuel Macron）的人选，法国民众的不满情绪在选前爆发。学生、工会与草根黄背心（Yellow Vests）运动纷纷发起抗议活动。
-
-虽然示威活动大致和平，但周边不时传出与警方爆发冲突或破坏公物的事件。最严重的事件发生在10月17日，当时参与者在多座城市攻击市政厅、洗劫商店、纵火烧车并造成严重破坏。
-
-警方也面临镇压过度暴力的指控，已针对涉嫌施暴的情事展开数十起内部调查。
-
-社群媒体上有人号召在今天与明天再度举行大规模抗议，这段期间是学校假期的第一个周末，也是耶诞节前最后一个购物周末。努涅斯17日向媒体表示，警察与宪兵在维护公共秩序上将「毫不退让」。
-
-这是年终假期购物季最重要的周末之一，商家却忧心忡忡。努涅斯宣布，将禁止在市中心与购物中心附近举行抗议活动。
-
-巴黎行政法院昨天晚间裁定，维持禁止在市中心示威的禁令，驳回有意在当地发起游行者提出的上诉。
-
-此举招致黄背心运动的谴责。黄背心运动8年前因反对马克宏政府计划调涨燃料税，发起大规模抗议而声势大振。
-
-黄背心运动原定行经巴黎市中心的游行遭禁，称这项禁令形同「宣战」，并警告此举可能适得其反。巴黎当局已提议将游行改道至市区东侧。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 安理会：黎巴嫩维和部队2027年缩编期间可继续任务
-
-*2026-12-19 05:35｜更新：2026-12-19 06:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570704.jpg%3Fver%3De82fe955&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社纽约联合国总部18日电） 联合国安理会今天同意，驻黎巴嫩维和部队在2027年底前分阶段撤离完成之前，可继续执行部分任务。
-
-安理会也表决通过将3月31日订为期限，届时须决定未来要向黎巴嫩提供何种支援。
-
-黎巴嫩与法国欢迎这项决议，但真主党（Hezbollah）批评相关决议「危险」。
-
-联合国驻黎巴嫩临时部队（UNIFIL）自1978年起部署于黎巴嫩，目前由来自法国、义大利、印尼、马来西亚等45国的7500名人员组成。
-
-UNIFIL长期扮演以色列与黎巴嫩之间的缓冲角色，但仍未能阻止好几轮冲突，包括3月在伊朗战事扩大之际爆发的以色列与真主党最新一轮冲突。
-
-尽管停火协议漏洞百出，以色列与黎巴嫩近期也展开直接会谈，真主党仍拒绝解除武装，以军也持续占领黎南部分地区。
-
-在以色列主要盟友美国施压下，安理会先前已表决，将UNIFIL的任务授权于2026年12月31日终止。
-
-安理会今天通过法国提出的妥协版决议，允许UNIFIL在未来12个月逐步缩编期间，继续履行部分职能。
-
-法国驻联合国大使邦纳丰（Jerome Bonnafont）在表决前介绍决议时表示，预计明年将有一支欧洲任务团部署到黎巴嫩，协助训练黎巴嫩军队。
-
-黎巴嫩总理萨拉姆（Nawaf Salam）欢迎联合国这项决定，称这有助于避免UNIFIL撤离后出现「安全真空」。
-
-他说：「虽然未能达成我们所有期望，但决议回应了黎巴嫩提出的多项关键诉求。」
-
-根据今天通过的决议内容，UNIFIL将继续在4个领域运作：协助排雷行动、支援黎巴嫩海军、向联合国安理会通报情势，以及在缩编期间担任黎巴嫩与以色列军方之间的联系窗口。
-
-黎巴嫩总统奥恩（Joseph Aoun）在表决前强调UNIFIL发挥的「重要作用」，并期盼由「多国部队」接手。
-
-声明说，这项安排将「让黎巴嫩军队得以做好准备，并进驻UNIFIL撤出的地区」。
-
-法国总统马克宏欢迎表决结果，并在X平台发文：「法国将继续与黎巴嫩站在一起，捍卫其主权，为整个区域建立和平与安全的未来。」
-
-以色列驻联合国大使达农（Danny Danon）形容UNIFIL是失败的任务，并感谢美国「带头推动这项任务结束，并推动以色列与黎巴嫩直接对话」。
-
-但真主党表示，这项决议「标志着国际社会处理以色列对黎巴嫩侵略的方式出现极度危险的转折点」。
-
-真主党说，安理会的表决无视「危机的根源：以色列持续占领黎巴嫩部分领土，并不断攻击、侵犯黎巴嫩主权」。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 德国收购军工集团KNDS一半股权　持股与法国平分
-
-*2026-12-19 05:35｜更新：2026-12-19 06:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570690.jpg%3Fver%3Dbfec1f7a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社柏林18日电） 德国今天表示，已签署协议收购主力战车制造商KNDS防务集团的50%股份，使德国政府在KNDS的持股比例与法国政府平起平坐。
-
-这项消息为德国政府长期以来争取该公司股权的努力画下句点。此前原定让该集团部分股份上市的计画受阻，导致这项持股案一度延宕。
-
-此外，在今年稍早一项下一代战机研发计画因法、德两国相关企业意见不合而宣告失败后，这笔交易也为欧洲国防合作注入一剂强心针。
-
-德国国防部与经济部在宣布这项股权收购案时表示，巴黎与柏林正「透过确保该公司持续作为欧洲陆军装备产业的中流砥柱，来强化欧洲的国防能力」。
-
-德国国防部长佩斯托瑞斯（Boris Pistorius）表示，这项收购让柏林得以「与我们的法国朋友平起平坐」共同持股，「透过此举，我们正为欧洲的国防合作做出……贡献，进而提升我们的防卫能力。同时，我们也保障了德国的高技术就业机会」。
-
-德国的声明并未透露这笔交易的价格。不过一名国会消息人士稍早向法新社透露，该笔股权的收购金额预计将超过66亿欧元（约69亿美元）。
-
-柏林当局是向德国一间家族企业买下这批股份，而该公司另一半的股权已由一家法国国营企业持有。
-
-KNDS成立于2015年，是由法国国营企业Nexter与德国企业克劳斯-玛菲．威格曼（Krauss-Maffei Wegmann）合并而成，是欧洲国防工业重要巨头，旗下产品包括雷克勒（Leclerc）与豹2（Leopard 2）主力战车。此外，该公司也生产装甲运兵车、自走炮、便携式军用桥梁以及其他重型军用车辆与装备。
-
-法、德两国政府在6月曾宣布一项早期计画，原拟将KNDS的20%股份在公开市场上市，并平分其余80%股权的控制权。然而由于部分投资人对国防产业的兴趣降温，该计画目前已无限期延后。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 犯嫌曼吉昂因纽约医保CEO命案遭判逾35年联邦徒刑
-
-*2026-12-19 03:05｜更新：2026-12-19 03:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570615.jpg%3Fver%3D39e53cd3&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社纽约18日电） 美国联合健康保险公司（UnitedHealthcare）执行长汤普森（Brian Thompson）2024年在纽约曼哈顿遭当街枪杀，犯嫌曼吉昂（Luigi Mangione）今天因2项跟踪致死罪名遭判处425个月联邦徒刑。这起命案凸显美国民众对医疗保险制度的深层不满。
-
-曼吉昂犯案后意外成为部分美国民众眼中的英雄，这些民众不满医疗体系重视获利胜过病患权益。然而，曼吉昂在今天的量刑庭讯上表达悔意，并驳斥外界将他视为英雄、汤普森则是恶人的说法。
-
-曼吉昂今年8月承认在汤普森赴纽约参加投资人会议期间开枪将其杀害，并承认2项意图杀人跟踪罪名。
-
-长达5个多小时的庭讯中，汤普森的妻子、兄弟及母亲主张曼吉昂不应将他当成整个保险业弊病的代罪羔羊。他们对于判决未能充分反映罪行严重程度深感失望。曼吉昂仍可提出上诉。
-
-曼吉昂当庭表示，他认为美国医疗体系确实需要改革，但了解暴力并非正当手段。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 美法官裁定川普政府不得在关达那摩湾拘留移民
-
-*2026-12-19 03:05｜更新：2026-12-19 03:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570629.jpg%3Fver%3D798e6dbc&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿18日电） 美国联邦法官今天裁定，川普政府不得在古巴关达那摩湾（Guantanamo Bay）美国海军基地，拘留等待遣返的无证移民。
-
-法官苏克纳南（Sparkle Sooknanan）在长达80页的裁决书中指出，川普政府主张「移民与国籍法」（Immigration and Nationality Act，INA）授权行政部门，可在全球任何地点设立拘留设施，收容已接获遣返令的移民，但这项主张并不成立。她表示，移民与国籍法并未授权政府在美国境外拘留等待遣返的移民。
-
-苏克纳南指出，移民与国籍法对美国的定义包括美国本土、阿拉斯加、夏威夷及法律明列的特定领土。
-
-国土安全部（Department of Homeland Security）首席法律顾问柏希瓦尔（James Percival）在社群媒体X发文抨击这项裁决。国土安全部旗下设有移民暨海关执法局（Immigration and Customs Enforcement, ICE）。
-
-川普去年1月重返白宫后，宣布计划在关达那摩湾收容最多3万名等待遣返的移民，但实际收容人数从未接近这个规模。
-
-根据近期提交国会的报告，自2025年1月以来，共有849名移民被送往关达那摩湾，其中632人已遣返回母国，209人被转送至美国境内其他地点，截至2026年9月30日，仍有8人留在当地。
-
-关达那摩监狱在2001年的911事件后设立，用来关押后续军事行动中逮捕的犯嫌。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 美民主党新国会锁定AI监管　与川普科技政策分歧浮现
 
 *2026-12-18 21:50｜更新：2026-12-18 22:05｜SWI swissinfo.ch*
@@ -562,7 +314,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 07:20｜更新：2026-12-18 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564813.jpg%3Fver%3Da65a0264&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564813.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社阿散索尔18日电） 印度东部西孟加拉邦一座煤矿场13日晚间发生爆炸后，最新统计资料显示罹难人数今天增加6人至42人，救难人员在充斥有毒气体的高温地下坑道内持续搜救。
 
@@ -592,7 +344,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 06:50｜更新：2026-12-18 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564827.jpg%3Fver%3D4a1dbf57&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564827.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科18日电） 亲俄罗斯地方领导人表示，乌克兰今天对乌克兰东部俄罗斯控制的卢甘斯克地区发动攻击，造成3人死亡、8人受伤。
 
@@ -612,7 +364,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 06:35｜更新：2026-12-18 07:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564683.jpg%3Fver%3Df1ec238a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564683.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎17日电） 法国今天通过立法，明确规定婚姻并不代表配偶负有发生性行为的义务。
 
@@ -648,7 +400,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 06:35｜更新：2026-12-18 07:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564711.jpg%3Fver%3Dc695d308&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564711.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社布鲁克林17日电） 中国厨师梁杰财在纽约地铁遇害将举行告别式。这起在纽约地铁发生的谋杀案，引发社区公愤与北京谴责。
 
@@ -686,7 +438,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 06:35｜更新：2026-12-18 07:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564669.jpg%3Fver%3Df3050dba&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564669.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 一名美国官员今天告诉法新社，在有报导称川普政府施压古巴官员离境、否则恐面临入侵后，古巴共产政府部分成员已向华府求助，希望能流亡海外。
 
@@ -716,7 +468,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 古巴批美加强侦察飞行 控监控军事设施与航运
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564697.jpg%3Fver%3D0c4698d8&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564697.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那17日电） 古巴武装部队今天谴责美军过去10个月来在古巴岛附近加强侦察飞行，指控美方无人机与侦察机监控军事设施与海上航运。
 
@@ -734,7 +486,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 06:20｜更新：2026-12-18 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564605.jpg%3Fver%3Da746a24b&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564605.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 美国商务部长卢特尼克（Howard Lutnick）今天就辉达（Nvidia）丑闻出席听证会作证，遭联邦参议员接连炮轰。他反驳外界指控他轻忽国家安全、应该辞职的声浪。
 
@@ -760,7 +512,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 伊朗革命卫队：4艘油轮荷莫兹海峡触雷爆炸
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564432.jpg%3Fver%3D641e324e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564432.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社德黑兰17日电） 据伊朗官方媒体报导，伊斯兰革命卫队今天表示，4艘油轮试图通过荷莫兹海峡（Strait of Hormuz）时触雷爆炸。
 
@@ -864,7 +616,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 01:05｜更新：2026-12-18 01:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564232.jpg%3Fver%3Dd91f9440&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564232.jpg?w=800&ssl=1&quality=60" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 美国联邦众议院今天最终通过一项禁止进口中国车的法案，在获得跨党派压倒性支持后，法案将送交总统川普签署。
 
@@ -898,7 +650,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-18 00:50｜更新：2026-12-18 01:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564187.jpg%3Fver%3Ddcff8a99&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564187.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社迈阿密17日电） 美国总统川普今天表态支持副总统范斯（JD Vance）和国务卿卢比欧（Marco Rubio）搭档角逐2028年总统大选，但未表明两人应由谁领军。
 
@@ -928,7 +680,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-17 22:05｜更新：2026-12-17 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564046.jpg%3Fver%3Dc752b863&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564046.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 美国国会议员今天以压倒性票数推翻总统川普对一项法案的否决，要求公开更多艾普斯坦相关档案；共和党议员加入民主党阵营，联手对政治声势受挫的川普提出强烈谴责。
 
@@ -974,7 +726,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-17 22:05｜更新：2026-12-17 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564060.jpg%3Fver%3D3de7a4c1&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564060.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦17日电） 英国首相柏南（Andy Burnham）今天公布「重塑」英国10年计画，包括废除现行未经选举产生的上议院、将经营不善的自来水公司收归国有，以及全面改革住宅政策。
 
@@ -1014,7 +766,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-17 15:35｜更新：2026-12-17 16:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92562254.jpg%3Fver%3D2b55a0b0&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92562254.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 美国商务部长卢特尼克今天到联邦参议院就辉达公司晶片出口议题作证时语气强硬，反驳外界指控他对于国安问题态度软弱的说法，并宣称Megaspeed前高阶主管黄乐很快会被起诉。
 
@@ -1040,13 +792,13 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 瑞士 联邦最高法院近日裁定，将一名五岁儿童送回意大利，涉及父母分居后的跨境子女监护权争议。判决再次引发对跨境家庭纠纷中父母监护权、儿童最大利益及亲子关系保护的关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fd1baf84c1bd3e12c133c0bce867adec44c1fb7a9-92546346.jpg%3Fver%3Da6ed3a7c&q=75" alt="联邦法院下令将一名儿童送回意大利"></div><p align="center"><em>联邦法院下令将一名儿童送回意大利</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/d1baf84c1bd3e12c133c0bce867adec44c1fb7a9-92546346.jpg?w=800&ssl=1&quality=75" alt="联邦法院下令将一名儿童送回意大利"></div><p align="center"><em>联邦法院下令将一名儿童送回意大利</em></p>
 
 瑞士联邦最高法院裁定将一名儿童送回意大利。 Keystone-SDA
 
 这对未婚父母此前一直在意大利共同生活，直至双方分开。分居后，母亲获得了孩子的监护权，但此后曾多次未经父亲同意，带着孩子迁居国外。父亲随后在相关国家启动子女返还程序，并得到各国法院的支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2018%2F08%2F3925a109db3208b10097fd0f0e6aa9dd-arguing-1296392_1280-data.png%3Fver%3D266069ec&q=75" alt="silhoutte couple arguint"></div><p align="center"><em>silhoutte couple arguint</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2018/08/3925a109db3208b10097fd0f0e6aa9dd-arguing-1296392_1280-data.png?w=800&ssl=1&quality=75" alt="silhoutte couple arguint"></div><p align="center"><em>silhoutte couple arguint</em></p>
 
 此内容发布于 2018年08月29日 虽然瑞士的跨国婚姻数量不断上升，但它们并没有因此对离婚“免疫”。跨国夫妻的失败可能性会不会更大？瑞士资讯swissinfo.ch向读者与专家提出了这个问题。
 
@@ -1068,7 +820,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-17 12:50｜更新：2026-12-17 13:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92560725.jpg%3Fver%3D71ab5703&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92560725.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦17日电） 英国近来能源价格下跌缓解通膨升温疑虑后，英国央行英格兰银行（BOE）今天宣布维持基准利率在4%不变，出乎外界预料。若通膨压力加剧，央行可能在明年2月政策会议决议升息。
 
@@ -1090,7 +842,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 印度东部煤矿爆炸增至33死 数十名矿工仍受困地下坑道
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92560709.jpg%3Fver%3D206b334d&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92560709.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社阿散索尔17日电） 印度东部一处煤矿近日发生爆炸，救难人员今天在煤矿地底发现更多遗体后，相关当局官员表示，截至目前的死亡总数已经攀升至33人，还有数十位矿工受困地下。 法新社报导，印度东部西孟加拉邦（West Bengal）奇纳库里（Chinakuri）煤矿13日晚间在开采过程中，甲烷气体累积引发爆炸，造成58名工人受困地底深处。
 
@@ -1108,7 +860,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 *2026-12-17 11:20｜更新：2026-12-17 11:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92559901.jpg%3Fver%3Dca096f74&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92559901.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社马尼拉17日电） 菲律宾参议院今天表决通过，判定副总统萨拉．杜特蒂拥有来源不明财富的指控成立，将她免职，并永久禁止她担任公职，对她角逐2028年总统大位的抱负造成致命打击。
 
@@ -1132,7 +884,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 巴基斯坦南部汽车坠入运河 一家10人死亡
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92559929.jpg%3Fver%3D54fdee39&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92559929.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伊斯兰马巴德17日电） 巴基斯坦警方今天表示，国内南部发生汽车坠入运河事故，造成来自同一家庭的7名孩童和3位成年人溺毙。
 
@@ -1156,7 +908,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 12月初，瑞士通报首批利用 人工智能 攻击关键 基础设施 的 网络攻击 事件。人工智能程序自主寻找系统漏洞并实施攻击，网络威胁 态势发生转变。瑞士 网络安全 局负责人建议公众采取具体措施应对攻击威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F2e90e08ff8a94406b3ce57f75d5c2251b27de709-92538370.jpg%3Fver%3D765c8d72&q=75" alt="瑞士联邦网络安全局局长：“我的手机正在被监听，那是肯定的。"></div><p align="center"><em>瑞士联邦网络安全局局长：“我的手机正在被监听，那是肯定的。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/2e90e08ff8a94406b3ce57f75d5c2251b27de709-92538370.jpg?w=800&ssl=1&quality=75" alt="瑞士联邦网络安全局局长：“我的手机正在被监听，那是肯定的。"></div><p align="center"><em>瑞士联邦网络安全局局长：“我的手机正在被监听，那是肯定的。</em></p>
 
 瑞士联邦网络安全局局长：“我的手机正在被监听，那是肯定的。 Keystone-SDA
 
@@ -1170,7 +922,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 尽管如此，舒茨认为，瑞士已经建立了相应防御机制，应对能力比外界想象更强。例如，在储存疫苗和血浆制品的制冷系统受到网络攻击后，联邦网络安全局立刻向医院发出了预警。然而，数字设备的安全问题仍令人担忧。一些制造商将未经充分测试的产品推向市场，且未必能及时修复外界报告的安全漏洞。为此，瑞士议会已责成联邦网络安全局拟定联邦网络安全立法框架，对制造商提出强制性的最低安全要求。舒茨强调：“数字产品在上市销售前，就应当达到一定的安全标准。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fhacker.jpg%3Fver%3D755a6c27&q=75" alt="一些人所预言的大灾难很可能不会到来。但人工智能攻击会变得更快，更猛烈。"></div><p align="center"><em>一些人所预言的大灾难很可能不会到来。但人工智能攻击会变得更快，更猛烈。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/hacker.jpg?w=800&ssl=1&quality=75" alt="一些人所预言的大灾难很可能不会到来。但人工智能攻击会变得更快，更猛烈。"></div><p align="center"><em>一些人所预言的大灾难很可能不会到来。但人工智能攻击会变得更快，更猛烈。</em></p>
 
 此内容发布于 2026年12月04日 自主发动的攻击已波及瑞士的政府部门和企业，而且数量每天都在增加。
 
@@ -1197,3 +949,415 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
 
 请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
+
+
+---
+### 川普压线否决艾普斯坦档案透明法案 恐与国会陷僵局
+
+*2026-12-17 07:20｜更新：2026-12-17 07:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92557356.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿16日电） 美国总统川普今天深夜在午夜生效大限前几分钟，否决一项原本将迫使当局公开更多已故性犯罪者艾普斯坦相关档案的法案，恐引发他与国会间的政治冲突。
+
+如果川普不采取任何行动，「艾普斯坦档案透明法案第二版」（Epstein Files Transparency Act II）原本将于明天凌晨自动生效成为法律。
+
+然而，川普动用否决权，如今恐让白宫与国会议员之间陷入代价高昂的政治僵局。这项法案先前在联邦众议院以419票对4票压倒性过关，在参院更是无异议通过。
+
+众院每日新闻处（House Daily Press Gallery）在社群媒体平台X发文表示，众院书记官已「宣读总统针对第185号法案『艾普斯坦档案透明法案第二版』发出的否决讯息」。
+
+民主党籍联邦众议员欧加修-寇蒂兹（Alexandria Ocasio-Cortez）指控川普之所以试图逃避检视，是因为他被点名出现在调查资料中。
+
+她14日告诉记者：「艾普斯坦档案里到处都是这家伙的名字。」
+
+欧加修-寇蒂兹表示，川普当时面临的选择，要嘛是「在全国面前否决这项法案」，要嘛是不签署，并任由法案自动生效。
+
+川普否认在艾普斯坦案中有任何不当行为。艾普斯坦2019年于性贩运指控候审期间在纽约监狱身亡。
+
+川普一再痛批国会针对这起案件的审查纯属浪费时间，称国会议员与司法部还有更重要的事务要处理。
+
+川普先前拒绝透露是否会签署这项法案，白宫也没有立即回应法新社询问有关总统动向的置评请求。
+
+尽管遭到川普否决，这项法案若能在众院与参院皆获得2/3多数支持，仍有机会推翻否决权并成为法律；但在国会年底休会以及新一届国会明年1月上任之前，时间已所剩无几。
+
+这项法案旨在强化川普于2025年11月签署的档案透明法律；当时那项法律要求司法部公开与艾普斯坦及他身边人士的相关纪录。
+
+虽然之后已有数百万份文件公诸于世，但司法部以隐私考量与法律特权为由，仍扣留了另外数百万份文件。
+
+新法案将允许艾普斯坦案幸存者、各州检察长以及国会议员，就遭不当扣留或涂黑遮盖的纪录提起诉讼，同时收紧司法部援引法律特权的限制。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 美军基地放爆裂物逃中国 美籍男遭驱逐返美受审
+
+*2026-12-17 07:20｜更新：2026-12-17 07:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92557384.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社迈阿密16日电） 美国官员今天表示，一名遭控在佛罗里达州麦克迪空军基地（MacDill Air Force Base）放置爆裂物后潜逃中国的男子，已遭中方驱逐并返回美国受审。
+
+20岁的郑艾伦（Alen Zheng，音译）今年3月遭起诉，他涉嫌在位于佛州坦帕（Tampa）美军中央司令部（CENTCOM）所在地的麦克迪空军基地访客中心外，放置一枚土制爆裂物（IED）。
+
+郑艾伦涉嫌点燃引信后驾车逃离，但爆裂物并未引爆，随后被安全拆除。
+
+美国司法部长布兰希（Todd Blanche）透过声明表示：「郑艾伦的涉嫌行径，可能导致麦克迪空军基地的军事人员、眷属或访客丧命或受伤。他将为自己的行为负责。」
+
+郑艾伦来自佛州蓝多湖（Land O’Lakes），遭起诉后逃往中国。司法部表示，他后来遭中国驱逐出境，并于11日遭美国联邦调查局（FBI）逮捕。
+
+他被控企图破坏政府财产、非法制造毁灭性装置以及持有毁灭性装置，最高可能面临40年徒刑。
+
+郑艾伦的胞姊郑安玛丽（Ann Mary Zheng，音译）也遭起诉，她被控湮灭证据以及协助郑艾伦逃避逮捕。
+
+美联社报导，根据法院纪录，20岁的郑艾伦昨天在坦帕联邦法院出庭应讯时，针对3项联邦指控一概拒不认罪。佛罗里达中区联邦检察官基欧（Gregory Kehoe）今天在记者会上表示，郑艾伦是在遭中国驱逐出境后由美国当局收押。
+
+他说：「他是美国公民，在美国出生，持有美国护照。当我们接获通知得知中华人民共和国将驱逐他时，联邦调查局便前往接人。」基欧指出，目前没有证据显示郑艾伦与更大的组织合作。
+
+检方指出，这枚爆裂物3月在麦克迪空军基地未被发现将近一周，直到3月16日才被寻获。探员查明，郑艾伦于3月10日放置爆裂物，并在几分钟后拨打911报案称基地内有炸弹。
+
+检方指控，他与28岁的姊姊随后卖掉宾士休旅车、买好飞往中国的机票，于3月12日离境。
+
+基欧表示，郑艾伦在911通报中称这是「对掌权的艾普斯坦恋童癖的攻击」，并表达对美伊战争的不满；他指的是声名狼藉的已故金融家艾普斯坦（Jeffrey Epstein）。
+
+郑艾伦的胞姊抵达中国后几乎立刻飞回美国，并在返抵时遭逮捕，她因面临两项指控自3月起一直羁押至今。
+
+郑艾伦与胞姊都是出生即具公民身分的美国人；根据美国国土安全部说法，两人的父母于1993年非法入境美国，并于1998年庇护申请遭拒后滞留当地。官员表示，这对父母在这起企图引爆炸弹事件发生后遭联邦拘留，目前已被遣返中国。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 以色列袭叙利亚联合国设施酿4死　尼泊尔总理强烈谴责
+
+*2026-12-17 07:05｜更新：2026-12-17 07:36｜SWI swissinfo.ch*
+
+以色列袭叙利亚联合国设施酿4死 尼泊尔总理强烈谴责
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92557398.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社尼泊尔加德满都17日电） 尼泊尔总理夏哈（Balendra Shah）今天强烈谴责以色列对叙利亚发动攻击，造成4名尼泊尔联合国维和人员丧生。
+
+以色列军方证实在叙利亚南部安全区执行军事行动期间发射的一枚炮弹「意外」击中联合国设施，造成4名维和人员丧生，另有多人受伤。
+
+夏哈在社群媒体上表示：「我们的维和人员在艰困环境下站在前线，守护世界和平，为尼泊尔带来荣耀。对他们发动这种攻击令人无法接受。」
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 以色列宣布调查误击维和人员事件　欧盟表肯定
+
+*2026-12-17 07:05｜更新：2026-12-17 07:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92557370.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社布鲁塞尔16日电） 以色列军队今天发射炮弹击中叙利亚南部一处联合国设施，造成4名尼泊尔维和人员丧生。以军宣称这是误击。欧洲联盟（EU）随后对以色列宣布调查表示肯定。
+
+欧盟发言人艾拉努尼（Anouar El Anouni）在网路发文说，欧盟对这些人员丧生感到「悲痛」。
+
+即将卸任的联合国秘书长古特瑞斯（Antonio Guterres）告诉媒体：「以色列已承认以军炮火击中他们的据点，而且并非蓄意。」
+
+以色列总理艾森科特（Gadi Eisenkot）对这些维和人员罹难表示「深感遗憾」，并下令调查。
+
+艾森科特办公室发布声明说，艾森科特「重申以色列对联合国人员安全与保障的承诺」。
+
+以色列外交部长拉皮德（Yair Lapid）表示，他已与尼泊尔外长通话，并「向罹难者家属表达诚挚哀悼」。
+
+法新社摄影记者目击受伤的联合国人员躺在担架上，由救护车送往以色列北部城市萨法德（Safed）一家医院。院方表示，其中一人腿部伤重不治。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 卢特尼克：华尔街巨人转身川普铁卫 国会听证预期火花四射
+
+*2026-12-17 06:50｜更新：2026-12-17 07:11｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92557129.jpg%3Fver%3D3b3f9e71&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿16日电）美国商务部长卢特尼克（Howard Lutnick）在成为川普（Donald Trump）政府高层要角前，曾是成功的华尔街金融家；他经常在电视上从关税到人工智慧（AI）等各类政策，强硬为总统辩护。
+
+他如今面临恐具毁灭性的指控，指称他放任尖端科技晶片流入中国，明天可能在气氛火爆的国会听证会上，接受议员们的严厉质询。
+
+现年65岁的卢特尼克在纽约投资银行Cantor Fitzgerald成名，一路晋升并执掌该公司数十年，同时成为川普的长期盟友。
+
+他是川普2020年与2024年总统竞选活动的关键募款人，并在川普于2024年11月赢得第2任期后，共同主持政权交接团队。
+
+虽然据传卢特尼克渴望在新政府中出任地位更显赫的财政部长，但他最终接掌了商务部。
+
+随着川普祭出广泛的进口关税、旨在振兴美国本土制造业并颠覆全球商业秩序，他成为政府贸易保护主义的公众门面。
+
+身为商务部长，批评人士指责他对辉达（Nvidia）与亚洲客户的关系视而不见，将这家公司的利润置于国家安全之上。
+
+卢特尼克对他与黄仁勋的密切关系毫不讳言，还称他为「国宝」。
+
+在参议员指控他退出原定听证会后，卢特尼克以他一贯的风格，主动表示愿赴参议院银行委员会公开作证。
+
+卢特尼克在X平台贴文写道：「你们想要公开听证会？我没什么好隐瞒的。17日见！
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 以军称误击叙利亚联合国设施酿4死　以色列总理深表遗憾
+
+*2026-12-17 06:50｜更新：2026-12-17 07:11｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92557143.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社以色列萨法德16日电） 以色列军队今天发射炮弹击中叙利亚南部一处联合国设施，造成至少4名尼泊尔维和人员丧生，以军宣称这是误击。以色列总理艾森科特对这些维和人员罹难表示「深感遗憾」，并下令调查。
+
+以色列军方证实在叙利亚南部安全区执行军事行动期间发射的一枚炮弹「意外」击中联合国设施，造成4名维和人员丧生，另有多人受伤。
+
+这起事件对艾森科特（Gadi Eisenkot）构成上任初期的考验，他正试图重塑以色列的国际形象。
+
+艾森科特曾任参谋总长，不到一周前才接替立场强硬的尼坦雅胡（Benjamin Netanyahu）出任总理。
+
+艾森科特办公室发布声明说，艾森科特「重申以色列对联合国人员安全与保障的承诺」。
+
+即将卸任的联合国秘书长古特瑞斯（Antonio Guterres）告诉媒体：「以色列已承认以军炮火击中他们的据点，而且并非蓄意。」
+
+叙利亚政府谴责以军攻击，称此举明显侵犯主权。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 2027年全球5大焦点 圣婴现象、美法政局与日全食登场
+
+*2026-12-17 06:50｜更新：2026-12-17 07:11｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92557199.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社巴黎17日电）2027年的局势预料将持续升温。从气温飙升、民主党掌控美国国会，到另一场日全食，以下是来年值得关注的5大事件：
+
+根据世界气象组织（World Meteorological Organization），目前的圣婴（El Nino）升温型态是历来观测到最强的一次，预计明年会将气温推向新高。
+
+圣婴现象是一种自然发生的天气现象，大约每2至7年在太平洋出现一次。
+
+它会改变全球降雨型态，并为地球大部分地区带来更高气温。
+
+今年的圣婴现象已经影响中美洲的玉米、秘鲁的渔获量，以及东南亚的糖与稻米产量。
+
+但联合国粮农组织（FAO）的札赫迪（Kaveh Zahedi）表示，对部分地区的收成与粮价飙涨而言，「最糟的情况恐怕还未到来」。
+
+这些冲击到来之际，农民也正苦于美以对伊朗战争导致的物价上涨，以及富裕国家削减全球国际援助金额。
+
+民主党将于1月掌控美国国会参众两院，这预料将改变总统川普（Donald Trump）最后2年任期的局面，赋予政敌挑战其议程的强大工具，但民主党也无法随心所欲地推行自家议程。
+
+在11月期中选举取得压倒性胜利后，民主党人计画尽早推动缓解美国生活成本的措施，包括恢复「平价医疗法」（Affordable Care Act）保险补贴、扭转医疗照护预算削减，以及撤销川普的关税。
+
+可望成为首位非裔众议院议长的杰福瑞斯（Hakeem Jeffries），将领导多数党得以将民主党法案交付表决、形塑联邦支出，并利用预算协商施压以换取让步。
+
+由民主党领导的委员会可以传唤官员，并要求就贪腐指控、川普家族商业往来、移民执法与伊朗战争的执行情况提交文件。
+
+卷入疑似中国间谍活动与涉及川普政府关系争议的人工智慧（AI）晶片巨擘辉达（Nvidia）丑闻，预料也将引发多起国会调查与听证会。
+
+民主党人也可能对川普发动第3次弹劾，不过要将他免职仍需参议院3分之2的票数同意。
+
+掌权10年后，法国总统马克宏（Emmanuel Macron）将在春季总统大选后卸任。
+
+街头、国会与媒体随处可见的政治暴力与日益加深的社会对立，正推升这场选战的紧张气氛。
+
+议程上的关键议题包括退休金、移民、安全疑虑与乌克兰冲突。
+
+与此同时，一波高中生动荡浪潮已迫使角逐总统大位的人选，必须就教育体系与公共服务的状况表态。
+
+目前民调显示极右派候选人雷朋（Marine Le Pen）领先，极左派领袖梅兰雄（Jean-Luc Melenchon）位居第2，不过右派参选人李斯纳德（David Lisnard）希望能挤进前两名以进入决选。
+
+欧洲议会议员格鲁克斯曼（Raphael Glucksmann）则在中间偏左初选中胜出。
+
+这场选战吸引了各式各样的角逐者，从反建制的局外人、阴谋论者，到参与式民主倡议者、前政府官员、党内异议人士，甚至还有一位奥运柔道选手。
+
+未来几个月参选阵容预料将会缩小，因为候选人必须取得至少500名民选官员连署才能取得参选资格；这项门槛在历史上曾让部分有志参选者止步。
+
+继去年夏天的日全食后，另一场日全食将于明年8月2日登场，届时白昼将短暂化为黑夜并显露日冕。
+
+这场日全食在西班牙极南部可见，在北非与中东地区则更加清晰。
+
+这次在全食带中心，黑暗将持续超过6分钟，预期将出现壮观的景象与画面，尤其是正午时分的埃及金字塔附近。
+
+当月球运行至地球与太阳之间，将阴影投射在地球表面一条狭长区域时，就会发生日全食。
+
+在2026年男子世界杯足球赛落幕后，2027年轮到女子世界杯登场，届时巴西将主办这项规模逐届扩大的赛事。
+
+卫冕军西班牙及阵中双星普特拉斯（Alexia Putellas）与邦马特（Aitana Bonmati）将是夺冠大热门。
+
+不过，去年击败西班牙夺得欧洲女子国家杯冠军的英格兰，以及4届冠军美国队，也同样希望能抢进7月25日在传奇的马拉卡那球场（Maracana Stadium）举行的决赛。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### AI搜寻引发儿童隐私争议 Google支付10亿美元和解
+
+*2026-12-17 06:35｜更新：2026-12-17 07:11｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92557157.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社旧金山16日电） 美国联邦贸易委员会（FTC）今天宣布，针对违反儿童隐私法规的指控，Google同意支付创纪录的10亿美元。
+
+Google在部落格表示，全球各地的学校与家长「未来几个月内」将可选择要为儿童开启哪一种搜寻版本。
+
+Google因向年幼用户推销AI产品招致攻击后，上个月已同意为儿童关闭预设工具。不过，Google当时表示，学校无法让学生使用不含AI功能的Google搜寻。
+
+联邦贸易委员会表示，这笔10亿美元和解金，创下违反「儿童网路隐私保护法」（COPPA）规则的纪录。Google对此不予置评。
+
+贸委会消费者保护局（Bureau of Consumer Protection）局长穆法里奇（Christopher Mufarrige）在声明中说：「儿童何时，以及如何与强大的新科技互动，应由家长而非科技公司决定。」
+
+Google在部落格文章中说：「作为我们与联邦贸易委员会协议的一部分，当学生在课堂内外使用Gemini与搜寻时，我们将持续为家长与学校提供控管与通知功能。诚如我们先前所宣布，学校端的Gemini预设为关闭。」
+
+若开启AI工具，儿童将可使用「AI摘要」（AI Overviews）、AI模式（AI Mode）与智慧镜头（Lens）。
+
+若关闭AI工具，儿童仍可使用Google的基本网页搜寻工具，其中包括图片、影片、新闻与图书等分页。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 涉嫌虐死同袍 日本4名自卫队员被捕
+
+*2026-12-17 06:35｜更新：2026-12-17 07:11｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92557185.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社东京17日电） 日本部队人员9月参加名为「私人训练」的集会后身亡。他生前疑似遭其他人施暴与虐待。警方今天依涉嫌伤害逮捕5人，其中4人为现役自卫队员。
+
+日本一名25岁三等陆尉（相当于他国陆军少尉）今年9月在长野县松本市的山区参加以「私人训练」为名的集会后死亡。死者为男性，隶属于青森县的弘前驻屯地。
+
+这场「私人训练」共有7人参加，由一名前自卫队员主办，并由4名现役自卫队员担任「教官」；身亡的三等陆尉与另一人则以「受训者」身分参与这个集会。由于这名三等陆尉身亡时遍体鳞伤，使警方启动调查。
+
+警方调查后发现上述主办者与4名现役自卫队员，共5人涉嫌共谋在今年9月19日到22日，多次使用鞭子与竹剑等器具殴打这名三等陆尉，甚至涉嫌用电击棒电击死者，使他全身受伤，且全身软组织受伤。
+
+警方今天依涉嫌伤害，正式逮捕这5人，不过并未透露犯嫌是否认罪。
+
+警方今天召开记者会时表示，目前尚未确定死者的死因，因此依涉嫌伤害逮捕犯嫌。警方也宣布，之后会继续调查，厘清施暴与死亡之间的因果关系。
+
+死者家属今天发布声明直言，「儿子的身上有大量伤痕，模样与平时判若两人…我们认为儿子遭到杀害。希望加害者能为儿子的死负起应有的责任」。家属也表示，希望警方等调查机构能查明真相。
+
+小泉今天在参议院的外交防卫委员会表示，「我责无旁贷。」
+
+而日相高市早苗身为自卫队最高指挥官，则在事发逾2个月后才接获报告。她昨天表示，严正看待此事，并要求防卫省反省与改善。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 哥伦比亚宣布与美达贸易协议　部分关税将取消
+
+*2026-12-17 06:35｜更新：2026-12-17 07:11｜SWI swissinfo.ch*
+
+哥伦比亚宣布与美达贸易协议 部分关税将取消
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92557171.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社波哥大16日电） 哥伦比亚总统艾思普雷雅（Abelardo de la Espriella）今天宣布，哥伦比亚与美国达成贸易协议，美国总统川普政府课徵的部分关税将取消。
+
+美国7月公布「禁止进口强迫劳动产品」调查最终行动，对数十个国家加徵关税，包括对哥伦比亚输美商品课徵12.5%关税。咖啡和石油进口则豁免。
+
+艾思普雷雅是川普盟友。他表示，新协议将取消部分产品的对等关税，包括花卉、服饰、棕榈油、祖母绿及手工艺品。
+
+艾思普雷雅在社群平台X写道，获关税豁免的哥伦比亚出口商品估计价值约21亿美元。
+
+他还说，其他仍受关税影响的产品新税率将为10%。
+
+艾思普雷雅表示：「这项协议重申哥伦比亚与美国坚实盟邦以及深厚友谊。」
+
+现年48岁的艾思普雷雅自8月上任以来积极与川普政府同一阵线，尤其是在打击毒品贩运的安全议题上。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 美方撤除暂扣令　巨大台湾生产自行车产品恢复输美
+
+*2026-12-17 06:35｜更新：2026-12-17 07:11｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92557213.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社台北16日电） 自行车厂巨大机械昨夜公告，美国海关暨边境保护局（CBP）撤除对巨大台湾制造据点暂扣令（WRO）。
+
+巨大公司表示，美国海关暨边境保护局（CBP）于美东时间2025年9月24日，以巨大公司存在强迫劳动疑虑，宣布发布暂扣令（Withhold Release Order, WRO），禁止巨大公司台湾制造据点所生产的相关产品进口美国市场。
+
+经巨大公司向CBP申诉及持续说明及沟通，CBP于美东时间2026年12月16日撤除该暂扣令。所有一次性改善与验证费用已认列于前期财报中，并适当揭露。即日起，巨大台湾厂区生产之所有自行车产品，皆可恢复正常出口至美国市场。
+
+经济部表示，CBP于昨天修正对巨大公司的「暂扣令」，准许巨大公司自行车及相关产品进入美国。
+
+经济部说明，自去年9月24日美方对巨大发布暂扣令以来，经济部持续与巨大保持密切联系，并提供相关协助，经济部乐见美方肯定巨大公司的改善措施，让巨大相关产品可以恢复正常输美。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 定义2026年的10大事件　从中东战火到AI失控疑虑
+
+*2026-12-17 06:20｜更新：2026-12-17 06:40｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92557069.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社巴黎17日电） 2026年将落幕，从中东战火、热浪与野火肆虐，到人工智慧（AI）狂潮席卷全球，以下是定义这一年的10大事件，美军突袭逮捕委内瑞拉总统马杜洛、川普在期中选举惨败均名列其中。
+
+2026年才开始3天，美军就突袭委内瑞拉首都卡拉卡斯（Caracas），逮捕委内瑞拉总统马杜洛（Nicolas Maduro），并将他与妻子押往纽约，面临贩毒和恐怖主义罪名指控。
+
+尽管外界质疑这次行动的合法性，美国总统川普（Donald Trump）仍盛赞此举证明「美国在西半球的主导地位将永远不会再受到质疑」。
+
+中东局势从年初开始就相当动荡，伊朗镇压反政府示威者，美国也在当地大举集结军力；几周后，美国与以色列联手发动攻击，击毙伊朗最高领袖哈米尼（Ali Khamenei），引爆的战火随即延烧整个中东、甚至更远的地区。
+
+伊朗随即祭出反制，封锁波斯湾能源输出的主要航道荷莫兹海峡（Strait of Hormuz），不仅推升油价，也令全球生活成本危机雪上加霜。
+
+随着2026年进入尾声，以色列迎来新总理；艾森科特（Gadi Eisenkot）在这场被视为对战争任期进行公投的关键大选中，击败长期执政的尼坦雅胡（Benjamin Netanyahu）。
+
+4名美国国家航空暨太空总署（NASA）太空人4月从佛州甘乃迪太空中心（Kennedy Space Center）升空，执行半个多世纪以来首度载人绕月飞行任务。
+
+这趟「阿提米丝2号」（Artemis II）任务将太空人送往人类史上从未抵达过的深空，带回大量天体观测资料和令人惊艳的影像，开启太空探索的新篇章。
+
+刚果民主共和国（Democratic Republic of Congo）5月宣布爆发新一波致命的伊波拉出血热疫情，疫情扩散至8个省分，多数位于民主刚果偏远的东部和东北部，边境另一侧的乌干达、肯亚和奈及利亚也相继出现通报病例。
+
+这波疫情是由伊波拉病毒中的邦迪布焦（Bundibugyo）病毒株引起，针对这种病毒株的疫苗已在11月底展开临床试验。截至12月，累计病例数已超过1.3万例、超过6400人死亡，是民主刚果史上最严重的伊波拉疫情。
+
+本届男子世界杯足球赛由美国、墨西哥和加拿大合办，参赛队伍首度扩大到48队。
+
+6、7月间长达5周的赛事经常在酷热天候下进行，民主刚果、维德角等队伍踢出令人赞叹的佳绩；不过也有一些新制度引发争议，例如常遭球迷嘘声以对的「补水暂停」（hydration breaks）。
+
+西班牙在开赛初期历经小波折后一路过关斩将，途中轻取夺冠热门的法国挺进决赛；阿根廷则在4强赛淘汰英格兰。
+
+决赛中，西班牙靠着托瑞斯（Ferran Torres）在延长赛踢进一球，捧回队史第2座世界杯冠军；但这场决赛赛后陷入混乱，失望的阿根廷球员与对手发生推挤冲突，让赛事蒙上阴影。
+
+气候变迁导致酷热高温与严重干旱，欧洲夏季接连出现破纪录的致命热浪，全欧各地通报数万起与高温相关的超额死亡案例。
+
+保险业巨头安联（Allianz）估计，光是德国，热浪造成的经济损失就约250亿欧元（约新台币8853亿元）。
+
+毁灭性野火肆虐法国与西班牙大片地区；亚洲方面，印尼野火延烧数月，烧毁350万公顷林地，有毒烟霾甚至飘散至马来西亚与新加坡，引发外交不满。
+
+8月26日，尼泊尔与中国边境一座高山冰川崩塌，引发夹带冰块、岩石与土石的海啸般洪流，在两国造成超过4070人死亡。
+
+数百名救难人员费时数周在泥泞与瓦砾中搜寻生还者，但仅少数失踪者获救。尼泊尔政府估计，灾后重建费用将高达47.8亿美元（约新台币1584亿元）。
+
+人工智慧革命在2026年加速推进，外界也愈来愈担心AI对人类未来的影响。
+
+一连串事件加深外界疑虑，包括OpenAI的自主系统多次突破限制，第一起是7月入侵广泛用于分享AI模型的平台Hugging Face。
+
+AI产业11月再受重创，晶片巨擘辉达（Nvidia）执行长黄仁勋承认婚外情，外媒报导对象是疑似中国间谍的黄乐（Alice Huang），导致辉达股价犹如坐云霄飞车；黄仁勋一度辞职，后来在川普要求下回锅。
+
+获选「时代杂志」（Time）年度风云人物的Anthropic执行长阿莫戴（Dario Amodei）表示，包括中国在内，全世界应致力于在AI发展上达成「真正全球性、可验证的暂停」。
+
+继亚洲近年出现类似运动后，以年轻人为主的抗议浪潮也撼动欧洲多国政府。年轻人要求改善教育，诉求也扩大到就业机会和生活成本上涨等更广泛的问题。
+
+法国10月爆发全国性大规模示威，随后演变成多年来最严重的暴动，数千人被捕、数百家商店遭洗劫，公共建筑也遭纵火。
+
+德国和义大利也出现规模较小的动乱；塞尔维亚长期的学运则最终推翻民族主义政府。
+
+受到川普发动中东战争推升通膨的冲击，美国选民在11月的期中选举中重挫川普所属的共和党。
+
+民主党拿下国会控制权，让川普在剩余任期沦为「跛脚鸭」。
+
+匈牙利总理奥班（Viktor Orban）4月在选举中惨败，结束这位亲俄领袖长达16年的执政；他在塞尔维亚的亲密盟友武契奇（Aleksandar Vucic）也在掌权14年后下台。
+
+巴西左派总统鲁拉（Luiz Inacio Lula da Silva）上演戏剧性逆转，击败川普盟友佛拉维欧．波索纳洛（Flavio Bolsonaro）成功连任，佛拉维欧．波索纳洛随即逃往美国。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

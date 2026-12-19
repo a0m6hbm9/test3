@@ -202,6 +202,48 @@
 
 
 ---
+### 胡志明市最大限度分级、权力下放 增配资源和落实条件
+
+*2026-12-19 16:01｜吴平*
+
+12月19日上午，党中央委员、胡志明市市委副书记、市人委会主席黎国峰主持召开与30个乡、坊关于2026年经济社会形势和2027年重点任务与措施的工作会议。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/1-7458-9435.jpg?w=800&ssl=1&quality=75" alt="市人委会主席黎国峰2026年12月19日上午主持工作会议。图：越勇"></div><p align="center"><em>市人委会主席黎国峰2026年12月19日上午主持工作会议。图：越勇</em></p>
+
+胡志明市人委会常务副主席阮禄河以及市人委会副主席张明辉武出席。
+
+市人委会主席黎国峰在会上致辞时时记取各地方在落实2026年经济社会发展指标和公共投资资金拨付工作中所作的努力。对于各地方提出的建议，他要求各厅、部门继续核查，最迟于12月30日作出书面答复。
+
+黎国峰主席要求，杜绝只援引法律规定、便让地方自行适用执行的现象。凡属坊、乡权限范围内的事项，必须明确界定，以便地方主动落实。需要指引流程和手续的内容，必须逐步作出具体指引，尤其是当本市正根据《都市发展法》开展众多新机制与政策时。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/2-5532-2566.jpg?w=800&ssl=1&quality=75" alt="giam-doc-so-tai-chinh-tphcm-hoang-vu-thanh-neu-y-kien-tai-buoi-lam-viec.jpg"></div><p align="center"><em>giam-doc-so-tai-chinh-tphcm-hoang-vu-thanh-neu-y-kien-tai-buoi-lam-viec.jpg</em></p>
+
+胡志明市财政厅厅长黄武盛在会议上发表意见。图：越勇
+
+黎国峰主席要求各乡、坊人委会主席大胆反映在配合过程中存在的不足。必要时，可以直接与各厅厅长、副厅长沟通，避免浪费时间。对于尚未解决的问题，可以向胡志明市人委会常务领导、市人委会主席报告，以便解决。他也提醒各地方负责人必须经常更新各项新规定，准确掌握获赋予的职权，避免出现将已下放给自身的事项再次提请本市解决的情况。
+
+关于2027年的任务，黎国峰主席要求各地方维护辖区稳定、平安，为发展奠定基础。各地方必须从年初就制定各项指标的实施路线图。他指出，公共投资资金拨付质量必须通过工程项目的实际完成量来体现。对于行动快、效率高、资金吸纳能力强的地方，将考虑追加调拨资金，并优先推动项目尽早开展。
+
+黎国峰主席强调，本市一贯坚持最大限度分级、权力下放的观点，并与责成更多资源和实施条件相结合。本市将选择有能力的地区进行试点，逐步交付更大的任务。对于经过多个坊、乡的项目，如果各地方一致、有具备足够能力的单位主持负责，本市愿意考虑分级实施。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/4-1216-9991.jpg?w=800&ssl=1&quality=75" alt="neu-y-kien.jpg"></div><p align="center"><em>neu-y-kien.jpg</em></p>
+
+东盛乡人委会主席阮茂芳琼发表意见。图：越勇
+
+对于长期积压的项目，黎国峰主席要求各坊、乡人委会主席把集中解决这些项目作为2027年的责任。各地方必须复查项目现状和法理卷宗，明确具体障碍，并向本市报告，以便协调解决。对于符合条件、投资者继续投入资源实施的项目，本市将集中排除障碍，督促开展。对于长期拖延、投资者不具备相应能力或已不再符合开展条件的项目，本市将坚决回收，并交由其他具备能力的单位实施，避免浪费。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/3-7996-801.jpg?w=800&ssl=1&quality=75" alt="e-quoc-phong.jpg"></div><p align="center"><em>e-quoc-phong.jpg</em></p>
+
+2026年12月19日上午，胡志明市人委会主席黎国峰在会议上发表讲话。图：越勇
+
+关于履行任务的人力资源，胡志明市内务厅厅长范氏清贤指出，实际上，有些地方反映缺乏财务、土地管理干部，但具备这些专业能力的人员却被部署在其他部门。各地方需要主动核查并重新部署干部，确保人岗相适，同时按照“手把手指导”的方式登记专深培训需求。
+
+近期，派遣各厅干部到基层工作的做法已发挥解决问题的工作成效，但也产生了管理上的困难。从长远看，市内务厅将与各厅、部门配合为市人委会参谋方案，将专业力量彻底调动到各坊、乡，克服管理工作中的不足，帮助基层政府更加主动地履行各项任务。
+
+標籤：分级、权力下放、资源、经济社会发展、公共投资、资金拨付、实施条件、项目、人力资源、干部
+
+
+---
 ### 昆岛近2300亿元供水及废水处理项目竣工投用
 
 *2026-12-19 14:40｜锦娘*
@@ -210,7 +252,7 @@
 
 党中央委员、胡志明市市委副书记、胡志明市人民议会主席武文明出席仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fdu-an-cap-nuoc-con-dao-2623-3576.jpeg&q=75" alt="du-an-cap-nuoc-con-dao.jpeg"></div><p align="center"><em>du-an-cap-nuoc-con-dao.jpeg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/du-an-cap-nuoc-con-dao-2623-3576.jpeg?w=800&ssl=1&quality=75" alt="du-an-cap-nuoc-con-dao.jpeg"></div><p align="center"><em>du-an-cap-nuoc-con-dao.jpeg</em></p>
 
 胡志明市人民议会主席武文明出席竣工仪式。图：兰芳
 
@@ -222,7 +264,7 @@
 
 项目重点改造处理系统，将处理功率提升至每天4000立方米；建设废泥处理区，投资铺设近19.6公里高密度聚乙烯（HDPE）输水及供水管道，为居民供水；同时新建取水工程、原水泵站，设计功率为每天3000立方米，并建设输水及供水管线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fdu-an-cap-nuoc-con-dao-1-4308-8677.jpeg&q=75" alt="du-an-cap-nuoc-con-dao-1.jpeg"></div><p align="center"><em>du-an-cap-nuoc-con-dao-1.jpeg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/du-an-cap-nuoc-con-dao-1-4308-8677.jpeg?w=800&ssl=1&quality=75" alt="du-an-cap-nuoc-con-dao-1.jpeg"></div><p align="center"><em>du-an-cap-nuoc-con-dao-1.jpeg</em></p>
 
 胡志明市人民议会主席武文明与昆岛特区领导参观昆岛供水厂。图：兰芳
 
@@ -244,7 +286,7 @@
 
 每个地点都承载着一段历史里程碑或故事，展现全国军民在抗战中的战斗精神、团结力量与坚定信念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fposter-niem-tin-chien-thang-2009-3898.jpg&q=75" alt="poster-niem-tin-chien-thang.jpg"></div><p align="center"><em>poster-niem-tin-chien-thang.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/poster-niem-tin-chien-thang-2009-3898.jpg?w=800&ssl=1&quality=75" alt="poster-niem-tin-chien-thang.jpg"></div><p align="center"><em>poster-niem-tin-chien-thang.jpg</em></p>
 
 参加《胜利的信念》节目的艺人。图：VTV电视台提供
 
@@ -266,7 +308,7 @@
 
 12月15日，武潘黎阮成为胡志明市首批3名获司法厅颁发律师执业证书的人士之一。此次颁证依据国会关于试点实施公职律师制度的2026年第24号《决议》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2F3-luat-su-cong-6595-1003-8838-5661.jpg&q=75" alt="胡志明市司法厅厅长阮氏红幸（右三）于12月15日下午向胡志明市首批3名公职律师颁发执业证书。图：陈明"></div><p align="center"><em>胡志明市司法厅厅长阮氏红幸（右三）于12月15日下午向胡志明市首批3名公职律师颁发执业证书。图：陈明</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/3-luat-su-cong-6595-1003-8838-5661.jpg?w=800&ssl=1&quality=75" alt="胡志明市司法厅厅长阮氏红幸（右三）于12月15日下午向胡志明市首批3名公职律师颁发执业证书。图：陈明"></div><p align="center"><em>胡志明市司法厅厅长阮氏红幸（右三）于12月15日下午向胡志明市首批3名公职律师颁发执业证书。图：陈明</em></p>
 
 与武潘黎阮一同获颁证书的还有胡志明市西贡大学法学系主任武氏红燕副教授、博士，以及西贡大学法学系行政法与刑法科主任丁氏清娥博士。
 
@@ -285,30 +327,6 @@
 决议还在第8条第1款đ点赋予公职律师保留意见、拒绝执行违法指示的权利；第4条则明确禁止妨碍公职律师履行职责。公职律师的工作原则已经明确，关键在于保护异议声音的机制要得到切实落实。
 
 標籤：胡志明市、公职律师、国会第24号决议、胡志明市司法厅、公职律师制度试点、法律风险预警与纠错、政府决策法律审核、司法公正
-
-
----
-### 美国总统威胁从韩国撤军
-
-*2026-12-19 09:59｜明珠*
-
-据《韩国时报》报道，当地时间12月18日，美国总统唐纳德·特朗普警告称，如果首尔不缩减对美900亿美元贸易顺差，美国将从韩国撤出驻军。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fmy-han-5507-410.jpg&q=75" alt="韩国总统李在明与美国总统唐纳德·特朗普在美国海湖庄园举行首脑会晤。图：韩联社"></div><p align="center"><em>韩国总统李在明与美国总统唐纳德·特朗普在美国海湖庄园举行首脑会晤。图：韩联社</em></p>
-
-美国总统唐纳德·特朗普在美国佛罗里达州海湖庄园与韩国总统李在明举行首脑会晤时作出上述表态。
-
-特朗普表示，多年来，韩国几乎免费享受美国的保护，却仍与美国保持巨额贸易顺差。华盛顿不能继续承担保护一个富裕国家的费用，同时还与该国存在巨额贸易逆差。
-
-与此同时，韩国总统李在明重申逐步将国防开支提高至国内生产总值（GDP）3.5%的承诺。
-
-会晤前，李在明表示，韩国的安全与经济稳定得益于美国的合作与支持；同时指出，他将讨论首尔在双边合作中的作用。
-
-此次会议召开的背景是首尔方面希望推进陷入僵局的核潜艇采购计划谈判，以应对朝鲜核威胁，以及争取铀浓缩和乏核燃料后处理用于民用用途的权利。会议的另一个重点是重新从华盛顿手中收回战时作战指挥权。
-
-据《韩国时报》报道，目前约有2.85万名美军士兵驻扎在韩国。根据一项有效期至2030年的国防费用分担协议，首尔已同意今年支付11亿美元。
-
-標籤：美国、韩国、特朗普、李在明、美韩首脑会晤、美韩贸易争议、驻韩美军、美韩安全合作、韩国核潜艇采购计划
 
 
 ---
@@ -332,13 +350,63 @@
 
 
 ---
+### 太原省旅游业发展的新动力
+
+*2026-12-19 15:47*
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/potal-chiem-nguong-nhung-doi-che-dep-nuc-tieng-o-thai-nguyen-9030321-9449-5434.jpg?w=800&ssl=1&quality=75" alt="太原省正重点发展以茶园体验为特色的社区旅游。图：越通社"></div><p align="center"><em>太原省正重点发展以茶园体验为特色的社区旅游。图：越通社</em></p>
+
+据越通社报道，实施省级行政区划调整一年后，原太原省与原北件省合并组建新的太原省，为多个经济社会领域开辟了更广阔的发展空间。其中，随着自然、文化和历史资源得到整合，旅游业被认为是最有望实现突破性发展的领域之一，并将为经济增长注入新的动力。
+
+此前，太原省以定化安全区（ATK）历史遗迹、谷山湖以及新疆、罗朋等茶叶产区而闻名；北件省则凭借三海湖、三海国家公园以及富有岱依族、瑶族、赫蒙族文化特色的村落吸引游客。然而，两地此前主要以单一旅游景点为单位开展旅游开发，游客停留时间较短，消费水平不高。
+
+新太原省的成立为当地重新规划旅游空间、整合旅游产品创造了条件，推动生态旅游、休闲度假、文化旅游、历史旅游和社区旅游等优势资源协同开发。
+
+根据太原省于2025年12月10日颁布的《2026-2030年太原省旅游业发展方案》（第17号方案），该省确定了“两大重点、一个动力轴、一个基础”的发展模式，其中谷山湖和三海湖被确定为两大重点发展区域，旨在打造具有国家级和国际竞争力的旅游目的地。
+
+谷山湖拥有优美的自然景观、休闲度假资源以及娱乐服务设施；三海湖则以原生态自然环境和少数民族独特的文化价值而著称。两大区域的联动发展有利于打造多样化旅游线路，满足游客日益多元化的需求。
+
+2026年旅游季，太原省以“山中湖泊，云间茶香”为主题，突出当地两大特色资源。据此，该省着力打造串联茶区体验、湖泊和山林探索、当地文化体验以及社区住宿等活动的旅游产品。这种组织方式有助于延长游客停留时间，提高消费水平，增加旅游活动的经济价值。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc7QyQmnuEc1jIIj4KfjxnvnKvYGHOeLlFMPpWQvVNPHV/ho-ba-be.jpg.avif?w=800&ssl=1&quality=75" alt="太原省三海湖是越南北部山区最具吸引力的旅游目的地之一。图片：Vietnam+"></div>
+
+太原省三海湖是越南北部山区最具吸引力的旅游目的地之一。图片：Vietnam+
+
+太原省旅游开发与促进中心代理副主任朱氏杜表示，今年旅游季的总体方向是从单一发展转向联动发展，打造特色鲜明的旅游体验线路，以更加有效地挖掘当地发展潜力。
+
+太原省文化、体育与旅游厅副厅长阮珠秋表示，该省正指导各地方制定具体发展战略，同时要求各厅局研究提出吸引投资、支持社区旅游发展的机制和政策。
+
+在各旅游目的地之间的竞争日益激烈的背景下，自然景观已不再是唯一优势。打造具有差异化特色、蕴含深厚本土文化内涵的旅游体验，正成为吸引和留住游客的重要因素。
+
+Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026年旅游主题体现了当地旅游产品开发理念的转变。该省不再主要依靠历史遗迹一日游，而是逐步转向开发融合休闲度假、生态旅游、社区体验和本土文化探索的旅游产品，这符合当前旅游市场的发展趋势。
+
+与此同时，该省还实施《2026-2030年弘扬文化价值和人的力量方案》（第18号方案），将保护和弘扬文化遗产与旅游业发展相结合，确定为一项重要任务。
+
+在三海湖地区，许多居民家庭已投资发展社区旅游，将住宿服务与传统文化体验活动相结合。三海Farmstay民宿经营者邓文雄表示，天曲演唱、弹奏天琴、了解岱依族人的生活以及品尝当地美食等活动受到游客的欢迎。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc9849PwelmGL3A0G0xSt6U3UnG2LLvLhJOXXrOARr53K2NhsFN6IGQzDeVd6LA2e-TM-TI2wPC6q4um1UVmirqRB4nYBe2VcmYbb0AVqsVrw/vnanet_potal-dac-sac-le-hoi-long-tong-ba-be-8608701.jpg.avif?w=800&ssl=1&quality=75" alt="三海乡各村在下田节上举行祈求风调雨顺、五谷丰登的祭祀仪式。图片：越通社"></div>
+
+三海乡各村在下田节上举行祈求风调雨顺、五谷丰登的祭祀仪式。图片：越通社
+
+今年4月30日至5月1日假期期间，该民宿的客房入住率达到100%，高于往年60%-70%的水平。邓文雄认为，游客了解和体验本土文化的需求日益增长，正成为三海旅游业的一大优势。
+
+社区旅游也为当地居民创造了更多就业和增收机会，同时鼓励他们参与文化价值的保护与弘扬。三海乡岱依族居民、天曲和天琴文艺队成员阮青平表示，看到传统民歌受到游客欢迎，她感到十分高兴。通过这种方式，当地居民不仅能够从旅游业发展中受益，还能直接参与保护地方文化特色。
+
+尽管合并后拥有诸多优势，太原省旅游业仍需继续提升人力资源质量，改善服务水平，丰富旅游产品，并加大旅游区和景点之间的基础设施互联互通投入。这些都是将潜力转化为实际竞争力的重要因素。
+
+2026年，太原省计划接待游客800万人次，高于2025年的730多万人次；到2030年，力争接待游客1200万人次，逐步将旅游业发展成为支柱产业，推动旅游业朝着可持续、创新的方向发展。合并后旅游空间的整合以及本土文化价值的弘扬，有望为太原省进一步有效挖掘现有潜力和优势注入新的动力。
+
+標籤：太原、旅游业、文化特色、生态旅游、文化旅游、历史旅游、谷山湖、三海湖、少数民族文化特色、茶叶产区
+
+
+---
 ### 吃对早餐有助改善脂肪肝、辅助控血脂 避开这3类错误搭配
 
 *2026-12-19 15:07*
 
 俗话说 “早餐要吃好，午餐要吃饱，晚餐要吃少” 早餐是一天中获取能量和营养的开始 但很多人对早餐的重视程度较低 要么匆匆应付了事 要么干脆不吃早餐 不好好吃早餐或者长期不吃早餐 既不利于血糖控制 还会增加患胃病 脂肪肝以及胆结石等疾病风险 你有没有想过 如果好好吃早餐身体会有什么改变？ 早餐怎么吃更健康？ 一起来看看吧～
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_19%2Fjpeg-2758-3415.jpg&q=1" alt="吃对早餐有助改善脂肪肝、辅助控血脂 避开这3类错误搭配"></div><p align="center"><em>吃对早餐有助改善脂肪肝、辅助控血脂 避开这3类错误搭配</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_19/jpeg-2758-3415.jpg?w=800&ssl=1&quality=20" alt="吃对早餐有助改善脂肪肝、辅助控血脂 避开这3类错误搭配"></div><p align="center"><em>吃对早餐有助改善脂肪肝、辅助控血脂 避开这3类错误搭配</em></p>
 
 近期一项队列研究发现：合理的早餐模式有助于改善脂肪肝状态。坚持健康早餐模式的人群，脂肪肝加重风险下降约84%；长期采用不健康早餐模式的人群，脂肪肝加重风险升高13.7倍，肥胖相关指标、肝脏损伤相关化验指标也明显更高。
 
@@ -422,21 +490,21 @@
 
 火灾发生后，芹苴市人委会主席张景宣立即赶赴现场，直接指挥搜救工作，同时慰问并向受灾家庭提供支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fchay-nha-can-tho-5191-8201.jpeg&q=75" alt="chay-nha-can-tho.jpeg"></div><p align="center"><em>chay-nha-can-tho.jpeg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/chay-nha-can-tho-5191-8201.jpeg?w=800&ssl=1&quality=75" alt="chay-nha-can-tho.jpeg"></div><p align="center"><em>chay-nha-can-tho.jpeg</em></p>
 
 芹苴市人委会主席张景宣看望并慰问受火灾影响的民户。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzagtba%2F2026_12_19%2Fimg-3900-9724-6904.jpeg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zagtba/2026_12_19/img-3900-9724-6904.jpeg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzagtba%2F2026_12_19%2F1ka69t1jh-315phc-6861-5011.jpeg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zagtba/2026_12_19/1ka69t1jh-315phc-6861-5011.jpeg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzagtba%2F2026_12_19%2F1ka69t1jt-315phc-9262-4664.jpeg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zagtba/2026_12_19/1ka69t1jt-315phc-9262-4664.jpeg.webp?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzagtba%2F2026_12_19%2Fimg-3898-9170-6668.jpeg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zagtba/2026_12_19/img-3898-9170-6668.jpeg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzagtba%2F2026_12_19%2Fimg-3899-7594-8412.jpeg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zagtba/2026_12_19/img-3899-7594-8412.jpeg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzagtba%2F2026_12_19%2Fimg-3901-5042-4744.jpeg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zagtba/2026_12_19/img-3901-5042-4744.jpeg.webp?w=800&ssl=1&quality=75"></div>
 
 標籤：芹苴、火灾、盛利、严重火灾事故、芹苴市公安、第7区消防与救援队、中一坊公安、火警事故
 
@@ -448,7 +516,7 @@
 
 越南党中央政治局委员、党中央书记处常务书记陈锦秀近日签署第21号指示，就做好2027年丁未春节期间各项工作作出部署，要求各级党委、党组织、政府、越南祖国阵线及各政治社会组织密切配合，切实保障人民群众欢度一个欢乐、健康、安全、节俭的春节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fpotal-khong-khi-du-xuan-tai-khu-vuc-ho-hoan-kiem-chieu-28-tet-8594185-6526-4455.jpg&q=75" alt="丙午年腊月二十八日下午，众多民众和游客选择在还剑湖周边区域游玩。图： 越通社"></div><p align="center"><em>丙午年腊月二十八日下午，众多民众和游客选择在还剑湖周边区域游玩。图： 越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/potal-khong-khi-du-xuan-tai-khu-vuc-ho-hoan-kiem-chieu-28-tet-8594185-6526-4455.jpg?w=800&ssl=1&quality=75" alt="丙午年腊月二十八日下午，众多民众和游客选择在还剑湖周边区域游玩。图： 越通社"></div><p align="center"><em>丙午年腊月二十八日下午，众多民众和游客选择在还剑湖周边区域游玩。图： 越通社</em></p>
 
 据越通社报道，党中央政治局委员、党中央书记处常务书记陈锦秀近日签署第21号指示，就做好2027年丁未春节期间各项工作作出部署，要求各级党委、党组织、政府、越南祖国阵线及各政治社会组织密切配合，切实保障人民群众欢度一个欢乐、健康、安全、节俭的春节。
 
@@ -498,7 +566,7 @@
 
 在有效落实为65岁至未满75岁人群提供100%医保缴费补助政策后，胡志明市将从2027年1月1日起，进一步扩大补助范围，惠及60岁至未满65岁人群。这项政策有助于减轻高龄人的诊病就医费用负担，体现本市对民众切实的关怀与照护。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fkhamsuckhoe-nguoi-cao-tuoi-8943-3141.jpg&q=75" alt="胡志明市医药大学医院医生正在为高龄患者诊疗。图：阮智"></div><p align="center"><em>胡志明市医药大学医院医生正在为高龄患者诊疗。图：阮智</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/khamsuckhoe-nguoi-cao-tuoi-8943-3141.jpg?w=800&ssl=1&quality=75" alt="胡志明市医药大学医院医生正在为高龄患者诊疗。图：阮智"></div><p align="center"><em>胡志明市医药大学医院医生正在为高龄患者诊疗。图：阮智</em></p>
 
 据胡志明市卫生厅统计，2026年前10个月，全市60岁至未满65岁人群产生约130万次医保诊疗，医保基金支付的总费用超过1万2210亿元。患者大多接受高血压、心血管疾病、糖尿病及血脂异常等慢性疾病治疗。
 
@@ -520,7 +588,7 @@
 
 据中新社12月18日报道，欧盟12月18日宣布向世界卫生组织追加340万欧元援助，应对正在非洲刚果(金)等国肆虐的埃博拉疫情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Flogo-2911-299.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_19/logo-2911-299.jpg?w=800&ssl=1&quality=75"></div>
 
 据欧盟委员会当日发布的公告，欧盟将通过世卫组织直接支持刚果(金)埃博拉疫情防控工作，还将通过设立“区域认证中心”等方式加强国际协作，确保能够诊断检测引发埃博拉疫情的病原体。
 
@@ -560,39 +628,21 @@
 
 
 ---
-### 北部出现严寒天气，中部强降雨，南部持续高温
+### 欧盟增加越南钢铁专属配额11.55%
 
-*2026-12-19 09:30｜福文*
+*2026-12-19 08:26｜更新：2026-12-19 15:22*
 
-国家民防指委会刚发布公文，要求从河靖省至嘉莱省的各地方主动应对大范围强降雨天气，防范强冷空气影响引发的洪涝、山洪及山体滑坡风险。
+据越通社驻欧洲记者报道，自2027年1月1日起，欧盟（EU）将越南原产6类钢铁产品的专属关税配额从每季度约27万6006吨提高至30万7889吨，增幅为11.55%。
 
-根据公文，12月19日晚至20日，从河靖省至岘港市，以及从广义省至嘉莱省东面地区将出现降雨，普遍雨量为30至60毫米，局部地区超过120毫米。
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/fjbKTo1Jwpo/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
-这轮降雨可能从12月20日晚持续至21日。其中，顺化市、岘港市以及从广义省至嘉莱省东面地区普遍雨量为20至50毫米，局部地区超过100毫米。
+欧盟委员会（EC）于12月17日在比利时布鲁塞尔通过钢铁进口配额分配第2026/2819号《实施条例》，并于12月18日刊登在《欧盟官方公报》上。该条例自12月19日起生效，并于2027年初实施，取代今年6月颁布的临时规定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fthoi-tiet-314-7392.jpeg&q=75" alt="thoi-tiet.jpeg"></div><p align="center"><em>thoi-tiet.jpeg</em></p>
+根据两份文件附件的计算结果，越南专属配额每季度增加近3万1883吨。新增配额全部来自欧盟分配给自贸协定（FTA）伙伴的配额，按最惠国原则分配的配额则维持不变。镀金属钢板和热轧板材、带钢两类产品占新增配额总量的78.4%。这两类产品每季度配额分别增加约1万3493吨和1万1503吨，增至13万990吨和11万5246吨。其余4类产品包括电工钢板、有机涂层钢板、冷轧不锈钢板材和带钢，以及盘条。
 
-强降雨导致11月25日经过广治省罗莱（La Lay）乡的15D国道发生山体滑坡。图：文胜
+对于全部6类产品，欧盟还将越南列入可申请额外配额的自贸协定伙伴名单。越南某类产品的专属配额用完后，进口商可按先登记、先审核的原则，申请使用该类产品的共同配额。名单中首个伙伴用完某类产品的专属配额后，须经过10个工作日的等待期，额外配额才会开放。每个配额期内，每类产品的等待期仅适用一次。
 
-强降雨主要集中在中部中区及中部南区东面地区，可能导致低洼地区、城市和工业区发生受淹，并引发小溪、河流山洪以及山坡地区山体滑坡。
-
-国家民防指委会要求各省、市人委会及时向民众通报相关信息，做好就地部署救援力量的准备，以应对灾害并协助开展灾后恢复工作。
-
-国家气象水文预报中心12月19日清晨发布的最新信息显示，冷空气已影响北部东区，目前正向北部西区、中部北区、中部中区扩展，并深入中部南区部分地方。
-
-未来2至3天，冷空气将继续扩大影响范围，并自北向南增强。各地区将先后受到影响，但影响程度和时间各不相同。
-
-北部地区直接受到冷空气影响，天气转为严寒。自12月19日晚起，冷空气影响范围继续向中部北区扩展，导致该地区转为严寒天气。从广治省至顺化市，天气转冷。
-
-关于最低气温，国家气象水文预报中心表示，北部地区普遍为8至11摄氏度，山区部分地方低于6摄氏度。
-
-中部北区普遍为10至13摄氏度；广治省至顺化市普遍为15至18摄氏度。河内最低气温普遍为9至11摄氏度。
-
-气象部门表示，12月19日南部地区维持晴朗天气，东区和胡志明市部分地方仍出现高温，最高气温普遍为33至36摄氏度。今天高温天气仍将持续。
-
-从12月20日起，随着冷空气进一步向南扩散，日照强度和气温预计略有下降，12月21日至23日气温可能下降约1至2摄氏度。
-
-標籤：北部强冷空气来袭、北部严寒、中部强降雨、南部高温、国家民防指委会、国家气象水文预报中心、河靖省全科医院、嘉莱、顺化、广治
+標籤：欧盟、欧盟委员会、越南钢铁、钢铁出口、钢铁配额、进口配额、关税配额、自由贸易协定、最惠国待遇、镀金属钢板
 
 
 ---
@@ -608,7 +658,7 @@
 
 1万亿美元这一里程碑也彰显了越南在全球货物贸易中日益提升的地位。从一个出口规模尚显有限的经济体，越南已跃升至全球货物出口排名前20位的国家行列，逐步确立其在国际生产与供应网络中的地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9041-4981-7988.jpeg&q=75" alt="海防市沥县港。图自越通社"></div><p align="center"><em>海防市沥县港。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9041-4981-7988.jpeg?w=800&ssl=1&quality=75" alt="海防市沥县港。图自越通社"></div><p align="center"><em>海防市沥县港。图自越通社</em></p>
 
 工商部进出口厅厅长阮英山表示，1万亿美元里程碑是国内生产能力、外商直接投资（FDI）领域、自由贸易协定（FTA）的利用，以及企业拓展和多元化市场努力共同取得的成果。在新的发展阶段，面临的要求不仅是扩大规模，还包括提升质量、增加国产货价值、降低对外部供应的依赖，并提升越南企业在全球价值链中的地位。
 
@@ -636,7 +686,7 @@
 
 根据初步调查结果，音乐电影《朋友与同伙》约于2019年初组织制作，旨在宣传个人形象以及《朋友与同伙》、《人生就是这样》两首歌曲。约40人参与剧本创作、拍摄、剪辑和演出等环节。制作过程中，有若干组织和个人提供赞助，片中还植入了广告内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2F1-cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-3157-8730-134-635.jpg&q=75" alt="胡志明市公安厅起诉、逮捕多名涉及影片《朋友与同伙》人员。图：胡志明市公安厅"></div><p align="center"><em>胡志明市公安厅起诉、逮捕多名涉及影片《朋友与同伙》人员。图：胡志明市公安厅</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/1-cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-3157-8730-134-635.jpg?w=800&ssl=1&quality=75" alt="胡志明市公安厅起诉、逮捕多名涉及影片《朋友与同伙》人员。图：胡志明市公安厅"></div><p align="center"><em>胡志明市公安厅起诉、逮捕多名涉及影片《朋友与同伙》人员。图：胡志明市公安厅</em></p>
 
 值得注意的是，该影片时长1小时6分49秒，却包含多达24个展现暴力行为的片段。影片塑造了拥有众多小弟、炫耀声势，并以武力和暴力解决矛盾纠纷的"大哥"形象。
 
@@ -648,7 +698,7 @@
 
 8名嫌犯分别为：许明达（44岁，常住政兴坊）、郭玉宣（42岁，常住芽皮乡）、陈玉明（49岁，常住浸石坊）、范孝贤（49岁，常住阮居贞坊）、黎光南（45岁，常住富寿和坊）、贾青武（35岁，永隆省）、郑春眼（32岁，西宁省）和潘文勇（36岁，同塔省）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2F2-cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-00-6089-882-6118-1192.jpg&q=75" alt="2 cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-00-6089-882.jpg"></div><p align="center"><em>2 cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-00-6089-882.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/2-cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-00-6089-882-6118-1192.jpg?w=800&ssl=1&quality=75" alt="2 cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-00-6089-882.jpg"></div><p align="center"><em>2 cong-an-bat-nhieu-nghe-si-lien-quan-phim-giang-ho-ban-va-be-00-6089-882.jpg</em></p>
 
 ﻿许明达在调查机关。图：胡志明市公安厅
 
@@ -672,7 +722,7 @@
 
 而国家在构建生态系统、连接各类资源、激发企业主动投资、创新与发展动力方面发挥创新作用。这也是此次立法思维的根本转变。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fpotal-tang-3000-ve-xe-cho-cong-nhan-dong-nai-ve-que-don-tet-nguyen-dan-2504-9851.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/potal-tang-3000-ve-xe-cho-cong-nhan-dong-nai-ve-que-don-tet-nguyen-dan-2504-9851.jpg?w=800&ssl=1&quality=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
 
 裴英俊同志指出，《中小企业发展法》的创新内容是将企业的成长与发展水平作为衡量政策效能的标尺。
 
@@ -804,13 +854,13 @@
 
 芽庄（庆和省）表现突出，2027年第一季度机票预订量同比增长108%，在快速增长目的地组中排名最高。岘港也录得96%的增长。越南这两个目的地的增速超过中国许多著名目的地，如哈尔滨（75%）、北京（71%）和成都（69%）。与此同时，广州录得99%的增长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8976-3037-9480.jpeg&q=75" alt="芽庄北芽庄坊的崇屿（Hòn Chồng）珊瑚。图自越通社"></div><p align="center"><em>芽庄北芽庄坊的崇屿（Hòn Chồng）珊瑚。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8976-3037-9480.jpeg?w=800&ssl=1&quality=75" alt="芽庄北芽庄坊的崇屿（Hòn Chồng）珊瑚。图自越通社"></div><p align="center"><em>芽庄北芽庄坊的崇屿（Hòn Chồng）珊瑚。图自越通社</em></p>
 
 携程集团认为，得益于便利的可达性和与游客花费相称的体验，越南旅游需求2027年将持续增长。寻找不那么大众化目的地的趋势也正为越南吸引更多国际游客开辟机会。
 
 上述数据汇总自携程集团系统2027年1月1日至3月31日行程的预订数据，与去年同期比较，并非实际到访游客量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8977-2293-8747.jpeg&q=75" alt="Dlicj"></div><p align="center"><em>Dlicj</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8977-2293-8747.jpeg?w=800&ssl=1&quality=75" alt="Dlicj"></div><p align="center"><em>Dlicj</em></p>
 
 岘港海滩。图自越通社
 
@@ -827,6 +877,42 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 家庭旅游也被预测为2027年突出趋势之一，第一季度机票预订量增长38%。印度尼西亚是家庭组团订票趋势突出的市场，而意大利、西班牙、中国香港、韩国和马来西亚也录得积极增长信号。
 
 標籤：携程集团、芽庄、岘港、庆和省、越南旅游、2027年旅游趋势、国际游客、机票预订量、海滨旅游、亚洲旅游市场
+
+
+---
+### 北部出现严寒天气，中部强降雨，南部持续高温
+
+*2026-12-19 09:30｜福文*
+
+国家民防指委会刚发布公文，要求从河靖省至嘉莱省的各地方主动应对大范围强降雨天气，防范强冷空气影响引发的洪涝、山洪及山体滑坡风险。
+
+根据公文，12月19日晚至20日，从河靖省至岘港市，以及从广义省至嘉莱省东面地区将出现降雨，普遍雨量为30至60毫米，局部地区超过120毫米。
+
+这轮降雨可能从12月20日晚持续至21日。其中，顺化市、岘港市以及从广义省至嘉莱省东面地区普遍雨量为20至50毫米，局部地区超过100毫米。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fthoi-tiet-314-7392.jpeg&q=75" alt="thoi-tiet.jpeg"></div><p align="center"><em>thoi-tiet.jpeg</em></p>
+
+强降雨导致11月25日经过广治省罗莱（La Lay）乡的15D国道发生山体滑坡。图：文胜
+
+强降雨主要集中在中部中区及中部南区东面地区，可能导致低洼地区、城市和工业区发生受淹，并引发小溪、河流山洪以及山坡地区山体滑坡。
+
+国家民防指委会要求各省、市人委会及时向民众通报相关信息，做好就地部署救援力量的准备，以应对灾害并协助开展灾后恢复工作。
+
+国家气象水文预报中心12月19日清晨发布的最新信息显示，冷空气已影响北部东区，目前正向北部西区、中部北区、中部中区扩展，并深入中部南区部分地方。
+
+未来2至3天，冷空气将继续扩大影响范围，并自北向南增强。各地区将先后受到影响，但影响程度和时间各不相同。
+
+北部地区直接受到冷空气影响，天气转为严寒。自12月19日晚起，冷空气影响范围继续向中部北区扩展，导致该地区转为严寒天气。从广治省至顺化市，天气转冷。
+
+关于最低气温，国家气象水文预报中心表示，北部地区普遍为8至11摄氏度，山区部分地方低于6摄氏度。
+
+中部北区普遍为10至13摄氏度；广治省至顺化市普遍为15至18摄氏度。河内最低气温普遍为9至11摄氏度。
+
+气象部门表示，12月19日南部地区维持晴朗天气，东区和胡志明市部分地方仍出现高温，最高气温普遍为33至36摄氏度。今天高温天气仍将持续。
+
+从12月20日起，随着冷空气进一步向南扩散，日照强度和气温预计略有下降，12月21日至23日气温可能下降约1至2摄氏度。
+
+標籤：北部强冷空气来袭、北部严寒、中部强降雨、南部高温、国家民防指委会、国家气象水文预报中心、河靖省全科医院、嘉莱、顺化、广治
 
 
 ---
@@ -872,29 +958,11 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 
 ---
-### 欧盟增加越南钢铁专属配额11.55%
-
-*2026-12-19 08:26*
-
-据越通社驻欧洲记者报道，自2027年1月1日起，欧盟（EU）将越南原产6类钢铁产品的专属关税配额从每季度约27万6006吨提高至30万7889吨，增幅为11.55%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_19%2Fimg-9075-2247-1366.png&q=75"></div>
-
-欧盟委员会（EC）于12月17日在比利时布鲁塞尔通过钢铁进口配额分配第2026/2819号《实施条例》，并于12月18日刊登在《欧盟官方公报》上。该条例自12月19日起生效，并于2027年初实施，取代今年6月颁布的临时规定。
-
-根据两份文件附件的计算结果，越南专属配额每季度增加近3万1883吨。新增配额全部来自欧盟分配给自贸协定（FTA）伙伴的配额，按最惠国原则分配的配额则维持不变。镀金属钢板和热轧板材、带钢两类产品占新增配额总量的78.4%。这两类产品每季度配额分别增加约1万3493吨和1万1503吨，增至13万990吨和11万5246吨。其余4类产品包括电工钢板、有机涂层钢板、冷轧不锈钢板材和带钢，以及盘条。
-
-对于全部6类产品，欧盟还将越南列入可申请额外配额的自贸协定伙伴名单。越南某类产品的专属配额用完后，进口商可按先登记、先审核的原则，申请使用该类产品的共同配额。名单中首个伙伴用完某类产品的专属配额后，须经过10个工作日的等待期，额外配额才会开放。每个配额期内，每类产品的等待期仅适用一次。
-
-標籤：欧盟、欧盟委员会、越南钢铁、钢铁出口、钢铁配额、进口配额、关税配额、自由贸易协定、最惠国待遇、镀金属钢板
-
-
----
 ### 数字化转型将通关时间缩短至2分钟
 
 *2026-12-19 07:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8078-1762.jpg&q=75" alt="企业和货主在友谊国际口岸海关办理货物进出口手续。图自越通社"></div><p align="center"><em>企业和货主在友谊国际口岸海关办理货物进出口手续。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8078-1762.jpg?w=800&ssl=1&quality=75" alt="企业和货主在友谊国际口岸海关办理货物进出口手续。图自越通社"></div><p align="center"><em>企业和货主在友谊国际口岸海关办理货物进出口手续。图自越通社</em></p>
 
 据越通社报道，在谅山省各口岸，货物进出口活动日益活跃，同时对快速、准确、透明办理通关手续也提出了更高要求。为贯彻落实越南党中央政治局关于推动科技、创新和国家数字化转型实现突破的第57号决议，推进数字海关系统建设，试点实施与海关单证资料数字化相结合的集中通关模式，越南第六区海关分局已将数字化转型确立为核心举措，旨在提升管理能力，同时为增加财政收入拓展更多空间。
 
@@ -906,7 +974,7 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 河内阳东发展进出口有限责任公司代表裴林平表示，电子申报和二维码支付帮助企业更加主动地办理手续、调配车辆和安排货物交接计划。经常经由友谊国际口岸通行的宁平省司机阮文安也评价称，电子化手续有助于司机灵活掌握行程，降低额外费用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1-1746-8996.jpg&q=75" alt="potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1.jpg"></div><p align="center"><em>potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1-1746-8996.jpg?w=800&ssl=1&quality=75" alt="potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1.jpg"></div><p align="center"><em>potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1.jpg</em></p>
 
 整机进口机械设备接受友谊国际口岸海关力量对车架号、发动机号及原产地证明的仔细检查。图自越通社
 
@@ -934,7 +1002,7 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 据越通社报道，12月17日，联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式在奥地利首都维也纳联合国总部隆重举行。仪式由联合国副秘书长兼法律顾问埃莉诺·哈马舍尔德（Elinor Hammarskjöld）和UNCITRAL执行秘书安娜·茹班-布雷（Anna Joubin Bret）共同主持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9042-2114-7122.jpeg&q=75" alt="联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社"></div><p align="center"><em>联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9042-2114-7122.jpeg?w=800&ssl=1&quality=75" alt="联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社"></div><p align="center"><em>联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社</em></p>
 
 UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统一、协调和现代化，致力于消除跨境贸易中的法律障碍，促进经济可持续发展。此次纪念仪式回顾了委员会过去60年取得的成就，并就国际贸易深刻变革背景下的未来发展方向进行了交流。
 
@@ -954,7 +1022,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 据越通社报道，1946年12月19日，越南全国范围内爆发了抗击法国殖民侵略者的战争，开启了保卫民族独立的长期抗战。奋起保卫祖国的决心背后，不仅有党和政府的意志，还有广大人民群众团结起来的力量。这一力量是在越盟阵线、各救国会以及后来的越南国民联合会（简称越联会）动员、团结和组织爱国力量的过程中逐步形成并得到巩固的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2F80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-tu-khat-vong-doc-lap-hoa-binh-den-khat-vong-phat-trien-9213840-8666-236.jpeg&q=75" alt="1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。"></div><p align="center"><em>1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-tu-khat-vong-doc-lap-hoa-binh-den-khat-vong-phat-trien-9213840-8666-236.jpeg?w=800&ssl=1&quality=75" alt="1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。"></div><p align="center"><em>1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。</em></p>
 
 在革命政权尚处于初创阶段、国家面临重重困难的背景下，各阵线组织在扩大全民团结、巩固革命政权的政治和社会基础、动员人民参与国家建设和保卫事业方面发挥了重要作用。
 
@@ -1029,36 +1097,6 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨
 
 標籤：越南经济增长前景、亚洲开发银行、越南国内生产总值、货物贸易、外商直接投资、出口结构、制造业、国内消费增长、全球供应链多元化、公共投资
-
-
----
-### 越南工业地产迎来新一轮增长浪潮
-
-*2026-12-18 21:30*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9040-1867-773.jpeg&q=75" alt="胡志明市协福工业区一角。图：越通社"></div><p align="center"><em>胡志明市协福工业区一角。图：越通社</em></p>
-
-据越通社报道，世邦魏理仕（Cushman & Wakefield）发布的《2027年亚太地区工业地产展望报告》（APAC Outlook 2027）预测，工业领域的蓬勃发展浪潮将推动2027年越南经济增长率达到11%。随着外国直接投资（FDI）资金流入，以及物流基础设施体系不断完善，这一增长前景正为越南国内工业地产市场奠定基础。
-
-根据世邦魏理仕越南公司发布的2026年第三季度越南房地产市场最新报告，预计2026年至2028年期间，越南北部工业地产供应量将继续增加。市场预计将新增约8577公顷工业区用地、近96万5000平方米现成厂房以及约69万2000平方米现成仓库，主要集中在北宁和海防。同时，凭借土地储备充足、成本具有竞争力以及互联互通基础设施日益完善等优势，工业发展活动正向兴安、宁平和富寿扩展。
-
-在越南南部，预计2026年至2028年期间，市场将新增约5254公顷工业区用地和128万平方米现成厂房，并在2030年前新增68万1000平方米现成仓库。截至2026年第三季度，仓库出租率达到93.7%，其中胡志明市高达99.1%。预计新增供应将满足市场现有需求。
-
-此外，隆城国际机场、滨沥—隆城高速公路和环市三路等重点基础设施项目有望改善区域互联互通能力，为货物运输和配送活动提供支持。
-
-与亚太地区（APAC）许多市场供应量下降的趋势相比，越南工业地产仍处于扩张阶段。然而，随着租户日益重视运营效率和物业标准，供应规模已不再是唯一优势。项目质量以及满足企业需求的能力，将在吸引租户方面发挥越来越重要的作用。
-
-世邦魏理仕越南公司办公楼及工业地产租赁部副总监章国端女士认为，尽管亚太地区部分市场的供应量正逐渐收缩，但越南到2030年仍有新增供应的空间。这为市场提前满足企业扩张需求创造了机遇，同时也对产品质量提出了更高要求。
-
-在亚太地区，世邦魏理仕表示，与人工智能（AI）相关产品的出口正成为亚太地区经济的重要增长动力之一。报告显示，来自中国台湾、韩国、中国和东南亚的半导体出口活动正在推动该地区的贸易和商业投资。
-
-除AI之外，国内消费、基础设施投资和生产扩张也继续推动亚太地区工业地产市场发展，帮助印度和东南亚等部分主要经济体保持较高增长，且增长态势比该地区整体水平更加稳定。
-
-由于需求持续保持积极态势，预计亚太地区工业地产市场的空置率将继续下降。根据报告的基准情景，整个地区的空置率将从2025年的10.4%降至2028年的7.2%。这一趋势有望为租金在调整阶段后恢复创造条件。
-
-尽管整体前景积极，市场仍面临三大主要风险：能源价格波动、关税政策，以及受人工智能相关预期影响而出现的股市调整可能性。
-
-標籤：工业地产、外国投资、外资流入、物流基建、现成厂房、现成仓库、北宁、海防、兴安、宁平
 
 
 ---
@@ -1212,6 +1250,30 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 
 ---
+### 美国总统威胁从韩国撤军
+
+*2026-12-19 09:59｜明珠*
+
+据《韩国时报》报道，当地时间12月18日，美国总统唐纳德·特朗普警告称，如果首尔不缩减对美900亿美元贸易顺差，美国将从韩国撤出驻军。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/my-han-5507-410.jpg?w=800&ssl=1&quality=75" alt="韩国总统李在明与美国总统唐纳德·特朗普在美国海湖庄园举行首脑会晤。图：韩联社"></div><p align="center"><em>韩国总统李在明与美国总统唐纳德·特朗普在美国海湖庄园举行首脑会晤。图：韩联社</em></p>
+
+美国总统唐纳德·特朗普在美国佛罗里达州海湖庄园与韩国总统李在明举行首脑会晤时作出上述表态。
+
+特朗普表示，多年来，韩国几乎免费享受美国的保护，却仍与美国保持巨额贸易顺差。华盛顿不能继续承担保护一个富裕国家的费用，同时还与该国存在巨额贸易逆差。
+
+与此同时，韩国总统李在明重申逐步将国防开支提高至国内生产总值（GDP）3.5%的承诺。
+
+会晤前，李在明表示，韩国的安全与经济稳定得益于美国的合作与支持；同时指出，他将讨论首尔在双边合作中的作用。
+
+此次会议召开的背景是首尔方面希望推进陷入僵局的核潜艇采购计划谈判，以应对朝鲜核威胁，以及争取铀浓缩和乏核燃料后处理用于民用用途的权利。会议的另一个重点是重新从华盛顿手中收回战时作战指挥权。
+
+据《韩国时报》报道，目前约有2.85万名美军士兵驻扎在韩国。根据一项有效期至2030年的国防费用分担协议，首尔已同意今年支付11亿美元。
+
+標籤：美国、韩国、特朗普、李在明、美韩首脑会晤、美韩贸易争议、驻韩美军、美韩安全合作、韩国核潜艇采购计划
+
+
+---
 ### 胡志明市统一潮剧团成立50周年
 
 *2026-12-17 08:02｜更新：2026-12-17 10:00｜趣儿 图/文*
@@ -1220,69 +1282,69 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 当晚，统一粤潮剧团团长陈映舒和统一潮剧团团长林宝雄分别以越文和华文介绍剧团的成立背景及50年来的发展历程。南方解放后，在胡志明市人委会指导及市文体厅直接领导下，统一剧团于1976年底正式成立，设下潮剧团和粤剧团。2016年，该团正式划归胡志明市少数民族文学艺术协会直接管理。成立以来，该剧团一直得到该协会的关心、支持和指导。该协会每年拨款支持剧团举行1至2场推广演出，并向市文化体育厅提议，每年资助剧团10场演出经费。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8932-3946-8454.jpeg&q=75" alt="Nguoi_hoa"></div><p align="center"><em>Nguoi_hoa</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8932-3946-8454.jpeg?w=800&ssl=1&quality=75" alt="Nguoi_hoa"></div><p align="center"><em>Nguoi_hoa</em></p>
 
 嘉宾与剧团艺人共同切周年纪念蛋糕，庆祝剧团成立50周年。
 
 值得一提的是，潮州义安会馆理事会多年来也给予剧团大力支持，成为传承和推广潮州戏曲的重要力量。每年元宵节期间，义安会馆都会邀请该剧团演出，为乡亲献上传统戏曲；近两年来，每逢庙内各项诞忌庆典，也邀请该剧团前来演出。此外，义安会馆理事会还资助剧本排练、舞台布置、演员服装及演出补贴，并关心剧团工作人员和艺人的工作与生活，为剧团持续开展演出提供支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8837-5147-8022.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8837-5147-8022.jpeg?w=800&ssl=1&quality=75"></div>
 
 市民族与宗教厅代表向胡志明市统一潮剧团赠送花篮，祝贺该团成立50周年。
 
 50年来，该剧团始终坚持服务社区，在华人社群中赢得良好声誉和影响力。除了在胡志明市华人聚居地区演出，还前往南部西区各省巡演，为当地华人乡亲献上传统潮州戏曲。近年来，应金瓯天后宫理事会邀请，该剧团也前往演出，受到当地观众欢迎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8849-85-6542.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8849-85-6542.jpeg?w=800&ssl=1&quality=75"></div>
 
 潮州义安会馆理事会赠送纪念礼品，并赞助1亿元，祝贺该剧团成立50周年。
 
 过去50年来，该剧团改编了部分越南改良戏剧剧本，如《榴梿叶》、《后母心》、《苏映月》、《榴姑传》、《佛门前的嫁衣》等。尤其是2018年，该剧团响应纪念1968年戊申春季总进攻和崛起50周年文学艺术创作及推广活动，编排潮剧《当年恩情》，反映华人同胞在民族解放革命和国家建设事业中的牺牲与贡献获得好评。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8867-2062-4430.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8867-2062-4430.jpeg?w=800&ssl=1&quality=75"></div>
 
 市少数民族文学艺术协会主席张四妹向义安会馆理事会颁发奖状，表彰其在保护和传承传统戏曲艺术方面作出的贡献。
 
 该剧团多年来积极致力于民族传统艺术的保护与传承，并先后获得市人委会、市文体厅、市文学艺术联合会及市少数民族文学艺术协会颁发的奖状和荣誉证书。其中，2016年荣获胡志明市人委会颁赠传统锦旗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8897-8282-9040.jpeg&q=65"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8897-8282-9040.jpeg?w=800&ssl=1&quality=70"></div>
 
 胡志明市统一潮剧团艺人与嘉宾合影留念。
 
 统一潮剧团团长林宝雄还透露，目前，该剧团面临的主要困难是青年演员培养及新剧本创作。展望未来，该剧团将努力克服困难，积极寻求有效解决方案，进一步做好潮剧艺术的保护与传承工作，不断提升演出质量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8902-8732-1736.jpeg&q=65"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8902-8732-1736.jpeg?w=800&ssl=1&quality=65"></div>
 
 胡志明市统一潮剧团艺人与嘉宾合影留念。
 
 当晚，市少数民族文学艺术协会主席张四妹也发表，充分肯定历届领导、艺人、演员及乐师所作出的贡献。张四妹主席指出，50年来，该剧团始终秉持责任感和对艺术的热爱，坚持传承和弘扬潮州传统古装戏曲，为保存传统语言、音乐、曲调及表演艺术作出了积极贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8911-6720-2620.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8911-6720-2620.jpeg?w=800&ssl=1&quality=75"></div>
 
 胡志明市统一潮剧团艺人与嘉宾合影留念。
 
 张四妹主席表示，今后，该协会将继续与剧团及义安会馆理事会合作，研究改进措施，提升演出质量，更好地满足华人同胞的艺术欣赏需求，共同保护和弘扬传统艺术。她特别感谢潮州义安会馆理事会多年来在物质和精神方面给予剧团的支持与鼓励，尤其是积极推动“酬神戏”演出。这种传统艺术形式由会馆理事会委托剧团在庙宇节庆期间向神明献演，既具有娱乐作用，也体现了传统艺术与民间信仰的融合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8889-368-4669.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8889-368-4669.jpeg?w=800&ssl=1&quality=75"></div>
 
 市少数民族文学艺术协会向剧团艺人颁发奖状，表彰他们在保护、传承和弘扬潮剧传统艺术方面作出的贡献。
 
 张四妹主席还分享说，2019年，该剧团受邀赴中国汕头市参加“世界潮剧节”，通过演出与各地艺术团体交流学习，获得当地观众好评，同时向国际友人展现越南在保护、传承和弘扬传统文化方面所作出的努力，以及党和政府对此项工作的关心与重视。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8877-730-1814.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8877-730-1814.jpeg?w=800&ssl=1&quality=75"></div>
 
 张四妹也向多年来关心、支持和喜爱潮州传统戏曲的广大观众致以谢意，感谢大家一直以来的关注、鼓励和到场观赏，为剧团带来信心与动力，激励艺人继续坚守舞台，传承和弘扬潮州戏曲艺术。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8880-7176-5141.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8880-7176-5141.jpeg?w=800&ssl=1&quality=75"></div>
 
 值该剧团成立50周年之际，市少数民族文学艺术协会、市民族与宗教厅副厅长、堤岸坊越南祖国阵线委员会及各社团分别向剧团赠送礼物和鲜花，祝贺该团成立50周年。其中，义安会馆赞助1亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8940-6886-746.jpeg&q=65"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8940-6886-746.jpeg?w=800&ssl=1&quality=65"></div>
 
 胡志明市统一潮剧团历届艺人合影留念，庆祝剧团成立50周年。
 
 此外，市少数民族文学艺术协会向义安会馆及28名个人颁发奖状，表彰他们在保护、弘扬和推广潮剧传统艺术方面取得的优异成绩。同时，该剧团也向市少数民族文学艺术协会、义安会馆及各社团赠送纪念章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8948-2777-7074.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8948-2777-7074.jpeg?w=800&ssl=1&quality=75"></div>
 
 市统一潮剧团乐师现场演奏传统潮剧音乐，为成立50周年庆典助兴。
 
@@ -1545,35 +1607,3 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 整饬后，饶禄-氏艺涌不仅有助改善环境，还成为胡志明市文化、体育与旅游空间。
 
 標籤：都市整饬、河涌、迁移住房、穿心涌、双涌、环术河、饶禄-氏艺涌、绿色空间、胡志明市
-
-
----
-### 公安部救援队已抵达15名被困人员所在区域
-
-*2026-07-01 11:27*
-
-7月1日上午，正在委内瑞拉执行国际救援任务的越南公安部工作组通报称，救援力量已抵达位于拉瓜伊拉州一栋倒塌的9层居民楼现场。目前，仍有15名居民被困在废墟之中。
-
-据工作组透露，这栋居民楼在6月24日发生的双重地震后几乎完全倒塌。救援人员抵达现场后，立即在废墟区域展开搜寻行动，全力搜救被困人员。
-
-由于当地气温超过30摄氏度、灾区全面停电且通信受限，救援工作面临诸多困难。此外，现场存在较高的二次坍塌风险，救援人员必须周密制定救援方案，谨慎实施救援行动，以确保被困人员和执行任务人员的安全。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg&q=75" alt="z7994849360553_264eff5b0697d7f9d7bf18fedb58cd12.jpg"></div><p align="center"><em>z7994849360553_264eff5b0697d7f9d7bf18fedb58cd12.jpg</em></p>
-
-搜救人员进入倒塌楼房展开搜救。
-
-目前，救援现场仍缺少重型破拆设备以协助搜寻并救出被困人员。
-
-越南公安部干部、战士在委内瑞拉拉瓜伊拉州一栋倒塌居民楼现场展开搜救行动。图片由越南公安部提供。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg&q=75" alt="z7994848771513_803f5bb380906742a9cbb7983423a986.jpg"></div><p align="center"><em>z7994848771513_803f5bb380906742a9cbb7983423a986.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg&q=75" alt="z7994847565464_1ad20b8e5f9d1b801cd9e29dd531b669.jpg"></div><p align="center"><em>z7994847565464_1ad20b8e5f9d1b801cd9e29dd531b669.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg&q=75" alt="z7994846980062_b2e0b51b6487dbea7a28c957eb06a141.jpg"></div><p align="center"><em>z7994846980062_b2e0b51b6487dbea7a28c957eb06a141.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg&q=75" alt="z7994846361584_9e25cbc05969aa874a090fbfb9f74e50.jpg"></div><p align="center"><em>z7994846361584_9e25cbc05969aa874a090fbfb9f74e50.jpg</em></p>
-
-参与搜救行动的干部战士在工作间隙短暂休息、用餐。
-
-標籤：公安部救援队、15名被困人员、所在区域、灾区、救援工作、执行任务人员、越南公安部、一栋倒塌居民楼、委内瑞拉拉瓜伊拉州

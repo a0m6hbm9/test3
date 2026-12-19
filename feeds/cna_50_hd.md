@@ -1,6 +1,8 @@
 ### 布局立委補選　民進黨提名小組23日討論
 
-*2026-12-19 15:53｜葉素萍*
+*2026-12-19 15:53｜更新：2026-12-19 16:11｜葉素萍*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmkn_0_C20261219000051.jpg&q=75" alt="兼任黨主席的總統賴清德19日在策勵營分享地方治理5大心法，他還特地從自己的書櫃找出絕版著作「看見未來：賴清德的新政實踐」，逐一親筆題字贈送縣市長當選人，傳承市政經驗。（民進黨提供）中央社記者葉素萍傳真 115年12月19日"></div><p align="center"><em>兼任黨主席的總統賴清德19日在策勵營分享地方治理5大心法，他還特地從自己的書櫃找出絕版著作「看見未來：賴清德的新政實踐」，逐一親筆題字贈送縣市長當選人，傳承市政經驗。（民進黨提供）中央社記者葉素萍傳真 115年12月19日</em></p>
 
 （中央社記者 葉素萍 台北19日電）九合一落幕，共8席區域立委須補選。民進黨立委補選協調小組成員今天透露，23日將召開會議討論，兼任民進黨主席的總統賴清德此前提到，盡量不要找剛當選的議員，還未就任就參加立委補選，觀感不好。
 
@@ -318,23 +320,75 @@
 
 
 ---
-### AI算力帶動散熱需求　北科大與產業共探智慧冷卻
+### 微軟加速導入後量子加密技術　因應AI威脅
 
-*2026-12-19 15:50｜更新：2026-12-19 16:01｜陳至中*
+*2026-12-19 16:40｜更新：2026-12-19 16:53｜劉淑琴*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1476x900_wmkn_0_C20261219000086.jpg&q=75" alt="台北科技大學日前舉辦「AI冷卻．永續未來」技術研討會，邀集產業專家、歷屆系友及師生等與會，共同探討AI發展後帶動的散熱與能源效率議題。（北科大提供）中央社記者陳至中傳真 115年12月19日"></div><p align="center"><em>台北科技大學日前舉辦「AI冷卻．永續未來」技術研討會，邀集產業專家、歷屆系友及師生等與會，共同探討AI發展後帶動的散熱與能源效率議題。（北科大提供）中央社記者陳至中傳真 115年12月19日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261110/1080x720_wmkn_870648659062_0.jpg?w=1200&ssl=1&quality=75" alt="微軟Logo。（路透社）"></div><p align="center"><em>微軟Logo。（路透社）</em></p>
 
-（中央社記者 陳至中 台北19日電）台北科技大學舉辦「AI冷卻，永續未來」技術研討會，探討AI發展後帶動的散熱與能源效率議題，邀請產學專家一同探索節能與節水的平衡。
+（中央社華盛頓18日綜合外電報導）美國國家安全局（NSA）警告，人工智慧（AI）技術突破對密碼學構成重大威脅後，微軟（Microsoft）今天表示，將加速在關鍵產品與服務中導入更強大的後量子密碼技術。
 
-台北科技大學今天發布新聞稿指出，能源與冷凍空調工程系系友會、新世代節能與AI散熱技術研究中心於18日共同舉辦研討會，探討人工智慧（AI）與高效能運算需求持續攀升下，如何兼顧散熱效率、能源使用與水資源永續。
+路透社報導，此舉反映外界日益擔憂，AI技術進展可能削弱現行廣泛使用的加密方式，促使科技公司加快轉向後量子密碼學，以因應強大量子電腦可能發動的攻擊。
 
-北科大能源與冷凍空調工程系系友會理事長凃煌秋表示，當全世界都在關注AI的算力，學界更應該關注支撐算力背後的冷卻能力。在AI的發展下，冷凍空調專業已從傳統環境溫控，延伸到半導體、AI資料中心及高科技產業的關鍵基礎建設。
+微軟表示，已將關鍵產品與服務轉換為混合式密碼技術的目標時程，從2029年提前至2027年底。
 
-深耕冷凍空調產業40多年的凃煌秋強調，系友會除了凝聚系友情誼，更肩負產學資源鏈結與專業經驗傳承的使命。期盼透過技術研討會，將產業實務經驗及國際技術趨勢帶回母校，促進不同世代工程人才的交流與創新。
+混合式密碼技術結合傳統加密方式與後量子密碼演算法。
 
-金日實業總經理李世文在會中分享，他們歷經4年研發，已推出3種AI資料中心專用冷卻塔量產機型。業界有些設計可以減少耗水量，但卻增加耗能，由此可見資料中心須綜合考量區域氣候、水資源供應及能源成本，尋求整體系統效益的平衡。
+本月稍早，Alphabet旗下Google與Mozilla表示，旗下瀏覽器將逐步停止使用廣泛採用的P-256橢圓曲線密碼學標準。
 
-北科大副校長黃育賢表示，AI產業快速發展，散熱與能源效率已成為重要的技術課題。北科大作為技職教育的領航大學，須持續深化產學合作與實務教育，培育兼具專業技術與永續思維的工程人才，才能回應產業轉型需求。（編輯：李錫璋）1151219
+微軟今天也加入Linux基金會旗下的「後量子密碼學聯盟」（Post-Quantum Cryptography Alliance），共同制定相關標準，讓企業無須重新撰寫應用程式，就能替換加密演算法。
+
+微軟表示，將於2027年初推出新的資安工具，協助企業辨識過時的加密技術、評估安全漏洞，並排定升級優先順序。
+
+微軟補充，相關措施包括Microsoft Security Exposure Management與Microsoft Perception旗下的計畫，以及用於辨識原始碼中密碼學風險的自動化工具。
+
+微軟計畫於2027年1月底公布加密技術轉型藍圖的進一步細節。（編譯： 劉淑琴 ）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國國家安全局、人工智慧、微軟、Google
+
+
+---
+### 嘉義市國際管樂節踩街　雨水澆不熄圍觀民眾熱情
+
+*2026-12-19 16:20｜更新：2026-12-19 16:46｜黃國芳*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1471x900_wmky_0_C20261219000097.jpg?w=1200&ssl=1&quality=75" alt="2026嘉義市國際管樂節踩街19日下午登場，由在地的國立嘉義女中樂儀旗隊領軍，陸續從中山路的中央噴水池圓環出發。中央社記者黃國芳攝 115年12月19日"></div><p align="center"><em>2026嘉義市國際管樂節踩街19日下午登場，由在地的國立嘉義女中樂儀旗隊領軍，陸續從中山路的中央噴水池圓環出發。中央社記者黃國芳攝 115年12月19日</em></p>
+
+（中央社記者 黃國芳 嘉義市19日電）2026嘉義市國際管樂節踩街今天登場，來自日本、美國、馬來西亞等國際團隊，與全國各地學校樂旗隊、國軍樂儀隊及在地團隊接力行進，雖然天空飄著雨，未澆熄民眾觀看熱情。
+
+嘉義市國際管樂節下午在中央噴水池圓環舉行踩街開幕儀式，由嘉義大學管樂團以台灣經典旋律「快樂的出帆」揭開序幕，美國德州三一大學交響管樂團接力演出，隨後日本八王子高校吹奏樂部、東吳高職表藝科加入聯演，展現跨國合作的青春活力。
+
+踩街活動由在地的國立嘉義女中樂儀旗隊領軍，陸續從噴水池圓環出發，雖然天空飄著雨，並未澆熄民眾觀看熱情，中山路沿途仍擠滿觀賞人潮。
+
+今年國際團隊陣容堅強，包括日本八王子高校吹奏樂部、美國德州三一大學交響管樂團、馬來西亞南華中學軍樂隊、日本北海道YOSAKOI SORAN聯合舞團、香港保良局雨川小學管樂團及步操樂團，展現不同國家行進樂文化的多元特色。
+
+國內隊伍中，除嘉女樂儀旗隊外，北一女中、景美女中、中山女高、建國中學、高雄女中及台中女中等全國知名學校樂旗隊接力展演，海軍陸戰隊樂儀隊及陸、海、空軍官校樂儀隊也展現整齊隊形與雄壯氣勢。
+
+嘉義市長黃敏惠透過新聞稿表示，嘉義市國際管樂節自1993年舉辦至今已邁入第34屆，踩街嘉年華是最能展現城市活力與全民參與的時刻。
+
+嘉義市文化局表示，2026嘉義市國際管樂節自12月18日至明年1月1日舉行，集結16組國際團隊，攜手國內優秀樂團，規劃超過100場次精彩演出，包含室內外音樂會、國際交流及城市演出等系列活動。（編輯：吳素柔）1151219
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1596x900_wmky_0_C20261219000098.jpg?w=1200&ssl=1&quality=75" alt="2026嘉義市國際管樂節踩街19日下午登場，踩街隊伍海軍軍官學校軍樂隊，展現整齊隊形與雄壯氣勢。中央社記者黃國芳攝 115年12月19日"></div><p align="center"><em>2026嘉義市國際管樂節踩街19日下午登場，踩街隊伍海軍軍官學校軍樂隊，展現整齊隊形與雄壯氣勢。中央社記者黃國芳攝 115年12月19日</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1600x900_wmky_0_C20261219000099.jpg?w=1200&ssl=1&quality=75" alt="2026嘉義市國際管樂節踩街19日下午登場，嘉義在地踩街隊伍南興國中管樂旗隊，展現嘹亮樂聲、繽紛旗舞。中央社記者黃國芳攝 115年12月19日"></div><p align="center"><em>2026嘉義市國際管樂節踩街19日下午登場，嘉義在地踩街隊伍南興國中管樂旗隊，展現嘹亮樂聲、繽紛旗舞。中央社記者黃國芳攝 115年12月19日</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1548x900_wmky_0_C20261219000100.jpg?w=1200&ssl=1&quality=75" alt="2026嘉義市國際管樂節踩街19日下午登場，今年國際團隊陣容堅強，包括馬來西亞南華中學軍樂隊，展現不同國家行進樂文化特色。中央社記者黃國芳攝 115年12月19日"></div><p align="center"><em>2026嘉義市國際管樂節踩街19日下午登場，今年國際團隊陣容堅強，包括馬來西亞南華中學軍樂隊，展現不同國家行進樂文化特色。中央社記者黃國芳攝 115年12月19日</em></p>
 
 ---
 
@@ -352,13 +406,145 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：AI資料中心、台北科技大學、人工智慧
+標籤：嘉義市國際管樂節、嘉義市、黃敏惠
 
 
 ---
-### 中東戰爭爆發以來 荷莫茲海峽周邊發生逾200起商船遇襲事件
+### 新北U18棒球賽藍隊9連霸　楊孝承盼穀保「翻篇」前留美好回憶
 
-*2026-12-19 15:53｜更新：2026-12-19 16:08｜施施*
+*2026-12-19 16:19｜更新：2026-12-19 16:36｜謝靜雯*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1349x900_wmkn_0_C20261219000096.jpg?w=1200&ssl=1&quality=75" alt="2026新北富邦國際城市U18棒球邀請賽冠軍戰19日上演「新北內戰」，比賽2度因雨暫停，新北藍隊終場以4比1、5局因雨裁定搶勝，完成9連霸。圖為打回全隊第1分的藍隊野手陳耀杰。（大會提供）中央社記者謝靜雯傳真 115年12月19日"></div><p align="center"><em>2026新北富邦國際城市U18棒球邀請賽冠軍戰19日上演「新北內戰」，比賽2度因雨暫停，新北藍隊終場以4比1、5局因雨裁定搶勝，完成9連霸。圖為打回全隊第1分的藍隊野手陳耀杰。（大會提供）中央社記者謝靜雯傳真 115年12月19日</em></p>
+
+（中央社記者 謝靜雯 新北19日電）新北富邦U18棒球賽冠軍戰「新北內戰」，兩度因雨暫停，新北藍以4比1、5局因雨裁定勝白隊，完成9連霸，總教練楊孝承表示，在穀保家商「翻篇」前每個盃賽全力拚、留下回憶。
+
+新北富邦國際城市U18棒球邀請賽冠軍戰兩支地主球隊交手，新北藍隊以穀保家商代表，新北白隊則是鶯歌工商代表。
+
+新北藍隊3局上胡辰睿率先敲出二壘打，1人出局後陳耀杰補上二壘打幫助球隊先馳得點，4局上1人出局後羅烈敲出二壘打，陳泊佑補上安打送回球隊第2分，5局上新北藍隊靠著觸身球保送、接連安打、盜本壘攻勢串聯，單局再添2分保險分。
+
+新北白隊前4局沒有拿下分數，5局下石正侑內野安打，靠著失誤、保送、滾地球追回1分，但攻勢沒有延續，比賽5局打完因為雨勢不斷裁定。
+
+新北藍隊先發投手楊曜丞用69球投4.1局，被敲出5支安打，投出4次三振、3次四死球保送，失掉1分非責失分，吳昊翔後援0.2局沒被敲出安打，無失分，替球隊守住勝利。
+
+新北藍隊完成賽會9連霸，總教練楊孝承表示，可以好好睡個覺，感謝新北市政府、體育局對於棒球的支持，辦這個比賽花費不少，也感謝領隊蔡明堂一直出錢出力支持球隊。
+
+穀保家商15日剛拿下本學年度鋁棒聯賽冠軍，今天再拿下新北U18冠軍，楊孝承直言感觸很深，感謝校方30多年的支持，希望在下個學年度球隊移往三重「翻篇」之前，可以盡力把每個盃賽最好成績留下來，讓大家有美好回憶。（編輯：李亨山）1151219
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1349x900_wmkn_0_C20261219000101.jpg?w=1200&ssl=1&quality=75" alt="2026新北富邦國際城市U18棒球邀請賽冠軍戰19日登場，新北藍隊先發投手楊曜丞（圖）先發4.1局，失1分非責失分，終場由新北藍以4比1、5局因雨裁定拿勝。（大會提供）中央社記者謝靜雯傳真 115年12月19日"></div><p align="center"><em>2026新北富邦國際城市U18棒球邀請賽冠軍戰19日登場，新北藍隊先發投手楊曜丞（圖）先發4.1局，失1分非責失分，終場由新北藍以4比1、5局因雨裁定拿勝。（大會提供）中央社記者謝靜雯傳真 115年12月19日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：楊曜丞、吳昊翔、楊孝承、石正侑、鶯歌工商、新北白隊、穀保家商、新北藍隊、新北市政府、棒球
+
+
+---
+### 賴總統：推AI新十大建設　智慧醫院提升智慧國力
+
+*2026-12-19 16:06｜更新：2026-12-19 16:48｜沈佩瑤*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1350x900_wmky_0_C20261219000071.jpg?w=1200&ssl=1&quality=75" alt="中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（圖）出席並致詞。中央社記者裴禛攝 115年12月19日"></div><p align="center"><em>中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（圖）出席並致詞。中央社記者裴禛攝 115年12月19日</em></p>
+
+（中央社記者 沈佩瑤 台北19日電）總統賴清德今天出席公立醫院協會研討會時表示，台灣共19家醫院入選全球最佳智慧醫院，未來應擴大為國家級動能；政府正推動AI新十大建設，智慧醫院就是智慧國力的一環。
+
+賴總統今天下午出席「中華民國公立醫院協會－從智慧醫院到智慧國力研討會」，他致詞時笑說自己上任3年來每年都參加，若明年獲邀也會來拿個全勤，「如果大家願意更進一步的話，我希望能夠來8年」，讓健康台灣目標更完整落實，現場隨即響起一片熱烈掌聲。
+
+賴總統指出，今年美國「新聞週刊」（Newsweek）公布全球最佳智慧醫院評比，台灣共19家醫院入榜，入選家數居全球第5、亞洲第2，其中5家更躋身全球百大。
+
+「但台灣要成為智慧醫療領先國，不能僅靠少數醫院。」賴總統強調，而是要全國醫療體系共同升級，智慧醫療核心在於整合臨床需求、資訊系統與營運流程，落實實證評估，將單一醫院經驗擴大為國家級生醫產業動能、資料治理與全球健康影響力。
+
+為此，賴總統細數，政府自去年起推動、為期5年、經費新台幣489億元的「健康台灣深耕計畫」，導入生成式AI減輕醫護負擔，並建置次世代數位醫療平台；去年底已有3家機構完成FHIR跨院病歷互通示範，今年目標年底前實現全國醫學中心互通，使台灣成為國際率先落實的國家之一。
+
+賴總統表示，政府將在保障個人隱私及資訊安全的前提下，推動電子病歷標準化，減少民眾跨院就醫不必要的重複檢查，也期盼透過智慧醫療推動五大照護轉型，讓醫院照護延伸至居家社區，打造「無圍牆醫院」，實現以人為中心的全生命週期智慧健康照護。
+
+賴總統也談到「智慧國力」，政府正推動「AI新十大建設」與「智慧國家行動方案」，預計未來10年公私協力投入1000億美元（約新台幣3.3兆元）建置2GW算力，並打造基礎建設，同時落實「均衡台灣」，讓各區域公平獲得算力支持。他說，醫界發展智慧醫院就是建置智慧國力的一環，各行各業攜手合作，台灣在AI時代必能持續佔據領先地位。（編輯：李亨山）1151219
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1350x900_wmky_0_C20261219000070.jpg?w=1200&ssl=1&quality=75" alt="中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（中）由總統府健康台灣推動委員會副召集人陳志鴻（左）等人陪同出席。中央社記者裴禛攝 115年12月19日"></div><p align="center"><em>中華民國公立醫院協會19日在台北榮民總醫院舉辦「從智慧醫院到智慧國力研討會」，總統賴清德（中）由總統府健康台灣推動委員會副召集人陳志鴻（左）等人陪同出席。中央社記者裴禛攝 115年12月19日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：健康台灣深耕計畫、AI新十大建設、賴清德、新聞週刊
+
+
+---
+### 美增出口管制清單　專家：恐加劇零組件與伺服器代工廠出貨遞延
+
+*2026-12-19 16:01｜更新：2026-12-19 16:19｜鍾榮峰*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/2000x1333_wmky_51134851887561_202312040137000000.jpg?w=1200&ssl=1&quality=75" alt="進出口示意圖。（中央社檔案照片）"></div><p align="center"><em>進出口示意圖。（中央社檔案照片）</em></p>
+
+（中央社記者 鍾榮峰 台北19日電）美國今天新增實體出口管制清單，台灣10家企業入列。台灣經濟研究院產經資料庫總監劉佩真分析，美國對台灣半導體及人工智慧AI供應鏈合規審查全面升級，美方重點鎖定轉運先進半導體與伺服器的物流、貿易及系統業者，顯示未來台灣供應鏈在接單、出貨與客戶背景審查等，將面臨更嚴格限制，可能加劇相關零組件與伺服器代工廠的出貨遞延與增加行政成本。
+
+台新投顧策略長黃文清指出，相關出口管制黑名單未波及台積電、鴻海、廣達等一線大廠，但二線廠承壓，美國將更嚴格要求晶片商落實終端用戶追蹤，這將使台灣伺服器組裝廠及IC通路商接單時，必須向上下游層層追查「客戶的客戶」。
+
+美國商務部工業暨安全局公布新一波出口管制措施，將47個實體列入出口管制清單，其中台灣名下有10家企業及2名個人入列。
+
+中央社記者透過電郵方式詢問德晉科技、優必達台灣、飛虎智能等，截稿為止，相關公司並未回覆。
+
+劉佩真指出，美國這項新規將台灣企業與個人列入實體清單，對台灣半導體及人工智慧AI供應鏈最直接的衝擊在於合規審查全面升級，美方重點鎖定轉運先進半導體與伺服器的物流、貿易及系統業者，未來台灣供應鏈在接單、出貨與客戶背景審查上，將面臨更嚴格的限制。
+
+劉佩真指出，此次美方新規釋出訊號，任何間接將敏感算力流向中國的風險，都可能招致連帶制裁，此次管制範圍延伸至包含美國技術的境外製造產品，這將迫使台灣上下游廠商重新檢視合作夥伴的合規性，以免誤觸美方紅線。
+
+黃文清分析，相關出口管制黑名單對一線大廠直接衝擊極小，但二線廠承壓，他表示，台灣主力代工廠與晶圓廠，主要直接對接北美雲端巨頭（CSP），並未直接供貨給名單中的中小型貿易商。
+
+同時，劉佩真也認為，短期內這次被點名台灣企業多屬於中小型貿易、物流或特定利基型業者，對台灣整體半導體製造龍頭的營收影響有限，但仍可能加劇相關零組件與伺服器代工廠的出貨遞延與行政成本。
+
+觀察後續影響，劉佩真分析，美方此次將台灣獨立分類並大動作執法，也明確釋出要求台灣科技業徹底阻斷洗產地與規避管制通道的訊號，長遠來看，台灣AI與半導體生態系，必須進一步強化內控機制與供應鏈透明度，才能在美中科技角力中確保自身的關鍵戰略地位與美方信任。
+
+黃文清指出，美國商務部正研議要求晶片商落實更嚴格的終端用戶追蹤，這使台灣伺服器組裝廠、IC通路商在接單時，必須向上下游層層追查「客戶的客戶」。
+
+美國商務部工業暨安全局公布新一波出口管制措施，根據美國聯邦公報（Federal Register）公開文件，台灣名下企業包括德晉科技（Skardin Industrial Corporation）、優必達台灣（Ubitus Taiwan Limited）、台灣天虎國際物流（Air Tiger Express Logistics （Taiwan） Co., Ltd.）、飛虎智能（Flying Tiger Technology Co., Ltd.）、華運國際物流（Fortune Global Logistics Co.）、長頴國際貿易（Long Wins Ltd.）、商富（Shang Fu Co., Ltd.）及塞席爾商速朋科技（Super Pendl Technology Co., Ltd.）、瑞仕通科技（Redstone Auto Electrics Co., Ltd.）及阿普洛科技（Alprotek Technology Limited）。（編輯：林淑媛）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：黃文清、劉佩真、人工智慧、AI
+
+
+---
+### 中東戰爭爆發以來　荷莫茲海峽周邊發生逾200起商船遇襲事件
+
+*2026-12-19 15:53｜更新：2026-12-19 16:10｜施施*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1200x711_wmkn_278833029963_0.jpg&q=75" alt="法新社統計自中東戰爭爆發以來，荷莫茲海峽及周邊海域已發生至少200起商船遇襲事件。圖為船隻6月15日航行於荷莫茲海峽。（路透社）"></div><p align="center"><em>法新社統計自中東戰爭爆發以來，荷莫茲海峽及周邊海域已發生至少200起商船遇襲事件。圖為船隻6月15日航行於荷莫茲海峽。（路透社）</em></p>
 
@@ -402,63 +588,23 @@
 
 
 ---
-### 台南青農傳承柴燒黑糖　黃偉哲盼關山里被更多人看見
+### AI算力帶動散熱需求　北科大與產業共探智慧冷卻
 
-*2026-12-19 15:49｜更新：2026-12-19 16:01｜楊思瑞*
+*2026-12-19 15:50｜更新：2026-12-19 16:01｜陳至中*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmkn_0_C20261219000085.jpg&q=75" alt="台南市長黃偉哲（前左）19日前往南化區關山里的黑糖農莊參訪，肯定青農張玥騰（前右）從甘蔗種植到黑糖製作，始終堅持友善農法及古法柴燒工藝。（台南市政府提供）中央社記者楊思瑞傳真 115年12月19日"></div><p align="center"><em>台南市長黃偉哲（前左）19日前往南化區關山里的黑糖農莊參訪，肯定青農張玥騰（前右）從甘蔗種植到黑糖製作，始終堅持友善農法及古法柴燒工藝。（台南市政府提供）中央社記者楊思瑞傳真 115年12月19日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1476x900_wmkn_0_C20261219000086.jpg?w=1200&ssl=1&quality=75" alt="台北科技大學日前舉辦「AI冷卻．永續未來」技術研討會，邀集產業專家、歷屆系友及師生等與會，共同探討AI發展後帶動的散熱與能源效率議題。（北科大提供）中央社記者陳至中傳真 115年12月19日"></div><p align="center"><em>台北科技大學日前舉辦「AI冷卻．永續未來」技術研討會，邀集產業專家、歷屆系友及師生等與會，共同探討AI發展後帶動的散熱與能源效率議題。（北科大提供）中央社記者陳至中傳真 115年12月19日</em></p>
 
-（中央社記者 楊思瑞 台南19日電）獲百大青農肯定的台南市南化區農民張玥騰，以友善農法栽種甘蔗，再用龍眼木柴火製作黑糖，成為地方特色產業。市長黃偉哲盼各單位協力，讓鄰近南化水庫的關山里被更多人看見。
+（中央社記者 陳至中 台北19日電）台北科技大學舉辦「AI冷卻，永續未來」技術研討會，探討AI發展後帶動的散熱與能源效率議題，邀請產學專家一同探索節能與節水的平衡。
 
-黃偉哲今天前往位於南化區關山里的黑糖農莊參訪，實地了解古法柴燒黑糖製作過程，以及青年返鄉創業與品牌經營成果。
+台北科技大學今天發布新聞稿指出，能源與冷凍空調工程系系友會、新世代節能與AI散熱技術研究中心於18日共同舉辦研討會，探討人工智慧（AI）與高效能運算需求持續攀升下，如何兼顧散熱效率、能源使用與水資源永續。
 
-黃偉哲表示，台南擁有深厚製糖產業歷史，很高興看到年輕世代返鄉接棒，將製糖視為值得堅持的志業，張玥騰與父親從甘蔗種植到黑糖製作，堅持友善農法及古法柴燒工藝，並透過品牌經營，讓傳統產業展現新的生命力，職人精神值得肯定。
+北科大能源與冷凍空調工程系系友會理事長凃煌秋表示，當全世界都在關注AI的算力，學界更應該關注支撐算力背後的冷卻能力。在AI的發展下，冷凍空調專業已從傳統環境溫控，延伸到半導體、AI資料中心及高科技產業的關鍵基礎建設。
 
-黃偉哲指出，黑糖農莊的意義不僅在於產業發展，更在於串聯地方青年與長者，透過農務經驗、農具維修技術分享及日常交流，凝聚社區情感；期盼未來透過農業局、區公所及農會等單位協力，結合地方創生與特色產業發展，讓鄰近南化水庫的關山里被更多人看見。
+深耕冷凍空調產業40多年的凃煌秋強調，系友會除了凝聚系友情誼，更肩負產學資源鏈結與專業經驗傳承的使命。期盼透過技術研討會，將產業實務經驗及國際技術趨勢帶回母校，促進不同世代工程人才的交流與創新。
 
-台南市政府提供資料指出，黑糖農莊起源可追溯至2001年，第一代經營者張錫斌為重現兒時記憶中的黑糖滋味，投入傳統黑糖製作；第二代張玥騰因體恤父母辛勞，於25歲時返鄉接手，除承襲父親的製糖技藝，以友善農法栽種甘蔗、使用龍眼木柴火慢熬黑糖，也積極投入品牌經營。
+金日實業總經理李世文在會中分享，他們歷經4年研發，已推出3種AI資料中心專用冷卻塔量產機型。業界有些設計可以減少耗水量，但卻增加耗能，由此可見資料中心須綜合考量區域氣候、水資源供應及能源成本，尋求整體系統效益的平衡。
 
-張玥騰表示，未來期盼串聯在地農業資源，規劃農村走讀及農業體驗遊程，讓更多人走入山林，認識農村生活與在地產業，並透過體驗與交流，保存及傳承地方傳統技藝，為農村永續發展注入新活力。（編輯：吳素柔）1151219
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmkn_0_C20261219000084.jpg&q=75" alt="位於台南市南化區關山里的黑糖農莊，從甘蔗種植到黑糖製作，始終堅持友善農法及古法柴燒工藝，成為地方特色產業。（台南市政府提供）中央社記者楊思瑞傳真 115年12月19日"></div><p align="center"><em>位於台南市南化區關山里的黑糖農莊，從甘蔗種植到黑糖製作，始終堅持友善農法及古法柴燒工藝，成為地方特色產業。（台南市政府提供）中央社記者楊思瑞傳真 115年12月19日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：百大青農、台南、黃偉哲、南化水庫
-
-
----
-### 洪水襲厄瓜多釀11死12失蹤　聖嬰現象持續發威
-
-*2026-12-19 15:31｜更新：2026-12-19 15:46｜洪培英*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1200x800_wmkn_786828460341_0.jpg&q=75" alt="南美洲國家厄瓜多總統13日宣布，全國因強降雨與洪水進入緊急狀態。圖為西部城鎮聖維森特民眾乘車穿越積淹水的路段。（路透社）"></div><p align="center"><em>南美洲國家厄瓜多總統13日宣布，全國因強降雨與洪水進入緊急狀態。圖為西部城鎮聖維森特民眾乘車穿越積淹水的路段。（路透社）</em></p>
-
-（中央社基多18日綜合外電報導）南美洲國家厄瓜多持續受到聖嬰現象影響，當地緊急救援單位表示，西部城鎮聖維森特及曼塔今天遭受強烈洪水侵襲，至少造成11人死亡，另有12人失蹤。
-
-法新社報導，厄瓜多總統諾波亞（Daniel Noboa）政府本月13日宣布，為因應與聖嬰現象（El Nino）有關的強降雨及洪水，全國進入緊急狀態。
-
-聖維森特（San Vicente）消防隊長李昂尼斯（Abad Leones）今天指出：「我們今天一整天尋獲了9人，但所有人都已死亡。目前仍有12人失蹤。」聖維森特是一座約有1萬人口的城鎮。
-
-根據厄瓜多國家風險管理秘書處（National Risk Management Secretariat）發布的最新消息，鄰近港口城市曼塔（Manta）也另外通報了兩起與洪災有關的死亡案例。
-
-聯合國世界氣象組織（WMO）表示，今年的聖嬰現象是自1950年現代氣象紀錄開始以來最強烈的一次。
-
-根據國家風險管理秘書處，自8月29日以來，厄瓜多已記錄到74起與聖嬰現象有關的死亡案例。（編譯： 洪培英 ）1151219
+北科大副校長黃育賢表示，AI產業快速發展，散熱與能源效率已成為重要的技術課題。北科大作為技職教育的領航大學，須持續深化產學合作與實務教育，培育兼具專業技術與永續思維的工程人才，才能回應產業轉型需求。（編輯：李錫璋）1151219
 
 ---
 
@@ -476,135 +622,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：聖嬰現象、世界氣象組織、厄瓜多
-
-
----
-### 屏東無人機航空嘉年華登場　龍鳳造型升空吸睛
-
-*2026-12-19 15:27｜更新：2026-12-19 15:41｜黃郁菁*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1599x900_wmkn_0_C20261219000075.jpg&q=75" alt="屏東縣無人機航空嘉年華19日登場，以「龍鳳呈祥飛行秀」開場。其中龍造型無人機，以多軸機為動力，在空中飛行姿態栩栩如生。（屏東縣政府交通旅遊處提供）中央社記者黃郁菁傳真 115年12月19日"></div><p align="center"><em>屏東縣無人機航空嘉年華19日登場，以「龍鳳呈祥飛行秀」開場。其中龍造型無人機，以多軸機為動力，在空中飛行姿態栩栩如生。（屏東縣政府交通旅遊處提供）中央社記者黃郁菁傳真 115年12月19日</em></p>
-
-（中央社記者 黃郁菁 屏東縣19日電）屏東縣無人機航空嘉年華今天登場，從智慧救災到水利巡檢，展現無人機跨域應用成果。開場「龍鳳呈祥飛行秀」由龍鳳造型無人機升空演出，栩栩如生的飛行姿態吸睛。
-
-「2026屏東縣無人機航空嘉年華」在屏東縣遙控無人機飛行場登場。屏東縣政府交通旅遊處長黃國維、屏東縣無人機協會理事長陳泓學等人出席，一同啟動開幕儀式。
-
-黃國維接受媒體聯訪表示，無人機產業正夯，台灣在非紅供應鏈又扮演要角。屏東擁有超過170公里海岸線及多元地形，提供良好測試及應用場所。縣府並與交通部合作，完成離島無人機快遞系統驗證，目前正研議商轉。未來將持續推動無人機產業落地，盼結合科技園區發展，吸引業者投資晶片生產及相關應用。
-
-陳泓學說，航空嘉年華主要在讓民眾理解無人機如何運用，從國防、消防，到巡山等用途，已逐漸融入生活。今年參與機關團體較往年增加，讓學生看見無人機在各產業應用，也有助探索未來就業方向，因應產業對專業飛手需求。
-
-嘉年華由「龍鳳呈祥飛行秀」揭開序幕，龍以多軸機為動力，鳳則以定翼機為骨架，空中飛翔姿態栩栩如生。接著還有大型噴射機、二戰油機及C-119老母機編隊飛行等展演，讓民眾近距離欣賞飛手精湛技術。
-
-交旅處表示，今年嘉年華串聯縣府6大局處，從消防局智慧救災、警察局科技警政、勞動暨青年發展處專業人才培育、農業處智慧農業、水利處水利巡檢，到教育處航空教育扎根，展現無人機跨域應用成果。
-
-交旅處表示，為因應無人機產業發展及人才培育需求，今年除擴大飛行場地坪使用範圍，並增設多旋翼及直升機IIC級術科測驗場地，提升25至150公斤大型無人機訓練及考照量能，打造兼具休閒飛行、專業訓練、技術驗證及產業交流的多功能場域。
-
-交旅處提及，除了飛行秀，今、明2天也推出免費科技體驗。包含定翼無人機操控、FPV穿越機及無人機足球，其中定翼無人機須線上報名。（編輯：李亨山）1151219
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1599x900_wmkn_0_C20261219000076.jpg&q=75" alt="屏東縣無人機航空嘉年華開場表演「龍鳳呈祥飛行秀」中，鳳造型無人機以定翼機為骨架，飛行姿態優雅，宛如真鳥翱翔天際。（屏東縣政府交通旅遊處提供）中央社記者黃郁菁傳真 115年12月19日"></div><p align="center"><em>屏東縣無人機航空嘉年華開場表演「龍鳳呈祥飛行秀」中，鳳造型無人機以定翼機為骨架，飛行姿態優雅，宛如真鳥翱翔天際。（屏東縣政府交通旅遊處提供）中央社記者黃郁菁傳真 115年12月19日</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1350x900_wmkn_0_C20261219000077.jpg&q=75" alt="屏東無人機航空嘉年華19日在位於竹田鄉的屏東縣遙控無人機飛行場登場，大型噴射機、二戰油機及C-119老母機等各式無人載具集結。（屏東縣政府交通旅遊處提供）中央社記者黃郁菁傳真 115年12月19日"></div><p align="center"><em>屏東無人機航空嘉年華19日在位於竹田鄉的屏東縣遙控無人機飛行場登場，大型噴射機、二戰油機及C-119老母機等各式無人載具集結。（屏東縣政府交通旅遊處提供）中央社記者黃郁菁傳真 115年12月19日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：黃國維、無人機、屏東縣政府
-
-
----
-### 憂心AI安全疑慮　Google再有工程師公開請辭
-
-*2026-12-19 15:25｜劉淑琴*
-
-（中央社加州舊金山18日綜合外電報導）繼本月稍早一名Google工程師因憂心人工智慧（AI）安全疑慮而公開請辭後，今天再有一名Google工程師跟進。
-
-美聯社報導，南達（Neel Nanda）表示，他曾領導Google可解釋性（interpretability）團隊3年。他今天在社群平台X發文指出，他認為這個領域無法及時解決AI安全或可解釋性問題。可解釋性是指理解AI模型內部運作方式的能力。
-
-南達寫道：「AI發展得太快了。我們亟需放慢AI開發速度並加快安全工作。我正在轉移重心，為我們爭取時間。」
-
-南達與近幾個月來辭職的其他大型科技公司員工一樣，對AI開發步調，以及AI實驗室能否讓模型維持在人類掌控之下，表達嚴重關切。
-
-他寫道：「模型愈來愈擅長隱藏自己的思考、規畫與欺騙行為。我們正迅速失去追查事件根本原因的能力，甚至可能察覺不到資安破壞等細微問題。這就像進行飛安檢查，但飛機卻可能試圖欺騙你。」
-
-南達請辭之前，克林諾（Jeff Klingner）本月稍早也離開Google。
-
-克林諾在這家總部位於加州山景城（Mountain View）的公司任職14年後離職，並在為說明離職決定而設立的網站上發文表示，他離開是因為「公司違背不為自主武器開發AI的承諾，也因為我對Google及其他前沿實驗室魯莽的AI開發步調感到震驚」。
-
-克林諾表示，他最初曾試圖在Google內部推動改變，引導AI研究遠離遞迴式自我改進，轉向更多對齊（alignment）與安全研究。
-
-他寫道：「我看到比我更優秀、更有才智、更聰明且更有影響力的人，試圖引導Google採取審慎態度，但全都無功而返。鑑於我對公司日益不信任，以及我試圖改變現狀卻未能奏效，我決定離開。」
-
-2023年，先驅研究人員、素有「AI教父」之稱的辛頓（Geoffrey Hinton）辭去Google職務，以便更自由地談論他協助打造這項技術所帶來的危險。
-
-Google未立即回覆置評請求。（編譯： 劉淑琴 ）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：辛頓、人工智慧、Google
-
-
----
-### 與家長會長對談　鄭英耀：有問題就改、憂對教育冷漠
-
-*2026-12-19 15:19｜更新：2026-12-19 15:56｜陳至中*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1547x900_wmky_0_C20261219000073.jpg&q=75" alt="教育部長鄭英耀（右3）19日出席「2026全國家長會長與教育部長有約」座談會時提到，台灣教育需要大家共同支持，不擔心遇到問題，發生問題就改，就擔心大家對教育冷漠、事不關己。中央社記者陳至中攝 115年12月19日"></div><p align="center"><em>教育部長鄭英耀（右3）19日出席「2026全國家長會長與教育部長有約」座談會時提到，台灣教育需要大家共同支持，不擔心遇到問題，發生問題就改，就擔心大家對教育冷漠、事不關己。中央社記者陳至中攝 115年12月19日</em></p>
-
-（中央社記者 陳至中 台北19日電）教育部長鄭英耀今天出席「2026全國家長會長與教育部長有約」時表示，不怕大家有問題，發生問題就來改，但怕大家對台灣的教育冷漠，或覺得事不關己。
-
-全國家長會長聯盟今天在台北舉辦論壇活動，探討考招制度、學習歷程、教師權益與師生關係、數位學習、融合教育等議題。
-
-鄭英耀致詞表示，台灣教育需要大家共同支持，不擔心遇到問題，發生問題就來改，但擔心大家對教育冷漠、事不關己。希望家長團體、社區有更多人多一點關心，不論是衛生單位、社政、警政和教育單位，一同形成守望相助的系統。
-
-鄭英耀說，現在的家庭不只關注孩子三餐吃飽，更重要的是健康、生命的發展，不只是生理上的關照，也要有心理上的支持；偶爾會看到孩子不高興、不快樂，就是忽略了其情緒的發展。
-
-此外，鄭英耀表示，台灣沒有太多的天然資源，之所以能在科技等產業對世界有所貢獻，靠的就是優秀的人才。他感謝家長會長們犧牲假日的時間，聚集在一起討論教育議題，讓下一個世代的學子有更好的支持和發展。（編輯：吳素柔）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：鄭英耀、教育部、全國家長會長聯盟
+標籤：AI資料中心、台北科技大學、人工智慧
 
 
 ---
@@ -648,7 +666,9 @@ Google未立即回覆置評請求。（編譯： 劉淑琴 ）1151219
 ---
 ### 蕭副總統談國安挑戰　政府每天面臨逾200萬次資安攻擊
 
-*2026-12-19 15:06｜葉素萍*
+*2026-12-19 15:06｜更新：2026-12-19 16:11｜葉素萍*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1494x900_wmkn_0_C20261219000089.jpg?w=1200&ssl=1&quality=75" alt="副總統蕭美琴（右）19日出席凱達格蘭學校政經學院國家領導與發展策略班第31期結業典禮。（總統府提供）中央社記者葉素萍傳真 115年12月19日"></div><p align="center"><em>副總統蕭美琴（右）19日出席凱達格蘭學校政經學院國家領導與發展策略班第31期結業典禮。（總統府提供）中央社記者葉素萍傳真 115年12月19日</em></p>
 
 （中央社記者 葉素萍 台北19日電）副總統蕭美琴今天表示，國家安全不僅是軍事議題，也包括天然災害防救及資通安全等挑戰，目前政府每天面臨超過200萬次資安攻擊，企業、醫療及金融機構也面臨風險。她並強調，國家安全、經濟繁榮及社會照顧同等重要，必須同步推動，才能提升台灣整體韌性。
 
@@ -690,7 +710,7 @@ Google未立即回覆置評請求。（編譯： 劉淑琴 ）1151219
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：全社會防衛韌性、長照3.0、蔡英文、資安、國安、賴清德
+標籤：凱達格蘭學校、全社會防衛韌性、長照3.0、蔡英文、資安、國安、賴清德
 
 
 ---
@@ -912,21 +932,23 @@ Google未立即回覆置評請求。（編譯： 劉淑琴 ）1151219
 
 
 ---
-### 對藍白合仍抱期待？柯文哲：誰來都可以先談能否合作
+### 洪水襲厄瓜多釀11死12失蹤　聖嬰現象持續發威
 
-*2026-12-19 11:44｜更新：2026-12-19 12:11｜王承中*
+*2026-12-19 15:31｜更新：2026-12-19 15:46｜洪培英*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F1126x900_wmky_0_C20261219000012.jpg&q=75" alt="民眾黨創黨主席柯文哲（左）19日在汐止福泰大飯店，出席「2026台灣民眾黨民代培訓共識營」北部場。中央社記者張新偉攝 115年12月19日"></div><p align="center"><em>民眾黨創黨主席柯文哲（左）19日在汐止福泰大飯店，出席「2026台灣民眾黨民代培訓共識營」北部場。中央社記者張新偉攝 115年12月19日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1200x800_wmkn_786828460341_0.jpg?w=1200&ssl=1&quality=75" alt="南美洲國家厄瓜多總統13日宣布，全國因強降雨與洪水進入緊急狀態。圖為西部城鎮聖維森特民眾乘車穿越積淹水的路段。（路透社）"></div><p align="center"><em>南美洲國家厄瓜多總統13日宣布，全國因強降雨與洪水進入緊急狀態。圖為西部城鎮聖維森特民眾乘車穿越積淹水的路段。（路透社）</em></p>
 
-（中央社記者 王承中 台北19日電）有關國民黨主席鄭麗文表示藍白合還是重要的方向，民眾黨創黨主席柯文哲今天表示，他是布林肯三原則信仰者，因此民眾黨對國民黨、民進黨的態度，就是誰來都可以先談能否合作，需要競爭再競爭，需要對抗再對抗，但是不要在可以合作的時候也搞對抗。
+（中央社基多18日綜合外電報導）南美洲國家厄瓜多持續受到聖嬰現象影響，當地緊急救援單位表示，西部城鎮聖維森特及曼塔今天遭受強烈洪水侵襲，至少造成11人死亡，另有12人失蹤。
 
-至於柯文哲胞妹柯美蘭昨天預告明年將離開醫療跑道投入政治工作，外界解讀是要參選2028新竹地區的區域立委。對此，柯文哲回應，他事先並不知情，每個人都是獨立個體，他回家再仔細詢問柯美蘭。
+法新社報導，厄瓜多總統諾波亞（Daniel Noboa）政府本月13日宣布，為因應與聖嬰現象（El Nino）有關的強降雨及洪水，全國進入緊急狀態。
 
-民眾黨主席黃國昌17日指出，續任主席後，將在明年1月中旬全國黨代表大會提案，把2028年總統提名門票捐給台灣社會，公開徵才；前台大校長管中閔已同意出任遴選委員會召集人，待黨代表大會通過提名特別條例後，立即啟動遴選，希望最遲3月完成。
+聖維森特（San Vicente）消防隊長李昂尼斯（Abad Leones）今天指出：「我們今天一整天尋獲了9人，但所有人都已死亡。目前仍有12人失蹤。」聖維森特是一座約有1萬人口的城鎮。
 
-柯文哲今天上午與黃國昌一同出席「2026台灣民眾黨民代培訓共識營」北部場，柯文哲在會前接受媒體聯訪時表示，民眾黨還是新興小黨，有基本政治價值，包括開放政府、全民參與、公開透明。他說，非常感謝管中閔願意出任遴選委員會召集人，以管中閔的高度，也許會跟管中閔商量，在台灣社會各行業找出有名望的人，組成遴選委員會，跳脫過去的思維。
+根據厄瓜多國家風險管理秘書處（National Risk Management Secretariat）發布的最新消息，鄰近港口城市曼塔（Manta）也另外通報了兩起與洪災有關的死亡案例。
 
-柯文哲指出，民眾黨握有2028年總統選舉的門票，但不一定要自己使用，願意向天下徵才，目的是怎麼做才能讓台灣更好，這才是大家要去思考的。（編輯：林淑媛）1151219
+聯合國世界氣象組織（WMO）表示，今年的聖嬰現象是自1950年現代氣象紀錄開始以來最強烈的一次。
+
+根據國家風險管理秘書處，自8月29日以來，厄瓜多已記錄到74起與聖嬰現象有關的死亡案例。（編譯： 洪培英 ）1151219
 
 ---
 
@@ -944,7 +966,53 @@ Google未立即回覆置評請求。（編譯： 劉淑琴 ）1151219
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：藍白合、柯美蘭、鄭麗文、管中閔、國民黨、柯文哲、民進黨、民眾黨、黃國昌
+標籤：聖嬰現象、世界氣象組織、厄瓜多
+
+
+---
+### 憂心AI安全疑慮　Google再有工程師公開請辭
+
+*2026-12-19 15:25｜劉淑琴*
+
+（中央社加州舊金山18日綜合外電報導）繼本月稍早一名Google工程師因憂心人工智慧（AI）安全疑慮而公開請辭後，今天再有一名Google工程師跟進。
+
+美聯社報導，南達（Neel Nanda）表示，他曾領導Google可解釋性（interpretability）團隊3年。他今天在社群平台X發文指出，他認為這個領域無法及時解決AI安全或可解釋性問題。可解釋性是指理解AI模型內部運作方式的能力。
+
+南達寫道：「AI發展得太快了。我們亟需放慢AI開發速度並加快安全工作。我正在轉移重心，為我們爭取時間。」
+
+南達與近幾個月來辭職的其他大型科技公司員工一樣，對AI開發步調，以及AI實驗室能否讓模型維持在人類掌控之下，表達嚴重關切。
+
+他寫道：「模型愈來愈擅長隱藏自己的思考、規畫與欺騙行為。我們正迅速失去追查事件根本原因的能力，甚至可能察覺不到資安破壞等細微問題。這就像進行飛安檢查，但飛機卻可能試圖欺騙你。」
+
+南達請辭之前，克林諾（Jeff Klingner）本月稍早也離開Google。
+
+克林諾在這家總部位於加州山景城（Mountain View）的公司任職14年後離職，並在為說明離職決定而設立的網站上發文表示，他離開是因為「公司違背不為自主武器開發AI的承諾，也因為我對Google及其他前沿實驗室魯莽的AI開發步調感到震驚」。
+
+克林諾表示，他最初曾試圖在Google內部推動改變，引導AI研究遠離遞迴式自我改進，轉向更多對齊（alignment）與安全研究。
+
+他寫道：「我看到比我更優秀、更有才智、更聰明且更有影響力的人，試圖引導Google採取審慎態度，但全都無功而返。鑑於我對公司日益不信任，以及我試圖改變現狀卻未能奏效，我決定離開。」
+
+2023年，先驅研究人員、素有「AI教父」之稱的辛頓（Geoffrey Hinton）辭去Google職務，以便更自由地談論他協助打造這項技術所帶來的危險。
+
+Google未立即回覆置評請求。（編譯： 劉淑琴 ）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：辛頓、人工智慧、Google
 
 
 ---
@@ -1175,50 +1243,6 @@ Google未立即回覆置評請求。（編譯： 劉淑琴 ）1151219
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：核動力潛艦、魏聖洛、駐韓美軍、貿易逆差、李在明、佛羅里達、北韓、川普
-
-
----
-### 憂搶劫暴動重演　法國耶誕前部署7萬警力維安
-
-*2026-12-19 12:55｜張曉雯*
-
-（中央社巴黎19日綜合外電報導）法國今天部署大批維安人力，以因應新一波抗議活動，擔憂在耶誕節採購潮的最後一個週末，兩個月前震撼全法的暴動與搶劫事件恐將重演。
-
-法新社報導，10月17日，抗議生活成本高漲的示威演變為暴動，當局的處置方式至今仍受批評。內政部長努涅斯（Laurent Nunez）表示，為應對這波新的示威活動，將在全國部署7萬名警力。他並批評，主辦單位的言論帶有「叛亂」意味。
-
-法國將於明年舉行選舉，選出接替即將卸任的中間派總統馬克宏（Emmanuel Macron）的人選，法國民眾的不滿情緒在選前爆發。學生、工會與草根黃背心（Yellow Vests）運動紛紛發起抗議活動。
-
-雖然示威活動大致和平，但周邊不時傳出與警方爆發衝突或破壞公物的事件。最嚴重的事件發生在10月17日，當時參與者在多座城市攻擊市政廳、洗劫商店、縱火燒車並造成嚴重破壞。
-
-警方也面臨鎮壓過度暴力的指控，已針對涉嫌施暴的情事展開數十起內部調查。
-
-社群媒體上有人號召在今天與明天再度舉行大規模抗議，這段期間是學校假期的第一個週末，也是耶誕節前最後一個購物週末。努涅斯17日向媒體表示，警察與憲兵在維護公共秩序上將「毫不退讓」。
-
-這是年終假期購物季最重要的週末之一，商家卻憂心忡忡。努涅斯宣布，將禁止在市中心與購物中心附近舉行抗議活動。
-
-巴黎行政法院昨天晚間裁定，維持禁止在市中心示威的禁令，駁回有意在當地發起遊行者提出的上訴。
-
-此舉招致黃背心運動的譴責。黃背心運動8年前因反對馬克宏政府計劃調漲燃料稅，發起大規模抗議而聲勢大振。
-
-黃背心運動原定行經巴黎市中心的遊行遭禁，稱這項禁令形同「宣戰」，並警告此舉可能適得其反。巴黎當局已提議將遊行改道至市區東側。（編譯： 張曉雯 ）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：努涅斯、耶誕節、馬克宏、法國、抗議
 
 
 ---
@@ -1728,7 +1752,7 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 ---
 ### 美新增47實體出口管制黑名單　台灣10企業2人入列
 
-*2026-12-19 10:04｜更新：2026-12-19 15:03｜張欣瑜*
+*2026-12-19 10:04｜更新：2026-12-19 16:11｜張欣瑜*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260916%2F2000x1266_wmkn_56703040682306_0.jpg&q=75" alt="進出口示意圖。（圖取自Pixabay圖庫）"></div><p align="center"><em>進出口示意圖。（圖取自Pixabay圖庫）</em></p>
 
@@ -1954,53 +1978,13 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 
 
 ---
-### 央行升息　國銀存款利率12/21起調整
-
-*2026-12-18 19:22｜更新：2026-12-18 19:46｜呂晏慈*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmky_965354133483_202402010054000000.jpg&q=75" alt="央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）"></div><p align="center"><em>央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）</em></p>
-
-（中央社記者 呂晏慈 台北18日電）中央銀行理監事會昨天決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。其中，台灣銀行宣布將自今年12月21日起，足額調升新台幣各天期一般存款及新台幣500萬元以上定期存款及定期儲蓄存款牌告利率。
-
-國銀龍頭台銀今天說明，央行自今年12月18日起調升重貼現率、擔保放款融通利率及短期融通利率各0.125個百分點。為配合央行貨幣政策，反映當前市場利率走勢，經衡酌市場競爭及資金狀況，將自今年12月21日起，調整新台幣存款利率。
-
-台銀表示，將調升新台幣各天期一般存款及500萬元以上定期存款及定期儲蓄存款牌告利率，調整幅度0.125個百分點；並調升活期性存款利率，調整幅度0.08至0.125個百分點。
-
-根據各公股銀行目前公布資訊，包括台銀、土銀、兆豐銀、華銀、一銀、合庫銀、彰銀、台企銀均將自12月21日起，調升定期存款及定期儲蓄存款一般牌告利率，其中，足額調整後的一般定存1年期固定利率多為1.825%。
-
-土銀說明，因應國內外經濟金融情勢變化及市場利率走勢，將自12月21日調整存款牌告利率。
-
-合庫銀表示，定期存款及定期儲蓄存款一般及大額、活期儲蓄存款、學生生涯綜合存款牌告利率均調升0.125個百分點；活期存款牌告利率調升0.080個百分點；企業薪資轉帳活期儲蓄存款均調升0.125個百分點。
-
-台企銀表示，因應央行調升新台幣重貼現率，活期存款及活期儲蓄存款調升幅度0.1個百分點；一般及大額定期性存款調升幅度0.125個百分點。（編輯：楊蘭軒）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：存款利率、合庫銀、台企銀、升息、央行、台灣銀行、土銀、中央銀行
-
-
----
 ### AI前景疑慮緩解　美股連3天走揚
 
 *2026-12-19 06:28｜更新：2026-12-19 16:05｜徐睿承*
 
 （中央社紐約18日綜合外電報導）市場對人工智慧（AI）投資熱潮能否持續的疑慮減輕，美股今天連續第3天上漲，延續強勁反彈走勢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260721%2F2000x1333_wmky_66756082202788_202208230002000000.jpg&q=75" alt="圖為美國紐約證券交易所外觀。（中央社檔案照片）"></div><p align="center"><em>圖為美國紐約證券交易所外觀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260721/2000x1333_wmky_66756082202788_202208230002000000.jpg?w=1200&ssl=1&quality=75" alt="圖為美國紐約證券交易所外觀。（中央社檔案照片）"></div><p align="center"><em>圖為美國紐約證券交易所外觀。（中央社檔案照片）</em></p>
 
 道瓊工業指數終場上漲600.84點，或1.23%，收在49574.63點。
 
@@ -2074,7 +2058,7 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 
 美光財測未滿足市場期待 早盤重挫逾10%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F800x600_wmky_220416203735_0.jpg&q=75" alt="美光科技企業標誌。（中央社檔案照片）"></div><p align="center"><em>美光科技企業標誌。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/800x600_wmky_220416203735_0.jpg?w=1200&ssl=1&quality=75" alt="美光科技企業標誌。（中央社檔案照片）"></div><p align="center"><em>美光科技企業標誌。（中央社檔案照片）</em></p>
 
 （中央社紐約18日綜合外電報導）美股今天早盤走高，主要指數在經歷幾個交易日的劇烈波動後，可望週線收紅，但美國記憶體晶片大廠美光科技財測未滿足市場期待，股價重挫逾10%。
 
@@ -2135,3 +2119,33 @@ MERS主要症狀包括發燒、咳嗽與呼吸急促等，部分病患可能出�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：竣邦-KY、越南、Ltd.
+
+
+---
+### 東協財經／金居通過馬來西亞銅箔廠投資計畫　上限130億元
+
+*2026-12-18 20:25*
+
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+
+（中央社台北18日電）銅箔廠金居今天表示，董事會決議通過馬來西亞銅箔廠投資計畫，預計投資金額約新台幣130億元內，投資日期為2027年第1季至2029年第4季。
+
+金居指出，因應全球人工智慧產業蓬勃發展、高速運算及高速傳輸相關應用產品對高階低粗糙度銅箔（HVLP）需求持續成長，將擴充生產規模、完善全球產能布局及提升國際市場競爭力，擬於馬來西亞吉打州居林工業區籌建銅箔廠。
+
+金居說明，資金來源為自有資金及外部籌資。1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：馬來西亞、金居

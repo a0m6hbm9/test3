@@ -1,3 +1,63 @@
+### Gradual resumption of eClass services days after hack
+
+*2026-12-19 16:33*
+
+added by RTHK
+
+Gradual resumption of eClass services days after hack
+
+2026-12-19 HKT 16:33
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882131_1_20261219104158.jpg?w=1200&ssl=1&quality=75" alt="eClass says it has filed a report with the police. Image courtesy of eClass website"></div>
+
+eClass says it has filed a report with the police. Image courtesy of eClass website
+
+Online school platform eClass said services had gradually resumed since 9am on Friday in the wake of a cyberattack that exposed data from about 50 schools. The platform said restoration times will vary among schools as it is working with third-party specialists to conduct security checks and ensure systems are stable and safe before fully reopening them. The gradual resumption came days after eClass informed schools on Monday that its system had come under a malicious cyberattack and that it had suspended all services to protect school systems and data. The company added that it had filed a report with the police over the incident.
+
+Edited by Edmond Fong
+
+
+---
+### Cost, war, AI curbs top plans for Dems in new Congress
+
+*2026-12-19 16:27*
+
+added by RTHK
+
+Cost, war, AI curbs top plans for Dems in new Congress
+
+2026-12-19 HKT 16:27
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882126_1_20261219101729.jpg?w=1200&ssl=1&quality=75" alt="Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters"></div>
+
+Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters
+
+Top US senator Chuck Schumer has vowed Democrats will work to cut costs for average Americans, curb the widely unpopular Iran war and put limits on AI, as he laid out the party's priorities for the new Congress. "In 16 days, folks, this Congress stops working for Donald Trump and starts working for the American people," he told a news conference alongside other Senate Democrats on Friday. "We'll open the Congress with simple, impactful bills that can pass both chambers quickly, to show Americans we can deliver and deliver fast," he said. "If it takes more than a sentence to explain what the bill does for a working family, it's not ready." Key goals include lowering costs, reining in corruption, restraining the war against Iran, working to demilitarise US Immigration and Customs Enforcement and putting guardrails on AI, which "must be our highest priority". Trump has staunchly defended the Iran war as necessary to keep Tehran from acquiring a nuclear bomb and has opposed restrictions on AI, setting up a showdown with Democrats over those and other issues. Democrats won sweeping majorities in both chambers of Congress in midterm elections last month in a stinging rebuke to Trump's Republican Party. Both Trump and Vice President JD Vance have blamed the election losses on the unpopularity of the war against Iran, which the United States and Israel launched in late February and which sharply increased prices in the US, especially of fuel. (AFP)
+
+Edited by Edmond Fong
+
+
+---
+### Cold weather warning in force
+
+*2026-12-19 16:22*
+
+added by RTHK
+
+Cold weather warning in force
+
+2026-12-19 HKT 16:22
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882148_1_20261219162231.jpg?w=1200&ssl=1&quality=75" alt="Temperatures are expected to fall to 10 to 11 degrees Celsius over the next two days in urban ares. Photo: RTHK"></div>
+
+Temperatures are expected to fall to 10 to 11 degrees Celsius over the next two days in urban ares. Photo: RTHK
+
+The Hong Kong Observatory issued the cold weather warning at 11.45am on Saturday. Rain is expected as a cold front moves across the coast of Guangdong with temperatures forecast to drop further later in the day. Urban temperatures are expected to fall to around 10 to 11 degrees Celsius on Sunday and Monday. "Temperatures over high ground may even be close to the freezing point," the observatory said. The Social Welfare Department is reminding the elderly to take precautions during the cold spell and urging residents to check on neighbours who live alone. The Department of Health has also urged people with chronic illnesses, especially those with untreated hypothyroidism, to take extra care to stay warm in the cold weather. The observatory forecasts temperature to go up above 20 degrees by next week.
+
+Edited by Edmond Fong
+
+
+---
 ### AFCD set for start on Po Pin Chau bans, dog controls
 
 *2026-12-19 15:23*
@@ -8,11 +68,11 @@ AFCD set for start on Po Pin Chau bans, dog controls
 
 2026-12-19 HKT 15:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882145_1_20261219141246.jpg&q=75" alt="People who reserve slots for Po Pin Chau trail walks but fail to turn up face six-month bans starting Christmas Day. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882145_1_20261219141246.jpg?w=1200&ssl=1&quality=75" alt="People who reserve slots for Po Pin Chau trail walks but fail to turn up face six-month bans starting Christmas Day. File photo: RTHK"></div>
 
 People who reserve slots for Po Pin Chau trail walks but fail to turn up face six-month bans starting Christmas Day. File photo: RTHK
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882145_2_20261219152356.jpg&q=75" alt="The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882145_2_20261219152356.jpg?w=1200&ssl=1&quality=75" alt="The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK"></div>
 
 The Agriculture, Fisheries and Conservation Department is also looking at adoption and re-homing as alternatives to pet abandonment. File photo: RTHK
 
@@ -1933,73 +1993,3 @@ President Xi Jinping speaks at the G20 Leaders' Summit in Miami, Florida. Photo:
 President Xi Jinping said on Tuesday that China is willing to deepen cooperation with Brazil in artificial intelligence (AI), critical minerals, satellite communications and finance. Xi made the remarks while meeting with Brazilian President Luiz Inacio Lula da Silva on the sidelines of the 21st G20 Summit held in Miami, the United States. He congratulated Lula again on his re-election as Brazilian president. China-Brazil relations have made leapfrog progress in recent years, evolving from a comprehensive strategic partnership to a community with a shared future, Xi said. Political mutual trust between the two countries has grown stronger, mutually beneficial cooperation has yielded more fruitful results, and the two sides have worked closely together on major issues concerning world peace and stability, he said. Consolidating and developing China-Brazil relations is the aspiration of the two peoples, a necessity for their respective development, and a shared expectation of the Global South, Xi said. The two sides should promote the building of a China-Brazil community with a shared future to new heights and open up broader prospects for all-round strategic cooperation between the two countries, he added. China stands ready to work with Brazil to continue leveraging the roles of the China-Brazil high-level coordination and cooperation commission and the synergy mechanism between the two countries' development strategies, jointly advance the implementation of a batch of long-term and directional institutional arrangements, and deepen cooperation in key areas such as AI, critical minerals, satellite communications and finance, Xi said. Noting that China-Brazil ties carry global, strategic and long-term significance, he urged both sides to continue standing firmly on the right side of history, jointly practice true multilateralism, play a greater role in safeguarding the common interests of all developing countries, and promote the development of a more just and equitable global governance system. For his part, Lula said that Brazil-China relations have made significant progress through the joint efforts of both sides. Lula said that during his new term, he is committed to further consolidating bilateral relations, strengthening cooperation in trade, finance, science and technology, AI and health, deepening people-to-people exchanges, and giving full play to the role of the Brazil-China high-level coordination and cooperation commission. Lula congratulated Xi on successfully chairing the China-Russia-US summit in Shenzhen, during which important consensus was reached on promoting sound interactions between major countries. The Brazilian side supports China in hosting the Brics "China Year" next year and stands ready to strengthen coordination and cooperation with China at the United Nations and the World Artificial Intelligence Cooperation Organization, Lula said. (Xinhua)
 
 Edited by Altis Wong
-
-
----
-### City thrash Bradford to reach English League Cup semis
-
-*2026-12-16 07:34*
-
-added by RTHK
-
-City thrash Bradford to reach English League Cup semis
-
-2026-12-16 HKT 07:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881707_1_20261216070735.jpg&q=75" alt="City now await Thursday's semi-final draw following the rest of the competition's quarter-final ties. Photo: Reuters"></div>
-
-City now await Thursday's semi-final draw following the rest of the competition's quarter-final ties. Photo: Reuters
-
-Manchester City eased into the League Cup semi-finals with a 5-0 rout of 10-man Bradford on Tuesday as they won for the first time in four matches. Enzo Maresca's side ran riot in a quarter-final mismatch at the Etihad Stadium and remain on course to win the tournament for a record-equalling 10th time. Nico O'Reilly gave holders City an early lead before third-tier Bradford were forced to play for 83 minutes with 10 men after Matthew Pennington's dismissal. Rico Lewis doubled City's advantage in the first half and Rayan Aït-Nouri and Rayan Cherki netted after the interval before Macaulay Gillesphey's own goal. It was a welcome result for City, who had won just two of their 10 previous games in all competitions. They trail six points behind Premier League leaders Arsenal after a turbulent spell on the pitch that matched their off-field problems as they fight against a guilty verdict for breaches of top flight financial rules. City's appeal got underway on Monday, with a verdict set to be delivered in 2027. They deny any wrongdoing but if the club are unsuccessful in the appeal they are likely to be hit with a huge points deduction that could effectively condemn them to relegation. Asked to describe City's performance, Maresca said: "Professional, serious, it's what we need. "We said before the game being a City player is something special and you have to show that always." "It's what I want and they gave me that feeling that they are ready and waiting for the moment." Maresca made eight changes as Cherki, Phil Foden and Allan formed City's attacking trio, with Erling Haaland, Enzo Fernandez and Elliot Anderson among the stars given the night off. Praising Cherki and the rest of City's understudies for seizing their chance, Maresca said: "It's the right spirit that we need from Rayan, from all of them. "It's what I want and they gave me that feeling that they are ready and waiting for the moment." Bradford, currently fifth in League One, held little interest for many City fans judging by thousands of empty seats around the Etihad. The stayaway supporters offered a glimpse into what life could be like if City are forced into the second tier, but the absentees missed their team's biggest win since a 5-0 demolition of Norwich in September. City took the lead in the third minute when Cherki's corner was missed by Bradford goalkeeper Jon McCracken and O'Reilly headed in from close range. Bradford were reduced to 10 men in the seventh minute after Pennington hauled down Antoine Semenyo to deny the City forward a goal-scoring opportunity. Despite City's numerical advantage, Jake Beesley nearly snatched a shock equaliser when he glanced wide from a corner. But Lewis effectively killed off the Bantams in the 33rd minute. Antoine Semenyo picked out Cherki and his pass reached Lewis for a clinical finish into the far corner. Bradford were restricted to just 12 percent possession in a first half that resembled a training ground practice for City. Aït-Nouri scored City's third in the 47th minute, drilling low past McCracken from Cherki's clever short free-kick. Having provided three assists, Cherki got on the scoresheet himself with a superb curler into the top corner from the edge of the area in the 51st minute. City got a fifth two minutes later when Semenyo's shot deflected off Gillesphey and whistled past the wrong-footed McCracken. In Wednesday's quarter-finals, Liverpool host Bournemouth and Crystal Palace face Sunderland, while Everton travel to Fleetwood on Thursday. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Messi named MLS Most Valuable Player for third time
-
-*2026-12-16 07:33*
-
-Lionel Messi was named Major League Soccer's Most Valuable Player on Tuesday, winning the award for a record-breaki...
-
-added by RTHK
-
-Messi named MLS Most Valuable Player for third time
-
-2026-12-16 HKT 07:33
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881674_1_20261215233803.jpg&q=75" alt="Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. File photo: Reuters"></div>
-
-Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. File photo: Reuters
-
-Lionel Messi was named Major League Soccer's Most Valuable Player on Tuesday, winning the award for a record-breaking third consecutive time. The Inter Miami star, who also captured this season's MLS Golden Boot award after scoring a league-leading 26 goals, is the first player to win a hat-trick of MVP honours. The 39-year-old Argentine icon received just over 79 percent of votes in a ballot split between MLS players, club staff and media members, an MLS statement said. Nashville's Hany Mukhtar was second with just under 11 percent of total votes, and FC Cincinnati's Evander third with two percent. Messi has had a transformative effect on MLS since joining Miami in 2023 following his stint at Paris Saint-Germain. Outgoing MLS commissioner Don Garber told ESPN in an interview on Monday that "without Messi, MLS wouldn't be the league that it is today and has the promise to be." Paying tribute to Messi's competitive spirit, Garber told ESPN: "I'm astounded by the fact that he plays every minute of every game he plays in and believes in Major League Soccer, is the most hard-nosed competitor that I've ever seen in any sport, and he's still got some time. "I don't think any of us fully realise and comprehend what it's like to have the best player who's ever played the sport to spend years in your league wearing one of your jerseys. It's remarkable." Over the last three MLS regular seasons, the former Argentina captain, who retired from international football after this year's World Cup, has scored 75 goals with 52 assists. Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. Inter Miami were eliminated in the first round of this season's MLS play-offs. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Russia, Ukraine swap 500 POWs in major exchange
-
-*2026-12-16 07:29*
-
-added by RTHK
-
-Russia, Ukraine swap 500 POWs in major exchange
-
-2026-12-16 HKT 07:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881673_2_20261216073220.jpg&q=75"></div>
-
-Ukraine's POW coordination centre described the agreed exchanges as the "largest ever". Photo: Reuters
-
-Ukraine's POW coordination centre described the agreed exchanges as the "largest ever". Photo: Reuters
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881673_3_20261216073220.jpg&q=75" alt="Oleksandr Antonenko, a Ukrainian prisoner of war, kisses his daughter after he returned home. Photo: Reuters"></div>
-
-Oleksandr Antonenko, a Ukrainian prisoner of war, kisses his daughter after he returned home. Photo: Reuters
-
-Jamie Clarke reports
-
-Russia and Ukraine exchanged 500 prisoners of war each on Tuesday, both sides said, the first part of a major swap dubbed the "largest" of the almost five-year war. The prisoner swap, the first stage of which was due to take place over Tuesday and Wednesday, was brokered during direct negotiations between the warring sides in November. Russian human rights commissioner Yana Lantratova and Ukrainian counterpart Dmytro Lubinets greeted each other in Belarus ahead of the swap, video published by Russia's state TASS news agency showed. "500 Russian service members have been returned from territory controlled by the Kyiv regime," the Russian defence ministry said in a statement on the state-backed MAX social media platform. "In exchange, 500 Ukrainian Armed Forces prisoners of war were handed over." Ukrainian President Volodymyr Zelensky confirmed the swap, saying on social media that among the released were "people who are seriously ill or severely wounded. Some have been held in Russian captivity since 2022." Images he posted showed the released Ukrainians, many looking gaunt with their heads shaven and wrapped in the country's blue-and-yellow flags as they rejoiced. "The next stages should follow in the very near future," Zelensky added, thanking the United States "for its mediation". US President Donald Trump said on his Truth Social network that the exchanges would involve 1,702 prisoners from each side. Ukraine's POW coordination centre described the agreed exchanges as the "largest ever". Images published by Belarusian state media showed what appeared to be buses carrying Ukrainian POWs travelling towards the Belarusian-Ukrainian border, having been flown into Belarus earlier. The Kremlin said on Friday that Russian President Vladimir Putin proposed the pre-Christmas prisoner exchange in a phone call with Trump. The latest exchange came after Ukraine and Russia confirmed on Monday that their forces would observe a ceasefire over Christmas – both Catholic and Orthodox dates – and the New Year. AFP reporters in northern Ukraine saw families gathering in heated tents ahead of the exchange, braving cold weather, hoping to hear news about their relatives. Many had brought flags and placards featuring images of their loved ones and the dates and locations of when they went missing. Nadiia Ostapovych, a Ukrainian mother whose two sons went missing in combat, said she was holding out hope they would be returned. "They are alive. What does a mother feel? Every mother has a feeling. They are alive. We hope until the very end," she told AFP. She said she came to every prisoner swap between the two sides, in the hope she would be reunited with her sons. Since Russia launched a full-scale war against Ukraine in February 2022, the exchange of prisoners and the remains of fallen fighters have been one of the few areas of cooperation between the warring sides. Both Moscow and Kyiv have exchanged thousands of captive soldiers since the conflict began. US-led efforts to broker an end to the war, Europe's deadliest since World War II, remain deadlocked over multiple issues, including territory. Later on Tuesday a Russian ballistic missile attack on the Ukrainian capital killed at least seven people and caused heating outages, Kyiv Mayor Vitali Klitschko said. Another person was killed in a strike on the Ukrainian-held eastern city of Dnipro, the regional governor Oleksandr Ganja said. (AFP)
-
-Edited by Cecil Wong

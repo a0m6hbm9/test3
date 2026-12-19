@@ -356,11 +356,33 @@ Inisiatif tanggungjawab sosial korporat (CSR) kedua-dua syarikat itu memperlihat
 
 
 ---
+### Sarawak - Indonesia perkukuh koordinasi pengurusan imigresen
+
+*2026-12-18 10:33｜TVS*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-18T171216.983.png?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 18 Dis:Jabatan Imigresen Malaysia Negeri Sarawak (JIM Sarawak) mengadakan kunjungan hormat ke Konsulat Republik Indonesia di Kuching bagi membincangkan penyelarasan pengurusan imigresen serta kerjasama dua hala antara kedua-dua negara.
+
+Delegasi JIM Sarawak diketuai Pengarah Imigresen Malaysia Negeri Sarawak, Datuk Abdul Halim Abang Naili, bersama beberapa pegawai kanan jabatan itu.
+
+Ketibaan delegasi berkenaan semalam disambut Konsul Jeneral Republik Indonesia di Kuching, Dr. Abdullah Zulkifli.
+
+Menurut kenyataan JIM Sarawak, antara perkara dibincangkan ialah pelaksanaan sistem Foreign Workers Transformation Approach (FWTA) serta cadangan penggunaan sistem Sri Mata Depot di Depot Imigresen Semuja dan Depot Imigresen Bekenu, Miri.
+
+“Perbincangan itu turut memberi tumpuan kepada penyelarasan keperluan pelaksanaan sistem serta prosedur berkaitan bagi memastikan pengurusan imigresen dilaksanakan dengan lebih teratur dan cekap.
+
+“Selain itu, kedua-dua pihak turut bertukar pandangan mengenai hal ehwal Community Learning Centre (CLC), khususnya perkara yang memerlukan penyelarasan dan kerjasama antara pihak berkaitan,” kata kenyataan itu.
+
+JIM Sarawak berharap kunjungan hormat itu dapat mengeratkan hubungan serta meningkatkan kerjasama antara Malaysia dan Indonesia, khususnya dalam aspek pengurusan imigresen, penyelarasan prosedur dan penyampaian perkhidmatan.-TVS
+
+
+---
 ### 大马11月贸易额劲增63.6%
 
 *2026-12-18 10:35｜更新：2026-12-18 10:37｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2Fa-lot-of-oil-crude-gas-tanker-ship-cargo-containe-2026-03-17-05-08-03-utc.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/a-lot-of-oil-crude-gas-tanker-ship-cargo-containe-2026-03-17-05-08-03-utc.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡18日讯）我国今年11月贸易表现亮眼，贸易总额按年增长63.6%，达4318亿令吉，进出口双双录得增长，并连续79个月取得贸易顺差。
 
@@ -382,7 +404,7 @@ Inisiatif tanggungjawab sosial korporat (CSR) kedua-dua syarikat itu memperlihat
 
 *2026-12-18 10:21｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-18-182004.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-18-182004.png?w=1200&ssl=1&quality=75"></div>
 
 （圣艾尼昂18日讯）2021年在法国博瓦勒动物园出生的双胞胎大熊猫“圆嘟嘟”和“欢黎黎”，于周四（17日）启程返回中国。法国预计将于明年1月迎来一对新的大熊猫。
 
@@ -406,7 +428,7 @@ Inisiatif tanggungjawab sosial korporat (CSR) kedua-dua syarikat itu memperlihat
 
 *2026-12-18 10:16｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-12-2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-12-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋18日讯）砂副总理拿督阿玛阿旺登雅承诺，将继续辅佐砂总理拿督巴丁宜丹斯里阿邦佐哈里，确保砂政府各项发展议程按照规划落实。
 
@@ -426,7 +448,7 @@ Inisiatif tanggungjawab sosial korporat (CSR) kedua-dua syarikat itu memperlihat
 
 *2026-12-18 09:12｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-KL-BERNAMA-ANWARIBRAHIM-01.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-KL-BERNAMA-ANWARIBRAHIM-01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡18日讯）首相拿督斯里安华透露，乌克兰被侦测为近期针对大马发动网络攻击的据点之一。
 
