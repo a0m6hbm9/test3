@@ -356,6 +356,54 @@
 
 
 ---
+### 塞爾維亞炸藥工廠大爆炸　紐時：美情報指俄軍情局主使
+
+*2026-12-20 03:08｜徐崇哲*
+
+（中央社華盛頓19日綜合外電報導）美國官員及一名知悉調查內情的盟國情報官員透露，美國情報體系評估認為，俄羅斯軍事情報局（G.R.U.）是塞爾維亞一座炸藥工廠發生劇烈爆炸的幕後主使者。
+
+發生爆炸的「第一火花」（Prva Iskra）炸藥工廠是歐洲最大的三硝基甲苯（TNT）生產商之一。爆炸造成至少14人死亡、逾1700人受傷，民宅付之一炬，郊區一處社區也有大片區域遭到摧毀。
+
+塞爾維亞當局尚未公開說明爆炸原因，但在事發後，官員並未排除人為蓄意破壞的可能性。
+
+「紐約時報」（The New York Times）報導，若證實「第一火花」工廠爆炸是俄羅斯蓄意破壞所致，就等同俄方攻擊一個表面上是克里姆林宮盟友、卻在俄烏戰爭中兩面討好的國家。塞爾維亞的工廠一直悄悄將武器運交歐洲中間商，供烏克蘭用於對抗俄羅斯。
+
+由於未獲授權公開發言，證實這項美國情報評估的官員要求匿名。
+
+多年來，俄羅斯特工屢次執行暗殺及縱火等破壞行動，但造成的影響通常有限。西方官員警告，隨著克里姆林宮在烏克蘭戰場受到越來越多挫折，這類攻擊恐將有增無減。
+
+美國情報官員一再對俄羅斯的破壞行動提出警告，並懷疑莫斯科是否有意與烏克蘭達成和平協議。
+
+迄今，這些嚴峻評估對川普（Donald Trump）總統的對俄政策幾乎沒有影響。他最近將未能達成終戰協議歸咎於烏克蘭總統澤倫斯基（Volodymyr Zelensky），並稱俄羅斯總統普丁（Vladimir V. Putin）是朋友。
+
+紐時報導指出，若俄羅斯涉入，塞爾維亞將面臨棘手問題。這類攻擊可能被視為戰爭行為。
+
+塞爾維亞並非歐洲聯盟或北大西洋公約組織（NATO）成員，即使俄羅斯於2022年入侵烏克蘭，仍與莫斯科維持友好關係。有別於歐洲多數國家，塞爾維亞並未因這場戰爭而對俄羅斯實施制裁。戰爭爆發後，塞爾維亞也接納了數萬名移居當地的俄羅斯人。
+
+塞爾維亞與俄羅斯長久以來因共同信奉東正教，以及抗拒美國主導的西方政治聯盟而關係緊密。但塞爾維亞一直暗中採取兩面手法，透過土耳其、捷克及其他北約國家的中間商，向烏克蘭出售軍火。
+
+塞爾維亞政情正值微妙時刻。長期掌權的親俄強人武契奇（Aleksandar Vucic）在10月國會大選中落敗，失去總理職位。塞爾維亞目前由看守政府執政，預定一週後舉行總統大選。（編譯： 徐崇哲 ）1151220
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：北大西洋公約組織、塞爾維亞、紐約時報、烏克蘭、俄羅斯、俄烏戰爭、川普
+
+
+---
 ### 黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱
 
 *2026-12-20 02:02｜徐崇哲*
@@ -571,42 +619,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：臉書、黃淑君、陳世軒、柯文哲、侯友宜、李四川、台灣民眾黨、劉和然、新北市、黃國昌
-
-
----
-### 聯合國難民署：今年逾9萬名蘇丹難民逃往查德
-
-*2026-12-19 21:36｜高照芬*
-
-（中央社加彭自由市18日綜合外電報導）聯合國難民署（UNHCR）今天表示，今年已有超過9萬人逃離戰火蹂躪的蘇丹，前往鄰國查德。該署並讚揚查德當局持續開放邊境。
-
-法新社報導，自2023年以來，蘇丹政府軍與準軍事組織「快速支援部隊」（Rapid Support Forces，RSF）之間的內戰，已造成超過20萬人死亡，並迫使數百萬人流離失所。
-
-聯合國難民署負責救援行動的助理高級專員賈西亞（Anton Leis Garcia）在聲明中表示：「查德仍處於全球最大規模流離失所危機的最前線。」
-
-他補充說：「僅今年一年，就有超過9萬名難民越境進入查德，其中大多是婦女和女孩。」
-
-賈西亞剛走訪查德與蘇丹邊境。他讚揚「查德政府與人民，儘管公共服務承受壓力、資源有限，仍持續開放邊境，維護難民尋求庇護的權利」。
-
-他並表示，查德的包容性政策正協助難民融入當地並提供公共服務。目前近3000名難民教師在教室任教，另有超過300名難民醫療工作者協助提供醫療照護。（譯者： 高照芬 /核稿：劉淑琴）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：聯合國難民署、查德
 
 
 ---
@@ -948,6 +960,42 @@
 
 
 ---
+### 聯合國難民署：今年逾9萬名蘇丹難民逃往查德
+
+*2026-12-19 21:36｜高照芬*
+
+（中央社加彭自由市18日綜合外電報導）聯合國難民署（UNHCR）今天表示，今年已有超過9萬人逃離戰火蹂躪的蘇丹，前往鄰國查德。該署並讚揚查德當局持續開放邊境。
+
+法新社報導，自2023年以來，蘇丹政府軍與準軍事組織「快速支援部隊」（Rapid Support Forces，RSF）之間的內戰，已造成超過20萬人死亡，並迫使數百萬人流離失所。
+
+聯合國難民署負責救援行動的助理高級專員賈西亞（Anton Leis Garcia）在聲明中表示：「查德仍處於全球最大規模流離失所危機的最前線。」
+
+他補充說：「僅今年一年，就有超過9萬名難民越境進入查德，其中大多是婦女和女孩。」
+
+賈西亞剛走訪查德與蘇丹邊境。他讚揚「查德政府與人民，儘管公共服務承受壓力、資源有限，仍持續開放邊境，維護難民尋求庇護的權利」。
+
+他並表示，查德的包容性政策正協助難民融入當地並提供公共服務。目前近3000名難民教師在教室任教，另有超過300名難民醫療工作者協助提供醫療照護。（譯者： 高照芬 /核稿：劉淑琴）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：聯合國難民署、查德
+
+
+---
 ### 分析：荷莫茲船隻遇襲　主因為無人機與飛彈而非觸雷
 
 *2026-12-19 20:51｜洪培英*
@@ -1137,52 +1185,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、蘇利文、雷蒙多、輝達、雷根、黃仁勳、紐約時報、拜登、川普、中國
-
-
----
-### AI衝擊年輕世代就業市場　全球初階白領職缺縮減
-
-*2026-12-19 19:22｜更新：2026-12-19 19:28｜劉淑琴*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261219%2F2000x1333_wmky_87225260347389_202511250168000000.jpg&q=75" alt="圖為台北市中山區上班族。（中央社檔案照片）"></div><p align="center"><em>圖為台北市中山區上班族。（中央社檔案照片）</em></p>
-
-（中央社班加羅爾/倫敦/巴黎19日綜合外電報導）人工智慧（AI）快速發展，正改變全球就業市場，其中印度資訊科技業首當其衝，年輕世代就業機會受到影響，初階白領職缺縮減。
-
-路透社報導，過去數十年，科技業一直是印度大學畢業生進入中產階級的重要途徑，如今企業逐漸以AI取代初階工作，校園徵才明顯減少，年輕人面臨職缺縮減、薪資下降及職涯發展受限等問題。
-
-路透社訪問印度6所大學的7名校方代表發現，今年資訊科技業校園徵才人數大幅下降，其中清奈（Chennai）、普恩（Pune）及齋浦爾（Jaipur）減少10%至20%，博帕爾（Bhopal）降幅更達50%。校方指出，企業逐漸放棄大規模招聘，轉而尋找人數較少、具備專業AI技能的人才。
-
-在美國，史丹佛大學（Stanford University）研究人員針對2022年11月聊天機器人ChatGPT上線至2026年6月期間的就業市場變化分析發現，相較於營建或美髮等較不受AI影響的行業，會計及軟體開發等容易受AI衝擊的職業，年輕勞工的就業人數減少19%。
-
-法國央行研究顯示，在AI影響較大的職業中，法國21歲至29歲族群聘雇人數較2022年11月減少約28%；韓國央行報告也顯示，同期韓國年輕族群減少28萬5000個工作機會，幾乎都集中在容易遭AI取代的職業。
-
-研究人員指出，目前AI主要取代研究、資料整理及基本程式設計等認知型基礎工作，這些原本是法律、金融及軟體開發等專業領域的入門職務。相較之下，涉及團隊管理及客戶關係的資深職位，目前受到的衝擊較小。
-
-然而，經濟學家對於AI是否將造成長期失業仍有分歧。部分經濟學家認為，科技進步雖會淘汰部分工作，也將創造新職缺；另有科技業人士警告，AI可能以前所未有的速度取代人力。法國總統馬克宏（Emmanuel Macron）本月呼籲企業持續聘雇年輕人，避免破壞未來人才培育機制。
-
-印度年輕求職者還面臨另一項壓力。部分資訊科技公司提供較低薪資，並要求新進員工簽訂長期服務合約，提前離職須支付高額違約金。部分合約期限甚至延長至3至5年，引發勞工議價能力遭削弱的疑慮。
-
-美國客戶關係管理（CRM）軟體大廠Salesforce已表示，隨著AI承接更多工作，公司暫停招募新工程師；電商平台Shopify也要求員工在申請增加人力時，必須證明相關工作無法由AI完成。
-
-調查顯示，年輕族群特別擔憂AI會搶走他們的飯碗。皮尤研究中心（Pew Research Center）9月公布的一項調查發現，在包括美國、法國及印度在內的13個國家中，18歲至34歲族群比50歲以上族群更相信AI將導致工作機會減少。（編譯： 劉淑琴 ）1151219
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、史丹佛大學、皮尤研究中心、馬克宏、Salesforce、ChatGPT
 
 
 ---

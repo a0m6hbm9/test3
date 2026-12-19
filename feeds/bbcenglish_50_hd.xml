@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-19T18:27:37+00:00</updated>
+  <updated>2026-12-19T18:46:10+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -249,6 +249,16 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.</summary>
     <published>2026-12-19T18:09:04+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Donnarumma slips up again to leave questions over Man City keeper</title>
+    <updated>2026-12-19T18:46:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.</summary>
+    <published>2026-12-19T18:46:10+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss]]></id>

@@ -190,6 +190,14 @@ Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugl
 
 
 ---
+### Donnarumma slips up again to leave questions over Man City keeper
+
+*2026-12-19 18:46*
+
+Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.
+
+
+---
 ### Greaves last woman standing as Chisnall beats Ashton
 
 *2026-12-19 16:55*

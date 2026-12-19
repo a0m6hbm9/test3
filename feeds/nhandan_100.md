@@ -828,11 +828,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEe5JxIs2-Y6gjgfBtWVbOEsCS4hU6GvRJt7C_qDyYpAw%2F20261218-bnd.jpg.webp&q=75"></div>
 
-2026年12月19日星期六 15:05
+2026年12月16日星期三 08:48
 
-全国抗战日80周年纪念典礼隆重举行【组图】
+越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议【组图】
 
-12月19日上午，在河内市国家会议中心，越南共产党中央委员会、国会、国家主席、政府、越南祖国阵线中央委员会和河内市隆重举行全国抗战日80周年（1946年12月19日—2026年12月19日）纪念典礼。
+12月15日上午（河内时间当晚），在美国迈阿密举行的二十国集团峰会期间，越共中央总书记、国家主席苏林出席了以“能源”为主题的第二阶段全体会议。
 
 標籤：韩国、陈青敏、大使馆、会见、'韩国、会见'
 
@@ -2216,13 +2216,15 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-18 09:00｜更新：2026-12-18 10:50｜Nhan Dan Online*
 
+2026年12月18日上午，越南国家银行所公布的越盾对美元的中心汇率为25725。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3bjHigK0JP8dh4kKvmnLjwSvZnlPll0y0-fKHWAX1MTA%2Fty-gia-4876.jpg.webp&q=75"></div>
 
-2026年12月18日星期五 09:00
+2026年12月02日星期三 15:28
 
-越南外汇和黄金市场的相关信息【图表新闻】
+12月2日越南证券市场数据一览 【图表新闻】
 
-2026年12月18日上午，越南国家银行所公布的越盾对美元的中心汇率为25725。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1669.74点和225.36点。
 
 標籤：越南外汇、黄金市场、越盾、越南国家银行、美元、中心汇率、'越南外汇、中心汇率'
 
@@ -2720,11 +2722,9 @@ VinaCapital集团总经理兼创始股东唐林表示，旅游综合体现有320
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpMqp91DzvwJPWnYLweJlPKqY_0A6c-2PqIDpSAQ3txjg%2Fvuong-ho-ninh.jpg.webp&q=75"></div>
 
-2026年12月16日星期三 22:44
+2026年12月19日星期六 22:08
 
-越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
-
-越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩一行。
+中国全国政协主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。中国中央广播电视总台越南语部主任、越南问题研究员魏为强调，这次访问的目的和意义主要有三点。
 
 標籤：越南共产党、中国共产党、王沪宁、'越南共产党、王沪宁'
 

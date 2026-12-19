@@ -1,3 +1,31 @@
+### Saudi strikes hit Yemen as Houthis target Saudi power grid
+
+*2026-12-19 19:28*
+
+Seven people are dead after Saudi-led strikes on Yemen's capital, as Houthi forces launch attacks on the Saudi power grid.
+
+標籤：Unrest, Conflict and War
+
+
+---
+### The 'closing of a chapter' in Tyrrell case to leave questions unanswered
+
+*2026-12-19 19:21｜Lia Harris*
+
+After 12 long years, this week could finally provide some answers to one of the country's most baffling mysteries: What happened to William Tyrrell?
+
+標籤：Missing Person、Courts、Police
+
+
+---
+### Liz Bullen works seven days a week to help others but food charities need support
+
+*2026-12-19 19:12｜James Oaten*
+
+Liz Bullen works tirelessly to support people in need with Ben's Place, as food charities face rising demand with fewer donations.
+
+
+---
 ### Romania blames Russia for Black Sea drone strikes on ships
 
 *2026-12-19 18:51*
@@ -103,6 +131,8 @@ While social isolation is on the rise, neighbours in this apartment complex have
 *2026-12-19 15:31*
 
 Ukrainian authorities have charged a 66-year-old man suspected of planting a car bomb that killed four people, including a decorated Ukrainian commander.
+
+標籤：Unrest, Conflict and War
 
 
 ---
@@ -213,33 +243,3 @@ Two people have died at a site known for fatal crashes, a day after a local coun
 Newly elected Bayswater MP David Kitchen is on leave while police investigate historical allegations he groomed a teenager, which he denies.
 
 標籤：State and Territory Government
-
-
----
-### After 700 years, UK House of Lords faces the axe
-
-*2026-12-19 04:37｜Rex Siu*
-
-If British PM Andy Burnham has his way, the House of Lords, considered either a pillar of parliamentary democracy or a relic of a feudal past, will be replaced by an elected senate by the end of the decade.
-
-標籤：World Politics
-
-
----
-### Afghan women finding creative ways to earn a living
-
-*2026-12-19 04:06｜Libby Hogan*
-
-Under an increasingly repressive Taliban regime, women are finding creative ways to earn a living.
-
-標籤：Women’s Rights、Women、Unrest, Conflict and War、Foreign Aid、Human Interest
-
-
----
-### Powerful stories from the NT among major literary award winners for 2026
-
-*2026-12-19 04:00｜Kylie Stevenson*
-
-Northern Territory books have brought home some of Australia's biggest literary awards in 2026, with authors saying it's unsurprising audiences are falling under the spell of the NT's wild and unique stories.
-
-標籤：Books、Authors、Awards and Prizes、Indigenous Culture、History、Rural and Remote Communities
