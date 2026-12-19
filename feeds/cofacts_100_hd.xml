@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-18T23:23:43.681000+00:00</updated>
+  <updated>2026-12-19T00:42:33.629000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1461af2rfpspz</id>
+    <title>https://youtu.be/onhg2C6eRZY?si=5Y3OkhcJvHHbBYdX</title>
+    <updated>2026-12-19T00:42:33.629000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtu.be/onhg2C6eRZY?si=5Y3OkhcJvHHbBYdX
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1461af2rfpspz"/>
+    <summary>https://youtu.be/onhg2C6eRZY?si=5Y3OkhcJvHHbBYdX</summary>
+    <published>2026-12-19T00:42:33.629000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/2a79e7hjdjt9f</id>
     <title>⚠️ 大家最近有空抬頭看一下自家或鄰居屋頂，有沒有長得像圖片裡這種「白橘色蘑菇頭」的天線！</title>
@@ -2498,18 +2511,5 @@
     <link href="https://cofacts.tw/article/2o220gnn4otkp"/>
     <summary>https://www.facebook.com/share/r/19zWQsVvBz/</summary>
     <published>2026-12-17T11:23:29.131000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3qm3kp8hje7c</id>
-    <title>https://www.cmoney.tw/r/64/laacog</title>
-    <updated>2026-12-17T10:55:09.125000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.cmoney.tw/r/64/laacog
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3qm3kp8hje7c"/>
-    <summary>https://www.cmoney.tw/r/64/laacog</summary>
-    <published>2026-12-17T10:55:09.125000+00:00</published>
   </entry>
 </feed>

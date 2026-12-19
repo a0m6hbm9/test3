@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-18T23:55:21+00:00</updated>
+  <updated>2026-12-19T00:33:50+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -19,6 +19,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.</summary>
     <published>2026-12-18T23:54:54+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Married at First Sight UK cast members urge Ofcom to investigate show</title>
+    <updated>2026-12-19T00:27:37+00:00</updated>
+    <content type="html"><![CDATA[<p>The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.</summary>
+    <published>2026-12-19T00:27:37+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss]]></id>
@@ -81,16 +91,6 @@
     <published>2026-12-18T12:28:24+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial</title>
-    <updated>2026-12-18T19:55:02+00:00</updated>
-    <content type="html"><![CDATA[<p>"We are standing here, not because of hatred but because of love," his cousin told the crowd, which included immigrants and people who'd never met "Jacky".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>"We are standing here, not because of hatred but because of love," his cousin told the crowd, which included immigrants and people who'd never met "Jacky".</summary>
-    <published>2026-12-18T19:55:02+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Grooming gangs made victims 'dig their own graves', inquiry told</title>
     <updated>2026-12-18T22:46:45+00:00</updated>
@@ -113,12 +113,12 @@
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss]]></id>
     <title>'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony</title>
-    <updated>2026-12-18T23:55:21+00:00</updated>
-    <content type="html"><![CDATA[<p>The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.
+    <updated>2026-12-19T00:33:50+00:00</updated>
+    <content type="html"><![CDATA[<p>The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.</summary>
-    <published>2026-12-18T23:55:21+00:00</published>
+    <summary>The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.</summary>
+    <published>2026-12-19T00:33:50+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss]]></id>
@@ -129,6 +129,16 @@
     <link href="https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.</summary>
     <published>2026-12-18T14:21:37+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Our activist friend got 10 more years in jail and now he's scared we'll forget him</title>
+    <updated>2026-12-18T23:01:59+00:00</updated>
+    <content type="html"><![CDATA[<p>The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.</summary>
+    <published>2026-12-18T23:01:59+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cjdx1py4dx2go?at_medium=RSS&at_campaign=rss]]></id>
@@ -181,16 +191,6 @@
     <published>2026-12-18T05:58:59+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero</title>
-    <updated>2026-12-18T00:42:47+00:00</updated>
-    <content type="html"><![CDATA[<p>There are hopes this year's blockbuster productions could mean more jobs in film for young people.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>There are hopes this year's blockbuster productions could mean more jobs in film for young people.</summary>
-    <published>2026-12-18T00:42:47+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss]]></id>
     <title>How one AI tool is supercharging hacking</title>
     <updated>2026-12-18T16:25:48+00:00</updated>
@@ -221,6 +221,16 @@
     <published>2026-12-18T12:49:23+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial</title>
+    <updated>2026-12-18T19:55:02+00:00</updated>
+    <content type="html"><![CDATA[<p>"We are standing here, not because of hatred but because of love," his cousin told the crowd, which included immigrants and people who'd never met "Jacky".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>"We are standing here, not because of hatred but because of love," his cousin told the crowd, which included immigrants and people who'd never met "Jacky".</summary>
+    <published>2026-12-18T19:55:02+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Fresh talks on future of Chagos Islands set for new year</title>
     <updated>2026-12-18T19:50:41+00:00</updated>
@@ -249,16 +259,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.</summary>
     <published>2026-12-18T15:46:31+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Girlfriend will help choose my new eyes, says blind BBC journalist after surgery</title>
-    <updated>2026-12-18T10:22:03+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.</summary>
-    <published>2026-12-18T10:22:03+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss]]></id>

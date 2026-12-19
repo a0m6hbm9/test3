@@ -368,6 +368,38 @@
 
 
 ---
+### 日本修订安保三文件 中国促遏日再军事化图谋
+
+*2026-12-19 08:17｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F26781bd3eb0d200394d049850d836f0de7e773337c8b3f3613a672d6f69e8d2c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）"></div><p align="center"><em>日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）</em></p>
+
+日本修订安保三文件后，中国批评相关文件炒作“中国威胁”，对此强烈不满、坚决反对，已向日方提出严正交涉，并敦促各方遏止日本再军事化图谋。
+
+日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件，未来五年军事总支出将提高至66.3万亿日元（约5300亿新元），较2022年的计划增加54%。
+
+这是为了推动尖端军事技术研发和更新军备，全面提升防卫能力。文件也提出研究引进核动力潜艇，争取在2027财政年内得出结论。
+
+日本安保三文件每五年修订一次，上次是在2022年，原定2027年才进行下一轮修订；这次提前修订是日本首相高市早苗上台后作出的决定。
+
+新文件继续将中国描述为“前所未有的最大战略挑战”，称朝鲜持续发展核武与导弹构成“更为重大且紧迫的威胁”。文件也指出，俄罗斯与中国和朝鲜加强合作，引发日本“严重的安全关切”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13e2a654b37c3298a79d27c76957e18220f455a37b535a4813018db8199ee13e&q=75" alt="日本修订安保三文件 提高军费强化反击与无人机战力"></div><p align="center"><em>日本修订安保三文件 提高军费强化反击与无人机战力</em></p>
+
+日本媒体报道，文件也强调加强“太平洋防卫”，计划在太平洋监控薄弱地区部署机动式预警管制雷达和无人机，以应对包括中国航空母舰在内的军事活动。不过，文件最终没有采纳执政党联盟日本维新会提出、将中国定位为“严重威胁”的措辞，反映日本政府对中日关系进一步恶化有所顾虑。
+
+中国外交部星期五晚间在官网上说：“日本政府修订‘安保三文件’，将防卫费增幅提到战后最高，强化进攻性军事力量，以‘安保’为幌子扩军备武，严重背离日方承诺的‘专守防卫’原则，严重违背日方应遵守的国际义务，严重挑战战后国际秩序，严重威胁地区和平稳定。”
+
+中国外交部发言人批评相关文件“炒作所谓‘中国威胁’，妄称中国为‘最大战略挑战’，在台湾问题上粗暴干涉中国内政，在东海、南海（南中国海）等问题上大放厥词”。
+
+发言人也说，历史上日本军国主义曾给中国、亚洲乃至世界带来深重灾难。作为加害方、战败国，日本理应切实遵守《开罗宣言》《波茨坦公告》等一系列制度性、法律性安排以及日本宪法规定、“专守防卫”原则。“遗憾的是，80多年过去了，日本执政当局仍在竭力否认和美化侵略历史，妄图为军国主义招魂，妄图摆脱所谓‘战后束缚’。”
+
+发言人称，此次修订行径再次给国际社会敲响了警钟。“各方必须高度警惕、坚决遏止日本‘再军事化’图谋，共同捍卫二战胜利成果和战后国际秩序，共同维护地区和世界和平稳定。”
+
+標籤：日本、中日关系、中国外交部、高市早苗
+
+
+---
 ### 乌鲁木齐出现三名中东呼吸综合征患者一人死亡
 
 *2026-12-19 07:24｜联合早报*
@@ -392,7 +424,7 @@
 
 *2026-12-19 05:00｜吕爱丽*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5394d7eeb857bc93e514adc243a02efba7db6872f52277faa6abe6aa9f4fe6c?w=800&ssl=1&quality=75" alt="36岁的杨理博毕业于台大电机系，如今与妻子在台东山林过着简朴生活。他的人生选择近期在台湾成为话题。 （自由时报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5394d7eeb857bc93e514adc243a02efba7db6872f52277faa6abe6aa9f4fe6c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="36岁的杨理博毕业于台大电机系，如今与妻子在台东山林过着简朴生活。他的人生选择近期在台湾成为话题。 （自由时报）"></div>
 
 36岁的杨理博毕业于台大电机系，如今与妻子在台东山林过着简朴生活。他的人生选择近期在台湾成为话题。 （自由时报）
 
@@ -412,7 +444,7 @@
 
 *2026-12-19 05:00｜李志扬*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/210df74f0b952c3762a2a7967b752f355972d0236969f5f7a088c5f4b29736bb?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F210df74f0b952c3762a2a7967b752f355972d0236969f5f7a088c5f4b29736bb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 几乎没有任何预告，中国知名歌手王菲星期二（12月15日）推出迷你专辑《是名王菲》，相关话题迅速登上微博热搜，专辑也在多个国家和地区的iTunes专辑榜登顶。这是她自2003年以来发行的首张专辑。
 
@@ -430,7 +462,7 @@
 
 *2026-12-18 23:24｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0fe7ab2c271d36f0526cf3341a76c93e5bd6601727b5cc2cd44a2911296e856?w=800&ssl=1&quality=75" alt="中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）"></div><p align="center"><em>中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0fe7ab2c271d36f0526cf3341a76c93e5bd6601727b5cc2cd44a2911296e856%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）"></div><p align="center"><em>中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。 （取自中国民航大学网站）</em></p>
 
 中国官方通报，今年7月官宣主动投案的中国民用航空局原中共党组成员、纪检组组长梁潮平，被开除中共党籍并移送司法。他被指搞迷信活动、违规通过民间借贷获取大额回报、无偿接受装修服务等。
 
@@ -442,7 +474,7 @@
 
 通报称，梁潮平严重违反中共的政治纪律、组织纪律、廉洁纪律和生活纪律，构成严重职务违法并涉嫌受贿、利用影响力受贿犯罪，且在中共十八大后不收敛、不收手，性质严重，影响恶劣，应予严肃处理。依据有关规定，经中央纪委常委会会议研究并报中共中央批准，决定给予梁潮平开除中共党籍处分；按规定取消他享受的待遇；收缴违纪违法所得；将他涉嫌犯罪问题移送检察机关审查起诉，所涉财物一并移送。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f4f6ae978796b91ebeec73a19a7c1a7ad4882c21631311a1e49381d042a72de9?w=800&ssl=1&quality=75" alt="中国民航局原纪检组组长梁潮平主动投案"></div><p align="center"><em>中国民航局原纪检组组长梁潮平主动投案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff4f6ae978796b91ebeec73a19a7c1a7ad4882c21631311a1e49381d042a72de9&q=75" alt="中国民航局原纪检组组长梁潮平主动投案"></div><p align="center"><em>中国民航局原纪检组组长梁潮平主动投案</em></p>
 
 公开资料显示，今年71岁的梁潮平是江西南昌人，历任中办人民大会堂管理局工人、副科长，中办人事局、中办机关党委主任科员、副处长、处长、助理巡视员。
 
@@ -596,33 +628,31 @@
 
 
 ---
-### 南京地铁车厢冒烟乘客敲碎玻璃疏散 官方：排查故障原因
+### 舒默：为AI设置“护栏”是美参院民主党优先议程
 
-*2026-12-18 17:13｜联合早报*
+*2026-12-19 08:53｜联合早报*
 
-南京地铁车厢冒烟乘客敲碎玻璃疏散 官方：排查故障原因
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F505b3eecd7120a9eb92f3fde931fbc3f20663123f2ad9b81e8d2061264602394%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="长期担任参议院民主党领袖的舒默星期五（12月18日）在美国国会大厦召开记者会。 （路透社）"></div><p align="center"><em>长期担任参议院民主党领袖的舒默星期五（12月18日）在美国国会大厦召开记者会。 （路透社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F98b3803b552a1fb6d3f19afee7ab6eeec5aebb1af8a012c85ea576e23ae683d2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国江苏南京地铁一趟列车星期五（12月18日）早上因故障冒烟，乘客敲碎车窗及站台玻璃门疏散逃生。 （互联网视频截图）"></div>
+美国参议院候任多数党领袖舒默说，即将重掌国会的民主党会把为人工智能（AI）设置“护栏”列为最高优先事项。
 
-中国江苏南京地铁一趟列车星期五（12月18日）早上因故障冒烟，乘客敲碎车窗及站台玻璃门疏散逃生。 （互联网视频截图）
+路透社报道，长期担任参议院民主党领袖的舒默星期五（12月18日）告诉记者：“美国人民要求我们采取行动，人们对AI及其自身乃至全世界的影响感到担忧，这种忧虑完全是有道理的。”
 
-中国江苏南京地铁一趟列车发生故障，车厢内冒出大量浓烟，乘客敲碎车窗及站台玻璃门疏散逃生。事件未造成人员受伤。
+他补充道：“我们计划在新一届国会初期就采取行动。委员会主席们已经在探讨立法构想，旨在解决一系列问题，包括在未来六个月内为AI设立强有力的护栏、管控数据中心建设，以及降低电力成本。”
 
-南京地铁方面星期五（12月18日）在微博通报，当天上午8时44分，机场线禄口机场站突发设施设备故障，现场出现异响和烟雾。
+民主党人 正在筹备多项有关AI的立法， 这与共和党主导下国会的做法形成鲜明对比。
 
-车内乘客使用应急锤敲碎列车和站台玻璃门，工作人员第一时间引导乘客有序疏散，事件未造成人员受伤。
+共和党很大程度上倾向于优先推动AI发展，而非进行监管，也拒绝针对AI技术实施限制措施。
 
-南京地铁称，线路8时58分恢复正常运营，故障具体原因正在排查。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc316feee89447971dbe380c6d92ac9ae1059fd6a617f30b8916a55d6ae0f8f75&q=75" alt="美国众议院民主党支持加强AI监管 主张强制安全测试"></div><p align="center"><em>美国众议院民主党支持加强AI监管 主张强制安全测试</em></p>
 
-综合《扬子晚报》《新京报》等报道，一辆地铁列车进站时发生弓网打火故障，即地铁在行驶时，车顶受电弓与上方接触网因瞬间离线、接触不稳或电压差而产生电弧与火花的现象，现场有异响和烟雾。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb59ad7832c561756418e1b2c8f3437c3973be916d71ced490cfc6188a9a0a633&q=75" alt="贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币"></div><p align="center"><em>贝森特：AI领先巩固美元地位 25年后仍会是全球主要储备货币</em></p>
 
-因故障发生时列车尚未停到位，车内乘客使用应急锤敲碎列车及站台门玻璃。
+然而，美国公众对数据中心在全国范围内迅速扩张的反对情绪日益高涨，共和党也因未能有力应对这个问题，在11月中期选举中遭遇巨大阻力，最终丢掉国会两院控制权。
 
-中国教育部部署研考安全工作：严防利用AI大模型实施作弊
+共和党总统特朗普曾多次拒绝制定新的AI监管法规，声称现行法律已足够起到管控作用。
 
-台立院通过动支普发1万台币预算 民众有望农历年前领红包
-
-標籤：南京、地铁
+標籤：美国国会、美国参议院、民主党、人工智能、AI
 
 
 ---
@@ -630,7 +660,7 @@
 
 *2026-12-19 08:15｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/57af39e3f2133c6fac24cd6db312e954ebe5dca66c76c181672cb9cac4a00c3f?w=800&ssl=1&quality=75" alt="法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）"></div><p align="center"><em>法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57af39e3f2133c6fac24cd6db312e954ebe5dca66c76c181672cb9cac4a00c3f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）"></div><p align="center"><em>法国国会议员和政府各部门部长星期五（12月18日）齐聚国会，就政府2027年社保和国家预算案面对的不信任动议作出表决。 （法新社）</em></p>
 
 法国国会在总统大选逼近之际通过2027年国家预算案，这是总统马克龙任期内的最后一份国家预算。
 
@@ -642,9 +672,9 @@
 
 不过，由于其他反对党决定不推翻政府，并强制举行新的选举，四项不信任动议所获支持均未达到法定多数。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e7f32a1e7acfb2cd7c30d48669aeb66394f22860e0e57f65dd078b5861c26e6?w=800&ssl=1&quality=75" alt="法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑"></div><p align="center"><em>法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e7f32a1e7acfb2cd7c30d48669aeb66394f22860e0e57f65dd078b5861c26e6&q=75" alt="法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑"></div><p align="center"><em>法国骚乱冲击旅游业 巴黎高档酒店年底预订率下滑</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3347c74396366500b74f303b679b8938e7794264b76cae2e97d93cf96b4484b9?w=800&ssl=1&quality=75" alt="法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定"></div><p align="center"><em>法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3347c74396366500b74f303b679b8938e7794264b76cae2e97d93cf96b4484b9&q=75" alt="法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定"></div><p align="center"><em>法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定</em></p>
 
 自12月8日起，勒科尔尼政府共七次援引法国宪法相关条款，绕过国会表决，分批通过两项预算案相关文本。
 
@@ -676,7 +706,7 @@
 
 特朗普：若韩方不承担更多费用 美军就撤出韩国
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/75ce3d22b999e101404914006cf70462898c2b73cc31651cc95abf2a2f2fae5a?w=800&ssl=1&quality=75" alt="特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（左）举行双边会晤。会晤开始前，特朗普声称华盛顿实际上在为韩国提供“免费军事保护”。 （法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F75ce3d22b999e101404914006cf70462898c2b73cc31651cc95abf2a2f2fae5a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（左）举行双边会晤。会晤开始前，特朗普声称华盛顿实际上在为韩国提供“免费军事保护”。 （法新社）"></div>
 
 特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（左）举行双边会晤。会晤开始前，特朗普声称华盛顿实际上在为韩国提供“免费军事保护”。 （法新社）
 
@@ -692,11 +722,13 @@
 
 美国拟借俄乌和谈限制北约驻军 欧洲进退两难
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7e9c60be327b18b2514257d781258b25e3b200d8c994f4df99a4985b609b2b1?w=800&ssl=1&quality=75" alt="美国拟借俄乌和谈限制北约驻军 欧洲进退两难"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc7e9c60be327b18b2514257d781258b25e3b200d8c994f4df99a4985b609b2b1&q=75" alt="美国拟借俄乌和谈限制北约驻军 欧洲进退两难"></div>
 
 消息指美陆军部队调往太平洋地区 在欧洲多域作战能力或难维持
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/41203f5107eaa4166755d8bdba615621889bd1550135cbfaefff1ba54bf2062e?w=800&ssl=1&quality=75" alt="消息指美陆军部队调往太平洋地区 在欧洲多域作战能力或难维持"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41203f5107eaa4166755d8bdba615621889bd1550135cbfaefff1ba54bf2062e&q=75" alt="消息指美陆军部队调往太平洋地区 在欧洲多域作战能力或难维持"></div>
+
+法国政府2027年社保和国家预算案获国会通过
 
 標籤：特朗普、美军、韩国、美韩关系
 
@@ -706,7 +738,7 @@
 
 *2026-12-19 07:02｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/239bf77307d54063bad81dd3db2eb259a88ee50fef1ddee6570e5db578cb952e?w=800&ssl=1&quality=75" alt="美国总统特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（未出镜）会晤。特朗普说，希望韩国能与朝鲜对话。 （法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F239bf77307d54063bad81dd3db2eb259a88ee50fef1ddee6570e5db578cb952e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（未出镜）会晤。特朗普说，希望韩国能与朝鲜对话。 （法新社）"></div>
 
 美国总统特朗普星期五（12月18日）在海湖庄园与韩国总统李在明（未出镜）会晤。特朗普说，希望韩国能与朝鲜对话。 （法新社）
 
@@ -720,7 +752,7 @@
 
 李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c9672a85dc00209599f6f796753177cfc3507f0736535d1adb7b6060cbc1ebd4?w=800&ssl=1&quality=75" alt="李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc9672a85dc00209599f6f796753177cfc3507f0736535d1adb7b6060cbc1ebd4&q=75" alt="李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措"></div>
 
 金正恩视察核武基地 朝鲜拟进一步强化核力量
 
@@ -740,7 +772,7 @@
 
 *2026-12-19 00:05｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/84532f5e31454b3d34ed4924d8a360733a647484cd299e62dc46814018f0c718?w=800&ssl=1&quality=75" alt="加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）"></div><p align="center"><em>加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84532f5e31454b3d34ed4924d8a360733a647484cd299e62dc46814018f0c718%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）"></div><p align="center"><em>加拿大最高法院星期五（12月18日）裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。 （路透社档案照片）</em></p>
 
 加拿大最高法院星期五裁定，魁北克省允许警方随机截查车辆的法规构成种族定性（racial profiling），侵犯宪法保障的公民权利。这项裁决料将限制 加拿大 各地警察的执法权力。
 
@@ -752,9 +784,9 @@
 
 法院指出，有关法规赋予警方缺乏明确规范的自由裁量权，使警员在决定截查对象时，可能受到有意识或无意识的种族偏见影响。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b44f1c74951d64f0c6cc8810c99c6076670b2e4888093fb9f2e31ab492e33da6?w=800&ssl=1&quality=75" alt="加拿大印度达成贸易协议 逾95%双边贸易将减免关税"></div><p align="center"><em>加拿大印度达成贸易协议 逾95%双边贸易将减免关税</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb44f1c74951d64f0c6cc8810c99c6076670b2e4888093fb9f2e31ab492e33da6&q=75" alt="加拿大印度达成贸易协议 逾95%双边贸易将减免关税"></div><p align="center"><em>加拿大印度达成贸易协议 逾95%双边贸易将减免关税</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/53223c023b031a9014ad3bf018c675dfd11a4b335f65ec244603df5f8d287ca8?w=800&ssl=1&quality=75" alt="巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普"></div><p align="center"><em>巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F53223c023b031a9014ad3bf018c675dfd11a4b335f65ec244603df5f8d287ca8&q=75" alt="巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普"></div><p align="center"><em>巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普</em></p>
 
 法院也指出，有关法规对道路安全的益处有限且未经证实，却严重伤害黑人群体，并削弱加拿大社会的凝聚力。
 
@@ -774,7 +806,7 @@
 
 *2026-12-18 23:58｜海珂娴*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/672cafc1e8caee97dd47737b47a96a9dfd4f2be6115fa4af9a8b475c39d38bf1?w=800&ssl=1&quality=75" alt="举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）"></div><p align="center"><em>举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F672cafc1e8caee97dd47737b47a96a9dfd4f2be6115fa4af9a8b475c39d38bf1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）"></div><p align="center"><em>举行追悼会的布鲁克林万寿殡仪馆外街道在美东时间星期五上午8时（新加坡时间星期五晚上9时）已封闭，民众排队进入殡仪馆吊唁。有民众告诉记者，追悼会现场融合了中美两国的殡葬仪式。 （路透社）</em></p>
 
 （纽约综合电）在美国纽约地铁站遭围殴身亡的中国厨师梁杰财星期五（12月18日）举行葬礼仪式，前去吊唁的人在殡仪馆外排起了长龙。
 
@@ -786,9 +818,9 @@
 
 梁杰财遇害案 在美中两国 掀起谴责歧视亚裔的政治风暴 ，但他的家属希望葬礼能够平静进行，请求吊唁者保持庄重、肃穆的氛围，避免携带政治横幅或写有特定政治人物姓名的标语牌。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/61067a8f7101d08528657bbac8e89a8119000df884700339df63deecba0a2e84?w=800&ssl=1&quality=75" alt="姚占新：美国华人的个人成功如何转化为公共力量？"></div><p align="center"><em>姚占新：美国华人的个人成功如何转化为公共力量？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61067a8f7101d08528657bbac8e89a8119000df884700339df63deecba0a2e84&q=75" alt="姚占新：美国华人的个人成功如何转化为公共力量？"></div><p align="center"><em>姚占新：美国华人的个人成功如何转化为公共力量？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/268633f166b53b5f0656354487148459f80f23ef54c397a71bc441fbe9c88964?w=800&ssl=1&quality=75" alt="纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默"></div><p align="center"><em>纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F268633f166b53b5f0656354487148459f80f23ef54c397a71bc441fbe9c88964&q=75" alt="纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默"></div><p align="center"><em>纪赟：谁的族群，谁的选票——华裔的普遍性政治沉默</em></p>
 
 葬礼主要出席者包括梁杰财的前妻、儿子、母亲、堂亲，以及居住在委内瑞拉的兄姐；美国恩平同乡会的许多老乡也到场吊唁。
 
@@ -806,7 +838,7 @@
 
 *2026-12-18 23:34｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab197643fa09fd5043802913da0e770bb6668d23f87ad2a5d522b56dbbb15a82?w=800&ssl=1&quality=75" alt="10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）"></div><p align="center"><em>10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab197643fa09fd5043802913da0e770bb6668d23f87ad2a5d522b56dbbb15a82%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）"></div><p align="center"><em>10月17日，法国“黄背心”运动发起全国示威，抗议生活费及燃油价格上涨，一名示威者在巴黎香榭丽舍大道的路障附近穿过催泪瓦斯烟雾。 （路透社）</em></p>
 
 法国 社会动荡导致不少富裕游客取消行程，巴黎高档酒店纷纷在圣诞佳节降价揽客，也使原本面对销售疲软困境的奢侈品业雪上加霜。
 
@@ -818,9 +850,9 @@
 
 法国10月爆发数十年来最严重的城市骚乱 ，相关画面传遍全球，多家酒店自那以来陆续接到取消预订的通知。法国酒店业协会指出，取消行程的游客主要来自美国、巴西及亚洲。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e91872f6446bbb37ac17610dd3eabe5d97f811ebe662140e7bb72c22a499b3aa?w=800&ssl=1&quality=75" alt="法国考虑提前举行明年总统选举"></div><p align="center"><em>法国考虑提前举行明年总统选举</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe91872f6446bbb37ac17610dd3eabe5d97f811ebe662140e7bb72c22a499b3aa&q=75" alt="法国考虑提前举行明年总统选举"></div><p align="center"><em>法国考虑提前举行明年总统选举</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7db52b3a9c9cf98608e8b438345d7889d65d95b28f0ad11f538c906ffb0fc0bf?w=800&ssl=1&quality=75" alt="被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会"></div><p align="center"><em>被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7db52b3a9c9cf98608e8b438345d7889d65d95b28f0ad11f538c906ffb0fc0bf&q=75" alt="被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会"></div><p align="center"><em>被指宣扬极右翼思想 法国民众连两周示威阻止传统宴会</em></p>
 
 巴黎一家高端旅游公司的负责人说：“有客户10月17日抵达机场后，从手机上看到当地发生的情况，随即掉头离开。”
 
@@ -834,7 +866,7 @@
 
 *2026-12-18 23:24｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/69604f15bc87b457f04d3f8c5ae432666f3bbd875cc72c11bf67a493fa4eed16?w=800&ssl=1&quality=45" alt="一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）"></div><p align="center"><em>一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F69604f15bc87b457f04d3f8c5ae432666f3bbd875cc72c11bf67a493fa4eed16%3Fo%3Dzbimg%26oloc%3Dse&q=40" alt="一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）"></div><p align="center"><em>一艘载有49名非洲移民的橡皮艇在意大利南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙。12月18日，意大利兰佩杜萨岛的一个海滩上，移民船难遇难者的遗体盖着应急毯。 （法新社）</em></p>
 
 一艘载有49名非洲移民的橡皮艇在 意大利 南部兰佩杜萨岛附近触礁倾覆，造成15名妇女和儿童溺毙、两人失踪，另有32人生还。
 
@@ -846,9 +878,9 @@
 
 海岸警卫队说，部分移民在橡皮艇触礁后自行上岸，警方于当地时间星期五凌晨零时50分左右发现他们。据幸存者透露，其中一名移民在渡海途中落水。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8197cc74603117216cb258f8badc021fb1b9366359780a5be1ebaa0940c83116?w=800&ssl=1&quality=75" alt="美科技巨头大举发债 意大利忧AI泡沫波及欧洲"></div><p align="center"><em>美科技巨头大举发债 意大利忧AI泡沫波及欧洲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8197cc74603117216cb258f8badc021fb1b9366359780a5be1ebaa0940c83116&q=75" alt="美科技巨头大举发债 意大利忧AI泡沫波及欧洲"></div><p align="center"><em>美科技巨头大举发债 意大利忧AI泡沫波及欧洲</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3?w=800&ssl=1&quality=75" alt="意大利通过新法 禁13岁以下儿童用社媒"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3&q=75" alt="意大利通过新法 禁13岁以下儿童用社媒"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
 
 兰佩杜萨岛市长曼尼诺说：“我在海滩上看到了遗体。他们差一点就成功抵达了。汹涌的海浪想必将他们冲向礁石。”
 
@@ -866,7 +898,7 @@
 
 *2026-12-18 22:41｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/36c8f6275ab2d730a7f444b6b79270867f9cbc26882f04dfc58c1160b8e09d98?w=800&ssl=1&quality=75" alt="12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）"></div><p align="center"><em>12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36c8f6275ab2d730a7f444b6b79270867f9cbc26882f04dfc58c1160b8e09d98%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）"></div><p align="center"><em>12月17日，加沙地带中部的努赛赖特巴勒斯坦难民营的场景。持续两年多的战争使加沙满目疮痍，大部分建筑遭摧毁，200多万居民中的绝大多数流离失所。 （法新社）</em></p>
 
 以色列新任总理 艾森科特 说，经过三年激烈战争，以色列仍未实现瓦解哈马斯的目标，以军将在加沙地带驻扎很长一段时间，在可预见的未来不会撤军。
 
@@ -878,9 +910,9 @@
 
 艾森科特政府主张加强与美国合作，落实美国总统特朗普去年9月提出的加沙和平计划。根据这项计划，以色列将随着哈马斯解除武装而逐步撤军。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e732925b80e4b37d8c6ad3454fa3df6717b0363031e32af45e0bdf5b7e863676?w=800&ssl=1&quality=75" alt="艾森科特上任首日誓言加强以色列军队建设"></div><p align="center"><em>艾森科特上任首日誓言加强以色列军队建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe732925b80e4b37d8c6ad3454fa3df6717b0363031e32af45e0bdf5b7e863676&q=75" alt="艾森科特上任首日誓言加强以色列军队建设"></div><p align="center"><em>艾森科特上任首日誓言加强以色列军队建设</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/62b6ca8a20eee2a0040f6cd8115ac4b290e429c6ac311e4f25ba17b72852f86a?w=800&ssl=1&quality=75" alt="以色列新总理艾森科特下周赴美会晤特朗普"></div><p align="center"><em>以色列新总理艾森科特下周赴美会晤特朗普</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62b6ca8a20eee2a0040f6cd8115ac4b290e429c6ac311e4f25ba17b72852f86a&q=75" alt="以色列新总理艾森科特下周赴美会晤特朗普"></div><p align="center"><em>以色列新总理艾森科特下周赴美会晤特朗普</em></p>
 
 艾森科特强调，他对哈马斯“不抱任何幻想”，并重申在18个月内彻底瓦解哈马斯实力的目标。
 
@@ -894,7 +926,7 @@
 
 *2026-12-18 22:18｜符祝慧*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6785446bb330c667cb6ad0827fbaf70522e567ec896f707a37deabb62e17d59d?w=800&ssl=1&quality=75" alt="日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）"></div><p align="center"><em>日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6785446bb330c667cb6ad0827fbaf70522e567ec896f707a37deabb62e17d59d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）"></div><p align="center"><em>日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府必须加强防卫力量，保护国民及领土、领海和领空。 （路透社）</em></p>
 
 日本 政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件，未来五年军事总支出将提高至66.3万亿日元（约5300亿新元），较2022年的计划增加54%。这是为了推动尖端军事技术研发和更新军备，全面提升防卫能力。文件也提出研究引进核动力潜艇，争取在2027财政年内得出结论。
 
@@ -905,40 +937,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ccb26794a2685708463ea5735b1517df0d4437f45cc4b0173a4392904a0d01a&q=75" alt="日本料通过新版安保三文件 环时警告迈向“新型军国主义”"></div><p align="center"><em>日本料通过新版安保三文件 环时警告迈向“新型军国主义”</em></p>
 
 標籤：日本、高市早苗、军事、中日关系
-
-
----
-### 欧盟与乌克兰启动所有领域入盟谈判 强调法治改革是关键
-
-*2026-12-18 22:03｜联合早报*
-
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5e72ca87c7dbcdd429c961f9e703cb6b780df90c4070a78e664b1aa85ca6a834?w=800&ssl=1&quality=75" alt="欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）"></div><p align="center"><em>欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）</em></p>
-
-欧盟扩大事务专员科斯强调， 乌克兰 必须在法治改革方面取得进展，才能推进其加入 欧盟 的谈判。
-
-路透社报道，欧盟星期五（12月18日）与乌克兰正式启动涉及农业和环境政策等最后两大领域的入盟谈判。
-
-欧盟于2022年给予乌克兰和摩尔多瓦候选国地位。根据欧盟入盟程序，候选国须就基本权利、内部市场等政策议题展开谈判，相关谈判章节划分为六大主题领域。
-
-乌克兰如今已全面启动这六大领域的谈判，下一步是达到欧盟的法治标准，以便逐步完成各章节的谈判。
-
-科斯星期五在布鲁塞尔举行的记者会上说，明年春季对乌克兰至关重要。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F898d48bdf0553b78bc60c99971c41fbc05cdacf7df195c5eb855e838eaecd9e0&q=75" alt="泽连斯基指特朗普偏袒俄罗斯 欧盟再对俄实施制裁"></div><p align="center"><em>泽连斯基指特朗普偏袒俄罗斯 欧盟再对俄实施制裁</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2c567b18a098949da76f599488966905eee30f3b09f7a7a8fc7dd68c455da7a&q=75" alt="欧盟力挺泽连斯基 同意全面开启乌入盟谈判"></div><p align="center"><em>欧盟力挺泽连斯基 同意全面开启乌入盟谈判</em></p>
-
-她说：“达到这些基准将为我们在2027年开始完成部分谈判章节铺平道路。关键在于法治方面取得进展，包括司法独立、打击贪腐及保障基本权利。”
-
-欧盟入盟谈判一般持续数年，乌克兰仍处于战争状态，战事结果难料，加上根深蒂固的贪腐问题及国家规模庞大，使入盟进程更为复杂。任何新成员国加入欧盟，都须获得所有现有成员国的一致支持及批准。
-
-欧盟官员指出，乌克兰入盟并无既定时间表，进展取决于改革落实情况及是否达到欧盟标准。任期至2029年底的科斯说，她希望乌克兰能在她任内非常接近正式入盟。
-
-乌克兰副总理琴佐夫表明，乌方致力于加强制度建设，确保改革不可逆转，也愿意在部分欧盟成员国高度关注的农业政策上作出妥协。
-
-他说：“我们认真看待欧洲农民的关切，并愿意共同寻求各方都能接受的解决方案。”
-
-標籤：欧盟、乌克兰、改革、谈判、农业
 
 
 ---
@@ -2546,37 +2544,33 @@ pic.twitter.com/MQBo9NCSy5
 
 
 ---
-### 日本修订安保三文件 中国促遏日再军事化图谋
+### 南京地铁车厢冒烟乘客敲碎玻璃疏散 官方：排查故障原因
 
-*2026-12-19 08:17｜联合早报*
+*2026-12-18 17:13｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/26781bd3eb0d200394d049850d836f0de7e773337c8b3f3613a672d6f69e8d2c?w=800&ssl=1&quality=75" alt="日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）"></div><p align="center"><em>日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件。 （路透社档案照片）</em></p>
+南京地铁车厢冒烟乘客敲碎玻璃疏散 官方：排查故障原因
 
-日本修订安保三文件后，中国批评相关文件炒作“中国威胁”，对此强烈不满、坚决反对，已向日方提出严正交涉，并敦促各方遏止日本再军事化图谋。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F98b3803b552a1fb6d3f19afee7ab6eeec5aebb1af8a012c85ea576e23ae683d2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国江苏南京地铁一趟列车星期五（12月18日）早上因故障冒烟，乘客敲碎车窗及站台玻璃门疏散逃生。 （互联网视频截图）"></div>
 
-日本政府星期五（12月18日）在内阁会议上通过修订三份安保相关文件，未来五年军事总支出将提高至66.3万亿日元（约5300亿新元），较2022年的计划增加54%。
+中国江苏南京地铁一趟列车星期五（12月18日）早上因故障冒烟，乘客敲碎车窗及站台玻璃门疏散逃生。 （互联网视频截图）
 
-这是为了推动尖端军事技术研发和更新军备，全面提升防卫能力。文件也提出研究引进核动力潜艇，争取在2027财政年内得出结论。
+中国江苏南京地铁一趟列车发生故障，车厢内冒出大量浓烟，乘客敲碎车窗及站台玻璃门疏散逃生。事件未造成人员受伤。
 
-日本首相高市早苗在记者会上说，日本周边安全环境日益复杂严峻，政府在持续通过外交维护和平与稳定的同时，也必须加强防卫力量，保护国民及领土、领海和领空。
+南京地铁方面星期五（12月18日）在微博通报，当天上午8时44分，机场线禄口机场站突发设施设备故障，现场出现异响和烟雾。
 
-日本安保三文件每五年修订一次，上次是在2022年，原定2027年才进行下一轮修订；这次提前修订是高市上台后作出的决定。
+车内乘客使用应急锤敲碎列车和站台玻璃门，工作人员第一时间引导乘客有序疏散，事件未造成人员受伤。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/13e2a654b37c3298a79d27c76957e18220f455a37b535a4813018db8199ee13e?w=800&ssl=1&quality=75" alt="日本修订安保三文件 提高军费强化反击与无人机战力"></div><p align="center"><em>日本修订安保三文件 提高军费强化反击与无人机战力</em></p>
+南京地铁称，线路8时58分恢复正常运营，故障具体原因正在排查。
 
-新文件继续将中国描述为“前所未有的最大战略挑战”，称朝鲜持续发展核武与导弹构成“更为重大且紧迫的威胁”。文件也指出，俄罗斯与中国和朝鲜加强合作，引发日本“严重的安全关切”。
+综合《扬子晚报》《新京报》等报道，一辆地铁列车进站时发生弓网打火故障，即地铁在行驶时，车顶受电弓与上方接触网因瞬间离线、接触不稳或电压差而产生电弧与火花的现象，现场有异响和烟雾。
 
-日本媒体报道，文件也强调加强“太平洋防卫”，计划在太平洋监控薄弱地区部署机动式预警管制雷达和无人机，以应对包括中国航空母舰在内的军事活动。不过，文件最终没有采纳执政党联盟日本维新会提出、将中国定位为“严重威胁”的措辞，反映日本政府对中日关系进一步恶化有所顾虑。
+因故障发生时列车尚未停到位，车内乘客使用应急锤敲碎列车及站台门玻璃。
 
-中国外交部星期五晚间在官网上说：“日本政府修订‘安保三文件’，将防卫费增幅提到战后最高，强化进攻性军事力量，以‘安保’为幌子扩军备武，严重背离日方承诺的‘专守防卫’原则，严重违背日方应遵守的国际义务，严重挑战战后国际秩序，严重威胁地区和平稳定。”
+中国教育部部署研考安全工作：严防利用AI大模型实施作弊
 
-中国外交部发言人批评相关文件“炒作所谓‘中国威胁’，妄称中国为‘最大战略挑战’，在台湾问题上粗暴干涉中国内政，在东海、南海（南中国海）等问题上大放厥词”。
+台立院通过动支普发1万台币预算 民众有望农历年前领红包
 
-发言人也说，历史上日本军国主义曾给中国、亚洲乃至世界带来深重灾难。作为加害方、战败国，日本理应切实遵守《开罗宣言》《波茨坦公告》等一系列制度性、法律性安排以及日本宪法规定、“专守防卫”原则。“遗憾的是，80多年过去了，日本执政当局仍在竭力否认和美化侵略历史，妄图为军国主义招魂，妄图摆脱所谓‘战后束缚’。”
-
-发言人称，此次修订行径再次给国际社会敲响了警钟。“各方必须高度警惕、坚决遏止日本‘再军事化’图谋，共同捍卫二战胜利成果和战后国际秩序，共同维护地区和世界和平稳定。”
-
-標籤：日本、中日关系、中国外交部、高市早苗
+標籤：南京、地铁
 
 
 ---
@@ -2964,11 +2958,45 @@ pic.twitter.com/MQBo9NCSy5
 
 
 ---
+### 欧盟与乌克兰启动所有领域入盟谈判 强调法治改革是关键
+
+*2026-12-18 22:03｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5e72ca87c7dbcdd429c961f9e703cb6b780df90c4070a78e664b1aa85ca6a834%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）"></div><p align="center"><em>欧盟扩大事务专员科斯星期五（12月18日）强调，乌克兰必须在法治改革方面取得进展，才能推动入盟谈判迈入下一阶段。 （路透社）</em></p>
+
+欧盟扩大事务专员科斯强调， 乌克兰 必须在法治改革方面取得进展，才能推进其加入 欧盟 的谈判。
+
+路透社报道，欧盟星期五（12月18日）与乌克兰正式启动涉及农业和环境政策等最后两大领域的入盟谈判。
+
+欧盟于2022年给予乌克兰和摩尔多瓦候选国地位。根据欧盟入盟程序，候选国须就基本权利、内部市场等政策议题展开谈判，相关谈判章节划分为六大主题领域。
+
+乌克兰如今已全面启动这六大领域的谈判，下一步是达到欧盟的法治标准，以便逐步完成各章节的谈判。
+
+科斯星期五在布鲁塞尔举行的记者会上说，明年春季对乌克兰至关重要。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F898d48bdf0553b78bc60c99971c41fbc05cdacf7df195c5eb855e838eaecd9e0&q=75" alt="泽连斯基指特朗普偏袒俄罗斯 欧盟再对俄实施制裁"></div><p align="center"><em>泽连斯基指特朗普偏袒俄罗斯 欧盟再对俄实施制裁</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2c567b18a098949da76f599488966905eee30f3b09f7a7a8fc7dd68c455da7a&q=75" alt="欧盟力挺泽连斯基 同意全面开启乌入盟谈判"></div><p align="center"><em>欧盟力挺泽连斯基 同意全面开启乌入盟谈判</em></p>
+
+她说：“达到这些基准将为我们在2027年开始完成部分谈判章节铺平道路。关键在于法治方面取得进展，包括司法独立、打击贪腐及保障基本权利。”
+
+欧盟入盟谈判一般持续数年，乌克兰仍处于战争状态，战事结果难料，加上根深蒂固的贪腐问题及国家规模庞大，使入盟进程更为复杂。任何新成员国加入欧盟，都须获得所有现有成员国的一致支持及批准。
+
+欧盟官员指出，乌克兰入盟并无既定时间表，进展取决于改革落实情况及是否达到欧盟标准。任期至2029年底的科斯说，她希望乌克兰能在她任内非常接近正式入盟。
+
+乌克兰副总理琴佐夫表明，乌方致力于加强制度建设，确保改革不可逆转，也愿意在部分欧盟成员国高度关注的农业政策上作出妥协。
+
+他说：“我们认真看待欧洲农民的关切，并愿意共同寻求各方都能接受的解决方案。”
+
+標籤：欧盟、乌克兰、改革、谈判、农业
+
+
+---
 ### 为防晶片私运中国 英伟达拟改用租赁模式保留服务器所有权
 
 *2026-12-18 21:51｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf?w=800&ssl=1&quality=75" alt="英伟达计划使用的租赁模式，可能给整个晶片行业带来重大冲击，使英伟达成为全球人工智能算力的把控者。它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。 （路透社）"></div><p align="center"><em>英伟达计划使用的租赁模式，可能给整个晶片行业带来重大冲击，使英伟达成为全球人工智能算力的把控者。它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英伟达计划使用的租赁模式，可能给整个晶片行业带来重大冲击，使英伟达成为全球人工智能算力的把控者。它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。 （路透社）"></div><p align="center"><em>英伟达计划使用的租赁模式，可能给整个晶片行业带来重大冲击，使英伟达成为全球人工智能算力的把控者。它将不再仅向客户出售晶片和计算系统，而是转为一个更庞大AI基础设施网络的主要所有者、出资方与运营方。 （路透社）</em></p>
 
 （旧金山彭博电） 英伟达 向海外云计算服务商提出新的合作模式，它将保留美国境外数据中心服务器的所有权，并与云服务商分享收入。
 
@@ -2980,7 +3008,7 @@ pic.twitter.com/MQBo9NCSy5
 
 据知情者，英伟达这一新商业模式主要针对Vera Rubin晶片的境外发货，不过英伟达也在探索将新模式应用于美国境内的部分项目。此外，英伟达保留权利，在某些情况下，当数据中心服务器处于闲置状态时，它可以从云服务商手中回租这些服务器。知情者说，新的商业模式仍在商议当中，后续还可能有调整。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f5fc4c9a951fa07aedda2bb57610d0ef706f06c1fed7fd6b23c125f05f007f0?w=800&ssl=1&quality=75" alt="卢特尼克出席国会听证会 两党议员追问英伟达晶片流入中国"></div><p align="center"><em>卢特尼克出席国会听证会 两党议员追问英伟达晶片流入中国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f5fc4c9a951fa07aedda2bb57610d0ef706f06c1fed7fd6b23c125f05f007f0&q=75" alt="卢特尼克出席国会听证会 两党议员追问英伟达晶片流入中国"></div><p align="center"><em>卢特尼克出席国会听证会 两党议员追问英伟达晶片流入中国</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8030b185316e9bcc2a09ba9c65b1a48dc16b2bd93f5b18abf56ed369c35e82f1&q=75" alt="鸿海子公司涉走私英伟达高阶晶片到陆港 至少11人被收押"></div><p align="center"><em>鸿海子公司涉走私英伟达高阶晶片到陆港 至少11人被收押</em></p>
 
@@ -3000,7 +3028,7 @@ pic.twitter.com/MQBo9NCSy5
 
 *2026-12-18 21:32｜姜贵瑛*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/65e4b694195399f001a06dbb0f20b31b4da4d6ee6eb5466482d3dc374ec00990?w=800&ssl=1&quality=75" alt="随着AI技术加快网络攻击速度、扩大攻击范围，韩国政府将改变过去以定期检查和事后处罚为主的监管模式，转向常态化预防和主动防御。 （路透社）"></div><p align="center"><em>随着AI技术加快网络攻击速度、扩大攻击范围，韩国政府将改变过去以定期检查和事后处罚为主的监管模式，转向常态化预防和主动防御。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65e4b694195399f001a06dbb0f20b31b4da4d6ee6eb5466482d3dc374ec00990%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="随着AI技术加快网络攻击速度、扩大攻击范围，韩国政府将改变过去以定期检查和事后处罚为主的监管模式，转向常态化预防和主动防御。 （路透社）"></div><p align="center"><em>随着AI技术加快网络攻击速度、扩大攻击范围，韩国政府将改变过去以定期检查和事后处罚为主的监管模式，转向常态化预防和主动防御。 （路透社）</em></p>
 
 韩国 今年接获的个人信息泄露举报激增至去年全年的三倍多。为遏制日益猖獗的网络犯罪，韩国政府将从明年1月起引入自主研发的网络安全专用 人工智能 （AI） 模型，建立以AI防御AI 网络攻击 的常态化防御体系，同时拟将黑客犯罪的最高刑期提高一倍。 韩国科学技术信息通信部和个人信息保护委员会星期五（12月18日）公布《网络安全与个人信息保护综合对策》。数据显示，今年1月至11月，韩国共接获1508起个人信息泄露举报，是去年全年447起的3.4倍。 随着AI技术加快网络攻击速度、扩大攻击范围，韩国政府将改变过去以定期检查和事后处罚为主的监管模式，转向常态化预防和主动防御。 政府将在明年第一季度前，集中排查公共机构和民营企业的废弃信息资产及尚未修补的安全漏洞，并从明年1月起，在主要机构和企业引入由Naver Cloud、LG AI研究院等共同开发的网络安全专用AI模型。模型预计明年1月推出阶段性版本，7月推出最终版本。
 
@@ -3008,9 +3036,9 @@ pic.twitter.com/MQBo9NCSy5
 
 韩国政府也发布《智能眼镜个人信息保护指南》，规定智能眼镜即使没有拍摄或录音，只要利用AI分析周围环境，也须提示摄像头正在运行。政府还建议制造商设置可供周围人士辨识、不易被遮挡或关闭的提示功能。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7eac10ed15e0229462c5d06ff5da8a299871614b46912463a1925c3a13fbe892?w=800&ssl=1&quality=75" alt="韩国个人资料泄露持续蔓延 料超过100万人受影响"></div><p align="center"><em>韩国个人资料泄露持续蔓延 料超过100万人受影响</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7eac10ed15e0229462c5d06ff5da8a299871614b46912463a1925c3a13fbe892&q=75" alt="韩国个人资料泄露持续蔓延 料超过100万人受影响"></div><p align="center"><em>韩国个人资料泄露持续蔓延 料超过100万人受影响</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/619648117d8249bbc98f0639a017d691b7cd957d2706ff2fa01e5e91c2d351b8?w=800&ssl=1&quality=75" alt="韩国银行接连遭黑客攻击 李在明：疑有AI参与"></div><p align="center"><em>韩国银行接连遭黑客攻击 李在明：疑有AI参与</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F619648117d8249bbc98f0639a017d691b7cd957d2706ff2fa01e5e91c2d351b8&q=75" alt="韩国银行接连遭黑客攻击 李在明：疑有AI参与"></div><p align="center"><em>韩国银行接连遭黑客攻击 李在明：疑有AI参与</em></p>
 
 標籤：韩国、黑客、网络攻击、人工智能、AI
 
@@ -3020,7 +3048,7 @@ pic.twitter.com/MQBo9NCSy5
 
 *2026-12-18 21:20｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b3ddd4e3d318e3adc68f85443dc929f3bb8267b29e85a8a4ee3a1d1dea36ce8?w=800&ssl=1&quality=75" alt="日本北海道东部近海星期五（12月18日）发生7.2级地震，震源深度为40公里。 （日本气象厅网页截图）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b3ddd4e3d318e3adc68f85443dc929f3bb8267b29e85a8a4ee3a1d1dea36ce8%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本北海道东部近海星期五（12月18日）发生7.2级地震，震源深度为40公里。 （日本气象厅网页截图）"></div>
 
 日本北海道东部近海星期五（12月18日）发生7.2级地震，震源深度为40公里。 （日本气象厅网页截图）
 
@@ -3036,9 +3064,9 @@ pic.twitter.com/MQBo9NCSy5
 
 日本气象厅称地震乌龙警报源于防误报功能失灵
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e3299230584df5e0a591f558f9a9063af70b48555c64662e754c37b814633123?w=800&ssl=1&quality=75" alt="日本气象厅称地震乌龙警报源于防误报功能失灵"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3299230584df5e0a591f558f9a9063af70b48555c64662e754c37b814633123&q=75" alt="日本气象厅称地震乌龙警报源于防误报功能失灵"></div>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/608a43ebdeba69f1c474f77778883c8cd102906e84c465484ab59ce6ea4daff8?w=800&ssl=1&quality=75" alt="日本静冈县地震已致20余人受伤"></div><p align="center"><em>日本静冈县地震已致20余人受伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F608a43ebdeba69f1c474f77778883c8cd102906e84c465484ab59ce6ea4daff8&q=75" alt="日本静冈县地震已致20余人受伤"></div><p align="center"><em>日本静冈县地震已致20余人受伤</em></p>
 
 日本位于环太平洋火山地震带西缘，地处四大构造板块交汇处，是全球地震活动最频繁的国家之一，每年发生数百次地震，约占全球地震总数的18%。
 
@@ -3052,7 +3080,7 @@ pic.twitter.com/MQBo9NCSy5
 
 *2026-12-18 21:15｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/83a3e6167761270ca865c693df9f52efd49061f4f68f19d2cb91349d10a5db41?w=800&ssl=1&quality=75" alt="西班牙多个政府机构及企业近期接连遭遇网络攻击，包括税务局、机场运营商及电子支付平台。 （路透社）"></div><p align="center"><em>西班牙多个政府机构及企业近期接连遭遇网络攻击，包括税务局、机场运营商及电子支付平台。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83a3e6167761270ca865c693df9f52efd49061f4f68f19d2cb91349d10a5db41%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="西班牙多个政府机构及企业近期接连遭遇网络攻击，包括税务局、机场运营商及电子支付平台。 （路透社）"></div><p align="center"><em>西班牙多个政府机构及企业近期接连遭遇网络攻击，包括税务局、机场运营商及电子支付平台。 （路透社）</em></p>
 
 西班牙 多个政府机构及企业近期接连遭遇 网络攻击 ，包括税务局、机场运营商及电子支付平台，其中约50万人的银行卡资料可能外泄。
 
@@ -3062,9 +3090,9 @@ pic.twitter.com/MQBo9NCSy5
 
 西班牙税务局说，12月4日至9日期间，系统遭到大量未经授权的查询，黑客可能获取部分用户的身份资料，但未涉及财务数据。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/95e08a2a324882ff0da8cf626bceb813402deca5ebfebaa2da8a31ef532149a8?w=800&ssl=1&quality=75" alt="欧洲商用冷藏设备接连遭网络攻击 英国修复系统漏洞"></div><p align="center"><em>欧洲商用冷藏设备接连遭网络攻击 英国修复系统漏洞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F95e08a2a324882ff0da8cf626bceb813402deca5ebfebaa2da8a31ef532149a8&q=75" alt="欧洲商用冷藏设备接连遭网络攻击 英国修复系统漏洞"></div><p align="center"><em>欧洲商用冷藏设备接连遭网络攻击 英国修复系统漏洞</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f6acc45758e3365694651ae7983956da4f0899cd85e426dc3103370803a610c?w=800&ssl=1&quality=75" alt="三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄"></div><p align="center"><em>三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6acc45758e3365694651ae7983956da4f0899cd85e426dc3103370803a610c&q=75" alt="三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄"></div><p align="center"><em>三家欧洲廉航支付合作方遭网络攻击 近60万乘客资料外泄</em></p>
 
 西班牙国家器官移植组织也证实，本月11日至13日期间遭遇网络攻击，但器官捐献及移植工作未受影响。
 
@@ -3082,15 +3110,15 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 
 *2026-12-18 21:11｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c7433586f04f7a6066c4cc5154371ca48435b6c4392f490bbe3dff35158b0ba?w=800&ssl=1&quality=75" alt="巴伊卡（Eszter Bajka）今年9月乘坐超轻型飞机，带着秃鹮进行试飞，为年底的迁徙做准备。 （法新社）"></div><p align="center"><em>巴伊卡（Eszter Bajka）今年9月乘坐超轻型飞机，带着秃鹮进行试飞，为年底的迁徙做准备。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c7433586f04f7a6066c4cc5154371ca48435b6c4392f490bbe3dff35158b0ba%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="巴伊卡（Eszter Bajka）今年9月乘坐超轻型飞机，带着秃鹮进行试飞，为年底的迁徙做准备。 （法新社）"></div><p align="center"><em>巴伊卡（Eszter Bajka）今年9月乘坐超轻型飞机，带着秃鹮进行试飞，为年底的迁徙做准备。 （法新社）</em></p>
 
 （贝赫尔-德拉弗龙特拉法新电）15只北方秃鹮日前在 西班牙 展翅飞向野外，两名陪伴它们九个月的奥地利女子看着幼鸟离去，流下欣慰的眼泪。
 
 北方秃鹮（Northern bald ibis）曾因人类捕猎而在300多年前于 欧洲 灭绝。如今，野生动物保护组织Waldrappteam正致力于将这种长喙鸟重新引入欧洲，以弥补当年的过错。 25岁的巴伊卡和26岁的生态学家蒂尔格从幼鸟孵化起便悉心照料它们，亲手喂食、陪玩、拥抱和交谈，帮助它们建立对人类的亲近感。 两人过后引导鸟儿初次试飞，经过多月的培训后才乘坐超轻型飞机，带领它们首次迁徙，飞往西班牙南部。 这趟为期六周的长途跋涉并非事事都按计划进行。鸟儿每天飞行100至180公里，飞多远全看心情，部分鸟儿还曾脱队或迷路。 12月初抵达西班牙南部时，15只秃鹮已准备好独立生活，预计明年春天再自行飞回北欧。 告别时，巴伊卡和蒂尔格都深感骄傲与不舍，但蒂尔格说，她仍愿意再次参与这项计划：“能帮助恢复人类曾经毁掉的事物，感觉真好。”
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4a7bb67ff60c2af8049cfc3738cb6caa06e4bbfbfef2c38b5c4f4689700dbeb6?w=800&ssl=1&quality=75" alt="世界最长寿陆地动物 194岁象龟奇特基因或助人类抗衰老"></div><p align="center"><em>世界最长寿陆地动物 194岁象龟奇特基因或助人类抗衰老</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4a7bb67ff60c2af8049cfc3738cb6caa06e4bbfbfef2c38b5c4f4689700dbeb6&q=75" alt="世界最长寿陆地动物 194岁象龟奇特基因或助人类抗衰老"></div><p align="center"><em>世界最长寿陆地动物 194岁象龟奇特基因或助人类抗衰老</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b912d7f61557974dbfaacab00364e32247008e780a95b24761932c0a210633b9?w=800&ssl=1&quality=70" alt="印尼野火威胁濒危动物 红毛猩猩、苏门答腊象、长鼻猴接连遭殃"></div><p align="center"><em>印尼野火威胁濒危动物 红毛猩猩、苏门答腊象、长鼻猴接连遭殃</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb912d7f61557974dbfaacab00364e32247008e780a95b24761932c0a210633b9&q=60" alt="印尼野火威胁濒危动物 红毛猩猩、苏门答腊象、长鼻猴接连遭殃"></div><p align="center"><em>印尼野火威胁濒危动物 红毛猩猩、苏门答腊象、长鼻猴接连遭殃</em></p>
 
 標籤：奥地利、西班牙、濒危动物
 
@@ -3104,7 +3132,7 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 
 伊朗东部清真寺附近发生枪击案 两死10伤
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/19981117a750ca7d3f0f0fc04f8783000c11c84ee33e38fff14ea85b2b13bbba?w=800&ssl=1&quality=75" alt="伊朗东部南呼罗珊省星期五（12月18日）发生枪击事件，造成两人死亡、10人受伤，嫌犯已被捕。 （示意图/档案照片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19981117a750ca7d3f0f0fc04f8783000c11c84ee33e38fff14ea85b2b13bbba%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="伊朗东部南呼罗珊省星期五（12月18日）发生枪击事件，造成两人死亡、10人受伤，嫌犯已被捕。 （示意图/档案照片）"></div>
 
 伊朗东部南呼罗珊省星期五（12月18日）发生枪击事件，造成两人死亡、10人受伤，嫌犯已被捕。 （示意图/档案照片）
 
@@ -3118,11 +3146,11 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 
 伊朗实施严格的枪械管制措施，大规模枪击事件并不常见。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eb95ea8e06892fdfe906626831192a88c92092e7bb23ebd23943bf20ba4c005c?w=800&ssl=1&quality=75" alt="过度耗能遭罚 伊朗最大商场被断天然气"></div><p align="center"><em>过度耗能遭罚 伊朗最大商场被断天然气</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb95ea8e06892fdfe906626831192a88c92092e7bb23ebd23943bf20ba4c005c&q=75" alt="过度耗能遭罚 伊朗最大商场被断天然气"></div><p align="center"><em>过度耗能遭罚 伊朗最大商场被断天然气</em></p>
 
 伊朗圣城发生致命枪击 距哈梅内伊安葬地仅17公里
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/064b6fb14fd2a9eeec5112958458d0f6a7e421e5cda83943cd2856951b8328ba?w=800&ssl=1&quality=75" alt="伊朗圣城发生致命枪击 距哈梅内伊安葬地仅17公里"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F064b6fb14fd2a9eeec5112958458d0f6a7e421e5cda83943cd2856951b8328ba&q=75" alt="伊朗圣城发生致命枪击 距哈梅内伊安葬地仅17公里"></div>
 
 上个月，毗邻南呼罗珊省的锡斯坦－俾路支斯坦省发生枪击事件，一名逊尼派穆斯林教士遭枪杀。这个地区长期发生伊朗安全部队与包括分离主义组织在内的武装团体之间的冲突。
 
@@ -3138,15 +3166,15 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 
 *2026-12-18 20:44｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3cc721aaaaed13adbd9c0844e09149236f46fc0542857c3e19a7fa44f56c7bd9?w=800&ssl=1&quality=75" alt="专家警告，生育率下降、移民限制和驱逐出境人数增加，可能导致美国人口逐年减少。 （法新社）"></div><p align="center"><em>专家警告，生育率下降、移民限制和驱逐出境人数增加，可能导致美国人口逐年减少。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3cc721aaaaed13adbd9c0844e09149236f46fc0542857c3e19a7fa44f56c7bd9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="专家警告，生育率下降、移民限制和驱逐出境人数增加，可能导致美国人口逐年减少。 （法新社）"></div><p align="center"><em>专家警告，生育率下降、移民限制和驱逐出境人数增加，可能导致美国人口逐年减少。 （法新社）</em></p>
 
 （华盛顿综合电）最新数据显示， 美国 迁出人口72年来首次超过迁入人口，导致全国人口总体增速放缓。 美国人口普查局星期四（12月17日）发布的数据显示，2025年7月至2026年7月，美国人口增加50万7881人，增幅仅为0.15%。这一增幅还不到前一年增加180万人口的三分之一，增长速度甚至低于冠病疫情期间。 美国2024年的净移民达到270万人的高峰，但随着特朗普政府强硬打击 移民 ，这一数字去年急剧下降至130万人，今年更首次转为负数。 人口普查局在声明中说：“由于离开的人数超过迁入的人数，美国的国际净移民数转为负值，净流出达2万8344人，这是数十年来的首次。” 长期以来，移民流入有助于抵消生育率下降的影响，但美国总统特朗普过去两年采取的强硬移民管控措施导致被驱逐出境的人数增加，也让有意移民美国的人望而却步。
 
 智库移民政策研究所10月发布的报告显示，特朗普第二任期的18个月里，美国国土安全部监督执行了近100万起驱逐出境行动。 一些专家警告，生育率下降、移民限制和驱逐出境人数增加，可能导致美国人口逐年减少。 美国保守派智库美国企业研究所（AEI）高级研究员维格说，人口不再增长，“意味着创新可能减少，新企业数量也会减少，整体经济活力将下降”。他说：“我们的许多成就都得益于高技能移民。” 人口普查局预测，2027年美国人口增长将进一步放缓，接下来12个月仅增加17万9000人，增幅为0.05%。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/737aec3d926de89f44be0e68d5d428203c1ea17f3e3c4337a371668056980f22?w=800&ssl=1&quality=75" alt="报告：美国秘密协议驱逐2.5万人至第三国"></div><p align="center"><em>报告：美国秘密协议驱逐2.5万人至第三国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F737aec3d926de89f44be0e68d5d428203c1ea17f3e3c4337a371668056980f22&q=75" alt="报告：美国秘密协议驱逐2.5万人至第三国"></div><p align="center"><em>报告：美国秘密协议驱逐2.5万人至第三国</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ea2c6555aad3178e095666555db8243919dd3b9f6780e07b75f8f7116705c568?w=800&ssl=1&quality=75" alt="特朗普收紧移民政策 美国人口今年或首次下滑"></div><p align="center"><em>特朗普收紧移民政策 美国人口今年或首次下滑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea2c6555aad3178e095666555db8243919dd3b9f6780e07b75f8f7116705c568&q=75" alt="特朗普收紧移民政策 美国人口今年或首次下滑"></div><p align="center"><em>特朗普收紧移民政策 美国人口今年或首次下滑</em></p>
 
 標籤：人口、美国、特朗普、移民政策
 
@@ -3156,7 +3184,7 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 
 *2026-12-18 19:30｜联合早报*
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/29d6ea486e67b19820d1ea58c5a6c4181ffaffa9285a84aa92861dd0ea119775?w=800&ssl=1&quality=75" alt="一名示威者星期四（12月17日）在国会大厦高举标语牌，要求公开所有的爱泼斯坦文件。 （路透社）"></div><p align="center"><em>一名示威者星期四（12月17日）在国会大厦高举标语牌，要求公开所有的爱泼斯坦文件。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29d6ea486e67b19820d1ea58c5a6c4181ffaffa9285a84aa92861dd0ea119775%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="一名示威者星期四（12月17日）在国会大厦高举标语牌，要求公开所有的爱泼斯坦文件。 （路透社）"></div><p align="center"><em>一名示威者星期四（12月17日）在国会大厦高举标语牌，要求公开所有的爱泼斯坦文件。 （路透社）</em></p>
 
 （华盛顿综合电）美国国会以压倒性多数票，推翻总统 特朗普 对爱泼斯坦相关法案的否决。共和党人倒戈与民主党人联手，让政治影响力下滑的特朗普再遭重创。
 
@@ -3168,9 +3196,9 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 
 在国会推翻他的否决后，特朗普说这个结果并不令人意外，并坚称自己没有什么可隐瞒的。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8aa1eb683e7f8c3871b63dc09635111785900431491200800418efe58b4b9c64?w=800&ssl=1&quality=75" alt="爱泼斯坦要求死后勿销毁精子 生前曾希望广泛传播DNA"></div><p align="center"><em>爱泼斯坦要求死后勿销毁精子 生前曾希望广泛传播DNA</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8aa1eb683e7f8c3871b63dc09635111785900431491200800418efe58b4b9c64&q=75" alt="爱泼斯坦要求死后勿销毁精子 生前曾希望广泛传播DNA"></div><p align="center"><em>爱泼斯坦要求死后勿销毁精子 生前曾希望广泛传播DNA</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8fdbacab0f4f158bffaaa31567a3b9626e917e1d4861c0f18647bbf0b1f5e43?w=800&ssl=1&quality=75" alt="英媒：涉爱泼斯坦案被捕 英前王子安德鲁起诉警方"></div><p align="center"><em>英媒：涉爱泼斯坦案被捕 英前王子安德鲁起诉警方</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8fdbacab0f4f158bffaaa31567a3b9626e917e1d4861c0f18647bbf0b1f5e43&q=75" alt="英媒：涉爱泼斯坦案被捕 英前王子安德鲁起诉警方"></div><p align="center"><em>英媒：涉爱泼斯坦案被捕 英前王子安德鲁起诉警方</em></p>
 
 不过路透社与益普索（Ipsos）的民调显示，75%美国人（包括66%共和党人）认为，联邦政府正在隐瞒有关爱泼斯坦“客户”的信息。
 
@@ -3289,35 +3317,3 @@ Redsys一名高管在社交媒体发文说，公司已于事发当天成功化�
 犹太社区领导人则说，他们将花时间考虑报告的结论，但指出报告显示澳洲社会的各个领域都需要采取行动，而且“要扭转反犹太主义抬头之势，需要更广泛的文化变革”。
 
 標籤：澳大利亚、枪击案、犹太、威胁、袭击
-
-
----
-### 英首相拟废除上议院 白金汉宫罕见就政府政策表态
-
-*2026-12-18 17:41｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe823bac49a8833efb0b5f1874b99a5d578eab00ef3f3865223a65d3765a9cbea%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英国首相伯纳姆星期四（12月17日）出人意料地宣布改革计划后，白金汉宫罕见地就政府政策表态，指王室将与政府就此展开磋商。 （法新社）"></div><p align="center"><em>英国首相伯纳姆星期四（12月17日）出人意料地宣布改革计划后，白金汉宫罕见地就政府政策表态，指王室将与政府就此展开磋商。 （法新社）</em></p>
-
-英国 首相伯纳姆计划废除国会上议院，以民选参议院取而代之。他表明将与英国国王查尔斯三世及各政党合作，推动这项改革。这可能是英国数百年来最重大的宪政改革之一。
-
-路透社报道，伯纳姆星期四（12月17日）出人意料地宣布改革计划后，白金汉宫罕见地就政府政策表态，指王室将与政府就此展开磋商。
-
-伯纳姆星期五（18日）接受英国广播公司（BBC）采访时透露，初步设想是将新参议院的议席数量减至现有上议院约800席的一半。
-
-他说：“我希望与其他政党展开磋商。我们会谨慎行事。”
-
-他也表明将与白金汉宫密切合作，并充分考虑王室的关切。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9ffb2b92605fe3c838d71a1ddede4c037934a011e9d9000a47b568f625960ac&q=75" alt="英国拟改革BBC收费制度 所有家庭须缴费"></div><p align="center"><em>英国拟改革BBC收费制度 所有家庭须缴费</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93679bc16e0385377f18ac0aefe941377b31d7bbf5783d9b68e56757d37f1f86&q=75" alt="国会报告：英国无法在1000天内做好战争准备"></div><p align="center"><em>国会报告：英国无法在1000天内做好战争准备</em></p>
-
-白金汉宫发言人此前说，与政府的磋商将涉及国会两院未来的关系，以及如何保留上议院在议员经验和立法审查方面的现有优势。
-
-英国主要反对党保守党则批评伯纳姆的计划是“肆意破坏宪政制度”。
-
-英国上议院是全球规模第二大的立法机构，仅次于中国全国人民代表大会，其议员并非经民选产生。
-
-数十年来，英国多名政治人物批评上议院已不合时宜，并呼吁进行全面改革，但由于各方始终无法就替代机制达成共识，改革计划一直停滞不前。
-
-標籤：英国、首相、皇室、国会、改革

@@ -1,3 +1,109 @@
+### 美媒：美军高层正制定古巴军事打击方案
+
+*2026-12-19 08:48｜8world*
+
+摘要：据CNN报道，美国军方高层本周讨论可能对古巴采取军事行动，但目标和时间仍不明确。
+
+方案目前主要涉及特种部队；美国战争部以行动安全为由拒绝评论。
+
+CNN称，美军运输机飞抵关塔那摩湾基地次数近几周增至近三倍；古巴誓言若遭军事行动将反击。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F18%2F2026-05-14t172654z_162330770_rc229lauheir_rtrmadp_3_cuba-crisis-blackouts.jpg%3Fitok%3DLkrbP-Dy&q=75" alt="古巴。（图：路透社）"></div><p align="center"><em>古巴。（图：路透社）</em></p>
+
+据报道，美国军方高层正在为美国可能对古巴采取军事行动制定方案，但行动的目标和时间仍不明确。
+
+《美国有线电视新闻网CNN》引述三名现任和一名前任美国官员的话说，美国战争部高层这个星期同美军南方司令部和联合特种作战司令部的负责人举行会议，讨论可能对古巴采取的军事行动。
+
+有关讨论高度保密，目前的方案主要涉及动用特种部队，但可能随着行动目标的改变而调整。
+
+美国战争部针对询问作出回应时，以行动安全为由，拒绝评论假设性情况或未来的军事行动。
+
+CNN分析飞行数据后发现，美军运输机飞抵古巴关塔那摩湾基地的次数，近几个星期增加到原来的近三倍。
+
+特朗普政府过去一年不断加大对古巴的经济和能源制裁力度，也多次提出采取军事行动的可能性，试图迫使古巴政府作出改变。
+
+古巴国民议会前天（17日）发表声明，誓言一旦美国发动军事行动，古巴将全力反击。
+
+標籤：美国军方、古巴、军事行动、Cuba
+
+
+---
+### 日本北海道东部外海发生7.4级地震 再发生强震风险升高
+
+*2026-12-19 08:35｜8world*
+
+摘要：日本北海道东部外海18日晚发生7.4级地震，震源深度52公里，无海啸风险。
+
+日本气象厅警告，北海道根室外海至东北部三陆外海一带再发生大地震风险升高。
+
+当局吁北海道至千叶县七个都道县民众未来一周提高警惕；新加坡驻东京大使馆提醒在日国人留意消息。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073012.png%3Fitok%3D2SwSnkNd&q=75" alt="日本北海道东部外海发生地震.（图：共同网）"></div>
+
+日本北海道东部外海发生地震.（图：共同网）
+
+日本北海道东部外海发生7.4级地震，我国驻东京大使馆呼吁在日本的新加坡人密切留意最新消息。日本气象厅也警告，当地再发生大地震的风险升高。
+
+我国驻东京大使馆在社交网站Facebook发文，提醒在日本有需要寻求领事援助的国人，同大使馆联系。
+
+日本《共同社》报道，日本气象厅今天（19日）凌晨将当地时间昨晚9点55分发生的地震震级，从原本的7.2级上调到7.4级，震源深度也从40公里修正为52公里。地震没有引发海啸的危险。
+
+气象厅也发布后续地震警报，指从北海道根室外海到日本东北部三陆外海一带，发生大地震的风险升高。
+
+当局呼吁从北海道到千叶县的七个都道县的民众，在未来一个星期提高警惕，做好随时撤离的准备。
+
+气象厅估计，当地未来七天发生8级或以上地震的概率，已从平时的千分之一提高到百分之一。
+
+北海道警方表示，截至昨晚，没有接到任何伤亡报告。
+
+標籤：日本北海道、大地震、日本气象厅、Japan earthquake、Hokkaido
+
+
+---
+### 特朗普：预计明年安排同金正恩举行会晤
+
+*2026-12-19 08:14｜8world*
+
+美国总统特朗普表示，预计明年将安排同朝鲜领导人金正恩举行会晤。《路透社》报道，特朗普昨天（18日）同韩国总统李在明举行会晤时告诉记者，他同金正恩的关系非常好，预计双方会在明年某个时候举行会晤。他也希望韩朝双方能够展开对话。朝鲜驻联合国代表团还未回应特朗普的言论。特朗普一直寻求恢复同金正恩的对话。他在首个总统任期内，曾在2018年和2019年三次同金正恩会晤，但双方最终因为美国要求朝鲜放弃核武器，导致谈判破裂。报道指出，金正恩在特朗普首个任期时，寻求美国放宽制裁；然而，近年来，朝鲜同中国和俄罗斯的关系日益密切，贸易往来的扩大也带动了朝鲜的经济发展，因此，金正恩如今对会晤的意愿可能较低。
+
+摘要：特朗普表示，预计明年将同朝鲜领导人金正恩会晤。
+
+特朗普18日会见韩国总统李在明时说，他同金正恩关系良好，并希望韩朝展开对话。
+
+朝鲜未回应；报道指朝鲜近年同中俄关系更密切，金正恩会晤意愿可能较低。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F63736.PNG%3Fitok%3D5YaDOULP&q=75" alt="资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis"></div><p align="center"><em>资料照片：美国总统特朗普和朝鲜领袖金正恩 图: REUTERS/Leah Millis</em></p>
+
+资料照片：美国总统特朗普和朝鲜领袖金正恩
+
+图: REUTERS/Leah Millis
+
+美国总统特朗普表示，预计明年将安排同朝鲜领导人金正恩举行会晤。
+
+《路透社》报道，特朗普昨天（18日）同韩国总统李在明举行会晤时告诉记者，他同金正恩的关系非常好，预计双方会在明年某个时候举行会晤。
+
+朝鲜驻联合国代表团还未回应特朗普的言论。
+
+特朗普一直寻求恢复同金正恩的对话。他在首个总统任期内，曾在2018年和2019年三次同金正恩会晤，但双方最终因为美国要求朝鲜放弃核武器，导致谈判破裂。
+
+报道指出，金正恩在特朗普首个任期时，寻求美国放宽制裁；然而，近年来，朝鲜同中国和俄罗斯的关系日益密切，贸易往来的扩大也带动了朝鲜的经济发展，因此，金正恩如今对会晤的意愿可能较低。
+
+標籤：特朗普、金正恩、会晤、kim jung un
+
+
+---
 ### 美国将全球47个实体列入出口管制名单 包括超速国际印尼分公司
 
 *2026-12-19 08:08｜8world*
@@ -12,7 +118,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/11/t4iycqsoivldjjeylmbvdy2sbu-ezgif.com-avif-to-png-converter.png?w=800&ssl=1&quality=75" alt="美国商务部。（图：路透社）"></div><p align="center"><em>美国商务部。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F11%2Ft4iycqsoivldjjeylmbvdy2sbu-ezgif.com-avif-to-png-converter.png%3Fitok%3DDVaKAFGn&q=75" alt="美国商务部。（图：路透社）"></div><p align="center"><em>美国商务部。（图：路透社）</em></p>
 
 美国商务部将全球47个实体列入出口管制名单，包括卷入晶片巨头英伟达风波的云端计算服务供应商超速国际Megaspeed的印度尼西亚分公司。
 
@@ -42,7 +148,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/scammers%20bts%20concert%20tickets.jpg?w=800&ssl=1&quality=75" alt="骗子利用视频通话的屏幕共享功能，盗取防弹少年团演唱会门票。（图：新加坡警察部队）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscammers%2520bts%2520concert%2520tickets.jpg%3Fitok%3DCtaAcXKD&q=75" alt="骗子利用视频通话的屏幕共享功能，盗取防弹少年团演唱会门票。（图：新加坡警察部队）"></div>
 
 骗子利用视频通话的屏幕共享功能，盗取防弹少年团演唱会门票。（图：新加坡警察部队）
 
@@ -56,7 +162,7 @@
 
 骗子利用屏幕共享功能 盗取BTS演唱会门票
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/scamshield_bts_concert_tickets.png?w=800&ssl=1&quality=75" alt="骗子利用屏幕共享功能 盗取BTS演唱会门票"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscamshield_bts_concert_tickets.png%3Fitok%3D2nx8XI9I&q=75" alt="骗子利用屏幕共享功能 盗取BTS演唱会门票"></div>
 
 標籤：警方、新加坡警察部队、防弹少年团、BTS、ticketmaster
 
@@ -76,7 +182,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/Screenshot%202026-12-05%20073011_0.png?w=800&ssl=1&quality=75" alt="以色列军队。（图：美联社）"></div><p align="center"><em>以色列军队。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2FScreenshot%25202026-12-05%2520073011_0.png%3Fitok%3DZd0n3QTw&q=75" alt="以色列军队。（图：美联社）"></div><p align="center"><em>以色列军队。（图：美联社）</em></p>
 
 以色列新任总理艾森科特表示，以军将在卡萨地带驻扎很长一段时间，因为持续超过三年的战事，至今仍未达到瓦解巴勒斯坦武装组织哈马斯的目标。
 
@@ -106,7 +212,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/937799132_1623431393148818_5270156726800205620_n.jpg?w=800&ssl=1&quality=75" alt="少年旅过去两天在Facebook发文，表示目前仍需要更多人手，以确保食品礼包能及时送到有需要的家庭手中。（图：Facebook/The Boys' Brigade Share-a-Gift）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F937799132_1623431393148818_5270156726800205620_n.jpg%3Fitok%3D_6CsgZdv&q=75" alt="少年旅过去两天在Facebook发文，表示目前仍需要更多人手，以确保食品礼包能及时送到有需要的家庭手中。（图：Facebook/The Boys' Brigade Share-a-Gift）"></div>
 
 少年旅过去两天在Facebook发文，表示目前仍需要更多人手，以确保食品礼包能及时送到有需要的家庭手中。（图：Facebook/The Boys' Brigade Share-a-Gift）
 
@@ -136,7 +242,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/Screenshot%202026-12-05%20073011.png?w=800&ssl=1&quality=75" alt="大批民众出席梁杰财的葬礼。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2FScreenshot%25202026-12-05%2520073011.png%3Fitok%3Dh8orwUKB&q=75" alt="大批民众出席梁杰财的葬礼。（图：法新社）"></div>
 
 大批民众出席梁杰财的葬礼。（图：法新社）
 
@@ -172,7 +278,7 @@ Chinese chef subway murder
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-05_073011.png?w=800&ssl=1&quality=75" alt="连接俄罗斯和克里米亚半岛的大桥。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-05_073011.png%3Fitok%3Dg10JWX1U&q=75" alt="连接俄罗斯和克里米亚半岛的大桥。（图：路透社）"></div>
 
 连接俄罗斯和克里米亚半岛的大桥。（图：路透社）
 
@@ -208,7 +314,7 @@ Chinese chef subway murder
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/12/istock-1451753827.jpg?w=800&ssl=1&quality=75" alt="美国华尔街。（图：iStock）"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F12%2Fistock-1451753827.jpg%3Fitok%3DRdx8DXjF&q=75" alt="美国华尔街。（图：iStock）"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
 
 美国华尔街股市在非必需消费品类股领涨的带动下，连续第三个交易日上扬，但美光科技（Micron）股价下跌，抑制了半导体类股的涨幅。
 
@@ -236,7 +342,7 @@ Chinese chef subway murder
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/car_on_fire.jpeg?w=800&ssl=1&quality=75" alt="一辆汽车在快速公路上起火燃烧。（图：fb/Farizatul Firdaus）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcar_on_fire.jpeg%3Fitok%3DOvO7260d&q=75" alt="一辆汽车在快速公路上起火燃烧。（图：fb/Farizatul Firdaus）"></div>
 
 一辆汽车在快速公路上起火燃烧。（图：fb/Farizatul Firdaus）
 
@@ -271,120 +377,6 @@ Chinese chef subway murder
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2Fscreenshot-2026-11-05-163724.png%3Fitok%3DezbklNG4&q=75" alt="圣诞节和元旦假期 兀兰和大士关卡料持续拥堵"></div>
 
 標籤：兀兰关卡、大士关卡、通关时间、ica、Checkpoint
-
-
----
-### 受美国限晶措施冲击 本地三大银行市值蒸发570亿元
-
-*2026-12-18 23:18｜8world*
-
-摘要：美国收紧晶片出口限制，引发市场对本地银行数据中心贷款风险的担忧，三大银行的市值自11月中旬以来共蒸发440亿美元（约570亿新元）。
-
-银行股大幅下挫，导致海峡时报指数濒临熊市，有分析师认为抛售压力可能持续到明年初。
-
-不过，也有分析师认为，相关贷款风险仍在可控范围内，银行股下跌反而带来投资机会。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F08%2Fscreenshot_2026-10-08_230848.png%3Fitok%3DWnWIlk-v&q=75" alt="本地三大银行 。（图：CNA/Jeremy Long）"></div>
-
-本地三大银行 。（图：CNA/Jeremy Long）
-
-美国收紧晶片出口限制，引发投资者的担心，特别是本地银行向东南亚数据中心开发商发放贷款的风险。三大银行市值自11月中旬以来，已蒸发超过570亿元。
-
-自11月18日以来，星展集团股价已下跌约11.41%、华侨银行下跌约11.17%、大华银行下跌约7.25%。
-
-三大银行股价齐齐下滑，这也导致海峡时报指数濒临熊市。
-
-今天（18日）闭市时，三大银行股价起落参半。星展集团下跌0.44%，报59.30元；华侨银行上涨0.66%，报24.34元；大华银行上涨0.78%，报33.51元。
-
-根据彭博社的报道，本地三大银行此前是东南亚数据中心蓬勃发展的主要受惠者，也是为数据中心相关企业牵头安排最多银团贷款的银行。
-
-花旗集团分析师指出，从2024年1月至2026年8月的高峰，本地银行股的市盈率上涨超过一倍。 如今银行股遭抛售，标志着过去的强劲走势出现逆转。
-
-分析师也认为，随着投资者重新评估银行的盈利前景，抛售压力可能持续到明年初。
-
-不过，摩根士丹利（Morgan Stanley）分析师认为，美国晶片出口限制对东南亚和香港银行构成的风险仍在可控范围内。
-
-数据显示，数据中心贷款占星展银行和大华银行贷款总额的比重不到2%，华侨银行则约为3%。
-
-华侨银行表示，绝大部分数据中心相关风险敞口涉及美国超大规模云服务供应商。星展银行则预计，正在筹备的融资项目不会受到显著影响。
-
-不过，摩根大通认为，随着股息收益率提高，风险与回报的关系也变得更具吸引力，这轮抛售带来了投资机会。
-
-標籤：星展银行、DBS、大华银行、UOB、华侨银行、OCBC、市值蒸发
-
-
----
-### 泰国20岁女学生疑遭勒毙砸头惨死
-
-*2026-12-18 23:07｜8world*
-
-摘要：泰国呵叻府20岁女学院生17日晚被发现陈尸住处，警方朝谋杀案调查。
-
-死者头部多处受伤、颈部有疑似勒痕；警方18日传召3名附近居民问话，并采集相关人士DNA比对。
-
-案发街道无闭路电视，警方正扩大调阅附近道路监控；有邻居称案发凌晨曾听见两声尖叫。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fwhatsapp_image_2026-12-18_at_23.06.55.jpeg%3Fitok%3Dw-KmcltL&q=75" alt="泰国20岁女学生惨遭虐杀。（图：KhaoSod/Prasit Tangprasert）"></div>
-
-泰国20岁女学生惨遭虐杀。（图：KhaoSod/Prasit Tangprasert）
-
-泰国呵叻府一名20岁女学院生在住处遭人残忍杀害，其头部有多处被砸伤口，颈部也留下疑似被勒的痕迹。
-
-KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰号“Ice”，就读丹坤托县一所职业学院一年级。
-
-她在昨天（17日）晚上被发现陈尸在住处，警方目前以谋杀案方向调查。
-
-警方今天（18日）传召三名住在案发地点附近的居民到警局问话，法证人员也到住宅及周边搜证，寻找可能与案件有关的物品。
-
-警方已对包括嫌疑人在内的相关人士采集DNA样本，以便与现场证据比对，目前尚未确认凶手身分。
-
-由于案发街道没有安装闭路电视，调查人员正扩大调阅附近道路的监控画面，追查可疑人物和汽车。
-
-死者23岁的表姐透露，她接获邻居通知后赶到现场，看到表妹遗体时悲痛不已。
-
-她形容死者性格温和、待人友善，希望警方尽快逮捕凶手，查明杀人动机。
-
-当地居民也表示，命案发生后，尤其家中有女儿的家庭都感到不安。
-
-一名 52 岁邻居说，案发当晚凌晨约 1 点，曾先后听见两声尖叫，相隔约两三分钟。当时他曾外出查看，但未发现异常便以为自己听错，如今怀疑尖叫声可能与命案有关。
-
-標籤：谋杀、murder、虐杀、勒颈、砸破头、strangled、hit in the head、death、少女、20岁
-
-
----
-### 拒接待外国食客惹议 日本餐馆店主发帖称收死亡恐吓
-
-*2026-12-18 23:43｜8world*
-
-摘要：日本熊本市一名螃蟹料理餐馆店主称收到死亡恐吓；他此前因表示拒绝接待部分外国游客引发争议。
-
-店主18日在Instagram公开恐吓留言截图，称自己非常害怕，甚至不敢待在家里。
-
-网民促他报警；但目前无法确认他是否已报警，也无法单凭截图证实威胁者身份和动机。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1812japan.jpeg%3Fitok%3DYnIgoko7&q=75" alt="店主在社媒发文称接到死亡恐吓。（图：Instagram/ @matsuba60）"></div>
-
-店主在社媒发文称接到死亡恐吓。（图：Instagram/ @matsuba60）
-
-近期因表示拒绝接待部分外国游客而引发争议的日本熊本市螃蟹料理餐馆店主，在社媒发帖称收到死亡恐吓，并表示对方扬言要杀害他。
-
-他在帖中以日文说自己因此感到害怕，并且向警方求助。店主星期五（18日）在Instagram帖文中附上截图，截图中显示一名网民留言写道：“死亡，就是你将收到的圣诞礼物。”另一则留言则恐吓说：“要是让我知道你住在哪里，我就杀了你。”店主发文称，自己非常害怕，甚至不敢待在家里。
-
-相关帖文引起网民关注，有人认为有关威胁已经超出言论争议的底线，劝他立即报警。然而，根据店主公开的帖文及截图，目前无法确认他是否已报警，也无法单凭截图证实威者的身份和动机。
-
-標籤：熊本市、拒绝招待、死亡恐吓、报警、Kumamoto
 
 
 ---
@@ -427,12 +419,6 @@ KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰
 ### 遇骗子就施“闪身步” 移民局借魔性舞步教公众防诈骗
 
 *2026-12-18 22:57｜8world*
-
-摘要：[x] 简体 繁体
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fwhatsapp_image_2026-12-18_at_11.03.47_pm.jpeg%3Fitok%3DL2qfZpAi&q=75" alt="移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民与关卡局）"></div>
 
@@ -747,6 +733,48 @@ Linus则表示，一起打电玩让他和祖父有更多交流的机会，两人
 政府一直致力于协助吸食者接受康复辅导。不过，有戒瘾辅导员指出，康复不仅仅意味着戒断，也包括帮助成瘾者重新培养健康的生活习惯，重拾以往的兴趣。 关爱之家瘾症康复与教育中心戒瘾辅导员兼项目主管马玉银表示，辅导员会尝试了解受辅导者过去喜欢的活动，并鼓励他们重新尝试这些因成瘾而逐渐放弃的活动。 “有些人也因此重拾以往的兴趣。比如有些人以前喜欢踢足球，重新尝试后又爱上了这项运动。” 数据显示，今年首三个季度，每季约有2500人因吸食电子烟被查获并受到处罚。在被查获的违规者当中，近四分之一是重犯者。
 
 標籤：依托咪酯、电子烟、kpods、Etomidate、vape
+
+
+---
+### 泰国20岁女学生疑遭勒毙砸头惨死
+
+*2026-12-18 23:07｜8world*
+
+摘要：泰国呵叻府20岁女学院生17日晚被发现陈尸住处，警方朝谋杀案调查。
+
+死者头部多处受伤、颈部有疑似勒痕；警方18日传召3名附近居民问话，并采集相关人士DNA比对。
+
+案发街道无闭路电视，警方正扩大调阅附近道路监控；有邻居称案发凌晨曾听见两声尖叫。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fwhatsapp_image_2026-12-18_at_23.06.55.jpeg%3Fitok%3Dw-KmcltL&q=75" alt="泰国20岁女学生惨遭虐杀。（图：KhaoSod/Prasit Tangprasert）"></div>
+
+泰国20岁女学生惨遭虐杀。（图：KhaoSod/Prasit Tangprasert）
+
+泰国呵叻府一名20岁女学院生在住处遭人残忍杀害，其头部有多处被砸伤口，颈部也留下疑似被勒的痕迹。
+
+KhaoSod及曼谷邮报报道，死者是20岁的阿丽莎拉（Aritsara），绰号“Ice”，就读丹坤托县一所职业学院一年级。
+
+她在昨天（17日）晚上被发现陈尸在住处，警方目前以谋杀案方向调查。
+
+警方今天（18日）传召三名住在案发地点附近的居民到警局问话，法证人员也到住宅及周边搜证，寻找可能与案件有关的物品。
+
+警方已对包括嫌疑人在内的相关人士采集DNA样本，以便与现场证据比对，目前尚未确认凶手身分。
+
+由于案发街道没有安装闭路电视，调查人员正扩大调阅附近道路的监控画面，追查可疑人物和汽车。
+
+死者23岁的表姐透露，她接获邻居通知后赶到现场，看到表妹遗体时悲痛不已。
+
+她形容死者性格温和、待人友善，希望警方尽快逮捕凶手，查明杀人动机。
+
+当地居民也表示，命案发生后，尤其家中有女儿的家庭都感到不安。
+
+一名 52 岁邻居说，案发当晚凌晨约 1 点，曾先后听见两声尖叫，相隔约两三分钟。当时他曾外出查看，但未发现异常便以为自己听错，如今怀疑尖叫声可能与命案有关。
+
+標籤：谋杀、murder、虐杀、勒颈、砸破头、strangled、hit in the head、death、少女、20岁
 
 
 ---
@@ -1098,6 +1126,54 @@ securities trading accounts
 
 
 ---
+### 特朗普：若贸易逆差问题未达成协议 美国将从韩国撤军
+
+*2026-12-19 08:53｜8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_183447.png%3Fitok%3DPq15KCml&q=75" alt="美国总统特朗普。（图：美联社）"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
+
+美国总统特朗普警告，如果美国和韩国无法就解决美国对韩国的贸易逆差问题达成协议，美国将从韩国撤军。
+
+《彭博社》报道，特朗普昨天（18日）在佛罗里达州海湖庄园同到访的韩国总统李在明举行会晤时表示，美国不能一方面对韩国存在贸易逆差，另一方面又承担保护韩国的军事开支，因为这在经济上说不通。他希望双方能达成协议，否则美军就必须撤离。
+
+李在明则表示，韩国的目标是将国防开支提高到国内生产总值的3.5%。他也强调，韩国致力于加强自身防卫。
+
+美国目前在韩国驻扎大约2万8500名军人。特朗普去年已向韩国施压，要求韩方承担更多驻军费用。今年8月，他也下令缩减美韩联合军事演习的规模。
+
+贸易方面，美国上个月提议对韩国产品征收15%的关税，并以韩国制造业涉嫌产能过剩为由，可能将税率提高到25%，引起韩方反对。
+
+標籤：特朗普、美韩、贸易逆差、撤军、trade deficit
+
+
+---
+### 拒接待外国食客惹议 日本餐馆店主发帖称收死亡恐吓
+
+*2026-12-18 23:43｜8world*
+
+摘要：日本熊本市一名螃蟹料理餐馆店主称收到死亡恐吓；他此前因表示拒绝接待部分外国游客引发争议。
+
+店主18日在Instagram公开恐吓留言截图，称自己非常害怕，甚至不敢待在家里。
+
+网民促他报警；但目前无法确认他是否已报警，也无法单凭截图证实威胁者身份和动机。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1812japan.jpeg%3Fitok%3DYnIgoko7&q=75" alt="店主在社媒发文称接到死亡恐吓。（图：Instagram/ @matsuba60）"></div>
+
+店主在社媒发文称接到死亡恐吓。（图：Instagram/ @matsuba60）
+
+近期因表示拒绝接待部分外国游客而引发争议的日本熊本市螃蟹料理餐馆店主，在社媒发帖称收到死亡恐吓，并表示对方扬言要杀害他。
+
+他在帖中以日文说自己因此感到害怕，并且向警方求助。店主星期五（18日）在Instagram帖文中附上截图，截图中显示一名网民留言写道：“死亡，就是你将收到的圣诞礼物。”另一则留言则恐吓说：“要是让我知道你住在哪里，我就杀了你。”店主发文称，自己非常害怕，甚至不敢待在家里。
+
+相关帖文引起网民关注，有人认为有关威胁已经超出言论争议的底线，劝他立即报警。然而，根据店主公开的帖文及截图，目前无法确认他是否已报警，也无法单凭截图证实威者的身份和动机。
+
+標籤：熊本市、拒绝招待、死亡恐吓、报警、Kumamoto
+
+
+---
 ### 比利时两囚锯断牢房铁栏 用床单制绳越狱
 
 *2026-12-18 21:44｜8world*
@@ -1112,7 +1188,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_9.44.01_pm.png?w=800&ssl=1&quality=75" alt="两名囚犯锯断牢房铁栏，将床单制作成绳索越狱。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_9.44.01_pm.png%3Fitok%3D_QXY6Gfb&q=75" alt="两名囚犯锯断牢房铁栏，将床单制作成绳索越狱。（图：路透社）"></div>
 
 两名囚犯锯断牢房铁栏，将床单制作成绳索越狱。（图：路透社）
 
@@ -1186,101 +1262,11 @@ securities trading accounts
 
 
 ---
-### 日本北海道东部海域发生7.2级地震 当局未发海啸预警
-
-*2026-12-18 22:41｜8world*
-
-摘要：日本北海道东部岸外发生7.2级地震，暂未接获伤亡或财物损失报告。
-
-日本气象厅说，地震发生在当地时间晚上9点55分，震源深度约40公里；当局未发海啸预警。
-
-日本中央政府表示，相关部门和机构正协调并全力应对。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F03%2Fistock-2203060736.jpg%3Fitok%3DUcsD4AqO&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-日本北海道东部岸外发生7.2级地震，目前没有接到人命伤亡或财物损失的报告，当局也没有发出海啸预警。
-
-日本气象厅说，地震发生在当地时间晚上9点55分，也就是新加坡时间晚上8点55分，震源深度约40公里。
-
-日本中央政府在社交平台X发文表示，相关政府部门和机构正相互协调，并将全力应对。
-
-日本是全球地震活动最频繁的国家之一，每年通常发生数百次地震，约占全球地震总数的18%。
-
-2011年，日本曾发生9级海底大地震，引发严重海啸，造成约1万8500人死亡或失踪，并导致福岛核电站发生严重核事故。
-
-標籤：北海道、地震、earthquake
-
-
----
-### 西班牙接连发生网络攻击 支付平台税务局等多个机构受影响
-
-*2026-12-18 20:36｜8world*
-
-摘要：西班牙近日多家机构接连遭网络攻击，受影响者包括支付平台、税务局、器官移植组织、机场运营商和内政部属下部门。
-
-媒体报道，其中一起针对政府部门的攻击涉及恶意AI代理；目前无证据显示各事件有关联。
-
-支付平台Redsys上月30日遇袭，约50万人的银行卡资料可能外泄；公司称攻击当天已化解，未发现相关诈骗个案。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F20260713_cyberattack.jpg%3Fitok%3DZrBO73Dx&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-西班牙近日接连发生多起网络攻击事件，受影响机构包括支付平台Redsys、国家税务局、国家器官移植组织、机场运营商Aena，以及内政部属下负责安全事务信息和通讯系统的部门。
-
-西班牙媒体报道，其中一起针对政府部门的网络攻击涉及恶意人工智能代理（AI Agent）。目前没有证据显示，这些网络攻击事件彼此有关。
-
-其中，西班牙支付平台Redsys表示，公司在上个月30日“网络星期一”购物旺季当天遭遇网络攻击，可能导致约50万人的银行卡资料外泄。
-
-Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击已在当天被化解，至今没有发现与事件有关的诈骗个案。不过，公司至今仍未确认实际遭窃取的银行卡资料数量。
-
-標籤：网络攻击、cyberattacks、人工智能代理、政府部门、AI Agent
-
-
----
-### 美国福特召回逾34万辆野马汽车 前排乘客安全气囊存缺陷
-
-*2026-12-18 17:18｜8world*
-
-摘要：福特将在美国召回逾34万3122辆2018年至2023年生产的野马汽车。
-
-前排乘客安全气囊盖板可能无法按设计打开，影响安全气囊弹出并增加受伤风险。
-
-福特已接到1起相关受伤报告，正制定修复方案；另召回1262辆2018年野马处理停车挡警示缺陷。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_171832.png%3Fitok%3D6ywl2oIs&q=75" alt="野马汽车。（图：路透社）"></div><p align="center"><em>野马汽车。（图：路透社）</em></p>
-
-美国汽车制造商福特（Ford Motor）将在国内召回超过34万3122辆野马（Mustang）汽车，原因是前排乘客安全气囊存在弹出缺陷。
-
-《路透社》报道，被召回的是在2018年和2023年之间生产的野马汽车。
-
-美国国家公路交通安全管理局（NHTSA）指出，这些汽车在发生碰撞，导致前排乘客安全气囊弹出时，仪表板上的安全气囊盖板可能无法按照设计要求，沿预设撕裂线打开。
-
-这个缺陷可能影响安全气囊正常弹出，增加乘客受伤的风险。
-
-福特已接到一起同有关缺陷相关的受伤报告，目前正在制定修复方案。
-
-福特也将另外召回1262辆2018年生产的野马汽车。这些汽车在未推入停车挡时，可能无法发出声音警示，导致司机在未启用停车制动器的情况下离开车辆，增加车辆意外移动的风险。
-
-標籤：福特、Ford Motor Company、野马、Mustang、安全气囊、airbags
-
-
----
 ### 中国时隔11年再现中东呼吸综合征病例 三人确诊一人死亡
 
 *2026-12-18 23:02｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/mers.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。**另两人病情好转乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
 
@@ -1338,7 +1324,7 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_12.58.29_pm.png?w=800&ssl=1&quality=75" alt="男子在成田机场机场人员陪同下离机舱。（图：《星岛头条》）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_12.58.29_pm.png%3Fitok%3DWXDrZ4QF&q=75" alt="男子在成田机场机场人员陪同下离机舱。（图：《星岛头条》）"></div>
 
 男子在成田机场机场人员陪同下离机舱。（图：《星岛头条》）
 
@@ -1382,7 +1368,7 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_3.png?w=800&ssl=1&quality=75" alt="台湾科技集团鸿海。（图：中央社）"></div><p align="center"><em>台湾科技集团鸿海。（图：中央社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_3.png%3Fitok%3D5ztx7_z5&q=75" alt="台湾科技集团鸿海。（图：中央社）"></div><p align="center"><em>台湾科技集团鸿海。（图：中央社）</em></p>
 
 台湾科技集团鸿海旗下的鸿佰科技新竹湖口厂有近百片英伟达（）晶片失窃，疑似至少名主管与员工涉案，晶片疑似被销往香港与中国大陆。
 
@@ -1412,7 +1398,7 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/wuhan.jpg?w=800&ssl=1&quality=75" alt="两名武汉医生与当地医护人员组成十多人的手术团队，为男婴进行手术。（图: 极目新闻)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwuhan.jpg%3Fitok%3DPlQptSsN&q=75" alt="两名武汉医生与当地医护人员组成十多人的手术团队，为男婴进行手术。（图: 极目新闻)"></div>
 
 两名武汉医生与当地医护人员组成十多人的手术团队，为男婴进行手术。（图: 极目新闻)
 
@@ -1468,7 +1454,7 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_111122.png?w=800&ssl=1&quality=75" alt="个人资料私隐专员公署。（图：无线新闻）"></div><p align="center"><em>个人资料私隐专员公署。（图：无线新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_111122.png%3Fitok%3DpyX7rDIo&q=75" alt="个人资料私隐专员公署。（图：无线新闻）"></div><p align="center"><em>个人资料私隐专员公署。（图：无线新闻）</em></p>
 
 为应付近期接连发生的网络攻击事件，香港政府拟议规定机构在发现个人资料外泄后的48小时内，必须通知私隐监管机构和受影响人士，否则可能面对高达800万港元，约相等于133万新元的罚款。
 
@@ -1530,7 +1516,7 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612china.jpg?w=800&ssl=1&quality=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612china.jpg%3Fitok%3DOSiYvBkN&q=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
 
 单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）
 
@@ -1610,7 +1596,7 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/taiwan.jpg?w=800&ssl=1&quality=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftaiwan.jpg%3Fitok%3D-_5QsNbH&q=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
 
 台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）
 
@@ -1688,7 +1674,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/p2iq6wu73rp2dnq6wrc2bg6gxe.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
 
@@ -1718,7 +1704,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_2.png?w=800&ssl=1&quality=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_2.png%3Fitok%3DlOBc7tRH&q=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
 
 上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
 
@@ -1752,6 +1738,50 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 
 ---
+### 受美国限晶措施冲击 本地三大银行市值蒸发570亿元
+
+*2026-12-18 23:18｜8world*
+
+摘要：美国收紧晶片出口限制，引发市场对本地银行数据中心贷款风险的担忧，三大银行的市值自11月中旬以来共蒸发440亿美元（约570亿新元）。
+
+银行股大幅下挫，导致海峡时报指数濒临熊市，有分析师认为抛售压力可能持续到明年初。
+
+不过，也有分析师认为，相关贷款风险仍在可控范围内，银行股下跌反而带来投资机会。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F08%2Fscreenshot_2026-10-08_230848.png%3Fitok%3DWnWIlk-v&q=75" alt="本地三大银行 。（图：CNA/Jeremy Long）"></div>
+
+本地三大银行 。（图：CNA/Jeremy Long）
+
+美国收紧晶片出口限制，引发投资者的担心，特别是本地银行向东南亚数据中心开发商发放贷款的风险。三大银行市值自11月中旬以来，已蒸发超过570亿元。
+
+自11月18日以来，星展集团股价已下跌约11.41%、华侨银行下跌约11.17%、大华银行下跌约7.25%。
+
+三大银行股价齐齐下滑，这也导致海峡时报指数濒临熊市。
+
+今天（18日）闭市时，三大银行股价起落参半。星展集团下跌0.44%，报59.30元；华侨银行上涨0.66%，报24.34元；大华银行上涨0.78%，报33.51元。
+
+根据彭博社的报道，本地三大银行此前是东南亚数据中心蓬勃发展的主要受惠者，也是为数据中心相关企业牵头安排最多银团贷款的银行。
+
+花旗集团分析师指出，从2024年1月至2026年8月的高峰，本地银行股的市盈率上涨超过一倍。 如今银行股遭抛售，标志着过去的强劲走势出现逆转。
+
+分析师也认为，随着投资者重新评估银行的盈利前景，抛售压力可能持续到明年初。
+
+不过，摩根士丹利（Morgan Stanley）分析师认为，美国晶片出口限制对东南亚和香港银行构成的风险仍在可控范围内。
+
+数据显示，数据中心贷款占星展银行和大华银行贷款总额的比重不到2%，华侨银行则约为3%。
+
+华侨银行表示，绝大部分数据中心相关风险敞口涉及美国超大规模云服务供应商。星展银行则预计，正在筹备的融资项目不会受到显著影响。
+
+不过，摩根大通认为，随着股息收益率提高，风险与回报的关系也变得更具吸引力，这轮抛售带来了投资机会。
+
+標籤：星展银行、DBS、大华银行、UOB、华侨银行、OCBC、市值蒸发
+
+
+---
 ### 斥逾5亿买丹戎巴葛43间店屋 8M创最大宗受保留店屋交易
 
 *2026-12-18 18:57｜8world*
@@ -1766,7 +1796,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_185645.png?w=800&ssl=1&quality=75" alt="位于丹戎巴葛路38号的店屋，是8M房地产在这宗5亿元交易中收购的房地产之一。（图：8M房地产）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_185645.png%3Fitok%3DYEfg7x-Q&q=75" alt="位于丹戎巴葛路38号的店屋，是8M房地产在这宗5亿元交易中收购的房地产之一。（图：8M房地产）"></div>
 
 位于丹戎巴葛路38号的店屋，是8M房地产在这宗5亿元交易中收购的房地产之一。（图：8M房地产）
 
@@ -1800,7 +1830,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/istock-2300345891.jpg?w=800&ssl=1&quality=65" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fistock-2300345891.jpg%3Fitok%3DrRW1897L&q=55" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 外资撤出泰国股市，加上旅游业放缓，导致泰铢汇率承压，跌至20个月新低。 中国游客减少、外国资金撤离泰国股市，加上美泰货币政策走向不同，泰铢兑美元汇率持续承压，创下20个月新低。 彭博社报道，泰铢近期跌势加剧，今天（18日）一度下滑0.3%，至1美元兑34.159泰铢，刷新2025年4月以来的20个月最低纪录，在亚洲主要货币中表现垫底。 今年迄今，泰铢累计跌幅已超过7%。 新元兑泰铢今天也走强，从早盘26.14一路探高到26.27泰铢，目前约处于26.26水平。
 
@@ -2332,6 +2362,70 @@ English Premier League
 
 
 ---
+### 刘德华红馆开唱甜蜜放闪！台下与朱丽蒨十指紧扣、台上曝光油画风婚照
+
+*2026-12-19 08:24｜vibes by 8world*
+
+摘要：刘德华前天（18日）在香港红馆启动20场“About Life刘德华巡回演唱会”，太太朱丽蒨罕见公开陪同拜神和彩排，夫妻情侣装现身并十指紧扣。
+
+刘德华演唱《情人Happy Birthday》时，首度公开与朱丽蒨的油画风婚照，借2008年6月23日结婚登记日向太太甜蜜致谢：“多谢太太。”
+
+演唱会以圣诞树无人机表演开场，刘德华也分享家庭语音片段与为人父感受；香港站结束后，2027年2月将转战上海、南京、成都等6个中国大陆城市。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+（综合讯） 刘德华 前天（18日）在香港红馆展开一连20场的“About Life刘德华巡回演唱会”，太太朱丽蒨难得公开亮相，不仅穿情侣装陪老公出席拜神仪式，夫妻俩更十指紧扣，罕见放闪。刘德华随后在演唱会上首度公开两人的油画风婚照，更感性向太太表达谢意，甜蜜举动掀起全场欢呼！
+
+向来低调的朱丽蒨这次化身“跟得夫人”，陪伴刘德华为演唱会做准备。从微博流传的画面可见，夫妻俩穿着同款黑色外套出席拜神仪式，团队拍合照时两人低调十指紧扣，恩爱模样羡煞旁人。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_andy-lau2.jpg%3Fitok%3DX-g4DOL3&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_andy-lau3.jpg%3Fitok%3D6YdESAjc&q=75"></div>
+
+据网上流传画面可见，刘德华日前到红馆彩排时，朱丽蒨也穿着同款深蓝色外套现身。她留着一头乌黑及肩长发，戴着口罩，一身运动风打扮，低调又不失优雅。刘德华与工作人员沟通后，还特地走向太太，接她进场。
+
+演唱会以无人机表演揭开序幕，无人机在半空中拼出璀璨的圣诞树，让全场观众提前感受佳节气氛。刘德华随后接连献唱多首经典快慢歌，炒热现场气氛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_andy-lau-concert.jpg%3Fitok%3DYge6HA0A&q=75"></div>
+
+唱到经典情歌《情人Happy Birthday》时，刘德华先与全场歌迷大合照，接着请大家留意舞台大屏幕。屏幕上出现一张日期为2008年6月23日的复古日历，而这一天正是他与朱丽蒨在美国拉斯维加斯登记结婚的日子。
+
+紧接着，两人的油画风婚照惊喜曝光，浪漫画面让全场歌迷尖叫连连。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_andy-lau-concert2.jpg%3Fitok%3DmLklM2sb&q=75"></div>
+
+除了大方放闪，刘德华也罕见分享家庭生活点滴。现场播放了一段语音留言，一把女声表示“今晚不回家吃饭”，让不少歌迷猜测声音的主人是刘德华的女儿。他也借此分享为人父后的感受，流露满满父爱。
+
+刘德华感性表示，虽然自己与歌迷没有血缘关系，但大家早已把他当成哥哥或弟弟般疼爱，还有不少女歌迷自称是“刘太”。他也不忘借此机会向多年来默默支持自己的朱丽蒨公开示爱，甜蜜直言：“多谢太太。”
+
+刘德华此次巡演从香港开跑，唱足20场后，将于2027年2月移师中国大陆的上海、南京、成都等6个城市开唱。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F10%2F20251110_ent_andy-lau_01.jpg%3Fitok%3DtSbsikJ9&q=75" alt="刘德华罕谈老来得女心声 爆当年求子过程极艰难"></div><p align="center"><em>刘德华罕谈老来得女心声 爆当年求子过程极艰难</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F20%2F20261020_ent_andy-lau-carol-chu-2.jpg%3Fitok%3DlVeYXnOT&q=75" alt="“另类情侣装”闪瞎全网！刘德华、朱丽蒨半岛酒店外被捕获"></div><p align="center"><em>“另类情侣装”闪瞎全网！刘德华、朱丽蒨半岛酒店外被捕获</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F02%2F20260602_ent_andy-lau-teresa-cheung-1.jpg%3Fitok%3DGjg_kAg4&q=75" alt="张德兰红馆演唱会星光熠熠！刘德华压轴登场，14岁爱女台下默默支持"></div><p align="center"><em>张德兰红馆演唱会星光熠熠！刘德华压轴登场，14岁爱女台下默默支持</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F01%2F20260601_ent_andy_lau_carol_chu_01.jpg%3Fitok%3D77zUQxMH&q=75" alt="刘德华爱妻朱丽蒨超市被巧遇，60岁“这个状态”惊呆网友！"></div><p align="center"><em>刘德华爱妻朱丽蒨超市被巧遇，60岁“这个状态”惊呆网友！</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：刘德华、Andy Lau、朱丽蒨
+
+
+---
 ### BTS“ARIRANG”新加坡站：不负盛名，不负热爱
 
 *2026-12-18 10:13｜陈秋如*
@@ -2387,52 +2481,6 @@ BTS的知名度，早已不限于K-pop圈。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：BTS、BTS WORLD TOUR 'ARIRANG' IN SINGAPORE
-
-
----
-### 王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的
-
-*2026-12-18 09:29｜vibes by 8world*
-
-摘要：网传王大陆遭判死刑，引发热议。王大陆18日1.19am在微博发文“我在北京挺好的”，疑似回应传闻，显示本人平安无事。
-
-王大陆目前主要涉及3案：个资案一审判有期徒刑6个月、可易科罚金18万台币，双方已上诉；逃兵役案已认罪，检方求刑1年；司机纠纷案现改列伤害罪。
-
-王大陆虽曾遭限制出境，但若期限届满未延长或获准解除，仍可离境赴北京。现有案件资讯均不支持“判死刑”说法，结果仍待司法程序厘清。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-（综合讯）网络上突然疯传王大陆遭判死刑，消息离谱到不少网友都吓了一跳。面对这波传闻，王大陆今天（18日）1.19am突然在微博发文，简短写下：“我在北京挺好的”，疑似亲自报平安，也被外界解读为间接回应死刑传闻。一句话，没有解释，没有反驳，就是告诉大家人还好好的。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_darren-wang-1.jpg%3Fitok%3DWlC2kOa4&q=75"></div>
-
-事实上，王大陆目前涉及的司法案件主要有3起。个资案部分，新北地方法院于2026年4月22日 一审判处他有期徒刑6个月 ，得易科罚金18万台币（约7080新元），不过王大陆与检方双方都提出上诉，目前 二审尚未宣判 。 逃兵役案 方面，他涉嫌透过伪造病历逃避兵役，2025年11月18日出庭时当庭认罪并鞠躬道歉，检方则求刑1年，目前案件仍待法院判决。另外，先前引发“杀人未遂”争议的司机纠纷，警方最初确实朝杀人未遂方向移送，但检方隔日便将案由改为伤害罪，王大陆以500万台币（约19.7万新元）交保，并遭限制出境、出海及住居。
-
-此外，王大陆先前曾因案件遭限制出境，如今却人在北京，也引发外界好奇。依照台湾刑事诉讼相关规定，限制出境有法定期间及延长程序，若期限届满且未再延长，或经法院裁准解除，就能离境。因此，网上流传的遭判死刑消息并无上述案件资讯支持，王大陆目前各案仍须依司法程序进行，不能将网络传言当成判决结果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F06%2F20250306_ent_darren-wang-5.jpg%3Fitok%3DQr-zKrE_&q=75" alt="王大陆涉闪兵案首开庭！隔天陪女友吃喝玩乐，再约柯震东续摊至凌晨"></div><p align="center"><em>王大陆涉闪兵案首开庭！隔天陪女友吃喝玩乐，再约柯震东续摊至凌晨</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F30%2F20260930_ent_darren-wang-1.jpg%3Fitok%3DepQHDzaX&q=75" alt="王大陆个资法案二审 与女友阙沐轩皆否认犯罪"></div><p align="center"><em>王大陆个资法案二审 与女友阙沐轩皆否认犯罪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F29%2Fwa-ta-lu-sentenced-to-6-months-too-lenient.png%3Fitok%3DfVw9QxFs&q=75" alt="王大陆涉违法查个资遭判6个月 检方认量刑过轻，已提上诉"></div><p align="center"><em>王大陆涉违法查个资遭判6个月 检方认量刑过轻，已提上诉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F22%2F20260422_ent_darren-wang-muxuan.jpg%3Fitok%3DMohFPy0z&q=75" alt="王大陆和女友找黑白两道查个资，各被判监6个月！"></div><p align="center"><em>王大陆和女友找黑白两道查个资，各被判监6个月！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：王大陆、Darren Wang
 
 
 ---
@@ -2973,84 +3021,6 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：朱海君、Angel Chu、利陞榴莲王、Lexus Durian King、张岳鹏
-
-
----
-### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
-
-*2026-12-18 10:46｜林家豪*
-
-摘要：艾薇在音乐上已尝试多种风格，现阶段想跨界拍戏，尤其想挑战卧底、杀手或警察等动作角色，直言即使片酬不高也愿意接演。
-
-艾薇希望有机会与王识贤合作，饰演对方女儿，连台语剧也愿意尝试，继续朝武打女星梦迈进。
-
-艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
-
-谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75" alt="（图：艾薇IG）"></div><p align="center"><em>（图：艾薇IG）</em></p>
-
-在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
-
-艾薇接受vibes专访时透露，从R&B、抒情歌曲到摇滚及唱跳，她已尝试过多种音乐风格，现阶段更希望在音乐之外寻求突破，尤其钟情动作戏，想挑战卧底、杀手或警察等角色。
-
-艾薇对自己的身手相当有信心，更迫不及待想一圆武打女星梦，直言只要有机会出演动作戏，即使片酬不高也愿意接演。她更主动向影视圈喊话：“钱少没关系，我一定接！有人要找我拍戏吗？我很厉害打的哦！”
-
-艾薇还有一个演戏心愿，就是与台湾演员王识贤合作，饰演对方的女儿，甚至不介意挑战台语剧。王识贤早前担任她的演唱会嘉宾，两人曾在台上演出一小段戏，让她过足戏瘾。
-
-“这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
-
-艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
-
-艾薇透露，他和吳霏都是射手座，性格直接又有主见，早在组成组合之前，平时就难免发生争执。
-
-两人没有固定由谁先让步，而是视情况而定。“看那个事情谁错，如果我错的话，我就说对不起；他错的话，他就说对不起。但我比较少错，哈哈！”
-
-虽然交往多年，但艾薇笑称两人还没有“老夫老妻”的感觉，成为工作伙伴后，反而发现彼此还有不少需要磨合的地方。
-
-艾薇坦言，两人在组合成立初期经历了一个月的磨合期，尤其在工作节奏和沟通方式上有所不同。
-
-她自认个性较急，想到什么就会立即提出，希望对方尽快执行，吳霏则需要一些时间消化和思考。为了让合作更加顺利，两人都愿意为对方作出调整，而这段磨合过程也让彼此的感情进一步升温。
-
-尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
-
-艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
-
-她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
-
-艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_singlang.jpg%3Fitok%3DnG8T790z&q=75" alt="20261101 ent singlang"></div><p align="center"><em>20261101 ent singlang</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F04%2F21%2F20250421_ent_ivylee.jpg%3Fitok%3DA2W2oFrt&q=75" alt="“唱跳歌姬”重返舞台，艾薇推出第3张专辑《当大人》"></div><p align="center"><em>“唱跳歌姬”重返舞台，艾薇推出第3张专辑《当大人》</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F30%2F20241030_ent_ivy-lee-1.jpg%3Fitok%3D1V6_q_7P&q=75" alt="艾薇台上滑倒摔破头"></div><p align="center"><em>艾薇台上滑倒摔破头</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F11%2F20240911_ent_e-news_ivy-lee.jpg%3Fitok%3DvWFGxiOS&q=75" alt="阿公过世 马国歌手艾薇悲痛不舍"></div><p align="center"><em>阿公过世 马国歌手艾薇悲痛不舍</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：艾薇、Ivy Lee
 
 
 ---
@@ -3894,9 +3864,9 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友
 
-BTS“ARIRANG”新加坡站：不负盛名，不负热爱
+刘德华红馆开唱甜蜜放闪！台下与朱丽蒨十指紧扣、台上曝光油画风婚照
 
-王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的
+BTS“ARIRANG”新加坡站：不负盛名，不负热爱
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 

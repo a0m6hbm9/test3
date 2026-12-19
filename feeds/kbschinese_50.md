@@ -203,19 +203,3 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>
-
-
----
-### 韩国外交部与埃及探讨落实两国首脑会晤成果 深化贸易投资合作
-
-*2026-12-18 11:18*
-
-韩国国际广播电台报道：韩国外交部经济外交协调官朴钟汉15日至17日访问埃及首都开罗，就加快落实10月两国首脑会晤成果的方案与埃及方面进行了讨论。朴钟汉会晤了埃及投资与对外贸易部长穆罕默德·法里德·萨利赫。朴钟汉表示，埃及地处连接中东、欧洲和非洲的地缘优势地带，发展潜力巨大，双方在 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75" alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌"></div>

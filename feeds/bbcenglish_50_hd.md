@@ -6,6 +6,14 @@ Before the sentence, Brian Thompson's family offered tearful testimony and Mangi
 
 
 ---
+### Married at First Sight UK cast members urge Ofcom to investigate show
+
+*2026-12-19 00:27*
+
+The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
+
+
+---
 ### Britain can't be a 'museum state', says Burnham on Lords plans
 
 *2026-12-18 16:03*
@@ -54,14 +62,6 @@ Polly Weitzman featured in a 1971 clip that has gone viral after the answers she
 
 
 ---
-### Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial
-
-*2026-12-18 19:55*
-
-"We are standing here, not because of hatred but because of love," his cousin told the crowd, which included immigrants and people who'd never met "Jacky".
-
-
----
 ### Grooming gangs made victims 'dig their own graves', inquiry told
 
 *2026-12-18 22:46*
@@ -80,9 +80,9 @@ Train services were temporarily suspended, Russia's transport ministry said, but
 ---
 ### 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony
 
-*2026-12-18 23:55*
+*2026-12-19 00:33*
 
-The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.
+The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.
 
 
 ---
@@ -91,6 +91,14 @@ The newly unsealed court testimony also details the suspect's alleged motive and
 *2026-12-18 14:21*
 
 The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.
+
+
+---
+### Our activist friend got 10 more years in jail and now he's scared we'll forget him
+
+*2026-12-18 23:01*
+
+The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.
 
 
 ---
@@ -134,14 +142,6 @@ Police Scotland says officers are spending too much time responding to mental he
 
 
 ---
-### As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero
-
-*2026-12-18 00:42*
-
-There are hopes this year's blockbuster productions could mean more jobs in film for young people.
-
-
----
 ### How one AI tool is supercharging hacking
 
 *2026-12-18 16:25*
@@ -166,6 +166,14 @@ A TV series about the pop star and actor says the abuse took place at a Baptist 
 
 
 ---
+### Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial
+
+*2026-12-18 19:55*
+
+"We are standing here, not because of hatred but because of love," his cousin told the crowd, which included immigrants and people who'd never met "Jacky".
+
+
+---
 ### Fresh talks on future of Chagos Islands set for new year
 
 *2026-12-18 19:50*
@@ -187,14 +195,6 @@ Two Afghan men who sexually attacked on a girl on a train have been jailed and f
 *2026-12-18 15:46*
 
 The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.
-
-
----
-### Girlfriend will help choose my new eyes, says blind BBC journalist after surgery
-
-*2026-12-18 10:22*
-
-The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.
 
 
 ---

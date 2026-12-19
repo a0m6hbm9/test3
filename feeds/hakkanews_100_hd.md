@@ -1188,29 +1188,29 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-14 14:50｜更新：2026-12-15 13:35｜蔡兆程*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-file-1797230616.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-file-1797230616.webp&q=75"></div>
 
 【蔡兆程／臺中報導／海陸腔】臺中市政府客家事務委員日前舉行「2026臺中客家跨世代對話—客家个來時路同下一步」个活動，國立中央大學榮譽教授羅肇錦在會中專題演講，佢回顧1988年還我母語運動，並從史料指出國父孫中山正經係客家人；另外，還過邀請東勢大茅埔調查團團長吳哲銘、臺中教育大學陳孟宏兩儕來分享青年客家文化摎聯合國永續發展目標（SDGs）在在地个實踐，會場餳了百過儕鄉親摎學界先進熱情參與。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-luo-zhao-jin-1.webp?w=1200&ssl=1&quality=75" alt="1988年12月28日還我母語運動到今既經有38年。蔡兆程攝"></div><p align="center"><em>1988年12月28日還我母語運動到今既經有38年。蔡兆程攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-luo-zhao-jin-1.webp&q=75" alt="1988年12月28日還我母語運動到今既經有38年。蔡兆程攝"></div><p align="center"><em>1988年12月28日還我母語運動到今既經有38年。蔡兆程攝</em></p>
 
 這活動特別選在國父誕辰紀念日舉辦，還原1988年12月28日還我母語運動个情境，該當時羅肇錦用客語來宣讀〈祭國父文〉，這就係客家族群拿著𫣆俚話語權个起點，還過在38年後个這下，羅肇錦一開場斯講著「硬頸」兩隻字佢有用在〈祭國父文〉文中，毋過毋知大家係仰般來看這兩隻字，羅肇錦解說「硬頸」兩隻字在客家話裡，本底從頭到尾都係較毋好个意思，毋過對有〈祭國父文〉過後，「硬頸」這兩隻字毋知係仰般嗄分大家變到係有好个意思來用。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-luo-zhao-jin-1-scaled-2.webp?w=1200&ssl=1&quality=75" alt="羅肇錦在指出國父孫中山確實係客家人。蔡裕昌提供"></div><p align="center"><em>羅肇錦在指出國父孫中山確實係客家人。蔡裕昌提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-luo-zhao-jin-1-scaled-2.webp&q=75" alt="羅肇錦在指出國父孫中山確實係客家人。蔡裕昌提供"></div><p align="center"><em>羅肇錦在指出國父孫中山確實係客家人。蔡裕昌提供</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-luo-zhao-jin-1-1-scaled-1.webp?w=1200&ssl=1&quality=75" alt="羅肇錦講述1988年還我母語運動日當時，就用孫中山戴口罩的照片設計，抗議客語被打壓。蔡裕昌提供"></div><p align="center"><em>羅肇錦講述1988年還我母語運動日當時，就用孫中山戴口罩的照片設計，抗議客語被打壓。蔡裕昌提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-luo-zhao-jin-1-1-scaled-1.webp&q=75" alt="羅肇錦講述1988年還我母語運動日當時，就用孫中山戴口罩的照片設計，抗議客語被打壓。蔡裕昌提供"></div><p align="center"><em>羅肇錦講述1988年還我母語運動日當時，就用孫中山戴口罩的照片設計，抗議客語被打壓。蔡裕昌提供</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-luo-zhao-jin-2-scaled-1.webp?w=1200&ssl=1&quality=75" alt="羅肇錦以豐富的史籍資料，分析中國廣東客家人分布的範圍。蔡裕昌提供"></div><p align="center"><em>羅肇錦以豐富的史籍資料，分析中國廣東客家人分布的範圍。蔡裕昌提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-luo-zhao-jin-2-scaled-1.webp&q=75" alt="羅肇錦以豐富的史籍資料，分析中國廣東客家人分布的範圍。蔡裕昌提供"></div><p align="center"><em>羅肇錦以豐富的史籍資料，分析中國廣東客家人分布的範圍。蔡裕昌提供</em></p>
 
 在演講肚，羅肇錦講著个內容毋單淨係𫣆俚還我母語運動个歷史，根據羅肇錦个資料還過引用:「屈大均」个《廣東新語》: 「廣州謂平人曰佬，亦曰獠，賤稱也。」《北史》:「周文帝討諸獠以其生口為賤隸謂之壓獠，威壓之也」等等，羅肇錦講這斯說明了嶺南一帶百姓早期係獠或者係佬，背尾稱謂瑤稱謂畲稱謂客家；還過早先在明朝廣東瑤族个分布大體斯包含歸隻廣東省，尤其今這下个客家區，做得講都設有瑤官个縣份，所以歸納起來，在明代歸廣東都斯係瑤人所戴个祖地，羅肇錦用頂高个資料來證明：因為不管係用國父个祖籍抑係血統等等係仰般來看，反正在廣東个人都係瑤乜係畲，所以做得證明國父就係客家人，客家人摎廣東人都係嶺南人，這之間正淨係客話摎廣東話講法有差別定定。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-1-scaled-2.webp?w=1200&ssl=1&quality=75" alt="會場肚有四縣腔、大埔腔、詔安腔摎南四縣腔等無共樣个客話在該打鬥四。蔡兆程攝"></div><p align="center"><em>會場肚有四縣腔、大埔腔、詔安腔摎南四縣腔等無共樣个客話在該打鬥四。蔡兆程攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-scaled-2.webp&q=75" alt="會場肚有四縣腔、大埔腔、詔安腔摎南四縣腔等無共樣个客話在該打鬥四。蔡兆程攝"></div><p align="center"><em>會場肚有四縣腔、大埔腔、詔安腔摎南四縣腔等無共樣个客話在該打鬥四。蔡兆程攝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-2-scaled-2.webp?w=1200&ssl=1&quality=75" alt="台中市客委會主委江俊龍（左二）頒發感謝狀給羅肇錦及東勢大茅埔調查團團長吳哲銘（右一）、臺中教育大學學生陳孟宏會（左一）。蔡兆程攝"></div><p align="center"><em>台中市客委會主委江俊龍（左二）頒發感謝狀給羅肇錦及東勢大茅埔調查團團長吳哲銘（右一）、臺中教育大學學生陳孟宏會（左一）。蔡兆程攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-2-scaled-2.webp&q=75" alt="台中市客委會主委江俊龍（左二）頒發感謝狀給羅肇錦及東勢大茅埔調查團團長吳哲銘（右一）、臺中教育大學學生陳孟宏會（左一）。蔡兆程攝"></div><p align="center"><em>台中市客委會主委江俊龍（左二）頒發感謝狀給羅肇錦及東勢大茅埔調查團團長吳哲銘（右一）、臺中教育大學學生陳孟宏會（左一）。蔡兆程攝</em></p>
 
 續下來係客家青年講座，臺中教育大學陳孟宏首先分享佢長期關注台灣民俗文化並實際參與在地活動，全部係用罕得聽著个詔安腔來做演講，分享佢長下參加進香文化，這兜摎城鄉交流摎永續發展个連結。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-chen-meng-hong-jpg-1.webp?w=1200&ssl=1&quality=75" alt="陳孟宏用詔安腔分享佢參加進香文化、城鄉交流摎永續發展个連結。蔡兆程攝"></div><p align="center"><em>陳孟宏用詔安腔分享佢參加進香文化、城鄉交流摎永續發展个連結。蔡兆程攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-chen-meng-hong-jpg-1.webp&q=75" alt="陳孟宏用詔安腔分享佢參加進香文化、城鄉交流摎永續發展个連結。蔡兆程攝"></div><p align="center"><em>陳孟宏用詔安腔分享佢參加進香文化、城鄉交流摎永續發展个連結。蔡兆程攝</em></p>
 
 臨尾，大茅埔調查團團長吳哲銘，原旦係在做科技業个頭路，40 歲轉東勢大茅埔，長年系統性記錄聚落兩百年个水圳、信仰摎生活史，還過摎臺灣石虎保育協會合作架設生態相機，推動友善耕作摎「龍神山水祭」，分傳統文化知識摎當代永續議題來做對話，現場佢還帶等東勢特有个醢（大埔腔音gieˇ、海陸腔音goi）來分享這種產品毋單淨有豬肉做个，還過有用石鰈魚做个石鰈醢,分享石鰈魚係大甲河盡珍貴个文化摎自然資產，對「文化資產」摎「自然資產」愛仰般來做最直接个保護摎永續傳承。
 
@@ -1542,13 +1542,13 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-01-12 18:31｜更新：2026-01-15 10:48｜李台源*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/01/2026-01-12-1-8.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-12-1-8.webp&q=75"></div>
 
 【李台源、范修語／台北報導】財團法人客家公共傳播基金會（客傳會）今（12）天召開第三屆董事會第一次會議，會議中全體董事一致推選來自高雄美濃的資深文化工作者宋廷棟擔任董事長。宋廷棟致詞時強調，客傳會雖與客家委員會、客家電視台分屬三個單位，但「We are one」，客家語言文化面對各方挑戰，大家同一條戰線，期許未來分工合作，讓客家傳播光榮路更加光明。
 
 客傳會自2019年成立以來，首任與第二任董事長由陳邦畛擔任，歷經草創與奠基，今天正式卸任並交棒予宋廷棟。宋廷棟出身高雄美濃，長期投身客家文化與社會運動，現任客家委員會委員、財團法人高雄市右堆愛鄉文教基金會董事及財團法人鍾理和文教基金會董事。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/01/2026-01-12-dsc05489.webp?w=1200&ssl=1&quality=75" alt="在客委會主委古秀妃（中）的見證下，客傳會新任董事長宋廷棟（左）從前任董事長陳邦畛手中接過印信。范修語攝"></div><p align="center"><em>在客委會主委古秀妃（中）的見證下，客傳會新任董事長宋廷棟（左）從前任董事長陳邦畛手中接過印信。范修語攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-12-dsc05489.webp&q=75" alt="在客委會主委古秀妃（中）的見證下，客傳會新任董事長宋廷棟（左）從前任董事長陳邦畛手中接過印信。范修語攝"></div><p align="center"><em>在客委會主委古秀妃（中）的見證下，客傳會新任董事長宋廷棟（左）從前任董事長陳邦畛手中接過印信。范修語攝</em></p>
 
 宋廷棟當選後，先是感謝卸任董事長陳邦畛創業維艱，帶領客傳會走過成立初期的各種挑戰。他更肯定客傳會同仁過去6年來亮眼表現，尤其客語廣播節目在金鐘獎大放異彩，客家傳播與創作實力有目共睹。他並強調，接下來會維持好的環境，讓同仁寬心製作優質節目，讓客家廣播有更好環境。
 
@@ -1556,13 +1556,13 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 此外，宋廷棟更謙虛表示，本屆董監事皆為社會中堅，是請益學習的寶庫，希望能集結眾人的智慧與資源，共同帶領客傳會成長。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/01/2026-01-12-dsc05467.webp?w=1200&ssl=1&quality=75" alt="客傳會第3屆董監事成員合影。范修語攝"></div><p align="center"><em>客傳會第3屆董監事成員合影。范修語攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-12-dsc05467.webp&q=75" alt="客傳會第3屆董監事成員合影。范修語攝"></div><p align="center"><em>客傳會第3屆董監事成員合影。范修語攝</em></p>
 
 客委會主委古秀妃並在宋廷棟當選後，主持新舊任董事長交接典禮。古秀妃除了感謝第三屆董監事願意承擔重任，也提醒傳播公共性的重要性。他說，客傳會預算來自客委會編列，經費源於納稅人，因此雖是基金會，在某種程度上需比照公家機關，處理公共事務時，必須超越個人關係，著重公共利益。
 
 古秀妃並期許，未來希望仰賴各位董事在各自專業領域的專長與貢獻，讓基金會穩健運作且持續成長。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/01/2026-01-12-dsc05296.webp?w=1200&ssl=1&quality=75" alt="古秀妃期許，客傳會未來能穩健運作且持續成長。范修語攝"></div><p align="center"><em>古秀妃期許，客傳會未來能穩健運作且持續成長。范修語攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-12-dsc05296.webp&q=75" alt="古秀妃期許，客傳會未來能穩健運作且持續成長。范修語攝"></div><p align="center"><em>古秀妃期許，客傳會未來能穩健運作且持續成長。范修語攝</em></p>
 
 卸任董事長的陳邦畛則感性表示，感謝客委會成立屬於客家的傳播基金會，這對客家文化的傳播至關重要。他並恭喜新任董事長宋廷棟，並期許新一屆董監事能繼續協助，相信客傳會的未來一定會更好。
 
@@ -1906,7 +1906,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 客家人的粄食都以糯米或在來米製作，有各種鹹甜口味，製作時需要蒸的熟透，才能耐保存，除了能當日常小點心以外，也是各種歲時節令中最主要的祭祀食品，且還方便工作外出時攜帶，可見粄食在客家飲食文化中的重要性。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2022/03/hakka-eat-02-04-jpeg.webp?w=1200&ssl=1&quality=75" alt="圖片/客委會客庄小旅行提供"></div><p align="center"><em>圖片/客委會客庄小旅行提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F03%2Fhakka-eat-02-04-jpeg.webp&q=75" alt="圖片/客委會客庄小旅行提供"></div><p align="center"><em>圖片/客委會客庄小旅行提供</em></p>
 
 綠色的艾粄是用艾草混合粄脆製成，如果使用不同的青草植物，則會有不同的名稱，用苧麻葉做的叫「苧麻粄」，若用狗貼耳草則叫「狗貼耳粄」。傳統客家人認為在即將進入夏暑的清明時節食用艾粄，具有祛濕排毒、補氣保健之功效。
 
@@ -1918,19 +1918,19 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 客家人的「粢粑」，是用杵臼搥打糯米，將其打出黏性而成，口感香軟可口。和一般麻糬不一樣的是，客家粢粑是沾裹著花生糖粉吃，而非將餡料包在裡面，由於原料簡單，作法容易，是日常或是宴客場合上常出現的傳統小點。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2022/03/hakka-eat-02-03-jpeg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F03%2Fhakka-eat-02-03-jpeg.webp&q=75"></div>
 
 粄條也稱作「面帕粄」，是具代表性的客家米食，吃起來滑順扎實，很有飽足感。不管是加入高湯與韭菜、豆芽同煮的滾燙湯粄條，還是和油蔥酥、蝦米一同快炒的乾爽乾粄條，都是美味又常見的粄條吃法。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2022/03/hakka-eat-02-02-jpeg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F03%2Fhakka-eat-02-02-jpeg.webp&q=75"></div>
 
 將蘿蔔絲、香菇、油蔥、乾蝦皮等內餡炒過後，用糯米外皮包裹，即成一顆餡料豐富的菜包。由於外形像豬籠，因此又稱「豬籠粄」，是每逢過年過節必備的美味，用來祭祖敬天，祈求平安、吉利、好彩頭。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2022/03/hakka-eat-02-01.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F03%2Fhakka-eat-02-01.jpeg&q=75"></div>
 
 米篩目就是俗稱的「米苔目」，滑溜軟Q的口感，讓人稀哩呼嚕的一口接著一口。米篩目不管做成甜的或鹹的都很適合，加入糖水、剉冰，甜的米篩目涼爽消暑，配上肉燥、油蔥，鹹的米篩目鹹香美味。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2022/03/hakka-eat-02-07-jpeg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F03%2Fhakka-eat-02-07-jpeg.webp&q=75"></div>
 
 牛搵水是傳統客家族群耕田休息時所吃的點心，因為外型好似水牛泡在水中，而得此名。雖然是粢粑的一種，但因做法與吃法不同而比粢粑更Q，冷卻後不但不會硬掉，口感反而更好。可以沾著黑糖薑汁、花生、芝麻等等一起吃，風味絕佳。
 
@@ -2962,9 +2962,9 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-1-2.webp&q=75" alt="解決新竹塞車！經國大橋將增匝道、汽機車分流 拚2029年8月完工"></div><p align="center"><em>解決新竹塞車！經國大橋將增匝道、汽機車分流 拚2029年8月完工</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp?w=1200&ssl=1&quality=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-c6d1ba2a-d4bd-4dad-ac69-0af45f9e167b.webp&q=75" alt="新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場"></div><p align="center"><em>新竹縣推4場客家藝文展演 客家方口獅、花鼓等週末接力登場</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-6.webp?w=1200&ssl=1&quality=75" alt="阿水師介紹獅頭製作傳習成果，詳細解說塑模、刻模、裱褙、整形、彩繪及裝飾6大工序。桃園市政府提供"></div><p align="center"><em>阿水師介紹獅頭製作傳習成果，詳細解說塑模、刻模、裱褙、整形、彩繪及裝飾6大工序。桃園市政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-6.webp&q=75" alt="阿水師介紹獅頭製作傳習成果，詳細解說塑模、刻模、裱褙、整形、彩繪及裝飾6大工序。桃園市政府提供"></div><p align="center"><em>阿水師介紹獅頭製作傳習成果，詳細解說塑模、刻模、裱褙、整形、彩繪及裝飾6大工序。桃園市政府提供</em></p>
 
 「《漢獅古影、客家風華》葉佳水傳習成果展」現場展出客家方口獅、台灣青頭獅，以及全台少見的公貔、母貅獅頭等30件傳習成果；客家方口獅以四方大口、青綠色調、額書「王」字及蒜頭鼻為鮮明特色，結合富含客家文化意涵的圖像紋飾，展現客家獅獨特的造形美學與民俗信仰。
 
@@ -2972,9 +2972,9 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 蘇俊賓說，阿水師從獅頭製作教導，到創立武館傳承武獅技法及展演方式，讓傳統工藝與民俗技藝栩栩如生的呈現在大家面前；現今也獲得學術單位重視，願意投入資源與市府合作，將這些過程詳實記錄下來，以學術研究方式轉化為理論，更有系統的呈現匠師的智慧傳承方式，讓這項精彩的技藝得以持續流傳，盼未來有機會拜其為師，親自學習並以實際行動參與傳統工藝文化保存。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797328001.webp?w=1200&ssl=1&quality=75" alt="阿水師向民眾分享武德堂聚英館的創立緣由與傳承理念，展現獅頭製作與武獅技藝並行傳藝。桃園市政府提供"></div><p align="center"><em>阿水師向民眾分享武德堂聚英館的創立緣由與傳承理念，展現獅頭製作與武獅技藝並行傳藝。桃園市政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797328001.webp&q=75" alt="阿水師向民眾分享武德堂聚英館的創立緣由與傳承理念，展現獅頭製作與武獅技藝並行傳藝。桃園市政府提供"></div><p align="center"><em>阿水師向民眾分享武德堂聚英館的創立緣由與傳承理念，展現獅頭製作與武獅技藝並行傳藝。桃園市政府提供</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327995.webp?w=1200&ssl=1&quality=75" alt="阿水師（左）與傳習班學生（右）作品同場展示，展現獅頭製作薪火相傳的活力。桃園市政府提供"></div><p align="center"><em>阿水師（左）與傳習班學生（右）作品同場展示，展現獅頭製作薪火相傳的活力。桃園市政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327995.webp&q=75" alt="阿水師（左）與傳習班學生（右）作品同場展示，展現獅頭製作薪火相傳的活力。桃園市政府提供"></div><p align="center"><em>阿水師（左）與傳習班學生（右）作品同場展示，展現獅頭製作薪火相傳的活力。桃園市政府提供</em></p>
 
 國寶大師葉佳水在也向民眾闡述武德堂聚英館的創立緣由與傳承理念，詳細解說獅頭製作六大工序，包括塑模、刻模、裱褙、整形、彩繪及裝飾，並透過武獅展演，介紹表演套路與儀禮動作，讓民眾深入認識傳統獅頭工藝及武獅文化內涵。
 
@@ -2996,9 +2996,9 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-1.webp&q=75" alt="《野蓮鳥歸來吔》畫下美濃野蓮田共好 水雉從「害鳥」變生態明星"></div><p align="center"><em>《野蓮鳥歸來吔》畫下美濃野蓮田共好 水雉從「害鳥」變生態明星</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-1184345-0.webp?w=1200&ssl=1&quality=75" alt="新同學是狗狗！桃園首例幼兒園認養校園犬 陪孩子學習尊重生命"></div><p align="center"><em>新同學是狗狗！桃園首例幼兒園認養校園犬 陪孩子學習尊重生命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1184345-0.webp&q=75" alt="新同學是狗狗！桃園首例幼兒園認養校園犬 陪孩子學習尊重生命"></div><p align="center"><em>新同學是狗狗！桃園首例幼兒園認養校園犬 陪孩子學習尊重生命</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797321969-e1797322650956.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321969-e1797322650956.webp&q=75"></div>
 
 花蓮縣政府「客家技藝人才培訓計畫」今年度「客家釀醃曬」系列課程圓滿結束，除將傳統風味保留下來，也為貼近現代家庭料理習慣，規劃實作體驗，讓道地的客庄傳統手藝自然融入日常餐桌。
 
@@ -3016,27 +3016,27 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-12-15 12:14｜更新：2026-12-15 12:17｜林映臻*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-1-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-1-1.webp&q=75"></div>
 
 【林映臻／新北報導】客家委員會「2026後生行世界客家實習計畫」由青年自行組隊提案赴海外實習，其中「客不容緩」團隊前往馬來西亞檳城實習21天，實地走訪客家公會、廟宇及聚落，他們將田野觀察整理為網站及「檳城客跡之旅」三折頁，利用安排好的古蹟與客跡巡禮路線，讓遊客能更便利、更深度的認識檳城客家。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-1-3.webp?w=1200&ssl=1&quality=75" alt="到大阪教𪹚龍、赴雪梨訪移民 27後生跨足七國傳遞客家文化"></div><p align="center"><em>到大阪教𪹚龍、赴雪梨訪移民 27後生跨足七國傳遞客家文化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-3.webp&q=75" alt="到大阪教𪹚龍、赴雪梨訪移民 27後生跨足七國傳遞客家文化"></div><p align="center"><em>到大阪教𪹚龍、赴雪梨訪移民 27後生跨足七國傳遞客家文化</em></p>
 
 「客不容緩」團隊由五名來自不同大學、不同科系的學生組成，來自臺灣大學材料系的黃宥霆分享，自己是馬來西亞的新二代，客家背景來自於馬來西亞，不過卻沒有機會長期深度的待在馬來西亞認識當地客家文化，因此本次有機會到檳城進行實習，讓他能有機會更深入了解自己的根。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-wzh4146-scaled-1.webp?w=1200&ssl=1&quality=75" alt="團員黃宥霆分享身為馬來西亞客家背景的實習心得。客委會提供"></div><p align="center"><em>團員黃宥霆分享身為馬來西亞客家背景的實習心得。客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-wzh4146-scaled-1.webp&q=75" alt="團員黃宥霆分享身為馬來西亞客家背景的實習心得。客委會提供"></div><p align="center"><em>團員黃宥霆分享身為馬來西亞客家背景的實習心得。客委會提供</em></p>
 
 他們到當地檳城客家公會跟隨公會成員探索檳城，過程中與之交流，了解客家公會與當地客家社群的運作，走訪各式歷史街區，他們在華人、馬來人、印度人與西方殖民歷史的交織而成的檳城中，觀察到各種族群文化在當地的融合及轉變，看見了跨越兩百多年的客家故事，更從實體歷史文物中，發掘客家人跨越海洋、在異鄉落地生根的歷程。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-arw7667-scaled-1.webp?w=1200&ssl=1&quality=75" alt="團員張鈺昀以全客語發表實習心得。客委會提供"></div><p align="center"><em>團員張鈺昀以全客語發表實習心得。客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-arw7667-scaled-1.webp&q=75" alt="團員張鈺昀以全客語發表實習心得。客委會提供"></div><p align="center"><em>團員張鈺昀以全客語發表實習心得。客委會提供</em></p>
 
 團員蔡明恩雖然沒有客家血緣，卻從八歲起持續參與客家活動、學習客語、認識客家文化，他表示，這次的實習讓他真切的感受到客家的凝聚力與人情味，當地會長、客家鄉親們都非常熱情的分享、帶領他們走進當地生活，讓他們感受到彼此都是自己人的溫暖。
 
 在實地進行三週的田野之後，他們希望將本趟實習的效用延續，因此將實地訪查後的成果，透過影像與文字，設計成旅遊路線指引，製成了「檳城客跡之旅」三折頁，利用安排好的古蹟與客跡巡禮路線，讓遊客能更便利、更深度的認識檳城客家。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-bin-cheng-san-zhe-ye-page0001-1.webp?w=1200&ssl=1&quality=75" alt="團隊所設計之檳城二日遊介紹三折頁。客不容緩團隊提供"></div><p align="center"><em>團隊所設計之檳城二日遊介紹三折頁。客不容緩團隊提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-bin-cheng-san-zhe-ye-page0001-1.webp&q=75" alt="團隊所設計之檳城二日遊介紹三折頁。客不容緩團隊提供"></div><p align="center"><em>團隊所設計之檳城二日遊介紹三折頁。客不容緩團隊提供</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-bin-cheng-san-zhe-ye-page0002-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-bin-cheng-san-zhe-ye-page0002-1.webp&q=75"></div>
 
 除了紙本導引外，他們也架設了檳城客家之旅網站，從歷史建築、信仰文化，到飲食、產業與日常生活等分類劃分，共設計出五條不同主題的「客跡」路線，囊括景點資訊、歷史沿革、參觀重點以及小知識，用華文、英文、馬來文三語呈現，帶領遊客探索客家人在檳城留下的足跡。他們期待遊客到訪檳城時，除了看見美麗的風景外，也能循著客家慢慢探索，感受歲月中持續流傳的故事。
 
@@ -3048,7 +3048,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-12-15 12:15｜更新：2026-12-15 12:19｜李台源*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-20261114-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-20261114-1.webp&q=75"></div>
 
 【要聞中心／綜合報導】國軍教育召集自明年起調整為「1年1次、每次14天」，行政院長卓榮泰今天表示，國防部會詳細的對外說明，他並要求國防部，對於應該受到召集的各種對象，應該在公平隨機的機制上，讓大家有均等公平的機會，不要偏頗。
 
@@ -3058,7 +3058,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 他並要求國防部，對於應該受到召集的各種對象，「應該在公平、隨機的機制上，讓大家有均等、公平的這個機會，不要偏頗」；同時，在任務執行允許的範圍內，能夠提前、預先來告知，讓每個國民在接受（教召）的時候，能夠有辦法對生活、工作、家庭做合理規劃。後續的詳細辦法，國防部會再對外說明。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-s-182304902.webp?w=1200&ssl=1&quality=75" alt="行政院長卓榮泰（中）今（15）日上午赴立法院施政報告並備詢受訪。行政院提供"></div><p align="center"><em>行政院長卓榮泰（中）今（15）日上午赴立法院施政報告並備詢受訪。行政院提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-s-182304902.webp&q=75" alt="行政院長卓榮泰（中）今（15）日上午赴立法院施政報告並備詢受訪。行政院提供"></div><p align="center"><em>行政院長卓榮泰（中）今（15）日上午赴立法院施政報告並備詢受訪。行政院提供</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796972130.webp&q=75" alt="你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
 
@@ -3078,7 +3078,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-12-10 18:22｜簡琬真*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-47.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-47.webp&q=75"></div>
 
 【要聞中心／綜合報導】「面對一再想把我們推向孤立的北風，台灣人反而把自由與民主抱得更緊。」今（10）天迎來世界人權日，同時也是美麗島事件47週年，副總統蕭美琴以寓言故事《北風與太陽》比擬兩岸處境，她表示，相信凜冽的北風颳不掉我們的外衣，只有太陽的亮光能帶來溫暖。
 
@@ -3088,7 +3088,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 談及近年從政，蕭美琴坦言，無論在國會頂著逆風推動婚姻平權，或走遍基層傾聽大家的心聲，或是在國際外交的第一線，我知道，讓不同聲音被聽見，讓自由與人權成為理所當然的日常，是生活中踏實的安心。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/07/2026-07-17-2-benzhwen0.webp?w=1200&ssl=1&quality=75" alt="適逢世界人權日及美麗島事件47週年，副總統蕭美琴（中）10日於臉書發文表示會繼續為國家努力。資料照"></div><p align="center"><em>適逢世界人權日及美麗島事件47週年，副總統蕭美琴（中）10日於臉書發文表示會繼續為國家努力。資料照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-17-2-benzhwen0.webp&q=75" alt="適逢世界人權日及美麗島事件47週年，副總統蕭美琴（中）10日於臉書發文表示會繼續為國家努力。資料照"></div><p align="center"><em>適逢世界人權日及美麗島事件47週年，副總統蕭美琴（中）10日於臉書發文表示會繼續為國家努力。資料照</em></p>
 
 「有人說，身為台灣人很辛苦，外面總有不斷襲來的壓力與威脅。」蕭美琴更以此形容，相信凜冽的北風颳不掉我們的外衣，只有太陽的亮光能帶來溫暖，面對一再想把我們推向孤立的北風，台灣人反而把自由與民主抱得更緊，我們選擇成為那道陽光，用良善、韌性，贏得世界的信任。
 
@@ -3236,7 +3236,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 【簡琬真／綜合報導】選前之夜成台北市長選舉最新攻防戰！民進黨沈伯洋昨天深夜宣告原定仁愛路上「市民之夜」取消舉行，以市民交通為重，他今天再次強調「醫療通道、事前彩排都很重要，選前之夜就是需要3至4天」；喊話讓出市府路權的國民黨蔣萬安也說，尊重沈委員團隊的規劃，造勢封路在所難免，但一次要封4天確實比較少見，可能要說明提前的原因，不過願意降低交通衝突，可以肯定。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-6.webp?w=1200&ssl=1&quality=75" alt="桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會"></div><p align="center"><em>桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-6.webp&q=75" alt="桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會"></div><p align="center"><em>桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會</em></p>
 
 沈伯洋25日深夜發文震撼宣布取消選前之夜，一夕間掀熱議，原先規劃於市議會前仁愛路，因搭台衝擊周邊交通車流，改以「市民交通最重要」為由連夜拆下造勢台，並緊急在發布影片向選民說明。網路上也因此瘋傳有支持者「小水滴」半夜趕赴現場不捨看拆台過程的影片，短短一夜吸引逾4萬人點讚。
 
@@ -3272,7 +3272,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-11-25 19:26｜簡琬真*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-6.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-6.webp&q=75"></div>
 
 【簡琬真／綜合報導】選戰倒數3天！桃園市雙方陣營今（25）天針對埤塘光電、吸毒除罪化等議題交戰，國民黨候選人張善政質疑，「個人任內拒絕了六口埤塘光電，黃世杰先生，你拒絕過哪一口？」民進黨候選人黃世杰強調，「再次重申『絕不推動』埤塘光電！」此外，黃世杰將於明（26）晚在中壢舉辦「南桃園大團杰！」造勢晚會；張善政則是27日選在觀音進行聯合大團結晚會。
 
@@ -3952,13 +3952,13 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 *2026-10-28 20:51｜更新：2026-10-28 21:00｜簡琬真*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-28-1-9.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-9.webp&q=75"></div>
 
 【簡琬真、范修語／台北報導】「要讓學客語的人有地方能用，環境是每個人一起創造、一起講的。」客家委員會主委古秀妃今（28）天正式宣布啟動客家幣2.0，本次不限於客庄消費，全台店家都能申請，現已有650個店家參與，並擴大發放對象鎖定客家語言學習或文化傳承者。古秀妃並喊話，希望大家透過客家幣消費走入店家、社區交流，把客語講回來。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-8.webp&q=75" alt="17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-28-2-1-1.webp?w=1200&ssl=1&quality=75" alt="客家委員會再推客家幣2.0計畫，共3類對象可領取，包括今年度獲表揚客語家庭成員、今年通過客語認證者，並特別新增與客語學習、教育及推廣相關者。《客新聞》製圖"></div><p align="center"><em>客家委員會再推客家幣2.0計畫，共3類對象可領取，包括今年度獲表揚客語家庭成員、今年通過客語認證者，並特別新增與客語學習、教育及推廣相關者。《客新聞》製圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-2-1-1.webp&q=75" alt="客家委員會再推客家幣2.0計畫，共3類對象可領取，包括今年度獲表揚客語家庭成員、今年通過客語認證者，並特別新增與客語學習、教育及推廣相關者。《客新聞》製圖"></div><p align="center"><em>客家委員會再推客家幣2.0計畫，共3類對象可領取，包括今年度獲表揚客語家庭成員、今年通過客語認證者，並特別新增與客語學習、教育及推廣相關者。《客新聞》製圖</em></p>
 
 今天上午在台北西門紅樓舉辦「客家幣2.0宣告記者會」，由古秀妃與中央銀行、財金公司等20家金融及電支機構代表共同出席。未來符合資格者領取客家幣的民眾，可透過常用的金融或支付APP領用，店家則沿用既有TWQR收款，便利日常消費。
 
@@ -3976,7 +3976,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 「要讓學客語的人有地方能用，環境是每個人一起創造、一起講的。」古秀妃強調，即使有些店家做不到講客也不擔心，下一階段客委會將持續招募、也輔導店家學客語，歡迎大家再來報名。她也笑說，甚至有店家為了學好客語，就直接把小抄放在桌上，邊做邊學邊唸。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-28-20-5.webp?w=1200&ssl=1&quality=75" alt="客家委員會主委古秀妃，希望店家成為客語使用環境。范修語攝"></div><p align="center"><em>客家委員會主委古秀妃，希望店家成為客語使用環境。范修語攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-20-5.webp&q=75" alt="客家委員會主委古秀妃，希望店家成為客語使用環境。范修語攝"></div><p align="center"><em>客家委員會主委古秀妃，希望店家成為客語使用環境。范修語攝</em></p>
 
 教育產業工會及教師團體日前對「客家幣2.0校園獎勵計畫」提出質疑，憂心該政策將非教育本務工作層層轉嫁基層學校。對此，古秀妃向學校致歉，「2.0需要學校老師協助學生造冊，造成大家困擾、給予基層行政負擔，非常抱歉」。
 
@@ -3998,7 +3998,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 【簡琬真、范修語／台北報導】客家委員會今（28）天公布 客家幣 2.0領取資訊，共3類對象可領取，首先是今年度獲表揚客語家庭成員，但扣除1.0已領取者；第2為今年通過客語認證者，若通過高級更加碼至5000元；第3類特別新增與客語學習、教育及推廣相關者。總計17萬份預計12月中起發放，使用期限為今年12月15日起至明年10月31日止。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-28-1-9.webp?w=1200&ssl=1&quality=75" alt="客家幣2.0全台650店家適用 古秀妃：讓講客語的人有地方用"></div><p align="center"><em>客家幣2.0全台650店家適用 古秀妃：讓講客語的人有地方用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-9.webp&q=75" alt="客家幣2.0全台650店家適用 古秀妃：讓講客語的人有地方用"></div><p align="center"><em>客家幣2.0全台650店家適用 古秀妃：讓講客語的人有地方用</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-24-dad09130.webp&q=75" alt="客家幣2.0發放對象特別新增高中職以下之客語學習、教育及推廣的師生，經登記申請後，每人可獲得500元客家幣。資料照，洪藝晅攝"></div><p align="center"><em>客家幣2.0發放對象特別新增高中職以下之客語學習、教育及推廣的師生，經登記申請後，每人可獲得500元客家幣。資料照，洪藝晅攝</em></p>
 
@@ -4008,9 +4008,9 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 客委會表示，依各項符合資格者，規劃於12月中旬起陸續發放，同時符合各項資格者，可疊加領取，期鼓勵民眾從客語學習延伸至日常生活中主動開口講客語的習慣養成。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-28-2-1-1.webp?w=1200&ssl=1&quality=75" alt="客家委員會再推客家幣2.0計畫，共3類對象可領取，包括今年度獲表揚客語家庭成員、今年通過客語認證者，並特別新增與客語學習、教育及推廣相關者。《客新聞》製圖"></div><p align="center"><em>客家委員會再推客家幣2.0計畫，共3類對象可領取，包括今年度獲表揚客語家庭成員、今年通過客語認證者，並特別新增與客語學習、教育及推廣相關者。《客新聞》製圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-2-1-1.webp&q=75" alt="客家委員會再推客家幣2.0計畫，共3類對象可領取，包括今年度獲表揚客語家庭成員、今年通過客語認證者，並特別新增與客語學習、教育及推廣相關者。《客新聞》製圖"></div><p align="center"><em>客家委員會再推客家幣2.0計畫，共3類對象可領取，包括今年度獲表揚客語家庭成員、今年通過客語認證者，並特別新增與客語學習、教育及推廣相關者。《客新聞》製圖</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-28-20-5.webp?w=1200&ssl=1&quality=75" alt="客家委員會主委古秀妃，希望店家成為客語使用環境。范修語攝"></div><p align="center"><em>客家委員會主委古秀妃，希望店家成為客語使用環境。范修語攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-20-5.webp&q=75" alt="客家委員會主委古秀妃，希望店家成為客語使用環境。范修語攝"></div><p align="center"><em>客家委員會主委古秀妃，希望店家成為客語使用環境。范修語攝</em></p>
 
 若是通過115年客語認證者、115年度獲表揚客語家庭（扣除1.0已領取者）及參與客家藝文競賽之師生，皆無須登記。
 

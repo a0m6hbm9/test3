@@ -198,7 +198,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 *2026-12-18 23:11*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/luigi-mangione-43324.jpg?w=1200&ssl=1&quality=75" alt="曼吉奧內（Luigi Mangione）出庭。"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fluigi-mangione-43324.jpg&q=75" alt="曼吉奧內（Luigi Mangione）出庭。"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
 
 曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。 照片：Associated Press / Seth Wenig
 
@@ -236,7 +236,7 @@ Radio-Canada, avec les informations de l'Agence France-Presse, de Reuters, du Ne
 
 *2026-12-17 22:49*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/leaked-password.png?w=1200&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fleaked-password.png&q=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
 
 聯邦政府正敦促加拿大人使用密碼管理器。 照片： (Dado Ruvic/Illustration/Reuters)
 
@@ -272,7 +272,7 @@ Radio-Canada, avec les informations de l'Agence France-Presse, de Reuters, du Ne
 
 科塔克表示，近期出現加密技術被破解，使雙因素或多因素身份驗證更見其效用。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/empreinte-doigts-digitales.jpg?w=1200&ssl=1&quality=75" alt="指紋。"></div><p align="center"><em>指紋。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fempreinte-doigts-digitales.jpg&q=75" alt="指紋。"></div><p align="center"><em>指紋。</em></p>
 
 近期出現加密技術被破解，使雙因素或多因素身份驗證更見其效用。 照片：iStock
 
@@ -298,7 +298,7 @@ Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
 
 *2026-12-17 21:21*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/howard-lutnick-temoignage-senat-nvidia.JPG?w=1200&ssl=1&quality=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
 
 美國商務部長盧特尼克（Howard Lutnick）強烈否認部門處理芯片流入中國有誤。 照片：Reuters / Kevin Lamarque
 
@@ -310,7 +310,7 @@ Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
 
 黃樂曾任高層的新加坡云計算公司Megaspeed ，被指將英偉達（Nvidia，亦稱輝達）人工智能芯片走私至中國。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=1200&ssl=1&quality=75" alt="英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75" alt="英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
 
 英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與被指是中國間諜的黃樂發展婚外情，加上黃樂曾任高層的公司涉將英偉達的人工智能芯片走私到中國，令事件上升至美國國家安全問題。 照片：Reuters / CTI
 
@@ -330,7 +330,7 @@ Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
 
 如果中國攻擊臺灣，我們就麻煩了。我們需要在美國本土制造。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/nvidia-jensen-huang-puces-ia-cpu-gpu-vera.jpg?w=1200&ssl=1&quality=75" alt="英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。"></div><p align="center"><em>英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnvidia-jensen-huang-puces-ia-cpu-gpu-vera.jpg&q=75" alt="英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。"></div><p align="center"><em>英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。</em></p>
 
 英偉達（Nvidia）創始人兼首席執行官黃仁勛在拉斯維加斯舉行的2026年國際消費電子展上展示其新款人工智能芯片。 照片：Getty Images / PATRICK T. FALLON
 
@@ -356,7 +356,7 @@ Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
 
 盧特尼克非但否認部門處理有誤，否認事件與私利有關，反指他任內，商務部已加強出口管制的執法力度。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/warren-1.jpg?w=1200&ssl=1&quality=75" alt="美國參議員沃倫（Elizabeth Warren）。"></div><p align="center"><em>美國參議員沃倫（Elizabeth Warren）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fwarren-1.jpg&q=75" alt="美國參議員沃倫（Elizabeth Warren）。"></div><p align="center"><em>美國參議員沃倫（Elizabeth Warren）。</em></p>
 
 美國參議員沃倫（Elizabeth Warren） 照片：Radio-Canada / Raphaël Bouvier-Auclair
 
@@ -380,7 +380,7 @@ Sarah Petz, Jeff Lagerquist et Mark Gollom de CBC News. Adaptation en chinois pa
 
 加拿大安全情報局表示，今年與伙伴共同瓦解了中國解放軍招募前加拿大及北約（NATO）軍事人員的行動。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-10644.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
 
 在記者會上被問及為何仍將對本國網絡安全構成威脅的中國視為戰略伙伴時，卡尼說加拿大以此通過對話，可擁有談判籌碼。 照片：La Presse canadienne / Adrian Wyld
 
@@ -5020,7 +5020,7 @@ Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation e
 
 Dr. Yoo: 我總是鼓勵更多的醫生使用社交媒體，與大眾分享他們的醫學常識和認知，意識到社交媒體的重要作用。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/peizhong-wang.jpeg?w=1200&ssl=1&quality=75" alt="a man"></div><p align="center"><em>a man</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fpeizhong-wang.jpeg&q=75" alt="a man"></div><p align="center"><em>a man</em></p>
 
 加拿大華裔公共衛生專家王培忠教授榮獲2025年的“杰出移民貢獻獎”。 照片：Radio-Canada / Samir Bendjafer
 
@@ -5076,7 +5076,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他也在考慮，如果有政府資金支持，也會請有自媒體經驗的人來做醫學傳播短片等。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/vaccination-38078.jpg?w=1200&ssl=1&quality=75" alt="Un enfant se fait vacciner."></div><p align="center"><em>Un enfant se fait vacciner.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvaccination-38078.jpg&q=75" alt="Un enfant se fait vacciner."></div><p align="center"><em>Un enfant se fait vacciner.</em></p>
 
 全加拿大的衛生部門開始接種流感以及新冠疫苗。 照片：Reuters / Hannah Beier
 
@@ -5416,7 +5416,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 紐約城市大學政治學教授夏明對加廣中文表示，黃仁勛辭職又很快復職事件最具爭議的是，他明顯涉及到了美國國家安全問題，比如，他是否違反了美國的禁令、出口管制，在和黃樂存在親密關系期間，是否涉及泄密，這些都是未知。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=1200&ssl=1&quality=75" alt="Alice Huang regarde Jensen Huang dans un lieu public."></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75" alt="Alice Huang regarde Jensen Huang dans un lieu public."></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
 
 2025年5月，黃仁勛與其出軌對象，被疑為中國間諜的黃樂（Alice Huang)在臺北一家餐廳。 照片：Reuters / CTI
 

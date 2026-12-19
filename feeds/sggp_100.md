@@ -168,7 +168,7 @@
 
 据越通社报道，1946年12月19日，越南全国范围内爆发了抗击法国殖民侵略者的战争，开启了保卫民族独立的长期抗战。奋起保卫祖国的决心背后，不仅有党和政府的意志，还有广大人民群众团结起来的力量。这一力量是在越盟阵线、各救国会以及后来的越南国民联合会（简称越联会）动员、团结和组织爱国力量的过程中逐步形成并得到巩固的。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-tu-khat-vong-doc-lap-hoa-binh-den-khat-vong-phat-trien-9213840-8666-236.jpeg?w=800&ssl=1&quality=75" alt="1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。"></div><p align="center"><em>1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2F80-nam-ngay-toan-quoc-khang-chien-19121946-19122026-tu-khat-vong-doc-lap-hoa-binh-den-khat-vong-phat-trien-9213840-8666-236.jpeg&q=75" alt="1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。"></div><p align="center"><em>1946年全国抗战期间，卫国团战士们顽强战斗，保卫首都河内的每一座房屋、每一寸土地。</em></p>
 
 在革命政权尚处于初创阶段、国家面临重重困难的背景下，各阵线组织在扩大全民团结、巩固革命政权的政治和社会基础、动员人民参与国家建设和保卫事业方面发挥了重要作用。
 
@@ -204,13 +204,13 @@
 
 12月18日下午，党中央委员、胡志明市市委副书记、市人委会主席黎国峰主持与41个坊的工作会议，讨论2026年社会经济发展形势、2027年重点任务及解决方案。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_18/2aoborknanf57bogxs2x1qfxdvf6sil44yd9kmam-3204-3562jpg-2630-1719.jpg?w=800&ssl=1&quality=75" alt="胡志明市人委会主席黎国峰在工作会议上发言。图：越勇"></div><p align="center"><em>胡志明市人委会主席黎国峰在工作会议上发言。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_18%2F2aoborknanf57bogxs2x1qfxdvf6sil44yd9kmam-3204-3562jpg-2630-1719.jpg&q=75" alt="胡志明市人委会主席黎国峰在工作会议上发言。图：越勇"></div><p align="center"><em>胡志明市人委会主席黎国峰在工作会议上发言。图：越勇</em></p>
 
 会上，黎国峰同志要求各部门、机构在12月31日前对地方提出的要求作出回应，并尽快调查和解决各具体项目遇到的障碍。各坊要努力完成2026年剩余任务，为2027年各项任务的实施做好充分准备，并发挥各区优势，为全市整体发展做出贡献。一项尤为重要的任务是落实《2025-2050年胡志明市总体规划及百年远景》。各坊人委会主席必须投入时间认真学习并积极参与规划的实施工作。
 
 各坊还必须从2027年1月起就集中精力拨付公共投资资金；制定具体计划以实现预算收入目标；并果断解决长期停滞的项目。同时，在实施重点项目，特别是地铁线路、环市路和主干线等项目时，应优先落实各坊职责范围内的任务。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_18/2aoborklhjlvpkbg9e5cvpdrbbz5dfaprii0nogi-2237-8854jpg-811-4511.jpg?w=800&ssl=1&quality=75" alt="2aoborklhjlvpkbg9e5cvpdrbbz5dfaprii0nogi-2237-8854.jpg.jpg"></div><p align="center"><em>2aoborklhjlvpkbg9e5cvpdrbbz5dfaprii0nogi-2237-8854.jpg.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_18%2F2aoborklhjlvpkbg9e5cvpdrbbz5dfaprii0nogi-2237-8854jpg-811-4511.jpg&q=75" alt="2aoborklhjlvpkbg9e5cvpdrbbz5dfaprii0nogi-2237-8854.jpg.jpg"></div><p align="center"><em>2aoborklhjlvpkbg9e5cvpdrbbz5dfaprii0nogi-2237-8854.jpg.jpg</em></p>
 
 新山和坊人委会主席陈明武发表意见。图：越勇
 
@@ -230,7 +230,7 @@
 
 据越通社报道，12月18日下午，越南党中央政治局委员、政府党委书记、政府总理黎明兴主持召开2025—2030年任期政府党委第三次全体会议。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_18/thu-tuong-le-minh-hung-chu-tri-hoi-nghi-lan-thu-ba-ban-chap-hanh-dang-bo-chinh-phu-nhiem-ky-2025-2030-chieu-18-12-anh-viet-chung-3159-8167jpg-939-4424.jpg?w=800&ssl=1&quality=75" alt="thu-tuong-le-minh-hung-chu-tri-hoi-nghi-lan-thu-ba-ban-chap-hanh-dang-bo-chinh-phu-nhiem-ky-2025-2030-chieu-18-12-anh-viet-chung-3159-8167.jpg.jpg"></div><p align="center"><em>thu-tuong-le-minh-hung-chu-tri-hoi-nghi-lan-thu-ba-ban-chap-hanh-dang-bo-chinh-phu-nhiem-ky-2025-2030-chieu-18-12-anh-viet-chung-3159-8167.jpg.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_18%2Fthu-tuong-le-minh-hung-chu-tri-hoi-nghi-lan-thu-ba-ban-chap-hanh-dang-bo-chinh-phu-nhiem-ky-2025-2030-chieu-18-12-anh-viet-chung-3159-8167jpg-939-4424.jpg&q=75" alt="thu-tuong-le-minh-hung-chu-tri-hoi-nghi-lan-thu-ba-ban-chap-hanh-dang-bo-chinh-phu-nhiem-ky-2025-2030-chieu-18-12-anh-viet-chung-3159-8167.jpg.jpg"></div><p align="center"><em>thu-tuong-le-minh-hung-chu-tri-hoi-nghi-lan-thu-ba-ban-chap-hanh-dang-bo-chinh-phu-nhiem-ky-2025-2030-chieu-18-12-anh-viet-chung-3159-8167.jpg.jpg</em></p>
 
 越南党中央政治局委员、政府党委书记、政府总理黎明兴主持会议。 图：曰忠
 
@@ -240,7 +240,7 @@
 
 黎明兴总理要求政府党委各委员根据会议决议制定具体实施方案，重点落实政府2027年《第01号决议》，确保完成经济社会发展计划、国家财政预算及党建工作各项目标。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-1-3871-9941.jpg?w=800&ssl=1&quality=75" alt="potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-1.jpg"></div><p align="center"><em>potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-1-3871-9941.jpg&q=75" alt="potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-1.jpg"></div><p align="center"><em>potal-thu-tuong-le-minh-hung-chu-tri-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-bo-chinh-phu-1.jpg</em></p>
 
 政府总理黎明兴在会议上发表讲话。 图自越通社
 
@@ -262,7 +262,7 @@
 
 据越南建设部表示，按照越南机场总公司（ACV）的建议，将隆城国际机场的投入运营时间调整至2027年10月，有助于同步完善基础设施和法律手续，确保运营安全及服务质量，并满足交通连接和各航空公司的准备工作要求。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9070-993-6081.jpeg?w=800&ssl=1&quality=75" alt="隆城国际机场正进入完善阶段。图片：MT"></div><p align="center"><em>隆城国际机场正进入完善阶段。图片：MT</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9070-993-6081.jpeg&q=75" alt="隆城国际机场正进入完善阶段。图片：MT"></div><p align="center"><em>隆城国际机场正进入完善阶段。图片：MT</em></p>
 
 按照新计划，国内航班预计从2027年10月起投入运营，与2027—2028年冬季航班时刻表衔接。国际航班方面，ACV将完成所有剩余项目，确保符合第一阶段验收条件，随后公布项目竣工。
 
@@ -286,7 +286,7 @@ ACV须尽快完善企业权限范围内的整体优惠计划，包括服务价�
 
 12月18日，越南政府办公厅发布政府副总理阮文胜在有关暂缓出境问题及处理积压税号会议上的总结通知，提出相关工作成果及排除羁绊的措施。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9068-2181-9740.jpeg?w=800&ssl=1&quality=75" alt="政府副总理阮文胜在有关暂缓出境问题及处理积压税号的成果报告和排除羁绊措施会议上。图片：政府办公厅"></div><p align="center"><em>政府副总理阮文胜在有关暂缓出境问题及处理积压税号的成果报告和排除羁绊措施会议上。图片：政府办公厅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9068-2181-9740.jpeg&q=75" alt="政府副总理阮文胜在有关暂缓出境问题及处理积压税号的成果报告和排除羁绊措施会议上。图片：政府办公厅"></div><p align="center"><em>政府副总理阮文胜在有关暂缓出境问题及处理积压税号的成果报告和排除羁绊措施会议上。图片：政府办公厅</em></p>
 
 根据通知，副总理责成财政部牵头，与司法部及有关部委、机构协调，研究在落实国会第63号《决议》期间暂停采取暂缓出境措施的方案。该《决议》关于处理营业牌照税欠款及滞纳金的特别政策，旨在为纳税人排除困难，有效期至2028年6月底。财政部须将有关方案纳入政府关于实施税收管理法律特别政策、为纳税人排除困难的《决议》草案，并于12月内提交政府，征求政府成员意见。
 
@@ -324,13 +324,81 @@ ACV须尽快完善企业权限范围内的整体优惠计划，包括服务价�
 
 
 ---
+### 进出口总额突破1万亿美元大关 越南巩固贸易地位
+
+*2026-12-19 08:00*
+
+据越通社报道，越南货物进出口总额历史上首次突破1万亿美元大关，标志着贸易规模与经济一体化水平迈上新台阶。在全球贸易动荡加剧、关税政策多变、各市场对进口商品要求不断提高的背景下，所面临的挑战不仅在于保持增长势头，还在于拓展市场、提升竞争力，巩固越南货在全球供应链中的地位。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9041-4981-7988.jpeg&q=75" alt="海防市沥县港。图自越通社"></div><p align="center"><em>海防市沥县港。图自越通社</em></p>
+
+据工商部报告，2026年10月，货物进出口总额即突破1万亿美元。今年前11个月，进出口总额约达1万1372亿美元，同比增长35.2%。其中，出口额为5647亿美元，增长31%；进口额为5725亿美元，增长39.5%。值得注意的是，出口增速接近政府设定的全年15%至16%目标的两倍。
+
+这一成果体现了国内生产能力的拓展、外商直接投资（FDI）企业的作用、自由贸易协定（FTA）的利用成效以及企业界的适应努力。出口结构继续朝着提高加工制造业比重的方向转型，前11个月，该类商品占出口总额的89.3%。其中，计算机、电子产品及零部件出口额达1784亿2000万美元，同比增长83.9%，成为重要增长动力之一。
+
+1万亿美元这一里程碑也彰显了越南在全球货物贸易中日益提升的地位。从一个出口规模尚显有限的经济体，越南已跃升至全球货物出口排名前20位的国家行列，逐步确立其在国际生产与供应网络中的地位。
+
+工商部进出口厅厅长阮英山表示，1万亿美元里程碑是国内生产能力、外商直接投资（FDI）领域、自由贸易协定（FTA）的利用，以及企业拓展和多元化市场努力共同取得的成果。在新的发展阶段，面临的要求不仅是扩大规模，还包括提升质量、增加国产货价值、降低对外部供应的依赖，并提升越南企业在全球价值链中的地位。
+
+越南金融咨询协会经济专家吴志龙认为，进出口总额突破1万亿美元体现了经济韧性以及市场调控与发展的成效。为奠定长期发展基础，越南需要从外延扩张转向内涵深化，将市场拓展与配套工业结合起来，提高本地化率，并推动贸易政策与产业政策衔接。
+
+国会代表陈黄银认为，签署18项自由贸易协定（FTA）开辟了广阔空间，加上品牌信誉优势，助力越南进出口总额于10月突破1万亿美元大关，跻身全球出口额排名前20位的国家行列。
+
+丁仲盛副教授强调，今年只是首次突破这一门槛，因此，要稳固并守住1万亿美元规模，需要各部委、地方以及生产和进出口力量共同努力。
+
+进出口厅副厅长郑氏秋贤表示，工商部注重提供有关各项承诺、关税优惠、原产地规则及贸易救济方面的信息。工商部还协调推进新协定的谈判，其中包括南方共同市场（Mercosur），同时通过越南驻外商务处系统加强与各伙伴的对接，为企业提供支持。
+
+专家认为，突破1万亿美元大关是一个重要里程碑，但巩固成果、提升增长质量才是长期要求。当市场拓展政策与生产能力、原材料自主保障能力及提高国内附加值协同推进时，越南进出口将拥有更加坚实的基础，继续为经济增长作出贡献，并进一步巩固越南在全球贸易中的地位。
+
+標籤：进出口、贸易额、出口额、进口额、1万亿美元、工商部、进出口厅、自由贸易、贸易协定、外商投资
+
+
+---
+### 数字化转型将通关时间缩短至2分钟
+
+*2026-12-19 07:37*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-8078-1762.jpg&q=75" alt="企业和货主在友谊国际口岸海关办理货物进出口手续。图自越通社"></div><p align="center"><em>企业和货主在友谊国际口岸海关办理货物进出口手续。图自越通社</em></p>
+
+据越通社报道，在谅山省各口岸，货物进出口活动日益活跃，同时对快速、准确、透明办理通关手续也提出了更高要求。为贯彻落实越南党中央政治局关于推动科技、创新和国家数字化转型实现突破的第57号决议，推进数字海关系统建设，试点实施与海关单证资料数字化相结合的集中通关模式，越南第六区海关分局已将数字化转型确立为核心举措，旨在提升管理能力，同时为增加财政收入拓展更多空间。
+
+2026年，第六区海关分局继续升级软件系统，开发服务管理与业务工作的应用程序。其中最为突出的是出入境公路运输车辆管理软件，实现了与谅山省数字口岸平台及智慧口岸系统的数据互联共享，为自2027年1月1日起实施口岸基础设施使用费自动征收奠定了基础。
+
+得益于该软件，每辆车的通关手续办理时间从约10分钟缩短至2分钟；一线直接办理业务的海关工作人员从25人减少至5人，精简80%。2026年，该系统累计协助办理出入境车辆超过63.4万辆次，接收电子舱单超过63.4万份。
+
+自2026年9月起，该分局在所有公路口岸推行多份报关单通过同一个二维码进行非现金支付模式。将电子申报、电子货物清单的接收与确认以及在线支付整合起来，有效减少了线下交易和等待时间，进一步提升了公开透明度。
+
+河内阳东发展进出口有限责任公司代表裴林平表示，电子申报和二维码支付帮助企业更加主动地办理手续、调配车辆和安排货物交接计划。经常经由友谊国际口岸通行的宁平省司机阮文安也评价称，电子化手续有助于司机灵活掌握行程，降低额外费用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1-1746-8996.jpg&q=75" alt="potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1.jpg"></div><p align="center"><em>potal-lang-son-kim-ngach-xuat-nhap-khau-dat-tren-635-ty-usd-1.jpg</em></p>
+
+整机进口机械设备接受友谊国际口岸海关力量对车架号、发动机号及原产地证明的仔细检查。图自越通社
+
+目前，第六区海关分局正在完善一款人工智能应用软件，以辅助查询档案编号和办理海关手续。该软件按照“人工智能辅助人类”的方向开发，可帮助海关工作人员快速查询海关手续相关规定，参考商品归类建议并确定档案编号，预计于2027年第一季度投入运行。第六区海关分局局长阮文环表示，数字化转型必须为企业带来直接实惠，助力缩短通关时间、降低成本、减少纸质单证并提升管理效能。
+
+在推进数字化转型的同时，面对企业、报关单和运输车辆数量不断增加的形势，该分局同步落实财政收入调控、防止税款流失及进出口活动监管等措施。
+
+2026年，该分局管辖的谅山地区进出口总额达1260.7亿美元，同比增长40%。其中，出口额达385.7亿美元，增长28.7%；进口额达875亿美元，增长45.7%。国家财政收入约达23.2万亿越盾，创历史新高。
+
+该分局严格落实越南海关局于2026年1月16日签发的第3366号指示精神推进收入调控，成立财政收入指导委员会，将任务指标细化分解至各单位，跟踪进度并及时纾困解难。同时，切实加强风险管理、放行后稽查、单证复核及在线监控工作，严厉查处违规行为，防止税款流失。
+
+友谊国际口岸海关队副队长吴蓝山介绍，预计截至2026年12月底，该单位财政收入将超过10.93万亿越盾，同比增长167%。该单位积极吸引企业进口电子元器件、机械设备、运输车辆等高税率商品，同时加大检查力度，及时发现违规行为并依法追征、核定税款。
+
+据海关部门分析，目前财政收入仍较大程度依赖汽车及机械设备，而部分商品的进口需求因投资需求趋于饱和而有所收缩；同时，对华农产品出口也受到检疫和溯源规定日益严格的影响。为此，第六区海关分局正制定贴合实际的财政收入调控方案，在巩固现有税源的同时积极发掘新的潜在税源。
+
+2027年，该分局承担的国家财政收入预算目标为18.6万亿越盾。该单位将继续把行政审批制度改革与数字化转型紧密结合，大力推进人工智能应用；同时充分依托正在投资完善的友谊—芝陵、同登—茶岭高速公路及物流体系优势，积极吸引外资企业，全力保障重点投资项目所需机械设备和物资的进口。
+
+標籤：谅山省第六区海关分局、海关数字化转型、第57号决议、集中通关模式、通关时间缩短、智慧口岸数据互联共享、二维码非现金支付、进出口活动、友谊国际口岸、海关业务
+
+
+---
 ### 越南承诺合作推动现代、包容、高效的国际贸易法律框架
 
 *2026-12-19 07:00*
 
 据越通社报道，12月17日，联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式在奥地利首都维也纳联合国总部隆重举行。仪式由联合国副秘书长兼法律顾问埃莉诺·哈马舍尔德（Elinor Hammarskjöld）和UNCITRAL执行秘书安娜·茹班-布雷（Anna Joubin Bret）共同主持。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9042-2114-7122.jpeg?w=800&ssl=1&quality=75" alt="联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社"></div><p align="center"><em>联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9042-2114-7122.jpeg&q=75" alt="联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社"></div><p align="center"><em>联合国国际贸易法委员会（UNCITRAL）成立60周年纪念仪式现场。图自越通社</em></p>
 
 UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统一、协调和现代化，致力于消除跨境贸易中的法律障碍，促进经济可持续发展。此次纪念仪式回顾了委员会过去60年取得的成就，并就国际贸易深刻变革背景下的未来发展方向进行了交流。
 
@@ -348,7 +416,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 *2026-12-18 22:00*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/potal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-6229-629.jpg?w=800&ssl=1&quality=75" alt="虾类加工出口。图自越通社"></div><p align="center"><em>虾类加工出口。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-kim-ngach-xuat-khau-tinh-ca-mau-tang-gan-6229-629.jpg&q=75" alt="虾类加工出口。图自越通社"></div><p align="center"><em>虾类加工出口。图自越通社</em></p>
 
 据越通社报道，尽管外部变化难以预料，2026年越南经济仍保持令人瞩目的增长势头。亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨（Scott Roberts）近日接受越通社记者采访时，就2026年越南增长成果、2027年前景及今后需优先推进的改革分享了看法。
 
@@ -360,7 +428,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 与此同时，其他一些因素可能只是暂时性的，如公共投资项目资金拨付进度、信贷增长以及为应对全球贸易不确定性而提前加快的出口活动。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/potal-gms-28-dien-dan-chinh-quyen-dia-phuong-1-548-4540.jpg?w=800&ssl=1&quality=75" alt="potal-gms-28-dien-dan-chinh-quyen-dia-phuong-1.jpg"></div><p align="center"><em>potal-gms-28-dien-dan-chinh-quyen-dia-phuong-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-gms-28-dien-dan-chinh-quyen-dia-phuong-1-548-4540.jpg&q=75" alt="potal-gms-28-dien-dan-chinh-quyen-dia-phuong-1.jpg"></div><p align="center"><em>potal-gms-28-dien-dan-chinh-quyen-dia-phuong-1.jpg</em></p>
 
 亚洲开发银行（ADB）驻越南国别主任斯科特·罗伯茨。图自越通社
 
@@ -396,7 +464,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 *2026-12-18 21:30*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9040-1867-773.jpeg?w=800&ssl=1&quality=75" alt="胡志明市协福工业区一角。图：越通社"></div><p align="center"><em>胡志明市协福工业区一角。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9040-1867-773.jpeg&q=75" alt="胡志明市协福工业区一角。图：越通社"></div><p align="center"><em>胡志明市协福工业区一角。图：越通社</em></p>
 
 据越通社报道，世邦魏理仕（Cushman & Wakefield）发布的《2027年亚太地区工业地产展望报告》（APAC Outlook 2027）预测，工业领域的蓬勃发展浪潮将推动2027年越南经济增长率达到11%。随着外国直接投资（FDI）资金流入，以及物流基础设施体系不断完善，这一增长前景正为越南国内工业地产市场奠定基础。
 
@@ -428,13 +496,13 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 18日上午，在昆岛特区开展工作期间，第十六届国会专职代表与胡志明市国会代表团联合前往杭胶陵园、杭阳陵园及昆岛祠堂，举行敬香仪式，缅怀英雄烈士。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9046-7221-8573.jpeg" alt="各位代表在昆岛敬香，缅怀英雄烈士。"></div><p align="center"><em>各位代表在昆岛敬香，缅怀英雄烈士。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9046-7221-8573.jpeg&q=75" alt="各位代表在昆岛敬香，缅怀英雄烈士。"></div><p align="center"><em>各位代表在昆岛敬香，缅怀英雄烈士。</em></p>
 
 出席活动的有：国会代表工作委员会常务副主任谢氏安，胡志明市市委常务处委员、市国会代表团专职副团长武玉清竹。
 
 在庄严肃穆的气氛中，代表团前往杭胶陵园敬香，并默哀缅怀在昆岛战争岁月中英勇牺牲的英雄烈士和爱国同胞。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9047-8062-753.jpeg?w=800&ssl=1&quality=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9047-8062-753.jpeg&q=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
 
 各位代表瞻仰杭阳陵园。
 
@@ -444,7 +512,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 在昆岛祠堂，代表团举行鸣钟仪式，并敬香缅怀胡志明主席、已故党中央总书记黎鸿峰及在昆岛牺牲的英雄烈士。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9048-1994-7153.jpeg?w=800&ssl=1&quality=50"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9048-1994-7153.jpeg&q=30"></div>
 
 瞻仰人民武装力量英雄烈士武氏六之墓。
 
@@ -460,7 +528,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 2026年前10个月，电动摩托车销量超过107万辆，同比增长182%。然而，越南电动车市场仍面临充电基础设施、车辆安全以及核心技术自主能力等多方面挑战。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/thi-truong-xe-dien-443-3701.jpg?w=800&ssl=1&quality=75" alt="出席“电动车市场：迈向绿色交通生态体系”座谈会的代表。图：国雄"></div><p align="center"><em>出席“电动车市场：迈向绿色交通生态体系”座谈会的代表。图：国雄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fthi-truong-xe-dien-443-3701.jpg&q=75" alt="出席“电动车市场：迈向绿色交通生态体系”座谈会的代表。图：国雄"></div><p align="center"><em>出席“电动车市场：迈向绿色交通生态体系”座谈会的代表。图：国雄</em></p>
 
 12月18日上午，《一个世界》杂志在胡志明市举行“电动车市场：迈向绿色交通生态体系”座谈会，约300名代表出席，包括各部委、行业、协会代表、专家及企业代表。
 
@@ -470,7 +538,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 然而，市场仍潜藏诸多安全风险。阮清平硕士警告，部分电动自行车存在违规改装现象，原本按照规定功率低于250瓦、最高时速低于25公里的车辆，被改装至功率超过600瓦、时速达到60至65公里。加装蓄电池、使用来源不明的电池，也进一步增加了起火、爆炸风险，并给车辆检验工作带来困难。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/thi-truong-xe-dien-1-5105-6560.jpg?w=800&ssl=1&quality=75" alt="thi-truong-xe-dien-1.jpg"></div><p align="center"><em>thi-truong-xe-dien-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fthi-truong-xe-dien-1-5105-6560.jpg&q=75" alt="thi-truong-xe-dien-1.jpg"></div><p align="center"><em>thi-truong-xe-dien-1.jpg</em></p>
 
 “电动车市场：迈向绿色交通生态体系”座谈会。图：国雄
 
@@ -492,7 +560,7 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 
 12月18日下午，古巴驻越南大使馆在河内举行仪式，向越南红十字会移交古巴共和国团结勋章，并向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/potal-nha-nuoc-cuba-trao-tang-huan-chuong-doan-ket-cho-hoi-chu-thap-do-viet-nam-9229833-8874-9055.jpg?w=800&ssl=1&quality=75" alt="受古巴共和国主席委托，古巴驻越南大使馆在河内举行仪式，向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。"></div><p align="center"><em>受古巴共和国主席委托，古巴驻越南大使馆在河内举行仪式，向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-nha-nuoc-cuba-trao-tang-huan-chuong-doan-ket-cho-hoi-chu-thap-do-viet-nam-9229833-8874-9055.jpg&q=75" alt="受古巴共和国主席委托，古巴驻越南大使馆在河内举行仪式，向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。"></div><p align="center"><em>受古巴共和国主席委托，古巴驻越南大使馆在河内举行仪式，向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。</em></p>
 
 据越通社报道，12月18日下午，受古巴共和国主席委托，古巴驻越南大使馆在河内举行仪式，向越南红十字会移交古巴共和国团结勋章，并向原越南红十字会副主席兼秘书长阮海英移交友谊勋章。
 
@@ -511,72 +579,6 @@ UNCITRAL由联合国大会于1966年设立，负责推动国际贸易法的统�
 在仪式上，阮海英同志对荣获古巴友谊勋章感到荣幸。他相信，越古两国关系将万古长青、世代相传。
 
 標籤：越南红十字会、古巴共和国团结勋章、原越南红十字会副主席阮海英获友谊勋章、越古传统特殊友好关系、越南援古募捐活动、粮食援助、援古人道主义、国际团结、越南古巴、人道主义援助
-
-
----
-### 政府总理黎明兴高度评价联合国驻越南协调员为促进双方关系所作贡献
-
-*2026-12-18 20:02*
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-5226-7074.jpg?w=800&ssl=1&quality=75" alt="越南政府总理黎明兴会见联合国驻越南协调员宝琳·塔梅西斯。图自越通社"></div><p align="center"><em>越南政府总理黎明兴会见联合国驻越南协调员宝琳·塔梅西斯。图自越通社</em></p>
-
-据越通社报道，12月18日，越南政府总理黎明兴会见了即将结束工作任期前来辞行拜会的联合国驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。
-
-黎明兴总理祝贺宝琳·塔梅西斯圆满完成在越任期，并高度评价她近年来在促进越南与联合国合作关系中所作出的努力和切实贡献。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-1-2238-6130.jpg?w=800&ssl=1&quality=75" alt="potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-1.jpg"></div><p align="center"><em>potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-1.jpg</em></p>
-
-越南政府总理黎明兴发表讲话。图自越通社
-
-黎明兴总理对宝琳·塔梅西斯在落实《2022—2026年越南与联合国可持续发展合作战略框架》、促进联合国各机构与越南各部委和地方之间协调配合以及支持越南实现可持续发展目标等方面发挥的积极高效协调作用给予充分肯定。
-
-黎明兴总理重申，越南一向重视联合国在维护和平、促进国际合作与可持续发展中的作用，并强调，越南将继续作为联合国积极、负责任的成员国，为联合国致力于和平、合作与发展的共同努力作出实质性贡献。
-
-谈及今后合作方向，黎明兴总理希望联合国继续与越南同行并深化合作，助力越南提升国家治理能力，推动创新、人工智能治理、可持续发展，应对网络犯罪和气候变化等挑战；同时建议双方联合举办富有意义的纪念活动，庆祝越南加入联合国50周年。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-2-4397-2831.jpg?w=800&ssl=1&quality=75" alt="potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-2.jpg"></div><p align="center"><em>potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-2.jpg</em></p>
-
-联合国驻越南协调员宝琳·塔梅西斯发表讲话。图自越通社
-
-宝琳·塔梅西斯感谢越南党、国家以及各部委领导人为她顺利完成各项工作任务，推动越南与联合国合作关系日益深化所提供的支持与帮助。
-
-宝琳·塔梅西斯强调，联合国各机构愿与越南同行，支持越南实现到2045年成为高收入国家、到2050年实现净零排放等目标并成功落实各项可持续发展目标。
-
-黎明兴总理希望宝琳·塔梅西斯继续成为越南与联合国及国际社会之间的桥梁纽带，为推动越南与联合国合作关系日益走深走实作出贡献。
-
-標籤：政府总理、黎明兴、联合国驻越南协调员、宝琳·塔梅西斯、辞行拜会、越南与联合国合作关系、2022—2026年越南与联合国可持续发展合作战略框架、越南加入联合国50周年
-
-
----
-### 护航5500亿美元出口目标：越南驻外商务处成为企业“出海”的坚实后盾
-
-*2026-12-18 19:30*
-
-据越通社报道，在每一批越南商品进入新市场、每一份合同签署或每一项贸易障碍得到化解的背后，都离不开商务处干部的支持与陪伴。越南驻外商务处系统正日益深入地参与市场开放、企业对接、风险应对以及保护越南商品合法权益等工作。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/potal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-2-5222-1421.jpeg?w=800&ssl=1&quality=75" alt="2026年2月，越南驻德国商务处在柏林Selgros Lichtenberg超市举行“越南商品日”活动。"></div><p align="center"><em>2026年2月，越南驻德国商务处在柏林Selgros Lichtenberg超市举行“越南商品日”活动。</em></p>
-
-在越南迈入新发展阶段、力争实现2026—2030年国内生产总值（GDP）年均增长10%以上的背景下，出口继续成为推动经济发展的重要动力。2026年，越南工商部门被赋予实现出口增长15%至16%的目标，力争将出口额提升至5460亿至5500亿美元。
-
-越南工商部部长黎孟雄强调，为实现高速和可持续发展目标，越南必须在工业、能源、贸易和国际一体化领域取得实质性突破，着力从粗放式发展向提升质量、效益和附加值转型。在此进程中，越南驻外商务处系统必须成为国家对外经济调控能力的重要组成部分，坚持统一运作、突出重点，并与国家各阶段的发展优先事项紧密结合。
-
-本着以企业为中心的方针，各驻外商务处积极提供市场信息、核实合作伙伴资质、调研分销体系并快速应对突发问题。在菲律宾，越南商务参赞黎富强每日更新市场动态，并运用数字工具和人工智能缩短数据收集时间，将精力集中于分析研判和向企业提出建议。商务处还支持平西食品股份公司与合作伙伴对接、参加展会，拓展进入当地零售体系的机会。
-
-在北欧，越南驻瑞典兼驻丹麦、挪威、爱尔兰和拉脱维亚商务参赞阮氏黄翠表示，产品要想站稳脚跟，必须符合当地法规、消费偏好和市场时机。商务处为此建立了信息网络和合作伙伴数据库，组织宣传推广、试用体验活动并帮助对接分销商。
-
-各驻外商务处还积极助力推动贸易框架协定。历经7年多时间、12轮谈判，《越南与以色列自由贸易协定》（VIFTA）于2023年7月25日正式签署，并于2024年11月17日生效。商务参赞黎泰和表示，越南驻以色列商务处在双方谈判代表团之间发挥了桥梁作用，负责传递信息、督促谈判进度并推动化解难点堵点。2026年，《越南与欧洲自由贸易联盟（EFTA）自由贸易协定》谈判历时14年，经16轮正式谈判和5轮技术谈判后宣告结束。越南驻瑞典商务处为传递EFTA相关标准、支持企业了解市场机遇和法规发挥了作用。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_18/potal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-1-3385-4819.jpeg?w=800&ssl=1&quality=75" alt="potal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-1.jpeg"></div><p align="center"><em>potal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-1.jpeg</em></p>
-
-越南驻墨西哥商务参赞阮氏庄在第32届墨西哥外贸大会（Congreso COMCE 32）上介绍越南展位。
-
-在贸易救济领域，越南驻比利时商务参赞陈玉军介绍，商务处持续跟踪政策动态，及时就比利时及欧盟的贸易救济调查风险和技术性贸易壁垒发出预警，涵盖碳边境调节机制（CBAM）、反毁林法规、环保标准及产品溯源体系等。越南木材与林产品协会副主席兼秘书长吴士怀高度评价越南工商部、贸易防御局及驻外商务处系统在指导企业准备材料、参加听证会以及在美国发起的贸易调查中维护合法权益方面的协调配合。
-
-驻外商务处的支持在多个市场取得了实际成效。在马来西亚，商务处协助Aodai Coffee和NONLA Coffee进入永旺（AEON）超市系统，完善了质量、包装、标签及供应能力等要求。在日本，Food Force公司与越南驻日本大使馆及商务处协同配合，历经近一年的测试、评估与谈判，成功将越南传统鱼露及食品原料引入松屋（Matsuya）连锁餐饮系统。在中东，越南工商部海外市场发展司、越南驻阿联酋商务处与LuLu集团之间的对接，帮助在海运受阻情况下维持农产品供应。2026年4月和5月执飞的两班包机每班运载约98吨蔬果，有效保障了供应链畅通。
-
-2027年，各驻外商务处将继续推进在马来西亚永旺超市举办“越南商品周”活动，动员北非企业参加“2027年越南国际采购展”（Vietnam International Sourcing 2027），对接投资与技术合作并拓展供应链。驻外商务处系统将继续充当企业在驻在国市场的坚实后盾，推动越南产品和国家信誉更广泛地走向世界。
-
-標籤：出口目标、越南商品、市场开放、企业对接、风险应对、国际一体化、市场信息、人工智能、自由贸易协定、贸易救济
 
 
 ---
@@ -812,19 +814,85 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 
 ---
+### 政府总理黎明兴高度评价联合国驻越南协调员为促进双方关系所作贡献
+
+*2026-12-18 20:02*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-5226-7074.jpg&q=75" alt="越南政府总理黎明兴会见联合国驻越南协调员宝琳·塔梅西斯。图自越通社"></div><p align="center"><em>越南政府总理黎明兴会见联合国驻越南协调员宝琳·塔梅西斯。图自越通社</em></p>
+
+据越通社报道，12月18日，越南政府总理黎明兴会见了即将结束工作任期前来辞行拜会的联合国驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。
+
+黎明兴总理祝贺宝琳·塔梅西斯圆满完成在越任期，并高度评价她近年来在促进越南与联合国合作关系中所作出的努力和切实贡献。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-1-2238-6130.jpg&q=75" alt="potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-1.jpg"></div><p align="center"><em>potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-1.jpg</em></p>
+
+越南政府总理黎明兴发表讲话。图自越通社
+
+黎明兴总理对宝琳·塔梅西斯在落实《2022—2026年越南与联合国可持续发展合作战略框架》、促进联合国各机构与越南各部委和地方之间协调配合以及支持越南实现可持续发展目标等方面发挥的积极高效协调作用给予充分肯定。
+
+黎明兴总理重申，越南一向重视联合国在维护和平、促进国际合作与可持续发展中的作用，并强调，越南将继续作为联合国积极、负责任的成员国，为联合国致力于和平、合作与发展的共同努力作出实质性贡献。
+
+谈及今后合作方向，黎明兴总理希望联合国继续与越南同行并深化合作，助力越南提升国家治理能力，推动创新、人工智能治理、可持续发展，应对网络犯罪和气候变化等挑战；同时建议双方联合举办富有意义的纪念活动，庆祝越南加入联合国50周年。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fpotal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-2-4397-2831.jpg&q=75" alt="potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-2.jpg"></div><p align="center"><em>potal-thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-2.jpg</em></p>
+
+联合国驻越南协调员宝琳·塔梅西斯发表讲话。图自越通社
+
+宝琳·塔梅西斯感谢越南党、国家以及各部委领导人为她顺利完成各项工作任务，推动越南与联合国合作关系日益深化所提供的支持与帮助。
+
+宝琳·塔梅西斯强调，联合国各机构愿与越南同行，支持越南实现到2045年成为高收入国家、到2050年实现净零排放等目标并成功落实各项可持续发展目标。
+
+黎明兴总理希望宝琳·塔梅西斯继续成为越南与联合国及国际社会之间的桥梁纽带，为推动越南与联合国合作关系日益走深走实作出贡献。
+
+標籤：政府总理、黎明兴、联合国驻越南协调员、宝琳·塔梅西斯、辞行拜会、越南与联合国合作关系、2022—2026年越南与联合国可持续发展合作战略框架、越南加入联合国50周年
+
+
+---
+### 护航5500亿美元出口目标：越南驻外商务处成为企业“出海”的坚实后盾
+
+*2026-12-18 19:30*
+
+据越通社报道，在每一批越南商品进入新市场、每一份合同签署或每一项贸易障碍得到化解的背后，都离不开商务处干部的支持与陪伴。越南驻外商务处系统正日益深入地参与市场开放、企业对接、风险应对以及保护越南商品合法权益等工作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2Fpotal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-2-5222-1421.jpeg&q=75" alt="2026年2月，越南驻德国商务处在柏林Selgros Lichtenberg超市举行“越南商品日”活动。"></div><p align="center"><em>2026年2月，越南驻德国商务处在柏林Selgros Lichtenberg超市举行“越南商品日”活动。</em></p>
+
+在越南迈入新发展阶段、力争实现2026—2030年国内生产总值（GDP）年均增长10%以上的背景下，出口继续成为推动经济发展的重要动力。2026年，越南工商部门被赋予实现出口增长15%至16%的目标，力争将出口额提升至5460亿至5500亿美元。
+
+越南工商部部长黎孟雄强调，为实现高速和可持续发展目标，越南必须在工业、能源、贸易和国际一体化领域取得实质性突破，着力从粗放式发展向提升质量、效益和附加值转型。在此进程中，越南驻外商务处系统必须成为国家对外经济调控能力的重要组成部分，坚持统一运作、突出重点，并与国家各阶段的发展优先事项紧密结合。
+
+本着以企业为中心的方针，各驻外商务处积极提供市场信息、核实合作伙伴资质、调研分销体系并快速应对突发问题。在菲律宾，越南商务参赞黎富强每日更新市场动态，并运用数字工具和人工智能缩短数据收集时间，将精力集中于分析研判和向企业提出建议。商务处还支持平西食品股份公司与合作伙伴对接、参加展会，拓展进入当地零售体系的机会。
+
+在北欧，越南驻瑞典兼驻丹麦、挪威、爱尔兰和拉脱维亚商务参赞阮氏黄翠表示，产品要想站稳脚跟，必须符合当地法规、消费偏好和市场时机。商务处为此建立了信息网络和合作伙伴数据库，组织宣传推广、试用体验活动并帮助对接分销商。
+
+各驻外商务处还积极助力推动贸易框架协定。历经7年多时间、12轮谈判，《越南与以色列自由贸易协定》（VIFTA）于2023年7月25日正式签署，并于2024年11月17日生效。商务参赞黎泰和表示，越南驻以色列商务处在双方谈判代表团之间发挥了桥梁作用，负责传递信息、督促谈判进度并推动化解难点堵点。2026年，《越南与欧洲自由贸易联盟（EFTA）自由贸易协定》谈判历时14年，经16轮正式谈判和5轮技术谈判后宣告结束。越南驻瑞典商务处为传递EFTA相关标准、支持企业了解市场机遇和法规发挥了作用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_18%2Fpotal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-1-3385-4819.jpeg&q=75" alt="potal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-1.jpeg"></div><p align="center"><em>potal-tang-cuong-ket-noi-doanh-nghiep-viet-nam-mexico-9119536-1.jpeg</em></p>
+
+越南驻墨西哥商务参赞阮氏庄在第32届墨西哥外贸大会（Congreso COMCE 32）上介绍越南展位。
+
+在贸易救济领域，越南驻比利时商务参赞陈玉军介绍，商务处持续跟踪政策动态，及时就比利时及欧盟的贸易救济调查风险和技术性贸易壁垒发出预警，涵盖碳边境调节机制（CBAM）、反毁林法规、环保标准及产品溯源体系等。越南木材与林产品协会副主席兼秘书长吴士怀高度评价越南工商部、贸易防御局及驻外商务处系统在指导企业准备材料、参加听证会以及在美国发起的贸易调查中维护合法权益方面的协调配合。
+
+驻外商务处的支持在多个市场取得了实际成效。在马来西亚，商务处协助Aodai Coffee和NONLA Coffee进入永旺（AEON）超市系统，完善了质量、包装、标签及供应能力等要求。在日本，Food Force公司与越南驻日本大使馆及商务处协同配合，历经近一年的测试、评估与谈判，成功将越南传统鱼露及食品原料引入松屋（Matsuya）连锁餐饮系统。在中东，越南工商部海外市场发展司、越南驻阿联酋商务处与LuLu集团之间的对接，帮助在海运受阻情况下维持农产品供应。2026年4月和5月执飞的两班包机每班运载约98吨蔬果，有效保障了供应链畅通。
+
+2027年，各驻外商务处将继续推进在马来西亚永旺超市举办“越南商品周”活动，动员北非企业参加“2027年越南国际采购展”（Vietnam International Sourcing 2027），对接投资与技术合作并拓展供应链。驻外商务处系统将继续充当企业在驻在国市场的坚实后盾，推动越南产品和国家信誉更广泛地走向世界。
+
+標籤：出口目标、越南商品、市场开放、企业对接、风险应对、国际一体化、市场信息、人工智能、自由贸易协定、贸易救济
+
+
+---
 ### 越中陆地边界联委会举行第十三次会议
 
 *2026-12-18 19:00*
 
 12月16日至17日，越中陆地边界联合委员会第十三次会议在中国云南省举行。会上，双方一致同意继续加强协调配合，妥善处理边境发生的各类事件，并积极落实两国合作发展协议与倡议。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9059-4261-2922.jpeg?w=800&ssl=1&quality=75" alt="双方代表团团长签署并交换会议备忘录。（图：茶眉）"></div><p align="center"><em>双方代表团团长签署并交换会议备忘录。（图：茶眉）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9059-4261-2922.jpeg&q=75" alt="双方代表团团长签署并交换会议备忘录。（图：茶眉）"></div><p align="center"><em>双方代表团团长签署并交换会议备忘录。（图：茶眉）</em></p>
 
 越南代表团由外交部国家边界委员会副主任阮黄海率领。中国代表团由外交部边界与海洋事务司公使衔参赞、中国分委会主席陈晨率领。双方联委会分委会成员单位的各部、部门及地方代表也出席了会议。
 
 在亲切友好、真诚坦率、相互尊重和理解的气氛中，联委会总结了自第十二次会议（2025年11月）以来取得的成果及尚待解决的问题，并据此确定下一阶段需要重点推进的任务。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9060-2847-726.jpeg?w=800&ssl=1&quality=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9060-2847-726.jpeg&q=75" alt="Ctri"></div><p align="center"><em>Ctri</em></p>
 
 双方代表合影留念。（图：茶眉）
 
@@ -844,7 +912,7 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 据越通社报道，12月17日，2026年越南—以色列战略技术机构和企业对接会以线上形式举行，连接河内和特拉维夫两个会场，越南科技部副部长黎春定以及来自两国管理机构、研究院、企业、专家和投资基金的100多名代表参加。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/potal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-3479-6462.jpg?w=800&ssl=1&quality=75" alt="2026年越南—以色列战略技术机构和企业对接会以线上形式举行。图自越通社"></div><p align="center"><em>2026年越南—以色列战略技术机构和企业对接会以线上形式举行。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Fpotal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-3479-6462.jpg&q=75" alt="2026年越南—以色列战略技术机构和企业对接会以线上形式举行。图自越通社"></div><p align="center"><em>2026年越南—以色列战略技术机构和企业对接会以线上形式举行。图自越通社</em></p>
 
 研讨会由越南科技部与越南驻以色列大使馆联合举办，旨在加强科学技术和创新创意领域组织和企业的对接，同时在对两国发展具有重要意义的科技产业中寻找合作机会。
 
@@ -854,7 +922,7 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 越南驻以色列大使阮奇山在特拉维夫会场发言时表示，越南正大力推进科学技术、创新创意和国家数字化转型，同时集中完善体制、发展高素质人力资源、建设研究基础设施、推动研究成果商业化、逐步掌握战略技术。在这一过程中，国际合作，特别是与以色列等科技强国合作，具有切实意义。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/potal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-1-1421-5301.jpg?w=800&ssl=1&quality=75" alt="potal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-1.jpg"></div><p align="center"><em>potal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Fpotal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-1-1421-5301.jpg&q=75" alt="potal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-1.jpg"></div><p align="center"><em>potal-viet-nam-va-israel-tang-cuong-ket-noi-thuc-day-hop-tac-cong-nghe-chien-luoc-1.jpg</em></p>
 
 越南驻以色列大使阮奇山在活动上发表讲话。图自越通社
 
@@ -878,11 +946,11 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 胡志明市越南祖国阵线委员会常务副主席张氏碧幸向春禄教区各位主教、神职人员及天主教教友致以诚挚祝福，祝大家欢度平安、幸福的圣诞节。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9054-7143-6130.jpeg?w=800&ssl=1&quality=75" alt="张氏碧幸同志向若望·杜文银主教赠送胡志明市委、市人民议会、市人委会及市越南祖国阵线委员会的礼物。图：蔡芳"></div><p align="center"><em>张氏碧幸同志向若望·杜文银主教赠送胡志明市委、市人民议会、市人委会及市越南祖国阵线委员会的礼物。图：蔡芳</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9054-7143-6130.jpeg&q=75" alt="张氏碧幸同志向若望·杜文银主教赠送胡志明市委、市人民议会、市人委会及市越南祖国阵线委员会的礼物。图：蔡芳"></div><p align="center"><em>张氏碧幸同志向若望·杜文银主教赠送胡志明市委、市人民议会、市人委会及市越南祖国阵线委员会的礼物。图：蔡芳</em></p>
 
 12月18日，值2026年圣诞节及2027年元旦之际，由市委常务处委员、市越南祖国阵线委员会常务副主席张氏碧幸率领的胡志明市委、市人民议会、市人委会及市越南祖国阵线委员会代表团，前往拜访模范团体和个人并致以节日问候。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9055-9813-5609.jpeg?w=800&ssl=1&quality=75" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9055-9813-5609.jpeg&q=75" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
 
 张氏碧幸同志拜访春禄教区各位主教，并致以圣诞祝贺。 图：蔡芳
 
@@ -890,7 +958,7 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 拜访期间，张氏碧幸常务副主席向各位主教、神父、修士及春禄教区全体天主教教友致以健康祝福和诚挚问候，祝大家度过一个平安、欢乐、幸福的圣诞节。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9056-6663-3318.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9056-6663-3318.jpeg&q=75"></div>
 
 张氏碧幸同志与工作代表团成员拜访春禄教区主教座堂。 图：蔡芳
 
@@ -960,13 +1028,13 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 12月18日中午，越南农业与环境部副部长、建设工程竣工验收检查委员会主席阮黄协率工作代表团，检查胡志明市涉及气候变暖因素的防潮防涝项目一期工程全部竣工验收工作。工作期间，代表团实地考察胡志明市芽皮乡芒蕉防潮闸。这是该项目的一项重点工程。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/img-9783-1042-5116.jpeg?w=800&ssl=1&quality=75" alt="越南农业与环境部副部长阮黄协实地检查在胡志明市芽皮乡的芒蕉防潮闸。图：国雄"></div><p align="center"><em>越南农业与环境部副部长阮黄协实地检查在胡志明市芽皮乡的芒蕉防潮闸。图：国雄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fimg-9783-1042-5116.jpeg&q=75" alt="越南农业与环境部副部长阮黄协实地检查在胡志明市芽皮乡的芒蕉防潮闸。图：国雄"></div><p align="center"><em>越南农业与环境部副部长阮黄协实地检查在胡志明市芽皮乡的芒蕉防潮闸。图：国雄</em></p>
 
 越南农业与环境部副部长阮黄协评价称，根据实地监测结果，该项目基本实现既定目标。若进一步做好测算、调整并优化工程运行调度，项目成效有望超过最初设定的目标。
 
 阮黄协副部长提醒，各单位须继续核查并完善运行规程，根据降雨和潮汐变化，测算并制定合理的闸门调度方案。工程运行须确保能够降低系统水位，主动腾出蓄水空间，以便在发生强降雨时协助排水，尤其是在降雨与高潮位同时出现的情况下。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/img-9784-4261-8218.jpeg?w=800&ssl=1&quality=75" alt="du-an-ngan-trieu-1.jpeg"></div><p align="center"><em>du-an-ngan-trieu-1.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fimg-9784-4261-8218.jpeg&q=75" alt="du-an-ngan-trieu-1.jpeg"></div><p align="center"><em>du-an-ngan-trieu-1.jpeg</em></p>
 
 芒蕉中心调度楼负责调度整个防潮闸系统的运行。图：国雄
 
@@ -986,13 +1054,13 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 
 据越通社报道，12月18日，越南高平省里国乡与中国广西壮族自治区崇左市及大新县政府在854—855号界碑区域联合举行货物通关仪式，正式启用里板（越南）—硕龙（中国）双边口岸所属的板孔（Bản Khoòng）—岩应通道。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9052-8159-4459.jpeg?w=800&ssl=1&quality=75" alt="首辆甘蔗运输车经由板孔-岩应通道出口。高平电子报供图"></div><p align="center"><em>首辆甘蔗运输车经由板孔-岩应通道出口。高平电子报供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9052-8159-4459.jpeg&q=75" alt="首辆甘蔗运输车经由板孔-岩应通道出口。高平电子报供图"></div><p align="center"><em>首辆甘蔗运输车经由板孔-岩应通道出口。高平电子报供图</em></p>
 
 板孔—岩应通道的通关活动依据政府《决议》实施。这是双方职能部门和地方政府经过协调、交流并做好必要准备后取得的成果，旨在增设贸易连接点，有效开发边境地区的潜力和优势。
 
 仪式上，里国乡人委会主席灵富强表示，板孔—岩应通道投入运营，对于扩大贸易往来、推动越南高平与中国广西之间的经济合作具有重要意义。新通道将为市场对接提供便利，拓宽当地农产品，特别是原料甘蔗的销路，同时为贸易、服务和运输等领域的合作拓展空间。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9053-9344-5173.jpeg?w=800&ssl=1&quality=75" alt="Kte"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9053-9344-5173.jpeg&q=75" alt="Kte"></div><p align="center"><em>Kte</em></p>
 
 双方代表按下启动按钮，标志着里板—硕龙口岸板孔-岩应通道正式投入运行。高平电子报供图
 
@@ -1005,58 +1073,6 @@ Z世代和千禧一代继续是推动全球旅游需求的力量。然而，50�
 板孔—岩应通道投入运营，为两地贸易往来增添了新的连接空间，推动进出口、边境贸易、物流及中转仓储服务发展；有助于提升农产品价值，特别是当地原料甘蔗的价值，同时推动边境经济发展，巩固越中友好合作关系。
 
 標籤：高平、广西、崇左、大新县、里国乡、板孔、岩应、硕龙口岸、货物通关、边境贸易
-
-
----
-### 提升执行能力，推动《都市发展法》落地实施
-
-*2026-12-18 17:00｜秋红*
-
-12月18日上午，胡志明市干部学院举行题为“《都市发展法》在胡志明市的实施”的科学研讨会。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/hoi-thao-luat-4405-9797.jpg?w=800&ssl=1&quality=75" alt="题为“《都市发展法》在胡志明市的实施”的科学研讨会。图：芳鸳"></div><p align="center"><em>题为“《都市发展法》在胡志明市的实施”的科学研讨会。图：芳鸳</em></p>
-
-与会代表认为，为推动法律落地实施，胡志明市须提升组织执行能力，确保各方协调一致，并切实评估政策成效。对于知识经济、低空经济等新兴经济领域，本市须加强管理、协调及风险管控能力。
-
-据胡志明市经济大学阮文勇博士研究团队介绍，低空经济开辟新的发展空间，但要形成市场，必须具备空间管理、活动协调及风险管控能力。《都市发展法》已为低空空间管理以及开展试点和受控试验活动提供法律依据。
-
-因此，研究团队建议胡志明市将工作重点从制定规章转向提升执行能力，其中须明确协调配合责任，建立以风险评估为基础的试验方式，发展共享管理基础设施，并推动数据驱动治理。
-
-2026年5月，胡志明市人委会颁布第200号计划，推动低空经济发展至2030年。该计划确定重点任务，包括开发1000米以下空域、完善体制机制、开展受控试验、规划空间及发展基础设施。
-
-从法律角度来看，胡志明市司法厅法规文本科副主任武氏青莲表示，《都市发展法》中的受控试验机制（sandbox）为本市试验人工智能（AI）、大数据（Big Data）、数字金融等领域的新技术和新商业模式创造条件。这些技术和模式此前尚无先例。此机制允许对科学技术活动中的风险采用责任豁免规定。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_18/hoi-thao-luat-1958-9183.-1jpg?w=800&ssl=1&quality=75" alt="hoi-thao-luat.-1jpg"></div><p align="center"><em>hoi-thao-luat.-1jpg</em></p>
-
-与会代表在研讨会上发表意见。图：芳鸳
-
-谈及相关政策，胡志明市科学与技术厅科技发展科主任阮氏秋霜表示，本市已分两批次颁布决议，推出多项政策，支持创新创业、研究、技术转让、知识产权、国际标准研究中心建设，以及孵化费用补助。
-
-对于受控试验机制（sandbox），新决议明确规定试验范围、期限、对象、风险监测机制、公共利益保护措施，以及扩大实施前的结果评估要求。对于相关任务和项目，采用直接委托、指定承包商等机制，也有助于缩短实施周期，同时要求明确执行能力、成果产出、责任问责及结果监督机制。
-
-標籤：胡志明市、市干部学院、都市发展法、知识经济、低空经济、胡志明市经济大学、科学研讨会、第200号计划
-
-
----
-### 胡志明市在新形势下落实免费教科书政策
-
-*2026-12-18 16:56｜邓贞*
-
-据市教育与培训厅介绍，2026年9月3日，教育与培训部颁布了关于2026—2027学年教育部门重点任务和措施的《决定》。其中，第三项任务是同步修订教育课程和教科书，以满足新要求。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9043-7377-404.jpeg?w=800&ssl=1&quality=75" alt="胡志明市教育与培训厅要求重复使用免费教科书，并准备课本，满足2027—2028学年学生免费借阅需求。"></div><p align="center"><em>胡志明市教育与培训厅要求重复使用免费教科书，并准备课本，满足2027—2028学年学生免费借阅需求。</em></p>
-
-该厅认为，教育与培训部将在2026—2027学年同步修订教育课程和教科书，因此从2028—2029学年起，往年使用的教科书可能无法重复使用。因此，若本市在2027—2028学年继续落实市人委会第446号《计划》，在全市普通教育领域推行免费教科书政策，新购置的教科书将只能使用一个学年，造成国家财政预算浪费。
-
-市教育与培训厅已向市委常务处及市人委会常务处提交报告，并抄送教育与培训部、财政厅、各坊、乡、特区人委会及普通教育机构，提请研究根据新形势调整全市普通教育免费教科书政策，具体如下：
-
-2027—2028学年将继续按照市人委会第446号《计划》推进相关工作。各普通教育机构、经常教育机构及职业教育与经常教育机构将调查家长的课本借阅需求，并盘点现有教科书，以便重复使用，避免浪费。
-
-如果课本借阅需求较2026—2027学年有所增加，各教育机构应重复使用2026—2027学年购置供学生借阅的课本，利用图书馆配备的教科书，并动员上一届学生捐赠旧课本，供下一届学生使用，以帮助2027—2028学年有借阅需求的学生和学员。
-
-制定计划，动员不再需要重复使用2026—2027学年课本的学生家长、学生及学员捐赠教科书，充实图书馆储备，以便随时向2027—2028学年有借阅需求的学生和学员提供帮助。同时，应详细测算，确保登记2027—2028学年教科书购买需求时不重复、不重叠，购买数量符合实际需求。
-
-標籤：胡志明市、教育培训厅、免费课本、教科书、课本借阅、重复使用、旧书捐赠、教育政策、普通教育、继续教育
 
 
 ---
@@ -1348,6 +1364,28 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 
 ---
+### 胡志明市在新形势下落实免费教科书政策
+
+*2026-12-18 16:56｜邓贞*
+
+据市教育与培训厅介绍，2026年9月3日，教育与培训部颁布了关于2026—2027学年教育部门重点任务和措施的《决定》。其中，第三项任务是同步修订教育课程和教科书，以满足新要求。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9043-7377-404.jpeg&q=75" alt="胡志明市教育与培训厅要求重复使用免费教科书，并准备课本，满足2027—2028学年学生免费借阅需求。"></div><p align="center"><em>胡志明市教育与培训厅要求重复使用免费教科书，并准备课本，满足2027—2028学年学生免费借阅需求。</em></p>
+
+该厅认为，教育与培训部将在2026—2027学年同步修订教育课程和教科书，因此从2028—2029学年起，往年使用的教科书可能无法重复使用。因此，若本市在2027—2028学年继续落实市人委会第446号《计划》，在全市普通教育领域推行免费教科书政策，新购置的教科书将只能使用一个学年，造成国家财政预算浪费。
+
+市教育与培训厅已向市委常务处及市人委会常务处提交报告，并抄送教育与培训部、财政厅、各坊、乡、特区人委会及普通教育机构，提请研究根据新形势调整全市普通教育免费教科书政策，具体如下：
+
+2027—2028学年将继续按照市人委会第446号《计划》推进相关工作。各普通教育机构、经常教育机构及职业教育与经常教育机构将调查家长的课本借阅需求，并盘点现有教科书，以便重复使用，避免浪费。
+
+如果课本借阅需求较2026—2027学年有所增加，各教育机构应重复使用2026—2027学年购置供学生借阅的课本，利用图书馆配备的教科书，并动员上一届学生捐赠旧课本，供下一届学生使用，以帮助2027—2028学年有借阅需求的学生和学员。
+
+制定计划，动员不再需要重复使用2026—2027学年课本的学生家长、学生及学员捐赠教科书，充实图书馆储备，以便随时向2027—2028学年有借阅需求的学生和学员提供帮助。同时，应详细测算，确保登记2027—2028学年教科书购买需求时不重复、不重叠，购买数量符合实际需求。
+
+標籤：胡志明市、教育培训厅、免费课本、教科书、课本借阅、重复使用、旧书捐赠、教育政策、普通教育、继续教育
+
+
+---
 ### 2026年亚洲汉文学学术研讨会探讨文学交流与发展
 
 *2026-12-18 10:10｜小宇*
@@ -1624,28 +1662,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 
 ---
-### 2026年越南国家创新创业节圆满落幕
-
-*2026-12-14 15:40*
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_14/potal-techfest-viet-nam-2026-hon-400-gian-hang-cong-nghe-thu-hut-nguoi-dan-trai-nghiem-9216833-2433-2652.jpg?w=800&ssl=1&quality=75" alt="2026年越南国家创新创业节圆满落幕"></div><p align="center"><em>2026年越南国家创新创业节圆满落幕</em></p>
-
-据越通社报道，经过3天的活动，为创新创业界举办了多项务实活动的2026年越南国家创新创业节（TECHFEST）于12月13日圆满落幕。
-
-组委会高度评价河内市人民委员会的密切配合，以及各部委、地方和国内外创新创业界的积极参与。
-
-在闭幕式上，越南科技部国家创新研究院院长范鸿桔表示，本届国家创新创业节以“突破行动创造价值”为主题，标志着该活动迎来第12个年头。历经十余年的形成与发展，越南创新创业生态系统取得了令人瞩目的长足进步。
-
-此前，在开幕式上，越南政府总理黎明兴明确指出，依托科学技术、创新和数字化转型的创业是国家长期战略，也是推动国家实现快速、可持续发展的核心支柱与关键动力。
-
-在评价创业节期间各项活动时，范鸿桔院长认为本届盛会留下了诸多亮眼印记。今年活动共设400个展位，吸引了全国各地的企业、科研院所、高等院校、创新创业支持机构及地方政府参展。展览选址还剑湖步行街空间举行，为科技产品与服务更加贴近市民生活创造了便利条件。特别是全国34个省市的积极参与，为地方实际发展课题与企业技术解决方案搭建了精准对接通道，从而有力推动了创新创业产品的市场培育与拓展。
-
-此外，以“From Tech to Life——将科技融入生活”为主题的全国创新创业人才选拔赛共吸引近200个项目报名参赛。系列投融资对接活动、论坛、会议及专题研讨会重点聚焦科研成果商业化转化、资金筹措、科技型企业培育、创业导师网络拓展以及深化国际合作等议题。众多部委、地方和相关机构也联合举办了围绕创新创业、数字经济、绿色创业及国际对接的专题论坛。
-
-標籤：创新创业、TECHFEST、越南科技部、政府总理、黎明兴、范鸿桔、还剑湖、步行街、西贡解放日报
-
-
----
 ### 13岁女学生遭罚深蹲250次 引发急性横纹肌溶解症
 
 *2026-12-18 16:14｜玉蓉*
@@ -1676,7 +1692,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 12月18日，胡志明市功能康复与职业病治疗医院以“连接知识——全面功能康复——提升诊疗水平”为主题举行了2026年年度科学技术会议。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/1-dai-dien-hoi-phuc-hoi-chuc-nang-viet-nam-tang-hoa-chuc-mung-hoi-nghi-262-6525.jpg?w=800&ssl=1&quality=75" alt="越南功能康复医协会代表送花祝贺会议召开。"></div><p align="center"><em>越南功能康复医协会代表送花祝贺会议召开。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2F1-dai-dien-hoi-phuc-hoi-chuc-nang-viet-nam-tang-hoa-chuc-mung-hoi-nghi-262-6525.jpg&q=75" alt="越南功能康复医协会代表送花祝贺会议召开。"></div><p align="center"><em>越南功能康复医协会代表送花祝贺会议召开。</em></p>
 
 斯次会议吸引了逾1000名专家、科学家、医生及医护人员出席。
 
@@ -1684,7 +1700,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 在此背景下，功能康复医疗已不再仅仅是治疗后的辅助性环节，而是成为全面医疗保健体系中不可或缺的重要组成部分，必须贯穿于患者诊疗与护理的全过程。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/2-pgs-ts-bs-phan-minh-hoang-giam-doc-benh-vien-phuc-hoi-chuc-nang-dieu-tri-benh-nghe-nghiep-phat-bieu-tai-hoi-nghi-4341-584.jpg?w=800&ssl=1&quality=75" alt="2-PGS-TS-BS Phan Minh Hoàng, Giám đốc Bệnh viện Phục hồi chức năng - Điều trị bệnh nghề nghiệp phát biểu tại hội nghị.jpg"></div><p align="center"><em>2-PGS-TS-BS Phan Minh Hoàng, Giám đốc Bệnh viện Phục hồi chức năng - Điều trị bệnh nghề nghiệp phát biểu tại hội nghị.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2F2-pgs-ts-bs-phan-minh-hoang-giam-doc-benh-vien-phuc-hoi-chuc-nang-dieu-tri-benh-nghe-nghiep-phat-bieu-tai-hoi-nghi-4341-584.jpg&q=75" alt="2-PGS-TS-BS Phan Minh Hoàng, Giám đốc Bệnh viện Phục hồi chức năng - Điều trị bệnh nghề nghiệp phát biểu tại hội nghị.jpg"></div><p align="center"><em>2-PGS-TS-BS Phan Minh Hoàng, Giám đốc Bệnh viện Phục hồi chức năng - Điều trị bệnh nghề nghiệp phát biểu tại hội nghị.jpg</em></p>
 
 ﻿胡志明市功能康复与职业病治疗医院院长潘明煌副教授、博士、医生在会上发言。
 
@@ -1694,7 +1710,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 会上，越南功能康复医协会副主席阮仲留副教授、博士、医生高度评价了该院在构建跨区域联动功能康复医疗网络方面所发挥的先锋带头作用。截至目前，该院的业务对接与专业辅助活动已逐步覆盖九龙江平原、南部东区、西原、中部沿海地区以及北部部分省市的众多地方医疗机构。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/3-cac-dai-bieu-tham-du-hoi-nghi-5408-4526.jpg?w=800&ssl=1&quality=75" alt="3-Các đại biểu tham dự hội nghị.jpg"></div><p align="center"><em>3-Các đại biểu tham dự hội nghị.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2F3-cac-dai-bieu-tham-du-hoi-nghi-5408-4526.jpg&q=75" alt="3-Các đại biểu tham dự hội nghị.jpg"></div><p align="center"><em>3-Các đại biểu tham dự hội nghị.jpg</em></p>
 
 ﻿与会代表出席科学技术会议。
 
@@ -1710,13 +1726,13 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 面对全国生育率持续低于更替水平的现状，已有9个地方颁布鼓励生育的决议，其中5个地方出台政策，对35岁前生育两个孩子的女性给予补助。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_17/screenshot-2026-12-17-at-095901-5009-3456-2066-5352.png?w=800&ssl=1&quality=75" alt="多个地方实施对35岁前生育两个孩子的女性给予补助的政策。资料图"></div><p align="center"><em>多个地方实施对35岁前生育两个孩子的女性给予补助的政策。资料图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_17%2Fscreenshot-2026-12-17-at-095901-5009-3456-2066-5352.png&q=75" alt="多个地方实施对35岁前生育两个孩子的女性给予补助的政策。资料图"></div><p align="center"><em>多个地方实施对35岁前生育两个孩子的女性给予补助的政策。资料图</em></p>
 
 12月17日上午，卫生部举行纪念越南人口日65周年（1961年12月26日—2026年12月26日）的集会。此次集会主题为“健康人口、繁荣国家、幸福家庭”。卫生部副部长杜春宣表示，越南的生育率从20世纪60年代初每名妇女生育约6.3个孩子，降至2006年达到更替水平，并于2007年进入人口黄金结构时期。同时，1岁以下婴儿死亡率从1993年的43.3‰降至2025年的11.2‰；人均预期寿命则从65.5岁提高至74.7岁。
 
 然而，近年来越南全国生育率持续低于更替水平。2026年，总和生育率预计为每名妇女1.9个孩子，低于1.96个孩子的目标；粗出生率下降0.6‰，与增长0.4‰的目标相反。此外，出生人口性别比仍高于自然平衡水平，人口老龄化进程加快，各地区人口素质仍存在差异。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/vowklcvo/2026_12_17/2aobork42ck1614ghqstzbrvqwiwtvgspyofdacw-3650-7602.jpg.webp?w=800&ssl=1&quality=75" alt="卫生部副部长杜春宣在纪念越南人口日65周年的集会上发表讲话。图：玉蓉"></div><p align="center"><em>卫生部副部长杜春宣在纪念越南人口日65周年的集会上发表讲话。图：玉蓉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fvowklcvo%2F2026_12_17%2F2aobork42ck1614ghqstzbrvqwiwtvgspyofdacw-3650-7602.jpg.webp&q=75" alt="卫生部副部长杜春宣在纪念越南人口日65周年的集会上发表讲话。图：玉蓉"></div><p align="center"><em>卫生部副部长杜春宣在纪念越南人口日65周年的集会上发表讲话。图：玉蓉</em></p>
 
 ﻿卫生部副部长杜春宣在纪念越南人口日65周年的集会上发表讲话。图：玉蓉
 
@@ -1738,13 +1754,13 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 12月18日上午，胡志明市各大节日纪念活动组委会在芝陵公园举行了庆祝全国抗战日80周年（1946.12.19—2026.12.19）纪念图片展开幕式。斯次展览围绕三大主题展出195幅图片，生动再现了民族在争取独立、保卫祖国斗争中的豪迈历史篇章，深刻勾勒出新时代民族自力更生、自强不息的意志以及推动国家发展的强烈渴望。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/1-vna-potal-tp-ho-chi-minh-trien-lam-anh-ky-niem-80-nam-ngay-toan-quoc-khang-chien-stand-911-301.jpg?w=800&ssl=1&quality=75" alt="市民与游客参观图片展。图：友缘-越通社"></div><p align="center"><em>市民与游客参观图片展。图：友缘-越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2F1-vna-potal-tp-ho-chi-minh-trien-lam-anh-ky-niem-80-nam-ngay-toan-quoc-khang-chien-stand-911-301.jpg&q=75" alt="市民与游客参观图片展。图：友缘-越通社"></div><p align="center"><em>市民与游客参观图片展。图：友缘-越通社</em></p>
 
 胡志明市人委会副主席阮孟强在展览开幕式上致辞时强调，80年岁月流逝，全国抗战初期的豪迈气概依然是民族捍卫独立、主权、统一与领土完整斗争史上的光辉印记。全国抗战的顽强斗志与宝贵经验在当今建设和保卫祖国的事业中继续得到传承与弘扬。
 
 1946年12月19日晚上8时整，全国抗战的枪声在首都河内打响，拉开了军民秉持“决死为祖国决生”精神英勇奋战60个昼夜的序幕。1946年12月20日上午，胡志明主席的《全国抗战号召》通过越南之声广播电台传遍全国，凝聚了全民族钢铁般的意志与对独立的炽热渴望。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_18/3-vna-potal-tp-ho-chi-minh-trien-lam-anh-ky-niem-80-nam-ngay-toan-quoc-khang-chien-stand-9289-211.jpg?w=800&ssl=1&quality=75" alt="3 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg"></div><p align="center"><em>3 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_18%2F3-vna-potal-tp-ho-chi-minh-trien-lam-anh-ky-niem-80-nam-ngay-toan-quoc-khang-chien-stand-9289-211.jpg&q=75" alt="3 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg"></div><p align="center"><em>3 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg</em></p>
 
 胡志明市人委会副主席阮孟强致辞。 图：越通社
 
@@ -1754,7 +1770,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 在崛起街，市文体厅办公大楼前展区，以“建设胡志明市迈向全球超级大都市”为主题的55幅图片，集中展示了跨区域互联互通基础设施、国际金融中心、科学技术、绿色转型、数字政府建设以及推广“胡志明文化空间”等重点发展方向。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_18/2-vna-potal-tp-ho-chi-minh-trien-lam-anh-ky-niem-80-nam-ngay-toan-quoc-khang-chien-stand-8766-6183.jpg?w=800&ssl=1&quality=75" alt="2 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg"></div><p align="center"><em>2 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_18%2F2-vna-potal-tp-ho-chi-minh-trien-lam-anh-ky-niem-80-nam-ngay-toan-quoc-khang-chien-stand-8766-6183.jpg&q=75" alt="2 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg"></div><p align="center"><em>2 vna_potal_tp_ho_chi_minh_trien_lam_anh_ky_niem_80_nam_ngay_toan_quoc_khang_chien_stand.jpg</em></p>
 
 退伍军人观展。 图：越通社
 
@@ -2770,13 +2786,43 @@ quangcaohoavan09@gmail.com;
 
 
 ---
+### 提升执行能力，推动《都市发展法》落地实施
+
+*2026-12-18 17:00｜秋红*
+
+12月18日上午，胡志明市干部学院举行题为“《都市发展法》在胡志明市的实施”的科学研讨会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fhoi-thao-luat-4405-9797.jpg&q=75" alt="题为“《都市发展法》在胡志明市的实施”的科学研讨会。图：芳鸳"></div><p align="center"><em>题为“《都市发展法》在胡志明市的实施”的科学研讨会。图：芳鸳</em></p>
+
+与会代表认为，为推动法律落地实施，胡志明市须提升组织执行能力，确保各方协调一致，并切实评估政策成效。对于知识经济、低空经济等新兴经济领域，本市须加强管理、协调及风险管控能力。
+
+据胡志明市经济大学阮文勇博士研究团队介绍，低空经济开辟新的发展空间，但要形成市场，必须具备空间管理、活动协调及风险管控能力。《都市发展法》已为低空空间管理以及开展试点和受控试验活动提供法律依据。
+
+因此，研究团队建议胡志明市将工作重点从制定规章转向提升执行能力，其中须明确协调配合责任，建立以风险评估为基础的试验方式，发展共享管理基础设施，并推动数据驱动治理。
+
+2026年5月，胡志明市人委会颁布第200号计划，推动低空经济发展至2030年。该计划确定重点任务，包括开发1000米以下空域、完善体制机制、开展受控试验、规划空间及发展基础设施。
+
+从法律角度来看，胡志明市司法厅法规文本科副主任武氏青莲表示，《都市发展法》中的受控试验机制（sandbox）为本市试验人工智能（AI）、大数据（Big Data）、数字金融等领域的新技术和新商业模式创造条件。这些技术和模式此前尚无先例。此机制允许对科学技术活动中的风险采用责任豁免规定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_18%2Fhoi-thao-luat-1958-9183.-1jpg&q=75" alt="hoi-thao-luat.-1jpg"></div><p align="center"><em>hoi-thao-luat.-1jpg</em></p>
+
+与会代表在研讨会上发表意见。图：芳鸳
+
+谈及相关政策，胡志明市科学与技术厅科技发展科主任阮氏秋霜表示，本市已分两批次颁布决议，推出多项政策，支持创新创业、研究、技术转让、知识产权、国际标准研究中心建设，以及孵化费用补助。
+
+对于受控试验机制（sandbox），新决议明确规定试验范围、期限、对象、风险监测机制、公共利益保护措施，以及扩大实施前的结果评估要求。对于相关任务和项目，采用直接委托、指定承包商等机制，也有助于缩短实施周期，同时要求明确执行能力、成果产出、责任问责及结果监督机制。
+
+標籤：胡志明市、市干部学院、都市发展法、知识经济、低空经济、胡志明市经济大学、科学研讨会、第200号计划
+
+
+---
 ### 卡车撞塌新顺1桥限高架
 
 *2026-12-18 13:34｜阮新*
 
 一辆在黄晋发街行驶的卡车突然撞塌胡志明市新顺坊新顺1桥的限高拦杆，导致车头严重变形、挡风玻璃碎裂。所幸事故未造成人命伤亡。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/anh-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-1-7642-6794-9249-7301.jpg?w=800&ssl=1&quality=75" alt="新顺1桥的限高拦杆被撞塌。图：建文"></div><p align="center"><em>新顺1桥的限高拦杆被撞塌。图：建文</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Fanh-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-1-7642-6794-9249-7301.jpg&q=75" alt="新顺1桥的限高拦杆被撞塌。图：建文"></div><p align="center"><em>新顺1桥的限高拦杆被撞塌。图：建文</em></p>
 
 据此，12月18日上午10时左右，一辆编号88H-004.xx卡车沿新顺坊往浸石坊方向行驶，当走到新顺坊新顺1桥桥脚时，车辆突然失控猛烈撞上限高拦杆。
 
@@ -2784,7 +2830,7 @@ quangcaohoavan09@gmail.com;
 
 闻讯后，新顺坊职能力量迅速与交警配合赶抵现场，组织交通分流与疏导，并调派车辆将肇事卡车拖离以排除故障。截至同日上午逾11时，现场已基本清理完毕，交通恢复正常。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/1-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-2-6729-964-6857-5188.jpg?w=800&ssl=1&quality=75" alt="1-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-2-6729-964.jpg"></div><p align="center"><em>1-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-2-6729-964.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2F1-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-2-6729-964-6857-5188.jpg&q=75" alt="1-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-2-6729-964.jpg"></div><p align="center"><em>1-xe-tai-tong-sap-thanh-gioi-han-chieu-cao-cau-tan-thuan-1-2-6729-964.jpg</em></p>
 
 ﻿事故导致周边区域交通出现拥堵。图：建文
 
@@ -2793,41 +2839,3 @@ quangcaohoavan09@gmail.com;
 经过多次修缮加固，目前该桥仅允许车辆由原第七郡往原第四郡方向单向通行；反方向车流则经由平行相邻的新顺2桥通行。
 
 標籤：新顺1桥、胡志明市、新顺坊、叠涌、挡风玻璃、卡车、黄晋发街、浸石坊
-
-
----
-### 胡志明市：创造生计出路 预防戒毒者复吸
-
-*2026-12-17 16:24｜阮新*
-
-12月17日，胡志明市公安厅在政兴坊公共服务供应中心举行了面向毒品犯罪高风险群体的政策宣传、普及、职业指导与就业盛会。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/anh-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-01-410-7254-2375-6530.jpg?w=800&ssl=1&quality=75" alt="胡志明市公安厅在现场展示各类非法吸食毒品工具。图：阮新"></div><p align="center"><em>胡志明市公安厅在现场展示各类非法吸食毒品工具。图：阮新</em></p>
-
-斯次活动得到了各厅、部门、团体、职技培训单位以及约30家企业的积极配合与参与。
-
-胡志明市公安厅毒品罪犯调查警察科科长范廷玉大校表示，保护城市安宁不仅在于严厉打击和摧毁毒品犯罪团伙，更在于帮助曾误入歧途的人获得一技之长与稳定收入，拥有重新融入社会的机会。
-
-截至2026年12月4日，全市共有9483名处于戒毒康复后管理阶段的人、2529名瘾君子以及1231名非法使用毒品的人。其中，缺乏就业岗位、缺少职业技能、缺乏生产经营启动资金以及自卑心理，是阻碍他们重返社会的主要障碍。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457-7130-7288.jpg?w=800&ssl=1&quality=75" alt="1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457.jpg"></div><p align="center"><em>1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457.jpg</em></p>
-
-胡志明市公安厅举办就业盛会，为戒毒康复者提供辅助条件。图：阮新
-
-在活动现场，参与者可直接与招聘企业对接洽谈，详细了解招聘岗位、工作条件、薪资待遇并参加现场面试。各职技教育单位也针对戒毒康复者的特点，提供了契合其实际情况的技能专业咨询。
-
-在2026年，胡志明市公安厅毒品犯罪调查警察力量共侦破并依法查处7320起涉毒案件，抓获2万零889名涉毒者，缴获各类毒品771.6公斤。
-
-第二工艺高等院校代表告知，学员在就读期间可享受100%学费全免优惠，同时获得交通费及生活费补贴。学校还与企业建立深度合作机制，为学员提供实习机会，助力提升职业技能并在培训后顺利实现就业。
-
-此外，胡志明市社会政策银行也在现场提供信贷咨询，详细指导相关人按照政府总理2026年3月3日颁布的关于戒毒康复者信贷辅助政策的第08号《决定》办理贷款手续与审核申请条件。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297-1802-1232.jpg?w=800&ssl=1&quality=75" alt="2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297.jpg"></div><p align="center"><em>2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297.jpg</em></p>
-
-﻿众多回归社会者在现场了解职业培训与求职就业机会。图：阮新
-
-范廷玉大校指出，各地公安机关将继续与地方政府、团体及企业紧密协作，持续跟进并辅助具有职业培训、求职及创业贷款需求的人，帮助戒毒康复者建立稳定生计，最大限度降低复吸与再次犯罪的风险。
-
-继政兴坊之后，该活动预计还将分别于12月21日在安富坊及12月23日在头顿坊继续举办。
-
-標籤：胡志明市、政兴坊、安富坊、头顿坊、范廷玉、职业培训、求职、戒毒康复者、胡志明市社会政策银行、贷款手续

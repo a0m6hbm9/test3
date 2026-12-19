@@ -1,3 +1,43 @@
+### Luigi Mangione sentenced to 35 years in jail
+
+*2026-12-19 08:20*
+
+added by RTHK
+
+Luigi Mangione sentenced to 35 years in jail
+
+2026-12-19 HKT 08:20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882117_1_20261219082042.jpg&q=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
+
+A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters
+
+Luigi Mangione was jailed for 35 years on Friday on federal stalking charges related to his deadly shooting of a US health insurance executive in New York in what prosecutors called a "targeted assassination." The 28-year-old, who is separately charged with murder in state court, pleaded guilty in August to two stalking counts leading to the death of UnitedHealthcare CEO Brian Thompson in 2024. In a brazen shooting that shook the United States, some Americans sympathized with Mangione as a symbol of anger over the country's for-profit health care system. But others, including President Donald Trump, called for a heavy punishment. Judge Margaret Garnett sentenced Mangione to 425 months imprisonment. Ahead of sentencing, Mangione rejected public praise of him as a "hero" and penned a letter of apology to Thompson's family in a bid to get a reduced 25-year jail sentence. "I am sorry for the terrible thing that I have done to the Thompson family," Mangione wrote. He had previously denied any role in the killing. Demonstrators gathered outside the court ahead of sentencing brandishing placards reading "they deny we die" and "fear is their business model." Surveillance footage captured the shooting on December 4, 2024, showing a masked gunman emerge from the shadows of a Manhattan street and fire at the suited executive. Five days later, police arrested Mangione at a McDonald's restaurant in Pennsylvania after a staff member recognized his distinctive thick eyebrows from images shared by authorities. Police found a 3D-printed gun in his backpack, apparently the weapon he used in the shooting. Federal prosecutors had initially sought the death penalty against Mangione. Mangione's defense had argued that a severe back injury he suffered in a surfing accident fueled his anger at the US health care industry. Since his arrest, supporters united by the rallying cry "Free Luigi" have raised more than US$1.6 million in an online legal fund for his defense. People Over Profit, a health care advocacy group, organized a rally outside the court on Friday and displayed images of people killed or harmed due to apparent insurance denials. Mangione is also due to stand trial for murder in New York state court in February, where he faces a possible life sentence. Defendants in the United States can be tried at both the state and federal level for the same crime although charges tend to differ, as they do in Mangione's case. (AFP)
+
+Edited by Robert Kemp
+
+
+---
+### US stock markets leap on hopes of higher profits
+
+*2026-12-19 08:15*
+
+added by RTHK
+
+US stock markets leap on hopes of higher profits
+
+2026-12-19 HKT 08:15
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882116_1_20261219081512.jpg&q=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
+
+Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters
+
+US stocks rallied on Friday and added to their leap from the day before as companies keep delivering fatter profits than analysts expected. The S&P 500 rose 104.73 points, or 1.5 percent, to 7,301.33. The Dow Jones Industrial Average climbed 600.84, or 1.2 percent, to 49,574.63, and the Nasdaq composite gained 468.00 points, or 1.9 percent to 24,888.18. Strong profit reports from Oracle, Jabil and other companies helped steady Wall Street following two straight losing weeks. Nvidia’s stock rose 2.5 percent, a day after soaring 11.8 percent to its best day since Jensen Huang made his surprise return as CEO last month. Nike fell 6.6 percent after reporting weaker profit and revenue for the latest quarter than analysts expected. In the bond market, Treasury yields held relatively steady following their jump from the prior day. The 10-year Treasury yield edged down to 4.98 percent from 4.99 percent late on Thursday. (AP)
+
+Edited by Robert Kemp
+
+
+---
 ### Cuban economy comes under pressure
 
 *2026-12-19 05:36*
@@ -961,41 +1001,3 @@ China sets up hubs to monitor spacecraft
 China says it attaches great importance to outer space security governance. File photo: Reuters
 
 China has recently put into operation a national space security emergency response and control centre as well as a national space object surveillance centre. The former is primarily responsible for supervising the safety of Chinese craft's space activities and coordinating responses to space security incidents. The latter is mainly responsible for work related to space object surveillance. In the next phase, the two centres will remain committed to the vision of building a community with a shared future for mankind in outer space. They will carry out space exchanges and cooperation with other countries, improve the effectiveness of crisis management and overall governance in outer space, coordinate the planning and allocation of spectrum and orbital resources for spacecraft, and strengthen the integration of space situational awareness resources, contributing to the nation's efforts in the peaceful exploration and utilisation of outer space. China attaches great importance to outer space security governance. It has established coordination and liaison channels with more than 20 major spacefaring countries and international space organisations and institutions for spacecraft collision avoidance. The nation has also worked with foreign partners to successfully carry out more than 200 collision-avoidance coordination operations, making tangible contributions to the safe and stable operation of in-orbit spacecraft. (Xinhua)
-
-
----
-### YouTube star IShowSpeed expected to make HK return
-
-*2026-12-17 15:56*
-
-added by RTHK
-
-YouTube star IShowSpeed expected to make HK return
-
-2026-12-17 HKT 15:56
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881893_1_20261217153918.jpg&q=75" alt="IShowSpeed livestreamed for almost 10 hours across Hong Kong Island and Kowloon in 2025. Image courtesy of IShowSpeed's Youtube channel"></div>
-
-IShowSpeed livestreamed for almost 10 hours across Hong Kong Island and Kowloon in 2025. Image courtesy of IShowSpeed's Youtube channel
-
-American YouTube star and streamer IShowSpeed is expected to return to Hong Kong as part of his second Asian tour, with the Tourism Board confirming that it is aware of the visit. Darren Watkins Jr, known online as IShowSpeed, has more than 63 million YouTube subscribers. He released a trailer on December 4 announcing his return to Asia, following his previous tour last year. His second Asian tour began on December 7 and takes him to 13 countries and regions, including China, Singapore, Japan and South Korea. A livestream is scheduled to begin at noon on Friday, and media reports say he is expected to visit Hong Kong that day. His recent YouTube livestream showed that the 21-year-old is currently in Chongqing. Responding to media enquiries, the Tourism Board said it is aware that IShowSpeed will visit Hong Kong to film a programme. At the request of the Youtuber's production team, the board helped contact the operators of the relevant filming locations to facilitate filming-permit applications and discussions on venue arrangements. It also provided suggestions and information on how the programme could showcase the SAR’s unique features. The board stressed, however, that the production team decides the final content of the programme. During his first visit in April 2025, IShowSpeed livestreamed for almost 10 hours across Hong Kong Island and Kowloon, visiting spots including Ocean Park, Temple Street Night Market and the Canal Road Flyover in Wan Chai. The stream drew more than 11 million views. In an interview with Dot Dot News after IShowSpeed’s visit last year, Secretary for Culture, Sports and Tourism Rosanna Law said the online star’s livestream was an excellent promotional opportunity for Hong Kong. She said his content showcased the city as a safe, engaging and open destination. Law noted that IShowSpeed had arranged his own itinerary and argued that, because his appeal lies in his enthusiasm and improvisation, excessive official intervention could strip his content of its distinctive style. That unscripted charm, she had said, generates free exposure that traditional travel advertisements struggle to replicate. _____________________________
-
-Last updated: 2026-12-17 HKT 16:10
-
-
----
-### AI welfare push to comply with privacy laws: Chris Sun
-
-*2026-12-17 14:47*
-
-added by RTHK
-
-AI welfare push to comply with privacy laws: Chris Sun
-
-2026-12-17 HKT 14:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881877_1_20261217144717.jpg&q=75" alt="Chris Sun says officials will continue to consult the social welfare sector to identify right-use AI cases. Photo: RTHK"></div>
-
-Chris Sun says officials will continue to consult the social welfare sector to identify right-use AI cases. Photo: RTHK
-
-The government will ensure that all projects carried out under an initiative to drive the greater use of artificial intelligence in social welfare services comply with data-privacy laws, Secretary for Labour and Welfare Chris Sun said on Thursday. The assurance came in line with Chief Executive John Lee's announcement in his Policy Address that the government would allocate HK$300 million to set up an "AI for welfare lab". Proposed applications include speech-to-text transcription and summary generation to help social workers, psychologists and other professionals keep track of service users' case histories. In response to privacy concerns raised in a Legislative Council welfare services panel meeting on Thursday, Sun stressed that organisations would not need to share sensitive information with others. "We can see the technology being used in the business sector and also being tried out in other places," he said. "It removes the need to type everything. Once social workers finish a case, a text version will be automatically generated as they speak. "That's it, and it doesn't involve the transmission of personal data or data used for AI training." Sun said AI would significantly speed up workflows and boost efficiency for social workers and other such professionals. This, he said, includes minimising the burden of heavy documentation on them and ensuring social workers can stay up to date on the latest circumstances of service users who may change addresses frequently. Sun stressed that officials would continue to consult the sector to identify right-use cases.

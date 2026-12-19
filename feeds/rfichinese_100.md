@@ -6,7 +6,7 @@
 
 发表时间： 18/12/2026 - 23:53 更改时间： 19/12/2026 - 00:40
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cefec8f4-fb35-11f1-9821-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg?w=800&ssl=1&quality=75" alt="2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcefec8f4-fb35-11f1-9821-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg&q=75" alt="2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
 
 2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。 via REUTERS - RIE KIKUCHI
 
@@ -36,13 +36,13 @@
 
 *2026-12-18 23:51｜阿曼亭*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 19/12/2026 - 00:51
 
 周五出版的法国世界报国际版的重点是美国国会推翻特朗普的否决。该报指出，就爱泼斯坦案，特朗普的否决遭到国会推翻，共和党倒戈，总统的影响力明显衰退。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=800&ssl=1&quality=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -116,7 +116,7 @@
 
 发表时间： 18/12/2026 - 23:32
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/eb10a0a6-fb32-11f1-9c4d-93f4f5b28d02/w:1024/p:16x9/HZxokI0WwAAezUF.jpg?w=800&ssl=1&quality=75" alt="好莱坞科幻影片『沙丘3』剧照"></div><p align="center"><em>好莱坞科幻影片『沙丘3』剧照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Feb10a0a6-fb32-11f1-9c4d-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FHZxokI0WwAAezUF.jpg&q=75" alt="好莱坞科幻影片『沙丘3』剧照"></div><p align="center"><em>好莱坞科幻影片『沙丘3』剧照</em></p>
 
 好莱坞科幻影片『沙丘3』剧照 © Twitter
 
@@ -364,7 +364,7 @@ Senate Democratic Leaders preview the vision of the new Democratic majority on C
 
 发表时间： 18/12/2026 - 22:28
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e5ec1a78-fb29-11f1-ad06-93f4f5b28d02/w:1024/p:16x9/2026-12-18T155439Z-1178617322-RC2WYOAE8S6P-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg?w=800&ssl=1&quality=75" alt="Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba"></div><p align="center"><em>Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe5ec1a78-fb29-11f1-ad06-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T155439Z-1178617322-RC2WYOAE8S6P-RTRMADP-3-IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.jpg&q=75" alt="Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba"></div><p align="center"><em>Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba</em></p>
 
 Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba Reuters - Emilie Madi
 
@@ -408,7 +408,7 @@ Qassem Al-Qadri, Kfarchouba Mayor, stands with UNIFIL members in Kfarchouba Reut
 
 发表时间： 18/12/2026 - 22:35
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/9b055e78-e794-11f1-aba5-13439ca2fe89/w:1024/p:16x9/cau-14.jpg?w=800&ssl=1&quality=75" alt="A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones"></div><p align="center"><em>A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9b055e78-e794-11f1-aba5-13439ca2fe89%2Fw%3A1024%2Fp%3A16x9%2Fcau-14.jpg&q=75" alt="A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones"></div><p align="center"><em>A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones</em></p>
 
 A satellite image shows bridge linking Russia and Crimea that was hit by Ukrainian drones via REUTERS - VANTOR
 
@@ -448,7 +448,7 @@ A satellite image shows bridge linking Russia and Crimea that was hit by Ukraini
 
 发表时间： 18/12/2026 - 12:43
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6ba6ca9a-f9f5-11f1-a88d-b345180e84f4/w:1024/p:16x9/AP26349852655325.jpg?w=800&ssl=1&quality=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ba6ca9a-f9f5-11f1-a88d-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26349852655325.jpg&q=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
 
 2026年12月15日星期二，在二十国集团（G20）峰会后举行的晚宴前，美国总统特朗普与中国国家主席习近平会面。（美联社照片/Julia Demaree Nikhinson） AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -480,7 +480,7 @@ A satellite image shows bridge linking Russia and Crimea that was hit by Ukraini
 
 发表时间： 18/12/2026 - 16:56
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6698af76-173c-11ea-8e4a-005056bf7c53/w:1024/p:16x9/mers.jpg?w=800&ssl=1&quality=75" alt="中东呼吸综合征（MERS）病毒 资料配图"></div><p align="center"><em>中东呼吸综合征（MERS）病毒 资料配图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6698af76-173c-11ea-8e4a-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2Fmers.jpg&q=75" alt="中东呼吸综合征（MERS）病毒 资料配图"></div><p align="center"><em>中东呼吸综合征（MERS）病毒 资料配图</em></p>
 
 中东呼吸综合征（MERS）病毒 资料配图 © DR
 
@@ -814,13 +814,13 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 *2026-12-18 12:48｜呢喃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 13:48
 
 俄罗斯2026年的军事开支进一步攀升。根据俄罗斯国防部长安德烈·别洛乌索夫12月17日在年度高级军事将领会议上公布的数据，路透社做了计算，指出俄罗斯今年军费开支预计达到18.6万亿卢布，约合2080亿欧元，占俄罗斯国内生产总值的8%。这一数字明显高于年初预算，超出原定计划约的54%。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/45ef0cba-fade-11f1-880f-216aed18483f/w:1024/p:16x9/AP26351564535748.jpg?w=800&ssl=1&quality=75" alt="2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。"></div><p align="center"><em>2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F45ef0cba-fade-11f1-880f-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26351564535748.jpg&q=75" alt="2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。"></div><p align="center"><em>2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。</em></p>
 
 2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。 © Gavriil Grigorov/Pool Sputnik Kr - Gavriil Grigorov摄影
 
@@ -884,7 +884,7 @@ Podcast © FMM
 
 日本政府周三通过新版“安保三文件”，包括『国家安全战略』、『国家防卫战略』以及『防卫力整备计划』，大幅增加军费，将未来5年防卫预算增加54%，达致相当于38200亿欧元，到2031年，防卫相关经费将占GDP的3%。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cefec8f4-fb35-11f1-9821-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg?w=800&ssl=1&quality=75" alt="2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcefec8f4-fb35-11f1-9821-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg&q=75" alt="2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
 
 2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。 via REUTERS - RIE KIKUCHI
 
@@ -914,13 +914,13 @@ Podcast © FMM
 
 *2026-12-18 15:22｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 第二次播音 19:00 - 20:00（北京时间）
 
 法广2026年12月18日第二次播音 北京时间19-20点
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3b131bd0-0ee4-11ea-8a49-005056bfe576/w:1024/p:16x9/di_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg?w=800&ssl=1&quality=75" alt="第二次播音 北京时间 19:00-20:00"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3b131bd0-0ee4-11ea-8a49-005056bfe576%2Fw%3A1024%2Fp%3A16x9%2Fdi_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg&q=75" alt="第二次播音 北京时间 19:00-20:00"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
 
 第二次播音 北京时间 19:00-20:00 RFI
 
@@ -1148,7 +1148,7 @@ Podcast © FMM
 
 美国总统特朗普（Donald Trump）与中国国家主席习近平在美国迈阿密举行的二十国集团（G20）峰会期间会面，两人虽然展现友好姿态，并就贸易、半导体、人工智能、台湾及区域安全等议题交换意见，但未能达成重大新协议。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6ba6ca9a-f9f5-11f1-a88d-b345180e84f4/w:1024/p:16x9/AP26349852655325.jpg?w=800&ssl=1&quality=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ba6ca9a-f9f5-11f1-a88d-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26349852655325.jpg&q=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
 
 Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận Bình tại Trump National Doral Miami, Florida, bên lề G20, ngày 15/12/2026. AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -1230,7 +1230,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 澳大利亚籍华裔新闻主播成蕾，2020年8月在中国被拘押，经历超过三年的监禁生活，直到2023年10月获释并返回澳大利亚。 之后，她将这段经历写入回忆录《如果牆能说话：她在国安牢狱的1,154天》。这本书近期也推出了中文版。 今天，本台专访成蕾，与她一起回顾这段漫长历程，也谈谈她如何看待新闻、身份，以及那三年多失去自由的日子。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c85d9fbe-fa24-11f1-8caa-93f4f5b28d02/w:1024/p:16x9/AP23291173456949.jpg?w=800&ssl=1&quality=75" alt="2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。"></div><p align="center"><em>2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc85d9fbe-fa24-11f1-8caa-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP23291173456949.jpg&q=75" alt="2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。"></div><p align="center"><em>2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。</em></p>
 
 2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。 © AP - Sarah Hodges
 
@@ -1462,7 +1462,7 @@ G20峰会成员国首脑合影。 © REUTERS - Jonathan Ernst摄影
 
 发表时间： 18/12/2026 - 09:39
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/78777662-f8b4-11f1-9ebb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T100005Z-777923509-RC2NFGAQZQCD-RTRMADP-3-NVIDIA-CEO-ALICE.jpg?w=800&ssl=1&quality=75" alt="资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。"></div><p align="center"><em>资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F78777662-f8b4-11f1-9ebb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T100005Z-777923509-RC2NFGAQZQCD-RTRMADP-3-NVIDIA-CEO-ALICE.jpg&q=75" alt="资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。"></div><p align="center"><em>资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。</em></p>
 
 资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。 © Dado Ruvic, Reuters
 
@@ -1488,7 +1488,7 @@ G20峰会成员国首脑合影。 © REUTERS - Jonathan Ernst摄影
 
 发表时间： 18/12/2026 - 09:21
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cb32adaa-fabb-11f1-8afb-93f4f5b28d02/w:1024/p:16x9/18-12-%E4%B8%AD%E5%9B%BD%E5%A4%AE%E4%BC%81%E4%B8%AD%E8%BD%A6%E7%9A%84-%E6%99%BA%E8%BD%A8-%E6%AF%8B%E9%A1%BB%E9%93%BA%E8%AE%BE%E8%B7%AF%E8%BD%A8-%E8%97%89%E8%AF%86%E5%88%AB%E8%B7%AF%E9%9D%A2%E7%9A%84%E8%99%9A%E7%BA%BF%E6%A0%87%E8%AE%B0%E6%9D%A5%E8%87%AA%E5%8A%A8%E8%A1%8C%E8%B5%B0-%E5%9B%BE%E4%B8%BA%E5%9C%A8%E5%9B%9B%E5%B7%9D%E5%AE%9C%E5%AE%BE%E5%B8%82%E8%90%A5%E8%BF%90%E7%9A%84-%E6%99%BA%E8%BD%A8-%E7%BD%91%E4%B8%8A%E7%89%87%E6%AE%B5%E6%88%AA%E5%9B%BE.jpg?w=800&ssl=1&quality=75" alt="中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。"></div><p align="center"><em>中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb32adaa-fabb-11f1-8afb-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F18-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%25A4%25AE%25E4%25BC%2581%25E4%25B8%25AD%25E8%25BD%25A6%25E7%259A%2584-%25E6%2599%25BA%25E8%25BD%25A8-%25E6%25AF%258B%25E9%25A1%25BB%25E9%2593%25BA%25E8%25AE%25BE%25E8%25B7%25AF%25E8%25BD%25A8-%25E8%2597%2589%25E8%25AF%2586%25E5%2588%25AB%25E8%25B7%25AF%25E9%259D%25A2%25E7%259A%2584%25E8%2599%259A%25E7%25BA%25BF%25E6%25A0%2587%25E8%25AE%25B0%25E6%259D%25A5%25E8%2587%25AA%25E5%258A%25A8%25E8%25A1%258C%25E8%25B5%25B0-%25E5%259B%25BE%25E4%25B8%25BA%25E5%259C%25A8%25E5%259B%259B%25E5%25B7%259D%25E5%25AE%259C%25E5%25AE%25BE%25E5%25B8%2582%25E8%2590%25A5%25E8%25BF%2590%25E7%259A%2584-%25E6%2599%25BA%25E8%25BD%25A8-%25E7%25BD%2591%25E4%25B8%258A%25E7%2589%2587%25E6%25AE%25B5%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75" alt="中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。"></div><p align="center"><em>中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。</em></p>
 
 中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。 © 麦燕庭提供(网上片段截图)
 
@@ -1518,7 +1518,7 @@ G20峰会成员国首脑合影。 © REUTERS - Jonathan Ernst摄影
 
 发表时间： 18/12/2026 - 07:26
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ac57c966-faab-11f1-8dde-216aed18483f/w:1024/p:16x9/18-12-%E4%B8%AD%E5%9B%BD%E5%AF%B9%E4%B8%89%E5%AE%B6%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E5%B1%95%E5%BC%80%E8%A1%A5%E8%B4%B4%E5%88%9D%E6%AD%A5%E8%B0%83%E6%9F%A5-%E8%AF%84%E8%AE%BA%E5%85%B3%E6%B3%A8%E4%B8%AD%E6%96%B9%E4%BB%A5%E6%AD%A4%E4%BD%9C%E4%B8%BA%E5%AF%B9%E7%AD%89%E5%8F%8D%E5%88%B6%E4%B8%8E%E8%B0%88%E5%88%A4%E7%AD%B9%E7%A0%81-%E6%AC%A7%E7%9B%9F%E5%A7%94%E5%91%98%E4%BC%9A%E8%84%B8%E4%B9%A6%E6%88%AA%E5%9B%BE.jpg?w=800&ssl=1&quality=75" alt="中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。"></div><p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fac57c966-faab-11f1-8dde-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F18-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%25AF%25B9%25E4%25B8%2589%25E5%25AE%25B6%25E5%259C%25A8%25E5%258D%258E%25E6%25AC%25A7%25E4%25BC%2581%25E5%25B1%2595%25E5%25BC%2580%25E8%25A1%25A5%25E8%25B4%25B4%25E5%2588%259D%25E6%25AD%25A5%25E8%25B0%2583%25E6%259F%25A5-%25E8%25AF%2584%25E8%25AE%25BA%25E5%2585%25B3%25E6%25B3%25A8%25E4%25B8%25AD%25E6%2596%25B9%25E4%25BB%25A5%25E6%25AD%25A4%25E4%25BD%259C%25E4%25B8%25BA%25E5%25AF%25B9%25E7%25AD%2589%25E5%258F%258D%25E5%2588%25B6%25E4%25B8%258E%25E8%25B0%2588%25E5%2588%25A4%25E7%25AD%25B9%25E7%25A0%2581-%25E6%25AC%25A7%25E7%259B%259F%25E5%25A7%2594%25E5%2591%2598%25E4%25BC%259A%25E8%2584%25B8%25E4%25B9%25A6%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75" alt="中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。"></div><p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em></p>
 
 中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。 © 麦燕庭提供 (欧盟委员会脸书截图)
 
@@ -1540,13 +1540,13 @@ G20峰会成员国首脑合影。 © REUTERS - Jonathan Ernst摄影
 
 *2026-12-17 23:45｜阿曼亭*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 00:45
 
 法国世界报刊出的文章指出，在中国，被废弃的数据中心或 低负荷运行的数据中心越来越多。 文章表示，有些数据中心被废弃，是因为，它们装载的是低端芯片或中端芯片，已无法跟上人工智能（AI）大模型的发展步伐。数十座由市级政府或省级政府建设的数据中心就是属于这种情况。还有一些数据中心项目是因为资金不足而被迫取消了。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=800&ssl=1&quality=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -1670,7 +1670,7 @@ US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearin
 
 发表时间： 08/06/2026 - 11:32
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f202bf70-6258-11f1-ae53-005056bf30b7/w:1024/p:16x9/2026-05-21T061216Z-630501056-RC23KGAGD6MG-RTRMADP-3-NORTHKOREA-CHINA.jpg?w=800&ssl=1&quality=75" alt="中国国家主席习近平2025年9月3日在北京会见朝鲜领袖金正恩 Le président chinois Xi Jinping et le dirigeant nord-coréen Kim Jong-un lors de leur dernière rencontre, à Pékin, le 3 septembre 2025, pour assister à une réception marquant le 80e anniversaire de la fin de la Seconde Guerre mondiale. 资料照片"></div><p align="center"><em>中国国家主席习近平2025年9月3日在北京会见朝鲜领袖金正恩 Le président chinois Xi Jinping et le dirigeant nord-coréen Kim Jong-un lors de leur dernière rencontre, à Pékin, le 3 septembre 2025, pour assister à une réception marquant le 80e anniversaire de la fin de la Seconde Guerre mondiale. 资料照片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff202bf70-6258-11f1-ae53-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2F2026-05-21T061216Z-630501056-RC23KGAGD6MG-RTRMADP-3-NORTHKOREA-CHINA.jpg&q=75" alt="中国国家主席习近平2025年9月3日在北京会见朝鲜领袖金正恩 Le président chinois Xi Jinping et le dirigeant nord-coréen Kim Jong-un lors de leur dernière rencontre, à Pékin, le 3 septembre 2025, pour assister à une réception marquant le 80e anniversaire de la fin de la Seconde Guerre mondiale. 资料照片"></div><p align="center"><em>中国国家主席习近平2025年9月3日在北京会见朝鲜领袖金正恩 Le président chinois Xi Jinping et le dirigeant nord-coréen Kim Jong-un lors de leur dernière rencontre, à Pékin, le 3 septembre 2025, pour assister à une réception marquant le 80e anniversaire de la fin de la Seconde Guerre mondiale. 资料照片</em></p>
 
 中国国家主席习近平2025年9月3日在北京会见朝鲜领袖金正恩 Le président chinois Xi Jinping et le dirigeant nord-coréen Kim Jong-un lors de leur dernière rencontre, à Pékin, le 3 septembre 2025, pour assister à une réception marquant le 80e anniversaire de la fin de la Seconde Guerre mondiale. 资料照片 REUTERS - Florence Lo
 
@@ -2572,7 +2572,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 27/10/2026 - 22:04
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/092efefa-d24a-11f1-ab50-a7bbbeea0b20/w:1024/p:16x9/BHV-315.jpg?w=800&ssl=1&quality=75" alt="Le BHV Marais a demandé ce mardi 27 octobre 2026 son placement en redressement judiciaire"></div><p align="center"><em>Le BHV Marais a demandé ce mardi 27 octobre 2026 son placement en redressement judiciaire</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F092efefa-d24a-11f1-ab50-a7bbbeea0b20%2Fw%3A1024%2Fp%3A16x9%2FBHV-315.jpg&q=75" alt="Le BHV Marais a demandé ce mardi 27 octobre 2026 son placement en redressement judiciaire"></div><p align="center"><em>Le BHV Marais a demandé ce mardi 27 octobre 2026 son placement en redressement judiciaire</em></p>
 
 Le BHV Marais a demandé ce mardi 27 octobre 2026 son placement en redressement judiciaire © LP/Delphine Goldsztejn
 
@@ -2598,7 +2598,7 @@ Le BHV Marais a demandé ce mardi 27 octobre 2026 son placement en redressement 
 
 发表时间： 17/06/2026 - 00:39
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/334694ac-69d4-11f1-9e08-005056bf30b7/w:1024/p:16x9/2026-06-16T160717Z-1068613122-RC2AQHAGNLVS-RTRMADP-3-SHEIN-FRANCE.jpg?w=800&ssl=1&quality=75" alt="China's online retail giant Shein opens its first permanent shop at Paris department store"></div><p align="center"><em>China's online retail giant Shein opens its first permanent shop at Paris department store</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F334694ac-69d4-11f1-9e08-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2F2026-06-16T160717Z-1068613122-RC2AQHAGNLVS-RTRMADP-3-SHEIN-FRANCE.jpg&q=75" alt="China's online retail giant Shein opens its first permanent shop at Paris department store"></div><p align="center"><em>China's online retail giant Shein opens its first permanent shop at Paris department store</em></p>
 
 China's online retail giant Shein opens its first permanent shop at Paris department store REUTERS - Sarah Meyssonnier
 
@@ -2859,6 +2859,82 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 法国政府表示，将继续加强网络防护，并全面调查此次攻击事件。
 
 標籤：法国、网络袭击
+
+
+---
+### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月18日第一次播音北京时间6点至7点
+
+*2026-12-17 23:22｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+
+第一次播音 06:00 - 07:00（北京时间）
+
+法广2026年12月18日第一次播音北京时间6点至7点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F26293c24-61e4-11ea-a991-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2FWB161909-RFI-CN-20150122.png&q=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
+
+Podcast © FMM
+
+法广2026年12月17日第一次播音北京时间6点至7点
+
+法广2026年12月16日第一次播音北京时间6点至7点
+
+法广2026年12月15日第一次播音北京时间6点至7点
+
+法广2026年12月14日第一次播音北京时间6点至7点
+
+法广2026年12月13日第一次播音北京时间6点至7点
+
+標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
+
+
+---
+### 要闻分析 - 特朗普的否决被美国国会推翻了
+
+*2026-12-17 23:10｜安德烈*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+
+发表时间： 18/12/2026 - 00:10
+
+美国总统特朗普否决有关公开爱泼斯坦档案法案几小时后，美国参众两院不分党派，以绝对多数推翻总统的否决，由此，该法案正式成法，特朗普遭遇重挫。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4e0aa938-fa69-11f1-919a-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T210639Z-249033300-RC2W9PAOVUS2-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg&q=75" alt="2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。"></div><p align="center"><em>2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。</em></p>
+
+2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。 REUTERS - Evelyn Hockstein
+
+周三晚间，特朗普总统动用否决权，否决国会通过的公开爱泼斯坦档案法案，不但与国会对抗，同时与他所属的共和党作对。众议院的反应之快让总统始料不及，次日早晨，便以415票反对5票支持跨过推翻总统否决所需的三分之二门槛。当日下午，参院更是以98票反对1票支持的绝对优势推翻总统否决。特朗普曾在社交平台称，他将“一次又一次”否决这项法案，但是，根据美国宪法，国会一旦以三分之二以上多数推翻总统否决，法案就自动成为法律。
+
+民主党众议员党团领袖杰弗里斯形容这一投票结果是对特朗普的“一记当头棒喝”。民主党参议院领袖舒默则称“这是有史以来最可悲的总统否决之一”。
+
+12月初几乎在国会全票通过的这一法案，旨在迫使司法部提高透明度，披露更多关于2019年在庭审前死于狱中的性犯罪者爱泼斯坦案卷的文件，特朗普的这一否决招致了两党议员的强烈谴责。
+
+经常批评特朗普、并与民主党议员卡纳共同起草该法案的共和党议员马西在周四众议院会议开幕时甚至愤怒地表示：“这是一场善与恶的较量”，他称：“总统选择保护恋童癖，而不是受害者”。共和党参议员科顿也表示“坚决”反对特朗普，因为“美国民众期待在这起丑闻中看到完全的透明度。”
+
+特朗普曾以法律理由为自己否决该法案辩护，周四上午，他在其社交平台“真相”写道：“为了保护我们的政府体系和司法体系，我不得不对《爱泼斯坦法案》行使否决权，该法案显然是违宪的……特别是法律至上条款……以及三权分立原则”。
+
+爱泼斯坦于2019年7月因性剥削未成年人和共谋犯罪被捕并被起诉。同年8月10日，他被发现在牢房内上吊身亡，时年66岁。尸检结论认定其为自杀，但他的死引发了无数阴谋论。
+
+特朗普本人曾长期与爱泼斯坦关系密切，1990年代在纽约和佛罗里达的上流社会圈子中两人往来频繁，但他坚称对爱泼斯坦的性犯罪一无所知，并且早在爱泼斯坦受到司法调查之前就已与其断绝往来。特朗普在周四致众议院的信中写道：“尽管我已被完全洗清嫌疑，且从未成为联邦调查局的调查对象，但进一步瘫痪我们的司法部，并剥夺我的政府当选时所承诺的、至关重要的工作所需资源，这既对处理此案的工作人员不公，也对我国公民不公。”
+
+但在特朗普的批评者看来，他这种不同寻常地尊重三权分立的做法，不过是又一次试图阻止有关他本人与爱泼斯坦个人关系的进一步曝光。
+
+该法案是国会通过的第二部旨在迫使司法部公布所有与爱泼斯坦案相关文件的法案。第一部名为《爱泼斯坦文件透明度法案》已于去年获得通过，在特朗普与共和党之间首度引发紧张关系，但最终勉强签署了这一法案。该法案通过后，促使司法部公开了大约300万份文件，不仅重新引发了关于总统与这位恋童癖花花公子关系密切的争议，还揭露了众多美国及国外商界、政界和科技界名流与爱泼斯坦之间的暧昧联系。
+
+但司法部仍将近一半的文件——约250万份封存起来。特朗普的前私人律师、总检察长托德·布兰奇为这一决定辩解称，剩余的文件要么是副本，要么包含不应公开的受害者私人信息。
+
+整整一年来，一场名为“唐纳德·特朗普与杰弗里·爱泼斯坦纪念阅览室”的巡回展览在美国各地巡展，将已公开的300万页文件按卷归档，并展示了对总统最尴尬的文件，尤其是据称他为爱泼斯坦写的那条露骨的生日祝福。一条配有插图的时间轴再现了特朗普与爱泼斯坦之间的关系。据该展览统计，特朗普的名字在文件中被提及38000次。
+
+一个神秘的激进艺术家团体还在华盛顿市中心的国家广场上竖立了雕像，其中一尊描绘了特朗普与爱泼斯坦手拉手的情景。这起事件震惊了美国乃至全世界，尤其揭露了这名恋童癖者长期以来享有的有罪不罚特权，甚至在他首次被定罪后依然如此，加之特朗普与爱泼斯坦的友谊关系再次被曝光，严重损害了总统的形象，也动摇了其选民基础，其阵营中的多位知名人士已公开与其决裂。在中期选举竞选期间，许多选民对被称之为“爱泼斯坦阶层”的富人和权贵逍遥法外表示愤怒。
+
+《爱泼斯坦档案透明度法案二》正是在这一背景下产生的一项补充法案。该法案规定了对未披露档案的处罚措施。该法案颁布后，检察官、国会议员以及爱泼斯坦的受害者将能够以总检察长不当扣留或删减档案为由，对其提起诉讼。
+
+在美国国会，总统否决权被推翻的情况极为罕见，周四的投票对特朗普而言无疑是一次沉重打击。参议员霍伦就此表示，议员们向总统发出了一个信号：“你无法逃避，也无法躲藏”，“爱泼斯坦罪行的幸存者和美国人民理应知道真相，而我们将揭开真相。”
+
+这一投票结果不仅反映出特朗普处理爱泼斯坦案的方式引发众怒，同时标志着他在党内的影响力正在削弱，80岁的美国总统已不再对国会中的本党议员拥有绝对控制权。
+
+標籤：美国、司法、政治、美洲、要闻分析
 
 
 ---
@@ -3636,10 +3712,6 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 哥伦比亚一天两起攻击事件 至少13死2伤
 
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
 （法新社波哥大22日电） 有关当局今天表示，哥伦比亚不同地区发生两起屠杀事件，至少13人丧生。
 
 两场屠杀分别发生在西北部的安迪奥奎亚（Antioquia）和西南部的考卡（Cauca）。
@@ -3658,66 +3730,8 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
 （法新社香港23日电） 前香港众志秘书长黄之锋、前主席林朗彦和成员周庭今天在法庭承认煽惑他人参加未经批准集结等罪，法官宣布12月2日判刑，各人还押监房看管。
 
 黄之锋、周庭和林朗彦遭控涉嫌于去年6月21日「反送中」运动期间鼓动支持者包围香港警察总部，分别被控煽惑他人明知而参与未经批准的集结、组织未经批准的集结及明知而参与未经批准的集结罪。案件今早在西九龙裁判法院再度审讯。
 
 综合法庭的消息，黄之锋在庭上承认前两项罪名，否认明知而参与未经批准集结罪，结果获控方撤诉；林朗彦和周庭承认所有控罪。
-
-
----
-### 磋商期限逼近 WTO努力催生渔业补贴禁令 – 法国国际广播电台 - RFI
-
-*2020-11-23 06:35｜RFI - 法国国际广播电台*
-
-磋商期限逼近 WTO努力催生渔业补贴禁令
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-发表时间： 23/11/2020 - 07:35
-
-（法新社日内瓦22日电） 随着敲定协议的期限日渐接近，本身已问题丛生的世界贸易组织（WTO），现又得面临能否完成数十亿美元渔业补贴禁令的关键时刻。
-
-各方歧见仍在，特别是禁止渔业补贴会对开发中国家带来何种影响，成员国间仍意见不一；与此同时，过度捕捞仍继续危害着数以百万计人们赖以为生的海洋资源。
-
-相关协商2001年在杜哈（Doha）展开，联合国2015 提出永续发展目标（UN Sustainable Development Goals）后，增添协商须加紧脚步完成的必要。
-
-当时订出2020年底做为一个不具约束力的期限，要求根除渔业补贴以免助长非法、未报准和不受监督的捕捞，也盼能禁止恐助长滥捕量与能力的特定形式补贴，但允诺会对开发中和低开发国家提供特殊待遇。
-
-WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月时已开始着手一份保密性的工作文件，但据知悉协商的消息人士透露，相关工作仍受新型冠状病毒疫情与部分国家所累而延宕，包括印度、斯里兰卡、印尼和纳米比亚等，使得禁止渔业补贴协议能否赶在期限前敲定，仍在未定之天。
-
-加拿大英属哥伦比亚大学（University of British Columbia）学者苏迈拉（Ussif Rashid Sumaila）在一份外交圈时常引用的研究中指出，2018年全球渔业补贴达到354亿美元，其中220亿用于扩充渔船船队规模。
-
-联合国农粮组织（FAO）表示，2017年有1/3的商业渔获量是透过竭泽而渔的等级取得。
-
-2018年的全球渔获量则来史上新高的9640万吨，较过去3年的平均增加5.4%，增加主要在渔获量最高7国的海洋渔获。中国、印尼，秘鲁、印度、俄罗斯、美国、越南这7国的海洋渔获已占将近全球渔获的一半。
-
-
----
-### 法国将订环境污染新罪祭出重罚 – 法国国际广播电台 - RFI
-
-*2020-11-22 16:20｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-发表时间： 22/11/2020 - 17:20
-
-（法新社巴黎22日电） 两名法国部长在今天刊出的访问中表示，法国政府计划订定所谓「生态灭绝」罪（eco-cide），若蓄意对环境造成严重伤害，最重可处10 年徒刑或新台币1亿5000多万元罚款。
-
-这项立法行动是法国政府一年前创立的「公民气候会议」（Citizens' Convention for the Climate）提出的建议之一。会议由150位公民组成，会后向总统马克宏（Emmanuel Macron）提交149项关于减少温室气排的建议，马克宏已表示会将其中146项订定为政策。
-
-法国司法部长杜邦-莫瑞提（Eric Dupont-Moretti ）和生态转型部（Ecological Transition Ministry）部长庞皮里（Barbara Pompili）告诉法国「星期日报」（JDD），未来若「蓄意违反」环境法规，依照「生态灭绝」罪，最重可处450万欧元（约新台币1亿5200万元）罚款或10年徒刑。
-
-杜邦-莫瑞提表示：「我们将创造一个普遍的污染罪名。依据犯罪者的意图，处罚将明显加重。」
-
-他说，立法目的是为了让违反环境法规的人遭受的处罚，「最高达到他们将废弃物投入河川所获取利益的10倍之多」。
-
-但杜邦-莫瑞提又说，法国宪法不允许将这类行为定义为重罪（crime），而只能认定为轻罪（delit）。
-
-庞皮里则表示，法国政府还将立法增订一道「危害环境」罪名，让潜在犯罪者在实际犯下非法污染行为之前，就可能遭到处罚。
-
-杜邦-莫瑞提还说，法国司法体系将增强环境专业能力，包括赋予全新的特殊环境审判权，以改善法院对污染案件和民事诉讼的处理。

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-19T00:07:50+00:00</updated>
+  <updated>2026-12-19T00:42:52+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,34 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/us-soldier-guilty-of-wire-fraud-after-nicolas-maduro-bet/107519678</id>
+    <title>US soldier who won bet on Nicolás Maduro removal found guilty of wire fraud</title>
+    <updated>2026-12-19T00:42:52+00:00</updated>
+    <content type="html"><![CDATA[<p>The special forces soldier was acquitted on additional charges, including allegations he used insider knowledge to win $560,000 by betting on the Venezuelan leader's capture.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/us-soldier-guilty-of-wire-fraud-after-nicolas-maduro-bet/107519678"/>
+    <summary>The special forces soldier was acquitted on additional charges, including allegations he used insider knowledge to win $560,000 by betting on the Venezuelan leader's capture.</summary>
+    <category term="Courts"/>
+    <category term="Crime"/>
+    <published>2026-12-19T00:42:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/inquest-truck-driver-fatal-pedestrian-strike-stuart-highway-nt/107509130</id>
+    <title>Police tell court of truck driver's failure to stop after fatal hit-and-run</title>
+    <updated>2026-12-19T00:31:42+00:00</updated>
+    <author>
+      <name>James Elton</name>
+    </author>
+    <content type="html"><![CDATA[<p>Northern Territory police wanted the driver of a truck that struck and killed a 23-year-old Aboriginal man on the Stuart Highway in 2024 prosecuted for a hit-and-run, a coronial inquest has heard.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/inquest-truck-driver-fatal-pedestrian-strike-stuart-highway-nt/107509130"/>
+    <summary>Northern Territory police wanted the driver of a truck that struck and killed a 23-year-old Aboriginal man on the Stuart Highway in 2024 prosecuted for a hit-and-run, a coronial inquest has heard.</summary>
+    <category term="Courts"/>
+    <category term="Road Accidents and Incidents"/>
+    <category term="Rural and Remote Communities"/>
+    <published>2026-12-19T00:31:42+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736</id>
     <title>Live: Head eyeing another Adelaide Oval ton as Aussies resume on day three</title>
@@ -53,7 +81,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/australia-queensland-texas-data-centre-lessons/107516102</id>
-    <title>What Texans can tell us about the data centre boom coming to country Australia</title>
+    <title>What a drought-prone US state wants Australians to know about data centres</title>
     <updated>2026-12-18T23:31:44+00:00</updated>
     <author>
       <name>Grace Nakamura</name>
@@ -351,35 +379,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-18T20:14:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/showers-storms-qld-this-weekend-low-chance-tropical-low/107516994</id>
-    <title>Rain cools off Queensland this weekend, uncertainty around tropical low</title>
-    <updated>2026-12-18T20:00:00+00:00</updated>
-    <author>
-      <name>Hannah Walsh</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Bureau of Meteorology says to rethink your beach plans this weekend as most of Queensland can expect scattered showers and storms.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/showers-storms-qld-this-weekend-low-chance-tropical-low/107516994"/>
-    <summary>The Bureau of Meteorology says to rethink your beach plans this weekend as most of Queensland can expect scattered showers and storms.</summary>
-    <category term="Weather"/>
-    <category term="Weather Forecasts"/>
-    <published>2026-12-18T20:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/sales-of-no-or-low-alcohol-wine-increase-christmas/107510606</id>
-    <title>Wine drinkers rethink their festive pour as low-alcohol options gain popularity</title>
-    <updated>2026-12-18T19:30:00+00:00</updated>
-    <author>
-      <name>Elsie Adamo</name>
-    </author>
-    <content type="html"><![CDATA[<p>Christmas might be the season to eat, drink and be merry, but wine lovers are taking a more sober approach to their festive drinking.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/sales-of-no-or-low-alcohol-wine-increase-christmas/107510606"/>
-    <summary>Christmas might be the season to eat, drink and be merry, but wine lovers are taking a more sober approach to their festive drinking.</summary>
-    <category term="Food and Beverage Processing Industry"/>
-    <category term="Agriculture"/>
-    <published>2026-12-18T19:30:00+00:00</published>
   </entry>
 </feed>

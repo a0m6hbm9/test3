@@ -1,3 +1,23 @@
+### US soldier who won bet on Nicolás Maduro removal found guilty of wire fraud
+
+*2026-12-19 00:42*
+
+The special forces soldier was acquitted on additional charges, including allegations he used insider knowledge to win $560,000 by betting on the Venezuelan leader's capture.
+
+標籤：Courts、Crime
+
+
+---
+### Police tell court of truck driver's failure to stop after fatal hit-and-run
+
+*2026-12-19 00:31｜James Elton*
+
+Northern Territory police wanted the driver of a truck that struck and killed a 23-year-old Aboriginal man on the Stuart Highway in 2024 prosecuted for a hit-and-run, a coronial inquest has heard.
+
+標籤：Courts、Road Accidents and Incidents、Rural and Remote Communities
+
+
+---
 ### Live: Head eyeing another Adelaide Oval ton as Aussies resume on day three
 
 *2026-12-19 00:07｜Chris De Silva, Dean Bilton, and Henry Hanson*
@@ -28,7 +48,7 @@ A young rider is dead and his 15-year-old female pillion passenger is in hospita
 
 
 ---
-### What Texans can tell us about the data centre boom coming to country Australia
+### What a drought-prone US state wants Australians to know about data centres
 
 *2026-12-18 23:31｜Grace Nakamura*
 
@@ -225,23 +245,3 @@ A victim's grieving family cannot help but dwell on whether "things could have b
 A member of the ground staff in Dambulla is assisted by Australia and Sri Lanka team staff after collapsing on the field during a rained-out second ODI.
 
 標籤：Cricket、Sport
-
-
----
-### Rain cools off Queensland this weekend, uncertainty around tropical low
-
-*2026-12-18 20:00｜Hannah Walsh*
-
-The Bureau of Meteorology says to rethink your beach plans this weekend as most of Queensland can expect scattered showers and storms.
-
-標籤：Weather、Weather Forecasts
-
-
----
-### Wine drinkers rethink their festive pour as low-alcohol options gain popularity
-
-*2026-12-18 19:30｜Elsie Adamo*
-
-Christmas might be the season to eat, drink and be merry, but wine lovers are taking a more sober approach to their festive drinking.
-
-標籤：Food and Beverage Processing Industry、Agriculture

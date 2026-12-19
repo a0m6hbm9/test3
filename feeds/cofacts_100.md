@@ -1,3 +1,11 @@
+### https://youtu.be/onhg2C6eRZY?si=5Y3OkhcJvHHbBYdX
+
+*2026-12-19 00:42｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/onhg2C6eRZY?si=5Y3OkhcJvHHbBYdX
+
+
+---
 ### ⚠️ 大家最近有空抬頭看一下自家或鄰居屋頂，有沒有長得像圖片裡這種「白橘色蘑菇頭」的天線！
 
 *2026-12-18 23:23｜Cofacts 真的假的（社群查核資料）*
@@ -2011,11 +2019,3 @@ https://youtu.be/c8qx_x2cw1Y?si=-QsmyNQlocs-BcXj
 *2026-12-17 11:23｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/r/19zWQsVvBz/
-
-
----
-### https://www.cmoney.tw/r/64/laacog
-
-*2026-12-17 10:55｜Cofacts 真的假的（社群查核資料）*
-
-https://www.cmoney.tw/r/64/laacog

@@ -156,29 +156,7 @@
 
 他也表示，协会未来将继续加强与华利集团及其他企业伙伴的合作，为特殊群体提供更多培训、技能发展及参与经济活动的机会，共同建设一个更加包容、关爱与和谐的砂拉越。
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-4.00.42-PM.jpeg?w=1200&ssl=1&quality=75" alt="古晋特殊群体潜能发展协会展示的商品。"></div><p align="center"><em>古晋特殊群体潜能发展协会展示的商品。</em></p>
-
-
----
-### Lelaki maut selepas tercampak dari pikap di Jalan Gedong
-
-*2026-12-18 03:27｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-18T103748.373.jpg?w=1200&ssl=1&quality=75"></div>
-
-SERIAN, 18 Dis: Seorang lelaki berusia 38 tahun maut selepas tercampak keluar dari pikap dalam kemalangan kendiri di Jalan Gedong dekat sini, hari ini.
-
-Mangsa, Mohamad Yusof Ahwan, ditemukan tidak sedarkan diri di dalam parit berhampiran lokasi kejadian selepas dipercayai tercampak keluar dari kenderaan terbabit.
-
-Menurut Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.17 pagi.
-
-“Pasukan dari Balai Bomba dan Penyelamat (BBP) Serian tiba di lokasi pada jam 7.38 pagi dengan sembilan anggota.
-
-“Mangsa dikeluarkan dari parit menggunakan pengusung sebelum diserahkan kepada petugas Kementerian Kesihatan Malaysia (KKM) untuk pemeriksaan lanjut,” kata kenyataan itu.
-
-Bagaimanapun, mangsa disahkan meninggal dunia oleh pihak KKM sebelum mayat diserahkan kepada pihak polis untuk tindakan selanjutnya.
-
-Operasi turut mendapat bantuan lima anggota polis dan dua petugas KKM.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-4.00.42-PM.jpeg&q=75" alt="古晋特殊群体潜能发展协会展示的商品。"></div><p align="center"><em>古晋特殊群体潜能发展协会展示的商品。</em></p>
 
 
 ---
@@ -186,7 +164,7 @@ Operasi turut mendapat bantuan lima anggota polis dan dua petugas KKM.
 
 *2026-12-18 10:05｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-JOHOR-TVS-KRAF.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-JOHOR-TVS-KRAF.jpg&q=75"></div>
 
 JOHOR BAHRU, 18 Dis: Penyertaan usahawan dari Sabah dan Sarawak memeriahkan Festival Kraf Johor (FKJ) tahun ini menerusi pelbagai produk kraf yang dibawa khas dari kedua-dua negeri itu.
 
@@ -206,11 +184,33 @@ FKJ 2026 yang berlangsung selama 12 hari bermula 17 hingga 28 Disember di Padang
 
 
 ---
+### Lelaki maut selepas tercampak dari pikap di Jalan Gedong
+
+*2026-12-18 03:27｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T103748.373.jpg&q=75"></div>
+
+SERIAN, 18 Dis: Seorang lelaki berusia 38 tahun maut selepas tercampak keluar dari pikap dalam kemalangan kendiri di Jalan Gedong dekat sini, hari ini.
+
+Mangsa, Mohamad Yusof Ahwan, ditemukan tidak sedarkan diri di dalam parit berhampiran lokasi kejadian selepas dipercayai tercampak keluar dari kenderaan terbabit.
+
+Menurut Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.17 pagi.
+
+“Pasukan dari Balai Bomba dan Penyelamat (BBP) Serian tiba di lokasi pada jam 7.38 pagi dengan sembilan anggota.
+
+“Mangsa dikeluarkan dari parit menggunakan pengusung sebelum diserahkan kepada petugas Kementerian Kesihatan Malaysia (KKM) untuk pemeriksaan lanjut,” kata kenyataan itu.
+
+Bagaimanapun, mangsa disahkan meninggal dunia oleh pihak KKM sebelum mayat diserahkan kepada pihak polis untuk tindakan selanjutnya.
+
+Operasi turut mendapat bantuan lima anggota polis dan dua petugas KKM.
+
+
+---
 ### Enam termasuk wanita ditahan dalam Ops Tapis Khas di Limbang
 
 *2026-12-18 06:27｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_1272.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_1272.jpeg&q=75"></div>
 
 LIMBANG, 18 Dis: Seorang wanita antara enam individu ditahan dalam Ops Tapis Khas yang dijalankan Jabatan Siasatan Jenayah Narkotik (JSJN) Sarawak di daerah ini selama tiga hari, bermula Selasa lalu.
 
@@ -244,7 +244,7 @@ Pengurusan masjid dan surau di seluruh Sarawak turut diminta menyebarkan makluma
 
 Orang ramai yang memerlukan maklumat lanjut boleh menghubungi Bahagian Falak, Jabatan Mufti Sarawak menerusi talian 082-507 155.
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-ZONWAKTUSOLATSARAWAK.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-ZONWAKTUSOLATSARAWAK.jpg&q=75"></div>
 
 Sementara itu, Mufti Sarawak, Datu Khalidi Ibrahim berkata, penambahan tiga zon waktu solat itu mengambil kira keluasan geografi Sarawak serta perbezaan ketinggian antara kawasan.
 
@@ -410,7 +410,7 @@ Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan 
 
 *2026-12-18 07:01｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-18T070951.093.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T070951.093.jpg&q=75"></div>
 
 （布城18日讯）首相拿督斯里安华表示，砂天然气分配的政策问题已获解决，而国油公司（PETRONAS）与砂石油公司（PETROS）仍在就商业事宜进行谈判。
 

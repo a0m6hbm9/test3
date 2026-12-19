@@ -1,3 +1,43 @@
+### Luigi Mangione sentenced to 35 years in jail
+
+*2026-12-19 08:20*
+
+added by RTHK
+
+Luigi Mangione sentenced to 35 years in jail
+
+2026-12-19 HKT 08:20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882117_1_20261219082042.jpg&q=75" alt="A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters"></div>
+
+A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters
+
+Luigi Mangione was jailed for 35 years on Friday on federal stalking charges related to his deadly shooting of a US health insurance executive in New York in what prosecutors called a "targeted assassination." The 28-year-old, who is separately charged with murder in state court, pleaded guilty in August to two stalking counts leading to the death of UnitedHealthcare CEO Brian Thompson in 2024. In a brazen shooting that shook the United States, some Americans sympathized with Mangione as a symbol of anger over the country's for-profit health care system. But others, including President Donald Trump, called for a heavy punishment. Judge Margaret Garnett sentenced Mangione to 425 months imprisonment. Ahead of sentencing, Mangione rejected public praise of him as a "hero" and penned a letter of apology to Thompson's family in a bid to get a reduced 25-year jail sentence. "I am sorry for the terrible thing that I have done to the Thompson family," Mangione wrote. He had previously denied any role in the killing. Demonstrators gathered outside the court ahead of sentencing brandishing placards reading "they deny we die" and "fear is their business model." Surveillance footage captured the shooting on December 4, 2024, showing a masked gunman emerge from the shadows of a Manhattan street and fire at the suited executive. Five days later, police arrested Mangione at a McDonald's restaurant in Pennsylvania after a staff member recognized his distinctive thick eyebrows from images shared by authorities. Police found a 3D-printed gun in his backpack, apparently the weapon he used in the shooting. Federal prosecutors had initially sought the death penalty against Mangione. Mangione's defense had argued that a severe back injury he suffered in a surfing accident fueled his anger at the US health care industry. Since his arrest, supporters united by the rallying cry "Free Luigi" have raised more than US$1.6 million in an online legal fund for his defense. People Over Profit, a health care advocacy group, organized a rally outside the court on Friday and displayed images of people killed or harmed due to apparent insurance denials. Mangione is also due to stand trial for murder in New York state court in February, where he faces a possible life sentence. Defendants in the United States can be tried at both the state and federal level for the same crime although charges tend to differ, as they do in Mangione's case. (AFP)
+
+Edited by Robert Kemp
+
+
+---
+### US stock markets leap on hopes of higher profits
+
+*2026-12-19 08:15*
+
+added by RTHK
+
+US stock markets leap on hopes of higher profits
+
+2026-12-19 HKT 08:15
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882116_1_20261219081512.jpg&q=75" alt="Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters"></div>
+
+Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters
+
+US stocks rallied on Friday and added to their leap from the day before as companies keep delivering fatter profits than analysts expected. The S&P 500 rose 104.73 points, or 1.5 percent, to 7,301.33. The Dow Jones Industrial Average climbed 600.84, or 1.2 percent, to 49,574.63, and the Nasdaq composite gained 468.00 points, or 1.9 percent to 24,888.18. Strong profit reports from Oracle, Jabil and other companies helped steady Wall Street following two straight losing weeks. Nvidia’s stock rose 2.5 percent, a day after soaring 11.8 percent to its best day since Jensen Huang made his surprise return as CEO last month. Nike fell 6.6 percent after reporting weaker profit and revenue for the latest quarter than analysts expected. In the bond market, Treasury yields held relatively steady following their jump from the prior day. The 10-year Treasury yield edged down to 4.98 percent from 4.99 percent late on Thursday. (AP)
+
+Edited by Robert Kemp
+
+
+---
 ### Cuban economy comes under pressure
 
 *2026-12-19 05:36*
@@ -1967,39 +2007,3 @@ added by RTHK
 The Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao. Photo: Xinhua
 
 China is ready to receive two giant panda cubs born in the Republic of Korea (ROK) and provide proper care to ensure their safety and health, Foreign Ministry Spokesperson Guo Jiakun told a daily press briefing on Tuesday. The ROK's Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao, who were born there. Many of their fans came to the event and wished the two bears good health. Noting that the giant panda cubs' scheduled return is a standard arrangement between China and the ROK under a cooperation agreement, Guo said preparations have been made for the twins' return. Their parents, Le Bao and Ai Bao, have lived at Everland since 2016, where the twins' younger sibling, born on June 3, will also remain. (Xinhua)
-
-
----
-### Evening News on TV32 - Dec 15
-
-*2026-12-15 21:13*
-
-Top stories for Tuesday, Dec 15, 2026 &...
-
-added by RTHK
-
-Evening News on TV32 - Dec 15
-
-2026-12-15 HKT 21:13
-
-- President Xi Jinping calls for unfettered trade at the G20 summit. - The number of companies with parent corporations outside of Hong Kong reaches a record high. - The SAR has been hit by at least two more system breaches.
-
-Top stories for Tuesday, Dec 15, 2026
-
-
----
-### US, India sign trade deal on G20 summit sidelines
-
-*2026-12-15 21:04*
-
-added by RTHK
-
-US, India sign trade deal on G20 summit sidelines
-
-2026-12-15 HKT 21:04
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881655_1_20261215210420.jpg&q=75" alt="The agreement could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Photo: Reuters"></div>
-
-The agreement could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Photo: Reuters
-
-The United States and India signed a trade deal on Monday, with Donald Trump describing it as "one of the biggest" pacts ever, although the final tariffs on Indian goods remained unclear. The agreement, signed on the sidelines of the G20 summit in Miami after nearly two years of negotiations, could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Speaking alongside Indian Prime Minister Narendra Modi, Trump said the pact was worth some US$500 billion and included purchases of Boeing aircraft. US Trade Representative Jamieson Greer said New Delhi had agreed to "eliminate or reduce tariffs" on American industrial, food and agricultural products. "In addition, India committed to purchase $500 billion of US energy products, aircraft and aircraft parts, technology products, and coal over the next five years," Greer said. India's commerce ministry said labour-intensive sectors accounting for US$30 billion in exports would benefit from "advantageous tariffs", while Indian automotive parts would receive preferential treatment. New Delhi's purchases of American products by 2030 would also include graphics processing units and other data centre equipment, it added. But India said it had protected sensitive agricultural sectors, including dairy, meat, poultry and cereals. Trade Minister Piyush Goyal said genetically modified foods, a key sticking point in negotiations, had been excluded from the agreement. "We have ensured that all GM food products will remain outside the Indian market [and] will not be given access to the Indian market," he told reporters. Goyal said the agreement would undergo a final legal review before implementation. (AFP)

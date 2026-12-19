@@ -1,3 +1,57 @@
+### 美民主党新国会锁定AI监管　与川普科技政策分歧浮现
+
+*2026-12-18 21:50｜更新：2026-12-18 22:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570410.jpg%3Fver%3D29d7e6e7&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿18日电） 美国联邦参议院民主党领袖舒默（Chuck Schumer）今天承诺，民主党将致力于降低一般美国民众的生活成本、遏止普遍不受欢迎的伊朗战争，并对人工智慧（AI）设下限制，同时公布新一届国会的施政优先事项。
+
+舒默与其他参议院民主党议员共同召开记者会表示：「再过16天，各位，这届国会就不再为川普工作，而是开始为美国人民工作。」
+
+他说：「我们将以一些简单且具实质影响力的法案展开新一届国会，这些法案应能迅速通过国会两院，向美国民众证明，我们有能力迅速交出成果。」
+
+舒默指出：「如果一项法案需要超过一句话才能向劳工家庭解释它能带来什么好处，那么这项法案就还没准备好。」
+
+他表示，民主党的主要目标包括降低生活成本、遏止贪腐、限制对伊朗的战争、推动美国移民暨海关执法局（ICE）非军事化，以及为人工智慧（AI）设立防护规范。他强调，AI监管「必须是我们的最高优先事项」。
+
+川普坚决捍卫对伊朗开战的决定，认为这是阻止德黑兰取得核武的必要措施，同时反对对AI发展施加限制。这些立场预料将使共和党政府与民主党在这些议题与其他政策上正面交锋。
+
+民主党在11月期中选举中于参众两院取得大幅优势，被视为选民对川普所属共和党的严厉打击。
+
+川普与副总统范斯（JD Vance）将选举失利归咎于伊朗战争不得民心。美国与以色列于2月底对伊朗发动战争，导致美国物价大幅上涨，尤其是燃料价格。（编译：徐睿承）
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 美参院通过跨党派农业法案　食品补助改革延后2年实施
+
+*2026-12-18 18:35｜更新：2026-12-18 19:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570167.jpg%3Fver%3Da117a816&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿18日电） 美国联邦参议院今天以压倒性票数通过一项跨党派农业法案，将农业相关计画延长5年，并将食品补助制度部分改革延后2年实施，以减轻低收入家庭负担。这项法案已送交总统川普签署。
+
+这项法案在参议院以88票赞成、9票反对通过，另有3名议员未投票。此案上周已在联邦众议院以376票赞成、43票反对获得通过。
+
+川普对法案通过表示欢迎，称这是「跨党派的重大胜利」，并期待签署法案。
+
+这项法案将川普2025年税收法案中的一项规定延后2年实施，规定要求各州分担「补充营养援助计画」（Supplemental Nutrition Assistance Program，SNAP）部分经费。这项计画俗称「食物券」（food stamps），主要是协助低收入家庭购买食物。
+
+民主党人之前警告，新增的财政负担可能危及数百万低收入美国民众获得补助的权益。
+
+参议院农业委员会民主党首席议员克罗布查（Amy Klobuchar）在社群平台X发文表示：「这项协议…将撤销未来2年对SNAP的删减，并为农民、牧场业者及农村社区提供早该到位的援助与确定性。」
+
+这项法案也允许全年贩售乙醇含量15%的汽油，称为E15汽油。这项措施将有利于玉米生产商及生质燃料产业。
+
+此外，法案还纳入新的原产国标示规定，要求部分进口牛肉标示原产国。
+
+法案目前已送交川普，等待他签署生效。（编译：徐睿承）
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 纽约举行梁杰财丧礼　民众大排长龙送别、西装遗照前献白花
 
 *2026-12-18 15:05｜更新：2026-12-18 15:40｜SWI swissinfo.ch*
@@ -738,13 +792,13 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 瑞士 联邦最高法院近日裁定，将一名五岁儿童送回意大利，涉及父母分居后的跨境子女监护权争议。判决再次引发对跨境家庭纠纷中父母监护权、儿童最大利益及亲子关系保护的关注。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/d1baf84c1bd3e12c133c0bce867adec44c1fb7a9-92546346.jpg?w=1200&ssl=1&quality=75" alt="联邦法院下令将一名儿童送回意大利"></div><p align="center"><em>联邦法院下令将一名儿童送回意大利</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fd1baf84c1bd3e12c133c0bce867adec44c1fb7a9-92546346.jpg%3Fver%3Da6ed3a7c&q=75" alt="联邦法院下令将一名儿童送回意大利"></div><p align="center"><em>联邦法院下令将一名儿童送回意大利</em></p>
 
 瑞士联邦最高法院裁定将一名儿童送回意大利。 Keystone-SDA
 
 这对未婚父母此前一直在意大利共同生活，直至双方分开。分居后，母亲获得了孩子的监护权，但此后曾多次未经父亲同意，带着孩子迁居国外。父亲随后在相关国家启动子女返还程序，并得到各国法院的支持。
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2018/08/3925a109db3208b10097fd0f0e6aa9dd-arguing-1296392_1280-data.png?w=1200&ssl=1&quality=75" alt="silhoutte couple arguint"></div><p align="center"><em>silhoutte couple arguint</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2018%2F08%2F3925a109db3208b10097fd0f0e6aa9dd-arguing-1296392_1280-data.png%3Fver%3D266069ec&q=75" alt="silhoutte couple arguint"></div><p align="center"><em>silhoutte couple arguint</em></p>
 
 此内容发布于 2018年08月29日 虽然瑞士的跨国婚姻数量不断上升，但它们并没有因此对离婚“免疫”。跨国夫妻的失败可能性会不会更大？瑞士资讯swissinfo.ch向读者与专家提出了这个问题。
 
@@ -766,7 +820,7 @@ Netflix表示，观众可透过平台所有订阅方案收看赛事；并计划�
 
 *2026-12-17 12:50｜更新：2026-12-17 13:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92560725.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92560725.jpg%3Fver%3D71ab5703&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦17日电） 英国近来能源价格下跌缓解通膨升温疑虑后，英国央行英格兰银行（BOE）今天宣布维持基准利率在4%不变，出乎外界预料。若通膨压力加剧，央行可能在明年2月政策会议决议升息。
 
@@ -788,7 +842,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 印度东部煤矿爆炸增至33死 数十名矿工仍受困地下坑道
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92560709.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92560709.jpg%3Fver%3D206b334d&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社阿散索尔17日电） 印度东部一处煤矿近日发生爆炸，救难人员今天在煤矿地底发现更多遗体后，相关当局官员表示，截至目前的死亡总数已经攀升至33人，还有数十位矿工受困地下。 法新社报导，印度东部西孟加拉邦（West Bengal）奇纳库里（Chinakuri）煤矿13日晚间在开采过程中，甲烷气体累积引发爆炸，造成58名工人受困地底深处。
 
@@ -806,7 +860,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 *2026-12-17 11:20｜更新：2026-12-17 11:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92559901.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92559901.jpg%3Fver%3Dca096f74&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社马尼拉17日电） 菲律宾参议院今天表决通过，判定副总统萨拉．杜特蒂拥有来源不明财富的指控成立，将她免职，并永久禁止她担任公职，对她角逐2028年总统大位的抱负造成致命打击。
 
@@ -830,7 +884,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 巴基斯坦南部汽车坠入运河 一家10人死亡
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92559929.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92559929.jpg%3Fver%3D54fdee39&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伊斯兰马巴德17日电） 巴基斯坦警方今天表示，国内南部发生汽车坠入运河事故，造成来自同一家庭的7名孩童和3位成年人溺毙。
 
@@ -1305,107 +1359,5 @@ AI产业11月再受重创，晶片巨擘辉达（Nvidia）执行长黄仁勋承�
 匈牙利总理奥班（Viktor Orban）4月在选举中惨败，结束这位亲俄领袖长达16年的执政；他在塞尔维亚的亲密盟友武契奇（Aleksandar Vucic）也在掌权14年后下台。
 
 巴西左派总统鲁拉（Luiz Inacio Lula da Silva）上演戏剧性逆转，击败川普盟友佛拉维欧．波索纳洛（Flavio Bolsonaro）成功连任，佛拉维欧．波索纳洛随即逃往美国。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### AI冲击下　哪些工作首当其冲
-
-*2026-12-16 19:20｜更新：2026-12-16 19:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92555905.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社巴黎16日电） 尽管目前看来少有工作会立即面临完全消失的风险，但从法务助理、后勤人员到网页开发人员，人工智慧（AI）革命颠覆各行各业的情况益发明显。
-
-自2022年11月ChatGPT首度上线以来，相关研究纷纷出炉，结论却往往相互矛盾。
-
-国际劳工组织（ILO）2025年的报告估计，全球有24%的劳动力直接受到生成式AI冲击。生成式AI指的是聊天机器人这类透过处理海量资料来产出新内容的系统。
-
-这相当于约8亿3400万个工作，不过ILO并不认为这些职位必然全数消失。
-
-多数工作是部分业务受AI影响，也就是工作内容会改变，但仍不可缺少人类的执行或监督。
-
-研究发现，全球仅有3.3%的工作可能因AI完全自动化，但在较富裕的国家，由于办公室及其他白领工作占比较高，这个数字升至6.2%。
-
-世界银行（WB）指出，在最低度开发国家，电力和网路普及度较有限，AI对就业的威胁也较小。
-
-另一方面，世界经济论坛（WEF）本月发布报告指出，未来5年AI将是「创造就业与取代就业的最大单一驱动力」。
-
-不过整体而言，AI在这段期间将带来约40万个工作的净增加。
-
-专家长期以来一直警告，会计、秘书、分析师、研究人员等主要在萤幕前工作的人，是最容易被强大AI模型取代的族群之一。
-
-科技业领袖亲自对这类白领前景示警。Anthropic执行长阿莫戴（Dario Amodei）就预测，其中多达半数可能在5年内消失。
-
-ILO同样认为这些工作风险最高，但ILO近来表示，先前高估AI对行政人员、银行柜员、旅行社业务员等职业的冲击。
-
-法国企业风险顾问公司科法斯（Coface）表示，法国、德国和瑞典的行政、会计、资讯科技及行销职缺已出现减少。
-
-在美国，麦肯锡顾问公司（McKinsey）发现，收银员和物流人员名列风险最高的5种工作。
-
-10年前，一般认为只有「重复性」工作容易受科技进步冲击，因为新技术能以极低的成本完成同样的任务。然而如今，平面设计师、翻译人员、记者和技术编辑这些长久以来被认为无法被科技取代的专业人士，也正面临AI的直接挑战。
-
-研究AI对企业影响的法国社会学家佛格森（Yann Ferguson）说：「最关键的是资讯处理的程度。」
-
-AI能在瞬间处理庞大资讯并自主执行任务，显然让创意工作者陷入守势。
-
-佛格森指出，「使用人类语言以外语言的工作，例如写程式」，或是将「文字资讯转为图像资讯」的工作，显然都已被AI锁定。
-
-多项研究警告，以女性为主的工作比男性主导的领域风险更高，至少在富裕国家是如此。
-
-ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，男女整体的比例则为24%。
-
-在欧洲和中亚，这个数字升至38%，男女整体则为32%。
-
-法国巴黎高等商学院（HEC）的创新与未来工作实验室近期研究发现，技能资格最低的办公室员工中有63%是女性，而这类工作极易被AI取代。
-
-仍有大量工作AI难以轻易取代人力，例如工艺匠人、营建工人、餐厅员工、农业及医疗保健人员。
-
-不过佛格森表示，其中许多行业仍可能将AI纳入营运，例如处理帐务和费用。
-
-他认为AI短期内几乎不可能渗透到他所谓「手的知识」，因为这意味着要把机器人安装到并非专为它们打造的环境中。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 巴基斯坦瓜达尔遭分离主义袭击　平民10死1士兵丧生
-
-*2026-12-16 19:05｜更新：2026-12-16 19:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92555919.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社巴基斯坦奎达市16日电） 巴基斯坦军方表示，在巴国西南部瓜达尔（Gwadar）地区与分离主义武装分子驳火，造成平民10人及1名士兵丧生。
-
-这起发生于15日的袭击，是近几个月来席卷俾路支省（Balochistan）一连串分离主义相关攻击的最新一起事件。这波暴力冲突正严重威胁巴基斯坦吸引外资开发矿产丰富省份的努力；此外，由中国支持兴建、作为「一带一路」旗舰项目的瓜达尔港也位于该省。
-
-就在这起瓜达尔袭击发生前不到两周，俾路支省由加拿大企业营运的雷科迪克（Reko Diq）矿场才刚发生流血挟持人质事件，迫使总部位于多伦多的营运商巴里克（Barrick）暂停运作。
-
-巴基斯坦军方指出，武装分子当时企图袭击该省一条战略公路上的往来车辆，随即引发安全部队回击，武装枪手随后向平民无差别开火，导致10人死亡。
-
-法新社记者16日在瓜达尔地区帕斯尼市（Pasni）的一家医院目击，罹难者遗体覆盖着白布排列，部分放置在病床上，部分则摆在地上，大批民众排队前来认尸。
-
-军方媒体部门表示，一名25岁士兵在交火中阵亡，另有包括一名军官在内的4名军人受伤，此外还有3名平民受伤。
-
-军方表示，安全部队击毙6名武装分子，当中包括一名女性。军方并指出，武装分子还破坏连接深水港瓜达尔与巴基斯坦最大城市喀拉蚩（Karachi）的滨海公路上一家银行及多辆汽车。
-
-「俾路支解放阵线」（Balochistan Liberation Front，BLF）宣称犯下这起袭击，并在声明中表示他们的战士在帕斯尼及周边地区对安全部队发动一系列攻势。这个少数族裔分离主义组织先前也声称犯下雷科迪克矿场袭击案。
-
-不愿具名的省政府官员向法新社透露，除袭击滨海公路外，武装分子还攻击帕斯尼地区的多个地点，该地距离瓜达尔港约100公里。这名官员表示，袭击者使用「车载简易爆炸装置」攻击巴基斯坦海岸防卫队营地，同时袭击3家银行及一个警察单位。
-
-这名官员还说，武装分子从其中一家银行抢走100万卢比（约合1万900美元），并在公路上纵火焚烧多辆汽车。
-
-法新社记者今天在帕斯尼看到成堆扭曲的金属与瓦砾残骸，安全官员正在该市一处爆炸痕迹显着的现场进行勘验。
-
-在伊斯兰马巴德当局指控宿敌印度策划雷科迪克矿场致命袭击后不到两周，巴基斯坦军方再度将瓜达尔的最新袭击归咎于「印度支持的恐怖分子」。内政部长纳克维（Mohsin Naqvi）在声明中说「印度斯坦之乱（Fitna al-Hindustan）恐怖分子针对无辜平民下手，展现了最恶劣的残暴行径」。
-
-今年8月与巴基斯坦签署共同防御条约的沙乌地阿拉伯与土耳其，也分别发表声明谴责这起暴力事件。
-
-当局表示，本月稍早发生的矿场人质挟持事件中，武装分子杀害1名澳洲籍、2名南非籍人士以及5名巴基斯坦平民。这波暴力冲突重创巴基斯坦推动该省国际投资的计画，而美国先前也曾对该省丰富的关键矿产表达兴趣。
-
-俾路支省拥有全球规模数一数二的未开发铜矿储量，以及估计价值数兆美元的矿产资源。
-
-伊斯兰马巴德当局长期指称，俾路支省的分离主义武装分子以阿富汗领土作为庇护所，并获印度支持；但印度与阿富汗塔利班（Taliban）政府均多次否认这些指控。为报复先前的矿场袭击事件，巴基斯坦曾对阿富汗发动致命空袭。
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

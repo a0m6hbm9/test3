@@ -8,7 +8,7 @@ added by RTHK
 
 2026-12-19 HKT 07:24
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882115_1_20261219074044.jpg?w=800&ssl=1&quality=75" alt="莎拉被免去副總統職務。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882115_1_20261219074044.jpg&q=75" alt="莎拉被免去副總統職務。（路透社資料圖片）"></div>
 
 莎拉被免去副總統職務。（路透社資料圖片）
 
@@ -24,7 +24,7 @@ added by RTHK
 
 2026-12-19 HKT 06:58
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882114_1_20261219065537.jpg?w=800&ssl=1&quality=75" alt="港股ADR個別發展，滙控ADR升逾0.2%，友邦ADR跌逾0.5%。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882114_1_20261219065537.jpg&q=75" alt="港股ADR個別發展，滙控ADR升逾0.2%，友邦ADR跌逾0.5%。（港台圖片）"></div>
 
 港股ADR個別發展，滙控ADR升逾0.2%，友邦ADR跌逾0.5%。（港台圖片）
 
@@ -40,7 +40,7 @@ added by RTHK
 
 2026-12-19 HKT 06:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882113_1_20261219065724.jpg?w=800&ssl=1&quality=75" alt="國際米蘭球員慶祝入球。（路透社）"></div><p align="center"><em>國際米蘭球員慶祝入球。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882113_1_20261219065724.jpg&q=75" alt="國際米蘭球員慶祝入球。（路透社）"></div><p align="center"><em>國際米蘭球員慶祝入球。（路透社）</em></p>
 
 意大利甲組聯賽，國際米蘭作客5:1大勝萊切。客軍在15分鐘憑艾斯保薛圖，打破缺口。隊友巴列拿接力，先後在17分鐘及上半場尾段有進帳，協助國際米蘭帶住三球優勢返入更衣室。 主隊在55分鐘憑威廉基布斯追回一球，但9分鐘之後，馬古斯杜林接應艾斯保薛圖，右腳射成4:1。安治邦尼在83分埋齋，為國際米蘭鎖定5:1勝局。 德國甲組聯賽，拜仁慕尼黑兩球淨勝雲達不來梅。上半場13分鐘，路易斯迪亞斯右腳射入，為主隊先拔頭籌。到66分鐘， 烏柏美卡奴接應隊友傳送後，頭槌建功，拜仁最終贏2:0。 編輯：羅宇光
 
@@ -54,7 +54,7 @@ added by RTHK
 
 2026-12-19 HKT 06:51
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882112_1_20261219062255.jpg?w=800&ssl=1&quality=75" alt="日本央行一如市場預期加息，日圓兌美元一度上升，但隨後回落。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882112_1_20261219062255.jpg&q=75" alt="日本央行一如市場預期加息，日圓兌美元一度上升，但隨後回落。（港台圖片）"></div>
 
 日本央行一如市場預期加息，日圓兌美元一度上升，但隨後回落。（港台圖片）
 
@@ -72,7 +72,7 @@ added by RTHK
 
 2026-12-19 HKT 06:16
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882111_1_20261219061003.jpg?w=800&ssl=1&quality=75" alt="美股連升3交易日，道指升600點，納指升逾1.9%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882111_1_20261219061003.jpg&q=75" alt="美股連升3交易日，道指升600點，納指升逾1.9%。（法新社資料圖片）"></div>
 
 美股連升3交易日，道指升600點，納指升逾1.9%。（法新社資料圖片）
 
@@ -90,7 +90,7 @@ added by RTHK
 
 2026-12-19 HKT 06:15
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882110_1_20261219055520.jpg?w=800&ssl=1&quality=75" alt="中國駐法國使領館發布領事提醒。（中國駐法國大使館網頁）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882110_1_20261219055520.jpg&q=75" alt="中國駐法國使領館發布領事提醒。（中國駐法國大使館網頁）"></div>
 
 中國駐法國使領館發布領事提醒。（中國駐法國大使館網頁）
 
@@ -108,7 +108,7 @@ added by RTHK
 
 2026-12-19 HKT 05:54
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882109_1_20261219055022.jpg?w=800&ssl=1&quality=75" alt="美元及美國國債收益率上升，現貨金下跌逾1%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882109_1_20261219055022.jpg&q=75" alt="美元及美國國債收益率上升，現貨金下跌逾1%。（法新社資料圖片）"></div>
 
 美元及美國國債收益率上升，現貨金下跌逾1%。（法新社資料圖片）
 
@@ -124,7 +124,7 @@ added by RTHK
 
 2026-12-19 HKT 05:46
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882108_1_20261219054203.jpg?w=800&ssl=1&quality=75" alt="布蘭特期油全星期升逾6%，紐約期油升逾5%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882108_1_20261219054203.jpg&q=75" alt="布蘭特期油全星期升逾6%，紐約期油升逾5%。（法新社資料圖片）"></div>
 
 布蘭特期油全星期升逾6%，紐約期油升逾5%。（法新社資料圖片）
 
@@ -142,7 +142,7 @@ added by RTHK
 
 2026-12-19 HKT 05:45
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882107_1_20261219053444.jpg?w=800&ssl=1&quality=75" alt="德國DAX指數收報25464點，升289點，升幅1.15%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882107_1_20261219053444.jpg&q=75" alt="德國DAX指數收報25464點，升289點，升幅1.15%。（法新社資料圖片）"></div>
 
 德國DAX指數收報25464點，升289點，升幅1.15%。（法新社資料圖片）
 
@@ -160,7 +160,7 @@ added by RTHK
 
 2026-12-19 HKT 05:33
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882105_1_20261219055225.jpg?w=800&ssl=1&quality=75" alt="梁傑財的喪禮當地星期五舉行。（路透社）"></div><p align="center"><em>梁傑財的喪禮當地星期五舉行。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882105_1_20261219055225.jpg&q=75" alt="梁傑財的喪禮當地星期五舉行。（路透社）"></div><p align="center"><em>梁傑財的喪禮當地星期五舉行。（路透社）</em></p>
 
 在美國紐約地鐵遇襲重傷不治的華裔移民廚師梁傑財，當地星期五在布魯克林一間殯儀館舉殯，家人專程由內地赴美送別，大批市民及政界人士到場悼念，警察在現場維持秩序。 出席儀式的紐約市長馬姆達尼形容，梁傑財對紐約的付出換來殘酷對待，令人感到無比心碎，不少亞裔鄰居亦因為事件感到恐懼，他對此感到非常難過；州長霍楚爾就強調，努力工作及守法的人理應得到安全保障。 在公眾瞻仰和發言活動結束後，梁傑財的家屬舉行私人告別儀式，並進行封棺，靈杦移送到史丹頓島安葬。 編輯︰張萬燕
 
@@ -174,7 +174,7 @@ added by RTHK
 
 2026-12-19 HKT 04:52
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882104_1_20261219014114.jpg?w=800&ssl=1&quality=70" alt="居民修復因爆炸受損的房屋。（路透社）"></div><p align="center"><em>居民修復因爆炸受損的房屋。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882104_1_20261219014114.jpg&q=75" alt="居民修復因爆炸受損的房屋。（路透社）"></div><p align="center"><em>居民修復因爆炸受損的房屋。（路透社）</em></p>
 
 塞爾維亞內務部表示，首都貝爾格萊德附近巴里奇地區炸藥廠爆炸事故，增至最少16人死亡，遇難者包括一名消防救援人員和15名民眾。 位於貝爾格萊德西南郊巴里奇地區的炸藥廠，上星期六凌晨發生爆炸，現場明火在剛過去的星期三才撲滅。當局說，爆炸造成超過1700人受傷，周邊居民被迫疏散，累計投入979名人員參與救援。 有關部門正協調事故善後工作，包括評估受損建築安全狀況、安置受災居民及保障疏散居民安全回家等。歐盟委員會主席馮德萊恩日前到訪塞爾維亞，宣布歐盟將調動6000萬歐元資金，幫助塞爾維亞展開災後恢復工作。 編輯︰張萬燕
 
@@ -190,11 +190,11 @@ added by RTHK
 
 2026-12-19 HKT 04:11
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882103_1_20261219014633.jpg?w=800&ssl=1&quality=75" alt="王毅在北京同塔吉克外長穆赫里丁舉行會談。（新華社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882103_1_20261219014633.jpg&q=75" alt="王毅在北京同塔吉克外長穆赫里丁舉行會談。（新華社）"></div>
 
 王毅在北京同塔吉克外長穆赫里丁舉行會談。（新華社）
 
-中共中央政治局委員、外長王毅在北京同塔吉克外長穆赫里丁舉行會談。 王毅歡迎穆赫里丁訪華並出席中國－中亞外長第七次會晤，表示中方願同塔方以明年兩國建交35周年為契機，鞏固傳統友誼，深化務實合作，推動中塔關係邁上新台階，構建更加緊密的命運共同體。雙方要發揮好經貿合作委員會等機制作用，落實中塔新版投資協定，深化礦產資源、人工智能、互聯互通、反恐安全等領域合作。中方願同塔方加強多邊協作，共同籌備好第三屆中國－中亞峰會。 穆赫里丁就甘肅地震向中方表達慰問，強調塔方高度重視發展對華關係，堅定恪守一個中國原則，支持中國統一大業。願同中方落實好兩國元首共識，密切各層級交往，擴大貿易投資等領域合作，築牢塔中新時代全面戰略合作伙伴關係。 編輯︰張萬燕
+中共中央政治局委員、外長王毅在北京與塔吉克外長穆赫里丁舉行會談。 王毅歡迎穆赫里丁訪華並出席中國－中亞外長第七次會晤，表示中方願與塔方以明年兩國建交35周年為契機，鞏固傳統友誼，深化務實合作，推動中塔關係邁上新台階，構建更加緊密的命運共同體。雙方要發揮好經貿合作委員會等機制作用，落實中塔新版投資協定，深化礦產資源、人工智能、互聯互通、反恐安全等領域合作。中方願同塔方加強多邊協作，共同籌備好第三屆中國－中亞峰會。 穆赫里丁就甘肅地震向中方表達慰問，強調塔方高度重視發展對華關係，堅定恪守一個中國原則，支持中國統一大業，願與中方落實好兩國元首共識，密切各層級交往，擴大貿易投資等領域合作，築牢塔中新時代全面戰略合作伙伴關係。 編輯︰張萬燕
 
 
 ---
@@ -206,7 +206,7 @@ added by RTHK
 
 2026-12-19 HKT 03:55
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882102_1_20261219015153.jpg?w=800&ssl=1&quality=75" alt="在克里米亞黑海度假城市葉夫帕托里亞，一輛電車駛過一個車站。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882102_1_20261219015153.jpg&q=75" alt="在克里米亞黑海度假城市葉夫帕托里亞，一輛電車駛過一個車站。（路透社資料圖片）"></div>
 
 在克里米亞黑海度假城市葉夫帕托里亞，一輛電車駛過一個車站。（路透社資料圖片）
 
@@ -224,7 +224,7 @@ added by RTHK
 
 2026-12-19 HKT 01:55
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882101_1_20261219015527.jpg?w=800&ssl=1&quality=75" alt="俄羅斯表示，歐盟對俄實施的非法單邊限制不可接受。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882101_1_20261219015527.jpg&q=75" alt="俄羅斯表示，歐盟對俄實施的非法單邊限制不可接受。（路透社資料圖片）"></div>
 
 俄羅斯表示，歐盟對俄實施的非法單邊限制不可接受。（路透社資料圖片）
 
@@ -242,7 +242,7 @@ added by RTHK
 
 2026-12-19 HKT 01:37
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882096_1_20261218235838.jpg?w=800&ssl=1&quality=75" alt="數據顯示，美國消費者信心改善，但認為經濟前景存在很大不確定性。（新華社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882096_1_20261218235838.jpg&q=75" alt="數據顯示，美國消費者信心改善，但認為經濟前景存在很大不確定性。（新華社資料圖片）"></div>
 
 數據顯示，美國消費者信心改善，但認為經濟前景存在很大不確定性。（新華社資料圖片）
 
@@ -260,7 +260,7 @@ added by RTHK
 
 2026-12-19 HKT 01:28
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882100_1_20261219015301.jpg?w=800&ssl=1&quality=75" alt="扎哈羅娃表示，俄方認為日本正在推進新一輪軍事化。（路透社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882100_1_20261219015301.jpg&q=75" alt="扎哈羅娃表示，俄方認為日本正在推進新一輪軍事化。（路透社資料圖片）"></div>
 
 扎哈羅娃表示，俄方認為日本正在推進新一輪軍事化。（路透社資料圖片）
 
@@ -278,7 +278,7 @@ added by RTHK
 
 2026-12-19 HKT 00:48
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882095_1_20261218225810.jpg?w=800&ssl=1&quality=75" alt="美國第3季經常帳赤字擴大39%至3614億美元，創去年首季以來新高。（法新社資料圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882095_1_20261218225810.jpg&q=75" alt="美國第3季經常帳赤字擴大39%至3614億美元，創去年首季以來新高。（法新社資料圖片）"></div>
 
 美國第3季經常帳赤字擴大39%至3614億美元，創去年首季以來新高。（法新社資料圖片）
 
@@ -294,7 +294,7 @@ added by RTHK
 
 2026-12-19 HKT 00:11
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882099_1_20261219004242.jpg?w=800&ssl=1&quality=75" alt="執法人員在事發現場一帶處理。（法新社）"></div><p align="center"><em>執法人員在事發現場一帶處理。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882099_1_20261219004242.jpg&q=75" alt="執法人員在事發現場一帶處理。（法新社）"></div><p align="center"><em>執法人員在事發現場一帶處理。（法新社）</em></p>
 
 哥倫比亞首都波哥大市中心發生爆炸襲擊事件，造成1死4傷。 波哥大市長表示，事發在當地星期四晚，襲擊者騎摩托車向聚集在市內一處民宅前的人群投擲爆炸裝置。事發後，警方將5名傷者送院，其中1人經搶救無效死亡。市長說，襲擊可能與犯罪團夥之間的衝突有關。警方已成立專門調查組，追捕涉案人員。 當地傳媒報道，事發地點距離哥倫比亞總統府只是幾個街區。 編輯︰張萬燕
 
@@ -310,7 +310,7 @@ added by RTHK
 
 2026-12-19 HKT 00:09
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882098_1_20261219010227.jpg?w=800&ssl=1&quality=75" alt="入境處發現有社交平台以低收費作招徠，聲稱可跨境提供上門裝修和清潔服務，於是派員喬裝顧客預約，拘捕相關人士。(入境處提供)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882098_1_20261219010227.jpg&q=75" alt="入境處發現有社交平台以低收費作招徠，聲稱可跨境提供上門裝修和清潔服務，於是派員喬裝顧客預約，拘捕相關人士。(入境處提供)"></div>
 
 入境處發現有社交平台以低收費作招徠，聲稱可跨境提供上門裝修和清潔服務，於是派員喬裝顧客預約，拘捕相關人士。(入境處提供)
 
@@ -328,7 +328,7 @@ added by RTHK
 
 2026-12-18 HKT 23:59
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882097_1_20261219000536.jpg?w=800&ssl=1&quality=75" alt="發展局局長作為支援及服務局的首任董事，已指示支援及服務局向早前遞交驗樓顧問「預審名單」的公司發出招標文件。（港台圖片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882097_1_20261219000536.jpg&q=75" alt="發展局局長作為支援及服務局的首任董事，已指示支援及服務局向早前遞交驗樓顧問「預審名單」的公司發出招標文件。（港台圖片）"></div>
 
 發展局局長作為支援及服務局的首任董事，已指示支援及服務局向早前遞交驗樓顧問「預審名單」的公司發出招標文件。（港台圖片）
 
