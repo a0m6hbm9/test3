@@ -238,9 +238,9 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 值此之际，北宁市领导人与中华全国新闻工作者协会代表团互赠礼品并合影留念。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt-copy-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct3.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl.jpg&q=75"></div>
 
@@ -758,7 +758,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 (北宁报网）在大国战略竞争日益激烈、地缘政治冲突长期持续并导致供应链中断、生产成本上升和贸易风险加大的背景下，2026年越南农林水产品出口活动仍创下新纪录。生产标准化、价值链透明化以及主动适应市场的转变，正为该行业奠定基础，使其朝着政府总理指示的2027年出口额780亿至800亿美元目标迈进。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt2.jpg&q=75"></div>
 
 在大国战略竞争日益激烈、地缘政治冲突长期持续并导致供应链中断、生产成本上升和贸易风险加大的背景下，2026年越南农林水产品出口活动仍创下新纪录。生产标准化、价值链透明化以及主动适应市场的转变，正为该行业奠定基础，使其朝着政府总理指示的2027年出口额780亿至800亿美元目标迈进。
 

@@ -1,3 +1,13 @@
+### Germany news: Magdeburg marks two years since market attack
+
+*2026-12-20 10:16*
+
+This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: ten years ago in Berlin and two years ago in Magdeburg. DW has more.
+
+標籤：News
+
+
+---
 ### Austrian aid group supports Romania's poorest children
 
 *2026-12-20 08:07*
@@ -165,16 +175,6 @@ Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whit
 The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.
 
 標籤：World
-
-
----
-### Germany news: Berlin marks 10 years since Christmas market attack
-
-*2026-12-19 10:48*
-
-Germany is honoring the victims of a terror attack on Christmas revelers 10 years ago. Chancellor Friedrich Merz says it "left deep wounds." DW has more.
-
-標籤：News
 
 
 ---

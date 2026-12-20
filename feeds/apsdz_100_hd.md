@@ -430,13 +430,11 @@
 
 
 ---
-### 阿尔及利亚新闻社
+### 共和国总统向全国媒体代表发表定期专访
 
 *2026-12-17*
 
-啊新社实时报道阿尔及利亚及全球的最新动态，涵盖经济，政治，文化和体育等领域.
-
-<div align="center"><img src="https://www.aps.dz/cn/logo-a.png"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80ed51428b236becddc6c2c2895709fc.webp&q=75"></div>
 
 2026年十二月17日 周四 11:53
 

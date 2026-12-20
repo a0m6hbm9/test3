@@ -1,3 +1,39 @@
+### ⚠️Apple重要通知⚠️
+
+*2026-12-20 10:24｜Cofacts 真的假的（社群查核資料）*
+
+⚠️Apple重要通知⚠️
+
+帳戶偵測到不正常購買行為。2026/12/20有一筆訂單付款失敗。
+
+項目：Apple Store 禮品卡 3000元 (30張)。
+
+總計金額：NT$ 90,000。
+
+目前狀態：等待付款。
+
+交易與習慣不符且裝置異常。為保護ID安全，請注意：
+
+非本人授權？密碼可能外洩。請立即聯絡 Apple 支援中心取消自動扣款訂單。
+
+本人購買？請勿手動付款。系統將依綁定「信用卡 / 簽帳金融卡」自動扣款並寄出。
+
+請於 2026/12/20 23:59 前聯絡Apple支援中心客服，以防鎖定ID。
+
+支援中心客服Line：https://line.me/ti/p/~@583qppiv
+
+支援中心Line ID：@583qppiv
+
+
+---
+### https://youtu.be/Ij3fEgWdRww?si=xZbSNkF364oGz9cm
+
+*2026-12-20 09:54｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/Ij3fEgWdRww?si=xZbSNkF364oGz9cm
+
+
+---
 ### https://www.threads.com/share/HfDWjlw9p
 
 *2026-12-20 09:33｜Cofacts 真的假的（社群查核資料）*
@@ -981,19 +1017,3 @@ https://share.google/H3ss463rbvBsSBtBS
 *2026-12-19 15:05｜Cofacts 真的假的（社群查核資料）*
 
 彭博：黃仁勳之女黃敏珊展現親和力 助黃家重拾公司影響力 | 國際 | 中央社 CNA https://share.google/hNDOKjxXEcfzBisKJ
-
-
----
-### https://youtube.com/shorts/2UQhiWJqKMQ?si=aOhA7s1Nblhx0QIj
-
-*2026-12-19 14:13｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/2UQhiWJqKMQ?si=aOhA7s1Nblhx0QIj
-
-
----
-### https://youtu.be/kGeP-DzD4gM?si=u9wqXpcdhSBHxKWL
-
-*2026-12-19 14:01｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/kGeP-DzD4gM?si=u9wqXpcdhSBHxKWL

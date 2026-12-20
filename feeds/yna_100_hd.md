@@ -242,7 +242,7 @@
 
 两国元首还在开场发言中互相表达了赞赏。李在明表示，我最近看了经济增长率数据，看到在特朗普总统的卓越领导下，美国经济重新焕发生机，感到非常高兴。特朗普表示，我们一直与韩国保持着良好关系。李在明总统就职以来，我一直把他当作朋友。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=55"></div>
 
 <div align="center"><img src="https://img.yna.co.kr/mpic/YH/2026/12/20/MYH20261220006500038_P1.jpg"></div><p align="center"><em>韩执政党党首：倾听大学生对弹劾最高院长的意见</em></p>
 

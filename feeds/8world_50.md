@@ -1,3 +1,69 @@
+### 澳门庆祝回归27周年 特区政府金莲花广场举行升旗仪式
+
+*2026-12-20 18:19｜8world*
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--kaOEYz9i--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/972154984_30419854514282657_4308459626107543424_n.jpg?itok=xRVxH9La"></div>
+
+澳门特区行政区政府上午在金莲花广场举行升旗仪式。（图：China Daily）
+
+澳门今天庆祝回归中国大陆27周年，特区行政区政府上午在金莲花广场，举行升旗仪式。
+
+澳门行政长官岑浩辉在庆祝特区成立27周年的酒会致词时表示，会迎难而上，破局开新，带领澳门更好地融入国家发展大局。
+
+岑浩辉下午前往北京述职，向国家领导人汇报澳门的经济、政治和社会情况。
+
+
+---
+### 牛车水年货市场1月8日起开市 腊味商6000元标下两个旺摊
+
+*2026-12-20 17:32｜蔡可涵*
+
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Jb6dwa8H--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/chinatown01.jpeg?itok=LT8CEUvf"></div>
+
+腊味商叶伟强以约6000元成功标下位于史密斯街与丁加奴街交界处的两个“旺摊”。
+
+牛车水羊年三大年货市场将从明年1月8日起陆续开市，共设近290个摊位。有经营年货生意约40年的腊味商，以约6000元成功标下两个旺摊，中标价比2024年低逾一半。
+
+明年牛车水将设有三个年货市场，分别位于珍珠坊前广场、硕莪街等四条街，以及登婆街。所有摊位都已全数租出。
+
+牛车水节庆筹委会联合主席白清富答复《8视界新闻网》询问时说，明年年货市场的摊位数量同今年相近，公众到时可选购各式年货、传统美食、新春装饰品和礼品。
+
+其中，位于史密斯街的S1和S2两个旺摊由腊味商叶伟强标得。
+
+在牛车水经营年货生意约40年的叶伟强接受《8视界新闻网》访问时透露，这次的中标价约为6000元。
+
+他上一次成功标下两个旺摊是在2024年，当时的中标价约1万3000元。2025年的两个旺摊由其他年货商以约1万3000元标下，2026年则由夜市业者Singapore Night Bazaar标得。
+
+叶伟强说，近年来参与竞标的商家有所减少，部分摊贩因生意不如预期或年事已高，选择不再参与竞标。
+
+“这几年会比较少人标，我们标的价钱会比较低一点，也会比较容易标到。”
+
+除了标下两个旺摊，叶伟强也向牛车水商联会租下两个摊位，每个摊位月租2000元，并从本月11日起提前售卖年货。
+
+叶伟强原本期望今年初的年货市场生意能同比增长三成，结果却不如预期，反而下跌约两成。
+
+“大家看完放鞭炮就回家了，没有再买东西。往年到一、两点都还很热闹，今年还早就很静了，没有以前人挤人的景象。”
+
+尽管生意面对挑战，叶伟强仍打算继续经营年货生意。
+
+他明年将继续售卖腊味、花生和瓜子等年货，除非原材料价格上涨，否则会尽量维持售价。
+
+珍珠坊前广场的年货市场将从明年1月8日起率先开市，每天上午10点营业到晚上10点。
+
+硕莪街、史密斯街、丁加奴街和宝塔街一带的年货市场，以及登婆街的年货市场，将在1月15日开市。
+
+登婆街每天下午2点到晚上11点封路。其余四条街的年货摊位每天上午11点开始营业，星期一到四营业到晚上10点半，星期五到日则延长到晚上11点半。
+
+标下珍珠坊前广场年货市场的夜市业者TLK Trade Fairs & Events负责人郑坤华受访时透露，市集将设有16个售卖年货的摊位。
+
+他说，这个地点已有一段时间没有举办节庆市集，因此来临的年货市场有望吸引更多公众前来消费。
+
+此外，人民协会透露，明年牛车水新春街头灯饰的主灯将以一家羊迎春为主题，设计由社区居民创作和选出。
+
+標籤：年货市场、牛车水、chinatown cny bazaar
+
+
+---
 ### 柔佛州务大臣走访新山拉庆车站 促持续提升卫生与设施
 
 *2026-12-20 17:18｜8world*
@@ -36,6 +102,8 @@
 
 <div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--XmfJ_1gz--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/20261220_onn_hafiz_visits_larkin_sentral_4.jpg?itok=fgY346tY"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
+
 標籤：马来西亚、Malaysia、柔佛州、Johor、拉庆中央车站、Larkin Terminal、翁哈菲兹、Onn Hafiz Ghazi
 
 
@@ -70,7 +138,7 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 据报道，今年印度煤矿事故死亡人数接近100人，几乎是2022年同期的三倍。事故频发引发工会和专家呼吁，要求停止私营企业运营国有煤矿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
@@ -125,6 +193,8 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 【一文看懂】内坦亚胡“下台不退场” 接下来他将面对什么？
 
 <div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Uq_b_fyZ--/c_fill,g_auto,h_360,w_640/f_auto,q_auto/v1/8world/images/2026/11/29/screenshot_2026-11-29_065712.png?itok=bq91gz_A"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：内坦亚胡、艾森科特、示威者、protests
 
@@ -204,8 +274,6 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
@@ -274,8 +342,6 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 受访律师指出，陈姓女子在短期内多次闪婚闪离，并收取大额彩礼的行为，高度符合婚姻诈骗的特征，但是否构成诈骗罪，仍有待警方进一步调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
@@ -314,12 +380,6 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 警方呼吁公众不要妄加揣测或散播未经证实的消息，以免引起不必要的恐慌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：马来西亚、柔佛州、新山、Malaysia、Johor、Johor Bahru、手枪、玩具枪、pistol
@@ -349,14 +409,6 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 他指出，游戏中“反复出现强烈且逼真的暴力、成人笑话和粗俗语言、裸露描写、性内容、非传统关系、吸毒和饮酒，以及犯罪活动等主题”。
 
 此前，伊朗也曾因内容问题，对这个游戏系列的前几部作品实施过类似限制。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：侠盗猎车手6、GTA VI、暴力、裸露、吸毒
 
@@ -394,8 +446,6 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：积雪、交通管制、强降雪、heavy snow
@@ -428,149 +478,11 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 胡塞武装几个小时前曾警告，将攻击沙特的红海港口，以报复沙特对胡塞武装控制的拉斯伊萨港（Ras Issa）发动的袭击。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：阿拉伯联军、无人机袭击、袭击、Houthis
-
-
----
-### 印度发情公象脱逃 掀翻多辆汽车致三人死亡
-
-*2026-12-20 15:52｜8world*
-
-摘要：印度阿鲁纳恰尔邦一头发情期圈养公象14日脱逃肆虐，据报导致3人死亡。
-
-死者包括象夫及两名男子；大象还撞坏、掀翻多辆汽车，当局一度封路。
-
-森林部门16日早上出动专家，以麻醉剂制伏大象；警方已调查其中两起非自然死亡事件。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--m-pROboC--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_152957_0.png?itok=8167Fgl5"></div>
-
-印度东北部一头正值发情期的圈养公象脱逃后四处肆虐，不仅撞坏和掀翻多辆汽车，据报还导致三人死亡。（图：阿鲁纳恰尔时报）
-
-印度东北部一头正值发情期的圈养公象脱逃后四处肆虐，不仅撞坏和掀翻多辆汽车，据报还导致三人死亡，包括负责照料它的象夫。当局最终出动专家，以麻醉剂将大象制伏。
-
-综合印度《阿鲁纳恰尔时报》及《阿鲁纳恰尔观察报》（Arunachal Observer）报道，这头公象于本月14日逃出圈养地点，在阿鲁纳恰尔邦南赛县（Namsai）一带游荡。
-
-据报，这头公象当天袭击负责照料它的象夫，导致象夫死亡，随后脱逃。
-
-当地森林部门当天发布警示，提醒公众提高警惕，并派员全天候追踪大象的动向。
-
-然而，大象于星期二（15日）晚上7点左右，在滕加帕尼（Tengapani）金塔附近的一处农场踩死一名50岁男子。
-
-隔天早上，大象又在金塔附近的15号国道上袭击另一名男子，导致对方死亡。死者身份尚未确认。
-
-为确保道路使用者的安全，当局一度封锁有关路段，但仍有多辆汽车遭大象撞坏或掀翻。
-
-印度媒体DY365报道，《阿鲁纳恰尔观察报》的一名当地记者到场采访时，乘坐的汽车也遭大象掀翻，所幸他及时脱身。
-
-当地森林部门随后调派专家及相关设备，于星期三（16日）早上10点45分左右，成功以麻醉剂将大象制伏，事发路段随后恢复通车。
-
-据报道，这头公象脱逃时正处于俗称发情期的狂暴期（Musth）。这是成年公象特有的一种周期性生理状态。在这段期间，公象体内的睾酮水平会显著升高，性欲和攻击性也可能随之增强。
-
-当地警方已针对其中两起非自然死亡事件立案调查，并完成验尸工作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
-
-標籤：印度、India、大象、elephant、踩死
-
-
----
-### 剑桥大学校监被指与学生关系不当 暂停履行部分职务
-
-*2026-12-20 15:32｜8world*
-
-摘要：剑桥大学校监史密斯被指曾与学生存在不当关系，校方已暂停他履行部分官方职务。
-
-投诉涉及他2015年至2025年任彭布罗克学院院长期间的行为；校方委任独立资深大律师调查，并于10月收到报告。
-
-史密斯承认2018年曾与一名男研究生接吻并表示后悔，但否认不当行为，已就调查结果上诉。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s---xrGzWok--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/canva_66.png?itok=luyW2wjm"></div>
-
-英国剑桥大学校监史密斯被指曾与学生存在不当关系，目前已暂停履行部分职务。（图：英国国家通讯社）
-
-英国剑桥大学校监史密斯被指曾与学生存在不当关系，目前已暂停履行部分职务。他承认多年前曾与一名研究生接吻，但坚称双方是自愿的，并强烈否认涉及任何不当行为。 英国广播公司（BBC）报道，剑桥大学及旗下彭布罗克学院（Pembroke College）今年4月分别接获投诉，指75岁的克里·斯史密斯（Chris Smith）于2015年至2025年担任学院院长期间涉及不当行为。 投诉涉及多项严重不当行为，包括涉嫌与学生存在不当关系，以及违反学院行为准则。 校方表示，高度重视有关指控，并委任一名独立资深大律师展开调查，于今年10月收到调查报告。 剑桥大学及彭布罗克学院本周五（18日）发表联合声明指出，调查过程严谨且公平，史密斯起初也接受有关调查安排，直到调查报告出炉后，才对校方的处理程序提出质疑。 校方证实，史密斯目前已暂停履行部分官方职务。为确保程序公平，校方不愿进一步置评。
-
-英国《太阳报》报道，史密斯承认，他于2018年担任彭布罗克学院院长期间，曾与一名当时25岁的男研究生接吻。据他忆述，当时是对方主动吻他。 但是独立调查报告认定，这名研究生当时并未同意接吻。不过，史密斯否认这一说法，并已针对调查结果提出上诉。 史密斯发表声明，对多年前与这名研究生接吻一事表示后悔，并为自己当时的判断失误承担全部责任。 不过，他认为，这起事件并不影响他履行校监职务的能力，也不足以成为校方启动罢免程序的理由。 他说：“我强烈否认曾对剑桥大学学生或任何其他人作出任何不当行为。” 他也表示，将继续抗争，反对校方对他采取他认为过于严厉的行动。
-
-史密斯也向英国《每日电讯报》声称，校方对他采取的行动，与剑桥大学教授阿尔戴（Jason Arday）早前引发的争议有关。 阿尔戴早前因博士论文被指涉及抄袭，以及个人成就受到外界质疑而辞职，随后被发现身亡。不过，利物浦约翰摩尔斯大学并未认定有关博士论文的抄袭指控成立。 BBC了解到，剑桥大学强烈否认针对史密斯的调查与阿尔戴事件有任何关联。 史密斯曾于1983年至2005年担任英国国会议员，并于1997年至2001年在英国前首相布莱尔领导的政府中担任文化部长。 他于去年当选剑桥大学校监。校监是不支薪的职位，主要承担礼仪及代表大学的职责。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
-
-標籤：英国、UK、剑桥大学、Cambridge、不正当关系、校监
-
-
----
-### 牛车水年货市场1月8日起开市 腊味商6000元标下两个旺摊
-
-*2026-12-20 17:32｜蔡可涵*
-
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Jb6dwa8H--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/chinatown01.jpeg?itok=LT8CEUvf"></div>
-
-腊味商叶伟强以约6000元成功标下位于史密斯街与丁加奴街交界处的两个“旺摊”。
-
-牛车水羊年三大年货市场将从明年1月8日起陆续开市，共设近290个摊位。有经营年货生意约40年的腊味商，以约6000元成功标下两个旺摊，中标价比2024年低逾一半。
-
-明年牛车水将设有三个年货市场，分别位于珍珠坊前广场、硕莪街等四条街，以及登婆街。所有摊位都已全数租出。
-
-牛车水节庆筹委会联合主席白清富答复《8视界新闻网》询问时说，明年年货市场的摊位数量同今年相近，公众到时可选购各式年货、传统美食、新春装饰品和礼品。
-
-其中，位于史密斯街的S1和S2两个旺摊由腊味商叶伟强的公司S&MW Pte. Ltd.标得。
-
-在牛车水经营年货生意约40年的叶伟强接受《8视界新闻网》访问时透露，这次的中标价约为6000元。
-
-他上一次成功标下两个旺摊是在2024年，当时的中标价约1万3000元。2025年的两个旺摊由其他年货商以约1万3000元标下，2026年则由夜市业者Singapore Night Bazaar标得。
-
-叶伟强说，近年来参与竞标的商家有所减少，部分摊贩因生意不如预期或年事已高，选择不再参与竞标。
-
-“这几年会比较少人标，我们标的价钱会比较低一点，也会比较容易标到。”
-
-除了标下两个旺摊，叶伟强也向牛车水商联会租下两个摊位，每个摊位月租2000元，并从本月11日起提前售卖年货。
-
-叶伟强原本期望今年初的年货市场生意能同比增长三成，结果却不如预期，反而下跌约两成。
-
-“大家看完放鞭炮就回家了，没有再买东西。往年到一、两点都还很热闹，今年还早就很静了，没有以前人挤人的景象。”
-
-尽管生意面对挑战，叶伟强仍打算继续经营年货生意。
-
-他明年将继续售卖腊味、花生和瓜子等年货，除非原材料价格上涨，否则会尽量维持售价。
-
-珍珠坊前广场的年货市场将从明年1月8日起率先开市，每天上午10点营业到晚上10点。
-
-硕莪街、史密斯街、丁加奴街和宝塔街一带的年货市场，以及登婆街的年货市场，将在1月15日开市。
-
-登婆街每天下午2点到晚上11点封路。其余四条街的年货摊位每天上午11点开始营业，星期一到四营业到晚上10点半，星期五到日则延长到晚上11点半。
-
-标下珍珠坊前广场年货市场的夜市业者TLK Trade Fairs & Events负责人郑坤华受访时透露，市集将设有16个售卖年货的摊位。
-
-他说，这个地点已有一段时间没有举办节庆市集，因此来临的年货市场有望吸引更多公众前来消费。
-
-此外，人民协会透露，明年牛车水新春街头灯饰的主灯将以一家羊迎春为主题，设计由社区居民创作和选出。
-
-標籤：年货市场、牛车水、chinatown cny bazaar
 
 
 ---
@@ -608,8 +520,6 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 
 户外圣诞市集主办方林琳丽表示：“我们设有可容纳约80到100人的冷气休息区，每个摊位也都装有防雨帘。我们还增设了一些摊位，让访客在下雨时可以到那里避雨。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
 標籤：圣诞节、圣诞市集、Christmas market、雨天
@@ -637,12 +547,6 @@ ECL是全球最大煤炭生产商印度煤炭公司（Coal India）的子公司�
 距离2026年结束还有不到两个星期，本地一些慈善机构正加紧筹款，争取在年底前达到筹款目标。面对筹款环境充满挑战，一些机构尝试开拓新的筹款渠道，包括鼓励公众每月定期捐款，以及动员更多年轻人参与筹款活动。 本地慈善机构The Red Pencil趁年底举办义卖会，通过出售各类商品，为有需要的群体筹集善款。不过，由于一些企业削减捐款，机构自2011年成立以来，首次面对捐款额显著下滑的情况。 机构执行董事沈秀青接受访问时说：“我们收到的捐款减少了近50%，这可能同目前的经济环境有关。” 她指出，不少企业和家庭都感受到经济压力，这可能是捐款减少的原因之一。 与此同时，越来越多人希望通过艺术治疗寻求心理健康支援，机构因此正探讨申请政府津贴，以维持服务并应付日益增长的需求。 机构也观察到，越来越多年轻人主动参与筹款，通过举办义跑活动、制作手工贺卡等方式筹集善款。
 
 另一方面，新加坡红十字会今年收到的捐款额与去年大致持平。不过，随着我国人口老龄化，机构的乐龄人士服务需求增加了约一成。 新加坡红十字会资源开发主任邓永胜指出，筹款活动的成效越来越难以预测，捐助者的捐款方式也在改变，因此机构必须尝试更多元化的筹款方式。 为了筹集善款，支持医疗接送和居家安全监测等服务，红十字会也趁年底佳节期间，通过为公众包装礼物的方式筹款。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797755410-image.jpg%3Fitok%3DicocqowV&q=75"></div><p align="center"><em>20261220_luigi_usa</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75"></div><p align="center"><em>我董你</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
 
@@ -758,6 +662,12 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 这名嫌犯干案后不久就离开新加坡，当时警方还未查明他的身份。警方目前正同外国当局合作，追查他的下落。
 
+警方表示，已经在案发区域加强巡逻，并部署更多流动监视器系统（Mobicams）。 警方也强调，社区居民的警惕性，对于保障邻里安全至关重要。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797743410-image.jpg%3Fitok%3DS9qdLb1V&q=75"></div><p align="center"><em>20261220_protest_isreal</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75"></div><p align="center"><em>空中访民情</em></p>
+
 標籤：破门行窃、housebreaking、Theft、武吉知马、Bukit Timah
 
 
@@ -776,7 +686,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F20260713_cyberattack.jpg%3Fitok%3DZrBO73Dx&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--IhuTXLvX--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/07/13/20260713_cyberattack.jpg?itok=ZrBO73Dx"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 随着人工智能技术迅速发展，全球金融机构加强网络安全防御能力的步伐恐怕难以跟上。财政部兼人力部高级政务次长黄伟中认为，未来几个月可能会发生更多更复杂的网络攻击，甚至可能出现更大规模的服务中断。 黄伟中在Facebook发文说，一些全球规模最大的金融机构，目前已面对加强网络安全防御能力的巨大压力。他举例说，汇丰银行已重新调配科技资源，加强网络安全，渣打银行早前也暂时停止多个市场的网上银行服务。欧洲央行则透露，近半数接受评估的银行在达到数码韧性要求方面进展不足。
 
@@ -800,7 +710,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F12%2Fistock-458591757.jpg%3Fitok%3DgbFWEiA3&q=75"></div><p align="center"><em>宜家。（图：iStock）</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Ib3aiGJE--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2024/09/12/istock-458591757.jpg?itok=gbFWEiA3"></div><p align="center"><em>宜家。（图：iStock）</em></p>
 
 再有商家发生网络安全事故。连锁家具店宜家（IKEA）的第三方服务供应商遭入侵，导致本地部分顾客的个人资料外泄，包括姓名、电邮地址和订单资料等。 据了解，从星期五（18日）起，陆续有宜家顾客收到有关网络安全事故的电邮通知。 新加坡宜家在发给顾客的电邮中指出，公司于12月14日接获通知，指负责收集和管理宜家新加坡网站产品评论及评分的第三方服务供应商Yotpo，内部系统遭未经授权访问，对方下载了宜家顾客的相关资料。 外泄的资料包括顾客的名字和姓氏首个字母、电邮地址、所在国家、产品评论、评分和评论发表日期，以及宜家订单编号和下单日期。 宜家答复《8视界新闻网》询问时表示，目前没有迹象显示顾客的付款资料、密码、政府签发的身份证件号码、电话号码、邮寄地址或敏感个人资料遭未经授权查阅或泄露。 不过，公司提醒顾客提高警惕，留意来历不明的电邮或短信，即使内容提及真实订单，也不应轻信。如有疑问，应通过官方渠道核实。
 
@@ -828,11 +738,11 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_8709.jpg%3Fitok%3D1GNDlhek&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--ffGwAyie--/c_crop,h_1687,w_3000,x_0,y_1/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/img_8709.jpg?itok=1GNDlhek"></div>
 
 李广武（右）和刘轩麟成功在5500米高的峰顶打匹克球，获新加坡纪录大全认证。（图：受访者提供）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F8598004e-e3f3-49d9-a2d4-b52500e68351%2Fimage.jpg%3Ft%3D1797689162%26size%3DMedium&q=75"></div>
+<div align="center"><img src="https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/8598004e-e3f3-49d9-a2d4-b52500e68351/image.jpg?t=1797689162&size=Medium"></div>
 
 本地两名匹克球爱好者登上海拔5千500米的尼泊尔雪山，在严寒中对打匹克球，创下新加坡纪录。
 
@@ -842,7 +752,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 两人返国后接受《8视界新闻网》访问时仍显疲态，但谈起挑战过程，依然眉飞色舞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_185803.png%3Fitok%3DLEpfXkR2&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--HQKi2qBt--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/screenshot_2026-12-19_185803.png?itok=LEpfXkR2"></div>
 
 两人获得最高海拔匹克球对打的纪录。（图：受访者提供）
 
@@ -856,7 +766,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 李广武笑言，彼此都喜欢挑战自我，每当一人提出新点子，另一人不但不会泼冷水，还会进一步发挥创意，这是两人难得的默契。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_7126.jpg%3Fitok%3D2-SyJRrI&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--ciIzhosx--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/img_7126.jpg?itok=2-SyJRrI"></div>
 
 李广武（右）突然提议在亚拉锋上打匹克球，很快获得刘轩麟（前排左）响应。（图：受访者提供）
 
@@ -868,7 +778,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 登山途中，他们在不同海拔高度对打匹克球，顺利在大本营完成挑战后，刘轩麟觉得还可以进一步挑战自己。于是，两人带着球拍和球攻顶，打算在峰顶尝试打球。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Funname_6.jpg%3Fitok%3DgxjqxlrY&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--w_Shb4JM--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/unname_6.jpg?itok=gxjqxlrY"></div>
 
 在出发前四个月，两人加强体能训练，包括进行低氧模拟训练。（图：受访者提供）
 
@@ -882,11 +792,11 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 看到峰顶标志的那一刻，刘轩麟不禁激动得流下眼泪。 “本来想放弃的我，竟然做得到，所以非常感动，也非常感恩我们的雪巴团队。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_8860.jpg%3Fitok%3DxfX6-iLS&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--EIVjyh22--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/img_8860.jpg?itok=xfX6-iLS"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_7986.jpg%3Fitok%3Dos_H8ZuA&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--GtO2LQ4Y--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/img_7986.jpg?itok=os_H8ZuA"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_7951.jpg%3Fitok%3DG55LMXMt&q=55"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--SwSPX5FO--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/img_7951.jpg?itok=G55LMXMt"></div>
 
 顾不上登顶后的疲惫，两人随即拿出球拍和球。由于峰顶空间狭窄，两人不仅无法架设球网，还只能蹲着对打。向导则守在刘轩麟身旁，以防她失去平衡跌下山崖。
 
@@ -902,7 +812,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 下山后，刘轩麟的脸部不知何故肿胀了三天，不断睡觉恢复体力。李广武则没有明显不适，反而胃口大开，不停吃东西。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_190819.png%3Fitok%3Dwrjp4b_9&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--lEZcnpXn--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/screenshot_2026-12-19_190819.png?itok=wrjp4b_9"></div>
 
 向导们接触匹克球后乐在其中。（图：受访者提供）
 
@@ -914,7 +824,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 一名挑夫告诉他们，这是他从业以来最开心的一次工作经历，不仅能一边工作、一边打球，还能和登山者打成一片。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_7554.jpg%3Fitok%3DOL--6gpr&q=25"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--YEf2UZ1o--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/img_7554.jpg?itok=OL--6gpr"></div>
 
 李广武和刘轩麟将继续挑战自我，并鼓励国人抽出时间做自己喜欢的事。（图：受访者提供）
 
@@ -944,7 +854,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0927.jpeg%3Fitok%3DiSN1S7RO&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--PzwFEBaW--/c_crop,h_1687,w_3000,x_0,y_132/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0927.jpeg?itok=iSN1S7RO"></div>
 
 孩子们在义顺东区圣诞庆祝活动上与圣诞老人互动，现场洋溢着欢乐的佳节气氛。（图：人民协会）
 
@@ -958,7 +868,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 目前受惠孩童人数已从去年的88人增加到今年的125人，未来也计划逐步推广到义顺东的所有幼儿园，让更多孩童受益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0703_0.jpg%3Fitok%3DwrJATgpB&q=75"></div><p align="center"><em>（图：人民协会）</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--9iEoGvWJ--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0703_0.jpg?itok=wrJATgpB"></div><p align="center"><em>（图：人民协会）</em></p>
 
 配合这项活动，义顺东基层组织星期六（19日）晚上在该区乐龄中心举办圣诞节庆祝活动，邀请受惠家庭和居民一起参与。
 
@@ -966,21 +876,21 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 发起这项计划的义顺集选区议员林纬量也出席了活动，与居民同欢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_1035_0.jpeg%3Fitok%3DL0ZGTZh1&q=30"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--VBSOS6EE--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_1035_0.jpeg?itok=L0ZGTZh1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0831.jpg%3Fitok%3D3E9c3ujJ&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--gOt5tQN8--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0831.jpg?itok=3E9c3ujJ"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0517_0.jpeg%3Fitok%3DE1eUiTov&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--DSgXY1-x--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0517_0.jpeg?itok=E1eUiTov"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0907_0.jpeg%3Fitok%3DyYlgVTDg&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--X96xjfaw--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0907_0.jpeg?itok=yYlgVTDg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0768_0.jpg%3Fitok%3D1MQ7-lG8&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--St2CxZjj--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0768_0.jpg?itok=1MQ7-lG8"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0587_0.jpg%3Fitok%3D5cx589UY&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--gzTTONGT--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0587_0.jpg?itok=5cx589UY"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_0854_0.jpg%3Fitok%3Dzchtc_e1&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--YpwK5KBI--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_0854_0.jpg?itok=zchtc_e1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fjh6_1015_0.jpeg%3Fitok%3Diqtb3oB9&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--huMnejwO--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/jh6_1015_0.jpeg?itok=iqtb3oB9"></div>
 
 標籤：义顺东、nee soon east、圣诞、Christmans
 
@@ -1000,7 +910,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F934795958_30756920110564581_8622603558115002960_n.jpg%3Fitok%3D3TkIK4gD&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--8fMKkCpA--/c_crop,h_864,w_1536,x_0,y_543/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/934795958_30756920110564581_8622603558115002960_n.jpg?itok=3TkIK4gD"></div>
 
 男子被撞后一度失去意识，醒来时发现自己躺在草地上，但他记得自己当时才走到行人过道的一半。（图：Facebook/Carmen Pang）
 
@@ -1008,7 +918,7 @@ Evolvex的董事经理Steve Rupa说：“过去大家都会摆放圣诞树，但
 
 Carmen Pang在帖文中说，她和丈夫育有两名年幼孩子，分别只有两岁半和六个月大，丈夫是家中唯一的经济支柱，这场车祸彻底扰乱了一家四口的日常生活。她表示，孩子们很想念爸爸抱着他们、陪他们玩耍的时光，而身为妻子和母亲，看着丈夫受伤，自己又必须设法维持家庭生活，让她感到十分心痛。 她指出，虽然他们已掌握涉事车辆的车牌资料，但据她所知，事发地点没有交通监控摄像头，因此希望通过寻找目击者，还原事发经过。 她呼吁在12月17日晚上11点45分到隔天凌晨12点半之间，经过有关路段的驾车人士，以及附近居民和商家，如果有行车记录仪或闭路电视画面，能主动联系她。 Carmen Pang特别感谢一名车牌号码为FBJ 8XXD的摩托车骑士下车协助她的丈夫。不过，她当时未能及时取得对方的联络资料，因此希望对方看到帖文后能同她取得联系。 她强调，家人无意妄下定论或指责任何人，只希望通过目击者提供的资料进一步了解事故的来龙去脉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_100223.png%3Fitok%3DYmRCKYJs&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--OL-p8p1V--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_100223.png?itok=YmRCKYJs"></div>
 
 一家四口经济支柱遭车撞伤，妻子发文寻目击者。（图：Facebook/Carmen Pang）
 
@@ -1032,7 +942,7 @@ Carmen Pang在帖文中说，她和丈夫育有两名年幼孩子，分别只有
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_095429.png%3Fitok%3D3z_mIyOG&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Jxt-rmNR--/c_crop,h_460,w_818,x_0,y_115/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_095429.png?itok=3z_mIyOG"></div>
 
 本地近日发生一起涉及手机号码被循环使用的错误转账事件，引发网民热议。（图：CNA/Gaya Chandramohan）
 
@@ -1124,13 +1034,13 @@ OC Queen Street董事总经理许嘉麟律师表示，误收他人的款项本�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-16_at_17.56.40.jpeg%3Fitok%3DhEsJ0WC1&q=65"></div><p align="center"><em>烟霾及雨季影响马国榴梿收成。</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--NIULGeXq--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/17/whatsapp_image_2026-12-16_at_17.56.40.jpeg?itok=hEsJ0WC1"></div><p align="center"><em>烟霾及雨季影响马国榴梿收成。</em></p>
 
 马来西亚这一季的榴梿收成受到烟霾和雨季影响。受访业者透露，部分果园产量锐减多达九成，本地榴梿售价上涨约15%到40%，部分热门品种每公斤比去年同期贵10多元。
 
 受访业者表示，年底的榴梿产季比往年延迟近一个月，供应期可能持续到明年农历新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-16_at_17.56.43_1.jpeg%3Fitok%3Dc1H5NVNt&q=75"></div><p align="center"><em>业者表示今年榴梿产量明显减少。</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--gnSztpIy--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/17/whatsapp_image_2026-12-16_at_17.56.43_1.jpeg?itok=c1H5NVNt"></div><p align="center"><em>业者表示今年榴梿产量明显减少。</em></p>
 
 Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今年榴梿产量明显减少，主要是因为部分果园在榴梿树开花期间遇上烟霾，影响结果。即使结出果实，也可能因为生长受到影响而提早掉落。
 
@@ -1140,7 +1050,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 何启贤的店只售卖来自马国彭亨州劳勿的榴梿，包括猫山王、黑金和黑刺等。他表示，这一季的榴梿从本月11日开始到货，但由于产量偏少，售价上涨约30%到40%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-16_at_17.56.37.jpeg%3Fitok%3DXM5manGD&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--9c5zpMcR--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/17/whatsapp_image_2026-12-16_at_17.56.37.jpeg?itok=XM5manGD"></div>
 
 榴梿店业者指出，进货成本上涨约30%到40%。
 
@@ -1154,7 +1064,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 他预计，随着柔佛榴梿在未来一两周陆续上市，价格有望回落，降幅预计不超过15%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fgfx_durian2222222.jpeg%3Fitok%3DUG-jq_L6&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--W3tJbu4R--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/17/gfx_durian2222222.jpeg?itok=UG-jq_L6"></div>
 
 随着柔佛榴梿在未来一两周陆续上市，价格有望回落。
 
@@ -1190,7 +1100,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--_UPkC7Ia--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/image-72f457ca.jpg?itok=yraOadRe"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-72f457ca.jpg%3Fitok%3DyraOadRe&q=75"></div>
 
 明年在马来西亚举行的东南亚运动会的项目增加到46个。（图：马新社）
 
@@ -1224,7 +1134,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--1rF7NGrL--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/canva_64.png?itok=jalOQEtq"></div>
 
 失联少女黄鑫汇的父亲黄进华昨天（19日）晚上9点多在Facebook页面发布视频，澄清女儿尚未被寻获，也没有被台湾警方扣留。（图：Facebook/Wong Chin Wah）
 
@@ -1252,7 +1162,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-d5327234.jpg%3Fitok%3DwS2M24Il&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--1RzTEzG2--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/image-d5327234.jpg?itok=wS2M24Il"></div>
 
 缉毒犬在吉隆坡国际机场执勤。（图：新海峡时报）
 
@@ -1288,7 +1198,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F01%2F202608901_bangkok_istock.jpg%3Fitok%3D5SLrL9L_&q=75"></div><p align="center"><em>泰国曼谷。（图：iStock）</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--1SkJVZH4--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/09/01/202608901_bangkok_istock.jpg?itok=5SLrL9L_"></div><p align="center"><em>泰国曼谷。（图：iStock）</em></p>
 
 泰国今年已有56人死于骨痛热症，当地政府加大防控力度，并警告年底假期期间，感染病例可能增加，尤其是在南部和中部地区、以及首都曼谷。
 
@@ -1320,7 +1230,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_101921.png%3Fitok%3D_mjIcLA_&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--sZ8oRl-5--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/screenshot_2026-12-20_101921.png?itok=_mjIcLA_"></div>
 
 新山市区接驳巴士服务已于12月12日投入运作。（图：星洲网）
 
@@ -1352,9 +1262,9 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fcover_image.jpg%3Fitok%3DPoeBzUlm&q=75"></div><p align="center"><em>榴槤果园。（图：陈书贤）</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--zqW0tUHK--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/cover_image.jpg?itok=PoeBzUlm"></div><p align="center"><em>榴槤果园。（图：陈书贤）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2Fce90cb99-8cf4-445c-91cd-b52500eadb96%2Fimage.jpg%3Ft%3D1797690586%26size%3DMedium&q=65"></div>
+<div align="center"><img src="https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/ce90cb99-8cf4-445c-91cd-b52500eadb96/image.jpg?t=1797690586&size=Medium"></div>
 
 烟霾和连日降雨重创马来西亚这一季的榴梿收成，部分果园减产高达九成，有的甚至完全失收，导致榴梿价格明显高于去年同期。
 
@@ -1374,7 +1284,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 他表示，目前只有柔佛和彭亨部分地区有少量榴梿供应，其他产区的产量也难以弥补缺口。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fphoto-2026-12-20-07-25-39.jpg%3Fitok%3DUo1uDwFf&q=70"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--g3AcKFWk--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/20/photo-2026-12-20-07-25-39.jpg?itok=Uo1uDwFf"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
 
 产量减少势必将推高价格。陈书贤指出，目前的榴梿价格已明显高于去年同期，消费者恐怕难以买到便宜的榴梿。
 
@@ -1408,23 +1318,23 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F932577592_1797117379080473_3130591606894138170_n.jpg%3Fitok%3DK8Eqzmzk&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--q4bfNtKL--/c_crop,h_1152,w_2048,x_0,y_212/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/932577592_1797117379080473_3130591606894138170_n.jpg?itok=K8Eqzmzk"></div>
 
 柔佛州务大臣翁哈菲兹再次到拉庆中央车站视察，对改善成果给予肯定，但强调仍须持续提升车站的设施及服务水平。（图：Facebook/翁哈菲兹）
 
 马来西亚柔佛州新山拉庆中央车站经过多项维修及提升工程后，设施和卫生环境已有所改善。柔佛州务大臣翁哈菲兹再次到车站视察，对改善成果给予肯定，但强调仍须持续提升车站的设施及服务水平。 翁哈菲兹星期五（18日）在Facebook页面发文指出，他早前曾针对拉庆中央车站的设施状况提出多项意见，这次再次到访是为了亲自了解修复及维修工作的进展。 他说， 与上一次视察相比 ，车站整体情况已有所改善。 已落实的措施包括维修厕所、重新铺设巴士出入通道的路面、改善照明系统，以及提升候车区和巴刹的卫生环境及设施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F938125483_1797117292413815_8430294569868893085_n.jpg%3Fitok%3D15EPoBsL&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--FTBWG5o8--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/938125483_1797117292413815_8430294569868893085_n.jpg?itok=15EPoBsL"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F938104289_1797117422413802_3378843887043299095_n.jpg%3Fitok%3DrCb0YJy1&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--6tQWtCBo--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/938104289_1797117422413802_3378843887043299095_n.jpg?itok=rCb0YJy1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F932969683_1797117562413788_1803312596406084242_n.jpg%3Fitok%3D2Mp_81sG&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--f3-7R9-O--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/932969683_1797117562413788_1803312596406084242_n.jpg?itok=2Mp_81sG"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F961468007_1797117489080462_4823308221943317767_n.jpg%3Fitok%3DVzMGXkt0&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--hRP4H9cK--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/961468007_1797117489080462_4823308221943317767_n.jpg?itok=VzMGXkt0"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F938394203_1797117542413790_104702396664218750_n.jpg%3Fitok%3DUHBjY8gS&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--UF5zLex6--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/938394203_1797117542413790_104702396664218750_n.jpg?itok=UHBjY8gS"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F937593090_1797117175747160_2701929764590432162_n.jpg%3Fitok%3Dr83Sp_Lm&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Ijz48XIt--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/937593090_1797117175747160_2701929764590432162_n.jpg?itok=r83Sp_Lm"></div>
 
 尽管收到的公众反馈相当正面，但翁哈菲兹坦言，车站仍有不少需要改善的地方，相关工作必须持续进行，确保设施及服务水平达到令人满意的标准。 他也强调，亲自到现场了解实际情况十分重要，因此他经常重访早前视察过的地点，确保之前提出的问题得到处理，改善成果也能持续维持。 翁哈菲兹指出，拉庆中央车站不仅是柔佛民众日常出行所依赖的公共交通枢纽，也是马国南部主要交通枢纽之一，车站设施及服务水平也反映柔佛州在国内外旅客眼中的形象。 他希望各方继续致力于改善车站设施及服务，履行职责，为柔佛民众提供更舒适的公共交通环境。
 
@@ -1446,7 +1356,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F04%2F4.png%3Fitok%3DUdofHNT9&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--5ugf0C_Z--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/09/04/4.png?itok=UdofHNT9"></div>
 
 柔佛州摄政王兼王储东姑依斯迈。（图：星报）
 
@@ -1486,7 +1396,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3D_k2OA0qz&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--wU8lek89--/c_crop,h_531,w_944,x_24,y_1/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/screenshot_2026-12-19_213611.png?itok=_k2OA0qz"></div>
 
 马来西亚一名19岁华裔女子以到吉隆坡受训为由离家，随后疑转赴台湾工作并已失联数日。（图：社交媒体）
 
@@ -1538,7 +1448,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_210714.png%3Fitok%3DdsQh6RrJ&q=75"></div><p align="center"><em>泰国警察。（图：路透社）</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--L8lKmRJM--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/screenshot_2026-12-19_210714.png?itok=dsQh6RrJ"></div><p align="center"><em>泰国警察。（图：路透社）</em></p>
 
 调查显示，泰国超过七成的警务人员负债，平均每名负债人员欠债近110万泰铢，约相等于4万2000新元。
 
@@ -1560,6 +1470,78 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 
 ---
+### 印度发情公象脱逃 掀翻多辆汽车致三人死亡
+
+*2026-12-20 15:52｜8world*
+
+摘要：印度阿鲁纳恰尔邦一头发情期圈养公象14日脱逃肆虐，据报导致3人死亡。
+
+死者包括象夫及两名男子；大象还撞坏、掀翻多辆汽车，当局一度封路。
+
+森林部门16日早上出动专家，以麻醉剂制伏大象；警方已调查其中两起非自然死亡事件。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_152957_0.png%3Fitok%3D8167Fgl5&q=75"></div>
+
+印度东北部一头正值发情期的圈养公象脱逃后四处肆虐，不仅撞坏和掀翻多辆汽车，据报还导致三人死亡。（图：阿鲁纳恰尔时报）
+
+印度东北部一头正值发情期的圈养公象脱逃后四处肆虐，不仅撞坏和掀翻多辆汽车，据报还导致三人死亡，包括负责照料它的象夫。当局最终出动专家，以麻醉剂将大象制伏。
+
+综合印度《阿鲁纳恰尔时报》及《阿鲁纳恰尔观察报》（Arunachal Observer）报道，这头公象于本月14日逃出圈养地点，在阿鲁纳恰尔邦南赛县（Namsai）一带游荡。
+
+据报，这头公象当天袭击负责照料它的象夫，导致象夫死亡，随后脱逃。
+
+当地森林部门当天发布警示，提醒公众提高警惕，并派员全天候追踪大象的动向。
+
+然而，大象于星期二（15日）晚上7点左右，在滕加帕尼（Tengapani）金塔附近的一处农场踩死一名50岁男子。
+
+隔天早上，大象又在金塔附近的15号国道上袭击另一名男子，导致对方死亡。死者身份尚未确认。
+
+为确保道路使用者的安全，当局一度封锁有关路段，但仍有多辆汽车遭大象撞坏或掀翻。
+
+印度媒体DY365报道，《阿鲁纳恰尔观察报》的一名当地记者到场采访时，乘坐的汽车也遭大象掀翻，所幸他及时脱身。
+
+当地森林部门随后调派专家及相关设备，于星期三（16日）早上10点45分左右，成功以麻醉剂将大象制伏，事发路段随后恢复通车。
+
+据报道，这头公象脱逃时正处于俗称发情期的狂暴期（Musth）。这是成年公象特有的一种周期性生理状态。在这段期间，公象体内的睾酮水平会显著升高，性欲和攻击性也可能随之增强。
+
+当地警方已针对其中两起非自然死亡事件立案调查，并完成验尸工作。
+
+標籤：印度、India、大象、elephant、踩死
+
+
+---
+### 剑桥大学校监被指与学生关系不当 暂停履行部分职务
+
+*2026-12-20 15:32｜8world*
+
+摘要：剑桥大学校监史密斯被指曾与学生存在不当关系，校方已暂停他履行部分官方职务。
+
+投诉涉及他2015年至2025年任彭布罗克学院院长期间的行为；校方委任独立资深大律师调查，并于10月收到报告。
+
+史密斯承认2018年曾与一名男研究生接吻并表示后悔，但否认不当行为，已就调查结果上诉。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_66.png%3Fitok%3DluyW2wjm&q=75"></div>
+
+英国剑桥大学校监史密斯被指曾与学生存在不当关系，目前已暂停履行部分职务。（图：英国国家通讯社）
+
+英国剑桥大学校监史密斯被指曾与学生存在不当关系，目前已暂停履行部分职务。他承认多年前曾与一名研究生接吻，但坚称双方是自愿的，并强烈否认涉及任何不当行为。 英国广播公司（BBC）报道，剑桥大学及旗下彭布罗克学院（Pembroke College）今年4月分别接获投诉，指75岁的克里·斯史密斯（Chris Smith）于2015年至2025年担任学院院长期间涉及不当行为。 投诉涉及多项严重不当行为，包括涉嫌与学生存在不当关系，以及违反学院行为准则。 校方表示，高度重视有关指控，并委任一名独立资深大律师展开调查，于今年10月收到调查报告。 剑桥大学及彭布罗克学院本周五（18日）发表联合声明指出，调查过程严谨且公平，史密斯起初也接受有关调查安排，直到调查报告出炉后，才对校方的处理程序提出质疑。 校方证实，史密斯目前已暂停履行部分官方职务。为确保程序公平，校方不愿进一步置评。
+
+英国《太阳报》报道，史密斯承认，他于2018年担任彭布罗克学院院长期间，曾与一名当时25岁的男研究生接吻。据他忆述，当时是对方主动吻他。 但是独立调查报告认定，这名研究生当时并未同意接吻。不过，史密斯否认这一说法，并已针对调查结果提出上诉。 史密斯发表声明，对多年前与这名研究生接吻一事表示后悔，并为自己当时的判断失误承担全部责任。 不过，他认为，这起事件并不影响他履行校监职务的能力，也不足以成为校方启动罢免程序的理由。 他说：“我强烈否认曾对剑桥大学学生或任何其他人作出任何不当行为。” 他也表示，将继续抗争，反对校方对他采取他认为过于严厉的行动。
+
+史密斯也向英国《每日电讯报》声称，校方对他采取的行动，与剑桥大学教授阿尔戴（Jason Arday）早前引发的争议有关。 阿尔戴早前因博士论文被指涉及抄袭，以及个人成就受到外界质疑而辞职，随后被发现身亡。不过，利物浦约翰摩尔斯大学并未认定有关博士论文的抄袭指控成立。 BBC了解到，剑桥大学强烈否认针对史密斯的调查与阿尔戴事件有任何关联。 史密斯曾于1983年至2005年担任英国国会议员，并于1997年至2001年在英国前首相布莱尔领导的政府中担任文化部长。 他于去年当选剑桥大学校监。校监是不支薪的职位，主要承担礼仪及代表大学的职责。
+
+標籤：英国、UK、剑桥大学、Cambridge、不正当关系、校监
+
+
+---
 ### 日本关东甲信地区及静冈县料迎降雪
 
 *2026-12-20 14:06｜8world*
@@ -1574,7 +1556,7 @@ Uncle Sam Durian业者何启贤接受《8视界新闻网》访问时表示，今
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-c4fa8461.jpg%3Fitok%3DJMPhtn2r&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--ccUbdInG--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/image-c4fa8461.jpg?itok=JMPhtn2r"></div>
 
 关东甲信地区预计迎来降雪。（图：彭博社）
 
@@ -1734,7 +1716,7 @@ GLS西班牙子公司也通报网络攻击，部分寄件人和收件人的姓�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva%2520%2865%29.png%3Fitok%3D_1KP06MM&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--gDNo6NV3--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/canva%20%2865%29.png?itok=_1KP06MM"></div>
 
 Hu Niandong（左）、Stephanie Sam（中）和Heather Li（右）。（图：亚洲新闻台CNA）
 
@@ -1814,7 +1796,7 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-61c8f369.jpg%3Fitok%3DSTUZuplz&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--kZoRxWo0--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/20/image-61c8f369.jpg?itok=STUZuplz"></div>
 
 中国外交部长王毅在上海出席组织理事会全体会议。（图：彭博社）
 
@@ -1862,7 +1844,7 @@ artificial intelligence
 
 *2026-12-19 22:44｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage.png%3Fitok%3DrXwXQmi6&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--6rGU2Eh_--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/image.png?itok=rXwXQmi6"></div>
 
 2019年湄洲妈祖“千年首巡”泰国。（图：中国新闻社）
 
@@ -1878,7 +1860,7 @@ artificial intelligence
 
 妈祖原名林默，相传于公元960年出生在福建湄洲岛，因救助海难而受到后人敬奉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage_1.png%3Fitok%3DgV_w-IjK&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--Cl3JgZvq--/c_fill,g_auto/f_auto,q_auto/v1/8world/images/2026/12/19/image_1.png?itok=gV_w-IjK"></div>
 
 妈祖（林默）的身份证照片。（图：中国新闻社）
 
@@ -1900,7 +1882,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_205803.png%3Fitok%3DTtXebqze&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--I3EU1Z35--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/screenshot_2026-12-19_205803.png?itok=TtXebqze"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 香港儿童医院一名在加护病房留医的三岁女童被误喂另一名病童的配方奶。医护人员约两小时后才发现失误，随即抽走女童胃内的残余奶液。女童目前情况稳定。
 
@@ -1928,7 +1910,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_161756.png%3Fitok%3DuWQxaFwe&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--ESeZiwS2--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/19/screenshot_2026-12-19_161756.png?itok=uWQxaFwe"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国黑龙江省哈尔滨市发生濒死病猪遭非法屠宰和销售的事件，中国国务院食品安全委员会办公室等四个部门约谈哈尔滨市政府主要负责人，要求彻查事件，严惩违法犯罪行为。
 
@@ -1952,7 +1934,7 @@ artificial intelligence
 
 *2026-12-18 23:02｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--r2J6wX5N--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/18/mers.jpg?itok=3kEjCs05"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。**另两人病情好转乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
 
@@ -2010,7 +1992,7 @@ artificial intelligence
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_12.58.29_pm.png%3Fitok%3DWXDrZ4QF&q=75"></div>
+<div align="center"><img src="https://dam.mediacorp.sg/image/upload/s--EDSjD6hq--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/18/screenshot_2026-12-18_at_12.58.29_pm.png?itok=WXDrZ4QF"></div>
 
 男子在成田机场机场人员陪同下离机舱。（图：《星岛头条》）
 
@@ -2035,38 +2017,6 @@ artificial intelligence
 这起事件引起不少网民批评男子行为失礼，表示“好丢人”“搭飞机最害怕遇到这种人”。
 
 標籤：香港快运航空、闹事、付费、廉价航空
-
-
----
-### 鸿海旗下鸿佰科技近百片英伟达晶片失窃 疑至少十人涉案
-
-*2026-12-17 20:54｜8world*
-
-台湾科技集团鸿海旗下的鸿佰科技新竹湖口厂有近百片英伟达（Nvidia）晶片失窃，疑似至少十名主管与员工涉案，晶片疑似被销往香港与中国大陆。台湾中央社报道，鸿海答复询问时表示，集团已于第一时间主动向警方报案并全力配合调查，而相关的涉案人员已被解雇，同时强化内部管理及安全管控机制。鸿海指出，集团一向秉持合法合规的经营原则，对任何违法行为均采取零容忍态度。鸿海表示，因这起案件已进入司法程序，现阶段不便进一步说明，但目前营运一切正常，并未受此事件影响。据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币2000万元（约78万6200新元）。目前，当局仍在追查相关的涉案人员。
-
-摘要：鸿海旗下鸿佰科技新竹湖口厂近百片Nvidia晶片失窃，疑至少10名主管与员工涉案。
-
-晶片疑在半年内被偷偷运走并销往香港与中国大陆，初估金额约78万6200新元。
-
-鸿海称，已报案并配合调查，涉案人员已被解雇；目前营运正常，当局仍追查相关人员。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_3.png%3Fitok%3D5ztx7_z5&q=75"></div><p align="center"><em>台湾科技集团鸿海。（图：中央社）</em></p>
-
-台湾科技集团鸿海旗下的鸿佰科技新竹湖口厂有近百片英伟达（）晶片失窃，疑似至少名主管与员工涉案，晶片疑似被销往香港与中国大陆。
-
-台湾中央社报道，鸿海答复询问时表示，集团已于第一时间主动向警方报案并全力配合调查，而相关的涉案人员已被解雇，同时强化内部管理及安全管控机制。
-
-鸿海指出，集团一向秉持合法合规的经营原则，对任何违法行为均采取零容忍态度。
-
-鸿海表示，因这起案件已进入司法程序，现阶段不便进一步说明，但目前营运一切正常，并未受此事件影响。
-
-据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币万元（约万新元）。
-
-標籤：台湾、Taiwan、鸿海集团、鸿佰科技、英伟达、晶片、中国、China、香港、Hong Kong
 
 
 ---

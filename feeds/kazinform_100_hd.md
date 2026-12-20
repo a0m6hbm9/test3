@@ -720,7 +720,7 @@ Photo credit: Ruslan Mukhamediyarov / Qazinform News Agency
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1066,7 +1066,7 @@ Photo source: gov.kz
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1532,6 +1532,38 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 
 ---
+### 琼布拉克领跑全球山地度假胜地排名
+
+*2026-12-17 21:55*
+
+中文
+
+* 分析
+
+21:55, 17 12月 2026
+
+（哈萨克国际通讯社讯）位于阿拉木图的琼布拉克（Shymbulak）滑雪度假村在“2026年全球值得一去的100家滑雪度假村”（The Worldworthy 100: Ski Resorts — 2026）国际榜单中荣登榜首。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2025-12-09/2bdb1945-ce5d-44a2-9fe3-053a07a14111.webp"></div><p align="center"><em>Image 7: Шымбұлақта қысқы маусым ресми түрде ашылды</em></p>
+
+Фото: Алматы әкімдігі
+
+据阿拉木图市政府消息，此次排名涵盖了来自26个国家的100个度假胜地。美国布雷肯里奇位列第二，意大利阿尔塔巴迪亚位列第三。
+
+这份百强榜单还包括了采尔马特（瑞士）、霞慕尼和库尔舍韦勒（法国）、惠斯勒黑梳山（加拿大），以及韦尔和阿斯彭-斯诺马斯（美国）等度假胜地。在编制排名时，Worldworthy 参考了游客的反馈与推荐、对度假区宾客的访谈、国际媒体的报道，以及各类旅游指南中的相关信息。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-17/2b519f96-fd21-4f02-9504-fa1f42611c3e.webp"></div><p align="center"><em>Image 8: «Шымбұлақ» әлемдегі тау курорттарының рейтингінде көш бастады</em></p>
+
+Скрин
+
+山脉与城市距离相近，是阿拉木图的主要优势所在。你既可以在上午前往外伊犁阿拉套山（Trans-Ili Alatau）的山坡上滑雪，也能在当晚回到城里享用晚餐。
+
+此外，尽管琼布拉克位列世界最佳山地度假胜地榜首，但其缆车在 Worldworthy 排名中位列全球第九。另外，基马萨尔 (Kimasar) 和布塔克特 (Butakty) 峡谷的徒步路线也被列入世界百佳徒步路线之列。
+
+木合塔尔 哈力木拉 编译
+
+
+---
 ### 阿斯塔纳入选《孤独星球》2027年全球最佳旅游目的地50强
 
 *2026-12-16 15:22*
@@ -1598,6 +1630,38 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 
 ---
+### 新销售季粮食及面粉出口突破460万吨 对华出口增长60%
+
+*2026-12-18 13:08*
+
+中文
+
+* 分析
+
+13:08, 18 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦粮食及面粉出口规模持续扩大。2026年9月1日至12月10日，哈萨克斯坦累计出口粮食及面粉产品462.69万吨（按粮食当量计算），较上一销售季同期增长1.9%。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-18/860a9a36-f2ee-4d50-b1f2-9e4a733f4a86.avif"></div><p align="center"><em>Image 6: Қазақстан шетелге 4,6 млн тоннадан астам астық пен ұн жөнелтті</em></p>
+
+Фото: Kazinform/AI
+
+据哈萨克斯坦农业部消息，出口规模的增长主要得益于中亚市场需求的扩大。报告期内，哈萨克斯坦向中亚国家出口粮食产品275.14万吨，同比增长7.3%。
+
+其中，对乌兹别克斯坦出口量达199.5万吨，同比增长10.5%；对塔吉克斯坦出口量达57.96万吨，同比增长19.4%。
+
+与此同时，哈萨克斯坦对中国和阿富汗的粮食产品出口也实现显著增长。
+
+报告期内，对华粮食产品出口量达61.6万吨，为上一销售季同期的1.6倍；对阿富汗出口量达89.6万吨，同比增长38.8%。
+
+> “上述数据表明，国际市场对哈萨克斯坦粮食产品保持旺盛需求，本土出口企业在传统市场的地位不断巩固。同时，出口规模的扩大也有助于拓宽新收获粮食的销售渠道，进一步释放农业产业综合体的发展潜力。”农业部表示。
+
+据此前报道，2026年前9个月，哈萨克斯坦加工类农产品出口额达34亿美元，同比增长35.1%。
+
+木合塔尔 木拉提 编译
+
+
+---
 ### 阿拉木图跻身联合国城市数字化服务全球15强
 
 *2026-12-18 07:29*
@@ -1625,6 +1689,40 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 努尔别克表示，这一成绩表明，哈萨克斯坦在数字化领域开展的系统性工作得到了国际社会的认可。
 
 木合塔尔 木拉提 编译
+
+
+---
+### 阿克套至埃里温直飞航线正式开通 每周执飞两班
+
+*2026-12-17 10:19*
+
+10:19, 17 12月 2026
+
+（哈萨克国际通讯社讯）据哈通社驻埃里温记者报道，12月16日，哈萨克斯坦阿克套至亚美尼亚首都埃里温直飞航线开通仪式在兹瓦尔特诺茨国际机场举行。
+
+此次新航线的开通恰逢哈萨克斯坦独立日。
+
+当天13时20分，由哈萨克斯坦飞狮航空（FlyArystan）执飞的首班航班从阿克套飞抵埃里温兹瓦尔特诺茨国际机场。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-16/4c0552b3-e278-4697-ac73-cc739bc8759f.webp"></div><p align="center"><em>Image 1: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды</em></p>
+
+Фото: Әлихан Асқар/Kazinform
+
+哈萨克斯坦外交官、航空公司代表及机场工作人员出席了首航迎接仪式，对首班航班的乘客和机组人员表示欢迎。
+
+仪式上，与会人士指出，新航线的开通将为进一步加强两国合作、深化旅游领域交流注入新的动力。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-16/e3dc154c-fd96-4c6e-a82f-ae1e95028624.webp"></div><p align="center"><em>Image 2: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды</em></p>
+
+乘客们也对新航线的开通表示欢迎，认为这一航线为两国民众出行提供了更加便捷、经济的选择。
+
+> ——我们希望阿克套至埃里温的定期航班能够为两国公民出行提供更多便利，增进两国人民之间的相互了解，推动双边关系进一步发展。目前，阿拉木图至埃里温、阿斯塔纳至埃里温航线均已开通，阿克套至埃里温航线将进一步完善两国间的航空交通网络。——哈萨克斯坦驻亚美尼亚临时代办阿里汗·艾哈迈托夫（Әлихан Ахметов）表示。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-16/90f6af62-d95a-490a-874c-08161e5293ae.webp"></div><p align="center"><em>Image 3: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды</em></p>
+
+值得一提的是，该航线由哈萨克斯坦驻亚美尼亚大使馆倡议开通，并获得了使馆的积极支持。
+
+据航空公司介绍，阿克套至埃里温航线计划每周执飞两班，分别于周三和周五运营，机票价格为2.7万坚戈起。
 
 
 ---
@@ -1990,7 +2088,7 @@ Photo credit: dimashnews.com
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2116,13 +2214,17 @@ Photo credit: Akimat of the Mangistau region
 ---
 ### 联合国秘书长呼吁以色列尊重叙利亚主权和领土完整
 
-*2026-07-27 08:54｜更新：2026-07-27 09:00｜木合塔尔 木拉提*
+*2026-07-27 08:54*
 
-联合国秘书长呼吁以色列尊重叙利亚主权和领土完整
+中文
+
+* 分析
+
+08:54, 27 7月 2026
 
 （哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯谴责以色列违反1974年《部队脱离接触协议》的行为，并呼吁以方停止相关行动，全面尊重叙利亚的主权、独立、统一和领土完整。
 
-<div align="center"><img src="http://web.archive.org/web/20261007154540im_/https://img.inform.kz/kazinform-photobank/media/2024-09-03/0b308b9c-9a7b-41a3-bdff-4772369bf781.webp"></div><p align="center"><em>Генеральный секретарь ООН Антониу Гутерриш</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2024-09-03/0b308b9c-9a7b-41a3-bdff-4772369bf781.webp"></div><p align="center"><em>Image 6: Генеральный секретарь ООН Антониу Гутерриш</em></p>
 
 Фото: ООН/Э. Шнайдер
 
@@ -2130,13 +2232,15 @@ Photo credit: Akimat of the Mangistau region
 
 古特雷斯表示，以色列违反1974年《部队脱离接触协议》的行为不可接受，并呼吁立即停止此类行动。
 
-他说：“必须充分尊重叙利亚的主权、独立、统一和领土完整。”
+> 他说：“必须充分尊重叙利亚的主权、独立、统一和领土完整。”
 
 此前有报道称，在巴沙尔·阿萨德政权倒台后，以色列军队违反1974年签署的《部队脱离接触协议》，并在叙利亚南部已被以色列控制的德拉省和库奈特拉省修建了10余处军事基地和设施。
 
-值得一提的是，联合国秘书长安东尼奥·古特雷斯日前对叙利亚进行了访问，。
+值得一提的是，联合国秘书长安东尼奥·古特雷斯日前对叙利亚进行了访问， 这也是他在阿萨德政权倒台后首次访问该国 。
 
-Legacy multi-author rendering via news.Authors removed
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2188,11 +2292,17 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 美国对部分巴西商品加征25%关税 巴美贸易争端升级
 
-*2026-07-23 12:55｜木合塔尔 木拉提*
+*2026-07-23 12:55*
+
+中文
+
+* 分析
+
+12:55, 23 7月 2026
 
 （哈萨克国际通讯社讯）美国与巴西之间的贸易争端进一步升级。自7月22日起，美国开始对部分巴西进口商品加征25%的关税。新关税措施预计将影响巴西每年约70亿至110亿美元的对美出口额，占巴西对美国出口总额的18%至26%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261007125055im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2F2341ed0e-cd65-48b9-a0c2-2a2b2c480101.webp&q=75"></div><p align="center"><em>АҚШ Бразилия тауарларына 25% баж салығын енгізді</em></p>
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-07-23/2341ed0e-cd65-48b9-a0c2-2a2b2c480101.webp"></div><p align="center"><em>Image 6: АҚШ Бразилия тауарларына 25% баж салығын енгізді</em></p>
 
 Фото: Kazinform
 
@@ -2207,6 +2317,8 @@ Legacy multi-author rendering via news.Authors removed
 与此同时，美国正在就巴西商品涉及强迫劳动问题展开单独调查。若调查结果认定相关问题存在，美国未来还可能对部分巴西商品额外加征12.5%的关税，使相关产品的综合关税税率最高升至37.5%。
 
 分析人士指出，新关税措施不仅将影响巴西出口企业，也将增加美国进口商的采购成本。美国企业可能需要以更高价格采购巴西商品，或寻找新的供应来源。而对于巴西企业而言，如何维持美国市场份额并加快开拓其他国际市场，将成为当前面临的重要挑战。
+
+木合塔尔 木拉提 编译
 
 
 ---
@@ -2492,6 +2604,44 @@ Bereke Pack工厂位于“TURAN”特别经济区下辖的奥朗盖工业分区�
 
 
 ---
+### 托卡耶夫总统会见约旦国王阿卜杜拉二世
+
+*2026-12-06 22:12*
+
+22:12, 06 12月 2026
+
+（哈萨克国际通讯社讯）据总统府新闻局消息，在以“战争背景下的人道主义”为主题的高级别会议召开前夕，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在安曼会见了约旦哈希姆王国国王阿卜杜拉二世·本·侯赛因。
+
+托卡耶夫总统表示，相信此次会议将成为支持国际人道法、制定确保国际准则得到遵守的有效机制的重要平台。
+
+国家元首指出，这一倡议体现了双方致力于建设稳定、繁荣未来的共同愿望。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-06/089f5019-4621-4af5-917f-805be6ef7fa0.webp"></div><p align="center"><em>Image 1: Қасым-Жомарт Тоқаев Иордания Королі II Абдалламен кездесті</em></p>
+
+Фото: Ақорда
+
+托卡耶夫总统高度评价约旦在维护地区及更广泛范围内和平与稳定方面发挥的重要作用，以及约旦奉行的稳健、务实的外交政策。
+
+国家元首指出，阿卜杜拉二世国王不久前对哈萨克斯坦进行的正式访问，开启了两国关系发展史上的新篇章，为双方多领域合作注入了新的动力。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-06/aa1cc1ba-5466-47b6-bdac-fda48d813338.webp"></div><p align="center"><em>Image 2: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
+
+Фото: Акорда
+
+托卡耶夫总统表示，上月在阿斯塔纳举行的新一轮“亚喀巴进程”会议，为双方协调网络安全领域的共同努力创造了有利条件。
+
+阿卜杜拉二世国王对不久前正式访问哈萨克斯坦期间受到的热情接待，以及双方举行的富有成效的会谈向托卡耶夫总统表示感谢。
+
+约旦国王重申，约方愿稳步落实两国元首达成的各项共识，进一步拓展哈约战略伙伴关系。
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2026-12-06/99ef2481-c7f5-4d4b-8e19-fc6c57ec9369.webp"></div><p align="center"><em>Image 3: Президент Казахстана встретился с Королем Иордании Абдаллой II в Аммане</em></p>
+
+阿卜杜拉二世高度评价哈萨克斯坦为维护地区及全球和平与安全作出的重要贡献，并对哈方在遵守和加强国际人道法方面秉持的积极立场表示赞赏。
+
+此外，双方还就两国合作的一系列议题交换了意见。
+
+
+---
 ### 直播：托卡耶夫总统向全国人民发表2026年度国情咨文
 
 *2026-10-28 10:58*
@@ -2515,6 +2665,8 @@ Bereke Pack工厂位于“TURAN”特别经济区下辖的奥朗盖工业分区�
 此前，托卡耶夫总统于9月11日宣布，将于10月发表年度国情咨文。
 
 木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---

@@ -216,8 +216,6 @@ _mail_ r.parlier@unesco.org
 
 Read more _add_
 
-Copied to clipboard
-
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
@@ -364,7 +362,7 @@ Copied to clipboard
 
 新闻稿 教宗良十四世在教科文组织强力呼吁和平与人的尊严 26 September 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FDSC04455.jpg.webp%3Fitok%3DCBngtMlP%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 32: 教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
+<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/DSC04455.jpg.webp?itok=CBngtMlP&width=289&height=192"></div><p align="center"><em>Image 32: 教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -459,8 +457,6 @@ _mail_ r.parlier@unesco.org
 电话：+33 1 45 68 15 24
 
 Read more _add_
-
-Copied to clipboard
 
 SDG 4 - Ensure inclusive and equitable quality education and promote lifelong learning opportunities for all
 
@@ -692,7 +688,7 @@ _“战争起源于人之思想，故务需于人之思想中筑起保卫和平�
 
 _更多信息：_ _www.unesco.org_ _/zh_
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/square_64/public/medias/image/people/2026/07/Clare_xs.jpg.webp?itok=GLUs3T5N"></div><p align="center"><em>Image 24: Clare O'Hagan</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsquare_64%2Fpublic%2Fmedias%2Fimage%2Fpeople%2F2026%2F07%2FClare_xs.jpg.webp%3Fitok%3DGLUs3T5N&q=75"></div><p align="center"><em>Image 24: Clare O'Hagan</em></p>
 
 Clare
 
@@ -707,8 +703,6 @@ _mail_ c.o-hagan@unesco.org
 Read more _add_
 
 Read more in...
-
-Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
@@ -816,7 +810,7 @@ SDG 13 - Take urgent action to combat climate change and its impacts
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -828,7 +822,7 @@ SDG 13 - Take urgent action to combat climate change and its impacts
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 故事 在教育中选择使用科技前，需要思考的四个问题 12 November 2026
 
@@ -960,7 +954,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 42: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 42: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -1114,6 +1108,8 @@ Shutterstock
 
 * 联系人
 
+chevron_right
+
 新闻
 
 展览由联合国教科文组织东亚地区办事处主办、中国丝绸博物馆承办，集中呈现了这一为期两年的项目成果，汇聚了非遗传承人、时尚专业学生、新兴设计师及行业伙伴，共同探索传统工艺与当代时尚相结合的多元路径。
@@ -1147,8 +1143,6 @@ Shutterstock
 展望未来，联合国教科文组织东亚地区办事处希望进一步拓展与文化遗产、时尚、教育及创意产业等领域潜在合作伙伴的联系，并继续深化与中国丝绸博物馆的合作。通过持续交流与联合行动，联合国教科文组织期待推动更多负责任且富有创新性的实践，让非遗在当代创意实践中延续生命力。
 
 展览将持续面向公众开放至 2027 年 2 月 21 日。诚邀公众走进展厅，欣赏创意作品，了解其背后的文化故事与传统技艺，在当代设计的多元表达中感受非物质文化遗产的丰富内涵与独特魅力。
-
-Copied to clipboard
 
 SDG 11 - Make cities and human settlements inclusive, safe, resilient and sustainable
 
@@ -1242,7 +1236,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 24: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 24: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -1364,15 +1358,15 @@ Copied to clipboard
 
 新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 31: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?itok=AikZ3ixO&width=289&height=192"></div><p align="center"><em>Image 31: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 文章 2026IYF南京篇——青年主导的文化遗产与人工智能创新 6 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?itok=MIE-7zdb&width=289&height=192"></div><p align="center"><em>Image 32: 2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F41_0.jpg.webp%3Fitok%3DMIE-7zdb%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 32: 2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
 
 新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 2 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?itok=uH70b6kH&width=289&height=192"></div><p align="center"><em>Image 36: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FMembers%2520of%2520LeYi%2520Troupe%2520after%2520a%2520performance%2520at%2520the%2520China%2520Braille%2520Library%252C%2520Beijing.%2520%25C2%25A9%2520Sun%2520Yaoyao_0.png.webp%3Fitok%3DuH70b6kH%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 36: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -1506,6 +1500,8 @@ Shutterstock
 
 * 联系人
 
+chevron_right
+
 新闻
 
 一道美食的传承，从来不只是照着食谱做菜。2026年10月31日至11月4日，“忘不了的味道”青年烹饪技艺传承人能力建设训练营在福建泉州举行。来自不同国家和地区的30名学员齐聚泉州。
@@ -1545,8 +1541,6 @@ Shutterstock
 学员在烹饪挑战赛中制作菜品 © 泉州市商务局
 
 五天里，学员们向资深传承人学手艺，也彼此分享经验、分工合作。来自不同代际、不同文化背景的人们在交流中相互学习。正如联合国教科文组织 2003 年《保护非物质文化遗产公约》所指出的，非物质文化遗产 “世代相传” ，并在社区和群体与自然、历史的互动中 “被不断地再创造”。对“忘不了的味道”项目而言，这次训练营将饮食记忆的记录与分享延伸到了传统技艺的学习与实践。饮食故事所承载的记忆，也由此与延续这些传统的人、知识和技艺联系起来。人们在日常生活中不断实践、传授这些技艺，让饮食传统得以延续，也让它随着一代代人的生活不断丰富和发展。
-
-Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
@@ -1786,6 +1780,8 @@ Shutterstock
 
 * 联系人
 
+chevron_right
+
 新闻
 
 2026年10月23日至25日，联合国教科文组织—比亚迪 “追光者计划第三季——科技赋能可持续未来”首站活动——“虎啸山林·东北虎豹国家公园生态修复与科学守护”在中国黑龙江省成功举办。
@@ -1928,7 +1924,7 @@ Shutterstock
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2026-11%2F004_0.jpg.webp%3Fitok%3DH94rwVWy&q=75"></div><p align="center"><em>Image 42: 专家为学员颁发参与证书</em></p>
 
-1/
+1/4
 
 Previous _chevron\_left_ Next _chevron\_right_
 
@@ -1936,11 +1932,9 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 展望未来，联合国教科文组织将继续携手各方合作伙伴，充分发挥科学、教育与技术创新的协同作用，促进生态保护知识传播与青年能力建设，鼓励更多青年从科学认知走向实际行动，共同推动生物多样性保护与人与自然和谐共生。让科技成为守护自然的力量，让青年成为可持续未来的创造者。
 
-Copied to clipboard
-
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 43: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 43: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -1952,7 +1946,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 46: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 46: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -2046,7 +2040,7 @@ SDG 3 - Ensure healthy lives and promote well-being for all at all ages
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 29: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 29: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -2058,7 +2052,7 @@ SDG 3 - Ensure healthy lives and promote well-being for all at all ages
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 32: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 32: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -2170,7 +2164,7 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 34: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 34: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -2182,7 +2176,7 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 37: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 37: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -2280,7 +2274,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 28: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 28: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -2292,7 +2286,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 31: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 31: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -2390,7 +2384,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 26: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 26: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -2402,7 +2396,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 29: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 29: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -2474,7 +2468,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -2486,7 +2480,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -2554,7 +2548,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -2566,7 +2560,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -2636,7 +2630,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 17: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 17: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -2648,7 +2642,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 20: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 20: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 
 ---
@@ -2730,7 +2724,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 28: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 28: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -2742,7 +2736,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 31: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 31: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -2818,7 +2812,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 23: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 23: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -2830,7 +2824,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 26: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 26: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -2990,7 +2984,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 38: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 38: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -3002,7 +2996,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 41: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 41: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -3120,7 +3114,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 36: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 36: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -3132,7 +3126,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 39: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 39: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -3218,7 +3212,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 30: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 30: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -3230,7 +3224,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 33: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 33: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -3416,7 +3410,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 23: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 23: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -3428,7 +3422,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 26: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 26: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -3524,7 +3518,7 @@ SDG 4 - Ensure inclusive and equitable quality education and promote lifelong le
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -3536,7 +3530,7 @@ SDG 4 - Ensure inclusive and equitable quality education and promote lifelong le
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -3648,7 +3642,7 @@ SDG 4 - Ensure inclusive and equitable quality education and promote lifelong le
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -3660,7 +3654,7 @@ SDG 4 - Ensure inclusive and equitable quality education and promote lifelong le
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -3695,6 +3689,8 @@ UNESCO
 Shutterstock
 
 * 联系人
+
+chevron_right
 
 新闻
 
@@ -3732,11 +3728,9 @@ _mail_ r.parlier@unesco.org
 
 Read more _add_
 
-Copied to clipboard
-
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -3748,7 +3742,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -3826,7 +3820,7 @@ Search
 
 <div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_03_WEB.jpg.webp?itok=d7iz8Ve7"></div><p align="center"><em>Image 6: Mère célibataire de deux filles, Azizah les prépare pour l’école avant de se consacrer aux tâches ménagères.</em></p>
 
-1/
+1/2
 
 Previous _chevron\_left_ Next _chevron\_right_
 
@@ -3874,35 +3868,35 @@ Once her daughters are in bed, Azizah corrects her students’ assignments, some
 
 观点 联合国教科文组织：一个大家庭 25 November 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201.png.webp%3Fitok%3DQqTxKwQb%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 16: 联合国教科文组织：一个大家庭</em></p>
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/Template%20Web%20DG%201.png.webp?itok=QqTxKwQb&width=289&height=192"></div><p align="center"><em>Image 16: 联合国教科文组织：一个大家庭</em></p>
 
 观点 保护脑力，不容他人觊觎 25 November 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201%25284%2529.png.webp%3Fitok%3D_521sSND%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 17: 保护脑力，不容他人觊觎</em></p>
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/Template%20Web%20DG%201%284%29.png.webp?itok=_521sSND&width=289&height=192"></div><p align="center"><em>Image 17: 保护脑力，不容他人觊觎</em></p>
 
 观点 的里雅斯特：理论物理正开拓新领域 25 November 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F3_5.png.webp%3Fitok%3DpLWtQCOH%26width%3D289%26height%3D192&q=1"></div><p align="center"><em>Image 18: 的里雅斯特：理论物理正开拓新领域</em></p>
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/3_5.png.webp?itok=pLWtQCOH&width=289&height=192"></div><p align="center"><em>Image 18: 的里雅斯特：理论物理正开拓新领域</em></p>
 
 观点 打破沉默的记者：迈·阿尔-阿尼 25 November 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F9_1.png.webp%3Fitok%3D5q_P8DG0%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 19: 打破沉默的记者：迈·阿尔-阿尼</em></p>
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/9_1.png.webp?itok=5q_P8DG0&width=289&height=192"></div><p align="center"><em>Image 19: 打破沉默的记者：迈·阿尔-阿尼</em></p>
 
 故事 图书馆的延伸 26 April 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_01.jpg.webp%3Fitok%3DAkqivZ9Q%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 20: 图书馆的延伸</em></p>
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/COU_2_26_ZOOM_WEB_01.jpg.webp?itok=AkqivZ9Q&width=289&height=192"></div><p align="center"><em>Image 20: 图书馆的延伸</em></p>
 
 故事 以孩童之视角审视流亡现象 28 January 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp%3Fitok%3DSjt33foP%26width%3D289%26height%3D192&q=1"></div><p align="center"><em>Image 21: 以孩童之视角审视流亡现象</em></p>
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/COU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp?itok=Sjt33foP&width=289&height=192"></div><p align="center"><em>Image 21: 以孩童之视角审视流亡现象</em></p>
 
 故事 走进艺术家韩枫的内心世界，看四季流转 28 July 2025
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_ZOOM_WEB_01_0.jpg.webp%3Fitok%3DCdnvJwRp%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 22: 走进艺术家韩枫的内心世界，看四季流转</em></p>
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/COU_3_25_ZOOM_WEB_01_0.jpg.webp?itok=CdnvJwRp&width=289&height=192"></div><p align="center"><em>Image 22: 走进艺术家韩枫的内心世界，看四季流转</em></p>
 
 故事 埃尔奥拉，沙特的沙漠明珠 28 July 2025
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_GA_ALULA_WEB.jpg.webp%3Fitok%3DtbUmeS7w%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 23: 埃尔奥拉，沙特的沙漠明珠</em></p>
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/COU_3_25_GA_ALULA_WEB.jpg.webp?itok=tbUmeS7w&width=289&height=192"></div><p align="center"><em>Image 23: 埃尔奥拉，沙特的沙漠明珠</em></p>
 
 We use cookies on this site to enhance your user experience. For more information on how we use cookies, read our privacy notice .
 
@@ -4130,7 +4124,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 37: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 37: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -4142,7 +4136,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 40: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 40: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -4177,6 +4171,8 @@ UNESCO
 Shutterstock
 
 * 联系人
+
+chevron_right
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fbanner_mobile%2Farticle%2F2026-07%2FDSC00708.jpg.webp%3Fitok%3Du1TMJqxT&q=75"></div><p align="center"><em>Image 23: Beauty business ran by women in Côte d'Ivoire</em></p>
 
@@ -4238,7 +4234,7 @@ Every journey starts somewhere. Sometimes, with just one skill.
 
 <div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03024.jpg.webp?itok=XaBm4VZx"></div><p align="center"><em>Image 37: Women working on their agricultural products business</em></p>
 
-1/
+1/11
 
 Previous _chevron\_left_ Next _chevron\_right_
 
@@ -4256,15 +4252,15 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fimage_map_tablet%2Farticle%2F2026-07%2FDSC03199.jpg.webp%3Fitok%3DKqjKJmkv&q=75"></div><p align="center"><em>Image 41: People during a BEAR session.</em></p>
 
+1/4
+
 更多信息：
 
 教科文组织“更好的教育促进非洲崛起”（BEAR）项目
 
-Copied to clipboard
-
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 42: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 42: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -4276,7 +4272,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 45: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 45: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 故事 在教育中选择使用科技前，需要思考的四个问题 12 November 2026
 
@@ -4358,7 +4354,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -4370,7 +4366,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -4405,6 +4401,8 @@ UNESCO
 Shutterstock
 
 * 联系人
+
+chevron_right
 
 新闻
 
@@ -4482,11 +4480,9 @@ Poster
 
 网站：www.whitr-ap.org
 
-Copied to clipboard
-
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -4498,7 +4494,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -4564,7 +4560,7 @@ SDG 11 - Make cities and human settlements inclusive, safe, resilient and sustai
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 25: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -4576,7 +4572,7 @@ SDG 11 - Make cities and human settlements inclusive, safe, resilient and sustai
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 28: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -4642,7 +4638,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 26: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 26: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -4654,7 +4650,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 29: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 29: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -4778,7 +4774,7 @@ SDG 4 - Ensure inclusive and equitable quality education and promote lifelong le
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 38: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 38: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -4790,7 +4786,7 @@ SDG 4 - Ensure inclusive and equitable quality education and promote lifelong le
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 41: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 41: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -4868,7 +4864,7 @@ SDG 4 - Ensure inclusive and equitable quality education and promote lifelong le
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 27: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 27: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -4880,7 +4876,7 @@ SDG 4 - Ensure inclusive and equitable quality education and promote lifelong le
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 30: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 30: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -4950,7 +4946,7 @@ SDG 4 - Ensure inclusive and equitable quality education and promote lifelong le
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 26: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 26: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -4962,7 +4958,7 @@ SDG 4 - Ensure inclusive and equitable quality education and promote lifelong le
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 29: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 29: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -5100,7 +5096,7 @@ SDG 16 - Promote peaceful and inclusive societies for sustainable development, p
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 33: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 33: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -5112,7 +5108,7 @@ SDG 16 - Promote peaceful and inclusive societies for sustainable development, p
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 36: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 36: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -5174,7 +5170,7 @@ SDG 4 - Ensure inclusive and equitable quality education and promote lifelong le
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 28: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 28: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -5186,7 +5182,7 @@ SDG 4 - Ensure inclusive and equitable quality education and promote lifelong le
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 31: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 31: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -5324,7 +5320,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 34: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 34: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -5336,7 +5332,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 37: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 37: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 故事 在教育中选择使用科技前，需要思考的四个问题 12 November 2026
 
@@ -5518,7 +5514,7 @@ SDG 13 - Take urgent action to combat climate change and its impacts
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?itok=Vwy5z8Dt&width=289&height=192"></div><p align="center"><em>Image 38: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 38: 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
 新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
 
@@ -5530,7 +5526,7 @@ SDG 13 - Take urgent action to combat climate change and its impacts
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?itok=k1C-ozQY&width=289&height=192"></div><p align="center"><em>Image 41: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F4I6A5776-opq5171329503.jpg.webp%3Fitok%3Dk1C-ozQY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>Image 41: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 故事 在教育中选择使用科技前，需要思考的四个问题 12 November 2026
 

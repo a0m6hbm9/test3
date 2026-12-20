@@ -734,15 +734,69 @@ _“她死于一群人的决定——她不该再活着。”_
 
 
 ---
-### Page not found
+### 黄循财总理国际上风尘仆仆　为新加坡争取利益最大化
 
-*2026-11-25 08:06*
+*2026-03-20 10:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+我国总理兼财政部长黄循3月17日到日本进行三天访问， 《日本经济新闻》同一天发表了他的署名文章 ，他表明希望与这一东北亚重要伙伴开展更多合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+文中一个隐含多层意义的信息，值得日本当局细细咀嚼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+他说，一些国家对日本的看法仍受历史事件影响，他敦促日本继续与区域国家增进互信，以共同维护区域安全稳定。
+
+对日本这听起来也许是逆耳忠言，但总理这个表达相信“一些国家”也会特别注意到。
+
+新加坡总理兼财政部长黄循财（左）2026年3月18日在日本会见日本首相高市早苗。（联合早报）
+
+他此行正值中日关系紧张之际，尽管这是早就安排的行程，但还是让人感觉到些许的敏感度。新加坡人高度关注，并也关心中国会如何看待总理此行。
+
+总理去年上任后，依照惯例，先到亚细安邻国做介绍性的访问，过后则访问了中国、韩国，这次轮到日本，中韩日三国的访问都相隔几个月。
+
+新加坡总理兼财政部长黄循财（左）2025年6月24日在北京与中国国家主席习近平会面。（数码发展及新闻部提供）
+
+这次访日之后，黄总理下周到海南出席博鳌亚洲论坛，并发表主旨演讲，看起来，新加坡领导很会平衡，避免“顺得哥情失嫂意“。
+
+新加坡是个小国，小国的外交之道就是广结善缘。
+
+黄总理强调：
+
+他也敦促中国和日本继续保持对话，并希望两国最终能找到化解分歧的办法。
+
+日本首相高市早苗去年11月发表“台湾有事”论，引起中国强烈抗议。同月，在新加坡举行的彭博创新经济论坛上，黄总理回应主持人的相关提问时，表明希望中日寻得化解分歧的方法，而即便存在分歧，也能相处并合作。
+
+他这番表态招致一些中国大陆网民和港台媒体的另类解读，给新中关系蒙上一层阴影。
+
+当时亲中媒体在网上对新加坡一阵乱轰乱炸，新加坡政府层面并没有公开回应，这是新加坡一向处变不惊的外交作风。
+
+但这也可能被有心人解读为一种傲慢，尤其是像新加坡这样“鼻屎大”的国家，放在中国地图上不过是一个小县，竟然还敢如此无动于衷。
+
+鸟瞰坐落于新加坡市中心的国会大厦。（海峡时报）
+
+这次总理通过在日本主要报章向日本发表一些“诤言”，星期三（3月18日）结束日本访问行程前，黄总理在东京接受随行新加坡媒体总结访问成果，也避不开中日关系的问题。
+
+早前那一阵对新加坡的口诛笔伐，有炒作、甚至造谣，新加坡政府还是严肃看待的。
+
+适当的时候，作出适当的回应，可显示新加坡并非傲慢。外界对新加坡的负面看法，新加坡政府还是很在意的。
+
+针对历史问题，黄总理3月18日受访时强调，历史对新加坡同样重要，我国不会忘记日据时期的黑暗岁月，也从中吸取教训。
+
+黄总理说，我国的对策就是尽量与更多强大且可靠伙伴建立关系，以维护国家安全，而日本正是其中之一。我国的出发点是希望区域保持和平、稳定与安全，这符合新加坡的利益。
+
+他说：
+
+但黄总理也指出，
+
+新加坡市中心牛车水夜景。（联合早报）
+
+多年来的经验已告诉我们，每当其他国家或是地区的政治人物或是媒体或是网红之类对新加坡看不爽时，就会拿新加坡的“小”来说事。但新加坡的言行却很受他们的关注，证明新加坡虽小，影响力却不小。
+
+对新加坡永远不爽的人还是会继续不爽，还会在鸡蛋里挑骨头。
+
+中美博弈方兴未艾，国际混乱局势不可预测，可以预测的是，新加坡领导人在国际上风尘仆仆，以掌握国际形势的脉搏，为新加坡争取利益最大化。
+
+谁叫我们是“小国”，但这不是所有小国的领导可以做得到的。
+
+黄循财 新加坡 新加坡总理 日本 中国 新中关系 中日关系 新日关系
 
 
 ---
@@ -816,12 +870,6 @@ _“她死于一群人的决定——她不该再活着。”_
 
 *2026-03-24 14:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
-
 新闻 区域领袖忙煲电话粥？ 谁叫中东局势让大家开火煮饭都可能成问题
 
 许耀泉
@@ -877,12 +925,6 @@ _“陪你熬夜 聊天到爆肝也没关系~~”_
 ### 这场仗打下来　亚洲各国的环保减碳又要走回头路了？
 
 *2026-03-24 14:14*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
 
 新闻 这场仗打下来 亚洲各国的环保减碳又要走回头路了？
 
@@ -1238,6 +1280,72 @@ Forrester首席分析师戴鲲指出：
 
 
 ---
+### AI搞到大家杯弓蛇影　以色列总理每天都得证明“我还没死”
+
+*2026-03-17 14:30*
+
+这年头，被人工智能（AI）“残害”的政治人物可谓不少。
+
+新加坡总理黄循财过去曾被不法之徒 深伪造假，“借其口”行骗，诱使坠入民众投资骗局。
+
+黄循财为此还亲上火线澄清，提醒公众勿上当。
+
+在导弹和无人机满天飞的中东冲突，也少不了AI来搅局。
+
+不过，和他人急着打假，澄清某AI视频的主角不是自己不同，以色列总理内坦亚胡被迫反其道而行，得耗尽心力向外界证明，某部视频的主角，正是如假包换的自己。
+
+伊朗战争爆发后，双方阵营刺杀敌对领袖的斩首行动不断。
+
+伊朗已故最高领袖哈梅内伊是最早“领便当”的高层，其他伊朗军政高官亦陆续证实遭美以联军狙杀。
+
+或许是作为反制策略，伊朗官方媒体一度宣称，内坦亚胡也已死亡或受伤。
+
+这一说法在内坦亚胡3月12日对外发布一段视频后，进一步发酵。
+
+社媒上流传着一种言之凿凿的说法称，在该段视频中，内坦亚胡的右手似乎有六根手指，这也是AI深伪视频经常会出现的失误。
+
+因此，有关内坦亚胡早已死亡，以色列当局为隐瞒真相，搬出“AI内坦亚胡”的说法甚嚣尘上。
+
+然而，这起“六指”疑云事后已由英国广播公司（BBC）等权威媒体辟谣，证实在社媒上广泛流传的截图中，内坦亚胡的“第六根手指”，其实是他右手掌的阴影。
+
+面对自己的“死讯”，内坦亚胡15日也在网上发布了一段在耶路撒冷郊区买咖啡的视频，对外宣示自己“还在人世”。
+
+该视频显示，内坦亚胡和助理聊起自己近来“被去世”的传闻时，伸手拿起咖啡玩起谐音梗：
+
+据路透社报道，“死”字在希伯来语俚语中，有痴迷程度堪比“爱到死”的意思。
+
+语毕，他还对着镜头问道，“要不要数一数我的手指”，并刻意伸出双手，证明自己左右手分别“只有五根手指”。
+
+尽管这段内坦亚胡自证“还活着”的辟谣视频，仍被部分网民以“咖啡反重力不会洒出来”等疑点质疑有AI的斧凿痕迹，但路透社等媒体进一步比对咖啡馆档案照后，核实了视频中的内部陈设相符。
+
+更重要的是，该咖啡馆也在15日发布了内坦亚胡光顾该店的多段各角度视频及照片，进一步佐证内坦亚胡曾到过该店。
+
+隔天（16日），内坦亚胡的X账号又释出一段新视频。视频中，他在一处景色秀丽，群山环抱的郊野与民众攀谈。
+
+自从美国及以色列2月28日对伊朗展开袭击后，内坦亚胡的曝光率并不高。
+
+他曾造访两个遭伊朗导弹袭击的城市，但大多未开放媒体随访，视频也主要由总理办公室发布。
+
+内坦亚胡平时亦不太接受媒体采访，鲜少举行记者会。
+
+一直到3月12日，他才以视频连线的方式，召开开战以来的首场新闻发布会。
+
+这也与他去年6月在以色列和伊朗“十二日战争”战争期间所采用的模式如出一辙。
+
+考量到两国交战，军政领导人被列为刺杀目标的可能性较高，加上伊朗伊斯兰革命卫队对外放话欲“追杀”内坦亚胡，为安全起见而减少曝光，也情有可原。
+
+值得一提的是，伊朗方面持续炒作“内坦亚胡已死”话题之际，以色列今天（17日）宣布，已成功击毙伊朗最高国家安全委员会秘书拉里贾尼（Ali Larijani）及伊朗准军事组织巴斯基民兵组织的指挥官苏莱曼尼（Gholamreza Soleimani）。
+
+若消息属实，拉里贾尼将是继哈梅内伊后遇害的最高级别伊朗官员。
+
+令人玩味的是，以色列总理办公室也在X平台发布一张内坦亚胡拿着话筒的照片，并配上了内坦亚胡”正在下达消灭伊朗政体高级官员”的图说。
+
+内坦亚胡的“生死课题”，凸显了在AI深伪视频泛滥的时代，人们难免杯弓蛇影，既要忙着“打假”，又要努力“保真”，真的不再假不了，假的也有可能真得了。
+
+以色列 总理 内坦亚胡 AI 人工智能 深伪 伊朗
+
+
+---
 ### 离乡求生却步步惊心　某些缅甸客工被骗来新加坡从事灰色行业
 
 *2026-03-17 11:18*
@@ -1508,11 +1616,7 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 *2026-03-11 14:33*
 
-剩余组屋不等于一开始没人选购 点击阅读全文。
-
-<div align="center"><img src="http://web.archive.org/web/20260419044532im_/https://cassette.sphdigital.com.sg/image/redants/ccfc4ea765e1dc5707926725925cc3ed972fadd84910112b93befc1ad4680d18?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>一名女子声称，自己在3年里连续申请13次预购组屋，但都失败告终。</em></p>
-
-一名女子声称，自己在3年里连续申请13次预购组屋，但都失败告终。（红蚂蚁制图）
+究竟是眼光过高，还是真的倒霉到底？
 
 一名新加坡女子近日在社媒TikTok上载视频， 分享自己三年内13次申请预购组屋（BTO），但次次都落空的惨痛经历。
 
@@ -1532,11 +1636,9 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 最终，女子在屡战屡败、屡败屡战的挫折下，最终决定购买转售组屋。
 
-“我真的很希望能住在全新的预购组屋，但遗憾的是，事与愿违。”
+针对这名女子的遭遇，网民的反应不一。
 
 有网民点出， 她连续13次落空，是因太执着于热门地点：
-
-“申请了预购组屋13次，但没有得到你‘理想’的单位？”
 
 也有其他网民质疑，如果真的那么想买预购组屋，为何不选择退而求其次，选择比较不热门的地点，以增加中签机会。
 
@@ -1547,8 +1649,6 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 值得一提的是，政府随后从2024年起，以标准（Standard）、优选（Plus）和黄金（Prime）地段划分不同组屋项目。
 
 不过，该名女子随后也在另一部视频中强调，她质疑的是，为何她持续扑空的同时，相关组屋项目，却总会余下数量不小的剩余单位。
-
-<div align="center"><img src="http://web.archive.org/web/20260419044532im_/https://cassette.sphdigital.com.sg/image/redants/733bb6d7c176e133759eb4b2267f747cc0745d6c05a24b0f38c0c68f70f68b1d?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>申购组屋是许多新加坡人的人生大事。</em></p>
 
 申购组屋是许多新加坡人的人生大事。（联合早报）
 
@@ -1578,15 +1678,7 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 毕竟，面向全新加坡八成人口的组屋政策，要做到面面俱到，永远尽如人意，也是有点强人所难。
 
-<div align="center"><img src="http://web.archive.org/web/20260419044532im_/https://cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419044532im_/https://cassette.sphdigital.com.sg/image/redants/d2d07627d199a348698e9f59e179af68e31749f61b980fd9e35b844cd27f86bd?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419044532im_/https://cassette.sphdigital.com.sg/image/redants/b02926b3819263612ce787856ca1a172b904ac9bc0cab714552d350983d7acbf?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419044532im_/https://cassette.sphdigital.com.sg/image/redants/06150a29da6b381ad06104a2da63d5d25351887b0f3ce784fd47b91b13bf6d52?w=960&q=80&dpr=2&f=webp"></div>
-
-標籤：新加坡、组屋、预购组屋、建屋局、剩余组屋、黄金地段组屋
+新加坡 组屋 预购组屋 建屋局 剩余组屋 黄金地段组屋
 
 
 ---
@@ -1706,10 +1798,6 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 *2026-03-10 10:23*
 
-<div align="center"><img src="http://web.archive.org/web/20260419054728im_/https://cassette.sphdigital.com.sg/image/redants/28bd721a99941dedda71297c452ed2135bedf1eeb911873d1de9ff8ccb8fda3e?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>不上健身房的理由千百种：生活忙碌、下班太累、会员费昂贵等。</em></p>
-
-不上健身房的理由千百种：生活忙碌、下班太累、会员费昂贵等。（网络截图）
-
 如果有一天医生告诉你：体重超标，需要减肥，你大概会听到这条最经典的建议——管住嘴，迈开腿。
 
 最近，为了打击肥胖，马来西亚吉隆坡的地方政府因而推出了一项新政策：将健身房营业执照费大幅降低80%。
@@ -1730,8 +1818,6 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 马来西亚健身房企业家协会主席K. Krishnakumar表示，执照费通常只占总运营成本的10%至20%，而最大的支出仍然是：租金、电费和水费、员工工资和器材维护等。
 
-“这次减费确实能带来一些‘喘息空间’，但不会导致健身房数量突然激增。”
-
 毕竟，人们不去健身房，理由千百种，未必只是因为健身房不够多。
 
 有些人是因为下班太累，有些人是因为懒，还有些人则担心自己办了会员却只去三次。最常见的情况是： 办卡时雄心壮志，三个月后卡片却依然安静地躺在钱包里。
@@ -1748,21 +1834,15 @@ _（注：所谓的“翻身”，应是指通过转售黄金地段组屋大捞�
 
 不少使用者的食量明显变小，一些餐厅甚至开始推出“迷你餐”。
 
-<div align="center"><img src="http://web.archive.org/web/20260419054728im_/https://cassette.sphdigital.com.sg/image/redants/5895f2d48d584c07321e48627f93fc5b5add2a60a99563635cef3b74c3d15dfd?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>美国餐饮业者纷纷为因使用减肥药而食欲大减的顾客推出小份餐点，图为纽约餐馆Clinton Hall售卖的正常版与迷你版汉堡套餐。</em></p>
-
 美国餐饮业者纷纷为因使用减肥药而食欲大减的顾客推出小份餐点，图为纽约餐馆Clinton Hall售卖的正常版与迷你版汉堡套餐。（clintonhallny IG）
 
 在东南亚，马国的肥胖问题排名第二，新加坡在这个排行榜上也仍然紧邻马国，排在第三。
-
-<div align="center"><img src="http://web.archive.org/web/20260419054728im_/https://cassette.sphdigital.com.sg/image/redants/1a9a3e140224b2cf8f0bedfdf14928a6ce0f05f0b3d5ed79a860a5a5ab522dca?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡是东南亚人口超重第三多的国家。</em></p>
 
 Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡是东南亚人口超重第三多的国家。（seasia.news IG）
 
 根据2024年全国人口健康调查，新加坡成年人的肥胖率约为12.7%，超重比例达到27.4%。如果把两者加起来，超过四成的人体重已经高于理想水平。
 
 更值得注意的是，大约43.6%的成年人存在腹部肥胖，也就是俗称的“大肚腩”。
-
-<div align="center"><img src="http://web.archive.org/web/20260419054728im_/https://cassette.sphdigital.com.sg/image/redants/26fcf3bbef6f511cccaa27cdb208e735193eb8356c8e4db6b7ad34b26ddf7b27?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>本地男性的肥胖率13.1%，略高于女性的12.3%；30岁至39岁人口的肥胖率最高，达14.9%。</em></p>
 
 本地男性的肥胖率13.1%，略高于女性的12.3%；30岁至39岁人口的肥胖率最高，达14.9%。（联合早报）
 
@@ -1772,15 +1852,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 不过，即使政策再多，变瘦与否最终还是取决于自己的意志力——看你是否愿意放下手中的炸鸡和奶茶，去跑步、举铁，或者骑上单车。
 
-<div align="center"><img src="http://web.archive.org/web/20260419054728im_/https://cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419054728im_/https://cassette.sphdigital.com.sg/image/redants/d2d07627d199a348698e9f59e179af68e31749f61b980fd9e35b844cd27f86bd?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419054728im_/https://cassette.sphdigital.com.sg/image/redants/b02926b3819263612ce787856ca1a172b904ac9bc0cab714552d350983d7acbf?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419054728im_/https://cassette.sphdigital.com.sg/image/redants/06150a29da6b381ad06104a2da63d5d25351887b0f3ce784fd47b91b13bf6d52?w=960&q=80&dpr=2&f=webp"></div>
-
-標籤：肥胖、肥胖率、运动、健身房
+肥胖 肥胖率 运动 健身房
 
 
 ---
@@ -1788,9 +1860,17 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 *2026-03-09 13:18*
 
-<div align="center"><img src="http://web.archive.org/web/20260419151746im_/https://cassette.sphdigital.com.sg/image/redants/61403eba6e90957d92e6495687591e4efd91677aa29cb4abd7e1efa7efe05e9e?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>迪拜遭中东战火波及，外界开始讨论富豪的资本是否会从当地转往新加坡。</em></p>
+新闻 中东局势紧张 迪拜富豪准备把钱转来新加坡？
+
+李国豪
+
+发布:2026年03月09日 21:18
+
+<div align="center"><img src="https://cassette.sphdigital.com.sg/image/redants/61403eba6e90957d92e6495687591e4efd91677aa29cb4abd7e1efa7efe05e9e?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Image 14: 迪拜遭中东战火波及，外界开始讨论富豪的资本是否会从当地转往新加坡。</em></p>
 
 迪拜遭中东战火波及，外界开始讨论富豪的资本是否会从当地转往新加坡。（海峡时报）
+
+关键是打多久
 
 美国、以色列联合炮轰伊朗后，阿联酋的迪拜也遭池鱼之殃，被伊朗以导弹及无人机攻击。
 
@@ -1799,6 +1879,8 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 作为另一个亚洲金融枢纽，新加坡很自然成为他们考虑的下一个避风港。
 
 近年来，由于税务政策比新加坡及香港这两个传统财富中心更具吸引力，迪拜正崛起成为许多高净值人士及家族中意的置产目的地。
+
+据悉，这些富豪主要来自中国。
 
 但随着中东战火持续延烧，一些财富管理机构已陆陆续续接到客户的电话。
 
@@ -1812,7 +1894,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 阿联酋央行行长穆罕默德·巴拉马（Khaled Mohamed Balama）则强调，阿联酋仍有能力应对地区局势的变化，当地银行、金融机构及保险公司也都正常运作，未受任何干扰。
 
-<div align="center"><img src="http://web.archive.org/web/20260419151746im_/https://cassette.sphdigital.com.sg/image/redants/eb2e36bd5be483625b5476f0ce90531c58aa24992b07bd2c64ea94e7e2746635?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>美国、以色列及伊朗虽是主要参战方，但邻近伊朗的迪拜等地也遭到炮火波及。</em></p>
+<div align="center"><img src="https://cassette.sphdigital.com.sg/image/redants/eb2e36bd5be483625b5476f0ce90531c58aa24992b07bd2c64ea94e7e2746635?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Image 15: 美国、以色列及伊朗虽是主要参战方，但邻近伊朗的迪拜等地也遭到炮火波及。</em></p>
 
 美国、以色列及伊朗虽是主要参战方，但邻近伊朗的迪拜等地也遭到炮火波及。（路透社）
 
@@ -1824,7 +1906,7 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 只不过，如今中东战事爆发，迪拜及阿布达比等阿联酋城市受到伊朗袭击波及，一些投资者或将重新审视他们的全球资产布局。
 
-<div align="center"><img src="http://web.archive.org/web/20260419151746im_/https://cassette.sphdigital.com.sg/image/redants/5685ed1f307fbe236d1254ae8780ce22e47455dc55d0a173b79ee10cd5765252?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>美以联军持续加大空袭伊朗的力度。</em></p>
+<div align="center"><img src="https://cassette.sphdigital.com.sg/image/redants/5685ed1f307fbe236d1254ae8780ce22e47455dc55d0a173b79ee10cd5765252?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Image 16: 美以联军持续加大空袭伊朗的力度。</em></p>
 
 美以联军持续加大空袭伊朗的力度。（法新社）
 
@@ -1834,21 +1916,17 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 但若冲突旷日持久，则高净值人士和家办的资产配置可能出现较大调整，转往新加坡的资产会随之增加。
 
+美国、以色列及伊朗至今都坚持不退让。
+
 美国总统特朗普指出，他会在“适当时机”作出结束对伊朗军事行动的最终决定，但他也强调，伊朗冲突或许只有在伊朗潜在领导人与军队被消灭殆尽，才会结束。
 
 伊朗方面则不甘示弱，声称有能力维持至少六个月的高强度战斗。
 
 双方的强硬态度，使这场祸及全球的冲突，恐怕短时间内未必看得到和平的曙光。
 
-<div align="center"><img src="http://web.archive.org/web/20260419151746im_/https://cassette.sphdigital.com.sg/image/redants/9b3679cedc512998d3f1ed8d19fdbcf69511f7833cf4fb2f0c7a720c90162d4d?w=960&q=80&dpr=2&f=webp"></div>
+中东 迪拜 新加坡 伊朗 冲突 富豪
 
-<div align="center"><img src="http://web.archive.org/web/20260419151746im_/https://cassette.sphdigital.com.sg/image/redants/d2d07627d199a348698e9f59e179af68e31749f61b980fd9e35b844cd27f86bd?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419151746im_/https://cassette.sphdigital.com.sg/image/redants/b02926b3819263612ce787856ca1a172b904ac9bc0cab714552d350983d7acbf?w=960&q=80&dpr=2&f=webp"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260419151746im_/https://cassette.sphdigital.com.sg/image/redants/06150a29da6b381ad06104a2da63d5d25351887b0f3ce784fd47b91b13bf6d52?w=960&q=80&dpr=2&f=webp"></div>
-
-標籤：中东、迪拜、新加坡、伊朗、冲突、富豪
+想分享你的文章？
 
 
 ---
@@ -2236,76 +2314,6 @@ Seasia.news引述美国中央情报局《世界概况》数据指出，新加坡
 
 
 ---
-### Deliveroo退出新加坡市场　网民掀起“可惜不是你”的哀悼？
-
-*2026-02-26 14:36*
-
-<div align="center"><img src="http://web.archive.org/web/20260712001530im_/https://cassette.sphdigital.com.sg/image/redants/1fc3aaded0d10dacd46628919ddbcf94d7a37a00e0dd96da54bacdc8ab901706?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>送餐平台Deliveroo将在3月初退出本地市场。</em></p>
-
-送餐平台Deliveroo将在3月初退出本地市场。（联合早报）
-
-送餐平台Deliveroo的母公司DoorDash昨日（25日）宣布，Deliveroo即将于3月4日退出新加坡市场。
-
-在Reddit论坛的讨论串中，不少网民纷纷表达了惋惜。
-
-有人说，Deliveroo的送餐费用相对佛心；也有送餐员称，Deliveroo是本地最厚待旗下送餐员的业者；甚至有网民还留言调侃，他宁愿退出新加坡市场的是“____平台” （请蚁粉自行想象填空） 。
-
-这些怨叹背后，除了有对Deliveroo收费机制及员工待遇的认可，相信也夹杂着人们的担忧，本地送餐市场再折损一家业者后，竞争程度减弱，会不会使消费者、餐饮业者及送餐员的议价能力减弱。
-
-消费者支付的送餐费，以及餐厅付给平台的佣金会不会攀高？送餐员的收入会不会遭进一步压缩？
-
-<div align="center"><img src="http://web.archive.org/web/20260712001530im_/https://cassette.sphdigital.com.sg/image/redants/836117487612575f4ff219a4123a2c7ef9c589d8b31279b5dd0652b645f793dc?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>随着Deliveroo退场，新加坡送餐市场接下来将只剩下Grab及Foodpanda两家主要业者。</em></p>
-
-随着Deliveroo退场，新加坡送餐市场接下来将只剩下Grab及Foodpanda两家主要业者。（联合早报）
-
-Deliveroo在本地市场的衰亡早有预兆。
-
-据本地媒体报道，受访店家及送餐员皆指出，近年来Deliveroo的订单量每况愈下，完全无法和另外两家送餐平台Grab及Foodpanda相比。
-
-Deliveroo叫好不叫座，凸显了一个不中听的现实： 做生意不是请客吃饭，更不是做慈善。
-
-若商业模式无法有效营利，关门大吉只是迟早的事。新创产业更是如此，无论员工待遇，或是面向消费者的定价，终究得在商言商。
-
-过去几年，借助科技涌现的新创企业，包括已成功在本地送餐市场抢下近七成份额的Grab，能在长时间亏损下，仍持续获得投资人注资，靠的是“总有一天”会转亏为盈，并且大赚特赚的一份希望。
-
-但这份希望，不能无限期延后，终究必须有兑现的一天。
-
-在新加坡设立总部的Grab，经过多年亏损后，去年首度获利，总算能给投资人及股东交代。
-
-但转亏为盈的过程，势必少不了商业模式的合理化，用白话文来说，便是降低成本，提高售价，对公司旗下员工及顾客而言，自然并非好消息。
-
-<div align="center"><img src="http://web.archive.org/web/20260712001530im_/https://cassette.sphdigital.com.sg/image/redants/1a2e11e345e6cf94b9b10c7c27f541b1712596867415467a30a86423ead67490?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>Grab去年首度转亏为盈。</em></p>
-
-Grab去年首度转亏为盈。（联合早报）
-
-使用送餐及私召车服务时间较长的“资深”消费者应该不难发现，相较当初这类服务开始落户新加坡，福利大放送的时代，如今人们必须支付的价格，已经比过去百花争鸣时期来得更高。
-
-业者不再如过去般慷慨，反映的正是相关业者“将希望兑现成现实”的过程。
-
-一开始，像Grab这样的新创公司送出优惠不手软，以低价抢占市场，借此形塑人们新的消费形态。
-
-随着人们开始习惯用手机应用点餐、叫车，逐渐陷入“再也回不去”的依赖，业者也越来越有“收网”的底气，顺势把价格提高，以获得更高利润。
-
-竞争对手逐一被挤出市场，也导致餐饮业者和送餐员逐渐丧失面对送餐平台业者的议价能力。
-
-<div align="center"><img src="http://web.archive.org/web/20260712001530im_/https://cassette.sphdigital.com.sg/image/redants/aa39c944a9628611d346fbd760d60005f9324175159b61624fc74a02ecc3839b?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>本地送餐平台业者减少，除了冲击消费者，送餐员亦难幸免。</em></p>
-
-本地送餐平台业者减少，除了冲击消费者，送餐员亦难幸免。（联合早报）
-
-Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几乎异口同声，认为价格上涨、优惠减少、送餐员待遇受影响，将是无法避免的局面。
-
-以送餐员来说，新加坡接下来仅剩下Grab和Foodpanda两家主要送餐平台后，他们能工作的平台有限，意味着剩下的两家业者可能提供更低的送餐费和奖励，导致送餐员的收入减少。
-
-与此同时，餐饮业者在没有更多送餐平台的选择下，亦可能面临平台收取更高佣金的挑战。
-
-至于消费者，或许也得慢慢习惯送餐费用攀高，打折优惠不再的“新常态”。
-
-对消费者、送餐员和餐饮业者来说，Deliveroo的退场，让人慨叹“可惜不是你”，但也许正是其他业者不讨喜的营运模式，才让它们在战场上笑到了最后。
-
-標籤：送餐平台、Deliveroo、Grab、Foodpanda、竞争、送餐员、消费者
-
-
----
 ### 冬奥场上的时间管理大师　同时教导13国选手的他有何过人之处？
 
 *2026-02-26 12:35*
@@ -2439,90 +2447,6 @@ Deliveroo确定退出新加坡市场后，本地媒体引述的学者专家几�
 当然，这也只是听国会辩论听到有点小闷的红蚂蚁在脑补想想而已，但议员们绝不可能只是说说而已。政治考量也好，测试风向也罢，能造福百姓的政治，才会得到人民的强力支持。
 
 国会 财政预算案 毕丹星 财政预测精准度 严燕松 罗守恩
-
-
----
-### 让红蚂蚁晕头转向的国会辩论：这些比喻到底想说些什么？
-
-*2026-02-24 15:52*
-
-<div align="center"><img src="http://web.archive.org/web/20260815152241im_/https://cassette.sphdigital.com.sg/image/redants/f58141d0f6b0126a8215f162edd27b1443e6c3098aeee0e218227ca45775353c?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>图左的薄脆和上方的酱料，都是七彩鱼生必不可少的配料。</em></p>
-
-图左的薄脆和上方的酱料，都是七彩鱼生必不可少的配料。（联合早报）
-
-2月24日既是大年初八，也是国会辩论财政预算案的第一天。
-
-可能是大家还沉浸在新年气氛的缘故， 七彩鱼生 和 清蒸鲳鱼 这两道美食都在国会大堂中亮相，但它们却令人有些摸不着头脑。
-
-我们从较简单的说起：马西岭—油池集选区议员任梓铭在辩论中，用了大年初七许多人都会“捞起”的七彩鱼生，形容财政预算案如何“描述社会的样子”：
-
-鱼毕竟是鱼生的灵魂，因此任梓铭把鱼比喻作经济基础，“如果鱼不新鲜，其他（配料）再多也无用”
-
-要确保“鱼”的新鲜，就得靠人工智能、企业转型和产业升级等常保新鲜，才能寄望预算案“年年有余”
-
-鱼生中的萝卜和菜丝作为衬底，代表技能和教育，为人们提供安全感
-
-花生和芝麻则代表政府对社会各层面的支持，“不是芝麻小事”
-
-到了这里还算好懂，但接下来就不是这样了：
-
-任梓铭跟着说，酱料代表“我们为先”（按：黄循财总理在预算案演讲和去年的国庆群众大会提到的“以‘我们’为优先（We First）”愿景）的精神。
-
-“每样材料单独是非常普通的，混合在一起，才是年味。财政纪律就是那层薄脆。看似简单，却撑得起整盘结构。”
-
-<div align="center"><img src="http://web.archive.org/web/20260815152241im_/https://cassette.sphdigital.com.sg/image/redants/57eec1e18535c92f0a5ad9a18122dc4672510c7140a11b30cbc475666a7d1232?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>马西岭—油池集选区议员任梓铭。</em></p>
-
-马西岭—油池集选区议员任梓铭。（国会直播视频截图）
-
-人们一般为鱼生淋上酱料和撒上薄脆时，都会扣住酱料的口味和薄脆的金黄色外表，喊出“甜甜蜜蜜”和“黄金满地”这两句吉祥话。
-
-如果说代表“我们为先”的酱料是让社会各界甜蜜相处的润滑剂，大概也说得过去，但通常到最后才“撒满地”的薄脆，能撑起什么结构？
-
-红蚂蚁只好认栽了，想必是自己才疏学浅吧。
-
-任梓铭发言完毕后，另外几名议员起身发言，轮到财政部兼人力部高级政务次长黄伟中发言时，同样一股错愕感又来了。
-
-黄伟中一开始便引述了一句“我们的祖父辈都熟悉的潮州话： ‘卖田卖厝，吃鲳鱼鼻’ ”，借此形容先辈为了让后辈过上更好生活所作出的牺牲。
-
-他跟着指出餐桌上的公鸡碗其实具有双重意义，因为公鸡每天报晓，总是第一个起身，象征 富足源于起早摸黑的辛勤付出 ；而闽南话中，“鸡”（公鸡）与“家”同音，因此 公鸡碗也让人联想到“家” ，提醒人们为家人温饱打拼时，手中握着的，其实是“家”的寄托。
-
-<div align="center"><img src="http://web.archive.org/web/20260815152241im_/https://cassette.sphdigital.com.sg/image/redants/daf6c10319a1c27def1ac933f462d028209650d7c1438b17344d0f2d9c417d40?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>公鸡碗的双重意义，你可曾听说过？</em></p>
-
-公鸡碗的双重意义，你可曾听说过？（联合早报）
-
-但是，公鸡碗却不是本地制造，因为新加坡当年没有制作公鸡碗等瓷器所需的白色瓷土，只有富含铁质的粗糙红土。
-
-然而，正是这片红土，孕育出意志如钢、坚韧不拔的人民。
-
-这里大概是演讲的四分之三了，我们到目前为止可以断定的是： 黄伟中或替他撰写演讲稿的人一定是个接龙游戏的高手，写“串烧”的功力强得很啊！
-
-<div align="center"><img src="http://web.archive.org/web/20260815152241im_/https://cassette.sphdigital.com.sg/image/redants/df18feace29dea79759e9c5d1dc257aa4328fdc2d18b3c993b20609a432919c7?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>财政部兼人力部高级政务次长黄伟中。</em></p>
-
-财政部兼人力部高级政务次长黄伟中。（国会直播视频截图）
-
-他到了此时才进入重点——新加坡人的未雨绸缪，可以从家庭延伸到国家层面：
-
-“我们为一些人口中的‘财政预测精准度不足’（poor fiscal marksmanship）感谢先辈，多亏他们的谨慎和纪律，不将财富挥霍殆尽，我们才得以在冠病疫情期间提取20年的财政盈余。那份谨慎、管理责任和对未雨绸缪的绝对坚持，形成了我国在水井干涸的时候，为我们盛水的龙缸。”
-
-<div align="center"><img src="http://web.archive.org/web/20260815152241im_/https://cassette.sphdigital.com.sg/image/redants/239ada24bd730a6991ccf4b962dda459167f6f186fdeec219fc2d3de559037e3?w=960&q=80&dpr=2&f=webp"></div><p align="center"><em>龙缸也称为咸蛋缸，一些新加坡家庭曾用来盛水冲凉，或栽种植物。</em></p>
-
-龙缸也称为咸蛋缸，一些新加坡家庭曾用来盛水冲凉，或栽种植物。（取自脸书）
-
-黄伟中结束演讲时，还以新加坡人的三个“kia”（闽南语的“怕”），点出新加坡成功之道：
-
-“Kia su”（怕输），因为在意“输”，所以事事提前准备
-
-“Kia si”（怕死），因为珍惜生命，所以重视安全
-
-“Kia bo”（怕没），因为担心不够用，所以努力工作
-
-黄伟中为了体现新加坡人乃至新加坡政府未雨绸缪的决心，带着大家从鲳鱼、公鸡碗、餐桌和泥土绕上好大一圈，中间还穿插方言和马来语俗谚，其实是要阐明新加坡政府的财政理念： 前人种树，后人乘凉 。
-
-姑且不论大家是否真的kia bo，政治人物更担心的，或许是自己要传达的信息让公众tia bo（‘听没’，即听不懂），因为在大家集中力越来越短的今天，只要tia bo，看手机的可以顺手滑开，看电视的也能轻易转台。
-
-因此，虽说比喻以通俗为佳，但易懂还更重要，与其让人晕头转向，不如尝试深入浅出，大家说好吗？
-
-標籤：国会、财政预算案、黄伟中、任梓铭、鱼生、鲳鱼、公鸡碗
 
 
 ---
@@ -2755,12 +2679,6 @@ Elvin 一家会陪他庆祝屠妖节，也会到柔佛探访他的家人；他�
 ### 这些“大吉利是”的农历新年设计　不是年味满满而是恶意漫漫？
 
 *2026-02-16 06:00*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
 
 新闻 这些“大吉利是”的农历新年设计 不是年味满满而是恶意漫漫？
 
@@ -3020,12 +2938,6 @@ AI潜能无限，却须驾驭得当。（商业时报）
 
 *2026-02-12 13:59*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
-
 新闻 将不可能化为可能让梦想成真 新加坡冬奥滑雪选手有总理帮他打Call
 
 陈慧婷
@@ -3125,12 +3037,6 @@ AI潜能无限，却须驾驭得当。（商业时报）
 ### 从Tikam tikam到Happy meal：新加坡一代人有一代人的“盲盒”
 
 *2026-02-11 06:19*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
 
 新闻 从Tikam tikam到Happy meal：新加坡一代人有一代人的“盲盒”
 
@@ -3616,12 +3522,6 @@ AI 假视频 黄循财 新加坡
 
 *2026-02-03 16:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
-
 新闻 拍电影建影视城 搞诈骗就在泰柬边境还原各国警察局
 
 李国豪
@@ -3783,12 +3683,6 @@ AI 假视频 黄循财 新加坡
 ### “钞能力”变弱物价也相近？　新加坡人不再热衷去新山办年货
 
 *2026-02-02 11:33*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
 
 新闻 “钞能力”变弱物价也相近？ 新加坡人不再热衷去新山办年货
 
@@ -4057,3 +3951,83 @@ AI 假视频 黄循财 新加坡
 理工学院也因此不再是“退求其次”的选择，而是一条被更认真考虑、也愈发被看好的发展道路。
 
 理工学院 毕业 就业率 升学
+
+
+---
+### 新加坡扩大承认海外医学院　本地医生究竟有多缺？
+
+*2026-01-27 15:09*
+
+新加坡卫生部及医药理事会今天（27日）宣布，我国将从2月起，扩大承认位于澳大利亚、印度及马来西亚等地的8所海外医学院。
+
+届时，受承认的海外医学院将增至120所，毕业自相关医学院的学生获准在本地行医。
+
+八所新入列的海外医学院包括：
+
+* 澳大利亚阿德莱德卫生学院（Adelaide University, College of Health）
+
+* 印度马尼帕尔高等教育学院附属卡斯图巴医学院（Manipal Academy of Higher Education, Kasturba Medical College）
+
+* 爱尔兰戈尔韦大学医学院（ University of Galway, School of Medicine）
+
+* 马来西亚理科大学医药科学学院（Universiti Sains Malaysia, School of Medical Sciences）
+
+* 巴基斯坦阿迦汗大学医学院（The Aga Khan University Medical College）
+
+* 中国清华大学医学院
+
+* 英国伦敦大学城市圣乔治健康与医药科学学院（City St George’s, University of London, School of Health & Medical Sciences）
+
+* 英国埃克塞特大学健康与生命科学学院（University of Exeter, Faculty of Health and Life Science）
+
+马国理科大学是当地第三所受新加坡医理会承认的海外医学院。（互联网）
+
+随着新加坡社会迈向老龄化，年长者使用医疗服务的需求提高，本地医生数量是否仍足以应付老龄化社会带来的考验，一直是舆论关注焦点。
+
+根据卫生部数据，2024年新加坡共有1万7582名注册医生，换算成医生人口比例，是每1000人有2.9名医生。
+
+人口老龄化势必推高本地的医疗需求。（联合早报）
+
+无论如何，政府过去曾强调， 新加坡的医疗体系是“花更少的钱，达到更好的效果”。
+
+社会政策统筹部长兼卫生部长王乙康在2024年国会拨款委员会辩论卫生部开支预算时曾指出，本地医生与人口比例低于其他发达国家， 并不意味着本地医疗成果较差、可及性和可负担水平较低。
+
+相反的，新加坡人健康寿命预计可达74岁，为全球最高之一，与之相比，美国为66岁，英国为70岁等。
+
+在达到上述成就的过程中，新加坡在医疗方面的支出约占国内生产总值的5%，较大多数发达国家动辄10%以上的比例要来得少。
+
+不过， 这并不意味着新加坡不需要增加包括医生在内的医疗人手，以应付即将到来的“银发海啸”。
+
+王乙康在去年发布的施政方针附录提到，当局将增加急症和社区医院床位，并开设新的综合诊疗所和疗养院，这也意味着，新加坡医疗人力必须在2030年之前增加20%，以应对需求。
+
+本地在全科医疗、内科、老年医学、康复医学等领域尤其面临医生短缺。
+
+因此，新加坡医疗机构向外招人的努力几乎不曾停歇。
+
+去年，一则面向马来西亚医生及医学院毕业生的招聘广告，就因提供相对于马国医院优渥许多的待遇，引起热议，也在马国引发医疗人才外流的讨论。
+
+王乙康当时接受马国媒体专访时，还特别澄清指该起争议应是某家人力中介表现得过于积极所致。
+
+更多和老龄化趋势相关的医疗领域如老年医学、康复医学等尤其缺人。（联合早报）
+
+实际上，这并非新加坡首次更新受承认海外医学院名单。
+
+由于医生人手不断从公共医疗机构流失到私人医院，新加坡从2003年起开始检讨受承认的海外医学院，受承认的海外医学院经多轮检讨后显著增加，从2002年的24所，一度剧增至2019年的160所。
+
+然而到了2020年，卫生部大幅缩减受承认的海外医学文凭，从160所锐减至103所。
+
+当时，卫生部解释，大幅缩减受承认的海外医学院，是为了确保通过海外培训的医生素质能够达到所需水平， 加上本地培训的医生人数也有所增加，因此无须引进过多外来医生。
+
+目前，新加坡共有三所医学院——国大杨潞龄医学院、杜克－国大医学院及南大李光前医学院。
+
+这三所医学院每年可培养出550名医生。
+
+政府再度扩大受承认的海外医学院名单，或许从侧面显示出医疗需求的增加，可能已不足以仅仅依靠本土培养的医生支撑。
+
+不难想象，部分国人会担忧毕业自海外医学院的医生，是否能无缝接轨，融入本地的医疗体系。
+
+对此，医理会的“品质把关”，包括考量学校在国际上的排名、授课语言是否与本地医疗体系接轨（即以英语授课），以及这些医学院毕业生的实际行医表现就显得至关重要。
+
+同时，质疑者也不该忘记，海外医学生毕业的医生，不尽然是外国人，受承认的海外医学院数量增加，也能确保本地有志从医的年轻人能有更多深造的选择，毕业后返乡为本地医疗体系尽一份力。
+
+新加坡 医疗体系 医生 海外 医学院 老龄化

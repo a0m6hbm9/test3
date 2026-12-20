@@ -124,6 +124,26 @@
 
 
 ---
+### 澳門特區成立二十七周年升旗儀式舉行
+
+*2026-12-20 13:29｜澳廣視 TDM（澳門廣播電視）*
+
+特區政府早上在金蓮花廣場舉行升旗儀式，慶祝澳門特別行政區成立二十七周年。治安警察局護旗隊及保安範疇儀仗隊，首次在慶祝澳門特區成立周年升旗儀式上採用中式隊列步操，不少市民和旅客特意到場觀看。
+
+國歌奏起、全場肅立，國旗和區旗徐徐升起。特區政府在金蓮花廣場舉行升旗儀式，慶祝澳門特別行政區成立二十七周年。行政長官岑浩輝、中聯辦主任鄭新聰、外交部駐澳特派員公署特派員卞立新、解放軍駐澳部隊司令員陳文勝、立法會主席張永春等約670人出席。本次亦是保安部隊及保安部門自全面推行中式隊列步操以來，中式步操首次亮相澳門特區成立紀念日的升旗儀式，吸引不少市民和旅客到場觀看。
+
+吳小朋友：“（為甚麼專程過來？）為了看升旗。（甚麼最吸引你？）銀樂隊。”
+
+市民歐小姐：“剛才升旗的時候，一開始保安部隊出隊形的時候，感覺很壯觀，十分整齊，肯定是訓練了很多次。”
+
+大學生黃同學：“我們差不多早上6時半過來，過來以後，本來我們看電視直播，以前說可以在廊橋那裡看，今年就在這邊看，我覺得視野挺好的。看一下澳門威武雄壯的護旗隊、警察的風采，以及市民愛國愛澳的熱情。”
+
+旅客董先生：“澳門回歸27周年，因為從小的時候在書本中看過（升旗），從來沒有親身來到澳門參加回歸升旗儀式，我也是第一次來澳門，心情是非常激動。中式步操我個人覺得還是非常漂亮。”
+
+亦有旅客表示，首次到現場觀看升旗儀式，認為很有意義。
+
+
+---
 ### 岑浩輝下午赴京述職 冀與在京澳生會面
 
 *2026-12-20 13:28｜澳廣視 TDM（澳門廣播電視）*
@@ -142,7 +162,7 @@
 
 *2026-12-14 14:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/95c71bfb93f333d58f144f04458a8556.png"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F95c71bfb93f333d58f144f04458a8556.png&q=75"></div>
 
 係瞓唔好定情緒警號？打破標籤快求助！
 
@@ -159,6 +179,20 @@
 *2026-12-20 12:33｜澳廣視 TDM（澳門廣播電視）*
 
 氣象局表示，截至中午12時，大潭山氣象監測站錄得最低氣溫為攝氏8度，是今年入冬以來最低氣溫，預料未來兩日天氣持續寒冷，呼籲市民適當添衣，注意保暖。
+
+
+---
+### 孟加拉當局與前總理支持者衝突至少7死
+
+*2026-12-20 18:16｜澳廣視 TDM（澳門廣播電視）*
+
+南亞國家孟加拉安全部隊與流亡前總理哈西娜的支持者，發生衝突，據報造成至少七人死亡、逾六十人受傷，據報有多名傷者中槍。
+
+孟加拉前總理哈西娜的支持者當地周六，在中部馬達里布爾縣及鄰近的戈巴爾甘傑縣、即哈西娜家鄉，封鎖連接首都達卡的橋樑或公路，聲援目前流亡印度，並計劃回國的哈西娜；支持者亦向到現場試圖驅散人群的警察及安全部隊，投擲石塊。據當地傳媒報道，安全部隊曾開槍驅散，造成傷亡。
+
+哈西娜2024年8月，在學生領導的反政府示威活動中下台，結束長達十五年的執政後，離開孟加拉，流亡至印度。去年孟加拉法院在哈西娜缺席情況下進行審判，裁定她要為下令對學生抗議活動進行暴力鎮壓負責，判處她死刑，哈西娜否認指控。
+
+上月底哈西娜宣布，計劃在12月結束流亡生涯回國，但孟加拉當局拒絕向她發出新護照，並要求印度引渡她，令當地緊張局勢升級，多地的哈西娜支持者與當局人員不時爆發流血衝突。
 
 
 ---
@@ -254,7 +288,7 @@
 
 *2026-12-20 16:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/cc29aaca89aa57261ccaa256ed713f0c.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcc29aaca89aa57261ccaa256ed713f0c.jpg&q=75"></div>
 
 (澳門電台消息) 營運日本大型連鎖折扣店“唐吉訶德 (Donki)”等店鋪的企業公布，由於集團的電子錢包“majica”伺服器遭未經授權存取，逾 74.8萬條顧客資料外洩，當中包括信用卡、護照及銀行帳戶。
 
@@ -284,7 +318,7 @@
 
 *2026-12-20 16:16｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/e9b13f0677ade523a405c93dd215f9b1.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe9b13f0677ade523a405c93dd215f9b1.jpg&q=75"></div>
 
 (澳門電台消息) 世衛組織發布公報表示，經評估，近期印度南部特倫甘納邦發生的尼帕病毒疫情，對全球公共衛生造成的風險為低。
 
@@ -298,21 +332,21 @@
 
 *2026-12-20 16:00｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/f189689cbd92a6ccb3d32ce65b652eba.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff189689cbd92a6ccb3d32ce65b652eba.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/65f50da1b9647bef74904c143ec7e36a.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F65f50da1b9647bef74904c143ec7e36a.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/4475531c910001ab410c575f691d7ff8.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4475531c910001ab410c575f691d7ff8.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/9ec984a61d4350e5e7abe2dfcd51fbfd.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9ec984a61d4350e5e7abe2dfcd51fbfd.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/c6632571c63ba79d913946d8e6dfcc78.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc6632571c63ba79d913946d8e6dfcc78.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/648d77e6b46d5144ee0c5cf588ef5350.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F648d77e6b46d5144ee0c5cf588ef5350.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/7502b825a68ffaa198ecced2c5329ae9.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7502b825a68ffaa198ecced2c5329ae9.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/6a3a33b8b42747993c80999f94470b8f.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6a3a33b8b42747993c80999f94470b8f.jpg&q=75"></div>
 
 (澳門電台消息) 澳門青年展藝協會舉行繪畫比賽和青少年音樂比賽頒獎禮，同場並設文藝匯演，慶祝澳門回歸祖國 27周年。
 
@@ -326,7 +360,7 @@
 
 *2026-12-20 15:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/1564ef38f64cd88c757694372476831a.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1564ef38f64cd88c757694372476831a.jpg&q=75"></div>
 
 (澳門電台消息) 國家安全部表示，有網絡攻擊者近日利用網站優化平台 Optimizely的漏洞，向 178間機構的官網注入惡意代碼，涉及的機構包括 BBC、CNN、滙豐銀行、Zoom和宜家家居等，覆蓋金融、科技、零售及傳媒等行業。
 
@@ -340,11 +374,11 @@
 
 *2026-12-20 15:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/b9744c71769171e8d55cbcc5c0f29a0a.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9744c71769171e8d55cbcc5c0f29a0a.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/6cbcf697a737f9558cc7acd98a39ce89.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6cbcf697a737f9558cc7acd98a39ce89.jpg&q=65"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/ef3ae6b72c24dd545929c5f664475146.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fef3ae6b72c24dd545929c5f664475146.jpg&q=75"></div>
 
 (澳門電台消息) 港珠澳大橋海關連續截獲 2宗香港單牌車司機違規攜帶活體龜入境內地，共查獲 20隻卡羅萊納箱龜，總重6.6公斤。
 
@@ -396,7 +430,7 @@
 
 *2026-12-20 14:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/402a870ba7a45a46143666a261238edd.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F402a870ba7a45a46143666a261238edd.jpg&q=75"></div>
 
 (澳門電台消息) 澳洲內政部表示，正處理一宗網絡事故，影響少量非核心網上服務。
 
@@ -426,13 +460,13 @@
 
 *2026-12-20 13:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/3a76c6463db22a06edbfc905fe0f24ed.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3a76c6463db22a06edbfc905fe0f24ed.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/87bd9657d343fb2dacdc25b45b162a8f.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F87bd9657d343fb2dacdc25b45b162a8f.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/cce7e18bfc195062b028cae900e5be46.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcce7e18bfc195062b028cae900e5be46.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/77177f5431329002ad3286159ff3ddf3.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F77177f5431329002ad3286159ff3ddf3.jpg&q=75"></div>
 
 (澳門電台消息) 西甲，巴塞隆拿憑拉菲拿梅開二度，主場 3:0擊敗皇家蘇斯達，賽後 18戰積 51分穩居榜首，領先次席踢少一場的皇家馬德里 11分。西維爾主場 4球淨勝桑坦德。
 
@@ -530,7 +564,7 @@
 
 *2026-12-20 13:16｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/612a159db4725716a616ca7637fbfbc8.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F612a159db4725716a616ca7637fbfbc8.jpg&q=75"></div>
 
 (澳門電台消息) 以色列特拉維夫抗議新政府的示威擴大，並觸發警民衝突，警方稱，拘捕逾 20人，至少 29名警員受傷。前總理內塔尼亞胡呼籲支持者持續抗爭，直至推翻新政府。
 
@@ -560,7 +594,7 @@
 
 *2026-12-20 13:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/23107769dcd44f8d1ced48dfbf2299fc.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F23107769dcd44f8d1ced48dfbf2299fc.jpg&q=75"></div>
 
 (澳門電台消息) 市政署正分階段分批重整台山及青洲區 8個休憩區。市政署表示，今年(2026年) 6月完成組織架構重整後，調整區內部分休憩區重整優化工作安排，其中台山平民新邨休憩區轉由公共建設局負責設計及建造。
 
@@ -588,11 +622,11 @@
 
 *2026-12-20 12:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/9b5f57e0a3c0e3f9f4f482ce5a234ba8.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9b5f57e0a3c0e3f9f4f482ce5a234ba8.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/2ee81d5d8f505c2618a36ab739bbc81f.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2ee81d5d8f505c2618a36ab739bbc81f.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/7eaf3bdcfd3e7267a9a9b23aefad73f6.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7eaf3bdcfd3e7267a9a9b23aefad73f6.jpg&q=75"></div>
 
 (澳門電台消息) 粵澳國際產業融合發展青創基地成立 5周年暨澳門電子商務節啟動禮、以及澳門南沙特色產品嘉年華，在廣州南沙舉行。主辦方表示，嘉年華活動旨在促進澳門與內地消費聯動，支持港澳青年創新創業。
 
@@ -606,9 +640,9 @@
 
 *2026-12-20 11:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/2661319b5f40ec5e2158dd93a434f82c.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2661319b5f40ec5e2158dd93a434f82c.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/639b2700503133a8b6463b35cba45e09.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F639b2700503133a8b6463b35cba45e09.jpg&q=75"></div>
 
 (澳門電台消息) 行政長官岑浩輝在中共二十屆五中全會精神宣講會上指出，要主動把握發展機遇，推動經濟適度多元可持續發展。
 
@@ -622,7 +656,7 @@
 
 *2026-12-20 11:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/2bf7b7511a3e071cce1f439ce9c3fe55.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2bf7b7511a3e071cce1f439ce9c3fe55.jpg&q=75"></div>
 
 (澳門電台消息) 今日(20日)是澳門回歸紀念日，治安警公布，截至上午 11時，本澳各口岸共錄得 16.8萬人次出入境，當中 8.9萬人次入境，7.9萬人次出境，主要經關閘口岸、青茂口岸、港珠澳大橋口岸通關。
 
@@ -658,17 +692,17 @@
 
 *2026-12-20 11:34｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/8f7b49d40990f5619dd6d70afde40e78.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8f7b49d40990f5619dd6d70afde40e78.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/2e5ec6d6fe6d5efdb1d40baca6ff1b54.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2e5ec6d6fe6d5efdb1d40baca6ff1b54.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/e14c13dad6d9d4590e4a7ca3965c70d1.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe14c13dad6d9d4590e4a7ca3965c70d1.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/fb4b41304ad58a2640986130baedc767.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffb4b41304ad58a2640986130baedc767.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/e9c4e24baa904c8833e77674e3b12fd7.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe9c4e24baa904c8833e77674e3b12fd7.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/c2d77e1a3f7d4fb43950d6dace8ec916.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc2d77e1a3f7d4fb43950d6dace8ec916.jpg&q=75"></div>
 
 (澳門電台消息) 特區政府邀請第 20屆亞運會獲獎澳門運動員及第 48屆世界技能大賽澳門獲獎選手，參與澳門特區成立 27周年升旗儀式和慶祝酒會。行政長官岑浩輝在酒會後與運動員及選手交流。
 
@@ -684,7 +718,7 @@
 
 *2026-12-20 11:24｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/d09108c32b7426554aaa89c51178c99b.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd09108c32b7426554aaa89c51178c99b.jpg&q=75"></div>
 
 (澳門電台消息) 黑海 3艘商船日前遇襲起火。羅馬尼亞總統達恩指責是俄羅斯從克里米亞發射無人機“侵略”商船，又稱連日遭無人機侵犯領空，其中 1架被軍方 F-16戰機擊落。
 
@@ -698,7 +732,7 @@
 
 *2026-12-20 10:48｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/eb5c05e191ffceaf82727766dd7bfbcb.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feb5c05e191ffceaf82727766dd7bfbcb.jpg&q=75"></div>
 
 (澳門電台消息) 行政長官岑浩輝在慶祝特區成立 27周年酒會後受訪時表示，今日(20日)下午將按照規劃前往北京向國家領導人述職，主要是匯報特區政府過去一年經濟工作狀況，以及現時政治、經濟、社會各方面情況。
 
@@ -710,7 +744,7 @@
 
 *2026-12-20 10:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/6662f0d6e5ceefbc4b09051c80c94dbf.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6662f0d6e5ceefbc4b09051c80c94dbf.jpg&q=75"></div>
 
 (澳門電台消息) 沙特主導的多國聯軍發言人馬利基當地週六 (19日) 表示，打擊也門胡塞武裝控制的拉斯伊薩港，並稱有 3艘船隻違反聯合國核查和檢查機制，未經許可進入也門領海，聯軍會對有任何類似行為的船隻採取行動。
 
@@ -724,9 +758,9 @@
 
 *2026-12-20 10:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/1adf6e4f1b54d32dadde6dda05b87291.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1adf6e4f1b54d32dadde6dda05b87291.jpg&q=75"></div>
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/4a40a94cfa30a5eb8afff7358efbad7b.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4a40a94cfa30a5eb8afff7358efbad7b.jpg&q=75"></div>
 
 (澳門電台消息) 氣象局今日(20日) 起於官方網站及“澳門天氣”流動應用程式，新增顯示橫琴深合區 7個氣象監測站的實時氣象數據。
 
@@ -781,29 +815,3 @@
 酒店旅業商會會長張健中：“旅遊功績勳章是表彰在推動和發展澳門旅遊業方面有重要貢獻人士或實體。兩家餐廳同時獲獎，向外界傳遞了一個清晰信號，美食不僅是澳門旅遊的重要主題，更是澳門作為世界旅遊休閒中心的核心吸引力之一。”
 
 張健中又表示，面對“美食之都”十周年與中餐申遺成功帶來的新機遇，業界將繼續團結，配合特區政府施政方向，深化“旅遊+美食”的融合實踐。
-
-
----
-### 金正恩三中全會講話闡述明年工作方向
-
-*2026-12-20 10:28｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/92348c0c92d2467fa73e294c31a90b66.jpg"></div>
-
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/7c323913309569582d361ac050e44a00.jpg"></div>
-
-(澳門電台消息) 朝鮮勞動黨第九屆三中全會展開第二天議程，領袖金正恩發表重要講話，闡述明年 (2027年) 工作方向，未有提及軍事和外交政策。
-
-朝中社報道，金正恩週六 (19日) 在講話中要求確保執行能力和潛力，更快更可靠地推動朝鮮前進，並透過貫徹落實勞動黨的路線，保證黨和國家全面發展，充分發揮社會主義制度優勢。報道稱，金正恩的講話提出現階段政治方針，為實現朝鮮同步、均衡發展的短中長期目標提供堅實保障。 (何嘉敏 鄭婉英)
-
-
----
-### 金正恩於勞動黨九屆三中全會發表講話未提軍事
-
-*2026-12-20 10:27｜澳廣視 TDM（澳門廣播電視）*
-
-朝鮮領袖金正恩在勞動黨第九屆中央委員會第三次全會發表重要講話，提及明年工作方向，敦促全黨建立能力與潛力，以實現更快速發展。金正恩未有在講話中提及軍事和外交政策。
-
-朝中社報道，朝鮮勞動黨第九屆中央委員會第三次全會昨日舉行第二日會議，領袖金正恩在會上發表講話，提及明年工作方向，敦促全黨建立能力與潛力，以實現更快速發展，又指透過新時代黨紀律建設路線，推動黨和國家發展，鞏固社會主義制度優勢等。金正恩指，當前階段的政治方針將為實現全國均衡發展的短、中、長期目標提供堅實保障。金正恩未有在這次講話中提及軍事和外交政策。
-
-報道又指，全會決定組成國家預算審議小組，審核本年度預算執行情況和下年度預算案。

@@ -96,7 +96,7 @@ It goes on to say, "In this golden era of the US-Japan Alliance, our commitment 
 
 *2026-12-20 15:00*
 
-<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261220de94574_E0000293456_L.jpg"></div>
+<div align="center"><img src="https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261220de94574_E0000294070_L.jpg"></div>
 
 The World Artificial Intelligence Cooperation Organization, or WAICO, has officially begun operations. It is an international body for AI. Its establishment was spearheaded by China.
 

@@ -126,41 +126,11 @@
 
 
 ---
-### 沈桂贤：砂加大教育投入 培育新一代人才
-
-*2026-12-19 09:48｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.24.30-PM-1.jpeg&q=75"></div>
-
-（古晋19日讯）砂政府持续重视教育发展，通过提供教育拨款、推动数码教育及落实免费高等教育计划，减轻家庭教育负担，同时培育具备专业知识、文化素养及国际视野的新一代人才。
-
-砂副总理拿督阿玛沈桂贤指出，砂政府于2026年继续拨款1200万令吉予全砂华小，以改善学校设施、学习环境及教学条件。
-
-与此同时，砂政府也积极推动数码教育，今年拨款500万令吉，为全砂超过350间华小课室安装智能白板，让学生能够接触更现代化及更具互动性的教学方式。
-
-他今日在2026年“中华文化大乐园——砂拉越古晋假期营”闭营仪式上致辞时，如是表示。由于他本人不克出席，因此讲稿由砂总理政治秘书许德婉代读。
-
-在高等教育方面，他指出，砂政府从今年起落实砂免费高等教育计划（FTES），为符合资格的砂子民在指定大学修读指定学士课程提供免学费机会。
-
-有关计划涵盖斯威本科技大学砂分校、科廷大学、砂科技大学及i-CATS大学学院。
-
-他希望通过这些教育政策，减轻家庭经济负担，让更多砂年轻人有机会接受高等教育，发挥自身潜能，为砂未来发展作出贡献。
-
-另一方面，沈桂贤强调，教育不仅是传授知识，也包括培养品格、价值观、文化认同及尊重他人的精神。
-
-他说，砂是一个多元种族、多元宗教及多元文化的社会，不同文化不应成为彼此之间的隔阂，而应成为促进理解、尊重、团结与和谐的桥梁。
-
-他鼓励学生在学习新知识及掌握科技的同时，也应珍惜自身的语言、文化及传统，并尊重和欣赏其他民族的文化。
-
-他也寄语年轻一代，无论未来到何处求学、工作或发展，都不要忘记砂这个家，并期盼他们带着知识、经验及能力回乡，共同参与砂的发展。
-
-
----
 ### Impian bergelar pelakon dorong orang ramai cuba nasib sertai uji bakat Gerak Khas 2.0
 
 *2026-12-19 12:30｜更新：2026-12-20 04:48｜Ali Toupan Rajalee*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZFrTFCJn90w%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i.ytimg.com/vi/ZFrTFCJn90w/hqdefault.jpg"></div>
 
 KUALA LUMPUR, 19 Dis: Peluang membintangi drama bersiri popular Gerak Khas 2.0 menjadi tarikan kepada peserta daripada pelbagai latar belakang yang hadir mencuba nasib pada uji bakat di Pusat Dagangan Dunia Kuala Lumpur (WTCKL), hari ini.
 
@@ -196,83 +166,119 @@ Untuk rekod, sebanyak 4,376 penyertaan diterima bagi merebut peluang membintangi
 
 
 ---
-### Pemegang TOL di Lawas diingatkan tidak jual lot tanah
+### Pembinaan surau Kampung Ladang Baru Lawas memasuki fasa dua
 
-*2026-12-19 09:34｜TVS*
+*2026-12-19 13:45｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-LAWAS-AFAZ-AWANGTENGAH-01.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-LAWAS-AFAZ-AWANGTENGAH-01-1.jpg&q=75"></div>
 
-LAWAS, 19 Dis: Pemegang Lesen Pendudukan Sementara (TOL) diingatkan supaya tidak menjual lot tanah untuk mengaut keuntungan jangka pendek kerana urus niaga tanpa kelulusan pihak berkuasa tidak akan diiktiraf.
+LAWAS, 19 Dis: Fasa kedua pembinaan surau Kampung Ladang Baru, Lawas yang melibatkan kerja-kerja pembangunan tanah dan penyediaan infrastruktur asas dijangka mengambil masa sehingga Januari tahun depan untuk disiapkan.
 
-Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan berkata, kerajaan tidak membenarkan amalan itu, malah pembeli berisiko kehilangan wang kerana urus niaga berkenaan tidak memberikan hak pemilikan sah ke atas tanah terbabit.
+Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan berkata projek berkenaan merupakan sebahagian daripada usaha menyediakan kemudahan lebih selesa dan lengkap bagi memenuhi keperluan masyarakat setempat.
 
-“Saya cakap terus terang. Kalau ada yang mahu menjual TOL untuk mengambil keuntungan jangka pendek, kita tidak akan benarkan,” katanya.
+Menurut beliau, apabila siap kelak, surau itu mampu menampung kira-kira 400 jemaah pada satu-satu masa, selain beberapa kemudahan sokongan lain.
 
-Beliau berkata demikian ketika berucap pada Majlis Penyampaian Bantuan Pendidikan DUN Bukit Sari, Penyampaian TOL Skim Pembesaran Kampung dan Skim Penempatan Semula serta Sumbangan Pra-Krismas Daerah Lawas di Pusat Pentadbiran Kerajaan Sarawak (IAC) Lawas di sini, hari ini.
+“Pelaksanaannya akan dibuat secara berperingkat mengikut keperluan. Kawasan ini juga agak luas, iaitu lebih daripada satu ekar dan kita turut mencadangkan pembinaan sebuah dewan bagi kemudahan masyarakat setempat,” katanya ketika ditemui pada Lawatan Ke Tapak Projek Surau Kampung Ladang Baru di sini, hari ini.
 
-Awang Tengah berkata, individu yang didapati menjual lot TOL juga tidak akan diberi peluang mendapatkan lot baharu pada masa hadapan.
+Beliau berkata, fasa kedua projek itu sepatutnya disiapkan pada Ogos lalu, namun berdepan masalah teknikal dan masa tambahan diberikan bagi memastikan projek berkenaan dapat diselesaikan dalam tempoh ditetapkan.
 
-Bagaimanapun, katanya, pertukaran nama pemegang TOL boleh dipertimbangkan dalam keadaan tertentu, khususnya membabitkan penyerahan kepada anak atau ahli keluarga atas faktor kemampuan dan keperluan keluarga.
+Katanya, pembangunan fasa ketiga pula akan melibatkan pembinaan bilik pejabat dan kemudahan tambahan bersesuaian dengan keperluan pengurusan serta operasi surau berkenaan dan dijangka bermula awal tahun depan.
 
-“Kalau ada keperluan menyerahkan kepada anak atau ahli keluarga, buat permohonan kepada Jabatan Tanah dan Survei. Hanya apabila diluluskan barulah pertukaran itu boleh dibuat,” katanya.
-
-
----
-### Pelatih CENTEXS ditawar kerja sebelum tamat latihan
-
-*2026-12-19 10:01｜TVS*
-
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-LAWAS-AFAZ-AWANGTENGAH-02.jpg"></div>
-
-LAWAS, 19 Dis: Sebahagian pelatih Pusat Kecemerlangan Teknologi Sarawak (CENTEXS) mendapat tawaran pekerjaan daripada syarikat swasta sebelum menamatkan latihan, malah ada yang memperoleh gaji melebihi RM10,000 sebulan dalam sektor minyak dan gas.
-
-Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan, berkata kejayaan itu membuktikan pendidikan berasaskan kemahiran mampu membuka peluang kerjaya dengan pendapatan lumayan, termasuk kepada mereka yang hanya memiliki kelulusan menengah rendah dan Sijil Pelajaran Malaysia (SPM).
-
-“Ini membuktikan betapa pentingnya kita memberi penekanan kepada pendidikan dan kemahiran,” katanya ketika berucap pada Majlis Penyampaian Bantuan Pendidikan Dewan Undangan Negeri (DUN) Bukit Sari, Penyampaian Lesen Pendudukan Sementara (TOL) Skim Pembesaran Kampung dan Skim Penempatan Semula serta Sumbangan Pra-Krismas Daerah Lawas di Pusat Pentadbiran Kerajaan Sarawak (IAC) Lawas di sini, hari ini.
-
-Awang Tengah berkata, Pendidikan dan Latihan Teknikal dan Vokasional (TVET) mampu menyediakan laluan kerjaya lebih baik kepada anak tempatan tanpa bergantung sepenuhnya kepada kelulusan akademik tinggi.
-
-Katanya, pelatih CENTEXS di Lawas turut menikmati kemudahan elaun yang disediakan kerajaan Sarawak sepanjang tempoh latihan, termasuk bagi kursus jangka pendek selama enam bulan.
-
-Selain itu, katanya, terdapat bekas pelatih yang memperoleh pendapatan antara RM5,000 hingga RM6,000 sebulan, manakala tawaran pekerjaan dengan gaji melebihi RM2,000 sebulan juga lazim diterima.
-
-Sehubungan itu, beliau berkata, kerajaan Sarawak akan terus memberi penekanan kepada pembangunan pendidikan dan kemahiran bagi melahirkan lebih ramai tenaga kerja tempatan yang memenuhi keperluan industri, sekali gus meningkatkan taraf hidup keluarga.
-
-Katanya, pendidikan bukan sahaja membuka peluang mendapatkan pekerjaan dengan pendapatan lebih baik, malah membolehkan masyarakat menceburi bidang perniagaan dan perusahaan bagi meningkatkan pendapatan keluarga.
-
-Beliau berkata, perubahan landskap ekonomi semasa turut menuntut masyarakat melengkapkan diri dengan pendidikan dan kemahiran bersesuaian bagi merebut peluang ekonomi yang tersedia.
+Sebelum ini fasa pertama projek itu melibatkan pembangunan tanah dan penyediaan infrastruktur asas dan merupakan projek di bawah Program Tranformasi Luar Bandar (RTP).
 
 
 ---
-### 中华文化大乐园首进砂 逾300名学子体验传统文化
+### Lebih 4,000 mohon sertai uji bakat Gerak Khas 2.0
 
-*2026-12-19 10:20｜更新：2026-12-19 10:22｜Siaw Yan*
+*2026-12-19 10:47｜更新：2026-12-20 04:49｜Ali Toupan Rajalee*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-19-at-5.24.24-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i.ytimg.com/vi/XtmhU_SCvyw/hqdefault.jpg"></div>
 
-（古晋19日讯）为期12天的2026年“中华文化大乐园——砂拉越古晋假期营”今日圆满落幕，来自晋汉连省26所华小的逾300名学生，通过多元文化课程，深入认识中华传统文化，感受传统艺术的魅力。
+KUALA LUMPUR, 19 Dis: Lebih 4,000 permohonan diterima bagi sesi uji bakat Gerak Khas 2.0 musim kedua, namun hanya kira-kira 1,400 peserta terpilih untuk menghadiri proses pemilihan berkenaan.
 
-晋汉连省津贴华小董联会主席兼大会筹委会主席拿督蔡文铎表示，这是“中华文化大乐园”首次走进砂，对砂华文教育及中华文化传承具有深远意义。
+Pengarah dan penerbit, Datuk Yusof Haslam berkata, penilaian awal mendapati hampir separuh daripada peserta yang hadir mempunyai kebolehan dalam bidang lakonan, malah terdapat beberapa individu yang menunjukkan potensi luar biasa.
 
-他指出，来自中国江西的12名导师，在过去12天通过书法、国画、剪纸、武术、舞蹈及戏曲等丰富多彩的课程，让学生在学习与体验中认识、欣赏及热爱中华文化。
+“Saya nampak ini perkembangan yang sihat. Ramai sebenarnya yang mahu menjadi pelakon.
 
-“短短12天的时间，或许无法培养出一名书法家、画家或艺术家，却可能启发一个孩子一辈子的兴趣，甚至影响其未来的人生发展方向。”
+“Saya ucapkan terima kasih kepada TVS kerana membuka peluang kepada anak-anak muda dan pelakon baharu,” katanya kepada TVS pada sesi uji bakat berkenaan yang berlangsung di Pusat Dagangan Dunia Kuala Lumpur, (PWTC) di sini, hari ini.
 
-蔡文铎今日在2026年“中华文化大乐园——砂古晋假期营”闭营礼上致辞时，如是表示。
+Menurutnya, industri seni tempatan memerlukan lebih ramai pelakon baharu sebagai pelapis untuk mengisi pelbagai watak dalam penerbitan drama dan filem.
 
-他指出，砂拉越是一个多元民族、多元文化及多元宗教和谐共处的社会，文化传承与国民团结并不相悖，反而能够相辅相成。
+“Kita perlu ada pelakon baharu untuk mengisi ruang dalam drama-drama televisyen. Kalau tidak, kita akan terus menggunakan wajah yang sama dan keadaan itu boleh menjemukan penonton,” katanya.
 
-他也感谢砂政府长期以来尊重及鼓励各族群学习母语、传承自身文化，并以实际行动支持华文教育的发展。
+Mengulas pendekatan mencungkil bakat baharu, Yusof berkata, peserta tidak semestinya memerlukan latihan dalam tempoh yang panjang kerana kebolehan mereka boleh digilap menerusi bimbingan di lokasi penggambaran.
 
-蔡文铎强调，中华文化的传承不仅在于传统艺术与才艺，更包括孝亲敬老、尊师重道、诚实守信及知恩图报等传统美德。
+Beliau berharap inisiatif itu dapat diteruskan kerana usaha mengenal pasti bakat baharu bukan sahaja membuka peluang kepada generasi muda, malah turut menyumbang kepada perkembangan industri filem dan televisyen tempatan. – TVS
 
-他鼓励营员将所学的知识与才艺带回家庭及校园，与家人和同学分享，同时将中华文化所蕴含的优良美德落实在日常生活中。
 
-此外，他希望此次活动能够成为中国江西与砂深化教育及文化交流的新起点，并期盼未来“中华文化大乐园”能够持续在砂举办，进一步拓展至诗巫、美里、民都鲁及其他地区，让更多学生参与及受惠。
+---
+### Malaysia juara keseluruhan AUG 2026, raih 75 pingat emas
 
-“我们希望这是第一次，但绝对不会是最后一次。大乐园虽有闭营之日，文化的传承却永无止境。”
+*2026-12-19 10:40｜Bernama*
 
-此次活动由中国江西九江学院主办，大马华校教师会总会承办，并由晋汉连省津贴华小董联会及晋汉连省华小教师会携手协办，旨在促进教育与文化交流，推动中华文化薪火相传。
+<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-BERNAMA-AUG2026-JUARA.jpg"></div>
+
+Kuala Lumpur, 19 Dis: Kontinjen negara menutup kempen Sukan Universiti ASEAN (AUG) 2026 dengan cemerlang apabila muncul juara keseluruhan selepas meraih 75 pingat emas sekali gus melepasi sasaran awal 55 emas.
+
+Kejayaan itu turut menyaksikan kontinjen negara mengutip 73 perak dan 49 gangsa, mengatasi pencapaian 38 pingat emas pada edisi 2024 di Surabaya-Malang yang menyaksikan Malaysia menduduki tempat ketiga.
+
+Ketua Setiausaha Kementerian Pendidikan Tinggi Datuk Aminuddin Hassim berkata pencapaian berkenaan tidak hadir dengan mudah, sebaliknya hasil perancangan serta kerjasama erat semua pihak yang terbabit dalam pembangunan atlet.
+
+Beliau berkata sumbangan jurulatih, pengurus pasukan, kakitangan sains sukan dan pihak universiti antara faktor penting yang membantu kontinjen negara mencapai sasaran ditetapkan.
+
+“Kejayaan ini terhasil daripada usaha gigih ramai pihak sejak dari awal lagi. Jurulatih, pengurus pasukan, kakitangan sains sukan dan pihak universiti semuanya memainkan peranan yang sangat penting,” katanya pada ucapan penutupan AUG 2026 di Dewan Tungku Canselor Universiti Malaya di sini hari ini.
+
+Beliau turut mengingatkan atlet supaya tidak berasa selesa dengan pencapaian diraih, sebaliknya terus membaiki kelemahan bagi memastikan prestasi dapat dikekalkan pada kejohanan akan datang.
+
+“Kepada para atlet Malaysia, perjalanan anda tidak terhenti di sini pada hari ini. Manfaatkanlah segala pengajaran ini sebaik mungkin dalam persediaan menghadapi kejohanan-kejohanan akan datang, termasuk Sukan Universiti Dunia 2027 di Korea Selatan,” katanya.
+
+Pada temasya berprestij itu, antara atlet menyerlah ialah perenang negara Khiew Hoe Yean yang mengumpul lima pingat emas antaranya menerusi acara 400 meter (m) dan 1,500m gaya bebas lelaki, selain membantu kuartet negara menjuarai acara 4x200m gaya bebas lelaki.
+
+Lebih manis, Hoe Yean turut memperbaharui rekod kejohanan dalam acara 400m gaya bebas dengan catatan 3 minit 54.45 saat (s), memadam rekod terdahulu 3:55.02s milik rakan senegara Welson Sim Wee Sheng yang dilakukan pada edisi 2018.
+
+Beliau kemudian sekali lagi mencipta rekod kejohanan dalam acara 1,500m gaya bebas lelaki menerusi catatan 15:37.80s, yang memadam rekod 15:40.48s milik Prawira Aflah Fadlan dari Indonesia pada 2018.
+
+Rakan sepasukan, Chong Xin Lin turut mencuri tumpuan apabila memperbaharui rekod kebangsaan acara 50m kuak lentang wanita dengan catatan 29.22s, mengatasi rekod peribadinya 29.32s yang dilakukan di Singapura pada 2024, meskipun terpaksa berpuas hati dengan pingat perak.
+
+Di gelanggang olahraga, Sadat Marzuqi Ajisan meneruskan kecemerlangannya apabila mempertahankan pingat emas lontar tukul besi lelaki dengan catatan 60.99m, memperbaharui rekod kejohanan miliknya sendiri iaitu 56.00m yang dilakukan pada AUG 2022.
+
+Sementara itu, Jonah Chang Rigan turut mencipta sejarah tersendiri apabila memenangi emas lontar peluru lelaki dengan catatan 17.36m seterusnya memadam rekod kejohanan terdahulu milik atlet Thailand, Boonlap Eakkarin.
+
+Danish Iftikhar Muhammad Roslee pula antara bintang olahraga melengkapkan hatrik emas menerusi acara 100m, 200m dan 4x100m lelaki bagi membuktikan potensinya sebagai antara pelari pecut yang perlu diberi perhatian.
+
+Skuad olahraga negara turut menyumbang tujuh pingat emas menerusi beberapa acara lain, termasuk kemenangan Daren Nair dalam acara 3,000m lari berhalangan lelaki serta kejayaan kuartet wanita dalam acara 4x400m. – TVS
+
+
+---
+### Jana gambar individu, hasil kandungan melampau guna AI kesalahan di bawah Akta Komunikasi
+
+*2026-12-19 10:54｜Bernama*
+
+<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/05/FW1565031_SK05_22052026_TEO_INTERNET-lpr.jpg"></div>
+
+KULAI, 19 Dis: Timbalan Menteri Komunikasi Teo Nie Ching menasihatkan orang ramai supaya menggunakan kecerdasan buatan (AI) dengan bijaksana dan tidak menghasilkan kandungan melampau, menyinggung perasaan atau lucah yang melanggar undang-undang.
+
+Beliau berkata penghasilan kandungan seumpama itu dengan menjana gambar seseorang individu menjadi kesalahan di bawah Seksyen 233 Akta Komunikasi dan Multimedia 1998.
+
+“Setakat ini, tiada undang-undang mengatakan tidak boleh menggunakan AI. Tetapi, yang penting, jangan salah guna AI untuk membuat kandungan lucah dan menyinggung kerana itu memang kesalahan (di bawah) undang-undang,” katanya.
+
+Teo berkata demikian kepada pemberita selepas menghadiri Karnival Kesihatan Dewan Undangan Negeri (DUN) Bukit Batu di Kuil Sri Maha Saraswathy di sini hari ini, semasa diminta mengulas tindakan menghasilkan kandungan AI di media sosial yang dikhuatiri menyentuh sensitiviti dengan menjana gambar seseorang individu.
+
+Beliau juga menyarankan individu yang menjadi mangsa gambar janaan AI untuk membuat laporan kepada Suruhanjaya Komunikasi dan Multimedia Malaysia (MCMC) atau terus memohon kepada platform berkaitan bagi menurunkan kandungan itu.
+
+Berhubung ancaman keselamatan siber, Teo berkata MCMC sedia membantu mana-mana agensi untuk menjalankan audit keselamatan siber.
+
+“MCMC mengawal selia kandungan dalam talian, tetapi MCMC sedia membantu mana-mana agensi membuat audit keselamatan siber untuk memastikan perisian atau alatan digunakan cukup selamat,” katanya.
+
+Teo berkata isu berkaitan ancaman keselamatan siber di bawah tanggungjawab Agensi Keselamatan Siber Negara (NACSA) dan Majlis Keselamatan Negara (MKN).
+
+Semalam MKN memaklumkan bahawa Tahap Ancaman Keselamatan Siber Negara (NCTL) dinaikkan daripada Sederhana kepada Waspada berkuat kuasa 24 Dis bagi melindungi perkhidmatan kritikal negara daripada kemungkinan gangguan.
+
+Agensi itu memaklumkan walaupun situasi keselamatan siber negara ketika ini kekal terkawal, keputusan itu susulan insiden keselamatan siber yang dilaporkan di Amerika Syarikat dan Eropah, serta insiden terkini melibatkan Changi Airport Group di Singapura.
+
+Terdahulu, Teo yang juga Ahli Parlimen Kulai berkata pelbagai aktiviti diadakan untuk masyarakat sekitar termasuk saringan kesihatan dan pemeriksaan mata percuma menggunakan dana Unit Transformasi Masyarakat India Malaysia (MITRA).
+
+Beliau juga menyampaikan sumbangan di bawah Parlimen Kulai berjumlah RM10,000 kepada pihak Kuil Sri Maha Saraswathy. – TVS
 
 
 ---
@@ -424,57 +430,11 @@ Beliau berkata, perubahan landskap ekonomi semasa turut menuntut masyarakat mele
 
 
 ---
-### Pembinaan surau Kampung Ladang Baru Lawas memasuki fasa dua
-
-*2026-12-19 13:45｜TVS*
-
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-LAWAS-AFAZ-AWANGTENGAH-01-1.jpg"></div>
-
-LAWAS, 19 Dis: Fasa kedua pembinaan surau Kampung Ladang Baru, Lawas yang melibatkan kerja-kerja pembangunan tanah dan penyediaan infrastruktur asas dijangka mengambil masa sehingga Januari tahun depan untuk disiapkan.
-
-Timbalan Premier Sarawak, Datuk Amar Awang Tengah Ali Hasan berkata projek berkenaan merupakan sebahagian daripada usaha menyediakan kemudahan lebih selesa dan lengkap bagi memenuhi keperluan masyarakat setempat.
-
-Menurut beliau, apabila siap kelak, surau itu mampu menampung kira-kira 400 jemaah pada satu-satu masa, selain beberapa kemudahan sokongan lain.
-
-“Pelaksanaannya akan dibuat secara berperingkat mengikut keperluan. Kawasan ini juga agak luas, iaitu lebih daripada satu ekar dan kita turut mencadangkan pembinaan sebuah dewan bagi kemudahan masyarakat setempat,” katanya ketika ditemui pada Lawatan Ke Tapak Projek Surau Kampung Ladang Baru di sini, hari ini.
-
-Beliau berkata, fasa kedua projek itu sepatutnya disiapkan pada Ogos lalu, namun berdepan masalah teknikal dan masa tambahan diberikan bagi memastikan projek berkenaan dapat diselesaikan dalam tempoh ditetapkan.
-
-Katanya, pembangunan fasa ketiga pula akan melibatkan pembinaan bilik pejabat dan kemudahan tambahan bersesuaian dengan keperluan pengurusan serta operasi surau berkenaan dan dijangka bermula awal tahun depan.
-
-Sebelum ini fasa pertama projek itu melibatkan pembangunan tanah dan penyediaan infrastruktur asas dan merupakan projek di bawah Program Tranformasi Luar Bandar (RTP).
-
-
----
-### Lebih 4,000 mohon sertai uji bakat Gerak Khas 2.0
-
-*2026-12-19 10:47｜更新：2026-12-20 04:49｜Ali Toupan Rajalee*
-
-<div align="center"><img src="https://i.ytimg.com/vi/XtmhU_SCvyw/hqdefault.jpg"></div>
-
-KUALA LUMPUR, 19 Dis: Lebih 4,000 permohonan diterima bagi sesi uji bakat Gerak Khas 2.0 musim kedua, namun hanya kira-kira 1,400 peserta terpilih untuk menghadiri proses pemilihan berkenaan.
-
-Pengarah dan penerbit, Datuk Yusof Haslam berkata, penilaian awal mendapati hampir separuh daripada peserta yang hadir mempunyai kebolehan dalam bidang lakonan, malah terdapat beberapa individu yang menunjukkan potensi luar biasa.
-
-“Saya nampak ini perkembangan yang sihat. Ramai sebenarnya yang mahu menjadi pelakon.
-
-“Saya ucapkan terima kasih kepada TVS kerana membuka peluang kepada anak-anak muda dan pelakon baharu,” katanya kepada TVS pada sesi uji bakat berkenaan yang berlangsung di Pusat Dagangan Dunia Kuala Lumpur, (PWTC) di sini, hari ini.
-
-Menurutnya, industri seni tempatan memerlukan lebih ramai pelakon baharu sebagai pelapis untuk mengisi pelbagai watak dalam penerbitan drama dan filem.
-
-“Kita perlu ada pelakon baharu untuk mengisi ruang dalam drama-drama televisyen. Kalau tidak, kita akan terus menggunakan wajah yang sama dan keadaan itu boleh menjemukan penonton,” katanya.
-
-Mengulas pendekatan mencungkil bakat baharu, Yusof berkata, peserta tidak semestinya memerlukan latihan dalam tempoh yang panjang kerana kebolehan mereka boleh digilap menerusi bimbingan di lokasi penggambaran.
-
-Beliau berharap inisiatif itu dapat diteruskan kerana usaha mengenal pasti bakat baharu bukan sahaja membuka peluang kepada generasi muda, malah turut menyumbang kepada perkembangan industri filem dan televisyen tempatan. – TVS
-
-
----
 ### 美里老翁坠投资骗局 24次转账损失逾28万
 
 *2026-12-20 04:37｜Siaw Yan*
 
-<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/09/pixx-20230710-scam-envato-1-1.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2Fpixx-20230710-scam-envato-1-1.jpg&q=75"></div>
 
 （美里20日讯）美里一名年约60多岁的男子，误信社交媒体脸书上的虚假投资广告，坠入投资诈骗陷阱，蒙受28万6400令吉的损失。
 
@@ -552,7 +512,7 @@ Beliau berharap inisiatif itu dapat diteruskan kerana usaha mengenal pasti bakat
 
 *2026-12-20 04:22｜更新：2026-12-20 04:24｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg&q=75"></div>
+<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-MIRI-AHNAFTUAH-PEMANDUBAS.jpg"></div>
 
 （美里20日讯）配合圣诞节及学校假期的到来，砂陆路交通局将加强对长途巴士司机的随机毒品筛检，以保障乘客及道路使用者的安全。
 
@@ -578,7 +538,7 @@ Beliau berharap inisiatif itu dapat diteruskan kerana usaha mengenal pasti bakat
 
 *2026-12-19 10:28｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-39.jpg&q=75"></div>
+<div align="center"><img src="https://s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-39.jpg"></div>
 
 （古晋19日讯）哥打圣淘沙区候任议员叶耀星指出，随着砂拉越人口结构改变及迈入老龄化，鼓励更多年轻人加入捐血行列已显得更加重要。
 

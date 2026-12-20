@@ -130,6 +130,30 @@
 
 
 ---
+### 自12月20日晚起 南部地区夜间及清晨转为微凉
+
+*2026-12-20 17:20｜福厚*
+
+据南部气象水文台消息，自12月20日晚上至21日，冷空气将对南部地区产生轻微影响，导致夜间气温下降约1至2摄氏度。
+
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/img-4818-8345-7903-4427-8257.jpeg"></div><p align="center"><em>预报未来10天，南部地区天气以晴为主，最高气温普遍在32至35摄氏度，局地超过35摄氏度。示意图：黄雄</em></p>
+
+据此，南部东区北面区域若干地方在夜间及清晨将出现微凉体感。白天酷热程度有所减弱，天气较前几日更为宜人。
+
+该气象机关预报，未来10天内，南部地区天气仍以晴朗为主，最高气温普遍维持在32至35度之间，有的地区超过35度。南部东区仍可能出现局部酷热天气，但强度较12月中旬有所缓和。
+
+即日起至12月24日期间，南部东区北面区域以及西面沿海地区午后至傍晚有出现局部雷阵雨的可能。夜间及清晨最低气温普遍为22至26度，沿海局部地区在26度以上。自12月21日至24日以及12月27日至29日期间，最低气温呈进一步下降趋势，南部东区北面若干地方将感到微凉。
+
+在海上，自12月20日至22日，从林同至金瓯海域将有5至6级东北风，阵风7至8级。从林同至胡志明市海域风力达6级、有时7级，阵风8至9级，海浪高达2至4米，海上波涛汹涌。
+
+从金瓯至安江海域出现3至4级东北风至东风，自12月21日至22日风力增强至4级、有时5级，海浪普遍高达1至2米。
+
+气象机关发出警报，在从林同至金瓯海域作业的所有船只均有遭受强风大浪影响的风险。广大渔民及海上作业船只需密切关注天气演变，主动采取各项安全防范措施。
+
+標籤：南部地区、金瓯至安江海域、气象机关、林同至金瓯海域、林同至胡志明市海域、海上波涛汹涌、渔民、海上作业船只、酷热天气、南部气象水文台
+
+
+---
 ### 中国全国政协主席王沪宁抵达河内 开始对越南进行访问
 
 *2026-12-20 14:49｜更新：2026-12-20 15:01*
@@ -184,6 +208,28 @@
 
 
 ---
+### 徐氏宗祠祭祀偃王远祖暨敬老活动
+
+*2026-12-20 16:25｜国泰*
+
+胡志明市东海堂徐氏宗祠于12月20日（农历十一月十二）在该宗祠循例举行祭祀徐偃王远祖仪式，并借此举办敬老活动，向70岁以上的长者祝寿，以表饮水思源、不忘祖德及弘扬敬老精神。
+
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9312-4447-5763.jpeg"></div><p align="center"><em>徐氏宗祠理事会成员与诸位长者合影留念。</em></p>
+
+当天，全体理事、顾问成员，以及来自本市、芹苴和沙沥的宗亲长者，携老带幼，踊跃返回宗祠祭祖。首先，由该宗祠理事长徐有灿带领一众宗亲，齐集宗祠列祖列宗神位前，奉献福肉、三牲果品、寿包、发糕、香茗等祭品。随后诵读祝文，全体宗亲虔诚礼拜，感谢先祖庇佑阖族平安、子孙繁衍、事业顺遂。
+
+接着该宗祠举行岁暮敬老活动。今年共有15位70岁以上长者参与聚会，其中年纪最高的是来自沙沥市、今年82岁的徐荣国。每位长者均获理事会代表赠送红包及两盒炼乳等敬老祝寿礼品。理事长徐有灿代表理事会向各位长者致以祝福，祝愿大家身体健康、家庭幸福。
+
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9310-8188-5281.jpeg"></div><p align="center"><em>Nguoi_hoa</em></p>
+
+理事长徐有灿向长者赠送红包及敬老礼品。
+
+敬老活动在欢笑、祝福与和谐的气氛中圆满结束，理事会成员与长者合照留念。理事会并准备简单茶点，与各位宗亲欢聚一堂。
+
+標籤：徐氏宗祠、东海堂、徐偃王、祭祖活动、敬老活动、徐有灿、宗亲联谊、尊祖敬宗、敬老祝寿、长者关怀
+
+
+---
 ### 禁毒宣传作品获得逾1000万次浏览与转发
 
 *2026-12-20 16:34｜阮南*
@@ -207,28 +253,6 @@
 这一系列活动旨在为实现到2030年建成“无毒胡志明市”的目标作出贡献。
 
 標籤：胡志明市、胡志明市青年文化宫、阮鸿福、无毒胡志明市、胡志明市越南祖国阵线委员会常务处、头顿坊、巴地—头顿青年文化宫、禁毒宣传作品创作大赛、文艺交流活动、宣传海报
-
-
----
-### 徐氏宗祠祭祀偃王远祖暨敬老活动
-
-*2026-12-20 16:25｜国泰*
-
-胡志明市东海堂徐氏宗祠于12月20日（农历十一月十二）在该宗祠循例举行祭祀徐偃王远祖仪式，并借此举办敬老活动，向70岁以上的长者祝寿，以表饮水思源、不忘祖德及弘扬敬老精神。
-
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9312-4447-5763.jpeg"></div><p align="center"><em>徐氏宗祠理事会成员与诸位长者合影留念。</em></p>
-
-当天，全体理事、顾问成员，以及来自本市、芹苴和沙沥的宗亲长者，携老带幼，踊跃返回宗祠祭祖。首先，由该宗祠理事长徐有灿带领一众宗亲，齐集宗祠列祖列宗神位前，奉献福肉、三牲果品、寿包、发糕、香茗等祭品。随后诵读祝文，全体宗亲虔诚礼拜，感谢先祖庇佑阖族平安、子孙繁衍、事业顺遂。
-
-接着该宗祠举行岁暮敬老活动。今年共有15位70岁以上长者参与聚会，其中年纪最高的是来自沙沥市、今年82岁的徐荣国。每位长者均获理事会代表赠送红包及两盒炼乳等敬老祝寿礼品。理事长徐有灿代表理事会向各位长者致以祝福，祝愿大家身体健康、家庭幸福。
-
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9310-8188-5281.jpeg"></div><p align="center"><em>Nguoi_hoa</em></p>
-
-理事长徐有灿向长者赠送红包及敬老礼品。
-
-敬老活动在欢笑、祝福与和谐的气氛中圆满结束，理事会成员与长者合照留念。理事会并准备简单茶点，与各位宗亲欢聚一堂。
-
-標籤：徐氏宗祠、东海堂、徐偃王、祭祖活动、敬老活动、徐有灿、宗亲联谊、尊祖敬宗、敬老祝寿、长者关怀
 
 
 ---
@@ -282,7 +306,7 @@
 
 12月20日，胡志明市头顿坊33个街坊区同步举行2027—2032年任期街坊区长选举。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_20%2Fkhu-pho-18-9393-4486-4279-7073.jpg&q=75"></div><p align="center"><em>核对第18街坊区参加投票的居民户名单。图：成辉</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_20/khu-pho-18-9393-4486-4279-7073.jpg"></div><p align="center"><em>核对第18街坊区参加投票的居民户名单。图：成辉</em></p>
 
 一大早，居民便陆续来到各选举点，现场气氛热烈、融洽。
 
@@ -292,11 +316,11 @@
 
 此次选举旨在发挥人民当家作主的权利，确保居民直接选出品德良好、具有威信和责任精神、熟悉辖区情况，并有能力有效组织落实社区各项任务的人选。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbpivppcg%2F2026_12_20%2Fkhu-pho-3-2699-3496.jpg.webp&q=75"></div><p align="center"><em>居民在第3街坊区以举手方式投票。图：成辉</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bpivppcg/2026_12_20/khu-pho-3-2699-3496.jpg.webp"></div><p align="center"><em>居民在第3街坊区以举手方式投票。图：成辉</em></p>
 
 在获得居民信任、当选新一届街坊区负责人后，各街坊区负责人表达了对居民信任的珍视和感谢，并承诺履行好职责和所承担的任务，动员居民遵守党的主张、国家的政策和法律，发扬团结精神，动员各方资源关心和改善居民生活，尤其是帮助生活困难的家庭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbpivppcg%2F2026_12_20%2Fba-uom-truong-kp-3-copy-530-4447.jpg.webp&q=75"></div><p align="center"><em>陈氏海鸳（右二）当选2027—2032年任期第3街坊区长。图：成辉</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bpivppcg/2026_12_20/ba-uom-truong-kp-3-copy-530-4447.jpg.webp"></div><p align="center"><em>陈氏海鸳（右二）当选2027—2032年任期第3街坊区长。图：成辉</em></p>
 
 標籤：胡志明市、头顿坊、街坊区长选举、2027—2032年任期、33个街坊区、第3街坊区、陈氏海鸳、西贡解放日报
 
@@ -310,59 +334,59 @@
 
 当天，郑氏宗祠第八届理事会成员、各位宗长及宗亲齐集宗祠，敬备祭品，举行庄严隆重的祭祖仪式，共同缅怀始祖郑桓公及历代先祖，感念祖先恩泽，祈愿郑氏子孙平安健康、家庭和睦、宗族兴旺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9292-5410-8451.jpeg&q=70"></div><p align="center"><em>郑氏宗祠理事会成员、宗亲及嘉宾合影留念。</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9292-5410-8451.jpeg"></div><p align="center"><em>郑氏宗祠理事会成员、宗亲及嘉宾合影留念。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9295-9809-2049.jpeg&q=75"></div><p align="center"><em>Nguoi_hoa</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9295-9809-2049.jpeg"></div><p align="center"><em>Nguoi_hoa</em></p>
 
 宗亲齐聚宗祠，参加冬至祭祖仪式。
 
 祭祖仪式上，该宗祠理事长郑学才介绍郑桓公的历史渊源，让后代了解家族历史，铭记祖德，不忘根本。同时，理事长郑学才还勉励宗亲珍惜宗亲情谊，秉承团结互助、孝敬长辈、勤劳刻苦的优良家风，同心协力传承家族文化，共同推动宗族发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2F1ka91ptms-2vvmka-5526-9502.jpeg&q=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/1ka91ptms-2vvmka-5526-9502.jpeg"></div>
 
 郑氏宗祠理事长郑学才在祭祖仪式上致辞。
 
 同日，为弘扬尊老敬老的传统美德，该宗祠向35位高龄宗亲赠送敬老礼物。其中，80岁以上长者11位，每位获赠120万元利是及金牌（金牌由副理事长郑永铨赠送 ）；70岁以上长者24位，每位获赠80万元利是。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9300-2108-2588.jpeg&q=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9300-2108-2588.jpeg"></div>
 
 郑氏宗祠向80岁以上的高龄宗长赠送敬老礼物，祝愿长者福寿安康。
 
 敬老环节中，郑氏宗祠常值副理事长郑学信向诸位长者致以诚挚祝福，祝愿大家福寿康宁、身体健康、阖家平安。对于因身体欠佳未能到场的宗长，理事会将安排登门探望，送上新春问候。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9302-308-5427.jpeg&q=75"></div><p align="center"><em>Nguoi-hoa</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9302-308-5427.jpeg"></div><p align="center"><em>Nguoi-hoa</em></p>
 
 郑氏宗祠向高龄宗亲赠送敬老礼物，表达关怀与祝福。
 
 活动最后，理事会成员、宗亲及贵宾合影留念，随后移步大喜酒楼聚餐联欢，共叙宗谊，现场气氛温馨融洽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9299-2427-773.jpeg&q=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9299-2427-773.jpeg"></div>
 
 郑氏宗祠理事长郑学才向宗老赠送敬老礼物，表达诚挚祝福。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9301-4906-3591.jpeg&q=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9301-4906-3591.jpeg"></div>
 
 宗祠常值副理事长郑家福向宗长赠送贺岁利是。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9298-6260-9633.jpeg&q=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9298-6260-9633.jpeg"></div>
 
 郑氏宗祠常值副理事长郑学信向宗长派发贺岁利是。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9270-4428-8367.jpeg&q=75"></div><p align="center"><em>IMG_9270.jpeg</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9270-4428-8367.jpeg"></div><p align="center"><em>IMG_9270.jpeg</em></p>
 
 郑氏宗祠常值副理事兼财政郑伟光向宗长派发敬老礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9305-4500-9719.jpeg&q=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9305-4500-9719.jpeg"></div>
 
 郑氏宗祠副理事长郑永铨向宗长赠送金牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9306-2491-1973.jpeg&q=75"></div><p align="center"><em>IMG_9306.jpeg</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9306-2491-1973.jpeg"></div><p align="center"><em>IMG_9306.jpeg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9307-5550-5814.jpeg&q=75"></div><p align="center"><em>IMG_9307.jpeg</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9307-5550-5814.jpeg"></div><p align="center"><em>IMG_9307.jpeg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9308-955-1135.jpeg&q=75"></div><p align="center"><em>IMG_9308.jpeg</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9308-955-1135.jpeg"></div><p align="center"><em>IMG_9308.jpeg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_20%2Fimg-9309-5479-614.jpeg&q=75"></div><p align="center"><em>IMG_9309.jpeg</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_20/img-9309-5479-614.jpeg"></div><p align="center"><em>IMG_9309.jpeg</em></p>
 
 標籤：郑氏宗祠、荥阳堂、冬至祭祖、敬老赠礼、郑桓公、郑氏宗亲、郑学才、郑学信、郑永铨、胡志明市
 
@@ -372,13 +396,13 @@
 
 *2026-12-20 14:17*
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_20/quang-ce1baa3nh-he1bb93-rc3a0-hc3a1ch-xc3a3-sc6a1n-tc3a2y-he1baa1-nhc3acn-te1bbab-trc3aan-cao-5198-3055.jpg"></div><p align="center"><em>探秘林海间的拉赫湖—容溪风光</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_20%2Fquang-ce1baa3nh-he1bb93-rc3a0-hc3a1ch-xc3a3-sc6a1n-tc3a2y-he1baa1-nhc3acn-te1bbab-trc3aan-cao-5198-3055.jpg&q=75"></div><p align="center"><em>探秘林海间的拉赫湖—容溪风光</em></p>
 
 据越通社报道，坐落于广义省山西下乡赫婆村（Bà He）的拉赫湖—容溪（Hồ Rà Hách-Suối Ruông）生态旅游景点，至今依然保留着原始纯粹的自然风貌，湖水与溪流常年清澈碧绿、沁凉宜人。依托长山山脉深处的独特生态禀赋，当地在发展社区旅游与生态旅游、同时保护和弘扬加东人（Ca Dong）传统文化特色方面展现出巨大潜力。
 
 山西下乡人委会主席阮氏情表示，经过两个月的建设实施，乡人委会已完成拉赫湖—容溪生态旅游景点首批基础设施项目的投资建设，并正式向当地民众和游客推介。绝大部分项目均依靠社会化筹资建成，凝聚了山西下乡党委、政府及各族群众团结一心、攻坚克难的精神。全乡各机关单位分工负责，每个党支部承建一项工程，广大干部、党员、战士、教师、民间艺人及普通群众齐心协力、共同参与，携手打造出拉赫湖如今秀美崭新的面貌。
 
-<div align="center"><img src="https://mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NzjykM6pEf3XPTdARs1i5sZ5OQH2EwGsqt7MCviRQpzmimYM8qaYEnHbA_G-qQYbnHl0MaH2OyberUjhzdaCq_ErCJZe9zwvm4aegMZEOJbqXBVDCjoyl6I1-yY2DJZ5ABXDausLCUAXvDbB_eEtdseGpKdDxbJpY41x7NgyRf1TGqodHYVV8is1gQOzVjZgGIlBUz9eBdR18uDSybtNPten1wT1HORt0-UfhmcuNu6qQ/vnanet_nghe1bb87-nhc3a2n-ngc6b0e1bb9di-ca-dong-bie1bb83u-die1bb85n-nhe1baa1c-ce1bba5-truye1bb81n-the1bb91ng-te1baa1i-c491ie1bb83m-du-le1bb8bch-he1bb93-rc3a0-hc3a1ch-x.jpg.avif"></div><p align="center"><em>保护和弘扬加东人传统文化特色。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1NzjykM6pEf3XPTdARs1i5sZ5OQH2EwGsqt7MCviRQpzmimYM8qaYEnHbA_G-qQYbnHl0MaH2OyberUjhzdaCq_ErCJZe9zwvm4aegMZEOJbqXBVDCjoyl6I1-yY2DJZ5ABXDausLCUAXvDbB_eEtdseGpKdDxbJpY41x7NgyRf1TGqodHYVV8is1gQOzVjZgGIlBUz9eBdR18uDSybtNPten1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_nghe1bb87-nhc3a2n-ngc6b0e1bb9di-ca-dong-bie1bb83u-die1bb85n-nhe1baa1c-ce1bba5-truye1bb81n-the1bb91ng-te1baa1i-c491ie1bb83m-du-le1bb8bch-he1bb93-rc3a0-hc3a1ch-x.jpg.avif&q=75"></div><p align="center"><em>保护和弘扬加东人传统文化特色。图自越通社</em></p>
 
 为确保拉赫湖—容溪旅游景点实现高效规范运营，山西下乡人委会已颁布关于成立拉赫湖旅游区自治组的决定。该自治组将作为一线力量，与当地政府直接配合，开展景区管理与运营、景观维护、环境保护、治安与安全保障等工作，并在旅游区开放运营全过程中为游客提供引导与服务支持。
 
@@ -388,7 +412,7 @@
 
 拉赫湖的水源发源于海拔逾1000米的阿丁山峰顶，流经风景名胜丝绸瀑布（Thác Lụa），汇聚形成蜿蜒穿行于岩石缝隙与苍翠原始森林浓荫之下的容溪。据加东族长老介绍，“拉赫”意为“山体滑坡”，因为过去该湖泊区域曾发生过多次大规模山体滑坡，进而造就了如今这片天然湖泊，以及历经数百万年大自然鬼斧神工雕琢而成的五彩石滩。
 
-<div align="center"><img src="https://mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1Nzsw8zdcnybe7NjZBPA0hyWq2RkC4mdjT_HCWq7CA6E_9fwgbK8mweT6FWJtNenq_YMRMjUgGP7Est1M2M3F8I5lDXD9UP5b_akvGSq7aB3wQ/vnanet_he1bb93-rc3a0-hc3a1ch-sue1bb91i-ruc3b4ng-hoang-sc6a1-quye1babfn-rc5a9.jpg.avif"></div><p align="center"><em>一年四季，拉赫湖—容溪各具独特韵味。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5pSqA9skSQ1pJn8NMEFb1Nzsw8zdcnybe7NjZBPA0hyWq2RkC4mdjT_HCWq7CA6E_9fwgbK8mweT6FWJtNenq_YMRMjUgGP7Est1M2M3F8I5lDXD9UP5b_akvGSq7aB3wQ%2Fvnanet_he1bb93-rc3a0-hc3a1ch-sue1bb91i-ruc3b4ng-hoang-sc6a1-quye1babfn-rc5a9.jpg.avif&q=75"></div><p align="center"><em>一年四季，拉赫湖—容溪各具独特韵味。图自越通社</em></p>
 
 一年四季，拉赫湖—容溪各具独特韵味。雨季时节，水流充沛、气势磅礴；旱季来临，湖面碧绿清澈、倒映着层峦叠翠，营造出宁静而富有诗意的自然空间，十分适合休闲度假、生态体验与亲近自然。来到这里，游客不仅可以在炎炎夏日尽情畅游于沁凉清澈的碧水之中，还能聆听林海的天籁之音，品尝山区少数民族同胞独具风味的特色美食，并共同参与守护自然生态、保护民族传统文化特色的行动中来。
 
@@ -404,49 +428,23 @@
 
 12月20日上午，胡志明市三平坊党委、人民议会、人委会和越南祖国阵线委员会举行主题为“三平——团结与发展”的步行活动，为“为穷人”基金及2027年丁未年春节社会民生工作筹集经费。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_20%2F20-12-5-4940-7995-8809-2515.jpg&q=75"></div><p align="center"><em>胡志明市人民议会主席武文明与各位代表共同为活动捐款。图：青青</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_20/20-12-5-4940-7995-8809-2515.jpg"></div><p align="center"><em>胡志明市人民议会主席武文明与各位代表共同为活动捐款。图：青青</em></p>
 
 出席活动的有：党中央委员、胡志明市市委副书记、胡志明市人民议会主席武文明；胡志明市市委宣教处副主任阮寿传。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbpcpcwvo%2F2026_12_20%2F20-12-2-2287-2140.jpg.webp&q=75"></div><p align="center"><em>活动吸引众多代表和民众参加。图：青青</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bpcpcwvo/2026_12_20/20-12-2-2287-2140.jpg.webp"></div><p align="center"><em>活动吸引众多代表和民众参加。图：青青</em></p>
 
 截至当天上午9时，活动已筹集逾103亿元。三平坊人委会主席阮明田表示，保障社会民生始终是当地重点且经常性的任务。此次活动筹集的资金将有助于帮助困难群众过一个欢乐、温馨的春节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbpcpcwvo%2F2026_12_20%2F20-12-3-7123-7835.jpg.webp&q=75"></div><p align="center"><em>各组织捐款出力，与当地携手做好春节期间的社会民生工作。图：青青</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bpcpcwvo/2026_12_20/20-12-3-7123-7835.jpg.webp"></div><p align="center"><em>各组织捐款出力，与当地携手做好春节期间的社会民生工作。图：青青</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbpcpcwvo%2F2026_12_20%2F20-12-6-1198-642.jpg.webp&q=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bpcpcwvo/2026_12_20/20-12-6-1198-642.jpg.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbpcpcwvo%2F2026_12_20%2F20-12-7-1354-8419.jpg.webp&q=75"></div><p align="center"><em>各位代表参加步行活动。图：青青</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bpcpcwvo/2026_12_20/20-12-7-1354-8419.jpg.webp"></div><p align="center"><em>各位代表参加步行活动。图：青青</em></p>
 
 坊领导希望各机关、单位和民众继续携手支持社会民生活动，共同把三平坊建设得更加文明、现代、充满温情。
 
 標籤：三平坊、步行、筹款、2027年丁未年春节、“为穷人”基金、三平——团结与发展、武文明、阮寿传、阮明田、社会民生
-
-
----
-### 从文化资源到越南IP：文学宝库蕴藏巨大潜力
-
-*2026-12-20 13:47*
-
-从一部诞生于80多年前的儿童文学作品，“蟋蟀”如今已借助音乐、投影技术与现代舞台表演语汇登上多媒体舞台。这一剧目为将越南文学宝库打造成“文化IP”开辟了新思路，正如国际上成功开发《哈利·波特》、《夏洛克·福尔摩斯》或《花木兰》等经典IP的模式。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_20%2Ftram-1-cua-de-men-phieu-luu-ky-trong-chuong-trinh-minishow-khuc-hat-thien-nhien-2860-9387.jpg&q=75"></div><p align="center"><em>《蟋蟀冒险记》在“自然之歌”演出节目中的第一幕。图自越通社</em></p>
-
-据越通社报道，从一部诞生于80多年前的儿童文学作品，“蟋蟀”（Dế Mèn）如今已借助音乐、投影技术与现代舞台表演语汇登上多媒体舞台。这一剧目为将越南文学宝库打造成“文化IP”开辟了新思路，正如国际上成功开发《哈利·波特》（Harry Potter）、《夏洛克·福尔摩斯》（Sherlock Holmes）或《花木兰》（Mulan）等经典IP的模式。
-
-文化产业中的IP（知识产权）是指能够延展开发为电影、舞台剧、动画、游戏、旅游及文创纪念品等多元产品与体验的创意资产。放眼全球，许多知名IP均起源于文学作品，随后逐步拓展至影视、音乐剧、游戏及商业衍生品领域，从而延长作品生命周期并倍增经济与文化价值。英国作家J·K·罗琳（J. K. Rowling）创作的《哈利·波特》便是典型范例，其商业版图涵盖了电影、电视剧集、音乐剧、主题乐园及各类周边商品。
-
-在越南，作家苏怀的《蟋蟀冒险记》虽已被译成数十种语言，但尚未形成完整的文化产品生态系统。《金云翘传》、《陆云仙》、《志飘》、《阿甫夫妇》等文学名著也曾多次被改编，但始终未能发展成为具有持久生命力的文化IP。
-
-胡志明市文化大学校务委员会主席郑登科指出，一部作品唯有满足三大条件才能真正成长为文化IP。一是具备跨越时间限制与代际受众的持久内容价值。二是拥有强大的创意延展空间，其人物形象、艺术世界观、故事情节或文化符号足够丰富，足以衍生出多部作品及多种艺术门类。三是像管理文化资产那样进行专业化运营，拥有系统的投资开发、知识产权保护、品牌培育及市场对接战略。
-
-郑登科评价称，诸如《蟋蟀外传：草丛下的故事》之类的艺术探索释放了积极信号。该项目的价值不仅局限于单部舞台剧本身，更在于它将越南文学作品视为培育国家级文化IP的核心资源来加以开发。若能获得系统化、规范化投资，这类项目有望为构建文化产业链开辟新路径，助力在文化产业发展与数字化转型背景下打造越南文化品牌。
-
-郑登科认为，越南并不缺乏优质创作素材或高价值文学作品，真正欠缺的是将IP作为生态系统来培育的思维，而非仅仅停留在“一次性改编”层面。目前不少项目仍处于单打独斗状态，缺乏品牌塑造与价值拓展的长期战略。所谓“IP宇宙”绝非简单地推出多部续集，而是要构建一个足够宏大的文化世界观，吸引众多创意产业共同参与其中。这需要文化、艺术、教育、企业、科技及传媒等领域的跨界协同，并辅以长期稳定的投资机制。
-
-导演云程同样指出了当前面临的三大瓶颈，即缺乏着眼长远且注重生态联动的IP开发思维；市场缺乏具有突破性的纯正越南原创模式，仍偏爱引进国外成熟模式；缺乏具备战略眼光且愿意耐心陪伴成长的投资者。在他看来，打造文化IP是一场马拉松式的长跑，需要真正笃信越南文化软实力的投资者，而非仅仅追逐眼前短期营收的资本。
-
-標籤：越南文学、文化产业、文化IP、蟋蟀冒险记、苏怀、文学改编、知识产权、文化创意
 
 
 ---
@@ -648,6 +646,32 @@
 
 
 ---
+### 从文化资源到越南IP：文学宝库蕴藏巨大潜力
+
+*2026-12-20 13:47*
+
+从一部诞生于80多年前的儿童文学作品，“蟋蟀”如今已借助音乐、投影技术与现代舞台表演语汇登上多媒体舞台。这一剧目为将越南文学宝库打造成“文化IP”开辟了新思路，正如国际上成功开发《哈利·波特》、《夏洛克·福尔摩斯》或《花木兰》等经典IP的模式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_20%2Ftram-1-cua-de-men-phieu-luu-ky-trong-chuong-trinh-minishow-khuc-hat-thien-nhien-2860-9387.jpg&q=75"></div><p align="center"><em>《蟋蟀冒险记》在“自然之歌”演出节目中的第一幕。图自越通社</em></p>
+
+据越通社报道，从一部诞生于80多年前的儿童文学作品，“蟋蟀”（Dế Mèn）如今已借助音乐、投影技术与现代舞台表演语汇登上多媒体舞台。这一剧目为将越南文学宝库打造成“文化IP”开辟了新思路，正如国际上成功开发《哈利·波特》（Harry Potter）、《夏洛克·福尔摩斯》（Sherlock Holmes）或《花木兰》（Mulan）等经典IP的模式。
+
+文化产业中的IP（知识产权）是指能够延展开发为电影、舞台剧、动画、游戏、旅游及文创纪念品等多元产品与体验的创意资产。放眼全球，许多知名IP均起源于文学作品，随后逐步拓展至影视、音乐剧、游戏及商业衍生品领域，从而延长作品生命周期并倍增经济与文化价值。英国作家J·K·罗琳（J. K. Rowling）创作的《哈利·波特》便是典型范例，其商业版图涵盖了电影、电视剧集、音乐剧、主题乐园及各类周边商品。
+
+在越南，作家苏怀的《蟋蟀冒险记》虽已被译成数十种语言，但尚未形成完整的文化产品生态系统。《金云翘传》、《陆云仙》、《志飘》、《阿甫夫妇》等文学名著也曾多次被改编，但始终未能发展成为具有持久生命力的文化IP。
+
+胡志明市文化大学校务委员会主席郑登科指出，一部作品唯有满足三大条件才能真正成长为文化IP。一是具备跨越时间限制与代际受众的持久内容价值。二是拥有强大的创意延展空间，其人物形象、艺术世界观、故事情节或文化符号足够丰富，足以衍生出多部作品及多种艺术门类。三是像管理文化资产那样进行专业化运营，拥有系统的投资开发、知识产权保护、品牌培育及市场对接战略。
+
+郑登科评价称，诸如《蟋蟀外传：草丛下的故事》之类的艺术探索释放了积极信号。该项目的价值不仅局限于单部舞台剧本身，更在于它将越南文学作品视为培育国家级文化IP的核心资源来加以开发。若能获得系统化、规范化投资，这类项目有望为构建文化产业链开辟新路径，助力在文化产业发展与数字化转型背景下打造越南文化品牌。
+
+郑登科认为，越南并不缺乏优质创作素材或高价值文学作品，真正欠缺的是将IP作为生态系统来培育的思维，而非仅仅停留在“一次性改编”层面。目前不少项目仍处于单打独斗状态，缺乏品牌塑造与价值拓展的长期战略。所谓“IP宇宙”绝非简单地推出多部续集，而是要构建一个足够宏大的文化世界观，吸引众多创意产业共同参与其中。这需要文化、艺术、教育、企业、科技及传媒等领域的跨界协同，并辅以长期稳定的投资机制。
+
+导演云程同样指出了当前面临的三大瓶颈，即缺乏着眼长远且注重生态联动的IP开发思维；市场缺乏具有突破性的纯正越南原创模式，仍偏爱引进国外成熟模式；缺乏具备战略眼光且愿意耐心陪伴成长的投资者。在他看来，打造文化IP是一场马拉松式的长跑，需要真正笃信越南文化软实力的投资者，而非仅仅追逐眼前短期营收的资本。
+
+標籤：越南文学、文化产业、文化IP、蟋蟀冒险记、苏怀、文学改编、知识产权、文化创意
+
+
+---
 ### 1000辆鲜花自行车环绕春香湖争艳
 
 *2026-12-20 13:32｜段坚*
@@ -658,19 +682,19 @@
 
 来自大勒地区5所学校的1000名学生参加活动，装饰着鲜花的自行车连成长龙，环绕春香湖巡游。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/churplu/2026_12_20/img-5675-5525-5403.jpg.webp"></div><p align="center"><em>林同省委常务副书记邓鸿仕和林同省人委会副主席丁文俊一同骑车环绕春香湖。图：段坚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchurplu%2F2026_12_20%2Fimg-5675-5525-5403.jpg.webp&q=75"></div><p align="center"><em>林同省委常务副书记邓鸿仕和林同省人委会副主席丁文俊一同骑车环绕春香湖。图：段坚</em></p>
 
 活动结束后，所有自行车将赠送给林同省家境困难的学生，鼓励他们努力学习、不断进步。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/churplu/2026_12_20/img-5719-5556-2693.jpg.webp"></div><p align="center"><em>自行车队伍环绕春香湖行进。图：段坚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchurplu%2F2026_12_20%2Fimg-5719-5556-2693.jpg.webp&q=75"></div><p align="center"><em>自行车队伍环绕春香湖行进。图：段坚</em></p>
 
 林同省人委会副主席丁文俊表示：“自行车巡游活动是一大亮点，意义深远。每一名学生都是传播林同人民文明、好客之美的使者，传递保护环境、绿色交通的理念；同时也体现了社会各界的关爱与分享，为年轻一代的学习和成长之路增添动力。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/churplu/2026_12_20/img-5704-8697-1027.jpg.webp"></div><p align="center"><em>身穿长衫的大勒女学生骑车参加巡游。图：段坚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchurplu%2F2026_12_20%2Fimg-5704-8697-1027.jpg.webp&q=75"></div><p align="center"><em>身穿长衫的大勒女学生骑车参加巡游。图：段坚</em></p>
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/churplu/2026_12_20/img-5659-945-8600.jpg.webp"></div><p align="center"><em>游客与鲜花自行车合影。图：段坚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchurplu%2F2026_12_20%2Fimg-5659-945-8600.jpg.webp&q=75"></div><p align="center"><em>游客与鲜花自行车合影。图：段坚</em></p>
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/churplu/2026_12_20/img-5668-9935-7799.jpg.webp"></div><p align="center"><em>越南纪录组织向林同省人委会颁发“越南参加巡游的鲜花自行车队伍数量最多”纪录认证。图：段坚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchurplu%2F2026_12_20%2Fimg-5668-9935-7799.jpg.webp&q=75"></div><p align="center"><em>越南纪录组织向林同省人委会颁发“越南参加巡游的鲜花自行车队伍数量最多”纪录认证。图：段坚</em></p>
 
 標籤：鲜花自行车、春香湖、大勒、2026年第十一届大勒花卉节、越南纪录组织、西贡解放日报
 
@@ -682,7 +706,7 @@
 
 12月20日上午7时44分左右，胡志明市东和坊Samsora Riverside公寓地下室技术间发生火灾，浓烟滚滚，数百名居民被迫疏散。
 
-<div align="center"><img src="https://image.sggp.org.vn/300x200/Uploaded/2026/bajokv/2026_12_18/img-9070-993-6081.jpeg"></div><p align="center"><em>隆城国际机场正进入完善阶段。图片：MT</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9070-993-6081.jpeg&q=75"></div><p align="center"><em>隆城国际机场正进入完善阶段。图片：MT</em></p>
 
 越南建设部建议将隆城国际机场运营时间推迟至2027年10月
 
@@ -696,7 +720,7 @@
 
 面对年末生产旺季运营成本上升的压力，南方电力总公司提出5项建议，帮助企业安全、节约用电。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_20/67eff63e6286e2d8bb97-6037-9813-1390-6604.jpg"></div><p align="center"><em>企业正在赶制年末订单。资料图：廷裕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_20%2F67eff63e6286e2d8bb97-6037-9813-1390-6604.jpg&q=75"></div><p align="center"><em>企业正在赶制年末订单。资料图：廷裕</em></p>
 
 企业应每天检查用电指标，并对照各生产班次的用电情况，以便及早发现耗电量大的生产线、设备，或用电量异常增加的时段。
 
@@ -720,13 +744,13 @@
 
 12月19日晚，约8000名右翼支持者聚集在特拉维夫市卡普兰路口，举行示威活动，反对加迪·艾森科特总理领导的政府。这是该地点连续第二周发生示威活动。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_20/f261219cg59-e1797710860502-1024x640-8117-9355-6750-2986.jpg"></div><p align="center"><em>12月19日，右翼示威者在特拉维夫反对加迪·艾森科特总理领导的政府。图：Chaim Goldberg/Flash90</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_20%2Ff261219cg59-e1797710860502-1024x640-8117-9355-6750-2986.jpg&q=75"></div><p align="center"><em>12月19日，右翼示威者在特拉维夫反对加迪·艾森科特总理领导的政府。图：Chaim Goldberg/Flash90</em></p>
 
 据《以色列时报》报道，示威活动造成18人受伤，其中包括5名警察。这是艾森科特于12月10日就任总理以来规模最大的一次反政府示威。警方不得不封锁阿亚隆高速公路南向车道，并部署约1000名警员，以维护安全和秩序。
 
 反对派领袖、前总理本雅明·内塔尼亚胡通过一段预先录制的视频参与示威。内塔尼亚胡表示，将继续开展抗议活动，直至新政府被推翻；同时指责艾森科特总理领导的政府是建立在不符合犹太国家利益的政治妥协之上。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/fcivpivp/2026_12_20/thumbs-b-c-bfd14ec3a9ffdf19f18b96b041918007-4123-8631.jpg.webp"></div><p align="center"><em>示威者聚集在特拉维夫，反对加迪·艾森科特总理领导的政府。图：AA</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ffcivpivp%2F2026_12_20%2Fthumbs-b-c-bfd14ec3a9ffdf19f18b96b041918007-4123-8631.jpg.webp&q=75"></div><p align="center"><em>示威者聚集在特拉维夫，反对加迪·艾森科特总理领导的政府。图：AA</em></p>
 
 ﻿示威者聚集在特拉维夫，反对加迪·艾森科特总理领导的政府。图：AA
 
@@ -746,7 +770,7 @@
 
 截至目前，已有10家国内商业银行正推进在越南国际金融中心（VIFC）设立子银行的计划，采取由母银行全资持有注册资本的一成员有限责任公司商业银行模式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_20%2Fvpbank-6879-3119-1927-4924.jpeg&q=75"></div><p align="center"><em>银行客户办理业务。</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_20/vpbank-6879-3119-1927-4924.jpeg"></div><p align="center"><em>银行客户办理业务。</em></p>
 
 VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设立一家由VPBank全资持有的商业银行。该子银行预计采用一成员有限责任公司模式运营，自获批之日起营业期限为99年。
 
@@ -772,7 +796,7 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 12月20日清晨，谅山省母山乡父山（Phja Pò）和母山（Phja Mè）一带出现冰霜，覆盖在树木上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_20%2Fattys3bybjhbflaqwlgba-y-rp81ekm9nukbainribr9mc-8151-1937-5772-3093.jpeg&q=75"></div><p align="center"><em>12月20日上午，父山（Phja Pò）山顶的树木被冰霜覆盖。图：赵王</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_20/attys3bybjhbflaqwlgba-y-rp81ekm9nukbainribr9mc-8151-1937-5772-3093.jpeg"></div><p align="center"><em>12月20日上午，父山（Phja Pò）山顶的树木被冰霜覆盖。图：赵王</em></p>
 
 居民拍摄的画面显示，山坡上覆盖着一层白色冰霜，山顶则笼罩在云雾之中。
 
@@ -782,7 +806,7 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 赵文王表示：“今天上午8时多，冰霜仍覆盖着片片草木，呈现一片白色。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuwobj%2F2026_12_20%2Fphoto-5619-2676.jpeg.webp&q=75"></div><p align="center"><em>通往12月20日上午被冰霜覆盖的父山山顶的道路。图：赵王</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/chuwobj/2026_12_20/photo-5619-2676.jpeg.webp"></div><p align="center"><em>通往12月20日上午被冰霜覆盖的父山山顶的道路。图：赵王</em></p>
 
 根据国家气象水文预报中心的数据，12月20日凌晨1时，谅山省母山气象站的气温为1.2摄氏度。气象部门警告，北部地区高山区可能出现冰霜和霜冻。
 
@@ -796,7 +820,7 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 本月中旬，培德精舍为77名白内障患者提供免费治疗手术，总值 6545万元，其中包括手术费6160万元，补养品385万 元。是次手术在徴王眼科中心举行，其中有不少患者是接受第2只眼治疗，他们来自南部各省偏远区，之前已经顺利完成了第1只眼的白内障手术，迎来光明视力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_12_20%2Fmo-mat-tu-thien-7069-5247.jpg&q=75"></div><p align="center"><em>培德精舍会长庄瑞雄（右五）、理事代表、市贫病者辅助会代表与部分术后病人合摄。</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_12_20/mo-mat-tu-thien-7069-5247.jpg"></div><p align="center"><em>培德精舍会长庄瑞雄（右五）、理事代表、市贫病者辅助会代表与部分术后病人合摄。</em></p>
 
 市贫病者辅助会两位副会长张氏映、武文春和仁和分会会长段友瑞出席见证。张氏映指出，辅助会今年发动的“1000个免费白内障手术”活动得到各善心赞助单位和个人的支持，持续进行并取得成效，其中培德精舍自始至终紧密配合，每个月定期提供资助，孜孜不倦地为活动作出贡献。
 
@@ -804,51 +828,13 @@ VPBank近日向股东提交方案，拟出资3万亿元，在胡志明市VIFC设
 
 （又讯）不久前，由胡志明市培德精舍资助建造的培德24号农村新桥在金瓯省（行政单位改革前是薄寮省）永美乡南兴村宣告落成通车。当天，乡人民委员会在永美乡南兴村举行了热闹的落成仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_12_20%2Fkhanh-thanh-cau-4698-5403.jpg&q=75"></div><p align="center"><em>khanh thanh cau.jpg</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_12_20/khanh-thanh-cau-4698-5403.jpg"></div><p align="center"><em>khanh thanh cau.jpg</em></p>
 
 培德24号农村新桥在金瓯省永美乡南兴村落成。
 
 永美乡党委副书记张氏美珠、人委会副主席陈遵，以及各部门、机构、培德精舍代表和众多当地居民出席仪式。培德24号桥全长30米，宽3.6米，承重5吨，总造价4.5亿元，由培德寺出资兴建。经过近两个月的建设，如今正式投入使用。新桥将积极参与当地的农村交通改革，使村民的出行、贸易和农产品运输更加便捷，保障了学生上学的安全，达成了南兴村及周边地区村民的心愿，为当地的社会经济发展做出一份贡献。
 
 標籤：培德精舍、白内障患者、免费治疗、免费治疗手术、徴王眼科中心、金瓯省、永美乡南兴村、培德、陪德桥
-
-
----
-### 胡伯伯部队品质永放光芒
-
-*2026-12-20 09:41｜孟胜—文胜—竹江*
-
-从边疆到海岛，从偏远村寨到居民区，“胡伯伯部队”战士的形象始终与人民群众紧密相连。
-
-尽管军服颜色、驻地和任务各不相同，军队各力量的干部、战士都怀揣着同一颗为人民服务的赤诚之心。
-
-通过一件件平凡而务实的行动，如帮助民众建房建校、发展生产、改善生活、防灾减灾、搜救、保护环境等，军人们每天都在续写越南人民军的光荣传统。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_20%2Fpsa-quan-khu-7-5585-8428.jpg.webp&q=75"></div><p align="center"><em>第七军区政委陈荣玉中将看望慰问同奈市斯丁族同胞。</em></p>
-
-﻿第七军区政委陈荣玉中将看望慰问同奈市斯丁族同胞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_20%2Fpsa-vinh-long-103-5936.jpg.webp&q=75"></div><p align="center"><em>在永隆省向“海军资助渔民子女”中受资助的渔民子女赠送慰问品并予以鼓励。</em></p>
-
-﻿在永隆省向“海军资助渔民子女”中受资助的渔民子女赠送慰问品并予以鼓励。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_20%2Fpsa-chuong-trinh-rau-sach-1985-6968.jpg.webp&q=45"></div><p align="center"><em>胡志明市昆岛第39混合团干部、战士在“零元新鲜蔬菜——海岛情深”活动中向民众赠送蔬菜水果。</em></p>
-
-﻿胡志明市昆岛第39混合团干部、战士在“零元新鲜蔬菜——海岛情深”活动中向民众赠送蔬菜水果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_20%2Fpsa-cat-toc-truc-giang-771-5068.jpg.webp&q=75"></div><p align="center"><em>顺化市边防部队的“理发师”为阿雷四乡小学—初中一贯制寄宿学校的学生免费理发。</em></p>
-
-﻿顺化市边防部队的“理发师”为阿雷四乡小学—初中一贯制寄宿学校的学生免费理发。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_20%2Fpsa-tay-ninh-gat-lua-6410-3826.jpg.webp&q=75"></div><p align="center"><em>干部、战士帮助西宁省永盛乡民众抢收稻谷，防范洪水侵袭。</em></p>
-
-﻿干部、战士帮助西宁省永盛乡民众抢收稻谷，防范洪水侵袭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_20%2Fpsa-lam-dong-9066-5176.jpg.webp&q=75"></div><p align="center"><em>第五师、309师和第25旅部队协助建设林同省广直乡小学—初中一贯制寄宿学校。</em></p>
-
-﻿ 第五师、309师和第25旅部队协助建设林同省广直乡小学—初中一贯制寄宿学校。
-
-標籤：胡伯伯、部队、越南人民军、陈荣玉、第七军区、同奈市、斯丁族、永隆省、昆岛、顺化市边防部队
 
 
 ---
@@ -1708,6 +1694,8 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 *2025-07-31 07:26｜更新：2026-07-06 16:14*
 
+党中央总书记、国家主席苏林：把预防犯罪放在首位，秉持“不发生犯罪才是最好”的精神
+
 党中央总书记、国家主席苏林出席党第十四届中央委员会候补委员知识更新培训班开班仪式
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
@@ -1715,8 +1703,6 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 党中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
 党中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
-
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
@@ -1750,6 +1736,8 @@ quangcaohoavan09@gmail.com;
 
 *2025-07-30 07:12*
 
+党中央总书记、国家主席苏林：把预防犯罪放在首位，秉持“不发生犯罪才是最好”的精神
+
 党中央总书记、国家主席苏林出席党第十四届中央委员会候补委员知识更新培训班开班仪式
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
@@ -1757,8 +1745,6 @@ quangcaohoavan09@gmail.com;
 党中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
 党中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
-
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
@@ -1792,6 +1778,8 @@ quangcaohoavan09@gmail.com;
 
 *2025-07-29 07:53*
 
+党中央总书记、国家主席苏林：把预防犯罪放在首位，秉持“不发生犯罪才是最好”的精神
+
 党中央总书记、国家主席苏林出席党第十四届中央委员会候补委员知识更新培训班开班仪式
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
@@ -1800,17 +1788,15 @@ quangcaohoavan09@gmail.com;
 
 党中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
 
-越南与美国签署联合声明 宣布结束对等贸易协定谈判
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png"></div><p align="center"><em>SGGP Online</em></p>
-
-<div align="center"><img src="https://static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -1836,7 +1822,7 @@ quangcaohoavan09@gmail.com;
 
 土耳其灾害和紧急情况管理局12月20日说，土耳其东部凡省当地时间12月20日零时36分发生5.7级地震。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/300x200/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
@@ -1990,7 +1976,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，尼日利亚疾病预防控制中心12月15日发布的报告显示，截至11月29日，该国今年已累计报告1266例拉沙热确诊病例，其中283人死亡，病死率达22.4%，高于去年同期的18.1%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/300x200/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 
