@@ -6,7 +6,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -68,7 +68,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#01626e6f756062754160736c646f71736472722f606c)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -92,7 +92,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -152,7 +152,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#fb9894958f9a988fbb9a89969e958b899e8888d59a96)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -176,7 +176,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -242,7 +242,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#beddd1d0cadfddcafedfccd3dbd0ceccdbcdcd90dfd3)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -266,7 +266,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 9: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 10: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 10: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -326,7 +326,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#92f1fdfce6f3f1e6d2f3e0fff7fce2e0f7e1e1bcf3ff)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -350,7 +350,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -410,7 +410,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#bfdcd0d1cbdedccbffdecdd2dad1cfcddacccc91ded2)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -434,7 +434,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -496,7 +496,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#c0a3afaeb4a1a3b480a1b2ada5aeb0b2a5b3b3eea1ad)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -520,7 +520,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -578,7 +578,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#bad9d5d4cedbd9cefadbc8d7dfd4cac8dfc9c994dbd7)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -602,7 +602,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -664,7 +664,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#e0838f8e94818394a081928d858e9092859393ce818d)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -688,7 +688,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -752,7 +752,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#03606c6d776260774362716e666d73716670702d626e)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -776,7 +776,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -836,7 +836,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#57343839233634231736253a3239272532242479363a)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -860,7 +860,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -924,7 +924,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#97f4f8f9e3f6f4e3d7f6e5faf2f9e7e5f2e4e4b9f6fa)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -948,7 +948,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -1008,7 +1008,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#93f0fcfde7f2f0e7d3f2e1fef6fde3e1f6e0e0bdf2fe)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -1032,7 +1032,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -1090,7 +1090,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#47242829332624330726352a2229373522343469262a)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -1114,7 +1114,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -1178,7 +1178,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#197a76776d787a6d59786b747c77696b7c6a6a377874)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -1194,6 +1194,96 @@ contact@armenpress.am
 
 
 ---
+### 国际权威媒体关注了尼科尔.帕什尼扬在G20期间在社交媒体上的活跃表现
+
+*2026-12-16 11:38*
+
+埃里温 -7 °C
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+
+USD / AMD 358.55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FstatisticsArrowIcon.svg&q=75"></div><p align="center"><em>Image 3: triangle</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-indigo.svg&q=75"></div><p align="center"><em>Image 4: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-small.svg&q=75"></div><p align="center"><em>Image 5: logo</em></p>
+
+中文
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlangIcon.svg&q=75"></div><p align="center"><em>Image 6: feed</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsunIcon.svg&q=75"></div><p align="center"><em>Image 7: sun-icon</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FuserCircleIcon.svg&q=75"></div><p align="center"><em>Image 8: user</em></p>
+
+...
+
+尼科尔·帕什尼扬 11:38, 2026.12.16
+
+1 分钟阅读
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsaveIcon.svg&q=75"></div><p align="center"><em>Image 10: save</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FshareIcon.svg&q=75"></div><p align="center"><em>Image 11: share</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2Fplayer-volume.svg&q=75"></div><p align="center"><em>Image 12: audio</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F16%2FYska9BUKQArTDeZw2bkhEcTNkX6ugBBsncdiWDGX.webp&q=75"></div><p align="center"><em>Image 13: 国际权威媒体关注了尼科尔.帕什尼扬在G20期间在社交媒体上的活跃表现</em></p>
+
+亚美尼亚总理尼科尔.帕什尼扬在迈阿密G20峰会期间发布的社交媒体帖子走红全球，引起主要国际媒体关注。
+
+BBC新闻发布了帕什尼扬拍摄的一段视频，他在视频中带粉丝参观了分配给他在特朗普国家多拉尔迈阿密度假村的酒店套房，该度假村归美国总统唐纳德·特朗普所有。
+
+与此同时，《华盛顿邮报》发表了一篇长文，专门报道帕什尼扬在峰会期间的社交媒体活动，涵盖了他的视频以及他与特朗普互动的著名时刻。该报特别描述了TRIPP协议宣言签署后的时刻。
+
+该报报道称，在特朗普与帕什尼扬及其他地区领导人签署协议后，他开始回答记者提问。坐在特朗普左侧紧邻位置的帕什尼扬拿出手机，花了几分钟滑动屏幕。有一次，他将手机举到面前的文件上方拍照。在特朗普继续讲话时，帕什尼扬发布了已签署的《特朗普国际和平与繁荣之路协议宣言》的图片。
+
+《华盛顿邮报》还报道了帕什尼扬在峰会期间举行的私人活动上发布的视频。其中一段视频展示了为与会领导人举办的晚宴上的时刻：帕什尼扬与特朗普拍摄了一段自拍视频，随后将镜头转向为聚集的领导人表演的意大利著名男高音安德烈亚·波切利。波切利是特朗普最喜欢的表演者之一。
+
+《华盛顿邮报》还提到帕什尼扬在前往美国途中发布的一段视频。
+
+G20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Ftags%2F2026%2F12%2F15%2FU7Ogzw2qMeng8hpWDdEZWaSnJEEDl8AxPcykefDc.webp&q=75"></div><p align="center"><em>Image 14: G20</em></p>
+
+人物
+
+版块
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress.svg&q=75"></div><p align="center"><em>Image 23: AREMNPRESS</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FqrIcon.svg&q=75"></div><p align="center"><em>Image 24: AREMNPRESS</em></p>
+
+地址：
+
+亚美尼亚， 埃里温市，0001，阿博维扬路9号
+
+电话：
+
+[+374 10 539818](tel:+374 10 539818)
+
+电子邮件：
+
+contact@armenpress.am
+
+本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
+
+在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。
+
+© 2026 ARMENPRESS
+
+创建者： MATEMAT
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FchevronLeftIcon.svg&q=75"></div><p align="center"><em>Image 33: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FnewsPaperIcon.svg&q=75"></div><p align="center"><em>Image 35: feed</em></p>
+
+
+---
 ### 哈萨克斯坦和乌兹别克斯坦承诺向TRIPP投资超过3.5亿美元
 
 *2026-12-16 09:54*
@@ -1202,7 +1292,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -1260,7 +1350,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#c1a2aeafb5a0a2b581a0b3aca4afb1b3a4b2b2efa0ac)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -1284,7 +1374,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 9: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 10: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 10: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -1338,7 +1428,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#20434f4e544143546041524d454e50524553530e414d)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -1354,6 +1444,82 @@ contact@armenpress.am
 
 
 ---
+### 哈萨克斯坦公司愿意为TRIPP建设铁路和公路
+
+*2026-12-16 09:54*
+
+埃里温 -7 °C
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+
+USD / AMD 358.55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FstatisticsArrowIcon.svg&q=75"></div><p align="center"><em>Image 3: triangle</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-indigo.svg&q=75"></div><p align="center"><em>Image 4: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-small.svg&q=75"></div><p align="center"><em>Image 5: logo</em></p>
+
+中文
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlangIcon.svg&q=75"></div><p align="center"><em>Image 6: feed</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsunIcon.svg&q=75"></div><p align="center"><em>Image 7: sun-icon</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FuserCircleIcon.svg&q=75"></div><p align="center"><em>Image 8: user</em></p>
+
+...
+
+阿塞拜疆 09:54, 2026.12.16
+
+1 分钟阅读
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsaveIcon.svg&q=75"></div><p align="center"><em>Image 10: save</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FshareIcon.svg&q=75"></div><p align="center"><em>Image 11: share</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2Fplayer-volume.svg&q=75"></div><p align="center"><em>Image 12: audio</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2F6RS4tSYqqw05rNwX8OPqAs2PxYtuqNoNYgbA8tQt.webp&q=75"></div><p align="center"><em>Image 13: 哈萨克斯坦公司愿意为TRIPP建设铁路和公路</em></p>
+
+哈萨克斯坦总统卡西姆-若马尔特.托卡耶夫在《特朗普国际和平与繁荣之路》宣言签署仪式上表示，哈萨克斯坦准备在阿斯塔纳开设一个区域办事处，以协调参与“特朗普国际和平与繁荣之路”（TRIPP）项目的所有利益相关方的工作。
+
+“哈萨克斯坦准备增加通过TRIPP运输的货运量。这将进一步推动‘中间走廊’的扩展。我们拥有大量资本的公司准备开始建设TRIPP所需的铁路和公路。这一战略项目将加强区域互联互通，为吸引投资创造条件，并促进中亚和高加索地区的基础设施发展，”托卡耶夫说。
+
+位置
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress.svg&q=75"></div><p align="center"><em>Image 34: AREMNPRESS</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FqrIcon.svg&q=75"></div><p align="center"><em>Image 35: AREMNPRESS</em></p>
+
+地址：
+
+亚美尼亚， 埃里温市，0001，阿博维扬路9号
+
+电话：
+
+[+374 10 539818](tel:+374 10 539818)
+
+电子邮件：
+
+contact@armenpress.am
+
+本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
+
+在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。
+
+© 2026 ARMENPRESS
+
+创建者： MATEMAT
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FchevronLeftIcon.svg&q=75"></div><p align="center"><em>Image 44: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FnewsPaperIcon.svg&q=75"></div><p align="center"><em>Image 46: feed</em></p>
+
+
+---
 ### 乌兹别克斯坦将通过TRIPP每年运输至少100万吨货物
 
 *2026-12-16 09:54*
@@ -1362,7 +1528,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -1414,7 +1580,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#65060a0b1104061125041708000b15170016164b0408)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -1438,7 +1604,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -1494,7 +1660,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#fa9995948e9b998eba9b88979f948a889f8989d49b97)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -1518,7 +1684,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -1578,7 +1744,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#debdb1b0aabfbdaa9ebfacb3bbb0aeacbbadadf0bfb3)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -1602,7 +1768,7 @@ contact@armenpress.am
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F01n.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
 
 USD / AMD 358.55
 
@@ -1664,7 +1830,7 @@ USD / AMD 358.55
 
 电子邮件：
 
-contact@armenpress.am
+[[email protected]](https://armenpress.am/cdn-cgi/l/email-protection#e784888993868493a786958a82899795829494c9868a)
 
 本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
 
@@ -1680,11 +1846,359 @@ contact@armenpress.am
 
 
 ---
+### 在G20框架内签约了《特朗普国际和平与繁荣之路宣言》
+
+*2026-12-15 19:40*
+
+埃里温 -7 °C
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+
+USD / AMD 358.55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FstatisticsArrowIcon.svg&q=75"></div><p align="center"><em>Image 3: triangle</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-indigo.svg&q=75"></div><p align="center"><em>Image 4: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-small.svg&q=75"></div><p align="center"><em>Image 5: logo</em></p>
+
+中文
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlangIcon.svg&q=75"></div><p align="center"><em>Image 6: feed</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsunIcon.svg&q=75"></div><p align="center"><em>Image 7: sun-icon</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FuserCircleIcon.svg&q=75"></div><p align="center"><em>Image 8: user</em></p>
+
+...
+
+政治 19:40, 2026.12.15
+
+1 分钟阅读
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsaveIcon.svg&q=75"></div><p align="center"><em>Image 10: save</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FshareIcon.svg&q=75"></div><p align="center"><em>Image 11: share</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2Fplayer-volume.svg&q=75"></div><p align="center"><em>Image 12: audio</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FTin1iCMqUy1RpSaSpmaTvyDh7WdY6xdsTvkz6jcY.webp&q=75"></div><p align="center"><em>Image 13: 在G20框架内签约了《特朗普国际和平与繁荣之路宣言》</em></p>
+
+亚美尼亚总理尼科尔.帕什尼扬、美国总统唐纳德.特朗普、阿塞拜疆总统伊利哈姆.阿利耶夫、土耳其总统雷杰普.塔伊普.埃尔多安、哈萨克斯坦总统卡西姆-若马尔特.托卡耶夫和乌兹别克斯坦总统沙夫卡特.米尔济约耶夫在G20峰会框架内签署了《特朗普国际和平与繁荣之路宣言》。
+
+据亚美尼亚国家通讯社报道，签署协议的国家将承担推进TRIPP项目和基础设施发展的义务。
+
+该多边协议旨在在中亚和南高加索建立持久和平与繁荣。
+
+_TRIPP（“特朗普国际和平与繁荣之路”）亚美尼亚-美国项目的实际阶段于2026年11月23日正式启动，在亚美尼亚休尼克地区（梅格里）进行建设准备工作。亚美尼亚总理尼科尔·帕什尼扬和美国总统唐纳德·特朗普分别就项目实际阶段的启动发表了相关致辞。_
+
+G20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Ftags%2F2026%2F12%2F15%2FU7Ogzw2qMeng8hpWDdEZWaSnJEEDl8AxPcykefDc.webp&q=75"></div><p align="center"><em>Image 14: G20</em></p>
+
+版块
+
+位置
+
+人物
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress.svg&q=75"></div><p align="center"><em>Image 35: AREMNPRESS</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FqrIcon.svg&q=75"></div><p align="center"><em>Image 36: AREMNPRESS</em></p>
+
+地址：
+
+亚美尼亚， 埃里温市，0001，阿博维扬路9号
+
+电话：
+
+[+374 10 539818](tel:+374 10 539818)
+
+电子邮件：
+
+contact@armenpress.am
+
+本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
+
+在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。
+
+© 2026 ARMENPRESS
+
+创建者： MATEMAT
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FchevronLeftIcon.svg&q=75"></div><p align="center"><em>Image 45: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FnewsPaperIcon.svg&q=75"></div><p align="center"><em>Image 47: feed</em></p>
+
+
+---
+### 帕什尼扬高度评价在迈阿密与哈萨克斯坦总统的会晤
+
+*2026-12-15 18:29*
+
+埃里温 -7 °C
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+
+USD / AMD 358.55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FstatisticsArrowIcon.svg&q=75"></div><p align="center"><em>Image 3: triangle</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-indigo.svg&q=75"></div><p align="center"><em>Image 4: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-small.svg&q=75"></div><p align="center"><em>Image 5: logo</em></p>
+
+中文
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlangIcon.svg&q=75"></div><p align="center"><em>Image 6: feed</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsunIcon.svg&q=75"></div><p align="center"><em>Image 7: sun-icon</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FuserCircleIcon.svg&q=75"></div><p align="center"><em>Image 8: user</em></p>
+
+...
+
+政治 18:29, 2026.12.15
+
+1 分钟阅读
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsaveIcon.svg&q=75"></div><p align="center"><em>Image 10: save</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FshareIcon.svg&q=75"></div><p align="center"><em>Image 11: share</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2Fplayer-volume.svg&q=75"></div><p align="center"><em>Image 12: audio</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FU94YWhYaoZ93VOVQuWHrgFmgIBwNmWQgBX19Dx71.webp&q=75"></div><p align="center"><em>Image 13: 帕什尼扬高度评价在迈阿密与哈萨克斯坦总统的会晤</em></p>
+
+亚美尼亚总理尼科尔.帕什尼扬称赞他在迈阿密G20峰会期间与哈萨克斯坦总统卡西姆-若马尔特.托卡耶夫的会晤“非常出色”。
+
+当24KZ电视台记者请他对会晤发表评论时，帕什尼扬说：“这是一次非常出色的会晤。你们知道，我们与哈萨克斯坦有着非常好的关系，我们有兴趣深化在政治对话、物流和其他各个领域的合作。我们还讨论了如何不仅维持这些高水平关系，而且使其更加稳固，并保护它们免受各种挑衅。”
+
+_12月14日，在迈阿密举行的G20峰会框架内，亚美尼亚总理尼科尔.帕什尼扬与哈萨克斯坦总统卡西姆-若马尔特.托卡耶夫举行了会晤。双方讨论了与亚美尼亚和哈萨克斯坦之间合作议程相关的问题。特别是涉及贸易和经济关系以及在国际组织框架内的合作。双方强调了持续发展两国联系的重要性。双方就地区事态发展交换了意见，包括TRIPP项目实施所带来的机遇。_
+
+G20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Ftags%2F2026%2F12%2F15%2FU7Ogzw2qMeng8hpWDdEZWaSnJEEDl8AxPcykefDc.webp&q=75"></div><p align="center"><em>Image 14: G20</em></p>
+
+版块
+
+位置
+
+人物
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress.svg&q=75"></div><p align="center"><em>Image 24: AREMNPRESS</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FqrIcon.svg&q=75"></div><p align="center"><em>Image 25: AREMNPRESS</em></p>
+
+地址：
+
+亚美尼亚， 埃里温市，0001，阿博维扬路9号
+
+电话：
+
+[+374 10 539818](tel:+374 10 539818)
+
+电子邮件：
+
+contact@armenpress.am
+
+本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
+
+在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。
+
+© 2026 ARMENPRESS
+
+创建者： MATEMAT
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FchevronLeftIcon.svg&q=75"></div><p align="center"><em>Image 34: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FnewsPaperIcon.svg&q=75"></div><p align="center"><em>Image 36: feed</em></p>
+
+
+---
+### 亚美尼亚总理与哈萨克斯坦总统在迈阿密会晤
+
+*2026-12-15 09:46*
+
+埃里温 -7 °C
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 3: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 4: weather icon</em></p>
+
+USD / AMD 358.55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FstatisticsArrowIcon.svg&q=75"></div><p align="center"><em>Image 5: triangle</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-indigo.svg&q=75"></div><p align="center"><em>Image 6: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-small.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+中文
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlangIcon.svg&q=75"></div><p align="center"><em>Image 8: feed</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsunIcon.svg&q=75"></div><p align="center"><em>Image 9: sun-icon</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FuserCircleIcon.svg&q=75"></div><p align="center"><em>Image 10: user</em></p>
+
+...
+
+政治 09:46, 2026.12.15
+
+1 分钟阅读
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsaveIcon.svg&q=75"></div><p align="center"><em>Image 12: save</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FshareIcon.svg&q=75"></div><p align="center"><em>Image 13: share</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2Fplayer-volume.svg&q=75"></div><p align="center"><em>Image 14: audio</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2F9h711Enb0p9YcWzGonAZdKbWH2ISLFfEtr1xaSkM.webp&q=75"></div><p align="center"><em>Image 15: 亚美尼亚总理与哈萨克斯坦总统在迈阿密会晤</em></p>
+
+亚美尼亚总理尼科尔.帕什尼扬在迈阿密G20峰会框架内会见了哈萨克斯坦总统卡西姆-若马尔特,托卡耶夫。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2Fqaub63qHqsglicVwF6oZS6ItKPgslWB2qKl86Kyi.webp&q=75"></div><p align="center"><em>Image 16</em></p>
+
+总理办公室在新闻稿中表示，帕什尼扬与托卡耶夫讨论了亚美尼亚与哈萨克斯坦之间的合作议程。两国领导人讨论了贸易和经济关系以及在国际组织内的合作。双方强调了持续发展两国关系的重要性。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FmGFNJscpQkgsMkrYd61PYgEdGmBOJuRvXflxtPiT.webp&q=75"></div><p align="center"><em>Image 17</em></p>
+
+帕什尼扬总理与托卡耶夫总统还就地区事态发展交换了意见，包括TRIPP项目实施所带来的机遇。
+
+G20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Ftags%2F2026%2F12%2F15%2FU7Ogzw2qMeng8hpWDdEZWaSnJEEDl8AxPcykefDc.webp&q=75"></div><p align="center"><em>Image 18: G20</em></p>
+
+版块
+
+位置
+
+人物
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress.svg&q=75"></div><p align="center"><em>Image 28: AREMNPRESS</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FqrIcon.svg&q=75"></div><p align="center"><em>Image 29: AREMNPRESS</em></p>
+
+地址：
+
+亚美尼亚， 埃里温市，0001，阿博维扬路9号
+
+电话：
+
+[+374 10 539818](tel:+374 10 539818)
+
+电子邮件：
+
+contact@armenpress.am
+
+本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
+
+在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。
+
+© 2026 ARMENPRESS
+
+创建者： MATEMAT
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FchevronLeftIcon.svg&q=75"></div><p align="center"><em>Image 38: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FnewsPaperIcon.svg&q=75"></div><p align="center"><em>Image 40: feed</em></p>
+
+
+---
+### 亚美尼亚驻美国大使在G20峰会前会见国际领先公司的高管
+
+*2026-12-14 18:09*
+
+埃里温 -7 °C
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+
+USD / AMD 358.55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FstatisticsArrowIcon.svg&q=75"></div><p align="center"><em>Image 3: triangle</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-indigo.svg&q=75"></div><p align="center"><em>Image 4: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-small.svg&q=75"></div><p align="center"><em>Image 5: logo</em></p>
+
+中文
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlangIcon.svg&q=75"></div><p align="center"><em>Image 6: feed</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsunIcon.svg&q=75"></div><p align="center"><em>Image 7: sun-icon</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FuserCircleIcon.svg&q=75"></div><p align="center"><em>Image 8: user</em></p>
+
+...
+
+美国 18:09, 2026.12.14
+
+1 分钟阅读
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsaveIcon.svg&q=75"></div><p align="center"><em>Image 10: save</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FshareIcon.svg&q=75"></div><p align="center"><em>Image 11: share</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2Fplayer-volume.svg&q=75"></div><p align="center"><em>Image 12: audio</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F14%2FrhFaX9vcaAiojUbmMG9g7qIvm5HPzMEBaT8vvtei.webp&q=75"></div><p align="center"><em>Image 13: 亚美尼亚驻美国大使在G20峰会前会见国际领先公司的高管</em></p>
+
+在迈阿密G20峰会前夕，亚美尼亚驻美国大使纳雷克.姆克尔强在《全球商业领袖峰会》框架内与领先国际公司的高管举行了一系列会晤和讨论。
+
+据亚美尼亚驻美国大使馆发布的声明，会晤重点关注扩大与亚美尼亚合作以及在技术、创新和其他领域发展伙伴关系的机会。
+
+姆克尔强大使尤其会见了：
+
+* 苹果公司执行董事长蒂姆.库克、 * 联邦快递总裁兼首席执行官拉杰什.苏布拉马尼亚姆、 * 戴尔科技创始人、董事长兼首席执行官迈克尔.戴尔、 * PayPal总裁兼首席执行官恩里克.洛雷斯、 * Anthropic联合创始人兼首席执行官达里奥.阿莫代伊、 * 花旗集团董事长兼首席执行官简.弗雷泽、 * ServiceNow董事长兼首席执行官比尔.麦克德莫特、 * Salesforce董事长兼首席执行官马克.贝尼奥夫。
+
+讨论期间，大使强调了亚美尼亚作为区域技术和投资中心的潜力，介绍了为发展商业环境正在采取的举措，并概述了与国际公司互利合作的机会。
+
+位置
+
+人物
+
+版块
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress.svg&q=75"></div><p align="center"><em>Image 40: AREMNPRESS</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FqrIcon.svg&q=75"></div><p align="center"><em>Image 41: AREMNPRESS</em></p>
+
+地址：
+
+亚美尼亚， 埃里温市，0001，阿博维扬路9号
+
+电话：
+
+[+374 10 539818](tel:+374 10 539818)
+
+电子邮件：
+
+contact@armenpress.am
+
+本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
+
+在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。
+
+© 2026 ARMENPRESS
+
+创建者： MATEMAT
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FchevronLeftIcon.svg&q=75"></div><p align="center"><em>Image 50: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FnewsPaperIcon.svg&q=75"></div><p align="center"><em>Image 52: feed</em></p>
+
+
+---
 ### 勒姆金研究所所长敦促将阿塞拜疆在卡拉巴赫的行动称为种族灭绝，并适用相关公约
 
 *2024-04-08 15:28*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb.archive.org%2Fweb%2F20250429045220im_%2Fhttps%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstatic%2Fnews%2Fb%2F2024%2F04%2F1134238.jpg&q=75"></div><p align="center"><em>勒姆金研究所所长敦促将阿塞拜疆在卡拉巴赫的行动称为种族灭绝，并适用相关公约</em></p>
 
 埃里温，4月08日，阿尔门新闻媒体: 国际社会有必要采取明确的步骤对阿塞拜疆采取行动，因为像其总统阿里耶夫这样犯下种族灭绝罪行的独裁者，只有在有人强迫他们停止时才会停下来。
 
@@ -1700,7 +2214,7 @@ contact@armenpress.am
 
 然后是2023年4月哈卡里检查站的建设，他一直在推动，一直在推动，每次他都在推动，国际社会继续通过继续干预他来安抚他，其结果总是种族灭绝，当你面对一个种族灭绝的独裁者时，他们应该看到这一点。
 
-<div align="center"><img src="http://web.archive.org/web/20250429045220im_/https://armenpress.am/static/alinn/01/10/NewFolder/NewFolder/NewFolder/NewFolder/rush/MXO_1050.JPG"></div><p align="center"><em>MXO_1050.JPG (702 KB)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Falinn%2F01%2F10%2FNewFolder%2FNewFolder%2FNewFolder%2FNewFolder%2Frush%2FMXO_1050.JPG&q=75"></div><p align="center"><em>Image 1: MXO_1050.JPG (702 KB)</em></p>
 
 -你认为纳戈尔诺-卡拉巴赫的亚美尼亚人有没有可能在得到明确和强有力的国际保障的情况下返回家园？你认为，国际社会在这个问题上能够或应该做些什么？
 
@@ -1712,7 +2226,7 @@ contact@armenpress.am
 
 这是阿尔查赫人长期以来提出的要求，世界需要认真对待这些要求。我们不再处于殖民时期。政府可以简单地迁移人民，因为他们想要土地。在基于规则的秩序中，事情不是这样运行的。如果西方世界希望生活在基于规则的秩序中，他们也必须找到实施该基于规则的秩序的方法。同样，自从2023年9月19日之前以及现在相同的事情都适用，那就是，阿塞拜疆必须以真诚的方式被带到谈判桌上，与阿尔查赫的亚美尼亚人一起找到某种解决方案，让他们可以在和平与安全中以自治的方式生活在自己祖居地上。因此，我认为国际社会需要压力以促进对阿尔查赫人民的自决问题。
 
-<div align="center"><img src="http://web.archive.org/web/20250429045220im_/https://armenpress.am/static/alinn/01/10/NewFolder/NewFolder/NewFolder/NewFolder/rush/MXO_1038.JPG"></div><p align="center"><em>MXO_1038.JPG (834 KB)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Falinn%2F01%2F10%2FNewFolder%2FNewFolder%2FNewFolder%2FNewFolder%2Frush%2FMXO_1038.JPG&q=75"></div><p align="center"><em>Image 2: MXO_1038.JPG (834 KB)</em></p>
 
 - 在2023年9月亚美尼亚人被驱逐之后，勒姆金研究所也对纳戈尔诺-卡拉巴赫前领导人的非法拘留表示关切，并警告他们生命受到危险。在这方面，国际社会应采取哪些步骤来释放他们，可以采取哪些方法？
 
@@ -1720,7 +2234,7 @@ contact@armenpress.am
 
 他们中的大多数人是阿尔查赫的民选政治人物，他们在自由之家的这个地区有一个非常好的民主评级，有着真正良好的自由评级，好得多。我认为有30分的差距，就像阿塞拜疆只有9分。这确实与民主有关，因为这也与自决、民族解放、去殖民化等问题有关。我们必须改变言论，并让阿塞拜疆知道，这些人不是合法的囚犯，他们是人质，他们是俘虏，他们甚至没有被指控犯有任何实际的罪行，他们被指控想要自决。那算是什么罪行？所有这一切都是对亚美尼亚人想要主权的惩罚。
 
-<div align="center"><img src="http://web.archive.org/web/20250429045220im_/https://armenpress.am/static/alinn/01/10/NewFolder/NewFolder/NewFolder/NewFolder/rush/MXO_1046.JPG"></div><p align="center"><em>MXO_1046.JPG (730 KB)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Falinn%2F01%2F10%2FNewFolder%2FNewFolder%2FNewFolder%2FNewFolder%2Frush%2FMXO_1046.JPG&q=75"></div><p align="center"><em>Image 3: MXO_1046.JPG (730 KB)</em></p>
 
 - 阿塞拜疆当局继续摧毁和破坏纳戈尔诺-卡拉巴赫的亚美尼亚历史遗产。阿塞拜疆士兵亵渎和毁坏亚美尼亚的历史和文化遗迹，甚至是亚美尼亚的墓地。最近的破坏行为是破坏纳戈尔诺-卡拉巴赫国民议会大厦。埃莉莎博士，国际社会应该采取什么样的步骤来制止阿塞拜疆的这种侵犯和破坏行为？因为我们看到这是一场文化灭绝。
 
@@ -1730,7 +2244,7 @@ contact@armenpress.am
 
 国际刑事法院可能会介入。对亚美尼亚来说是困难的时期，但第三国也可以将阿塞拜疆带到国际法院(ICJ)面前。我很希望能看到这样的事情。必须采取一些重大行动来阻止阿塞拜疆的行动，因为这不符合阿塞拜疆人民的利益，我可以这样说。而且，阿里耶夫确实依赖于这种对亚美尼亚的恐惧和对亚美尼亚敌人的不断胜利来维持自己在阿塞拜疆的地位和权力。这只是一个可怕的局面。我认为亚美尼亚正在尽最大努力应对这一问题。但我认为西方世界需要明白，像阿里耶夫这样的种族灭绝者除非有人制止他们，否则不会停止。
 
-<div align="center"><img src="http://web.archive.org/web/20250429045220im_/https://armenpress.am/static/alinn/01/10/NewFolder/NewFolder/NewFolder/NewFolder/rush/MXO_1071.JPG"></div><p align="center"><em>MXO_1071.JPG (681 KB)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstatic%2Falinn%2F01%2F10%2FNewFolder%2FNewFolder%2FNewFolder%2FNewFolder%2Frush%2FMXO_1071.JPG&q=75"></div><p align="center"><em>Image 4: MXO_1071.JPG (681 KB)</em></p>
 
 - 考虑到一般情况下，种族灭绝是由国家及其领导人实施的，同时考虑到存在不允许干涉国家内部事务的必然原则，我们如何预防种族灭绝或追究其罪犯的犯罪责任，我们在这种情况下有哪些工具？
 
@@ -1864,9 +2378,47 @@ contact@armenpress.am
 ---
 ### 重启区域互联互通需要开展极其周密且细致的工作——专家
 
-*2025-11-19 12:13｜大卫.马米扬*
+*2025-11-19 12:13*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251120132154im_/https:/armenpress.am/storage/images/articles/2025/11/19/lcBFZ21PAy9aKPbphc60L85fS3Uq03OcbrzEMBEC.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>重启区域互联互通需要开展极其周密且细致的工作——专家</em></p>
+埃里温 -7 °C
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+
+USD / AMD 358.55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FstatisticsArrowIcon.svg&q=75"></div><p align="center"><em>Image 3: triangle</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-indigo.svg&q=75"></div><p align="center"><em>Image 4: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-small.svg&q=75"></div><p align="center"><em>Image 5: logo</em></p>
+
+中文
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlangIcon.svg&q=75"></div><p align="center"><em>Image 6: feed</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsunIcon.svg&q=75"></div><p align="center"><em>Image 7: sun-icon</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FuserCircleIcon.svg&q=75"></div><p align="center"><em>Image 8: user</em></p>
+
+...
+
+政治 12:13, 2025.11.19
+
+大卫.马米扬
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Fauthors%2F2025%2F02%2F19%2FRUWaQbOCJ9DHaGYZ4c3f18Q90DbZadzkYJUnbl4k.webp&q=75"></div><p align="center"><em>Image 10: 大卫.马米扬</em></p>
+
+1 分钟阅读
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsaveIcon.svg&q=75"></div><p align="center"><em>Image 11: save</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FshareIcon.svg&q=75"></div><p align="center"><em>Image 12: share</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2Fplayer-volume.svg&q=75"></div><p align="center"><em>Image 13: audio</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2025%2F11%2F19%2FlcBFZ21PAy9aKPbphc60L85fS3Uq03OcbrzEMBEC.webp&q=75"></div><p align="center"><em>Image 14: 重启区域互联互通需要开展极其周密且细致的工作——专家</em></p>
 
 重启南高加索地区的互联互通并协调所有区域国家的利益，需要开展极其周密且细致的工作。
 
@@ -1880,13 +2432,47 @@ contact@armenpress.am
 
 "我经常举从白俄罗斯通往俄罗斯加里宁格勒地区的路线为例。这条路线经过立陶宛——须知立陶宛是北约和欧盟成员国；然而各方仍达成协议，允许俄罗斯公民免签证甚至无需护照即可前往加里宁格勒地区。由此可见，此类安排是可能实现的，但需要开展极其精细的协调工作。"亚历山大·伊斯坎达良如是说。
 
+版块
+
+位置
+
+人物
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress.svg&q=75"></div><p align="center"><em>Image 29: AREMNPRESS</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FqrIcon.svg&q=75"></div><p align="center"><em>Image 30: AREMNPRESS</em></p>
+
+地址：
+
+亚美尼亚， 埃里温市，0001，阿博维扬路9号
+
+电话：
+
+[+374 10 539818](tel:+374 10 539818)
+
+电子邮件：
+
+contact@armenpress.am
+
+本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
+
+在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。
+
+© 2026 ARMENPRESS
+
+创建者： MATEMAT
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FchevronLeftIcon.svg&q=75"></div><p align="center"><em>Image 39: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FnewsPaperIcon.svg&q=75"></div><p align="center"><em>Image 41: feed</em></p>
+
 
 ---
 ### 专家表示，亚美尼亚需要为“和平十字路口”倡议争取更大的国际认可
 
 *2024-12-24 09:00｜曼维尔·马格拉扬*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20250710051031im_/https:/armenpress.am/storage/images/articles/2024/12/23/LEsLzaYllFCVIIeKUA0O61uY2aHcyZl4J9VilupU.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家表示，亚美尼亚需要为“和平十字路口”倡议争取更大的国际认可</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb.archive.org%2Fweb%2F20250710051031im_%2Fhttps%3A%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2024%2F12%2F23%2FLEsLzaYllFCVIIeKUA0O61uY2aHcyZl4J9VilupU.webp&q=75"></div><p align="center"><em>专家表示，亚美尼亚需要为“和平十字路口”倡议争取更大的国际认可</em></p>
 
 埃里温，12月24日，阿尔门新闻媒体: 2024年，南高加索地区的局势始终存在某种程度的不确定性。这种不确定性仍然存在，甚至在某些方面可能有所增加。这主要与亚美尼亚和阿塞拜疆关系正常化的现实以及格鲁吉亚正在发生的进程有关。
 
@@ -1916,11 +2502,129 @@ contact@armenpress.am
 
 我们仍然是集体安全条约组织的成员，但我们不想成为一个不起作用的机制的一部分——阿拉拉特·米尔佐扬
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20251005231316im_/https://armenpress.am/resized/480/static/news/b/2024/04/1136070.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb.archive.org%2Fweb%2F20251005231316im_%2Fhttps%3A%2F%2Farmenpress.am%2Fresized%2F480%2Fstatic%2Fnews%2Fb%2F2024%2F04%2F1136070.jpg&q=75"></div>
 
 埃里温，4月30日，阿尔门新闻媒体: 亚美尼亚外交部长阿拉拉特·米尔佐扬强调，集体安全条约组织的机制必须运作，亚美尼亚不想成为一个不起作用的机制的一部分。据阿尔门新闻媒体报道，米尔佐扬在接受半岛电视台采访时发表了这番讲话。
 
 “你们应该知道，在过去几年里，亚美尼亚共和国的主权领土遭受了数次侵犯，我们是集体安全条约组织的成员，其使命是保护成员国的主权领土和边界。因此，当这些入侵发生时，我们没有看到我们所属的组织采取适当的行动。还应该记住，集体安全条约组织是一个军事政治联盟，其目的是保护成员国的边界。缺乏适当的回应引起了亚美尼亚社会的质疑，我们不想成为一个功能失调的机制的一部分。我们仍然是集体安全条约组织的成员，但我们必须确保所有既定的机制运作良好，并且有这方面的需求，”阿拉拉特·米尔佐扬表示。
+
+
+---
+### 阿雷尼的酿酒传统和瓦尔达瓦尔已被列入联合国教科文组织非物质文化遗产名录
+
+*2026-12-02 13:24*
+
+埃里温 -7 °C
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 4: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 5: weather icon</em></p>
+
+USD / AMD 358.55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FstatisticsArrowIcon.svg&q=75"></div><p align="center"><em>Image 6: triangle</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-indigo.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-small.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+
+中文
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlangIcon.svg&q=75"></div><p align="center"><em>Image 9: feed</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsunIcon.svg&q=75"></div><p align="center"><em>Image 10: sun-icon</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FuserCircleIcon.svg&q=75"></div><p align="center"><em>Image 11: user</em></p>
+
+...
+
+文化 13:24, 2026.12.02
+
+1 分钟阅读
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsaveIcon.svg&q=75"></div><p align="center"><em>Image 13: save</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FshareIcon.svg&q=75"></div><p align="center"><em>Image 14: share</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2Fplayer-volume.svg&q=75"></div><p align="center"><em>Image 15: audio</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FjzVDWSHtfH2oSgXTn4GxnKycqdxmNcZ7Oqks1i9Y.webp&q=75"></div><p align="center"><em>Image 16: 阿雷尼的酿酒传统和瓦尔达瓦尔已被列入联合国教科文组织非物质文化遗产名录</em></p>
+
+亚美尼亚提交的两项提名被列入联合国教科文组织人类非物质文化遗产代表作名录。它们是《阿雷尼社区酿酒传统》和《敬水与敬雨传统，蒂尔甘/瓦尔达瓦尔》。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FYCHg0DV1skeICIug8Izx5luj9XvMv0b0PyVj6VIv.webp&q=75"></div><p align="center"><em>Image 17</em></p>
+
+据亚美尼亚教育、科学、文化和体育部称，列入名录的正式确认于12月2日在中国厦门举行的联合国教科文组织保护非物质文化遗产政府间委员会第21届会议上进行，该会议于11月30日至12月5日举行。
+
+值得注意的是，两项新列入名录的遗产之一《敬水与敬雨传统，蒂尔甘/瓦尔达瓦尔》是与伊朗伊斯兰共和国联合提交的多国提名。它反映了两个民族的文化中所保留传统之间的共性和联系。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2Fw7Dyy1YWpBk4iEoTPxBAYQzeX9MjQYVChj0HMp3t.webp&q=75"></div><p align="center"><em>Image 18</em></p>
+
+这些提名由亚美尼亚教育、科学、文化和体育部在相关社区、文化遗产传承人、专家和有关组织的参与下编制。
+
+“这两项新列入名录都是亚美尼亚非物质文化遗产获得国际认可和推广的重要里程碑。它们有助于提高亚美尼亚非物质文化遗产的国际知名度和推广，认可各社区的文化认同、其传统及传承人的作用，并确保传统知识、技能和实践的活力及其代代相传。提名列入对于提高年轻一代对自身文化遗产的兴趣、加强文化多样性、跨文化对话和各国人民之间的相互理解尤为重要。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F02%2FIhNwvzgqGRNB6o5oPR0sVx6tKiQ6Il8RmTbudEiA.webp&q=75"></div><p align="center"><em>Image 19</em></p>
+
+同时，列入联合国教科文组织名录不仅是国际认可方面的重要里程碑，也是确保这些传统持续活力的长期责任。社区和遗产传承人的积极参与对这一进程至关重要，因为非物质文化遗产的真正价值在于其持续实践、传承以及在社会生活中的意义，”该部表示。
+
+随着亚美尼亚两项新遗产的列入，亚美尼亚在联合国教科文组织人类非物质文化遗产代表作名录上的元素数量达到10项。这是亚美尼亚文化政策和国际文化合作的一项重要成就，再次凸显了亚美尼亚对保护和丰富全球文化多样性的贡献。
+
+迄今为止列入联合国教科文组织人类非物质文化遗产代表作名录的亚美尼亚元素：
+
+1）《嘟嘟克及其音乐》（2008年）
+
+2）《亚美尼亚十字石艺术——哈奇卡尔的象征意义与工艺》（2010年）
+
+3）《亚美尼亚史诗《萨松的勇士》或《萨松的大卫》的表演》（2012年）
+
+4）《亚美尼亚拉瓦什薄饼的制作、意义及其文化表现形式》（2014年）
+
+5）《传统集体舞科查里》（2017年）
+
+6）《亚美尼亚字母艺术及其文化表达》（2019年）
+
+7）《前往圣达陡宗徒修道院的朝圣》（2020年），与伊朗伊斯兰共和国联合列入
+
+8）《久姆里铁匠传统》（2023年）
+
+9）《阿雷尼社区酿酒传统》（2026年）
+
+10）《敬水与敬雨传统，蒂尔甘/瓦尔达瓦尔》（2026年），与伊朗伊斯兰共和国联合列入。
+
+版块
+
+位置
+
+组织
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress.svg&q=75"></div><p align="center"><em>Image 42: AREMNPRESS</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FqrIcon.svg&q=75"></div><p align="center"><em>Image 43: AREMNPRESS</em></p>
+
+地址：
+
+亚美尼亚， 埃里温市，0001，阿博维扬路9号
+
+电话：
+
+[+374 10 539818](tel:+374 10 539818)
+
+电子邮件：
+
+contact@armenpress.am
+
+本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
+
+在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。
+
+© 2026 ARMENPRESS
+
+创建者： MATEMAT
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FchevronLeftIcon.svg&q=75"></div><p align="center"><em>Image 52: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FnewsPaperIcon.svg&q=75"></div><p align="center"><em>Image 54: feed</em></p>
 
 
 ---
@@ -1932,7 +2636,7 @@ contact@armenpress.am
 
 总理与独联体国家元首一起参观民族文化和美食节
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261009062924im_/https://armenpress.am/resized/480/storage/images/articles/2026/10/08/VMMfWfyfUt7zQdoK5ZEwVRBOv7gw3Gf7djkOmNI1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb.archive.org%2Fweb%2F20261009062924im_%2Fhttps%3A%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F08%2FVMMfWfyfUt7zQdoK5ZEwVRBOv7gw3Gf7djkOmNI1.webp&q=75"></div>
 
 总理尼科尔.帕什尼扬与独联体国家领导人一起参观了土库曼斯坦的阿瓦扎国家旅游区。
 
@@ -2035,3 +2739,81 @@ contact@armenpress.am
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FchevronLeftIcon.svg&q=75"></div><p align="center"><em>Image 32: menu</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FnewsPaperIcon.svg&q=75"></div><p align="center"><em>Image 34: feed</em></p>
+
+
+---
+### 14岁的亚美尼亚棋手在“Titled Tuesday”网络锦标赛中击败了马格努斯.卡尔森
+
+*2026-08-19 10:36*
+
+埃里温 -7 °C
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlistRestartIcon.svg&q=75"></div><p align="center"><em>Image 1: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fweather%2F02d.svg&q=75"></div><p align="center"><em>Image 2: weather icon</em></p>
+
+USD / AMD 358.55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FstatisticsArrowIcon.svg&q=75"></div><p align="center"><em>Image 3: triangle</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-indigo.svg&q=75"></div><p align="center"><em>Image 4: logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress-small.svg&q=75"></div><p align="center"><em>Image 5: logo</em></p>
+
+中文
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FlangIcon.svg&q=75"></div><p align="center"><em>Image 6: feed</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsunIcon.svg&q=75"></div><p align="center"><em>Image 7: sun-icon</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FuserCircleIcon.svg&q=75"></div><p align="center"><em>Image 8: user</em></p>
+
+...
+
+运动 10:36, 2026.08.19
+
+1 分钟阅读
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FsaveIcon.svg&q=75"></div><p align="center"><em>Image 10: save</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FshareIcon.svg&q=75"></div><p align="center"><em>Image 11: share</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2Fplayer-volume.svg&q=75"></div><p align="center"><em>Image 12: audio</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F08%2F19%2FxW9sfF16zo3SOQ4LPmcAOP4Vr604ndshERIanwTQ.webp&q=75"></div><p align="center"><em>Image 13: 14岁的亚美尼亚棋手在“Titled Tuesday”网络锦标赛中击败了马格努斯.卡尔森</em></p>
+
+亚美尼亚国际象棋联合会在一份新闻稿中表示，14岁的国际棋联大师、亚美尼亚棋手蒂格兰.汉巴尔祖米扬在8月18日举行的“Titled Tuesday”网络国际象棋锦标赛中击败了世界排名第一的棋手马格努斯.卡尔森。
+
+“Titled Tuesday”是由Chess.com举办的网络快棋锦标赛，参赛者均为拥有国际棋联或国家象棋称号的棋手。比赛采用11轮瑞士制，每方5分钟，无加秒。
+
+版块
+
+位置
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Fcompanies%2Farmenpress.svg&q=75"></div><p align="center"><em>Image 31: AREMNPRESS</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FqrIcon.svg&q=75"></div><p align="center"><em>Image 32: AREMNPRESS</em></p>
+
+地址：
+
+亚美尼亚， 埃里温市，0001，阿博维扬路9号
+
+电话：
+
+[+374 10 539818](tel:+374 10 539818)
+
+电子邮件：
+
+contact@armenpress.am
+
+本网站上发布的信息版权由阿美尼亚通讯社独家所有。 本网站上发布的所有信息材料仅供个人使用。 在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。 违反版权者将被依法起诉。 网站管理不对网站上的意见、广告内容及外部链接的内容负责。
+
+在其他媒体中完整或部分复制任何材料，需获得阿美尼亚通讯社的书面许可。
+
+© 2026 ARMENPRESS
+
+创建者： MATEMAT
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FchevronLeftIcon.svg&q=75"></div><p align="center"><em>Image 41: menu</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fassets%2Ficons%2FnewsPaperIcon.svg&q=75"></div><p align="center"><em>Image 43: feed</em></p>

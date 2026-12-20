@@ -884,7 +884,7 @@ Threads用戶「劉小涼」於10月20日發佈相似影片並作類似宣稱。
 
 相似影片亦於YouTube傳播。YouTube頻道「财经冷眼」10月21日發佈的影片獲得逾1,700次喜歡、419個評論及9.5萬次觀看。 [6]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.PNG&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-4.png&q=75"></div>
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-20T00:40:33+00:00</updated>
+  <updated>2026-12-20T04:15:07+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,24 +31,14 @@
     <published>2026-12-20T00:05:23+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo</id>
-    <title>First Lady Melania Trump calls Republican's Epstein allegations 'lies'</title>
-    <updated>2026-12-19T20:38:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.
+    <id>https://www.bbc.co.uk/news/articles/c933g3k08dd7o</id>
+    <title>Vance calls out hecklers as he's booed at conservative conference</title>
+    <updated>2026-12-20T04:15:07+00:00</updated>
+    <content type="html"><![CDATA[<p>The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo"/>
-    <summary>Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.</summary>
-    <published>2026-12-19T20:38:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6x2999jqdnzo</id>
-    <title>Strictly Come Dancing crowns its latest winner</title>
-    <updated>2026-12-19T21:49:01+00:00</updated>
-    <content type="html"><![CDATA[<p>The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6x2999jqdnzo"/>
-    <summary>The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.</summary>
-    <published>2026-12-19T21:49:01+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c933g3k08dd7o"/>
+    <summary>The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.</summary>
+    <published>2026-12-20T04:15:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo</id>
@@ -59,6 +49,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"/>
     <summary>Concern has been growing across Europe over Russian moves against countries backing Ukraine.</summary>
     <published>2026-12-19T17:22:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6x2999jqdnzo</id>
+    <title>Strictly Come Dancing crowns its latest winner</title>
+    <updated>2026-12-19T21:49:01+00:00</updated>
+    <content type="html"><![CDATA[<p>The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6x2999jqdnzo"/>
+    <summary>The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.</summary>
+    <published>2026-12-19T21:49:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c617478zl2q8o</id>
@@ -91,6 +91,16 @@
     <published>2026-12-20T00:17:49+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq702dgxz9wdo</id>
+    <title>Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'</title>
+    <updated>2026-12-20T00:51:47+00:00</updated>
+    <content type="html"><![CDATA[<p>The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq702dgxz9wdo"/>
+    <summary>The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.</summary>
+    <published>2026-12-20T00:51:47+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwgklldrp8lko</id>
     <title>His stunning exam results sparked suspicions of AI cheating - then he was found dead</title>
     <updated>2026-12-19T23:05:29+00:00</updated>
@@ -111,14 +121,34 @@
     <published>2026-12-20T00:40:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d</id>
-    <title>Your ultimate guide to 2026's best albums and songs - plus the stories behind them</title>
-    <updated>2026-12-19T00:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.
+    <id>https://www.bbc.co.uk/news/articles/cjy5x549lenro</id>
+    <title>This family share a home with young offenders - and say it's tougher than regular prison</title>
+    <updated>2026-12-20T00:49:44+00:00</updated>
+    <content type="html"><![CDATA[<p>Can some young men be stopped from reoffending if they experience family life rather than prison life?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d"/>
-    <summary>From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.</summary>
-    <published>2026-12-19T00:00:00+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjy5x549lenro"/>
+    <summary>Can some young men be stopped from reoffending if they experience family life rather than prison life?</summary>
+    <published>2026-12-20T00:49:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo</id>
+    <title>First Lady Melania Trump calls Republican's Epstein allegations 'lies'</title>
+    <updated>2026-12-19T20:38:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo"/>
+    <summary>Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.</summary>
+    <published>2026-12-19T20:38:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o</id>
+    <title>The Papers: 'Labour's civil war over King' and 'The greatest gift of all'</title>
+    <updated>2026-12-20T03:11:07+00:00</updated>
+    <content type="html"><![CDATA[<p>Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o"/>
+    <summary>Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.</summary>
+    <published>2026-12-20T03:11:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo</id>
@@ -131,64 +161,44 @@
     <published>2026-12-19T10:21:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6y80857zv9no</id>
-    <title>Dune distributor apologises for costume designer's comments after China premiere cancelled</title>
-    <updated>2026-12-19T12:37:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Cinemas in several Chinese cities have also pulled advance screenings.
+    <id>https://www.bbc.co.uk/news/articles/c623j3r4g120o</id>
+    <title>Jack Lowden would have made a tremendous Bond, says Slow Horses author</title>
+    <updated>2026-12-20T01:06:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Mick Herron says the actor's career will not be hindered after the 007 role went to Robert Pattinson.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6y80857zv9no"/>
-    <summary>Cinemas in several Chinese cities have also pulled advance screenings.</summary>
-    <published>2026-12-19T12:37:58+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c623j3r4g120o"/>
+    <summary>Mick Herron says the actor's career will not be hindered after the 007 role went to Robert Pattinson.</summary>
+    <published>2026-12-20T01:06:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm62p2r1109wo</id>
-    <title>Ukraine says it has identified suspect in Kyiv car bomb that killed senior general</title>
-    <updated>2026-12-19T15:59:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.
+    <id>https://www.bbc.co.uk/news/articles/crgj3p62pw05o</id>
+    <title>Hiking boom draws more Kenyans to the mountains despite safety concerns</title>
+    <updated>2026-12-20T01:15:27+00:00</updated>
+    <content type="html"><![CDATA[<p>As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm62p2r1109wo"/>
-    <summary>Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.</summary>
-    <published>2026-12-19T15:59:59+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/crgj3p62pw05o"/>
+    <summary>As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.</summary>
+    <published>2026-12-20T01:15:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo</id>
-    <title>Three dead in Londonderry house fire</title>
-    <updated>2026-12-19T18:27:37+00:00</updated>
-    <content type="html"><![CDATA[<p>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.
+    <id>https://www.bbc.co.uk/news/articles/c8r4g4v691xgo</id>
+    <title>Serbia seeks international help to investigate factory explosion</title>
+    <updated>2026-12-20T02:00:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"/>
-    <summary>Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.</summary>
-    <published>2026-12-19T18:27:37+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"/>
+    <summary>Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.</summary>
+    <published>2026-12-20T02:00:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmd616794yp6o</id>
-    <title>West End star 'unnerved' after hotel staff entered room</title>
-    <updated>2026-12-19T13:45:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.
+    <id>https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no</id>
+    <title>When is the 2026 winter solstice, and what does it mean?</title>
+    <updated>2026-12-20T03:20:28+00:00</updated>
+    <content type="html"><![CDATA[<p>This year the winter solstice occurs on 21 December - but what does it mean?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmd616794yp6o"/>
-    <summary>Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.</summary>
-    <published>2026-12-19T13:45:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck9872g0z686o</id>
-    <title>Nandy's business class flights to World Cup cost £25,000, BBC learns</title>
-    <updated>2026-12-19T11:30:36+00:00</updated>
-    <content type="html"><![CDATA[<p>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck9872g0z686o"/>
-    <summary>The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.</summary>
-    <published>2026-12-19T11:30:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9m2j2kre53po</id>
-    <title>Sydney to host William's environmental Earthshot Prize in 2027</title>
-    <updated>2026-12-19T13:01:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9m2j2kre53po"/>
-    <summary>The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".</summary>
-    <published>2026-12-19T13:01:23+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no"/>
+    <summary>This year the winter solstice occurs on 21 December - but what does it mean?</summary>
+    <published>2026-12-20T03:20:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqy0er9xd207o</id>
@@ -311,13 +321,13 @@
     <published>2026-12-20T00:22:01+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o</id>
-    <title>McClaren takes interim charge of Rotherham after Bruce sacking</title>
-    <updated>2026-12-19T20:35:02+00:00</updated>
-    <content type="html"><![CDATA[<p>League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.
+    <id>https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o</id>
+    <title>Donnarumma slips up again to leave questions over Man City keeper</title>
+    <updated>2026-12-20T00:01:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o"/>
-    <summary>League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.</summary>
-    <published>2026-12-19T20:35:02+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o"/>
+    <summary>Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.</summary>
+    <published>2026-12-20T00:01:36+00:00</published>
   </entry>
 </feed>
